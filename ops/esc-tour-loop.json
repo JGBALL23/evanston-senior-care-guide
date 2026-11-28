@@ -9650,7 +9650,8 @@
    {
     "utc": "2026-11-28T16:30Z",
     "by": "supervisor",
-    "rule": "PROJECT DISCOVERY (Joseph, 28 Nov 2026: \"a bounded, evidence-based discovery assignment that remains eligible independently of existing project and lane cooldowns, within our usage reserve\"). When STATUS.project_discovery.due is true (no project step due, no frontier question open), do what project_discovery.how says for the lens in project_discovery.lens: ONE assignment per session, worked deeply, recorded with project-discover. It takes the place of the three fallback avenues in that session. Then develop the project you found in the same session (start project:<id> before each step, project-step after it). When your assignment is recorded and nothing else is due for you, close with no-worthwhile-work: while lenses or steps remain the helper answers NEXT yes and Make starts the next session at once. Backlog discovery that added tasks no longer rests."
+    "rule": "PROJECT DISCOVERY (Joseph, 28 Nov 2026: \"a bounded, evidence-based discovery assignment that remains eligible independently of existing project and lane cooldowns, within our usage reserve\"). When STATUS.project_discovery.due is true, do what project_discovery.how says for the lens in project_discovery.lens, worked deeply, and record it with project-discover. It takes the place of the three fallback avenues in that session. If the lens holds no project and project_discovery.may_continue is true, take the next due lens in the same session while time remains (one lens per session spent six starts on minutes of work). If you find a project, develop it in the same session (start project:<id>, then project-step) and leave the other lenses to the next session. While lenses or steps remain the helper answers NEXT yes. Backlog discovery that added tasks no longer rests.",
+    "revised_utc": "2026-11-28T19:03Z"
    },
    {
     "utc": "2026-11-28T18:55Z",

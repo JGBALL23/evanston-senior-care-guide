@@ -51,8 +51,10 @@ Write commands (edit the working copy only; committing and pushing is the caller
                                     record the session's one project-discovery assignment (status shows it
                                     under project_discovery when no project step is due and no frontier
                                     question is open): with --from it starts the project found, without it
-                                    it records why this evidence holds none. Exit 5 for a second one in the
-                                    same session or for a lens examined inside its cadence
+                                    it records why this evidence holds none. After a result of no project
+                                    the same session may take the next due lens. Exit 5 once the session has
+                                    found a project (it develops that one; the next session takes the next
+                                    lens) or for a lens examined inside its cadence
   Any command that takes --result TEXT also takes --result-file FILE (the text is read from the file). Use
   the file for anything longer than a line or holding a dollar sign: inside --result "..." the shell rewrites
   "$0", "$1,200" and backticks before the helper sees them (28 Nov 2026: "$0" was recorded as "/bin/bash").
@@ -446,7 +448,7 @@ def projects_view(d, now, run=None, room=True):
 PD_RESULT_MIN, PD_LOG_KEEP, PD_CADENCE_H = 300, 60, 168
 EVIDENCE = {}
 PD_HOW = (
-    "PROJECT DISCOVERY: one assignment per session, worked deeply. Its result is a growth project, or a documented "
+    "PROJECT DISCOVERY: one lens at a time, worked deeply. Its result is a growth project, or a documented "
     "reason why this evidence holds none today. (1) python3 ops/loopctl.py start discover:<lens id>. (2) Read the "
     "lens's evidence yourself, today. First read planner/projects (live, won and failed, with their logs), "
     "project_discovery.recent and the frontier answers on the same subject, and build on them: never repeat what "
@@ -463,8 +465,11 @@ PD_HOW = (
     "--result-file RESULT.txt (the sources you read, each with its date; each candidate and why it failed). That "
     "is a complete result: never stretch a weak finding into a project. Write the result to a file (up to 4,000 "
     "characters are kept): name only sources you opened in this session, give dates and no clock times (the "
-    "helper stamps the time), and write figures exactly as the source shows them. Legitimate waits stay as they "
-    "are: a measurement that needs time, a decision that is Joseph's, a source you cannot read.")
+    "helper stamps the time), and write figures exactly as the source shows them. After a result of no project, "
+    "take the next due lens (lenses_due_left) in this same session while time remains: a new session for every "
+    "empty lens spends starts on minutes of work. After you find a project, develop it and leave the remaining "
+    "lenses to the next session. Legitimate waits stay as they are: a measurement that needs time, a decision "
+    "that is Joseph's, a source you cannot read.")
 PD_LENSES = (
     {"id": "objectives", "cadence_hours": 168, "name": "Objectives of the quarter without a project",
      "evidence": "strategy (north_star, baseline, the current quarter's objectives and the programs) against "
@@ -533,10 +538,10 @@ def project_discovery_view(d, now, run=None, room=True, projects_due=False, fron
     """The guaranteed discovery assignment. It is eligible (starts_sessions) while some lens is due, no project
     step is due (development comes before discovery), no frontier question is open and the usage reserve has
     room. It does not look at lanes, lane cooldowns, owner limits or the waits of existing projects.
-    BOUNDS: one lens per cadence (the evidence has to have had time to change); one assignment per session
-    (due is false for the run that recorded one, so that it develops what it found; the next session takes
-    the next lens at once). A failed project reopens the lens examined longest ago for its replacement.
-    Read only."""
+    BOUNDS: one lens per cadence (the evidence has to have had time to change). due is false for the run
+    that has recorded a discovery, so nothing forces it on. A run whose discoveries found no project may take
+    the next due lens (may_continue); a run that found a project develops it and the next session takes the
+    next lens. A failed project reopens the lens examined longest ago for its replacement. Read only."""
     pl = d.get("planner") or {}
     pdc = pl.get("project_discovery") if isinstance(pl.get("project_discovery"), dict) else {}
     enabled = bool(pl.get("enabled", True)) and bool(pl.get("projects_enabled", True)) and bool(pdc.get("enabled", True))
@@ -572,15 +577,18 @@ def project_discovery_view(d, now, run=None, room=True, projects_due=False, fron
     starts = wanted and why_not is None
     first = due_l[0] if due_l else None
     for_me = starts and not mine
+    found_here = next((e.get("project") for e in mine if e.get("project")), None)
+    may_go_on = bool(starts and mine and not found_here)
+    show = for_me or may_go_on
     return {"enabled": enabled, "due": for_me, "starts_sessions": starts, "waiting_for": why_not,
-            "this_session": len(mine),
+            "this_session": len(mine), "found_here": found_here, "may_continue": may_go_on,
             "lens": ({"id": first["id"], "name": first.get("name"), "evidence": first.get("evidence"),
-                      "question": first.get("question")} if (for_me and first) else None),
-            "how": PD_HOW if for_me else None,
+                      "question": first.get("question")} if (show and first) else None),
+            "how": PD_HOW if show else None,
             "lenses_due": [l["id"] for l in due_l],
             "replaces_failed": (rf or {}).get("project") if rf else None,
             "recent": [{"utc": e.get("utc"), "lens": e.get("lens"), "project": e.get("project"),
-                        "result": short(e.get("result") or "", 240 if not for_me else 700)} for e in log[:3]],
+                        "result": short(e.get("result") or "", 240 if not show else 700)} for e in log[:3]],
             "_later": later}
 
 
@@ -1535,10 +1543,10 @@ def main():
             fail("unknown lens %s; the lenses are: %s" % (args[0], ", ".join(l["id"] for l in lenses)))
         room = discovery_room(budget_view(d, now))
         pdv = project_discovery_view(d, now, run, room)
-        if pdv["this_session"] > 0:
-            out({"rejected": True, "reason": "this session has recorded its discovery assignment. One per session, so "
-                 "that it is worked deeply (27 Nov 2026: thirteen questions were answered in 29 minutes when the "
-                 "list was open-ended). Develop the project you found; the next session takes the next lens at once.",
+        if pdv.get("found_here"):
+            out({"rejected": True, "reason": "this session found project %s through discovery: develop it (start "
+                 "project:%s, then project-step). A project found is worked, not followed by a search for the "
+                 "next one; the next session takes the next lens at once." % (pdv["found_here"], pdv["found_here"]),
                  "lenses_due": pdv["lenses_due"]}, 5)
         if lens["id"] not in pdv["lenses_due"]:
             last = ((pdc.get("state") or {}).get(lens["id"]) or {}).get("last_utc")
@@ -1565,10 +1573,13 @@ def main():
         save(target, d)
         left = project_discovery_view(d, now, run, room)["lenses_due"]
         out({"ok": True, "lens": lens["id"], "project": new_id, "minutes": mins, "lenses_due_left": left,
-             "now": ("develop %s in this session: start project:%s, do its first step, project-step %s --run %s --result ... "
+             "now": ("develop %s in this session: start project:%s, do its first step, project-step %s --run %s --result-file FILE "
                      "--new-evidence \"<next step>\"" % (new_id, new_id, new_id, run)) if new_id else
-                    "recorded: this evidence holds no project today. Do not start another discovery in this session; "
-                    "close when nothing else is due for you, and the next session takes the next lens."})
+                    ("recorded: this evidence holds no project today. Lens %s is due: take it now in this session "
+                     "if time remains (start discover:%s, then project-discover %s --result-file FILE); otherwise "
+                     "close and the next session takes it." % (left[0], left[0], left[0])) if left else
+                    "recorded: this evidence holds no project today. No lens is due any more: close when nothing "
+                    "else is due for you."})
 
     if cmd in ("project-step", "project-add"):
         pl = d.setdefault("planner", {})
