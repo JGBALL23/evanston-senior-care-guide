@@ -6628,6 +6628,32 @@
    },
    "done_utc": "2026-11-28T18:37Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-227",
+   "task": "Port medicare-guide-model-dementia-care (drafts 72320a1; packet publish-ready after corrections, corrections verified) into the open publish batch #90 as 'Publish guide: ...', run the build, every suite and the quotation checker on the batch, push without force and update #90's title and body; it enters the next daily package.",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "plan",
+   "key": "publish:medicare-guide-model-dementia-care",
+   "evidence": "ops/reviews/medicare-guide-model-dementia-care.md (counts line, verdict publish-ready after corrections, 'Corrections verified' 2026-11-28 by an independent reader agent); controller/package/batch = 90 open",
+   "expected_tour_acquisition_value": "a verified page for dementia families (memory-care decision audience) reaches the one pull request Joseph merges",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "commit on #90's branch, all suites pass, quotecheck clean, #90 body lists the page; or the reason it cannot be ported",
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-11-28T18:37Z",
+   "result": "Ported medicare-guide-model-dementia-care into the open publish batch #90 (branch claude/publish-batch-20261125-1, commit 40012b3), RELATED entry plus inbound from the holiday-visit and home-care-or-assisted-living batch guides; description shortened to main's 160-character gate on both batch and drafts (b003d89, checked by an independent reader: no claim changed). All suites pass on the batch (test.js 768/768, check-guides 3676/0, test_paying_nav 345/345, every tools/test_*, direct_inquiry 29/29); citations: the page's 9 resolve, the 15 known ilga.gov/403 failures belong to live guides; quotecheck 0 NOT FOUND on all 14 batch pages. #90 retitled 'Publish batch: 14 guides', body updated, mergeable clean. Outside the 05:00-10:30 UTC cut window, so it enters the 29 Nov package.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "#90 commit 40012b3"
+   },
+   "done_utc": "2026-11-28T18:44Z",
+   "minutes": 7
   }
  ],
  "blocked": [],
@@ -6638,7 +6664,7 @@
   "picked": "none",
   "why": "Worked: publish plan and publish-ready sweep +0 (all 13 drafts pages already in batch #90 inside package #91); project discovery lens benchmarks: no project. stopped: no-worthwhile-work; resume: 19:28Z planner cooldown and asset-gaps sweep"
  },
- "last_verified_action": "ACQ-226 done 2026-11-28T18:37Z: Independent reader agent checked drafts 72320a1 (the reopened A1 sentence): matches payment paper sec. 2.1 and Exhibit 5 and the billing guidance; quotecheck 2…",
+ "last_verified_action": "ACQ-227 done 2026-11-28T18:44Z: Ported medicare-guide-model-dementia-care into the open publish batch #90 (branch claude/publish-batch-20261125-1, commit 40012b3), RELATED entry plus inbound …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -7359,15 +7385,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScbwrV3He7oNLsZu4e",
-   "utc": "2026-11-28T18:37Z",
+   "utc": "2026-11-28T18:44Z",
    "since_utc": "2026-11-28T18:20Z",
-   "productive_min": 14,
+   "productive_min": 21,
    "deliverables": [
     "post_text:ops/growth.json ready P-1203-OEP",
     "guide:drafts 95b032a",
     "review_packet:ops/reviews/medicare-guide-model-dementia-care.md",
     "verification:ops/reviews/medicare-guide-model-dementia-care.md",
-    "verification:ops/reviews/medicare-guide-model-dementia-care.md"
+    "verification:ops/reviews/medicare-guide-model-dementia-care.md",
+    "publish_pr:#90 commit 40012b3"
    ]
   },
   "monitor": {

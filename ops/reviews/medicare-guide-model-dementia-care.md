@@ -112,3 +112,21 @@ Corrections verified
 Reader: agent in cse_014eaiScbwrV3He7oNLsZu4e
 
 Corrections verified: 2026-11-28, agent in cse_014eaiScbwrV3He7oNLsZu4e
+
+## Reader check 2026-11-28
+
+Checked: drafts b003d89 (page description only: meta description, og:description, JSON-LD description, and "desc" in build-guides.py; the same sentence in all four places, old wording gone). Quotation checker rerun on b003d89: 27 quotations, 27 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 9 cited pages, 0 unreadable; whole output read. The changed sentence adds no quotation, figure, date or link; 151 characters.
+
+- "Medicare's GUIDE Model: care navigation, caregiver support and respite for dementia, who qualifies, and what changes in assisted living or memory care." Source: CMS GUIDE model page, Key Points, Solution: "The GUIDE Model advances coordinated dementia care to support both people with dementia and their caregivers by providing evidence-based services including: care navigation, 24/7 access to a support line, caregiver training and education, respite services up to $2,500 annually, and connections to community resources." Same scope (the services the model offers people with dementia and their caregivers; the description announces "who qualifies", and the page body limits respite to the moderate and high complexity dyad tiers and to patients outside an RCC; the change only shortens "people with dementia" to "dementia" and widens no claim).
+
+Quotations checked: 27. Claims scope-checked: 1. Scope defects: 0. Corrections required: 0.
+
+Reader: agent in cse_014eaiScbwrV3He7oNLsZu4e
+
+Corrections verified
+
+Reader: agent in cse_014eaiScbwrV3He7oNLsZu4e
+
+Corrections verified: 2026-11-28, agent in cse_014eaiScbwrV3He7oNLsZu4e (description commit b003d89)
+
+Ported: publish batch #90, commit 40012b3, 2026-11-28, cse_014eaiScbwrV3He7oNLsZu4e
