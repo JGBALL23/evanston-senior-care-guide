@@ -43,16 +43,20 @@ Write commands (edit the working copy only; committing and pushing is the caller
                                     output, why); exit 5 for a repeat or a rewording of an existing one
   project-add --from FILE           start a growth project (name, goal, metric, why = the dated evidence, plan,
                                     next_step, kill_when); exit 5 when a project already covers it
-  project-step ID --run RUN --result TEXT --new-evidence NEXT [--resume-when UTC] [--lane STAGE]
+  project-step ID --run RUN --result-file FILE --new-evidence NEXT [--resume-when UTC] [--lane STAGE]
                [--verdict waiting|won|failed|parked]
                                     record one step of a project and its next step (start project:ID before
                                     the work, so that its minutes count as productive time)
-  project-discover LENS --result TEXT [--from FILE]
+  project-discover LENS --result-file FILE [--from FILE]
                                     record the session's one project-discovery assignment (status shows it
                                     under project_discovery when no project step is due and no frontier
                                     question is open): with --from it starts the project found, without it
                                     it records why this evidence holds none. Exit 5 for a second one in the
                                     same session or for a lens examined inside its cadence
+  Any command that takes --result TEXT also takes --result-file FILE (the text is read from the file). Use
+  the file for anything longer than a line or holding a dollar sign: inside --result "..." the shell rewrites
+  "$0", "$1,200" and backticks before the helper sees them (28 Nov 2026: "$0" was recorded as "/bin/bash").
+  A --result that shows such a rewrite is refused with exit 5 and nothing is recorded.
   close RUN --done N --changed M --outcome TEXT [--launch TEXT] [--tasks TEXT] [--monitor-hours N]
             [--stop-reason R --considered TEXT --resume-when TEXT] [--fallback-skipped TEXT]
             [--package-skipped TEXT]
@@ -149,6 +153,11 @@ def out(obj, code=0):
 def fail(message, code=2):
     print(json.dumps({"error": message}, ensure_ascii=False))
     sys.exit(code)
+
+
+# What "$0", "$1,200" or "$5.50" leave behind inside a double-quoted shell argument.
+RESULT_SHELL_MARKS = re.compile(r"(?:^|[\s(])(?:-?/(?:usr/)?bin/(?:ba|da|z)?sh\b|,\d{3}\b|\.\d{2}\b)")
+PD_RESULT_KEEP = 4000
 
 
 def short(value, n=110):
@@ -447,12 +456,15 @@ PD_HOW = (
     "success would be measured. (4) Choose at most one: the strongest evidence of qualified local reach and, "
     "between equals, the one whose first results do not wait for his merge. (5) If one qualifies, write the project "
     "file (name, goal, metric, why = the dated evidence, plan with its stages, next_step, kill_when) and record it: "
-    "project-discover <lens id> --from FILE --result \"<sources read with dates; the candidates; why this one>\". "
+    "project-discover <lens id> --from FILE --result-file RESULT.txt (the sources you read, each with its date; "
+    "the candidates; why this one). "
     "Then develop it in this same session: start project:<id> before each step, project-step after it; a new "
     "project waits only for a named event outside your control. If none qualifies: project-discover <lens id> "
-    "--result \"<sources read with dates; each candidate and why it failed>\". That is a complete result: never "
-    "stretch a weak finding into a project. Legitimate waits stay as they are: a measurement that needs time, a "
-    "decision that is Joseph's, a source you cannot read.")
+    "--result-file RESULT.txt (the sources you read, each with its date; each candidate and why it failed). That "
+    "is a complete result: never stretch a weak finding into a project. Write the result to a file (up to 4,000 "
+    "characters are kept): name only sources you opened in this session, give dates and no clock times (the "
+    "helper stamps the time), and write figures exactly as the source shows them. Legitimate waits stay as they "
+    "are: a measurement that needs time, a decision that is Joseph's, a source you cannot read.")
 PD_LENSES = (
     {"id": "objectives", "cadence_hours": 168, "name": "Objectives of the quarter without a project",
      "evidence": "strategy (north_star, baseline, the current quarter's objectives and the programs) against "
@@ -1050,6 +1062,7 @@ def main():
     p.add_argument("--keep", type=int)
     p.add_argument("--added", type=int, default=0)
     p.add_argument("--result", default="")
+    p.add_argument("--result-file", dest="result_file")
     p.add_argument("--cooldown-hours", type=float)
     p.add_argument("--days", type=int, default=7)
     p.add_argument("--record", action="store_true")
@@ -1068,6 +1081,17 @@ def main():
     p.add_argument("--fallback-skipped", default="")
     p.add_argument("--package-skipped", default="")
     a = p.parse_args()
+
+    if a.result_file:
+        try:
+            with open(a.result_file, encoding="utf-8") as fh:
+                a.result = fh.read()
+        except (OSError, UnicodeDecodeError) as e:
+            fail("cannot read --result-file %s: %s" % (a.result_file, e))
+    elif RESULT_SHELL_MARKS.search(a.result or ""):
+        fail("the shell changed your --result text before the helper saw it (a dollar sign was expanded: an amount "
+             "lost its leading figure or became the shell's own name). Nothing was recorded. Write the text to a "
+             "file and pass --result-file FILE.", 5)
 
     now = parse_ts(a.now) if a.now else dt.datetime.now(dt.timezone.utc).replace(microsecond=0)
     if now is None:
@@ -1505,7 +1529,7 @@ def main():
         pdc = pl.setdefault("project_discovery", {})
         lenses = pd_lenses(pdc)
         if not args:
-            fail("usage: project-discover LENS --result TEXT [--from FILE]; lenses: " + ", ".join(l["id"] for l in lenses))
+            fail("usage: project-discover LENS --result-file FILE [--from FILE]; lenses: " + ", ".join(l["id"] for l in lenses))
         lens = next((l for l in lenses if norm_key(l["id"]) == norm_key(args[0])), None)
         if lens is None:
             fail("unknown lens %s; the lenses are: %s" % (args[0], ", ".join(l["id"] for l in lenses)))
@@ -1526,7 +1550,7 @@ def main():
                  "chosen or rejected (at least %d characters): it is what the next discovery builds on" % PD_RESULT_MIN)
         new_id = new_project(pl.setdefault("projects", []), load(a.src), run, lens["id"]) if a.src else None
         entry = {"utc": fmt(now), "run": run, "lens": lens["id"], "added": 1 if new_id else 0, "project": new_id,
-                 "result": short(a.result, 1500)}
+                 "result": short(a.result, PD_RESULT_KEEP)}
         pdc.setdefault("state", {})[lens["id"]] = {"last_utc": fmt(now), "run": run, "project": new_id,
                                                    "result": short(a.result, 600),
                                                    "marker": EVIDENCE.get(lens.get("marker")) if lens.get("marker") else None}
@@ -1571,7 +1595,7 @@ def main():
                  "review pull request, and let it enter the next package; keep the project active with that as its next step.", 5)
         if st_ == "failed" and len(a.result) < 200:
             fail("a failed project needs the evidence of why it failed (at least a few sentences with sources): document why, then discover another")
-        p.setdefault("log", []).append({"utc": fmt(now), "run": a.run or (args[1] if len(args) > 1 else ""), "result": short(a.result, 1500),
+        p.setdefault("log", []).append({"utc": fmt(now), "run": a.run or (args[1] if len(args) > 1 else ""), "result": short(a.result, PD_RESULT_KEEP),
                                         "stage": a.lane or p.get("stage")})
         p["log"] = p["log"][-30:]
         p["status"] = st_
