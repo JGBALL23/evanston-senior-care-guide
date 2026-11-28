@@ -397,3 +397,17 @@ Reader: agent in cse_014eaiScZMLLVQZNL95EFCjS
 Reopened: the sentence "The page cited here does not say what a parent who never had a Medigap policy could buy after leaving a plan" is false; How does Medigap work? (under "Medigap & Medicare Advantage Plans") says a person who joined a Medicare Advantage Plan when first eligible for Part A at 65 can buy certain Medigap policies if they switch to Original Medicare within the first year of joining; replace with the corrected sentence above
 
 Corrections applied: claude/ma-oep-medigap-caveat e58140c, 2026-11-28, cse_014eaiScZMLLVQZNL95EFCjS (PR #100: the false 'does not say' sentence replaced with the first-eligible-at-65 rule quoted from the same page). Recommended addition (policy no longer sold) not applied.
+
+## Reader check 2026-11-28
+
+Independent reader, branch claude/ma-oep-medigap-caveat at e58140c, read in /tmp/reader-does-medicare-pay-for-senior-care-2. quotecheck: 22/22 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 20 cited pages, 0 unreadable (short term "$0 coinsurance" in an unchanged sentence, carried). The commit adds one quotation (no. 18). Source re-read today (28 Nov 2026): Medicare.gov, How does Medigap work? (https://www.medicare.gov/health-drug-plans/medigap/basics/how-medigap-works, 200, cited as medigap_how). The only link the paragraph relies on (/guides/illinois-senior-health-insurance-program/, end of section) exists on main under _dist/guides/. build-guides.py and _dist agree. Only one sentence changed, replacing the false "does not say" sentence.
+
+- "For a parent who never had a Medigap policy, the same page says that one who joined a Medicare Advantage Plan when first eligible for Medicare Part A at 65 "can buy certain Medigap policies sold by an insurance company in your state if you switch to Original Medicare within the first year of joining the Medicare Advantage Plan"; it does not say what any other parent who never had a Medigap policy could buy." Source, How does Medigap work?, under "Medigap & Medicare Advantage Plans": "If you joined a Medicare Advantage Plan when you were first eligible for Medicare Part A at 65, you can buy certain Medigap policies sold by an insurance company in your state if you switch to Original Medicare within the first year of joining the Medicare Advantage Plan." Wording FOUND exactly; same scope (payer: Medicare Advantage then Original Medicare; person: joined a plan when first eligible for Part A at 65; time: within the first year of joining; place: the parent's state). The "does not say" half holds as the page reads today: the page's only other rules for buying Medigap after a plan are for someone who dropped a Medigap policy (trial right, and "If it isn't available..."), and it gives none for any other parent who never had Medigap.
+
+Recommended addition carried (not a defect; Improve, not applied by e58140c): under "Medigap & Medicare Advantage Plans": "If it isn't available, you can buy certain Medigap policies depending on state law and whether you're new to Medicare on our after January 1, 2020." Scope: someone who dropped Medigap to join a plan for the first time, returns within the trial right period, and whose old policy is no longer sold.
+Note (carried): footer still says "Last reviewed 26 November 2026"; the Medigap page was read 28 November 2026.
+
+Reader: agent in cse_014eaiScZMLLVQZNL95EFCjS
+
+Corrections verified
+Corrections verified: 2026-11-28, agent in cse_014eaiScZMLLVQZNL95EFCjS (#100 fd2e8af + e58140c)
