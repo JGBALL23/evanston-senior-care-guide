@@ -94,3 +94,21 @@ Reopened: A1 sentence in the Respite section says the respite tiers are for pati
 Reader: agent in cse_014eaiScbwrV3He7oNLsZu4e
 
 Corrections applied: drafts 72320a1, 2026-11-28, cse_014eaiScbwrV3He7oNLsZu4e (the reopened A1 sentence, per the reader check above)
+
+## Reader check 2026-11-28
+
+Checked: drafts 72320a1 (one changed paragraph, Respite section) against the reopened A1 line above. Quotation checker rerun on 72320a1: 27 quotations, 27 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 9 cited pages, 0 unreadable; whole output read. CMS GUIDE Payment Methodology Paper (PY 2026 version) re-fetched and read by the reader. The changed sentences add no quotation, figure or link.
+
+- "The paper's table of tiers shows that both of those tiers are for patients with moderate or severe dementia who have a primary caregiver, which the paper defines as a relative, or an unpaid nonrelative, who helps the patient with daily activities and is named when the patient joins." Source: Exhibit 5, Model Tiers (Effective July 1, 2026): moderate and high complexity dyad tiers under "Patients with a caregiver", criteria "Moderate or severe dementia" with primary caregiver strain "(for patients with primary caregiver only)"; sec. 2.1 Overview: "For the purposes of the GUIDE Model, a "primary caregiver" is the relative, or unpaid nonrelative, who assists the aligned patient with activities of daily living and/or instrumental activities of daily living and whose name is listed on the PAAF" (the PAAF is the form submitted to CMS to align the patient, sec. 2.1); billing guidance, Beneficiary Alignment Report: "Only aligned patients in moderate or high complexity dyad tiers who have identified a relative or unpaid nonrelative as a primary caregiver are eligible for GUIDE Respite Services." Same scope (GUIDE patients outside an RCC, tiers effective 1 July 2026).
+- "A parent with mild dementia, or whose only regular help is a paid aide who is not a relative, is placed in a tier without GUIDE respite." Source: Exhibit 5: "Mild dementia" places a patient in the low complexity dyad tier or the low complexity individual tier; "Patients without a caregiver" go to the individual tiers; sec. 5 GUIDE Respite Payments: "aligned patients in the moderate and high complexity dyad tiers are eligible for GUIDE Model Respite Services"; sec. 2.1 definition above (a paid nonrelative is not a primary caregiver; a paid relative still can be, and the sentence does not say otherwise). Same scope.
+- "Ask the programme which tier your parent is in." Source: sec. 2.1: "CMS will inform participants of an aligned patient's model tier assignment at the same time CMS informs the participant that the patient is eligible and has been aligned to them." Same scope (the programme is told the tier).
+
+Quotations checked: 27. Claims scope-checked: 3. Scope defects: 0. Corrections required: 0.
+
+Reader: agent in cse_014eaiScbwrV3He7oNLsZu4e
+
+Corrections verified
+
+Reader: agent in cse_014eaiScbwrV3He7oNLsZu4e
+
+Corrections verified: 2026-11-28, agent in cse_014eaiScbwrV3He7oNLsZu4e
