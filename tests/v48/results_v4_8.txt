@@ -54,4 +54,7 @@ FAIL a missing result file is an error, not an empty record | {'_raw': 'usage: l
 FAIL project-step takes the file too and keeps the step whole | rc=2 kept=98
 PASS an ordinary short --result (positions 7.2, 8.5) is still accepted on the command line | {'explored': 'needs-test-z', 'avenue': 'needs', 'added': 0, 'minutes': None, 'th
 PASS validate ok on both | []
+=== J. v4.8.2: after an empty lens the same session may take the next one; a project found ends its discovery
+FAIL after an empty lens nothing forces the session on (due false) and it may take the next lens | due=True may_continue=None next lens=objectives hint=None
+(the other checks of section J need v4.8.2 or later)
 SOME FAILED

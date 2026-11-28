@@ -13,6 +13,6 @@ snap ba961bf4009614a79425f489fa0b96dde4e3ca65 after         # 28 Nov 2026 08:40:
 snap 7c7a8ef31f4a65a5ecdaadbee6fbd890a9263fb9 src/7c7a8ef   # earlier states for the gates that must not change
 snap e54ef92b7dc6e0585b5c4b7b68bf9a29f1d882dc src/e54ef92
 snap c3ba2046236c673b1ef9f09703ec3f68b2738f2d src/c3ba2046
-snap e176804620187d485a81aefce616f1442f6f5bd5 head          # helper v4.8.1 as deployed 28 Nov 2026 18:55Z
+snap 6bed9709d21ed11cefa5460443edea3c917d353d head          # helper v4.8.2 as deployed 28 Nov 2026 19:03Z
 cp "$(dirname "$0")/close_args.json" "$T/close_args.json"
 echo "snapshots in $T"

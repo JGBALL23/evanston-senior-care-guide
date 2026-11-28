@@ -1,8 +1,8 @@
 #!/usr/bin/env python3
-"""Tests of ops/loopctl.py v4.8 and v4.8.1 on the actual state of 28 Nov 2026 08:39 UTC.
+"""Tests of ops/loopctl.py v4.8, v4.8.1 and v4.8.2 on the actual state of 28 Nov 2026 08:39 UTC.
 
   sh prepare.sh /path/to/clone              # writes the state snapshots to /tmp/escg-v48 (or $ESCG_T)
-  python3 run_tests.py /path/to/loopctl.py  # the helper under test; default: the helper of commit e1768046
+  python3 run_tests.py /path/to/loopctl.py  # the helper under test; default: the helper of commit 6bed9709 (v4.8.2)
 
 OLD is the helper as it stood at the 08:39Z close (v4.7.1): the tests first reproduce the fault with it.
 """
@@ -217,4 +217,37 @@ check('project-step takes the file too and keeps the step whole', rc==0 and lg['
 rc,o=run(h2,'explore','needs:test-z','--avenue','needs','--added','0','--result','Read 2 Dec 2026: three public threads on respite, each already answered by the live guide; position 7.2 and 8.5 unchanged; none qualifies.','--candidates','3','--now','2026-12-02T12:25Z')
 check('an ordinary short --result (positions 7.2, 8.5) is still accepted on the command line', rc==0, str(o)[:80])
 rc,v=run(h,'validate'); rc2,v2=run(h2,'validate'); check('validate ok on both', v.get('ok') and v2.get('ok'), str(v.get('problems'))[:60])
+print('=== J. v4.8.2: after an empty lens the same session may take the next one; a project found ends its discovery')
+j=mk('j_cont',T+'/after',NEW)
+open(j+'/r.txt','w').write(LONG.replace('Chosen (a)','None chosen: (a)'))
+rc,s=run(j,'status','--monitor-hours','12','--now','2026-11-28T08:45Z'); l1=s['project_discovery']['lens']['id']
+run(j,'lock','cse_j1','--now','2026-11-28T08:45Z'); run(j,'start','discover:'+l1,'--now','2026-11-28T08:45Z')
+rc,o=run(j,'project-discover',l1,'--result-file','r.txt','--now','2026-11-28T08:52Z')
+rc2,s=run(j,'status','--run','cse_j1','--monitor-hours','12','--now','2026-11-28T08:53Z'); pd=s['project_discovery']
+check('after an empty lens nothing forces the session on (due false) and it may take the next lens', rc==0 and o.get('ok') and pd['due'] is False and pd.get('may_continue') is True and bool(pd['lens']) and pd['lens']['id']!=l1 and bool(pd['how']) and l1 not in pd['lenses_due'], 'due=%s may_continue=%s next lens=%s hint=%s'%(pd['due'],pd.get('may_continue'),(pd['lens'] or {}).get('id'),str(o.get('now'))[:60]))
+if not pd.get('may_continue'):
+    print('(the other checks of section J need v4.8.2 or later)')
+else:
+    l2=pd['lens']['id']; run(j,'start','discover:'+l2,'--now','2026-11-28T08:53Z')
+    rc,o=run(j,'project-discover',l2,'--result-file','r.txt','--now','2026-11-28T09:04Z')
+    mine=[e for e in state(j)['planner']['project_discovery']['log'] if e['run']=='cse_j1']
+    check('a second empty lens in the same session is accepted', rc==0 and o.get('ok') and o.get('project') is None and len(mine)==2, 'rc=%s recorded by this session=%d'%(rc,len(mine)))
+    rc,o=run(j,'project-discover',l1,'--result-file','r.txt','--now','2026-11-28T09:05Z')
+    check('a lens already examined is still refused (exit 5, cadence)', rc==5 and 'cadence' in (o.get('reason') or ''), (o.get('reason') or '')[:70])
+    rc,s=run(j,'status','--run','cse_j1','--monitor-hours','12','--now','2026-11-28T09:05Z'); l3=s['project_discovery']['lens']['id']
+    run(j,'start','discover:'+l3,'--now','2026-11-28T09:05Z')
+    rc,o=run(j,'project-discover',l3,'--from',T+'/pj.json','--result-file','r.txt','--now','2026-11-28T09:20Z'); pid=o.get('project')
+    check('the third lens finds a project', rc==0 and bool(pid), 'lens=%s project=%s'%(l3,pid))
+    rc,s=run(j,'status','--run','cse_j1','--monitor-hours','12','--now','2026-11-28T09:21Z'); pd=s['project_discovery']
+    l4=pd['lenses_due'][0]
+    rc,o=run(j,'project-discover',l4,'--result-file','r.txt','--now','2026-11-28T09:22Z')
+    check('once a project is found the session cannot go on discovering (exit 5): it develops the project', rc==5 and str(pid) in (o.get('reason') or '') and pd.get('may_continue') is False and pd.get('found_here')==pid and pd['due'] is False, 'found_here=%s may_continue=%s | %s'%(pd.get('found_here'),pd.get('may_continue'),(o.get('reason') or '')[:50]))
+    rc,o=close(j,'2026-11-28T09:23Z','cse_j1')
+    check('and it cannot stop before the project it found has its first step (exit 6)', rc==6, str(o.get('reason') or o)[:70])
+    run(j,'start','project:'+str(pid),'--now','2026-11-28T09:23Z')
+    open(j+'/s.txt','w').write('Routes read on three institutions pages 28 Nov 2026; research/listings-routes.md written; two submissions prepared for the operator in growth.json')
+    rc,o=run(j,'project-step',str(pid),'--run','cse_j1','--result-file','s.txt','--new-evidence','Check the three pages for the listing','--resume-when','2026-12-05T12:00Z','--verdict','waiting','--lane','measure','--now','2026-11-28T09:40Z')
+    rc2,o2=close(j,'2026-11-28T09:41Z','cse_j1'); rec=state(j)['controller']['sessions'][0]
+    check('close accepted; three discoveries in one session record; the chain goes on with the five lenses left', rc==0 and rc2==0 and o2.get('next')=='yes' and len(rec['project_discovery']['recorded'])==3 and len(rec['project_discovery']['lenses_due_left'])==5, 'step rc=%s close rc=%s next=%s recorded=%s left=%s'%(rc,rc2,o2.get('next'),rec['project_discovery']['recorded'],rec['project_discovery']['lenses_due_left']))
+    rc,v=run(j,'validate'); check('validate ok', v.get('ok'), str(v.get('problems'))[:60])
 print('ALL PASS' if ok_all else 'SOME FAILED')

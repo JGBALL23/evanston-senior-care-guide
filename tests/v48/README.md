@@ -39,17 +39,29 @@ Record keeping only, found in the live records below: results were cut at 1,500 
 `--result-file FILE` was added and a rewritten result is refused; the method text asks for dates and no
 clock times.
 
+v4.8.2 (`patch_v482.py`, md5 `28cfb89913de1bbc27f0d36e55b7410b`, commit `6bed9709`, deployed 28 Nov 19:03Z).
+v4.8 allowed one discovery per session. The live record below did not bear that rule out: the six lenses that
+held no project took one to four minutes each, and the rule cost six session starts in seventeen minutes and
+all eight starts the controller allows in an hour. Since v4.8.2 a session may take the next due lens after a
+result of no project. A session that finds a project still stops discovering and develops it. Nothing forces a
+session on: one recorded discovery satisfies the close, as before.
+
 ## 3. Tests on that same state
 
 ```
 git fetch origin ops/operator-state
 sh prepare.sh .                      # snapshots of the commits above into /tmp/escg-v48
-python3 run_tests.py                 # helper v4.8.1 (commit e1768046)
+python3 run_tests.py                 # helper v4.8.2 (commit 6bed9709)
 python3 run_tests.py PATH/loopctl.py # any other version
 ```
 
-`results_v4_8_1.txt`: 45 pass, 0 fail. `results_v4_8.txt`: 39 pass, 6 fail. The 36 checks of sections A to H
-pass on both versions; the six that fail on v4.8 are record-keeping checks of section I, which v4.8.1 corrects.
+| helper | file | pass | fail |
+|---|---|---|---|
+| v4.8.2 | `results_v4_8_2.txt` | 53 | 0 |
+| v4.8.1 | `results_v4_8_1.txt` | 45 | 1 (first check of section J; the rest of J is skipped) |
+| v4.8 | `results_v4_8.txt` | 39 | 7 (six of section I, one of section J) |
+
+The 36 checks of sections A to H pass on all three versions.
 
 A. Fault 1 reproduced with the old helper, corrected with the new one (rest 0, next yes).
 B. Fault 2: discovery is due; a no-work stop is refused; a discovery starts a project; a second one in the same
@@ -61,6 +73,9 @@ E. Capacity: in the last quarter of the reserve no discovery is assigned and the
 capacity returns; the closing session counts at once.
 F. Order and switches. G. Duplicates and a failed project. H. A newer Search Console read reopens its lens.
 I. v4.8.1 record keeping.
+J. v4.8.2: after an empty lens the session may take the next one and is not forced to; a lens already examined
+is refused; once a project is found a further discovery is refused and the session cannot stop before the
+project has its first step; three discoveries appear in one session record and the chain goes on.
 
 ## 4. Live record, 28 Nov 2026 (UTC)
 
@@ -100,6 +115,10 @@ credits.
 
 ## 5. What the live test did not show
 
+- v4.8.1 and v4.8.2 were deployed after the chain had stopped. They are covered by sections I and J of the
+  tests only. All eight lenses were examined on 28 Nov, so the next live discovery comes when a lens reopens:
+  the search lens with the next Search Console read (about 2 Dec), three lenses on 5 Dec, or any lens when a
+  project fails.
 - The stop by the usage reserve was not reached (3.1 hours used; discovery stops at 4.5). It is covered by
   section E of the tests only.
 - The hourly start limit was reached exactly (8 of 8 in the 18:00 hour) and not exceeded. A ninth start would

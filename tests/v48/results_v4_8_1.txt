@@ -54,4 +54,7 @@ PASS a missing result file is an error, not an empty record | {'error': "cannot 
 PASS project-step takes the file too and keeps the step whole | rc=0 kept=3165
 PASS an ordinary short --result (positions 7.2, 8.5) is still accepted on the command line | {'explored': 'needs-test-z', 'avenue': 'needs', 'added': 0, 'minutes': None, 'th
 PASS validate ok on both | []
-ALL PASS
+=== J. v4.8.2: after an empty lens the same session may take the next one; a project found ends its discovery
+FAIL after an empty lens nothing forces the session on (due false) and it may take the next lens | due=False may_continue=None next lens=None hint=recorded: this evidence holds no project today. Do not start
+(the other checks of section J need v4.8.2 or later)
+SOME FAILED
