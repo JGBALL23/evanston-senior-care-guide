@@ -6474,6 +6474,39 @@
    },
    "done_utc": "2026-11-28T17:56Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-222",
+   "task": "Prepare one Facebook post text for the outreach operator for the Medicare Open Enrollment deadline (Monday 7 December 2026): free, unbiased plan-choice help through Illinois SHIP, landing on the live guide /guides/illinois-senior-health-insurance-program/ with a ref tag; proposed as the topic of an existing week-1 slot of the PJ03 calendar before 7 Dec (no extra post, caps unchanged), with Medicare.gov and Illinois Department on Aging sources (Rogers Park-style sources rule) and the standard disclosure, link last.",
+   "workstream": "distribution",
+   "lane": "distribution",
+   "source": "plan",
+   "key": "distribution:oep-dec7-ship-post",
+   "evidence": "Read 2026-11-28: medicare.gov joining-a-plan page ('Open Enrollment Period October 15-December 7': join, drop or switch Medicare Advantage and drug plans); ilaging.illinois.gov/ship.html (SHIP 1-800-252-8966, 711 TRS; page lists 'Medicare Annual Open Enrollment 2026'); live guide illinois-senior-health-insurance-program on main (SHIP is free, 'not affiliated with any insurance company'; points to medicare.gov/plan-compare; no mention of the 7 Dec deadline). drafts research/facebook-four-week-calendar.md (PJ03, 28 Nov): Facebook gave ~18 genuine visitors from 7 posts, more than all other channels; its calendar has no Open Enrollment post. strategy program P3 next_step names the 7 December enrollment deadline.",
+   "expected_tour_acquisition_value": "Evanston and North Shore adult children helping a parent with Medicare reach a live, sourced guide with the assessment and tour path in the one week the deadline makes the topic urgent; measured by genuine visitors on the post's ref tag",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "growth.json ready holds a post_text item (for operator, status ready, not_before_utc, venue slot, tag) whose every fact matches the cited official pages as read today, within the posting cap; nothing posted",
+   "score": 9.0,
+   "status": "done",
+   "found_utc": "2026-11-28T18:22Z",
+   "result": "Post text P-1203-OEP is ready for the outreach operator in growth.json: Medicare Open Enrollment ends Monday 7 Dec 2026; free, unbiased SHIP counseling (1-800-252-8966, 711 TRS); SHIP not affiliated with insurers and does not sell insurance; link last to the live SHIP guide with ref fb-nsh-1203. It takes the topic of the PJ03 calendar's Thu 3 Dec North Shore What's Happening slot (that week already had three Medicare topic-1 posts), so the posting cap is unchanged; usable only until 7 Dec. Every fact checked against medicare.gov and ilaging.illinois.gov as read 28 Nov 2026. Nothing posted.",
+   "sources": [
+    "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan (read 2026-11-28)",
+    "https://ilaging.illinois.gov/ship/aboutship.html (read 2026-11-28)",
+    "https://ilaging.illinois.gov/ship.html (read 2026-11-28)",
+    "drafts research/facebook-four-week-calendar.md"
+   ],
+   "lesson": "Dated deadlines with a live landing page can replace a repeated topic in an existing calendar slot without touching the cap.",
+   "deliverable": {
+    "type": "post_text",
+    "ref": "ops/growth.json ready P-1203-OEP"
+   },
+   "done_utc": "2026-11-28T18:23Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -6484,7 +6517,7 @@
   "picked": "none",
   "why": "Worked: publish plan and publish-ready sweep +0 (all 13 drafts pages already in batch #90 inside package #91); project discovery lens benchmarks: no project. stopped: no-worthwhile-work; resume: 19:28Z planner cooldown and asset-gaps sweep"
  },
- "last_verified_action": "ACQ-220 done 2026-11-28T17:56Z: Independent reader (agent in cse_014eaiSciSmPDNJW5sH6Zuua) checked commit 8cfea0f (recommended additions: supervisor 12-hour training, dementia program disclos…",
+ "last_verified_action": "ACQ-222 done 2026-11-28T18:23Z: Post text P-1203-OEP is ready for the outreach operator in growth.json: Medicare Open Enrollment ends Monday 7 Dec 2026; free, unbiased SHIP counseling (1-800-…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -7205,8 +7238,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScbwrV3He7oNLsZu4e",
-   "utc": "2026-11-28T18:20Z",
-   "since_utc": "2026-11-28T18:20Z"
+   "utc": "2026-11-28T18:23Z",
+   "since_utc": "2026-11-28T18:20Z",
+   "productive_min": 2,
+   "deliverables": [
+    "post_text:ops/growth.json ready P-1203-OEP"
+   ]
   },
   "monitor": {
    "last_utc": "2026-11-28T17:43Z"
@@ -9900,9 +9937,19 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 12,
    "exhausted_max_hours": 96,
-   "exhausted_until_utc": "2026-11-28T20:39Z",
+   "exhausted_until_utc": "",
    "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-11-28T18:22Z",
+     "run": "cse_014eaiScbwrV3He7oNLsZu4e",
+     "key": "channels-oep-dec7-ship-guide-post",
+     "avenue": "channels",
+     "lane": null,
+     "candidates": 2,
+     "added": 1,
+     "result": "Read 28 Nov 2026: medicare.gov joining-a-plan (OEP Oct 15-Dec 7), ilaging.illinois.gov/ship.html (SHIP 1-800-252-8966; OEP 2026 listed), live SHIP guide on main (no deadline mention), drafts research/facebook-four-week-calendar.md (no OEP post; Facebook = top measured channel), growth.json ready and state.json caps. P…"
+    },
     {
      "utc": "2026-11-28T08:17Z",
      "run": "cse_014eaiSatXS1q27vkUDbsXyD",

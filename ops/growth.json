@@ -191,7 +191,8 @@
   "2026-11-22T18:10Z tour engine: no org replies (inbox: Nextdoor digests, app notices); 0 genuine visitors 16:25-17:25Z; P-1120-01 marked shipped, P-1122-01 already ready (now Mon 15:00Z); Morton Grove and Niles senior services already contacted; no action",
   "2026-11-23T00:26Z loop worker: Open Communities email draft (em-1122a) ready for operator, from ACQ-027 ACT; not sent",
   "2026-11-28T00:25Z worker cse_014eaiSeLUyuyJkYCTLw4xJi: PJ03 four-week Facebook calendar (30 Nov-26 Dec, 15 posts, cap-checked) with per-post results and two prepared texts at research/facebook-four-week-calendar.md on drafts c808dca; first slot Mon 30 Nov Rogers Park News (Medicare topic, sources). For the operator to schedule; nothing posted.",
-  "2026-11-28T00:55Z worker cse_014eaiSauSkeGhjrd8SZfMJD: PJ02 tip A (retroactive Medicaid, RoundTable tips route) prepared, status ready, held until the pending-nursing-home guide is live"
+  "2026-11-28T00:55Z worker cse_014eaiSauSkeGhjrd8SZfMJD: PJ02 tip A (retroactive Medicaid, RoundTable tips route) prepared, status ready, held until the pending-nursing-home guide is live",
+  "2026-11-28T18:50Z worker cse_014eaiScbwrV3He7oNLsZu4e: ACQ-222 Open Enrollment (7 Dec) post text ready for the operator as P-1203-OEP, PJ03 slot Thu 3 Dec North Shore What's Happening, landing on the live SHIP guide (fb-nsh-1203); not posted"
  ],
  "ready": [
   {
@@ -287,6 +288,20 @@
    "go_condition": "Send only once https://evanstonseniorcareguide.com/assisted-living-evanston/ shows the section 'If your parent may need memory care in Evanston' (review PR #97 merged and published). Until then hold, even after not_before_utc. This is the single follow-up to E-1118-01 in the same thread; never a second one.",
    "checks": "Gmail Sent to the domain: E-1118-01 (aging@, 18 Nov, no reply) and E-1118-09 (library, same parent domain); no reply or decline in either thread; no other draft for the domain; the City page lists outside non-government resources under Long-term care and dementia (read 28 Nov 2026)",
    "note": "Gmail draft created by the loop worker in the E-1118-01 thread, under 150 words, standard disclosure, link with ?ref=em-1128c to the memory care section; not sent."
+  },
+  {
+   "type": "post_text",
+   "action_id": "P-1203-OEP",
+   "for": "operator",
+   "status": "ready",
+   "venue": "group:311248470375848 Chicago North Shore What's Happening! (PJ03 calendar slot Thu 3 Dec, topic changed from 1 Medicare to the Open Enrollment deadline; no extra post)",
+   "not_before_utc": "2026-12-03T15:08Z",
+   "not_after_utc": "2026-12-07T23:00Z",
+   "tag": "fb-nsh-1203",
+   "hook": "dated deadline (Open Enrollment ends Mon 7 Dec 2026) plus free SHIP help; landing on the live SHIP guide",
+   "source": "ACQ-222 (ESCG worker cse_014eaiScbwrV3He7oNLsZu4e, 28 Nov 2026)",
+   "text": "Medicare Open Enrollment ends Monday, December 7. If you are helping a parent on the North Shore compare Medicare Advantage or drug plans before then, Illinois has free, unbiased one-on-one help: the Senior Health Insurance Program (SHIP) at the Illinois Department on Aging, 1-800-252-8966 (711 TRS). SHIP is not affiliated with any insurance company, and its counselors do not sell or solicit any type of insurance. I wrote a short guide on what a SHIP counselor can do and how to use Medicare's own plan-comparison tool alongside it.\n\nSources: Medicare.gov, joining a plan (Open Enrollment October 15 to December 7): https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan\nIllinois Department on Aging, About SHIP: https://ilaging.illinois.gov/ship/aboutship.html\n\nDisclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.\n\nhttps://evanstonseniorcareguide.com/guides/illinois-senior-health-insurance-program/?ref=fb-nsh-1203",
+   "checks": "Read 28 Nov 2026: medicare.gov joining-a-plan lists 'Open Enrollment Period October 15-December 7'; 7 Dec 2026 is a Monday; ilaging.illinois.gov/ship/aboutship.html: 'SHIP is not affiliated with any insurance company. SHIP counselors do not sell or solicit any type of insurance.'; ilaging.illinois.gov/ship.html: 1-800-252-8966, 711 TRS; landing URL with tag returns 200 and the live guide describes SHIP and medicare.gov/plan-compare. North Shore named in the first two sentences; disclosure before the link; link last with nothing after it (OP1). Caps: replaces the topic of an existing slot, so posts per day and per 7 days are unchanged; the group's next allowed time (3 Dec 15:08Z) is kept. If the slot moves, any group whose 7-day gap allows a post before 7 Dec; after 7 Dec do not use (the deadline has passed). Re-read the group's rules on the day."
   }
  ]
 }
