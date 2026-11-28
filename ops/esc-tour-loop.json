@@ -6659,10 +6659,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-11-28T18:44Z",
-  "event": "Make controller: completion of cse_014eaiSbz1sUgspSr42yV17R",
-  "picked": "ACQ-222 done, ACQ-223 done, ACQ-224 done, ACQ-225 done, ACQ-226 done, ACQ-227 done",
-  "why": "Worked: GUIDE dementia guide built, reviewed, corrected, verified and ported to batch #90; 7 Dec enrollment post text ready for the operator; stopped: no-worthwhile-work; resume: planner and asset-gaps sweep 19:28Z"
+  "utc": "2026-11-28T18:49Z",
+  "event": "Make controller: completion of cse_014eaiScbwrV3He7oNLsZu4e",
+  "picked": "none ready",
+  "why": "Worked: backlog discovery, 4 avenues (search, quality, needs, channels), 0 new tasks; stopped: no-worthwhile-work; resume: 19:28Z planner and asset-gaps sweep"
  },
  "last_verified_action": "ACQ-227 done 2026-11-28T18:44Z: Ported medicare-guide-model-dementia-care into the open publish batch #90 (branch claude/publish-batch-20261125-1, commit 40012b3), RELATED entry plus inbound …",
  "last_stop": {
@@ -6743,7 +6743,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "Next: backlog discovery (fallback avenues) for the next session; 19:28Z planner cooldown ends and sweep asset-gaps is due; 29 Nov 05:00Z package cut, 06:00Z PJ07 step. Waiting on Joseph: merge of package #91 (unblocks PJ01, PJ02, PJ04, PJ06 measurement and ACQ-012/017/102), ACQ-212 irs.gov host.",
+ "next_discovery": "Next: 19:28Z planner cooldown ends (build lane) and sweep asset-gaps is due; 29 Nov 05:00Z package cut, 06:00Z PJ07 step. Backlog discovery rests 12 h after 4 empty avenues. Waiting on Joseph: merge of package #91 (unblocks PJ01, PJ02, PJ04, PJ06 measurement and ACQ-012/017/102/164/221), ACQ-212 irs.gov host; ACQ-118 blocked by ilga.gov.",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -7384,15 +7384,83 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeLrZ8RcaF3AZEJ9dZ",
-   "utc": "2026-11-28T18:48Z",
-   "since_utc": "2026-11-28T18:45Z",
-   "productive_min": 3
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-11-28T17:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeLrZ8RcaF3AZEJ9dZ",
+    "start_utc": "2026-11-28T18:45Z",
+    "end_utc": "2026-11-28T18:49Z",
+    "launch": "completion of cse_014eaiScbwrV3He7oNLsZu4e",
+    "outcome": "Worked: backlog discovery, 4 avenues (search, quality, needs, channels), 0 new tasks; stopped: no-worthwhile-work; resume: 19:28Z planner and asset-gaps sweep",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none ready",
+    "next": "no",
+    "wake_minutes": 30,
+    "next_due_utc": "2026-11-28T19:28Z",
+    "plan_due": false,
+    "saturated": [
+     "demand"
+    ],
+    "budget_used_hours_24h": 3.1,
+    "budget_used_hours_7d": 9.6,
+    "productive_min": 4,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready queue empty; package cut done today (next 29 Nov 05:00Z); frontier none open; projects none due (PJ07 29 Nov 06:00Z); plan not due (build cooling to 19:28Z, publish to 29 Nov 06:18Z, search to 29 Nov 06:47Z, demand saturated); sweep none due (asset-gaps 19:28Z; demand-questions and draft-review wait on Joseph); fallback: search:benefit-access-program-results +0 (live guide matches ilaging source; no query evidence), quality:medicaid-ltc-personal-needs-allowance-figure +0 ($60 PNA already in #91/#95), needs:dementia-wandering-illinois +0 (no allowed-host source, no dated family question), channels:chicago-border-ward-senior-resource-pages +0 (already dropped in ACQ-031); ACQ-118 still …",
+    "resume_when": "2026-11-28T19:28Z planner cooldown ends and sweep asset-gaps is due; or Joseph merges package #91",
+    "sweep_due_left": [],
+    "sessions_24h": 19,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 4,
+     "avenue_classes": [
+      "channels",
+      "needs",
+      "quality",
+      "search"
+     ],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-11-28T18:49Z",
+      "run": "cse_014eaiSeLrZ8RcaF3AZEJ9dZ",
+      "explorations": 4,
+      "avenue_classes": [
+       "channels",
+       "needs",
+       "quality",
+       "search"
+      ],
+      "tasks_added": 0,
+      "skipped": null,
+      "rest_hours": 12
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScbwrV3He7oNLsZu4e",
     "start_utc": "2026-11-28T18:20Z",
@@ -9499,8 +9567,8 @@
    }
   ],
   "next": {
-   "written_utc": "2026-11-28T18:44Z",
-   "eligible_now": 1,
+   "written_utc": "2026-11-28T18:49Z",
+   "eligible_now": 0,
    "next_due": [
     {
      "utc": "2026-11-28T19:28Z",
@@ -9562,7 +9630,7 @@
    "note": "Cut twice on 25 Nov by the supervising chat; re-cut 26 Nov 06:31Z by the ESCG worker (cse_014eaiSe8SBqppdHD1M3fw41): #90 now 10 guides (40e9da0), #92 added; #89 through c964f99 by 06:47Z (6876bfd, 64feb14, c964f99 verified by independent readers in the same session). 26 Nov 10:03Z, supervising chat: one housekeeping commit 2d84762 on the package branch (the temporary file .cite-count of check-citations.sh, committed by accident in #89's d7724d0, removed and added to .gitignore; no page, test or script changes; rebuild clean and all eleven suites pass on 2d84762). #89 itself is unchanged at c964f99. 27 Nov 06:29Z re-cut by the ESCG worker (cse_014eaiSeY3WV1Qzjy2ZNkkuN, ACQ-169): #89's verified commits 99cc346..9d57bf0 merged (a523b5e); rebuild clean, all eleven suites pass; title and body rewritten (number unchanged). 27 Nov 2026-11-27T09:48Z second cut by the supervising chat (the worker had finished them after its 06:29Z cut and left them for the 28 Nov package, although the window was open): #90's eleventh guide (eea57b7, holiday visits), #89's commit 166f2d1 and #93 (Medicare plan choice before 7 Dec) merged (eca3b23). #93 collided with the batch in build-guides.py only where both add entries at the end of SRC; both sets kept unchanged. Rebuild clean, all eleven suites pass, the three touched pages compared with their verified branches; title and body rewritten (number unchanged). 28 Nov 2026-11-28T05:16Z cut by the ESCG worker (cse_014eaiSerKbhFgkHuQX9sSV1, ACQ-211): #90 head 4815ca1 (12th guide home-care-or-assisted-living-illinois; Medicaid-pending update), #89 to head faf855a (FIDE SNP, verified), #94 (sourcing page), #95 (Medicaid LTC 2027 retro), #96 (Medicare page PJ01, verified) merged (2b9e9cf). Two SOURCES-LIST UNIONs in SRC (#90, #96); #94 conflicted in _dist only, rebuilt. Rebuild clean, all eleven suites pass, touched pages compared with their branches; title and body rewritten (number unchanged).",
    "owner_actions": []
   },
-  "next_discovery": "Next: planner cooldown and asset-gaps sweep at 19:28Z, search-presence sweep 29 Nov 00:50Z, daily package 29 Nov 05:00Z (it carries batch #90, now 14 guides with the new GUIDE dementia page), PJ07 step 29 Nov 06:00Z. Waiting on Joseph: package #91 merge, ACQ-212 (irs.gov host), demand-questions and draft-review lanes.",
+  "next_discovery": "Next: 19:28Z planner cooldown ends (build lane) and sweep asset-gaps is due; 29 Nov 05:00Z package cut, 06:00Z PJ07 step. Backlog discovery rests 12 h after 4 empty avenues. Waiting on Joseph: merge of package #91 (unblocks PJ01, PJ02, PJ04, PJ06 measurement and ACQ-012/017/102/164/221), ACQ-212 irs.gov host; ACQ-118 blocked by ilga.gov.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -10158,9 +10226,19 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 12,
    "exhausted_max_hours": 96,
-   "exhausted_until_utc": "",
-   "empty_streak": 0,
+   "exhausted_until_utc": "2026-11-29T06:49Z",
+   "empty_streak": 1,
    "log": [
+    {
+     "utc": "2026-11-28T18:49Z",
+     "run": "cse_014eaiSeLrZ8RcaF3AZEJ9dZ",
+     "key": "channels-chicago-border-ward-senior-resource-pages",
+     "avenue": "channels",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "Checked 28 Nov 2026 (session from 18:45Z): idea from today's BAP search results (a Chicago ward's senior-resources page links state programs). The loop file already holds this class: ACQ-031 examined the 49th and 46th Ward pages and dropped them; no new evidence (no ward page found listing outside guide websites), so …"
+    },
     {
      "utc": "2026-11-28T18:48Z",
      "run": "cse_014eaiSeLrZ8RcaF3AZEJ9dZ",
@@ -10757,17 +10835,18 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after an empty conclusion discovery rests 12 hours, doubling to 96.",
    "last_conclusion": {
-    "utc": "2026-11-28T18:44Z",
-    "run": "cse_014eaiScbwrV3He7oNLsZu4e",
-    "explorations": 3,
+    "utc": "2026-11-28T18:49Z",
+    "run": "cse_014eaiSeLrZ8RcaF3AZEJ9dZ",
+    "explorations": 4,
     "avenue_classes": [
      "channels",
      "needs",
-     "quality"
+     "quality",
+     "search"
     ],
-    "tasks_added": 2,
+    "tasks_added": 0,
     "skipped": null,
-    "rest_hours": 0
+    "rest_hours": 12
    }
   },
   "package": {
