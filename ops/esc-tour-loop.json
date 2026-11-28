@@ -207,6 +207,25 @@
    "found_utc": "2026-11-28T08:14Z",
    "not_before_utc": "2026-12-08T15:00Z",
    "not_before": "Data: HFS 2027 SLP room-and-board notice (last year issued 26 Nov) and the 2027 Extra Help cap on medicare.gov/medicare-savings-programs; neither posted on 28 Nov 2026. Same December window as ACQ-043."
+  },
+  {
+   "id": "ACQ-232",
+   "task": "Publish batch: port medicare-guide-model-dementia-care (packet publish-ready after corrections, corrections verified 28 Nov; drafts b003d89) into a new publish batch from main",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "plan",
+   "key": "publish:batch-20261128-1",
+   "evidence": "ops/reviews/medicare-guide-model-dementia-care.md: counts line, 'Verdict: publish-ready after corrections', Corrections verified 2026-11-28 (72320a1, b003d89); drafts head b003d89; not on main 86b8b6a; no open publish batch (#90 merged in #91 on 28 Nov)",
+   "expected_tour_acquisition_value": "a live guide for families of a parent with dementia asking whether Medicare helps with dementia care and respite, a decision-stage need on the memory care path to a tour",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "one review pull request 'Publish batch: 1 guides' against main with the build, every suite and the quotation checker passing; controller/package/batch set",
+   "score": 7.5,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-11-28T22:16Z"
   }
  ],
  "completed": [
@@ -7525,7 +7544,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScZMLLVQZNL95EFCjS",
-   "utc": "2026-11-28T22:14Z",
+   "utc": "2026-11-28T22:16Z",
    "since_utc": "2026-11-28T21:57Z",
    "productive_min": 9,
    "deliverables": [
@@ -7537,7 +7556,11 @@
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
     "pr:#100"
-   ]
+   ],
+   "current": {
+    "what": "ACQ-232",
+    "since_utc": "2026-11-28T22:16Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-11-28T17:43Z"
@@ -9910,8 +9933,8 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-11-28T18:18Z",
-    "last_plan_result": "28 Nov 18:20Z: drafts head 64665a7 (last change 08:29Z) vs batch #90 head effa23b vs main: 13 worker pages not on main, all 13 in #90; GUIDES dicts identical except desc/title shortened at port (8 pages, same as the 06:46Z result); moving-parent packet publish-ready with corrections verified and po…",
+    "last_planned_utc": "2026-11-28T22:16Z",
+    "last_plan_result": "Drafts holds one guide whose packet qualifies and that is not on main 86b8b6a or in an open publish pull request: medicare-guide-model-dementia-care (ops/reviews/medicare-guide-model-dementia-care.md, publish-ready after corrections, Corrections verified 2026-11-28 for 72320a1 and b003d89, the draf…",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request"
    },
@@ -9963,9 +9986,9 @@
      99
     ],
     "owner_open": 1,
-    "cooldown_until_utc": "",
-    "last_planned_utc": "2026-11-26T06:34Z",
-    "last_plan_result": "26 Nov 06:3xZ crawl: all 36 sitemap URLs 200 under 3 s; robots.txt 200; 202 distinct hrefs, every internal path 200; outbound links 200 except truleeevanston.com and presbyterianliving.org (403 to scripts; WebFetch shows the Westminster Place contact page loads); ilga.gov unreachable from this envi…"
+    "cooldown_until_utc": "2026-12-01T22:16Z",
+    "last_planned_utc": "2026-11-28T22:16Z",
+    "last_plan_result": "Crawl of the live site on 28 Nov 2026 after package #91 went live (main 86b8b6a): sitemap.xml 49 URLs, all HTTP 200, and identical to main's _dist sitemap; robots.txt allows all but /t/ and names the sitemap; 56 distinct internal hrefs and srcs across all 49 pages, all 200; 46 guide pages live, mat…"
    },
    {
     "id": "conversion",
@@ -10124,6 +10147,8 @@
    }
   ],
   "log": [
+   "2026-11-28T22:16Z publish +1: Drafts holds one guide whose packet qualifies and that is not on main 86b8b6a or in an open publish pull request: medicare-guide-model-dementia-care (ops/revie…",
+   "2026-11-28T22:16Z technical +0: Crawl of the live site on 28 Nov 2026 after package #91 went live (main 86b8b6a): sitemap.xml 49 URLs, all HTTP 200, and identical to main's _dist sitemap; rob…",
    "2026-11-28T19:28Z build +0: 28 Nov 2026 pass: evidence the lane names, read in this session. Search Console: the newest read is still Make's 25 Nov 2026 read (period 26 Oct-22 Nov), alrea…",
    "2026-11-28T18:18Z publish +0: 28 Nov 18:20Z: drafts head 64665a7 (last change 08:29Z) vs batch #90 head effa23b vs main: 13 worker pages not on main, all 13 in #90; GUIDES dicts identical e…",
    "2026-11-28T07:28Z build +0: 28 Nov 07:3xZ: evidence unchanged since the 27 Nov 19:33Z pass. Make GSC read is still 25 Nov 20:35Z (recorded); every query with >=3 impressions maps to a liv…",
@@ -10161,9 +10186,7 @@
    "2026-11-24T06:34Z demand +1: Caregiver-forum questions rechecked against guide index and DEMAND.md: unsafe hospital discharge home (2018-2024) and assisted-living level-of-care rate change…",
    "2026-11-24T06:28Z build +1: Rechecked public family questions against guide index (main 32, drafts 37) and DEMAND.md (Open empty): Medicaid-pending period at nursing-home admission has 4 …",
    "2026-11-23T17:41Z publish +0: ops/reviews/ is empty: no draft has a publish-ready packet, so no publish package can be prepared yet. Draft-review sweep runs next for the 4 reviewable drafts.",
-   "2026-11-23T17:41Z build +0: Looked for decision-stage needs with recorded evidence (public family questions, Search Console, search presence 0/18, competitor gaps) not covered on main or …",
-   "2026-11-23T06:28Z demand +0: 2026-11-23 second pass: the two qualifying topics from this session's first pass are now in DEMAND.md Open (8888a72, 5fb913b); remaining candidates from the sa…",
-   "2026-11-23T06:28Z partnerships +0: 2026-11-23: no referral_partnerships map item has verdict ACT (R1 waiting, R8 waiting, the rest dropped); R1 class closed to new emails; one email draft alread…"
+   "2026-11-23T17:41Z build +0: Looked for decision-stage needs with recorded evidence (public family questions, Search Console, search presence 0/18, competitor gaps) not covered on main or …"
   ],
   "budget_hours_per_day": 8,
   "budget_hours_per_week": 40,
