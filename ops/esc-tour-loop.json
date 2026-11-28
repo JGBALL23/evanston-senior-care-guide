@@ -35,20 +35,23 @@
   {
    "id": "ACQ-007",
    "priority": 2,
-   "status": "waiting_on_owner",
+   "status": "waiting_on_data",
    "workstream": "conversion",
    "task": "Give families who open the free tour checklist PDF a disclosed route to the Westminster Place tour request; today the PDF is a dead end for the tour step.",
    "evidence": "Operator metrics 16-17 Nov: 3 of 4 genuine Facebook-origin visitors opened the checklist PDF; 0 started the assessment or reached the tour form. The PDF (main, _dist/downloads/senior-living-tour-checklist.pdf, checked 2026-11-20) has exactly 3 link annotations: the homepage, Medicare Care Compare and IDPH assisted living. None goes to /?tour=form#plan-visit, and nothing printed mentions a tour request, while every guide and the homepage put a disclosed 'Ask about a tour here' line beside the same download. On a phone the PDF opens full-screen, so the most engaged visitors end on a page with no tour step. Sample is tiny; this is a structural gap, not a measured effect.",
    "why_blocked": "The PDF is owner-approved (check-guides.js 'owner-approved PDF, 2026-11-11') and tools/test_checklist_pdf.py enforces exactly three links with no query string or fragment. There is no HTML source in the repo (Chromium/Skia output), so a visible line means regenerating or editing the page content. Changing an owner-locked asset needs Joseph's yes.",
    "proposal_for_owner": "Approve one added printed line under the footer disclosure, e.g. 'Touring Westminster Place in Evanston, where the author works? Ask at evanstonseniorcareguide.com', linked to https://evanstonseniorcareguide.com/?tour=form#plan-visit, and relax the test to allow that one link. Then this loop opens a tested review PR (one page, < 200 KB, other links unchanged).",
    "expected_tour_acquisition_value": "Medium: the checklist is the most-used action by genuine visitors so far and is the asset referral partners (Skokie, Niles proposals) are offered; it is also printed and carried on tours.",
-   "executor": "Joseph (decision), then this loop (review PR)",
+   "executor": "this loop",
    "done_when": "PR #86 merged and deployed; then compare tour-form views before and after",
    "found_utc": "2026-11-20T02:45Z",
    "owner_answer": {
     "utc": "2026-11-22T21:24Z",
     "text": "Joseph approved a review-only change on 22 Nov; his chat session opened review PR #86 (branch claude/checklist-pdf-tour-line), tested, not merged. Never open another PR for it and never queue it for the loop."
-   }
+   },
+   "not_before_utc": "2026-12-05T15:00Z",
+   "waiting_for": "a week of tour-form views after the deploy of 28 Nov 21:30Z",
+   "note": "2026-11-28T21:55Z supervisor: #86 is merged and deployed (package #91, live 28 Nov 21:30Z). What is left is the comparison of tour-form views before and after."
   },
   {
    "id": "ACQ-012",
@@ -60,22 +63,25 @@
    "expected_tour_acquisition_value": "Tells whether local tour-intent search is a reachable channel before investing in any local page (owner rule: no new guides without demand).",
    "executor": "this loop with the operator's Search Console export (bundle with ACQ-005)",
    "done_when": "With >=14 days of post-merge data: record numbers; if local queries appear at position <=20, propose the next on-page step; if none, record no-change and do not build local pages.",
-   "not_before_utc": null,
+   "not_before_utc": "2026-12-12T15:00Z",
    "note_2026_11_22": "PR #83 adds /assisted-living-evanston/ (merged 21 Nov, not deployed at 22 Nov). Read Search Console per page (homepage vs /assisted-living-evanston/), not as one before/after; baseline for the new page starts at its deploy date.",
    "not_before": "PR #81 merged and deployed, then 14 days of Search Console data after that deploy",
-   "note_2026_11_26": "Search Console read 25 Nov 20:35Z is here but #81 is still open (clean, in package #91); the task measures after the merge, so it waits on that event instead of a date (avoids empty postponements)."
+   "note_2026_11_26": "Search Console read 25 Nov 20:35Z is here but #81 is still open (clean, in package #91); the task measures after the merge, so it waits on that event instead of a date (avoids empty postponements).",
+   "waiting_for": "14 days of Search Console data after the deploy of 28 Nov 21:30Z (#81 is merged and live)"
   },
   {
    "id": "ACQ-017",
    "priority": 2,
-   "status": "waiting_on_data",
+   "status": "ready",
    "workstream": "search_acquisition",
    "task": "After PR #85 is merged and deployed: confirm on production that the four guides link to /assisted-living-evanston/ (and no others), then fold the page's impressions/queries into the ACQ-012 Search Console read, noting the internal-link date as a second baseline marker.",
    "evidence": "ACQ-016; page live 2026-11-22 with homepage as the only internal link.",
    "expected_tour_acquisition_value": "Tells whether the local page is getting indexed/impressions; if it stays at 0 impressions after ~14 days with links, the bottleneck is indexing/authority (owner indexing request, local citations) rather than on-page content.",
    "executor": "this loop with the operator's Search Console export",
    "done_when": "Production link check recorded PASS/FAIL; impressions for the page recorded with ACQ-012.",
-   "not_before": "PR #85 deployed (production guide HTML contains /assisted-living-evanston/)"
+   "not_before": "PR #85 deployed (production guide HTML contains /assisted-living-evanston/)",
+   "waiting_for": null,
+   "note": "2026-11-28T21:55Z supervisor: released. #85 is merged and deployed (package #91, live 28 Nov 21:30Z): do the production link check now; the impressions are recorded with ACQ-012."
   },
   {
    "id": "ACQ-030",
@@ -139,7 +145,7 @@
    "source": "followup",
    "key": "serp-title:illinois-nursing-home-preadmission-screening",
    "priority": 2,
-   "status": "waiting_on_data",
+   "status": "ready",
    "not_before": "PR #89 merged (its reviewed-date change sits directly above this guide's title)",
    "evidence": "Make Search Console read 25 Nov 20:35Z: 42 impressions, 0 clicks, position 8.5; removed from #92 on 26 Nov to keep #89 and #92 mergeable",
    "expected_tour_acquisition_value": "page-one snippet that answers the question can earn clicks from families facing a nursing home admission",
@@ -148,7 +154,9 @@
    "effort": 1,
    "executor": "worker (research and preparation only)",
    "done_when": "review PR opened with the checks passing (also re-date illinois-medicaid-estate-recovery to the day its b73f29c corrections were verified, with listed 2026-10-24, once #89 and #92 are both merged), or a no-change verdict with the newest Search Console numbers",
-   "found_utc": "2026-11-26T00:49Z"
+   "found_utc": "2026-11-26T00:49Z",
+   "waiting_for": null,
+   "note": "2026-11-28T21:55Z supervisor: released. #89 is merged (inside package #91) and live since 28 Nov 21:30Z."
   },
   {
    "id": "ACQ-118",
@@ -186,11 +194,11 @@
    "effort": 1,
    "executor": "worker (research and preparation only)",
    "done_when": "card corrected in a review pull request with checks passing and a verify-live task",
-   "status": "waiting_on_data",
+   "status": "ready",
    "found_utc": "2026-11-26T17:55Z",
-   "waiting_for": "PR #91 (or #90) merged, so that a card change no longer collides with the open publish batch in the built /guides/ index",
-   "not_before_utc": "2026-11-29T06:45Z",
-   "note": "2026-11-27T06:30Z cse_014eaiSeY3WV1Qzjy2ZNkkuN: postponement 1: #91 and #90 still open (checked 06:27Z), so the card change would still collide with the publish batch. 2026-11-28T06:43Z cse_014eaiScD9A2D9TRc6UYLPwd: postponement 2: #91, #90 still open (gh api 06:43Z, mergeable clean)."
+   "waiting_for": null,
+   "not_before_utc": null,
+   "note": "2026-11-28T21:55Z supervisor: released. Package #91 (with #90's first 13 guides) was merged at 21:16Z and has been live since 21:30Z on 28 Nov, so the card change no longer collides with an open batch."
   },
   {
    "id": "ACQ-201",
@@ -270,11 +278,12 @@
    "executor": "worker (research and preparation only)",
    "done_when": "review pull request against main with the added sentences and their Medicare.gov source sentence in its body, all suites pass, verify-live task finished by an independent reader; or the verdict that #91 or a later change already says it",
    "priority": 2,
-   "status": "waiting_on_data",
-   "waiting_for": "package #91 merged (the plan-choice section is pending there; the procedure forbids a second change to an element pending in the package). If #91 is still open on 15 Dec 2026, put the addition to the next package as a commit on #93's branch only if the procedure then allows it; otherwise name the 1 January timing in the package line.",
-   "not_before_utc": "2026-11-29T06:45Z",
+   "status": "ready",
+   "waiting_for": null,
+   "not_before_utc": null,
    "score": 6.0,
-   "found_utc": "2026-11-28T18:12Z"
+   "found_utc": "2026-11-28T18:12Z",
+   "note": "2026-11-28T21:55Z supervisor: released. Package #91 is merged and live since 28 Nov 21:30Z; the plan-choice section is on main now. Build the review pull request against main."
   }
  ],
  "completed": [
@@ -6699,7 +6708,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 28 Nov (one merge, about 25 minutes to skim): merge #91. It holds 13 new guides (new since yesterday: home care or assisted living in Illinois, costs and who pays; and, added this morning, moving a parent to Illinois from another state), corrections to 22 live guides, the Medicare guide reworked for what people search (#96: a plain $0 answer, what Medicare still pays in assisted living, four question sections; the page has 781 of the site's 1,242 search impressions and 0 clicks), its plan-choice section before Open Enrollment closes on 7 December (#93), the 2027 Medicaid retroactive-coverage change (#95), a page on how the guides are sourced and checked (#94) and search-title, link and tour-path changes, tested together: the rebuild changes nothing and all eleven test suites pass. Two items touch things you reserved and are quoted at the top of the pull request: #86 adds the tour line you asked for on 22 Nov to the checklist PDF ('Want a tour of Westminster Place, where the author works? Ask online.'), and #84 with #79 keep a visitor's arrival channel through the tour click (no new data). Offered since 25 Nov; every day it waits, the new guides, the corrections and the 7 December section stay off the live site. After the merge nothing else is needed: it is published automatically within about an hour and one notification tells you it is live, or why it is not. To leave something out: 'package without #<n>'.",
+  "PACKAGE 28 Nov: nothing for you to do. On your word of 28 Nov (\"I want you to deploy, publish, and do everything\") the supervising session merged #91 at 21:16Z after every check passed; it has been live since 21:30Z (13 new guides, the corrections to 22 guides, the Medicare page, the sourcing page, the tour-path changes). From now on each checked package is merged the same way.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec); two optional calls to offices that publish no email address: New Trier Township social services 847-446-8202 and Village of Northbrook 847-272-5050 about its Senior Housing Resources directory.",
   "FOR THE OPERATOR (nothing for you to do): an indexing request for /assisted-living-evanston/ in Search Console once #91 is live."
  ],
@@ -9739,7 +9748,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [],
-    "owner_open": 10,
+    "owner_open": 1,
     "cooldown_until_utc": "2026-11-29T07:28Z",
     "last_planned_utc": "2026-11-28T19:28Z",
     "last_plan_result": "28 Nov 2026 pass: evidence the lane names, read in this session. Search Console: the newest read is still Make's 25 Nov 2026 read (period 26 Oct-22 Nov), already recorded; no new read. Every query with 3 or more impressions maps to a live page: the Medicare/assisted-living and Medicare/nursing-home…",
@@ -9755,11 +9764,9 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 3,
     "plan_cooldown_hours": 12,
-    "open_prs": [
-     91
-    ],
-    "owner_open": 1,
-    "cooldown_until_utc": "2026-11-29T06:18Z",
+    "open_prs": [],
+    "owner_open": 0,
+    "cooldown_until_utc": "",
     "last_planned_utc": "2026-11-28T18:18Z",
     "last_plan_result": "28 Nov 18:20Z: drafts head 64665a7 (last change 08:29Z) vs batch #90 head effa23b vs main: 13 worker pages not on main, all 13 in #90; GUIDES dicts identical except desc/title shortened at port (8 pages, same as the 06:46Z result); moving-parent packet publish-ready with corrections verified and po…",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
@@ -9791,17 +9798,10 @@
     "owner_wip_limit": 3,
     "plan_cooldown_hours": 48,
     "open_prs": [
-     81,
-     85,
-     92,
-     93,
-     94,
-     95,
-     96,
      97
     ],
-    "owner_open": 8,
-    "cooldown_until_utc": "2026-11-29T06:47Z",
+    "owner_open": 1,
+    "cooldown_until_utc": "",
     "last_planned_utc": "2026-11-27T06:47Z",
     "last_plan_result": "Search Console read 25 Nov (pages and queries in the 27 Nov payload, same read): Medicare page 781 imp pos 32.5 -> new section PR #93 (frontier F02) and title/body corrections already in #89; estate recovery pos 7.2 -> #92; preadmission screening 42 imp pos 8.5 0 clicks -> already queued as ACQ-102…"
    },
@@ -9814,11 +9814,9 @@
     "outcome": "pages that load, get crawled and keep visitors",
     "owner_wip_limit": 2,
     "plan_cooldown_hours": 72,
-    "open_prs": [
-     89
-    ],
-    "owner_open": 1,
-    "cooldown_until_utc": "2026-11-29T06:34Z",
+    "open_prs": [],
+    "owner_open": 0,
+    "cooldown_until_utc": "",
     "last_planned_utc": "2026-11-26T06:34Z",
     "last_plan_result": "26 Nov 06:3xZ crawl: all 36 sitemap URLs 200 under 3 s; robots.txt 200; 202 distinct hrefs, every internal path 200; outbound links 200 except truleeevanston.com and presbyterianliving.org (403 to scripts; WebFetch shows the Westminster Place contact page loads); ilga.gov unreachable from this envi…"
    },
@@ -9831,14 +9829,8 @@
     "outcome": "tour-form views and tour requests",
     "owner_wip_limit": 3,
     "plan_cooldown_hours": 72,
-    "open_prs": [
-     86,
-     84,
-     80,
-     79,
-     78
-    ],
-    "owner_open": 5,
+    "open_prs": [],
+    "owner_open": 0,
     "cooldown_until_utc": "2026-11-30T07:06Z",
     "last_planned_utc": "2026-11-27T07:06Z",
     "last_plan_result": "Tour-path beacons now readable (F03): 0 assessment starts, 0 tour-form views in the last 24 h; conversion changes wait until 30 genuine visitors reach a step (procedure Handoffs); tour-path PRs #78, #79, #84, #86 already in package #91. Nothing passes."
