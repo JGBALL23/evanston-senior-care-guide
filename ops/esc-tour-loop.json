@@ -7385,8 +7385,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeWU15meHLhDdMuywA",
-   "utc": "2026-11-28T19:27Z",
-   "since_utc": "2026-11-28T19:27Z"
+   "utc": "2026-11-28T19:28Z",
+   "since_utc": "2026-11-28T19:27Z",
+   "productive_min": 0
   },
   "monitor": {
    "last_utc": "2026-11-28T17:43Z"
@@ -9684,9 +9685,9 @@
     "plan_cooldown_hours": 12,
     "open_prs": [],
     "owner_open": 10,
-    "cooldown_until_utc": "2026-11-28T19:28Z",
-    "last_planned_utc": "2026-11-28T07:28Z",
-    "last_plan_result": "28 Nov 07:3xZ: evidence unchanged since the 27 Nov 19:33Z pass. Make GSC read is still 25 Nov 20:35Z (recorded); every query with >=3 impressions maps to a live or drafts page (Medicare/assisted-living cluster -> does-medicare-pay-for-senior-care, PJ01 waiting on #96; VA caregiver, advance directiv…",
+    "cooldown_until_utc": "2026-11-29T07:28Z",
+    "last_planned_utc": "2026-11-28T19:28Z",
+    "last_plan_result": "28 Nov 2026 pass: evidence the lane names, read in this session. Search Console: the newest read is still Make's 25 Nov 2026 read (period 26 Oct-22 Nov), already recorded; no new read. Every query with 3 or more impressions maps to a live page: the Medicare/assisted-living and Medicare/nursing-home…",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count."
    },
    {
@@ -9929,6 +9930,7 @@
    }
   ],
   "log": [
+   "2026-11-28T19:28Z build +0: 28 Nov 2026 pass: evidence the lane names, read in this session. Search Console: the newest read is still Make's 25 Nov 2026 read (period 26 Oct-22 Nov), alrea…",
    "2026-11-28T18:18Z publish +0: 28 Nov 18:20Z: drafts head 64665a7 (last change 08:29Z) vs batch #90 head effa23b vs main: 13 worker pages not on main, all 13 in #90; GUIDES dicts identical e…",
    "2026-11-28T07:28Z build +0: 28 Nov 07:3xZ: evidence unchanged since the 27 Nov 19:33Z pass. Make GSC read is still 25 Nov 20:35Z (recorded); every query with >=3 impressions maps to a liv…",
    "2026-11-28T06:46Z publish +0: Same evidence as the publish-ready sweep 28 Nov 07:10Z: every qualifying drafts page is in batch #90 and unchanged since port; batch and package #91 clean and …",
@@ -9967,8 +9969,7 @@
    "2026-11-23T17:41Z publish +0: ops/reviews/ is empty: no draft has a publish-ready packet, so no publish package can be prepared yet. Draft-review sweep runs next for the 4 reviewable drafts.",
    "2026-11-23T17:41Z build +0: Looked for decision-stage needs with recorded evidence (public family questions, Search Console, search presence 0/18, competitor gaps) not covered on main or …",
    "2026-11-23T06:28Z demand +0: 2026-11-23 second pass: the two qualifying topics from this session's first pass are now in DEMAND.md Open (8888a72, 5fb913b); remaining candidates from the sa…",
-   "2026-11-23T06:28Z partnerships +0: 2026-11-23: no referral_partnerships map item has verdict ACT (R1 waiting, R8 waiting, the rest dropped); R1 class closed to new emails; one email draft alread…",
-   "2026-11-23T06:28Z distribution +0: 2026-11-23: all distribution map items already have verdicts (D1 active within posting cap; P-1122-01 post text already ready for operator; D2/D11/D14 watch; D…"
+   "2026-11-23T06:28Z partnerships +0: 2026-11-23: no referral_partnerships map item has verdict ACT (R1 waiting, R8 waiting, the rest dropped); R1 class closed to new emails; one email draft alread…"
   ],
   "budget_hours_per_day": 6,
   "budget_hours_per_week": 28,
@@ -9983,9 +9984,9 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-11-28T07:28Z",
-    "next_check_utc": "2026-11-28T19:28Z",
-    "last_result": "28 Nov 07:3xZ: same evidence as the build plan pass minutes earlier (GSC 25 Nov read unchanged, DEMAND.md Open/Done, 44 drafts slugs, 32 main slugs, research/north-shore-town-pages.md WATCH). No decision-stage need without a page; ACQ-118 still blocked by ilga.gov. 0 added.",
+    "last_checked_utc": "2026-11-28T19:28Z",
+    "next_check_utc": "2026-11-29T07:28Z",
+    "last_result": "Same evidence as the build plan pass just made in this session. 28 Nov 2026 pass: evidence the lane names, read in this session. Search Console: the newest read is still Make's 25 Nov 2026 read (period 26 Oct-22 Nov), already recorded; no new read. Every query with 3 or more impressions maps to a l…",
     "last_added": 0
    },
    {
@@ -10170,6 +10171,7 @@
    }
   ],
   "sweep_log": [
+   "2026-11-28T19:28Z asset-gaps +0: Same evidence as the build plan pass just made in this session. 28 Nov 2026 pass: evidence the lane names, read in this session. Search Console: the newest rea…",
    "2026-11-28T18:18Z publish-ready +0: 28 Nov 18:20Z: same evidence as plan:publish this session: every qualifying drafts page (13) is in open batch #90 (effa23b) and unchanged on drafts since port …",
    "2026-11-28T07:28Z live-accuracy +0: 28 Nov 07:3xZ: 31/32 live guides have packets. Only check-illinois-inspection-records remains; its 9 ilga.gov sources are still unreadable (curl: SSL 'unable t…",
    "2026-11-28T07:28Z asset-gaps +0: 28 Nov 07:3xZ: same evidence as the build plan pass minutes earlier (GSC 25 Nov read unchanged, DEMAND.md Open/Done, 44 drafts slugs, 32 main slugs, research/n…",
