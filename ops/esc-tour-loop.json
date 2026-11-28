@@ -6825,10 +6825,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-11-28T19:28Z",
+  "utc": "2026-11-28T22:20Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: build plan pass and asset-gaps sweep, 0 added (evidence unchanged since 25 Nov GSC read; ACQ-118 still blocked by ilga.gov); stopped: no-worthwhile-work; resume: search-presence sweep 29 Nov 00:50Z"
+  "picked": "ACQ-017 done, ACQ-102 done, ACQ-164 done, ACQ-228 done (reopened #99), ACQ-229 done (verified), ACQ-230 done (reopened #100), ACQ-231 done (verified), ACQ-221 done, ACQ-232 done",
+  "why": "Worked: 4 released tasks plus 4 reader checks and a publish batch; review PRs #98, #99 (verified), #100 (verified), batch #101; stopped: no-worthwhile-work; resume: package cut 29 Nov 05:00Z"
  },
  "last_verified_action": "ACQ-232 done 2026-11-28T22:20Z: Publish batch PR #101 (claude/publish-batch-20261128-1, 8673870) from main: 'Publish guide: Medicare's GUIDE Dementia Programme: Respite and Support', ported u…",
  "last_stop": {
@@ -6909,7 +6909,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "Next: 29 Nov 00:50Z search-presence sweep; 05:00Z package cut; 06:00Z project step; 06:49Z backlog discovery rest ends; 07:28Z build plan/asset-gaps (0 added 28 Nov 19:28Z, evidence unchanged). Waiting on Joseph: merge of package #91 (unblocks PJ01, PJ02, PJ04, PJ06 measurement and ACQ-012/017/102/164/221), ACQ-212 irs.gov host; ACQ-118 blocked by ilga.gov.",
+ "next_discovery": "Next due: daily package cut 29 Nov 05:00Z (ready for it: #98, #99 verified, #100 verified, publish batch #101), monitor 05:43Z, project step 06:00Z, sweeps publish-ready and site-health from 06:18Z. Search lane is saturated (#97, #98, #100) until the package clears; ACQ-212 still waits on a yes/no for irs.gov as a citation host.",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -7550,26 +7550,76 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScZMLLVQZNL95EFCjS",
-   "utc": "2026-11-28T22:20Z",
-   "since_utc": "2026-11-28T21:57Z",
-   "productive_min": 13,
-   "deliverables": [
-    "verification:main 86b8b6a",
-    "pr:#98",
-    "pr:#99",
-    "verification:ops/reviews/live/medicare-home-health-care.md",
-    "verification:ops/reviews/live/medicare-home-health-care.md",
-    "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
-    "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
-    "pr:#100",
-    "publish_pr:#101"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-11-28T17:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScZMLLVQZNL95EFCjS",
+    "start_utc": "2026-11-28T21:57Z",
+    "end_utc": "2026-11-28T22:20Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: 4 released tasks plus 4 reader checks and a publish batch; review PRs #98, #99 (verified), #100 (verified), batch #101; stopped: no-worthwhile-work; resume: package cut 29 Nov 05:00Z",
+    "done": 9,
+    "changed": 14,
+    "tasks": "ACQ-017 done, ACQ-102 done, ACQ-164 done, ACQ-228 done (reopened #99), ACQ-229 done (verified), ACQ-230 done (reopened #100), ACQ-231 done (verified), ACQ-221 done, ACQ-232 done",
+    "next": "no",
+    "wake_minutes": 400,
+    "next_due_utc": "2026-11-29T05:00Z",
+    "plan_due": false,
+    "saturated": [
+     "demand",
+     "search"
+    ],
+    "budget_used_hours_24h": 2.6,
+    "budget_used_hours_7d": 10.0,
+    "productive_min": 13,
+    "deliverables": [
+     "verification:main 86b8b6a",
+     "pr:#98",
+     "pr:#99",
+     "verification:ops/reviews/live/medicare-home-health-care.md",
+     "verification:ops/reviews/live/medicare-home-health-care.md",
+     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
+     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
+     "pr:#100",
+     "publish_pr:#101"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Ready tasks: all four released by the supervisor worked. Plan: technical crawl of 49 live URLs and 56 internal links all 200, sitemap matches main (+0, cooling to 1 Dec); publish +1 (GUIDE dementia guide, batch #101) then +0. Search and demand lanes saturated (waiting on the package: #97, #98, #100). Sweeps: none due; search-presence, search-console, page-ladder, competitor-gaps, demand-questions, draft-review wait on owner limits. Backlog fallback resting until 29 Nov 06:49Z after the 18:49Z session found avenues exhausted; frontier list empty (20 explored); no project step or discovery lens due; package already cut today, outside the window; monitor last 17:43Z (next 05:43Z). Step 8: no p…",
+    "resume_when": "Daily package cut 29 Nov 05:00Z (then #98-#101 enter the package), monitor 29 Nov 05:43Z, or a merge that frees the search lane",
+    "sweep_due_left": [],
+    "sessions_24h": 19,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeWU15meHLhDdMuywA",
     "start_utc": "2026-11-28T19:27Z",
@@ -9798,13 +9848,9 @@
    }
   ],
   "next": {
-   "written_utc": "2026-11-28T19:28Z",
+   "written_utc": "2026-11-28T22:20Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-11-29T00:50Z",
-     "what": "sweep angle search-presence"
-    },
     {
      "utc": "2026-11-29T05:00Z",
      "what": "daily package cut"
@@ -9819,11 +9865,15 @@
     },
     {
      "utc": "2026-11-29T06:18Z",
+     "what": "sweep angle publish-ready"
+    },
+    {
+     "utc": "2026-11-29T06:34Z",
      "what": "planner cooldown ends"
     },
     {
-     "utc": "2026-11-29T06:18Z",
-     "what": "sweep angle publish-ready"
+     "utc": "2026-11-29T06:34Z",
+     "what": "sweep angle site-health"
     }
    ]
   },
@@ -9938,9 +9988,9 @@
      101
     ],
     "owner_open": 1,
-    "cooldown_until_utc": "",
-    "last_planned_utc": "2026-11-28T22:16Z",
-    "last_plan_result": "Drafts holds one guide whose packet qualifies and that is not on main 86b8b6a or in an open publish pull request: medicare-guide-model-dementia-care (ops/reviews/medicare-guide-model-dementia-care.md, publish-ready after corrections, Corrections verified 2026-11-28 for 72320a1 and b003d89, the draf…",
+    "cooldown_until_utc": "2026-11-29T10:20Z",
+    "last_planned_utc": "2026-11-28T22:20Z",
+    "last_plan_result": "Second look this session after ACQ-232: every ops/reviews packet whose page is not on main is now in batch #101 (only medicare-guide-model-dementia-care qualified); no drafts page has a newer unported commit. +0.",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request"
    },
@@ -10153,6 +10203,7 @@
    }
   ],
   "log": [
+   "2026-11-28T22:20Z publish +0: Second look this session after ACQ-232: every ops/reviews packet whose page is not on main is now in batch #101 (only medicare-guide-model-dementia-care qualif…",
    "2026-11-28T22:16Z publish +1: Drafts holds one guide whose packet qualifies and that is not on main 86b8b6a or in an open publish pull request: medicare-guide-model-dementia-care (ops/revie…",
    "2026-11-28T22:16Z technical +0: Crawl of the live site on 28 Nov 2026 after package #91 went live (main 86b8b6a): sitemap.xml 49 URLs, all HTTP 200, and identical to main's _dist sitemap; rob…",
    "2026-11-28T19:28Z build +0: 28 Nov 2026 pass: evidence the lane names, read in this session. Search Console: the newest read is still Make's 25 Nov 2026 read (period 26 Oct-22 Nov), alrea…",
@@ -10191,8 +10242,7 @@
    "2026-11-24T06:37Z build +1: Second pass 24 Nov: parent refusing a needed move (4 caregiver-forum questions 2012-2023, one Illinois-specific) with gac.illinois.gov guardianship sources; no…",
    "2026-11-24T06:34Z demand +1: Caregiver-forum questions rechecked against guide index and DEMAND.md: unsafe hospital discharge home (2018-2024) and assisted-living level-of-care rate change…",
    "2026-11-24T06:28Z build +1: Rechecked public family questions against guide index (main 32, drafts 37) and DEMAND.md (Open empty): Medicaid-pending period at nursing-home admission has 4 …",
-   "2026-11-23T17:41Z publish +0: ops/reviews/ is empty: no draft has a publish-ready packet, so no publish package can be prepared yet. Draft-review sweep runs next for the 4 reviewable drafts.",
-   "2026-11-23T17:41Z build +0: Looked for decision-stage needs with recorded evidence (public family questions, Search Console, search presence 0/18, competitor gaps) not covered on main or …"
+   "2026-11-23T17:41Z publish +0: ops/reviews/ is empty: no draft has a publish-ready packet, so no publish package can be prepared yet. Draft-review sweep runs next for the 4 reviewable drafts."
   ],
   "budget_hours_per_day": 8,
   "budget_hours_per_week": 40,
