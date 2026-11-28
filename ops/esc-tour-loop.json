@@ -275,6 +275,25 @@
    "not_before_utc": "2026-11-29T06:45Z",
    "score": 6.0,
    "found_utc": "2026-11-28T18:12Z"
+  },
+  {
+   "id": "ACQ-223",
+   "task": "Build a guide on drafts: does Medicare help with dementia care and respite for a parent at home in Illinois? Medicare's GUIDE Model (care navigation, 24/7 line, caregiver training, respite up to $2,500 a year), who is eligible (Original Medicare Parts A and B, not hospice or PACE, not in a long-term nursing home; what changes for a parent living in assisted living), how to find an Illinois participant on CMS's list, and how it fits with the Illinois family caregiver and hospice respite routes the library already covers.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:medicare-guide-model-dementia-illinois",
+   "evidence": "Competitor-gap finding, web results read 2026-11-28 for 'does Medicare pay for respite care for a parent with dementia' and 'GUIDE model dementia respite Illinois': national publishers (AARP, GoodRx, GoHealth, Fortune) and CMS only; no Illinois-specific official-source explainer. cms.gov GUIDE page read 2026-11-28 (model began 1 July 2024, runs 8 years; respite up to $2,500 annually); CMS participant list 'Last updated October 2026' lists Illinois participants (Chicago-area academic, hospice and memory-center programs plus multi-state telehealth programs). Library: only one sentence on GUIDE in drafts noticed-changes-in-parent-holiday-visit; no guide on main or drafts covers it; DEMAND.md Open/Done do not list it.",
+   "expected_tour_acquisition_value": "Families caring for a parent with dementia near Evanston are the memory-care decision audience; a sourced page answering what Medicare does and does not pay, including what changes after a move to assisted living, brings them to the assessment and tour path",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "page committed to drafts under ROUTINE.md with the five checks passing and every quotation FOUND by the quotation checker, DEMAND.md Done line added, review task keyed review:<slug> added and worked by an independent reader agent",
+   "score": 3.0,
+   "status": "ready",
+   "found_utc": "2026-11-28T18:24Z"
   }
  ],
  "completed": [
@@ -7238,9 +7257,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScbwrV3He7oNLsZu4e",
-   "utc": "2026-11-28T18:23Z",
+   "utc": "2026-11-28T18:24Z",
    "since_utc": "2026-11-28T18:20Z",
-   "productive_min": 2,
+   "productive_min": 4,
    "deliverables": [
     "post_text:ops/growth.json ready P-1203-OEP"
    ]
@@ -9940,6 +9959,16 @@
    "exhausted_until_utc": "",
    "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-11-28T18:24Z",
+     "run": "cse_014eaiScbwrV3He7oNLsZu4e",
+     "key": "needs-dementia-caregiver-medicare-guide-model",
+     "avenue": "needs",
+     "lane": null,
+     "candidates": 2,
+     "added": 1,
+     "result": "Read 28 Nov 2026: cms.gov GUIDE model page, GUIDE patient and caregiver fact sheet PDF, CMS GUIDE participant list (updated Oct 2026; Illinois participants present), web results for dementia respite and GUIDE Illinois (national publishers only). Passed: a guide on the GUIDE Model for Illinois families (build). Failed:…"
+    },
     {
      "utc": "2026-11-28T18:22Z",
      "run": "cse_014eaiScbwrV3He7oNLsZu4e",
