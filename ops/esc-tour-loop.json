@@ -277,14 +277,14 @@
    "found_utc": "2026-11-28T18:12Z"
   },
   {
-   "id": "ACQ-225",
+   "id": "ACQ-226",
    "task": "Verify the corrections to medicare-guide-model-dementia-care",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify:medicare-guide-model-dementia-care:bfeea55",
+   "key": "verify:medicare-guide-model-dementia-care:72320a1",
    "priority": 1,
-   "evidence": "correction commit drafts bfeea55 per ops/reviews/medicare-guide-model-dementia-care.md",
+   "evidence": "correction commit drafts 72320a1 per ops/reviews/medicare-guide-model-dementia-care.md",
    "expected_tour_acquisition_value": "quality gate before publication",
    "impact": 3,
    "confidence": 4,
@@ -292,7 +292,7 @@
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-11-28T18:33Z"
+   "found_utc": "2026-11-28T18:36Z"
   }
  ],
  "completed": [
@@ -6590,6 +6590,34 @@
     "ref": "ops/reviews/medicare-guide-model-dementia-care.md"
    },
    "done_utc": "2026-11-28T18:33Z"
+  },
+  {
+   "id": "ACQ-225",
+   "task": "Verify the corrections to medicare-guide-model-dementia-care",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:medicare-guide-model-dementia-care:bfeea55",
+   "priority": 1,
+   "evidence": "correction commit drafts bfeea55 per ops/reviews/medicare-guide-model-dementia-care.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-11-28T18:33Z",
+   "result": "Independent reader agent checked drafts bfeea55: C1, C2, A3, A4, A5 hold; reopened A1 (respite tiers need a primary caregiver, a relative or unpaid nonrelative named at alignment, payment paper sec. 2.1). Correction applied as drafts 72320a1 (checks pass, quotecheck 27/27); its check queued as verify:medicare-guide-model-dementia-care:72320a1.",
+   "verdicts": [
+    "reopened A1; corrected"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/medicare-guide-model-dementia-care.md"
+   },
+   "done_utc": "2026-11-28T18:36Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -6600,7 +6628,7 @@
   "picked": "none",
   "why": "Worked: publish plan and publish-ready sweep +0 (all 13 drafts pages already in batch #90 inside package #91); project discovery lens benchmarks: no project. stopped: no-worthwhile-work; resume: 19:28Z planner cooldown and asset-gaps sweep"
  },
- "last_verified_action": "ACQ-224 done 2026-11-28T18:33Z: Independent reader agent reviewed medicare-guide-model-dementia-care at drafts 95b032a: 26 quotations FOUND, 34 claims scope-checked, 2 scope defects (year of …",
+ "last_verified_action": "ACQ-225 done 2026-11-28T18:36Z: Independent reader agent checked drafts bfeea55: C1, C2, A3, A4, A5 hold; reopened A1 (respite tiers need a primary caregiver, a relative or unpaid nonrelative…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -7321,13 +7349,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScbwrV3He7oNLsZu4e",
-   "utc": "2026-11-28T18:33Z",
+   "utc": "2026-11-28T18:36Z",
    "since_utc": "2026-11-28T18:20Z",
-   "productive_min": 10,
+   "productive_min": 13,
    "deliverables": [
     "post_text:ops/growth.json ready P-1203-OEP",
     "guide:drafts 95b032a",
-    "review_packet:ops/reviews/medicare-guide-model-dementia-care.md"
+    "review_packet:ops/reviews/medicare-guide-model-dementia-care.md",
+    "verification:ops/reviews/medicare-guide-model-dementia-care.md"
    ]
   },
   "monitor": {
