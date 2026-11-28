@@ -1,0 +1,43 @@
+=== A. FIX 1 on the actual state 72659f65 (before the 08:39Z close), same close arguments
+PASS old helper reproduces the fault | tasks_added=2 rest_hours=12 exhausted_until=2026-11-28T20:39Z next=no wake=529
+PASS new helper, discovery assignment switched off to isolate the fix: no rest after productive discovery | tasks_added=2 rest_hours=0 exhausted_until='' next=yes next_work=['backlog discovery']
+=== B. FIX 2 on the same state: the session is assigned discovery instead of stopping
+PASS status: project discovery due while all five projects wait and no frontier question is open | lens=objectives lenses_due=8 eligible=2
+PASS close with no-worthwhile-work is refused (exit 6), nothing written | lens=objectives | PROJECT DISCOVERY is due: every project waits, no frontier question is open and this sessi
+PASS a discovery without sources is not accepted | {'error': '--result needs the sources you read with their dates, the candidates you compared and why
+PASS discovery recorded with a new project | project=PJ06 minutes=15 lenses_due_left=['intermediaries', 'search-demand', 'local-intent', 'visitors', 'calendar', 'assets', 'benchmarks']
+PASS a second discovery in the same session is refused (exit 5) | this session has recorded its discovery assignment. One per session, so that it 
+PASS close is refused while the new project has a due step (exit 6) | growth projects have a due next step (PJ06): work it (THE PROJECTS rul
+PASS waiting for the merge is still refused (exit 5) | {'error': "Joseph's merge is not a reason to wait (owner rul
+PASS project step recorded; discovery (15 min) and step (23 min) count as productive time | productive_min 24 -> 62; new deliverables=['project:PJ06 found (lens objectives)', 'project:PJ06 measure']
+PASS close accepted; chain continues (next=yes) with the next lens; backlog discovery not rested | next=yes next_work=['project discovery: lens intermediaries, search-demand, local-intent, visitors, calendar, assets, benchmarks', 'backlog discovery']
+PASS session record says why the chain continues | recorded=[{'lens': 'objectives', 'project': 'PJ06'}] lenses_left=7
+PASS validate ok | []
+=== C. The actual state AFTER the close (ba961bf4, carrying the wrong 12-hour rest) with the new helper
+PASS work is eligible at once instead of nothing until 17:28Z | eligible=2 fallback due=True resting_until=None lens=objectives
+PASS everything else is unchanged against the old helper (ready, rechecks, waits, monitor, plan and lane saturation, sweeps, package, projects, frontier) | saturated lanes=['demand'] projects due=[] event_waits=5
+PASS legitimate waits untouched: PJ01-PJ05 keep their dates; ACQ-213 waits until 8 Dec
+=== D. Bounds: every lens once, then it stops; an empty conclusion still rests
+PASS discovery ran once per lens and then stopped being eligible | sessions=8 lenses=['objectives', 'intermediaries', 'search-demand', 'local-intent', 'visitors', 'calendar', 'assets', 'benchmarks']
+PASS after the last lens: nothing to discover until its evidence can have changed | lenses examined=8; first one due again 2026-11-28T08:57Z + 168 h; backlog discovery due=True
+PASS with the lenses done, backlog discovery is asked for before a stop (exit 6) | backlog discovery is due and this session recorded 0 of 3 av
+PASS an EMPTY conclusion still rests (12 hours) and ends the chain | rest_hours=12 next=no wake=386 next_work=[]
+PASS a lens inside its cadence cannot be recorded again (exit 5 or no lock) | {'error': 'no session holds the lock'}
+=== E. Capacity: the usage reserve
+PASS reserve in its last quarter: no discovery of any kind is eligible | used=2.2 of 2.9 h | waiting_for=the usage reserve is in its last quarter
+PASS the moment capacity frees up is among the due times (the monitoring pass at 17:28Z still comes first) | room again at 2026-11-28T18:29Z; wake_utc=2026-11-28T17:28Z
+FAIL with nothing else due sooner, the wake IS the moment capacity frees up | wake_utc=2026-11-28T18:16Z
+PASS at that moment discovery is eligible again | used=2.1 h
+PASS reserve reached at close: the session may stop and the chain ends (next=no) with a resume time | used=2.2 of 2.0 h next=no wake=529 discovery_room=False
+PASS the closing session counts at once: room before it, none after it, so no chain is started into a used-up reserve | status before close: discovery due=True | close: next=no wake=529 wake_utc=2026-11-28T17:28Z
+=== F. Order and switches
+PASS project steps due: discovery waits (development before discovery) | a project step is due: develop what exists before looking for more
+PASS open frontier questions: they come first | open=13
+PASS frontier gate unchanged (exit 6)
+PASS second-cut gate unchanged (exit 6)
+PASS switch: planner/projects_enabled false turns the assignment off
+PASS switch: planner/enabled false turns all discovery off | eligible=0
+=== G. Duplicates and a failed project
+PASS a project that repeats a live one is refused (exit 5) | project PJ06 already covers this (waiting: Outside listings 
+PASS a failed project reopens discovery for its replacement | lenses_due before=[] after=['objectives']
+SOME FAILED

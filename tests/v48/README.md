@@ -32,6 +32,14 @@ v4.8 (`patch_v48.py`, md5 `780a7f4e0dc2b3b35ee8fc7beca7f8e5`, commit `28ad7326`,
 3. Unchanged: project and task waits, measurement dates, the package and its gates, readers, duplicate checks,
    the switches `planner/enabled`, `planner/projects_enabled`, the Make record `V3.enabled`, the hourly start
    limit and the spending settings.
+4. Also changed in v4.8, and missing from the report given to the owner on 28 Nov 19:33Z:
+   - the limit of eight live projects in `project-add` is removed ("eight projects are live: finish, fail or
+     park one before starting another"). It counted projects that only wait for a measurement date; seven
+     are live now;
+   - a session's own minutes count against the usage reserve from its close, not from the next session on;
+   - `close` refuses a no-work stop (exit 6) while a discovery assignment is due;
+   - a discovery result needs at least 300 characters;
+   - backlog discovery is held to the same 75% reserve rule as project discovery.
 
 v4.8.1 (`patch_v481.py`, md5 `b1eb8bbbff5b244850d27b8e7ae5d731`, commit `e1768046`, deployed 28 Nov 18:55Z).
 Record keeping only, found in the live records below: results were cut at 1,500 characters (now 4,000);
@@ -62,6 +70,20 @@ python3 run_tests.py PATH/loopctl.py # any other version
 | v4.8 | `results_v4_8.txt` | 39 | 7 (six of section I, one of section J) |
 
 The 36 checks of sections A to H pass on all three versions.
+
+Test history of v4.8 before its deployment (files `early_run1_1626Z.txt`, `early_run2_1627Z.txt`):
+
+| run | time (UTC) | pass | fail |
+|---|---|---|---|
+| 1 | 16:26:28 | 29 | 5 |
+| 2 | 16:27:11 | 34 | 1 |
+| final | 16:29:24 | 36 | 0 |
+
+The helper was rebuilt at 16:29:16 and deployed at 16:30:31, 67 seconds after the first clean run. The
+supervising session's notes put the six failures down to wrong expectations in the tests (the wake time is the
+earliest due item, not the moment capacity returns; the usage figures set up for the capacity cases). No copy
+of the helper as it stood at runs 1 and 2 was kept, so the files cannot show that its logic was unchanged
+between them.
 
 A. Fault 1 reproduced with the old helper, corrected with the new one (rest 0, next yes).
 B. Fault 2: discovery is due; a no-work stop is refused; a discovery starts a project; a second one in the same
@@ -128,8 +150,9 @@ credits.
 - Session 1 was started by a wake time, not by discovery being recognised from outside: Make starts sessions
   at the wake time, on a report of `next yes`, or to recover; what is eligible is decided by the helper inside
   the session and at its close.
-- The helper cannot check that a source was read. Four results were sampled by the supervising session and
-  held: the visitor and Search Console figures against `ops/cloud.json`, the HFS Cook County list of
+- The helper cannot check that a source was read. Four results were sampled by the supervising session. The
+  figures compared held, with one difference: the search-demand result says "24 pages" where the stored read
+  has 25. Sampled: the visitor and Search Console figures against `ops/cloud.json`, the HFS Cook County list of
   supportive living sites, Medicare.gov on Medigap after leaving a Medicare Advantage plan, and two quotations
   of pull request #97 against the City of Evanston's page.
 - Three discovery results carry a reading window written by the worker that runs past the end of its own
