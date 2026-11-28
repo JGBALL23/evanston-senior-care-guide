@@ -67,21 +67,8 @@
    "note_2026_11_22": "PR #83 adds /assisted-living-evanston/ (merged 21 Nov, not deployed at 22 Nov). Read Search Console per page (homepage vs /assisted-living-evanston/), not as one before/after; baseline for the new page starts at its deploy date.",
    "not_before": "PR #81 merged and deployed, then 14 days of Search Console data after that deploy",
    "note_2026_11_26": "Search Console read 25 Nov 20:35Z is here but #81 is still open (clean, in package #91); the task measures after the merge, so it waits on that event instead of a date (avoids empty postponements).",
-   "waiting_for": "14 days of Search Console data after the deploy of 28 Nov 21:30Z (#81 is merged and live)"
-  },
-  {
-   "id": "ACQ-017",
-   "priority": 2,
-   "status": "ready",
-   "workstream": "search_acquisition",
-   "task": "After PR #85 is merged and deployed: confirm on production that the four guides link to /assisted-living-evanston/ (and no others), then fold the page's impressions/queries into the ACQ-012 Search Console read, noting the internal-link date as a second baseline marker.",
-   "evidence": "ACQ-016; page live 2026-11-22 with homepage as the only internal link.",
-   "expected_tour_acquisition_value": "Tells whether the local page is getting indexed/impressions; if it stays at 0 impressions after ~14 days with links, the bottleneck is indexing/authority (owner indexing request, local citations) rather than on-page content.",
-   "executor": "this loop with the operator's Search Console export",
-   "done_when": "Production link check recorded PASS/FAIL; impressions for the page recorded with ACQ-012.",
-   "not_before": "PR #85 deployed (production guide HTML contains /assisted-living-evanston/)",
-   "waiting_for": null,
-   "note": "2026-11-28T21:55Z supervisor: released. #85 is merged and deployed (package #91, live 28 Nov 21:30Z): do the production link check now; the impressions are recorded with ACQ-012."
+   "waiting_for": "14 days of Search Console data after the deploy of 28 Nov 21:30Z (#81 is merged and live)",
+   "note": "2026-11-28 ACQ-017: second baseline marker: the four guide links to /assisted-living-evanston/ went live 2026-11-28T21:30Z (main 86b8b6a). Make Search Console read of 25 Nov (period to 22 Nov) has no row for /assisted-living-evanston/ (0 impressions recorded)."
   },
   {
    "id": "ACQ-030",
@@ -6663,6 +6650,31 @@
    },
    "done_utc": "2026-11-28T18:44Z",
    "minutes": 7
+  },
+  {
+   "id": "ACQ-017",
+   "priority": 2,
+   "status": "done",
+   "workstream": "search_acquisition",
+   "task": "After PR #85 is merged and deployed: confirm on production that the four guides link to /assisted-living-evanston/ (and no others), then fold the page's impressions/queries into the ACQ-012 Search Console read, noting the internal-link date as a second baseline marker.",
+   "evidence": "ACQ-016; page live 2026-11-22 with homepage as the only internal link.",
+   "expected_tour_acquisition_value": "Tells whether the local page is getting indexed/impressions; if it stays at 0 impressions after ~14 days with links, the bottleneck is indexing/authority (owner indexing request, local citations) rather than on-page content.",
+   "executor": "this loop with the operator's Search Console export",
+   "done_when": "Production link check recorded PASS/FAIL; impressions for the page recorded with ACQ-012.",
+   "not_before": "PR #85 deployed (production guide HTML contains /assisted-living-evanston/)",
+   "waiting_for": null,
+   "note": "2026-11-28T21:55Z supervisor: released. #85 is merged and deployed (package #91, live 28 Nov 21:30Z): do the production link check now; the impressions are recorded with ACQ-012.",
+   "result": "Production link check PASS on 28 Nov 2026 (main 86b8b6a, live since 21:30Z): curl of evanstonseniorcareguide.com shows exactly one link to /assisted-living-evanston/ on each of assisted-living-cost-illinois, levels-of-senior-care-explained, check-illinois-inspection-records and independent-living-evanston, and main's _dist has that link on those four guides and no other guide. Impressions: the newest Search Console read (Make, 25 Nov, period 26 Oct to 22 Nov) has no row for /assisted-living-evanston/; recorded with ACQ-012 as 0, with 28 Nov 21:30Z noted there as the internal-link baseline marker. The next Make read after about 12 Dec is the first one that can show an effect.",
+   "verdicts": {
+    "production_links": "PASS"
+   },
+   "deliverable": {
+    "type": "verification",
+    "ref": "main 86b8b6a"
+   },
+   "lesson": "Internal-link effects can be judged only from reads whose period starts after the deploy date; mark the date on the measuring task.",
+   "done_utc": "2026-11-28T21:58Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -6673,7 +6685,7 @@
   "picked": "none",
   "why": "Worked: build plan pass and asset-gaps sweep, 0 added (evidence unchanged since 25 Nov GSC read; ACQ-118 still blocked by ilga.gov); stopped: no-worthwhile-work; resume: search-presence sweep 29 Nov 00:50Z"
  },
- "last_verified_action": "ACQ-227 done 2026-11-28T18:44Z: Ported medicare-guide-model-dementia-care into the open publish batch #90 (branch claude/publish-batch-20261125-1, commit 40012b3), RELATED entry plus inbound …",
+ "last_verified_action": "ACQ-017 done 2026-11-28T21:58Z: Production link check PASS on 28 Nov 2026 (main 86b8b6a, live since 21:30Z): curl of evanstonseniorcareguide.com shows exactly one link to /assisted-living-eva…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -7394,8 +7406,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScZMLLVQZNL95EFCjS",
-   "utc": "2026-11-28T21:57Z",
-   "since_utc": "2026-11-28T21:57Z"
+   "utc": "2026-11-28T21:58Z",
+   "since_utc": "2026-11-28T21:57Z",
+   "productive_min": 1,
+   "deliverables": [
+    "verification:main 86b8b6a"
+   ]
   },
   "monitor": {
    "last_utc": "2026-11-28T17:43Z"
