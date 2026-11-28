@@ -231,19 +231,19 @@
    "note": "2026-11-28T21:55Z supervisor: released. Package #91 is merged and live since 28 Nov 21:30Z; the plan-choice section is on main now. Build the review pull request against main."
   },
   {
-   "id": "ACQ-230",
-   "task": "Verify the addition to does-medicare-pay-for-senior-care (Medigap caveat, PR #100 commit fd2e8af)",
+   "id": "ACQ-231",
+   "task": "Verify the corrections to does-medicare-pay-for-senior-care (Medigap caveat, PR #100 commit e58140c)",
    "workstream": "search",
    "lane": "search",
    "source": "followup",
-   "key": "verify-live:does-medicare-pay-for-senior-care:fd2e8af",
+   "key": "verify-live:does-medicare-pay-for-senior-care:e58140c",
    "priority": 1,
-   "evidence": "commit fd2e8af",
+   "evidence": "commit e58140c",
    "expected_tour_acquisition_value": "quality gate before the change enters a package",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-11-28T22:09Z"
+   "found_utc": "2026-11-28T22:13Z"
   }
  ],
  "completed": [
@@ -6753,6 +6753,30 @@
    },
    "done_utc": "2026-11-28T22:11Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-230",
+   "task": "Verify the addition to does-medicare-pay-for-senior-care (Medigap caveat, PR #100 commit fd2e8af)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:does-medicare-pay-for-senior-care:fd2e8af",
+   "priority": 1,
+   "evidence": "commit fd2e8af",
+   "expected_tour_acquisition_value": "quality gate before the change enters a package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-11-28T22:09Z",
+   "result": "Independent reader (agent in this session) checked fd2e8af on PR #100 and reopened it: the sentence that Medicare.gov's How does Medigap work? page says nothing for a parent who never had Medigap was false (same heading: a person who joined a Medicare Advantage Plan when first eligible for Part A at 65 can buy certain Medigap policies on switching back within the first year). Corrected as e58140c with that sentence quoted; quotecheck 22/22 FOUND, all suites pass. A fresh reader checks e58140c.",
+   "verdicts": {
+    "fd2e8af": "reopened"
+   },
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/does-medicare-pay-for-senior-care.md"
+   },
+   "done_utc": "2026-11-28T22:13Z"
   }
  ],
  "blocked": [],
@@ -6763,7 +6787,7 @@
   "picked": "none",
   "why": "Worked: build plan pass and asset-gaps sweep, 0 added (evidence unchanged since 25 Nov GSC read; ACQ-118 still blocked by ilga.gov); stopped: no-worthwhile-work; resume: search-presence sweep 29 Nov 00:50Z"
  },
- "last_verified_action": "ACQ-229 done 2026-11-28T22:11Z: Independent reader (second agent in this session) checked 34815b4 on PR #99: the card sentence now matches Medicare.gov Home health services in Costs ('You pay…",
+ "last_verified_action": "ACQ-230 done 2026-11-28T22:13Z: Independent reader (agent in this session) checked fd2e8af on PR #100 and reopened it: the sentence that Medicare.gov's How does Medigap work? page says nothin…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -7484,7 +7508,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScZMLLVQZNL95EFCjS",
-   "utc": "2026-11-28T22:11Z",
+   "utc": "2026-11-28T22:13Z",
    "since_utc": "2026-11-28T21:57Z",
    "productive_min": 7,
    "deliverables": [
@@ -7492,8 +7516,13 @@
     "pr:#98",
     "pr:#99",
     "verification:ops/reviews/live/medicare-home-health-care.md",
-    "verification:ops/reviews/live/medicare-home-health-care.md"
-   ]
+    "verification:ops/reviews/live/medicare-home-health-care.md",
+    "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md"
+   ],
+   "current": {
+    "what": "ACQ-231",
+    "since_utc": "2026-11-28T22:13Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-11-28T17:43Z"
