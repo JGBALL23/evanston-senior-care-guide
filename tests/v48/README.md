@@ -1,4 +1,4 @@
-# loopctl v4.8 and v4.8.1: reproduction, tests and the live record of 28 Nov 2026
+# loopctl v4.8, v4.8.1 and v4.8.2: reproduction, tests and the live record of 28 Nov 2026
 
 Everything here can be checked against the repository: the state lives on the branch `ops/operator-state`
 (`ops/esc-tour-loop.json`, one commit per helper call), the helper is `ops/loopctl.py` on the same branch.
