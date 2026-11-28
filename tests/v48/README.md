@@ -132,5 +132,5 @@ credits.
   held: the visitor and Search Console figures against `ops/cloud.json`, the HFS Cook County list of
   supportive living sites, Medicare.gov on Medigap after leaving a Medicare Advantage plan, and two quotations
   of pull request #97 against the City of Evanston's page.
-- Four discovery results carry a reading window written by the worker that runs past the end of its own
+- Three discovery results carry a reading window written by the worker that runs past the end of its own
   session; the helper's timestamps are the true ones.

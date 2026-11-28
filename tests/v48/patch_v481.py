@@ -4,12 +4,12 @@
 Three faults of record keeping found in the live test of 28 Nov 2026 (17:42Z onward). None changes what work is
 eligible, when a session may stop or when Make starts one.
 
-1. Discovery and project-step results were cut at 1,500 characters: three of eight discovery results lost their last
+1. Discovery and project-step results were cut at 1,500 characters: four of eight discovery results lost their last
    candidates and their conclusion. They are now kept to 4,000.
 2. A result given as --result "..." passes through the shell: "$0" became "/bin/bash" in the assets result
    (cse_014eaiScQoNnzT7YjNGcmn7R). --result-file FILE reads the text from a file, and a --result that shows the
    marks of shell expansion is refused before anything is recorded.
-3. Four results carried a clock window written by the worker that ran past the end of its own session
+3. Three results carried a clock window written by the worker that ran past the end of its own session
    ("18:10-18:25Z" in a session that ended 18:09Z). The method text now asks for dates only: the helper stamps
    the time itself.
 """
