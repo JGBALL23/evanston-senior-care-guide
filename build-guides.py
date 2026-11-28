@@ -388,6 +388,18 @@ SRC = {
                          'https://www.medicare.gov/basics/change-address'),
     "hfs_medicaid_intro": ('Illinois HFS — Introduction to Medicaid',
                            'https://hfs.illinois.gov/medicalclients/medicaidguide/introtomedicaid.html'),
+    "cms_guide": ('CMS — Guiding an Improved Dementia Experience (GUIDE) Model',
+                  'https://www.cms.gov/priorities/innovation/innovation-models/guide'),
+    "cms_guide_faq": ('CMS — GUIDE Model Frequently Asked Questions',
+                      'https://www.cms.gov/priorities/innovation/guide/faqs'),
+    "cms_guide_patient_fs": ('CMS — GUIDE Model: information for patients and caregivers (PDF)',
+                             'https://www.cms.gov/priorities/innovation/files/guide-model-patient-caregiver-fs.pdf'),
+    "cms_guide_overview_fs": ('CMS — GUIDE Model overview fact sheet (PDF)',
+                              'https://www.cms.gov/files/document/guide-model-overview-fs.pdf'),
+    "cms_guide_payment": ('CMS — GUIDE Model payment methodology paper (PDF)',
+                          'https://www.cms.gov/priorities/innovation/files/guide-payment-methodology-paper.pdf'),
+    "cms_guide_list": ('CMS — GUIDE Model participant list (spreadsheet)',
+                       'https://www.cms.gov/priorities/innovation/files/guide-participant-list.xlsx'),
 }
 
 
@@ -7083,6 +7095,180 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "medicare-guide-model-dementia-care",
+        "bridge": ("Knowing what a dementia care programme pays for is a different "
+                   "question from knowing how much care your parent needs now."),
+        "reviewed": "2026-11-28",
+        "title": "Medicare's GUIDE Dementia Programme: Respite and Support",
+        "h1": "Does Medicare help with dementia care and respite for a parent at home?",
+        "desc": ("Medicare's GUIDE Model: care navigation, caregiver support and "
+                 "respite for people with dementia, who qualifies, and what changes "
+                 "in assisted living or memory care."),
+        "intent": "Medicare help with dementia care and respite for a family caregiver",
+        "answer": ("<strong>Sometimes, through a Medicare pilot called the GUIDE "
+                   "Model, if your parent has Original Medicare and lives at "
+                   "home.</strong> CMS says the model began on 1 July 2024 and offers "
+                   "people with dementia and their caregivers care navigation, a "
+                   "support line around the clock, caregiver training and "
+                   "&ldquo;respite services up to $2,500 annually&rdquo;. Your parent "
+                   "must have Medicare Parts A and B and not be in a Medicare "
+                   "Advantage plan, PACE or hospice, and must get the services from a "
+                   "participating programme. CMS&rsquo;s overview says outside the "
+                   "hospice benefit respite &ldquo;is not currently a Medicare-covered "
+                   "service&rdquo;. GUIDE respite is not available to a parent living in "
+                   "an assisted living community, and since July 2026 a parent "
+                   "living in a memory care unit is not eligible for GUIDE at all."),
+        "sources": srcs("cms_guide", "cms_guide_faq", "cms_guide_patient_fs",
+                        "cms_guide_overview_fs", "cms_guide_payment", "cms_guide_list",
+                        "medicare_cog", "mhospice", "idoa_caregiver"),
+        "body": [
+            ("What the GUIDE Model is", [
+                "<p>The Guiding an Improved Dementia Experience (GUIDE) Model is a "
+                "programme run by the Centers for Medicare &amp; Medicaid Services "
+                "(CMS). CMS describes it as &ldquo;a voluntary, nationwide model "
+                "testing the impact of providing comprehensive services and supports "
+                "for people with dementia and their caregivers.&rdquo; It adds: "
+                "&ldquo;The model began on July 1, 2024, and will run for 8 "
+                "years.&rdquo;</p>",
+                "<p>The services come from a participating doctor&rsquo;s practice or "
+                "care organisation, not from Medicare directly. CMS lists them as "
+                "&ldquo;care navigation, 24/7 access to a support line, caregiver "
+                "training and education, respite services up to $2,500 annually, and "
+                "connections to community resources.&rdquo; Medicare.gov&rsquo;s page "
+                "on cognitive assessment mentions the programme too, and says: "
+                "&ldquo;Talk to your provider for more information about this program "
+                "and to find out if they&rsquo;re participating.&rdquo;</p>",
+                "<p>Families are not charged for it. CMS&rsquo;s questions and answers "
+                "say: &ldquo;GUIDE Participants are not permitted to charge aligned "
+                "patients any amount for GUIDE services including respite care.&rdquo; "
+                "Joining does not tie your parent to one set of doctors: the same "
+                "page says patients &ldquo;will maintain complete freedom of choice to "
+                "seek care in any hospital or see any physician or health provider "
+                "that participates in Medicare.&rdquo;</p>",
+            ]),
+            ("Who qualifies", [
+                "<p>CMS&rsquo;s questions and answers set out who can receive GUIDE "
+                "services. Your parent must have dementia, confirmed by a clinician "
+                "of the participating programme, and must have Medicare Parts A and "
+                "B: the page says the patient &ldquo;Is enrolled in Medicare Parts A "
+                "and B (not enrolled in Medicare Advantage, including Special Needs "
+                "Plans, or PACE programs) and has Medicare as their primary "
+                "payer&rdquo;. So a parent in a Medicare Advantage plan, including a "
+                "special needs plan, cannot use GUIDE while they stay in that "
+                "plan.</p>",
+                "<p>Where your parent lives matters. The page lists a private "
+                "residence or an approved residential care community that has agreed "
+                "to partner with a GUIDE programme, and adds in brackets: "
+                "&ldquo;not a long-term nursing home resident and not residing in a "
+                "Memory Care Unit&rdquo;. Your "
+                "parent must also not have elected the Medicare hospice benefit, and "
+                "must not already be with another GUIDE programme. The page adds: "
+                "&ldquo;A patient will not be disqualified from the model based on "
+                "other Alzheimer&rsquo;s treatment and/or medications.&rdquo;</p>",
+            ]),
+            ("Respite: what it pays for, and for whom", [
+                "<p>CMS&rsquo;s overview fact sheet says GUIDE &ldquo;will also pay for "
+                "respite services for a sub-set of model patients, which is not "
+                "currently a Medicare-covered service outside of the hospice "
+                "benefit.&rdquo; CMS&rsquo;s payment methodology paper says who that "
+                "sub-set is: &ldquo;aligned patients in the moderate and high "
+                "complexity dyad tiers are eligible for GUIDE Model Respite "
+                "Services&rdquo;. The programme assesses your parent and, where there "
+                "is one, the caregiver, so respite is not open to every GUIDE "
+                "patient: ask the programme which tier your parent is in.</p>",
+                "<p>Respite can be given at home, at an adult day centre or in a "
+                "24-hour facility; the model page describes it as covering services "
+                "&ldquo;including in-home care, adult day center programs, and "
+                "facility-based respite&rdquo;. The yearly limit moves with "
+                "inflation. The model page gives $2,500 a year, and the questions "
+                "and answers say the cap is $2,500 per patient &ldquo;(adjusted for "
+                "inflation each year)&rdquo;; the payment methodology paper, in its "
+                "update for performance year 2026, says: &ldquo;The annual respite "
+                "cap is $2,625.&rdquo; It also says a participating programme is not "
+                "required to keep providing GUIDE respite after a patient reaches "
+                "the cap, and cannot make the patient pay for additional respite. "
+                "Ask the programme how much of the year&rsquo;s respite your parent "
+                "has left.</p>",
+            ]),
+            ("If your parent moves to assisted living or memory care", [
+                "<p>This is where GUIDE changes most, and it matters if you are "
+                "comparing staying at home with a move. CMS counts an assisted "
+                "living community as a residential care community (RCC): &ldquo;Eligible "
+                "RCC settings include but are not limited to an assisted living "
+                "facility&rdquo;. The questions and answers then say: &ldquo;Beginning "
+                "July 1, 2026, GUIDE participants must have an approved partnership "
+                "arrangement with an RCC before providing GUIDE Model services to "
+                "patients who reside there.&rdquo;</p>",
+                "<p>Respite stops after such a move. The same answer says: &ldquo;While "
+                "RCC residents may receive most GUIDE Model services, they are not "
+                "eligible for GUIDE Respite Services, however, caregivers are still "
+                "eligible for GUIDE Caregiver Education and Support.&rdquo;</p>",
+                "<p>A memory care unit is treated differently again: &ldquo;As of July "
+                "2026, patients living in a memory care unit are not eligible for "
+                "GUIDE.&rdquo; CMS gives the reason that memory care units are "
+                "considered duplicative of GUIDE Model services. If your parent is "
+                "in GUIDE now and you are looking at communities, ask each one "
+                "whether your parent would live in its assisted living or in a "
+                "memory care unit, and ask your parent&rsquo;s GUIDE programme whether "
+                "it has an approved partnership with that community.</p>",
+            ]),
+            ("How to find a GUIDE programme in Illinois", [
+                "<p>CMS&rsquo;s questions and answers give three steps: check "
+                "eligibility; &ldquo;Find a provider serving your area&rdquo;, using "
+                "its participant list, and contact a GUIDE doctor or care team to "
+                "schedule a comprehensive assessment, in person or virtually; then "
+                "the programme submits your parent&rsquo;s information to CMS to "
+                "confirm eligibility. The questions and answers also say: &ldquo;You "
+                "may also contact 1-800-MEDICARE for specific information on "
+                "questions regarding Medicare benefits.&rdquo;</p>",
+                "<p>The participant list is a spreadsheet, last updated October "
+                "2026, with a column for the states in which each participant "
+                "provides services. Filter that column for IL. It lists states, not "
+                "neighbourhoods, and notes that participants may offer GUIDE "
+                "services in multiple locations or virtually, so ask a programme "
+                "whether it serves your parent&rsquo;s address. Your parent&rsquo;s "
+                "own doctor is the other route: the patient fact sheet says "
+                "&ldquo;Your doctor or care team may be participating in a new "
+                "program called GUIDE.&rdquo; The list will not grow with new "
+                "organisations: CMS says the model &ldquo;had only one application "
+                "cycle for health care organizations to participate, which closed in "
+                "early 2024.&rdquo;</p>",
+            ]),
+            ("Other routes to respite in Illinois", [
+                "<p>If your parent cannot use GUIDE, two other routes are covered in "
+                "this library. A parent in hospice can get short inpatient respite: "
+                "Medicare.gov says &ldquo;You may pay 5% of the Medicare-approved "
+                "amount for inpatient respite care (short-term care to help give "
+                "caregivers a rest).&rdquo; "
+                '<a href="/guides/medicare-hospice-benefit-explained/">The guide to '
+                "Medicare&rsquo;s hospice benefit</a> explains the rest. The Illinois "
+                "Department on Aging&rsquo;s Family Caregiver Support Program aims, in "
+                "its words, &ldquo;To lead family caregivers to respite care to enable "
+                "them to be temporarily relieved from their caregiving "
+                "responsibilities&rdquo;; "
+                '<a href="/guides/illinois-family-caregiver-support-program/">the '
+                "guide to help for the caregiver in Illinois</a> explains how to "
+                "reach it. A parent who is eligible for a nursing home level of care "
+                "may also fit PACE; "
+                '<a href="/guides/illinois-pace-program/">the guide to PACE</a> '
+                "explains it, and GUIDE and PACE cannot be combined.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>GUIDE is built to help a parent with dementia stay at home longer. "
+                "Whether home is still the right place is a separate question. "
+                '<a href="/guides/levels-of-senior-care-explained/">Assisted living, '
+                "memory care, skilled nursing and rehabilitation &mdash; what is the "
+                "difference?</a> sets out what each kind of care provides, and "
+                '<a href="/guides/does-medicare-pay-for-senior-care/">the guide to '
+                "what Medicare pays for</a> explains what Medicare does not pay for "
+                "once a parent moves. If you are still working out which level of "
+                'care fits, the free <a href="/">six-question assessment</a> on this '
+                "site walks through that question. It asks for no name, no email and "
+                "no phone number, and your answers never leave your device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -7673,6 +7859,12 @@ CARDS = {
         "Moving a parent to Illinois from another state",
         "What happens to Medicare, a Medicare plan, Medigap and Medicaid when a "
         "parent moves to Illinois, read off Medicare.gov and HFS."),
+    "medicare-guide-model-dementia-care": (
+        "Medicare",
+        "Medicare's GUIDE programme for dementia care",
+        "Care navigation, caregiver support and up to a yearly cap of respite, "
+        "who qualifies, and what changes in assisted living or memory care, "
+        "read off CMS."),
 }
 
 
