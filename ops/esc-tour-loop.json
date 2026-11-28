@@ -7205,8 +7205,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbz1sUgspSr42yV17R",
-   "utc": "2026-11-28T18:16Z",
-   "since_utc": "2026-11-28T18:16Z"
+   "utc": "2026-11-28T18:18Z",
+   "since_utc": "2026-11-28T18:16Z",
+   "productive_min": 0
   },
   "monitor": {
    "last_utc": "2026-11-28T17:43Z"
@@ -9304,9 +9305,9 @@
      91
     ],
     "owner_open": 1,
-    "cooldown_until_utc": "2026-11-28T18:46Z",
-    "last_planned_utc": "2026-11-28T06:46Z",
-    "last_plan_result": "Same evidence as the publish-ready sweep 28 Nov 07:10Z: every qualifying drafts page is in batch #90 and unchanged since port; batch and package #91 clean and mergeable. Nothing to add.",
+    "cooldown_until_utc": "2026-11-29T06:18Z",
+    "last_planned_utc": "2026-11-28T18:18Z",
+    "last_plan_result": "28 Nov 18:20Z: drafts head 64665a7 (last change 08:29Z) vs batch #90 head effa23b vs main: 13 worker pages not on main, all 13 in #90; GUIDES dicts identical except desc/title shortened at port (8 pages, same as the 06:46Z result); moving-parent packet publish-ready with corrections verified and po…",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request"
    },
@@ -9530,6 +9531,7 @@
    }
   ],
   "log": [
+   "2026-11-28T18:18Z publish +0: 28 Nov 18:20Z: drafts head 64665a7 (last change 08:29Z) vs batch #90 head effa23b vs main: 13 worker pages not on main, all 13 in #90; GUIDES dicts identical e…",
    "2026-11-28T07:28Z build +0: 28 Nov 07:3xZ: evidence unchanged since the 27 Nov 19:33Z pass. Make GSC read is still 25 Nov 20:35Z (recorded); every query with >=3 impressions maps to a liv…",
    "2026-11-28T06:46Z publish +0: Same evidence as the publish-ready sweep 28 Nov 07:10Z: every qualifying drafts page is in batch #90 and unchanged since port; batch and package #91 clean and …",
    "2026-11-28T06:45Z demand +1: Search Console (25 Nov read, same as last pass): no new uncovered Illinois query. Public questions searched 28 Nov: deducting a parent's assisted living or mem…",
@@ -9568,8 +9570,7 @@
    "2026-11-23T17:41Z build +0: Looked for decision-stage needs with recorded evidence (public family questions, Search Console, search presence 0/18, competitor gaps) not covered on main or …",
    "2026-11-23T06:28Z demand +0: 2026-11-23 second pass: the two qualifying topics from this session's first pass are now in DEMAND.md Open (8888a72, 5fb913b); remaining candidates from the sa…",
    "2026-11-23T06:28Z partnerships +0: 2026-11-23: no referral_partnerships map item has verdict ACT (R1 waiting, R8 waiting, the rest dropped); R1 class closed to new emails; one email draft alread…",
-   "2026-11-23T06:28Z distribution +0: 2026-11-23: all distribution map items already have verdicts (D1 active within posting cap; P-1122-01 post text already ready for operator; D2/D11/D14 watch; D…",
-   "2026-11-23T06:28Z technical +0: 2026-11-23: main clone checks pass (check-guides.js 2696/2696, test.js 768/768, checklist PDF test 0 failed; check-mobile-nav skipped, no websockets). Live cra…"
+   "2026-11-23T06:28Z distribution +0: 2026-11-23: all distribution map items already have verdicts (D1 active within posting cap; P-1122-01 post text already ready for operator; D2/D11/D14 watch; D…"
   ],
   "budget_hours_per_day": 6,
   "budget_hours_per_week": 28,
@@ -9599,9 +9600,9 @@
     "evidence": "ops/reviews/ packets; open pull requests; the asset on drafts and its absence from main.",
     "output": "One publish-batch task for this session (key publish-batch:<YYYYMMDD>-<n>) covering all of them: procedure step 7, Publish package.",
     "why": "Publishing is the step that turns drafts into visitors.",
-    "last_checked_utc": "2026-11-28T06:46Z",
-    "next_check_utc": "2026-11-28T18:46Z",
-    "last_result": "12 worker pages on drafts not on main; all 12 in open batch #90 (head 4815ca1). Field-by-field compare of GUIDES dicts (drafts vs batch): 8 identical; home-care-or-assisted-living-illinois identical; money-management, responsible-party, va-home-based differ only in title/desc shortened at port to m…",
+    "last_checked_utc": "2026-11-28T18:18Z",
+    "next_check_utc": "2026-11-29T06:18Z",
+    "last_result": "28 Nov 18:20Z: same evidence as plan:publish this session: every qualifying drafts page (13) is in open batch #90 (effa23b) and unchanged on drafts since port except the port-time title/desc shortening; #90 and #91 mergeable_state clean. No batch task needed.",
     "last_added": 0
    },
    {
@@ -9771,6 +9772,7 @@
    }
   ],
   "sweep_log": [
+   "2026-11-28T18:18Z publish-ready +0: 28 Nov 18:20Z: same evidence as plan:publish this session: every qualifying drafts page (13) is in open batch #90 (effa23b) and unchanged on drafts since port …",
    "2026-11-28T07:28Z live-accuracy +0: 28 Nov 07:3xZ: 31/32 live guides have packets. Only check-illinois-inspection-records remains; its 9 ilga.gov sources are still unreadable (curl: SSL 'unable t…",
    "2026-11-28T07:28Z asset-gaps +0: 28 Nov 07:3xZ: same evidence as the build plan pass minutes earlier (GSC 25 Nov read unchanged, DEMAND.md Open/Done, 44 drafts slugs, 32 main slugs, research/n…",
    "2026-11-28T06:46Z search-console +0: No Search Console read newer than 2026-11-25T20:35Z (this session's Make payload repeats it; recorded 26 Nov). Its candidates were worked earlier (#93/#96 Medi…",
