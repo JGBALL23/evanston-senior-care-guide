@@ -146,27 +146,6 @@
    "note": "2026-11-26 cse_014eaiSdDK6VjczHrPrWrgM1: the rate-change and contract rules sit in 210 ILCS 9/90 (SRC ilcs_al_90 on main) and 77 Ill. Adm. Code 295 on ilga.gov; ilga.gov unreadable (curl TLS 000, WebFetch 503). 2026-11-27T06:30Z cse_014eaiSeY3WV1Qzjy2ZNkkuN: postponement 2: ilga.gov still unreadable (curl exit 60 TLS, WebFetch 503 on fulltext.asp DocName=021000090K90). A third postponement goes into the package as a lettered decision. 2026-11-27T18:36Z cse_014eaiSbgkYkmzevMK2yQoyV (early try, not a postponement): curl www.ilga.gov/ilga.gov exit 60 (TLS chain), beta.ilga.gov refused by the session's egress proxy (CONNECT 502), WebFetch 503 on Documents/legislation/ilcs/documents/021000090K90.htm. Not routed around. 2026-11-28T06:43Z cse_014eaiScD9A2D9TRc6UYLPwd: postponement 3: curl www.ilga.gov fulltext exit 60 (TLS), WebFetch 503. Third postponement: next package cut carries one lettered decision (ilga.gov unreadable from worker sessions; supervising session or operator can fetch 210 ILCS 9/90 and 77 Ill. Adm. Code 295)."
   },
   {
-   "id": "ACQ-164",
-   "task": "After package #91 merges: correct the CARDS entry of medicare-home-health-care (Medicare pays $0 -> With Original Medicare, your parent pays $0; Medicare.gov: You pay nothing for covered home health services, and Medicare Advantage members check with their plan) in a review pull request, rebuild, all suites, reader check",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "correct:medicare-home-health-care:card-payer",
-   "priority": 2,
-   "evidence": "ops/reviews/live/medicare-home-health-care.md addendum 2026-11-26; the card rebuilds /guides/ and every related-guide card, which the library-date rule keeps out of #89 while batch #90 is open",
-   "expected_tour_acquisition_value": "the same cost statement corrected wherever the guide is listed",
-   "impact": 2,
-   "confidence": 5,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "card corrected in a review pull request with checks passing and a verify-live task",
-   "status": "ready",
-   "found_utc": "2026-11-26T17:55Z",
-   "waiting_for": null,
-   "not_before_utc": null,
-   "note": "2026-11-28T21:55Z supervisor: released. Package #91 (with #90's first 13 guides) was merged at 21:16Z and has been live since 21:30Z on 28 Nov, so the card change no longer collides with an open batch."
-  },
-  {
    "id": "ACQ-201",
    "task": "When HFS posts its 2027 spousal impoverishment standards (provider notice; the 2026 one is prn260122a, dated 22 January 2026): prepare a review pull request against main (claude/hfs-spousal-2027) moving csra_2026 ($143,172) and csmna_2026 ($4,066.50) in illinois-medicaid-long-term-care (and any other live page using those generator figures) to the 2027 standards, each with the HFS notice sentence, and the guide's 'for 2026, effective 1 January 2026' wording to the new year; keep the library date rule (listed).",
    "workstream": "technical",
@@ -250,6 +229,21 @@
    "score": 6.0,
    "found_utc": "2026-11-28T18:12Z",
    "note": "2026-11-28T21:55Z supervisor: released. Package #91 is merged and live since 28 Nov 21:30Z; the plan-choice section is on main now. Build the review pull request against main."
+  },
+  {
+   "id": "ACQ-228",
+   "task": "Verify the corrections to medicare-home-health-care (card text, PR #99 commit 7e2fbf1)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:medicare-home-health-care:7e2fbf1",
+   "priority": 1,
+   "evidence": "PR #99, commit 7e2fbf1 on claude/card-home-health-payer",
+   "expected_tour_acquisition_value": "quality gate before the card correction enters a package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-11-28T22:05Z"
   }
  ],
  "completed": [
@@ -6683,6 +6677,33 @@
    "lesson": "A held-back title change can be re-applied cleanly once the adjacent-line PR merges; keep the evidence and the exact text in the task so the follow-up needs no re-research.",
    "done_utc": "2026-11-28T22:02Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-164",
+   "task": "After package #91 merges: correct the CARDS entry of medicare-home-health-care (Medicare pays $0 -> With Original Medicare, your parent pays $0; Medicare.gov: You pay nothing for covered home health services, and Medicare Advantage members check with their plan) in a review pull request, rebuild, all suites, reader check",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "correct:medicare-home-health-care:card-payer",
+   "priority": 2,
+   "evidence": "ops/reviews/live/medicare-home-health-care.md addendum 2026-11-26; the card rebuilds /guides/ and every related-guide card, which the library-date rule keeps out of #89 while batch #90 is open",
+   "expected_tour_acquisition_value": "the same cost statement corrected wherever the guide is listed",
+   "impact": 2,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "card corrected in a review pull request with checks passing and a verify-live task",
+   "status": "done",
+   "found_utc": "2026-11-26T17:55Z",
+   "waiting_for": null,
+   "not_before_utc": null,
+   "note": "2026-11-28T21:55Z supervisor: released. Package #91 (with #90's first 13 guides) was merged at 21:16Z and has been live since 21:30Z on 28 Nov, so the card change no longer collides with an open batch.",
+   "result": "Review PR #99 (claude/card-home-health-payer, 7e2fbf1) against main: the medicare-home-health-care CARDS text now says 'With Original Medicare, your parent pays $0 for a covered home health visit (in a Medicare Advantage plan, check with the plan)', matching the description and short answer corrected in #89 and Medicare.gov Home health services, Costs ('You pay nothing for covered home health services.'). Rebuild changes /guides/ and the four guides that show the card; no date, sitemap or test change. All suites pass; mobile-nav not run (websockets). Independent reader check queued as ACQ-228 (agent started in this session).",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#99"
+   },
+   "done_utc": "2026-11-28T22:05Z"
   }
  ],
  "blocked": [],
@@ -6693,7 +6714,7 @@
   "picked": "none",
   "why": "Worked: build plan pass and asset-gaps sweep, 0 added (evidence unchanged since 25 Nov GSC read; ACQ-118 still blocked by ilga.gov); stopped: no-worthwhile-work; resume: search-presence sweep 29 Nov 00:50Z"
  },
- "last_verified_action": "ACQ-102 done 2026-11-28T22:02Z: Review PR #98 (claude/serp-title-preadmission-redate, 2be1ad6) against main: pre-admission screening title 'Illinois Nursing Home Pre-Admission Screening (DON,…",
+ "last_verified_action": "ACQ-164 done 2026-11-28T22:05Z: Review PR #99 (claude/card-home-health-payer, 7e2fbf1) against main: the medicare-home-health-care CARDS text now says 'With Original Medicare, your parent pay…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -7414,13 +7435,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScZMLLVQZNL95EFCjS",
-   "utc": "2026-11-28T22:03Z",
+   "utc": "2026-11-28T22:05Z",
    "since_utc": "2026-11-28T21:57Z",
    "productive_min": 6,
    "deliverables": [
     "verification:main 86b8b6a",
-    "pr:#98"
-   ]
+    "pr:#98",
+    "pr:#99"
+   ],
+   "current": {
+    "what": "ACQ-228",
+    "since_utc": "2026-11-28T22:05Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-11-28T17:43Z"
@@ -9841,8 +9867,10 @@
     "outcome": "pages that load, get crawled and keep visitors",
     "owner_wip_limit": 2,
     "plan_cooldown_hours": 72,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     99
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-11-26T06:34Z",
     "last_plan_result": "26 Nov 06:3xZ crawl: all 36 sitemap URLs 200 under 3 s; robots.txt 200; 202 distinct hrefs, every internal path 200; outbound links 200 except truleeevanston.com and presbyterianliving.org (403 to scripts; WebFetch shows the Westminster Place contact page loads); ilga.gov unreachable from this envi…"
