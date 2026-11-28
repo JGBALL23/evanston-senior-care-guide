@@ -7103,7 +7103,7 @@ GUIDES = [
         "title": "Medicare's GUIDE Dementia Programme: Respite and Support",
         "h1": "Does Medicare help with dementia care and respite for a parent at home?",
         "desc": ("Medicare's GUIDE Model: care navigation, caregiver support and "
-                 "respite for people with dementia, who qualifies, and what changes "
+                 "respite for dementia, who qualifies, and what changes "
                  "in assisted living or memory care."),
         "intent": "Medicare help with dementia care and respite for a family caregiver",
         "answer": ("<strong>Sometimes, through a Medicare pilot called the GUIDE "
