@@ -277,23 +277,22 @@
    "found_utc": "2026-11-28T18:12Z"
   },
   {
-   "id": "ACQ-223",
-   "task": "Build a guide on drafts: does Medicare help with dementia care and respite for a parent at home in Illinois? Medicare's GUIDE Model (care navigation, 24/7 line, caregiver training, respite up to $2,500 a year), who is eligible (Original Medicare Parts A and B, not hospice or PACE, not in a long-term nursing home; what changes for a parent living in assisted living), how to find an Illinois participant on CMS's list, and how it fits with the Illinois family caregiver and hospice respite routes the library already covers.",
+   "id": "ACQ-224",
+   "task": "Review medicare-guide-model-dementia-care under the review rules",
    "workstream": "build",
    "lane": "build",
-   "source": "plan",
-   "key": "build:medicare-guide-model-dementia-illinois",
-   "evidence": "Competitor-gap finding, web results read 2026-11-28 for 'does Medicare pay for respite care for a parent with dementia' and 'GUIDE model dementia respite Illinois': national publishers (AARP, GoodRx, GoHealth, Fortune) and CMS only; no Illinois-specific official-source explainer. cms.gov GUIDE page read 2026-11-28 (model began 1 July 2024, runs 8 years; respite up to $2,500 annually); CMS participant list 'Last updated October 2026' lists Illinois participants (Chicago-area academic, hospice and memory-center programs plus multi-state telehealth programs). Library: only one sentence on GUIDE in drafts noticed-changes-in-parent-holiday-visit; no guide on main or drafts covers it; DEMAND.md Open/Done do not list it.",
-   "expected_tour_acquisition_value": "Families caring for a parent with dementia near Evanston are the memory-care decision audience; a sourced page answering what Medicare does and does not pay, including what changes after a move to assisted living, brings them to the assessment and tour path",
+   "source": "followup",
+   "key": "review:medicare-guide-model-dementia-care",
+   "priority": 1,
+   "evidence": "build commit drafts 95b032a (ACQ-223, cse_014eaiScbwrV3He7oNLsZu4e)",
+   "expected_tour_acquisition_value": "quality gate before publication",
    "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "priority": 2,
+   "confidence": 4,
+   "effort": 1,
    "executor": "worker (research and preparation only)",
-   "done_when": "page committed to drafts under ROUTINE.md with the five checks passing and every quotation FOUND by the quotation checker, DEMAND.md Done line added, review task keyed review:<slug> added and worked by an independent reader agent",
-   "score": 3.0,
+   "done_when": "packet at ops/reviews/medicare-guide-model-dementia-care.md with its counts and verdict",
    "status": "ready",
-   "found_utc": "2026-11-28T18:24Z"
+   "found_utc": "2026-11-28T18:29Z"
   }
  ],
  "completed": [
@@ -6526,6 +6525,44 @@
    },
    "done_utc": "2026-11-28T18:23Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-223",
+   "task": "Build a guide on drafts: does Medicare help with dementia care and respite for a parent at home in Illinois? Medicare's GUIDE Model (care navigation, 24/7 line, caregiver training, respite up to $2,500 a year), who is eligible (Original Medicare Parts A and B, not hospice or PACE, not in a long-term nursing home; what changes for a parent living in assisted living), how to find an Illinois participant on CMS's list, and how it fits with the Illinois family caregiver and hospice respite routes the library already covers.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:medicare-guide-model-dementia-illinois",
+   "evidence": "Competitor-gap finding, web results read 2026-11-28 for 'does Medicare pay for respite care for a parent with dementia' and 'GUIDE model dementia respite Illinois': national publishers (AARP, GoodRx, GoHealth, Fortune) and CMS only; no Illinois-specific official-source explainer. cms.gov GUIDE page read 2026-11-28 (model began 1 July 2024, runs 8 years; respite up to $2,500 annually); CMS participant list 'Last updated October 2026' lists Illinois participants (Chicago-area academic, hospice and memory-center programs plus multi-state telehealth programs). Library: only one sentence on GUIDE in drafts noticed-changes-in-parent-holiday-visit; no guide on main or drafts covers it; DEMAND.md Open/Done do not list it.",
+   "expected_tour_acquisition_value": "Families caring for a parent with dementia near Evanston are the memory-care decision audience; a sourced page answering what Medicare does and does not pay, including what changes after a move to assisted living, brings them to the assessment and tour path",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "page committed to drafts under ROUTINE.md with the five checks passing and every quotation FOUND by the quotation checker, DEMAND.md Done line added, review task keyed review:<slug> added and worked by an independent reader agent",
+   "score": 3.0,
+   "status": "done",
+   "found_utc": "2026-11-28T18:24Z",
+   "result": "Built medicare-guide-model-dementia-care on drafts (95b032a): Medicare's GUIDE Model for families of a parent with dementia: what it provides (care navigation, 24/7 line, caregiver training, respite; no cost sharing), eligibility (Parts A and B, not Medicare Advantage/SNP/PACE/hospice, not a long-term nursing home resident or memory care unit), respite only for moderate and high complexity tiers with the cap ($2,500 on the model page, $2,625 for PY 2026 in the payment paper), what changes after a move to assisted living (approved partnership needed since 1 July 2026, no GUIDE respite) or memory care (not eligible since July 2026), how to find an Illinois participant on CMS's list, and hospice and IDoA respite alternatives. Five checks pass (mobile-nav skipped: no websockets); quotecheck 26/26 FOUND. Review task queued for an independent reader.",
+   "sources": [
+    "https://www.cms.gov/priorities/innovation/innovation-models/guide",
+    "https://www.cms.gov/priorities/innovation/guide/faqs",
+    "https://www.cms.gov/priorities/innovation/files/guide-model-patient-caregiver-fs.pdf",
+    "https://www.cms.gov/files/document/guide-model-overview-fs.pdf",
+    "https://www.cms.gov/priorities/innovation/files/guide-payment-methodology-paper.pdf",
+    "https://www.cms.gov/priorities/innovation/files/guide-participant-list.xlsx",
+    "https://www.medicare.gov/coverage/cognitive-assessment-care-plan-services",
+    "https://www.medicare.gov/coverage/hospice-care",
+    "https://ilaging.illinois.gov/programs/caregiver/program.html"
+   ],
+   "lesson": "CMS changed GUIDE for assisted living and memory care residents from July 2026; family-facing pages from 2024-25 do not say so, which is the gap.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "drafts 95b032a"
+   },
+   "done_utc": "2026-11-28T18:29Z",
+   "minutes": 5
   }
  ],
  "blocked": [],
@@ -6536,7 +6573,7 @@
   "picked": "none",
   "why": "Worked: publish plan and publish-ready sweep +0 (all 13 drafts pages already in batch #90 inside package #91); project discovery lens benchmarks: no project. stopped: no-worthwhile-work; resume: 19:28Z planner cooldown and asset-gaps sweep"
  },
- "last_verified_action": "ACQ-222 done 2026-11-28T18:23Z: Post text P-1203-OEP is ready for the outreach operator in growth.json: Medicare Open Enrollment ends Monday 7 Dec 2026; free, unbiased SHIP counseling (1-800-…",
+ "last_verified_action": "ACQ-223 done 2026-11-28T18:29Z: Built medicare-guide-model-dementia-care on drafts (95b032a): Medicare's GUIDE Model for families of a parent with dementia: what it provides (care navigation,…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -7257,11 +7294,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScbwrV3He7oNLsZu4e",
-   "utc": "2026-11-28T18:24Z",
+   "utc": "2026-11-28T18:29Z",
    "since_utc": "2026-11-28T18:20Z",
-   "productive_min": 4,
+   "productive_min": 9,
    "deliverables": [
-    "post_text:ops/growth.json ready P-1203-OEP"
+    "post_text:ops/growth.json ready P-1203-OEP",
+    "guide:drafts 95b032a"
    ]
   },
   "monitor": {
@@ -9406,7 +9444,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [],
-    "owner_open": 9,
+    "owner_open": 10,
     "cooldown_until_utc": "2026-11-28T19:28Z",
     "last_planned_utc": "2026-11-28T07:28Z",
     "last_plan_result": "28 Nov 07:3xZ: evidence unchanged since the 27 Nov 19:33Z pass. Make GSC read is still 25 Nov 20:35Z (recorded); every query with >=3 impressions maps to a live or drafts page (Medicare/assisted-living cluster -> does-medicare-pay-for-senior-care, PJ01 waiting on #96; VA caregiver, advance directiv…",
