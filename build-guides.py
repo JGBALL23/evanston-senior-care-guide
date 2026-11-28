@@ -8591,9 +8591,10 @@ CARDS = {
     "medicare-home-health-care": (
         "Medicare",
         "Does Medicare pay for a home health aide or nurse at home?",
-        "Medicare pays $0 for a covered home health visit — but only "
-        "while a doctor-ordered skilled need and homebound status both "
-        "hold, and a home health aide alone is never covered."),
+        "With Original Medicare, your parent pays $0 for a covered home "
+        "health visit (in a Medicare Advantage plan, check with the plan) — "
+        "but only while a doctor-ordered skilled need and homebound status "
+        "both hold, and a home health aide alone is never covered."),
     "medicare-extra-help-prescription-drug-costs": (
         "Medicare",
         "Does your parent qualify for Extra Help with drug costs?",
