@@ -1,0 +1,24 @@
+REPRODUCTION 1: actual state 72659f65 (before the close) + the deployed helper edb2cade, close re-run at 08:39Z with the session's own arguments
+exit 0
+{
+ "next": "no",
+ "wake_minutes": 529,
+ "eligible_left": 0,
+ "next_due_utc": "2026-11-28T17:58Z",
+ "backlog_discovery": {
+  "utc": "2026-11-28T08:39Z",
+  "run": "cse_014eaiSatXS1q27vkUDbsXyD",
+  "explorations": 3,
+  "avenue_classes": [
+   "needs",
+   "quality",
+   "search"
+  ],
+  "tasks_added": 2,
+  "skipped": null,
+  "rest_hours": 12
+ }
+}
+re-run  : exhausted_until_utc=2026-11-28T20:39Z last_conclusion={"utc": "2026-11-28T08:39Z", "run": "cse_014eaiSatXS1q27vkUDbsXyD", "explorations": 3, "avenue_classes": ["needs", "quality", "search"], "tasks_added": 2, "skipped": null, "rest_hours": 12}
+real    : exhausted_until_utc=2026-11-28T20:39Z
+re-run record equals the real record (next, wake, next_due, backlog_discovery, stop_reason, productive_min): True
