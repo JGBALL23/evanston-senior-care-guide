@@ -7177,10 +7177,13 @@ GUIDES = [
                 "sub-set is: &ldquo;aligned patients in the moderate and high "
                 "complexity dyad tiers are eligible for GUIDE Model Respite "
                 "Services&rdquo;. The paper&rsquo;s table of tiers shows that both of "
-                "those tiers are for patients with a caregiver and moderate or "
-                "severe dementia; a parent with mild dementia, or without a "
-                "caregiver, is placed in a tier without GUIDE respite. Ask the "
-                "programme which tier your parent is in.</p>",
+                "those tiers are for patients with moderate or severe dementia who "
+                "have a primary caregiver, which the paper defines as a relative, or "
+                "an unpaid nonrelative, who helps the patient with daily activities "
+                "and is named when the patient joins. A parent with mild dementia, or "
+                "whose only regular help is a paid aide who is not a relative, is "
+                "placed in a tier without GUIDE respite. Ask the programme which tier "
+                "your parent is in.</p>",
                 "<p>Respite can be given at home, at an adult day centre or in a "
                 "24-hour facility; the model page describes it as covering services "
                 "&ldquo;including in-home care, adult day center programs, and "
