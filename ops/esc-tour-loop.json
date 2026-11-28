@@ -231,21 +231,6 @@
    "note": "2026-11-28T21:55Z supervisor: released. Package #91 is merged and live since 28 Nov 21:30Z; the plan-choice section is on main now. Build the review pull request against main."
   },
   {
-   "id": "ACQ-229",
-   "task": "Verify the corrections to medicare-home-health-care (card text, PR #99 commit 34815b4)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:medicare-home-health-care:34815b4",
-   "priority": 1,
-   "evidence": "commit 34815b4",
-   "expected_tour_acquisition_value": "quality gate before the change enters a package",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-11-28T22:09Z"
-  },
-  {
    "id": "ACQ-230",
    "task": "Verify the addition to does-medicare-pay-for-senior-care (Medigap caveat, PR #100 commit fd2e8af)",
    "workstream": "search",
@@ -6743,6 +6728,31 @@
     "ref": "ops/reviews/live/medicare-home-health-care.md"
    },
    "done_utc": "2026-11-28T22:09Z"
+  },
+  {
+   "id": "ACQ-229",
+   "task": "Verify the corrections to medicare-home-health-care (card text, PR #99 commit 34815b4)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:medicare-home-health-care:34815b4",
+   "priority": 1,
+   "evidence": "commit 34815b4",
+   "expected_tour_acquisition_value": "quality gate before the change enters a package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-11-28T22:09Z",
+   "result": "Independent reader (second agent in this session) checked 34815b4 on PR #99: the card sentence now matches Medicare.gov Home health services in Costs ('You pay nothing...'; Medicare Advantage 'or another Medicare health plan, check with your plan'), Provider requirements ('a doctor or health care provider (like a nurse practitioner)'), Who's eligible and Coverage details; quotecheck 5/5 FOUND; scope defects 0. Corrections verified; #99 (7e2fbf1+34815b4) is ready for the next package. Reader noted, outside this commit, Medicare.gov's expandable section on home health agencies in Florida, Illinois, Ohio, North Carolina or Texas, which the guide does not mention (not read: behind an expander).",
+   "verdicts": {
+    "34815b4": "Corrections verified"
+   },
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/medicare-home-health-care.md"
+   },
+   "done_utc": "2026-11-28T22:11Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -6753,7 +6763,7 @@
   "picked": "none",
   "why": "Worked: build plan pass and asset-gaps sweep, 0 added (evidence unchanged since 25 Nov GSC read; ACQ-118 still blocked by ilga.gov); stopped: no-worthwhile-work; resume: search-presence sweep 29 Nov 00:50Z"
  },
- "last_verified_action": "ACQ-228 done 2026-11-28T22:09Z: Independent reader (agent in this session) checked 7e2fbf1 on PR #99 and reopened it: the card said 'doctor-ordered' (Medicare.gov Provider requirements: 'a do…",
+ "last_verified_action": "ACQ-229 done 2026-11-28T22:11Z: Independent reader (second agent in this session) checked 34815b4 on PR #99: the card sentence now matches Medicare.gov Home health services in Costs ('You pay…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -7474,19 +7484,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScZMLLVQZNL95EFCjS",
-   "utc": "2026-11-28T22:10Z",
+   "utc": "2026-11-28T22:11Z",
    "since_utc": "2026-11-28T21:57Z",
-   "productive_min": 6,
+   "productive_min": 7,
    "deliverables": [
     "verification:main 86b8b6a",
     "pr:#98",
     "pr:#99",
+    "verification:ops/reviews/live/medicare-home-health-care.md",
     "verification:ops/reviews/live/medicare-home-health-care.md"
-   ],
-   "current": {
-    "what": "ACQ-229",
-    "since_utc": "2026-11-28T22:10Z"
-   }
+   ]
   },
   "monitor": {
    "last_utc": "2026-11-28T17:43Z"
