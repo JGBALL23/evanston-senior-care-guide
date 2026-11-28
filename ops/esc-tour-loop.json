@@ -277,22 +277,22 @@
    "found_utc": "2026-11-28T18:12Z"
   },
   {
-   "id": "ACQ-224",
-   "task": "Review medicare-guide-model-dementia-care under the review rules",
+   "id": "ACQ-225",
+   "task": "Verify the corrections to medicare-guide-model-dementia-care",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:medicare-guide-model-dementia-care",
+   "key": "verify:medicare-guide-model-dementia-care:bfeea55",
    "priority": 1,
-   "evidence": "build commit drafts 95b032a (ACQ-223, cse_014eaiScbwrV3He7oNLsZu4e)",
+   "evidence": "correction commit drafts bfeea55 per ops/reviews/medicare-guide-model-dementia-care.md",
    "expected_tour_acquisition_value": "quality gate before publication",
    "impact": 3,
    "confidence": 4,
    "effort": 1,
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/medicare-guide-model-dementia-care.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-11-28T18:29Z"
+   "found_utc": "2026-11-28T18:33Z"
   }
  ],
  "completed": [
@@ -6563,6 +6563,33 @@
    },
    "done_utc": "2026-11-28T18:29Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-224",
+   "task": "Review medicare-guide-model-dementia-care under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:medicare-guide-model-dementia-care",
+   "priority": 1,
+   "evidence": "build commit drafts 95b032a (ACQ-223, cse_014eaiScbwrV3He7oNLsZu4e)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/medicare-guide-model-dementia-care.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-11-28T18:29Z",
+   "result": "Independent reader agent reviewed medicare-guide-model-dementia-care at drafts 95b032a: 26 quotations FOUND, 34 claims scope-checked, 2 scope defects (year of the respite cap), verdict publish-ready after corrections. Corrections C1 and C2 and recommended additions A1, A3, A4, A5 applied as drafts bfeea55 (checks pass, quotecheck 27/27); A2 left open. Verification of the corrections queued as verify:medicare-guide-model-dementia-care:bfeea55.",
+   "verdicts": [
+    "publish-ready after corrections"
+   ],
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/medicare-guide-model-dementia-care.md"
+   },
+   "done_utc": "2026-11-28T18:33Z"
   }
  ],
  "blocked": [],
@@ -6573,7 +6600,7 @@
   "picked": "none",
   "why": "Worked: publish plan and publish-ready sweep +0 (all 13 drafts pages already in batch #90 inside package #91); project discovery lens benchmarks: no project. stopped: no-worthwhile-work; resume: 19:28Z planner cooldown and asset-gaps sweep"
  },
- "last_verified_action": "ACQ-223 done 2026-11-28T18:29Z: Built medicare-guide-model-dementia-care on drafts (95b032a): Medicare's GUIDE Model for families of a parent with dementia: what it provides (care navigation,…",
+ "last_verified_action": "ACQ-224 done 2026-11-28T18:33Z: Independent reader agent reviewed medicare-guide-model-dementia-care at drafts 95b032a: 26 quotations FOUND, 34 claims scope-checked, 2 scope defects (year of …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -7294,12 +7321,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScbwrV3He7oNLsZu4e",
-   "utc": "2026-11-28T18:29Z",
+   "utc": "2026-11-28T18:33Z",
    "since_utc": "2026-11-28T18:20Z",
-   "productive_min": 9,
+   "productive_min": 10,
    "deliverables": [
     "post_text:ops/growth.json ready P-1203-OEP",
-    "guide:drafts 95b032a"
+    "guide:drafts 95b032a",
+    "review_packet:ops/reviews/medicare-guide-model-dementia-care.md"
    ]
   },
   "monitor": {
@@ -9997,6 +10025,16 @@
    "exhausted_until_utc": "",
    "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-11-28T18:32Z",
+     "run": "cse_014eaiScbwrV3He7oNLsZu4e",
+     "key": "quality-medicare-respite-claims-vs-guide-model",
+     "avenue": "quality",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 28 Nov 2026: main and package #91 build-guides.py for every respite and custodial-care claim about Medicare; medicare.gov/coverage/long-term-care ('Medicare doesn't pay for long-term care'; 'You pay all costs for non-covered services, including most long-term care'); cms.gov GUIDE overview fact sheet (respite 'is…"
+    },
     {
      "utc": "2026-11-28T18:24Z",
      "run": "cse_014eaiScbwrV3He7oNLsZu4e",
