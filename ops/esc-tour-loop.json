@@ -6659,10 +6659,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-11-28T18:49Z",
-  "event": "Make controller: completion of cse_014eaiScbwrV3He7oNLsZu4e",
-  "picked": "none ready",
-  "why": "Worked: backlog discovery, 4 avenues (search, quality, needs, channels), 0 new tasks; stopped: no-worthwhile-work; resume: 19:28Z planner and asset-gaps sweep"
+  "utc": "2026-11-28T19:28Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "picked": "none",
+  "why": "Worked: build plan pass and asset-gaps sweep, 0 added (evidence unchanged since 25 Nov GSC read; ACQ-118 still blocked by ilga.gov); stopped: no-worthwhile-work; resume: search-presence sweep 29 Nov 00:50Z"
  },
  "last_verified_action": "ACQ-227 done 2026-11-28T18:44Z: Ported medicare-guide-model-dementia-care into the open publish batch #90 (branch claude/publish-batch-20261125-1, commit 40012b3), RELATED entry plus inbound …",
  "last_stop": {
@@ -6743,7 +6743,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "Next: 19:28Z planner cooldown ends (build lane) and sweep asset-gaps is due; 29 Nov 05:00Z package cut, 06:00Z PJ07 step. Backlog discovery rests 12 h after 4 empty avenues. Waiting on Joseph: merge of package #91 (unblocks PJ01, PJ02, PJ04, PJ06 measurement and ACQ-012/017/102/164/221), ACQ-212 irs.gov host; ACQ-118 blocked by ilga.gov.",
+ "next_discovery": "Next: 29 Nov 00:50Z search-presence sweep; 05:00Z package cut; 06:00Z project step; 06:49Z backlog discovery rest ends; 07:28Z build plan/asset-gaps (0 added 28 Nov 19:28Z, evidence unchanged). Waiting on Joseph: merge of package #91 (unblocks PJ01, PJ02, PJ04, PJ06 measurement and ACQ-012/017/102/164/221), ACQ-212 irs.gov host; ACQ-118 blocked by ilga.gov.",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -7384,15 +7384,65 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeWU15meHLhDdMuywA",
-   "utc": "2026-11-28T19:28Z",
-   "since_utc": "2026-11-28T19:27Z",
-   "productive_min": 0
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-11-28T17:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeWU15meHLhDdMuywA",
+    "start_utc": "2026-11-28T19:27Z",
+    "end_utc": "2026-11-28T19:28Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: build plan pass and asset-gaps sweep, 0 added (evidence unchanged since 25 Nov GSC read; ACQ-118 still blocked by ilga.gov); stopped: no-worthwhile-work; resume: search-presence sweep 29 Nov 00:50Z",
+    "done": 0,
+    "changed": 2,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 292,
+    "next_due_utc": "2026-11-29T00:50Z",
+    "plan_due": false,
+    "saturated": [
+     "demand"
+    ],
+    "budget_used_hours_24h": 2.8,
+    "budget_used_hours_7d": 9.6,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "build lane plan: 0 (GSC 25 Nov read unchanged, all queries map to pages, drafts/main slugs and DEMAND checked, two fresh searches covered); asset-gaps sweep: 0 (same evidence); demand lane saturated; publish cooling until 29 Nov 06:18Z; search cooling until 29 Nov 06:47Z; sweeps demand-questions and draft-review waiting on Joseph; backlog fallback resting until 29 Nov 06:49Z; frontier not due (13 answered in 24h, none open); projects PJ01-PJ07 have no step due; package cut done today; monitor ran 17:43Z",
+    "resume_when": "sweep angle search-presence at 2026-11-29T00:50Z; package cut 05:00Z; a new Make Search Console read; merge of package #91",
+    "sweep_due_left": [],
+    "sessions_24h": 20,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeLrZ8RcaF3AZEJ9dZ",
     "start_utc": "2026-11-28T18:45Z",
@@ -9569,17 +9619,9 @@
    }
   ],
   "next": {
-   "written_utc": "2026-11-28T18:49Z",
+   "written_utc": "2026-11-28T19:28Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-11-28T19:28Z",
-     "what": "planner cooldown ends"
-    },
-    {
-     "utc": "2026-11-28T19:28Z",
-     "what": "sweep angle asset-gaps"
-    },
     {
      "utc": "2026-11-29T00:50Z",
      "what": "sweep angle search-presence"
@@ -9595,6 +9637,14 @@
     {
      "utc": "2026-11-29T06:00Z",
      "what": "project step"
+    },
+    {
+     "utc": "2026-11-29T06:18Z",
+     "what": "planner cooldown ends"
+    },
+    {
+     "utc": "2026-11-29T06:18Z",
+     "what": "sweep angle publish-ready"
     }
    ]
   },
