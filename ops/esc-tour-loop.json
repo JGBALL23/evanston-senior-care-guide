@@ -207,25 +207,6 @@
    "found_utc": "2026-11-28T08:14Z",
    "not_before_utc": "2026-12-08T15:00Z",
    "not_before": "Data: HFS 2027 SLP room-and-board notice (last year issued 26 Nov) and the 2027 Extra Help cap on medicare.gov/medicare-savings-programs; neither posted on 28 Nov 2026. Same December window as ACQ-043."
-  },
-  {
-   "id": "ACQ-232",
-   "task": "Publish batch: port medicare-guide-model-dementia-care (packet publish-ready after corrections, corrections verified 28 Nov; drafts b003d89) into a new publish batch from main",
-   "workstream": "publish",
-   "lane": "publish",
-   "source": "plan",
-   "key": "publish:batch-20261128-1",
-   "evidence": "ops/reviews/medicare-guide-model-dementia-care.md: counts line, 'Verdict: publish-ready after corrections', Corrections verified 2026-11-28 (72320a1, b003d89); drafts head b003d89; not on main 86b8b6a; no open publish batch (#90 merged in #91 on 28 Nov)",
-   "expected_tour_acquisition_value": "a live guide for families of a parent with dementia asking whether Medicare helps with dementia care and respite, a decision-stage need on the memory care path to a tour",
-   "impact": 3,
-   "confidence": 5,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "one review pull request 'Publish batch: 1 guides' against main with the build, every suite and the quotation checker passing; controller/package/batch set",
-   "score": 7.5,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-11-28T22:16Z"
   }
  ],
  "completed": [
@@ -6813,6 +6794,32 @@
    },
    "done_utc": "2026-11-28T22:14Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-232",
+   "task": "Publish batch: port medicare-guide-model-dementia-care (packet publish-ready after corrections, corrections verified 28 Nov; drafts b003d89) into a new publish batch from main",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "plan",
+   "key": "publish:batch-20261128-1",
+   "evidence": "ops/reviews/medicare-guide-model-dementia-care.md: counts line, 'Verdict: publish-ready after corrections', Corrections verified 2026-11-28 (72320a1, b003d89); drafts head b003d89; not on main 86b8b6a; no open publish batch (#90 merged in #91 on 28 Nov)",
+   "expected_tour_acquisition_value": "a live guide for families of a parent with dementia asking whether Medicare helps with dementia care and respite, a decision-stage need on the memory care path to a tour",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "one review pull request 'Publish batch: 1 guides' against main with the build, every suite and the quotation checker passing; controller/package/batch set",
+   "score": 7.5,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-11-28T22:16Z",
+   "result": "Publish batch PR #101 (claude/publish-batch-20261128-1, 8673870) from main: 'Publish guide: Medicare's GUIDE Dementia Programme: Respite and Support', ported unchanged from drafts b003d89 (GUIDES dict, CARDS entry, six cms_guide SRC entries) with a RELATED entry (family-caregiver support, memory care, hospice) and inbound cards from does-medicare-pay-for-senior-care and illinois-family-caregiver-support-program, which main's build requires. Packet: publish-ready after corrections, Corrections verified 28 Nov for 72320a1 and b003d89. Build clean, all suites pass (check-guides 3726/0), quotecheck 27/27 found, 9 pages readable; mobile-nav not run (websockets). Enters the 29 Nov package.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "#101"
+   },
+   "done_utc": "2026-11-28T22:20Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -6823,7 +6830,7 @@
   "picked": "none",
   "why": "Worked: build plan pass and asset-gaps sweep, 0 added (evidence unchanged since 25 Nov GSC read; ACQ-118 still blocked by ilga.gov); stopped: no-worthwhile-work; resume: search-presence sweep 29 Nov 00:50Z"
  },
- "last_verified_action": "ACQ-221 done 2026-11-28T22:14Z: Review PR #100 (claude/ma-oep-medigap-caveat, fd2e8af + e58140c) against main adds to the plan-choice section of does-medicare-pay-for-senior-care Medicare.gov…",
+ "last_verified_action": "ACQ-232 done 2026-11-28T22:20Z: Publish batch PR #101 (claude/publish-batch-20261128-1, 8673870) from main: 'Publish guide: Medicare's GUIDE Dementia Programme: Respite and Support', ported u…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -7544,9 +7551,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScZMLLVQZNL95EFCjS",
-   "utc": "2026-11-28T22:16Z",
+   "utc": "2026-11-28T22:20Z",
    "since_utc": "2026-11-28T21:57Z",
-   "productive_min": 9,
+   "productive_min": 13,
    "deliverables": [
     "verification:main 86b8b6a",
     "pr:#98",
@@ -7555,12 +7562,9 @@
     "verification:ops/reviews/live/medicare-home-health-care.md",
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
-    "pr:#100"
-   ],
-   "current": {
-    "what": "ACQ-232",
-    "since_utc": "2026-11-28T22:16Z"
-   }
+    "pr:#100",
+    "publish_pr:#101"
+   ]
   },
   "monitor": {
    "last_utc": "2026-11-28T17:43Z"
@@ -9847,7 +9851,7 @@
     87,
     88
    ],
-   "batch": 90,
+   "batch": 101,
    "accuracy": 89,
    "out": [],
    "excluded": [],
@@ -9930,8 +9934,10 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 3,
     "plan_cooldown_hours": 12,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     101
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-11-28T22:16Z",
     "last_plan_result": "Drafts holds one guide whose packet qualifies and that is not on main 86b8b6a or in an open publish pull request: medicare-guide-model-dementia-care (ops/reviews/medicare-guide-model-dementia-care.md, publish-ready after corrections, Corrections verified 2026-11-28 for 72320a1 and b003d89, the draf…",
