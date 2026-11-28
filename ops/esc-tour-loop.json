@@ -6479,10 +6479,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-11-28T18:15Z",
-  "event": "Make controller: completion of cse_014eaiSbq7aqFJ2cxiVJ6Ley",
-  "picked": "-",
-  "why": "Worked: project discovery (lens assets) found no qualifying project; stopped: no-worthwhile-work; resume: benchmarks lens, planner and publish-ready sweep at 18:46Z"
+  "utc": "2026-11-28T18:20Z",
+  "event": "Make controller: completion of cse_014eaiScQoNnzT7YjNGcmn7R",
+  "picked": "none",
+  "why": "Worked: publish plan and publish-ready sweep +0 (all 13 drafts pages already in batch #90 inside package #91); project discovery lens benchmarks: no project. stopped: no-worthwhile-work; resume: 19:28Z planner cooldown and asset-gaps sweep"
  },
  "last_verified_action": "ACQ-220 done 2026-11-28T17:56Z: Independent reader (agent in cse_014eaiSciSmPDNJW5sH6Zuua) checked commit 8cfea0f (recommended additions: supervisor 12-hour training, dementia program disclos…",
  "last_stop": {
@@ -6563,7 +6563,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "Next: project discovery lens benchmarks (due now), planner cooldown and publish-ready sweep at 18:46Z, asset-gaps sweep 19:28Z, PJ07 Edgewater draft from 29 Nov 06:00Z, daily package 29 Nov 05:00Z. Waiting on Joseph: package #91 merge, ACQ-212 (irs.gov host), demand-questions and draft-review lanes.",
+ "next_discovery": "Next: backlog discovery (fallback avenues) for the next session; 19:28Z planner cooldown ends and sweep asset-gaps is due; 29 Nov 05:00Z package cut, 06:00Z PJ07 step. Waiting on Joseph: merge of package #91 (unblocks PJ01, PJ02, PJ04, PJ06 measurement and ACQ-012/017/102), ACQ-212 irs.gov host.",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -7204,18 +7204,79 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbz1sUgspSr42yV17R",
-   "utc": "2026-11-28T18:20Z",
-   "since_utc": "2026-11-28T18:16Z",
-   "productive_min": 2,
-   "deliverables": [
-    "discovery:benchmarks no project"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-11-28T17:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbz1sUgspSr42yV17R",
+    "start_utc": "2026-11-28T18:16Z",
+    "end_utc": "2026-11-28T18:20Z",
+    "launch": "completion of cse_014eaiScQoNnzT7YjNGcmn7R",
+    "outcome": "Worked: publish plan and publish-ready sweep +0 (all 13 drafts pages already in batch #90 inside package #91); project discovery lens benchmarks: no project. stopped: no-worthwhile-work; resume: 19:28Z planner cooldown and asset-gaps sweep",
+    "done": 0,
+    "changed": 3,
+    "tasks": "none",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-11-28T19:28Z",
+    "plan_due": false,
+    "saturated": [
+     "demand"
+    ],
+    "budget_used_hours_24h": 2.8,
+    "budget_used_hours_7d": 9.2,
+    "productive_min": 2,
+    "deliverables": [
+     "discovery:benchmarks no project"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "event waits ACQ-012/017/102 (#81/#85/#89 still open, unmerged), ACQ-007/212 waiting on Joseph; owner_decisions all applied; monitor not due (17:43Z); plan: publish +0 (drafts 64665a7 vs #90 effa23b: 13/13 ported); sweep publish-ready +0; demand lane saturated; build/search/technical cooling (19:28Z, 29 Nov 06:47Z, 06:34Z); sweeps demand-questions and draft-review waiting on Joseph; frontier: 0 open questions; projects: none due (PJ07 next step 29 Nov 06:00Z); project discovery benchmarks: no project (replaces the fallback avenues this session per addendum 28 Nov 16:30Z); package cut done today, next 29 Nov 05:00Z",
+    "resume_when": "2026-11-28T19:28Z planner cooldown ends and sweep angle asset-gaps is due; or a merge of #91",
+    "sweep_due_left": [],
+    "sessions_24h": 18,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-11-28T18:20Z",
+      "run": "cse_014eaiSbz1sUgspSr42yV17R",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "benchmarks",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScQoNnzT7YjNGcmn7R",
     "start_utc": "2026-11-28T18:14Z",
@@ -9179,16 +9240,12 @@
    }
   ],
   "next": {
-   "written_utc": "2026-11-28T18:15Z",
-   "eligible_now": 2,
+   "written_utc": "2026-11-28T18:20Z",
+   "eligible_now": 1,
    "next_due": [
     {
-     "utc": "2026-11-28T18:46Z",
+     "utc": "2026-11-28T19:28Z",
      "what": "planner cooldown ends"
-    },
-    {
-     "utc": "2026-11-28T18:46Z",
-     "what": "sweep angle publish-ready"
     },
     {
      "utc": "2026-11-28T19:28Z",
@@ -9205,6 +9262,10 @@
     {
      "utc": "2026-11-29T05:43Z",
      "what": "monitor"
+    },
+    {
+     "utc": "2026-11-29T06:00Z",
+     "what": "project step"
     }
    ]
   },
