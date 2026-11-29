@@ -67,7 +67,7 @@ Final rule (the one in production), `max_idle_minutes` 1:
     6: wake 300 streak 0    "stopped: usage-reserve", ran 33 minutes, own wake 300
     t1: wake 1 streak 0     "stopped: time", done 3, own wake 200
     t2: wake 300 streak 0   "Usage reserve reached (...)", own wake 300
-    t3: wake 1 streak 0     "Nothing due; resume: ...", ran 36 minutes
+    t3: wake 1 streak 0     "Nothing due; resume: ...", ran 35 minutes
 
 Runs 1 to 6 had the Ignore handler attached; a formula error there would have shown as a missing log line.
 None is missing. Runs t1 to t3 ran without the handler and ended with status SUCCESS.
