@@ -291,25 +291,6 @@
    "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
   },
   {
-   "id": "ACQ-290",
-   "task": "Port the verified guide life-insurance-pay-for-assisted-living-illinois into the open publish batch #110 (branch claude/publish-batch-20261129-1): GUIDES dict, CARDS and SRC entries, two inbound related-guide cards, build, every suite and the quotation checker; rewrite #110's title and body in place.",
-   "workstream": "publish",
-   "lane": "publish",
-   "source": "plan",
-   "key": "publish:life-insurance-pay-for-assisted-living-illinois",
-   "evidence": "ops/reviews/life-insurance-pay-for-assisted-living-illinois.md (read 29 Nov 2026): counts line present, 'Verdict: publish-ready after corrections', 'Corrections verified: 2026-11-29' for drafts f252d9e, the latest drafts commit of the page. Slug on drafts, not on main (build-guides.py compared 29 Nov 2026). PR #110 open, mergeable clean, holds 3 other guides.",
-   "expected_tour_acquisition_value": "a reviewed answer to how families can fund an assisted living move goes live inside the next package, keeping cost-stage families on the site's cost and tour path",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 2,
-   "priority": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "page ported as one 'Publish guide' commit on claude/publish-batch-20261129-1, build leaves git status clean, every suite passes, quotecheck FOUND for every quotation, #110 title and body rewritten",
-   "score": 6.0,
-   "status": "ready",
-   "found_utc": "2026-11-29T21:42Z"
-  },
-  {
    "id": "ACQ-291",
    "task": "Scout SC4 Calendar: which dated openings for older adults and caregivers fall in the next 60 days (to 28 Jan 2027) at the Evanston library, senior centers, the city, hospitals' community classes and local groups, with a free listing, a question session or a timely hook for a post?",
    "workstream": "distribution",
@@ -8189,6 +8170,33 @@
     "ref": "ops/reviews/life-insurance-pay-for-assisted-living-illinois.md"
    },
    "done_utc": "2026-11-29T19:16Z"
+  },
+  {
+   "id": "ACQ-290",
+   "task": "Port the verified guide life-insurance-pay-for-assisted-living-illinois into the open publish batch #110 (branch claude/publish-batch-20261129-1): GUIDES dict, CARDS and SRC entries, two inbound related-guide cards, build, every suite and the quotation checker; rewrite #110's title and body in place.",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "plan",
+   "key": "publish:life-insurance-pay-for-assisted-living-illinois",
+   "evidence": "ops/reviews/life-insurance-pay-for-assisted-living-illinois.md (read 29 Nov 2026): counts line present, 'Verdict: publish-ready after corrections', 'Corrections verified: 2026-11-29' for drafts f252d9e, the latest drafts commit of the page. Slug on drafts, not on main (build-guides.py compared 29 Nov 2026). PR #110 open, mergeable clean, holds 3 other guides.",
+   "expected_tour_acquisition_value": "a reviewed answer to how families can fund an assisted living move goes live inside the next package, keeping cost-stage families on the site's cost and tour path",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "page ported as one 'Publish guide' commit on claude/publish-batch-20261129-1, build leaves git status clean, every suite passes, quotecheck FOUND for every quotation, #110 title and body rewritten",
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-11-29T21:42Z",
+   "result": "Ported life-insurance-pay-for-assisted-living-illinois from drafts f252d9e into open publish batch #110 as cead112 (GUIDES dict, CARDS, 3 SRC entries, RELATED entry; inbound cards from the LTC insurance and Medicaid LTC guides, each replaced target keeps 2 inbound). Rendered text matches the drafts page apart from main's site-wide template. Build clean; test.js 768/768, check-guides.js 4081/0, test_paying_nav 350/350, direct_inquiry 29/29, all tools/test_* pass; check-citations 15 dead, all pre-existing ilga.gov/trulee; quotecheck 18/18 found. #110 retitled 'Publish batch: 4 guides', body rewritten in place. Enters the 30 Nov package (window closed for today).",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "PR #110 cead112"
+   },
+   "lesson": "Drafts lacks RELATED; every port must add a RELATED entry and two inbound cards chosen from guides whose replaced target keeps at least 2 inbound.",
+   "done_utc": "2026-11-29T21:47Z",
+   "minutes": 5
   }
  ],
  "blocked": [],
@@ -8199,7 +8207,7 @@
   "picked": "-",
   "why": "Idle start: nothing due and no TOURS FIRST item qualifies today; stopped: no-worthwhile-work; resume: SC4 21:34Z, draft-review and planner 21:58Z, page caps reset 30 Nov Chicago"
  },
- "last_verified_action": "ACQ-288 done 2026-11-29T19:16Z: Independent reader agent checked every sentence changed in drafts f252d9e: C1 scope now matches the IDOI 'Before you decide to apply for a viatical settlement …",
+ "last_verified_action": "ACQ-290 done 2026-11-29T21:47Z: Ported life-insurance-pay-for-assisted-living-illinois from drafts f252d9e into open publish batch #110 as cead112 (GUIDES dict, CARDS, 3 SRC entries, RELATED …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -8946,8 +8954,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSevjzhCGdtogqB81VL",
-   "utc": "2026-11-29T21:42Z",
-   "since_utc": "2026-11-29T21:41Z"
+   "utc": "2026-11-29T21:47Z",
+   "since_utc": "2026-11-29T21:41Z",
+   "productive_min": 5,
+   "deliverables": [
+    "publish_pr:PR #110 cead112"
+   ]
   },
   "monitor": {
    "last_utc": "2026-11-29T16:47Z"
