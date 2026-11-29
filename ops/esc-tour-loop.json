@@ -289,21 +289,6 @@
    "found_utc": "2026-11-29T16:50Z",
    "not_before_utc": "2026-12-12T15:00Z",
    "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
-  },
-  {
-   "id": "ACQ-288",
-   "task": "Verify the corrections to life-insurance-pay-for-assisted-living-illinois",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:life-insurance-pay-for-assisted-living-illinois:f252d9e",
-   "priority": 1,
-   "evidence": "correction commit drafts f252d9e (ACQ-287)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-11-29T19:14Z"
   }
  ],
  "completed": [
@@ -8119,6 +8104,56 @@
    },
    "done_utc": "2026-11-29T19:14Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-289",
+   "task": "Write tailored proposals to ops/proposals/ for organizations on the referrer list (research/evanston-referrer-list.md) with a published general email, within the class rule of three proposals before a response",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "plan",
+   "key": "partnerships:referrer-list-proposals-20261129",
+   "priority": 2,
+   "evidence": "supervisor rule TOURS FIRST, NEVER IDLE (revised 29 Nov 19:11Z), order (1) outreach; referrer list on drafts c6f0c93 (31 orgs, 18 with general email); professional class holds one proposal (em-1129b Options for Aging)",
+   "expected_tour_acquisition_value": "professionals and caregiver groups near Evanston that families consult before a move can pass a decision-stage guide to families who then reach the tour path",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "proposal files in ops/proposals/ with page read today, duplicate check, class count and draft date; growth.json log line",
+   "score": 3.0,
+   "status": "done",
+   "found_utc": "2026-11-29T19:16Z",
+   "result": "Three tailored proposals (102-116 words, standard disclosure, one live guide each, ref tags em-1129c/d/e) written to ops/proposals/: ACE Senior Care Navigators (Glenview care manager, dementia focus) -> Medicare GUIDE Model guide; Northshore Eldercare Management (Evanston care manager and guardianship) -> parent refuses to move guide; St. Philip Lutheran memory loss caregivers group (Glenview) -> GUIDE Model guide, flagged against D12 drop for the operator's call. Each org page read 29 Nov; Gmail in:sent, state.json hash and growth.json duplicate checks clear. No Gmail drafts today (operator limit used by em-1129a/b); drafts from 1-2 Dec. Professional class now holds three proposals before any response.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/"
+   },
+   "done_utc": "2026-11-29T19:16Z",
+   "minutes": 0
+  },
+  {
+   "id": "ACQ-288",
+   "task": "Verify the corrections to life-insurance-pay-for-assisted-living-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:life-insurance-pay-for-assisted-living-illinois:f252d9e",
+   "priority": 1,
+   "evidence": "correction commit drafts f252d9e (ACQ-287)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-11-29T19:14Z",
+   "result": "Independent reader agent checked every sentence changed in drafts f252d9e: C1 scope now matches the IDOI 'Before you decide to apply for a viatical settlement or accelerated death benefits' list; C3 punctuation exact; A1-A4 word for word and same scope; quotecheck 18/18; links resolve on main. Corrections verified. Page now qualifies for the next publish batch (packet: publish-ready after corrections + Corrections verified).",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/life-insurance-pay-for-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-11-29T19:16Z"
   }
  ],
  "blocked": [],
@@ -8129,7 +8164,7 @@
   "picked": "ACQ-279 done, ACQ-280 done, ACQ-281 done, ACQ-282 done, ACQ-283 done",
   "why": "Worked: built, reviewed, corrected, verified and batched the dementia evaluation guide (#110); stopped: no-worthwhile-work; resume: backlog discovery 19:25Z"
  },
- "last_verified_action": "ACQ-287 done 2026-11-29T19:14Z: Applied C1 (viatical/ADB advice limited to those two routes; loans and surrender referred to the insurer in writing), C3 (comma moved outside the ABE quotation…",
+ "last_verified_action": "ACQ-288 done 2026-11-29T19:16Z: Independent reader agent checked every sentence changed in drafts f252d9e: C1 scope now matches the IDOI 'Before you decide to apply for a viatical settlement …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -8876,19 +8911,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe18du6eWQ2mfTS4Az",
-   "utc": "2026-11-29T19:14Z",
+   "utc": "2026-11-29T19:16Z",
    "since_utc": "2026-11-29T18:56Z",
    "productive_min": 15,
    "deliverables": [
     "pr:#111",
     "guide:drafts 2e1a375",
     "review_packet:ops/reviews/life-insurance-pay-for-assisted-living-illinois.md",
-    "correction:drafts f252d9e"
-   ],
-   "current": {
-    "what": "ACQ-288",
-    "since_utc": "2026-11-29T19:14Z"
-   }
+    "correction:drafts f252d9e",
+    "email_draft:ops/proposals/",
+    "verification:ops/reviews/life-insurance-pay-for-assisted-living-illinois.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-11-29T16:47Z"
