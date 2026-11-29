@@ -94,3 +94,4 @@ F. Whom to call about EHRS. Source: press-release.27028 (18 Sept 2023): "Older a
 Quotations checked: 19. Claims scope-checked: 37. Scope defects: 7. Corrections required: 7.
 Verdict: publish-ready after corrections
 Reader: agent in cse_014eaiSe1cfDTF5zXL8L5t17
+Corrections applied: drafts dd3a050, 2026-11-29, cse_014eaiSe1cfDTF5zXL8L5t17 (1-7; additions A-F, D and A paraphrased without quotation marks because the drawer text is not in the page text the checker reads)

@@ -291,19 +291,19 @@
    "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
   },
   {
-   "id": "ACQ-266",
-   "task": "Apply the corrections 1-7 and recommended additions A-F from ops/reviews/parent-keeps-falling-at-home-illinois.md to parent-keeps-falling-at-home-illinois on drafts",
+   "id": "ACQ-267",
+   "task": "Verify the corrections to parent-keeps-falling-at-home-illinois",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "improve:parent-keeps-falling-at-home-illinois",
+   "key": "verify:parent-keeps-falling-at-home-illinois:dd3a050",
    "priority": 1,
-   "evidence": "review packet verdict publish-ready after corrections (reader agent, 29 Nov 2026)",
+   "evidence": "correction commit dd3a050 on drafts",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "one correction commit on drafts with all checks passing; 'Corrections applied' line in the packet; verify task added",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-11-29T17:52Z"
+   "found_utc": "2026-11-29T17:55Z"
   }
  ],
  "completed": [
@@ -7604,6 +7604,28 @@
    },
    "done_utc": "2026-11-29T17:52Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-266",
+   "task": "Apply the corrections 1-7 and recommended additions A-F from ops/reviews/parent-keeps-falling-at-home-illinois.md to parent-keeps-falling-at-home-illinois on drafts",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "improve:parent-keeps-falling-at-home-illinois",
+   "priority": 1,
+   "evidence": "review packet verdict publish-ready after corrections (reader agent, 29 Nov 2026)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one correction commit on drafts with all checks passing; 'Corrections applied' line in the packet; verify task added",
+   "status": "done",
+   "found_utc": "2026-11-29T17:52Z",
+   "result": "Applied corrections 1-7 (Original Medicare scope on observation rule, ABN, rehab benefit-period costs, PT and DME 20%, Wellness visit costs; CMS first-AWV vs later-visit falls items) and additions A-F (30-day SNF re-entry, inpatient-to-observation appeal, MA SNF copays, Illinois home health demonstration, $0 home health, EHRS whom to call) to parent-keeps-falling-at-home-illinois on drafts dd3a050. All checks pass; quotecheck 22/22 found. Verification by an independent reader queued.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "drafts dd3a050"
+   },
+   "done_utc": "2026-11-29T17:55Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -7614,7 +7636,7 @@
   "picked": "ACQ-261 done, ACQ-262 waiting_on_data, ACQ-263 waiting_on_data",
   "why": "Worked: SC5 recheck reopened C1/C2 (measure from 12 Dec), cleared 3 held operator drafts (pages live); stopped: no-worthwhile-work; resume: publish-ready sweep 18:13Z"
  },
- "last_verified_action": "ACQ-265 done 2026-11-29T17:52Z: Independent reader (agent in cse_014eaiSe1cfDTF5zXL8L5t17, fresh context, given only the procedure's brief) reviewed parent-keeps-falling-at-home-illinois at d…",
+ "last_verified_action": "ACQ-266 done 2026-11-29T17:55Z: Applied corrections 1-7 (Original Medicare scope on observation rule, ABN, rehab benefit-period costs, PT and DME 20%, Wellness visit costs; CMS first-AWV vs l…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -8361,12 +8383,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe1cfDTF5zXL8L5t17",
-   "utc": "2026-11-29T17:52Z",
+   "utc": "2026-11-29T17:55Z",
    "since_utc": "2026-11-29T17:42Z",
-   "productive_min": 10,
+   "productive_min": 13,
    "deliverables": [
     "guide:drafts ac3cb09",
-    "review_packet:ops/reviews/parent-keeps-falling-at-home-illinois.md"
+    "review_packet:ops/reviews/parent-keeps-falling-at-home-illinois.md",
+    "correction:drafts dd3a050"
    ]
   },
   "monitor": {
