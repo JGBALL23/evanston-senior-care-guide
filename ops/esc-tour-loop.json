@@ -289,6 +289,21 @@
    "found_utc": "2026-11-29T16:50Z",
    "not_before_utc": "2026-12-12T15:00Z",
    "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
+  },
+  {
+   "id": "ACQ-286",
+   "task": "Review life-insurance-pay-for-assisted-living-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:life-insurance-pay-for-assisted-living-illinois",
+   "priority": 1,
+   "evidence": "build commit drafts 2e1a375 (ACQ-285, cse_014eaiSe18du6eWQ2mfTS4Az)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/life-insurance-pay-for-assisted-living-illinois.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-11-29T19:10Z"
   }
  ],
  "completed": [
@@ -8032,6 +8047,32 @@
    },
    "done_utc": "2026-11-29T19:04Z",
    "minutes": 7
+  },
+  {
+   "id": "ACQ-285",
+   "task": "Build a guide on drafts: can we use our parent's life insurance to pay for assisted living in Illinois? (accelerated death benefits, viatical settlements, cash value loans or surrender, long-term care benefits through a life policy; what each does to beneficiaries, taxes and Medicaid; how to check a buyer is licensed)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:life-insurance-pay-for-assisted-living-illinois",
+   "priority": 2,
+   "evidence": "Google autocomplete read 29 Nov 2026: 'life insurance to pay for assisted living' returns 9 suggestions (using life insurance to pay for assisted living; can you use life insurance to pay for assisted living; does life insurance pay for assisted living; does life insurance cover assisted living; can you use life insurance to pay for nursing home ...). Official pages read 29 Nov 2026: Illinois Department of Insurance 'Viatical Settlements, Accelerated Death Benefits'; HFS Medical Benefits (AABD) asset exemptions; ABE help 'Life Insurance'. Coverage: no guide on main or drafts mentions using life insurance to pay for care (only estate recovery mentions a policy with a named beneficiary); not in DEMAND.md Open or Done; no open PR.",
+   "expected_tour_acquisition_value": "paying is the step where families stall before touring; a sourced Illinois answer on turning an existing policy into care money brings families who are pricing assisted living onto the site and the assessment/tour path",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "guide built with build-guides.py on drafts under ROUTINE.md, five checks and quotecheck pass, DEMAND line added under Done in the build commit, review:<slug> task added and worked by an independent reader agent",
+   "score": 3.0,
+   "status": "done",
+   "found_utc": "2026-11-29T19:06Z",
+   "result": "Built /guides/life-insurance-pay-for-assisted-living-illinois/ on drafts 2e1a375 for 'life insurance to pay for assisted living' (autocomplete 29 Nov, 9 suggestions). Sources read 29 Nov: IDOI Viatical Settlements and Accelerated Death Benefits page, IDOI Long-Term Care Insurance page, HFS Medical Benefits (AABD) exemptions, ABE help on life insurance. Covers ADB (usually terminal illness; 75% for specific conditions incl. Alzheimer's), viatical settlements (chronic-illness definition, disclosures, 2-year rule, rescission, licence check), cash value loans/surrender, LTC benefits through a life policy, Medicaid effects with links to SLP, Medicaid LTC and estate recovery guides. Checks: build ok, test.js 669/669, check-guides 3266/0, citations all 148 resolve, mobile-nav skip; quotecheck 15/15 found. DEMAND Done line in the build commit. Review task added.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "drafts 2e1a375"
+   },
+   "done_utc": "2026-11-29T19:10Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -8042,7 +8083,7 @@
   "picked": "ACQ-279 done, ACQ-280 done, ACQ-281 done, ACQ-282 done, ACQ-283 done",
   "why": "Worked: built, reviewed, corrected, verified and batched the dementia evaluation guide (#110); stopped: no-worthwhile-work; resume: backlog discovery 19:25Z"
  },
- "last_verified_action": "ACQ-284 done 2026-11-29T19:04Z: Review PR #111 (claude/va-nursing-home-title, commit on main f6ef68e): title of va-nursing-home-and-respite-care now 'Does the VA Pay for Nursing Home Care? VA…",
+ "last_verified_action": "ACQ-285 done 2026-11-29T19:10Z: Built /guides/life-insurance-pay-for-assisted-living-illinois/ on drafts 2e1a375 for 'life insurance to pay for assisted living' (autocomplete 29 Nov, 9 sugges…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -8789,12 +8830,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe18du6eWQ2mfTS4Az",
-   "utc": "2026-11-29T19:04Z",
+   "utc": "2026-11-29T19:10Z",
    "since_utc": "2026-11-29T18:56Z",
-   "productive_min": 7,
+   "productive_min": 13,
    "deliverables": [
-    "pr:#111"
-   ]
+    "pr:#111",
+    "guide:drafts 2e1a375"
+   ],
+   "current": {
+    "what": "ACQ-286",
+    "since_utc": "2026-11-29T19:10Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-11-29T16:47Z"
@@ -12388,6 +12434,16 @@
    "exhausted_until_utc": "",
    "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-11-29T19:06Z",
+     "run": "cse_014eaiSe18du6eWQ2mfTS4Az",
+     "key": "needs-life-insurance-to-pay-for-assisted-living",
+     "avenue": "needs",
+     "lane": null,
+     "candidates": 2,
+     "added": 1,
+     "result": "Read 29 Nov 2026: Google autocomplete for 8 decision-stage stems (senior living evanston; independent living vs assisted living; continuing care retirement community illinois; how to pay for assisted living illinois; moving parent to assisted living; life insurance to pay for assisted living; assisted living medicaid …"
+    },
     {
      "utc": "2026-11-29T18:58Z",
      "run": "cse_014eaiSe18du6eWQ2mfTS4Az",
