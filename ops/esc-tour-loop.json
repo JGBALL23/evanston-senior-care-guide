@@ -8010,10 +8010,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-11-29T18:18Z",
+  "utc": "2026-11-29T18:43Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-264 done, ACQ-265 done, ACQ-266 done, ACQ-267 done (reopened 2), ACQ-268 done, ACQ-269 done, ACQ-270 done, ACQ-271 done, ACQ-272 done, ACQ-273 done (PR #110), ACQ-274 done, ACQ-275 done (reopened 1), ACQ-276 done, ACQ-277 done, ACQ-278 done",
-  "why": "Worked: built and reader-verified falls guide, reviewed/corrected/verified bed-hold guide, both in publish batch #110; stopped: no-worthwhile-work; resume: planner/asset-gaps 19:08Z"
+  "picked": "ACQ-279 done, ACQ-280 done, ACQ-281 done, ACQ-282 done, ACQ-283 done",
+  "why": "Worked: built, reviewed, corrected, verified and batched the dementia evaluation guide (#110); stopped: no-worthwhile-work; resume: backlog discovery 19:25Z"
  },
  "last_verified_action": "ACQ-283 done 2026-11-29T18:42Z: Ported dementia-evaluation-parent-illinois (drafts 74197d7; packet publish-ready after corrections, Corrections verified 29 Nov by an agent reader) into open p…",
  "last_stop": {
@@ -8095,7 +8095,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "Due next: planner cooldown and sweep angle asset-gaps at 19:08Z, backlog discovery 19:25Z, scout SC4 21:34Z. Publish batch #110 (falls guide + bed-hold guide, both reader-verified) goes into the 30 Nov package cut (05:00-10:30Z). ilga.gov still unreachable here (ACQ-118, ACQ-243 waiting). ACQ-212 waits on #104.",
+ "next_discovery": "Backlog discovery comes due 19:25Z and scout SC4 21:34Z; the draft-review sweep 21:58Z. The 30 Nov package (window 05:00-10:30Z) carries publish batch #110 with three guides (falls, bed hold, dementia evaluation). Waiting on Joseph: #104 (irs.gov host) for ACQ-212; ilga.gov unreadable holds ACQ-118 and ACQ-243.",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -8761,22 +8761,69 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScfySVfR6yY1CCczES",
-   "utc": "2026-11-29T18:43Z",
-   "since_utc": "2026-11-29T18:27Z",
-   "productive_min": 16,
-   "deliverables": [
-    "guide:drafts 80b413b",
-    "review_packet:ops/reviews/dementia-evaluation-parent-illinois.md",
-    "correction:drafts 74197d7",
-    "verification:ops/reviews/dementia-evaluation-parent-illinois.md",
-    "publish_pr:PR #110 fe8e992"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-11-29T16:47Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScfySVfR6yY1CCczES",
+    "start_utc": "2026-11-29T18:27Z",
+    "end_utc": "2026-11-29T18:43Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: built, reviewed, corrected, verified and batched the dementia evaluation guide (#110); stopped: no-worthwhile-work; resume: backlog discovery 19:25Z",
+    "done": 5,
+    "changed": 7,
+    "tasks": "ACQ-279 done, ACQ-280 done, ACQ-281 done, ACQ-282 done, ACQ-283 done",
+    "next": "no",
+    "wake_minutes": 30,
+    "next_due_utc": "2026-11-29T19:25Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.6,
+    "budget_used_hours_7d": 13.2,
+    "productive_min": 16,
+    "deliverables": [
+     "guide:drafts 80b413b",
+     "review_packet:ops/reviews/dementia-evaluation-parent-illinois.md",
+     "correction:drafts 74197d7",
+     "verification:ops/reviews/dementia-evaluation-parent-illinois.md",
+     "publish_pr:PR #110 fe8e992"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "TOURS FIRST (a): dementia evaluation page built (ACQ-279..283). (b) Life Plan/independent living: ACQ-243 blocked by ilga.gov (curl exit 60 today), independent-living-evanston and PR #108 cover IL. (c) referrer proposal: operator draft limit of 2 per Chicago day already used today (em-1129a, em-1129b). Build plan +0 and sweep asset-gaps +0: reverse mortgage (HUD/CFPB not allowed hosts), move-in assessment (ilga), when-is-it-time (duplicate), moving checklist (non-allowed hosts), selling house (#104). Other lanes cooling: publish to 21:58Z, demand to 30 Nov 10:04Z, search to 1 Dec, technical to 2 Dec, conversion to 30 Nov 07:06Z, distribution to 1 Dec, partnerships to 2 Dec. Frontier none op…",
+    "resume_when": "backlog discovery at 19:25Z; package cut 30 Nov 05:00Z; a new Search Console read from Make; a referrer draft slot on 30 Nov Chicago",
+    "sweep_due_left": [],
+    "sessions_24h": 14,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSe1cfDTF5zXL8L5t17",
     "start_utc": "2026-11-29T17:42Z",
@@ -11616,17 +11663,9 @@
    }
   ],
   "next": {
-   "written_utc": "2026-11-29T18:18Z",
+   "written_utc": "2026-11-29T18:43Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-11-29T19:08Z",
-     "what": "planner cooldown ends"
-    },
-    {
-     "utc": "2026-11-29T19:08Z",
-     "what": "sweep angle asset-gaps"
-    },
     {
      "utc": "2026-11-29T19:25Z",
      "what": "backlog discovery"
@@ -11637,11 +11676,19 @@
     },
     {
      "utc": "2026-11-29T21:58Z",
+     "what": "planner cooldown ends"
+    },
+    {
+     "utc": "2026-11-29T21:58Z",
      "what": "sweep angle draft-review"
     },
     {
      "utc": "2026-11-30T00:20Z",
      "what": "sweep angle channel-yield"
+    },
+    {
+     "utc": "2026-11-30T04:47Z",
+     "what": "monitor"
     }
    ]
   },
