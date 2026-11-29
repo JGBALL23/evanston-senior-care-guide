@@ -78,6 +78,45 @@ a stop caused by the Claude plan's own limit.
   wait of 30 minutes became 45). Not re-tested in a throwaway scenario; the Ignore handler keeps the worker's
   own wake time if the formula fails.
 
+## Audit of every reachable source (29 Nov 2026, 19:03 to 19:20 UTC)
+
+Owner, 13:03 Chicago: "Can you check all sources if there's anything that can mess up the 24/7 working with
+make.com 15min checks."
+
+Clean [M]:
+- Make history: no failed run of the timer or the controller, and no run of the timer with a warning, since
+  23 Nov (lists filtered by status came back empty). Seven timer runs in a row on time, 16:56 to 18:26 UTC.
+- Make data store: 10,408 of 1,048,576 bytes. Search Console connection: no expiry set. The start token is
+  referenced by six scenarios; the organization has two active ones (controller v3, timer v3).
+- Claude tasks: the four older ESCG tasks are disabled. 51 worker session records since 23 Nov: none with a
+  permission block, a store error, a usage-limit stop or an abandoned lock.
+- GitHub: repository 13.9 MB; the worker clones the state branch with --depth 20.
+- Start request [D]: text limit 65,536 characters; ours is under 10,000 [M].
+
+Would break it at the afternoon's pace:
+1. A page factory [M]. After the idle check went live, every restart planned one new page and stopped:
+   falls at home (17:42 UTC session), dementia evaluation (18:27 UTC session). Six new pages by the worker on
+   29 Nov on a site of about 50 pages; around the clock that would be about 30 a day [E]. Cause: rule 7 of that
+   morning accepted a page on autocomplete evidence alone. Rule 7 was revised at 19:11 UTC (commit f92ddaf6):
+   several items per session; outreach preparation first, then improvements of live pages that have search
+   impressions (at most 3 a day), then new pages (at most 2 a day, none more on 29 Nov).
+2. Make credits. [M] 446 used at about 17:44 UTC, 466 at 19:11 UTC: about 14 an hour with a start every 30 to
+   45 minutes, [E] about 8,800 a month. A start at every 15-minute check would cost about 672 a day, 20,000 a
+   month, twice the plan. The ceiling (ops_per_day 120) pauses the worker for the rest of a day before the
+   credits can run out; [D] at zero credits Make pauses every scenario until the reset.
+3. Airtable [E]: about 34 starts a day at two or more calls each uses the 1,000 monthly calls in about two weeks.
+4. Claude plan [D]: at a run limit or usage limit the start request is answered with 429 and a wait time.
+   [M] Make pauses 30, 60, 120, 240, 360 minutes after refused starts, so a restart after a limit reset can
+   lag by up to 6 hours. Using the returned wait time is planned, not done.
+5. [D] The documentation disagrees on a daily allowance of task runs: the English scheduled-task page lists
+   hourly limits only, several translated API pages still name a daily allowance by plan. [M] About 20 task runs
+   on 29 Nov by 19:00 UTC, none refused.
+
+Not checked: the Claude usage page and Airtable's call counter (both need the owner's browser), and the later
+pages of the task list (operator trigger, drafts routine).
+
+Further source: https://platform.claude.com/docs/en/api/claude-code/routines-fire
+
 ## Sources
 
 - Claude scheduled tasks: https://code.claude.com/docs/en/routines
