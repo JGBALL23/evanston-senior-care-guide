@@ -7728,8 +7728,9 @@ GUIDES = [
                 "your parent&rsquo;s return, it must have evidence that your "
                 "parent&rsquo;s condition &ldquo;at the time the resident seeks to "
                 "return to the facility (not at the time the resident was "
-                "transferred for acute care)&rdquo; meets one of the lawful "
-                "grounds above.</p>",
+                "transferred for acute care)&rdquo; meets one of the first four "
+                "grounds above (welfare, improved health, danger to safety, or "
+                "danger to others&rsquo; health).</p>",
             ]),
             ("Who to call if the facility will not cooperate", [
                 "<p>The Illinois Department on Aging describes its Long-Term "
