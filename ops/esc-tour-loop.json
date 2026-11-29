@@ -7640,8 +7640,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScmMPc2UEoDUfoat8T",
-   "utc": "2026-11-29T06:12Z",
-   "since_utc": "2026-11-29T06:12Z"
+   "utc": "2026-11-29T06:13Z",
+   "since_utc": "2026-11-29T06:12Z",
+   "productive_min": 1,
+   "deliverables": [
+    "project:PJ07 measure"
+   ]
   },
   "monitor": {
    "last_utc": "2026-11-29T05:15Z"
@@ -11867,11 +11871,11 @@
     "metric": "Listing live on evchicago.org (curl of /housing or /social-services-support shows an evanstonseniorcareguide.com link: scoreboard placements_live); genuine visitors with the em- tag of the draft and referrers from evchicago.org (Netlify monitor); a reply recorded by hash in outreach_watch.",
     "why": "Read 28 Nov 2026: (1) evchicago.org/resources, /housing and /social-services-support (Edgewater Village Chicago, a volunteer-led 501(c)(3) aging-in-place village, free, open to any Chicago resident, office at the Edgewater senior satellite center): the Housing page lists CHA senior housing, the Jane Addams Senior Caucus and Google-doc lists of senior and affordable buildings in Edgewater, Rogers Park and Uptown, and nothing on assisted living, supportive living or paying for care; the Social Services page and the Health page link outside informational sites (Solo-Agers guides from soa.org, AgeRight.org, BenefitsCheckUp, WebMD 'Medicare parts explained', AARP), so a free informational guide fits its listing practice; published general address info@evchicago.org ('Website questions'). (2) Gmail in:sent evchicago.org: none; sha256 domain 4411ded0c91f1cf3 not in state.json or growth.json; no map item names it. (3) R8 (aging-in-place villages and housing counselors) has two shipped proposals (North Shore Village Network 18 Nov, Open Communities 25 Nov) and no reply: under the three-before-a-response rule one more is allowed; it is not a closed class. (4) cloud.json/state.json: Rogers Park News (49.5K) post fb-rp-1122 brought the best measured yield (7 genuine visitors); Edgewater and Rogers Park border Evanston and its communities. (5) Live on main and checked 28 Nov (HTTP 200): /guides/illinois-supportive-living-program/ (reviewed 18 Oct 2026) and /guides/levels-of-senior-care-explained/ (reviewed 18 Oct 2026), so nothing waits for Joseph's merge.",
     "plan": "1 Prepare (28 Nov, done in discovery): verdict ACT for evchicago.org Housing page, proposal text below. 2 Execute: at the first session on 29 Nov Chicago (after 06:00Z; 28 Nov already holds two drafts, the daily cap), step 8c: re-run the Gmail in:sent duplicate check, create one Gmail draft to the published address with the text below and tag em-<MMDD><letter>, add the growth.json ready item (type email_draft, for operator, status ready, ref the tag, domain_sha256 4411ded0c91f1cf3). 3 Measure: monitor per_tag for the tag and evchicago.org referrers for 21 days after the operator ships; curl evchicago.org/housing weekly for a link. 4 Extend: only on a reply or a listing, look for the next village with a public resource list (The Village Chicago has no resources page today: /resources/ 404 on 28 Nov). Proposal text (operator replaces <TAG>):\nHello Edgewater Village Chicago team,\n\nYour Resources page on Housing lists CHA senior housing, the Jane Addams Senior Caucus and senior buildings in Edgewater, Rogers Park and Uptown. When a member needs more help than an apartment gives, families ask what assisted living costs and whether Illinois Medicaid can pay. Two free pages may help there:\n\nIllinois Supportive Living Program explained (Medicaid-funded assisted living and what a resident still pays): https://evanstonseniorcareguide.com/guides/illinois-supportive-living-program/?ref=<TAG>\nAssisted living, memory care, skilled nursing and rehab, side by side: https://evanstonseniorcareguide.com/guides/levels-of-senior-care-explained/?ref=<TAG>\n\nEach figure links to its Illinois or federal source; no sign-up and no ads. Home page: https://evanstonseniorcareguide.com/?ref=<TAG>\n\nDisclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.\nJoseph Gonzales\n",
-    "next_step": "Execute at the first session on or after 2026-11-29T06:00Z: step 8c for Edgewater Village Chicago (re-run in:sent duplicate check, one Gmail draft to the published general address with the PJ07 plan text, tag em-1129<letter>, growth.json ready item with domain_sha256 4411ded0c91f1cf3); then measure the tag and evchicago.org referrers for 21 days after the operator ships.",
+    "next_step": "Measure em-1129a visitors and evchicago.org referrers after the operator ships (not before 30 Nov 15:00Z); weekly curl of evchicago.org/housing for a link",
     "kill_when": "No reply, no listing and no tagged visitor 21 days after the operator ships the proposal: record it, count R8 at three proposals without response, and send nothing more of this kind.",
-    "stage": "execute",
+    "stage": "measure",
     "id": "PJ07",
-    "status": "active",
+    "status": "waiting",
     "added_utc": "2026-11-28T18:02Z",
     "added_by": "cse_014eaiSepzj1UCJVbtZmLbox",
     "log": [
@@ -11880,11 +11884,17 @@
       "run": "cse_014eaiSepzj1UCJVbtZmLbox",
       "result": "Prepare done 28 Nov 2026: verdict ACT for Edgewater Village Chicago's Housing page written to opportunity_map R12 (evchicago.org /resources, /housing, /social-services-support, /health-wellness read today; duplicate checks clear: Gmail in:sent, domain hash in state/growth); live target pages confirmed HTTP 200 on the site today; 133-word disclosed proposal text stored in PJ07 plan. Artifact: map item R12 and the prepared text. Gmail draft not created today: two drafts already dated 28 Nov Chicago (em-1128b, em-1128c), the step 8c daily cap.",
       "stage": "execute"
+     },
+     {
+      "utc": "2026-11-29T06:12Z",
+      "run": "cse_014eaiScmMPc2UEoDUfoat8T",
+      "result": "Execute step done 29 Nov 2026: duplicate check re-run today (Gmail in:sent evchicago.org: none; domain hash 4411ded0c91f1cf3 not in state.json or growth.json); evchicago.org/housing fetched today: CHA, Jane Addams Senior Caucus and three Google-doc building lists, no link to the site; both target guides (illinois-supportive-living-program, levels-of-senior-care-explained) HTTP 200 today. One Gmail draft created to the site's published general address with the stored PJ07 text and tag em-1129a; growth.json ready item added (email_draft, for operator, not_before 30 Nov 15:00Z). Artifact: Gmail draft + growth.json ready em-1129a. Next: measure per_tag em-1129a and evchicago.org referrers for 21 days after the operator ships; curl evchicago.org/housing weekly.",
+      "stage": "measure"
      }
     ],
     "lens": "intermediaries",
-    "not_before_utc": "2026-11-29T06:00Z",
-    "updated_utc": "2026-11-28T18:02Z"
+    "not_before_utc": "2026-12-07T15:00Z",
+    "updated_utc": "2026-11-29T06:12Z"
    }
   ],
   "projects_about": "Since 2026-11-28T00:07Z, on Joseph's words of 27 Nov 2026 18:05 Chicago: \"Treat growth opportunities as projects worth developing, not checkboxes to complete.\" \"Stop optimizing for finishing the queue and start optimizing for growing the business.\" Projects are the main work; frontier questions feed new projects.",

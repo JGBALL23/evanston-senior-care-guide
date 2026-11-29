@@ -192,7 +192,8 @@
   "2026-11-23T00:26Z loop worker: Open Communities email draft (em-1122a) ready for operator, from ACQ-027 ACT; not sent",
   "2026-11-28T00:25Z worker cse_014eaiSeLUyuyJkYCTLw4xJi: PJ03 four-week Facebook calendar (30 Nov-26 Dec, 15 posts, cap-checked) with per-post results and two prepared texts at research/facebook-four-week-calendar.md on drafts c808dca; first slot Mon 30 Nov Rogers Park News (Medicare topic, sources). For the operator to schedule; nothing posted.",
   "2026-11-28T00:55Z worker cse_014eaiSauSkeGhjrd8SZfMJD: PJ02 tip A (retroactive Medicaid, RoundTable tips route) prepared, status ready, held until the pending-nursing-home guide is live",
-  "2026-11-28T18:23Z worker cse_014eaiScbwrV3He7oNLsZu4e: ACQ-222 Open Enrollment (7 Dec) post text ready for the operator as P-1203-OEP, PJ03 slot Thu 3 Dec North Shore What's Happening, landing on the live SHIP guide (fb-nsh-1203); not posted"
+  "2026-11-28T18:23Z worker cse_014eaiScbwrV3He7oNLsZu4e: ACQ-222 Open Enrollment (7 Dec) post text ready for the operator as P-1203-OEP, PJ03 slot Thu 3 Dec North Shore What's Happening, landing on the live SHIP guide (fb-nsh-1203); not posted",
+  "2026-11-29T06:20Z worker: Gmail draft em-1129a for Edgewater Village Chicago (PJ07), ready for operator from 30 Nov 15:00Z"
  ],
  "ready": [
   {
@@ -302,6 +303,19 @@
    "source": "ACQ-222 (ESCG worker cse_014eaiScbwrV3He7oNLsZu4e, 28 Nov 2026)",
    "text": "Medicare Open Enrollment ends Monday, December 7. If you are helping a parent on the North Shore compare Medicare Advantage or drug plans before then, Illinois has free, unbiased one-on-one help: the Senior Health Insurance Program (SHIP) at the Illinois Department on Aging, 1-800-252-8966 (711 TRS). SHIP is not affiliated with any insurance company, and its counselors do not sell or solicit any type of insurance. I wrote a short guide on what a SHIP counselor can do and how to use Medicare's own plan-comparison tool alongside it.\n\nSources: Medicare.gov, joining a plan (Open Enrollment October 15 to December 7): https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan\nIllinois Department on Aging, About SHIP: https://ilaging.illinois.gov/ship/aboutship.html\n\nDisclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.\n\nhttps://evanstonseniorcareguide.com/guides/illinois-senior-health-insurance-program/?ref=fb-nsh-1203",
    "checks": "Read 28 Nov 2026: medicare.gov joining-a-plan lists 'Open Enrollment Period October 15-December 7'; 7 Dec 2026 is a Monday; ilaging.illinois.gov/ship/aboutship.html: 'SHIP is not affiliated with any insurance company. SHIP counselors do not sell or solicit any type of insurance.'; ilaging.illinois.gov/ship.html: 1-800-252-8966, 711 TRS; landing URL with tag returns 200 and the live guide describes SHIP and medicare.gov/plan-compare. North Shore named in the first two sentences; disclosure before the link; link last with nothing after it (OP1). Caps: replaces the topic of an existing slot, so posts per day and per 7 days are unchanged; the group's next allowed time (3 Dec 15:08Z) is kept. If the slot moves, any group whose 7-day gap allows a post before 7 Dec; after 7 Dec do not use (the deadline has passed). Re-read the group's rules on the day."
+  },
+  {
+   "type": "email_draft",
+   "org": "Edgewater Village Chicago (aging-in-place village; published general address on its site)",
+   "for": "operator",
+   "status": "ready",
+   "source": "PJ07 stage execute (map R12 verdict ACT, 28 Nov 2026)",
+   "ref": "em-1129a",
+   "created_utc": "2026-11-29T06:20Z",
+   "not_before_utc": "2026-11-30T15:00Z",
+   "domain_sha256": "4411ded0c91f1cf3",
+   "checks": "29 Nov 2026: Gmail in:sent evchicago.org none; domain hash not in state.json or growth.json; evchicago.org/housing fetched today, no link to the site; both linked guides HTTP 200 today",
+   "lane": "partnerships"
   }
  ]
 }
