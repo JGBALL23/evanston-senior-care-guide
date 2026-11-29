@@ -10944,6 +10944,11 @@
     "utc": "2026-11-29T15:45Z",
     "by": "supervisor",
     "rule": "TOURS FIRST, NEVER IDLE (supervisor, 29 Nov 2026; the owner on 28 Nov: \"everything it takes to get evanstonseniorcareguide a bunch of tours\", \"Every 15min non stop\"). Before you stop with no-worthwhile-work, plan the next item of the tour program yourself and start it: (a) a page for a need a family near Evanston has in the months before choosing senior living. Public evidence is enough: today's autocomplete, a public office's own page on that need, or a directory ranking for the query; our own Search Console is not required. (b) Decision content on independent living and Life Plan communities. (c) One more local referrer researched and one tailored proposal prepared for the operator. Add it with add --from (source plan; lane build, search or partnerships) and work it. Stop only when none qualifies today, and name the ones you examined. Site rules, readers and gates are unchanged."
+   },
+   {
+    "utc": "2026-11-29T16:32Z",
+    "by": "supervisor",
+    "rule": "MAKE'S IDLE CHECK (supervisor, 29 Nov 2026; the owner: \"you didn't fix make.com to make you do the work 24/7 or every 15min\"). Make no longer obeys WAKE after a stop for lack of work or for time: its next 15-minute check starts a session again. So a session may start while STATUS.work_now is false. Then do not end with \"Nothing due\": take the lock and do what TOURS FIRST, NEVER IDLE says: plan the next item of the tour program, add it, and work it to its pull request or its prepared handoff. Only when none qualifies, close with --stop-reason no-worthwhile-work and --done 0, naming in --considered each item you examined and why it failed; Make then waits longer before each further empty start (30 minutes, doubling to 8 hours). Report NEXT and WAKE to the controller exactly as the helper prints them: Make shortens the wait itself. The usage reserve still ends work as before."
    }
   ]
  },
