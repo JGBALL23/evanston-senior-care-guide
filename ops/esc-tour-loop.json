@@ -247,6 +247,40 @@
    "not_before_utc": "2026-11-30T15:00Z",
    "last_error": "29 Nov 2026 cse_014eaiScmZ3tFCUaHmUKKC9k: the open check (77 Ill. Adm. Code 396.50) and every statutory claim of the PR #10 text rest on ilga.gov, which is unreadable from worker sessions today: curl (with the proxy CA bundle) exit 60 TLS on www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=1224&ChapterID=21, publicacts/fulltext.asp?Name=103-0812, commission/jcar/admincode/077/077003960000500R.html and 07700396sections.html; WebFetch HTTP 503 on the act page and on 077003960000500R.html. Read today: IDPH Life Care Facilities Program page (200; supports only the definition elements, permit, ~90 campuses / 23,000+ units, contact by email with name and address, 14-day rescission period, financial disclosure statement, debt reserve, annual audited statements). IDPH's linked FAQ idph.illinois.gov/about/lifecare_faq.htm returns HTTP 500. gao.gov and ssa.gov are not in main's PRIMARY_HOSTS, so the GAO-10-611 and 1917(g) paragraphs would need other sources. Not built: an IDPH-only page would drop the refund-notice and 14-day-start rules that make the guide worth publishing. Resumes when ilga.gov reads from here or the supervising session supplies a readable copy path.",
    "note": "Postponement 1 (29 Nov). Same ilga.gov blocker as the other ilga-dependent tasks; at the third postponement it goes into the package as one lettered decision naming who can make ilga.gov readable (the supervising session's network policy)."
+  },
+  {
+   "id": "ACQ-256",
+   "task": "Build 'Respite care in Evanston: short breaks for a family caregiver' as a page in a review pull request against main (stacked on #106, which it links): the public routes to respite for a family near Evanston, each from the program's own page read today: Illinois Family Caregiver Support Program respite (IDoA), Community Care Program adult day service, Medicare hospice respite (inpatient up to 5 days), VA respite for a veteran, Medicare's GUIDE model respite for dementia; local adult day and memory cafes from the City's Dementia Friendly Evanston page; whom to call (City Senior Services, Senior HelpLine). Official sources only, no ranking of providers, no price of a named community, the standard tour shortcut, independent reader review.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "local:evanston-respite-care",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "priority": 2,
+   "evidence": "Google autocomplete 29 Nov 2026 for 'respite care evanston' returns 'respite care evanston il'; no live page answers respite for an Evanston address (live guides cover respite by programme: family caregiver support, VA, hospice, GUIDE). Supervisor addendum 7 (29 Nov): public evidence such as today's autocomplete is enough for a page a family near Evanston needs in the months before choosing senior living.",
+   "expected_tour_acquisition_value": "Caregivers seeking respite are months from a senior-living decision; the page ranks for a local query and leads to the who-to-call page and the tour shortcut.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "page in a review PR against main with an independent reader's verdict publish-ready (or corrections verified) and all suites passing",
+   "score": 6.0,
+   "status": "ready",
+   "found_utc": "2026-11-29T16:18Z"
+  },
+  {
+   "id": "ACQ-257",
+   "task": "Review evanston-respite-care under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:evanston-respite-care",
+   "priority": 1,
+   "evidence": "Build commit 60717a9 on claude/evanston-respite-care (ACQ-256, cse_014eaiScmZ3tFCUaHmUKKC9k)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/evanston-respite-care.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-11-29T16:21Z"
   }
  ],
  "completed": [
@@ -8106,7 +8140,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScmZ3tFCUaHmUKKC9k",
-   "utc": "2026-11-29T16:17Z",
+   "utc": "2026-11-29T16:21Z",
    "since_utc": "2026-11-29T15:27Z",
    "productive_min": 23,
    "deliverables": [
@@ -8124,7 +8158,11 @@
     "research_report:drafts c6f0c93",
     "pr:#108",
     "project:PJ06 build"
-   ]
+   ],
+   "current": {
+    "what": "ACQ-257",
+    "since_utc": "2026-11-29T16:21Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-11-29T05:15Z"
