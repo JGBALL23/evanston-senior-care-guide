@@ -8076,9 +8076,16 @@ GUIDES = [
                 "<p>The two Medicare.gov pages below describe Medicare Part B. They "
                 "do not say what a Medicare Advantage plan charges or whether it "
                 "needs a referral, so a parent in one of those plans should ask the "
-                "plan before booking.</p>",
+                "plan before booking. In Illinois, the state&rsquo;s Alzheimer&rsquo;s "
+                "Disease Plan describes the Senior Health Insurance Program as "
+                "&ldquo;a free counseling service that answers questions regarding "
+                "Medicare, Medicare supplemental insurance, Medicare advantage "
+                "plans&rdquo; and other coverage questions.</p>",
                 "<p><strong>The yearly &ldquo;Wellness&rdquo; visit.</strong> Part B "
-                "covers it once every 12 months, and during it the provider will "
+                "covers it once every 12 months, but Medicare.gov says: &ldquo;Your "
+                "first yearly &ldquo;Wellness&rdquo; visit can&rsquo;t take place within "
+                "12 months of your Part B enrollment or your &ldquo;Welcome to "
+                "Medicare&rdquo; preventive visit.&rdquo; During it the provider will "
                 "&ldquo;Perform a cognitive assessment to look for signs of dementia, "
                 "including Alzheimer&rsquo;s disease.&rdquo; On cost, Medicare.gov "
                 "says: &ldquo;You pay nothing if your provider accepts "
@@ -8099,7 +8106,12 @@ GUIDES = [
                 "your symptoms.&rdquo;, &ldquo;Help you develop or update your "
                 "advance care plan.&rdquo; and &ldquo;Refer you to a specialist, if "
                 "needed.&rdquo; On cost it says: &ldquo;After you meet the Part B "
-                "deductible, you pay 20% of the Medicare-approved amount.&rdquo;</p>",
+                "deductible, you pay 20% of the Medicare-approved amount.&rdquo; That "
+                "page sets out no waiting period after a parent joins Part B, and it "
+                "adds: &ldquo;Your provider might also give you a cognitive "
+                "assessment to look for signs of dementia when you go for other "
+                "visits, including your yearly preventive &ldquo;Wellness&rdquo; "
+                "visit.&rdquo;</p>",
                 "<p>You can go with your parent. The same page says: &ldquo;When you "
                 "have an assessment, you can bring someone with you (like a spouse, "
                 "friend, or caregiver) to help listen to information and answer "
@@ -8191,9 +8203,26 @@ GUIDES = [
                 "the Department says: &ldquo;AAAs can refer caregivers to other "
                 "programs after assessing the caregiver&rsquo;s needs using a tool "
                 "called TCARE.&rdquo; AAAs are the local Area Agencies on Aging. The "
-                "same page says the Department&rsquo;s Community Care Program "
+                "page says: &ldquo;These programs can include Savvy Caregiver&reg;, "
+                "Stress-Busting Program for Family Caregivers&trade;, support groups, "
+                "counseling services, and gap filling services.&rdquo; To learn more, "
+                "it says to contact your local Area Agency on Aging, which it lets "
+                "you find with a map tool.</p>",
+                "<p>For a break for the family carer, the Department says: "
+                "&ldquo;Respite services are intended to provide caregivers with "
+                "short-term relief; the length and locations may vary, but respite "
+                "may be provided for an afternoon, several days, at home or in a "
+                "facility-based setting.&rdquo; For respite in your area, it names "
+                "your local Area Agency on Aging and the Illinois Respite "
+                "Coalition.</p>",
+                "<p>The same page says the Department&rsquo;s Community Care Program "
                 "&ldquo;provides services to older adults who might otherwise need "
-                "nursing home care to help them remain in their own homes.&rdquo;</p>",
+                "nursing home care to help them remain in their own homes.&rdquo; "
+                "To learn more about it, the page says to find your local Care "
+                "Coordination Unit with the Department&rsquo;s map tool. That page "
+                "does not give the programme&rsquo;s eligibility rules; "
+                '<a href="/guides/illinois-community-care-program/">the guide to the '
+                "Community Care Program</a> sets them out.</p>",
             ]),
         ],
     },
