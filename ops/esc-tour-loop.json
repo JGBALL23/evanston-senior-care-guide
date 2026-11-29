@@ -291,19 +291,19 @@
    "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
   },
   {
-   "id": "ACQ-274",
-   "task": "Apply the corrections C1-C10, W1 and recommended additions R1-R2 (R3 only with an official source) from ops/reviews/illinois-nursing-home-bed-hold-hospitalization.md to illinois-nursing-home-bed-hold-hospitalization on drafts",
+   "id": "ACQ-275",
+   "task": "Verify the corrections to illinois-nursing-home-bed-hold-hospitalization",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "improve:illinois-nursing-home-bed-hold-hospitalization",
+   "key": "verify:illinois-nursing-home-bed-hold-hospitalization:ad06f92",
    "priority": 1,
-   "evidence": "review packet verdict publish-ready after corrections (reader agent, 29 Nov 2026)",
+   "evidence": "correction commit ad06f92 on drafts",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "one correction commit on drafts with all checks passing; 'Corrections applied' line in the packet; verify task added",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-11-29T18:08Z"
+   "found_utc": "2026-11-29T18:11Z"
   }
  ],
  "completed": [
@@ -7783,6 +7783,27 @@
    },
    "done_utc": "2026-11-29T18:08Z",
    "minutes": 6
+  },
+  {
+   "id": "ACQ-274",
+   "task": "Apply the corrections C1-C10, W1 and recommended additions R1-R2 (R3 only with an official source) from ops/reviews/illinois-nursing-home-bed-hold-hospitalization.md to illinois-nursing-home-bed-hold-hospitalization on drafts",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "improve:illinois-nursing-home-bed-hold-hospitalization",
+   "priority": 1,
+   "evidence": "review packet verdict publish-ready after corrections (reader agent, 29 Nov 2026)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one correction commit on drafts with all checks passing; 'Corrections applied' line in the packet; verify task added",
+   "status": "done",
+   "found_utc": "2026-11-29T18:08Z",
+   "result": "Applied C1-C10, W1, R1 (emergency transfer is not a discharge) and R2 (ombudsman resident-directed) to illinois-nursing-home-bed-hold-hospitalization on drafts ad06f92; switched the CMS citation to Appendix PP Rev. 232 (07-23-25) and re-quoted the discharge and appeal-pending passages from it. R3 not applied: no readable official source for the Illinois nursing-home appeal deadline (ilga.gov unreachable). Checks pass; quotecheck 41/41. Verification by an independent reader queued.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "drafts ad06f92"
+   },
+   "done_utc": "2026-11-29T18:11Z"
   }
  ],
  "blocked": [],
@@ -7793,7 +7814,7 @@
   "picked": "ACQ-261 done, ACQ-262 waiting_on_data, ACQ-263 waiting_on_data",
   "why": "Worked: SC5 recheck reopened C1/C2 (measure from 12 Dec), cleared 3 held operator drafts (pages live); stopped: no-worthwhile-work; resume: publish-ready sweep 18:13Z"
  },
- "last_verified_action": "ACQ-272 done 2026-11-29T18:08Z: Independent reader (agent in cse_014eaiSe1cfDTF5zXL8L5t17) reviewed illinois-nursing-home-bed-hold-hospitalization (built by the 6 AM routine, drafts 3f0f1ea):…",
+ "last_verified_action": "ACQ-274 done 2026-11-29T18:11Z: Applied C1-C10, W1, R1 (emergency transfer is not a discharge) and R2 (ombudsman resident-directed) to illinois-nursing-home-bed-hold-hospitalization on drafts…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -8540,7 +8561,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe1cfDTF5zXL8L5t17",
-   "utc": "2026-11-29T18:08Z",
+   "utc": "2026-11-29T18:11Z",
    "since_utc": "2026-11-29T17:42Z",
    "productive_min": 29,
    "deliverables": [
@@ -8553,7 +8574,8 @@
     "correction:drafts c3b636d",
     "verification:ops/reviews/parent-keeps-falling-at-home-illinois.md",
     "publish_pr:#110",
-    "review_packet:ops/reviews/illinois-nursing-home-bed-hold-hospitalization.md"
+    "review_packet:ops/reviews/illinois-nursing-home-bed-hold-hospitalization.md",
+    "correction:drafts ad06f92"
    ],
    "current": {
     "what": "ACQ-275",

@@ -118,3 +118,4 @@ Sources: IDoA LTCOP, "When you should contact an Ombudsman": "facility regulatio
 Quotations checked: 36. Claims scope-checked: 48. Scope defects: 8. Corrections required: 11.
 Verdict: publish-ready after corrections
 Reader: agent in cse_014eaiSe1cfDTF5zXL8L5t17
+Corrections applied: drafts ad06f92, 2026-11-29, cse_014eaiSe1cfDTF5zXL8L5t17 (C1-C10, W1, R1, R2; source switched to Appendix PP Rev. 232; R3 not applied: no official Illinois appeal-deadline source readable, ilga.gov unreachable)
