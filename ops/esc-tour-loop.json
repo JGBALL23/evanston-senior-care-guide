@@ -6937,7 +6937,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 29 Nov (one merge, 3 minutes): merge #102. It holds one new guide (Medicare's GUIDE dementia programme: respite and caregiver support), a sourced memory care section on /assisted-living-evanston/ for the \"memory care Evanston\" searches, two corrected Medicare sentences (the home health $0 is for Original Medicare; the Medigap caveat before leaving a Medicare Advantage plan in the 1 Jan-31 Mar window) and a clearer search title for the pre-admission screening guide. No change to Westminster Place, the form, consent or privacy. Under your word of 28 Nov the supervising session merges it after its checks; it then publishes itself.",
+  "PACKAGE 29 Nov (one merge, 3 minutes): merge #102. It holds one new guide (Medicare's GUIDE dementia programme: respite and caregiver support), a sourced memory care section on /assisted-living-evanston/ for the \"memory care Evanston\" searches, two corrected Medicare sentences (the home health $0 is for Original Medicare; the Medigap caveat before leaving a Medicare Advantage plan in the 1 Jan-31 Mar window) and clearer search titles for the pre-admission screening and VA caregiver guides. No change to Westminster Place, the form, consent or privacy. Under your word of 28 Nov the supervising session merges it after its checks; it then publishes itself.",
   "A. May guides cite irs.gov (the IRS pages on medical-expense deductions)? A yes lets the worker build the tax-deduction guide for assisted living and memory care costs that families search for (ACQ-212); today only medicare.gov, cms.gov, *.illinois.gov, *.va.gov and assets.carescout.com are allowed citation hosts. One word, about 1 minute. Tried: every allowed host has no official deduction rule; stopped by: the allowed-host list in ROUTINE.md, which the worker may not change.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec); two optional calls to offices that publish no email address: New Trier Township social services 847-446-8202 and Village of Northbrook 847-272-5050 about its Senior Housing Resources directory.",
   "FOR THE OPERATOR (nothing for you to do): an indexing request in Search Console for /assisted-living-evanston/ (live with #91 since 28 Nov 21:30Z, and again once #102 adds its memory care section); three email drafts ready for 30 Nov-1 Dec and one post for 3 Dec in growth.json."
@@ -7640,7 +7640,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfD51uwrdEz93TW2cV",
-   "utc": "2026-11-29T05:24Z",
+   "utc": "2026-11-29T05:25Z",
    "since_utc": "2026-11-29T05:12Z",
    "productive_min": 9,
    "deliverables": [
@@ -9977,14 +9977,15 @@
   "package": {
    "pr": 102,
    "branch": "claude/package-20261129",
-   "head": "b6eb609",
-   "cut_utc": "2026-11-29T05:18Z",
+   "head": "ecd4c00",
+   "cut_utc": "2026-11-29T05:25Z",
    "contains": [
     101,
     97,
     98,
     99,
-    100
+    100,
+    103
    ],
    "batch": 101,
    "accuracy": null,
@@ -9996,7 +9997,7 @@
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "about": "The daily approval package (procedure step 7, DAILY PACKAGE). One pull request for Joseph to merge; the worker re-cuts it once a day. after_merge is changed only by a session that heard Joseph say how the site gets deployed.",
    "owner_actions": [],
-   "note": "29 Nov 05:18Z cut by the ESCG worker (cse_014eaiSfD51uwrdEz93TW2cV, ACQ-234) on a new branch from main 86b8b6a (#91 merged 28 Nov 21:16Z): #101, #97, #98, #99, #100 merged -> b6eb609; #99 conflicted with the batch in _dist only, rebuilt. Rebuild clean, all eleven suites pass, quotecheck 27/27, 22/22, 8/8, 5/5. #90 superseded (its only leftover duplicates #101). Previous: package #91 (claude/package-20261125) merged 28 Nov 21:16Z, live 21:30Z."
+   "note": "29 Nov 05:18Z cut by the ESCG worker (cse_014eaiSfD51uwrdEz93TW2cV, ACQ-234) on a new branch from main 86b8b6a (#91 merged 28 Nov 21:16Z): #101, #97, #98, #99, #100 merged -> b6eb609; #99 conflicted with the batch in _dist only, rebuilt. Rebuild clean, all eleven suites pass, quotecheck 27/27, 22/22, 8/8, 5/5. #90 superseded (its only leftover duplicates #101). Previous: package #91 (claude/package-20261125) merged 28 Nov 21:16Z, live 21:30Z. Second cut 29 Nov 05:25Z by the same session: #103 (VA caregiver search title, 4bf86bf) merged clean -> ecd4c00; rebuild clean, all eleven suites pass; title and body rewritten (number unchanged)."
   },
   "next_discovery": "Next: 19:28Z planner cooldown ends (build lane) and sweep asset-gaps is due; 29 Nov 05:00Z package cut, 06:00Z PJ07 step. Backlog discovery rests 12 h after 4 empty avenues. Waiting on Joseph: merge of package #91 (unblocks PJ01, PJ02, PJ04, PJ06 measurement and ACQ-012/017/102/164/221), ACQ-212 irs.gov host; ACQ-118 blocked by ilga.gov.",
   "addenda": [
