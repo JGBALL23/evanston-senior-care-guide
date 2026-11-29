@@ -591,6 +591,12 @@ SRC = {
                         'https://ilaging.illinois.gov/press-release.25442.html'),
     "idoa_ehrs_2023": ('Illinois Department on Aging — press release, 18 September 2023: Department on Aging Announces Enhancements to Emergency Home Response Service',
                        'https://ilaging.illinois.gov/press-release.27028.html'),
+    "cms_appendix_pp_232": ('CMS — State Operations Manual, Appendix PP: Guidance to Surveyors '
+                            'for Long Term Care Facilities (Rev. 232, issued 07-23-25)',
+                            'https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/downloads/som107ap_pp_guidelines_ltcf.pdf'),
+    "hfs_bedreserve_2012": ('Illinois HFS Provider Notice, 30 August 2012 — Bed Reserve Coverage '
+                            'Changes Resulting from the SMART Act',
+                            'https://hfs.illinois.gov/medicalproviders/notices/notice.prn120830b.html'),
 }
 
 
@@ -8535,6 +8541,261 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "illinois-nursing-home-bed-hold-hospitalization",
+        "bridge": ("Getting your parent&rsquo;s bed back after a hospital stay is a "
+                   "different question from knowing whether this nursing home is "
+                   "still the right level of care for them going forward."),
+        "reviewed": "2026-11-29",
+        "title": "If Your Parent in a Nursing Home Goes to the Hospital",
+        "h1": "My parent is in a nursing home and went to the hospital. Will they hold the bed, who pays, and do they have to take my parent back?",
+        "desc": ("What federal nursing home rules and Illinois Medicaid policy say "
+                 "about holding a bed during a hospital stay, who pays, and your "
+                 "parent&rsquo;s right to come back."),
+        "intent": "nursing home resident hospitalized — bed-hold and readmission rights",
+        "answer": ("<strong>Federal rules require every nursing home certified "
+                   "for Medicare or Medicaid to give your parent (and you, if you "
+                   "are their representative) written notice of its bed-hold "
+                   "policy, both before and at the time of any hospital transfer. "
+                   "Whether or not anyone pays to hold the bed, a resident who still "
+                   "needs the facility&rsquo;s care and is eligible for Medicare "
+                   "skilled nursing or Medicaid nursing facility services has a "
+                   "right to come back.</strong> CMS&rsquo;s "
+                   "guidance to nursing home surveyors says facilities &ldquo;must "
+                   "provide written information about these policies to residents "
+                   "prior to and upon transfer for such absences,&rdquo; and that "
+                   "&ldquo;This information must be provided to all facility "
+                   "residents, regardless of their payment source.&rdquo; For a "
+                   "resident whose skilled nursing facility stay is covered by "
+                   "Medicare, CMS says &ldquo;Medicare will not pay to hold the "
+                   "bed&rdquo;; CMS&rsquo;s guidance does not address Medicare "
+                   "Advantage plans, so a parent in one should ask the plan. A 2012 notice from the Illinois Department of "
+                   "Healthcare and Family Services (HFS) says Illinois stopped "
+                   "paying Medicaid bed-hold (bed reserve) payments for all nursing "
+                   "facility residents, effective 1 July 2012 under the SMART Act, and "
+                   "that the Nursing Home Care Act &ldquo;still requires a nursing "
+                   "facility to hold a bed for a maximum of ten days when a "
+                   "resident is hospitalized.&rdquo; Either way, federal rule says "
+                   "a resident who still needs the facility&rsquo;s services and "
+                   "is eligible for Medicare or Medicaid nursing facility care "
+                   "must get the first available bed &mdash; for a Medicaid-eligible "
+                   "resident, CMS&rsquo;s guidance says this applies &ldquo;even if the residents have "
+                   "outstanding Medicaid balances.&rdquo;"),
+        "sources": srcs("cms_appendix_pp_232", "hfs_bedreserve_2012", "idoa_ombudsman"),
+        "body": [
+            ("The facility must give you written notice of its bed-hold policy", [
+                "<p>CMS&rsquo;s guidance to surveyors on 42 CFR 483.15(d) says "
+                "that &ldquo;Before a nursing facility transfers a resident to a "
+                "hospital or the resident goes on therapeutic leave, the nursing "
+                "facility must provide written information to the resident or "
+                "resident representative&rdquo; specifying the duration of the "
+                "state&rsquo;s bed-hold policy, if any; the state&rsquo;s reserve "
+                "bed payment policy, if any; and the facility&rsquo;s own "
+                "bed-hold policies. &ldquo;At the time of transfer&rdquo; for a "
+                "hospitalization or therapeutic leave, the facility must give a "
+                "second written notice repeating the duration of that policy.</p>",
+                "<p>CMS&rsquo;s guidance explains why there are two notices: "
+                "&ldquo;The first notice could be given well in advance of any "
+                "transfer, i.e., information provided in the admission "
+                "packet,&rdquo; and it must be reissued if the state&rsquo;s or "
+                "the facility&rsquo;s bed-hold policy changes. &ldquo;The second "
+                "notice must be provided to the resident, and if applicable the "
+                "resident&rsquo;s representative, at the time of transfer, or in "
+                "cases of emergency transfer, within 24 hours.&rdquo;</p>",
+                "<p>This duty does not depend on how your parent&rsquo;s stay is "
+                "paid for. The guidance is explicit: &ldquo;This information must "
+                "be provided to all facility residents, regardless of their "
+                "payment source.&rdquo; If the facility never gave you either "
+                "notice, that written notice &mdash; not this article &mdash; is "
+                "where the exact number of days currently in force is supposed to "
+                "come from; ask for a copy.</p>",
+            ]),
+            ("Who pays while the bed is held", [
+                "<p>Start with Medicare: CMS&rsquo;s guidance states plainly, "
+                "&ldquo;When a resident residing in a skilled nursing facility "
+                "under Medicare is hospitalized or takes therapeutic leave, "
+                "Medicare will not pay to hold the bed. Facility policies may "
+                "allow the resident to pay privately to hold his or her "
+                "bed.&rdquo; CMS&rsquo;s guidance does not address Medicare "
+                "Advantage plans, so a parent in one should ask the plan.</p>",
+                "<p>Medicaid is different state by state. Federal rule does not "
+                "make a state pay for it: &ldquo;federal regulations do not "
+                "require states to pay nursing facilities for holding beds while "
+                "the resident is away from the facility. In general, the State "
+                "plan sets the length of time, if any, that the state will pay "
+                "the facility for holding a bed for a Medicaid-eligible "
+                "resident.&rdquo;</p>",
+                "<p>For Illinois, the HFS notice is specific: under the SMART Act "
+                "(Public Act 97-0689), &ldquo;effective 7/1/2012 payment for bed "
+                "reserve has been discontinued for all residents of nursing "
+                "facilities (skilled nursing facilities and intermediate care "
+                "facilities) and Institutions for Mental Diseases.&rdquo; That is "
+                "the most recent HFS statement on this point found for this "
+                "guide, and it is fourteen years old, so treat it as history "
+                "rather than a guarantee that nothing since has changed; the "
+                "facility&rsquo;s own written notice, which federal law requires "
+                "it to give you, is the place to confirm today&rsquo;s policy.</p>",
+                "<p>Whether you can pay to hold the bed longer depends on the "
+                "facility: CMS&rsquo;s guidance says &ldquo;Facility policies may "
+                "allow the resident to pay privately to hold his or her "
+                "bed,&rdquo; and that &ldquo;Bed-hold for days of absence in excess of "
+                "the State&rsquo;s bed-hold limit is considered a non-covered "
+                "service which means that the resident could use his/her own "
+                "income to pay for the bed-hold.&rdquo; For an Illinois Medicaid "
+                "resident, though, HFS says that &ldquo;holding a bed in a facility "
+                "while a resident is temporarily absent is not a medical "
+                "service&rdquo; and that &ldquo;resident income cannot be used as "
+                "an allowable medical expense,&rdquo; so ask the facility and the "
+                "caseworker before agreeing to pay. If your parent does not pay to "
+                "hold the bed, CMS&rsquo;s guidance says &ldquo;the resident will "
+                "be permitted to return to the next available bed,&rdquo; which "
+                "may not be the same bed, as long as your parent still needs the "
+                "facility&rsquo;s care and is eligible for Medicare skilled "
+                "nursing or Medicaid nursing facility services (see below).</p>",
+            ]),
+            ("Illinois&rsquo;s 2012 notice says the facility must still hold the bed for up to 10 days", [
+                "<p>Apart from who gets reimbursed, the 2012 HFS notice says Illinois "
+                "law requires the facility itself to keep a bed open: &ldquo;The "
+                "Nursing Home Care Act still requires a nursing facility to hold "
+                "a bed for a maximum of ten days when a resident is "
+                "hospitalized. The facility must hold a bed (not necessarily "
+                "that specific bed) for up to 10 days during a "
+                "hospitalization.&rdquo;</p>",
+                "<p>Past that point, the notice says the facility is off the "
+                "hook for holding a specific bed, but your parent does not lose "
+                "their place: &ldquo;On the 11th day there is no requirement to "
+                "hold a bed but the resident is still a resident and should "
+                "receive the next available bed when they are ready to return "
+                "even if there is a waiting list.&rdquo; The notice draws the "
+                "same line for a non-hospital absence: &ldquo;There is no "
+                "requirement under the Nursing Home Care Act to hold a bed for "
+                "ten days during a therapeutic home visit. However the client is "
+                "still considered a resident and must be given the next "
+                "available bed when they are ready to return even if there is a "
+                "waiting list.&rdquo;</p>",
+            ]),
+            ("After the hold period ends, your parent still has the right to come back", [
+                "<p>CMS&rsquo;s guidance on 42 CFR 483.15(e)(1) spells out "
+                "the readmission right in plain terms: a resident &ldquo;whose "
+                "hospitalization or therapeutic leave exceeds the bed-hold period "
+                "under the State plan, returns to the facility to their previous "
+                "room if available or immediately upon the first availability of "
+                "a bed in a semi-private room if the resident&mdash; (A) Requires "
+                "the services provided by the facility; and (B) Is eligible for "
+                "Medicare skilled nursing facility services or Medicaid nursing "
+                "facility services.&rdquo;</p>",
+                "<p>For a Medicaid-eligible resident, an unpaid Medicaid balance "
+                "does not change that. CMS&rsquo;s guidance says: "
+                "&ldquo;Medicaid-eligible residents must be permitted to return "
+                "to the first available bed even if the residents have "
+                "outstanding Medicaid balances.&rdquo; Other unpaid bills can be a "
+                "lawful ground for discharge (see below), but only with proper "
+                "notice. CMS&rsquo;s guidance says the facility&rsquo;s bed-hold "
+                "and return policies &ldquo;apply to all residents, regardless of "
+                "their payment source,&rdquo; but the right to the first available "
+                "bed after the hold period belongs to a resident who still needs "
+                "the facility&rsquo;s services and is eligible for Medicare "
+                "skilled nursing facility or Medicaid nursing facility "
+                "services.</p>",
+            ]),
+            ("When a facility can lawfully say no — and what has to happen first", [
+                "<p>Refusing to let your parent return is not a free choice for "
+                "the facility. CMS&rsquo;s guidance is direct: &ldquo;Not "
+                "permitting a resident to return following hospitalization or "
+                "therapeutic leave constitutes a discharge and requires a facility "
+                "to meet the requirements as outlined in "
+                "§483.15(c)(1)(ii).&rdquo; The federal regulation, 42 CFR "
+                "483.15(c)(1)(i), allows a discharge only when one of six things "
+                "is true: the move is "
+                "&ldquo;necessary for the resident&rsquo;s welfare and the "
+                "resident&rsquo;s needs cannot be met in the facility&rdquo;; your "
+                "parent&rsquo;s &ldquo;health has improved sufficiently so the "
+                "resident no longer needs the services provided by the "
+                "facility&rdquo;; your parent&rsquo;s &ldquo;clinical or "
+                "behavioral status&rdquo; endangers &ldquo;the safety&rdquo; or "
+                "&ldquo;the health of individuals in the facility&rdquo;; your "
+                "parent &ldquo;has failed, after reasonable and appropriate "
+                "notice, to pay&rdquo; for the stay; or &ldquo;the facility "
+                "ceases to operate.&rdquo;</p>",
+                "<p>A refusal to readmit has to follow the same notice rules as "
+                "any other discharge. CMS&rsquo;s guidance on timing says the "
+                "written notice &ldquo;must be made by the facility at least 30 "
+                "days before the resident is transferred or discharged,&rdquo; "
+                "except when safety or health is endangered, your parent&rsquo;s "
+                "health has improved enough to allow a more immediate move, an "
+                "immediate move is required by your parent&rsquo;s own medical "
+                "needs, or &ldquo;a resident has not resided in the facility "
+                "for 30 days&rdquo; &mdash; in those "
+                "cases notice is due &ldquo;as soon as practicable.&rdquo; The "
+                "notice must name the reason, the effective date, where your "
+                "parent is being sent, your appeal rights, and &ldquo;the name, "
+                "address&hellip; and telephone number of the Office of the State "
+                "Long-Term Care Ombudsman,&rdquo; and the facility must send the "
+                "Ombudsman&rsquo;s office a copy.</p>",
+                "<p>If you appeal, the facility cannot act while the appeal is "
+                "pending: &ldquo;The facility may not transfer or discharge the "
+                "resident while the appeal is pending&hellip; unless the failure "
+                "to discharge or transfer would endanger the health or safety of "
+                "the resident or other individuals in the facility. The facility "
+                "must document the danger that failure to transfer or discharge "
+                "would pose.&rdquo; CMS&rsquo;s current guidance on the readmission "
+                "right puts it this way: &ldquo;If the resident chooses to appeal "
+                "the discharge, the facility must allow the resident to return to "
+                "his or her room or an available bed in the nursing home during "
+                "the appeal process, unless there is documented evidence that the "
+                "resident’s return would endanger the health or safety of the "
+                "resident or other individuals in the facility.&rdquo;</p>",
+                "<p>A hospital trip in an emergency is not a discharge. CMS&rsquo;s "
+                "current guidance says: &ldquo;When residents are sent emergently "
+                "to an acute care setting, these scenarios are considered "
+                "transfers, NOT discharges, because the resident’s return is "
+                "generally expected.&rdquo; If the facility then wants to refuse "
+                "your parent&rsquo;s return, it must have evidence that your "
+                "parent&rsquo;s condition &ldquo;at the time the resident seeks to "
+                "return to the facility (not at the time the resident was "
+                "transferred for acute care)&rdquo; meets one of the first four "
+                "grounds above (welfare, improved health, danger to safety, or "
+                "danger to others&rsquo; health).</p>",
+            ]),
+            ("Who to call if the facility will not cooperate", [
+                "<p>The Illinois Department on Aging describes its Long-Term "
+                "Care Ombudsman Program as a &ldquo;resident-directed advocacy "
+                "program that protects and improves the quality of life for "
+                "residents&rdquo; in long-term care settings, mandated by federal "
+                "and state law, and says ombudsmen &ldquo;work to resolve "
+                "problems of individual residents.&rdquo; The service is free. "
+                "Reach it through the Senior HelpLine at 1-800-252-8966 (711 "
+                "TRS) or by email at Aging.SLTCOProgram@illinois.gov, or ask for "
+                "the regional Long-Term Care Ombudsman Program in your area. Family "
+                "members can call, but the program follows your parent&rsquo;s "
+                "wishes: &ldquo;Ombudsman work is directed by the "
+                "resident.&rdquo;</p>",
+                "<p>Ask the facility itself for its written bed-hold notice to "
+                "learn what it charges or requires; call the ombudsman for help "
+                "with facility rules or if the facility will not readmit your "
+                "parent after a hospital stay. For how your parent&rsquo;s rights work more "
+                "broadly, see "
+                '<a href="/guides/illinois-nursing-home-resident-rights/">What '
+                "rights does your parent have in a care facility?</a>; for "
+                "reporting a problem at the facility itself, see "
+                '<a href="/guides/illinois-care-facility-complaint/">How to '
+                "report a problem at an Illinois care facility</a>. For what "
+                "happens on the hospital side of the same stay, see "
+                '<a href="/guides/hospital-discharge-not-safe-to-go-home/">'
+                "Hospital discharge when your parent can&rsquo;t safely go "
+                "home</a>.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>A bed-hold question is usually a short-term crisis inside a "
+                "longer-running one: whether a nursing home is still the right "
+                "setting for your parent at all. If you are still working out "
+                "what level of care your parent needs, the free "
+                '<a href="/">six-question assessment</a> on this site walks '
+                "through that question. It asks for no name, no email and no "
+                "phone number, and your answers never leave your device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -8822,7 +9083,7 @@ RELATED = {
     "illinois-nursing-home-resident-rights": [
         "illinois-care-facility-complaint",
         "illinois-assisted-living-involuntary-move-out",
-        "illinois-advance-directive-power-of-attorney"],
+        "illinois-nursing-home-bed-hold-hospitalization"],
     "illinois-nursing-home-preadmission-screening": [
         "hospital-discharge-not-safe-to-go-home",
         "illinois-pace-program",
@@ -8893,7 +9154,7 @@ RELATED = {
         "levels-of-senior-care-explained"],
     "illinois-nursing-home-responsible-party": [
         "illinois-nursing-home-resident-rights",
-        "illinois-advance-directive-power-of-attorney",
+        "illinois-nursing-home-bed-hold-hospitalization",
         "illinois-medicaid-pending-nursing-home"],
     "illinois-medicaid-pending-nursing-home": [
         "illinois-medicaid-long-term-care",
@@ -8947,6 +9208,10 @@ RELATED = {
         "medicare-home-health-care",
         "home-care-or-assisted-living-illinois",
         "medicare-fast-appeal-hospital-rehab-discharge"],
+    "illinois-nursing-home-bed-hold-hospitalization": [
+        "illinois-nursing-home-resident-rights",
+        "hospital-discharge-not-safe-to-go-home",
+        "illinois-care-facility-complaint"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -9443,6 +9708,12 @@ CARDS = {
         "My parent keeps falling at home: what now?",
         "What Medicare pays for after a fall, the 3-day hospital rule for "
         "rehab, a falls review at the Wellness visit, and Illinois help."),
+    "illinois-nursing-home-bed-hold-hospitalization": (
+        "Checking a community",
+        "Will a nursing home hold my parent's bed during a hospital stay?",
+        "The federal written-notice rule, who pays, and the readmission "
+        "right, read off CMS's surveyor guidance and an Illinois HFS "
+        "notice."),
 }
 
 
