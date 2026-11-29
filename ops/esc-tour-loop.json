@@ -249,21 +249,6 @@
    "note": "Postponement 1 (29 Nov). Same ilga.gov blocker as the other ilga-dependent tasks; at the third postponement it goes into the package as one lettered decision naming who can make ilga.gov readable (the supervising session's network policy)."
   },
   {
-   "id": "ACQ-246",
-   "task": "Verify the corrections to nursing-homes-evanston",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:nursing-homes-evanston:790d614",
-   "priority": 1,
-   "evidence": "Correction commit 790d614 on claude/nursing-homes-evanston per ops/reviews/nursing-homes-evanston.md",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-11-29T15:45Z"
-  },
-  {
    "id": "ACQ-247",
    "task": "Build 'Who to call in Evanston when a parent needs help' as a page in a review pull request against main (main's gate allows cityofevanston.org). One screen per situation a family near Evanston actually faces: a parent is unsafe at home today; a hospital says discharge is tomorrow; care at home is needed; money for care has run out; a facility is not treating a parent right; dementia is suspected. For each: the public office that handles it for an Evanston address (the City's senior services and Levy Senior Center, the Illinois Senior HelpLine, the Care Coordination Unit that serves Evanston, Adult Protective Services, the long-term care ombudsman, Medicare's discharge appeal line, Benefit Access), its number and hours read off that office's own page today, what to have ready for the call, and the guide on this site that explains the next step. Official sources only, every number checked against the office's page by a second reader, no ranking of communities, no price of a named community, the standard disclosure and tour link. Then one post text for the operator for Evanston community groups.",
    "workstream": "local_seo",
@@ -292,6 +277,21 @@
    "lane": "partnerships",
    "status": "ready",
    "found_utc": "2026-11-29T15:45Z"
+  },
+  {
+   "id": "ACQ-249",
+   "task": "Improve the live guide medicare-fast-appeal-hospital-rehab-discharge: in 'A different problem: inpatient changed to observation', say whom to contact and for which stays, read off Medicare.gov 'Appeal when a hospital changes your status' (Original Medicare; stays on or after 14 Feb 2025: follow the Medicare Change of Status Notice CMS-10868, or contact the BFCC-QIO if the notice cannot be found) and 'Fast appeals'. Small review PR against main from claude/<name>, two readers.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "improve:fast-appeal-observation-contact",
+   "priority": 2,
+   "evidence": "Independent reader check of nursing-homes-evanston 790d614, 29 Nov 2026 (ops/reviews/nursing-homes-evanston.md): the linked guide's observation section names no contact and no date scope; Medicare.gov pages read 200 that day.",
+   "expected_tour_acquisition_value": "Families at a hospital discharge (decision stage) get the right next step; the guide gets 44+ impressions a month for Medicare home health and SNF queries.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR open with the sourced sentence(s), every suite passing, reader-verified",
+   "status": "ready",
+   "found_utc": "2026-11-29T15:47Z"
   }
  ],
  "completed": [
@@ -7177,6 +7177,28 @@
    },
    "done_utc": "2026-11-29T15:45Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-246",
+   "task": "Verify the corrections to nursing-homes-evanston",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:nursing-homes-evanston:790d614",
+   "priority": 1,
+   "evidence": "Correction commit 790d614 on claude/nursing-homes-evanston per ops/reviews/nursing-homes-evanston.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-11-29T15:45Z",
+   "result": "Independent reader agent checked 790d614: the one changed sentence (R2 replaced by a link to the live fast-appeal guide) holds; no rule, date or payer of its own; linked guide on main has the observation section; quotecheck 1/1, 8/8 cited pages read. 'Corrections verified'. Page is publish-ready; opened review PR #105 (claude/nursing-homes-evanston -> main) for the next package. Reader suggested an Improve to medicare-fast-appeal-hospital-rehab-discharge (whom to call for the observation fast appeal: CMS-10868 notice or BFCC-QIO, stays on or after 14 Feb 2025); queued separately.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "#105"
+   },
+   "done_utc": "2026-11-29T15:47Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -7187,7 +7209,7 @@
   "picked": "ACQ-238 waiting_on_data (postponement 2, to 30 Nov 15:00Z); PJ03 project step waiting; ACQ-212 still waiting_on_owner (#104 open)",
   "why": "Worked: ACQ-238 audit postponed (ilga.gov still unreadable), PJ03 waiting for operator's first calendar slot; stopped: no-worthwhile-work; resume: SC5 scout 16:00Z, monitor 17:15Z"
  },
- "last_verified_action": "ACQ-245 done 2026-11-29T15:45Z: Independent reader agent checked the nine sentences changed in 93ac69a: C1-C5, R1, R3, R4 hold (same scope, figures current, 8/8 cited pages read, quotecheck 1…",
+ "last_verified_action": "ACQ-246 done 2026-11-29T15:47Z: Independent reader agent checked 790d614: the one changed sentence (R2 replaced by a link to the live fast-appeal guide) holds; no rule, date or payer of its o…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -7933,17 +7955,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScmZ3tFCUaHmUKKC9k",
-   "utc": "2026-11-29T15:45Z",
+   "utc": "2026-11-29T15:47Z",
    "since_utc": "2026-11-29T15:27Z",
    "productive_min": 8,
    "deliverables": [
     "review_packet:ops/reviews/nursing-homes-evanston.md",
-    "verification:ops/reviews/nursing-homes-evanston.md"
-   ],
-   "current": {
-    "what": "ACQ-246",
-    "since_utc": "2026-11-29T15:45Z"
-   }
+    "verification:ops/reviews/nursing-homes-evanston.md",
+    "publish_pr:#105",
+    "project:PJ06 build"
+   ]
   },
   "monitor": {
    "last_utc": "2026-11-29T05:15Z"
@@ -10714,8 +10734,10 @@
     "outcome": "assets that, once Joseph publishes them, earn search visitors and tour-path clicks",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     105
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "2026-11-29T19:08Z",
     "last_planned_utc": "2026-11-29T07:08Z",
     "last_plan_result": "Build lane, 29 Nov 2026. Evidence read in this session: Make's Search Console read of 25 Nov (period 26 Oct-22 Nov, already recorded; no newer read) - every query with 3 or more impressions maps to a live page; main and drafts build-guides.py slugs and h1s (46 on drafts after this session's d609368…",
@@ -12514,7 +12536,7 @@
     "metric": "Search Console (weekly Make read): impressions, clicks and position for queries naming Evanston plus memory care, dementia or the care type; genuine visitors landing on the page (landed beacons); tour-path steps from it; outside pages that list it (scoreboard placements_live).",
     "why": "Read 28 Nov 2026: (1) Make's Search Console read of 25 Nov (period 26 Oct-22 Nov): one Evanston query (assisted living cost evanston il, 5 impressions, position 78.2), and /assisted-living-evanston/ has no row in the pages list, so local intent, objective Q1-2 (300 local-intent impressions a week by February), has no project and no measured movement. (2) Google autocomplete 28 Nov for Evanston stems returns 'memory care evanston il', 'memory care facilities evanston', 'dementia care evanston' -> memory care, 'nursing home evanston il', 'skilled nursing facility evanston il', 'senior housing evanston il'. (3) The results for 'memory care Evanston IL' (28 Nov) are referral directories (A Place for Mom, Seniorly, Caring, seniors.fyi, memorycarefind, alzheimers.net) whose counts (3 to 148 communities) and prices disagree, plus one official page: the City of Evanston's Dementia Friendly Evanston Resources, which lists memory cafes, adult day services, support groups and outside long-term-care links (level of care, facility-visit checklist, comparing options, paying), so an official-source local explainer can rank and the city's page is a natural listing for one. (4) Coverage: main has /assisted-living-evanston/ and independent-living-evanston; drafts/batch #90 has illinois-memory-care-assisted-living (state rules, verified 26 Nov, no Evanston content); nothing local on memory care. cityofevanston.org and illinois.gov are allowed citation hosts. F06 (27 Nov) closed per-town copies for other towns; this is Evanston itself by care type, not a town clone.",
     "plan": "1 Build: one page on drafts, 'Memory care in Evanston' (how to check whether an Evanston community is licensed for dementia care with IDPH, what Illinois requires, the City's local dementia supports, paying), under ROUTINE.md, quotation checker, independent reader. 2 Publish: into the publish batch when its packet is verified; a review PR linking /assisted-living-evanston/ and the page to each other. 3 Listing: once live, one prepared, asset-led suggestion for the operator to the City's Dementia Friendly Evanston resources page (step 8c only after an ACT verdict on that target). 4 Measure: weekly Make reads for Evanston memory-care queries; 5 next care type (nursing homes and short-term rehab in Evanston) only if the first page gains impressions or a Search Console query names it.",
-    "next_step": "(Supervisor, 2026-11-29T15:18Z, on the owner's word of 28 Nov: everything it takes to get tour requests.) Do not wait for Search Console before the next Evanston pages: a new site gets no impressions for pages it does not have. Build now, one per session, in this order: (1) nursing homes and short-term rehab in Evanston (autocomplete 28 Nov: 'nursing home evanston il', 'skilled nursing facility evanston il'): how to check any Evanston facility on Medicare's Care Compare and the Illinois report card, what Medicare pays after a hospital stay, who the long-term care ombudsman for Evanston is; (2) senior housing and independent living in Evanston ('senior housing evanston il'): the Housing Authority of Cook County's senior apartments, the City's programs, what independent living and Life Plan communities are. Each as a page or section in a review pull request against main (main's gate allows cityofevanston.org and thehacc.org), official sources only, no ranking of communities, no price of a named community, the standard disclosure and tour link, two readers. For each page prepare one post text for the operator. The measurement of the memory care section stays due at the first Search Console read after 3 Dec.",
+    "next_step": "Next step (2): senior housing and independent living in Evanston ('senior housing evanston il'). First check overlap with the live independent-living-evanston guide, whose 'Looking in Evanston' section already cites the HACC Ann Rainey Apartments and Access Evanston: build a new page only if it answers a distinct need, otherwise improve the live guide by review PR. When #105 is live, prepare one post text for the operator. Measurement of the memory care section stays due at the first Search Console read after 3 Dec.",
     "kill_when": "Eight weeks after the page is live with fewer than 20 impressions a week for Evanston memory-care or dementia queries and no outside listing: record why and stop adding Evanston care-type pages.",
     "stage": "build",
     "id": "PJ06",
@@ -12533,11 +12555,17 @@
       "run": "cse_014eaiSciSmPDNJW5sH6Zuua",
       "result": "Stage 3 prepared: listing target verdict ACT for the City of Evanston's Dementia Friendly Evanston Resources page (read 28 Nov 2026: lists outside non-government resources under long-term care and dementia, published address aging@cityofevanston.org; duplicate check: E-1118-01 sent 18 Nov, no reply, P-OUT-FOLLOWUP allows one follow-up when a new verified resource ships). Follow-up draft em-1128c created in that thread for the operator (growth.json ready, go_condition: #97 live).",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-11-29T15:47Z",
+      "run": "cse_014eaiScmZ3tFCUaHmUKKC9k",
+      "result": "Step (1) of the supervisor's next_step done: new guide /guides/nursing-homes-evanston/ (\"Nursing homes and short-term rehab in Evanston: what to check and what Medicare pays\"), built on a branch from main because its sources include cityofevanston.org (main's gate allows it; drafts' gate does not). Sources read 29 Nov 2026: Medicare.gov SNF coverage (2026 $1,736 deductible, $217/day days 21-100; 2027 $1,776/$222), Medicare.gov SNF hub and Long-term care, Care Compare, IDPH Nursing Homes and its selection booklet, City of Evanston Long-Term Care Ombudsman (hotline 847-448-8696; serves families considering placement; monthly meeting at Evanston Public Library), IDoA regional ombudsman list (City of Evanston is the regional ombudsman for Evanston). Three independent reader agents: review 8ec565d (publish-ready after corrections, 4 scope defects + 1 omission + 4 additions), check of 93ac69a (R2 reopened: past-stays observation appeal window closed 2 Jan 2026), check of 790d614 (Corrections verified). All suites pass; citations: only the known 15 ilga/trulee failures. Review PR #105 against main opened for the next package (build lane open_prs). Spin-off: ACQ-247 Improve of the live fast-appeal guide's observation section (whom to contact). Not done: a post text for the operator (the page is not live yet; prepare when #105 is live).",
+      "stage": "build"
      }
     ],
     "lens": "objectives",
-    "not_before_utc": "2026-11-29T15:18Z",
-    "updated_utc": "2026-11-28T17:57Z"
+    "not_before_utc": null,
+    "updated_utc": "2026-11-29T15:47Z"
    },
    {
     "priority": 3,

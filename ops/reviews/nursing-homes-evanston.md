@@ -85,3 +85,13 @@ Reopened: R2 (observation-status appeal sentence) quotes Medicare.gov's past-sta
 Reader: agent in cse_014eaiScmZ3tFCUaHmUKKC9k
 
 Corrections applied: claude/nursing-homes-evanston 790d614, 2026-11-29, cse_014eaiScmZ3tFCUaHmUKKC9k (R2 sentence removed; link to /guides/medicare-fast-appeal-hospital-rehab-discharge/ instead)
+
+## Reader check 2026-11-29 (790d614)
+
+Commit 790d614, branch claude/nursing-homes-evanston, read in /tmp/reader-nursing-homes-evanston-w. The commit changes one sentence (build-guides.py and _dist agree). quotecheck: 1 quotation, 1 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 8 cited pages, 0 unreadable. Link /guides/medicare-fast-appeal-hospital-rehab-discharge/ exists on main and has a section headed "A different problem: inpatient changed to observation". I fetched Medicare.gov "Fast appeals" and "Appeal when a hospital changes your status..." (both 200).
+
+- "If the hospital changed your parent from inpatient to observation, the fast appeal guide covers that separate problem." Source behind the linked section (Medicare.gov "Fast appeals", opening section): "You can ask for a fast appeal while you're still in the hospital if you were admitted to the hospital as an inpatient and the hospital changed your status to "outpatient getting observation services."" Same scope: the sentence now states no rule, date or payer of its own; the earlier retrospective-appeal claim (past stays, filing ended 2 January 2026) is gone, and the linked section describes the current fast appeal. Note for the linked guide (not this page, not a bar): its section does not say whom to call or that the detailed page sits under Original Medicare for stays on or after 14 February 2025 (Medicare.gov "Appeal when a hospital changes your status...": "If you were hospitalized on or after February 14, 2025, you'll have the right to ask for a fast appeal ..."; "Follow the instructions on your "Medicare Change of Status Notice (CMS-10868)." If you can't find the notice, contact your local BFCC-QIO to file an appeal."); worth an Improve on medicare-fast-appeal-hospital-rehab-discharge.
+
+Corrections verified
+
+Reader: agent in cse_014eaiScmZ3tFCUaHmUKKC9k
