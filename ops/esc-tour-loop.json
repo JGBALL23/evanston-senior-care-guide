@@ -7718,16 +7718,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaqPvaqCTpPogL8jYA",
-   "utc": "2026-11-29T07:07Z",
+   "utc": "2026-11-29T07:08Z",
    "since_utc": "2026-11-29T06:57Z",
-   "productive_min": 8,
+   "productive_min": 9,
    "deliverables": [
     "guide:drafts d609368"
-   ],
-   "current": {
-    "what": "ACQ-238",
-    "since_utc": "2026-11-29T07:07Z"
-   }
+   ]
   },
   "monitor": {
    "last_utc": "2026-11-29T05:15Z"
@@ -10247,9 +10243,9 @@
     "plan_cooldown_hours": 12,
     "open_prs": [],
     "owner_open": 2,
-    "cooldown_until_utc": "2026-11-29T07:28Z",
-    "last_planned_utc": "2026-11-28T19:28Z",
-    "last_plan_result": "28 Nov 2026 pass: evidence the lane names, read in this session. Search Console: the newest read is still Make's 25 Nov 2026 read (period 26 Oct-22 Nov), already recorded; no new read. Every query with 3 or more impressions maps to a live page: the Medicare/assisted-living and Medicare/nursing-home…",
+    "cooldown_until_utc": "2026-11-29T19:08Z",
+    "last_planned_utc": "2026-11-29T07:08Z",
+    "last_plan_result": "Build lane, 29 Nov 2026. Evidence read in this session: Make's Search Console read of 25 Nov (period 26 Oct-22 Nov, already recorded; no newer read) - every query with 3 or more impressions maps to a live page; main and drafts build-guides.py slugs and h1s (46 on drafts after this session's d609368…",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count."
    },
    {
@@ -10482,6 +10478,7 @@
    }
   ],
   "log": [
+   "2026-11-29T07:08Z build +0: Build lane, 29 Nov 2026. Evidence read in this session: Make's Search Console read of 25 Nov (period 26 Oct-22 Nov, already recorded; no newer read) - every qu…",
    "2026-11-29T06:57Z distribution +0: Distribution lane, 29 Nov 2026: read opportunity_map D1-D15 and channel_yield, ops/state.json (operator last run 29 Nov; actions list, posting_cap, next_action…",
    "2026-11-29T06:13Z partnerships +0: 29 Nov 2026: read the opportunity map for referral_partnerships items with an ACT verdict and channel_yield. The only unhandled ACT (R12, Edgewater Village Chi…",
    "2026-11-29T05:26Z search +0: Second look, 29 Nov 2026, same Make Search Console read of 25 Nov, at the pages the first pass left: advance directive guide (26 impressions; 'illinois advance…",
@@ -10520,8 +10517,7 @@
    "2026-11-25T01:43Z publish +0: Read 7 packets in ops/reviews/ and compared each page's GUIDES dict on drafts with #90's branch (claude/publish-batch-20261125-1): all 7 are in #90; difference…",
    "2026-11-25T01:04Z publish +1: Read ops/reviews/ (7 packets with counts lines): 3 publish-ready, 4 publish-ready after corrections now verified (ACQ-064..067). One batch task passed the gate…",
    "2026-11-24T18:40Z build +0: Same evidence pass as sweep asset-gaps at 18:37Z: 39 guide slugs on main+drafts, DEMAND Open/Done, no new Search Console read, measured channel results (Facebo…",
-   "2026-11-24T06:40Z demand +0: Second pass 24 Nov: DEMAND.md Open holds 2 topics added this session (3496888); no further question with dated public evidence that no guide or DEMAND entry co…",
-   "2026-11-24T06:40Z build +0: Third pass 24 Nov: hospice while living in a facility already covered (medicare-hospice-benefit-explained); hospital-to-rehab facility choice still lacks a dat…"
+   "2026-11-24T06:40Z demand +0: Second pass 24 Nov: DEMAND.md Open holds 2 topics added this session (3496888); no further question with dated public evidence that no guide or DEMAND entry co…"
   ],
   "budget_hours_per_day": 8,
   "budget_hours_per_week": 40,
@@ -10536,9 +10532,9 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-11-28T19:28Z",
-    "next_check_utc": "2026-11-29T07:28Z",
-    "last_result": "Same evidence as the build plan pass just made in this session. 28 Nov 2026 pass: evidence the lane names, read in this session. Search Console: the newest read is still Make's 25 Nov 2026 read (period 26 Oct-22 Nov), already recorded; no new read. Every query with 3 or more impressions maps to a l…",
+    "last_checked_utc": "2026-11-29T07:08Z",
+    "next_check_utc": "2026-11-29T19:08Z",
+    "last_result": "Same evidence as this session's build plan pass (29 Nov 2026): Search Console read of 25 Nov already recorded, every query with 3 or more impressions maps to a live page; guide index on main and drafts; DEMAND.md Open (rate-increase topic, held by ACQ-118 on unreadable ilga.gov). The one uncovered …",
     "last_added": 0
    },
    {
@@ -10723,6 +10719,7 @@
    }
   ],
   "sweep_log": [
+   "2026-11-29T07:08Z asset-gaps +0: Same evidence as this session's build plan pass (29 Nov 2026): Search Console read of 25 Nov already recorded, every query with 3 or more impressions maps to a…",
    "2026-11-29T06:16Z search-console +0: 29 Nov: no Search Console read newer than 2026-11-25T20:35Z (this session's Make payload repeats it, already in scoreboard; state.json read 18 Nov). Its candid…",
    "2026-11-29T06:15Z site-health +0: 29 Nov: live sitemap 49 URLs all HTTP 200; home-page checklist PDF 200; on main (86b8b6a line): test.js 768/768, check-guides.js 3655/3655, test_paying_nav 344…",
    "2026-11-29T06:13Z publish-ready +0: 29 Nov: 14 review packets read; 13 slugs already on main, medicare-guide-model-dementia-care is in open batch #101 (clean, inside package #102 cut 05:25Z today…",
