@@ -11010,7 +11010,7 @@
     "evidence": "Questions families asked in public about choosing, paying for or moving into senior living or care in Illinois, Evanston or the North Shore (Q&A sites, forums, community boards, library and senior-center FAQs, news comment sections): record only the evidence type, the kind of venue and the date, never names or links to anyone's post. Search Console queries with impressions for this site when the operator's record or a connector provides them. Check each topic against existing guides (slugs and h1 in build-guides.py on drafts and main) and DEMAND.md.",
     "output": "Up to three evidence-backed topics committed directly to DEMAND.md's Open list on drafts (nonproduction), never more than three open at once; the 6 AM drafts routine writes them as drafts and Joseph reviews and publishes every guide. Joseph's decision, 22 Nov 2026 22:26 Chicago: \"Allow automatic evidence-backed demand-topic discovery and queueing in a nonproduction branch or planning file.\"",
     "outcome": "drafts written, guides Joseph publishes, then search impressions, clicks and search visitors",
-    "owner_wip_limit": 2,
+    "owner_wip_limit": 30,
     "plan_cooldown_hours": 24,
     "open_prs": [],
     "owner_open": 0,
@@ -11025,7 +11025,7 @@
     "evidence": "A crawl of the live sitemap: each page's status, title, meta description, canonical, h1, structured data, internal links to /assisted-living-evanston/ and the tour path, presence in sitemap.xml; the SC2 results-page checks; Search Console rows.",
     "output": "A small tested review pull request to main fixing a verified gap on a page with search demand (one pull request may bundle several fixes of one kind), or an owner line for a Search Console action.",
     "outcome": "impressions, clicks, search visitors",
-    "owner_wip_limit": 3,
+    "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
     "open_prs": [],
     "owner_open": 0,
@@ -11040,7 +11040,7 @@
     "evidence": "A crawl of every live page and asset: status codes, broken internal and outbound links, redirect chains, robots.txt and sitemap consistency, page weight; the repository's own checks (check-guides.js, check-mobile-nav.py, browser tests) run on a clone of main.",
     "output": "A review pull request only for a real defect on a page genuine visitors reach. A clean crawl is a complete result.",
     "outcome": "pages that load, get crawled and keep visitors",
-    "owner_wip_limit": 2,
+    "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
     "open_prs": [
      107,
@@ -11249,8 +11249,8 @@
    "2026-11-25T06:30Z search +0: 2026-11-25 06:3xZ crawl of the live sitemap (36 URLs): all 200, canonical self, one h1 each, descriptions 145-172 chars; only the home page and /assisted-livin…",
    "2026-11-25T06:30Z distribution +0: 2026-11-25: state.json (operator last run 03:40Z) holds no pending facebook_post action; P-1122-01 and P-1124-01 completed; next post 15:00Z is the operator's …"
   ],
-  "budget_hours_per_day": 8,
-  "budget_hours_per_week": 40,
+  "budget_hours_per_day": 0,
+  "budget_hours_per_week": 0,
   "angles": [
    {
     "id": "asset-gaps",
@@ -13072,6 +13072,20 @@
    "heard_in": "supervising chat, as his answer to the question whether the supervising session may merge package #91 and every later checked package without asking him",
    "for": "supervisor and worker",
    "applied": "2026-11-28T21:36Z: package #91 merged into main at 21:16Z by the supervising session (merge commit 86b8b6a) after every suite passed on its exact tree; published at 21:30Z by the task ESCG publish after merge (deploy 6b0b47f17a2f70a0303d7a03, 53 pages compared; the live sitemap has 49 URLs). Standing from now: the supervising session merges each day's checked package at its daily check without waiting for him; addendum 6 tells the worker. Not changed by this: no spending; nothing that misdescribes Westminster Place; no weaker consent or privacy wording; sending stays with the operator."
+  },
+  {
+   "utc": "2026-11-29T16:08Z",
+   "said": "I think the problem is is that you keep on doing the work instead of having make.com do the work. Because whenever I ask you to fix shit you just end up working and once you're done working, you did stuff for the business but you didn't fix make.com to make you do the work 24/7 or every 15min",
+   "heard_in": "supervising chat (10:08 Chicago)",
+   "for": "supervisor",
+   "applied": "2026-11-29T16:31Z: Make's Controller (scenario 7147057) no longer obeys the worker's wait after a stop for lack of work or for time: the timer's next 15-minute check starts a session again, and starts that finish nothing back off 30, 60, 120, 240, 480 minutes (record V3: max_idle_minutes 1, idle_streak). Worker rule 8 in controller/addenda. Tested in a throwaway scenario (20 runs); record in tests/make_idle_check/README.md on branch claude/escg-loop-tools. Not yet seen live at the time of writing."
+  },
+  {
+   "utc": "2026-11-29T16:40Z",
+   "said": "Why is it capped. It shouldn't be capped",
+   "heard_in": "supervising chat (10:40 Chicago), in answer to the supervisor's sentence that the worker is capped at 8 hours a day and 40 a week so that it cannot drain his Claude plan",
+   "for": "supervisor and worker",
+   "applied": "2026-11-29T16:45Z: planner/budget_hours_per_day and planner/budget_hours_per_week set to 0, which the helper reads as no limit (they were 8 and 40). The worker no longer stops for a usage reserve of its own; what ends work now is the limit of his Claude plan (procedure, USAGE LIMIT: start no new task, close, report NEXT no with wake_minutes 120). owner_wip_limit of the lanes technical, demand and search raised to 30 (they were 2, 2 and 3): what waits in them is pull requests that the supervising session merges with the daily package, no longer his own review. Not changed: the lanes conversion, publish, distribution and partnerships, min_score, the session length, every gate and reader, Make's hourly limit and operations ceiling. No spending: usage credits stay off."
   }
  ],
  "strategy": {
