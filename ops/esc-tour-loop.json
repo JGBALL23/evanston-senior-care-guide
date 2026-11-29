@@ -229,6 +229,21 @@
    "not_before_utc": "2026-11-30T15:00Z",
    "waiting_for": "ilga.gov readable from the worker: on 29 Nov 2026 07:2xZ quotecheck could not read 9 of the 13 cited pages (all ilga.gov statute and rule pages; curl TLS refusal through the proxy, WebFetch HTTP 503 on four tried). The audit needs every source read today; retry after 15:00Z.",
    "note": "Readable today: Medicare Care Compare, IDPH nursing homes, IDPH quarterly reports, IDPH assisted living. Nothing audited yet; no packet written. | 2026-11-29 cse_014eaiScoBH9h6nhKP1p3tCa: postponement 2: ilga.gov still unreadable (curl exit 60 TLS through the proxy on the ILCS and JCAR pages; WebFetch HTTP 503 on the ILCS act page). At a third postponement this goes into the package as one decision (who can make ilga.gov readable: the supervising session's network policy)."
+  },
+  {
+   "id": "ACQ-243",
+   "task": "Bring the Life Plan contracts and entrance fees guide to publication. It has sat in pull request #10 since 1 Nov 2026 with one check open (77 Ill. Adm. Code 396.50). (1) Read PR #10 (branch feature/illinois-life-plan-contracts-guide: /guides/illinois-life-plan-contracts/ and its review notes) and take its text as a starting point, not as verified. (2) Settle the open Section 396.50 point by reading the rule and the Life Care Facilities Act on the official pages today; if a page cannot be read, leave out the sentence that depends on it. (3) Build the guide on today's main under the usual rules: every claim read off the official page, review packet, two independent readers, corrections, verification. (4) Port it into the publish batch for the next package. Leave PR #10 itself untouched. No price and no contract term of any named community, Westminster Place included; no ranking of communities.",
+   "workstream": "build",
+   "source": "supervisor",
+   "key": "build:illinois-life-plan-contracts-revive",
+   "priority": 1,
+   "evidence": "Owner's goal, 28 Nov 2026: tour requests. The tour path leads to a Life Plan community, and families comparing Life Plan communities ask about entrance fees and refunds before they tour. The live independent-living guide points to this topic. The researched guide exists (PR #10, created 1 Nov 2026, 658 added lines) and has waited four weeks on one open check.",
+   "expected_tour_acquisition_value": "High: decision-stage readers for the community type the tour path leads to.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "The guide is verified publish-ready and sits in a publish batch for the next package, or the open check is recorded as unresolvable with the exact page that could not be read.",
+   "lane": "build",
+   "status": "ready",
+   "found_utc": "2026-11-29T15:18Z"
   }
  ],
  "completed": [
@@ -12392,9 +12407,9 @@
     "metric": "Search Console (weekly Make read): impressions, clicks and position for queries naming Evanston plus memory care, dementia or the care type; genuine visitors landing on the page (landed beacons); tour-path steps from it; outside pages that list it (scoreboard placements_live).",
     "why": "Read 28 Nov 2026: (1) Make's Search Console read of 25 Nov (period 26 Oct-22 Nov): one Evanston query (assisted living cost evanston il, 5 impressions, position 78.2), and /assisted-living-evanston/ has no row in the pages list, so local intent, objective Q1-2 (300 local-intent impressions a week by February), has no project and no measured movement. (2) Google autocomplete 28 Nov for Evanston stems returns 'memory care evanston il', 'memory care facilities evanston', 'dementia care evanston' -> memory care, 'nursing home evanston il', 'skilled nursing facility evanston il', 'senior housing evanston il'. (3) The results for 'memory care Evanston IL' (28 Nov) are referral directories (A Place for Mom, Seniorly, Caring, seniors.fyi, memorycarefind, alzheimers.net) whose counts (3 to 148 communities) and prices disagree, plus one official page: the City of Evanston's Dementia Friendly Evanston Resources, which lists memory cafes, adult day services, support groups and outside long-term-care links (level of care, facility-visit checklist, comparing options, paying), so an official-source local explainer can rank and the city's page is a natural listing for one. (4) Coverage: main has /assisted-living-evanston/ and independent-living-evanston; drafts/batch #90 has illinois-memory-care-assisted-living (state rules, verified 26 Nov, no Evanston content); nothing local on memory care. cityofevanston.org and illinois.gov are allowed citation hosts. F06 (27 Nov) closed per-town copies for other towns; this is Evanston itself by care type, not a town clone.",
     "plan": "1 Build: one page on drafts, 'Memory care in Evanston' (how to check whether an Evanston community is licensed for dementia care with IDPH, what Illinois requires, the City's local dementia supports, paying), under ROUTINE.md, quotation checker, independent reader. 2 Publish: into the publish batch when its packet is verified; a review PR linking /assisted-living-evanston/ and the page to each other. 3 Listing: once live, one prepared, asset-led suggestion for the operator to the City's Dementia Friendly Evanston resources page (step 8c only after an ACT verdict on that target). 4 Measure: weekly Make reads for Evanston memory-care queries; 5 next care type (nursing homes and short-term rehab in Evanston) only if the first page gains impressions or a Search Console query names it.",
-    "next_step": "Measure: after #97 is live (published-after-merge record in ops/live.json), confirm the section on the live page and that the operator can release em-1128c; then from the first Make Search Console read after publication record Evanston memory-care/dementia query impressions and landed beacons on /assisted-living-evanston/; stage 5 (next Evanston care type) only on a Search Console query or measured impressions.",
+    "next_step": "(Supervisor, 2026-11-29T15:18Z, on the owner's word of 28 Nov: everything it takes to get tour requests.) Do not wait for Search Console before the next Evanston pages: a new site gets no impressions for pages it does not have. Build now, one per session, in this order: (1) nursing homes and short-term rehab in Evanston (autocomplete 28 Nov: 'nursing home evanston il', 'skilled nursing facility evanston il'): how to check any Evanston facility on Medicare's Care Compare and the Illinois report card, what Medicare pays after a hospital stay, who the long-term care ombudsman for Evanston is; (2) senior housing and independent living in Evanston ('senior housing evanston il'): the Housing Authority of Cook County's senior apartments, the City's programs, what independent living and Life Plan communities are. Each as a page or section in a review pull request against main (main's gate allows cityofevanston.org and thehacc.org), official sources only, no ranking of communities, no price of a named community, the standard disclosure and tour link, two readers. For each page prepare one post text for the operator. The measurement of the memory care section stays due at the first Search Console read after 3 Dec.",
     "kill_when": "Eight weeks after the page is live with fewer than 20 impressions a week for Evanston memory-care or dementia queries and no outside listing: record why and stop adding Evanston care-type pages.",
-    "stage": "measure",
+    "stage": "build",
     "id": "PJ06",
     "status": "active",
     "added_utc": "2026-11-28T17:45Z",
@@ -12414,7 +12429,7 @@
      }
     ],
     "lens": "objectives",
-    "not_before_utc": "2026-12-03T06:30Z",
+    "not_before_utc": "2026-11-29T15:18Z",
     "updated_utc": "2026-11-28T17:57Z"
    },
    {
