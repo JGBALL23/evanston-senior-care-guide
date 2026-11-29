@@ -291,19 +291,19 @@
    "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
   },
   {
-   "id": "ACQ-265",
-   "task": "Review parent-keeps-falling-at-home-illinois under the review rules",
+   "id": "ACQ-266",
+   "task": "Apply the corrections 1-7 and recommended additions A-F from ops/reviews/parent-keeps-falling-at-home-illinois.md to parent-keeps-falling-at-home-illinois on drafts",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:parent-keeps-falling-at-home-illinois",
+   "key": "improve:parent-keeps-falling-at-home-illinois",
    "priority": 1,
-   "evidence": "build commit ac3cb09 on drafts (ACQ-264, cse_014eaiSe1cfDTF5zXL8L5t17)",
+   "evidence": "review packet verdict publish-ready after corrections (reader agent, 29 Nov 2026)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/parent-keeps-falling-at-home-illinois.md with its counts and verdict",
+   "done_when": "one correction commit on drafts with all checks passing; 'Corrections applied' line in the packet; verify task added",
    "status": "ready",
-   "found_utc": "2026-11-29T17:47Z"
+   "found_utc": "2026-11-29T17:52Z"
   }
  ],
  "completed": [
@@ -7582,6 +7582,28 @@
    },
    "done_utc": "2026-11-29T17:47Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-265",
+   "task": "Review parent-keeps-falling-at-home-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:parent-keeps-falling-at-home-illinois",
+   "priority": 1,
+   "evidence": "build commit ac3cb09 on drafts (ACQ-264, cse_014eaiSe1cfDTF5zXL8L5t17)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/parent-keeps-falling-at-home-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-11-29T17:47Z",
+   "result": "Independent reader (agent in cse_014eaiSe1cfDTF5zXL8L5t17, fresh context, given only the procedure's brief) reviewed parent-keeps-falling-at-home-illinois at drafts ac3cb09: quotecheck 19/19 found, 12 sources readable, all links on main; 7 scope defects (Original Medicare cost/notice rules stated without payer; CMS first-AWV item presented as every visit) and 6 recommended additions. Verdict: publish-ready after corrections. Packet ops/reviews/parent-keeps-falling-at-home-illinois.md.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/parent-keeps-falling-at-home-illinois.md"
+   },
+   "done_utc": "2026-11-29T17:52Z",
+   "minutes": 5
   }
  ],
  "blocked": [],
@@ -7592,7 +7614,7 @@
   "picked": "ACQ-261 done, ACQ-262 waiting_on_data, ACQ-263 waiting_on_data",
   "why": "Worked: SC5 recheck reopened C1/C2 (measure from 12 Dec), cleared 3 held operator drafts (pages live); stopped: no-worthwhile-work; resume: publish-ready sweep 18:13Z"
  },
- "last_verified_action": "ACQ-264 done 2026-11-29T17:47Z: Built /guides/parent-keeps-falling-at-home-illinois/ on drafts (ac3cb09) for autocomplete demand read 29 Nov 2026 ('elderly parent falling a lot', 'what to do …",
+ "last_verified_action": "ACQ-265 done 2026-11-29T17:52Z: Independent reader (agent in cse_014eaiSe1cfDTF5zXL8L5t17, fresh context, given only the procedure's brief) reviewed parent-keeps-falling-at-home-illinois at d…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -8339,11 +8361,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe1cfDTF5zXL8L5t17",
-   "utc": "2026-11-29T17:47Z",
+   "utc": "2026-11-29T17:52Z",
    "since_utc": "2026-11-29T17:42Z",
-   "productive_min": 5,
+   "productive_min": 10,
    "deliverables": [
-    "guide:drafts ac3cb09"
+    "guide:drafts ac3cb09",
+    "review_packet:ops/reviews/parent-keeps-falling-at-home-illinois.md"
    ]
   },
   "monitor": {
