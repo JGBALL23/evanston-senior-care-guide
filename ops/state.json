@@ -2,7 +2,7 @@
   "schema": 1,
   "about": "State for Claude's hourly Evanston Senior Care Guide operator. Public: statuses, venue IDs, tags, times and counts only.",
   "updated_utc": "2026-11-18T23:05Z",
-  "last_run_utc": "2026-11-29T03:24Z",
+  "last_run_utc": "2026-11-29T15:13Z",
   "facebook": {
     "access": {
       "value": "yes",
@@ -143,6 +143,14 @@
       "template": "C (assessment)",
       "preview": "site card",
       "approved_seen_utc": "2026-11-27T02:27Z"
+    },
+    {
+      "tag": "fb-lkf-1129",
+      "venue": "group:1032686255213309",
+      "status": "live",
+      "utc": "2026-11-29T15:19Z",
+      "template": "A (checklist, Lake Forest hook, #employed)",
+      "preview": "site card"
     }
   ],
   "venues": [
@@ -278,8 +286,9 @@
       "rules": "same network rules as Wilmette and Winnetka: licensed businesses only, disclose employment (#employed), advertising at most 2-3 times a week",
       "notes": "public, 1.4K members, about 7 posts a day; joined with no questions",
       "min_gap_days": 7,
-      "next_ok_utc": null,
-      "checked_utc": "2026-11-18T16:40Z"
+      "next_ok_utc": "2026-12-06T15:19Z",
+      "checked_utc": "2026-11-18T16:40Z",
+      "last_post_utc": "2026-11-29T15:19Z"
     },
     {
       "id": "group:glenviewil",
@@ -354,7 +363,7 @@
       "rules": "no rules list; About invites news of new businesses, events and anything that keeps Edgewater residents aware and safe",
       "notes": "public, 6.9K members, about 136 posts a month; joined at once, no questions",
       "checked_utc": "2026-11-18T20:08Z",
-      "note": "participant review pending (checked 24 Nov); retry post after admins approve him"
+      "note": "participant review still pending (checked 29 Nov 15:15Z); retry post after admins approve him"
     },
     {
       "id": "group:2730752207171394",
@@ -500,7 +509,6 @@
     ]
   },
   "log": [
-    "2026-11-23T22:35Z Rogers Park post fb-rp-1122 approved by admins ~20:30Z, now live; Joseph pushed; no org replies",
     "2026-11-23T23:55Z evening lead scan 11 groups, 228 posts, 0 new leads; Rogers Park post live, no reactions or comments yet; no org replies",
     "2026-11-24T03:58Z late lead scan 11 groups, 182 posts, 0 new leads; no org replies; sleep until Tue 9:00 Chicago (post window reopens: 4 posts in 7-day window after 24 Nov 00:41Z)",
     "2026-11-24T15:20Z Glenview post P-1124-01 submitted (fb-glv-1124, template A), pending admin approval; Edgewater skipped: his participant review still pending there (posts would not publish)",
@@ -539,7 +547,8 @@
     "2026-11-28T22:11Z Sat light check: fb-nsh-1126 and fb-evsk-1125 no reactions/comments; no org replies",
     "2026-11-28T23:19Z Sat evening lead scan 11 groups 217 posts 0 leads",
     "2026-11-29T02:15Z Sat night light check: no org replies",
-    "2026-11-29T03:24Z Sat late lead scan 11 groups 192 posts 0 leads (day total ~1039 posts, 0 leads); sleep to Sun 15:10Z"
+    "2026-11-29T03:24Z Sat late lead scan 11 groups 192 posts 0 leads (day total ~1039 posts, 0 leads); sleep to Sun 15:10Z",
+    "2026-11-29T15:13Z Sun: posted fb-lkf-1129 (template A, Lake Forest, #employed) - published live; Edgewater still in participant review"
   ],
   "next_actions": [
     "Fri 19:20Z afternoon lead scan; ~23:30Z evening scan",
@@ -665,8 +674,8 @@
     "last_scan_utc": "2026-11-23T15:30Z"
   },
   "due": {
-    "post_next": "2026-11-29T15:10Z",
-    "fb_checks": "2026-11-29T04:10Z",
+    "post_next": "2026-11-30T15:00Z",
+    "fb_checks": "2026-11-29T17:20Z",
     "lead_scan": "2026-11-29T15:10Z",
     "metrics": "2026-11-19T00:05Z",
     "venues": "2026-12-04T15:00Z",
@@ -1197,6 +1206,17 @@
       "result": "pending admin approval",
       "by": "operator",
       "outcome": "approved, live (seen 2026-11-27T02:27Z)"
+    },
+    {
+      "id": "F-1129-01",
+      "type": "facebook_post",
+      "status": "completed",
+      "utc": "2026-11-29T15:19Z",
+      "venue": "group:1032686255213309",
+      "tag": "fb-lkf-1129",
+      "kind": "group post",
+      "by": "operator",
+      "outcome": "published immediately (no admin queue)"
     }
   ],
   "measurement_notes": [
