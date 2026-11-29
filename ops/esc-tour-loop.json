@@ -8005,6 +8005,33 @@
    },
    "done_utc": "2026-11-29T18:42Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-284",
+   "task": "Search title: name the question families search for on the live guide va-nursing-home-and-respite-care ('does the VA pay for nursing home care'); small tested review pull request against main from claude/va-nursing-home-title",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:va-nursing-home-title",
+   "priority": 2,
+   "evidence": "Make Search Console read of 25 Nov 2026 (period 26 Oct-22 Nov): /guides/va-nursing-home-and-respite-care/ 20 impressions, position 45.0, 0 clicks; queries 'does va pay for nursing home' (4, pos 38.5) and 'does the va help with nursing home costs' (3, pos 42.3). Live title read 29 Nov on main _dist: 'VA Nursing Home Care and Respite Care, Explained' (names neither paying nor cost). Title unchanged since publication (no change in 28 days). Same pattern as ACQ-235 (VA caregiver title).",
+   "expected_tour_acquisition_value": "veterans' families weighing a nursing home move see a result that answers their cost question; more search clicks into a decision-stage page that leads to the assessment and tour path",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review pull request against main changes only that guide's title and description (wording supported by its own answer and sources), build clean, every suite passes, quotecheck unchanged; PR number in planner/lanes[id=search]/open_prs",
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-11-29T18:58Z",
+   "result": "Review PR #111 (claude/va-nursing-home-title, commit on main f6ef68e): title of va-nursing-home-and-respite-care now 'Does the VA Pay for Nursing Home Care? VA Nursing Homes and Respite' and description 'When VA covers nursing home care: ...' (155 chars), matching the Search Console queries 'does va pay for nursing home' and 'does the va help with nursing home costs' (read of 25 Nov: page 20 impr, pos 45, 0 clicks). h1, answer, body, sources and reviewed date unchanged. Every suite passes (test.js 768/768, check-guides 3797/0 after trimming the description below 160, paying_nav 346/346, all tools tests, direct inquiry 29/29), quotecheck 23/23 found.",
+   "lesson": "check-guides.js caps descriptions at 160 characters: count before writing.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#111"
+   },
+   "done_utc": "2026-11-29T19:04Z",
+   "minutes": 7
   }
  ],
  "blocked": [],
@@ -8015,7 +8042,7 @@
   "picked": "ACQ-279 done, ACQ-280 done, ACQ-281 done, ACQ-282 done, ACQ-283 done",
   "why": "Worked: built, reviewed, corrected, verified and batched the dementia evaluation guide (#110); stopped: no-worthwhile-work; resume: backlog discovery 19:25Z"
  },
- "last_verified_action": "ACQ-283 done 2026-11-29T18:42Z: Ported dementia-evaluation-parent-illinois (drafts 74197d7; packet publish-ready after corrections, Corrections verified 29 Nov by an agent reader) into open p…",
+ "last_verified_action": "ACQ-284 done 2026-11-29T19:04Z: Review PR #111 (claude/va-nursing-home-title, commit on main f6ef68e): title of va-nursing-home-and-respite-care now 'Does the VA Pay for Nursing Home Care? VA…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -8762,8 +8789,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe18du6eWQ2mfTS4Az",
-   "utc": "2026-11-29T18:56Z",
-   "since_utc": "2026-11-29T18:56Z"
+   "utc": "2026-11-29T19:04Z",
+   "since_utc": "2026-11-29T18:56Z",
+   "productive_min": 7,
+   "deliverables": [
+    "pr:#111"
+   ]
   },
   "monitor": {
    "last_utc": "2026-11-29T16:47Z"
@@ -11842,8 +11873,10 @@
     "outcome": "impressions, clicks, search visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     111
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-01T09:58Z",
     "last_planned_utc": "2026-11-29T09:58Z",
     "last_plan_result": "Read 29 Nov 2026: Make's Search Console read of 25 Nov (period to 22 Nov, already in scoreboard), main's build-guides.py and _dist titles, descriptions and h1 of the pages with impressions, and main's git log since 1 Nov. The Medicare-and-assisted-living query cluster (most of the 1,242 impressions…"
@@ -12352,9 +12385,19 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 12,
    "exhausted_max_hours": 96,
-   "exhausted_until_utc": "2026-11-29T19:25Z",
-   "empty_streak": 1,
+   "exhausted_until_utc": "",
+   "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-11-29T18:58Z",
+     "run": "cse_014eaiSe18du6eWQ2mfTS4Az",
+     "key": "search-va-nursing-home-query-title",
+     "avenue": "search",
+     "lane": null,
+     "candidates": 3,
+     "added": 1,
+     "result": "Read 29 Nov 2026: Make Search Console read of 25 Nov (pages and queries) against live titles on main _dist. Candidates: (1) va-nursing-home-and-respite-care, 20 impr pos 45, queries 'does va pay for nursing home' / 'does the va help with nursing home costs', title names neither: passed (ACQ-284). (2) illinois-advance-…"
+    },
     {
      "utc": "2026-11-29T07:25Z",
      "run": "cse_014eaiSd9TAq1vaX5CKy2E7D",
