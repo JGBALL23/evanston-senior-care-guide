@@ -8306,15 +8306,17 @@ GUIDES = [
                    "paid for differently.</strong> After a qualifying hospital stay, "
                    "Medicare Part A can cover care in a Medicare-certified skilled "
                    "nursing facility for up to 100 days in each benefit period: in "
-                   "2026, $0 a day for days 1 to 20 after the Part A deductible, "
-                   "and $217 a day for days 21 to 100. Medicare Part A "
+                   "2026, under Original Medicare, $0 a day for days 1 to 20 after "
+                   "the Part A deductible, and $217 a day for days 21 to 100; a "
+                   "Medicare Advantage Plan may charge copayments in the first 20 "
+                   "days, so check with the plan. Medicare Part A "
                    "doesn&rsquo;t cover long-term or custodial care in a nursing "
                    "home. Before choosing a facility in Evanston, look it up on "
                    "Medicare&rsquo;s Care Compare and in the Illinois Department of "
                    "Public Health&rsquo;s records, and know that Evanston has its "
                    "own long-term care ombudsman, run by the City, who also helps "
                    "families who are only considering a nursing home."),
-        "sources": srcs("msnf", "medicare_snf_hub", "mcompare", "idph_nh",
+        "sources": srcs("msnf", "medicare_snf_hub", "medicare_ltc", "mcompare", "idph_nh",
                         "idph_nh_selection", "evanston_ombudsman",
                         "idoa_ombudsman_regions"),
         "body": [
@@ -8330,7 +8332,11 @@ GUIDES = [
                 "&ldquo;rehab&rdquo;, the question is what Medicare covers and "
                 "for how long. When a parent can no longer manage at home for "
                 "good, the question is how a long stay is paid for, and Medicare "
-                "is not the answer to that one.</p>"
+                "is not the answer to that one: Medicare.gov says Medicare "
+                "doesn&rsquo;t pay for long-term care. It says a person may be "
+                "eligible for long-term care through Medicaid, if they meet the "
+                "state&rsquo;s eligibility requirements, or can choose to buy "
+                "private long-term care insurance.</p>"
             ]),
             ("What Medicare pays for rehab after a hospital stay", [
                 "<p>Medicare Part A covers skilled nursing facility care only after "
@@ -8342,6 +8348,15 @@ GUIDES = [
                 "Accountable Care Organization with an approved waiver, and some "
                 "Medicare Advantage Plans, may not require the 3 days, so ask "
                 "before discharge.</p>",
+                "<p>Without a qualifying 3-day inpatient stay, Medicare.gov says to "
+                "ask whether care can be given in another setting, such as home "
+                "health care, or whether another programme, such as Medicaid or "
+                "veterans&rsquo; benefits, can cover the skilled nursing facility "
+                "stay. And if your parent was admitted as an inpatient and the "
+                "hospital then changed their status to outpatient getting "
+                "observation services, Medicare.gov says they may be able to "
+                "appeal the denial of Part A inpatient coverage that came from "
+                "that change.</p>",
                 "<p>Medicare.gov lists these conditions, and all of them must be "
                 "met:</p>"
                 '<ul class="res__list">'
@@ -8356,7 +8371,10 @@ GUIDES = [
                 "facility.</li>"
                 "<li>The skilled care is for a condition treated during the "
                 "hospital stay, or a new condition that started during skilled "
-                "nursing care for it.</li></ul>",
+                "nursing care for it.</li>"
+                "<li>Skilled nursing care or therapy is needed to improve or "
+                "maintain the current condition, or to prevent or delay it from "
+                "getting worse.</li></ul>",
                 "<p><strong>What it costs in 2026</strong>, per benefit period, under "
                 "Original Medicare:</p>"
                 '<ul class="res__list">'
@@ -8383,9 +8401,12 @@ GUIDES = [
                 "services and some nursing supervision as well as help with "
                 "personal needs; Medicaid may pay for intermediate care, but "
                 "Medicare never does. A skilled nursing facility makes "
-                "round-the-clock nursing available, and in Illinois Medicaid pays "
-                "for it if a physician says such care is needed and the programme "
-                "approves.</p>",
+                "round-the-clock nursing available, and in Illinois, for someone "
+                "eligible for Medicaid, Medicaid pays for it if a physician says "
+                "such care is needed and the programme approves. The booklet adds "
+                "that Medicaid usually picks up the charges after 100 days for "
+                "people eligible for both Medicare and Medicaid who continue to "
+                "need the care.</p>",
                 "<p>The same booklet advises that, if your parent may need Medicaid, "
                 "you look for a home certified for Medicaid, and if Medicare may "
                 "pay for the first days, one certified for Medicare. Many homes "
@@ -8429,7 +8450,9 @@ GUIDES = [
                 "at 909 Davis Street; the rest of suburban Cook County has a "
                 "different office.</p>",
                 "<p>The City&rsquo;s page says the ombudsman serves residents of "
-                "long-term care facilities, their friends and relatives, and "
+                "long-term care facilities (which the Illinois Department on Aging "
+                "defines as people 60 or older who are current, prospective or "
+                "former residents), their friends and relatives, and "
                 "&ldquo;Individuals and families who are considering nursing home "
                 "placement as a long-term care option&rdquo;. You can contact it to "
                 "seek information about long-term care facilities, or with "
