@@ -289,22 +289,6 @@
    "found_utc": "2026-11-29T16:50Z",
    "not_before_utc": "2026-12-12T15:00Z",
    "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
-  },
-  {
-   "id": "ACQ-291",
-   "task": "Scout SC4 Calendar: which dated openings for older adults and caregivers fall in the next 60 days (to 28 Jan 2027) at the Evanston library, senior centers, the city, hospitals' community classes and local groups, with a free listing, a question session or a timely hook for a post?",
-   "workstream": "distribution",
-   "scout": "SC4",
-   "source": "scout",
-   "key": "scout:SC4:20261129",
-   "evidence": "opportunity_map/discovery/scouts SC4 next_due_utc 2026-11-29T21:34Z; last run 22 Nov found winter 2027 programs not yet published.",
-   "expected_tour_acquisition_value": "a dated local opening gives the operator a timely, disclosed way to put the guide in front of Evanston families near a senior-living decision",
-   "executor": "worker (research and preparation only)",
-   "done_when": "every candidate put through the discovery gate, survivors added as open map items with their source, scout updated (last_run_utc, next_due_utc, interval by cadence) and one discovery log line",
-   "lane": "distribution",
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-11-29T21:42Z"
   }
  ],
  "completed": [
@@ -8197,6 +8181,35 @@
    "lesson": "Drafts lacks RELATED; every port must add a RELATED entry and two inbound cards chosen from guides whose replaced target keeps at least 2 inbound.",
    "done_utc": "2026-11-29T21:47Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-291",
+   "task": "Scout SC4 Calendar: which dated openings for older adults and caregivers fall in the next 60 days (to 28 Jan 2027) at the Evanston library, senior centers, the city, hospitals' community classes and local groups, with a free listing, a question session or a timely hook for a post?",
+   "workstream": "distribution",
+   "scout": "SC4",
+   "source": "scout",
+   "key": "scout:SC4:20261129",
+   "evidence": "opportunity_map/discovery/scouts SC4 next_due_utc 2026-11-29T21:34Z; last run 22 Nov found winter 2027 programs not yet published.",
+   "expected_tour_acquisition_value": "a dated local opening gives the operator a timely, disclosed way to put the guide in front of Evanston families near a senior-living decision",
+   "executor": "worker (research and preparation only)",
+   "done_when": "every candidate put through the discovery gate, survivors added as open map items with their source, scout updated (last_run_utc, next_due_utc, interval by cadence) and one discovery log line",
+   "lane": "distribution",
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-11-29T21:42Z",
+   "result": "Read 29 Nov 2026: EPL bibliocommons events (search 'caregiver': only the Alzheimer's Assoc. dementia caregiver support group, 15 Dec 2026, Main Library); the Jan 2026 'Building a Circle of Care' library talk (past); City of Evanston Levy events_trips page (no dated Dec-Feb items); LSCF Levy Lecture Series page (archive only, no winter 2027 dates); alz.org/illinois education programs (free, scheduled on request through staff). 5 candidates, 0 passed the gate: library support groups and talks are dropped classes (D8 owner, R2); Alzheimer's talks need a host and Joseph's time (D8 class); evanstonmade.org and Patch calendars require an event the guide does not hold; Levy winter series unpublished (recheck next run). Scout SC4 next due 6 Dec.",
+   "verdicts": [
+    "EPL dementia caregiver group 15 Dec: DROP (library support-group class, dropped 22 Nov)",
+    "Levy Lecture/Longevity winter 2027: WATCH (not yet published; recheck 6 Dec)",
+    "Alzheimer's Assoc. community talks: DROP (D8 owner class)",
+    "event calendars: DROP (need an event)"
+   ],
+   "deliverable": {
+    "type": "verdict",
+    "ref": "opportunity_map/discovery/scouts SC4"
+   },
+   "done_utc": "2026-11-29T21:48Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -8207,7 +8220,7 @@
   "picked": "-",
   "why": "Idle start: nothing due and no TOURS FIRST item qualifies today; stopped: no-worthwhile-work; resume: SC4 21:34Z, draft-review and planner 21:58Z, page caps reset 30 Nov Chicago"
  },
- "last_verified_action": "ACQ-290 done 2026-11-29T21:47Z: Ported life-insurance-pay-for-assisted-living-illinois from drafts f252d9e into open publish batch #110 as cead112 (GUIDES dict, CARDS, 3 SRC entries, RELATED …",
+ "last_verified_action": "ACQ-291 done 2026-11-29T21:48Z: Read 29 Nov 2026: EPL bibliocommons events (search 'caregiver': only the Alzheimer's Assoc. dementia caregiver support group, 15 Dec 2026, Main Library); the J…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -8821,9 +8834,9 @@
      "question": "Which dated openings fall in the next 60 days?",
      "evidence": "Published programs and events for older adults and caregivers at the library, senior centers, the city, hospitals' community classes and local groups; awareness weeks; anything with a free listing, a question session, or a timely hook for a post or for Joseph's essay.",
      "interval_days": 7,
-     "last_run_utc": "2026-11-22T21:34Z",
-     "next_due_utc": "2026-11-29T21:34Z",
-     "last_result": "ACQ-033: 1 added (D13 post-holiday window), 0 reopened; library/senior-center support groups DROP; winter 2027 programs not yet published"
+     "last_run_utc": "2026-11-29T21:48Z",
+     "next_due_utc": "2026-12-06T21:48Z",
+     "last_result": "ACQ-291 (29 Nov): 0 added, 0 reopened; winter 2027 Levy and library programs still unpublished; library caregiver support group and Alzheimer Assoc. request-only talks are dropped classes; event calendars need an event"
     },
     {
      "id": "SC5",
@@ -8884,7 +8897,8 @@
     "2026-11-22T21:34Z SC4 calendar (ACQ-033): window to 21 Jan 2027; 6 candidate groups, 1 passed the gate (D13 post-holiday family-visit window), 0 reopened; interval 14->7, next due 2026-11-29.",
     "2026-11-22T21:40Z SC6 new kinds of channel (ACQ-034): 6 routes from comparable guides elsewhere, 1 passed the gate (D14 public-access cable, WATCH on D8), 0 reopened; interval 30->15, next due 2026-12-07.",
     "2026-11-26T01:55Z SC3 our own numbers (ACQ-142): 6 candidates (Medicare/assisted-living query cluster, VA caregiver queries, local 'assisted living cost evanston il', referrers, per-tag yield, replies); 0 passed the gate, 0 reopened; interval 7, next due 2026-12-03.",
-    "2026-11-29T16:50Z SC5 Recheck (ACQ-261): reopened C1, C2; S5 done; S6, S2, R1 updated; interval 7 -> 3.5 days"
+    "2026-11-29T16:50Z SC5 Recheck (ACQ-261): reopened C1, C2; S5 done; S6, S2, R1 updated; interval 7 -> 3.5 days",
+    "2026-11-29T21:48Z SC4 calendar (ACQ-291): window to 28 Jan 2027; 5 candidates (EPL dementia caregiver group 15 Dec, Levy Lecture/Longevity winter series, Alzheimer's Assoc. Illinois community talks, evanstonmade.org and Patch event calendars), 0 passed the gate, 0 reopened; interval 7 (first empty run after an adding one), next due 2026-12-06T21:48Z."
    ]
   }
  },
@@ -8954,11 +8968,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSevjzhCGdtogqB81VL",
-   "utc": "2026-11-29T21:47Z",
+   "utc": "2026-11-29T21:48Z",
    "since_utc": "2026-11-29T21:41Z",
-   "productive_min": 5,
+   "productive_min": 6,
    "deliverables": [
-    "publish_pr:PR #110 cead112"
+    "publish_pr:PR #110 cead112",
+    "verdict:opportunity_map/discovery/scouts SC4"
    ]
   },
   "monitor": {
