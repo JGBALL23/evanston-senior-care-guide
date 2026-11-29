@@ -289,6 +289,41 @@
    "found_utc": "2026-11-29T16:50Z",
    "not_before_utc": "2026-12-12T15:00Z",
    "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
+  },
+  {
+   "id": "ACQ-290",
+   "task": "Port the verified guide life-insurance-pay-for-assisted-living-illinois into the open publish batch #110 (branch claude/publish-batch-20261129-1): GUIDES dict, CARDS and SRC entries, two inbound related-guide cards, build, every suite and the quotation checker; rewrite #110's title and body in place.",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "plan",
+   "key": "publish:life-insurance-pay-for-assisted-living-illinois",
+   "evidence": "ops/reviews/life-insurance-pay-for-assisted-living-illinois.md (read 29 Nov 2026): counts line present, 'Verdict: publish-ready after corrections', 'Corrections verified: 2026-11-29' for drafts f252d9e, the latest drafts commit of the page. Slug on drafts, not on main (build-guides.py compared 29 Nov 2026). PR #110 open, mergeable clean, holds 3 other guides.",
+   "expected_tour_acquisition_value": "a reviewed answer to how families can fund an assisted living move goes live inside the next package, keeping cost-stage families on the site's cost and tour path",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "page ported as one 'Publish guide' commit on claude/publish-batch-20261129-1, build leaves git status clean, every suite passes, quotecheck FOUND for every quotation, #110 title and body rewritten",
+   "score": 6.0,
+   "status": "ready",
+   "found_utc": "2026-11-29T21:42Z"
+  },
+  {
+   "id": "ACQ-291",
+   "task": "Scout SC4 Calendar: which dated openings for older adults and caregivers fall in the next 60 days (to 28 Jan 2027) at the Evanston library, senior centers, the city, hospitals' community classes and local groups, with a free listing, a question session or a timely hook for a post?",
+   "workstream": "distribution",
+   "scout": "SC4",
+   "source": "scout",
+   "key": "scout:SC4:20261129",
+   "evidence": "opportunity_map/discovery/scouts SC4 next_due_utc 2026-11-29T21:34Z; last run 22 Nov found winter 2027 programs not yet published.",
+   "expected_tour_acquisition_value": "a dated local opening gives the operator a timely, disclosed way to put the guide in front of Evanston families near a senior-living decision",
+   "executor": "worker (research and preparation only)",
+   "done_when": "every candidate put through the discovery gate, survivors added as open map items with their source, scout updated (last_run_utc, next_due_utc, interval by cadence) and one discovery log line",
+   "lane": "distribution",
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-11-29T21:42Z"
   }
  ],
  "completed": [
@@ -8911,7 +8946,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSevjzhCGdtogqB81VL",
-   "utc": "2026-11-29T21:41Z",
+   "utc": "2026-11-29T21:42Z",
    "since_utc": "2026-11-29T21:41Z"
   },
   "monitor": {
@@ -12144,9 +12179,9 @@
      110
     ],
     "owner_open": 1,
-    "cooldown_until_utc": "2026-11-29T21:58Z",
-    "last_planned_utc": "2026-11-29T09:58Z",
-    "last_plan_result": "Read 29 Nov 2026: slugs in build-guides.py on drafts (47) and on main (47) after package #102 merged: no page on drafts is missing from main, so no packet waits for porting and no publish batch is needed. Nothing to add; the lane needs a new drafts build with a publish-ready packet first.",
+    "cooldown_until_utc": "",
+    "last_planned_utc": "2026-11-29T21:42Z",
+    "last_plan_result": "Read 29 Nov 2026: drafts has 51 slugs, main 47; of the 4 not on main, 3 are already in open batch #110 and 1 (life-insurance-pay-for-assisted-living-illinois) has a packet with counts line, verdict publish-ready after corrections and Corrections verified for its latest drafts commit f252d9e. Added …",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request"
    },
@@ -12376,6 +12411,7 @@
    }
   ],
   "log": [
+   "2026-11-29T21:42Z publish +1: Read 29 Nov 2026: drafts has 51 slugs, main 47; of the 4 not on main, 3 are already in open batch #110 and 1 (life-insurance-pay-for-assisted-living-illinois) …",
    "2026-11-29T18:43Z build +0: Read 29 Nov 2026: Google autocomplete for 'reverse mortgage assisted living', 'when is it time for assisted living', 'moving parent to senior living', 'assiste…",
    "2026-11-29T10:04Z demand +0: Planned 29 Nov 2026 from the demand-questions sweep run minutes earlier in this session (same evidence: public family questions and Make's 25 Nov Search Consol…",
    "2026-11-29T10:04Z technical +0: Checked 29 Nov 2026 on a clone of main f6ef68e (package #102, merged 09:44 UTC): node test.js 768/768 passed; node check-guides.js 3797 passed, 0 failed; check…",
@@ -12414,8 +12450,7 @@
    "2026-11-26T00:59Z build +1: Evidence: guide index on main (32) and drafts (40), DEMAND Open/Done, Search Console read 25 Nov, dated public questions. Passed: Illinois memory care in assis…",
    "2026-11-25T13:16Z publish +0: Read 8 packets in ops/reviews/: 7 qualify (publish-ready, or after corrections with Corrections verified) and all 7 are in open batch #90 at 4f77740; drafts ha…",
    "2026-11-25T06:37Z build +0: Same evidence pass as sweep asset-gaps 2026-11-25 (which added and completed ACQ-083, LTC insurance guide). Remaining candidates failed: Illinois memory-care r…",
-   "2026-11-25T06:37Z demand +0: Same evidence pass as sweep demand-questions 2026-11-25: the one qualifying question (LTC insurance and assisted living) was built directly (ACQ-083); assisted…",
-   "2026-11-25T06:30Z search +0: 2026-11-25 06:3xZ crawl of the live sitemap (36 URLs): all 200, canonical self, one h1 each, descriptions 145-172 chars; only the home page and /assisted-livin…"
+   "2026-11-25T06:37Z demand +0: Same evidence pass as sweep demand-questions 2026-11-25: the one qualifying question (LTC insurance and assisted living) was built directly (ACQ-083); assisted…"
   ],
   "budget_hours_per_day": 0,
   "budget_hours_per_week": 0,
