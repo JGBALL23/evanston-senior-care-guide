@@ -7882,10 +7882,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-11-29T16:52Z",
-  "event": "Make controller: completion of cse_014eaiScmZ3tFCUaHmUKKC9k",
-  "picked": "ACQ-261 done, ACQ-262 waiting_on_data, ACQ-263 waiting_on_data",
-  "why": "Worked: SC5 recheck reopened C1/C2 (measure from 12 Dec), cleared 3 held operator drafts (pages live); stopped: no-worthwhile-work; resume: publish-ready sweep 18:13Z"
+  "utc": "2026-11-29T18:18Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "picked": "ACQ-264 done, ACQ-265 done, ACQ-266 done, ACQ-267 done (reopened 2), ACQ-268 done, ACQ-269 done, ACQ-270 done, ACQ-271 done, ACQ-272 done, ACQ-273 done (PR #110), ACQ-274 done, ACQ-275 done (reopened 1), ACQ-276 done, ACQ-277 done, ACQ-278 done",
+  "why": "Worked: built and reader-verified falls guide, reviewed/corrected/verified bed-hold guide, both in publish batch #110; stopped: no-worthwhile-work; resume: planner/asset-gaps 19:08Z"
  },
  "last_verified_action": "ACQ-278 done 2026-11-29T18:18Z: Ported illinois-nursing-home-bed-hold-hospitalization (drafts f745733, packet publish-ready after corrections, all corrections verified) into open publish batc…",
  "last_stop": {
@@ -7967,7 +7967,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "Next due: sweep angle publish-ready 18:13Z, asset-gaps and planner 19:08Z, backlog discovery 19:25Z, package cut 30 Nov 05:00Z (#105-#109). ACQ-243 Life Plan guide: IDPH program page readable, ilga.gov still blocked; recheck 30 Nov 15:00Z. ACQ-262/263 measure the #86 and #79/#84 tour-path changes from 12 Dec. Operator drafts em-1128a/b/c now cleared (pages live). Waiting on Joseph: #104 merge (irs.gov) for ACQ-212.",
+ "next_discovery": "Due next: planner cooldown and sweep angle asset-gaps at 19:08Z, backlog discovery 19:25Z, scout SC4 21:34Z. Publish batch #110 (falls guide + bed-hold guide, both reader-verified) goes into the 30 Nov package cut (05:00-10:30Z). ilga.gov still unreachable here (ACQ-118, ACQ-243 waiting). ACQ-212 waits on #104.",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -8633,32 +8633,79 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSe1cfDTF5zXL8L5t17",
-   "utc": "2026-11-29T18:18Z",
-   "since_utc": "2026-11-29T17:42Z",
-   "productive_min": 38,
-   "deliverables": [
-    "guide:drafts ac3cb09",
-    "review_packet:ops/reviews/parent-keeps-falling-at-home-illinois.md",
-    "correction:drafts dd3a050",
-    "verification:ops/reviews/parent-keeps-falling-at-home-illinois.md",
-    "correction:drafts 4945616",
-    "verification:ops/reviews/parent-keeps-falling-at-home-illinois.md",
-    "correction:drafts c3b636d",
-    "verification:ops/reviews/parent-keeps-falling-at-home-illinois.md",
-    "publish_pr:#110",
-    "review_packet:ops/reviews/illinois-nursing-home-bed-hold-hospitalization.md",
-    "correction:drafts ad06f92",
-    "verification:ops/reviews/illinois-nursing-home-bed-hold-hospitalization.md",
-    "correction:drafts f745733",
-    "verification:ops/reviews/illinois-nursing-home-bed-hold-hospitalization.md",
-    "publish_pr:#110"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-11-29T16:47Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSe1cfDTF5zXL8L5t17",
+    "start_utc": "2026-11-29T17:42Z",
+    "end_utc": "2026-11-29T18:18Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: built and reader-verified falls guide, reviewed/corrected/verified bed-hold guide, both in publish batch #110; stopped: no-worthwhile-work; resume: planner/asset-gaps 19:08Z",
+    "done": 15,
+    "changed": 22,
+    "tasks": "ACQ-264 done, ACQ-265 done, ACQ-266 done, ACQ-267 done (reopened 2), ACQ-268 done, ACQ-269 done, ACQ-270 done, ACQ-271 done, ACQ-272 done, ACQ-273 done (PR #110), ACQ-274 done, ACQ-275 done (reopened 1), ACQ-276 done, ACQ-277 done, ACQ-278 done",
+    "next": "no",
+    "wake_minutes": 30,
+    "next_due_utc": "2026-11-29T19:08Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.8,
+    "budget_used_hours_7d": 12.9,
+    "productive_min": 38,
+    "deliverables": [
+     "guide:drafts ac3cb09",
+     "review_packet:ops/reviews/parent-keeps-falling-at-home-illinois.md",
+     "correction:drafts dd3a050",
+     "verification:ops/reviews/parent-keeps-falling-at-home-illinois.md",
+     "correction:drafts 4945616",
+     "verification:ops/reviews/parent-keeps-falling-at-home-illinois.md",
+     "correction:drafts c3b636d",
+     "verification:ops/reviews/parent-keeps-falling-at-home-illinois.md",
+     "publish_pr:#110",
+     "review_packet:ops/reviews/illinois-nursing-home-bed-hold-hospitalization.md",
+     "correction:drafts ad06f92",
+     "verification:ops/reviews/illinois-nursing-home-bed-hold-hospitalization.md",
+     "correction:drafts f745733",
+     "verification:ops/reviews/illinois-nursing-home-bed-hold-hospitalization.md",
+     "publish_pr:#110"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Idle start (work_now false) handled per TOURS FIRST: (a) need page: falls at home (autocomplete 29 Nov) built, reviewed, corrected, verified, batched; Evanston home care already dropped as keyword variant (ACQ-260); tour-questions page would duplicate homepage tour section and PDF. (b) independent living/Life Plan: ACQ-243 blocked by ilga.gov (curl exit 60 again 29 Nov), independent-living-evanston live and #108 pending. (c) referrer proposal: operator holds 5 ready drafts for 30 Nov-1 Dec at 2/day limit, so none added. Sweep publish-ready done (+2). Planner cooling until 19:08Z; asset-gaps 19:08Z; backlog discovery resting until 19:25Z; frontier none open; package cut done for 29 Nov, next…",
+    "resume_when": "2026-11-29T19:08Z planner cooldown and sweep asset-gaps; 19:25Z backlog discovery",
+    "sweep_due_left": [],
+    "sessions_24h": 14,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdP5Dz1VMn4Ho5oh9d",
     "start_utc": "2026-11-29T16:48Z",
@@ -11432,13 +11479,9 @@
    }
   ],
   "next": {
-   "written_utc": "2026-11-29T16:52Z",
+   "written_utc": "2026-11-29T18:18Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-11-29T18:13Z",
-     "what": "sweep angle publish-ready"
-    },
     {
      "utc": "2026-11-29T19:08Z",
      "what": "planner cooldown ends"
@@ -11458,6 +11501,10 @@
     {
      "utc": "2026-11-29T21:58Z",
      "what": "sweep angle draft-review"
+    },
+    {
+     "utc": "2026-11-30T00:20Z",
+     "what": "sweep angle channel-yield"
     }
    ]
   },
