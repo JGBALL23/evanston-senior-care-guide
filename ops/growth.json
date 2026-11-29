@@ -193,7 +193,8 @@
   "2026-11-28T00:25Z worker cse_014eaiSeLUyuyJkYCTLw4xJi: PJ03 four-week Facebook calendar (30 Nov-26 Dec, 15 posts, cap-checked) with per-post results and two prepared texts at research/facebook-four-week-calendar.md on drafts c808dca; first slot Mon 30 Nov Rogers Park News (Medicare topic, sources). For the operator to schedule; nothing posted.",
   "2026-11-28T00:55Z worker cse_014eaiSauSkeGhjrd8SZfMJD: PJ02 tip A (retroactive Medicaid, RoundTable tips route) prepared, status ready, held until the pending-nursing-home guide is live",
   "2026-11-28T18:23Z worker cse_014eaiScbwrV3He7oNLsZu4e: ACQ-222 Open Enrollment (7 Dec) post text ready for the operator as P-1203-OEP, PJ03 slot Thu 3 Dec North Shore What's Happening, landing on the live SHIP guide (fb-nsh-1203); not posted",
-  "2026-11-29T06:20Z worker: Gmail draft em-1129a for Edgewater Village Chicago (PJ07), ready for operator from 30 Nov 15:00Z"
+  "2026-11-29T06:20Z worker: Gmail draft em-1129a for Edgewater Village Chicago (PJ07), ready for operator from 30 Nov 15:00Z",
+  "2026-11-29T16:13Z worker cse_014eaiScmZ3tFCUaHmUKKC9k: ACQ-248 referrer list (31 orgs) on drafts c6f0c93; 1 email draft (em-1129b) ready for the operator"
  ],
  "ready": [
   {
@@ -331,6 +332,20 @@
    "text": "For Evanston families helping an older parent: a few public numbers worth keeping, each checked on the office's own page this week. City of Evanston Senior Services: 847-866-2919 (they don't provide care themselves, but know the local options). Illinois Senior HelpLine: 1-800-252-8966, weekdays 8:30 to 5. Concerns about an Evanston nursing home: the City's long-term care ombudsman, 847-448-8696. Suspected abuse or neglect of someone 60+ living in the community: the 24-hour Adult Protective Services hotline, 1-866-800-1409. I put them on one page, with what each office handles and what to have ready when you call.\n\nDisclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.\n\nhttps://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=fb-evsk-wtc",
    "checks": "Numbers and hours read 29 Nov 2026 off cityofevanston.org senior_resources.php and senior_services/index.php, ombudsman_unit/index.php, ilaging.illinois.gov helpline-main.html and adult-protective-services page; the same numbers in the reader-verified page (ops/reviews/evanston-who-to-call.md, 835a65c). Evanston in the first sentence; disclosure before the link; link last. Re-check the landing URL returns 200 before posting.",
    "lane": "distribution"
+  },
+  {
+   "type": "email_draft",
+   "org": "Options for Aging (geriatric care management, Wilmette; keeps a public senior care resources page)",
+   "for": "operator",
+   "status": "ready",
+   "source": "ACQ-248 referrer list (research/evanston-referrer-list.md on drafts c6f0c93), 29 Nov 2026",
+   "ref": "em-1129b",
+   "created_utc": "2026-11-29T16:12Z",
+   "not_before_utc": "2026-12-01T15:00Z",
+   "domain_sha256": "2bd26a3ff92a73af",
+   "checks": "29 Nov 2026: Gmail in:sent and anywhere for options4aging: none; domain not in state.json or growth.json; its about and resources pages read (200), resources page lists outside links incl. Illinois Department on Aging; landing guide with ?ref=em-1129b returns 200 and matches the draft's description (what to write down, Wellness visit and memory check, Senior HelpLine).",
+   "note": "Gmail draft created by the loop worker (new thread), about 110 words before the standard disclosure, offers one live guide, asks for no referral. Spread: the two Edgewater/City drafts are for 30 Nov-1 Dec; this one from 1 Dec.",
+   "lane": "partnerships"
   }
  ]
 }
