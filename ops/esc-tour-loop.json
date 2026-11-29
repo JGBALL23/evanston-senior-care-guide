@@ -262,6 +262,36 @@
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
    "found_utc": "2026-11-29T15:45Z"
+  },
+  {
+   "id": "ACQ-247",
+   "task": "Build 'Who to call in Evanston when a parent needs help' as a page in a review pull request against main (main's gate allows cityofevanston.org). One screen per situation a family near Evanston actually faces: a parent is unsafe at home today; a hospital says discharge is tomorrow; care at home is needed; money for care has run out; a facility is not treating a parent right; dementia is suspected. For each: the public office that handles it for an Evanston address (the City's senior services and Levy Senior Center, the Illinois Senior HelpLine, the Care Coordination Unit that serves Evanston, Adult Protective Services, the long-term care ombudsman, Medicare's discharge appeal line, Benefit Access), its number and hours read off that office's own page today, what to have ready for the call, and the guide on this site that explains the next step. Official sources only, every number checked against the office's page by a second reader, no ranking of communities, no price of a named community, the standard disclosure and tour link. Then one post text for the operator for Evanston community groups.",
+   "workstream": "local_seo",
+   "source": "supervisor",
+   "key": "local:evanston-who-to-call",
+   "priority": 1,
+   "evidence": "Owner's goal, 28 Nov 2026: tour requests. Visitors so far come from Evanston Facebook groups (17 of 28 in the week to 28 Nov), and a page of verified local numbers is the kind of resource those groups share and that public resource lists link to. The site has 51 pages and one that is about Evanston. Autocomplete 28 Nov shows Evanston care searches ('memory care evanston il', 'nursing home evanston il', 'senior housing evanston il').",
+   "expected_tour_acquisition_value": "High: it reaches Evanston families at the moment a parent's situation changes, which is when a move is decided.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "The page is in a review pull request against main with every number confirmed by a second reader and all suites passing, and the post text is in growth.json for the operator.",
+   "lane": "search",
+   "status": "ready",
+   "found_utc": "2026-11-29T15:45Z"
+  },
+  {
+   "id": "ACQ-248",
+   "task": "Build the referrer list for Evanston and the near North Shore, and prepare the first proposals for the operator. Referrers are organizations families already ask where to turn: elder law and estate planning practices, geriatric care managers, senior move managers, home care agencies, hospital social work and discharge planning departments, congregations with senior ministries, public libraries, senior centers and township offices, within about five miles of Evanston. For each one: its own page showing that it serves older adults or their families (read today), the contact route it publishes for the public, the one guide on this site that fits what it handles, and a duplicate check against state.json and growth.json. Record the list as a research file on drafts (organizations and public routes only; never a private person, never a personal address). Then write tailored proposals of under 130 words each, disclosed as from the guide's independent developer who is employed at Westminster Place, offering that one guide as a free resource for their clients, asking for no referral to any community. Hand them to the operator as email drafts within the operator's existing daily limit, with not_before dates spread over the coming days. One message per organization; no second message without a reply except the one follow-up the operator's rules allow.",
+   "workstream": "referral_partnerships",
+   "source": "supervisor",
+   "key": "partners:evanston-referrer-list-1",
+   "priority": 1,
+   "evidence": "Owner's goal, 28 Nov 2026: tour requests. Search brings 3 to 4 visitors a week and will take months to grow; the people who are asked every week where an Evanston family should turn are local professionals and public offices. Eleven referral emails have been sent since 18 Nov with no placement yet, all to public bodies; no professional referrer has been approached.",
+   "expected_tour_acquisition_value": "High: a single professional who hands the guide to clients reaches families already deciding.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "A research file on drafts lists at least 25 organizations with the page read and the public contact route, and the first proposals are Gmail drafts for the operator with growth.json items, within the operator's daily limit.",
+   "lane": "partnerships",
+   "status": "ready",
+   "found_utc": "2026-11-29T15:45Z"
   }
  ],
  "completed": [
@@ -10655,6 +10685,11 @@
     "utc": "2026-11-28T21:36Z",
     "by": "supervisor",
     "rule": "OWNER'S WORD, 28 Nov 2026: \"I want you to deploy, publish, and do everything. I want everything it takes to get evanstonseniorcareguide a bunch of tours\". His own merge is no longer the gate: the supervising session merges each checked daily package itself at its daily check, and the publish task puts it live. So never ask Joseph to merge and never park work behind his merge. Cut the package as before, with every gate and every reader, and write in owner_review_needed only what is done and what needs a decision; a yes or no you used to wait on him for goes there too, and the supervisor answers it. ROLE AND LIMITS are unchanged for you: you never merge, publish, send or spend. When you choose among tasks or plan new ones, prefer what brings Evanston and North Shore families to the tour request: the tour path, local pages, listings, and posts and proposals prepared for the operator."
+   },
+   {
+    "utc": "2026-11-29T15:45Z",
+    "by": "supervisor",
+    "rule": "TOURS FIRST, NEVER IDLE (supervisor, 29 Nov 2026; the owner on 28 Nov: \"everything it takes to get evanstonseniorcareguide a bunch of tours\", \"Every 15min non stop\"). Before you stop with no-worthwhile-work, plan the next item of the tour program yourself and start it: (a) a page for a need a family near Evanston has in the months before choosing senior living. Public evidence is enough: today's autocomplete, a public office's own page on that need, or a directory ranking for the query; our own Search Console is not required. (b) Decision content on independent living and Life Plan communities. (c) One more local referrer researched and one tailored proposal prepared for the operator. Add it with add --from (source plan; lane build, search or partnerships) and work it. Stop only when none qualifies today, and name the ones you examined. Site rules, readers and gates are unchanged."
    }
   ]
  },
