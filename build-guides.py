@@ -8517,10 +8517,13 @@ GUIDES = [
                    "Department on Aging&rsquo;s Senior HelpLine, 1-800-252-8966, "
                    "Monday to Friday 8:30 a.m. to 5:00 p.m., can assess needs and "
                    "connect you with local care coordination services. For "
-                   "suspected abuse, neglect or exploitation, the 24-hour Adult "
-                   "Protective Services Hotline is 1-866-800-1409; for a problem in "
-                   "an Evanston nursing home, the City&rsquo;s long-term care "
-                   "ombudsman is 847-448-8696."),
+                   "suspected abuse, neglect or exploitation of a parent 60 or "
+                   "older living in the community, the 24-hour Adult Protective "
+                   "Services Hotline is 1-866-800-1409; for a parent living in a "
+                   "nursing facility, the Illinois Department of Public "
+                   "Health&rsquo;s Nursing Home Complaint Hotline is "
+                   "1-800-252-4343, and the City&rsquo;s long-term care ombudsman "
+                   "for an Evanston nursing home is 847-448-8696."),
         "sources": srcs("evanston_senior_services", "evanston_senior_resources",
                         "levy_center", "idoa_helpline", "idoa_ccp",
                         "idoa_aps_program", "idoa_abuse_reporting",
@@ -8535,7 +8538,8 @@ GUIDES = [
                 '<a href="tel:+18478662919">847-866-2919</a> and '
                 "aging@cityofevanston.org. Many of its own programs, grouped "
                 "under Access Evanston, have age and income requirements, "
-                "typically 65 or older.</p>",
+                "typically 65 or older; the City says someone younger with a "
+                "disability who meets other criteria may still qualify.</p>",
                 "<p><strong>Levy Senior Center</strong>, 300 Dodge Avenue, "
                 '<a href="tel:+18474488250">847-448-8250</a>, for its programs, '
                 "events and resources. Its office hours are listed as 8:30 a.m. "
@@ -8560,7 +8564,10 @@ GUIDES = [
                 "whether they are in immediate danger.</p>",
                 "<p>For someone living in a nursing facility, the same page points "
                 "to the Illinois Department of Public Health&rsquo;s Nursing Home "
-                'Complaint Hotline, <a href="tel:+18002524343">1-800-252-4343</a>. '
+                'Complaint Hotline, <a href="tel:+18002524343">1-800-252-4343</a>, '
+                "and for someone in a Supportive Living Program setting to the "
+                "Department of Healthcare and Family Services&rsquo; SLP Complaint "
+                'Hotline, <a href="tel:+18445288444">1-844-528-8444</a>. '
                 '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
                 "elder abuse in Illinois</a> explains what happens after a "
                 "report.</p>"
@@ -8571,8 +8578,12 @@ GUIDES = [
                 "need nursing home care, such as in-home help, adult day services "
                 "and emergency home response. It is coordinated locally by Care "
                 "Coordination Units; the Senior HelpLine can connect you with "
-                "yours. Eligibility includes non-exempt assets of $17,500 or less "
-                "and an assessed need for long-term care. "
+                "yours, and the Department on Aging&rsquo;s map tool shows which "
+                "one serves an area. To be eligible, a person must be 60 or older, "
+                "live in Illinois, be a U.S. citizen or an eligible non-citizen, "
+                "have non-exempt assets of $17,500 or less (the home, car and "
+                "personal furnishings are exempt), have an assessed need for "
+                "long-term care, and apply for Medicaid and enroll if eligible. "
                 '<a href="/guides/illinois-community-care-program/">The Community '
                 "Care Program guide</a> covers the rest.</p>"
             ]),
@@ -8594,7 +8605,9 @@ GUIDES = [
                 "concerns about current or former residents of an Evanston nursing "
                 "home. Call the Ombudsman Hotline, "
                 '<a href="tel:+18474488696">847-448-8696</a>, or email '
-                "ombudsman@cityofevanston.org. "
+                "ombudsman@cityofevanston.org. For a nursing home outside "
+                "Evanston, the City says to call the same number and you will be "
+                "referred to the ombudsman office for that area. "
                 '<a href="/guides/illinois-care-facility-complaint/">How to file a '
                 "complaint about an Illinois care facility</a> covers the state "
                 "route.</p>"
