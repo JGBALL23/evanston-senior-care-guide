@@ -249,19 +249,19 @@
    "note": "Postponement 1 (29 Nov). Same ilga.gov blocker as the other ilga-dependent tasks; at the third postponement it goes into the package as one lettered decision naming who can make ilga.gov readable (the supervising session's network policy)."
   },
   {
-   "id": "ACQ-245",
+   "id": "ACQ-246",
    "task": "Verify the corrections to nursing-homes-evanston",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify:nursing-homes-evanston:93ac69a",
+   "key": "verify:nursing-homes-evanston:790d614",
    "priority": 1,
-   "evidence": "Correction commit 93ac69a on claude/nursing-homes-evanston per ops/reviews/nursing-homes-evanston.md",
+   "evidence": "Correction commit 790d614 on claude/nursing-homes-evanston per ops/reviews/nursing-homes-evanston.md",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-11-29T15:41Z"
+   "found_utc": "2026-11-29T15:45Z"
   }
  ],
  "completed": [
@@ -7125,6 +7125,28 @@
    },
    "done_utc": "2026-11-29T15:38Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-245",
+   "task": "Verify the corrections to nursing-homes-evanston",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:nursing-homes-evanston:93ac69a",
+   "priority": 1,
+   "evidence": "Correction commit 93ac69a on claude/nursing-homes-evanston per ops/reviews/nursing-homes-evanston.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-11-29T15:41Z",
+   "result": "Independent reader agent checked the nine sentences changed in 93ac69a: C1-C5, R1, R3, R4 hold (same scope, figures current, 8/8 cited pages read, quotecheck 1/1). Reopened R2: the observation-status appeal quoted Medicare.gov's past-stays appeal (admissions 1 Jan 2009-13 Feb 2025, filing closed 2 Jan 2026) as if open now. Fixed in 790d614 by removing that sentence and linking the live fast-appeal guide, which covers inpatient-to-observation; queued a verify of 790d614.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/nursing-homes-evanston.md"
+   },
+   "done_utc": "2026-11-29T15:45Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -7135,7 +7157,7 @@
   "picked": "ACQ-238 waiting_on_data (postponement 2, to 30 Nov 15:00Z); PJ03 project step waiting; ACQ-212 still waiting_on_owner (#104 open)",
   "why": "Worked: ACQ-238 audit postponed (ilga.gov still unreadable), PJ03 waiting for operator's first calendar slot; stopped: no-worthwhile-work; resume: SC5 scout 16:00Z, monitor 17:15Z"
  },
- "last_verified_action": "ACQ-244 done 2026-11-29T15:38Z: Independent reader agent (fresh context, cse_014eaiScmZ3tFCUaHmUKKC9k) reviewed nursing-homes-evanston at 8ec565d on claude/nursing-homes-evanston: quotecheck …",
+ "last_verified_action": "ACQ-245 done 2026-11-29T15:45Z: Independent reader agent checked the nine sentences changed in 93ac69a: C1-C5, R1, R3, R4 hold (same scope, figures current, 8/8 cited pages read, quotecheck 1…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -7881,15 +7903,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScmZ3tFCUaHmUKKC9k",
-   "utc": "2026-11-29T15:41Z",
+   "utc": "2026-11-29T15:45Z",
    "since_utc": "2026-11-29T15:27Z",
-   "productive_min": 4,
+   "productive_min": 8,
    "deliverables": [
-    "review_packet:ops/reviews/nursing-homes-evanston.md"
+    "review_packet:ops/reviews/nursing-homes-evanston.md",
+    "verification:ops/reviews/nursing-homes-evanston.md"
    ],
    "current": {
-    "what": "ACQ-245",
-    "since_utc": "2026-11-29T15:41Z"
+    "what": "ACQ-246",
+    "since_utc": "2026-11-29T15:45Z"
    }
   },
   "monitor": {
