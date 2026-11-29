@@ -209,23 +209,19 @@
    "not_before": "Data: HFS 2027 SLP room-and-board notice (last year issued 26 Nov) and the 2027 Extra Help cap on medicare.gov/medicare-savings-programs; neither posted on 28 Nov 2026. Same December window as ACQ-043."
   },
   {
-   "id": "ACQ-236",
-   "task": "Build a guide on drafts: does my parent need a power of attorney for property in Illinois before a move to assisted living or memory care (who can pay the bills, sign for money matters, sell the house), and what happens without one?",
+   "id": "ACQ-237",
+   "task": "Review illinois-power-of-attorney-for-property under the review rules",
    "workstream": "build",
    "lane": "build",
-   "source": "plan",
-   "key": "build:illinois-power-of-attorney-for-property",
-   "evidence": "Coverage gap read 29 Nov 2026: main and drafts build-guides.py mention no Power of Attorney for Property (only the health care POA guide, 26 Search Console impressions in the 26 Oct-22 Nov read, plus 'medical power of attorney illinois' 3 impressions); DEMAND.md Done holds the families' public question about signing admission contracts as responsible party (national caregiver Q&A forum 2021-2023), whose financial authority is the property POA. Official sources readable on allowed hosts 29 Nov 2026: illinois.gov service page 'Short Form Power of Attorney-Property' (Guardianship and Advocacy Commission form) and the Illinois Department on Aging APS 'Powers of Attorney' slides (ilaging.illinois.gov) with the form's parts, one witness plus notarization, durable vs springing, agent duties.",
-   "expected_tour_acquisition_value": "Families moving a parent into assisted living or memory care must arrange who pays and signs; a page answering it at the decision moment brings decision-stage Illinois visitors and links them to the responsible-party, guardianship and memory care guides and the tour path.",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 3,
-   "priority": 2,
+   "source": "followup",
+   "key": "review:illinois-power-of-attorney-for-property",
+   "priority": 1,
+   "evidence": "build commit d609368 on drafts (ACQ-236, cse_014eaiSaqPvaqCTpPogL8jYA)",
+   "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "guide committed on drafts under ROUTINE.md with the five checks passing and every quotation FOUND; DEMAND.md Done line added; review:<slug> task added for an independent reader",
-   "score": 4.0,
+   "done_when": "packet at ops/reviews/illinois-power-of-attorney-for-property.md with its counts and verdict",
    "status": "ready",
-   "found_utc": "2026-11-29T06:59Z"
+   "found_utc": "2026-11-29T07:04Z"
   }
  ],
  "completed": [
@@ -6911,6 +6907,39 @@
    "lesson": "Measure: the first Search Console read after it is live, clicks and position on the program queries.",
    "done_utc": "2026-11-29T05:23Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-236",
+   "task": "Build a guide on drafts: does my parent need a power of attorney for property in Illinois before a move to assisted living or memory care (who can pay the bills, sign for money matters, sell the house), and what happens without one?",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:illinois-power-of-attorney-for-property",
+   "evidence": "Coverage gap read 29 Nov 2026: main and drafts build-guides.py mention no Power of Attorney for Property (only the health care POA guide, 26 Search Console impressions in the 26 Oct-22 Nov read, plus 'medical power of attorney illinois' 3 impressions); DEMAND.md Done holds the families' public question about signing admission contracts as responsible party (national caregiver Q&A forum 2021-2023), whose financial authority is the property POA. Official sources readable on allowed hosts 29 Nov 2026: illinois.gov service page 'Short Form Power of Attorney-Property' (Guardianship and Advocacy Commission form) and the Illinois Department on Aging APS 'Powers of Attorney' slides (ilaging.illinois.gov) with the form's parts, one witness plus notarization, durable vs springing, agent duties.",
+   "expected_tour_acquisition_value": "Families moving a parent into assisted living or memory care must arrange who pays and signs; a page answering it at the decision moment brings decision-stage Illinois visitors and links them to the responsible-party, guardianship and memory care guides and the tour path.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 3,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "guide committed on drafts under ROUTINE.md with the five checks passing and every quotation FOUND; DEMAND.md Done line added; review:<slug> task added for an independent reader",
+   "score": 4.0,
+   "status": "done",
+   "found_utc": "2026-11-29T06:59Z",
+   "result": "Built and pushed guide illinois-power-of-attorney-for-property on drafts (d609368): what Illinois's statutory short form power of attorney for property lets an agent do (15 categories, strike-out default, no co-agents), when it starts and ends, signing with one witness and a notary and who may not witness (relatives of the principal or agent, facility owners, the attending physician), the agent's duties and liability, the APS note that POAs are not filed with courts, and guardianship of the estate when a parent can no longer sign; links to the health care POA, guardianship, responsible-party, look-back and elder-abuse guides. Sources fetched and read 29 Nov 2026: IDoA form PDF, GAC copy of 755 ILCS 45/3-3, illinois.gov service page, IDoA APS POA slides, GAC guardianship FAQ. Refused: whether a property agent may sign an assisted living residency contract (no allowed-host source) and any 2024 change to the Act (only ilga.gov states it; guide tells readers to ask a lawyer). Checks: build ok, test.js 669/669, check-guides 3034/0, citations 132 resolve, mobile-nav skipped (websockets), quotecheck 25/25 FOUND. Review ACQ-237 added.",
+   "sources": [
+    "https://ilaging.illinois.gov/content/dam/soi/en/web/aging/programs/documents/poa-property.pdf",
+    "https://gac.illinois.gov/content/dam/soi/en/web/gac/forms/documents/poaproperty2015.pdf",
+    "https://www.illinois.gov/services/service.poa-property.html",
+    "https://ilaging.illinois.gov/content/dam/soi/en/web/aging/protectionadvocacy/aps-toolkit/powers-of-attorney-presentation-slides.pdf",
+    "https://gac.illinois.gov/aboutus/guard-faq.html"
+   ],
+   "deliverable": {
+    "type": "guide",
+    "ref": "drafts d609368"
+   },
+   "done_utc": "2026-11-29T07:04Z",
+   "minutes": 5
   }
  ],
  "blocked": [],
@@ -6921,7 +6950,7 @@
   "picked": "ACQ-118 waiting_on_data; PJ07 step measure/waiting",
   "why": "Worked: PJ07 Edgewater Village draft em-1129a ready for operator; partnerships planned +0; publish-ready, site-health, search-console sweeps clean; ACQ-118 postponed (ilga.gov unreadable). stopped: no-worthwhile-work; resume: backlog discovery 06:49Z"
  },
- "last_verified_action": "ACQ-235 done 2026-11-29T05:23Z: Review PR #103 (claude/va-caregiver-title-program, 4bf86bf) against main: va-caregiver-support-program title 'VA Caregiver Programs: PCAFC Stipend and Caregive…",
+ "last_verified_action": "ACQ-236 done 2026-11-29T07:04Z: Built and pushed guide illinois-power-of-attorney-for-property on drafts (d609368): what Illinois's statutory short form power of attorney for property lets an…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -7659,9 +7688,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaqPvaqCTpPogL8jYA",
-   "utc": "2026-11-29T07:00Z",
+   "utc": "2026-11-29T07:04Z",
    "since_utc": "2026-11-29T06:57Z",
-   "productive_min": 2
+   "productive_min": 7,
+   "deliverables": [
+    "guide:drafts d609368"
+   ]
   },
   "monitor": {
    "last_utc": "2026-11-29T05:15Z"
@@ -10180,7 +10212,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [],
-    "owner_open": 1,
+    "owner_open": 2,
     "cooldown_until_utc": "2026-11-29T07:28Z",
     "last_planned_utc": "2026-11-28T19:28Z",
     "last_plan_result": "28 Nov 2026 pass: evidence the lane names, read in this session. Search Console: the newest read is still Make's 25 Nov 2026 read (period 26 Oct-22 Nov), already recorded; no new read. Every query with 3 or more impressions maps to a live page: the Medicare/assisted-living and Medicare/nursing-home…",
