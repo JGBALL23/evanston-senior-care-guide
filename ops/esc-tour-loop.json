@@ -249,19 +249,19 @@
    "note": "Postponement 1 (29 Nov). Same ilga.gov blocker as the other ilga-dependent tasks; at the third postponement it goes into the package as one lettered decision naming who can make ilga.gov readable (the supervising session's network policy)."
   },
   {
-   "id": "ACQ-244",
-   "task": "Review nursing-homes-evanston under the review rules",
+   "id": "ACQ-245",
+   "task": "Verify the corrections to nursing-homes-evanston",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:nursing-homes-evanston",
+   "key": "verify:nursing-homes-evanston:93ac69a",
    "priority": 1,
-   "evidence": "Build commit 8ec565d on claude/nursing-homes-evanston (project PJ06, cse_014eaiScmZ3tFCUaHmUKKC9k)",
+   "evidence": "Correction commit 93ac69a on claude/nursing-homes-evanston per ops/reviews/nursing-homes-evanston.md",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/nursing-homes-evanston.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-11-29T15:35Z"
+   "found_utc": "2026-11-29T15:41Z"
   }
  ],
  "completed": [
@@ -7103,6 +7103,28 @@
    },
    "done_utc": "2026-11-29T10:02Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-244",
+   "task": "Review nursing-homes-evanston under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:nursing-homes-evanston",
+   "priority": 1,
+   "evidence": "Build commit 8ec565d on claude/nursing-homes-evanston (project PJ06, cse_014eaiScmZ3tFCUaHmUKKC9k)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/nursing-homes-evanston.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-11-29T15:35Z",
+   "result": "Independent reader agent (fresh context, cse_014eaiScmZ3tFCUaHmUKKC9k) reviewed nursing-homes-evanston at 8ec565d on claude/nursing-homes-evanston: quotecheck 1/1 FOUND, 7/7 cited pages read (all 200), every figure matches today ($1,736/$1,776 deductible, $217/$222, 100 days, 800-252-4343, 847-448-8696, 909 Davis St), links resolve on main. Four scope defects (C1 Original Medicare/MA copays in the short answer; C2 'Medicare' widened from a Part A source; C3 Illinois Medicaid SNF payment without eligibility; C4 ombudsman 'residents' without the 60+ definition) and one omitted condition (C5). Recommended additions R1-R4. Quotations checked: 1. Claims scope-checked: 27. Scope defects: 4. Corrections required: 5. Verdict: publish-ready after corrections.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/nursing-homes-evanston.md"
+   },
+   "done_utc": "2026-11-29T15:38Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -7113,7 +7135,7 @@
   "picked": "ACQ-238 waiting_on_data (postponement 2, to 30 Nov 15:00Z); PJ03 project step waiting; ACQ-212 still waiting_on_owner (#104 open)",
   "why": "Worked: ACQ-238 audit postponed (ilga.gov still unreadable), PJ03 waiting for operator's first calendar slot; stopped: no-worthwhile-work; resume: SC5 scout 16:00Z, monitor 17:15Z"
  },
- "last_verified_action": "ACQ-242 done 2026-11-29T10:02Z: Topic added under DEMAND.md ## Open on drafts (commit aa0e756, pushed 10:01 UTC, before the 6 AM routine's window): a parent in an Illinois nursing home goes t…",
+ "last_verified_action": "ACQ-244 done 2026-11-29T15:38Z: Independent reader agent (fresh context, cse_014eaiScmZ3tFCUaHmUKKC9k) reviewed nursing-homes-evanston at 8ec565d on claude/nursing-homes-evanston: quotecheck …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -7859,11 +7881,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScmZ3tFCUaHmUKKC9k",
-   "utc": "2026-11-29T15:36Z",
+   "utc": "2026-11-29T15:41Z",
    "since_utc": "2026-11-29T15:27Z",
+   "productive_min": 4,
+   "deliverables": [
+    "review_packet:ops/reviews/nursing-homes-evanston.md"
+   ],
    "current": {
-    "what": "ACQ-244",
-    "since_utc": "2026-11-29T15:35Z"
+    "what": "ACQ-245",
+    "since_utc": "2026-11-29T15:41Z"
    }
   },
   "monitor": {

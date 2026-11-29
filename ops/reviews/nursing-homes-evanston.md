@@ -1,0 +1,68 @@
+# Reader review: nursing-homes-evanston
+
+Commit 8ec565d, branch claude/nursing-homes-evanston, read 29 Nov 2026 in /tmp/reader-nursing-homes-evanston. Page: _dist/guides/nursing-homes-evanston/index.html.
+quotecheck: 1 quotation, 1 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 7 cited pages, 0 unreadable. I fetched all 7 cited pages myself (all HTTP 200) and also https://www.medicare.gov/coverage/long-term-care (not cited) for one scope question.
+Links against main: internal links /guides/medicare-fast-appeal-hospital-rehab-discharge/, /guides/illinois-medicaid-long-term-care/, /guides/check-illinois-inspection-records/, /guides/illinois-nursing-home-resident-rights/, /sourcing/, /guides/, /#assessment (id="assessment" on main) and /?tour=form#plan-visit (handled by app.js on main, same link as six other guides) all resolve. All 7 external source links return 200 today. tel:+18474488696 matches the City's hotline.
+
+## Table
+
+| # | Guide's claim | Guide's scope | Source's scope (heading) | Result |
+|---|---|---|---|---|
+| 1 | QUOTE: "Individuals and families who are considering nursing home placement as a long-term care option" | Families considering a nursing home, Evanston ombudsman | City of Evanston, "Who can contact the Ombudsman?" (checker: "About") | Same. FOUND exactly. |
+| 2 | Short answer: after a qualifying stay Part A covers up to 100 days per benefit period; in 2026 $0 days 1-20 after the deductible, $217 days 21-100 | Everyone in rehab with Medicare (no payer limit in the sentence) | Medicare.gov SNF care, "Costs": the figures are Part A cost-sharing for 2026; the very next item says "If you're in a Medicare Advantage Plan, you may be charged copayments during the first 20 days. Check with your plan" | SCOPE DEFECT. Corrected: "After a qualifying hospital stay, Medicare Part A can cover care in a Medicare-certified skilled nursing facility for up to 100 days in each benefit period: in 2026, under Original Medicare, $0 a day for days 1 to 20 after the Part A deductible, and $217 a day for days 21 to 100; a Medicare Advantage Plan may charge copayments in the first 20 days, so check with the plan." |
+| 3 | Part A doesn't cover long-term or custodial care in a nursing home (short answer and section 1) | Part A | Medicare.gov "Skilled Nursing Facilities" (Original Medicare): "Medicare Part A doesn't cover long-term or custodial care in a nursing home." | Same. |
+| 4 | "the question is how a long stay is paid for, and Medicare is not the answer to that one" | All of Medicare | Cited source says only Part A (row 3); it says nothing of Part B or Medicare Advantage | SCOPE DEFECT (claim wider than its cited source). Medicare.gov "Long-term care", "Coverage details", supports the wider claim. Corrected: "...and Medicare is not the answer to that one: Medicare.gov says Medicare doesn't pay for long-term care, including care in a nursing home." plus that page added to Sources. |
+| 5 | SNFs are places to live temporarily while getting rehab after hospitalization | General | Medicare.gov "Skilled Nursing Facilities" (Original Medicare) | Same. |
+| 6 | Qualifying stay: medically necessary inpatient, 3 days in a row, admission day counts, discharge day does not; observation/ER time doesn't count even overnight | Part A SNF coverage | Medicare.gov SNF care, "Coverage details" | Same. |
+| 7 | Some ACO doctors with an approved waiver and some Medicare Advantage Plans may not require the 3 days; ask before discharge | ACO patients; MA enrollees | "Coverage details": ACO "Skilled Nursing Facility 3-Day Rule Waiver"; "Medicare Advantage Plans may also waive... Contact your plan" | Same. |
+| 8 | "Medicare.gov lists these conditions, and all of them must be met" + six conditions (Part A days left; qualifying stay; enter within generally 30 days; daily skilled care decided by a provider; Medicare-certified SNF; condition treated in hospital or new condition) | Part A SNF coverage | "Who's eligible": "You must meet all of these conditions" lists seven; the guide omits "You need skilled nursing care or therapy to improve or maintain your current condition, or to prevent or delay it from getting worse." | Scope same; list incomplete while presented as complete: correction required (C5). |
+| 9 | Deductible $1,736 in 2026 ($1,776 in 2027); not charged again if paid for a hospital stay in the same benefit period | Original Medicare, per benefit period, 2026/2027 | "Costs" | Same; figures match today. |
+| 10 | Days 21-100: $217 a day ($222 in 2027); day 101 on: all costs; 100 days per benefit period | Original Medicare, 2026/2027 | "Costs" | Same; figures match today. |
+| 11 | MA plan may charge copayments during the first 20 days; check with the plan | MA enrollees | "Costs" | Same. |
+| 12 | Hospital's own SNF with a free bed may be chosen; otherwise a separate Medicare-certified facility | Hospital patients | "Facility" | Same. |
+| 13 | ICF: for people needing health services and some nursing supervision plus personal help; Medicaid may pay, Medicare never does | Illinois | IDPH booklet, "What kind of long-term care is available?" | Same. |
+| 14 | "in Illinois Medicaid pays for it if a physician says such care is needed and the programme approves" | Anyone in Illinois needing SNF care | Same heading; the paragraph before says "Medicaid pays bills for some low-income people"; the payment rule is for Medicaid recipients | SCOPE DEFECT (person: drops Medicaid eligibility). Corrected: "A skilled nursing facility makes round-the-clock nursing available, and in Illinois, for someone eligible for Medicaid, Medicaid pays for it if a physician says such care is needed and the programme approves." |
+| 15 | If parent may need Medicaid look for a Medicaid-certified home; if Medicare may pay the first days, a Medicare-certified one; many are both | Illinois | Same heading: "If you think the person is eligible for Medicaid assistance, look for a home certified for this program..." | Same. |
+| 16 | Not every home has a vacancy; a few phone calls can shorten the list | Illinois | "Should I visit all the homes on my list?" | Same. |
+| 17 | A facility's name tells you little; visit and talk to the administrator | Illinois | "What kind of long-term care is available?" | Same. |
+| 18 | Care Compare is Medicare's tool for nursing homes and SNFs | Federal | Medicare.gov SNF hub "Find SNFs near you"; Care Compare page (JS app) | Same. |
+| 19 | IDPH licenses and inspects nursing homes; listing by county with payment type, beds, licence type; quarterly violations report | Illinois | IDPH "Nursing Homes": "licensed, regulated and inspected"; "A Listing of Illinois Nursing Homes"; "Quarterly Reports of Nursing Home Violation" | Same. |
+| 20 | Nursing Home Hotline 800-252-4343, 24 hours | Illinois | IDPH "Nursing Homes": "24-hour a day Nursing Home Hotline (800-252-4343)" | Same. |
+| 21 | Regional ombudsman for the City of Evanston is the City's HHS at 909 Davis Street; rest of suburban Cook has a different office | Evanston / suburban Cook | IDoA list, PSA 13 | Same. |
+| 22 | "the ombudsman serves residents of long-term care facilities, their friends and relatives, and ..." | All residents | City page, "Who can contact the Ombudsman?": "Residents*" with "* The Illinois Department on Aging defines a resident as a person 60 or older who is either a current resident, a prospective resident, or a former resident of a long-term care facility." | SCOPE DEFECT (person: age 60+). Corrected: "The City's page says the ombudsman serves residents of long-term care facilities (which the Illinois Department on Aging defines as people 60 or older who are current, prospective or former residents), their friends and relatives, and "Individuals and families who are considering nursing home placement as a long-term care option"." |
+| 23 | Contact it to seek information, or with questions on services/standards, medical coverage, resident rights, transfer or discharge; keeps information confidential | Evanston | "Reasons to contact..."; "What will the Ombudsman do after contacted?" | Same. |
+| 24 | Ombudsman Hotline 847-448-8696, ombudsman@cityofevanston.org | Evanston | City page closing lines; IDoA list | Same. |
+| 25 | Monthly meeting 10 a.m., first Thursday, Evanston Public Library | Evanston | City page | Same. |
+| 26 | Nursing home outside Evanston: call the same number, referred to the right office | Outside Evanston | City page: "...NOT located in Evanston, please call the number listed below..." | Same. |
+| 27 | "Every figure on this page was read from the source listed above on 29 November 2026" | Page | All figures re-read today and match | Same. |
+
+## Required corrections
+
+C1 (row 2, short answer). Replace with: "After a qualifying hospital stay, Medicare Part A can cover care in a Medicare-certified skilled nursing facility for up to 100 days in each benefit period: in 2026, under Original Medicare, $0 a day for days 1 to 20 after the Part A deductible, and $217 a day for days 21 to 100; a Medicare Advantage Plan may charge copayments in the first 20 days, so check with the plan."
+Source (Medicare.gov SNF care, "Costs"): "If you're in a Medicare Advantage Plan, you may be charged copayments during the first 20 days. Check with your plan for more information."
+
+C2 (row 4). Replace "and Medicare is not the answer to that one." with "and Medicare is not the answer to that one: Medicare.gov says Medicare doesn't pay for long-term care, including care in a nursing home." and add to Sources: Medicare.gov — Long-term care, https://www.medicare.gov/coverage/long-term-care (or narrow the sentence to "Medicare Part A").
+Source (Medicare.gov Long-term care, "Coverage details"): "Since most long-term care is non-medical, Medicare and most health insurance, including Medicare Supplement Insurance (Medigap), don't pay for long-term care services, including care in a nursing home or in the community."
+
+C3 (row 14). Replace with: "A skilled nursing facility makes round-the-clock nursing available, and in Illinois, for someone eligible for Medicaid, Medicaid pays for it if a physician says such care is needed and the programme approves."
+Source (IDPH booklet, "What kind of long-term care is available?"): "Medicaid pays bills for some low-income people ..." and "In Illinois, the Medicaid program pays for care in a skilled nursing facility if a person's physician says such care is needed and his or her decision is approved by the program."
+
+C4 (row 22). Replace with: "The City's page says the ombudsman serves residents of long-term care facilities (which the Illinois Department on Aging defines as people 60 or older who are current, prospective or former residents), their friends and relatives, and "Individuals and families who are considering nursing home placement as a long-term care option"."
+Source (City of Evanston, "Who can contact the Ombudsman?"): "* The Illinois Department on Aging defines a resident as a person 60 or older who is either a current resident, a prospective resident, or a former resident of a long-term care facility."
+
+C5 (row 8). Add a seventh item to the conditions list: "Skilled nursing care or therapy is needed to improve or maintain the current condition, or to prevent or delay it from getting worse."
+Source (Medicare.gov SNF care, "Who's eligible", under "You must meet all of these conditions"): "You need skilled nursing care or therapy to improve or maintain your current condition, or to prevent or delay it from getting worse."
+
+## Recommended additions (not defects; apply as Improve, verify later)
+
+R1. No 3-day inpatient stay (readers whose parent was under observation). Medicare.gov SNF care, "Coverage details", scope: anyone discharged without a qualifying stay: "If you don't have a 3-day qualifying inpatient hospital stay and you need care after your discharge from a hospital, ask if you can get care in other settings (like home health care) or if any other programs (like Medicaid or Veterans' benefits) can cover your SNF care."
+R2. Status changed to observation. Same page, "You can appeal past hospital stays back to January 2009", scope: Medicare patients admitted as inpatients whose status the hospital changed: "If you're a Medicare patient who was admitted to the hospital as an inpatient, and the hospital changed your status to "outpatient getting observation services," you may be able to appeal the denial of Part A (Hospital Insurance) inpatient coverage that came from the change in your status."
+R3. After day 100 (dual eligibles, Illinois). IDPH booklet, "What kind of long-term care is available?": "Medicaid usually picks up the charges after 100 days for those who are eligible for both programs and continue to need the care."
+R4. Who pays for a long stay. Medicare.gov Long-term care, "Who's eligible", scope: everyone needing long-term care: "Although you're not eligible for long-term care under Medicare, you may be eligible for it through Medicaid (if you meet eligibility requirements in your state), or you can choose to buy private long-term care insurance."
+
+Quotations checked: 1. Claims scope-checked: 27. Scope defects: 4. Corrections required: 5.
+Verdict: publish-ready after corrections (four scope defects: Original Medicare cost figures in the short answer without the Medicare Advantage limit, "Medicare" widened from a Part A source, Illinois Medicaid SNF payment stated without Medicaid eligibility, ombudsman "residents" without the 60-or-older definition; plus one omitted Medicare eligibility condition)
+
+Reader: agent in cse_014eaiScmZ3tFCUaHmUKKC9k
+
+Corrections applied: claude/nursing-homes-evanston 93ac69a, 2026-11-29, cse_014eaiScmZ3tFCUaHmUKKC9k
