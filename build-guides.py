@@ -406,6 +406,8 @@ SRC = {
                              'https://gac.illinois.gov/content/dam/soi/en/web/gac/forms/documents/poaproperty2015.pdf'),
     "ilgov_poa_property": ('State of Illinois — Short Form Power of Attorney-Property',
                            'https://www.illinois.gov/services/service.poa-property.html'),
+    "gac_poa_property_2011": ('Illinois Guardianship and Advocacy Commission — Statutory Short Form Power of Attorney for Property, 2011 version linked from the State services page (PDF)',
+                              'https://www.illinois.gov/content/dam/soi/en/web/gac/forms/documents/poa-property-july2011.pdf'),
     "idoa_aps_poa": ('Illinois Department on Aging — Adult Protective Services training: Powers of Attorney (PDF)',
                      'https://ilaging.illinois.gov/content/dam/soi/en/web/aging/protectionadvocacy/aps-toolkit/powers-of-attorney-presentation-slides.pdf'),
 }
@@ -7316,7 +7318,7 @@ GUIDES = [
                    "Advocacy Commission describes guardianship, in which a court appoints "
                    "a guardian of the estate to manage property and finances."),
         "sources": srcs("idoa_poa_property", "gac_poa_property_law", "ilgov_poa_property",
-                        "idoa_aps_poa", "gac_faq"),
+                        "gac_poa_property_2011", "idoa_aps_poa", "gac_faq"),
         "body": [
             ("Two documents, two jobs", [
                 "<p>Under Illinois law a parent can name an agent for health care and, "
@@ -7367,7 +7369,8 @@ GUIDES = [
                 "a later starting point instead, for example, in the form&rsquo;s "
                 "words, &ldquo;a court determination of your disability or a written "
                 "determination by your physician that you are incapacitated&rdquo;. "
-                "Either way, the notice says: &ldquo;Unless you specifically limit the "
+                "Paragraph 7 lets your parent set an end date or event instead of "
+                "letting the power run until death. Either way, the notice says: &ldquo;Unless you specifically limit the "
                 "period of time that this Power of Attorney will be in effect, your "
                 "agent may exercise the powers given to him or her throughout your "
                 "lifetime, both before and after you become incapacitated.&rdquo;</p>",
@@ -7376,7 +7379,15 @@ GUIDES = [
                 "notice adds: &ldquo;A court, however, can take away the powers of your "
                 "agent if it finds that the agent is not acting properly.&rdquo; The "
                 "Department on Aging&rsquo;s training says a power of attorney ends on "
-                "the principal&rsquo;s death or when it is revoked.</p>",
+                "the principal&rsquo;s death or when it is revoked. The form&rsquo;s "
+                "Notice to Agent also tells the agent to stop acting on learning of "
+                "&ldquo;your legal separation from the principal, or the dissolution "
+                "of your marriage to the principal&rdquo;, which matters when your "
+                "parent has named a spouse as agent.</p>",
+                "<p>Signing a new form also replaces the old one. In paragraph 1 your "
+                "parent states that they &ldquo;hereby revoke all prior powers of "
+                "attorney for property executed by me&rdquo;, so keep track of which "
+                "document is the current one.</p>",
             ]),
             ("Signing it: one witness, one notary, and who cannot witness", [
                 "<p>The form states: &ldquo;This power of attorney will not be effective "
@@ -7399,11 +7410,13 @@ GUIDES = [
                 "should not sign this Power of Attorney if you do not understand "
                 "everything in it, and what your agent will be able to do if you do "
                 "sign it.&rdquo; It also tells the reader to ask a lawyer to explain anything "
-                "in the form they do not understand. The State of Illinois links to the "
-                "form from its services page, and the Department on Aging&rsquo;s copy "
-                "is marked as based on the law effective 27 July 2015; this guide was "
-                "read from that copy, so ask a lawyer whether any later change to the "
-                "law affects your parent&rsquo;s document. The copy of the law that the "
+                "in the form they do not understand. The State of Illinois services page links to an "
+                "earlier version of the form, the Guardianship and Advocacy "
+                "Commission&rsquo;s copy marked &ldquo;Form Valid July 1, 2011&rdquo;. "
+                "The Department on Aging&rsquo;s copy, which this guide was read from, "
+                "is marked as based on the law effective 27 July 2015, so use that copy "
+                "and ask a lawyer whether any later change to the law affects your "
+                "parent&rsquo;s document. The copy of the law that the "
                 "Guardianship and Advocacy Commission publishes says nothing in that "
                 "part of the law bars a different form of power of attorney for "
                 "property, provided it is signed by the principal, names the agent and "
@@ -7444,7 +7457,7 @@ GUIDES = [
                 "longer possible, the Guardianship and Advocacy Commission describes "
                 "guardianship. In its words, &ldquo;In Illinois, the only way someone "
                 "can be a guardian for a person who is eighteen years old or older is "
-                "to be appointed by the circuit court,&rdquo; and &ldquo;A guardian of the estate makes decisions about management of "
+                "to be appointed by the circuit court&rdquo;, and &ldquo;A guardian of the estate makes decisions about management of "
                 "the ward&rsquo;s property and finances.&rdquo; "
                 '<a href="/guides/illinois-parent-refuses-to-move-guardianship/">The '
                 "guide to guardianship in Illinois</a> explains when a court will "
@@ -7464,7 +7477,10 @@ GUIDES = [
                 '<a href="/guides/illinois-nursing-home-responsible-party/">the guide '
                 "to signing as a nursing home&rsquo;s responsible party</a> explains "
                 "what a certified nursing home may and may not ask of a family member. "
-                "If Medicaid may one day help pay, "
+                "Those rules are for nursing homes and do not say what an assisted "
+                "living or memory care residence may ask, so before signing that "
+                "residency agreement, read whether it signs you as your parent&rsquo;s "
+                "agent or makes you personally responsible for the bill. If Medicaid may one day help pay, "
                 '<a href="/guides/illinois-medicaid-look-back-period/">the guide to '
                 "Illinois&rsquo;s look-back period</a> explains why gifts and transfers "
                 "of your parent&rsquo;s money can matter later.</p>",
