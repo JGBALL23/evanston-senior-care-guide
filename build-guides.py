@@ -597,6 +597,10 @@ SRC = {
     "hfs_bedreserve_2012": ('Illinois HFS Provider Notice, 30 August 2012 — Bed Reserve Coverage '
                             'Changes Resulting from the SMART Act',
                             'https://hfs.illinois.gov/medicalproviders/notices/notice.prn120830b.html'),
+    "idoa_alz_dementia": ('Illinois Department on Aging \u2014 Alzheimer\u2019s and Dementia',
+                          'https://ilaging.illinois.gov/programs/alzheimersanddementia.html'),
+    "idph_alz_programs": ('Illinois Department of Public Health \u2014 Alzheimer\u2019s Disease Programs and Services',
+                          'https://dph.illinois.gov/topics-services/diseases-and-conditions/alzheimers/programs-services.html'),
 }
 
 
@@ -8796,6 +8800,211 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "dementia-evaluation-parent-illinois",
+        "bridge": ("Finding out what is behind the changes in your parent is a "
+                   "different question from knowing what kind of help or setting "
+                   "they need now."),
+        "reviewed": "2026-11-29",
+        "title": "Getting a Parent Evaluated for Dementia in Illinois",
+        "h1": "How do we get our parent evaluated for dementia near Evanston?",
+        "desc": ("The Medicare visits that check memory and their cost, why "
+                 "Illinois says to see a provider first, and the regional "
+                 "Alzheimer&rsquo;s centres serving Cook County."),
+        "intent": "getting a dementia evaluation for a parent",
+        "answer": ("<strong>Start with your parent&rsquo;s own doctor, and ask for "
+                   "an appointment about the memory changes.</strong> For a parent "
+                   "with Medicare Part B, Medicare.gov says &ldquo;Part B covers a "
+                   "separate visit with a health care provider to fully review your "
+                   "cognitive function, establish or confirm a diagnosis like "
+                   "dementia or Alzheimer&rsquo;s disease, and develop a care "
+                   "plan.&rdquo; The provider can refer your parent to a specialist. "
+                   "Illinois also has a network of Regional Alzheimer&rsquo;s Disease "
+                   "Assistance Centers, which the Illinois Department of Public Health "
+                   "describes as &ldquo;the top tier of dementia care providing "
+                   "diagnostic evaluation, treatment, referral and research.&rdquo; "
+                   "The state&rsquo;s Alzheimer&rsquo;s Disease Plan says the "
+                   "Northwestern and Rush centres, both in Chicago, serve the Chicago "
+                   "metropolitan area, which includes Cook County."),
+        "sources": srcs("medicare_cog", "medicare_awv", "idoa_alz_dementia",
+                        "idph_alz_programs", "idph_alz_plan"),
+        "body": [
+            ("Why a provider should look first, even if you feel sure", [
+                "<p>The Illinois Department on Aging says: &ldquo;If you suspect a "
+                "loved one is living with dementia, early diagnosis can provide an "
+                "opportunity for early interventions and care and allow the "
+                "individual to participate in the decision-making process.&rdquo; "
+                "The same page explains why a family should not draw its own "
+                "conclusion: &ldquo;Always seek the counsel of a healthcare provider, "
+                "since some conditions presenting as dementia are reversible, such "
+                "as: infections and immune disorders, diet, chemical imbalances, "
+                "mismanagement of medicines and/or drug interactions, alcohol abuse, "
+                "depression, toxins, carbon monoxide, isolation/sensory "
+                "deprivation.&rdquo;</p>",
+                "<p>It also says what a diagnosis rests on: &ldquo;A diagnosis of "
+                "dementia requires impairment in two (2) or more core mental "
+                "functions: memory, language skills, visual perception, ability to "
+                "focus and pay attention, ability to reason and solve "
+                "problems.&rdquo; Only a clinician can make that judgement. What a "
+                "family can do is write down what it has seen and when, and bring "
+                'that to the appointment; <a href="/guides/noticed-changes-in-parent-holiday-visit/">the '
+                "guide to changes noticed during a visit</a> covers those first "
+                "notes and the first call.</p>",
+            ]),
+            ("Step one: the Medicare visits that check memory", [
+                "<p>The two Medicare.gov pages below describe Medicare Part B. They "
+                "do not say what a Medicare Advantage plan charges or whether it "
+                "needs a referral, so a parent in one of those plans should ask the "
+                "plan before booking. In Illinois, the state&rsquo;s Alzheimer&rsquo;s "
+                "Disease Plan describes the Senior Health Insurance Program as "
+                "&ldquo;a free counseling service that answers questions regarding "
+                "Medicare, Medicare supplemental insurance, Medicare advantage "
+                "plans&rdquo; and other coverage questions.</p>",
+                "<p><strong>The yearly &ldquo;Wellness&rdquo; visit.</strong> Part B "
+                "covers it once every 12 months, but Medicare.gov says: &ldquo;Your "
+                "first yearly &ldquo;Wellness&rdquo; visit can&rsquo;t take place within "
+                "12 months of your Part B enrollment or your &ldquo;Welcome to "
+                "Medicare&rdquo; preventive visit.&rdquo; During it the provider will "
+                "&ldquo;Perform a cognitive assessment to look for signs of dementia, "
+                "including Alzheimer&rsquo;s disease.&rdquo; On cost, Medicare.gov "
+                "says: &ldquo;You pay nothing if your provider accepts "
+                "assignment.&rdquo; Coinsurance and the Part B deductible may apply "
+                "to additional tests or services in the same visit that the "
+                "preventive benefit does not cover. The page also says: &ldquo;If "
+                "you have specific concerns about your health, you should schedule a "
+                "separate appointment to discuss those&rdquo;. Memory changes the "
+                "family has noticed are a specific concern, so ask for that "
+                "appointment rather than waiting for the yearly visit.</p>",
+                "<p><strong>The separate cognitive assessment visit.</strong> The "
+                "Wellness visit page says that if the provider thinks there may be "
+                "cognitive impairment, &ldquo;Medicare covers a separate visit to do "
+                "a more thorough review of your cognitive function and check for "
+                "conditions like dementia, depression, anxiety, or delirium.&rdquo; "
+                "Medicare.gov&rsquo;s page on that visit lists what the provider may "
+                "do, including: &ldquo;Create a care plan to help address and manage "
+                "your symptoms.&rdquo;, &ldquo;Help you develop or update your "
+                "advance care plan.&rdquo; and &ldquo;Refer you to a specialist, if "
+                "needed.&rdquo; On cost it says: &ldquo;After you meet the Part B "
+                "deductible, you pay 20% of the Medicare-approved amount.&rdquo; That "
+                "page sets out no waiting period after a parent joins Part B, and it "
+                "adds: &ldquo;Your provider might also give you a cognitive "
+                "assessment to look for signs of dementia when you go for other "
+                "visits, including your yearly preventive &ldquo;Wellness&rdquo; "
+                "visit.&rdquo;</p>",
+                "<p>You can go with your parent. The same page says: &ldquo;When you "
+                "have an assessment, you can bring someone with you (like a spouse, "
+                "friend, or caregiver) to help listen to information and answer "
+                "questions.&rdquo;</p>",
+                "<p>For a parent on Illinois Medicaid, the state&rsquo;s "
+                "Alzheimer&rsquo;s Disease Plan for 2026&ndash;2029 says: "
+                "&ldquo;Medicaid coverage for the Alzheimer&rsquo;s diagnosis and "
+                "care planning billing code CPT 99483 was also enacted legislatively "
+                "in 2023 (P.A. 103-0102).&rdquo; Ask the provider whether that "
+                "service is what they will bill.</p>",
+            ]),
+            ("Step two, if needed: a regional Alzheimer&rsquo;s centre", [
+                "<p>The Illinois Department of Public Health oversees three Regional "
+                "Alzheimer&rsquo;s Disease Assistance Centers, and says an ADA center "
+                "&ldquo;is considered the top tier of dementia care providing "
+                "diagnostic evaluation, treatment, referral and research.&rdquo; It "
+                "adds: &ldquo;ADA centers are staffed by a network of physicians, "
+                "medical specialists, social workers, educational specialists and "
+                "research scientists with expertise in dementia care and "
+                "research.&rdquo;</p>",
+                "<p>Two of the three are in Chicago. The state&rsquo;s "
+                "Alzheimer&rsquo;s Disease Plan for 2026&ndash;2029 lists the "
+                "Northwestern Alzheimer&rsquo;s Disease Assistance Center for Northern "
+                "Illinois at Northwestern University Feinberg School of Medicine, and "
+                "the Rush Alzheimer&rsquo;s Disease Center for Northern Illinois at "
+                "Rush University Medical Center, and says: &ldquo;Rush and "
+                "Northwestern serve the Chicago metropolitan area, which includes "
+                "Cook, DuPage, Grundy, Kane, Kankakee, Lake, McHenry, Kendall, and "
+                "Will counties.&rdquo; Evanston and the North Shore towns of Cook "
+                "County are in that area. The third centre, at the Southern Illinois "
+                "University School of Medicine in Springfield, serves the remaining "
+                "93 counties. The Department on Aging&rsquo;s page gives the two "
+                "Chicago centres slightly different names: the Northwestern Mesulam "
+                "Center for Cognitive Neurology and Alzheimer&rsquo;s Disease, and "
+                "the Rush Alzheimer&rsquo;s Disease Assistance Center for Northern "
+                "Illinois.</p>",
+                "<p>The plan says the Northwestern centre&rsquo;s clinic, the "
+                "Neurobehavior and Memory Clinic, was staffed in 2024 by "
+                "&ldquo;a multidisciplinary team of 6 behavioral neurologists, 6 "
+                "neuropsychologists, 2 neuropsychiatrists, 3 social workers, 1 social "
+                "work fellow, and 1 nurse.&rdquo; It names the Rush Memory Clinic as "
+                "the place where some patients in Rush&rsquo;s treatment trials "
+                "sought care. The state network also includes community-based "
+                "Primary Provider Sites that &ldquo;work directly with RADAC staff who "
+                "have the expertise to diagnose, treat, and make referrals for "
+                "patients with dementia symptoms, and to provide supportive services "
+                "to their families.&rdquo;</p>",
+                "<p>The state pages read for this guide do not give the "
+                "centres&rsquo; telephone numbers, say whether a referral is needed, "
+                "or say which insurance plans they accept. Ask your parent&rsquo;s "
+                "doctor about a referral, and ask the clinic and your parent&rsquo;s "
+                "plan about coverage before the visit. This guide does not compare "
+                "or recommend clinics.</p>",
+            ]),
+            ("What a diagnosis changes for the family", [
+                "<p><strong>Planning while your parent can take part.</strong> The "
+                "Department on Aging&rsquo;s point about early diagnosis is that it "
+                "can &ldquo;allow the individual to participate in the "
+                "decision-making process.&rdquo; Two decisions are easier to make "
+                "early: "
+                '<a href="/guides/illinois-advance-directive-power-of-attorney/">the '
+                "advance directive and power of attorney for health care</a>, and "
+                '<a href="/guides/illinois-power-of-attorney-for-property/">power of '
+                "attorney for property</a>.</p>",
+                "<p><strong>Support for the person and the carer.</strong> "
+                "Medicare.gov says the provider may &ldquo;Help you understand more "
+                "about community resources, like rehabilitation services, adult day "
+                "health programs, and support groups.&rdquo; It also says: "
+                "&ldquo;Some people living with dementia (and their unpaid caregivers) "
+                "may be able to get additional support through the Guiding an "
+                "Improved Dementia Experience (GUIDE) Model pilot program.&rdquo; "
+                '<a href="/guides/medicare-guide-model-dementia-care/">The guide to '
+                "Medicare&rsquo;s GUIDE dementia programme</a> explains who "
+                "qualifies.</p>",
+                "<p><strong>Where your parent lives.</strong> A diagnosis does not "
+                "by itself mean a move. If daily life at home is getting harder, "
+                '<a href="/guides/levels-of-senior-care-explained/">the levels of '
+                "senior care</a> explains what each setting provides, and "
+                '<a href="/guides/illinois-memory-care-assisted-living/">memory care '
+                "in Illinois assisted living</a> sets out what the state requires of "
+                "a setting that cares for people with dementia. If you are not sure "
+                'which fits, the free <a href="/">six-question assessment</a> on this '
+                "site walks through that question. It asks for no name, no email and "
+                "no phone number, and your answers never leave your device.</p>",
+            ]),
+            ("Whom to call in Illinois", [
+                "<p>The Illinois Department on Aging&rsquo;s Senior HelpLine is "
+                "1-800-252-8966 (711 TRS). For the family member doing the caring, "
+                "the Department says: &ldquo;AAAs can refer caregivers to other "
+                "programs after assessing the caregiver&rsquo;s needs using a tool "
+                "called TCARE.&rdquo; AAAs are the local Area Agencies on Aging. The "
+                "page says: &ldquo;These programs can include Savvy Caregiver&reg;, "
+                "Stress-Busting Program for Family Caregivers&trade;, support groups, "
+                "counseling services, and gap filling services.&rdquo; To learn more, "
+                "it says to contact your local Area Agency on Aging, which it lets "
+                "you find with a map tool.</p>",
+                "<p>For a break for the family carer, the Department says: "
+                "&ldquo;Respite services are intended to provide caregivers with "
+                "short-term relief; the length and locations may vary, but respite "
+                "may be provided for an afternoon, several days, at home or in a "
+                "facility-based setting.&rdquo; For respite in your area, it names "
+                "your local Area Agency on Aging and the Illinois Respite "
+                "Coalition.</p>",
+                "<p>The same page says the Department&rsquo;s Community Care Program "
+                "&ldquo;provides services to older adults who might otherwise need "
+                "nursing home care to help them remain in their own homes.&rdquo; "
+                "To learn more about it, the page says to find your local Care "
+                "Coordination Unit with the Department&rsquo;s map tool. That page "
+                "does not give the programme&rsquo;s eligibility rules; "
+                '<a href="/guides/illinois-community-care-program/">the guide to the '
+                "Community Care Program</a> sets them out.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -9183,7 +9392,7 @@ RELATED = {
     "illinois-memory-care-assisted-living": [
         "levels-of-senior-care-explained",
         "check-illinois-inspection-records",
-        "noticed-changes-in-parent-holiday-visit"],
+        "dementia-evaluation-parent-illinois"],
     "hospital-discharge-not-safe-to-go-home": [
         "parent-keeps-falling-at-home-illinois",
         "medicare-fast-appeal-hospital-rehab-discharge",
@@ -9191,7 +9400,7 @@ RELATED = {
     "noticed-changes-in-parent-holiday-visit": [
         "parent-keeps-falling-at-home-illinois",
         "moving-parent-to-illinois-from-another-state",
-        "illinois-elder-abuse-reporting"],
+        "dementia-evaluation-parent-illinois"],
     "home-care-or-assisted-living-illinois": [
         "assisted-living-cost-illinois",
         "illinois-community-care-program",
@@ -9212,6 +9421,10 @@ RELATED = {
         "illinois-nursing-home-resident-rights",
         "hospital-discharge-not-safe-to-go-home",
         "illinois-care-facility-complaint"],
+    "dementia-evaluation-parent-illinois": [
+        "illinois-memory-care-assisted-living",
+        "medicare-guide-model-dementia-care",
+        "noticed-changes-in-parent-holiday-visit"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -9714,6 +9927,12 @@ CARDS = {
         "The federal written-notice rule, who pays, and the readmission "
         "right, read off CMS's surveyor guidance and an Illinois HFS "
         "notice."),
+    "dementia-evaluation-parent-illinois": (
+        "Getting oriented",
+        "How do we get our parent evaluated for dementia?",
+        "The Medicare memory visits and their cost, why Illinois says to see "
+        "a provider first, and the regional Alzheimer's centres serving Cook "
+        "County."),
 }
 
 
