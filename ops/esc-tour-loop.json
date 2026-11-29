@@ -8159,10 +8159,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-11-29T18:43Z",
+  "utc": "2026-11-29T19:16Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-279 done, ACQ-280 done, ACQ-281 done, ACQ-282 done, ACQ-283 done",
-  "why": "Worked: built, reviewed, corrected, verified and batched the dementia evaluation guide (#110); stopped: no-worthwhile-work; resume: backlog discovery 19:25Z"
+  "picked": "ACQ-284 done, ACQ-285 done, ACQ-286 done, ACQ-287 done, ACQ-288 done, ACQ-289 done",
+  "why": "Worked: VA nursing home search title PR #111; new life-insurance-and-assisted-living guide on drafts (f252d9e, reader-reviewed, corrected, verified); 3 referrer proposals in ops/proposals/. stopped: no-worthwhile-work; resume: 30 Nov package cut 05:00Z"
  },
  "last_verified_action": "ACQ-288 done 2026-11-29T19:16Z: Independent reader agent checked every sentence changed in drafts f252d9e: C1 scope now matches the IDOI 'Before you decide to apply for a viatical settlement …",
  "last_stop": {
@@ -8244,7 +8244,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "Backlog discovery comes due 19:25Z and scout SC4 21:34Z; the draft-review sweep 21:58Z. The 30 Nov package (window 05:00-10:30Z) carries publish batch #110 with three guides (falls, bed hold, dementia evaluation). Waiting on Joseph: #104 (irs.gov host) for ACQ-212; ilga.gov unreadable holds ACQ-118 and ACQ-243.",
+ "next_discovery": "Next: 30 Nov 05:00Z package cut; the verified life-insurance guide (drafts f252d9e) qualifies for the next publish batch once the supervisor's two-new-pages-a-day limit allows; review PR #111 (VA nursing home title) for the package. Waiting on Joseph: #104 (irs.gov host) for ACQ-212.",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -8910,23 +8910,88 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSe18du6eWQ2mfTS4Az",
-   "utc": "2026-11-29T19:16Z",
-   "since_utc": "2026-11-29T18:56Z",
-   "productive_min": 15,
-   "deliverables": [
-    "pr:#111",
-    "guide:drafts 2e1a375",
-    "review_packet:ops/reviews/life-insurance-pay-for-assisted-living-illinois.md",
-    "correction:drafts f252d9e",
-    "email_draft:ops/proposals/",
-    "verification:ops/reviews/life-insurance-pay-for-assisted-living-illinois.md"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-11-29T16:47Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSe18du6eWQ2mfTS4Az",
+    "start_utc": "2026-11-29T18:56Z",
+    "end_utc": "2026-11-29T19:16Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: VA nursing home search title PR #111; new life-insurance-and-assisted-living guide on drafts (f252d9e, reader-reviewed, corrected, verified); 3 referrer proposals in ops/proposals/. stopped: no-worthwhile-work; resume: 30 Nov package cut 05:00Z",
+    "done": 6,
+    "changed": 9,
+    "tasks": "ACQ-284 done, ACQ-285 done, ACQ-286 done, ACQ-287 done, ACQ-288 done, ACQ-289 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-11-29T21:34Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.9,
+    "budget_used_hours_7d": 13.5,
+    "productive_min": 15,
+    "deliverables": [
+     "pr:#111",
+     "guide:drafts 2e1a375",
+     "review_packet:ops/reviews/life-insurance-pay-for-assisted-living-illinois.md",
+     "correction:drafts f252d9e",
+     "email_draft:ops/proposals/",
+     "verification:ops/reviews/life-insurance-pay-for-assisted-living-illinois.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "search: GSC read 25 Nov already recorded; VA nursing home title passed (#111); advance-directive titles explored 27 Nov; home health title already matches. needs: autocomplete 8 stems; life insurance built (ACQ-285); IL vs AL, moving checklist, Medicaid AL, CCRC (ilga.gov still unreadable, curl 000) rejected. channels: 11 emails 0 replies; R1 closed, R8 at cap; 3 professional/caregiver-group proposals written (class now at 3, no more before a reply). Supervisor rule 19:11Z: live pages today 3 of 3 (#107, #108, #111); new pages 0 until 30 Nov, so the verified life-insurance page waits for a batch after 30 Nov; Gmail drafts 2 of 2 today. Projects none due; frontier list empty; package cut don…",
+    "resume_when": "30 Nov 05:00Z package cut (life-insurance page qualifies for the next batch); SC4 21:34Z; operator ships drafts from 30 Nov 15:00Z; next Make Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 13,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 3,
+     "avenue_classes": [
+      "channels",
+      "needs",
+      "search"
+     ],
+     "tasks_added": 2,
+     "concluded": {
+      "utc": "2026-11-29T19:16Z",
+      "run": "cse_014eaiSe18du6eWQ2mfTS4Az",
+      "explorations": 3,
+      "avenue_classes": [
+       "channels",
+       "needs",
+       "search"
+      ],
+      "tasks_added": 2,
+      "skipped": null,
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScfySVfR6yY1CCczES",
     "start_utc": "2026-11-29T18:27Z",
@@ -11822,13 +11887,9 @@
    }
   ],
   "next": {
-   "written_utc": "2026-11-29T18:43Z",
-   "eligible_now": 0,
+   "written_utc": "2026-11-29T19:16Z",
+   "eligible_now": 1,
    "next_due": [
-    {
-     "utc": "2026-11-29T19:25Z",
-     "what": "backlog discovery"
-    },
     {
      "utc": "2026-11-29T21:34Z",
      "what": "SC4"
@@ -11848,6 +11909,10 @@
     {
      "utc": "2026-11-30T04:47Z",
      "what": "monitor"
+    },
+    {
+     "utc": "2026-11-30T05:00Z",
+     "what": "daily package cut"
     }
    ]
   },
@@ -13222,17 +13287,17 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after an empty conclusion discovery rests 12 hours, doubling to 96.",
    "last_conclusion": {
-    "utc": "2026-11-29T07:25Z",
-    "run": "cse_014eaiSd9TAq1vaX5CKy2E7D",
+    "utc": "2026-11-29T19:16Z",
+    "run": "cse_014eaiSe18du6eWQ2mfTS4Az",
     "explorations": 3,
     "avenue_classes": [
      "channels",
      "needs",
      "search"
     ],
-    "tasks_added": 0,
+    "tasks_added": 2,
     "skipped": null,
-    "rest_hours": 12
+    "rest_hours": 0
    }
   },
   "package": {
