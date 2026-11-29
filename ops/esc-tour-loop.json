@@ -209,21 +209,6 @@
    "not_before": "Data: HFS 2027 SLP room-and-board notice (last year issued 26 Nov) and the 2027 Extra Help cap on medicare.gov/medicare-savings-programs; neither posted on 28 Nov 2026. Same December window as ACQ-043."
   },
   {
-   "id": "ACQ-237",
-   "task": "Review illinois-power-of-attorney-for-property under the review rules",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "review:illinois-power-of-attorney-for-property",
-   "priority": 1,
-   "evidence": "build commit d609368 on drafts (ACQ-236, cse_014eaiSaqPvaqCTpPogL8jYA)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/illinois-power-of-attorney-for-property.md with its counts and verdict",
-   "status": "ready",
-   "found_utc": "2026-11-29T07:04Z"
-  },
-  {
    "id": "ACQ-238",
    "task": "Accuracy audit of the live guide check-illinois-inspection-records under the review rules (scope rule included), packet at ops/reviews/live/check-illinois-inspection-records.md; corrections, if any, into the rolling accuracy review pull request",
    "workstream": "technical",
@@ -244,6 +229,21 @@
    "not_before_utc": "2026-11-29T15:00Z",
    "waiting_for": "ilga.gov readable from the worker: on 29 Nov 2026 07:2xZ quotecheck could not read 9 of the 13 cited pages (all ilga.gov statute and rule pages; curl TLS refusal through the proxy, WebFetch HTTP 503 on four tried). The audit needs every source read today; retry after 15:00Z.",
    "note": "Readable today: Medicare Care Compare, IDPH nursing homes, IDPH quarterly reports, IDPH assisted living. Nothing audited yet; no packet written."
+  },
+  {
+   "id": "ACQ-239",
+   "task": "Apply the corrections C-1 to C-3 and recommended additions R-1 to R-3 from ops/reviews/illinois-power-of-attorney-for-property.md to the drafts page (not on main), one commit",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "improve:illinois-power-of-attorney-for-property",
+   "priority": 1,
+   "evidence": "review packet ACQ-237, verdict publish-ready after corrections, 29 Nov 2026",
+   "expected_tour_acquisition_value": "makes the new guide publishable for families arranging a parent's finances before a move",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one Correct commit on drafts under Build's checks; packet line 'Corrections applied'; verify task added",
+   "status": "ready",
+   "found_utc": "2026-11-29T07:09Z"
   }
  ],
  "completed": [
@@ -6962,6 +6962,30 @@
    },
    "done_utc": "2026-11-29T07:04Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-237",
+   "task": "Review illinois-power-of-attorney-for-property under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:illinois-power-of-attorney-for-property",
+   "priority": 1,
+   "evidence": "build commit d609368 on drafts (ACQ-236, cse_014eaiSaqPvaqCTpPogL8jYA)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/illinois-power-of-attorney-for-property.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-11-29T07:04Z",
+   "result": "Independent reader (fresh-context agent in cse_014eaiSaqPvaqCTpPogL8jYA) reviewed illinois-power-of-attorney-for-property at drafts d609368: quotecheck 25/25 plus 4 short terms FOUND, 5/5 pages readable, 11 internal links exist on main. Quotations checked 29, claims scope-checked 57, scope defects 2, corrections required 3: C-1 comma inside the closing quotation mark of the GAC FAQ sentence; C-2 the State services page links the 2011 form, not the 2015-based copy; C-3 the nursing-home responsible-party guide was offered for an assisted living residency agreement without saying its rules are for nursing homes. Recommended additions: agent's authority ends on separation or divorce for a spouse agent; the form revokes earlier property powers; paragraph 7 end date. Verdict: publish-ready after corrections.",
+   "verdicts": {
+    "illinois-power-of-attorney-for-property": "publish-ready after corrections"
+   },
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/illinois-power-of-attorney-for-property.md"
+   },
+   "done_utc": "2026-11-29T07:09Z"
   }
  ],
  "blocked": [],
@@ -6972,7 +6996,7 @@
   "picked": "ACQ-118 waiting_on_data; PJ07 step measure/waiting",
   "why": "Worked: PJ07 Edgewater Village draft em-1129a ready for operator; partnerships planned +0; publish-ready, site-health, search-console sweeps clean; ACQ-118 postponed (ilga.gov unreadable). stopped: no-worthwhile-work; resume: backlog discovery 06:49Z"
  },
- "last_verified_action": "ACQ-236 done 2026-11-29T07:04Z: Built and pushed guide illinois-power-of-attorney-for-property on drafts (d609368): what Illinois's statutory short form power of attorney for property lets an…",
+ "last_verified_action": "ACQ-237 done 2026-11-29T07:09Z: Independent reader (fresh-context agent in cse_014eaiSaqPvaqCTpPogL8jYA) reviewed illinois-power-of-attorney-for-property at drafts d609368: quotecheck 25/25 p…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -7718,11 +7742,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaqPvaqCTpPogL8jYA",
-   "utc": "2026-11-29T07:08Z",
+   "utc": "2026-11-29T07:09Z",
    "since_utc": "2026-11-29T06:57Z",
    "productive_min": 9,
    "deliverables": [
-    "guide:drafts d609368"
+    "guide:drafts d609368",
+    "review_packet:ops/reviews/illinois-power-of-attorney-for-property.md"
    ]
   },
   "monitor": {
