@@ -239,8 +239,11 @@
    "executor": "worker (research and preparation only)",
    "done_when": "packet at ops/reviews/live/check-illinois-inspection-records.md ending 'Verdict: holds' or listing each correction with its source sentence; any correction committed on the accuracy branch with a verify-live task",
    "score": 3.0,
-   "status": "ready",
-   "found_utc": "2026-11-29T07:07Z"
+   "status": "waiting_on_data",
+   "found_utc": "2026-11-29T07:07Z",
+   "not_before_utc": "2026-11-29T15:00Z",
+   "waiting_for": "ilga.gov readable from the worker: on 29 Nov 2026 07:2xZ quotecheck could not read 9 of the 13 cited pages (all ilga.gov statute and rule pages; curl TLS refusal through the proxy, WebFetch HTTP 503 on four tried). The audit needs every source read today; retry after 15:00Z.",
+   "note": "Readable today: Medicare Care Compare, IDPH nursing homes, IDPH quarterly reports, IDPH assisted living. Nothing audited yet; no packet written."
   }
  ],
  "completed": [
@@ -7720,7 +7723,11 @@
    "productive_min": 8,
    "deliverables": [
     "guide:drafts d609368"
-   ]
+   ],
+   "current": {
+    "what": "ACQ-238",
+    "since_utc": "2026-11-29T07:07Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-11-29T05:15Z"
