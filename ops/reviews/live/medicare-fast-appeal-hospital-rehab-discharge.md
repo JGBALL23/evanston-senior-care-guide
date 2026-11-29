@@ -46,3 +46,16 @@ Reader: agent in cse_014eaiScmZ3tFCUaHmUKKC9k
 Reader: agent in cse_014eaiScmZ3tFCUaHmUKKC9k
 
 Corrections applied: claude/fast-appeal-observation 5b40217, 2026-11-29, cse_014eaiScmZ3tFCUaHmUKKC9k (the reader's sentence on Original Medicare pages; good-cause explanation)
+
+## Reader check 2026-11-29 (commit 5b40217)
+
+Independent reader, commit 5b40217 on claude/fast-appeal-observation, clone at /tmp/reader-medicare-fast-appeal-hospital-rehab-discharge-w. quotecheck: 33 quotations, 33 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 4 cited pages, 0 unreadable. The one short term not found ("no longer improving") is in the unchanged related-guide blurb. The commit changes one paragraph's closing text only, with no links added or removed. The cited page /appeals/original-medicare/denial-part-a-hospital-status was fetched today (200) and read in full. Its breadcrumb is "Appeals in Original Medicare", and it has no "Advantage", "health plan" or "your plan".
+
+- "...its page says any new request must be filed immediately and must explain the good cause." Source, under "Late Filing Requests" (retrospective appeal, eligible stays 1 Jan 2009 to 13 Feb 2025, Original Medicare page): "If you submit a request for a retrospective appeal, you must include information to explain good cause for filing late. Requests received without a good-cause explanation will be denied ... Any new requests for a retrospective appeal must be filed immediately." Same scope.
+- "This too is on Medicare.gov's Original Medicare appeals pages, which do not say whether it is open to someone who was in a Medicare Advantage or other Medicare health plan; if your parent was, ask the plan." Source: the same page, breadcrumb "Home > Providers & services > Claims, appeals, and complaints > Filing an appeal > Appeals in Original Medicare > Appealing a change in status during a hospital stay". A full-text search finds no Medicare Advantage or health-plan wording. Same scope: the sentence is the reader's required correction, word for word, and it closes the payer scope defect.
+- Recommended addition 2, remainder (not a defect; still open as Improve). The route to file is the "Request Form for Retrospective Appeal of Medicare Part A Coverage", or a written appeal to Q2 Administrators, CMS 4204-F Appeals, 300 Arbor Lake Drive, Suite 1350, Columbia, SC 29223-4582. The page also says "Requests filed after May 15, 2026 will experience significant processing delays." Source: same page, under "How do I file a retrospective appeal with good cause for filing late?" and "Late Filing Requests".
+Reader: agent in cse_014eaiScmZ3tFCUaHmUKKC9k
+Quotations checked: 33 (0 in changed text). Claims scope-checked: 2. Scope defects: 0. Corrections required: 0.
+Corrections verified
+
+Reader: agent in cse_014eaiScmZ3tFCUaHmUKKC9k

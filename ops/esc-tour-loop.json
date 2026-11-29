@@ -262,36 +262,6 @@
    "lane": "partnerships",
    "status": "ready",
    "found_utc": "2026-11-29T15:45Z"
-  },
-  {
-   "id": "ACQ-249",
-   "task": "Improve the live guide medicare-fast-appeal-hospital-rehab-discharge: in 'A different problem: inpatient changed to observation', say whom to contact and for which stays, read off Medicare.gov 'Appeal when a hospital changes your status' (Original Medicare; stays on or after 14 Feb 2025: follow the Medicare Change of Status Notice CMS-10868, or contact the BFCC-QIO if the notice cannot be found) and 'Fast appeals'. Small review PR against main from claude/<name>, two readers.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "improve:fast-appeal-observation-contact",
-   "priority": 2,
-   "evidence": "Independent reader check of nursing-homes-evanston 790d614, 29 Nov 2026 (ops/reviews/nursing-homes-evanston.md): the linked guide's observation section names no contact and no date scope; Medicare.gov pages read 200 that day.",
-   "expected_tour_acquisition_value": "Families at a hospital discharge (decision stage) get the right next step; the guide gets 44+ impressions a month for Medicare home health and SNF queries.",
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR open with the sourced sentence(s), every suite passing, reader-verified",
-   "status": "ready",
-   "found_utc": "2026-11-29T15:47Z"
-  },
-  {
-   "id": "ACQ-254",
-   "task": "Verify the improvement to medicare-fast-appeal-hospital-rehab-discharge (5b40217)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:medicare-fast-appeal-hospital-rehab-discharge:5b40217",
-   "priority": 1,
-   "evidence": "Commit 5b40217 on claude/fast-appeal-observation (ACQ-249)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-11-29T16:06Z"
   }
  ],
  "completed": [
@@ -7308,6 +7278,50 @@
    },
    "done_utc": "2026-11-29T16:06Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-254",
+   "task": "Verify the improvement to medicare-fast-appeal-hospital-rehab-discharge (5b40217)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:medicare-fast-appeal-hospital-rehab-discharge:5b40217",
+   "priority": 1,
+   "evidence": "Commit 5b40217 on claude/fast-appeal-observation (ACQ-249)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-11-29T16:06Z",
+   "result": "Independent reader agent checked 5b40217: both changed sentences match Medicare.gov's Original Medicare page (Late Filing Requests; breadcrumb Appeals in Original Medicare, no plan wording); 33/33 quotations; 'Corrections verified'. Review PR #107 opened. Optional addition left unapplied: the retrospective filing route (form, Q2 Administrators address, delays after 15 May 2026) for a window that has closed.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#107"
+   },
+   "done_utc": "2026-11-29T16:07Z",
+   "minutes": 1
+  },
+  {
+   "id": "ACQ-249",
+   "task": "Improve the live guide medicare-fast-appeal-hospital-rehab-discharge: in 'A different problem: inpatient changed to observation', say whom to contact and for which stays, read off Medicare.gov 'Appeal when a hospital changes your status' (Original Medicare; stays on or after 14 Feb 2025: follow the Medicare Change of Status Notice CMS-10868, or contact the BFCC-QIO if the notice cannot be found) and 'Fast appeals'. Small review PR against main from claude/<name>, two readers.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "improve:fast-appeal-observation-contact",
+   "priority": 2,
+   "evidence": "Independent reader check of nursing-homes-evanston 790d614, 29 Nov 2026 (ops/reviews/nursing-homes-evanston.md): the linked guide's observation section names no contact and no date scope; Medicare.gov pages read 200 that day.",
+   "expected_tour_acquisition_value": "Families at a hospital discharge (decision stage) get the right next step; the guide gets 44+ impressions a month for Medicare home health and SNF queries.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR open with the sourced sentence(s), every suite passing, reader-verified",
+   "status": "done",
+   "found_utc": "2026-11-29T15:47Z",
+   "result": "Improved the live guide medicare-fast-appeal-hospital-rehab-discharge (observation section) on claude/fast-appeal-observation from Medicare.gov's Original Medicare appeal pages read 29 Nov 2026: fast appeal for stays on or after 14 Feb 2025, CMS-10868, BFCC-QIO, ~2-day decision, outcomes, closed retrospective appeal with its conditions, plan members told to ask their plan. Three independent reader rounds (0f2e16c reopened 2, 83ea6a3 reopened 1, 5b40217 verified). Library date rule kept the index unchanged. Review PR #107.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#107"
+   },
+   "done_utc": "2026-11-29T16:07Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -7318,7 +7332,7 @@
   "picked": "ACQ-238 waiting_on_data (postponement 2, to 30 Nov 15:00Z); PJ03 project step waiting; ACQ-212 still waiting_on_owner (#104 open)",
   "why": "Worked: ACQ-238 audit postponed (ilga.gov still unreadable), PJ03 waiting for operator's first calendar slot; stopped: no-worthwhile-work; resume: SC5 scout 16:00Z, monitor 17:15Z"
  },
- "last_verified_action": "ACQ-253 done 2026-11-29T16:06Z: Independent reader agent checked 83ea6a3: the two earlier scope defects are fixed, outcomes faithful, 33/33 quotations; reopened one new scope defect (retrospe…",
+ "last_verified_action": "ACQ-249 done 2026-11-29T16:07Z: Improved the live guide medicare-fast-appeal-hospital-rehab-discharge (observation section) on claude/fast-appeal-observation from Medicare.gov's Original Medi…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -8064,9 +8078,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScmZ3tFCUaHmUKKC9k",
-   "utc": "2026-11-29T16:06Z",
+   "utc": "2026-11-29T16:07Z",
    "since_utc": "2026-11-29T15:27Z",
-   "productive_min": 20,
+   "productive_min": 21,
    "deliverables": [
     "review_packet:ops/reviews/nursing-homes-evanston.md",
     "verification:ops/reviews/nursing-homes-evanston.md",
@@ -8076,12 +8090,10 @@
     "verification:ops/reviews/evanston-who-to-call.md",
     "publish_pr:#106",
     "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
-    "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md"
-   ],
-   "current": {
-    "what": "ACQ-254",
-    "since_utc": "2026-11-29T16:06Z"
-   }
+    "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
+    "pr:#107",
+    "pr:#107"
+   ]
   },
   "monitor": {
    "last_utc": "2026-11-29T05:15Z"
@@ -10920,8 +10932,10 @@
     "outcome": "pages that load, get crawled and keep visitors",
     "owner_wip_limit": 2,
     "plan_cooldown_hours": 72,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     107
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-02T10:04Z",
     "last_planned_utc": "2026-11-29T10:04Z",
     "last_plan_result": "Checked 29 Nov 2026 on a clone of main f6ef68e (package #102, merged 09:44 UTC): node test.js 768/768 passed; node check-guides.js 3797 passed, 0 failed; check-mobile-nav.py reports the portable suites only. Live sitemap: 49 URLs, every one HTTP 200. check-citations.sh: 173 citations, 15 'dead', al…"
