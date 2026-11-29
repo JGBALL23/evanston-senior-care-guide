@@ -7539,10 +7539,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-11-29T16:48Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-243 waiting_on_data (ilga.gov unreadable); ACQ-244..ACQ-259 done; ACQ-260 dropped",
-  "why": "Worked: 3 new Evanston guides (#105 nursing homes and rehab, #106 who to call, #109 respite) and 2 live-guide fixes (#107, #108), all reader-verified; 31-org referrer list; 1 operator email draft; monitor clean, 0 tour requests"
+  "utc": "2026-11-29T16:52Z",
+  "event": "Make controller: completion of cse_014eaiScmZ3tFCUaHmUKKC9k",
+  "picked": "ACQ-261 done, ACQ-262 waiting_on_data, ACQ-263 waiting_on_data",
+  "why": "Worked: SC5 recheck reopened C1/C2 (measure from 12 Dec), cleared 3 held operator drafts (pages live); stopped: no-worthwhile-work; resume: publish-ready sweep 18:13Z"
  },
  "last_verified_action": "ACQ-261 done 2026-11-29T16:50Z: SC5 Recheck run 29 Nov 2026 against PR states (GitHub API), ops/live.json and live pages. Reopened C1 (PR #86 checklist tour line merged and live 28 Nov) and C…",
  "last_stop": {
@@ -7624,7 +7624,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "Next due: sweep angle publish-ready 18:13Z, backlog discovery 19:25Z, package cut 30 Nov 05:00Z (worker PRs #105, #106, #109 stacked guides; #107, #108 live-guide fixes; all reader-verified and clean). ACQ-243 (Life Plan guide) waits on ilga.gov being readable; recheck 30 Nov 15:00Z. Waiting on Joseph: #104 merge (irs.gov host) for ACQ-212.",
+ "next_discovery": "Next due: sweep angle publish-ready 18:13Z, asset-gaps and planner 19:08Z, backlog discovery 19:25Z, package cut 30 Nov 05:00Z (#105-#109). ACQ-243 Life Plan guide: IDPH program page readable, ilga.gov still blocked; recheck 30 Nov 15:00Z. ACQ-262/263 measure the #86 and #79/#84 tour-path changes from 12 Dec. Operator drafts em-1128a/b/c now cleared (pages live). Waiting on Joseph: #104 merge (irs.gov) for ACQ-212.",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -8290,18 +8290,65 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdP5Dz1VMn4Ho5oh9d",
-   "utc": "2026-11-29T16:52Z",
-   "since_utc": "2026-11-29T16:48Z",
-   "productive_min": 0,
-   "deliverables": [
-    "map_item:C1, C2, S5, S6, S2, R1"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-11-29T16:47Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdP5Dz1VMn4Ho5oh9d",
+    "start_utc": "2026-11-29T16:48Z",
+    "end_utc": "2026-11-29T16:52Z",
+    "launch": "completion of cse_014eaiScmZ3tFCUaHmUKKC9k",
+    "outcome": "Worked: SC5 recheck reopened C1/C2 (measure from 12 Dec), cleared 3 held operator drafts (pages live); stopped: no-worthwhile-work; resume: publish-ready sweep 18:13Z",
+    "done": 1,
+    "changed": 4,
+    "tasks": "ACQ-261 done, ACQ-262 waiting_on_data, ACQ-263 waiting_on_data",
+    "next": "no",
+    "wake_minutes": 51,
+    "next_due_utc": "2026-11-29T18:13Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.7,
+    "budget_used_hours_7d": 12.3,
+    "productive_min": 0,
+    "deliverables": [
+     "map_item:C1, C2, S5, S6, S2, R1"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "SC5 recheck done (6 items changed). TOURS FIRST examined: (a) independent living vs assisted living (autocomplete 29 Nov) = duplicate of live independent-living-evanston section 'How it differs from assisted living'; when-is-it-time = covered by holiday-visit, levels and home-care-or-assisted-living guides; senior apartments/housing Evanston = independent-living-evanston and #108; (b) Life Plan contracts ACQ-243: IDPH program page readable but refund-notice, escrow and GAO/SSA claims need ilga.gov (TLS blocked) or hosts not on main, FAQ 500, so not built (note added); (c) Facebook slot PJ03: no operator facebook_post due within 48h, P-1203-OEP and P-EV-WTC already prepared; partnerships R8 …",
+    "resume_when": "sweep angle publish-ready 18:13Z; planner and asset-gaps 19:08Z; backlog discovery 19:25Z; package cut 30 Nov 05:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 20,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScmZ3tFCUaHmUKKC9k",
     "start_utc": "2026-11-29T15:27Z",
@@ -11023,8 +11070,8 @@
    }
   ],
   "next": {
-   "written_utc": "2026-11-29T16:48Z",
-   "eligible_now": 1,
+   "written_utc": "2026-11-29T16:52Z",
+   "eligible_now": 0,
    "next_due": [
     {
      "utc": "2026-11-29T18:13Z",
