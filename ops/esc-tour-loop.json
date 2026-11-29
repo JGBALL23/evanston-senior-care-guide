@@ -7640,16 +7640,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScmMPc2UEoDUfoat8T",
-   "utc": "2026-11-29T06:13Z",
+   "utc": "2026-11-29T06:15Z",
    "since_utc": "2026-11-29T06:12Z",
-   "productive_min": 1,
+   "productive_min": 5,
    "deliverables": [
     "project:PJ07 measure"
-   ],
-   "current": {
-    "what": "plan:partnerships",
-    "since_utc": "2026-11-29T06:13Z"
-   }
+   ]
   },
   "monitor": {
    "last_utc": "2026-11-29T05:15Z"
@@ -10419,9 +10415,9 @@
     "evidence": "ops/reviews/ packets; open pull requests; the asset on drafts and its absence from main.",
     "output": "One publish-batch task for this session (key publish-batch:<YYYYMMDD>-<n>) covering all of them: procedure step 7, Publish package.",
     "why": "Publishing is the step that turns drafts into visitors.",
-    "last_checked_utc": "2026-11-28T18:18Z",
-    "next_check_utc": "2026-11-29T06:18Z",
-    "last_result": "28 Nov 18:20Z: same evidence as plan:publish this session: every qualifying drafts page (13) is in open batch #90 (effa23b) and unchanged on drafts since port except the port-time title/desc shortening; #90 and #91 mergeable_state clean. No batch task needed.",
+    "last_checked_utc": "2026-11-29T06:13Z",
+    "next_check_utc": "2026-11-29T18:13Z",
+    "last_result": "29 Nov: 14 review packets read; 13 slugs already on main, medicare-guide-model-dementia-care is in open batch #101 (clean, inside package #102 cut 05:25Z today). Drafts last changed 28 Nov 18:42Z (b003d89), before the batch port; no packet changed since the cut. No batch task needed.",
     "last_added": 0
    },
    {
@@ -10554,9 +10550,9 @@
     "evidence": "A crawl of the live sitemap; check-guides.js, test.js and the checklist PDF test on a clone of main.",
     "output": "A review PR for a real defect on a page visitors reach, or a clean verdict.",
     "why": "Broken pages lose visitors and rankings.",
-    "last_checked_utc": "2026-11-26T06:34Z",
-    "next_check_utc": "2026-11-29T06:34Z",
-    "last_result": "Covered by this session's technical planning crawl (26 Nov): 36 live URLs 200, internal links all resolve, main's suites pass; only bot-blocked third-party pages (403) and ilga.gov (unreachable here). Clean.",
+    "last_checked_utc": "2026-11-29T06:15Z",
+    "next_check_utc": "2026-12-02T06:15Z",
+    "last_result": "29 Nov: live sitemap 49 URLs all HTTP 200; home-page checklist PDF 200; on main (86b8b6a line): test.js 768/768, check-guides.js 3655/3655, test_paying_nav 344/344, five tools/test_*.mjs and two test_*.py pass, direct_inquiry_consistency 29/29, rebuild leaves git status clean; check-mobile-nav.py n…",
     "last_added": 0
    },
    {
@@ -10591,6 +10587,8 @@
    }
   ],
   "sweep_log": [
+   "2026-11-29T06:15Z site-health +0: 29 Nov: live sitemap 49 URLs all HTTP 200; home-page checklist PDF 200; on main (86b8b6a line): test.js 768/768, check-guides.js 3655/3655, test_paying_nav 344…",
+   "2026-11-29T06:13Z publish-ready +0: 29 Nov: 14 review packets read; 13 slugs already on main, medicare-guide-model-dementia-care is in open batch #101 (clean, inside package #102 cut 05:25Z today…",
    "2026-11-29T05:24Z search-presence +0: Checked 29 Nov 2026 in the research web-search index (not Google): \"assisted living cost evanston il\", \"respite care evanston il for elderly parent\", \"nursing …",
    "2026-11-28T19:28Z asset-gaps +0: Same evidence as the build plan pass just made in this session. 28 Nov 2026 pass: evidence the lane names, read in this session. Search Console: the newest rea…",
    "2026-11-28T18:18Z publish-ready +0: 28 Nov 18:20Z: same evidence as plan:publish this session: every qualifying drafts page (13) is in open batch #90 (effa23b) and unchanged on drafts since port …",
