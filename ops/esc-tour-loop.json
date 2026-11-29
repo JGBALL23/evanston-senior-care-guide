@@ -291,19 +291,19 @@
    "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
   },
   {
-   "id": "ACQ-286",
-   "task": "Review life-insurance-pay-for-assisted-living-illinois under the review rules",
+   "id": "ACQ-288",
+   "task": "Verify the corrections to life-insurance-pay-for-assisted-living-illinois",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:life-insurance-pay-for-assisted-living-illinois",
+   "key": "verify:life-insurance-pay-for-assisted-living-illinois:f252d9e",
    "priority": 1,
-   "evidence": "build commit drafts 2e1a375 (ACQ-285, cse_014eaiSe18du6eWQ2mfTS4Az)",
+   "evidence": "correction commit drafts f252d9e (ACQ-287)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/life-insurance-pay-for-assisted-living-illinois.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-11-29T19:10Z"
+   "found_utc": "2026-11-29T19:14Z"
   }
  ],
  "completed": [
@@ -8073,6 +8073,52 @@
    },
    "done_utc": "2026-11-29T19:10Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-286",
+   "task": "Review life-insurance-pay-for-assisted-living-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:life-insurance-pay-for-assisted-living-illinois",
+   "priority": 1,
+   "evidence": "build commit drafts 2e1a375 (ACQ-285, cse_014eaiSe18du6eWQ2mfTS4Az)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/life-insurance-pay-for-assisted-living-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-11-29T19:10Z",
+   "result": "Independent reader agent reviewed drafts 2e1a375: 15 quotations all found, 32 claims scope-checked, 2 scope defects (advice for viatical/ADB presented as applying to loans and surrender; tax-advice sentence), 1 wording fix (comma inside a quotation), 4 recommended additions. Verdict: publish-ready after corrections. Packet ops/reviews/life-insurance-pay-for-assisted-living-illinois.md.",
+   "verdicts": [
+    "publish-ready after corrections"
+   ],
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/life-insurance-pay-for-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-11-29T19:13Z"
+  },
+  {
+   "id": "ACQ-287",
+   "task": "Apply corrections C1 and C3 and recommended additions A1-A4 from ops/reviews/life-insurance-pay-for-assisted-living-illinois.md to the drafts page",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "improve:life-insurance-pay-for-assisted-living-illinois",
+   "priority": 1,
+   "evidence": "review packet of 29 Nov 2026 (ACQ-286)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one Correct commit on drafts with the five checks, packet line 'Corrections applied', verify task added",
+   "status": "done",
+   "found_utc": "2026-11-29T19:13Z",
+   "result": "Applied C1 (viatical/ADB advice limited to those two routes; loans and surrender referred to the insurer in writing), C3 (comma moved outside the ABE quotation) and additions A1 (contact the Department before a viatical within two years of issue), A2 (decide effect on Medicaid and SSI), A3 (many special rules about cash-value policies), A4 (ADB: contact the insurer and what to prove) as drafts f252d9e. Checks: test.js 669/669, check-guides 3266/0, citations 148 resolve, quotecheck 18/18 found. Verify task added.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "drafts f252d9e"
+   },
+   "done_utc": "2026-11-29T19:14Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -8083,7 +8129,7 @@
   "picked": "ACQ-279 done, ACQ-280 done, ACQ-281 done, ACQ-282 done, ACQ-283 done",
   "why": "Worked: built, reviewed, corrected, verified and batched the dementia evaluation guide (#110); stopped: no-worthwhile-work; resume: backlog discovery 19:25Z"
  },
- "last_verified_action": "ACQ-285 done 2026-11-29T19:10Z: Built /guides/life-insurance-pay-for-assisted-living-illinois/ on drafts 2e1a375 for 'life insurance to pay for assisted living' (autocomplete 29 Nov, 9 sugges…",
+ "last_verified_action": "ACQ-287 done 2026-11-29T19:14Z: Applied C1 (viatical/ADB advice limited to those two routes; loans and surrender referred to the insurer in writing), C3 (comma moved outside the ABE quotation…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -8830,16 +8876,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe18du6eWQ2mfTS4Az",
-   "utc": "2026-11-29T19:10Z",
+   "utc": "2026-11-29T19:14Z",
    "since_utc": "2026-11-29T18:56Z",
-   "productive_min": 13,
+   "productive_min": 15,
    "deliverables": [
     "pr:#111",
-    "guide:drafts 2e1a375"
+    "guide:drafts 2e1a375",
+    "review_packet:ops/reviews/life-insurance-pay-for-assisted-living-illinois.md",
+    "correction:drafts f252d9e"
    ],
    "current": {
-    "what": "ACQ-286",
-    "since_utc": "2026-11-29T19:10Z"
+    "what": "ACQ-288",
+    "since_utc": "2026-11-29T19:14Z"
    }
   },
   "monitor": {
@@ -11869,7 +11917,7 @@
      106,
      109
     ],
-    "owner_open": 3,
+    "owner_open": 4,
     "cooldown_until_utc": "2026-11-30T06:43Z",
     "last_planned_utc": "2026-11-29T18:43Z",
     "last_plan_result": "Read 29 Nov 2026: Google autocomplete for 'reverse mortgage assisted living', 'when is it time for assisted living', 'moving parent to senior living', 'assisted living assessment', 'assisted living vs memory care', 'continuing care retirement community illinois', 'senior apartments evanston', 'inde…",
@@ -12435,6 +12483,16 @@
    "exhausted_until_utc": "",
    "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-11-29T19:11Z",
+     "run": "cse_014eaiSe18du6eWQ2mfTS4Az",
+     "key": "channels-life-insurance-guide-listing-targets",
+     "avenue": "channels",
+     "lane": null,
+     "candidates": 3,
+     "added": 0,
+     "result": "Read 29 Nov 2026: cloud.json outreach_watch and scoreboard totals (11 referral emails sent, 0 organisation replies, 0 placements; inbox check 29 Nov found none), growth.json ready list (4 email drafts and 2 posts already waiting for the operator, 30 Nov-3 Dec) and map items R1, R8, R10, R11, R12, D8. Question: does th…"
+    },
     {
      "utc": "2026-11-29T19:06Z",
      "run": "cse_014eaiSe18du6eWQ2mfTS4Az",
