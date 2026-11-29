@@ -7641,7 +7641,11 @@
   "lock": {
    "holder": "cse_014eaiSaqPvaqCTpPogL8jYA",
    "utc": "2026-11-29T06:57Z",
-   "since_utc": "2026-11-29T06:57Z"
+   "since_utc": "2026-11-29T06:57Z",
+   "current": {
+    "what": "plan:distribution",
+    "since_utc": "2026-11-29T06:57Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-11-29T05:15Z"
@@ -10265,9 +10269,9 @@
     "plan_cooldown_hours": 48,
     "open_prs": [],
     "owner_open": 0,
-    "cooldown_until_utc": "2026-11-29T07:06Z",
-    "last_planned_utc": "2026-11-27T07:06Z",
-    "last_plan_result": "F05 answered: operator writes its own posts; cap frees 29 Nov 15:08Z; no pending facebook_post action for step 8b; D1 set to watch. Nothing passes."
+    "cooldown_until_utc": "2026-12-01T06:57Z",
+    "last_planned_utc": "2026-11-29T06:57Z",
+    "last_plan_result": "Distribution lane, 29 Nov 2026: read opportunity_map D1-D15 and channel_yield, ops/state.json (operator last run 29 Nov; actions list, posting_cap, next_actions) and growth.json ready. No new post shipped since F-1126-01 (fb-nsh-1126), so no new measured result since the 27 Nov pass. Candidates: (1…"
    },
    {
     "id": "partnerships",
@@ -10396,6 +10400,7 @@
    }
   ],
   "log": [
+   "2026-11-29T06:57Z distribution +0: Distribution lane, 29 Nov 2026: read opportunity_map D1-D15 and channel_yield, ops/state.json (operator last run 29 Nov; actions list, posting_cap, next_action…",
    "2026-11-29T06:13Z partnerships +0: 29 Nov 2026: read the opportunity map for referral_partnerships items with an ACT verdict and channel_yield. The only unhandled ACT (R12, Edgewater Village Chi…",
    "2026-11-29T05:26Z search +0: Second look, 29 Nov 2026, same Make Search Console read of 25 Nov, at the pages the first pass left: advance directive guide (26 impressions; 'illinois advance…",
    "2026-11-29T05:19Z search +1: Search lane, 29 Nov 2026: crawl of the 49 live sitemap URLs (all 200, one h1 each, canonicals right, structured data on every guide) and the Make Search Consol…",
@@ -10434,8 +10439,7 @@
    "2026-11-25T01:04Z publish +1: Read ops/reviews/ (7 packets with counts lines): 3 publish-ready, 4 publish-ready after corrections now verified (ACQ-064..067). One batch task passed the gate…",
    "2026-11-24T18:40Z build +0: Same evidence pass as sweep asset-gaps at 18:37Z: 39 guide slugs on main+drafts, DEMAND Open/Done, no new Search Console read, measured channel results (Facebo…",
    "2026-11-24T06:40Z demand +0: Second pass 24 Nov: DEMAND.md Open holds 2 topics added this session (3496888); no further question with dated public evidence that no guide or DEMAND entry co…",
-   "2026-11-24T06:40Z build +0: Third pass 24 Nov: hospice while living in a facility already covered (medicare-hospice-benefit-explained); hospital-to-rehab facility choice still lacks a dat…",
-   "2026-11-24T06:37Z build +1: Second pass 24 Nov: parent refusing a needed move (4 caregiver-forum questions 2012-2023, one Illinois-specific) with gac.illinois.gov guardianship sources; no…"
+   "2026-11-24T06:40Z build +0: Third pass 24 Nov: hospice while living in a facility already covered (medicare-hospice-benefit-explained); hospital-to-rehab facility choice still lacks a dat…"
   ],
   "budget_hours_per_day": 8,
   "budget_hours_per_week": 40,
