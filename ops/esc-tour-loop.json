@@ -279,19 +279,19 @@
    "found_utc": "2026-11-29T15:47Z"
   },
   {
-   "id": "ACQ-252",
-   "task": "Verify the improvement to medicare-fast-appeal-hospital-rehab-discharge (0f2e16c)",
+   "id": "ACQ-253",
+   "task": "Verify the improvement to medicare-fast-appeal-hospital-rehab-discharge (83ea6a3)",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:medicare-fast-appeal-hospital-rehab-discharge:0f2e16c",
+   "key": "verify-live:medicare-fast-appeal-hospital-rehab-discharge:83ea6a3",
    "priority": 1,
-   "evidence": "Commit 0f2e16c on claude/fast-appeal-observation (ACQ-249)",
+   "evidence": "Commit 83ea6a3 on claude/fast-appeal-observation (ACQ-249)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-11-29T15:59Z"
+   "found_utc": "2026-11-29T16:03Z"
   }
  ],
  "completed": [
@@ -7264,6 +7264,28 @@
     "ref": "#106"
    },
    "done_utc": "2026-11-29T15:56Z"
+  },
+  {
+   "id": "ACQ-252",
+   "task": "Verify the improvement to medicare-fast-appeal-hospital-rehab-discharge (0f2e16c)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:medicare-fast-appeal-hospital-rehab-discharge:0f2e16c",
+   "priority": 1,
+   "evidence": "Commit 0f2e16c on claude/fast-appeal-observation (ACQ-249)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-11-29T15:59Z",
+   "result": "Independent reader agent checked 0f2e16c: wording right (33/33 quotations, 4/4 pages), figures right; reopened two scope defects (observation fast appeal from an Original Medicare page without saying so or what plan members do; retrospective appeal without its eligibility conditions). Both corrected in 83ea6a3 with the reader's wording, plus the appeal-outcome addition; verify of 83ea6a3 queued.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md"
+   },
+   "done_utc": "2026-11-29T16:03Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -7274,7 +7296,7 @@
   "picked": "ACQ-238 waiting_on_data (postponement 2, to 30 Nov 15:00Z); PJ03 project step waiting; ACQ-212 still waiting_on_owner (#104 open)",
   "why": "Worked: ACQ-238 audit postponed (ilga.gov still unreadable), PJ03 waiting for operator's first calendar slot; stopped: no-worthwhile-work; resume: SC5 scout 16:00Z, monitor 17:15Z"
  },
- "last_verified_action": "ACQ-247 done 2026-11-29T15:56Z: Built /guides/evanston-who-to-call/ ('Who to call in Evanston when an older parent needs help') on claude/evanston-who-to-call, stacked on #105: six situations…",
+ "last_verified_action": "ACQ-252 done 2026-11-29T16:03Z: Independent reader agent checked 0f2e16c: wording right (33/33 quotations, 4/4 pages), figures right; reopened two scope defects (observation fast appeal from …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -8020,9 +8042,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScmZ3tFCUaHmUKKC9k",
-   "utc": "2026-11-29T15:59Z",
+   "utc": "2026-11-29T16:03Z",
    "since_utc": "2026-11-29T15:27Z",
-   "productive_min": 13,
+   "productive_min": 17,
    "deliverables": [
     "review_packet:ops/reviews/nursing-homes-evanston.md",
     "verification:ops/reviews/nursing-homes-evanston.md",
@@ -8030,11 +8052,12 @@
     "project:PJ06 build",
     "review_packet:ops/reviews/evanston-who-to-call.md",
     "verification:ops/reviews/evanston-who-to-call.md",
-    "publish_pr:#106"
+    "publish_pr:#106",
+    "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md"
    ],
    "current": {
-    "what": "ACQ-252",
-    "since_utc": "2026-11-29T15:59Z"
+    "what": "ACQ-253",
+    "since_utc": "2026-11-29T16:03Z"
    }
   },
   "monitor": {
