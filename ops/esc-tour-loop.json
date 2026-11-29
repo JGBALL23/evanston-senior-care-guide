@@ -292,6 +292,21 @@
    "done_when": "review PR open with the sourced sentence(s), every suite passing, reader-verified",
    "status": "ready",
    "found_utc": "2026-11-29T15:47Z"
+  },
+  {
+   "id": "ACQ-250",
+   "task": "Review evanston-who-to-call under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:evanston-who-to-call",
+   "priority": 1,
+   "evidence": "Build commit 2fab283 on claude/evanston-who-to-call (ACQ-247, cse_014eaiScmZ3tFCUaHmUKKC9k)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/evanston-who-to-call.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-11-29T15:50Z"
   }
  ],
  "completed": [
@@ -7955,7 +7970,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScmZ3tFCUaHmUKKC9k",
-   "utc": "2026-11-29T15:47Z",
+   "utc": "2026-11-29T15:50Z",
    "since_utc": "2026-11-29T15:27Z",
    "productive_min": 8,
    "deliverables": [
@@ -7963,7 +7978,11 @@
     "verification:ops/reviews/nursing-homes-evanston.md",
     "publish_pr:#105",
     "project:PJ06 build"
-   ]
+   ],
+   "current": {
+    "what": "ACQ-250",
+    "since_utc": "2026-11-29T15:50Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-11-29T05:15Z"
