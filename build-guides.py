@@ -8668,9 +8668,11 @@ GUIDES = [
                    "for the caregiver. Other routes depend on your parent: the "
                    "state&rsquo;s Community Care Program includes adult day "
                    "service; Medicare&rsquo;s hospice benefit can cover inpatient "
-                   "respite care for someone in hospice; and the VA pays for "
-                   "respite for enrolled veterans who meet its clinical "
-                   "criteria."),
+                   "respite care for someone in hospice; and VA respite is open to "
+                   "enrolled veterans who meet its clinical criteria, where the "
+                   "service is available (for respite from a community agency, "
+                   "adult day health care center or nursing home, the veteran must "
+                   "also meet VA&rsquo;s community care eligibility)."),
         "sources": srcs("idoa_crc2", "idoa_crc", "idoa_caregiver", "idoa_ccp",
                         "mhospice", "va_respite", "evanston_dementia",
                         "idoa_helpline"),
@@ -8701,9 +8703,11 @@ GUIDES = [
                 "service as designed for older adults who cannot be home alone "
                 "during the day, and says it provides respite for family "
                 "caregivers, especially those who work outside the home. The "
-                "programme has eligibility rules, including age 60 or older, "
-                "non-exempt assets of $17,500 or less and an assessed need for "
-                "long-term care; "
+                "programme has eligibility rules: age 60 or older, Illinois "
+                "residence, U.S. citizenship or eligible non-citizen status, "
+                "non-exempt assets of $17,500 or less, an assessed need for "
+                "long-term care, and applying for Medicaid and enrolling if "
+                "eligible; "
                 '<a href="/guides/illinois-community-care-program/">the Community '
                 "Care Program guide</a> covers them. The Senior HelpLine, "
                 '<a href="tel:+18002528966">1-800-252-8966</a>, can connect you '
@@ -8714,27 +8718,34 @@ GUIDES = [
                 "patient needs short-term inpatient or respite care services that "
                 "the team arranges, Medicare covers the stay in the facility. It "
                 "describes inpatient respite care as short-term care to help give "
-                "caregivers a rest, and says you may pay 5% of the "
-                "Medicare-approved amount for it, with the copayment capped at "
-                "the inpatient deductible amount. Ask the hospice team; "
+                "caregivers a rest, and says the person in hospice (here, your "
+                "parent) may pay 5% of the Medicare-approved amount for it, with "
+                "the copayment capped at the inpatient deductible amount. Ask the "
+                "hospice team; "
                 '<a href="/guides/medicare-hospice-benefit-explained/">the '
                 "Medicare hospice guide</a> explains the benefit.</p>"
             ]),
             ("If your parent is a veteran", [
                 "<p>VA says its Respite Care pays for care for a short time when "
-                "family caregivers need a break, either at home or with a short "
-                "nursing home stay that should be scheduled in advance. All "
-                "enrolled veterans are eligible if they meet the clinical "
-                "criteria and the service is available; services vary by location, "
-                "and a copay may be charged depending on service-connected "
-                "disability status and financial information. VA says to start "
-                "with the veteran&rsquo;s VA social worker or case manager. "
+                "family caregivers need a break. Home respite pays for someone to "
+                "come to the veteran&rsquo;s home or for the veteran to attend an "
+                "adult day health care program; nursing home respite, in a VA "
+                "Community Living Center or a community nursing home, should be "
+                "scheduled in advance. All enrolled veterans are eligible if they "
+                "meet the clinical criteria and the service is available; services "
+                "vary by location. If the respite is provided by a community "
+                "agency, adult day health care center or nursing home, the veteran "
+                "also needs to meet community care eligibility. A copay may be "
+                "charged depending on service-connected disability status and "
+                "financial information; VA says to contact the veteran&rsquo;s VA "
+                "social worker or case manager to complete the Application for "
+                "Extended Care Benefits (VA Form 10-10EC) to learn the amount. "
                 '<a href="/guides/va-nursing-home-and-respite-care/">VA nursing '
                 "home and respite care</a> has more.</p>"
             ]),
             ("If your parent has dementia", [
                 "<p>The City of Evanston&rsquo;s Dementia Friendly Evanston "
-                "Resources page lists an adult day programme, caregiver and family "
+                "Resources page lists two adult day programmes, caregiver and family "
                 "support groups, a weekly virtual memory caf&eacute; on Thursday "
                 "afternoons and a monthly in-person memory caf&eacute; at the "
                 "Robert Crown Community Center. For a parent with dementia on "
