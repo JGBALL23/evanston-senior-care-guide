@@ -147,3 +147,12 @@ Independent reader; drafts ad06f92 cloned to /tmp/reader2-illinois-nursing-home-
 Reopened: R1 sentence "meets one of the lawful grounds above" overstates the source, which limits the status test at return to §483.15(c)(1)(i)(A) through (D); change to "meets one of the first four grounds above (welfare, improved health, danger to safety, or danger to others' health)."
 Reader: agent in cse_014eaiSe1cfDTF5zXL8L5t17
 Corrections applied: drafts f745733, 2026-11-29, cse_014eaiSe1cfDTF5zXL8L5t17 (reopened R1 sentence: grounds A-D)
+
+## Reader check 2026-11-29
+
+Independent reader; drafts f745733 cloned to /tmp/reader3-illinois-nursing-home-bed-hold-hospitalization; no repository file changed. Commit f745733 changes one sentence (build-guides.py and _dist identical). Checker: 41 quotations, 41 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 1 short term found; 3 cited pages, 0 unreadable. I fetched CMS Appendix PP myself today: header "(Rev. 232; Issued: 07-23-25)", passage present as quoted. The changed sentence carries no link.
+
+- R1 "If the facility then wants to refuse your parent's return, it must have evidence that your parent's condition 'at the time the resident seeks to return to the facility (not at the time the resident was transferred for acute care)' meets one of the first four grounds above (welfare, improved health, danger to safety, or danger to others' health)." / Rev. 232 "Emergency Transfers to Acute Care": "In a situation where the facility discharges the resident while he or she is in the hospital following emergency transfer, the facility must have evidence that the resident's status at the time the resident seeks to return to the facility (not at the time the resident was transferred for acute care) meets one of the criteria at §483.15(c)(1)(i)(A) through (D)." with (A) welfare/needs cannot be met, (B) health improved, (C) safety of individuals endangered, (D) health of individuals endangered / same scope: the sentence follows the emergency-transfer sentence, so it covers the same setting (a resident sent to the hospital in an emergency), and it now names only grounds A-D, leaving out nonpayment (E) and closure (F). The quoted words are FOUND. Matches the corrected sentence the previous check asked for. (Wording note, not a defect: the paragraph before lists (C) and (D) in one clause, so "first four" depends on the parenthetical, which names them correctly.)
+Corrections verified
+Corrections verified: 2026-11-29, agent in cse_014eaiSe1cfDTF5zXL8L5t17 (commit f745733)
+Reader: agent in cse_014eaiSe1cfDTF5zXL8L5t17
