@@ -291,19 +291,19 @@
    "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
   },
   {
-   "id": "ACQ-280",
-   "task": "Review dementia-evaluation-parent-illinois under the review rules",
+   "id": "ACQ-282",
+   "task": "Verify the corrections to dementia-evaluation-parent-illinois (74197d7)",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:dementia-evaluation-parent-illinois",
+   "key": "verify:dementia-evaluation-parent-illinois:74197d7",
    "priority": 1,
-   "evidence": "build commit drafts 80b413b (page output 3c72218), ACQ-279",
+   "evidence": "correction commit drafts 74197d7 (ACQ-281)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/dementia-evaluation-parent-illinois.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-11-29T18:32Z"
+   "found_utc": "2026-11-29T18:37Z"
   }
  ],
  "completed": [
@@ -7926,6 +7926,53 @@
    },
    "done_utc": "2026-11-29T18:32Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-280",
+   "task": "Review dementia-evaluation-parent-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:dementia-evaluation-parent-illinois",
+   "priority": 1,
+   "evidence": "build commit drafts 80b413b (page output 3c72218), ACQ-279",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/dementia-evaluation-parent-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-11-29T18:32Z",
+   "result": "Independent reader (agent in this session, fresh context, the procedure's brief word for word) reviewed dementia-evaluation-parent-illinois at drafts 3c72218: quotecheck 25/25 FOUND, all 5 sources fetched, links checked against main. Quotations checked 25, claims scope-checked 15, scope defects 1, corrections required 1 (C1: the yearly Wellness visit sentence must state the first-12-months-of-Part-B and Welcome-to-Medicare waiting rule). Recommended additions A1-A5 (AAA contact for TCARE programmes, CCU for CCP, cognitive assessment at other visits, SHIP for Medicare Advantage questions, respite through AAA or the Illinois Respite Coalition). Verdict: publish-ready after corrections.",
+   "verdicts": [
+    "publish-ready after corrections"
+   ],
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/dementia-evaluation-parent-illinois.md"
+   },
+   "done_utc": "2026-11-29T18:36Z",
+   "minutes": 4
+  },
+  {
+   "id": "ACQ-281",
+   "task": "Apply correction C1 and recommended additions A1-A5 from ops/reviews/dementia-evaluation-parent-illinois.md to the drafts page dementia-evaluation-parent-illinois, each from its source sentence",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "improve:dementia-evaluation-parent-illinois",
+   "priority": 1,
+   "evidence": "review packet ops/reviews/dementia-evaluation-parent-illinois.md (ACQ-280), verdict publish-ready after corrections",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one correction commit on drafts with the checks passing and every quotation FOUND; 'Corrections applied' line in the packet; verify task queued",
+   "status": "done",
+   "found_utc": "2026-11-29T18:36Z",
+   "result": "Applied C1 (the yearly Wellness visit's first-12-months rule, quoted from Medicare.gov Who's eligible) and additions A1-A5 (AAA programmes for carers, respite through AAA or the Illinois Respite Coalition, CCU for CCP with a link to the CCP guide for eligibility, cognitive assessment at other visits and no waiting period on that page, SHIP quoted from the state plan for Medicare Advantage questions) as drafts 74197d7. Checks: build 53 URLs; test.js 669/669; check-guides 3208/0; citations 145 resolve; mobile-nav skipped; quotecheck 30/30 FOUND. Verification by an independent reader queued.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "drafts 74197d7"
+   },
+   "done_utc": "2026-11-29T18:37Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -7936,7 +7983,7 @@
   "picked": "ACQ-264 done, ACQ-265 done, ACQ-266 done, ACQ-267 done (reopened 2), ACQ-268 done, ACQ-269 done, ACQ-270 done, ACQ-271 done, ACQ-272 done, ACQ-273 done (PR #110), ACQ-274 done, ACQ-275 done (reopened 1), ACQ-276 done, ACQ-277 done, ACQ-278 done",
   "why": "Worked: built and reader-verified falls guide, reviewed/corrected/verified bed-hold guide, both in publish batch #110; stopped: no-worthwhile-work; resume: planner/asset-gaps 19:08Z"
  },
- "last_verified_action": "ACQ-279 done 2026-11-29T18:32Z: Built dementia-evaluation-parent-illinois on drafts (80b413b + 3c72218 page output). Sources read 29 Nov 2026: Medicare.gov cognitive assessment & care plan se…",
+ "last_verified_action": "ACQ-281 done 2026-11-29T18:37Z: Applied C1 (the yearly Wellness visit's first-12-months rule, quoted from Medicare.gov Who's eligible) and additions A1-A5 (AAA programmes for carers, respite …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -8683,11 +8730,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScfySVfR6yY1CCczES",
-   "utc": "2026-11-29T18:32Z",
+   "utc": "2026-11-29T18:37Z",
    "since_utc": "2026-11-29T18:27Z",
-   "productive_min": 4,
+   "productive_min": 9,
    "deliverables": [
-    "guide:drafts 80b413b"
+    "guide:drafts 80b413b",
+    "review_packet:ops/reviews/dementia-evaluation-parent-illinois.md",
+    "correction:drafts 74197d7"
    ]
   },
   "monitor": {
