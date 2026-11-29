@@ -268,19 +268,19 @@
    "found_utc": "2026-11-29T16:18Z"
   },
   {
-   "id": "ACQ-257",
-   "task": "Review evanston-respite-care under the review rules",
+   "id": "ACQ-258",
+   "task": "Verify the corrections to evanston-respite-care",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:evanston-respite-care",
+   "key": "verify:evanston-respite-care:12fd88a",
    "priority": 1,
-   "evidence": "Build commit 60717a9 on claude/evanston-respite-care (ACQ-256, cse_014eaiScmZ3tFCUaHmUKKC9k)",
+   "evidence": "Correction commit 12fd88a on claude/evanston-respite-care per ops/reviews/evanston-respite-care.md",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/evanston-respite-care.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-11-29T16:21Z"
+   "found_utc": "2026-11-29T16:25Z"
   }
  ],
  "completed": [
@@ -7384,6 +7384,28 @@
    },
    "done_utc": "2026-11-29T16:17Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-257",
+   "task": "Review evanston-respite-care under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:evanston-respite-care",
+   "priority": 1,
+   "evidence": "Build commit 60717a9 on claude/evanston-respite-care (ACQ-256, cse_014eaiScmZ3tFCUaHmUKKC9k)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/evanston-respite-care.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-11-29T16:21Z",
+   "result": "Independent reader agent reviewed evanston-respite-care at 60717a9: 0 quotations, 8/8 pages read, every figure matches; 3 scope defects (hospice respite copay is the patient's; VA community care eligibility left out twice) and 3 other corrections (VA respite settings, two adult day programmes, links to the unpublished who-to-call page). Quotations checked: 0. Claims scope-checked: 25. Scope defects: 3. Corrections required: 6. Verdict: publish-ready after corrections. Applied with A1 and A4.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/evanston-respite-care.md"
+   },
+   "done_utc": "2026-11-29T16:25Z",
+   "minutes": 5
   }
  ],
  "blocked": [],
@@ -7394,7 +7416,7 @@
   "picked": "ACQ-238 waiting_on_data (postponement 2, to 30 Nov 15:00Z); PJ03 project step waiting; ACQ-212 still waiting_on_owner (#104 open)",
   "why": "Worked: ACQ-238 audit postponed (ilga.gov still unreadable), PJ03 waiting for operator's first calendar slot; stopped: no-worthwhile-work; resume: SC5 scout 16:00Z, monitor 17:15Z"
  },
- "last_verified_action": "ACQ-255 done 2026-11-29T16:17Z: Independent reader agent checked 14ebbfc: the three changed statements match HACC's Ann Rainey page ('No Available Units') and home page (waitlists open period…",
+ "last_verified_action": "ACQ-257 done 2026-11-29T16:25Z: Independent reader agent reviewed evanston-respite-care at 60717a9: 0 quotations, 8/8 pages read, every figure matches; 3 scope defects (hospice respite copay …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -8140,9 +8162,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScmZ3tFCUaHmUKKC9k",
-   "utc": "2026-11-29T16:21Z",
+   "utc": "2026-11-29T16:25Z",
    "since_utc": "2026-11-29T15:27Z",
-   "productive_min": 23,
+   "productive_min": 28,
    "deliverables": [
     "review_packet:ops/reviews/nursing-homes-evanston.md",
     "verification:ops/reviews/nursing-homes-evanston.md",
@@ -8157,11 +8179,12 @@
     "pr:#107",
     "research_report:drafts c6f0c93",
     "pr:#108",
-    "project:PJ06 build"
+    "project:PJ06 build",
+    "review_packet:ops/reviews/evanston-respite-care.md"
    ],
    "current": {
-    "what": "ACQ-257",
-    "since_utc": "2026-11-29T16:21Z"
+    "what": "ACQ-258",
+    "since_utc": "2026-11-29T16:25Z"
    }
   },
   "monitor": {
