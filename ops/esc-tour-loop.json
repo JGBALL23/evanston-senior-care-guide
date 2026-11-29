@@ -277,6 +277,21 @@
    "done_when": "review PR open with the sourced sentence(s), every suite passing, reader-verified",
    "status": "ready",
    "found_utc": "2026-11-29T15:47Z"
+  },
+  {
+   "id": "ACQ-252",
+   "task": "Verify the improvement to medicare-fast-appeal-hospital-rehab-discharge (0f2e16c)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:medicare-fast-appeal-hospital-rehab-discharge:0f2e16c",
+   "priority": 1,
+   "evidence": "Commit 0f2e16c on claude/fast-appeal-observation (ACQ-249)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-11-29T15:59Z"
   }
  ],
  "completed": [
@@ -8005,7 +8020,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScmZ3tFCUaHmUKKC9k",
-   "utc": "2026-11-29T15:56Z",
+   "utc": "2026-11-29T15:59Z",
    "since_utc": "2026-11-29T15:27Z",
    "productive_min": 13,
    "deliverables": [
@@ -8016,7 +8031,11 @@
     "review_packet:ops/reviews/evanston-who-to-call.md",
     "verification:ops/reviews/evanston-who-to-call.md",
     "publish_pr:#106"
-   ]
+   ],
+   "current": {
+    "what": "ACQ-252",
+    "since_utc": "2026-11-29T15:59Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-11-29T05:15Z"
