@@ -8762,7 +8762,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScfySVfR6yY1CCczES",
-   "utc": "2026-11-29T18:42Z",
+   "utc": "2026-11-29T18:43Z",
    "since_utc": "2026-11-29T18:27Z",
    "productive_min": 16,
    "deliverables": [
@@ -11744,9 +11744,9 @@
      109
     ],
     "owner_open": 3,
-    "cooldown_until_utc": "2026-11-29T19:08Z",
-    "last_planned_utc": "2026-11-29T07:08Z",
-    "last_plan_result": "Build lane, 29 Nov 2026. Evidence read in this session: Make's Search Console read of 25 Nov (period 26 Oct-22 Nov, already recorded; no newer read) - every query with 3 or more impressions maps to a live page; main and drafts build-guides.py slugs and h1s (46 on drafts after this session's d609368…",
+    "cooldown_until_utc": "2026-11-30T06:43Z",
+    "last_planned_utc": "2026-11-29T18:43Z",
+    "last_plan_result": "Read 29 Nov 2026: Google autocomplete for 'reverse mortgage assisted living', 'when is it time for assisted living', 'moving parent to senior living', 'assisted living assessment', 'assisted living vs memory care', 'continuing care retirement community illinois', 'senior apartments evanston', 'inde…",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count."
    },
    {
@@ -11993,6 +11993,7 @@
    }
   ],
   "log": [
+   "2026-11-29T18:43Z build +0: Read 29 Nov 2026: Google autocomplete for 'reverse mortgage assisted living', 'when is it time for assisted living', 'moving parent to senior living', 'assiste…",
    "2026-11-29T10:04Z demand +0: Planned 29 Nov 2026 from the demand-questions sweep run minutes earlier in this session (same evidence: public family questions and Make's 25 Nov Search Consol…",
    "2026-11-29T10:04Z technical +0: Checked 29 Nov 2026 on a clone of main f6ef68e (package #102, merged 09:44 UTC): node test.js 768/768 passed; node check-guides.js 3797 passed, 0 failed; check…",
    "2026-11-29T09:58Z publish +0: Read 29 Nov 2026: slugs in build-guides.py on drafts (47) and on main (47) after package #102 merged: no page on drafts is missing from main, so no packet wait…",
@@ -12031,8 +12032,7 @@
    "2026-11-25T13:16Z publish +0: Read 8 packets in ops/reviews/: 7 qualify (publish-ready, or after corrections with Corrections verified) and all 7 are in open batch #90 at 4f77740; drafts ha…",
    "2026-11-25T06:37Z build +0: Same evidence pass as sweep asset-gaps 2026-11-25 (which added and completed ACQ-083, LTC insurance guide). Remaining candidates failed: Illinois memory-care r…",
    "2026-11-25T06:37Z demand +0: Same evidence pass as sweep demand-questions 2026-11-25: the one qualifying question (LTC insurance and assisted living) was built directly (ACQ-083); assisted…",
-   "2026-11-25T06:30Z search +0: 2026-11-25 06:3xZ crawl of the live sitemap (36 URLs): all 200, canonical self, one h1 each, descriptions 145-172 chars; only the home page and /assisted-livin…",
-   "2026-11-25T06:30Z distribution +0: 2026-11-25: state.json (operator last run 03:40Z) holds no pending facebook_post action; P-1122-01 and P-1124-01 completed; next post 15:00Z is the operator's …"
+   "2026-11-25T06:30Z search +0: 2026-11-25 06:3xZ crawl of the live sitemap (36 URLs): all 200, canonical self, one h1 each, descriptions 145-172 chars; only the home page and /assisted-livin…"
   ],
   "budget_hours_per_day": 0,
   "budget_hours_per_week": 0,
@@ -12047,9 +12047,9 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-11-29T07:08Z",
-    "next_check_utc": "2026-11-29T19:08Z",
-    "last_result": "Same evidence as this session's build plan pass (29 Nov 2026): Search Console read of 25 Nov already recorded, every query with 3 or more impressions maps to a live page; guide index on main and drafts; DEMAND.md Open (rate-increase topic, held by ACQ-118 on unreadable ilga.gov). The one uncovered …",
+    "last_checked_utc": "2026-11-29T18:43Z",
+    "next_check_utc": "2026-11-30T06:43Z",
+    "last_result": "Same evidence and the same session as the build plan pass of 29 Nov 2026 (see plan-done build): one asset built and ported (dementia-evaluation-parent-illinois, ACQ-279 to ACQ-283); every other candidate failed on allowed hosts, the ilga.gov blocker, or duplication of a live guide.",
     "last_added": 0
    },
    {
@@ -12234,6 +12234,7 @@
    }
   ],
   "sweep_log": [
+   "2026-11-29T18:43Z asset-gaps +0: Same evidence and the same session as the build plan pass of 29 Nov 2026 (see plan-done build): one asset built and ported (dementia-evaluation-parent-illinois…",
    "2026-11-29T18:03Z publish-ready +2: Checked 29 Nov: worker-built drafts pages not on main per DEMAND.md Done (2) against ops/reviews packets and open PRs (no open publish batch; #101 merged via #…",
    "2026-11-29T10:02Z demand-questions +1: Checked 29 Nov 2026 against the 47 slugs on main and drafts and DEMAND.md Open/Done, with a grep of main's _dist for each candidate. PASSED: nursing home bed h…",
    "2026-11-29T09:58Z draft-review +0: drafts 01e1c97 vs main f6ef68e (29 Nov 2026): the 47 guide slugs in build-guides.py are the same on both branches after package #102 merged; no draft is missin…",
@@ -12292,8 +12293,7 @@
    "2026-11-23T17:44Z competitor-gaps +0: Search 'assisted living Evanston IL' 2026-11-23: top results are directories (seniorliving.org, caring.com, aplaceformom, seniorly). Read their structure vs ou…",
    "2026-11-23T17:43Z search-presence +0: Not repeated: discovery/search_presence was checked 2026-11-22T21:30Z (18 tracked searches, guide appears for 0 in the research index), inside this angle's 72h…",
    "2026-11-23T17:43Z channel-yield +0: Last 7 days: only fb-rp-1122 (Rogers Park group post, 23 Nov) produced genuine visitors (5 facebook, partial day; tour-form views unreadable that day); fb-wil-…",
-   "2026-11-23T17:43Z search-console +0: Newest Search Console read in state.json is 2026-11-18T16:33Z (16 Nov: 38 impressions, 0 clicks, avg pos 47.4), already the newest scoreboard row; no newer rea…",
-   "2026-11-23T17:43Z asset-gaps +0: Same pass as plan:build at 17:41Z: no decision-stage need with recorded family-question, Search Console or competitor evidence remains uncovered; ACQ-038 built…"
+   "2026-11-23T17:43Z search-console +0: Newest Search Console read in state.json is 2026-11-18T16:33Z (16 Nov: 38 impressions, 0 clicks, avg pos 47.4), already the newest scoreboard row; no newer rea…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
