@@ -7796,8 +7796,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScHBzLRmL74WPzKtx1",
-   "utc": "2026-11-29T09:57Z",
-   "since_utc": "2026-11-29T09:57Z"
+   "utc": "2026-11-29T09:58Z",
+   "since_utc": "2026-11-29T09:57Z",
+   "current": {
+    "what": "plan:publish",
+    "since_utc": "2026-11-29T09:58Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-11-29T05:15Z"
@@ -10478,9 +10482,9 @@
     "plan_cooldown_hours": 12,
     "open_prs": [],
     "owner_open": 0,
-    "cooldown_until_utc": "2026-11-29T10:20Z",
-    "last_planned_utc": "2026-11-28T22:20Z",
-    "last_plan_result": "Second look this session after ACQ-232: every ops/reviews packet whose page is not on main is now in batch #101 (only medicare-guide-model-dementia-care qualified); no drafts page has a newer unported commit. +0.",
+    "cooldown_until_utc": "2026-11-29T21:58Z",
+    "last_planned_utc": "2026-11-29T09:58Z",
+    "last_plan_result": "Read 29 Nov 2026: slugs in build-guides.py on drafts (47) and on main (47) after package #102 merged: no page on drafts is missing from main, so no packet waits for porting and no publish batch is needed. Nothing to add; the lane needs a new drafts build with a publish-ready packet first.",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request"
    },
@@ -10511,9 +10515,9 @@
     "plan_cooldown_hours": 48,
     "open_prs": [],
     "owner_open": 0,
-    "cooldown_until_utc": "",
-    "last_planned_utc": "2026-11-29T05:26Z",
-    "last_plan_result": "Second look, 29 Nov 2026, same Make Search Console read of 25 Nov, at the pages the first pass left: advance directive guide (26 impressions; 'illinois advance directive' 3 at pos 87, 'advance directive form illinois' 3 at 68: title lacks the words), elder abuse guide ('elderly abuse hotline illino…"
+    "cooldown_until_utc": "2026-12-01T09:58Z",
+    "last_planned_utc": "2026-11-29T09:58Z",
+    "last_plan_result": "Read 29 Nov 2026: Make's Search Console read of 25 Nov (period to 22 Nov, already in scoreboard), main's build-guides.py and _dist titles, descriptions and h1 of the pages with impressions, and main's git log since 1 Nov. The Medicare-and-assisted-living query cluster (most of the 1,242 impressions…"
    },
    {
     "id": "technical",
@@ -10687,6 +10691,8 @@
    }
   ],
   "log": [
+   "2026-11-29T09:58Z publish +0: Read 29 Nov 2026: slugs in build-guides.py on drafts (47) and on main (47) after package #102 merged: no page on drafts is missing from main, so no packet wait…",
+   "2026-11-29T09:58Z search +0: Read 29 Nov 2026: Make's Search Console read of 25 Nov (period to 22 Nov, already in scoreboard), main's build-guides.py and _dist titles, descriptions and h1 …",
    "2026-11-29T07:08Z build +0: Build lane, 29 Nov 2026. Evidence read in this session: Make's Search Console read of 25 Nov (period 26 Oct-22 Nov, already recorded; no newer read) - every qu…",
    "2026-11-29T06:57Z distribution +0: Distribution lane, 29 Nov 2026: read opportunity_map D1-D15 and channel_yield, ops/state.json (operator last run 29 Nov; actions list, posting_cap, next_action…",
    "2026-11-29T06:13Z partnerships +0: 29 Nov 2026: read the opportunity map for referral_partnerships items with an ACT verdict and channel_yield. The only unhandled ACT (R12, Edgewater Village Chi…",
@@ -10724,9 +10730,7 @@
    "2026-11-25T06:30Z search +0: 2026-11-25 06:3xZ crawl of the live sitemap (36 URLs): all 200, canonical self, one h1 each, descriptions 145-172 chars; only the home page and /assisted-livin…",
    "2026-11-25T06:30Z distribution +0: 2026-11-25: state.json (operator last run 03:40Z) holds no pending facebook_post action; P-1122-01 and P-1124-01 completed; next post 15:00Z is the operator's …",
    "2026-11-25T01:43Z publish +0: Read 7 packets in ops/reviews/ and compared each page's GUIDES dict on drafts with #90's branch (claude/publish-batch-20261125-1): all 7 are in #90; difference…",
-   "2026-11-25T01:04Z publish +1: Read ops/reviews/ (7 packets with counts lines): 3 publish-ready, 4 publish-ready after corrections now verified (ACQ-064..067). One batch task passed the gate…",
-   "2026-11-24T18:40Z build +0: Same evidence pass as sweep asset-gaps at 18:37Z: 39 guide slugs on main+drafts, DEMAND Open/Done, no new Search Console read, measured channel results (Facebo…",
-   "2026-11-24T06:40Z demand +0: Second pass 24 Nov: DEMAND.md Open holds 2 topics added this session (3496888); no further question with dated public evidence that no guide or DEMAND entry co…"
+   "2026-11-25T01:04Z publish +1: Read ops/reviews/ (7 packets with counts lines): 3 publish-ready, 4 publish-ready after corrections now verified (ACQ-064..067). One batch task passed the gate…"
   ],
   "budget_hours_per_day": 8,
   "budget_hours_per_week": 40,
