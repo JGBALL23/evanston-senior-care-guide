@@ -6897,10 +6897,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-11-28T22:20Z",
+  "utc": "2026-11-29T05:26Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-017 done, ACQ-102 done, ACQ-164 done, ACQ-228 done (reopened #99), ACQ-229 done (verified), ACQ-230 done (reopened #100), ACQ-231 done (verified), ACQ-221 done, ACQ-232 done",
-  "why": "Worked: 4 released tasks plus 4 reader checks and a publish batch; review PRs #98, #99 (verified), #100 (verified), batch #101; stopped: no-worthwhile-work; resume: package cut 29 Nov 05:00Z"
+  "picked": "ACQ-233 done, ACQ-234 done, ACQ-235 done",
+  "why": "Worked: #91 confirmed live and #90 superseded; package #102 cut (six PRs, second cut added #103); 1 genuine visitor reached the assessment and plan-visit form, 0 tour requests. stopped: no-worthwhile-work; resume: project step 06:00Z"
  },
  "last_verified_action": "ACQ-235 done 2026-11-29T05:23Z: Review PR #103 (claude/va-caregiver-title-program, 4bf86bf) against main: va-caregiver-support-program title 'VA Caregiver Programs: PCAFC Stipend and Caregive…",
  "last_stop": {
@@ -6982,7 +6982,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "Next due: daily package cut 29 Nov 05:00Z (ready for it: #98, #99 verified, #100 verified, publish batch #101), monitor 05:43Z, project step 06:00Z, sweeps publish-ready and site-health from 06:18Z. Search lane is saturated (#97, #98, #100) until the package clears; ACQ-212 still waits on a yes/no for irs.gov as a citation host.",
+ "next_discovery": "Next due: project step 06:00Z, sweeps publish-ready 06:18Z and site-health 06:34Z, ACQ-118 06:45Z, search-console sweep 06:46Z, backlog discovery 06:49Z. Package #102 (#101, #97, #98, #99, #100, #103) waits for the supervising session to merge; ACQ-212 waits on line A (irs.gov as a citation host).",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -7639,24 +7639,69 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSfD51uwrdEz93TW2cV",
-   "utc": "2026-11-29T05:26Z",
-   "since_utc": "2026-11-29T05:12Z",
-   "productive_min": 9,
-   "deliverables": [
-    "verification:#91 86b8b6a",
-    "publish_pr:#102 b6eb609",
-    "pr:#103 4bf86bf"
-   ],
-   "current": {
-    "what": "plan:search",
-    "since_utc": "2026-11-29T05:26Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-11-29T05:15Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSfD51uwrdEz93TW2cV",
+    "start_utc": "2026-11-29T05:12Z",
+    "end_utc": "2026-11-29T05:26Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: #91 confirmed live and #90 superseded; package #102 cut (six PRs, second cut added #103); 1 genuine visitor reached the assessment and plan-visit form, 0 tour requests. stopped: no-worthwhile-work; resume: project step 06:00Z",
+    "done": 3,
+    "changed": 9,
+    "tasks": "ACQ-233 done, ACQ-234 done, ACQ-235 done",
+    "next": "no",
+    "wake_minutes": 30,
+    "next_due_utc": "2026-11-29T06:00Z",
+    "plan_due": false,
+    "saturated": [
+     "demand"
+    ],
+    "budget_used_hours_24h": 2.2,
+    "budget_used_hours_7d": 10.3,
+    "productive_min": 9,
+    "deliverables": [
+     "verification:#91 86b8b6a",
+     "publish_pr:#102 b6eb609",
+     "pr:#103 4bf86bf"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "monitor: done (site OK, 1 genuine visitor, 0 tour requests, 0 org replies, GSC read 25 Nov already recorded); after-merge #91: done; package: cut #102 and second cut with #103; search lane: planned twice (+1 ACQ-235 -> PR #103; second look +0: national 3-9 impression pages wait for the measured effect of #98/#103); more links to /assisted-living-evanston/: rejected, first four measured by ACQ-017 after 12 Dec; sweep search-presence: +0 (directories own local results; respite page watch); demand lane saturated (ACQ-212 waits on line A); build cooling until 07:28Z; publish cooling until 10:20Z; technical cooling until 1 Dec 22:16Z; sweeps publish-ready 06:18Z, site-health 06:34Z, search-conso…",
+    "resume_when": "project step due 06:00Z, then sweeps from 06:18Z and backlog discovery at 06:49Z; or the merge of #102",
+    "sweep_due_left": [],
+    "sessions_24h": 17,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScZMLLVQZNL95EFCjS",
     "start_utc": "2026-11-28T21:57Z",
@@ -9948,17 +9993,9 @@
    }
   ],
   "next": {
-   "written_utc": "2026-11-28T22:20Z",
+   "written_utc": "2026-11-29T05:26Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-11-29T05:00Z",
-     "what": "daily package cut"
-    },
-    {
-     "utc": "2026-11-29T05:43Z",
-     "what": "monitor"
-    },
     {
      "utc": "2026-11-29T06:00Z",
      "what": "project step"
@@ -9974,6 +10011,14 @@
     {
      "utc": "2026-11-29T06:34Z",
      "what": "sweep angle site-health"
+    },
+    {
+     "utc": "2026-11-29T06:45Z",
+     "what": "ACQ-118"
+    },
+    {
+     "utc": "2026-11-29T06:46Z",
+     "what": "sweep angle search-console"
     }
    ]
   },
