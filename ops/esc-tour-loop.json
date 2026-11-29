@@ -229,21 +229,6 @@
    "not_before_utc": "2026-11-29T15:00Z",
    "waiting_for": "ilga.gov readable from the worker: on 29 Nov 2026 07:2xZ quotecheck could not read 9 of the 13 cited pages (all ilga.gov statute and rule pages; curl TLS refusal through the proxy, WebFetch HTTP 503 on four tried). The audit needs every source read today; retry after 15:00Z.",
    "note": "Readable today: Medicare Care Compare, IDPH nursing homes, IDPH quarterly reports, IDPH assisted living. Nothing audited yet; no packet written."
-  },
-  {
-   "id": "ACQ-240",
-   "task": "Verify the corrections to illinois-power-of-attorney-for-property",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:illinois-power-of-attorney-for-property:01e1c97",
-   "priority": 1,
-   "evidence": "correction commit 01e1c97 on drafts (ACQ-239)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-11-29T07:11Z"
   }
  ],
  "completed": [
@@ -7008,6 +6993,31 @@
    },
    "done_utc": "2026-11-29T07:11Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-240",
+   "task": "Verify the corrections to illinois-power-of-attorney-for-property",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:illinois-power-of-attorney-for-property:01e1c97",
+   "priority": 1,
+   "evidence": "correction commit 01e1c97 on drafts (ACQ-239)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-11-29T07:11Z",
+   "result": "Independent reader (fresh-context agent in cse_014eaiSaqPvaqCTpPogL8jYA) checked every sentence 01e1c97 changed: quotecheck 28/28 FOUND, 6/6 pages readable; C-1 comma placement, C-2 the State page's link opens the 2011 form ('Form Valid July 1, 2011') while the IDoA copy is based on the law effective 27 July 2015, C-3 responsible-party rules limited to nursing homes, R-1 to R-3 match the IDoA form in scope; linked guides exist on main. Note: the 2011 PDF's text does not name the Commission (it sits in the Commission's forms folder); the Commission's forms page lists the 2015 form. Corrections verified: the page is publish-ready after corrections, verified.",
+   "verdicts": {
+    "illinois-power-of-attorney-for-property": "Corrections verified"
+   },
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/illinois-power-of-attorney-for-property.md"
+   },
+   "done_utc": "2026-11-29T07:12Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -7018,7 +7028,7 @@
   "picked": "ACQ-118 waiting_on_data; PJ07 step measure/waiting",
   "why": "Worked: PJ07 Edgewater Village draft em-1129a ready for operator; partnerships planned +0; publish-ready, site-health, search-console sweeps clean; ACQ-118 postponed (ilga.gov unreadable). stopped: no-worthwhile-work; resume: backlog discovery 06:49Z"
  },
- "last_verified_action": "ACQ-239 done 2026-11-29T07:11Z: Applied the packet's C-1 (comma moved outside the GAC FAQ quotation), C-2 (State services page links the 2011 form, 'Form Valid July 1, 2011'; the guide reads …",
+ "last_verified_action": "ACQ-240 done 2026-11-29T07:12Z: Independent reader (fresh-context agent in cse_014eaiSaqPvaqCTpPogL8jYA) checked every sentence 01e1c97 changed: quotecheck 28/28 FOUND, 6/6 pages readable; C-…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -7764,13 +7774,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaqPvaqCTpPogL8jYA",
-   "utc": "2026-11-29T07:11Z",
+   "utc": "2026-11-29T07:12Z",
    "since_utc": "2026-11-29T06:57Z",
-   "productive_min": 11,
+   "productive_min": 13,
    "deliverables": [
     "guide:drafts d609368",
     "review_packet:ops/reviews/illinois-power-of-attorney-for-property.md",
-    "correction:drafts 01e1c97"
+    "correction:drafts 01e1c97",
+    "verification:ops/reviews/illinois-power-of-attorney-for-property.md"
    ]
   },
   "monitor": {
