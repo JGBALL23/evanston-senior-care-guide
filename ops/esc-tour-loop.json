@@ -289,6 +289,40 @@
    "found_utc": "2026-11-29T16:50Z",
    "not_before_utc": "2026-12-12T15:00Z",
    "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
+  },
+  {
+   "id": "ACQ-272",
+   "task": "Review illinois-nursing-home-bed-hold-hospitalization under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:illinois-nursing-home-bed-hold-hospitalization",
+   "priority": 1,
+   "evidence": "page on drafts (3f0f1ea) with no packet in ops/reviews; found by sweep publish-ready 29 Nov",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/illinois-nursing-home-bed-hold-hospitalization.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-11-29T18:03Z"
+  },
+  {
+   "id": "ACQ-273",
+   "task": "Publish batch: port parent-keeps-falling-at-home-illinois (packet publish-ready after corrections, Corrections verified 29 Nov, drafts c3b636d) into a publish batch branch from main and open one review pull request 'Publish batch: <N> guides'; add illinois-nursing-home-bed-hold-hospitalization too if its review packet qualifies before the batch is cut",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "plan",
+   "key": "publish-batch:20261129-1",
+   "priority": 1,
+   "evidence": "ops/reviews/parent-keeps-falling-at-home-illinois.md (publish-ready after corrections; Corrections verified c3b636d); no open publish batch (#101 merged with #102 on 29 Nov)",
+   "expected_tour_acquisition_value": "puts the falls guide in front of families via the next daily package; each guide carries the assessment and tour path",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "branch claude/publish-batch-20261129-1 pushed, all suites and quotecheck pass, review PR open, controller/package/batch and publish lane open_prs set",
+   "score": 6.0,
+   "status": "ready",
+   "found_utc": "2026-11-29T18:03Z"
   }
  ],
  "completed": [
@@ -11713,10 +11747,10 @@
     "evidence": "ops/reviews/ packets; open pull requests; the asset on drafts and its absence from main.",
     "output": "One publish-batch task for this session (key publish-batch:<YYYYMMDD>-<n>) covering all of them: procedure step 7, Publish package.",
     "why": "Publishing is the step that turns drafts into visitors.",
-    "last_checked_utc": "2026-11-29T06:13Z",
-    "next_check_utc": "2026-11-29T18:13Z",
-    "last_result": "29 Nov: 14 review packets read; 13 slugs already on main, medicare-guide-model-dementia-care is in open batch #101 (clean, inside package #102 cut 05:25Z today). Drafts last changed 28 Nov 18:42Z (b003d89), before the batch port; no packet changed since the cut. No batch task needed.",
-    "last_added": 0
+    "last_checked_utc": "2026-11-29T18:03Z",
+    "next_check_utc": "2026-11-30T06:03Z",
+    "last_result": "Checked 29 Nov: worker-built drafts pages not on main per DEMAND.md Done (2) against ops/reviews packets and open PRs (no open publish batch; #101 merged via #102). parent-keeps-falling-at-home-illinois qualifies (publish-ready after corrections, Corrections verified c3b636d). illinois-nursing-home…",
+    "last_added": 2
    },
    {
     "id": "draft-review",
@@ -11885,6 +11919,7 @@
    }
   ],
   "sweep_log": [
+   "2026-11-29T18:03Z publish-ready +2: Checked 29 Nov: worker-built drafts pages not on main per DEMAND.md Done (2) against ops/reviews packets and open PRs (no open publish batch; #101 merged via #…",
    "2026-11-29T10:02Z demand-questions +1: Checked 29 Nov 2026 against the 47 slugs on main and drafts and DEMAND.md Open/Done, with a grep of main's _dist for each candidate. PASSED: nursing home bed h…",
    "2026-11-29T09:58Z draft-review +0: drafts 01e1c97 vs main f6ef68e (29 Nov 2026): the 47 guide slugs in build-guides.py are the same on both branches after package #102 merged; no draft is missin…",
    "2026-11-29T07:08Z asset-gaps +0: Same evidence as this session's build plan pass (29 Nov 2026): Search Console read of 25 Nov already recorded, every query with 3 or more impressions maps to a…",
@@ -11943,8 +11978,7 @@
    "2026-11-23T17:43Z search-presence +0: Not repeated: discovery/search_presence was checked 2026-11-22T21:30Z (18 tracked searches, guide appears for 0 in the research index), inside this angle's 72h…",
    "2026-11-23T17:43Z channel-yield +0: Last 7 days: only fb-rp-1122 (Rogers Park group post, 23 Nov) produced genuine visitors (5 facebook, partial day; tour-form views unreadable that day); fb-wil-…",
    "2026-11-23T17:43Z search-console +0: Newest Search Console read in state.json is 2026-11-18T16:33Z (16 Nov: 38 impressions, 0 clicks, avg pos 47.4), already the newest scoreboard row; no newer rea…",
-   "2026-11-23T17:43Z asset-gaps +0: Same pass as plan:build at 17:41Z: no decision-stage need with recorded family-question, Search Console or competitor evidence remains uncovered; ACQ-038 built…",
-   "2026-11-23T17:43Z freshness +1: Fetched medicare.gov costs and SNF pages: 2027 figures published (Part A deductible 1,776; SNF 222/day; Part B deductible 292; premium 209.40). Live guides sta…"
+   "2026-11-23T17:43Z asset-gaps +0: Same pass as plan:build at 17:41Z: no decision-stage need with recorded family-question, Search Console or competitor evidence remains uncovered; ACQ-038 built…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
