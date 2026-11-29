@@ -247,40 +247,6 @@
    "not_before_utc": "2026-11-30T15:00Z",
    "last_error": "29 Nov 2026 cse_014eaiScmZ3tFCUaHmUKKC9k: the open check (77 Ill. Adm. Code 396.50) and every statutory claim of the PR #10 text rest on ilga.gov, which is unreadable from worker sessions today: curl (with the proxy CA bundle) exit 60 TLS on www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=1224&ChapterID=21, publicacts/fulltext.asp?Name=103-0812, commission/jcar/admincode/077/077003960000500R.html and 07700396sections.html; WebFetch HTTP 503 on the act page and on 077003960000500R.html. Read today: IDPH Life Care Facilities Program page (200; supports only the definition elements, permit, ~90 campuses / 23,000+ units, contact by email with name and address, 14-day rescission period, financial disclosure statement, debt reserve, annual audited statements). IDPH's linked FAQ idph.illinois.gov/about/lifecare_faq.htm returns HTTP 500. gao.gov and ssa.gov are not in main's PRIMARY_HOSTS, so the GAO-10-611 and 1917(g) paragraphs would need other sources. Not built: an IDPH-only page would drop the refund-notice and 14-day-start rules that make the guide worth publishing. Resumes when ilga.gov reads from here or the supervising session supplies a readable copy path.",
    "note": "Postponement 1 (29 Nov). Same ilga.gov blocker as the other ilga-dependent tasks; at the third postponement it goes into the package as one lettered decision naming who can make ilga.gov readable (the supervising session's network policy)."
-  },
-  {
-   "id": "ACQ-256",
-   "task": "Build 'Respite care in Evanston: short breaks for a family caregiver' as a page in a review pull request against main (stacked on #106, which it links): the public routes to respite for a family near Evanston, each from the program's own page read today: Illinois Family Caregiver Support Program respite (IDoA), Community Care Program adult day service, Medicare hospice respite (inpatient up to 5 days), VA respite for a veteran, Medicare's GUIDE model respite for dementia; local adult day and memory cafes from the City's Dementia Friendly Evanston page; whom to call (City Senior Services, Senior HelpLine). Official sources only, no ranking of providers, no price of a named community, the standard tour shortcut, independent reader review.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "local:evanston-respite-care",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 2,
-   "priority": 2,
-   "evidence": "Google autocomplete 29 Nov 2026 for 'respite care evanston' returns 'respite care evanston il'; no live page answers respite for an Evanston address (live guides cover respite by programme: family caregiver support, VA, hospice, GUIDE). Supervisor addendum 7 (29 Nov): public evidence such as today's autocomplete is enough for a page a family near Evanston needs in the months before choosing senior living.",
-   "expected_tour_acquisition_value": "Caregivers seeking respite are months from a senior-living decision; the page ranks for a local query and leads to the who-to-call page and the tour shortcut.",
-   "executor": "worker (research and preparation only)",
-   "done_when": "page in a review PR against main with an independent reader's verdict publish-ready (or corrections verified) and all suites passing",
-   "score": 6.0,
-   "status": "ready",
-   "found_utc": "2026-11-29T16:18Z"
-  },
-  {
-   "id": "ACQ-258",
-   "task": "Verify the corrections to evanston-respite-care",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:evanston-respite-care:12fd88a",
-   "priority": 1,
-   "evidence": "Correction commit 12fd88a on claude/evanston-respite-care per ops/reviews/evanston-respite-care.md",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-11-29T16:25Z"
   }
  ],
  "completed": [
@@ -7406,6 +7372,54 @@
    },
    "done_utc": "2026-11-29T16:25Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-258",
+   "task": "Verify the corrections to evanston-respite-care",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:evanston-respite-care:12fd88a",
+   "priority": 1,
+   "evidence": "Correction commit 12fd88a on claude/evanston-respite-care per ops/reviews/evanston-respite-care.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-11-29T16:25Z",
+   "result": "Independent reader agent checked 12fd88a: C1-C5, A1, A4 all match their sources (4 pages refetched 29 Nov, 200), links exist on main; C6 met by packaging with #106. 'Corrections verified'. Review PR #109.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/evanston-respite-care.md"
+   },
+   "done_utc": "2026-11-29T16:26Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-256",
+   "task": "Build 'Respite care in Evanston: short breaks for a family caregiver' as a page in a review pull request against main (stacked on #106, which it links): the public routes to respite for a family near Evanston, each from the program's own page read today: Illinois Family Caregiver Support Program respite (IDoA), Community Care Program adult day service, Medicare hospice respite (inpatient up to 5 days), VA respite for a veteran, Medicare's GUIDE model respite for dementia; local adult day and memory cafes from the City's Dementia Friendly Evanston page; whom to call (City Senior Services, Senior HelpLine). Official sources only, no ranking of providers, no price of a named community, the standard tour shortcut, independent reader review.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "local:evanston-respite-care",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "priority": 2,
+   "evidence": "Google autocomplete 29 Nov 2026 for 'respite care evanston' returns 'respite care evanston il'; no live page answers respite for an Evanston address (live guides cover respite by programme: family caregiver support, VA, hospice, GUIDE). Supervisor addendum 7 (29 Nov): public evidence such as today's autocomplete is enough for a page a family near Evanston needs in the months before choosing senior living.",
+   "expected_tour_acquisition_value": "Caregivers seeking respite are months from a senior-living decision; the page ranks for a local query and leads to the who-to-call page and the tour shortcut.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "page in a review PR against main with an independent reader's verdict publish-ready (or corrections verified) and all suites passing",
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-11-29T16:18Z",
+   "result": "Built /guides/evanston-respite-care/ on claude/evanston-respite-care (stacked on #106/#105) for 'respite care evanston il' (autocomplete 29 Nov): IDoA Caregiver Resource Center for Evanston and Niles Townships (847-864-3721), Family Caregiver Support Program, CCP adult day, Medicare hospice inpatient respite, VA Respite Care, City dementia resources. Reader review: 3 scope defects + 3 corrections, applied with 2 additions in 12fd88a, reader-verified. All suites pass. Review PR #109.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "#109"
+   },
+   "done_utc": "2026-11-29T16:26Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -7416,7 +7430,7 @@
   "picked": "ACQ-238 waiting_on_data (postponement 2, to 30 Nov 15:00Z); PJ03 project step waiting; ACQ-212 still waiting_on_owner (#104 open)",
   "why": "Worked: ACQ-238 audit postponed (ilga.gov still unreadable), PJ03 waiting for operator's first calendar slot; stopped: no-worthwhile-work; resume: SC5 scout 16:00Z, monitor 17:15Z"
  },
- "last_verified_action": "ACQ-257 done 2026-11-29T16:25Z: Independent reader agent reviewed evanston-respite-care at 60717a9: 0 quotations, 8/8 pages read, every figure matches; 3 scope defects (hospice respite copay …",
+ "last_verified_action": "ACQ-256 done 2026-11-29T16:26Z: Built /guides/evanston-respite-care/ on claude/evanston-respite-care (stacked on #106/#105) for 'respite care evanston il' (autocomplete 29 Nov): IDoA Caregive…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -8162,9 +8176,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScmZ3tFCUaHmUKKC9k",
-   "utc": "2026-11-29T16:25Z",
+   "utc": "2026-11-29T16:26Z",
    "since_utc": "2026-11-29T15:27Z",
-   "productive_min": 28,
+   "productive_min": 31,
    "deliverables": [
     "review_packet:ops/reviews/nursing-homes-evanston.md",
     "verification:ops/reviews/nursing-homes-evanston.md",
@@ -8180,12 +8194,10 @@
     "research_report:drafts c6f0c93",
     "pr:#108",
     "project:PJ06 build",
-    "review_packet:ops/reviews/evanston-respite-care.md"
-   ],
-   "current": {
-    "what": "ACQ-258",
-    "since_utc": "2026-11-29T16:25Z"
-   }
+    "review_packet:ops/reviews/evanston-respite-care.md",
+    "verification:ops/reviews/evanston-respite-care.md",
+    "publish_pr:#109"
+   ]
   },
   "monitor": {
    "last_utc": "2026-11-29T05:15Z"
@@ -10958,9 +10970,10 @@
     "plan_cooldown_hours": 12,
     "open_prs": [
      105,
-     106
+     106,
+     109
     ],
-    "owner_open": 2,
+    "owner_open": 3,
     "cooldown_until_utc": "2026-11-29T19:08Z",
     "last_planned_utc": "2026-11-29T07:08Z",
     "last_plan_result": "Build lane, 29 Nov 2026. Evidence read in this session: Make's Search Console read of 25 Nov (period 26 Oct-22 Nov, already recorded; no newer read) - every query with 3 or more impressions maps to a live page; main and drafts build-guides.py slugs and h1s (46 on drafts after this session's d609368…",
