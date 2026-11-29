@@ -37,8 +37,8 @@ operator as used.
    the worker cannot read; search data that arrives once a week; posting slots.
 3. Volume for its own sake gets the site demoted. [D] Google's spam policies name doorway abuse (pages built
    for similar searches that funnel visitors onward) and scaled content abuse (many pages made mainly to rank);
-   the penalty is lower ranking or removal. Five local pages were written on 29 Nov [M: pull requests
-   #105 to #109]. The worker's refusal to write keyword variants is the safeguard; do not weaken it.
+   the penalty is lower ranking or removal. On 29 Nov the worker opened five pull requests [M: #105 to #109]:
+   three new Evanston pages (#105, #106, #109) and two updates to live guides (#107, #108). The worker's refusal to write keyword variants is the safeguard; do not weaken it.
 4. Airtable's free limit. [D] 1,000 API calls a month per workspace; the first overage starts one 30-day grace
    period, after that calls over the limit are blocked until the 1st. [M] The worker's task prompt makes every
    session read its procedure from Airtable. [E] 2 or more calls per start; 10 starts by 17:45 UTC today;
