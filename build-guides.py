@@ -416,6 +416,18 @@ SRC = {
     "hfs_bedreserve_2012": ('Illinois HFS Provider Notice, 30 August 2012 — Bed Reserve Coverage '
                             'Changes Resulting from the SMART Act',
                             'https://hfs.illinois.gov/medicalproviders/notices/notice.prn120830b.html'),
+    "mambulance": ('Medicare.gov — Ambulance services',
+                   'https://www.medicare.gov/coverage/ambulance-services'),
+    "mpt": ('Medicare.gov — Physical therapy services',
+            'https://www.medicare.gov/coverage/physical-therapy-services'),
+    "mirf": ('Medicare.gov — Inpatient rehabilitation care',
+             'https://www.medicare.gov/coverage/inpatient-rehabilitation-care'),
+    "cms_awv_hcp": ('CMS — Annual Wellness Visit (guidance for health care providers)',
+                    'https://www.cms.gov/medicare/coverage/preventive-services/medicare-wellness-visits/annual-wellness-visit'),
+    "idoa_falls_2022": ('Illinois Department on Aging — press release, 19 September 2022: Illinois Department on Aging Marks Falls Prevention Awareness Week',
+                        'https://ilaging.illinois.gov/press-release.25442.html'),
+    "idoa_ehrs_2023": ('Illinois Department on Aging — press release, 18 September 2023: Department on Aging Announces Enhancements to Emergency Home Response Service',
+                       'https://ilaging.illinois.gov/press-release.27028.html'),
 }
 
 
@@ -7711,6 +7723,192 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "parent-keeps-falling-at-home-illinois",
+        "bridge": ("Knowing what Medicare pays for after a fall is a different "
+                   "question from knowing whether your parent can still live "
+                   "safely with the help they have now."),
+        "reviewed": "2026-11-29",
+        "title": "My Parent Keeps Falling at Home: Next Steps in Illinois",
+        "h1": "My parent keeps falling at home. What does Medicare pay for after a fall, and where do we get help in Illinois?",
+        "desc": ("After a parent&rsquo;s fall: what Medicare covers (ambulance, rehab, "
+                 "physical therapy, walkers), the 3-day hospital rule, and "
+                 "Illinois help for falls at home."),
+        "intent": "elderly parent falling at home — Medicare coverage after a fall and Illinois help",
+        "answer": ("<strong>Medicare helps pay for the medical care that follows "
+                   "a fall &mdash; the ambulance in an emergency, hospital and "
+                   "rehabilitation care, physical therapy and equipment such as a "
+                   "walker &mdash; but not for someone to be with your parent "
+                   "around the clock.</strong> Medicare.gov lists "
+                   "&ldquo;24-hour-a-day care at your home&rdquo; among the things "
+                   "Medicare doesn&rsquo;t pay for under home health. One rule "
+                   "catches many families after a fall: under Original Medicare, a "
+                   "stay in a skilled nursing facility for rehab is covered only "
+                   "after &ldquo;a prior medically necessary inpatient hospital stay "
+                   "of at least 3 days in a row,&rdquo; and &ldquo;Time you spend "
+                   "at the hospital under observation or in the emergency room "
+                   "before you're admitted doesn't count toward the 3-day "
+                   "qualifying inpatient hospital stay, even if you're there "
+                   "overnight.&rdquo; For help preventing the next fall, the "
+                   "Illinois Department on Aging says families can contact their "
+                   "local Area Agency on Aging or the statewide Senior HelpLine at "
+                   "1-800-252-8966."),
+        "sources": srcs("mambulance", "msnf", "mirf", "mpt", "mhha",
+                        "mdme_walkers", "mdme_canes", "medicare_awv",
+                        "cms_awv_hcp", "idoa_falls_2022", "idoa_ccp",
+                        "idoa_ehrs_2023"),
+        "body": [
+            ("Right after a fall: the ambulance and the hospital", [
+                "<p>Medicare.gov says &ldquo;Part B covers ground ambulance "
+                "transportation when traveling in any other vehicle could "
+                "endanger your health,&rdquo; to the nearest facility able to "
+                "give the care needed. When a non-emergency ambulance ride may "
+                "not be covered, the ambulance company must give your parent a "
+                "notice called an &ldquo;Advance Beneficiary Notice of "
+                "Noncoverage (ABN)&rdquo; first.</p>",
+                "<p>At the hospital, ask one question early and write the answer "
+                "down: <em>is my parent an inpatient, or here under observation?</em> "
+                "It decides what Medicare pays for next. Under Original Medicare, "
+                "skilled nursing facility (SNF) care is covered only after a "
+                "qualifying inpatient stay of at least three days in a row, "
+                "counted from the day your parent was admitted as an inpatient "
+                "and not counting the day they leave. Medicare.gov is explicit "
+                "that &ldquo;Time you spend at the hospital under observation or "
+                "in the emergency room before you're admitted doesn't count "
+                "toward the 3-day qualifying inpatient hospital stay, even if "
+                "you're there overnight.&rdquo;</p>",
+                "<p>The rule has exceptions that depend on how your parent gets "
+                "Medicare. The same page says a 3-day stay may not be needed if "
+                "your parent&rsquo;s doctor is in an Accountable Care "
+                "Organization approved for a 3-day rule waiver, and that "
+                "&ldquo;Medicare Advantage Plans may also waive the 3-day minimum "
+                "inpatient hospital stay. Contact your plan for more "
+                "information.&rdquo; If there was no qualifying stay, Medicare.gov "
+                "suggests asking whether care can be given in another setting, "
+                "such as home health care, or whether Medicaid or veterans&rsquo; "
+                "benefits can cover SNF care.</p>",
+                "<p>If the hospital is pressing for a discharge you think is "
+                "unsafe or too early, see "
+                '<a href="/guides/medicare-fast-appeal-hospital-rehab-discharge/">'
+                "how to ask Medicare for a fast appeal</a> and "
+                '<a href="/guides/hospital-discharge-not-safe-to-go-home/">'
+                "Hospital discharge when your parent can&rsquo;t safely go "
+                "home</a>.</p>",
+            ]),
+            ("Rehab after a serious fall", [
+                "<p>There are two kinds of inpatient rehab, with different "
+                "rules. A skilled nursing facility stay (above) needs the "
+                "qualifying hospital stay under Original Medicare, and your "
+                "parent must enter the SNF &ldquo;within a short time (generally "
+                "30 days) of leaving the hospital.&rdquo; An inpatient "
+                "rehabilitation facility or unit is for more intensive therapy: "
+                "Medicare.gov says &ldquo;Your health care provider must certify "
+                "that you have a medical condition requiring intensive "
+                "rehabilitation, continued medical supervision, and coordinated "
+                "care from your providers.&rdquo; Part A covers that care; what "
+                "your parent pays depends on the number of days in the benefit "
+                "period, and Medicare.gov publishes the current amounts on that "
+                "page.</p>",
+            ]),
+            ("Back at home: therapy, home health and equipment", [
+                "<p><strong>Outpatient physical therapy.</strong> Part B helps pay "
+                "for medically necessary outpatient physical therapy when a doctor "
+                "or other provider certifies your parent needs it; after the Part "
+                "B deductible your parent pays 20% of the Medicare-approved "
+                "amount. Medicare.gov says &ldquo;There's no limit on how much "
+                "Medicare pays for your medically necessary outpatient therapy "
+                "services in one calendar year.&rdquo;</p>",
+                "<p><strong>Home health, if your parent is homebound.</strong> "
+                "Medicare covers part-time or intermittent skilled care and "
+                "therapy at home for someone who is &ldquo;homebound.&rdquo; One "
+                "of the two conditions reads: &ldquo;Leaving your home isn't "
+                "recommended because of your condition or you have trouble "
+                "leaving your home without help (like using a cane, wheelchair, "
+                "walker, or crutches; special transportation; or help from "
+                "another person) because of an illness or injury.&rdquo; The "
+                "other is that your parent is normally unable to leave home and "
+                "leaving takes a lot of effort. A doctor or other provider must "
+                "see your parent in person and order the care, and a "
+                "Medicare-certified home health agency must provide it. Our "
+                '<a href="/guides/medicare-home-health-care/">Medicare home '
+                "health guide</a> covers the details.</p>",
+                "<p><strong>A walker or cane.</strong> Medicare.gov says &ldquo;Part "
+                "B covers medically necessary DME if your doctor or other health "
+                "care provider orders it for use in your home,&rdquo; and that "
+                "&ldquo;Medicare will only pay for DME items if you get them from "
+                "suppliers who are enrolled in Medicare.&rdquo; After the Part B "
+                "deductible your parent pays 20% of the Medicare-approved amount "
+                "if the supplier accepts assignment. See "
+                '<a href="/guides/medicare-durable-medical-equipment-coverage/">'
+                "what Medicare pays for medical equipment at home</a>.</p>",
+                "<p><strong>What Medicare home health does not pay for.</strong> "
+                "Medicare.gov lists &ldquo;24-hour-a-day care at your home&rdquo; "
+                "and &ldquo;Custodial or personal care that helps you with daily "
+                "living activities (like bathing, dressing, or using the "
+                "bathroom), when this is the only care you need.&rdquo; If your "
+                "parent has a Medicare Advantage Plan or another Medicare health "
+                "plan, the same page says to check with the plan for more "
+                "information about its home health benefits.</p>",
+            ]),
+            ("Ask for a falls review at the yearly Wellness visit", [
+                "<p>Medicare Part B covers a yearly &ldquo;Wellness&rdquo; visit "
+                "once every 12 months, and your parent pays nothing for it if the "
+                "provider accepts assignment. Medicare.gov describes it as "
+                "&ldquo;a conversation-based visit with your doctor or other "
+                "health care provider to create a prevention plan.&rdquo; "
+                "CMS&rsquo;s guidance to doctors on the same visit tells them to "
+                "&ldquo;Review the patient&rsquo;s functional ability and level of "
+                "safety,&rdquo; and lists fall risk and home and community safety "
+                "among the things to review at a minimum. If your parent has "
+                "fallen, say so when booking, and ask that the falls be part of "
+                "the prevention plan. Medicare.gov also notes that if your parent "
+                "has specific concerns, a separate appointment keeps the Wellness "
+                "visit focused on prevention.</p>",
+            ]),
+            ("Help in Illinois when falls keep happening", [
+                "<p>The Illinois Department on Aging (IDoA) is clear that repeated "
+                "falls are not something to accept. In a 2022 release its then "
+                "director said &ldquo;falling is not a normal part of aging,&rdquo; "
+                "and the release says that &ldquo;For additional resources to "
+                "prevent falls, individuals can contact their local Area Agency "
+                "on Aging or Illinois' statewide Senior HelpLine at "
+                "1-800-252-8966.&rdquo;</p>",
+                "<p><strong>An emergency button through the Community Care "
+                "Program.</strong> IDoA&rsquo;s Community Care Program includes "
+                "an Emergency Home Response Service: &ldquo;Emergency Home "
+                "Response Service (EHRS) is a 24-hour emergency communication "
+                "link to assistance outside the home for older adults with "
+                "documented health and safety needs and mobility "
+                "limitations.&rdquo; In September 2023 IDoA announced that people "
+                "enrolled in it would get the &ldquo;option to add fall detection "
+                "technology, GPS monitoring, or both features to their medical "
+                "alert device.&rdquo; The program has eligibility rules, including "
+                "non-exempt assets of $17,500 or less, an assessed need for "
+                "long-term care, and applying for Medicaid; the same program also "
+                "provides in-home help with household and personal care tasks. "
+                "See our "
+                '<a href="/guides/illinois-community-care-program/">guide to the '
+                "Illinois Community Care Program</a> for how to apply.</p>",
+            ]),
+            ("When the falls mean it is time to compare more support", [
+                "<p>The gap families meet after the second or third fall is "
+                "usually not medical care but supervision and everyday help, "
+                "which Medicare&rsquo;s home health benefit does not provide on "
+                "its own. That leaves a real choice: more help at home (paid "
+                "privately, through the Community Care Program if your parent "
+                "qualifies, or from family), or a move to a setting where help "
+                "is on hand. "
+                '<a href="/guides/home-care-or-assisted-living-illinois/">Home '
+                "care or assisted living?</a> lays out that comparison, and "
+                '<a href="/guides/levels-of-senior-care-explained/">the levels of '
+                "senior care</a> explains what each setting provides.</p>",
+                "<p>If you are not sure which of those fits your parent, the free "
+                '<a href="/">six-question assessment</a> on this site walks '
+                "through that question. It asks for no name, no email and no "
+                "phone number, and your answers never leave your device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -8319,6 +8517,11 @@ CARDS = {
         "The federal written-notice rule, who pays, and the readmission "
         "right, read off CMS's surveyor guidance and an Illinois HFS "
         "notice."),
+    "parent-keeps-falling-at-home-illinois": (
+        "Staying at home",
+        "My parent keeps falling at home: what now?",
+        "What Medicare pays for after a fall, the 3-day hospital rule for "
+        "rehab, a falls review at the Wellness visit, and Illinois help."),
 }
 
 
