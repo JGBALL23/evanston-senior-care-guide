@@ -35,3 +35,19 @@ Reader: agent in cse_014eaiSan3kSKEb4rtUHknYk
 Corrections verified: 2026-11-26, agent in cse_014eaiSan3kSKEb4rtUHknYk (#89 8b2b0cd)
 
 Corrections applied: claude/il-evanston-hacc-waitlist 14ebbfc, 2026-11-29, cse_014eaiScmZ3tFCUaHmUKKC9k (PJ06: HACC building status and waitlist-alert route)
+
+## Reader check 2026-11-29
+
+Independent reader, branch claude/il-evanston-hacc-waitlist at commit 14ebbfc, cloned to /tmp/reader-independent-living-evanston (no file changed). quotecheck: 1/1 FOUND (IDPH, unchanged), 8 cited pages read, 0 unreadable; the 4 short terms are the guide's own phrases, not quotations. Fetched and read myself 2026-11-29: https://thehacc.org/property/ann-rainey-apartments/ and https://thehacc.org/ (both 200). The commit changes one bullet and adds one source link (https://thehacc.org/, live); no internal link changed.
+
+- "On 29 November 2026 the building's page showed no available units." Source, Ann Rainey Apartments page (heading "Ann Rainey Apartments", status line under the 30% line): "No Available Units"; the home page's property list also shows Ann Rainey Apartments (1011 Howard Street, Evanston, Project Based Voucher) with "open": 0. Same scope: that one Evanston building, dated today.
+- "The Housing Authority says its properties' waitlists open periodically, ..." Source, thehacc.org under "Explore Our Affordable Housing Locations": "Our affordable housing properties operate on waitlists. Prospective renters join a property waitlist to be considered for future openings. Applicants are invited to apply from the waitlist as units become available. Waitlists open periodically based on occupancy." Ann Rainey is listed among those properties. Same scope (HACC's properties, including the Evanston building); not presented as a quotation.
+- "... and its website lets you sign up for waitlist alerts." Source, same section: "To receive waitlist alerts, sign up here." (links to the form "Receive Waitlist Opportunities — Stay up to date with available properties"). Same scope. Note only, not a defect: the form's one list checkbox is labelled "Homeless Advocates", which a family may find confusing; the guide's sentence matches what HACC says the form is for.
+- New source line "Housing Authority of Cook County — affordable housing waitlists" -> https://thehacc.org/: live, and it is the page holding the two sentences above. Same.
+
+Recommended addition (not a defect; apply as Improve, verify in a later session): HACC's home page "Current Notices" links a senior PBV waitlist opening (https://thehacc.org/app/uploads/2026/11/Carefree-Village-WL-Ad-12-2026.pdf): "The Housing Authority of Cook County (HACC) will be re-opening site-based wait lists for two-bedroom project-based voucher (PBV) units at Carefree Village, a senior housing community, located at 15005 S Cicero Avenue in Oak Forest, IL 60452." ... "Applications will be available beginning on Wednesday, December 9, 2026 at 10:00 a.m." ... "The wait list will close at 4:00 p.m. on Friday, December 11, 2026." ... "only 100 applications for two-bedroom units will be placed on the wait list by a computerized random lottery." Scope: Oak Forest (south suburban Cook County, not Evanston), two-bedroom units only, head/co-head/spouse 55+, households of 2 to 4 within the 50% AMI limits listed ($48,600 for 2 people), online only, dated December 2026. If added, the guide must state all of those limits in the same sentence; it does not apply to a single person or to the Evanston building.
+
+Corrections verified
+
+Reader: agent in cse_014eaiScmZ3tFCUaHmUKKC9k
+Not applied: the Carefree Village (Oak Forest) addition: outside the Evanston area, two-bedroom households only, and the section's gate allows no new dollar figures.
