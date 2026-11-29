@@ -5312,11 +5312,15 @@ GUIDES = [
                    "whether the care a parent needs has moved past what one "
                    "caregiver can safely provide at home."),
         "reviewed": "2026-11-17",
-        "title": "Can a Family Caregiver Be Paid by the VA to Care for a Veteran?",
+        # Search title (ESCG worker ACQ-235, 29 Nov 2026): the Search Console read
+        # of 25 Nov shows this page for "va caregiver program", "va comprehensive
+        # assistance for family caregivers" and "va family caregiver program"
+        # (84 impressions, position 51, 0 clicks); the title named no program.
+        "title": "VA Caregiver Programs: PCAFC Stipend and Caregiver Support",
         "h1": "Can a family caregiver get paid by the VA to care for a veteran at home?",
-        "desc": ("Who qualifies for VA's monthly caregiver stipend (PCAFC), what "
-                 "it includes and how it is set, and the VA caregiver support "
-                 "open to everyone else."),
+        "desc": ("Who qualifies for the stipend of VA's Program of Comprehensive "
+                 "Assistance for Family Caregivers (PCAFC), and the VA caregiver "
+                 "support open to everyone else."),
         "intent": "benefits question",
         "answer": ("<strong>Sometimes, through the Program of Comprehensive "
                    "Assistance for Family Caregivers (PCAFC).</strong> It pays "
