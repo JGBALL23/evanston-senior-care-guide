@@ -7473,10 +7473,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-11-29T14:42Z",
+  "utc": "2026-11-29T16:48Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-238 waiting_on_data (postponement 2, to 30 Nov 15:00Z); PJ03 project step waiting; ACQ-212 still waiting_on_owner (#104 open)",
-  "why": "Worked: ACQ-238 audit postponed (ilga.gov still unreadable), PJ03 waiting for operator's first calendar slot; stopped: no-worthwhile-work; resume: SC5 scout 16:00Z, monitor 17:15Z"
+  "picked": "ACQ-243 waiting_on_data (ilga.gov unreadable); ACQ-244..ACQ-259 done; ACQ-260 dropped",
+  "why": "Worked: 3 new Evanston guides (#105 nursing homes and rehab, #106 who to call, #109 respite) and 2 live-guide fixes (#107, #108), all reader-verified; 31-org referrer list; 1 operator email draft; monitor clean, 0 tour requests"
  },
  "last_verified_action": "ACQ-260 dropped 2026-11-29T16:47Z: Dropped before building: an Evanston home-care page would be a keyword variant. Read 29 Nov 2026: IDPH Home Services Agencies page (licensing, complaints, back…",
  "last_stop": {
@@ -7558,7 +7558,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "SC5 scout comes due 16:00Z and the monitor 17:15Z; sweep publish-ready 18:13Z, planner and asset-gaps 19:08Z, backlog discovery 19:25Z. ACQ-238 audit retries ilga.gov 30 Nov 15:00Z; ACQ-212 tax-deduction guide waits on #104 reaching main.",
+ "next_discovery": "Next due: sweep angle publish-ready 18:13Z, backlog discovery 19:25Z, package cut 30 Nov 05:00Z (worker PRs #105, #106, #109 stacked guides; #107, #108 live-guide fixes; all reader-verified and clean). ACQ-243 (Life Plan guide) waits on ilga.gov being readable; recheck 30 Nov 15:00Z. Waiting on Joseph: #104 merge (irs.gov host) for ACQ-212.",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -8223,36 +8223,85 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScmZ3tFCUaHmUKKC9k",
-   "utc": "2026-11-29T16:47Z",
-   "since_utc": "2026-11-29T15:27Z",
-   "productive_min": 33,
-   "deliverables": [
-    "review_packet:ops/reviews/nursing-homes-evanston.md",
-    "verification:ops/reviews/nursing-homes-evanston.md",
-    "publish_pr:#105",
-    "project:PJ06 build",
-    "review_packet:ops/reviews/evanston-who-to-call.md",
-    "verification:ops/reviews/evanston-who-to-call.md",
-    "publish_pr:#106",
-    "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
-    "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
-    "pr:#107",
-    "pr:#107",
-    "research_report:drafts c6f0c93",
-    "pr:#108",
-    "project:PJ06 build",
-    "review_packet:ops/reviews/evanston-respite-care.md",
-    "verification:ops/reviews/evanston-respite-care.md",
-    "publish_pr:#109",
-    "verification:#102",
-    "verdict:local:evanston-home-care"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-11-29T16:47Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScmZ3tFCUaHmUKKC9k",
+    "start_utc": "2026-11-29T15:27Z",
+    "end_utc": "2026-11-29T16:48Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: 3 new Evanston guides (#105 nursing homes and rehab, #106 who to call, #109 respite) and 2 live-guide fixes (#107, #108), all reader-verified; 31-org referrer list; 1 operator email draft; monitor clean, 0 tour requests",
+    "done": 16,
+    "changed": 22,
+    "tasks": "ACQ-243 waiting_on_data (ilga.gov unreadable); ACQ-244..ACQ-259 done; ACQ-260 dropped",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-11-29T18:13Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.7,
+    "budget_used_hours_7d": 12.3,
+    "productive_min": 33,
+    "deliverables": [
+     "review_packet:ops/reviews/nursing-homes-evanston.md",
+     "verification:ops/reviews/nursing-homes-evanston.md",
+     "publish_pr:#105",
+     "project:PJ06 build",
+     "review_packet:ops/reviews/evanston-who-to-call.md",
+     "verification:ops/reviews/evanston-who-to-call.md",
+     "publish_pr:#106",
+     "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
+     "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
+     "pr:#107",
+     "pr:#107",
+     "research_report:drafts c6f0c93",
+     "pr:#108",
+     "project:PJ06 build",
+     "review_packet:ops/reviews/evanston-respite-care.md",
+     "verification:ops/reviews/evanston-respite-care.md",
+     "publish_pr:#109",
+     "verification:#102",
+     "verdict:local:evanston-home-care"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "PJ06 steps 1 and 2 done (#105, #108); ACQ-247 who-to-call (#106) with post P-EV-WTC; ACQ-248 referrer list + em-1129b (2 drafts today = operator limit); ACQ-249 fast-appeal improve (#107); respite page from autocomplete (#109); examined and not built: Evanston home care (keyword variant of 3 live guides, IDPH has no town lookup), hospice evanston il (only Medicare/Care Compare, covered by the hospice guide), adult day evanston (explored 27 Nov, covered by CCP guide and now the respite page), 55+/senior apartments (covered by the IL guide, improved in #108), Life Plan contracts (ACQ-243: ilga.gov unreadable, curl TLS 60 and WebFetch 503); frontier list empty; fallback resting until 19:25Z; p…",
+    "resume_when": "18:13Z sweep angle publish-ready; 19:25Z backlog discovery; 30 Nov 05:00Z package cut (#105-#109 ready for it); 30 Nov 15:00Z ACQ-243 recheck; next operator draft day 30 Nov",
+    "sweep_due_left": [],
+    "sessions_24h": 19,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 2,
+    "next_work": [
+     "scouts: SC5"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScoBH9h6nhKP1p3tCa",
     "start_utc": "2026-11-29T14:41Z",
@@ -10902,17 +10951,9 @@
    }
   ],
   "next": {
-   "written_utc": "2026-11-29T14:42Z",
-   "eligible_now": 0,
+   "written_utc": "2026-11-29T16:48Z",
+   "eligible_now": 1,
    "next_due": [
-    {
-     "utc": "2026-11-29T16:00Z",
-     "what": "SC5"
-    },
-    {
-     "utc": "2026-11-29T17:15Z",
-     "what": "monitor"
-    },
     {
      "utc": "2026-11-29T18:13Z",
      "what": "sweep angle publish-ready"
@@ -10928,6 +10969,14 @@
     {
      "utc": "2026-11-29T19:25Z",
      "what": "backlog discovery"
+    },
+    {
+     "utc": "2026-11-29T21:34Z",
+     "what": "SC4"
+    },
+    {
+     "utc": "2026-11-29T21:58Z",
+     "what": "sweep angle draft-review"
     }
    ]
   },
