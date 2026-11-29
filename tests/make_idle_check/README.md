@@ -11,6 +11,10 @@ obeyed. On 29 Nov those waits were 30, 30, 145, 266 and 48 minutes (session reco
 
 ## What changed in Make (all in org 9701715, team 3489855)
 
+REVISED 29 Nov 17:48:36 UTC (see RISKS.md, "Changed during this research"): only a finished task (done above 0)
+earns the quick restart; the 5-minute rule below was removed; the waits after empty starts are 25, 55, 115,
+235 and 475 minutes. The first live cycle is in RISKS.md.
+
 1. Scenario 7147057 "ESCG Loop Controller v3", last edited 2026-11-29T16:31:09Z. Route "Chain finished" has a
    second module, id 10, filter "Idle check on" (`max_idle_minutes` > 0), with an Ignore error handler (id 11).
    Module 7 still writes the worker's own wake time first. Module 10 then replaces it when the outcome holds
