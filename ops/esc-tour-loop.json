@@ -291,19 +291,19 @@
    "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
   },
   {
-   "id": "ACQ-267",
+   "id": "ACQ-269",
    "task": "Verify the corrections to parent-keeps-falling-at-home-illinois",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify:parent-keeps-falling-at-home-illinois:dd3a050",
+   "key": "verify:parent-keeps-falling-at-home-illinois:4945616",
    "priority": 1,
-   "evidence": "correction commit dd3a050 on drafts",
+   "evidence": "correction commit 4945616 on drafts",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-11-29T17:55Z"
+   "found_utc": "2026-11-29T17:59Z"
   }
  ],
  "completed": [
@@ -7626,6 +7626,50 @@
    },
    "done_utc": "2026-11-29T17:55Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-267",
+   "task": "Verify the corrections to parent-keeps-falling-at-home-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:parent-keeps-falling-at-home-illinois:dd3a050",
+   "priority": 1,
+   "evidence": "correction commit dd3a050 on drafts",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-11-29T17:55Z",
+   "result": "Independent reader (agent in cse_014eaiSe1cfDTF5zXL8L5t17) checked the 17 sentences dd3a050 changed: 15 hold, 2 reopened (observation-status appeal addition dropped the source's 'past hospital stays back to January 2009' scope: retrospective window closed 2 Jan 2026, stays from 14 Feb 2025 use a fast appeal with notice CMS-10868; EHRS Care Coordinator sentence limited in the source to questions about the 2023 enhancements). Quotecheck 22/22. Fix queued as improve task.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/parent-keeps-falling-at-home-illinois.md"
+   },
+   "done_utc": "2026-11-29T17:58Z",
+   "minutes": 3
+  },
+  {
+   "id": "ACQ-268",
+   "task": "Apply the two reopened corrections from the Reader check 2026-11-29 in ops/reviews/parent-keeps-falling-at-home-illinois.md (observation-status appeal scope; EHRS Care Coordinator scope)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "improve:parent-keeps-falling-at-home-illinois:reopen1",
+   "priority": 1,
+   "evidence": "Reader check 2026-11-29 on dd3a050: Reopened",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one correction commit on drafts with all checks passing; packet line added; verify task added",
+   "status": "done",
+   "found_utc": "2026-11-29T17:58Z",
+   "result": "Applied the two reopened corrections on drafts 4945616: observation-status appeal now scoped (fast appeal with notice CMS-10868 for stays from 14 Feb 2025; retrospective window for 2009-13 Feb 2025 admissions ended 2 Jan 2026; Original Medicare only), both Medicare.gov appeal pages read and added to Sources; EHRS Care Coordinator sentence limited to the new fall-detection and GPS options. Checks pass; quotecheck 23/23.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "drafts 4945616"
+   },
+   "done_utc": "2026-11-29T17:59Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -7636,7 +7680,7 @@
   "picked": "ACQ-261 done, ACQ-262 waiting_on_data, ACQ-263 waiting_on_data",
   "why": "Worked: SC5 recheck reopened C1/C2 (measure from 12 Dec), cleared 3 held operator drafts (pages live); stopped: no-worthwhile-work; resume: publish-ready sweep 18:13Z"
  },
- "last_verified_action": "ACQ-266 done 2026-11-29T17:55Z: Applied corrections 1-7 (Original Medicare scope on observation rule, ABN, rehab benefit-period costs, PT and DME 20%, Wellness visit costs; CMS first-AWV vs l…",
+ "last_verified_action": "ACQ-268 done 2026-11-29T17:59Z: Applied the two reopened corrections on drafts 4945616: observation-status appeal now scoped (fast appeal with notice CMS-10868 for stays from 14 Feb 2025; ret…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -8383,13 +8427,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe1cfDTF5zXL8L5t17",
-   "utc": "2026-11-29T17:55Z",
+   "utc": "2026-11-29T17:59Z",
    "since_utc": "2026-11-29T17:42Z",
-   "productive_min": 13,
+   "productive_min": 17,
    "deliverables": [
     "guide:drafts ac3cb09",
     "review_packet:ops/reviews/parent-keeps-falling-at-home-illinois.md",
-    "correction:drafts dd3a050"
+    "correction:drafts dd3a050",
+    "verification:ops/reviews/parent-keeps-falling-at-home-illinois.md",
+    "correction:drafts 4945616"
    ]
   },
   "monitor": {
