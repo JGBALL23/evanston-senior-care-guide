@@ -7442,6 +7442,32 @@
    },
    "done_utc": "2026-11-29T16:46Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-260",
+   "task": "Build 'Home care in Evanston: how to find and check help at home' as a page in a review pull request against main (stacked on #109): the difference between Medicare home health and paid in-home help, how to check that an agency serving Evanston is licensed by IDPH (its own lookup), Medicare Care Compare for home health agencies, the state's Community Care Program in-home service, the Health Care Worker Registry, and whom to call in Evanston; each from the official page read today. No agency named or ranked; no price; standard tour shortcut; independent reader review.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "local:evanston-home-care",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "priority": 2,
+   "evidence": "Google autocomplete 29 Nov 2026 for 'home care evanston' returns 'home health care evanston il', 'home health evanston' and 'custom home care evanston il'; no live page answers home care for an Evanston address (live guides cover Medicare home health, CCP and caregiver background checks statewide). Supervisor addenda 7 and 8 (29 Nov): public evidence such as today's autocomplete is enough for a page a family near Evanston needs before choosing senior living.",
+   "expected_tour_acquisition_value": "Families arranging help at home are weighing home care against moving; the page ranks for a local query and leads to the home-care-or-assisted-living comparison and the tour shortcut.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "page in a review PR against main with an independent reader's verdict publish-ready (or corrections verified) and all suites passing",
+   "score": 6.0,
+   "status": "dropped",
+   "found_utc": "2026-11-29T16:47Z",
+   "result": "Dropped before building: an Evanston home-care page would be a keyword variant. Read 29 Nov 2026: IDPH Home Services Agencies page (licensing, complaints, background-check forms; no lookup by town), and the live guides home-care-or-assisted-living-illinois, illinois-home-caregiver-background-check and medicare-home-health-care already cite the same IDPH, Medicare and IDoA pages. The only Evanston-specific routes (City Senior Services, Senior HelpLine, Caregiver Resource Center for Evanston Township, CCP in-home help) are on the who-to-call (#106) and respite (#109) pages. Reopen only if an official source gives Evanston-specific home-care information or Search Console shows the query.",
+   "deliverable": {
+    "type": "verdict",
+    "ref": "local:evanston-home-care"
+   },
+   "done_utc": "2026-11-29T16:47Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -7452,7 +7478,7 @@
   "picked": "ACQ-238 waiting_on_data (postponement 2, to 30 Nov 15:00Z); PJ03 project step waiting; ACQ-212 still waiting_on_owner (#104 open)",
   "why": "Worked: ACQ-238 audit postponed (ilga.gov still unreadable), PJ03 waiting for operator's first calendar slot; stopped: no-worthwhile-work; resume: SC5 scout 16:00Z, monitor 17:15Z"
  },
- "last_verified_action": "ACQ-259 done 2026-11-29T16:46Z: Package #102 merged 29 Nov 09:44Z. All six contained PRs (#101, #97, #98, #99, #100, #103) show merged on GitHub (read 29 Nov 2026), so none is left over and n…",
+ "last_verified_action": "ACQ-260 dropped 2026-11-29T16:47Z: Dropped before building: an Evanston home-care page would be a keyword variant. Read 29 Nov 2026: IDPH Home Services Agencies page (licensing, complaints, back…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -8200,7 +8226,7 @@
    "holder": "cse_014eaiScmZ3tFCUaHmUKKC9k",
    "utc": "2026-11-29T16:47Z",
    "since_utc": "2026-11-29T15:27Z",
-   "productive_min": 32,
+   "productive_min": 33,
    "deliverables": [
     "review_packet:ops/reviews/nursing-homes-evanston.md",
     "verification:ops/reviews/nursing-homes-evanston.md",
@@ -8219,7 +8245,8 @@
     "review_packet:ops/reviews/evanston-respite-care.md",
     "verification:ops/reviews/evanston-respite-care.md",
     "publish_pr:#109",
-    "verification:#102"
+    "verification:#102",
+    "verdict:local:evanston-home-care"
    ]
   },
   "monitor": {
