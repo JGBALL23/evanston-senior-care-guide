@@ -7826,12 +7826,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScHBzLRmL74WPzKtx1",
-   "utc": "2026-11-29T10:02Z",
+   "utc": "2026-11-29T10:04Z",
    "since_utc": "2026-11-29T09:57Z",
    "productive_min": 2,
    "deliverables": [
     "demand_topic:drafts aa0e756"
-   ]
+   ],
+   "current": {
+    "what": "plan:demand",
+    "since_utc": "2026-11-29T10:04Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-11-29T05:15Z"
@@ -10530,9 +10534,9 @@
     "plan_cooldown_hours": 24,
     "open_prs": [],
     "owner_open": 0,
-    "cooldown_until_utc": "",
-    "last_planned_utc": "2026-11-28T06:45Z",
-    "last_plan_result": "Search Console (25 Nov read, same as last pass): no new uncovered Illinois query. Public questions searched 28 Nov: deducting a parent's assisted living or memory care costs (national tax-software forum 2020-03-05, 2024-06-16; national retiree forum 2023-03-01) is uncovered on main, drafts and DEMA…"
+    "cooldown_until_utc": "2026-11-30T10:04Z",
+    "last_planned_utc": "2026-11-29T10:04Z",
+    "last_plan_result": "Planned 29 Nov 2026 from the demand-questions sweep run minutes earlier in this session (same evidence: public family questions and Make's 25 Nov Search Console read). It added the nursing-home bed-hold topic (ACQ-242, drafts aa0e756); DEMAND.md Open now holds 2 topics. No further candidate passed:…"
    },
    {
     "id": "search",
@@ -10560,9 +10564,9 @@
     "plan_cooldown_hours": 72,
     "open_prs": [],
     "owner_open": 0,
-    "cooldown_until_utc": "",
-    "last_planned_utc": "2026-11-28T22:16Z",
-    "last_plan_result": "Crawl of the live site on 28 Nov 2026 after package #91 went live (main 86b8b6a): sitemap.xml 49 URLs, all HTTP 200, and identical to main's _dist sitemap; robots.txt allows all but /t/ and names the sitemap; 56 distinct internal hrefs and srcs across all 49 pages, all 200; 46 guide pages live, mat…"
+    "cooldown_until_utc": "2026-12-02T10:04Z",
+    "last_planned_utc": "2026-11-29T10:04Z",
+    "last_plan_result": "Checked 29 Nov 2026 on a clone of main f6ef68e (package #102, merged 09:44 UTC): node test.js 768/768 passed; node check-guides.js 3797 passed, 0 failed; check-mobile-nav.py reports the portable suites only. Live sitemap: 49 URLs, every one HTTP 200. check-citations.sh: 173 citations, 15 'dead', al…"
    },
    {
     "id": "conversion",
@@ -10721,6 +10725,8 @@
    }
   ],
   "log": [
+   "2026-11-29T10:04Z demand +0: Planned 29 Nov 2026 from the demand-questions sweep run minutes earlier in this session (same evidence: public family questions and Make's 25 Nov Search Consol…",
+   "2026-11-29T10:04Z technical +0: Checked 29 Nov 2026 on a clone of main f6ef68e (package #102, merged 09:44 UTC): node test.js 768/768 passed; node check-guides.js 3797 passed, 0 failed; check…",
    "2026-11-29T09:58Z publish +0: Read 29 Nov 2026: slugs in build-guides.py on drafts (47) and on main (47) after package #102 merged: no page on drafts is missing from main, so no packet wait…",
    "2026-11-29T09:58Z search +0: Read 29 Nov 2026: Make's Search Console read of 25 Nov (period to 22 Nov, already in scoreboard), main's build-guides.py and _dist titles, descriptions and h1 …",
    "2026-11-29T07:08Z build +0: Build lane, 29 Nov 2026. Evidence read in this session: Make's Search Console read of 25 Nov (period 26 Oct-22 Nov, already recorded; no newer read) - every qu…",
@@ -10758,9 +10764,7 @@
    "2026-11-25T06:37Z build +0: Same evidence pass as sweep asset-gaps 2026-11-25 (which added and completed ACQ-083, LTC insurance guide). Remaining candidates failed: Illinois memory-care r…",
    "2026-11-25T06:37Z demand +0: Same evidence pass as sweep demand-questions 2026-11-25: the one qualifying question (LTC insurance and assisted living) was built directly (ACQ-083); assisted…",
    "2026-11-25T06:30Z search +0: 2026-11-25 06:3xZ crawl of the live sitemap (36 URLs): all 200, canonical self, one h1 each, descriptions 145-172 chars; only the home page and /assisted-livin…",
-   "2026-11-25T06:30Z distribution +0: 2026-11-25: state.json (operator last run 03:40Z) holds no pending facebook_post action; P-1122-01 and P-1124-01 completed; next post 15:00Z is the operator's …",
-   "2026-11-25T01:43Z publish +0: Read 7 packets in ops/reviews/ and compared each page's GUIDES dict on drafts with #90's branch (claude/publish-batch-20261125-1): all 7 are in #90; difference…",
-   "2026-11-25T01:04Z publish +1: Read ops/reviews/ (7 packets with counts lines): 3 publish-ready, 4 publish-ready after corrections now verified (ACQ-064..067). One batch task passed the gate…"
+   "2026-11-25T06:30Z distribution +0: 2026-11-25: state.json (operator last run 03:40Z) holds no pending facebook_post action; P-1122-01 and P-1124-01 completed; next post 15:00Z is the operator's …"
   ],
   "budget_hours_per_day": 8,
   "budget_hours_per_week": 40,
