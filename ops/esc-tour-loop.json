@@ -289,6 +289,21 @@
    "found_utc": "2026-11-29T16:50Z",
    "not_before_utc": "2026-12-12T15:00Z",
    "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
+  },
+  {
+   "id": "ACQ-265",
+   "task": "Review parent-keeps-falling-at-home-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:parent-keeps-falling-at-home-illinois",
+   "priority": 1,
+   "evidence": "build commit ac3cb09 on drafts (ACQ-264, cse_014eaiSe1cfDTF5zXL8L5t17)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/parent-keeps-falling-at-home-illinois.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-11-29T17:47Z"
   }
  ],
  "completed": [
@@ -7534,6 +7549,39 @@
    "lesson": "Merges by the supervising session release held operator drafts; the recheck should check go conditions of growth.json ready items too.",
    "done_utc": "2026-11-29T16:50Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-264",
+   "task": "Build a guide on drafts: my parent keeps falling at home in Illinois: what to do next, what Medicare pays for after a fall (rehab, physical therapy, home health, walkers) and what it does not, how to get a falls check and home-safety help, whom to call near Evanston, and when repeated falls mean it is time to compare more support (home care, assisted living). Official sources only (CDC, Medicare.gov, IDoA/Illinois, City of Evanston), quotations copied exactly, scope rule, no medical advice beyond what the cited source says, standard tour shortcut; independent reader review.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:parent-keeps-falling-illinois",
+   "evidence": "Google autocomplete read 29 Nov 2026: 'elderly parent falling a lot', 'what to do when elderly parent falls', 'elderly parent fall hip fracture what to expect', 'parent keeps falling at home', 'does medicare cover rehab after a fall'. No guide on main (48 slugs) or drafts covers falls; DEMAND.md Open/Done list none. TOURS FIRST addendum 29 Nov (a): a need a family near Evanston has in the months before choosing senior living; public evidence (autocomplete) is enough.",
+   "expected_tour_acquisition_value": "Repeated falls are one of the commonest triggers for a family to start comparing assisted living; a sourced next-steps page meets adult children at that moment and points to the assessment, the tour checklist and the disclosed tour request.",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "Guide built on drafts with build-guides.py meeting ROUTINE.md, five checks passing, quotation checker all FOUND, pushed to drafts, DEMAND.md Done line added, and review task review:<slug> added for an independent reader.",
+   "score": 4.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-11-29T17:43Z",
+   "result": "Built /guides/parent-keeps-falling-at-home-illinois/ on drafts (ac3cb09) for autocomplete demand read 29 Nov 2026 ('elderly parent falling a lot', 'what to do when elderly parent falls', 'parent keeps falling at home', 'does medicare cover rehab after a fall'). Covers: ambulance coverage, inpatient vs observation and the Original Medicare 3-day SNF rule (ACO and Medicare Advantage waivers), inpatient rehab, outpatient PT (no annual limit), home health homebound test, walkers/canes as DME, what home health does not pay for, falls review at the yearly Wellness visit (Medicare.gov + CMS provider guidance), IDoA Senior HelpLine/AAA, CCP Emergency Home Response Service with the 2023 fall-detection option; links to 7 live guides and the assessment. 12 sources, all Medicare.gov/CMS/IDoA read 29 Nov. Refused: medical advice on head injuries and blood thinners (no allowed-host source), CDC statistics (host not allowed). DEMAND.md Done line in the same commit. Review queued for an independent reader.",
+   "verdicts": [],
+   "sources": [
+    "medicare.gov/coverage: ambulance-services, skilled-nursing-facility-care, inpatient-rehabilitation-care, physical-therapy-services, home-health-services, walkers, canes, yearly-wellness-visits",
+    "cms.gov annual-wellness-visit",
+    "ilaging.illinois.gov press-release.25442, press-release.27028, programs/ccp.html"
+   ],
+   "checks": "build: 52 URLs; test.js 669/669 passed; check-guides.js 3150 passed, 0 failed; check-citations: all 141 citations resolve; check-mobile-nav: SKIPPED (websockets not installed); quotecheck 19/19 found",
+   "deliverable": {
+    "type": "guide",
+    "ref": "drafts ac3cb09"
+   },
+   "done_utc": "2026-11-29T17:47Z",
+   "minutes": 5
   }
  ],
  "blocked": [],
@@ -7544,7 +7592,7 @@
   "picked": "ACQ-261 done, ACQ-262 waiting_on_data, ACQ-263 waiting_on_data",
   "why": "Worked: SC5 recheck reopened C1/C2 (measure from 12 Dec), cleared 3 held operator drafts (pages live); stopped: no-worthwhile-work; resume: publish-ready sweep 18:13Z"
  },
- "last_verified_action": "ACQ-261 done 2026-11-29T16:50Z: SC5 Recheck run 29 Nov 2026 against PR states (GitHub API), ops/live.json and live pages. Reopened C1 (PR #86 checklist tour line merged and live 28 Nov) and C…",
+ "last_verified_action": "ACQ-264 done 2026-11-29T17:47Z: Built /guides/parent-keeps-falling-at-home-illinois/ on drafts (ac3cb09) for autocomplete demand read 29 Nov 2026 ('elderly parent falling a lot', 'what to do …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -8291,8 +8339,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe1cfDTF5zXL8L5t17",
-   "utc": "2026-11-29T17:42Z",
-   "since_utc": "2026-11-29T17:42Z"
+   "utc": "2026-11-29T17:47Z",
+   "since_utc": "2026-11-29T17:42Z",
+   "productive_min": 5,
+   "deliverables": [
+    "guide:drafts ac3cb09"
+   ]
   },
   "monitor": {
    "last_utc": "2026-11-29T16:47Z"
@@ -11198,7 +11250,7 @@
      106,
      109
     ],
-    "owner_open": 3,
+    "owner_open": 1,
     "cooldown_until_utc": "2026-11-29T19:08Z",
     "last_planned_utc": "2026-11-29T07:08Z",
     "last_plan_result": "Build lane, 29 Nov 2026. Evidence read in this session: Make's Search Console read of 25 Nov (period 26 Oct-22 Nov, already recorded; no newer read) - every query with 3 or more impressions maps to a live page; main and drafts build-guides.py slugs and h1s (46 on drafts after this session's d609368…",
