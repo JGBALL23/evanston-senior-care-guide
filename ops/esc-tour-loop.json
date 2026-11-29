@@ -226,9 +226,9 @@
    "score": 3.0,
    "status": "waiting_on_data",
    "found_utc": "2026-11-29T07:07Z",
-   "not_before_utc": "2026-11-29T15:00Z",
+   "not_before_utc": "2026-11-30T15:00Z",
    "waiting_for": "ilga.gov readable from the worker: on 29 Nov 2026 07:2xZ quotecheck could not read 9 of the 13 cited pages (all ilga.gov statute and rule pages; curl TLS refusal through the proxy, WebFetch HTTP 503 on four tried). The audit needs every source read today; retry after 15:00Z.",
-   "note": "Readable today: Medicare Care Compare, IDPH nursing homes, IDPH quarterly reports, IDPH assisted living. Nothing audited yet; no packet written."
+   "note": "Readable today: Medicare Care Compare, IDPH nursing homes, IDPH quarterly reports, IDPH assisted living. Nothing audited yet; no packet written. | 2026-11-29 cse_014eaiScoBH9h6nhKP1p3tCa: postponement 2: ilga.gov still unreadable (curl exit 60 TLS through the proxy on the ILCS and JCAR pages; WebFetch HTTP 503 on the ILCS act page). At a third postponement this goes into the package as one decision (who can make ilga.gov readable: the supervising session's network policy)."
   }
  ],
  "completed": [
@@ -7826,8 +7826,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScoBH9h6nhKP1p3tCa",
-   "utc": "2026-11-29T14:41Z",
-   "since_utc": "2026-11-29T14:41Z"
+   "utc": "2026-11-29T14:42Z",
+   "since_utc": "2026-11-29T14:41Z",
+   "productive_min": 0,
+   "deliverables": [
+    "project:PJ03 execute"
+   ]
   },
   "monitor": {
    "last_utc": "2026-11-29T05:15Z"
@@ -12236,7 +12240,7 @@
     "metric": "Genuine visitors per post by ref tag, checklist opens and tour-form views from them; posts removed or declined.",
     "why": "Scoreboard 23-26 Nov 2026: Facebook brought 16 of 25 genuine visitors; no other channel has produced a measured visitor. Frontier F05 left it on watch for operator supply.",
     "plan": "1 Investigate: which group posts brought visitors (ref tags), what each group's rules allow, which questions families ask there. 2 Strategy: a four-week calendar per town of genuinely useful posts answering real questions, each pointing to one sourced guide, within group rules. 3 Build: the post texts as prepared items for the outreach operator. 4 Execute only through the operator; measure each post; drop what does not work.",
-    "next_step": "Execute: when state.json shows the operator's facebook_post action for a calendar slot due within 48 h, write its final post_text (step 8b) from the calendar; measure each post by tag at +24h/+48h; at 4 weeks apply the kill rule.",
+    "next_step": "Execute: when state.json shows the operator's facebook_post action for a calendar slot due within 48 h (first slot Mon 30 Nov, Rogers Park News), write its final post_text (step 8b) from the calendar; measure each post by tag at +24h/+48h; at 4 weeks apply the kill rule.",
     "kill_when": "Four weeks of calendar with fewer than 10 genuine visitors in total, or group rules that forbid it.",
     "stage": "execute",
     "status": "waiting",
@@ -12254,10 +12258,16 @@
       "run": "cse_014eaiSeLUyuyJkYCTLw4xJi",
       "result": "Waiting on the outreach operator to schedule the first calendar slot (Mon 30 Nov, Rogers Park News); calendar and texts are prepared at research/facebook-four-week-calendar.md (drafts c808dca).",
       "stage": "execute"
+     },
+     {
+      "utc": "2026-11-29T14:42Z",
+      "run": "cse_014eaiScoBH9h6nhKP1p3tCa",
+      "result": "Checked 29 Nov 2026: ops/state.json (operator last_run 29 Nov) actions hold no facebook_post with status pending or scheduled; every facebook_post is completed (F-1118-01, P-1120-01, P-1122-01, P-1124-01, F-1125-01, F-1126-01) or blocked (B-EE, B-GNN). growth.json ready already holds post_text P-1203-OEP (ready) for the 3 Dec OEP slot, so no new post_text is due (step 8b needs a pending action within 48 h). Nothing to write this session; the calendar at research/facebook-four-week-calendar.md (drafts c808dca) stands. Next check: when the operator adds the first calendar slot (Mon 30 Nov, Rogers Park News) to state.json actions.",
+      "stage": "execute"
      }
     ],
-    "not_before_utc": "2026-11-29T15:00Z",
-    "updated_utc": "2026-11-28T00:20Z"
+    "not_before_utc": "2026-11-30T15:00Z",
+    "updated_utc": "2026-11-29T14:42Z"
    },
    {
     "id": "PJ04",
