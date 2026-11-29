@@ -575,6 +575,11 @@ SRC = {
                               'https://www.illinois.gov/content/dam/soi/en/web/gac/forms/documents/poa-property-july2011.pdf'),
     "idoa_aps_poa": ('Illinois Department on Aging — Adult Protective Services training: Powers of Attorney (PDF)',
                      'https://ilaging.illinois.gov/content/dam/soi/en/web/aging/protectionadvocacy/aps-toolkit/powers-of-attorney-presentation-slides.pdf'),
+    # Fast-appeal guide, observation section, 2026-11-29.
+    "medicare_obs_status_appeal": ('Medicare.gov — Appeal when a hospital changes your status from "inpatient" to "outpatient getting observation services"',
+                                   'https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/original-medicare/appeal-part-a-hospital-status-change'),
+    "medicare_obs_retro_appeal": ('Medicare.gov — Appealing a change in status during a hospital stay',
+                                  'https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/original-medicare/denial-part-a-hospital-status'),
 }
 
 
@@ -6476,7 +6481,8 @@ GUIDES = [
         "bridge": ("Winning a few more covered days is a different question from "
                "knowing what level of care your parent will need once those days "
                "run out."),
-        "reviewed": "2026-11-23",
+        "reviewed": "2026-11-29",
+        "listed": "2026-11-23",
         "title": "Discharged Too Soon? How a Medicare Fast Appeal Works",
         "h1": "My parent is being discharged from the hospital or from rehab too soon. Can we appeal?",
         "desc": ("Medicare gives patients leaving a hospital or a skilled nursing "
@@ -6497,7 +6503,7 @@ GUIDES = [
                    "than noon the day before the termination date listed on the "
                    "notice.&rdquo; The notice your parent is given tells you how to "
                    "ask."),
-        "sources": srcs("medicare_fast_appeals", "medicare_discharge_checklist"),
+        "sources": srcs("medicare_fast_appeals", "medicare_discharge_checklist", "medicare_obs_status_appeal", "medicare_obs_retro_appeal"),
         "body": [
             ("Two settings, two notices", [
                 "<p>Everything turns on a written notice, and which one your "
@@ -6634,7 +6640,23 @@ GUIDES = [
                 "were admitted to the hospital as an inpatient and the hospital "
                 "changed your status to &lsquo;outpatient getting observation "
                 "services.&rsquo;&rdquo; It points to a separate appeal process "
-                "for that. See "
+                "for that, listed under appeals in Original Medicare. There, "
+                "Medicare.gov says this right applies if your parent was "
+                "hospitalized on or after 14 February 2025. Before leaving the "
+                "hospital they should get a &ldquo;Medicare Change of Status Notice "
+                "(CMS-10868)&rdquo;; if they don&rsquo;t, ask for it. Medicare.gov "
+                "says it is best to file while still in the hospital, but appeal "
+                "rights continue after leaving: follow the instructions on the "
+                "notice or, if you can&rsquo;t find it, contact your state&rsquo;s "
+                "Beneficiary and Family Centered Care Quality Improvement "
+                "Organization (BFCC-QIO). It says the BFCC-QIO decides about 2 "
+                "days after the appeal is filed.</p>",
+                "<p>For older stays, admitted as an inpatient between 1 January "
+                "2009 and 13 February 2025, Medicare.gov describes a different, "
+                "retrospective appeal. Its filing period ended on 2 January 2026, "
+                "and later requests are denied unless there is good cause for "
+                "filing late.</p>",
+                "<p>See "
                 '<a href="/guides/does-medicare-pay-for-senior-care/">Does '
                 "Medicare pay for assisted living or nursing home care?</a> for "
                 "what Medicare covers after a hospital stay, and what it never "
