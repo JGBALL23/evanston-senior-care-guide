@@ -6897,10 +6897,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-11-29T05:26Z",
+  "utc": "2026-11-29T06:16Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-233 done, ACQ-234 done, ACQ-235 done",
-  "why": "Worked: #91 confirmed live and #90 superseded; package #102 cut (six PRs, second cut added #103); 1 genuine visitor reached the assessment and plan-visit form, 0 tour requests. stopped: no-worthwhile-work; resume: project step 06:00Z"
+  "picked": "ACQ-118 waiting_on_data; PJ07 step measure/waiting",
+  "why": "Worked: PJ07 Edgewater Village draft em-1129a ready for operator; partnerships planned +0; publish-ready, site-health, search-console sweeps clean; ACQ-118 postponed (ilga.gov unreadable). stopped: no-worthwhile-work; resume: backlog discovery 06:49Z"
  },
  "last_verified_action": "ACQ-235 done 2026-11-29T05:23Z: Review PR #103 (claude/va-caregiver-title-program, 4bf86bf) against main: va-caregiver-support-program title 'VA Caregiver Programs: PCAFC Stipend and Caregive…",
  "last_stop": {
@@ -6982,7 +6982,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "Next due: project step 06:00Z, sweeps publish-ready 06:18Z and site-health 06:34Z, ACQ-118 06:45Z, search-console sweep 06:46Z, backlog discovery 06:49Z. Package #102 (#101, #97, #98, #99, #100, #103) waits for the supervising session to merge; ACQ-212 waits on line A (irs.gov as a citation host).",
+ "next_discovery": "Backlog discovery due 06:49Z, asset-gaps sweep 07:28Z, PJ07 measure after the operator ships em-1129a (not before 30 Nov 15:00Z); ACQ-118 waits on a readable ilga.gov (30 Nov 06:45Z). Waiting on Joseph: irs.gov citation host (ACQ-212, decision A).",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -7639,18 +7639,67 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScmMPc2UEoDUfoat8T",
-   "utc": "2026-11-29T06:16Z",
-   "since_utc": "2026-11-29T06:12Z",
-   "productive_min": 5,
-   "deliverables": [
-    "project:PJ07 measure"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-11-29T05:15Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScmMPc2UEoDUfoat8T",
+    "start_utc": "2026-11-29T06:12Z",
+    "end_utc": "2026-11-29T06:16Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: PJ07 Edgewater Village draft em-1129a ready for operator; partnerships planned +0; publish-ready, site-health, search-console sweeps clean; ACQ-118 postponed (ilga.gov unreadable). stopped: no-worthwhile-work; resume: backlog discovery 06:49Z",
+    "done": 0,
+    "changed": 6,
+    "tasks": "ACQ-118 waiting_on_data; PJ07 step measure/waiting",
+    "next": "no",
+    "wake_minutes": 30,
+    "next_due_utc": "2026-11-29T06:49Z",
+    "plan_due": false,
+    "saturated": [
+     "demand"
+    ],
+    "budget_used_hours_24h": 2.3,
+    "budget_used_hours_7d": 10.3,
+    "productive_min": 5,
+    "deliverables": [
+     "project:PJ07 measure"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "PJ07 execute: done (Gmail draft em-1129a, growth ready). plan partnerships: +0 (only ACT target R12 handed off; R8 at three proposals without response). sweep publish-ready +0 (all 14 packets on main or in batch #101/package #102). sweep site-health +0 (49 live URLs 200, all runnable suites pass, mobile-nav not run: websockets missing). sweep search-console +0 (no read newer than 25 Nov). ACQ-118 recheck: ilga.gov TLS/503, postponed to 30 Nov 06:45Z. Skipped: demand lane saturated; demand-questions and draft-review waiting on Joseph; build, publish, search, technical planning cooling; backlog discovery resting until 06:49Z; frontier list empty (0 open); package already cut 05:25Z, next 30 N…",
+    "resume_when": "2026-11-29T06:49Z backlog discovery; 07:28Z asset-gaps sweep; 15:00Z project step",
+    "sweep_due_left": [],
+    "sessions_24h": 17,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSfD51uwrdEz93TW2cV",
     "start_utc": "2026-11-29T05:12Z",
@@ -9998,32 +10047,32 @@
    }
   ],
   "next": {
-   "written_utc": "2026-11-29T05:26Z",
+   "written_utc": "2026-11-29T06:16Z",
    "eligible_now": 0,
    "next_due": [
     {
-     "utc": "2026-11-29T06:00Z",
-     "what": "project step"
+     "utc": "2026-11-29T06:49Z",
+     "what": "backlog discovery"
     },
     {
-     "utc": "2026-11-29T06:18Z",
-     "what": "sweep angle publish-ready"
-    },
-    {
-     "utc": "2026-11-29T06:34Z",
+     "utc": "2026-11-29T07:06Z",
      "what": "planner cooldown ends"
     },
     {
-     "utc": "2026-11-29T06:34Z",
-     "what": "sweep angle site-health"
+     "utc": "2026-11-29T07:28Z",
+     "what": "sweep angle asset-gaps"
     },
     {
-     "utc": "2026-11-29T06:45Z",
-     "what": "ACQ-118"
+     "utc": "2026-11-29T15:00Z",
+     "what": "project step"
     },
     {
-     "utc": "2026-11-29T06:46Z",
-     "what": "sweep angle search-console"
+     "utc": "2026-11-29T16:00Z",
+     "what": "SC5"
+    },
+    {
+     "utc": "2026-11-29T17:15Z",
+     "what": "monitor"
     }
    ]
   },
