@@ -294,19 +294,19 @@
    "found_utc": "2026-11-29T15:47Z"
   },
   {
-   "id": "ACQ-250",
-   "task": "Review evanston-who-to-call under the review rules",
+   "id": "ACQ-251",
+   "task": "Verify the corrections to evanston-who-to-call",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:evanston-who-to-call",
+   "key": "verify:evanston-who-to-call:835a65c",
    "priority": 1,
-   "evidence": "Build commit 2fab283 on claude/evanston-who-to-call (ACQ-247, cse_014eaiScmZ3tFCUaHmUKKC9k)",
+   "evidence": "Correction commit 835a65c on claude/evanston-who-to-call per ops/reviews/evanston-who-to-call.md",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/evanston-who-to-call.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-11-29T15:50Z"
+   "found_utc": "2026-11-29T15:54Z"
   }
  ],
  "completed": [
@@ -7214,6 +7214,28 @@
    },
    "done_utc": "2026-11-29T15:47Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-250",
+   "task": "Review evanston-who-to-call under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:evanston-who-to-call",
+   "priority": 1,
+   "evidence": "Build commit 2fab283 on claude/evanston-who-to-call (ACQ-247, cse_014eaiScmZ3tFCUaHmUKKC9k)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/evanston-who-to-call.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-11-29T15:50Z",
+   "result": "Independent reader agent reviewed evanston-who-to-call at 2fab283: 0 quotations, 9/9 cited pages read (all 200), 25 claims checked by hand, all numbers, hours, emails and the $17,500 CCP figure match today. One scope defect (C1: APS hotline in the short answer without 'living in the community', and the IDPH Nursing Home Complaint Hotline for nursing-facility residents). Additions A1-A5 (SLP complaint line, other CCP conditions, CCU map tool, ombudsman referral for homes outside Evanston, City disability exception). Quotations checked: 0. Claims scope-checked: 25. Scope defects: 1. Corrections required: 1. Verdict: publish-ready after corrections; package only with nursing-homes-evanston (stacked on #105).",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/evanston-who-to-call.md"
+   },
+   "done_utc": "2026-11-29T15:53Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -7224,7 +7246,7 @@
   "picked": "ACQ-238 waiting_on_data (postponement 2, to 30 Nov 15:00Z); PJ03 project step waiting; ACQ-212 still waiting_on_owner (#104 open)",
   "why": "Worked: ACQ-238 audit postponed (ilga.gov still unreadable), PJ03 waiting for operator's first calendar slot; stopped: no-worthwhile-work; resume: SC5 scout 16:00Z, monitor 17:15Z"
  },
- "last_verified_action": "ACQ-246 done 2026-11-29T15:47Z: Independent reader agent checked 790d614: the one changed sentence (R2 replaced by a link to the live fast-appeal guide) holds; no rule, date or payer of its o…",
+ "last_verified_action": "ACQ-250 done 2026-11-29T15:53Z: Independent reader agent reviewed evanston-who-to-call at 2fab283: 0 quotations, 9/9 cited pages read (all 200), 25 claims checked by hand, all numbers, hours,…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -7970,18 +7992,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScmZ3tFCUaHmUKKC9k",
-   "utc": "2026-11-29T15:50Z",
+   "utc": "2026-11-29T15:55Z",
    "since_utc": "2026-11-29T15:27Z",
-   "productive_min": 8,
+   "productive_min": 11,
    "deliverables": [
     "review_packet:ops/reviews/nursing-homes-evanston.md",
     "verification:ops/reviews/nursing-homes-evanston.md",
     "publish_pr:#105",
-    "project:PJ06 build"
+    "project:PJ06 build",
+    "review_packet:ops/reviews/evanston-who-to-call.md"
    ],
    "current": {
-    "what": "ACQ-250",
-    "since_utc": "2026-11-29T15:50Z"
+    "what": "ACQ-251",
+    "since_utc": "2026-11-29T15:55Z"
    }
   },
   "monitor": {
