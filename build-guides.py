@@ -543,6 +543,8 @@ SRC = {
                                'https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage'),
     "medicare_sep": ('Medicare.gov — Special Enrollment Periods',
                      'https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods'),
+    "medigap_how": ('Medicare.gov — How does Medigap work?',
+                    'https://www.medicare.gov/health-drug-plans/medigap/basics/how-medigap-works'),
     "medigap_switch": ('Medicare.gov — Can I switch or drop my Medigap policy?',
                        'https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies/switch-drop'),
     "medigap_guide_02110": ('Medicare.gov — Choosing a Medigap Policy (publication 02110)',
@@ -808,7 +810,7 @@ GUIDES = [
                    "from day 101 you pay everything. A Medicare Advantage plan may charge "
                    "a copayment during the first 20 days, so check with the plan."),
         "sources": srcs("mcosts", "msnf", "jimmo", "mltc", "mstatus", "mstatusfast",
-                        "mjoin", "msep", "mpartb", "mparta", "mpartd", "mhha",
+                        "mjoin", "msep", "mpartb", "mparta", "mpartd", "medigap_how", "mhha",
                         "mhospice", "medicare_cog", "mcompare_ma", "mpace", "hfs_slf",
                         "cms_bp7_hh", "hfs_pace_zip"),
         "body": [
@@ -1005,6 +1007,25 @@ GUIDES = [
                 "Original Medicare.&rdquo; A parent who returns to Original Medicare "
                 "this way can also join a separate Medicare drug plan. A parent in "
                 "Original Medicare cannot use this window to join a plan.</p>",
+                "<p>One caution before your parent drops a Medicare Advantage plan "
+                "in either window: what happens to Medigap. For a parent who dropped "
+                "a Medigap policy to join a Medicare Advantage Plan, Medicare.gov "
+                "warns that on switching back to Original Medicare &ldquo;you may "
+                "not be able to get the same policy back, or in some cases, any "
+                "Medigap policy unless you leave your Medicare Advantage Plan during "
+                "your trial right period.&rdquo; That trial right period is a single "
+                "12 months, and Medicare.gov describes it for someone who drops a "
+                "Medigap policy to join a Medicare Advantage Plan for the first time. "
+                "For a parent who never had a Medigap policy, the same page says "
+                "that one who joined a Medicare Advantage Plan when first eligible "
+                "for Medicare Part A at 65 &ldquo;can buy certain Medigap policies "
+                "sold by an insurance company in your state if you switch to "
+                "Original Medicare within the first year of joining the Medicare "
+                "Advantage Plan&rdquo;; it does not say what any other parent who "
+                "never had a Medigap policy could buy. Before your parent "
+                "drops a plan, ask the free Illinois counsellors in the guide linked "
+                "at the end of this section what Medigap policy, if any, they could "
+                "get.</p>",
                 "<p>Some moves open their own window. Medicare.gov lists a Special "
                 "Enrollment Period for someone who lives in, or recently moved out "
                 "of, an institution such as a nursing home or rehabilitation "
