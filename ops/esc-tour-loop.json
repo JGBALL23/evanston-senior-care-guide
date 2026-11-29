@@ -12206,9 +12206,9 @@
      110
     ],
     "owner_open": 1,
-    "cooldown_until_utc": "",
-    "last_planned_utc": "2026-11-29T21:42Z",
-    "last_plan_result": "Read 29 Nov 2026: drafts has 51 slugs, main 47; of the 4 not on main, 3 are already in open batch #110 and 1 (life-insurance-pay-for-assisted-living-illinois) has a packet with counts line, verdict publish-ready after corrections and Corrections verified for its latest drafts commit f252d9e. Added …",
+    "cooldown_until_utc": "2026-11-30T09:48Z",
+    "last_planned_utc": "2026-11-29T21:48Z",
+    "last_plan_result": "Read 29 Nov 2026 after ACQ-290: all 4 drafts pages not on main are now in publish batch #110 (cead112); no other packet waits for porting. Nothing to add.",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request"
    },
@@ -12438,6 +12438,7 @@
    }
   ],
   "log": [
+   "2026-11-29T21:48Z publish +0: Read 29 Nov 2026 after ACQ-290: all 4 drafts pages not on main are now in publish batch #110 (cead112); no other packet waits for porting. Nothing to add.",
    "2026-11-29T21:42Z publish +1: Read 29 Nov 2026: drafts has 51 slugs, main 47; of the 4 not on main, 3 are already in open batch #110 and 1 (life-insurance-pay-for-assisted-living-illinois) …",
    "2026-11-29T18:43Z build +0: Read 29 Nov 2026: Google autocomplete for 'reverse mortgage assisted living', 'when is it time for assisted living', 'moving parent to senior living', 'assiste…",
    "2026-11-29T10:04Z demand +0: Planned 29 Nov 2026 from the demand-questions sweep run minutes earlier in this session (same evidence: public family questions and Make's 25 Nov Search Consol…",
@@ -12476,8 +12477,7 @@
    "2026-11-26T00:59Z publish +0: All 8 drafts not on main are in publish batch #90 (LTC insurance ported this session as d00713b); no packet-qualified page outside a batch.",
    "2026-11-26T00:59Z build +1: Evidence: guide index on main (32) and drafts (40), DEMAND Open/Done, Search Console read 25 Nov, dated public questions. Passed: Illinois memory care in assis…",
    "2026-11-25T13:16Z publish +0: Read 8 packets in ops/reviews/: 7 qualify (publish-ready, or after corrections with Corrections verified) and all 7 are in open batch #90 at 4f77740; drafts ha…",
-   "2026-11-25T06:37Z build +0: Same evidence pass as sweep asset-gaps 2026-11-25 (which added and completed ACQ-083, LTC insurance guide). Remaining candidates failed: Illinois memory-care r…",
-   "2026-11-25T06:37Z demand +0: Same evidence pass as sweep demand-questions 2026-11-25: the one qualifying question (LTC insurance and assisted living) was built directly (ACQ-083); assisted…"
+   "2026-11-25T06:37Z build +0: Same evidence pass as sweep asset-gaps 2026-11-25 (which added and completed ACQ-083, LTC insurance guide). Remaining candidates failed: Illinois memory-care r…"
   ],
   "budget_hours_per_day": 0,
   "budget_hours_per_week": 0,
@@ -12522,9 +12522,9 @@
     "evidence": "git diff of main...drafts for new guide slugs; each draft's own cited sources, fetched and read now.",
     "output": "One review task per page (key review:<slug>), worked under the review rules of procedure step 7: quotation checker, wording, the scope rule, figures, links, advice; packet at ops/reviews/<slug>.md with its table, counts line and verdict. Never a page this session built. Deliverable type review_packet.",
     "why": "A draft only helps families once Joseph publishes it; a verified packet turns that into a few-minute decision.",
-    "last_checked_utc": "2026-11-29T09:58Z",
-    "next_check_utc": "2026-11-29T21:58Z",
-    "last_result": "drafts 01e1c97 vs main f6ef68e (29 Nov 2026): the 47 guide slugs in build-guides.py are the same on both branches after package #102 merged; no draft is missing from main, so no page needs a review packet. Nothing to add.",
+    "last_checked_utc": "2026-11-29T21:48Z",
+    "next_check_utc": "2026-11-30T09:48Z",
+    "last_result": "drafts f252d9e vs main f6ef68e (29 Nov 2026): 51 vs 47 guide slugs; the 4 drafts-only pages (dementia-evaluation-parent-illinois, illinois-nursing-home-bed-hold-hospitalization, life-insurance-pay-for-assisted-living-illinois, parent-keeps-falling-at-home-illinois) all have packets with counts line…",
     "last_added": 0
    },
    {
@@ -12679,6 +12679,7 @@
    }
   ],
   "sweep_log": [
+   "2026-11-29T21:48Z draft-review +0: drafts f252d9e vs main f6ef68e (29 Nov 2026): 51 vs 47 guide slugs; the 4 drafts-only pages (dementia-evaluation-parent-illinois, illinois-nursing-home-bed-hol…",
    "2026-11-29T18:43Z asset-gaps +0: Same evidence and the same session as the build plan pass of 29 Nov 2026 (see plan-done build): one asset built and ported (dementia-evaluation-parent-illinois…",
    "2026-11-29T18:03Z publish-ready +2: Checked 29 Nov: worker-built drafts pages not on main per DEMAND.md Done (2) against ops/reviews packets and open PRs (no open publish batch; #101 merged via #…",
    "2026-11-29T10:02Z demand-questions +1: Checked 29 Nov 2026 against the 47 slugs on main and drafts and DEMAND.md Open/Done, with a grep of main's _dist for each candidate. PASSED: nursing home bed h…",
@@ -12737,8 +12738,7 @@
    "2026-11-24T06:34Z demand-questions +0: Same pass as plan:demand 24 Nov: 2 topics committed to DEMAND.md Open (ACQ-051); no further qualifying question found.",
    "2026-11-23T17:44Z competitor-gaps +0: Search 'assisted living Evanston IL' 2026-11-23: top results are directories (seniorliving.org, caring.com, aplaceformom, seniorly). Read their structure vs ou…",
    "2026-11-23T17:43Z search-presence +0: Not repeated: discovery/search_presence was checked 2026-11-22T21:30Z (18 tracked searches, guide appears for 0 in the research index), inside this angle's 72h…",
-   "2026-11-23T17:43Z channel-yield +0: Last 7 days: only fb-rp-1122 (Rogers Park group post, 23 Nov) produced genuine visitors (5 facebook, partial day; tour-form views unreadable that day); fb-wil-…",
-   "2026-11-23T17:43Z search-console +0: Newest Search Console read in state.json is 2026-11-18T16:33Z (16 Nov: 38 impressions, 0 clicks, avg pos 47.4), already the newest scoreboard row; no newer rea…"
+   "2026-11-23T17:43Z channel-yield +0: Last 7 days: only fb-rp-1122 (Rogers Park group post, 23 Nov) produced genuine visitors (5 facebook, partial day; tour-form views unreadable that day); fb-wil-…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
