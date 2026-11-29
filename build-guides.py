@@ -8292,7 +8292,10 @@ GUIDES = [
                 "of the policy's face value for some specific medical conditions, "
                 "such as heart attack, Alzheimer's Disease, or major organ "
                 "transplant.&rdquo; Whether your parent&rsquo;s policy includes such "
-                "a benefit is a question for the insurance company. The table says "
+                "a benefit is a question for the insurance company; the table says: "
+                "&ldquo;Contact the life insurance company that issued the ADB option. "
+                "Find out what you must do to prove you are terminally ill or have a "
+                "qualified covered condition.&rdquo; The table says "
                 "accelerated death benefit options usually pay 50% to 80% of the face "
                 "value, sometimes as a lump sum or monthly payments, and that the "
                 "premiums must keep being paid if the beneficiary is to receive the "
@@ -8336,7 +8339,10 @@ GUIDES = [
                 "paid. Since 1 July 2010, Illinois law bars entering into a viatical "
                 "settlement within 2 years after the policy was issued unless one or "
                 "more specific conditions are met, including the seller being "
-                "diagnosed as terminally or chronically ill.</p>",
+                "diagnosed as terminally or chronically ill. The Department says: "
+                "&ldquo;You should contact the Department before entering into a "
+                "viatical settlement contract less than two years after your life "
+                "insurance policy has been issued.&rdquo;</p>",
                 "<p>Check who you are dealing with. The Department says: &ldquo;Call "
                 "the Department to make sure both the provider and broker are "
                 "licensed.&rdquo; Its toll-free number is (866) 445-5364. It also "
@@ -8352,19 +8358,26 @@ GUIDES = [
                 "value and whole life insurance does. A loan is not free money for "
                 "later: the Department&rsquo;s definition of an accelerated death "
                 "benefit deducts any outstanding policy loans.</p>",
-                "<p>Whichever route your parent takes, the Department&rsquo;s "
-                "advice applies: &ldquo;Realize that after your death the policy may "
-                "not pay your beneficiaries any death benefit.&rdquo; It also says to "
-                "consult a tax or legal advisor before entering into any financial "
-                "agreement.</p>",
+                "<p>Before your parent applies for a viatical settlement or an "
+                "accelerated death benefit, the Department says: &ldquo;Realize that "
+                "after your death the policy may not pay your beneficiaries any death "
+                "benefit.&rdquo; For both, it also says to get tax advice before "
+                "signing, and to &ldquo;Decide how payments from your life insurance "
+                "will affect your eligibility for programs such as Medicaid and "
+                "supplemental Social Security income.&rdquo; The Department&rsquo;s "
+                "page does not say how a policy loan or cashing in the policy changes "
+                "the death benefit, so ask the insurance company in writing before "
+                "your parent borrows or surrenders.</p>",
             ]),
             ("What it can mean for Medicaid later", [
                 "<p>Many families use a policy to pay privately for a few years and "
                 "expect Medicaid to help after that, so look at both together. The "
                 "state&rsquo;s benefits application (ABE) asks about life insurance "
                 "and explains that term insurance &ldquo;will not affect whether you "
-                "can get low- or no-cost health care,&rdquo; while whole life "
-                "insurance has a cash value that may. It adds: &ldquo;Even if you do "
+                "can get low- or no-cost health care&rdquo;, while whole life "
+                "insurance has a cash value that may. It adds: &ldquo;Keep in mind "
+                "that there are many special rules about life insurance with a cash "
+                "value. Even if you do "
                 "have life insurance with a cash value, you may still be able to get "
                 "Medicaid.&rdquo;</p>",
                 "<p>HFS&rsquo;s page on its medical benefits for people 65 and older "
