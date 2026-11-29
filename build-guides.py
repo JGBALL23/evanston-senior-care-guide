@@ -601,6 +601,12 @@ SRC = {
                           'https://ilaging.illinois.gov/programs/alzheimersanddementia.html'),
     "idph_alz_programs": ('Illinois Department of Public Health \u2014 Alzheimer\u2019s Disease Programs and Services',
                           'https://dph.illinois.gov/topics-services/diseases-and-conditions/alzheimers/programs-services.html'),
+    "idoi_viatical_adb": ('Illinois Department of Insurance \u2014 Viatical Settlements, Accelerated Death Benefits',
+                          'https://idoi.illinois.gov/consumers/consumerinsurance/lifeannuities/viatical-settlements-accelerated-death-benefits.html'),
+    "hfs_aabd_medical": ('Illinois HFS \u2014 Healthcare and Family Services Medical Benefits (AABD medical)',
+                         'https://hfs.illinois.gov/medicalclients/health/benefitshfs.html'),
+    "abe_help_life_ins": ('Illinois Application for Benefits Eligibility (ABE) \u2014 Help: Life Insurance',
+                          'https://abe.illinois.gov/access/jsp/access/screener/EN-ACHelp.html'),
 }
 
 
@@ -9005,6 +9011,180 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "life-insurance-pay-for-assisted-living-illinois",
+        "bridge": ("Knowing whether a policy can be turned into money for care is a "
+                   "different question from knowing what kind of care your parent "
+                   "needs now."),
+        "reviewed": "2026-11-29",
+        "title": "Can Life Insurance Pay for Assisted Living? Illinois Options",
+        "h1": "Can we use our parent&rsquo;s life insurance to pay for assisted living in Illinois?",
+        "desc": ("Accelerated death benefits, viatical settlements, cash value and "
+                 "long-term care riders: what Illinois says about each, and what "
+                 "they can do to Medicaid."),
+        "intent": "using a parent's life insurance policy to pay for assisted living or other care",
+        "answer": ("<strong>Sometimes, but rarely by simply claiming the death "
+                   "benefit early.</strong> The Illinois Department of Insurance "
+                   "describes three ways to draw on a policy while the insured person "
+                   "is alive: an accelerated death benefit paid by the insurance "
+                   "company, a viatical settlement in which the policy is sold, and "
+                   "borrowing or cashing in a policy&rsquo;s cash value. Some people "
+                   "also have long-term care benefits built into a life policy. Each "
+                   "route has conditions, and the Department warns that taking an "
+                   "accelerated death benefit can affect Medicaid: &ldquo;If you accept "
+                   "an accelerated death benefit payment, you may become ineligible for "
+                   "Medicaid or other governmental benefits and the benefits may be "
+                   "taxable.&rdquo;"),
+        "sources": srcs("idoi_viatical_adb", "idoi_ltc", "hfs_aabd_medical",
+                        "abe_help_life_ins"),
+        "body": [
+            ("Start with the policy itself", [
+                "<p>Before anything else, find the policy and read what kind it is "
+                "and what riders (add-ons) it carries. The Department of Insurance "
+                "says of an accelerated death benefit: &ldquo;You should check with "
+                "your insurance agent or company to find out if this option is "
+                "available.&rdquo; It adds that some older policies may not include "
+                "one in their terms, while many insurance companies are making the "
+                "option available to their policyholders.</p>",
+                "<p>The Department&rsquo;s long-term care insurance page also says: "
+                "&ldquo;You can also get long-term care benefits through a life "
+                "insurance policy.&rdquo; If your parent&rsquo;s policy has a "
+                "long-term care benefit, the insurance company decides what it pays "
+                "for and when; ask it in writing whether assisted living is covered "
+                "and what your parent has to show to start a claim. "
+                '<a href="/guides/long-term-care-insurance-assisted-living-illinois/">The '
+                "guide to long-term care insurance and assisted living</a> covers the "
+                "questions to ask about benefit triggers and waiting periods.</p>",
+            ]),
+            ("Accelerated death benefits: usually for a terminal illness", [
+                "<p>The Department of Insurance explains: &ldquo;Accelerated Death "
+                "Benefits are paid by an insurance company on an existing policy as a "
+                "percentage of the policy's face value, minus any outstanding policy "
+                "loans.&rdquo; On who can get one, its comparison table says: "
+                "&ldquo;You are usually eligible if you have 24 months or less to "
+                "live and you added this option to your life insurance policy before "
+                "you became terminally ill.&rdquo;</p>",
+                "<p>That is why this route does not fit most parents who are "
+                "simply moving to assisted living. The same table notes one "
+                "exception families of a parent with dementia should know about: "
+                "&ldquo;Illinois law also lets life insurance companies pay up to 75% "
+                "of the policy's face value for some specific medical conditions, "
+                "such as heart attack, Alzheimer's Disease, or major organ "
+                "transplant.&rdquo; Whether your parent&rsquo;s policy includes such "
+                "a benefit is a question for the insurance company; the table says: "
+                "&ldquo;Contact the life insurance company that issued the ADB option. "
+                "Find out what you must do to prove you are terminally ill or have a "
+                "qualified covered condition.&rdquo; The table says "
+                "accelerated death benefit options usually pay 50% to 80% of the face "
+                "value, sometimes as a lump sum or monthly payments, and that the "
+                "premiums must keep being paid if the beneficiary is to receive the "
+                "remaining death benefit.</p>",
+            ]),
+            ("Viatical settlements: selling the policy", [
+                "<p>The Department defines it: &ldquo;A viatical settlement is a "
+                "contractual agreement to provide a life insurance policyholder "
+                "immediate cash in exchange for the sale and transfer of life "
+                "insurance policy ownership rights.&rdquo; The buyer, called a "
+                "viatical settlement provider, pays less than the full death benefit, "
+                "takes over the premiums, and collects the death benefit later; your "
+                "parent&rsquo;s beneficiaries then receive nothing from that "
+                "policy.</p>",
+                "<p>The Department describes a viatical settlement as a way for a "
+                "person who is terminally or chronically ill to sell a policy they "
+                "already have, and says Illinois law places strict and specific "
+                "guidelines on viatical settlements for people who are not. It "
+                "defines a chronic "
+                "illness, for this purpose, as certified within the preceding 12 "
+                "months by a licensed health professional: being unable, for at "
+                "least 90 days, to perform at least two activities of daily living "
+                "(such as eating, toileting, transferring, bathing, dressing or "
+                "continence) without substantial help; needing substantial "
+                "supervision because of severe cognitive impairment; or a similar "
+                "level of disability as determined by the federal Secretary of Health "
+                "and Human Services. Its table adds: &ldquo;Generally, Viatical "
+                "Settlement Providers (VSPs) only buy your policy if you have 24 "
+                "months or less to live. But some may buy policies from people with "
+                "longer life expectancies.&rdquo; It says providers pay a lump sum "
+                "usually from 50% to 85% of the face value, depending on life "
+                "expectancy.</p>",
+                "<p>Before signing, the Department lists protections and warnings "
+                "that must be disclosed to the seller. Among them: &ldquo;Receipt of "
+                "the proceeds of a viatical settlement may adversely affect your "
+                "eligibility for Medicaid or other government benefits or "
+                "entitlement.&rdquo; Some or all of the proceeds may be taxable, they "
+                "may be subject to creditors&rsquo; claims, and the seller can cancel "
+                "the contract before the earlier of 30 calendar days after it is "
+                "executed by all parties or 15 calendar days after the proceeds are "
+                "paid. Since 1 July 2010, Illinois law bars entering into a viatical "
+                "settlement within 2 years after the policy was issued unless one or "
+                "more specific conditions are met, including the seller being "
+                "diagnosed as terminally or chronically ill. The Department says: "
+                "&ldquo;You should contact the Department before entering into a "
+                "viatical settlement contract less than two years after your life "
+                "insurance policy has been issued.&rdquo;</p>",
+                "<p>Check who you are dealing with. The Department says: &ldquo;Call "
+                "the Department to make sure both the provider and broker are "
+                "licensed.&rdquo; Its toll-free number is (866) 445-5364. It also "
+                "warns that an offer of &ldquo;free&rdquo; or &ldquo;no cost&rdquo; "
+                "life insurance may be an illegal scam.</p>",
+            ]),
+            ("Borrowing or cashing in the cash value", [
+                "<p>Among the options to weigh first, the Department suggests: "
+                "&ldquo;You might borrow the cash value of your life insurance policy "
+                "or cancel the policy and take out the cash value.&rdquo; Only "
+                "policies with a cash value allow this; the state&rsquo;s benefits "
+                "application explains that term insurance does not have a cash "
+                "value and whole life insurance does. A loan is not free money for "
+                "later: the Department&rsquo;s definition of an accelerated death "
+                "benefit deducts any outstanding policy loans.</p>",
+                "<p>Before your parent applies for a viatical settlement or an "
+                "accelerated death benefit, the Department says: &ldquo;Realize that "
+                "after your death the policy may not pay your beneficiaries any death "
+                "benefit.&rdquo; For both, it also says to get tax advice before "
+                "signing, and to &ldquo;Decide how payments from your life insurance "
+                "will affect your eligibility for programs such as Medicaid and "
+                "supplemental Social Security income.&rdquo; The Department&rsquo;s "
+                "page does not say how a policy loan or cashing in the policy changes "
+                "the death benefit, so ask the insurance company in writing before "
+                "your parent borrows or surrenders.</p>",
+            ]),
+            ("What it can mean for Medicaid later", [
+                "<p>Many families use a policy to pay privately for a few years and "
+                "expect Medicaid to help after that, so look at both together. The "
+                "state&rsquo;s benefits application (ABE) asks about life insurance "
+                "and explains that term insurance &ldquo;will not affect whether you "
+                "can get low- or no-cost health care&rdquo;, while whole life "
+                "insurance has a cash value that may. It adds: &ldquo;Keep in mind "
+                "that there are many special rules about life insurance with a cash "
+                "value. Even if you do "
+                "have life insurance with a cash value, you may still be able to get "
+                "Medicaid.&rdquo;</p>",
+                "<p>HFS&rsquo;s page on its medical benefits for people 65 and older "
+                "(AABD medical) lists among the assets it does not count: &ldquo;Life "
+                "insurance policies with a total face value of $1,500 or less and all "
+                "term life insurance policies&rdquo;. That page does not say how a "
+                "larger policy with a cash value is counted for long-term care, so "
+                "ask the caseworker before cashing in, selling or borrowing against "
+                "a policy. For Medicaid help in an assisted-living-style setting, see "
+                '<a href="/guides/illinois-supportive-living-program/">the guide to the '
+                "Supportive Living Program</a>; for nursing home care, "
+                '<a href="/guides/illinois-medicaid-long-term-care/">the guide to '
+                "Illinois Medicaid long-term care</a> explains the rules, and "
+                '<a href="/guides/illinois-medicaid-estate-recovery/">the estate '
+                "recovery guide</a> explains why a policy that names a beneficiary is "
+                "treated differently after death.</p>",
+            ]),
+            ("Where this fits", [
+                "<p>A policy is one way to pay; "
+                '<a href="/guides/assisted-living-cost-illinois/">what assisted living '
+                "costs in Illinois</a> tells you how far it may go. If you are not yet "
+                "sure which level of care your parent needs, the free "
+                '<a href="/">six-question assessment</a> on this site gives a starting '
+                "point &mdash; it asks for no name, no email and no phone number, and "
+                "your answers never leave your device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -9255,7 +9435,7 @@ RELATED = {
         "illinois-nursing-home-preadmission-screening"],
     "illinois-medicaid-long-term-care": [
         "illinois-medicaid-estate-recovery",
-        "illinois-nursing-home-responsible-party",
+        "life-insurance-pay-for-assisted-living-illinois",
         "illinois-medicaid-pending-nursing-home"],
     "illinois-care-facility-complaint": [
         "check-illinois-inspection-records",
@@ -9388,7 +9568,7 @@ RELATED = {
     "long-term-care-insurance-assisted-living-illinois": [
         "assisted-living-cost-illinois",
         "illinois-supportive-living-program",
-        "home-care-or-assisted-living-illinois"],
+        "life-insurance-pay-for-assisted-living-illinois"],
     "illinois-memory-care-assisted-living": [
         "levels-of-senior-care-explained",
         "check-illinois-inspection-records",
@@ -9425,6 +9605,10 @@ RELATED = {
         "illinois-memory-care-assisted-living",
         "medicare-guide-model-dementia-care",
         "noticed-changes-in-parent-holiday-visit"],
+    "life-insurance-pay-for-assisted-living-illinois": [
+        "long-term-care-insurance-assisted-living-illinois",
+        "assisted-living-cost-illinois",
+        "illinois-medicaid-long-term-care"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -9933,6 +10117,11 @@ CARDS = {
         "The Medicare memory visits and their cost, why Illinois says to see "
         "a provider first, and the regional Alzheimer's centres serving Cook "
         "County."),
+    "life-insurance-pay-for-assisted-living-illinois": (
+        "Costs",
+        "Can life insurance pay for assisted living?",
+        "Accelerated death benefits, viatical settlements, cash value and "
+        "long-term care riders, and what each can do to Medicaid."),
 }
 
 
