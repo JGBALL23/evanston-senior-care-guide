@@ -247,6 +247,21 @@
    "not_before_utc": "2026-11-30T15:00Z",
    "last_error": "29 Nov 2026 cse_014eaiScmZ3tFCUaHmUKKC9k: the open check (77 Ill. Adm. Code 396.50) and every statutory claim of the PR #10 text rest on ilga.gov, which is unreadable from worker sessions today: curl (with the proxy CA bundle) exit 60 TLS on www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=1224&ChapterID=21, publicacts/fulltext.asp?Name=103-0812, commission/jcar/admincode/077/077003960000500R.html and 07700396sections.html; WebFetch HTTP 503 on the act page and on 077003960000500R.html. Read today: IDPH Life Care Facilities Program page (200; supports only the definition elements, permit, ~90 campuses / 23,000+ units, contact by email with name and address, 14-day rescission period, financial disclosure statement, debt reserve, annual audited statements). IDPH's linked FAQ idph.illinois.gov/about/lifecare_faq.htm returns HTTP 500. gao.gov and ssa.gov are not in main's PRIMARY_HOSTS, so the GAO-10-611 and 1917(g) paragraphs would need other sources. Not built: an IDPH-only page would drop the refund-notice and 14-day-start rules that make the guide worth publishing. Resumes when ilga.gov reads from here or the supervising session supplies a readable copy path.",
    "note": "Postponement 1 (29 Nov). Same ilga.gov blocker as the other ilga-dependent tasks; at the third postponement it goes into the package as one lettered decision naming who can make ilga.gov readable (the supervising session's network policy)."
+  },
+  {
+   "id": "ACQ-244",
+   "task": "Review nursing-homes-evanston under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:nursing-homes-evanston",
+   "priority": 1,
+   "evidence": "Build commit 8ec565d on claude/nursing-homes-evanston (project PJ06, cse_014eaiScmZ3tFCUaHmUKKC9k)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/nursing-homes-evanston.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-11-29T15:35Z"
   }
  ],
  "completed": [
@@ -7844,11 +7859,11 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScmZ3tFCUaHmUKKC9k",
-   "utc": "2026-11-29T15:28Z",
+   "utc": "2026-11-29T15:36Z",
    "since_utc": "2026-11-29T15:27Z",
    "current": {
-    "what": "ACQ-243",
-    "since_utc": "2026-11-29T15:27Z"
+    "what": "ACQ-244",
+    "since_utc": "2026-11-29T15:35Z"
    }
   },
   "monitor": {
