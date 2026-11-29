@@ -67,6 +67,12 @@ const PRIMARY_HOSTS = [
   // Cook County (income-restricted senior apartments in Evanston).
   "cityofevanston.org", // City of Evanston programs
   "thehacc.org",        // Housing Authority of Cook County
+  // irs.gov added 2026-11-29 on the owner's yes of 2026-11-28 to the question
+  // "May guides cite irs.gov?" (ACQ-212), for federal tax rules only: whether
+  // assisted living and memory care costs count as medical expenses is
+  // written only by the IRS. The bar is the same as for every other host:
+  // the page is fetched and read, and the claim comes off the page.
+  "irs.gov",            // IRS publications and topic pages, federal tax rules
 ];
 /* A community's own website is the primary source for its own advertised
    prices, and for nothing else, so no community host joins PRIMARY_HOSTS.
