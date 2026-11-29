@@ -575,6 +575,15 @@ SRC = {
                               'https://www.illinois.gov/content/dam/soi/en/web/gac/forms/documents/poa-property-july2011.pdf'),
     "idoa_aps_poa": ('Illinois Department on Aging — Adult Protective Services training: Powers of Attorney (PDF)',
                      'https://ilaging.illinois.gov/content/dam/soi/en/web/aging/protectionadvocacy/aps-toolkit/powers-of-attorney-presentation-slides.pdf'),
+    # Nursing homes and short-term rehab in Evanston, 2026-11-29.
+    "medicare_snf_hub": ('Medicare.gov — Skilled Nursing Facilities',
+                         'https://www.medicare.gov/providers-services/original-medicare/skilled-nursing'),
+    "idph_nh_selection": ('Illinois Department of Public Health — How to Select a Nursing Home',
+                          'https://dph.illinois.gov/topics-services/health-care-regulation/nursing-homes/selection.html'),
+    "evanston_ombudsman": ('City of Evanston — Long-Term Care Ombudsman',
+                           'https://www.cityofevanston.org/departments/health_human_services/ombudsman_unit/index.php'),
+    "idoa_ombudsman_regions": ('Illinois Department on Aging — Regional Long-Term Care Ombudsman Program contact list',
+                               'https://ilaging.illinois.gov/programs/ltcombudsman/ltcop-regional-ombudsman-public-contact-list.html'),
 }
 
 
@@ -8273,6 +8282,185 @@ GUIDES = [
             ]),
         ],
     },
+    # ----------------------------------------------------------------------
+    # Nursing homes and short-term rehab in Evanston, 2026-11-29 (project
+    # PJ06, ESCG worker). Local-intent page for "nursing home evanston il"
+    # and "skilled nursing facility evanston il" (Google autocomplete, 28 Nov
+    # 2026). Every figure is read off Medicare.gov for 2026 and dated; the
+    # Evanston ombudsman details are read off the City of Evanston's own
+    # page and the Department on Aging's regional list. No facility is
+    # named, counted or ranked.
+    # ----------------------------------------------------------------------
+    {
+        "slug": "nursing-homes-evanston",
+        "bridge": ("Knowing how rehab is paid for does not tell you whether your "
+                   "parent needs a nursing home at all, or something lighter."),
+        "reviewed": "2026-11-29",
+        "title": "Nursing Homes and Short-Term Rehab in Evanston, IL",
+        "h1": "Nursing homes and short-term rehab in Evanston: what to check and what Medicare pays",
+        "desc": ("Choosing a nursing home or rehab in Evanston: what Medicare pays "
+                 "after a hospital stay in 2026, how to check a facility, and "
+                 "Evanston's own ombudsman."),
+        "intent": "local / choosing a facility",
+        "answer": ("<strong>Short-term rehab and a long-term nursing home stay are "
+                   "paid for differently.</strong> After a qualifying hospital stay, "
+                   "Medicare Part A can cover care in a Medicare-certified skilled "
+                   "nursing facility for up to 100 days in each benefit period: in "
+                   "2026, $0 a day for days 1 to 20 after the Part A deductible, "
+                   "and $217 a day for days 21 to 100. Medicare Part A "
+                   "doesn&rsquo;t cover long-term or custodial care in a nursing "
+                   "home. Before choosing a facility in Evanston, look it up on "
+                   "Medicare&rsquo;s Care Compare and in the Illinois Department of "
+                   "Public Health&rsquo;s records, and know that Evanston has its "
+                   "own long-term care ombudsman, run by the City, who also helps "
+                   "families who are only considering a nursing home."),
+        "sources": srcs("msnf", "medicare_snf_hub", "mcompare", "idph_nh",
+                        "idph_nh_selection", "evanston_ombudsman",
+                        "idoa_ombudsman_regions"),
+        "body": [
+            ("Rehab or a long-term stay: two different questions", [
+                "<p>Medicare describes skilled nursing facilities as places for "
+                "people to live temporarily while they&rsquo;re getting "
+                "rehabilitation and medical treatments after hospitalization for "
+                "an illness or injury. It also says skilled care is often given "
+                "in a nursing home, but that Part A doesn&rsquo;t cover long-term "
+                "or custodial care there.</p>",
+                "<p>So the same building in Evanston may offer both, paid for in "
+                "different ways. When a hospital discharge planner mentions "
+                "&ldquo;rehab&rdquo;, the question is what Medicare covers and "
+                "for how long. When a parent can no longer manage at home for "
+                "good, the question is how a long stay is paid for, and Medicare "
+                "is not the answer to that one.</p>"
+            ]),
+            ("What Medicare pays for rehab after a hospital stay", [
+                "<p>Medicare Part A covers skilled nursing facility care only after "
+                "a qualifying inpatient hospital stay: a medically necessary "
+                "inpatient stay of at least 3 days in a row, counting the day of "
+                "admission but not the day of discharge. Time spent under "
+                "observation or in the emergency room before admission does not "
+                "count, even overnight. Medicare.gov says some doctors in an "
+                "Accountable Care Organization with an approved waiver, and some "
+                "Medicare Advantage Plans, may not require the 3 days, so ask "
+                "before discharge.</p>",
+                "<p>Medicare.gov lists these conditions, and all of them must be "
+                "met:</p>"
+                '<ul class="res__list">'
+                "<li>Part A, with days left in the benefit period.</li>"
+                "<li>A qualifying inpatient hospital stay.</li>"
+                "<li>Entering the facility within a short time, generally 30 "
+                "days, of leaving the hospital.</li>"
+                "<li>A doctor or other health care provider has decided that daily "
+                "skilled care is needed, given by or under the supervision of "
+                "skilled nursing or therapy staff.</li>"
+                "<li>The care is given in a Medicare-certified skilled nursing "
+                "facility.</li>"
+                "<li>The skilled care is for a condition treated during the "
+                "hospital stay, or a new condition that started during skilled "
+                "nursing care for it.</li></ul>",
+                "<p><strong>What it costs in 2026</strong>, per benefit period, under "
+                "Original Medicare:</p>"
+                '<ul class="res__list">'
+                "<li>Days 1 to 20: $0 a day after the Part A deductible of $1,736 "
+                "($1,776 in 2027). The deductible is not charged again if it was "
+                "already paid for a hospital stay in the same benefit "
+                "period.</li>"
+                "<li>Days 21 to 100: $217 a day ($222 in 2027).</li>"
+                "<li>Day 101 onwards: you pay all costs.</li></ul>",
+                "<p>Someone in a Medicare Advantage Plan may be charged copayments "
+                "during the first 20 days; Medicare.gov says to check with the "
+                "plan. If the hospital has its own skilled nursing facility and a "
+                "bed is free, your parent may choose to stay there; otherwise you "
+                "may need to find a bed at a separate Medicare-certified "
+                "facility.</p>",
+                "<p>If you are told rehab will end before your parent is ready, "
+                '<a href="/guides/medicare-fast-appeal-hospital-rehab-discharge/">the '
+                "fast appeal guide</a> explains the notices and deadlines.</p>"
+            ]),
+            ("If your parent needs a nursing home for good", [
+                "<p>The Illinois Department of Public Health&rsquo;s booklet on "
+                "selecting a nursing home explains the two labels you will hear. "
+                "An intermediate care facility is for people who need health "
+                "services and some nursing supervision as well as help with "
+                "personal needs; Medicaid may pay for intermediate care, but "
+                "Medicare never does. A skilled nursing facility makes "
+                "round-the-clock nursing available, and in Illinois Medicaid pays "
+                "for it if a physician says such care is needed and the programme "
+                "approves.</p>",
+                "<p>The same booklet advises that, if your parent may need Medicaid, "
+                "you look for a home certified for Medicaid, and if Medicare may "
+                "pay for the first days, one certified for Medicare. Many homes "
+                "are certified for both, and not every home will have a vacancy, "
+                "so a few phone calls first can shorten the list. "
+                '<a href="/guides/illinois-medicaid-long-term-care/">How Illinois '
+                "Medicaid pays for long-term care</a> covers eligibility and "
+                "spend-down.</p>"
+            ]),
+            ("How to check an Evanston nursing home before you choose", [
+                "<p>A facility&rsquo;s name tells you little about the care it "
+                "gives, the state&rsquo;s booklet says, so visit and talk to the "
+                "administrator. Before you go:</p>"
+                '<ul class="res__list">'
+                "<li><strong>Medicare Care Compare.</strong> Look up each Evanston "
+                "facility you are considering on "
+                '<a href="https://www.medicare.gov/care-compare/">Care Compare</a>, '
+                "Medicare&rsquo;s tool for nursing homes and skilled nursing "
+                "facilities.</li>"
+                "<li><strong>The state&rsquo;s records.</strong> The Illinois "
+                "Department of Public Health licenses and inspects nursing homes, "
+                "publishes a listing of Illinois nursing homes by county with the "
+                "type of payment accepted, the number of beds and the type of "
+                "licence, and a quarterly report of nursing home violations. "
+                '<a href="/guides/check-illinois-inspection-records/">How to check '
+                "an Illinois care community&rsquo;s inspection record</a> walks "
+                "through both.</li>"
+                "<li><strong>The state hotline.</strong> The Department&rsquo;s "
+                "Nursing Home Hotline, 800-252-4343, runs 24 hours a day.</li>"
+                "</ul>",
+                "<p>Ask every facility the same questions: whether it is certified "
+                "for Medicare, Medicaid or both; whether it has a bed now; and, for "
+                "rehab, what therapy your parent would get each day and who decides "
+                "when it ends.</p>"
+            ]),
+            ("Evanston has its own long-term care ombudsman", [
+                "<p>Illinois&rsquo; long-term care ombudsman programme is run "
+                "through regional offices. The Department on Aging&rsquo;s list "
+                "shows that, for the City of Evanston, the regional ombudsman is "
+                "the City of Evanston&rsquo;s Health and Human Services department "
+                "at 909 Davis Street; the rest of suburban Cook County has a "
+                "different office.</p>",
+                "<p>The City&rsquo;s page says the ombudsman serves residents of "
+                "long-term care facilities, their friends and relatives, and "
+                "&ldquo;Individuals and families who are considering nursing home "
+                "placement as a long-term care option&rdquo;. You can contact it to "
+                "seek information about long-term care facilities, or with "
+                "questions about facility services or standards, medical coverage, "
+                "resident rights, or transfer or discharge. It says it keeps all "
+                "information confidential.</p>",
+                "<p>Contact: the Ombudsman Hotline, "
+                '<a href="tel:+18474488696">847-448-8696</a>, or '
+                "ombudsman@cityofevanston.org. The City&rsquo;s page also lists a "
+                "monthly community meeting on long-term care at 10 a.m. on the "
+                "first Thursday of each month at the Evanston Public Library. For "
+                "a nursing home outside Evanston, the City says to call the same "
+                "number and you will be referred to the right office.</p>",
+                "<p>For what your parent is entitled to once they live there, see "
+                '<a href="/guides/illinois-nursing-home-resident-rights/">resident '
+                "rights in an Illinois nursing home</a>.</p>"
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>A nursing home is the most intensive level of care. If your "
+                "parent might manage with help at home, in assisted living or in "
+                "memory care, the free <a href=\"/\">six-question assessment</a> on "
+                "this site walks through which level fits. It asks for no name, no "
+                "email and no phone number, and your answers never leave your "
+                "device.</p>",
+                "<p>This page explains public rules and official tools from the "
+                "sources listed below. It does not name, rate or recommend any "
+                "facility.</p>"
+            ]),
+        ],
+        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
+    },
 ]
 
 
@@ -8493,6 +8681,10 @@ def local_al_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    "nursing-homes-evanston": [
+        "medicare-fast-appeal-hospital-rehab-discharge",
+        "check-illinois-inspection-records",
+        "illinois-nursing-home-resident-rights"],
     "illinois-power-of-attorney-for-property": [
         "illinois-advance-directive-power-of-attorney",
         "illinois-parent-refuses-to-move-guardianship",
@@ -8560,11 +8752,11 @@ RELATED = {
     "illinois-nursing-home-resident-rights": [
         "illinois-care-facility-complaint",
         "illinois-assisted-living-involuntary-move-out",
-        "illinois-advance-directive-power-of-attorney"],
+        "nursing-homes-evanston"],
     "illinois-nursing-home-preadmission-screening": [
         "hospital-discharge-not-safe-to-go-home",
         "illinois-pace-program",
-        "illinois-community-care-program"],
+        "nursing-homes-evanston"],
     "illinois-medicaid-look-back-period": [
         "illinois-medicaid-long-term-care",
         "illinois-medicaid-estate-recovery",
@@ -8907,6 +9099,11 @@ def category_count(cat):
 
 
 CARDS = {
+    "nursing-homes-evanston": (
+        "Checking a community",
+        "Nursing homes and short-term rehab in Evanston",
+        "What Medicare pays for rehab after a hospital stay in 2026, how to "
+        "check an Evanston facility, and the City's own ombudsman."),
     "assisted-living-cost-illinois": (
         "Costs",
         "What assisted living actually costs in Illinois",
