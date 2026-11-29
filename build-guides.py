@@ -543,6 +543,8 @@ SRC = {
                                'https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/your-coverage-options/compare-original-medicare-medicare-advantage'),
     "medicare_sep": ('Medicare.gov — Special Enrollment Periods',
                      'https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods'),
+    "medigap_how": ('Medicare.gov — How does Medigap work?',
+                    'https://www.medicare.gov/health-drug-plans/medigap/basics/how-medigap-works'),
     "medigap_switch": ('Medicare.gov — Can I switch or drop my Medigap policy?',
                        'https://www.medicare.gov/health-drug-plans/medigap/ready-to-buy/change-policies/switch-drop'),
     "medigap_guide_02110": ('Medicare.gov — Choosing a Medigap Policy (publication 02110)',
@@ -551,6 +553,28 @@ SRC = {
                          'https://www.medicare.gov/basics/change-address'),
     "hfs_medicaid_intro": ('Illinois HFS — Introduction to Medicaid',
                            'https://hfs.illinois.gov/medicalclients/medicaidguide/introtomedicaid.html'),
+    "cms_guide": ('CMS — Guiding an Improved Dementia Experience (GUIDE) Model',
+                  'https://www.cms.gov/priorities/innovation/innovation-models/guide'),
+    "cms_guide_faq": ('CMS — GUIDE Model Frequently Asked Questions',
+                      'https://www.cms.gov/priorities/innovation/guide/faqs'),
+    "cms_guide_patient_fs": ('CMS — GUIDE Model: information for patients and caregivers (PDF)',
+                             'https://www.cms.gov/priorities/innovation/files/guide-model-patient-caregiver-fs.pdf'),
+    "cms_guide_overview_fs": ('CMS — GUIDE Model overview fact sheet (PDF)',
+                              'https://www.cms.gov/files/document/guide-model-overview-fs.pdf'),
+    "cms_guide_payment": ('CMS — GUIDE Model payment methodology paper (PDF)',
+                          'https://www.cms.gov/priorities/innovation/files/guide-payment-methodology-paper.pdf'),
+    "cms_guide_list": ('CMS — GUIDE Model participant list (spreadsheet)',
+                       'https://www.cms.gov/priorities/innovation/files/guide-participant-list.xlsx'),
+    "idoa_poa_property": ('Illinois Department on Aging — Statutory Short Form Power of Attorney for Property (PDF)',
+                          'https://ilaging.illinois.gov/content/dam/soi/en/web/aging/programs/documents/poa-property.pdf'),
+    "gac_poa_property_law": ('Illinois Guardianship and Advocacy Commission — Statutory short form power of attorney for property, 755 ILCS 45/3-3 (PDF)',
+                             'https://gac.illinois.gov/content/dam/soi/en/web/gac/forms/documents/poaproperty2015.pdf'),
+    "ilgov_poa_property": ('State of Illinois — Short Form Power of Attorney-Property',
+                           'https://www.illinois.gov/services/service.poa-property.html'),
+    "gac_poa_property_2011": ('Illinois Guardianship and Advocacy Commission — Statutory Short Form Power of Attorney for Property, 2011 version linked from the State services page (PDF)',
+                              'https://www.illinois.gov/content/dam/soi/en/web/gac/forms/documents/poa-property-july2011.pdf'),
+    "idoa_aps_poa": ('Illinois Department on Aging — Adult Protective Services training: Powers of Attorney (PDF)',
+                     'https://ilaging.illinois.gov/content/dam/soi/en/web/aging/protectionadvocacy/aps-toolkit/powers-of-attorney-presentation-slides.pdf'),
 }
 
 
@@ -796,7 +820,7 @@ GUIDES = [
                    "from day 101 you pay everything. A Medicare Advantage plan may charge "
                    "a copayment during the first 20 days, so check with the plan."),
         "sources": srcs("mcosts", "msnf", "jimmo", "mltc", "mstatus", "mstatusfast",
-                        "mjoin", "msep", "mpartb", "mparta", "mpartd", "mhha",
+                        "mjoin", "msep", "mpartb", "mparta", "mpartd", "medigap_how", "mhha",
                         "mhospice", "medicare_cog", "mcompare_ma", "mpace", "hfs_slf",
                         "cms_bp7_hh", "hfs_pace_zip"),
         "body": [
@@ -993,6 +1017,25 @@ GUIDES = [
                 "Original Medicare.&rdquo; A parent who returns to Original Medicare "
                 "this way can also join a separate Medicare drug plan. A parent in "
                 "Original Medicare cannot use this window to join a plan.</p>",
+                "<p>One caution before your parent drops a Medicare Advantage plan "
+                "in either window: what happens to Medigap. For a parent who dropped "
+                "a Medigap policy to join a Medicare Advantage Plan, Medicare.gov "
+                "warns that on switching back to Original Medicare &ldquo;you may "
+                "not be able to get the same policy back, or in some cases, any "
+                "Medigap policy unless you leave your Medicare Advantage Plan during "
+                "your trial right period.&rdquo; That trial right period is a single "
+                "12 months, and Medicare.gov describes it for someone who drops a "
+                "Medigap policy to join a Medicare Advantage Plan for the first time. "
+                "For a parent who never had a Medigap policy, the same page says "
+                "that one who joined a Medicare Advantage Plan when first eligible "
+                "for Medicare Part A at 65 &ldquo;can buy certain Medigap policies "
+                "sold by an insurance company in your state if you switch to "
+                "Original Medicare within the first year of joining the Medicare "
+                "Advantage Plan&rdquo;; it does not say what any other parent who "
+                "never had a Medigap policy could buy. Before your parent "
+                "drops a plan, ask the free Illinois counsellors in the guide linked "
+                "at the end of this section what Medigap policy, if any, they could "
+                "get.</p>",
                 "<p>Some moves open their own window. Medicare.gov lists a Special "
                 "Enrollment Period for someone who lives in, or recently moved out "
                 "of, an institution such as a nursing home or rehabilitation "
@@ -1906,7 +1949,11 @@ GUIDES = [
         "bridge": ("Estate recovery is a question about money after the fact. It sits "
                "downstream of a more immediate one: what level of care your parent "
                "needs now."),
-        "reviewed": "2026-10-24",
+        "reviewed": "2026-11-26",
+        # Joined the library on this date; re-read and corrected on the review date
+        # above (accuracy audit, b73f29c, verified 26 Nov 2026). Keeps the
+        # library-level dates where they were.
+        "listed": "2026-10-24",
         "title": "Illinois Medicaid Estate Recovery: Is the House Safe?",
         "h1": "Will Illinois take my parent&rsquo;s house after Medicaid pays for care?",
         "desc": ("After a Medicaid recipient dies, Illinois can claim only against the "
@@ -3277,11 +3324,11 @@ GUIDES = [
         # Joined the library on this date; re-read in full on the review date above
         # (accuracy audit, 25 Nov 2026). Keeps the library-level dates where they were.
         "listed": "2026-11-17",
-        "title": "Pre-Admission Screening for an Illinois Nursing Home, Explained",
+        "title": "Illinois Nursing Home Pre-Admission Screening (DON, PASRR)",
         "h1": "Does my parent need to be screened before moving into an Illinois nursing home?",
-        "desc": ("Illinois screens everyone before a nursing home admission, even "
-                 "private pay. The two checks (DON and PASRR), who does them, and "
-                 "what happens if one is skipped."),
+        "desc": ("Yes: Illinois screens adults before any nursing home admission, "
+                 "private pay included. The DON and PASRR checks, who does them, and "
+                 "what if one is skipped."),
         "intent": "how-to / process",
         "answer": ("<strong>Yes.</strong> An Illinois HFS provider notice states that "
                    "&ldquo;state statutes require that all persons age 18 or older "
@@ -5275,11 +5322,15 @@ GUIDES = [
                    "whether the care a parent needs has moved past what one "
                    "caregiver can safely provide at home."),
         "reviewed": "2026-11-17",
-        "title": "Can a Family Caregiver Be Paid by the VA to Care for a Veteran?",
+        # Search title (ESCG worker ACQ-235, 29 Nov 2026): the Search Console read
+        # of 25 Nov shows this page for "va caregiver program", "va comprehensive
+        # assistance for family caregivers" and "va family caregiver program"
+        # (84 impressions, position 51, 0 clicks); the title named no program.
+        "title": "VA Caregiver Programs: PCAFC Stipend and Caregiver Support",
         "h1": "Can a family caregiver get paid by the VA to care for a veteran at home?",
-        "desc": ("Who qualifies for VA's monthly caregiver stipend (PCAFC), what "
-                 "it includes and how it is set, and the VA caregiver support "
-                 "open to everyone else."),
+        "desc": ("Who qualifies for the stipend of VA's Program of Comprehensive "
+                 "Assistance for Family Caregivers (PCAFC), and the VA caregiver "
+                 "support open to everyone else."),
         "intent": "benefits question",
         "answer": ("<strong>Sometimes, through the Program of Comprehensive "
                    "Assistance for Family Caregivers (PCAFC).</strong> It pays "
@@ -7836,6 +7887,392 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "medicare-guide-model-dementia-care",
+        "bridge": ("Knowing what a dementia care programme pays for is a different "
+                   "question from knowing how much care your parent needs now."),
+        "reviewed": "2026-11-28",
+        "title": "Medicare's GUIDE Dementia Programme: Respite and Support",
+        "h1": "Does Medicare help with dementia care and respite for a parent at home?",
+        "desc": ("Medicare's GUIDE Model: care navigation, caregiver support and "
+                 "respite for dementia, who qualifies, and what changes "
+                 "in assisted living or memory care."),
+        "intent": "Medicare help with dementia care and respite for a family caregiver",
+        "answer": ("<strong>Sometimes, through a Medicare pilot called the GUIDE "
+                   "Model, if your parent has Original Medicare and lives at "
+                   "home.</strong> CMS says the model began on 1 July 2024 and offers "
+                   "people with dementia and their caregivers care navigation, a "
+                   "support line around the clock, caregiver training and "
+                   "&ldquo;respite services up to $2,500 annually&rdquo;; that limit "
+                   "rises with inflation, and CMS&rsquo;s payment paper puts it at "
+                   "$2,625 for the year that began on 1 July 2026. Your parent "
+                   "must have Medicare Parts A and B and not be in a Medicare "
+                   "Advantage plan, PACE or hospice, and must get the services from a "
+                   "participating programme. CMS&rsquo;s overview says outside the "
+                   "hospice benefit respite &ldquo;is not currently a Medicare-covered "
+                   "service&rdquo;. GUIDE respite is not available to a parent living in "
+                   "an assisted living community, and since July 2026 a parent "
+                   "living in a memory care unit is not eligible for GUIDE at all."),
+        "sources": srcs("cms_guide", "cms_guide_faq", "cms_guide_patient_fs",
+                        "cms_guide_overview_fs", "cms_guide_payment", "cms_guide_list",
+                        "medicare_cog", "mhospice", "idoa_caregiver"),
+        "body": [
+            ("What the GUIDE Model is", [
+                "<p>The Guiding an Improved Dementia Experience (GUIDE) Model is a "
+                "programme run by the Centers for Medicare &amp; Medicaid Services "
+                "(CMS). CMS describes it as &ldquo;a voluntary, nationwide model "
+                "testing the impact of providing comprehensive services and supports "
+                "for people with dementia and their caregivers.&rdquo; It adds: "
+                "&ldquo;The model began on July 1, 2024, and will run for 8 "
+                "years.&rdquo;</p>",
+                "<p>The services come from a participating doctor&rsquo;s practice or "
+                "care organisation, not from Medicare directly. CMS lists them as "
+                "&ldquo;care navigation, 24/7 access to a support line, caregiver "
+                "training and education, respite services up to $2,500 annually, and "
+                "connections to community resources.&rdquo; Medicare.gov&rsquo;s page "
+                "on cognitive assessment mentions the programme too, and says: "
+                "&ldquo;Talk to your provider for more information about this program "
+                "and to find out if they&rsquo;re participating.&rdquo;</p>",
+                "<p>Families are not charged for it. CMS&rsquo;s questions and answers "
+                "say: &ldquo;GUIDE Participants are not permitted to charge aligned "
+                "patients any amount for GUIDE services including respite care.&rdquo; "
+                "Joining does not tie your parent to one set of doctors: the same "
+                "page says patients &ldquo;will maintain complete freedom of choice to "
+                "seek care in any hospital or see any physician or health provider "
+                "that participates in Medicare.&rdquo;</p>",
+            ]),
+            ("Who qualifies", [
+                "<p>CMS&rsquo;s questions and answers set out who can receive GUIDE "
+                "services. Your parent must have dementia, confirmed by a clinician "
+                "of the participating programme, and must have Medicare Parts A and "
+                "B: the page says the patient &ldquo;Is enrolled in Medicare Parts A "
+                "and B (not enrolled in Medicare Advantage, including Special Needs "
+                "Plans, or PACE programs) and has Medicare as their primary "
+                "payer&rdquo;. So a parent in a Medicare Advantage plan, including a "
+                "special needs plan, cannot use GUIDE while they stay in that "
+                "plan.</p>",
+                "<p>Where your parent lives matters. The page lists a private "
+                "residence or an approved residential care community that has agreed "
+                "to partner with a GUIDE programme, and adds in brackets: "
+                "&ldquo;not a long-term nursing home resident and not residing in a "
+                "Memory Care Unit&rdquo;. Your "
+                "parent must also not have elected the Medicare hospice benefit, and "
+                "must not already be with another GUIDE programme. The page adds: "
+                "&ldquo;A patient will not be disqualified from the model based on "
+                "other Alzheimer&rsquo;s treatment and/or medications.&rdquo;</p>",
+            ]),
+            ("Respite: what it pays for, and for whom", [
+                "<p>CMS&rsquo;s overview fact sheet says GUIDE &ldquo;will also pay for "
+                "respite services for a sub-set of model patients, which is not "
+                "currently a Medicare-covered service outside of the hospice "
+                "benefit.&rdquo; CMS&rsquo;s payment methodology paper says who that "
+                "sub-set is: &ldquo;aligned patients in the moderate and high "
+                "complexity dyad tiers are eligible for GUIDE Model Respite "
+                "Services&rdquo;. The paper&rsquo;s table of tiers shows that both of "
+                "those tiers are for patients with moderate or severe dementia who "
+                "have a primary caregiver, which the paper defines as a relative, or "
+                "an unpaid nonrelative, who helps the patient with daily activities "
+                "and is named when the patient joins. A parent with mild dementia, or "
+                "whose only regular help is a paid aide who is not a relative, is "
+                "placed in a tier without GUIDE respite. Ask the programme which tier "
+                "your parent is in.</p>",
+                "<p>Respite can be given at home, at an adult day centre or in a "
+                "24-hour facility; the model page describes it as covering services "
+                "&ldquo;including in-home care, adult day center programs, and "
+                "facility-based respite&rdquo;. The yearly limit moves with "
+                "inflation. The model page gives $2,500 a year, and the questions "
+                "and answers say the cap is $2,500 per patient &ldquo;(adjusted for "
+                "inflation each year)&rdquo;; the payment methodology paper, in its "
+                "update for the performance year that began on 1 July 2026, says: "
+                "&ldquo;The annual respite cap is $2,625.&rdquo; The paper says the "
+                "cap resets at the start of each performance year and that unused "
+                "money does not carry over. It also says a participating programme is not "
+                "required to keep providing GUIDE respite after a patient reaches "
+                "the cap, and cannot make the patient pay for additional respite; a "
+                "family may still choose to pay for more respite itself. "
+                "Ask the programme how much of the year&rsquo;s respite your parent "
+                "has left.</p>",
+            ]),
+            ("If your parent moves to assisted living or memory care", [
+                "<p>This is where GUIDE changes most, and it matters if you are "
+                "comparing staying at home with a move. CMS counts an assisted "
+                "living community as a residential care community (RCC): &ldquo;Eligible "
+                "RCC settings include but are not limited to an assisted living "
+                "facility&rdquo;. The questions and answers then say: &ldquo;Beginning "
+                "July 1, 2026, GUIDE participants must have an approved partnership "
+                "arrangement with an RCC before providing GUIDE Model services to "
+                "patients who reside there.&rdquo;</p>",
+                "<p>Respite stops after such a move. The same answer says: &ldquo;While "
+                "RCC residents may receive most GUIDE Model services, they are not "
+                "eligible for GUIDE Respite Services, however, caregivers are still "
+                "eligible for GUIDE Caregiver Education and Support.&rdquo; The "
+                "payment methodology paper adds that a parent who moves from such "
+                "a community back to a private residence may become eligible for "
+                "GUIDE respite again, depending on their new tier.</p>",
+                "<p>A memory care unit is treated differently again: &ldquo;As of July "
+                "2026, patients living in a memory care unit are not eligible for "
+                "GUIDE.&rdquo; CMS gives the reason that memory care units are "
+                "considered duplicative of GUIDE Model services. If your parent is "
+                "in GUIDE now and you are looking at communities, ask each one "
+                "whether your parent would live in its assisted living or in a "
+                "memory care unit, and ask your parent&rsquo;s GUIDE programme whether "
+                "it has an approved partnership with that community.</p>",
+            ]),
+            ("How to find a GUIDE programme in Illinois", [
+                "<p>CMS&rsquo;s questions and answers give three steps: check "
+                "eligibility; &ldquo;Find a provider serving your area&rdquo;, using "
+                "its participant list, and contact a GUIDE doctor or care team to "
+                "schedule a comprehensive assessment, in person or virtually; then "
+                "the programme submits your parent&rsquo;s information to CMS to "
+                "confirm eligibility. Joining is voluntary: the same answer says "
+                "&ldquo;you can stop at any time, and your regular Medicare benefits "
+                "continue as usual.&rdquo; The questions and answers also say: &ldquo;You "
+                "may also contact 1-800-MEDICARE for specific information on "
+                "questions regarding Medicare benefits.&rdquo;</p>",
+                "<p>The participant list is a spreadsheet, last updated October "
+                "2026, with a column for the states in which each participant "
+                "provides services. Filter that column for IL. It lists states, not "
+                "neighbourhoods, and notes that participants may offer GUIDE "
+                "services in multiple locations or virtually, so ask a programme "
+                "whether it serves your parent&rsquo;s address. Your parent&rsquo;s "
+                "own doctor is the other route: the patient fact sheet says "
+                "&ldquo;Your doctor or care team may be participating in a new "
+                "program called GUIDE.&rdquo; The list will not grow with new "
+                "organisations: CMS says the model &ldquo;had only one application "
+                "cycle for health care organizations to participate, which closed in "
+                "early 2024.&rdquo;</p>",
+            ]),
+            ("Other routes to respite in Illinois", [
+                "<p>If your parent cannot use GUIDE, two other routes are covered in "
+                "this library. A parent in hospice can get short inpatient respite: "
+                "Medicare.gov says &ldquo;You may pay 5% of the Medicare-approved "
+                "amount for inpatient respite care (short-term care to help give "
+                "caregivers a rest).&rdquo; "
+                '<a href="/guides/medicare-hospice-benefit-explained/">The guide to '
+                "Medicare&rsquo;s hospice benefit</a> explains the rest. The Illinois "
+                "Department on Aging&rsquo;s Family Caregiver Support Program aims, in "
+                "its words, &ldquo;To lead family caregivers to respite care to enable "
+                "them to be temporarily relieved from their caregiving "
+                "responsibilities&rdquo;; "
+                '<a href="/guides/illinois-family-caregiver-support-program/">the '
+                "guide to help for the caregiver in Illinois</a> explains how to "
+                "reach it. A parent who is eligible for a nursing home level of care "
+                "may also fit PACE; "
+                '<a href="/guides/illinois-pace-program/">the guide to PACE</a> '
+                "explains it, and GUIDE and PACE cannot be combined.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>GUIDE is built to help a parent with dementia stay at home longer. "
+                "Whether home is still the right place is a separate question. "
+                '<a href="/guides/levels-of-senior-care-explained/">Assisted living, '
+                "memory care, skilled nursing and rehabilitation &mdash; what is the "
+                "difference?</a> sets out what each kind of care provides, and "
+                '<a href="/guides/does-medicare-pay-for-senior-care/">the guide to '
+                "what Medicare pays for</a> explains what Medicare does not pay for "
+                "once a parent moves. If you are still working out which level of "
+                'care fits, the free <a href="/">six-question assessment</a> on this '
+                "site walks through that question. It asks for no name, no email and "
+                "no phone number, and your answers never leave your device.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "illinois-power-of-attorney-for-property",
+        "bridge": ("Arranging who can handle your parent&rsquo;s money is a different "
+                   "question from working out how much care your parent needs now."),
+        "reviewed": "2026-11-29",
+        "title": "Power of Attorney for Property in Illinois, Explained",
+        "h1": "Who can pay a parent's bills in Illinois? The power of attorney for property",
+        "desc": ("Illinois&rsquo;s statutory form for money and property: what it lets "
+                 "an agent do, when it starts, who may witness it, the agent&rsquo;s "
+                 "duties and what happens without one."),
+        "intent": "legal planning question: financial authority before a move",
+        "answer": ("<strong>The usual tool is a Power of Attorney for Property, "
+                   "which your parent must sign while able to.</strong> Illinois uses a separate document for money and property: the "
+                   "Illinois Statutory Short Form Power of Attorney for Property. The "
+                   "state&rsquo;s copy of the form says its purpose is to give an agent "
+                   "&ldquo;broad powers to handle your financial affairs, which may "
+                   "include the power to pledge, sell, or dispose of any of your real or "
+                   "personal property, even without your consent or any advance notice "
+                   "to you&rdquo;. Your parent must sign it, with one witness and a "
+                   "notary. It is a separate document from the Power of Attorney for "
+                   "Health Care. If your parent can no longer sign, the Guardianship and "
+                   "Advocacy Commission describes guardianship, in which a court appoints "
+                   "a guardian of the estate to manage property and finances."),
+        "sources": srcs("idoa_poa_property", "gac_poa_property_law", "ilgov_poa_property",
+                        "gac_poa_property_2011", "idoa_aps_poa", "gac_faq"),
+        "body": [
+            ("Two documents, two jobs", [
+                "<p>Under Illinois law a parent can name an agent for health care and, "
+                "separately, an agent for money and property. The Illinois Guardianship "
+                "and Advocacy Commission puts it this way: &ldquo;Under the Illinois "
+                "Power of Attorney Act, each person is given the right to appoint an "
+                "agent to make property or personal and health care decisions.&rdquo; "
+                "The Illinois Department on Aging&rsquo;s Adult Protective Services "
+                "training on powers of attorney introduces two statutory short forms: "
+                "the Power of Attorney for Health Care and the Power of Attorney for "
+                "Property.</p>",
+                "<p>The health care form names who speaks to doctors and makes medical "
+                "decisions; "
+                '<a href="/guides/illinois-advance-directive-power-of-attorney/">the '
+                "guide to the Power of Attorney for Health Care</a> covers it. This "
+                "guide is about the property form: the document that lets a named "
+                "person handle your parent&rsquo;s bank accounts, benefits, taxes and "
+                "home. A move to assisted living or memory care can bring bills, "
+                "deposits and perhaps a house sale at the same time.</p>",
+            ]),
+            ("What the form lets an agent do", [
+                "<p>The form lists fifteen categories of power, from &ldquo;Real estate "
+                "transactions&rdquo; and &ldquo;Financial institution "
+                "transactions&rdquo; to &ldquo;Social Security, employment and military "
+                "service benefits&rdquo;, tax matters, insurance and retirement plans, "
+                "and &ldquo;All other property transactions&rdquo;. Your parent keeps a "
+                "category out by drawing a line through its title. The form is plain "
+                "about the default: &ldquo;Failure to strike the title of any category "
+                "will cause the powers described in that category to be granted to the "
+                "agent.&rdquo; It also leaves space to write in specific limits, and to "
+                "add further powers such as the power to make gifts.</p>",
+                "<p>The form&rsquo;s notice to the person signing adds two points worth "
+                "knowing before anyone signs. First, &ldquo;When using the Statutory "
+                "Short Form, you may name successor agents, but you may not name "
+                "co-agents.&rdquo; Two siblings cannot share the role on this form; one "
+                "can be named as the back-up. Second, &ldquo;This form does not impose "
+                "a duty upon your agent to handle your financial affairs&rdquo;, so the "
+                "notice says it is important to pick someone who agrees to do it.</p>",
+                "<p>Whenever the agent acts, the form&rsquo;s Notice to Agent tells them "
+                "to sign in a set way, writing the principal&rsquo;s name and then "
+                "their own: &ldquo;(Principal&rsquo;s Name) by (Your Name) as "
+                "Agent&rdquo;.</p>",
+            ]),
+            ("When it starts and when it ends", [
+                "<p>Unless your parent writes otherwise, the form says the authority "
+                "&ldquo;will become effective at the time this power is signed and will "
+                "continue until your death&rdquo;. Paragraph 6 lets your parent choose "
+                "a later starting point instead, for example, in the form&rsquo;s "
+                "words, &ldquo;a court determination of your disability or a written "
+                "determination by your physician that you are incapacitated&rdquo;. "
+                "Paragraph 7 lets your parent set an end date or event instead of "
+                "letting the power run until death. Either way, the notice says: &ldquo;Unless you specifically limit the "
+                "period of time that this Power of Attorney will be in effect, your "
+                "agent may exercise the powers given to him or her throughout your "
+                "lifetime, both before and after you become incapacitated.&rdquo;</p>",
+                "<p>Your parent can change or cancel it. The form says it &ldquo;may be "
+                "amended or revoked by you at any time and in any manner&rdquo;, and the "
+                "notice adds: &ldquo;A court, however, can take away the powers of your "
+                "agent if it finds that the agent is not acting properly.&rdquo; The "
+                "Department on Aging&rsquo;s training says a power of attorney ends on "
+                "the principal&rsquo;s death or when it is revoked. The form&rsquo;s "
+                "Notice to Agent also tells the agent to stop acting on learning of "
+                "&ldquo;your legal separation from the principal, or the dissolution "
+                "of your marriage to the principal&rdquo;, which matters when your "
+                "parent has named a spouse as agent.</p>",
+                "<p>Signing a new form also replaces the old one. In paragraph 1 your "
+                "parent states that they &ldquo;hereby revoke all prior powers of "
+                "attorney for property executed by me&rdquo;, so keep track of which "
+                "document is the current one.</p>",
+            ]),
+            ("Signing it: one witness, one notary, and who cannot witness", [
+                "<p>The form states: &ldquo;This power of attorney will not be effective "
+                "unless it is signed by at least one witness and your signature is "
+                "notarized&rdquo;. &ldquo;The notary may not also sign as a "
+                "witness.&rdquo; The form notes that Illinois requires only one witness "
+                "but other jurisdictions may require more, and it has room for an "
+                "optional second witness.</p>",
+                "<p>The witness has to certify that they are not your parent&rsquo;s "
+                "attending physician or mental health service provider or a relative of "
+                "one; not &ldquo;an owner, operator, or relative of an owner or operator "
+                "of a health care facility in which the principal is a patient or "
+                "resident&rdquo;; not a parent, sibling, descendant or spouse of one of "
+                "those, of either your parent or any agent or successor agent named in "
+                "the form; and not an agent or successor agent. In practice that rules "
+                "out your parent&rsquo;s children and grandchildren, and the agent, as "
+                "witnesses. The witness also certifies that they believe your parent "
+                "to be of sound mind and memory.</p>",
+                "<p>The form&rsquo;s notice to the person signing ends: &ldquo;You "
+                "should not sign this Power of Attorney if you do not understand "
+                "everything in it, and what your agent will be able to do if you do "
+                "sign it.&rdquo; It also tells the reader to ask a lawyer to explain anything "
+                "in the form they do not understand. The State of Illinois services page links to an "
+                "earlier version of the form, the Guardianship and Advocacy "
+                "Commission&rsquo;s copy marked &ldquo;Form Valid July 1, 2011&rdquo;. "
+                "The Department on Aging&rsquo;s copy, which this guide was read from, "
+                "is marked as based on the law effective 27 July 2015, so use that copy "
+                "and ask a lawyer whether any later change to the law affects your "
+                "parent&rsquo;s document. The copy of the law that the "
+                "Guardianship and Advocacy Commission publishes says nothing in that "
+                "part of the law bars a different form of power of attorney for "
+                "property, provided it is signed by the principal, names the agent and "
+                "the agent&rsquo;s powers, is signed by at least one witness and is "
+                "acknowledged before a notary.</p>",
+            ]),
+            ("What the agent must and must not do", [
+                "<p>The form&rsquo;s Notice to Agent sets out the duties. The agent must "
+                "act &ldquo;in good faith for the best interest of the principal, using "
+                "due care, competence, and diligence&rdquo; and &ldquo;keep a complete "
+                "and detailed record of all receipts, disbursements, and significant "
+                "actions conducted for the principal&rdquo;. They must try to keep to "
+                "your parent&rsquo;s estate plan where they know it and it is in your "
+                "parent&rsquo;s best interest, and cooperate with whoever holds the "
+                "health care power.</p>",
+                "<p>The agent must not act outside the powers granted, must not "
+                "&ldquo;commingle the principal&rsquo;s funds with your funds&rdquo;, and "
+                "must not borrow from your parent unless the form allows it. The notice "
+                "warns: &ldquo;If you violate your duties as agent or act outside the "
+                "authority granted to you, you may be liable for any damages, including "
+                "attorney&rsquo;s fees and costs, caused by your violation.&rdquo; The "
+                "agent may be paid reasonable compensation unless your parent strikes "
+                "out paragraph 5, and is entitled to reasonable expenses either "
+                "way.</p>",
+                "<p>The Department on Aging&rsquo;s "
+                "Adult Protective Services training on powers of attorney says &ldquo;Oversight is limited "
+                "because POAs are not filed with the courts in Illinois or monitored by "
+                "any governmental body.&rdquo; It lists misuse such as stealing "
+                "money, &ldquo;Pre-inheritance takings&rdquo; and &ldquo;Creating joint "
+                "accounts&rdquo; as examples of what can be a crime. If you suspect an agent is misusing a "
+                "power, "
+                '<a href="/guides/illinois-elder-abuse-reporting/">the guide to '
+                "reporting elder abuse in Illinois</a> explains where to report "
+                "it.</p>",
+            ]),
+            ("If your parent can no longer sign", [
+                "<p>A power of attorney has to be signed by your parent. If that is no "
+                "longer possible, the Guardianship and Advocacy Commission describes "
+                "guardianship. In its words, &ldquo;In Illinois, the only way someone "
+                "can be a guardian for a person who is eighteen years old or older is "
+                "to be appointed by the circuit court&rdquo;, and &ldquo;A guardian of the estate makes decisions about management of "
+                "the ward&rsquo;s property and finances.&rdquo; "
+                '<a href="/guides/illinois-parent-refuses-to-move-guardianship/">The '
+                "guide to guardianship in Illinois</a> explains when a court will "
+                "appoint one and why the Commission calls it a last resort.</p>",
+                "<p>A parent who does sign the property form can plan for that day too. "
+                "Paragraph 9 of the form reads: &ldquo;If a guardian of my estate (my "
+                "property) is to be appointed, I nominate the agent acting under this "
+                "power of attorney as such guardian, to serve without bond or "
+                "security.&rdquo; The form says a court will appoint the agent if it "
+                "finds that this serves your parent&rsquo;s best interests and "
+                "welfare.</p>",
+            ]),
+            ("Where this fits before a move", [
+                "<p>A move to assisted living or memory care usually means signing a "
+                "residency agreement and paying from your parent&rsquo;s own money. Who "
+                "signs, and in what capacity, matters: "
+                '<a href="/guides/illinois-nursing-home-responsible-party/">the guide '
+                "to signing as a nursing home&rsquo;s responsible party</a> explains "
+                "what a certified nursing home may and may not ask of a family member. "
+                "Those rules are for nursing homes and do not say what an assisted "
+                "living or memory care residence may ask, so before signing that "
+                "residency agreement, read whether it signs you as your parent&rsquo;s "
+                "agent or makes you personally responsible for the bill. If Medicaid may one day help pay, "
+                '<a href="/guides/illinois-medicaid-look-back-period/">the guide to '
+                "Illinois&rsquo;s look-back period</a> explains why gifts and transfers "
+                "of your parent&rsquo;s money can matter later.</p>",
+                "<p>If you are still working out what kind of care your parent needs, "
+                'the free <a href="/">six-question assessment</a> on this site walks '
+                "through that question. It asks for no name, no email and no phone "
+                "number, and your answers never leave your device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -8056,12 +8493,16 @@ def local_al_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    "illinois-power-of-attorney-for-property": [
+        "illinois-advance-directive-power-of-attorney",
+        "illinois-parent-refuses-to-move-guardianship",
+        "illinois-nursing-home-responsible-party"],
     "assisted-living-cost-illinois": [
         "does-medicare-pay-for-senior-care",
         "independent-living-evanston",
         "long-term-care-insurance-assisted-living-illinois"],
     "does-medicare-pay-for-senior-care": [
-        "medicare-home-health-care",
+        "medicare-guide-model-dementia-care",
         "medicare-durable-medical-equipment-coverage",
         "medicare-fast-appeal-hospital-rehab-discharge"],
     "illinois-supportive-living-program": [
@@ -8110,7 +8551,7 @@ RELATED = {
         "va-caregiver-support-program"],
     "illinois-family-caregiver-support-program": [
         "illinois-community-care-program",
-        "illinois-home-care-ombudsman-program",
+        "medicare-guide-model-dementia-care",
         "illinois-home-caregiver-background-check"],
     "illinois-senior-health-insurance-program": [
         "illinois-fide-snp-explained",
@@ -8134,7 +8575,7 @@ RELATED = {
         "medicare-home-health-care"],
     "illinois-advance-directive-power-of-attorney": [
         "illinois-money-management-program",
-        "medicare-hospice-benefit-explained",
+        "illinois-power-of-attorney-for-property",
         "illinois-nursing-home-responsible-party"],
     "illinois-medicare-savings-program": [
         "illinois-senior-health-insurance-program",
@@ -8203,7 +8644,7 @@ RELATED = {
     "illinois-parent-refuses-to-move-guardianship": [
         "illinois-advance-directive-power-of-attorney",
         "noticed-changes-in-parent-holiday-visit",
-        "illinois-money-management-program"],
+        "illinois-power-of-attorney-for-property"],
     "medicare-fast-appeal-hospital-rehab-discharge": [
         "does-medicare-pay-for-senior-care",
         "medicare-home-health-care",
@@ -8236,6 +8677,10 @@ RELATED = {
         "illinois-medicaid-long-term-care",
         "illinois-nursing-home-preadmission-screening",
         "illinois-senior-health-insurance-program"],
+    "medicare-guide-model-dementia-care": [
+        "illinois-family-caregiver-support-program",
+        "illinois-memory-care-assisted-living",
+        "medicare-hospice-benefit-explained"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -8591,9 +9036,11 @@ CARDS = {
     "medicare-home-health-care": (
         "Medicare",
         "Does Medicare pay for a home health aide or nurse at home?",
-        "Medicare pays $0 for a covered home health visit — but only "
-        "while a doctor-ordered skilled need and homebound status both "
-        "hold, and a home health aide alone is never covered."),
+        "With Original Medicare, your parent pays $0 for a covered home "
+        "health visit (in a Medicare Advantage or other Medicare health plan, "
+        "check with the plan) — but only while a skilled need ordered by a "
+        "doctor or other provider (like a nurse practitioner) and homebound "
+        "status both hold, and a home health aide alone is never covered."),
     "medicare-extra-help-prescription-drug-costs": (
         "Medicare",
         "Does your parent qualify for Extra Help with drug costs?",
@@ -8713,6 +9160,18 @@ CARDS = {
         "Moving a parent to Illinois from another state",
         "What happens to Medicare, a Medicare plan, Medigap and Medicaid when a "
         "parent moves to Illinois, read off Medicare.gov and HFS."),
+    "medicare-guide-model-dementia-care": (
+        "Medicare",
+        "Medicare's GUIDE programme for dementia care",
+        "Care navigation, caregiver support and up to a yearly cap of respite, "
+        "who qualifies, and what changes in assisted living or memory care, "
+        "read off CMS."),
+    "illinois-power-of-attorney-for-property": (
+        "Legal and planning",
+        "Power of attorney for property in Illinois",
+        "Who can pay a parent's bills and sign for money matters, when the "
+        "form takes effect, who may witness it, and the agent's duties, read "
+        "off the state's own form."),
 }
 
 
