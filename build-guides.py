@@ -424,6 +424,10 @@ SRC = {
              'https://www.medicare.gov/coverage/inpatient-rehabilitation-care'),
     "cms_awv_hcp": ('CMS — Annual Wellness Visit (guidance for health care providers)',
                     'https://www.cms.gov/medicare/coverage/preventive-services/medicare-wellness-visits/annual-wellness-visit'),
+    "mappeal_status_change": ('Medicare.gov — Appeal a hospital status change (inpatient to observation)',
+                             'https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/original-medicare/appeal-part-a-hospital-status-change'),
+    "mappeal_status_past": ('Medicare.gov — Appeal a denial of Part A coverage after a past hospital status change',
+                           'https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/original-medicare/denial-part-a-hospital-status'),
     "idoa_falls_2022": ('Illinois Department on Aging — press release, 19 September 2022: Illinois Department on Aging Marks Falls Prevention Awareness Week',
                         'https://ilaging.illinois.gov/press-release.25442.html'),
     "idoa_ehrs_2023": ('Illinois Department on Aging — press release, 18 September 2023: Department on Aging Announces Enhancements to Emergency Home Response Service',
@@ -7753,7 +7757,8 @@ GUIDES = [
                    "Illinois Department on Aging says families can contact their "
                    "local Area Agency on Aging or the statewide Senior HelpLine at "
                    "1-800-252-8966."),
-        "sources": srcs("mambulance", "msnf", "mirf", "mpt", "mhha",
+        "sources": srcs("mambulance", "msnf", "mappeal_status_change",
+                        "mappeal_status_past", "mirf", "mpt", "mhha",
                         "mdme_walkers", "mdme_canes", "medicare_awv",
                         "cms_awv_hcp", "idoa_falls_2022", "idoa_ccp",
                         "idoa_ehrs_2023"),
@@ -7793,12 +7798,22 @@ GUIDES = [
                 "Advantage Plan, the same page says the plan may charge "
                 "copayments during the first 20 days of a SNF stay; check with "
                 "the plan.</p>",
-                "<p>Two more points from the same Medicare.gov page matter when "
-                "falls repeat. If your parent was admitted as an inpatient and "
-                "the hospital then changed the status to &ldquo;outpatient "
-                "getting observation services,&rdquo; your parent may be able to "
-                "appeal the denial of Part A inpatient coverage that came from "
-                "the change. And under Original Medicare, a parent who leaves a "
+                "<p>Two more points matter when falls repeat. First, if your "
+                "parent was admitted as an inpatient and the hospital then "
+                "changed the status to &ldquo;outpatient getting observation "
+                "services,&rdquo; Medicare.gov&rsquo;s Original Medicare appeal "
+                "pages say that for a hospital stay on or after 14 February 2025 "
+                "your parent has the right to ask for a fast appeal, and should "
+                "get a Medicare Change of Status Notice (CMS-10868) before leaving "
+                "the hospital (ask for it if it does not come). Medicare.gov adds: "
+                "&ldquo;If possible, it’s best to file an appeal while "
+                "you’re still in the hospital.&rdquo; For an earlier stay (an "
+                "inpatient admission between 1 January 2009 and 13 February 2025), "
+                "the period for filing these appeals ended on 2 January 2026, and "
+                "a late request is denied unless good cause for filing late is "
+                "shown. These pages are for Original Medicare; if your parent is "
+                "in a Medicare Advantage Plan, check with the plan. Second, under "
+                "Original Medicare, a parent who leaves a "
                 "SNF and goes back into the same or another SNF within 30 days "
                 "does not need another 3-day qualifying hospital stay; if the "
                 "break in skilled care lasts more than 30 days, a new 3-day "
@@ -7924,7 +7939,8 @@ GUIDES = [
                 "alert device.&rdquo; The release says people seeking the service "
                 "can call the Senior HelpLine at 1-800-252-8966 about enrolling, "
                 "and that people already enrolled should contact their Care "
-                "Coordinator. The program has eligibility rules, including "
+                "Coordinator with questions about the new fall-detection and GPS "
+                "options. The program has eligibility rules, including "
                 "non-exempt assets of $17,500 or less, an assessed need for "
                 "long-term care, and applying for Medicaid; the same program also "
                 "provides in-home help with household and personal care tasks. "
