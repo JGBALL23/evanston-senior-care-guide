@@ -304,25 +304,6 @@
    "done_when": "packet at ops/reviews/illinois-nursing-home-bed-hold-hospitalization.md with its counts and verdict",
    "status": "ready",
    "found_utc": "2026-11-29T18:03Z"
-  },
-  {
-   "id": "ACQ-273",
-   "task": "Publish batch: port parent-keeps-falling-at-home-illinois (packet publish-ready after corrections, Corrections verified 29 Nov, drafts c3b636d) into a publish batch branch from main and open one review pull request 'Publish batch: <N> guides'; add illinois-nursing-home-bed-hold-hospitalization too if its review packet qualifies before the batch is cut",
-   "workstream": "publish",
-   "lane": "publish",
-   "source": "plan",
-   "key": "publish-batch:20261129-1",
-   "priority": 1,
-   "evidence": "ops/reviews/parent-keeps-falling-at-home-illinois.md (publish-ready after corrections; Corrections verified c3b636d); no open publish batch (#101 merged with #102 on 29 Nov)",
-   "expected_tour_acquisition_value": "puts the falls guide in front of families via the next daily package; each guide carries the assessment and tour path",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "branch claude/publish-batch-20261129-1 pushed, all suites and quotecheck pass, review PR open, controller/package/batch and publish lane open_prs set",
-   "score": 6.0,
-   "status": "ready",
-   "found_utc": "2026-11-29T18:03Z"
   }
  ],
  "completed": [
@@ -7755,6 +7736,31 @@
    },
    "done_utc": "2026-11-29T18:03Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-273",
+   "task": "Publish batch: port parent-keeps-falling-at-home-illinois (packet publish-ready after corrections, Corrections verified 29 Nov, drafts c3b636d) into a publish batch branch from main and open one review pull request 'Publish batch: <N> guides'; add illinois-nursing-home-bed-hold-hospitalization too if its review packet qualifies before the batch is cut",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "plan",
+   "key": "publish-batch:20261129-1",
+   "priority": 1,
+   "evidence": "ops/reviews/parent-keeps-falling-at-home-illinois.md (publish-ready after corrections; Corrections verified c3b636d); no open publish batch (#101 merged with #102 on 29 Nov)",
+   "expected_tour_acquisition_value": "puts the falls guide in front of families via the next daily package; each guide carries the assessment and tour path",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "branch claude/publish-batch-20261129-1 pushed, all suites and quotecheck pass, review PR open, controller/package/batch and publish lane open_prs set",
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-11-29T18:03Z",
+   "result": "Publish batch PR #110 (claude/publish-batch-20261129-1, 4257ffc, from main f6ef68e): ports parent-keeps-falling-at-home-illinois (packet publish-ready after corrections, Corrections verified c3b636d) with GUIDES dict, CARDS, 8 new SRC entries and RELATED (own 3; inbound from the holiday-visit and hospital-discharge guides to meet main's 2-inbound gate). Every suite passes (test.js 768/768, check-guides 3868/0, paying_nav 347/347, direct_inquiry 29/29, 5 mjs and 2 py suites); quotecheck 23/23; citations: 15 dead all pre-existing on main (ilga.gov unreachable here, truleeevanston 403), new page's 14 resolve; mobile-nav skipped. Not merged; enters the 30 Nov package. Bed-hold guide not included: its review was still running.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "#110"
+   },
+   "done_utc": "2026-11-29T18:08Z"
   }
  ],
  "blocked": [],
@@ -7765,7 +7771,7 @@
   "picked": "ACQ-261 done, ACQ-262 waiting_on_data, ACQ-263 waiting_on_data",
   "why": "Worked: SC5 recheck reopened C1/C2 (measure from 12 Dec), cleared 3 held operator drafts (pages live); stopped: no-worthwhile-work; resume: publish-ready sweep 18:13Z"
  },
- "last_verified_action": "ACQ-271 done 2026-11-29T18:03Z: Independent reader (agent in cse_014eaiSe1cfDTF5zXL8L5t17) checked commit c3b636d: both changed sentences (appeal after leaving the hospital via notice or BFCC…",
+ "last_verified_action": "ACQ-273 done 2026-11-29T18:08Z: Publish batch PR #110 (claude/publish-batch-20261129-1, 4257ffc, from main f6ef68e): ports parent-keeps-falling-at-home-illinois (packet publish-ready after co…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -8512,7 +8518,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe1cfDTF5zXL8L5t17",
-   "utc": "2026-11-29T18:03Z",
+   "utc": "2026-11-29T18:08Z",
    "since_utc": "2026-11-29T17:42Z",
    "productive_min": 23,
    "deliverables": [
@@ -8523,8 +8529,13 @@
     "correction:drafts 4945616",
     "verification:ops/reviews/parent-keeps-falling-at-home-illinois.md",
     "correction:drafts c3b636d",
-    "verification:ops/reviews/parent-keeps-falling-at-home-illinois.md"
-   ]
+    "verification:ops/reviews/parent-keeps-falling-at-home-illinois.md",
+    "publish_pr:#110"
+   ],
+   "current": {
+    "what": "ACQ-272",
+    "since_utc": "2026-11-29T18:03Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-11-29T16:47Z"
@@ -11346,7 +11357,7 @@
     100,
     103
    ],
-   "batch": 101,
+   "batch": 110,
    "accuracy": null,
    "out": [],
    "excluded": [],
@@ -11446,8 +11457,10 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 3,
     "plan_cooldown_hours": 12,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     110
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "2026-11-29T21:58Z",
     "last_planned_utc": "2026-11-29T09:58Z",
     "last_plan_result": "Read 29 Nov 2026: slugs in build-guides.py on drafts (47) and on main (47) after package #102 merged: no page on drafts is missing from main, so no packet waits for porting and no publish batch is needed. Nothing to add; the lane needs a new drafts build with a publish-ready packet first.",
