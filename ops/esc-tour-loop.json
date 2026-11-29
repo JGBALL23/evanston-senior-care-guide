@@ -207,6 +207,21 @@
    "found_utc": "2026-11-28T08:14Z",
    "not_before_utc": "2026-12-08T15:00Z",
    "not_before": "Data: HFS 2027 SLP room-and-board notice (last year issued 26 Nov) and the 2027 Extra Help cap on medicare.gov/medicare-savings-programs; neither posted on 28 Nov 2026. Same December window as ACQ-043."
+  },
+  {
+   "id": "ACQ-234",
+   "task": "Cut the daily package",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "followup",
+   "key": "package:20261129",
+   "priority": 1,
+   "evidence": "daily package rule",
+   "expected_tour_acquisition_value": "one approval a day puts finished work in front of families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "controller/package and owner_review_needed rewritten; the pull request opened, updated or not needed",
+   "status": "ready",
+   "found_utc": "2026-11-29T05:13Z"
   }
  ],
  "completed": [
@@ -6820,6 +6835,29 @@
    },
    "done_utc": "2026-11-28T22:20Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-233",
+   "task": "Sort out what package #91 contained after its merge (step 5d THE PACKAGE)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "after-merge:91",
+   "priority": 1,
+   "evidence": "gh api pulls/91: closed, merged true (merge commit 86b8b6a, 28 Nov 2026 21:16Z, owner_decisions 2026-11-28T21:16Z); #90 still shows open",
+   "expected_tour_acquisition_value": "keeps the review pull requests honest so the next package holds only what is not live yet",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each number in controller/package/contains checked: merged, superseded (no diff to main) or holding later commits; merged_utc set; lanes' open_prs cleaned; live check of one page done",
+   "status": "done",
+   "found_utc": "2026-11-29T05:13Z",
+   "result": "#91 merged 28 Nov 21:16Z (86b8b6a), live since 21:30Z per ops/live.json (deploy 6b0b47f1, main 86b8b6a); curl of /guides/moving-parent-to-illinois-from-another-state/ matches main's _dist except the deploy's pretty-URL footer link. Of controller/package/contains, gh api shows #78-#89 and #92-#96 closed and merged, each head an ancestor of main. #90 is still open: after git merge origin/main its only leftover is 40012b3 (the GUIDE dementia port made after the cut), which #101 (8673870, from main, same drafts text b003d89) replaces; packaging both would port one guide twice. #90 recorded in controller/package/superseded, not pushed or extended; closing it is not the worker's job. controller/package/merged_utc set; batch = 101; publish lane open_prs [101].",
+   "deliverable": {
+    "type": "verification",
+    "ref": "#91 86b8b6a"
+   },
+   "lesson": "A guide ported after a cut into an open batch and later re-ported into a fresh batch from main leaves the old batch with a duplicate commit: treat it as superseded, not as later work.",
+   "done_utc": "2026-11-29T05:13Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -6830,7 +6868,7 @@
   "picked": "ACQ-017 done, ACQ-102 done, ACQ-164 done, ACQ-228 done (reopened #99), ACQ-229 done (verified), ACQ-230 done (reopened #100), ACQ-231 done (verified), ACQ-221 done, ACQ-232 done",
   "why": "Worked: 4 released tasks plus 4 reader checks and a publish batch; review PRs #98, #99 (verified), #100 (verified), batch #101; stopped: no-worthwhile-work; resume: package cut 29 Nov 05:00Z"
  },
- "last_verified_action": "ACQ-232 done 2026-11-28T22:20Z: Publish batch PR #101 (claude/publish-batch-20261128-1, 8673870) from main: 'Publish guide: Medicare's GUIDE Dementia Programme: Respite and Support', ported u…",
+ "last_verified_action": "ACQ-233 done 2026-11-29T05:13Z: #91 merged 28 Nov 21:16Z (86b8b6a), live since 21:30Z per ops/live.json (deploy 6b0b47f1, main 86b8b6a); curl of /guides/moving-parent-to-illinois-from-another…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -7551,8 +7589,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfD51uwrdEz93TW2cV",
-   "utc": "2026-11-29T05:12Z",
-   "since_utc": "2026-11-29T05:12Z"
+   "utc": "2026-11-29T05:13Z",
+   "since_utc": "2026-11-29T05:12Z",
+   "productive_min": 1,
+   "deliverables": [
+    "verification:#91 86b8b6a"
+   ]
   },
   "monitor": {
    "last_utc": "2026-11-28T17:43Z"
@@ -9906,11 +9948,14 @@
    "accuracy": 89,
    "out": [],
    "excluded": [],
-   "superseded": [],
+   "superseded": [
+    90
+   ],
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "about": "The daily approval package (procedure step 7, DAILY PACKAGE). One pull request for Joseph to merge; the worker re-cuts it once a day. after_merge is changed only by a session that heard Joseph say how the site gets deployed.",
    "note": "Cut twice on 25 Nov by the supervising chat; re-cut 26 Nov 06:31Z by the ESCG worker (cse_014eaiSe8SBqppdHD1M3fw41): #90 now 10 guides (40e9da0), #92 added; #89 through c964f99 by 06:47Z (6876bfd, 64feb14, c964f99 verified by independent readers in the same session). 26 Nov 10:03Z, supervising chat: one housekeeping commit 2d84762 on the package branch (the temporary file .cite-count of check-citations.sh, committed by accident in #89's d7724d0, removed and added to .gitignore; no page, test or script changes; rebuild clean and all eleven suites pass on 2d84762). #89 itself is unchanged at c964f99. 27 Nov 06:29Z re-cut by the ESCG worker (cse_014eaiSeY3WV1Qzjy2ZNkkuN, ACQ-169): #89's verified commits 99cc346..9d57bf0 merged (a523b5e); rebuild clean, all eleven suites pass; title and body rewritten (number unchanged). 27 Nov 2026-11-27T09:48Z second cut by the supervising chat (the worker had finished them after its 06:29Z cut and left them for the 28 Nov package, although the window was open): #90's eleventh guide (eea57b7, holiday visits), #89's commit 166f2d1 and #93 (Medicare plan choice before 7 Dec) merged (eca3b23). #93 collided with the batch in build-guides.py only where both add entries at the end of SRC; both sets kept unchanged. Rebuild clean, all eleven suites pass, the three touched pages compared with their verified branches; title and body rewritten (number unchanged). 28 Nov 2026-11-28T05:16Z cut by the ESCG worker (cse_014eaiSerKbhFgkHuQX9sSV1, ACQ-211): #90 head 4815ca1 (12th guide home-care-or-assisted-living-illinois; Medicaid-pending update), #89 to head faf855a (FIDE SNP, verified), #94 (sourcing page), #95 (Medicaid LTC 2027 retro), #96 (Medicare page PJ01, verified) merged (2b9e9cf). Two SOURCES-LIST UNIONs in SRC (#90, #96); #94 conflicted in _dist only, rebuilt. Rebuild clean, all eleven suites pass, touched pages compared with their branches; title and body rewritten (number unchanged).",
-   "owner_actions": []
+   "owner_actions": [],
+   "merged_utc": "2026-11-28T21:16Z"
   },
   "next_discovery": "Next: 19:28Z planner cooldown ends (build lane) and sweep asset-gaps is due; 29 Nov 05:00Z package cut, 06:00Z PJ07 step. Backlog discovery rests 12 h after 4 empty avenues. Waiting on Joseph: merge of package #91 (unblocks PJ01, PJ02, PJ04, PJ06 measurement and ACQ-012/017/102/164/221), ACQ-212 irs.gov host; ACQ-118 blocked by ilga.gov.",
   "addenda": [
