@@ -7018,6 +7018,28 @@
    },
    "done_utc": "2026-11-29T07:12Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-241",
+   "task": "Port illinois-power-of-attorney-for-property (packet: publish-ready after corrections, Corrections verified 29 Nov) into the open publish batch #101 and re-cut package #102 (second cut, window open)",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "followup",
+   "key": "publish:batch-20261128-1:illinois-power-of-attorney-for-property",
+   "priority": 1,
+   "evidence": "ops/reviews/illinois-power-of-attorney-for-property.md (counts line, verdict publish-ready after corrections, Corrections verified 2026-11-29); latest drafts commit 01e1c97 checked by an independent reader (ACQ-240)",
+   "expected_tour_acquisition_value": "puts the verified guide in front of families a day sooner, inside the one merge already offered",
+   "executor": "worker (research and preparation only)",
+   "done_when": "page ported to claude/publish-batch-20261128-1 with build, all suites and quotecheck passing; #101 title and body updated; package branch merged and re-checked; controller/package and owner_review_needed rewritten",
+   "status": "done",
+   "found_utc": "2026-11-29T07:13Z",
+   "result": "Ported illinois-power-of-attorney-for-property from drafts 01e1c97 into the open publish batch #101 (claude/publish-batch-20261128-1, 8f00fdc + a249484): GUIDES dict, CARDS, five SRC entries, RELATED entry; named from the health care POA guide (in place of the hospice card) and the guardianship guide (in place of the money-management card) to meet the two-inbound rule; meta description lost one serial comma for main's 160-character gate. Batch checks: build clean, test.js 768/768, check-guides 3797/0, all eleven suites pass, quotecheck 28/28 and 27/27; citations: 15 dead, all ilga.gov or truleeevanston.com, none cited by the new guides. #101 retitled 'Publish batch: 2 guides' with its body rewritten. Third cut of package #102: batch head merged (07fafcb), rebuild clean, all eleven suites pass; #102 title and body rewritten; controller/package head and cut_utc and owner_review_needed line 1 updated.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "#101 a249484; #102 07fafcb"
+   },
+   "done_utc": "2026-11-29T07:20Z",
+   "minutes": 7
   }
  ],
  "blocked": [],
@@ -7028,7 +7050,7 @@
   "picked": "ACQ-118 waiting_on_data; PJ07 step measure/waiting",
   "why": "Worked: PJ07 Edgewater Village draft em-1129a ready for operator; partnerships planned +0; publish-ready, site-health, search-console sweeps clean; ACQ-118 postponed (ilga.gov unreadable). stopped: no-worthwhile-work; resume: backlog discovery 06:49Z"
  },
- "last_verified_action": "ACQ-240 done 2026-11-29T07:12Z: Independent reader (fresh-context agent in cse_014eaiSaqPvaqCTpPogL8jYA) checked every sentence 01e1c97 changed: quotecheck 28/28 FOUND, 6/6 pages readable; C-…",
+ "last_verified_action": "ACQ-241 done 2026-11-29T07:20Z: Ported illinois-power-of-attorney-for-property from drafts 01e1c97 into the open publish batch #101 (claude/publish-batch-20261128-1, 8f00fdc + a249484): GUIDE…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -7063,7 +7085,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 29 Nov (one merge, 3 minutes): merge #102. It holds one new guide (Medicare's GUIDE dementia programme: respite and caregiver support), a sourced memory care section on /assisted-living-evanston/ for the \"memory care Evanston\" searches, two corrected Medicare sentences (the home health $0 is for Original Medicare; the Medigap caveat before leaving a Medicare Advantage plan in the 1 Jan-31 Mar window) and clearer search titles for the pre-admission screening and VA caregiver guides. No change to Westminster Place, the form, consent or privacy. Under your word of 28 Nov the supervising session merges it after its checks; it then publishes itself.",
+  "PACKAGE 29 Nov (one merge, 3 minutes): merge #102. It holds two new guides (Medicare's GUIDE dementia programme: respite and caregiver support; and who can pay a parent's bills and sign for money matters in Illinois: the power of attorney for property), a sourced memory care section on /assisted-living-evanston/ for the \"memory care Evanston\" searches, two corrected Medicare sentences (the home health $0 is for Original Medicare; the Medigap caveat before leaving a Medicare Advantage plan in the 1 Jan-31 Mar window) and clearer search titles for the pre-admission screening and VA caregiver guides. No change to Westminster Place, the form, consent or privacy. Under your word of 28 Nov the supervising session merges it after its checks; it then publishes itself.",
   "A. May guides cite irs.gov (the IRS pages on medical-expense deductions)? A yes lets the worker build the tax-deduction guide for assisted living and memory care costs that families search for (ACQ-212); today only medicare.gov, cms.gov, *.illinois.gov, *.va.gov and assets.carescout.com are allowed citation hosts. One word, about 1 minute. Tried: every allowed host has no official deduction rule; stopped by: the allowed-host list in ROUTINE.md, which the worker may not change.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec); two optional calls to offices that publish no email address: New Trier Township social services 847-446-8202 and Village of Northbrook 847-272-5050 about its Senior Housing Resources directory.",
   "FOR THE OPERATOR (nothing for you to do): an indexing request in Search Console for /assisted-living-evanston/ (live with #91 since 28 Nov 21:30Z, and again once #102 adds its memory care section); three email drafts ready for 30 Nov-1 Dec and one post for 3 Dec in growth.json."
@@ -7774,14 +7796,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaqPvaqCTpPogL8jYA",
-   "utc": "2026-11-29T07:12Z",
+   "utc": "2026-11-29T07:20Z",
    "since_utc": "2026-11-29T06:57Z",
-   "productive_min": 13,
+   "productive_min": 20,
    "deliverables": [
     "guide:drafts d609368",
     "review_packet:ops/reviews/illinois-power-of-attorney-for-property.md",
     "correction:drafts 01e1c97",
-    "verification:ops/reviews/illinois-power-of-attorney-for-property.md"
+    "verification:ops/reviews/illinois-power-of-attorney-for-property.md",
+    "publish_pr:#101 a249484; #102 07fafcb"
    ]
   },
   "monitor": {
@@ -10222,8 +10245,8 @@
   "package": {
    "pr": 102,
    "branch": "claude/package-20261129",
-   "head": "ecd4c00",
-   "cut_utc": "2026-11-29T05:25Z",
+   "head": "07fafcb",
+   "cut_utc": "2026-11-29T07:20Z",
    "contains": [
     101,
     97,
@@ -10242,7 +10265,7 @@
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "about": "The daily approval package (procedure step 7, DAILY PACKAGE). One pull request for Joseph to merge; the worker re-cuts it once a day. after_merge is changed only by a session that heard Joseph say how the site gets deployed.",
    "owner_actions": [],
-   "note": "29 Nov 05:18Z cut by the ESCG worker (cse_014eaiSfD51uwrdEz93TW2cV, ACQ-234) on a new branch from main 86b8b6a (#91 merged 28 Nov 21:16Z): #101, #97, #98, #99, #100 merged -> b6eb609; #99 conflicted with the batch in _dist only, rebuilt. Rebuild clean, all eleven suites pass, quotecheck 27/27, 22/22, 8/8, 5/5. #90 superseded (its only leftover duplicates #101). Previous: package #91 (claude/package-20261125) merged 28 Nov 21:16Z, live 21:30Z. Second cut 29 Nov 05:25Z by the same session: #103 (VA caregiver search title, 4bf86bf) merged clean -> ecd4c00; rebuild clean, all eleven suites pass; title and body rewritten (number unchanged)."
+   "note": "29 Nov 05:18Z cut by the ESCG worker (cse_014eaiSfD51uwrdEz93TW2cV, ACQ-234) on a new branch from main 86b8b6a (#91 merged 28 Nov 21:16Z): #101, #97, #98, #99, #100 merged -> b6eb609; #99 conflicted with the batch in _dist only, rebuilt. Rebuild clean, all eleven suites pass, quotecheck 27/27, 22/22, 8/8, 5/5. #90 superseded (its only leftover duplicates #101). Previous: package #91 (claude/package-20261125) merged 28 Nov 21:16Z, live 21:30Z. Second cut 29 Nov 05:25Z by the same session: #103 (VA caregiver search title, 4bf86bf) merged clean -> ecd4c00; rebuild clean, all eleven suites pass; title and body rewritten (number unchanged). | 2026-11-29T07:20Z third cut by cse_014eaiSaqPvaqCTpPogL8jYA (ACQ-241): #101 extended to a249484 with illinois-power-of-attorney-for-property (packet verified 29 Nov), merged into the package as 07fafcb; all eleven suites pass; #101 and #102 titles and bodies rewritten."
   },
   "next_discovery": "Next: 19:28Z planner cooldown ends (build lane) and sweep asset-gaps is due; 29 Nov 05:00Z package cut, 06:00Z PJ07 step. Backlog discovery rests 12 h after 4 empty avenues. Waiting on Joseph: merge of package #91 (unblocks PJ01, PJ02, PJ04, PJ06 measurement and ACQ-012/017/102/164/221), ACQ-212 irs.gov host; ACQ-118 blocked by ilga.gov.",
   "addenda": [
