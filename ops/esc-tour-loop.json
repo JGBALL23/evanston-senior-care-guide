@@ -291,19 +291,19 @@
    "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
   },
   {
-   "id": "ACQ-282",
-   "task": "Verify the corrections to dementia-evaluation-parent-illinois (74197d7)",
-   "workstream": "build",
-   "lane": "build",
+   "id": "ACQ-283",
+   "task": "Port dementia-evaluation-parent-illinois (packet publish-ready after corrections, Corrections verified 74197d7) into the open publish batch #110 and rewrite its title and body",
+   "workstream": "publish",
+   "lane": "publish",
    "source": "followup",
-   "key": "verify:dementia-evaluation-parent-illinois:74197d7",
+   "key": "publish:batch-20261129-1:dementia-evaluation-parent-illinois",
    "priority": 1,
-   "evidence": "correction commit drafts 74197d7 (ACQ-281)",
-   "expected_tour_acquisition_value": "quality gate before publication",
+   "evidence": "ops/reviews/dementia-evaluation-parent-illinois.md: Verdict publish-ready after corrections; Corrections verified 2026-11-29",
+   "expected_tour_acquisition_value": "a verified decision-stage page reaches families through the next package",
    "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
+   "done_when": "page committed on #110's branch with every suite passing and quotecheck all FOUND; #110 title and body rewritten",
    "status": "ready",
-   "found_utc": "2026-11-29T18:37Z"
+   "found_utc": "2026-11-29T18:38Z"
   }
  ],
  "completed": [
@@ -7973,6 +7973,31 @@
    },
    "done_utc": "2026-11-29T18:37Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-282",
+   "task": "Verify the corrections to dementia-evaluation-parent-illinois (74197d7)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:dementia-evaluation-parent-illinois:74197d7",
+   "priority": 1,
+   "evidence": "correction commit drafts 74197d7 (ACQ-281)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-11-29T18:37Z",
+   "result": "Independent reader (fresh agent in this session, procedure brief word for word) checked every sentence changed by drafts 74197d7: quotecheck 30/30 FOUND; C1 and A1-A5 each match their source sentence and scope (Part B; Illinois caregivers; Illinois older adults; Illinois Medicare and Medicare Advantage); the two 'page does not give' sentences re-checked against the pages today; the CCP link exists on main. Packet: 'Reader check 2026-11-29' and 'Corrections verified: 2026-11-29, agent in cse_014eaiScfySVfR6yY1CCczES'. Page now qualifies for the publish batch.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/dementia-evaluation-parent-illinois.md"
+   },
+   "done_utc": "2026-11-29T18:38Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -7983,7 +8008,7 @@
   "picked": "ACQ-264 done, ACQ-265 done, ACQ-266 done, ACQ-267 done (reopened 2), ACQ-268 done, ACQ-269 done, ACQ-270 done, ACQ-271 done, ACQ-272 done, ACQ-273 done (PR #110), ACQ-274 done, ACQ-275 done (reopened 1), ACQ-276 done, ACQ-277 done, ACQ-278 done",
   "why": "Worked: built and reader-verified falls guide, reviewed/corrected/verified bed-hold guide, both in publish batch #110; stopped: no-worthwhile-work; resume: planner/asset-gaps 19:08Z"
  },
- "last_verified_action": "ACQ-281 done 2026-11-29T18:37Z: Applied C1 (the yearly Wellness visit's first-12-months rule, quoted from Medicare.gov Who's eligible) and additions A1-A5 (AAA programmes for carers, respite …",
+ "last_verified_action": "ACQ-282 done 2026-11-29T18:38Z: Independent reader (fresh agent in this session, procedure brief word for word) checked every sentence changed by drafts 74197d7: quotecheck 30/30 FOUND; C1 an…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -8730,13 +8755,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScfySVfR6yY1CCczES",
-   "utc": "2026-11-29T18:37Z",
+   "utc": "2026-11-29T18:38Z",
    "since_utc": "2026-11-29T18:27Z",
-   "productive_min": 9,
+   "productive_min": 11,
    "deliverables": [
     "guide:drafts 80b413b",
     "review_packet:ops/reviews/dementia-evaluation-parent-illinois.md",
-    "correction:drafts 74197d7"
+    "correction:drafts 74197d7",
+    "verification:ops/reviews/dementia-evaluation-parent-illinois.md"
    ]
   },
   "monitor": {
