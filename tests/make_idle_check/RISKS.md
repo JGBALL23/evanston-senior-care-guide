@@ -20,6 +20,17 @@ adult day, senior apartments, independent living versus assisted living, "when i
 Plan guide blocked by a state website it cannot read, and noted the day's limit of 2 email drafts for the
 operator as used.
 
+## Second live cycle, under the rule as revised at 17:48 UTC (all [M] unless marked)
+
+| UTC | Chicago | What happened |
+|---|---|---|
+| 18:18:59 | 12:18 | Controller run, 3 operations, SUCCESS: session of 17:42 closed "stopped: no-worthwhile-work", 15 tasks done [W], own wait 30 minutes. Record V3 afterwards: wake_at 18:19:59 (one minute after the report), idle_streak 0 |
+| 18:26:25 | 12:26 | Timer run, 4 operations: Make started a session 7 min 26 s after the stop (the worker's own wait would have ended at 18:48) |
+| 18:27 to 18:32 | 12:27 to 12:32 | That session took the lock, planned a task of its own (ACQ-279, source "plan", a guide on getting a dementia evaluation near Evanston) and built the draft (commits c51a8204, 8ddb39d6, f620c15c on ops/operator-state) |
+
+Not seen yet: the longer waits after two or more empty starts in a row (one empty start so far, at 16:56), and
+a stop caused by the Claude plan's own limit.
+
 ## Ranked risks
 
 1. The Claude plan runs out. Near certain every week once the worker really runs nonstop.
