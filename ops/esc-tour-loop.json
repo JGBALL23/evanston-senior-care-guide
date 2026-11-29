@@ -8159,10 +8159,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-11-29T19:18Z",
-  "event": "Make controller: completion of cse_014eaiSe18du6eWQ2mfTS4Az",
-  "picked": "none ready",
-  "why": "Worked: re-checked tour program one minute after cse_014eaiSe18du6eWQ2mfTS4Az concluded; nothing new qualifies. stopped: no-worthwhile-work; resume: 30 Nov 05:00Z package cut and 06:00Z Chicago-day caps reset"
+  "utc": "2026-11-29T20:58Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "picked": "-",
+  "why": "Idle start: nothing due and no TOURS FIRST item qualifies today; stopped: no-worthwhile-work; resume: SC4 21:34Z, draft-review and planner 21:58Z, page caps reset 30 Nov Chicago"
  },
  "last_verified_action": "ACQ-288 done 2026-11-29T19:16Z: Independent reader agent checked every sentence changed in drafts f252d9e: C1 scope now matches the IDOI 'Before you decide to apply for a viatical settlement …",
  "last_stop": {
@@ -8244,7 +8244,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "Next due: SC4 at 21:34Z, planner and draft-review angle at 21:58Z, monitor at 04:47Z, package cut at 05:00Z on 30 Nov; the live-page, new-page and Gmail-draft caps reset at 06:00Z. Waiting on Joseph: merge of #104 (ACQ-212 tax-deduction guide).",
+ "next_discovery": "Next: SC4 scout 29 Nov 21:34Z, planner and draft-review angle 21:58Z, package cut 30 Nov 05:00Z; page caps reset 30 Nov 06:00Z. Outreach waits on the operator shipping the drafts of 30 Nov-3 Dec and on any reply; ACQ-212 waits on Joseph merging #104.",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -8910,14 +8910,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSb87VisoirQ8TWQ7Yr",
-   "utc": "2026-11-29T20:57Z",
-   "since_utc": "2026-11-29T20:57Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-11-29T16:47Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSb87VisoirQ8TWQ7Yr",
+    "start_utc": "2026-11-29T20:57Z",
+    "end_utc": "2026-11-29T20:58Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Idle start: nothing due and no TOURS FIRST item qualifies today; stopped: no-worthwhile-work; resume: SC4 21:34Z, draft-review and planner 21:58Z, page caps reset 30 Nov Chicago",
+    "done": 0,
+    "changed": 0,
+    "tasks": "-",
+    "next": "no",
+    "wake_minutes": 30,
+    "next_due_utc": "2026-11-29T21:34Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.9,
+    "budget_used_hours_7d": 13.6,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "TOURS FIRST (1) outreach: referrer list (drafts research/evanston-referrer-list.md, 31 orgs) re-read; professional class (care managers, elder law R4) holds 3 proposals without a response (em-1129b plus ops/proposals ACE, Northshore, St. Philip), R8 holds 3, R1 closed after 6 sends with 0 responses, libraries R2 and home-care franchises R5 dropped, congregations D12 dropped, Meals at Home explored 29 Nov 07:25Z with 0; 6 email drafts and 2 posts already wait on the operator (30 Nov-3 Dec); no new class with evidence. (2) live pages: 3 review PRs today (#107 fast appeal, #108 independent-living-evanston, #111 VA nursing home title) = the day's cap; does-medicare-pay-for-senior-care (781 impr…",
+    "resume_when": "SC4 scout due 2026-11-29T21:34Z; planner cooldown and draft-review angle 21:58Z; live-page and new-page day caps reset at 2026-11-30T06:00Z; package cut 05:00Z; any reply to the outreach drafts",
+    "sweep_due_left": [],
+    "sessions_24h": 14,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdPgSQaaGzsJPTTs3d",
     "start_utc": "2026-11-29T19:17Z",
@@ -11946,7 +11995,7 @@
    }
   ],
   "next": {
-   "written_utc": "2026-11-29T19:18Z",
+   "written_utc": "2026-11-29T20:58Z",
    "eligible_now": 0,
    "next_due": [
     {
