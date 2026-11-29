@@ -231,19 +231,19 @@
    "note": "Readable today: Medicare Care Compare, IDPH nursing homes, IDPH quarterly reports, IDPH assisted living. Nothing audited yet; no packet written."
   },
   {
-   "id": "ACQ-239",
-   "task": "Apply the corrections C-1 to C-3 and recommended additions R-1 to R-3 from ops/reviews/illinois-power-of-attorney-for-property.md to the drafts page (not on main), one commit",
+   "id": "ACQ-240",
+   "task": "Verify the corrections to illinois-power-of-attorney-for-property",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "improve:illinois-power-of-attorney-for-property",
+   "key": "verify:illinois-power-of-attorney-for-property:01e1c97",
    "priority": 1,
-   "evidence": "review packet ACQ-237, verdict publish-ready after corrections, 29 Nov 2026",
-   "expected_tour_acquisition_value": "makes the new guide publishable for families arranging a parent's finances before a move",
+   "evidence": "correction commit 01e1c97 on drafts (ACQ-239)",
+   "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "one Correct commit on drafts under Build's checks; packet line 'Corrections applied'; verify task added",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-11-29T07:09Z"
+   "found_utc": "2026-11-29T07:11Z"
   }
  ],
  "completed": [
@@ -6986,6 +6986,28 @@
     "ref": "ops/reviews/illinois-power-of-attorney-for-property.md"
    },
    "done_utc": "2026-11-29T07:09Z"
+  },
+  {
+   "id": "ACQ-239",
+   "task": "Apply the corrections C-1 to C-3 and recommended additions R-1 to R-3 from ops/reviews/illinois-power-of-attorney-for-property.md to the drafts page (not on main), one commit",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "improve:illinois-power-of-attorney-for-property",
+   "priority": 1,
+   "evidence": "review packet ACQ-237, verdict publish-ready after corrections, 29 Nov 2026",
+   "expected_tour_acquisition_value": "makes the new guide publishable for families arranging a parent's finances before a move",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one Correct commit on drafts under Build's checks; packet line 'Corrections applied'; verify task added",
+   "status": "done",
+   "found_utc": "2026-11-29T07:09Z",
+   "result": "Applied the packet's C-1 (comma moved outside the GAC FAQ quotation), C-2 (State services page links the 2011 form, 'Form Valid July 1, 2011'; the guide reads the 2015-based IDoA copy and says to use it; the 2011 PDF added as a cited source so the quotation is backed), C-3 (responsible-party rules are for nursing homes and do not say what an assisted living residence may ask; read whether the agreement signs you as agent or makes you personally responsible) and additions R-1 (separation or divorce ends a spouse agent's authority), R-2 (the form revokes earlier property powers), R-3 (paragraph 7 end date) to drafts as 01e1c97. Checks: build ok, test.js 669/669, check-guides 3034/0, citations 133 resolve, mobile-nav skipped, quotecheck 28/28 FOUND, 6 pages readable. Verify task added.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "drafts 01e1c97"
+   },
+   "done_utc": "2026-11-29T07:11Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -6996,7 +7018,7 @@
   "picked": "ACQ-118 waiting_on_data; PJ07 step measure/waiting",
   "why": "Worked: PJ07 Edgewater Village draft em-1129a ready for operator; partnerships planned +0; publish-ready, site-health, search-console sweeps clean; ACQ-118 postponed (ilga.gov unreadable). stopped: no-worthwhile-work; resume: backlog discovery 06:49Z"
  },
- "last_verified_action": "ACQ-237 done 2026-11-29T07:09Z: Independent reader (fresh-context agent in cse_014eaiSaqPvaqCTpPogL8jYA) reviewed illinois-power-of-attorney-for-property at drafts d609368: quotecheck 25/25 p…",
+ "last_verified_action": "ACQ-239 done 2026-11-29T07:11Z: Applied the packet's C-1 (comma moved outside the GAC FAQ quotation), C-2 (State services page links the 2011 form, 'Form Valid July 1, 2011'; the guide reads …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -7742,12 +7764,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaqPvaqCTpPogL8jYA",
-   "utc": "2026-11-29T07:09Z",
+   "utc": "2026-11-29T07:11Z",
    "since_utc": "2026-11-29T06:57Z",
-   "productive_min": 9,
+   "productive_min": 11,
    "deliverables": [
     "guide:drafts d609368",
-    "review_packet:ops/reviews/illinois-power-of-attorney-for-property.md"
+    "review_packet:ops/reviews/illinois-power-of-attorney-for-property.md",
+    "correction:drafts 01e1c97"
    ]
   },
   "monitor": {

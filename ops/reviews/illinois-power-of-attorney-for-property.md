@@ -94,3 +94,4 @@ R-3 (a set end date; scope: principal who completes paragraph 7). DoA form, NOTE
 Quotations checked: 29. Claims scope-checked: 57. Scope defects: 2. Corrections required: 3.
 Verdict: publish-ready after corrections
 Reader: agent in cse_014eaiSaqPvaqCTpPogL8jYA
+Corrections applied: drafts 01e1c97, 2026-11-29, cse_014eaiSaqPvaqCTpPogL8jYA (C-1 to C-3, R-1 to R-3; the 2011 form the State page links to added as a cited source for C-2's quotation)
