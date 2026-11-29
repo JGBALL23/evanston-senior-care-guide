@@ -7075,10 +7075,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-11-29T10:04Z",
+  "utc": "2026-11-29T14:42Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-242 done; ACQ-212 waiting_on_owner (#104 open)",
-  "why": "Worked: planned search, publish, technical, demand; demand sweep added the nursing-home bed-hold topic to DEMAND Open (drafts aa0e756); stopped: no-worthwhile-work; resume: 15:00Z ACQ-238 audit and project step"
+  "picked": "ACQ-238 waiting_on_data (postponement 2, to 30 Nov 15:00Z); PJ03 project step waiting; ACQ-212 still waiting_on_owner (#104 open)",
+  "why": "Worked: ACQ-238 audit postponed (ilga.gov still unreadable), PJ03 waiting for operator's first calendar slot; stopped: no-worthwhile-work; resume: SC5 scout 16:00Z, monitor 17:15Z"
  },
  "last_verified_action": "ACQ-242 done 2026-11-29T10:02Z: Topic added under DEMAND.md ## Open on drafts (commit aa0e756, pushed 10:01 UTC, before the 6 AM routine's window): a parent in an Illinois nursing home goes t…",
  "last_stop": {
@@ -7160,7 +7160,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "Backlog discovery due 06:49Z, asset-gaps sweep 07:28Z, PJ07 measure after the operator ships em-1129a (not before 30 Nov 15:00Z); ACQ-118 waits on a readable ilga.gov (30 Nov 06:45Z). Waiting on Joseph: irs.gov citation host (ACQ-212, decision A).",
+ "next_discovery": "SC5 scout comes due 16:00Z and the monitor 17:15Z; sweep publish-ready 18:13Z, planner and asset-gaps 19:08Z, backlog discovery 19:25Z. ACQ-238 audit retries ilga.gov 30 Nov 15:00Z; ACQ-212 tax-deduction guide waits on #104 reaching main.",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -7825,18 +7825,65 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScoBH9h6nhKP1p3tCa",
-   "utc": "2026-11-29T14:42Z",
-   "since_utc": "2026-11-29T14:41Z",
-   "productive_min": 0,
-   "deliverables": [
-    "project:PJ03 execute"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-11-29T05:15Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScoBH9h6nhKP1p3tCa",
+    "start_utc": "2026-11-29T14:41Z",
+    "end_utc": "2026-11-29T14:42Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: ACQ-238 audit postponed (ilga.gov still unreadable), PJ03 waiting for operator's first calendar slot; stopped: no-worthwhile-work; resume: SC5 scout 16:00Z, monitor 17:15Z",
+    "done": 0,
+    "changed": 2,
+    "tasks": "ACQ-238 waiting_on_data (postponement 2, to 30 Nov 15:00Z); PJ03 project step waiting; ACQ-212 still waiting_on_owner (#104 open)",
+    "next": "no",
+    "wake_minutes": 48,
+    "next_due_utc": "2026-11-29T16:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.3,
+    "budget_used_hours_7d": 10.9,
+    "productive_min": 0,
+    "deliverables": [
+     "project:PJ03 execute"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "recheck ACQ-238: ilga.gov curl TLS exit 60 and WebFetch 503, postponed 24h; event wait ACQ-212: #104 still open; project PJ03 due: no pending facebook_post in state.json, P-1203-OEP already ready; other projects not due until 1-7 Dec; GSC read 2026-11-25T20:35Z already recorded; monitor not due (last 05:15Z); plan not due (cooldown to 19:08Z); sweep none due (publish-ready 18:13Z, asset-gaps 19:08Z); fallback resting until 19:25Z after 07:25Z exhausted conclusion; frontier no open questions; package done today",
+    "resume_when": "SC5 scout due 2026-11-29T16:00Z; monitor 17:15Z; sweep publish-ready 18:13Z",
+    "sweep_due_left": [],
+    "sessions_24h": 18,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScHBzLRmL74WPzKtx1",
     "start_utc": "2026-11-29T09:57Z",
@@ -10434,17 +10481,9 @@
    }
   ],
   "next": {
-   "written_utc": "2026-11-29T10:04Z",
+   "written_utc": "2026-11-29T14:42Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-11-29T15:00Z",
-     "what": "ACQ-238"
-    },
-    {
-     "utc": "2026-11-29T15:00Z",
-     "what": "project step"
-    },
     {
      "utc": "2026-11-29T16:00Z",
      "what": "SC5"
@@ -10460,6 +10499,14 @@
     {
      "utc": "2026-11-29T19:08Z",
      "what": "planner cooldown ends"
+    },
+    {
+     "utc": "2026-11-29T19:08Z",
+     "what": "sweep angle asset-gaps"
+    },
+    {
+     "utc": "2026-11-29T19:25Z",
+     "what": "backlog discovery"
     }
    ]
   },
