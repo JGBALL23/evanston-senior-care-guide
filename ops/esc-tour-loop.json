@@ -247,6 +247,48 @@
    "not_before_utc": "2026-11-30T15:00Z",
    "last_error": "29 Nov 2026 cse_014eaiScmZ3tFCUaHmUKKC9k: the open check (77 Ill. Adm. Code 396.50) and every statutory claim of the PR #10 text rest on ilga.gov, which is unreadable from worker sessions today: curl (with the proxy CA bundle) exit 60 TLS on www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=1224&ChapterID=21, publicacts/fulltext.asp?Name=103-0812, commission/jcar/admincode/077/077003960000500R.html and 07700396sections.html; WebFetch HTTP 503 on the act page and on 077003960000500R.html. Read today: IDPH Life Care Facilities Program page (200; supports only the definition elements, permit, ~90 campuses / 23,000+ units, contact by email with name and address, 14-day rescission period, financial disclosure statement, debt reserve, annual audited statements). IDPH's linked FAQ idph.illinois.gov/about/lifecare_faq.htm returns HTTP 500. gao.gov and ssa.gov are not in main's PRIMARY_HOSTS, so the GAO-10-611 and 1917(g) paragraphs would need other sources. Not built: an IDPH-only page would drop the refund-notice and 14-day-start rules that make the guide worth publishing. Resumes when ilga.gov reads from here or the supervising session supplies a readable copy path.",
    "note": "Postponement 1 (29 Nov). Same ilga.gov blocker as the other ilga-dependent tasks; at the third postponement it goes into the package as one lettered decision naming who can make ilga.gov readable (the supervising session's network policy)."
+  },
+  {
+   "id": "ACQ-262",
+   "task": "Measure the checklist-PDF tour line (PR #86, live 28 Nov 21:30Z): compare checklist opens and tour-form views reached from the checklist in the 14 days after with the days before, from cloud.json scoreboard and metrics.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "map_item": "C1",
+   "source": "followup",
+   "key": "measure:C1-checklist-tour-line",
+   "priority": 2,
+   "evidence": "PR #86 merged 28 Nov 2026 21:16Z, deployed 28 Nov 21:30Z (ops/live.json); SC5 recheck 29 Nov 2026",
+   "expected_tour_acquisition_value": "tells whether the disclosed tour line on the checklist PDF turns checklist readers into tour-form views; keeps or drops the route",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "before/after counts recorded in C1's note with the verdict keep, change (one lettered decision) or too little data (new date)",
+   "status": "waiting_on_data",
+   "found_utc": "2026-11-29T16:50Z",
+   "not_before_utc": "2026-12-12T15:00Z",
+   "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
+  },
+  {
+   "id": "ACQ-263",
+   "task": "Measure the arrival-tag fix (PRs #79 and #84, live 28 Nov 21:30Z): share of tour-form views and tour clicks that now carry their ref tag instead of counting as direct, from cloud.json metrics per_tag in the 14 days after.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "map_item": "C2",
+   "source": "followup",
+   "key": "measure:C2-arrival-tag-tour-click",
+   "priority": 2,
+   "evidence": "PRs #79 and #84 merged 28 Nov 2026 21:16Z, deployed 28 Nov 21:30Z (ops/live.json); SC5 recheck 29 Nov 2026",
+   "expected_tour_acquisition_value": "lets every later channel decision see which channel produced tour clicks; without it posts and emails cannot be credited",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "per-tag counts of tour clicks recorded in C2's note with the verdict works, broken (a technical task) or too little data (new date)",
+   "status": "waiting_on_data",
+   "found_utc": "2026-11-29T16:50Z",
+   "not_before_utc": "2026-12-12T15:00Z",
+   "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
   }
  ],
  "completed": [
@@ -7468,6 +7510,30 @@
    },
    "done_utc": "2026-11-29T16:47Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-261",
+   "task": "Scout SC5 Recheck: test the reopen condition written in each watch, waiting, owner or drop map item and reopen or update those whose condition came true.",
+   "workstream": "technical",
+   "scout": "SC5",
+   "source": "followup",
+   "key": "scout:SC5:20261129",
+   "priority": 2,
+   "evidence": "opportunity_map/discovery/scouts SC5 due 2026-11-29T16:00Z; PR states via GitHub API 29 Nov 2026; ops/live.json; live pages fetched 29 Nov 2026",
+   "expected_tour_acquisition_value": "releases prepared handoffs and measurements whose blocking merge has happened, so tour-path changes get measured and held proposals reach organizations",
+   "executor": "worker (research and preparation only)",
+   "done_when": "every watch/waiting/owner/drop item's condition tested; changed items updated with note and checked_utc; scout last_run, next_due, interval and discovery log updated",
+   "lane": "technical",
+   "status": "done",
+   "found_utc": "2026-11-29T16:49Z",
+   "result": "SC5 Recheck run 29 Nov 2026 against PR states (GitHub API), ops/live.json and live pages. Reopened C1 (PR #86 checklist tour line merged and live 28 Nov) and C2 (#79, #84 arrival tag merged and live); each now has a measurement task waiting for 14 days of data (ACQ-262, ACQ-263, from 12 Dec). S5 done (#85 live). S6 updated (#81 live; measured by ACQ-012), S2 (Make SC read 25 Nov; next ~2 Dec), R1 (em-1128c go condition met). Fetched the live pages behind the three held operator drafts: /assisted-living-evanston/ memory care section, the Medicaid-pending guide's two-month rule and the holiday-visit guide are all live (200), so em-1128a/b/c go conditions are met (recorded in growth.json; not_before still applies). /guides/evanston-who-to-call/ is 404 (PR #106 open), so post P-EV-WTC stays held. Unchanged: D11 (15 Feb 2027 not reached), R8/R12 (no org replies in cloud.json outreach_watch), #104 still open (ACQ-212 waits), all drop items without new evidence. Interval 7 -> 3.5 days.",
+   "deliverable": {
+    "type": "map_item",
+    "ref": "C1, C2, S5, S6, S2, R1"
+   },
+   "lesson": "Merges by the supervising session release held operator drafts; the recheck should check go conditions of growth.json ready items too.",
+   "done_utc": "2026-11-29T16:50Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -7478,7 +7544,7 @@
   "picked": "ACQ-243 waiting_on_data (ilga.gov unreadable); ACQ-244..ACQ-259 done; ACQ-260 dropped",
   "why": "Worked: 3 new Evanston guides (#105 nursing homes and rehab, #106 who to call, #109 respite) and 2 live-guide fixes (#107, #108), all reader-verified; 31-org referrer list; 1 operator email draft; monitor clean, 0 tour requests"
  },
- "last_verified_action": "ACQ-260 dropped 2026-11-29T16:47Z: Dropped before building: an Evanston home-care page would be a keyword variant. Read 29 Nov 2026: IDPH Home Services Agencies page (licensing, complaints, back…",
+ "last_verified_action": "ACQ-261 done 2026-11-29T16:50Z: SC5 Recheck run 29 Nov 2026 against PR states (GitHub API), ops/live.json and live pages. Reopened C1 (PR #86 checklist tour line merged and live 28 Nov) and C…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -7679,8 +7745,8 @@
     "lane": "local_seo",
     "class": "weekly Search Console read",
     "status": "waiting",
-    "note": "next 25 Nov (ACQ-005, ACQ-012, ACQ-017)",
-    "checked_utc": "2026-11-22T17:40Z"
+    "note": "next 25 Nov (ACQ-005, ACQ-012, ACQ-017) | 29 Nov 2026 (SC5, ACQ-261): Make read Search Console on 25 Nov (period 26 Oct-22 Nov, 1,242 impressions, 2 clicks); next weekly read expected about 2 Dec.",
+    "checked_utc": "2026-11-29T16:50Z"
    },
    {
     "id": "S3",
@@ -7704,17 +7770,17 @@
     "id": "S5",
     "lane": "local_seo",
     "class": "internal links to the local page",
-    "status": "waiting",
-    "note": "PR #85 merge",
-    "checked_utc": "2026-11-22T17:40Z"
+    "status": "done",
+    "note": "PR #85 merge | 29 Nov 2026 (SC5, ACQ-261): PR #85 merged 28 Nov 21:16Z and live 28 Nov 21:30Z: four choosing-stage guides now link the Evanston assisted-living page. Nothing further to do.",
+    "checked_utc": "2026-11-29T16:50Z"
    },
    {
     "id": "S6",
     "lane": "local_seo",
     "class": "titles and snippets",
     "status": "waiting",
-    "note": "35 of 36 titles exceed 65 characters (main 4dc2468, 22 Nov); act only on Search Console evidence (ACQ-005); PR #81 awaits merge",
-    "checked_utc": "2026-11-22T17:40Z"
+    "note": "35 of 36 titles exceed 65 characters (main 4dc2468, 22 Nov); act only on Search Console evidence (ACQ-005); PR #81 awaits merge | 29 Nov 2026 (SC5, ACQ-261): PR #81 merged 28 Nov 21:16Z and live; its effect is measured by ACQ-012 (Search Console after the change). Act on titles only on that Search Console evidence.",
+    "checked_utc": "2026-11-29T16:50Z"
    },
    {
     "id": "S7",
@@ -7745,8 +7811,8 @@
     "lane": "referral_partnerships",
     "class": "municipal and township senior services",
     "status": "waiting",
-    "note": "Gmail Sent 17-22 Nov: 11 organizational emails in all, 6 of them to municipal senior services or a municipal library (E-1118-01/07/08/09/10, E-1120-01); 0 replies, 2 auto-replies across all sends. Closed to new emails of this kind; at most one follow-up per organization after 7+ days if useful (P-OUT-FOLLOWUP, not before 25 Nov); phone-only offices are on Joseph's call list (incl. B-SKOKIE-HS) | ACQ-025 (22 Nov): in the Evanston senior-services and Family Service of Glencoe follow-ups, name the specific dementia-resources page as the placement asked for (cityofevanston.org ...dementia_friendly_evanston_resources.php; villageofglencoe.org Dementia Friendly Glencoe). | 28 Nov 2026 (PJ06): the City's Dementia Friendly Evanston page is ACT for its one follow-up: new verified asset = memory care section (PR #97); draft em-1128c in the E-1118-01 thread, held until #97 is live.",
-    "checked_utc": "2026-11-22T17:40Z"
+    "note": "Gmail Sent 17-22 Nov: 11 organizational emails in all, 6 of them to municipal senior services or a municipal library (E-1118-01/07/08/09/10, E-1120-01); 0 replies, 2 auto-replies across all sends. Closed to new emails of this kind; at most one follow-up per organization after 7+ days if useful (P-OUT-FOLLOWUP, not before 25 Nov); phone-only offices are on Joseph's call list (incl. B-SKOKIE-HS) | ACQ-025 (22 Nov): in the Evanston senior-services and Family Service of Glencoe follow-ups, name the specific dementia-resources page as the placement asked for (cityofevanston.org ...dementia_friendly_evanston_resources.php; villageofglencoe.org Dementia Friendly Glencoe). | 28 Nov 2026 (PJ06): the City's Dementia Friendly Evanston page is ACT for its one follow-up: new verified asset = memory care section (PR #97); draft em-1128c in the E-1118-01 thread, held until #97 is live. | 29 Nov 2026 (SC5, ACQ-261): go condition of draft em-1128c met: /assisted-living-evanston/ live shows the section If your parent may need memory care in Evanston (PR #97 merged 29 Nov 09:44Z, deploy 29 Nov 12:30Z); waiting on the operator to ship from 30 Nov 15:00Z.",
+    "checked_utc": "2026-11-29T16:50Z"
    },
    {
     "id": "R2",
@@ -7825,17 +7891,17 @@
     "id": "C1",
     "lane": "conversion",
     "class": "tour route on the checklist PDF",
-    "status": "waiting",
-    "note": "PR #86 merged and deployed; then compare tour-form views before and after. Joseph approved a review-only change 22 Nov; PR #86 (claude/checklist-pdf-tour-line) open, tested, not merged. Do not open another PR or queue it.",
-    "checked_utc": "2026-11-22T21:24Z"
+    "status": "queued",
+    "note": "PR #86 merged and deployed; then compare tour-form views before and after. Joseph approved a review-only change 22 Nov; PR #86 (claude/checklist-pdf-tour-line) open, tested, not merged. Do not open another PR or queue it. | 29 Nov 2026 (SC5, ACQ-261): reopen condition met: PR #86 merged 28 Nov 21:16Z, live with deploy of 28 Nov 21:30Z (ops/live.json). Next: before/after comparison of tour-form views, queued as a measurement task once 14 days of data exist (from 12 Dec).",
+    "checked_utc": "2026-11-29T16:50Z"
    },
    {
     "id": "C2",
     "lane": "conversion",
     "class": "arrival tag kept through the tour click",
-    "status": "waiting",
-    "note": "PRs #79 and #84 await merge",
-    "checked_utc": "2026-11-22T17:40Z"
+    "status": "queued",
+    "note": "PRs #79 and #84 await merge | 29 Nov 2026 (SC5, ACQ-261): reopen condition met: PRs #79 and #84 merged 28 Nov 21:16Z and live 28 Nov 21:30Z. Next: measure ref-tag attribution of tour clicks after 14 days of data (from 12 Dec).",
+    "checked_utc": "2026-11-29T16:50Z"
    },
    {
     "id": "C3",
@@ -8101,10 +8167,10 @@
      "name": "Recheck",
      "question": "Has the reopen condition of any watch, waiting, owner or drop item come true?",
      "evidence": "Test only the condition written in each item's note (a date passed, a page now exists, a rule changed, a reply came, Joseph decided, a pull request merged). Do not redo the research; reopen the item and let its own task do that.",
-     "interval_days": 7,
-     "last_run_utc": null,
-     "next_due_utc": "2026-11-29T16:00Z",
-     "last_result": null
+     "interval_days": 3.5,
+     "last_run_utc": "2026-11-29T16:50Z",
+     "next_due_utc": "2026-12-03T04:50Z",
+     "last_result": "29 Nov: 6 items changed: C1 and C2 reopened (PRs #86, #79, #84 merged and live; measurement from 12 Dec), S5 done (#85 live), S6/S2/R1 notes updated (#81 live; Make SC read 25 Nov; em-1128c go condition met). Others unchanged: D11 date 15 Feb 2027 not reached, no org replies, #104 still open."
     },
     {
      "id": "SC6",
@@ -8154,7 +8220,8 @@
     "2026-11-22T21:30Z SC2 what families find (ACQ-032): 18 queries, guide in 0 results, 6 candidate groups checked, 0 passed the gate, 0 reopened; next due 2026-12-06.",
     "2026-11-22T21:34Z SC4 calendar (ACQ-033): window to 21 Jan 2027; 6 candidate groups, 1 passed the gate (D13 post-holiday family-visit window), 0 reopened; interval 14->7, next due 2026-11-29.",
     "2026-11-22T21:40Z SC6 new kinds of channel (ACQ-034): 6 routes from comparable guides elsewhere, 1 passed the gate (D14 public-access cable, WATCH on D8), 0 reopened; interval 30->15, next due 2026-12-07.",
-    "2026-11-26T01:55Z SC3 our own numbers (ACQ-142): 6 candidates (Medicare/assisted-living query cluster, VA caregiver queries, local 'assisted living cost evanston il', referrers, per-tag yield, replies); 0 passed the gate, 0 reopened; interval 7, next due 2026-12-03."
+    "2026-11-26T01:55Z SC3 our own numbers (ACQ-142): 6 candidates (Medicare/assisted-living query cluster, VA caregiver queries, local 'assisted living cost evanston il', referrers, per-tag yield, replies); 0 passed the gate, 0 reopened; interval 7, next due 2026-12-03.",
+    "2026-11-29T16:50Z SC5 Recheck (ACQ-261): reopened C1, C2; S5 done; S6, S2, R1 updated; interval 7 -> 3.5 days"
    ]
   }
  },
@@ -8224,8 +8291,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdP5Dz1VMn4Ho5oh9d",
-   "utc": "2026-11-29T16:48Z",
-   "since_utc": "2026-11-29T16:48Z"
+   "utc": "2026-11-29T16:50Z",
+   "since_utc": "2026-11-29T16:48Z",
+   "productive_min": 0,
+   "deliverables": [
+    "map_item:C1, C2, S5, S6, S2, R1"
+   ]
   },
   "monitor": {
    "last_utc": "2026-11-29T16:47Z"
