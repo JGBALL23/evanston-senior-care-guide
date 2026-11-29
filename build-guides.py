@@ -4969,10 +4969,14 @@ GUIDES = [
                    "now: help at home, a respite stay, assisted living or a "
                    "nursing home."),
         "reviewed": "2026-11-17",
-        "title": "VA Nursing Home Care and Respite Care, Explained",
+        # Search title (ESCG worker ACQ-284, 29 Nov 2026): the Search Console read
+        # of 25 Nov shows this page for "does va pay for nursing home" and "does
+        # the va help with nursing home costs" (20 impressions, position 45, 0
+        # clicks); the title named neither paying nor cost.
+        "title": "Does the VA Pay for Nursing Home Care? VA Nursing Homes and Respite",
         "h1": "Can the VA provide nursing home care, or give a family caregiver a break?",
-        "desc": ("What VA.gov says about VA nursing homes, contracted community "
-                 "nursing homes, State Veterans Homes and Respite Care, and the "
+        "desc": ("When VA covers nursing home care: VA nursing homes, contracted "
+                 "community homes, State Veterans Homes, Respite Care, and the "
                  "room and board VA does not pay."),
         "intent": "benefits question",
         "answer": ("<strong>Yes, for enrolled veterans who meet VA&rsquo;s "
