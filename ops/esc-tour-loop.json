@@ -291,19 +291,19 @@
    "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
   },
   {
-   "id": "ACQ-272",
-   "task": "Review illinois-nursing-home-bed-hold-hospitalization under the review rules",
+   "id": "ACQ-274",
+   "task": "Apply the corrections C1-C10, W1 and recommended additions R1-R2 (R3 only with an official source) from ops/reviews/illinois-nursing-home-bed-hold-hospitalization.md to illinois-nursing-home-bed-hold-hospitalization on drafts",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:illinois-nursing-home-bed-hold-hospitalization",
+   "key": "improve:illinois-nursing-home-bed-hold-hospitalization",
    "priority": 1,
-   "evidence": "page on drafts (3f0f1ea) with no packet in ops/reviews; found by sweep publish-ready 29 Nov",
+   "evidence": "review packet verdict publish-ready after corrections (reader agent, 29 Nov 2026)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/illinois-nursing-home-bed-hold-hospitalization.md with its counts and verdict",
+   "done_when": "one correction commit on drafts with all checks passing; 'Corrections applied' line in the packet; verify task added",
    "status": "ready",
-   "found_utc": "2026-11-29T18:03Z"
+   "found_utc": "2026-11-29T18:08Z"
   }
  ],
  "completed": [
@@ -7761,6 +7761,28 @@
     "ref": "#110"
    },
    "done_utc": "2026-11-29T18:08Z"
+  },
+  {
+   "id": "ACQ-272",
+   "task": "Review illinois-nursing-home-bed-hold-hospitalization under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:illinois-nursing-home-bed-hold-hospitalization",
+   "priority": 1,
+   "evidence": "page on drafts (3f0f1ea) with no packet in ops/reviews; found by sweep publish-ready 29 Nov",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/illinois-nursing-home-bed-hold-hospitalization.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-11-29T18:03Z",
+   "result": "Independent reader (agent in cse_014eaiSe1cfDTF5zXL8L5t17) reviewed illinois-nursing-home-bed-hold-hospitalization (built by the 6 AM routine, drafts 3f0f1ea): 36 quotations (1 not found), 48 claims scope-checked, 8 scope defects, 11 corrections required (incl. HFS 2012 notice ended bed-hold payment for all NF residents, not 21+ only; CMS Appendix PP revised Rev. 232, 23 Jul 2025, two quoted passages changed; Medicare no-pay sentence limited to Medicare-covered SNF stays; readmission right conditions; 'thirteen' should be 'fourteen' years). 3 recommended additions. Verdict: publish-ready after corrections. Packet ops/reviews/illinois-nursing-home-bed-hold-hospitalization.md.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/illinois-nursing-home-bed-hold-hospitalization.md"
+   },
+   "done_utc": "2026-11-29T18:08Z",
+   "minutes": 6
   }
  ],
  "blocked": [],
@@ -7771,7 +7793,7 @@
   "picked": "ACQ-261 done, ACQ-262 waiting_on_data, ACQ-263 waiting_on_data",
   "why": "Worked: SC5 recheck reopened C1/C2 (measure from 12 Dec), cleared 3 held operator drafts (pages live); stopped: no-worthwhile-work; resume: publish-ready sweep 18:13Z"
  },
- "last_verified_action": "ACQ-273 done 2026-11-29T18:08Z: Publish batch PR #110 (claude/publish-batch-20261129-1, 4257ffc, from main f6ef68e): ports parent-keeps-falling-at-home-illinois (packet publish-ready after co…",
+ "last_verified_action": "ACQ-272 done 2026-11-29T18:08Z: Independent reader (agent in cse_014eaiSe1cfDTF5zXL8L5t17) reviewed illinois-nursing-home-bed-hold-hospitalization (built by the 6 AM routine, drafts 3f0f1ea):…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -8520,7 +8542,7 @@
    "holder": "cse_014eaiSe1cfDTF5zXL8L5t17",
    "utc": "2026-11-29T18:08Z",
    "since_utc": "2026-11-29T17:42Z",
-   "productive_min": 23,
+   "productive_min": 29,
    "deliverables": [
     "guide:drafts ac3cb09",
     "review_packet:ops/reviews/parent-keeps-falling-at-home-illinois.md",
@@ -8530,11 +8552,12 @@
     "verification:ops/reviews/parent-keeps-falling-at-home-illinois.md",
     "correction:drafts c3b636d",
     "verification:ops/reviews/parent-keeps-falling-at-home-illinois.md",
-    "publish_pr:#110"
+    "publish_pr:#110",
+    "review_packet:ops/reviews/illinois-nursing-home-bed-hold-hospitalization.md"
    ],
    "current": {
-    "what": "ACQ-272",
-    "since_utc": "2026-11-29T18:03Z"
+    "what": "ACQ-275",
+    "since_utc": "2026-11-29T18:08Z"
    }
   },
   "monitor": {
