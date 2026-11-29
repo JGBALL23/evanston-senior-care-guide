@@ -33,3 +33,5 @@ Corrections verified
 
 Reader: agent in cse_014eaiSan3kSKEb4rtUHknYk
 Corrections verified: 2026-11-26, agent in cse_014eaiSan3kSKEb4rtUHknYk (#89 8b2b0cd)
+
+Corrections applied: claude/il-evanston-hacc-waitlist 14ebbfc, 2026-11-29, cse_014eaiScmZ3tFCUaHmUKKC9k (PJ06: HACC building status and waitlist-alert route)

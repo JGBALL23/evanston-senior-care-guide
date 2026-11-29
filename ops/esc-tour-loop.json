@@ -247,6 +247,21 @@
    "not_before_utc": "2026-11-30T15:00Z",
    "last_error": "29 Nov 2026 cse_014eaiScmZ3tFCUaHmUKKC9k: the open check (77 Ill. Adm. Code 396.50) and every statutory claim of the PR #10 text rest on ilga.gov, which is unreadable from worker sessions today: curl (with the proxy CA bundle) exit 60 TLS on www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=1224&ChapterID=21, publicacts/fulltext.asp?Name=103-0812, commission/jcar/admincode/077/077003960000500R.html and 07700396sections.html; WebFetch HTTP 503 on the act page and on 077003960000500R.html. Read today: IDPH Life Care Facilities Program page (200; supports only the definition elements, permit, ~90 campuses / 23,000+ units, contact by email with name and address, 14-day rescission period, financial disclosure statement, debt reserve, annual audited statements). IDPH's linked FAQ idph.illinois.gov/about/lifecare_faq.htm returns HTTP 500. gao.gov and ssa.gov are not in main's PRIMARY_HOSTS, so the GAO-10-611 and 1917(g) paragraphs would need other sources. Not built: an IDPH-only page would drop the refund-notice and 14-day-start rules that make the guide worth publishing. Resumes when ilga.gov reads from here or the supervising session supplies a readable copy path.",
    "note": "Postponement 1 (29 Nov). Same ilga.gov blocker as the other ilga-dependent tasks; at the third postponement it goes into the package as one lettered decision naming who can make ilga.gov readable (the supervising session's network policy)."
+  },
+  {
+   "id": "ACQ-255",
+   "task": "Verify the improvement to independent-living-evanston (14ebbfc)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:independent-living-evanston:14ebbfc",
+   "priority": 1,
+   "evidence": "Commit 14ebbfc on claude/il-evanston-hacc-waitlist (PJ06 step 2)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-11-29T16:16Z"
   }
  ],
  "completed": [
@@ -8084,7 +8099,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScmZ3tFCUaHmUKKC9k",
-   "utc": "2026-11-29T16:13Z",
+   "utc": "2026-11-29T16:16Z",
    "since_utc": "2026-11-29T15:27Z",
    "productive_min": 21,
    "deliverables": [
@@ -8100,7 +8115,11 @@
     "pr:#107",
     "pr:#107",
     "research_report:drafts c6f0c93"
-   ]
+   ],
+   "current": {
+    "what": "ACQ-255",
+    "since_utc": "2026-11-29T16:16Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-11-29T05:15Z"
