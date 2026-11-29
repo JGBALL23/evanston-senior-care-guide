@@ -8056,7 +8056,7 @@ GUIDES = [
         "h1": "Who can pay a parent's bills in Illinois? The power of attorney for property",
         "desc": ("Illinois&rsquo;s statutory form for money and property: what it lets "
                  "an agent do, when it starts, who may witness it, the agent&rsquo;s "
-                 "duties, and what happens without one."),
+                 "duties and what happens without one."),
         "intent": "legal planning question: financial authority before a move",
         "answer": ("<strong>The usual tool is a Power of Attorney for Property, "
                    "which your parent must sign while able to.</strong> Illinois uses a separate document for money and property: the "
