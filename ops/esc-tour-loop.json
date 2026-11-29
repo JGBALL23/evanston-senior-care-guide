@@ -249,21 +249,6 @@
    "note": "Postponement 1 (29 Nov). Same ilga.gov blocker as the other ilga-dependent tasks; at the third postponement it goes into the package as one lettered decision naming who can make ilga.gov readable (the supervising session's network policy)."
   },
   {
-   "id": "ACQ-247",
-   "task": "Build 'Who to call in Evanston when a parent needs help' as a page in a review pull request against main (main's gate allows cityofevanston.org). One screen per situation a family near Evanston actually faces: a parent is unsafe at home today; a hospital says discharge is tomorrow; care at home is needed; money for care has run out; a facility is not treating a parent right; dementia is suspected. For each: the public office that handles it for an Evanston address (the City's senior services and Levy Senior Center, the Illinois Senior HelpLine, the Care Coordination Unit that serves Evanston, Adult Protective Services, the long-term care ombudsman, Medicare's discharge appeal line, Benefit Access), its number and hours read off that office's own page today, what to have ready for the call, and the guide on this site that explains the next step. Official sources only, every number checked against the office's page by a second reader, no ranking of communities, no price of a named community, the standard disclosure and tour link. Then one post text for the operator for Evanston community groups.",
-   "workstream": "local_seo",
-   "source": "supervisor",
-   "key": "local:evanston-who-to-call",
-   "priority": 1,
-   "evidence": "Owner's goal, 28 Nov 2026: tour requests. Visitors so far come from Evanston Facebook groups (17 of 28 in the week to 28 Nov), and a page of verified local numbers is the kind of resource those groups share and that public resource lists link to. The site has 51 pages and one that is about Evanston. Autocomplete 28 Nov shows Evanston care searches ('memory care evanston il', 'nursing home evanston il', 'senior housing evanston il').",
-   "expected_tour_acquisition_value": "High: it reaches Evanston families at the moment a parent's situation changes, which is when a move is decided.",
-   "executor": "worker (research and preparation only)",
-   "done_when": "The page is in a review pull request against main with every number confirmed by a second reader and all suites passing, and the post text is in growth.json for the operator.",
-   "lane": "search",
-   "status": "ready",
-   "found_utc": "2026-11-29T15:45Z"
-  },
-  {
    "id": "ACQ-248",
    "task": "Build the referrer list for Evanston and the near North Shore, and prepare the first proposals for the operator. Referrers are organizations families already ask where to turn: elder law and estate planning practices, geriatric care managers, senior move managers, home care agencies, hospital social work and discharge planning departments, congregations with senior ministries, public libraries, senior centers and township offices, within about five miles of Evanston. For each one: its own page showing that it serves older adults or their families (read today), the contact route it publishes for the public, the one guide on this site that fits what it handles, and a duplicate check against state.json and growth.json. Record the list as a research file on drafts (organizations and public routes only; never a private person, never a personal address). Then write tailored proposals of under 130 words each, disclosed as from the guide's independent developer who is employed at Westminster Place, offering that one guide as a free resource for their clients, asking for no referral to any community. Hand them to the operator as email drafts within the operator's existing daily limit, with not_before dates spread over the coming days. One message per organization; no second message without a reply except the one follow-up the operator's rules allow.",
    "workstream": "referral_partnerships",
@@ -292,21 +277,6 @@
    "done_when": "review PR open with the sourced sentence(s), every suite passing, reader-verified",
    "status": "ready",
    "found_utc": "2026-11-29T15:47Z"
-  },
-  {
-   "id": "ACQ-251",
-   "task": "Verify the corrections to evanston-who-to-call",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:evanston-who-to-call:835a65c",
-   "priority": 1,
-   "evidence": "Correction commit 835a65c on claude/evanston-who-to-call per ops/reviews/evanston-who-to-call.md",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-11-29T15:54Z"
   }
  ],
  "completed": [
@@ -7236,6 +7206,49 @@
    },
    "done_utc": "2026-11-29T15:53Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-251",
+   "task": "Verify the corrections to evanston-who-to-call",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:evanston-who-to-call:835a65c",
+   "priority": 1,
+   "evidence": "Correction commit 835a65c on claude/evanston-who-to-call per ops/reviews/evanston-who-to-call.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-11-29T15:54Z",
+   "result": "Independent reader agent checked the six sentences 835a65c changed (C1, A1-A5) against their sources fetched 29 Nov 2026: all hold, no scope defect; 9/9 cited pages read; links exist on main. 'Corrections verified'. Review PR #106 opened (stacked on #105).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/evanston-who-to-call.md"
+   },
+   "done_utc": "2026-11-29T15:56Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-247",
+   "task": "Build 'Who to call in Evanston when a parent needs help' as a page in a review pull request against main (main's gate allows cityofevanston.org). One screen per situation a family near Evanston actually faces: a parent is unsafe at home today; a hospital says discharge is tomorrow; care at home is needed; money for care has run out; a facility is not treating a parent right; dementia is suspected. For each: the public office that handles it for an Evanston address (the City's senior services and Levy Senior Center, the Illinois Senior HelpLine, the Care Coordination Unit that serves Evanston, Adult Protective Services, the long-term care ombudsman, Medicare's discharge appeal line, Benefit Access), its number and hours read off that office's own page today, what to have ready for the call, and the guide on this site that explains the next step. Official sources only, every number checked against the office's page by a second reader, no ranking of communities, no price of a named community, the standard disclosure and tour link. Then one post text for the operator for Evanston community groups.",
+   "workstream": "local_seo",
+   "source": "supervisor",
+   "key": "local:evanston-who-to-call",
+   "priority": 1,
+   "evidence": "Owner's goal, 28 Nov 2026: tour requests. Visitors so far come from Evanston Facebook groups (17 of 28 in the week to 28 Nov), and a page of verified local numbers is the kind of resource those groups share and that public resource lists link to. The site has 51 pages and one that is about Evanston. Autocomplete 28 Nov shows Evanston care searches ('memory care evanston il', 'nursing home evanston il', 'senior housing evanston il').",
+   "expected_tour_acquisition_value": "High: it reaches Evanston families at the moment a parent's situation changes, which is when a move is decided.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "The page is in a review pull request against main with every number confirmed by a second reader and all suites passing, and the post text is in growth.json for the operator.",
+   "lane": "search",
+   "status": "done",
+   "found_utc": "2026-11-29T15:45Z",
+   "result": "Built /guides/evanston-who-to-call/ ('Who to call in Evanston when an older parent needs help') on claude/evanston-who-to-call, stacked on #105: six situations, each with the public office, number and hours read 29 Nov 2026 off its own page (City Senior Services 847-866-2919, Levy Center 847-448-8250 and hours, City ombudsman 847-448-8696, Dementia Friendly Evanston; IDoA Senior HelpLine 1-800-252-8966 M-F 8:30-5, CCP eligibility and CCU map, APS 1-866-800-1409, IDPH NH complaint 1-800-252-4343, HFS SLP 1-844-528-8444) and the guide for the next step. CCU serving Evanston not named: IDoA's PSA 13 map assigns by township and its text could not be read reliably, so the page sends families to the HelpLine and map tool. Reader review: 1 scope defect + 5 additions, applied in 835a65c, reader-verified. All suites pass. Review PR #106. Post text P-EV-WTC added to growth.json ready (go only once the page is live).",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "#106"
+   },
+   "done_utc": "2026-11-29T15:56Z"
   }
  ],
  "blocked": [],
@@ -7246,7 +7259,7 @@
   "picked": "ACQ-238 waiting_on_data (postponement 2, to 30 Nov 15:00Z); PJ03 project step waiting; ACQ-212 still waiting_on_owner (#104 open)",
   "why": "Worked: ACQ-238 audit postponed (ilga.gov still unreadable), PJ03 waiting for operator's first calendar slot; stopped: no-worthwhile-work; resume: SC5 scout 16:00Z, monitor 17:15Z"
  },
- "last_verified_action": "ACQ-250 done 2026-11-29T15:53Z: Independent reader agent reviewed evanston-who-to-call at 2fab283: 0 quotations, 9/9 cited pages read (all 200), 25 claims checked by hand, all numbers, hours,…",
+ "last_verified_action": "ACQ-247 done 2026-11-29T15:56Z: Built /guides/evanston-who-to-call/ ('Who to call in Evanston when an older parent needs help') on claude/evanston-who-to-call, stacked on #105: six situations…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -7992,20 +8005,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScmZ3tFCUaHmUKKC9k",
-   "utc": "2026-11-29T15:55Z",
+   "utc": "2026-11-29T15:56Z",
    "since_utc": "2026-11-29T15:27Z",
-   "productive_min": 11,
+   "productive_min": 13,
    "deliverables": [
     "review_packet:ops/reviews/nursing-homes-evanston.md",
     "verification:ops/reviews/nursing-homes-evanston.md",
     "publish_pr:#105",
     "project:PJ06 build",
-    "review_packet:ops/reviews/evanston-who-to-call.md"
-   ],
-   "current": {
-    "what": "ACQ-251",
-    "since_utc": "2026-11-29T15:55Z"
-   }
+    "review_packet:ops/reviews/evanston-who-to-call.md",
+    "verification:ops/reviews/evanston-who-to-call.md",
+    "publish_pr:#106"
+   ]
   },
   "monitor": {
    "last_utc": "2026-11-29T05:15Z"
@@ -10777,9 +10788,10 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [
-     105
+     105,
+     106
     ],
-    "owner_open": 1,
+    "owner_open": 2,
     "cooldown_until_utc": "2026-11-29T19:08Z",
     "last_planned_utc": "2026-11-29T07:08Z",
     "last_plan_result": "Build lane, 29 Nov 2026. Evidence read in this session: Make's Search Console read of 25 Nov (period 26 Oct-22 Nov, already recorded; no newer read) - every query with 3 or more impressions maps to a live page; main and drafts build-guides.py slugs and h1s (46 on drafts after this session's d609368…",

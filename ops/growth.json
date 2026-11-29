@@ -316,6 +316,21 @@
    "domain_sha256": "4411ded0c91f1cf3",
    "checks": "29 Nov 2026: Gmail in:sent evchicago.org none; domain hash not in state.json or growth.json; evchicago.org/housing fetched today, no link to the site; both linked guides HTTP 200 today",
    "lane": "partnerships"
+  },
+  {
+   "type": "post_text",
+   "action_id": "P-EV-WTC",
+   "for": "operator",
+   "status": "ready",
+   "venue": "group:280339146984145 (Evanston/Skokie group used for F-1125-01, tag fb-evsk-1125); respect the group's 7-day gap and its rules on the day",
+   "not_before_utc": "2026-12-02T15:00Z",
+   "go_condition": "Post only once https://evanstonseniorcareguide.com/guides/evanston-who-to-call/ returns 200 with this page (review PR #106 merged and published). Until then hold, even after not_before_utc.",
+   "tag": "fb-evsk-wtc",
+   "hook": "a short list of verified public numbers for Evanston families with an older parent; landing on the new who-to-call page",
+   "source": "ACQ-247 (ESCG worker cse_014eaiScmZ3tFCUaHmUKKC9k, 29 Nov 2026)",
+   "text": "For Evanston families helping an older parent: a few public numbers worth keeping, each checked on the office's own page this week. City of Evanston Senior Services: 847-866-2919 (they don't provide care themselves, but know the local options). Illinois Senior HelpLine: 1-800-252-8966, weekdays 8:30 to 5. Concerns about an Evanston nursing home: the City's long-term care ombudsman, 847-448-8696. Suspected abuse or neglect of someone 60+ living in the community: the 24-hour Adult Protective Services hotline, 1-866-800-1409. I put them on one page, with what each office handles and what to have ready when you call.\n\nDisclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.\n\nhttps://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=fb-evsk-wtc",
+   "checks": "Numbers and hours read 29 Nov 2026 off cityofevanston.org senior_resources.php and senior_services/index.php, ombudsman_unit/index.php, ilaging.illinois.gov helpline-main.html and adult-protective-services page; the same numbers in the reader-verified page (ops/reviews/evanston-who-to-call.md, 835a65c). Evanston in the first sentence; disclosure before the link; link last. Re-check the landing URL returns 200 before posting.",
+   "lane": "distribution"
   }
  ]
 }
