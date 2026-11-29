@@ -6671,7 +6671,11 @@ GUIDES = [
                 "a different, retrospective appeal. Its filing period ended on 2 "
                 "January 2026, and later requests are denied unless there is good "
                 "cause for filing late; its page says any new request must be "
-                "filed immediately.</p>",
+                "filed immediately and must explain the good cause. This too is "
+                "on Medicare.gov&rsquo;s Original Medicare appeals pages, which do "
+                "not say whether it is open to someone who was in a Medicare "
+                "Advantage or other Medicare health plan; if your parent was, ask "
+                "the plan.</p>",
                 "<p>See "
                 '<a href="/guides/does-medicare-pay-for-senior-care/">Does '
                 "Medicare pay for assisted living or nursing home care?</a> for "
