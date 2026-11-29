@@ -291,23 +291,19 @@
    "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
   },
   {
-   "id": "ACQ-279",
-   "task": "Build a guide on drafts: how to get a dementia evaluation for a parent near Evanston, Illinois: what the Medicare yearly Wellness visit and the separate cognitive assessment and care plan visit cover and cost, why Illinois's Department on Aging says to see a provider first (reversible causes), what the state's Regional Alzheimer's Disease Assistance Centers are (two of the three are in Chicago) and when a specialist evaluation fits, what a diagnosis opens (care planning while the parent can take part, Medicare's GUIDE dementia programme, memory care), and whom to call (Senior HelpLine). Every claim read today off medicare.gov, cms.gov or illinois.gov pages; no clinic ranked; no price of any community; standard tour shortcut.",
+   "id": "ACQ-280",
+   "task": "Review dementia-evaluation-parent-illinois under the review rules",
    "workstream": "build",
    "lane": "build",
-   "source": "plan",
-   "key": "build:dementia-diagnosis-parent-illinois",
-   "impact": 4,
-   "confidence": 4,
-   "effort": 3,
-   "priority": 2,
-   "evidence": "Google autocomplete 29 Nov 2026: 'how to get a dementia diagnosis for a parent', 'dementia diagnosis near me', 'dementia testing near me', 'dementia screening near me', 'medicare cognitive assessment and care plan services'. Official pages read 29 Nov 2026: Illinois Department on Aging Alzheimer's and Dementia page (early diagnosis; reversible conditions; three Regional Alzheimer's Disease Assistance Centers named), IDPH Alzheimer's Disease Programs and Services (an ADA center is 'the top tier of dementia care providing diagnostic evaluation, treatment, referral and research'). No live or draft guide covers the specialist evaluation route: noticed-changes-in-parent-holiday-visit covers the Wellness visit memory check only (0 mentions of the regional centers). Supervisor addendum TOURS FIRST (29 Nov): public evidence such as today's autocomplete is enough for a page on a need families near Evanston have in the months before choosing senior living; program P2 local intent, memory care first (PJ06).",
-   "expected_tour_acquisition_value": "Families getting a parent evaluated for dementia are months from a memory care or assisted living decision; the page ranks for diagnosis queries, links to the memory care and Evanston assisted living pages and the tour shortcut.",
+   "source": "followup",
+   "key": "review:dementia-evaluation-parent-illinois",
+   "priority": 1,
+   "evidence": "build commit drafts 80b413b (page output 3c72218), ACQ-279",
+   "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "page built on drafts with the five checks passing and every quotation FOUND, then reviewed by an independent reader with a packet at ops/reviews/<slug>.md",
-   "score": 5.33,
+   "done_when": "packet at ops/reviews/dementia-evaluation-parent-illinois.md with its counts and verdict",
    "status": "ready",
-   "found_utc": "2026-11-29T18:29Z"
+   "found_utc": "2026-11-29T18:32Z"
   }
  ],
  "completed": [
@@ -7896,6 +7892,40 @@
    },
    "done_utc": "2026-11-29T18:18Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-279",
+   "task": "Build a guide on drafts: how to get a dementia evaluation for a parent near Evanston, Illinois: what the Medicare yearly Wellness visit and the separate cognitive assessment and care plan visit cover and cost, why Illinois's Department on Aging says to see a provider first (reversible causes), what the state's Regional Alzheimer's Disease Assistance Centers are (two of the three are in Chicago) and when a specialist evaluation fits, what a diagnosis opens (care planning while the parent can take part, Medicare's GUIDE dementia programme, memory care), and whom to call (Senior HelpLine). Every claim read today off medicare.gov, cms.gov or illinois.gov pages; no clinic ranked; no price of any community; standard tour shortcut.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:dementia-diagnosis-parent-illinois",
+   "impact": 4,
+   "confidence": 4,
+   "effort": 3,
+   "priority": 2,
+   "evidence": "Google autocomplete 29 Nov 2026: 'how to get a dementia diagnosis for a parent', 'dementia diagnosis near me', 'dementia testing near me', 'dementia screening near me', 'medicare cognitive assessment and care plan services'. Official pages read 29 Nov 2026: Illinois Department on Aging Alzheimer's and Dementia page (early diagnosis; reversible conditions; three Regional Alzheimer's Disease Assistance Centers named), IDPH Alzheimer's Disease Programs and Services (an ADA center is 'the top tier of dementia care providing diagnostic evaluation, treatment, referral and research'). No live or draft guide covers the specialist evaluation route: noticed-changes-in-parent-holiday-visit covers the Wellness visit memory check only (0 mentions of the regional centers). Supervisor addendum TOURS FIRST (29 Nov): public evidence such as today's autocomplete is enough for a page on a need families near Evanston have in the months before choosing senior living; program P2 local intent, memory care first (PJ06).",
+   "expected_tour_acquisition_value": "Families getting a parent evaluated for dementia are months from a memory care or assisted living decision; the page ranks for diagnosis queries, links to the memory care and Evanston assisted living pages and the tour shortcut.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "page built on drafts with the five checks passing and every quotation FOUND, then reviewed by an independent reader with a packet at ops/reviews/<slug>.md",
+   "score": 5.33,
+   "status": "done",
+   "found_utc": "2026-11-29T18:29Z",
+   "result": "Built dementia-evaluation-parent-illinois on drafts (80b413b + 3c72218 page output). Sources read 29 Nov 2026: Medicare.gov cognitive assessment & care plan services and yearly Wellness visits; Illinois Department on Aging Alzheimer's and Dementia page; IDPH Alzheimer's Disease Programs and Services; IDPH State Alzheimer's Disease Plan 2026-2029 (PDF). New to the library: the state's Regional Alzheimer's Disease Assistance Centers (Rush and Northwestern serve Cook County), Primary Provider Sites, Illinois Medicaid coverage of CPT 99483 (plan's sentence), reversible causes per IDoA. Scope stated: the Medicare pages are Part B; Medicare Advantage and Medicaid readers told to ask their plan. Refused: centre phone numbers, referral and insurance rules (not on the state pages read). Checks: build 53 URLs; test.js 669/669; check-guides 3208 passed 0 failed; citations all 145 resolve; mobile-nav SKIPPED (websockets missing); quotecheck 25/25 FOUND. Review by an independent reader follows (review:dementia-evaluation-parent-illinois).",
+   "sources": [
+    "https://www.medicare.gov/coverage/cognitive-assessment-care-plan-services",
+    "https://www.medicare.gov/coverage/yearly-wellness-visits",
+    "https://ilaging.illinois.gov/programs/alzheimersanddementia.html",
+    "https://dph.illinois.gov/topics-services/diseases-and-conditions/alzheimers/programs-services.html",
+    "https://dph.illinois.gov/content/dam/soi/en/web/idph/publications/idph/topics-and-services/diseases-and-conditions/alzheimers/alzheimers-state-plan-20262029.pdf"
+   ],
+   "lesson": "The IDPH state Alzheimer's plan PDF is a readable allowed-host source for the regional centres and their service counties; ilga.gov stays unreadable.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "drafts 80b413b"
+   },
+   "done_utc": "2026-11-29T18:32Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -7906,7 +7936,7 @@
   "picked": "ACQ-264 done, ACQ-265 done, ACQ-266 done, ACQ-267 done (reopened 2), ACQ-268 done, ACQ-269 done, ACQ-270 done, ACQ-271 done, ACQ-272 done, ACQ-273 done (PR #110), ACQ-274 done, ACQ-275 done (reopened 1), ACQ-276 done, ACQ-277 done, ACQ-278 done",
   "why": "Worked: built and reader-verified falls guide, reviewed/corrected/verified bed-hold guide, both in publish batch #110; stopped: no-worthwhile-work; resume: planner/asset-gaps 19:08Z"
  },
- "last_verified_action": "ACQ-278 done 2026-11-29T18:18Z: Ported illinois-nursing-home-bed-hold-hospitalization (drafts f745733, packet publish-ready after corrections, all corrections verified) into open publish batc…",
+ "last_verified_action": "ACQ-279 done 2026-11-29T18:32Z: Built dementia-evaluation-parent-illinois on drafts (80b413b + 3c72218 page output). Sources read 29 Nov 2026: Medicare.gov cognitive assessment & care plan se…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -8653,8 +8683,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScfySVfR6yY1CCczES",
-   "utc": "2026-11-29T18:29Z",
-   "since_utc": "2026-11-29T18:27Z"
+   "utc": "2026-11-29T18:32Z",
+   "since_utc": "2026-11-29T18:27Z",
+   "productive_min": 4,
+   "deliverables": [
+    "guide:drafts 80b413b"
+   ]
   },
   "monitor": {
    "last_utc": "2026-11-29T16:47Z"
@@ -11626,7 +11660,7 @@
      106,
      109
     ],
-    "owner_open": 2,
+    "owner_open": 3,
     "cooldown_until_utc": "2026-11-29T19:08Z",
     "last_planned_utc": "2026-11-29T07:08Z",
     "last_plan_result": "Build lane, 29 Nov 2026. Evidence read in this session: Make's Search Console read of 25 Nov (period 26 Oct-22 Nov, already recorded; no newer read) - every query with 3 or more impressions maps to a live page; main and drafts build-guides.py slugs and h1s (46 on drafts after this session's d609368…",
