@@ -289,21 +289,6 @@
    "found_utc": "2026-11-29T16:50Z",
    "not_before_utc": "2026-12-12T15:00Z",
    "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
-  },
-  {
-   "id": "ACQ-278",
-   "task": "Port illinois-nursing-home-bed-hold-hospitalization (packet publish-ready after corrections, Corrections verified f745733) into the open publish batch #110 and rewrite its title and body",
-   "workstream": "publish",
-   "lane": "publish",
-   "source": "followup",
-   "key": "publish:batch-20261129-1:illinois-nursing-home-bed-hold-hospitalization",
-   "priority": 1,
-   "evidence": "ops/reviews/illinois-nursing-home-bed-hold-hospitalization.md",
-   "expected_tour_acquisition_value": "puts a verified nursing-home guide in the next daily package",
-   "executor": "worker (research and preparation only)",
-   "done_when": "commit on claude/publish-batch-20261129-1 with all suites and quotecheck passing; PR #110 title and body rewritten",
-   "status": "ready",
-   "found_utc": "2026-11-29T18:15Z"
   }
  ],
  "completed": [
@@ -7870,6 +7855,28 @@
    },
    "done_utc": "2026-11-29T18:15Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-278",
+   "task": "Port illinois-nursing-home-bed-hold-hospitalization (packet publish-ready after corrections, Corrections verified f745733) into the open publish batch #110 and rewrite its title and body",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "followup",
+   "key": "publish:batch-20261129-1:illinois-nursing-home-bed-hold-hospitalization",
+   "priority": 1,
+   "evidence": "ops/reviews/illinois-nursing-home-bed-hold-hospitalization.md",
+   "expected_tour_acquisition_value": "puts a verified nursing-home guide in the next daily package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "commit on claude/publish-batch-20261129-1 with all suites and quotecheck passing; PR #110 title and body rewritten",
+   "status": "done",
+   "found_utc": "2026-11-29T18:15Z",
+   "result": "Ported illinois-nursing-home-bed-hold-hospitalization (drafts f745733, packet publish-ready after corrections, all corrections verified) into open publish batch #110 as c8345db with its GUIDES dict, CARDS, 2 SRC entries (CMS Appendix PP Rev. 232; HFS 2012 notice) and RELATED (own 3; inbound from resident-rights and responsible-party guides). Every suite passes (check-guides 3939/0, test.js 768/768, paying_nav 348/348, others pass); quotecheck 23/23 and 41/41; citations: only the 15 pre-existing main failures. PR #110 retitled 'Publish batch: 2 guides' and body rewritten (number kept).",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "#110"
+   },
+   "done_utc": "2026-11-29T18:18Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -7880,7 +7887,7 @@
   "picked": "ACQ-261 done, ACQ-262 waiting_on_data, ACQ-263 waiting_on_data",
   "why": "Worked: SC5 recheck reopened C1/C2 (measure from 12 Dec), cleared 3 held operator drafts (pages live); stopped: no-worthwhile-work; resume: publish-ready sweep 18:13Z"
  },
- "last_verified_action": "ACQ-277 done 2026-11-29T18:15Z: Independent reader (agent in cse_014eaiSe1cfDTF5zXL8L5t17) checked f745733: the status-at-return sentence now matches Appendix PP Rev. 232 (grounds A-D only); …",
+ "last_verified_action": "ACQ-278 done 2026-11-29T18:18Z: Ported illinois-nursing-home-bed-hold-hospitalization (drafts f745733, packet publish-ready after corrections, all corrections verified) into open publish batc…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -8627,9 +8634,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe1cfDTF5zXL8L5t17",
-   "utc": "2026-11-29T18:15Z",
+   "utc": "2026-11-29T18:18Z",
    "since_utc": "2026-11-29T17:42Z",
-   "productive_min": 34,
+   "productive_min": 38,
    "deliverables": [
     "guide:drafts ac3cb09",
     "review_packet:ops/reviews/parent-keeps-falling-at-home-illinois.md",
@@ -8644,12 +8651,9 @@
     "correction:drafts ad06f92",
     "verification:ops/reviews/illinois-nursing-home-bed-hold-hospitalization.md",
     "correction:drafts f745733",
-    "verification:ops/reviews/illinois-nursing-home-bed-hold-hospitalization.md"
-   ],
-   "current": {
-    "what": "ACQ-278",
-    "since_utc": "2026-11-29T18:15Z"
-   }
+    "verification:ops/reviews/illinois-nursing-home-bed-hold-hospitalization.md",
+    "publish_pr:#110"
+   ]
   },
   "monitor": {
    "last_utc": "2026-11-29T16:47Z"
