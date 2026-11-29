@@ -6,8 +6,8 @@
   "note": "tour-request alerts: sha256(message id) and time only"
  },
  "metrics": {
-  "last_utc": "2026-11-29T05:15Z",
-  "window_utc": "2026-11-28T17:42Z/2026-11-29T05:15Z",
+  "last_utc": "2026-11-29T16:46Z",
+  "window_utc": "2026-11-29T05:15Z/2026-11-29T16:46Z",
   "note": "incremental since previous window; Netlify topk urls_with_query + user_agents + request logs",
   "per_tag": {
    "fb-wil-1118": {
@@ -97,6 +97,15 @@
     "tour_form_views": 0,
     "tour_requests": 0,
     "note": 0
+   },
+   "fb-lkf-1129": {
+    "genuine_visitors": 3,
+    "checklist_opens": 0,
+    "assessment_starts": 0,
+    "assessment_completions": 0,
+    "tour_questions_views": 2,
+    "tour_form_views": 0,
+    "tour_requests": 0
    }
   },
   "checklist_opens": 0,
@@ -104,7 +113,7 @@
   "assessment_completions": 0,
   "tour_form_views": 0,
   "tour_requests": 0,
-  "genuine_detail": "28 Nov 17:42Z-29 Nov 05:15Z: 1 genuine visitor, a Chicago-area iPhone Safari client arriving direct (22 browser requests). At 23:38Z (17:38 Chicago, about two hours after #91 went live) it fired landed s=direct, assessment-started s=direct, assessment-completed s=direct and plan-visit-form-view; landed s=direct again at 01:03Z. No inquiry-submitted, no Tour Inquiry email. It may be the owner or someone he shared the link with checking the new release; counted as genuine because nothing identifies it as a check. Other browser-category requests came from data-centre ranges (scanner pattern, not counted).",
+  "genuine_detail": "29 Nov 05:15Z-16:46Z: about 4 genuine visitors, all from Facebook: the fb-lkf-1129 post (F-1129-01) gave 3 landed beacons (s=fb-lkf-1129) and 2 tour-questions views, plus 1 landed s=facebook without a tag; 2 viewed-costs beacons. No checklist open, no assessment start, no tour-form view, no inquiry, no Tour Inquiry email. Browser-category guide hits (va-caregiver-support-program 2, illinois-fide-snp-explained 1, illinois-senior-health-insurance-program 1) fired no landed beacon, so they are not counted.",
   "tour_path_read": "TOUR-PATH READ (worker, 27 Nov 2026, frontier F03): the site records each tour-path step as a GET of a beacon file /t/<event>.txt?s=<arrival tag> (app.js, assessment.js, paying-nav.js on main). Read them with the Netlify observability tool: get-topk, query_name urls_with_query, one URL filter per event (filters on the same field are ORed), e.g. https://evanstonseniorcareguide.com/t/checklist-click.txt, /t/assessment-started.txt, /t/assessment-completed.txt, /t/direct-inquiry-form-view.txt, /t/plan-visit-form-view.txt, /t/inquiry-submitted.txt, /t/landed.txt, /t/viewed-tour-questions.txt. The key's ?s= value is the arrival channel. An event absent from the result had 0 requests in the window: record 0, not null. Map: checklist_opens = checklist-click beacons (plus browser fetches of the PDF from an outside link such as fbclid, named in the note); assessment_starts = assessment-started; tour_form_views = direct-inquiry-form-view + plan-visit-form-view; tour_requests = inquiry-submitted (Gmail stays the check). Netlify keeps 24 hours, so a window older than that stays null."
  },
  "summary": {
@@ -114,8 +123,8 @@
  "site": {
   "fail_count": 0,
   "down_since_utc": null,
-  "last_check_utc": "2026-11-29T05:16Z",
-  "last_check_method": "curl (loop worker): home 200, ?tour=form 200, /assisted-living-evanston/ 200, checklist PDF 200 application/pdf (first attempt timed out, retry 200), #assessment present; Netlify 17:42Z 28 Nov-05:15Z 29 Nov: 635 req (268 tooling, 132 other, 102 page-preview, 89 browser, 23 crawler, 20 ai-agent), 561x200, 36x301, 32x404, 5x304, 1x206, no 5xx"
+  "last_check_utc": "2026-11-29T16:46Z",
+  "last_check_method": "curl (loop worker cse_014eaiScmZ3tFCUaHmUKKC9k): home 200, ?tour=form 200, /assisted-living-evanston/ 200, checklist PDF 200 application/pdf (%PDF), #assessment present; Netlify 05:15Z-16:46Z 29 Nov: 662 req (275 page-preview, 176 tooling, 86 browser, 50 other, 44 ai-agent, 31 crawler)"
  },
  "recovery": {
   "last_attempt_utc": "2026-11-18T01:39Z",
@@ -211,7 +220,6 @@
  },
  "demand_candidates": [],
  "log": [
-  "2026-11-28T17:44Z worker monitor: site OK (no 5xx); 0 genuine visitors (Meta crawler beacons only); 0 tour requests; 0 org replies; no merges (#78-#96 open, all clean; package #91 waiting); Search Console read 25 Nov 20:35Z already recorded; operator last run 15:07Z",
   "2026-11-28T05:58Z worker monitor: site OK (no 5xx); 1 genuine visitor (returning Google client, already counted 27 Nov); 0 tour requests; 0 org replies; no merges (#78-#96 open, all clean; package #91 waiting); Search Console read 25 Nov 20:35Z already recorded; operator last run 03:34Z",
   "2026-11-27T18:25Z worker monitor: site OK (no 5xx; scanner 404s); 1 genuine visitor (Google, returning, SHIP guide); 0 tour requests; 0 org replies; no merges (#78-#93 open, all clean; package #91 waiting); Search Console read 25 Nov 20:35Z already recorded",
   "2026-11-27T06:58Z worker: tour-path beacon read found (Netlify urls_with_query filtered by /t/<event>.txt); 26 Nov row filled: 0 assessment starts, 0 tour-form views; convention in metrics/tour_path_read",
@@ -270,7 +278,8 @@
   "2026-11-22T15:27Z run: 0 tour requests; site OK (deploy 6b0238b3); metrics 14:25Z-15:25Z 0 genuine (Winnetka post went live 15:02Z: previews + one scanner landing only); Wilmette post fb-wil-1118 gone per session operator; no org replies; no PR merges; no new loop task (fb-wnk-1120 +24h review due 2026-11-23T15:02Z, will reactivate the loop with data)",
   "2026-11-22T16:25Z run: site OK; 0 genuine tagged visitors, 0 tour requests; Winnetka post +1h20m: link previews only; no org replies; no PR merged; no new evidence, no loop task",
   "2026-11-22T17:25Z Opportunity-map section added to this hourly task on 22 Nov 2026 at Joseph's request (opportunity_map in ops/esc-tour-loop.json; scoreboard here).",
-  "2026-11-29T06:16Z worker cse_014eaiScmMPc2UEoDUfoat8T: ACQ-118 blocked 4th time: ilga.gov unreadable from worker sessions (curl TLS exit 60, WebFetch 503). For the supervising session or operator: fetch 210 ILCS 9/90 and 77 Ill. Adm. Code 295 (rate-change notice rules) into research/ on drafts or the task note."
+  "2026-11-29T06:16Z worker cse_014eaiScmMPc2UEoDUfoat8T: ACQ-118 blocked 4th time: ilga.gov unreadable from worker sessions (curl TLS exit 60, WebFetch 503). For the supervising session or operator: fetch 210 ILCS 9/90 and 77 Ill. Adm. Code 295 (rate-change notice rules) into research/ on drafts or the task note.",
+  "2026-11-29T16:46Z worker monitor: site 200 (home, tour form, AL Evanston, checklist PDF); ~4 genuine visitors (Facebook, fb-lkf-1129); 0 tour requests (Gmail 3d: none); 0 org replies; #102 merged 09:44Z and live 12:30Z; worker PRs #105-#109 open and clean"
  ],
  "facebook_interruptions_past": [
   {
@@ -297,8 +306,8 @@
  "outreach_watch": {
   "alerted": [],
   "replies_alerted": [],
-  "last_utc": "2026-11-28T05:58Z",
-  "note": "no org replies (inbox 3d: 19 threads, none in the 13 sent outreach threads)"
+  "last_utc": "2026-11-29T16:46Z",
+  "note": "no org replies (inbox 3d: 19 threads, all automated single messages, none in the sent outreach threads)"
  },
  "facebook_interruption": {
   "since_utc": "2026-11-19T16:22Z",
@@ -313,79 +322,18 @@
   "note": "one row per Chicago day; each hourly run adds its window; null = could not be read. 2026-11-22 row starts at the 16:25Z-17:25Z window (earlier windows that day logged 0 genuine).",
   "daily": [
    {
-    "date_chicago": "2026-11-28",
-    "genuine_visitors": 1,
+    "date_chicago": "2026-11-22",
+    "genuine_visitors": 0,
     "by_source": {
      "facebook": 0,
      "referral": 0,
      "search": 0,
-     "other": 1
-    },
-    "checklist_opens": 0,
-    "assessment_starts": 1,
-    "tour_form_views": 1,
-    "tour_requests": 0,
-    "note": "23:57 27 Nov-11:42 Chicago 28 Nov (worker 17:44Z): 0 genuine visitors; Meta crawler beacons (landed, tour-questions) at 04:31 Chicago not counted; 0 checklist, 0 assessment, 0 tour-form views, 0 tour requests; 11:42-23:15 Chicago (worker 29 Nov 05:16Z): 1 genuine visitor (Chicago-area iPhone, direct, 17:38 Chicago, possibly the owner checking the release): assessment started and completed, plan-visit form viewed, no tour request"
-   },
-   {
-    "date_chicago": "2026-11-27",
-    "genuine_visitors": 1,
-    "by_source": {
-     "facebook": 0,
-     "referral": 0,
-     "search": 1,
      "other": 0
     },
     "checklist_opens": 0,
     "assessment_starts": 0,
     "tour_form_views": 0,
-    "tour_requests": 0,
-    "note": "00:25-12:25 Chicago 27 Nov: 1 Google visitor (4 landed s=google beacons from one client, home and SHIP guide); tour-path beacons: 0 checklist-click, 0 assessment-started, 0 tour-form views, 0 inquiry-submitted; Meta preview at 06:21 Chicago not counted; 12:25-23:57 Chicago: same returning Google visitor (not counted again), 0 checklist, 0 assessment, 0 tour-form views, 0 tour requests (worker 28 Nov 05:58Z)"
-   },
-   {
-    "date_chicago": "2026-11-26",
-    "genuine_visitors": 8,
-    "by_source": {
-     "facebook": 6,
-     "referral": 0,
-     "search": null,
-     "other": 2
-    },
-    "checklist_opens": 1,
-    "assessment_starts": 0,
-    "tour_form_views": 0,
-    "tour_requests": 0,
-    "note": "18:25 Chicago 25 Nov to 00:25 Chicago 27 Nov; fb-nsh-1126 post 5, 1 direct; search referrals not separable (null); 0 tour POSTs; +17:32Z 26 Nov-06:25Z 27 Nov: 1 returning direct visitor (many home views, 1 tour-questions view), 1 Facebook checklist PDF open (fbclid, untagged); 0 tour POSTs; tour-path beacons read 27 Nov 06:58Z for 05:20Z 26 Nov-06:20Z 27 Nov: 0 checklist-click, 0 assessment-started, 0 tour-form views, 0 inquiry-submitted (checklist_opens 1 = a Facebook-linked PDF fetch)"
-   },
-   {
-    "date_chicago": "2026-11-25",
-    "genuine_visitors": 5,
-    "by_source": {
-     "facebook": 3,
-     "referral": 0,
-     "search": 1,
-     "other": 1
-    },
-    "checklist_opens": null,
-    "assessment_starts": null,
-    "tour_form_views": null,
-    "tour_requests": 0,
-    "note": "00:24 25 Nov-18:25 Chicago; fb-evsk-1125 post 3; 1 direct 13:11 Chicago; 1 Google visit (preadmission screening guide); email-tag beacons at send time not counted; checklist/assessment/tour-form not separable (null)"
-   },
-   {
-    "date_chicago": "2026-11-24",
-    "genuine_visitors": 3,
-    "by_source": {
-     "facebook": 1,
-     "referral": 0,
-     "search": 1,
-     "other": 1
-    },
-    "checklist_opens": null,
-    "assessment_starts": null,
-    "tour_form_views": null,
-    "tour_requests": 0,
-    "note": "00:24 24 Nov-00:24 25 Nov Chicago; 1 fb-glv-1124 (Glenview post, declined by admins) + 1 direct; 2 tour-questions views; checklist/assessment/tour-form not separable (null); +1 probable Google search visit 21:00 Chicago to illinois-care-facility-complaint"
+    "tour_requests": 0
    },
    {
     "date_chicago": "2026-11-23",
@@ -403,10 +351,85 @@
     "note": "to 00:24 Chicago 24 Nov; fb-rp-1122 post (5 at 15:04-15:08Z, 2 more 21:19Z/00:00Z); 4 direct landed beacons (16:50-01:33Z) + 1 earlier unattributed; 3 tour-questions views; checklist/assessment/tour-form not separable (null)"
    },
    {
-    "date_chicago": "2026-11-22",
-    "genuine_visitors": 0,
+    "date_chicago": "2026-11-24",
+    "genuine_visitors": 3,
+    "by_source": {
+     "facebook": 1,
+     "referral": 0,
+     "search": 1,
+     "other": 1
+    },
+    "checklist_opens": null,
+    "assessment_starts": null,
+    "tour_form_views": null,
+    "tour_requests": 0,
+    "note": "00:24 24 Nov-00:24 25 Nov Chicago; 1 fb-glv-1124 (Glenview post, declined by admins) + 1 direct; 2 tour-questions views; checklist/assessment/tour-form not separable (null); +1 probable Google search visit 21:00 Chicago to illinois-care-facility-complaint"
+   },
+   {
+    "date_chicago": "2026-11-25",
+    "genuine_visitors": 5,
+    "by_source": {
+     "facebook": 3,
+     "referral": 0,
+     "search": 1,
+     "other": 1
+    },
+    "checklist_opens": null,
+    "assessment_starts": null,
+    "tour_form_views": null,
+    "tour_requests": 0,
+    "note": "00:24 25 Nov-18:25 Chicago; fb-evsk-1125 post 3; 1 direct 13:11 Chicago; 1 Google visit (preadmission screening guide); email-tag beacons at send time not counted; checklist/assessment/tour-form not separable (null)"
+   },
+   {
+    "date_chicago": "2026-11-26",
+    "genuine_visitors": 8,
+    "by_source": {
+     "facebook": 6,
+     "referral": 0,
+     "search": null,
+     "other": 2
+    },
+    "checklist_opens": 1,
+    "assessment_starts": 0,
+    "tour_form_views": 0,
+    "tour_requests": 0,
+    "note": "18:25 Chicago 25 Nov to 00:25 Chicago 27 Nov; fb-nsh-1126 post 5, 1 direct; search referrals not separable (null); 0 tour POSTs; +17:32Z 26 Nov-06:25Z 27 Nov: 1 returning direct visitor (many home views, 1 tour-questions view), 1 Facebook checklist PDF open (fbclid, untagged); 0 tour POSTs; tour-path beacons read 27 Nov 06:58Z for 05:20Z 26 Nov-06:20Z 27 Nov: 0 checklist-click, 0 assessment-started, 0 tour-form views, 0 inquiry-submitted (checklist_opens 1 = a Facebook-linked PDF fetch)"
+   },
+   {
+    "date_chicago": "2026-11-27",
+    "genuine_visitors": 1,
     "by_source": {
      "facebook": 0,
+     "referral": 0,
+     "search": 1,
+     "other": 0
+    },
+    "checklist_opens": 0,
+    "assessment_starts": 0,
+    "tour_form_views": 0,
+    "tour_requests": 0,
+    "note": "00:25-12:25 Chicago 27 Nov: 1 Google visitor (4 landed s=google beacons from one client, home and SHIP guide); tour-path beacons: 0 checklist-click, 0 assessment-started, 0 tour-form views, 0 inquiry-submitted; Meta preview at 06:21 Chicago not counted; 12:25-23:57 Chicago: same returning Google visitor (not counted again), 0 checklist, 0 assessment, 0 tour-form views, 0 tour requests (worker 28 Nov 05:58Z)"
+   },
+   {
+    "date_chicago": "2026-11-28",
+    "genuine_visitors": 1,
+    "by_source": {
+     "facebook": 0,
+     "referral": 0,
+     "search": 0,
+     "other": 1
+    },
+    "checklist_opens": 0,
+    "assessment_starts": 1,
+    "tour_form_views": 1,
+    "tour_requests": 0,
+    "note": "23:57 27 Nov-11:42 Chicago 28 Nov (worker 17:44Z): 0 genuine visitors; Meta crawler beacons (landed, tour-questions) at 04:31 Chicago not counted; 0 checklist, 0 assessment, 0 tour-form views, 0 tour requests; 11:42-23:15 Chicago (worker 29 Nov 05:16Z): 1 genuine visitor (Chicago-area iPhone, direct, 17:38 Chicago, possibly the owner checking the release): assessment started and completed, plan-visit form viewed, no tour request"
+   },
+   {
+    "date_chicago": "2026-11-29",
+    "genuine_visitors": 4,
+    "by_source": {
+     "facebook": 4,
      "referral": 0,
      "search": 0,
      "other": 0
@@ -414,7 +437,8 @@
     "checklist_opens": 0,
     "assessment_starts": 0,
     "tour_form_views": 0,
-    "tour_requests": 0
+    "tour_requests": 0,
+    "note": "23:15 Chicago 28 Nov-10:46 Chicago 29 Nov (worker 16:46Z): fb-lkf-1129 post 3 landed + 2 tour-questions views, 1 untagged facebook landed; 2 cost views; no assessment, no tour form, no tour request; 3-4 browser guide hits without beacons not counted"
    }
   ],
   "totals": {

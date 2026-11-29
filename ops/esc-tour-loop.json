@@ -7420,6 +7420,28 @@
    },
    "done_utc": "2026-11-29T16:26Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-259",
+   "task": "Sort out what package #102 contained after its merge",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "after-merge:102",
+   "priority": 1,
+   "evidence": "PR #102 merged 2026-11-29T09:44Z (GitHub API, read 29 Nov 16:4xZ); ops/live.json main f6ef68e published 12:30Z",
+   "expected_tour_acquisition_value": "keeps the package lane clear so the next package carries only new work",
+   "executor": "worker (research and preparation only)",
+   "done_when": "every contained PR is merged or handled per step 5d, and the merge is confirmed live",
+   "status": "done",
+   "found_utc": "2026-11-29T16:46Z",
+   "result": "Package #102 merged 29 Nov 09:44Z. All six contained PRs (#101, #97, #98, #99, #100, #103) show merged on GitHub (read 29 Nov 2026), so none is left over and nothing is superseded. ops/live.json: main f6ef68e (the #102 merge) published 12:30Z by the publish task, 16 pages checked; spot check: /guides/illinois-power-of-attorney-for-property/ (added by #101) returns 200 on the live site. controller/package/merged_utc set; publish lane open_prs already empty.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "#102"
+   },
+   "done_utc": "2026-11-29T16:46Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -7430,7 +7452,7 @@
   "picked": "ACQ-238 waiting_on_data (postponement 2, to 30 Nov 15:00Z); PJ03 project step waiting; ACQ-212 still waiting_on_owner (#104 open)",
   "why": "Worked: ACQ-238 audit postponed (ilga.gov still unreadable), PJ03 waiting for operator's first calendar slot; stopped: no-worthwhile-work; resume: SC5 scout 16:00Z, monitor 17:15Z"
  },
- "last_verified_action": "ACQ-256 done 2026-11-29T16:26Z: Built /guides/evanston-respite-care/ on claude/evanston-respite-care (stacked on #106/#105) for 'respite care evanston il' (autocomplete 29 Nov): IDoA Caregive…",
+ "last_verified_action": "ACQ-259 done 2026-11-29T16:46Z: Package #102 merged 29 Nov 09:44Z. All six contained PRs (#101, #97, #98, #99, #100, #103) show merged on GitHub (read 29 Nov 2026), so none is left over and n…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -8176,9 +8198,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScmZ3tFCUaHmUKKC9k",
-   "utc": "2026-11-29T16:26Z",
+   "utc": "2026-11-29T16:47Z",
    "since_utc": "2026-11-29T15:27Z",
-   "productive_min": 31,
+   "productive_min": 32,
    "deliverables": [
     "review_packet:ops/reviews/nursing-homes-evanston.md",
     "verification:ops/reviews/nursing-homes-evanston.md",
@@ -8196,11 +8218,12 @@
     "project:PJ06 build",
     "review_packet:ops/reviews/evanston-respite-care.md",
     "verification:ops/reviews/evanston-respite-care.md",
-    "publish_pr:#109"
+    "publish_pr:#109",
+    "verification:#102"
    ]
   },
   "monitor": {
-   "last_utc": "2026-11-29T05:15Z"
+   "last_utc": "2026-11-29T16:47Z"
   },
   "sessions": [
    {
@@ -10905,7 +10928,8 @@
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "about": "The daily approval package (procedure step 7, DAILY PACKAGE). One pull request for Joseph to merge; the worker re-cuts it once a day. after_merge is changed only by a session that heard Joseph say how the site gets deployed.",
    "owner_actions": [],
-   "note": "29 Nov 05:18Z cut by the ESCG worker (cse_014eaiSfD51uwrdEz93TW2cV, ACQ-234) on a new branch from main 86b8b6a (#91 merged 28 Nov 21:16Z): #101, #97, #98, #99, #100 merged -> b6eb609; #99 conflicted with the batch in _dist only, rebuilt. Rebuild clean, all eleven suites pass, quotecheck 27/27, 22/22, 8/8, 5/5. #90 superseded (its only leftover duplicates #101). Previous: package #91 (claude/package-20261125) merged 28 Nov 21:16Z, live 21:30Z. Second cut 29 Nov 05:25Z by the same session: #103 (VA caregiver search title, 4bf86bf) merged clean -> ecd4c00; rebuild clean, all eleven suites pass; title and body rewritten (number unchanged). | 2026-11-29T07:20Z third cut by cse_014eaiSaqPvaqCTpPogL8jYA (ACQ-241): #101 extended to a249484 with illinois-power-of-attorney-for-property (packet verified 29 Nov), merged into the package as 07fafcb; all eleven suites pass; #101 and #102 titles and bodies rewritten."
+   "note": "29 Nov 05:18Z cut by the ESCG worker (cse_014eaiSfD51uwrdEz93TW2cV, ACQ-234) on a new branch from main 86b8b6a (#91 merged 28 Nov 21:16Z): #101, #97, #98, #99, #100 merged -> b6eb609; #99 conflicted with the batch in _dist only, rebuilt. Rebuild clean, all eleven suites pass, quotecheck 27/27, 22/22, 8/8, 5/5. #90 superseded (its only leftover duplicates #101). Previous: package #91 (claude/package-20261125) merged 28 Nov 21:16Z, live 21:30Z. Second cut 29 Nov 05:25Z by the same session: #103 (VA caregiver search title, 4bf86bf) merged clean -> ecd4c00; rebuild clean, all eleven suites pass; title and body rewritten (number unchanged). | 2026-11-29T07:20Z third cut by cse_014eaiSaqPvaqCTpPogL8jYA (ACQ-241): #101 extended to a249484 with illinois-power-of-attorney-for-property (packet verified 29 Nov), merged into the package as 07fafcb; all eleven suites pass; #101 and #102 titles and bodies rewritten.",
+   "merged_utc": "2026-11-29T09:44Z"
   },
   "next_discovery": "Next due: 15:00Z ACQ-238 accuracy audit (check-illinois-inspection-records) and a project step; 17:15Z monitor checks that package #102 (merged 09:44Z) went live; 19:25Z backlog discovery rests end. Waiting on Joseph: ACQ-212 (tax-deduction guide) needs his merge of #104 (irs.gov host).",
   "addenda": [
@@ -11098,6 +11122,24 @@
    }
   ],
   "outcomes": [
+   {
+    "to": "2026-11-29",
+    "days": 7,
+    "days_with_rows": 7,
+    "qualified_visitors": 33,
+    "by_source": {
+     "facebook": 21,
+     "referral": 0,
+     "search": 3,
+     "other": 9
+    },
+    "inquiries": 0,
+    "tour_form_views": 1,
+    "org_replies_total": 0,
+    "placements_live_total": 0,
+    "tours_confirmed": "unverified",
+    "recorded_utc": "2026-11-29T16:46Z"
+   },
    {
     "to": "2026-11-28",
     "days": 7,
