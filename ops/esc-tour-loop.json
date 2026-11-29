@@ -222,6 +222,25 @@
    "done_when": "packet at ops/reviews/illinois-power-of-attorney-for-property.md with its counts and verdict",
    "status": "ready",
    "found_utc": "2026-11-29T07:04Z"
+  },
+  {
+   "id": "ACQ-238",
+   "task": "Accuracy audit of the live guide check-illinois-inspection-records under the review rules (scope rule included), packet at ops/reviews/live/check-illinois-inspection-records.md; corrections, if any, into the rolling accuracy review pull request",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:check-illinois-inspection-records",
+   "evidence": "29 Nov 2026: completed keys show 31 live guides audited and none for check-illinois-inspection-records (reviewed 2026-11-05, before the 24 Nov scope rule); it is the decision-stage page families use while comparing communities and carries 13 statute, rule and agency sources whose wording it paraphrases.",
+   "expected_tour_acquisition_value": "Keeps the page families use while comparing communities right, so it keeps its readers and the trust that sends them to the tour checklist.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/live/check-illinois-inspection-records.md ending 'Verdict: holds' or listing each correction with its source sentence; any correction committed on the accuracy branch with a verify-live task",
+   "score": 3.0,
+   "status": "ready",
+   "found_utc": "2026-11-29T07:07Z"
   }
  ],
  "completed": [
@@ -7696,7 +7715,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaqPvaqCTpPogL8jYA",
-   "utc": "2026-11-29T07:06Z",
+   "utc": "2026-11-29T07:07Z",
    "since_utc": "2026-11-29T06:57Z",
    "productive_min": 8,
    "deliverables": [
@@ -10768,6 +10787,16 @@
    "exhausted_until_utc": "",
    "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-11-29T07:07Z",
+     "run": "cse_014eaiSaqPvaqCTpPogL8jYA",
+     "key": "quality-audit-live-inspection-records",
+     "avenue": "quality",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "Quality avenue, live guides never audited under the scope rule. Read 29 Nov 2026: the completed and queued task keys (31 audit: keys) against the 45 slugs in main's build-guides.py. Of the 14 without an audit, 13 were built after 23 Nov and passed an independent reader's packet under the scope rule; check-illinois-ins…"
+    },
     {
      "utc": "2026-11-29T07:06Z",
      "run": "cse_014eaiSaqPvaqCTpPogL8jYA",
