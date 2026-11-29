@@ -291,19 +291,19 @@
    "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
   },
   {
-   "id": "ACQ-269",
+   "id": "ACQ-271",
    "task": "Verify the corrections to parent-keeps-falling-at-home-illinois",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify:parent-keeps-falling-at-home-illinois:4945616",
+   "key": "verify:parent-keeps-falling-at-home-illinois:c3b636d",
    "priority": 1,
-   "evidence": "correction commit 4945616 on drafts",
+   "evidence": "correction commit c3b636d on drafts",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-11-29T17:59Z"
+   "found_utc": "2026-11-29T18:01Z"
   }
  ],
  "completed": [
@@ -7670,6 +7670,50 @@
    },
    "done_utc": "2026-11-29T17:59Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-269",
+   "task": "Verify the corrections to parent-keeps-falling-at-home-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:parent-keeps-falling-at-home-illinois:4945616",
+   "priority": 1,
+   "evidence": "correction commit 4945616 on drafts",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-11-29T17:59Z",
+   "result": "Independent reader (agent in cse_014eaiSe1cfDTF5zXL8L5t17) checked commit 4945616: both reopened sentences now match their sources in scope and dates; quotecheck 23/23, 14 sources readable, links on main. Corrections verified. Two recommended additions (appeal after leaving the hospital via BFCC-QIO; good-cause route for the closed past-stay window) queued as Improve.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/parent-keeps-falling-at-home-illinois.md"
+   },
+   "done_utc": "2026-11-29T18:00Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-270",
+   "task": "Apply recommended additions A and B from the Reader check of 4945616 to parent-keeps-falling-at-home-illinois on drafts",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "improve:parent-keeps-falling-at-home-illinois:additions2",
+   "priority": 1,
+   "evidence": "Reader check 2026-11-29 (commit 4945616), Recommended additions",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one correction commit on drafts with all checks passing; packet line added; verify task added",
+   "status": "done",
+   "found_utc": "2026-11-29T18:00Z",
+   "result": "Applied the reader's additions on drafts c3b636d: appeal after leaving the hospital by following the CMS-10868 notice or contacting the local BFCC-QIO; pointer to Medicare.gov's good-cause explanation for the closed past-stay window. Checks pass; quotecheck 23/23.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "drafts c3b636d"
+   },
+   "done_utc": "2026-11-29T18:01Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -7680,7 +7724,7 @@
   "picked": "ACQ-261 done, ACQ-262 waiting_on_data, ACQ-263 waiting_on_data",
   "why": "Worked: SC5 recheck reopened C1/C2 (measure from 12 Dec), cleared 3 held operator drafts (pages live); stopped: no-worthwhile-work; resume: publish-ready sweep 18:13Z"
  },
- "last_verified_action": "ACQ-268 done 2026-11-29T17:59Z: Applied the two reopened corrections on drafts 4945616: observation-status appeal now scoped (fast appeal with notice CMS-10868 for stays from 14 Feb 2025; ret…",
+ "last_verified_action": "ACQ-270 done 2026-11-29T18:01Z: Applied the reader's additions on drafts c3b636d: appeal after leaving the hospital by following the CMS-10868 notice or contacting the local BFCC-QIO; pointer…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -8427,16 +8471,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe1cfDTF5zXL8L5t17",
-   "utc": "2026-11-29T17:59Z",
+   "utc": "2026-11-29T18:01Z",
    "since_utc": "2026-11-29T17:42Z",
-   "productive_min": 17,
+   "productive_min": 21,
    "deliverables": [
     "guide:drafts ac3cb09",
     "review_packet:ops/reviews/parent-keeps-falling-at-home-illinois.md",
     "correction:drafts dd3a050",
     "verification:ops/reviews/parent-keeps-falling-at-home-illinois.md",
-    "correction:drafts 4945616"
-   ]
+    "correction:drafts 4945616",
+    "verification:ops/reviews/parent-keeps-falling-at-home-illinois.md",
+    "correction:drafts c3b636d"
+   ],
+   "current": {
+    "what": "ACQ-271",
+    "since_utc": "2026-11-29T18:01Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-11-29T16:47Z"
