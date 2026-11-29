@@ -8352,11 +8352,10 @@ GUIDES = [
                 "ask whether care can be given in another setting, such as home "
                 "health care, or whether another programme, such as Medicaid or "
                 "veterans&rsquo; benefits, can cover the skilled nursing facility "
-                "stay. And if your parent was admitted as an inpatient and the "
-                "hospital then changed their status to outpatient getting "
-                "observation services, Medicare.gov says they may be able to "
-                "appeal the denial of Part A inpatient coverage that came from "
-                "that change.</p>",
+                "stay. If the hospital changed your parent from inpatient to "
+                "observation, "
+                '<a href="/guides/medicare-fast-appeal-hospital-rehab-discharge/">the '
+                "fast appeal guide</a> covers that separate problem.</p>",
                 "<p>Medicare.gov lists these conditions, and all of them must be "
                 "met:</p>"
                 '<ul class="res__list">'
