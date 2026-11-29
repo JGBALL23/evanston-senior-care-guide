@@ -565,6 +565,16 @@ SRC = {
                           'https://www.cms.gov/priorities/innovation/files/guide-payment-methodology-paper.pdf'),
     "cms_guide_list": ('CMS — GUIDE Model participant list (spreadsheet)',
                        'https://www.cms.gov/priorities/innovation/files/guide-participant-list.xlsx'),
+    "idoa_poa_property": ('Illinois Department on Aging — Statutory Short Form Power of Attorney for Property (PDF)',
+                          'https://ilaging.illinois.gov/content/dam/soi/en/web/aging/programs/documents/poa-property.pdf'),
+    "gac_poa_property_law": ('Illinois Guardianship and Advocacy Commission — Statutory short form power of attorney for property, 755 ILCS 45/3-3 (PDF)',
+                             'https://gac.illinois.gov/content/dam/soi/en/web/gac/forms/documents/poaproperty2015.pdf'),
+    "ilgov_poa_property": ('State of Illinois — Short Form Power of Attorney-Property',
+                           'https://www.illinois.gov/services/service.poa-property.html'),
+    "gac_poa_property_2011": ('Illinois Guardianship and Advocacy Commission — Statutory Short Form Power of Attorney for Property, 2011 version linked from the State services page (PDF)',
+                              'https://www.illinois.gov/content/dam/soi/en/web/gac/forms/documents/poa-property-july2011.pdf'),
+    "idoa_aps_poa": ('Illinois Department on Aging — Adult Protective Services training: Powers of Attorney (PDF)',
+                     'https://ilaging.illinois.gov/content/dam/soi/en/web/aging/protectionadvocacy/aps-toolkit/powers-of-attorney-presentation-slides.pdf'),
 }
 
 
@@ -8066,6 +8076,203 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "illinois-power-of-attorney-for-property",
+        "bridge": ("Arranging who can handle your parent&rsquo;s money is a different "
+                   "question from working out how much care your parent needs now."),
+        "reviewed": "2026-11-29",
+        "title": "Power of Attorney for Property in Illinois, Explained",
+        "h1": "Who can pay a parent's bills in Illinois? The power of attorney for property",
+        "desc": ("Illinois&rsquo;s statutory form for money and property: what it lets "
+                 "an agent do, when it starts, who may witness it, the agent&rsquo;s "
+                 "duties and what happens without one."),
+        "intent": "legal planning question: financial authority before a move",
+        "answer": ("<strong>The usual tool is a Power of Attorney for Property, "
+                   "which your parent must sign while able to.</strong> Illinois uses a separate document for money and property: the "
+                   "Illinois Statutory Short Form Power of Attorney for Property. The "
+                   "state&rsquo;s copy of the form says its purpose is to give an agent "
+                   "&ldquo;broad powers to handle your financial affairs, which may "
+                   "include the power to pledge, sell, or dispose of any of your real or "
+                   "personal property, even without your consent or any advance notice "
+                   "to you&rdquo;. Your parent must sign it, with one witness and a "
+                   "notary. It is a separate document from the Power of Attorney for "
+                   "Health Care. If your parent can no longer sign, the Guardianship and "
+                   "Advocacy Commission describes guardianship, in which a court appoints "
+                   "a guardian of the estate to manage property and finances."),
+        "sources": srcs("idoa_poa_property", "gac_poa_property_law", "ilgov_poa_property",
+                        "gac_poa_property_2011", "idoa_aps_poa", "gac_faq"),
+        "body": [
+            ("Two documents, two jobs", [
+                "<p>Under Illinois law a parent can name an agent for health care and, "
+                "separately, an agent for money and property. The Illinois Guardianship "
+                "and Advocacy Commission puts it this way: &ldquo;Under the Illinois "
+                "Power of Attorney Act, each person is given the right to appoint an "
+                "agent to make property or personal and health care decisions.&rdquo; "
+                "The Illinois Department on Aging&rsquo;s Adult Protective Services "
+                "training on powers of attorney introduces two statutory short forms: "
+                "the Power of Attorney for Health Care and the Power of Attorney for "
+                "Property.</p>",
+                "<p>The health care form names who speaks to doctors and makes medical "
+                "decisions; "
+                '<a href="/guides/illinois-advance-directive-power-of-attorney/">the '
+                "guide to the Power of Attorney for Health Care</a> covers it. This "
+                "guide is about the property form: the document that lets a named "
+                "person handle your parent&rsquo;s bank accounts, benefits, taxes and "
+                "home. A move to assisted living or memory care can bring bills, "
+                "deposits and perhaps a house sale at the same time.</p>",
+            ]),
+            ("What the form lets an agent do", [
+                "<p>The form lists fifteen categories of power, from &ldquo;Real estate "
+                "transactions&rdquo; and &ldquo;Financial institution "
+                "transactions&rdquo; to &ldquo;Social Security, employment and military "
+                "service benefits&rdquo;, tax matters, insurance and retirement plans, "
+                "and &ldquo;All other property transactions&rdquo;. Your parent keeps a "
+                "category out by drawing a line through its title. The form is plain "
+                "about the default: &ldquo;Failure to strike the title of any category "
+                "will cause the powers described in that category to be granted to the "
+                "agent.&rdquo; It also leaves space to write in specific limits, and to "
+                "add further powers such as the power to make gifts.</p>",
+                "<p>The form&rsquo;s notice to the person signing adds two points worth "
+                "knowing before anyone signs. First, &ldquo;When using the Statutory "
+                "Short Form, you may name successor agents, but you may not name "
+                "co-agents.&rdquo; Two siblings cannot share the role on this form; one "
+                "can be named as the back-up. Second, &ldquo;This form does not impose "
+                "a duty upon your agent to handle your financial affairs&rdquo;, so the "
+                "notice says it is important to pick someone who agrees to do it.</p>",
+                "<p>Whenever the agent acts, the form&rsquo;s Notice to Agent tells them "
+                "to sign in a set way, writing the principal&rsquo;s name and then "
+                "their own: &ldquo;(Principal&rsquo;s Name) by (Your Name) as "
+                "Agent&rdquo;.</p>",
+            ]),
+            ("When it starts and when it ends", [
+                "<p>Unless your parent writes otherwise, the form says the authority "
+                "&ldquo;will become effective at the time this power is signed and will "
+                "continue until your death&rdquo;. Paragraph 6 lets your parent choose "
+                "a later starting point instead, for example, in the form&rsquo;s "
+                "words, &ldquo;a court determination of your disability or a written "
+                "determination by your physician that you are incapacitated&rdquo;. "
+                "Paragraph 7 lets your parent set an end date or event instead of "
+                "letting the power run until death. Either way, the notice says: &ldquo;Unless you specifically limit the "
+                "period of time that this Power of Attorney will be in effect, your "
+                "agent may exercise the powers given to him or her throughout your "
+                "lifetime, both before and after you become incapacitated.&rdquo;</p>",
+                "<p>Your parent can change or cancel it. The form says it &ldquo;may be "
+                "amended or revoked by you at any time and in any manner&rdquo;, and the "
+                "notice adds: &ldquo;A court, however, can take away the powers of your "
+                "agent if it finds that the agent is not acting properly.&rdquo; The "
+                "Department on Aging&rsquo;s training says a power of attorney ends on "
+                "the principal&rsquo;s death or when it is revoked. The form&rsquo;s "
+                "Notice to Agent also tells the agent to stop acting on learning of "
+                "&ldquo;your legal separation from the principal, or the dissolution "
+                "of your marriage to the principal&rdquo;, which matters when your "
+                "parent has named a spouse as agent.</p>",
+                "<p>Signing a new form also replaces the old one. In paragraph 1 your "
+                "parent states that they &ldquo;hereby revoke all prior powers of "
+                "attorney for property executed by me&rdquo;, so keep track of which "
+                "document is the current one.</p>",
+            ]),
+            ("Signing it: one witness, one notary, and who cannot witness", [
+                "<p>The form states: &ldquo;This power of attorney will not be effective "
+                "unless it is signed by at least one witness and your signature is "
+                "notarized&rdquo;. &ldquo;The notary may not also sign as a "
+                "witness.&rdquo; The form notes that Illinois requires only one witness "
+                "but other jurisdictions may require more, and it has room for an "
+                "optional second witness.</p>",
+                "<p>The witness has to certify that they are not your parent&rsquo;s "
+                "attending physician or mental health service provider or a relative of "
+                "one; not &ldquo;an owner, operator, or relative of an owner or operator "
+                "of a health care facility in which the principal is a patient or "
+                "resident&rdquo;; not a parent, sibling, descendant or spouse of one of "
+                "those, of either your parent or any agent or successor agent named in "
+                "the form; and not an agent or successor agent. In practice that rules "
+                "out your parent&rsquo;s children and grandchildren, and the agent, as "
+                "witnesses. The witness also certifies that they believe your parent "
+                "to be of sound mind and memory.</p>",
+                "<p>The form&rsquo;s notice to the person signing ends: &ldquo;You "
+                "should not sign this Power of Attorney if you do not understand "
+                "everything in it, and what your agent will be able to do if you do "
+                "sign it.&rdquo; It also tells the reader to ask a lawyer to explain anything "
+                "in the form they do not understand. The State of Illinois services page links to an "
+                "earlier version of the form, the Guardianship and Advocacy "
+                "Commission&rsquo;s copy marked &ldquo;Form Valid July 1, 2011&rdquo;. "
+                "The Department on Aging&rsquo;s copy, which this guide was read from, "
+                "is marked as based on the law effective 27 July 2015, so use that copy "
+                "and ask a lawyer whether any later change to the law affects your "
+                "parent&rsquo;s document. The copy of the law that the "
+                "Guardianship and Advocacy Commission publishes says nothing in that "
+                "part of the law bars a different form of power of attorney for "
+                "property, provided it is signed by the principal, names the agent and "
+                "the agent&rsquo;s powers, is signed by at least one witness and is "
+                "acknowledged before a notary.</p>",
+            ]),
+            ("What the agent must and must not do", [
+                "<p>The form&rsquo;s Notice to Agent sets out the duties. The agent must "
+                "act &ldquo;in good faith for the best interest of the principal, using "
+                "due care, competence, and diligence&rdquo; and &ldquo;keep a complete "
+                "and detailed record of all receipts, disbursements, and significant "
+                "actions conducted for the principal&rdquo;. They must try to keep to "
+                "your parent&rsquo;s estate plan where they know it and it is in your "
+                "parent&rsquo;s best interest, and cooperate with whoever holds the "
+                "health care power.</p>",
+                "<p>The agent must not act outside the powers granted, must not "
+                "&ldquo;commingle the principal&rsquo;s funds with your funds&rdquo;, and "
+                "must not borrow from your parent unless the form allows it. The notice "
+                "warns: &ldquo;If you violate your duties as agent or act outside the "
+                "authority granted to you, you may be liable for any damages, including "
+                "attorney&rsquo;s fees and costs, caused by your violation.&rdquo; The "
+                "agent may be paid reasonable compensation unless your parent strikes "
+                "out paragraph 5, and is entitled to reasonable expenses either "
+                "way.</p>",
+                "<p>The Department on Aging&rsquo;s "
+                "Adult Protective Services training on powers of attorney says &ldquo;Oversight is limited "
+                "because POAs are not filed with the courts in Illinois or monitored by "
+                "any governmental body.&rdquo; It lists misuse such as stealing "
+                "money, &ldquo;Pre-inheritance takings&rdquo; and &ldquo;Creating joint "
+                "accounts&rdquo; as examples of what can be a crime. If you suspect an agent is misusing a "
+                "power, "
+                '<a href="/guides/illinois-elder-abuse-reporting/">the guide to '
+                "reporting elder abuse in Illinois</a> explains where to report "
+                "it.</p>",
+            ]),
+            ("If your parent can no longer sign", [
+                "<p>A power of attorney has to be signed by your parent. If that is no "
+                "longer possible, the Guardianship and Advocacy Commission describes "
+                "guardianship. In its words, &ldquo;In Illinois, the only way someone "
+                "can be a guardian for a person who is eighteen years old or older is "
+                "to be appointed by the circuit court&rdquo;, and &ldquo;A guardian of the estate makes decisions about management of "
+                "the ward&rsquo;s property and finances.&rdquo; "
+                '<a href="/guides/illinois-parent-refuses-to-move-guardianship/">The '
+                "guide to guardianship in Illinois</a> explains when a court will "
+                "appoint one and why the Commission calls it a last resort.</p>",
+                "<p>A parent who does sign the property form can plan for that day too. "
+                "Paragraph 9 of the form reads: &ldquo;If a guardian of my estate (my "
+                "property) is to be appointed, I nominate the agent acting under this "
+                "power of attorney as such guardian, to serve without bond or "
+                "security.&rdquo; The form says a court will appoint the agent if it "
+                "finds that this serves your parent&rsquo;s best interests and "
+                "welfare.</p>",
+            ]),
+            ("Where this fits before a move", [
+                "<p>A move to assisted living or memory care usually means signing a "
+                "residency agreement and paying from your parent&rsquo;s own money. Who "
+                "signs, and in what capacity, matters: "
+                '<a href="/guides/illinois-nursing-home-responsible-party/">the guide '
+                "to signing as a nursing home&rsquo;s responsible party</a> explains "
+                "what a certified nursing home may and may not ask of a family member. "
+                "Those rules are for nursing homes and do not say what an assisted "
+                "living or memory care residence may ask, so before signing that "
+                "residency agreement, read whether it signs you as your parent&rsquo;s "
+                "agent or makes you personally responsible for the bill. If Medicaid may one day help pay, "
+                '<a href="/guides/illinois-medicaid-look-back-period/">the guide to '
+                "Illinois&rsquo;s look-back period</a> explains why gifts and transfers "
+                "of your parent&rsquo;s money can matter later.</p>",
+                "<p>If you are still working out what kind of care your parent needs, "
+                'the free <a href="/">six-question assessment</a> on this site walks '
+                "through that question. It asks for no name, no email and no phone "
+                "number, and your answers never leave your device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -8286,6 +8493,10 @@ def local_al_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    "illinois-power-of-attorney-for-property": [
+        "illinois-advance-directive-power-of-attorney",
+        "illinois-parent-refuses-to-move-guardianship",
+        "illinois-nursing-home-responsible-party"],
     "assisted-living-cost-illinois": [
         "does-medicare-pay-for-senior-care",
         "independent-living-evanston",
@@ -8364,7 +8575,7 @@ RELATED = {
         "medicare-home-health-care"],
     "illinois-advance-directive-power-of-attorney": [
         "illinois-money-management-program",
-        "medicare-hospice-benefit-explained",
+        "illinois-power-of-attorney-for-property",
         "illinois-nursing-home-responsible-party"],
     "illinois-medicare-savings-program": [
         "illinois-senior-health-insurance-program",
@@ -8433,7 +8644,7 @@ RELATED = {
     "illinois-parent-refuses-to-move-guardianship": [
         "illinois-advance-directive-power-of-attorney",
         "noticed-changes-in-parent-holiday-visit",
-        "illinois-money-management-program"],
+        "illinois-power-of-attorney-for-property"],
     "medicare-fast-appeal-hospital-rehab-discharge": [
         "does-medicare-pay-for-senior-care",
         "medicare-home-health-care",
@@ -8955,6 +9166,12 @@ CARDS = {
         "Care navigation, caregiver support and up to a yearly cap of respite, "
         "who qualifies, and what changes in assisted living or memory care, "
         "read off CMS."),
+    "illinois-power-of-attorney-for-property": (
+        "Legal and planning",
+        "Power of attorney for property in Illinois",
+        "Who can pay a parent's bills and sign for money matters, when the "
+        "form takes effect, who may witness it, and the agent's duties, read "
+        "off the state's own form."),
 }
 
 
