@@ -8524,7 +8524,15 @@ GUIDES = [
                 "Status Notice (CMS-10868)&rdquo; before your parent leaves, and the "
                 "page says: &ldquo;If you don&rsquo;t get this notice, ask for "
                 "it.&rdquo; It is best to appeal while your parent is still in the "
-                "hospital. If your parent is in a Medicare Advantage Plan, ask the "
+                "hospital, but the page adds: &ldquo;However, you still have appeal "
+                "rights and can ask for an appeal after you leave the hospital.&rdquo; "
+                "It says to follow the instructions on the notice, or, if you "
+                "can&rsquo;t find it, to contact the local BFCC-QIO. If the appeal "
+                "finds the status should not have changed, the page says your parent "
+                "pays the Part A inpatient hospital deductible and &ldquo;may qualify "
+                "for a Medicare-covered skilled nursing facility stay within 30 days "
+                "of your discharge from this hospital stay (if other coverage "
+                "requirements are also met).&rdquo; If your parent is in a Medicare Advantage Plan, ask the "
                 "plan. "
                 '<a href="/guides/medicare-fast-appeal-hospital-rehab-discharge/">The '
                 "fast appeal guide</a> covers the other discharge notices.</p>",
