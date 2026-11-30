@@ -4968,11 +4968,14 @@ GUIDES = [
     },
     {
         "slug": "va-nursing-home-and-respite-care",
+        # Re-reviewed 30 Nov 2026 (ACQ-314, State Veterans Homes section);
+        # "listed" keeps the library date (owner rule of 4 Nov 2026).
+        "listed": "2026-11-17",
         "bridge": ("Knowing which settings VA can provide is a different question "
                    "from knowing which kind of care your veteran parent needs "
                    "now: help at home, a respite stay, assisted living or a "
                    "nursing home."),
-        "reviewed": "2026-11-17",
+        "reviewed": "2026-11-30",
         # Search title (ESCG worker ACQ-284, 29 Nov 2026): the Search Console read
         # of 25 Nov shows this page for "does va pay for nursing home" and "does
         # the va help with nursing home costs" (20 impressions, position 45, 0
@@ -5173,21 +5176,44 @@ GUIDES = [
                 "psychiatric or substance abuse care, or ventilation.&rdquo; "
                 "IDVA gives the Chicago home&rsquo;s Adjutant&rsquo;s office "
                 "number as (773) 794-3763.</p>",
-                "<p><strong>Who can be admitted.</strong> IDVA&rsquo;s FAQs "
-                "say eligibility is set by state law (20 ILCS 2805/2.01) and "
-                "describe it as honorably discharged veterans &ldquo;requiring "
-                "skilled nursing care&rdquo; who served at least one day of "
-                "active duty (active duty for training does not count) and "
-                "whose service is credited to Illinois or who lived in "
-                "Illinois for at least a year before applying. &ldquo;Priority "
-                "for admission is given to those Veterans who served during a "
-                "time of conflict.&rdquo; A spouse, widow or widower is "
-                "different: the FAQs limit that admission to &ldquo;the "
-                "Illinois Veterans&rsquo; Homes at Anna and Quincy, based on "
-                "availability,&rdquo; for one who lived in Illinois for the "
-                "year before applying and has no adequate means of support. "
-                "The Chicago home&rsquo;s page adds that admission also "
-                "depends on whether the home can provide the care the "
+                "<p><strong>Who can be admitted.</strong> IDVA&rsquo;s two "
+                "pages describe the rules differently, so ask the "
+                "Adjutant&rsquo;s office which applies to your parent. The "
+                "FAQs say eligibility is set by state law (20 ILCS 2805/2.01) "
+                "and describe it as honorably discharged veterans "
+                "&ldquo;requiring skilled nursing care&rdquo; who served at "
+                "least one day of active duty (active duty for training does "
+                "not count) and whose service is credited to Illinois or who "
+                "lived in Illinois for at least a year before applying. The "
+                "Chicago home&rsquo;s page lists narrower conditions: one day "
+                "of service counts there only during a war period recognized "
+                "by VA or in a hostile fire environment with a campaign or "
+                "expeditionary medal, other routes include 24 months of "
+                "continuous active duty for those who enlisted after 7 "
+                "September 1980, the veteran must be disabled and "
+                "&ldquo;because of disability is incapable of earning a "
+                "living,&rdquo; and &ldquo;Peacetime veterans with one year "
+                "of honorable military service may also be eligible for "
+                "admission.&rdquo;</p>",
+                "<p>The two pages also differ on the waiting list. The FAQs "
+                "say &ldquo;Priority for admission is given to those Veterans "
+                "who served during a time of conflict&rdquo; and &ldquo;In "
+                "the case of a wait list, preference is offered to eligible "
+                "veterans.&rdquo; The Chicago home&rsquo;s page says accepted "
+                "veterans who cannot be admitted at once go on the "
+                "facility&rsquo;s waiting list and &ldquo;are prioritized on "
+                "a &quot;first come-first served&quot; basis.&rdquo;</p>",
+                "<p>A spouse, widow or widower is different: the FAQs limit "
+                "that admission to &ldquo;the Illinois Veterans&rsquo; Homes "
+                "at Anna and Quincy, based on availability,&rdquo; for one "
+                "who lived in Illinois for the year before applying and who "
+                "&ldquo;has no adequate means of support and unable to earn a "
+                "living.&rdquo; A Gold Star family member whom the U.S. "
+                "Department of Veterans Affairs deems eligible and who lived "
+                "in Illinois for the year before applying &ldquo;is entitled "
+                "to admission to any of the Homes.&rdquo; "
+                "For every applicant, the Chicago home&rsquo;s page adds that "
+                "admission also depends on whether the home can provide the care the "
                 "veteran&rsquo;s diagnoses and assessed needs require, and on "
                 "&ldquo;An available bed in the category required by the "
                 "veteran&rsquo;s medical conditions and assessed needs.&rdquo;"
@@ -5216,7 +5242,10 @@ GUIDES = [
                 "toiletries, eyeglasses, hearing aids, dentures, wheelchairs "
                 "and walkers, prostheses and braces, phone service or dental "
                 "care. &ldquo;Residents are required to carry Medicare "
-                "Insurance if they are eligible.&rdquo; To apply, IDVA "
+                "Insurance if they are eligible.&rdquo; On time away, the "
+                "FAQs say &ldquo;Leaves are limited to 30 consecutive days and "
+                "up to 60 days per year. Monthly fees will apply regardless of "
+                "length of absence.&rdquo; To apply, IDVA "
                 "publishes an admission application on its Veterans&rsquo; "
                 "Homes page.</p>",
             ]),
