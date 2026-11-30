@@ -121,6 +121,20 @@ F = {
     "va_survivor_aa_1dep": "$22,304",
     # 2026 Part B deductible, Medicare.gov costs page, read 17 Nov 2026.
     "partB_deductible": "$283",
+    # CareScout 2025 Cost of Care Survey, Illinois rows of the state tables
+    # (PDF 298701), read 30 Nov 2026 for the care cost calculator (ESCG
+    # worker, project PJ09): the annual medians and the bases the tables'
+    # footnotes print. Assisted living and nursing home annuals are "Based on
+    # 12 months of care"; in-home care "Based on 44 hours per week by 52
+    # weeks" ($36 an hour as reported); adult day "Based on 5 days a week for
+    # 52 weeks" ($91 a day as reported).
+    "al_annual": "$74,628",
+    "nh_semi_annual": "$99,645",
+    "nh_private_annual": "$110,595",
+    "inhome_annual": "$82,368",
+    "inhome_hourly": "$36",
+    "adult_day_annual": "$23,725",
+    "adult_day_daily": "$91",
 }
 
 # DERIVED, never typed. VA publishes the Aid and Attendance rate annually; a
@@ -636,6 +650,76 @@ TOUR_CHECKLIST = (
 TOUR_ASK = ('<p class="narrow-p tour-ask">Visiting Westminster Place in Evanston, '
             'where I work? <a href="/?tour=form#plan-visit">Ask about a tour '
             'here</a>.</p>')
+
+
+# The care cost calculator (ESCG worker, project PJ09, 2026-11-30;
+# specification research/care-cost-calculator.md on drafts). Every figure is
+# read from F; the static list below works without JavaScript, and calc.js
+# reveals the controls (they ship hidden, like the library toolbar). Nothing
+# entered is stored, sent or counted.
+def _n(fig):
+    return int(fig.lstrip("$").replace(",", ""))
+
+
+def _money(v):
+    return "${:,}".format(int(round(v)))
+
+
+CALC_SRC_LINE = ("CareScout 2025 Cost of Care Survey, rates collected July to "
+                 "November 2025. Not an Evanston figure; ask each provider for "
+                 "a written quote.")
+
+# (value, label, annual figure, basis shown with the result)
+CALC_KINDS = [
+    ("al", "Assisted living", F["al_annual"],
+     "Illinois statewide median for assisted living (" + F["al_median"] +
+     " a month, private one-bedroom). "),
+    ("nhs", "Nursing home, semi-private room", F["nh_semi_annual"],
+     "Illinois statewide median for a semi-private nursing home room (" +
+     F["nh_semi"] + " a month). "),
+    ("nhp", "Nursing home, private room", F["nh_private_annual"],
+     "Illinois statewide median for a private nursing home room (" +
+     F["nh_private"] + " a month). "),
+    ("home", "A caregiver at home (non-medical)", F["inhome_annual"],
+     "Illinois statewide median for a non-medical caregiver at home (" +
+     F["inhome_hourly"] + " an hour; the survey&rsquo;s yearly figure is "
+     "based on 44 hours a week for 52 weeks). "),
+    ("day", "Adult day health care", F["adult_day_annual"],
+     "Illinois statewide median for adult day health care (" +
+     F["adult_day_daily"] + " a day; the survey&rsquo;s yearly figure is "
+     "based on 5 days a week for 52 weeks). "),
+]
+
+CALC_FIGURES = (
+    "<ul class=\"res__list\">" + "".join(
+        "<li><strong>%s:</strong> %s a year; over three years with no "
+        "increase, %s.</li>" % (label, fig, _money(_n(fig) * 3))
+        for _v, label, fig, _b in CALC_KINDS) + "</ul>")
+
+CALC_WIDGET = (
+    '<div id="costCalc" hidden>'
+    '<label class="plan__field plan__field--full"><span class="plan__label">'
+    'Kind of care</span><select id="calcKind">' + "".join(
+        '<option value="%s" data-annual="%d" data-basis="%s">%s</option>'
+        % (v, _n(fig), (basis + CALC_SRC_LINE).replace("&rsquo;", "’"), label)
+        for v, label, fig, basis in CALC_KINDS) + '</select></label>'
+    '<label class="plan__field plan__field--full"><span class="plan__label">'
+    'Number of years (1 to 10)</span><input id="calcYears" type="number" '
+    'inputmode="numeric" min="1" max="10" step="1" value="3"></label>'
+    '<div id="calcHoursWrap" hidden><label class="plan__field plan__field--full">'
+    '<span class="plan__label">Hours of help a week</span><input id="calcHours" '
+    'type="number" inputmode="numeric" min="1" max="168" step="1" value="44">'
+    '</label></div>'
+    '<div id="calcDaysWrap" hidden><label class="plan__field plan__field--full">'
+    '<span class="plan__label">Days a week</span><input id="calcDays" '
+    'type="number" inputmode="numeric" min="1" max="7" step="1" value="5">'
+    '</label></div>'
+    '<label class="plan__field plan__field--full"><span class="plan__label">'
+    'Your own yearly increase, in percent (your assumption)</span>'
+    '<input id="calcRise" type="number" inputmode="decimal" min="0" max="15" '
+    'step="0.5" value="0"></label>'
+    '<p class="narrow-p" id="calcOut" aria-live="polite"></p>'
+    '</div>')
 
 
 # --------------------------------------------------------------------------
@@ -8273,6 +8357,100 @@ GUIDES = [
             ]),
         ],
     },
+    # Care cost calculator (ESCG worker, project PJ09, 2026-11-30). Every
+    # figure is an Illinois median from the CareScout 2025 state tables, read
+    # from F; calc.js does only the arithmetic, in the browser.
+    {
+        "slug": "senior-care-cost-calculator",
+        "reviewed": "2026-11-30",
+        "script": "calc.js",
+        "after_section": {"Before you compare a quote with these figures": TOUR_CHECKLIST + TOUR_ASK},
+        "bridge": ("An estimate is only as good as the kind of care it prices, and "
+                   "working out which kind your parent needs is the one thing this "
+                   "calculator cannot do."),
+        "title": "Senior Care Cost Calculator for Illinois Families",
+        "h1": "Senior care cost calculator: what care could cost your family in Illinois",
+        "desc": ("Estimate what assisted living, a nursing home, home care or adult "
+                 "day care could cost over 1 to 10 years, from Illinois 2025 "
+                 "survey medians."),
+        "intent": "estimating what care could cost over several years",
+        "answer": ("At the Illinois medians in CareScout&rsquo;s 2025 Cost of Care "
+                   "Survey, a year of assisted living costs <strong>" + F["al_annual"] +
+                   "</strong>, a semi-private nursing home room <strong>" +
+                   F["nh_semi_annual"] + "</strong>, a private room <strong>" +
+                   F["nh_private_annual"] + "</strong>, a non-medical caregiver at "
+                   "home for 44 hours a week <strong>" + F["inhome_annual"] +
+                   "</strong> and adult day health care five days a week <strong>" +
+                   F["adult_day_annual"] + "</strong>. The calculator below multiplies "
+                   "the one you choose by the number of years and the yearly increase "
+                   "you assume. These are statewide figures, not Evanston prices and "
+                   "not any community&rsquo;s quote."),
+        "sources": srcs("carescout", "carescout_method"),
+        "body": [
+            ("Work out an estimate", [
+                "<p>Choose the kind of care, the number of years and, if you want "
+                "one, a yearly increase. For care at home you can change the hours "
+                "a week, and for adult day care the days a week. Nothing you enter "
+                "is stored, sent or counted: the arithmetic happens in your "
+                "browser.</p>",
+                CALC_WIDGET,
+                "<p>The Illinois figures the calculator uses, from CareScout&rsquo;s "
+                "2025 Cost of Care Survey:</p>",
+                CALC_FIGURES,
+            ]),
+            ("What these figures are, and what they are not", [
+                "<p>CareScout collected the prices from July through November 2025 "
+                "and publishes a median for each state and kind of care. A median "
+                "is the middle of the range: half the prices it collected in "
+                "Illinois were higher and half lower. The figures above are the "
+                "Illinois rows of its state tables, so they are statewide, not "
+                "Evanston prices.</p>",
+                "<p>Each yearly figure has its own basis, printed under the "
+                "survey&rsquo;s tables. Assisted living is the monthly rate as "
+                "reported for a private, one-bedroom unit, times 12 months. The "
+                "nursing home figures are the monthly rates for a semi-private and "
+                "a private room, times 12. The home care figure is " +
+                F["inhome_hourly"] + " an hour for a non-medical caregiver, based "
+                "on 44 hours a week for 52 weeks; when you change the hours, the "
+                "calculator scales it to your hours. The adult day figure is based "
+                "on 5 days a week for 52 weeks, at " + F["adult_day_daily"] +
+                " a day as reported; when you change the days, the calculator "
+                "scales the yearly figure to your days.</p>",
+                "<p>The calculator adds no yearly increase of its own. If you enter "
+                "one, it is your assumption, applied once a year from the second "
+                "year on. The <a href=\"/guides/assisted-living-cost-illinois/\">"
+                "guide to what assisted living costs in Illinois</a> explains what "
+                "the assisted living median includes and the charges that appear "
+                "after a move, and the <a href=\"/guides/home-care-or-assisted-living-illinois/\">"
+                "guide to home care or assisted living</a> sets the in-home and "
+                "assisted living figures side by side.</p>",
+            ]),
+            ("Before you compare a quote with these figures", [
+                "<p>Ask each provider for its current rates in writing, and for what "
+                "the monthly rate covers. A care level or an extra service billed on "
+                "top of the base rate changes the comparison. Ask what the rate rose "
+                "by in each of the last three years, and use that, not a guess, as "
+                "the yearly increase above.</p>",
+                "<p>For care at home, set the hours to the help your parent actually "
+                "needs. The survey&rsquo;s figure prices a caregiver&rsquo;s hours; "
+                "the costs of keeping a home running are not in it.</p>",
+            ]),
+            ("Who might pay part of it", [
+                "<p>This page prices care; it does not say who pays. These guides "
+                "do: <a href=\"/guides/does-medicare-pay-for-senior-care/\">does "
+                "Medicare pay for assisted living or nursing home care?</a>, "
+                "<a href=\"/guides/illinois-medicaid-long-term-care/\">how Illinois "
+                "Medicaid pays for long-term care</a> and "
+                "<a href=\"/guides/long-term-care-insurance-assisted-living-illinois/\">"
+                "whether long-term care insurance will pay for assisted "
+                "living</a>.</p>",
+                "<p>If you are still working out what kind of care your parent "
+                "needs, the free <a href=\"/\">six-question assessment</a> on this "
+                "site walks through that question. It asks for no name, no email and "
+                "no phone number, and your answers never leave your device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -8497,8 +8675,10 @@ RELATED = {
         "illinois-advance-directive-power-of-attorney",
         "illinois-parent-refuses-to-move-guardianship",
         "illinois-nursing-home-responsible-party"],
+    # 2026-11-30: the care cost calculator replaces the Medicare guide here
+    # (the Medicare guide is still named from other guides).
     "assisted-living-cost-illinois": [
-        "does-medicare-pay-for-senior-care",
+        "senior-care-cost-calculator",
         "independent-living-evanston",
         "long-term-care-insurance-assisted-living-illinois"],
     "does-medicare-pay-for-senior-care": [
@@ -8669,10 +8849,12 @@ RELATED = {
         "levels-of-senior-care-explained",
         "moving-parent-to-illinois-from-another-state",
         "illinois-elder-abuse-reporting"],
+    # 2026-11-30: the care cost calculator replaces the Supportive Living
+    # guide here (still named from other guides).
     "home-care-or-assisted-living-illinois": [
         "assisted-living-cost-illinois",
         "illinois-community-care-program",
-        "illinois-supportive-living-program"],
+        "senior-care-cost-calculator"],
     "moving-parent-to-illinois-from-another-state": [
         "illinois-medicaid-long-term-care",
         "illinois-nursing-home-preadmission-screening",
@@ -8681,6 +8863,10 @@ RELATED = {
         "illinois-family-caregiver-support-program",
         "illinois-memory-care-assisted-living",
         "medicare-hospice-benefit-explained"],
+    "senior-care-cost-calculator": [
+        "assisted-living-cost-illinois",
+        "home-care-or-assisted-living-illinois",
+        "illinois-medicaid-long-term-care"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -8841,7 +9027,13 @@ def build_guide(g):
                  '<p><a class="btn btn--primary" href="/#assessment">Take the free '
                  'assessment</a></p>\n</section>\n')
     parts.append('<p class="visit__fine">Last reviewed %s.</p>\n' % reviewed_human(g))
-    parts.append(FOOT)
+    # Optional (care cost calculator, 2026-11-30): one script of the page's
+    # own, loaded after nav.js. A guide without "script" renders exactly as
+    # before, and the page must work without it (the figures are in the HTML).
+    if g.get("script"):
+        parts.append(FOOT.replace("</body>", '<script src="/%s"></script>\n</body>' % g["script"]))
+    else:
+        parts.append(FOOT)
     return "".join(parts)
 
 
@@ -9172,6 +9364,11 @@ CARDS = {
         "Who can pay a parent's bills and sign for money matters, when the "
         "form takes effect, who may witness it, and the agent's duties, read "
         "off the state's own form."),
+    "senior-care-cost-calculator": (
+        "Costs",
+        "Senior care cost calculator for Illinois",
+        "What assisted living, a nursing home, care at home or adult day care "
+        "could cost over one to ten years, from Illinois medians."),
 }
 
 
@@ -9440,7 +9637,7 @@ def write_indexnow_key():
 # Exactly the drift that already bit styles.css. The generator syncs it now
 # and check-guides fails the build if the two ever disagree.
 SHARED_ASSETS = ["styles.css", "app.js", "assessment.js", "nav.js",
-                 "guides.js", "index.html", "paying-nav.js",
+                 "guides.js", "index.html", "paying-nav.js", "calc.js",
                  "assisted-living-evanston/index.html"]
 
 
