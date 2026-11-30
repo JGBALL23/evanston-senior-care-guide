@@ -8437,7 +8437,8 @@ GUIDES = [
                    "nursing facility care costs $0 a day for days 1 to 20 and $217 a day "
                    "for days 21 to 100; a Medicare Advantage Plan may charge different "
                    "amounts, so ask the plan."),
-        "sources": srcs("mirf", "msnf", "cms_bp_irf", "medicare_discharge_checklist"),
+        "sources": srcs("mirf", "msnf", "cms_bp_irf", "medicare_discharge_checklist",
+                        "mappeal_status_change"),
         "body": [
             ("Two kinds of inpatient rehab", [
                 "<p>When a hospital discharge planner says a parent needs "
@@ -8512,11 +8513,21 @@ GUIDES = [
                 "need care after your discharge from a hospital, ask if you can get "
                 "care in other settings (like home health care) or if any other "
                 "programs (like Medicaid or Veterans&rsquo; benefits) can cover your "
-                "SNF care.&rdquo; If the hospital changed your parent from an "
-                "inpatient to an outpatient getting observation services, "
-                '<a href="/guides/medicare-fast-appeal-hospital-rehab-discharge/">the '
-                "fast appeal guide</a> explains how that change can be "
-                "appealed.</p>",
+                "SNF care.&rdquo; If the hospital admitted your parent as an "
+                "inpatient and then changed the status to an outpatient getting "
+                "observation services, Medicare.gov&rsquo;s page on appealing that "
+                "change, in its Original Medicare appeals section, says: "
+                "&ldquo;Medicare won&rsquo;t pay if you go to a skilled nursing "
+                "facility after you leave the hospital.&rdquo; For a hospital stay on "
+                "or after 14 February 2025, the patient has the right to ask for a "
+                "fast appeal; the hospital should give a &ldquo;Medicare Change of "
+                "Status Notice (CMS-10868)&rdquo; before your parent leaves, and the "
+                "page says: &ldquo;If you don&rsquo;t get this notice, ask for "
+                "it.&rdquo; It is best to appeal while your parent is still in the "
+                "hospital. If your parent is in a Medicare Advantage Plan, ask the "
+                "plan. "
+                '<a href="/guides/medicare-fast-appeal-hospital-rehab-discharge/">The '
+                "fast appeal guide</a> covers the other discharge notices.</p>",
                 "<p>Medicare.gov lists the other conditions for SNF coverage too. "
                 "Your parent must have Part A with days left in the benefit period, "
                 "and must need skilled services for a condition that was also "
