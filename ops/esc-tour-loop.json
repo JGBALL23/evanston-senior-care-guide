@@ -9847,9 +9847,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSciitfu9nkMZwFCn42",
-   "utc": "2026-11-30T17:44Z",
+   "utc": "2026-11-30T17:45Z",
    "since_utc": "2026-11-30T17:42Z",
-   "productive_min": 3
+   "productive_min": 4
   },
   "monitor": {
    "last_utc": "2026-11-30T16:13Z"
@@ -14738,10 +14738,10 @@
     "evidence": "The official source each guide cites (HFS, SSA, CMS, IDoA, IDPH and the like), fetched now. python3 ops/quotecheck.py on a clone of main shows quotations whose source wording changed.",
     "output": "A correction PR citing the official source for each changed figure, or the verdict 'current' per guide checked. Deliverable type pr or verdict.",
     "why": "A wrong figure on a published guide misleads families and costs trust.",
-    "last_checked_utc": "2026-11-23T17:43Z",
-    "next_check_utc": "2026-11-30T17:43Z",
-    "last_result": "Fetched medicare.gov costs and SNF pages: 2027 figures published (Part A deductible 1,776; SNF 222/day; Part B deductible 292; premium 209.40). Live guides state 2026 figures labelled as 2026: current until 31 Dec. Queued ACQ-043 (refresh PR, due 8 Dec). HFS/VA/SSA figures not rechecked this pass (…",
-    "last_added": 1
+    "last_checked_utc": "2026-11-30T17:45Z",
+    "next_check_utc": "2026-12-07T17:45Z",
+    "last_result": "Read 30 Nov 2026: every dollar figure in main's _dist/guides (grep), mapped to the queued refreshes ACQ-043 (Medicare 2027, 8 Dec), ACQ-076 (VA pension 1 Dec rates, 3 Dec), ACQ-201 (HFS spousal 2027), ACQ-213 (SLP room and board, Extra Help cap). Fetched now: Medicare.gov Medicare Savings Programs …",
+    "last_added": 0
    },
    {
     "id": "site-health",
@@ -14790,6 +14790,7 @@
    }
   ],
   "sweep_log": [
+   "2026-11-30T17:45Z freshness +0: Read 30 Nov 2026: every dollar figure in main's _dist/guides (grep), mapped to the queued refreshes ACQ-043 (Medicare 2027, 8 Dec), ACQ-076 (VA pension 1 Dec r…",
    "2026-11-30T17:44Z competitor-gaps +1: Read 30 Nov 2026: Search Console read of 25 Nov (Make) per page; web results for 'does medicare pay for home health aides' (Healthline, AARP, NerdWallet, Fortu…",
    "2026-11-30T17:42Z publish-ready +1: Checked 30 Nov 2026: drafts vs main build-guides.py slugs; one drafts page not on main: adult-day-care-medicare-illinois-va (6 AM routine, drafts dcf1f5a, 30 N…",
    "2026-11-30T09:33Z demand-questions +1: Read 30 Nov 2026: slugs and h1 of build-guides.py on drafts (52 guides), DEMAND.md Open (2 topics) and Done, the loop file's records (the selling-the-house top…",
@@ -14848,8 +14849,7 @@
    "2026-11-25T06:33Z asset-gaps +1: 2026-11-25: guide index (32 main, 39 drafts), DEMAND Open/Done read. Candidates: (1) long-term care insurance claims for assisted living: 4 dated public family…",
    "2026-11-25T06:30Z draft-review +0: 2026-11-25: main...drafts has 7 guide slugs not on main; all 7 have packets in ops/reviews/ (all in publish batch #90). No unreviewed draft.",
    "2026-11-25T01:43Z publish-ready +0: Same read as the publish plan pass at 01:45Z: 7 of 7 qualifying pages are in open #90; the only content change on drafts since porting (fast-appeal additions 5…",
-   "2026-11-25T00:50Z live-accuracy +3: quotecheck --all on main 4dc2468: 32 live guides; 1 NOT FOUND (illinois-pace-program, 'scheduled to begin in June 2024'), 2 NEAR MATCH (preadmission-screening,…",
-   "2026-11-25T00:49Z publish-ready +0: Read all 7 packets after this session's re-review. Qualify now: illinois-medicaid-pending-nursing-home, illinois-parent-refuses-to-move-guardianship, illinois-…"
+   "2026-11-25T00:50Z live-accuracy +3: quotecheck --all on main 4dc2468: 32 live guides; 1 NOT FOUND (illinois-pace-program, 'scheduled to begin in June 2024'), 2 NEAR MATCH (preadmission-screening,…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
