@@ -646,6 +646,22 @@ TOUR_CHECKLIST = (
     '<span class="dl-cta__note">A one-page PDF to print and take on every '
     'tour. No email or sign-up.</span></p>')
 
+# The one-page printable of the who-to-call guide (project PJ08, 30 Nov
+# 2026): the same quiet download link as the tour checklist, for a family
+# or an office that wants the numbers on paper. Built by
+# tools/who_to_call_sheet.mjs; tools/test_who_to_call_pdf.py checks that
+# every number on it is one this guide prints. No email, no sign-up.
+WHO_TO_CALL_SHEET = (
+    '<p class="dl-cta"><a class="dl-link" '
+    'href="/downloads/evanston-who-to-call.pdf" '
+    'download="Evanston-Who-to-Call.pdf">'
+    '<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" '
+    'fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" '
+    'stroke-linejoin="round"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/>'
+    '<path d="M5 20h14"/></svg>Print these numbers on one page</a>'
+    '<span class="dl-cta__note">A one-page PDF of the offices and numbers '
+    'above, with their sources. No email or sign-up.</span></p>')
+
 # For a reader already planning visits, one quiet sentence under the
 # checklist on the cost, inspection-record, complaint, Medicare and estate-recovery guides: the homepage's own
 # "Ask about a tour" shortcut, with the affiliation stated in the sentence.
@@ -8635,7 +8651,7 @@ GUIDES = [
                 "sources below link to each page.</p>"
             ]),
         ],
-        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
+        "after_section": {"Where this fits with the rest of this site": WHO_TO_CALL_SHEET + TOUR_ASK},
     },
 ]
 
