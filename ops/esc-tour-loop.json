@@ -9196,10 +9196,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-11-30T17:56Z",
+  "utc": "2026-11-30T18:13Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-324 done, ACQ-326 done, ACQ-327 done, ACQ-328 done (PR #120), ACQ-325 waiting_on_data (1 Dec 06:00Z), ACQ-329 waiting_on_data (1 Dec 06:00Z)",
-  "why": "Worked: adult day care guide reviewed, corrected, verified and put in publish batch #120; 2 tasks queued for 1 Dec; stopped: no-worthwhile-work; resume: 18:38Z planner, 1 Dec 06:00Z tasks"
+  "picked": "none",
+  "why": "Worked: build lane planned, +0 (day's new-page budget used; no new evidence). stopped: no-worthwhile-work; resume: backlog discovery 19:33Z, ACQ-329/ACQ-322/package 1 Dec 05:00-06:00Z"
  },
  "last_verified_action": "ACQ-328 done 2026-11-30T17:55Z: Opened publish batch PR #120 (claude/publish-batch-20261130-1, 1a1aad2, from main) with adult-day-care-medicare-illinois-va ported from drafts 19be138: GUIDES …",
  "last_stop": {
@@ -9281,7 +9281,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "Planner cooldown ends 18:38Z and backlog discovery returns 19:33Z. ACQ-325 (home health ending: fast appeal section) and ACQ-329 (paying for memory care guide) become ready at 1 Dec 06:00Z. Publish batch #120 (adult day care guide) and the Evanston stack go into the 1 Dec package (05:00-10:30Z). Waiting on Joseph: #104 (irs.gov) for ACQ-212.",
+ "next_discovery": "Backlog discovery comes due 30 Nov 19:33Z, the draft-review sweep 21:19Z, the daily package cut with ACQ-322 on 1 Dec 05:00Z and the memory-care build (ACQ-329) 06:00Z. Waiting on Joseph: ACQ-212 (PR #104) and the channel-yield angle.",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -9948,18 +9948,66 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSb4hsdGqSFfWWNU7i6",
-   "utc": "2026-11-30T18:12Z",
-   "since_utc": "2026-11-30T18:11Z",
-   "current": {
-    "what": "plan:build",
-    "since_utc": "2026-11-30T18:12Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-11-30T16:13Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSb4hsdGqSFfWWNU7i6",
+    "start_utc": "2026-11-30T18:11Z",
+    "end_utc": "2026-11-30T18:13Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: build lane planned, +0 (day's new-page budget used; no new evidence). stopped: no-worthwhile-work; resume: backlog discovery 19:33Z, ACQ-329/ACQ-322/package 1 Dec 05:00-06:00Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 50,
+    "next_due_utc": "2026-11-30T19:33Z",
+    "plan_due": false,
+    "saturated": [
+     "distribution",
+     "partnerships"
+    ],
+    "budget_used_hours_24h": 4.3,
+    "budget_used_hours_7d": 16.6,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "build lane planned +0 (new-page budget for Chicago 30 Nov used by ACQ-302 and the routine's adult-day page; ACQ-329, ACQ-118 wait for 1 Dec); TOURS FIRST: (1) Facebook post text: distribution saturated, owner_wip 6 of 3, several post_text items already ready in growth.json; (2) referrer follow-ups: partnerships saturated, owner_wip 8 of 3; (3) live pages: medicare-pay-for-senior-care already titled for its queries and changed within 28 days, preadmission-screening title re-applied after 28 Nov merge (measure first), benefit-access and supportive-living have no query evidence, uai query is Virginia-only; (4) new pages: day budget used. Sweep: none due (channel-yield waits on Joseph); frontie…",
+    "resume_when": "backlog discovery due 30 Nov 19:33Z; sweep draft-review 21:19Z; daily package cut and ACQ-322 1 Dec 05:00Z; ACQ-329 1 Dec 06:00Z; or a new Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 29,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSciitfu9nkMZwFCn42",
     "start_utc": "2026-11-30T17:42Z",
@@ -14308,16 +14356,16 @@
    }
   ],
   "next": {
-   "written_utc": "2026-11-30T17:56Z",
+   "written_utc": "2026-11-30T18:13Z",
    "eligible_now": 0,
    "next_due": [
     {
-     "utc": "2026-11-30T18:38Z",
-     "what": "planner cooldown ends"
-    },
-    {
      "utc": "2026-11-30T19:33Z",
      "what": "backlog discovery"
+    },
+    {
+     "utc": "2026-11-30T21:19Z",
+     "what": "planner cooldown ends"
     },
     {
      "utc": "2026-11-30T21:19Z",
