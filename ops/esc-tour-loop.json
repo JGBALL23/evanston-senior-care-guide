@@ -289,6 +289,25 @@
    "found_utc": "2026-11-29T16:50Z",
    "not_before_utc": "2026-12-12T15:00Z",
    "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
+  },
+  {
+   "id": "ACQ-321",
+   "task": "Add the demand topic 'can a family member get paid to care for a parent at home in Illinois (Community Care Program in-home service providers that hire relatives), and when does that stop being enough' to DEMAND.md ## Open on drafts (the 6 AM routine writes it; two Open topics today, limit three)",
+   "workstream": "demand",
+   "lane": "demand",
+   "source": "plan",
+   "key": "demand:paid-family-caregiver-illinois-ccp",
+   "priority": 2,
+   "evidence": "Questions families asked in public on a national caregiver Q&A forum: 'How to be paid to care for an elderly parent?' (asked September 2025), 'How do I get paid for the care of my parents?' (asked November 2020), 'Can I get paid for caregiving in IL?' (asked July 2010), titles read 30 Nov 2026. Google autocomplete read 30 Nov 2026 for 'get paid to care for parent illinois': 'how do i become a paid caregiver for a family member in illinois', 'can i get paid for taking care of my parent'. Official answer exists on an allowed host: ilaging.illinois.gov/programs/homemaker.html (read 30 Nov 2026): 'In-Home Service providers participating in the Community Care Program may choose to hire any family member (including a spouse)...' and 'Not all In-Home Service providers employ family members as home care aides.' Coverage check 30 Nov 2026: drafts _dist/guides/illinois-community-care-program has no sentence on hiring a relative (0 matches for 'hire'); only va-veteran-directed-care-program covers paid family help, for veterans. Not in DEMAND.md Open or Done; no queued or done task with this key.",
+   "expected_tour_acquisition_value": "Adult children weighing whether to keep caring for a parent at home or move them are at the decision point; a page answering the paid-caregiver question (national and Illinois search demand) that also says when home care stops being enough and links home-care-or-assisted-living-illinois and the tour path brings decision-stage families into the funnel.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "DEMAND.md Open carries the topic with its evidence line, pushed to drafts outside 10:45-13:15 UTC; drafts commit recorded",
+   "score": 12.0,
+   "status": "ready",
+   "found_utc": "2026-11-30T09:33Z"
   }
  ],
  "completed": [
@@ -9736,8 +9755,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbQFMwcR189Kv6qkBU",
-   "utc": "2026-11-30T09:26Z",
-   "since_utc": "2026-11-30T09:26Z"
+   "utc": "2026-11-30T09:33Z",
+   "since_utc": "2026-11-30T09:26Z",
+   "productive_min": 0
   },
   "monitor": {
    "last_utc": "2026-11-30T04:29Z"
@@ -14198,9 +14218,9 @@
     "evidence": "The demand lane's evidence: public Q&A sites, forums, community boards and news comment sections (type, venue kind and date only); Search Console queries when available.",
     "output": "Topics committed to DEMAND.md's Open list on drafts, at most three open at once (step 7). Deliverable type demand_topic.",
     "why": "Each topic becomes a guide draft at 6 AM the next morning.",
-    "last_checked_utc": "2026-11-29T10:02Z",
-    "next_check_utc": "2026-11-30T10:02Z",
-    "last_result": "Checked 29 Nov 2026 against the 47 slugs on main and drafts and DEMAND.md Open/Done, with a grep of main's _dist for each candidate. PASSED: nursing home bed hold and readmission after a hospital stay (three public family questions on a national caregiver Q&A forum, 2024-09, 2017-11, 2015-01; HFS p…",
+    "last_checked_utc": "2026-11-30T09:33Z",
+    "next_check_utc": "2026-12-01T09:33Z",
+    "last_result": "Read 30 Nov 2026: slugs and h1 of build-guides.py on drafts (52 guides), DEMAND.md Open (2 topics) and Done, the loop file's records (the selling-the-house topic and the tax-deduction guide are both parked behind PR #104 for irs.gov; the homestead-exemption question was explored 29 Nov). PASSED: ca…",
     "last_added": 1
    },
    {
@@ -14325,6 +14345,7 @@
    }
   ],
   "sweep_log": [
+   "2026-11-30T09:33Z demand-questions +1: Read 30 Nov 2026: slugs and h1 of build-guides.py on drafts (52 guides), DEMAND.md Open (2 topics) and Done, the loop file's records (the selling-the-house top…",
    "2026-11-30T09:19Z draft-review +0: drafts f8cab78 vs main (30 Nov 2026): 5 drafts-only guide slugs, each with a packet in ops/reviews/ carrying its counts line, all ported to batch #110; no draf…",
    "2026-11-30T07:00Z live-accuracy +0: Ran ops/quotecheck.py --all on a clone of main (f6ef68e) on 30 Nov 2026: 47 live guides; every quotation FOUND (0 NEAR MATCH, 0 NOT FOUND among quotations; the…",
    "2026-11-30T06:16Z asset-gaps +0: Same evidence and session as the build plan pass of 30 Nov 2026 (see plan-done build): it added ACQ-302 (rehab hospital or nursing-home rehab comparison); no o…",
@@ -14383,8 +14404,7 @@
    "2026-11-25T00:50Z live-accuracy +3: quotecheck --all on main 4dc2468: 32 live guides; 1 NOT FOUND (illinois-pace-program, 'scheduled to begin in June 2024'), 2 NEAR MATCH (preadmission-screening,…",
    "2026-11-25T00:49Z publish-ready +0: Read all 7 packets after this session's re-review. Qualify now: illinois-medicaid-pending-nursing-home, illinois-parent-refuses-to-move-guardianship, illinois-…",
    "2026-11-24T18:37Z draft-review +2: 2 drafts on drafts not on main without a packet: illinois-medicaid-pending-nursing-home (drafts 4b5dca4) and illinois-parent-refuses-to-move-guardianship (cf6a…",
-   "2026-11-24T18:37Z asset-gaps +0: Guide index on main+drafts (39 slugs), DEMAND Open (2, the drafts routine's) and Done read 24 Nov 18:3xZ. Memory care is the one uncovered decision-stage need …",
-   "2026-11-24T18:26Z search-console +0: Newest Search Console read in state.json is still 2026-11-18T16:33Z (16 Nov: 38 impressions, 0 clicks, avg pos 47.4), already the newest scoreboard row; no new…"
+   "2026-11-24T18:37Z asset-gaps +0: Guide index on main+drafts (39 slugs), DEMAND Open (2, the drafts routine's) and Done read 24 Nov 18:3xZ. Memory care is the one uncovered decision-stage need …"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
