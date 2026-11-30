@@ -14300,8 +14300,8 @@
     "name": "Something referrers can hand out",
     "goal": "Local professionals and offices that meet families at the decision point (social workers, discharge planners, senior services, congregations) print or pass on a one-page sheet from the guide, and families arrive from it.",
     "metric": "Replies and placements after an offer of the sheet; downloads of the sheet; genuine visitors and tour-form views with a referrer tag.",
-    "why": "29 Nov 2026: 11 referral emails sent since 18 Nov, 0 replies, 0 placements (ops/cloud.json scoreboard totals). On 25 Nov the operator held the one allowed follow-up because nothing new would have made it useful (ops/state.json, P-OUT-FOLLOWUP). The earlier emails asked for a link to the guide; they gave the organization nothing to use. The who-to-call page (pull request #106) is a list of verified public numbers that fits on one sheet. The owner on 29 Nov: \"how about other stuff that focuses on getting us tours\".",
-    "plan": "1. A one-page printable of the who-to-call page: the same numbers, each with its source and the date checked, and the standard disclosure line; offered as a download like the tour checklist. 2. A short page for professionals: what the guide is, the two printables, the disclosure. 3. Follow-up drafts that offer the sheet, through the operator and within his limits. 4. Measure replies, downloads and tagged visitors.",
+    "why": "30 Nov 2026 (corrected 00:35Z; each item re-read in the records). By the scoreboard 11 referral emails sent since 18 Nov (the operator's action log holds 13 completed email actions, one of them to a local publication), 0 replies from an organization, 0 placements (ops/cloud.json scoreboard.totals and outside_links). By the records the emails asked organizations to list the guide and linked its home page (ops/state.json outreach.tags; ops/cloud.json outside_links.method); nothing in the records shows an offer of something an office can hand to a family. On 25 Nov the operator held the one allowed follow-up: \"no new content since 18 Nov that would add something useful (a bare reminder would be spam); revisit when a new verified resource ships\" (ops/state.json, P-OUT-FOLLOWUP). The who-to-call page (pull request #106, not yet live when this was written) is the content for such a sheet. The owner on 29 Nov: \"how about other stuff that focuses on getting us tours\". Supervisor's judgment, NOT evidence: an office passes on a printed sheet of local numbers more readily than it adds a link. The kill rule tests it.",
+    "plan": "1. A one-page printable of the who-to-call page: the same numbers, each with its source and the date checked, and the standard disclosure line; offered the way the tour checklist is offered. 2. A short page for professionals: what the guide is, the two printables, the disclosure. 3. Follow-up drafts that offer the sheet, through the operator and within his limits. 4. Measure replies, downloads and tagged visitors.",
     "next_step": "Build the one-page printable from the who-to-call page as a review pull request against main (a download file, not a new page). Then the page for professionals on a day with a free page slot. Then follow-up drafts that offer the sheet, at the operator's limit.",
     "kill_when": "By 31 Dec 2026: 20 offers of the sheet made and no reply, no placement and no tagged visitor.",
     "id": "PJ08",
@@ -14309,13 +14309,14 @@
     "stage": "investigate",
     "added_utc": "2026-11-30T00:18Z",
     "added_by": "supervisor",
-    "log": []
+    "log": [],
+    "updated_utc": "2026-11-30T00:35Z"
    },
    {
     "name": "A care-cost calculator families share",
     "goal": "A tool on the site that a family uses and passes on: what care is likely to cost them over the next years, from public survey figures, with the tour checklist and the disclosed tour request beside the result.",
     "metric": "Genuine visitors, checklist opens and tour-form views from posts that use the calculator as their hook; outside pages that link to it.",
-    "why": "29 Nov 2026: Facebook groups are the only channel with visitors (21 of 33 genuine visitors in 7 days, ops/cloud.json scoreboard), and the operator may not post the same text twice within 7 days, so every week needs a new hook. A cost article as hook drew 0 visitors on 18 Nov against 2 for the checklist (experiment E1 in ops/state.json): an article did not pull; a tool that gives the family its own number is a different offer. The one local query in the 25 Nov Search Console read is 'assisted living cost evanston il' (5 impressions). The owner on 29 Nov: \"how about other stuff that focuses on getting us tours\".",
+    "why": "30 Nov 2026 (corrected 00:35Z; each item re-read in the records). Facebook groups are the only channel with visitors: 21 of 33 genuine visitors in the 7 Chicago days 23-29 Nov (ops/cloud.json scoreboard.daily). The operator may not post the same text twice within 7 days, so every week needs a new hook. Whether a cost hook pulls is NOT known: experiment E1 (cost-guide hook, Wilmette, 18 Nov) has no recorded result; its link tag was malformed on 7 of 9 landings (ops/cloud.json opportunities, OP1-wil-link-tag) and the operator was stopped from 19 Nov 16:22Z to 21 Nov 02:25Z, across both measuring times. The only query in the 25 Nov Search Console read that names a town is 'assisted living cost evanston il' (5 impressions, position 78). The owner on 29 Nov: \"how about other stuff that focuses on getting us tours\". Supervisor's judgment, NOT evidence: a tool that gives a family its own number is a stronger offer in a post than an article. The kill rule tests it; the first post with it must carry a clean tag so that it can be measured.",
     "plan": "1. One page with a calculator: kind of care, number of years, yearly increase; the result from the survey medians for the Chicago area that the cost guide already cites, with source and date. It says plainly that it is an estimate and shows no community's own prices. Nothing the visitor enters is stored or sent. 2. One Facebook post text that uses it as the hook, for the operator. 3. Measure by tag.",
     "next_step": "Write the specification from the figures the live cost guide already cites (source and date for each), then build the calculator as one new page on a day with a free page slot, as a review pull request, with the readers and gates of any page.",
     "kill_when": "By 15 Jan 2027: three posts with the calculator as hook and fewer than 10 genuine visitors from them in total.",
@@ -14324,7 +14325,8 @@
     "stage": "investigate",
     "added_utc": "2026-11-30T00:18Z",
     "added_by": "supervisor",
-    "log": []
+    "log": [],
+    "updated_utc": "2026-11-30T00:35Z"
    }
   ],
   "projects_about": "Since 2026-11-28T00:07Z, on Joseph's words of 27 Nov 2026 18:05 Chicago: \"Treat growth opportunities as projects worth developing, not checkboxes to complete.\" \"Stop optimizing for finishing the queue and start optimizing for growing the business.\" Projects are the main work; frontier questions feed new projects.",
