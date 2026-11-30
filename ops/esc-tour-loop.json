@@ -291,22 +291,22 @@
    "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
   },
   {
-   "id": "ACQ-303",
-   "task": "Review rehab-hospital-or-nursing-home-rehab-medicare under the review rules",
+   "id": "ACQ-305",
+   "task": "Verify the corrections to rehab-hospital-or-nursing-home-rehab-medicare",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:rehab-hospital-or-nursing-home-rehab-medicare",
+   "key": "verify:rehab-hospital-or-nursing-home-rehab-medicare:c997417",
    "priority": 1,
-   "evidence": "build commit drafts ff1259b (ACQ-302)",
+   "evidence": "drafts c997417 (ACQ-304)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "impact": 3,
    "confidence": 4,
-   "effort": 2,
+   "effort": 1,
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/rehab-hospital-or-nursing-home-rehab-medicare.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-11-30T06:19Z"
+   "found_utc": "2026-11-30T06:23Z"
   }
  ],
  "completed": [
@@ -8512,6 +8512,56 @@
    "verdicts": "checks: build 55 URLs; test.js 669/669; check-guides 3324/0; citations 149 resolve; mobile-nav skipped (websockets); quotecheck 13/13 found",
    "done_utc": "2026-11-30T06:19Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-303",
+   "task": "Review rehab-hospital-or-nursing-home-rehab-medicare under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:rehab-hospital-or-nursing-home-rehab-medicare",
+   "priority": 1,
+   "evidence": "build commit drafts ff1259b (ACQ-302)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/rehab-hospital-or-nursing-home-rehab-medicare.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-11-30T06:19Z",
+   "result": "Independent reader (agent in cse_014eaiSe7Ws8vgQmthUHLCKE) reviewed rehab-hospital-or-nursing-home-rehab-medicare at drafts ff1259b: quotecheck 13/13 FOUND, 4/4 sources readable and re-fetched, figures match, links on main. Two payer-scope defects (C1 short-answer cost figures and C2 CMS manual criteria are Original Medicare rules given without the payer); four recommended additions (no 3-day stay options, status-change appeal, other SNF conditions, IRF deductible within 60 days). Verdict: publish-ready after corrections. Packet ops/reviews/rehab-hospital-or-nursing-home-rehab-medicare.md.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/rehab-hospital-or-nursing-home-rehab-medicare.md"
+   },
+   "done_utc": "2026-11-30T06:22Z",
+   "minutes": 3
+  },
+  {
+   "id": "ACQ-304",
+   "task": "Apply the review packet's corrections C1-C2 and recommended additions A1-A4 to rehab-hospital-or-nursing-home-rehab-medicare on drafts",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:rehab-hospital-or-nursing-home-rehab-medicare:ff1259b",
+   "priority": 1,
+   "evidence": "ops/reviews/rehab-hospital-or-nursing-home-rehab-medicare.md (reader verdict publish-ready after corrections, 30 Nov 2026)",
+   "expected_tour_acquisition_value": "brings the new guide to publish-ready",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "one Correct commit on drafts under Build's checks; 'Corrections applied' line in the packet; verify task added",
+   "status": "done",
+   "found_utc": "2026-11-30T06:22Z",
+   "result": "Applied the packet to rehab-hospital-or-nursing-home-rehab-medicare on drafts c997417: C1 short-answer costs scoped to Original Medicare with the $1,736 Part A deductible and an ask-the-plan line for Medicare Advantage; C2 manual criteria scoped to Original Medicare (Part A) with the Medicare Advantage caveat; A1 the no-3-day-stay sentence quoted from Medicare.gov; A2 as a link to the live fast appeal guide (covers inpatient changed to observation); A3 the other SNF conditions; A4 the within-60-days deductible quote. Checks: build 55 URLs, test.js 669/669, check-guides 3324/0, citations 149 resolve, mobile-nav skipped (websockets), quotecheck 15/15.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "drafts c997417"
+   },
+   "done_utc": "2026-11-30T06:23Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -8522,7 +8572,7 @@
   "picked": "ACQ-298 done, ACQ-299 done, ACQ-300 done; PJ09 step 2 (PR #115); PJ08 waiting; package second cut fbe3cb4",
   "why": "Worked: care cost calculator built and verified as PR #115, added to package #114 by a second cut; stopped: no-worthwhile-work; resume: 06:43Z planner and asset-gaps"
  },
- "last_verified_action": "ACQ-302 done 2026-11-30T06:19Z: Built /guides/rehab-hospital-or-nursing-home-rehab-medicare/ on drafts (ff1259b): the two kinds of inpatient rehab (IRF and SNF) in Medicare.gov's words; IRF c…",
+ "last_verified_action": "ACQ-304 done 2026-11-30T06:23Z: Applied the packet to rehab-hospital-or-nursing-home-rehab-medicare on drafts c997417: C1 short-answer costs scoped to Original Medicare with the $1,736 Part A…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -9271,12 +9321,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe7Ws8vgQmthUHLCKE",
-   "utc": "2026-11-30T06:19Z",
+   "utc": "2026-11-30T06:23Z",
    "since_utc": "2026-11-30T06:12Z",
-   "productive_min": 5,
+   "productive_min": 9,
    "deliverables": [
     "email_draft:Gmail drafts in threads 1a1f129632e71e43 and 1a1ef7c493e056b4; growth.json ready em-1130w, em-1130x",
-    "guide:drafts ff1259b"
+    "guide:drafts ff1259b",
+    "review_packet:ops/reviews/rehab-hospital-or-nursing-home-rehab-medicare.md",
+    "correction:drafts c997417"
    ]
   },
   "monitor": {
