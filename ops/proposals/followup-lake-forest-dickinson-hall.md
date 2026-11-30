@@ -1,0 +1,22 @@
+# Follow-up proposal: City of Lake Forest, Dickinson Hall (Lake Forest-Lake Bluff Senior Center)
+
+Prepared by the ESCG worker, 30 Nov 2026 (cse_014eaiSfB6D77P4U5AcVa1tP, ACQ-295). For the outreach operator; not sent. A follow-up in the existing thread, not a new contact.
+
+- First email: 18 Nov 2026, to the published senior-resources staff contact, subject "A free tour checklist for families comparing senior living" (one message; no reply, no decline; Gmail checked 30 Nov 2026).
+- Page read 30 Nov 2026: https://cityoflakeforest.com/community/dickinson_hall/ ("Social Services are also available to help older adults maintain their independence and remain in their own homes, including transportation. Medicare guidance, a lending closet and a variety of other support services are available."; a Senior Advocate is listed).
+- What is new since: "Home care or assisted living for a parent in Illinois: what each costs and what pays for it", live (200 on 30 Nov 2026). It fits a social-services team that helps people stay at home and gives Medicare guidance: it sets out what Medicare does not pay for at home and the Illinois medians for each option.
+- Rule: P-OUT-FOLLOWUP, one follow-up per organization after 7+ days, only with something new. Gmail draft on a Chicago day with room under the 2-a-day limit.
+
+Subject: Re: A free tour checklist for families comparing senior living
+
+Hello,
+
+A short follow-up to my note of 18 November. Since your team helps older adults stay in their own homes, this may be useful when a family starts weighing paid help at home against a move. It is a free, sourced comparison for Illinois: median costs of in-home care, adult day and assisted living, what Medicare does not pay for at home, and the state programs for each.
+
+https://evanstonseniorcareguide.com/guides/home-care-or-assisted-living-illinois/?ref=em-1130v
+
+You are welcome to share it with families who ask. This is my only follow-up.
+
+Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+
+Joseph Gonzales

@@ -8283,6 +8283,44 @@
    },
    "done_utc": "2026-11-30T00:37Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-295",
+   "task": "Prepare one follow-up proposal each (ops/proposals/) for the remaining municipal senior-services organizations emailed 18-21 Nov with no reply and no decline (Highland Park Senior Services, Lake Forest Dickinson Hall, Morton Grove Family and Senior Services, Niles Senior Center), each offering one guide published since 23 Nov that fits that organization's own published services; Gmail drafts follow within the operator's 2-a-Chicago-day limit.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "plan",
+   "key": "partnerships:followups-1118-batch2",
+   "evidence": "Gmail in:sent 18-22 Nov 2026 read 30 Nov 2026: 11 one-message threads, the four municipal ones without a follow-up proposal (ACQ-292 covered three others; em-1128c the City of Evanston). state.json P-OUT-FOLLOWUP: one follow-up per organization after 7+ days with something new. Supervisor addendum TOURS FIRST (2), 29 Nov 2026.",
+   "expected_tour_acquisition_value": "a share or listing by a North Shore municipal senior-services office reaches decision-stage families near Evanston; referral channel still at 0",
+   "impact": 2,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "a proposal file per organization whose own page could be read today, each under 150 words with the standard disclosure and a live tagged landing URL; orgs skipped named with why",
+   "score": 4.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-11-30T01:26Z",
+   "result": "Three follow-up proposals written to ops/proposals/ for municipal senior-services offices emailed 18 Nov 2026 with one-message threads, no reply and no decline (Gmail in:sent 18-22 Nov read 30 Nov 2026): Highland Park Division of Senior Services and Lake Forest Dickinson Hall get the home care or assisted living costs comparison (fits Highland Park's stated housing focus and Dickinson Hall's stay-at-home social services and Medicare guidance), Morton Grove Family and Senior Services gets the holiday-visit first-week plan (names AgeOptions for suburban Cook County; send before mid-December). Each org page read 30 Nov 2026 and quoted in its file; tagged landing URLs em-1130u/v/w returned 200; bodies 84-91 words plus the standard disclosure. Skipped: Niles Senior Center (E-1120-01): its own page could not be read today (the vniles.com path that search gives returns police content), so nothing was tailored. No Gmail drafts: the 2-a-Chicago-day limit was used on 29 Nov.",
+   "verdicts": {
+    "highland-park": "ACT (proposal)",
+    "lake-forest": "ACT (proposal)",
+    "morton-grove": "ACT (proposal)",
+    "niles": "WATCH: page unreadable 30 Nov"
+   },
+   "sources": [
+    "https://www.cityhpil.com/seniorcenter",
+    "https://cityoflakeforest.com/community/dickinson_hall/",
+    "https://www.mortongroveil.org/family-and-senior-services/"
+   ],
+   "lesson": "Municipal follow-ups fit best when the offered guide matches the office's own stated focus (housing, staying at home), not the season alone.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/followup-highland-park-senior-services.md, followup-lake-forest-dickinson-hall.md, followup-morton-grove-family-senior-services.md"
+   },
+   "done_utc": "2026-11-30T01:27Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -8293,7 +8331,7 @@
   "picked": "-",
   "why": "Worked: Make idle start 4 min after the last close, TOURS FIRST rechecked, nothing qualifies; stopped: no-worthwhile-work; resume: monitor 04:47Z, package cut 05:00Z"
  },
- "last_verified_action": "ACQ-294 done 2026-11-30T00:37Z: Fresh-context reader checked a668f23 on PR #112: the three re-attributed rows (Senior Services, APS, Ombudsman) now cite pages that carry their wording, same s…",
+ "last_verified_action": "ACQ-295 done 2026-11-30T01:27Z: Three follow-up proposals written to ops/proposals/ for municipal senior-services offices emailed 18 Nov 2026 with one-message threads, no reply and no decline…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -9041,14 +9079,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfB6D77P4U5AcVa1tP",
-   "utc": "2026-11-30T01:24Z",
+   "utc": "2026-11-30T01:27Z",
    "since_utc": "2026-11-30T01:12Z",
    "productive_min": 13,
    "deliverables": [
     "project:PJ11 investigate",
     "project:PJ10 investigate",
     "project:PJ10 investigate",
-    "discovery:channels no project"
+    "discovery:channels no project",
+    "email_draft:ops/proposals/followup-highland-park-senior-services.md, followup-lake-forest-dickinson-hall.md, followup-m…"
    ]
   },
   "monitor": {
