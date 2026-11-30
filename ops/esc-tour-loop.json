@@ -289,6 +289,21 @@
    "found_utc": "2026-11-29T16:50Z",
    "not_before_utc": "2026-12-12T15:00Z",
    "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
+  },
+  {
+   "id": "ACQ-298",
+   "task": "Review senior-care-cost-calculator under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:senior-care-cost-calculator",
+   "priority": 1,
+   "evidence": "build commit ba3c654 on branch claude/care-cost-calculator (project PJ09, cse_014eaiSbpGEwmv1cHqCCxptd)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/senior-care-cost-calculator.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-11-30T05:51Z"
   }
  ],
  "completed": [
@@ -9128,9 +9143,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbpGEwmv1cHqCCxptd",
-   "utc": "2026-11-30T05:42Z",
+   "utc": "2026-11-30T05:52Z",
    "since_utc": "2026-11-30T05:42Z",
-   "productive_min": 1
+   "productive_min": 1,
+   "deliverables": [
+    "project:PJ08 build"
+   ]
   },
   "monitor": {
    "last_utc": "2026-11-30T04:29Z"
@@ -14679,10 +14697,10 @@
     "metric": "Replies and placements after an offer of the sheet; downloads of the sheet; genuine visitors and tour-form views with a referrer tag.",
     "why": "30 Nov 2026 (corrected 00:24Z; each item re-read in the records). By the scoreboard 11 referral emails sent since 18 Nov (the operator's action log holds 13 completed email actions, one of them to a local publication), 0 replies from an organization, 0 placements (ops/cloud.json scoreboard.totals and outside_links). By the records the emails asked organizations to list the guide and linked its home page (ops/state.json outreach.tags; ops/cloud.json outside_links.method); nothing in the records shows an offer of something an office can hand to a family. On 25 Nov the operator held the one allowed follow-up: \"no new content since 18 Nov that would add something useful (a bare reminder would be spam); revisit when a new verified resource ships\" (ops/state.json, P-OUT-FOLLOWUP). The who-to-call page (pull request #106, not yet live when this was written) is the content for such a sheet. The owner on 29 Nov: \"how about other stuff that focuses on getting us tours\". Supervisor's judgment, NOT evidence: an office passes on a printed sheet of local numbers more readily than it adds a link. The kill rule tests it.",
     "plan": "1. A one-page printable of the who-to-call page: the same numbers, each with its source and the date checked, and the standard disclosure line; offered the way the tour checklist is offered. 2. A short page for professionals: what the guide is, the two printables, the disclosure. 3. Follow-up drafts that offer the sheet, through the operator and within his limits. 4. Measure replies, downloads and tagged visitors.",
-    "next_step": "Step 2 now: the short page for professionals (what the guide is, the two printables, the disclosure) built on drafts on a day with a free page slot (at most 2 new pages a Chicago day). Step 3 once #112 is live (the sheet link must resolve): one follow-up draft per organization emailed 7+ days ago offering the sheet, for the operator, within 2 Gmail drafts a day. Measure requests for /downloads/evanston-who-to-call.pdf and ?ref=sheet-wtc visits.",
+    "next_step": "Build the professionals page (step 2) on the first Chicago day with a free page slot once #106 and #112 are live on main; then step 3, one follow-up draft per organization emailed 7+ days ago offering the sheet, within 2 Gmail drafts a day.",
     "kill_when": "By 31 Dec 2026: 20 offers of the sheet made and no reply, no placement and no tagged visitor.",
     "id": "PJ08",
-    "status": "active",
+    "status": "waiting",
     "stage": "build",
     "added_utc": "2026-11-30T00:18Z",
     "added_by": "supervisor",
@@ -14692,10 +14710,16 @@
       "run": "cse_014eaiSbwnAhTex9F4wbvQ1d",
       "result": "Step 1 built: review PR #112 (branch claude/who-to-call-sheet, commit 4c86e8e, cut from #106's branch so it includes the who-to-call guide). It adds _dist/downloads/evanston-who-to-call.pdf, a one-page US Letter printable: City Senior Services 847-866-2919, Senior HelpLine 1-800-252-8966 (hours, 711), Levy Senior Center 847-448-8250, 911, APS hotline 1-866-800-1409, IDPH nursing home complaint 1-800-252-4343, HFS SLP complaint 1-844-528-8444, Evanston LTC ombudsman 847-448-8696, and the Community Care Program route; each number re-read on the office's own page on 30 Nov 2026 (cityofevanston.org Senior Resources, Levy Senior Center, Ombudsman Unit; ilaging.illinois.gov HelpLine, APS, Report Abuse, CCP), numbered source list, the tour checklist's disclosure and its tour line word for word (no new Westminster Place wording), guide link tagged ?ref=sheet-wtc. The guide offers it with the checklist's dl-link markup. Generator tools/who_to_call_sheet.mjs; test tools/test_who_to_call_pdf.py (every sheet number is on the guide page and vice versa, tel links, sources are the guide's citations, disclosure, untagged tour link). One check-guides.js assertion re-pinned (sets aside this block on this page only) plus three new checks; listed under Tests changed. All suites pass (check-mobile-nav.py not run here: websockets missing). Independent reader check queued as ACQ-293 and started as an agent in this session.",
       "stage": "build"
+     },
+     {
+      "utc": "2026-11-30T05:52Z",
+      "run": "cse_014eaiSbpGEwmv1cHqCCxptd",
+      "result": "Step 2 deferred, checked 30 Nov 2026 (no page built). The page for professionals offers the two printables and the who-to-call guide; the who-to-call sheet and guide exist only on review PRs #112 and #106 (both open, GitHub API read 30 Nov), which are OUT of package #114 because #105 and #110 change the same related-guide line on the nursing home rights guide (controller/package/out). ROUTINE.md allows links only to guides live on main, so a page built now would link to pages that do not exist on main or drafts. Today's one worker page slot (30 Nov Chicago; DEMAND.md lists one open topic for the 6 AM routine) went to PJ09's calculator, which depends on nothing unpublished. Next: build the professionals page on the first Chicago day with a free page slot after #106 and #112 are live (main build-guides.py has evanston-who-to-call and /downloads/evanston-who-to-call.pdf answers 200); then step 3 as planned.",
+      "stage": "build"
      }
     ],
-    "updated_utc": "2026-11-30T00:33Z",
-    "not_before_utc": "2026-11-30T06:00Z",
+    "updated_utc": "2026-11-30T05:52Z",
+    "not_before_utc": "2026-12-01T06:00Z",
     "priority": 2
    },
    {
