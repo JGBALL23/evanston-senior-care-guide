@@ -1,0 +1,22 @@
+# Follow-up proposal: North Shore Senior Center (Northfield), caregiver support
+
+Prepared by the ESCG worker, 30 Nov 2026 (cse_014eaiSegxHdk2mmAwtCTgLN, ACQ-292). For the outreach operator; not sent. A follow-up in the existing thread, not a new contact.
+
+- First email: 18 Nov 2026, published general address, subject "Free tour checklist for North Shore families comparing senior living" (Gmail thread of one message; no reply, no auto-reply, no decline; checked 30 Nov 2026).
+- Page read 30 Nov 2026: https://www.nssc.org/ ("Caregiver Support: Learn about our support groups, workshops, counseling, and respite services."; "Supportive programs for people living with dementia and their family caregivers."). NSSC also lists its own GUIDE Program, so the Medicare GUIDE explainer is NOT offered here.
+- What is new since: the holiday-visit guide, live since 28 Nov 2026 (200 on 30 Nov 2026), timely for the weeks after Thanksgiving.
+- Rule: P-OUT-FOLLOWUP, one follow-up per organization after 7+ days, only with something new. This is the only one for this organization. Gmail draft: make it in the 18 Nov thread on a Chicago day with room under the 2-a-day limit.
+
+Subject: Re: Free tour checklist for North Shore families comparing senior living
+
+Hello North Shore Senior Center team,
+
+A short follow-up to my note of 18 November. After Thanksgiving, many adult children call because they noticed changes in a parent during the visit. I wrote a free, sourced first-week plan for Illinois families: what to write down, the yearly Medicare Wellness visit and its memory check, and the Illinois Senior HelpLine as the first call. It names no community and asks nothing of the family.
+
+https://evanstonseniorcareguide.com/guides/noticed-changes-in-parent-holiday-visit/?ref=em-1130x
+
+If it is useful to your caregiver support families, you're welcome to share it. This is my only follow-up.
+
+Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+
+Joseph Gonzales

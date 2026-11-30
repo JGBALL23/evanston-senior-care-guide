@@ -8210,6 +8210,33 @@
    },
    "done_utc": "2026-11-29T21:48Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-292",
+   "task": "Prepare one follow-up proposal each (ops/proposals/) for three organizations emailed on 18 Nov with no reply and no decline (North Shore Senior Center caregiver program, Family Service of Glencoe, North Shore Village network), each offering one guide published since 23 Nov that fits that organization's own published program; Gmail drafts follow on or after 30 Nov 06:00Z within the operator's 2-a-day limit.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "plan",
+   "key": "partnerships:followups-1118-batch1",
+   "evidence": "Gmail in:sent 18-21 Nov 2026: 11 single-message threads, 0 replies, 1 auto-reply (read 30 Nov 2026); state.json P-OUT-FOLLOWUP allows one follow-up per organization after 7+ days when a new page adds something; main log: 20+ guides published 23-29 Nov 2026 (holiday-visit, Medicare GUIDE dementia programme, home care or assisted living, refuses-to-move). Supervisor addendum TOURS FIRST (2), 29 Nov 2026.",
+   "expected_tour_acquisition_value": "a listing or share by a North Shore senior-services organization puts the guides in front of decision-stage families near Evanston; the measured referral channel is still at 0",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "three proposal files in ops/proposals/ each with duplicate check, the org page read today, a live landing URL with its em- tag returning 200, under 150 words with the standard disclosure; growth.json log line",
+   "score": 3.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-11-30T00:15Z",
+   "result": "Three follow-up proposals written to ops/proposals/ for organizations emailed 18 Nov 2026 with no reply or decline (Gmail sent/inbox checked 30 Nov 2026; Northwestern's message was an auto-reply and it is not included). Each is tailored to the org's own page read 30 Nov 2026 and offers one guide published since: North Shore Senior Center caregiver support -> holiday-visit first-week plan (NSSC runs its own GUIDE program, so the GUIDE explainer was not offered); Family Service of Glencoe dementia support -> Medicare GUIDE explainer; North Shore Village -> home care or assisted living costs. Landing pages returned 200 on 30 Nov 2026; bodies 111-126 words with the standard disclosure; tags em-1130x/y/z. Gmail drafts not made: the 2-a-Chicago-day limit was used on 29 Nov (em-1129a, em-1129b) and 5 drafts already wait for the operator.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/followup-north-shore-senior-center.md, followup-family-service-of-glencoe.md, followup-north-shore-village.md"
+   },
+   "lesson": "Check an org's own program list before offering a guide: NSSC is itself a GUIDE participant.",
+   "done_utc": "2026-11-30T00:16Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -8220,7 +8247,7 @@
   "picked": "none",
   "why": "Worked: Make idle start, TOURS FIRST checked, nothing qualifies; stopped: no-worthwhile-work; resume: sweep channel-yield 30 Nov 00:20Z, new Search Console read, or 30 Nov Chicago page allowance"
  },
- "last_verified_action": "ACQ-291 done 2026-11-29T21:48Z: Read 29 Nov 2026: EPL bibliocommons events (search 'caregiver': only the Alzheimer's Assoc. dementia caregiver support group, 15 Dec 2026, Main Library); the J…",
+ "last_verified_action": "ACQ-292 done 2026-11-30T00:16Z: Three follow-up proposals written to ops/proposals/ for organizations emailed 18 Nov 2026 with no reply or decline (Gmail sent/inbox checked 30 Nov 2026; North…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -8968,11 +8995,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSegxHdk2mmAwtCTgLN",
-   "utc": "2026-11-30T00:13Z",
+   "utc": "2026-11-30T00:16Z",
    "since_utc": "2026-11-30T00:12Z",
-   "productive_min": 1,
+   "productive_min": 2,
    "deliverables": [
-    "project:PJ03 execute"
+    "project:PJ03 execute",
+    "email_draft:ops/proposals/followup-north-shore-senior-center.md, followup-family-service-of-glencoe.md, followup-north-…"
    ]
   },
   "monitor": {
