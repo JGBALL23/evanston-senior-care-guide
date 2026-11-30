@@ -289,21 +289,6 @@
    "found_utc": "2026-11-29T16:50Z",
    "not_before_utc": "2026-12-12T15:00Z",
    "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
-  },
-  {
-   "id": "ACQ-300",
-   "task": "Verify the corrections to senior-care-cost-calculator",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:senior-care-cost-calculator:2315bf9",
-   "priority": 1,
-   "evidence": "correction commit 2315bf9 on claude/care-cost-calculator per ops/reviews/senior-care-cost-calculator.md",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-11-30T05:59Z"
   }
  ],
  "completed": [
@@ -8427,6 +8412,28 @@
    },
    "done_utc": "2026-11-30T05:59Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-300",
+   "task": "Verify the corrections to senior-care-cost-calculator",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:senior-care-cost-calculator:2315bf9",
+   "priority": 1,
+   "evidence": "correction commit 2315bf9 on claude/care-cost-calculator per ops/reviews/senior-care-cost-calculator.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-11-30T05:59Z",
+   "result": "Reader check of 2315bf9 (agent in this session): the short answer now names the payer per kind of care exactly as the CareScout methodology does, and the page no longer carries the quoted 'spend-down' card; quotecheck 0 quotations, 0 short terms; 2 claims scope-checked, 0 defects. Corrections verified. Packet ops/reviews/senior-care-cost-calculator.md now: publish-ready after corrections, Corrections verified. Page is review PR #115 against main.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/senior-care-cost-calculator.md"
+   },
+   "done_utc": "2026-11-30T06:00Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -8437,7 +8444,7 @@
   "picked": "ACQ-296 done (fix-pr:113), ACQ-297 done (package:20261130)",
   "why": "Worked: monitor (1 new Facebook visitor from Lake Forest, checklist opened, 0 tour requests), fixed #113, cut package #114; stopped: no-worthwhile-work; resume: project step 06:00Z"
  },
- "last_verified_action": "ACQ-299 done 2026-11-30T05:59Z: Reader check of 08eb9ac (agent in this session): corrections C2 and C3 and the four new basis lines hold; reopened two items: the short answer's new sentence p…",
+ "last_verified_action": "ACQ-300 done 2026-11-30T06:00Z: Reader check of 2315bf9 (agent in this session): the short answer now names the payer per kind of care exactly as the CareScout methodology does, and the page …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -9186,18 +9193,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbpGEwmv1cHqCCxptd",
-   "utc": "2026-11-30T05:59Z",
+   "utc": "2026-11-30T06:00Z",
    "since_utc": "2026-11-30T05:42Z",
-   "productive_min": 4,
+   "productive_min": 6,
    "deliverables": [
     "project:PJ08 build",
     "review_packet:ops/reviews/senior-care-cost-calculator.md",
-    "verification:ops/reviews/senior-care-cost-calculator.md"
-   ],
-   "current": {
-    "what": "ACQ-300",
-    "since_utc": "2026-11-30T05:59Z"
-   }
+    "verification:ops/reviews/senior-care-cost-calculator.md",
+    "verification:ops/reviews/senior-care-cost-calculator.md",
+    "project:PJ09 build"
+   ]
   },
   "monitor": {
    "last_utc": "2026-11-30T04:29Z"
@@ -12802,9 +12807,10 @@
     "open_prs": [
      105,
      106,
-     109
+     109,
+     115
     ],
-    "owner_open": 4,
+    "owner_open": 5,
     "cooldown_until_utc": "2026-11-30T06:43Z",
     "last_planned_utc": "2026-11-29T18:43Z",
     "last_plan_result": "Read 29 Nov 2026: Google autocomplete for 'reverse mortgage assisted living', 'when is it time for assisted living', 'moving parent to senior living', 'assisted living assessment', 'assisted living vs memory care', 'continuing care retirement community illinois', 'senior apartments evanston', 'inde…",
@@ -14777,10 +14783,10 @@
     "metric": "Genuine visitors, checklist opens and tour-form views from posts that use the calculator as their hook; outside pages that link to it.",
     "why": "30 Nov 2026 (corrected 00:24Z; each item re-read in the records). Facebook groups are the only channel with visitors: 21 of 33 genuine visitors in the 7 Chicago days 23-29 Nov (ops/cloud.json scoreboard.daily). The operator may not post the same text twice within 7 days, so every week needs a new hook. Whether a cost hook pulls is NOT known: experiment E1 (cost-guide hook, Wilmette, 18 Nov) has no recorded result; its link tag was malformed on 7 of 9 landings (ops/cloud.json opportunities, OP1-wil-link-tag) and the operator was stopped from 19 Nov 16:22Z to 21 Nov 02:25Z, across both measuring times. The only query in the 25 Nov Search Console read that names a town is 'assisted living cost evanston il' (5 impressions, position 78). The owner on 29 Nov: \"how about other stuff that focuses on getting us tours\". Supervisor's judgment, NOT evidence: a tool that gives a family its own number is a stronger offer in a post than an article. The kill rule tests it; the first post with it must carry a clean tag so that it can be measured.",
     "plan": "1. One page with a calculator: kind of care, number of years, yearly increase; the result from the survey medians for the Chicago area that the cost guide already cites, with source and date. It says plainly that it is an estimate and shows no community's own prices. Nothing the visitor enters is stored or sent. 2. One Facebook post text that uses it as the hook, for the operator. 3. Measure by tag.",
-    "next_step": "Build the calculator page from research/care-cost-calculator.md as a review pull request against main on the next Chicago day with a free new-page slot (at most 2 new pages a Chicago day including the 6 AM routine's), adding the in-home and adult day figures to F with a dated comment; independent reader on the page; then one Facebook post text with a clean ?ref= tag for the operator after it is live.",
+    "next_step": "After #115 is live: write one Facebook post text for the operator that uses the calculator as its hook, with a clean ?ref= tag (fb-<group>-<MMDD>-calc), for the next calendar slot whose group has not seen a cost hook; then measure genuine visitors, checklist opens and tour-form views from that tag at +24h/+48h.",
     "kill_when": "By 15 Jan 2027: three posts with the calculator as hook and fewer than 10 genuine visitors from them in total.",
     "id": "PJ09",
-    "status": "active",
+    "status": "waiting",
     "stage": "build",
     "added_utc": "2026-11-30T00:18Z",
     "added_by": "supervisor",
@@ -14790,10 +14796,16 @@
       "run": "cse_014eaiSbwnAhTex9F4wbvQ1d",
       "result": "Step 1 done: specification at research/care-cost-calculator.md on drafts (commit 8f8dac6). Read 30 Nov 2026: the live cost guide (main) and both CareScout 2025 Cost of Care Survey PDFs it cites (state tables 298701; methodology). Findings: (1) the cited source has no Chicago-area or Evanston figure (state tables only; the guide already says so), so the calculator uses Illinois statewide medians and says they are not Evanston figures; this corrects the project plan's \"Chicago area\" premise. (2) Illinois figures: assisted living $6,219/mo ($74,628/yr), nursing home semi-private $8,304, private $9,216 (all three already in F), in-home non-medical caregiver $82,368/yr at 44 h/week ($36/h), adult day $23,725/yr at 5 days/week ($91/day); private-duty nurse left out (1 h/week basis). (3) The survey publishes no rate of increase, so the yearly increase is the family's own entry, default 0%, with the guide's 'ask what the rate rose by' advice. Spec: one page /guides/care-cost-calculator/ via build-guides.py with its own /calc.js (no inline script, no network request, nothing stored or sent), inputs care type, years 1-10, hours or days, own increase; result first-year and total, source line; TOUR_CHECKLIST and TOUR_ASK beside it; no community prices; tests pin figures to F and a worked example (AL 3 yrs 0% = $223,884; 3% = $230,668).",
       "stage": "build"
+     },
+     {
+      "utc": "2026-11-30T06:00Z",
+      "run": "cse_014eaiSbpGEwmv1cHqCCxptd",
+      "result": "Step 2 done: review PR #115 (branch claude/care-cost-calculator, head 2315bf9), opened 30 Nov 06:00Z (30 Nov Chicago page slot; first commit made 05:51Z, 23:51 on 29 Nov Chicago, noted in the PR). New page /guides/senior-care-cost-calculator/ via build-guides.py with its own /calc.js (arithmetic only; no request, nothing stored). Figures re-read 30 Nov 2026 from the CareScout 2025 state tables PDF and the methodology PDF: IL yearly $74,628 assisted living, $99,645 / $110,595 nursing home (daily rate x 365 per methodology), $82,368 home care (44 h x 52 wk, $36/h), $23,725 adult day (5 d x 52 wk, $91/d); added to F with a dated comment. Payer scope stated per kind of care (methodology: private pay for assisted living; private pay or community subsidy for adult day; no payer named for nursing homes and home care). Static figures for no-JS readers; checklist block and existing tour-ask line beside the result. Tests: new tools/test_cost_calculator.mjs (33 checks, worked examples $223,884 and $230,668); check-guides.js CL_SLUGS re-pinned (Tests changed). All suites pass (check-mobile-nav not run here). Independent readers in this session: review (publish-ready after corrections, 3 corrections), check of 08eb9ac (reopened 2), check of 2315bf9: Corrections verified. Browser check at 390px clean.",
+      "stage": "build"
      }
     ],
-    "updated_utc": "2026-11-30T00:34Z",
-    "not_before_utc": "2026-11-30T06:00Z",
+    "updated_utc": "2026-11-30T06:00Z",
+    "not_before_utc": "2026-12-01T15:00Z",
     "priority": 3
    },
    {

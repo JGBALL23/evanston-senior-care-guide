@@ -71,3 +71,17 @@ Reopened: the short answer's new sentence calls all five figures medians of priv
 Reader: agent in cse_014eaiSbpGEwmv1cHqCCxptd
 
 Corrections applied: claude/care-cost-calculator 2315bf9, 2026-11-30, cse_014eaiSbpGEwmv1cHqCCxptd (short answer: the reader check's corrected sentence word for word; C1: the page's related list names illinois-supportive-living-program instead of illinois-medicaid-long-term-care, so the quoted card term no longer appears on this page; the live guide's own card is unchanged).
+
+## Reader check 2026-11-30 (2)
+
+Commit 2315bf9, branch claude/care-cost-calculator, read in /tmp/reader-senior-care-cost-calculator-v2. Checker rerun: 0 quotations, 0 short terms, 2 cited pages, 0 unreadable. Both CareScout PDFs fetched again today; Illinois rows unchanged ($74,628/$6,219; $99,645/$8,304/$273; $110,595/$9,216/$303; $82,368/$36; $23,725/$91). "spend-down" no longer appears anywhere on the page.
+
+- Short answer: "These are statewide medians, not Evanston prices and not any community’s quote: for assisted living, of the private pay rates the survey collected; for adult day care, of private pay or community subsidy rates, not government-subsidized rates; for nursing homes and care at home, the survey’s methodology does not say which payer’s rates it collected." Source, S2 "Assisted Living Communities (ALC)": “Surveyors collected the monthly private pay rates as they ranged from basic care to more substantial care for a one-bedroom unit in an assisted living communities.”; S2 "Adult Day Health Care (ADC)": “This survey captures the full private pay rates or, where applicable, the community subsidy rates. This survey does not capture the government subsidy rates.”; S2 "Nursing Homes (NH)": “Surveyors collected the daily rates for private rooms (single occupancy) and semi-private rooms (double occupancy) in nursing facilities.” (no payer named); S2 "Non-Medical Caregiver and Private Duty Nurse (Home Care)": “Surveyors polled home health care providers, resulting in 6,014 completed surveys.” (no payer named). Same scope: each payer statement now matches its kind of care; the "does not say" sentence is true of S2 as it reads today. Statewide (Illinois) and 2025 survey scope unchanged and correct.
+- Related guides: third card /guides/illinois-medicaid-long-term-care/ replaced by /guides/illinois-supportive-living-program/ with card "Illinois Supportive Living Program, explained — How Illinois Medicaid pays for assisted-living-style care, and the two separate charges a resident should expect." Source: the linked guide on main (exists, _dist/guides/illinois-supportive-living-program/index.html), "Short answer": “The Supportive Living Program is how Illinois Medicaid pays for assisted-living-style care.” and heading “Expect two charges, not one” (room and board; group care credit). Card text identical to main's build-guides.py. Same scope (Illinois Medicaid, Supportive Living facilities); no quotation marks; link valid against main. Correction 1 closed by removal of the quoted term from this page.
+
+Quotations checked: 0. Claims scope-checked: 2. Scope defects: 0. Corrections required: 0.
+Corrections verified
+
+Reader: agent in cse_014eaiSbpGEwmv1cHqCCxptd
+
+Corrections verified: 2026-11-30, agent in cse_014eaiSbpGEwmv1cHqCCxptd (reader check of 2315bf9; head of PR #115).
