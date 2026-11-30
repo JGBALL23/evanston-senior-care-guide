@@ -289,22 +289,6 @@
    "found_utc": "2026-11-29T16:50Z",
    "not_before_utc": "2026-12-12T15:00Z",
    "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
-  },
-  {
-   "id": "ACQ-294",
-   "task": "Verify the corrections to the who-to-call printable (PR #112, commit a668f23)",
-   "workstream": "partnerships",
-   "lane": "partnerships",
-   "source": "followup",
-   "key": "verify-live:evanston-who-to-call:a668f23",
-   "priority": 1,
-   "evidence": "PR #112 commit a668f23, per Reader check 2026-11-30 in ops/reviews/evanston-who-to-call.md",
-   "expected_tour_acquisition_value": "quality gate before the sheet is offered to referrers",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "project": "PJ08",
-   "status": "ready",
-   "found_utc": "2026-11-30T00:35Z"
   }
  ],
  "completed": [
@@ -8276,6 +8260,29 @@
    },
    "lesson": "Cite the page that carries the wording of a row's note, not only the page that carries its number.",
    "done_utc": "2026-11-30T00:35Z"
+  },
+  {
+   "id": "ACQ-294",
+   "task": "Verify the corrections to the who-to-call printable (PR #112, commit a668f23)",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "followup",
+   "key": "verify-live:evanston-who-to-call:a668f23",
+   "priority": 1,
+   "evidence": "PR #112 commit a668f23, per Reader check 2026-11-30 in ops/reviews/evanston-who-to-call.md",
+   "expected_tour_acquisition_value": "quality gate before the sheet is offered to referrers",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "project": "PJ08",
+   "status": "done",
+   "found_utc": "2026-11-30T00:35Z",
+   "result": "Fresh-context reader checked a668f23 on PR #112: the three re-attributed rows (Senior Services, APS, Ombudsman) now cite pages that carry their wording, same scope; 'nursing home outside Evanston' matches the source; all eight source pages load today. Corrections verified. PR #112 is ready for the package together with #106 (its branch includes it). Open recommended addition (ombudsman covers long-term care facilities generally) left for a later Improve.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/evanston-who-to-call.md; PR #112 a668f23"
+   },
+   "done_utc": "2026-11-30T00:37Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -8286,7 +8293,7 @@
   "picked": "ACQ-292 done; angle channel-yield swept; PJ03 two steps",
   "why": "Worked: Rogers Park 30 Nov and Evanston/Skokie 2 Dec post texts ready for the operator, 3 referrer follow-up proposals; stopped: no-worthwhile-work; resume: monitor 04:47Z and package cut 05:00Z"
  },
- "last_verified_action": "ACQ-293 done 2026-11-30T00:35Z: Reader agent (fresh context) checked commit 4c86e8e: all eight numbers, both sets of hours and every scope match the sources today; no scope defects; footer id…",
+ "last_verified_action": "ACQ-294 done 2026-11-30T00:37Z: Fresh-context reader checked a668f23 on PR #112: the three re-attributed rows (Senior Services, APS, Ombudsman) now cite pages that carry their wording, same s…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -9034,12 +9041,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbwnAhTex9F4wbvQ1d",
-   "utc": "2026-11-30T00:35Z",
+   "utc": "2026-11-30T00:37Z",
    "since_utc": "2026-11-30T00:27Z",
-   "productive_min": 2,
+   "productive_min": 3,
    "deliverables": [
     "project:PJ08 build",
     "project:PJ09 build",
+    "verification:ops/reviews/evanston-who-to-call.md; PR #112 a668f23",
     "verification:ops/reviews/evanston-who-to-call.md; PR #112 a668f23"
    ]
   },
