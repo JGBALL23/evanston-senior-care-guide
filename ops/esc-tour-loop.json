@@ -291,23 +291,22 @@
    "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
   },
   {
-   "id": "ACQ-302",
-   "task": "Build a comparison guide on drafts: after a hospital stay, a rehab hospital (inpatient rehabilitation facility) or rehab in a nursing home (skilled nursing facility)? What each is, who qualifies, what Original Medicare pays in each in 2026, and what to ask the discharge planner. Compares care settings and Medicare rules, never facilities.",
+   "id": "ACQ-303",
+   "task": "Review rehab-hospital-or-nursing-home-rehab-medicare under the review rules",
    "workstream": "build",
    "lane": "build",
-   "source": "plan",
-   "key": "build:rehab-hospital-or-nursing-home-rehab",
-   "priority": 2,
-   "evidence": "Search presence read 30 Nov 2026: hospital systems publish IRF-vs-SNF explainers for families (mainlinehealth.org snf-vs-acute-rehab, franciscanhealth.org rehabilitation options after the hospital, sutterhealth.org inpatient rehabilitation versus skilled nursing, care.com what-is-senior-rehab) and MedPAC's March 2024 interviews with discharge planners on IRF vs SNF referral; Medicare.gov 'Inpatient rehabilitation care' (read 30 Nov 2026: Part A, certification of need for intensive rehabilitation, 2026 $1,736 deductible, days 61-90 $434) and SNF care pages. Gap: main and drafts mention inpatient rehabilitation only in passing (parent-keeps-falling-at-home-illinois; nursing-homes-evanston in #105 covers SNF rehab only). Search Console 25 Nov: nursing-home-cost Medicare queries (e.g. 'does medicare pay for nursing home stay' 5, 'nursing home costs medicare' 15).",
-   "expected_tour_acquisition_value": "reaches Evanston families at the hospital-discharge decision, the moment a parent's next setting is chosen; links into the nursing-home, fast-appeal and levels-of-care guides and the assessment/tour path",
+   "source": "followup",
+   "key": "review:rehab-hospital-or-nursing-home-rehab-medicare",
+   "priority": 1,
+   "evidence": "build commit drafts ff1259b (ACQ-302)",
+   "expected_tour_acquisition_value": "quality gate before publication",
    "impact": 3,
-   "confidence": 3,
-   "effort": 3,
+   "confidence": 4,
+   "effort": 2,
    "executor": "worker (research and preparation only)",
-   "done_when": "guide built with build-guides.py on drafts under ROUTINE.md, five checks and quotecheck pass, DEMAND Done line in the build commit, review:<slug> task added and worked by an independent reader",
-   "score": 3.0,
+   "done_when": "packet at ops/reviews/rehab-hospital-or-nursing-home-rehab-medicare.md with its counts and verdict",
    "status": "ready",
-   "found_utc": "2026-11-30T06:16Z"
+   "found_utc": "2026-11-30T06:19Z"
   }
  ],
  "completed": [
@@ -8480,6 +8479,39 @@
    "lesson": "Seven prepared proposals now queue behind the 2-a-day draft limit; draft them in deadline order (Highland Park and Lake Forest seasonal next).",
    "done_utc": "2026-11-30T06:13Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-302",
+   "task": "Build a comparison guide on drafts: after a hospital stay, a rehab hospital (inpatient rehabilitation facility) or rehab in a nursing home (skilled nursing facility)? What each is, who qualifies, what Original Medicare pays in each in 2026, and what to ask the discharge planner. Compares care settings and Medicare rules, never facilities.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:rehab-hospital-or-nursing-home-rehab",
+   "priority": 2,
+   "evidence": "Search presence read 30 Nov 2026: hospital systems publish IRF-vs-SNF explainers for families (mainlinehealth.org snf-vs-acute-rehab, franciscanhealth.org rehabilitation options after the hospital, sutterhealth.org inpatient rehabilitation versus skilled nursing, care.com what-is-senior-rehab) and MedPAC's March 2024 interviews with discharge planners on IRF vs SNF referral; Medicare.gov 'Inpatient rehabilitation care' (read 30 Nov 2026: Part A, certification of need for intensive rehabilitation, 2026 $1,736 deductible, days 61-90 $434) and SNF care pages. Gap: main and drafts mention inpatient rehabilitation only in passing (parent-keeps-falling-at-home-illinois; nursing-homes-evanston in #105 covers SNF rehab only). Search Console 25 Nov: nursing-home-cost Medicare queries (e.g. 'does medicare pay for nursing home stay' 5, 'nursing home costs medicare' 15).",
+   "expected_tour_acquisition_value": "reaches Evanston families at the hospital-discharge decision, the moment a parent's next setting is chosen; links into the nursing-home, fast-appeal and levels-of-care guides and the assessment/tour path",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "guide built with build-guides.py on drafts under ROUTINE.md, five checks and quotecheck pass, DEMAND Done line in the build commit, review:<slug> task added and worked by an independent reader",
+   "score": 3.0,
+   "status": "done",
+   "found_utc": "2026-11-30T06:16Z",
+   "result": "Built /guides/rehab-hospital-or-nursing-home-rehab-medicare/ on drafts (ff1259b): the two kinds of inpatient rehab (IRF and SNF) in Medicare.gov's words; IRF criteria from the CMS Benefit Policy Manual ch.1 s.110.2 (Rev. 14001, effective 1 Oct 2026: multiple disciplines, generally 3 hours a day 5 days a week or 15 hours in 7 days, able to take part and improve measurably, rehabilitation physician visits 3 days a week); SNF rules (3-day inpatient stay, observation does not count, ACO/MA waivers, within about 30 days, daily skilled care to improve or maintain); 2026 Part A costs for each with the 2027 figures; questions for the discharge planner, Care Compare; links to live guides only. Sources fetched and read 30 Nov 2026: medicare.gov IRF and SNF pages, CMS bp102c01.pdf, Medicare discharge checklist 11376. Refused: the IRF page's deductible sentence as worded (it reads 'prior authorization'), shared day-count claim, placement advice. DEMAND Done line in the commit.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "drafts ff1259b"
+   },
+   "sources": [
+    "https://www.medicare.gov/coverage/inpatient-rehabilitation-care",
+    "https://www.medicare.gov/coverage/skilled-nursing-facility-snf-care",
+    "https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/downloads/bp102c01.pdf",
+    "https://www.medicare.gov/publications/11376-your-discharge-planning-checklist.pdf"
+   ],
+   "verdicts": "checks: build 55 URLs; test.js 669/669; check-guides 3324/0; citations 149 resolve; mobile-nav skipped (websockets); quotecheck 13/13 found",
+   "done_utc": "2026-11-30T06:19Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -8490,7 +8522,7 @@
   "picked": "ACQ-298 done, ACQ-299 done, ACQ-300 done; PJ09 step 2 (PR #115); PJ08 waiting; package second cut fbe3cb4",
   "why": "Worked: care cost calculator built and verified as PR #115, added to package #114 by a second cut; stopped: no-worthwhile-work; resume: 06:43Z planner and asset-gaps"
  },
- "last_verified_action": "ACQ-301 done 2026-11-30T06:13Z: Made two Gmail drafts for the operator (not sent), each a reply in its 18 Nov thread, text exactly as prepared in ops/proposals: Morton Grove Family and Senior…",
+ "last_verified_action": "ACQ-302 done 2026-11-30T06:19Z: Built /guides/rehab-hospital-or-nursing-home-rehab-medicare/ on drafts (ff1259b): the two kinds of inpatient rehab (IRF and SNF) in Medicare.gov's words; IRF c…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -9239,11 +9271,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe7Ws8vgQmthUHLCKE",
-   "utc": "2026-11-30T06:16Z",
+   "utc": "2026-11-30T06:19Z",
    "since_utc": "2026-11-30T06:12Z",
-   "productive_min": 1,
+   "productive_min": 5,
    "deliverables": [
-    "email_draft:Gmail drafts in threads 1a1f129632e71e43 and 1a1ef7c493e056b4; growth.json ready em-1130w, em-1130x"
+    "email_draft:Gmail drafts in threads 1a1f129632e71e43 and 1a1ef7c493e056b4; growth.json ready em-1130w, em-1130x",
+    "guide:drafts ff1259b"
    ]
   },
   "monitor": {
