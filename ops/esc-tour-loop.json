@@ -9196,10 +9196,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-11-30T19:29Z",
+  "utc": "2026-11-30T20:58Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: 3 discovery avenues (search UAI query, needs parent's house, channels Northwestern HR), none qualified; stopped: no-worthwhile-work; resume: 1 Dec queue (ACQ-118/238/243/322/325/329) and the 05:00Z package cut"
+  "picked": "-",
+  "why": "Worked: draft-review sweep +0 and publish plan +0; stopped: no-worthwhile-work; resume: 1 Dec 04:13Z monitor, 05:00Z package cut, ACQ-322/325/329"
  },
  "last_verified_action": "ACQ-328 done 2026-11-30T17:55Z: Opened publish batch PR #120 (claude/publish-batch-20261130-1, 1a1aad2, from main) with adult-day-care-medicare-illinois-va ported from drafts 19be138: GUIDES …",
  "last_stop": {
@@ -9281,7 +9281,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "Next: 21:19Z planner cooldown ends and the draft-review sweep is due; 1 Dec 05:00Z package cut, then ACQ-118/238/243/322/325/329. Waiting on Joseph: his own merge of #104 (irs.gov host) for ACQ-212.",
+ "next_discovery": "Next: 1 Dec 04:13Z monitor, 05:00Z daily package cut (ACQ-322 brings #105 stack #106/#109/#112), 06:00Z ACQ-325 and ACQ-329, 15:14Z PJ03 Facebook measure. Waiting on Joseph: his own merge of #104 (ACQ-212).",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -9948,15 +9948,66 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdikeN48riyA86Bd1a",
-   "utc": "2026-11-30T20:57Z",
-   "since_utc": "2026-11-30T20:57Z",
-   "productive_min": 1
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-11-30T16:13Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdikeN48riyA86Bd1a",
+    "start_utc": "2026-11-30T20:57Z",
+    "end_utc": "2026-11-30T20:58Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: draft-review sweep +0 and publish plan +0; stopped: no-worthwhile-work; resume: 1 Dec 04:13Z monitor, 05:00Z package cut, ACQ-322/325/329",
+    "done": 0,
+    "changed": 2,
+    "tasks": "-",
+    "next": "no",
+    "wake_minutes": 405,
+    "next_due_utc": "2026-12-01T04:13Z",
+    "plan_due": false,
+    "saturated": [
+     "distribution",
+     "partnerships"
+    ],
+    "budget_used_hours_24h": 3.6,
+    "budget_used_hours_7d": 16.6,
+    "productive_min": 1,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "sweep draft-review: only drafts-only page adult-day-care has verified packet and is in batch #120, +0; plan publish: all publish-ready pages in #120, Evanston stack #106/#109/#112 held for ACQ-322 at the 1 Dec cut, +0; TOURS FIRST (1) Facebook: post texts ready for 2, 3, 5, 7 Dec slots, PJ03 measure due 1 Dec 15:14Z; (2) referrers: 2 Gmail drafts already made this Chicago day (Morton Grove, NSSC follow-ups), PJ08 waits for #106/#112 live; (3) live pages: 3 improved this Chicago day (ACQ-314, 317, 320), ACQ-325 queued 1 Dec; (4) new pages: daily slots used (routine adult-day-care), ACQ-329 and ACQ-118 queued 1 Dec; fallback resting until 1 Dec 19:29Z (exhausted 19:29Z today); frontier none o…",
+    "resume_when": "1 Dec 04:13Z monitor; 05:00Z daily package cut with ACQ-322; 06:00Z ACQ-325 and ACQ-329; 15:14Z PJ03 measurement",
+    "sweep_due_left": [],
+    "sessions_24h": 26,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScawaCewYZKmGRCzaF",
     "start_utc": "2026-11-30T19:27Z",
@@ -14427,17 +14478,9 @@
    }
   ],
   "next": {
-   "written_utc": "2026-11-30T19:29Z",
+   "written_utc": "2026-11-30T20:58Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-11-30T21:19Z",
-     "what": "planner cooldown ends"
-    },
-    {
-     "utc": "2026-11-30T21:19Z",
-     "what": "sweep angle draft-review"
-    },
     {
      "utc": "2026-12-01T04:13Z",
      "what": "monitor"
@@ -14453,6 +14496,14 @@
     {
      "utc": "2026-12-01T05:42Z",
      "what": "sweep angle publish-ready"
+    },
+    {
+     "utc": "2026-12-01T05:56Z",
+     "what": "sweep angle asset-gaps"
+    },
+    {
+     "utc": "2026-12-01T06:00Z",
+     "what": "ACQ-325"
     }
    ]
   },
