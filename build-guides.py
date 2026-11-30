@@ -295,6 +295,8 @@ SRC = {
                        'https://hfs.illinois.gov/medicalclients/medicaidestaterecovery/faqs.html'),
     "hfs_hardship_app": ('Illinois HFS — Application for Hardship Waiver (PDF)',
         'https://hfs.illinois.gov/content/dam/soi/en/web/hfs/medicalclients/medicaidestaterecovery/hardshipwaiverenglish.pdf'),
+    "hfs_hardship_page": ('Illinois HFS — Hardship Waiver Application',
+        'https://hfs.illinois.gov/medicalclients/medicaidestaterecovery/hardshipwaiver.html'),
     "hfs_hardship_guide": ('Illinois HFS — Hardship Waiver Application: Short Guide for Completion (PDF)',
         'https://hfs.illinois.gov/content/dam/soi/en/web/hfs/medicalclients/medicaidestaterecovery/estaterecoveryhardshipwaiverguideenglish.pdf'),
     "hfs_estate_liens": ('Illinois HFS — Liens and Estate Recovery',
@@ -1975,7 +1977,7 @@ GUIDES = [
                    "survives. Heirs are "
                    "never required to pay a claim from their own money."),
         "sources": srcs("hfs_estate_guide", "hfs_estate_faq", "hfs_estate_liens",
-                        "hfs_hardship_app", "hfs_hardship_guide"),
+                        "hfs_hardship_page", "hfs_hardship_app", "hfs_hardship_guide"),
         "body": [
             ("What estate recovery actually is", [
                 "<p>Every state's Medicaid program is required to run an estate recovery "
@@ -2109,10 +2111,24 @@ GUIDES = [
                 "denial.&rdquo; Each person asking for hardship consideration "
                 "sends a separate application. Count the days from the date on "
                 "the notice, not from the day it arrived.</p>",
-                "<p>For questions about the application, the Department of Human "
-                "Services Helpline is <strong>1-800-843-6154</strong> (TTY "
-                "1-866-324-5553), Monday to Friday; an elder law attorney can "
-                "also help with the proof HFS asks for.</p>",
+                "<p>Who can ask: HFS&rsquo;s Short Guide says &ldquo;A hardship "
+                "applicant cannot qualify for a hardship waiver if they are not an "
+                "heir or legatee (named in the Will),&rdquo; and that &ldquo;An "
+                "undue hardship does not exist solely because recovery would "
+                "prevent applicants from receiving an inheritance.&rdquo; For the "
+                "family-business ground it adds that the property must produce "
+                "&ldquo;50% or more of their livelihood.&rdquo;</p>",
+                "<p>Where to send it: HFS&rsquo;s Hardship Waiver page says the "
+                "application, the supporting documents and any written request "
+                "for review of a denial can be submitted through its secure "
+                "Information Portal or mailed to the Illinois Department of "
+                "Healthcare and Family Services, Bureau of Collections &ndash; "
+                "Technical Recovery Section, P.O. Box 19174, Springfield, Illinois "
+                "62794-9174. To ask for more time to send documents HFS requested, "
+                "contact that office: the application gives 217-785-8711, while "
+                "the Short Guide and the Hardship Waiver page give 217-785-2711, "
+                "so if one does not answer, try the other. An elder law attorney "
+                "can also help with the proof HFS asks for.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>Estate recovery is a question about what happens <em>after</em> "
