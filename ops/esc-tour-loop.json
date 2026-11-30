@@ -8762,6 +8762,36 @@
    },
    "done_utc": "2026-11-30T06:46Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-313",
+   "task": "Add the demand topic 'adult day services for a parent: does Medicare pay for adult day care, what Illinois Medicaid and the VA pay, and how to find a program near Evanston' to DEMAND.md ## Open on drafts (the 6 AM routine writes it; one Open topic today, limit three)",
+   "workstream": "demand",
+   "lane": "demand",
+   "source": "plan",
+   "key": "demand:adult-day-services-medicare-illinois",
+   "priority": 2,
+   "evidence": "Google autocomplete read 30 Nov 2026: 10 suggestions for 'does medicare pay for adult day care' (incl. 'for seniors', 'centers', 'senior day care', 'medicare or medicaid'); 'adult day care evanston' is itself a suggestion; 'adult day services near' -> 'near me', 'near me dementia', 'near me cost'. No live or drafts guide has adult day services as its subject (grep of _dist on main f6ef68e and drafts build-guides.py: mentions only inside 14 other guides; respite-care #109 and the cost calculator #115 mention it as one option). Not in DEMAND.md Open or Done; no queued or done task with that key.",
+   "expected_tour_acquisition_value": "Families looking at adult day for a parent are one step before assisted living or memory care; a Medicare-question page brings national-volume Medicare searches (the site's best-ranking theme) and local 'adult day care evanston' searches to a page with the tour path.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "DEMAND.md Open carries the topic with its evidence line, pushed to drafts outside 10:45-13:15 UTC; drafts commit recorded",
+   "score": 12.0,
+   "status": "done",
+   "found_utc": "2026-11-30T07:00Z",
+   "result": "Added one topic to DEMAND.md ## Open on drafts (f8cab78): adult day services for a parent (does Medicare pay for adult day care; what Illinois Medicaid and the VA pay; finding a program near Evanston). Evidence: Google autocomplete read 30 Nov 2026 (10 suggestions for 'does medicare pay for adult day care'; 'adult day care evanston' is itself a suggestion). Not covered by any live or drafts guide as its subject (14 guides mention it in passing). Open now holds 2 topics (limit 3). The 6 AM drafts routine writes it; Joseph's review and the publish gates still apply. Pushed at 07:0xZ, outside the routine's 10:45-13:15 UTC window.",
+   "sources": [
+    "https://suggestqueries.google.com (autocomplete, read 30 Nov 2026)",
+    "drafts DEMAND.md and build-guides.py; main _dist grep at f6ef68e"
+   ],
+   "deliverable": {
+    "type": "demand_topic",
+    "ref": "drafts f8cab78"
+   },
+   "done_utc": "2026-11-30T07:01Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -8772,7 +8802,7 @@
   "picked": "PJ11 step (P-LF-1207-B ready); ACQ-311 done (DROP); ACQ-312 done",
   "why": "Worked: form-B Facebook text for 7 Dec Lake Forest (PJ11), home-care-agency referral proposal, elder-law referrer dropped; stopped: no-worthwhile-work; resume: backlog discovery 07:18Z"
  },
- "last_verified_action": "ACQ-312 done 2026-11-30T06:46Z: Proposal written: ops/proposals/cornerstone-northbrook-caregiver-check.md. Read 30 Nov 2026: the agency's Northbrook location page (Evanston among the cities s…",
+ "last_verified_action": "ACQ-313 done 2026-11-30T07:01Z: Added one topic to DEMAND.md ## Open on drafts (f8cab78): adult day services for a parent (does Medicare pay for adult day care; what Illinois Medicaid and the…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -9521,9 +9551,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdkgEr2Yk5NMZWDWRB",
-   "utc": "2026-11-30T07:00Z",
+   "utc": "2026-11-30T07:01Z",
    "since_utc": "2026-11-30T06:56Z",
-   "productive_min": 2
+   "productive_min": 3,
+   "deliverables": [
+    "demand_topic:drafts f8cab78"
+   ]
   },
   "monitor": {
    "last_utc": "2026-11-30T04:29Z"
