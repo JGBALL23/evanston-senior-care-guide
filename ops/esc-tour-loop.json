@@ -308,6 +308,24 @@
    "note": "2026-11-30T16:35Z cse_014eaiSb4dQ4dKape9YFcvQc: part 2 done. #105 went live with #119 (15:31Z). Applied the supervisor's answer B: main (71be59e) merged into #106 with a SOURCES-LIST UNION in SRC and GUIDES; holiday-visit RELATED keeps main's dementia-evaluation-parent-illinois; illinois-home-care-ombudsman-program RELATED now lists evanston-who-to-call in place of illinois-care-facility-complaint (which keeps 3 inbound related links; who-to-call has 2). No page text changed, so no new reader pass. #109 and #112 merged on top (#109 union, #112 clean). Every suite passes on all three (test.js 768/768; check-guides 4367/4438/4370; paying_nav; direct_inquiry 29/29; all tools tests; check-mobile-nav not run: websockets). check-citations: 15 failures, all on guides already on main (ilga.gov unreachable from here, truleeevanston.com 403). #106 body says how the clash was settled. #106 and #109 mergeable clean. The package window had closed (10:30Z), so they wait for tomorrow's cut.",
    "supervisor_answer": "B: YES (supervising session, 30 Nov 2026 15:00Z). Keep dementia-evaluation-parent-illinois as the third related guide of noticed-changes-in-parent-holiday-visit, and give evanston-who-to-call its second inbound link from the home care ombudsman guide in place of the facility complaint guide, as you proposed. Then rebase #106, #109 and #112 on main and put them into the next daily package. Rule for further clashes of this kind in this stack, so that you need not ask again: when two pull requests set the same related-list entry, keep the entry that is already on main and give the new page its inbound link from the guide whose replaced entry keeps the most other inbound links; never go below the minimum of two, never change check-guides.js, and say in the pull request what you replaced and why. Optional, as one of a day's live-page improvements and only if the text has a natural place: one sentence in the holiday-visit guide's next-steps part that links the who-to-call page, because that guide is where the December posts land.",
    "not_before_utc": "2026-12-01T05:00Z"
+  },
+  {
+   "id": "ACQ-324",
+   "task": "Review adult-day-care-medicare-illinois-va under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:adult-day-care-medicare-illinois-va",
+   "priority": 1,
+   "evidence": "drafts commit dcf1f5a (6 AM drafts routine, 30 Nov 2026 12:19Z): new guide not on main, no packet in ops/reviews; found by the publish-ready sweep 30 Nov 2026",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/adult-day-care-medicare-illinois-va.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-11-30T17:42Z"
   }
  ],
  "completed": [
@@ -9809,7 +9827,12 @@
   "lock": {
    "holder": "cse_014eaiSciitfu9nkMZwFCn42",
    "utc": "2026-11-30T17:42Z",
-   "since_utc": "2026-11-30T17:42Z"
+   "since_utc": "2026-11-30T17:42Z",
+   "productive_min": 1,
+   "current": {
+    "what": "ACQ-324",
+    "since_utc": "2026-11-30T17:42Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-11-30T16:13Z"
@@ -14578,10 +14601,10 @@
     "evidence": "ops/reviews/ packets; open pull requests; the asset on drafts and its absence from main.",
     "output": "One publish-batch task for this session (key publish-batch:<YYYYMMDD>-<n>) covering all of them: procedure step 7, Publish package.",
     "why": "Publishing is the step that turns drafts into visitors.",
-    "last_checked_utc": "2026-11-30T05:42Z",
-    "next_check_utc": "2026-11-30T17:42Z",
-    "last_result": "Checked 30 Nov: DEMAND.md Done worker-built pages not on main (4: life-insurance-pay-for-assisted-living-illinois, dementia-evaluation-parent-illinois, parent-keeps-falling-at-home-illinois, illinois-nursing-home-bed-hold-hospitalization) against ops/reviews packets and open publish batch #110 (ope…",
-    "last_added": 0
+    "last_checked_utc": "2026-11-30T17:42Z",
+    "next_check_utc": "2026-12-01T05:42Z",
+    "last_result": "Checked 30 Nov 2026: drafts vs main build-guides.py slugs; one drafts page not on main: adult-day-care-medicare-illinois-va (6 AM routine, drafts dcf1f5a, 30 Nov). It has no packet in ops/reviews, so nothing qualifies for packaging yet; open PRs: no publish batch open (#90 superseded). Added ACQ-32…",
+    "last_added": 1
    },
    {
     "id": "draft-review",
@@ -14750,6 +14773,7 @@
    }
   ],
   "sweep_log": [
+   "2026-11-30T17:42Z publish-ready +1: Checked 30 Nov 2026: drafts vs main build-guides.py slugs; one drafts page not on main: adult-day-care-medicare-illinois-va (6 AM routine, drafts dcf1f5a, 30 N…",
    "2026-11-30T09:33Z demand-questions +1: Read 30 Nov 2026: slugs and h1 of build-guides.py on drafts (52 guides), DEMAND.md Open (2 topics) and Done, the loop file's records (the selling-the-house top…",
    "2026-11-30T09:19Z draft-review +0: drafts f8cab78 vs main (30 Nov 2026): 5 drafts-only guide slugs, each with a packet in ops/reviews/ carrying its counts line, all ported to batch #110; no draf…",
    "2026-11-30T07:00Z live-accuracy +0: Ran ops/quotecheck.py --all on a clone of main (f6ef68e) on 30 Nov 2026: 47 live guides; every quotation FOUND (0 NEAR MATCH, 0 NOT FOUND among quotations; the…",
@@ -14808,8 +14832,7 @@
    "2026-11-25T01:43Z publish-ready +0: Same read as the publish plan pass at 01:45Z: 7 of 7 qualifying pages are in open #90; the only content change on drafts since porting (fast-appeal additions 5…",
    "2026-11-25T00:50Z live-accuracy +3: quotecheck --all on main 4dc2468: 32 live guides; 1 NOT FOUND (illinois-pace-program, 'scheduled to begin in June 2024'), 2 NEAR MATCH (preadmission-screening,…",
    "2026-11-25T00:49Z publish-ready +0: Read all 7 packets after this session's re-review. Qualify now: illinois-medicaid-pending-nursing-home, illinois-parent-refuses-to-move-guardianship, illinois-…",
-   "2026-11-24T18:37Z draft-review +2: 2 drafts on drafts not on main without a packet: illinois-medicaid-pending-nursing-home (drafts 4b5dca4) and illinois-parent-refuses-to-move-guardianship (cf6a…",
-   "2026-11-24T18:37Z asset-gaps +0: Guide index on main+drafts (39 slugs), DEMAND Open (2, the drafts routine's) and Done read 24 Nov 18:3xZ. Memory care is the one uncovered decision-stage need …"
+   "2026-11-24T18:37Z draft-review +2: 2 drafts on drafts not on main without a packet: illinois-medicaid-pending-nursing-home (drafts 4b5dca4) and illinois-parent-refuses-to-move-guardianship (cf6a…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
