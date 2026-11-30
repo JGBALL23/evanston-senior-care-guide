@@ -289,6 +289,25 @@
    "found_utc": "2026-11-29T16:50Z",
    "not_before_utc": "2026-12-12T15:00Z",
    "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
+  },
+  {
+   "id": "ACQ-317",
+   "task": "Correct the live guide illinois-medicaid-estate-recovery: its hardship-waiver section says the guide 'could not find a deadline stated on either HFS page it read', but HFS's own Hardship Waiver Application and its Short Guide for Completion (hfs.illinois.gov PDFs, read 30 Nov 2026) state 60 calendar days from the date on the notice, 45 days for further documents, and 60 days to ask for review of a denial. One commit on a new rolling accuracy pull request claude/accuracy-20261130, checked by an independent reader.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "correction:estate-recovery-hardship-deadline",
+   "evidence": "Live text on main f6ef68e (section 'The hardship waiver, and a deadline this guide could not verify'); HFS hardshipwaiverenglish.pdf and estaterecoveryhardshipwaiverguideenglish.pdf linked from hfs.illinois.gov/medicalclients/medicaidestaterecovery/hardshipwaiver.html, read 30 Nov 2026. Search Console 25 Nov: the guide's 51 impressions, position 7.2, 1 click (rung 5, the site's best-ranking guide). Live packet ops/reviews/live/illinois-medicaid-estate-recovery.md checked only the three HTML pages.",
+   "expected_tour_acquisition_value": "A missing deadline families would act on, on the site's best-ranking guide; a correct, sourced deadline keeps the page trusted and ranking, and its readers on the path to the assessment and tour.",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "correction commit on claude/accuracy-20261130 with the HFS PDF cited and quoted exactly, every suite passing, review pull request against main open, and the commit verified by an independent reader (verify-live task)",
+   "score": 7.5,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-11-30T07:20Z"
   }
  ],
  "completed": [
@@ -9632,14 +9651,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbYCr8LqoFfqd1ZK8B",
-   "utc": "2026-11-30T07:19Z",
+   "utc": "2026-11-30T07:20Z",
    "since_utc": "2026-11-30T07:03Z",
-   "productive_min": 9,
+   "productive_min": 11,
    "deliverables": [
     "verification:ops/reviews/live/va-nursing-home-and-respite-care.md",
     "verification:ops/reviews/live/va-nursing-home-and-respite-care.md",
     "pr:#116"
-   ]
+   ],
+   "current": {
+    "what": "ACQ-317",
+    "since_utc": "2026-11-30T07:20Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-11-30T04:29Z"
@@ -14061,6 +14084,16 @@
    "exhausted_until_utc": "",
    "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-11-30T07:20Z",
+     "run": "cse_014eaiSbYCr8LqoFfqd1ZK8B",
+     "key": "quality-unverified-sentences-live-guides",
+     "avenue": "quality",
+     "lane": null,
+     "candidates": 6,
+     "added": 1,
+     "result": "Read 30 Nov 2026: every live guide on main f6ef68e searched for sentences that say the guide could not verify or find something (about 20 such sentences in 13 guides); for the ones whose answer could sit on an allowed host, the official pages again: IDVA Veterans' Homes pages (already fixed in #116 this session), HFS …"
+    },
     {
      "utc": "2026-11-30T07:06Z",
      "run": "cse_014eaiSbYCr8LqoFfqd1ZK8B",
