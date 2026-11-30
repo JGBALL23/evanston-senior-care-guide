@@ -9196,10 +9196,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-11-30T18:13Z",
+  "utc": "2026-11-30T19:29Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
   "picked": "none",
-  "why": "Worked: build lane planned, +0 (day's new-page budget used; no new evidence). stopped: no-worthwhile-work; resume: backlog discovery 19:33Z, ACQ-329/ACQ-322/package 1 Dec 05:00-06:00Z"
+  "why": "Worked: 3 discovery avenues (search UAI query, needs parent's house, channels Northwestern HR), none qualified; stopped: no-worthwhile-work; resume: 1 Dec queue (ACQ-118/238/243/322/325/329) and the 05:00Z package cut"
  },
  "last_verified_action": "ACQ-328 done 2026-11-30T17:55Z: Opened publish batch PR #120 (claude/publish-batch-20261130-1, 1a1aad2, from main) with adult-day-care-medicare-illinois-va ported from drafts 19be138: GUIDES …",
  "last_stop": {
@@ -9281,7 +9281,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "Backlog discovery comes due 30 Nov 19:33Z, the draft-review sweep 21:19Z, the daily package cut with ACQ-322 on 1 Dec 05:00Z and the memory-care build (ACQ-329) 06:00Z. Waiting on Joseph: ACQ-212 (PR #104) and the channel-yield angle.",
+ "next_discovery": "Next: 21:19Z planner cooldown ends and the draft-review sweep is due; 1 Dec 05:00Z package cut, then ACQ-118/238/243/322/325/329. Waiting on Joseph: his own merge of #104 (irs.gov host) for ACQ-212.",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -9948,14 +9948,82 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScawaCewYZKmGRCzaF",
-   "utc": "2026-11-30T19:27Z",
-   "since_utc": "2026-11-30T19:27Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-11-30T16:13Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScawaCewYZKmGRCzaF",
+    "start_utc": "2026-11-30T19:27Z",
+    "end_utc": "2026-11-30T19:29Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: 3 discovery avenues (search UAI query, needs parent's house, channels Northwestern HR), none qualified; stopped: no-worthwhile-work; resume: 1 Dec queue (ACQ-118/238/243/322/325/329) and the 05:00Z package cut",
+    "done": 0,
+    "changed": 0,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 80,
+    "next_due_utc": "2026-11-30T21:19Z",
+    "plan_due": false,
+    "saturated": [
+     "distribution",
+     "partnerships"
+    ],
+    "budget_used_hours_24h": 3.6,
+    "budget_used_hours_7d": 16.6,
+    "productive_min": 2,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "TOURS FIRST: (1) Facebook: 5 post texts already ready for 2-7 Dec slots, distribution saturated (owner_open 6); (2) referrers: partnerships saturated (owner_open 8), 2 Gmail drafts already made today (ACQ-301); (3) live pages: 3 improved today (#116, #117, #118), the Chicago-day cap; (4) new pages: 2 today (rehab guide, routine page), the cap; DEMAND.md has 2 open. Avenues: search:preadmission-screening-uai-query (UAI is Virginia's instrument, drop), needs:parent-house-when-moving-to-care-illinois (three live guides cover it), channels:northwestern-employee-caregiver-benefits (vendor-routed, lane saturated, watch). Frontier none open; sweep none due (draft-review 21:19Z); plan cooling until…",
+    "resume_when": "2026-12-01T05:00Z daily package cut and the six tasks due 1 Dec; or the planner cooldown and draft-review sweep at 2026-11-30T21:19Z; or a new Search Console read from Make",
+    "sweep_due_left": [],
+    "sessions_24h": 26,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 3,
+     "avenue_classes": [
+      "channels",
+      "needs",
+      "search"
+     ],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-11-30T19:29Z",
+      "run": "cse_014eaiScawaCewYZKmGRCzaF",
+      "explorations": 3,
+      "avenue_classes": [
+       "channels",
+       "needs",
+       "search"
+      ],
+      "tasks_added": 0,
+      "skipped": null,
+      "rest_hours": 24
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSb4hsdGqSFfWWNU7i6",
     "start_utc": "2026-11-30T18:11Z",
@@ -14357,13 +14425,9 @@
    }
   ],
   "next": {
-   "written_utc": "2026-11-30T18:13Z",
+   "written_utc": "2026-11-30T19:29Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-11-30T19:33Z",
-     "what": "backlog discovery"
-    },
     {
      "utc": "2026-11-30T21:19Z",
      "what": "planner cooldown ends"
@@ -14383,6 +14447,10 @@
     {
      "utc": "2026-12-01T05:00Z",
      "what": "daily package cut"
+    },
+    {
+     "utc": "2026-12-01T05:42Z",
+     "what": "sweep angle publish-ready"
     }
    ]
   },
@@ -15074,9 +15142,39 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 12,
    "exhausted_max_hours": 96,
-   "exhausted_until_utc": "2026-11-30T19:33Z",
-   "empty_streak": 1,
+   "exhausted_until_utc": "2026-12-01T19:29Z",
+   "empty_streak": 2,
    "log": [
+    {
+     "utc": "2026-11-30T19:29Z",
+     "run": "cse_014eaiScawaCewYZKmGRCzaF",
+     "key": "channels-northwestern-employee-caregiver-benefits",
+     "avenue": "channels",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "Question: does Evanston's largest employer give its staff a caregiver resource page that could list the guide (families of employees choosing senior care near Evanston)? Read 30 Nov 2026 via web search results for Northwestern University HR elder care: hr.northwestern.edu Senior and Adult Care pages (Senior and Adult …"
+    },
+    {
+     "utc": "2026-11-30T19:28Z",
+     "run": "cse_014eaiScawaCewYZKmGRCzaF",
+     "key": "needs-parent-house-when-moving-to-care-illinois",
+     "avenue": "needs",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "Question: when a parent moves to assisted living or a nursing home in Illinois, what happens to the house (is it counted for Medicaid, must it be sold, will the state take it)? Is that a decision-stage need with no page of its own? Read 30 Nov 2026 on main _dist: illinois-medicaid-estate-recovery (title 'Is the House …"
+    },
+    {
+     "utc": "2026-11-30T19:28Z",
+     "run": "cse_014eaiScawaCewYZKmGRCzaF",
+     "key": "search-preadmission-screening-uai-query",
+     "avenue": "search",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "Question: the live guide illinois-nursing-home-preadmission-screening sits at average position 8.5 (42 impressions, 0 clicks) in the Make Search Console read of 25 Nov 2026, and its one named query is 'what is a uai screening' (6 impressions, position 10.5). Does a title or answer change for that query serve families …"
+    },
     {
      "utc": "2026-11-30T07:20Z",
      "run": "cse_014eaiSbYCr8LqoFfqd1ZK8B",
@@ -15844,13 +15942,17 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after an empty conclusion discovery rests 12 hours, doubling to 96.",
    "last_conclusion": {
-    "utc": "2026-11-30T07:33Z",
-    "run": "cse_014eaiScdQuc18G94rJhZjCy",
-    "explorations": 0,
-    "avenue_classes": [],
+    "utc": "2026-11-30T19:29Z",
+    "run": "cse_014eaiScawaCewYZKmGRCzaF",
+    "explorations": 3,
+    "avenue_classes": [
+     "channels",
+     "needs",
+     "search"
+    ],
     "tasks_added": 0,
-    "skipped": "documented lack of applicable avenues: all four avenue classes were explored by the session that ended at 07:30Z (one minute before this start), and no evidence source has changed since (GSC read 25 …",
-    "rest_hours": 12
+    "skipped": null,
+    "rest_hours": 24
    }
   },
   "package": {
