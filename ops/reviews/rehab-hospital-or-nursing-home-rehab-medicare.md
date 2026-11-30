@@ -93,3 +93,16 @@ Corrections verified
 Reader: agent in cse_014eaiSe7Ws8vgQmthUHLCKE
 
 Corrections applied: drafts 9fefaa8, 2026-11-30, cse_014eaiSe7Ws8vgQmthUHLCKE (A6 and A7 from the second reader check).
+
+## Reader check 2026-11-30 (third)
+Independent reader, drafts 9fefaa8 (clone /tmp/reader3-rehab-hospital-or-nursing-home-rehab-medicare, nothing changed). quotecheck: 20 quotations, 20 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 5 cited pages, 0 unreadable. I fetched the source myself today (HTTP 200): Medicare.gov "Appeal when a hospital changes your status from "inpatient" to "outpatient getting observation services"" (breadcrumb: Filing an appeal > Appeals in Original Medicare). The commit changes one paragraph (build-guides.py and _dist identical) and adds no link; the paragraph's existing link /guides/medicare-fast-appeal-hospital-rehab-discharge/ is present on origin/main.
+
+1. "It is best to appeal while your parent is still in the hospital, but the page adds: "However, you still have appeal rights and can ask for an appeal after you leave the hospital."" Source, page heading above: "If possible, it's best to file an appeal while you're still in the hospital. However, you still have appeal rights and can ask for an appeal after you leave the hospital." FOUND; same scope (the sentence speaks of "the page", which the paragraph names as Medicare.gov's Original Medicare status-change appeal page for stays on or after 14 February 2025; the next sentence sends Medicare Advantage readers to their plan). Applies A6.
+2. "It says to follow the instructions on the notice, or, if you can't find it, to contact the local BFCC-QIO." Source, same heading: "Follow the instructions on your "Medicare Change of Status Notice (CMS-10868)." If you can't find the notice, contact your local BFCC-QIO to file an appeal." Faithful paraphrase, not quoted; same scope. Applies A6.
+3. "If the appeal finds the status should not have changed, the page says your parent pays the Part A inpatient hospital deductible and "may qualify for a Medicare-covered skilled nursing facility stay within 30 days of your discharge from this hospital stay (if other coverage requirements are also met)."" Source, heading "What happens when my appeal is decided?": "If they decide that your status shouldn't have changed: You'll be responsible for paying the Medicare Part A inpatient hospital deductible. You may qualify for a Medicare-covered skilled nursing facility stay within 30 days of your discharge from this hospital stay (if other coverage requirements are also met)." FOUND; figure 30 days matches; condition (status should not have changed) stated in the sentence; same scope. Applies A7.
+
+A5 from the earlier check remains open as a recommended addition (not a defect).
+Reader: agent in cse_014eaiSe7Ws8vgQmthUHLCKE
+Corrections verified
+Reader: agent in cse_014eaiSe7Ws8vgQmthUHLCKE
+Corrections verified: 2026-11-30, agent in cse_014eaiSe7Ws8vgQmthUHLCKE (drafts 9fefaa8)
