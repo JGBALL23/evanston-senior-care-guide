@@ -37,6 +37,8 @@ export const TOUR_URI = `${SITE}/?tour=form#plan-visit`;
 export const TOUR_LINE = "Want a tour of Westminster Place, where the author works? Ask online.";
 
 const SRC = {
+  svc: ["City of Evanston, Senior Services",
+        "https://www.cityofevanston.org/departments/prcs/facilities/levy_senior_center/senior_services/index.php"],
   ss: ["City of Evanston, Senior Resources list",
        "https://www.cityofevanston.org/departments/prcs/facilities/levy_senior_center/senior_resources.php"],
   levy: ["City of Evanston, Levy Senior Center",
@@ -57,7 +59,7 @@ const SRC = {
 export const ROWS = [
   ["Not sure where to start", [
     ["City of Evanston Senior Services", "847-866-2919", "+18478662919",
-     "Knows the local options for older adults; does not provide care itself. aging@cityofevanston.org", "ss"],
+     "Knows the local options for older adults; does not provide care itself. aging@cityofevanston.org", ["svc", "ss"]],
     ["Illinois Senior HelpLine", "1-800-252-8966", "+18002528966",
      "Mon–Fri 8:30 a.m.–5:00 p.m. (711 for Illinois Relay). Helps locate services, evaluate needs and connect you with local care coordination, for people 60+ and their caregivers.", "help"],
     ["Levy Senior Center, 300 Dodge Avenue", "847-448-8250", "+18474488250",
@@ -66,7 +68,7 @@ export const ROWS = [
   ["Someone may be unsafe, abused, neglected or exploited", [
     ["In danger right now", "911", "911", "Call 911 first.", null],
     ["Adult Protective Services Hotline (24 hours)", "1-866-800-1409", "+18668001409",
-     "Abuse, neglect, financial exploitation or self-neglect of someone 60+ living in the community. Anyone can report; anonymous reports are accepted.", "aps"],
+     "Abuse, neglect, financial exploitation or self-neglect of someone 60+ living in the community. Anyone can report; anonymous reports are accepted.", ["aps", "rep"]],
     ["IDPH Nursing Home Complaint Hotline", "1-800-252-4343", "+18002524343",
      "For someone living in a nursing facility.", "rep"],
     ["HFS Supportive Living Program Complaint Hotline", "1-844-528-8444", "+18445288444",
@@ -74,7 +76,7 @@ export const ROWS = [
   ]],
   ["A care facility is not treating your parent right", [
     ["Evanston Long-Term Care Ombudsman", "847-448-8696", "+18474488696",
-     "Questions about long-term care options and concerns about residents of an Evanston nursing home; for a home outside Evanston, call the same number to be referred. ombudsman@cityofevanston.org", "omb"],
+     "Questions about long-term care options and concerns about residents of an Evanston nursing home; for a nursing home outside Evanston, call the same number to be referred. ombudsman@cityofevanston.org", ["svc", "omb"]],
   ]],
   ["Your parent needs help to keep living at home", [
     ["Illinois Senior HelpLine", "1-800-252-8966", "+18002528966",
