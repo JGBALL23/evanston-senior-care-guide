@@ -8699,10 +8699,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-11-30T06:04Z",
+  "utc": "2026-11-30T06:38Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-298 done, ACQ-299 done, ACQ-300 done; PJ09 step 2 (PR #115); PJ08 waiting; package second cut fbe3cb4",
-  "why": "Worked: care cost calculator built and verified as PR #115, added to package #114 by a second cut; stopped: no-worthwhile-work; resume: 06:43Z planner and asset-gaps"
+  "picked": "ACQ-301 done, ACQ-118 waiting_on_data (ilga.gov, postponement 5), ACQ-302 done, ACQ-303 done, ACQ-304 done, ACQ-305 done (reopened), ACQ-306 done, ACQ-307 done, ACQ-308 done, ACQ-309 done, ACQ-310 done",
+  "why": "Worked: 2 referrer follow-up drafts; new rehab-hospital vs nursing-home-rehab guide built, reader-verified, in package #114 (third cut); stopped: no-worthwhile-work; resume: backlog discovery 07:18Z"
  },
  "last_verified_action": "ACQ-310 done 2026-11-30T06:38Z: Ported rehab-hospital-or-nursing-home-rehab-medicare (packet publish-ready after corrections; Corrections verified drafts 9fefaa8) into publish batch #110 as 4…",
  "last_stop": {
@@ -8785,7 +8785,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "Next: the project step at 06:00Z, sweeps publish-ready 06:03Z, search-console 06:16Z and asset-gaps 06:43Z; the ACQ-292 referrer follow-up Gmail drafts once the 30 Nov Chicago day opens (06:00Z). Package #114 waits for the supervising session's merge; the #105 stack (#105, #106, #109, #112) and #104 wait outside it.",
+ "next_discovery": "Backlog discovery rests until 07:18Z; sweep live-accuracy 07:28Z, draft-review 09:48Z, demand-questions 10:02Z. Gmail drafts: 7 proposals in ops/proposals wait for 1-2 Dec (2 a Chicago day). ACQ-118 waits on ilga.gov (for the supervisor or operator). ACQ-212 waits on #104. Package #114 (third cut ad2f5fe, 5 new guides) waits for the supervisor merge.",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -9452,31 +9452,74 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSe7Ws8vgQmthUHLCKE",
-   "utc": "2026-11-30T06:38Z",
-   "since_utc": "2026-11-30T06:12Z",
-   "productive_min": 22,
-   "deliverables": [
-    "email_draft:Gmail drafts in threads 1a1f129632e71e43 and 1a1ef7c493e056b4; growth.json ready em-1130w, em-1130x",
-    "guide:drafts ff1259b",
-    "review_packet:ops/reviews/rehab-hospital-or-nursing-home-rehab-medicare.md",
-    "correction:drafts c997417",
-    "verification:ops/reviews/rehab-hospital-or-nursing-home-rehab-medicare.md (Reader check 2026-11-30)",
-    "correction:drafts 99bc0db",
-    "verification:ops/reviews/rehab-hospital-or-nursing-home-rehab-medicare.md (Reader check 2026-11-30 second)",
-    "correction:drafts 9fefaa8",
-    "verification:ops/reviews/rehab-hospital-or-nursing-home-rehab-medicare.md (Reader check third)",
-    "publish_pr:#110 4be42e8; #114 ad2f5fe"
-   ],
-   "current": {
-    "what": "plan:build",
-    "since_utc": "2026-11-30T06:38Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-11-30T04:29Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSe7Ws8vgQmthUHLCKE",
+    "start_utc": "2026-11-30T06:12Z",
+    "end_utc": "2026-11-30T06:38Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: 2 referrer follow-up drafts; new rehab-hospital vs nursing-home-rehab guide built, reader-verified, in package #114 (third cut); stopped: no-worthwhile-work; resume: backlog discovery 07:18Z",
+    "done": 10,
+    "changed": 16,
+    "tasks": "ACQ-301 done, ACQ-118 waiting_on_data (ilga.gov, postponement 5), ACQ-302 done, ACQ-303 done, ACQ-304 done, ACQ-305 done (reopened), ACQ-306 done, ACQ-307 done, ACQ-308 done, ACQ-309 done, ACQ-310 done",
+    "next": "no",
+    "wake_minutes": 30,
+    "next_due_utc": "2026-11-30T07:18Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.3,
+    "budget_used_hours_7d": 15.5,
+    "productive_min": 22,
+    "deliverables": [
+     "email_draft:Gmail drafts in threads 1a1f129632e71e43 and 1a1ef7c493e056b4; growth.json ready em-1130w, em-1130x",
+     "guide:drafts ff1259b",
+     "review_packet:ops/reviews/rehab-hospital-or-nursing-home-rehab-medicare.md",
+     "correction:drafts c997417",
+     "verification:ops/reviews/rehab-hospital-or-nursing-home-rehab-medicare.md (Reader check 2026-11-30)",
+     "correction:drafts 99bc0db",
+     "verification:ops/reviews/rehab-hospital-or-nursing-home-rehab-medicare.md (Reader check 2026-11-30 second)",
+     "correction:drafts 9fefaa8",
+     "verification:ops/reviews/rehab-hospital-or-nursing-home-rehab-medicare.md (Reader check third)",
+     "publish_pr:#110 4be42e8; #114 ad2f5fe"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "TOURS FIRST: (1) Facebook post texts ready for every slot to 5 Dec; PJ11's 7-8 Dec form-B text waits for the operator's answers on P-EDG-1205-B; (2) referrers: 2 Gmail drafts made (Chicago 30 Nov limit used), 7 more proposals wait for 1-2 Dec; (3) live pages: titles of medicare-home-health-care, estate-recovery, benefit-access, elder-abuse and MSP already match the 25 Nov Search Console queries (elder-abuse hotline examined 28 Nov); (4) new pages: one built today (rehab guide), the second slot left for the 6 AM routine. Plan build +1 then +0, conversion +0 (no step at 30 visitors); sweep asset-gaps +0; ACQ-118 ilga.gov still unreadable; Search Console read in the fire payload (25 Nov) alrea…",
+    "resume_when": "backlog discovery due 07:18Z and sweep live-accuracy 07:28Z; Gmail draft room 1 Dec; supervisor merge of #114",
+    "sweep_due_left": [],
+    "sessions_24h": 20,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbpGEwmv1cHqCCxptd",
     "start_utc": "2026-11-30T05:42Z",
@@ -12987,21 +13030,9 @@
    }
   ],
   "next": {
-   "written_utc": "2026-11-30T06:04Z",
+   "written_utc": "2026-11-30T06:38Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-11-30T06:43Z",
-     "what": "planner cooldown ends"
-    },
-    {
-     "utc": "2026-11-30T06:43Z",
-     "what": "sweep angle asset-gaps"
-    },
-    {
-     "utc": "2026-11-30T06:45Z",
-     "what": "ACQ-118"
-    },
     {
      "utc": "2026-11-30T07:18Z",
      "what": "backlog discovery"
@@ -13012,7 +13043,19 @@
     },
     {
      "utc": "2026-11-30T09:48Z",
+     "what": "planner cooldown ends"
+    },
+    {
+     "utc": "2026-11-30T09:48Z",
      "what": "sweep angle draft-review"
+    },
+    {
+     "utc": "2026-11-30T10:02Z",
+     "what": "sweep angle demand-questions"
+    },
+    {
+     "utc": "2026-11-30T15:00Z",
+     "what": "ACQ-238"
     }
    ]
   },
