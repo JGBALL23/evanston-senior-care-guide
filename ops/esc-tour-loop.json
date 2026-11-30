@@ -310,24 +310,6 @@
    "not_before_utc": "2026-12-01T05:00Z"
   },
   {
-   "id": "ACQ-324",
-   "task": "Review adult-day-care-medicare-illinois-va under the review rules",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "review:adult-day-care-medicare-illinois-va",
-   "priority": 1,
-   "evidence": "drafts commit dcf1f5a (6 AM drafts routine, 30 Nov 2026 12:19Z): new guide not on main, no packet in ops/reviews; found by the publish-ready sweep 30 Nov 2026",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/adult-day-care-medicare-illinois-va.md with its counts and verdict",
-   "status": "ready",
-   "found_utc": "2026-11-30T17:42Z"
-  },
-  {
    "id": "ACQ-325",
    "task": "Review pull request against main: add to the live guide medicare-home-health-care one short sourced section on what to do when the agency says Medicare home health visits are ending (Notice of Medicare Non-Coverage at least 2 days before covered services end; fast appeal to the BFCC-QIO no later than noon the day before the termination date; what the decision means for who pays), linking the live fast-appeal guide. Original Medicare terms; plan members per Medicare.gov's own wording. Independent reader verifies the commit (verify-live).",
    "workstream": "search",
@@ -347,6 +329,24 @@
    "found_utc": "2026-11-30T17:44Z",
    "not_before_utc": "2026-12-01T06:00Z",
    "note": "TOURS FIRST cap: 3 live-page improvements already on 30 Nov Chicago (ACQ-314, ACQ-317, ACQ-320)"
+  },
+  {
+   "id": "ACQ-326",
+   "task": "Apply the review packet's corrections C1-C4 and the recommended additions that use allowed citation hosts to adult-day-care-medicare-illinois-va on drafts (Improve), then have an independent reader verify the commit",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:adult-day-care-medicare-illinois-va:dcf1f5a",
+   "priority": 1,
+   "evidence": "ops/reviews/adult-day-care-medicare-illinois-va.md (reader agent, 30 Nov 2026): verdict publish-ready after corrections, 3 scope defects, 1 wording correction, 3 recommended additions",
+   "expected_tour_acquisition_value": "brings the adult day page to publishable so it reaches families one step before assisted living or memory care",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "one drafts commit 'Correct adult-day-care-medicare-illinois-va: ...' with the five checks passing and quotecheck all FOUND; 'Corrections applied' line in the packet; verify task added",
+   "status": "ready",
+   "found_utc": "2026-11-30T17:46Z"
   }
  ],
  "completed": [
@@ -9089,6 +9089,30 @@
    },
    "done_utc": "2026-11-30T16:14Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-324",
+   "task": "Review adult-day-care-medicare-illinois-va under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:adult-day-care-medicare-illinois-va",
+   "priority": 1,
+   "evidence": "drafts commit dcf1f5a (6 AM drafts routine, 30 Nov 2026 12:19Z): new guide not on main, no packet in ops/reviews; found by the publish-ready sweep 30 Nov 2026",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/adult-day-care-medicare-illinois-va.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-11-30T17:42Z",
+   "result": "Independent reader agent reviewed adult-day-care-medicare-illinois-va at drafts dcf1f5a (6 AM routine build): quotecheck 18/18 FOUND, all 8 cited pages read; 33 claims scope-checked; 3 scope defects (CCP 'apply for and, if eligible, enroll in Medicaid'; VA ADHC 'and it is available'; HFS 60+ quotation whose target groups are 65+ and 60-64 physically disabled) and 1 wording fix (full stop outside the marks). Three recommended additions (Medicare Advantage supplemental adult day benefit, HFS managed-care care coordinator, IDoA map tool for CCP providers). Verdict: publish-ready after corrections. Packet ops/reviews/adult-day-care-medicare-illinois-va.md. Reader: agent in cse_014eaiSciitfu9nkMZwFCn42.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/adult-day-care-medicare-illinois-va.md"
+   },
+   "done_utc": "2026-11-30T17:46Z"
   }
  ],
  "blocked": [],
@@ -9099,7 +9123,7 @@
   "picked": "none",
   "why": "Worked: idle-check start, examined the four TOURS FIRST items, none qualifies today; stopped: no-worthwhile-work; resume: sweeps due from 17:42Z, backlog discovery 19:33Z, new Chicago day 1 Dec 06:00Z"
  },
- "last_verified_action": "ACQ-323 done 2026-11-30T16:14Z: #119 merged 2026-11-30T15:00Z; ops/live.json shows main 71be59e published 15:31Z. Its only content #105 is merged on GitHub (closed, merged true), so nothing i…",
+ "last_verified_action": "ACQ-324 done 2026-11-30T17:46Z: Independent reader agent reviewed adult-day-care-medicare-illinois-va at drafts dcf1f5a (6 AM routine build): quotecheck 18/18 FOUND, all 8 cited pages read; 3…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -9847,9 +9871,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSciitfu9nkMZwFCn42",
-   "utc": "2026-11-30T17:45Z",
+   "utc": "2026-11-30T17:46Z",
    "since_utc": "2026-11-30T17:42Z",
-   "productive_min": 4
+   "productive_min": 4,
+   "deliverables": [
+    "review_packet:ops/reviews/adult-day-care-medicare-illinois-va.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-11-30T16:13Z"
