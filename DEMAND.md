@@ -11,6 +11,8 @@ When a draft is written for a topic, move it to **Done** with the date.
 ## Open
 
 - Our parent's assisted living raised the monthly charge after a level-of-care reassessment; how are care levels set and what notice must an Illinois assisted living give before raising the rate? Evidence: question families asked in public, national caregiver Q&A forum, 2025-04-20; question families asked in public, national caregiver Q&A forum, 2020-08-18; question families asked in public, national caregiver Q&A forum, 2018-08-28. Not covered by: assisted-living-cost-illinois (typical costs, not the rules for rate changes). Added by the ESCG worker 2026-11-24.
+- Our parent might use adult day services: does Medicare pay for adult day care, what do Illinois Medicaid and the VA pay, and how do we find a program near Evanston? Evidence: search autocomplete ('does medicare pay for adult day care': 10 suggestions; 'adult day care evanston'), search engine, 2026-11-30. Not covered by: illinois-community-care-program. Added by the ESCG worker 2026-11-30.
+
 ## Done
 
 - Can we use our parent's life insurance to pay for assisted living? Evidence: search autocomplete (9 suggestions for 'life insurance to pay for assisted living'), web search, 2026-11-29. Built by the ESCG worker 2026-11-29 as life-insurance-pay-for-assisted-living-illinois (cse_014eaiSe18du6eWQ2mfTS4Az).
