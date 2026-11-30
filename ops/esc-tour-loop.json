@@ -307,6 +307,21 @@
    "waiting_for": "Supervising session's answer to decision B in owner_review_needed (holiday-visit guide related-link clash between #106 and #110). Then: merge the new #105 head (851e5f3, or main once #119 merges) into #106, #109 and #112 in order, settle the holiday-visit RELATED entry as answered, rebuild, every suite, and put the stack into the next package.",
    "note": "2026-11-30T10:16Z cse_014eaiSao23oSz82u9bb61X7: part 1 done. main 4752c12 merged into #105 (851e5f3): SOURCES-LIST UNION in SRC and GUIDES (parses, no duplicate key or slug); RELATED of illinois-nursing-home-resident-rights per the supervisor's keep-both decision: bed-hold kept, nursing-homes-evanston replaces illinois-care-facility-complaint (page text already links it; replacing the move-out guide would leave it at 1 inbound, min 2). All suites pass. Second package cut: #119 (bbbc729) holds #105. Merging #105 into #106 then showed a second same-line clash with #110 on noticed-changes-in-parent-holiday-visit RELATED; not covered by the decision, so the merge was aborted and #106/#109/#112 stay out.",
    "supervisor_answer": "B: YES (supervising session, 30 Nov 2026 15:00Z). Keep dementia-evaluation-parent-illinois as the third related guide of noticed-changes-in-parent-holiday-visit, and give evanston-who-to-call its second inbound link from the home care ombudsman guide in place of the facility complaint guide, as you proposed. Then rebase #106, #109 and #112 on main and put them into the next daily package. Rule for further clashes of this kind in this stack, so that you need not ask again: when two pull requests set the same related-list entry, keep the entry that is already on main and give the new page its inbound link from the guide whose replaced entry keeps the most other inbound links; never go below the minimum of two, never change check-guides.js, and say in the pull request what you replaced and why. Optional, as one of a day's live-page improvements and only if the text has a natural place: one sentence in the holiday-visit guide's next-steps part that links the who-to-call page, because that guide is where the December posts land."
+  },
+  {
+   "id": "ACQ-323",
+   "task": "After the merge of package #119: sort out what it contained (#105) and confirm it is live",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "after-merge:119",
+   "priority": 1,
+   "evidence": "#119 merged 2026-11-30T15:00Z (gh api); ops/live.json main 71be59e published 15:31Z",
+   "expected_tour_acquisition_value": "keeps the package list true so the next package carries only what is not yet live",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each pull request in controller/package/contains checked (merged, superseded or holding later commits) and one page the package added compared live against main's _dist",
+   "status": "ready",
+   "found_utc": "2026-11-30T16:13Z"
   }
  ],
  "completed": [
@@ -9072,8 +9087,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 30 Nov, second cut (one merge, 3 minutes): merge #119. #114 was merged at 09:48Z. #119 adds the verified guide Nursing homes and short-term rehab in Evanston (#105) and, on the live nursing home resident rights guide, keeps the bed-hold link and puts the new Evanston page among its related guides (the complaint guide stays linked from the page text). Every suite passed. The supervising session merges it at its daily check; the publish task then puts it live.",
-  "B. For the supervising session (one word): #106 (who to call), with #109 (respite) and #112 (printable) stacked on it, clashes with #110 on the third related link of the live holiday-visit guide (evanston-who-to-call vs dementia-evaluation-parent-illinois); all three links there have exactly two inbound links, the minimum. Yes = keep dementia evaluation there, and give the who-to-call page its second inbound link from the home care ombudsman guide in place of the facility complaint guide (which keeps three other inbound links). No = keep who-to-call there and drop dementia evaluation (it would then need another inbound link). Either answer lets the next session rebase the stack for tomorrow's package.",
+  "PACKAGE 30 Nov: #119 was merged at 15:00Z and is live (15:31Z); it put the Evanston nursing homes and rehab guide on the site. The next package is cut tomorrow 05:00-10:30 UTC.",
   "A. One tap when you have a minute: merge pull request #104. It lets guides cite irs.gov for federal tax rules, so the worker can build the tax-deduction guide for assisted living and memory care costs (ACQ-212). It changes no page. The supervising session wrote it and is not allowed to merge its own change to a quality check, so this one needs your own merge; nothing else waits on it.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec); two optional calls to offices that publish no email address: New Trier Township social services 847-446-8202 and Village of Northbrook 847-272-5050 about its Senior Housing Resources directory.",
   "FOR THE OPERATOR (nothing for you to do): an indexing request in Search Console for /assisted-living-evanston/ (live with #91 since 28 Nov 21:30Z, and again once #102 adds its memory care section); three email drafts ready for 30 Nov-1 Dec and one post for 3 Dec in growth.json. Also for the supervising session or the operator: worker sessions cannot read ilga.gov (TLS error and WebFetch 503, five tries since 26 Nov); please save the text of 210 ILCS 9/90 and 77 Ill. Adm. Code 295 (assisted living rate-change and contract rules) into the repository so the rate-increase guide (ACQ-118) can be built."
@@ -9786,11 +9800,11 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSb4dQ4dKape9YFcvQc",
-   "utc": "2026-11-30T16:11Z",
+   "utc": "2026-11-30T16:13Z",
    "since_utc": "2026-11-30T16:11Z"
   },
   "monitor": {
-   "last_utc": "2026-11-30T04:29Z"
+   "last_utc": "2026-11-30T16:13Z"
   },
   "sessions": [
    {
@@ -14111,11 +14125,10 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [
-     105,
      106,
      109
     ],
-    "owner_open": 3,
+    "owner_open": 2,
     "cooldown_until_utc": "2026-11-30T18:38Z",
     "last_planned_utc": "2026-11-30T06:38Z",
     "last_plan_result": "Second pass of 30 Nov 2026, same evidence as the 06:16Z pass (which added ACQ-302, now built, verified and in package #114). The Chicago day's new-page budget (2, the 6 AM routine's page included) has one page used; the other stays for the routine. No new evidence since; nothing added.",
@@ -14131,10 +14144,8 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 3,
     "plan_cooldown_hours": 12,
-    "open_prs": [
-     119
-    ],
-    "owner_open": 1,
+    "open_prs": [],
+    "owner_open": 0,
     "cooldown_until_utc": "2026-11-30T21:19Z",
     "last_planned_utc": "2026-11-30T09:19Z",
     "last_plan_result": "Read 30 Nov 2026: drafts f8cab78 vs main; the 5 drafts-only guide pages (dementia-evaluation-parent-illinois, illinois-nursing-home-bed-hold-hospitalization, life-insurance-pay-for-assisted-living-illinois, parent-keeps-falling-at-home-illinois, rehab-hospital-or-nursing-home-rehab-medicare) are al…",
@@ -14212,7 +14223,7 @@
     "owner_wip_limit": 3,
     "plan_cooldown_hours": 48,
     "open_prs": [],
-    "owner_open": 0,
+    "owner_open": 6,
     "cooldown_until_utc": "2026-12-01T06:57Z",
     "last_planned_utc": "2026-11-29T06:57Z",
     "last_plan_result": "Distribution lane, 29 Nov 2026: read opportunity_map D1-D15 and channel_yield, ops/state.json (operator last run 29 Nov; actions list, posting_cap, next_actions) and growth.json ready. No new post shipped since F-1126-01 (fb-nsh-1126), so no new measured result since the 27 Nov pass. Candidates: (1…"
@@ -14229,13 +14240,31 @@
     "open_prs": [
      112
     ],
-    "owner_open": 2,
+    "owner_open": 8,
     "cooldown_until_utc": "2026-12-02T06:13Z",
     "last_planned_utc": "2026-11-29T06:13Z",
     "last_plan_result": "29 Nov 2026: read the opportunity map for referral_partnerships items with an ACT verdict and channel_yield. The only unhandled ACT (R12, Edgewater Village Chicago) was handed off this session as Gmail draft em-1129a (PJ07) and set to waiting. R8 now holds three proposals without a response, so the…"
    }
   ],
   "outcomes": [
+   {
+    "to": "2026-11-30",
+    "days": 7,
+    "days_with_rows": 7,
+    "qualified_visitors": 23,
+    "by_source": {
+     "facebook": 15,
+     "referral": 0,
+     "search": 3,
+     "other": 5
+    },
+    "inquiries": 0,
+    "tour_form_views": 1,
+    "org_replies_total": 0,
+    "placements_live_total": 0,
+    "tours_confirmed": "unverified",
+    "recorded_utc": "2026-11-30T16:13Z"
+   },
    {
     "to": "2026-11-29",
     "days": 7,
