@@ -8439,10 +8439,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-11-30T05:01Z",
+  "utc": "2026-11-30T06:04Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-296 done (fix-pr:113), ACQ-297 done (package:20261130)",
-  "why": "Worked: monitor (1 new Facebook visitor from Lake Forest, checklist opened, 0 tour requests), fixed #113, cut package #114; stopped: no-worthwhile-work; resume: project step 06:00Z"
+  "picked": "ACQ-298 done, ACQ-299 done, ACQ-300 done; PJ09 step 2 (PR #115); PJ08 waiting; package second cut fbe3cb4",
+  "why": "Worked: care cost calculator built and verified as PR #115, added to package #114 by a second cut; stopped: no-worthwhile-work; resume: 06:43Z planner and asset-gaps"
  },
  "last_verified_action": "ACQ-300 done 2026-11-30T06:00Z: Reader check of 2315bf9 (agent in this session): the short answer now names the payer per kind of care exactly as the CareScout methodology does, and the page …",
  "last_stop": {
@@ -9192,22 +9192,69 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbpGEwmv1cHqCCxptd",
-   "utc": "2026-11-30T06:03Z",
-   "since_utc": "2026-11-30T05:42Z",
-   "productive_min": 7,
-   "deliverables": [
-    "project:PJ08 build",
-    "review_packet:ops/reviews/senior-care-cost-calculator.md",
-    "verification:ops/reviews/senior-care-cost-calculator.md",
-    "verification:ops/reviews/senior-care-cost-calculator.md",
-    "project:PJ09 build"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-11-30T04:29Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbpGEwmv1cHqCCxptd",
+    "start_utc": "2026-11-30T05:42Z",
+    "end_utc": "2026-11-30T06:04Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: care cost calculator built and verified as PR #115, added to package #114 by a second cut; stopped: no-worthwhile-work; resume: 06:43Z planner and asset-gaps",
+    "done": 3,
+    "changed": 9,
+    "tasks": "ACQ-298 done, ACQ-299 done, ACQ-300 done; PJ09 step 2 (PR #115); PJ08 waiting; package second cut fbe3cb4",
+    "next": "no",
+    "wake_minutes": 30,
+    "next_due_utc": "2026-11-30T06:43Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.9,
+    "budget_used_hours_7d": 15.1,
+    "productive_min": 7,
+    "deliverables": [
+     "project:PJ08 build",
+     "review_packet:ops/reviews/senior-care-cost-calculator.md",
+     "verification:ops/reviews/senior-care-cost-calculator.md",
+     "verification:ops/reviews/senior-care-cost-calculator.md",
+     "project:PJ09 build"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "sweep publish-ready +0 (4 drafts pages all ported in #110, none changed since); sweep search-console +0 (no read newer than 25 Nov 20:35Z); PJ09 calculator built (PR #115, 3 reader rounds, Corrections verified) and second-cut into #114; PJ08 step 2 deferred (needs #106/#112 live; ROUTINE links only to live guides). TOURS FIRST: (1) Facebook texts ready for 30 Nov, 2, 3 and 5 Dec, PJ11 form-B due 1 Dec 06:00Z, calculator hook waits for #115 live; (2) referrer follow-ups for the 18 Nov orgs prepared 29 Nov (ACQ-292/295), offering the calculator waits for it to be live; (3) live pages: 25 Nov read already mined, does-medicare description changed 28 Nov (28-day rule), other GSC pages explored w…",
+    "resume_when": "2026-11-30T06:43Z planner cooldown and asset-gaps sweep; 06:45Z ACQ-118; 07:18Z backlog discovery",
+    "sweep_due_left": [],
+    "sessions_24h": 20,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 2,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSemuCBhs9LZMfj6169",
     "start_utc": "2026-11-30T04:27Z",
@@ -12662,21 +12709,9 @@
    }
   ],
   "next": {
-   "written_utc": "2026-11-30T05:01Z",
+   "written_utc": "2026-11-30T06:04Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-11-30T06:00Z",
-     "what": "project step"
-    },
-    {
-     "utc": "2026-11-30T06:03Z",
-     "what": "sweep angle publish-ready"
-    },
-    {
-     "utc": "2026-11-30T06:16Z",
-     "what": "sweep angle search-console"
-    },
     {
      "utc": "2026-11-30T06:43Z",
      "what": "planner cooldown ends"
@@ -12688,6 +12723,18 @@
     {
      "utc": "2026-11-30T06:45Z",
      "what": "ACQ-118"
+    },
+    {
+     "utc": "2026-11-30T07:18Z",
+     "what": "backlog discovery"
+    },
+    {
+     "utc": "2026-11-30T07:28Z",
+     "what": "sweep angle live-accuracy"
+    },
+    {
+     "utc": "2026-11-30T09:48Z",
+     "what": "sweep angle draft-review"
     }
    ]
   },
@@ -12738,7 +12785,7 @@
    "owner_actions": [],
    "note": "2026-11-30T06:03Z second cut by the ESCG worker (cse_014eaiSbpGEwmv1cHqCCxptd): #115 (care cost calculator, PJ09; Corrections verified) merged into #114 with a SOURCES-LIST UNION (GUIDES, CARDS, RELATED end entries) -> fbe3cb4; rebuild clean, all suites pass (check-mobile-nav not run: websockets); title and body rewritten in place. | 2026-11-30T05:00Z cut by the ESCG worker (cse_014eaiSemuCBhs9LZMfj6169, ACQ-297) as new PR #114 from main f6ef68e (#102 merged 29 Nov 09:44Z): #110, #107 (SRC union), #108, #111, #113 (after its fix 715b0d5, ACQ-296) -> 8d89f3f. Rebuild clean, all eleven suites pass, check-mobile-nav not run (websockets). OUT: #105 stack (related-list conflict with #110), #104. | Previous: 29 Nov 05:18Z cut by the ESCG worker (cse_014eaiSfD51uwrdEz93TW2cV, ACQ-234) on a new branch from main 86b8b6a (#91 merged 28 Nov 21:16Z): #101, #97, #98, #99, #100 merged -> b6eb609; #99 conflicted with the batch in _dist only, rebuilt. Rebuild clean, all eleven suites pass, quotecheck 27/27, 22/22, 8/8, 5/5. #90 superseded (its only leftover duplicates #101). Previous: package #91 (claude/package-20261125) merged 28 Nov 21:16Z, live 21:30Z. Second cut 29 Nov 05:25Z by the same session: #103 (VA caregiver search title, 4bf86bf) merged clean -> ecd4c00; rebuild clean, all eleven suites pass; t"
   },
-  "next_discovery": "Next: monitor 04:47Z, package cut 05:00Z (PR #112, the who-to-call printable, reader-verified, goes in with #106), then from 06:00Z the new Chicago day's page slots for PJ08 step 2 (page for professionals) and PJ09 (care-cost calculator per research/care-cost-calculator.md on drafts).",
+  "next_discovery": "Next: 06:43Z planner cooldown and asset-gaps sweep, 06:45Z ACQ-118, 07:18Z backlog discovery; PJ11 form-B text 1 Dec 06:00Z; PJ09 calculator post after #115 is live. Waiting on the supervisor: package #114 (now with #115) and the #105 stack; on Joseph: #104.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
