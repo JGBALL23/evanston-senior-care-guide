@@ -9041,11 +9041,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfB6D77P4U5AcVa1tP",
-   "utc": "2026-11-30T01:13Z",
+   "utc": "2026-11-30T01:21Z",
    "since_utc": "2026-11-30T01:12Z",
-   "productive_min": 2,
+   "productive_min": 11,
    "deliverables": [
-    "project:PJ11 investigate"
+    "project:PJ11 investigate",
+    "project:PJ10 investigate"
    ]
   },
   "monitor": {
@@ -12606,8 +12607,10 @@
     "outcome": "tour-form views and tour requests",
     "owner_wip_limit": 3,
     "plan_cooldown_hours": 72,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     113
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "2026-11-30T07:06Z",
     "last_planned_utc": "2026-11-27T07:06Z",
     "last_plan_result": "Tour-path beacons now readable (F03): 0 assessment starts, 0 tour-form views in the last 24 h; conversion changes wait until 30 genuine visitors reach a step (procedure Handoffs); tour-path PRs #78, #79, #84, #86 already in package #91. Nothing passes."
@@ -14511,14 +14514,23 @@
     "metric": "Reminder clicks (beacon), sign-ups, return visits with the reminder's ref tag, tour-form views and tour requests from them.",
     "why": "30 Nov 2026, each item read in the records or at its source that day. 23-29 Nov: 33 genuine visitors, 1 tour-form view, 0 tour requests (ops/cloud.json scoreboard.daily): almost every visitor leaves and nothing brings them back. The season: inquiries rise after Thanksgiving, jump right after Christmas and keep rising into January (Senior Housing News on SeniorHomes.com data, https://seniorhousingnews.com/?p=11733), so a family that reads in December decides in January. Joseph, 29 Nov 18:29 Chicago, on the opt-in list the supervisor had put to him as needing his OK because it collects emails: \"the email list yeah you can do whatever it takes to get more eyes\". The tour form's function already sends its notification through Resend when its key is set (netlify/functions/plan-visit.mjs on main; the privacy notice names Resend); whether the key is set was not checked. A daily scheduled function exists (netlify/functions/retention-daily.mjs, schedule @daily). The law: every commercial email must carry a valid physical postal address and a working opt-out, honored within 10 business days (FTC CAN-SPAM guide, https://www.ftc.gov/business-guidance/resources/can-spam-act-compliance-guide-business). Which address is shown is Joseph's decision alone and is still open. Supervisor's judgment, NOT evidence: a reminder dated for January fits how these families decide. The kill rule tests it.",
     "plan": "1. NOW, nothing collected: a 'Remind me in January' link on the holiday-visit guide, beside the tour checklist and on the assessment result: a calendar file and a Google Calendar link that put one event on the visitor's own calendar, with the link back to the checklist and a clean ref tag; a beacon counts the clicks like the other tour-path beacons. One line of text, no pop-up, no new page, tour form untouched. 2. BUILD, NOT LIVE: the opt-in list as its own review pull request. One field (email). One sentence of consent, stored word for word with its version and time, as the tour form does. Not a condition for anything. A function that keeps the address in its own private store; the checklist by email at once; one reminder on a date the visitor picks (default: the second week of January); a one-click unsubscribe link and opt-out by reply; the address deleted after the reminder or on unsubscribe. Each email names who sends it, carries the disclosure line, the unsubscribe link and the postal address read from an environment variable (never in the repository). The privacy notice gains its own section for this; no existing wording is weakened. Tests like the inquiry tests. 3. LIVE only when Joseph has named the postal address: say so in the daily report in one line until then. 4. Measure.",
-    "next_step": "Step 1 as a review pull request against main (calendar file, Google Calendar link, beacon, tests). Then the specification of step 2 from the tour form's function and the privacy notice.",
+    "next_step": "Write the specification of step 2 (the opt-in list) from netlify/functions/plan-visit.mjs, retention-daily.mjs and the privacy notice on main, as research/reminder-list-spec.md on drafts; then build it as its own review pull request, not live until Joseph names the postal address. Also: remove or redate the reminder line after 11 Jan 2027.",
     "kill_when": "By 28 Feb 2027: fewer than 5 reminder clicks and sign-ups together, or no return visit that carries the reminder's tag.",
     "id": "PJ10",
     "status": "active",
     "stage": "investigate",
     "added_utc": "2026-11-30T00:43Z",
     "added_by": "supervisor",
-    "log": []
+    "log": [
+     {
+      "utc": "2026-11-30T01:21Z",
+      "run": "cse_014eaiSfB6D77P4U5AcVa1tP",
+      "result": "Step 1 artifact: review pull request #113 against main (branch claude/january-reminder, head after 2 commits: 961626b plus the .gitattributes fix). One line in three places (homepage tour section after the checklist; the assessment result; the holiday-visit guide's last section): a static /downloads/remind-me-january.ics (all-day event Mon 11 Jan 2027, link back to /?ref=cal-jan#tour) and a Google Calendar add-event link with the same date, title and link. Nothing collected, no form, no script. DEVIATION FROM THE PLAN, with its reason: no click beacon. The privacy notice (_dist/privacy.html, read 30 Nov 2026 on main) lists every /t/ tally under \"What exactly is counted?\" and ends \"That is the whole list\"; a new tally would make it false and the notice is not the worker's to change. Measured instead from requests for the .ics path in Netlify's request log and return visits whose landing tally carries s=cal-jan. If a click tally is wanted, it needs the notice's list extended together with it, which is a decision for Joseph (privacy notice), not the worker. .gitattributes gains '*.ics -text' because the repository normalises text to LF and RFC 5545 needs CRLF. Tests: new tools/test_reminder_link.py 35/0; test.js 768/768; check-guides.js 3797/0; test_paying_nav 346/346; direct_inquiry_consistency 29/29; every other tools/test_* passed; a fresh clone builds clean; check-mobile-nav.py not run here (websockets missing); check-citations 15 unreachable here, the same 15 on unmodified main. Named in the PR body: the 30-genuine-visitor rule for conversion changes was weighed (this adds a line and changes no existing step); the event date is fixed, so the line must be removed or redated after 11 Jan 2027. Lane conversion open_prs [113], owner_open 1. The PR enters the next daily package once its checks pass there.",
+      "stage": "investigate"
+     }
+    ],
+    "not_before_utc": null,
+    "updated_utc": "2026-11-30T01:21Z"
    },
    {
     "name": "Same groups, more reach: test how a post is built",
