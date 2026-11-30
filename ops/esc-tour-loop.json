@@ -9013,10 +9013,10 @@
    "holder": "cse_014eaiSbwnAhTex9F4wbvQ1d",
    "utc": "2026-11-30T00:33Z",
    "since_utc": "2026-11-30T00:27Z",
-   "current": {
-    "what": "project:PJ08",
-    "since_utc": "2026-11-30T00:33Z"
-   }
+   "productive_min": 0,
+   "deliverables": [
+    "project:PJ08 build"
+   ]
   },
   "monitor": {
    "last_utc": "2026-11-29T16:47Z"
@@ -14325,15 +14325,23 @@
     "metric": "Replies and placements after an offer of the sheet; downloads of the sheet; genuine visitors and tour-form views with a referrer tag.",
     "why": "30 Nov 2026 (corrected 00:24Z; each item re-read in the records). By the scoreboard 11 referral emails sent since 18 Nov (the operator's action log holds 13 completed email actions, one of them to a local publication), 0 replies from an organization, 0 placements (ops/cloud.json scoreboard.totals and outside_links). By the records the emails asked organizations to list the guide and linked its home page (ops/state.json outreach.tags; ops/cloud.json outside_links.method); nothing in the records shows an offer of something an office can hand to a family. On 25 Nov the operator held the one allowed follow-up: \"no new content since 18 Nov that would add something useful (a bare reminder would be spam); revisit when a new verified resource ships\" (ops/state.json, P-OUT-FOLLOWUP). The who-to-call page (pull request #106, not yet live when this was written) is the content for such a sheet. The owner on 29 Nov: \"how about other stuff that focuses on getting us tours\". Supervisor's judgment, NOT evidence: an office passes on a printed sheet of local numbers more readily than it adds a link. The kill rule tests it.",
     "plan": "1. A one-page printable of the who-to-call page: the same numbers, each with its source and the date checked, and the standard disclosure line; offered the way the tour checklist is offered. 2. A short page for professionals: what the guide is, the two printables, the disclosure. 3. Follow-up drafts that offer the sheet, through the operator and within his limits. 4. Measure replies, downloads and tagged visitors.",
-    "next_step": "Build the one-page printable from the who-to-call page as a review pull request against main (a download file, not a new page). Then the page for professionals on a day with a free page slot. Then follow-up drafts that offer the sheet, at the operator's limit.",
+    "next_step": "Step 2 now: the short page for professionals (what the guide is, the two printables, the disclosure) built on drafts on a day with a free page slot (at most 2 new pages a Chicago day). Step 3 once #112 is live (the sheet link must resolve): one follow-up draft per organization emailed 7+ days ago offering the sheet, for the operator, within 2 Gmail drafts a day. Measure requests for /downloads/evanston-who-to-call.pdf and ?ref=sheet-wtc visits.",
     "kill_when": "By 31 Dec 2026: 20 offers of the sheet made and no reply, no placement and no tagged visitor.",
     "id": "PJ08",
     "status": "active",
-    "stage": "investigate",
+    "stage": "build",
     "added_utc": "2026-11-30T00:18Z",
     "added_by": "supervisor",
-    "log": [],
-    "updated_utc": "2026-11-30T00:24Z"
+    "log": [
+     {
+      "utc": "2026-11-30T00:33Z",
+      "run": "cse_014eaiSbwnAhTex9F4wbvQ1d",
+      "result": "Step 1 built: review PR #112 (branch claude/who-to-call-sheet, commit 4c86e8e, cut from #106's branch so it includes the who-to-call guide). It adds _dist/downloads/evanston-who-to-call.pdf, a one-page US Letter printable: City Senior Services 847-866-2919, Senior HelpLine 1-800-252-8966 (hours, 711), Levy Senior Center 847-448-8250, 911, APS hotline 1-866-800-1409, IDPH nursing home complaint 1-800-252-4343, HFS SLP complaint 1-844-528-8444, Evanston LTC ombudsman 847-448-8696, and the Community Care Program route; each number re-read on the office's own page on 30 Nov 2026 (cityofevanston.org Senior Resources, Levy Senior Center, Ombudsman Unit; ilaging.illinois.gov HelpLine, APS, Report Abuse, CCP), numbered source list, the tour checklist's disclosure and its tour line word for word (no new Westminster Place wording), guide link tagged ?ref=sheet-wtc. The guide offers it with the checklist's dl-link markup. Generator tools/who_to_call_sheet.mjs; test tools/test_who_to_call_pdf.py (every sheet number is on the guide page and vice versa, tel links, sources are the guide's citations, disclosure, untagged tour link). One check-guides.js assertion re-pinned (sets aside this block on this page only) plus three new checks; listed under Tests changed. All suites pass (check-mobile-nav.py not run here: websockets missing). Independent reader check queued as ACQ-293 and started as an agent in this session.",
+      "stage": "build"
+     }
+    ],
+    "updated_utc": "2026-11-30T00:33Z",
+    "not_before_utc": null
    },
    {
     "name": "A care-cost calculator families share",
