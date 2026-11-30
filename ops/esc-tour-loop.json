@@ -8955,10 +8955,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-11-30T07:33Z",
-  "event": "Make controller: completion of cse_014eaiSbYCr8LqoFfqd1ZK8B",
+  "utc": "2026-11-30T08:12Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
   "picked": "none",
-  "why": "Worked: checked all lanes, no new evidence since the 07:30Z session; stopped: no-worthwhile-work; resume: 09:48Z sweeps and planner, 15:00Z ACQ-238/ACQ-243"
+  "why": "Worked: idle-check start, examined the tours-first program, nothing qualified; stopped: no-worthwhile-work; resume: 09:48Z planner and draft-review sweep due"
  },
  "last_verified_action": "ACQ-317 done 2026-11-30T07:28Z: Rolling accuracy PR #117 (claude/accuracy-20261130, head 3da572e) corrects illinois-medicaid-estate-recovery, the site's best-ranking guide: it said it could n…",
  "last_stop": {
@@ -9041,7 +9041,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "Next: draft-review sweep and planner at 09:48Z, demand-questions 10:02Z, ACQ-238/ACQ-243 at 15:00Z, Search Console read Wed 2 Dec. Waiting on the supervisor: merge of package #114 (now with #116 and #117); waiting on Joseph: #104 (irs.gov host) for ACQ-212.",
+ "next_discovery": "Next due 09:48Z: planner cooldown ends and the draft-review sweep; 10:02Z demand-questions; 15:00Z ACQ-238 audit and ACQ-243 Life Plan guide. Waiting on Joseph: merge of #104 (irs.gov host) for ACQ-212.",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -9708,14 +9708,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdGX5jG8MhcMb8reuU",
-   "utc": "2026-11-30T08:11Z",
-   "since_utc": "2026-11-30T08:11Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-11-30T04:29Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdGX5jG8MhcMb8reuU",
+    "start_utc": "2026-11-30T08:11Z",
+    "end_utc": "2026-11-30T08:12Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: idle-check start, examined the tours-first program, nothing qualified; stopped: no-worthwhile-work; resume: 09:48Z planner and draft-review sweep due",
+    "done": 0,
+    "changed": 0,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 66,
+    "next_due_utc": "2026-11-30T09:48Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.5,
+    "budget_used_hours_7d": 16.2,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Make GSC read 2026-11-25T20:35Z already recorded (no new read). TOURS FIRST: (1) Facebook: post texts ready for every PJ03 slot 30 Nov-7 Dec (P-RP-1130, P-EV-WTC, P-EVSK-1202-HOL, P-1203-OEP, P-EDG-1205-B, P-LF-1207-B), nothing to add. (2) Referrers: follow-up drafts for Morton Grove and NSSC made today (ACQ-301), proposals ACQ-311/312 done; Gmail drafts at 2 for Chicago 30 Nov. (3) Live pages: 2 of 3 used today (ACQ-314 VA, ACQ-317 estate recovery); candidates with impressions all changed within 28 days or measuring: does-medicare-pay-for-senior-care (PR #93/#100, PJ01), medicare-home-health-care (#89/#99), illinois-nursing-home-preadmission-screening (title ACQ-102), va-caregiver-support-…",
+    "resume_when": "2026-11-30T09:48Z planner cooldown ends and sweep angle draft-review due; 10:02Z demand-questions; 15:00Z ACQ-238 and ACQ-243",
+    "sweep_due_left": [],
+    "sessions_24h": 23,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScdQuc18G94rJhZjCy",
     "start_utc": "2026-11-30T07:31Z",
@@ -13544,7 +13593,7 @@
    }
   ],
   "next": {
-   "written_utc": "2026-11-30T07:33Z",
+   "written_utc": "2026-11-30T08:12Z",
    "eligible_now": 0,
    "next_due": [
     {
