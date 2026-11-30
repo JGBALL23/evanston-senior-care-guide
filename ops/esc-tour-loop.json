@@ -9521,8 +9521,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdkgEr2Yk5NMZWDWRB",
-   "utc": "2026-11-30T06:56Z",
-   "since_utc": "2026-11-30T06:56Z"
+   "utc": "2026-11-30T07:00Z",
+   "since_utc": "2026-11-30T06:56Z",
+   "productive_min": 2
   },
   "monitor": {
    "last_utc": "2026-11-30T04:29Z"
@@ -13657,9 +13658,9 @@
     "evidence": "python3 ops/quotecheck.py --site <clone of main> --all: every guide with a NOT FOUND or NEAR MATCH quotation; then, among guides without a packet in ops/reviews/live/, those with deadlines, dollar figures or eligibility rules. State on 25 Nov 2026 after two sessions: 32 live guides; 8 audited (packets in ops/reviews/live/: 4 hold, 4 corrected in pull request #89); the checker (corrected the same day: a link or a PDF line break inside a source sentence no longer reads as NOT FOUND) reports 249 of 252 quotations FOUND, 1 NOT FOUND (illinois-pace-program, corrected in #89) and 2 NEAR MATCH (illinois-nursing-home-preadmission-screening, corrected in #89; va-veteran-directed-care-program, a dropped hyphen inside quotation marks, audit queued). assisted-living-cost-illinois and check-illinois-inspection-records cite ilga.gov pages that neither the worker's environment nor the main chat's could read: audit them with a web fetch tool for those pages.",
     "output": "One audit task per live guide with a NOT FOUND quotation (all of them, key audit:<slug>), plus at most two more guides per check chosen by risk; each audit under procedure step 7 Improve, ACCURACY AUDIT. Corrections go into one rolling review pull request. When every live guide has a packet, record that and pass --recheck-hours 720.",
     "why": "Joseph, 24 Nov 2026: \"Correct the known content accuracy problems and strengthen the review process.\" Families act on these deadlines and figures.",
-    "last_checked_utc": "2026-11-28T07:28Z",
-    "next_check_utc": "2026-11-30T07:28Z",
-    "last_result": "28 Nov 07:3xZ: 31/32 live guides have packets. Only check-illinois-inspection-records remains; its 9 ilga.gov sources are still unreadable (curl: SSL 'unable to get local issuer certificate' on www.ilga.gov; WebFetch HTTP 503 on ilga.gov 210 ILCS 45/3-210). No new NOT FOUND evidence. 0 added.",
+    "last_checked_utc": "2026-11-30T07:00Z",
+    "next_check_utc": "2026-12-07T07:00Z",
+    "last_result": "Ran ops/quotecheck.py --all on a clone of main (f6ef68e) on 30 Nov 2026: 47 live guides; every quotation FOUND (0 NEAR MATCH, 0 NOT FOUND among quotations; the NOT FOUND lines are short scare-quoted terms such as \"spend-down\" and \"responsible party\", not source quotations). Unreadable: assisted-liv…",
     "last_added": 0
    },
    {
@@ -13799,6 +13800,7 @@
    }
   ],
   "sweep_log": [
+   "2026-11-30T07:00Z live-accuracy +0: Ran ops/quotecheck.py --all on a clone of main (f6ef68e) on 30 Nov 2026: 47 live guides; every quotation FOUND (0 NEAR MATCH, 0 NOT FOUND among quotations; the…",
    "2026-11-30T06:16Z asset-gaps +0: Same evidence and session as the build plan pass of 30 Nov 2026 (see plan-done build): it added ACQ-302 (rehab hospital or nursing-home rehab comparison); no o…",
    "2026-11-30T06:03Z search-console +0: 30 Nov: no Search Console read newer than 2026-11-25T20:35Z (this session's Make payload repeats it, already in scoreboard; state.json read unchanged). Its can…",
    "2026-11-30T05:42Z publish-ready +0: Checked 30 Nov: DEMAND.md Done worker-built pages not on main (4: life-insurance-pay-for-assisted-living-illinois, dementia-evaluation-parent-illinois, parent-…",
@@ -13857,8 +13859,7 @@
    "2026-11-24T18:37Z draft-review +2: 2 drafts on drafts not on main without a packet: illinois-medicaid-pending-nursing-home (drafts 4b5dca4) and illinois-parent-refuses-to-move-guardianship (cf6a…",
    "2026-11-24T18:37Z asset-gaps +0: Guide index on main+drafts (39 slugs), DEMAND Open (2, the drafts routine's) and Done read 24 Nov 18:3xZ. Memory care is the one uncovered decision-stage need …",
    "2026-11-24T18:26Z search-console +0: Newest Search Console read in state.json is still 2026-11-18T16:33Z (16 Nov: 38 impressions, 0 clicks, avg pos 47.4), already the newest scoreboard row; no new…",
-   "2026-11-24T06:37Z draft-review +1: 1 draft on drafts not on main without a packet (medicare-fast-appeal-hospital-rehab-discharge); packet written (31/31 quotes, 1 correction, publish-ready after…",
-   "2026-11-24T06:34Z asset-gaps +0: Same pass as plan:build 24 Nov: Medicaid-pending admission was the one evidenced uncovered need (ACQ-050, built 4b5dca4); hospital-to-rehab choice lacked dated…"
+   "2026-11-24T06:37Z draft-review +1: 1 draft on drafts not on main without a packet (medicare-fast-appeal-hospital-rehab-discharge); packet written (31/31 quotes, 1 correction, publish-ready after…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
