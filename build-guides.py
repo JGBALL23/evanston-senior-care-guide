@@ -8386,10 +8386,12 @@ GUIDES = [
                    "</strong> and adult day health care five days a week <strong>" +
                    F["adult_day_annual"] + "</strong>. The calculator below multiplies "
                    "the one you choose by the number of years and the yearly increase "
-                   "you assume. These are statewide medians of the private pay rates the "
-                   "survey collected (for adult day care, private pay or community "
-                   "subsidy rates; government-subsidized rates are not included), not "
-                   "Evanston prices and not any community&rsquo;s quote."),
+                   "you assume. These are statewide medians, not Evanston prices and not "
+                   "any community&rsquo;s quote: for assisted living, of the private pay "
+                   "rates the survey collected; for adult day care, of private pay or "
+                   "community subsidy rates, not government-subsidized rates; for nursing "
+                   "homes and care at home, the survey&rsquo;s methodology does not say "
+                   "which payer&rsquo;s rates it collected."),
         "sources": srcs("carescout", "carescout_method"),
         "body": [
             ("Work out an estimate", [
@@ -8875,7 +8877,7 @@ RELATED = {
     "senior-care-cost-calculator": [
         "assisted-living-cost-illinois",
         "home-care-or-assisted-living-illinois",
-        "illinois-medicaid-long-term-care"],
+        "illinois-supportive-living-program"],
 }
 
 RELATED_MIN_INBOUND = 2
