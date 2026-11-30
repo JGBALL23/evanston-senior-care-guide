@@ -289,6 +289,21 @@
    "found_utc": "2026-11-29T16:50Z",
    "not_before_utc": "2026-12-12T15:00Z",
    "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
+  },
+  {
+   "id": "ACQ-322",
+   "task": "Bring the four verified Evanston pages into the next daily package: #105 (nursing homes and rehab), #106 (who to call), #109 (respite care) and #112 (the who-to-call printable). Package #114 is merged (main 4752c12, 30 Nov 09:48Z), so main now holds #110's change to the RELATED list of illinois-nursing-home-resident-rights. The supervising session does not write site changes and merges nothing but your checked package, so this clash is yours to settle, by this decision of the supervisor: KEEP BOTH LINKS. (1) Rebase or re-create the stack on today's main. (2) In that RELATED list keep the bed-hold guide that #110 put there and add nursing-homes-evanston as well: as a fourth entry if the page and check-guides.js allow four; if exactly three are required, keep bed-hold and put nursing-homes-evanston in place of the entry that is least related to a nursing home resident's rights, and say in the pull request which entry you replaced and why. Do not change check-guides.js for this. (3) Rebuild, run every suite, have a page read again where its text changed, and put the stack into the next daily package. Leave #104 out as before.",
+   "workstream": "publish",
+   "source": "supervisor",
+   "key": "publish:evanston-stack-105-rebase",
+   "priority": 1,
+   "evidence": "30 Nov 2026: controller/package.out lists #105 (the same line changed on both sides as #110) and #106, #109, #112 (stacked on #105); owner_review_needed says the worker does not resolve such a clash and leaves it to the supervising session. The four pages have waited since 29 Nov 16:48Z. Project PJ08 (the sheet referrers can hand out) and the follow-up drafts that offer the who-to-call page cannot start until #106 and #112 are live, and PJ06's local pages are not live either.",
+   "expected_tour_acquisition_value": "High: the who-to-call page and its printable are what the referrer follow-ups and the handout project offer; the Evanston nursing-home and respite pages are the local-intent pages of PJ06.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "The four pages sit in a cut daily package with every suite passing, both links are in the RELATED list as decided, and the pull request says how the clash was settled.",
+   "lane": "publish",
+   "status": "ready",
+   "found_utc": "2026-11-30T09:49Z"
   }
  ],
  "completed": [
