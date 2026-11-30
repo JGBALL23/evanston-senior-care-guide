@@ -9041,8 +9041,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfB6D77P4U5AcVa1tP",
-   "utc": "2026-11-30T01:12Z",
-   "since_utc": "2026-11-30T01:12Z"
+   "utc": "2026-11-30T01:13Z",
+   "since_utc": "2026-11-30T01:12Z",
+   "productive_min": 2,
+   "deliverables": [
+    "project:PJ11 investigate"
+   ]
   },
   "monitor": {
    "last_utc": "2026-11-29T16:47Z"
@@ -14523,14 +14527,23 @@
     "metric": "Genuine visitors per post by ref tag; reactions and comments at the operator's checks; posts removed or declined.",
     "why": "30 Nov 2026, each item read in the records or at its source that day. Facebook group posts are the only channel with visitors: 21 of 33 genuine visitors, 23-29 Nov (ops/cloud.json scoreboard.daily). A post brings 3 to 7 (fb-rp-1122: 7, fb-nsh-1126: 5, fb-lkf-1129: 4, fb-evsk-1125: 3; scoreboard notes). The operator's log of 29 Nov: fb-lkf-1129 '0 reactions, no comments' two hours after posting; fb-lkf-1129, fb-nsh-1126 and fb-evsk-1125 'no reactions/comments' at 23:36Z. Every post text so far ends with its link in the post body: 6 of 6 in ops/growth.json ready; the operator's rule OP1 puts the link last. Outside evidence: Meta's own report says the most common thing people see in Feed is posts without links (https://transparency.meta.com/reports/widely-viewed-content-report/); a 2026 trade report says Meta is testing a limit of two link posts a month in the post body for professional-mode profiles and Pages and that links in comments are not limited; it does not say whether group posts from a personal profile are affected (https://www.socialmediaexaminer.com/what-facebooks-new-link-rules-mean-for-your-2026-strategy/). NOT known: whether Joseph's profile is in professional mode, and whether the composer shows a notice about links. Joseph, 29 Nov 18:29 Chicago: \"you can do whatever it takes to get more eyes\". Supervisor's judgment, NOT evidence: the form of the post, not the number of posts, is what limits reach in these groups. The kill rule tests it.",
     "plan": "1. In the note of the next post text handed to the operator, ask it to record two facts: is the profile in professional mode; does the composer show a notice that a post may reach more people without a link. 2. Write new posts in two forms for comparable groups and slots. Form A is today's: a short text and the link last in the body. Form B carries the useful content itself (for example the five questions to ask on a tour), the disclosure, and one real question to the group; its link goes in the first comment, posted by the operator, where the group's rules allow links in comments; where they do not, or the operator does not post first comments, form B keeps the link last in the body and only the content differs. The disclosure stays in the post body in both forms. 3. Each form has its own clean ref tag. Compare visitors per post and reactions over at least 4 posts of each form. 4. Keep the better form as the standard and write the result into PJ03. The operator's limits (one post a Chicago day, 5 in 7 days, 7 days per group, no text twice in 7 days) and each group's rules are unchanged.",
-    "next_step": "Prepare the first form-B text for the first free slot after the texts already ready (30 Nov, 2 Dec, 3 Dec), with its own tag, the first-comment text and the note to the operator from step 1.",
+    "next_step": "Prepare the second form-B text for the next calendar slot whose group allows it (Mon 7 Dec Lake Forest, #employed, or Tue 8 Dec Winnetka), on a topic that also has a form-A post, after reading the operator's answers to the two facts on P-EDG-1205-B if recorded.",
     "kill_when": "After 4 posts of each form: form B brings fewer than 1.5 times the genuine visitors per post of form A. Then drop form B and close.",
     "id": "PJ11",
     "status": "active",
     "stage": "investigate",
     "added_utc": "2026-11-30T00:43Z",
     "added_by": "supervisor",
-    "log": []
+    "log": [
+     {
+      "utc": "2026-11-30T01:13Z",
+      "run": "cse_014eaiSfB6D77P4U5AcVa1tP",
+      "result": "Step 1-2 artifact: ops/growth.json ready item P-EDG-1205-B (post_text, form B, tag fb-edg-1205b) for the PJ03 calendar slot Sat 5 Dec, Edgewater Chicago Neighborhood News (6.9K members, never posted; no rules list, operator re-reads on the day). First free slot after the ready texts of 30 Nov (fb-rp-1130), 2 Dec (fb-evsk-1202 or fb-evsk-wtc) and 3 Dec (fb-nsh-1203): caps hold at 4 of 5 in the trailing 7 days. Form B: the useful content is in the body (the observation-status rule for the 3-day inpatient stay, scoped to Original Medicare with the Medicare Advantage waiver named; Medicare does not pay long-term care, assisted living named as a setting; Medicaid or private LTC insurance as the routes Medicare.gov names), one real question to the group, disclosure in the body, link to /guides/does-medicare-pay-for-senior-care/ in the operator's first comment; a fallback text with the link last in the body when comments with links are not allowed. Comparison partner: form-A post fb-rp-1130 (same topic and landing page, 30 Nov). The operator note asks the two facts of plan step 1 (professional mode; composer notice about links). Sources read 30 Nov 2026: medicare.gov/coverage/skilled-nursing-facility-snf-care and medicare.gov/coverage/long-term-care (quotations in the item's checks); landing URL with tag 200 the same day. No dollar figures, so the text does not expire at year end. Group sizes differ (Rogers Park 49.5K vs Edgewater 6.9K): compare visitors per post and per 1K members.",
+      "stage": "investigate"
+     }
+    ],
+    "not_before_utc": "2026-12-01T06:00Z",
+    "updated_utc": "2026-11-30T01:13Z"
    }
   ],
   "projects_about": "Since 2026-11-28T00:07Z, on Joseph's words of 27 Nov 2026 18:05 Chicago: \"Treat growth opportunities as projects worth developing, not checkboxes to complete.\" \"Stop optimizing for finishing the queue and start optimizing for growing the business.\" Projects are the main work; frontier questions feed new projects.",
