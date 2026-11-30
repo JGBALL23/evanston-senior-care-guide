@@ -289,6 +289,22 @@
    "found_utc": "2026-11-29T16:50Z",
    "not_before_utc": "2026-12-12T15:00Z",
    "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
+  },
+  {
+   "id": "ACQ-293",
+   "task": "Verify the who-to-call printable (PR #112, commit 4c86e8e) against its sources",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "followup",
+   "key": "verify-live:evanston-who-to-call:4c86e8e",
+   "priority": 1,
+   "evidence": "PR #112 commit 4c86e8e on claude/who-to-call-sheet (project PJ08)",
+   "expected_tour_acquisition_value": "quality gate before the sheet is offered to referrers",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "project": "PJ08",
+   "status": "ready",
+   "found_utc": "2026-11-30T00:32Z"
   }
  ],
  "completed": [
@@ -8995,8 +9011,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbwnAhTex9F4wbvQ1d",
-   "utc": "2026-11-30T00:27Z",
-   "since_utc": "2026-11-30T00:27Z"
+   "utc": "2026-11-30T00:33Z",
+   "since_utc": "2026-11-30T00:27Z",
+   "current": {
+    "what": "project:PJ08",
+    "since_utc": "2026-11-30T00:33Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-11-29T16:47Z"
@@ -12481,8 +12501,10 @@
     "outcome": "organization replies, placements live, referral visitors",
     "owner_wip_limit": 3,
     "plan_cooldown_hours": 72,
-    "open_prs": [],
-    "owner_open": 1,
+    "open_prs": [
+     112
+    ],
+    "owner_open": 2,
     "cooldown_until_utc": "2026-12-02T06:13Z",
     "last_planned_utc": "2026-11-29T06:13Z",
     "last_plan_result": "29 Nov 2026: read the opportunity map for referral_partnerships items with an ACT verdict and channel_yield. The only unhandled ACT (R12, Edgewater Village Chicago) was handed off this session as Gmail draft em-1129a (PJ07) and set to waiting. R8 now holds three proposals without a response, so the…"
