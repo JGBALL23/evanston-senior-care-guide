@@ -966,6 +966,8 @@ function renderResult() {
         <a class="btn btn--quiet" href="#tour" data-beacon="tour">See the full tour checklist</a>
       </div>
 
+      <p class="narrow-p remind-line">Not deciding yet? Add one reminder for Monday, 11 January, to your own calendar: <a href="/downloads/remind-me-january.ics" download="Senior-Care-Reminder-January.ics">download the calendar file</a> or <a href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Look+again+at+senior+care+options+for+your+parent&amp;dates=20270111%2F20270112&amp;details=The+reminder+you+set+on+Evanston+Senior+Care+Guide.+The+free+tour+checklist%2C+the+twelve+questions+and+the+guides%3A+https%3A%2F%2Fevanstonseniorcareguide.com%2F%3Fref%3Dcal-jan%23tour" rel="noopener" target="_blank">add it to Google Calendar</a>. It links back to the free tour checklist and asks for no name, email or phone number.</p>
+
       <p class="res__fine">${esc(DISCLAIMER)} This is not a diagnosis, and it
         does not guarantee placement or insurance coverage.</p>
     </div>

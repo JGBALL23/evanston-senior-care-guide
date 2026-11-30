@@ -19,3 +19,7 @@
 *.ico       binary
 *.pdf       binary
 *.zip       binary
+
+# iCalendar files keep CRLF line ends (RFC 5545 requires them); 30 Nov 2026,
+# for _dist/downloads/remind-me-january.ics.
+*.ics       -text
