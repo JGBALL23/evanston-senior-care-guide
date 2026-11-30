@@ -9055,10 +9055,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-11-30T16:22Z",
+  "utc": "2026-11-30T16:58Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-323 done; ACQ-322 waiting_on_data (1 Dec package cut)",
-  "why": "Worked: #119 confirmed live; #106/#109/#112 rebased on main per decision B, all suites pass, for the 1 Dec package. stopped: no-worthwhile-work; resume: sweep angles due 17:42Z"
+  "picked": "none",
+  "why": "Worked: idle-check start, examined the four TOURS FIRST items, none qualifies today; stopped: no-worthwhile-work; resume: sweeps due from 17:42Z, backlog discovery 19:33Z, new Chicago day 1 Dec 06:00Z"
  },
  "last_verified_action": "ACQ-323 done 2026-11-30T16:14Z: #119 merged 2026-11-30T15:00Z; ops/live.json shows main 71be59e published 15:31Z. Its only content #105 is merged on GitHub (closed, merged true), so nothing i…",
  "last_stop": {
@@ -9140,7 +9140,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "Next due: ACQ-238 (audit check-illinois-inspection-records) and ACQ-243 (Life Plan guide revival) at 15:00Z, monitor 16:29Z, sweeps publish-ready/freshness/competitor-gaps from 17:42Z, backlog discovery after 19:33Z, package cut 1 Dec 05:00Z. Waiting on the supervising session: decision B (#106 stack vs #110 related link, ACQ-322) and Joseph's own merge of #104 (ACQ-212); ACQ-118 waits on the ilga.gov texts.",
+ "next_discovery": "Sweep angles publish-ready, freshness and competitor-gaps come due from 17:42Z and backlog discovery at 19:33Z; the 8 Dec Winnetka Medicare post text waits for room in the distribution lane; #104 (irs.gov source host) waits on Joseph for ACQ-212.",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -9807,14 +9807,66 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbDuWfX5rSCLJ6Phse",
-   "utc": "2026-11-30T16:57Z",
-   "since_utc": "2026-11-30T16:57Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-11-30T16:13Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbDuWfX5rSCLJ6Phse",
+    "start_utc": "2026-11-30T16:57Z",
+    "end_utc": "2026-11-30T16:58Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: idle-check start, examined the four TOURS FIRST items, none qualifies today; stopped: no-worthwhile-work; resume: sweeps due from 17:42Z, backlog discovery 19:33Z, new Chicago day 1 Dec 06:00Z",
+    "done": 0,
+    "changed": 0,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 30,
+    "next_due_utc": "2026-11-30T17:42Z",
+    "plan_due": false,
+    "saturated": [
+     "distribution",
+     "partnerships"
+    ],
+    "budget_used_hours_24h": 4.6,
+    "budget_used_hours_7d": 16.8,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Started by Make's idle check with work_now false; took the lock and ran TOURS FIRST. (1) Facebook: next slot without text is Tue 8 Dec Winnetka (topic 1 Medicare, #employed); add rejected by the gate (distribution has 6 of 3 items waiting on the operator), not rephrased. (2) Referrers: partnerships lane saturated; today's 2 Gmail drafts already made (ACQ-301). (3) Live pages: 3 changed this Chicago day (ACQ-314 VA, ACQ-317 estate recovery, ACQ-320 advance directive); the pages with Search Console impressions in the 25 Nov read (does-medicare-pay 781, va-caregiver 84, preadmission 42, medicare-home-health 44, benefit-access 31, msp 25, dme 25, elder-abuse 24) were all changed in the last 14 …",
+    "resume_when": "sweep angles publish-ready, freshness and competitor-gaps from 17:42Z; planner cooldown ends 18:38Z; backlog discovery 19:33Z; the live-page and new-page caps reset at 06:00Z on 1 Dec (Winnetka 8 Dec post text once the distribution lane ha…",
+    "sweep_due_left": [],
+    "sessions_24h": 27,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSb4dQ4dKape9YFcvQc",
     "start_utc": "2026-11-30T16:11Z",
@@ -14052,7 +14104,7 @@
    }
   ],
   "next": {
-   "written_utc": "2026-11-30T16:22Z",
+   "written_utc": "2026-11-30T16:58Z",
    "eligible_now": 0,
    "next_due": [
     {
