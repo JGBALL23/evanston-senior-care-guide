@@ -329,6 +329,27 @@
    "found_utc": "2026-11-30T17:44Z",
    "not_before_utc": "2026-12-01T06:00Z",
    "note": "TOURS FIRST cap: 3 live-page improvements already on 30 Nov Chicago (ACQ-314, ACQ-317, ACQ-320)"
+  },
+  {
+   "id": "ACQ-329",
+   "task": "Build a guide on drafts: how do families pay for memory care in Illinois? What Medicare does and does not pay (custodial care), Illinois Medicaid (no general assisted-living memory care payment; Supportive Living Program dementia care settings for 65+ with a dementia diagnosis; nursing home Medicaid), VA Aid and Attendance, long-term care and life insurance, each in a sentence or two linking the live guide that covers it, with official sources (HFS SLP pages and the Dementia Care Settings list, Medicare.gov, VA.gov). Never rank or recommend communities; no Westminster Place prices.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:pay-for-memory-care-illinois",
+   "priority": 2,
+   "evidence": "Google autocomplete read 30 Nov 2026: 'how to pay for memory care' -> 'with no money', 'facility', 'in california', 'in texas', 'in florida' (state-specific demand), 'how to pay for dementia care', 'how to pay for assisted living memory care'; 'memory care vs assisted living' -> 'memory care assisted living that accepts medicaid', 'memory care assisted living medicaid', 'cost'. No guide on main or drafts has paying for memory care as its subject (slugs and h1 of build-guides.py on main and drafts, 30 Nov): illinois-memory-care-assisted-living covers IDPH requirements; illinois-supportive-living-program mentions dementia care settings in one paragraph. Not in DEMAND.md Open or Done. HFS sources found 30 Nov: SLP Dementia Care Settings list and FAQ PDFs, SLP resident fact sheet. New-page cap (2 per Chicago day) used on 30 Nov by the 6 AM routine's adult day guide and ACQ-302, so not before 1 Dec 06:00Z.",
+   "expected_tour_acquisition_value": "Memory care is a decision-stage, tour-producing need; a family asking how to pay for it is choosing a setting now. The page links the site's paying-for-care guides and the tour path.",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "page built on drafts by build-guides.py under ROUTINE.md with the five checks and quotecheck all FOUND, DEMAND.md Done line, and a review:<slug> task finished by an independent reader",
+   "score": 4.0,
+   "status": "waiting_on_data",
+   "found_utc": "2026-11-30T17:55Z",
+   "not_before_utc": "2026-12-01T06:00Z",
+   "note": "TOURS FIRST: 2 new pages already on 30 Nov Chicago (6 AM routine adult day guide; ACQ-302)"
   }
  ],
  "completed": [
@@ -9928,9 +9949,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSciitfu9nkMZwFCn42",
-   "utc": "2026-11-30T17:55Z",
+   "utc": "2026-11-30T17:56Z",
    "since_utc": "2026-11-30T17:42Z",
-   "productive_min": 15,
+   "productive_min": 16,
    "deliverables": [
     "review_packet:ops/reviews/adult-day-care-medicare-illinois-va.md",
     "correction:drafts 19be138",
@@ -14692,10 +14713,10 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-11-30T06:16Z",
-    "next_check_utc": "2026-11-30T18:16Z",
-    "last_result": "Same evidence and session as the build plan pass of 30 Nov 2026 (see plan-done build): it added ACQ-302 (rehab hospital or nursing-home rehab comparison); no other candidate passed.",
-    "last_added": 0
+    "last_checked_utc": "2026-11-30T17:56Z",
+    "next_check_utc": "2026-12-01T05:56Z",
+    "last_result": "Read 30 Nov 2026: Google autocomplete for 'assisted living vs nursing home', 'memory care vs assisted living', 'when is it time for assisted living', 'how to pay for memory care', 'evanston senior'; slugs and h1 on main and drafts; DEMAND.md Open and Done; HFS search results for Supportive Living P…",
+    "last_added": 1
    },
    {
     "id": "publish-ready",
@@ -14879,6 +14900,7 @@
    }
   ],
   "sweep_log": [
+   "2026-11-30T17:56Z asset-gaps +1: Read 30 Nov 2026: Google autocomplete for 'assisted living vs nursing home', 'memory care vs assisted living', 'when is it time for assisted living', 'how to p…",
    "2026-11-30T17:45Z freshness +0: Read 30 Nov 2026: every dollar figure in main's _dist/guides (grep), mapped to the queued refreshes ACQ-043 (Medicare 2027, 8 Dec), ACQ-076 (VA pension 1 Dec r…",
    "2026-11-30T17:44Z competitor-gaps +1: Read 30 Nov 2026: Search Console read of 25 Nov (Make) per page; web results for 'does medicare pay for home health aides' (Healthline, AARP, NerdWallet, Fortu…",
    "2026-11-30T17:42Z publish-ready +1: Checked 30 Nov 2026: drafts vs main build-guides.py slugs; one drafts page not on main: adult-day-care-medicare-illinois-va (6 AM routine, drafts dcf1f5a, 30 N…",
@@ -14937,8 +14959,7 @@
    "2026-11-25T06:37Z demand-questions +0: 2026-11-25: DEMAND.md Open holds 2 (unsafe discharge; AL rate rise after reassessment, both added 24 Nov 06:34Z, not yet 30 h old). Searched public caregiver Q…",
    "2026-11-25T06:33Z asset-gaps +1: 2026-11-25: guide index (32 main, 39 drafts), DEMAND Open/Done read. Candidates: (1) long-term care insurance claims for assisted living: 4 dated public family…",
    "2026-11-25T06:30Z draft-review +0: 2026-11-25: main...drafts has 7 guide slugs not on main; all 7 have packets in ops/reviews/ (all in publish batch #90). No unreviewed draft.",
-   "2026-11-25T01:43Z publish-ready +0: Same read as the publish plan pass at 01:45Z: 7 of 7 qualifying pages are in open #90; the only content change on drafts since porting (fast-appeal additions 5…",
-   "2026-11-25T00:50Z live-accuracy +3: quotecheck --all on main 4dc2468: 32 live guides; 1 NOT FOUND (illinois-pace-program, 'scheduled to begin in June 2024'), 2 NEAR MATCH (preadmission-screening,…"
+   "2026-11-25T01:43Z publish-ready +0: Same read as the publish plan pass at 01:45Z: 7 of 7 qualifying pages are in open #90; the only content change on drafts since porting (fast-appeal additions 5…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
