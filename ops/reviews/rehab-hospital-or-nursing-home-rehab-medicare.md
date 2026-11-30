@@ -74,3 +74,22 @@ Reopened: item 5 (the observation-status sentence says the fast appeal guide exp
 Reader: agent in cse_014eaiSe7Ws8vgQmthUHLCKE
 
 Corrections applied: drafts 99bc0db, 2026-11-30, cse_014eaiSe7Ws8vgQmthUHLCKE (item 5 rewritten from Medicare.gov 'Appeal when a hospital changes your status' (SRC mappeal_status_change, added to the page's sources): no SNF payment after the change, fast appeal for stays from 14 Feb 2025, CMS-10868, ask for the notice, best while still in hospital, Medicare Advantage: ask the plan; past-stay process not mentioned. A5 not applied: 42 CFR on eCFR is not an allowed citation host under ROUTINE.md).
+
+## Reader check 2026-11-30 (second)
+
+Independent reader, drafts 99bc0db (clone /tmp/reader2-rehab-hospital-or-nursing-home-rehab-medicare, nothing changed). quotecheck: 18 quotations, 18 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 5 cited pages, 0 unreadable. I fetched the new source myself today (HTTP 200): Medicare.gov "Appeal when a hospital changes your status from "inpatient" to "outpatient getting observation services"" (breadcrumb: Filing an appeal > Appeals in Original Medicare). The commit changes one paragraph and adds that page to the Sources list.
+
+1. "If the hospital admitted your parent as an inpatient and then changed the status to an outpatient getting observation services, Medicare.gov's page on appealing that change, in its Original Medicare appeals section, says: "Medicare won't pay if you go to a skilled nursing facility after you leave the hospital."" Source (page heading above; list under "This notice explains:"): "Medicare won't pay if you go to a skilled nursing facility after you leave the hospital." FOUND; same scope (inpatient changed to observation; Original Medicare section named in the sentence).
+2. "For a hospital stay on or after 14 February 2025, the patient has the right to ask for a fast appeal; the hospital should give a "Medicare Change of Status Notice (CMS-10868)" before your parent leaves, and the page says: "If you don't get this notice, ask for it."" Source, same heading: "If you were hospitalized on or after February 14, 2025, you'll have the right to ask for a fast appeal if you were admitted as a hospital inpatient and your status was changed to "outpatient getting observation services" during your hospital visit." and "you should get a "Medicare Change of Status Notice (CMS-10868)" before you leave the hospital. If you don't get this notice, ask for it." Both quotations FOUND; date matches; same scope.
+3. "It is best to appeal while your parent is still in the hospital." Source, same heading: "If possible, it's best to file an appeal while you're still in the hospital." Same scope.
+4. "If your parent is in a Medicare Advantage Plan, ask the plan." Source: the page is in "Appeals in Original Medicare" and does not mention Medicare Advantage; the guide's sentence 1 names that section, so the limit is stated plainly. Same scope (advice, not attributed to the page).
+5. "The fast appeal guide covers the other discharge notices." Link /guides/medicare-fast-appeal-hospital-rehab-discharge/ present on origin/main; that guide covers the Important Message from Medicare and the Notice of Medicare Non-Coverage. Same.
+6. Sources list: new link https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/original-medicare/appeal-part-a-hospital-status-change, HTTP 200 today, title matches the page. Same.
+
+Recommended additions (not defects; apply under Improve, verify later): A6, after item 3, for a parent already home: same heading, "However, you still have appeal rights and can ask for an appeal after you leave the hospital. Follow the instructions on your "Medicare Change of Status Notice (CMS-10868)." If you can't find the notice, contact your local BFCC-QIO to file an appeal." Scope: Original Medicare, status changed to observation, stay on or after 14 Feb 2025. A7, what a win means: same page, "What happens when my appeal is decided?": "You may qualify for a Medicare-covered skilled nursing facility stay within 30 days of your discharge from this hospital stay (if other coverage requirements are also met)." Same scope. A5 from the previous check remains open (not applied, citation host).
+
+Reader: agent in cse_014eaiSe7Ws8vgQmthUHLCKE
+Corrections verified
+Reader: agent in cse_014eaiSe7Ws8vgQmthUHLCKE
+
+Corrections applied: drafts 9fefaa8, 2026-11-30, cse_014eaiSe7Ws8vgQmthUHLCKE (A6 and A7 from the second reader check).

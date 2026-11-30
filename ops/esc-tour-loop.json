@@ -291,14 +291,14 @@
    "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
   },
   {
-   "id": "ACQ-307",
+   "id": "ACQ-309",
    "task": "Verify the corrections to rehab-hospital-or-nursing-home-rehab-medicare",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify:rehab-hospital-or-nursing-home-rehab-medicare:99bc0db",
+   "key": "verify:rehab-hospital-or-nursing-home-rehab-medicare:9fefaa8",
    "priority": 1,
-   "evidence": "drafts c997417 (ACQ-306)",
+   "evidence": "drafts c997417 (ACQ-308)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "impact": 3,
    "confidence": 4,
@@ -306,7 +306,7 @@
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-11-30T06:26Z"
+   "found_utc": "2026-11-30T06:29Z"
   }
  ],
  "completed": [
@@ -8612,6 +8612,56 @@
    },
    "done_utc": "2026-11-30T06:26Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-307",
+   "task": "Verify the corrections to rehab-hospital-or-nursing-home-rehab-medicare",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:rehab-hospital-or-nursing-home-rehab-medicare:99bc0db",
+   "priority": 1,
+   "evidence": "drafts c997417 (ACQ-306)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-11-30T06:26Z",
+   "result": "Independent reader (agent in cse_014eaiSe7Ws8vgQmthUHLCKE) checked drafts 99bc0db: quotecheck 18/18, 5/5 pages readable; the rewritten observation-status sentence matches Medicare.gov 'Appeal when a hospital changes your status' in wording and scope (Original Medicare appeals section; MA told to ask the plan); new source and fast-appeal link resolve. Corrections verified. Open recommended additions A6 (appeal after leaving via the notice or BFCC-QIO) and A7 (SNF stay within 30 days if the appeal succeeds); A5 not applicable (eCFR host).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/rehab-hospital-or-nursing-home-rehab-medicare.md (Reader check 2026-11-30 second)"
+   },
+   "done_utc": "2026-11-30T06:28Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-308",
+   "task": "Apply recommended additions A6 and A7 from the reader check of 99bc0db to rehab-hospital-or-nursing-home-rehab-medicare on drafts",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "add:rehab-hospital-or-nursing-home-rehab-medicare:a6-a7",
+   "priority": 1,
+   "evidence": "Reader check 2026-11-30 (second) in ops/reviews/rehab-hospital-or-nursing-home-rehab-medicare.md",
+   "expected_tour_acquisition_value": "completes the observation-status advice for families whose parent is already home",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "one Correct commit on drafts under Build's checks; packet line added; verify task added",
+   "status": "done",
+   "found_utc": "2026-11-30T06:28Z",
+   "result": "Applied A6 and A7 on drafts 9fefaa8 from Medicare.gov 'Appeal when a hospital changes your status' (re-read 30 Nov 2026): appeal rights after leaving the hospital (quoted), the notice's instructions or the local BFCC-QIO, and on a successful appeal the Part A inpatient deductible and a possible SNF stay within 30 days (quoted, with its 'if other coverage requirements are also met'). Checks: build 55 URLs, test.js 669/669, check-guides 3324/0, citations 149, mobile-nav skipped, quotecheck 20/20.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "drafts 9fefaa8"
+   },
+   "done_utc": "2026-11-30T06:29Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -8622,7 +8672,7 @@
   "picked": "ACQ-298 done, ACQ-299 done, ACQ-300 done; PJ09 step 2 (PR #115); PJ08 waiting; package second cut fbe3cb4",
   "why": "Worked: care cost calculator built and verified as PR #115, added to package #114 by a second cut; stopped: no-worthwhile-work; resume: 06:43Z planner and asset-gaps"
  },
- "last_verified_action": "ACQ-306 done 2026-11-30T06:26Z: Rewrote the reopened observation-status sentence on drafts 99bc0db from Medicare.gov 'Appeal when a hospital changes your status' (read 30 Nov 2026, added to s…",
+ "last_verified_action": "ACQ-308 done 2026-11-30T06:29Z: Applied A6 and A7 on drafts 9fefaa8 from Medicare.gov 'Appeal when a hospital changes your status' (re-read 30 Nov 2026): appeal rights after leaving the hospi…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -9371,16 +9421,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe7Ws8vgQmthUHLCKE",
-   "utc": "2026-11-30T06:26Z",
+   "utc": "2026-11-30T06:29Z",
    "since_utc": "2026-11-30T06:12Z",
-   "productive_min": 14,
+   "productive_min": 17,
    "deliverables": [
     "email_draft:Gmail drafts in threads 1a1f129632e71e43 and 1a1ef7c493e056b4; growth.json ready em-1130w, em-1130x",
     "guide:drafts ff1259b",
     "review_packet:ops/reviews/rehab-hospital-or-nursing-home-rehab-medicare.md",
     "correction:drafts c997417",
     "verification:ops/reviews/rehab-hospital-or-nursing-home-rehab-medicare.md (Reader check 2026-11-30)",
-    "correction:drafts 99bc0db"
+    "correction:drafts 99bc0db",
+    "verification:ops/reviews/rehab-hospital-or-nursing-home-rehab-medicare.md (Reader check 2026-11-30 second)",
+    "correction:drafts 9fefaa8"
    ]
   },
   "monitor": {
