@@ -326,6 +326,27 @@
    "done_when": "packet at ops/reviews/adult-day-care-medicare-illinois-va.md with its counts and verdict",
    "status": "ready",
    "found_utc": "2026-11-30T17:42Z"
+  },
+  {
+   "id": "ACQ-325",
+   "task": "Review pull request against main: add to the live guide medicare-home-health-care one short sourced section on what to do when the agency says Medicare home health visits are ending (Notice of Medicare Non-Coverage at least 2 days before covered services end; fast appeal to the BFCC-QIO no later than noon the day before the termination date; what the decision means for who pays), linking the live fast-appeal guide. Original Medicare terms; plan members per Medicare.gov's own wording. Independent reader verifies the commit (verify-live).",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:home-health-ending-fast-appeal",
+   "priority": 2,
+   "evidence": "Search Console read 25 Nov 2026 (Make): /guides/medicare-home-health-care/ 44 impressions, 0 clicks, position 47.6; queries 'does medicare pay for home health aides' (5, pos 56.6), 'does medicare cover home health aide' (3), 'medicare home health aide' (3), 'does medicare pay for any home health care' (3). Web results read 30 Nov 2026 for 'does medicare pay for home health aides' (Healthline, AARP, NerdWallet, Center for Medicare Advocacy issue brief on aide coverage) cover what to do when an agency cuts or ends aide care; our page does not. Medicare.gov 'Fast appeals' (read 30 Nov 2026) lists Home health agency (HHA) among covered providers: 'Notice of Medicare Non-Coverage' 'at least 2 days before covered services end'; request 'no later than noon the day before the termination date listed on the notice'. Medicare.gov home health services page (read 30 Nov 2026) has no appeal text. Our live fast-appeal guide covers HHA but the home-health guide's body never says services ending can be appealed. Live-page cap (3 per Chicago day) used on 30 Nov, so not before 1 Dec 06:00Z.",
+   "expected_tour_acquisition_value": "Answers the decision-stage moment when home health ends and a family weighs more help at home versus a move; better answer depth for the site's Medicare theme (its strongest search theme) keeps those searchers on a page with the tour path.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main from claude/home-health-ending-appeal with the section, every suite passing, quotecheck FOUND for each quotation, a verify-live task finished by an independent reader with 'Corrections verified'; PR number in the search lane's open_prs",
+   "score": 6.0,
+   "status": "waiting_on_data",
+   "found_utc": "2026-11-30T17:44Z",
+   "not_before_utc": "2026-12-01T06:00Z",
+   "note": "TOURS FIRST cap: 3 live-page improvements already on 30 Nov Chicago (ACQ-314, ACQ-317, ACQ-320)"
   }
  ],
  "completed": [
@@ -9826,13 +9847,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSciitfu9nkMZwFCn42",
-   "utc": "2026-11-30T17:42Z",
+   "utc": "2026-11-30T17:44Z",
    "since_utc": "2026-11-30T17:42Z",
-   "productive_min": 1,
-   "current": {
-    "what": "ACQ-324",
-    "since_utc": "2026-11-30T17:42Z"
-   }
+   "productive_min": 3
   },
   "monitor": {
    "last_utc": "2026-11-30T16:13Z"
@@ -14706,10 +14723,10 @@
     "evidence": "The ranking pages themselves, read in full; our pages on main.",
     "output": "Specific missing answers as one PR task per page, or demand topics; never copying anyone's text.",
     "why": "Closing real answer gaps is what lets a page outrank directories.",
-    "last_checked_utc": "2026-11-23T17:44Z",
-    "next_check_utc": "2026-11-30T17:44Z",
-    "last_result": "Search 'assisted living Evanston IL' 2026-11-23: top results are directories (seniorliving.org, caring.com, aplaceformom, seniorly). Read their structure vs our /assisted-living-evanston/ (what AL helps with, finding/checking communities, cost, tour questions, other care types, sources). What they …",
-    "last_added": 0
+    "last_checked_utc": "2026-11-30T17:44Z",
+    "next_check_utc": "2026-12-07T17:44Z",
+    "last_result": "Read 30 Nov 2026: Search Console read of 25 Nov (Make) per page; web results for 'does medicare pay for home health aides' (Healthline, AARP, NerdWallet, Fortune, Center for Medicare Advocacy issue brief); Medicare.gov home health services and Fast appeals pages; our live medicare-home-health-care …",
+    "last_added": 1
    },
    {
     "id": "freshness",
@@ -14773,6 +14790,7 @@
    }
   ],
   "sweep_log": [
+   "2026-11-30T17:44Z competitor-gaps +1: Read 30 Nov 2026: Search Console read of 25 Nov (Make) per page; web results for 'does medicare pay for home health aides' (Healthline, AARP, NerdWallet, Fortu…",
    "2026-11-30T17:42Z publish-ready +1: Checked 30 Nov 2026: drafts vs main build-guides.py slugs; one drafts page not on main: adult-day-care-medicare-illinois-va (6 AM routine, drafts dcf1f5a, 30 N…",
    "2026-11-30T09:33Z demand-questions +1: Read 30 Nov 2026: slugs and h1 of build-guides.py on drafts (52 guides), DEMAND.md Open (2 topics) and Done, the loop file's records (the selling-the-house top…",
    "2026-11-30T09:19Z draft-review +0: drafts f8cab78 vs main (30 Nov 2026): 5 drafts-only guide slugs, each with a packet in ops/reviews/ carrying its counts line, all ported to batch #110; no draf…",
@@ -14831,8 +14849,7 @@
    "2026-11-25T06:30Z draft-review +0: 2026-11-25: main...drafts has 7 guide slugs not on main; all 7 have packets in ops/reviews/ (all in publish batch #90). No unreviewed draft.",
    "2026-11-25T01:43Z publish-ready +0: Same read as the publish plan pass at 01:45Z: 7 of 7 qualifying pages are in open #90; the only content change on drafts since porting (fast-appeal additions 5…",
    "2026-11-25T00:50Z live-accuracy +3: quotecheck --all on main 4dc2468: 32 live guides; 1 NOT FOUND (illinois-pace-program, 'scheduled to begin in June 2024'), 2 NEAR MATCH (preadmission-screening,…",
-   "2026-11-25T00:49Z publish-ready +0: Read all 7 packets after this session's re-review. Qualify now: illinois-medicaid-pending-nursing-home, illinois-parent-refuses-to-move-guardianship, illinois-…",
-   "2026-11-24T18:37Z draft-review +2: 2 drafts on drafts not on main without a packet: illinois-medicaid-pending-nursing-home (drafts 4b5dca4) and illinois-parent-refuses-to-move-guardianship (cf6a…"
+   "2026-11-25T00:49Z publish-ready +0: Read all 7 packets after this session's re-review. Qualify now: illinois-medicaid-pending-nursing-home, illinois-parent-refuses-to-move-guardianship, illinois-…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
