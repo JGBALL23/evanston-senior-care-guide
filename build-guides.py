@@ -309,6 +309,12 @@ SRC = {
                         'https://hfs.illinois.gov/medicalclients/medicaidestaterecovery/guidetothemedicaidestaterecoveryprogram.html'),
     "hfs_estate_faq": ('Illinois HFS — Medicaid Estate Recovery, Frequently Asked Questions',
                        'https://hfs.illinois.gov/medicalclients/medicaidestaterecovery/faqs.html'),
+    "hfs_hardship_app": ('Illinois HFS — Application for Hardship Waiver (PDF)',
+        'https://hfs.illinois.gov/content/dam/soi/en/web/hfs/medicalclients/medicaidestaterecovery/hardshipwaiverenglish.pdf'),
+    "hfs_hardship_page": ('Illinois HFS — Hardship Waiver Application',
+        'https://hfs.illinois.gov/medicalclients/medicaidestaterecovery/hardshipwaiver.html'),
+    "hfs_hardship_guide": ('Illinois HFS — Hardship Waiver Application: Short Guide for Completion (PDF)',
+        'https://hfs.illinois.gov/content/dam/soi/en/web/hfs/medicalclients/medicaidestaterecovery/estaterecoveryhardshipwaiverguideenglish.pdf'),
     "hfs_estate_liens": ('Illinois HFS — Liens and Estate Recovery',
                         'https://hfs.illinois.gov/medicalclients/medicaidestaterecovery/liensandestaterecovery.html'),
     "mhospice": ('Medicare.gov — Hospice care',
@@ -2082,7 +2088,7 @@ GUIDES = [
         "bridge": ("Estate recovery is a question about money after the fact. It sits "
                "downstream of a more immediate one: what level of care your parent "
                "needs now."),
-        "reviewed": "2026-11-26",
+        "reviewed": "2026-11-30",
         # Joined the library on this date; re-read and corrected on the review date
         # above (accuracy audit, b73f29c, verified 26 Nov 2026). Keeps the
         # library-level dates where they were.
@@ -2103,7 +2109,8 @@ GUIDES = [
                    "spouse, a child under 21, or a blind or disabled child of any age "
                    "survives. Heirs are "
                    "never required to pay a claim from their own money."),
-        "sources": srcs("hfs_estate_guide", "hfs_estate_faq", "hfs_estate_liens"),
+        "sources": srcs("hfs_estate_guide", "hfs_estate_faq", "hfs_estate_liens",
+                        "hfs_hardship_page", "hfs_hardship_app", "hfs_hardship_guide"),
         "body": [
             ("What estate recovery actually is", [
                 "<p>Every state's Medicaid program is required to run an estate recovery "
@@ -2210,7 +2217,7 @@ GUIDES = [
                 "the claim from other funds. And as above, if selling would cost more "
                 "than the property is worth, HFS will not pursue a sale at all.</p>",
             ]),
-            ("The hardship waiver, and a deadline this guide could not verify", [
+            ("The hardship waiver, and its 60-day deadline", [
                 "<p>Heirs can ask HFS to waive a claim on grounds of undue hardship. Its "
                 "guide gives examples of what that can look like: the property was a "
                 "family business, farm or ranch that provided the heirs' main income for "
@@ -2219,15 +2226,42 @@ GUIDES = [
                 "would cause them to lose government help they currently receive. The "
                 "application is available on the HFS site in six languages, and the "
                 "heir must request the waiver and supply the proof HFS asks for.</p>",
-                "<p><strong>This guide went looking for how long heirs have to request "
-                "that waiver after being notified, and could not find a deadline stated "
-                "on either HFS page it read.</strong> Secondary sources online quote a "
-                "60-day window, but that figure was not read off a primary HFS page, so "
-                "it does not appear here. If a hardship waiver matters to your family, "
-                "ask HFS directly &mdash; the Department of Human Services Helpline is "
-                "<strong>1-800-843-6154</strong> (TTY 1-866-324-5553), Monday to Friday "
-                "&mdash; or ask an elder law attorney, rather than relying on a deadline "
-                "repeated secondhand.</p>",
+                # Deadline (ESCG worker ACQ-317, 30 Nov 2026): HFS's own application and
+                # its Short Guide state it; the earlier text said none could be found.
+                "<p><strong>The deadline is short.</strong> HFS&rsquo;s "
+                "Application for Hardship Waiver tells the applicant to return it "
+                "with supporting documents &ldquo;no more than 60 calendar days "
+                "from the date on the Notice of Right to Request Waiver or Estate "
+                "Recovery accompanying this application,&rdquo; and says it "
+                "&ldquo;will not be considered&rdquo; if the application or any "
+                "supporting documentation is submitted later than that. If HFS "
+                "asks for more information after a timely application, the "
+                "documents &ldquo;must be returned within 45 calendar days from "
+                "the date in which the information was requested.&rdquo; HFS&rsquo;s "
+                "Short Guide for Completion adds that the decision comes by letter "
+                "and, if the request is denied, &ldquo;the applicant has 60 "
+                "calendar days to submit a written request for review of the "
+                "denial.&rdquo; Each person asking for hardship consideration "
+                "sends a separate application. Count the days from the date on "
+                "the notice, not from the day it arrived.</p>",
+                "<p>Who can ask: HFS&rsquo;s Short Guide says &ldquo;A hardship "
+                "applicant cannot qualify for a hardship waiver if they are not an "
+                "heir or legatee (named in the Will),&rdquo; and that &ldquo;An "
+                "undue hardship does not exist solely because recovery would "
+                "prevent applicants from receiving an inheritance.&rdquo; For the "
+                "family-business ground it adds that the property must produce "
+                "&ldquo;50% or more of their livelihood.&rdquo;</p>",
+                "<p>Where to send it: HFS&rsquo;s Hardship Waiver page says the "
+                "application, the supporting documents and any written request "
+                "for review of a denial can be submitted through its secure "
+                "Information Portal or mailed to the Illinois Department of "
+                "Healthcare and Family Services, Bureau of Collections &ndash; "
+                "Technical Recovery Section, P.O. Box 19174, Springfield, Illinois "
+                "62794-9174. To ask for more time to send documents HFS requested, "
+                "contact that office: the application gives 217-785-8711, while "
+                "the Short Guide and the Hardship Waiver page give 217-785-2711, "
+                "so if one does not answer, try the other. An elder law attorney "
+                "can also help with the proof HFS asks for.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>Estate recovery is a question about what happens <em>after</em> "
