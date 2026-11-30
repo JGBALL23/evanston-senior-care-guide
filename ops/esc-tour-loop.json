@@ -289,6 +289,25 @@
    "found_utc": "2026-11-29T16:50Z",
    "not_before_utc": "2026-12-12T15:00Z",
    "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
+  },
+  {
+   "id": "ACQ-314",
+   "task": "Improve the live guide va-nursing-home-and-respite-care: replace the sentence saying the guide has not verified the Illinois Veterans' Homes' costs or admission rules with what the Illinois Department of Veterans' Affairs now publishes (who is eligible, the income-based monthly maintenance charge and its maximum, who pays nothing, what the fee covers, spouses only at Anna and Quincy, the Chicago home's skilled nursing and memory care beds), as a small tested review pull request against main from claude/va-state-homes-cost.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:va-state-homes-cost-eligibility",
+   "evidence": "Google autocomplete 30 Nov 2026: 'illinois veterans home at chicago', 'illinois veterans home manteno', 'state veterans home eligibility'. Search Console read 25 Nov: /guides/va-nursing-home-and-respite-care/ 20 impressions, position 45. Live text on main f6ef68e: 'This guide has not verified the homes' costs or admission rules.' IDVA Veterans Home FAQs and Veterans' Home at Chicago pages (veterans.illinois.gov, allowed host illinois.gov) read 30 Nov 2026 state eligibility, the maximum monthly contribution and what the fee includes. Different element from pending #111 (title and description only).",
+   "expected_tour_acquisition_value": "A veteran's family near Evanston deciding on nursing care gets the cost and admission answer they search for on this site instead of on a directory; the page keeps its readers into the assessment and tour path.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review pull request against main open with the section rewritten from IDVA's own words, every quotation FOUND by the quotation checker, every suite passing, and a verify-live task for the commit queued or finished by an independent reader",
+   "score": 6.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-11-30T07:06Z"
   }
  ],
  "completed": [
@@ -9551,8 +9570,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbYCr8LqoFfqd1ZK8B",
-   "utc": "2026-11-30T07:03Z",
-   "since_utc": "2026-11-30T07:03Z"
+   "utc": "2026-11-30T07:06Z",
+   "since_utc": "2026-11-30T07:03Z",
+   "productive_min": 3,
+   "current": {
+    "what": "ACQ-314",
+    "since_utc": "2026-11-30T07:06Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-11-30T04:29Z"
@@ -13972,6 +13996,26 @@
    "exhausted_until_utc": "",
    "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-11-30T07:06Z",
+     "run": "cse_014eaiSbYCr8LqoFfqd1ZK8B",
+     "key": "search-illinois-veterans-home-queries",
+     "avenue": "search",
+     "lane": null,
+     "candidates": 3,
+     "added": 1,
+     "result": "Read 30 Nov 2026: Google autocomplete for 'illinois veterans home' (quincy, manteno, at chicago, lasalle, reviews) and 'state veterans home illinois' ('state veterans home eligibility'); Search Console read of 25 Nov in cloud.json (va-nursing-home-and-respite-care 20 impressions, position 45, 0 clicks); the live secti…"
+    },
+    {
+     "utc": "2026-11-30T07:06Z",
+     "run": "cse_014eaiSbYCr8LqoFfqd1ZK8B",
+     "key": "needs-medicare-plan-when-parent-moves-to-nursing-home",
+     "avenue": "needs",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "Read 30 Nov 2026: Google autocomplete for 'medicare advantage nursing home', 'medicare advantage assisted living', 'institutional special needs plan', 'change medicare plan when moving to nursing home' (no suggestions for the last); build-guides.py on main (f6ef68e) and drafts. Candidates: (A) a guide on what happens …"
+    },
     {
      "utc": "2026-11-30T07:02Z",
      "run": "cse_014eaiSdkgEr2Yk5NMZWDWRB",
