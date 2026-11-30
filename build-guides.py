@@ -672,20 +672,23 @@ CALC_SRC_LINE = ("CareScout 2025 Cost of Care Survey, rates collected July to "
 # (value, label, annual figure, basis shown with the result)
 CALC_KINDS = [
     ("al", "Assisted living", F["al_annual"],
-     "Illinois statewide median for assisted living (" + F["al_median"] +
-     " a month, private one-bedroom). "),
+     "Illinois statewide median of private pay rates for assisted living (" +
+     F["al_median"] + " a month, private one-bedroom). "),
     ("nhs", "Nursing home, semi-private room", F["nh_semi_annual"],
      "Illinois statewide median for a semi-private nursing home room (" +
-     F["nh_semi"] + " a month). "),
+     F["nh_semi"] + " a month; the survey&rsquo;s yearly figure is the daily "
+     "rate times 365). "),
     ("nhp", "Nursing home, private room", F["nh_private_annual"],
      "Illinois statewide median for a private nursing home room (" +
-     F["nh_private"] + " a month). "),
+     F["nh_private"] + " a month; the survey&rsquo;s yearly figure is the daily "
+     "rate times 365). "),
     ("home", "A caregiver at home (non-medical)", F["inhome_annual"],
      "Illinois statewide median for a non-medical caregiver at home (" +
      F["inhome_hourly"] + " an hour; the survey&rsquo;s yearly figure is "
      "based on 44 hours a week for 52 weeks). "),
     ("day", "Adult day health care", F["adult_day_annual"],
-     "Illinois statewide median for adult day health care (" +
+     "Illinois statewide median for adult day health care, private pay or "
+     "community subsidy rates, not government-subsidized rates (" +
      F["adult_day_daily"] + " a day; the survey&rsquo;s yearly figure is "
      "based on 5 days a week for 52 weeks). "),
 ]
@@ -8383,8 +8386,10 @@ GUIDES = [
                    "</strong> and adult day health care five days a week <strong>" +
                    F["adult_day_annual"] + "</strong>. The calculator below multiplies "
                    "the one you choose by the number of years and the yearly increase "
-                   "you assume. These are statewide figures, not Evanston prices and "
-                   "not any community&rsquo;s quote."),
+                   "you assume. These are statewide medians of the private pay rates the "
+                   "survey collected (for adult day care, private pay or community "
+                   "subsidy rates; government-subsidized rates are not included), not "
+                   "Evanston prices and not any community&rsquo;s quote."),
         "sources": srcs("carescout", "carescout_method"),
         "body": [
             ("Work out an estimate", [
@@ -8406,16 +8411,20 @@ GUIDES = [
                 "Illinois rows of its state tables, so they are statewide, not "
                 "Evanston prices.</p>",
                 "<p>Each yearly figure has its own basis, printed under the "
-                "survey&rsquo;s tables. Assisted living is the monthly rate as "
-                "reported for a private, one-bedroom unit, times 12 months. The "
-                "nursing home figures are the monthly rates for a semi-private and "
-                "a private room, times 12. The home care figure is " +
+                "survey&rsquo;s tables and in its methodology. Assisted living is "
+                "the monthly private pay rate as reported for a private, one-bedroom "
+                "unit, times 12 months; where a community gave a range of rates, the "
+                "survey used the average of its high and low. The nursing home "
+                "figures are based on the daily rates for a semi-private and a "
+                "private room, times 365. The home care figure is " +
                 F["inhome_hourly"] + " an hour for a non-medical caregiver, based "
                 "on 44 hours a week for 52 weeks; when you change the hours, the "
                 "calculator scales it to your hours. The adult day figure is based "
                 "on 5 days a week for 52 weeks, at " + F["adult_day_daily"] +
                 " a day as reported; when you change the days, the calculator "
-                "scales the yearly figure to your days.</p>",
+                "scales the yearly figure to your days. The adult day figure covers "
+                "private pay rates or, where they apply, community subsidy rates; "
+                "the survey does not capture government subsidy rates.</p>",
                 "<p>The calculator adds no yearly increase of its own. If you enter "
                 "one, it is your assumption, applied once a year from the second "
                 "year on. The <a href=\"/guides/assisted-living-cost-illinois/\">"
