@@ -8950,6 +8950,33 @@
     "ref": "#117"
    },
    "done_utc": "2026-11-30T07:28Z"
+  },
+  {
+   "id": "ACQ-320",
+   "task": "Search title: name what families search for on the live guide illinois-advance-directive-power-of-attorney ('illinois advance directive', 'advance directive form illinois', 'medical power of attorney illinois'); small tested review pull request against main from claude/advance-directive-title",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:advance-directive-title",
+   "priority": 2,
+   "evidence": "Make Search Console read of 25 Nov 2026 (period 26 Oct-22 Nov): /guides/illinois-advance-directive-power-of-attorney/ 26 impressions, position 53.3, 0 clicks; queries 'advance directive form illinois' (3, pos 68.0), 'illinois advance directive' (3, pos 87.0), 'medical power of attorney illinois' (3, pos 23.3). Live title read 30 Nov on main _dist: 'Power of Attorney for Health Care in Illinois, Explained' (names neither advance directives nor forms, though the page has the section 'Where to get the forms, and free help filling them out'). Page title not changed in the last 14 days (last related work ACQ-113 audit). Same pattern as ACQ-235 and ACQ-284.",
+   "expected_tour_acquisition_value": "adult children preparing a parent's paperwork before a move see a result that names the forms they search for; more search clicks into a decision-stage page linked to the assessment and tour path",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review pull request against main changes only that guide's title and description (wording supported by its own answer and sources), build clean, every suite passes, quotecheck unchanged; PR number in planner/lanes[id=search]/open_prs",
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-11-30T09:12Z",
+   "result": "Review PR #118 (claude/advance-directive-title, 9486de1, from main): title of illinois-advance-directive-power-of-attorney now 'Illinois Advance Directive Forms and Health Care Power of Attorney' (66 chars) and description naming the four advance directives, the free state forms and the fixed order (150 chars), matching the Search Console queries 'illinois advance directive', 'advance directive form illinois' and 'medical power of attorney illinois' (read of 25 Nov: page 26 impr, pos 53.3, 0 clicks). h1, answer, body, sources and reviewed date unchanged; the page's forms section supports the wording. Checks: build clean; test.js 768/768; check-guides 3797/0; paying_nav 346/346; all tools tests; direct inquiry 29/29; quotecheck 5/5 found; the page's 3 cited URLs return 200 (check-citations reports 15 dead elsewhere on the site, unchanged by this PR); check-mobile-nav not run here (websockets missing).",
+   "lesson": "A guide whose title names only one of the documents it covers misses the broader query; the forms section already answered it.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#118"
+   },
+   "done_utc": "2026-11-30T09:15Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -8960,7 +8987,7 @@
   "picked": "none",
   "why": "Worked: idle-check start, examined the tours-first program, nothing qualified; stopped: no-worthwhile-work; resume: 09:48Z planner and draft-review sweep due"
  },
- "last_verified_action": "ACQ-317 done 2026-11-30T07:28Z: Rolling accuracy PR #117 (claude/accuracy-20261130, head 3da572e) corrects illinois-medicaid-estate-recovery, the site's best-ranking guide: it said it could n…",
+ "last_verified_action": "ACQ-320 done 2026-11-30T09:15Z: Review PR #118 (claude/advance-directive-title, 9486de1, from main): title of illinois-advance-directive-power-of-attorney now 'Illinois Advance Directive Form…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -9709,8 +9736,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe5wNUBxHLWf7WibG9",
-   "utc": "2026-11-30T09:12Z",
-   "since_utc": "2026-11-30T09:12Z"
+   "utc": "2026-11-30T09:15Z",
+   "since_utc": "2026-11-30T09:12Z",
+   "productive_min": 4,
+   "deliverables": [
+    "pr:#118"
+   ]
   },
   "monitor": {
    "last_utc": "2026-11-30T04:29Z"
@@ -13798,9 +13829,10 @@
     "plan_cooldown_hours": 48,
     "open_prs": [
      111,
-     116
+     116,
+     118
     ],
-    "owner_open": 2,
+    "owner_open": 3,
     "cooldown_until_utc": "2026-12-01T09:58Z",
     "last_planned_utc": "2026-11-29T09:58Z",
     "last_plan_result": "Read 29 Nov 2026: Make's Search Console read of 25 Nov (period to 22 Nov, already in scoreboard), main's build-guides.py and _dist titles, descriptions and h1 of the pages with impressions, and main's git log since 1 Nov. The Medicare-and-assisted-living query cluster (most of the 1,242 impressions…"
