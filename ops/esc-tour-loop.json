@@ -9011,11 +9011,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbwnAhTex9F4wbvQ1d",
-   "utc": "2026-11-30T00:33Z",
+   "utc": "2026-11-30T00:34Z",
    "since_utc": "2026-11-30T00:27Z",
-   "productive_min": 0,
+   "productive_min": 2,
    "deliverables": [
-    "project:PJ08 build"
+    "project:PJ08 build",
+    "project:PJ09 build"
    ]
   },
   "monitor": {
@@ -14349,15 +14350,23 @@
     "metric": "Genuine visitors, checklist opens and tour-form views from posts that use the calculator as their hook; outside pages that link to it.",
     "why": "30 Nov 2026 (corrected 00:24Z; each item re-read in the records). Facebook groups are the only channel with visitors: 21 of 33 genuine visitors in the 7 Chicago days 23-29 Nov (ops/cloud.json scoreboard.daily). The operator may not post the same text twice within 7 days, so every week needs a new hook. Whether a cost hook pulls is NOT known: experiment E1 (cost-guide hook, Wilmette, 18 Nov) has no recorded result; its link tag was malformed on 7 of 9 landings (ops/cloud.json opportunities, OP1-wil-link-tag) and the operator was stopped from 19 Nov 16:22Z to 21 Nov 02:25Z, across both measuring times. The only query in the 25 Nov Search Console read that names a town is 'assisted living cost evanston il' (5 impressions, position 78). The owner on 29 Nov: \"how about other stuff that focuses on getting us tours\". Supervisor's judgment, NOT evidence: a tool that gives a family its own number is a stronger offer in a post than an article. The kill rule tests it; the first post with it must carry a clean tag so that it can be measured.",
     "plan": "1. One page with a calculator: kind of care, number of years, yearly increase; the result from the survey medians for the Chicago area that the cost guide already cites, with source and date. It says plainly that it is an estimate and shows no community's own prices. Nothing the visitor enters is stored or sent. 2. One Facebook post text that uses it as the hook, for the operator. 3. Measure by tag.",
-    "next_step": "Write the specification from the figures the live cost guide already cites (source and date for each), then build the calculator as one new page on a day with a free page slot, as a review pull request, with the readers and gates of any page.",
+    "next_step": "Build the calculator page from research/care-cost-calculator.md as a review pull request against main on the next Chicago day with a free new-page slot (at most 2 new pages a Chicago day including the 6 AM routine's), adding the in-home and adult day figures to F with a dated comment; independent reader on the page; then one Facebook post text with a clean ?ref= tag for the operator after it is live.",
     "kill_when": "By 15 Jan 2027: three posts with the calculator as hook and fewer than 10 genuine visitors from them in total.",
     "id": "PJ09",
     "status": "active",
-    "stage": "investigate",
+    "stage": "build",
     "added_utc": "2026-11-30T00:18Z",
     "added_by": "supervisor",
-    "log": [],
-    "updated_utc": "2026-11-30T00:24Z"
+    "log": [
+     {
+      "utc": "2026-11-30T00:34Z",
+      "run": "cse_014eaiSbwnAhTex9F4wbvQ1d",
+      "result": "Step 1 done: specification at research/care-cost-calculator.md on drafts (commit 8f8dac6). Read 30 Nov 2026: the live cost guide (main) and both CareScout 2025 Cost of Care Survey PDFs it cites (state tables 298701; methodology). Findings: (1) the cited source has no Chicago-area or Evanston figure (state tables only; the guide already says so), so the calculator uses Illinois statewide medians and says they are not Evanston figures; this corrects the project plan's \"Chicago area\" premise. (2) Illinois figures: assisted living $6,219/mo ($74,628/yr), nursing home semi-private $8,304, private $9,216 (all three already in F), in-home non-medical caregiver $82,368/yr at 44 h/week ($36/h), adult day $23,725/yr at 5 days/week ($91/day); private-duty nurse left out (1 h/week basis). (3) The survey publishes no rate of increase, so the yearly increase is the family's own entry, default 0%, with the guide's 'ask what the rate rose by' advice. Spec: one page /guides/care-cost-calculator/ via build-guides.py with its own /calc.js (no inline script, no network request, nothing stored or sent), inputs care type, years 1-10, hours or days, own increase; result first-year and total, source line; TOUR_CHECKLIST and TOUR_ASK beside it; no community prices; tests pin figures to F and a worked example (AL 3 yrs 0% = $223,884; 3% = $230,668).",
+      "stage": "build"
+     }
+    ],
+    "updated_utc": "2026-11-30T00:34Z",
+    "not_before_utc": null
    }
   ],
   "projects_about": "Since 2026-11-28T00:07Z, on Joseph's words of 27 Nov 2026 18:05 Chicago: \"Treat growth opportunities as projects worth developing, not checkboxes to complete.\" \"Stop optimizing for finishing the queue and start optimizing for growing the business.\" Projects are the main work; frontier questions feed new projects.",
