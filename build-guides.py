@@ -8647,14 +8647,15 @@ GUIDES = [
                    "Medicaid and the VA can, if your parent qualifies.</strong> "
                    "Medicare.gov lists &ldquo;Adult day health care&rdquo; as an "
                    "example of the long-term care Medicare doesn&rsquo;t cover, "
-                   "because &ldquo;most long-term care is non-medical.&rdquo; In "
+                   "because &ldquo;most long-term care is non-medical&rdquo;. In "
                    "Illinois, Adult Day Service is covered under the Department on "
-                   "Aging&rsquo;s Community Care Program for residents 60 or older "
-                   "who enrol in Medicaid, have non-exempt assets of $17,500 or "
-                   "less, and are assessed as at risk of nursing facility "
-                   "placement. The VA&rsquo;s Adult Day Health Care programme is "
+                   "Aging&rsquo;s Community Care Program for Illinois residents 60 or "
+                   "older who have non-exempt assets of $17,500 or less, are "
+                   "assessed as at risk of nursing facility placement, and apply "
+                   "for Medicaid (enrolling if they are eligible). The VA&rsquo;s Adult Day Health Care programme is "
                    "open to any enrolled veteran who is eligible for community care "
-                   "and meets the clinical criteria, though a copay may apply."),
+                   "and meets the clinical criteria, where a programme is available, "
+                   "though a copay may apply."),
         "sources": srcs("medicare_ltc_cov", "cms_adultday_keymsg", "idoa_adult_day",
                         "idoa_ccp", "hfs_elderly", "idoa_cacfp_2526", "va_adhc",
                         "idoa_helpline"),
@@ -8705,10 +8706,17 @@ GUIDES = [
                 "as the state Medicaid agency for the programme &mdash; lists "
                 "Adult Day Service as one of four services under its waiver for "
                 "&ldquo;Individuals 60 years of age or older who are at risk of "
-                "nursing facility placement&rdquo;, with the Department on Aging "
-                "as the operating agency. Services are coordinated locally "
+                "nursing facility placement&rdquo;, whose target groups it gives "
+                "as people aged 65 and older and people aged 60 through 64 who "
+                "are physically disabled, with the Department on Aging as the "
+                "operating agency. Services are coordinated locally "
                 "through Care Coordination Units; the Senior HelpLine, "
-                "1-800-252-8966, can connect your family to yours.</p>",
+                "1-800-252-8966, can connect your family to yours. If your parent "
+                "already gets Medicaid through a managed care plan, HFS says "
+                "customers who get their waiver services through an Illinois "
+                "Medicaid Managed Care Organization &ldquo;should contact their "
+                "care coordinator about the need for in home services and for "
+                "assistance with a referral.&rdquo;</p>",
             ]),
             ("What the VA pays through Adult Day Health Care", [
                 "<p>The VA&rsquo;s related benefit is Adult Day Health Care "
@@ -8742,6 +8750,12 @@ GUIDES = [
                 "<p><strong>CJE SeniorLife</strong><br>"
                 "1015 West Howard Street, Evanston, IL 60202<br>"
                 "(847) 492-1400</p>",
+                "<p>That list names only the organizations in the meal programme, not "
+                "every adult day provider. The Department on Aging&rsquo;s Adult "
+                "Day Service page says: &ldquo;To find an ADS provider that "
+                "participates in CCP in your area, use IDoA&rsquo;s map "
+                "tool&rdquo;, its <a href=\"https://webapps.illinois.gov/AGE/ProviderProfileSearch\">"
+                "Find a Provider</a> search.</p>",
                 "<p>Call ahead to confirm current availability, cost and whether "
                 "the programme fits your parent&rsquo;s needs &mdash; a published "
                 "list can go out of date between one release and the next. If "
