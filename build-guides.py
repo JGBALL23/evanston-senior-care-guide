@@ -121,6 +121,20 @@ F = {
     "va_survivor_aa_1dep": "$22,304",
     # 2026 Part B deductible, Medicare.gov costs page, read 17 Nov 2026.
     "partB_deductible": "$283",
+    # CareScout 2025 Cost of Care Survey, Illinois rows of the state tables
+    # (PDF 298701), read 30 Nov 2026 for the care cost calculator (ESCG
+    # worker, project PJ09): the annual medians and the bases the tables'
+    # footnotes print. Assisted living and nursing home annuals are "Based on
+    # 12 months of care"; in-home care "Based on 44 hours per week by 52
+    # weeks" ($36 an hour as reported); adult day "Based on 5 days a week for
+    # 52 weeks" ($91 a day as reported).
+    "al_annual": "$74,628",
+    "nh_semi_annual": "$99,645",
+    "nh_private_annual": "$110,595",
+    "inhome_annual": "$82,368",
+    "inhome_hourly": "$36",
+    "adult_day_annual": "$23,725",
+    "adult_day_daily": "$91",
 }
 
 # DERIVED, never typed. VA publishes the Aid and Attendance rate annually; a
@@ -188,6 +202,8 @@ SRC = {
                            'waitlist notice, October 2021',
                            'https://thehacc.org/app/uploads/2021/10/Project-Based-Voucher-'
                            'Wait-List-Opening-Ann-Rainey-Apartments.pdf.pdf'),
+    "hacc_home": ('Housing Authority of Cook County \u2014 affordable housing waitlists',
+                  'https://thehacc.org/'),
     "medicare_ltc": ('Medicare.gov \u2014 Long-term care coverage',
                      'https://www.medicare.gov/coverage/long-term-care'),
     # CareScout's own methodology for the 2025 survey (document 131168,
@@ -293,6 +309,12 @@ SRC = {
                         'https://hfs.illinois.gov/medicalclients/medicaidestaterecovery/guidetothemedicaidestaterecoveryprogram.html'),
     "hfs_estate_faq": ('Illinois HFS — Medicaid Estate Recovery, Frequently Asked Questions',
                        'https://hfs.illinois.gov/medicalclients/medicaidestaterecovery/faqs.html'),
+    "hfs_hardship_app": ('Illinois HFS — Application for Hardship Waiver (PDF)',
+        'https://hfs.illinois.gov/content/dam/soi/en/web/hfs/medicalclients/medicaidestaterecovery/hardshipwaiverenglish.pdf'),
+    "hfs_hardship_page": ('Illinois HFS — Hardship Waiver Application',
+        'https://hfs.illinois.gov/medicalclients/medicaidestaterecovery/hardshipwaiver.html'),
+    "hfs_hardship_guide": ('Illinois HFS — Hardship Waiver Application: Short Guide for Completion (PDF)',
+        'https://hfs.illinois.gov/content/dam/soi/en/web/hfs/medicalclients/medicaidestaterecovery/estaterecoveryhardshipwaiverguideenglish.pdf'),
     "hfs_estate_liens": ('Illinois HFS — Liens and Estate Recovery',
                         'https://hfs.illinois.gov/medicalclients/medicaidestaterecovery/liensandestaterecovery.html'),
     "mhospice": ('Medicare.gov — Hospice care',
@@ -402,6 +424,10 @@ SRC = {
                        'https://dph.illinois.gov/topics-services/health-care-regulation/nursing-homes/veterans-homes.html'),
     "idva_homes": ('Illinois Department of Veterans’ Affairs — Illinois’ Veterans’ Homes',
         'https://veterans.illinois.gov/services-benefits/homes/homes.html'),
+    "idva_homes_faq": ('Illinois Department of Veterans’ Affairs — Veterans Home FAQs',
+        'https://veterans.illinois.gov/services-benefits/homes/homes-faq.html'),
+    "idva_chicago_home": ('Illinois Department of Veterans’ Affairs — Veterans’ Home at Chicago',
+        'https://veterans.illinois.gov/services-benefits/homes/chicago-veterans-home.html'),
     "va_clc": ('VA.gov — VA Community Living Centers',
               'https://www.va.gov/geriatrics/pages/VA_Community_Living_Centers.asp'),
     "va_ltc_new": ('VA.gov — Long-term care',
@@ -596,6 +622,46 @@ SRC = {
     # Respite care in Evanston, 2026-11-29.
     "idoa_crc2": ('Illinois Department on Aging — Family and Caregiver Resource Centers (Regions 7 to 13, including suburban Cook)',
                   'https://ilaging.illinois.gov/programs/caregiver/crc2.html'),
+    "mambulance": ('Medicare.gov — Ambulance services',
+                   'https://www.medicare.gov/coverage/ambulance-services'),
+    "mpt": ('Medicare.gov — Physical therapy services',
+            'https://www.medicare.gov/coverage/physical-therapy-services'),
+    "mirf": ('Medicare.gov — Inpatient rehabilitation care',
+             'https://www.medicare.gov/coverage/inpatient-rehabilitation-care'),
+    "cms_awv_hcp": ('CMS — Annual Wellness Visit (guidance for health care providers)',
+                    'https://www.cms.gov/medicare/coverage/preventive-services/medicare-wellness-visits/annual-wellness-visit'),
+    "mappeal_status_change": ('Medicare.gov — Appeal a hospital status change (inpatient to observation)',
+                             'https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/original-medicare/appeal-part-a-hospital-status-change'),
+    "mappeal_status_past": ('Medicare.gov — Appeal a denial of Part A coverage after a past hospital status change',
+                           'https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/original-medicare/denial-part-a-hospital-status'),
+    "idoa_falls_2022": ('Illinois Department on Aging — press release, 19 September 2022: Illinois Department on Aging Marks Falls Prevention Awareness Week',
+                        'https://ilaging.illinois.gov/press-release.25442.html'),
+    "idoa_ehrs_2023": ('Illinois Department on Aging — press release, 18 September 2023: Department on Aging Announces Enhancements to Emergency Home Response Service',
+                       'https://ilaging.illinois.gov/press-release.27028.html'),
+    "cms_appendix_pp_232": ('CMS — State Operations Manual, Appendix PP: Guidance to Surveyors '
+                            'for Long Term Care Facilities (Rev. 232, issued 07-23-25)',
+                            'https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/downloads/som107ap_pp_guidelines_ltcf.pdf'),
+    "hfs_bedreserve_2012": ('Illinois HFS Provider Notice, 30 August 2012 — Bed Reserve Coverage '
+                            'Changes Resulting from the SMART Act',
+                            'https://hfs.illinois.gov/medicalproviders/notices/notice.prn120830b.html'),
+    "idoa_alz_dementia": ('Illinois Department on Aging \u2014 Alzheimer\u2019s and Dementia',
+                          'https://ilaging.illinois.gov/programs/alzheimersanddementia.html'),
+    "idph_alz_programs": ('Illinois Department of Public Health \u2014 Alzheimer\u2019s Disease Programs and Services',
+                          'https://dph.illinois.gov/topics-services/diseases-and-conditions/alzheimers/programs-services.html'),
+    "idoi_viatical_adb": ('Illinois Department of Insurance \u2014 Viatical Settlements, Accelerated Death Benefits',
+                          'https://idoi.illinois.gov/consumers/consumerinsurance/lifeannuities/viatical-settlements-accelerated-death-benefits.html'),
+    "hfs_aabd_medical": ('Illinois HFS \u2014 Healthcare and Family Services Medical Benefits (AABD medical)',
+                         'https://hfs.illinois.gov/medicalclients/health/benefitshfs.html'),
+    "abe_help_life_ins": ('Illinois Application for Benefits Eligibility (ABE) \u2014 Help: Life Insurance',
+                          'https://abe.illinois.gov/access/jsp/access/screener/EN-ACHelp.html'),
+    # Fast-appeal guide, observation section, 2026-11-29.
+    "medicare_obs_status_appeal": ('Medicare.gov — Appeal when a hospital changes your status from "inpatient" to "outpatient getting observation services"',
+                                   'https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/original-medicare/appeal-part-a-hospital-status-change'),
+    "medicare_obs_retro_appeal": ('Medicare.gov — Appealing a change in status during a hospital stay',
+                                  'https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/original-medicare/denial-part-a-hospital-status'),
+    "cms_bp_irf": ('CMS — Medicare Benefit Policy Manual, Chapter 1, section 110 '
+                   '(Inpatient Rehabilitation Facility services)',
+                   'https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/downloads/bp102c01.pdf'),
 }
 
 
@@ -657,6 +723,79 @@ TOUR_CHECKLIST = (
 TOUR_ASK = ('<p class="narrow-p tour-ask">Visiting Westminster Place in Evanston, '
             'where I work? <a href="/?tour=form#plan-visit">Ask about a tour '
             'here</a>.</p>')
+
+
+# The care cost calculator (ESCG worker, project PJ09, 2026-11-30;
+# specification research/care-cost-calculator.md on drafts). Every figure is
+# read from F; the static list below works without JavaScript, and calc.js
+# reveals the controls (they ship hidden, like the library toolbar). Nothing
+# entered is stored, sent or counted.
+def _n(fig):
+    return int(fig.lstrip("$").replace(",", ""))
+
+
+def _money(v):
+    return "${:,}".format(int(round(v)))
+
+
+CALC_SRC_LINE = ("CareScout 2025 Cost of Care Survey, rates collected July to "
+                 "November 2025. Not an Evanston figure; ask each provider for "
+                 "a written quote.")
+
+# (value, label, annual figure, basis shown with the result)
+CALC_KINDS = [
+    ("al", "Assisted living", F["al_annual"],
+     "Illinois statewide median of private pay rates for assisted living (" +
+     F["al_median"] + " a month, private one-bedroom). "),
+    ("nhs", "Nursing home, semi-private room", F["nh_semi_annual"],
+     "Illinois statewide median for a semi-private nursing home room (" +
+     F["nh_semi"] + " a month; the survey&rsquo;s yearly figure is the daily "
+     "rate times 365). "),
+    ("nhp", "Nursing home, private room", F["nh_private_annual"],
+     "Illinois statewide median for a private nursing home room (" +
+     F["nh_private"] + " a month; the survey&rsquo;s yearly figure is the daily "
+     "rate times 365). "),
+    ("home", "A caregiver at home (non-medical)", F["inhome_annual"],
+     "Illinois statewide median for a non-medical caregiver at home (" +
+     F["inhome_hourly"] + " an hour; the survey&rsquo;s yearly figure is "
+     "based on 44 hours a week for 52 weeks). "),
+    ("day", "Adult day health care", F["adult_day_annual"],
+     "Illinois statewide median for adult day health care, private pay or "
+     "community subsidy rates, not government-subsidized rates (" +
+     F["adult_day_daily"] + " a day; the survey&rsquo;s yearly figure is "
+     "based on 5 days a week for 52 weeks). "),
+]
+
+CALC_FIGURES = (
+    "<ul class=\"res__list\">" + "".join(
+        "<li><strong>%s:</strong> %s a year; over three years with no "
+        "increase, %s.</li>" % (label, fig, _money(_n(fig) * 3))
+        for _v, label, fig, _b in CALC_KINDS) + "</ul>")
+
+CALC_WIDGET = (
+    '<div id="costCalc" hidden>'
+    '<label class="plan__field plan__field--full"><span class="plan__label">'
+    'Kind of care</span><select id="calcKind">' + "".join(
+        '<option value="%s" data-annual="%d" data-basis="%s">%s</option>'
+        % (v, _n(fig), (basis + CALC_SRC_LINE).replace("&rsquo;", "’"), label)
+        for v, label, fig, basis in CALC_KINDS) + '</select></label>'
+    '<label class="plan__field plan__field--full"><span class="plan__label">'
+    'Number of years (1 to 10)</span><input id="calcYears" type="number" '
+    'inputmode="numeric" min="1" max="10" step="1" value="3"></label>'
+    '<div id="calcHoursWrap" hidden><label class="plan__field plan__field--full">'
+    '<span class="plan__label">Hours of help a week</span><input id="calcHours" '
+    'type="number" inputmode="numeric" min="1" max="168" step="1" value="44">'
+    '</label></div>'
+    '<div id="calcDaysWrap" hidden><label class="plan__field plan__field--full">'
+    '<span class="plan__label">Days a week</span><input id="calcDays" '
+    'type="number" inputmode="numeric" min="1" max="7" step="1" value="5">'
+    '</label></div>'
+    '<label class="plan__field plan__field--full"><span class="plan__label">'
+    'Your own yearly increase, in percent (your assumption)</span>'
+    '<input id="calcRise" type="number" inputmode="decimal" min="0" max="15" '
+    'step="0.5" value="0"></label>'
+    '<p class="narrow-p" id="calcOut" aria-live="polite"></p>'
+    '</div>')
 
 
 # --------------------------------------------------------------------------
@@ -1970,7 +2109,7 @@ GUIDES = [
         "bridge": ("Estate recovery is a question about money after the fact. It sits "
                "downstream of a more immediate one: what level of care your parent "
                "needs now."),
-        "reviewed": "2026-11-26",
+        "reviewed": "2026-11-30",
         # Joined the library on this date; re-read and corrected on the review date
         # above (accuracy audit, b73f29c, verified 26 Nov 2026). Keeps the
         # library-level dates where they were.
@@ -1991,7 +2130,8 @@ GUIDES = [
                    "spouse, a child under 21, or a blind or disabled child of any age "
                    "survives. Heirs are "
                    "never required to pay a claim from their own money."),
-        "sources": srcs("hfs_estate_guide", "hfs_estate_faq", "hfs_estate_liens"),
+        "sources": srcs("hfs_estate_guide", "hfs_estate_faq", "hfs_estate_liens",
+                        "hfs_hardship_page", "hfs_hardship_app", "hfs_hardship_guide"),
         "body": [
             ("What estate recovery actually is", [
                 "<p>Every state's Medicaid program is required to run an estate recovery "
@@ -2098,7 +2238,7 @@ GUIDES = [
                 "the claim from other funds. And as above, if selling would cost more "
                 "than the property is worth, HFS will not pursue a sale at all.</p>",
             ]),
-            ("The hardship waiver, and a deadline this guide could not verify", [
+            ("The hardship waiver, and its 60-day deadline", [
                 "<p>Heirs can ask HFS to waive a claim on grounds of undue hardship. Its "
                 "guide gives examples of what that can look like: the property was a "
                 "family business, farm or ranch that provided the heirs' main income for "
@@ -2107,15 +2247,42 @@ GUIDES = [
                 "would cause them to lose government help they currently receive. The "
                 "application is available on the HFS site in six languages, and the "
                 "heir must request the waiver and supply the proof HFS asks for.</p>",
-                "<p><strong>This guide went looking for how long heirs have to request "
-                "that waiver after being notified, and could not find a deadline stated "
-                "on either HFS page it read.</strong> Secondary sources online quote a "
-                "60-day window, but that figure was not read off a primary HFS page, so "
-                "it does not appear here. If a hardship waiver matters to your family, "
-                "ask HFS directly &mdash; the Department of Human Services Helpline is "
-                "<strong>1-800-843-6154</strong> (TTY 1-866-324-5553), Monday to Friday "
-                "&mdash; or ask an elder law attorney, rather than relying on a deadline "
-                "repeated secondhand.</p>",
+                # Deadline (ESCG worker ACQ-317, 30 Nov 2026): HFS's own application and
+                # its Short Guide state it; the earlier text said none could be found.
+                "<p><strong>The deadline is short.</strong> HFS&rsquo;s "
+                "Application for Hardship Waiver tells the applicant to return it "
+                "with supporting documents &ldquo;no more than 60 calendar days "
+                "from the date on the Notice of Right to Request Waiver or Estate "
+                "Recovery accompanying this application,&rdquo; and says it "
+                "&ldquo;will not be considered&rdquo; if the application or any "
+                "supporting documentation is submitted later than that. If HFS "
+                "asks for more information after a timely application, the "
+                "documents &ldquo;must be returned within 45 calendar days from "
+                "the date in which the information was requested.&rdquo; HFS&rsquo;s "
+                "Short Guide for Completion adds that the decision comes by letter "
+                "and, if the request is denied, &ldquo;the applicant has 60 "
+                "calendar days to submit a written request for review of the "
+                "denial.&rdquo; Each person asking for hardship consideration "
+                "sends a separate application. Count the days from the date on "
+                "the notice, not from the day it arrived.</p>",
+                "<p>Who can ask: HFS&rsquo;s Short Guide says &ldquo;A hardship "
+                "applicant cannot qualify for a hardship waiver if they are not an "
+                "heir or legatee (named in the Will),&rdquo; and that &ldquo;An "
+                "undue hardship does not exist solely because recovery would "
+                "prevent applicants from receiving an inheritance.&rdquo; For the "
+                "family-business ground it adds that the property must produce "
+                "&ldquo;50% or more of their livelihood.&rdquo;</p>",
+                "<p>Where to send it: HFS&rsquo;s Hardship Waiver page says the "
+                "application, the supporting documents and any written request "
+                "for review of a denial can be submitted through its secure "
+                "Information Portal or mailed to the Illinois Department of "
+                "Healthcare and Family Services, Bureau of Collections &ndash; "
+                "Technical Recovery Section, P.O. Box 19174, Springfield, Illinois "
+                "62794-9174. To ask for more time to send documents HFS requested, "
+                "contact that office: the application gives 217-785-8711, while "
+                "the Short Guide and the Hardship Waiver page give 217-785-2711, "
+                "so if one does not answer, try the other. An elder law attorney "
+                "can also help with the proof HFS asks for.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>Estate recovery is a question about what happens <em>after</em> "
@@ -2342,7 +2509,7 @@ GUIDES = [
         # 2026-11-06: "mcosts" replaced by Medicare's long-term care page,
         # which is the one that says Medicare does not pay for it.
         "sources": srcs("idph_al_div", "medicare_ltc", "carescout", "nita_fares",
-                        "evanston_access", "hacc_evanston", "hacc_waitlist_2021"),
+                        "evanston_access", "hacc_evanston", "hacc_waitlist_2021", "hacc_home"),
         "body": [
             ("What you are actually buying", [
                 "<p>Three things, and it helps to price them separately.</p>"
@@ -2495,8 +2662,10 @@ GUIDES = [
                 "of their income toward rent and the Housing Authority pays the "
                 "rest. When its waitlist for that building opened in October 2021, "
                 "it took applications online only, from the morning of 13 October "
-                "to the afternoon of 15 October. Check the Housing "
-                "Authority&rsquo;s website often.</li></ul>",
+                "to the afternoon of 15 October. On 29 November 2026 the "
+                "building&rsquo;s page showed no available units. The Housing "
+                "Authority says its properties&rsquo; waitlists open periodically, "
+                "and its website lets you sign up for waitlist alerts.</li></ul>",
             ]),
             ("Visiting, and what a brochure cannot tell you", [
                 "<p>Go at a mealtime rather than a scheduled tour slot. The dining "
@@ -3751,11 +3920,11 @@ GUIDES = [
                "different question from knowing what kind of care they "
                "actually need right now."),
         "reviewed": "2026-11-17",
-        "title": "Power of Attorney for Health Care in Illinois, Explained",
+        "title": "Illinois Advance Directive Forms and Health Care Power of Attorney",
         "h1": "Does my parent need a power of attorney for health care in Illinois?",
-        "desc": ("Illinois doesn&rsquo;t require a health care power of attorney, "
-                 "but without one the law picks a decision-maker in a fixed order. "
-                 "The four directives, explained."),
+        "desc": ("Illinois&rsquo;s four advance directives, where to get the free "
+                 "state forms, and who decides your parent&rsquo;s care if no "
+                 "health care power of attorney is signed."),
         "intent": "legal planning question",
         "answer": ("<strong>No Illinois law requires one</strong>, but if your "
                    "parent never signs a Power of Attorney for Health Care, "
@@ -4985,15 +5154,22 @@ GUIDES = [
     },
     {
         "slug": "va-nursing-home-and-respite-care",
+        # Re-reviewed 30 Nov 2026 (ACQ-314, State Veterans Homes section);
+        # "listed" keeps the library date (owner rule of 4 Nov 2026).
+        "listed": "2026-11-17",
         "bridge": ("Knowing which settings VA can provide is a different question "
                    "from knowing which kind of care your veteran parent needs "
                    "now: help at home, a respite stay, assisted living or a "
                    "nursing home."),
-        "reviewed": "2026-11-17",
-        "title": "VA Nursing Home Care and Respite Care, Explained",
+        "reviewed": "2026-11-30",
+        # Search title (ESCG worker ACQ-284, 29 Nov 2026): the Search Console read
+        # of 25 Nov shows this page for "does va pay for nursing home" and "does
+        # the va help with nursing home costs" (20 impressions, position 45, 0
+        # clicks); the title named neither paying nor cost.
+        "title": "Does the VA Pay for Nursing Home Care? VA Nursing Homes and Respite",
         "h1": "Can the VA provide nursing home care, or give a family caregiver a break?",
-        "desc": ("What VA.gov says about VA nursing homes, contracted community "
-                 "nursing homes, State Veterans Homes and Respite Care, and the "
+        "desc": ("When VA covers nursing home care: VA nursing homes, contracted "
+                 "community homes, State Veterans Homes, Respite Care, and the "
                  "room and board VA does not pay."),
         "intent": "benefits question",
         "answer": ("<strong>Yes, for enrolled veterans who meet VA&rsquo;s "
@@ -5010,7 +5186,8 @@ GUIDES = [
                    "families miss: VA says it does not pay room and board in "
                    "assisted living or adult family homes."),
         "sources": srcs("va_ltc_new", "va_clc", "va_respite", "va_ltc_overview",
-                        "idva_homes", "idph_vet_homes"),
+                        "idva_homes", "idva_homes_faq", "idva_chicago_home",
+                        "idph_vet_homes"),
         "body": [
             ("Three nursing home settings VA describes", [
                 "<p>Many families assume VA help with long-term care means a "
@@ -5172,11 +5349,91 @@ GUIDES = [
                 "notice near its main entrance, and notify the Department of "
                 "Veterans&rsquo; Affairs and the Department of Public "
                 "Health.</p>",
-                "<p>This guide has not verified the homes&rsquo; costs or "
-                "admission rules. The Illinois Department of Veterans&rsquo; "
-                "Affairs publishes an admission application for the homes; "
-                "contact it directly before relying on a figure found "
-                "elsewhere.</p>",
+                # Admission and cost (ESCG worker ACQ-314, 30 Nov 2026): replaces
+                # "This guide has not verified the homes' costs or admission
+                # rules"; IDVA's Veterans Home FAQs and its Chicago home page
+                # now state both (read 30 Nov 2026).
+                "<p>The nearest to Evanston is the Veterans&rsquo; Home at "
+                "Chicago, on the city&rsquo;s northwest side. IDVA says it "
+                "&ldquo;accommodates veterans seeking skilled nursing and "
+                "memory care&rdquo;, and its Veterans Home FAQs list it with "
+                "200 skilled nursing beds. The same FAQs say the homes "
+                "&ldquo;are not equipped to care for veterans requiring "
+                "psychiatric or substance abuse care, or ventilation.&rdquo; "
+                "IDVA gives the Chicago home&rsquo;s Adjutant&rsquo;s office "
+                "number as (773) 794-3763.</p>",
+                "<p><strong>Who can be admitted.</strong> IDVA&rsquo;s two "
+                "pages describe the rules differently, so ask the "
+                "Adjutant&rsquo;s office which applies to your parent. The "
+                "FAQs say eligibility is set by state law (20 ILCS 2805/2.01) "
+                "and describe it as honorably discharged veterans "
+                "&ldquo;requiring skilled nursing care&rdquo; who served at "
+                "least one day of active duty (active duty for training does "
+                "not count) and whose service is credited to Illinois or who "
+                "lived in Illinois for at least a year before applying. The "
+                "Chicago home&rsquo;s page lists narrower conditions: one day "
+                "of service counts there only during a war period recognized "
+                "by VA or in a hostile fire environment with a campaign or "
+                "expeditionary medal, other routes include 24 months of "
+                "continuous active duty for those who enlisted after 7 "
+                "September 1980, the veteran must be disabled and "
+                "&ldquo;because of disability is incapable of earning a "
+                "living,&rdquo; and &ldquo;Peacetime veterans with one year "
+                "of honorable military service may also be eligible for "
+                "admission.&rdquo;</p>",
+                "<p>The two pages also differ on the waiting list. The FAQs "
+                "say &ldquo;Priority for admission is given to those Veterans "
+                "who served during a time of conflict&rdquo; and &ldquo;In "
+                "the case of a wait list, preference is offered to eligible "
+                "veterans.&rdquo; The Chicago home&rsquo;s page says accepted "
+                "veterans who cannot be admitted at once go on the "
+                "facility&rsquo;s waiting list and &ldquo;are prioritized on "
+                "a &quot;first come-first served&quot; basis.&rdquo;</p>",
+                "<p>A spouse, widow or widower is different: the FAQs limit "
+                "that admission to &ldquo;the Illinois Veterans&rsquo; Homes "
+                "at Anna and Quincy, based on availability,&rdquo; for one "
+                "who lived in Illinois for the year before applying and who "
+                "&ldquo;has no adequate means of support and unable to earn a "
+                "living.&rdquo; A Gold Star family member whom the U.S. "
+                "Department of Veterans Affairs deems eligible and who lived "
+                "in Illinois for the year before applying &ldquo;is entitled "
+                "to admission to any of the Homes.&rdquo; "
+                "For every applicant, the Chicago home&rsquo;s page adds that "
+                "admission also depends on whether the home can provide the care the "
+                "veteran&rsquo;s diagnoses and assessed needs require, and on "
+                "&ldquo;An available bed in the category required by the "
+                "veteran&rsquo;s medical conditions and assessed needs.&rdquo;"
+                "</p>",
+                "<p><strong>What it costs.</strong> IDVA&rsquo;s FAQs say "
+                "&ldquo;admission to a veterans home is not based on ability "
+                "to pay&rdquo; and that &ldquo;the maximum monthly "
+                "contribution is $1,659,&rdquo; worked out from the "
+                "veteran&rsquo;s and spouse&rsquo;s monthly income, not their "
+                "other assets. &ldquo;Veterans who have received a 70%-100% "
+                "service-connected disability rating from the U.S. Department "
+                "of Veterans Affairs do not pay a monthly maintenance "
+                "charge.&rdquo; A resident who qualifies for VA&rsquo;s "
+                '<a href="/guides/va-aid-and-attendance-benefit/">Aid and '
+                "Attendance</a> allowance pays a separate charge equal to that "
+                "allowance on top of the maintenance charge. The Chicago "
+                "home&rsquo;s page says the maximum &ldquo;is subject to "
+                "change on an annual basis, depending on Social Security cost "
+                "of living adjustments,&rdquo; so ask the Adjutant&rsquo;s "
+                "office for the current figure.</p>",
+                "<p><strong>What the fee covers.</strong> The FAQs say it "
+                "includes a furnished private or semi-private room, nursing "
+                "and doctor care, medical treatments and medications, "
+                "transport to authorized medical appointments, on-site "
+                "therapies, meals and laundry. It does not include clothing, "
+                "toiletries, eyeglasses, hearing aids, dentures, wheelchairs "
+                "and walkers, prostheses and braces, phone service or dental "
+                "care. &ldquo;Residents are required to carry Medicare "
+                "Insurance if they are eligible.&rdquo; On time away, the "
+                "FAQs say &ldquo;Leaves are limited to 30 consecutive days and "
+                "up to 60 days per year. Monthly fees will apply regardless of "
+                "length of absence.&rdquo; To apply, IDVA "
+                "publishes an admission application on its Veterans&rsquo; "
+                "Homes page.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>This site covers three VA paths, and they are not "
@@ -6497,7 +6754,8 @@ GUIDES = [
         "bridge": ("Winning a few more covered days is a different question from "
                "knowing what level of care your parent will need once those days "
                "run out."),
-        "reviewed": "2026-11-23",
+        "reviewed": "2026-11-29",
+        "listed": "2026-11-23",
         "title": "Discharged Too Soon? How a Medicare Fast Appeal Works",
         "h1": "My parent is being discharged from the hospital or from rehab too soon. Can we appeal?",
         "desc": ("Medicare gives patients leaving a hospital or a skilled nursing "
@@ -6518,7 +6776,7 @@ GUIDES = [
                    "than noon the day before the termination date listed on the "
                    "notice.&rdquo; The notice your parent is given tells you how to "
                    "ask."),
-        "sources": srcs("medicare_fast_appeals", "medicare_discharge_checklist"),
+        "sources": srcs("medicare_fast_appeals", "medicare_discharge_checklist", "medicare_obs_status_appeal", "medicare_obs_retro_appeal"),
         "body": [
             ("Two settings, two notices", [
                 "<p>Everything turns on a written notice, and which one your "
@@ -6655,7 +6913,43 @@ GUIDES = [
                 "were admitted to the hospital as an inpatient and the hospital "
                 "changed your status to &lsquo;outpatient getting observation "
                 "services.&rsquo;&rdquo; It points to a separate appeal process "
-                "for that. See "
+                "for that, listed under appeals in Original Medicare. On that "
+                "Original Medicare page, Medicare.gov says that if your parent was "
+                "hospitalized on or after 14 February 2025, they have the right to "
+                "this fast appeal. The page does not say whether the same appeal is "
+                "open to someone in a Medicare Advantage or other Medicare health "
+                "plan, so if your parent is in one, ask the plan how to appeal the "
+                "change. Before leaving the "
+                "hospital they should get a &ldquo;Medicare Change of Status Notice "
+                "(CMS-10868)&rdquo;; if they don&rsquo;t, ask for it. Medicare.gov "
+                "says it is best to file while still in the hospital, but appeal "
+                "rights continue after leaving: follow the instructions on the "
+                "notice or, if you can&rsquo;t find it, contact your state&rsquo;s "
+                "Beneficiary and Family Centered Care Quality Improvement "
+                "Organization (BFCC-QIO). It says the BFCC-QIO decides about 2 "
+                "days after the appeal is filed. If it decides the status "
+                "shouldn&rsquo;t have changed, your parent pays the Part A "
+                "inpatient deductible and may qualify for a Medicare-covered skilled "
+                "nursing facility stay within 30 days of discharge, if other "
+                "coverage requirements are met. If it decides the change was right, "
+                "your parent pays the Part B costs (or, without Part B, may owe the "
+                "full cost of the outpatient stay) and won&rsquo;t qualify for a "
+                "Medicare-covered skilled nursing facility stay after leaving.</p>",
+                "<p>For some older stays, where your parent was admitted as an "
+                "inpatient between 1 January 2009 and 13 February 2025 and meets "
+                "the other conditions Medicare.gov lists (among them observation "
+                "services after the change, and either no Part B or a stay of 3 or "
+                "more days in a row with fewer than 3 as an inpatient followed by "
+                "a skilled nursing facility within 30 days), Medicare.gov describes "
+                "a different, retrospective appeal. Its filing period ended on 2 "
+                "January 2026, and later requests are denied unless there is good "
+                "cause for filing late; its page says any new request must be "
+                "filed immediately and must explain the good cause. This too is "
+                "on Medicare.gov&rsquo;s Original Medicare appeals pages, which do "
+                "not say whether it is open to someone who was in a Medicare "
+                "Advantage or other Medicare health plan; if your parent was, ask "
+                "the plan.</p>",
+                "<p>See "
                 '<a href="/guides/does-medicare-pay-for-senior-care/">Does '
                 "Medicare pay for assisted living or nursing home care?</a> for "
                 "what Medicare covers after a hospital stay, and what it never "
@@ -7508,6 +7802,7 @@ GUIDES = [
                 "assessment</a> on this site walks through that question. It asks for "
                 "no name, no email and no phone number, and your answers never leave "
                 "your device.</p>",
+                "<p class=\"narrow-p remind-line\">If a decision is not for now, come back to it after the holidays. Add one reminder for Monday, 11 January, to your own calendar: <a href=\"/downloads/remind-me-january.ics\" download=\"Senior-Care-Reminder-January.ics\">download the calendar file</a> or <a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Look+again+at+senior+care+options+for+your+parent&amp;dates=20270111%2F20270112&amp;details=The+reminder+you+set+on+Evanston+Senior+Care+Guide.+The+free+tour+checklist%2C+the+twelve+questions+and+the+guides%3A+https%3A%2F%2Fevanstonseniorcareguide.com%2F%3Fref%3Dcal-jan%23tour\" rel=\"noopener\" target=\"_blank\">add it to Google Calendar</a>. It links back to the free tour checklist and asks for no name, email or phone number.</p>",
             ]),
         ],
     },
@@ -8770,6 +9065,1196 @@ GUIDES = [
         ],
         "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
     },
+    {
+        "slug": "parent-keeps-falling-at-home-illinois",
+        "bridge": ("Knowing what Medicare pays for after a fall is a different "
+                   "question from knowing whether your parent can still live "
+                   "safely with the help they have now."),
+        "reviewed": "2026-11-29",
+        "title": "My Parent Keeps Falling at Home: Next Steps in Illinois",
+        "h1": "My parent keeps falling at home. What does Medicare pay for after a fall, and where do we get help in Illinois?",
+        "desc": ("After a parent&rsquo;s fall: what Medicare covers (ambulance, rehab, "
+                 "physical therapy, walkers), the 3-day hospital rule, and "
+                 "Illinois help for falls at home."),
+        "intent": "elderly parent falling at home — Medicare coverage after a fall and Illinois help",
+        "answer": ("<strong>Medicare helps pay for the medical care that follows "
+                   "a fall &mdash; the ambulance in an emergency, hospital and "
+                   "rehabilitation care, physical therapy and equipment such as a "
+                   "walker &mdash; but not for someone to be with your parent "
+                   "around the clock.</strong> Medicare.gov lists "
+                   "&ldquo;24-hour-a-day care at your home&rdquo; among the things "
+                   "Medicare doesn&rsquo;t pay for under home health. One rule "
+                   "catches many families after a fall: under Original Medicare, a "
+                   "stay in a skilled nursing facility for rehab is covered only "
+                   "after &ldquo;a prior medically necessary inpatient hospital stay "
+                   "of at least 3 days in a row,&rdquo; and &ldquo;Time you spend "
+                   "at the hospital under observation or in the emergency room "
+                   "before you're admitted doesn't count toward the 3-day "
+                   "qualifying inpatient hospital stay, even if you're there "
+                   "overnight.&rdquo; For help preventing the next fall, the "
+                   "Illinois Department on Aging says families can contact their "
+                   "local Area Agency on Aging or the statewide Senior HelpLine at "
+                   "1-800-252-8966."),
+        "sources": srcs("mambulance", "msnf", "mappeal_status_change",
+                        "mappeal_status_past", "mirf", "mpt", "mhha",
+                        "mdme_walkers", "mdme_canes", "medicare_awv",
+                        "cms_awv_hcp", "idoa_falls_2022", "idoa_ccp",
+                        "idoa_ehrs_2023"),
+        "body": [
+            ("Right after a fall: the ambulance and the hospital", [
+                "<p>Medicare.gov says &ldquo;Part B covers ground ambulance "
+                "transportation when traveling in any other vehicle could "
+                "endanger your health,&rdquo; to the nearest facility able to "
+                "give the care needed. Under Original Medicare, when a "
+                "non-emergency ambulance ride may not be covered, the ambulance "
+                "company must give your parent a notice called an "
+                "&ldquo;Advance Beneficiary Notice of Noncoverage (ABN)&rdquo; "
+                "first; Medicare.gov&rsquo;s ambulance page does not cover "
+                "Medicare Advantage Plans, so if your parent is in one, check "
+                "with the plan.</p>",
+                "<p>At the hospital, ask one question early and write the answer "
+                "down: <em>is my parent an inpatient, or here under observation?</em> "
+                "It decides what Medicare pays for next. Under Original Medicare, "
+                "skilled nursing facility (SNF) care is covered only after a "
+                "qualifying inpatient stay of at least three days in a row, "
+                "counted from the day your parent was admitted as an inpatient "
+                "and not counting the day they leave. For that Original Medicare "
+                "rule, Medicare.gov is explicit that &ldquo;Time you spend at the hospital under observation or "
+                "in the emergency room before you're admitted doesn't count "
+                "toward the 3-day qualifying inpatient hospital stay, even if "
+                "you're there overnight.&rdquo;</p>",
+                "<p>The rule has exceptions that depend on how your parent gets "
+                "Medicare. The same page says a 3-day stay may not be needed if "
+                "your parent&rsquo;s doctor is in an Accountable Care "
+                "Organization approved for a 3-day rule waiver, and that "
+                "&ldquo;Medicare Advantage Plans may also waive the 3-day minimum "
+                "inpatient hospital stay. Contact your plan for more "
+                "information.&rdquo; If there was no qualifying stay, Medicare.gov "
+                "suggests asking whether care can be given in another setting, "
+                "such as home health care, or whether Medicaid or veterans&rsquo; "
+                "benefits can cover SNF care. If your parent is in a Medicare "
+                "Advantage Plan, the same page says the plan may charge "
+                "copayments during the first 20 days of a SNF stay; check with "
+                "the plan.</p>",
+                "<p>Two more points matter when falls repeat. First, if your "
+                "parent was admitted as an inpatient and the hospital then "
+                "changed the status to &ldquo;outpatient getting observation "
+                "services,&rdquo; Medicare.gov&rsquo;s Original Medicare appeal "
+                "pages say that for a hospital stay on or after 14 February 2025 "
+                "your parent has the right to ask for a fast appeal, and should "
+                "get a Medicare Change of Status Notice (CMS-10868) before leaving "
+                "the hospital (ask for it if it does not come). Medicare.gov adds: "
+                "&ldquo;If possible, it’s best to file an appeal while "
+                "you’re still in the hospital.&rdquo; The same page says your "
+                "parent can still ask for an appeal after leaving the hospital by "
+                "following the instructions on the notice, and if the notice "
+                "cannot be found, by contacting the local Beneficiary and Family "
+                "Centered Care Quality Improvement Organization (BFCC-QIO). For an "
+                "earlier stay (an "
+                "inpatient admission between 1 January 2009 and 13 February 2025), "
+                "the period for filing these appeals ended on 2 January 2026, and "
+                "a late request is denied unless good cause for filing late is "
+                "shown; that Medicare.gov page explains what counts as good cause "
+                "and how to file a late request. These pages are for Original Medicare; if your parent is "
+                "in a Medicare Advantage Plan, check with the plan. Second, under "
+                "Original Medicare, a parent who leaves a "
+                "SNF and goes back into the same or another SNF within 30 days "
+                "does not need another 3-day qualifying hospital stay; if the "
+                "break in skilled care lasts more than 30 days, a new 3-day "
+                "hospital stay is needed to qualify for more SNF care.</p>",
+                "<p>If the hospital is pressing for a discharge you think is "
+                "unsafe or too early, see "
+                '<a href="/guides/medicare-fast-appeal-hospital-rehab-discharge/">'
+                "how to ask Medicare for a fast appeal</a> and "
+                '<a href="/guides/hospital-discharge-not-safe-to-go-home/">'
+                "Hospital discharge when your parent can&rsquo;t safely go "
+                "home</a>.</p>",
+            ]),
+            ("Rehab after a serious fall", [
+                "<p>There are two kinds of inpatient rehab, with different "
+                "rules. A skilled nursing facility stay (above) needs the "
+                "qualifying hospital stay under Original Medicare, and your "
+                "parent must enter the SNF &ldquo;within a short time (generally "
+                "30 days) of leaving the hospital.&rdquo; An inpatient "
+                "rehabilitation facility or unit is for more intensive therapy: "
+                "Medicare.gov says &ldquo;Your health care provider must certify "
+                "that you have a medical condition requiring intensive "
+                "rehabilitation, continued medical supervision, and coordinated "
+                "care from your providers.&rdquo; Part A covers that care; under "
+                "Original Medicare what your parent pays depends on the number of "
+                "days in the benefit period, and Medicare.gov publishes the 2026 "
+                "amounts on that page. That page does not give a Medicare "
+                "Advantage Plan&rsquo;s costs; if your parent is in one, check "
+                "with the plan.</p>",
+            ]),
+            ("Back at home: therapy, home health and equipment", [
+                "<p><strong>Outpatient physical therapy.</strong> Part B helps pay "
+                "for medically necessary outpatient physical therapy when a doctor "
+                "or other provider certifies your parent needs it; under Original "
+                "Medicare, after the Part B deductible your parent pays 20% of the "
+                "Medicare-approved amount; the page does not give a Medicare "
+                "Advantage Plan&rsquo;s costs, so if your parent is in one, check "
+                "with the plan. Medicare.gov says &ldquo;There's no limit on how much "
+                "Medicare pays for your medically necessary outpatient therapy "
+                "services in one calendar year.&rdquo;</p>",
+                "<p><strong>Home health, if your parent is homebound.</strong> "
+                "Medicare covers part-time or intermittent skilled care and "
+                "therapy at home for someone who is &ldquo;homebound.&rdquo; One "
+                "of the two conditions reads: &ldquo;Leaving your home isn't "
+                "recommended because of your condition or you have trouble "
+                "leaving your home without help (like using a cane, wheelchair, "
+                "walker, or crutches; special transportation; or help from "
+                "another person) because of an illness or injury.&rdquo; The "
+                "other is that your parent is normally unable to leave home and "
+                "leaving takes a lot of effort. A doctor or other provider must "
+                "see your parent in person and order the care, and a "
+                "Medicare-certified home health agency must provide it. Under "
+                "Original Medicare, Medicare.gov says &ldquo;You pay nothing for "
+                "covered home health services,&rdquo; apart from 20% of the "
+                "Medicare-approved amount for covered medical equipment after the "
+                "Part B deductible. Because your parent is in Illinois, note that "
+                "Medicare.gov says people who get services from a home health "
+                "agency in Illinois (and four other states) may be affected by a "
+                "Medicare demonstration program; the page says the "
+                "home health benefit itself has not changed. Our "
+                '<a href="/guides/medicare-home-health-care/">Medicare home '
+                "health guide</a> covers the details.</p>",
+                "<p><strong>A walker or cane.</strong> Medicare.gov says &ldquo;Part "
+                "B covers medically necessary DME if your doctor or other health "
+                "care provider orders it for use in your home,&rdquo; and that "
+                "&ldquo;Medicare will only pay for DME items if you get them from "
+                "suppliers who are enrolled in Medicare.&rdquo; Under Original "
+                "Medicare, after the Part B deductible your parent pays 20% of the "
+                "Medicare-approved amount if the supplier accepts assignment; the "
+                "walker and cane pages do not give a Medicare Advantage "
+                "Plan&rsquo;s costs, so if your parent is in one, check with the "
+                "plan. See "
+                '<a href="/guides/medicare-durable-medical-equipment-coverage/">'
+                "what Medicare pays for medical equipment at home</a>.</p>",
+                "<p><strong>What Medicare home health does not pay for.</strong> "
+                "Medicare.gov lists &ldquo;24-hour-a-day care at your home&rdquo; "
+                "and &ldquo;Custodial or personal care that helps you with daily "
+                "living activities (like bathing, dressing, or using the "
+                "bathroom), when this is the only care you need.&rdquo; If your "
+                "parent has a Medicare Advantage Plan or another Medicare health "
+                "plan, the same page says to check with the plan for more "
+                "information about its home health benefits.</p>",
+            ]),
+            ("Ask for a falls review at the yearly Wellness visit", [
+                "<p>Medicare Part B covers a yearly &ldquo;Wellness&rdquo; visit "
+                "once every 12 months; under Original Medicare your parent pays "
+                "nothing for it if the provider accepts assignment, though "
+                "coinsurance and the Part B deductible may apply to additional "
+                "tests or services at the same visit. If your parent has a "
+                "Medicare Advantage Plan, check the plan&rsquo;s costs. "
+                "Medicare.gov describes it as "
+                "&ldquo;a conversation-based visit with your doctor or other "
+                "health care provider to create a prevention plan.&rdquo; "
+                "CMS&rsquo;s guidance to doctors tells them, at a first annual "
+                "wellness visit, to &ldquo;Review the patient&rsquo;s functional "
+                "ability and level of safety,&rdquo; with fall risk and home and "
+                "community safety among the things to review at a minimum; at "
+                "later yearly visits, the health risk assessment still asks about "
+                "&ldquo;physical ambulation (including balance or fall "
+                "risks)&rdquo; and home safety, and &ldquo;Fall prevention&rdquo; "
+                "is among the referrals the prevention plan can include. If your parent has "
+                "fallen, say so when booking, and ask that the falls be part of "
+                "the prevention plan. Medicare.gov also notes that if your parent "
+                "has specific concerns, a separate appointment keeps the Wellness "
+                "visit focused on prevention.</p>",
+            ]),
+            ("Help in Illinois when falls keep happening", [
+                "<p>The Illinois Department on Aging (IDoA) is clear that repeated "
+                "falls are not something to accept. In a 2022 release its then "
+                "director said &ldquo;falling is not a normal part of aging,&rdquo; "
+                "and the release says that &ldquo;For additional resources to "
+                "prevent falls, individuals can contact their local Area Agency "
+                "on Aging or Illinois' statewide Senior HelpLine at "
+                "1-800-252-8966.&rdquo;</p>",
+                "<p><strong>An emergency button through the Community Care "
+                "Program.</strong> IDoA&rsquo;s Community Care Program includes "
+                "an Emergency Home Response Service: &ldquo;Emergency Home "
+                "Response Service (EHRS) is a 24-hour emergency communication "
+                "link to assistance outside the home for older adults with "
+                "documented health and safety needs and mobility "
+                "limitations.&rdquo; In September 2023 IDoA announced that people "
+                "enrolled in it would get the &ldquo;option to add fall detection "
+                "technology, GPS monitoring, or both features to their medical "
+                "alert device.&rdquo; The release says people seeking the service "
+                "can call the Senior HelpLine at 1-800-252-8966 about enrolling, "
+                "and that people already enrolled should contact their Care "
+                "Coordinator with questions about the new fall-detection and GPS "
+                "options. The program has eligibility rules, including "
+                "non-exempt assets of $17,500 or less, an assessed need for "
+                "long-term care, and applying for Medicaid; the same program also "
+                "provides in-home help with household and personal care tasks. "
+                "See our "
+                '<a href="/guides/illinois-community-care-program/">guide to the '
+                "Illinois Community Care Program</a> for how to apply.</p>",
+            ]),
+            ("When the falls mean it is time to compare more support", [
+                "<p>The gap families meet after the second or third fall is "
+                "usually not medical care but supervision and everyday help, "
+                "which Medicare&rsquo;s home health benefit does not provide on "
+                "its own. That leaves a real choice: more help at home (paid "
+                "privately, through the Community Care Program if your parent "
+                "qualifies, or from family), or a move to a setting where help "
+                "is on hand. "
+                '<a href="/guides/home-care-or-assisted-living-illinois/">Home '
+                "care or assisted living?</a> lays out that comparison, and "
+                '<a href="/guides/levels-of-senior-care-explained/">the levels of '
+                "senior care</a> explains what each setting provides.</p>",
+                "<p>If you are not sure which of those fits your parent, the free "
+                '<a href="/">six-question assessment</a> on this site walks '
+                "through that question. It asks for no name, no email and no "
+                "phone number, and your answers never leave your device.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "illinois-nursing-home-bed-hold-hospitalization",
+        "bridge": ("Getting your parent&rsquo;s bed back after a hospital stay is a "
+                   "different question from knowing whether this nursing home is "
+                   "still the right level of care for them going forward."),
+        "reviewed": "2026-11-29",
+        "title": "If Your Parent in a Nursing Home Goes to the Hospital",
+        "h1": "My parent is in a nursing home and went to the hospital. Will they hold the bed, who pays, and do they have to take my parent back?",
+        "desc": ("What federal nursing home rules and Illinois Medicaid policy say "
+                 "about holding a bed during a hospital stay, who pays, and your "
+                 "parent&rsquo;s right to come back."),
+        "intent": "nursing home resident hospitalized — bed-hold and readmission rights",
+        "answer": ("<strong>Federal rules require every nursing home certified "
+                   "for Medicare or Medicaid to give your parent (and you, if you "
+                   "are their representative) written notice of its bed-hold "
+                   "policy, both before and at the time of any hospital transfer. "
+                   "Whether or not anyone pays to hold the bed, a resident who still "
+                   "needs the facility&rsquo;s care and is eligible for Medicare "
+                   "skilled nursing or Medicaid nursing facility services has a "
+                   "right to come back.</strong> CMS&rsquo;s "
+                   "guidance to nursing home surveyors says facilities &ldquo;must "
+                   "provide written information about these policies to residents "
+                   "prior to and upon transfer for such absences,&rdquo; and that "
+                   "&ldquo;This information must be provided to all facility "
+                   "residents, regardless of their payment source.&rdquo; For a "
+                   "resident whose skilled nursing facility stay is covered by "
+                   "Medicare, CMS says &ldquo;Medicare will not pay to hold the "
+                   "bed&rdquo;; CMS&rsquo;s guidance does not address Medicare "
+                   "Advantage plans, so a parent in one should ask the plan. A 2012 notice from the Illinois Department of "
+                   "Healthcare and Family Services (HFS) says Illinois stopped "
+                   "paying Medicaid bed-hold (bed reserve) payments for all nursing "
+                   "facility residents, effective 1 July 2012 under the SMART Act, and "
+                   "that the Nursing Home Care Act &ldquo;still requires a nursing "
+                   "facility to hold a bed for a maximum of ten days when a "
+                   "resident is hospitalized.&rdquo; Either way, federal rule says "
+                   "a resident who still needs the facility&rsquo;s services and "
+                   "is eligible for Medicare or Medicaid nursing facility care "
+                   "must get the first available bed &mdash; for a Medicaid-eligible "
+                   "resident, CMS&rsquo;s guidance says this applies &ldquo;even if the residents have "
+                   "outstanding Medicaid balances.&rdquo;"),
+        "sources": srcs("cms_appendix_pp_232", "hfs_bedreserve_2012", "idoa_ombudsman"),
+        "body": [
+            ("The facility must give you written notice of its bed-hold policy", [
+                "<p>CMS&rsquo;s guidance to surveyors on 42 CFR 483.15(d) says "
+                "that &ldquo;Before a nursing facility transfers a resident to a "
+                "hospital or the resident goes on therapeutic leave, the nursing "
+                "facility must provide written information to the resident or "
+                "resident representative&rdquo; specifying the duration of the "
+                "state&rsquo;s bed-hold policy, if any; the state&rsquo;s reserve "
+                "bed payment policy, if any; and the facility&rsquo;s own "
+                "bed-hold policies. &ldquo;At the time of transfer&rdquo; for a "
+                "hospitalization or therapeutic leave, the facility must give a "
+                "second written notice repeating the duration of that policy.</p>",
+                "<p>CMS&rsquo;s guidance explains why there are two notices: "
+                "&ldquo;The first notice could be given well in advance of any "
+                "transfer, i.e., information provided in the admission "
+                "packet,&rdquo; and it must be reissued if the state&rsquo;s or "
+                "the facility&rsquo;s bed-hold policy changes. &ldquo;The second "
+                "notice must be provided to the resident, and if applicable the "
+                "resident&rsquo;s representative, at the time of transfer, or in "
+                "cases of emergency transfer, within 24 hours.&rdquo;</p>",
+                "<p>This duty does not depend on how your parent&rsquo;s stay is "
+                "paid for. The guidance is explicit: &ldquo;This information must "
+                "be provided to all facility residents, regardless of their "
+                "payment source.&rdquo; If the facility never gave you either "
+                "notice, that written notice &mdash; not this article &mdash; is "
+                "where the exact number of days currently in force is supposed to "
+                "come from; ask for a copy.</p>",
+            ]),
+            ("Who pays while the bed is held", [
+                "<p>Start with Medicare: CMS&rsquo;s guidance states plainly, "
+                "&ldquo;When a resident residing in a skilled nursing facility "
+                "under Medicare is hospitalized or takes therapeutic leave, "
+                "Medicare will not pay to hold the bed. Facility policies may "
+                "allow the resident to pay privately to hold his or her "
+                "bed.&rdquo; CMS&rsquo;s guidance does not address Medicare "
+                "Advantage plans, so a parent in one should ask the plan.</p>",
+                "<p>Medicaid is different state by state. Federal rule does not "
+                "make a state pay for it: &ldquo;federal regulations do not "
+                "require states to pay nursing facilities for holding beds while "
+                "the resident is away from the facility. In general, the State "
+                "plan sets the length of time, if any, that the state will pay "
+                "the facility for holding a bed for a Medicaid-eligible "
+                "resident.&rdquo;</p>",
+                "<p>For Illinois, the HFS notice is specific: under the SMART Act "
+                "(Public Act 97-0689), &ldquo;effective 7/1/2012 payment for bed "
+                "reserve has been discontinued for all residents of nursing "
+                "facilities (skilled nursing facilities and intermediate care "
+                "facilities) and Institutions for Mental Diseases.&rdquo; That is "
+                "the most recent HFS statement on this point found for this "
+                "guide, and it is fourteen years old, so treat it as history "
+                "rather than a guarantee that nothing since has changed; the "
+                "facility&rsquo;s own written notice, which federal law requires "
+                "it to give you, is the place to confirm today&rsquo;s policy.</p>",
+                "<p>Whether you can pay to hold the bed longer depends on the "
+                "facility: CMS&rsquo;s guidance says &ldquo;Facility policies may "
+                "allow the resident to pay privately to hold his or her "
+                "bed,&rdquo; and that &ldquo;Bed-hold for days of absence in excess of "
+                "the State&rsquo;s bed-hold limit is considered a non-covered "
+                "service which means that the resident could use his/her own "
+                "income to pay for the bed-hold.&rdquo; For an Illinois Medicaid "
+                "resident, though, HFS says that &ldquo;holding a bed in a facility "
+                "while a resident is temporarily absent is not a medical "
+                "service&rdquo; and that &ldquo;resident income cannot be used as "
+                "an allowable medical expense,&rdquo; so ask the facility and the "
+                "caseworker before agreeing to pay. If your parent does not pay to "
+                "hold the bed, CMS&rsquo;s guidance says &ldquo;the resident will "
+                "be permitted to return to the next available bed,&rdquo; which "
+                "may not be the same bed, as long as your parent still needs the "
+                "facility&rsquo;s care and is eligible for Medicare skilled "
+                "nursing or Medicaid nursing facility services (see below).</p>",
+            ]),
+            ("Illinois&rsquo;s 2012 notice says the facility must still hold the bed for up to 10 days", [
+                "<p>Apart from who gets reimbursed, the 2012 HFS notice says Illinois "
+                "law requires the facility itself to keep a bed open: &ldquo;The "
+                "Nursing Home Care Act still requires a nursing facility to hold "
+                "a bed for a maximum of ten days when a resident is "
+                "hospitalized. The facility must hold a bed (not necessarily "
+                "that specific bed) for up to 10 days during a "
+                "hospitalization.&rdquo;</p>",
+                "<p>Past that point, the notice says the facility is off the "
+                "hook for holding a specific bed, but your parent does not lose "
+                "their place: &ldquo;On the 11th day there is no requirement to "
+                "hold a bed but the resident is still a resident and should "
+                "receive the next available bed when they are ready to return "
+                "even if there is a waiting list.&rdquo; The notice draws the "
+                "same line for a non-hospital absence: &ldquo;There is no "
+                "requirement under the Nursing Home Care Act to hold a bed for "
+                "ten days during a therapeutic home visit. However the client is "
+                "still considered a resident and must be given the next "
+                "available bed when they are ready to return even if there is a "
+                "waiting list.&rdquo;</p>",
+            ]),
+            ("After the hold period ends, your parent still has the right to come back", [
+                "<p>CMS&rsquo;s guidance on 42 CFR 483.15(e)(1) spells out "
+                "the readmission right in plain terms: a resident &ldquo;whose "
+                "hospitalization or therapeutic leave exceeds the bed-hold period "
+                "under the State plan, returns to the facility to their previous "
+                "room if available or immediately upon the first availability of "
+                "a bed in a semi-private room if the resident&mdash; (A) Requires "
+                "the services provided by the facility; and (B) Is eligible for "
+                "Medicare skilled nursing facility services or Medicaid nursing "
+                "facility services.&rdquo;</p>",
+                "<p>For a Medicaid-eligible resident, an unpaid Medicaid balance "
+                "does not change that. CMS&rsquo;s guidance says: "
+                "&ldquo;Medicaid-eligible residents must be permitted to return "
+                "to the first available bed even if the residents have "
+                "outstanding Medicaid balances.&rdquo; Other unpaid bills can be a "
+                "lawful ground for discharge (see below), but only with proper "
+                "notice. CMS&rsquo;s guidance says the facility&rsquo;s bed-hold "
+                "and return policies &ldquo;apply to all residents, regardless of "
+                "their payment source,&rdquo; but the right to the first available "
+                "bed after the hold period belongs to a resident who still needs "
+                "the facility&rsquo;s services and is eligible for Medicare "
+                "skilled nursing facility or Medicaid nursing facility "
+                "services.</p>",
+            ]),
+            ("When a facility can lawfully say no — and what has to happen first", [
+                "<p>Refusing to let your parent return is not a free choice for "
+                "the facility. CMS&rsquo;s guidance is direct: &ldquo;Not "
+                "permitting a resident to return following hospitalization or "
+                "therapeutic leave constitutes a discharge and requires a facility "
+                "to meet the requirements as outlined in "
+                "§483.15(c)(1)(ii).&rdquo; The federal regulation, 42 CFR "
+                "483.15(c)(1)(i), allows a discharge only when one of six things "
+                "is true: the move is "
+                "&ldquo;necessary for the resident&rsquo;s welfare and the "
+                "resident&rsquo;s needs cannot be met in the facility&rdquo;; your "
+                "parent&rsquo;s &ldquo;health has improved sufficiently so the "
+                "resident no longer needs the services provided by the "
+                "facility&rdquo;; your parent&rsquo;s &ldquo;clinical or "
+                "behavioral status&rdquo; endangers &ldquo;the safety&rdquo; or "
+                "&ldquo;the health of individuals in the facility&rdquo;; your "
+                "parent &ldquo;has failed, after reasonable and appropriate "
+                "notice, to pay&rdquo; for the stay; or &ldquo;the facility "
+                "ceases to operate.&rdquo;</p>",
+                "<p>A refusal to readmit has to follow the same notice rules as "
+                "any other discharge. CMS&rsquo;s guidance on timing says the "
+                "written notice &ldquo;must be made by the facility at least 30 "
+                "days before the resident is transferred or discharged,&rdquo; "
+                "except when safety or health is endangered, your parent&rsquo;s "
+                "health has improved enough to allow a more immediate move, an "
+                "immediate move is required by your parent&rsquo;s own medical "
+                "needs, or &ldquo;a resident has not resided in the facility "
+                "for 30 days&rdquo; &mdash; in those "
+                "cases notice is due &ldquo;as soon as practicable.&rdquo; The "
+                "notice must name the reason, the effective date, where your "
+                "parent is being sent, your appeal rights, and &ldquo;the name, "
+                "address&hellip; and telephone number of the Office of the State "
+                "Long-Term Care Ombudsman,&rdquo; and the facility must send the "
+                "Ombudsman&rsquo;s office a copy.</p>",
+                "<p>If you appeal, the facility cannot act while the appeal is "
+                "pending: &ldquo;The facility may not transfer or discharge the "
+                "resident while the appeal is pending&hellip; unless the failure "
+                "to discharge or transfer would endanger the health or safety of "
+                "the resident or other individuals in the facility. The facility "
+                "must document the danger that failure to transfer or discharge "
+                "would pose.&rdquo; CMS&rsquo;s current guidance on the readmission "
+                "right puts it this way: &ldquo;If the resident chooses to appeal "
+                "the discharge, the facility must allow the resident to return to "
+                "his or her room or an available bed in the nursing home during "
+                "the appeal process, unless there is documented evidence that the "
+                "resident’s return would endanger the health or safety of the "
+                "resident or other individuals in the facility.&rdquo;</p>",
+                "<p>A hospital trip in an emergency is not a discharge. CMS&rsquo;s "
+                "current guidance says: &ldquo;When residents are sent emergently "
+                "to an acute care setting, these scenarios are considered "
+                "transfers, NOT discharges, because the resident’s return is "
+                "generally expected.&rdquo; If the facility then wants to refuse "
+                "your parent&rsquo;s return, it must have evidence that your "
+                "parent&rsquo;s condition &ldquo;at the time the resident seeks to "
+                "return to the facility (not at the time the resident was "
+                "transferred for acute care)&rdquo; meets one of the first four "
+                "grounds above (welfare, improved health, danger to safety, or "
+                "danger to others&rsquo; health).</p>",
+            ]),
+            ("Who to call if the facility will not cooperate", [
+                "<p>The Illinois Department on Aging describes its Long-Term "
+                "Care Ombudsman Program as a &ldquo;resident-directed advocacy "
+                "program that protects and improves the quality of life for "
+                "residents&rdquo; in long-term care settings, mandated by federal "
+                "and state law, and says ombudsmen &ldquo;work to resolve "
+                "problems of individual residents.&rdquo; The service is free. "
+                "Reach it through the Senior HelpLine at 1-800-252-8966 (711 "
+                "TRS) or by email at Aging.SLTCOProgram@illinois.gov, or ask for "
+                "the regional Long-Term Care Ombudsman Program in your area. Family "
+                "members can call, but the program follows your parent&rsquo;s "
+                "wishes: &ldquo;Ombudsman work is directed by the "
+                "resident.&rdquo;</p>",
+                "<p>Ask the facility itself for its written bed-hold notice to "
+                "learn what it charges or requires; call the ombudsman for help "
+                "with facility rules or if the facility will not readmit your "
+                "parent after a hospital stay. For how your parent&rsquo;s rights work more "
+                "broadly, see "
+                '<a href="/guides/illinois-nursing-home-resident-rights/">What '
+                "rights does your parent have in a care facility?</a>; for "
+                "reporting a problem at the facility itself, see "
+                '<a href="/guides/illinois-care-facility-complaint/">How to '
+                "report a problem at an Illinois care facility</a>. For what "
+                "happens on the hospital side of the same stay, see "
+                '<a href="/guides/hospital-discharge-not-safe-to-go-home/">'
+                "Hospital discharge when your parent can&rsquo;t safely go "
+                "home</a>.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>A bed-hold question is usually a short-term crisis inside a "
+                "longer-running one: whether a nursing home is still the right "
+                "setting for your parent at all. If you are still working out "
+                "what level of care your parent needs, the free "
+                '<a href="/">six-question assessment</a> on this site walks '
+                "through that question. It asks for no name, no email and no "
+                "phone number, and your answers never leave your device.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "dementia-evaluation-parent-illinois",
+        "bridge": ("Finding out what is behind the changes in your parent is a "
+                   "different question from knowing what kind of help or setting "
+                   "they need now."),
+        "reviewed": "2026-11-29",
+        "title": "Getting a Parent Evaluated for Dementia in Illinois",
+        "h1": "How do we get our parent evaluated for dementia near Evanston?",
+        "desc": ("The Medicare visits that check memory and their cost, why "
+                 "Illinois says to see a provider first, and the regional "
+                 "Alzheimer&rsquo;s centres serving Cook County."),
+        "intent": "getting a dementia evaluation for a parent",
+        "answer": ("<strong>Start with your parent&rsquo;s own doctor, and ask for "
+                   "an appointment about the memory changes.</strong> For a parent "
+                   "with Medicare Part B, Medicare.gov says &ldquo;Part B covers a "
+                   "separate visit with a health care provider to fully review your "
+                   "cognitive function, establish or confirm a diagnosis like "
+                   "dementia or Alzheimer&rsquo;s disease, and develop a care "
+                   "plan.&rdquo; The provider can refer your parent to a specialist. "
+                   "Illinois also has a network of Regional Alzheimer&rsquo;s Disease "
+                   "Assistance Centers, which the Illinois Department of Public Health "
+                   "describes as &ldquo;the top tier of dementia care providing "
+                   "diagnostic evaluation, treatment, referral and research.&rdquo; "
+                   "The state&rsquo;s Alzheimer&rsquo;s Disease Plan says the "
+                   "Northwestern and Rush centres, both in Chicago, serve the Chicago "
+                   "metropolitan area, which includes Cook County."),
+        "sources": srcs("medicare_cog", "medicare_awv", "idoa_alz_dementia",
+                        "idph_alz_programs", "idph_alz_plan"),
+        "body": [
+            ("Why a provider should look first, even if you feel sure", [
+                "<p>The Illinois Department on Aging says: &ldquo;If you suspect a "
+                "loved one is living with dementia, early diagnosis can provide an "
+                "opportunity for early interventions and care and allow the "
+                "individual to participate in the decision-making process.&rdquo; "
+                "The same page explains why a family should not draw its own "
+                "conclusion: &ldquo;Always seek the counsel of a healthcare provider, "
+                "since some conditions presenting as dementia are reversible, such "
+                "as: infections and immune disorders, diet, chemical imbalances, "
+                "mismanagement of medicines and/or drug interactions, alcohol abuse, "
+                "depression, toxins, carbon monoxide, isolation/sensory "
+                "deprivation.&rdquo;</p>",
+                "<p>It also says what a diagnosis rests on: &ldquo;A diagnosis of "
+                "dementia requires impairment in two (2) or more core mental "
+                "functions: memory, language skills, visual perception, ability to "
+                "focus and pay attention, ability to reason and solve "
+                "problems.&rdquo; Only a clinician can make that judgement. What a "
+                "family can do is write down what it has seen and when, and bring "
+                'that to the appointment; <a href="/guides/noticed-changes-in-parent-holiday-visit/">the '
+                "guide to changes noticed during a visit</a> covers those first "
+                "notes and the first call.</p>",
+            ]),
+            ("Step one: the Medicare visits that check memory", [
+                "<p>The two Medicare.gov pages below describe Medicare Part B. They "
+                "do not say what a Medicare Advantage plan charges or whether it "
+                "needs a referral, so a parent in one of those plans should ask the "
+                "plan before booking. In Illinois, the state&rsquo;s Alzheimer&rsquo;s "
+                "Disease Plan describes the Senior Health Insurance Program as "
+                "&ldquo;a free counseling service that answers questions regarding "
+                "Medicare, Medicare supplemental insurance, Medicare advantage "
+                "plans&rdquo; and other coverage questions.</p>",
+                "<p><strong>The yearly &ldquo;Wellness&rdquo; visit.</strong> Part B "
+                "covers it once every 12 months, but Medicare.gov says: &ldquo;Your "
+                "first yearly &ldquo;Wellness&rdquo; visit can&rsquo;t take place within "
+                "12 months of your Part B enrollment or your &ldquo;Welcome to "
+                "Medicare&rdquo; preventive visit.&rdquo; During it the provider will "
+                "&ldquo;Perform a cognitive assessment to look for signs of dementia, "
+                "including Alzheimer&rsquo;s disease.&rdquo; On cost, Medicare.gov "
+                "says: &ldquo;You pay nothing if your provider accepts "
+                "assignment.&rdquo; Coinsurance and the Part B deductible may apply "
+                "to additional tests or services in the same visit that the "
+                "preventive benefit does not cover. The page also says: &ldquo;If "
+                "you have specific concerns about your health, you should schedule a "
+                "separate appointment to discuss those&rdquo;. Memory changes the "
+                "family has noticed are a specific concern, so ask for that "
+                "appointment rather than waiting for the yearly visit.</p>",
+                "<p><strong>The separate cognitive assessment visit.</strong> The "
+                "Wellness visit page says that if the provider thinks there may be "
+                "cognitive impairment, &ldquo;Medicare covers a separate visit to do "
+                "a more thorough review of your cognitive function and check for "
+                "conditions like dementia, depression, anxiety, or delirium.&rdquo; "
+                "Medicare.gov&rsquo;s page on that visit lists what the provider may "
+                "do, including: &ldquo;Create a care plan to help address and manage "
+                "your symptoms.&rdquo;, &ldquo;Help you develop or update your "
+                "advance care plan.&rdquo; and &ldquo;Refer you to a specialist, if "
+                "needed.&rdquo; On cost it says: &ldquo;After you meet the Part B "
+                "deductible, you pay 20% of the Medicare-approved amount.&rdquo; That "
+                "page sets out no waiting period after a parent joins Part B, and it "
+                "adds: &ldquo;Your provider might also give you a cognitive "
+                "assessment to look for signs of dementia when you go for other "
+                "visits, including your yearly preventive &ldquo;Wellness&rdquo; "
+                "visit.&rdquo;</p>",
+                "<p>You can go with your parent. The same page says: &ldquo;When you "
+                "have an assessment, you can bring someone with you (like a spouse, "
+                "friend, or caregiver) to help listen to information and answer "
+                "questions.&rdquo;</p>",
+                "<p>For a parent on Illinois Medicaid, the state&rsquo;s "
+                "Alzheimer&rsquo;s Disease Plan for 2026&ndash;2029 says: "
+                "&ldquo;Medicaid coverage for the Alzheimer&rsquo;s diagnosis and "
+                "care planning billing code CPT 99483 was also enacted legislatively "
+                "in 2023 (P.A. 103-0102).&rdquo; Ask the provider whether that "
+                "service is what they will bill.</p>",
+            ]),
+            ("Step two, if needed: a regional Alzheimer&rsquo;s centre", [
+                "<p>The Illinois Department of Public Health oversees three Regional "
+                "Alzheimer&rsquo;s Disease Assistance Centers, and says an ADA center "
+                "&ldquo;is considered the top tier of dementia care providing "
+                "diagnostic evaluation, treatment, referral and research.&rdquo; It "
+                "adds: &ldquo;ADA centers are staffed by a network of physicians, "
+                "medical specialists, social workers, educational specialists and "
+                "research scientists with expertise in dementia care and "
+                "research.&rdquo;</p>",
+                "<p>Two of the three are in Chicago. The state&rsquo;s "
+                "Alzheimer&rsquo;s Disease Plan for 2026&ndash;2029 lists the "
+                "Northwestern Alzheimer&rsquo;s Disease Assistance Center for Northern "
+                "Illinois at Northwestern University Feinberg School of Medicine, and "
+                "the Rush Alzheimer&rsquo;s Disease Center for Northern Illinois at "
+                "Rush University Medical Center, and says: &ldquo;Rush and "
+                "Northwestern serve the Chicago metropolitan area, which includes "
+                "Cook, DuPage, Grundy, Kane, Kankakee, Lake, McHenry, Kendall, and "
+                "Will counties.&rdquo; Evanston and the North Shore towns of Cook "
+                "County are in that area. The third centre, at the Southern Illinois "
+                "University School of Medicine in Springfield, serves the remaining "
+                "93 counties. The Department on Aging&rsquo;s page gives the two "
+                "Chicago centres slightly different names: the Northwestern Mesulam "
+                "Center for Cognitive Neurology and Alzheimer&rsquo;s Disease, and "
+                "the Rush Alzheimer&rsquo;s Disease Assistance Center for Northern "
+                "Illinois.</p>",
+                "<p>The plan says the Northwestern centre&rsquo;s clinic, the "
+                "Neurobehavior and Memory Clinic, was staffed in 2024 by "
+                "&ldquo;a multidisciplinary team of 6 behavioral neurologists, 6 "
+                "neuropsychologists, 2 neuropsychiatrists, 3 social workers, 1 social "
+                "work fellow, and 1 nurse.&rdquo; It names the Rush Memory Clinic as "
+                "the place where some patients in Rush&rsquo;s treatment trials "
+                "sought care. The state network also includes community-based "
+                "Primary Provider Sites that &ldquo;work directly with RADAC staff who "
+                "have the expertise to diagnose, treat, and make referrals for "
+                "patients with dementia symptoms, and to provide supportive services "
+                "to their families.&rdquo;</p>",
+                "<p>The state pages read for this guide do not give the "
+                "centres&rsquo; telephone numbers, say whether a referral is needed, "
+                "or say which insurance plans they accept. Ask your parent&rsquo;s "
+                "doctor about a referral, and ask the clinic and your parent&rsquo;s "
+                "plan about coverage before the visit. This guide does not compare "
+                "or recommend clinics.</p>",
+            ]),
+            ("What a diagnosis changes for the family", [
+                "<p><strong>Planning while your parent can take part.</strong> The "
+                "Department on Aging&rsquo;s point about early diagnosis is that it "
+                "can &ldquo;allow the individual to participate in the "
+                "decision-making process.&rdquo; Two decisions are easier to make "
+                "early: "
+                '<a href="/guides/illinois-advance-directive-power-of-attorney/">the '
+                "advance directive and power of attorney for health care</a>, and "
+                '<a href="/guides/illinois-power-of-attorney-for-property/">power of '
+                "attorney for property</a>.</p>",
+                "<p><strong>Support for the person and the carer.</strong> "
+                "Medicare.gov says the provider may &ldquo;Help you understand more "
+                "about community resources, like rehabilitation services, adult day "
+                "health programs, and support groups.&rdquo; It also says: "
+                "&ldquo;Some people living with dementia (and their unpaid caregivers) "
+                "may be able to get additional support through the Guiding an "
+                "Improved Dementia Experience (GUIDE) Model pilot program.&rdquo; "
+                '<a href="/guides/medicare-guide-model-dementia-care/">The guide to '
+                "Medicare&rsquo;s GUIDE dementia programme</a> explains who "
+                "qualifies.</p>",
+                "<p><strong>Where your parent lives.</strong> A diagnosis does not "
+                "by itself mean a move. If daily life at home is getting harder, "
+                '<a href="/guides/levels-of-senior-care-explained/">the levels of '
+                "senior care</a> explains what each setting provides, and "
+                '<a href="/guides/illinois-memory-care-assisted-living/">memory care '
+                "in Illinois assisted living</a> sets out what the state requires of "
+                "a setting that cares for people with dementia. If you are not sure "
+                'which fits, the free <a href="/">six-question assessment</a> on this '
+                "site walks through that question. It asks for no name, no email and "
+                "no phone number, and your answers never leave your device.</p>",
+            ]),
+            ("Whom to call in Illinois", [
+                "<p>The Illinois Department on Aging&rsquo;s Senior HelpLine is "
+                "1-800-252-8966 (711 TRS). For the family member doing the caring, "
+                "the Department says: &ldquo;AAAs can refer caregivers to other "
+                "programs after assessing the caregiver&rsquo;s needs using a tool "
+                "called TCARE.&rdquo; AAAs are the local Area Agencies on Aging. The "
+                "page says: &ldquo;These programs can include Savvy Caregiver&reg;, "
+                "Stress-Busting Program for Family Caregivers&trade;, support groups, "
+                "counseling services, and gap filling services.&rdquo; To learn more, "
+                "it says to contact your local Area Agency on Aging, which it lets "
+                "you find with a map tool.</p>",
+                "<p>For a break for the family carer, the Department says: "
+                "&ldquo;Respite services are intended to provide caregivers with "
+                "short-term relief; the length and locations may vary, but respite "
+                "may be provided for an afternoon, several days, at home or in a "
+                "facility-based setting.&rdquo; For respite in your area, it names "
+                "your local Area Agency on Aging and the Illinois Respite "
+                "Coalition.</p>",
+                "<p>The same page says the Department&rsquo;s Community Care Program "
+                "&ldquo;provides services to older adults who might otherwise need "
+                "nursing home care to help them remain in their own homes.&rdquo; "
+                "To learn more about it, the page says to find your local Care "
+                "Coordination Unit with the Department&rsquo;s map tool. That page "
+                "does not give the programme&rsquo;s eligibility rules; "
+                '<a href="/guides/illinois-community-care-program/">the guide to the '
+                "Community Care Program</a> sets them out.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "life-insurance-pay-for-assisted-living-illinois",
+        "bridge": ("Knowing whether a policy can be turned into money for care is a "
+                   "different question from knowing what kind of care your parent "
+                   "needs now."),
+        "reviewed": "2026-11-29",
+        "title": "Can Life Insurance Pay for Assisted Living? Illinois Options",
+        "h1": "Can we use our parent&rsquo;s life insurance to pay for assisted living in Illinois?",
+        "desc": ("Accelerated death benefits, viatical settlements, cash value and "
+                 "long-term care riders: what Illinois says about each, and what "
+                 "they can do to Medicaid."),
+        "intent": "using a parent's life insurance policy to pay for assisted living or other care",
+        "answer": ("<strong>Sometimes, but rarely by simply claiming the death "
+                   "benefit early.</strong> The Illinois Department of Insurance "
+                   "describes three ways to draw on a policy while the insured person "
+                   "is alive: an accelerated death benefit paid by the insurance "
+                   "company, a viatical settlement in which the policy is sold, and "
+                   "borrowing or cashing in a policy&rsquo;s cash value. Some people "
+                   "also have long-term care benefits built into a life policy. Each "
+                   "route has conditions, and the Department warns that taking an "
+                   "accelerated death benefit can affect Medicaid: &ldquo;If you accept "
+                   "an accelerated death benefit payment, you may become ineligible for "
+                   "Medicaid or other governmental benefits and the benefits may be "
+                   "taxable.&rdquo;"),
+        "sources": srcs("idoi_viatical_adb", "idoi_ltc", "hfs_aabd_medical",
+                        "abe_help_life_ins"),
+        "body": [
+            ("Start with the policy itself", [
+                "<p>Before anything else, find the policy and read what kind it is "
+                "and what riders (add-ons) it carries. The Department of Insurance "
+                "says of an accelerated death benefit: &ldquo;You should check with "
+                "your insurance agent or company to find out if this option is "
+                "available.&rdquo; It adds that some older policies may not include "
+                "one in their terms, while many insurance companies are making the "
+                "option available to their policyholders.</p>",
+                "<p>The Department&rsquo;s long-term care insurance page also says: "
+                "&ldquo;You can also get long-term care benefits through a life "
+                "insurance policy.&rdquo; If your parent&rsquo;s policy has a "
+                "long-term care benefit, the insurance company decides what it pays "
+                "for and when; ask it in writing whether assisted living is covered "
+                "and what your parent has to show to start a claim. "
+                '<a href="/guides/long-term-care-insurance-assisted-living-illinois/">The '
+                "guide to long-term care insurance and assisted living</a> covers the "
+                "questions to ask about benefit triggers and waiting periods.</p>",
+            ]),
+            ("Accelerated death benefits: usually for a terminal illness", [
+                "<p>The Department of Insurance explains: &ldquo;Accelerated Death "
+                "Benefits are paid by an insurance company on an existing policy as a "
+                "percentage of the policy's face value, minus any outstanding policy "
+                "loans.&rdquo; On who can get one, its comparison table says: "
+                "&ldquo;You are usually eligible if you have 24 months or less to "
+                "live and you added this option to your life insurance policy before "
+                "you became terminally ill.&rdquo;</p>",
+                "<p>That is why this route does not fit most parents who are "
+                "simply moving to assisted living. The same table notes one "
+                "exception families of a parent with dementia should know about: "
+                "&ldquo;Illinois law also lets life insurance companies pay up to 75% "
+                "of the policy's face value for some specific medical conditions, "
+                "such as heart attack, Alzheimer's Disease, or major organ "
+                "transplant.&rdquo; Whether your parent&rsquo;s policy includes such "
+                "a benefit is a question for the insurance company; the table says: "
+                "&ldquo;Contact the life insurance company that issued the ADB option. "
+                "Find out what you must do to prove you are terminally ill or have a "
+                "qualified covered condition.&rdquo; The table says "
+                "accelerated death benefit options usually pay 50% to 80% of the face "
+                "value, sometimes as a lump sum or monthly payments, and that the "
+                "premiums must keep being paid if the beneficiary is to receive the "
+                "remaining death benefit.</p>",
+            ]),
+            ("Viatical settlements: selling the policy", [
+                "<p>The Department defines it: &ldquo;A viatical settlement is a "
+                "contractual agreement to provide a life insurance policyholder "
+                "immediate cash in exchange for the sale and transfer of life "
+                "insurance policy ownership rights.&rdquo; The buyer, called a "
+                "viatical settlement provider, pays less than the full death benefit, "
+                "takes over the premiums, and collects the death benefit later; your "
+                "parent&rsquo;s beneficiaries then receive nothing from that "
+                "policy.</p>",
+                "<p>The Department describes a viatical settlement as a way for a "
+                "person who is terminally or chronically ill to sell a policy they "
+                "already have, and says Illinois law places strict and specific "
+                "guidelines on viatical settlements for people who are not. It "
+                "defines a chronic "
+                "illness, for this purpose, as certified within the preceding 12 "
+                "months by a licensed health professional: being unable, for at "
+                "least 90 days, to perform at least two activities of daily living "
+                "(such as eating, toileting, transferring, bathing, dressing or "
+                "continence) without substantial help; needing substantial "
+                "supervision because of severe cognitive impairment; or a similar "
+                "level of disability as determined by the federal Secretary of Health "
+                "and Human Services. Its table adds: &ldquo;Generally, Viatical "
+                "Settlement Providers (VSPs) only buy your policy if you have 24 "
+                "months or less to live. But some may buy policies from people with "
+                "longer life expectancies.&rdquo; It says providers pay a lump sum "
+                "usually from 50% to 85% of the face value, depending on life "
+                "expectancy.</p>",
+                "<p>Before signing, the Department lists protections and warnings "
+                "that must be disclosed to the seller. Among them: &ldquo;Receipt of "
+                "the proceeds of a viatical settlement may adversely affect your "
+                "eligibility for Medicaid or other government benefits or "
+                "entitlement.&rdquo; Some or all of the proceeds may be taxable, they "
+                "may be subject to creditors&rsquo; claims, and the seller can cancel "
+                "the contract before the earlier of 30 calendar days after it is "
+                "executed by all parties or 15 calendar days after the proceeds are "
+                "paid. Since 1 July 2010, Illinois law bars entering into a viatical "
+                "settlement within 2 years after the policy was issued unless one or "
+                "more specific conditions are met, including the seller being "
+                "diagnosed as terminally or chronically ill. The Department says: "
+                "&ldquo;You should contact the Department before entering into a "
+                "viatical settlement contract less than two years after your life "
+                "insurance policy has been issued.&rdquo;</p>",
+                "<p>Check who you are dealing with. The Department says: &ldquo;Call "
+                "the Department to make sure both the provider and broker are "
+                "licensed.&rdquo; Its toll-free number is (866) 445-5364. It also "
+                "warns that an offer of &ldquo;free&rdquo; or &ldquo;no cost&rdquo; "
+                "life insurance may be an illegal scam.</p>",
+            ]),
+            ("Borrowing or cashing in the cash value", [
+                "<p>Among the options to weigh first, the Department suggests: "
+                "&ldquo;You might borrow the cash value of your life insurance policy "
+                "or cancel the policy and take out the cash value.&rdquo; Only "
+                "policies with a cash value allow this; the state&rsquo;s benefits "
+                "application explains that term insurance does not have a cash "
+                "value and whole life insurance does. A loan is not free money for "
+                "later: the Department&rsquo;s definition of an accelerated death "
+                "benefit deducts any outstanding policy loans.</p>",
+                "<p>Before your parent applies for a viatical settlement or an "
+                "accelerated death benefit, the Department says: &ldquo;Realize that "
+                "after your death the policy may not pay your beneficiaries any death "
+                "benefit.&rdquo; For both, it also says to get tax advice before "
+                "signing, and to &ldquo;Decide how payments from your life insurance "
+                "will affect your eligibility for programs such as Medicaid and "
+                "supplemental Social Security income.&rdquo; The Department&rsquo;s "
+                "page does not say how a policy loan or cashing in the policy changes "
+                "the death benefit, so ask the insurance company in writing before "
+                "your parent borrows or surrenders.</p>",
+            ]),
+            ("What it can mean for Medicaid later", [
+                "<p>Many families use a policy to pay privately for a few years and "
+                "expect Medicaid to help after that, so look at both together. The "
+                "state&rsquo;s benefits application (ABE) asks about life insurance "
+                "and explains that term insurance &ldquo;will not affect whether you "
+                "can get low- or no-cost health care&rdquo;, while whole life "
+                "insurance has a cash value that may. It adds: &ldquo;Keep in mind "
+                "that there are many special rules about life insurance with a cash "
+                "value. Even if you do "
+                "have life insurance with a cash value, you may still be able to get "
+                "Medicaid.&rdquo;</p>",
+                "<p>HFS&rsquo;s page on its medical benefits for people 65 and older "
+                "(AABD medical) lists among the assets it does not count: &ldquo;Life "
+                "insurance policies with a total face value of $1,500 or less and all "
+                "term life insurance policies&rdquo;. That page does not say how a "
+                "larger policy with a cash value is counted for long-term care, so "
+                "ask the caseworker before cashing in, selling or borrowing against "
+                "a policy. For Medicaid help in an assisted-living-style setting, see "
+                '<a href="/guides/illinois-supportive-living-program/">the guide to the '
+                "Supportive Living Program</a>; for nursing home care, "
+                '<a href="/guides/illinois-medicaid-long-term-care/">the guide to '
+                "Illinois Medicaid long-term care</a> explains the rules, and "
+                '<a href="/guides/illinois-medicaid-estate-recovery/">the estate '
+                "recovery guide</a> explains why a policy that names a beneficiary is "
+                "treated differently after death.</p>",
+            ]),
+            ("Where this fits", [
+                "<p>A policy is one way to pay; "
+                '<a href="/guides/assisted-living-cost-illinois/">what assisted living '
+                "costs in Illinois</a> tells you how far it may go. If you are not yet "
+                "sure which level of care your parent needs, the free "
+                '<a href="/">six-question assessment</a> on this site gives a starting '
+                "point &mdash; it asks for no name, no email and no phone number, and "
+                "your answers never leave your device.</p>",
+            ]),
+        ],
+    },
+    # Care cost calculator (ESCG worker, project PJ09, 2026-11-30). Every
+    # figure is an Illinois median from the CareScout 2025 state tables, read
+    # from F; calc.js does only the arithmetic, in the browser.
+    {
+        "slug": "senior-care-cost-calculator",
+        "reviewed": "2026-11-30",
+        "script": "calc.js",
+        "after_section": {"Before you compare a quote with these figures": TOUR_CHECKLIST + TOUR_ASK},
+        "bridge": ("An estimate is only as good as the kind of care it prices, and "
+                   "working out which kind your parent needs is the one thing this "
+                   "calculator cannot do."),
+        "title": "Senior Care Cost Calculator for Illinois Families",
+        "h1": "Senior care cost calculator: what care could cost your family in Illinois",
+        "desc": ("Estimate what assisted living, a nursing home, home care or adult "
+                 "day care could cost over 1 to 10 years, from Illinois 2025 "
+                 "survey medians."),
+        "intent": "estimating what care could cost over several years",
+        "answer": ("At the Illinois medians in CareScout&rsquo;s 2025 Cost of Care "
+                   "Survey, a year of assisted living costs <strong>" + F["al_annual"] +
+                   "</strong>, a semi-private nursing home room <strong>" +
+                   F["nh_semi_annual"] + "</strong>, a private room <strong>" +
+                   F["nh_private_annual"] + "</strong>, a non-medical caregiver at "
+                   "home for 44 hours a week <strong>" + F["inhome_annual"] +
+                   "</strong> and adult day health care five days a week <strong>" +
+                   F["adult_day_annual"] + "</strong>. The calculator below multiplies "
+                   "the one you choose by the number of years and the yearly increase "
+                   "you assume. These are statewide medians, not Evanston prices and not "
+                   "any community&rsquo;s quote: for assisted living, of the private pay "
+                   "rates the survey collected; for adult day care, of private pay or "
+                   "community subsidy rates, not government-subsidized rates; for nursing "
+                   "homes and care at home, the survey&rsquo;s methodology does not say "
+                   "which payer&rsquo;s rates it collected."),
+        "sources": srcs("carescout", "carescout_method"),
+        "body": [
+            ("Work out an estimate", [
+                "<p>Choose the kind of care, the number of years and, if you want "
+                "one, a yearly increase. For care at home you can change the hours "
+                "a week, and for adult day care the days a week. Nothing you enter "
+                "is stored, sent or counted: the arithmetic happens in your "
+                "browser.</p>",
+                CALC_WIDGET,
+                "<p>The Illinois figures the calculator uses, from CareScout&rsquo;s "
+                "2025 Cost of Care Survey:</p>",
+                CALC_FIGURES,
+            ]),
+            ("What these figures are, and what they are not", [
+                "<p>CareScout collected the prices from July through November 2025 "
+                "and publishes a median for each state and kind of care. A median "
+                "is the middle of the range: half the prices it collected in "
+                "Illinois were higher and half lower. The figures above are the "
+                "Illinois rows of its state tables, so they are statewide, not "
+                "Evanston prices.</p>",
+                "<p>Each yearly figure has its own basis, printed under the "
+                "survey&rsquo;s tables and in its methodology. Assisted living is "
+                "the monthly private pay rate as reported for a private, one-bedroom "
+                "unit, times 12 months; where a community gave a range of rates, the "
+                "survey used the average of its high and low. The nursing home "
+                "figures are based on the daily rates for a semi-private and a "
+                "private room, times 365. The home care figure is " +
+                F["inhome_hourly"] + " an hour for a non-medical caregiver, based "
+                "on 44 hours a week for 52 weeks; when you change the hours, the "
+                "calculator scales it to your hours. The adult day figure is based "
+                "on 5 days a week for 52 weeks, at " + F["adult_day_daily"] +
+                " a day as reported; when you change the days, the calculator "
+                "scales the yearly figure to your days. The adult day figure covers "
+                "private pay rates or, where they apply, community subsidy rates; "
+                "the survey does not capture government subsidy rates.</p>",
+                "<p>The calculator adds no yearly increase of its own. If you enter "
+                "one, it is your assumption, applied once a year from the second "
+                "year on. The <a href=\"/guides/assisted-living-cost-illinois/\">"
+                "guide to what assisted living costs in Illinois</a> explains what "
+                "the assisted living median includes and the charges that appear "
+                "after a move, and the <a href=\"/guides/home-care-or-assisted-living-illinois/\">"
+                "guide to home care or assisted living</a> sets the in-home and "
+                "assisted living figures side by side.</p>",
+            ]),
+            ("Before you compare a quote with these figures", [
+                "<p>Ask each provider for its current rates in writing, and for what "
+                "the monthly rate covers. A care level or an extra service billed on "
+                "top of the base rate changes the comparison. Ask what the rate rose "
+                "by in each of the last three years, and use that, not a guess, as "
+                "the yearly increase above.</p>",
+                "<p>For care at home, set the hours to the help your parent actually "
+                "needs. The survey&rsquo;s figure prices a caregiver&rsquo;s hours; "
+                "the costs of keeping a home running are not in it.</p>",
+            ]),
+            ("Who might pay part of it", [
+                "<p>This page prices care; it does not say who pays. These guides "
+                "do: <a href=\"/guides/does-medicare-pay-for-senior-care/\">does "
+                "Medicare pay for assisted living or nursing home care?</a>, "
+                "<a href=\"/guides/illinois-medicaid-long-term-care/\">how Illinois "
+                "Medicaid pays for long-term care</a> and "
+                "<a href=\"/guides/long-term-care-insurance-assisted-living-illinois/\">"
+                "whether long-term care insurance will pay for assisted "
+                "living</a>.</p>",
+                "<p>If you are still working out what kind of care your parent "
+                "needs, the free <a href=\"/\">six-question assessment</a> on this "
+                "site walks through that question. It asks for no name, no email and "
+                "no phone number, and your answers never leave your device.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "rehab-hospital-or-nursing-home-rehab-medicare",
+        "bridge": ("Which rehab setting fits after a hospital stay is a different "
+                   "question from what kind of care your parent will need once "
+                   "rehab ends."),
+        "reviewed": "2026-11-30",
+        "title": "Rehab Hospital or Nursing Home Rehab? What Medicare Pays",
+        "h1": "After the hospital: a rehab hospital or rehab in a nursing home?",
+        "desc": ("Inpatient rehabilitation facility or skilled nursing facility: "
+                 "who qualifies for each, what Original Medicare pays in 2026, and "
+                 "what to ask before discharge."),
+        "intent": "choosing between an inpatient rehabilitation facility and skilled nursing facility rehab after a parent's hospital stay",
+        "answer": ("<strong>They are two different Medicare benefits with different "
+                   "rules.</strong> An inpatient rehabilitation facility (a "
+                   "&ldquo;rehab&rdquo; hospital or unit) is for a patient who needs "
+                   "intensive therapy and close medical supervision; Medicare.gov says "
+                   "&ldquo;Your health care provider must certify that you have a "
+                   "medical condition requiring intensive rehabilitation, continued "
+                   "medical supervision, and coordinated care from your "
+                   "providers.&rdquo; Rehab in a skilled nursing facility, which many "
+                   "nursing homes also offer, is for daily skilled nursing or therapy, and under "
+                   "Original Medicare it needs a qualifying inpatient hospital stay of "
+                   "at least 3 days in a row. What your parent pays differs too: under "
+                   "Original Medicare in 2026, after the $1,736 Part A deductible, a "
+                   "rehab hospital stay costs $0 a day for days 1 to 60, while skilled "
+                   "nursing facility care costs $0 a day for days 1 to 20 and $217 a day "
+                   "for days 21 to 100; a Medicare Advantage Plan may charge different "
+                   "amounts, so ask the plan."),
+        "sources": srcs("mirf", "msnf", "cms_bp_irf", "medicare_discharge_checklist",
+                        "mappeal_status_change"),
+        "body": [
+            ("Two kinds of inpatient rehab", [
+                "<p>When a hospital discharge planner says a parent needs "
+                "&ldquo;rehab&rdquo;, it can mean either of two places. Medicare.gov "
+                "describes the first: Part A covers medically necessary care &ldquo;in "
+                "an inpatient rehabilitation facility or unit (sometimes called an "
+                "inpatient &ldquo;rehab&rdquo; facility, IRF, acute care rehabilitation "
+                "center, or rehabilitation hospital).&rdquo; It says inpatient "
+                "rehabilitation &ldquo;can help if you&rsquo;re recovering from a "
+                "serious surgery, illness, or injury and need an intensive "
+                "rehabilitation therapy program, physician supervision, and "
+                "coordinated care from your doctors and other health care providers "
+                "(including therapists).&rdquo;</p>",
+                "<p>The second is a skilled nursing facility (SNF). Medicare.gov "
+                "defines skilled care as &ldquo;nursing and therapy care that can only "
+                "be safely and effectively performed by, or under the supervision of, "
+                "professionals or technical personnel.&rdquo; On where it is given, "
+                "the same page says: &ldquo;Many nursing homes also offer skilled "
+                "nursing facility care.&rdquo; So the same building may offer "
+                "short-term rehab and long-term living, paid for in different "
+                "ways.</p>",
+            ]),
+            ("Who qualifies for a rehab hospital", [
+                "<p>Medicare.gov&rsquo;s eligibility rule is the certification "
+                "quoted above. The detailed criteria are in the Medicare Benefit "
+                "Policy Manual, chapter 1, section 110.2, which CMS updated with "
+                "effect from 1 October 2026. For an inpatient rehabilitation stay to "
+                "be considered reasonable and necessary under Original Medicare (Part "
+                "A), the records must show a "
+                "reasonable expectation at admission that the patient:</p>",
+                "<ul>"
+                "<li>needs the active and ongoing help of more than one therapy "
+                "discipline, one of which must be physical or occupational "
+                "therapy;</li>"
+                "<li>generally needs an intensive therapy programme; the manual says "
+                "it &ldquo;generally consists of at least 3 hours of therapy per day "
+                "at least 5 days per week&rdquo;, or in certain well-documented cases "
+                "at least 15 hours within 7 consecutive days from admission;</li>"
+                "<li>can actively take part in that programme and benefit "
+                "significantly from it, which the manual ties to being expected to "
+                "make measurable improvement of practical value within a set period "
+                "(not necessarily full independence or a return to the earlier level "
+                "of functioning);</li>"
+                "<li>needs supervision by a rehabilitation physician, with "
+                "face-to-face visits at least 3 days per week; and</li>"
+                "<li>needs an intensive, coordinated team approach to "
+                "rehabilitation.</li>"
+                "</ul>",
+                "<p>The manual also says the 3-hours-a-day measure is not the only "
+                "way the intensity of therapy can be shown, and that CMS does not "
+                "intend it as a rule of thumb for whether a stay is covered. Whether "
+                "your parent meets these criteria is a judgement for the doctors; "
+                "you can ask them how they made it. The manual is CMS&rsquo;s "
+                "guidance for Original Medicare; it does not set out how a Medicare "
+                "Advantage Plan decides, so if your parent is in one, ask the plan "
+                "what it requires before the transfer.</p>",
+            ]),
+            ("Who qualifies for rehab in a skilled nursing facility", [
+                "<p>Medicare.gov says Medicare will only cover care in a SNF if "
+                "your parent first has a &ldquo;qualifying inpatient hospital "
+                "stay&rdquo;. That means a medically necessary inpatient "
+                "hospital stay of at least 3 days in a row, counting the day of "
+                "admission as an inpatient but not the day of leaving. Time spent "
+                "under observation or in the emergency room before admission does "
+                "not count, even overnight. The page notes that the 3-day minimum may "
+                "not be needed if your parent&rsquo;s doctor takes part in an "
+                "Accountable Care Organization approved for a &ldquo;Skilled Nursing "
+                "Facility 3-Day Rule Waiver&rdquo;, and that Medicare Advantage Plans "
+                "may also waive it.</p>",
+                "<p>Without a qualifying stay, Medicare.gov says: &ldquo;If you "
+                "don&rsquo;t have a 3-day qualifying inpatient hospital stay and you "
+                "need care after your discharge from a hospital, ask if you can get "
+                "care in other settings (like home health care) or if any other "
+                "programs (like Medicaid or Veterans&rsquo; benefits) can cover your "
+                "SNF care.&rdquo; If the hospital admitted your parent as an "
+                "inpatient and then changed the status to an outpatient getting "
+                "observation services, Medicare.gov&rsquo;s page on appealing that "
+                "change, in its Original Medicare appeals section, says: "
+                "&ldquo;Medicare won&rsquo;t pay if you go to a skilled nursing "
+                "facility after you leave the hospital.&rdquo; For a hospital stay on "
+                "or after 14 February 2025, the patient has the right to ask for a "
+                "fast appeal; the hospital should give a &ldquo;Medicare Change of "
+                "Status Notice (CMS-10868)&rdquo; before your parent leaves, and the "
+                "page says: &ldquo;If you don&rsquo;t get this notice, ask for "
+                "it.&rdquo; It is best to appeal while your parent is still in the "
+                "hospital, but the page adds: &ldquo;However, you still have appeal "
+                "rights and can ask for an appeal after you leave the hospital.&rdquo; "
+                "It says to follow the instructions on the notice, or, if you "
+                "can&rsquo;t find it, to contact the local BFCC-QIO. If the appeal "
+                "finds the status should not have changed, the page says your parent "
+                "pays the Part A inpatient hospital deductible and &ldquo;may qualify "
+                "for a Medicare-covered skilled nursing facility stay within 30 days "
+                "of your discharge from this hospital stay (if other coverage "
+                "requirements are also met).&rdquo; If your parent is in a Medicare Advantage Plan, ask the "
+                "plan. "
+                '<a href="/guides/medicare-fast-appeal-hospital-rehab-discharge/">The '
+                "fast appeal guide</a> covers the other discharge notices.</p>",
+                "<p>Medicare.gov lists the other conditions for SNF coverage too. "
+                "Your parent must have Part A with days left in the benefit period, "
+                "and must need skilled services for a condition that was also "
+                "treated during the qualifying hospital stay (even if it was not the "
+                "reason for admission), or for a new condition that started while "
+                "getting SNF care for that one. "
+                "Your parent must also enter the SNF &ldquo;within a short time "
+                "(generally 30 days) of leaving the hospital&rdquo;, and a doctor or "
+                "other health care provider must have decided that your parent needs "
+                "daily skilled care, given in a Medicare-certified SNF. Medicare.gov "
+                "lists skilled nursing care or therapy &ldquo;to improve or maintain "
+                "your current condition, or to prevent or delay it from getting "
+                "worse&rdquo;.</p>",
+            ]),
+            ("What Original Medicare pays in each, 2026", [
+                "<p><strong>Inpatient rehabilitation facility.</strong> For each "
+                "benefit period in 2026, Medicare.gov lists: days 1 to 60, $0 a day "
+                "after the $1,736 deductible; days 61 to 90, $434 a day; days 91 to "
+                "150, $868 a day while using lifetime reserve days (60 in a "
+                "lifetime); after day 150, all costs. No deductible is owed for the "
+                "rehab stay if one was already charged in the same benefit period, "
+                "for example when &ldquo;You&rsquo;re transferred to an inpatient "
+                "rehabilitation facility directly from an acute care hospital.&rdquo; "
+                "The same applies when &ldquo;You&rsquo;re admitted to an inpatient "
+                "rehabilitation facility within 60 days of being discharged from a "
+                "hospital.&rdquo; "
+                "Part B covers doctors&rsquo; services during the stay.</p>",
+                "<p><strong>Skilled nursing facility.</strong> For each benefit "
+                "period in 2026: days 1 to 20, $0 a day after the $1,736 deductible, "
+                "which is not charged again if your parent already paid it for a "
+                "hospital stay in the same benefit period; days 21 to 100, $217 a "
+                "day; from day 101, all costs. Medicare.gov adds: &ldquo;Part A "
+                "limits SNF coverage to 100 days in each benefit period.&rdquo;</p>",
+                "<p>Medicare.gov already gives the 2027 amounts on both pages: a "
+                "$1,776 deductible, $444 and $888 a day for the later rehab hospital "
+                "bands, and $222 a day for skilled nursing facility days 21 to 100. "
+                "These are Part A amounts. If your parent is in a Medicare Advantage "
+                "Plan, the SNF page says the plan may charge copayments during the "
+                "first 20 days, and the rehab hospital page gives no plan amounts, "
+                "so ask the plan for both.</p>",
+            ]),
+            ("What to ask before discharge", [
+                "<ul>"
+                "<li>Does the team think your parent meets the criteria for an "
+                "inpatient rehabilitation facility, and if not, which one is "
+                "missing?</li>"
+                "<li>For a skilled nursing facility: was the hospital stay an "
+                "inpatient stay of at least 3 days in a row, or was part of it "
+                "observation?</li>"
+                "<li>Which facilities have a bed now, and are they "
+                "Medicare-certified?</li>"
+                "<li>How much therapy, and of which kinds, would your parent get each "
+                "day in each place?</li>"
+                "</ul>",
+                "<p>To compare facilities, Medicare&rsquo;s discharge planning "
+                "checklist points to Medicare.gov/care-compare &ldquo;to compare the "
+                "quality of home health agencies, nursing homes, dialysis facilities, "
+                "inpatient rehabilitation facilities, and hospitals&rdquo; in your "
+                "area, or 1-800-MEDICARE (1-800-633-4227; TTY 1-877-486-2048). "
+                "If you are told rehab is ending before your parent "
+                "is ready, "
+                '<a href="/guides/medicare-fast-appeal-hospital-rehab-discharge/">the '
+                "fast appeal guide</a> explains the notices and deadlines; if home is "
+                "not safe after the hospital, see "
+                '<a href="/guides/hospital-discharge-not-safe-to-go-home/">hospital '
+                "discharge when your parent can&rsquo;t safely go home</a>.</p>",
+            ]),
+            ("Where this fits", [
+                "<p>Rehab is short-term. "
+                '<a href="/guides/does-medicare-pay-for-senior-care/">What Medicare '
+                "pays for, and what it never covers</a> explains why a long stay in a "
+                "nursing home or assisted living is paid for differently, and "
+                '<a href="/guides/levels-of-senior-care-explained/">the levels of '
+                "care</a> sets the options side by side. If you are not yet sure which "
+                "level of care your parent will need after rehab, the free "
+                '<a href="/">six-question assessment</a> on this site gives a starting '
+                "point &mdash; it asks for no name, no email and no phone number, and "
+                "your answers never leave your device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -9006,8 +10491,10 @@ RELATED = {
         "illinois-advance-directive-power-of-attorney",
         "illinois-parent-refuses-to-move-guardianship",
         "illinois-nursing-home-responsible-party"],
+    # 2026-11-30: the care cost calculator replaces the Medicare guide here
+    # (the Medicare guide is still named from other guides).
     "assisted-living-cost-illinois": [
-        "does-medicare-pay-for-senior-care",
+        "senior-care-cost-calculator",
         "independent-living-evanston",
         "long-term-care-insurance-assisted-living-illinois"],
     "does-medicare-pay-for-senior-care": [
@@ -9032,7 +10519,7 @@ RELATED = {
         "illinois-nursing-home-preadmission-screening"],
     "illinois-medicaid-long-term-care": [
         "illinois-medicaid-estate-recovery",
-        "illinois-nursing-home-responsible-party",
+        "life-insurance-pay-for-assisted-living-illinois",
         "illinois-medicaid-pending-nursing-home"],
     "illinois-care-facility-complaint": [
         "check-illinois-inspection-records",
@@ -9067,9 +10554,14 @@ RELATED = {
         "medicare-hospice-benefit-explained",
         "illinois-medicare-savings-program"],
     "illinois-nursing-home-resident-rights": [
-        "illinois-care-facility-complaint",
+        # 2026-11-30 (ESCG worker, ACQ-322): keep the bed-hold guide (#110) and
+        # add nursing-homes-evanston (#105). Exactly three are required, so the
+        # complaint guide leaves this list: the page's own text already links
+        # to it, and the involuntary move-out guide would drop to one inbound
+        # link (RELATED_MIN_INBOUND is 2).
+        "nursing-homes-evanston",
         "illinois-assisted-living-involuntary-move-out",
-        "nursing-homes-evanston"],
+        "illinois-nursing-home-bed-hold-hospitalization"],
     "illinois-nursing-home-preadmission-screening": [
         "hospital-discharge-not-safe-to-go-home",
         "illinois-pace-program",
@@ -9080,7 +10572,7 @@ RELATED = {
         "illinois-supportive-living-program"],
     "illinois-home-care-ombudsman-program": [
         "illinois-elder-abuse-reporting",
-        "illinois-care-facility-complaint",
+        "evanston-who-to-call",
         "medicare-home-health-care"],
     "illinois-advance-directive-power-of-attorney": [
         "illinois-money-management-program",
@@ -9140,7 +10632,7 @@ RELATED = {
         "levels-of-senior-care-explained"],
     "illinois-nursing-home-responsible-party": [
         "illinois-nursing-home-resident-rights",
-        "illinois-advance-directive-power-of-attorney",
+        "illinois-nursing-home-bed-hold-hospitalization",
         "illinois-medicaid-pending-nursing-home"],
     "illinois-medicaid-pending-nursing-home": [
         "illinois-medicaid-long-term-care",
@@ -9165,23 +10657,25 @@ RELATED = {
     "long-term-care-insurance-assisted-living-illinois": [
         "assisted-living-cost-illinois",
         "illinois-supportive-living-program",
-        "home-care-or-assisted-living-illinois"],
+        "life-insurance-pay-for-assisted-living-illinois"],
     "illinois-memory-care-assisted-living": [
         "levels-of-senior-care-explained",
         "check-illinois-inspection-records",
-        "noticed-changes-in-parent-holiday-visit"],
+        "dementia-evaluation-parent-illinois"],
     "hospital-discharge-not-safe-to-go-home": [
-        "does-medicare-pay-for-senior-care",
-        "medicare-fast-appeal-hospital-rehab-discharge",
+        "parent-keeps-falling-at-home-illinois",
+        "rehab-hospital-or-nursing-home-rehab-medicare",
         "home-care-or-assisted-living-illinois"],
     "noticed-changes-in-parent-holiday-visit": [
-        "levels-of-senior-care-explained",
+        "parent-keeps-falling-at-home-illinois",
         "moving-parent-to-illinois-from-another-state",
-        "evanston-who-to-call"],
+        "dementia-evaluation-parent-illinois"],
+    # 2026-11-30: the care cost calculator replaces the Supportive Living
+    # guide here (still named from other guides).
     "home-care-or-assisted-living-illinois": [
         "assisted-living-cost-illinois",
         "illinois-community-care-program",
-        "illinois-supportive-living-program"],
+        "senior-care-cost-calculator"],
     "moving-parent-to-illinois-from-another-state": [
         "illinois-medicaid-long-term-care",
         "illinois-nursing-home-preadmission-screening",
@@ -9190,6 +10684,30 @@ RELATED = {
         "illinois-family-caregiver-support-program",
         "illinois-memory-care-assisted-living",
         "medicare-hospice-benefit-explained"],
+    "parent-keeps-falling-at-home-illinois": [
+        "medicare-home-health-care",
+        "home-care-or-assisted-living-illinois",
+        "rehab-hospital-or-nursing-home-rehab-medicare"],
+    "illinois-nursing-home-bed-hold-hospitalization": [
+        "illinois-nursing-home-resident-rights",
+        "hospital-discharge-not-safe-to-go-home",
+        "illinois-care-facility-complaint"],
+    "dementia-evaluation-parent-illinois": [
+        "illinois-memory-care-assisted-living",
+        "medicare-guide-model-dementia-care",
+        "noticed-changes-in-parent-holiday-visit"],
+    "life-insurance-pay-for-assisted-living-illinois": [
+        "long-term-care-insurance-assisted-living-illinois",
+        "assisted-living-cost-illinois",
+        "illinois-medicaid-long-term-care"],
+    "senior-care-cost-calculator": [
+        "assisted-living-cost-illinois",
+        "home-care-or-assisted-living-illinois",
+        "illinois-supportive-living-program"],
+    "rehab-hospital-or-nursing-home-rehab-medicare": [
+        "does-medicare-pay-for-senior-care",
+        "medicare-fast-appeal-hospital-rehab-discharge",
+        "hospital-discharge-not-safe-to-go-home"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -9350,7 +10868,13 @@ def build_guide(g):
                  '<p><a class="btn btn--primary" href="/#assessment">Take the free '
                  'assessment</a></p>\n</section>\n')
     parts.append('<p class="visit__fine">Last reviewed %s.</p>\n' % reviewed_human(g))
-    parts.append(FOOT)
+    # Optional (care cost calculator, 2026-11-30): one script of the page's
+    # own, loaded after nav.js. A guide without "script" renders exactly as
+    # before, and the page must work without it (the figures are in the HTML).
+    if g.get("script"):
+        parts.append(FOOT.replace("</body>", '<script src="/%s"></script>\n</body>' % g["script"]))
+    else:
+        parts.append(FOOT)
     return "".join(parts)
 
 
@@ -9696,6 +11220,38 @@ CARDS = {
         "Who can pay a parent's bills and sign for money matters, when the "
         "form takes effect, who may witness it, and the agent's duties, read "
         "off the state's own form."),
+    "parent-keeps-falling-at-home-illinois": (
+        "Staying at home",
+        "My parent keeps falling at home: what now?",
+        "What Medicare pays for after a fall, the 3-day hospital rule for "
+        "rehab, a falls review at the Wellness visit, and Illinois help."),
+    "illinois-nursing-home-bed-hold-hospitalization": (
+        "Checking a community",
+        "Will a nursing home hold my parent's bed during a hospital stay?",
+        "The federal written-notice rule, who pays, and the readmission "
+        "right, read off CMS's surveyor guidance and an Illinois HFS "
+        "notice."),
+    "dementia-evaluation-parent-illinois": (
+        "Getting oriented",
+        "How do we get our parent evaluated for dementia?",
+        "The Medicare memory visits and their cost, why Illinois says to see "
+        "a provider first, and the regional Alzheimer's centres serving Cook "
+        "County."),
+    "life-insurance-pay-for-assisted-living-illinois": (
+        "Costs",
+        "Can life insurance pay for assisted living?",
+        "Accelerated death benefits, viatical settlements, cash value and "
+        "long-term care riders, and what each can do to Medicaid."),
+    "senior-care-cost-calculator": (
+        "Costs",
+        "Senior care cost calculator for Illinois",
+        "What assisted living, a nursing home, care at home or adult day care "
+        "could cost over one to ten years, from Illinois medians."),
+    "rehab-hospital-or-nursing-home-rehab-medicare": (
+        "Medicare",
+        "Rehab hospital or rehab in a nursing home?",
+        "Who qualifies for each after a hospital stay, what Original Medicare "
+        "pays in 2026, and what to ask before discharge."),
 }
 
 
@@ -9964,7 +11520,7 @@ def write_indexnow_key():
 # Exactly the drift that already bit styles.css. The generator syncs it now
 # and check-guides fails the build if the two ever disagree.
 SHARED_ASSETS = ["styles.css", "app.js", "assessment.js", "nav.js",
-                 "guides.js", "index.html", "paying-nav.js",
+                 "guides.js", "index.html", "paying-nav.js", "calc.js",
                  "assisted-living-evanston/index.html"]
 
 
