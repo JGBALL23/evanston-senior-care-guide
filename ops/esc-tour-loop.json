@@ -8955,10 +8955,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-11-30T07:03Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-313 done",
-  "why": "Worked: live-accuracy sweep (47 live guides, all quotations found, 0 audits due); DEMAND topic adult day services (drafts f8cab78); 3 avenues explored; stopped: no-worthwhile-work; resume: sweeps 09:48Z"
+  "utc": "2026-11-30T07:30Z",
+  "event": "Make controller: completion of cse_014eaiSdkgEr2Yk5NMZWDWRB",
+  "picked": "ACQ-314 done (PR #116); ACQ-315 done (reopened, fixed); ACQ-316 done (verified); ACQ-317 done (PR #117); ACQ-318 done (reopened, fixed); ACQ-319 done (verified)",
+  "why": "Worked: 2 live-guide fixes verified and packaged (#116 Illinois Veterans' Homes cost and admission; #117 estate recovery 60-day hardship deadline), package #114 recut twice; stopped: no-worthwhile-work; resume: sweeps 09:48Z"
  },
  "last_verified_action": "ACQ-317 done 2026-11-30T07:28Z: Rolling accuracy PR #117 (claude/accuracy-20261130, head 3da572e) corrects illinois-medicaid-estate-recovery, the site's best-ranking guide: it said it could n…",
  "last_stop": {
@@ -9041,7 +9041,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "Sweeps draft-review 09:48Z and demand-questions 10:02Z and the planner cooldown (09:48Z) come due next; ACQ-238 and ACQ-243 at 15:00Z; monitor 16:29Z; Make's next Search Console read (Wed 2 Dec) reopens the search lane. New-page cap for 30 Nov Chicago is used (ACQ-302 plus the 6 AM routine, which may now write the adult day topic, DEMAND f8cab78). ACQ-212 waits on #104; package #114 waits for the supervisor merge.",
+ "next_discovery": "Next: draft-review sweep and planner at 09:48Z, demand-questions 10:02Z, ACQ-238/ACQ-243 at 15:00Z, Search Console read Wed 2 Dec. Waiting on the supervisor: merge of package #114 (now with #116 and #117); waiting on Joseph: #104 (irs.gov host) for ACQ-212.",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -9708,23 +9708,88 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbYCr8LqoFfqd1ZK8B",
-   "utc": "2026-11-30T07:30Z",
-   "since_utc": "2026-11-30T07:03Z",
-   "productive_min": 18,
-   "deliverables": [
-    "verification:ops/reviews/live/va-nursing-home-and-respite-care.md",
-    "verification:ops/reviews/live/va-nursing-home-and-respite-care.md",
-    "pr:#116",
-    "verification:ops/reviews/live/illinois-medicaid-estate-recovery.md",
-    "verification:ops/reviews/live/illinois-medicaid-estate-recovery.md",
-    "correction:#117"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-11-30T04:29Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbYCr8LqoFfqd1ZK8B",
+    "start_utc": "2026-11-30T07:03Z",
+    "end_utc": "2026-11-30T07:30Z",
+    "launch": "completion of cse_014eaiSdkgEr2Yk5NMZWDWRB",
+    "outcome": "Worked: 2 live-guide fixes verified and packaged (#116 Illinois Veterans' Homes cost and admission; #117 estate recovery 60-day hardship deadline), package #114 recut twice; stopped: no-worthwhile-work; resume: sweeps 09:48Z",
+    "done": 6,
+    "changed": 9,
+    "tasks": "ACQ-314 done (PR #116); ACQ-315 done (reopened, fixed); ACQ-316 done (verified); ACQ-317 done (PR #117); ACQ-318 done (reopened, fixed); ACQ-319 done (verified)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-11-30T09:48Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.5,
+    "budget_used_hours_7d": 16.1,
+    "productive_min": 18,
+    "deliverables": [
+     "verification:ops/reviews/live/va-nursing-home-and-respite-care.md",
+     "verification:ops/reviews/live/va-nursing-home-and-respite-care.md",
+     "pr:#116",
+     "verification:ops/reviews/live/illinois-medicaid-estate-recovery.md",
+     "verification:ops/reviews/live/illinois-medicaid-estate-recovery.md",
+     "correction:#117"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Fallback: needs medicare-plan-when-parent-moves-to-nursing-home (MA/SEP/I-SNP already covered by does-medicare-pay and moving-parent guides; +0); search illinois-veterans-home-queries (+1, PR #116); quality unverified-sentences-live-guides (13 guides' could-not-verify sentences; estate-recovery deadline now on HFS PDFs, +1, PR #117; meals income/fee, SLP savings, FIDE SNP premiums, money-management cost still unstated by sources). Channels: supervisor brief candidates all judged 30 Nov 01:24Z (no new evidence). TOURS FIRST: (1) Facebook texts ready for 30 Nov-7 Dec; (2) Gmail drafts 2/2 used today; (3) live pages improved today: 2 of 3 (#116, #117), no other GSC candidate unjudged; (4) new …",
+    "resume_when": "2026-11-30T09:48Z sweep draft-review and planner cooldown end; 10:02Z demand-questions; 15:00Z ACQ-238/ACQ-243; Wed 2 Dec Search Console read; merge of #114",
+    "sweep_due_left": [],
+    "sessions_24h": 21,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 3,
+     "avenue_classes": [
+      "needs",
+      "quality",
+      "search"
+     ],
+     "tasks_added": 2,
+     "concluded": {
+      "utc": "2026-11-30T07:30Z",
+      "run": "cse_014eaiSbYCr8LqoFfqd1ZK8B",
+      "explorations": 3,
+      "avenue_classes": [
+       "needs",
+       "quality",
+       "search"
+      ],
+      "tasks_added": 2,
+      "skipped": null,
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdkgEr2Yk5NMZWDWRB",
     "start_utc": "2026-11-30T06:56Z",
@@ -13420,7 +13485,7 @@
    }
   ],
   "next": {
-   "written_utc": "2026-11-30T07:03Z",
+   "written_utc": "2026-11-30T07:30Z",
    "eligible_now": 1,
    "next_due": [
     {
@@ -14910,15 +14975,15 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after an empty conclusion discovery rests 12 hours, doubling to 96.",
    "last_conclusion": {
-    "utc": "2026-11-30T07:03Z",
-    "run": "cse_014eaiSdkgEr2Yk5NMZWDWRB",
+    "utc": "2026-11-30T07:30Z",
+    "run": "cse_014eaiSbYCr8LqoFfqd1ZK8B",
     "explorations": 3,
     "avenue_classes": [
-     "channels",
      "needs",
-     "quality"
+     "quality",
+     "search"
     ],
-    "tasks_added": 1,
+    "tasks_added": 2,
     "skipped": null,
     "rest_hours": 0
    }
