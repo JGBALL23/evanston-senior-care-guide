@@ -8347,6 +8347,28 @@
    },
    "done_utc": "2026-11-30T04:40Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-297",
+   "task": "Cut the daily package",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "followup",
+   "key": "package:20261130",
+   "priority": 1,
+   "evidence": "daily package rule",
+   "expected_tour_acquisition_value": "one approval a day puts finished work in front of families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "controller/package and owner_review_needed rewritten; the pull request opened, updated or not needed",
+   "status": "done",
+   "found_utc": "2026-11-30T05:00Z",
+   "result": "Cut the 30 Nov package as new PR #114 (claude/package-20261130, 8d89f3f) from main f6ef68e: merged #110 (publish batch, 4 guides), #107 (SOURCES-LIST UNION in SRC; parses, no duplicate key), #108, #111 and #113 (after its fix 715b0d5, ACQ-296; at aaf35c9 it failed test_tour_source 24/30). Rebuild clean (55 URLs); all eleven suites pass (test.js 768/768, check-guides 4081/0, paying_nav 350/350, tour_source 30/0, others pass); check-mobile-nav not run (websockets). quotecheck 23/23, 41/41, 30/30, 18/18, 33/33, 1/1, 23/23. Built pages identical to their branches. Look-at-these: #113 (new arrival tag cal-jan). OUT: #105 and its stack #106, #109, #112 (#105 and #110 both replace the third RELATED entry of illinois-nursing-home-resident-rights: a changed line, not a union); #104 (supervisor's own gate change, needs Joseph's merge). controller/package and owner_review_needed rewritten; publish lane open_prs [114].",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "#114"
+   },
+   "done_utc": "2026-11-30T05:01Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -8357,7 +8379,7 @@
   "picked": "ACQ-295 done",
   "why": "Worked: PJ11 form-B post text, PJ10 reminder PR #113 and list spec, 3 referrer follow-ups; stopped: no-worthwhile-work; resume: monitor 04:47Z, package 05:00Z"
  },
- "last_verified_action": "ACQ-296 done 2026-11-30T04:40Z: Fixed review PR #113 on claude/january-reminder as 715b0d5 (pushed without force). Cause: the homepage reminder line had the class tour-ask, so it was the firs…",
+ "last_verified_action": "ACQ-297 done 2026-11-30T05:01Z: Cut the 30 Nov package as new PR #114 (claude/package-20261130, 8d89f3f) from main f6ef68e: merged #110 (publish batch, 4 guides), #107 (SOURCES-LIST UNION in …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -8392,7 +8414,8 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 29 Nov: nothing for you to do. The supervising session merged #102 at 09:44Z on 29 Nov after every check passed on its exact contents (two new guides: Medicare's GUIDE dementia programme and the Illinois power of attorney for property; the memory care section on /assisted-living-evanston/; the Medicare and screening corrections). The publish task puts it live at its next run (06:27 Chicago).",
+  "PACKAGE 30 Nov (one merge, 5 minutes): #114 is cut and every check passed. It holds the publish batch #110 (four new guides: a parent who keeps falling at home, a nursing home resident going to the hospital, getting a parent evaluated for dementia, life insurance to pay for assisted living), updates to three live guides (#107 Medicare fast appeal from observation, #108 Evanston senior housing waitlist, #111 VA nursing home search title) and #113, a 'remind me in January' calendar link in three places (look at it first: it adds the arrival tag cal-jan). The supervising session merges it at its daily check; the publish task then puts it live.",
+  "Not in today's package: the four verified Evanston pages #105 (nursing homes and rehab), #106 (who to call), #109 (respite care) and #112 (who-to-call printable). #105 and #110 both swap the same related-guide link on the nursing home rights guide, and the worker does not resolve such a clash; after #114 merges, the supervising session can merge #105's stack keeping both links. Nothing for you to do.",
   "A. One tap when you have a minute: merge pull request #104. It lets guides cite irs.gov for federal tax rules, so the worker can build the tax-deduction guide for assisted living and memory care costs (ACQ-212). It changes no page. The supervising session wrote it and is not allowed to merge its own change to a quality check, so this one needs your own merge; nothing else waits on it.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec); two optional calls to offices that publish no email address: New Trier Township social services 847-446-8202 and Village of Northbrook 847-272-5050 about its Senior Housing Resources directory.",
   "FOR THE OPERATOR (nothing for you to do): an indexing request in Search Console for /assisted-living-evanston/ (live with #91 since 28 Nov 21:30Z, and again once #102 adds its memory care section); three email drafts ready for 30 Nov-1 Dec and one post for 3 Dec in growth.json."
@@ -9105,11 +9128,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSemuCBhs9LZMfj6169",
-   "utc": "2026-11-30T04:40Z",
+   "utc": "2026-11-30T05:01Z",
    "since_utc": "2026-11-30T04:27Z",
-   "productive_min": 2,
+   "productive_min": 3,
    "deliverables": [
-    "pr:#113 715b0d5"
+    "pr:#113 715b0d5",
+    "publish_pr:#114"
    ]
   },
   "monitor": {
@@ -12548,21 +12572,41 @@
   },
   "procedure": "v4.3.3 with the daily package and the independent reader (25 Nov 2026 15:29Z: a reviewer agent inside the session checks what the session wrote, so a check no longer waits for another session; work that still needs another session is started by Make at once, except before the day's package cut and when the day's Make operations are used; Search Console data arrives from Make in the start message once Joseph has signed in)",
   "package": {
-   "pr": 102,
-   "branch": "claude/package-20261129",
-   "head": "07fafcb",
-   "cut_utc": "2026-11-29T07:20Z",
+   "pr": 114,
+   "branch": "claude/package-20261130",
+   "head": "8d89f3f",
+   "cut_utc": "2026-11-30T05:00Z",
    "contains": [
-    101,
-    97,
-    98,
-    99,
-    100,
-    103
+    110,
+    107,
+    108,
+    111,
+    113
    ],
    "batch": 110,
    "accuracy": null,
-   "out": [],
+   "out": [
+    {
+     "n": 105,
+     "why": "RELATED list of illinois-nursing-home-resident-rights: #110 and #105 both replace its third entry (bed-hold vs nursing-homes-evanston); same line changed on both sides, not a union"
+    },
+    {
+     "n": 106,
+     "why": "stacked on #105"
+    },
+    {
+     "n": 109,
+     "why": "stacked on #106 and #105"
+    },
+    {
+     "n": 112,
+     "why": "stacked on #106 (and #105)"
+    },
+    {
+     "n": 104,
+     "why": "the supervising session's own quality-check change; needs Joseph's own merge"
+    }
+   ],
    "excluded": [],
    "superseded": [
     90
@@ -12570,8 +12614,7 @@
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "about": "The daily approval package (procedure step 7, DAILY PACKAGE). One pull request for Joseph to merge; the worker re-cuts it once a day. after_merge is changed only by a session that heard Joseph say how the site gets deployed.",
    "owner_actions": [],
-   "note": "29 Nov 05:18Z cut by the ESCG worker (cse_014eaiSfD51uwrdEz93TW2cV, ACQ-234) on a new branch from main 86b8b6a (#91 merged 28 Nov 21:16Z): #101, #97, #98, #99, #100 merged -> b6eb609; #99 conflicted with the batch in _dist only, rebuilt. Rebuild clean, all eleven suites pass, quotecheck 27/27, 22/22, 8/8, 5/5. #90 superseded (its only leftover duplicates #101). Previous: package #91 (claude/package-20261125) merged 28 Nov 21:16Z, live 21:30Z. Second cut 29 Nov 05:25Z by the same session: #103 (VA caregiver search title, 4bf86bf) merged clean -> ecd4c00; rebuild clean, all eleven suites pass; title and body rewritten (number unchanged). | 2026-11-29T07:20Z third cut by cse_014eaiSaqPvaqCTpPogL8jYA (ACQ-241): #101 extended to a249484 with illinois-power-of-attorney-for-property (packet verified 29 Nov), merged into the package as 07fafcb; all eleven suites pass; #101 and #102 titles and bodies rewritten.",
-   "merged_utc": "2026-11-29T09:44Z"
+   "note": "2026-11-30T05:00Z cut by the ESCG worker (cse_014eaiSemuCBhs9LZMfj6169, ACQ-297) as new PR #114 from main f6ef68e (#102 merged 29 Nov 09:44Z): #110, #107 (SRC union), #108, #111, #113 (after its fix 715b0d5, ACQ-296) -> 8d89f3f. Rebuild clean, all eleven suites pass, check-mobile-nav not run (websockets). OUT: #105 stack (related-list conflict with #110), #104. | Previous: 29 Nov 05:18Z cut by the ESCG worker (cse_014eaiSfD51uwrdEz93TW2cV, ACQ-234) on a new branch from main 86b8b6a (#91 merged 28 Nov 21:16Z): #101, #97, #98, #99, #100 merged -> b6eb609; #99 conflicted with the batch in _dist only, rebuilt. Rebuild clean, all eleven suites pass, quotecheck 27/27, 22/22, 8/8, 5/5. #90 superseded (its only leftover duplicates #101). Previous: package #91 (claude/package-20261125) merged 28 Nov 21:16Z, live 21:30Z. Second cut 29 Nov 05:25Z by the same session: #103 (VA caregiver search title, 4bf86bf) merged clean -> ecd4c00; rebuild clean, all eleven suites pass; t"
   },
   "next_discovery": "Next: monitor 04:47Z, package cut 05:00Z (PR #112, the who-to-call printable, reader-verified, goes in with #106), then from 06:00Z the new Chicago day's page slots for PJ08 step 2 (page for professionals) and PJ09 (care-cost calculator per research/care-cost-calculator.md on drafts).",
   "addenda": [
@@ -12662,7 +12705,7 @@
     "owner_wip_limit": 3,
     "plan_cooldown_hours": 12,
     "open_prs": [
-     110
+     114
     ],
     "owner_open": 1,
     "cooldown_until_utc": "2026-11-30T09:48Z",
