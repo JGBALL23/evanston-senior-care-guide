@@ -628,6 +628,9 @@ SRC = {
                                    'https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/original-medicare/appeal-part-a-hospital-status-change'),
     "medicare_obs_retro_appeal": ('Medicare.gov — Appealing a change in status during a hospital stay',
                                   'https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/original-medicare/denial-part-a-hospital-status'),
+    "cms_bp_irf": ('CMS — Medicare Benefit Policy Manual, Chapter 1, section 110 '
+                   '(Inpatient Rehabilitation Facility services)',
+                   'https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/downloads/bp102c01.pdf'),
 }
 
 
@@ -9425,6 +9428,214 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "rehab-hospital-or-nursing-home-rehab-medicare",
+        "bridge": ("Which rehab setting fits after a hospital stay is a different "
+                   "question from what kind of care your parent will need once "
+                   "rehab ends."),
+        "reviewed": "2026-11-30",
+        "title": "Rehab Hospital or Nursing Home Rehab? What Medicare Pays",
+        "h1": "After the hospital: a rehab hospital or rehab in a nursing home?",
+        "desc": ("Inpatient rehabilitation facility or skilled nursing facility: "
+                 "who qualifies for each, what Original Medicare pays in 2026, and "
+                 "what to ask before discharge."),
+        "intent": "choosing between an inpatient rehabilitation facility and skilled nursing facility rehab after a parent's hospital stay",
+        "answer": ("<strong>They are two different Medicare benefits with different "
+                   "rules.</strong> An inpatient rehabilitation facility (a "
+                   "&ldquo;rehab&rdquo; hospital or unit) is for a patient who needs "
+                   "intensive therapy and close medical supervision; Medicare.gov says "
+                   "&ldquo;Your health care provider must certify that you have a "
+                   "medical condition requiring intensive rehabilitation, continued "
+                   "medical supervision, and coordinated care from your "
+                   "providers.&rdquo; Rehab in a skilled nursing facility, which many "
+                   "nursing homes also offer, is for daily skilled nursing or therapy, and under "
+                   "Original Medicare it needs a qualifying inpatient hospital stay of "
+                   "at least 3 days in a row. What your parent pays differs too: under "
+                   "Original Medicare in 2026, after the $1,736 Part A deductible, a "
+                   "rehab hospital stay costs $0 a day for days 1 to 60, while skilled "
+                   "nursing facility care costs $0 a day for days 1 to 20 and $217 a day "
+                   "for days 21 to 100; a Medicare Advantage Plan may charge different "
+                   "amounts, so ask the plan."),
+        "sources": srcs("mirf", "msnf", "cms_bp_irf", "medicare_discharge_checklist",
+                        "mappeal_status_change"),
+        "body": [
+            ("Two kinds of inpatient rehab", [
+                "<p>When a hospital discharge planner says a parent needs "
+                "&ldquo;rehab&rdquo;, it can mean either of two places. Medicare.gov "
+                "describes the first: Part A covers medically necessary care &ldquo;in "
+                "an inpatient rehabilitation facility or unit (sometimes called an "
+                "inpatient &ldquo;rehab&rdquo; facility, IRF, acute care rehabilitation "
+                "center, or rehabilitation hospital).&rdquo; It says inpatient "
+                "rehabilitation &ldquo;can help if you&rsquo;re recovering from a "
+                "serious surgery, illness, or injury and need an intensive "
+                "rehabilitation therapy program, physician supervision, and "
+                "coordinated care from your doctors and other health care providers "
+                "(including therapists).&rdquo;</p>",
+                "<p>The second is a skilled nursing facility (SNF). Medicare.gov "
+                "defines skilled care as &ldquo;nursing and therapy care that can only "
+                "be safely and effectively performed by, or under the supervision of, "
+                "professionals or technical personnel.&rdquo; On where it is given, "
+                "the same page says: &ldquo;Many nursing homes also offer skilled "
+                "nursing facility care.&rdquo; So the same building may offer "
+                "short-term rehab and long-term living, paid for in different "
+                "ways.</p>",
+            ]),
+            ("Who qualifies for a rehab hospital", [
+                "<p>Medicare.gov&rsquo;s eligibility rule is the certification "
+                "quoted above. The detailed criteria are in the Medicare Benefit "
+                "Policy Manual, chapter 1, section 110.2, which CMS updated with "
+                "effect from 1 October 2026. For an inpatient rehabilitation stay to "
+                "be considered reasonable and necessary under Original Medicare (Part "
+                "A), the records must show a "
+                "reasonable expectation at admission that the patient:</p>",
+                "<ul>"
+                "<li>needs the active and ongoing help of more than one therapy "
+                "discipline, one of which must be physical or occupational "
+                "therapy;</li>"
+                "<li>generally needs an intensive therapy programme; the manual says "
+                "it &ldquo;generally consists of at least 3 hours of therapy per day "
+                "at least 5 days per week&rdquo;, or in certain well-documented cases "
+                "at least 15 hours within 7 consecutive days from admission;</li>"
+                "<li>can actively take part in that programme and benefit "
+                "significantly from it, which the manual ties to being expected to "
+                "make measurable improvement of practical value within a set period "
+                "(not necessarily full independence or a return to the earlier level "
+                "of functioning);</li>"
+                "<li>needs supervision by a rehabilitation physician, with "
+                "face-to-face visits at least 3 days per week; and</li>"
+                "<li>needs an intensive, coordinated team approach to "
+                "rehabilitation.</li>"
+                "</ul>",
+                "<p>The manual also says the 3-hours-a-day measure is not the only "
+                "way the intensity of therapy can be shown, and that CMS does not "
+                "intend it as a rule of thumb for whether a stay is covered. Whether "
+                "your parent meets these criteria is a judgement for the doctors; "
+                "you can ask them how they made it. The manual is CMS&rsquo;s "
+                "guidance for Original Medicare; it does not set out how a Medicare "
+                "Advantage Plan decides, so if your parent is in one, ask the plan "
+                "what it requires before the transfer.</p>",
+            ]),
+            ("Who qualifies for rehab in a skilled nursing facility", [
+                "<p>Medicare.gov says Medicare will only cover care in a SNF if "
+                "your parent first has a &ldquo;qualifying inpatient hospital "
+                "stay&rdquo;. That means a medically necessary inpatient "
+                "hospital stay of at least 3 days in a row, counting the day of "
+                "admission as an inpatient but not the day of leaving. Time spent "
+                "under observation or in the emergency room before admission does "
+                "not count, even overnight. The page notes that the 3-day minimum may "
+                "not be needed if your parent&rsquo;s doctor takes part in an "
+                "Accountable Care Organization approved for a &ldquo;Skilled Nursing "
+                "Facility 3-Day Rule Waiver&rdquo;, and that Medicare Advantage Plans "
+                "may also waive it.</p>",
+                "<p>Without a qualifying stay, Medicare.gov says: &ldquo;If you "
+                "don&rsquo;t have a 3-day qualifying inpatient hospital stay and you "
+                "need care after your discharge from a hospital, ask if you can get "
+                "care in other settings (like home health care) or if any other "
+                "programs (like Medicaid or Veterans&rsquo; benefits) can cover your "
+                "SNF care.&rdquo; If the hospital admitted your parent as an "
+                "inpatient and then changed the status to an outpatient getting "
+                "observation services, Medicare.gov&rsquo;s page on appealing that "
+                "change, in its Original Medicare appeals section, says: "
+                "&ldquo;Medicare won&rsquo;t pay if you go to a skilled nursing "
+                "facility after you leave the hospital.&rdquo; For a hospital stay on "
+                "or after 14 February 2025, the patient has the right to ask for a "
+                "fast appeal; the hospital should give a &ldquo;Medicare Change of "
+                "Status Notice (CMS-10868)&rdquo; before your parent leaves, and the "
+                "page says: &ldquo;If you don&rsquo;t get this notice, ask for "
+                "it.&rdquo; It is best to appeal while your parent is still in the "
+                "hospital, but the page adds: &ldquo;However, you still have appeal "
+                "rights and can ask for an appeal after you leave the hospital.&rdquo; "
+                "It says to follow the instructions on the notice, or, if you "
+                "can&rsquo;t find it, to contact the local BFCC-QIO. If the appeal "
+                "finds the status should not have changed, the page says your parent "
+                "pays the Part A inpatient hospital deductible and &ldquo;may qualify "
+                "for a Medicare-covered skilled nursing facility stay within 30 days "
+                "of your discharge from this hospital stay (if other coverage "
+                "requirements are also met).&rdquo; If your parent is in a Medicare Advantage Plan, ask the "
+                "plan. "
+                '<a href="/guides/medicare-fast-appeal-hospital-rehab-discharge/">The '
+                "fast appeal guide</a> covers the other discharge notices.</p>",
+                "<p>Medicare.gov lists the other conditions for SNF coverage too. "
+                "Your parent must have Part A with days left in the benefit period, "
+                "and must need skilled services for a condition that was also "
+                "treated during the qualifying hospital stay (even if it was not the "
+                "reason for admission), or for a new condition that started while "
+                "getting SNF care for that one. "
+                "Your parent must also enter the SNF &ldquo;within a short time "
+                "(generally 30 days) of leaving the hospital&rdquo;, and a doctor or "
+                "other health care provider must have decided that your parent needs "
+                "daily skilled care, given in a Medicare-certified SNF. Medicare.gov "
+                "lists skilled nursing care or therapy &ldquo;to improve or maintain "
+                "your current condition, or to prevent or delay it from getting "
+                "worse&rdquo;.</p>",
+            ]),
+            ("What Original Medicare pays in each, 2026", [
+                "<p><strong>Inpatient rehabilitation facility.</strong> For each "
+                "benefit period in 2026, Medicare.gov lists: days 1 to 60, $0 a day "
+                "after the $1,736 deductible; days 61 to 90, $434 a day; days 91 to "
+                "150, $868 a day while using lifetime reserve days (60 in a "
+                "lifetime); after day 150, all costs. No deductible is owed for the "
+                "rehab stay if one was already charged in the same benefit period, "
+                "for example when &ldquo;You&rsquo;re transferred to an inpatient "
+                "rehabilitation facility directly from an acute care hospital.&rdquo; "
+                "The same applies when &ldquo;You&rsquo;re admitted to an inpatient "
+                "rehabilitation facility within 60 days of being discharged from a "
+                "hospital.&rdquo; "
+                "Part B covers doctors&rsquo; services during the stay.</p>",
+                "<p><strong>Skilled nursing facility.</strong> For each benefit "
+                "period in 2026: days 1 to 20, $0 a day after the $1,736 deductible, "
+                "which is not charged again if your parent already paid it for a "
+                "hospital stay in the same benefit period; days 21 to 100, $217 a "
+                "day; from day 101, all costs. Medicare.gov adds: &ldquo;Part A "
+                "limits SNF coverage to 100 days in each benefit period.&rdquo;</p>",
+                "<p>Medicare.gov already gives the 2027 amounts on both pages: a "
+                "$1,776 deductible, $444 and $888 a day for the later rehab hospital "
+                "bands, and $222 a day for skilled nursing facility days 21 to 100. "
+                "These are Part A amounts. If your parent is in a Medicare Advantage "
+                "Plan, the SNF page says the plan may charge copayments during the "
+                "first 20 days, and the rehab hospital page gives no plan amounts, "
+                "so ask the plan for both.</p>",
+            ]),
+            ("What to ask before discharge", [
+                "<ul>"
+                "<li>Does the team think your parent meets the criteria for an "
+                "inpatient rehabilitation facility, and if not, which one is "
+                "missing?</li>"
+                "<li>For a skilled nursing facility: was the hospital stay an "
+                "inpatient stay of at least 3 days in a row, or was part of it "
+                "observation?</li>"
+                "<li>Which facilities have a bed now, and are they "
+                "Medicare-certified?</li>"
+                "<li>How much therapy, and of which kinds, would your parent get each "
+                "day in each place?</li>"
+                "</ul>",
+                "<p>To compare facilities, Medicare&rsquo;s discharge planning "
+                "checklist points to Medicare.gov/care-compare &ldquo;to compare the "
+                "quality of home health agencies, nursing homes, dialysis facilities, "
+                "inpatient rehabilitation facilities, and hospitals&rdquo; in your "
+                "area, or 1-800-MEDICARE (1-800-633-4227; TTY 1-877-486-2048). "
+                "If you are told rehab is ending before your parent "
+                "is ready, "
+                '<a href="/guides/medicare-fast-appeal-hospital-rehab-discharge/">the '
+                "fast appeal guide</a> explains the notices and deadlines; if home is "
+                "not safe after the hospital, see "
+                '<a href="/guides/hospital-discharge-not-safe-to-go-home/">hospital '
+                "discharge when your parent can&rsquo;t safely go home</a>.</p>",
+            ]),
+            ("Where this fits", [
+                "<p>Rehab is short-term. "
+                '<a href="/guides/does-medicare-pay-for-senior-care/">What Medicare '
+                "pays for, and what it never covers</a> explains why a long stay in a "
+                "nursing home or assisted living is paid for differently, and "
+                '<a href="/guides/levels-of-senior-care-explained/">the levels of '
+                "care</a> sets the options side by side. If you are not yet sure which "
+                "level of care your parent will need after rehab, the free "
+                '<a href="/">six-question assessment</a> on this site gives a starting '
+                "point &mdash; it asks for no name, no email and no phone number, and "
+                "your answers never leave your device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -9817,7 +10028,7 @@ RELATED = {
         "dementia-evaluation-parent-illinois"],
     "hospital-discharge-not-safe-to-go-home": [
         "parent-keeps-falling-at-home-illinois",
-        "medicare-fast-appeal-hospital-rehab-discharge",
+        "rehab-hospital-or-nursing-home-rehab-medicare",
         "home-care-or-assisted-living-illinois"],
     "noticed-changes-in-parent-holiday-visit": [
         "parent-keeps-falling-at-home-illinois",
@@ -9840,7 +10051,7 @@ RELATED = {
     "parent-keeps-falling-at-home-illinois": [
         "medicare-home-health-care",
         "home-care-or-assisted-living-illinois",
-        "medicare-fast-appeal-hospital-rehab-discharge"],
+        "rehab-hospital-or-nursing-home-rehab-medicare"],
     "illinois-nursing-home-bed-hold-hospitalization": [
         "illinois-nursing-home-resident-rights",
         "hospital-discharge-not-safe-to-go-home",
@@ -9857,6 +10068,10 @@ RELATED = {
         "assisted-living-cost-illinois",
         "home-care-or-assisted-living-illinois",
         "illinois-supportive-living-program"],
+    "rehab-hospital-or-nursing-home-rehab-medicare": [
+        "does-medicare-pay-for-senior-care",
+        "medicare-fast-appeal-hospital-rehab-discharge",
+        "hospital-discharge-not-safe-to-go-home"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -10381,6 +10596,11 @@ CARDS = {
         "Senior care cost calculator for Illinois",
         "What assisted living, a nursing home, care at home or adult day care "
         "could cost over one to ten years, from Illinois medians."),
+    "rehab-hospital-or-nursing-home-rehab-medicare": (
+        "Medicare",
+        "Rehab hospital or rehab in a nursing home?",
+        "Who qualifies for each after a hospital stay, what Original Medicare "
+        "pays in 2026, and what to ask before discharge."),
 }
 
 
