@@ -188,6 +188,8 @@ SRC = {
                            'waitlist notice, October 2021',
                            'https://thehacc.org/app/uploads/2021/10/Project-Based-Voucher-'
                            'Wait-List-Opening-Ann-Rainey-Apartments.pdf.pdf'),
+    "hacc_home": ('Housing Authority of Cook County \u2014 affordable housing waitlists',
+                  'https://thehacc.org/'),
     "medicare_ltc": ('Medicare.gov \u2014 Long-term care coverage',
                      'https://www.medicare.gov/coverage/long-term-care'),
     # CareScout's own methodology for the 2025 survey (document 131168,
@@ -2358,7 +2360,7 @@ GUIDES = [
         # 2026-11-06: "mcosts" replaced by Medicare's long-term care page,
         # which is the one that says Medicare does not pay for it.
         "sources": srcs("idph_al_div", "medicare_ltc", "carescout", "nita_fares",
-                        "evanston_access", "hacc_evanston", "hacc_waitlist_2021"),
+                        "evanston_access", "hacc_evanston", "hacc_waitlist_2021", "hacc_home"),
         "body": [
             ("What you are actually buying", [
                 "<p>Three things, and it helps to price them separately.</p>"
@@ -2511,8 +2513,10 @@ GUIDES = [
                 "of their income toward rent and the Housing Authority pays the "
                 "rest. When its waitlist for that building opened in October 2021, "
                 "it took applications online only, from the morning of 13 October "
-                "to the afternoon of 15 October. Check the Housing "
-                "Authority&rsquo;s website often.</li></ul>",
+                "to the afternoon of 15 October. On 29 November 2026 the "
+                "building&rsquo;s page showed no available units. The Housing "
+                "Authority says its properties&rsquo; waitlists open periodically, "
+                "and its website lets you sign up for waitlist alerts.</li></ul>",
             ]),
             ("Visiting, and what a brochure cannot tell you", [
                 "<p>Go at a mealtime rather than a scheduled tour slot. The dining "
