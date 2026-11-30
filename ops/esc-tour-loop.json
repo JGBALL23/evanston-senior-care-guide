@@ -9196,10 +9196,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-11-30T16:58Z",
+  "utc": "2026-11-30T17:56Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: idle-check start, examined the four TOURS FIRST items, none qualifies today; stopped: no-worthwhile-work; resume: sweeps due from 17:42Z, backlog discovery 19:33Z, new Chicago day 1 Dec 06:00Z"
+  "picked": "ACQ-324 done, ACQ-326 done, ACQ-327 done, ACQ-328 done (PR #120), ACQ-325 waiting_on_data (1 Dec 06:00Z), ACQ-329 waiting_on_data (1 Dec 06:00Z)",
+  "why": "Worked: adult day care guide reviewed, corrected, verified and put in publish batch #120; 2 tasks queued for 1 Dec; stopped: no-worthwhile-work; resume: 18:38Z planner, 1 Dec 06:00Z tasks"
  },
  "last_verified_action": "ACQ-328 done 2026-11-30T17:55Z: Opened publish batch PR #120 (claude/publish-batch-20261130-1, 1a1aad2, from main) with adult-day-care-medicare-illinois-va ported from drafts 19be138: GUIDES …",
  "last_stop": {
@@ -9281,7 +9281,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "Sweep angles publish-ready, freshness and competitor-gaps come due from 17:42Z and backlog discovery at 19:33Z; the 8 Dec Winnetka Medicare post text waits for room in the distribution lane; #104 (irs.gov source host) waits on Joseph for ACQ-212.",
+ "next_discovery": "Planner cooldown ends 18:38Z and backlog discovery returns 19:33Z. ACQ-325 (home health ending: fast appeal section) and ACQ-329 (paying for memory care guide) become ready at 1 Dec 06:00Z. Publish batch #120 (adult day care guide) and the Evanston stack go into the 1 Dec package (05:00-10:30Z). Waiting on Joseph: #104 (irs.gov) for ACQ-212.",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -9948,21 +9948,71 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSciitfu9nkMZwFCn42",
-   "utc": "2026-11-30T17:56Z",
-   "since_utc": "2026-11-30T17:42Z",
-   "productive_min": 16,
-   "deliverables": [
-    "review_packet:ops/reviews/adult-day-care-medicare-illinois-va.md",
-    "correction:drafts 19be138",
-    "verification:ops/reviews/adult-day-care-medicare-illinois-va.md",
-    "publish_pr:#120"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-11-30T16:13Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSciitfu9nkMZwFCn42",
+    "start_utc": "2026-11-30T17:42Z",
+    "end_utc": "2026-11-30T17:56Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: adult day care guide reviewed, corrected, verified and put in publish batch #120; 2 tasks queued for 1 Dec; stopped: no-worthwhile-work; resume: 18:38Z planner, 1 Dec 06:00Z tasks",
+    "done": 4,
+    "changed": 9,
+    "tasks": "ACQ-324 done, ACQ-326 done, ACQ-327 done, ACQ-328 done (PR #120), ACQ-325 waiting_on_data (1 Dec 06:00Z), ACQ-329 waiting_on_data (1 Dec 06:00Z)",
+    "next": "no",
+    "wake_minutes": 30,
+    "next_due_utc": "2026-11-30T18:38Z",
+    "plan_due": false,
+    "saturated": [
+     "distribution",
+     "partnerships"
+    ],
+    "budget_used_hours_24h": 4.5,
+    "budget_used_hours_7d": 16.6,
+    "productive_min": 16,
+    "deliverables": [
+     "review_packet:ops/reviews/adult-day-care-medicare-illinois-va.md",
+     "correction:drafts 19be138",
+     "verification:ops/reviews/adult-day-care-medicare-illinois-va.md",
+     "publish_pr:#120"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Sweeps: publish-ready +1 (adult day review), competitor-gaps +1 (ACQ-325), freshness +0 (all figures current or already queued; MSP page still 2026; Trulee prices hold), asset-gaps +1 (ACQ-329). TOURS FIRST: (1) Facebook: 5 post texts ready through 7 Dec, so every slot is filled; (2) referrers: 7 email drafts ready and the Gmail draft cap is used; (3) live pages: 3 improved on 30 Nov Chicago (ACQ-314, 317, 320), so the cap is used and ACQ-325 is held to 1 Dec; (4) new pages: 2 on 30 Nov (6 AM adult day, ACQ-302), so the cap is used and ACQ-329 is held. Distribution and partnerships are saturated. Frontier has no open questions; no projects due; backlog discovery rests until 19:33Z; package …",
+    "resume_when": "planner cooldown ends 2026-11-30T18:38Z; backlog discovery 19:33Z; ACQ-325/ACQ-329 ready 2026-12-01T06:00Z; package window 2026-12-01T05:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 28,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbDuWfX5rSCLJ6Phse",
     "start_utc": "2026-11-30T16:57Z",
@@ -14253,25 +14303,9 @@
    }
   ],
   "next": {
-   "written_utc": "2026-11-30T16:58Z",
+   "written_utc": "2026-11-30T17:56Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-11-30T17:42Z",
-     "what": "sweep angle publish-ready"
-    },
-    {
-     "utc": "2026-11-30T17:43Z",
-     "what": "sweep angle freshness"
-    },
-    {
-     "utc": "2026-11-30T17:44Z",
-     "what": "sweep angle competitor-gaps"
-    },
-    {
-     "utc": "2026-11-30T18:16Z",
-     "what": "sweep angle asset-gaps"
-    },
     {
      "utc": "2026-11-30T18:38Z",
      "what": "planner cooldown ends"
@@ -14279,6 +14313,22 @@
     {
      "utc": "2026-11-30T19:33Z",
      "what": "backlog discovery"
+    },
+    {
+     "utc": "2026-11-30T21:19Z",
+     "what": "sweep angle draft-review"
+    },
+    {
+     "utc": "2026-12-01T04:13Z",
+     "what": "monitor"
+    },
+    {
+     "utc": "2026-12-01T05:00Z",
+     "what": "ACQ-322"
+    },
+    {
+     "utc": "2026-12-01T05:00Z",
+     "what": "daily package cut"
     }
    ]
   },
