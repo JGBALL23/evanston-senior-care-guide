@@ -6,6 +6,7 @@ Prepared by the ESCG worker, 30 Nov 2026 (cse_014eaiSfB6D77P4U5AcVa1tP, ACQ-295)
 - Page read 30 Nov 2026: https://www.mortongroveil.org/family-and-senior-services/ ("committed to helping older adults remain healthy, active, and independent ... transportation assistance, social services, a health equipment lending closet, and seasonal assistance programs").
 - What is new since: "You noticed changes in your parent during a holiday visit. What should you do next?", live (200 on 30 Nov 2026): a first-week plan (what to write down, the Medicare Wellness visit and its cognitive assessment, the Illinois Senior HelpLine), and for suburban Cook County it names the area agency on aging, AgeOptions. Seasonal: useful through early January.
 - Rule: P-OUT-FOLLOWUP, one follow-up per organization after 7+ days, only with something new. Gmail draft on a Chicago day with room under the 2-a-day limit; send before mid-December or not at all.
+- Gmail draft made 30 Nov 2026 in the 18 Nov thread (cse_014eaiSe7Ws8vgQmthUHLCKE, ACQ-301); ready for the operator.
 
 Subject: Re: A free tour checklist for Morton Grove families choosing senior care
 

@@ -6,6 +6,7 @@ Prepared by the ESCG worker, 30 Nov 2026 (cse_014eaiSegxHdk2mmAwtCTgLN, ACQ-292)
 - Page read 30 Nov 2026: https://www.nssc.org/ ("Caregiver Support: Learn about our support groups, workshops, counseling, and respite services."; "Supportive programs for people living with dementia and their family caregivers."). NSSC also lists its own GUIDE Program, so the Medicare GUIDE explainer is NOT offered here.
 - What is new since: the holiday-visit guide, live since 28 Nov 2026 (200 on 30 Nov 2026), timely for the weeks after Thanksgiving.
 - Rule: P-OUT-FOLLOWUP, one follow-up per organization after 7+ days, only with something new. This is the only one for this organization. Gmail draft: make it in the 18 Nov thread on a Chicago day with room under the 2-a-day limit.
+- Gmail draft made 30 Nov 2026 in the 18 Nov thread (cse_014eaiSe7Ws8vgQmthUHLCKE, ACQ-301); ready for the operator.
 
 Subject: Re: Free tour checklist for North Shore families comparing senior living
 
