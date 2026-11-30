@@ -3730,11 +3730,11 @@ GUIDES = [
                "different question from knowing what kind of care they "
                "actually need right now."),
         "reviewed": "2026-11-17",
-        "title": "Power of Attorney for Health Care in Illinois, Explained",
+        "title": "Illinois Advance Directive Forms and Health Care Power of Attorney",
         "h1": "Does my parent need a power of attorney for health care in Illinois?",
-        "desc": ("Illinois doesn&rsquo;t require a health care power of attorney, "
-                 "but without one the law picks a decision-maker in a fixed order. "
-                 "The four directives, explained."),
+        "desc": ("Illinois&rsquo;s four advance directives, where to get the free "
+                 "state forms, and who decides your parent&rsquo;s care if no "
+                 "health care power of attorney is signed."),
         "intent": "legal planning question",
         "answer": ("<strong>No Illinois law requires one</strong>, but if your "
                    "parent never signs a Power of Attorney for Health Care, "
