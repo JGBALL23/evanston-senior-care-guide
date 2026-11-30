@@ -291,19 +291,19 @@
    "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
   },
   {
-   "id": "ACQ-298",
-   "task": "Review senior-care-cost-calculator under the review rules",
+   "id": "ACQ-299",
+   "task": "Verify the corrections to senior-care-cost-calculator",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:senior-care-cost-calculator",
+   "key": "verify:senior-care-cost-calculator:08eb9ac",
    "priority": 1,
-   "evidence": "build commit ba3c654 on branch claude/care-cost-calculator (project PJ09, cse_014eaiSbpGEwmv1cHqCCxptd)",
+   "evidence": "correction commit 08eb9ac on claude/care-cost-calculator per ops/reviews/senior-care-cost-calculator.md",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/senior-care-cost-calculator.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-11-30T05:51Z"
+   "found_utc": "2026-11-30T05:56Z"
   }
  ],
  "completed": [
@@ -8384,6 +8384,27 @@
    },
    "done_utc": "2026-11-30T05:01Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-298",
+   "task": "Review senior-care-cost-calculator under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:senior-care-cost-calculator",
+   "priority": 1,
+   "evidence": "build commit ba3c654 on branch claude/care-cost-calculator (project PJ09, cse_014eaiSbpGEwmv1cHqCCxptd)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/senior-care-cost-calculator.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-11-30T05:51Z",
+   "result": "Independent reader (agent in this session) reviewed senior-care-cost-calculator at ba3c654: 1 short term checked, 18 claims scope-checked, 2 scope defects, 3 corrections required; verdict publish-ready after corrections. Five yearly figures, three-year totals, collection period and links hold. Corrections C2 (private pay scope for assisted living and adult day) and C3 (nursing home basis is daily rate x 365, per the methodology) and additions A1-A2 applied in 08eb9ac; C1 (spelling in the live Medicaid guide's shared card) left out as outside the page. Verification queued as verify:senior-care-cost-calculator:08eb9ac.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/senior-care-cost-calculator.md"
+   },
+   "done_utc": "2026-11-30T05:56Z"
   }
  ],
  "blocked": [],
@@ -8394,7 +8415,7 @@
   "picked": "ACQ-296 done (fix-pr:113), ACQ-297 done (package:20261130)",
   "why": "Worked: monitor (1 new Facebook visitor from Lake Forest, checklist opened, 0 tour requests), fixed #113, cut package #114; stopped: no-worthwhile-work; resume: project step 06:00Z"
  },
- "last_verified_action": "ACQ-297 done 2026-11-30T05:01Z: Cut the 30 Nov package as new PR #114 (claude/package-20261130, 8d89f3f) from main f6ef68e: merged #110 (publish batch, 4 guides), #107 (SOURCES-LIST UNION in …",
+ "last_verified_action": "ACQ-298 done 2026-11-30T05:56Z: Independent reader (agent in this session) reviewed senior-care-cost-calculator at ba3c654: 1 short term checked, 18 claims scope-checked, 2 scope defects, 3 c…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -9143,12 +9164,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbpGEwmv1cHqCCxptd",
-   "utc": "2026-11-30T05:52Z",
+   "utc": "2026-11-30T05:56Z",
    "since_utc": "2026-11-30T05:42Z",
    "productive_min": 1,
    "deliverables": [
-    "project:PJ08 build"
-   ]
+    "project:PJ08 build",
+    "review_packet:ops/reviews/senior-care-cost-calculator.md"
+   ],
+   "current": {
+    "what": "ACQ-299",
+    "since_utc": "2026-11-30T05:56Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-11-30T04:29Z"
