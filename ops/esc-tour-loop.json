@@ -8797,10 +8797,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-11-30T06:46Z",
+  "utc": "2026-11-30T07:03Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "PJ11 step (P-LF-1207-B ready); ACQ-311 done (DROP); ACQ-312 done",
-  "why": "Worked: form-B Facebook text for 7 Dec Lake Forest (PJ11), home-care-agency referral proposal, elder-law referrer dropped; stopped: no-worthwhile-work; resume: backlog discovery 07:18Z"
+  "picked": "ACQ-313 done",
+  "why": "Worked: live-accuracy sweep (47 live guides, all quotations found, 0 audits due); DEMAND topic adult day services (drafts f8cab78); 3 avenues explored; stopped: no-worthwhile-work; resume: sweeps 09:48Z"
  },
  "last_verified_action": "ACQ-313 done 2026-11-30T07:01Z: Added one topic to DEMAND.md ## Open on drafts (f8cab78): adult day services for a parent (does Medicare pay for adult day care; what Illinois Medicaid and the…",
  "last_stop": {
@@ -8883,7 +8883,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "Backlog discovery rests until 07:18Z; sweep live-accuracy 07:28Z, draft-review 09:48Z, demand-questions 10:02Z. Gmail drafts: 7 proposals in ops/proposals wait for 1-2 Dec (2 a Chicago day). ACQ-118 waits on ilga.gov (for the supervisor or operator). ACQ-212 waits on #104. Package #114 (third cut ad2f5fe, 5 new guides) waits for the supervisor merge.",
+ "next_discovery": "Sweeps draft-review 09:48Z and demand-questions 10:02Z and the planner cooldown (09:48Z) come due next; ACQ-238 and ACQ-243 at 15:00Z; monitor 16:29Z; Make's next Search Console read (Wed 2 Dec) reopens the search lane. New-page cap for 30 Nov Chicago is used (ACQ-302 plus the 6 AM routine, which may now write the adult day topic, DEMAND f8cab78). ACQ-212 waits on #104; package #114 waits for the supervisor merge.",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -9550,18 +9550,83 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdkgEr2Yk5NMZWDWRB",
-   "utc": "2026-11-30T07:02Z",
-   "since_utc": "2026-11-30T06:56Z",
-   "productive_min": 5,
-   "deliverables": [
-    "demand_topic:drafts f8cab78"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-11-30T04:29Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdkgEr2Yk5NMZWDWRB",
+    "start_utc": "2026-11-30T06:56Z",
+    "end_utc": "2026-11-30T07:03Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: live-accuracy sweep (47 live guides, all quotations found, 0 audits due); DEMAND topic adult day services (drafts f8cab78); 3 avenues explored; stopped: no-worthwhile-work; resume: sweeps 09:48Z",
+    "done": 1,
+    "changed": 4,
+    "tasks": "ACQ-313 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-11-30T09:48Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.3,
+    "budget_used_hours_7d": 15.7,
+    "productive_min": 5,
+    "deliverables": [
+     "demand_topic:drafts f8cab78"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Sweep live-accuracy: quotecheck --all on main, 0 NOT FOUND/NEAR MATCH, all 47 live guides have a live or pre-publication packet except check-illinois-inspection-records (ACQ-238 queued), +0, recheck 168h. Fallback: needs adult-day-services (+1, DEMAND topic), channels home-care-agency resource pages (0 of 3), quality live sitemap/drift (51 URLs 200, main f6ef68e live, +0). TOURS FIRST: (1) Facebook texts ready for 30 Nov, 2, 3, 5, 7 Dec; (2) referrer follow-ups drafted today (em-1130w/x), Gmail drafts 2/2 used, 7 proposals in ops/proposals wait for drafts, professional class at 3 before reply; (3) live pages: every 25 Nov Search Console candidate already judged (search-gsc-25nov-unclaimed-q…",
+    "resume_when": "2026-11-30T09:48Z: sweep draft-review and planner cooldown end; 10:02Z demand-questions; 15:00Z ACQ-238/ACQ-243; a new Search Console read (Wed 2 Dec) or the merge of #114 or #104",
+    "sweep_due_left": [],
+    "sessions_24h": 22,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 3,
+     "avenue_classes": [
+      "channels",
+      "needs",
+      "quality"
+     ],
+     "tasks_added": 1,
+     "concluded": {
+      "utc": "2026-11-30T07:03Z",
+      "run": "cse_014eaiSdkgEr2Yk5NMZWDWRB",
+      "explorations": 3,
+      "avenue_classes": [
+       "channels",
+       "needs",
+       "quality"
+      ],
+      "tasks_added": 1,
+      "skipped": null,
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSc5ZjdT36u7JJpZwyx",
     "start_utc": "2026-11-30T06:42Z",
@@ -13187,17 +13252,9 @@
    }
   ],
   "next": {
-   "written_utc": "2026-11-30T06:46Z",
-   "eligible_now": 0,
+   "written_utc": "2026-11-30T07:03Z",
+   "eligible_now": 1,
    "next_due": [
-    {
-     "utc": "2026-11-30T07:18Z",
-     "what": "backlog discovery"
-    },
-    {
-     "utc": "2026-11-30T07:28Z",
-     "what": "sweep angle live-accuracy"
-    },
     {
      "utc": "2026-11-30T09:48Z",
      "what": "planner cooldown ends"
@@ -13213,6 +13270,14 @@
     {
      "utc": "2026-11-30T15:00Z",
      "what": "ACQ-238"
+    },
+    {
+     "utc": "2026-11-30T15:00Z",
+     "what": "ACQ-243"
+    },
+    {
+     "utc": "2026-11-30T16:29Z",
+     "what": "monitor"
     }
    ]
   },
@@ -14643,13 +14708,17 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after an empty conclusion discovery rests 12 hours, doubling to 96.",
    "last_conclusion": {
-    "utc": "2026-11-29T19:18Z",
-    "run": "cse_014eaiSdPgSQaaGzsJPTTs3d",
-    "explorations": 0,
-    "avenue_classes": [],
-    "tasks_added": 0,
-    "skipped": "the previous session cse_014eaiSe18du6eWQ2mfTS4Az explored channels, needs and search at 18:58-19:11Z and concluded at 19:16Z, one minute before this session started; repeating those avenues now woul…",
-    "rest_hours": 12
+    "utc": "2026-11-30T07:03Z",
+    "run": "cse_014eaiSdkgEr2Yk5NMZWDWRB",
+    "explorations": 3,
+    "avenue_classes": [
+     "channels",
+     "needs",
+     "quality"
+    ],
+    "tasks_added": 1,
+    "skipped": null,
+    "rest_hours": 0
    }
   },
   "package": {
