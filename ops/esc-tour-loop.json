@@ -8694,6 +8694,44 @@
    },
    "done_utc": "2026-11-30T06:38Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-311",
+   "task": "Prepare one referral proposal (ops/proposals/, for the outreach operator) for the first elder-law practice on the referrer list: The Heartland Law Firm (ElderSmart), Glenview, Medicaid planning; offer the one live guide that fits (Illinois Medicaid look-back period). Duplicate check (Gmail sent, state.json domain hash, growth.json) first; Gmail draft only on a later day within the 2-a-day limit.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "plan",
+   "key": "partnerships:proposal-eldersmart-medicaid-lookback",
+   "priority": 2,
+   "evidence": "research/evanston-referrer-list.md on drafts (29 Nov 2026): elder law is a referrer class with 0 proposals; the practice's Medicaid-planning page read 29 Nov; guide /guides/illinois-medicaid-look-back-period/ live with 7 Search Console impressions (Make read 25 Nov). TOURS FIRST order (2): a new referrer. Geriatric-care-manager class is at 3 proposals without a response; public bodies have 11 emails and no reply.",
+   "expected_tour_acquisition_value": "An elder-law attorney meets North Shore families at the Medicaid and nursing-home decision; one listing or hand-on of a free guide reaches families weeks before a move and the guide carries the disclosed tour route.",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "ops/proposals/eldersmart-medicaid-lookback.md with the page re-read today, the duplicate checks, the class note and an under-150-word text with the standard disclosure; or a DROP with the reason",
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-11-30T06:44Z",
+   "result": "DROP, no proposal written. Read 30 Nov 2026: eldersmart.net/medicaid-planning-attorney-illinois/ (The Heartland Law Firm's educational site). Its own navigation lists explainers on Medicaid Look-Back Period, Medicaid Penalty Periods, What Happens If You Apply for Medicaid Too Late, Can Medicaid Take My House, Spend Down Assets and estate recovery: the same topics as our look-back, pending-application and estate-recovery guides. A practice that publishes its own explainers for the same searches is a content competitor, not a plausible referrer of a free competing guide, and no other live guide fits what it does not already cover. Duplicate checks before reading: domain hash 02a507591789d4eb not in state.json, growth.json or the loop file; no earlier proposal. Elder law stays an open class: a practice without its own Medicaid content would qualify (the referrer list found none without an attorney's name in the firm name).",
+   "verdicts": [
+    {
+     "target": "The Heartland Law Firm (ElderSmart), Glenview",
+     "verdict": "DROP",
+     "reason": "publishes its own explainers on the same Medicaid topics; competes for the same queries"
+    }
+   ],
+   "sources": [
+    "https://www.eldersmart.net/medicaid-planning-attorney-illinois/ (read 30 Nov 2026)",
+    "research/evanston-referrer-list.md on drafts"
+   ],
+   "lesson": "Before preparing a referral proposal to a professional, check whether its own site already publishes the guide being offered; firms with content marketing on the topic are competitors, not referrers.",
+   "deliverable": {
+    "type": "verdict",
+    "ref": "research/evanston-referrer-list.md row: The Heartland Law Firm (ElderSmart)"
+   },
+   "done_utc": "2026-11-30T06:45Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -8704,7 +8742,7 @@
   "picked": "ACQ-301 done, ACQ-118 waiting_on_data (ilga.gov, postponement 5), ACQ-302 done, ACQ-303 done, ACQ-304 done, ACQ-305 done (reopened), ACQ-306 done, ACQ-307 done, ACQ-308 done, ACQ-309 done, ACQ-310 done",
   "why": "Worked: 2 referrer follow-up drafts; new rehab-hospital vs nursing-home-rehab guide built, reader-verified, in package #114 (third cut); stopped: no-worthwhile-work; resume: backlog discovery 07:18Z"
  },
- "last_verified_action": "ACQ-310 done 2026-11-30T06:38Z: Ported rehab-hospital-or-nursing-home-rehab-medicare (packet publish-ready after corrections; Corrections verified drafts 9fefaa8) into publish batch #110 as 4…",
+ "last_verified_action": "ACQ-311 done 2026-11-30T06:45Z: DROP, no proposal written. Read 30 Nov 2026: eldersmart.net/medicaid-planning-attorney-illinois/ (The Heartland Law Firm's educational site). Its own navigatio…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -9453,11 +9491,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc5ZjdT36u7JJpZwyx",
-   "utc": "2026-11-30T06:44Z",
+   "utc": "2026-11-30T06:45Z",
    "since_utc": "2026-11-30T06:42Z",
-   "productive_min": 1,
+   "productive_min": 2,
    "deliverables": [
-    "project:PJ11 investigate"
+    "project:PJ11 investigate",
+    "verdict:research/evanston-referrer-list.md row: The Heartland Law Firm (ElderSmart)"
    ]
   },
   "monitor": {
