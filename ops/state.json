@@ -2,9 +2,9 @@
   "schema": 1,
   "about": "State for Claude's hourly Evanston Senior Care Guide operator. Public: statuses, venue IDs, tags, times and counts only.",
   "updated_utc": "2026-11-18T23:05Z",
-  "last_run_utc": "2026-11-30T03:40Z",
+  "last_run_utc": "2026-11-30T15:28Z",
   "facebook": {
-    "access": "yes 2026-11-30T03:40Z",
+    "access": "yes 2026-11-30T15:28Z",
     "last_access_ok_utc": "2026-11-18T21:16Z",
     "last_checks_utc": "2026-11-18T15:08Z",
     "unreachable_reported_utc": null,
@@ -147,6 +147,17 @@
       "status": "live",
       "utc": "2026-11-29T15:19Z",
       "template": "A (checklist, Lake Forest hook, #employed)",
+      "preview": "site card"
+    },
+    {
+      "tag": "fb-rp-1130",
+      "venue": "group:RogersParkNeighborhoodNews",
+      "venue_name": "Rogers Park News",
+      "status": "pending admin approval",
+      "submitted_utc": "2026-11-30T15:21Z",
+      "template": "Medicare topic (PJ03 calendar topic 1) with Medicare.gov sources (group rule 3), standard disclosure, link last",
+      "link": "/guides/does-medicare-pay-for-senior-care/?ref=fb-rp-1130",
+      "facts_checked": "medicare.gov SNF page and long-term-care page read 30 Nov 15:17Z: days 1-20 $0 after $1,736 deductible, days 21-100 $217/day 2026, 101+ all costs, 3-day inpatient stay; long-term care not covered",
       "preview": "site card"
     }
   ],
@@ -349,7 +360,9 @@
       "rules": "posts visible to all; verifiable information with sources; on topic; Rogers Park and nearby-neighborhood business and sales posts accepted; no scams or spam; posts may be quoted in neighborhood news",
       "notes": "public, 49.5K members, about 1,130 posts a month; north-side Chicago audience next to Evanston (new audience per venue_focus 18 Nov)",
       "checked_utc": "2026-11-18T21:16Z",
-      "verdict_note": "participation approved about 20:15Z 18 Nov (\"You can now post and comment\"); posts must be verifiable with source links; nearby-neighborhood business posts accepted; no spam"
+      "verdict_note": "participation approved about 20:15Z 18 Nov (\"You can now post and comment\"); posts must be verifiable with source links; nearby-neighborhood business posts accepted; no spam",
+      "next_ok_utc": "2026-12-07T15:21Z",
+      "note": "rules re-read 30 Nov: sources required; nearby business posts accepted; post visible to all"
     },
     {
       "id": "group:259937747842535",
@@ -360,7 +373,7 @@
       "rules": "no rules list; About invites news of new businesses, events and anything that keeps Edgewater residents aware and safe",
       "notes": "public, 6.9K members, about 136 posts a month; joined at once, no questions",
       "checked_utc": "2026-11-18T20:08Z",
-      "note": "participant review still pending (checked 29 Nov 15:15Z); retry post after admins approve him"
+      "note": "composer (Write something...) now shown, 30 Nov 15:23Z: participant review appears cleared; first post Tue 1 Dec (Medicare topic + sources)"
     },
     {
       "id": "group:2730752207171394",
@@ -506,7 +519,6 @@
     ]
   },
   "log": [
-    "2026-11-25T00:05Z evening lead scan 11 groups, 204 posts, 0 new leads; no org replies or tour requests",
     "2026-11-25T03:40Z late lead scan 11 groups, 193 posts, 0 new leads; no org replies or tour requests",
     "2026-11-25T15:03Z email E-1125-01 sent (fair-housing nonprofit, em-1125a) after preflight; no org replies; Search Console: 5 Google clicks in 28 days",
     "2026-11-25T15:05Z posted template C to Evanston/Skokie neighbors (fb-evsk-1125), published at once; 3 posts in trailing 7 days after this",
@@ -545,13 +557,15 @@
     "2026-11-29T22:31Z light check: no org replies; cloud 29 Nov: 4 genuine Facebook visitors (after fb-lkf-1129), 0 assessments, 0 tour requests",
     "2026-11-29T23:36Z Sun evening: fb-lkf-1129, fb-nsh-1126, fb-evsk-1125 no reactions/comments; lead scan 11 groups 235 posts 0 leads",
     "2026-11-30T02:36Z Sun night light check: no org replies",
-    "2026-11-30T03:40Z Sun late lead scan (11 groups, 3 scrolls): 202 posts, 0 leads. Chrome 71586d76 ok."
+    "2026-11-30T03:40Z Sun late lead scan (11 groups, 3 scrolls): 202 posts, 0 leads. Chrome 71586d76 ok.",
+    "2026-11-30T15:28Z Mon: posted fb-rp-1130 (Medicare topic, sources) to Rogers Park News - pending admin approval; engagement lkf/nsh/evsk 0/0; EE still pending; Edgewater composer open; lead scan 10 groups 289 posts 0 leads (Highland Park timed out); inbox no org replies; outreach review: CJE, Niles Township not sent (low fit / no verified address), Niles Senior Center already contacted"
   ],
   "next_actions": [
-    "Sun ~17:20Z: check fb-lkf-1129 engagement (within 2h of post)",
-    "Sun 19:30Z and ~23:30Z: lead scans",
-    "Mon 30 Nov from 15:00Z: outreach CJE SeniorLife, Niles Township after preflight",
-    "Mon 30 Nov: Everything Evanston day rule (still has pending post: no post there); next post venue: Edgewater once review clears, else Winnetka/Wilmette with new content (C or B)"
+    "Mon ~17:20Z: check fb-rp-1130 approval (RP my_pending/posted); push permalink when live",
+    "Mon 19:25Z + ~23:30Z: lead scans",
+    "Tue 1 Dec ~15:00Z: Edgewater first post (Medicare topic + Medicare.gov sources, tag fb-edg-1201) after re-reading its rules",
+    "Outreach: no ready verified target; next only with a verified published address and good fit",
+    "Wed 2 Dec: Evanston/Skokie neighbors (holiday topic if live, else Medicare)"
   ],
   "one_offs": {
     "pr22": "done: released 2026-11-17T00:54Z. Merged with main (all suites passed: check-guides 1501, test.js 768, inquiry validation 36, checklist-click 30, start-source 21, tour-source 23, paying-nav 314, checklist PDF, publish 32; build reproduces _dist); consent wording, form fields, server code and inquiry payload unchanged; merge commit 1dc0004; Netlify deploy 6afba5a9ea3f94d69014251e (4 functions); live check 33/33 files, 0 problems; also shipped the reviewed #27 and #28",
@@ -671,16 +685,16 @@
     "last_scan_utc": "2026-11-23T15:30Z"
   },
   "due": {
-    "post_next": "2026-11-30T15:00Z",
-    "fb_checks": "2026-11-30T15:00Z",
-    "lead_scan": "2026-11-30T15:10Z",
+    "post_next": "2026-12-01T15:00Z",
+    "fb_checks": "2026-11-30T17:20Z",
+    "lead_scan": "2026-11-30T19:25Z",
     "metrics": "2026-11-19T00:05Z",
     "venues": "2026-12-04T15:00Z",
     "evanston_join_status": "2026-11-19T15:00Z",
     "rollup": "2026-11-19T01:00Z",
     "guides": "no drafts left worth publishing today (two deferred with reasons); next drafts run 18 Nov ~12:02Z",
     "search_console": "2026-11-25T15:00Z",
-    "outreach_next": "2026-11-30T15:00Z"
+    "outreach_next": "2026-12-01T15:00Z"
   },
   "site": {
     "guides_published_1117": 17,
@@ -1214,9 +1228,25 @@
       "kind": "group post",
       "by": "operator",
       "outcome": "published immediately (no admin queue)"
+    },
+    {
+      "id": "F-1130-01",
+      "type": "facebook_post",
+      "status": "completed",
+      "utc": "2026-11-30T15:21Z",
+      "venue": "group:RogersParkNeighborhoodNews",
+      "tag": "fb-rp-1130",
+      "kind": "group post (pending admin approval)",
+      "by": "operator"
     }
   ],
   "measurement_notes": [
     "Email outreach: landings with an em- tag within 15 minutes of the send are mail-security link scanners (seen 18 Nov 19:41Z); count only later visits as genuine."
-  ]
+  ],
+  "outreach_review_1130": {
+    "cje.net": "not sent: provider of its own senior living and nursing care (worker verdict low fit, 29 Nov); a pitch from a Westminster Place employee to a competing provider adds no referral value",
+    "niles_township": "not sent: no email address published on its own site found this session; core services are general assistance and food pantry (low fit)",
+    "niles_senior_center": "already contacted E-1120-01 (vniles.com, 20 Nov); no reply; follow-up only with new useful content",
+    "skokie_human_services": "still blocked B-SKOKIE-HS: phone only, Joseph's call list"
+  }
 }
