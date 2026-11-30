@@ -8326,10 +8326,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-11-30T00:42Z",
+  "utc": "2026-11-30T01:27Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "-",
-  "why": "Worked: Make idle start 4 min after the last close, TOURS FIRST rechecked, nothing qualifies; stopped: no-worthwhile-work; resume: monitor 04:47Z, package cut 05:00Z"
+  "picked": "ACQ-295 done",
+  "why": "Worked: PJ11 form-B post text, PJ10 reminder PR #113 and list spec, 3 referrer follow-ups; stopped: no-worthwhile-work; resume: monitor 04:47Z, package 05:00Z"
  },
  "last_verified_action": "ACQ-295 done 2026-11-30T01:27Z: Three follow-up proposals written to ops/proposals/ for municipal senior-services offices emailed 18 Nov 2026 with one-message threads, no reply and no decline…",
  "last_stop": {
@@ -8411,7 +8411,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "Next due: monitor 04:47Z and the daily package cut from 05:00Z 30 Nov (batch #110 and the open review PRs #105/#106/#108), then sweeps publish-ready, search-console, asset-gaps from 06:00Z. Gmail drafts for the 3 follow-up proposals (ACQ-292) and the 3 care-manager proposals wait for room under 2 a Chicago day. Waiting on Joseph: #104 (irs.gov source rule, ACQ-212).",
+ "next_discovery": "Next due: monitor 04:47Z, daily package cut 05:00Z (PR #113 enters it if its checks pass), sweeps publish-ready and search-console from 06:03Z, PJ11 second form-B text from 1 Dec 06:00Z. Waiting on Joseph: the postal address for the PJ10 opt-in list (build is the supervisor's).",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -9078,22 +9078,74 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSfB6D77P4U5AcVa1tP",
-   "utc": "2026-11-30T01:27Z",
-   "since_utc": "2026-11-30T01:12Z",
-   "productive_min": 13,
-   "deliverables": [
-    "project:PJ11 investigate",
-    "project:PJ10 investigate",
-    "project:PJ10 investigate",
-    "discovery:channels no project",
-    "email_draft:ops/proposals/followup-highland-park-senior-services.md, followup-lake-forest-dickinson-hall.md, followup-m…"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-11-29T16:47Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSfB6D77P4U5AcVa1tP",
+    "start_utc": "2026-11-30T01:12Z",
+    "end_utc": "2026-11-30T01:27Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: PJ11 form-B post text, PJ10 reminder PR #113 and list spec, 3 referrer follow-ups; stopped: no-worthwhile-work; resume: monitor 04:47Z, package 05:00Z",
+    "done": 1,
+    "changed": 7,
+    "tasks": "ACQ-295 done",
+    "next": "no",
+    "wake_minutes": 170,
+    "next_due_utc": "2026-11-30T04:47Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.2,
+    "budget_used_hours_7d": 14.2,
+    "productive_min": 13,
+    "deliverables": [
+     "project:PJ11 investigate",
+     "project:PJ10 investigate",
+     "project:PJ10 investigate",
+     "discovery:channels no project",
+     "email_draft:ops/proposals/followup-highland-park-senior-services.md, followup-lake-forest-dickinson-hall.md, followup-m…"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "PJ11: form-B text P-EDG-1205-B (5 Dec Edgewater) prepared; next step not before 1 Dec 06:00Z. PJ10: step 1 PR #113 opened (no beacon: privacy notice's closed tally list); step 2 spec on drafts 868d66a; build is the supervisor's (privacy notice and collection), postal address Joseph's. Project discovery channels: no project (ward/city newsletters, employer pages, library directory judged 22 Nov inside 60 days; AI assistants unreadable here per F18; Patch/Nextdoor/video/LinkedIn need Joseph's accounts). TOURS FIRST: (1) Facebook: one growth item per session used by PJ11; (2) referrers: ACQ-295 three follow-up proposals, Niles page unreadable, Gmail drafts 2/day used on 29 Nov Chicago; (3) liv…",
+    "resume_when": "2026-11-30T04:47Z monitor, then 05:00Z daily package cut",
+    "sweep_due_left": [],
+    "sessions_24h": 19,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "channels",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 3,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeBBsZGe79wfjXXnFB",
     "start_utc": "2026-11-30T00:42Z",
@@ -12434,7 +12486,7 @@
    }
   ],
   "next": {
-   "written_utc": "2026-11-30T00:42Z",
+   "written_utc": "2026-11-30T01:27Z",
    "eligible_now": 0,
    "next_due": [
     {
