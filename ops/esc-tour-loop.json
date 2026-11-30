@@ -308,6 +308,21 @@
    "status": "ready",
    "priority": 2,
    "found_utc": "2026-11-30T07:06Z"
+  },
+  {
+   "id": "ACQ-316",
+   "task": "Verify the change to va-nursing-home-and-respite-care in PR #116 (commit 9c12ee1, corrections after the first reader check on claude/va-state-homes-cost): each changed sentence re-read against its IDVA source",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:va-nursing-home-and-respite-care:9c12ee1",
+   "priority": 1,
+   "evidence": "PR #116, commit 9c12ee1 (ACQ-314)",
+   "expected_tour_acquisition_value": "quality gate before the change can enter the daily package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-11-30T07:15Z"
   }
  ],
  "completed": [
@@ -8811,6 +8826,34 @@
    },
    "done_utc": "2026-11-30T07:01Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-315",
+   "task": "Verify the change to va-nursing-home-and-respite-care in PR #116 (commit 607bc18 on claude/va-state-homes-cost): each changed sentence re-read against its IDVA source",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:va-nursing-home-and-respite-care:607bc18",
+   "priority": 1,
+   "evidence": "PR #116, commit 607bc18 (ACQ-314)",
+   "expected_tour_acquisition_value": "quality gate before the change can enter the daily package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-11-30T07:10Z",
+   "result": "Independent reader agent checked commit 607bc18 (PR #116): 34/34 quotations found; reopened with 4 corrections (spouse admission dropped 'and unable to earn a living'; eligibility and waiting-list priority gave only the FAQ version while the cited Chicago home page states narrower service conditions and first-come-first-served; page still dated 17 Nov) and 3 recommended additions (Gold Star family members, wait-list preference, leave limits). All applied in 9c12ee1 on the same branch (reviewed 2026-11-30 with listed 2026-11-17; #111 merged in without conflict); a fresh reader checks 9c12ee1 under verify-live:va-nursing-home-and-respite-care:9c12ee1.",
+   "verdicts": "Reopened, corrections applied",
+   "sources": [
+    "https://veterans.illinois.gov/services-benefits/homes/homes-faq.html",
+    "https://veterans.illinois.gov/services-benefits/homes/chicago-veterans-home.html"
+   ],
+   "lesson": "Two IDVA pages state Veterans' Home eligibility and wait-list rules differently; quote both and send families to the Adjutant's office.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/va-nursing-home-and-respite-care.md"
+   },
+   "done_utc": "2026-11-30T07:15Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -8821,7 +8864,7 @@
   "picked": "ACQ-313 done",
   "why": "Worked: live-accuracy sweep (47 live guides, all quotations found, 0 audits due); DEMAND topic adult day services (drafts f8cab78); 3 avenues explored; stopped: no-worthwhile-work; resume: sweeps 09:48Z"
  },
- "last_verified_action": "ACQ-313 done 2026-11-30T07:01Z: Added one topic to DEMAND.md ## Open on drafts (f8cab78): adult day services for a parent (does Medicare pay for adult day care; what Illinois Medicaid and the…",
+ "last_verified_action": "ACQ-315 done 2026-11-30T07:15Z: Independent reader agent checked commit 607bc18 (PR #116): 34/34 quotations found; reopened with 4 corrections (spouse admission dropped 'and unable to earn a …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -9570,13 +9613,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbYCr8LqoFfqd1ZK8B",
-   "utc": "2026-11-30T07:06Z",
+   "utc": "2026-11-30T07:15Z",
    "since_utc": "2026-11-30T07:03Z",
-   "productive_min": 3,
-   "current": {
-    "what": "ACQ-314",
-    "since_utc": "2026-11-30T07:06Z"
-   }
+   "productive_min": 7,
+   "deliverables": [
+    "verification:ops/reviews/live/va-nursing-home-and-respite-care.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-11-30T04:29Z"
@@ -13478,9 +13520,10 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
     "open_prs": [
-     111
+     111,
+     116
     ],
-    "owner_open": 1,
+    "owner_open": 2,
     "cooldown_until_utc": "2026-12-01T09:58Z",
     "last_planned_utc": "2026-11-29T09:58Z",
     "last_plan_result": "Read 29 Nov 2026: Make's Search Console read of 25 Nov (period to 22 Nov, already in scoreboard), main's build-guides.py and _dist titles, descriptions and h1 of the pages with impressions, and main's git log since 1 Nov. The Medicare-and-assisted-living query cluster (most of the 1,242 impressions…"
