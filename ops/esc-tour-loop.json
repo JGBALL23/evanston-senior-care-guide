@@ -308,6 +308,21 @@
    "status": "ready",
    "priority": 2,
    "found_utc": "2026-11-30T07:20Z"
+  },
+  {
+   "id": "ACQ-319",
+   "task": "Verify the correction to illinois-medicaid-estate-recovery in PR #117 (commit 3da572e on claude/accuracy-20261130): each changed sentence re-read against its HFS source",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-medicaid-estate-recovery:3da572e",
+   "priority": 1,
+   "evidence": "PR #117, commit 3da572e (ACQ-317)",
+   "expected_tour_acquisition_value": "quality gate before the correction can enter the daily package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-11-30T07:26Z"
   }
  ],
  "completed": [
@@ -8892,6 +8907,29 @@
     "ref": "#116"
    },
    "done_utc": "2026-11-30T07:17Z"
+  },
+  {
+   "id": "ACQ-318",
+   "task": "Verify the correction to illinois-medicaid-estate-recovery in PR #117 (commit 585474b on claude/accuracy-20261130): each changed sentence re-read against its HFS source",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-medicaid-estate-recovery:585474b",
+   "priority": 1,
+   "evidence": "PR #117, commit 585474b (ACQ-317)",
+   "expected_tour_acquisition_value": "quality gate before the correction can enter the daily package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-11-30T07:23Z",
+   "result": "Independent reader agent checked 585474b (PR #117): 11/11 quotations found; the 60-day, 45-day and 60-day-review deadlines, late-filing rule and separate-application sentence hold in scope. Reopened one scope defect: the kept sentence sending application questions to the DHS Helpline, which HFS lists only for DHS programs. Applied in 3da572e: HFS's own route (Information Portal or Bureau of Collections - Technical Recovery Section mailing address), extension numbers 217-785-8711 (application) and 217-785-2711 (Short Guide, Hardship Waiver page) with the difference stated, heir-or-legatee rule, inheritance-alone rule and the 50% livelihood condition. A fresh reader checks 3da572e.",
+   "verdicts": "Reopened, corrections applied",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-medicaid-estate-recovery.md"
+   },
+   "done_utc": "2026-11-30T07:26Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -8902,7 +8940,7 @@
   "picked": "ACQ-313 done",
   "why": "Worked: live-accuracy sweep (47 live guides, all quotations found, 0 audits due); DEMAND topic adult day services (drafts f8cab78); 3 avenues explored; stopped: no-worthwhile-work; resume: sweeps 09:48Z"
  },
- "last_verified_action": "ACQ-314 done 2026-11-30T07:17Z: Review PR #116 against main (claude/va-state-homes-cost, head 9c12ee1): the live guide va-nursing-home-and-respite-care no longer says it has not verified the …",
+ "last_verified_action": "ACQ-318 done 2026-11-30T07:26Z: Independent reader agent checked 585474b (PR #117): 11/11 quotations found; the 60-day, 45-day and 60-day-review deadlines, late-filing rule and separate-appli…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -9651,17 +9689,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbYCr8LqoFfqd1ZK8B",
-   "utc": "2026-11-30T07:20Z",
+   "utc": "2026-11-30T07:26Z",
    "since_utc": "2026-11-30T07:03Z",
-   "productive_min": 11,
+   "productive_min": 15,
    "deliverables": [
     "verification:ops/reviews/live/va-nursing-home-and-respite-care.md",
     "verification:ops/reviews/live/va-nursing-home-and-respite-care.md",
-    "pr:#116"
+    "pr:#116",
+    "verification:ops/reviews/live/illinois-medicaid-estate-recovery.md"
    ],
    "current": {
-    "what": "ACQ-317",
-    "since_utc": "2026-11-30T07:20Z"
+    "what": "ACQ-319",
+    "since_utc": "2026-11-30T07:26Z"
    }
   },
   "monitor": {
@@ -13408,7 +13447,7 @@
     116
    ],
    "batch": 110,
-   "accuracy": null,
+   "accuracy": 117,
    "out": [
     {
      "n": 105,
@@ -13584,9 +13623,10 @@
     "plan_cooldown_hours": 72,
     "open_prs": [
      107,
-     108
+     108,
+     117
     ],
-    "owner_open": 2,
+    "owner_open": 3,
     "cooldown_until_utc": "2026-12-02T10:04Z",
     "last_planned_utc": "2026-11-29T10:04Z",
     "last_plan_result": "Checked 29 Nov 2026 on a clone of main f6ef68e (package #102, merged 09:44 UTC): node test.js 768/768 passed; node check-guides.js 3797 passed, 0 failed; check-mobile-nav.py reports the portable suites only. Live sitemap: 49 URLs, every one HTTP 200. check-citations.sh: 173 citations, 15 'dead', al…"
