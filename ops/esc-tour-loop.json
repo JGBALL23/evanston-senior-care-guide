@@ -289,6 +289,25 @@
    "found_utc": "2026-11-29T16:50Z",
    "not_before_utc": "2026-12-12T15:00Z",
    "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
+  },
+  {
+   "id": "ACQ-302",
+   "task": "Build a comparison guide on drafts: after a hospital stay, a rehab hospital (inpatient rehabilitation facility) or rehab in a nursing home (skilled nursing facility)? What each is, who qualifies, what Original Medicare pays in each in 2026, and what to ask the discharge planner. Compares care settings and Medicare rules, never facilities.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:rehab-hospital-or-nursing-home-rehab",
+   "priority": 2,
+   "evidence": "Search presence read 30 Nov 2026: hospital systems publish IRF-vs-SNF explainers for families (mainlinehealth.org snf-vs-acute-rehab, franciscanhealth.org rehabilitation options after the hospital, sutterhealth.org inpatient rehabilitation versus skilled nursing, care.com what-is-senior-rehab) and MedPAC's March 2024 interviews with discharge planners on IRF vs SNF referral; Medicare.gov 'Inpatient rehabilitation care' (read 30 Nov 2026: Part A, certification of need for intensive rehabilitation, 2026 $1,736 deductible, days 61-90 $434) and SNF care pages. Gap: main and drafts mention inpatient rehabilitation only in passing (parent-keeps-falling-at-home-illinois; nursing-homes-evanston in #105 covers SNF rehab only). Search Console 25 Nov: nursing-home-cost Medicare queries (e.g. 'does medicare pay for nursing home stay' 5, 'nursing home costs medicare' 15).",
+   "expected_tour_acquisition_value": "reaches Evanston families at the hospital-discharge decision, the moment a parent's next setting is chosen; links into the nursing-home, fast-appeal and levels-of-care guides and the assessment/tour path",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "guide built with build-guides.py on drafts under ROUTINE.md, five checks and quotecheck pass, DEMAND Done line in the build commit, review:<slug> task added and worked by an independent reader",
+   "score": 3.0,
+   "status": "ready",
+   "found_utc": "2026-11-30T06:16Z"
   }
  ],
  "completed": [
@@ -9220,7 +9239,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe7Ws8vgQmthUHLCKE",
-   "utc": "2026-11-30T06:14Z",
+   "utc": "2026-11-30T06:16Z",
    "since_utc": "2026-11-30T06:12Z",
    "productive_min": 1,
    "deliverables": [
@@ -12891,9 +12910,9 @@
      115
     ],
     "owner_open": 5,
-    "cooldown_until_utc": "2026-11-30T06:43Z",
-    "last_planned_utc": "2026-11-29T18:43Z",
-    "last_plan_result": "Read 29 Nov 2026: Google autocomplete for 'reverse mortgage assisted living', 'when is it time for assisted living', 'moving parent to senior living', 'assisted living assessment', 'assisted living vs memory care', 'continuing care retirement community illinois', 'senior apartments evanston', 'inde…",
+    "cooldown_until_utc": "",
+    "last_planned_utc": "2026-11-30T06:16Z",
+    "last_plan_result": "Read 30 Nov 2026: guide slugs on drafts (51) and main, DEMAND.md Open (1 worker topic, ACQ-118, blocked on ilga.gov) and Done; live titles and descriptions of medicare-home-health-care, illinois-medicaid-estate-recovery, illinois-benefit-access-program, illinois-elder-abuse-reporting, illinois-medi…",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count."
    },
    {
@@ -13146,6 +13165,7 @@
    }
   ],
   "log": [
+   "2026-11-30T06:16Z build +1: Read 30 Nov 2026: guide slugs on drafts (51) and main, DEMAND.md Open (1 worker topic, ACQ-118, blocked on ilga.gov) and Done; live titles and descriptions of …",
    "2026-11-29T21:48Z publish +0: Read 29 Nov 2026 after ACQ-290: all 4 drafts pages not on main are now in publish batch #110 (cead112); no other packet waits for porting. Nothing to add.",
    "2026-11-29T21:42Z publish +1: Read 29 Nov 2026: drafts has 51 slugs, main 47; of the 4 not on main, 3 are already in open batch #110 and 1 (life-insurance-pay-for-assisted-living-illinois) …",
    "2026-11-29T18:43Z build +0: Read 29 Nov 2026: Google autocomplete for 'reverse mortgage assisted living', 'when is it time for assisted living', 'moving parent to senior living', 'assiste…",
@@ -13184,8 +13204,7 @@
    "2026-11-26T01:19Z build +2: Evidence: DEMAND.md Open on drafts (2 worker-added topics from 24 Nov, open >30h, not written by the 6 AM routine), Search Console read 25 Nov (Medicare/assist…",
    "2026-11-26T00:59Z publish +0: All 8 drafts not on main are in publish batch #90 (LTC insurance ported this session as d00713b); no packet-qualified page outside a batch.",
    "2026-11-26T00:59Z build +1: Evidence: guide index on main (32) and drafts (40), DEMAND Open/Done, Search Console read 25 Nov, dated public questions. Passed: Illinois memory care in assis…",
-   "2026-11-25T13:16Z publish +0: Read 8 packets in ops/reviews/: 7 qualify (publish-ready, or after corrections with Corrections verified) and all 7 are in open batch #90 at 4f77740; drafts ha…",
-   "2026-11-25T06:37Z build +0: Same evidence pass as sweep asset-gaps 2026-11-25 (which added and completed ACQ-083, LTC insurance guide). Remaining candidates failed: Illinois memory-care r…"
+   "2026-11-25T13:16Z publish +0: Read 8 packets in ops/reviews/: 7 qualify (publish-ready, or after corrections with Corrections verified) and all 7 are in open batch #90 at 4f77740; drafts ha…"
   ],
   "budget_hours_per_day": 0,
   "budget_hours_per_week": 0,
@@ -13200,9 +13219,9 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-11-29T18:43Z",
-    "next_check_utc": "2026-11-30T06:43Z",
-    "last_result": "Same evidence and the same session as the build plan pass of 29 Nov 2026 (see plan-done build): one asset built and ported (dementia-evaluation-parent-illinois, ACQ-279 to ACQ-283); every other candidate failed on allowed hosts, the ilga.gov blocker, or duplication of a live guide.",
+    "last_checked_utc": "2026-11-30T06:16Z",
+    "next_check_utc": "2026-11-30T18:16Z",
+    "last_result": "Same evidence and session as the build plan pass of 30 Nov 2026 (see plan-done build): it added ACQ-302 (rehab hospital or nursing-home rehab comparison); no other candidate passed.",
     "last_added": 0
    },
    {
@@ -13387,6 +13406,7 @@
    }
   ],
   "sweep_log": [
+   "2026-11-30T06:16Z asset-gaps +0: Same evidence and session as the build plan pass of 30 Nov 2026 (see plan-done build): it added ACQ-302 (rehab hospital or nursing-home rehab comparison); no o…",
    "2026-11-30T06:03Z search-console +0: 30 Nov: no Search Console read newer than 2026-11-25T20:35Z (this session's Make payload repeats it, already in scoreboard; state.json read unchanged). Its can…",
    "2026-11-30T05:42Z publish-ready +0: Checked 30 Nov: DEMAND.md Done worker-built pages not on main (4: life-insurance-pay-for-assisted-living-illinois, dementia-evaluation-parent-illinois, parent-…",
    "2026-11-30T00:13Z channel-yield +0: Read 30 Nov 2026: cloud.json scoreboard.daily 22-29 Nov and state.json posts/actions/due/next_actions/posting_cap. Facebook remains the only producing channel:…",
@@ -13445,8 +13465,7 @@
    "2026-11-24T18:37Z asset-gaps +0: Guide index on main+drafts (39 slugs), DEMAND Open (2, the drafts routine's) and Done read 24 Nov 18:3xZ. Memory care is the one uncovered decision-stage need …",
    "2026-11-24T18:26Z search-console +0: Newest Search Console read in state.json is still 2026-11-18T16:33Z (16 Nov: 38 impressions, 0 clicks, avg pos 47.4), already the newest scoreboard row; no new…",
    "2026-11-24T06:37Z draft-review +1: 1 draft on drafts not on main without a packet (medicare-fast-appeal-hospital-rehab-discharge); packet written (31/31 quotes, 1 correction, publish-ready after…",
-   "2026-11-24T06:34Z asset-gaps +0: Same pass as plan:build 24 Nov: Medicaid-pending admission was the one evidenced uncovered need (ACQ-050, built 4b5dca4); hospital-to-rehab choice lacked dated…",
-   "2026-11-24T06:34Z demand-questions +0: Same pass as plan:demand 24 Nov: 2 topics committed to DEMAND.md Open (ACQ-051); no further qualifying question found."
+   "2026-11-24T06:34Z asset-gaps +0: Same pass as plan:build 24 Nov: Medicaid-pending admission was the one evidenced uncovered need (ACQ-050, built 4b5dca4); hospital-to-rehab choice lacked dated…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
