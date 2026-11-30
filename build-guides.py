@@ -402,6 +402,10 @@ SRC = {
                        'https://dph.illinois.gov/topics-services/health-care-regulation/nursing-homes/veterans-homes.html'),
     "idva_homes": ('Illinois Department of Veterans’ Affairs — Illinois’ Veterans’ Homes',
         'https://veterans.illinois.gov/services-benefits/homes/homes.html'),
+    "idva_homes_faq": ('Illinois Department of Veterans’ Affairs — Veterans Home FAQs',
+        'https://veterans.illinois.gov/services-benefits/homes/homes-faq.html'),
+    "idva_chicago_home": ('Illinois Department of Veterans’ Affairs — Veterans’ Home at Chicago',
+        'https://veterans.illinois.gov/services-benefits/homes/chicago-veterans-home.html'),
     "va_clc": ('VA.gov — VA Community Living Centers',
               'https://www.va.gov/geriatrics/pages/VA_Community_Living_Centers.asp'),
     "va_ltc_new": ('VA.gov — Long-term care',
@@ -4989,7 +4993,8 @@ GUIDES = [
                    "families miss: VA says it does not pay room and board in "
                    "assisted living or adult family homes."),
         "sources": srcs("va_ltc_new", "va_clc", "va_respite", "va_ltc_overview",
-                        "idva_homes", "idph_vet_homes"),
+                        "idva_homes", "idva_homes_faq", "idva_chicago_home",
+                        "idph_vet_homes"),
         "body": [
             ("Three nursing home settings VA describes", [
                 "<p>Many families assume VA help with long-term care means a "
@@ -5151,11 +5156,65 @@ GUIDES = [
                 "notice near its main entrance, and notify the Department of "
                 "Veterans&rsquo; Affairs and the Department of Public "
                 "Health.</p>",
-                "<p>This guide has not verified the homes&rsquo; costs or "
-                "admission rules. The Illinois Department of Veterans&rsquo; "
-                "Affairs publishes an admission application for the homes; "
-                "contact it directly before relying on a figure found "
-                "elsewhere.</p>",
+                # Admission and cost (ESCG worker ACQ-314, 30 Nov 2026): replaces
+                # "This guide has not verified the homes' costs or admission
+                # rules"; IDVA's Veterans Home FAQs and its Chicago home page
+                # now state both (read 30 Nov 2026).
+                "<p>The nearest to Evanston is the Veterans&rsquo; Home at "
+                "Chicago, on the city&rsquo;s northwest side. IDVA says it "
+                "&ldquo;accommodates veterans seeking skilled nursing and "
+                "memory care&rdquo;, and its Veterans Home FAQs list it with "
+                "200 skilled nursing beds. The same FAQs say the homes "
+                "&ldquo;are not equipped to care for veterans requiring "
+                "psychiatric or substance abuse care, or ventilation.&rdquo; "
+                "IDVA gives the Chicago home&rsquo;s Adjutant&rsquo;s office "
+                "number as (773) 794-3763.</p>",
+                "<p><strong>Who can be admitted.</strong> IDVA&rsquo;s FAQs "
+                "say eligibility is set by state law (20 ILCS 2805/2.01) and "
+                "describe it as honorably discharged veterans &ldquo;requiring "
+                "skilled nursing care&rdquo; who served at least one day of "
+                "active duty (active duty for training does not count) and "
+                "whose service is credited to Illinois or who lived in "
+                "Illinois for at least a year before applying. &ldquo;Priority "
+                "for admission is given to those Veterans who served during a "
+                "time of conflict.&rdquo; A spouse, widow or widower is "
+                "different: the FAQs limit that admission to &ldquo;the "
+                "Illinois Veterans&rsquo; Homes at Anna and Quincy, based on "
+                "availability,&rdquo; for one who lived in Illinois for the "
+                "year before applying and has no adequate means of support. "
+                "The Chicago home&rsquo;s page adds that admission also "
+                "depends on whether the home can provide the care the "
+                "veteran&rsquo;s diagnoses and assessed needs require, and on "
+                "&ldquo;An available bed in the category required by the "
+                "veteran&rsquo;s medical conditions and assessed needs.&rdquo;"
+                "</p>",
+                "<p><strong>What it costs.</strong> IDVA&rsquo;s FAQs say "
+                "&ldquo;admission to a veterans home is not based on ability "
+                "to pay&rdquo; and that &ldquo;the maximum monthly "
+                "contribution is $1,659,&rdquo; worked out from the "
+                "veteran&rsquo;s and spouse&rsquo;s monthly income, not their "
+                "other assets. &ldquo;Veterans who have received a 70%-100% "
+                "service-connected disability rating from the U.S. Department "
+                "of Veterans Affairs do not pay a monthly maintenance "
+                "charge.&rdquo; A resident who qualifies for VA&rsquo;s "
+                '<a href="/guides/va-aid-and-attendance-benefit/">Aid and '
+                "Attendance</a> allowance pays a separate charge equal to that "
+                "allowance on top of the maintenance charge. The Chicago "
+                "home&rsquo;s page says the maximum &ldquo;is subject to "
+                "change on an annual basis, depending on Social Security cost "
+                "of living adjustments,&rdquo; so ask the Adjutant&rsquo;s "
+                "office for the current figure.</p>",
+                "<p><strong>What the fee covers.</strong> The FAQs say it "
+                "includes a furnished private or semi-private room, nursing "
+                "and doctor care, medical treatments and medications, "
+                "transport to authorized medical appointments, on-site "
+                "therapies, meals and laundry. It does not include clothing, "
+                "toiletries, eyeglasses, hearing aids, dentures, wheelchairs "
+                "and walkers, prostheses and braces, phone service or dental "
+                "care. &ldquo;Residents are required to carry Medicare "
+                "Insurance if they are eligible.&rdquo; To apply, IDVA "
+                "publishes an admission application on its Veterans&rsquo; "
+                "Homes page.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>This site covers three VA paths, and they are not "
