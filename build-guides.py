@@ -650,6 +650,19 @@ SRC = {
     "cms_bp_irf": ('CMS — Medicare Benefit Policy Manual, Chapter 1, section 110 '
                    '(Inpatient Rehabilitation Facility services)',
                    'https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/downloads/bp102c01.pdf'),
+    "cms_adultday_keymsg": ('CMS — Key Messages and Tips for Beneficiaries: Adult Day Care '
+                           '(Medicaid Integrity Education, November 2015)',
+                           'https://www.cms.gov/medicare-medicaid-coordination/fraud-prevention/'
+                           'medicaid-integrity-education/downloads/'
+                           'key-messages-adult-daycare-ben-%5Bapril-2016%5D.pdf'),
+    "idoa_adult_day": ('Illinois Department on Aging — Adult Day Service',
+                       'https://ilaging.illinois.gov/programs/adult-day.html'),
+    "idoa_cacfp_2526": ('Illinois Department on Aging — Child and Adult Care Food Program, '
+                        '2025–2026 Public Media Release for Pricing and Non-Pricing Programs',
+                        'https://ilaging.illinois.gov/content/dam/soi/en/web/aging/forprofessionals/'
+                        'documents/cacfp-2025-2026-public-media-release-for-sa-non-pricing-programs.pdf'),
+    "va_adhc": ('VA.gov — Adult Day Health Care',
+               'https://www.va.gov/geriatrics/pages/Adult_Day_Health_Care.asp'),
 }
 
 
@@ -9968,6 +9981,156 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "adult-day-care-medicare-illinois-va",
+        "bridge": ("Whether a few hours of supervision a day is still enough for "
+                   "your parent, or they now need more care than a day programme "
+                   "gives, is a different question from who pays for it."),
+        "reviewed": "2026-11-30",
+        "title": "Adult Day Care: What Medicare, Illinois & the VA Pay",
+        "h1": "Does Medicare pay for adult day care? What Illinois and the VA pay",
+        # 2026-11-30 port: shortened to main's 160-character limit; wording
+        # from the reviewed short answer ("Medicare generally does not pay").
+        "desc": ("Medicare generally doesn&rsquo;t pay for adult day care. What "
+                 "Illinois&rsquo; Community Care Program and the VA pay instead, "
+                 "and an Evanston program to start with."),
+        "intent": "finding out whether Medicare, Illinois Medicaid or VA benefits pay for adult day care, and finding a program near Evanston",
+        "answer": ("<strong>Medicare generally does not pay for it. Illinois "
+                   "Medicaid and the VA can, if your parent qualifies.</strong> "
+                   "Medicare.gov lists &ldquo;Adult day health care&rdquo; as an "
+                   "example of the long-term care Medicare doesn&rsquo;t cover, "
+                   "because &ldquo;most long-term care is non-medical&rdquo;. In "
+                   "Illinois, Adult Day Service is covered under the Department on "
+                   "Aging&rsquo;s Community Care Program for Illinois residents 60 or "
+                   "older who have non-exempt assets of $17,500 or less, are "
+                   "assessed as at risk of nursing facility placement, and apply "
+                   "for Medicaid (enrolling if they are eligible). The VA&rsquo;s Adult Day Health Care programme is "
+                   "open to any enrolled veteran who is eligible for community care "
+                   "and meets the clinical criteria, where a programme is available, "
+                   "though a copay may apply."),
+        "sources": srcs("medicare_ltc_cov", "cms_adultday_keymsg", "idoa_adult_day",
+                        "idoa_ccp", "hfs_elderly", "idoa_cacfp_2526", "va_adhc",
+                        "idoa_helpline"),
+        "body": [
+            ("Does Medicare pay for adult day care?", [
+                "<p>Medicare.gov is direct about this. Its page on long-term care "
+                "says: &ldquo;Medicare doesn&rsquo;t pay for long-term care&rdquo;, "
+                "and explains why: &ldquo;Since most long-term care is non-medical, "
+                "Medicare and most health insurance&hellip; don&rsquo;t pay for "
+                "long-term care services, including care in a nursing home or in "
+                "the community.&rdquo; The page&rsquo;s own list of examples of "
+                "long-term care includes &ldquo;Adult day health care&rdquo;, "
+                "alongside home-delivered meals, transportation and help with "
+                "personal care.</p>",
+                "<p>The same page adds: &ldquo;Although you&rsquo;re not eligible "
+                "for long-term care under Medicare, you may be eligible for it "
+                "through Medicaid&rdquo;, and warns: &ldquo;You pay all costs for "
+                "non-covered services, including most long-term care.&rdquo; A "
+                "2015 CMS beneficiary fact sheet on adult day care describes it "
+                "the same way from the Medicaid side: it says adult day care "
+                "&ldquo;services are usually paid through a Medicaid Waiver&rdquo;, "
+                "and that to be paid for, &ldquo;adult day care must be written in "
+                "the beneficiary&rsquo;s service plan.&rdquo;</p>",
+            ]),
+            ("What Illinois Medicaid pays through the Community Care Program", [
+                "<p>Illinois pays for adult day care through the Department on "
+                "Aging&rsquo;s Community Care Program (CCP). The Department&rsquo;s "
+                "Adult Day Service page says the service is &ldquo;designed "
+                "especially for older adults who want to remain in the "
+                "community&rdquo; who &ldquo;cannot be home alone during the day "
+                "due to a physical, social and/or mental impairment&rdquo;, and "
+                "that it also gives respite to family caregivers and social "
+                "contact to isolated older adults. It lists the services centres "
+                "offer as health monitoring, medication supervision, personal "
+                "care, recreational/therapeutic activities and community "
+                "outings, and separately says: &ldquo;Nutritious lunches and "
+                "snacks are served, and special diets are provided.&rdquo; The "
+                "page states plainly: &ldquo;ADS is a service available under "
+                "IDoA&rsquo;s Community Care Program (CCP).&rdquo;</p>",
+                "<p>To use CCP, the Department&rsquo;s programme page lists: being "
+                "60 years old or older; a U.S. citizen or an eligible non-citizen; "
+                "an Illinois resident; having non-exempt assets of $17,500 or less "
+                "(a home, car and personal furnishings do not count); an assessed "
+                "need for long-term care, shown by a Determination of Need "
+                "assessment, that puts your parent at risk of nursing facility "
+                "placement; and applying for, and if eligible enrolling in, "
+                "Medicaid. Separately, Illinois HFS &mdash; which the page names "
+                "as the state Medicaid agency for the programme &mdash; lists "
+                "Adult Day Service as one of four services under its waiver for "
+                "&ldquo;Individuals 60 years of age or older who are at risk of "
+                "nursing facility placement&rdquo;, whose target groups it gives "
+                "as people aged 65 and older and people aged 60 through 64 who "
+                "are physically disabled, with the Department on Aging as the "
+                "operating agency. Services are coordinated locally "
+                "through Care Coordination Units; the Senior HelpLine, "
+                "1-800-252-8966, can connect your family to yours. If your parent "
+                "already gets Medicaid through a managed care plan, HFS says "
+                "customers who get their waiver services through an Illinois "
+                "Medicaid Managed Care Organization &ldquo;should contact their "
+                "care coordinator about the need for in home services and for "
+                "assistance with a referral.&rdquo;</p>",
+            ]),
+            ("What the VA pays through Adult Day Health Care", [
+                "<p>The VA&rsquo;s related benefit is Adult Day Health Care "
+                "(ADHC). Its geriatrics page says: &ldquo;All enrolled Veterans "
+                "are eligible for Adult Day Health Care IF they are eligible for "
+                "community care&rdquo;, meet the clinical criteria for the "
+                "service, and it is available where they live. Programmes run "
+                "&ldquo;at VA medical centers, State Veterans Homes, or community "
+                "organizations&rdquo;, offering &ldquo;social activities, peer "
+                "support, companionship, and recreation&rdquo;, and the page adds "
+                "that &ldquo;health services such as care from nurses, "
+                "therapists, social workers, and others may also be "
+                "available&rdquo;. A veteran can typically attend a half day or "
+                "full day, several days a week, and some locations help with "
+                "transport.</p>",
+                "<p>ADHC is not necessarily free. The page says: &ldquo;A copay "
+                "for Adult Day Health Care may be charged based on your VA "
+                "service-connected disability status&rdquo; and financial "
+                "information, with the exact amount worked out through the "
+                "application for extended care benefits (VA Form 10-10EC). The "
+                "way in, the page says, is to talk to a VA social worker or case "
+                "manager, who can confirm whether a centre is available near your "
+                "parent and help with the application.</p>",
+            ]),
+            ("Finding a program near Evanston", [
+                "<p>Illinois publishes a list of the organizations approved to "
+                "serve meals to Community Care Program adult day participants "
+                "under the federal Child and Adult Care Food Program. The "
+                "Department on Aging&rsquo;s 2025&ndash;2026 release of that "
+                "list, covering the City of Chicago and Cook County, names:</p>",
+                "<p><strong>CJE SeniorLife</strong><br>"
+                "1015 West Howard Street, Evanston, IL 60202<br>"
+                "(847) 492-1400</p>",
+                "<p>That list names only the organizations in the meal programme, not "
+                "every adult day provider. The Department on Aging&rsquo;s Adult "
+                "Day Service page says: &ldquo;To find an ADS provider that "
+                "participates in CCP in your area, use IDoA&rsquo;s map "
+                "tool&rdquo;, its <a href=\"https://webapps.illinois.gov/AGE/ProviderProfileSearch\">"
+                "Find a Provider</a> search.</p>",
+                "<p>Call ahead to confirm current availability, cost and whether "
+                "the programme fits your parent&rsquo;s needs &mdash; a published "
+                "list can go out of date between one release and the next. If "
+                "your parent is not yet enrolled in CCP, or you want other "
+                "options nearby, the Senior HelpLine (1-800-252-8966) can connect "
+                "you to your local Care Coordination Unit, which coordinates "
+                "Community Care Program services, including adult day service, in "
+                "your area.</p>",
+            ]),
+            ("Where this fits", [
+                "<p>Adult day care is one of several ways Illinois pays for help "
+                "so a parent can keep living at home; see "
+                '<a href="/guides/illinois-community-care-program/">can my parent '
+                "get paid help at home in Illinois?</a> for the other Community "
+                "Care Program services, including in-home help and the emergency "
+                "response system. If the real question is whether your parent "
+                "needs more supervision than a day programme can give, the free "
+                '<a href="/">six-question assessment</a> on this site is a place '
+                "to start &mdash; it asks for no name, no email and no phone "
+                "number, and your answers never leave your device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -10221,7 +10384,7 @@ RELATED = {
     "illinois-community-care-program": [
         "illinois-money-management-program",
         "va-veteran-directed-care-program",
-        "illinois-nursing-home-preadmission-screening"],
+        "adult-day-care-medicare-illinois-va"],
     "illinois-medicaid-long-term-care": [
         "illinois-medicaid-estate-recovery",
         "life-insurance-pay-for-assisted-living-illinois",
@@ -10378,7 +10541,7 @@ RELATED = {
     # 2026-11-30: the care cost calculator replaces the Supportive Living
     # guide here (still named from other guides).
     "home-care-or-assisted-living-illinois": [
-        "assisted-living-cost-illinois",
+        "adult-day-care-medicare-illinois-va",
         "illinois-community-care-program",
         "senior-care-cost-calculator"],
     "moving-parent-to-illinois-from-another-state": [
@@ -10413,6 +10576,12 @@ RELATED = {
         "does-medicare-pay-for-senior-care",
         "medicare-fast-appeal-hospital-rehab-discharge",
         "hospital-discharge-not-safe-to-go-home"],
+    # 2026-11-30: adult day care guide (publish batch 20261130-1); named from
+    # the Community Care Program and home-care-or-assisted-living guides.
+    "adult-day-care-medicare-illinois-va": [
+        "illinois-community-care-program",
+        "va-veteran-directed-care-program",
+        "home-care-or-assisted-living-illinois"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -10947,6 +11116,12 @@ CARDS = {
         "Rehab hospital or rehab in a nursing home?",
         "Who qualifies for each after a hospital stay, what Original Medicare "
         "pays in 2026, and what to ask before discharge."),
+    "adult-day-care-medicare-illinois-va": (
+        "Staying at home",
+        "Does Medicare pay for adult day care?",
+        "What Illinois Medicaid pays through the Community Care Program, what "
+        "the VA pays through Adult Day Health Care, and a program in "
+        "Evanston."),
 }
 
 
