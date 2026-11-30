@@ -8431,10 +8431,12 @@ GUIDES = [
                    "providers.&rdquo; Rehab in a skilled nursing facility, which many "
                    "nursing homes also offer, is for daily skilled nursing or therapy, and under "
                    "Original Medicare it needs a qualifying inpatient hospital stay of "
-                   "at least 3 days in a row. What your parent pays differs too: in "
-                   "2026, after the deductible, a rehab hospital stay costs $0 a day "
-                   "for days 1 to 60, while skilled nursing facility care costs $0 a day for days 1 to 20 and $217 a day for days 21 to "
-                   "100 in 2026, after the deductible."),
+                   "at least 3 days in a row. What your parent pays differs too: under "
+                   "Original Medicare in 2026, after the $1,736 Part A deductible, a "
+                   "rehab hospital stay costs $0 a day for days 1 to 60, while skilled "
+                   "nursing facility care costs $0 a day for days 1 to 20 and $217 a day "
+                   "for days 21 to 100; a Medicare Advantage Plan may charge different "
+                   "amounts, so ask the plan."),
         "sources": srcs("mirf", "msnf", "cms_bp_irf", "medicare_discharge_checklist"),
         "body": [
             ("Two kinds of inpatient rehab", [
@@ -8463,7 +8465,8 @@ GUIDES = [
                 "quoted above. The detailed criteria are in the Medicare Benefit "
                 "Policy Manual, chapter 1, section 110.2, which CMS updated with "
                 "effect from 1 October 2026. For an inpatient rehabilitation stay to "
-                "be considered reasonable and necessary, the records must show a "
+                "be considered reasonable and necessary under Original Medicare (Part "
+                "A), the records must show a "
                 "reasonable expectation at admission that the patient:</p>",
                 "<ul>"
                 "<li>needs the active and ongoing help of more than one therapy "
@@ -8487,7 +8490,10 @@ GUIDES = [
                 "way the intensity of therapy can be shown, and that CMS does not "
                 "intend it as a rule of thumb for whether a stay is covered. Whether "
                 "your parent meets these criteria is a judgement for the doctors; "
-                "you can ask them how they made it.</p>",
+                "you can ask them how they made it. The manual is CMS&rsquo;s "
+                "guidance for Original Medicare; it does not set out how a Medicare "
+                "Advantage Plan decides, so if your parent is in one, ask the plan "
+                "what it requires before the transfer.</p>",
             ]),
             ("Who qualifies for rehab in a skilled nursing facility", [
                 "<p>Medicare.gov says Medicare will only cover care in a SNF if "
@@ -8501,7 +8507,23 @@ GUIDES = [
                 "Accountable Care Organization approved for a &ldquo;Skilled Nursing "
                 "Facility 3-Day Rule Waiver&rdquo;, and that Medicare Advantage Plans "
                 "may also waive it.</p>",
-                "<p>Your parent must also enter the SNF &ldquo;within a short time "
+                "<p>Without a qualifying stay, Medicare.gov says: &ldquo;If you "
+                "don&rsquo;t have a 3-day qualifying inpatient hospital stay and you "
+                "need care after your discharge from a hospital, ask if you can get "
+                "care in other settings (like home health care) or if any other "
+                "programs (like Medicaid or Veterans&rsquo; benefits) can cover your "
+                "SNF care.&rdquo; If the hospital changed your parent from an "
+                "inpatient to an outpatient getting observation services, "
+                '<a href="/guides/medicare-fast-appeal-hospital-rehab-discharge/">the '
+                "fast appeal guide</a> explains how that change can be "
+                "appealed.</p>",
+                "<p>Medicare.gov lists the other conditions for SNF coverage too. "
+                "Your parent must have Part A with days left in the benefit period, "
+                "and must need skilled services for a condition that was also "
+                "treated during the qualifying hospital stay (even if it was not the "
+                "reason for admission), or for a new condition that started while "
+                "getting SNF care for that one. "
+                "Your parent must also enter the SNF &ldquo;within a short time "
                 "(generally 30 days) of leaving the hospital&rdquo;, and a doctor or "
                 "other health care provider must have decided that your parent needs "
                 "daily skilled care, given in a Medicare-certified SNF. Medicare.gov "
@@ -8518,6 +8540,9 @@ GUIDES = [
                 "rehab stay if one was already charged in the same benefit period, "
                 "for example when &ldquo;You&rsquo;re transferred to an inpatient "
                 "rehabilitation facility directly from an acute care hospital.&rdquo; "
+                "The same applies when &ldquo;You&rsquo;re admitted to an inpatient "
+                "rehabilitation facility within 60 days of being discharged from a "
+                "hospital.&rdquo; "
                 "Part B covers doctors&rsquo; services during the stay.</p>",
                 "<p><strong>Skilled nursing facility.</strong> For each benefit "
                 "period in 2026: days 1 to 20, $0 a day after the $1,736 deductible, "
