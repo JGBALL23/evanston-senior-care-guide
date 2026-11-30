@@ -8918,7 +8918,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 30 Nov (one merge, 5 minutes): #114 is cut and every check passed. It holds the publish batch #110 (five new guides: a parent who keeps falling at home, a nursing home resident going to the hospital, getting a parent evaluated for dementia, life insurance to pay for assisted living, and rehab hospital or nursing-home rehab after a hospital stay, added at 06:37Z), a new care cost calculator page #115 (Illinois medians for assisted living, nursing homes, home care and adult day over 1 to 10 years; it carries the existing tour-ask line, look at it first), updates to three live guides (#107 Medicare fast appeal from observation, #108 Evanston senior housing waitlist, #111 VA nursing home search title) and #113, a 'remind me in January' calendar link in three places (look at it first: it adds the arrival tag cal-jan). The supervising session merges it at its daily check; the publish task then puts it live.",
+  "PACKAGE 30 Nov (one merge, 5 minutes): #114 is cut and every check passed. It holds the publish batch #110 (five new guides: a parent who keeps falling at home, a nursing home resident going to the hospital, getting a parent evaluated for dementia, life insurance to pay for assisted living, and rehab hospital or nursing-home rehab after a hospital stay, added at 06:37Z), a new care cost calculator page #115 (Illinois medians for assisted living, nursing homes, home care and adult day over 1 to 10 years; it carries the existing tour-ask line, look at it first), updates to four live guides (#107 Medicare fast appeal from observation, #108 Evanston senior housing waitlist, #111 VA nursing home search title, #116 Illinois Veterans' Homes admission and cost, added in a fourth cut) and #113, a 'remind me in January' calendar link in three places (look at it first: it adds the arrival tag cal-jan). The supervising session merges it at its daily check; the publish task then puts it live.",
   "Not in today's package: the four verified Evanston pages #105 (nursing homes and rehab), #106 (who to call), #109 (respite care) and #112 (who-to-call printable). #105 and #110 both swap the same related-guide link on the nursing home rights guide, and the worker does not resolve such a clash; after #114 merges, the supervising session can merge #105's stack keeping both links. Nothing for you to do.",
   "A. One tap when you have a minute: merge pull request #104. It lets guides cite irs.gov for federal tax rules, so the worker can build the tax-deduction guide for assisted living and memory care costs (ACQ-212). It changes no page. The supervising session wrote it and is not allowed to merge its own change to a quality check, so this one needs your own merge; nothing else waits on it.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec); two optional calls to offices that publish no email address: New Trier Township social services 847-446-8202 and Village of Northbrook 847-272-5050 about its Senior Housing Resources directory.",
@@ -9632,7 +9632,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbYCr8LqoFfqd1ZK8B",
-   "utc": "2026-11-30T07:17Z",
+   "utc": "2026-11-30T07:19Z",
    "since_utc": "2026-11-30T07:03Z",
    "productive_min": 9,
    "deliverables": [
@@ -13373,15 +13373,16 @@
   "package": {
    "pr": 114,
    "branch": "claude/package-20261130",
-   "head": "ad2f5fe",
-   "cut_utc": "2026-11-30T06:38Z",
+   "head": "8c2babc",
+   "cut_utc": "2026-11-30T07:19Z",
    "contains": [
     110,
     107,
     108,
     111,
     113,
-    115
+    115,
+    116
    ],
    "batch": 110,
    "accuracy": null,
@@ -13414,7 +13415,7 @@
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "about": "The daily approval package (procedure step 7, DAILY PACKAGE). One pull request for Joseph to merge; the worker re-cuts it once a day. after_merge is changed only by a session that heard Joseph say how the site gets deployed.",
    "owner_actions": [],
-   "note": "2026-11-30T06:38Z third cut by the ESCG worker (cse_014eaiSe7Ws8vgQmthUHLCKE, ACQ-310): #110 at 4be42e8 (rehab-hospital-or-nursing-home-rehab-medicare, Corrections verified) merged into #114 with a SOURCES-LIST UNION (SRC, GUIDES, RELATED, CARDS end entries; parses, no duplicate key) -> ad2f5fe; rebuild clean (57 URLs), all suites pass (check-mobile-nav not run: websockets); #110 and #114 titles and bodies rewritten in place. | 2026-11-30T06:03Z second cut by the ESCG worker (cse_014eaiSbpGEwmv1cHqCCxptd): #115 (care cost calculator, PJ09; Corrections verified) merged into #114 with a SOURCES-LIST UNION (GUIDES, CARDS, RELATED end entries) -> fbe3cb4; rebuild clean, all suites pass (check-mobile-nav not run: websockets); title and body rewritten in place. | 2026-11-30T05:00Z cut by the ESCG worker (cse_014eaiSemuCBhs9LZMfj6169, ACQ-297) as new PR #114 from main f6ef68e (#102 merged 29 Nov 09:44Z): #110, #107 (SRC union), #108, #111, #113 (after its fix 715b0d5, ACQ-296) -> 8d89f3f. Rebuild clean, all eleven suites pass, check-mobile-nav not run (websockets). OUT: #105 stack (related-list conflict with #110), #104. | Previous: 29 Nov 05:18Z cut by the ESCG worker (cse_014eaiSfD51uwrdEz93TW2cV, ACQ-234) on a new branch from main 86b8b6a (#91 merged 28 Nov 21:16Z): #101, #97, #98, #99, #100 merged -> b6eb609; #99 conflicted with the batch in _dist only, rebuilt. Rebuild clean, all eleven suites pass, quotecheck 27/27, 22/22, 8/8, 5/5. #90 superseded (its only leftover duplicates #101). Previous: package #91 (claude/package-20261125) merged 28 Nov 21:16Z, live 21:30Z. Second cut 29 Nov 05:25Z by the same session: #103 (VA caregiver search title, 4bf86bf) merged clean -> ecd4c00; rebuild clean, all eleven suites pass; t"
+   "note": "2026-11-30T07:19Z fourth cut by the ESCG worker (cse_014eaiSbYCr8LqoFfqd1ZK8B, after ACQ-314/ACQ-316): #116 at 9c12ee1 (va-nursing-home-and-respite-care, Illinois Veterans' Homes admission and cost; contains #111; Corrections verified) merged into #114 without conflict -> 8c2babc; rebuild clean, all suites pass (check-mobile-nav not run: websockets), quotecheck 41/41; #114 title and body rewritten in place. | 2026-11-30T06:38Z third cut by the ESCG worker (cse_014eaiSe7Ws8vgQmthUHLCKE, ACQ-310): #110 at 4be42e8 (rehab-hospital-or-nursing-home-rehab-medicare, Corrections verified) merged into #114 with a SOURCES-LIST UNION (SRC, GUIDES, RELATED, CARDS end entries; parses, no duplicate key) -> ad2f5fe; rebuild clean (57 URLs), all suites pass (check-mobile-nav not run: websockets); #110 and #114 titles and bodies rewritten in place. | 2026-11-30T06:03Z second cut by the ESCG worker (cse_014eaiSbpGEwmv1cHqCCxptd): #115 (care cost calculator, PJ09; Corrections verified) merged into #114 with a SOURCES-LIST UNION (GUIDES, CARDS, RELATED end entries) -> fbe3cb4; rebuild clean, all suites pass (check-mobile-nav not run: websockets); title and body rewritten in place. | 2026-11-30T05:00Z cut by the ESCG worker (cse_014eaiSemuCBhs9LZMfj6169, ACQ-297) as new PR #114 from main f6ef68e (#102 merged 29 Nov 09:44Z): #110, #107 (SRC union), #108, #111, #113 (after its fix 715b0d5, ACQ-296) -> 8d89f3f. Rebuild clean, all eleven suites pass, check-mobile-nav not run (websockets). OUT: #105 stack (related-list conflict with #110), #104. | Previous: 29 Nov 05:18Z cut by the ESCG worker (cse_014eaiSfD51uwrdEz93TW2cV, ACQ-234) on a new branch from main 86b8b6a (#91 merged 28 Nov 21:16Z): #101, #97, #98, #99, #100 merged -> b6eb609; #99 conflicted with the batch in _dist only, rebuilt. Rebuild clean, all eleven suites pass, quotecheck 27/27, 22/22, 8/8, 5/5. #90 superseded (its only leftover duplicates #101). Previous: package #91 (claude/package-20261125) merged 28 Nov 21:16Z, live 21:30Z. Second cut 29 Nov 05:25Z by the same session: #103 (VA caregiver search title, 4bf86bf) merged clean -> ecd4c00; rebuild clean, all eleven suites pass; t"
   },
   "next_discovery": "Backlog discovery comes due 07:18Z and the live-accuracy sweep 07:28Z; ACQ-238 audit and ACQ-243 Life Plan revival at 15:00Z. PJ11 resumes 6 Dec 15:00Z to measure the first form-B post. Waiting on Joseph: decision A (#104, irs.gov host) for ACQ-212.",
   "addenda": [
