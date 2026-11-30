@@ -8242,10 +8242,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-11-29T22:28Z",
+  "utc": "2026-11-30T00:17Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: Make idle start, TOURS FIRST checked, nothing qualifies; stopped: no-worthwhile-work; resume: sweep channel-yield 30 Nov 00:20Z, new Search Console read, or 30 Nov Chicago page allowance"
+  "picked": "ACQ-292 done; angle channel-yield swept; PJ03 two steps",
+  "why": "Worked: Rogers Park 30 Nov and Evanston/Skokie 2 Dec post texts ready for the operator, 3 referrer follow-up proposals; stopped: no-worthwhile-work; resume: monitor 04:47Z and package cut 05:00Z"
  },
  "last_verified_action": "ACQ-292 done 2026-11-30T00:16Z: Three follow-up proposals written to ops/proposals/ for organizations emailed 18 Nov 2026 with no reply or decline (Gmail sent/inbox checked 30 Nov 2026; North…",
  "last_stop": {
@@ -8327,7 +8327,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "Next: sweep angle channel-yield 30 Nov 00:20Z, monitor 04:47Z, package cut 05:00Z, then the 30 Nov live-page and new-page allowance. Waiting on Joseph: merge of #104 (ACQ-212 tax-deduction guide).",
+ "next_discovery": "Next due: monitor 04:47Z and the daily package cut from 05:00Z 30 Nov (batch #110 and the open review PRs #105/#106/#108), then sweeps publish-ready, search-console, asset-gaps from 06:00Z. Gmail drafts for the 3 follow-up proposals (ACQ-292) and the 3 care-manager proposals wait for room under 2 a Chicago day. Waiting on Joseph: #104 (irs.gov source rule, ACQ-212).",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -8994,20 +8994,67 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSegxHdk2mmAwtCTgLN",
-   "utc": "2026-11-30T00:17Z",
-   "since_utc": "2026-11-30T00:12Z",
-   "productive_min": 2,
-   "deliverables": [
-    "project:PJ03 execute",
-    "email_draft:ops/proposals/followup-north-shore-senior-center.md, followup-family-service-of-glencoe.md, followup-north-…",
-    "project:PJ03 execute"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-11-29T16:47Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSegxHdk2mmAwtCTgLN",
+    "start_utc": "2026-11-30T00:12Z",
+    "end_utc": "2026-11-30T00:17Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: Rogers Park 30 Nov and Evanston/Skokie 2 Dec post texts ready for the operator, 3 referrer follow-up proposals; stopped: no-worthwhile-work; resume: monitor 04:47Z and package cut 05:00Z",
+    "done": 1,
+    "changed": 4,
+    "tasks": "ACQ-292 done; angle channel-yield swept; PJ03 two steps",
+    "next": "no",
+    "wake_minutes": 240,
+    "next_due_utc": "2026-11-30T04:47Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.8,
+    "budget_used_hours_7d": 13.8,
+    "productive_min": 2,
+    "deliverables": [
+     "project:PJ03 execute",
+     "email_draft:ops/proposals/followup-north-shore-senior-center.md, followup-family-service-of-glencoe.md, followup-north-…",
+     "project:PJ03 execute"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "channel-yield sweep: Facebook only producing channel, wrote P-RP-1130 for the 30 Nov slot (scope-corrected from calendar). PJ03: 2 Dec slot lacked usable text while #106 is open, wrote P-EVSK-1202-HOL; 5 Dec Edgewater slot is next, prepared at 48h. Referrers: 3 follow-up proposals (NSSC, Family Service of Glencoe, North Shore Village); other 18 Nov orgs: City of Evanston already has em-1128c, Northwestern auto-reply only, library address is a staff member, municipal ones in Niles/Morton Grove/Highland Park/Lake Forest left for a later batch; Gmail drafts at 2/day cap for 29 Nov Chicago. Live pages: home-health (title already names aide, changed 26 Nov), preadmission (changed 28 Nov), VA pag…",
+    "resume_when": "monitor due 04:47Z; daily package cut window 05:00Z 30 Nov; Gmail draft room from 06:00Z 30 Nov",
+    "sweep_due_left": [],
+    "sessions_24h": 16,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 2,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScEkdVoKw4vTPjYPM8",
     "start_utc": "2026-11-29T22:27Z",
@@ -12189,13 +12236,9 @@
    }
   ],
   "next": {
-   "written_utc": "2026-11-29T22:28Z",
+   "written_utc": "2026-11-30T00:17Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-11-30T00:20Z",
-     "what": "sweep angle channel-yield"
-    },
     {
      "utc": "2026-11-30T04:47Z",
      "what": "monitor"
@@ -12215,6 +12258,10 @@
     {
      "utc": "2026-11-30T06:43Z",
      "what": "planner cooldown ends"
+    },
+    {
+     "utc": "2026-11-30T06:43Z",
+     "what": "sweep angle asset-gaps"
     }
    ]
   },
