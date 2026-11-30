@@ -8767,10 +8767,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-11-30T06:38Z",
+  "utc": "2026-11-30T06:46Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-301 done, ACQ-118 waiting_on_data (ilga.gov, postponement 5), ACQ-302 done, ACQ-303 done, ACQ-304 done, ACQ-305 done (reopened), ACQ-306 done, ACQ-307 done, ACQ-308 done, ACQ-309 done, ACQ-310 done",
-  "why": "Worked: 2 referrer follow-up drafts; new rehab-hospital vs nursing-home-rehab guide built, reader-verified, in package #114 (third cut); stopped: no-worthwhile-work; resume: backlog discovery 07:18Z"
+  "picked": "PJ11 step (P-LF-1207-B ready); ACQ-311 done (DROP); ACQ-312 done",
+  "why": "Worked: form-B Facebook text for 7 Dec Lake Forest (PJ11), home-care-agency referral proposal, elder-law referrer dropped; stopped: no-worthwhile-work; resume: backlog discovery 07:18Z"
  },
  "last_verified_action": "ACQ-312 done 2026-11-30T06:46Z: Proposal written: ops/proposals/cornerstone-northbrook-caregiver-check.md. Read 30 Nov 2026: the agency's Northbrook location page (Evanston among the cities s…",
  "last_stop": {
@@ -9520,20 +9520,67 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSc5ZjdT36u7JJpZwyx",
-   "utc": "2026-11-30T06:46Z",
-   "since_utc": "2026-11-30T06:42Z",
-   "productive_min": 2,
-   "deliverables": [
-    "project:PJ11 investigate",
-    "verdict:research/evanston-referrer-list.md row: The Heartland Law Firm (ElderSmart)",
-    "email_draft:ops/proposals/cornerstone-northbrook-caregiver-check.md"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-11-30T04:29Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSc5ZjdT36u7JJpZwyx",
+    "start_utc": "2026-11-30T06:42Z",
+    "end_utc": "2026-11-30T06:46Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: form-B Facebook text for 7 Dec Lake Forest (PJ11), home-care-agency referral proposal, elder-law referrer dropped; stopped: no-worthwhile-work; resume: backlog discovery 07:18Z",
+    "done": 2,
+    "changed": 3,
+    "tasks": "PJ11 step (P-LF-1207-B ready); ACQ-311 done (DROP); ACQ-312 done",
+    "next": "no",
+    "wake_minutes": 30,
+    "next_due_utc": "2026-11-30T07:18Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.3,
+    "budget_used_hours_7d": 15.6,
+    "productive_min": 2,
+    "deliverables": [
+     "project:PJ11 investigate",
+     "verdict:research/evanston-referrer-list.md row: The Heartland Law Firm (ElderSmart)",
+     "email_draft:ops/proposals/cornerstone-northbrook-caregiver-check.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "TOURS FIRST (1) Facebook: next unprepared calendar slot Mon 7 Dec Lake Forest prepared as PJ11 form B (holiday topic); 2, 3 and 5 Dec already ready; 8 Dec Winnetka is the same network the next day, so left. (2) Referrers: Gmail drafts at 2 for Chicago 30 Nov (em-1130w, em-1130x); care-manager class at 3 proposals without reply; public bodies 11 emails no reply; elder law ElderSmart DROP (publishes its own Medicaid explainers); home care agency Cornerstone Northbrook proposal written. (3) Live pages: Search Console read of 25 Nov already recorded; preadmission, VA caregiver, VA nursing home and does-medicare pages changed in the last 14 days; medicare-home-health-care title already matches i…",
+    "resume_when": "2026-11-30T07:18Z backlog discovery, then 07:28Z sweep live-accuracy; ACQ-238 and ACQ-243 at 15:00Z; a new Make Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 21,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSe7Ws8vgQmthUHLCKE",
     "start_utc": "2026-11-30T06:12Z",
@@ -13105,7 +13152,7 @@
    }
   ],
   "next": {
-   "written_utc": "2026-11-30T06:38Z",
+   "written_utc": "2026-11-30T06:46Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -13181,7 +13228,7 @@
    "owner_actions": [],
    "note": "2026-11-30T06:38Z third cut by the ESCG worker (cse_014eaiSe7Ws8vgQmthUHLCKE, ACQ-310): #110 at 4be42e8 (rehab-hospital-or-nursing-home-rehab-medicare, Corrections verified) merged into #114 with a SOURCES-LIST UNION (SRC, GUIDES, RELATED, CARDS end entries; parses, no duplicate key) -> ad2f5fe; rebuild clean (57 URLs), all suites pass (check-mobile-nav not run: websockets); #110 and #114 titles and bodies rewritten in place. | 2026-11-30T06:03Z second cut by the ESCG worker (cse_014eaiSbpGEwmv1cHqCCxptd): #115 (care cost calculator, PJ09; Corrections verified) merged into #114 with a SOURCES-LIST UNION (GUIDES, CARDS, RELATED end entries) -> fbe3cb4; rebuild clean, all suites pass (check-mobile-nav not run: websockets); title and body rewritten in place. | 2026-11-30T05:00Z cut by the ESCG worker (cse_014eaiSemuCBhs9LZMfj6169, ACQ-297) as new PR #114 from main f6ef68e (#102 merged 29 Nov 09:44Z): #110, #107 (SRC union), #108, #111, #113 (after its fix 715b0d5, ACQ-296) -> 8d89f3f. Rebuild clean, all eleven suites pass, check-mobile-nav not run (websockets). OUT: #105 stack (related-list conflict with #110), #104. | Previous: 29 Nov 05:18Z cut by the ESCG worker (cse_014eaiSfD51uwrdEz93TW2cV, ACQ-234) on a new branch from main 86b8b6a (#91 merged 28 Nov 21:16Z): #101, #97, #98, #99, #100 merged -> b6eb609; #99 conflicted with the batch in _dist only, rebuilt. Rebuild clean, all eleven suites pass, quotecheck 27/27, 22/22, 8/8, 5/5. #90 superseded (its only leftover duplicates #101). Previous: package #91 (claude/package-20261125) merged 28 Nov 21:16Z, live 21:30Z. Second cut 29 Nov 05:25Z by the same session: #103 (VA caregiver search title, 4bf86bf) merged clean -> ecd4c00; rebuild clean, all eleven suites pass; t"
   },
-  "next_discovery": "Next: 06:43Z planner cooldown and asset-gaps sweep, 06:45Z ACQ-118, 07:18Z backlog discovery; PJ11 form-B text 1 Dec 06:00Z; PJ09 calculator post after #115 is live. Waiting on the supervisor: package #114 (now with #115) and the #105 stack; on Joseph: #104.",
+  "next_discovery": "Backlog discovery comes due 07:18Z and the live-accuracy sweep 07:28Z; ACQ-238 audit and ACQ-243 Life Plan revival at 15:00Z. PJ11 resumes 6 Dec 15:00Z to measure the first form-B post. Waiting on Joseph: decision A (#104, irs.gov host) for ACQ-212.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
