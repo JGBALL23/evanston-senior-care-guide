@@ -8288,10 +8288,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-11-30T00:37Z",
+  "utc": "2026-11-30T00:42Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-293 done, ACQ-294 done; projects PJ08 step 1 (PR #112), PJ09 step 1 (drafts 8f8dac6)",
-  "why": "Worked: PJ08 who-to-call printable built and reader-verified (PR #112, includes #106); PJ09 calculator spec on drafts; stopped: no-worthwhile-work; resume: 06:00Z page slots"
+  "picked": "-",
+  "why": "Worked: Make idle start 4 min after the last close, TOURS FIRST rechecked, nothing qualifies; stopped: no-worthwhile-work; resume: monitor 04:47Z, package cut 05:00Z"
  },
  "last_verified_action": "ACQ-294 done 2026-11-30T00:37Z: Fresh-context reader checked a668f23 on PR #112: the three re-attributed rows (Senior Services, APS, Ombudsman) now cite pages that carry their wording, same s…",
  "last_stop": {
@@ -9040,14 +9040,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeBBsZGe79wfjXXnFB",
-   "utc": "2026-11-30T00:42Z",
-   "since_utc": "2026-11-30T00:42Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-11-29T16:47Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeBBsZGe79wfjXXnFB",
+    "start_utc": "2026-11-30T00:42Z",
+    "end_utc": "2026-11-30T00:42Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: Make idle start 4 min after the last close, TOURS FIRST rechecked, nothing qualifies; stopped: no-worthwhile-work; resume: monitor 04:47Z, package cut 05:00Z",
+    "done": 0,
+    "changed": 0,
+    "tasks": "-",
+    "next": "no",
+    "wake_minutes": 215,
+    "next_due_utc": "2026-11-30T04:47Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.0,
+    "budget_used_hours_7d": 13.9,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Make idle start at 00:41Z, 4 minutes after cse_014eaiSbwnAhTex9F4wbvQ1d closed with the same finding; nothing changed in between. TOURS FIRST: (1) Facebook: 4 checked post texts ready for the operator's next slots (P-RP-1130 30 Nov, P-EV-WTC or P-EVSK-1202-HOL 2 Dec, P-1203-OEP 3 Dec); a fifth would be filler. (2) Referrers: 5 email drafts ready; 3 follow-up proposals for the 18 Nov orgs written 30 Nov 00:16Z; Gmail drafts at 2 for Chicago 29 Nov (em-1129a, em-1129b); the who-to-call follow-ups wait for #112 to go live. (3) Live pages: 3 changed on Chicago 29 Nov (#107, #108, #111), the limit. (4) New pages: Chicago 29 Nov already over its 2. GSC read of 25 Nov (fire payload) already in the…",
+    "resume_when": "2026-11-30T04:47Z monitor; 05:00Z package cut (#110, #112 and the open review PRs); 06:00Z the new Chicago day frees Gmail-draft, live-page and new-page slots (PJ08 step 2, PJ09 build)",
+    "sweep_due_left": [],
+    "sessions_24h": 18,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbwnAhTex9F4wbvQ1d",
     "start_utc": "2026-11-30T00:27Z",
@@ -12338,7 +12387,7 @@
    }
   ],
   "next": {
-   "written_utc": "2026-11-30T00:37Z",
+   "written_utc": "2026-11-30T00:42Z",
    "eligible_now": 0,
    "next_due": [
     {
