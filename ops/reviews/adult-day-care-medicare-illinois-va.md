@@ -83,3 +83,5 @@ A3 (finding a CCP adult day provider). The CACFP list counts only centres that t
 Quotations checked: 18. Claims scope-checked: 33. Scope defects: 3. Corrections required: 4.
 Verdict: publish-ready after corrections
 Reader: agent in cse_014eaiSciitfu9nkMZwFCn42
+
+Corrections applied: drafts 19be138, 2026-11-30, cse_014eaiSciitfu9nkMZwFCn42 (C1-C4, A2, A3; A1 not applied: only source read is a 2018 CMS release about 2019 plans).
