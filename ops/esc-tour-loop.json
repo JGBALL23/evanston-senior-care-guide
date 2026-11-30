@@ -8732,6 +8732,36 @@
    },
    "done_utc": "2026-11-30T06:45Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-312",
+   "task": "Prepare one referral proposal (ops/proposals/, for the outreach operator) for the first home care agency on the referrer list with a published general email: Cornerstone Caregiving - Northbrook (serves Evanston; keeps a Resources/blog section for families); offer the live guide on checking a directly hired caregiver in Illinois. Duplicate checks first; Gmail draft only on a later day within the 2-a-day limit.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "plan",
+   "key": "partnerships:proposal-cornerstone-northbrook-caregiver-check",
+   "priority": 2,
+   "evidence": "research/evanston-referrer-list.md on drafts (29 Nov 2026): home care agencies are a class with 0 proposals; agency location page read 30 Nov 2026 lists Evanston among the cities served and links a Resources section; live guide /guides/illinois-home-caregiver-background-check/ (Search Console 3 impressions, Make read 25 Nov). TOURS FIRST order (2): a new referrer.",
+   "expected_tour_acquisition_value": "A home care agency serving Evanston talks to families before a move; a listing on its resources page puts a sourced guide with the disclosed tour route in front of them.",
+   "impact": 2,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "ops/proposals/cornerstone-northbrook-caregiver-check.md with the page read today, the duplicate checks, the class note and an under-150-word text with the standard disclosure; growth.json log line",
+   "score": 4.0,
+   "status": "done",
+   "found_utc": "2026-11-30T06:46Z",
+   "result": "Proposal written: ops/proposals/cornerstone-northbrook-caregiver-check.md. Read 30 Nov 2026: the agency's Northbrook location page (Evanston among the cities served; a Resources section with blog articles; a published general email, kept in the operator's records). Duplicate checks: Gmail in:anywhere for the domain none; domain hash not in state.json, growth.json or the loop file. Offered guide /guides/illinois-home-caregiver-background-check/ (returned 200 with ?ref=em-1201c); its short answer, quoting the Illinois Department on Aging, favours an agency's checks, so it suits an agency's resources without competing with it. Email text about 105 words with the standard disclosure. First proposal in the home-care-agency class. No Gmail draft today (two already made this Chicago day); the operator or a later session makes it on or after 1 Dec.",
+   "sources": [
+    "https://cornerstonecaregiving.com/locations/northbrook-il/ (read 30 Nov 2026)",
+    "https://evanstonseniorcareguide.com/guides/illinois-home-caregiver-background-check/ (read 30 Nov 2026)"
+   ],
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/cornerstone-northbrook-caregiver-check.md"
+   },
+   "done_utc": "2026-11-30T06:46Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -8742,7 +8772,7 @@
   "picked": "ACQ-301 done, ACQ-118 waiting_on_data (ilga.gov, postponement 5), ACQ-302 done, ACQ-303 done, ACQ-304 done, ACQ-305 done (reopened), ACQ-306 done, ACQ-307 done, ACQ-308 done, ACQ-309 done, ACQ-310 done",
   "why": "Worked: 2 referrer follow-up drafts; new rehab-hospital vs nursing-home-rehab guide built, reader-verified, in package #114 (third cut); stopped: no-worthwhile-work; resume: backlog discovery 07:18Z"
  },
- "last_verified_action": "ACQ-311 done 2026-11-30T06:45Z: DROP, no proposal written. Read 30 Nov 2026: eldersmart.net/medicaid-planning-attorney-illinois/ (The Heartland Law Firm's educational site). Its own navigatio…",
+ "last_verified_action": "ACQ-312 done 2026-11-30T06:46Z: Proposal written: ops/proposals/cornerstone-northbrook-caregiver-check.md. Read 30 Nov 2026: the agency's Northbrook location page (Evanston among the cities s…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -9491,12 +9521,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc5ZjdT36u7JJpZwyx",
-   "utc": "2026-11-30T06:45Z",
+   "utc": "2026-11-30T06:46Z",
    "since_utc": "2026-11-30T06:42Z",
    "productive_min": 2,
    "deliverables": [
     "project:PJ11 investigate",
-    "verdict:research/evanston-referrer-list.md row: The Heartland Law Firm (ElderSmart)"
+    "verdict:research/evanston-referrer-list.md row: The Heartland Law Firm (ElderSmart)",
+    "email_draft:ops/proposals/cornerstone-northbrook-caregiver-check.md"
    ]
   },
   "monitor": {
