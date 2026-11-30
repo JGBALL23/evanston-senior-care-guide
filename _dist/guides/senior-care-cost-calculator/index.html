@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Senior Care Cost Calculator for Illinois Families | Evanston Senior Care Guide</title>
+<meta name="description" content="Estimate what assisted living, a nursing home, home care or adult day care could cost over 1 to 10 years, from Illinois 2025 survey medians." />
+<meta name="theme-color" content="#001e44" />
+<link rel="canonical" href="https://evanstonseniorcareguide.com/guides/senior-care-cost-calculator/" />
+<meta property="og:title" content="Senior Care Cost Calculator for Illinois Families" />
+<meta property="og:description" content="Estimate what assisted living, a nursing home, home care or adult day care could cost over 1 to 10 years, from Illinois 2025 survey medians." />
+<meta property="og:type" content="article" />
+<meta property="og:url" content="https://evanstonseniorcareguide.com/guides/senior-care-cost-calculator/" />
+<meta property="og:site_name" content="Evanston Senior Care Guide" />
+<meta property="og:image" content="https://evanstonseniorcareguide.com/og-card.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<link rel="icon" href="/favicon.ico" sizes="any" />
+<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="/favicon-180.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,300&family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="/styles.css" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": "Senior Care Cost Calculator for Illinois Families",
+  "description": "Estimate what assisted living, a nursing home, home care or adult day care could cost over 1 to 10 years, from Illinois 2025 survey medians.",
+  "url": "https://evanstonseniorcareguide.com/guides/senior-care-cost-calculator/",
+  "inLanguage": "en-US",
+  "isAccessibleForFree": true,
+  "dateModified": "2026-11-30",
+  "author": {
+    "@type": "Person",
+    "name": "Joseph Gonzales",
+    "description": "Independent developer of the Evanston Senior Care Guide. Employed at Westminster Place; the guide is not an official Westminster Place website and receives no referral fees."
+  },
+  "publisher": { "@type": "Person", "name": "Joseph Gonzales" },
+  "about": { "@type": "Thing", "name": "Senior care in Evanston, Illinois" },
+  "publishingPrinciples": "https://evanstonseniorcareguide.com/sourcing/"
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to main content</a>
+
+<nav class="nav" aria-label="Primary">
+  <div class="wrap nav__inner">
+    <a class="brand" href="/" aria-label="Evanston Senior Care Guide, home">
+      <span class="brand__mark" aria-hidden="true">
+        <img class="brand__logo" src="/favicon-180.png" width="34" height="34"
+             alt="" decoding="async" />
+      </span>
+      <span class="brand__text">
+        <span class="brand__name">Evanston Senior Care</span>
+        <span class="brand__sub">Evanston, Illinois</span>
+      </span>
+    </a>
+    <div class="nav__links">
+      <a href="/guides/">Care Guides</a>
+      <a href="/#paying-nav">Paying for care</a>
+      <button class="nav__toggle" id="navToggle" type="button"
+              aria-expanded="false" aria-controls="navMenu">
+        <span class="nav__toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
+        Menu
+      </button>
+      <a class="nav__cta" href="/#assessment"><span class="nav__cta-long">Start assessment</span><span class="nav__cta-short">Start</span></a>
+    </div>
+  </div>
+  <div class="nav__menu" id="navMenu" hidden>
+    <div class="wrap">
+      <a href="/">Home</a>
+      <a href="/guides/">Care Guides</a>
+      <a href="/#paying-nav">Paying for care</a>
+      <a href="/#assessment">Start assessment</a>
+    </div>
+  </div>
+</nav>
+
+<main class="band" id="main">
+  <div class="wrap narrow">
+<p class="eyebrow"><a href="/guides/">Care Guides</a></p>
+<h1 class="h2">Senior care cost calculator: what care could cost your family in Illinois</h1>
+<div class="res__why">
+<p class="res__why-label">Short answer</p>
+<p>At the Illinois medians in CareScout&rsquo;s 2025 Cost of Care Survey, a year of assisted living costs <strong>$74,628</strong>, a semi-private nursing home room <strong>$99,645</strong>, a private room <strong>$110,595</strong>, a non-medical caregiver at home for 44 hours a week <strong>$82,368</strong> and adult day health care five days a week <strong>$23,725</strong>. The calculator below multiplies the one you choose by the number of years and the yearly increase you assume. These are statewide medians, not Evanston prices and not any community&rsquo;s quote: for assisted living, of the private pay rates the survey collected; for adult day care, of private pay or community subsidy rates, not government-subsidized rates; for nursing homes and care at home, the survey&rsquo;s methodology does not say which payer&rsquo;s rates it collected.</p>
+</div>
+<section class="res__block">
+<h2 class="res__h">Work out an estimate</h2>
+<p>Choose the kind of care, the number of years and, if you want one, a yearly increase. For care at home you can change the hours a week, and for adult day care the days a week. Nothing you enter is stored, sent or counted: the arithmetic happens in your browser.</p>
+<div id="costCalc" hidden><label class="plan__field plan__field--full"><span class="plan__label">Kind of care</span><select id="calcKind"><option value="al" data-annual="74628" data-basis="Illinois statewide median of private pay rates for assisted living ($6,219 a month, private one-bedroom). CareScout 2025 Cost of Care Survey, rates collected July to November 2025. Not an Evanston figure; ask each provider for a written quote.">Assisted living</option><option value="nhs" data-annual="99645" data-basis="Illinois statewide median for a semi-private nursing home room ($8,304 a month; the survey’s yearly figure is the daily rate times 365). CareScout 2025 Cost of Care Survey, rates collected July to November 2025. Not an Evanston figure; ask each provider for a written quote.">Nursing home, semi-private room</option><option value="nhp" data-annual="110595" data-basis="Illinois statewide median for a private nursing home room ($9,216 a month; the survey’s yearly figure is the daily rate times 365). CareScout 2025 Cost of Care Survey, rates collected July to November 2025. Not an Evanston figure; ask each provider for a written quote.">Nursing home, private room</option><option value="home" data-annual="82368" data-basis="Illinois statewide median for a non-medical caregiver at home ($36 an hour; the survey’s yearly figure is based on 44 hours a week for 52 weeks). CareScout 2025 Cost of Care Survey, rates collected July to November 2025. Not an Evanston figure; ask each provider for a written quote.">A caregiver at home (non-medical)</option><option value="day" data-annual="23725" data-basis="Illinois statewide median for adult day health care, private pay or community subsidy rates, not government-subsidized rates ($91 a day; the survey’s yearly figure is based on 5 days a week for 52 weeks). CareScout 2025 Cost of Care Survey, rates collected July to November 2025. Not an Evanston figure; ask each provider for a written quote.">Adult day health care</option></select></label><label class="plan__field plan__field--full"><span class="plan__label">Number of years (1 to 10)</span><input id="calcYears" type="number" inputmode="numeric" min="1" max="10" step="1" value="3"></label><div id="calcHoursWrap" hidden><label class="plan__field plan__field--full"><span class="plan__label">Hours of help a week</span><input id="calcHours" type="number" inputmode="numeric" min="1" max="168" step="1" value="44"></label></div><div id="calcDaysWrap" hidden><label class="plan__field plan__field--full"><span class="plan__label">Days a week</span><input id="calcDays" type="number" inputmode="numeric" min="1" max="7" step="1" value="5"></label></div><label class="plan__field plan__field--full"><span class="plan__label">Your own yearly increase, in percent (your assumption)</span><input id="calcRise" type="number" inputmode="decimal" min="0" max="15" step="0.5" value="0"></label><p class="narrow-p" id="calcOut" aria-live="polite"></p></div>
+<p>The Illinois figures the calculator uses, from CareScout&rsquo;s 2025 Cost of Care Survey:</p>
+<ul class="res__list"><li><strong>Assisted living:</strong> $74,628 a year; over three years with no increase, $223,884.</li><li><strong>Nursing home, semi-private room:</strong> $99,645 a year; over three years with no increase, $298,935.</li><li><strong>Nursing home, private room:</strong> $110,595 a year; over three years with no increase, $331,785.</li><li><strong>A caregiver at home (non-medical):</strong> $82,368 a year; over three years with no increase, $247,104.</li><li><strong>Adult day health care:</strong> $23,725 a year; over three years with no increase, $71,175.</li></ul>
+</section>
+<aside class="bridge">
+<p class="bridge__p">An estimate is only as good as the kind of care it prices, and working out which kind your parent needs is the one thing this calculator cannot do.</p>
+<p class="bridge__go"><a href="/#assessment">Try the free six-question assessment</a> &mdash; about two minutes, no name, no email and no phone number, and your answers never leave your device. It is educational guidance, not a diagnosis.</p>
+</aside>
+<section class="res__block">
+<h2 class="res__h">What these figures are, and what they are not</h2>
+<p>CareScout collected the prices from July through November 2025 and publishes a median for each state and kind of care. A median is the middle of the range: half the prices it collected in Illinois were higher and half lower. The figures above are the Illinois rows of its state tables, so they are statewide, not Evanston prices.</p>
+<p>Each yearly figure has its own basis, printed under the survey&rsquo;s tables and in its methodology. Assisted living is the monthly private pay rate as reported for a private, one-bedroom unit, times 12 months; where a community gave a range of rates, the survey used the average of its high and low. The nursing home figures are based on the daily rates for a semi-private and a private room, times 365. The home care figure is $36 an hour for a non-medical caregiver, based on 44 hours a week for 52 weeks; when you change the hours, the calculator scales it to your hours. The adult day figure is based on 5 days a week for 52 weeks, at $91 a day as reported; when you change the days, the calculator scales the yearly figure to your days. The adult day figure covers private pay rates or, where they apply, community subsidy rates; the survey does not capture government subsidy rates.</p>
+<p>The calculator adds no yearly increase of its own. If you enter one, it is your assumption, applied once a year from the second year on. The <a href="/guides/assisted-living-cost-illinois/">guide to what assisted living costs in Illinois</a> explains what the assisted living median includes and the charges that appear after a move, and the <a href="/guides/home-care-or-assisted-living-illinois/">guide to home care or assisted living</a> sets the in-home and assisted living figures side by side.</p>
+</section>
+<section class="res__block">
+<h2 class="res__h">Before you compare a quote with these figures</h2>
+<p>Ask each provider for its current rates in writing, and for what the monthly rate covers. A care level or an extra service billed on top of the base rate changes the comparison. Ask what the rate rose by in each of the last three years, and use that, not a guess, as the yearly increase above.</p>
+<p>For care at home, set the hours to the help your parent actually needs. The survey&rsquo;s figure prices a caregiver&rsquo;s hours; the costs of keeping a home running are not in it.</p>
+<p class="dl-cta"><a class="dl-link" href="/downloads/senior-living-tour-checklist.pdf" download="Senior-Living-Tour-Checklist.pdf"><svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>Download Free Tour Checklist</a><span class="dl-cta__note">A one-page PDF to print and take on every tour. No email or sign-up.</span></p><p class="narrow-p tour-ask">Visiting Westminster Place in Evanston, where I work? <a href="/?tour=form#plan-visit">Ask about a tour here</a>.</p>
+</section>
+<section class="res__block">
+<h2 class="res__h">Who might pay part of it</h2>
+<p>This page prices care; it does not say who pays. These guides do: <a href="/guides/does-medicare-pay-for-senior-care/">does Medicare pay for assisted living or nursing home care?</a>, <a href="/guides/illinois-medicaid-long-term-care/">how Illinois Medicaid pays for long-term care</a> and <a href="/guides/long-term-care-insurance-assisted-living-illinois/">whether long-term care insurance will pay for assisted living</a>.</p>
+<p>If you are still working out what kind of care your parent needs, the free <a href="/">six-question assessment</a> on this site walks through that question. It asks for no name, no email and no phone number, and your answers never leave your device.</p>
+</section>
+<section class="res__block">
+<h2 class="res__h">Sources</h2>
+<ul class="res__list"><li><a href="https://assets.carescout.com/x/5c90319b6a/298701.pdf" rel="noopener" target="_blank">CareScout 2025 Cost of Care Survey, published 2026</a></li><li><a href="https://assets.carescout.com/x/e3933bfcf1/131168.pdf" rel="noopener" target="_blank">CareScout 2025 Cost of Care Survey — Methodology</a></li></ul>
+<p class="visit__fine">Every figure on this page was read from the source listed above on 30 November 2026. Figures change; the review date tells you how fresh this page is.</p>
+<p class="visit__fine"><a href="/sourcing/">How these guides are sourced and checked</a></p>
+</section>
+<section class="res__block related">
+<h2 class="res__h">Related guides</h2>
+<ul class="res__list related__list"><li><a href="/guides/assisted-living-cost-illinois/">What assisted living actually costs in Illinois</a><span class="related__why">The statewide median, what it does and does not include, and the four charges that appear after you move in.</span></li><li><a href="/guides/home-care-or-assisted-living-illinois/">Home care or assisted living in Illinois?</a><span class="related__why">Illinois medians for in-home care, adult day and assisted living, and what Medicare, the Community Care Program and Supportive Living pay for.</span></li><li><a href="/guides/illinois-supportive-living-program/">Illinois Supportive Living Program, explained</a><span class="related__why">How Illinois Medicaid pays for assisted-living-style care, and the two separate charges a resident should expect.</span></li></ul>
+</section>
+<section class="res__block plan plan--primary">
+<h2 class="res__h plan__h">Not sure which level of care applies?</h2>
+<p class="plan__lead">Six questions, about two minutes. It asks for no name, no email and no phone number, and your answers never leave your device.</p>
+<p><a class="btn btn--primary" href="/#assessment">Take the free assessment</a></p>
+</section>
+<p class="visit__fine">Last reviewed 30 November 2026.</p>
+  </div>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <p class="foot__name">Evanston Senior Care Guide</p>
+    <p>Independently developed by an employee of Westminster Place. This is not
+      an official Westminster Place website. I receive no referral fees from
+      Westminster Place. Nothing is passed to them unless you tick the
+      permission box on the tour form.</p>
+    <p class="foot__fine">These guides are educational and are not medical,
+      legal or financial advice. Confirm anything that matters with the agency,
+      plan or provider directly. <a class="foot__link" href="/privacy.html">Privacy
+      notice</a></p>
+  </div>
+</footer>
+
+<script src="/nav.js"></script>
+<script src="/calc.js"></script>
+</body>
+</html>
