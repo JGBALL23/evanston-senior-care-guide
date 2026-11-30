@@ -9738,7 +9738,7 @@
    "holder": "cse_014eaiSe5wNUBxHLWf7WibG9",
    "utc": "2026-11-30T09:19Z",
    "since_utc": "2026-11-30T09:12Z",
-   "productive_min": 4,
+   "productive_min": 5,
    "deliverables": [
     "pr:#118"
    ]
@@ -13797,9 +13797,9 @@
      114
     ],
     "owner_open": 1,
-    "cooldown_until_utc": "2026-11-30T09:48Z",
-    "last_planned_utc": "2026-11-29T21:48Z",
-    "last_plan_result": "Read 29 Nov 2026 after ACQ-290: all 4 drafts pages not on main are now in publish batch #110 (cead112); no other packet waits for porting. Nothing to add.",
+    "cooldown_until_utc": "2026-11-30T21:19Z",
+    "last_planned_utc": "2026-11-30T09:19Z",
+    "last_plan_result": "Read 30 Nov 2026: drafts f8cab78 vs main; the 5 drafts-only guide pages (dementia-evaluation-parent-illinois, illinois-nursing-home-bed-hold-hospitalization, life-insurance-pay-for-assisted-living-illinois, parent-keeps-falling-at-home-illinois, rehab-hospital-or-nursing-home-rehab-medicare) are al…",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request"
    },
@@ -14036,6 +14036,7 @@
    }
   ],
   "log": [
+   "2026-11-30T09:19Z publish +0: Read 30 Nov 2026: drafts f8cab78 vs main; the 5 drafts-only guide pages (dementia-evaluation-parent-illinois, illinois-nursing-home-bed-hold-hospitalization, l…",
    "2026-11-30T06:38Z build +0: Second pass of 30 Nov 2026, same evidence as the 06:16Z pass (which added ACQ-302, now built, verified and in package #114). The Chicago day's new-page budget …",
    "2026-11-30T06:38Z conversion +0: Read 30 Nov 2026: outcomes --days 28 (34 genuine visitors, 22 from Facebook; 2 checklist opens, 1 assessment start, 1 tour-form view, 0 inquiries) and the conv…",
    "2026-11-30T06:16Z build +1: Read 30 Nov 2026: guide slugs on drafts (51) and main, DEMAND.md Open (1 worker topic, ACQ-118, blocked on ilga.gov) and Done; live titles and descriptions of …",
@@ -14074,8 +14075,7 @@
    "2026-11-26T06:34Z technical +0: 26 Nov 06:3xZ crawl: all 36 sitemap URLs 200 under 3 s; robots.txt 200; 202 distinct hrefs, every internal path 200; outbound links 200 except truleeevanston.c…",
    "2026-11-26T06:33Z demand +0: 26 Nov: Make's Search Console read of 25 Nov (73 queries, 3+ impressions): every query maps to a live guide (Medicare/assisted-living cluster -> does-medicare-…",
    "2026-11-26T01:35Z build +0: Second build pass 26 Nov: DEMAND Open holds one topic (ACQ-118, waiting on ilga.gov); Search Console read 25 Nov has no uncovered query; no new public-question…",
-   "2026-11-26T01:19Z build +2: Evidence: DEMAND.md Open on drafts (2 worker-added topics from 24 Nov, open >30h, not written by the 6 AM routine), Search Console read 25 Nov (Medicare/assist…",
-   "2026-11-26T00:59Z publish +0: All 8 drafts not on main are in publish batch #90 (LTC insurance ported this session as d00713b); no packet-qualified page outside a batch."
+   "2026-11-26T01:19Z build +2: Evidence: DEMAND.md Open on drafts (2 worker-added topics from 24 Nov, open >30h, not written by the 6 AM routine), Search Console read 25 Nov (Medicare/assist…"
   ],
   "budget_hours_per_day": 0,
   "budget_hours_per_week": 0,
@@ -14120,9 +14120,9 @@
     "evidence": "git diff of main...drafts for new guide slugs; each draft's own cited sources, fetched and read now.",
     "output": "One review task per page (key review:<slug>), worked under the review rules of procedure step 7: quotation checker, wording, the scope rule, figures, links, advice; packet at ops/reviews/<slug>.md with its table, counts line and verdict. Never a page this session built. Deliverable type review_packet.",
     "why": "A draft only helps families once Joseph publishes it; a verified packet turns that into a few-minute decision.",
-    "last_checked_utc": "2026-11-29T21:48Z",
-    "next_check_utc": "2026-11-30T09:48Z",
-    "last_result": "drafts f252d9e vs main f6ef68e (29 Nov 2026): 51 vs 47 guide slugs; the 4 drafts-only pages (dementia-evaluation-parent-illinois, illinois-nursing-home-bed-hold-hospitalization, life-insurance-pay-for-assisted-living-illinois, parent-keeps-falling-at-home-illinois) all have packets with counts line…",
+    "last_checked_utc": "2026-11-30T09:19Z",
+    "next_check_utc": "2026-11-30T21:19Z",
+    "last_result": "drafts f8cab78 vs main (30 Nov 2026): 5 drafts-only guide slugs, each with a packet in ops/reviews/ carrying its counts line, all ported to batch #110; no draft without a packet. Nothing to add.",
     "last_added": 0
    },
    {
@@ -14277,6 +14277,7 @@
    }
   ],
   "sweep_log": [
+   "2026-11-30T09:19Z draft-review +0: drafts f8cab78 vs main (30 Nov 2026): 5 drafts-only guide slugs, each with a packet in ops/reviews/ carrying its counts line, all ported to batch #110; no draf…",
    "2026-11-30T07:00Z live-accuracy +0: Ran ops/quotecheck.py --all on a clone of main (f6ef68e) on 30 Nov 2026: 47 live guides; every quotation FOUND (0 NEAR MATCH, 0 NOT FOUND among quotations; the…",
    "2026-11-30T06:16Z asset-gaps +0: Same evidence and session as the build plan pass of 30 Nov 2026 (see plan-done build): it added ACQ-302 (rehab hospital or nursing-home rehab comparison); no o…",
    "2026-11-30T06:03Z search-console +0: 30 Nov: no Search Console read newer than 2026-11-25T20:35Z (this session's Make payload repeats it, already in scoreboard; state.json read unchanged). Its can…",
@@ -14335,8 +14336,7 @@
    "2026-11-25T00:49Z publish-ready +0: Read all 7 packets after this session's re-review. Qualify now: illinois-medicaid-pending-nursing-home, illinois-parent-refuses-to-move-guardianship, illinois-…",
    "2026-11-24T18:37Z draft-review +2: 2 drafts on drafts not on main without a packet: illinois-medicaid-pending-nursing-home (drafts 4b5dca4) and illinois-parent-refuses-to-move-guardianship (cf6a…",
    "2026-11-24T18:37Z asset-gaps +0: Guide index on main+drafts (39 slugs), DEMAND Open (2, the drafts routine's) and Done read 24 Nov 18:3xZ. Memory care is the one uncovered decision-stage need …",
-   "2026-11-24T18:26Z search-console +0: Newest Search Console read in state.json is still 2026-11-18T16:33Z (16 Nov: 38 impressions, 0 clicks, avg pos 47.4), already the newest scoreboard row; no new…",
-   "2026-11-24T06:37Z draft-review +1: 1 draft on drafts not on main without a packet (medicare-fast-appeal-hospital-rehab-discharge); packet written (31/31 quotes, 1 correction, publish-ready after…"
+   "2026-11-24T18:26Z search-console +0: Newest Search Console read in state.json is still 2026-11-18T16:33Z (16 Nov: 38 impressions, 0 clicks, avg pos 47.4), already the newest scoreboard row; no new…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
