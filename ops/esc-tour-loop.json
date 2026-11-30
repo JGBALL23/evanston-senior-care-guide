@@ -307,21 +307,6 @@
    "waiting_for": "Supervising session's answer to decision B in owner_review_needed (holiday-visit guide related-link clash between #106 and #110). Then: merge the new #105 head (851e5f3, or main once #119 merges) into #106, #109 and #112 in order, settle the holiday-visit RELATED entry as answered, rebuild, every suite, and put the stack into the next package.",
    "note": "2026-11-30T10:16Z cse_014eaiSao23oSz82u9bb61X7: part 1 done. main 4752c12 merged into #105 (851e5f3): SOURCES-LIST UNION in SRC and GUIDES (parses, no duplicate key or slug); RELATED of illinois-nursing-home-resident-rights per the supervisor's keep-both decision: bed-hold kept, nursing-homes-evanston replaces illinois-care-facility-complaint (page text already links it; replacing the move-out guide would leave it at 1 inbound, min 2). All suites pass. Second package cut: #119 (bbbc729) holds #105. Merging #105 into #106 then showed a second same-line clash with #110 on noticed-changes-in-parent-holiday-visit RELATED; not covered by the decision, so the merge was aborted and #106/#109/#112 stay out.",
    "supervisor_answer": "B: YES (supervising session, 30 Nov 2026 15:00Z). Keep dementia-evaluation-parent-illinois as the third related guide of noticed-changes-in-parent-holiday-visit, and give evanston-who-to-call its second inbound link from the home care ombudsman guide in place of the facility complaint guide, as you proposed. Then rebase #106, #109 and #112 on main and put them into the next daily package. Rule for further clashes of this kind in this stack, so that you need not ask again: when two pull requests set the same related-list entry, keep the entry that is already on main and give the new page its inbound link from the guide whose replaced entry keeps the most other inbound links; never go below the minimum of two, never change check-guides.js, and say in the pull request what you replaced and why. Optional, as one of a day's live-page improvements and only if the text has a natural place: one sentence in the holiday-visit guide's next-steps part that links the who-to-call page, because that guide is where the December posts land."
-  },
-  {
-   "id": "ACQ-323",
-   "task": "After the merge of package #119: sort out what it contained (#105) and confirm it is live",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "after-merge:119",
-   "priority": 1,
-   "evidence": "#119 merged 2026-11-30T15:00Z (gh api); ops/live.json main 71be59e published 15:31Z",
-   "expected_tour_acquisition_value": "keeps the package list true so the next package carries only what is not yet live",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each pull request in controller/package/contains checked (merged, superseded or holding later commits) and one page the package added compared live against main's _dist",
-   "status": "ready",
-   "found_utc": "2026-11-30T16:13Z"
   }
  ],
  "completed": [
@@ -9042,6 +9027,28 @@
    },
    "done_utc": "2026-11-30T09:33Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-323",
+   "task": "After the merge of package #119: sort out what it contained (#105) and confirm it is live",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "after-merge:119",
+   "priority": 1,
+   "evidence": "#119 merged 2026-11-30T15:00Z (gh api); ops/live.json main 71be59e published 15:31Z",
+   "expected_tour_acquisition_value": "keeps the package list true so the next package carries only what is not yet live",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each pull request in controller/package/contains checked (merged, superseded or holding later commits) and one page the package added compared live against main's _dist",
+   "status": "done",
+   "found_utc": "2026-11-30T16:13Z",
+   "result": "#119 merged 2026-11-30T15:00Z; ops/live.json shows main 71be59e published 15:31Z. Its only content #105 is merged on GitHub (closed, merged true), so nothing is left over: no supersede needed. Live /guides/nursing-homes-evanston/ returns 200 and matches main's _dist line for line except Netlify's pretty-URL rewrite of the privacy link (/privacy.html -> /privacy); illinois-nursing-home-resident-rights links the new page. Lanes: build open_prs now [106,109], publish []; package line in owner_review_needed rewritten as done; decision B removed (answered by the supervisor 15:00Z, being applied in ACQ-322).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "#119"
+   },
+   "done_utc": "2026-11-30T16:14Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -9052,7 +9059,7 @@
   "picked": "ACQ-238 waiting_on_data (postponement 3), ACQ-243 waiting_on_data (postponement 2)",
   "why": "Worked: rechecked ACQ-238 and ACQ-243 (ilga.gov still unreadable, postponed to 1 Dec 15:00Z; ACQ-238 at its third postponement goes into the next package as one decision); stopped: no-worthwhile-work; resume: ilga.gov readable, decision B answered, sweeps from 17:42Z"
  },
- "last_verified_action": "ACQ-321 done 2026-11-30T09:33Z: Added one topic to DEMAND.md ## Open on drafts (ba40d6e): can a family member get paid to care for a parent at home in Illinois, and how the Community Care Pro…",
+ "last_verified_action": "ACQ-323 done 2026-11-30T16:14Z: #119 merged 2026-11-30T15:00Z; ops/live.json shows main 71be59e published 15:31Z. Its only content #105 is merged on GitHub (closed, merged true), so nothing i…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -9800,8 +9807,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSb4dQ4dKape9YFcvQc",
-   "utc": "2026-11-30T16:13Z",
-   "since_utc": "2026-11-30T16:11Z"
+   "utc": "2026-11-30T16:14Z",
+   "since_utc": "2026-11-30T16:11Z",
+   "productive_min": 1,
+   "deliverables": [
+    "verification:#119"
+   ]
   },
   "monitor": {
    "last_utc": "2026-11-30T16:13Z"
