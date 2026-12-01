@@ -9132,7 +9132,14 @@ GUIDES = [
                 "for long-term care, and adds: &ldquo;You pay all costs for "
                 "non-covered services, including most long-term care.&rdquo; It lists "
                 "an assisted living facility among the places that care is "
-                "given.</p>",
+                "given. If your parent&rsquo;s money may not last, the Department on "
+                "Aging&rsquo;s booklet describes a different setting: "
+                "&ldquo;The Department of Healthcare and Family Services developed "
+                "the Supportive Living Program as an alternative to nursing home care "
+                "for low-income older adults and persons with disabilities under "
+                "Medicaid.&rdquo; It gives the HFS number as 1-800-226-0768. See "
+                '<a href="/guides/illinois-supportive-living-program/">the Illinois '
+                "Supportive Living Program, explained</a>.</p>",
             ]),
             ("Free help before you sign", [
                 "<p>The Illinois Long-Term Care Ombudsman Program is free, and it is "
@@ -9144,7 +9151,10 @@ GUIDES = [
                 "rights&rdquo; among the reasons to contact an ombudsman. Call the "
                 "Department on Aging&rsquo;s <strong>Senior HelpLine at "
                 "1-800-252-8966 (711 TRS)</strong>. The brochure&rsquo;s back page "
-                "lists <strong>1-847-448-8696</strong> for the City of Evanston.</p>",
+                "lists <strong>1-847-448-8696</strong> for the City of Evanston and, "
+                "on the same line of its regional list, <strong>1-888-401-8200</strong> "
+                "for &ldquo;All except Evanston&rdquo;; for a community outside the "
+                "city, use that number or the Senior HelpLine.</p>",
                 "<p>If you are still unsure which level of care fits, the "
                 '<a href="/">free six-question assessment</a> on this site can help '
                 "you think it through. It asks for no name, no email and no phone "
