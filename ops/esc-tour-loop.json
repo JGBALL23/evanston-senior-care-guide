@@ -10100,10 +10100,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-01T06:43Z",
+  "utc": "2026-12-01T07:12Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
   "picked": "none",
-  "why": "Worked: checked NEVER IDLE items and ilga.gov; nothing new worth doing. stopped: no-worthwhile-work; resume: planner and draft-review sweep 08:57Z, 6 AM drafts page, #123 merge"
+  "why": "Worked: rechecked open PRs and NEVER IDLE items; nothing new since 06:43Z. stopped: no-worthwhile-work; resume: 08:57Z planner and draft-review sweep"
  },
  "last_verified_action": "ACQ-364 done 2026-12-01T06:28Z: Ported pay-for-memory-care-illinois (packet publish-ready after corrections, Corrections verified, drafts 162cf86) into open batch #120 as 9336734 (description…",
  "last_stop": {
@@ -10867,14 +10867,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdfzCqEAMxLzNfmFW5",
-   "utc": "2026-12-01T07:12Z",
-   "since_utc": "2026-12-01T07:12Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-01T03:59Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdfzCqEAMxLzNfmFW5",
+    "start_utc": "2026-12-01T07:12Z",
+    "end_utc": "2026-12-01T07:12Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: rechecked open PRs and NEVER IDLE items; nothing new since 06:43Z. stopped: no-worthwhile-work; resume: 08:57Z planner and draft-review sweep",
+    "done": 0,
+    "changed": 0,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 75,
+    "next_due_utc": "2026-12-01T08:57Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.0,
+    "budget_used_hours_7d": 16.3,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Search Console payload read 2026-11-25T20:35Z already recorded (no new read). Open PRs #120-#126 all open and mergeable_state clean (gh api, 07:1xZ); #123 not merged yet, so referrer follow-ups and live checks still wait on it. Live pages: #125 and #126 count for Chicago 1 Dec; remaining GSC pages without a 14-day PR (estate recovery pos 7.2, benefit access pos 13.8, MSP pos 49.7, DME pos 40.5) have no query rows showing a title mismatch, so no evidence-backed change. New pages: assisted living cost in Evanston query is covered by assisted-living-cost-illinois; build lane cooling to 18:10Z. Frontier: 0 open. Fallback resting to 12:42Z. ilga.gov tasks parked to 2 Dec. Previous session 06:43Z…",
+    "resume_when": "08:57Z planner cooldown and draft-review sweep; 09:33Z demand-questions sweep; 12:00Z ACQ-348 and the 6 AM drafts page; 12:42Z backlog discovery; a merge of #123; a new Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 30,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSd3xXmZxbvSe2YBBqW",
     "start_utc": "2026-12-01T06:42Z",
@@ -15580,51 +15629,10 @@
      "tasks_added": 0,
      "concluded": null
     }
-   },
-   {
-    "run": "cse_014eaiScJj1AYsLEn22C16dY",
-    "start_utc": "2026-11-26T01:54Z",
-    "end_utc": "2026-11-26T01:55Z",
-    "launch": "completion of cse_014eaiSf2v59RahpHN2G6JvZ",
-    "outcome": "Worked: SC3 scout (own numbers) ran, 0 new map items; stopped: no-worthwhile-work; resume: package cut 05:00Z",
-    "done": 1,
-    "changed": 2,
-    "tasks": "ACQ-142 done",
-    "next": "no",
-    "wake_minutes": 155,
-    "next_due_utc": "2026-11-26T05:00Z",
-    "plan_due": false,
-    "saturated": [
-     "search",
-     "conversion"
-    ],
-    "budget_used_hours_24h": 2.7,
-    "budget_used_hours_7d": 4.6,
-    "productive_min": 2,
-    "deliverables": [
-     "verdict:opportunity_map/discovery/scouts SC3"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "SC3 scout (overdue, run: 6 candidates, 0 passed); event waits ACQ-012/017/102 (#81, #85, #89 still open, not merged), ACQ-007 waiting on Joseph; ACQ-118 waits for ilga.gov until 27 Nov 01:30Z; planning cooling until 06:28Z; sweeps search-console, search-presence, competitor-gaps waiting on Joseph (search and conversion lanes saturated); backlog fallback resting until 13:53Z after the previous session's exhausted conclusion; monitor next 12:26Z; package cut window opens 05:00Z",
-    "resume_when": "Daily package cut at 05:00Z (then planner cooldown and site-health/demand-questions angles at 06:28-06:37Z), or a merge of #91",
-    "sweep_due_left": [],
-    "sessions_24h": 6,
-    "handoff": null,
-    "package": {
-     "due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    }
    }
   ],
   "next": {
-   "written_utc": "2026-12-01T06:43Z",
+   "written_utc": "2026-12-01T07:12Z",
    "eligible_now": 0,
    "next_due": [
     {
