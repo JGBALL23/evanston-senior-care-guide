@@ -10100,10 +10100,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-01T06:29Z",
-  "event": "Make controller: completion of cse_014eaiSd6ZHoFSF4wtVLQd2v",
-  "picked": "ACQ-329 done, ACQ-361 done, ACQ-362 done, ACQ-363 done, ACQ-364 done, ACQ-353 dropped, ACQ-118/238/243/349/350 postponed 24h (ilga.gov 503)",
-  "why": "Worked: memory care payment guide built, reviewed, corrected, verified and added to package #123 (4th cut); move-in checklist dropped (no allowed source); stopped: no-worthwhile-work; resume: 08:57Z sweeps"
+  "utc": "2026-12-01T06:43Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "picked": "none",
+  "why": "Worked: checked NEVER IDLE items and ilga.gov; nothing new worth doing. stopped: no-worthwhile-work; resume: planner and draft-review sweep 08:57Z, 6 AM drafts page, #123 merge"
  },
  "last_verified_action": "ACQ-364 done 2026-12-01T06:28Z: Ported pay-for-memory-care-illinois (packet publish-ready after corrections, Corrections verified, drafts 162cf86) into open batch #120 as 9336734 (description…",
  "last_stop": {
@@ -10184,7 +10184,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "ACQ-353 (move-in checklist build) is ready for the next session with a new-page slot; ilga-dependent tasks ACQ-118, 238, 243, 349, 350 retry at 06:45Z; PJ08 resumes after package #123 is merged and live. Nothing waits on Joseph except his merge of #123.",
+ "next_discovery": "Next: planner and draft-review sweep at 08:57Z, ACQ-348 and the 6 AM drafts page at 12:00Z, backlog discovery at 12:42Z. Waiting: package #123 merge (unlocks referrer follow-ups); ilga.gov still unreachable (ACQ-118/238/243/349/350 retry 2 Dec 06:17Z).",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -10867,14 +10867,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSd3xXmZxbvSe2YBBqW",
-   "utc": "2026-12-01T06:42Z",
-   "since_utc": "2026-12-01T06:42Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-01T03:59Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSd3xXmZxbvSe2YBBqW",
+    "start_utc": "2026-12-01T06:42Z",
+    "end_utc": "2026-12-01T06:43Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: checked NEVER IDLE items and ilga.gov; nothing new worth doing. stopped: no-worthwhile-work; resume: planner and draft-review sweep 08:57Z, 6 AM drafts page, #123 merge",
+    "done": 0,
+    "changed": 0,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 104,
+    "next_due_utc": "2026-12-01T08:57Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.3,
+    "budget_used_hours_7d": 16.6,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Search Console payload: read 2026-11-25T20:35Z already recorded (no new read). Medicare page CTR: explored 00:41Z, title already matches queries; position 32.5 is the limit, not the title. Other GSC pages: preadmission, VA caregiver, VA nursing home, advance directive titles done; supportive living (12 impr) and LTC Medicaid (9 impr) too thin for a title change. ilga.gov: curl TLS unknown CA, WebFetch 503 at 06:4xZ, so ACQ-118/238/243/349/350 stay parked to 12-02 06:17Z. NEVER IDLE: (1) Facebook post texts ready for every slot to 10 Dec plus January bank; (2) referrer follow-ups need a page published since, which waits on #123; (3) live pages: #125 and #126 opened 06:00Z today, the remainin…",
+    "resume_when": "08:57Z planner cooldown and draft-review sweep; 12:00Z ACQ-348 and the 6 AM drafts page; 12:42Z backlog discovery; the merge of #123 (referrer follow-ups, live checks); ilga.gov answering",
+    "sweep_due_left": [],
+    "sessions_24h": 31,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbL37PCNmHXHrQzW92",
     "start_utc": "2026-12-01T06:11Z",
@@ -15571,73 +15620,10 @@
      "tasks_added": 0,
      "concluded": null
     }
-   },
-   {
-    "run": "cse_014eaiSf2v59RahpHN2G6JvZ",
-    "start_utc": "2026-11-26T01:36Z",
-    "end_utc": "2026-11-26T01:53Z",
-    "launch": "completion of cse_014eaiSdDK6VjczHrPrWrgM1",
-    "outcome": "Worked: 5 live-guide audits (2 hold, 3 corrected in #89), 4 corrections verified by independent readers; stopped: no-worthwhile-work; resume: package cut 05:00Z",
-    "done": 9,
-    "changed": 12,
-    "tasks": "ACQ-133 done, ACQ-134 done, ACQ-135 done (reopened, fixed c2bac4b), ACQ-136 done, ACQ-137 done, ACQ-138 done, ACQ-139 done, ACQ-140 done, ACQ-141 done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-11-26T05:00Z",
-    "plan_due": false,
-    "saturated": [
-     "search",
-     "conversion"
-    ],
-    "budget_used_hours_24h": 2.7,
-    "budget_used_hours_7d": 4.6,
-    "productive_min": 19,
-    "deliverables": [
-     "audit:ops/reviews/live/illinois-supportive-living-program.md; #89 b95d5b2",
-     "correction:ops/reviews/live/illinois-fide-snp-explained.md; #89 004938c",
-     "verification:ops/reviews/live/illinois-supportive-living-program.md; #89 c2bac4b",
-     "verification:ops/reviews/live/illinois-fide-snp-explained.md; #89 004938c",
-     "verification:ops/reviews/live/illinois-supportive-living-program.md; #89 c2bac4b",
-     "audit:ops/reviews/live/illinois-home-delivered-meals.md",
-     "correction:ops/reviews/live/illinois-home-care-ombudsman-program.md; #89 ab43cab",
-     "verification:ops/reviews/live/illinois-home-care-ombudsman-program.md; #89 ab43cab",
-     "audit:ops/reviews/live/illinois-home-caregiver-background-check.md"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Ready tasks ACQ-133/134 worked, followups 135-141 worked. Fallback: quality (two explorations, +3 audits), needs (Cook County senior exemption after a move: official answers exist, no SC query or public family question, +0). Channels not explored: every distribution and partnership class is drop/owner/waiting with a dated reopen (D11 2027-02-15, R1/R8 on reply, D14 on a D8 yes). Search and conversion lanes waiting on Joseph; plan not due (cooldown to 06:28Z); sweep angles not due; demand lane has one open DEMAND topic (ACQ-118 waiting). Remaining unaudited live guides have no impressions: left to the live-accuracy angle (12:41Z).",
-    "resume_when": "Daily package cut window opens 05:00Z; sweeps due 06:28Z; or a new Search Console read, reply or merge",
-    "sweep_due_left": [],
-    "sessions_24h": 5,
-    "handoff": null,
-    "package": {
-     "due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 3,
-     "avenue_classes": [
-      "needs",
-      "quality"
-     ],
-     "tasks_added": 3,
-     "concluded": {
-      "utc": "2026-11-26T01:53Z",
-      "run": "cse_014eaiSf2v59RahpHN2G6JvZ",
-      "explorations": 3,
-      "avenue_classes": [
-       "needs",
-       "quality"
-      ],
-      "tasks_added": 3,
-      "skipped": "channels avenue: all channel classes are dropped, owner-held or waiting on dated reopen events not yet reached",
-      "rest_hours": 12
-     }
-    }
    }
   ],
   "next": {
-   "written_utc": "2026-12-01T06:29Z",
+   "written_utc": "2026-12-01T06:43Z",
    "eligible_now": 0,
    "next_due": [
     {
