@@ -373,42 +373,19 @@
    "found_utc": "2026-12-01T00:38Z"
   },
   {
-   "id": "ACQ-334",
-   "task": "Build on drafts the one-page printable 'Is this assisted living quote complete?' (ACQ-333 item 4, note S03): what an Illinois assisted living's written price quote and residency contract must state (services and charges, care levels, other fees, notice before a rate change), as a checklist a family takes to the last two weeks before a decision. Official sources only (210 ILCS 9 and 77 Ill. Adm. Code 295 on ilga.gov, IDPH); no community's prices; it never ranks communities. Build it together with or after ACQ-118 (same sources, the rate-change question) so the two link and do not duplicate; one of that Chicago day's two new pages; independent reader review after the push.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "supervisor",
-   "key": "build:assisted-living-quote-check-printable",
-   "priority": 2,
-   "not_before_utc": "2026-12-01T02:26Z",
-   "evidence": "Supervisor task strategy-lab:build-1dec (1 Dec 2026), item 4, from note S03; family demand on the same need: DEMAND.md Open topic on rate rises after a level-of-care reassessment (questions families asked in public, national caregiver Q&A forum, 2025-04-20, 2020-08-18, 2018-08-28). Blocked 1 Dec 01:35Z: Chicago 30 Nov already has its two new pages (drafts ff1259b 06:19Z, dcf1f5a 12:19Z; NEVER IDLE limit), and ilga.gov is unreadable from here (curl 000, WebFetch 503), as for ACQ-118.",
-   "expected_tour_acquisition_value": "a free tool for families in the final two weeks before a move, the stage closest to a tour request",
-   "impact": 3,
-   "confidence": 2,
-   "effort": 3,
-   "executor": "worker (research and preparation only)",
-   "done_when": "page committed on drafts under ROUTINE.md with all five checks and the quotation checker passing and a review:<slug> task finished by an independent reader; or, if ilga.gov stays unreadable, a waiting_on_data postponement naming it",
-   "status": "ready",
-   "found_utc": "2026-12-01T01:22Z",
-   "note": "Chicago 30 Nov has its two new pages; ilga.gov unreadable 1 Dec 01:35Z (curl 000, WebFetch 503).",
-   "supervisor_answer": "Supervising session, 1 Dec 2026 02:26Z: do not wait for ilga.gov. Build the printable now as a list of QUESTIONS TO ASK about a written quote, from sources you can read today: IDPH's own pages on assisted living on an illinois.gov host, the Illinois Department on Aging's consumer pages, Medicare.gov, and the site's own cost guide for the kinds of charge (care level, medication management, move-in or community fee, yearly increases, what happens when needs rise). State no rule of law that you could not read on its official page; where the Assisted Living and Shared Housing Act would be the source, write the question the family should ask and say that the establishment contract must be given in writing only if a readable illinois.gov page says so. When ilga.gov is readable again, a second task adds the statute-backed lines. If no readable official page supports even the question list, say which pages you tried, in one line, and go on at once.",
-   "last_error": "ilga.gov unreadable 2026-12-01T02:2xZ cse_014eaiSewpjkddgUCo3tu3hj: curl www.ilga.gov and ilga.gov (ilcs3/ilcs5 ActID=1314, JCAR 077 Part 295) exit 000; WebFetch fulltext.asp DocName=021000090K90 HTTP 503. Not routed around.",
-   "note_append": "2026-12-01 cse_014eaiSewpjkddgUCo3tu3hj: postponed with ACQ-118 (same sources, same blocker); rechecks together at 06:45Z. The sources (210 ILCS 9/90, 77 Ill. Adm. Code 295) are for the supervising session or operator to fetch (FOR THE OPERATOR line), not for Joseph."
-  },
-  {
-   "id": "ACQ-342",
-   "task": "Review assisted-living-quote-checklist-illinois under the review rules",
+   "id": "ACQ-344",
+   "task": "Recommended additions to assisted-living-quote-checklist-illinois on drafts: Supportive Living Program as the Medicaid route (IDoA booklet) and the brochure's 1-888-401-8200 ombudsman number outside Evanston; then reader verification",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:assisted-living-quote-checklist-illinois",
-   "priority": 1,
-   "evidence": "drafts 02fcc6e (build commit, ACQ-334, cse_014eaiSbicAg83RR2t6AVdhd)",
-   "expected_tour_acquisition_value": "quality gate before publication",
+   "key": "improve:assisted-living-quote-checklist-illinois:additions-1",
+   "priority": 2,
+   "evidence": "ops/reviews/assisted-living-quote-checklist-illinois.md, recommended additions 2 and 3 (reader agent, 2026-12-01)",
+   "expected_tour_acquisition_value": "families short of money and families just outside Evanston get the right next step",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/assisted-living-quote-checklist-illinois.md with its counts and verdict",
+   "done_when": "additions committed on drafts with checks passing and verified by an independent reader",
    "status": "ready",
-   "found_utc": "2026-12-01T02:31Z"
+   "found_utc": "2026-12-01T02:35Z"
   }
  ],
  "completed": [
@@ -9537,6 +9514,60 @@
    },
    "done_utc": "2026-12-01T02:35Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-342",
+   "task": "Review assisted-living-quote-checklist-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:assisted-living-quote-checklist-illinois",
+   "priority": 1,
+   "evidence": "drafts 02fcc6e (build commit, ACQ-334, cse_014eaiSbicAg83RR2t6AVdhd)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/assisted-living-quote-checklist-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-01T02:31Z",
+   "result": "Independent reader agent (fresh context) reviewed assisted-living-quote-checklist-illinois at drafts 02fcc6e: quotecheck 10/10 FOUND, all 7 cited pages fetched by the reader, 6 internal links on main. Counts: 'Quotations checked: 10. Claims scope-checked: 21. Scope defects: 0. Corrections required: 0.' Verdict: publish-ready. Recommended additions: (1) contract notice before a fee change (77 Ill. Adm. Code 295.2030(b)(4)) only from a non-allowed copy while ilga.gov is unreadable: held for ACQ-118/statute task; (2) Supportive Living Program as the Medicaid route, from the IDoA booklet; (3) the brochure's 1-888-401-8200 number for the area outside Evanston.",
+   "verdicts": [
+    "publish-ready"
+   ],
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/assisted-living-quote-checklist-illinois.md"
+   },
+   "done_utc": "2026-12-01T02:35Z"
+  },
+  {
+   "id": "ACQ-334",
+   "task": "Build on drafts the one-page printable 'Is this assisted living quote complete?' (ACQ-333 item 4, note S03): what an Illinois assisted living's written price quote and residency contract must state (services and charges, care levels, other fees, notice before a rate change), as a checklist a family takes to the last two weeks before a decision. Official sources only (210 ILCS 9 and 77 Ill. Adm. Code 295 on ilga.gov, IDPH); no community's prices; it never ranks communities. Build it together with or after ACQ-118 (same sources, the rate-change question) so the two link and do not duplicate; one of that Chicago day's two new pages; independent reader review after the push.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "supervisor",
+   "key": "build:assisted-living-quote-check-printable",
+   "priority": 2,
+   "not_before_utc": "2026-12-01T02:26Z",
+   "evidence": "Supervisor task strategy-lab:build-1dec (1 Dec 2026), item 4, from note S03; family demand on the same need: DEMAND.md Open topic on rate rises after a level-of-care reassessment (questions families asked in public, national caregiver Q&A forum, 2025-04-20, 2020-08-18, 2018-08-28). Blocked 1 Dec 01:35Z: Chicago 30 Nov already has its two new pages (drafts ff1259b 06:19Z, dcf1f5a 12:19Z; NEVER IDLE limit), and ilga.gov is unreadable from here (curl 000, WebFetch 503), as for ACQ-118.",
+   "expected_tour_acquisition_value": "a free tool for families in the final two weeks before a move, the stage closest to a tour request",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "page committed on drafts under ROUTINE.md with all five checks and the quotation checker passing and a review:<slug> task finished by an independent reader; or, if ilga.gov stays unreadable, a waiting_on_data postponement naming it",
+   "status": "done",
+   "found_utc": "2026-12-01T01:22Z",
+   "note": "Chicago 30 Nov has its two new pages; ilga.gov unreadable 1 Dec 01:35Z (curl 000, WebFetch 503).",
+   "supervisor_answer": "Supervising session, 1 Dec 2026 02:26Z: do not wait for ilga.gov. Build the printable now as a list of QUESTIONS TO ASK about a written quote, from sources you can read today: IDPH's own pages on assisted living on an illinois.gov host, the Illinois Department on Aging's consumer pages, Medicare.gov, and the site's own cost guide for the kinds of charge (care level, medication management, move-in or community fee, yearly increases, what happens when needs rise). State no rule of law that you could not read on its official page; where the Assisted Living and Shared Housing Act would be the source, write the question the family should ask and say that the establishment contract must be given in writing only if a readable illinois.gov page says so. When ilga.gov is readable again, a second task adds the statute-backed lines. If no readable official page supports even the question list, say which pages you tried, in one line, and go on at once.",
+   "last_error": "ilga.gov unreadable 2026-12-01T02:2xZ cse_014eaiSewpjkddgUCo3tu3hj: curl www.ilga.gov and ilga.gov (ilcs3/ilcs5 ActID=1314, JCAR 077 Part 295) exit 000; WebFetch fulltext.asp DocName=021000090K90 HTTP 503. Not routed around.",
+   "note_append": "2026-12-01 cse_014eaiSewpjkddgUCo3tu3hj: postponed with ACQ-118 (same sources, same blocker); rechecks together at 06:45Z. The sources (210 ILCS 9/90, 77 Ill. Adm. Code 295) are for the supervising session or operator to fetch (FOR THE OPERATOR line), not for Joseph.",
+   "result": "Built assisted-living-quote-checklist-illinois on drafts (02fcc6e): a printable checklist of questions about an Illinois assisted living quote and contract (base rate, care level, separate charges, one-time fees, written care plan, itemised statements, rate changes, move-out notice, third-party guarantor, Medicare not paying, free ombudsman help for families deciding). Per the supervisor's answer, no statute claims: ilga.gov still unreadable (curl 000) and the page says it states no rate-notice period. Sources: IDoA residents' rights brochure and page, IDoA State & Federal Programs booklet (Rev. 07/26), IDPH Assisted Living page and ITR form, IDoA ombudsman page, Medicare.gov long-term care. Checks: build 58 URLs, test.js 669/669, check-guides 3498/0, citations 157 resolve, mobile-nav skipped, quotecheck 10/10. Reader agent verdict publish-ready (ACQ-342). Chicago 30 Nov's fourth new page (NEVER IDLE limit 4).",
+   "lesson": "IDoA's 'Residents' Rights for People in Long-Term Care Facilities' brochure (appropriate for assisted living) carries the contract, statement and guarantor rules that are readable while ilga.gov is down.",
+   "deliverable": {
+    "type": "checklist",
+    "ref": "drafts 02fcc6e"
+   },
+   "done_utc": "2026-12-01T02:35Z"
   }
  ],
  "blocked": [],
@@ -9547,7 +9578,7 @@
   "picked": "ACQ-212 done, ACQ-336 done, ACQ-337 done, ACQ-338 done (reopened), ACQ-339 done, ACQ-340 done, ACQ-334 waiting_on_data, ACQ-341 ready (added)",
   "why": "Worked: built and verified the parent tax-deduction guide on drafts (a703ba2, corrected 1331882, corrections verified); ACQ-334 waits on ilga.gov; stopped: no-worthwhile-work; resume: 04:13Z monitor, 05:00Z package cut"
  },
- "last_verified_action": "ACQ-343 done 2026-12-01T02:35Z: Independent reader agent (fresh context) checked drafts 1dab5fb: the community property addition to assisted-living-tax-deduction-parent matches Pub 502 (2025)…",
+ "last_verified_action": "ACQ-334 done 2026-12-01T02:35Z: Built assisted-living-quote-checklist-illinois on drafts (02fcc6e): a printable checklist of questions about an Illinois assisted living quote and contract (ba…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -10311,12 +10342,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbicAg83RR2t6AVdhd",
-   "utc": "2026-12-01T02:35Z",
+   "utc": "2026-12-01T02:36Z",
    "since_utc": "2026-12-01T02:27Z",
    "productive_min": 3,
    "deliverables": [
     "correction:drafts 1dab5fb",
-    "verification:ops/reviews/assisted-living-tax-deduction-parent.md"
+    "verification:ops/reviews/assisted-living-tax-deduction-parent.md",
+    "review_packet:ops/reviews/assisted-living-quote-checklist-illinois.md",
+    "checklist:drafts 02fcc6e"
    ]
   },
   "monitor": {
