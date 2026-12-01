@@ -10497,10 +10497,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-01T15:01Z",
+  "utc": "2026-12-01T15:46Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "project:PJ02 step (waiting, 2 Dec 06:00Z); project:PJ03 steps x2 (waiting, 2 Dec 15:14Z); project:PJ09 step (waiting, 5 Dec 15:00Z)",
-  "why": "Worked: PJ02 tip pages live, RoundTable draft due 2 Dec; 4 Facebook texts for 11-14 Dec; PJ09 posts already queued. stopped: no-worthwhile-work; resume: 15:59Z monitor"
+  "picked": "ACQ-379 done",
+  "why": "Worked: audited 13 broken outreach emails, proved the Gmail connector rewrites every draft link, held 9 email items; stopped: no-worthwhile-work; resume: sweep angles 17:13Z"
  },
  "last_verified_action": "ACQ-379 done 2026-12-01T15:45Z: All 13 sent outreach emails (18-25 Nov) read in full: 13/13 show a google.com/url redirect as visible link text; 0/13 have an intact tagged link (9 tags inside…",
  "last_stop": {
@@ -10582,7 +10582,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "15:00Z project step; 15:59Z monitor; 17:13Z sweep publish-ready, 17:27Z asset-gaps; 18:10Z planner; 2 Dec 00:35Z backlog discovery, 05:00Z package cut, 15:45Z ACQ-377 couple topic. Waiting on Joseph/supervisor: package #129 and decision A (#127).",
+ "next_discovery": "Next: sweep angles publish-ready 17:13Z and asset-gaps 17:27Z, planner cooldown ends 18:10Z, backlog discovery 2 Dec 00:35Z, package cut 2 Dec 05:00Z. Email outreach is on hold: every connector-made Gmail draft has redirect links (ACQ-379); 9 ready email items need composing in Gmail's own window.",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -11265,18 +11265,65 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbjA9abjeV32bFu4CT",
-   "utc": "2026-12-01T15:45Z",
-   "since_utc": "2026-12-01T15:42Z",
-   "productive_min": 3,
-   "deliverables": [
-    "audit:ops/research/outreach-email-audit-2026-12-01.md"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-01T15:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbjA9abjeV32bFu4CT",
+    "start_utc": "2026-12-01T15:42Z",
+    "end_utc": "2026-12-01T15:46Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: audited 13 broken outreach emails, proved the Gmail connector rewrites every draft link, held 9 email items; stopped: no-worthwhile-work; resume: sweep angles 17:13Z",
+    "done": 1,
+    "changed": 3,
+    "tasks": "ACQ-379 done",
+    "next": "no",
+    "wake_minutes": 57,
+    "next_due_utc": "2026-12-01T17:13Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.6,
+    "budget_used_hours_7d": 14.1,
+    "productive_min": 3,
+    "deliverables": [
+     "audit:ops/research/outreach-email-audit-2026-12-01.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "monitor done (site OK, 7 visitors, 0 tours, 0 replies, #127-#132 open clean, GSC read 25 Nov already recorded); ACQ-379 done; plan not due (cooldown to 18:10Z); sweep: none due (publish-ready 17:13Z, asset-gaps 17:27Z); fallback resting to 2 Dec 00:35Z; frontier, projects, project discovery not due; package cut done today; operator prep: no org reply, post texts already ready to 14 Dec, new email drafts pointless until composed outside the connector",
+    "resume_when": "sweep angle publish-ready at 2026-12-01T17:13Z",
+    "sweep_due_left": [],
+    "sessions_24h": 35,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdksQNGx7TMD4ZGP2L",
     "start_utc": "2026-12-01T14:57Z",
@@ -15944,82 +15991,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSatXS1q27vkUDbsXyD",
-    "start_utc": "2026-11-28T08:12Z",
-    "end_utc": "2026-11-28T08:39Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: new guide moving-parent-to-illinois built, reader-verified, ported into #90 and package #91 re-cut; stopped: no-worthwhile-work; resume: monitor 17:58Z or Joseph's merge of #91",
-    "done": 5,
-    "changed": 9,
-    "tasks": "ACQ-213 waiting_on_data, ACQ-214 done, ACQ-215 done, ACQ-216 done, ACQ-217 done, ACQ-218 done",
-    "next": "no",
-    "wake_minutes": 529,
-    "next_due_utc": "2026-11-28T17:58Z",
-    "plan_due": false,
-    "saturated": [
-     "demand"
-    ],
-    "budget_used_hours_24h": 2.2,
-    "budget_used_hours_7d": 8.6,
-    "productive_min": 24,
-    "deliverables": [
-     "guide:drafts 779830c",
-     "review_packet:ops/reviews/moving-parent-to-illinois-from-another-state.md",
-     "correction:drafts 64665a7",
-     "verification:ops/reviews/moving-parent-to-illinois-from-another-state.md",
-     "publish_pr:#90 effa23b; package #91 31ea78b"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "fallback: quality year-stamped-2026 census +1 (ACQ-213 waits to 8 Dec), search rung-2 elder-abuse/MSP results +0 (SLP complaint line already in #89; official pages hold results), needs out-of-state parent move +1 (built). Frontier list empty (20 answered). Projects PJ01-05 not due (waiting on #91 merge, PJ02 after 1 Dec 15:00Z, PJ05 5 Dec). Sweeps cooling: publish-ready and planner 18:46Z, asset-gaps 19:28Z, search-presence 29 Nov 00:50Z; demand-questions and draft-review wait on Joseph. Monitor not due until 17:58Z; GSC read of 25 Nov already recorded. Step 8: no operator post due, no org reply. Package cut done 05:16Z, second cut 08:39Z.",
-    "resume_when": "monitor due 17:58Z; publish-ready sweep and planner 18:46Z; Joseph's merge of #91; HFS 2027 SLP notice (ACQ-213, 8 Dec); next Make Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 10,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 3,
-     "avenue_classes": [
-      "needs",
-      "quality",
-      "search"
-     ],
-     "tasks_added": 2,
-     "concluded": {
-      "utc": "2026-11-28T08:39Z",
-      "run": "cse_014eaiSatXS1q27vkUDbsXyD",
-      "explorations": 3,
-      "avenue_classes": [
-       "needs",
-       "quality",
-       "search"
-      ],
-      "tasks_added": 2,
-      "skipped": null,
-      "rest_hours": 12
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    }
    }
   ],
   "next": {
-   "written_utc": "2026-12-01T15:01Z",
+   "written_utc": "2026-12-01T15:46Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-01T15:59Z",
-     "what": "monitor"
-    },
     {
      "utc": "2026-12-01T17:13Z",
      "what": "sweep angle publish-ready"
@@ -16039,6 +16016,10 @@
     {
      "utc": "2026-12-02T00:13Z",
      "what": "sweep angle channel-yield"
+    },
+    {
+     "utc": "2026-12-02T00:35Z",
+     "what": "backlog discovery"
     }
    ]
   },
