@@ -9345,23 +9345,27 @@ GUIDES = [
                  "providers hire a family member, including a spouse, as a paid "
                  "Home Care Aide. What the state requires, and how to ask."),
         "intent": "paid family caregiving at home in Illinois",
-        "answer": ("<strong>Often, yes.</strong> The Illinois Department on Aging "
-                   "says In-Home Service providers taking part in the Community "
-                   "Care Program &ldquo;may choose to hire any family member "
-                   "(including a spouse), a Power of Attorney, representative "
-                   "payee, legal guardian, friend or neighbor&rdquo; as your "
-                   "parent&rsquo;s paid Home Care Aide. That relative has to meet "
-                   "the same bar as anyone else hired for the job &mdash; a "
-                   "background check, 24 hours of pre-service training, and "
-                   "supervision by the provider &mdash; and the Department adds: "
+        "answer": ("<strong>Yes, if your parent is enrolled in the Illinois Department "
+                   "on Aging&rsquo;s Community Care Program</strong> (for people 60 or "
+                   "older who meet its eligibility rules) and their In-Home Service "
+                   "provider is one that hires relatives: the Department says "
+                   "providers taking part in the program &ldquo;may choose to hire any "
+                   "family member (including a spouse), a Power of Attorney, "
+                   "representative payee, legal guardian, friend or neighbor&rdquo; as "
+                   "a Home Care Aide. That relative has to meet the conditions the "
+                   "Department sets &mdash; qualifications, a background check, 24 "
+                   "hours of pre-service training, and supervision by the provider "
+                   "&mdash; and the Department adds: "
                    "&ldquo;Not all In-Home Service providers employ family members "
                    "as home care aides.&rdquo; Your local Care Coordination Unit "
-                   "can tell you which ones near you do."),
-        "sources": srcs("idoa_homemaker", "idoa_ccp"),
+                   "can tell you which ones near you do. These two state pages cover "
+                   "only the Community Care Program; they do not say whether any "
+                   "other route pays a relative."),
+        "sources": srcs("idoa_homemaker", "idoa_ccp", "hfs_elderly"),
         "body": [
             ("What the state actually allows", [
                 "<p>Families searching for this usually assume the answer is no "
-                "&mdash; that &ldquo;hiring help&rdquo; means a stranger. Illinois&rsquo; "
+                "&mdash; that paid help means a stranger. Illinois&rsquo; "
                 "Community Care Program says otherwise. On its In-Home Service page, "
                 "the Department on Aging states: &ldquo;In-Home Service providers "
                 "participating in the Community Care Program may choose to hire any "
@@ -9381,8 +9385,9 @@ GUIDES = [
                 "&ldquo;Not all In-Home Service providers employ family members as "
                 "home care aides.&rdquo; and that &ldquo;Your Care Coordination Unit "
                 "(CCU) will discuss options with you and you are free to change "
-                "your mind at any time.&rdquo; Ask the CCU that covers your area, "
-                "named below, which of its providers hire relatives before you "
+                "your mind at any time.&rdquo; Find the CCU that covers your area "
+                "with the Department on Aging&rsquo;s map tool, or ask the Senior "
+                "HelpLine, and ask which of its providers hire relatives before you "
                 "assume any one of them will.</p>",
             ]),
             ("The background check and training apply to a relative too", [
@@ -9396,10 +9401,10 @@ GUIDES = [
                 "1961.&rdquo; It adds: &ldquo;The provider must initiate, on each "
                 "applicant's behalf, a Non-Fingerprint Criminal History Check upon a "
                 "conditional offer of employment.&rdquo;</p>",
-                "<p>On top of the background check, the relative completes the "
-                "same 24 hours of pre-service training as any other Home Care Aide "
-                "and works under the provider&rsquo;s supervision, per the quotation "
-                "above. Build the time for the background check and training into "
+                "<p>On top of the background check, the Department says a relative "
+                "hired this way must meet qualifications, complete 24 hours of "
+                "pre-service training and agree to be supervised by the provider. "
+                "Build the time for the background check and training into "
                 "your plan &mdash; a relative cannot start providing paid hours on "
                 "day one.</p>",
             ]),
@@ -9407,9 +9412,11 @@ GUIDES = [
                 "<p>Hiring a relative is a feature of the Community Care Program; "
                 "it is not a separate benefit your parent can get on its own. Your "
                 "parent still has to meet the programme&rsquo;s own eligibility "
-                "rules &mdash; age, Illinois residency, an asset limit, and an "
+                "rules: 60 or older, a U.S. citizen or eligible non-citizen, an "
+                "Illinois resident, non-exempt assets of $17,500 or less, an "
                 "assessed need for long-term care measured by the state&rsquo;s "
-                "Determination of Need tool. "
+                "Determination of Need assessment, and applying for Medicaid and "
+                "enrolling if eligible. "
                 '<a href="/guides/illinois-community-care-program/">The guide to '
                 "the Community Care Program</a> covers that eligibility test and how "
                 "the assessment works in full; this guide only covers the question "
@@ -9418,6 +9425,13 @@ GUIDES = [
                 "Coordination Unit whether it hires family members, call the "
                 "<strong>Senior HelpLine at " + F["ccp_line"] + "</strong> (711 TRS "
                 "for deaf and speech-impaired callers).</p>",
+                "<p>If your parent already gets Medicaid home and community-based "
+                "services through a managed care plan, the state&rsquo;s Medicaid "
+                "agency says: &ldquo;Customers who get their HCBS waiver services "
+                "through an Illinois Medicaid Managed Care Organization (MCO) should "
+                "contact their care coordinator about the need for in home services "
+                "and for assistance with a referral.&rdquo; Start with the plan&rsquo;s "
+                "care coordinator in that case.</p>",
             ]),
             ("What this guide could not verify", [
                 "<p>Neither the Department on Aging&rsquo;s In-Home Service page "
@@ -9425,8 +9439,8 @@ GUIDES = [
                 "rate for a Home Care Aide, related or not. This guide will not "
                 "publish a number it could not read off a state page. Ask the "
                 "specific In-Home Service provider what it pays before your "
-                "relative agrees to take the job, since the rate is set by the "
-                "employing provider, not printed on these pages.</p>",
+                "relative agrees to take the job; neither state page says what the "
+                "aide is paid.</p>",
             ]),
             ("If this isn't the right fit", [
                 "<p>A paid relative works for help with household tasks and "
@@ -9438,6 +9452,15 @@ GUIDES = [
                 "living, memory care, skilled nursing and rehabilitation &mdash; "
                 "what is the difference?</a> sets out what each setting actually "
                 "provides.</p>",
+                "<p>Within the same Community Care Program, the Department on "
+                "Aging lists two services aimed at those worries for participants: "
+                "&ldquo;Emergency Home Response Service (EHRS) is a 24-hour emergency "
+                "communication link to assistance outside the home for older adults "
+                "with documented health and safety needs and mobility "
+                "limitations.&rdquo; and &ldquo;Adult Day Service is designed "
+                "especially for older adults who want to remain in the community but "
+                "who cannot be home alone during the day due to a physical, social, "
+                "and/or mental impairment.&rdquo; Ask the CCU whether either fits.</p>",
                 "<p>If you are not sure which of those describes your parent, the "
                 '<a href="/">free six-question assessment</a> on this site can help '
                 "you think it through. It asks for no name, no email and no phone "
