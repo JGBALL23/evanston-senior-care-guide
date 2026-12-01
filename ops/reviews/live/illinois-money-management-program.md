@@ -23,3 +23,13 @@ Recommended additions: none.
 
 Quotations checked: 13. Claims scope-checked: 9. Scope defects: 1. Corrections required: 1.
 Verdict: holds after one correction (C1, one word of scope; no figure, deadline or eligibility rule is wrong).
+
+## Reader check 2026-12-01
+
+Commit 14b585b on claude/accuracy-20261201, read in a fresh clone; quotecheck 13/13 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 3 cited pages, 0 unreadable. Brochure fetched today at the guide's link (HTTP 200, PDF titled "Residents' Rights for People in Long-Term Care Facilities", modified 17 Mar 2026). Links on the page (CCP, elder-abuse, advance-directive, levels-of-care guides) all exist on main.
+
+- Changed sentence: "That is the same role the Illinois Department on Aging's own resident-rights brochure warns a long-term care facility may not take on "without your permission" - this programme is one way to have that role filled by a trained volunteer from a Program Site the department monitors." Source, brochure page 2 under "Money Management": "Your facility may not become your money manager nor your Social Security representative payee without your permission."; the brochure addresses residents of long-term care facilities (title; page 4: "because you live in a long-term care facility"). "without your permission" is found word for word. Same scope: the guide now names the long-term care facility the brochure is about and no longer implies the rule covers any care setting; the "role" it points back to is the Social Security representative payee quoted from the Money Management page (Services Provided), FOUND. No figure, date or link changed.
+Corrections verified
+Reader: agent in cse_014eaiSd6ZHoFSF4wtVLQd2v
+Corrections applied: claude/accuracy-20261201 14b585b, 2026-12-01, cse_014eaiSd6ZHoFSF4wtVLQd2v
+Corrections verified: 2026-12-01, reader agent in cse_014eaiSd6ZHoFSF4wtVLQd2v

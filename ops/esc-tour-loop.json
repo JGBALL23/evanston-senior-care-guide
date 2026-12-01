@@ -430,34 +430,22 @@
    "found_utc": "2026-12-01T05:27Z"
   },
   {
-   "id": "ACQ-354",
-   "task": "Verify the corrections to illinois-money-management-program (commit 14b585b on claude/accuracy-20261201)",
-   "workstream": "technical",
-   "lane": "technical",
+   "id": "ACQ-358",
+   "task": "Apply recommended addition A2 of ops/reviews/live/medicare-home-health-care.md to the open review pull request on claude/home-health-ending-appeal: for a parent with Original Medicare who missed the noon fast-appeal deadline, the standard appeal route that Medicare.gov's 'Appeals in Original Medicare' page gives (start from the Medicare Summary Notice and file by the date it gives; late filing with good cause), and Fast appeals' sentence that a separate appeal may be needed for services after the decision; each quoted with its scope. Replaces the sentence 'The page does not say what applies after a missed deadline with Original Medicare'. Then a verify-live reader task.",
+   "workstream": "search",
+   "lane": "search",
    "source": "followup",
-   "key": "verify-live:illinois-money-management-program:14b585b",
-   "priority": 1,
-   "evidence": "ACQ-332 commit 14b585b on claude/accuracy-20261201",
-   "expected_tour_acquisition_value": "quality gate before publication",
+   "key": "improve:medicare-home-health-care:a2",
+   "priority": 2,
+   "evidence": "Reader checks of 1 Dec 2026 in ops/reviews/live/medicare-home-health-care.md (A2, with the source pages named)",
+   "expected_tour_acquisition_value": "a complete answer for the family whose parent's home health visits are ending, on a page with 44 impressions in the 25 Nov Search Console read",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
    "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
+   "done_when": "commit on claude/home-health-ending-appeal with every suite passing and quotecheck FOUND; verify-live task finished with 'Corrections verified'",
    "status": "ready",
-   "found_utc": "2026-12-01T05:34Z"
-  },
-  {
-   "id": "ACQ-355",
-   "task": "Verify the corrections to medicare-home-health-care (commit 8d57bb7 on claude/home-health-ending-appeal)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:medicare-home-health-care:8d57bb7",
-   "priority": 1,
-   "evidence": "ACQ-325 commit 8d57bb7 on claude/home-health-ending-appeal",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-01T05:34Z"
+   "found_utc": "2026-12-01T05:43Z"
   }
  ],
  "completed": [
@@ -9807,6 +9795,105 @@
     "ref": "PR #123"
    },
    "done_utc": "2026-12-01T05:01Z"
+  },
+  {
+   "id": "ACQ-354",
+   "task": "Verify the corrections to illinois-money-management-program (commit 14b585b on claude/accuracy-20261201)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-money-management-program:14b585b",
+   "priority": 1,
+   "evidence": "ACQ-332 commit 14b585b on claude/accuracy-20261201",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-01T05:34Z",
+   "result": "Independent reader agent (fresh context) checked commit 14b585b on claude/accuracy-20261201: the one changed sentence of illinois-money-management-program now scopes the brochure's representative-payee warning to a long-term care facility, matching the IDoA brochure 'Residents' Rights for People in Long-Term Care Facilities' (Money Management: 'Your facility may not become your money manager nor your Social Security representative payee without your permission.'). quotecheck 13/13 FOUND; links exist on main. Corrections verified.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-money-management-program.md"
+   },
+   "done_utc": "2026-12-01T05:35Z",
+   "minutes": 1
+  },
+  {
+   "id": "ACQ-355",
+   "task": "Verify the corrections to medicare-home-health-care (commit 8d57bb7 on claude/home-health-ending-appeal)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:medicare-home-health-care:8d57bb7",
+   "priority": 1,
+   "evidence": "ACQ-325 commit 8d57bb7 on claude/home-health-ending-appeal",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-01T05:34Z",
+   "result": "Independent reader agent checked 8d57bb7 (home-health section on visits ending): quotecheck 11/11 FOUND; 6 new quotations and 11 claims in scope (notice, 2 days and noon deadline from Medicare.gov Fast appeals 'In other settings'; missed-deadline plan sentence scoped to Medicare health plans; Original Medicare gap stated). Reopened on R-C1: the fine print dated every figure 17 Nov 2026. Recommended additions A1 (favourable outcome) and A2 (standard appeal route for Original Medicare after a missed deadline). R-C1 and A1 applied in dd1f468 (all sources re-read 1 Dec; reviewed 2026-12-01, listed 2026-11-17); its check is ACQ-356.",
+   "verdicts": [
+    "Reopened: R-C1"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/medicare-home-health-care.md"
+   },
+   "done_utc": "2026-12-01T05:40Z"
+  },
+  {
+   "id": "ACQ-356",
+   "task": "Verify the corrections to medicare-home-health-care (commit dd1f468 on claude/home-health-ending-appeal)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:medicare-home-health-care:dd1f468",
+   "priority": 1,
+   "evidence": "ACQ-325 commit dd1f468 on claude/home-health-ending-appeal",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-01T05:40Z",
+   "result": "Independent reader agent checked dd1f468: R-C1 verified (every figure matches its source on 1 Dec 2026; reviewed date, fine print and sitemap lastmod correct); quotecheck 12/12 FOUND. Reopened on one scope defect: the A1 sentence quoted 'Depending on your care needs, Medicare may continue to cover' without the source's '(except for applicable coinsurance or deductibles)' (Fast appeals, In other settings). The reader's corrected sentence was applied word for word in the next commit, whose check is the next verify task. A2 still open.",
+   "verdicts": [
+    "Reopened: A1 scope"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/medicare-home-health-care.md"
+   },
+   "done_utc": "2026-12-01T05:42Z",
+   "minutes": 3
+  },
+  {
+   "id": "ACQ-357",
+   "task": "Verify the corrections to medicare-home-health-care (commit 244f5e6 on claude/home-health-ending-appeal)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:medicare-home-health-care:244f5e6",
+   "priority": 1,
+   "evidence": "ACQ-325 commit 244f5e6 on claude/home-health-ending-appeal",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-01T05:42Z",
+   "result": "Independent reader agent checked 244f5e6 on claude/home-health-ending-appeal: the corrected sentence now quotes Medicare.gov Fast appeals ('In other settings', services ending too soon) with its limit 'except for applicable coinsurance or deductibles'; quotecheck 13/13 FOUND; same scope; no link, figure or date changed. Corrections verified. Recommended addition A2 (standard appeal route for an Original Medicare parent who missed the noon deadline) remains open as ACQ-358.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/medicare-home-health-care.md"
+   },
+   "done_utc": "2026-12-01T05:43Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -9817,7 +9904,7 @@
   "picked": "ACQ-351 done",
   "why": "Worked: monitor (0 genuine visitors counted, 0 tour requests, #104 merged) and ported the tax-deduction guide and quote checklist into publish batch #120 (now 3 guides); stopped: no-worthwhile-work; resume: package cut 05:00Z"
  },
- "last_verified_action": "ACQ-322 done 2026-12-01T05:01Z: The four Evanston pages are in a cut package: #105 went live with #119 on 30 Nov; #106 (7ec720e), #109 (38d3228) and #112 (0f72972) are merged into package #12…",
+ "last_verified_action": "ACQ-357 done 2026-12-01T05:43Z: Independent reader agent checked 244f5e6 on claude/home-health-ending-appeal: the corrected sentence now quotes Medicare.gov Fast appeals ('In other settings',…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -10580,17 +10667,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd6ZHoFSF4wtVLQd2v",
-   "utc": "2026-12-01T05:35Z",
+   "utc": "2026-12-01T05:43Z",
    "since_utc": "2026-12-01T04:12Z",
-   "productive_min": 2,
+   "productive_min": 8,
    "deliverables": [
     "publish_pr:PR #123",
-    "publish_pr:PR #123"
-   ],
-   "current": {
-    "what": "ACQ-354",
-    "since_utc": "2026-12-01T05:34Z"
-   }
+    "publish_pr:PR #123",
+    "verification:ops/reviews/live/illinois-money-management-program.md",
+    "verification:ops/reviews/live/medicare-home-health-care.md",
+    "verification:ops/reviews/live/medicare-home-health-care.md",
+    "verification:ops/reviews/live/medicare-home-health-care.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-01T03:59Z"
