@@ -396,19 +396,19 @@
    "note_append": "2026-12-01 cse_014eaiSewpjkddgUCo3tu3hj: postponed with ACQ-118 (same sources, same blocker); rechecks together at 06:45Z. The sources (210 ILCS 9/90, 77 Ill. Adm. Code 295) are for the supervising session or operator to fetch (FOR THE OPERATOR line), not for Joseph."
   },
   {
-   "id": "ACQ-338",
-   "task": "Verify the corrections to assisted-living-tax-deduction-parent",
+   "id": "ACQ-340",
+   "task": "Verify the recorrections to assisted-living-tax-deduction-parent",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify:assisted-living-tax-deduction-parent:d3771e5",
+   "key": "verify:assisted-living-tax-deduction-parent:1331882",
    "priority": 1,
-   "evidence": "drafts commit d3771e5 (ACQ-337)",
+   "evidence": "drafts commit d3771e5 (ACQ-339)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-01T02:21Z"
+   "found_utc": "2026-12-01T02:25Z"
   }
  ],
  "completed": [
@@ -9424,6 +9424,50 @@
    },
    "done_utc": "2026-12-01T02:21Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-338",
+   "task": "Verify the corrections to assisted-living-tax-deduction-parent",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:assisted-living-tax-deduction-parent:d3771e5",
+   "priority": 1,
+   "evidence": "packet 'Reader check 2026-12-01' ending 'Reopened: ...'",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-01T02:21Z",
+   "result": "Independent reader (agent in cse_014eaiSewpjkddgUCo3tu3hj) checked the 8 sentences d3771e5 changed: 15/15 quotations FOUND; 6 same scope; 2 scope defects, so Reopened: (1) married-parent sentence must be limited to a joint return (separate returns: each includes only what each paid); (2) the Form 1040-X sentence must follow the estate 1-year election and not say 'final return'. Two more recommended additions (household services in the Pub 503 pointer; Pub 501 in-law relationships not ended by death or divorce). Recorrection queued.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/assisted-living-tax-deduction-parent.md"
+   },
+   "done_utc": "2026-12-01T02:23Z",
+   "minutes": 3
+  },
+  {
+   "id": "ACQ-339",
+   "task": "Apply the reader check of d3771e5 to assisted-living-tax-deduction-parent on drafts: married-parent joint/separate scope, move and rescope the Form 1040-X sentence, two recommended additions",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "recorrect:assisted-living-tax-deduction-parent:d3771e5",
+   "priority": 1,
+   "evidence": "test.js 669/669; check-guides.js 3440/0; citations 156 resolve; mobile-nav SKIPPED; quotecheck 16/16",
+   "expected_tour_acquisition_value": "gets the page to publish-ready before tax season",
+   "executor": "worker (research and preparation only)",
+   "done_when": "correction commit on drafts with checks passing; packet line; verify task added",
+   "status": "done",
+   "found_utc": "2026-12-01T02:23Z",
+   "result": "Applied on drafts 1331882 the reader check of d3771e5: married-parent sentence limited to a joint return, with Pub 502's separate-returns rule; Form 1040-X sentence moved under the estate 1-year election and no longer says only the final return; Pub 503 pointer now names household services; Pub 501 quotation that in-law relationships are not ended by death or divorce. Checks pass; quotecheck 16/16. Verify task queued.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "drafts 1331882"
+   },
+   "done_utc": "2026-12-01T02:25Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -9434,7 +9478,7 @@
   "picked": "-",
   "why": "Worked: rechecked NEVER IDLE list, nothing open within today's caps; stopped: no-worthwhile-work; resume: monitor 04:13Z, package cut 05:00Z, caps reset 06:00Z"
  },
- "last_verified_action": "ACQ-337 done 2026-12-01T02:21Z: Applied on drafts d3771e5: C-1 (multiple support agreement now limited, in Pub 501's words, to persons who could claim the parent but for the support test; sup…",
+ "last_verified_action": "ACQ-339 done 2026-12-01T02:25Z: Applied on drafts 1331882 the reader check of d3771e5: married-parent sentence limited to a joint return, with Pub 502's separate-returns rule; Form 1040-X sen…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -10198,13 +10242,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSewpjkddgUCo3tu3hj",
-   "utc": "2026-12-01T02:21Z",
+   "utc": "2026-12-01T02:25Z",
    "since_utc": "2026-12-01T02:12Z",
-   "productive_min": 5,
+   "productive_min": 10,
    "deliverables": [
     "guide:drafts a703ba2",
     "review_packet:ops/reviews/assisted-living-tax-deduction-parent.md",
-    "correction:drafts d3771e5"
+    "correction:drafts d3771e5",
+    "verification:ops/reviews/assisted-living-tax-deduction-parent.md",
+    "correction:drafts 1331882"
    ]
   },
   "monitor": {
