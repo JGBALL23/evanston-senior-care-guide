@@ -516,6 +516,8 @@ SRC = {
                                      '(publication 11376)',
                                      'https://www.medicare.gov/publications/'
                                      '11376-your-discharge-planning-checklist.pdf'),
+    "medicare_appeals_original": ('Medicare.gov — Appeals in Original Medicare',
+                                  'https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/original-medicare'),
     "medicare_fast_appeals": ('Medicare.gov — Fast appeals',
                               'https://www.medicare.gov/providers-services/'
                               'claims-appeals-complaints/appeals/fast-appeals'),
@@ -4334,7 +4336,7 @@ GUIDES = [
                    "bathing, feeding or help walking is covered only alongside that "
                    "skilled care &mdash; Medicare does not pay for an aide, or for "
                    "ongoing personal care, by itself."),
-        "sources": srcs("mhha", "mcosts", "medicare_fast_appeals"),
+        "sources": srcs("mhha", "mcosts", "medicare_fast_appeals", "medicare_appeals_original"),
         "body": [
             ("What the home health benefit actually covers", [
                 "<p>Medicare.gov describes home health as a defined set of services "
@@ -4450,9 +4452,19 @@ GUIDES = [
                 "Medicare health plan, such as a Medicare Advantage Plan, "
                 "Medicare.gov states &ldquo;you can request a fast reconsideration "
                 "from your plan, but services will only be covered if there&rsquo;s "
-                "a decision issued in your favor.&rdquo; The page does not say what "
-                "applies after a missed deadline with Original Medicare: call the "
-                "reviewer named on the notice, or 1-800-MEDICARE, straight away. "
+                "a decision issued in your favor.&rdquo; The Fast appeals page does "
+                "not say what applies after a missed deadline with Original "
+                "Medicare. Medicare.gov&rsquo;s page on appeals in Original "
+                "Medicare describes the standard appeal of a claim: start from the "
+                "Medicare Summary Notice (MSN), and &ldquo;You must file your "
+                "appeal by the date in the MSN.&rdquo; It adds: &ldquo;If you miss "
+                "the deadline for appealing, you may still file an appeal and get a "
+                "decision if you can show good cause for missing the "
+                "deadline&rdquo;. The Fast appeals page also says: &ldquo;You may "
+                "need to start a separate appeals process for any items or services "
+                "you get after the decision to end services.&rdquo; If the noon "
+                "deadline has passed, call the reviewer named on the notice, or "
+                "1-800-MEDICARE, straight away. "
                 "For the whole process, who to call and what happens after you "
                 "call, see <a href=\"/guides/medicare-fast-appeal-hospital-rehab-discharge/\">"
                 "how a Medicare fast appeal works</a>.</p>",
