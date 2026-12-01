@@ -171,6 +171,7 @@
   ]
  },
  "log": [
+  "2026-12-01T14:59Z worker (NEVER IDLE 1, PJ03): post texts for Fri 11 Dec Highland Park (P-HP-1211, Illinois health care power of attorney over the holidays) and Sat 12 Dec Edgewater (P-EDG-1212, before the December visits: signs and first steps) added as ready, sources re-read 1 Dec; next unprepared slots: Sun 13 Dec Winnetka, Mon 14 Dec Rogers Park.",
   "2026-11-28T18:00Z worker: em-1128c follow-up draft to City of Evanston Senior Services (PJ06), held until PR #97 is live",
   "2026-11-18T16:28Z session operator (daytime loop): channel verdicts for Facebook caregiver groups, national groups, Reddit, Nextdoor, library events; 6 organizations assessed, 2 Gmail drafts created (City of Evanston Senior Services, North Shore Senior Center); search baseline done (site not visible in the research index)",
   "2026-11-18T16:33Z Search Console: key pages indexed; 1 indexing request (caregiver background check guide); 16 Nov performance 38 impressions, 0 clicks, Medicare cost queries",
@@ -291,7 +292,7 @@
    "text": "Holiday visits are often when adult children first notice a parent struggling: unopened mail, missed medications, a fall nobody mentioned. Our free, independent guide gives Illinois families a first-week plan: what to write down, the yearly Medicare Wellness visit and its memory check, and the one call to make first, the Illinois Department on Aging's Senior HelpLine (1-800-252-8966), with the statewide Adult Protective Services Hotline (1-866-800-1409) for the cases that need it. It names no community and sells nothing: https://evanstonseniorcareguide.com/guides/noticed-changes-in-parent-holiday-visit/?ref=em-1128b\n\nIt may be useful for a seasonal service note.\n\nDisclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.\n\nJoseph Gonzales",
    "checks": "Re-read 2026-11-28 (this session): the guide on package branch claude/package-20261125 (head 2b9e9cf) states the HelpLine number, the Wellness-visit cognitive assessment and the APS hotline as the tip does; sources re-read the same day by web fetch: ilaging.illinois.gov helpline-main (1-800-252-8966, Mon-Fri 8:30-5:00), adult-protective-services page (1-866-800-1409; adults 60+ and 18-59 with disabilities living in the community), medicare.gov yearly-wellness-visits ('Perform a cognitive assessment to look for signs of dementia, including Alzheimer's disease.'). Duplicate check Gmail in:sent to:evanstonroundtable.com: one earlier thread, a guest essay submission to the letters route (tour-questions topic); no tip sent; different route and angle, so not a duplicate, but the operator should know the RoundTable already has an essay from this project under consideration (the pitch plan assumed the essay went to Evanston Now). Before sending: re-read the live page and the three sources that day. Second of at most three proposals in this class before a response is seen (A, B, and at most one more).",
    "words": 122,
-   "go_condition_check": "2026-12-01T15:05Z worker check (PJ02): the named page is live (200); go condition met. Send a few days after em-1128a."
+   "go_condition_check": "2026-12-01T14:59Z worker check (PJ02): the named page is live (200); go condition met. Send a few days after em-1128a."
   },
   {
    "type": "email_draft",
@@ -688,6 +689,40 @@
    "domain_sha256": "8fdf909442d68aa0",
    "proposal": "ops/proposals/ace-senior-care-navigators.md",
    "note": "Class professional referrers (care managers), second of three before a response (after em-1129b). Duplicate check 1 Dec: Gmail in:anywhere for the domain none, no draft to the domain, no state.json hash. About-page quote re-read 1 Dec; landing returned 200. Chicago 1 Dec drafts 2 of 2."
+  },
+  {
+   "type": "post_text",
+   "action_id": "P-HP-1211",
+   "for": "operator",
+   "status": "ready",
+   "venue": "group:346720145710365 Highland Park neighborhood community page (PJ03, slot Fri 11 Dec; its first post is fb-hp-1204 on 4 Dec, cost calculator; no rules posted, re-read on the day)",
+   "not_before_utc": "2026-12-11T15:00Z",
+   "not_after_utc": "2027-01-03T23:00Z",
+   "tag": "fb-hp-1211",
+   "hook": "holiday gatherings as the moment to ask about an Illinois Power of Attorney for Health Care, and what Illinois does when there is none (the surrogate order); not yet posted in any group; differs from 4 Dec's cost hook",
+   "source": "NEVER IDLE (1), ESCG worker cse_014eaiSdksQNGx7TMD4ZGP2L, 1 Dec 2026",
+   "text": "Highland Park families getting together over the holidays: if a parent has never signed an Illinois Power of Attorney for Health Care, this is a good time to ask about it. Without one, the family does not simply decide together. The Illinois Department of Public Health explains that two doctors must certify that a person cannot make their own health care decisions before a health care \"surrogate\" can be appointed, and the surrogate comes from a fixed order of priority: guardian of the person, spouse, any adult child, either parent, any adult brother or sister, any adult grandchild, a close friend, then guardian of the estate. A Power of Attorney for Health Care lets your parent name that person themselves while they still can. The standard Illinois forms are posted on the Department of Public Health's website, and no hospital, doctor or insurer can make signing one a condition of treatment. I wrote a plain-language guide to the four Illinois advance directives and where to find free legal help with them. General information, not legal advice.\n\nSource: Illinois Department of Public Health, Advance Directives: https://dph.illinois.gov/topics-services/health-care-regulation/nursing-homes/advance-directives.html\n\nDisclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.\n\nhttps://evanstonseniorcareguide.com/guides/illinois-advance-directive-power-of-attorney/?ref=fb-hp-1211",
+   "checks": "Read 1 Dec 2026 on dph.illinois.gov advance-directives page: 'Under Illinois law, two doctors must certify that you cannot make health care decisions for yourself before a health care surrogate can be appointed. A health care surrogate can be one of the following persons (in order of priority): guardian of the person, spouse, any adult child(ren), either parent, any adult brother or sister, any adult grandchild(ren), a close friend, or guardian of the estate.'; 'No health care facility, health care professional or insurer can make you execute an advance directive as a condition of providing treatment or insurance.'; the page lists the Power of Attorney for Health Care form (and Spanish). 'free legal help' rests on ilaging.illinois.gov legal assistance (AAA-funded legal aid), cited on the live guide. Only quoted word: \"surrogate\". Scope: Illinois law, which applies to a Highland Park parent. Live guide with ?ref=fb-hp-1211 returned 200 on 1 Dec 2026 and carries the same order and both statements. No figures, so nothing expires on 31 Dec; holiday framing ends early January. Highland Park in the first sentence; disclosure before the link; link last (OP1). Caps on 11 Dec: one that Chicago day, 7 in 7 days with the calendar in the log; group gap 7 days from 4 Dec.",
+   "lane": "distribution",
+   "project": "PJ03",
+   "created_utc": "2026-12-01T14:59Z"
+  },
+  {
+   "type": "post_text",
+   "action_id": "P-EDG-1212",
+   "for": "operator",
+   "status": "ready",
+   "venue": "group:259937747842535 Edgewater Chicago Neighborhood News (PJ03, slot Sat 12 Dec; its first post is fb-edg-1205b on 5 Dec, Medicare observation rule; no rules list, re-read on the day)",
+   "not_before_utc": "2026-12-12T15:00Z",
+   "not_after_utc": "2027-01-03T23:00Z",
+   "tag": "fb-edg-1212",
+   "hook": "before the December holiday visits: what to watch for in a parent and the first steps if something has changed (calendar topic 2, reframed for the coming holidays); not yet posted in this group; differs from 5 Dec's Medicare hook and is worded apart from fb-evsk-1202 and fb-lf-1207b",
+   "source": "NEVER IDLE (1), ESCG worker cse_014eaiSdksQNGx7TMD4ZGP2L, 1 Dec 2026",
+   "text": "Edgewater families who will see a parent over the December holidays: if you only visit a few times a year, changes can show up all at once. Medicare.gov lists what a provider looks for in a memory check: \"trouble remembering, learning new things, concentrating, managing finances, and making decisions about your everyday life.\" If you notice any of that, write down what you saw and when, then ask your parent's doctor for an appointment about it. Medicare Part B's yearly \"Wellness\" visit includes a cognitive assessment, but Medicare.gov also says: \"If you have specific concerns about your health, you should schedule a separate appointment to discuss those.\" A parent in a Medicare Advantage plan should check costs with the plan. For a parent living in Illinois, one call to the Illinois Department on Aging's Senior HelpLine, 1-800-252-8966 (Monday to Friday, 8:30 a.m. to 5 p.m.), reaches staff who can \"evaluate your needs and answer your questions\" and connect you with local care coordination services. I put these steps on one free page; it names no community and asks for nothing.\n\nSources: Medicare.gov, yearly Wellness visits: https://www.medicare.gov/coverage/yearly-wellness-visits\nIllinois Department on Aging, Senior HelpLine: https://ilaging.illinois.gov/resources/helpline-main.html\n\nDisclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.\n\nhttps://evanstonseniorcareguide.com/guides/noticed-changes-in-parent-holiday-visit/?ref=fb-edg-1212",
+   "checks": "Read 1 Dec 2026: medicare.gov/coverage/yearly-wellness-visits ('Perform a cognitive assessment to look for signs of dementia, including Alzheimer's disease. Signs of cognitive impairment include trouble remembering, learning new things, concentrating, managing finances, and making decisions about your everyday life.'; 'If you have specific concerns about your health, you should schedule a separate appointment to discuss those'); ilaging.illinois.gov/resources/helpline-main.html ('evaluate your needs and answer your questions, connect you with local care coordination services'; '1-800-252-8966, Monday throu[gh Friday, 8:30 a.m. to 5:00 p.m.]' as read 30 Nov and the number re-read 1 Dec). Every quotation copied exactly. Scope: Wellness visit stated for Part B with Medicare Advantage named; HelpLine limited to a parent living in Illinois (Edgewater readers' parents may live elsewhere). No dollar figures. Live guide with ?ref=fb-edg-1212 returned 200 on 1 Dec 2026 and carries these steps and both sources. Edgewater in the first sentence; sources in the body; disclosure before the link; link last (OP1). Caps on 12 Dec: one that Chicago day, 7 in 7 days with the calendar in the log; group gap 7 days from 5 Dec.",
+   "lane": "distribution",
+   "project": "PJ03",
+   "created_utc": "2026-12-01T14:59Z"
   }
  ]
 }
