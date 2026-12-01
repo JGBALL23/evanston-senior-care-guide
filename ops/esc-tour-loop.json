@@ -10869,7 +10869,8 @@
   "lock": {
    "holder": "cse_014eaiSfEZZBkScvYsHQUWfE",
    "utc": "2026-12-01T08:57Z",
-   "since_utc": "2026-12-01T08:57Z"
+   "since_utc": "2026-12-01T08:57Z",
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-01T03:59Z"
@@ -15787,9 +15788,9 @@
      123
     ],
     "owner_open": 1,
-    "cooldown_until_utc": "2026-12-01T08:57Z",
-    "last_planned_utc": "2026-11-30T20:57Z",
-    "last_plan_result": "Read 30 Nov 2026: open PRs via gh api. Every publish-ready page is in open batch #120 (adult-day-care, mergeable clean); the five pages of #110 are on main (merged). #106/#109/#112 (Evanston stack) stay with ACQ-322 for the 1 Dec package cut. No other packet with a publish-ready verdict outside a b…",
+    "cooldown_until_utc": "2026-12-01T20:57Z",
+    "last_planned_utc": "2026-12-01T08:57Z",
+    "last_plan_result": "Read 1 Dec 2026: ops/reviews packets (28) against main, drafts and batch #120 build-guides.py; PRs #120 and #123 via gh api (both open, mergeable clean). Every publish-ready page is on main or in batch #120; the Evanston pages (who-to-call, respite) sit in #106/#109/#112 inside package #123. The fo…",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request"
    },
@@ -16042,6 +16043,7 @@
    }
   ],
   "log": [
+   "2026-12-01T08:57Z publish +0: Read 1 Dec 2026: ops/reviews packets (28) against main, drafts and batch #120 build-guides.py; PRs #120 and #123 via gh api (both open, mergeable clean). Every…",
    "2026-12-01T06:28Z distribution +0: Distribution lane, 1 Dec 2026: read planner lane state, growth.json ready (27 items: post texts ready for every operator slot 2, 3, 4, 5, 6, 7, 8 and 10 Dec, t…",
    "2026-12-01T06:10Z build +0: Planned build on 1 Dec 2026 with the evidence of the asset-gaps sweep of this session (Search Console read of 25 Nov in this start's payload; Google autocomple…",
    "2026-11-30T20:57Z publish +0: Read 30 Nov 2026: open PRs via gh api. Every publish-ready page is in open batch #120 (adult-day-care, mergeable clean); the five pages of #110 are on main (me…",
@@ -16080,8 +16082,7 @@
    "2026-11-27T07:06Z build +0: This session built the one need with fresh evidence (holiday-visit guide, F01; ported to #90). DEMAND.md Open holds ACQ-118 (waits on ilga.gov). Adult day serv…",
    "2026-11-27T06:47Z demand +0: Search Console queries (25 Nov read): every Medicare/assisted living, nursing home, VA caregiver, advance directive, QMB, home-delivered-meals and MSP query ma…",
    "2026-11-27T06:47Z search +0: Search Console read 25 Nov (pages and queries in the 27 Nov payload, same read): Medicare page 781 imp pos 32.5 -> new section PR #93 (frontier F02) and title/…",
-   "2026-11-26T17:34Z build +0: 26 Nov 17:45Z: no new Search Console read since 25 Nov 20:35Z (already examined 26 Nov 01:35Z: the Medicare/assisted-living/nursing-home queries land on does-m…",
-   "2026-11-26T17:34Z publish +0: 26 Nov 17:45Z: drafts has 10 guides not on main (main 32, drafts 42); all 10 have packets and are in publish batch #90 inside package #91 (open, clean); no pac…"
+   "2026-11-26T17:34Z build +0: 26 Nov 17:45Z: no new Search Console read since 25 Nov 20:35Z (already examined 26 Nov 01:35Z: the Medicare/assisted-living/nursing-home queries land on does-m…"
   ],
   "budget_hours_per_day": 0,
   "budget_hours_per_week": 0,
@@ -16126,9 +16127,9 @@
     "evidence": "git diff of main...drafts for new guide slugs; each draft's own cited sources, fetched and read now.",
     "output": "One review task per page (key review:<slug>), worked under the review rules of procedure step 7: quotation checker, wording, the scope rule, figures, links, advice; packet at ops/reviews/<slug>.md with its table, counts line and verdict. Never a page this session built. Deliverable type review_packet.",
     "why": "A draft only helps families once Joseph publishes it; a verified packet turns that into a few-minute decision.",
-    "last_checked_utc": "2026-11-30T20:57Z",
-    "next_check_utc": "2026-12-01T08:57Z",
-    "last_result": "drafts 19be138 vs main read 30 Nov 2026: one drafts-only guide slug (adult-day-care-medicare-illinois-va); its packet carries counts, verdict and 'Corrections verified' (reader agent, 19be138) and it is ported in open publish batch #120 (clean). No draft without a packet. Nothing to add.",
+    "last_checked_utc": "2026-12-01T08:57Z",
+    "next_check_utc": "2026-12-01T20:57Z",
+    "last_result": "Read 1 Dec 2026: drafts build-guides.py (56 slugs) vs main (54) and batch #120 (58): no drafts page is outside main or the batch, and every one of the 4 batch pages plus the Evanston pages has a packet in ops/reviews/ with the counts line and Corrections verified. Nothing unreviewed.",
     "last_added": 0
    },
    {
@@ -16283,6 +16284,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-01T08:57Z draft-review +0: Read 1 Dec 2026: drafts build-guides.py (56 slugs) vs main (54) and batch #120 (58): no drafts page is outside main or the batch, and every one of the 4 batch …",
    "2026-12-01T06:02Z search-console +0: Checked 1 Dec 2026: this start's Make Search Console payload carries read=2026-11-25T20:35Z, the same read already in cloud.json scoreboard.search_console and …",
    "2026-12-01T05:27Z asset-gaps +1: Read 1 Dec 2026: Search Console read of 25 Nov in this start's payload (73 queries with 3+ impressions; every one has a live guide: Medicare and assisted livin…",
    "2026-12-01T05:13Z publish-ready +0: Checked 1 Dec 2026: slugs in build-guides.py on drafts (head be896c9) against main (12499a5) and package #123 (6367391). Three drafts pages are not on main: ad…",
@@ -16341,8 +16343,7 @@
    "2026-11-26T00:32Z draft-review +0: main 4dc2468 has 32 guide slugs, drafts 2c15ef1 has 40: the 8 not on main all have packets in ops/reviews/ (7 in publish batch #90; long-term-care-insurance-as…",
    "2026-11-26T00:32Z channel-yield +0: Last 7 days (cloud.json per_tag, scoreboard to 25 Nov): Facebook is the only channel with genuine visitors: fb-rp-1122 7, fb-evsk-1125 3 (25 Nov, Evanston/Skok…",
    "2026-11-26T00:31Z search-console +0: Make read 25 Nov 20:35Z (26 Oct-22 Nov, data only 16-22 Nov): 1242 impressions, 2 clicks, avg pos 32.8; 74 queries >=3 impr. 63% of impressions go to does-medi…",
-   "2026-11-25T13:16Z publish-ready +0: Same read as the publish plan pass at 13:2xZ: 7 qualifying pages all in #90, unchanged on drafts since porting; the LTC-insurance page waits for verification o…",
-   "2026-11-25T12:28Z live-accuracy +2: quotecheck --all on main 4dc2468 (unchanged since last check): 32 live guides, same 1 NOT FOUND (pace, in #89) and 2 NEAR MATCH (preadmission in #89; VDC audit…"
+   "2026-11-25T13:16Z publish-ready +0: Same read as the publish plan pass at 13:2xZ: 7 qualifying pages all in #90, unchanged on drafts since porting; the LTC-insurance page waits for verification o…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
