@@ -9151,10 +9151,11 @@ GUIDES = [
                 "rights&rdquo; among the reasons to contact an ombudsman. Call the "
                 "Department on Aging&rsquo;s <strong>Senior HelpLine at "
                 "1-800-252-8966 (711 TRS)</strong>. The brochure&rsquo;s back page "
-                "lists <strong>1-847-448-8696</strong> for the City of Evanston and, "
-                "on the same line of its regional list, <strong>1-888-401-8200</strong> "
-                "for &ldquo;All except Evanston&rdquo;; for a community outside the "
-                "city, use that number or the Senior HelpLine.</p>",
+                "lists, under Area 13, <strong>1-847-448-8696</strong> for the City "
+                "of Evanston and <strong>1-888-401-8200</strong> for &ldquo;All "
+                "except Evanston&rdquo;; other areas have their own numbers on that "
+                "list, so for a community outside Evanston, check the brochure&rsquo;s "
+                "list for its area or call the Senior HelpLine.</p>",
                 "<p>If you are still unsure which level of care fits, the "
                 '<a href="/">free six-question assessment</a> on this site can help '
                 "you think it through. It asks for no name, no email and no phone "
