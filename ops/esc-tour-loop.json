@@ -228,6 +228,27 @@
    "priority": 2,
    "score": 4.0,
    "found_utc": "2026-12-01T12:30Z"
+  },
+  {
+   "id": "ACQ-393",
+   "task": "Build a guide: how long it takes to move a parent into assisted living in Illinois, step by step (tour, the community's own pre-admission assessment and the physician's certification Illinois requires for licensed assisted living, the contract, move-in), and what makes it faster or slower; Supportive Living and nursing home paths where they differ. Cites the Assisted Living and Shared Housing rules (77 Ill. Adm. Code 295) on ilga.gov, which drafts' check-guides does not allow, so build it as a review pull request against main the way #130 was. Start no earlier than 2 Dec 2026 (Chicago): the day's 4 new pages were built on 1 Dec.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:how-long-to-move-into-assisted-living-illinois",
+   "evidence": "Google autocomplete read 1 Dec 2026: 'how long does it take to get into assisted living' returns 8 suggestions incl. 'how long does it take to get someone into assisted living', 'how long does it take to move into assisted living', 'how long does it take to get approved for assisted living'. Illinois Council on Aging minutes 18 Sep 2018 (ilaging.illinois.gov) state licensed assisted living needs a physician certification for admission and SLP does not (to be re-checked against the current rule). No guide on main or drafts (60 and 57 slugs read 1 Dec) and no DEMAND.md line covers the move-in timeline.",
+   "expected_tour_acquisition_value": "Answers the question a family asks right before booking tours; the page's natural next step is the tour checklist and the tour request, so it sits on the last step of the tour path.",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 3,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the guide built to ROUTINE.md rules, every claim read from its official source, the five checks and quotecheck passing, and an independent reader's packet; or a verdict that the official sources do not support a useful page",
+   "score": 4.0,
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-01T17:42Z",
+   "not_before_utc": "2026-12-02T06:00Z",
+   "note": "Held to the next Chicago day: 4 new pages were built on 1 Dec (NEVER IDLE cap)."
   }
  ],
  "completed": [
@@ -11699,12 +11720,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfCPqTWuMQu7bVC3ZD",
-   "utc": "2026-12-01T17:41Z",
+   "utc": "2026-12-01T17:42Z",
    "since_utc": "2026-12-01T17:33Z",
    "productive_min": 7,
    "deliverables": [
     "pr:PR #137"
-   ]
+   ],
+   "current": {
+    "what": "plan:build",
+    "since_utc": "2026-12-01T17:42Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-01T15:43Z"
@@ -16562,9 +16587,9 @@
      132
     ],
     "owner_open": 3,
-    "cooldown_until_utc": "2026-12-01T18:10Z",
-    "last_planned_utc": "2026-12-01T06:10Z",
-    "last_plan_result": "Planned build on 1 Dec 2026 with the evidence of the asset-gaps sweep of this session (Search Console read of 25 Nov in this start's payload; Google autocomplete for five stems read 1 Dec; h1 of every guide on main and in package #123; DEMAND.md on drafts be896c9). The lane already holds six live t…",
+    "cooldown_until_utc": "",
+    "last_planned_utc": "2026-12-01T17:42Z",
+    "last_plan_result": "Planned build on 1 Dec 2026 from fresh evidence: Google autocomplete read 1 Dec for 10 stems (move-in timeline, reverse mortgage, telling a parent with dementia about a move, what to bring, memory care Evanston, assisted living near Evanston, waiting list, respite stay, trial stay, selling the hous…",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count."
    },
    {
@@ -16853,6 +16878,7 @@
    }
   ],
   "log": [
+   "2026-12-01T17:42Z build +1: Planned build on 1 Dec 2026 from fresh evidence: Google autocomplete read 1 Dec for 10 stems (move-in timeline, reverse mortgage, telling a parent with dementi…",
    "2026-12-01T09:45Z demand +0: Second demand pass 1 Dec 2026: DEMAND.md Open on drafts now holds 3 topics (rate increase after reassessment, paid family caregiver, couples moving together ad…",
    "2026-12-01T09:45Z search +0: Search lane planned 1 Dec 2026. Read: a crawl of all 58 URLs in the live sitemap today (every page 200, self-canonical, one JSON-LD block, titles 69-99 and des…",
    "2026-12-01T09:44Z demand +1: Demand lane planned 1 Dec 2026: DEMAND.md Open on drafts holds 2 topics (one slot). Checked main (54) and drafts (56) slugs, DEMAND.md Open and Done, Make Sear…",
@@ -16891,8 +16917,7 @@
    "2026-11-27T19:14Z build +1: Read Search Console 25 Nov read (home-help coverage queries), DEMAND.md Open/Done, slugs on main and drafts, CareScout 2025 Illinois tables, public caregiver Q…",
    "2026-11-27T07:06Z distribution +0: F05 answered: operator writes its own posts; cap frees 29 Nov 15:08Z; no pending facebook_post action for step 8b; D1 set to watch. Nothing passes.",
    "2026-11-27T07:06Z conversion +0: Tour-path beacons now readable (F03): 0 assessment starts, 0 tour-form views in the last 24 h; conversion changes wait until 30 genuine visitors reach a step (…",
-   "2026-11-27T07:06Z publish +0: Batch #90 now holds all 11 verified worker pages (holiday guide added eea57b7); package #91 re-cut 27 Nov; #93 verified for the 28 Nov package. Nothing else qu…",
-   "2026-11-27T07:06Z build +0: This session built the one need with fresh evidence (holiday-visit guide, F01; ported to #90). DEMAND.md Open holds ACQ-118 (waits on ilga.gov). Adult day serv…"
+   "2026-11-27T07:06Z publish +0: Batch #90 now holds all 11 verified worker pages (holiday guide added eea57b7); package #91 re-cut 27 Nov; #93 verified for the 28 Nov package. Nothing else qu…"
   ],
   "budget_hours_per_day": 0,
   "budget_hours_per_week": 0,
