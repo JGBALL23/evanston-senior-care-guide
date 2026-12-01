@@ -10100,10 +10100,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-01T06:10Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-352 done, ACQ-322 done, ACQ-332 done, ACQ-331 done, ACQ-325 done, ACQ-354 done, ACQ-355 done, ACQ-356 done, ACQ-357 done, ACQ-358 done, ACQ-359 done, ACQ-360 done, ACQ-353 ready",
-  "why": "Worked: cut package #123 (5 guides, printable, byline, assessment name) and re-cut it with #124, #125, #126 verified; stopped: time; resume: ACQ-353 build and ilga retries 06:45Z"
+  "utc": "2026-12-01T06:29Z",
+  "event": "Make controller: completion of cse_014eaiSd6ZHoFSF4wtVLQd2v",
+  "picked": "ACQ-329 done, ACQ-361 done, ACQ-362 done, ACQ-363 done, ACQ-364 done, ACQ-353 dropped, ACQ-118/238/243/349/350 postponed 24h (ilga.gov 503)",
+  "why": "Worked: memory care payment guide built, reviewed, corrected, verified and added to package #123 (4th cut); move-in checklist dropped (no allowed source); stopped: no-worthwhile-work; resume: 08:57Z sweeps"
  },
  "last_verified_action": "ACQ-364 done 2026-12-01T06:28Z: Ported pay-for-memory-care-illinois (packet publish-ready after corrections, Corrections verified, drafts 162cf86) into open batch #120 as 9336734 (description…",
  "last_stop": {
@@ -10867,27 +10867,70 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbL37PCNmHXHrQzW92",
-   "utc": "2026-12-01T06:28Z",
-   "since_utc": "2026-12-01T06:11Z",
-   "deliverables": [
-    "guide:drafts f5e45ed",
-    "verdict:ACQ-353",
-    "review_packet:ops/reviews/pay-for-memory-care-illinois.md",
-    "correction:drafts 162cf86",
-    "verification:drafts 162cf86",
-    "publish_pr:#120 9336734; #123 4887497"
-   ],
-   "productive_min": 12,
-   "current": {
-    "what": "plan:distribution",
-    "since_utc": "2026-12-01T06:28Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-01T03:59Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbL37PCNmHXHrQzW92",
+    "start_utc": "2026-12-01T06:11Z",
+    "end_utc": "2026-12-01T06:29Z",
+    "launch": "completion of cse_014eaiSd6ZHoFSF4wtVLQd2v",
+    "outcome": "Worked: memory care payment guide built, reviewed, corrected, verified and added to package #123 (4th cut); move-in checklist dropped (no allowed source); stopped: no-worthwhile-work; resume: 08:57Z sweeps",
+    "done": 6,
+    "changed": 14,
+    "tasks": "ACQ-329 done, ACQ-361 done, ACQ-362 done, ACQ-363 done, ACQ-364 done, ACQ-353 dropped, ACQ-118/238/243/349/350 postponed 24h (ilga.gov 503)",
+    "next": "no",
+    "wake_minutes": 118,
+    "next_due_utc": "2026-12-01T08:57Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.4,
+    "budget_used_hours_7d": 16.9,
+    "productive_min": 12,
+    "deliverables": [
+     "guide:drafts f5e45ed",
+     "verdict:ACQ-353",
+     "review_packet:ops/reviews/pay-for-memory-care-illinois.md",
+     "correction:drafts 162cf86",
+     "verification:drafts 162cf86",
+     "publish_pr:#120 9336734; #123 4887497"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "build: ACQ-329 built and published into batch; ACQ-353 dropped (allowed hosts do not carry move-in steps); rechecks: 5 ilga-dependent tasks postponed (WebFetch 503 on lrb.ilga.gov and ilga.gov JCAR); plan: distribution +0 (all slots to 10 Dec prepared, page not live); build cooling until 18:10Z, publish until 08:57Z, demand 09:35Z, search 09:58Z; fallback resting until 12:42Z after 00:42Z exhaustion; frontier none open; projects none due; package cut and recut done",
+    "resume_when": "08:57Z planner cooldown and draft-review sweep; 09:33Z demand-questions sweep; a merge of #123; ilga.gov readable (retry 2 Dec 06:2xZ)",
+    "sweep_due_left": [],
+    "sessions_24h": 31,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSd6ZHoFSF4wtVLQd2v",
     "start_utc": "2026-12-01T04:12Z",
@@ -15590,98 +15633,35 @@
       "rest_hours": 12
      }
     }
-   },
-   {
-    "run": "cse_014eaiSdDK6VjczHrPrWrgM1",
-    "start_utc": "2026-11-26T01:13Z",
-    "end_utc": "2026-11-26T01:35Z",
-    "launch": "completion of cse_014eaiSdvHByATtNdterRhh7",
-    "outcome": "Worked: 5 live guides audited (4 corrected and verified in #89), 1 new drafts guide built, reviewed and verified publish-ready",
-    "done": 19,
-    "changed": 32,
-    "tasks": "ACQ-113..117,119..132 done; ACQ-118 waiting_on_data; ACQ-133,134 ready",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-11-26T05:00Z",
-    "plan_due": false,
-    "saturated": [
-     "search",
-     "conversion"
-    ],
-    "budget_used_hours_24h": 2.6,
-    "budget_used_hours_7d": 4.3,
-    "productive_min": 21,
-    "deliverables": [
-     "correction:d7724d0",
-     "verification:d7724d0",
-     "correction:63284d5",
-     "verification:63284d5",
-     "guide:317f6fb",
-     "correction:c160353",
-     "verification:c160353",
-     "review_packet:ops/reviews/hospital-discharge-not-safe-to-go-home.md",
-     "correction:09af0cb",
-     "correction:9b44298",
-     "verification:09af0cb",
-     "correction:99ef6ed",
-     "audit:ops/reviews/live/va-nursing-home-and-respite-care.md",
-     "verification:99ef6ed",
-     "correction:95e9903",
-     "verification:9b44298",
-     "verification:95e9903",
-     "correction:2b3b34e",
-     "verification:2b3b34e"
-    ],
-    "stop_reason": "time",
-    "considered": "technical: audits of advance-directive (3 corr), DME (3 corr + 2 additions), elder-abuse (3 rounds), VA nursing (holds), all verified by fresh-context readers; build: planned +2 then +0 (cooling to 13:35Z), built hospital-discharge-not-safe-to-go-home (publish-ready after 2 correction rounds), rate-change guide blocked by unreachable ilga.gov; fallback: quality +2 twice, search 0 (no uncovered Search Console query), needs 0 (rate-change sources unreachable); publish/package: cut window opens 05:00Z, not this session's; search, conversion: saturated waiting on Joseph; monitor not due (last 00:26Z). Handing the two queued audits to the next session because this session's context is long after…",
-    "resume_when": "now: two ready audits (ACQ-133, ACQ-134); 05:00Z daily package cut; ACQ-118 after 27 Nov 01:30Z",
-    "sweep_due_left": [],
-    "sessions_24h": 5,
-    "handoff": null,
-    "package": {
-     "due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 4,
-     "avenue_classes": [
-      "needs",
-      "quality",
-      "search"
-     ],
-     "tasks_added": 4,
-     "concluded": null
-    }
    }
   ],
   "next": {
-   "written_utc": "2026-12-01T06:10Z",
-   "eligible_now": 2,
+   "written_utc": "2026-12-01T06:29Z",
+   "eligible_now": 0,
    "next_due": [
     {
-     "utc": "2026-12-01T06:45Z",
-     "what": "ACQ-118"
-    },
-    {
-     "utc": "2026-12-01T06:45Z",
-     "what": "ACQ-238"
-    },
-    {
-     "utc": "2026-12-01T06:45Z",
-     "what": "ACQ-243"
-    },
-    {
-     "utc": "2026-12-01T06:45Z",
-     "what": "ACQ-349"
-    },
-    {
-     "utc": "2026-12-01T06:45Z",
-     "what": "ACQ-350"
-    },
-    {
-     "utc": "2026-12-01T06:57Z",
+     "utc": "2026-12-01T08:57Z",
      "what": "planner cooldown ends"
+    },
+    {
+     "utc": "2026-12-01T08:57Z",
+     "what": "sweep angle draft-review"
+    },
+    {
+     "utc": "2026-12-01T09:33Z",
+     "what": "sweep angle demand-questions"
+    },
+    {
+     "utc": "2026-12-01T12:00Z",
+     "what": "ACQ-348"
+    },
+    {
+     "utc": "2026-12-01T12:42Z",
+     "what": "backlog discovery"
+    },
+    {
+     "utc": "2026-12-01T15:00Z",
+     "what": "project step"
     }
    ]
   },
@@ -15714,7 +15694,7 @@
    "owner_actions": [],
    "note": "2026-12-01T06:28Z fourth cut by the ESCG worker (cse_014eaiSbL37PCNmHXHrQzW92, after ACQ-364): batch #120 at 9336734 (pay-for-memory-care-illinois ported; Corrections verified) merged into #123; built-file conflict in _dist/guides/index.html resolved by rebuilding -> 4887497; rebuild clean (64 URLs), every suite passes (check-mobile-nav not run: websockets), quotecheck 16/16; #120 and #123 titles and bodies rewritten in place. | 2026-12-01T06:10Z third cut by the ESCG worker (cse_014eaiSd6ZHoFSF4wtVLQd2v, after ACQ-358/360): #126 at 5fea763 (A2 added and verified) merged into #123 -> c2091ea; rebuild clean, every suite passes, quotecheck 16/16; #123 body rewritten in place. | 2026-12-01T06:05Z second cut by the ESCG worker (cse_014eaiSd6ZHoFSF4wtVLQd2v, after ACQ-325/331/332): #124 (14b585b, accuracy, verified), #125 (22e73ba), #126 (244f5e6, verified) merged into #123 without conflict -> 6254cfc; rebuild clean (63 URLs), every suite passes (check-mobile-nav not run: websockets), quotecheck 13/13 and 13/13; #123 title and body rewritten in place. | 2026-12-01T05:03Z first cut by the ESCG worker (cse_014eaiSd6ZHoFSF4wtVLQd2v, ACQ-352 with ACQ-322): new package #123 from main 12499a5 merging #120 (4e7e675), #106 (7ec720e), #109 (38d3228), #112 (0f72972), #121 (b49d407), #122 (8c020a0); built-file conflicts only (_dist/guides/index.html on #106 and #109) resolved by rebuilding; one rebuild commit so byline and assessment name reach the new guides -> 6367391; rebuild clean (63 URLs), every suite passes (check-mobile-nav not run: websockets), quotecheck 48/48 FOUND on the five new guides. | 2026-11-30T10:16Z second cut by the ESCG worker (cse_014eaiSao23oSz82u9bb61X7, ACQ-322) after #114 merged at 09:48Z: new package #119 from main 4752c12 with #105 at 851e5f3 (main merged into #105: SOURCES-LIST UNION in SRC and GUIDES; RELATED of illinois-nursing-home-resident-rights per the supervisor's keep-both decision: bed-hold kept, nursing-homes-evanston replaces illinois-care-facility-complaint, which the page text already links) -> bbbc729; rebuild clean (58 URLs), all suites pass (check-mobile-nav not run: websockets), quotecheck 1/1. | 2026-11-30T09:19Z sixth cut by the ESCG worker (cse_014eaiSe5wNUBxHLWf7WibG9, after ACQ-320): #118 at 9486de1 (illinois-advance-directive-power-of-attorney search title and description) merged into #114 without conflict -> 0a46dae; rebuild clean, all suites pass (check-mobile-nav not run: websockets), quotecheck 5/5; #114 title and body rewritten in place. | 2026-11-30T07:30Z fifth cut by the ESCG worker (cse_014eaiSbYCr8LqoFfqd1ZK8B, after ACQ-317/ACQ-319): accuracy #117 at 3da572e (illinois-medicaid-estate-recovery hardship-waiver deadline; every commit verified) merged into #114 without conflict -> 6950708; rebuild clean, all suites pass (check-mobile-nav not run: websockets), quotecheck 14/14; #114 title and body rewritten in place. | 2026-11-30T07:19Z fourth cut by the ESCG worker (cse_014eaiSbYCr8LqoFfqd1ZK8B, after ACQ-314/ACQ-316): #116 at 9c12ee1 (va-nursing-home-and-respite-care, Illinois Veterans' Homes admission and cost; contains #111; Corrections verified) merged into #114 without conflict -> 8c2babc; rebuild clean, all suites pass (check-mobile-nav not run: websockets), quotecheck 41/41; #114 title and body rewritten in place. | 2026-11-30T06:38Z third cut by the ESCG worker (cse_014eaiSe7Ws8vgQmthUHLCKE, ACQ-310): #110 at 4be42e8 (rehab-hospital-or-nursing-home-rehab-medicare, Corrections verified) merged into #114 with a SOURCES-LIST UNION (SRC, GUIDES, RELATED, CARDS end entries; parses, no duplicate key) -> ad2f5fe; rebuild clean (57 URLs), all suites pass (check-mobile-nav not run: websockets); #110 and #114 titles and bodies rewritten in place. | 2026-11-30T06:03Z second cut by the ESCG worker (cse_014eaiSbpGEwmv1cHqCCxptd): #115 (care cost calculator, PJ09; Corrections verified) merged into #114 with a SOURCES-LIST UNION (GUIDES, CARDS, RELATED end entries) -> fbe3cb4; rebuild clean, all suites pass (check-mobile-nav not run: websockets); title and body rewritten in place. | 2026-11-30T05:00Z cut by the ESCG worker (cse_014eaiSemuCBhs9LZMfj6169, ACQ-297) as new PR #114 from main f6ef68e (#102 merged 29 Nov 09:44Z): #110, #107 (SRC union), #108, #111, #113 (after its fix 715b0d5, ACQ-296) -> 8d89f3f. Rebuild clean, all eleven suites pass, check-mobile-nav not run (websockets). OUT: #105 stack (related-list conflict with #110), #104. | Previous: 29 Nov 05:18Z cut by the ESCG worker (cse_014eaiSfD51uwrdEz93TW2cV, ACQ-234) on a new branch from main 86b8b6a (#91 merged 28 Nov 21:16Z): #101, #97, #98, #99, #100 merged -> b6eb609; #99 conflicted with the batch in _dist only, rebuilt. Rebuild clean, all eleven suites pass, quotecheck 27/27, 22/22, 8/8, 5/5. #90 superseded (its only leftover duplicates #101). Previous: package #91 (claude/package-20261125) merged 28 Nov 21:16Z, live 21:30Z. Second cut 29 Nov 05:25Z by the same session: #103 (VA caregiver search title, 4bf86bf) merged clean -> ecd4c00; rebuild clean, all eleven suites pass; t"
   },
-  "next_discovery": "Next: daily package cut 05:00Z (publish batch #120 now 3 guides; #106, #109, #112 per ACQ-322), then 06:00Z tasks ACQ-325/329/331/332 and the Chicago-day caps reset. Nothing waits on Joseph except the ONLY YOU items (Evanston Now essay, two optional calls).",
+  "next_discovery": "Next: 08:57Z planner cooldown and draft-review sweep, 09:33Z demand-questions sweep; backlog discovery rests until 12:42Z. Package #123 (6 new guides incl. the memory care payment guide) waits on the supervising session merge; ilga.gov-dependent tasks retry 2 Dec.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
