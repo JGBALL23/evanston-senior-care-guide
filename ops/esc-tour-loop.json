@@ -14928,8 +14928,8 @@
    {
     "utc": "2026-11-28T21:36Z",
     "by": "supervisor",
-    "rule": "OWNER'S WORD. 28 Nov 2026: \"I want you to deploy, publish, and do everything. I want everything it takes to get evanstonseniorcareguide a bunch of tours\". 30 Nov 2026: \"the only the thing that needs checking is money. Other than that it's a big yes every time as long as it's focused on to getting tours for the business\". So never park work behind Joseph's approval. The supervising session merges each checked daily package and answers every yes or no you used to wait on him for: write it in owner_review_needed. Mark a thing as his ONLY when it needs money, his own hands (a password, a code, a phone call, being somewhere) or a fact only he knows, and say which in one line. ROLE AND LIMITS are unchanged for you: you never merge, publish, send or spend, and every gate and reader stays. Prefer what brings Evanston and North Shore families to the tour request.",
-    "revised_utc": "2026-12-01T01:28Z"
+    "rule": "OWNER'S WORD. 28 Nov 2026: \"I want you to deploy, publish, and do everything. I want everything it takes to get evanstonseniorcareguide a bunch of tours\". 30 Nov 2026: \"the only the thing that needs checking is money. Other than that it's a big yes every time as long as it's focused on to getting tours for the business\". So never park work behind Joseph's approval. The supervising session merges each checked daily package and answers every yes or no you used to wait on him for: write it in owner_review_needed. Mark a thing as his ONLY when it needs money, his own hands (a password, a code, a phone call, being somewhere) or a fact only he knows, say which in one line and go on at once; never wait. ROLE AND LIMITS are unchanged for you: you never merge, publish, send or spend, and every gate and reader stays. Prefer what brings Evanston and North Shore families to the tour request.",
+    "revised_utc": "2026-12-01T01:31Z"
    },
    {
     "utc": "2026-11-29T15:45Z",
@@ -14983,7 +14983,7 @@
     "evidence": "ops/reviews/ packets with verdict publish-ready; main's own 'Publish guide' commits as the porting pattern.",
     "output": "One review pull request per session (a batch) from branch claude/publish-batch-<YYYYMMDD>-<n>, cut from the newest open publish branch, with one commit per page; merging the newest publishes everything in the stack.",
     "outcome": "guides live on the site sooner",
-    "owner_wip_limit": 3,
+    "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [
      120
@@ -15048,7 +15048,7 @@
     "evidence": "Genuine visitors measured at each step (cloud.json metrics and scoreboard). A conversion change waits for 30 genuine visitors at that step; tracking fixes are the exception.",
     "output": "A review pull request for tracking or for a measured step; never the tour form's fields, its consent text, the privacy notice or how Westminster Place is presented.",
     "outcome": "tour-form views and tour requests",
-    "owner_wip_limit": 3,
+    "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
     "open_prs": [
      121
@@ -15065,7 +15065,7 @@
     "evidence": "opportunity_map items in the distribution lane, scouts SC1 to SC6 and channel_yield (D1 local posts: 8 shipped, 4 to 5 genuine visitors as of 22 Nov, the only channel with measured visitors).",
     "output": "Post texts prepared for the outreach operator within its posting cap; owner lines for steps only Joseph can take.",
     "outcome": "genuine visitors by ref tag",
-    "owner_wip_limit": 3,
+    "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
     "open_prs": [],
     "owner_open": 6,
@@ -15080,7 +15080,7 @@
     "evidence": "opportunity_map items in referral_partnerships with verdict ACT; channel_yield (11 referral emails and 0 replies as of 22 Nov; class R1 closed).",
     "output": "One Gmail draft per ACT target for the outreach operator (step 8c limits apply).",
     "outcome": "organization replies, placements live, referral visitors",
-    "owner_wip_limit": 3,
+    "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
     "open_prs": [
      112
@@ -18154,6 +18154,13 @@
    "heard_in": "supervising chat (30 Nov 19:27 Chicago), in answer to the supervisor's account of what it now does without asking, what takes one word from him each time and what it never does",
    "for": "supervisor, worker and operator",
    "applied": "2026-12-01: standing rule. Spending is the only thing checked with him. Everything else that serves tour requests is a yes: the supervising session decides it and reports afterwards, and the worker no longer parks work as waiting on him (addendum 6 rewritten). Three things still reach him, because they need him in person and not his permission: a password or a code for a new account, a fact only he knows (which address and phone number may be public, how fast he answers a tour request), and one look at a text that goes out under his name in an outside publication. Unchanged by this: nothing false or pressing toward families, nothing that misdescribes Westminster Place, no invented reviews, no spam; every check, gate and off-switch stays, and if the platform refuses an action the supervisor tells him in one line and does not go around it."
+  },
+  {
+   "utc": "2026-12-01T01:30Z",
+   "said": "Yes I understand you can reach me but you SHOULD NEVER STOP. If you need to ask me then send the chat here then go on to the next [...] plan IMMEDIATELY. That's mandatory",
+   "heard_in": "supervising chat (30 Nov 19:30 Chicago; one expletive left out of this public record)",
+   "for": "supervisor and worker",
+   "applied": "2026-12-01: no plan waits for his answer. A question for him is written down once (owner_review_needed for the worker; the supervising chat for the supervisor) and the next plan is started at once. Addendum 6 says so. The limit on how many items of a lane may wait on him or on the operator before that lane takes no new work is raised from 3 to 30 for conversion, publish, distribution and partnerships (technical, demand and search have had 30 since 29 Nov), so that an unanswered question or an unposted text no longer stops a lane."
   }
  ],
  "strategy": {
