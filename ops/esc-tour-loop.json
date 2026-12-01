@@ -10341,10 +10341,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-01T10:44Z",
+  "utc": "2026-12-01T11:13Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
   "picked": "none (step 8 operator prep only)",
-  "why": "Worked: Gmail draft em-1201c (Cornerstone Caregiving Northbrook, home care class, first) ready for the operator; stopped: no-worthwhile-work; resume: ACQ-348 at 12:00Z, backlog discovery 12:42Z"
+  "why": "Worked: Gmail draft em-1129c (ACE Senior Care Navigators, care managers) ready for the operator; stopped: no-worthwhile-work; resume: ACQ-348 at 12:00Z, backlog discovery 12:42Z"
  },
  "last_verified_action": "ACQ-238 done 2026-12-01T10:35Z: Audit of the live guide check-illinois-inspection-records: 10 claims scope-checked against 210 ILCS 45/3-210, 1-128.5, 1-129, 1-130, 1-132, 210 ILCS 9/10, 9/11…",
  "last_stop": {
@@ -10426,7 +10426,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "12:00Z ACQ-348 (quote checklist statute lines, once ACQ-334 is live); 12:42Z backlog discovery; 15:33Z the paid-family-caregiver DEMAND topic becomes buildable by the worker if the 6 AM routine skips it; tomorrow 05:00Z package cut takes #130 and #131. Waiting on Joseph/supervisor: package #129 and decision A (#127).",
+ "next_discovery": "12:00Z ACQ-348 (quote checklist statute lines, once ACQ-334 is live); 12:42Z backlog discovery; 15:33Z the paid-family-caregiver DEMAND topic becomes buildable by the worker if the 6 AM routine skips it; 2 Dec: Gmail drafts for Northshore Eldercare and St. Philip proposals; 05:00Z package cut. Waiting on Joseph/supervisor: package #129 and decision A (#127).",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -11109,14 +11109,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeMevtHSoAMUQYFmYb",
-   "utc": "2026-12-01T11:13Z",
-   "since_utc": "2026-12-01T11:12Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-01T03:59Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeMevtHSoAMUQYFmYb",
+    "start_utc": "2026-12-01T11:12Z",
+    "end_utc": "2026-12-01T11:13Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: Gmail draft em-1129c (ACE Senior Care Navigators, care managers) ready for the operator; stopped: no-worthwhile-work; resume: ACQ-348 at 12:00Z, backlog discovery 12:42Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none (step 8 operator prep only)",
+    "next": "no",
+    "wake_minutes": 30,
+    "next_due_utc": "2026-12-01T12:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.0,
+    "budget_used_hours_7d": 15.1,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "work_now false at 11:11Z; took lock under NEVER IDLE. GSC payload read 25 Nov already recorded. (1) Facebook: post texts ready for every slot 2-10 Dec plus banked January. (2) Referrers: ACE Senior Care Navigators proposal (due on or after 1 Dec) made into Gmail draft, Chicago 1 Dec drafts 2 of 2 now used; Northshore Eldercare and St. Philip due 2 Dec. (3) Live pages cap 3 used (#125, #126, #131). (4) New pages cap 4 used; drafts push window closed 10:45-13:15Z. (5) Strategy lab: S01-S21 answered, frontier 0 open. Monitor not due (15:59Z); plan not due; no sweep or project due; package cut done today; backlog discovery resting until 12:42Z.",
+    "resume_when": "12:00Z ACQ-348 due; 12:42Z backlog discovery; 15:33Z paid-family-caregiver DEMAND topic buildable if the 6 AM routine skipped it; a new Make Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 30,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSefBd1gR51j5Q7a8Do",
     "start_utc": "2026-12-01T10:42Z",
@@ -15749,64 +15798,10 @@
      ],
      "open_left": 0
     }
-   },
-   {
-    "run": "cse_014eaiSah6rgKCpixbDvmA6L",
-    "start_utc": "2026-11-27T19:12Z",
-    "end_utc": "2026-11-27T19:33Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: built, reviewed, corrected and verified a home care vs assisted living Illinois comparison and ported it into batch #90; stopped: no-worthwhile-work; resume: channel-yield sweep 00:32Z or the 05:00Z package cut",
-    "done": 7,
-    "changed": 12,
-    "tasks": "ACQ-191 done, ACQ-192 done, ACQ-193 done, ACQ-194 done (reopened 3 sentences), ACQ-195 done, ACQ-196 done (corrections verified), ACQ-197 done",
-    "next": "no",
-    "wake_minutes": 269,
-    "next_due_utc": "2026-11-28T00:32Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 1.4,
-    "budget_used_hours_7d": 6.9,
-    "productive_min": 11,
-    "deliverables": [
-     "resource:drafts 73e991c",
-     "review_packet:ops/reviews/home-care-or-assisted-living-illinois.md",
-     "correction:drafts 7dfe57f",
-     "verification:ops/reviews/home-care-or-assisted-living-illinois.md (Reader check 2026-11-27)",
-     "correction:drafts 2dd30a6",
-     "verification:ops/reviews/home-care-or-assisted-living-illinois.md",
-     "publish_pr:#90 220233f"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "plan build +1 (home care vs AL) then +0 on a second pass; plan publish +0 (cooling until 28 Nov 07:14Z); sweeps asset-gaps +0 (same evidence as the plan pass) and live-accuracy +0 (only check-illinois-inspection-records unaudited, its 9 ilga.gov sources unreachable); frontier F08 watch (city sources outside the citation gate); F09 skipped (Reddit still 403, other venues already on the map); monitor not due (last 18:25Z), Search Console read of 25 Nov already recorded; package window closed (next cut 05:00Z); backlog fallback resting until 06:35Z; demand cooling until 06:47Z, search until 29 Nov 06:47Z",
-    "resume_when": "sweep angle channel-yield due 2026-11-28T00:32Z; daily package cut 05:00Z; a merge of package #91; a new Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 4,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 1,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f08"
-     ],
-     "open_left": 12
-    }
    }
   ],
   "next": {
-   "written_utc": "2026-12-01T10:44Z",
+   "written_utc": "2026-12-01T11:13Z",
    "eligible_now": 0,
    "next_due": [
     {
