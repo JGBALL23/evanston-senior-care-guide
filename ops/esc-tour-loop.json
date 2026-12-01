@@ -11188,8 +11188,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeyeNiaEMHii2iQcoS",
-   "utc": "2026-12-01T12:27Z",
-   "since_utc": "2026-12-01T12:27Z"
+   "utc": "2026-12-01T12:29Z",
+   "since_utc": "2026-12-01T12:27Z",
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-01T03:59Z"
@@ -16567,6 +16568,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-01T12:29Z",
+     "run": "cse_014eaiSeyeNiaEMHii2iQcoS",
+     "key": "frontier-f21",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 1 Dec 2026: Copyhackers' \"Questions to Ask Yourself Before Review Mining\" and \"Unleashing the Power of Review Mining\" (two URLs, same post); two web searches for public family questions on choosing assisted living in Evanston/Illinois (directories only, no family discussion readable); main a376f81 title, descript…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-01T00:42Z",
      "run": "cse_014eaiScjrcCTfjh3YMCjQ7W",
      "key": "needs-how-to-talk-to-parent-about-assisted-living",
@@ -18392,6 +18404,23 @@
      "run": "cse_014eaiScovS4XD9jwFboYvDL",
      "added": 0,
      "result": "Read 1 Dec 2026: marketingscience.info/how-brands-grow (general Institute page; ideas taken from the question's own statement); the live tour checklist PDF (carries the site address), the live holiday-visit guide (Google Calendar reminder for 11 Jan 2027, ref cal-jan); the 25 Nov Search Console read in this start's payload (no query naming the site); scoreboard notes (one returning visitor 26-27 Nov); PJ10. Findable-later pieces exist; their use is not yet measurable. Test already running (PJ10, name queries in later reads). No task. Verdict watch; reopens after 11 Jan 2027 or on a name query…"
+    },
+    {
+     "id": "F21",
+     "priority": 3,
+     "lever": "the words families use",
+     "question": "Voice-of-customer message mining as Joanna Wiebe (Copyhackers) teaches it: collect the exact words customers use about their problem and put those words in headlines and first lines. What words do families deciding about a parent's care in Evanston and Illinois use in public questions and in this site's own search queries, and where do the headlines and first screens of the pages families reach most (home page, /assisted-living-evanston/, the Medicare guide) use different words? Is there a clear mismatch that a small fix would close?",
+     "evidence": "Copyhackers' own published articles on message mining and voice-of-customer research, read by you today; public family questions (venue kind and date only, never names or links to posts); the Search Console queries in cloud.json scoreboard; the live pages' title, h1 and first lines on main.",
+     "output": "A note ops/strategy/S22-<slug>.md built as ops/strategy/README.md says, with ONE test, metric and kill date; a clear headline or first-line fault on a page visitors reach becomes a fix PR under BUILD WHAT YOU FIND. Verdict act, watch or drop.",
+     "why": "Source list in ops/strategy/README.md (Voice-of-customer mining, not yet a question). Make Search Console read of 25 Nov 2026: 1,242 impressions, 2 clicks; families' own query words are the cheapest evidence of what a headline should say.",
+     "status": "explored",
+     "added_utc": "2026-12-01T12:28Z",
+     "added_by": "cse_014eaiSeyeNiaEMHii2iQcoS",
+     "verdict": "watch",
+     "explored_utc": "2026-12-01T12:29Z",
+     "run": "cse_014eaiSeyeNiaEMHii2iQcoS",
+     "added": 0,
+     "result": "Read 1 Dec 2026: Copyhackers' \"Questions to Ask Yourself Before Review Mining\" and \"Unleashing the Power of Review Mining\" (two URLs, same post); two web searches for public family questions on choosing assisted living in Evanston/Illinois (directories only, no family discussion readable); main a376f81 title, description and h1 of the home page, /assisted-living-evanston/ and 13 guides with impressions; cloud.json Make Search Console read of 25 Nov. Finding: the pages with impressions already use their queries' words (Medicare title and $0 description, VA nursing-home title from ACQ-284, home…"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",

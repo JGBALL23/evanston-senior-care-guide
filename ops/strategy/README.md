@@ -43,7 +43,7 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - ~~BJ Fogg's behavior model (motivation, ability, prompt), applied to the step from reading a guide to opening the tour form.~~ (S16, 1 Dec)
 - ~~Nielsen Norman Group's usability heuristics, applied to the tour path on a phone.~~ (S20, 1 Dec)
 - Conversion research as CXL teaches it (heuristic review, then evidence from analytics), applied to the three most visited pages.
-- Voice-of-customer mining (Joanna Wiebe): the exact words families use in public questions, set against our headlines.
+- ~~Voice-of-customer mining (Joanna Wiebe): the exact words families use in public questions, set against our headlines.~~ (F21, 1 Dec)
 - ~~Byron Sharp, How Brands Grow: reach before loyalty; what "being easy to find and easy to remember" means for a local guide.~~ (S21, 1 Dec)
 - Gary Vaynerchuk's content model: one long piece becomes many small ones; which guides can become post texts, newsletter blurbs and a column for local press.
 - David Meerman Scott, newsjacking: tying a guide to a local news event the same day (for the local press project).
@@ -81,3 +81,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 | S19 | 2026-12-01 | strategy/calendar, main guides, queue | every 2027 moment has a page or queued task except tax season, whose guide (ACQ-212) waits on #104 | ACQ-212 live by 1 Feb once #104 merges | watch |
 | S20 | 2026-12-01 | nngroup.com, 10 usability heuristics | the path passes 8 of 10; weak: one action under five names, and a long result | one name for the assessment everywhere (with S07, S16) at 30 arrivals | watch |
 | S21 | 2026-12-01 | marketingscience.info (general page only) | the findable-later pieces exist (name, checklist with address, January reminder); no evidence yet of their use | PJ10 counts through January; name queries in the next reads | watch |
+- F21 families' own words vs our headlines (1 Dec 2026): watch. Titles of the pages with impressions already carry their queries' words; only gap a 4-impression query. ops/strategy/F21-families-own-words.md
