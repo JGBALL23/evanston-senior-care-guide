@@ -10895,10 +10895,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-01T17:32Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-380 done, ACQ-381 done, ACQ-382 done, ACQ-383 done, ACQ-384 done, ACQ-385 done, ACQ-386 done, ACQ-387 done, ACQ-388 done, ACQ-389 done, ACQ-390 done, ACQ-391 dropped-verdict done",
-  "why": "Worked: 3 PRs (#133 outside links, #134 VA respite, #135 publish batch), 18 frontier answers, 2 posts, reply templates; stopped: no-worthwhile-work; resume: planner 18:10Z"
+  "utc": "2026-12-01T17:43Z",
+  "event": "Make controller: completion of cse_014eaiSdo9a9aAZ9LgFyzQoY",
+  "picked": "ACQ-392 done (PR #137); ACQ-393 waiting_on_data until 2026-12-02T06:00Z",
+  "why": "Worked: share-card fix PR #136 and per-guide share cards PR #137 (ACQ-392); build planned +1 (ACQ-393, 2 Dec)"
  },
  "last_verified_action": "ACQ-392 done 2026-12-01T17:41Z: Opened review PR #137 (branch claude/per-guide-share-cards-20261201, 119b5e8 from main): tools/make_share_cards.mjs draws share-cards/<slug>.jpg (1200x630, ~65…",
  "last_stop": {
@@ -10980,7 +10980,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "Next: planner cooldown ends 18:10Z, sweep draft-review 20:57Z, channel-yield 2 Dec 00:13Z, package cut 2 Dec 05:00Z (it should carry #133, #134, #135 and offer the day's one new decision from L02a, L03a, I08a, F28a; FOR THE OPERATOR: I02a Updates-tab filter, I06a URL Inspection of nine silent guides; FOR THE SUPERVISOR: G1 drafts gate hosts). Email outreach still composed only in Gmail's own window (ACQ-379).",
+ "next_discovery": "Next: sweep draft-review and publish lane 20:57Z, channel-yield 2 Dec 00:13Z, package cut 2 Dec 05:00Z (should now also carry #136 share-card meta and #137 per-guide share cards with #133-#135), ACQ-393 move-in timeline guide from 2 Dec 06:00Z (review PR against main, cites ilga.gov). FOR THE OPERATOR: I02a, I06a; email outreach only from Gmail compose (ACQ-379).",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -11719,22 +11719,80 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSfCPqTWuMQu7bVC3ZD",
-   "utc": "2026-12-01T17:42Z",
-   "since_utc": "2026-12-01T17:33Z",
-   "productive_min": 7,
-   "deliverables": [
-    "pr:PR #137"
-   ],
-   "current": {
-    "what": "plan:build",
-    "since_utc": "2026-12-01T17:42Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-01T15:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSfCPqTWuMQu7bVC3ZD",
+    "start_utc": "2026-12-01T17:33Z",
+    "end_utc": "2026-12-01T17:43Z",
+    "launch": "completion of cse_014eaiSdo9a9aAZ9LgFyzQoY",
+    "outcome": "Worked: share-card fix PR #136 and per-guide share cards PR #137 (ACQ-392); build planned +1 (ACQ-393, 2 Dec)",
+    "done": 1,
+    "changed": 4,
+    "tasks": "ACQ-392 done (PR #137); ACQ-393 waiting_on_data until 2026-12-02T06:00Z",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-01T20:57Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 6.6,
+    "budget_used_hours_7d": 14.6,
+    "productive_min": 7,
+    "deliverables": [
+     "pr:PR #137"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "INSPECT rota: I09 shared-link cards done (only rota item not yet inspected today; I01-I08 done earlier today). LEARN: no open L question; L01-L04 answered today; candidate new sources (caregiver research, local news, realtors, hospitals, hospice, campus, apartments, schools) already covered by F23-F29, S12, F26 or today's channel explorations, so none added. Plan: build lane planned (+1). Publish lane cooling until 20:57Z. Sweep: none due (draft-review 20:57Z). Frontier: list empty. Package: cut done today; next window 2 Dec 05:00Z. Daily caps: 4 new pages built on 1 Dec.",
+    "resume_when": "2026-12-01T20:57Z sweep angle draft-review and publish lane; 2026-12-02T05:00Z package cut; ACQ-393 from 2026-12-02T06:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 36,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 1,
+     "avenue_classes": [
+      "quality"
+     ],
+     "tasks_added": 1,
+     "concluded": {
+      "utc": "2026-12-01T17:43Z",
+      "run": "cse_014eaiSfCPqTWuMQu7bVC3ZD",
+      "explorations": 1,
+      "avenue_classes": [
+       "quality"
+      ],
+      "tasks_added": 1,
+      "skipped": "quality avenue done this session (I09); needs, search, channels and frontier avenues were explored 22 times between 16:36Z and 17:32Z today by the previous session (fallback.recent), and the 10 fresh…",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "planning: build",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
     "start_utc": "2026-12-01T16:27Z",
@@ -16381,89 +16439,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbLGzqqhWfy7gHtQH7",
-    "start_utc": "2026-11-28T18:03Z",
-    "end_utc": "2026-11-28T18:04Z",
-    "launch": "completion of cse_014eaiSepzj1UCJVbtZmLbox",
-    "outcome": "Worked: search-demand project discovery found no project (25 Nov Search Console read already mined; 3 candidates dropped); stopped: no-worthwhile-work; resume: next lens or next Make Search Console read",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-11-28T18:46Z",
-    "plan_due": false,
-    "saturated": [
-     "demand"
-    ],
-    "budget_used_hours_24h": 2.6,
-    "budget_used_hours_7d": 9.0,
-    "productive_min": 2,
-    "deliverables": [
-     "discovery:search-demand no project"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "project discovery lens search-demand: no project (SLP pos 8 too small and covered, complaint page not decision-stage, benefit access off-topic, VA caregiver outside band and explored 26 Nov); projects PJ01-PJ07 none due; frontier none open; package done today; plan and sweeps cooling until 18:46Z (publish-ready, planner) and 19:28Z (asset-gaps); demand-questions and draft-review waiting on Joseph",
-    "resume_when": "next project-discovery lens (local-intent) in the next session; planner cooldown and publish-ready angle at 18:46Z; next Make Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 13,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-11-28T18:04Z",
-      "run": "cse_014eaiSbLGzqqhWfy7gHtQH7",
-      "covered_by": "project discovery",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "search-demand",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "local-intent",
-      "visitors",
-      "calendar",
-      "assets",
-      "benchmarks"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "project discovery: lens local-intent, visitors, calendar, assets, benchmarks",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-01T17:32Z",
-   "eligible_now": 1,
+   "written_utc": "2026-12-01T17:43Z",
+   "eligible_now": 2,
    "next_due": [
-    {
-     "utc": "2026-12-01T18:10Z",
-     "what": "planner cooldown ends"
-    },
     {
      "utc": "2026-12-01T20:57Z",
      "what": "sweep angle draft-review"
@@ -16483,6 +16464,10 @@
     {
      "utc": "2026-12-02T05:03Z",
      "what": "sweep angle asset-gaps"
+    },
+    {
+     "utc": "2026-12-02T05:03Z",
+     "what": "sweep angle publish-ready"
     }
    ]
   },
@@ -18613,16 +18598,14 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after an empty conclusion discovery rests 12 hours, doubling to 96.",
    "last_conclusion": {
-    "utc": "2026-12-01T17:32Z",
-    "run": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
-    "explorations": 24,
+    "utc": "2026-12-01T17:43Z",
+    "run": "cse_014eaiSfCPqTWuMQu7bVC3ZD",
+    "explorations": 1,
     "avenue_classes": [
-     "channels",
-     "frontier",
-     "search"
+     "quality"
     ],
-    "tasks_added": 3,
-    "skipped": null,
+    "tasks_added": 1,
+    "skipped": "quality avenue done this session (I09); needs, search, channels and frontier avenues were explored 22 times between 16:36Z and 17:32Z today by the previous session (fallback.recent), and the 10 fresh…",
     "rest_hours": 0
    }
   },
