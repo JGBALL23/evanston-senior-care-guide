@@ -10467,10 +10467,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-01T13:16Z",
+  "utc": "2026-12-01T13:28Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-378 done",
-  "why": "Worked: Meals on Wheels NEI proposal offering the now-live who-to-call printable (ACQ-378) and PJ08 step recorded; stopped: no-worthwhile-work; resume: PJ02 project step 15:00Z, monitor 15:59Z"
+  "picked": "-",
+  "why": "Worked: nothing due, no new evidence; stopped: no-worthwhile-work; resume: project step 15:00Z"
  },
  "last_verified_action": "ACQ-378 done 2026-12-01T13:15Z: Proposal ops/proposals/mow-nei-who-to-call-sheet.md ready for the outreach operator: Meals on Wheels Northeastern Illinois (Evanston), first offer anywhere of …",
  "last_stop": {
@@ -10552,7 +10552,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "12:00Z ACQ-348 (quote checklist statute lines, once ACQ-334 is live); 12:42Z backlog discovery; 15:33Z the paid-family-caregiver DEMAND topic becomes buildable by the worker if the 6 AM routine skips it; 2 Dec: Gmail drafts for Northshore Eldercare and St. Philip proposals; 05:00Z package cut. Waiting on Joseph/supervisor: package #129 and decision A (#127).",
+ "next_discovery": "15:00Z project step; 15:59Z monitor; 17:13Z sweep publish-ready, 17:27Z asset-gaps; 18:10Z planner; 2 Dec 00:35Z backlog discovery, 05:00Z package cut, 15:45Z ACQ-377 couple topic. Waiting on Joseph/supervisor: package #129 and decision A (#127).",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -11235,14 +11235,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeEGAfKgTb1PGf7Nuo",
-   "utc": "2026-12-01T13:27Z",
-   "since_utc": "2026-12-01T13:27Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-01T03:59Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeEGAfKgTb1PGf7Nuo",
+    "start_utc": "2026-12-01T13:27Z",
+    "end_utc": "2026-12-01T13:28Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: nothing due, no new evidence; stopped: no-worthwhile-work; resume: project step 15:00Z",
+    "done": 0,
+    "changed": 0,
+    "tasks": "-",
+    "next": "no",
+    "wake_minutes": 92,
+    "next_due_utc": "2026-12-01T15:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.5,
+    "budget_used_hours_7d": 14.1,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "STATUS work_now false: no ready task, plan cooling to 18:10Z, no sweep angle due (publish-ready 17:13Z, asset-gaps 17:27Z), backlog discovery resting to 2026-12-02T00:35Z, frontier list empty (42 explored, 22 in 24h), package cut done for 1 Dec, monitor due 15:59Z, project step due 15:00Z. NEVER IDLE: (1) facebook post texts ready through 10 Dec (10 ready); (2) referrer email drafts 9 ready and unsent, more would be padding; (3) live-page review PRs today already #125 #126 #131 #132 (3/day reached); (4) new pages: no uncovered evidence-backed topic beyond ACQ-377 (waiting to 2 Dec 15:45Z); Medicare guide 781 impressions/0 clicks already explored 00:41Z with same 25 Nov GSC read, no new evid…",
+    "resume_when": "2026-12-01T15:00Z project step, then 15:59Z monitor and 17:13Z sweep publish-ready; or a new Search Console read newer than 2026-11-25T20:35Z",
+    "sweep_due_left": [],
+    "sessions_24h": 33,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScGVZKn4CWeea3bG9U",
     "start_utc": "2026-12-01T13:12Z",
@@ -15909,52 +15958,10 @@
      "explored": [],
      "open_left": 0
     }
-   },
-   {
-    "run": "cse_014eaiSdzfMyqt4Vbo7uFGvh",
-    "start_utc": "2026-11-28T05:57Z",
-    "end_utc": "2026-11-28T05:59Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: monitor (site OK, 0 tour requests, 0 replies, no merges) and draft-review sweep (+0); stopped: no-worthwhile-work; resume: 06:30Z ACQ-118, ACQ-164 and a project step fall due",
-    "done": 0,
-    "changed": 2,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 30,
-    "next_due_utc": "2026-11-28T06:30Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.6,
-    "budget_used_hours_7d": 8.1,
-    "productive_min": 1,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "monitor: done (Search Console read 25 Nov already recorded); event waits ACQ-012/017/102 (PRs #81/#85/#89 still open), ACQ-007 owner; no unapplied owner decisions; draft-review sweep: 12 drafts all with verified packets, +0; plan not due (planner cooldown until 06:47Z); frontier not due (20 answered in 24h, list empty); backlog fallback resting until 08:26Z; projects none due until 06:30Z; package for 28 Nov already cut 05:16Z, recut not due; ACQ-118 and ACQ-164 not_before 06:30Z (outside 30-min grace)",
-    "resume_when": "2026-11-28T06:30Z: ACQ-118 (ilga.gov recheck), ACQ-164 and a project step due; 06:31Z publish-ready sweep; 06:47Z planner cooldown ends",
-    "sweep_due_left": [],
-    "sessions_24h": 9,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    }
    }
   ],
   "next": {
-   "written_utc": "2026-12-01T13:16Z",
+   "written_utc": "2026-12-01T13:28Z",
    "eligible_now": 0,
    "next_due": [
     {
