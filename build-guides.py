@@ -9186,7 +9186,8 @@ GUIDES = [
                    "are certified as dementia care settings, and nursing homes. A "
                    "veteran or surviving spouse on a VA pension may qualify for Aid "
                    "and Attendance, and some parents have long-term care insurance or "
-                   "a life insurance policy that can help."),
+                   "a life insurance policy with long-term care or accelerated "
+                   "benefits that can help."),
         "sources": srcs("medicare_ltc_cov", "idph_alz_plan", "hfs_slf",
                         "hfs_ltc_clients", "va_aa", "idoi_ltc", "mhospice"),
         "body": [
@@ -9207,10 +9208,12 @@ GUIDES = [
                 "<p>For dementia support while a parent still lives at home, "
                 '<a href="/guides/medicare-guide-model-dementia-care/">the guide to '
                 "Medicare help with dementia care and respite at home</a> covers "
-                "what is available. If a doctor certifies that your parent is "
-                "terminally ill with a life expectancy of 6 months or less, "
-                "Medicare&rsquo;s hospice benefit is available, but Medicare.gov "
-                "warns: &ldquo;You may have to pay for "
+                "what is available. If your parent has Medicare Part A, the hospice "
+                "doctor and their regular doctor (if they have one) certify that "
+                "they are terminally ill with a life expectancy of 6 months or "
+                "less, and they accept comfort care instead of care to cure the "
+                "illness and sign a statement choosing hospice, Medicare&rsquo;s "
+                "hospice benefit is available, but Medicare.gov warns: &ldquo;You may have to pay for "
                 "room and board if you live in a facility (like a nursing home) and "
                 "choose to get hospice care.&rdquo; "
                 '<a href="/guides/medicare-hospice-benefit-explained/">The hospice '
@@ -9224,19 +9227,23 @@ GUIDES = [
                 "private pay through an establishment contract.&rdquo; "
                 '<a href="/guides/illinois-memory-care-assisted-living/">The guide to '
                 "what Illinois requires of memory care</a> lists what to ask about "
-                "to ask about the contract and the price, and "
+                "the contract and the price, and "
                 '<a href="/guides/assisted-living-cost-illinois/">the guide to '
                 "assisted living costs in Illinois</a> covers typical charges.</p>",
             ]),
             ("Supportive Living dementia care settings: Medicaid for an assisted living model", [
                 "<p>Illinois&rsquo; Supportive Living Program is run by the "
                 "Department of Healthcare and Family Services (HFS) under a Medicaid "
-                "waiver. IDPH&rsquo;s plan says its dementia care setting program "
+                "waiver. IDPH&rsquo;s plan says the SLP dementia care setting program "
                 "&ldquo;was developed in response to requests by providers and "
                 "families for an affordable assisted living model for residents with "
-                "dementia.&rdquo; It also says: &ldquo;There are currently 20 SLP "
+                "dementia.&rdquo; IDPH&rsquo;s 2026&ndash;2029 plan also says: "
+                "&ldquo;There are currently 20 SLP "
                 "dementia care settings with approximately 520 apartments.&rdquo;</p>",
-                "<p>For a resident on Medicaid, HFS&rsquo;s resident fact sheet "
+                "<p>HFS&rsquo;s resident fact sheet describes the program as serving "
+                "older persons aged 65 and over, or persons aged 22 to 64 with "
+                "physical disabilities, who would otherwise need nursing facility "
+                "care. For a resident on Medicaid, the fact sheet "
                 "says: &ldquo;Each Medicaid-eligible resident must have income equal "
                 "to or greater than the current SSI and must contribute all but $120 "
                 "(PNA) each month to the provider for lodging and meals.&rdquo; Most "
@@ -9246,8 +9253,8 @@ GUIDES = [
                 "&ldquo;can charge a different rate for private pay residents and "
                 "must accept the Department's rate for services rendered on behalf "
                 "of Medicaid-eligible persons.&rdquo;</p>",
-                "<p>With about 20 such settings statewide, check before you count "
-                "on one. "
+                "<p>With about 20 such settings statewide when the plan was written, "
+                "check before you count on one. "
                 '<a href="/guides/illinois-supportive-living-program/">The guide to '
                 "the Supportive Living Program</a> explains who qualifies and what "
                 "HFS&rsquo;s Cook County list showed near Evanston. HFS&rsquo;s fact "
@@ -9278,7 +9285,9 @@ GUIDES = [
                 "someone who gets a VA pension and meets at least one of its "
                 "requirements, one of which is: &ldquo;You need another person to "
                 "help you perform daily activities, like bathing, feeding, and "
-                "dressing&rdquo;. "
+                "dressing&rdquo;. VA.gov adds: &ldquo;Note: You can&rsquo;t get Aid "
+                "and Attendance benefits and Housebound benefits at the same "
+                "time.&rdquo; "
                 '<a href="/guides/va-aid-and-attendance-benefit/">The guide to Aid '
                 "and Attendance</a> explains the pension rules and how to apply, and "
                 '<a href="/guides/va-nursing-home-and-respite-care/">the guide to VA '
@@ -9290,9 +9299,12 @@ GUIDES = [
                 "prolonged physical illness, a disability or a cognitive impairment "
                 "such as Alzheimer's disease often needs long-term care.&rdquo; It "
                 "lists among long-term care services &ldquo;care in a nursing home or "
-                "care in an assisted living facility&rdquo;, and says: &ldquo;You can "
-                "also get long-term care benefits through a life insurance "
-                "policy.&rdquo; What a particular policy pays for, and when, is set "
+                "care in an assisted living facility&rdquo;. Under its heading on "
+                "where to look for long-term care insurance, it says: &ldquo;You "
+                "can also get long-term care benefits through a life insurance "
+                "policy.&rdquo;, meaning a policy bought with long-term care "
+                "benefits. An ordinary life policy your parent already owns pays "
+                "them only if it includes such a benefit. What a particular policy pays for, and when, is set "
                 "by the policy, so ask the insurance company in writing whether it "
                 "covers memory care in assisted living and what your parent must "
                 "show to start a claim.</p>",
