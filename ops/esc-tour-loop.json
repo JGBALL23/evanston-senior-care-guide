@@ -287,8 +287,10 @@
    "executor": "worker (research and preparation only)",
    "done_when": "review PR against main open with the line on both guides, build and all suites pass, quotation checker FOUND on both slugs, verify-live task queued or finished by an independent reader, PR number in planner/lanes[id=search]/open_prs",
    "score": 6.0,
-   "status": "ready",
-   "found_utc": "2026-12-01T19:43Z"
+   "status": "waiting_on_owner",
+   "found_utc": "2026-12-01T19:43Z",
+   "note": "Blocked by the citation-host gate: alz.org is not an allowed host (check-guides.js PRIMARY_HOSTS; ROUTINE.md). Tried: illinois.gov sources for the Helpline (none found by search), City of Evanston Dementia Friendly page (allowed host; curl 403, fetch text has no Helpline sentence). Decision for the next package: may guides cite alz.org's Helpline page for the Helpline only (as irs.gov was opened for tax rules)? Yes = supervisor adds the host; then this task runs unchanged. Details: ops/proposals/L14-memory-care-helpline-line.md.",
+   "owner_question": "May guides cite alz.org's 24/7 Helpline page, for the Helpline only? Yes adds one allowed host and lets two memory care guides point families to the free Helpline and support groups; 1 minute."
   }
  ],
  "completed": [
@@ -11795,7 +11797,11 @@
    "productive_min": 2,
    "deliverables": [
     "data:ops/research/worker-effort-2026-12-01.md"
-   ]
+   ],
+   "current": {
+    "what": "ACQ-396",
+    "since_utc": "2026-12-01T19:44Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-01T15:43Z"
