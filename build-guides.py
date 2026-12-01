@@ -8909,7 +8909,14 @@ GUIDES = [
                 "state, Publication 502 says each can include only the medical "
                 "expenses each actually paid (payments from a joint checking account "
                 "in which both have the same interest count as paid equally unless "
-                "shown otherwise).</p>",
+                "shown otherwise). If they live in a community property state and "
+                "file separate returns, Publication 502 says &ldquo;any medical "
+                "expenses paid out of community funds are divided equally. "
+                "Generally, each of you should include half the expenses.&rdquo; "
+                "Expenses paid from one spouse&rsquo;s separate funds can be "
+                "included only by the spouse who paid them, and the publication "
+                "points to IRS Publication 555 for couples in a community property "
+                "state who do not file a joint return.</p>",
                 "<p><strong>If you pay,</strong> Publication 502 lets you include "
                 "medical expenses you paid for your dependent, as long as your parent "
                 "was your dependent either when the care was given or when you paid. "
