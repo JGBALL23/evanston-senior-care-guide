@@ -396,19 +396,19 @@
    "note_append": "2026-12-01 cse_014eaiSewpjkddgUCo3tu3hj: postponed with ACQ-118 (same sources, same blocker); rechecks together at 06:45Z. The sources (210 ILCS 9/90, 77 Ill. Adm. Code 295) are for the supervising session or operator to fetch (FOR THE OPERATOR line), not for Joseph."
   },
   {
-   "id": "ACQ-336",
-   "task": "Review assisted-living-tax-deduction-parent under the review rules",
+   "id": "ACQ-338",
+   "task": "Verify the corrections to assisted-living-tax-deduction-parent",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:assisted-living-tax-deduction-parent",
+   "key": "verify:assisted-living-tax-deduction-parent:d3771e5",
    "priority": 1,
-   "evidence": "drafts commit a703ba2 (ACQ-212 build, cse_014eaiSewpjkddgUCo3tu3hj)",
+   "evidence": "drafts commit d3771e5 (ACQ-337)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/assisted-living-tax-deduction-parent.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-01T02:16Z"
+   "found_utc": "2026-12-01T02:21Z"
   }
  ],
  "completed": [
@@ -9381,6 +9381,49 @@
    },
    "done_utc": "2026-12-01T02:16Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-336",
+   "task": "Review assisted-living-tax-deduction-parent under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:assisted-living-tax-deduction-parent",
+   "priority": 1,
+   "evidence": "packet counts line: Quotations checked: 13. Claims scope-checked: 25. Scope defects: 1. Corrections required: 1.",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/assisted-living-tax-deduction-parent.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-01T02:16Z",
+   "result": "Independent reader (agent in cse_014eaiSewpjkddgUCo3tu3hj) reviewed assisted-living-tax-deduction-parent at drafts a703ba2: 13 quotations FOUND, 25 claims scope-checked, 1 scope defect (C-1: the multiple support agreement sentence dropped Pub 501's limit to persons who could claim the parent but for the support test), 5 recommended additions (spouse's payments, 1040-X after a filed final return, nursing services in another care facility, Pub 503 pointer, in-laws/step-parents and the spouse-filing-jointly exception). Verdict: publish-ready after corrections.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/assisted-living-tax-deduction-parent.md"
+   },
+   "done_utc": "2026-12-01T02:19Z"
+  },
+  {
+   "id": "ACQ-337",
+   "task": "Apply the review packet corrections and recommended additions to assisted-living-tax-deduction-parent on drafts (C-1, A-1 to A-5)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:assisted-living-tax-deduction-parent",
+   "priority": 1,
+   "evidence": "test.js 669/669; check-guides.js 3440/0; citations 156 resolve; mobile-nav SKIPPED; quotecheck 15/15",
+   "expected_tour_acquisition_value": "gets the page to publish-ready so it can enter the package before tax season",
+   "executor": "worker (research and preparation only)",
+   "done_when": "correction commit on drafts with the five checks and quotecheck passing; 'Corrections applied' line in the packet; verify task added",
+   "status": "done",
+   "found_utc": "2026-12-01T02:19Z",
+   "result": "Applied on drafts d3771e5: C-1 (multiple support agreement now limited, in Pub 501's words, to persons who could claim the parent but for the support test; support from others does not count) and A-1 to A-5 (spouse's payments on a joint return; you or your spouse filing jointly; step-parents and parents-in-law as qualifying relatives; nursing services in another care facility; Pub 503 pointer without its conditions; Form 1040-X after a filed final return). Five checks and quotecheck 15/15 pass. Verify task queued.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "drafts d3771e5"
+   },
+   "done_utc": "2026-12-01T02:21Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -9391,7 +9434,7 @@
   "picked": "-",
   "why": "Worked: rechecked NEVER IDLE list, nothing open within today's caps; stopped: no-worthwhile-work; resume: monitor 04:13Z, package cut 05:00Z, caps reset 06:00Z"
  },
- "last_verified_action": "ACQ-212 done 2026-12-01T02:16Z: Built on drafts a703ba2: /guides/assisted-living-tax-deduction-parent/ ('Can we deduct our parent's assisted living or memory care costs, and who claims them?'…",
+ "last_verified_action": "ACQ-337 done 2026-12-01T02:21Z: Applied on drafts d3771e5: C-1 (multiple support agreement now limited, in Pub 501's words, to persons who could claim the parent but for the support test; sup…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -10155,16 +10198,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSewpjkddgUCo3tu3hj",
-   "utc": "2026-12-01T02:17Z",
+   "utc": "2026-12-01T02:21Z",
    "since_utc": "2026-12-01T02:12Z",
-   "productive_min": 4,
+   "productive_min": 5,
    "deliverables": [
-    "guide:drafts a703ba2"
-   ],
-   "current": {
-    "what": "ACQ-334",
-    "since_utc": "2026-12-01T02:16Z"
-   }
+    "guide:drafts a703ba2",
+    "review_packet:ops/reviews/assisted-living-tax-deduction-parent.md",
+    "correction:drafts d3771e5"
+   ]
   },
   "monitor": {
    "last_utc": "2026-11-30T16:13Z"
