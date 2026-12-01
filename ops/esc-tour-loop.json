@@ -312,6 +312,21 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-01T22:31Z",
    "note": "1 Dec Chicago live-page slots used (#131, #132, #134, #139); open the PR in the 2 Dec slot"
+  },
+  {
+   "id": "ACQ-401",
+   "task": "Cut one package NOW (do not wait for the usual cut time) from every open, verified pull request against main: #129 (holds #128), #130, #131, #132, #133, #134, #135, #136, #137, #138, #139. Leave #127 out: it changes a check and waits for the owner. Follow the package rules of the procedure: one branch from the current head of main, each pull request's own commits merged in, conflicts in build-guides.py resolved by keeping every side's content, _dist and sitemaps produced by the build script only, every suite of the publish script run on the final tree. A reader check stays valid only where the merged text is identical to what was verified: say so per page. If one pull request does not merge in cleanly or fails a suite, leave it out and say why. In the package description list every ilga.gov address the package cites, one per line, so the supervising session can open them in a browser in one pass.",
+   "workstream": "publish",
+   "source": "supervisor",
+   "key": "package-cut-20261201-evening",
+   "priority": 1,
+   "evidence": "1 Dec 2026 23:50Z: eleven verified pull requests are open against main and each carries its own rebuilt copy of the site, so they cannot be merged one after another; only a package can go live. Two of them correct live pages (#133 outside links, #134 VA respite line) and three change how a shared link looks (#136, #137, #138), which is what every Facebook post shows.",
+   "expected_tour_acquisition_value": "Corrections to live pages, two new guides and the share cards reach readers tonight instead of tomorrow; the share cards decide how each post link looks, and posts are the only source of visitors this week.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "A package pull request against main is open, its tree passes every suite, its description lists what it holds, what was left out and why, and the ilga.gov addresses; controller/package records it.",
+   "lane": "publish",
+   "status": "ready",
+   "found_utc": "2026-12-01T23:49Z"
   }
  ],
  "completed": [
