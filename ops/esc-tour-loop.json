@@ -327,6 +327,22 @@
    "lane": "publish",
    "status": "ready",
    "found_utc": "2026-12-01T23:49Z"
+  },
+  {
+   "id": "ACQ-402",
+   "task": "Citation check for ilga.gov, repository version. The supervising session read #127 line by line on 1 Dec 2026: the certificate part is sound (the intermediate is proven against the system store, the fingerprint is as stated, the scope is ilga.gov only), but #127 will not be merged, because it would send automated requests to www.ilga.gov under a browser user agent, which that site asks automated clients not to do. Prepare the alternative you named: for an ilga.gov citation the script checks the matching file in the repository ILGA provides for automated clients (ftp.ilga.gov over https) with a user agent that names the checker; a citation whose file cannot be matched there stays a failure; the script sends no request to www.ilga.gov. Keep the header rule that certificate validation is never turned off. Open it as a new review-only pull request against main (it changes a check, so it waits for the owner's word), close #127 as superseded, and rewrite decision A in owner_review_needed to say so.",
+   "workstream": "technical",
+   "source": "supervisor",
+   "key": "ilga-citation-check-repository-version",
+   "priority": 3,
+   "evidence": "#127 description, caveat paragraph (worker, 1 Dec 2026): www.ilga.gov answers automated clients with 'Automated Request Blocked' and points them to its file repository. check-citations.sh on main is not part of the publish suites, so nothing that is live depends on this change.",
+   "expected_tour_acquisition_value": "Every package that cites Illinois law waits for a hand check of each law link before it can go live. A checker that verifies them the way the state asks removes that delay from every such package.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "A new pull request is open with the repository-based check and its test run, #127 is closed as superseded, and decision A in owner_review_needed is rewritten.",
+   "lane": "technical",
+   "status": "ready",
+   "found_utc": "2026-12-01T23:51Z",
+   "not_before_utc": "2026-12-02T16:00Z"
   }
  ],
  "completed": [
