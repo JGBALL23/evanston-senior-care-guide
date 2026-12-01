@@ -371,6 +371,27 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-01T00:31Z",
    "note": "The live-page limit (3 a Chicago day) for 30 Nov is used by #116, #117, #118; open the review PR from 06:00Z (Chicago day 1 Dec)."
+  },
+  {
+   "id": "ACQ-332",
+   "task": "Correct the live guide illinois-money-management-program per ops/reviews/live/illinois-money-management-program.md C1: 'warns a care facility may not take on' becomes 'warns a long-term care facility may not take on' (the IDoA brochure covers long-term care facilities). One commit on a new rolling accuracy branch claude/accuracy-<YYYYMMDD> from main with the LIBRARY DATE rule, a verify-live reader task, then into the next package.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit-fix:illinois-money-management-program:c1",
+   "evidence": "Accuracy audit 2026-12-01 (cse_014eaiScuDv1EG1vhDfU1Vce): quotecheck 13/13 FOUND; brochure ltc-resrights.pdf read 1 Dec 2026, Money Management: 'Your facility may not become your money manager nor your Social Security representative payee without your permission.'",
+   "expected_tour_acquisition_value": "keeps a live guide's claims inside their source's scope, so families (and search engines) can trust the site that carries the tour path",
+   "impact": 2,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "commit on claude/accuracy-<date> with build and suites passing, packet line 'Corrections applied', verify-live reader task finished",
+   "status": "waiting_on_data",
+   "not_before_utc": "2026-12-01T06:00Z",
+   "note": "TOURS FIRST: live-page cap (3 per Chicago day) used on 30 Nov Chicago; not a wrong figure, deadline or eligibility rule, so it waits.",
+   "score": 10.0,
+   "priority": 2,
+   "found_utc": "2026-12-01T00:38Z"
   }
  ],
  "completed": [
@@ -10009,8 +10030,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScuDv1EG1vhDfU1Vce",
-   "utc": "2026-12-01T00:36Z",
-   "since_utc": "2026-12-01T00:36Z"
+   "utc": "2026-12-01T00:38Z",
+   "since_utc": "2026-12-01T00:36Z",
+   "productive_min": 2
   },
   "monitor": {
    "last_utc": "2026-11-30T16:13Z"
@@ -15341,6 +15363,16 @@
    "exhausted_until_utc": "",
    "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-01T00:38Z",
+     "run": "cse_014eaiScuDv1EG1vhDfU1Vce",
+     "key": "quality-audit-live-money-management-program",
+     "avenue": "quality",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "Accuracy audit of the live guide illinois-money-management-program (main 71be59e). Read 1 Dec 2026: IDoA Money Management page, IDoA IVMMP Agency List PDF (FY27, 22 October 2026, still the linked copy), IDoA residents' rights brochure ltc-resrights.pdf, IDoA home page. quotecheck 13/13 FOUND. Every program, eligibilit…"
+    },
     {
      "utc": "2026-12-01T00:35Z",
      "run": "cse_014eaiScovS4XD9jwFboYvDL",
