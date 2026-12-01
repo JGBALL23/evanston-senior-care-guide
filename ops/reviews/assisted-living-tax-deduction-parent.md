@@ -119,3 +119,5 @@ Corrections verified
 
 Reader: agent in cse_014eaiSewpjkddgUCo3tu3hj
 Corrections verified: 2026-12-01, agent in cse_014eaiSewpjkddgUCo3tu3hj
+
+Corrections applied: drafts 1dab5fb, 2026-12-01, cse_014eaiSbicAg83RR2t6AVdhd (community property states addition)
