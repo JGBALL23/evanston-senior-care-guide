@@ -120,8 +120,16 @@ read off a government page, not absorbed from a search result.
   a URL, then fetch that URL and read it.
 - Allowed citation hosts, enforced by a gate in `check-guides.js`:
   `medicare.gov`, `cms.gov`, any `*.illinois.gov` (HFS, Department on Aging,
-  IDPH, the Health Care Report Card), any `*.va.gov`, and `assets.carescout.com`.
+  IDPH, the Health Care Report Card), any `*.va.gov`, `assets.carescout.com`,
+  and `irs.gov` (federal tax rules only).
   Nothing else may appear in a Sources block.
+- **`irs.gov` is open as of 2026-12-01, for federal tax rules only** (the
+  owner's yes of 28 Nov 2026 to "May guides cite irs.gov?" and of 30 Nov 2026
+  to pull request #104). Whether a parent's assisted living, memory care or
+  nursing home costs count as medical expenses is written only by the IRS.
+  Cite the IRS publication or topic page you actually read, and name the tax
+  year it covers with every rule and figure. The guide explains the published
+  rule and says plainly that it is not tax advice.
 - **`va.gov` is open as of 2026-10-25**, so VA Aid & Attendance, Veterans
   Pension, Survivors Pension and related veterans' senior-care benefits are
   researchable topics. Many Evanston families have a veteran parent and no

@@ -55,6 +55,13 @@ const PRIMARY_HOSTS = [
   "illinois.gov",      // HFS, Dept on Aging, IDPH, report card
   "va.gov",            // VA pension, Aid & Attendance, survivors
   "assets.carescout.com", // the Cost of Care Survey PDF, exact host only
+  // irs.gov added on drafts 2026-12-01, as on main by pull request #104, on
+  // the owner's yes of 2026-11-28 to the question "May guides cite irs.gov?"
+  // (ACQ-212) and his yes of 2026-11-30 to merging #104: for federal tax rules
+  // only. Whether assisted living and memory care costs count as medical
+  // expenses is written only by the IRS. The bar is the same as for every
+  // other host: the page is fetched and read, and the claim comes off the page.
+  "irs.gov",            // IRS publications and topic pages, federal tax rules
 ];
 function isPrimarySource(href) {
   const m = /^https?:\/\/([^/"?#]+)/.exec(String(href).replace(/^href="/, ""));
