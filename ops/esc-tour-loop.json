@@ -9495,10 +9495,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-01T01:42Z",
+  "utc": "2026-12-01T02:26Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "-",
-  "why": "Worked: rechecked NEVER IDLE list, nothing open within today's caps; stopped: no-worthwhile-work; resume: monitor 04:13Z, package cut 05:00Z, caps reset 06:00Z"
+  "picked": "ACQ-212 done, ACQ-336 done, ACQ-337 done, ACQ-338 done (reopened), ACQ-339 done, ACQ-340 done, ACQ-334 waiting_on_data, ACQ-341 ready (added)",
+  "why": "Worked: built and verified the parent tax-deduction guide on drafts (a703ba2, corrected 1331882, corrections verified); ACQ-334 waits on ilga.gov; stopped: no-worthwhile-work; resume: 04:13Z monitor, 05:00Z package cut"
  },
  "last_verified_action": "ACQ-340 done 2026-12-01T02:26Z: Independent reader (agent in cse_014eaiSewpjkddgUCo3tu3hj) checked the sentences drafts 1331882 changed: 16/16 quotations FOUND, 5 claims scope-checked, 0 scop…",
  "last_stop": {
@@ -10263,23 +10263,72 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSewpjkddgUCo3tu3hj",
-   "utc": "2026-12-01T02:26Z",
-   "since_utc": "2026-12-01T02:12Z",
-   "productive_min": 12,
-   "deliverables": [
-    "guide:drafts a703ba2",
-    "review_packet:ops/reviews/assisted-living-tax-deduction-parent.md",
-    "correction:drafts d3771e5",
-    "verification:ops/reviews/assisted-living-tax-deduction-parent.md",
-    "correction:drafts 1331882",
-    "verification:ops/reviews/assisted-living-tax-deduction-parent.md"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-11-30T16:13Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSewpjkddgUCo3tu3hj",
+    "start_utc": "2026-12-01T02:12Z",
+    "end_utc": "2026-12-01T02:26Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: built and verified the parent tax-deduction guide on drafts (a703ba2, corrected 1331882, corrections verified); ACQ-334 waits on ilga.gov; stopped: no-worthwhile-work; resume: 04:13Z monitor, 05:00Z package cut",
+    "done": 6,
+    "changed": 9,
+    "tasks": "ACQ-212 done, ACQ-336 done, ACQ-337 done, ACQ-338 done (reopened), ACQ-339 done, ACQ-340 done, ACQ-334 waiting_on_data, ACQ-341 ready (added)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-01T04:13Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.0,
+    "budget_used_hours_7d": 17.1,
+    "productive_min": 12,
+    "deliverables": [
+     "guide:drafts a703ba2",
+     "review_packet:ops/reviews/assisted-living-tax-deduction-parent.md",
+     "correction:drafts d3771e5",
+     "verification:ops/reviews/assisted-living-tax-deduction-parent.md",
+     "correction:drafts 1331882",
+     "verification:ops/reviews/assisted-living-tax-deduction-parent.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Ready: ACQ-212 built; ACQ-334 postponed (ilga.gov curl 000, WebFetch 503, with ACQ-118). Plan, sweep, frontier, projects, project discovery not due; backlog fallback resting until 12:42Z after 1 Dec 00:3x-00:42 avenues. NEVER IDLE: Facebook post texts (10 ready) and referrer drafts (7 ready) already stocked; no new evidence-backed topic beyond DEMAND Open (routine's). GSC payload read 2026-11-25T20:35Z already recorded. Monitor not due (04:13Z). Publish-ready port of the tax guide left for the publish-ready angle / package cut at 05:00Z. ACQ-341 (small addition) left for next session.",
+    "resume_when": "04:13Z monitor; 05:00Z daily package cut (include assisted-living-tax-deduction-parent, now publish-ready with corrections verified); 06:45Z ilga.gov recheck for ACQ-118/ACQ-334; ACQ-341 ready",
+    "sweep_due_left": [],
+    "sessions_24h": 27,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "ready tasks: ACQ-341"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSb3LWn39orSGHBEC6x",
     "start_utc": "2026-12-01T01:42Z",
@@ -14983,67 +15032,11 @@
       "rest_hours": 12
      }
     }
-   },
-   {
-    "run": "cse_014eaiSarrUfj6PScmQNGxys",
-    "start_utc": "2026-11-25T00:36Z",
-    "end_utc": "2026-11-25T01:02Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: 7 drafts re-reviewed under the scope rule (4 corrected on drafts, 3 publish-ready), 5 live guides audited (3 corrected in review PR #89); stopped: no-worthwhile-work; resume: next session verifies 4 corrections, then the publish batch",
-    "done": 12,
-    "changed": 16,
-    "tasks": "ACQ-057 done, ACQ-058 done, ACQ-059 done, ACQ-060 done, ACQ-061 done, ACQ-062 done, ACQ-063 done, ACQ-068 done, ACQ-069 done, ACQ-070 done, ACQ-071 done, ACQ-072 done; queued for a later session: ACQ-064..067 (verify), not_run this RUN",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-11-25T01:49Z",
-    "plan_due": false,
-    "saturated": [
-     "conversion"
-    ],
-    "budget_used_hours_24h": 1.0,
-    "budget_used_hours_7d": 1.5,
-    "productive_min": 31,
-    "deliverables": [
-     "review_packet:ops/reviews/illinois-nursing-home-responsible-party.md; drafts 2c46e74",
-     "review_packet:ops/reviews/illinois-assisted-living-involuntary-move-out.md; drafts babc23c",
-     "review_packet:ops/reviews/medicare-fast-appeal-hospital-rehab-discharge.md; drafts 2dfe3dc",
-     "review_packet:ops/reviews/illinois-medicaid-pending-nursing-home.md",
-     "review_packet:ops/reviews/illinois-parent-refuses-to-move-guardianship.md",
-     "review_packet:ops/reviews/va-home-based-primary-care-and-aide.md; drafts 38ba709",
-     "review_packet:ops/reviews/illinois-money-management-program.md",
-     "pr:#89; ops/reviews/live/illinois-pace-program.md",
-     "audit:ops/reviews/live/va-caregiver-support-program.md",
-     "pr:#89 commit 7c76548; ops/reviews/live/illinois-nursing-home-preadmission-screening.md",
-     "audit:ops/reviews/live/illinois-medicare-savings-program.md",
-     "pr:#89 commit ad00940; ops/reviews/live/illinois-benefit-access-program.md"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "build: 7 worker pages await publishing; the 2 DEMAND Open topics (added 2026-11-24 06:34Z) are under 30 h and belong to the 6 AM routine. publish: sweep publish-ready +0, 3 pages qualify but a batch now must stack on #88 and would publish 2 uncorrected pages; rechecks 01:49Z after verification. technical: sweep live-accuracy +3 and fallback quality:audit-live-income-limits +2, all worked; next live-accuracy check 12:50Z (two-per-check throttle). demand/search/distribution/partnerships: no new evidence this session; monitor not due until 06:26Z; outreach prep: no post due, referral draft already ready, no org reply read. conversion: saturated.",
-    "resume_when": "Now: the next session takes ACQ-064..067 (verify the corrections, not_run this RUN), then the publish-ready sweep builds one batch of all 7 guides replacing #87/#88; also monitor 06:26Z, angles 06:34Z, a merge of #89.",
-    "sweep_due_left": [],
-    "sessions_24h": 3,
-    "handoff": {
-     "tasks_for_next_session": [
-      "ACQ-064",
-      "ACQ-065",
-      "ACQ-066",
-      "ACQ-067"
-     ],
-     "waits_for_next_due_session": false
-    },
-    "backlog_discovery": {
-     "explorations": 1,
-     "avenue_classes": [
-      "quality"
-     ],
-     "tasks_added": 2,
-     "concluded": null
-    }
    }
   ],
   "next": {
-   "written_utc": "2026-12-01T01:42Z",
-   "eligible_now": 0,
+   "written_utc": "2026-12-01T02:26Z",
+   "eligible_now": 1,
    "next_due": [
     {
      "utc": "2026-12-01T04:13Z",
