@@ -270,6 +270,25 @@
    "not_before": "one week before the reminder date, so the cal-jan arrivals of the holidays can be read first",
    "score": 6.0,
    "found_utc": "2026-12-01T17:50Z"
+  },
+  {
+   "id": "ACQ-396",
+   "task": "Add one sourced line pointing to the Alzheimer's Association 24/7 Helpline and its free caregiver support groups to the live guides illinois-memory-care-assisted-living and pay-for-memory-care-illinois, as a small review pull request against main from claude/memory-care-helpline, per ops/proposals/L14-memory-care-helpline-line.md",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-L14-memory-care-helpline-line",
+   "priority": 2,
+   "evidence": "L14 read 1 Dec 2026: alz.org/help-support/resources/helpline (quotation checked by curl), alz.org/illinois, communityresourcefinder.org; main's memory care guides lack the Helpline and any support-group route (grep of _dist, 1 Dec 2026). Search Console read 25 Nov: memory-care adjacent pages get impressions; families at a dementia decision are the tour audience.",
+   "expected_tour_acquisition_value": "Gives families on the memory care guides a free next step tonight, keeping the guide the useful one they return to and trust before asking for a tour; measured as tour-form views from those two guides.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main open with the line on both guides, build and all suites pass, quotation checker FOUND on both slugs, verify-live task queued or finished by an independent reader, PR number in planner/lanes[id=search]/open_prs",
+   "score": 6.0,
+   "status": "ready",
+   "found_utc": "2026-12-01T19:43Z"
   }
  ],
  "completed": [
@@ -11771,9 +11790,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSchXTRRkxkUqzLuygY",
-   "utc": "2026-12-01T19:42Z",
+   "utc": "2026-12-01T19:44Z",
    "since_utc": "2026-12-01T19:42Z",
-   "productive_min": 0,
+   "productive_min": 2,
    "deliverables": [
     "data:ops/research/worker-effort-2026-12-01.md"
    ]
@@ -17231,6 +17250,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-01T19:44Z",
+     "run": "cse_014eaiSchXTRRkxkUqzLuygY",
+     "key": "frontier-l14",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 1,
+     "result": "Sources opened 1 Dec 2026: alz.org/illinois; alz.org/help-support/resources/helpline (wording checked by curl); communityresourcefinder.org home and the Evanston Public Library group listing; City of Evanston Dementia Friendly Evanston Resources page; web search for chapter groups in Evanston; main _dist memory care g…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-01T18:05Z",
      "run": "cse_014eaiSaav2uWGhY6KsYcgRo",
      "key": "frontier-l19",
@@ -20073,9 +20103,14 @@
      "evidence": "No L or S note has read a dementia organization's own path (S01-S21, F21-F31, L01-L08); the site's memory care guides (pay-for-memory-care-illinois, dementia-evaluation-parent-illinois) are live; channels explorations of 1 Dec covered caregiver resource centers and libraries, not the chapter's own finder.",
      "output": "The note in ops/strategy/; one carry-over prepared (a page change for the next slot or a referrer proposal in ops/proposals/), or 'nothing to apply' with why.",
      "why": "Owner, 1 Dec 2026: 'I would even look at any other company's and find out how they do it'. LEARN.md step 5: six L questions open.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-01T17:53Z",
-     "added_by": "cse_014eaiSaav2uWGhY6KsYcgRo"
+     "added_by": "cse_014eaiSaav2uWGhY6KsYcgRo",
+     "verdict": "act",
+     "explored_utc": "2026-12-01T19:44Z",
+     "run": "cse_014eaiSchXTRRkxkUqzLuygY",
+     "added": 1,
+     "result": "Sources opened 1 Dec 2026: alz.org/illinois; alz.org/help-support/resources/helpline (wording checked by curl); communityresourcefinder.org home and the Evanston Public Library group listing; City of Evanston Dementia Friendly Evanston Resources page; web search for chapter groups in Evanston; main _dist memory care guides. Finding: the chapter routes caregivers to one free 24/7 Helpline that also registers people for free support groups; listings ask only a category and zip; no public suggestion route. Three of our four memory care guides name neither. Candidate 1 passed: one sourced Helplin…"
     },
     {
      "id": "L15",
