@@ -249,6 +249,27 @@
    "found_utc": "2026-12-01T17:42Z",
    "not_before_utc": "2026-12-02T06:00Z",
    "note": "Held to the next Chicago day: 4 new pages were built on 1 Dec (NEVER IDLE cap)."
+  },
+  {
+   "id": "ACQ-394",
+   "task": "Before the January reminder date passes, prepare a review PR against main that replaces the one reminder line (homepage tour section, assessment result in app.js, holiday-visit guide in build-guides.py) and /downloads/remind-me-january.ics with the next dated moment on strategy/calendar (or removes the line if none fits), keeping its promise: one reminder, nothing collected, link back with a ref tag; update tools/test_reminder_link.py in the same PR with a dated comment. Read cal-jan arrivals in the request log first and record them in the PR body.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "plan",
+   "key": "conversion:reminder-date-rollover-2027",
+   "evidence": "Read 1 Dec 2026 on main and the live site: index.html line 537, app.js line 969 and the holiday-visit guide offer 'one reminder for Monday, 11 January'; the live .ics (DTSTART 20270111) links to /?ref=cal-jan#tour, which delivers the checklist (200). No queued task, map item or test handles the line after 11 Jan 2027: from 12 Jan the site would offer a reminder for a date already past. Seth Godin, 'Permission Marketing' (seths.blog, 31 Jan 2008; read 1 Dec 2026): permission rests on keeping the promise made at sign-up (note L07).",
+   "expected_tour_acquisition_value": "Keeps the site's only come-back-later route working after 11 Jan, so families not ready in December still return to the checklist and the tour request; a stale date on the homepage tour section would undercut trust at the tour step.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "a tested review PR against main with the new date or the line removed in all four places, every suite passing, and the cal-jan count in its body; or a verdict with the reason",
+   "not_before_utc": "2027-01-04T15:00Z",
+   "status": "waiting_on_data",
+   "not_before": "one week before the reminder date, so the cal-jan arrivals of the holidays can be read first",
+   "score": 6.0,
+   "found_utc": "2026-12-01T17:50Z"
   }
  ],
  "completed": [
@@ -11720,9 +11741,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaav2uWGhY6KsYcgRo",
-   "utc": "2026-12-01T17:49Z",
+   "utc": "2026-12-01T17:50Z",
    "since_utc": "2026-12-01T17:44Z",
-   "productive_min": 4
+   "productive_min": 6
   },
   "monitor": {
    "last_utc": "2026-12-01T15:43Z"
@@ -17180,6 +17201,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-01T17:50Z",
+     "run": "cse_014eaiSaav2uWGhY6KsYcgRo",
+     "key": "frontier-l07",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "Read 1 Dec 2026: Seth Godin, 'Permission Marketing' (seths.blog, 31 Jan 2008) and 'Ten years of Permission Marketing' (6 May 2009); his free chapters need a sign-up (not read). Our only opt-in is a self-set calendar reminder for Mon 11 Jan 2027 (homepage, assessment result, holiday-visit guide; live .ics read today, l…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-01T17:49Z",
      "run": "cse_014eaiSaav2uWGhY6KsYcgRo",
      "key": "frontier-l06",
@@ -19782,9 +19814,14 @@
      "evidence": "ops/strategy/README.md lists 'Seth Godin, permission marketing: what a family should get, and how often, once the opt-in reminder list exists' as a source not yet turned into a question; S21 (1 Dec) names the January reminder as one of the findable-later pieces with no evidence yet of its use.",
      "output": "The note in ops/strategy/; the next reminder text prepared (or 'nothing to apply' with why).",
      "why": "Owner, 1 Dec 2026: 'Once I learn, i apply it immediately'. LEARN.md step 5 (revised 1 Dec 17:45Z): six L questions open at the start of every session.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-01T17:48Z",
-     "added_by": "cse_014eaiSaav2uWGhY6KsYcgRo"
+     "added_by": "cse_014eaiSaav2uWGhY6KsYcgRo",
+     "verdict": "act",
+     "explored_utc": "2026-12-01T17:50Z",
+     "run": "cse_014eaiSaav2uWGhY6KsYcgRo",
+     "added": 1,
+     "result": "Read 1 Dec 2026: Seth Godin, 'Permission Marketing' (seths.blog, 31 Jan 2008) and 'Ten years of Permission Marketing' (6 May 2009); his free chapters need a sign-up (not read). Our only opt-in is a self-set calendar reminder for Mon 11 Jan 2027 (homepage, assessment result, holiday-visit guide; live .ics read today, link lands on the tour section, checklist 200): the promise is kept today. Candidate 1 passed the gate: from 12 Jan 2027 the line offers a date already past and nothing queued, mapped or tested handles it -> ACQ-394 (conversion, from 4 Jan 2027: read cal-jan arrivals, then a revie…"
     },
     {
      "id": "L08",
@@ -19832,6 +19869,18 @@
      "why": "Owner, 1 Dec 2026: 'Once I learn, i apply it immediately'. LEARN.md step 5 (revised 1 Dec 17:45Z): six L questions open at the start of every session.",
      "status": "open",
      "added_utc": "2026-12-01T17:48Z",
+     "added_by": "cse_014eaiSaav2uWGhY6KsYcgRo"
+    },
+    {
+     "id": "L12",
+     "priority": 3,
+     "lever": "senior move managers",
+     "question": "LEARN. COMPANY (field not yet read: the moving trade): walk the own sites of two or three senior move managers serving Evanston and the North Shore, as a daughter planning a parent's move would. How do they get a family to book a first consultation (what they show first, what they ask, what they promise happens next), and do they keep a resources page that links outside guides? What carries over to our tour path, and is any of them a referrer with a published route?",
+     "evidence": "No note has read a business that meets families at the moving step (S01-S21, F21-F31, L01-L06). ACQ-393 (queued 1 Dec, from Google suggestions read that day) builds a move-in timeline guide, the page such a business would most likely link.",
+     "output": "The note in ops/strategy/; one carry-over prepared (a page change for the next slot or a referrer proposal in ops/proposals/), or 'nothing to apply' with why.",
+     "why": "Owner, 1 Dec 2026: 'I would even look at any other company's and find out how they do it. Once I learn, i apply it immediately'. LEARN.md step 5: six L questions open.",
+     "status": "open",
+     "added_utc": "2026-12-01T17:49Z",
      "added_by": "cse_014eaiSaav2uWGhY6KsYcgRo"
     }
    ],

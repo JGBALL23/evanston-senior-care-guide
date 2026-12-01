@@ -31,6 +31,7 @@ When the day's quotas are used, the work is not finished. Look at what already w
 | How Google prints our results | the ten pages with the most impressions: title and description as printed, next to the three results above ours | weekly, after the Search Console read |
 | Live pages Google does not show | live 14 days or more and absent from the Search Console pages list: indexed or not, linked or not, and why | weekly |
 | How a shared link looks | the card a pasted link produces (title, description, image) for the home page and the five most-shared pages | monthly |
+| The calendar reminder | the .ics and the Google Calendar link as a family's calendar shows them: date not past, link lands on the tour section with ref=cal-jan, checklist opens | monthly, and on the reminder date |
 
 ## Every session
 

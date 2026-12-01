@@ -47,7 +47,7 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - ~~Byron Sharp, How Brands Grow: reach before loyalty; what "being easy to find and easy to remember" means for a local guide.~~ (S21, 1 Dec)
 - Gary Vaynerchuk's content model: one long piece becomes many small ones; which guides can become post texts, newsletter blurbs and a column for local press.
 - David Meerman Scott, newsjacking: tying a guide to a local news event the same day (for the local press project).
-- Seth Godin, permission marketing: what a family should get, and how often, once the opt-in reminder list exists.
+- ~~Seth Godin, permission marketing: what a family should get, and how often, once the opt-in reminder list exists.~~ (L07, 1 Dec)
 - Sean Ellis, growth experiments: a weekly rhythm of small tests with a score for impact, confidence and ease; is our list of tests ordered that way?
 - Ries and Trout, positioning: the one word or phrase this guide can own in a family's mind.
 - ~~Google's own guidance on people-first content and its questions for self-assessment, applied to the five Evanston pages.~~ (S17, 1 Dec)
@@ -98,3 +98,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F31 How the Area Agency on Aging presents help (1 Dec 2026): act. No outside listings at AgeOptions; its library program points to the Evanston library's public directory: task queued. ops/strategy/F31-area-agency-resources.md
 - L05 Teardown of the results for 'does medicare cover assisted living' (1 Dec 2026): drop. NCOA and Healthline cover nothing a family would miss on our page; ours adds the Illinois route and 2026 figures. Rank is domain standing, not content. ops/strategy/L05-top-query-teardown.md
 - L06 Google's own rules for title links and snippets (1 Dec 2026): drop. All ten pages with the most impressions follow them (distinct titles, site name after a pipe, no dates, unique descriptions); 0 clicks comes from position, not the printed result. ops/strategy/L06-google-title-and-snippet-rules.md
+- L07 Seth Godin, permission (1 Dec 2026): act. The one reminder keeps its promise today, but its date passes on 11 Jan 2027 with nothing to replace it: ACQ-394 queued, rota row added. ops/strategy/L07-permission-reminder.md
