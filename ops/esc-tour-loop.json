@@ -10467,10 +10467,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-01T13:28Z",
+  "utc": "2026-12-01T13:58Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
   "picked": "-",
-  "why": "Worked: nothing due, no new evidence; stopped: no-worthwhile-work; resume: project step 15:00Z"
+  "why": "Worked: NEVER IDLE list checked, all of today's quotas used and every parked study fix live; stopped: no-worthwhile-work; resume: PJ02 project step 15:00Z, monitor 15:59Z"
  },
  "last_verified_action": "ACQ-378 done 2026-12-01T13:15Z: Proposal ops/proposals/mow-nei-who-to-call-sheet.md ready for the outreach operator: Meals on Wheels Northeastern Illinois (Evanston), first offer anywhere of …",
  "last_stop": {
@@ -11235,14 +11235,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScMCaxjirj8KQU3P1J",
-   "utc": "2026-12-01T13:57Z",
-   "since_utc": "2026-12-01T13:57Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-01T03:59Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScMCaxjirj8KQU3P1J",
+    "start_utc": "2026-12-01T13:57Z",
+    "end_utc": "2026-12-01T13:58Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: NEVER IDLE list checked, all of today's quotas used and every parked study fix live; stopped: no-worthwhile-work; resume: PJ02 project step 15:00Z, monitor 15:59Z",
+    "done": 0,
+    "changed": 0,
+    "tasks": "-",
+    "next": "no",
+    "wake_minutes": 62,
+    "next_due_utc": "2026-12-01T15:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.5,
+    "budget_used_hours_7d": 14.1,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "NEVER IDLE (1) Facebook: post texts for 2-10 Dec already ready in growth.json; (2) referrers: today's 2 Gmail drafts used (em-1201c, em-1129c) plus NEI proposal at 13:12Z; (3) live pages: 3 a day used (#125, #126, #131, #132); (4) new pages: 4 a day used (memory care f5e45ed, #128, #130, 6 AM page 0b45fec); (5) strategy lab: all 21 S and 21 F questions explored, no open one; BUILD WHAT YOU FIND: S07/S20 one name (#121), S13 sibling line (#121), S16 assessment line under short answer (live on Medicare guide, checked main a376f81), S17 (#125) all live; parked S01/S10 response window needs Joseph's facts. Search Console read of 25 Nov already recorded. PRs 127-132 all mergeable_state clean. Fa…",
+    "resume_when": "PJ02 project step at 2026-12-01T15:00Z, monitor 15:59Z, sweeps from 17:13Z, or a new Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 34,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeEGAfKgTb1PGf7Nuo",
     "start_utc": "2026-12-01T13:27Z",
@@ -15915,54 +15964,10 @@
      "explored": [],
      "open_left": 0
     }
-   },
-   {
-    "run": "cse_014eaiScD9A2D9TRc6UYLPwd",
-    "start_utc": "2026-11-28T06:42Z",
-    "end_utc": "2026-11-28T06:47Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: PJ02 tip B prepared for operator (held until #91 live); demand plan +1 (ACQ-212 tax-deduction guide, blocked: irs.gov not an allowed citation host); ACQ-118 3rd postponement; stopped: no-worthwhile-work; resume: sweeps due 07:21Z",
-    "done": 0,
-    "changed": 4,
-    "tasks": "ACQ-118 waiting_on_data (3rd postponement), ACQ-164 waiting_on_data, ACQ-212 added then waiting_on_owner",
-    "next": "no",
-    "wake_minutes": 30,
-    "next_due_utc": "2026-11-28T07:21Z",
-    "plan_due": false,
-    "saturated": [
-     "demand"
-    ],
-    "budget_used_hours_24h": 2.2,
-    "budget_used_hours_7d": 8.1,
-    "productive_min": 2,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "recheck ACQ-118 (ilga.gov curl exit 60, WebFetch 503) and ACQ-164 (#91/#90 open); project PJ02 tip B prepared (em-1128b); plan demand +1 (tax-deduction topic; GSC read unchanged); ACQ-212 build stopped by citation-host gate; plan publish +0 and sweep publish-ready +0 (all 12 drafts pages in batch #90, unchanged); sweep search-console +0 (no new read); frontier not due (18 answered in 24h, none open); fallback resting until 08:26Z; package cut done today, no recut due; monitor not due (last 05:58Z); asset-gaps and live-accuracy cooling until 07:21Z; build lane plan cooling until 07:33Z",
-    "resume_when": "2026-11-28T07:21Z when sweeps asset-gaps and live-accuracy come due, or a merge of #91",
-    "sweep_due_left": [],
-    "sessions_24h": 10,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    }
    }
   ],
   "next": {
-   "written_utc": "2026-12-01T13:28Z",
+   "written_utc": "2026-12-01T13:58Z",
    "eligible_now": 0,
    "next_due": [
     {
