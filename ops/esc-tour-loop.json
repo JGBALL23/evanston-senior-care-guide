@@ -10555,7 +10555,7 @@
   "PACKAGE 1 Dec, third cut (one merge, about 10 minutes): merge #129. It publishes one new guide, Life Plan contracts and entrance fees in Illinois. That is the topic #10 has carried since 1 Nov: whether an entrance fee comes back, the 14-day right to cancel, and the refund-timing notice Illinois has required since 2025. Every claim was re-read on 1 Dec from the Life Care Facilities Act and the amended rule 396.50, which settles #10's open check. Two independent readers checked it. Families comparing Life Plan communities ask these questions before they tour. Package #123 was merged at 09:50Z and goes live with the publish task's first run (12:27 UTC). After the merge nothing else is needed.",
   "A. #127 (one word: merge or close, 1 minute): it lets the citation checker get past ilga.gov's missing intermediate certificate, but the checker sends a browser user agent and www.ilga.gov asks automated clients to use ftp.ilga.gov. Merge = accept that; close = the worker prepares a version that checks against ftp.ilga.gov.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec); two optional calls to offices that publish no email address: New Trier Township social services 847-446-8202 and Village of Northbrook 847-272-5050 about its Senior Housing Resources directory.",
-  "FOR THE OPERATOR (nothing for you to do): an indexing request in Search Console for /assisted-living-evanston/ (live with #91 since 28 Nov 21:30Z). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (tested 1 Dec, ACQ-379; all 13 emails sent 18-25 Nov went out that way, 9 from the second identity): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link from growth.json or ops/proposals, then open the sent copy and confirm no google.com/url. The six follow-ups in ops/proposals are rewritten as corrected first emails. Post texts for 2-10 Dec are ready in growth.json. For the supervising session: ilga.gov is readable from worker sessions again (ACQ-366); please open one /legislation/ilcs/documents/ address in a browser to confirm the 404."
+  "FOR THE OPERATOR (nothing for you to do): an indexing request in Search Console for /assisted-living-evanston/ (live with #91 since 28 Nov 21:30Z). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (tested 1 Dec, ACQ-379; all 13 emails sent 18-25 Nov went out that way, 9 from the second identity): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link from growth.json or ops/proposals, then open the sent copy and confirm no google.com/url. The six follow-ups in ops/proposals are rewritten as corrected first emails. Post texts for 2-10 Dec are ready in growth.json. ilga.gov: no browser check needed any more: the /legislation/ilcs/documents/ addresses redirect to /Documents/ for a browser and 404 only for a bare agent (I01, 1 Dec); the one dead statute link is fixed in #133."
  ],
  "hourly_backlog_policy": {
   "enabled": true,
@@ -10978,6 +10978,14 @@
     "status": "act",
     "note": "2026-12-01T01:31Z (ACQ-335): Joseph said yes on 30 Nov 2026; ops/state.json posting_cap now 7 in 7 days (one a Chicago day, 7 days per group unchanged). PJ03 calendar now 7 a week: 1-7 Dec every day has a checked text in growth.json (new: P-PROFILE-WARM, P-HP-1204 Highland Park costs, P-WNK-1206 Winnetka rehab); 8-14 Dec slots in the growth.json log, texts 48 h out. Four-week test from 1 Dec, kill rule in ops/strategy/S11-the-constraint.md: if fb-* visitors per post fall below 2 for two weeks, propose returning to 5.",
     "checked_utc": "2026-12-01T01:31Z"
+   },
+   {
+    "id": "I02a",
+    "lane": "conversion",
+    "class": "proof that a real tour request reaches Joseph: one marked live test of the form since the code changes of #79, #84, #86",
+    "status": "owner",
+    "note": "2026-12-01T16:41Z (frontier I02): walked on an iPhone-13 screen with /api blocked. Guide -> form 1 tap (lands on the section heading, name field one scroll below); /assisted-living-evanston/ -> 1 tap; assessment result -> 1 tap (also an inline Request a tour button). Consent label identical to CONSENT_STATEMENT on main; privacy line matches the path. Empty submit shows 'Add a first name. Add a last name. Add a phone number or an email address. Tick the box ...'; names without contact shows 'Add a phone number or an email address.' Endpoint POST with empty body: HTTP 400 {\"ok\":false,\"error\":\"Send a JSON body.\"} (collection enabled, function answering). Last notification in the inbox: 5 Nov 2026, filed under Updates. Nothing found that would stop a request; only a marked live test proves delivery after the post-5-Nov changes. For the next package cut: one line asking for that test (Joseph's own submission marked TEST, or the supervising session's), and for the operator: a Gmail filter so notifications from the tour sender skip the Updates tab. Becomes due under the rota on 5 Dec (30 days).",
+    "checked_utc": "2026-12-01T16:41Z"
    }
   ],
   "channel_yield": [
@@ -11281,12 +11289,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
-   "utc": "2026-12-01T16:36Z",
+   "utc": "2026-12-01T16:41Z",
    "since_utc": "2026-12-01T16:27Z",
-   "current": {
-    "what": "ACQ-380",
-    "since_utc": "2026-12-01T16:35Z"
-   }
+   "productive_min": 5
   },
   "monitor": {
    "last_utc": "2026-12-01T15:43Z"
@@ -16716,6 +16721,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-01T16:41Z",
+     "run": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
+     "key": "frontier-i02",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Walked 1 Dec 2026 on the live site, iPhone 13 viewport, every /api request blocked, nothing submitted. From /guides/does-medicare-pay-for-senior-care/ 'Ask about a tour here' -> /?tour=form#plan-visit: 1 tap, lands on the section heading, the name field one scroll below. From /assisted-living-evanston/: 4 links to /?t…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-01T16:36Z",
      "run": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
      "key": "frontier-i01",
@@ -18645,9 +18661,14 @@
      "evidence": "Supervising session, 1 Dec 2026: the last test notification in the inbox is dated 5 Nov 2026 and sits under the Updates tab; the function had 0 invocations in the 24 hours to 16:05Z; scoreboard: 1 tour-form view and 0 requests since 22 Nov. The form's code changed after 5 Nov (#79, #84, #86).",
      "output": "A dated statement of what was walked and found; a fix pull request for a clear fault outside the form's fields, consent and privacy text; one line for Joseph if only a marked live test can settle it. Never submit the form, never send anything that could pass validation.",
      "why": "Every other piece of work exists to produce this one event, and it was last proven on 5 Nov.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-01T16:03Z",
-     "added_by": "supervisor"
+     "added_by": "supervisor",
+     "verdict": "watch",
+     "explored_utc": "2026-12-01T16:41Z",
+     "run": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
+     "added": 0,
+     "result": "Walked 1 Dec 2026 on the live site, iPhone 13 viewport, every /api request blocked, nothing submitted. From /guides/does-medicare-pay-for-senior-care/ 'Ask about a tour here' -> /?tour=form#plan-visit: 1 tap, lands on the section heading, the name field one scroll below. From /assisted-living-evanston/: 4 links to /?tour=assisted#plan-visit, 1 tap. From the assessment result (7 taps through the six questions): 'Ask about an independent living tour' and an inline 'Request a tour' button, 1 tap. The consent label is word for word the CONSENT_STATEMENT on main (version 2026-10-26d); the privacy …"
     },
     {
      "id": "I03",
