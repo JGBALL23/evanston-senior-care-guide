@@ -207,21 +207,6 @@
    "found_utc": "2026-11-29T16:50Z",
    "not_before_utc": "2026-12-12T15:00Z",
    "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
-  },
-  {
-   "id": "ACQ-376",
-   "task": "Verify the sentences commit 9682497 changed in assisted-living-quote-checklist-illinois (PR #132)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:assisted-living-quote-checklist-illinois:9682497",
-   "priority": 1,
-   "evidence": "PR #132 commit 9682497",
-   "expected_tour_acquisition_value": "quality gate before the additions reach families",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-01T12:09Z"
   }
  ],
  "completed": [
@@ -10407,6 +10392,28 @@
    },
    "done_utc": "2026-12-01T12:09Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-376",
+   "task": "Verify the sentences commit 9682497 changed in assisted-living-quote-checklist-illinois (PR #132)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:assisted-living-quote-checklist-illinois:9682497",
+   "priority": 1,
+   "evidence": "PR #132 commit 9682497",
+   "expected_tour_acquisition_value": "quality gate before the additions reach families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-01T12:09Z",
+   "result": "Independent reader (second agent in this session) checked the 2 sentences 9682497 changed on PR #132: both 295.2030 quotations ((b)(5) and (c)) exact against ftp.ilga.gov (1 Dec 2026), scope same, 0 defects. Corrections verified. PR #132 head 9682497 is fully verified and ready for the next package.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/assisted-living-quote-checklist-illinois.md"
+   },
+   "done_utc": "2026-12-01T12:11Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -10417,7 +10424,7 @@
   "picked": "none (step 8 operator prep only)",
   "why": "Worked: Gmail draft em-1129c (ACE Senior Care Navigators, care managers) ready for the operator; stopped: no-worthwhile-work; resume: ACQ-348 at 12:00Z, backlog discovery 12:42Z"
  },
- "last_verified_action": "ACQ-375 done 2026-12-01T12:09Z: Applied both recommended additions to PR #132 as commit 9682497: a question on whom the community notifies, quoting 295.2030(b)(5); a sentence that the residen…",
+ "last_verified_action": "ACQ-376 done 2026-12-01T12:11Z: Independent reader (second agent in this session) checked the 2 sentences 9682497 changed on PR #132: both 295.2030 quotations ((b)(5) and (c)) exact against f…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -11181,13 +11188,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSabpqvWGtwKrbkpNUw",
-   "utc": "2026-12-01T12:09Z",
+   "utc": "2026-12-01T12:11Z",
    "since_utc": "2026-12-01T11:57Z",
-   "productive_min": 13,
+   "productive_min": 16,
    "deliverables": [
     "pr:#132",
     "verification:ops/reviews/live/assisted-living-quote-checklist-illinois.md",
-    "correction:9682497"
+    "correction:9682497",
+    "verification:ops/reviews/live/assisted-living-quote-checklist-illinois.md"
    ]
   },
   "monitor": {
