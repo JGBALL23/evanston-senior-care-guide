@@ -11327,6 +11327,14 @@
     "status": "owner",
     "note": "2026-12-01T17:03Z (sweep asset-gaps): the open DEMAND topic (a couple where only one parent needs assisted living or memory care; 4 public-question evidence items) was left undrafted on 1 Dec because 'check-guides.js does not allow ilga.gov'. That is true only on drafts: main's PRIMARY_HOSTS has allowed ilga.gov since 4 Nov (5a3116c) and cityofevanston.org and thehacc.org since 6 Nov; drafts got irs.gov today but not these three. The worker may not edit gates on drafts. FOR THE SUPERVISING SESSION: sync drafts' PRIMARY_HOSTS with main's (the three hosts and their comments). ilga.gov is readable from worker sessions (ACQ-366) and answers at /Documents/legislation/ilcs/documents/FILE.htm to any agent (I01, 1 Dec). Then the 6 AM routine or, after 30 hours open, the worker can build the couples guide.",
     "checked_utc": "2026-12-01T17:03Z"
+   },
+   {
+    "id": "F28a",
+    "lane": "conversion",
+    "class": "guide byline pushes the short answer below the first phone screen",
+    "status": "watch",
+    "note": "2026-12-01T17:27Z (frontier F28, CDC Clear Communication Index items 2 and 10: the main message section must be fully visible without scrolling): measured on the live site 1 Dec with Playwright. iPhone 13 (664 px): the 'Written by ...' byline (134 px, from 278 px) puts the short answer at 492-1051 px on the Medicare guide, 492-962 px on the VA caregiver and estate recovery guides: about four lines visible. iPhone SE (568 px): the answer starts at 519-553 px, almost entirely below the fold. The byline went live today (8c020a0, package #123), so the 28-day rule forbids a second change before 29 Dec; measure meanwhile (guide landings to assessment and tour-form steps). The fix that keeps every word: move the byline below the short answer. For the package cut: may be offered as one lettered decision, since Joseph merged the byline today.",
+    "checked_utc": "2026-12-01T17:27Z"
    }
   ],
   "channel_yield": [
@@ -11630,9 +11638,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
-   "utc": "2026-12-01T17:26Z",
+   "utc": "2026-12-01T17:27Z",
    "since_utc": "2026-12-01T16:27Z",
-   "productive_min": 43,
+   "productive_min": 45,
    "deliverables": [
     "verification:PR #133 @ 186a009",
     "email_draft:ops/proposals/northwestern-wellbeing-senior-adult-care.md",
@@ -17077,6 +17085,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-01T17:27Z",
+     "run": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
+     "key": "frontier-f28",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 1 Dec 2026: CDC Clear Communication Index overview (web fetch; curl got 403) and the Full Index Score Sheet (Part A items 1-11). Scored the Medicare guide on main: items 1, 3, 5, 6, 8, 9, 11 yes; items 2 and 10 (main message fully visible without scrolling) NO on phones; 4 and 7 not scored item by item; the home …",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-01T17:26Z",
      "run": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
      "key": "frontier-f27",
@@ -19482,9 +19501,14 @@
      "evidence": "Search Console read of 25 Nov: the Medicare guide had 781 impressions; note S11: reach is the constraint, so what visitors read must work on the first try. No note has used a health-communication standard.",
      "output": "The note in ops/strategy/ with the two scores; one fix applied the same session (a small review PR within the day's live-page limits) or one line for Joseph; the next teacher and company questions added with frontier-add.",
      "why": "Owner, 1 Dec 2026: 'be creative and use the power of psychology, philosophy, and etc.' Families reading about care for a parent are often stressed and reading on a phone; a public-health clarity standard is built for exactly that reader.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-01T17:23Z",
-     "added_by": "cse_014eaiSdo9a9aAZ9LgFyzQoY"
+     "added_by": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
+     "verdict": "watch",
+     "explored_utc": "2026-12-01T17:27Z",
+     "run": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
+     "added": 0,
+     "result": "Read 1 Dec 2026: CDC Clear Communication Index overview (web fetch; curl got 403) and the Full Index Score Sheet (Part A items 1-11). Scored the Medicare guide on main: items 1, 3, 5, 6, 8, 9, 11 yes; items 2 and 10 (main message fully visible without scrolling) NO on phones; 4 and 7 not scored item by item; the home result not scored (below the questions by design). Measured with Playwright on the live site: the 'Written by' byline (134 px iPhone 13, 161 px iPhone SE) puts the short answer at 492 px of 664 on three guides (about four lines visible) and at 519-553 px of 568 on the SE. The byl…"
     },
     {
      "id": "F29",
