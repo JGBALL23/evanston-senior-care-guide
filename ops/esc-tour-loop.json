@@ -9703,6 +9703,33 @@
     "ref": "ops/reviews/assisted-living-quote-checklist-illinois.md"
    },
    "done_utc": "2026-12-01T02:40Z"
+  },
+  {
+   "id": "ACQ-351",
+   "task": "Publish batch: port assisted-living-tax-deduction-parent (packet publish-ready after corrections, corrections verified 1 Dec) and assisted-living-quote-checklist-illinois (packet publish-ready, corrections verified 1 Dec) into the open publish batch #120 so they enter the 1 Dec daily package.",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "plan",
+   "key": "publish:batch120-tax-deduction-quote-checklist",
+   "priority": 1,
+   "evidence": "ops/reviews/assisted-living-tax-deduction-parent.md (Corrections verified 2026-12-01, drafts 1dab5fb); ops/reviews/assisted-living-quote-checklist-illinois.md (Corrections verified 2026-12-01, drafts be896c9); #104 merged 1 Dec 01:24Z so main's check-guides.js allows irs.gov; batch #120 open and clean.",
+   "expected_tour_acquisition_value": "two finished cost-stage pages (tax deduction of assisted living costs; what a complete assisted living quote includes) reach families one package sooner; both sit on the cost-to-tour path",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "both pages ported to claude/publish-batch-20261130-1 one commit each, build clean, every suite and quotecheck pass, #120 title and body rewritten",
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-12-01T03:59Z",
+   "result": "Ported assisted-living-tax-deduction-parent (drafts 1dab5fb) as 14238c5 and assisted-living-quote-checklist-illinois (drafts be896c9) as 4e7e675 into publish batch #120 (claude/publish-batch-20261130-1), after merging main 12499a5 (#104) into it. Each gets three RELATED picks and two inbound related links (LTC insurance and cost calculator; cost guide and move-out guide), every guide keeps 2+ inbound. Checklist description cut from 178 to 160 or fewer characters by removing words only. All suites pass (test.js 768/768, check-guides 4509/0, paying_nav 356/356, all tools tests, direct_inquiry 29/29); check-mobile-nav not run (websockets). quotecheck 17/17, 11/11, 20/20. Citations of the new pages all resolve; the 15 known ilga.gov/trulee failures are on live guides. #120 retitled 'Publish batch: 3 guides', body rewritten, mergeable clean.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "#120 4e7e675"
+   },
+   "lesson": "main's check-guides.js caps descriptions at 160 characters while drafts does not: check every ported page's desc length before the build.",
+   "done_utc": "2026-12-01T04:05Z",
+   "minutes": 7
   }
  ],
  "blocked": [],
@@ -9713,7 +9740,7 @@
   "picked": "none",
   "why": "Worked: nothing due within limits; stopped: no-worthwhile-work; resume: monitor 04:13Z, package cut 05:00Z, Chicago-day caps reset 06:00Z"
  },
- "last_verified_action": "ACQ-347 done 2026-12-01T02:40Z: Reader agent checked drafts be896c9: the ombudsman sentence now scopes 1-847-448-8696 (City of Evanston) and 1-888-401-8200 ('All except Evanston') to Area 13 …",
+ "last_verified_action": "ACQ-351 done 2026-12-01T04:05Z: Ported assisted-living-tax-deduction-parent (drafts 1dab5fb) as 14238c5 and assisted-living-quote-checklist-illinois (drafts be896c9) as 4e7e675 into publish b…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -10476,8 +10503,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSamNaDku8fucFuxeHP",
-   "utc": "2026-12-01T03:59Z",
-   "since_utc": "2026-12-01T03:57Z"
+   "utc": "2026-12-01T04:05Z",
+   "since_utc": "2026-12-01T03:57Z",
+   "productive_min": 7,
+   "deliverables": [
+    "publish_pr:#120 4e7e675"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-01T03:59Z"
