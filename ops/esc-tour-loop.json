@@ -9316,10 +9316,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-01T00:42Z",
-  "event": "Make controller: completion of cse_014eaiScuDv1EG1vhDfU1Vce",
-  "picked": "-",
-  "why": "Worked: 3 fallback avenues explored (search, channels, needs), 0 qualified; stopped: no-worthwhile-work; resume: 04:13Z monitor, 05:00Z package cut"
+  "utc": "2026-12-01T01:23Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "picked": "ACQ-333 done; ACQ-334 added waiting_on_data; ACQ-331 updated",
+  "why": "Worked: ACQ-333 done (PR #121 assessment name, next step and sibling line; 6 January post texts banked; ACQ-334 queued; S14 folded into ACQ-331); stopped: no-worthwhile-work; resume: monitor 04:13Z, package cut 05:00Z, new Chicago day 06:00Z"
  },
  "last_verified_action": "ACQ-333 done 2026-12-01T01:22Z: (1) One name and a named next step for the assessment, plus (2) the send-to-a-sibling line: PR #121 (claude/assessment-name-and-share, b49d407, from main 71be5…",
  "last_stop": {
@@ -9401,7 +9401,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "Next: 1 Dec 04:13Z monitor, 05:00Z daily package cut (ACQ-322 brings #105 stack #106/#109/#112), 06:00Z ACQ-325 and ACQ-329, 15:14Z PJ03 Facebook measure. Waiting on Joseph: his own merge of #104 (ACQ-212).",
+ "next_discovery": "Next: monitor 04:13Z; the package cut from 05:00Z should include PR #121 (assessment name, next step, sibling line; clean). From 06:00Z, Chicago 1 Dec: ACQ-329 memory care build, ACQ-331 with the S14 meta description, and from 06:45Z ACQ-334 quote printable and ACQ-118 if ilga.gov reads. Waiting on Joseph: ACQ-212 (PR #104), channel-yield.",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -10084,18 +10084,68 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScsJKwHeeCxwYHZ93E",
-   "utc": "2026-12-01T01:22Z",
-   "since_utc": "2026-12-01T01:12Z",
-   "productive_min": 11,
-   "deliverables": [
-    "pr:#121; growth.json P-JAN-*; ACQ-334; ACQ-331"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-11-30T16:13Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScsJKwHeeCxwYHZ93E",
+    "start_utc": "2026-12-01T01:12Z",
+    "end_utc": "2026-12-01T01:23Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: ACQ-333 done (PR #121 assessment name, next step and sibling line; 6 January post texts banked; ACQ-334 queued; S14 folded into ACQ-331); stopped: no-worthwhile-work; resume: monitor 04:13Z, package cut 05:00Z, new Chicago day 06:00Z",
+    "done": 1,
+    "changed": 4,
+    "tasks": "ACQ-333 done; ACQ-334 added waiting_on_data; ACQ-331 updated",
+    "next": "no",
+    "wake_minutes": 140,
+    "next_due_utc": "2026-12-01T04:13Z",
+    "plan_due": false,
+    "saturated": [
+     "distribution",
+     "partnerships"
+    ],
+    "budget_used_hours_24h": 3.7,
+    "budget_used_hours_7d": 17.3,
+    "productive_min": 11,
+    "deliverables": [
+     "pr:#121; growth.json P-JAN-*; ACQ-334; ACQ-331"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ACQ-333 (the only ready task) done. Plan not due (saturated: distribution, partnerships). No sweep angle due (channel-yield waiting on Joseph). Backlog discovery resting until 12:42Z after 1 Dec 00:42Z exhausted it. Frontier: 0 open, 21 answered in 24h. Projects and project discovery not due. NEVER IDLE for Chicago 30 Nov: facebook next slot text due 3 Dec 15:00Z (PJ03); referrer Gmail drafts 2/2 used (06:13Z), 7 ready drafts await the operator; live-page PRs 3/3 used (#116-118); new pages 2/2 used (ff1259b, dcf1f5a); strategy lab 0 open questions; BUILD WHAT YOU FIND fixes 1/6 (#121), no other named fault parked. Monitor next 04:13Z. GSC payload read 2026-11-25T20:35Z already recorded.",
+    "resume_when": "monitor due 04:13Z; daily package cut window 05:00Z (include #121); Chicago 1 Dec from 06:00Z: ACQ-329, ACQ-331 (+S14 description), ACQ-334 at 06:45Z, ACQ-118 at 06:45Z",
+    "sweep_due_left": [],
+    "sessions_24h": 25,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScjrcCTfjh3YMCjQ7W",
     "start_utc": "2026-12-01T00:40Z",
@@ -14759,48 +14809,10 @@
     "considered": "monitor: done (site OK, ~6 genuine, 0 tour requests, 0 replies, no merges); plan:build x3 (+1 ACQ-050, +1 ACQ-054, then +0: hospice-in-facility covered, rehab-choice lacks dated family evidence); plan:demand x2 (+1 ACQ-051 two DEMAND topics, then +0); sweeps asset-gaps, demand-questions, draft-review done; publish lane waiting on Joseph (#87, #88 open; fast-appeal draft now publish-ready); conversion saturated (#78-80, #84, #86); search cooling until 2026-11-25T06:26Z; distribution until 2026-11-25T06:28Z; technical and partnerships until 2026-11-26T06:28Z; ACQ-007 waits on Joseph (#86), ACQ-017 waits on #85 merge; step 8: no reply, no due post, no new ACT target",
     "resume_when": "search-console angle due 2026-11-24T17:43Z, monitor 18:25Z, or a merge of #85/#87/#88 (publish lane frees for the fast-appeal publish PR)",
     "sweep_due_left": []
-   },
-   {
-    "run": "cse_014eaiSbQh9aYSa5vTbwv5wK",
-    "start_utc": "2026-11-23T17:36Z",
-    "end_utc": "2026-11-23T18:02Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: built Medicare fast-appeal guide on drafts, 4 review packets, corrections applied to all 4 drafts, publish PRs #87 and #88 opened; stopped: approval-pending; resume: #87/#88 merged or 2026-11-24T03:25Z monitor",
-    "done": 11,
-    "changed": 2,
-    "tasks": "ACQ-038 done, ACQ-039 done, ACQ-040 done, ACQ-041 done, ACQ-042 done, ACQ-043 waiting_on_data (until 2026-12-08), ACQ-044 done, ACQ-045 done (PR #87), ACQ-046 done, ACQ-047 done (PR #88), ACQ-048 done, ACQ-049 done",
-    "next": "no",
-    "wake_minutes": 563,
-    "next_due_utc": "2026-11-24T03:25Z",
-    "plan_due": false,
-    "saturated": [
-     "publish",
-     "conversion"
-    ],
-    "budget_used_hours_24h": 0.6,
-    "budget_used_hours_7d": 0.6,
-    "productive_min": 16,
-    "deliverables": [
-     "guide:drafts 9e9427e",
-     "review_packet:ops/reviews/illinois-assisted-living-involuntary-move-out.md",
-     "review_packet:ops/reviews/illinois-money-management-program.md",
-     "review_packet:ops/reviews/illinois-nursing-home-responsible-party.md",
-     "review_packet:ops/reviews/va-home-based-primary-care-and-aide.md",
-     "correction:drafts 3c7bc75",
-     "publish_pr:PR #87",
-     "correction:drafts a68e5aa",
-     "publish_pr:PR #88",
-     "correction:drafts 7defb27",
-     "correction:drafts 4f57bd8"
-    ],
-    "stop_reason": "approval-pending",
-    "considered": "plan build +0 (no uncovered evidenced need; cooling to 2026-11-24T05:41Z); plan publish +0 then 2 publish PRs once packets existed (lane now 2/2, waiting on Joseph); sweeps: draft-review +4 (all worked), freshness +1 (2027 Medicare figures, ACQ-043 due 8 Dec), asset-gaps +0, search-console +0 (no read newer than 18 Nov), channel-yield +0 (only fb-rp-1122 yielded; no pending post), search-presence +0 (checked 22 Nov 21:30Z, inside 72h), competitor-gaps +0 (directories: rankings and unsourced prices barred); publish-ready waits on Joseph (#87, #88) for the VA and money-management packages; demand lane cooling to 2026-11-24T06:28Z; conversion saturated; technical cooling to 2026-11-26; monitor…",
-    "resume_when": "PR #87 or #88 merged or closed (frees the publish lane for the VA and money-management packages), or the monitor at 2026-11-24T03:25Z, or planner/draft-review cooldowns ending 2026-11-24T05:41Z",
-    "sweep_due_left": []
    }
   ],
   "next": {
-   "written_utc": "2026-12-01T00:42Z",
+   "written_utc": "2026-12-01T01:23Z",
    "eligible_now": 0,
    "next_due": [
     {
