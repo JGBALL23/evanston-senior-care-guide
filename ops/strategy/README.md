@@ -1,0 +1,60 @@
+# Strategy lab
+
+**What this is.** When nothing else is due, the worker studies a proven way of growing a business, or a piece of research about how families choose care, and works out what it means for Evanston Senior Care Guide. Every study ends in something that can be acted on.
+
+**Why.** Set up on 30 Nov 2026 by the supervising session on Joseph's words of that day: "If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company." On that day the worker had finished the day's allowed pages and posts by noon and then reported "nothing due" for six hours. The limits on pages, posts and emails cap what goes OUT in a day. They do not cap study and preparation.
+
+## How a study is done (for the worker)
+
+The questions are in `planner/frontier/questions`, with ids that start with S. They are worked like every frontier question (procedure step 7, FRONTIER): `start explore:frontier:<id>`, do the study, then `explore frontier:<id> --avenue frontier --verdict act|watch|drop --candidates N --added N --result TEXT`. The helper refuses to close a session for lack of work while one is open.
+
+1. **Read the source itself**: the author's own free material, the study, the platform's own page. At least three pages, read today. A third party's summary is a pointer, not a source. Books are not reproduced: write the idea in your own words and quote at most one short phrase.
+2. **Write `ops/strategy/<id>-<slug>.md`** with these parts:
+   - *Source*: what you read, with link and date.
+   - *The idea*: in your own words, ten lines at most.
+   - *Us today*: our own numbers and records that bear on it (scoreboard, growth.json, state.json, projects), each with where it is recorded.
+   - *The gap*: what the idea says we lack or do wrong. If it says we already do it, say so; that is a result.
+   - *One test*: the smallest thing that would show whether closing the gap brings visitors, tour-form views or tour requests; its metric; a kill date.
+   - *Needs Joseph*: one line, only if something is his alone to give (money, his voice or name, a public address or phone number, a new account). Otherwise "nothing".
+   - *Not applied, and why*: the parts of the idea that the rules below exclude.
+3. **Act on it in the same session.** Add the test as a project (`project-add`) or a task (`add --from`, source plan) if it passes the gate, and work its first step. Prepared material goes where it belongs: post texts into ops/growth.json, proposals into ops/proposals/, page changes as review pull requests within the day's limits.
+4. **Record the verdict**: act (something was added and started), watch (name the event that reopens it), drop (why it does not fit).
+5. **Add one line to the index** at the end of this file.
+
+## Rules every study keeps
+
+- Families deciding about a parent's care are never pushed: no invented scarcity, no countdowns, no guilt, no claim that a source does not carry.
+- Nothing that misdescribes Westminster Place or suggests a partnership; no community's prices; no ranking or recommending of communities.
+- This repository is public. Nothing about how the guide earns money, about prices, commissions, contracts or the owner's business plans goes into any file here. Skip those parts of a source.
+- Only the operator posts and sends, within its limits. No spending, no new accounts, no new personal data. Organizations and published general addresses only, never a private person's details.
+- The limits on what goes out in a day stand (new pages, live-page changes, posts, drafts). A study may fill the store of prepared work; it does not raise what goes out.
+- A study that only restates its source is not finished. A study that ends in "nothing here fits" is finished when it says why.
+
+## Keeping the list full
+
+Keep at least 8 S questions open. When fewer are open, add new ones with `frontier-add` (ids S16, S17, ...), each about ONE source and ONE angle on this business, taken from the list below or from your own reading. When the list below is used up, find the next sources yourself: who is the recognized authority on the bottleneck that the newest scoreboard shows?
+
+Sources not yet turned into questions (strike one out when it becomes a question):
+
+- Hormozi, $100M Leads: "more, better, new" as the order in which to scale what already works (here: the Facebook group posts).
+- Chip and Dan Heath, Made to Stick: the six traits of an idea that is remembered, applied to guide titles and post hooks.
+- BJ Fogg's behavior model (motivation, ability, prompt), applied to the step from reading a guide to opening the tour form.
+- Nielsen Norman Group's usability heuristics, applied to the tour path on a phone.
+- Conversion research as CXL teaches it (heuristic review, then evidence from analytics), applied to the three most visited pages.
+- Voice-of-customer mining (Joanna Wiebe): the exact words families use in public questions, set against our headlines.
+- Byron Sharp, How Brands Grow: reach before loyalty; what "being easy to find and easy to remember" means for a local guide.
+- Gary Vaynerchuk's content model: one long piece becomes many small ones; which guides can become post texts, newsletter blurbs and a column for local press.
+- David Meerman Scott, newsjacking: tying a guide to a local news event the same day (for the local press project).
+- Seth Godin, permission marketing: what a family should get, and how often, once the opt-in reminder list exists.
+- Sean Ellis, growth experiments: a weekly rhythm of small tests with a score for impact, confidence and ease; is our list of tests ordered that way?
+- Ries and Trout, positioning: the one word or phrase this guide can own in a family's mind.
+- Google's own guidance on people-first content and its questions for self-assessment, applied to the five Evanston pages.
+- A teardown of the first search results for the query with the most impressions (does Medicare cover assisted living): what the pages above ours do that ours does not.
+- How Area Agencies on Aging, libraries and senior centers choose the outside resources they list, from their own published criteria.
+- Published practice of professional referral in senior living (hospital case managers, elder-law firms, care managers): what makes a referrer pass something on.
+- The year's calendar of family decisions (after the holidays, tax season, spring moves, Medicare enrollment in autumn): which month has no guide and no post planned.
+
+## Index
+
+| id | date | source | finding in one line | test | verdict |
+|---|---|---|---|---|---|

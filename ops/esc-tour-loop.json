@@ -14582,8 +14582,8 @@
    {
     "utc": "2026-11-29T15:45Z",
     "by": "supervisor",
-    "rule": "TOURS FIRST, NEVER IDLE (supervisor, 29 Nov 2026, revised 22:58Z). Before you stop with no-worthwhile-work, plan the next item yourself, work it, then the next, in the same session. Order: (1) FACEBOOK (the channel that brings visitors): a checked post text ready for the operator's next slot, on a hook not yet posted in that group. (2) REFERRERS: one follow-up draft per organization emailed 7+ days ago, offering a page published since (never after a decline); a new referrer; proposals in ops/proposals/ (Gmail drafts stay 2 a day). (3) LIVE PAGES, at most 3 a Chicago day: improve one with Search Console impressions (review PR; none twice in 14 days). (4) NEW PAGES: at most 2 a Chicago day, the 6 AM routine's page included, each for a need no live page answers. Add with add --from (source plan). Stop when none qualifies, naming what you examined. Site rules, readers, gates unchanged.",
-    "revised_utc": "2026-11-29T22:58Z"
+    "rule": "NEVER IDLE (supervisor; revised 30 Nov 2026 on the owner's words: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi\"). The daily limits cap what goes OUT, never what you prepare. When nothing is due, in this order: (1) FACEBOOK: checked post texts for the operator's next slots, each on a hook not yet posted in that group. (2) REFERRERS: follow-up drafts (7+ days, a page published since, never after a decline), new referrers, proposals in ops/proposals/ (Gmail drafts 2 a day). (3) LIVE PAGES, 3 a Chicago day (review PR; none twice in 14 days). (4) NEW PAGES, 2 a Chicago day incl. the 6 AM page. (5) STRATEGY LAB, no daily limit: the open S questions of planner/frontier, worked as ops/strategy/README.md says; keep 8 open. Lack of work is never a reason to stop. Site rules, readers, gates unchanged.",
+    "revised_utc": "2026-12-01T00:05Z"
    },
    {
     "utc": "2026-11-29T16:32Z",
@@ -16023,7 +16023,7 @@
   "frontier": {
    "enabled": true,
    "min_per_session": 1,
-   "per_day": 6,
+   "per_day": 36,
    "why": "Joseph, 26 Nov 2026 19:00 Chicago: \"My goal is to build a reliable, autonomous AI workforce that continuously grows Evanston Senior Care Guide over the next 12 months.\" \"Proactively discover and execute high-value business opportunities.\" \"Continuously replenish your own backlog instead of waiting for instructions.\" \"Prioritize qualified traffic, customer acquisition, inquiries, tours, and revenue.\" \"Build upon previous work so improvements compound over time.\" \"Do not create meaningless work just to remain active. However, an empty queue, discovery cooldown, or pending approval should not prevent you from exploring genuinely new opportunities.\" \"Think about what 365 consecutive days of meaningful business improvements could accomplish.\"",
    "how": "Procedure step 7, FRONTIER. Status shows frontier.due and frontier.next. Each question is a genuinely new kind of opportunity with the evidence to read and the output allowed. Answer it once: start explore:frontier:<id>, do the research, put every candidate through the gate, add what passes, then explore frontier:<id> --avenue frontier --verdict act|watch|drop --candidates N --added N --result TEXT. A drop or a watch is a complete result. Add a new question with frontier-add only when evidence found on the way points to a kind of opportunity that is neither in this list nor on the opportunity map; a rewording is refused. close refuses no-worthwhile-work while frontier.due holds.",
    "questions": [
@@ -16366,9 +16366,189 @@
      "run": "cse_014eaiSeGWreJzfEyfVMTtWN",
      "added": 0,
      "result": "Read 27 Nov 2026: northwestern.edu/hr/benefits/work-life (Caregiving Resources with a 'Senior & Adult Care' page; university excluded since E-1118-03, emailed 18 Nov, no reply); endeavorhealth.org careers benefits (404; staff caregiver support is vendor/EAP per D9); district65.net (school-family caregiver councils only, no elder-care list). Employers (D9, 22 Nov: 5 employers, 0 ACT) and congregational care ministries (D12, members-only care teams) were examined and dropped; no new evidence found, so neither is reopened. 0 proposals."
+    },
+    {
+     "id": "S01",
+     "priority": 1,
+     "lever": "the offer: why ask for a tour",
+     "question": "Alex Hormozi's value equation ($100M Offers): people judge an offer by the outcome they want and how sure they are to get it, against how long it takes and how much effort it costs them. Walk the live tour path as a daughter who came from a Facebook post (home page, checklist, assessment result, tour page, confirmation). What does she get by asking for a tour, how sure can she be of it, how long until something happens, and what does it cost her in effort and worry? Which of the four is weakest, and which single change inside the rules would raise the value of asking most?",
+     "evidence": "The author's own free material (acquisition.com/training and his published talks), read by you today. The live site's tour path, read page by page. ops/cloud.json scoreboard: tour-form views and requests. The conversion lane's last_plan_result. Rules that bound the answer: no pressure on families, no invented scarcity, no change to the tour form's fields, nothing that misdescribes Westminster Place.",
+     "output": "A note ops/strategy/<id>-<slug>.md built as ops/strategy/README.md says: the source read (link, date), the idea in your own words, our numbers, the gap, ONE test with metric and kill date. Add the test as a project or task if it passes the gate and work its first step now. One line on what only Joseph can give. Verdict act, watch or drop.",
+     "why": "Joseph, 30 Nov 2026: \"If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" 23-29 Nov: 33 visitors, 1 tour-form view, 0 tour requests.",
+     "status": "open",
+     "added_utc": "2026-12-01T00:01Z",
+     "added_by": "supervisor"
+    },
+    {
+     "id": "S02",
+     "priority": 1,
+     "lever": "leads: which of the eight ways are empty",
+     "question": "Hormozi's $100M Leads names four things a business can do itself to get leads (reach out to people who know you, reach out to strangers, publish free content, pay for ads) and four kinds of other people who bring leads (customers who refer, employees, agencies, affiliates). Put every acquisition action recorded in ops/growth.json, ops/state.json and planner/projects under one of the eight. Which are empty or nearly so? For each empty one: the smallest honest version that costs nothing and is not spam, and whether it needs Joseph himself (his own contacts, his voice, his money).",
+     "evidence": "The author's own free material (acquisition.com/training and his published talks), read by you today. ops/growth.json (channels, orgs, ready), ops/state.json (posts, venues, outreach, actions), planner/projects, the opportunity map. The operator's limits and the rule that only organizations are contacted, never private persons.",
+     "output": "A note ops/strategy/<id>-<slug>.md built as ops/strategy/README.md says: the source read (link, date), the idea in your own words, our numbers, the gap, ONE test with metric and kill date. Add the test as a project or task if it passes the gate and work its first step now. One line on what only Joseph can give. Verdict act, watch or drop.",
+     "why": "Joseph, 30 Nov 2026: \"If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" 23-29 Nov: 33 visitors, 1 tour-form view, 0 tour requests.",
+     "status": "open",
+     "added_utc": "2026-12-01T00:01Z",
+     "added_by": "supervisor"
+    },
+    {
+     "id": "S03",
+     "priority": 2,
+     "lever": "lead magnets: the next narrow problem",
+     "question": "A lead magnet in Hormozi's sense solves one narrow problem completely and for free, and in solving it shows the next problem, which the main offer solves. The guide has three: the tour checklist, the six-question assessment, the cost calculator. For each: which narrow problem does it solve, does finishing it lead naturally to a tour, and how many people open and finish it (scoreboard)? Which narrow problem of a family in the last two weeks before a decision does none of the three solve, and what would that one new free tool or printable be?",
+     "evidence": "The author's own free material on lead magnets, read by you today. The three tools on the live site, used by you from start to finish on a phone-sized screen. ops/cloud.json scoreboard (checklist opens, assessment starts, calculator beacon once it has data). Public questions of families already recorded in the sweep log and the fallback log.",
+     "output": "A note ops/strategy/<id>-<slug>.md built as ops/strategy/README.md says: the source read (link, date), the idea in your own words, our numbers, the gap, ONE test with metric and kill date. Add the test as a project or task if it passes the gate and work its first step now. One line on what only Joseph can give. Verdict act, watch or drop.",
+     "why": "Joseph, 30 Nov 2026: \"If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" 23-29 Nov: 33 visitors, 1 tour-form view, 0 tour requests.",
+     "status": "open",
+     "added_utc": "2026-12-01T00:01Z",
+     "added_by": "supervisor"
+    },
+    {
+     "id": "S04",
+     "priority": 2,
+     "lever": "content: the five question types",
+     "question": "Marcus Sheridan's They Ask, You Answer says buyers research five kinds of question before they talk to anyone: cost, problems, comparisons, reviews and best-of lists. Sort the live guides into the five. Which kind has the fewest? Within this site's rules (it never ranks or recommends communities and shows no community's prices), what are honest forms of the thin kinds, for example how to compare two communities yourself or how to read online reviews of a care home, and which three such questions do Evanston families ask in public that no live page answers?",
+     "evidence": "The author's own published explanations of the five topics, read by you today. The guide index on main and on drafts, DEMAND.md open and done. Public family questions with their dates (caregiver question forums, search suggestions), read by you today. The site's rules in ROUTINE.md.",
+     "output": "A note ops/strategy/<id>-<slug>.md built as ops/strategy/README.md says: the source read (link, date), the idea in your own words, our numbers, the gap, ONE test with metric and kill date. Add the test as a project or task if it passes the gate and work its first step now. One line on what only Joseph can give. Verdict act, watch or drop.",
+     "why": "Joseph, 30 Nov 2026: \"If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" 23-29 Nov: 33 visitors, 1 tour-form view, 0 tour requests.",
+     "status": "open",
+     "added_utc": "2026-12-01T00:01Z",
+     "added_by": "supervisor"
+    },
+    {
+     "id": "S05",
+     "priority": 1,
+     "lever": "channels: all nineteen, one by one",
+     "question": "The Bullseye method (Weinberg and Mares, Traction) lists nineteen channels through which any organization gets customers and asks you to test the unlikely ones cheaply instead of repeating the familiar ones. Write down all nineteen. Mark each for this guide: in use, tried and dropped (with the record that says so), closed by a rule (which rule, and who could open it), or never examined. For the three never-examined channels that fit a free local guide best, design the cheapest test that needs no money and no new account.",
+     "evidence": "The authors' own published list and description of the nineteen channels, read by you today. ops/growth.json channels, ops/research/strategy-brief-2026-11-30.md (verdicts and open candidates), the opportunity map, project_discovery state for the channels lens, planner/projects.",
+     "output": "A note ops/strategy/<id>-<slug>.md built as ops/strategy/README.md says: the source read (link, date), the idea in your own words, our numbers, the gap, ONE test with metric and kill date. Add the test as a project or task if it passes the gate and work its first step now. One line on what only Joseph can give. Verdict act, watch or drop.",
+     "why": "Joseph, 30 Nov 2026: \"If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" 23-29 Nov: 33 visitors, 1 tour-form view, 0 tour requests.",
+     "status": "open",
+     "added_utc": "2026-12-01T00:01Z",
+     "added_by": "supervisor"
+    },
+    {
+     "id": "S06",
+     "priority": 2,
+     "lever": "partners: who already has the families",
+     "question": "Chet Holmes's Dream 100: a few organizations already hold the trust of nearly all your future customers, and steady, useful contact with those few beats thin contact with many. For Evanston, the North Shore and Chicago's far north side, name the classes of organization that meet a family in the weeks before a senior-living decision (hospital discharge and social work, elder-law firms, home-care agencies, senior move managers, congregations, village networks, employers' work-life offices) and list the first thirty organizations by name with their public general address and the page where they list outside resources.",
+     "evidence": "A published account of the method, read by you today. Each organization's own public pages, read by you. ops/growth.json orgs, ops/state.json outreach and the opportunity map for who was already contacted, answered or dropped. Organizations and published general addresses only, never a private person's details.",
+     "output": "ops/strategy/S06-dream-100.md as ops/strategy/README.md says, with the list of thirty (class, organization, general address, resource page, contacted or not). At most three new proposals in ops/proposals/ (the rule for a new referral class); nothing is sent by you. One line on what only Joseph can give. Verdict act, watch or drop.",
+     "why": "Joseph, 30 Nov 2026: \"If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" 23-29 Nov: 33 visitors, 1 tour-form view, 0 tour requests.",
+     "status": "open",
+     "added_utc": "2026-12-01T00:01Z",
+     "added_by": "supervisor"
+    },
+    {
+     "id": "S07",
+     "priority": 2,
+     "lever": "message: the first screen in 5 seconds",
+     "question": "Donald Miller's StoryBrand: the visitor is the hero with a problem, the site is the guide that shows a plan and one clear next step, and a first screen must pass the 'grunt test': in five seconds a stranger can say what this is, how it helps and what to do next. Read the home page's first screen on a phone as a daughter who tapped a link in a Facebook group. Does it pass? Write the seven-part script for this guide (hero, problem, guide, plan, call to action, what failure looks like, what success looks like) and name the one change to the first screen that the script asks for.",
+     "evidence": "The author's own free explanations of the framework, read by you today. The live home page and the three most visited landing pages at a phone width, first screen only. ops/cloud.json per_tag landings: which pages visitors from posts arrive on. Rules that bound the answer: no pressure on families, no invented scarcity, no change to the tour form's fields, nothing that misdescribes Westminster Place.",
+     "output": "A note ops/strategy/<id>-<slug>.md built as ops/strategy/README.md says: the source read (link, date), the idea in your own words, our numbers, the gap, ONE test with metric and kill date. Add the test as a project or task if it passes the gate and work its first step now. One line on what only Joseph can give. Verdict act, watch or drop.",
+     "why": "Joseph, 30 Nov 2026: \"If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" 23-29 Nov: 33 visitors, 1 tour-form view, 0 tour requests.",
+     "status": "open",
+     "added_utc": "2026-12-01T00:01Z",
+     "added_by": "supervisor"
+    },
+    {
+     "id": "S08",
+     "priority": 3,
+     "lever": "trust: honest persuasion only",
+     "question": "Robert Cialdini describes seven levers of persuasion: reciprocity, commitment and consistency, social proof, authority, liking, scarcity and unity. A guide for families deciding about a parent's care may use only the honest forms. For each lever: what is its honest form here (free tools given first, sources cited and dated, the disclosed 'where I work' line, real counts only), where on the live site is it present, and where is it missing? Name the levers that must never be used here (invented scarcity, pressure, borrowed authority) and the one honest addition with the largest expected effect.",
+     "evidence": "The author's own published summaries of the principles, read by you today. The live home page, tour page, one guide and the checklist, read for each lever. ops/cloud.json scoreboard for the only real counts there are. The site's rules on disclosure and on never recommending a community.",
+     "output": "A note ops/strategy/<id>-<slug>.md built as ops/strategy/README.md says: the source read (link, date), the idea in your own words, our numbers, the gap, ONE test with metric and kill date. Add the test as a project or task if it passes the gate and work its first step now. One line on what only Joseph can give. Verdict act, watch or drop.",
+     "why": "Joseph, 30 Nov 2026: \"If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" 23-29 Nov: 33 visitors, 1 tour-form view, 0 tour requests.",
+     "status": "open",
+     "added_utc": "2026-12-01T00:01Z",
+     "added_by": "supervisor"
+    },
+    {
+     "id": "S09",
+     "priority": 2,
+     "lever": "posts: hooks by awareness level",
+     "question": "Eugene Schwartz's five levels of awareness: a reader is unaware of the problem, aware of the problem, aware that solutions exist, aware of your solution, or ready to act, and a message works only when it starts at the reader's level. Sort the Facebook post texts already used (ops/growth.json ready) and the ten most visited landing pages by the level they speak to. At which level are members of a neighborhood group in December, after a holiday visit to a parent? Which level has no post yet? Write the hooks for three new posts, one per missing level.",
+     "evidence": "A published account of the five levels, read by you today. ops/growth.json ready (every post text), ops/state.json posts with status and the groups' rules, ops/cloud.json per_tag visitors for each post. The operator's rule that no text is posted twice within 7 days and each group's own rules.",
+     "output": "A note ops/strategy/<id>-<slug>.md built as ops/strategy/README.md says: the source read (link, date), the idea in your own words, our numbers, the gap, ONE test with metric and kill date. Add the test as a project or task if it passes the gate and work its first step now. One line on what only Joseph can give. Verdict act, watch or drop.",
+     "why": "Joseph, 30 Nov 2026: \"If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" 23-29 Nov: 33 visitors, 1 tour-form view, 0 tour requests.",
+     "status": "open",
+     "added_utc": "2026-12-01T00:01Z",
+     "added_by": "supervisor"
+    },
+    {
+     "id": "S10",
+     "priority": 2,
+     "lever": "anxieties that stop a tour request",
+     "question": "Jobs to be done (Christensen; Moesta's four forces): a person changes when the push of the present situation and the pull of the new one are stronger than the anxiety about the new and the habit of the present. For an adult child who has read a guide here and does not ask for a tour: name the push, the pull, the anxieties (cost shock, guilt, a parent who refuses, fear of a sales call) and the habits, each from questions families asked in public. Which anxiety does the live tour page leave unanswered, and what sentence or small section would answer it truthfully?",
+     "evidence": "The authors' own published explanations of the four forces, read by you today. Public questions of adult children about moving a parent (caregiver question forums, with dates), read by you today, counts and wording only, no names. The live tour page and its confirmation. Rules that bound the answer: no pressure on families, no invented scarcity, no change to the tour form's fields, nothing that misdescribes Westminster Place.",
+     "output": "A note ops/strategy/<id>-<slug>.md built as ops/strategy/README.md says: the source read (link, date), the idea in your own words, our numbers, the gap, ONE test with metric and kill date. Add the test as a project or task if it passes the gate and work its first step now. One line on what only Joseph can give. Verdict act, watch or drop.",
+     "why": "Joseph, 30 Nov 2026: \"If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" 23-29 Nov: 33 visitors, 1 tour-form view, 0 tour requests.",
+     "status": "open",
+     "added_utc": "2026-12-01T00:01Z",
+     "added_by": "supervisor"
+    },
+    {
+     "id": "S11",
+     "priority": 1,
+     "lever": "limits: what each unlock is worth",
+     "question": "Goldratt's theory of constraints: a system's output is set by one bottleneck, and work anywhere else changes nothing. With the numbers of the last 28 days, where is this guide's bottleneck: reach (visitors), the step from visit to tour form, or the form itself? Then list every limit that caps reach per day or week (posts per week, days between posts in a group, groups that require a public address or phone, accounts that do not exist, drafts per day) with who can lift it and, from our own per-post and per-email numbers, what lifting it would be worth in visitors a week. Rank them.",
+     "evidence": "A published account of the five focusing steps, read by you today. loopctl outcomes --days 28; ops/cloud.json scoreboard daily and per_tag; ops/state.json posting rules, venues with members and what each requires, outreach; ops/research/strategy-brief-2026-11-30.md. Our own numbers only: no estimate without the record it rests on.",
+     "output": "ops/strategy/S11-constraints.md as ops/strategy/README.md says, ending in one ranked list for Joseph: each unlock, what it needs from him in one line, the visitors a week it is worth and the record that number rests on. The top line goes into owner_review_needed. Verdict act, watch or drop.",
+     "why": "Joseph, 30 Nov 2026: \"If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" 23-29 Nov: 33 visitors, 1 tour-form view, 0 tour requests.",
+     "status": "open",
+     "added_utc": "2026-12-01T00:01Z",
+     "added_by": "supervisor"
+    },
+    {
+     "id": "S12",
+     "priority": 3,
+     "lever": "sharing: what makes a post travel",
+     "question": "Jonah Berger's Contagious names six reasons people pass something on: it makes them look good, a trigger in daily life recalls it, it stirs emotion, others can see it used, it is practically useful, it comes as a story. Score each Facebook post already used against the six, with its measured visitors beside it. Do the scores explain the differences between posts? A tour checklist is practical value; what would give a post a trigger and a reason to be passed to a brother or sister? Write three post texts built on the two highest-scoring reasons.",
+     "evidence": "The author's own published summary of the six principles, read by you today. ops/growth.json ready (every post text), ops/cloud.json per_tag visitors, ops/state.json posts (reactions and comments at the operator's checks, removals). Each group's rules; the disclosure stays in every post.",
+     "output": "A note ops/strategy/<id>-<slug>.md built as ops/strategy/README.md says: the source read (link, date), the idea in your own words, our numbers, the gap, ONE test with metric and kill date. Add the test as a project or task if it passes the gate and work its first step now. One line on what only Joseph can give. Verdict act, watch or drop.",
+     "why": "Joseph, 30 Nov 2026: \"If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" 23-29 Nov: 33 visitors, 1 tour-form view, 0 tour requests.",
+     "status": "open",
+     "added_utc": "2026-12-01T00:01Z",
+     "added_by": "supervisor"
+    },
+    {
+     "id": "S13",
+     "priority": 2,
+     "lever": "siblings: one family, several deciders",
+     "question": "Referral in Hormozi's sense: the cheapest new reader is the one an existing reader brings. Decisions about a parent are made by several siblings, yet every tool here is used by one person alone. Which pages and tools would a daughter want a brother to see (the cost calculator's result, the checklist, the assessment result), and what is the simplest way to pass each on that collects nothing and stores nothing: a share link, a pre-written message opened in her own mail or messaging app, a printable page? Which one would you build first, and how would its use be counted without identifying anyone?",
+     "evidence": "The author's own free material on referrals, read by you today. Published research on how siblings share decisions about a parent's care, read by you. The live checklist, assessment result and calculator: what each offers for passing on today. The privacy notice: nothing may be collected or stored.",
+     "output": "A note ops/strategy/<id>-<slug>.md built as ops/strategy/README.md says: the source read (link, date), the idea in your own words, our numbers, the gap, ONE test with metric and kill date. Add the test as a project or task if it passes the gate and work its first step now. One line on what only Joseph can give. Verdict act, watch or drop.",
+     "why": "Joseph, 30 Nov 2026: \"If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" 23-29 Nov: 33 visitors, 1 tour-form view, 0 tour requests.",
+     "status": "open",
+     "added_utc": "2026-12-01T00:01Z",
+     "added_by": "supervisor"
+    },
+    {
+     "id": "S14",
+     "priority": 2,
+     "lever": "position against the big directories",
+     "question": "April Dunford's positioning (Obviously Awesome): a product is understood by what people would use instead, what it has that those lack, the value that follows and who cares most about it. For a search like assisted living in Evanston the alternatives are national directories and referral services and the communities' own sites. Read what each of the first results offers a family and what it asks in return (a phone number, calls from advisers). What does this guide have that they lack (no call, sources cited, written by someone who works in a community and says so), and is that stated where a visitor sees it first?",
+     "evidence": "The author's own published explanations of the method, read by you today. The first ten results for two local searches, each page read by you today: what it offers, what it asks for, what happens after the form. The live home page and the about and methods pages. No claim about another site without the page that shows it.",
+     "output": "A note ops/strategy/<id>-<slug>.md built as ops/strategy/README.md says: the source read (link, date), the idea in your own words, our numbers, the gap, ONE test with metric and kill date. Add the test as a project or task if it passes the gate and work its first step now. One line on what only Joseph can give. Verdict act, watch or drop.",
+     "why": "Joseph, 30 Nov 2026: \"If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" 23-29 Nov: 33 visitors, 1 tour-form view, 0 tour requests.",
+     "status": "open",
+     "added_utc": "2026-12-01T00:01Z",
+     "added_by": "supervisor"
+    },
+    {
+     "id": "S15",
+     "priority": 2,
+     "lever": "how families really decide",
+     "question": "What published research says about how families choose senior living: how long the search takes, who makes the decision, what triggers it, how many communities are toured, which information is missing at each stage. Read the studies themselves (industry associations, AARP, academic work), not marketing summaries of them. Compare the stages they describe with the guide's pages and tools: for which stage is there nothing here, and which stage comes just before a tour? What should a family at that stage find on this site that it does not find today?",
+     "evidence": "The studies themselves, at least three, read by you today, each with publisher, year and sample. The guide index on main, the tools and the tour path. ops/cloud.json per_tag landings and the scoreboard. A figure is used only with the study that carries it.",
+     "output": "A note ops/strategy/<id>-<slug>.md built as ops/strategy/README.md says: the source read (link, date), the idea in your own words, our numbers, the gap, ONE test with metric and kill date. Add the test as a project or task if it passes the gate and work its first step now. One line on what only Joseph can give. Verdict act, watch or drop.",
+     "why": "Joseph, 30 Nov 2026: \"If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" 23-29 Nov: 33 visitors, 1 tour-form view, 0 tour requests.",
+     "status": "open",
+     "added_utc": "2026-12-01T00:01Z",
+     "added_by": "supervisor"
     }
    ],
-   "per_day_note": "6 again since 2026-11-28T00:07Z: questions now feed projects; depth on projects matters more than the count of answers (Joseph 27 Nov 18:05 Chicago).",
+   "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
    "order_note": "Order set 2026-11-27T19:52Z: first the questions whose results do not wait for Joseph's merge and bring new qualified reach or relationships (F10 hospital discharge, F11 local professionals, F12 local press), then search and measurement questions that are cheap to act on (F07, F09, F16, F17, F18), then assets that need a build and a merge (F13, F14, F15), then F19."
   },
   "projects": [
@@ -17121,6 +17301,13 @@
    "heard_in": "supervising chat (29 Nov 19:04 Chicago), in answer to the supervisor's question whether to pace the worker at about 8 hours a day or to leave it without an allowance, after his usage page showed 85% of the week used",
    "for": "supervisor and worker",
    "applied": "2026-11-30T01:12Z: nothing changed. The worker task runs on claude-opus-5-5 (read in the task list at 01:06Z). No allowance was set: planner/budget_hours_per_day and budget_hours_per_week stay 0. The supervisor's recommendation to pace is withdrawn, on three readings of the same hour: his usage page splits this week's usage into Cowork 80% and Claude Code 20% (the worker and the scheduled tasks run as Claude Code; the supervising chat and the operator's chat are Cowork: the supervisor's reading of the labels); the worker's own session log shows 13.9 hours of work in the plan week and 1.7 hours in the 8.4 hours since the allowance was removed; and between 00:55Z and 01:08Z, while no worker session was running, the week went from 85% to 86% with the supervising chat at work."
+  },
+  {
+   "utc": "2026-11-30T23:50Z",
+   "said": "Huh?! wtf is that [...] / You rule?! Oh hell nah. You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company. There's so much [...] you can do. You can't be like oh can't make pages I have to wait for Facebook groups and that's it.",
+   "heard_in": "supervising chat (30 Nov 17:47 and 17:50 Chicago; four expletives left out of this public record), after the supervisor reported that the worker had found nothing due since 2:57 PM and that Make waits up to 4 hours after several empty starts",
+   "for": "supervisor and worker",
+   "applied": "2026-12-01T00:05Z: (1) STRATEGY LAB: 15 study questions S01-S15 in planner/frontier (Hormozi's value equation, his eight ways to get leads, lead magnets; They Ask You Answer; the Bullseye channel list; Dream 100; StoryBrand; Cialdini in its honest forms only; Schwartz's awareness levels; jobs to be done; theory of constraints; Contagious; sharing between siblings; positioning; research on how families decide). Each ends in an applied note in ops/strategy/, one test and its first step; the rules are in ops/strategy/README.md. Open questions start sessions, and the helper refuses to close a session for lack of work while one is open (the existing frontier rule), so no session can end with 'nothing to do' while the list has entries; the worker keeps 8 open. planner/frontier/per_day 6 -> 36: the count of studies is no longer what stops it. (2) Addendum 7 rewritten as NEVER IDLE: the daily limits cap what goes out, never what is prepared. NOT changed: the limits on what goes out (2 new pages and 3 live-page changes a Chicago day, the operator's posting and sending limits), Make's scenarios, the worker task, the helper. No allowance of hours was set. Tested first on a throwaway copy of this file: before, eligible 0 and work_now false with the next wake at 03:43Z; after, frontier due, eligible 1, work_now true."
   }
  ],
  "strategy": {
