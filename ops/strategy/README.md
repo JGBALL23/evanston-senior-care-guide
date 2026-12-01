@@ -36,7 +36,7 @@ Keep at least 8 S questions open. When fewer are open, add new ones with `fronti
 
 Sources not yet turned into questions (strike one out when it becomes a question):
 
-- Hormozi, $100M Leads: "more, better, new" as the order in which to scale what already works (here: the Facebook group posts).
+- ~~Hormozi, $100M Leads: "more, better, new" as the order in which to scale what already works (here: the Facebook group posts).~~ (S18, 1 Dec)
 - Chip and Dan Heath, Made to Stick: the six traits of an idea that is remembered, applied to guide titles and post hooks.
 - ~~BJ Fogg's behavior model (motivation, ability, prompt), applied to the step from reading a guide to opening the tour form.~~ (S16, 1 Dec)
 - Nielsen Norman Group's usability heuristics, applied to the tour path on a phone.
@@ -52,7 +52,7 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - A teardown of the first search results for the query with the most impressions (does Medicare cover assisted living): what the pages above ours do that ours does not.
 - How Area Agencies on Aging, libraries and senior centers choose the outside resources they list, from their own published criteria.
 - Published practice of professional referral in senior living (hospital case managers, elder-law firms, care managers): what makes a referrer pass something on.
-- The year's calendar of family decisions (after the holidays, tax season, spring moves, Medicare enrollment in autumn): which month has no guide and no post planned.
+- ~~The year's calendar of family decisions (after the holidays, tax season, spring moves, Medicare enrollment in autumn): which month has no guide and no post planned.~~ (S19, 1 Dec)
 
 ## Index
 
