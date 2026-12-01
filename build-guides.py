@@ -8889,7 +8889,8 @@ GUIDES = [
                 "these services &ldquo;can be provided in your home or another care "
                 "facility&rdquo;, so nursing-type care from an aide you pay "
                 "privately is not limited to a parent living at home. Publication 502 "
-                "also points out that some expenses for the care of a qualifying "
+                "also points out that some expenses for household services or for the "
+                "care of a qualifying "
                 "individual, paid so that you can work, may qualify for the child and "
                 "dependent care credit instead; its conditions are in IRS Publication "
                 "503.</p>",
@@ -8898,9 +8899,13 @@ GUIDES = [
                 "<p><strong>If your parent pays from their own money,</strong> the "
                 "expense belongs on your parent&rsquo;s own return, and only helps if "
                 "your parent itemises and the total is above 7.5% of their adjusted "
-                "gross income. If your parent is married, the spouse&rsquo;s payments "
-                "count too: on a joint return, the medical expenses both of them "
-                "paid during the year are used.</p>",
+                "gross income. If your parent is married and files a joint return, "
+                "the medical expenses both spouses paid during the year are used; if "
+                "they file separate returns and live in a noncommunity property "
+                "state, Publication 502 says each can include only the medical "
+                "expenses each actually paid (payments from a joint checking account "
+                "in which both have the same interest count as paid equally unless "
+                "shown otherwise).</p>",
                 "<p><strong>If you pay,</strong> Publication 502 lets you include "
                 "medical expenses you paid for your dependent, as long as your parent "
                 "was your dependent either when the care was given or when you paid. "
@@ -8912,7 +8917,9 @@ GUIDES = [
                 "filed a joint return, or you (or your spouse, if you file jointly) "
                 "could be claimed as someone else&rsquo;s dependent. Publication 502&rsquo;s "
                 "list of qualifying relatives also includes a stepfather, stepmother, "
-                "father-in-law and mother-in-law. Your parent must also have been a U.S. "
+                "father-in-law and mother-in-law, and Publication 501 adds: &ldquo;Any of "
+                "these relationships that were established by marriage aren&rsquo;t "
+                "ended by death or divorce.&rdquo; Your parent must also have been a U.S. "
                 "citizen or national, or a resident of the United States, Canada or "
                 "Mexico.</p>",
                 "<p>The support test counts your parent&rsquo;s own money too. IRS "
@@ -8956,13 +8963,15 @@ GUIDES = [
                 "beginning the day after the date of death as paid by your parent "
                 "when the care was given, with a statement attached to the return "
                 "that they have not been and will not be claimed on the estate tax "
-                "return. If you paid the bills yourself and your parent was your "
+                "return. If your parent&rsquo;s return for the year the care was given "
+                "was already filed without the expenses the estate paid, Publication "
+                "502 says Form 1040-X can be filed for the year or years the expenses "
+                "are treated as paid, unless the period for claiming a refund has "
+                "passed; this can be an earlier year&rsquo;s return, not only the final "
+                "one. If you paid the bills yourself and your parent was your "
                 "dependent when the care was given or when you paid, you include "
                 "them on your own Schedule A in the year you paid, before or after "
-                "the death. If your parent&rsquo;s final return was already filed "
-                "without these expenses, Publication 502 says Form 1040-X can be filed "
-                "for the year or years they are treated as paid, unless the period for "
-                "claiming a refund has passed.</p>",
+                "the death.</p>",
             ]),
             ("Where this fits", [
                 "<p>A deduction lowers the tax on money already spent; it does not "
