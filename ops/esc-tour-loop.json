@@ -11720,8 +11720,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaav2uWGhY6KsYcgRo",
-   "utc": "2026-12-01T17:44Z",
-   "since_utc": "2026-12-01T17:44Z"
+   "utc": "2026-12-01T17:48Z",
+   "since_utc": "2026-12-01T17:44Z",
+   "productive_min": 2
   },
   "monitor": {
    "last_utc": "2026-12-01T15:43Z"
@@ -17179,6 +17180,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-01T17:48Z",
+     "run": "cse_014eaiSaav2uWGhY6KsYcgRo",
+     "key": "frontier-l05",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 1 Dec 2026: the search results list for 'does medicare cover assisted living' (AARP, Healthline, Humana, Care.com, NerdWallet, GoodRx, Caring, NCOA, UHC, Aetna and others; not Google's order); NCOA's article (7 Apr 2026) and Healthline's (updated 1 Jul 2025) read in full; AARP and Caring refused (403), NerdWallet…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-01T17:37Z",
      "run": "cse_014eaiSfCPqTWuMQu7bVC3ZD",
      "key": "quality-shared-link-cards",
@@ -19716,6 +19728,35 @@
      "run": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
      "added": 1,
      "result": "Read 1 Dec 2026: ageoptions.org home, contact page, resource menu and the Library CARES page (rendered). AgeOptions lists its own programs and a provider referral search; no outside guides and no suggestion route in what was read. Contact page: 'Our goal is to respond to all inquiries within 24 hours' (added to L02a as a third example). Library CARES links suburban Cook County libraries with aging services to share resources. Candidate that passed the gate: ACQ-391, the Evanston Public Library's public community organizations directory (seen in web results today) and its own suggestion route,…"
+    },
+    {
+     "id": "L05",
+     "priority": 2,
+     "lever": "search reach: top query teardown",
+     "question": "LEARN. COMPANY: read the pages that hold the first results for 'does medicare cover assisted living' (Medicare.gov's own answer, and the national guides and directories that rank there), as a daughter on a phone meets them. What do they answer, show or link in the first screen and the body that our guide /guides/does-medicare-pay-for-senior-care/ does not? Name only differences a family would notice, each with the page that shows it.",
+     "evidence": "Make Search Console read of 25 Nov 2026 (cloud.json scoreboard): this guide holds 781 of 1,242 site impressions, 0 clicks, average position 32.5, across about 30 'does medicare pay/cover assisted living' variants. ops/strategy/README.md lists this teardown among sources not yet turned into questions.",
+     "output": "The note in ops/strategy/; one change applied or prepared to the point where only the day's live-page limit holds it (a review branch for the guide), or 'nothing to apply' with why; one line in the README index.",
+     "why": "The site's largest single source of reach is this one page; it sits on page 4. Owner, 1 Dec 2026: 'I would even look at any other company's and find out how they do it. Once I learn, i apply it immediately'.",
+     "status": "explored",
+     "added_utc": "2026-12-01T17:46Z",
+     "added_by": "cse_014eaiSaav2uWGhY6KsYcgRo",
+     "verdict": "drop",
+     "explored_utc": "2026-12-01T17:48Z",
+     "run": "cse_014eaiSaav2uWGhY6KsYcgRo",
+     "added": 0,
+     "result": "Read 1 Dec 2026: the search results list for 'does medicare cover assisted living' (AARP, Healthline, Humana, Care.com, NerdWallet, GoodRx, Caring, NCOA, UHC, Aetna and others; not Google's order); NCOA's article (7 Apr 2026) and Healthline's (updated 1 Jul 2025) read in full; AARP and Caring refused (403), NerdWallet delivered only navigation. Compared with our live guide (main _dist): every topic the two readable leaders cover (Original Medicare by part, Medicare Advantage extras, Medigap, dementia, SNF days, long-term care insurance, Medicaid, VA) is on our page, which also gives the Illin…"
+    },
+    {
+     "id": "L06",
+     "priority": 3,
+     "lever": "search reach: how Google prints results",
+     "question": "LEARN. TEACHER: read Google Search Central's own pages on title links and snippets ('Influence your title links in Google Search' and 'Control your snippets in search results'). What do they say decides the title and description Google prints, and which of our ten pages with the most impressions break one of those rules today (from main's _dist)?",
+     "evidence": "I05 (inspect-log, 1 Dec 2026): Google's results pages cannot be read from worker sessions, so what Google prints for our pages is unknown; 8 of 10 titles exceed 60 characters with the site name; 0 clicks on 1,242 impressions in the 25 Nov read.",
+     "output": "The note in ops/strategy/; title or description fixes as one review branch held for the next live-page slot, or 'nothing to apply' with why.",
+     "why": "Owner, 1 Dec 2026: learn, then apply immediately. With no browser view of Google's results, Google's own rules are the best evidence of what it prints.",
+     "status": "open",
+     "added_utc": "2026-12-01T17:46Z",
+     "added_by": "cse_014eaiSaav2uWGhY6KsYcgRo"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",

@@ -51,7 +51,7 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - Sean Ellis, growth experiments: a weekly rhythm of small tests with a score for impact, confidence and ease; is our list of tests ordered that way?
 - Ries and Trout, positioning: the one word or phrase this guide can own in a family's mind.
 - ~~Google's own guidance on people-first content and its questions for self-assessment, applied to the five Evanston pages.~~ (S17, 1 Dec)
-- A teardown of the first search results for the query with the most impressions (does Medicare cover assisted living): what the pages above ours do that ours does not.
+- ~~A teardown of the first search results for the query with the most impressions (does Medicare cover assisted living): what the pages above ours do that ours does not.~~ (L05, 1 Dec)
 - How Area Agencies on Aging, libraries and senior centers choose the outside resources they list, from their own published criteria.
 - Published practice of professional referral in senior living (hospital case managers, elder-law firms, care managers): what makes a referrer pass something on.
 - ~~The year's calendar of family decisions (after the holidays, tax season, spring moves, Medicare enrollment in autumn): which month has no guide and no post planned.~~ (S19, 1 Dec)
@@ -96,3 +96,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F29 How pre-planning businesses near Evanston win the results (1 Dec 2026): watch. Many short town-named question articles; our constraint is indexing (I06a), not page count. ops/strategy/F29-preplanning-content.md
 - F30 What Google says gets a page indexed (1 Dec 2026): watch. The site already does what Google asks; I06a now names the Page indexing report reasons to read. ops/strategy/F30-how-google-indexes.md
 - F31 How the Area Agency on Aging presents help (1 Dec 2026): act. No outside listings at AgeOptions; its library program points to the Evanston library's public directory: task queued. ops/strategy/F31-area-agency-resources.md
+- L05 Teardown of the results for 'does medicare cover assisted living' (1 Dec 2026): drop. NCOA and Healthline cover nothing a family would miss on our page; ours adds the Illinois route and 2026 figures. Rank is domain standing, not content. ops/strategy/L05-top-query-teardown.md
