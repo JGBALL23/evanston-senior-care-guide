@@ -138,6 +138,8 @@ SRC = {
              'https://healthcarereportcard.illinois.gov/'),
     "idoa_ccp": ('Illinois Department on Aging — Community Care Program',
                  'https://ilaging.illinois.gov/programs/ccp.html'),
+    "idoa_homemaker": ('Illinois Department on Aging — In-Home Service',
+                       'https://ilaging.illinois.gov/programs/homemaker.html'),
     "hfs_elderly": ('Illinois HFS — Persons who are Elderly waiver',
                     'https://hfs.illinois.gov/medicalclients/hcbs/elderly.html'),
     "hfs_ltc_clients": ('Illinois HFS — Long Term Care (for clients)',
@@ -9331,6 +9333,118 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "illinois-hire-family-member-caregiver",
+        "bridge": ("Knowing a relative can be the paid aide is a different question "
+                   "from knowing whether your parent will qualify for the programme "
+                   "that pays for one."),
+        "reviewed": "2026-12-01",
+        "title": "Can a Family Member Get Paid to Care for My Parent in Illinois?",
+        "h1": "Can a family member get paid to care for my parent in Illinois?",
+        "desc": ("Illinois&rsquo;s Community Care Program lets some in-home service "
+                 "providers hire a family member, including a spouse, as a paid "
+                 "Home Care Aide. What the state requires, and how to ask."),
+        "intent": "paid family caregiving at home in Illinois",
+        "answer": ("<strong>Often, yes.</strong> The Illinois Department on Aging "
+                   "says In-Home Service providers taking part in the Community "
+                   "Care Program &ldquo;may choose to hire any family member "
+                   "(including a spouse), a Power of Attorney, representative "
+                   "payee, legal guardian, friend or neighbor&rdquo; as your "
+                   "parent&rsquo;s paid Home Care Aide. That relative has to meet "
+                   "the same bar as anyone else hired for the job &mdash; a "
+                   "background check, 24 hours of pre-service training, and "
+                   "supervision by the provider &mdash; and the Department adds: "
+                   "&ldquo;Not all In-Home Service providers employ family members "
+                   "as home care aides.&rdquo; Your local Care Coordination Unit "
+                   "can tell you which ones near you do."),
+        "sources": srcs("idoa_homemaker", "idoa_ccp"),
+        "body": [
+            ("What the state actually allows", [
+                "<p>Families searching for this usually assume the answer is no "
+                "&mdash; that &ldquo;hiring help&rdquo; means a stranger. Illinois&rsquo; "
+                "Community Care Program says otherwise. On its In-Home Service page, "
+                "the Department on Aging states: &ldquo;In-Home Service providers "
+                "participating in the Community Care Program may choose to hire any "
+                "family member (including a spouse), a Power of Attorney, "
+                "representative payee, legal guardian, friend or neighbor who meets "
+                "qualifications, passes a background check, completes 24-hours of "
+                "pre-service training, and agrees to be supervised by the "
+                "provider.&rdquo;</p>",
+                "<p>Read that sentence closely, because the employer in it is the "
+                "<strong>provider</strong>, not your parent. A relative who takes "
+                "this on becomes an employee of the In-Home Service provider agency, "
+                "paid and supervised by that agency, rather than someone your parent "
+                "pays directly out of pocket. That matters for how the arrangement "
+                "is set up and who is responsible for the training and the "
+                "background check below.</p>",
+                "<p>It also is not automatic everywhere. The same page says: "
+                "&ldquo;Not all In-Home Service providers employ family members as "
+                "home care aides.&rdquo; and that &ldquo;Your Care Coordination Unit "
+                "(CCU) will discuss options with you and you are free to change "
+                "your mind at any time.&rdquo; Ask the CCU that covers your area, "
+                "named below, which of its providers hire relatives before you "
+                "assume any one of them will.</p>",
+            ]),
+            ("The background check and training apply to a relative too", [
+                "<p>A family member does not skip the steps a stranger would go "
+                "through. The Department on Aging says In-Home Service providers "
+                "&ldquo;are mandated to follow the requirements of Public Act "
+                "91-0598&rdquo;, and that &ldquo;No In-Home Service provider shall "
+                "knowingly hire any individual or retain an employee in a Home Care "
+                "Aide position who has been convicted of committing or attempting "
+                "to commit any of the crimes under the Criminal Code of "
+                "1961.&rdquo; It adds: &ldquo;The provider must initiate, on each "
+                "applicant's behalf, a Non-Fingerprint Criminal History Check upon a "
+                "conditional offer of employment.&rdquo;</p>",
+                "<p>On top of the background check, the relative completes the "
+                "same 24 hours of pre-service training as any other Home Care Aide "
+                "and works under the provider&rsquo;s supervision, per the quotation "
+                "above. Build the time for the background check and training into "
+                "your plan &mdash; a relative cannot start providing paid hours on "
+                "day one.</p>",
+            ]),
+            ("Your parent still has to qualify for the programme itself", [
+                "<p>Hiring a relative is a feature of the Community Care Program; "
+                "it is not a separate benefit your parent can get on its own. Your "
+                "parent still has to meet the programme&rsquo;s own eligibility "
+                "rules &mdash; age, Illinois residency, an asset limit, and an "
+                "assessed need for long-term care measured by the state&rsquo;s "
+                "Determination of Need tool. "
+                '<a href="/guides/illinois-community-care-program/">The guide to '
+                "the Community Care Program</a> covers that eligibility test and how "
+                "the assessment works in full; this guide only covers the question "
+                "of who can be paid once your parent is in it.</p>",
+                "<p>To find out whether your parent qualifies, or to ask a Care "
+                "Coordination Unit whether it hires family members, call the "
+                "<strong>Senior HelpLine at " + F["ccp_line"] + "</strong> (711 TRS "
+                "for deaf and speech-impaired callers).</p>",
+            ]),
+            ("What this guide could not verify", [
+                "<p>Neither the Department on Aging&rsquo;s In-Home Service page "
+                "nor its Community Care Program page states an hourly wage or pay "
+                "rate for a Home Care Aide, related or not. This guide will not "
+                "publish a number it could not read off a state page. Ask the "
+                "specific In-Home Service provider what it pays before your "
+                "relative agrees to take the job, since the rate is set by the "
+                "employing provider, not printed on these pages.</p>",
+            ]),
+            ("If this isn't the right fit", [
+                "<p>A paid relative works for help with household tasks and "
+                "personal care while your parent is safe to stay home. If the "
+                "concern has moved from <em>help</em> to <em>safety</em> &mdash; "
+                "wandering, falls, a home that can no longer be adapted &mdash; "
+                "an in-home aide, related or not, is not the tool for that. "
+                '<a href="/guides/levels-of-senior-care-explained/">Assisted '
+                "living, memory care, skilled nursing and rehabilitation &mdash; "
+                "what is the difference?</a> sets out what each setting actually "
+                "provides.</p>",
+                "<p>If you are not sure which of those describes your parent, the "
+                '<a href="/">free six-question assessment</a> on this site can help '
+                "you think it through. It asks for no name, no email and no phone "
+                "number, and your answers never leave your device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -9981,6 +10095,11 @@ CARDS = {
         "How do families pay for memory care in Illinois?",
         "What Medicare does not pay, Supportive Living dementia care settings, "
         "nursing home Medicaid, VA Aid and Attendance and insurance."),
+    "illinois-hire-family-member-caregiver": (
+        "Staying at home",
+        "Can a family member get paid to give care in Illinois?",
+        "How the Community Care Program lets an in-home service provider hire "
+        "a relative, including a spouse, as a paid Home Care Aide."),
 }
 
 
