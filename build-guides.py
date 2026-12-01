@@ -6193,9 +6193,9 @@ GUIDES = [
                 "substantially complying with its terms or with the lease, or for "
                 "not complying with the assessment requirements in Section 15 of "
                 "the Act.</li></ul>",
-                "<p>The 30-day written notice can be waived in an emergency, which "
-                "the Act defines as imminent danger of death or serious physical "
-                "harm to a resident.</p>",
+                "<p>In an emergency, the 30-day period of the written notice can be "
+                "waived; the Act defines an emergency as imminent danger of death or "
+                "serious physical harm to a resident.</p>",
                 "<p><strong>Before the move.</strong> The establishment must try "
                 "to resolve the problem with the resident or their representative "
                 "and record that it tried, except in an emergency. It must also "
