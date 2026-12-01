@@ -228,21 +228,6 @@
    "priority": 2,
    "score": 4.0,
    "found_utc": "2026-12-01T12:30Z"
-  },
-  {
-   "id": "ACQ-381",
-   "task": "Verify the ILGA address change to assisted-living-cost-illinois (PR #133)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:assisted-living-cost-illinois:27a591a",
-   "priority": 1,
-   "evidence": "PR #133",
-   "expected_tour_acquisition_value": "quality gate before the source corrections enter the package",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed source line re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-01T16:43Z"
   }
  ],
  "completed": [
@@ -10598,6 +10583,33 @@
     "ref": "PR #133 @ 27a591a"
    },
    "done_utc": "2026-12-01T16:46Z"
+  },
+  {
+   "id": "ACQ-381",
+   "task": "Verify the ILGA address change to assisted-living-cost-illinois (PR #133)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:assisted-living-cost-illinois:27a591a",
+   "priority": 1,
+   "evidence": "PR #133",
+   "expected_tour_acquisition_value": "quality gate before the source corrections enter the package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed source line re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-01T16:43Z",
+   "result": "Independent reader (agent in cse_014eaiSdo9a9aAZ9LgFyzQoY) checked commit 27a591a on assisted-living-cost-illinois: only the Sources line changed (210 ILCS 9/15, 9/85, 9/90 moved to ILGA's /Documents/ address). Fetched all three with verified TLS: 200, each with its own section heading; the old addresses answered 404 to it. Sec. 15 (assessment before admission, yearly and after significant change), Sec. 85 (complete copy of the contract) and Sec. 90 items (7) and (20) (base rate; community fee and whether refundable) back the guide's sentences with the same scope (Illinois licensed assisted living and shared housing, the resident). Rows 11 and 12 of the 27 Nov audit, unreadable then, are now verified. 'Corrections verified'.",
+   "verdicts": [
+    "assisted-living-cost-illinois @27a591a: Corrections verified"
+   ],
+   "sources": [
+    "ops/reviews/live/assisted-living-cost-illinois.md"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR #133 @ 27a591a"
+   },
+   "done_utc": "2026-12-01T16:46Z"
   }
  ],
  "blocked": [],
@@ -10608,7 +10620,7 @@
   "picked": "none",
   "why": "Worked: NEVER IDLE list rechecked, every daily quota used and the fire payload's Search Console read (25 Nov) already recorded; stopped: no-worthwhile-work; resume: sweep publish-ready 17:13Z"
  },
- "last_verified_action": "ACQ-382 done 2026-12-01T16:46Z: Independent reader (agent in cse_014eaiSdo9a9aAZ9LgFyzQoY) checked commit 27a591a on check-illinois-inspection-records: only the Sources line changed (seven st…",
+ "last_verified_action": "ACQ-381 done 2026-12-01T16:46Z: Independent reader (agent in cse_014eaiSdo9a9aAZ9LgFyzQoY) checked commit 27a591a on assisted-living-cost-illinois: only the Sources line changed (210 ILCS 9/1…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -11386,8 +11398,13 @@
    "deliverables": [
     "verification:PR #133 @ 186a009",
     "email_draft:ops/proposals/northwestern-wellbeing-senior-adult-care.md",
+    "verification:PR #133 @ 27a591a",
     "verification:PR #133 @ 27a591a"
-   ]
+   ],
+   "current": {
+    "what": "explore:frontier:L01",
+    "since_utc": "2026-12-01T16:46Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-01T15:43Z"
