@@ -125,30 +125,6 @@
    "found_utc": "2026-11-25T01:14Z"
   },
   {
-   "id": "ACQ-118",
-   "task": "Build a guide on drafts: our parent's assisted living raised the monthly charge after a level-of-care reassessment; how are care levels set and what notice must an Illinois assisted living give before raising the rate? (DEMAND.md Open topic added by the ESCG worker 2026-11-24, open over 30 hours; Build exception (1))",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "build:assisted-living-rate-increase-illinois",
-   "priority": 3,
-   "evidence": "DEMAND.md ## Open on drafts: three public family questions (national caregiver Q&A forum, 2025-04-20, 2020-08-18, 2018-08-28), added 2026-11-24 (ACQ-051); not written by the 6 AM routine since; not covered by assisted-living-cost-illinois or the drafts move-out guide",
-   "expected_tour_acquisition_value": "families already paying for assisted living who compare communities after a rate rise; a sourced Illinois rules page builds trust and leads to the tour path",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker (research and preparation only)",
-   "done_when": "guide built with build-guides.py on drafts under ROUTINE.md, five checks and quotecheck pass, DEMAND line moved to Done in the build commit, review:<slug> task added",
-   "score": 3.0,
-   "status": "ready",
-   "found_utc": "2026-11-26T01:19Z",
-   "not_before_utc": null,
-   "note": "2026-11-26 cse_014eaiSdDK6VjczHrPrWrgM1: the rate-change and contract rules sit in 210 ILCS 9/90 (SRC ilcs_al_90 on main) and 77 Ill. Adm. Code 295 on ilga.gov; ilga.gov unreadable (curl TLS 000, WebFetch 503). 2026-11-27T06:30Z cse_014eaiSeY3WV1Qzjy2ZNkkuN: postponement 2: ilga.gov still unreadable (curl exit 60 TLS, WebFetch 503 on fulltext.asp DocName=021000090K90). A third postponement goes into the package as a lettered decision. 2026-11-27T18:36Z cse_014eaiSbgkYkmzevMK2yQoyV (early try, not a postponement): curl www.ilga.gov/ilga.gov exit 60 (TLS chain), beta.ilga.gov refused by the session's egress proxy (CONNECT 502), WebFetch 503 on Documents/legislation/ilcs/documents/021000090K90.htm. Not routed around. 2026-11-28T06:43Z cse_014eaiScD9A2D9TRc6UYLPwd: postponement 3: curl www.ilga.gov fulltext exit 60 (TLS), WebFetch 503. Third postponement: next package cut carries one lettered decision (ilga.gov unreadable from worker sessions; supervising session or operator can fetch 210 ILCS 9/90 and 77 Ill. Adm. Code 295). 2026-11-29T06:16Z cse_014eaiScmMPc2UEoDUfoat8T: postponement 4: curl www.ilga.gov fulltext DocName=021000090K90 exit 60 (TLS), WebFetch 503. Not routed around. The 29 Nov package cut did not carry the line; it is for the supervising session or the operator (they can fetch 210 ILCS 9/90 and 77 Ill. Adm. Code 295), not for Joseph (EXHAUST THE TOOLS FIRST): next cut names it in FOR THE OPERATOR. 2026-11-30T06:15Z cse_014eaiSe7Ws8vgQmthUHLCKE: postponement 5: curl www.ilga.gov fulltext DocName=021000090K90 exit 60 (TLS), WebFetch 503. Not routed around. Still for the supervising session or operator via FOR THE OPERATOR at the next cut. | 2026-12-01T06:17Z cse_014eaiSbL37PCNmHXHrQzW92: recheck: ilga.gov still unreadable from the worker session (WebFetch HTTP 503 on lrb.ilga.gov/legislation/ilcs/documents/021000090K90.htm and on ilga.gov/ftp/JCAR/AdminCode/077/077002950B20300R.html, the routes in ops/research/ilga-reading-route-2026-12-01.md). Not routed around; postponed 24 h.",
-   "supervisor_answer": "Supervising session, 1 Dec 2026 02:39Z: ilga.gov IS readable through WebFetch at other addresses; read ops/research/ilga-reading-route-2026-12-01.md first. This guide's rule is in 77 Ill. Adm. Code 295.2030(b)(4) (https://ilga.gov/ftp/JCAR/AdminCode/077/077002950B20300R.html) and 210 ILCS 9/90 (https://lrb.ilga.gov/legislation/ilcs/documents/021000090K90.htm, source line P.A. 104-191, eff. 1-1-26); both loaded for me today. A page that cites ilga.gov never goes on the drafts branch: build this guide on a side branch as a review pull request against main, as #10 does, and list in the pull request each ilga.gov address, how you read it and the date. It counts as one of the day's new pages. If WebFetch fails for you on these addresses, record the exact address and error in one line and go on.",
-   "last_error": "2026-12-01T02:41Z cse_014eaiSbicAg83RR2t6AVdhd: WebFetch HTTP 503 on every ilga.gov address tried, including the four the supervising session's route note lists as loading at 02:33-02:40Z: https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=1224&ChapterID=21, https://lrb.ilga.gov/legislation/ilcs/documents/021000400K2.htm, https://lrb.ilga.gov/legislation/ilcs/documents/021000090K90.htm, https://ilga.gov/ftp/JCAR/AdminCode/077/077003960000500R.html, https://www.ilga.gov/commission/jcar/admincode/077/077002950B20300R.html. Not routed around (no third-party copies). Possibly intermittent; rechecks at 06:45Z.",
-   "unblocked": "2026-12-01 ACQ-366 (cse_014eaiSeHp11XgMNnJ9in5uP): ilga.gov's public file repository reads with full certificate validation. Bundle: cat /root/.ccr/ca-bundle.crt /tmp/loop/ops/certs/sectigo-public-server-authentication-ca-ov-r40.pem > /tmp/ilga-bundle.pem; then curl -sS -L --cacert /tmp/ilga-bundle.pem https://ftp.ilga.gov/... (plain curl user agent). Statutes: https://ftp.ilga.gov/ILCS/Ch%200210/Act%20<act>/<FILE>.html (current: 9/90 shows Source P.A. 104-191); rules: https://ftp.ilga.gov/JCAR/AdminCode/<title>/ (pick the newest file of a section: Part 396 has 2026 files 077003960A00500R etc.); Public Acts: https://ftp.ilga.gov/Public%20Acts/<GA>/. ONLY ftp.ilga.gov: www.ilga.gov blocks automated clients and asks them to use the repository, and a fetch of www.ilga.gov with a browser user agent was refused by this session's permission check. quotecheck.py will list www.ilga.gov citations as unreadable: read the same section on ftp.ilga.gov. See ops/research/ilga-reading-route-2026-12-01.md, section SOLVED, step 0."
-  },
-  {
    "id": "ACQ-201",
    "task": "When HFS posts its 2027 spousal impoverishment standards (provider notice; the 2026 one is prn260122a, dated 22 January 2026): prepare a review pull request against main (claude/hfs-spousal-2027) moving csra_2026 ($143,172) and csmna_2026 ($4,066.50) in illinois-medicaid-long-term-care (and any other live page using those generator figures) to the 2027 standards, each with the HFS notice sentence, and the guide's 'for 2026, effective 1 January 2026' wording to the new year; keep the library date rule (listed).",
    "workstream": "technical",
@@ -275,24 +251,34 @@
    "note_append": "2026-12-01 cse_014eaiSbfojctuvGiy8ugnLM: precondition not met at 02:44Z. ACQ-334's page assisted-living-quote-checklist-illinois is on drafts (02fcc6e) only: not in main's build-guides.py (main 12499a5), live URL /guides/assisted-living-quote-checklist-illinois/ returns 404. Recheck after the 05:00Z package cut is merged and published; ready when the slug is in main's build-guides.py."
   },
   {
-   "id": "ACQ-350",
-   "key": "guide-al-made-to-leave-2026",
-   "task": "Evaluate and, if the sources carry it, build a guide that answers: can an Illinois assisted living make my parent leave, what notice is due, and which resident rights changed in 2026? Sources: 210 ILCS 9/80 (the section on ending a residency and its notice periods, as the fetcher read it), 9/95 (resident rights) and 9/90, read through WebFetch on lrb.ilga.gov; Public Act 104-0191 (House Bill 1597), effective 1 Jan 2026, amended all three; illinois.gov pages of IDPH and the Long-Term Care Ombudsman for whom to call. First check that no live or drafted guide already answers this (if one does, make this an update of that guide). It cites ilga.gov, so it is built on a side branch as a review pull request against main, never on drafts (ops/research/ilga-reading-route-2026-12-01.md). No advice on a family's own case: say whom to call and that it is not legal advice.",
-   "evidence": "Supervising session, 1 Dec 2026, the fetcher's reading of https://ilga.gov/Legislation/PublicActs/PrinterFriendly/104-0191: the Act (HB1597, effective 1 Jan 2026) amends Sections 10, 15, 75, 80, 90 and 95 of the Assisted Living and Shared Housing Act; Section 95 gains a sixteenth right, not to be unlawfully transferred or discharged. Not checked: search demand for this question; look at the Search Console queries before building.",
-   "done_when": "Either a review pull request against main with the guide, every suite passing and the read record for each ilga.gov citation; or a one-line verdict (drop or watch) with the reason.",
+   "id": "ACQ-370",
+   "task": "Verify the corrections to illinois-assisted-living-rate-increase",
    "workstream": "build",
-   "priority": 3,
-   "expected_tour_acquisition_value": "families whose parent's assisted living says it can no longer meet the parent's needs, or who fear that, and who then look at other communities; size unmeasured (check the Search Console queries before building)",
-   "executor": "worker (research and preparation only)",
-   "source": "supervisor",
    "lane": "build",
+   "source": "followup",
+   "key": "verify:illinois-assisted-living-rate-increase:984de88",
+   "priority": 1,
+   "evidence": "correction commit 984de88 (PR #130)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-01T02:39Z",
-   "not_before_utc": null,
-   "last_error": "2026-12-01T02:41Z cse_014eaiSbicAg83RR2t6AVdhd: WebFetch HTTP 503 on every ilga.gov address tried, including the four the supervising session's route note lists as loading at 02:33-02:40Z: https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=1224&ChapterID=21, https://lrb.ilga.gov/legislation/ilcs/documents/021000400K2.htm, https://lrb.ilga.gov/legislation/ilcs/documents/021000090K90.htm, https://ilga.gov/ftp/JCAR/AdminCode/077/077003960000500R.html, https://www.ilga.gov/commission/jcar/admincode/077/077002950B20300R.html. Not routed around (no third-party copies). Possibly intermittent; rechecks at 06:45Z.",
-   "note_append": "2026-12-01 cse_014eaiSbicAg83RR2t6AVdhd: duplicate check for when it is worked: the live guide illinois-assisted-living-involuntary-move-out (on main) already answers can an assisted living make a parent leave and what notice is due, from the IDPH ITR form; this task should be an Improve of that live page (2026 law change), not a new guide.",
-   "note": "2026-12-01T06:17Z cse_014eaiSbL37PCNmHXHrQzW92: recheck: ilga.gov still unreadable from the worker session (WebFetch HTTP 503 on lrb.ilga.gov/legislation/ilcs/documents/021000090K90.htm and on ilga.gov/ftp/JCAR/AdminCode/077/077002950B20300R.html, the routes in ops/research/ilga-reading-route-2026-12-01.md). Not routed around; postponed 24 h.",
-   "unblocked": "2026-12-01 ACQ-366 (cse_014eaiSeHp11XgMNnJ9in5uP): ilga.gov's public file repository reads with full certificate validation. Bundle: cat /root/.ccr/ca-bundle.crt /tmp/loop/ops/certs/sectigo-public-server-authentication-ca-ov-r40.pem > /tmp/ilga-bundle.pem; then curl -sS -L --cacert /tmp/ilga-bundle.pem https://ftp.ilga.gov/... (plain curl user agent). Statutes: https://ftp.ilga.gov/ILCS/Ch%200210/Act%20<act>/<FILE>.html (current: 9/90 shows Source P.A. 104-191); rules: https://ftp.ilga.gov/JCAR/AdminCode/<title>/ (pick the newest file of a section: Part 396 has 2026 files 077003960A00500R etc.); Public Acts: https://ftp.ilga.gov/Public%20Acts/<GA>/. ONLY ftp.ilga.gov: www.ilga.gov blocks automated clients and asks them to use the repository, and a fetch of www.ilga.gov with a browser user agent was refused by this session's permission check. quotecheck.py will list www.ilga.gov citations as unreadable: read the same section on ftp.ilga.gov. See ops/research/ilga-reading-route-2026-12-01.md, section SOLVED, step 0."
+   "found_utc": "2026-12-01T10:28Z"
+  },
+  {
+   "id": "ACQ-371",
+   "task": "Verify the addition to illinois-assisted-living-involuntary-move-out",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-assisted-living-involuntary-move-out:9d308f8",
+   "priority": 1,
+   "evidence": "commit 9d308f8 on claude/move-out-guide-2026-law (PR #131)",
+   "expected_tour_acquisition_value": "quality gate before a live page changes",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added in ops/reviews/live/illinois-assisted-living-involuntary-move-out.md",
+   "status": "ready",
+   "found_utc": "2026-12-01T10:28Z"
   }
  ],
  "completed": [
@@ -10210,6 +10196,85 @@
     "ref": "#128"
    },
    "done_utc": "2026-12-01T10:22Z"
+  },
+  {
+   "id": "ACQ-118",
+   "task": "Build a guide on drafts: our parent's assisted living raised the monthly charge after a level-of-care reassessment; how are care levels set and what notice must an Illinois assisted living give before raising the rate? (DEMAND.md Open topic added by the ESCG worker 2026-11-24, open over 30 hours; Build exception (1))",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:assisted-living-rate-increase-illinois",
+   "priority": 3,
+   "evidence": "PR #130; drafts DEMAND.md commit; check lines in the build commit",
+   "expected_tour_acquisition_value": "families already paying for assisted living who compare communities after a rate rise; a sourced Illinois rules page builds trust and leads to the tour path",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "guide built with build-guides.py on drafts under ROUTINE.md, five checks and quotecheck pass, DEMAND line moved to Done in the build commit, review:<slug> task added",
+   "score": 3.0,
+   "status": "done",
+   "found_utc": "2026-11-26T01:19Z",
+   "not_before_utc": null,
+   "note": "2026-11-26 cse_014eaiSdDK6VjczHrPrWrgM1: the rate-change and contract rules sit in 210 ILCS 9/90 (SRC ilcs_al_90 on main) and 77 Ill. Adm. Code 295 on ilga.gov; ilga.gov unreadable (curl TLS 000, WebFetch 503). 2026-11-27T06:30Z cse_014eaiSeY3WV1Qzjy2ZNkkuN: postponement 2: ilga.gov still unreadable (curl exit 60 TLS, WebFetch 503 on fulltext.asp DocName=021000090K90). A third postponement goes into the package as a lettered decision. 2026-11-27T18:36Z cse_014eaiSbgkYkmzevMK2yQoyV (early try, not a postponement): curl www.ilga.gov/ilga.gov exit 60 (TLS chain), beta.ilga.gov refused by the session's egress proxy (CONNECT 502), WebFetch 503 on Documents/legislation/ilcs/documents/021000090K90.htm. Not routed around. 2026-11-28T06:43Z cse_014eaiScD9A2D9TRc6UYLPwd: postponement 3: curl www.ilga.gov fulltext exit 60 (TLS), WebFetch 503. Third postponement: next package cut carries one lettered decision (ilga.gov unreadable from worker sessions; supervising session or operator can fetch 210 ILCS 9/90 and 77 Ill. Adm. Code 295). 2026-11-29T06:16Z cse_014eaiScmMPc2UEoDUfoat8T: postponement 4: curl www.ilga.gov fulltext DocName=021000090K90 exit 60 (TLS), WebFetch 503. Not routed around. The 29 Nov package cut did not carry the line; it is for the supervising session or the operator (they can fetch 210 ILCS 9/90 and 77 Ill. Adm. Code 295), not for Joseph (EXHAUST THE TOOLS FIRST): next cut names it in FOR THE OPERATOR. 2026-11-30T06:15Z cse_014eaiSe7Ws8vgQmthUHLCKE: postponement 5: curl www.ilga.gov fulltext DocName=021000090K90 exit 60 (TLS), WebFetch 503. Not routed around. Still for the supervising session or operator via FOR THE OPERATOR at the next cut. | 2026-12-01T06:17Z cse_014eaiSbL37PCNmHXHrQzW92: recheck: ilga.gov still unreadable from the worker session (WebFetch HTTP 503 on lrb.ilga.gov/legislation/ilcs/documents/021000090K90.htm and on ilga.gov/ftp/JCAR/AdminCode/077/077002950B20300R.html, the routes in ops/research/ilga-reading-route-2026-12-01.md). Not routed around; postponed 24 h.",
+   "supervisor_answer": "Supervising session, 1 Dec 2026 02:39Z: ilga.gov IS readable through WebFetch at other addresses; read ops/research/ilga-reading-route-2026-12-01.md first. This guide's rule is in 77 Ill. Adm. Code 295.2030(b)(4) (https://ilga.gov/ftp/JCAR/AdminCode/077/077002950B20300R.html) and 210 ILCS 9/90 (https://lrb.ilga.gov/legislation/ilcs/documents/021000090K90.htm, source line P.A. 104-191, eff. 1-1-26); both loaded for me today. A page that cites ilga.gov never goes on the drafts branch: build this guide on a side branch as a review pull request against main, as #10 does, and list in the pull request each ilga.gov address, how you read it and the date. It counts as one of the day's new pages. If WebFetch fails for you on these addresses, record the exact address and error in one line and go on.",
+   "last_error": "2026-12-01T02:41Z cse_014eaiSbicAg83RR2t6AVdhd: WebFetch HTTP 503 on every ilga.gov address tried, including the four the supervising session's route note lists as loading at 02:33-02:40Z: https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=1224&ChapterID=21, https://lrb.ilga.gov/legislation/ilcs/documents/021000400K2.htm, https://lrb.ilga.gov/legislation/ilcs/documents/021000090K90.htm, https://ilga.gov/ftp/JCAR/AdminCode/077/077003960000500R.html, https://www.ilga.gov/commission/jcar/admincode/077/077002950B20300R.html. Not routed around (no third-party copies). Possibly intermittent; rechecks at 06:45Z.",
+   "unblocked": "2026-12-01 ACQ-366 (cse_014eaiSeHp11XgMNnJ9in5uP): ilga.gov's public file repository reads with full certificate validation. Bundle: cat /root/.ccr/ca-bundle.crt /tmp/loop/ops/certs/sectigo-public-server-authentication-ca-ov-r40.pem > /tmp/ilga-bundle.pem; then curl -sS -L --cacert /tmp/ilga-bundle.pem https://ftp.ilga.gov/... (plain curl user agent). Statutes: https://ftp.ilga.gov/ILCS/Ch%200210/Act%20<act>/<FILE>.html (current: 9/90 shows Source P.A. 104-191); rules: https://ftp.ilga.gov/JCAR/AdminCode/<title>/ (pick the newest file of a section: Part 396 has 2026 files 077003960A00500R etc.); Public Acts: https://ftp.ilga.gov/Public%20Acts/<GA>/. ONLY ftp.ilga.gov: www.ilga.gov blocks automated clients and asks them to use the repository, and a fetch of www.ilga.gov with a browser user agent was refused by this session's permission check. quotecheck.py will list www.ilga.gov citations as unreadable: read the same section on ftp.ilga.gov. See ops/research/ilga-reading-route-2026-12-01.md, section SOLVED, step 0.",
+   "result": "Built illinois-assisted-living-rate-increase as review PR #130 against main (f3c8116). It answers the 24 Nov DEMAND topic from 210 ILCS 9/10, 9/15, 9/90 and 77 Ill. Adm. Code 295.2030(b)(4), all read 1 Dec 2026 on ftp.ilga.gov: 30 days' written notice before any fee or charge change, except an increase for changed service needs documented in the service plan; who assesses and when; what the contract shows. Not on drafts because it cites ilga.gov (route note step 5). DEMAND line moved to Done on drafts. Every suite passes. Review ACQ-369 started with an independent reader agent.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "#130"
+   },
+   "done_utc": "2026-12-01T10:25Z",
+   "minutes": 3
+  },
+  {
+   "id": "ACQ-369",
+   "task": "Review illinois-assisted-living-rate-increase under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:illinois-assisted-living-rate-increase",
+   "priority": 1,
+   "evidence": "ops/reviews/illinois-assisted-living-rate-increase.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/illinois-assisted-living-rate-increase.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-01T10:24Z",
+   "result": "Independent reader (agent) reviewed illinois-assisted-living-rate-increase at f3c8116: 0 quotations, 27 claims scope-checked, 2 scope defects (the 30-day exception is written around the resident whose needs change, not the charge). Verdict: publish-ready after corrections. Recommended additions: 295.4000(f)(g), the ombudsman notice in 295.2030(a)(11), the Life Plan portion per 9/10(9).",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/illinois-assisted-living-rate-increase.md"
+   },
+   "done_utc": "2026-12-01T10:28Z"
+  },
+  {
+   "id": "ACQ-350",
+   "key": "guide-al-made-to-leave-2026",
+   "task": "Evaluate and, if the sources carry it, build a guide that answers: can an Illinois assisted living make my parent leave, what notice is due, and which resident rights changed in 2026? Sources: 210 ILCS 9/80 (the section on ending a residency and its notice periods, as the fetcher read it), 9/95 (resident rights) and 9/90, read through WebFetch on lrb.ilga.gov; Public Act 104-0191 (House Bill 1597), effective 1 Jan 2026, amended all three; illinois.gov pages of IDPH and the Long-Term Care Ombudsman for whom to call. First check that no live or drafted guide already answers this (if one does, make this an update of that guide). It cites ilga.gov, so it is built on a side branch as a review pull request against main, never on drafts (ops/research/ilga-reading-route-2026-12-01.md). No advice on a family's own case: say whom to call and that it is not legal advice.",
+   "evidence": "PR #131; ftp.ilga.gov 021000090K75/K80/K95 and Public Acts/104/104-0191.htm read 1 Dec 2026; quotecheck 8/8",
+   "done_when": "Either a review pull request against main with the guide, every suite passing and the read record for each ilga.gov citation; or a one-line verdict (drop or watch) with the reason.",
+   "workstream": "build",
+   "priority": 3,
+   "expected_tour_acquisition_value": "families whose parent's assisted living says it can no longer meet the parent's needs, or who fear that, and who then look at other communities; size unmeasured (check the Search Console queries before building)",
+   "executor": "worker (research and preparation only)",
+   "source": "supervisor",
+   "lane": "build",
+   "status": "done",
+   "found_utc": "2026-12-01T02:39Z",
+   "not_before_utc": null,
+   "last_error": "2026-12-01T02:41Z cse_014eaiSbicAg83RR2t6AVdhd: WebFetch HTTP 503 on every ilga.gov address tried, including the four the supervising session's route note lists as loading at 02:33-02:40Z: https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=1224&ChapterID=21, https://lrb.ilga.gov/legislation/ilcs/documents/021000400K2.htm, https://lrb.ilga.gov/legislation/ilcs/documents/021000090K90.htm, https://ilga.gov/ftp/JCAR/AdminCode/077/077003960000500R.html, https://www.ilga.gov/commission/jcar/admincode/077/077002950B20300R.html. Not routed around (no third-party copies). Possibly intermittent; rechecks at 06:45Z.",
+   "note_append": "2026-12-01 cse_014eaiSbicAg83RR2t6AVdhd: duplicate check for when it is worked: the live guide illinois-assisted-living-involuntary-move-out (on main) already answers can an assisted living make a parent leave and what notice is due, from the IDPH ITR form; this task should be an Improve of that live page (2026 law change), not a new guide.",
+   "note": "2026-12-01T06:17Z cse_014eaiSbL37PCNmHXHrQzW92: recheck: ilga.gov still unreadable from the worker session (WebFetch HTTP 503 on lrb.ilga.gov/legislation/ilcs/documents/021000090K90.htm and on ilga.gov/ftp/JCAR/AdminCode/077/077002950B20300R.html, the routes in ops/research/ilga-reading-route-2026-12-01.md). Not routed around; postponed 24 h.",
+   "unblocked": "2026-12-01 ACQ-366 (cse_014eaiSeHp11XgMNnJ9in5uP): ilga.gov's public file repository reads with full certificate validation. Bundle: cat /root/.ccr/ca-bundle.crt /tmp/loop/ops/certs/sectigo-public-server-authentication-ca-ov-r40.pem > /tmp/ilga-bundle.pem; then curl -sS -L --cacert /tmp/ilga-bundle.pem https://ftp.ilga.gov/... (plain curl user agent). Statutes: https://ftp.ilga.gov/ILCS/Ch%200210/Act%20<act>/<FILE>.html (current: 9/90 shows Source P.A. 104-191); rules: https://ftp.ilga.gov/JCAR/AdminCode/<title>/ (pick the newest file of a section: Part 396 has 2026 files 077003960A00500R etc.); Public Acts: https://ftp.ilga.gov/Public%20Acts/<GA>/. ONLY ftp.ilga.gov: www.ilga.gov blocks automated clients and asks them to use the repository, and a fetch of www.ilga.gov with a browser user agent was refused by this session's permission check. quotecheck.py will list www.ilga.gov citations as unreadable: read the same section on ftp.ilga.gov. See ops/research/ilga-reading-route-2026-12-01.md, section SOLVED, step 0.",
+   "result": "Evaluated. A new guide would near-duplicate the live illinois-assisted-living-involuntary-move-out guide, so instead that guide got a sourced section on what the Act says since 1 Jan 2026: the allowed reasons (9/75, 9/80(a)), resolve and relocation duties, no service cuts without consent during an appeal, no emergency termination after a hospital stay when return is safe, readmission orders and fines, the right to stay after a withdrawn notice (95(14)) and the right not to be unlawfully discharged (95(16)). Insertions confirmed from P.A. 104-0191's underlined text on ftp.ilga.gov. Review PR #131 (9d308f8). The live guide's existing 30-day notice and appeal claims match 9/80(b) as amended. Verify-live task added.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#131"
+   },
+   "done_utc": "2026-12-01T10:28Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -10220,7 +10285,7 @@
   "picked": "ACQ-365 done",
   "why": "Worked: planned demand (+1 topic on drafts 0cedca0: couples where one needs more care) and search (+0); stopped: no-worthwhile-work; resume: 12:00Z ACQ-348 / 12:42Z backlog discovery"
  },
- "last_verified_action": "ACQ-243 done 2026-12-01T10:22Z: Built illinois-life-plan-contracts on today's main as review PR #128 (5364e86, corrections e061818), from PR #10's text with every claim re-read on 1 Dec from …",
+ "last_verified_action": "ACQ-350 done 2026-12-01T10:28Z: Evaluated. A new guide would near-duplicate the live illinois-assisted-living-involuntary-move-out guide, so instead that guide got a sourced section on what t…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -10984,15 +11049,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeHp11XgMNnJ9in5uP",
-   "utc": "2026-12-01T10:22Z",
+   "utc": "2026-12-01T10:28Z",
    "since_utc": "2026-12-01T09:57Z",
-   "productive_min": 11,
+   "productive_min": 18,
    "deliverables": [
     "pr:#127",
     "audit:ops/reviews/live/assisted-living-act-2026.md",
     "review_packet:ops/reviews/illinois-life-plan-contracts.md",
     "verification:e061818",
-    "guide:#128"
+    "guide:#128",
+    "guide:#130",
+    "review_packet:ops/reviews/illinois-assisted-living-rate-increase.md",
+    "pr:#131"
    ]
   },
   "monitor": {
@@ -15818,7 +15886,8 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [
-     128
+     128,
+     130
     ],
     "owner_open": 2,
     "cooldown_until_utc": "2026-12-01T18:10Z",
@@ -15887,7 +15956,8 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
     "open_prs": [
-     127
+     127,
+     131
     ],
     "owner_open": 1,
     "cooldown_until_utc": "2026-12-02T10:04Z",
