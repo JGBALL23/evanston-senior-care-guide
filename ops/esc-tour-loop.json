@@ -10440,10 +10440,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-01T12:31Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-377 waiting_on_data (added)",
-  "why": "Worked: F21 voice-of-customer study (watch), search and needs avenues; queued ACQ-377 couple guide for 2 Dec; stopped: no-worthwhile-work; resume: 15:00Z project step"
+  "utc": "2026-12-01T12:35Z",
+  "event": "Make controller: completion of cse_014eaiSeyeNiaEMHii2iQcoS",
+  "picked": "none",
+  "why": "Worked: package #123 verified live by full crawl, 2 discovery avenues explored, nothing new qualified; stopped: no-worthwhile-work; resume: project step 15:00Z"
  },
  "last_verified_action": "ACQ-376 done 2026-12-01T12:11Z: Independent reader (second agent in this session) checked the 2 sentences 9682497 changed on PR #132: both 295.2030 quotations ((b)(5) and (c)) exact against f…",
  "last_stop": {
@@ -11208,15 +11208,77 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbrHmXrZzuhwbxFuGu",
-   "utc": "2026-12-01T12:34Z",
-   "since_utc": "2026-12-01T12:32Z",
-   "productive_min": 3
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-01T03:59Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbrHmXrZzuhwbxFuGu",
+    "start_utc": "2026-12-01T12:32Z",
+    "end_utc": "2026-12-01T12:35Z",
+    "launch": "completion of cse_014eaiSeyeNiaEMHii2iQcoS",
+    "outcome": "Worked: package #123 verified live by full crawl, 2 discovery avenues explored, nothing new qualified; stopped: no-worthwhile-work; resume: project step 15:00Z",
+    "done": 0,
+    "changed": 2,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 145,
+    "next_due_utc": "2026-12-01T15:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.4,
+    "budget_used_hours_7d": 14.5,
+    "productive_min": 3,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "No ready tasks (10 queued, all waiting_on_data to 2-12 Dec or later); plan not due (cooldown to 18:10Z); no sweep angle due (publish-ready 17:13Z, asset-gaps 17:27Z, draft-review 20:57Z); frontier not due (no open questions, 42 explored); package done today, no recut due; monitor not due until 15:59Z. Fallback: quality post-deploy crawl of a376f81 (holds, +0); needs winter/holiday move timing (no official source, season served by the live holiday-visit guide: drop, +0). Checked and not opened: town pages (research/north-shore-town-pages.md WATCH until a town query or host approval); life plan contracts (PR #128); PJ08 professionals page belongs to its project (not before 18:00Z); rep payee …",
+    "resume_when": "2026-12-01T15:00Z project step (PJ02 tip go-checks), then monitor 15:59Z and PJ08 from 18:00Z; new Search Console read from Make about 2 Dec",
+    "sweep_due_left": [],
+    "sessions_24h": 32,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 2,
+     "avenue_classes": [
+      "needs",
+      "quality"
+     ],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-01T12:35Z",
+      "run": "cse_014eaiSbrHmXrZzuhwbxFuGu",
+      "explorations": 2,
+      "avenue_classes": [
+       "needs",
+       "quality"
+      ],
+      "tasks_added": 0,
+      "skipped": "Third avenue class has no fresh evidence: search has only the 25 Nov Search Console read, mined by six search explorations since 25 Nov (latest 12:30Z today), next Make read about 2 Dec; channels exp…",
+      "rest_hours": 12
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeyeNiaEMHii2iQcoS",
     "start_utc": "2026-12-01T12:27Z",
@@ -15852,61 +15914,11 @@
      "explored": [],
      "open_left": 0
     }
-   },
-   {
-    "run": "cse_014eaiSauSkeGhjrd8SZfMJD",
-    "start_utc": "2026-11-28T00:27Z",
-    "end_utc": "2026-11-28T00:52Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: PJ01 Medicare page and PJ04 retro-Medicaid sentence built, reader-verified, review PRs #96 and #95; PJ02 tip A prepared; stopped: no-worthwhile-work; resume: package cut 05:00Z",
-    "done": 5,
-    "changed": 9,
-    "tasks": "ACQ-206 done, ACQ-207 done, ACQ-208 done, ACQ-209 done, ACQ-210 done",
-    "next": "no",
-    "wake_minutes": 248,
-    "next_due_utc": "2026-11-28T05:00Z",
-    "plan_due": false,
-    "saturated": [
-     "search"
-    ],
-    "budget_used_hours_24h": 2.5,
-    "budget_used_hours_7d": 8.0,
-    "productive_min": 13,
-    "deliverables": [
-     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
-     "verification:ops/reviews/live/illinois-medicaid-long-term-care.md",
-     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
-     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
-     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Projects PJ01 (built, PR #96, now measuring until 2 Dec), PJ04 (PR #95, measuring), PJ02 (tip A prepared; tip B next session per one-outreach-item rule), PJ03 waiting on operator calendar; no ready tasks; plan not due; sweep angles none due (draft-review and publish-ready 06:26Z/06:31Z); frontier not due (20 answered in 24h); backlog fallback resting until 08:26Z; package not due until 05:00Z; monitor not due until 06:25Z (GSC read 25 Nov already recorded by an earlier monitor).",
-    "resume_when": "2026-11-28T05:00Z daily package cut",
-    "sweep_due_left": [],
-    "sessions_24h": 7,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    }
    }
   ],
   "next": {
-   "written_utc": "2026-12-01T12:31Z",
-   "eligible_now": 1,
+   "written_utc": "2026-12-01T12:35Z",
+   "eligible_now": 0,
    "next_due": [
     {
      "utc": "2026-12-01T15:00Z",
@@ -15960,7 +15972,7 @@
    "owner_actions": [],
    "note": "2026-12-01T10:22Z third cut of 1 Dec by the ESCG worker (cse_014eaiSeHp11XgMNnJ9in5uP, after ACQ-243/367/368): new package #129 from main a376f81 merging #128 (Life Plan contracts guide, e061818, Corrections verified); build clean, every suite passes (check-mobile-nav not run: browser), quotecheck 4/4; #127 left OUT as decision A. | 2026-12-01T10:06Z second cut of 1 Dec by the ESCG worker (cse_014eaiSeHp11XgMNnJ9in5uP, after ACQ-366): package #123 merged at 09:50Z, so the package is #127 alone (check-citations.sh supplies the verified ilga.gov intermediate); every suite passes (check-mobile-nav not run: browser); #127 title and body rewritten in place. Previous package: #123 (merged 2026-12-01T09:50Z, a376f816). | 2026-12-01T06:28Z fourth cut by the ESCG worker (cse_014eaiSbL37PCNmHXHrQzW92, after ACQ-364): batch #120 at 9336734 (pay-for-memory-care-illinois ported; Corrections verified) merged into #123; built-file conflict in _dist/guides/index.html resolved by rebuilding -> 4887497; rebuild clean (64 URLs), every suite passes (check-mobile-nav not run: websockets), quotecheck 16/16; #120 and #123 titles and bodies rewritten in place. | 2026-12-01T06:10Z third cut by the ESCG worker (cse_014eaiSd6ZHoFSF4wtVLQd2v, after ACQ-358/360): #126 at 5fea763 (A2 added and verified) merged into #123 -> c2091ea; rebuild clean, every suite passes, quotecheck 16/16; #123 body rewritten in place. | 2026-12-01T06:05Z second cut by the ESCG worker (cse_014eaiSd6ZHoFSF4wtVLQd2v, after ACQ-325/331/332): #124 (14b585b, accuracy, verified), #125 (22e73ba), #126 (244f5e6, verified) merged into #123 without conflict -> 6254cfc; rebuild clean (63 URLs), every suite passes (check-mobile-nav not run: websockets), quotecheck 13/13 and 13/13; #123 title and body rewritten in place. | 2026-12-01T05:03Z first cut by the ESCG worker (cse_014eaiSd6ZHoFSF4wtVLQd2v, ACQ-352 with ACQ-322): new package #123 from main 12499a5 merging #120 (4e7e675), #106 (7ec720e), #109 (38d3228), #112 (0f72972), #121 (b49d407), #122 (8c020a0); built-file conflicts only (_dist/guides/index.html on #106 and #109) resolved by rebuilding; one rebuild commit so byline and assessment name reach the new guides -> 6367391; rebuild clean (63 URLs), every suite passes (check-mobile-nav not run: websockets), quotecheck 48/48 FOUND on the five new guides. | 2026-11-30T10:16Z second cut by the ESCG worker (cse_014eaiSao23oSz82u9bb61X7, ACQ-322) after #114 merged at 09:48Z: new package #119 from main 4752c12 with #105 at 851e5f3 (main merged into #105: SOURCES-LIST UNION in SRC and GUIDES; RELATED of illinois-nursing-home-resident-rights per the supervisor's keep-both decision: bed-hold kept, nursing-homes-evanston replaces illinois-care-facility-complaint, which the page text already links) -> bbbc729; rebuild clean (58 URLs), all suites pass (check-mobile-nav not run: websockets), quotecheck 1/1. | 2026-11-30T09:19Z sixth cut by the ESCG worker (cse_014eaiSe5wNUBxHLWf7WibG9, after ACQ-320): #118 at 9486de1 (illinois-advance-directive-power-of-attorney search title and description) merged into #114 without conflict -> 0a46dae; rebuild clean, all suites pass (check-mobile-nav not run: websockets), quotecheck 5/5; #114 title and body rewritten in place. | 2026-11-30T07:30Z fifth cut by the ESCG worker (cse_014eaiSbYCr8LqoFfqd1ZK8B, after A"
   },
-  "next_discovery": "A project step is due at 15:00Z and the monitor at 15:59Z (it should confirm package #123 live after the 12:27Z publish run; at 12:29Z its new guides still returned 404). ACQ-377 (couple guide as a review PR against main) becomes due 2 Dec 15:45Z; drafts check-guides.js lacks main's ilga.gov allowlist entry, which blocks Illinois-statute topics for the 6 AM routine (for the supervising session).",
+  "next_discovery": "Package #123 is live (main a376f81, 12:31Z; all 64 sitemap pages and links 200). Next: project step 15:00Z (PJ02 tip go-checks), monitor 15:59Z, PJ08 professionals page from 18:00Z now that #106/#112 are live, ACQ-377 couple guide 2 Dec 15:45Z, Make Search Console read about 2 Dec. Drafts check-guides.js lacks main's ilga.gov allowlist entry (for the supervising session).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -16613,8 +16625,8 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 12,
    "exhausted_max_hours": 96,
-   "exhausted_until_utc": "",
-   "empty_streak": 0,
+   "exhausted_until_utc": "2026-12-02T00:35Z",
+   "empty_streak": 1,
    "log": [
     {
      "utc": "2026-12-01T12:34Z",
@@ -17765,17 +17777,16 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after an empty conclusion discovery rests 12 hours, doubling to 96.",
    "last_conclusion": {
-    "utc": "2026-12-01T12:31Z",
-    "run": "cse_014eaiSeyeNiaEMHii2iQcoS",
-    "explorations": 3,
+    "utc": "2026-12-01T12:35Z",
+    "run": "cse_014eaiSbrHmXrZzuhwbxFuGu",
+    "explorations": 2,
     "avenue_classes": [
-     "frontier",
      "needs",
-     "search"
+     "quality"
     ],
-    "tasks_added": 1,
-    "skipped": null,
-    "rest_hours": 0
+    "tasks_added": 0,
+    "skipped": "Third avenue class has no fresh evidence: search has only the 25 Nov Search Console read, mined by six search explorations since 25 Nov (latest 12:30Z today), next Make read about 2 Dec; channels exp…",
+    "rest_hours": 12
    }
   },
   "package": {
