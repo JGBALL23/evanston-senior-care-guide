@@ -20,11 +20,24 @@
 #
 # Do NOT work around this by turning certificate validation off (-k,
 # --insecure, or an empty CA bundle): a citation this script cannot verify
-# must stay a failure. Until the script is taught to supply ilga.gov's
-# missing intermediate, open each ilga.gov citation in a browser and record
-# the date in the pull request. The daily drafts routine stops on any FAIL,
-# so ilga.gov citations must not reach the drafts branch before then.
-# Tracked as U11 in the Project Control Center.
+# must stay a failure.
+#
+# U11, 1 Dec 2026: the script now supplies the missing intermediate the
+# way a browser does. certs/sectigo-public-server-authentication-ca-ov-r40.pem
+# is the certificate named in the "CA Issuers" field of ilga.gov's own
+# certificate (http://crt.sectigo.com/SectigoPublicServerAuthenticationCAOVR40.crt,
+# subject "Sectigo Public Server Authentication CA OV R40", issued by
+# "Sectigo Public Server Authentication Root R46", valid to 13 May 2040,
+# SHA-256 8E:B2:F1:7D:66:89:41:C3:9A:7F:CA:0C:EE:12:7A:E0:EB:AF:44:46:10:63:1C:CA:3C:D1:9E:AB:46:C5:82:4A).
+# Before every run the script proves with `openssl verify` that this
+# intermediate chains to a root already in the system trust store, and
+# only then adds it to that store's roots for ilga.gov addresses. The root
+# still has to come from the system store and the server certificate is
+# still fully validated; nothing is trusted that a browser would not trust.
+# If openssl or a system CA file is missing, or the proof fails, ilga.gov
+# addresses fail as before. When the intermediate expires or ilga.gov
+# changes certificate authority, replace the file from the new
+# certificate's "CA Issuers" address.
 
 set -u
 cd "$(dirname "$0")" || exit 1
@@ -40,6 +53,25 @@ elif command -v curl >/dev/null 2>&1; then
 else
   echo "  no curl available - cannot resolve citations"
   exit 1
+fi
+
+# ilga.gov's missing intermediate (U11; see the header). Only with a plain
+# curl that reads a CA file: curl.exe on Windows uses the Windows store,
+# which fetches the intermediate itself.
+ILGA_BUNDLE=""
+ILGA_INTER=certs/sectigo-public-server-authentication-ca-ov-r40.pem
+if ! command -v curl.exe >/dev/null 2>&1 && command -v openssl >/dev/null 2>&1 && [ -f "$ILGA_INTER" ]; then
+  SYS_CA=""
+  for f in "${CURL_CA_BUNDLE:-}" "${SSL_CERT_FILE:-}" /etc/ssl/certs/ca-certificates.crt /etc/pki/tls/certs/ca-bundle.crt /etc/ssl/cert.pem; do
+    if [ -n "$f" ] && [ -f "$f" ]; then SYS_CA=$f; break; fi
+  done
+  if [ -n "$SYS_CA" ] && openssl verify -CAfile "$SYS_CA" "$ILGA_INTER" >/dev/null 2>&1; then
+    ILGA_BUNDLE=.ilga-bundle.pem
+    cat "$SYS_CA" "$ILGA_INTER" > "$ILGA_BUNDLE"
+    echo "  ilga.gov intermediate verified against $SYS_CA"
+  else
+    echo "  ilga.gov intermediate NOT verified - ilga.gov citations will fail"
+  fi
 fi
 
 # The slug list is DERIVED from build-guides.py. It used to be five names
@@ -73,14 +105,22 @@ echo "  resolving $total unique citations"
 
 while IFS= read -r u; do
   [ -z "$u" ] && continue
-  code=$(CURL -s -o /dev/null -L --max-time 35 -A "Mozilla/5.0" -w '%{http_code}' "$u")
+  case "$u" in
+    https://ilga.gov/*|https://*.ilga.gov/*)
+      if [ -n "$ILGA_BUNDLE" ]; then
+        code=$(CURL -s -o /dev/null -L --max-time 35 -A "Mozilla/5.0" --cacert "$ILGA_BUNDLE" -w '%{http_code}' "$u")
+      else
+        code=$(CURL -s -o /dev/null -L --max-time 35 -A "Mozilla/5.0" -w '%{http_code}' "$u")
+      fi ;;
+    *) code=$(CURL -s -o /dev/null -L --max-time 35 -A "Mozilla/5.0" -w '%{http_code}' "$u") ;;
+  esac
   case "$code" in
     200|301|302) printf "  %-4s %s\n" "$code" "$u" ;;
     *) printf "  FAIL %-4s %s\n" "$code" "$u"; fail=$((fail + 1)) ;;
   esac
 done < .cites.txt
 
-rm -f .cite-count
+rm -f .cite-count .ilga-bundle.pem
 if [ "$fail" -eq 0 ]; then
   echo ""
   echo "  all $total citations resolve"
