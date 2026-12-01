@@ -39,10 +39,10 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - ~~Hormozi, $100M Leads: "more, better, new" as the order in which to scale what already works (here: the Facebook group posts).~~ (S18, 1 Dec)
 - Chip and Dan Heath, Made to Stick: the six traits of an idea that is remembered, applied to guide titles and post hooks.
 - ~~BJ Fogg's behavior model (motivation, ability, prompt), applied to the step from reading a guide to opening the tour form.~~ (S16, 1 Dec)
-- Nielsen Norman Group's usability heuristics, applied to the tour path on a phone.
+- ~~Nielsen Norman Group's usability heuristics, applied to the tour path on a phone.~~ (S20, 1 Dec)
 - Conversion research as CXL teaches it (heuristic review, then evidence from analytics), applied to the three most visited pages.
 - Voice-of-customer mining (Joanna Wiebe): the exact words families use in public questions, set against our headlines.
-- Byron Sharp, How Brands Grow: reach before loyalty; what "being easy to find and easy to remember" means for a local guide.
+- ~~Byron Sharp, How Brands Grow: reach before loyalty; what "being easy to find and easy to remember" means for a local guide.~~ (S21, 1 Dec)
 - Gary Vaynerchuk's content model: one long piece becomes many small ones; which guides can become post texts, newsletter blurbs and a column for local press.
 - David Meerman Scott, newsjacking: tying a guide to a local news event the same day (for the local press project).
 - Seth Godin, permission marketing: what a family should get, and how often, once the opt-in reminder list exists.

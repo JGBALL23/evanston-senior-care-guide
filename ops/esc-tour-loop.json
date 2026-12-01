@@ -368,8 +368,9 @@
    "executor": "worker (research and preparation only)",
    "done_when": "review pull request open against main with build and all suites passing, the diff limited to the sourcing link and structured data, and its number in planner/lanes[id=search]/open_prs",
    "score": 6.0,
-   "status": "ready",
-   "found_utc": "2026-12-01T00:31Z"
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-01T00:31Z",
+   "note": "The live-page limit (3 a Chicago day) for 30 Nov is used by #116, #117, #118; open the review PR from 06:00Z (Chicago day 1 Dec)."
   }
  ],
  "completed": [
@@ -16962,6 +16963,30 @@
      "run": "cse_014eaiScovS4XD9jwFboYvDL",
      "added": 0,
      "result": "Read 1 Dec 2026: strategy/calendar (ten moments); main 71be59e guides (MA Open Enrollment section found in does-medicare-pay-for-senior-care); loopctl dupes (ACQ-043, 076, 201, 213 January figures waiting on data; ACQ-212 tax guide waiting on #104); fallback log (homestead exemption explored 29 Nov, 0 added). Mapped 2027 months: January, June, September and October-December covered; May a press moment; July-August no moment with evidence; February-April (tax season) empty, and its page is ACQ-212, blocked on Joseph's merge of #104 (package line A). No new moment added (none without a page or …"
+    },
+    {
+     "id": "S20",
+     "priority": 3,
+     "lever": "the tour path on a phone, checked by he…",
+     "question": "Nielsen Norman Group's ten usability heuristics (visibility of status, match with the real world, user control, consistency, error prevention, recognition over recall, flexibility, minimalist design, error recovery, help). Walk the tour path on a phone (a guide page, the assessment, the result, the tour form, the confirmation) and score each step against the ten. Which violations would a daughter on a phone actually hit, and which one fix inside the rules (never the form's fields or consent text) removes the most friction?",
+     "evidence": "nngroup.com's own page on the ten heuristics, read by you today. The live tour path on an emulated phone with beacons blocked. S03, S07 and S16 notes in ops/strategy so the answer does not repeat them.",
+     "output": "A note ops/strategy/S20-<slug>.md built as ops/strategy/README.md says, with ONE test, metric and kill date; fixes go as review pull requests within the day's live-page limit, conversion changes only after 30 genuine visitors at the step. Verdict act, watch or drop.",
+     "why": "S03 (1 Dec 2026): the assessment result page is about 20 phone screens long and the form starts about 3 screens below the first result block. Source list in ops/strategy/README.md.",
+     "status": "open",
+     "added_utc": "2026-12-01T00:32Z",
+     "added_by": "cse_014eaiScovS4XD9jwFboYvDL"
+    },
+    {
+     "id": "S21",
+     "priority": 3,
+     "lever": "being remembered when the moment comes",
+     "question": "Byron Sharp's How Brands Grow argues that growth comes from reaching many light buyers and being easy to remember and find when they need you (mental and physical availability), not from loyalty. For a family that will need care months from now, what makes this guide come to mind and easy to find at that moment: its name, a distinctive asset, a printed page on the fridge, a bookmark, a search for Evanston? Which of these exist today, which is missing, and what one cheap step would improve it?",
+     "evidence": "The Ehrenberg-Bass Institute's own published summaries of the laws of growth, read by you today. The live site (name, logo, printable pages, the January reminder of PR #113), Search Console queries naming the site or Evanston, the scoreboard's returning visitors.",
+     "output": "A note ops/strategy/S21-<slug>.md built as ops/strategy/README.md says, with ONE test, metric and kill date. Verdict act, watch or drop.",
+     "why": "Strategy review of 1 Dec 2026: most visitors arrive once from a post; 0 searches for the site's name in the 25 Nov read. Source list in ops/strategy/README.md.",
+     "status": "open",
+     "added_utc": "2026-12-01T00:32Z",
+     "added_by": "cse_014eaiScovS4XD9jwFboYvDL"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
