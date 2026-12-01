@@ -10435,6 +10435,33 @@
    },
    "done_utc": "2026-12-01T12:11Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-378",
+   "task": "Prepare one proposal for the outreach operator offering Meals on Wheels Northeastern Illinois (Evanston; delivers meals and wellness checks to homebound adults in north Cook and Lake County) the one-page Evanston who-to-call printable, live since 1 Dec 12:31Z, for its client coordinator to hand to families (PJ08 step 3, first offer of the sheet to a new organization).",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "plan",
+   "key": "partnerships:mow-nei-who-to-call-sheet",
+   "evidence": "research/evanston-referrer-list.md on drafts (29 Nov 2026: published general email, nonprofit serving older adults, Evanston); mealsonwheelsnei.org/home-meal-delivery read 1 Dec 2026 (homebound adults, wellness checks, short-term service after surgery); live PDF /downloads/evanston-who-to-call.pdf 200 on 1 Dec 2026 (live.json a376f81, 12:31Z); Gmail in:sent for the domain: none (1 Dec 2026); state.json domain hash: none; fallback 29 Nov looked only at a resource listing.",
+   "expected_tour_acquisition_value": "a printed sheet handed to families of homebound Evanston seniors near a care decision carries the site address; tagged visits measurable (PJ08 metric)",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "ops/proposals/mow-nei-who-to-call-sheet.md with page evidence, duplicate check and draft text under 150 words with the disclosure and a ref tag; growth.json log line; Gmail draft deferred to a Chicago day with room under 2 a day",
+   "score": 6.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-01T13:14Z",
+   "result": "Proposal ops/proposals/mow-nei-who-to-call-sheet.md ready for the outreach operator: Meals on Wheels Northeastern Illinois (Evanston), first offer anywhere of the one-page who-to-call printable (live 1 Dec 12:31Z; PDF and guide page 200 on 1 Dec, the page links the PDF). Page read 1 Dec (homebound adults, wellness checks, short-term service after surgery; Client Coordinator role address). Duplicate check clean (Gmail sent, state.json hash 2618c4db9de1338d, growth.json). Draft 125 words with the standard disclosure, tag em-1202w. Gmail draft deferred: Chicago 1 Dec already at 2 of 2. Considered and not prepared: Amada Senior Care North Shore (page read via WebFetch 1 Dec: phone and contact forms only, no published email; also offers housing advisory), Evanston Church of God (congregations are map D12 DROP).",
+   "lesson": "With every 18 Nov organization's one follow-up already spent, the printable can reach referrers only as first contacts to organizations on the 29 Nov list; few Evanston ones publish an email.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/mow-nei-who-to-call-sheet.md"
+   },
+   "done_utc": "2026-12-01T13:15Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -10445,7 +10472,7 @@
   "picked": "none",
   "why": "Worked: package #123 verified live by full crawl, 2 discovery avenues explored, nothing new qualified; stopped: no-worthwhile-work; resume: project step 15:00Z"
  },
- "last_verified_action": "ACQ-376 done 2026-12-01T12:11Z: Independent reader (second agent in this session) checked the 2 sentences 9682497 changed on PR #132: both 295.2030 quotations ((b)(5) and (c)) exact against f…",
+ "last_verified_action": "ACQ-378 done 2026-12-01T13:15Z: Proposal ops/proposals/mow-nei-who-to-call-sheet.md ready for the outreach operator: Meals on Wheels Northeastern Illinois (Evanston), first offer anywhere of …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -11209,8 +11236,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScGVZKn4CWeea3bG9U",
-   "utc": "2026-12-01T13:12Z",
-   "since_utc": "2026-12-01T13:12Z"
+   "utc": "2026-12-01T13:15Z",
+   "since_utc": "2026-12-01T13:12Z",
+   "productive_min": 1,
+   "deliverables": [
+    "email_draft:ops/proposals/mow-nei-who-to-call-sheet.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-01T03:59Z"
