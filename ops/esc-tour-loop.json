@@ -409,6 +409,25 @@
    "not_before_utc": "2026-12-01T06:45Z",
    "last_error": "2026-12-01T02:41Z cse_014eaiSbicAg83RR2t6AVdhd: WebFetch HTTP 503 on every ilga.gov address tried, including the four the supervising session's route note lists as loading at 02:33-02:40Z: https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=1224&ChapterID=21, https://lrb.ilga.gov/legislation/ilcs/documents/021000400K2.htm, https://lrb.ilga.gov/legislation/ilcs/documents/021000090K90.htm, https://ilga.gov/ftp/JCAR/AdminCode/077/077003960000500R.html, https://www.ilga.gov/commission/jcar/admincode/077/077002950B20300R.html. Not routed around (no third-party copies). Possibly intermittent; rechecks at 06:45Z.",
    "note_append": "2026-12-01 cse_014eaiSbicAg83RR2t6AVdhd: duplicate check for when it is worked: the live guide illinois-assisted-living-involuntary-move-out (on main) already answers can an assisted living make a parent leave and what notice is due, from the IDPH ITR form; this task should be an Improve of that live page (2026 law change), not a new guide."
+  },
+  {
+   "id": "ACQ-353",
+   "task": "Build a checklist page on drafts: moving a parent into an Illinois assisted living, the first weeks before and after move-in (what the community needs before admission, medications and prescriptions, changes of address for Social Security, Medicare and the post office, what to bring and what to leave, who to tell). Every rule from an official source (illinois.gov, ssa.gov, medicare.gov, usps.com as allowed by ROUTINE.md); no community named, no prices; the existing one-line tour shortcut only.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:moving-parent-into-assisted-living-checklist",
+   "evidence": "Google autocomplete read 1 Dec 2026: 'moving parent to assisted living checklist' gives 'moving parent into assisted living checklist', 'moving parents into assisted living checklist template' and 'printable checklist for moving parent to assisted living'; 'what to bring to assisted living' gives 10 suggestions (incl. 'list of what to bring to assisted living', 'what not to bring to assisted living'). No guide on main, in package #123 or on drafts covers the move itself (h1 list and build-guides.py searched 1 Dec); DEMAND.md Open and Done do not list it.",
+   "expected_tour_acquisition_value": "Reaches families at the end of the decision, often still comparing two or three places; the page carries the disclosed tour shortcut and links the quote checklist and tour checklist. Lower tour value than pre-decision pages.",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "Page on drafts with Build's five checks passing and every quotation FOUND, DEMAND.md Done line, and a review:<slug> task for an independent reader; or a verdict that the official sources do not carry it.",
+   "score": 2.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-01T05:27Z"
   }
  ],
  "completed": [
@@ -10531,9 +10550,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd6ZHoFSF4wtVLQd2v",
-   "utc": "2026-12-01T05:13Z",
+   "utc": "2026-12-01T05:27Z",
    "since_utc": "2026-12-01T04:12Z",
-   "productive_min": 1,
+   "productive_min": 2,
    "deliverables": [
     "publish_pr:PR #123",
     "publish_pr:PR #123"
@@ -15763,9 +15782,9 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-11-30T17:56Z",
-    "next_check_utc": "2026-12-01T05:56Z",
-    "last_result": "Read 30 Nov 2026: Google autocomplete for 'assisted living vs nursing home', 'memory care vs assisted living', 'when is it time for assisted living', 'how to pay for memory care', 'evanston senior'; slugs and h1 on main and drafts; DEMAND.md Open and Done; HFS search results for Supportive Living P…",
+    "last_checked_utc": "2026-12-01T05:27Z",
+    "next_check_utc": "2026-12-01T17:27Z",
+    "last_result": "Read 1 Dec 2026: Search Console read of 25 Nov in this start's payload (73 queries with 3+ impressions; every one has a live guide: Medicare and assisted living or nursing homes, VA caregiver and nursing home, advance directive, elder abuse, home-delivered meals, QMB, UAI screening); Google autocom…",
     "last_added": 1
    },
    {
@@ -15950,6 +15969,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-01T05:27Z asset-gaps +1: Read 1 Dec 2026: Search Console read of 25 Nov in this start's payload (73 queries with 3+ impressions; every one has a live guide: Medicare and assisted livin…",
    "2026-12-01T05:13Z publish-ready +0: Checked 1 Dec 2026: slugs in build-guides.py on drafts (head be896c9) against main (12499a5) and package #123 (6367391). Three drafts pages are not on main: ad…",
    "2026-11-30T20:57Z draft-review +0: drafts 19be138 vs main read 30 Nov 2026: one drafts-only guide slug (adult-day-care-medicare-illinois-va); its packet carries counts, verdict and 'Corrections …",
    "2026-11-30T17:56Z asset-gaps +1: Read 30 Nov 2026: Google autocomplete for 'assisted living vs nursing home', 'memory care vs assisted living', 'when is it time for assisted living', 'how to p…",
@@ -16008,8 +16028,7 @@
    "2026-11-26T00:31Z search-console +0: Make read 25 Nov 20:35Z (26 Oct-22 Nov, data only 16-22 Nov): 1242 impressions, 2 clicks, avg pos 32.8; 74 queries >=3 impr. 63% of impressions go to does-medi…",
    "2026-11-25T13:16Z publish-ready +0: Same read as the publish plan pass at 13:2xZ: 7 qualifying pages all in #90, unchanged on drafts since porting; the LTC-insurance page waits for verification o…",
    "2026-11-25T12:28Z live-accuracy +2: quotecheck --all on main 4dc2468 (unchanged since last check): 32 live guides, same 1 NOT FOUND (pace, in #89) and 2 NEAR MATCH (preadmission in #89; VDC audit…",
-   "2026-11-25T06:37Z demand-questions +0: 2026-11-25: DEMAND.md Open holds 2 (unsafe discharge; AL rate rise after reassessment, both added 24 Nov 06:34Z, not yet 30 h old). Searched public caregiver Q…",
-   "2026-11-25T06:33Z asset-gaps +1: 2026-11-25: guide index (32 main, 39 drafts), DEMAND Open/Done read. Candidates: (1) long-term care insurance claims for assisted living: 4 dated public family…"
+   "2026-11-25T06:37Z demand-questions +0: 2026-11-25: DEMAND.md Open holds 2 (unsafe discharge; AL rate rise after reassessment, both added 24 Nov 06:34Z, not yet 30 h old). Searched public caregiver Q…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
