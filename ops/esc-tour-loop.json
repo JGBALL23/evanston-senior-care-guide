@@ -228,6 +228,21 @@
    "priority": 2,
    "score": 4.0,
    "found_utc": "2026-12-01T12:30Z"
+  },
+  {
+   "id": "ACQ-380",
+   "task": "Verify the corrections to va-home-based-primary-care-and-aide and check-illinois-inspection-records (PR #133, commit 6d16571)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:va-home-based-primary-care-and-aide:6d16571",
+   "priority": 1,
+   "evidence": "PR #133 commit 6d16571 on claude/outside-links-20261201 (frontier I01)",
+   "expected_tour_acquisition_value": "quality gate before the source corrections enter the package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed source line re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-01T16:35Z"
   }
  ],
  "completed": [
@@ -11266,8 +11281,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
-   "utc": "2026-12-01T16:27Z",
-   "since_utc": "2026-12-01T16:27Z"
+   "utc": "2026-12-01T16:36Z",
+   "since_utc": "2026-12-01T16:27Z",
+   "current": {
+    "what": "ACQ-380",
+    "since_utc": "2026-12-01T16:35Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-01T15:43Z"
@@ -16163,9 +16182,10 @@
     "plan_cooldown_hours": 72,
     "open_prs": [
      127,
-     131
+     131,
+     133
     ],
-    "owner_open": 1,
+    "owner_open": 2,
     "cooldown_until_utc": "2026-12-02T10:04Z",
     "last_planned_utc": "2026-11-29T10:04Z",
     "last_plan_result": "Checked 29 Nov 2026 on a clone of main f6ef68e (package #102, merged 09:44 UTC): node test.js 768/768 passed; node check-guides.js 3797 passed, 0 failed; check-mobile-nav.py reports the portable suites only. Live sitemap: 49 URLs, every one HTTP 200. check-citations.sh: 173 citations, 15 'dead', al…"
@@ -16692,9 +16712,20 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 12,
    "exhausted_max_hours": 96,
-   "exhausted_until_utc": "2026-12-02T00:35Z",
-   "empty_streak": 1,
+   "exhausted_until_utc": "",
+   "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-01T16:36Z",
+     "run": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
+     "key": "frontier-i01",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 1,
+     "result": "Read 1 Dec 2026: main a376f81 _dist (64 pages) and every outside link on it, 216 addresses, opened with curl and a browser agent (ilga.gov with the verified Sectigo chain), titles read for soft errors; the VA PCAFC page; ops/research/ilga-reading-route-2026-12-01.md. Result: 1 dead (lig.ilga.gov 210 ILCS 45/1-128.5 on…",
+     "verdict": "act"
+    },
     {
      "utc": "2026-12-01T12:34Z",
      "run": "cse_014eaiSbrHmXrZzuhwbxFuGu",
@@ -18597,9 +18628,14 @@
      "evidence": "ACQ-366 result (1 Dec 2026): registered statute addresses return 404, not confirmed in a browser. The post-deploy crawl of 1 Dec checked same-site links only (72 targets, all 200). Live pages cite medicare.gov, cms.gov, illinois.gov hosts, va.gov, irs.gov, cityofevanston.org and ilga.gov.",
      "output": "A table of every dead or moved outside link with its page and corrected address, and one review pull request against main that corrects the registered addresses; ilga.gov addresses wait for the supervising session's browser check. If every link is clean: say how many were opened.",
      "why": "A source link that fails is the first thing a careful reader, or an office deciding whether to list us, would find; the byline promises checked sources.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-01T16:03Z",
-     "added_by": "supervisor"
+     "added_by": "supervisor",
+     "verdict": "act",
+     "explored_utc": "2026-12-01T16:36Z",
+     "run": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
+     "added": 1,
+     "result": "Read 1 Dec 2026: main a376f81 _dist (64 pages) and every outside link on it, 216 addresses, opened with curl and a browser agent (ilga.gov with the verified Sectigo chain), titles read for soft errors; the VA PCAFC page; ops/research/ilga-reading-route-2026-12-01.md. Result: 1 dead (lig.ilga.gov 210 ILCS 45/1-128.5 on check-illinois-inspection-records, 404; www.ilga.gov loads it) and 1 wrong page (VA's retired two-programs comparison now redirects to the PCAFC page on va-home-based-primary-care-and-aide; the guide's sentence holds against the new page). Both corrected in review PR #133 (6d165…"
     },
     {
      "id": "I02",
