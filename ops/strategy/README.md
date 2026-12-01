@@ -88,3 +88,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - L04 What schools and child care do to get a visit booked (1 Dec 2026): act. Fast first reply: templates for Joseph in ops/proposals/first-reply-to-tour-request.md; self-scheduling joins L03a. ops/strategy/L04-booked-visits-outside-senior-living.md
 - F22 Free content, one ask (1 Dec 2026): act. Six post texts had source links before ours, so Facebook's card would have sent readers away; sources moved to the first comment. ops/strategy/F22-content-one-ask.md
 - F23 How hospice and home-care agencies take a first call (1 Dec 2026): watch. JourneyCare states the next step ('in writing or schedule a call'); folded into L02a. ops/strategy/F23-first-call-hospice-home-care.md
+- F24 Hospitality, replies with no dead ends (1 Dec 2026): act. Three no-dead-end replies added to ops/proposals/first-reply-to-tour-request.md. ops/strategy/F24-hospitality-no-dead-ends.md

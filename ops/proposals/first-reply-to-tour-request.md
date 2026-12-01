@@ -28,3 +28,19 @@ Evanston Senior Care Guide (independent; I work at Westminster Place and receive
 ## After passing the details on (one line, same channel)
 
 I've passed your details to Westminster Place's [team]; they will contact you about a visit. If you don't hear from them, or have another question, just reply here.
+
+## When the first wish can't be met (added 1 Dec 2026, F24: Danny Meyer on hospitality)
+
+Meyer's rule for reservationists: never leave a caller with only "no"; offer another time or another place, so the person feels cared for even when the exact wish can't be met (NPR, "Restaurateur Shares the Secret of His Success", 17 Oct 2006). For us that means a reply never ends at "can't".
+
+If they would rather not be passed to Westminster Place yet:
+
+That's completely fine, and nothing is passed on unless you say so. If it helps while you compare, here are two free pages: the tour checklist (https://evanstonseniorcareguide.com/downloads/senior-living-tour-checklist.pdf) and the Evanston "who to call" sheet (https://evanstonseniorcareguide.com/guides/evanston-who-to-call/). Write back any time.
+
+If the care they asked about may not be what Westminster Place offers, or they are looking at another community:
+
+Thanks for telling me. The guide is meant for comparing, so please use the checklist on every visit, wherever you go. If it would help, I can point you to the state's public pages for checking any community's licence and inspection record (https://evanstonseniorcareguide.com/guides/check-illinois-inspection-records/).
+
+If something went wrong (a late reply, a wrong detail):
+
+I'm sorry: [say plainly what went wrong]. Here is [the right detail / what happens next]. Thank you for your patience.
