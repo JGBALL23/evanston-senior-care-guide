@@ -2,7 +2,7 @@
   "schema": 1,
   "about": "State for Claude's hourly Evanston Senior Care Guide operator. Public: statuses, venue IDs, tags, times and counts only.",
   "updated_utc": "2026-11-18T23:05Z",
-  "last_run_utc": "2026-12-01T03:34Z",
+  "last_run_utc": "2026-12-01T15:22Z",
   "facebook": {
     "access": "yes 2026-11-30T15:28Z",
     "last_access_ok_utc": "2026-11-18T21:16Z",
@@ -159,6 +159,16 @@
       "link": "/guides/does-medicare-pay-for-senior-care/?ref=fb-rp-1130",
       "facts_checked": "medicare.gov SNF page and long-term-care page read 30 Nov 15:17Z: days 1-20 $0 after $1,736 deductible, days 21-100 $217/day 2026, 101+ all costs, 3-day inpatient stay; long-term care not covered",
       "preview": "site card"
+    },
+    {
+      "tag": "fb-wnk-1201",
+      "venue": "group:1316163449754368",
+      "venue_name": "What's Happening in Winnetka illinois",
+      "status": "live",
+      "submitted_utc": "2026-12-01T15:21Z",
+      "visible_utc": "2026-12-01T15:21Z",
+      "template": "C (assessment, Winnetka hook, #employed)",
+      "note": "rules re-read 1 Dec: licensed/insured, disclose with #employed, ads 2-3/week; posted after 15:20Z so 7-day count stays at 5"
     }
   ],
   "venues": [
@@ -251,7 +261,7 @@
       "rules": "same rules as the Wilmette group (same network): disclose (#employed), advertising at most 2-3 times a week",
       "notes": "4.5K members, about 25 posts a day; no join questions",
       "min_gap_days": 7,
-      "next_ok_utc": null,
+      "next_ok_utc": "2026-12-08T15:21Z",
       "checked_utc": "2026-11-17T15:09Z"
     },
     {
@@ -373,7 +383,7 @@
       "rules": "no rules list; About invites news of new businesses, events and anything that keeps Edgewater residents aware and safe",
       "notes": "public, 6.9K members, about 136 posts a month; joined at once, no questions",
       "checked_utc": "2026-11-18T20:08Z",
-      "note": "composer (Write something...) now shown, 30 Nov 15:23Z: participant review appears cleared; first post Tue 1 Dec (Medicare topic + sources)"
+      "note": "participant review still pending (my_pending_content says \"Your review is still pending\", 1 Dec 15:14Z); the composer button shows but posts would wait for review"
     },
     {
       "id": "group:2730752207171394",
@@ -519,7 +529,6 @@
     ]
   },
   "log": [
-    "2026-11-25T17:12Z check: fb-evsk-1125 live (2 posts of his in that group), 0 reactions, 0 comments; corrected permalink sent to Joseph (morning push linked the wrong post); no org replies",
     "2026-11-25T19:15Z afternoon lead scan 11 groups, 215 posts, 0 new leads; fb-evsk-1125 still 0 comments; no org replies",
     "2026-11-25T22:20Z engagement check: Rogers Park, Winnetka and Evanston/Skokie (25 Nov) posts all live, 0 reactions, 0 comments; no org replies",
     "2026-11-25T23:37Z evening lead scan 11 groups, 227 posts, 0 new leads; no org replies or tour requests",
@@ -558,13 +567,14 @@
     "2026-11-30T17:22Z fb-rp-1130 removed by Rogers Park admins (not pending/published/declined; in removed list). Not resubmitted. Signal: topic posts without the checklist hook may read as ads there.",
     "2026-11-30T19:30Z Mon afternoon lead scan 11 groups 225 posts 0 leads",
     "2026-11-30T23:31Z Mon evening: lkf/nsh/evsk 0 reactions 0 comments; lead scan 11 groups 234 posts 0 leads; inbox no org replies",
-    "2026-12-01T03:34Z Mon late lead scan 11 groups 140 posts 0 leads (Glenview-Northbrook feed did not load)"
+    "2026-12-01T03:34Z Mon late lead scan 11 groups 140 posts 0 leads (Glenview-Northbrook feed did not load)",
+    "2026-12-01T15:22Z Tue: posted fb-wnk-1201 (template C, Winnetka, #employed) - published live; Edgewater review still pending; lkf/nsh/evsk 0/0; morning lead scan 11 groups 303 posts 0 leads; inbox no org replies"
   ],
   "next_actions": [
-    "Mon 19:25Z + ~23:30Z: lead scans",
-    "Tue 1 Dec ~15:00Z: Edgewater first post; use template A (checklist, approved in RP) with Edgewater hook rather than the Medicare topic",
-    "Wed 2 Dec: Evanston/Skokie neighbors (C or A variant, new first line)",
-    "Outreach: no ready verified target",
+    "Tue ~17:25Z: fb-wnk-1201 2h check",
+    "Tue 19:25Z + 23:30Z: lead scans",
+    "Wed 2 Dec after 15:10Z: Evanston/Skokie neighbors (next_ok 15:05Z) with a new first line; 7-day count then 5 incl. wnk (evsk-1125 drops at 15:05Z)",
+    "Edgewater: post only once participant review clears",
     "Rogers Park: no post before 14 Dec"
   ],
   "one_offs": {
@@ -685,9 +695,9 @@
     "last_scan_utc": "2026-11-23T15:30Z"
   },
   "due": {
-    "post_next": "2026-12-01T15:00Z",
-    "fb_checks": "2026-12-01T15:00Z",
-    "lead_scan": "2026-12-01T15:10Z",
+    "post_next": "2026-12-02T15:10Z",
+    "fb_checks": "2026-12-01T17:25Z",
+    "lead_scan": "2026-12-01T19:25Z",
     "metrics": "2026-11-19T00:05Z",
     "venues": "2026-12-04T15:00Z",
     "evanston_join_status": "2026-11-19T15:00Z",
@@ -1237,6 +1247,16 @@
       "venue": "group:RogersParkNeighborhoodNews",
       "tag": "fb-rp-1130",
       "kind": "group post (pending admin approval)",
+      "by": "operator"
+    },
+    {
+      "id": "F-1201-01",
+      "type": "facebook_post",
+      "status": "completed",
+      "utc": "2026-12-01T15:21Z",
+      "venue": "group:1316163449754368",
+      "tag": "fb-wnk-1201",
+      "kind": "group post (published)",
       "by": "operator"
     }
   ],
