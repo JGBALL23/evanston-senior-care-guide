@@ -6,6 +6,7 @@ Prepared by the ESCG worker, 29 Nov 2026 (cse_014eaiSe18du6eWQ2mfTS4Az), from re
 - Contact route: published general email on its site (operator's records). Duplicate check 29 Nov: Gmail in:sent to the domain: none; state.json domain hash and growth.json: none.
 - Class: professional referrers (care managers). Proposals in this class before a response: Options for Aging (em-1129b), this one, Northshore Eldercare Management. No more in this class before a reply.
 - Gmail draft: not made today (operator limit of 2 a Chicago day already used by em-1129a and em-1129b); make it on or after 1 Dec 2026.
+- Gmail draft made 2026-12-01T11:13Z (cse_014eaiSeMevtHSoAMUQYFmYb) to the published general address; About-page quote and landing (200) re-checked; ready for the operator.
 
 Subject: A free Medicare dementia-care explainer for your families
 
