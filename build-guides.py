@@ -8885,13 +8885,22 @@ GUIDES = [
                 "even if such help is recommended by a doctor.&rdquo; Where one "
                 "aide does both, only the nursing share counts, except that "
                 "maintenance or personal care services that are qualified long-term "
-                "care, as described above, can be included.</p>",
+                "care, as described above, can be included. The same section says "
+                "these services &ldquo;can be provided in your home or another care "
+                "facility&rdquo;, so nursing-type care from an aide you pay "
+                "privately is not limited to a parent living at home. Publication 502 "
+                "also points out that some expenses for the care of a qualifying "
+                "individual, paid so that you can work, may qualify for the child and "
+                "dependent care credit instead; its conditions are in IRS Publication "
+                "503.</p>",
             ]),
             ("Who claims it: your parent, or the child who pays", [
                 "<p><strong>If your parent pays from their own money,</strong> the "
                 "expense belongs on your parent&rsquo;s own return, and only helps if "
                 "your parent itemises and the total is above 7.5% of their adjusted "
-                "gross income.</p>",
+                "gross income. If your parent is married, the spouse&rsquo;s payments "
+                "count too: on a joint return, the medical expenses both of them "
+                "paid during the year are used.</p>",
                 "<p><strong>If you pay,</strong> Publication 502 lets you include "
                 "medical expenses you paid for your dependent, as long as your parent "
                 "was your dependent either when the care was given or when you paid. "
@@ -8900,8 +8909,10 @@ GUIDES = [
                 "For this deduction only, you can still include what you paid if "
                 "your parent would have been your dependent except that &ldquo;The "
                 "person received gross income of $5,200 or more in 2025&rdquo;, or "
-                "filed a joint return, or you could be claimed as someone "
-                "else&rsquo;s dependent. Your parent must also have been a U.S. "
+                "filed a joint return, or you (or your spouse, if you file jointly) "
+                "could be claimed as someone else&rsquo;s dependent. Publication 502&rsquo;s "
+                "list of qualifying relatives also includes a stepfather, stepmother, "
+                "father-in-law and mother-in-law. Your parent must also have been a U.S. "
                 "citizen or national, or a resident of the United States, Canada or "
                 "Mexico.</p>",
                 "<p>The support test counts your parent&rsquo;s own money too. IRS "
@@ -8914,14 +8925,18 @@ GUIDES = [
             ]),
             ("When brothers and sisters share the cost", [
                 "<p>When no one person provides over half of a parent&rsquo;s "
-                "support, Publication 501 describes a multiple support agreement: "
-                "the family members who together provide over half &ldquo;can agree "
+                "support, Publication 501 describes a multiple support agreement for "
+                "&ldquo;two or more persons, each of whom would be able to claim the "
+                "person as a dependent but for the support test,&rdquo; who together "
+                "provide more than half of the support: they &ldquo;can agree "
                 "that any one of you who individually provides more than 10% of the "
                 "person&rsquo;s support, but only one, can claim that person as a "
                 "dependent.&rdquo; Each of the others signs a statement agreeing not "
                 "to claim your parent for that year, and the one who claims attaches "
                 "a declaration to their return: &ldquo;Form 2120, Multiple Support "
-                "Declaration, can be used for this purpose.&rdquo;</p>",
+                "Declaration, can be used for this purpose.&rdquo; Support given by "
+                "someone who could not claim your parent, such as a friend, does not "
+                "count toward that half.</p>",
                 "<p>Publication 502 then sets out who may count the medical bills: "
                 "&ldquo;Any medical expenses paid by others who joined you in the "
                 "agreement can&rsquo;t be included as medical expenses by anyone. "
@@ -8944,7 +8959,10 @@ GUIDES = [
                 "return. If you paid the bills yourself and your parent was your "
                 "dependent when the care was given or when you paid, you include "
                 "them on your own Schedule A in the year you paid, before or after "
-                "the death.</p>",
+                "the death. If your parent&rsquo;s final return was already filed "
+                "without these expenses, Publication 502 says Form 1040-X can be filed "
+                "for the year or years they are treated as paid, unless the period for "
+                "claiming a refund has passed.</p>",
             ]),
             ("Where this fits", [
                 "<p>A deduction lowers the tax on money already spent; it does not "
