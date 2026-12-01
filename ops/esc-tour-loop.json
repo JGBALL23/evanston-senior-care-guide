@@ -329,19 +329,19 @@
    "note": "2026-12-01T06:17Z cse_014eaiSbL37PCNmHXHrQzW92: recheck: ilga.gov still unreadable from the worker session (WebFetch HTTP 503 on lrb.ilga.gov/legislation/ilcs/documents/021000090K90.htm and on ilga.gov/ftp/JCAR/AdminCode/077/077002950B20300R.html, the routes in ops/research/ilga-reading-route-2026-12-01.md). Not routed around; postponed 24 h."
   },
   {
-   "id": "ACQ-362",
-   "task": "Apply the review packet's corrections 1-5 and recommended additions R1 and R7 to pay-for-memory-care-illinois on drafts",
+   "id": "ACQ-363",
+   "task": "Verify the corrections to pay-for-memory-care-illinois (drafts 162cf86)",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "correct:pay-for-memory-care-illinois:1",
+   "key": "verify:pay-for-memory-care-illinois:162cf86",
    "priority": 1,
-   "evidence": "ops/reviews/pay-for-memory-care-illinois.md (reader agent, 1 Dec 2026)",
+   "evidence": "drafts commit 162cf86; ops/reviews/pay-for-memory-care-illinois.md",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "one drafts commit with the corrections, checks passing, 'Corrections applied' line in the packet, and a verify task",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-01T06:19Z"
+   "found_utc": "2026-12-01T06:20Z"
   }
  ],
  "completed": [
@@ -10041,6 +10041,28 @@
     "publish-ready after corrections"
    ],
    "done_utc": "2026-12-01T06:19Z"
+  },
+  {
+   "id": "ACQ-362",
+   "task": "Apply the review packet's corrections 1-5 and recommended additions R1 and R7 to pay-for-memory-care-illinois on drafts",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:pay-for-memory-care-illinois:1",
+   "priority": 1,
+   "evidence": "ops/reviews/pay-for-memory-care-illinois.md (reader agent, 1 Dec 2026)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one drafts commit with the corrections, checks passing, 'Corrections applied' line in the packet, and a verify task",
+   "status": "done",
+   "found_utc": "2026-12-01T06:19Z",
+   "result": "Applied packet corrections 1-5 (life insurance quotation scoped to policies bought with long-term care benefits; hospice eligibility with Part A, both doctors, comfort care and the election statement; SLP count dated to the 2026-2029 plan; SLP DCS program not attributed to IDPH; repeated phrase) and additions R1 (SLP serves 65+ or 22-64 with physical disabilities who would otherwise need nursing facility care) and R7 (A&A and Housebound not at the same time) as drafts 162cf86. Checks: test.js 669/669, check-guides.js 3556 passed, citations 157 resolve, mobile-nav skipped; quotecheck 16/16 FOUND. R2-R6 left for a later pass. Verification queued.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "drafts 162cf86"
+   },
+   "done_utc": "2026-12-01T06:20Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -10051,7 +10073,7 @@
   "picked": "ACQ-352 done, ACQ-322 done, ACQ-332 done, ACQ-331 done, ACQ-325 done, ACQ-354 done, ACQ-355 done, ACQ-356 done, ACQ-357 done, ACQ-358 done, ACQ-359 done, ACQ-360 done, ACQ-353 ready",
   "why": "Worked: cut package #123 (5 guides, printable, byline, assessment name) and re-cut it with #124, #125, #126 verified; stopped: time; resume: ACQ-353 build and ilga retries 06:45Z"
  },
- "last_verified_action": "ACQ-361 done 2026-12-01T06:19Z: Independent reader agent (fresh context, in this session) reviewed pay-for-memory-care-illinois at drafts f5e45ed. Quotecheck 15/15 FOUND, 7/7 pages read, all …",
+ "last_verified_action": "ACQ-362 done 2026-12-01T06:20Z: Applied packet corrections 1-5 (life insurance quotation scoped to policies bought with long-term care benefits; hospice eligibility with Part A, both doctors,…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -10814,14 +10836,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbL37PCNmHXHrQzW92",
-   "utc": "2026-12-01T06:19Z",
+   "utc": "2026-12-01T06:20Z",
    "since_utc": "2026-12-01T06:11Z",
    "deliverables": [
     "guide:drafts f5e45ed",
     "verdict:ACQ-353",
-    "review_packet:ops/reviews/pay-for-memory-care-illinois.md"
+    "review_packet:ops/reviews/pay-for-memory-care-illinois.md",
+    "correction:drafts 162cf86"
    ],
-   "productive_min": 1
+   "productive_min": 3
   },
   "monitor": {
    "last_utc": "2026-12-01T03:59Z"

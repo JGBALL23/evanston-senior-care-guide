@@ -59,3 +59,5 @@ Quotations checked: 15. Claims scope-checked: 26. Scope defects: 3. Corrections 
 Verdict: publish-ready after corrections (three scope defects: a life insurance quotation used for policies already owned, hospice eligibility missing Part A and the full conditions, and the SLP count not dated to the 2026–2029 plan; plus one misattribution and one repeated phrase; all wording is exact and all links resolve)
 
 Reader: agent in cse_014eaiSbL37PCNmHXHrQzW92
+
+Corrections applied: drafts 162cf86, 2026-12-01, cse_014eaiSbL37PCNmHXHrQzW92 (corrections 1-5; recommended additions R1, R7; R2-R6 not applied)
