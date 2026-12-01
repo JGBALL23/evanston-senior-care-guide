@@ -10776,6 +10776,38 @@
     "ref": "drafts 9d91d05"
    },
    "done_utc": "2026-12-01T17:14Z"
+  },
+  {
+   "id": "ACQ-390",
+   "task": "Publish batch: port illinois-hire-family-member-caregiver (packet publish-ready after corrections, corrections verified) into a new publish batch PR from main",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "plan",
+   "key": "publish-batch:20261201-1",
+   "priority": 1,
+   "impact": 4,
+   "confidence": 4,
+   "effort": 2,
+   "evidence": "ops/reviews/illinois-hire-family-member-caregiver.md: counts line, Verdict publish-ready after corrections, Corrections verified (drafts 9d91d05, 1 Dec 2026); no open publish batch (#90 superseded)",
+   "expected_tour_acquisition_value": "puts a guide for families paying a relative to care for a parent at home in front of searchers once merged",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one review PR against main titled Publish batch, page ported, build and all suites pass, quotecheck run; controller/package/batch set",
+   "score": 8.0,
+   "status": "done",
+   "found_utc": "2026-12-01T17:15Z",
+   "result": "Publish batch PR #135 against main (claude/publish-batch-20261201-1, 36117c5, from main; no batch was open, #90 superseded): ports illinois-hire-family-member-caregiver (packet: publish-ready after corrections, Corrections verified for drafts 9d91d05) with its GUIDES dict, CARDS entry, SRC idoa_homemaker and RELATED entry; listed as related from the Community Care Program and Family Caregiver Support guides. Search description shortened to 157 characters for main's 160-character check. Build, test.js 768/768, check-guides.js 4796/0, all tools suites pass; check-citations failures identical to main; quotecheck 10/10. controller/package/batch = 135; it enters tomorrow's package (today's window has closed).",
+   "verdicts": [
+    "batch opened"
+   ],
+   "sources": [
+    "ops/reviews/illinois-hire-family-member-caregiver.md"
+   ],
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "PR #135"
+   },
+   "done_utc": "2026-12-01T17:21Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -10786,7 +10818,7 @@
   "picked": "none",
   "why": "Worked: NEVER IDLE list rechecked, every daily quota used and the fire payload's Search Console read (25 Nov) already recorded; stopped: no-worthwhile-work; resume: sweep publish-ready 17:13Z"
  },
- "last_verified_action": "ACQ-389 done 2026-12-01T17:14Z: Independent reader (agent in cse_014eaiSdo9a9aAZ9LgFyzQoY) checked drafts 9d91d05: heading 'The background check and training a relative must complete', lead '…",
+ "last_verified_action": "ACQ-390 done 2026-12-01T17:21Z: Publish batch PR #135 against main (claude/publish-batch-20261201-1, 36117c5, from main; no batch was open, #90 superseded): ports illinois-hire-family-member-…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -11598,9 +11630,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
-   "utc": "2026-12-01T17:14Z",
+   "utc": "2026-12-01T17:21Z",
    "since_utc": "2026-12-01T16:27Z",
-   "productive_min": 36,
+   "productive_min": 37,
    "deliverables": [
     "verification:PR #133 @ 186a009",
     "email_draft:ops/proposals/northwestern-wellbeing-senior-adult-care.md",
@@ -11611,7 +11643,8 @@
     "pr:PR #134",
     "correction:drafts da0b1e8",
     "verification:drafts da0b1e8",
-    "verification:drafts 9d91d05"
+    "verification:drafts 9d91d05",
+    "publish_pr:PR #135"
    ]
   },
   "monitor": {
@@ -16349,7 +16382,7 @@
    "contains": [
     128
    ],
-   "batch": null,
+   "batch": 135,
    "accuracy": null,
    "out": [
     {
@@ -16457,7 +16490,8 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [
-     129
+     129,
+     135
     ],
     "owner_open": 1,
     "cooldown_until_utc": "2026-12-01T20:57Z",
