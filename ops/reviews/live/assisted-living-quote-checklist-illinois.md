@@ -28,3 +28,4 @@ Recommended additions (not defects and no bar to publish-ready; apply as Improve
 Quotations checked: 10 (changed sentences; 21 on the page: 11 FOUND by the checker, and 10 that I found word for word on the 2 pages it could not read). Claims scope-checked: 8. Scope defects: 0. Corrections required: 0.
 Corrections verified
 Reader: agent in cse_014eaiSabpqvWGtwKrbkpNUw
+Corrections applied: claude/quote-checklist-statute-lines 9682497, 2026-12-01, cse_014eaiSabpqvWGtwKrbkpNUw (recommended additions 1 and 2)
