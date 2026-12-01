@@ -228,20 +228,6 @@
    "priority": 2,
    "score": 4.0,
    "found_utc": "2026-12-01T12:30Z"
-  },
-  {
-   "id": "ACQ-379",
-   "key": "outreach-emails-broken-links",
-   "task": "Outreach emails went out broken: audit them and repair what follows from them. Read in Gmail on 1 Dec 2026 by the supervising session: the sent copy of the 25 Nov email to a village senior services office shows, as its VISIBLE TEXT, a google.com/url redirect address in place of the site's address, and its tagged link the same way; the guest essay sent to a local newsroom on 18 Nov has the same defect, an empty 'Phone (for verification only):' line, and went out under Joseph's other Gmail identity, whose display name is an unrelated brand. Of 13 sent outreach emails since 17 Nov, 9 went out under that other identity and 4 under the guide's own address. (1) Open every sent outreach email in full with the Gmail connector and record per email: which identity sent it, whether the visible text has a google.com/url address, whether the tagged link is intact. No email address goes into this public repository: name the organization only. (2) Wherever email results are used (strategy note S11, the scoreboard totals, PJ02, PJ07), say plainly that 0 replies and 0 visitors from emails that looked like spam is not a measurement of the channel. (3) Rewrite each follow-up in ops/proposals so that it works as the corrected first email: one clause saying the earlier note had a broken link (and, where true, came from another address of Joseph's), then the site's address and the tagged link as plain text. (4) Put in the next FOR THE OPERATOR line: send the saved Gmail draft itself and never retype or paste its text from a rendered page; send only from the guide's own address; after sending, open the sent copy and confirm its visible text has no google.com/url. (5) Check that every unsent draft you created has plain links. Send nothing yourself.",
-   "evidence": "Supervising session, 1 Dec 2026, Gmail connector, full content of two sent messages (25 Nov to a village senior services office; 18 Nov guest essay to a local newsroom) and the sender field of all 13 sent outreach threads since 17 Nov. Scoreboard totals on 1 Dec: referral_emails_sent 11, org_replies 0.",
-   "expected_tour_acquisition_value": "13 organizations that advise older adults and their families each received an email that looked like spam; a corrected follow-up is the first real test of this channel",
-   "done_when": "A table of every sent outreach email with the three facts; the email results annotated where they are used; the follow-up texts rewritten; the operator line written.",
-   "workstream": "partnerships",
-   "priority": 1,
-   "executor": "worker (research and preparation only)",
-   "source": "supervisor",
-   "status": "ready",
-   "found_utc": "2026-12-01T15:25Z"
   }
  ],
  "completed": [
@@ -10476,6 +10462,36 @@
    },
    "done_utc": "2026-12-01T13:15Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-379",
+   "key": "outreach-emails-broken-links",
+   "task": "Outreach emails went out broken: audit them and repair what follows from them. Read in Gmail on 1 Dec 2026 by the supervising session: the sent copy of the 25 Nov email to a village senior services office shows, as its VISIBLE TEXT, a google.com/url redirect address in place of the site's address, and its tagged link the same way; the guest essay sent to a local newsroom on 18 Nov has the same defect, an empty 'Phone (for verification only):' line, and went out under Joseph's other Gmail identity, whose display name is an unrelated brand. Of 13 sent outreach emails since 17 Nov, 9 went out under that other identity and 4 under the guide's own address. (1) Open every sent outreach email in full with the Gmail connector and record per email: which identity sent it, whether the visible text has a google.com/url address, whether the tagged link is intact. No email address goes into this public repository: name the organization only. (2) Wherever email results are used (strategy note S11, the scoreboard totals, PJ02, PJ07), say plainly that 0 replies and 0 visitors from emails that looked like spam is not a measurement of the channel. (3) Rewrite each follow-up in ops/proposals so that it works as the corrected first email: one clause saying the earlier note had a broken link (and, where true, came from another address of Joseph's), then the site's address and the tagged link as plain text. (4) Put in the next FOR THE OPERATOR line: send the saved Gmail draft itself and never retype or paste its text from a rendered page; send only from the guide's own address; after sending, open the sent copy and confirm its visible text has no google.com/url. (5) Check that every unsent draft you created has plain links. Send nothing yourself.",
+   "evidence": "Supervising session, 1 Dec 2026, Gmail connector, full content of two sent messages (25 Nov to a village senior services office; 18 Nov guest essay to a local newsroom) and the sender field of all 13 sent outreach threads since 17 Nov. Scoreboard totals on 1 Dec: referral_emails_sent 11, org_replies 0.",
+   "expected_tour_acquisition_value": "13 organizations that advise older adults and their families each received an email that looked like spam; a corrected follow-up is the first real test of this channel",
+   "done_when": "A table of every sent outreach email with the three facts; the email results annotated where they are used; the follow-up texts rewritten; the operator line written.",
+   "workstream": "partnerships",
+   "priority": 1,
+   "executor": "worker (research and preparation only)",
+   "source": "supervisor",
+   "status": "done",
+   "found_utc": "2026-12-01T15:25Z",
+   "result": "All 13 sent outreach emails (18-25 Nov) read in full: 13/13 show a google.com/url redirect as visible link text; 0/13 have an intact tagged link (9 tags inside the redirect, 4 with no tag); 9 sent from the second identity, 4 from the guide's address; the essay has an empty phone line. All 8 unsent drafts have the same defect (raw MIME checked). Root cause tested: a recipientless test draft made through the Gmail connector's create_draft (plain link, anchor, bare domain) came back with every link rewritten to google.com/url (ust = creation + 24 h); deleted. So connector drafts cannot be repaired by remaking them. Table in ops/research/outreach-email-audit-2026-12-01.md (organizations only). S11, scoreboard totals, PJ02, PJ07 annotated: 0 replies is not a channel measurement. Six follow-ups in ops/proposals rewritten as corrected first emails. FOR THE OPERATOR line corrected: send no saved draft; compose in Gmail's own window from the guide's address; check the sent copy. The task's 'send the saved draft itself' instruction is contradicted by the test and was not used.",
+   "verdicts": [
+    "email channel: unmeasured, not failed",
+    "connector drafts: unusable for links"
+   ],
+   "sources": [
+    "Gmail connector, 13 sent threads and 8 drafts, 1 Dec 2026",
+    "test draft RAW read 1 Dec 2026 15:44Z"
+   ],
+   "lesson": "The Gmail connector rewrites every link in drafts it creates into an expiring google.com/url redirect; never prepare a sendable email as a connector draft. Keep the text with plain links in the repository and have it composed in Gmail's own window.",
+   "deliverable": {
+    "type": "audit",
+    "ref": "ops/research/outreach-email-audit-2026-12-01.md"
+   },
+   "done_utc": "2026-12-01T15:45Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -10486,7 +10502,7 @@
   "picked": "project:PJ02 step (waiting, 2 Dec 06:00Z); project:PJ03 steps x2 (waiting, 2 Dec 15:14Z); project:PJ09 step (waiting, 5 Dec 15:00Z)",
   "why": "Worked: PJ02 tip pages live, RoundTable draft due 2 Dec; 4 Facebook texts for 11-14 Dec; PJ09 posts already queued. stopped: no-worthwhile-work; resume: 15:59Z monitor"
  },
- "last_verified_action": "ACQ-378 done 2026-12-01T13:15Z: Proposal ops/proposals/mow-nei-who-to-call-sheet.md ready for the outreach operator: Meals on Wheels Northeastern Illinois (Evanston), first offer anywhere of …",
+ "last_verified_action": "ACQ-379 done 2026-12-01T15:45Z: All 13 sent outreach emails (18-25 Nov) read in full: 13/13 show a google.com/url redirect as visible link text; 0/13 have an intact tagged link (9 tags inside…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -10524,7 +10540,7 @@
   "PACKAGE 1 Dec, third cut (one merge, about 10 minutes): merge #129. It publishes one new guide, Life Plan contracts and entrance fees in Illinois. That is the topic #10 has carried since 1 Nov: whether an entrance fee comes back, the 14-day right to cancel, and the refund-timing notice Illinois has required since 2025. Every claim was re-read on 1 Dec from the Life Care Facilities Act and the amended rule 396.50, which settles #10's open check. Two independent readers checked it. Families comparing Life Plan communities ask these questions before they tour. Package #123 was merged at 09:50Z and goes live with the publish task's first run (12:27 UTC). After the merge nothing else is needed.",
   "A. #127 (one word: merge or close, 1 minute): it lets the citation checker get past ilga.gov's missing intermediate certificate, but the checker sends a browser user agent and www.ilga.gov asks automated clients to use ftp.ilga.gov. Merge = accept that; close = the worker prepares a version that checks against ftp.ilga.gov.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec); two optional calls to offices that publish no email address: New Trier Township social services 847-446-8202 and Village of Northbrook 847-272-5050 about its Senior Housing Resources directory.",
-  "FOR THE OPERATOR (nothing for you to do): an indexing request in Search Console for /assisted-living-evanston/ (live with #91 since 28 Nov 21:30Z); seven email drafts and post texts for 2-10 Dec are ready in growth.json (the 2 Dec who-to-call post needs #123 live, expected after 12:27Z). For the supervising session: ilga.gov is readable from worker sessions again (ACQ-366: verified intermediate in ops/certs/; ops/research/ilga-reading-route-2026-12-01.md, section SOLVED); please open one /legislation/ilcs/documents/ address in a browser to confirm the 404."
+  "FOR THE OPERATOR (nothing for you to do): an indexing request in Search Console for /assisted-living-evanston/ (live with #91 since 28 Nov 21:30Z). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (tested 1 Dec, ACQ-379; all 13 emails sent 18-25 Nov went out that way, 9 from the second identity): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link from growth.json or ops/proposals, then open the sent copy and confirm no google.com/url. The six follow-ups in ops/proposals are rewritten as corrected first emails. Post texts for 2-10 Dec are ready in growth.json. For the supervising session: ilga.gov is readable from worker sessions again (ACQ-366); please open one /legislation/ilcs/documents/ address in a browser to confirm the 404."
  ],
  "hourly_backlog_policy": {
   "enabled": true,
@@ -11250,8 +11266,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbjA9abjeV32bFu4CT",
-   "utc": "2026-12-01T15:43Z",
-   "since_utc": "2026-12-01T15:42Z"
+   "utc": "2026-12-01T15:45Z",
+   "since_utc": "2026-12-01T15:42Z",
+   "productive_min": 3,
+   "deliverables": [
+    "audit:ops/research/outreach-email-audit-2026-12-01.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-01T15:43Z"
@@ -18717,7 +18737,8 @@
      }
     ],
     "not_before_utc": "2026-12-02T06:00Z",
-    "updated_utc": "2026-12-01T14:58Z"
+    "updated_utc": "2026-12-01T14:58Z",
+    "email_results_note": "Not a measurement of the channel (ESCG worker ACQ-379, 1 Dec 2026, ops/research/outreach-email-audit-2026-12-01.md): all 13 outreach emails sent 18-25 Nov showed a google.com/url redirect address as their visible link text, 9 of them came from a second Gmail identity with an unrelated display name, and the essay had an empty phone line. 0 replies and 0 visitors from emails that looked like spam say nothing about whether this channel works. For PJ02: the 18 Nov guest essay to the RoundTable letters desk had the defect and an empty phone line."
    },
    {
     "id": "PJ03",
@@ -18930,7 +18951,8 @@
     ],
     "lens": "intermediaries",
     "not_before_utc": "2026-12-07T15:00Z",
-    "updated_utc": "2026-11-29T06:12Z"
+    "updated_utc": "2026-11-29T06:12Z",
+    "email_results_note": "Not a measurement of the channel (ESCG worker ACQ-379, 1 Dec 2026, ops/research/outreach-email-audit-2026-12-01.md): all 13 outreach emails sent 18-25 Nov showed a google.com/url redirect address as their visible link text, 9 of them came from a second Gmail identity with an unrelated display name, and the essay had an empty phone line. 0 replies and 0 visitors from emails that looked like spam say nothing about whether this channel works. For PJ07: the Edgewater Village draft (em-1129a, unsent) has three broken links; send only a version composed in Gmail's own window."
    },
    {
     "name": "Something referrers can hand out",

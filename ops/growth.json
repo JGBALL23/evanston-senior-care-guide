@@ -171,7 +171,6 @@
   ]
  },
  "log": [
-  "2026-12-01T15:00Z worker (NEVER IDLE 1, PJ03): post texts for Sun 13 Dec Winnetka (P-WNK-1213, VA caregiver programs, #employed) and Mon 14 Dec Rogers Park (P-RP-1214, Illinois health care power of attorney, sources in body) added as ready, sources re-read 1 Dec; texts now cover every slot to Mon 14 Dec; next unprepared: Tue 15 Dec Lake Forest.",
   "2026-12-01T14:59Z worker (NEVER IDLE 1, PJ03): post texts for Fri 11 Dec Highland Park (P-HP-1211, Illinois health care power of attorney over the holidays) and Sat 12 Dec Edgewater (P-EDG-1212, before the December visits: signs and first steps) added as ready, sources re-read 1 Dec; next unprepared slots: Sun 13 Dec Winnetka, Mon 14 Dec Rogers Park.",
   "2026-11-28T18:00Z worker: em-1128c follow-up draft to City of Evanston Senior Services (PJ06), held until PR #97 is live",
   "2026-11-18T16:28Z session operator (daytime loop): channel verdicts for Facebook caregiver groups, national groups, Reddit, Nextdoor, library events; 6 organizations assessed, 2 Gmail drafts created (City of Evanston Senior Services, North Shore Senior Center); search baseline done (site not visible in the research index)",
@@ -210,7 +209,8 @@
   "2026-12-01T01:31Z worker ACQ-335: cap now 7 in 7 days (Joseph's yes 30 Nov). Calendar 1-7 Dec, one a day: Tue 1 profile warm-1201 (or Edgewater if the operator keeps it on Tue, then profile Sat 5), Wed 2 Evanston/Skokie, Thu 3 North Shore OEP, Fri 4 Highland Park costs (P-HP-1204), Sat 5 Edgewater, Sun 6 Winnetka rehab (P-WNK-1206), Mon 7 Lake Forest. 8-14 Dec slots: Tue 8 Wilmette, Wed 9 Evanston/Skokie, Thu 10 North Shore, Fri 11 Highland Park, Sat 12 Edgewater, Sun 13 Winnetka, Mon 14 Rogers Park (Lake Forest Tue 15); texts prepared 48 h out.",
   "2026-12-01T10:44Z worker cse_014eaiSefBd1gR51j5Q7a8Do: Gmail draft em-1201c (Cornerstone Caregiving Northbrook, home care agency class, first) ready for the operator from 1 Dec 15:00Z; Chicago 1 Dec drafts 1 of 2",
   "2026-12-01T11:13Z worker cse_014eaiSeMevtHSoAMUQYFmYb: email_draft em-1129c ACE Senior Care Navigators ready for the operator (care managers, 2nd of 3); Chicago 1 Dec drafts 2 of 2",
-  "2026-12-01T13:15Z worker cse_014eaiScGVZKn4CWeea3bG9U ACQ-378: proposal ops/proposals/mow-nei-who-to-call-sheet.md (Meals on Wheels NEI, nonprofit class, first offer of the who-to-call printable; tag em-1202w); Gmail draft on or after 2 Dec within 2 a day"
+  "2026-12-01T13:15Z worker cse_014eaiScGVZKn4CWeea3bG9U ACQ-378: proposal ops/proposals/mow-nei-who-to-call-sheet.md (Meals on Wheels NEI, nonprofit class, first offer of the who-to-call printable; tag em-1202w); Gmail draft on or after 2 Dec within 2 a day",
+  "2026-12-01T16:00Z worker cse_014eaiSbjA9abjeV32bFu4CT ACQ-379: audit of 13 sent outreach emails (all with google.com/url link text; 9 from the second identity); Gmail connector create_draft shown to rewrite every link (test draft, deleted); 6 follow-ups rewritten as corrected first emails; link_defect note on every ready email item"
  ],
  "ready": [
   {
@@ -277,7 +277,8 @@
    "text": "From 1 January 2027, Illinois Medicaid will look back at most two months before an application instead of three. Illinois HFS says so in its federal-changes FAQ: \"Effective January 1, 2027, retroactive coverage will be decreased from 3 months to 2 months for all Illinois Medicaid customers.\" For an Evanston family whose parent is already in a nursing home when the application goes in, that is one month less that Medicaid can pay for after the fact. A plain-language explainer of what \"Medicaid pending\" means, who pays meanwhile and what changes in January, sourced to HFS, is here: https://evanstonseniorcareguide.com/guides/illinois-medicaid-pending-nursing-home/?ref=em-1128a\n\nHappy to point you to the official sources.\n\nDisclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.\n\nJoseph Gonzales",
    "checks": "HFS quotation re-read word for word on hfs.illinois.gov/info/fedresctr/faqshowwillfedchimpactmedicaid.html on 2026-11-28; route is the outlet's published tips address (contact-us page, read 28 Nov per the pitch plan); before drafting into Gmail: re-read the live guide and the HFS page that day, Gmail in:sent to the outlet's domain (duplicate check), at most one pitch per outlet per angle; angle B (holiday visit) is the second item, prepared in a later session (one outreach item per session).",
    "words": 140,
-   "go_condition_check": "2026-11-29T16:50Z worker check (ACQ-261): the named page is live and returns 200 with the required text; go condition met. not_before_utc still applies. 2026-12-01 worker re-check (PJ02): page live with the two-month rule; HFS sentence re-read word for word, holds; not_before_utc passed; not sent; Gmail draft left for 2 Dec (daily draft cap used)."
+   "go_condition_check": "2026-11-29T16:50Z worker check (ACQ-261): the named page is live and returns 200 with the required text; go condition met. not_before_utc still applies. 2026-12-01 worker re-check (PJ02): page live with the two-month rule; HFS sentence re-read word for word, holds; not_before_utc passed; not sent; Gmail draft left for 2 Dec (daily draft cap used).",
+   "link_defect": "1 Dec 2026 (ACQ-379): any Gmail draft made for this item through the Gmail connector stores every link as a google.com/url redirect. Do not send that draft. Compose in Gmail's own window from the guide's address with the plain link from this item's text or its ops/proposals file, then open the sent copy and check for google.com/url."
   },
   {
    "type": "email_draft",
@@ -293,7 +294,8 @@
    "text": "Holiday visits are often when adult children first notice a parent struggling: unopened mail, missed medications, a fall nobody mentioned. Our free, independent guide gives Illinois families a first-week plan: what to write down, the yearly Medicare Wellness visit and its memory check, and the one call to make first, the Illinois Department on Aging's Senior HelpLine (1-800-252-8966), with the statewide Adult Protective Services Hotline (1-866-800-1409) for the cases that need it. It names no community and sells nothing: https://evanstonseniorcareguide.com/guides/noticed-changes-in-parent-holiday-visit/?ref=em-1128b\n\nIt may be useful for a seasonal service note.\n\nDisclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.\n\nJoseph Gonzales",
    "checks": "Re-read 2026-11-28 (this session): the guide on package branch claude/package-20261125 (head 2b9e9cf) states the HelpLine number, the Wellness-visit cognitive assessment and the APS hotline as the tip does; sources re-read the same day by web fetch: ilaging.illinois.gov helpline-main (1-800-252-8966, Mon-Fri 8:30-5:00), adult-protective-services page (1-866-800-1409; adults 60+ and 18-59 with disabilities living in the community), medicare.gov yearly-wellness-visits ('Perform a cognitive assessment to look for signs of dementia, including Alzheimer's disease.'). Duplicate check Gmail in:sent to:evanstonroundtable.com: one earlier thread, a guest essay submission to the letters route (tour-questions topic); no tip sent; different route and angle, so not a duplicate, but the operator should know the RoundTable already has an essay from this project under consideration (the pitch plan assumed the essay went to Evanston Now). Before sending: re-read the live page and the three sources that day. Second of at most three proposals in this class before a response is seen (A, B, and at most one more).",
    "words": 122,
-   "go_condition_check": "2026-12-01T14:59Z worker check (PJ02): the named page is live (200); go condition met. Send a few days after em-1128a."
+   "go_condition_check": "2026-12-01T14:59Z worker check (PJ02): the named page is live (200); go condition met. Send a few days after em-1128a.",
+   "link_defect": "1 Dec 2026 (ACQ-379): any Gmail draft made for this item through the Gmail connector stores every link as a google.com/url redirect. Do not send that draft. Compose in Gmail's own window from the guide's address with the plain link from this item's text or its ops/proposals file, then open the sent copy and check for google.com/url."
   },
   {
    "type": "email_draft",
@@ -308,7 +310,8 @@
    "go_condition": "Send only once https://evanstonseniorcareguide.com/assisted-living-evanston/ shows the section 'If your parent may need memory care in Evanston' (review PR #97 merged and published). Until then hold, even after not_before_utc. This is the single follow-up to E-1118-01 in the same thread; never a second one.",
    "checks": "Gmail Sent to the domain: E-1118-01 (aging@, 18 Nov, no reply) and E-1118-09 (library, same parent domain); no reply or decline in either thread; no other draft for the domain; the City page lists outside non-government resources under Long-term care and dementia (read 28 Nov 2026)",
    "note": "Gmail draft created by the loop worker in the E-1118-01 thread, under 150 words, standard disclosure, link with ?ref=em-1128c to the memory care section; not sent.",
-   "go_condition_check": "2026-11-29T16:50Z worker check (ACQ-261): the named page is live and returns 200 with the required text; go condition met. not_before_utc still applies."
+   "go_condition_check": "2026-11-29T16:50Z worker check (ACQ-261): the named page is live and returns 200 with the required text; go condition met. not_before_utc still applies.",
+   "link_defect": "1 Dec 2026 (ACQ-379): any Gmail draft made for this item through the Gmail connector stores every link as a google.com/url redirect. Do not send that draft. Compose in Gmail's own window from the guide's address with the plain link from this item's text or its ops/proposals file, then open the sent copy and check for google.com/url."
   },
   {
    "type": "post_text",
@@ -335,7 +338,8 @@
    "not_before_utc": "2026-11-30T15:00Z",
    "domain_sha256": "4411ded0c91f1cf3",
    "checks": "29 Nov 2026: Gmail in:sent evchicago.org none; domain hash not in state.json or growth.json; evchicago.org/housing fetched today, no link to the site; both linked guides HTTP 200 today",
-   "lane": "partnerships"
+   "lane": "partnerships",
+   "link_defect": "1 Dec 2026 (ACQ-379): any Gmail draft made for this item through the Gmail connector stores every link as a google.com/url redirect. Do not send that draft. Compose in Gmail's own window from the guide's address with the plain link from this item's text or its ops/proposals file, then open the sent copy and check for google.com/url."
   },
   {
    "type": "post_text",
@@ -364,7 +368,8 @@
    "domain_sha256": "2bd26a3ff92a73af",
    "checks": "29 Nov 2026: Gmail in:sent and anywhere for options4aging: none; domain not in state.json or growth.json; its about and resources pages read (200), resources page lists outside links incl. Illinois Department on Aging; landing guide with ?ref=em-1129b returns 200 and matches the draft's description (what to write down, Wellness visit and memory check, Senior HelpLine).",
    "note": "Gmail draft created by the loop worker (new thread), about 110 words before the standard disclosure, offers one live guide, asks for no referral. Spread: the two Edgewater/City drafts are for 30 Nov-1 Dec; this one from 1 Dec.",
-   "lane": "partnerships"
+   "lane": "partnerships",
+   "link_defect": "1 Dec 2026 (ACQ-379): any Gmail draft made for this item through the Gmail connector stores every link as a google.com/url redirect. Do not send that draft. Compose in Gmail's own window from the guide's address with the plain link from this item's text or its ops/proposals file, then open the sent copy and check for google.com/url."
   },
   {
    "type": "post_text",
@@ -427,7 +432,8 @@
    "tag": "em-1130w",
    "created_utc": "2026-11-30T06:13Z",
    "not_before_utc": "2026-11-30T15:00Z",
-   "note": "Gmail draft in the existing thread; the only follow-up for this organization; landing guide noticed-changes-in-parent-holiday-visit (200 on 30 Nov); send before mid-December or not at all"
+   "note": "Gmail draft in the existing thread; the only follow-up for this organization; landing guide noticed-changes-in-parent-holiday-visit (200 on 30 Nov); send before mid-December or not at all",
+   "link_defect": "1 Dec 2026 (ACQ-379): any Gmail draft made for this item through the Gmail connector stores every link as a google.com/url redirect. Do not send that draft. Compose in Gmail's own window from the guide's address with the plain link from this item's text or its ops/proposals file, then open the sent copy and check for google.com/url."
   },
   {
    "type": "email_draft",
@@ -437,7 +443,8 @@
    "tag": "em-1130x",
    "created_utc": "2026-11-30T06:13Z",
    "not_before_utc": "2026-11-30T15:00Z",
-   "note": "Gmail draft in the existing thread; the only follow-up for this organization; landing guide noticed-changes-in-parent-holiday-visit (200 on 30 Nov)"
+   "note": "Gmail draft in the existing thread; the only follow-up for this organization; landing guide noticed-changes-in-parent-holiday-visit (200 on 30 Nov)",
+   "link_defect": "1 Dec 2026 (ACQ-379): any Gmail draft made for this item through the Gmail connector stores every link as a google.com/url redirect. Do not send that draft. Compose in Gmail's own window from the guide's address with the plain link from this item's text or its ops/proposals file, then open the sent copy and check for google.com/url."
   },
   {
    "type": "post_text",
@@ -677,7 +684,8 @@
    "ref_tag": "em-1201c",
    "domain_sha256": "d224965da6a2ae71",
    "proposal": "ops/proposals/cornerstone-northbrook-caregiver-check.md",
-   "note": "Class home care agencies, first proposal. Duplicate check 1 Dec: Gmail in:anywhere for the domain none; no draft made earlier in Chicago 1 Dec. Landing returned 200 with the tag."
+   "note": "Class home care agencies, first proposal. Duplicate check 1 Dec: Gmail in:anywhere for the domain none; no draft made earlier in Chicago 1 Dec. Landing returned 200 with the tag.",
+   "link_defect": "1 Dec 2026 (ACQ-379): any Gmail draft made for this item through the Gmail connector stores every link as a google.com/url redirect. Do not send that draft. Compose in Gmail's own window from the guide's address with the plain link from this item's text or its ops/proposals file, then open the sent copy and check for google.com/url."
   },
   {
    "type": "email_draft",
@@ -689,7 +697,8 @@
    "ref_tag": "em-1129c",
    "domain_sha256": "8fdf909442d68aa0",
    "proposal": "ops/proposals/ace-senior-care-navigators.md",
-   "note": "Class professional referrers (care managers), second of three before a response (after em-1129b). Duplicate check 1 Dec: Gmail in:anywhere for the domain none, no draft to the domain, no state.json hash. About-page quote re-read 1 Dec; landing returned 200. Chicago 1 Dec drafts 2 of 2."
+   "note": "Class professional referrers (care managers), second of three before a response (after em-1129b). Duplicate check 1 Dec: Gmail in:anywhere for the domain none, no draft to the domain, no state.json hash. About-page quote re-read 1 Dec; landing returned 200. Chicago 1 Dec drafts 2 of 2.",
+   "link_defect": "1 Dec 2026 (ACQ-379): any Gmail draft made for this item through the Gmail connector stores every link as a google.com/url redirect. Do not send that draft. Compose in Gmail's own window from the guide's address with the plain link from this item's text or its ops/proposals file, then open the sent copy and check for google.com/url."
   },
   {
    "type": "post_text",

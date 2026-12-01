@@ -6,12 +6,13 @@ Prepared by the ESCG worker, 30 Nov 2026 (cse_014eaiSfB6D77P4U5AcVa1tP, ACQ-295)
 - Page read 30 Nov 2026: https://cityoflakeforest.com/community/dickinson_hall/ ("Social Services are also available to help older adults maintain their independence and remain in their own homes, including transportation. Medicare guidance, a lending closet and a variety of other support services are available."; a Senior Advocate is listed).
 - What is new since: "Home care or assisted living for a parent in Illinois: what each costs and what pays for it", live (200 on 30 Nov 2026). It fits a social-services team that helps people stay at home and gives Medicare guidance: it sets out what Medicare does not pay for at home and the Illinois medians for each option.
 - Rule: P-OUT-FOLLOWUP, one follow-up per organization after 7+ days, only with something new. Gmail draft on a Chicago day with room under the 2-a-day limit.
+- Rewritten 1 Dec 2026 by the ESCG worker (ACQ-379, cse_014eaiSbjA9abjeV32bFu4CT) as a corrected first email: the 18 Nov email showed a google.com/url redirect as its link text and came from the second identity (ops/research/outreach-email-audit-2026-12-01.md). Send from the guide's own address, composed in Gmail's own window from this text; never a draft made through the Gmail connector (it rewrites every link).
 
 Subject: Re: A free tour checklist for families comparing senior living
 
 Hello,
 
-A short follow-up to my note of 18 November. Since your team helps older adults stay in their own homes, this may be useful when a family starts weighing paid help at home against a move. It is a free, sourced comparison for Illinois: median costs of in-home care, adult day and assisted living, what Medicare does not pay for at home, and the state programs for each.
+A short follow-up to my note of 18 November, which reached you from another of my addresses and with a broken link; the guide's address is https://evanstonseniorcareguide.com/ . Since your team helps older adults stay in their own homes, this may be useful when a family starts weighing paid help at home against a move. It is a free, sourced comparison for Illinois: median costs of in-home care, adult day and assisted living, what Medicare does not pay for at home, and the state programs for each.
 
 https://evanstonseniorcareguide.com/guides/home-care-or-assisted-living-illinois/?ref=em-1130v
 

@@ -12,7 +12,7 @@ Output is set by one step. An hour spent anywhere else changes nothing. First sq
 - Last 28 days (loopctl outcomes, 1 Dec): 34 genuine visitors in nine measured days, 1 tour-form view, 0 tour requests; 22 from Facebook, 3 search, 0 referral, 9 other.
 - Per post (cloud.json scoreboard daily notes, 23-30 Nov): fb-rp-1122 7, fb-glv-1124 1 (declined by admins), fb-evsk-1125 3, fb-nsh-1126 5, fb-lkf-1129 4, fb-rp-1130 0 so far. Mean of the five accepted posts: 3.8 visitors.
 - Days without a post: 0 to 1 genuine visitors (27, 28, 30 Nov).
-- Per email: 11 sent, 0 organization replies, 0 visitors with an em-* tag (scoreboard totals and per_tag).
+- Per email: 11 sent, 0 organization replies, 0 visitors with an em-* tag (scoreboard totals and per_tag). Not a measurement of the channel (ESCG worker ACQ-379, 1 Dec 2026, ops/research/outreach-email-audit-2026-12-01.md): all 13 outreach emails sent 18-25 Nov showed a google.com/url redirect address as their visible link text, 9 of them came from a second Gmail identity with an unrelated display name, and the essay had an empty phone line. 0 replies and 0 visitors from emails that looked like spam say nothing about whether this channel works.
 - Search: 2 clicks on 1,242 impressions in the 25 Nov read.
 
 ## The constraint
@@ -24,7 +24,7 @@ Output is set by one step. An hour spent anywhere else changes nothing. First sq
 | 1 | Posts: at most 1 a Chicago day and 5 in 7 days (state.json posting_cap, Joseph's rule of 17 Nov). Binding: 5 posts 24-30 Nov. About nine groups allow such posts at one per group per 7 days, so the groups have room for 7 a week | Joseph | 2 more posts a week × 3.8 = about 7-8 visitors a week, roughly a quarter more than now |
 | 2 | Groups that require a public business address and phone: What's Happening in Evanston (private, 3.7K, Evanston itself), Wilmette Connection, Glenview - Northbrook Neighbors (state.json venues) | Joseph (which address and number may be shown) | 3 more groups at one post per 7 days; worth something only once limit 1 is lifted, and the Evanston group is the most local audience we have no access to |
 | 3 | Accounts that do not exist: Nextdoor Business Page, Patch (strategy brief 30 Nov) | Joseph | not measurable from our records: never tried |
-| 4 | Email drafts, 2 a Chicago day | operator rule | 0: 11 sent brought 0 visitors |
+| 4 | Email drafts, 2 a Chicago day | operator rule | unmeasured: 11 sent brought 0 visitors, but every email showed a broken redirect link (ACQ-379) |
 | 5 | Same group at least 7 days apart | group rules and the cap | not binding while limit 1 holds |
 
 ## One test

@@ -7,12 +7,13 @@ Prepared by the ESCG worker, 30 Nov 2026 (cse_014eaiSegxHdk2mmAwtCTgLN, ACQ-292)
 - What is new since: the holiday-visit guide, live since 28 Nov 2026 (200 on 30 Nov 2026), timely for the weeks after Thanksgiving.
 - Rule: P-OUT-FOLLOWUP, one follow-up per organization after 7+ days, only with something new. This is the only one for this organization. Gmail draft: make it in the 18 Nov thread on a Chicago day with room under the 2-a-day limit.
 - Gmail draft made 30 Nov 2026 in the 18 Nov thread (cse_014eaiSe7Ws8vgQmthUHLCKE, ACQ-301); ready for the operator.
+- Rewritten 1 Dec 2026 by the ESCG worker (ACQ-379, cse_014eaiSbjA9abjeV32bFu4CT) as a corrected first email: the 18 Nov email showed a google.com/url redirect as its link text and came from the second identity (ops/research/outreach-email-audit-2026-12-01.md). Send from the guide's own address, composed in Gmail's own window from this text; never a draft made through the Gmail connector (it rewrites every link).
 
 Subject: Re: Free tour checklist for North Shore families comparing senior living
 
 Hello North Shore Senior Center team,
 
-A short follow-up to my note of 18 November. After Thanksgiving, many adult children call because they noticed changes in a parent during the visit. I wrote a free, sourced first-week plan for Illinois families: what to write down, the yearly Medicare Wellness visit and its memory check, and the Illinois Senior HelpLine as the first call. It names no community and asks nothing of the family.
+A short follow-up to my note of 18 November, which reached you from another of my addresses and with a broken link; the guide's address is https://evanstonseniorcareguide.com/ . After Thanksgiving, many adult children call because they noticed changes in a parent during the visit. I wrote a free, sourced first-week plan for Illinois families: what to write down, the yearly Medicare Wellness visit and its memory check, and the Illinois Senior HelpLine as the first call. It names no community and asks nothing of the family.
 
 https://evanstonseniorcareguide.com/guides/noticed-changes-in-parent-holiday-visit/?ref=em-1130x
 
