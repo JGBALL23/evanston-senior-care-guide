@@ -10847,10 +10847,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-01T15:57Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup (payload: Search Console read 2026-11-25T20:35Z, already recorded)",
-  "picked": "none",
-  "why": "Worked: NEVER IDLE list rechecked, every daily quota used and the fire payload's Search Console read (25 Nov) already recorded; stopped: no-worthwhile-work; resume: sweep publish-ready 17:13Z"
+  "utc": "2026-12-01T17:32Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "picked": "ACQ-380 done, ACQ-381 done, ACQ-382 done, ACQ-383 done, ACQ-384 done, ACQ-385 done, ACQ-386 done, ACQ-387 done, ACQ-388 done, ACQ-389 done, ACQ-390 done, ACQ-391 dropped-verdict done",
+  "why": "Worked: 3 PRs (#133 outside links, #134 VA respite, #135 publish batch), 18 frontier answers, 2 posts, reply templates; stopped: no-worthwhile-work; resume: planner 18:10Z"
  },
  "last_verified_action": "ACQ-391 done 2026-12-01T17:31Z: Read 1 Dec 2026 in a phone browser: epl.org/community-organizations-directory/ and its housing category page both answer 'The page you requested no longer exis…",
  "last_stop": {
@@ -10932,7 +10932,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "Next: sweep angles publish-ready 17:13Z and asset-gaps 17:27Z, planner cooldown ends 18:10Z, backlog discovery 2 Dec 00:35Z, package cut 2 Dec 05:00Z. Email outreach is on hold: every connector-made Gmail draft has redirect links (ACQ-379); 9 ready email items need composing in Gmail's own window.",
+ "next_discovery": "Next: planner cooldown ends 18:10Z, sweep draft-review 20:57Z, channel-yield 2 Dec 00:13Z, package cut 2 Dec 05:00Z (it should carry #133, #134, #135 and offer the day's one new decision from L02a, L03a, I08a, F28a; FOR THE OPERATOR: I02a Updates-tab filter, I06a URL Inspection of nine silent guides; FOR THE SUPERVISOR: G1 drafts gate hosts). Email outreach still composed only in Gmail's own window (ACQ-379).",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -11671,29 +11671,117 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
-   "utc": "2026-12-01T17:32Z",
-   "since_utc": "2026-12-01T16:27Z",
-   "productive_min": 50,
-   "deliverables": [
-    "verification:PR #133 @ 186a009",
-    "email_draft:ops/proposals/northwestern-wellbeing-senior-adult-care.md",
-    "verification:PR #133 @ 27a591a",
-    "verification:PR #133 @ 27a591a",
-    "review_packet:ops/reviews/illinois-hire-family-member-caregiver.md",
-    "verification:PR #134 @ 56ce0b5",
-    "pr:PR #134",
-    "correction:drafts da0b1e8",
-    "verification:drafts da0b1e8",
-    "verification:drafts 9d91d05",
-    "publish_pr:PR #135",
-    "verdict:ACQ-391"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-01T15:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
+    "start_utc": "2026-12-01T16:27Z",
+    "end_utc": "2026-12-01T17:32Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: 3 PRs (#133 outside links, #134 VA respite, #135 publish batch), 18 frontier answers, 2 posts, reply templates; stopped: no-worthwhile-work; resume: planner 18:10Z",
+    "done": 12,
+    "changed": 30,
+    "tasks": "ACQ-380 done, ACQ-381 done, ACQ-382 done, ACQ-383 done, ACQ-384 done, ACQ-385 done, ACQ-386 done, ACQ-387 done, ACQ-388 done, ACQ-389 done, ACQ-390 done, ACQ-391 dropped-verdict done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-01T18:10Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 6.5,
+    "budget_used_hours_7d": 14.5,
+    "productive_min": 50,
+    "deliverables": [
+     "verification:PR #133 @ 186a009",
+     "email_draft:ops/proposals/northwestern-wellbeing-senior-adult-care.md",
+     "verification:PR #133 @ 27a591a",
+     "verification:PR #133 @ 27a591a",
+     "review_packet:ops/reviews/illinois-hire-family-member-caregiver.md",
+     "verification:PR #134 @ 56ce0b5",
+     "pr:PR #134",
+     "correction:drafts da0b1e8",
+     "verification:drafts da0b1e8",
+     "verification:drafts 9d91d05",
+     "publish_pr:PR #135",
+     "verdict:ACQ-391"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Frontier: I01 act (PR #133), I02 watch, I07 act (ACQ-383), L01 act, L02 watch, I03 act, I04 watch, I05 watch, I06 watch, I08 watch, L03 watch, L04 act, F22 act, F23 watch, F24 act, F25 drop, F26 act, F27 drop, F28 watch, F29 watch, F30 watch, F31 act (ACQ-391 drop); sweeps asset-gaps +0 (drafts gate behind main, G1) and publish-ready +0 then review, corrections and publish batch #135; fallback avenues channels (NSSC caregiver resource center, email text updated) and search (local-intent coverage: indexing, I06a); monitor not due (last 15:43Z); package window closed (next 2 Dec 05:00Z); planner cooling until 18:10Z",
+    "resume_when": "planner cooldown ends 18:10Z; draft-review sweep 20:57Z; package cut 2 Dec 05:00Z; or a merge of #133/#134/#135, a Search Console inspection result (I06a), or Joseph's answer on L02a/L03a/I08a/F28a",
+    "sweep_due_left": [],
+    "sessions_24h": 35,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 24,
+     "avenue_classes": [
+      "channels",
+      "frontier",
+      "search"
+     ],
+     "tasks_added": 3,
+     "concluded": {
+      "utc": "2026-12-01T17:32Z",
+      "run": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
+      "explorations": 24,
+      "avenue_classes": [
+       "channels",
+       "frontier",
+       "search"
+      ],
+      "tasks_added": 3,
+      "skipped": null,
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f31",
+      "frontier-f30",
+      "frontier-f29",
+      "frontier-f28",
+      "frontier-f27",
+      "frontier-f26",
+      "frontier-f25",
+      "frontier-f24",
+      "frontier-f23",
+      "frontier-f22",
+      "frontier-l04",
+      "frontier-l03",
+      "frontier-i08",
+      "frontier-i06",
+      "frontier-i05",
+      "frontier-i04",
+      "frontier-i03",
+      "frontier-l02",
+      "frontier-l01",
+      "frontier-i07",
+      "frontier-i02",
+      "frontier-i01"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbJXL2SKTbAnKtNpw4",
     "start_utc": "2026-12-01T15:57Z",
@@ -16309,95 +16397,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSepzj1UCJVbtZmLbox",
-    "start_utc": "2026-11-28T17:58Z",
-    "end_utc": "2026-11-28T18:03Z",
-    "launch": "completion of cse_014eaiSciSmPDNJW5sH6Zuua",
-    "outcome": "Worked: project discovery (lens intermediaries) found PJ07, Edgewater Village Chicago Housing page listing, prepared; stopped: no-worthwhile-work; resume: next lens or PJ07 draft after 29 Nov 06:00Z",
-    "done": 0,
-    "changed": 2,
-    "tasks": "none (discovery assignment PJ07 found and prepared)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-11-28T18:46Z",
-    "plan_due": false,
-    "saturated": [
-     "demand"
-    ],
-    "budget_used_hours_24h": 2.6,
-    "budget_used_hours_7d": 9.0,
-    "productive_min": 6,
-    "deliverables": [
-     "project:PJ07 found (lens intermediaries)",
-     "project:PJ07 execute"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Project discovery lens intermediaries: Highland Park Dementia Friendly page DROP, township senior directories DROP, Edgewater Village Chicago ACT -> PJ07, The Village Chicago WATCH (no resources page). Ready tasks: none. Plan: not due (demand saturated; cooldown to 18:46Z). Sweep: none due (publish-ready 18:46Z, asset-gaps 19:28Z; demand-questions and draft-review wait on Joseph). Frontier: none open. Projects: none due. Package: cut done today, next window 29 Nov 05:00Z. Monitor: not due (last 17:43Z). Step 8 outreach prep: PJ07 draft held, 28 Nov Chicago already has two drafts (cap). Fallback avenues replaced by the discovery assignment per addendum 28 Nov 16:30Z.",
-    "resume_when": "Next project-discovery lens (search-demand and others due) at once; planner and sweep angle publish-ready at 18:46Z; PJ07 Gmail draft at the first session after 2026-11-29T06:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 12,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-11-28T18:03Z",
-      "run": "cse_014eaiSepzj1UCJVbtZmLbox",
-      "covered_by": "project discovery",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "intermediaries",
-       "project": "PJ07"
-      }
-     ],
-     "lenses_due_left": [
-      "search-demand",
-      "local-intent",
-      "visitors",
-      "calendar",
-      "assets",
-      "benchmarks"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "next_work": [
-     "project discovery: lens search-demand, local-intent, visitors, calendar, assets, benchmarks",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-01T15:57Z",
-   "eligible_now": 0,
+   "written_utc": "2026-12-01T17:32Z",
+   "eligible_now": 1,
    "next_due": [
-    {
-     "utc": "2026-12-01T17:13Z",
-     "what": "sweep angle publish-ready"
-    },
-    {
-     "utc": "2026-12-01T17:27Z",
-     "what": "sweep angle asset-gaps"
-    },
     {
      "utc": "2026-12-01T18:10Z",
      "what": "planner cooldown ends"
@@ -16411,8 +16416,16 @@
      "what": "sweep angle channel-yield"
     },
     {
-     "utc": "2026-12-02T00:35Z",
-     "what": "backlog discovery"
+     "utc": "2026-12-02T03:43Z",
+     "what": "monitor"
+    },
+    {
+     "utc": "2026-12-02T05:00Z",
+     "what": "daily package cut"
+    },
+    {
+     "utc": "2026-12-02T05:03Z",
+     "what": "sweep angle asset-gaps"
     }
    ]
   },
@@ -18530,16 +18543,17 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after an empty conclusion discovery rests 12 hours, doubling to 96.",
    "last_conclusion": {
-    "utc": "2026-12-01T12:35Z",
-    "run": "cse_014eaiSbrHmXrZzuhwbxFuGu",
-    "explorations": 2,
+    "utc": "2026-12-01T17:32Z",
+    "run": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
+    "explorations": 24,
     "avenue_classes": [
-     "needs",
-     "quality"
+     "channels",
+     "frontier",
+     "search"
     ],
-    "tasks_added": 0,
-    "skipped": "Third avenue class has no fresh evidence: search has only the 25 Nov Search Console read, mined by six search explorations since 25 Nov (latest 12:30Z today), next Make read about 2 Dec; channels exp…",
-    "rest_hours": 12
+    "tasks_added": 3,
+    "skipped": null,
+    "rest_hours": 0
    }
   },
   "package": {
