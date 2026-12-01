@@ -9707,10 +9707,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-01T02:26Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-212 done, ACQ-336 done, ACQ-337 done, ACQ-338 done (reopened), ACQ-339 done, ACQ-340 done, ACQ-334 waiting_on_data, ACQ-341 ready (added)",
-  "why": "Worked: built and verified the parent tax-deduction guide on drafts (a703ba2, corrected 1331882, corrections verified); ACQ-334 waits on ilga.gov; stopped: no-worthwhile-work; resume: 04:13Z monitor, 05:00Z package cut"
+  "utc": "2026-12-01T02:42Z",
+  "event": "Make controller: completion of cse_014eaiSewpjkddgUCo3tu3hj",
+  "picked": "ACQ-334 done, ACQ-341 done, ACQ-342 done, ACQ-343 done, ACQ-344 done, ACQ-345 done (reopened), ACQ-346 done, ACQ-347 done, ACQ-243/238/349/118/350 waiting_on_data, ACQ-348 not before 11:00Z and needs ACQ-334 live",
+  "why": "Worked: built quote-checklist page on drafts (reader: publish-ready, additions verified), tax-page addition verified; ilga.gov tasks postponed (WebFetch 503). stopped: no-worthwhile-work; resume: 04:13Z monitor, 05:00Z package cut"
  },
  "last_verified_action": "ACQ-347 done 2026-12-01T02:40Z: Reader agent checked drafts be896c9: the ombudsman sentence now scopes 1-847-448-8696 (City of Evanston) and 1-888-401-8200 ('All except Evanston') to Area 13 …",
  "last_stop": {
@@ -9792,7 +9792,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "Next: monitor 04:13Z; the package cut from 05:00Z should include PR #121 (assessment name, next step, sibling line; clean). From 06:00Z, Chicago 1 Dec: ACQ-329 memory care build, ACQ-331 with the S14 meta description, and from 06:45Z ACQ-334 quote printable and ACQ-118 if ilga.gov reads. Waiting on Joseph: ACQ-212 (PR #104), channel-yield.",
+ "next_discovery": "Next: 04:13Z monitor; 05:00Z package cut (assisted-living-quote-checklist-illinois is publish-ready with corrections verified at drafts be896c9, so it can be ported into the batch); 06:45Z ilga.gov recheck for ACQ-243/238/349/118/350. ACQ-348 waits for the checklist to be live on main.",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -10475,29 +10475,74 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbicAg83RR2t6AVdhd",
-   "utc": "2026-12-01T02:41Z",
-   "since_utc": "2026-12-01T02:27Z",
-   "productive_min": 8,
-   "deliverables": [
-    "correction:drafts 1dab5fb",
-    "verification:ops/reviews/assisted-living-tax-deduction-parent.md",
-    "review_packet:ops/reviews/assisted-living-quote-checklist-illinois.md",
-    "checklist:drafts 02fcc6e",
-    "correction:drafts f0683a5",
-    "verification:ops/reviews/assisted-living-quote-checklist-illinois.md",
-    "correction:drafts be896c9",
-    "verification:ops/reviews/assisted-living-quote-checklist-illinois.md"
-   ],
-   "current": {
-    "what": "ACQ-243",
-    "since_utc": "2026-12-01T02:41Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-11-30T16:13Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbicAg83RR2t6AVdhd",
+    "start_utc": "2026-12-01T02:27Z",
+    "end_utc": "2026-12-01T02:42Z",
+    "launch": "completion of cse_014eaiSewpjkddgUCo3tu3hj",
+    "outcome": "Worked: built quote-checklist page on drafts (reader: publish-ready, additions verified), tax-page addition verified; ilga.gov tasks postponed (WebFetch 503). stopped: no-worthwhile-work; resume: 04:13Z monitor, 05:00Z package cut",
+    "done": 7,
+    "changed": 12,
+    "tasks": "ACQ-334 done, ACQ-341 done, ACQ-342 done, ACQ-343 done, ACQ-344 done, ACQ-345 done (reopened), ACQ-346 done, ACQ-347 done, ACQ-243/238/349/118/350 waiting_on_data, ACQ-348 not before 11:00Z and needs ACQ-334 live",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-01T04:13Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.2,
+    "budget_used_hours_7d": 16.9,
+    "productive_min": 8,
+    "deliverables": [
+     "correction:drafts 1dab5fb",
+     "verification:ops/reviews/assisted-living-tax-deduction-parent.md",
+     "review_packet:ops/reviews/assisted-living-quote-checklist-illinois.md",
+     "checklist:drafts 02fcc6e",
+     "correction:drafts f0683a5",
+     "verification:ops/reviews/assisted-living-quote-checklist-illinois.md",
+     "correction:drafts be896c9",
+     "verification:ops/reviews/assisted-living-quote-checklist-illinois.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready tasks all worked; ilga.gov-dependent tasks (ACQ-243 Life Plan guide, ACQ-238 audit, ACQ-349, ACQ-118, ACQ-350) blocked by WebFetch 503 on every ilga.gov address incl. the supervisor's route, recheck 06:45Z; ACQ-348 waits for the checklist on main; plan not due; no sweep angle due (next publish-ready 05:42Z, asset-gaps 05:56Z); backlog fallback resting until 12:42Z after 00:42Z exhaustion; frontier list answered (none due); no project step or discovery lens due; package cut window opens 05:00Z",
+    "resume_when": "04:13Z monitor; 05:00Z daily package cut (checklist page qualifies for the batch); 06:45Z ilga.gov recheck",
+    "sweep_due_left": [],
+    "sessions_24h": 28,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "ready tasks: ACQ-348"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSewpjkddgUCo3tu3hj",
     "start_utc": "2026-12-01T02:12Z",
@@ -15201,69 +15246,10 @@
      "tasks_added": 0,
      "concluded": null
     }
-   },
-   {
-    "run": "cse_014eaiSaeYoez1bK3E9MFwz4",
-    "start_utc": "2026-11-25T01:02Z",
-    "end_utc": "2026-11-25T01:17Z",
-    "launch": "completion of cse_014eaiSarrUfj6PScmQNGxys",
-    "outcome": "Worked: 4 corrections verified, publish batch PR #90 (7 guides), 3 live audits (1 with corrections in #89); stopped: no-worthwhile-work; resume: monitor and sweeps from 06:26Z, or a merge of #90/#89",
-    "done": 8,
-    "changed": 13,
-    "tasks": "ACQ-064 done, ACQ-065 done, ACQ-066 done, ACQ-067 done, ACQ-073 done, ACQ-074 done, ACQ-075 done, ACQ-077 done, ACQ-076 waiting_on_data",
-    "next": "no",
-    "wake_minutes": 279,
-    "next_due_utc": "2026-11-25T06:26Z",
-    "plan_due": false,
-    "saturated": [
-     "publish",
-     "conversion"
-    ],
-    "budget_used_hours_24h": 1.2,
-    "budget_used_hours_7d": 1.8,
-    "productive_min": 20,
-    "deliverables": [
-     "verification:ops/reviews/illinois-nursing-home-responsible-party.md (drafts 2c46e74)",
-     "verification:ops/reviews/illinois-assisted-living-involuntary-move-out.md (drafts babc23c)",
-     "verification:ops/reviews/medicare-fast-appeal-hospital-rehab-discharge.md (drafts 2dfe3dc)",
-     "verification:ops/reviews/va-home-based-primary-care-and-aide.md (drafts 38ba709)",
-     "publish_pr:PR #90",
-     "audit:ops/reviews/live/illinois-medicaid-long-term-care.md; PR #89 commit d396ad4",
-     "audit:ops/reviews/live/va-aid-and-attendance-benefit.md",
-     "audit:ops/reviews/live/illinois-community-care-program.md"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Ready verifications ACQ-064..067 all done. Plan: publish lane planned (+1, worked: PR #90); publish now saturated (3 open PRs, waiting on Joseph); conversion saturated; build, demand, search, technical, distribution, partnerships cooling until 06:26-06:40Z. Sweeps: none due (publish-ready waits on Joseph; demand-questions, asset-gaps, draft-review 06:34-06:37Z; live-accuracy 12:50Z). Fallback: quality (medicaid-ltc and va-pension audits +2, ccp audit +1, cost-guide audit +0 blocked by unreachable ilga.gov), needs (tax deduction: irs.gov not an allowed host; bed hold: already in resident-rights guide; +0), search (production crawl clean; +0). Event waits: ACQ-017 PR #85 still open; ACQ-007 w…",
-    "resume_when": "monitor and planner cooldown at 2026-11-25T06:26Z; sweeps demand-questions, asset-gaps, draft-review from 06:34Z; or Joseph merging #90 or #89, or answering the personal-needs-allowance gate question",
-    "sweep_due_left": [],
-    "sessions_24h": 4,
-    "handoff": null,
-    "backlog_discovery": {
-     "explorations": 5,
-     "avenue_classes": [
-      "needs",
-      "quality",
-      "search"
-     ],
-     "tasks_added": 3,
-     "concluded": {
-      "utc": "2026-11-25T01:17Z",
-      "run": "cse_014eaiSaeYoez1bK3E9MFwz4",
-      "explorations": 5,
-      "avenue_classes": [
-       "needs",
-       "quality",
-       "search"
-      ],
-      "tasks_added": 3,
-      "skipped": null,
-      "rest_hours": 12
-     }
-    }
    }
   ],
   "next": {
-   "written_utc": "2026-12-01T02:26Z",
+   "written_utc": "2026-12-01T02:42Z",
    "eligible_now": 1,
    "next_due": [
     {
