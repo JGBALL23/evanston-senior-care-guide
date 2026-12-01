@@ -10916,10 +10916,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-01T17:43Z",
-  "event": "Make controller: completion of cse_014eaiSdo9a9aAZ9LgFyzQoY",
-  "picked": "ACQ-392 done (PR #137); ACQ-393 waiting_on_data until 2026-12-02T06:00Z",
-  "why": "Worked: share-card fix PR #136 and per-guide share cards PR #137 (ACQ-392); build planned +1 (ACQ-393, 2 Dec)"
+  "utc": "2026-12-01T18:05Z",
+  "event": "Make controller: completion of cse_014eaiSfCPqTWuMQu7bVC3ZD",
+  "picked": "ACQ-394 added (waiting_on_data, 4 Jan 2027)",
+  "why": "Worked: 11 LEARN questions answered (L05-L13, L16, L17, L19, L21; 4 act, 3 watch, 6 drop), PR #138 site name on guide pages, ACQ-394 reminder rollover, P-LF-1215-AS post text. stopped: no-worthwhile-work; resume: 20:57Z sweep"
  },
  "last_verified_action": "ACQ-392 done 2026-12-01T17:41Z: Opened review PR #137 (branch claude/per-guide-share-cards-20261201, 119b5e8 from main): tools/make_share_cards.mjs draws share-cards/<slug>.jpg (1200x630, ~65…",
  "last_stop": {
@@ -11001,7 +11001,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "Next: sweep draft-review and publish lane 20:57Z, channel-yield 2 Dec 00:13Z, package cut 2 Dec 05:00Z (should now also carry #136 share-card meta and #137 per-guide share cards with #133-#135), ACQ-393 move-in timeline guide from 2 Dec 06:00Z (review PR against main, cites ilga.gov). FOR THE OPERATOR: I02a, I06a; email outreach only from Gmail compose (ACQ-379).",
+ "next_discovery": "Next: sweep draft-review 20:57Z, channel-yield 2 Dec 00:13Z, package cut 2 Dec 05:00Z (adds #138 guide site name to #133-#137), ACQ-393 move-in guide from 06:00Z, ACQ-377 from 15:45Z. Six L questions open (L14, L15, L18, L20, L22, L23). Waiting on Joseph (next cut): L17a correction address, L02a reply time, I08a number. FOR THE OPERATOR: P-LF-1215-AS ready for 15 Dec.",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -11748,18 +11748,81 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSaav2uWGhY6KsYcgRo",
-   "utc": "2026-12-01T18:05Z",
-   "since_utc": "2026-12-01T17:44Z",
-   "productive_min": 8,
-   "deliverables": [
-    "project:PJ03 execute"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-01T15:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSaav2uWGhY6KsYcgRo",
+    "start_utc": "2026-12-01T17:44Z",
+    "end_utc": "2026-12-01T18:05Z",
+    "launch": "completion of cse_014eaiSfCPqTWuMQu7bVC3ZD",
+    "outcome": "Worked: 11 LEARN questions answered (L05-L13, L16, L17, L19, L21; 4 act, 3 watch, 6 drop), PR #138 site name on guide pages, ACQ-394 reminder rollover, P-LF-1215-AS post text. stopped: no-worthwhile-work; resume: 20:57Z sweep",
+    "done": 0,
+    "changed": 14,
+    "tasks": "ACQ-394 added (waiting_on_data, 4 Jan 2027)",
+    "next": "no",
+    "wake_minutes": 142,
+    "next_due_utc": "2026-12-01T20:57Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 6.8,
+    "budget_used_hours_7d": 14.9,
+    "productive_min": 8,
+    "deliverables": [
+     "project:PJ03 execute"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "build lane: planned 17:42Z by the previous session, new-page cap for 1 Dec used, recorded +0; publish cooling to 20:57Z; demand cooling to 2 Dec 09:45Z; search cooling to 3 Dec; frontier: 13 L questions answered this session, six open left for later sessions, frontier.due false; fallback not due (four avenue classes recorded 17:29-17:37Z by the previous session); INSPECT rota all done 1 Dec, new row 'calendar reminder' inspected; live-page slots for 1 Dec used (3); fix PRs 4 of 6 with #138; usage 6.4 of 8 worker hours in 24 (owner wants the plan to last the week)",
+    "resume_when": "2026-12-01T20:57Z sweep draft-review and publish lane; 2 Dec 05:00Z package cut; or the usage reserve with room for the open L questions",
+    "sweep_due_left": [],
+    "sessions_24h": 36,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 13,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 1,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-l19",
+      "frontier-l21",
+      "frontier-l17",
+      "frontier-l16",
+      "frontier-l13",
+      "frontier-l11",
+      "frontier-l12",
+      "frontier-l10",
+      "frontier-l09",
+      "frontier-l08",
+      "frontier-l07",
+      "frontier-l06",
+      "frontier-l05"
+     ],
+     "open_left": 6
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "next_work": [],
+    "discovery_room": false
+   },
    {
     "run": "cse_014eaiSfCPqTWuMQu7bVC3ZD",
     "start_utc": "2026-12-01T17:33Z",
@@ -16401,84 +16464,16 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeHRfvS7seeirHN4eT",
-    "start_utc": "2026-11-28T18:05Z",
-    "end_utc": "2026-11-28T18:07Z",
-    "launch": "completion of cse_014eaiSbLGzqqhWfy7gHtQH7",
-    "outcome": "Worked: project discovery local-intent recorded, no project qualifies (4 candidates: respite, supportive living, local cost, nursing-home Medicaid); stopped: no-worthwhile-work; resume: next lens (visitors) or 18:46Z sweep",
-    "done": 0,
-    "changed": 1,
-    "tasks": "-",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-11-28T18:46Z",
-    "plan_due": false,
-    "saturated": [
-     "demand"
-    ],
-    "budget_used_hours_24h": 2.6,
-    "budget_used_hours_7d": 9.0,
-    "productive_min": 2,
-    "deliverables": [
-     "discovery:local-intent no project"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready: none; projects: none due (PJ01-PJ07 waiting on merge/measure or 29 Nov steps); frontier: none open; plan: not due (cooling to 18:46Z, demand saturated); sweep: none due (publish-ready 18:46Z, asset-gaps 19:28Z, search-presence 29 Nov 00:50Z; demand-questions and draft-review wait on Joseph); package: cut today, next 29 Nov 05:00Z; monitor: done 17:43Z; project discovery: local-intent done (no project), one assignment per session; live supportive-living sentence re-checked against HFS cook.html: holds",
-    "resume_when": "next project-discovery lens (visitors) in a new session, planner cooldown and publish-ready sweep at 18:46Z, or the next Make Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 14,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-11-28T18:07Z",
-      "run": "cse_014eaiSeHRfvS7seeirHN4eT",
-      "covered_by": "project discovery",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "local-intent",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "visitors",
-      "calendar",
-      "assets",
-      "benchmarks"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "project discovery: lens visitors, calendar, assets, benchmarks",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-01T17:43Z",
-   "eligible_now": 2,
+   "written_utc": "2026-12-01T18:05Z",
+   "eligible_now": 0,
    "next_due": [
+    {
+     "utc": "2026-12-01T20:57Z",
+     "what": "planner cooldown ends"
+    },
     {
      "utc": "2026-12-01T20:57Z",
      "what": "sweep angle draft-review"
@@ -16488,20 +16483,16 @@
      "what": "sweep angle channel-yield"
     },
     {
+     "utc": "2026-12-02T01:28Z",
+     "what": "usage reserve has room for discovery again"
+    },
+    {
      "utc": "2026-12-02T03:43Z",
      "what": "monitor"
     },
     {
      "utc": "2026-12-02T05:00Z",
      "what": "daily package cut"
-    },
-    {
-     "utc": "2026-12-02T05:03Z",
-     "what": "sweep angle asset-gaps"
-    },
-    {
-     "utc": "2026-12-02T05:03Z",
-     "what": "sweep angle publish-ready"
     }
    ]
   },
@@ -16606,9 +16597,9 @@
      132
     ],
     "owner_open": 3,
-    "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-01T17:42Z",
-    "last_plan_result": "Planned build on 1 Dec 2026 from fresh evidence: Google autocomplete read 1 Dec for 10 stems (move-in timeline, reverse mortgage, telling a parent with dementia about a move, what to bring, memory care Evanston, assisted living near Evanston, waiting list, respite stay, trial stay, selling the hous…",
+    "cooldown_until_utc": "2026-12-02T06:05Z",
+    "last_planned_utc": "2026-12-01T18:05Z",
+    "last_plan_result": "Not re-scanned: the previous session planned build at 17:42Z from Google suggestions read 1 Dec (+1, ACQ-393 move-in timeline, held to 2 Dec 06:00Z); ACQ-377 (couple with different care needs) waits for its DEMAND line's 30 hours (2 Dec 15:45Z). The 1 Dec new-page cap (4) is used, so a new candidat…",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count."
    },
    {
@@ -16898,6 +16889,7 @@
    }
   ],
   "log": [
+   "2026-12-01T18:05Z build +0: Not re-scanned: the previous session planned build at 17:42Z from Google suggestions read 1 Dec (+1, ACQ-393 move-in timeline, held to 2 Dec 06:00Z); ACQ-377 (…",
    "2026-12-01T17:42Z build +1: Planned build on 1 Dec 2026 from fresh evidence: Google autocomplete read 1 Dec for 10 stems (move-in timeline, reverse mortgage, telling a parent with dementi…",
    "2026-12-01T09:45Z demand +0: Second demand pass 1 Dec 2026: DEMAND.md Open on drafts now holds 3 topics (rate increase after reassessment, paid family caregiver, couples moving together ad…",
    "2026-12-01T09:45Z search +0: Search lane planned 1 Dec 2026. Read: a crawl of all 58 URLs in the live sitemap today (every page 200, self-canonical, one JSON-LD block, titles 69-99 and des…",
@@ -16936,8 +16928,7 @@
    "2026-11-27T19:14Z publish +0: Batch #90 holds all 11 verified worker pages; no new packet with publish-ready verdict since the 07:06Z pass; nothing qualifies.",
    "2026-11-27T19:14Z build +1: Read Search Console 25 Nov read (home-help coverage queries), DEMAND.md Open/Done, slugs on main and drafts, CareScout 2025 Illinois tables, public caregiver Q…",
    "2026-11-27T07:06Z distribution +0: F05 answered: operator writes its own posts; cap frees 29 Nov 15:08Z; no pending facebook_post action for step 8b; D1 set to watch. Nothing passes.",
-   "2026-11-27T07:06Z conversion +0: Tour-path beacons now readable (F03): 0 assessment starts, 0 tour-form views in the last 24 h; conversion changes wait until 30 genuine visitors reach a step (…",
-   "2026-11-27T07:06Z publish +0: Batch #90 now holds all 11 verified worker pages (holiday guide added eea57b7); package #91 re-cut 27 Nov; #93 verified for the 28 Nov package. Nothing else qu…"
+   "2026-11-27T07:06Z conversion +0: Tour-path beacons now readable (F03): 0 assessment starts, 0 tour-form views in the last 24 h; conversion changes wait until 30 genuine visitors reach a step (…"
   ],
   "budget_hours_per_day": 8,
   "budget_hours_per_week": 0,
