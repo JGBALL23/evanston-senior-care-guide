@@ -43,6 +43,7 @@ Writes: _dist/guides/*.html, _dist/guides/index.html, _dist/sitemap.xml
 """
 
 import io, os, re, datetime
+from urllib.parse import quote
 
 SITE = "https://evanstonseniorcareguide.com"
 OUT = "_dist/guides"
@@ -10022,7 +10023,7 @@ HEAD = """<!DOCTYPE html>
         <span class="nav__toggle-bars" aria-hidden="true"><span></span><span></span><span></span></span>
         Menu
       </button>
-      <a class="nav__cta" href="/#assessment"><span class="nav__cta-long">Start assessment</span><span class="nav__cta-short">Start</span></a>
+      <a class="nav__cta" href="/#assessment"><span class="nav__cta-long">Which care fits?</span><span class="nav__cta-short">6 questions</span></a>
     </div>
   </div>
   <div class="nav__menu" id="navMenu" hidden>
@@ -10518,12 +10519,28 @@ def bridge_block(g):
         raise SystemExit(BRIDGE_MISSING % g["slug"])
     return ('<aside class="bridge">\n'
             '<p class="bridge__p">%s</p>\n'
-            '<p class="bridge__go"><a href="/#assessment">Try the free '
-            'six-question assessment</a> &mdash; about two minutes, no name, '
+            '<p class="bridge__go"><a href="/#assessment">Which care fits? '
+            '6 questions</a> &mdash; about two minutes, no name, '
             'no email and no phone number, and your answers never leave your '
             'device. It is educational guidance, not a diagnosis.</p>\n'
             '</aside>' % text)
 
+
+# Guides that get a named next step under the short answer, with the ref
+# tag the assessment's start beacon then carries (ACQ-333; note S16).
+ANSWER_NEXT = {
+    "does-medicare-pay-for-senior-care": "g-medicare",
+    "noticed-changes-in-parent-holiday-visit": "g-holiday",
+}
+# The five guides with the most arrivals (Search Console pages of the
+# 25 Nov 2026 read; the holiday guide is where two Facebook posts land).
+SHARE_GUIDES = (
+    "does-medicare-pay-for-senior-care",
+    "noticed-changes-in-parent-holiday-visit",
+    "va-caregiver-support-program",
+    "illinois-medicaid-estate-recovery",
+    "medicare-home-health-care",
+)
 
 def build_guide(g):
     canon = "%s/guides/%s/" % (SITE, g["slug"])
@@ -10539,6 +10556,32 @@ def build_guide(g):
     # renders exactly as before.
     if g.get("after_answer"):
         parts.append(g["after_answer"] + "\n")
+    # 1 Dec 2026 (ESCG worker ACQ-333, strategy notes S07, S13, S16, S20):
+    # a named next step straight under the short answer on the two guides
+    # most Facebook posts land on, and a way to pass the page to a brother
+    # or sister on the five guides with the most arrivals. Plain links: the
+    # site collects, stores and sends nothing. The ref tag only names where
+    # the click came from, as every other ref tag on the site does.
+    tag = ANSWER_NEXT.get(g["slug"])
+    extra = []
+    if tag:
+        extra.append('<p class="bridge__go">Not sure which kind of care fits? '
+                     '<a href="/?ref=%s#assessment">Which care fits? 6 '
+                     'questions</a> &mdash; about two minutes, no email.</p>'
+                     % tag)
+    if g["slug"] in SHARE_GUIDES:
+        url = "%s/guides/%s/?ref=sib" % (SITE, g["slug"])
+        msg = ("I found this and thought it would help us talk it over: "
+               "%s %s" % (strip_tags(g["h1"]), url))
+        subj = quote("For us to read: " + strip_tags(g["h1"]), safe="")
+        body = quote(msg, safe="")
+        extra.append('<p class="bridge__go">Deciding with a brother or sister? '
+                     'Send them this page by <a href="mailto:?subject=%s&amp;'
+                     'body=%s">email</a> or <a href="sms:?&amp;body=%s">text '
+                     'message</a>. It opens your own app; this site sees '
+                     'nothing.</p>' % (subj, body, body))
+    if extra:
+        parts.append('<aside class="bridge bridge--answer">\n%s\n</aside>\n' % "\n".join(extra))
     lead = DIAGRAMS.get((g["slug"], None))
     if lead:
         parts.append(lead + "\n")
