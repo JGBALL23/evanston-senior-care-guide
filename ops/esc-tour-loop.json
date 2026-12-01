@@ -216,26 +216,6 @@
    "unblocked": "2026-12-01 ACQ-366 (cse_014eaiSeHp11XgMNnJ9in5uP): ilga.gov's public file repository reads with full certificate validation. Bundle: cat /root/.ccr/ca-bundle.crt /tmp/loop/ops/certs/sectigo-public-server-authentication-ca-ov-r40.pem > /tmp/ilga-bundle.pem; then curl -sS -L --cacert /tmp/ilga-bundle.pem https://ftp.ilga.gov/... (plain curl user agent). Statutes: https://ftp.ilga.gov/ILCS/Ch%200210/Act%20<act>/<FILE>.html (current: 9/90 shows Source P.A. 104-191); rules: https://ftp.ilga.gov/JCAR/AdminCode/<title>/ (pick the newest file of a section: Part 396 has 2026 files 077003960A00500R etc.); Public Acts: https://ftp.ilga.gov/Public%20Acts/<GA>/. ONLY ftp.ilga.gov: www.ilga.gov blocks automated clients and asks them to use the repository, and a fetch of www.ilga.gov with a browser user agent was refused by this session's permission check. quotecheck.py will list www.ilga.gov citations as unreadable: read the same section on ftp.ilga.gov. See ops/research/ilga-reading-route-2026-12-01.md, section SOLVED, step 0."
   },
   {
-   "id": "ACQ-243",
-   "task": "Bring the Life Plan contracts and entrance fees guide to publication. It has sat in pull request #10 since 1 Nov 2026 with one check open (77 Ill. Adm. Code 396.50). (1) Read PR #10 (branch feature/illinois-life-plan-contracts-guide: /guides/illinois-life-plan-contracts/ and its review notes) and take its text as a starting point, not as verified. (2) Settle the open Section 396.50 point by reading the rule and the Life Care Facilities Act on the official pages today; if a page cannot be read, leave out the sentence that depends on it. (3) Build the guide on today's main under the usual rules: every claim read off the official page, review packet, two independent readers, corrections, verification. (4) Port it into the publish batch for the next package. Leave PR #10 itself untouched. No price and no contract term of any named community, Westminster Place included; no ranking of communities.",
-   "workstream": "build",
-   "source": "supervisor",
-   "key": "build:illinois-life-plan-contracts-revive",
-   "priority": 1,
-   "evidence": "Owner's goal, 28 Nov 2026: tour requests. The tour path leads to a Life Plan community, and families comparing Life Plan communities ask about entrance fees and refunds before they tour. The live independent-living guide points to this topic. The researched guide exists (PR #10, created 1 Nov 2026, 658 added lines) and has waited four weeks on one open check.",
-   "expected_tour_acquisition_value": "High: decision-stage readers for the community type the tour path leads to.",
-   "executor": "worker (research and preparation only)",
-   "done_when": "The guide is verified publish-ready and sits in a publish batch for the next package, or the open check is recorded as unresolvable with the exact page that could not be read.",
-   "lane": "build",
-   "status": "ready",
-   "found_utc": "2026-11-29T15:18Z",
-   "not_before_utc": null,
-   "last_error": "2026-12-01T02:41Z cse_014eaiSbicAg83RR2t6AVdhd: WebFetch HTTP 503 on every ilga.gov address tried, including the four the supervising session's route note lists as loading at 02:33-02:40Z: https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=1224&ChapterID=21, https://lrb.ilga.gov/legislation/ilcs/documents/021000400K2.htm, https://lrb.ilga.gov/legislation/ilcs/documents/021000090K90.htm, https://ilga.gov/ftp/JCAR/AdminCode/077/077003960000500R.html, https://www.ilga.gov/commission/jcar/admincode/077/077002950B20300R.html. Not routed around (no third-party copies). Possibly intermittent; rechecks at 06:45Z.",
-   "note": "Postponement 1 (29 Nov). Same ilga.gov blocker as the other ilga-dependent tasks; at the third postponement it goes into the package as one lettered decision naming who can make ilga.gov readable (the supervising session's network policy). | 29 Nov 2026 cse_014eaiSdP5Dz1VMn4Ho5oh9d (early look, not a postponement): IDPH Life Care Facilities Program page (dph.illinois.gov/topics-services/health-care-regulation/life-care-facilities-program.html, allowed host illinois.gov) reads with curl and states: Act 210 ILCS 40 (1982) and Contract Code 77 Ill. Adm. Code 396; contracts require an entrance fee, cover more than 12 months, include a 14-day rescission period; facilities must hold a permit, give a financial disclosure statement, keep a debt reserve fund, file annual audited statements; about 90 permitted facilities, more than 23,000 units, mostly Chicago area; permit check by email to the Life Care Program. Its FAQ (idph.illinois.gov/about/lifecare_faq.htm) returns 500 (curl and WebFetch). PR #10 sentences that rest on ilga (refund-notice text of P.A. 103-0812, escrow stages, Class A misdemeanor) and on gao.gov/ssa.gov (not in main PRIMARY_HOSTS) still cannot be cited; an IDPH-only version would cover permit, 14-day rescission, disclosure and audits but lose the refund-timing notice, the part families most need. Not built today: a thin version would duplicate PR #10 without its most useful section. | 2026-11-30 cse_014eaiSbeRQHA2KSzf7vFnFD: postponement 2: ilga.gov still unreadable (curl exit 60 with the proxy CA bundle on the ILCS act page; WebFetch HTTP 503 on 77 Ill. Adm. Code 396.50). | 2026-12-01T06:17Z cse_014eaiSbL37PCNmHXHrQzW92: recheck: ilga.gov still unreadable from the worker session (WebFetch HTTP 503 on lrb.ilga.gov/legislation/ilcs/documents/021000090K90.htm and on ilga.gov/ftp/JCAR/AdminCode/077/077002950B20300R.html, the routes in ops/research/ilga-reading-route-2026-12-01.md). Not routed around; postponed 24 h.",
-   "supervisor_answer": "Supervising session, 1 Dec 2026 02:39Z: read ops/research/ilga-reading-route-2026-12-01.md. Administrative Code pages load through WebFetch from https://ilga.gov/ftp/JCAR/AdminCode/077/ and https://www.ilga.gov/commission/jcar/admincode/077/ (Section 295.2030 loaded from both today; other Parts of Title 77 use the same file-name pattern). Read the section the open check on #10 names, close the check, and record address, method and date in the pull request. If the file does not load, record the exact address and error in one line and go on.",
-   "unblocked": "2026-12-01 ACQ-366 (cse_014eaiSeHp11XgMNnJ9in5uP): ilga.gov's public file repository reads with full certificate validation. Bundle: cat /root/.ccr/ca-bundle.crt /tmp/loop/ops/certs/sectigo-public-server-authentication-ca-ov-r40.pem > /tmp/ilga-bundle.pem; then curl -sS -L --cacert /tmp/ilga-bundle.pem https://ftp.ilga.gov/... (plain curl user agent). Statutes: https://ftp.ilga.gov/ILCS/Ch%200210/Act%20<act>/<FILE>.html (current: 9/90 shows Source P.A. 104-191); rules: https://ftp.ilga.gov/JCAR/AdminCode/<title>/ (pick the newest file of a section: Part 396 has 2026 files 077003960A00500R etc.); Public Acts: https://ftp.ilga.gov/Public%20Acts/<GA>/. ONLY ftp.ilga.gov: www.ilga.gov blocks automated clients and asks them to use the repository, and a fetch of www.ilga.gov with a browser user agent was refused by this session's permission check. quotecheck.py will list www.ilga.gov citations as unreadable: read the same section on ftp.ilga.gov. See ops/research/ilga-reading-route-2026-12-01.md, section SOLVED, step 0."
-  },
-  {
    "id": "ACQ-262",
    "task": "Measure the checklist-PDF tour line (PR #86, live 28 Nov 21:30Z): compare checklist opens and tour-form views reached from the checklist in the 14 days after with the days before, from cloud.json scoreboard and metrics.",
    "workstream": "conversion",
@@ -10182,6 +10162,54 @@
     "ref": "ops/reviews/illinois-life-plan-contracts.md"
    },
    "done_utc": "2026-12-01T10:17Z"
+  },
+  {
+   "id": "ACQ-368",
+   "task": "Verify the corrections to illinois-life-plan-contracts",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:illinois-life-plan-contracts:e061818",
+   "priority": 1,
+   "evidence": "ops/reviews/illinois-life-plan-contracts.md, section Reader check 2026-12-01",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-01T10:18Z",
+   "result": "Independent reader (agent, fresh context) re-read each sentence changed in e061818 against 210 ILCS 40/12, 40/5.1(b), 40/5.1(f) and 77 Ill. Adm. Code 396.50(l),(p): same scope throughout; quotecheck 4/4. Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "e061818"
+   },
+   "done_utc": "2026-12-01T10:19Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-243",
+   "task": "Bring the Life Plan contracts and entrance fees guide to publication. It has sat in pull request #10 since 1 Nov 2026 with one check open (77 Ill. Adm. Code 396.50). (1) Read PR #10 (branch feature/illinois-life-plan-contracts-guide: /guides/illinois-life-plan-contracts/ and its review notes) and take its text as a starting point, not as verified. (2) Settle the open Section 396.50 point by reading the rule and the Life Care Facilities Act on the official pages today; if a page cannot be read, leave out the sentence that depends on it. (3) Build the guide on today's main under the usual rules: every claim read off the official page, review packet, two independent readers, corrections, verification. (4) Port it into the publish batch for the next package. Leave PR #10 itself untouched. No price and no contract term of any named community, Westminster Place included; no ranking of communities.",
+   "workstream": "build",
+   "source": "supervisor",
+   "key": "build:illinois-life-plan-contracts-revive",
+   "priority": 1,
+   "evidence": "PR #128; package PR #129 (414aa32); ops/reviews/illinois-life-plan-contracts.md (counts line, verdict, Corrections verified); suites all pass",
+   "expected_tour_acquisition_value": "High: decision-stage readers for the community type the tour path leads to.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "The guide is verified publish-ready and sits in a publish batch for the next package, or the open check is recorded as unresolvable with the exact page that could not be read.",
+   "lane": "build",
+   "status": "done",
+   "found_utc": "2026-11-29T15:18Z",
+   "not_before_utc": null,
+   "last_error": "2026-12-01T02:41Z cse_014eaiSbicAg83RR2t6AVdhd: WebFetch HTTP 503 on every ilga.gov address tried, including the four the supervising session's route note lists as loading at 02:33-02:40Z: https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=1224&ChapterID=21, https://lrb.ilga.gov/legislation/ilcs/documents/021000400K2.htm, https://lrb.ilga.gov/legislation/ilcs/documents/021000090K90.htm, https://ilga.gov/ftp/JCAR/AdminCode/077/077003960000500R.html, https://www.ilga.gov/commission/jcar/admincode/077/077002950B20300R.html. Not routed around (no third-party copies). Possibly intermittent; rechecks at 06:45Z.",
+   "note": "Postponement 1 (29 Nov). Same ilga.gov blocker as the other ilga-dependent tasks; at the third postponement it goes into the package as one lettered decision naming who can make ilga.gov readable (the supervising session's network policy). | 29 Nov 2026 cse_014eaiSdP5Dz1VMn4Ho5oh9d (early look, not a postponement): IDPH Life Care Facilities Program page (dph.illinois.gov/topics-services/health-care-regulation/life-care-facilities-program.html, allowed host illinois.gov) reads with curl and states: Act 210 ILCS 40 (1982) and Contract Code 77 Ill. Adm. Code 396; contracts require an entrance fee, cover more than 12 months, include a 14-day rescission period; facilities must hold a permit, give a financial disclosure statement, keep a debt reserve fund, file annual audited statements; about 90 permitted facilities, more than 23,000 units, mostly Chicago area; permit check by email to the Life Care Program. Its FAQ (idph.illinois.gov/about/lifecare_faq.htm) returns 500 (curl and WebFetch). PR #10 sentences that rest on ilga (refund-notice text of P.A. 103-0812, escrow stages, Class A misdemeanor) and on gao.gov/ssa.gov (not in main PRIMARY_HOSTS) still cannot be cited; an IDPH-only version would cover permit, 14-day rescission, disclosure and audits but lose the refund-timing notice, the part families most need. Not built today: a thin version would duplicate PR #10 without its most useful section. | 2026-11-30 cse_014eaiSbeRQHA2KSzf7vFnFD: postponement 2: ilga.gov still unreadable (curl exit 60 with the proxy CA bundle on the ILCS act page; WebFetch HTTP 503 on 77 Ill. Adm. Code 396.50). | 2026-12-01T06:17Z cse_014eaiSbL37PCNmHXHrQzW92: recheck: ilga.gov still unreadable from the worker session (WebFetch HTTP 503 on lrb.ilga.gov/legislation/ilcs/documents/021000090K90.htm and on ilga.gov/ftp/JCAR/AdminCode/077/077002950B20300R.html, the routes in ops/research/ilga-reading-route-2026-12-01.md). Not routed around; postponed 24 h.",
+   "supervisor_answer": "Supervising session, 1 Dec 2026 02:39Z: read ops/research/ilga-reading-route-2026-12-01.md. Administrative Code pages load through WebFetch from https://ilga.gov/ftp/JCAR/AdminCode/077/ and https://www.ilga.gov/commission/jcar/admincode/077/ (Section 295.2030 loaded from both today; other Parts of Title 77 use the same file-name pattern). Read the section the open check on #10 names, close the check, and record address, method and date in the pull request. If the file does not load, record the exact address and error in one line and go on.",
+   "unblocked": "2026-12-01 ACQ-366 (cse_014eaiSeHp11XgMNnJ9in5uP): ilga.gov's public file repository reads with full certificate validation. Bundle: cat /root/.ccr/ca-bundle.crt /tmp/loop/ops/certs/sectigo-public-server-authentication-ca-ov-r40.pem > /tmp/ilga-bundle.pem; then curl -sS -L --cacert /tmp/ilga-bundle.pem https://ftp.ilga.gov/... (plain curl user agent). Statutes: https://ftp.ilga.gov/ILCS/Ch%200210/Act%20<act>/<FILE>.html (current: 9/90 shows Source P.A. 104-191); rules: https://ftp.ilga.gov/JCAR/AdminCode/<title>/ (pick the newest file of a section: Part 396 has 2026 files 077003960A00500R etc.); Public Acts: https://ftp.ilga.gov/Public%20Acts/<GA>/. ONLY ftp.ilga.gov: www.ilga.gov blocks automated clients and asks them to use the repository, and a fetch of www.ilga.gov with a browser user agent was refused by this session's permission check. quotecheck.py will list www.ilga.gov citations as unreadable: read the same section on ftp.ilga.gov. See ops/research/ilga-reading-route-2026-12-01.md, section SOLVED, step 0.",
+   "result": "Built illinois-life-plan-contracts on today's main as review PR #128 (5364e86, corrections e061818), from PR #10's text with every claim re-read on 1 Dec from ftp.ilga.gov: 210 ILCS 40/2, 5, 5.1, 5.2, 6, 7, 9 and 12; 77 Ill. Adm. Code 396.50 as amended 3 Sep 2026 (50 Ill. Reg. 13936), which settles PR #10's open check by restating the Act's rules plus an annual audit within 120 days and immediate reporting; and IDPH's program page. GAO and SSA content dropped (hosts not allowed; SSA 403). Independent reader: publish-ready after corrections, 3 scope defects. All corrected and verified by a second reader. Put in package #129 (third cut). PR #10 untouched.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "#128"
+   },
+   "done_utc": "2026-12-01T10:22Z"
   }
  ],
  "blocked": [],
@@ -10192,7 +10220,7 @@
   "picked": "ACQ-365 done",
   "why": "Worked: planned demand (+1 topic on drafts 0cedca0: couples where one needs more care) and search (+0); stopped: no-worthwhile-work; resume: 12:00Z ACQ-348 / 12:42Z backlog discovery"
  },
- "last_verified_action": "ACQ-367 done 2026-12-01T10:17Z: Independent reader (agent with fresh context) reviewed illinois-life-plan-contracts at 5364e86: 4 quotations FOUND, 24 claims scope-checked, 3 scope defects (m…",
+ "last_verified_action": "ACQ-243 done 2026-12-01T10:22Z: Built illinois-life-plan-contracts on today's main as review PR #128 (5364e86, corrections e061818), from PR #10's text with every claim re-read on 1 Dec from …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -10227,7 +10255,8 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 1 Dec, second cut (one merge, about 3 minutes): merge #127 only if one caveat is acceptable. It lets the citation checker get past ilga.gov's missing intermediate certificate (proved against the system trust store, no checking turned off). But the checker sends a browser user agent, and www.ilga.gov asks automated clients to use its file repository (ftp.ilga.gov) instead; the caveat at the top of #127 explains. If that is not acceptable, close #127 and the worker prepares a version that checks against ftp.ilga.gov. No page a visitor sees changes. Package #123 (six new guides and the rest) was merged at 09:50Z and goes live with the publish task's first run of the day (12:27 UTC).",
+  "PACKAGE 1 Dec, third cut (one merge, about 10 minutes): merge #129. It publishes one new guide, Life Plan contracts and entrance fees in Illinois. That is the topic #10 has carried since 1 Nov: whether an entrance fee comes back, the 14-day right to cancel, and the refund-timing notice Illinois has required since 2025. Every claim was re-read on 1 Dec from the Life Care Facilities Act and the amended rule 396.50, which settles #10's open check. Two independent readers checked it. Families comparing Life Plan communities ask these questions before they tour. Package #123 was merged at 09:50Z and goes live with the publish task's first run (12:27 UTC). After the merge nothing else is needed.",
+  "A. #127 (one word: merge or close, 1 minute): it lets the citation checker get past ilga.gov's missing intermediate certificate, but the checker sends a browser user agent and www.ilga.gov asks automated clients to use ftp.ilga.gov. Merge = accept that; close = the worker prepares a version that checks against ftp.ilga.gov.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec); two optional calls to offices that publish no email address: New Trier Township social services 847-446-8202 and Village of Northbrook 847-272-5050 about its Senior Housing Resources directory.",
   "FOR THE OPERATOR (nothing for you to do): an indexing request in Search Console for /assisted-living-evanston/ (live with #91 since 28 Nov 21:30Z); seven email drafts and post texts for 2-10 Dec are ready in growth.json (the 2 Dec who-to-call post needs #123 live, expected after 12:27Z). For the supervising session: ilga.gov is readable from worker sessions again (ACQ-366: verified intermediate in ops/certs/; ops/research/ilga-reading-route-2026-12-01.md, section SOLVED); please open one /legislation/ilcs/documents/ address in a browser to confirm the 404."
  ],
@@ -10955,13 +10984,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeHp11XgMNnJ9in5uP",
-   "utc": "2026-12-01T10:17Z",
+   "utc": "2026-12-01T10:22Z",
    "since_utc": "2026-12-01T09:57Z",
-   "productive_min": 9,
+   "productive_min": 11,
    "deliverables": [
     "pr:#127",
     "audit:ops/reviews/live/assisted-living-act-2026.md",
-    "review_packet:ops/reviews/illinois-life-plan-contracts.md"
+    "review_packet:ops/reviews/illinois-life-plan-contracts.md",
+    "verification:e061818",
+    "guide:#128"
    ]
   },
   "monitor": {
@@ -15693,16 +15724,21 @@
   },
   "procedure": "v4.3.3 with the daily package and the independent reader (25 Nov 2026 15:29Z: a reviewer agent inside the session checks what the session wrote, so a check no longer waits for another session; work that still needs another session is started by Make at once, except before the day's package cut and when the day's Make operations are used; Search Console data arrives from Make in the start message once Joseph has signed in)",
   "package": {
-   "pr": 127,
-   "branch": "claude/ilga-citation-chain",
-   "head": "4c9c210",
-   "cut_utc": "2026-12-01T10:06Z",
+   "pr": 129,
+   "branch": "claude/package-20261201-b",
+   "head": "414aa32",
+   "cut_utc": "2026-12-01T10:22Z",
    "contains": [
-    127
+    128
    ],
    "batch": null,
    "accuracy": null,
-   "out": [],
+   "out": [
+    {
+     "n": 127,
+     "why": "changes check-citations.sh; caveat: www.ilga.gov asks automated clients to use ftp.ilga.gov; separate decision A"
+    }
+   ],
    "excluded": [],
    "superseded": [
     90
@@ -15710,7 +15746,7 @@
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "about": "The daily approval package (procedure step 7, DAILY PACKAGE). One pull request for Joseph to merge; the worker re-cuts it once a day. after_merge is changed only by a session that heard Joseph say how the site gets deployed.",
    "owner_actions": [],
-   "note": "2026-12-01T10:06Z second cut of 1 Dec by the ESCG worker (cse_014eaiSeHp11XgMNnJ9in5uP, after ACQ-366): package #123 merged at 09:50Z, so the package is #127 alone (check-citations.sh supplies the verified ilga.gov intermediate); every suite passes (check-mobile-nav not run: browser); #127 title and body rewritten in place. Previous package: #123 (merged 2026-12-01T09:50Z, a376f816). | 2026-12-01T06:28Z fourth cut by the ESCG worker (cse_014eaiSbL37PCNmHXHrQzW92, after ACQ-364): batch #120 at 9336734 (pay-for-memory-care-illinois ported; Corrections verified) merged into #123; built-file conflict in _dist/guides/index.html resolved by rebuilding -> 4887497; rebuild clean (64 URLs), every suite passes (check-mobile-nav not run: websockets), quotecheck 16/16; #120 and #123 titles and bodies rewritten in place. | 2026-12-01T06:10Z third cut by the ESCG worker (cse_014eaiSd6ZHoFSF4wtVLQd2v, after ACQ-358/360): #126 at 5fea763 (A2 added and verified) merged into #123 -> c2091ea; rebuild clean, every suite passes, quotecheck 16/16; #123 body rewritten in place. | 2026-12-01T06:05Z second cut by the ESCG worker (cse_014eaiSd6ZHoFSF4wtVLQd2v, after ACQ-325/331/332): #124 (14b585b, accuracy, verified), #125 (22e73ba), #126 (244f5e6, verified) merged into #123 without conflict -> 6254cfc; rebuild clean (63 URLs), every suite passes (check-mobile-nav not run: websockets), quotecheck 13/13 and 13/13; #123 title and body rewritten in place. | 2026-12-01T05:03Z first cut by the ESCG worker (cse_014eaiSd6ZHoFSF4wtVLQd2v, ACQ-352 with ACQ-322): new package #123 from main 12499a5 merging #120 (4e7e675), #106 (7ec720e), #109 (38d3228), #112 (0f72972), #121 (b49d407), #122 (8c020a0); built-file conflicts only (_dist/guides/index.html on #106 and #109) resolved by rebuilding; one rebuild commit so byline and assessment name reach the new guides -> 6367391; rebuild clean (63 URLs), every suite passes (check-mobile-nav not run: websockets), quotecheck 48/48 FOUND on the five new guides. | 2026-11-30T10:16Z second cut by the ESCG worker (cse_014eaiSao23oSz82u9bb61X7, ACQ-322) after #114 merged at 09:48Z: new package #119 from main 4752c12 with #105 at 851e5f3 (main merged into #105: SOURCES-LIST UNION in SRC and GUIDES; RELATED of illinois-nursing-home-resident-rights per the supervisor's keep-both decision: bed-hold kept, nursing-homes-evanston replaces illinois-care-facility-complaint, which the page text already links) -> bbbc729; rebuild clean (58 URLs), all suites pass (check-mobile-nav not run: websockets), quotecheck 1/1. | 2026-11-30T09:19Z sixth cut by the ESCG worker (cse_014eaiSe5wNUBxHLWf7WibG9, after ACQ-320): #118 at 9486de1 (illinois-advance-directive-power-of-attorney search title and description) merged into #114 without conflict -> 0a46dae; rebuild clean, all suites pass (check-mobile-nav not run: websockets), quotecheck 5/5; #114 title and body rewritten in place. | 2026-11-30T07:30Z fifth cut by the ESCG worker (cse_014eaiSbYCr8LqoFfqd1ZK8B, after ACQ-317/ACQ-319): accuracy #117 at 3da572e (illinois-medicaid-estate-recovery hardship-waiver deadline; every commit verified) merged into #114 without conflict -> 6950708; rebuild clean, all suites pass (check-mobile-nav not run: websockets), quotecheck 14/14; #114 title and body rewritten in place. | 2026-11-30T07:19Z fourth cut by the ESCG worker (cse_014eaiSbYCr8LqoFfqd1ZK8B, after A"
+   "note": "2026-12-01T10:22Z third cut of 1 Dec by the ESCG worker (cse_014eaiSeHp11XgMNnJ9in5uP, after ACQ-243/367/368): new package #129 from main a376f81 merging #128 (Life Plan contracts guide, e061818, Corrections verified); build clean, every suite passes (check-mobile-nav not run: browser), quotecheck 4/4; #127 left OUT as decision A. | 2026-12-01T10:06Z second cut of 1 Dec by the ESCG worker (cse_014eaiSeHp11XgMNnJ9in5uP, after ACQ-366): package #123 merged at 09:50Z, so the package is #127 alone (check-citations.sh supplies the verified ilga.gov intermediate); every suite passes (check-mobile-nav not run: browser); #127 title and body rewritten in place. Previous package: #123 (merged 2026-12-01T09:50Z, a376f816). | 2026-12-01T06:28Z fourth cut by the ESCG worker (cse_014eaiSbL37PCNmHXHrQzW92, after ACQ-364): batch #120 at 9336734 (pay-for-memory-care-illinois ported; Corrections verified) merged into #123; built-file conflict in _dist/guides/index.html resolved by rebuilding -> 4887497; rebuild clean (64 URLs), every suite passes (check-mobile-nav not run: websockets), quotecheck 16/16; #120 and #123 titles and bodies rewritten in place. | 2026-12-01T06:10Z third cut by the ESCG worker (cse_014eaiSd6ZHoFSF4wtVLQd2v, after ACQ-358/360): #126 at 5fea763 (A2 added and verified) merged into #123 -> c2091ea; rebuild clean, every suite passes, quotecheck 16/16; #123 body rewritten in place. | 2026-12-01T06:05Z second cut by the ESCG worker (cse_014eaiSd6ZHoFSF4wtVLQd2v, after ACQ-325/331/332): #124 (14b585b, accuracy, verified), #125 (22e73ba), #126 (244f5e6, verified) merged into #123 without conflict -> 6254cfc; rebuild clean (63 URLs), every suite passes (check-mobile-nav not run: websockets), quotecheck 13/13 and 13/13; #123 title and body rewritten in place. | 2026-12-01T05:03Z first cut by the ESCG worker (cse_014eaiSd6ZHoFSF4wtVLQd2v, ACQ-352 with ACQ-322): new package #123 from main 12499a5 merging #120 (4e7e675), #106 (7ec720e), #109 (38d3228), #112 (0f72972), #121 (b49d407), #122 (8c020a0); built-file conflicts only (_dist/guides/index.html on #106 and #109) resolved by rebuilding; one rebuild commit so byline and assessment name reach the new guides -> 6367391; rebuild clean (63 URLs), every suite passes (check-mobile-nav not run: websockets), quotecheck 48/48 FOUND on the five new guides. | 2026-11-30T10:16Z second cut by the ESCG worker (cse_014eaiSao23oSz82u9bb61X7, ACQ-322) after #114 merged at 09:48Z: new package #119 from main 4752c12 with #105 at 851e5f3 (main merged into #105: SOURCES-LIST UNION in SRC and GUIDES; RELATED of illinois-nursing-home-resident-rights per the supervisor's keep-both decision: bed-hold kept, nursing-homes-evanston replaces illinois-care-facility-complaint, which the page text already links) -> bbbc729; rebuild clean (58 URLs), all suites pass (check-mobile-nav not run: websockets), quotecheck 1/1. | 2026-11-30T09:19Z sixth cut by the ESCG worker (cse_014eaiSe5wNUBxHLWf7WibG9, after ACQ-320): #118 at 9486de1 (illinois-advance-directive-power-of-attorney search title and description) merged into #114 without conflict -> 0a46dae; rebuild clean, all suites pass (check-mobile-nav not run: websockets), quotecheck 5/5; #114 title and body rewritten in place. | 2026-11-30T07:30Z fifth cut by the ESCG worker (cse_014eaiSbYCr8LqoFfqd1ZK8B, after A"
   },
   "next_discovery": "Next: 08:57Z planner cooldown and draft-review sweep, 09:33Z demand-questions sweep; backlog discovery rests until 12:42Z. Package #123 (6 new guides incl. the memory care payment guide) waits on the supervising session merge; ilga.gov-dependent tasks retry 2 Dec.",
   "addenda": [
@@ -15801,7 +15837,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [
-     127
+     129
     ],
     "owner_open": 1,
     "cooldown_until_utc": "2026-12-01T20:57Z",

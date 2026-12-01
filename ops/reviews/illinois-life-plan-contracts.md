@@ -68,3 +68,19 @@ Quotations checked: 4. Claims scope-checked: 24. Scope defects: 3. Corrections r
 Verdict: publish-ready after corrections
 
 Reader: agent in cse_014eaiSeHp11XgMNnJ9in5uP
+
+Corrections applied: claude/life-plan-contracts-guide e061818, 2026-12-01, cse_014eaiSeHp11XgMNnJ9in5uP (corrections 1 and 2; recommended addition 1, the $500 penalty)
+
+## Reader check 2026-12-01
+
+Commit e061818, branch claude/life-plan-contracts-guide, read in /tmp/reader-illinois-life-plan-contracts. No file in the repository was changed. quotecheck.py: 4 of 4 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 10 of 10 cited pages read. Sources were read from the checker's cache, fetched today at 10:13 UTC. A live curl of ftp.ilga.gov failed again today with TLS error 60. The changed sentences add no links.
+
+- "A community that enters into or extends one without a permit is guilty of a Class A misdemeanor." Source: 210 ILCS 40/12, Sec. 12: "any person acting in the capacity of a provider who enters into a life care contract, or extends the term of an existing life care contract, without first having been issued a permit … shall be guilty of a Class A misdemeanor." Same scope: the provider, Illinois. The family is no longer included.
+- "When the waiting time starts. In the section on this notice, the law says that, for determining when a refund is due, the clock starts once the apartment has been permanently vacated, returned to resalable condition and the resident owes nothing (balances that Medicare, Medicaid or Medicare managed care will pay do not count), or 30 days after it is permanently vacated with nothing owed, whichever is shorter." Source: 210 ILCS 40/5.1(b), Pre-sale disclosures, and 77 Ill. Adm. Code 396.50(l): "For the purpose of determining the time a refund is due, the start time of the refund begins after the unit has been permanently vacated, returned to resalable condition, and the outgoing resident has a zero balance due, excluding outstanding balances to be payable by outside payors, including, but not limited to, Medicare, Medicaid, Managed Medicare, or within 30 days of the unit being permanently vacated and the outgoing resident has a zero balance due, whichever is shorter." Same scope. The rule's purpose and the outside-payor exclusion (payer) are both stated now. The exclusion is correctly tied to the first condition only.
+- "Delays caused by estate problems outside the community's control, such as probate challenges, are left out of the figures." (unchanged) Source: 40/5.1(b), last sentence: "… are not included in the outstanding refunds to be disclosed." Same scope: the disclosed figures.
+- "Even so, the law sets no number of days or months within which a refund must be paid; only your contract can do that." Source: none of 210 ILCS 40/1–12 or Part 396 sets a period of days or months, per the earlier review; 5.1(b) sets only when the clock starts. Same scope: Illinois.
+- "A community that does not give this notice can be fined at least $500, at IDPH's discretion." Source: 40/5.1(f) and 396.50(p): "Failure to provide the pre-sale disclosure in accordance with this Section may result in a minimum monetary penalty of $500 at the discretion of the Department." Same scope: the refundable-contract notice under 5.1, Illinois, provider.
+- "If you were not given one before signing a refundable contract, tell IDPH's Life Care Program." Source: 40/5.1(a), "Prior to the execution of a refundable life care contract … the provider shall deliver to the consumer a pre-sale disclosure"; 5.1(f) names the Department as the enforcer; the IDPH Life Care Facilities Program page gives the Life Care Program contact (DPH.Lifecare@Illinois.gov). Same scope: the consumer of a refundable contract, Illinois. The advice is sound for the reader the guide addresses.
+
+Corrections verified
+Corrections verified: 2026-12-01, Reader: agent in cse_014eaiSeHp11XgMNnJ9in5uP
