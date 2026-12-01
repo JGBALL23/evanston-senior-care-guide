@@ -10840,6 +10840,12 @@ GUIDES = [
                 "years?</li>"
                 "<li>What happens if your parent&rsquo;s needs grow beyond what this "
                 "community can provide?</li>"
+                "<li>Whom will you call, and when, if there is an emergency or a "
+                "significant change in my parent&rsquo;s condition? Section 295.2030 "
+                "says the contract must include &ldquo;The establishment&rsquo;s policy "
+                "concerning notification of a relative or other individual in an "
+                "emergency, significant change in the resident&rsquo;s condition, or "
+                "termination of residency.&rdquo;</li>"
                 "</ul>",
                 "<p>Illinois sets a floor for the first question. Section 295.2030 says "
                 "the contract must include &ldquo;The establishment&rsquo;s "
@@ -10876,7 +10882,11 @@ GUIDES = [
                 "is required, and ask the ombudsman before signing it. For signing "
                 "on a parent&rsquo;s behalf in a nursing home, see "
                 '<a href="/guides/illinois-nursing-home-responsible-party/">Should '
-                "you sign as the responsible party?</a></p>",
+                "you sign as the responsible party?</a> Once the contract is signed, "
+                "make sure your parent, or you if you are their representative, has "
+                "a copy: Section 295.2030 says &ldquo;A copy of the establishment "
+                "contract shall be given to the resident or the resident&rsquo;s "
+                "representative.&rdquo;</p>",
                 "<p>Plan for who pays, too. Medicare.gov says Medicare does not pay "
                 "for long-term care, and adds: &ldquo;You pay all costs for "
                 "non-covered services, including most long-term care.&rdquo; It lists "
