@@ -230,19 +230,53 @@
    "found_utc": "2026-12-01T12:30Z"
   },
   {
-   "id": "ACQ-380",
-   "task": "Verify the corrections to va-home-based-primary-care-and-aide and check-illinois-inspection-records (PR #133, commit 6d16571)",
+   "id": "ACQ-381",
+   "task": "Verify the ILGA address change to assisted-living-cost-illinois (PR #133)",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:va-home-based-primary-care-and-aide:6d16571",
+   "key": "verify-live:assisted-living-cost-illinois:27a591a",
    "priority": 1,
-   "evidence": "PR #133 commit 6d16571 on claude/outside-links-20261201 (frontier I01)",
+   "evidence": "PR #133",
    "expected_tour_acquisition_value": "quality gate before the source corrections enter the package",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed source line re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-01T16:35Z"
+   "found_utc": "2026-12-01T16:43Z"
+  },
+  {
+   "id": "ACQ-382",
+   "task": "Verify the ILGA address change to check-illinois-inspection-records (PR #133)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:check-illinois-inspection-records:27a591a",
+   "priority": 1,
+   "evidence": "PR #133",
+   "expected_tour_acquisition_value": "quality gate before the source corrections enter the package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed source line re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-01T16:43Z"
+  },
+  {
+   "id": "ACQ-383",
+   "task": "Northwestern University staff caregiving route: read hr.northwestern.edu caregiving and Senior and Adult Care pages for where AskHR sends caregiving questions; ACT (one corrected first email for the operator, plain link, guide's own address, addressed to AskHR) or WATCH/DROP with the reason",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "plan",
+   "key": "frontier-I07-northwestern-askhr-route",
+   "priority": 3,
+   "impact": 3,
+   "confidence": 2,
+   "effort": 1,
+   "evidence": "Gmail 1 Dec 2026 (frontier I07): the 18 Nov email to Northwestern HR Benefits Well-being (defective: google.com/url link, other identity, per ACQ-379) got only an automatic reply, which routes general wellbeing and caregiving questions to AskHR. Channels avenue 30 Nov (channels-northwestern-employee-caregiver-benefits) ended watch without this routing fact.",
+   "expected_tour_acquisition_value": "Evanston's largest employer: staff choosing senior care for a parent near campus are decision-stage local families; a listing or forward from the HR caregiving desk reaches them directly",
+   "executor": "worker (research and preparation only)",
+   "done_when": "verdict ACT, WATCH or DROP from Northwestern's own pages; for ACT a corrected draft in ops/proposals and a growth.json ready item for the operator",
+   "score": 6.0,
+   "status": "ready",
+   "found_utc": "2026-12-01T16:45Z"
   }
  ],
  "completed": [
@@ -10507,6 +10541,36 @@
    },
    "done_utc": "2026-12-01T15:45Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-380",
+   "task": "Verify the corrections to va-home-based-primary-care-and-aide and check-illinois-inspection-records (PR #133, commit 6d16571)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:va-home-based-primary-care-and-aide:6d16571",
+   "priority": 1,
+   "evidence": "PR #133 commit 6d16571 on claude/outside-links-20261201 (frontier I01)",
+   "expected_tour_acquisition_value": "quality gate before the source corrections enter the package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed source line re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-01T16:35Z",
+   "result": "Independent readers (agents in cse_014eaiSdo9a9aAZ9LgFyzQoY) checked PR #133. va-home-based-primary-care-and-aide at 6d16571: 13/13 quotations found, 3 claims scope-checked, 0 scope defects, 'Corrections verified'; the new PCAFC source states the stipend for eligible primary family caregivers and names PGCSS. check-illinois-inspection-records: the first reader reopened 6d16571 (the www.ilga.gov/legislation/ form answers 404 to a bare agent); commit 186a009 moved the citation to www.ilga.gov/Documents/legislation/ilcs/documents/021000450K1-128.5.htm (200 directly to a bare and a browser agent; reads 'Type \"AA\" violation'); the second reader verified it against ftp.ilga.gov's copy of 45/1-128.5: 'Corrections verified'. Both readers noted, outside this commit: the VA page's 'Neither involves an outside aide or clinician' sentence is not supported by the new source, which also lists 30 days of respite a year (Recommended addition); the inspection guide's seven other statute links use the /legislation/ form.",
+   "verdicts": [
+    "va-home-based-primary-care-and-aide: Corrections verified",
+    "check-illinois-inspection-records: Corrections verified (after 186a009)"
+   ],
+   "sources": [
+    "ops/reviews/live/va-home-based-primary-care-and-aide.md",
+    "ops/reviews/live/check-illinois-inspection-records.md"
+   ],
+   "lesson": "Use ILGA's /Documents/ address form for statute citations: it answers 200 to any agent, while /legislation/ redirects only for a full browser agent.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR #133 @ 186a009"
+   },
+   "done_utc": "2026-12-01T16:41Z"
   }
  ],
  "blocked": [],
@@ -10517,7 +10581,7 @@
   "picked": "none",
   "why": "Worked: NEVER IDLE list rechecked, every daily quota used and the fire payload's Search Console read (25 Nov) already recorded; stopped: no-worthwhile-work; resume: sweep publish-ready 17:13Z"
  },
- "last_verified_action": "ACQ-379 done 2026-12-01T15:45Z: All 13 sent outreach emails (18-25 Nov) read in full: 13/13 show a google.com/url redirect as visible link text; 0/13 have an intact tagged link (9 tags inside…",
+ "last_verified_action": "ACQ-380 done 2026-12-01T16:41Z: Independent readers (agents in cse_014eaiSdo9a9aAZ9LgFyzQoY) checked PR #133. va-home-based-primary-care-and-aide at 6d16571: 13/13 quotations found, 3 claims …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -11289,9 +11353,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
-   "utc": "2026-12-01T16:41Z",
+   "utc": "2026-12-01T16:45Z",
    "since_utc": "2026-12-01T16:27Z",
-   "productive_min": 5
+   "productive_min": 6,
+   "deliverables": [
+    "verification:PR #133 @ 186a009"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-01T15:43Z"
@@ -16721,6 +16788,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-01T16:45Z",
+     "run": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
+     "key": "frontier-i07",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "Read 1 Dec 2026 with the Gmail connector: every thread in:sent after 16 Nov (13 threads, each still one message: Glenview senior services, Open Communities, Evanston Public Library, Highland Park senior services, Lake Forest Dickinson Hall, Family Service of Glencoe, North Shore Village, Evanston RoundTable letters, N…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-01T16:41Z",
      "run": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
      "key": "frontier-i02",
@@ -18726,9 +18804,14 @@
      "evidence": "Scoreboard totals on 1 Dec 2026: referral_emails_sent 11, org_replies 0. The reply count has not been checked against the inbox tabs and spam.",
      "output": "A dated list by organization name, never an address: replied, bounced, auto-reply or nothing; a draft answer for the operator for any reply; corrected scoreboard totals.",
      "why": "A reply sitting unread in a side tab would be a lost referrer, and the opposite of the conclusion drawn so far.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-01T16:03Z",
-     "added_by": "supervisor"
+     "added_by": "supervisor",
+     "verdict": "act",
+     "explored_utc": "2026-12-01T16:45Z",
+     "run": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
+     "added": 1,
+     "result": "Read 1 Dec 2026 with the Gmail connector: every thread in:sent after 16 Nov (13 threads, each still one message: Glenview senior services, Open Communities, Evanston Public Library, Highland Park senior services, Lake Forest Dickinson Hall, Family Service of Glencoe, North Shore Village, Evanston RoundTable letters, Northwestern HR well-being, North Shore Senior Center, Evanston aging services, Niles Senior Center, Morton Grove senior services); a search across all tabs and trash for mailer-daemon, postmaster, undeliverable, delivery status, out of office, automatic reply, and any message fro…"
     },
     {
      "id": "I08",
