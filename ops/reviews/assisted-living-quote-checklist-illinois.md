@@ -50,3 +50,18 @@ Verdict: publish-ready
 Reader: agent in cse_014eaiSbicAg83RR2t6AVdhd
 
 Corrections applied: drafts f0683a5, 2026-12-01, cse_014eaiSbicAg83RR2t6AVdhd (recommended additions 2 and 3; addition 1 held until ilga.gov is readable)
+
+## Reader check 2026-12-01
+
+Checked drafts at f0683a5 (clone /tmp/reader-assisted-living-quote-checklist-illinois; no repository file changed). quotecheck.py run on this slug, whole output read: 11 quotations, 11 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 4 short terms, 0 not found; 7 cited pages, 0 unreadable. I fetched the brochure (IL-402-1444 (9/25)) and the booklet (IL-402-1292, Rev. 07/26) myself and read the passages. /guides/illinois-supportive-living-program/ exists on origin/main. _dist and build-guides.py carry the same text.
+
+- "If your parent's money may not last, the Department on Aging's booklet describes a different setting: "The Department of Healthcare and Family Services developed the Supportive Living Program as an alternative to nursing home care for low-income older adults and persons with disabilities under Medicaid."" / Source: State & Federal Programs booklet, p. 27, "Supportive Living Facilities": the identical sentence. Exact quote; the quote itself names who it covers (low-income older adults and persons with disabilities, under Medicaid, Illinois), so the reader is told in the same sentence. Same scope.
+- "It gives the HFS number as 1-800-226-0768. See the Illinois Supportive Living Program, explained." / Source, same heading: "For more information, contact the Illinois Department of Healthcare and Family Services at 1-800-226-0768, 1-866-214-8325 (TTY)." Figure correct; link resolves on main. Same scope. (Optional: add the TTY number 1-866-214-8325; not a defect.)
+- "The brochure's back page lists 1-847-448-8696 for the City of Evanston and, on the same line of its regional list, 1-888-401-8200 for "All except Evanston"; for a community outside the city, use that number or the Senior HelpLine." / Source: brochure back page, regional ombudsman list: "Area 13: 1-847-448-8696 (City of Evanston) / 1-888-401-8200 (All except Evanston)", with other numbers for Areas 1-12 (e.g. "Area 12: 1-312-744-4016"; Area 2 lists 1-888-401-8200 for Lake and separate numbers for DuPage, Kane/Kendall/McHenry, Grundy/Kankakee/Will). SCOPE DEFECT: "All except Evanston" means the rest of Area 13 only, not every community outside Evanston; a family comparing a community in another area (Area 12, or DuPage, for instance) would be sent to the wrong office. Also "on the same line" is wrong: it is a separate line under the same Area 13 entry. Corrected sentence: "The brochure's back page lists, under Area 13, <strong>1-847-448-8696</strong> for the City of Evanston and <strong>1-888-401-8200</strong> for &ldquo;All except Evanston&rdquo;; other areas have their own numbers on that list, so for a community outside Evanston, check the brochure's list for its area or call the Senior HelpLine."
+
+Quotations checked: 2 (changed sentences; 11 on the page, all FOUND). Claims scope-checked: 3. Scope defects: 1. Corrections required: 1.
+Reopened: the ombudsman sentence applies Area 13's "All except Evanston" number to every community outside Evanston and says it is on the same line; replace it with the corrected sentence above.
+
+Reader: agent in cse_014eaiSbicAg83RR2t6AVdhd
+
+Corrections applied: drafts be896c9, 2026-12-01, cse_014eaiSbicAg83RR2t6AVdhd (ombudsman sentence per Reader check, Area 13)
