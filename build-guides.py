@@ -728,6 +728,20 @@ SRC = {
                       'https://ftp.ilga.gov/JCAR/AdminCode/077/077003960A00500R.html'),
     "idph_lifecare": ('Illinois Department of Public Health \u2014 Life Care Facilities Program',
                       'https://dph.illinois.gov/topics-services/health-care-regulation/life-care-facilities-program.html'),
+    # Assisted living rate-increase guide, 1 Dec 2026 (ESCG worker ACQ-118).
+    # Current texts read on ILGA's public file repository (ftp.ilga.gov):
+    # 9/15 "(Source: P.A. 104-191, eff. 1-1-26; 104-589, eff. 7-24-26;
+    # 104-641, eff. 7-24-26.)", 9/90 "(Source: P.A. 104-191, eff. 1-1-26.)".
+    "ilcs_al_15_cur": ('Assisted Living and Shared Housing Act, 210 ILCS 9/15 \u2014 assessment and service plan (current text, ILGA file repository)',
+                       'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K15.html'),
+    "ilcs_al_90_cur": ('Assisted Living and Shared Housing Act, 210 ILCS 9/90 \u2014 contents of the service delivery contract (current text, ILGA file repository)',
+                       'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K90.html'),
+    "ilcs_al_10_cur": ('Assisted Living and Shared Housing Act, 210 ILCS 9/10 \u2014 definitions (current text, ILGA file repository)',
+                       'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K10.html'),
+    "iac_al_4000": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.4000 \u2014 physician\u2019s assessment',
+                    'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950D40000R.html'),
+    "iac_al_2030": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.2030 \u2014 establishment contracts',
+                    'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20300R.html'),
 }
 
 
@@ -11506,6 +11520,144 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "illinois-assisted-living-rate-increase",
+        "bridge": ("Knowing the notice rules tells you whether a new charge was "
+                   "handled properly. It does not tell you whether the new care "
+                   "level matches what your parent needs now."),
+        "reviewed": "2026-12-01",
+        "title": "Assisted Living Raised the Rate After a Reassessment? Illinois Rules",
+        "h1": "Your parent&rsquo;s assisted living raised the rate after a reassessment: what Illinois requires",
+        "desc": ("How Illinois assisted living sets care levels, the 30 days&rsquo; "
+                 "written notice before a fee changes, its one exception, and what "
+                 "to ask."),
+        "intent": "assisted living raised monthly charge after level of care reassessment Illinois notice",
+        "answer": ("<strong>Illinois requires the contract to promise at least 30 "
+                   "days&rsquo; written notice before any fee or charge changes, with "
+                   "one exception: the community does not have to give that notice of "
+                   "an increase to a resident whose service needs change, as "
+                   "documented in the resident&rsquo;s service plan.</strong> Care "
+                   "needs are set by a comprehensive assessment by a physician, "
+                   "physician assistant or advanced practice registered nurse, done "
+                   "before admission, at least once a year, and again when a "
+                   "significant change in your parent&rsquo;s condition is identified. "
+                   "The service plan built from it is agreed between the community, "
+                   "your parent and their representative, and you can ask for a copy "
+                   "of the latest assessment and service plan."),
+        "sources": srcs("ilcs_al_10_cur", "ilcs_al_15_cur", "ilcs_al_90_cur", "iac_al_2030", "iac_al_4000",
+                        "idph_al_div"),
+        "body": [
+            ("Who these rules cover", [
+                "<p>This page is about assisted living and shared housing "
+                "establishments licensed by the Illinois Department of Public Health "
+                "under the Assisted Living and Shared Housing Act, and about the "
+                "contract each resident signs with one. The Act&rsquo;s definition "
+                "leaves out nursing homes licensed under the Nursing Home Care Act and "
+                "Supportive Living facilities, which work under other rules. In a "
+                "Life Plan or continuing care community, the Act covers only the part "
+                "licensed as assisted living under it.</p>"
+            ]),
+            ("How the care level is set", [
+                "<p>Under the Act, a comprehensive assessment of your parent&rsquo;s "
+                "physical, cognitive and psychosocial condition is completed by a "
+                "physician, a physician assistant or an advanced practice registered "
+                "nurse:</p>"
+                '<ul class="res__list">'
+                "<li>before admission;</li>"
+                "<li>at least once a year;</li>"
+                "<li>and again when a significant change in your parent&rsquo;s "
+                "condition is identified, including a diagnosis of Alzheimer&rsquo;s "
+                "disease or a related dementia.</li></ul>",
+                "<p>From the assessment, a written service plan is developed and "
+                "agreed by the community, your parent and their representative, if "
+                "they have one. It is reviewed at least once a year, or more often "
+                "when your parent&rsquo;s condition, preferences or service needs "
+                "change, and it is the basis for the contract. Your parent and their "
+                "representative can ask for a copy of the most recent assessment, "
+                "any supplemental assessment the community made, and the service "
+                "plan.</p>",
+                "<p>IDPH&rsquo;s rule adds two points. A community may use its own "
+                "tools to evaluate residents, but its own evaluation does not replace "
+                "the required assessment. And it is the responsibility of the "
+                "resident or their representative to have the assessments and "
+                "reassessments completed.</p>",
+                "<p>The law does not set the price of a care level. What each level "
+                "or added service costs is in the contract&rsquo;s fee schedules, "
+                "below.</p>"
+            ]),
+            ("What notice the community must give", [
+                "<p>IDPH&rsquo;s rule for these contracts says the contract must "
+                "include the community&rsquo;s responsibility to give at least 30 "
+                "days&rsquo; written notice before the effective date of any change "
+                "in a fee or charge.</p>",
+                "<p>The same rule adds one exception: the community does not have to "
+                "give 30 days&rsquo; written notice of an increase to a resident "
+                "whose service needs change, as documented in the resident&rsquo;s "
+                "service plan. So a higher charge that follows a reassessment can "
+                "start sooner, but only where the change in needs is written into "
+                "the service plan.</p>",
+                "<p>If your parent&rsquo;s service needs have not changed, as "
+                "documented in the service plan, every increase, including a general "
+                "rise in the base rate, needs 30 days&rsquo; written notice. The rule "
+                "does not say whether a general rise or an unrelated new fee that "
+                "arrives at the same time as a documented change in needs is also "
+                "exempt. Ask the community in writing which part of the new charge "
+                "comes from the change in the service plan, and when it gave written "
+                "notice of the rest.</p>"
+            ]),
+            ("What the contract has to show", [
+                "<p>Illinois law lists what every assisted living contract must "
+                "contain. The items that matter for a rate question are:</p>"
+                '<ul class="res__list">'
+                "<li>the base rate and the services it covers;</li>"
+                "<li>any additional services provided for an additional fee, and the "
+                "fee schedules for them;</li>"
+                "<li>how the contract can be modified, amended or ended;</li>"
+                "<li>the community&rsquo;s complaint resolution process, and notice "
+                "that the Illinois Department on Aging&rsquo;s Senior Helpline takes "
+                "complaints;</li>"
+                "<li>the amount and purpose of every fee, charge and deposit, and the "
+                "refund policy for them.</li></ul>",
+                "<p>Your parent or their representative must be given a copy of the "
+                "contract. IDPH&rsquo;s rule also says that any modifications to the "
+                "contract are made in writing and signed by both parties.</p>"
+            ]),
+            ("What to do when a new charge arrives", [
+                '<ol class="res__list">'
+                "<li><strong>Ask for the papers.</strong> Request a copy of the most "
+                "recent assessment and the updated service plan, and the fee schedule "
+                "in your parent&rsquo;s contract.</li>"
+                "<li><strong>Check the reason.</strong> Does the updated service plan "
+                "record a change in your parent&rsquo;s service needs? Ask in writing "
+                "which part of the new charge comes from that change, and when you "
+                "were given 30 days&rsquo; written notice of the rest.</li>"
+                "<li><strong>Check the price.</strong> Is the new charge the amount "
+                "the fee schedule gives for the new level or service?</li>"
+                "<li><strong>Ask about the plan.</strong> The service plan is meant "
+                "to be agreed with your parent and their representative. If you "
+                "disagree with what it says your parent needs, say so in writing and "
+                "ask for it to be reviewed.</li>"
+                "<li><strong>Use the complaint route.</strong> Start with the "
+                "community&rsquo;s own complaint process named in the contract. IDPH&rsquo;s "
+                "rule says the contract must also give notice of the Department on "
+                "Aging&rsquo;s Senior Helpline and the Long-Term Care Ombudsman Program "
+                "for help with complaints. "
+                '<a href="/guides/illinois-care-facility-complaint/">How to file a '
+                "complaint about an Illinois care facility</a> explains the state "
+                "routes if that does not settle it.</li></ol>"
+            ]),
+            ("Before your parent moves in", [
+                "<p>Ask for the fee schedule for every care level, how often "
+                "residents are reassessed, and how much the base rate rose in each of "
+                "the last few years. "
+                '<a href="/guides/assisted-living-quote-checklist-illinois/">Is this '
+                "assisted living quote complete?</a> is a printable list of what to "
+                "ask before signing.</p>",
+                "<p>This page explains Illinois rules in plain words, from the "
+                "sources listed below. It is not legal advice.</p>"
+            ])
+        ]
+    },
 ]
 
 
@@ -11884,7 +12036,7 @@ RELATED = {
     "illinois-assisted-living-involuntary-move-out": [
         "assisted-living-quote-checklist-illinois",
         "illinois-care-facility-complaint",
-        "levels-of-senior-care-explained"],
+        "illinois-assisted-living-rate-increase"],
     "illinois-nursing-home-responsible-party": [
         "illinois-nursing-home-resident-rights",
         "illinois-nursing-home-bed-hold-hospitalization",
@@ -11976,7 +12128,7 @@ RELATED = {
     "assisted-living-quote-checklist-illinois": [
         "assisted-living-cost-illinois",
         "illinois-assisted-living-involuntary-move-out",
-        "illinois-supportive-living-program"],
+        "illinois-assisted-living-rate-increase"],
     "pay-for-memory-care-illinois": [
         "illinois-memory-care-assisted-living",
         "illinois-supportive-living-program",
@@ -11989,6 +12141,10 @@ RELATED = {
         "illinois-community-care-program",
         "illinois-home-caregiver-background-check",
         "home-care-or-assisted-living-illinois"],
+    "illinois-assisted-living-rate-increase": [
+        "assisted-living-quote-checklist-illinois",
+        "assisted-living-cost-illinois",
+        "illinois-care-facility-complaint"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -12631,6 +12787,12 @@ CARDS = {
         "Can a family member get paid to give care in Illinois?",
         "How the Community Care Program lets an in-home service provider hire "
         "a relative, including a spouse, as a paid Home Care Aide."),
+    "illinois-assisted-living-rate-increase": (
+        "Costs",
+        "Assisted living raised the rate after a reassessment?",
+        "How Illinois care levels are set, the 30 days&rsquo; written notice "
+        "before a fee changes, the exception for changed care needs, and what "
+        "to ask."),
 }
 
 
