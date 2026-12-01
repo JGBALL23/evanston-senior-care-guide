@@ -89,3 +89,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F22 Free content, one ask (1 Dec 2026): act. Six post texts had source links before ours, so Facebook's card would have sent readers away; sources moved to the first comment. ops/strategy/F22-content-one-ask.md
 - F23 How hospice and home-care agencies take a first call (1 Dec 2026): watch. JourneyCare states the next step ('in writing or schedule a call'); folded into L02a. ops/strategy/F23-first-call-hospice-home-care.md
 - F24 Hospitality, replies with no dead ends (1 Dec 2026): act. Three no-dead-end replies added to ops/proposals/first-reply-to-tour-request.md. ops/strategy/F24-hospitality-no-dead-ends.md
+- F25 How an Evanston apartment building gets a tour booked (1 Dec 2026): drop. Carry-overs already in L03a or not the guide's to offer. ops/strategy/F25-apartment-tour-paths.md
