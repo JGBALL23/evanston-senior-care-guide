@@ -11102,7 +11102,8 @@ GUIDES = [
                 "<li>runs for life, or for more than one year.</li></ul>",
                 "<p>A community offering that kind of contract needs a life care "
                 "permit from the Illinois Department of Public Health (IDPH). "
-                "Entering into one without a permit is a Class A misdemeanor.</p>",
+                "A community that enters into or extends one without a permit is "
+                "guilty of a Class A misdemeanor.</p>",
                 "<p>A rental community with no entrance fee falls outside this law. "
                 "Names such as Life Plan community or continuing care retirement "
                 "community are what communities call themselves; the law looks at "
@@ -11155,15 +11156,21 @@ GUIDES = [
                 "bankruptcy.&rdquo; Current residents with refundable contracts, "
                 "former residents still waiting for a refund, and their estates can "
                 "ask for the latest figures.</p>",
-                "<p><strong>When the waiting time starts.</strong> For those "
-                "figures, the law starts the clock when the apartment has been "
-                "permanently vacated, returned to resalable condition and the "
-                "account is paid up, or 30 days after it is permanently vacated with "
-                "the account paid up, whichever is shorter. Delays caused by estate "
+                "<p><strong>When the waiting time starts.</strong> In the section on "
+                "this notice, the law says that, for determining when a refund is "
+                "due, the clock starts once the apartment has been permanently "
+                "vacated, returned to resalable condition and the resident owes "
+                "nothing (balances that Medicare, Medicaid or Medicare managed care "
+                "will pay do not count), or 30 days after it is permanently vacated "
+                "with nothing owed, whichever is shorter. Delays caused by estate "
                 "problems outside the community&rsquo;s control, such as probate "
-                "challenges, are left out of the figures. These rules decide how the "
-                "notice counts; they do not set a date by which a refund must be "
-                "paid. Only your contract can do that.</p>",
+                "challenges, are left out of the figures. Even so, the law sets no "
+                "number of days or months within which a refund must be paid; only "
+                "your contract can do that.</p>",
+                "<p>A community that does not give this notice can be fined at least "
+                "$500, at IDPH&rsquo;s discretion. If you were not given one before "
+                "signing a refundable contract, tell IDPH&rsquo;s Life Care "
+                "Program.</p>",
                 "<p><strong>If the community wants to use an empty apartment for "
                 "something else</strong>, such as storage or an exam room, while "
                 "someone is still waiting for that apartment&rsquo;s refund, the "
