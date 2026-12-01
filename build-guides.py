@@ -4315,7 +4315,8 @@ GUIDES = [
                "&ldquo;homebound&rdquo; &mdash; not on whether your parent is safe "
                "to leave alone, which is usually the real question a family is "
                "asking."),
-        "reviewed": "2026-11-17",
+        "reviewed": "2026-12-01",
+        "listed": "2026-11-17",
         "title": "Does Medicare Pay for a Home Health Aide or Nurse at Home?",
         "h1": "Does Medicare pay for a home health aide or nurse at home?",
         "desc": ("With Original Medicare, your parent pays $0 for covered home health "
@@ -4435,6 +4436,9 @@ GUIDES = [
                 "Non-Coverage &ldquo;no later than noon the day before the "
                 "termination date listed on the notice.&rdquo; The appeal goes to "
                 "the independent reviewer named on the notice (the BFCC-QIO). If "
+                "the reviewer agrees the visits are ending too soon, Medicare.gov "
+                "states: &ldquo;Depending on your care needs, Medicare may continue "
+                "to cover&rdquo; them. If "
                 "the reviewer agrees the visits should end, Medicare.gov states: "
                 "&ldquo;You won&rsquo;t be responsible for paying for any SNF, "
                 "HHA, CORF, or hospice services provided before the coverage end "
