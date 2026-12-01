@@ -4367,7 +4367,8 @@ GUIDES = [
                "&ldquo;homebound&rdquo; &mdash; not on whether your parent is safe "
                "to leave alone, which is usually the real question a family is "
                "asking."),
-        "reviewed": "2026-11-17",
+        "reviewed": "2026-12-01",
+        "listed": "2026-11-17",
         "title": "Does Medicare Pay for a Home Health Aide or Nurse at Home?",
         "h1": "Does Medicare pay for a home health aide or nurse at home?",
         "desc": ("With Original Medicare, your parent pays $0 for covered home health "
@@ -4385,7 +4386,7 @@ GUIDES = [
                    "bathing, feeding or help walking is covered only alongside that "
                    "skilled care &mdash; Medicare does not pay for an aide, or for "
                    "ongoing personal care, by itself."),
-        "sources": srcs("mhha", "mcosts"),
+        "sources": srcs("mhha", "mcosts", "medicare_fast_appeals"),
         "body": [
             ("What the home health benefit actually covers", [
                 "<p>Medicare.gov describes home health as a defined set of services "
@@ -4474,6 +4475,39 @@ GUIDES = [
                 "24-hour care: this benefit is built around scheduled, intermittent "
                 "visits, not a presence in the home around the clock, at any "
                 "funding level.</p>",
+            ]),
+            ("If the agency says Medicare home health visits are ending", [
+                "<p>When a home health agency plans to stop covered visits, "
+                "Medicare.gov lists the home health agency among the providers "
+                "where a fast appeal applies. Your parent should be given a "
+                "written notice, the &ldquo;Notice of Medicare Non-Coverage,&rdquo; "
+                "and Medicare.gov states you should get it &ldquo;at least 2 days "
+                "before covered services end.&rdquo; Its instruction: &ldquo;If "
+                "you don&rsquo;t get this notice, ask for it.&rdquo;</p>",
+                "<p>To appeal, follow the instructions on the Notice of Medicare "
+                "Non-Coverage &ldquo;no later than noon the day before the "
+                "termination date listed on the notice.&rdquo; The appeal goes to "
+                "the independent reviewer named on the notice (the BFCC-QIO). If "
+                "the reviewer agrees the visits are ending too soon, Medicare.gov "
+                "states: &ldquo;Depending on your care needs, Medicare may continue "
+                "to cover&rdquo; them, &ldquo;except for applicable coinsurance or "
+                "deductibles.&rdquo; If "
+                "the reviewer agrees the visits should end, Medicare.gov states: "
+                "&ldquo;You won&rsquo;t be responsible for paying for any SNF, "
+                "HHA, CORF, or hospice services provided before the coverage end "
+                "date on the &lsquo;Notice of Medicare Non-Coverage.&rsquo; If you "
+                "continue to get services after the coverage end date, you may "
+                "have to pay for those services.&rdquo;</p>",
+                "<p>If the noon deadline is missed and your parent is in a "
+                "Medicare health plan, such as a Medicare Advantage Plan, "
+                "Medicare.gov states &ldquo;you can request a fast reconsideration "
+                "from your plan, but services will only be covered if there&rsquo;s "
+                "a decision issued in your favor.&rdquo; The page does not say what "
+                "applies after a missed deadline with Original Medicare: call the "
+                "reviewer named on the notice, or 1-800-MEDICARE, straight away. "
+                "For the whole process, who to call and what happens after you "
+                "call, see <a href=\"/guides/medicare-fast-appeal-hospital-rehab-discharge/\">"
+                "how a Medicare fast appeal works</a>.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>This site now covers three different ways Medicare pays for care, "
