@@ -327,25 +327,6 @@
    "last_error": "2026-12-01T02:41Z cse_014eaiSbicAg83RR2t6AVdhd: WebFetch HTTP 503 on every ilga.gov address tried, including the four the supervising session's route note lists as loading at 02:33-02:40Z: https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=1224&ChapterID=21, https://lrb.ilga.gov/legislation/ilcs/documents/021000400K2.htm, https://lrb.ilga.gov/legislation/ilcs/documents/021000090K90.htm, https://ilga.gov/ftp/JCAR/AdminCode/077/077003960000500R.html, https://www.ilga.gov/commission/jcar/admincode/077/077002950B20300R.html. Not routed around (no third-party copies). Possibly intermittent; rechecks at 06:45Z.",
    "note_append": "2026-12-01 cse_014eaiSbicAg83RR2t6AVdhd: duplicate check for when it is worked: the live guide illinois-assisted-living-involuntary-move-out (on main) already answers can an assisted living make a parent leave and what notice is due, from the IDPH ITR form; this task should be an Improve of that live page (2026 law change), not a new guide.",
    "note": "2026-12-01T06:17Z cse_014eaiSbL37PCNmHXHrQzW92: recheck: ilga.gov still unreadable from the worker session (WebFetch HTTP 503 on lrb.ilga.gov/legislation/ilcs/documents/021000090K90.htm and on ilga.gov/ftp/JCAR/AdminCode/077/077002950B20300R.html, the routes in ops/research/ilga-reading-route-2026-12-01.md). Not routed around; postponed 24 h."
-  },
-  {
-   "id": "ACQ-365",
-   "task": "Add to DEMAND.md Open on drafts the evidence-backed topic: our parents want to move together but only one needs assisted living or memory care: can an Illinois couple live together, how is it priced, and what happens when one needs more care?",
-   "workstream": "demand",
-   "lane": "demand",
-   "source": "plan",
-   "key": "demand:couple-one-needs-more-care",
-   "priority": 2,
-   "evidence": "Four questions families asked in public on a national caregiver Q&A forum (asked Feb 2021, Jun 2022, Jul 2022, Mar 2018; read 1 Dec 2026). No guide on main (54 slugs) or drafts (56) covers couples moving together; assisted-living-cost-illinois and illinois-memory-care-assisted-living do not address it; DEMAND.md Open (2) and Done do not list it.",
-   "expected_tour_acquisition_value": "A couple deciding whether to move together is at the decision stage; a guide that answers it brings decision-stage families to the site and the tour path",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "topic line committed under DEMAND.md ## Open on drafts (third open topic) and pushed before 10:45 UTC",
-   "score": 9.0,
-   "status": "ready",
-   "found_utc": "2026-12-01T09:44Z"
   }
  ],
  "completed": [
@@ -10114,6 +10095,33 @@
    },
    "done_utc": "2026-12-01T06:28Z",
    "minutes": 7
+  },
+  {
+   "id": "ACQ-365",
+   "task": "Add to DEMAND.md Open on drafts the evidence-backed topic: our parents want to move together but only one needs assisted living or memory care: can an Illinois couple live together, how is it priced, and what happens when one needs more care?",
+   "workstream": "demand",
+   "lane": "demand",
+   "source": "plan",
+   "key": "demand:couple-one-needs-more-care",
+   "priority": 2,
+   "evidence": "Four questions families asked in public on a national caregiver Q&A forum (asked Feb 2021, Jun 2022, Jul 2022, Mar 2018; read 1 Dec 2026). No guide on main (54 slugs) or drafts (56) covers couples moving together; assisted-living-cost-illinois and illinois-memory-care-assisted-living do not address it; DEMAND.md Open (2) and Done do not list it.",
+   "expected_tour_acquisition_value": "A couple deciding whether to move together is at the decision stage; a guide that answers it brings decision-stage families to the site and the tour path",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "topic line committed under DEMAND.md ## Open on drafts (third open topic) and pushed before 10:45 UTC",
+   "score": 9.0,
+   "status": "done",
+   "found_utc": "2026-12-01T09:44Z",
+   "result": "Added the topic 'couple moving together when only one needs assisted living or memory care' under DEMAND.md ## Open on drafts (commit 0cedca0, pushed 1 Dec 2026 before the 10:45 UTC routine window). Evidence: four questions families asked in public on a national caregiver Q&A forum (asked 2018-03, 2021-02, 2022-06, 2022-07; titles read 1 Dec 2026), recorded by type, venue kind and date only. No guide on main or drafts covers it; Open now holds 3 topics (the limit). The 6 AM drafts routine writes it; Joseph's publishing rules unchanged.",
+   "deliverable": {
+    "type": "demand_topic",
+    "ref": "drafts 0cedca0"
+   },
+   "lesson": "Caring.com answers pages answer 403 to fetches from here; the national caregiver forum's question pages give a readable 'Asked <month year>' line.",
+   "done_utc": "2026-12-01T09:44Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -10124,7 +10132,7 @@
   "picked": "none",
   "why": "Worked: publish plan +0, draft-review +0, demand-questions +0 (driving-review topic: no allowed source host); stopped: no-worthwhile-work; resume: 09:35Z demand planner"
  },
- "last_verified_action": "ACQ-364 done 2026-12-01T06:28Z: Ported pay-for-memory-care-illinois (packet publish-ready after corrections, Corrections verified, drafts 162cf86) into open batch #120 as 9336734 (description…",
+ "last_verified_action": "ACQ-365 done 2026-12-01T09:44Z: Added the topic 'couple moving together when only one needs assisted living or memory care' under DEMAND.md ## Open on drafts (commit 0cedca0, pushed 1 Dec 202…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -10889,10 +10897,10 @@
    "holder": "cse_014eaiSemyuTywGjdpV4Mhgb",
    "utc": "2026-12-01T09:44Z",
    "since_utc": "2026-12-01T09:42Z",
-   "current": {
-    "what": "plan:demand",
-    "since_utc": "2026-12-01T09:44Z"
-   }
+   "productive_min": 1,
+   "deliverables": [
+    "demand_topic:drafts 0cedca0"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-01T03:59Z"
