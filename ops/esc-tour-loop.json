@@ -389,9 +389,10 @@
    "executor": "worker (research and preparation only)",
    "source": "supervisor",
    "lane": "build",
-   "status": "ready",
+   "status": "waiting_on_data",
    "found_utc": "2026-12-01T02:39Z",
-   "not_before_utc": "2026-12-01T11:00Z"
+   "not_before_utc": "2026-12-01T12:00Z",
+   "note_append": "2026-12-01 cse_014eaiSbfojctuvGiy8ugnLM: precondition not met at 02:44Z. ACQ-334's page assisted-living-quote-checklist-illinois is on drafts (02fcc6e) only: not in main's build-guides.py (main 12499a5), live URL /guides/assisted-living-quote-checklist-illinois/ returns 404. Recheck after the 05:00Z package cut is merged and published; ready when the slug is in main's build-guides.py."
   },
   {
    "id": "ACQ-349",
@@ -10477,7 +10478,11 @@
   "lock": {
    "holder": "cse_014eaiSbfojctuvGiy8ugnLM",
    "utc": "2026-12-01T02:43Z",
-   "since_utc": "2026-12-01T02:43Z"
+   "since_utc": "2026-12-01T02:43Z",
+   "current": {
+    "what": "ACQ-348",
+    "since_utc": "2026-12-01T02:43Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-11-30T16:13Z"
