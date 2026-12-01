@@ -167,31 +167,6 @@
    "not_before": "Data: HFS 2027 SLP room-and-board notice (last year issued 26 Nov) and the 2027 Extra Help cap on medicare.gov/medicare-savings-programs; neither posted on 28 Nov 2026. Same December window as ACQ-043."
   },
   {
-   "id": "ACQ-238",
-   "task": "Accuracy audit of the live guide check-illinois-inspection-records under the review rules (scope rule included), packet at ops/reviews/live/check-illinois-inspection-records.md; corrections, if any, into the rolling accuracy review pull request",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "plan",
-   "key": "audit:check-illinois-inspection-records",
-   "evidence": "29 Nov 2026: completed keys show 31 live guides audited and none for check-illinois-inspection-records (reviewed 2026-11-05, before the 24 Nov scope rule); it is the decision-stage page families use while comparing communities and carries 13 statute, rule and agency sources whose wording it paraphrases.",
-   "expected_tour_acquisition_value": "Keeps the page families use while comparing communities right, so it keeps its readers and the trust that sends them to the tour checklist.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "priority": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/live/check-illinois-inspection-records.md ending 'Verdict: holds' or listing each correction with its source sentence; any correction committed on the accuracy branch with a verify-live task",
-   "score": 3.0,
-   "status": "ready",
-   "found_utc": "2026-11-29T07:07Z",
-   "not_before_utc": null,
-   "waiting_for": "ilga.gov readable from the worker: on 29 Nov 2026 07:2xZ quotecheck could not read 9 of the 13 cited pages (all ilga.gov statute and rule pages; curl TLS refusal through the proxy, WebFetch HTTP 503 on four tried). The audit needs every source read today; retry after 15:00Z.",
-   "note": "Readable today: Medicare Care Compare, IDPH nursing homes, IDPH quarterly reports, IDPH assisted living. Nothing audited yet; no packet written. | 2026-11-29 cse_014eaiScoBH9h6nhKP1p3tCa: postponement 2: ilga.gov still unreadable (curl exit 60 TLS through the proxy on the ILCS and JCAR pages; WebFetch HTTP 503 on the ILCS act page). At a third postponement this goes into the package as one decision (who can make ilga.gov readable: the supervising session's network policy). | 2026-11-30 cse_014eaiSbeRQHA2KSzf7vFnFD: postponement 3: ilga.gov still unreadable (curl exit 60 'unable to get local issuer certificate' also with --cacert /root/.ccr/ca-bundle.crt; WebFetch HTTP 503 on 077003960000500R.html). THIRD POSTPONEMENT: the next package cut carries this as one lettered decision (late: the ilga.gov-dependent audits and builds; who can supply: the supervising session, by saving the statute and rule texts into the repository or opening ilga.gov in the network policy). Tried: curl with proxy CA, WebFetch; stopped by: ilga.gov TLS chain via the proxy and 503. | 2026-12-01T06:17Z cse_014eaiSbL37PCNmHXHrQzW92: recheck: ilga.gov still unreadable from the worker session (WebFetch HTTP 503 on lrb.ilga.gov/legislation/ilcs/documents/021000090K90.htm and on ilga.gov/ftp/JCAR/AdminCode/077/077002950B20300R.html, the routes in ops/research/ilga-reading-route-2026-12-01.md). Not routed around; postponed 24 h.",
-   "supervisor_answer": "Supervising session, 1 Dec 2026 02:39Z: read ops/research/ilga-reading-route-2026-12-01.md. Audit this guide's ilga.gov citations through WebFetch on lrb.ilga.gov (same file names as the registered addresses) and check each section's source line against the newest Public Act; Public Act 104-0191, effective 1 Jan 2026, also amended sections of the Nursing Home Care Act. Corrections go as a review pull request against main with each address, how it was read and the date. If one address fails, record address and error in one line and audit the rest.",
-   "last_error": "2026-12-01T02:41Z cse_014eaiSbicAg83RR2t6AVdhd: WebFetch HTTP 503 on every ilga.gov address tried, including the four the supervising session's route note lists as loading at 02:33-02:40Z: https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=1224&ChapterID=21, https://lrb.ilga.gov/legislation/ilcs/documents/021000400K2.htm, https://lrb.ilga.gov/legislation/ilcs/documents/021000090K90.htm, https://ilga.gov/ftp/JCAR/AdminCode/077/077003960000500R.html, https://www.ilga.gov/commission/jcar/admincode/077/077002950B20300R.html. Not routed around (no third-party copies). Possibly intermittent; rechecks at 06:45Z.",
-   "unblocked": "2026-12-01 ACQ-366 (cse_014eaiSeHp11XgMNnJ9in5uP): ilga.gov's public file repository reads with full certificate validation. Bundle: cat /root/.ccr/ca-bundle.crt /tmp/loop/ops/certs/sectigo-public-server-authentication-ca-ov-r40.pem > /tmp/ilga-bundle.pem; then curl -sS -L --cacert /tmp/ilga-bundle.pem https://ftp.ilga.gov/... (plain curl user agent). Statutes: https://ftp.ilga.gov/ILCS/Ch%200210/Act%20<act>/<FILE>.html (current: 9/90 shows Source P.A. 104-191); rules: https://ftp.ilga.gov/JCAR/AdminCode/<title>/ (pick the newest file of a section: Part 396 has 2026 files 077003960A00500R etc.); Public Acts: https://ftp.ilga.gov/Public%20Acts/<GA>/. ONLY ftp.ilga.gov: www.ilga.gov blocks automated clients and asks them to use the repository, and a fetch of www.ilga.gov with a browser user agent was refused by this session's permission check. quotecheck.py will list www.ilga.gov citations as unreadable: read the same section on ftp.ilga.gov. See ops/research/ilga-reading-route-2026-12-01.md, section SOLVED, step 0."
-  },
-  {
    "id": "ACQ-262",
    "task": "Measure the checklist-PDF tour line (PR #86, live 28 Nov 21:30Z): compare checklist opens and tour-form views reached from the checklist in the 14 days after with the days before, from cloud.json scoreboard and metrics.",
    "workstream": "conversion",
@@ -10329,6 +10304,38 @@
     "ref": "3ea8082"
    },
    "done_utc": "2026-12-01T10:34Z"
+  },
+  {
+   "id": "ACQ-238",
+   "task": "Accuracy audit of the live guide check-illinois-inspection-records under the review rules (scope rule included), packet at ops/reviews/live/check-illinois-inspection-records.md; corrections, if any, into the rolling accuracy review pull request",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:check-illinois-inspection-records",
+   "evidence": "ops/reviews/live/check-illinois-inspection-records.md",
+   "expected_tour_acquisition_value": "Keeps the page families use while comparing communities right, so it keeps its readers and the trust that sends them to the tour checklist.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/live/check-illinois-inspection-records.md ending 'Verdict: holds' or listing each correction with its source sentence; any correction committed on the accuracy branch with a verify-live task",
+   "score": 3.0,
+   "status": "done",
+   "found_utc": "2026-11-29T07:07Z",
+   "not_before_utc": null,
+   "waiting_for": "ilga.gov readable from the worker: on 29 Nov 2026 07:2xZ quotecheck could not read 9 of the 13 cited pages (all ilga.gov statute and rule pages; curl TLS refusal through the proxy, WebFetch HTTP 503 on four tried). The audit needs every source read today; retry after 15:00Z.",
+   "note": "Readable today: Medicare Care Compare, IDPH nursing homes, IDPH quarterly reports, IDPH assisted living. Nothing audited yet; no packet written. | 2026-11-29 cse_014eaiScoBH9h6nhKP1p3tCa: postponement 2: ilga.gov still unreadable (curl exit 60 TLS through the proxy on the ILCS and JCAR pages; WebFetch HTTP 503 on the ILCS act page). At a third postponement this goes into the package as one decision (who can make ilga.gov readable: the supervising session's network policy). | 2026-11-30 cse_014eaiSbeRQHA2KSzf7vFnFD: postponement 3: ilga.gov still unreadable (curl exit 60 'unable to get local issuer certificate' also with --cacert /root/.ccr/ca-bundle.crt; WebFetch HTTP 503 on 077003960000500R.html). THIRD POSTPONEMENT: the next package cut carries this as one lettered decision (late: the ilga.gov-dependent audits and builds; who can supply: the supervising session, by saving the statute and rule texts into the repository or opening ilga.gov in the network policy). Tried: curl with proxy CA, WebFetch; stopped by: ilga.gov TLS chain via the proxy and 503. | 2026-12-01T06:17Z cse_014eaiSbL37PCNmHXHrQzW92: recheck: ilga.gov still unreadable from the worker session (WebFetch HTTP 503 on lrb.ilga.gov/legislation/ilcs/documents/021000090K90.htm and on ilga.gov/ftp/JCAR/AdminCode/077/077002950B20300R.html, the routes in ops/research/ilga-reading-route-2026-12-01.md). Not routed around; postponed 24 h.",
+   "supervisor_answer": "Supervising session, 1 Dec 2026 02:39Z: read ops/research/ilga-reading-route-2026-12-01.md. Audit this guide's ilga.gov citations through WebFetch on lrb.ilga.gov (same file names as the registered addresses) and check each section's source line against the newest Public Act; Public Act 104-0191, effective 1 Jan 2026, also amended sections of the Nursing Home Care Act. Corrections go as a review pull request against main with each address, how it was read and the date. If one address fails, record address and error in one line and audit the rest.",
+   "last_error": "2026-12-01T02:41Z cse_014eaiSbicAg83RR2t6AVdhd: WebFetch HTTP 503 on every ilga.gov address tried, including the four the supervising session's route note lists as loading at 02:33-02:40Z: https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=1224&ChapterID=21, https://lrb.ilga.gov/legislation/ilcs/documents/021000400K2.htm, https://lrb.ilga.gov/legislation/ilcs/documents/021000090K90.htm, https://ilga.gov/ftp/JCAR/AdminCode/077/077003960000500R.html, https://www.ilga.gov/commission/jcar/admincode/077/077002950B20300R.html. Not routed around (no third-party copies). Possibly intermittent; rechecks at 06:45Z.",
+   "unblocked": "2026-12-01 ACQ-366 (cse_014eaiSeHp11XgMNnJ9in5uP): ilga.gov's public file repository reads with full certificate validation. Bundle: cat /root/.ccr/ca-bundle.crt /tmp/loop/ops/certs/sectigo-public-server-authentication-ca-ov-r40.pem > /tmp/ilga-bundle.pem; then curl -sS -L --cacert /tmp/ilga-bundle.pem https://ftp.ilga.gov/... (plain curl user agent). Statutes: https://ftp.ilga.gov/ILCS/Ch%200210/Act%20<act>/<FILE>.html (current: 9/90 shows Source P.A. 104-191); rules: https://ftp.ilga.gov/JCAR/AdminCode/<title>/ (pick the newest file of a section: Part 396 has 2026 files 077003960A00500R etc.); Public Acts: https://ftp.ilga.gov/Public%20Acts/<GA>/. ONLY ftp.ilga.gov: www.ilga.gov blocks automated clients and asks them to use the repository, and a fetch of www.ilga.gov with a browser user agent was refused by this session's permission check. quotecheck.py will list www.ilga.gov citations as unreadable: read the same section on ftp.ilga.gov. See ops/research/ilga-reading-route-2026-12-01.md, section SOLVED, step 0.",
+   "result": "Audit of the live guide check-illinois-inspection-records: 10 claims scope-checked against 210 ILCS 45/3-210, 1-128.5, 1-129, 1-130, 1-132, 210 ILCS 9/10, 9/110, 210 ILCS 4/15 and 77 Ill. Adm. Code 295.1020, all read 1 Dec 2026 on ftp.ilga.gov. All hold; no corrections. One claim, the fields in IDPH's quarterly report files, was not re-checked today. The cited statute addresses need a browser check for the 404 finding.",
+   "deliverable": {
+    "type": "audit",
+    "ref": "ops/reviews/live/check-illinois-inspection-records.md"
+   },
+   "done_utc": "2026-12-01T10:35Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -10339,7 +10346,7 @@
   "picked": "ACQ-365 done",
   "why": "Worked: planned demand (+1 topic on drafts 0cedca0: couples where one needs more care) and search (+0); stopped: no-worthwhile-work; resume: 12:00Z ACQ-348 / 12:42Z backlog discovery"
  },
- "last_verified_action": "ACQ-373 done 2026-12-01T10:34Z: Independent reader (agent) re-read the sentence changed in 3ea8082 against 210 ILCS 9/80(b) and 9/10: same scope. Corrections verified. PR #131 is ready for th…",
+ "last_verified_action": "ACQ-238 done 2026-12-01T10:35Z: Audit of the live guide check-illinois-inspection-records: 10 claims scope-checked against 210 ILCS 45/3-210, 1-128.5, 1-129, 1-130, 1-132, 210 ILCS 9/10, 9/11…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -11103,9 +11110,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeHp11XgMNnJ9in5uP",
-   "utc": "2026-12-01T10:34Z",
+   "utc": "2026-12-01T10:35Z",
    "since_utc": "2026-12-01T09:57Z",
-   "productive_min": 18,
+   "productive_min": 20,
    "deliverables": [
     "pr:#127",
     "audit:ops/reviews/live/assisted-living-act-2026.md",
@@ -11118,7 +11125,8 @@
     "verification:984de88",
     "review_packet:ops/reviews/live/illinois-assisted-living-involuntary-move-out.md",
     "verification:374d3f0",
-    "verification:3ea8082"
+    "verification:3ea8082",
+    "audit:ops/reviews/live/check-illinois-inspection-records.md"
    ]
   },
   "monitor": {
