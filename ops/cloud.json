@@ -6,8 +6,8 @@
   "note": "tour-request alerts: sha256(message id) and time only"
  },
  "metrics": {
-  "last_utc": "2026-11-30T16:12Z",
-  "window_utc": "2026-11-30T04:29Z/2026-11-30T16:12Z",
+  "last_utc": "2026-12-01T03:59Z",
+  "window_utc": "2026-11-30T16:12Z/2026-12-01T03:59Z",
   "note": "incremental since previous window; Netlify topk urls_with_query + user_agents + request logs",
   "per_tag": {
    "fb-wil-1118": {
@@ -122,7 +122,7 @@
   "assessment_completions": 0,
   "tour_form_views": 0,
   "tour_requests": 0,
-  "genuine_detail": "30 Nov 04:29Z-16:12Z: 0 genuine visitors counted. No tour-path beacon of any kind (landed, tour-questions, checklist, assessment, tour form, inquiry) in the window. The Rogers Park post (F-1130-01, fb-rp-1130, posted by the operator today) drew 9 fbclid fetches of the Medicare guide, all from one desktop Chrome/139 user agent at 8-36 ms with no beacon and only 2 stylesheet loads (link-checker pattern, not counted); 46 requests from an old iPhone OS 13 user agent from SG/KR/HK/CN (scanner); 7 wp-admin probes. No Tour Inquiry email in 3 days.",
+  "genuine_detail": "30 Nov 16:12Z-1 Dec 03:57Z: 0 genuine visitors counted. No /t/ beacon of any kind in the window (urls_with_query on all eight beacon files and on text/plain: none). Guide pages load only nav.js, which sends no beacon, so guide-only visits are invisible to the beacon count; browser guide hits without beacons are not counted (rule of earlier monitors). Probable but uncounted: one Google visit (?shem= link) to the supportive-living guide at 23:10Z with 7 asset loads, then the home page. Not genuine: an iPhone OS 13 user agent (51 req) fetching ?tour=independent and ?from=il-guide about every 10 minutes 19:21Z-22:34Z (scanner); a 3-second burst of 4 pages at 00:22Z and 2 at 00:30Z (check pattern). 0 Tour Inquiry emails in 3 days.",
   "tour_path_read": "TOUR-PATH READ (worker, 27 Nov 2026, frontier F03): the site records each tour-path step as a GET of a beacon file /t/<event>.txt?s=<arrival tag> (app.js, assessment.js, paying-nav.js on main). Read them with the Netlify observability tool: get-topk, query_name urls_with_query, one URL filter per event (filters on the same field are ORed), e.g. https://evanstonseniorcareguide.com/t/checklist-click.txt, /t/assessment-started.txt, /t/assessment-completed.txt, /t/direct-inquiry-form-view.txt, /t/plan-visit-form-view.txt, /t/inquiry-submitted.txt, /t/landed.txt, /t/viewed-tour-questions.txt. The key's ?s= value is the arrival channel. An event absent from the result had 0 requests in the window: record 0, not null. Map: checklist_opens = checklist-click beacons (plus browser fetches of the PDF from an outside link such as fbclid, named in the note); assessment_starts = assessment-started; tour_form_views = direct-inquiry-form-view + plan-visit-form-view; tour_requests = inquiry-submitted (Gmail stays the check). Netlify keeps 24 hours, so a window older than that stays null."
  },
  "summary": {
@@ -132,8 +132,8 @@
  "site": {
   "fail_count": 0,
   "down_since_utc": null,
-  "last_check_utc": "2026-11-30T16:25Z",
-  "last_check_method": "curl (loop worker cse_014eaiSb4dQ4dKape9YFcvQc): home 200, ?tour=form 200, /assisted-living-evanston/ 200, checklist PDF 200 application/pdf, #assessment present; new /guides/nursing-homes-evanston/ 200; Netlify 04:29Z-16:12Z: 808 req (457 page-preview, 93 tooling, 88 other, 77 browser, 49 crawler, 44 ai-agent); 0 5xx"
+  "last_check_utc": "2026-12-01T03:59Z",
+  "last_check_method": "curl (loop worker cse_014eaiSamNaDku8fucFuxeHP): home 200, ?tour=form 200, /assisted-living-evanston/ 200, checklist PDF 200 application/pdf; Netlify 30 Nov 16:12Z-1 Dec 03:57Z: 423 req (159 page-preview, 140 browser, 45 ai-agent, 42 tooling, 21 crawler, 16 other); 0 5xx"
  },
  "recovery": {
   "last_attempt_utc": "2026-11-18T01:39Z",
@@ -229,7 +229,6 @@
  },
  "demand_candidates": [],
  "log": [
-  "2026-11-27T06:27Z worker monitor: site OK (no 5xx); 2 genuine visitors (1 returning direct, 1 Facebook checklist open); 0 tour requests; 0 org replies; no merges (#78-#92 open, all clean; package #91 waiting); Search Console read 25 Nov 20:35Z already recorded; operator last run 03:34Z",
   "2026-11-26T17:35Z worker monitor: site OK (no 5xx, 0 browser 404s); 6 genuine visitors (5 fb-nsh-1126, 1 direct); 0 tour requests; 0 org replies; no merges (#78-#92 open, all clean; package #91 waiting); Search Console read 25 Nov 20:35Z already recorded; operator last run 17:08Z",
   "2026-11-26T00:28Z worker monitor: site OK (no 5xx); 5 genuine visitors 25 Nov (3 fb-evsk-1125, 1 search, 1 direct); 0 tour requests; 0 org replies; no merges (#78-#91 open, all clean); Search Console read 20:35Z recorded (1242 impressions, 2 clicks, 28-day); operator last run 23:37Z",
   "2026-11-25T06:26Z worker monitor: site OK (no 5xx); 1 probable genuine visitor (Google search, complaint guide); 0 tour requests; 0 org replies; no merges (#78-#91 open, all clean); operator last run 03:40Z",
@@ -288,7 +287,8 @@
   "2026-11-29T16:46Z worker monitor: site 200 (home, tour form, AL Evanston, checklist PDF); ~4 genuine visitors (Facebook, fb-lkf-1129); 0 tour requests (Gmail 3d: none); 0 org replies; #102 merged 09:44Z and live 12:30Z; worker PRs #105-#109 open and clean",
   "2026-11-30T01:23Z worker cse_014eaiSfB6D77P4U5AcVa1tP: FOR THE SUPERVISOR: PJ10 step 2 (opt-in reminder list) is specified in research/reminder-list-spec.md on drafts (868d66a); building it changes the privacy notice and what the site collects, which the worker may not, so the build is yours; the postal address is Joseph's.",
   "2026-11-30T04:29Z worker monitor: site OK; 1 genuine visitor (Facebook fb-lkf-1129, Lake Forest area, checklist opened); 0 tour requests; 0 org replies; no merges (#104-#113 open, all mergeable); Search Console read 25 Nov 20:35Z already recorded; operator last run 03:40Z",
-  "2026-11-30T16:25Z worker monitor: site OK (no 5xx; new nursing-homes-evanston page live); 0 genuine visitors (no beacons; fb-rp-1130 fetched only by a link checker); 0 tour requests; 0 org replies; #119 merged 15:00Z and live 15:31Z (#105 in it); #106, #109, #112, #104 open; Search Console read 25 Nov 20:35Z already recorded; operator last run 15:28Z"
+  "2026-11-30T16:25Z worker monitor: site OK (no 5xx; new nursing-homes-evanston page live); 0 genuine visitors (no beacons; fb-rp-1130 fetched only by a link checker); 0 tour requests; 0 org replies; #119 merged 15:00Z and live 15:31Z (#105 in it); #106, #109, #112, #104 open; Search Console read 25 Nov 20:35Z already recorded; operator last run 15:28Z",
+  "2026-12-01T03:59Z worker monitor: site OK (no 5xx); 0 genuine visitors counted (no beacons; 1 probable Google visit to a guide, uncounted); 0 tour requests; 0 org replies; #104 merged 1 Dec 01:24Z; #106, #109, #112, #120, #121, #122 open and clean; Search Console read 25 Nov 20:35Z already recorded; operator last run 03:34Z"
  ],
  "facebook_interruptions_past": [
   {
@@ -315,8 +315,8 @@
  "outreach_watch": {
   "alerted": [],
   "replies_alerted": [],
-  "last_utc": "2026-11-30T16:25Z",
-  "note": "no org replies (inbox 3d: 21 threads, none in the 13 sent outreach threads)"
+  "last_utc": "2026-12-01T03:59Z",
+  "note": "no org replies (inbox 3d: 17 threads, none in the 13 sent outreach threads)"
  },
  "facebook_interruption": {
   "since_utc": "2026-11-19T16:22Z",
@@ -462,7 +462,7 @@
     "assessment_starts": 0,
     "tour_form_views": 0,
     "tour_requests": 0,
-    "note": "00:00-10:12 Chicago (worker 16:25Z): 0 beacons of any kind; fb-rp-1130 post drew 9 fbclid fetches of the Medicare guide from one desktop link-checker user agent without beacons (not counted); 0 tour requests"
+    "note": "00:00-10:12 Chicago (worker 16:25Z): 0 beacons of any kind; fb-rp-1130 post drew 9 fbclid fetches of the Medicare guide from one desktop link-checker user agent without beacons (not counted); 0 tour requests; 10:12-21:57 Chicago (worker 1 Dec 03:57Z): 0 beacons; 1 probable Google visitor to the supportive-living guide (no beacon, not counted); scanner hits on ?tour=independent and ?from=il-guide not counted; 0 tour requests"
    }
   ],
   "totals": {
