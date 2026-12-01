@@ -91,3 +91,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F24 Hospitality, replies with no dead ends (1 Dec 2026): act. Three no-dead-end replies added to ops/proposals/first-reply-to-tour-request.md. ops/strategy/F24-hospitality-no-dead-ends.md
 - F25 How an Evanston apartment building gets a tour booked (1 Dec 2026): drop. Carry-overs already in L03a or not the guide's to offer. ops/strategy/F25-apartment-tour-paths.md
 - F26 What family caregivers say they need (1 Dec 2026): act. Top need is their own stress, top support respite; no waiting post spoke to either; P-EVSK-1209 for the 9 Dec slot. ops/strategy/F26-what-caregivers-need.md
+- F27 How a campus visit page invites a family (1 Dec 2026): drop. Self-guided companion (tour checklist) and group handouts (PJ08) already exist. ops/strategy/F27-campus-visit.md
