@@ -9658,7 +9658,8 @@ GUIDES = [
         "bridge": ("Finding out what is behind the changes in your parent is a "
                    "different question from knowing what kind of help or setting "
                    "they need now."),
-        "reviewed": "2026-11-29",
+        "reviewed": "2026-12-01",
+        "listed": "2026-11-29",
         "title": "Getting a Parent Evaluated for Dementia in Illinois",
         "h1": "How do we get our parent evaluated for dementia near Evanston?",
         "desc": ("The Medicare visits that check memory and their cost, why "
@@ -9680,7 +9681,7 @@ GUIDES = [
                    "Northwestern and Rush centres, both in Chicago, serve the Chicago "
                    "metropolitan area, which includes Cook County."),
         "sources": srcs("medicare_cog", "medicare_awv", "idoa_alz_dementia",
-                        "idph_alz_programs", "idph_alz_plan"),
+                        "idph_alz_programs", "idph_alz_plan", "evanston_dementia"),
         "body": [
             ("Why a provider should look first, even if you feel sure", [
                 "<p>The Illinois Department on Aging says: &ldquo;If you suspect a "
@@ -9840,6 +9841,16 @@ GUIDES = [
                 "counseling services, and gap filling services.&rdquo; To learn more, "
                 "it says to contact your local Area Agency on Aging, which it lets "
                 "you find with a map tool.</p>",
+                "<p>Close to home, the City of Evanston&rsquo;s Dementia Friendly "
+                "Evanston Resources page lists two memory caf&eacute;s. The Evanston "
+                "Virtual Memory Caf&eacute; meets &ldquo;Weekly on Thursdays from "
+                "2-3pm&rdquo; and, the page says, &ldquo;No registration is "
+                "required&rdquo;. OAsis, an in-person memory caf&eacute; at the "
+                "Robert Crown Community Center, meets &ldquo;Monthly on 3rd Saturday "
+                "from 1 pm &ndash; 2 pm&rdquo;; the page says to register by calling "
+                "847-448-8630 or online. The same page lists adult day services and "
+                "caregiver support groups, and gives the number of the City&rsquo;s "
+                "Senior Services division, 847-866-2919.</p>",
                 "<p>For a break for the family carer, the Department says: "
                 "&ldquo;Respite services are intended to provide caregivers with "
                 "short-term relief; the length and locations may vary, but respite "
