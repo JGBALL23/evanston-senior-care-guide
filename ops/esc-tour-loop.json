@@ -181,11 +181,12 @@
    "executor": "worker (research and preparation only)",
    "done_when": "guide built with build-guides.py on drafts under ROUTINE.md (or the topic entered in DEMAND.md Open when the session cannot finish a build), five checks and quotecheck pass, DEMAND line in Done in the build commit, review:<slug> task added",
    "score": 3.0,
-   "status": "waiting_on_owner",
+   "status": "ready",
    "priority": 2,
    "found_utc": "2026-11-28T06:45Z",
-   "waiting_for": "Joseph's own merge of pull request #104 (adds irs.gov to PRIMARY_HOSTS in check-guides.js on main; every suite passed on it). The supervising session wrote #104 on 29 Nov and the platform refused to let it merge its own change to a gate. NEVER put #104 into a package and never merge it. When main contains it, build the guide.",
-   "note": "2026-11-28 cse_014eaiScD9A2D9TRc6UYLPwd: evidence holds (three public family questions 2020-03-05, 2023-03-01, 2024-06-16; IRS Pub 502 for 2025 returns read 28 Nov: nursing home medical care; meals and lodging only when medical care is a principal reason; qualified long-term care services for a chronically ill individual under a plan of care; 7.5% of AGI floor). Not built: irs.gov is not an allowed citation host. Next package cut: one lettered decision, weighed against ACQ-118's (ilga.gov) for the one new decision a day. | 2026-11-28 cse_014eaiSbq7aqFJ2cxiVJ6Ley (calendar lens): tax season runs late January to mid April (strategy/calendar); a build, an independent review and a package take about three days, so a yes by about 10 Jan 2027 still puts the guide live before the season; no lettered decision for this was in the 28 Nov package."
+   "waiting_for": null,
+   "note": "2026-11-28 cse_014eaiScD9A2D9TRc6UYLPwd: evidence holds (three public family questions 2020-03-05, 2023-03-01, 2024-06-16; IRS Pub 502 for 2025 returns read 28 Nov: nursing home medical care; meals and lodging only when medical care is a principal reason; qualified long-term care services for a chronically ill individual under a plan of care; 7.5% of AGI floor). Not built: irs.gov is not an allowed citation host. Next package cut: one lettered decision, weighed against ACQ-118's (ilga.gov) for the one new decision a day. | 2026-11-28 cse_014eaiSbq7aqFJ2cxiVJ6Ley (calendar lens): tax season runs late January to mid April (strategy/calendar); a build, an independent review and a package take about three days, so a yes by about 10 Jan 2027 still puts the guide live before the season; no lettered decision for this was in the 28 Nov package.",
+   "note_append": "2026-12-01 ACQ-335: #104 merged at 01:24Z (main 12499a5, check-guides.js allows irs.gov): unblocked."
   },
   {
    "id": "ACQ-213",
@@ -412,21 +413,6 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-01T01:22Z",
    "note": "Chicago 30 Nov has its two new pages; ilga.gov unreadable 1 Dec 01:35Z (curl 000, WebFetch 503)."
-  },
-  {
-   "id": "ACQ-335",
-   "task": "Joseph's yes of 30 Nov 2026 (owner_decisions, utc 2026-12-01T01:19Z) carried out. (1) BYLINE (map T1): one review pull request against main that adds under each guide title the line proposed on 27 Nov: 'Written by Joseph Gonzales. Researched and drafted with AI tools; every quotation and figure is checked against its official source before publication.' with its link to the sourcing page; structured data and the footer disclosure stay consistent with it; nothing about Westminster Place changes. If owner_decisions later carries 'no AI line', the line reads 'Published by Joseph Gonzales.' with the same link. (2) PROFILE POST (map W1, note S02): one checked post text for his own profile, for the first Chicago day without a planned group post, tag warm-<MMDD>, with the standard disclosure; leave out the sentence 'Some of you have asked me...' (no record says so) and any statement about fees that the site's own disclosure does not make. (3) POSTING CAP (map L1): ops/state.json now allows 7 posts in 7 days (one a day, each group 7 days apart, unchanged): plan the PJ03 calendar for 7 a week, the free days first, each with a checked text. (4) Set map items L1, T1 and W1 to what now holds. #104 is merged (1 Dec 01:24Z): ACQ-212 (the tax guide) is no longer blocked.",
-   "workstream": "distribution",
-   "source": "supervisor",
-   "key": "owner-yes:30nov",
-   "priority": 1,
-   "evidence": "owner_decisions entry of 2026-12-01T01:19Z with his words; ops/state.json posting_cap as changed on 1 Dec; map items T1 (27 Nov, frontier F04), W1 (note S02) and L1 (note S11: 5 posts a week was binding 24-30 Nov, accepted posts brought 3.8 visitors each); pull request #104 merged at 01:24Z.",
-   "expected_tour_acquisition_value": "High: two more posts a week are worth about 7-8 visitors a week by note S11, about a quarter more than now; the byline is the trust signal that every result above ours shows (T1).",
-   "executor": "worker (research and preparation only)",
-   "done_when": "The byline pull request is open with every suite passing and sits in the next daily package; the profile post text and the texts for the free days are ready in ops/growth.json; the three map items are updated; ACQ-212 is ready.",
-   "lane": "distribution",
-   "status": "ready",
-   "found_utc": "2026-12-01T01:25Z"
   }
  ],
  "completed": [
@@ -9326,6 +9312,40 @@
    },
    "done_utc": "2026-12-01T01:22Z",
    "minutes": 11
+  },
+  {
+   "id": "ACQ-335",
+   "task": "Joseph's yes of 30 Nov 2026 (owner_decisions, utc 2026-12-01T01:19Z) carried out. (1) BYLINE (map T1): one review pull request against main that adds under each guide title the line proposed on 27 Nov: 'Written by Joseph Gonzales. Researched and drafted with AI tools; every quotation and figure is checked against its official source before publication.' with its link to the sourcing page; structured data and the footer disclosure stay consistent with it; nothing about Westminster Place changes. If owner_decisions later carries 'no AI line', the line reads 'Published by Joseph Gonzales.' with the same link. (2) PROFILE POST (map W1, note S02): one checked post text for his own profile, for the first Chicago day without a planned group post, tag warm-<MMDD>, with the standard disclosure; leave out the sentence 'Some of you have asked me...' (no record says so) and any statement about fees that the site's own disclosure does not make. (3) POSTING CAP (map L1): ops/state.json now allows 7 posts in 7 days (one a day, each group 7 days apart, unchanged): plan the PJ03 calendar for 7 a week, the free days first, each with a checked text. (4) Set map items L1, T1 and W1 to what now holds. #104 is merged (1 Dec 01:24Z): ACQ-212 (the tax guide) is no longer blocked.",
+   "workstream": "distribution",
+   "source": "supervisor",
+   "key": "owner-yes:30nov",
+   "priority": 1,
+   "evidence": "owner_decisions entry of 2026-12-01T01:19Z with his words; ops/state.json posting_cap as changed on 1 Dec; map items T1 (27 Nov, frontier F04), W1 (note S02) and L1 (note S11: 5 posts a week was binding 24-30 Nov, accepted posts brought 3.8 visitors each); pull request #104 merged at 01:24Z.",
+   "expected_tour_acquisition_value": "High: two more posts a week are worth about 7-8 visitors a week by note S11, about a quarter more than now; the byline is the trust signal that every result above ours shows (T1).",
+   "executor": "worker (research and preparation only)",
+   "done_when": "The byline pull request is open with every suite passing and sits in the next daily package; the profile post text and the texts for the free days are ready in ops/growth.json; the three map items are updated; ACQ-212 is ready.",
+   "lane": "distribution",
+   "status": "done",
+   "found_utc": "2026-12-01T01:25Z",
+   "result": "All four parts done. (1) Byline: review PR #122 (claude/guide-byline, from main 12499a5) puts the approved line 'Written by Joseph Gonzales. Researched and drafted with AI tools; every quotation and figure is checked against its official source before publication.' with a link to /sourcing/ under the title of all 54 guides; /sourcing/ gains 'Who writes the guides' saying the same; Article structured data (author Joseph Gonzales, publishingPrinciples /sourcing/) and the footer disclosure unchanged and consistent; nothing about Westminster Place changes; no review dates, sitemap or /guides/ index move. Every suite passed. (2) Profile post P-PROFILE-WARM ready in growth.json (warm-<MMDD>, first free Chicago day from 1 Dec). (3) Cap 7 a week: 1-7 Dec has one checked text per day (new P-HP-1204 Highland Park costs, P-WNK-1206 Winnetka rehab); 8-14 Dec slot plan in the growth.json log. (4) T1 done, W1 and L1 act; ACQ-212 ready (#104 merged).",
+   "verdicts": {
+    "T1": "done (PR #122)",
+    "W1": "act (text ready)",
+    "L1": "act (cap applied, calendar 7 a week)"
+   },
+   "sources": [
+    "main 12499a5 build-guides.py",
+    "medicare.gov/coverage/skilled-nursing-facility-snf-care read 1 Dec 2026",
+    "live pages /, /guides/senior-care-cost-calculator/, /guides/nursing-homes-evanston/ read 1 Dec 2026"
+   ],
+   "evidence_checks": "node test.js 768/768; node check-guides.js 4296 passed 0 failed; tools/test_paying_nav.js 353/353; direct_inquiry_consistency 29/29; all tools/test_*.mjs and test_*.py passed; check-mobile-nav.py not run here (websockets missing)",
+   "lesson": "The operator's state.json next_actions and the growth.json calendar can name different days for the same group (Edgewater Tue 1 vs Sat 5 Dec); a post text for a 'free day' should say which day it takes in each case.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#122; growth.json P-PROFILE-WARM, P-HP-1204, P-WNK-1206"
+   },
+   "done_utc": "2026-12-01T01:31Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -9336,7 +9356,7 @@
   "picked": "ACQ-333 done; ACQ-334 added waiting_on_data; ACQ-331 updated",
   "why": "Worked: ACQ-333 done (PR #121 assessment name, next step and sibling line; 6 January post texts banked; ACQ-334 queued; S14 folded into ACQ-331); stopped: no-worthwhile-work; resume: monitor 04:13Z, package cut 05:00Z, new Chicago day 06:00Z"
  },
- "last_verified_action": "ACQ-333 done 2026-12-01T01:22Z: (1) One name and a named next step for the assessment, plus (2) the send-to-a-sibling line: PR #121 (claude/assessment-name-and-share, b49d407, from main 71be5…",
+ "last_verified_action": "ACQ-335 done 2026-12-01T01:31Z: All four parts done. (1) Byline: review PR #122 (claude/guide-byline, from main 12499a5) puts the approved line 'Written by Joseph Gonzales. Researched and dra…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -9723,9 +9743,9 @@
     "id": "T1",
     "lane": "search",
     "class": "visible byline and review line on guides (trust signal for money and health queries)",
-    "status": "owner",
-    "note": "27 Nov (frontier F04, worker cse_014eaiSbgkYkmzevMK2yQoyV): every result above ours for the top Medicare queries shows a visible writer and reviewer line (Healthline: Medically reviewed by ... / Written by ...; Caring.com: Written by / Reviewed by; NerdWallet: Written by + Fact Checked; Humana: Written by: Humana + editorial standards). Our guides name the author only in structured data and in the footer disclosure. Proposed lettered decision for the next package cut (it names Joseph and says how the guides are made, so nothing is built): add under each guide title the line \"Written by Joseph Gonzales. Researched and drafted with AI tools; every quotation and figure is checked against its official source before publication.\" with a link to the sourcing page of ACQ-190. Yes changes one line on every guide; about 1 minute. The buildable, non-personal part (sourcing page, publishingPrinciples) is ACQ-190.",
-    "checked_utc": "2026-11-27T18:27Z"
+    "status": "done",
+    "note": "2026-12-01T01:31Z (ACQ-335): Joseph said yes on 30 Nov 2026 (owner_decisions 2026-12-01T01:19Z). Review PR #122 (claude/guide-byline) adds the approved line under every guide title, linked to /sourcing/, which gains a 'Who writes the guides' section; structured data and footer unchanged and consistent; every suite passed (check-mobile-nav.py not run here: websockets missing). Enters the next daily package. Measure: CTR of /guides/does-medicare-pay-for-senior-care/ (781 impressions, 0 clicks in the 25 Nov read) in the first Search Console read 28 days after it is live. Earlier: 27 Nov frontier F04 found every result above ours shows a writer line.",
+    "checked_utc": "2026-12-01T01:31Z"
    },
    {
     "id": "T2",
@@ -9786,17 +9806,17 @@
     "id": "W1",
     "lane": "distribution",
     "class": "warm outreach: Joseph shares the guide once with people who already know him, with a warm-<MMDD> ref tag",
-    "status": "owner",
-    "note": "1 Dec 2026 (frontier S02, worker cse_014eaiScovS4XD9jwFboYvDL): of the eight ways of getting leads, warm outreach is the only free one with nothing recorded (state.json actions: email 17, facebook_post 10, none to his own contacts). Needs his contacts and his voice; text and test in ops/strategy/S02-eight-lead-sources.md. Tried: none of the worker's or operator's tools can reach people who know him. Reopen for the worker only to measure warm-* visitors for 14 days after he shares.",
-    "checked_utc": "2026-12-01T00:20Z"
+    "status": "act",
+    "note": "2026-12-01T01:31Z (ACQ-335): Joseph said yes on 30 Nov 2026 to one post on his own profile now. Text ready in growth.json ready P-PROFILE-WARM (tag warm-<MMDD>, first Chicago day without a group post from 1 Dec; S02 text without the unrecorded 'Some of you have asked me' sentence; standard disclosure only). Measure warm-* genuine visitors and tour-path steps for 14 days after it is posted; kill rule in ops/strategy/S02-eight-lead-sources.md (under 5 visitors: warm outreach closed).",
+    "checked_utc": "2026-12-01T01:31Z"
    },
    {
     "id": "L1",
     "lane": "distribution",
     "class": "posting cap: from 5 to 7 Facebook group posts in 7 days (still 1 a Chicago day, 1 per group per 7 days)",
-    "status": "owner",
-    "note": "1 Dec 2026 (frontier S11, worker cse_014eaiScovS4XD9jwFboYvDL): reach is the constraint (34 genuine visitors in nine days, 1 tour-form view); the cap of 5 in 7 days (state.json posting_cap, Joseph's rule of 17 Nov) was binding 24-30 Nov while about nine groups allow posts; accepted posts brought 3.8 visitors each. Worth about 7-8 visitors a week. Tried: the worker and operator cannot change his rule. Four-week test with kill rule in ops/strategy/S11-the-constraint.md. Candidate lettered decision for the next package.",
-    "checked_utc": "2026-12-01T00:25Z"
+    "status": "act",
+    "note": "2026-12-01T01:31Z (ACQ-335): Joseph said yes on 30 Nov 2026; ops/state.json posting_cap now 7 in 7 days (one a Chicago day, 7 days per group unchanged). PJ03 calendar now 7 a week: 1-7 Dec every day has a checked text in growth.json (new: P-PROFILE-WARM, P-HP-1204 Highland Park costs, P-WNK-1206 Winnetka rehab); 8-14 Dec slots in the growth.json log, texts 48 h out. Four-week test from 1 Dec, kill rule in ops/strategy/S11-the-constraint.md: if fb-* visitors per post fall below 2 for two weeks, propose returning to 5.",
+    "checked_utc": "2026-12-01T01:31Z"
    }
   ],
   "channel_yield": [
@@ -10100,8 +10120,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdcjVgT8nvMW8HQggU",
-   "utc": "2026-12-01T01:26Z",
-   "since_utc": "2026-12-01T01:26Z"
+   "utc": "2026-12-01T01:31Z",
+   "since_utc": "2026-12-01T01:26Z",
+   "productive_min": 4,
+   "deliverables": [
+    "pr:#122; growth.json P-PROFILE-WARM, P-HP-1204, P-WNK-1206"
+   ]
   },
   "monitor": {
    "last_utc": "2026-11-30T16:13Z"
@@ -15020,8 +15044,10 @@
     "outcome": "impressions, clicks, search visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     122
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-01T09:58Z",
     "last_planned_utc": "2026-11-29T09:58Z",
     "last_plan_result": "Read 29 Nov 2026: Make's Search Console read of 25 Nov (period to 22 Nov, already in scoreboard), main's build-guides.py and _dist titles, descriptions and h1 of the pages with impressions, and main's git log since 1 Nov. The Medicare-and-assisted-living query cluster (most of the 1,242 impressions…"
@@ -17484,7 +17510,7 @@
     "metric": "Genuine visitors per post by ref tag, checklist opens and tour-form views from them; posts removed or declined.",
     "why": "Scoreboard 23-26 Nov 2026: Facebook brought 16 of 25 genuine visitors; no other channel has produced a measured visitor. Frontier F05 left it on watch for operator supply.",
     "plan": "1 Investigate: which group posts brought visitors (ref tags), what each group's rules allow, which questions families ask there. 2 Strategy: a four-week calendar per town of genuinely useful posts answering real questions, each pointing to one sourced guide, within group rules. 3 Build: the post texts as prepared items for the outreach operator. 4 Execute only through the operator; measure each post; drop what does not work.",
-    "next_step": "Measure fb-rp-1130 at +24h/+48h (from 1 Dec 15:14Z); prepare the Sat 5 Dec Edgewater slot text when 48 h out (3 Dec 15:00Z)",
+    "next_step": "Cap 7 a week since 1 Dec (L1). Measure fb-rp-1130 at +24h/+48h (from 1 Dec 15:14Z) and each new tag (warm-*, fb-hp-1204, fb-wnk-1206); prepare texts for the 8-14 Dec slots 48 h ahead (Tue 8 Wilmette first, by 6 Dec 15:00Z)",
     "kill_when": "Four weeks of calendar with fewer than 10 genuine visitors in total, or group rules that forbid it.",
     "stage": "execute",
     "status": "waiting",
@@ -17519,6 +17545,12 @@
       "utc": "2026-11-30T00:17Z",
       "run": "cse_014eaiSegxHdk2mmAwtCTgLN",
       "result": "30 Nov 2026: second calendar slot covered. The 2 Dec Evanston/Skokie text P-EV-WTC holds until the who-to-call page is live (review PR #106 still open on 30 Nov), so the slot had no usable text. Prepared P-EVSK-1202-HOL (fb-evsk-1202), the holiday-visit first-week plan, calendar topic 2, checked today against medicare.gov yearly-wellness-visits and the Illinois Senior HelpLine page, landing 200. The operator uses it only if P-EV-WTC is still on hold. Slots now prepared: 30 Nov Rogers Park (Medicare), 2 Dec Evanston/Skokie (who-to-call or holiday), 3 Dec North Shore (OEP). Next unprepared slot: Sat 5 Dec Edgewater (calendar topic 1).",
+      "stage": "execute"
+     },
+     {
+      "utc": "2026-12-01T01:31Z",
+      "run": "cse_014eaiSdcjVgT8nvMW8HQggU",
+      "result": "Cap raised to 7 in 7 days on Joseph's yes of 30 Nov. Calendar 1-7 Dec filled one a day; three new checked texts in growth.json ready (P-PROFILE-WARM, P-HP-1204, P-WNK-1206); 8-14 Dec slot plan in the growth.json log.",
       "stage": "execute"
      }
     ],

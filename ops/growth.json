@@ -204,7 +204,8 @@
   "2026-11-30T06:50Z worker cse_014eaiSc5ZjdT36u7JJpZwyx: post_text P-LF-1207-B ready (Lake Forest, Mon 7 Dec, PJ11 form B, holiday first-week topic, tag fb-lf-1207b)",
   "2026-11-30T06:55Z worker cse_014eaiSc5ZjdT36u7JJpZwyx: proposal ops/proposals/cornerstone-northbrook-caregiver-check.md (home care agency class, first; Gmail draft on or after 1 Dec within 2 a day); elder-law ElderSmart DROP (own Medicaid explainers)",
   "2026-11-30T16:40Z worker cse_014eaiSb4dQ4dKape9YFcvQc: brief for 30 Nov; P-RP-1130 marked shipped (operator F-1130-01)",
-  "2026-12-01T01:40Z worker ACQ-333: 6 January post texts banked (status banked, venue unassigned): S09 levels 3, 4, 1 and S12 call, discharge, cost; two unsupported claims removed"
+  "2026-12-01T01:40Z worker ACQ-333: 6 January post texts banked (status banked, venue unassigned): S09 levels 3, 4, 1 and S12 call, discharge, cost; two unsupported claims removed",
+  "2026-12-01T01:31Z worker ACQ-335: cap now 7 in 7 days (Joseph's yes 30 Nov). Calendar 1-7 Dec, one a day: Tue 1 profile warm-1201 (or Edgewater if the operator keeps it on Tue, then profile Sat 5), Wed 2 Evanston/Skokie, Thu 3 North Shore OEP, Fri 4 Highland Park costs (P-HP-1204), Sat 5 Edgewater, Sun 6 Winnetka rehab (P-WNK-1206), Mon 7 Lake Forest. 8-14 Dec slots: Tue 8 Wilmette, Wed 9 Evanston/Skokie, Thu 10 North Shore, Fri 11 Highland Park, Sat 12 Edgewater, Sun 13 Winnetka, Mon 14 Rogers Park (Lake Forest Tue 15); texts prepared 48 h out."
  ],
  "ready": [
   {
@@ -573,6 +574,59 @@
    "landing": "/guides/senior-care-cost-calculator/",
    "claims_checked": "page: 'Illinois medians in CareScout's 2025 Cost of Care Survey', 1 to 10 years, 'Nothing you enter is stored, sent or counted', 'statewide medians, not Evanston prices and not any community's quote'",
    "text": "When a brother or sister asks \"what would assisted living even cost?\", this free calculator uses the Illinois medians from a 2025 national cost survey for the number of years you choose. No sign-up, and nothing you enter is stored. Statewide figures, not any community's prices.\n\nDisclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.\n\nhttps://evanstonseniorcareguide.com/guides/senior-care-cost-calculator/?ref=fb-<group>-<MMDD>-cost"
+  },
+  {
+   "type": "post_text",
+   "action_id": "P-PROFILE-WARM",
+   "for": "operator",
+   "status": "ready",
+   "venue": "profile (Joseph's own Facebook profile, his existing audience setting): the one profile post he said yes to on 30 Nov 2026 (owner_decisions utc 2026-12-01T01:19Z), before the profile's 30-day spacing ends on 17 Dec",
+   "not_before_utc": "2026-12-01T15:00Z",
+   "not_after_utc": "2026-12-16T23:00Z",
+   "use_when": "The first Chicago day from Tue 1 Dec with no group post: Tue 1 Dec if Edgewater stays on its Sat 5 Dec slot (P-EDG-1205-B), otherwise Sat 5 Dec. It counts toward the cap of 7 in 7 days like any post. Joseph posts it himself or the operator posts it for him as he arranges; once only.",
+   "tag_rule": "warm-<MMDD> with the posting date (warm-1201 on 1 Dec); replace it in the link",
+   "tag": "warm-1201",
+   "hook": "warm outreach to people who already know him (map W1, study S02); never posted",
+   "source": "ACQ-335, ESCG worker cse_014eaiSdcjVgT8nvMW8HQggU, 1 Dec 2026; S02 starting text without the sentence 'Some of you have asked me...' (no record says so)",
+   "text": "I've been building something on the side that I hope is useful to some of you: a free guide for families in Evanston and the North Shore who are starting to look at senior care for a parent. It explains the kinds of care, from independent living to nursing care, what they cost in Illinois and how families pay for it, including what Medicare does and does not cover, with the sources linked. There is a six-question assessment that takes about two minutes and asks for no name, email or phone number, and a free checklist of twelve questions to take on tours. If you know someone sorting this out for a parent, please pass it on.\n\nDisclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.\n\nhttps://evanstonseniorcareguide.com/?ref=warm-1201",
+   "checks": "Read 1 Dec 2026 on the live home page: 'independent living to nursing care', 'Answer 6 questions ... About two minutes', 'No name, no email, no phone number', 'Show the twelve questions' (tour checklist), costs and 'How people pay'; Medicare coverage guide live (/guides/does-medicare-pay-for-senior-care/). https://evanstonseniorcareguide.com/?ref=warm-1201 returned 200 on 1 Dec. No fee statement beyond the standard disclosure; nothing claimed about who asked. Disclosure before the link; link last (OP1).",
+   "lane": "distribution",
+   "project": "PJ03",
+   "created_utc": "2026-12-01T01:31Z"
+  },
+  {
+   "type": "post_text",
+   "action_id": "P-HP-1204",
+   "for": "operator",
+   "status": "ready",
+   "venue": "group:346720145710365 Highland Park neighborhood community page (PJ03, cap of 7 a week: free day Fri 4 Dec; never posted in this group; no rules posted, re-read on the day)",
+   "not_before_utc": "2026-12-04T15:00Z",
+   "not_after_utc": "2026-12-31T23:00Z",
+   "tag": "fb-hp-1204",
+   "hook": "care costs: the cost calculator (live since 30 Nov); not yet posted in any group",
+   "source": "ACQ-335, ESCG worker cse_014eaiSdcjVgT8nvMW8HQggU, 1 Dec 2026",
+   "text": "Highland Park families starting to plan for a parent's care: at the Illinois medians in CareScout's 2025 Cost of Care Survey, a year of assisted living costs $74,628, a semi-private nursing home room $99,645, and a non-medical caregiver at home for 44 hours a week $82,368. I put those figures into a free calculator that multiplies them by the number of years and a yearly increase you choose. They are statewide medians, not North Shore prices and not any community's quote, so use it for a first budget and then ask each place for its own rates. Nothing you type is stored or sent.\n\nDisclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.\n\nhttps://evanstonseniorcareguide.com/guides/senior-care-cost-calculator/?ref=fb-hp-1204",
+   "checks": "Read 1 Dec 2026 on the live guide /guides/senior-care-cost-calculator/ (200 with a ref): the three figures and 'statewide medians, not Evanston prices and not any community's quote'; 'Nothing you enter is stored, sent or counted'. The guide cites CareScout's 2025 survey and passed its reader review before #119. Highland Park in the first sentence; disclosure before the link; link last (OP1). Cap on 4 Dec: one a Chicago day, at most 7 in 7 days with the calendar below.",
+   "lane": "distribution",
+   "project": "PJ03",
+   "created_utc": "2026-12-01T01:31Z"
+  },
+  {
+   "type": "post_text",
+   "action_id": "P-WNK-1206",
+   "for": "operator",
+   "status": "ready",
+   "venue": "group:1316163449754368 What's Happening in Winnetka illinois (PJ03, cap of 7 a week: free day Sun 6 Dec; last post fb-wnk-1120 on 22 Nov, template A checklist; network rules: #employed, ads at most 2-3 a week)",
+   "not_before_utc": "2026-12-06T15:00Z",
+   "not_after_utc": "2026-12-31T23:00Z",
+   "tag": "fb-wnk-1206",
+   "hook": "short-term rehab after a hospital stay and how it is paid for (nursing-homes-evanston, live since 30 Nov); not yet posted in any group",
+   "source": "ACQ-335, ESCG worker cse_014eaiSdcjVgT8nvMW8HQggU, 1 Dec 2026",
+   "text": "Winnetka families: if a parent's hospital stay this winter ends with the word \"rehab\", it helps to know how it is paid for before the discharge planner calls. After a qualifying hospital stay, Medicare Part A can cover care in a Medicare-certified skilled nursing facility for up to 100 days in each benefit period. In 2026, under Original Medicare, that is $0 a day for days 1 to 20 after the Part A deductible and $217 a day for days 21 to 100; a Medicare Advantage plan may charge copayments in the first 20 days, so check with the plan. Medicare.gov also says Part A doesn't cover long-term or custodial care in a nursing home. I wrote a free guide for families near Evanston on how rehab and long-term stays are paid for, and how to check a facility on Medicare's Care Compare and in the Illinois Department of Public Health's records before choosing one.\n\n#employed Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.\n\nhttps://evanstonseniorcareguide.com/guides/nursing-homes-evanston/?ref=fb-wnk-1206",
+   "checks": "Read 1 Dec 2026: medicare.gov/coverage/skilled-nursing-facility-snf-care ('Days 1-20: You pay $0 each day after you pay the $1,736 deductible'; 'If you're in a Medicare Advantage Plan, you may be charged copayments during the first 20 days'; 'Days 21-100: You pay $217 each day ($222 in 2027)'; 'Part A limits SNF coverage to 100 days in each benefit period'). Custodial-care sentence and Care Compare/IDPH advice as on the live guide /guides/nursing-homes-evanston/ (200 on 1 Dec, merged with #119 after its reader review). 2026 figures: valid through 31 Dec. Winnetka in the first sentence; #employed per group rules; disclosure before the link; link last (OP1).",
+   "lane": "distribution",
+   "project": "PJ03",
+   "created_utc": "2026-12-01T01:31Z"
   }
  ]
 }
