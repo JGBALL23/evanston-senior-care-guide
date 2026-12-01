@@ -10868,6 +10868,174 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "pay-for-memory-care-illinois",
+        "bridge": ("Working out who pays for memory care is a separate question from "
+                   "whether your parent needs memory care, assisted living or "
+                   "something else right now."),
+        "reviewed": "2026-12-01",
+        "title": "How Do Families Pay for Memory Care in Illinois?",
+        "h1": "How do families pay for memory care in Illinois?",
+        "desc": ("What Medicare does not pay, where Illinois Medicaid can help "
+                 "(Supportive Living dementia care settings and nursing homes), "
+                 "VA Aid and Attendance, and insurance."),
+        "intent": "how to pay for memory care or dementia care for a parent in Illinois",
+        "answer": ("<strong>Mostly from the family&rsquo;s own money at first, with "
+                   "public help in a few specific places.</strong> Medicare.gov says "
+                   "plainly: &ldquo;Medicare doesn&rsquo;t pay for long-term "
+                   "care&rdquo;. In a licensed Illinois assisted living community, the "
+                   "Illinois Department of Public Health says the residents in both "
+                   "assisted living and memory care areas &ldquo;are private pay "
+                   "through an establishment contract&rdquo;. The places Illinois "
+                   "Medicaid can help are Supportive Living settings, some of which "
+                   "are certified as dementia care settings, and nursing homes. A "
+                   "veteran or surviving spouse on a VA pension may qualify for Aid "
+                   "and Attendance, and some parents have long-term care insurance or "
+                   "a life insurance policy with long-term care or accelerated "
+                   "benefits that can help."),
+        "sources": srcs("medicare_ltc_cov", "idph_alz_plan", "hfs_slf",
+                        "hfs_ltc_clients", "va_aa", "idoi_ltc", "mhospice"),
+        "body": [
+            ("What Medicare does and does not pay", [
+                "<p>Medicare.gov describes long-term care, also called custodial "
+                "care, as mostly help with basic personal tasks of everyday life, "
+                "like dressing, bathing and using the bathroom, and says: &ldquo;Medicare "
+                "doesn&rsquo;t pay for long-term care&rdquo;. It adds that "
+                "&ldquo;Long-term care is different from skilled nursing facility "
+                "care.&rdquo; and that, because most long-term care is non-medical, "
+                "Medicare and most health insurance, including Medicare Supplement "
+                "Insurance (Medigap), do not pay for long-term care services, "
+                "including care in a nursing home or in the community. The same "
+                "page says you can get non-medical long-term care services at home, "
+                "in the community, in an assisted living facility, or in a nursing "
+                "home, and that you pay all costs for non-covered services, including "
+                "most long-term care.</p>",
+                "<p>For dementia support while a parent still lives at home, "
+                '<a href="/guides/medicare-guide-model-dementia-care/">the guide to '
+                "Medicare help with dementia care and respite at home</a> covers "
+                "what is available. If your parent has Medicare Part A, the hospice "
+                "doctor and their regular doctor (if they have one) certify that "
+                "they are terminally ill with a life expectancy of 6 months or "
+                "less, and they accept comfort care instead of care to cure the "
+                "illness and sign a statement choosing hospice, Medicare&rsquo;s "
+                "hospice benefit is available, but Medicare.gov warns: &ldquo;You may have to pay for "
+                "room and board if you live in a facility (like a nursing home) and "
+                "choose to get hospice care.&rdquo; "
+                '<a href="/guides/medicare-hospice-benefit-explained/">The hospice '
+                "guide</a> explains the benefit.</p>",
+            ]),
+            ("Assisted living memory care: private pay", [
+                "<p>The Illinois Department of Public Health&rsquo;s Alzheimer&rsquo;s "
+                "Disease State Plan for 2026 to 2029, describing the assisted living "
+                "establishments its Division of Assisted Living licenses, says the "
+                "residents in both assisted living and memory care areas &ldquo;are "
+                "private pay through an establishment contract.&rdquo; "
+                '<a href="/guides/illinois-memory-care-assisted-living/">The guide to '
+                "what Illinois requires of memory care</a> lists what to ask about "
+                "the contract and the price, and "
+                '<a href="/guides/assisted-living-cost-illinois/">the guide to '
+                "assisted living costs in Illinois</a> covers typical charges.</p>",
+            ]),
+            ("Supportive Living dementia care settings: Medicaid for an assisted living model", [
+                "<p>Illinois&rsquo; Supportive Living Program is run by the "
+                "Department of Healthcare and Family Services (HFS) under a Medicaid "
+                "waiver. IDPH&rsquo;s plan says the SLP dementia care setting program "
+                "&ldquo;was developed in response to requests by providers and "
+                "families for an affordable assisted living model for residents with "
+                "dementia.&rdquo; IDPH&rsquo;s 2026&ndash;2029 plan also says: "
+                "&ldquo;There are currently 20 SLP "
+                "dementia care settings with approximately 520 apartments.&rdquo;</p>",
+                "<p>HFS&rsquo;s resident fact sheet describes the program as serving "
+                "older persons aged 65 and over, or persons aged 22 to 64 with "
+                "physical disabilities, who would otherwise need nursing facility "
+                "care. For a resident on Medicaid, the fact sheet "
+                "says: &ldquo;Each Medicaid-eligible resident must have income equal "
+                "to or greater than the current SSI and must contribute all but $120 "
+                "(PNA) each month to the provider for lodging and meals.&rdquo; Most "
+                "Medicaid residents also owe a monthly amount toward the cost of care "
+                "worked out from their income, and Medicaid pays the remainder; the "
+                "fact sheet shows the calculation. It also says certified providers "
+                "&ldquo;can charge a different rate for private pay residents and "
+                "must accept the Department's rate for services rendered on behalf "
+                "of Medicaid-eligible persons.&rdquo;</p>",
+                "<p>With about 20 such settings statewide when the plan was written, "
+                "check before you count on one. "
+                '<a href="/guides/illinois-supportive-living-program/">The guide to '
+                "the Supportive Living Program</a> explains who qualifies and what "
+                "HFS&rsquo;s Cook County list showed near Evanston. HFS&rsquo;s fact "
+                "sheet gives its Bureau of Long-Term Care numbers: 217-782-0545, or "
+                "844-528-8444 toll free.</p>",
+            ]),
+            ("Nursing home care: Illinois Medicaid long-term care", [
+                "<p>When a parent with dementia needs nursing home care, Illinois "
+                "Medicaid can pay. HFS says payment for long-term nursing home "
+                "services may be available from the state, and: &ldquo;If you want "
+                "the state to pay for your nursing home care, you must:&rdquo; apply "
+                "for medical benefits through the Department of Human Services, and "
+                "obtain a needs screening through the Department on Aging or the "
+                "Department of Human Services.</p>",
+                "<p>The rules on income, assets, the spouse at home and gifts made "
+                "before applying matter a great deal here. "
+                '<a href="/guides/illinois-medicaid-long-term-care/">The guide to '
+                "Illinois Medicaid long-term care</a> explains spend-down, "
+                '<a href="/guides/illinois-medicaid-look-back-period/">the look-back '
+                "guide</a> covers gifts and transfers, and "
+                '<a href="/guides/illinois-medicaid-estate-recovery/">the estate '
+                "recovery guide</a> covers what the state may claim later.</p>",
+            ]),
+            ("Veterans and surviving spouses: Aid and Attendance", [
+                "<p>VA.gov says: &ldquo;VA Aid and Attendance or Housebound benefits "
+                "provide monthly payments added to the amount of a monthly VA pension "
+                "for qualified Veterans and survivors.&rdquo; It applies only to "
+                "someone who gets a VA pension and meets at least one of its "
+                "requirements, one of which is: &ldquo;You need another person to "
+                "help you perform daily activities, like bathing, feeding, and "
+                "dressing&rdquo;. VA.gov adds: &ldquo;Note: You can&rsquo;t get Aid "
+                "and Attendance benefits and Housebound benefits at the same "
+                "time.&rdquo; "
+                '<a href="/guides/va-aid-and-attendance-benefit/">The guide to Aid '
+                "and Attendance</a> explains the pension rules and how to apply, and "
+                '<a href="/guides/va-nursing-home-and-respite-care/">the guide to VA '
+                "nursing home and respite care</a> covers care the VA provides "
+                "itself.</p>",
+            ]),
+            ("Long-term care insurance and life insurance", [
+                "<p>The Illinois Department of Insurance says: &ldquo;Someone with a "
+                "prolonged physical illness, a disability or a cognitive impairment "
+                "such as Alzheimer's disease often needs long-term care.&rdquo; It "
+                "lists among long-term care services &ldquo;care in a nursing home or "
+                "care in an assisted living facility&rdquo;. Under its heading on "
+                "where to look for long-term care insurance, it says: &ldquo;You "
+                "can also get long-term care benefits through a life insurance "
+                "policy.&rdquo;, meaning a policy bought with long-term care "
+                "benefits. An ordinary life policy your parent already owns pays "
+                "them only if it includes such a benefit. What a particular policy pays for, and when, is set "
+                "by the policy, so ask the insurance company in writing whether it "
+                "covers memory care in assisted living and what your parent must "
+                "show to start a claim.</p>",
+                "<p>"
+                '<a href="/guides/long-term-care-insurance-assisted-living-illinois/">The '
+                "guide to long-term care insurance and assisted living</a> lists the "
+                "questions to ask, and "
+                '<a href="/guides/life-insurance-pay-for-assisted-living-illinois/">the '
+                "guide to using life insurance for assisted living</a> covers "
+                "accelerated death benefits, viatical settlements and cash value, "
+                "and what each can do to Medicaid.</p>",
+            ]),
+            ("Putting it together", [
+                "<p>If your parent will pay privately at first and may need Medicaid "
+                "later, it helps to know early which settings near you take "
+                "Medicaid. For help with Medicare questions, "
+                '<a href="/guides/illinois-senior-health-insurance-program/">the guide '
+                "to Illinois&rsquo; Senior Health Insurance Program</a> explains how "
+                "to reach a counsellor.</p>",
+                "<p>If you are not sure memory care is the right level of care, the "
+                '<a href="/">free six-question assessment</a> on this site can help '
+                "you think it through. It asks for no name, no email and no phone "
+                "number, and your answers never leave your device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -11116,7 +11284,7 @@ RELATED = {
         "medicare-fast-appeal-hospital-rehab-discharge"],
     "illinois-supportive-living-program": [
         "illinois-pace-program",
-        "long-term-care-insurance-assisted-living-illinois",
+        "pay-for-memory-care-illinois",
         "illinois-medicaid-look-back-period"],
     "check-illinois-inspection-records": [
         "illinois-care-facility-complaint",
@@ -11273,7 +11441,7 @@ RELATED = {
         "life-insurance-pay-for-assisted-living-illinois"],
     "illinois-memory-care-assisted-living": [
         "levels-of-senior-care-explained",
-        "check-illinois-inspection-records",
+        "pay-for-memory-care-illinois",
         "dementia-evaluation-parent-illinois"],
     "hospital-discharge-not-safe-to-go-home": [
         "parent-keeps-falling-at-home-illinois",
@@ -11335,6 +11503,10 @@ RELATED = {
         "assisted-living-cost-illinois",
         "illinois-assisted-living-involuntary-move-out",
         "illinois-supportive-living-program"],
+    "pay-for-memory-care-illinois": [
+        "illinois-memory-care-assisted-living",
+        "illinois-supportive-living-program",
+        "illinois-medicaid-long-term-care"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -11944,6 +12116,11 @@ CARDS = {
         "Is this assisted living quote complete?",
         "A printable checklist of what to ask about the services, care levels, "
         "other charges, rate changes and signatures before signing."),
+    "pay-for-memory-care-illinois": (
+        "Costs",
+        "How do families pay for memory care in Illinois?",
+        "What Medicare does not pay, Supportive Living dementia care settings, "
+        "nursing home Medicaid, VA Aid and Attendance and insurance."),
 }
 
 
