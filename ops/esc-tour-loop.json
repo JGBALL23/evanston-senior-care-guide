@@ -10531,7 +10531,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd6ZHoFSF4wtVLQd2v",
-   "utc": "2026-12-01T05:01Z",
+   "utc": "2026-12-01T05:13Z",
    "since_utc": "2026-12-01T04:12Z",
    "productive_min": 1,
    "deliverables": [
@@ -15778,10 +15778,10 @@
     "evidence": "ops/reviews/ packets; open pull requests; the asset on drafts and its absence from main.",
     "output": "One publish-batch task for this session (key publish-batch:<YYYYMMDD>-<n>) covering all of them: procedure step 7, Publish package.",
     "why": "Publishing is the step that turns drafts into visitors.",
-    "last_checked_utc": "2026-11-30T17:42Z",
-    "next_check_utc": "2026-12-01T05:42Z",
-    "last_result": "Checked 30 Nov 2026: drafts vs main build-guides.py slugs; one drafts page not on main: adult-day-care-medicare-illinois-va (6 AM routine, drafts dcf1f5a, 30 Nov). It has no packet in ops/reviews, so nothing qualifies for packaging yet; open PRs: no publish batch open (#90 superseded). Added ACQ-32…",
-    "last_added": 1
+    "last_checked_utc": "2026-12-01T05:13Z",
+    "next_check_utc": "2026-12-01T17:13Z",
+    "last_result": "Checked 1 Dec 2026: slugs in build-guides.py on drafts (head be896c9) against main (12499a5) and package #123 (6367391). Three drafts pages are not on main: adult-day-care-medicare-illinois-va, assisted-living-quote-checklist-illinois and assisted-living-tax-deduction-parent. All three are in publi…",
+    "last_added": 0
    },
    {
     "id": "draft-review",
@@ -15950,6 +15950,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-01T05:13Z publish-ready +0: Checked 1 Dec 2026: slugs in build-guides.py on drafts (head be896c9) against main (12499a5) and package #123 (6367391). Three drafts pages are not on main: ad…",
    "2026-11-30T20:57Z draft-review +0: drafts 19be138 vs main read 30 Nov 2026: one drafts-only guide slug (adult-day-care-medicare-illinois-va); its packet carries counts, verdict and 'Corrections …",
    "2026-11-30T17:56Z asset-gaps +1: Read 30 Nov 2026: Google autocomplete for 'assisted living vs nursing home', 'memory care vs assisted living', 'when is it time for assisted living', 'how to p…",
    "2026-11-30T17:45Z freshness +0: Read 30 Nov 2026: every dollar figure in main's _dist/guides (grep), mapped to the queued refreshes ACQ-043 (Medicare 2027, 8 Dec), ACQ-076 (VA pension 1 Dec r…",
@@ -16008,8 +16009,7 @@
    "2026-11-25T13:16Z publish-ready +0: Same read as the publish plan pass at 13:2xZ: 7 qualifying pages all in #90, unchanged on drafts since porting; the LTC-insurance page waits for verification o…",
    "2026-11-25T12:28Z live-accuracy +2: quotecheck --all on main 4dc2468 (unchanged since last check): 32 live guides, same 1 NOT FOUND (pace, in #89) and 2 NEAR MATCH (preadmission in #89; VDC audit…",
    "2026-11-25T06:37Z demand-questions +0: 2026-11-25: DEMAND.md Open holds 2 (unsafe discharge; AL rate rise after reassessment, both added 24 Nov 06:34Z, not yet 30 h old). Searched public caregiver Q…",
-   "2026-11-25T06:33Z asset-gaps +1: 2026-11-25: guide index (32 main, 39 drafts), DEMAND Open/Done read. Candidates: (1) long-term care insurance claims for assisted living: 4 dated public family…",
-   "2026-11-25T06:30Z draft-review +0: 2026-11-25: main...drafts has 7 guide slugs not on main; all 7 have packets in ops/reviews/ (all in publish batch #90). No unreviewed draft."
+   "2026-11-25T06:33Z asset-gaps +1: 2026-11-25: guide index (32 main, 39 drafts), DEMAND Open/Done read. Candidates: (1) long-term care insurance claims for assisted living: 4 dated public family…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
