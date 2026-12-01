@@ -209,21 +209,19 @@
    "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
   },
   {
-   "id": "ACQ-348",
-   "key": "quote-printable-statute-lines",
-   "task": "After the printable 'Is this assisted living quote complete?' (ACQ-334) is live on main: add the statute-backed lines as a review pull request against main. What 210 ILCS 9/90 says the written contract must state (the base rate and what it covers, additional services and their fee schedules, the community fee and its refund, how the contract is changed) and the 30-day written notice rule for fee changes in 77 Ill. Adm. Code 295.2030(b)(4), each read through WebFetch as ops/research/ilga-reading-route-2026-12-01.md describes. If ACQ-334 closed without a page, build the whole printable in this pull request instead.",
-   "evidence": "Supervising session, 1 Dec 2026: https://lrb.ilga.gov/legislation/ilcs/documents/021000090K90.htm loads through WebFetch with the source line P.A. 104-191, eff. 1-1-26 (20 items); https://ilga.gov/ftp/JCAR/AdminCode/077/077002950B20300R.html loads (Section 295.2030). ACQ-334 was re-scoped at 02:26Z to a question list without statute lines.",
-   "done_when": "A review pull request against main is open with every suite passing and, for each ilga.gov citation, the address, how it was read and the date; or one line names the address and error that stopped it.",
-   "workstream": "build",
-   "priority": 2,
-   "expected_tour_acquisition_value": "a free tool for families in the final two weeks before a move, the stage closest to a tour request",
+   "id": "ACQ-374",
+   "task": "Verify the statute lines added to assisted-living-quote-checklist-illinois in PR #132 (commit ce233e1)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:assisted-living-quote-checklist-illinois:ce233e1",
+   "priority": 1,
+   "evidence": "PR #132, branch claude/quote-checklist-statute-lines, commit ce233e1",
+   "expected_tour_acquisition_value": "quality gate before the statute lines reach families checking a quote",
    "executor": "worker (research and preparation only)",
-   "source": "supervisor",
-   "lane": "build",
-   "status": "waiting_on_data",
-   "found_utc": "2026-12-01T02:39Z",
-   "not_before_utc": "2026-12-01T12:00Z",
-   "note_append": "2026-12-01 cse_014eaiSbfojctuvGiy8ugnLM: precondition not met at 02:44Z. ACQ-334's page assisted-living-quote-checklist-illinois is on drafts (02fcc6e) only: not in main's build-guides.py (main 12499a5), live URL /guides/assisted-living-quote-checklist-illinois/ returns 404. Recheck after the 05:00Z package cut is merged and published; ready when the slug is in main's build-guides.py."
+   "done_when": "each changed sentence re-read against its source; packet line added in ops/reviews/live/assisted-living-quote-checklist-illinois.md",
+   "status": "ready",
+   "found_utc": "2026-12-01T12:04Z"
   }
  ],
  "completed": [
@@ -10336,6 +10334,35 @@
    },
    "done_utc": "2026-12-01T10:35Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-348",
+   "key": "quote-printable-statute-lines",
+   "task": "After the printable 'Is this assisted living quote complete?' (ACQ-334) is live on main: add the statute-backed lines as a review pull request against main. What 210 ILCS 9/90 says the written contract must state (the base rate and what it covers, additional services and their fee schedules, the community fee and its refund, how the contract is changed) and the 30-day written notice rule for fee changes in 77 Ill. Adm. Code 295.2030(b)(4), each read through WebFetch as ops/research/ilga-reading-route-2026-12-01.md describes. If ACQ-334 closed without a page, build the whole printable in this pull request instead.",
+   "evidence": "Supervising session, 1 Dec 2026: https://lrb.ilga.gov/legislation/ilcs/documents/021000090K90.htm loads through WebFetch with the source line P.A. 104-191, eff. 1-1-26 (20 items); https://ilga.gov/ftp/JCAR/AdminCode/077/077002950B20300R.html loads (Section 295.2030). ACQ-334 was re-scoped at 02:26Z to a question list without statute lines.",
+   "done_when": "A review pull request against main is open with every suite passing and, for each ilga.gov citation, the address, how it was read and the date; or one line names the address and error that stopped it.",
+   "workstream": "build",
+   "priority": 2,
+   "expected_tour_acquisition_value": "a free tool for families in the final two weeks before a move, the stage closest to a tour request",
+   "executor": "worker (research and preparation only)",
+   "source": "supervisor",
+   "lane": "build",
+   "status": "done",
+   "found_utc": "2026-12-01T02:39Z",
+   "not_before_utc": "2026-12-01T12:00Z",
+   "note_append": "2026-12-01 cse_014eaiSabpqvWGtwKrbkpNUw: recheck 11:58Z: assisted-living-quote-checklist-illinois is in main's build-guides.py (a376f81, package #123 merged 09:50Z); live URL still 404 until the publish task's 12:27Z run. Ready.",
+   "result": "Review PR #132 against main (branch claude/quote-checklist-statute-lines, ce233e1) adds to assisted-living-quote-checklist-illinois: 210 ILCS 9/90 items 7-10 and 20 (current text, P.A. 104-191 eff. 1-1-26) and 77 Ill. Adm. Code 295.2030(b)(2)-(4) and (e), incl. the 30-day written notice rule for fee changes with its service-needs exception, replacing the 'could not open those texts' paragraph; two checklist lines. Both read by curl from ftp.ilga.gov with the verified intermediate, 1 Dec 2026, HTTP 200. Every suite passes; quotecheck 11/11 readable FOUND, 10 ilga quotations compared by hand, exact. check-citations.sh FAIL 000 on the 2 ftp.ilga.gov URLs (known limitation, decision A/#127). Reader check queued as verify-live.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#132"
+   },
+   "sources": [
+    "https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K90.html",
+    "https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20300R.html"
+   ],
+   "lesson": "quotecheck.py cannot read ftp.ilga.gov (no intermediate): compare ilga quotations by hand against the curl text; a quotation that ends mid-list in the source keeps its period outside the marks.",
+   "done_utc": "2026-12-01T12:04Z",
+   "minutes": 7
   }
  ],
  "blocked": [],
@@ -10346,7 +10373,7 @@
   "picked": "none (step 8 operator prep only)",
   "why": "Worked: Gmail draft em-1129c (ACE Senior Care Navigators, care managers) ready for the operator; stopped: no-worthwhile-work; resume: ACQ-348 at 12:00Z, backlog discovery 12:42Z"
  },
- "last_verified_action": "ACQ-238 done 2026-12-01T10:35Z: Audit of the live guide check-illinois-inspection-records: 10 claims scope-checked against 210 ILCS 45/3-210, 1-128.5, 1-129, 1-130, 1-132, 210 ILCS 9/10, 9/11…",
+ "last_verified_action": "ACQ-348 done 2026-12-01T12:04Z: Review PR #132 against main (branch claude/quote-checklist-statute-lines, ce233e1) adds to assisted-living-quote-checklist-illinois: 210 ILCS 9/90 items 7-10 a…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -11110,8 +11137,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSabpqvWGtwKrbkpNUw",
-   "utc": "2026-12-01T11:57Z",
-   "since_utc": "2026-12-01T11:57Z"
+   "utc": "2026-12-01T12:04Z",
+   "since_utc": "2026-12-01T11:57Z",
+   "productive_min": 7,
+   "deliverables": [
+    "pr:#132"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-01T03:59Z"
@@ -15928,9 +15959,10 @@
     "plan_cooldown_hours": 12,
     "open_prs": [
      128,
-     130
+     130,
+     132
     ],
-    "owner_open": 2,
+    "owner_open": 3,
     "cooldown_until_utc": "2026-12-01T18:10Z",
     "last_planned_utc": "2026-12-01T06:10Z",
     "last_plan_result": "Planned build on 1 Dec 2026 with the evidence of the asset-gaps sweep of this session (Search Console read of 25 Nov in this start's payload; Google autocomplete for five stems read 1 Dec; h1 of every guide on main and in package #123; DEMAND.md on drafts be896c9). The lane already holds six live t…",
