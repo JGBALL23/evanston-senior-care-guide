@@ -9974,10 +9974,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-01T04:06Z",
+  "utc": "2026-12-01T06:10Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-351 done",
-  "why": "Worked: monitor (0 genuine visitors counted, 0 tour requests, #104 merged) and ported the tax-deduction guide and quote checklist into publish batch #120 (now 3 guides); stopped: no-worthwhile-work; resume: package cut 05:00Z"
+  "picked": "ACQ-352 done, ACQ-322 done, ACQ-332 done, ACQ-331 done, ACQ-325 done, ACQ-354 done, ACQ-355 done, ACQ-356 done, ACQ-357 done, ACQ-358 done, ACQ-359 done, ACQ-360 done, ACQ-353 ready",
+  "why": "Worked: cut package #123 (5 guides, printable, byline, assessment name) and re-cut it with #124, #125, #126 verified; stopped: time; resume: ACQ-353 build and ilga retries 06:45Z"
  },
  "last_verified_action": "ACQ-358 done 2026-12-01T06:08Z: Applied recommended addition A2 to PR #126 (claude/home-health-ending-appeal 7abae25, corrected in 5fea763): for an Original Medicare parent who missed the noo…",
  "last_stop": {
@@ -10058,7 +10058,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "Next due: monitor 04:13Z, daily package cut 05:00Z (ACQ-322), sweep angles publish-ready 05:42Z and asset-gaps 05:56Z, then the Chicago-day reset at 06:00Z for ACQ-325, ACQ-329, ACQ-331, ACQ-332 and 06:45Z for ACQ-118, ACQ-238, ACQ-243, ACQ-349, ACQ-350. Nothing waits on Joseph beyond the daily package.",
+ "next_discovery": "ACQ-353 (move-in checklist build) is ready for the next session with a new-page slot; ilga-dependent tasks ACQ-118, 238, 243, 349, 350 retry at 06:45Z; PJ08 resumes after package #123 is merged and live. Nothing waits on Joseph except his merge of #123.",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -10741,33 +10741,80 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSd6ZHoFSF4wtVLQd2v",
-   "utc": "2026-12-01T06:10Z",
-   "since_utc": "2026-12-01T04:12Z",
-   "productive_min": 15,
-   "deliverables": [
-    "publish_pr:PR #123",
-    "publish_pr:PR #123",
-    "verification:ops/reviews/live/illinois-money-management-program.md",
-    "verification:ops/reviews/live/medicare-home-health-care.md",
-    "verification:ops/reviews/live/medicare-home-health-care.md",
-    "verification:ops/reviews/live/medicare-home-health-care.md",
-    "correction:PR #124",
-    "pr:PR #125",
-    "pr:PR #126",
-    "verification:ops/reviews/live/medicare-home-health-care.md",
-    "verification:ops/reviews/live/medicare-home-health-care.md",
-    "correction:PR #126 5fea763"
-   ],
-   "current": {
-    "what": "plan:build",
-    "since_utc": "2026-12-01T06:10Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-01T03:59Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSd6ZHoFSF4wtVLQd2v",
+    "start_utc": "2026-12-01T04:12Z",
+    "end_utc": "2026-12-01T06:10Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: cut package #123 (5 guides, printable, byline, assessment name) and re-cut it with #124, #125, #126 verified; stopped: time; resume: ACQ-353 build and ilga retries 06:45Z",
+    "done": 12,
+    "changed": 14,
+    "tasks": "ACQ-352 done, ACQ-322 done, ACQ-332 done, ACQ-331 done, ACQ-325 done, ACQ-354 done, ACQ-355 done, ACQ-356 done, ACQ-357 done, ACQ-358 done, ACQ-359 done, ACQ-360 done, ACQ-353 ready",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-01T06:45Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.4,
+    "budget_used_hours_7d": 17.4,
+    "productive_min": 15,
+    "deliverables": [
+     "publish_pr:PR #123",
+     "publish_pr:PR #123",
+     "verification:ops/reviews/live/illinois-money-management-program.md",
+     "verification:ops/reviews/live/medicare-home-health-care.md",
+     "verification:ops/reviews/live/medicare-home-health-care.md",
+     "verification:ops/reviews/live/medicare-home-health-care.md",
+     "correction:PR #124",
+     "pr:PR #125",
+     "pr:PR #126",
+     "verification:ops/reviews/live/medicare-home-health-care.md",
+     "verification:ops/reviews/live/medicare-home-health-care.md",
+     "correction:PR #126 5fea763",
+     "project:PJ08 build"
+    ],
+    "stop_reason": "time",
+    "considered": "package cut (done, two re-cuts); sweeps publish-ready +0, asset-gaps +1 (ACQ-353), search-console +0; plan build +0 (lane holds 6 builds, over the daily page limit); PJ08 waiting for #106/#112 live; ACQ-353 is a build and BUILD_MINUTES had passed; ilga tasks wait for 06:45Z (lrb.ilga.gov WebFetch 503 at 04:1xZ); frontier, project discovery and fallback not due (fallback rests until 12:42Z); Facebook and referrer slots already filled to 10 Dec",
+    "resume_when": "now: ACQ-353 is ready; 06:45Z ilga retries; after Joseph merges #123 (PJ08)",
+    "sweep_due_left": [],
+    "sessions_24h": 30,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "next_work": [
+     "ready tasks: ACQ-353",
+     "rechecks: ACQ-329"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSamNaDku8fucFuxeHP",
     "start_utc": "2026-12-01T03:57Z",
@@ -15466,101 +15513,35 @@
      "tasks_added": 4,
      "concluded": null
     }
-   },
-   {
-    "run": "cse_014eaiSdvHByATtNdterRhh7",
-    "start_utc": "2026-11-26T00:24Z",
-    "end_utc": "2026-11-26T01:12Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: 22 tasks; 4 live-guide audits (Medicare guide, estate recovery, home health, look-back) corrected and reader-verified in #89; new memory care guide built, reviewed and with LTC insurance ported to batch #90; title PR #92; stopped: time; resume: ACQ-113/114 ready",
-    "done": 22,
-    "changed": 23,
-    "tasks": "ACQ-005 done, ACQ-091..101 done, ACQ-102 waiting, ACQ-103..112 done, ACQ-113 ready, ACQ-114 ready",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-11-26T05:00Z",
-    "plan_due": false,
-    "saturated": [
-     "search",
-     "conversion"
-    ],
-    "budget_used_hours_24h": 2.3,
-    "budget_used_hours_7d": 4.0,
-    "productive_min": 42,
-    "deliverables": [
-     "pr:#92",
-     "verification:ops/reviews/live/illinois-medicaid-look-back-period.md; #89 54139d5",
-     "verification:ops/reviews/live/medicare-extra-help-prescription-drug-costs.md",
-     "verification:ops/reviews/long-term-care-insurance-assisted-living-illinois.md",
-     "publish_pr:#90 d00713b",
-     "verification:ops/reviews/live/illinois-medicaid-look-back-period.md; #89 9cff2fb",
-     "verification:ops/reviews/live/illinois-medicaid-look-back-period.md",
-     "audit:ops/reviews/live/does-medicare-pay-for-senior-care.md; #89 28073a0",
-     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md; #89 403f6da",
-     "audit:ops/reviews/live/illinois-medicaid-estate-recovery.md; #89 5f5260d",
-     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
-     "verification:ops/reviews/live/illinois-medicaid-estate-recovery.md; #89 b73f29c",
-     "verification:ops/reviews/live/illinois-medicaid-estate-recovery.md",
-     "correction:#89 8457ed1",
-     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md; #89 d9d1fc3",
-     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
-     "guide:drafts 80e9595",
-     "review_packet:ops/reviews/illinois-memory-care-assisted-living.md",
-     "verification:ops/reviews/illinois-memory-care-assisted-living.md",
-     "publish_pr:#90 686967c",
-     "audit:ops/reviews/live/medicare-home-health-care.md; #89 f91038b",
-     "verification:ops/reviews/live/medicare-home-health-care.md"
-    ],
-    "stop_reason": "time",
-    "considered": "monitor (site OK, 5 genuine visitors 25 Nov, 0 tour requests, 0 replies, Search Console read recorded); sweeps search-console +0, channel-yield +0, draft-review +0, live-accuracy +2, asset-gaps +0, search-presence +0, publish-ready +0; plan build +1 (memory care), publish +0; fallback avenues quality +1, channels +0, needs +0; search and conversion lanes saturated (waiting on Joseph's merge of #91). Closed at about 50 minutes of productive time with two audits queued rather than started, so each audit and its independent-reader rounds (one to three per guide this session) run in a fresh session's context.",
-    "resume_when": "now: ACQ-113 and ACQ-114 are ready; then the 26 Nov package cut from 05:00 UTC",
-    "sweep_due_left": [],
-    "sessions_24h": 5,
-    "handoff": null,
-    "package": {
-     "due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 3,
-     "avenue_classes": [
-      "channels",
-      "needs",
-      "quality"
-     ],
-     "tasks_added": 1,
-     "concluded": null
-    }
    }
   ],
   "next": {
-   "written_utc": "2026-12-01T04:06Z",
-   "eligible_now": 0,
+   "written_utc": "2026-12-01T06:10Z",
+   "eligible_now": 2,
    "next_due": [
     {
-     "utc": "2026-12-01T05:00Z",
-     "what": "ACQ-322"
+     "utc": "2026-12-01T06:45Z",
+     "what": "ACQ-118"
     },
     {
-     "utc": "2026-12-01T05:00Z",
-     "what": "daily package cut"
+     "utc": "2026-12-01T06:45Z",
+     "what": "ACQ-238"
     },
     {
-     "utc": "2026-12-01T05:42Z",
-     "what": "sweep angle publish-ready"
+     "utc": "2026-12-01T06:45Z",
+     "what": "ACQ-243"
     },
     {
-     "utc": "2026-12-01T05:56Z",
-     "what": "sweep angle asset-gaps"
+     "utc": "2026-12-01T06:45Z",
+     "what": "ACQ-349"
     },
     {
-     "utc": "2026-12-01T06:00Z",
-     "what": "ACQ-325"
+     "utc": "2026-12-01T06:45Z",
+     "what": "ACQ-350"
     },
     {
-     "utc": "2026-12-01T06:00Z",
-     "what": "ACQ-329"
+     "utc": "2026-12-01T06:57Z",
+     "what": "planner cooldown ends"
     }
    ]
   },
@@ -18386,7 +18367,7 @@
     "metric": "Replies and placements after an offer of the sheet; downloads of the sheet; genuine visitors and tour-form views with a referrer tag.",
     "why": "30 Nov 2026 (corrected 00:24Z; each item re-read in the records). By the scoreboard 11 referral emails sent since 18 Nov (the operator's action log holds 13 completed email actions, one of them to a local publication), 0 replies from an organization, 0 placements (ops/cloud.json scoreboard.totals and outside_links). By the records the emails asked organizations to list the guide and linked its home page (ops/state.json outreach.tags; ops/cloud.json outside_links.method); nothing in the records shows an offer of something an office can hand to a family. On 25 Nov the operator held the one allowed follow-up: \"no new content since 18 Nov that would add something useful (a bare reminder would be spam); revisit when a new verified resource ships\" (ops/state.json, P-OUT-FOLLOWUP). The who-to-call page (pull request #106, not yet live when this was written) is the content for such a sheet. The owner on 29 Nov: \"how about other stuff that focuses on getting us tours\". Supervisor's judgment, NOT evidence: an office passes on a printed sheet of local numbers more readily than it adds a link. The kill rule tests it.",
     "plan": "1. A one-page printable of the who-to-call page: the same numbers, each with its source and the date checked, and the standard disclosure line; offered the way the tour checklist is offered. 2. A short page for professionals: what the guide is, the two printables, the disclosure. 3. Follow-up drafts that offer the sheet, through the operator and within his limits. 4. Measure replies, downloads and tagged visitors.",
-    "next_step": "Build the professionals page (step 2) on the first Chicago day with a free page slot once #106 and #112 are live on main; then step 3, one follow-up draft per organization emailed 7+ days ago offering the sheet, within 2 Gmail drafts a day.",
+    "next_step": "#106 and #112 in package #123 (1 Dec)",
     "kill_when": "By 31 Dec 2026: 20 offers of the sheet made and no reply, no placement and no tagged visitor.",
     "id": "PJ08",
     "status": "waiting",
@@ -18405,10 +18386,16 @@
       "run": "cse_014eaiSbpGEwmv1cHqCCxptd",
       "result": "Step 2 deferred, checked 30 Nov 2026 (no page built). The page for professionals offers the two printables and the who-to-call guide; the who-to-call sheet and guide exist only on review PRs #112 and #106 (both open, GitHub API read 30 Nov), which are OUT of package #114 because #105 and #110 change the same related-guide line on the nursing home rights guide (controller/package/out). ROUTINE.md allows links only to guides live on main, so a page built now would link to pages that do not exist on main or drafts. Today's one worker page slot (30 Nov Chicago; DEMAND.md lists one open topic for the 6 AM routine) went to PJ09's calculator, which depends on nothing unpublished. Next: build the professionals page on the first Chicago day with a free page slot after #106 and #112 are live (main build-guides.py has evanston-who-to-call and /downloads/evanston-who-to-call.pdf answers 200); then step 3 as planned.",
       "stage": "build"
+     },
+     {
+      "utc": "2026-12-01T06:10Z",
+      "run": "cse_014eaiSd6ZHoFSF4wtVLQd2v",
+      "result": "1 Dec 2026: the sheet referrers can hand out (#112, the who-to-call printable) and its guide (#106) are now inside the daily package #123 (cut today, head c2091ea), every suite passing. Step 2 (the professionals page) needs both live on main and a free new-page slot; neither holds yet (package not merged; the 1 Dec Chicago new-page slots are taken by queued builds). Nothing to build before the merge.",
+      "stage": "build"
      }
     ],
-    "updated_utc": "2026-11-30T05:52Z",
-    "not_before_utc": "2026-12-01T06:00Z",
+    "updated_utc": "2026-12-01T06:10Z",
+    "not_before_utc": "2026-12-01T18:00Z",
     "priority": 2
    },
    {
