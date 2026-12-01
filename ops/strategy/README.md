@@ -45,7 +45,7 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - Conversion research as CXL teaches it (heuristic review, then evidence from analytics), applied to the three most visited pages.
 - ~~Voice-of-customer mining (Joanna Wiebe): the exact words families use in public questions, set against our headlines.~~ (F21, 1 Dec)
 - ~~Byron Sharp, How Brands Grow: reach before loyalty; what "being easy to find and easy to remember" means for a local guide.~~ (S21, 1 Dec)
-- Gary Vaynerchuk's content model: one long piece becomes many small ones; which guides can become post texts, newsletter blurbs and a column for local press.
+- ~~Gary Vaynerchuk's content model: one long piece becomes many small ones; which guides can become post texts, newsletter blurbs and a column for local press.~~ (L11, 1 Dec)
 - David Meerman Scott, newsjacking: tying a guide to a local news event the same day (for the local press project).
 - ~~Seth Godin, permission marketing: what a family should get, and how often, once the opt-in reminder list exists.~~ (L07, 1 Dec)
 - Sean Ellis, growth experiments: a weekly rhythm of small tests with a score for impact, confidence and ease; is our list of tests ordered that way?
@@ -103,3 +103,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - L09 Implementation intentions, if-then plans (1 Dec 2026): watch. Strong goals plus a named day help most; a two-line plan for the checklist is drafted but held by the 30-visitor rule (2 checklist opens in 28 days). ops/strategy/L09-if-then-plans.md
 - L10 How libraries choose listed resources (1 Dec 2026): drop. State and DuPage lists state no criteria; North Shore libraries reach caregivers by programs, not lists; no route near Evanston. ops/strategy/L10-library-resource-guides.md
 - L12 Senior move managers (1 Dec 2026): watch. Plausible referrers at the moving step (NASMM names senior living and care managers among their sources), but no local firm's own site could be read; reopens with ACQ-393 live. ops/strategy/L12-senior-move-managers.md
+- L11 Vaynerchuk, one piece into many (1 Dec 2026): act. We already cut guides into posts; new: send the best-measured piece (assessment, 6 visitors in Winnetka) to the sister group that has not seen it. P-LF-1215-AS ready for 15 Dec. ops/strategy/L11-one-piece-many-posts.md
