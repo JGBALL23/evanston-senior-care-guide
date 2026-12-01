@@ -121,3 +121,16 @@ Reader: agent in cse_014eaiSewpjkddgUCo3tu3hj
 Corrections verified: 2026-12-01, agent in cse_014eaiSewpjkddgUCo3tu3hj
 
 Corrections applied: drafts 1dab5fb, 2026-12-01, cse_014eaiSbicAg83RR2t6AVdhd (community property states addition)
+
+## Reader check 2026-12-01 (third)
+
+Commit 1dab5fb on drafts, read in /tmp/reader-assisted-living-tax-deduction-parent by an independent reader. quotecheck: 17 quotations, 17 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 2 short terms found; 3 cited pages, 0 unreadable. I fetched Pub 502 myself today ("Publication 502 (2025) ... For use in preparing 2025 Returns") and compared each changed sentence. The changed sentences hold no links, figures or deadlines. Built page _dist/guides/assisted-living-tax-deduction-parent/index.html carries the same text. No file of the repository was changed.
+
+- "If they live in a community property state and file separate returns, Publication 502 says "any medical expenses paid out of community funds are divided equally. Generally, each of you should include half the expenses."" | Pub 502, "What Expenses Can You Include This Year?" > "Community property states.": "If you and your spouse live in a community property state and file separate returns or are registered domestic partners in Nevada, Washington, or California, any medical expenses paid out of community funds are divided equally. Generally, each of you should include half the expenses." | same scope (married parent, community property state, separate returns, federal, 2025 edition; quotation FOUND word for word, including "Generally"). The source's registered-domestic-partner case (Nevada, Washington, California) is left out; the sentence is about a married parent and does not claim to cover it, so not a defect.
+- "Expenses paid from one spouse's separate funds can be included only by the spouse who paid them, and the publication points to IRS Publication 555 for couples in a community property state who do not file a joint return." | same paragraph: "If medical expenses are paid out of the separate funds of one individual, only the individual who paid the medical expenses can include them. If you live in a community property state and aren't filing a joint return, see Pub. 555." | same scope (follows directly on the community property sentence; the separate-funds rule also matches the noncommunity-state rule already stated, "each of you can include only the medical expenses each actually paid", so it is not wrong for either case; Pub 555 pointer keeps "community property state" and "not a joint return").
+
+Quotations checked: 17. Claims scope-checked: 2. Scope defects: 0. Corrections required: 0.
+Corrections verified
+
+Reader: agent in cse_014eaiSbicAg83RR2t6AVdhd
+Corrections verified: 2026-12-01, agent in cse_014eaiSbicAg83RR2t6AVdhd

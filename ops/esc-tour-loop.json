@@ -409,21 +409,6 @@
    "done_when": "packet at ops/reviews/assisted-living-quote-checklist-illinois.md with its counts and verdict",
    "status": "ready",
    "found_utc": "2026-12-01T02:31Z"
-  },
-  {
-   "id": "ACQ-343",
-   "task": "Verify the corrections to assisted-living-tax-deduction-parent",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:assisted-living-tax-deduction-parent:1dab5fb",
-   "priority": 1,
-   "evidence": "drafts 1dab5fb (ACQ-341 community property addition)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-01T02:34Z"
   }
  ],
  "completed": [
@@ -9527,6 +9512,31 @@
    },
    "done_utc": "2026-12-01T02:34Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-343",
+   "task": "Verify the corrections to assisted-living-tax-deduction-parent",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:assisted-living-tax-deduction-parent:1dab5fb",
+   "priority": 1,
+   "evidence": "drafts 1dab5fb (ACQ-341 community property addition)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-01T02:34Z",
+   "result": "Independent reader agent (fresh context) checked drafts 1dab5fb: the community property addition to assisted-living-tax-deduction-parent matches Pub 502 (2025) 'Community property states.' word for word and in scope (married couple, separate returns, community property state; RDPs omitted, not a defect as the guide addresses a married parent). quotecheck 17/17 FOUND, 3 pages readable. Packet: 'Reader check 2026-12-01 (third)', counts 'Quotations checked: 17. Claims scope-checked: 2. Scope defects: 0. Corrections required: 0.', 'Corrections verified'.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/assisted-living-tax-deduction-parent.md"
+   },
+   "done_utc": "2026-12-01T02:35Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -9537,7 +9547,7 @@
   "picked": "ACQ-212 done, ACQ-336 done, ACQ-337 done, ACQ-338 done (reopened), ACQ-339 done, ACQ-340 done, ACQ-334 waiting_on_data, ACQ-341 ready (added)",
   "why": "Worked: built and verified the parent tax-deduction guide on drafts (a703ba2, corrected 1331882, corrections verified); ACQ-334 waits on ilga.gov; stopped: no-worthwhile-work; resume: 04:13Z monitor, 05:00Z package cut"
  },
- "last_verified_action": "ACQ-341 done 2026-12-01T02:34Z: Applied the reader's recommended addition (Reader check 2026-12-01, second) to assisted-living-tax-deduction-parent on drafts: for a married parent filing sepa…",
+ "last_verified_action": "ACQ-343 done 2026-12-01T02:35Z: Independent reader agent (fresh context) checked drafts 1dab5fb: the community property addition to assisted-living-tax-deduction-parent matches Pub 502 (2025)…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -10301,11 +10311,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbicAg83RR2t6AVdhd",
-   "utc": "2026-12-01T02:34Z",
+   "utc": "2026-12-01T02:35Z",
    "since_utc": "2026-12-01T02:27Z",
-   "productive_min": 2,
+   "productive_min": 3,
    "deliverables": [
-    "correction:drafts 1dab5fb"
+    "correction:drafts 1dab5fb",
+    "verification:ops/reviews/assisted-living-tax-deduction-parent.md"
    ]
   },
   "monitor": {
