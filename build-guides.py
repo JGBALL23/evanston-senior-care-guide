@@ -11635,11 +11635,28 @@ SHARE_GUIDES = (
     "medicare-home-health-care",
 )
 
+def share_card(g, head):
+    """SHARE CARDS (ACQ-392, 1 Dec 2026): a pasted guide link showed the
+    home page's card, which asks "What level of care does your parent
+    need?", whatever the guide was about. When share-cards/<slug>.jpg exists
+    (drawn by tools/make_share_cards.mjs, never by this build), the guide's
+    og:image and twitter:image point to it and its alt text names the guide.
+    Without a card the head is returned unchanged."""
+    if not os.path.isfile(os.path.join("share-cards", g["slug"] + ".jpg")):
+        return head
+    card = "%s/share-cards/%s.jpg" % (SITE, g["slug"])
+    head = head.replace('content="%s/og-card.png"' % SITE, 'content="%s"' % card)
+    alt = "Evanston Senior Care Guide: %s" % strip_tags(g["h1"])
+    return re.sub(r'(<meta property="og:image:alt" content=")[^"]*(")',
+                  lambda m: m.group(1) + alt.replace('"', "&quot;") + m.group(2),
+                  head)
+
+
 def build_guide(g):
     canon = "%s/guides/%s/" % (SITE, g["slug"])
-    parts = [HEAD.format(title=g["title"], desc=strip_tags(g["desc"]),
+    parts = [share_card(g, HEAD.format(title=g["title"], desc=strip_tags(g["desc"]),
                          canon=canon, site=SITE, jsonld=article_jsonld(g, canon),
-                         wrapcls="narrow")]
+                         wrapcls="narrow"))]
     parts.append('<p class="eyebrow"><a href="/guides/">Care Guides</a></p>\n')
     parts.append('<h1 class="h2">%s</h1>\n' % g["h1"])
     # BYLINE (added 2026-12-01 on Joseph's yes of 30 Nov 2026 to the line
@@ -12471,12 +12488,34 @@ def sync_assets():
     return copied
 
 
+def sync_share_cards():
+    """Copy share-cards/*.jpg to _dist/share-cards/ byte for byte (see
+    share_card). Cards whose guide no longer exists are not copied."""
+    import shutil
+    copied = []
+    if not os.path.isdir("share-cards"):
+        return copied
+    slugs = set(g["slug"] for g in GUIDES)
+    for name in sorted(os.listdir("share-cards")):
+        if not name.endswith(".jpg") or name[:-4] not in slugs:
+            continue
+        src = os.path.join("share-cards", name)
+        dest = os.path.join("_dist", "share-cards", name)
+        if not os.path.isfile(dest) or io.open(src, "rb").read() != io.open(dest, "rb").read():
+            os.makedirs(os.path.dirname(dest), exist_ok=True)
+            shutil.copyfile(src, dest)
+            copied.append(name)
+    return copied
+
+
 def main():
     check_categories()
     check_related()
     os.makedirs(OUT, exist_ok=True)
     for name in sync_assets():
         print("  synced to _dist: %s" % name)
+    for name in sync_share_cards():
+        print("  share card synced to _dist: %s" % name)
     for b in write_beacons():
         print("  beacon file created: %s" % b)
     if write_indexnow_key():
