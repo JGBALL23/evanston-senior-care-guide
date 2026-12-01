@@ -13,7 +13,7 @@ Subject: Re: Free tour checklist for North Shore families comparing senior livin
 
 Hello North Shore Senior Center team,
 
-A short follow-up to my note of 18 November, which reached you from another of my addresses and with a broken link; the guide's address is https://evanstonseniorcareguide.com/ . After Thanksgiving, many adult children call because they noticed changes in a parent during the visit. I wrote a free, sourced first-week plan for Illinois families: what to write down, the yearly Medicare Wellness visit and its memory check, and the Illinois Senior HelpLine as the first call. It names no community and asks nothing of the family. Our Evanston respite page names your Niles center as a caregiver's first call.
+A short follow-up to my note of 18 November, which reached you from another of my addresses and with a broken link; the guide's address is https://evanstonseniorcareguide.com/ . After Thanksgiving, many adult children call because they noticed changes in a parent during the visit. I wrote a free, sourced first-week plan for Illinois families: what to write down, the yearly Medicare Wellness visit and its memory check, and the Illinois Senior HelpLine as the first call. It names no community and asks nothing of the family. Our respite page names your Niles center as a caregiver's first call.
 
 https://evanstonseniorcareguide.com/guides/noticed-changes-in-parent-holiday-visit/?ref=em-1130x
 
