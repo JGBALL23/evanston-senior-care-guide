@@ -461,6 +461,12 @@ SRC = {
                         'documents/cacfp-2025-2026-public-media-release-for-sa-non-pricing-programs.pdf'),
     "va_adhc": ('VA.gov — Adult Day Health Care',
                'https://www.va.gov/geriatrics/pages/Adult_Day_Health_Care.asp'),
+    "irs_p502": ('IRS \u2014 Publication 502 (2025), Medical and Dental Expenses',
+                 'https://www.irs.gov/publications/p502'),
+    "irs_tc502": ('IRS \u2014 Topic no. 502, Medical and dental expenses',
+                  'https://www.irs.gov/taxtopics/tc502'),
+    "irs_p501": ('IRS \u2014 Publication 501 (2025), Dependents, Standard Deduction, and Filing Information',
+                 'https://www.irs.gov/publications/p501'),
 }
 
 
@@ -8779,6 +8785,186 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "assisted-living-tax-deduction-parent",
+        "bridge": ("Working out what the IRS lets you deduct is a different question "
+                   "from knowing what level of care your parent actually needs."),
+        "reviewed": "2026-11-30",
+        "title": "Is Assisted Living Tax Deductible? Who Claims a Parent's Costs",
+        "h1": "Can we deduct our parent&rsquo;s assisted living or memory care costs, and who claims them?",
+        "desc": ("The IRS medical expense rules for 2025 returns: the 7.5% floor, "
+                 "chronically ill and nursing home rules, and when a child who pays "
+                 "can claim the cost."),
+        "intent": "deducting a parent's assisted living, memory care or nursing home costs as a medical expense on federal taxes",
+        "answer": ("<strong>Part or all of the cost can count as a medical expense, "
+                   "but only on an itemised return and only above a floor.</strong> "
+                   "IRS Publication 502 (the edition for 2025 returns) says: "
+                   "&ldquo;You can deduct on Schedule A (Form 1040) only the part of "
+                   "your medical and dental expenses that is more than 7.5% of your "
+                   "adjusted gross income (AGI).&rdquo; The cost of medical care "
+                   "in a nursing home or home for the aged counts, and so do qualified long-term care "
+                   "services for someone a licensed health care practitioner has "
+                   "certified as chronically ill. Whether meals and lodging count "
+                   "depends on why your parent is there. The person who claims it is "
+                   "the one who paid: your parent on their own return, or you, if "
+                   "your parent was your dependent (or would have been except for "
+                   "their income). This page explains the published rules; it is not "
+                   "tax advice."),
+        "sources": srcs("irs_p502", "irs_tc502", "irs_p501"),
+        "body": [
+            ("The basic rule, for 2025 returns", [
+                "<p>Everything on this page comes from the IRS publications for "
+                "<strong>2025 returns</strong> (the returns filed in 2026). Figures "
+                "such as the income limit below belong to that year; check the "
+                "edition for the year you are filing.</p>",
+                "<p>Medical expenses are an itemised deduction claimed on Schedule A "
+                "of Form 1040. IRS Topic 502 puts it this way: you may be able to "
+                "deduct the medical and dental expenses you paid for yourself, your "
+                "spouse and your dependents during the year, to the extent they "
+                "exceed 7.5% of your adjusted gross income. So a family that takes "
+                "the standard deduction, or whose medical costs stay under 7.5% of "
+                "income, gets no deduction from them.</p>",
+                "<p>Three more rules from Publication 502 matter for a parent in "
+                "care. You count only what was paid in the tax year. You cannot "
+                "count what someone else covered: &ldquo;You can&rsquo;t include "
+                "medical expenses that were paid by insurance companies or other "
+                "sources.&rdquo; And if a deductible expense was missed in an "
+                "earlier year, the publication says Form 1040-X can be filed for "
+                "that year; a refund claim generally has to be filed within 3 years "
+                "of the original return or within 2 years of paying the tax, "
+                "whichever is later.</p>",
+            ]),
+            ("Assisted living and memory care", [
+                "<p>Publication 502 has no section headed assisted living. Its index "
+                "lists &ldquo;Assisted living homes&rdquo; under its Nursing Home "
+                "section, which says: &ldquo;You can include in medical expenses the "
+                "cost of medical care in a nursing home, home for the aged, or similar "
+                "institution, for yourself, your spouse, or your dependents. This "
+                "includes the cost of meals and lodging in the home if a principal "
+                "reason for being there is to get medical care.&rdquo;</p>",
+                "<p>When that is not the reason, the same section limits what "
+                "counts: &ldquo;Don&rsquo;t include the cost of meals and lodging if "
+                "the reason for being in the home is personal. You can, however, "
+                "include in medical expenses the part of the cost that is for medical "
+                "or nursing care.&rdquo; Topic 502 states the same limit for a "
+                "nursing home: if medical care is not the principal reason for living "
+                "there, the deduction is limited to the part of the cost that is for "
+                "medical care.</p>",
+                "<p>A second rule covers care itself. Publication 502 counts "
+                "<strong>qualified long-term care services</strong> as medical "
+                "expenses: diagnostic, therapeutic, rehabilitative and other "
+                "services, including maintenance and personal care services, that "
+                "are required by a chronically ill individual and provided under a "
+                "plan of care prescribed by a licensed health care practitioner. "
+                "A person is chronically ill if, within the previous 12 months, a "
+                "licensed health care practitioner has certified either that the "
+                "individual is &ldquo;unable to perform at least two activities of daily living "
+                "without substantial assistance from another individual for at least "
+                "90 days, due to a loss of functional capacity&rdquo;, or that the "
+                "individual "
+                "&ldquo;requires substantial supervision to be protected from threats "
+                "to health and safety due to severe cognitive impairment.&rdquo; The "
+                "publication lists the activities: &ldquo;Activities of daily living "
+                "are eating, toileting, transferring, bathing, dressing, and "
+                "continence.&rdquo;</p>",
+                "<p>The publication does not say how much of a particular "
+                "residence&rsquo;s monthly charge falls under these rules. Before "
+                "filing, it helps to ask the residence for a yearly statement that "
+                "shows what was paid and which part was for care, to ask your "
+                "parent&rsquo;s doctor whether the certification and plan of care "
+                "described above are in place, and to take both to whoever prepares "
+                "the return.</p>",
+            ]),
+            ("If the care is at home instead", [
+                "<p>For a parent still at home, Publication 502 counts amounts paid "
+                "for nursing services, even when the person giving them is not a "
+                "nurse, as long as the services are of a kind generally performed by "
+                "a nurse; it names giving medication, changing dressings, and bathing "
+                "and grooming the patient. Housework is different: &ldquo;You "
+                "can&rsquo;t include in medical expenses the cost of household help, "
+                "even if such help is recommended by a doctor.&rdquo; Where one "
+                "aide does both, only the nursing share counts, except that "
+                "maintenance or personal care services that are qualified long-term "
+                "care, as described above, can be included.</p>",
+            ]),
+            ("Who claims it: your parent, or the child who pays", [
+                "<p><strong>If your parent pays from their own money,</strong> the "
+                "expense belongs on your parent&rsquo;s own return, and only helps if "
+                "your parent itemises and the total is above 7.5% of their adjusted "
+                "gross income.</p>",
+                "<p><strong>If you pay,</strong> Publication 502 lets you include "
+                "medical expenses you paid for your dependent, as long as your parent "
+                "was your dependent either when the care was given or when you paid. "
+                "A parent can be a &ldquo;qualifying relative&rdquo;, and one of the "
+                "tests is that you provided over half of their support in 2025. "
+                "For this deduction only, you can still include what you paid if "
+                "your parent would have been your dependent except that &ldquo;The "
+                "person received gross income of $5,200 or more in 2025&rdquo;, or "
+                "filed a joint return, or you could be claimed as someone "
+                "else&rsquo;s dependent. Your parent must also have been a U.S. "
+                "citizen or national, or a resident of the United States, Canada or "
+                "Mexico.</p>",
+                "<p>The support test counts your parent&rsquo;s own money too. IRS "
+                "Publication 501 says: &ldquo;In figuring a person&rsquo;s total "
+                "support, include tax-exempt income, savings, and borrowed amounts "
+                "used to support that person.&rdquo; If your parent&rsquo;s Social "
+                "Security, pension and savings pay for most of the residence, you "
+                "may not have provided over half of their support, even though you "
+                "paid a large bill.</p>",
+            ]),
+            ("When brothers and sisters share the cost", [
+                "<p>When no one person provides over half of a parent&rsquo;s "
+                "support, Publication 501 describes a multiple support agreement: "
+                "the family members who together provide over half &ldquo;can agree "
+                "that any one of you who individually provides more than 10% of the "
+                "person&rsquo;s support, but only one, can claim that person as a "
+                "dependent.&rdquo; Each of the others signs a statement agreeing not "
+                "to claim your parent for that year, and the one who claims attaches "
+                "a declaration to their return: &ldquo;Form 2120, Multiple Support "
+                "Declaration, can be used for this purpose.&rdquo;</p>",
+                "<p>Publication 502 then sets out who may count the medical bills: "
+                "&ldquo;Any medical expenses paid by others who joined you in the "
+                "agreement can&rsquo;t be included as medical expenses by anyone. "
+                "However, you can include the entire unreimbursed amount you paid for "
+                "medical expenses.&rdquo; Its example: if you pay all of the medical "
+                "bills and your siblings repay you three-quarters of them, you can "
+                "include only one-quarter. If instead the siblings share the "
+                "non-medical support and you alone pay the medical bills, you can "
+                "include all of the unreimbursed amount you paid. How the bills are "
+                "split between you therefore changes what can be deducted.</p>",
+            ]),
+            ("If your parent has died", [
+                "<p>Publication 502 says medical expenses your parent paid before "
+                "death go on their final return. The survivor or personal "
+                "representative can choose to treat expenses for the "
+                "parent&rsquo;s care that the estate pays within the 1-year period "
+                "beginning the day after the date of death as paid by your parent "
+                "when the care was given, with a statement attached to the return "
+                "that they have not been and will not be claimed on the estate tax "
+                "return. If you paid the bills yourself and your parent was your "
+                "dependent when the care was given or when you paid, you include "
+                "them on your own Schedule A in the year you paid, before or after "
+                "the death.</p>",
+            ]),
+            ("Where this fits", [
+                "<p>A deduction lowers the tax on money already spent; it does not "
+                "pay the monthly bill. "
+                '<a href="/guides/assisted-living-cost-illinois/">What assisted '
+                "living costs in Illinois</a> covers the bill itself, "
+                '<a href="/guides/long-term-care-insurance-assisted-living-illinois/">the '
+                "long-term care insurance guide</a> explains claims on a policy "
+                "(what insurance pays cannot also be counted as a medical expense), and "
+                '<a href="/guides/illinois-medicaid-long-term-care/">Illinois '
+                "Medicaid for long-term care</a> explains when the state pays. Tax "
+                "situations differ, so take these rules to a tax professional or "
+                "the IRS before you file. If you are still deciding which kind of "
+                "care your parent needs, the free "
+                '<a href="/">six-question assessment</a> on this site gives a '
+                "starting point &mdash; it asks for no name, no email and no phone "
+                "number, and your answers never leave your device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -9414,6 +9600,11 @@ CARDS = {
         "What Illinois Medicaid pays through the Community Care Program, what "
         "the VA pays through Adult Day Health Care, and a program in "
         "Evanston."),
+    "assisted-living-tax-deduction-parent": (
+        "Costs",
+        "Can we deduct our parent's assisted living costs?",
+        "The IRS medical expense rules for 2025 returns, the chronically ill "
+        "and nursing home rules, and when a child who pays can claim."),
 }
 
 
