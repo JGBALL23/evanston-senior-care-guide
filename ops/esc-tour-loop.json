@@ -332,6 +332,21 @@
    "note_append": "2026-12-01 cse_014eaiSbicAg83RR2t6AVdhd: duplicate check for when it is worked: the live guide illinois-assisted-living-involuntary-move-out (on main) already answers can an assisted living make a parent leave and what notice is due, from the IDPH ITR form; this task should be an Improve of that live page (2026 law change), not a new guide.",
    "note": "2026-12-01T06:17Z cse_014eaiSbL37PCNmHXHrQzW92: recheck: ilga.gov still unreadable from the worker session (WebFetch HTTP 503 on lrb.ilga.gov/legislation/ilcs/documents/021000090K90.htm and on ilga.gov/ftp/JCAR/AdminCode/077/077002950B20300R.html, the routes in ops/research/ilga-reading-route-2026-12-01.md). Not routed around; postponed 24 h.",
    "unblocked": "2026-12-01 ACQ-366 (cse_014eaiSeHp11XgMNnJ9in5uP): ilga.gov's public file repository reads with full certificate validation. Bundle: cat /root/.ccr/ca-bundle.crt /tmp/loop/ops/certs/sectigo-public-server-authentication-ca-ov-r40.pem > /tmp/ilga-bundle.pem; then curl -sS -L --cacert /tmp/ilga-bundle.pem https://ftp.ilga.gov/... (plain curl user agent). Statutes: https://ftp.ilga.gov/ILCS/Ch%200210/Act%20<act>/<FILE>.html (current: 9/90 shows Source P.A. 104-191); rules: https://ftp.ilga.gov/JCAR/AdminCode/<title>/ (pick the newest file of a section: Part 396 has 2026 files 077003960A00500R etc.); Public Acts: https://ftp.ilga.gov/Public%20Acts/<GA>/. ONLY ftp.ilga.gov: www.ilga.gov blocks automated clients and asks them to use the repository, and a fetch of www.ilga.gov with a browser user agent was refused by this session's permission check. quotecheck.py will list www.ilga.gov citations as unreadable: read the same section on ftp.ilga.gov. See ops/research/ilga-reading-route-2026-12-01.md, section SOLVED, step 0."
+  },
+  {
+   "id": "ACQ-367",
+   "task": "Review illinois-life-plan-contracts under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:illinois-life-plan-contracts",
+   "priority": 1,
+   "evidence": "build commit 5364e86 on claude/life-plan-contracts-guide (ACQ-243)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/illinois-life-plan-contracts.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-01T10:13Z"
   }
  ],
  "completed": [
@@ -10927,15 +10942,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeHp11XgMNnJ9in5uP",
-   "utc": "2026-12-01T10:08Z",
+   "utc": "2026-12-01T10:16Z",
    "since_utc": "2026-12-01T09:57Z",
    "productive_min": 7,
    "deliverables": [
     "pr:#127"
    ],
    "current": {
-    "what": "ACQ-243",
-    "since_utc": "2026-12-01T10:06Z"
+    "what": "ACQ-367",
+    "since_utc": "2026-12-01T10:13Z"
    }
   },
   "monitor": {
@@ -15756,10 +15771,9 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [
-     106,
-     109
+     128
     ],
-    "owner_open": 4,
+    "owner_open": 2,
     "cooldown_until_utc": "2026-12-01T18:10Z",
     "last_planned_utc": "2026-12-01T06:10Z",
     "last_plan_result": "Planned build on 1 Dec 2026 with the evidence of the asset-gaps sweep of this session (Search Console read of 25 Nov in this start's payload; Google autocomplete for five stems read 1 Dec; h1 of every guide on main and in package #123; DEMAND.md on drafts be896c9). The lane already holds six live t…",
@@ -15810,12 +15824,8 @@
     "outcome": "impressions, clicks, search visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
-    "open_prs": [
-     122,
-     125,
-     126
-    ],
-    "owner_open": 3,
+    "open_prs": [],
+    "owner_open": 0,
     "cooldown_until_utc": "2026-12-03T09:45Z",
     "last_planned_utc": "2026-12-01T09:45Z",
     "last_plan_result": "Search lane planned 1 Dec 2026. Read: a crawl of all 58 URLs in the live sitemap today (every page 200, self-canonical, one JSON-LD block, titles 69-99 and descriptions 133-167 characters; privacy.html has no description, by design not a search page); Make's Search Console read of 25 Nov in this st…"
@@ -15830,10 +15840,9 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
     "open_prs": [
-     124,
      127
     ],
-    "owner_open": 2,
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-02T10:04Z",
     "last_planned_utc": "2026-11-29T10:04Z",
     "last_plan_result": "Checked 29 Nov 2026 on a clone of main f6ef68e (package #102, merged 09:44 UTC): node test.js 768/768 passed; node check-guides.js 3797 passed, 0 failed; check-mobile-nav.py reports the portable suites only. Live sitemap: 49 URLs, every one HTTP 200. check-citations.sh: 173 citations, 15 'dead', al…"
@@ -15847,10 +15856,8 @@
     "outcome": "tour-form views and tour requests",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [
-     121
-    ],
-    "owner_open": 1,
+    "open_prs": [],
+    "owner_open": 0,
     "cooldown_until_utc": "2026-12-03T06:38Z",
     "last_planned_utc": "2026-11-30T06:38Z",
     "last_plan_result": "Read 30 Nov 2026: outcomes --days 28 (34 genuine visitors, 22 from Facebook; 2 checklist opens, 1 assessment start, 1 tour-form view, 0 inquiries) and the conversion queue (ACQ-262/263 measure the 28 Nov checklist tour line and arrival-tag fix from 12 Dec; ACQ-007 from 5 Dec; PJ05 measures landing …"
@@ -15879,10 +15886,8 @@
     "outcome": "organization replies, placements live, referral visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [
-     112
-    ],
-    "owner_open": 8,
+    "open_prs": [],
+    "owner_open": 7,
     "cooldown_until_utc": "2026-12-02T06:13Z",
     "last_planned_utc": "2026-11-29T06:13Z",
     "last_plan_result": "29 Nov 2026: read the opportunity map for referral_partnerships items with an ACT verdict and channel_yield. The only unhandled ACT (R12, Edgewater Village Chicago) was handed off this session as Gmail draft em-1129a (PJ07) and set to waiting. R8 now holds three proposals without a response, so the…"
