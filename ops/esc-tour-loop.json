@@ -365,24 +365,6 @@
    "status": "ready",
    "priority": 2,
    "found_utc": "2026-12-01T05:27Z"
-  },
-  {
-   "id": "ACQ-358",
-   "task": "Apply recommended addition A2 of ops/reviews/live/medicare-home-health-care.md to the open review pull request on claude/home-health-ending-appeal: for a parent with Original Medicare who missed the noon fast-appeal deadline, the standard appeal route that Medicare.gov's 'Appeals in Original Medicare' page gives (start from the Medicare Summary Notice and file by the date it gives; late filing with good cause), and Fast appeals' sentence that a separate appeal may be needed for services after the decision; each quoted with its scope. Replaces the sentence 'The page does not say what applies after a missed deadline with Original Medicare'. Then a verify-live reader task.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "improve:medicare-home-health-care:a2",
-   "priority": 2,
-   "evidence": "Reader checks of 1 Dec 2026 in ops/reviews/live/medicare-home-health-care.md (A2, with the source pages named)",
-   "expected_tour_acquisition_value": "a complete answer for the family whose parent's home health visits are ending, on a page with 44 impressions in the 25 Nov Search Console read",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "commit on claude/home-health-ending-appeal with every suite passing and quotecheck FOUND; verify-live task finished with 'Corrections verified'",
-   "status": "ready",
-   "found_utc": "2026-12-01T05:43Z"
   }
  ],
  "completed": [
@@ -9913,6 +9895,80 @@
    },
    "done_utc": "2026-12-01T06:00Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-359",
+   "task": "Verify the corrections to medicare-home-health-care (commit 7abae25 on claude/home-health-ending-appeal)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:medicare-home-health-care:7abae25",
+   "priority": 1,
+   "evidence": "ACQ-325 commit 7abae25 on claude/home-health-ending-appeal",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-01T06:04Z",
+   "result": "Independent reader agent checked 7abae25 (A2: the standard Original Medicare appeal after a missed fast-appeal deadline): quotecheck 16/16 FOUND, 4 cited pages read; 'You must file your appeal by the date in the MSN' and the Fast appeals 'separate appeals process' sentence in scope. Reopened on one scope defect: the good-cause quotation is about the MSN date, but followed 'If the noon deadline is missed' without saying so. The reader's corrected sentence was applied word for word in 5fea763; its check is the next verify task.",
+   "verdicts": [
+    "Reopened: good-cause scope"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/medicare-home-health-care.md"
+   },
+   "done_utc": "2026-12-01T06:07Z",
+   "minutes": 4
+  },
+  {
+   "id": "ACQ-360",
+   "task": "Verify the corrections to medicare-home-health-care (commit 5fea763 on claude/home-health-ending-appeal)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:medicare-home-health-care:5fea763",
+   "priority": 1,
+   "evidence": "ACQ-325 commit 5fea763 on claude/home-health-ending-appeal",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-01T06:07Z",
+   "result": "Independent reader agent checked 5fea763: the good-cause quotation is now tied to the MSN date of an Original Medicare redetermination and says it is not the noon fast-appeal deadline, matching Medicare.gov 'Appeals in Original Medicare' (Level 1 appeals: Redetermination). quotecheck 16/16 FOUND, 4 cited pages read. Corrections verified.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/medicare-home-health-care.md"
+   },
+   "done_utc": "2026-12-01T06:08Z",
+   "minutes": 1
+  },
+  {
+   "id": "ACQ-358",
+   "task": "Apply recommended addition A2 of ops/reviews/live/medicare-home-health-care.md to the open review pull request on claude/home-health-ending-appeal: for a parent with Original Medicare who missed the noon fast-appeal deadline, the standard appeal route that Medicare.gov's 'Appeals in Original Medicare' page gives (start from the Medicare Summary Notice and file by the date it gives; late filing with good cause), and Fast appeals' sentence that a separate appeal may be needed for services after the decision; each quoted with its scope. Replaces the sentence 'The page does not say what applies after a missed deadline with Original Medicare'. Then a verify-live reader task.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "improve:medicare-home-health-care:a2",
+   "priority": 2,
+   "evidence": "Reader checks of 1 Dec 2026 in ops/reviews/live/medicare-home-health-care.md (A2, with the source pages named)",
+   "expected_tour_acquisition_value": "a complete answer for the family whose parent's home health visits are ending, on a page with 44 impressions in the 25 Nov Search Console read",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "commit on claude/home-health-ending-appeal with every suite passing and quotecheck FOUND; verify-live task finished with 'Corrections verified'",
+   "status": "done",
+   "found_utc": "2026-12-01T05:43Z",
+   "result": "Applied recommended addition A2 to PR #126 (claude/home-health-ending-appeal 7abae25, corrected in 5fea763): for an Original Medicare parent who missed the noon fast-appeal deadline, Medicare.gov 'Appeals in Original Medicare' (start from the MSN; 'You must file your appeal by the date in the MSN.'; the good-cause rule scoped to that MSN date) and Fast appeals' 'separate appeals process' sentence; new SRC medicare_appeals_original. Every suite passes; quotecheck 16/16 FOUND. Reader checks: 7abae25 reopened (good-cause scope), 5fea763 Corrections verified.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "PR #126 5fea763"
+   },
+   "done_utc": "2026-12-01T06:08Z"
   }
  ],
  "blocked": [],
@@ -9923,7 +9979,7 @@
   "picked": "ACQ-351 done",
   "why": "Worked: monitor (0 genuine visitors counted, 0 tour requests, #104 merged) and ported the tax-deduction guide and quote checklist into publish batch #120 (now 3 guides); stopped: no-worthwhile-work; resume: package cut 05:00Z"
  },
- "last_verified_action": "ACQ-325 done 2026-12-01T06:00Z: Opened review PR #126 (claude/home-health-ending-appeal, head 244f5e6 from main 12499a5): the live guide medicare-home-health-care gains 'If the agency says Me…",
+ "last_verified_action": "ACQ-358 done 2026-12-01T06:08Z: Applied recommended addition A2 to PR #126 (claude/home-health-ending-appeal 7abae25, corrected in 5fea763): for an Original Medicare parent who missed the noo…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -10686,9 +10742,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd6ZHoFSF4wtVLQd2v",
-   "utc": "2026-12-01T06:02Z",
+   "utc": "2026-12-01T06:10Z",
    "since_utc": "2026-12-01T04:12Z",
-   "productive_min": 9,
+   "productive_min": 15,
    "deliverables": [
     "publish_pr:PR #123",
     "publish_pr:PR #123",
@@ -10698,7 +10754,10 @@
     "verification:ops/reviews/live/medicare-home-health-care.md",
     "correction:PR #124",
     "pr:PR #125",
-    "pr:PR #126"
+    "pr:PR #126",
+    "verification:ops/reviews/live/medicare-home-health-care.md",
+    "verification:ops/reviews/live/medicare-home-health-care.md",
+    "correction:PR #126 5fea763"
    ]
   },
   "monitor": {
@@ -15505,8 +15564,8 @@
   "package": {
    "pr": 123,
    "branch": "claude/package-20261201",
-   "head": "6254cfc",
-   "cut_utc": "2026-12-01T06:05Z",
+   "head": "c2091ea",
+   "cut_utc": "2026-12-01T06:10Z",
    "contains": [
     120,
     106,
@@ -15528,7 +15587,7 @@
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "about": "The daily approval package (procedure step 7, DAILY PACKAGE). One pull request for Joseph to merge; the worker re-cuts it once a day. after_merge is changed only by a session that heard Joseph say how the site gets deployed.",
    "owner_actions": [],
-   "note": "2026-12-01T06:05Z second cut by the ESCG worker (cse_014eaiSd6ZHoFSF4wtVLQd2v, after ACQ-325/331/332): #124 (14b585b, accuracy, verified), #125 (22e73ba), #126 (244f5e6, verified) merged into #123 without conflict -> 6254cfc; rebuild clean (63 URLs), every suite passes (check-mobile-nav not run: websockets), quotecheck 13/13 and 13/13; #123 title and body rewritten in place. | 2026-12-01T05:03Z first cut by the ESCG worker (cse_014eaiSd6ZHoFSF4wtVLQd2v, ACQ-352 with ACQ-322): new package #123 from main 12499a5 merging #120 (4e7e675), #106 (7ec720e), #109 (38d3228), #112 (0f72972), #121 (b49d407), #122 (8c020a0); built-file conflicts only (_dist/guides/index.html on #106 and #109) resolved by rebuilding; one rebuild commit so byline and assessment name reach the new guides -> 6367391; rebuild clean (63 URLs), every suite passes (check-mobile-nav not run: websockets), quotecheck 48/48 FOUND on the five new guides. | 2026-11-30T10:16Z second cut by the ESCG worker (cse_014eaiSao23oSz82u9bb61X7, ACQ-322) after #114 merged at 09:48Z: new package #119 from main 4752c12 with #105 at 851e5f3 (main merged into #105: SOURCES-LIST UNION in SRC and GUIDES; RELATED of illinois-nursing-home-resident-rights per the supervisor's keep-both decision: bed-hold kept, nursing-homes-evanston replaces illinois-care-facility-complaint, which the page text already links) -> bbbc729; rebuild clean (58 URLs), all suites pass (check-mobile-nav not run: websockets), quotecheck 1/1. | 2026-11-30T09:19Z sixth cut by the ESCG worker (cse_014eaiSe5wNUBxHLWf7WibG9, after ACQ-320): #118 at 9486de1 (illinois-advance-directive-power-of-attorney search title and description) merged into #114 without conflict -> 0a46dae; rebuild clean, all suites pass (check-mobile-nav not run: websockets), quotecheck 5/5; #114 title and body rewritten in place. | 2026-11-30T07:30Z fifth cut by the ESCG worker (cse_014eaiSbYCr8LqoFfqd1ZK8B, after ACQ-317/ACQ-319): accuracy #117 at 3da572e (illinois-medicaid-estate-recovery hardship-waiver deadline; every commit verified) merged into #114 without conflict -> 6950708; rebuild clean, all suites pass (check-mobile-nav not run: websockets), quotecheck 14/14; #114 title and body rewritten in place. | 2026-11-30T07:19Z fourth cut by the ESCG worker (cse_014eaiSbYCr8LqoFfqd1ZK8B, after ACQ-314/ACQ-316): #116 at 9c12ee1 (va-nursing-home-and-respite-care, Illinois Veterans' Homes admission and cost; contains #111; Corrections verified) merged into #114 without conflict -> 8c2babc; rebuild clean, all suites pass (check-mobile-nav not run: websockets), quotecheck 41/41; #114 title and body rewritten in place. | 2026-11-30T06:38Z third cut by the ESCG worker (cse_014eaiSe7Ws8vgQmthUHLCKE, ACQ-310): #110 at 4be42e8 (rehab-hospital-or-nursing-home-rehab-medicare, Corrections verified) merged into #114 with a SOURCES-LIST UNION (SRC, GUIDES, RELATED, CARDS end entries; parses, no duplicate key) -> ad2f5fe; rebuild clean (57 URLs), all suites pass (check-mobile-nav not run: websockets); #110 and #114 titles and bodies rewritten in place. | 2026-11-30T06:03Z second cut by the ESCG worker (cse_014eaiSbpGEwmv1cHqCCxptd): #115 (care cost calculator, PJ09; Corrections verified) merged into #114 with a SOURCES-LIST UNION (GUIDES, CARDS, RELATED end entries) -> fbe3cb4; rebuild clean, all suites pass (check-mobile-nav not run: websockets); title and body rewritten in place. | 2026-11-30T05:00Z cut by the ESCG worker (cse_014eaiSemuCBhs9LZMfj6169, ACQ-297) as new PR #114 from main f6ef68e (#102 merged 29 Nov 09:44Z): #110, #107 (SRC union), #108, #111, #113 (after its fix 715b0d5, ACQ-296) -> 8d89f3f. Rebuild clean, all eleven suites pass, check-mobile-nav not run (websockets). OUT: #105 stack (related-list conflict with #110), #104. | Previous: 29 Nov 05:18Z cut by the ESCG worker (cse_014eaiSfD51uwrdEz93TW2cV, ACQ-234) on a new branch from main 86b8b6a (#91 merged 28 Nov 21:16Z): #101, #97, #98, #99, #100 merged -> b6eb609; #99 conflicted with the batch in _dist only, rebuilt. Rebuild clean, all eleven suites pass, quotecheck 27/27, 22/22, 8/8, 5/5. #90 superseded (its only leftover duplicates #101). Previous: package #91 (claude/package-20261125) merged 28 Nov 21:16Z, live 21:30Z. Second cut 29 Nov 05:25Z by the same session: #103 (VA caregiver search title, 4bf86bf) merged clean -> ecd4c00; rebuild clean, all eleven suites pass; t"
+   "note": "2026-12-01T06:10Z third cut by the ESCG worker (cse_014eaiSd6ZHoFSF4wtVLQd2v, after ACQ-358/360): #126 at 5fea763 (A2 added and verified) merged into #123 -> c2091ea; rebuild clean, every suite passes, quotecheck 16/16; #123 body rewritten in place. | 2026-12-01T06:05Z second cut by the ESCG worker (cse_014eaiSd6ZHoFSF4wtVLQd2v, after ACQ-325/331/332): #124 (14b585b, accuracy, verified), #125 (22e73ba), #126 (244f5e6, verified) merged into #123 without conflict -> 6254cfc; rebuild clean (63 URLs), every suite passes (check-mobile-nav not run: websockets), quotecheck 13/13 and 13/13; #123 title and body rewritten in place. | 2026-12-01T05:03Z first cut by the ESCG worker (cse_014eaiSd6ZHoFSF4wtVLQd2v, ACQ-352 with ACQ-322): new package #123 from main 12499a5 merging #120 (4e7e675), #106 (7ec720e), #109 (38d3228), #112 (0f72972), #121 (b49d407), #122 (8c020a0); built-file conflicts only (_dist/guides/index.html on #106 and #109) resolved by rebuilding; one rebuild commit so byline and assessment name reach the new guides -> 6367391; rebuild clean (63 URLs), every suite passes (check-mobile-nav not run: websockets), quotecheck 48/48 FOUND on the five new guides. | 2026-11-30T10:16Z second cut by the ESCG worker (cse_014eaiSao23oSz82u9bb61X7, ACQ-322) after #114 merged at 09:48Z: new package #119 from main 4752c12 with #105 at 851e5f3 (main merged into #105: SOURCES-LIST UNION in SRC and GUIDES; RELATED of illinois-nursing-home-resident-rights per the supervisor's keep-both decision: bed-hold kept, nursing-homes-evanston replaces illinois-care-facility-complaint, which the page text already links) -> bbbc729; rebuild clean (58 URLs), all suites pass (check-mobile-nav not run: websockets), quotecheck 1/1. | 2026-11-30T09:19Z sixth cut by the ESCG worker (cse_014eaiSe5wNUBxHLWf7WibG9, after ACQ-320): #118 at 9486de1 (illinois-advance-directive-power-of-attorney search title and description) merged into #114 without conflict -> 0a46dae; rebuild clean, all suites pass (check-mobile-nav not run: websockets), quotecheck 5/5; #114 title and body rewritten in place. | 2026-11-30T07:30Z fifth cut by the ESCG worker (cse_014eaiSbYCr8LqoFfqd1ZK8B, after ACQ-317/ACQ-319): accuracy #117 at 3da572e (illinois-medicaid-estate-recovery hardship-waiver deadline; every commit verified) merged into #114 without conflict -> 6950708; rebuild clean, all suites pass (check-mobile-nav not run: websockets), quotecheck 14/14; #114 title and body rewritten in place. | 2026-11-30T07:19Z fourth cut by the ESCG worker (cse_014eaiSbYCr8LqoFfqd1ZK8B, after ACQ-314/ACQ-316): #116 at 9c12ee1 (va-nursing-home-and-respite-care, Illinois Veterans' Homes admission and cost; contains #111; Corrections verified) merged into #114 without conflict -> 8c2babc; rebuild clean, all suites pass (check-mobile-nav not run: websockets), quotecheck 41/41; #114 title and body rewritten in place. | 2026-11-30T06:38Z third cut by the ESCG worker (cse_014eaiSe7Ws8vgQmthUHLCKE, ACQ-310): #110 at 4be42e8 (rehab-hospital-or-nursing-home-rehab-medicare, Corrections verified) merged into #114 with a SOURCES-LIST UNION (SRC, GUIDES, RELATED, CARDS end entries; parses, no duplicate key) -> ad2f5fe; rebuild clean (57 URLs), all suites pass (check-mobile-nav not run: websockets); #110 and #114 titles and bodies rewritten in place. | 2026-11-30T06:03Z second cut by the ESCG worker (cse_014eaiSbpGEwmv1cHqCCxptd): #115 (care cost calculator, PJ09; Corrections verified) merged into #114 with a SOURCES-LIST UNION (GUIDES, CARDS, RELATED end entries) -> fbe3cb4; rebuild clean, all suites pass (check-mobile-nav not run: websockets); title and body rewritten in place. | 2026-11-30T05:00Z cut by the ESCG worker (cse_014eaiSemuCBhs9LZMfj6169, ACQ-297) as new PR #114 from main f6ef68e (#102 merged 29 Nov 09:44Z): #110, #107 (SRC union), #108, #111, #113 (after its fix 715b0d5, ACQ-296) -> 8d89f3f. Rebuild clean, all eleven suites pass, check-mobile-nav not run (websockets). OUT: #105 stack (related-list conflict with #110), #104. | Previous: 29 Nov 05:18Z cut by the ESCG worker (cse_014eaiSfD51uwrdEz93TW2cV, ACQ-234) on a new branch from main 86b8b6a (#91 merged 28 Nov 21:16Z): #101, #97, #98, #99, #100 merged -> b6eb609; #99 conflicted with the batch in _dist only, rebuilt. Rebuild clean, all eleven suites pass, quotecheck 27/27, 22/22, 8/8, 5/5. #90 superseded (its only leftover duplicates #101). Previous: package #91 (claude/package-20261125) merged 28 Nov 21:16Z, live 21:30Z. Second cut 29 Nov 05:25Z by the same session: #103 (VA caregiver search title, 4bf86bf) merged clean -> ecd4c00; rebuild clean, all eleven suites pass; t"
   },
   "next_discovery": "Next: daily package cut 05:00Z (publish batch #120 now 3 guides; #106, #109, #112 per ACQ-322), then 06:00Z tasks ACQ-325/329/331/332 and the Chicago-day caps reset. Nothing waits on Joseph except the ONLY YOU items (Evanston Now essay, two optional calls).",
   "addenda": [
@@ -16022,9 +16081,9 @@
     "evidence": "The operator's Search Console record in state.json and scoreboard.search_console.",
     "output": "Demand topics for queries with no page; a title or description fix task for a low click-through page (search lane capacity permitting). No new read is a one-line result.",
     "why": "Real queries are the strongest demand evidence the site can get.",
-    "last_checked_utc": "2026-11-30T06:03Z",
-    "next_check_utc": "2026-12-01T06:03Z",
-    "last_result": "30 Nov: no Search Console read newer than 2026-11-25T20:35Z (this session's Make payload repeats it, already in scoreboard; state.json read unchanged). Its candidates were worked earlier; its cost queries fed PR #115. Next weekly Make read expected about 2 Dec.",
+    "last_checked_utc": "2026-12-01T06:02Z",
+    "next_check_utc": "2026-12-02T06:02Z",
+    "last_result": "Checked 1 Dec 2026: this start's Make Search Console payload carries read=2026-11-25T20:35Z, the same read already in cloud.json scoreboard.search_console and search_console_queries (no newer read). Its evidence was already used: the home health guide (44 impressions, 0 clicks, position 47.6) got P…",
     "last_added": 0
    },
    {
@@ -16119,6 +16178,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-01T06:02Z search-console +0: Checked 1 Dec 2026: this start's Make Search Console payload carries read=2026-11-25T20:35Z, the same read already in cloud.json scoreboard.search_console and …",
    "2026-12-01T05:27Z asset-gaps +1: Read 1 Dec 2026: Search Console read of 25 Nov in this start's payload (73 queries with 3+ impressions; every one has a live guide: Medicare and assisted livin…",
    "2026-12-01T05:13Z publish-ready +0: Checked 1 Dec 2026: slugs in build-guides.py on drafts (head be896c9) against main (12499a5) and package #123 (6367391). Three drafts pages are not on main: ad…",
    "2026-11-30T20:57Z draft-review +0: drafts 19be138 vs main read 30 Nov 2026: one drafts-only guide slug (adult-day-care-medicare-illinois-va); its packet carries counts, verdict and 'Corrections …",
@@ -16177,8 +16237,7 @@
    "2026-11-26T00:32Z channel-yield +0: Last 7 days (cloud.json per_tag, scoreboard to 25 Nov): Facebook is the only channel with genuine visitors: fb-rp-1122 7, fb-evsk-1125 3 (25 Nov, Evanston/Skok…",
    "2026-11-26T00:31Z search-console +0: Make read 25 Nov 20:35Z (26 Oct-22 Nov, data only 16-22 Nov): 1242 impressions, 2 clicks, avg pos 32.8; 74 queries >=3 impr. 63% of impressions go to does-medi…",
    "2026-11-25T13:16Z publish-ready +0: Same read as the publish plan pass at 13:2xZ: 7 qualifying pages all in #90, unchanged on drafts since porting; the LTC-insurance page waits for verification o…",
-   "2026-11-25T12:28Z live-accuracy +2: quotecheck --all on main 4dc2468 (unchanged since last check): 32 live guides, same 1 NOT FOUND (pace, in #89) and 2 NEAR MATCH (preadmission in #89; VDC audit…",
-   "2026-11-25T06:37Z demand-questions +0: 2026-11-25: DEMAND.md Open holds 2 (unsafe discharge; AL rate rise after reassessment, both added 24 Nov 06:34Z, not yet 30 h old). Searched public caregiver Q…"
+   "2026-11-25T12:28Z live-accuracy +2: quotecheck --all on main 4dc2468 (unchanged since last check): 32 live guides, same 1 NOT FOUND (pace, in #89) and 2 NEAR MATCH (preadmission in #89; VDC audit…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
