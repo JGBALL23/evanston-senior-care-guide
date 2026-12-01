@@ -428,6 +428,36 @@
    "status": "ready",
    "priority": 2,
    "found_utc": "2026-12-01T05:27Z"
+  },
+  {
+   "id": "ACQ-354",
+   "task": "Verify the corrections to illinois-money-management-program (commit 14b585b on claude/accuracy-20261201)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-money-management-program:14b585b",
+   "priority": 1,
+   "evidence": "ACQ-332 commit 14b585b on claude/accuracy-20261201",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-01T05:34Z"
+  },
+  {
+   "id": "ACQ-355",
+   "task": "Verify the corrections to medicare-home-health-care (commit 8d57bb7 on claude/home-health-ending-appeal)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:medicare-home-health-care:8d57bb7",
+   "priority": 1,
+   "evidence": "ACQ-325 commit 8d57bb7 on claude/home-health-ending-appeal",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-01T05:34Z"
   }
  ],
  "completed": [
@@ -10550,13 +10580,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd6ZHoFSF4wtVLQd2v",
-   "utc": "2026-12-01T05:27Z",
+   "utc": "2026-12-01T05:35Z",
    "since_utc": "2026-12-01T04:12Z",
    "productive_min": 2,
    "deliverables": [
     "publish_pr:PR #123",
     "publish_pr:PR #123"
-   ]
+   ],
+   "current": {
+    "what": "ACQ-354",
+    "since_utc": "2026-12-01T05:34Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-01T03:59Z"
