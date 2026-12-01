@@ -1686,9 +1686,30 @@ check("tour checklist: the homepage link, and only it, fires the click beacon",
   home.split(CL_OPEN.slice(0, -1) + CL_ATTR + ">").length - 1 === 1 &&
   home.split(CL_ATTR).length - 1 === 1 &&
   CL_SLUGS.every((s) => page[s].indexOf(CL_ATTR) === -1));
+/* 30 Nov 2026 (project PJ08): the who-to-call guide offers its own
+   one-page printable with the same quiet dl-link markup. That one block,
+   on that one page, is set aside before this check; any other dl-link
+   anywhere still fails it, and the block itself is checked below. */
+const WTC_OPEN = '<a class="dl-link" href="/downloads/evanston-who-to-call.pdf" download="Evanston-Who-to-Call.pdf">';
+const wtcBlock = (h) => ((h || "").match(/<p class="dl-cta"><a class="dl-link" href="\/downloads\/evanston-who-to-call\.pdf"[\s\S]*?<\/p>/) || [""])[0];
+const clOther = (s) => (s === "evanston-who-to-call" ? page[s].split(wtcBlock(page[s])).join("") : page[s]);
 check("tour checklist: no other guide, nor the guides index, carries it",
-  SLUGS.filter((s) => CL_SLUGS.indexOf(s) === -1 && page[s].indexOf("dl-link") !== -1).length === 0 &&
+  SLUGS.filter((s) => CL_SLUGS.indexOf(s) === -1 && clOther(s).indexOf("dl-link") !== -1).length === 0 &&
   indexPage.indexOf("dl-link") === -1);
+if (page["evanston-who-to-call"]) {
+  const w = wtcBlock(page["evanston-who-to-call"]);
+  check("who-to-call sheet: one link, on the who-to-call guide only",
+    page["evanston-who-to-call"].split(WTC_OPEN).length - 1 === 1 &&
+    SLUGS.filter((s) => s !== "evanston-who-to-call" && page[s].indexOf("evanston-who-to-call.pdf") !== -1).length === 0);
+  check("who-to-call sheet: says what it is, asks for nothing, no beacon, never a button",
+    />Print these numbers on one page<\/a>/.test(w) && w.indexOf("No email or sign-up.") !== -1 &&
+    !/<form|<input|mailto:|onclick|data-beacon|class="btn/i.test(w));
+  const wBuf = fs.readFileSync(path.join(DIST, "downloads", "evanston-who-to-call.pdf"));
+  const wRaw = wBuf.toString("latin1");
+  check("who-to-call sheet: a real one-page US Letter PDF under 200 KB",
+    wRaw.slice(0, 5) === "%PDF-" && (wRaw.match(/\/Type\s*\/Page(?![a-zA-Z])/g) || []).length === 1 &&
+    /\/MediaBox\s*\[\s*0\s+0\s+612\s+792\s*\]/.test(wRaw) && wBuf.length < 200 * 1024, wBuf.length + " bytes");
+}
 check("tour checklist: the link says what it is and asks for nothing",
   />Download Free Tour Checklist<\/a>/.test(clBlock(home)) &&
   clBlock(home).indexOf("No email or sign-up.") !== -1 &&

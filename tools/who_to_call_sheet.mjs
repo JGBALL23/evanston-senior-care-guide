@@ -1,0 +1,152 @@
+#!/usr/bin/env node
+// One-page printable of the guide "Who to call in Evanston when an older
+// parent needs help" (/guides/evanston-who-to-call/).
+//
+// Why (project PJ08, 30 Nov 2026): the offices that meet families at the
+// decision point (senior services, social workers, discharge planners,
+// congregations) can hand a family a printed sheet of local numbers more
+// easily than they can add a link. Every number here is one the guide
+// already prints, re-read on each office's own page on CHECKED; the
+// sheet adds no office, number or advice the guide does not have.
+//
+// What it is: a US Letter, one-page PDF, built from the HTML below by
+// Chromium (the same engine that printed the tour checklist). No form,
+// no script, no tracking pixel. Its link to the guide carries the
+// ref tag REF so visits from the printed sheet can be counted the way
+// the site already counts ?ref= visits; the tour line is the checklist's
+// own sentence and goes to the homepage's own tour-request address with
+// no tag, exactly as in the tour checklist.
+//
+// Usage: node tools/who_to_call_sheet.mjs [--html out.html]
+// Writes _dist/downloads/evanston-who-to-call.pdf.
+// Test:  python3 tools/test_who_to_call_pdf.py
+
+import { createRequire } from "node:module";
+import { writeFileSync, mkdirSync } from "node:fs";
+import { dirname, join } from "node:path";
+import { fileURLToPath } from "node:url";
+
+const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
+export const OUT = join(ROOT, "_dist", "downloads", "evanston-who-to-call.pdf");
+export const CHECKED = "30 November 2026";
+export const REF = "sheet-wtc";
+const SITE = "https://evanstonseniorcareguide.com";
+export const GUIDE_URL = `${SITE}/guides/evanston-who-to-call/?ref=${REF}`;
+export const TOUR_URI = `${SITE}/?tour=form#plan-visit`;
+// The tour checklist's own line (tools/tour_line_checklist_pdf.py), word for word.
+export const TOUR_LINE = "Want a tour of Westminster Place, where the author works? Ask online.";
+
+const SRC = {
+  svc: ["City of Evanston, Senior Services",
+        "https://www.cityofevanston.org/departments/prcs/facilities/levy_senior_center/senior_services/index.php"],
+  ss: ["City of Evanston, Senior Resources list",
+       "https://www.cityofevanston.org/departments/prcs/facilities/levy_senior_center/senior_resources.php"],
+  levy: ["City of Evanston, Levy Senior Center",
+         "https://www.cityofevanston.org/departments/prcs/facilities/levy_senior_center/index.php"],
+  help: ["Illinois Department on Aging, Senior HelpLine",
+         "https://ilaging.illinois.gov/resources/helpline-main.html"],
+  aps: ["Illinois Department on Aging, Adult Protective Services",
+        "https://ilaging.illinois.gov/programs/adult-protective-services-aps-.html"],
+  rep: ["Illinois Department on Aging, Report Abuse",
+        "https://ilaging.illinois.gov/protectionadvocacy/abuse-reporting.html"],
+  ccp: ["Illinois Department on Aging, Community Care Program",
+        "https://ilaging.illinois.gov/programs/ccp.html"],
+  omb: ["City of Evanston, Long-Term Care Ombudsman",
+        "https://www.cityofevanston.org/departments/health_human_services/ombudsman_unit/index.php"],
+};
+
+// [situation, [[office, number, tel, note, source key]]]
+export const ROWS = [
+  ["Not sure where to start", [
+    ["City of Evanston Senior Services", "847-866-2919", "+18478662919",
+     "Knows the local options for older adults; does not provide care itself. aging@cityofevanston.org", ["svc", "ss"]],
+    ["Illinois Senior HelpLine", "1-800-252-8966", "+18002528966",
+     "Mon–Fri 8:30 a.m.–5:00 p.m. (711 for Illinois Relay). Helps locate services, evaluate needs and connect you with local care coordination, for people 60+ and their caregivers.", "help"],
+    ["Levy Senior Center, 300 Dodge Avenue", "847-448-8250", "+18474488250",
+     "Programs, events and resources. Office hours Mon–Fri 8:30 a.m.–8 p.m.", "levy"],
+  ]],
+  ["Someone may be unsafe, abused, neglected or exploited", [
+    ["In danger right now", "911", "911", "Call 911 first.", null],
+    ["Adult Protective Services Hotline (24 hours)", "1-866-800-1409", "+18668001409",
+     "Abuse, neglect, financial exploitation or self-neglect of someone 60+ living in the community. Anyone can report; anonymous reports are accepted.", ["aps", "rep"]],
+    ["IDPH Nursing Home Complaint Hotline", "1-800-252-4343", "+18002524343",
+     "For someone living in a nursing facility.", "rep"],
+    ["HFS Supportive Living Program Complaint Hotline", "1-844-528-8444", "+18445288444",
+     "For someone living in a Supportive Living Program setting.", "rep"],
+  ]],
+  ["A care facility is not treating your parent right", [
+    ["Evanston Long-Term Care Ombudsman", "847-448-8696", "+18474488696",
+     "Questions about long-term care options and concerns about residents of an Evanston nursing home; for a nursing home outside Evanston, call the same number to be referred. ombudsman@cityofevanston.org", ["svc", "omb"]],
+  ]],
+  ["Your parent needs help to keep living at home", [
+    ["Illinois Senior HelpLine", "1-800-252-8966", "+18002528966",
+     "The state’s Community Care Program (in-home services, adult day services, emergency home response) is coordinated by local Care Coordination Units, for people 60+ who meet its eligibility rules. The HelpLine connects you with local care coordination services.", ["ccp", "help"]],
+  ]],
+];
+
+const esc = (s) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+
+export function html() {
+  const used = [];
+  const num = (k) => { if (!used.includes(k)) used.push(k); return used.indexOf(k) + 1; };
+  const sections = ROWS.map(([sit, rows]) => `
+    <section><h2>${esc(sit)}</h2>
+    ${rows.map(([office, n, tel, note, src]) => `
+      <div class="row"><div class="who"><b>${esc(office)}</b><br><span class="note">${esc(note)}</span></div>
+      <div class="num"><a href="tel:${tel}">${esc(n)}</a>${src ? `<sup>${[].concat(src).map(num).join(",")}</sup>` : ""}</div></div>`).join("")}
+    </section>`).join("");
+  const sources = used.map((k, i) => `<li><sup>${i + 1}</sup> <a href="${SRC[k][1]}">${esc(SRC[k][0])}</a></li>`).join("");
+  return `<!doctype html><html lang="en"><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600&family=Inter:wght@400;600&display=block" rel="stylesheet">
+<title>Who to Call in Evanston When an Older Parent Needs Help</title>
+<style>
+@page { size: Letter; margin: 0.5in 0.55in; }
+* { box-sizing: border-box; }
+body { font-family: "Inter", sans-serif; color: #1d2a33; font-size: 9.6pt; line-height: 1.32; margin: 0; }
+a { color: inherit; text-decoration: none; }
+h1 { font-family: "Fraunces", serif; font-weight: 600; font-size: 18pt; line-height: 1.15; margin: 0 0 3pt; color: #12324a; letter-spacing: -0.01em; }
+.lead { margin: 0 0 8pt; color: #3c4a55; }
+h2 { font-weight: 600; font-size: 9.5pt; text-transform: uppercase; letter-spacing: .06em; color: #8a5a12; margin: 9pt 0 3pt; border-bottom: 1px solid #d9d2c3; padding-bottom: 2pt; }
+.row { display: flex; justify-content: space-between; gap: 14pt; padding: 3pt 0; border-bottom: 1px dotted #e2ddd2; break-inside: avoid; }
+.row:last-child { border-bottom: 0; }
+.who { flex: 1; } .who b, .site { font-weight: 600; }
+.note { color: #44525c; font-size: 8.6pt; }
+.num { white-space: nowrap; font-size: 12.5pt; font-weight: 600; color: #12324a; min-width: 1.6in; text-align: right; }
+.num sup, li sup { font-size: 6.5pt; font-weight: 400; color: #6b7780; margin-left: 2pt; }
+.foot { margin-top: 10pt; border-top: 2px solid #12324a; padding-top: 6pt; display: flex; gap: 16pt; font-size: 8pt; color: #44525c; }
+.foot .l { flex: 1.1; } .foot .r { flex: 1; }
+.foot ol { list-style: none; padding: 0; margin: 2pt 0 0; }
+.foot li { margin: 0 0 1pt; }
+.site { color: #12324a; font-size: 9pt; }
+.tour { text-decoration: underline; text-underline-offset: 2px; }
+</style></head><body>
+<h1>Who to call in Evanston when an older parent needs help</h1>
+<p class="lead">Public offices that handle each situation for an Evanston address. Every number was read on the office&rsquo;s own page on ${CHECKED}; offices can change them.</p>
+${sections}
+<div class="foot">
+  <div class="l"><div>Sources (checked ${CHECKED}):</div><ol>${sources}</ol></div>
+  <div class="r"><a class="site" href="${GUIDE_URL}">evanstonseniorcareguide.com</a><br>
+  Free, sourced guides on senior care. The full version of this sheet, &ldquo;Who to call in Evanston,&rdquo; says what each office does, eligibility and the next step.<br><br>
+  Independently developed by an employee of Westminster Place in Evanston; not a Westminster Place publication; no referral fees. It ranks no community. Educational only, not legal or medical advice.<br>
+  <a class="tour" href="${TOUR_URI}">${esc(TOUR_LINE)}</a></div>
+</div>
+</body></html>`;
+}
+
+if (import.meta.url === `file://${process.argv[1]}`) {
+  const doc = html();
+  const i = process.argv.indexOf("--html");
+  if (i > 0) writeFileSync(process.argv[i + 1], doc);
+  mkdirSync(dirname(OUT), { recursive: true });
+  const { chromium } = createRequire(import.meta.url)("playwright");
+  const browser = await chromium.launch();
+  const page = await browser.newPage();
+  await page.setContent(doc, { waitUntil: "networkidle" });
+  await page.evaluate(() => document.fonts.ready);
+  const ok = await page.evaluate(() => ["600 12px Fraunces", "400 12px Inter", "600 12px Inter"].every((f) => document.fonts.check(f)));
+  const loaded = await page.evaluate(() => [...document.fonts].filter((f) => f.status === "loaded").length);
+  if (!ok || loaded < 3) { await browser.close(); console.error("web fonts did not load; not writing the PDF"); process.exit(1); }
+  await page.pdf({ path: OUT, format: "Letter", printBackground: true, preferCSSPageSize: true });
+  await browser.close();
+  console.log("wrote " + OUT);
+}

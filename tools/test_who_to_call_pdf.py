@@ -1,0 +1,80 @@
+#!/usr/bin/env python3
+"""Offline test: the who-to-call printable says only what its guide says.
+
+Needs poppler-utils (pdfinfo, pdftotext). Checks: one US Letter page that
+poppler parses with no warnings; every phone number printed on the sheet
+is printed on the built guide page /guides/evanston-who-to-call/, and the
+guide's own numbers are all on the sheet; each tel: link matches a printed
+number; every source link is one the guide cites; the link to the site is
+the guide with the ref tag sheet-wtc; the tour line is the tour
+checklist's own sentence, links to the homepage's tour-request address
+with no tag, and sits under the disclosure; the guide page offers the PDF.
+Exit 0 on pass.
+"""
+import os, re, subprocess, sys
+
+ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+PDF = os.path.join(ROOT, "_dist", "downloads", "evanston-who-to-call.pdf")
+GUIDE = os.path.join(ROOT, "_dist", "guides", "evanston-who-to-call", "index.html")
+sys.path.insert(0, os.path.join(ROOT, "tools"))
+from tour_line_checklist_pdf import LINE, TOUR_URI  # noqa: E402
+
+GUIDE_URL = "https://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=sheet-wtc"
+PHONE = re.compile(r"(?:1-)?\d{3}-\d{3}-\d{4}")
+fails = 0
+
+
+def check(name, ok, info=""):
+    global fails
+    print(("  ok    " if ok else "  FAIL  ") + name + (("  (" + str(info) + ")") if info and not ok else ""))
+    if not ok:
+        fails += 1
+
+
+def run(*a):
+    p = subprocess.run(a, capture_output=True, text=True)
+    return p.stdout, p.stderr
+
+
+info, err = run("pdfinfo", PDF)
+check("pdfinfo parses it without warnings", err.strip() == "", err[:200])
+check("exactly one page", re.search(r"^Pages:\s+1$", info, re.M) is not None)
+check("US Letter", "612 x 792 pts" in info)
+
+text, _ = run("pdftotext", PDF, "-")
+flat = re.sub(r"\s+", " ", text)
+guide = open(GUIDE, encoding="utf-8").read()
+guide_text = re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", guide))
+
+sheet_nums = set(PHONE.findall(flat))
+guide_nums = set(PHONE.findall(guide_text))
+check("the sheet prints phone numbers", len(sheet_nums) >= 7, sorted(sheet_nums))
+check("every number on the sheet is on the guide page", sheet_nums <= guide_nums, sorted(sheet_nums - guide_nums))
+check("every number on the guide page is on the sheet", guide_nums <= sheet_nums, sorted(guide_nums - sheet_nums))
+
+urls_out, _ = run("pdfinfo", "-url", PDF)
+urls = [l.split()[-1] for l in urls_out.splitlines()[1:] if l.strip()]
+tels = [u for u in urls if u.startswith("tel:")]
+digits = {re.sub(r"\D", "", n).lstrip("1") for n in sheet_nums}
+check("each tel: link dials a printed number",
+      all(re.sub(r"\D", "", t).lstrip("1") in digits | {"911"} for t in tels) and len(tels) >= len(sheet_nums),
+      tels)
+web = [u for u in urls if u.startswith("http")]
+cited = set(re.findall(r'href="(https?://[^"]+)"', guide))
+norm = lambda u: u.replace("://www.", "://")  # noqa: E731
+sources = [u for u in web if "evanstonseniorcareguide.com" not in u]
+check("every source link is one the guide cites",
+      all(norm(u) in {norm(c) for c in cited} for u in sources), [u for u in sources if norm(u) not in {norm(c) for c in cited}])
+own = {u for u in web if "evanstonseniorcareguide.com" in u}
+check("site links are only the tagged guide and the tour request", own == {GUIDE_URL, TOUR_URI}, sorted(own))
+check("the tour request carries no tag", "ref=" not in TOUR_URI and "utm_" not in TOUR_URI)
+
+check("the tour line is the checklist's own sentence", LINE in flat)
+check("the disclosure names the employment and no referral fees",
+      "Independently developed by an employee of Westminster Place in Evanston" in flat and "no referral fees" in flat)
+check("the tour line comes after the disclosure", flat.find(LINE) > flat.find("no referral fees") > 0)
+check("it says when the numbers were checked", re.search(r"checked \d{1,2} \w+ 20\d\d", flat) is not None)
+check("the guide page offers the PDF", 'href="/downloads/evanston-who-to-call.pdf"' in guide)
+
+print("FAIL" if fails else "PASS", "test_who_to_call_pdf:", fails, "failure(s)")
+sys.exit(1 if fails else 0)
