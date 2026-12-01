@@ -10467,10 +10467,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-01T12:35Z",
-  "event": "Make controller: completion of cse_014eaiSeyeNiaEMHii2iQcoS",
-  "picked": "none",
-  "why": "Worked: package #123 verified live by full crawl, 2 discovery avenues explored, nothing new qualified; stopped: no-worthwhile-work; resume: project step 15:00Z"
+  "utc": "2026-12-01T13:16Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "picked": "ACQ-378 done",
+  "why": "Worked: Meals on Wheels NEI proposal offering the now-live who-to-call printable (ACQ-378) and PJ08 step recorded; stopped: no-worthwhile-work; resume: PJ02 project step 15:00Z, monitor 15:59Z"
  },
  "last_verified_action": "ACQ-378 done 2026-12-01T13:15Z: Proposal ops/proposals/mow-nei-who-to-call-sheet.md ready for the outreach operator: Meals on Wheels Northeastern Illinois (Evanston), first offer anywhere of …",
  "last_stop": {
@@ -11235,19 +11235,66 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScGVZKn4CWeea3bG9U",
-   "utc": "2026-12-01T13:15Z",
-   "since_utc": "2026-12-01T13:12Z",
-   "productive_min": 2,
-   "deliverables": [
-    "email_draft:ops/proposals/mow-nei-who-to-call-sheet.md",
-    "project:PJ08 build"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-01T03:59Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScGVZKn4CWeea3bG9U",
+    "start_utc": "2026-12-01T13:12Z",
+    "end_utc": "2026-12-01T13:16Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: Meals on Wheels NEI proposal offering the now-live who-to-call printable (ACQ-378) and PJ08 step recorded; stopped: no-worthwhile-work; resume: PJ02 project step 15:00Z, monitor 15:59Z",
+    "done": 1,
+    "changed": 2,
+    "tasks": "ACQ-378 done",
+    "next": "no",
+    "wake_minutes": 104,
+    "next_due_utc": "2026-12-01T15:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.4,
+    "budget_used_hours_7d": 14.1,
+    "productive_min": 2,
+    "deliverables": [
+     "email_draft:ops/proposals/mow-nei-who-to-call-sheet.md",
+     "project:PJ08 build"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "NEVER IDLE in order: (1) Facebook texts ready for every slot to 10 Dec plus 6 banked; (2) referrers: Gmail drafts 2 of 2 used for Chicago 1 Dec, all 18 Nov follow-ups already drafted, one new proposal made (MoW NEI), Amada skipped (no published email), Evanston Church of God skipped (D12 DROP); (3) live-page PRs today #125 #126 #131 #132 (cap 3 reached); (4) new pages today: memory-care pay, #128, #130 plus 6 AM page (cap 4); (5) strategy lab: 0 open S questions; BUILD WHAT YOU FIND: S07, S16, S17, S20 fixes already merged in #121/#125, S01/S10 need tour-form text (not mine); GSC read 2026-11-25T20:35Z already recorded; frontier 0 open; fallback resting until 2026-12-02T00:35Z; project PJ02…",
+    "resume_when": "2026-12-01T15:00Z PJ02 project step (tips' pages live check), then monitor 15:59Z",
+    "sweep_due_left": [],
+    "sessions_24h": 33,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbrHmXrZzuhwbxFuGu",
     "start_utc": "2026-12-01T12:32Z",
@@ -15903,54 +15950,10 @@
      "explored": [],
      "open_left": 0
     }
-   },
-   {
-    "run": "cse_014eaiSerKbhFgkHuQX9sSV1",
-    "start_utc": "2026-11-28T05:12Z",
-    "end_utc": "2026-11-28T05:16Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: cut the 28 Nov package on #91 (+#94 #95 #96, #90 and #89 to their heads; all suites pass); stopped: no-worthwhile-work; resume: monitor and due tasks at 06:25Z",
-    "done": 1,
-    "changed": 2,
-    "tasks": "ACQ-211 done",
-    "next": "no",
-    "wake_minutes": 39,
-    "next_due_utc": "2026-11-28T06:25Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.5,
-    "budget_used_hours_7d": 8.0,
-    "productive_min": 0,
-    "deliverables": [
-     "publish_pr:#91 2b9e9cf"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "package: cut (ACQ-211); ready tasks: none; monitor: not due until 06:25Z (last 18:25Z); Search Console read 2026-11-25T20:35Z in payload already recorded; plan: not due, no plannable lanes; sweep: none due (draft-review 06:26Z, publish-ready 06:31Z); projects: none due (next step 06:30Z); frontier: not due (20 answered in 24h, list empty); backlog fallback: resting until 08:26Z; ACQ-118, ACQ-164 not before 06:30Z; ACQ-012/017/102/164 wait on #91 merge",
-    "resume_when": "2026-11-28T06:25Z monitor, then the angles, tasks and project step due 06:26-06:31Z; or Joseph's merge of #91",
-    "sweep_due_left": [],
-    "sessions_24h": 8,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    }
    }
   ],
   "next": {
-   "written_utc": "2026-12-01T12:35Z",
+   "written_utc": "2026-12-01T13:16Z",
    "eligible_now": 0,
    "next_due": [
     {
