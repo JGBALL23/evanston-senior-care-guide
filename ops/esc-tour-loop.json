@@ -11113,6 +11113,14 @@
     "status": "owner",
     "note": "2026-12-01T16:58Z (frontier I08): presbyterianliving.org Westminster Place location and contact pages read 1 Dec list 847-492-2800 (with the address), 847-570-3310, 847-866-1615, 847-492-7780; 570-3422 appears on none of them. The other four team lines match app.js. Only Joseph knows whether 570-3422 still reaches someone. For the next package, one lettered decision: 'Is (847) 570-3422 still Westminster Place's general line? (yes = nothing changes; no = say which number, and the worker prepares a review PR for the privacy notice line and the home page fallback with the test re-pinned; 1 minute)'. ops/research/phone-numbers-2026-12-01.md",
     "checked_utc": "2026-12-01T16:58Z"
+   },
+   {
+    "id": "L03a",
+    "lane": "conversion",
+    "class": "two mechanics local communities' visit pages share and ours lacks: a visible way to call instead, and a preferred day/time the family can propose",
+    "status": "owner",
+    "note": "2026-12-01T17:00Z (frontier L03): Trulee Evanston, Three Crowns Park and Mather walked 1 Dec on a phone. All print a phone number beside the form; Three Crowns asks a preferred day and time; none says when they reply. Both changes touch the tour form's fields or how Westminster Place appears: Joseph's alone. Candidates for one lettered decision in a coming package (with L02a; at most one new decision a day): (a) show the Westminster Place team line already in the closed panel next to the button, or (b) add an optional 'when would suit you for a visit?' field. ops/strategy/L03-local-visit-pages.md",
+    "checked_utc": "2026-12-01T17:00Z"
    }
   ],
   "channel_yield": [
@@ -11416,9 +11424,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
-   "utc": "2026-12-01T16:58Z",
+   "utc": "2026-12-01T17:01Z",
    "since_utc": "2026-12-01T16:27Z",
-   "productive_min": 20,
+   "productive_min": 23,
    "deliverables": [
     "verification:PR #133 @ 186a009",
     "email_draft:ops/proposals/northwestern-wellbeing-senior-adult-care.md",
@@ -16854,6 +16862,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-01T17:01Z",
+     "run": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
+     "key": "frontier-l03",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "Read 1 Dec 2026: web results for 'senior living Evanston IL' (all directories; they name Trulee Evanston, The Merion, Avidor); walked on an iPhone-13 screen with non-GET requests blocked, no form filled: truleeevanston.com home and /contact/, threecrownspark.org home and /contact-us/life-plan-schedule-tour/, mather.co…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-01T16:58Z",
      "run": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
      "key": "frontier-i08",
@@ -19035,9 +19054,14 @@
      "evidence": "Notes S01 and S10, 1 Dec 2026: our form does not say when an inquiry is read or what contact follows. Our tour request starts from the home page and /assisted-living-evanston/.",
      "output": "The note in ops/strategy/; the one thing applied in this same session (a fix pull request, a post text, an email draft, a printable or one line for Joseph); and, before closing, the next teacher question and the next company question added with frontier-add. Anything that needs the tour form's own text goes to Joseph as one line.",
      "why": "Owner, 1 Dec 2026: \"I would even look at any other company's and find out how they do it. Once I learn, i apply it immediately\".",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-01T16:19Z",
-     "added_by": "supervisor"
+     "added_by": "supervisor",
+     "verdict": "watch",
+     "explored_utc": "2026-12-01T17:01Z",
+     "run": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
+     "added": 0,
+     "result": "Read 1 Dec 2026: web results for 'senior living Evanston IL' (all directories; they name Trulee Evanston, The Merion, Avidor); walked on an iPhone-13 screen with non-GET requests blocked, no form filled: truleeevanston.com home and /contact/, threecrownspark.org home and /contact-us/life-plan-schedule-tour/, mather.com home and /contact-us (The Merion and Avidor have no own visit page in the results). All three: 2 taps from home, a phone number beside the form, name and email required; Trulee requires phone, two ask 'for whom', Three Crowns asks a preferred day and time; none says when they r…"
     },
     {
      "id": "L04",
@@ -19097,6 +19121,30 @@
      "why": "Owner, 1 Dec 2026: 'I would even look at any other company's and find out how they do it.' Renters and families choosing senior living both decide after a visit; leasing sites are built around getting that visit booked.",
      "status": "open",
      "added_utc": "2026-12-01T16:50Z",
+     "added_by": "cse_014eaiSdo9a9aAZ9LgFyzQoY"
+    },
+    {
+     "id": "F26",
+     "priority": 3,
+     "lever": "learn from a teacher, apply today",
+     "question": "LEARN. TEACHER, research on family caregivers: read the newest edition of AARP and the National Alliance for Caregiving's 'Caregiving in the US' report (its own report or official summary; say which part you read). Where do family caregivers say they first look for information and help, and whom do they trust? What one change to where or how the guide reaches Evanston and North Shore families follows from it, and what is its smallest honest version today?",
+     "evidence": "Note S11: the constraint is reach. L01-L03 (1 Dec 2026): what we publish already answers the questions; the gap is who finds it. No note has read caregiver research directly.",
+     "output": "The note in ops/strategy/; one change the same session (a post text, an outreach proposal, a printable, or one line for Joseph); the next teacher and company questions added with frontier-add.",
+     "why": "Owner, 1 Dec 2026: 'be creative and use the power of psychology, philosophy, and etc.' Knowing where caregivers actually look decides where the guide should be.",
+     "status": "open",
+     "added_utc": "2026-12-01T17:00Z",
+     "added_by": "cse_014eaiSdo9a9aAZ9LgFyzQoY"
+    },
+    {
+     "id": "F27",
+     "priority": 3,
+     "lever": "other businesses that live on a booked …",
+     "question": "LEARN. COMPANY: university campus visits live on a booked visit after a rare family decision. Walk Northwestern University's public undergraduate visit page on a phone, without registering: what it offers before asking for anything, how a family picks a time, what it says happens after, and what someone can do without registering. Which mechanism carries over to a guide that cannot book anything for Westminster Place?",
+     "evidence": "L03 (1 Dec 2026): Evanston communities ask for a preferred day and show a phone number; none says what happens next. L04 covers schools and child care, F25 apartment buildings; no note looks at a campus visit.",
+     "output": "The note in ops/strategy/; one change the same session, or one line for Joseph when only he can give it.",
+     "why": "Owner, 1 Dec 2026: 'I would even look at any other company's and find out how they do it.' A campus visit page is built for a family that is deciding together, as ours is.",
+     "status": "open",
+     "added_utc": "2026-12-01T17:00Z",
      "added_by": "cse_014eaiSdo9a9aAZ9LgFyzQoY"
     }
    ],
