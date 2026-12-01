@@ -107,3 +107,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - L13 Krug's home page tour on phones (1 Dec 2026): act. Guide pages never named the site on the first phone screen (wordmark hidden under 480px); fixed in PR #138. ops/strategy/L13-trunk-test.md
 - L16 Hospital pages on leaving the hospital (1 Dec 2026): drop. Endeavor's visitor page says nothing on discharge; Northwestern's states choice is respected and links only Medicare.gov; our discharge guide already covers more. ops/strategy/L16-hospital-discharge-pages.md
 - L17 Trust Project indicators (1 Dec 2026): watch. Seven of eight present; missing is a way to report an error. The address is Joseph's to give: map L17a for the next package. ops/strategy/L17-trust-indicators.md
+- L21 Google on featured snippets (1 Dec 2026): drop. No mark-up exists, only opt-outs; our top three guides already open with a direct answer and block nothing. ops/strategy/L21-featured-snippets.md
