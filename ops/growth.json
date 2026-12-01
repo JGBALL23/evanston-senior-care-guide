@@ -171,7 +171,6 @@
   ]
  },
  "log": [
-  "2026-11-28T18:00Z worker: em-1128c follow-up draft to City of Evanston Senior Services (PJ06), held until PR #97 is live",
   "2026-11-18T16:28Z session operator (daytime loop): channel verdicts for Facebook caregiver groups, national groups, Reddit, Nextdoor, library events; 6 organizations assessed, 2 Gmail drafts created (City of Evanston Senior Services, North Shore Senior Center); search baseline done (site not visible in the research index)",
   "2026-11-18T16:33Z Search Console: key pages indexed; 1 indexing request (caregiver background check guide); 16 Nov performance 38 impressions, 0 clicks, Medicare cost queries",
   "2026-11-18T16:41Z session operator: G1 and G2 done (verdicts above); added G4 for tonight",
@@ -210,7 +209,8 @@
   "2026-12-01T11:13Z worker cse_014eaiSeMevtHSoAMUQYFmYb: email_draft em-1129c ACE Senior Care Navigators ready for the operator (care managers, 2nd of 3); Chicago 1 Dec drafts 2 of 2",
   "2026-12-01T13:15Z worker cse_014eaiScGVZKn4CWeea3bG9U ACQ-378: proposal ops/proposals/mow-nei-who-to-call-sheet.md (Meals on Wheels NEI, nonprofit class, first offer of the who-to-call printable; tag em-1202w); Gmail draft on or after 2 Dec within 2 a day",
   "2026-12-01T16:00Z worker cse_014eaiSbjA9abjeV32bFu4CT ACQ-379: audit of 13 sent outreach emails (all with google.com/url link text; 9 from the second identity); Gmail connector create_draft shown to rewrite every link (test draft, deleted); 6 follow-ups rewritten as corrected first emails; link_defect note on every ready email item",
-  "2026-12-01T15:46Z worker cse_014eaiSbjA9abjeV32bFu4CT: 9 ready email items set to hold (link_defect) so no connector draft with redirect links is sent"
+  "2026-12-01T15:46Z worker cse_014eaiSbjA9abjeV32bFu4CT: 9 ready email items set to hold (link_defect) so no connector draft with redirect links is sent",
+  "2026-12-01T16:46Z worker ACQ-383: Northwestern Well-being corrected first email ready (ops/proposals/northwestern-wellbeing-senior-adult-care.md, em-1201n)"
  ],
  "ready": [
   {
@@ -776,6 +776,18 @@
    "lane": "distribution",
    "project": "PJ03",
    "created_utc": "2026-12-01T15:00Z"
+  },
+  {
+   "type": "email_draft",
+   "org": "Northwestern University HR Well-being, Senior & Adult Care (published general address named on its own page)",
+   "for": "operator",
+   "status": "ready",
+   "created_utc": "2026-12-01T16:46Z",
+   "ref_tag": "em-1201n",
+   "domain_sha256": "4357990659af1ff8",
+   "proposal": "ops/proposals/northwestern-wellbeing-senior-adult-care.md",
+   "note": "Corrected first email (the 18 Nov one was defective: other identity, google.com/url link, no tag). Duplicate check 1 Dec: in:anywhere shows only the 18 Nov thread and its automatic reply; no other draft to the domain. Page re-read 1 Dec; landing ?ref=em-1201n returned 200. No Gmail draft made through the connector.",
+   "link_defect": "Compose in Gmail's own window from the guide's own address with the plain link from the proposal file; then open the sent copy and check for google.com/url."
   }
  ]
 }

@@ -243,40 +243,6 @@
    "done_when": "each changed source line re-read against its source; packet line added",
    "status": "ready",
    "found_utc": "2026-12-01T16:43Z"
-  },
-  {
-   "id": "ACQ-382",
-   "task": "Verify the ILGA address change to check-illinois-inspection-records (PR #133)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:check-illinois-inspection-records:27a591a",
-   "priority": 1,
-   "evidence": "PR #133",
-   "expected_tour_acquisition_value": "quality gate before the source corrections enter the package",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed source line re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-01T16:43Z"
-  },
-  {
-   "id": "ACQ-383",
-   "task": "Northwestern University staff caregiving route: read hr.northwestern.edu caregiving and Senior and Adult Care pages for where AskHR sends caregiving questions; ACT (one corrected first email for the operator, plain link, guide's own address, addressed to AskHR) or WATCH/DROP with the reason",
-   "workstream": "partnerships",
-   "lane": "partnerships",
-   "source": "plan",
-   "key": "frontier-I07-northwestern-askhr-route",
-   "priority": 3,
-   "impact": 3,
-   "confidence": 2,
-   "effort": 1,
-   "evidence": "Gmail 1 Dec 2026 (frontier I07): the 18 Nov email to Northwestern HR Benefits Well-being (defective: google.com/url link, other identity, per ACQ-379) got only an automatic reply, which routes general wellbeing and caregiving questions to AskHR. Channels avenue 30 Nov (channels-northwestern-employee-caregiver-benefits) ended watch without this routing fact.",
-   "expected_tour_acquisition_value": "Evanston's largest employer: staff choosing senior care for a parent near campus are decision-stage local families; a listing or forward from the HR caregiving desk reaches them directly",
-   "executor": "worker (research and preparation only)",
-   "done_when": "verdict ACT, WATCH or DROP from Northwestern's own pages; for ACT a corrected draft in ops/proposals and a growth.json ready item for the operator",
-   "score": 6.0,
-   "status": "ready",
-   "found_utc": "2026-12-01T16:45Z"
   }
  ],
  "completed": [
@@ -10571,6 +10537,67 @@
     "ref": "PR #133 @ 186a009"
    },
    "done_utc": "2026-12-01T16:41Z"
+  },
+  {
+   "id": "ACQ-383",
+   "task": "Northwestern University staff caregiving route: read hr.northwestern.edu caregiving and Senior and Adult Care pages for where AskHR sends caregiving questions; ACT (one corrected first email for the operator, plain link, guide's own address, addressed to AskHR) or WATCH/DROP with the reason",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "plan",
+   "key": "frontier-I07-northwestern-askhr-route",
+   "priority": 3,
+   "impact": 3,
+   "confidence": 2,
+   "effort": 1,
+   "evidence": "Gmail 1 Dec 2026 (frontier I07): the 18 Nov email to Northwestern HR Benefits Well-being (defective: google.com/url link, other identity, per ACQ-379) got only an automatic reply, which routes general wellbeing and caregiving questions to AskHR. Channels avenue 30 Nov (channels-northwestern-employee-caregiver-benefits) ended watch without this routing fact.",
+   "expected_tour_acquisition_value": "Evanston's largest employer: staff choosing senior care for a parent near campus are decision-stage local families; a listing or forward from the HR caregiving desk reaches them directly",
+   "executor": "worker (research and preparation only)",
+   "done_when": "verdict ACT, WATCH or DROP from Northwestern's own pages; for ACT a corrected draft in ops/proposals and a growth.json ready item for the operator",
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-12-01T16:45Z",
+   "result": "Read 1 Dec 2026: hr.northwestern.edu Senior & Adult Care page (Northwestern Senior Care Planning, caregiver support group, backup care; contact for these programs is the Well-being desk; resource lists: AARP, Family Caregiver Alliance, National Alliance for Caregiving, Aging Life Care and one local agency, North Shore Senior Center). The 18 Nov email reached that same desk but was defective (other identity, google.com/url link, no tag; ACQ-379); its only answer was an automatic reply. Verdict ACT: one corrected first email to the Well-being desk asking to list the guide beside North Shore Senior Center, 130 words with the standard disclosure, tag em-1201n (landing 200). Prepared for the operator in ops/proposals/northwestern-wellbeing-senior-adult-care.md and growth.json ready (composed in Gmail's own window; no connector draft). Nothing sent.",
+   "verdicts": [
+    "Northwestern HR Well-being: ACT"
+   ],
+   "sources": [
+    "https://hr.northwestern.edu/benefits/caregiving/senior-adult-care/index.html",
+    "Gmail automatic reply 18 Nov 2026"
+   ],
+   "lesson": "An automatic reply that routes 'general' questions elsewhere does not mean the address was wrong: read the office's own page for which desk it names.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/northwestern-wellbeing-senior-adult-care.md"
+   },
+   "done_utc": "2026-12-01T16:46Z",
+   "minutes": 1
+  },
+  {
+   "id": "ACQ-382",
+   "task": "Verify the ILGA address change to check-illinois-inspection-records (PR #133)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:check-illinois-inspection-records:27a591a",
+   "priority": 1,
+   "evidence": "PR #133",
+   "expected_tour_acquisition_value": "quality gate before the source corrections enter the package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed source line re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-01T16:43Z",
+   "result": "Independent reader (agent in cse_014eaiSdo9a9aAZ9LgFyzQoY) checked commit 27a591a on check-illinois-inspection-records: only the Sources line changed (seven statute links moved to ILGA's /Documents/ address, same files). Read all nine ilga.gov sources on ftp.ilga.gov: every sentence behind a changed link holds in wording and scope (public-inspection records, violation types A/B/C/AA, separate licences, annual unannounced visit, Alzheimer's unit disclosure); 0 quotations on the page. 'Corrections verified'. The worker had opened each /Documents/ address on 1 Dec with a bare 'Mozilla/5.0' agent: 200 and its own Sec. heading.",
+   "verdicts": [
+    "check-illinois-inspection-records @27a591a: Corrections verified"
+   ],
+   "sources": [
+    "ops/reviews/live/check-illinois-inspection-records.md"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR #133 @ 27a591a"
+   },
+   "done_utc": "2026-12-01T16:46Z"
   }
  ],
  "blocked": [],
@@ -10581,7 +10608,7 @@
   "picked": "none",
   "why": "Worked: NEVER IDLE list rechecked, every daily quota used and the fire payload's Search Console read (25 Nov) already recorded; stopped: no-worthwhile-work; resume: sweep publish-ready 17:13Z"
  },
- "last_verified_action": "ACQ-380 done 2026-12-01T16:41Z: Independent readers (agents in cse_014eaiSdo9a9aAZ9LgFyzQoY) checked PR #133. va-home-based-primary-care-and-aide at 6d16571: 13/13 quotations found, 3 claims …",
+ "last_verified_action": "ACQ-382 done 2026-12-01T16:46Z: Independent reader (agent in cse_014eaiSdo9a9aAZ9LgFyzQoY) checked commit 27a591a on check-illinois-inspection-records: only the Sources line changed (seven st…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -11353,11 +11380,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
-   "utc": "2026-12-01T16:45Z",
+   "utc": "2026-12-01T16:46Z",
    "since_utc": "2026-12-01T16:27Z",
-   "productive_min": 6,
+   "productive_min": 7,
    "deliverables": [
-    "verification:PR #133 @ 186a009"
+    "verification:PR #133 @ 186a009",
+    "email_draft:ops/proposals/northwestern-wellbeing-senior-adult-care.md",
+    "verification:PR #133 @ 27a591a"
    ]
   },
   "monitor": {
