@@ -291,43 +291,6 @@
    "found_utc": "2026-12-01T19:43Z",
    "note": "Blocked by the citation-host gate: alz.org is not an allowed host (check-guides.js PRIMARY_HOSTS; ROUTINE.md). Tried: illinois.gov sources for the Helpline (none found by search), City of Evanston Dementia Friendly page (allowed host; curl 403, fetch text has no Helpline sentence). Decision for the next package: may guides cite alz.org's Helpline page for the Helpline only (as irs.gov was opened for tax rules)? Yes = supervisor adds the host; then this task runs unchanged. Details: ops/proposals/L14-memory-care-helpline-line.md.",
    "owner_question": "May guides cite alz.org's 24/7 Helpline page, for the Helpline only? Yes adds one allowed host and lets two memory care guides point families to the free Helpline and support groups; 1 minute."
-  },
-  {
-   "id": "ACQ-397",
-   "task": "Add one sourced paragraph to the live guide dementia-evaluation-parent-illinois (section 'Whom to call in Illinois') pointing to the two Evanston memory cafes on the City of Evanston's Dementia Friendly Evanston Resources page, as a small review pull request against main from claude/dementia-eval-memory-cafes, per ops/strategy/F32-memory-cafes.md",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "frontier-F32-city-memory-cafes-dementia-eval",
-   "priority": 2,
-   "evidence": "F32 read 1 Dec 2026: cityofevanston.org Dementia Friendly Evanston Resources (curl, full text): virtual cafe weekly Thursdays, no registration; OAsis in-person cafe at Robert Crown, monthly 3rd Saturday, register by phone or online. grep of main _dist 1 Dec 2026: the page is cited on /assisted-living-evanston/, evanston-respite-care and evanston-who-to-call but not on dementia-evaluation-parent-illinois, which names nothing local.",
-   "expected_tour_acquisition_value": "Gives Evanston families at the first dementia step a free local thing to do this week from a page that already links memory care and the assessment, keeping the site the one they return to before memory care decisions; measured as tour-form views from that guide.",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main open with the paragraph, build and all suites pass, quotation checker FOUND on the slug, verify-live task finished by an independent reader, PR number in planner/lanes[id=search]/open_prs",
-   "score": 8.0,
-   "status": "ready",
-   "found_utc": "2026-12-01T20:29Z"
-  },
-  {
-   "id": "ACQ-399",
-   "task": "Verify the sentences commit 65dc07b on claude/dementia-eval-memory-cafes changed in dementia-evaluation-parent-illinois (recommended additions)",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "verify-live:dementia-evaluation-parent-illinois:65dc07b",
-   "priority": 1,
-   "evidence": "commit 65dc07b on claude/dementia-eval-memory-cafes (ACQ-397)",
-   "expected_tour_acquisition_value": "quality gate before the change reaches families",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-01T20:38Z"
   }
  ],
  "completed": [
@@ -11016,6 +10979,57 @@
    },
    "done_utc": "2026-12-01T20:38Z",
    "minutes": 6
+  },
+  {
+   "id": "ACQ-399",
+   "task": "Verify the sentences commit 65dc07b on claude/dementia-eval-memory-cafes changed in dementia-evaluation-parent-illinois (recommended additions)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:dementia-evaluation-parent-illinois:65dc07b",
+   "priority": 1,
+   "evidence": "commit 65dc07b on claude/dementia-eval-memory-cafes (ACQ-397)",
+   "expected_tour_acquisition_value": "quality gate before the change reaches families",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-01T20:38Z",
+   "result": "Independent reader (agent in this session, fresh context) checked commit 65dc07b on PR #139: quotecheck 34/34 FOUND, 6 cited pages read; the three changed sentences (Zoom, OAsis 'also includes other Older Adults', Senior Services phone and email) match the City page and keep its scope. Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/dementia-evaluation-parent-illinois.md"
+   },
+   "done_utc": "2026-12-01T20:39Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-397",
+   "task": "Add one sourced paragraph to the live guide dementia-evaluation-parent-illinois (section 'Whom to call in Illinois') pointing to the two Evanston memory cafes on the City of Evanston's Dementia Friendly Evanston Resources page, as a small review pull request against main from claude/dementia-eval-memory-cafes, per ops/strategy/F32-memory-cafes.md",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-F32-city-memory-cafes-dementia-eval",
+   "priority": 2,
+   "evidence": "F32 read 1 Dec 2026: cityofevanston.org Dementia Friendly Evanston Resources (curl, full text): virtual cafe weekly Thursdays, no registration; OAsis in-person cafe at Robert Crown, monthly 3rd Saturday, register by phone or online. grep of main _dist 1 Dec 2026: the page is cited on /assisted-living-evanston/, evanston-respite-care and evanston-who-to-call but not on dementia-evaluation-parent-illinois, which names nothing local.",
+   "expected_tour_acquisition_value": "Gives Evanston families at the first dementia step a free local thing to do this week from a page that already links memory care and the assessment, keeping the site the one they return to before memory care decisions; measured as tour-form views from that guide.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main open with the paragraph, build and all suites pass, quotation checker FOUND on the slug, verify-live task finished by an independent reader, PR number in planner/lanes[id=search]/open_prs",
+   "score": 8.0,
+   "status": "done",
+   "found_utc": "2026-12-01T20:29Z",
+   "result": "PR #139 (claude/dementia-eval-memory-cafes, head 65dc07b) adds one sourced paragraph to the live guide dementia-evaluation-parent-illinois, 'Whom to call in Illinois': the weekly Evanston Virtual Memory Cafe (Zoom, no registration) and the monthly in-person OAsis cafe at Robert Crown (register by phone or online), plus the City's Senior Services contact, citing cityofevanston.org. Library date kept (listed 2026-11-29). Build clean; test.js 768/768, check-guides.js 4725/0, every tools suite passes; check-mobile-nav not run here (no websockets); check-citations: 15 failures, all ilga.gov (no connection from here) and one community site (403) on other pages, none on this guide. quotecheck 34/34 FOUND. Both commits verified by independent readers (ACQ-398, ACQ-399).",
+   "deliverable": {
+    "type": "pr",
+    "ref": "139"
+   },
+   "lesson": "The City's Dementia Friendly page is already cited on three live pages; the gap was only on the dementia guides, so check main's citations of a source before treating it as new.",
+   "done_utc": "2026-12-01T20:39Z"
   }
  ],
  "blocked": [],
@@ -11026,7 +11040,7 @@
   "picked": "x",
   "why": "x"
  },
- "last_verified_action": "ACQ-398 done 2026-12-01T20:38Z: Independent reader (agent in this session, fresh context) checked commit 4a73e11 on PR #139: quotecheck 33/33 FOUND, 6 cited pages read; the three new quotatio…",
+ "last_verified_action": "ACQ-397 done 2026-12-01T20:39Z: PR #139 (claude/dementia-eval-memory-cafes, head 65dc07b) adds one sourced paragraph to the live guide dementia-evaluation-parent-illinois, 'Whom to call in Il…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -11854,11 +11868,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbtQWtXMAsU2MrdJCP",
-   "utc": "2026-12-01T20:38Z",
+   "utc": "2026-12-01T20:39Z",
    "since_utc": "2026-12-01T20:27Z",
-   "productive_min": 9,
+   "productive_min": 11,
    "deliverables": [
-    "verification:ops/reviews/live/dementia-evaluation-parent-illinois.md"
+    "verification:ops/reviews/live/dementia-evaluation-parent-illinois.md",
+    "verification:ops/reviews/live/dementia-evaluation-parent-illinois.md",
+    "pr:139"
    ]
   },
   "monitor": {
@@ -16674,8 +16690,10 @@
     "outcome": "impressions, clicks, search visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     139
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-03T09:45Z",
     "last_planned_utc": "2026-12-01T09:45Z",
     "last_plan_result": "Search lane planned 1 Dec 2026. Read: a crawl of all 58 URLs in the live sitemap today (every page 200, self-canonical, one JSON-LD block, titles 69-99 and descriptions 133-167 characters; privacy.html has no description, by design not a search page); Make's Search Console read of 25 Nov in this st…"

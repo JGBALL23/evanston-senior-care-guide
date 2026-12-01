@@ -34,3 +34,12 @@ Reader: agent in cse_014eaiSbtQWtXMAsU2MrdJCP
 
 Corrections verified: 2026-12-01, agent in cse_014eaiSbtQWtXMAsU2MrdJCP (commit 4a73e11).
 Recommended additions 1, 2 and 4 applied: claude/dementia-eval-memory-cafes 65dc07b, 2026-12-01, cse_014eaiSbtQWtXMAsU2MrdJCP. Addition 3 not applied: the City's "All held virtually until further notice" line disagrees with the Alzheimer's Association finder's in-person Evanston listings (ops/strategy/L14, F32), so the guide does not repeat a format that may be stale.
+
+## Reader check 2026-12-01
+(commit 65dc07b, branch claude/dementia-eval-memory-cafes; quotecheck: 34 quotations, 34 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 6 cited pages, 0 unreadable; City page fetched myself, HTTP 200, raw HTML read; changed paragraph adds no links, so nothing to check against main)
+- "The Evanston Virtual Memory Café meets on Zoom "Weekly on Thursdays from 2-3pm" and, the page says, "No registration is required"; the page links to the Zoom details." Source (Memory Cafés > Evanston Virtual Memory Café, under Activities, Events, and Newsletters): "Day & Time: Weekly on Thursdays from 2-3pm / No registration is required / Find Zoom link here" (link to evanston.libnet.info events, HTTP 200). Same scope: virtual café only; quotations exact.
+- "OAsis, an "In-person Memory Café that also includes other Older Adults", at the Robert Crown Community Center, meets "Monthly on 3rd Saturday from 1 pm – 2 pm"; the page says to register by calling 847-448-8630 or online." Source (Memory Cafés > OAsis): "In-person Memory Café that also includes other Older Adults / Day & Time: Monthly on 3rd Saturday from 1 pm – 2 pm / Location: Robert Crown Community Center, Rms. B-C / Register: Call 847-448-8630 or Register Here". Same scope: OAsis only; quotations exact (en dash as in source).
+- "The same page lists adult day services and caregiver support groups, and gives the contact details of the City's Senior Services division: 847-866-2919 and aging@cityofevanston.org." Source (Contact Us box): "City of Evanston's Senior Services division aging@cityofevanston.org 847-866-2919"; headings "Adult Day Services" and "Caregiver & Family Support Groups and Information". Same scope: City Senior Services; figures match today.
+Corrections verified
+Reader: agent in cse_014eaiSbtQWtXMAsU2MrdJCP
+Corrections verified: 2026-12-01, agent in cse_014eaiSbtQWtXMAsU2MrdJCP (commit 65dc07b).
