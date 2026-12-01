@@ -95,3 +95,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F28 CDC Clear Communication Index (1 Dec 2026): watch. Items 2 and 10 fail on phones: the new byline pushes the short answer below the fold (map F28a); 28-day rule. ops/strategy/F28-clear-communication-index.md
 - F29 How pre-planning businesses near Evanston win the results (1 Dec 2026): watch. Many short town-named question articles; our constraint is indexing (I06a), not page count. ops/strategy/F29-preplanning-content.md
 - F30 What Google says gets a page indexed (1 Dec 2026): watch. The site already does what Google asks; I06a now names the Page indexing report reasons to read. ops/strategy/F30-how-google-indexes.md
+- F31 How the Area Agency on Aging presents help (1 Dec 2026): act. No outside listings at AgeOptions; its library program points to the Evanston library's public directory: task queued. ops/strategy/F31-area-agency-resources.md
