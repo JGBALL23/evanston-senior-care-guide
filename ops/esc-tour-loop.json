@@ -10341,10 +10341,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-01T10:35Z",
+  "utc": "2026-12-01T10:44Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-366 done, ACQ-243 done, ACQ-367 done, ACQ-368 done, ACQ-349 done, ACQ-118 done, ACQ-369 done, ACQ-370 done, ACQ-350 done, ACQ-371 done, ACQ-372 done, ACQ-373 done, ACQ-238 done",
-  "why": "Worked: ilga.gov readable (verified intermediate, ftp.ilga.gov); Life Plan guide #128 verified in package #129; new rate-increase guide #130 and move-out law update #131 verified; 2 audits hold; stopped: no-worthwhile-work; resume: 12:00Z ACQ-348"
+  "picked": "none (step 8 operator prep only)",
+  "why": "Worked: Gmail draft em-1201c (Cornerstone Caregiving Northbrook, home care class, first) ready for the operator; stopped: no-worthwhile-work; resume: ACQ-348 at 12:00Z, backlog discovery 12:42Z"
  },
  "last_verified_action": "ACQ-238 done 2026-12-01T10:35Z: Audit of the live guide check-illinois-inspection-records: 10 claims scope-checked against 210 ILCS 45/3-210, 1-128.5, 1-129, 1-130, 1-132, 210 ILCS 9/10, 9/11…",
  "last_stop": {
@@ -10426,7 +10426,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "12:00Z ACQ-348 (quote checklist statute lines; the rate-increase guide #130 now holds the sourced 30-day rule); 12:27Z the publish task should put package #123 live; 12:42Z backlog discovery; tomorrow 05:00Z package cut takes #130 and #131 (both verified). Waiting on Joseph/supervisor: package #129 (Life Plan guide) and decision A (#127).",
+ "next_discovery": "12:00Z ACQ-348 (quote checklist statute lines, once ACQ-334 is live); 12:42Z backlog discovery; 15:33Z the paid-family-caregiver DEMAND topic becomes buildable by the worker if the 6 AM routine skips it; tomorrow 05:00Z package cut takes #130 and #131. Waiting on Joseph/supervisor: package #129 and decision A (#127).",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -11109,14 +11109,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSefBd1gR51j5Q7a8Do",
-   "utc": "2026-12-01T10:44Z",
-   "since_utc": "2026-12-01T10:42Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-01T03:59Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSefBd1gR51j5Q7a8Do",
+    "start_utc": "2026-12-01T10:42Z",
+    "end_utc": "2026-12-01T10:44Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: Gmail draft em-1201c (Cornerstone Caregiving Northbrook, home care class, first) ready for the operator; stopped: no-worthwhile-work; resume: ACQ-348 at 12:00Z, backlog discovery 12:42Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none (step 8 operator prep only)",
+    "next": "no",
+    "wake_minutes": 46,
+    "next_due_utc": "2026-12-01T12:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.0,
+    "budget_used_hours_7d": 15.3,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "work_now false at 10:42Z; took lock under NEVER IDLE. (1) Facebook: post texts ready for every slot 2-10 Dec plus 6 banked for January. (2) Referrers: Cornerstone Northbrook proposal turned into Gmail draft (Chicago 1 Dec drafts 1 of 2); 7 other drafts already wait for the operator. (3) Live pages: Chicago 1 Dec cap of 3 used (#125, #126, #131). (4) New pages: cap of 4 used (pay-for-memory-care, #128, #130, 6 AM page); drafts push window closed 10:45-13:15Z; DEMAND topic paid-family-caregiver reaches 30 hours at 15:33Z if the 6 AM routine skips it. (5) Strategy lab: S01-S21 all answered; named fixes (header Start label, assessment name, byline, sourcing link) already merged in #121, #122, #…",
+    "resume_when": "12:00Z ACQ-348 due; 12:42Z backlog discovery; 15:33Z the paid-family-caregiver DEMAND topic becomes buildable by the worker if the 6 AM routine has not written it; a new Make Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 29,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeHp11XgMNnJ9in5uP",
     "start_utc": "2026-12-01T09:57Z",
@@ -15753,79 +15802,10 @@
      ],
      "open_left": 12
     }
-   },
-   {
-    "run": "cse_014eaiSbgkYkmzevMK2yQoyV",
-    "start_utc": "2026-11-27T18:24Z",
-    "end_utc": "2026-11-27T18:35Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: sourcing-page review PR #94 (frontier F04), North Shore town-page report (F06 watch), monitor clean; stopped: no-worthwhile-work; resume: 19:06Z planning and sweeps",
-    "done": 1,
-    "changed": 7,
-    "tasks": "ACQ-190 done",
-    "next": "no",
-    "wake_minutes": 626,
-    "next_due_utc": "2026-11-27T19:06Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 1.1,
-    "budget_used_hours_7d": 6.6,
-    "productive_min": 10,
-    "deliverables": [
-     "pr:#94"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "monitor: site OK, 1 genuine visitor, 0 tour requests, 0 replies, no merges; sweep draft-review +0 (11/11 packets); sweep publish-ready +0 (11/11 in #90); frontier F04 act +1 (ACQ-190 -> PR #94; byline decision as map T1); frontier F06 watch (report drafts e514821); search advance-directive +0 (title 11 days old, official forms own intent); channels SRAL LIFE Center +0 (DROP), EPL directory still 404; ACQ-118 ilga.gov retried early (TLS 60, beta proxy 502, WebFetch 503); outreach prep: nothing due; planner cooling until 19:06Z; asset-gaps 19:06Z, live-accuracy 19:09Z; package cut 28 Nov 05:00Z",
-    "resume_when": "2026-11-27T19:06Z planner cooldown end and sweep angles asset-gaps/live-accuracy; or a merge of #91",
-    "sweep_due_left": [],
-    "sessions_24h": 3,
-    "handoff": null,
-    "make_ops": {
-     "day_from_utc": "2026-11-27T05:00Z",
-     "used_estimate": 13,
-     "per_day": 13,
-     "chain_held": false,
-     "why": "Make's operations for this day are used (about 13 of 13, counting this report); the next session opens the next day at 2026-11-28T05:00Z UTC"
-    },
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 4,
-     "avenue_classes": [
-      "channels",
-      "frontier",
-      "search"
-     ],
-     "tasks_added": 1,
-     "concluded": {
-      "utc": "2026-11-27T18:35Z",
-      "run": "cse_014eaiSbgkYkmzevMK2yQoyV",
-      "explorations": 4,
-      "avenue_classes": [
-       "channels",
-       "frontier",
-       "search"
-      ],
-      "tasks_added": 1,
-      "skipped": null,
-      "rest_hours": 12
-     }
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f06",
-      "frontier-f04"
-     ],
-     "open_left": 13
-    }
    }
   ],
   "next": {
-   "written_utc": "2026-12-01T10:35Z",
+   "written_utc": "2026-12-01T10:44Z",
    "eligible_now": 0,
    "next_due": [
     {
