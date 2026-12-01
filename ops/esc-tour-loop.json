@@ -11035,10 +11035,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-01T19:46Z",
-  "event": "Make controller: x",
-  "picked": "x",
-  "why": "x"
+  "utc": "2026-12-01T20:40Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "picked": "ACQ-397 done, ACQ-398 done, ACQ-399 done",
+  "why": "Worked: F32 answered (act); PR #139 adds Evanston memory cafes to the dementia evaluation guide, both commits reader-verified. stopped: no-worthwhile-work; resume: 00:13Z sweep, 01:32Z discovery room"
  },
  "last_verified_action": "ACQ-397 done 2026-12-01T20:39Z: PR #139 (claude/dementia-eval-memory-cafes, head 65dc07b) adds one sourced paragraph to the live guide dementia-evaluation-parent-illinois, 'Whom to call in Il…",
  "last_stop": {
@@ -11120,7 +11120,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "Next: sweep draft-review 20:57Z, channel-yield 2 Dec 00:13Z, package cut 2 Dec 05:00Z (adds #138 guide site name to #133-#137), ACQ-393 move-in guide from 06:00Z, ACQ-377 from 15:45Z. Six L questions open (L14, L15, L18, L20, L22, L23). Waiting on Joseph (next cut): L17a correction address, L02a reply time, I08a number. FOR THE OPERATOR: P-LF-1215-AS ready for 15 Dec.",
+ "next_discovery": "Next: sweep channel-yield at 00:13Z, discovery room returns 01:32Z, monitor 03:43Z, package cut 05:00Z (PR #139 joins it). Waiting on Joseph: ACQ-396 (may guides cite alz.org Helpline page).",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -11867,20 +11867,71 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbtQWtXMAsU2MrdJCP",
-   "utc": "2026-12-01T20:40Z",
-   "since_utc": "2026-12-01T20:27Z",
-   "productive_min": 11,
-   "deliverables": [
-    "verification:ops/reviews/live/dementia-evaluation-parent-illinois.md",
-    "verification:ops/reviews/live/dementia-evaluation-parent-illinois.md",
-    "pr:139"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-01T15:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbtQWtXMAsU2MrdJCP",
+    "start_utc": "2026-12-01T20:27Z",
+    "end_utc": "2026-12-01T20:40Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: F32 answered (act); PR #139 adds Evanston memory cafes to the dementia evaluation guide, both commits reader-verified. stopped: no-worthwhile-work; resume: 00:13Z sweep, 01:32Z discovery room",
+    "done": 3,
+    "changed": 7,
+    "tasks": "ACQ-397 done, ACQ-398 done, ACQ-399 done",
+    "next": "no",
+    "wake_minutes": 183,
+    "next_due_utc": "2026-12-02T00:13Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 7.0,
+    "budget_used_hours_7d": 15.1,
+    "productive_min": 11,
+    "deliverables": [
+     "verification:ops/reviews/live/dementia-evaluation-parent-illinois.md",
+     "verification:ops/reviews/live/dementia-evaluation-parent-illinois.md",
+     "pr:139"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "frontier F32 answered (act, +1); sweep draft-review +0 (only drafts page already in batch #135); plan publish +0; build, demand, search, technical, conversion, distribution, partnerships cooling or not plannable; fallback and frontier not due: usage reserve has no room for discovery until 01:32Z; package cut done today; GSC read 25 Nov already recorded",
+    "resume_when": "2026-12-02T00:13Z sweep channel-yield; 01:32Z discovery room; 05:00Z package cut",
+    "sweep_due_left": [],
+    "sessions_24h": 36,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 1,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 1,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f32"
+     ],
+     "open_left": 5
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": false
+   },
    {
     "run": "cse_014eaiSchXTRRkxkUqzLuygY",
     "start_utc": "2026-12-01T19:42Z",
@@ -16509,23 +16560,15 @@
    }
   ],
   "next": {
-   "written_utc": "2026-12-01T19:46Z",
+   "written_utc": "2026-12-01T20:40Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-01T20:57Z",
-     "what": "planner cooldown ends"
-    },
-    {
-     "utc": "2026-12-01T20:57Z",
-     "what": "sweep angle draft-review"
-    },
     {
      "utc": "2026-12-02T00:13Z",
      "what": "sweep angle channel-yield"
     },
     {
-     "utc": "2026-12-02T01:32Z",
+     "utc": "2026-12-02T02:24Z",
      "what": "usage reserve has room for discovery again"
     },
     {
@@ -16535,6 +16578,14 @@
     {
      "utc": "2026-12-02T05:00Z",
      "what": "daily package cut"
+    },
+    {
+     "utc": "2026-12-02T05:03Z",
+     "what": "sweep angle asset-gaps"
+    },
+    {
+     "utc": "2026-12-02T05:03Z",
+     "what": "sweep angle publish-ready"
     }
    ]
   },
