@@ -59,3 +59,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 | id | date | source | finding in one line | test | verdict |
 |---|---|---|---|---|---|
 | S01 | 2026-12-01 | acquisition.com/training and /training/offers; published summaries of $100M Offers | the form never says when anything happens: time delay is the weakest term | state a real response window on the form and confirmation (waits for 30 form views and Joseph's window) | watch |
+| S02 | 2026-12-01 | acquisition.com/training/leads (outline) | warm outreach (people who know Joseph) is the one empty, free way; ads and agencies excluded; affiliates not yet live | Joseph shares the guide once with a warm-<MMDD> tag; under 5 visitors in 14 days closes it | watch (W1, owner) |
