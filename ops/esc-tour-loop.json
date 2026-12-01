@@ -181,12 +181,13 @@
    "executor": "worker (research and preparation only)",
    "done_when": "guide built with build-guides.py on drafts under ROUTINE.md (or the topic entered in DEMAND.md Open when the session cannot finish a build), five checks and quotecheck pass, DEMAND line in Done in the build commit, review:<slug> task added",
    "score": 3.0,
-   "status": "ready",
+   "status": "waiting_on_owner",
    "priority": 2,
    "found_utc": "2026-11-28T06:45Z",
-   "waiting_for": null,
+   "waiting_for": "The supervising session (not Joseph): drafts must allow irs.gov before this guide can be built there. Checked 2026-12-01T01:32Z: #104 put irs.gov into check-guides.js PRIMARY_HOSTS on main only; drafts' check-guides.js (last changed 9fefaa8) still lists medicare.gov, cms.gov, illinois.gov, va.gov, assets.carescout.com, and ROUTINE.md (drafts and main) still says under Allowed citation hosts 'Nothing else may appear in a Sources block.' The worker may not edit ROUTINE.md or a gate on drafts, and a page must meet ROUTINE.md exactly. Ready again when drafts' check-guides.js has irs.gov and ROUTINE.md's host list names it.",
    "note": "2026-11-28 cse_014eaiScD9A2D9TRc6UYLPwd: evidence holds (three public family questions 2020-03-05, 2023-03-01, 2024-06-16; IRS Pub 502 for 2025 returns read 28 Nov: nursing home medical care; meals and lodging only when medical care is a principal reason; qualified long-term care services for a chronically ill individual under a plan of care; 7.5% of AGI floor). Not built: irs.gov is not an allowed citation host. Next package cut: one lettered decision, weighed against ACQ-118's (ilga.gov) for the one new decision a day. | 2026-11-28 cse_014eaiSbq7aqFJ2cxiVJ6Ley (calendar lens): tax season runs late January to mid April (strategy/calendar); a build, an independent review and a package take about three days, so a yes by about 10 Jan 2027 still puts the guide live before the season; no lettered decision for this was in the 28 Nov package.",
-   "note_append": "2026-12-01 ACQ-335: #104 merged at 01:24Z (main 12499a5, check-guides.js allows irs.gov): unblocked."
+   "note_append": "2026-12-01 ACQ-335: #104 merged at 01:24Z (main 12499a5, check-guides.js allows irs.gov): unblocked.",
+   "last_error": "blocked 2026-12-01T01:32Z: irs.gov not an allowed host on drafts (gate) nor in ROUTINE.md (main and drafts)"
   },
   {
    "id": "ACQ-213",
@@ -10120,12 +10121,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdcjVgT8nvMW8HQggU",
-   "utc": "2026-12-01T01:31Z",
+   "utc": "2026-12-01T01:32Z",
    "since_utc": "2026-12-01T01:26Z",
    "productive_min": 4,
    "deliverables": [
     "pr:#122; growth.json P-PROFILE-WARM, P-HP-1204, P-WNK-1206"
-   ]
+   ],
+   "current": {
+    "what": "ACQ-212",
+    "since_utc": "2026-12-01T01:31Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-11-30T16:13Z"
