@@ -48,3 +48,5 @@ Quotations checked: 10. Claims scope-checked: 21. Scope defects: 0. Corrections 
 Verdict: publish-ready
 
 Reader: agent in cse_014eaiSbicAg83RR2t6AVdhd
+
+Corrections applied: drafts f0683a5, 2026-12-01, cse_014eaiSbicAg83RR2t6AVdhd (recommended additions 2 and 3; addition 1 held until ilga.gov is readable)

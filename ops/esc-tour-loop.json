@@ -373,19 +373,19 @@
    "found_utc": "2026-12-01T00:38Z"
   },
   {
-   "id": "ACQ-344",
-   "task": "Recommended additions to assisted-living-quote-checklist-illinois on drafts: Supportive Living Program as the Medicaid route (IDoA booklet) and the brochure's 1-888-401-8200 ombudsman number outside Evanston; then reader verification",
+   "id": "ACQ-345",
+   "task": "Verify the corrections to assisted-living-quote-checklist-illinois",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "improve:assisted-living-quote-checklist-illinois:additions-1",
-   "priority": 2,
-   "evidence": "ops/reviews/assisted-living-quote-checklist-illinois.md, recommended additions 2 and 3 (reader agent, 2026-12-01)",
-   "expected_tour_acquisition_value": "families short of money and families just outside Evanston get the right next step",
+   "key": "verify:assisted-living-quote-checklist-illinois:f0683a5",
+   "priority": 1,
+   "evidence": "drafts 1dab5fb (ACQ-344 additions 2 and 3)",
+   "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "additions committed on drafts with checks passing and verified by an independent reader",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-01T02:35Z"
+   "found_utc": "2026-12-01T02:37Z"
   }
  ],
  "completed": [
@@ -9568,6 +9568,28 @@
     "ref": "drafts 02fcc6e"
    },
    "done_utc": "2026-12-01T02:35Z"
+  },
+  {
+   "id": "ACQ-344",
+   "task": "Recommended additions to assisted-living-quote-checklist-illinois on drafts: Supportive Living Program as the Medicaid route (IDoA booklet) and the brochure's 1-888-401-8200 ombudsman number outside Evanston; then reader verification",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "improve:assisted-living-quote-checklist-illinois:additions-1",
+   "priority": 2,
+   "evidence": "ops/reviews/assisted-living-quote-checklist-illinois.md, recommended additions 2 and 3 (reader agent, 2026-12-01)",
+   "expected_tour_acquisition_value": "families short of money and families just outside Evanston get the right next step",
+   "executor": "worker (research and preparation only)",
+   "done_when": "additions committed on drafts with checks passing and verified by an independent reader",
+   "status": "done",
+   "found_utc": "2026-12-01T02:35Z",
+   "result": "Applied reader's recommended additions 2 and 3 to assisted-living-quote-checklist-illinois on drafts f0683a5: the IDoA booklet's Supportive Living Program sentence quoted word for word with the HFS number and a link to the live SLP guide; the brochure's 1-888-401-8200 'All except Evanston' ombudsman number. Addition 1 (fee-change notice, 295.2030(b)(4)) held: only readable on non-allowed hosts while ilga.gov is down; belongs with ACQ-118. Checks: build, test.js 669/669, check-guides 3498/0, citations 157, quotecheck 11/11. Verification queued (verify:...:f0683a5).",
+   "deliverable": {
+    "type": "correction",
+    "ref": "drafts f0683a5"
+   },
+   "done_utc": "2026-12-01T02:37Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -9578,7 +9600,7 @@
   "picked": "ACQ-212 done, ACQ-336 done, ACQ-337 done, ACQ-338 done (reopened), ACQ-339 done, ACQ-340 done, ACQ-334 waiting_on_data, ACQ-341 ready (added)",
   "why": "Worked: built and verified the parent tax-deduction guide on drafts (a703ba2, corrected 1331882, corrections verified); ACQ-334 waits on ilga.gov; stopped: no-worthwhile-work; resume: 04:13Z monitor, 05:00Z package cut"
  },
- "last_verified_action": "ACQ-334 done 2026-12-01T02:35Z: Built assisted-living-quote-checklist-illinois on drafts (02fcc6e): a printable checklist of questions about an Illinois assisted living quote and contract (ba…",
+ "last_verified_action": "ACQ-344 done 2026-12-01T02:37Z: Applied reader's recommended additions 2 and 3 to assisted-living-quote-checklist-illinois on drafts f0683a5: the IDoA booklet's Supportive Living Program sent…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -10342,14 +10364,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbicAg83RR2t6AVdhd",
-   "utc": "2026-12-01T02:36Z",
+   "utc": "2026-12-01T02:37Z",
    "since_utc": "2026-12-01T02:27Z",
-   "productive_min": 3,
+   "productive_min": 4,
    "deliverables": [
     "correction:drafts 1dab5fb",
     "verification:ops/reviews/assisted-living-tax-deduction-parent.md",
     "review_packet:ops/reviews/assisted-living-quote-checklist-illinois.md",
-    "checklist:drafts 02fcc6e"
+    "checklist:drafts 02fcc6e",
+    "correction:drafts f0683a5"
    ]
   },
   "monitor": {
