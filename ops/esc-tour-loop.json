@@ -9735,10 +9735,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-01T03:12Z",
+  "utc": "2026-12-01T04:06Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: nothing due within limits; stopped: no-worthwhile-work; resume: monitor 04:13Z, package cut 05:00Z, Chicago-day caps reset 06:00Z"
+  "picked": "ACQ-351 done",
+  "why": "Worked: monitor (0 genuine visitors counted, 0 tour requests, #104 merged) and ported the tax-deduction guide and quote checklist into publish batch #120 (now 3 guides); stopped: no-worthwhile-work; resume: package cut 05:00Z"
  },
  "last_verified_action": "ACQ-351 done 2026-12-01T04:05Z: Ported assisted-living-tax-deduction-parent (drafts 1dab5fb) as 14238c5 and assisted-living-quote-checklist-illinois (drafts be896c9) as 4e7e675 into publish b…",
  "last_stop": {
@@ -10502,18 +10502,65 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSamNaDku8fucFuxeHP",
-   "utc": "2026-12-01T04:05Z",
-   "since_utc": "2026-12-01T03:57Z",
-   "productive_min": 7,
-   "deliverables": [
-    "publish_pr:#120 4e7e675"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-01T03:59Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSamNaDku8fucFuxeHP",
+    "start_utc": "2026-12-01T03:57Z",
+    "end_utc": "2026-12-01T04:06Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: monitor (0 genuine visitors counted, 0 tour requests, #104 merged) and ported the tax-deduction guide and quote checklist into publish batch #120 (now 3 guides); stopped: no-worthwhile-work; resume: package cut 05:00Z",
+    "done": 1,
+    "changed": 2,
+    "tasks": "ACQ-351 done",
+    "next": "no",
+    "wake_minutes": 30,
+    "next_due_utc": "2026-12-01T05:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.4,
+    "budget_used_hours_7d": 16.3,
+    "productive_min": 7,
+    "deliverables": [
+     "publish_pr:#120 4e7e675"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "monitor done; ready queue empty (ACQ-322 and the package cut not before 05:00Z; ACQ-325/329/331/332 at 06:00Z, ACQ-118/238/243/349/350 at 06:45Z); publish lane: ported the two verified drafts pages into #120 ahead of the publish-ready sweep (05:42Z); plan not due; sweeps cooling (publish-ready 05:42Z, asset-gaps 05:56Z); frontier: 0 open questions (21 answered 1 Dec 00:14-00:34Z); project discovery and projects not due; backlog discovery resting until 12:42Z; NEVER IDLE: live-page review PRs 3/3 for Chicago 30 Nov (#116, #117, #118), new pages 4/4 for Chicago 30 Nov, post texts planned to 10 Dec, 1 Dec referrer drafts already prepared",
+    "resume_when": "2026-12-01T05:00Z daily package cut (include #120 with 3 guides and #106/#109/#112 per ACQ-322); 06:00Z Chicago day resets the live-page and new-page caps",
+    "sweep_due_left": [],
+    "sessions_24h": 31,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbGosrqgFkHzfkkpL8",
     "start_utc": "2026-12-01T03:12Z",
@@ -15226,66 +15273,12 @@
      "tasks_added": 1,
      "concluded": null
     }
-   },
-   {
-    "run": "cse_014eaiScJVcYfw9RjXT6F5Km",
-    "start_utc": "2026-11-25T12:24Z",
-    "end_utc": "2026-11-25T13:17Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: LTC-insurance draft reviewed and corrected; look-back and Extra Help live audits, 2 commits on #89; stopped: no-worthwhile-work; resume: verifications ACQ-091/092/093 next session",
-    "done": 4,
-    "changed": 9,
-    "tasks": "ACQ-084 done, ACQ-088 done, ACQ-089 done, ACQ-090 done; added ACQ-091, ACQ-092, ACQ-093 (next session); ACQ-017 still waiting (live guides do not yet link /assisted-living-evanston/)",
-    "next": "no",
-    "wake_minutes": 73,
-    "next_due_utc": "2026-11-25T15:00Z",
-    "plan_due": false,
-    "saturated": [
-     "conversion"
-    ],
-    "budget_used_hours_24h": 2.4,
-    "budget_used_hours_7d": 3.2,
-    "productive_min": 15,
-    "deliverables": [
-     "review_packet:ops/reviews/long-term-care-insurance-assisted-living-illinois.md",
-     "correction:PR #89 commit d27ae01; ops/reviews/live/illinois-medicaid-look-back-period.md",
-     "correction:PR #89 commit 7a12f29; ops/reviews/live/medicare-extra-help-prescription-drug-costs.md",
-     "correction:drafts 2c15ef1"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "build lane: review ACQ-084 done, corrections ACQ-088 done; technical: live-accuracy sweep +2 (audits done; next check 2026-11-26T00:28Z); publish: plan +0 and publish-ready sweep +0 (all 7 qualifying pages in #90; LTC page awaits verification); conversion saturated (waiting on Joseph); monitor not due until 18:25Z; backlog fallback resting until 18:46Z; step 8 nothing qualifying (no org replies, no post due, the one ACT draft already ready); event ACQ-017 condition false (no live guide links /assisted-living-evanston/)",
-    "resume_when": "a new session for the three handed-off verifications (ACQ-091, ACQ-092, ACQ-093); ACQ-005/ACQ-012 Search Console recheck at 15:00Z; monitor at 18:25Z; package cut window 2026-11-26T05:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 6,
-    "handoff": {
-     "tasks_for_next_session": [
-      "ACQ-091",
-      "ACQ-092",
-      "ACQ-093"
-     ],
-     "waits_for_next_due_session": true
-    },
-    "package": {
-     "due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    }
    }
   ],
   "next": {
-   "written_utc": "2026-12-01T03:12Z",
+   "written_utc": "2026-12-01T04:06Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-01T04:13Z",
-     "what": "monitor"
-    },
     {
      "utc": "2026-12-01T05:00Z",
      "what": "ACQ-322"
@@ -15305,6 +15298,10 @@
     {
      "utc": "2026-12-01T06:00Z",
      "what": "ACQ-325"
+    },
+    {
+     "utc": "2026-12-01T06:00Z",
+     "what": "ACQ-329"
     }
    ]
   },
@@ -15347,7 +15344,7 @@
    "note": "2026-11-30T10:16Z second cut by the ESCG worker (cse_014eaiSao23oSz82u9bb61X7, ACQ-322) after #114 merged at 09:48Z: new package #119 from main 4752c12 with #105 at 851e5f3 (main merged into #105: SOURCES-LIST UNION in SRC and GUIDES; RELATED of illinois-nursing-home-resident-rights per the supervisor's keep-both decision: bed-hold kept, nursing-homes-evanston replaces illinois-care-facility-complaint, which the page text already links) -> bbbc729; rebuild clean (58 URLs), all suites pass (check-mobile-nav not run: websockets), quotecheck 1/1. | 2026-11-30T09:19Z sixth cut by the ESCG worker (cse_014eaiSe5wNUBxHLWf7WibG9, after ACQ-320): #118 at 9486de1 (illinois-advance-directive-power-of-attorney search title and description) merged into #114 without conflict -> 0a46dae; rebuild clean, all suites pass (check-mobile-nav not run: websockets), quotecheck 5/5; #114 title and body rewritten in place. | 2026-11-30T07:30Z fifth cut by the ESCG worker (cse_014eaiSbYCr8LqoFfqd1ZK8B, after ACQ-317/ACQ-319): accuracy #117 at 3da572e (illinois-medicaid-estate-recovery hardship-waiver deadline; every commit verified) merged into #114 without conflict -> 6950708; rebuild clean, all suites pass (check-mobile-nav not run: websockets), quotecheck 14/14; #114 title and body rewritten in place. | 2026-11-30T07:19Z fourth cut by the ESCG worker (cse_014eaiSbYCr8LqoFfqd1ZK8B, after ACQ-314/ACQ-316): #116 at 9c12ee1 (va-nursing-home-and-respite-care, Illinois Veterans' Homes admission and cost; contains #111; Corrections verified) merged into #114 without conflict -> 8c2babc; rebuild clean, all suites pass (check-mobile-nav not run: websockets), quotecheck 41/41; #114 title and body rewritten in place. | 2026-11-30T06:38Z third cut by the ESCG worker (cse_014eaiSe7Ws8vgQmthUHLCKE, ACQ-310): #110 at 4be42e8 (rehab-hospital-or-nursing-home-rehab-medicare, Corrections verified) merged into #114 with a SOURCES-LIST UNION (SRC, GUIDES, RELATED, CARDS end entries; parses, no duplicate key) -> ad2f5fe; rebuild clean (57 URLs), all suites pass (check-mobile-nav not run: websockets); #110 and #114 titles and bodies rewritten in place. | 2026-11-30T06:03Z second cut by the ESCG worker (cse_014eaiSbpGEwmv1cHqCCxptd): #115 (care cost calculator, PJ09; Corrections verified) merged into #114 with a SOURCES-LIST UNION (GUIDES, CARDS, RELATED end entries) -> fbe3cb4; rebuild clean, all suites pass (check-mobile-nav not run: websockets); title and body rewritten in place. | 2026-11-30T05:00Z cut by the ESCG worker (cse_014eaiSemuCBhs9LZMfj6169, ACQ-297) as new PR #114 from main f6ef68e (#102 merged 29 Nov 09:44Z): #110, #107 (SRC union), #108, #111, #113 (after its fix 715b0d5, ACQ-296) -> 8d89f3f. Rebuild clean, all eleven suites pass, check-mobile-nav not run (websockets). OUT: #105 stack (related-list conflict with #110), #104. | Previous: 29 Nov 05:18Z cut by the ESCG worker (cse_014eaiSfD51uwrdEz93TW2cV, ACQ-234) on a new branch from main 86b8b6a (#91 merged 28 Nov 21:16Z): #101, #97, #98, #99, #100 merged -> b6eb609; #99 conflicted with the batch in _dist only, rebuilt. Rebuild clean, all eleven suites pass, quotecheck 27/27, 22/22, 8/8, 5/5. #90 superseded (its only leftover duplicates #101). Previous: package #91 (claude/package-20261125) merged 28 Nov 21:16Z, live 21:30Z. Second cut 29 Nov 05:25Z by the same session: #103 (VA caregiver search title, 4bf86bf) merged clean -> ecd4c00; rebuild clean, all eleven suites pass; t",
    "merged_utc": "2026-11-30T15:00Z"
   },
-  "next_discovery": "Next: 04:13Z monitor, 05:00Z daily package cut (PR #122 and the publish batch), 06:00Z Chicago-day caps reset for ACQ-325/329/331/332. ACQ-348 rechecks 12:00Z once the quote checklist is on main; ACQ-212 waits on irs.gov reaching drafts (supervisor).",
+  "next_discovery": "Next: daily package cut 05:00Z (publish batch #120 now 3 guides; #106, #109, #112 per ACQ-322), then 06:00Z tasks ACQ-325/329/331/332 and the Chicago-day caps reset. Nothing waits on Joseph except the ONLY YOU items (Evanston Now essay, two optional calls).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
