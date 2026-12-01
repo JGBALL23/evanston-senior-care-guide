@@ -396,19 +396,19 @@
    "note_append": "2026-12-01 cse_014eaiSewpjkddgUCo3tu3hj: postponed with ACQ-118 (same sources, same blocker); rechecks together at 06:45Z. The sources (210 ILCS 9/90, 77 Ill. Adm. Code 295) are for the supervising session or operator to fetch (FOR THE OPERATOR line), not for Joseph."
   },
   {
-   "id": "ACQ-340",
-   "task": "Verify the recorrections to assisted-living-tax-deduction-parent",
+   "id": "ACQ-341",
+   "task": "Recommended addition to assisted-living-tax-deduction-parent on drafts: Pub 502 'Community property states.' rule for a married parent filing separately (expenses paid from community funds divided equally), then reader verification",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify:assisted-living-tax-deduction-parent:1331882",
-   "priority": 1,
-   "evidence": "drafts commit d3771e5 (ACQ-339)",
-   "expected_tour_acquisition_value": "quality gate before publication",
+   "key": "improve:assisted-living-tax-deduction-parent:community-property",
+   "priority": 3,
+   "evidence": "ops/reviews/assisted-living-tax-deduction-parent.md, Reader check 2026-12-01 (second), recommended addition",
+   "expected_tour_acquisition_value": "completeness for families whose parent lives in a community property state; small",
    "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
+   "done_when": "addition committed on drafts with checks passing and verified by an independent reader; or dropped if the page has already been ported to a publish batch (then made on the batch branch)",
    "status": "ready",
-   "found_utc": "2026-12-01T02:25Z"
+   "found_utc": "2026-12-01T02:26Z"
   }
  ],
  "completed": [
@@ -9468,6 +9468,28 @@
    },
    "done_utc": "2026-12-01T02:25Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-340",
+   "task": "Verify the recorrections to assisted-living-tax-deduction-parent",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:assisted-living-tax-deduction-parent:1331882",
+   "priority": 1,
+   "evidence": "packet 'Reader check 2026-12-01 (second)' ending 'Corrections verified'",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-01T02:25Z",
+   "result": "Independent reader (agent in cse_014eaiSewpjkddgUCo3tu3hj) checked the sentences drafts 1331882 changed: 16/16 quotations FOUND, 5 claims scope-checked, 0 scope defects; 'Corrections verified'. Page assisted-living-tax-deduction-parent now qualifies for the publish batch (publish-ready after corrections, corrections verified). One further recommended addition (Pub 502 community property states rule for a married parent filing separately) queued as a low-priority task; it is no bar to publishing.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/assisted-living-tax-deduction-parent.md"
+   },
+   "done_utc": "2026-12-01T02:26Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -9478,7 +9500,7 @@
   "picked": "-",
   "why": "Worked: rechecked NEVER IDLE list, nothing open within today's caps; stopped: no-worthwhile-work; resume: monitor 04:13Z, package cut 05:00Z, caps reset 06:00Z"
  },
- "last_verified_action": "ACQ-339 done 2026-12-01T02:25Z: Applied on drafts 1331882 the reader check of d3771e5: married-parent sentence limited to a joint return, with Pub 502's separate-returns rule; Form 1040-X sen…",
+ "last_verified_action": "ACQ-340 done 2026-12-01T02:26Z: Independent reader (agent in cse_014eaiSewpjkddgUCo3tu3hj) checked the sentences drafts 1331882 changed: 16/16 quotations FOUND, 5 claims scope-checked, 0 scop…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -10242,15 +10264,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSewpjkddgUCo3tu3hj",
-   "utc": "2026-12-01T02:25Z",
+   "utc": "2026-12-01T02:26Z",
    "since_utc": "2026-12-01T02:12Z",
-   "productive_min": 10,
+   "productive_min": 12,
    "deliverables": [
     "guide:drafts a703ba2",
     "review_packet:ops/reviews/assisted-living-tax-deduction-parent.md",
     "correction:drafts d3771e5",
     "verification:ops/reviews/assisted-living-tax-deduction-parent.md",
-    "correction:drafts 1331882"
+    "correction:drafts 1331882",
+    "verification:ops/reviews/assisted-living-tax-deduction-parent.md"
    ]
   },
   "monitor": {
