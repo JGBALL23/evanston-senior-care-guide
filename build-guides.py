@@ -7068,7 +7068,8 @@ GUIDES = [
         "bridge": ("Knowing which VA programme sends help to the house is a "
                "different question from knowing whether a house, even with "
                "help, is still the safest place for your veteran parent."),
-        "reviewed": "2026-11-23",
+        "reviewed": "2026-12-01",
+        "listed": "2026-11-23",
         "title": "VA Home-Based Primary Care and Home Health Aide Care, Explained",
         "h1": "Can the VA send a doctor or a home health aide to your veteran&rsquo;s house?",
         "desc": ("VA.gov names two separate home programmes for an eligible "
@@ -7171,7 +7172,7 @@ GUIDES = [
                 "veteran directing their own hire.</p>",
                 "<p>Separately again, "
                 '<a href="/guides/va-caregiver-support-program/">the VA '
-                "caregiver programmes</a> support the family member doing the caring, and one of them, the Program of Comprehensive Assistance for Family Caregivers, pays an eligible primary family caregiver a monthly stipend. Neither involves an outside aide or clinician visiting the veteran. Both VA pages say their service &ldquo;can be used in combination with other Home and Community Based Services&rdquo;. Ask the VA social worker which combination fits the veteran's assessed needs.</p>",
+                "caregiver programmes</a> support the family member doing the caring, and one of them, the Program of Comprehensive Assistance for Family Caregivers, pays an eligible primary family caregiver a monthly stipend. For an eligible primary family caregiver, VA.gov also lists &ldquo;At least 30 days of respite care per year&rdquo;, which it describes as &ldquo;a period of rest or a break from caregiving&rdquo;; ask the VA caregiver support team how that respite would be arranged. Both VA pages say their service &ldquo;can be used in combination with other Home and Community Based Services&rdquo;. Ask the VA social worker which combination fits the veteran's assessed needs.</p>",
             ]),
             ("What this guide could not verify", [
                 "<p>Neither VA.gov page this guide read gives a dollar "
