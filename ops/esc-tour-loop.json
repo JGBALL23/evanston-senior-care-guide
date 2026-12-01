@@ -228,21 +228,6 @@
    "priority": 2,
    "score": 4.0,
    "found_utc": "2026-12-01T12:30Z"
-  },
-  {
-   "id": "ACQ-389",
-   "task": "Verify the corrections to illinois-hire-family-member-caregiver (drafts 9d91d05)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:illinois-hire-family-member-caregiver:9d91d05",
-   "priority": 1,
-   "evidence": "drafts 9d91d05",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-01T17:13Z"
   }
  ],
  "completed": [
@@ -10764,6 +10749,33 @@
     "ref": "drafts da0b1e8"
    },
    "done_utc": "2026-12-01T17:13Z"
+  },
+  {
+   "id": "ACQ-389",
+   "task": "Verify the corrections to illinois-hire-family-member-caregiver (drafts 9d91d05)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:illinois-hire-family-member-caregiver:9d91d05",
+   "priority": 1,
+   "evidence": "drafts 9d91d05",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-01T17:13Z",
+   "result": "Independent reader (agent in cse_014eaiSdo9a9aAZ9LgFyzQoY) checked drafts 9d91d05: heading 'The background check and training a relative must complete', lead 'A family member hired this way goes through the criminal background check the Department requires for every applicant.' and the short answer's 'The Department on Aging's two pages cover only the Community Care Program...' all match their sources' scope; 10/10 quotations FOUND; all 3 cited pages read today. 'Corrections verified'. The page now qualifies for the publish batch.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "sources": [
+    "ops/reviews/illinois-hire-family-member-caregiver.md"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "drafts 9d91d05"
+   },
+   "done_utc": "2026-12-01T17:14Z"
   }
  ],
  "blocked": [],
@@ -10774,7 +10786,7 @@
   "picked": "none",
   "why": "Worked: NEVER IDLE list rechecked, every daily quota used and the fire payload's Search Console read (25 Nov) already recorded; stopped: no-worthwhile-work; resume: sweep publish-ready 17:13Z"
  },
- "last_verified_action": "ACQ-388 done 2026-12-01T17:13Z: Independent reader (agent in cse_014eaiSdo9a9aAZ9LgFyzQoY) checked drafts da0b1e8: 10/10 quotations FOUND; the short answer, CCU lookup, training sentence, eli…",
+ "last_verified_action": "ACQ-389 done 2026-12-01T17:14Z: Independent reader (agent in cse_014eaiSdo9a9aAZ9LgFyzQoY) checked drafts 9d91d05: heading 'The background check and training a relative must complete', lead '…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -11586,9 +11598,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
-   "utc": "2026-12-01T17:13Z",
+   "utc": "2026-12-01T17:14Z",
    "since_utc": "2026-12-01T16:27Z",
-   "productive_min": 31,
+   "productive_min": 36,
    "deliverables": [
     "verification:PR #133 @ 186a009",
     "email_draft:ops/proposals/northwestern-wellbeing-senior-adult-care.md",
@@ -11598,12 +11610,9 @@
     "verification:PR #134 @ 56ce0b5",
     "pr:PR #134",
     "correction:drafts da0b1e8",
-    "verification:drafts da0b1e8"
-   ],
-   "current": {
-    "what": "explore:frontier:F22",
-    "since_utc": "2026-12-01T17:10Z"
-   }
+    "verification:drafts da0b1e8",
+    "verification:drafts 9d91d05"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-01T15:43Z"
@@ -17034,6 +17043,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-01T17:14Z",
+     "run": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
+     "key": "frontier-f22",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 1 Dec 2026: acquisition.com/training/leads5 'Mozi Media Content Method Pt I' (video only, no captions); the author's own reading of '$100M Leads' Part 4 'Post Free Content' (The Game, 19 Aug 2023), automatic transcript on podscripts.co: content unit hook-retain-reward, give-to-ask ratio, one call to action at a t…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-01T17:02Z",
      "run": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
      "key": "frontier-l04",
@@ -19271,9 +19291,14 @@
      "evidence": "L01 (1 Dec 2026): the course pages are videos on Mux without caption tracks; the author's podcast transcripts on podscripts.co are readable. Note S11: the constraint is reach. Search Console read of 25 Nov: 2,042 impressions in 7 days, almost all on national Medicare queries.",
      "output": "The note in ops/strategy/; the one thing applied in this same session (a post text, a page change within the day's limits, a printable or one line for Joseph); the next teacher and company questions added with frontier-add.",
      "why": "Owner, 1 Dec 2026: 'Once I learn, i apply it immediately.' Free content is one of the four ways a business lets people know it exists, and the guide already publishes; the lesson may say how to make what we publish reach the right families.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-01T16:48Z",
-     "added_by": "cse_014eaiSdo9a9aAZ9LgFyzQoY"
+     "added_by": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
+     "verdict": "act",
+     "explored_utc": "2026-12-01T17:14Z",
+     "run": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
+     "added": 0,
+     "result": "Read 1 Dec 2026: acquisition.com/training/leads5 'Mozi Media Content Method Pt I' (video only, no captions); the author's own reading of '$100M Leads' Part 4 'Post Free Content' (The Game, 19 Aug 2023), automatic transcript on podscripts.co: content unit hook-retain-reward, give-to-ask ratio, one call to action at a time. Checked the 15 post texts ready in growth.json against it: hooks and in-post rewards match; but six texts (P-1203-OEP for 3 Dec, P-WIL-1208, P-HP-1211, P-EDG-1212, P-WNK-1213, P-RP-1214) placed official source links before our link, so Facebook's preview card would have been…"
     },
     {
      "id": "F23",

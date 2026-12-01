@@ -68,3 +68,14 @@ Commit da0b1e8, branch drafts, cloned to /tmp/reader5-hire; nothing in the repos
 Reopened: the heading "The background check and training apply to a relative too" and the sentence "A family member does not skip the steps a stranger would go through." still present the 24-hour training as a requirement shared with non-relative aides, which no cited page states (scope defect C1 not fully corrected); replace as given above.
 Reader: agent in cse_014eaiSdo9a9aAZ9LgFyzQoY
 Corrections applied: drafts 9d91d05, 2026-12-01, cse_014eaiSdo9a9aAZ9LgFyzQoY (reopened C1: heading and lead sentence)
+
+## Reader check 2026-12-01
+
+Commit 9d91d05, branch drafts, cloned to /tmp/reader6-hire; nothing in the repository changed. quotecheck: 10 quotations, 10 FOUND, 0 near match, 0 not found, 3 cited pages, 0 unreadable. The reader also fetched ilaging.illinois.gov/programs/homemaker.html, /programs/ccp.html and hfs.illinois.gov/medicalclients/hcbs/elderly.html today (all HTTP 200); on homemaker.html "pre-service training" appears only in the sentence about hiring a family member, POA, payee, guardian, friend or neighbor. Internal links checked against origin/main: all exist. No leftover "apply to a relative too", "a stranger would go through" or "These two state pages" in the built page or build-guides.py; _dist matches build-guides.py.
+
+- Heading "The background check and training a relative must complete". Source: "...who meets qualifications, passes a background check, completes 24-hours of pre-service training, and agrees to be supervised by the provider." (homemaker.html, "Hiring a Family Member or Friend to be your Caregiver"). Same scope: the heading now says only what a relative must complete and no longer claims the training is shared with other aides.
+- "A family member hired this way goes through the criminal background check the Department requires for every applicant." Source: "The provider must initiate, on each applicant's behalf, a Non-Fingerprint Criminal History Check upon a conditional offer of employment." and "All In-Home Service providers are mandated to follow the requirements of Public Act 91-0598." (homemaker.html, "Mandatory Background Checks"). Same scope: the "every applicant" claim is limited to the background check, which the source states for each applicant; training is stated in the next paragraph for a relative hired this way only.
+- "The Department on Aging's two pages cover only the Community Care Program; they do not say whether any other route pays a relative." Source: homemaker.html and ccp.html read in full today; neither names another route that pays a relative (the HFS page, the third source, is cited only for the managed care sentence and names none either). Same scope; holds today. The earlier wording note is resolved.
+
+Corrections verified
+Reader: agent in cse_014eaiSdo9a9aAZ9LgFyzQoY
