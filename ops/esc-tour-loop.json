@@ -228,6 +228,21 @@
    "priority": 2,
    "score": 4.0,
    "found_utc": "2026-12-01T12:30Z"
+  },
+  {
+   "id": "ACQ-384",
+   "task": "Review illinois-hire-family-member-caregiver under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:illinois-hire-family-member-caregiver",
+   "priority": 1,
+   "evidence": "drafts 0b45fec (6 AM routine, 1 Dec 2026)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/illinois-hire-family-member-caregiver.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-01T17:04Z"
   }
  ],
  "completed": [
@@ -11432,15 +11447,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
-   "utc": "2026-12-01T17:03Z",
+   "utc": "2026-12-01T17:04Z",
    "since_utc": "2026-12-01T16:27Z",
-   "productive_min": 27,
+   "productive_min": 28,
    "deliverables": [
     "verification:PR #133 @ 186a009",
     "email_draft:ops/proposals/northwestern-wellbeing-senior-adult-care.md",
     "verification:PR #133 @ 27a591a",
     "verification:PR #133 @ 27a591a"
-   ]
+   ],
+   "current": {
+    "what": "ACQ-384",
+    "since_utc": "2026-12-01T17:04Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-01T15:43Z"
@@ -16624,9 +16643,9 @@
     "evidence": "ops/reviews/ packets; open pull requests; the asset on drafts and its absence from main.",
     "output": "One publish-batch task for this session (key publish-batch:<YYYYMMDD>-<n>) covering all of them: procedure step 7, Publish package.",
     "why": "Publishing is the step that turns drafts into visitors.",
-    "last_checked_utc": "2026-12-01T05:13Z",
-    "next_check_utc": "2026-12-01T17:13Z",
-    "last_result": "Checked 1 Dec 2026: slugs in build-guides.py on drafts (head be896c9) against main (12499a5) and package #123 (6367391). Three drafts pages are not on main: adult-day-care-medicare-illinois-va, assisted-living-quote-checklist-illinois and assisted-living-tax-deduction-parent. All three are in publi…",
+    "last_checked_utc": "2026-12-01T17:03Z",
+    "next_check_utc": "2026-12-02T05:03Z",
+    "last_result": "Checked 1 Dec 2026: slugs in build-guides.py on drafts (0b45fec, 57) against main (a376f81, 60), ops/reviews/ packets, and the 17 open pull requests. One drafts page is not on main: illinois-hire-family-member-caregiver (drafted by the 6 AM routine on 1 Dec, 0b45fec); it has no review packet, so it…",
     "last_added": 0
    },
    {
@@ -16796,6 +16815,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-01T17:03Z publish-ready +0: Checked 1 Dec 2026: slugs in build-guides.py on drafts (0b45fec, 57) against main (a376f81, 60), ops/reviews/ packets, and the 17 open pull requests. One draft…",
    "2026-12-01T17:03Z asset-gaps +0: Checked 1 Dec 2026: the Search Console read of 25 Nov (every query with 3+ impressions already has a live guide, as the last sweep found; no newer read), slugs…",
    "2026-12-01T08:59Z demand-questions +0: Read 1 Dec 2026: drafts build-guides.py (56 slugs) and DEMAND.md (2 Open: rate increase after reassessment; paid family caregiver via CCP; 22 Done); the Make S…",
    "2026-12-01T08:57Z draft-review +0: Read 1 Dec 2026: drafts build-guides.py (56 slugs) vs main (54) and batch #120 (58): no drafts page is outside main or the batch, and every one of the 4 batch …",
@@ -16854,8 +16874,7 @@
    "2026-11-26T00:50Z search-presence +0: Answered from Google data this time (Make Search Console read 25 Nov) instead of the research index: the site appears in Google for national program questions …",
    "2026-11-26T00:50Z asset-gaps +0: Guide index: main 32, drafts 40 (+ LTC insurance now in batch #90). DEMAND Open has 2 worker topics added 24 Nov 06:34Z (over 30h; the 6 AM routine did not wri…",
    "2026-11-26T00:41Z live-accuracy +2: quotecheck --all on main 4dc2468 unchanged: 32 live guides, 1 NOT FOUND (pace, corrected in #89), 2 NEAR MATCH (preadmission in #89; VDC audited). 13 packets n…",
-   "2026-11-26T00:32Z draft-review +0: main 4dc2468 has 32 guide slugs, drafts 2c15ef1 has 40: the 8 not on main all have packets in ops/reviews/ (7 in publish batch #90; long-term-care-insurance-as…",
-   "2026-11-26T00:32Z channel-yield +0: Last 7 days (cloud.json per_tag, scoreboard to 25 Nov): Facebook is the only channel with genuine visitors: fb-rp-1122 7, fb-evsk-1125 3 (25 Nov, Evanston/Skok…"
+   "2026-11-26T00:32Z draft-review +0: main 4dc2468 has 32 guide slugs, drafts 2c15ef1 has 40: the 8 not on main all have packets in ops/reviews/ (7 in publish batch #90; long-term-care-insurance-as…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
