@@ -353,7 +353,7 @@
   },
   {
    "id": "ACQ-331",
-   "task": "Review pull request against main: give /assisted-living-evanston/ the same sourcing signals every guide already carries: the link line to /sourcing/ ('How these guides are sourced and checked') in its Sources block and publishingPrinciples in its structured data. No date claim unless a real review date exists; no change to its title, description, tour link, disclosure or any sentence about Westminster Place",
+   "task": "Review pull request against main: give /assisted-living-evanston/ the same sourcing signals every guide already carries: the link line to /sourcing/ ('How these guides are sourced and checked') in its Sources block and publishingPrinciples in its structured data. No date claim unless a real review date exists; no change to its title, tour link, disclosure or any sentence about Westminster Place. ADDED 1 Dec by ACQ-333 item 3 (note S14, supervisor task strategy-lab:build-1dec): in the same pull request, replace the meta description (now 'Looking for assisted living in Evanston, Illinois? Compare care, costs and licenses, bring the right questions to tours, and explore your next step.') with one that states the difference in a family's terms, e.g. 'Compare assisted living in Evanston without giving a phone number: care levels, real Illinois costs with sources, license checks and tour questions.' (check each claim against the page as built; record the before-number: Search Console 25 Nov, 'assisted living cost evanston il' 5 impressions, 0 clicks, position 78.2)",
    "workstream": "search",
    "lane": "search",
    "source": "plan",
@@ -366,7 +366,7 @@
    "confidence": 3,
    "effort": 1,
    "executor": "worker (research and preparation only)",
-   "done_when": "review pull request open against main with build and all suites passing, the diff limited to the sourcing link and structured data, and its number in planner/lanes[id=search]/open_prs",
+   "done_when": "review pull request open against main with build and all suites passing, the diff limited to the sourcing link, structured data and the meta description, and its number in planner/lanes[id=search]/open_prs",
    "score": 6.0,
    "status": "waiting_on_data",
    "found_utc": "2026-12-01T00:31Z",
@@ -394,19 +394,24 @@
    "found_utc": "2026-12-01T00:38Z"
   },
   {
-   "id": "ACQ-333",
-   "task": "Build what the 21 strategy studies of 1 Dec found and parked (rule BUILD WHAT YOU FIND in controller/addenda). (1) ONE NAME AND A NAMED NEXT STEP for the assessment (notes S07, S16, S20): one review pull request against main: the header button on guide pages says what it starts ('Which care fits? 6 questions' or the closest wording that fits a phone); the same name wherever a visitor meets the assessment; one line under the short answer of does-medicare-pay-for-senior-care and noticed-changes-in-parent-holiday-visit, as S16 words it, linking to the assessment with s=<slug>. The assessment's questions, its result, the tour form, consent and privacy text stay untouched. (2) SEND THIS TO A BROTHER OR SISTER (note S13): a line under the short answer of the five guides with the most arrivals that opens the reader's own mail or messaging app with a short message and the page's link carrying ?ref=sib; the site collects, stores and sends nothing; never on the assessment result. (3) /assisted-living-evanston/ (note S14): a meta description that states the difference in a family's terms, in the same pull request as ACQ-331. (4) 'IS THIS QUOTE COMPLETE?' (note S03): the one-page printable for checking a community's written price quote, from official sources only, no community's prices, built on drafts under ROUTINE.md with the independent readers; it is one of that day's new pages. (5) THE SIX POST TEXTS of notes S09 and S12: completed, checked and banked in ops/growth.json for the operator's January slots, each with its level, its trigger and a clean tag. For each item: the pull request, asset or bank entry, with the before-number where one exists; or the exact rule that forbids it, in one line.",
-   "workstream": "conversion",
+   "id": "ACQ-334",
+   "task": "Build on drafts the one-page printable 'Is this assisted living quote complete?' (ACQ-333 item 4, note S03): what an Illinois assisted living's written price quote and residency contract must state (services and charges, care levels, other fees, notice before a rate change), as a checklist a family takes to the last two weeks before a decision. Official sources only (210 ILCS 9 and 77 Ill. Adm. Code 295 on ilga.gov, IDPH); no community's prices; it never ranks communities. Build it together with or after ACQ-118 (same sources, the rate-change question) so the two link and do not duplicate; one of that Chicago day's two new pages; independent reader review after the push.",
+   "workstream": "build",
+   "lane": "build",
    "source": "supervisor",
-   "key": "strategy-lab:build-1dec",
-   "priority": 1,
-   "evidence": "ops/strategy/ notes S03, S07, S09, S12, S13, S14, S16, S20 (1 Dec 2026, session cse_014eaiScovS4XD9jwFboYvDL): each names its fix under 'One test'. S07, S16 and S20 name the same fault three times (the next step is a bare 'Start', and the assessment goes under five names). They were parked under the 30-visitor rule or because site-wide files are not edited on drafts. Scoreboard 22-30 Nov, as the notes record it: 34 genuine visitors, 1 assessment start, 1 tour-form view, 0 tour requests.",
-   "expected_tour_acquisition_value": "Medium: the assessment is the step before the tour form and had 1 start in 34 visits; a named next step where the reader is (S07, S16) is the cheapest way to raise it. The quote printable is a free tool for families in the last two weeks before a decision (S03). None of this adds reach: note S11 ranks reach first.",
+   "key": "build:assisted-living-quote-check-printable",
+   "priority": 2,
+   "not_before_utc": "2026-12-01T06:45Z",
+   "evidence": "Supervisor task strategy-lab:build-1dec (1 Dec 2026), item 4, from note S03; family demand on the same need: DEMAND.md Open topic on rate rises after a level-of-care reassessment (questions families asked in public, national caregiver Q&A forum, 2025-04-20, 2020-08-18, 2018-08-28). Blocked 1 Dec 01:35Z: Chicago 30 Nov already has its two new pages (drafts ff1259b 06:19Z, dcf1f5a 12:19Z; NEVER IDLE limit), and ilga.gov is unreadable from here (curl 000, WebFetch 503), as for ACQ-118.",
+   "expected_tour_acquisition_value": "a free tool for families in the final two weeks before a move, the stage closest to a tour request",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 3,
    "executor": "worker (research and preparation only)",
-   "done_when": "Items 1 to 5 each have a pull request against main, an asset on drafts or a bank entry, with every suite passing, or one line naming the rule that forbids it; the pull requests sit in the next daily package.",
-   "lane": "conversion",
-   "status": "ready",
-   "found_utc": "2026-12-01T01:07Z"
+   "done_when": "page committed on drafts under ROUTINE.md with all five checks and the quotation checker passing and a review:<slug> task finished by an independent reader; or, if ilga.gov stays unreadable, a waiting_on_data postponement naming it",
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-01T01:22Z",
+   "note": "Chicago 30 Nov has its two new pages; ilga.gov unreadable 1 Dec 01:35Z (curl 000, WebFetch 503)."
   }
  ],
  "completed": [
@@ -9271,6 +9276,41 @@
    "lesson": "Maintenance far exceeded the 5% share last week; acquisition programs should be worked first.",
    "done_utc": "2026-12-01T00:13Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-333",
+   "task": "Build what the 21 strategy studies of 1 Dec found and parked (rule BUILD WHAT YOU FIND in controller/addenda). (1) ONE NAME AND A NAMED NEXT STEP for the assessment (notes S07, S16, S20): one review pull request against main: the header button on guide pages says what it starts ('Which care fits? 6 questions' or the closest wording that fits a phone); the same name wherever a visitor meets the assessment; one line under the short answer of does-medicare-pay-for-senior-care and noticed-changes-in-parent-holiday-visit, as S16 words it, linking to the assessment with s=<slug>. The assessment's questions, its result, the tour form, consent and privacy text stay untouched. (2) SEND THIS TO A BROTHER OR SISTER (note S13): a line under the short answer of the five guides with the most arrivals that opens the reader's own mail or messaging app with a short message and the page's link carrying ?ref=sib; the site collects, stores and sends nothing; never on the assessment result. (3) /assisted-living-evanston/ (note S14): a meta description that states the difference in a family's terms, in the same pull request as ACQ-331. (4) 'IS THIS QUOTE COMPLETE?' (note S03): the one-page printable for checking a community's written price quote, from official sources only, no community's prices, built on drafts under ROUTINE.md with the independent readers; it is one of that day's new pages. (5) THE SIX POST TEXTS of notes S09 and S12: completed, checked and banked in ops/growth.json for the operator's January slots, each with its level, its trigger and a clean tag. For each item: the pull request, asset or bank entry, with the before-number where one exists; or the exact rule that forbids it, in one line.",
+   "workstream": "conversion",
+   "source": "supervisor",
+   "key": "strategy-lab:build-1dec",
+   "priority": 1,
+   "evidence": "ops/strategy/ notes S03, S07, S09, S12, S13, S14, S16, S20 (1 Dec 2026, session cse_014eaiScovS4XD9jwFboYvDL): each names its fix under 'One test'. S07, S16 and S20 name the same fault three times (the next step is a bare 'Start', and the assessment goes under five names). They were parked under the 30-visitor rule or because site-wide files are not edited on drafts. Scoreboard 22-30 Nov, as the notes record it: 34 genuine visitors, 1 assessment start, 1 tour-form view, 0 tour requests.",
+   "expected_tour_acquisition_value": "Medium: the assessment is the step before the tour form and had 1 start in 34 visits; a named next step where the reader is (S07, S16) is the cheapest way to raise it. The quote printable is a free tool for families in the last two weeks before a decision (S03). None of this adds reach: note S11 ranks reach first.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "Items 1 to 5 each have a pull request against main, an asset on drafts or a bank entry, with every suite passing, or one line naming the rule that forbids it; the pull requests sit in the next daily package.",
+   "lane": "conversion",
+   "status": "done",
+   "found_utc": "2026-12-01T01:07Z",
+   "result": "(1) One name and a named next step for the assessment, plus (2) the send-to-a-sibling line: PR #121 (claude/assessment-name-and-share, b49d407, from main 71be59e). The header says 'Which care fits?' on wider screens and '6 questions' on phones (the full 'Which care fits? 6 questions' made the page scroll sideways at 320 px and 561-680 px). The mid-article link now reads 'Which care fits? 6 questions'. A line under the short answer of the Medicare and holiday guides (ref g-medicare, g-holiday). mailto/sms sibling line on 5 guides (ref sib). The home hero and menu labels are left as they are because test assertions on site-wide navigation pin them. Before: 1 assessment start per 34 genuine visitors (22-30 Nov). (3) Meta description added to ACQ-331, which opens at 06:00Z. (4) Not built: the NEVER IDLE limit of 2 new pages per Chicago day is used for 30 Nov, and ilga.gov is unreadable; queued as ACQ-334 for 06:45Z. (5) Six post texts banked in growth.json (status banked, January), with two unsupported claims removed.",
+   "verdicts": {
+    "1": "PR #121",
+    "2": "PR #121",
+    "3": "folded into ACQ-331 (not before 06:00Z)",
+    "4": "rule: NEW PAGES 2 a Chicago day (used: drafts ff1259b, dcf1f5a) + source unreadable -> ACQ-334",
+    "5": "6 bank entries P-JAN-S09-L3/L4/L1, P-JAN-S12-CALL/DISCH/COST"
+   },
+   "sources": [
+    "main 71be59e build-guides.py, index.html, assisted-living-evanston/index.html",
+    "live pages nursing-homes-evanston, parent-keeps-falling-at-home-illinois, hospital-discharge-not-safe-to-go-home (HTTP 200, 1 Dec 2026)",
+    "ops/strategy S03, S07, S09, S12, S13, S14, S16, S20"
+   ],
+   "lesson": "The nav CTA has about 16 characters of room before 680 px and about 11 characters on a 320 px phone. Anything with class=\"bridge\" exactly trips check-guides' one-bridge rule, so use bridge bridge--answer for extra boxes.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#121; growth.json P-JAN-*; ACQ-334; ACQ-331"
+   },
+   "done_utc": "2026-12-01T01:22Z",
+   "minutes": 11
   }
  ],
  "blocked": [],
@@ -9281,7 +9321,7 @@
   "picked": "-",
   "why": "Worked: 3 fallback avenues explored (search, channels, needs), 0 qualified; stopped: no-worthwhile-work; resume: 04:13Z monitor, 05:00Z package cut"
  },
- "last_verified_action": "ACQ-330 done 2026-12-01T00:13Z: First monthly review (Nov 2026). Read outcomes --days 28, metrics --days 7, scoreboard daily rows 22-30 Nov, the 25 Nov Make Search Console read (still the new…",
+ "last_verified_action": "ACQ-333 done 2026-12-01T01:22Z: (1) One name and a named next step for the assessment, plus (2) the send-to-a-sibling line: PR #121 (claude/assessment-name-and-share, b49d407, from main 71be5…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -10045,8 +10085,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScsJKwHeeCxwYHZ93E",
-   "utc": "2026-12-01T01:12Z",
-   "since_utc": "2026-12-01T01:12Z"
+   "utc": "2026-12-01T01:22Z",
+   "since_utc": "2026-12-01T01:12Z",
+   "productive_min": 11,
+   "deliverables": [
+    "pr:#121; growth.json P-JAN-*; ACQ-334; ACQ-331"
+   ]
   },
   "monitor": {
    "last_utc": "2026-11-30T16:13Z"
@@ -14977,8 +15021,10 @@
     "outcome": "tour-form views and tour requests",
     "owner_wip_limit": 3,
     "plan_cooldown_hours": 72,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     121
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-03T06:38Z",
     "last_planned_utc": "2026-11-30T06:38Z",
     "last_plan_result": "Read 30 Nov 2026: outcomes --days 28 (34 genuine visitors, 22 from Facebook; 2 checklist opens, 1 assessment start, 1 tour-form view, 0 inquiries) and the conversion queue (ACQ-262/263 measure the 28 Nov checklist tour line and arrival-tag fix from 12 Dec; ACQ-007 from 5 Dec; PJ05 measures landing …"
