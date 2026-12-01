@@ -259,7 +259,7 @@ SRC = {
                       'https://ilga.gov/legislation/ilcs/documents/021000450K3-210.htm'),
     "ilcs_nh_aa": ('Nursing Home Care Act, 210 ILCS 45/1-128.5 — Type “AA” '
                    'violation',
-                   'https://lig.ilga.gov/legislation/ilcs/documents/021000450K1-128.5.htm'),
+                   'https://www.ilga.gov/legislation/ilcs/documents/021000450K1-128.5.htm'),
     "ilcs_nh_a": ('Nursing Home Care Act, 210 ILCS 45/1-129 — Type “A” violation',
                   'https://ilga.gov/legislation/ilcs/documents/021000450K1-129.htm'),
     "ilcs_nh_b": ('Nursing Home Care Act, 210 ILCS 45/1-130 — Type “B” violation',
@@ -522,8 +522,9 @@ SRC = {
     "medicare_fast_appeals": ('Medicare.gov — Fast appeals',
                               'https://www.medicare.gov/providers-services/'
                               'claims-appeals-complaints/appeals/fast-appeals'),
-    "va_caregiver_compare": ('VA.gov — How are the 2 VA caregiver support programs different?',
-                'https://www.va.gov/resources/how-are-the-2-va-caregiver-support-programs-different/'),
+    "va_caregiver_compare": ('VA.gov — Program of Comprehensive Assistance for Family Caregivers',
+                'https://www.va.gov/family-and-caregiver-benefits/health-and-disability/'
+                'comprehensive-assistance-for-family-caregivers/'),
     "va_hbpc": ('VA.gov — Home Based Primary Care',
                'https://www.va.gov/geriatrics/pages/Home_Based_Primary_Care.asp'),
     "va_hhha": ('VA.gov — Homemaker and Home Health Aide Care',
