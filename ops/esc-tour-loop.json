@@ -309,8 +309,9 @@
    "done_when": "branch merged with current main without a source conflict, build and every suite pass, review PR opened against main with the evidence in its body, number added to the lane's open_prs",
    "not_before_utc": "2026-12-02T06:00Z",
    "score": 6.0,
-   "status": "ready",
-   "found_utc": "2026-12-01T22:31Z"
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-01T22:31Z",
+   "note": "1 Dec Chicago live-page slots used (#131, #132, #134, #139); open the PR in the 2 Dec slot"
   }
  ],
  "completed": [
@@ -11055,10 +11056,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-01T20:40Z",
+  "utc": "2026-12-01T22:31Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-397 done, ACQ-398 done, ACQ-399 done",
-  "why": "Worked: F32 answered (act); PR #139 adds Evanston memory cafes to the dementia evaluation guide, both commits reader-verified. stopped: no-worthwhile-work; resume: 00:13Z sweep, 01:32Z discovery room"
+  "picked": "ACQ-400 waiting_on_data until 2026-12-02T06:00Z",
+  "why": "Worked: L15 answered (act) with a tested branch for the assisted living page, F33 added; stopped: no-worthwhile-work; resume: 00:13Z sweep channel-yield"
  },
  "last_verified_action": "ACQ-397 done 2026-12-01T20:39Z: PR #139 (claude/dementia-eval-memory-cafes, head 65dc07b) adds one sourced paragraph to the live guide dementia-evaluation-parent-illinois, 'Whom to call in Il…",
  "last_stop": {
@@ -11140,7 +11141,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "Next: sweep channel-yield at 00:13Z, discovery room returns 01:32Z, monitor 03:43Z, package cut 05:00Z (PR #139 joins it). Waiting on Joseph: ACQ-396 (may guides cite alz.org Helpline page).",
+ "next_discovery": "Next: sweep channel-yield at 00:13Z, discovery reserve room at 02:24Z, package cut at 05:00Z; ACQ-400 opens the SHARE Assess-step PR for /assisted-living-evanston/ in the 2 Dec live-page slot. Nothing waits on Joseph from this session.",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -11887,15 +11888,67 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbFXVtg7VXSNa8GuMX",
-   "utc": "2026-12-01T22:31Z",
-   "since_utc": "2026-12-01T22:27Z",
-   "productive_min": 4
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-01T15:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbFXVtg7VXSNa8GuMX",
+    "start_utc": "2026-12-01T22:27Z",
+    "end_utc": "2026-12-01T22:31Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: L15 answered (act) with a tested branch for the assisted living page, F33 added; stopped: no-worthwhile-work; resume: 00:13Z sweep channel-yield",
+    "done": 0,
+    "changed": 3,
+    "tasks": "ACQ-400 waiting_on_data until 2026-12-02T06:00Z",
+    "next": "no",
+    "wake_minutes": 72,
+    "next_due_utc": "2026-12-02T00:13Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 7.0,
+    "budget_used_hours_7d": 15.1,
+    "productive_min": 4,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "GSC read of 25 Nov already recorded (skipped). Inspect rota: every row inspected 1 Dec, none past interval. Learn list at 5 open: added F33. Frontier L15 answered act (branch claude/al-evanston-what-matters, ACQ-400 for the next live-page slot). Frontier no longer due after L15; fallback not due; no sweep due (channel-yield 00:13Z); package cut done today (next 05:00Z); monitor not due (03:43Z); usage 7.0 of 8 worker hours in 24h, discovery reserve room again 02:24Z.",
+    "resume_when": "2026-12-02T00:13Z sweep channel-yield; 02:24Z usage reserve room for discovery; 05:00Z package cut; 06:00Z ACQ-400",
+    "sweep_due_left": [],
+    "sessions_24h": 36,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 1,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 1,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-l15"
+     ],
+     "open_left": 5
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": false
+   },
    {
     "run": "cse_014eaiSbtQWtXMAsU2MrdJCP",
     "start_utc": "2026-12-01T20:27Z",
@@ -16510,79 +16563,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScQoNnzT7YjNGcmn7R",
-    "start_utc": "2026-11-28T18:14Z",
-    "end_utc": "2026-11-28T18:15Z",
-    "launch": "completion of cse_014eaiSbq7aqFJ2cxiVJ6Ley",
-    "outcome": "Worked: project discovery (lens assets) found no qualifying project; stopped: no-worthwhile-work; resume: benchmarks lens, planner and publish-ready sweep at 18:46Z",
-    "done": 0,
-    "changed": 1,
-    "tasks": "-",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-11-28T18:46Z",
-    "plan_due": false,
-    "saturated": [
-     "demand"
-    ],
-    "budget_used_hours_24h": 2.7,
-    "budget_used_hours_7d": 9.1,
-    "productive_min": 2,
-    "deliverables": [
-     "discovery:assets no project"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "event waits ACQ-007/012/017/102/212 unchanged (#81/#85/#89 open, clean); owner_decisions none unapplied; monitor not due (17:43Z); package cut done today, no recut; projects PJ01-PJ07 no step due (PJ07 next 29 Nov 06:00Z, PJ02 1 Dec, PJ05 5 Dec); frontier none open; discovery lens assets answered (no project: printable, decision bundle, top-10 zero-click all dropped with evidence); benchmarks lens left for the next session (one per session); planner cooling until 18:46Z; sweeps publish-ready 18:46Z, asset-gaps 19:28Z; demand-questions and draft-review wait on Joseph; step 8: no facebook_post action pending, Edgewater draft not before 29 Nov 06:00Z",
-    "resume_when": "2026-11-28T18:46Z planner cooldown and publish-ready sweep; benchmarks discovery lens due now",
-    "sweep_due_left": [],
-    "sessions_24h": 17,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-11-28T18:15Z",
-      "run": "cse_014eaiScQoNnzT7YjNGcmn7R",
-      "covered_by": "project discovery",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "assets",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "benchmarks"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "project discovery: lens benchmarks",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-01T20:40Z",
+   "written_utc": "2026-12-01T22:31Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -16590,7 +16574,7 @@
      "what": "sweep angle channel-yield"
     },
     {
-     "utc": "2026-12-02T02:24Z",
+     "utc": "2026-12-02T02:29Z",
      "what": "usage reserve has room for discovery again"
     },
     {
