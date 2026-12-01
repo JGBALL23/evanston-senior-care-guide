@@ -10532,6 +10532,13 @@ def build_guide(g):
                          wrapcls="narrow")]
     parts.append('<p class="eyebrow"><a href="/guides/">Care Guides</a></p>\n')
     parts.append('<h1 class="h2">%s</h1>\n' % g["h1"])
+    # BYLINE (added 2026-12-01 on Joseph's yes of 30 Nov 2026 to the line
+    # proposed on 27 Nov): who writes the guide and how it is made, visible
+    # under the title as on the results that rank above ours. It names the
+    # same person as the Article structured data and links to the sourcing
+    # page that structured data names as publishingPrinciples. Nothing about
+    # Westminster Place is said here; the footer disclosure covers that.
+    parts.append(BYLINE + "\n")
     parts.append('<div class="res__why">\n<p class="res__why-label">Short answer</p>\n'
                  '<p>%s</p>\n</div>\n' % g["answer"])
     # Optional, one guide only so far (independent living, 2026-11-06): a
@@ -11076,6 +11083,11 @@ def build_index():
 # --------------------------------------------------------------------------
 SOURCING_URL = SITE + "/sourcing/"
 
+BYLINE = ('<p class="visit__fine guide__byline">Written by Joseph Gonzales. '
+          'Researched and drafted with AI tools; every quotation and figure is '
+          'checked against its official source before publication. '
+          '<a href="/sourcing/">How these guides are sourced and checked</a></p>')
+
 SOURCING_BODY = [
     ("Where the facts come from", [
         "<p>Every figure, deadline and eligibility rule in a guide comes from a "
@@ -11118,6 +11130,12 @@ SOURCING_BODY = [
         "one at a time. When a check finds a sentence that no longer matches "
         "its source, the sentence is corrected and the guide&rsquo;s review "
         "date changes.</p>",
+    ]),
+    ("Who writes the guides", [
+        "<p>The guides are written by Joseph Gonzales. They are researched and "
+        "drafted with AI tools, and every quotation and figure is checked "
+        "against its official source, as described on this page, before "
+        "publication.</p>",
     ]),
     ("What the guides do not do", [
         "<p>The guides do not rank or recommend senior living communities. "
