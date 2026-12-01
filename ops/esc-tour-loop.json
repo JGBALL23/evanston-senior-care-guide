@@ -16058,8 +16058,8 @@
    {
     "utc": "2026-11-29T15:45Z",
     "by": "supervisor",
-    "rule": "NEVER IDLE (supervisor; revised 30 Nov 2026 on the owner's words: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi\"). The daily limits cap what goes OUT, never what you prepare. When nothing is due, in this order: (1) FACEBOOK: checked post texts for the operator's next slots, each on a hook not yet posted in that group. (2) REFERRERS: follow-up drafts (7+ days, a page published since, never after a decline), new referrers, proposals in ops/proposals/ (Gmail drafts 2 a day). (3) LIVE PAGES, 3 a Chicago day (review PR; none twice in 14 days). (4) NEW PAGES, 4 a Chicago day incl. the 6 AM page. (5) STRATEGY LAB, no daily limit: the open S questions of planner/frontier, worked as ops/strategy/README.md says. Then build what the studies found (BUILD WHAT YOU FIND). Site rules, readers, gates unchanged.",
-    "revised_utc": "2026-12-01T01:58Z"
+    "rule": "NEVER IDLE (owner 30 Nov 2026: \"You have to find [...] work no matter [...] what\"; 1 Dec: \"just because the quotas are done doesn't mean you're done\"). Daily limits cap what goes OUT, never what you prepare or check. When nothing is due, in this order: (1) INSPECT what already went out, as its recipient meets it (ops/strategy/INSPECT.md: sent emails, replies, links, the tour path, posts, printables, search results). A zero result is a reason to inspect, never a verdict. (2) FACEBOOK post texts for the next slots. (3) REFERRERS: follow-ups, new referrers, proposals (Gmail drafts 2 a day). (4) LIVE PAGES, 3 a Chicago day. (5) NEW PAGES, 4 a Chicago day incl. the 6 AM page. (6) STRATEGY LAB: open S and I questions of planner/frontier. Then build what you found (BUILD WHAT YOU FIND). Never close 'nothing to do' while an INSPECT item is overdue. Site rules, readers, gates unchanged.",
+    "revised_utc": "2026-12-01T16:03Z"
    },
    {
     "utc": "2026-12-01T01:08Z",
@@ -18587,6 +18587,102 @@
      "run": "cse_014eaiSeyeNiaEMHii2iQcoS",
      "added": 0,
      "result": "Read 1 Dec 2026: Copyhackers' \"Questions to Ask Yourself Before Review Mining\" and \"Unleashing the Power of Review Mining\" (two URLs, same post); two web searches for public family questions on choosing assisted living in Evanston/Illinois (directories only, no family discussion readable); main a376f81 title, description and h1 of the home page, /assisted-living-evanston/ and 13 guides with impressions; cloud.json Make Search Console read of 25 Nov. Finding: the pages with impressions already use their queries' words (Medicare title and $0 description, VA nursing-home title from ACQ-284, home…"
+    },
+    {
+     "id": "I01",
+     "priority": 1,
+     "lever": "links that leave the site",
+     "question": "INSPECT (ops/strategy/INSPECT.md). Open every link that leaves the site on every live page, as a reader would: does each source link open the page it names? The note on ACQ-366 says the 11 registered statute addresses return 404 while the same files load under /Documents/. Which outside links are dead, moved or land on the wrong page, and what is the corrected address for each?",
+     "evidence": "ACQ-366 result (1 Dec 2026): registered statute addresses return 404, not confirmed in a browser. The post-deploy crawl of 1 Dec checked same-site links only (72 targets, all 200). Live pages cite medicare.gov, cms.gov, illinois.gov hosts, va.gov, irs.gov, cityofevanston.org and ilga.gov.",
+     "output": "A table of every dead or moved outside link with its page and corrected address, and one review pull request against main that corrects the registered addresses; ilga.gov addresses wait for the supervising session's browser check. If every link is clean: say how many were opened.",
+     "why": "A source link that fails is the first thing a careful reader, or an office deciding whether to list us, would find; the byline promises checked sources.",
+     "status": "open",
+     "added_utc": "2026-12-01T16:03Z",
+     "added_by": "supervisor"
+    },
+    {
+     "id": "I02",
+     "priority": 1,
+     "lever": "the tour request path",
+     "question": "INSPECT. Walk the tour request path on the live site without submitting it, on a phone-sized screen: from a guide, from the assessment result and from /assisted-living-evanston/. Is the form two taps away, are the consent sentence and privacy line the approved ones, do the error messages make sense, and does the endpoint answer an empty request (an empty body only) with its validation message? Then find in the guide's inbox the date of the last test notification. What would stop a real request, or delay Joseph hearing of it?",
+     "evidence": "Supervising session, 1 Dec 2026: the last test notification in the inbox is dated 5 Nov 2026 and sits under the Updates tab; the function had 0 invocations in the 24 hours to 16:05Z; scoreboard: 1 tour-form view and 0 requests since 22 Nov. The form's code changed after 5 Nov (#79, #84, #86).",
+     "output": "A dated statement of what was walked and found; a fix pull request for a clear fault outside the form's fields, consent and privacy text; one line for Joseph if only a marked live test can settle it. Never submit the form, never send anything that could pass validation.",
+     "why": "Every other piece of work exists to produce this one event, and it was last proven on 5 Nov.",
+     "status": "open",
+     "added_utc": "2026-12-01T16:03Z",
+     "added_by": "supervisor"
+    },
+    {
+     "id": "I03",
+     "priority": 2,
+     "lever": "what a post's reader lands on",
+     "question": "INSPECT. For each Facebook post text waiting in growth.json and each post of the last 14 days, open its tagged link on a phone-sized screen. Does the first screen deliver what the post promised, in the post's own words, without scrolling? Is the tag intact after the page loads? Where the post names a number or a free printable, is it visible on that first screen?",
+     "evidence": "state.json posts 23 to 30 Nov 2026; scoreboard: 21 of 33 genuine visitors in the week of 23 Nov came from Facebook, with 1 tour-form view; strategy note S11: 3.8 visitors per accepted post.",
+     "output": "One line per post text (link, first-screen result, tag result); rewritten first lines for texts not yet posted, or a small fix pull request where the landing screen does not match; nothing changed in a text already posted.",
+     "why": "Facebook is the only channel that has produced visitors; the step after the tap is where they are kept or lost.",
+     "status": "open",
+     "added_utc": "2026-12-01T16:03Z",
+     "added_by": "supervisor"
+    },
+    {
+     "id": "I04",
+     "priority": 2,
+     "lever": "printables as printed",
+     "question": "INSPECT. Download each PDF the live site offers (tour checklist, who-to-call sheet) exactly as a visitor would, render each page to an image and read it. One page? Legible at normal size? The site's address on it? Every telephone number equal to the guide and to the office's own page today? Would an office hand this sheet to a family as it stands?",
+     "evidence": "Who-to-call sheet live since 1 Dec 2026 (package #123), tour checklist since 28 Nov. tools/test_who_to_call_pdf.py compares the sheet with the guide, not with the offices' own pages.",
+     "output": "A dated result per PDF with what was compared; a fix pull request for a wrong number or an illegible line; a proposal only if the sheet needs another layout to be handed out.",
+     "why": "PJ08 rests on offices handing these out, and a wrong number on paper cannot be corrected once printed.",
+     "status": "open",
+     "added_utc": "2026-12-01T16:03Z",
+     "added_by": "supervisor"
+    },
+    {
+     "id": "I05",
+     "priority": 2,
+     "lever": "how Google prints our results",
+     "question": "INSPECT. Take the ten live pages with the most impressions in the newest Search Console read. Search the top query of each and read the results page: how do our title and description read beside the three results above ours, and does Google print our description or one of its own? Which pages lose the click most clearly, and what exact title and description would a family pick instead?",
+     "evidence": "Search Console read of 25 Nov 2026: 1,242 impressions, 2 clicks, average position 32.8 for 26 Oct to 22 Nov. ACQ-331 rewrote the description of /assisted-living-evanston/ only.",
+     "output": "A table of the ten pages (query, position, our printed title and description, the three above) and one review pull request rewriting titles and descriptions of at most three pages, inside the day's 3 live-page changes.",
+     "why": "1,242 impressions produced 2 clicks: the printed result is all a searcher judges.",
+     "status": "open",
+     "added_utc": "2026-12-01T16:03Z",
+     "added_by": "supervisor"
+    },
+    {
+     "id": "I06",
+     "priority": 2,
+     "lever": "live pages Google does not show",
+     "question": "INSPECT. Compare the live sitemap with the pages list of the newest Search Console read. Which pages live 14 days or more show no impressions at all? For each one: is it indexed (search its exact title), is it linked from the guides index and from two related guides, and does it answer something people type?",
+     "evidence": "Live sitemap: 64 addresses on 1 Dec 2026. The Search Console read of 25 Nov listed 24 pages with impressions.",
+     "output": "A table of the silent pages with a cause for each (not indexed, not linked, no demand), an indexing-request line for the operator where a page is not indexed, and internal-link fixes as one review pull request.",
+     "why": "A page nobody is shown brings no family, whatever it cost to write.",
+     "status": "open",
+     "added_utc": "2026-12-01T16:03Z",
+     "added_by": "supervisor"
+    },
+    {
+     "id": "I07",
+     "priority": 1,
+     "lever": "replies, bounces, auto-replies",
+     "question": "INSPECT. Read the guide's inbox for everything that came back from outreach since 17 Nov: replies, bounces, out-of-office notes, and anything filed under spam or the Updates and Promotions tabs. Did an organization answer and go unanswered? Did an address bounce? Did a message of ours come back flagged?",
+     "evidence": "Scoreboard totals on 1 Dec 2026: referral_emails_sent 11, org_replies 0. The reply count has not been checked against the inbox tabs and spam.",
+     "output": "A dated list by organization name, never an address: replied, bounced, auto-reply or nothing; a draft answer for the operator for any reply; corrected scoreboard totals.",
+     "why": "A reply sitting unread in a side tab would be a lost referrer, and the opposite of the conclusion drawn so far.",
+     "status": "open",
+     "added_utc": "2026-12-01T16:03Z",
+     "added_by": "supervisor"
+    },
+    {
+     "id": "I08",
+     "priority": 2,
+     "lever": "numbers a family will dial",
+     "question": "INSPECT. List every telephone number and office-hours line printed on live pages. Read each against the office's own page today. Which have changed, and which can no longer be found on the office's page?",
+     "evidence": "evanston-who-to-call gives its numbers as printed on each office's page on 29 Nov 2026; the supervising session re-read four of them on the offices' pages on 1 Dec 2026 and they matched. Other guides carry their own review date only.",
+     "output": "A table of number, page, office page, date read and result; one review pull request for any that changed.",
+     "why": "A dead number on a page that promises checked sources is worse than no number.",
+     "status": "open",
+     "added_utc": "2026-12-01T16:03Z",
+     "added_by": "supervisor"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
@@ -19414,6 +19510,12 @@
    "heard_in": "supervising chat (30 Nov 19:30 Chicago; one expletive left out of this public record)",
    "for": "supervisor and worker",
    "applied": "2026-12-01: no plan waits for his answer. A question for him is written down once (owner_review_needed for the worker; the supervising chat for the supervisor) and the next plan is started at once. Addendum 6 says so. The limit on how many items of a lane may wait on him or on the operator before that lane takes no new work is raised from 3 to 30 for conversion, publish, distribution and partnerships (technical, demand and search have had 30 since 29 Nov), so that an unanswered question or an unposted text no longer stops a lane."
+  },
+  {
+   "utc": "2026-12-01T16:03Z",
+   "by": "owner (in the supervising chat, Tue 1 Dec 2026 09:58 Chicago)",
+   "decision": "\"but how about our conversation about how there's so many things you can think of on how to improve the business. just ebcause the quotas are done doesn't mean you're done\"",
+   "effect": "NEVER IDLE revised: inspection of what already went out comes first when nothing is due (ops/strategy/INSPECT.md, questions I01 to I08). No quota was changed."
   }
  ],
  "strategy": {
