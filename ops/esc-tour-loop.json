@@ -412,6 +412,21 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-01T01:22Z",
    "note": "Chicago 30 Nov has its two new pages; ilga.gov unreadable 1 Dec 01:35Z (curl 000, WebFetch 503)."
+  },
+  {
+   "id": "ACQ-335",
+   "task": "Joseph's yes of 30 Nov 2026 (owner_decisions, utc 2026-12-01T01:19Z) carried out. (1) BYLINE (map T1): one review pull request against main that adds under each guide title the line proposed on 27 Nov: 'Written by Joseph Gonzales. Researched and drafted with AI tools; every quotation and figure is checked against its official source before publication.' with its link to the sourcing page; structured data and the footer disclosure stay consistent with it; nothing about Westminster Place changes. If owner_decisions later carries 'no AI line', the line reads 'Published by Joseph Gonzales.' with the same link. (2) PROFILE POST (map W1, note S02): one checked post text for his own profile, for the first Chicago day without a planned group post, tag warm-<MMDD>, with the standard disclosure; leave out the sentence 'Some of you have asked me...' (no record says so) and any statement about fees that the site's own disclosure does not make. (3) POSTING CAP (map L1): ops/state.json now allows 7 posts in 7 days (one a day, each group 7 days apart, unchanged): plan the PJ03 calendar for 7 a week, the free days first, each with a checked text. (4) Set map items L1, T1 and W1 to what now holds. #104 is merged (1 Dec 01:24Z): ACQ-212 (the tax guide) is no longer blocked.",
+   "workstream": "distribution",
+   "source": "supervisor",
+   "key": "owner-yes:30nov",
+   "priority": 1,
+   "evidence": "owner_decisions entry of 2026-12-01T01:19Z with his words; ops/state.json posting_cap as changed on 1 Dec; map items T1 (27 Nov, frontier F04), W1 (note S02) and L1 (note S11: 5 posts a week was binding 24-30 Nov, accepted posts brought 3.8 visitors each); pull request #104 merged at 01:24Z.",
+   "expected_tour_acquisition_value": "High: two more posts a week are worth about 7-8 visitors a week by note S11, about a quarter more than now; the byline is the trust signal that every result above ours shows (T1).",
+   "executor": "worker (research and preparation only)",
+   "done_when": "The byline pull request is open with every suite passing and sits in the next daily package; the profile post text and the texts for the free days are ready in ops/growth.json; the three map items are updated; ACQ-212 is ready.",
+   "lane": "distribution",
+   "status": "ready",
+   "found_utc": "2026-12-01T01:25Z"
   }
  ],
  "completed": [
@@ -18123,6 +18138,13 @@
    "heard_in": "supervising chat (30 Nov 17:47 and 17:50 Chicago; four expletives left out of this public record), after the supervisor reported that the worker had found nothing due since 2:57 PM and that Make waits up to 4 hours after several empty starts",
    "for": "supervisor and worker",
    "applied": "2026-12-01T00:05Z: (1) STRATEGY LAB: 15 study questions S01-S15 in planner/frontier (Hormozi's value equation, his eight ways to get leads, lead magnets; They Ask You Answer; the Bullseye channel list; Dream 100; StoryBrand; Cialdini in its honest forms only; Schwartz's awareness levels; jobs to be done; theory of constraints; Contagious; sharing between siblings; positioning; research on how families decide). Each ends in an applied note in ops/strategy/, one test and its first step; the rules are in ops/strategy/README.md. Open questions start sessions, and the helper refuses to close a session for lack of work while one is open (the existing frontier rule), so no session can end with 'nothing to do' while the list has entries; the worker keeps 8 open. planner/frontier/per_day 6 -> 36: the count of studies is no longer what stops it. (2) Addendum 7 rewritten as NEVER IDLE: the daily limits cap what goes out, never what is prepared. NOT changed: the limits on what goes out (2 new pages and 3 live-page changes a Chicago day, the operator's posting and sending limits), Make's scenarios, the worker task, the helper. No allowance of hours was set. Tested first on a throwaway copy of this file: before, eligible 0 and work_now false with the next wake at 03:43Z; after, frontier due, eligible 1, work_now true."
+  },
+  {
+   "utc": "2026-12-01T01:19Z",
+   "said": "Then how the [...] I give it all permission because I'm getting [...] off / How about everything else I. The future? I want to say yes to everything bruh",
+   "heard_in": "supervising chat (30 Nov 19:14 and 19:19 Chicago; two expletives left out of this public record). Between the two messages the supervisor had listed six things that one yes would turn on: (1) Facebook, 7 posts a week instead of 5; (2) one post on his own profile to people who know him, now instead of 17 Dec; (3) his name on the guides, 'Written by Joseph Gonzales' at the top of each; (4) pull request #104 merged; (5) the Evanston Now essay, final text shown to him once, then submitted under his name; (6) Patch and Nextdoor accounts in his name, set up in his Chrome while he types the password and the code. And two facts only he can give: a public address and phone number, and how fast he answers a tour request.",
+   "for": "supervisor, worker and operator",
+   "applied": "2026-12-01: (1) posting_cap in ops/state.json changed from 5 to 7 in 7 days by the supervising session, with this attribution (one a day and 7 days per group unchanged). (2) and (3) are a task for the worker (key owner-yes:30nov): the profile post text for the first free day, and the byline as one review pull request. (4) #104 merged by the supervising session at 01:24Z after every suite passed on main with it (merge commit 12499a5). (5) and (6) wait for a moment when he is at his computer; the essay text goes to him first. FOR THE FUTURE he asked for a yes to everything. What the supervising session treats as approved from now on without asking: merging and publishing what passes every check; posts within the cap above; emails and listing requests to organizations within the no-spam rule; whatever the worker's findings ask for inside those. What still takes one word from him each time, because it is his money, his login, his name in a new place or a safeguard: spending, new accounts, a first text under his name in an outside publication, changes to checks and off-switches. Not changed by any yes: nothing false or pressing toward families, nothing that misdescribes Westminster Place, no spam."
   }
  ],
  "strategy": {
