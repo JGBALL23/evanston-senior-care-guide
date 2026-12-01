@@ -650,6 +650,29 @@ SRC = {
     "cms_bp_irf": ('CMS — Medicare Benefit Policy Manual, Chapter 1, section 110 '
                    '(Inpatient Rehabilitation Facility services)',
                    'https://www.cms.gov/Regulations-and-Guidance/Guidance/Manuals/downloads/bp102c01.pdf'),
+    "cms_adultday_keymsg": ('CMS — Key Messages and Tips for Beneficiaries: Adult Day Care '
+                           '(Medicaid Integrity Education, November 2015)',
+                           'https://www.cms.gov/medicare-medicaid-coordination/fraud-prevention/'
+                           'medicaid-integrity-education/downloads/'
+                           'key-messages-adult-daycare-ben-%5Bapril-2016%5D.pdf'),
+    "idoa_adult_day": ('Illinois Department on Aging — Adult Day Service',
+                       'https://ilaging.illinois.gov/programs/adult-day.html'),
+    "idoa_cacfp_2526": ('Illinois Department on Aging — Child and Adult Care Food Program, '
+                        '2025–2026 Public Media Release for Pricing and Non-Pricing Programs',
+                        'https://ilaging.illinois.gov/content/dam/soi/en/web/aging/forprofessionals/'
+                        'documents/cacfp-2025-2026-public-media-release-for-sa-non-pricing-programs.pdf'),
+    "va_adhc": ('VA.gov — Adult Day Health Care',
+               'https://www.va.gov/geriatrics/pages/Adult_Day_Health_Care.asp'),
+    "irs_p502": ('IRS \u2014 Publication 502 (2025), Medical and Dental Expenses',
+                 'https://www.irs.gov/publications/p502'),
+    "irs_tc502": ('IRS \u2014 Topic no. 502, Medical and dental expenses',
+                  'https://www.irs.gov/taxtopics/tc502'),
+    "irs_p501": ('IRS \u2014 Publication 501 (2025), Dependents, Standard Deduction, and Filing Information',
+                 'https://www.irs.gov/publications/p501'),
+    "idoa_state_federal_book": ('Illinois Department on Aging — State & Federal Programs for '
+                                'Older Adults (booklet, Rev. 07/26)',
+                                'https://ilaging.illinois.gov/content/dam/soi/en/web/aging/resources/'
+                                'newsandpublications/publications/documents/state-federal_book.pdf'),
 }
 
 
@@ -9968,6 +9991,532 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "adult-day-care-medicare-illinois-va",
+        "bridge": ("Whether a few hours of supervision a day is still enough for "
+                   "your parent, or they now need more care than a day programme "
+                   "gives, is a different question from who pays for it."),
+        "reviewed": "2026-11-30",
+        "title": "Adult Day Care: What Medicare, Illinois & the VA Pay",
+        "h1": "Does Medicare pay for adult day care? What Illinois and the VA pay",
+        # 2026-11-30 port: shortened to main's 160-character limit; wording
+        # from the reviewed short answer ("Medicare generally does not pay").
+        "desc": ("Medicare generally doesn&rsquo;t pay for adult day care. What "
+                 "Illinois&rsquo; Community Care Program and the VA pay instead, "
+                 "and an Evanston program to start with."),
+        "intent": "finding out whether Medicare, Illinois Medicaid or VA benefits pay for adult day care, and finding a program near Evanston",
+        "answer": ("<strong>Medicare generally does not pay for it. Illinois "
+                   "Medicaid and the VA can, if your parent qualifies.</strong> "
+                   "Medicare.gov lists &ldquo;Adult day health care&rdquo; as an "
+                   "example of the long-term care Medicare doesn&rsquo;t cover, "
+                   "because &ldquo;most long-term care is non-medical&rdquo;. In "
+                   "Illinois, Adult Day Service is covered under the Department on "
+                   "Aging&rsquo;s Community Care Program for Illinois residents 60 or "
+                   "older who have non-exempt assets of $17,500 or less, are "
+                   "assessed as at risk of nursing facility placement, and apply "
+                   "for Medicaid (enrolling if they are eligible). The VA&rsquo;s Adult Day Health Care programme is "
+                   "open to any enrolled veteran who is eligible for community care "
+                   "and meets the clinical criteria, where a programme is available, "
+                   "though a copay may apply."),
+        "sources": srcs("medicare_ltc_cov", "cms_adultday_keymsg", "idoa_adult_day",
+                        "idoa_ccp", "hfs_elderly", "idoa_cacfp_2526", "va_adhc",
+                        "idoa_helpline"),
+        "body": [
+            ("Does Medicare pay for adult day care?", [
+                "<p>Medicare.gov is direct about this. Its page on long-term care "
+                "says: &ldquo;Medicare doesn&rsquo;t pay for long-term care&rdquo;, "
+                "and explains why: &ldquo;Since most long-term care is non-medical, "
+                "Medicare and most health insurance&hellip; don&rsquo;t pay for "
+                "long-term care services, including care in a nursing home or in "
+                "the community.&rdquo; The page&rsquo;s own list of examples of "
+                "long-term care includes &ldquo;Adult day health care&rdquo;, "
+                "alongside home-delivered meals, transportation and help with "
+                "personal care.</p>",
+                "<p>The same page adds: &ldquo;Although you&rsquo;re not eligible "
+                "for long-term care under Medicare, you may be eligible for it "
+                "through Medicaid&rdquo;, and warns: &ldquo;You pay all costs for "
+                "non-covered services, including most long-term care.&rdquo; A "
+                "2015 CMS beneficiary fact sheet on adult day care describes it "
+                "the same way from the Medicaid side: it says adult day care "
+                "&ldquo;services are usually paid through a Medicaid Waiver&rdquo;, "
+                "and that to be paid for, &ldquo;adult day care must be written in "
+                "the beneficiary&rsquo;s service plan.&rdquo;</p>",
+            ]),
+            ("What Illinois Medicaid pays through the Community Care Program", [
+                "<p>Illinois pays for adult day care through the Department on "
+                "Aging&rsquo;s Community Care Program (CCP). The Department&rsquo;s "
+                "Adult Day Service page says the service is &ldquo;designed "
+                "especially for older adults who want to remain in the "
+                "community&rdquo; who &ldquo;cannot be home alone during the day "
+                "due to a physical, social and/or mental impairment&rdquo;, and "
+                "that it also gives respite to family caregivers and social "
+                "contact to isolated older adults. It lists the services centres "
+                "offer as health monitoring, medication supervision, personal "
+                "care, recreational/therapeutic activities and community "
+                "outings, and separately says: &ldquo;Nutritious lunches and "
+                "snacks are served, and special diets are provided.&rdquo; The "
+                "page states plainly: &ldquo;ADS is a service available under "
+                "IDoA&rsquo;s Community Care Program (CCP).&rdquo;</p>",
+                "<p>To use CCP, the Department&rsquo;s programme page lists: being "
+                "60 years old or older; a U.S. citizen or an eligible non-citizen; "
+                "an Illinois resident; having non-exempt assets of $17,500 or less "
+                "(a home, car and personal furnishings do not count); an assessed "
+                "need for long-term care, shown by a Determination of Need "
+                "assessment, that puts your parent at risk of nursing facility "
+                "placement; and applying for, and if eligible enrolling in, "
+                "Medicaid. Separately, Illinois HFS &mdash; which the page names "
+                "as the state Medicaid agency for the programme &mdash; lists "
+                "Adult Day Service as one of four services under its waiver for "
+                "&ldquo;Individuals 60 years of age or older who are at risk of "
+                "nursing facility placement&rdquo;, whose target groups it gives "
+                "as people aged 65 and older and people aged 60 through 64 who "
+                "are physically disabled, with the Department on Aging as the "
+                "operating agency. Services are coordinated locally "
+                "through Care Coordination Units; the Senior HelpLine, "
+                "1-800-252-8966, can connect your family to yours. If your parent "
+                "already gets Medicaid through a managed care plan, HFS says "
+                "customers who get their waiver services through an Illinois "
+                "Medicaid Managed Care Organization &ldquo;should contact their "
+                "care coordinator about the need for in home services and for "
+                "assistance with a referral.&rdquo;</p>",
+            ]),
+            ("What the VA pays through Adult Day Health Care", [
+                "<p>The VA&rsquo;s related benefit is Adult Day Health Care "
+                "(ADHC). Its geriatrics page says: &ldquo;All enrolled Veterans "
+                "are eligible for Adult Day Health Care IF they are eligible for "
+                "community care&rdquo;, meet the clinical criteria for the "
+                "service, and it is available where they live. Programmes run "
+                "&ldquo;at VA medical centers, State Veterans Homes, or community "
+                "organizations&rdquo;, offering &ldquo;social activities, peer "
+                "support, companionship, and recreation&rdquo;, and the page adds "
+                "that &ldquo;health services such as care from nurses, "
+                "therapists, social workers, and others may also be "
+                "available&rdquo;. A veteran can typically attend a half day or "
+                "full day, several days a week, and some locations help with "
+                "transport.</p>",
+                "<p>ADHC is not necessarily free. The page says: &ldquo;A copay "
+                "for Adult Day Health Care may be charged based on your VA "
+                "service-connected disability status&rdquo; and financial "
+                "information, with the exact amount worked out through the "
+                "application for extended care benefits (VA Form 10-10EC). The "
+                "way in, the page says, is to talk to a VA social worker or case "
+                "manager, who can confirm whether a centre is available near your "
+                "parent and help with the application.</p>",
+            ]),
+            ("Finding a program near Evanston", [
+                "<p>Illinois publishes a list of the organizations approved to "
+                "serve meals to Community Care Program adult day participants "
+                "under the federal Child and Adult Care Food Program. The "
+                "Department on Aging&rsquo;s 2025&ndash;2026 release of that "
+                "list, covering the City of Chicago and Cook County, names:</p>",
+                "<p><strong>CJE SeniorLife</strong><br>"
+                "1015 West Howard Street, Evanston, IL 60202<br>"
+                "(847) 492-1400</p>",
+                "<p>That list names only the organizations in the meal programme, not "
+                "every adult day provider. The Department on Aging&rsquo;s Adult "
+                "Day Service page says: &ldquo;To find an ADS provider that "
+                "participates in CCP in your area, use IDoA&rsquo;s map "
+                "tool&rdquo;, its <a href=\"https://webapps.illinois.gov/AGE/ProviderProfileSearch\">"
+                "Find a Provider</a> search.</p>",
+                "<p>Call ahead to confirm current availability, cost and whether "
+                "the programme fits your parent&rsquo;s needs &mdash; a published "
+                "list can go out of date between one release and the next. If "
+                "your parent is not yet enrolled in CCP, or you want other "
+                "options nearby, the Senior HelpLine (1-800-252-8966) can connect "
+                "you to your local Care Coordination Unit, which coordinates "
+                "Community Care Program services, including adult day service, in "
+                "your area.</p>",
+            ]),
+            ("Where this fits", [
+                "<p>Adult day care is one of several ways Illinois pays for help "
+                "so a parent can keep living at home; see "
+                '<a href="/guides/illinois-community-care-program/">can my parent '
+                "get paid help at home in Illinois?</a> for the other Community "
+                "Care Program services, including in-home help and the emergency "
+                "response system. If the real question is whether your parent "
+                "needs more supervision than a day programme can give, the free "
+                '<a href="/">six-question assessment</a> on this site is a place '
+                "to start &mdash; it asks for no name, no email and no phone "
+                "number, and your answers never leave your device.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "assisted-living-tax-deduction-parent",
+        "bridge": ("Working out what the IRS lets you deduct is a different question "
+                   "from knowing what level of care your parent actually needs."),
+        "reviewed": "2026-11-30",
+        "title": "Is Assisted Living Tax Deductible? Who Claims a Parent's Costs",
+        "h1": "Can we deduct our parent&rsquo;s assisted living or memory care costs, and who claims them?",
+        "desc": ("The IRS medical expense rules for 2025 returns: the 7.5% floor, "
+                 "chronically ill and nursing home rules, and when a child who pays "
+                 "can claim the cost."),
+        "intent": "deducting a parent's assisted living, memory care or nursing home costs as a medical expense on federal taxes",
+        "answer": ("<strong>Part or all of the cost can count as a medical expense, "
+                   "but only on an itemised return and only above a floor.</strong> "
+                   "IRS Publication 502 (the edition for 2025 returns) says: "
+                   "&ldquo;You can deduct on Schedule A (Form 1040) only the part of "
+                   "your medical and dental expenses that is more than 7.5% of your "
+                   "adjusted gross income (AGI).&rdquo; The cost of medical care "
+                   "in a nursing home or home for the aged counts, and so do qualified long-term care "
+                   "services for someone a licensed health care practitioner has "
+                   "certified as chronically ill. Whether meals and lodging count "
+                   "depends on why your parent is there. The person who claims it is "
+                   "the one who paid: your parent on their own return, or you, if "
+                   "your parent was your dependent (or would have been except for "
+                   "their income). This page explains the published rules; it is not "
+                   "tax advice."),
+        "sources": srcs("irs_p502", "irs_tc502", "irs_p501"),
+        "body": [
+            ("The basic rule, for 2025 returns", [
+                "<p>Everything on this page comes from the IRS publications for "
+                "<strong>2025 returns</strong> (the returns filed in 2026). Figures "
+                "such as the income limit below belong to that year; check the "
+                "edition for the year you are filing.</p>",
+                "<p>Medical expenses are an itemised deduction claimed on Schedule A "
+                "of Form 1040. IRS Topic 502 puts it this way: you may be able to "
+                "deduct the medical and dental expenses you paid for yourself, your "
+                "spouse and your dependents during the year, to the extent they "
+                "exceed 7.5% of your adjusted gross income. So a family that takes "
+                "the standard deduction, or whose medical costs stay under 7.5% of "
+                "income, gets no deduction from them.</p>",
+                "<p>Three more rules from Publication 502 matter for a parent in "
+                "care. You count only what was paid in the tax year. You cannot "
+                "count what someone else covered: &ldquo;You can&rsquo;t include "
+                "medical expenses that were paid by insurance companies or other "
+                "sources.&rdquo; And if a deductible expense was missed in an "
+                "earlier year, the publication says Form 1040-X can be filed for "
+                "that year; a refund claim generally has to be filed within 3 years "
+                "of the original return or within 2 years of paying the tax, "
+                "whichever is later.</p>",
+            ]),
+            ("Assisted living and memory care", [
+                "<p>Publication 502 has no section headed assisted living. Its index "
+                "lists &ldquo;Assisted living homes&rdquo; under its Nursing Home "
+                "section, which says: &ldquo;You can include in medical expenses the "
+                "cost of medical care in a nursing home, home for the aged, or similar "
+                "institution, for yourself, your spouse, or your dependents. This "
+                "includes the cost of meals and lodging in the home if a principal "
+                "reason for being there is to get medical care.&rdquo;</p>",
+                "<p>When that is not the reason, the same section limits what "
+                "counts: &ldquo;Don&rsquo;t include the cost of meals and lodging if "
+                "the reason for being in the home is personal. You can, however, "
+                "include in medical expenses the part of the cost that is for medical "
+                "or nursing care.&rdquo; Topic 502 states the same limit for a "
+                "nursing home: if medical care is not the principal reason for living "
+                "there, the deduction is limited to the part of the cost that is for "
+                "medical care.</p>",
+                "<p>A second rule covers care itself. Publication 502 counts "
+                "<strong>qualified long-term care services</strong> as medical "
+                "expenses: diagnostic, therapeutic, rehabilitative and other "
+                "services, including maintenance and personal care services, that "
+                "are required by a chronically ill individual and provided under a "
+                "plan of care prescribed by a licensed health care practitioner. "
+                "A person is chronically ill if, within the previous 12 months, a "
+                "licensed health care practitioner has certified either that the "
+                "individual is &ldquo;unable to perform at least two activities of daily living "
+                "without substantial assistance from another individual for at least "
+                "90 days, due to a loss of functional capacity&rdquo;, or that the "
+                "individual "
+                "&ldquo;requires substantial supervision to be protected from threats "
+                "to health and safety due to severe cognitive impairment.&rdquo; The "
+                "publication lists the activities: &ldquo;Activities of daily living "
+                "are eating, toileting, transferring, bathing, dressing, and "
+                "continence.&rdquo;</p>",
+                "<p>The publication does not say how much of a particular "
+                "residence&rsquo;s monthly charge falls under these rules. Before "
+                "filing, it helps to ask the residence for a yearly statement that "
+                "shows what was paid and which part was for care, to ask your "
+                "parent&rsquo;s doctor whether the certification and plan of care "
+                "described above are in place, and to take both to whoever prepares "
+                "the return.</p>",
+            ]),
+            ("If the care is at home instead", [
+                "<p>For a parent still at home, Publication 502 counts amounts paid "
+                "for nursing services, even when the person giving them is not a "
+                "nurse, as long as the services are of a kind generally performed by "
+                "a nurse; it names giving medication, changing dressings, and bathing "
+                "and grooming the patient. Housework is different: &ldquo;You "
+                "can&rsquo;t include in medical expenses the cost of household help, "
+                "even if such help is recommended by a doctor.&rdquo; Where one "
+                "aide does both, only the nursing share counts, except that "
+                "maintenance or personal care services that are qualified long-term "
+                "care, as described above, can be included. The same section says "
+                "these services &ldquo;can be provided in your home or another care "
+                "facility&rdquo;, so nursing-type care from an aide you pay "
+                "privately is not limited to a parent living at home. Publication 502 "
+                "also points out that some expenses for household services or for the "
+                "care of a qualifying "
+                "individual, paid so that you can work, may qualify for the child and "
+                "dependent care credit instead; its conditions are in IRS Publication "
+                "503.</p>",
+            ]),
+            ("Who claims it: your parent, or the child who pays", [
+                "<p><strong>If your parent pays from their own money,</strong> the "
+                "expense belongs on your parent&rsquo;s own return, and only helps if "
+                "your parent itemises and the total is above 7.5% of their adjusted "
+                "gross income. If your parent is married and files a joint return, "
+                "the medical expenses both spouses paid during the year are used; if "
+                "they file separate returns and live in a noncommunity property "
+                "state, Publication 502 says each can include only the medical "
+                "expenses each actually paid (payments from a joint checking account "
+                "in which both have the same interest count as paid equally unless "
+                "shown otherwise). If they live in a community property state and "
+                "file separate returns, Publication 502 says &ldquo;any medical "
+                "expenses paid out of community funds are divided equally. "
+                "Generally, each of you should include half the expenses.&rdquo; "
+                "Expenses paid from one spouse&rsquo;s separate funds can be "
+                "included only by the spouse who paid them, and the publication "
+                "points to IRS Publication 555 for couples in a community property "
+                "state who do not file a joint return.</p>",
+                "<p><strong>If you pay,</strong> Publication 502 lets you include "
+                "medical expenses you paid for your dependent, as long as your parent "
+                "was your dependent either when the care was given or when you paid. "
+                "A parent can be a &ldquo;qualifying relative&rdquo;, and one of the "
+                "tests is that you provided over half of their support in 2025. "
+                "For this deduction only, you can still include what you paid if "
+                "your parent would have been your dependent except that &ldquo;The "
+                "person received gross income of $5,200 or more in 2025&rdquo;, or "
+                "filed a joint return, or you (or your spouse, if you file jointly) "
+                "could be claimed as someone else&rsquo;s dependent. Publication 502&rsquo;s "
+                "list of qualifying relatives also includes a stepfather, stepmother, "
+                "father-in-law and mother-in-law, and Publication 501 adds: &ldquo;Any of "
+                "these relationships that were established by marriage aren&rsquo;t "
+                "ended by death or divorce.&rdquo; Your parent must also have been a U.S. "
+                "citizen or national, or a resident of the United States, Canada or "
+                "Mexico.</p>",
+                "<p>The support test counts your parent&rsquo;s own money too. IRS "
+                "Publication 501 says: &ldquo;In figuring a person&rsquo;s total "
+                "support, include tax-exempt income, savings, and borrowed amounts "
+                "used to support that person.&rdquo; If your parent&rsquo;s Social "
+                "Security, pension and savings pay for most of the residence, you "
+                "may not have provided over half of their support, even though you "
+                "paid a large bill.</p>",
+            ]),
+            ("When brothers and sisters share the cost", [
+                "<p>When no one person provides over half of a parent&rsquo;s "
+                "support, Publication 501 describes a multiple support agreement for "
+                "&ldquo;two or more persons, each of whom would be able to claim the "
+                "person as a dependent but for the support test,&rdquo; who together "
+                "provide more than half of the support: they &ldquo;can agree "
+                "that any one of you who individually provides more than 10% of the "
+                "person&rsquo;s support, but only one, can claim that person as a "
+                "dependent.&rdquo; Each of the others signs a statement agreeing not "
+                "to claim your parent for that year, and the one who claims attaches "
+                "a declaration to their return: &ldquo;Form 2120, Multiple Support "
+                "Declaration, can be used for this purpose.&rdquo; Support given by "
+                "someone who could not claim your parent, such as a friend, does not "
+                "count toward that half.</p>",
+                "<p>Publication 502 then sets out who may count the medical bills: "
+                "&ldquo;Any medical expenses paid by others who joined you in the "
+                "agreement can&rsquo;t be included as medical expenses by anyone. "
+                "However, you can include the entire unreimbursed amount you paid for "
+                "medical expenses.&rdquo; Its example: if you pay all of the medical "
+                "bills and your siblings repay you three-quarters of them, you can "
+                "include only one-quarter. If instead the siblings share the "
+                "non-medical support and you alone pay the medical bills, you can "
+                "include all of the unreimbursed amount you paid. How the bills are "
+                "split between you therefore changes what can be deducted.</p>",
+            ]),
+            ("If your parent has died", [
+                "<p>Publication 502 says medical expenses your parent paid before "
+                "death go on their final return. The survivor or personal "
+                "representative can choose to treat expenses for the "
+                "parent&rsquo;s care that the estate pays within the 1-year period "
+                "beginning the day after the date of death as paid by your parent "
+                "when the care was given, with a statement attached to the return "
+                "that they have not been and will not be claimed on the estate tax "
+                "return. If your parent&rsquo;s return for the year the care was given "
+                "was already filed without the expenses the estate paid, Publication "
+                "502 says Form 1040-X can be filed for the year or years the expenses "
+                "are treated as paid, unless the period for claiming a refund has "
+                "passed; this can be an earlier year&rsquo;s return, not only the final "
+                "one. If you paid the bills yourself and your parent was your "
+                "dependent when the care was given or when you paid, you include "
+                "them on your own Schedule A in the year you paid, before or after "
+                "the death.</p>",
+            ]),
+            ("Where this fits", [
+                "<p>A deduction lowers the tax on money already spent; it does not "
+                "pay the monthly bill. "
+                '<a href="/guides/assisted-living-cost-illinois/">What assisted '
+                "living costs in Illinois</a> covers the bill itself, "
+                '<a href="/guides/long-term-care-insurance-assisted-living-illinois/">the '
+                "long-term care insurance guide</a> explains claims on a policy "
+                "(what insurance pays cannot also be counted as a medical expense), and "
+                '<a href="/guides/illinois-medicaid-long-term-care/">Illinois '
+                "Medicaid for long-term care</a> explains when the state pays. Tax "
+                "situations differ, so take these rules to a tax professional or "
+                "the IRS before you file. If you are still deciding which kind of "
+                "care your parent needs, the free "
+                '<a href="/">six-question assessment</a> on this site gives a '
+                "starting point &mdash; it asks for no name, no email and no phone "
+                "number, and your answers never leave your device.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "assisted-living-quote-checklist-illinois",
+        "bridge": ("A complete quote tells you what a community will charge; it "
+                   "cannot tell you which level of care your parent needs in the "
+                   "first place."),
+        "reviewed": "2026-12-01",
+        "title": "Is This Assisted Living Quote Complete? A Checklist",
+        "h1": "Is this assisted living quote complete? A checklist to take before you sign",
+        # port: shortened to main's 160-character limit; the same words
+        # minus "and contract" and "from state sources".
+        "desc": ("Questions to ask about an Illinois assisted living quote before "
+                 "a family signs: services, care levels, other charges, rate "
+                 "changes and who signs."),
+        "intent": "checking an assisted living price quote and contract before deciding",
+        "answer": ("<strong>A quote is complete when it states, in writing, every "
+                   "service your parent will get and what each costs.</strong> The "
+                   "Illinois Department on Aging&rsquo;s residents&rsquo; rights "
+                   "brochure, which the Department says is &ldquo;appropriate for "
+                   "nursing homes and assisted living&rdquo;, says: &ldquo;You must be "
+                   "given a contract that states what services are provided and how "
+                   "much they cost.&rdquo; Medicare will not cover the bill. The "
+                   "checklist below turns that into questions to ask before you "
+                   "sign, and the state&rsquo;s free Long-Term Care Ombudsman Program "
+                   "will talk to families who are still deciding."),
+        "sources": srcs("idoa_resident_rights_brochure", "idoa_ltc_rights_page",
+                        "idoa_state_federal_book", "idph_al_div", "idph_al_itr_form",
+                        "idoa_ombudsman", "medicare_ltc_cov"),
+        "body": [
+            ("What the state says the contract must show", [
+                "<p>Families usually get a price in pieces: a monthly figure on a "
+                "brochure, a care level after an assessment, a move-in charge in an "
+                "email. The Illinois Department on Aging publishes a brochure, "
+                "<em>Residents&rsquo; Rights for People in Long-Term Care "
+                "Facilities</em>, and its residents&rsquo; rights page says that "
+                "brochure is &ldquo;appropriate for nursing homes and assisted "
+                "living&rdquo;. Under the heading &ldquo;Contract information&rdquo; "
+                "it says: &ldquo;You must be given a contract that states what "
+                "services are provided and how much they cost.&rdquo;</p>",
+                "<p>That one sentence is the test for every quote. If a service your "
+                "parent will use is not written down with its price, the quote is "
+                "not complete yet. The same brochure adds two lines worth knowing "
+                "before you sign: &ldquo;Your facility must develop a written care "
+                "plan that states all the services it provides&rdquo;, and "
+                "&ldquo;The facility must give you an itemized statement at least "
+                "once every 3 months.&rdquo;</p>",
+                "<p>Assisted living in Illinois is licensed by the state. The "
+                "Department on Aging&rsquo;s booklet <em>State &amp; Federal Programs "
+                "for Older Adults</em> says &ldquo;The Illinois Department of Public "
+                "Health licenses all ALFs&rdquo; and that residents are provided "
+                "certain services, including &ldquo;meals, housekeeping, laundry, "
+                "and assistance with activities of daily living.&rdquo; IDPH&rsquo;s "
+                "Division of Assisted Living is responsible for licensing and "
+                "surveying them, and its Assisted Living page links to the full "
+                "Assisted Living and Shared Housing Act and to Part 295 of the "
+                "Illinois Administrative Code.</p>",
+            ]),
+            ("The checklist: is everything in writing?", [
+                "<p>Print this page and take it to the last conversation before a "
+                "decision. Each line is a question to ask; the answer belongs in the "
+                "written quote or the contract, not only in a conversation.</p>"
+                '<ul class="res__list">'
+                "<li><strong>The base rate.</strong> What is the monthly figure, and "
+                "which services does it include? Ask for the list in writing.</li>"
+                "<li><strong>The care level.</strong> Which care level or tier has "
+                "your parent been assessed at, what does it add each month, and which "
+                "services does it pay for?</li>"
+                "<li><strong>Services charged separately.</strong> Of the services "
+                "the state booklet lists (meals, housekeeping, laundry and help with "
+                "activities of daily living), which are in the base rate and which "
+                "cost extra? Is anything else your parent will use charged on top? "
+                "Each one should appear with its price.</li>"
+                "<li><strong>One-time charges.</strong> Is there a move-in or "
+                "community fee, and is any part of it refundable?</li>"
+                "<li><strong>A second person.</strong> If two people share the "
+                "apartment, what does the second person pay?</li>"
+                "<li><strong>The written care plan.</strong> When will it be written, "
+                "and do the services in it match the services in the quote?</li>"
+                "<li><strong>The bill.</strong> Will each statement be itemised, so "
+                "you can match every charge to a line of the contract?</li>"
+                "</ul>",
+                "<p>For what these charges typically look like, and why a statewide "
+                "median cannot price any one community, see "
+                '<a href="/guides/assisted-living-cost-illinois/">How much does '
+                "assisted living cost in Illinois?</a></p>",
+            ]),
+            ("When the price changes", [
+                "<p>The quote you are given is the price today. Ask the questions "
+                "that decide what happens next, and ask for the answers in the "
+                "contract:</p>"
+                '<ul class="res__list">'
+                "<li>How much written notice will you give before the base rate or a "
+                "care-level charge goes up?</li>"
+                "<li>Who decides that your parent has moved to a higher care level, "
+                "how often are residents reassessed, and will you tell us the new "
+                "charge before it starts?</li>"
+                "<li>What did the monthly rate rise by in each of the last few "
+                "years?</li>"
+                "<li>What happens if your parent&rsquo;s needs grow beyond what this "
+                "community can provide?</li>"
+                "</ul>",
+                "<p>This page does not state a notice period for rate increases. "
+                "The rules are in the Assisted Living and Shared Housing Act and Part "
+                "295, which IDPH&rsquo;s Assisted Living page links to, and this "
+                "guide could not open those texts on the state legislature&rsquo;s "
+                "site on the day it was written. The Long-Term Care Ombudsman "
+                "Program, below, can tell you what applies.</p>",
+                "<p>On the last question, the state&rsquo;s own form is clear that a "
+                "move-out is a formal process. IDPH&rsquo;s Assisted Living and "
+                "Shared Housing Involuntary Termination of Residency form says: "
+                "&ldquo;A 30-day prior written notice must be provided to the "
+                "resident, resident&rsquo;s representative, or both, and to the "
+                "long-term care ombudsman.&rdquo; The steps, the appeal and its "
+                "deadline are in "
+                '<a href="/guides/illinois-assisted-living-involuntary-move-out/">Can '
+                "an Illinois assisted living make your parent move out?</a></p>",
+            ]),
+            ("Who signs, and who pays", [
+                "<p>Look at every signature line before anyone signs. Under "
+                "&ldquo;Contract information&rdquo; the Department on Aging&rsquo;s "
+                "brochure says: &ldquo;Your facility must not require anyone else to "
+                "sign an agreement stating they will pay for your bill unless they "
+                "are your court appointed guardian.&rdquo; If a page asks an adult "
+                "child to promise to pay, ask what that line means and whether it "
+                "is required, and ask the ombudsman before signing it. For signing "
+                "on a parent&rsquo;s behalf in a nursing home, see "
+                '<a href="/guides/illinois-nursing-home-responsible-party/">Should '
+                "you sign as the responsible party?</a></p>",
+                "<p>Plan for who pays, too. Medicare.gov says Medicare does not pay "
+                "for long-term care, and adds: &ldquo;You pay all costs for "
+                "non-covered services, including most long-term care.&rdquo; It lists "
+                "an assisted living facility among the places that care is "
+                "given. If your parent&rsquo;s money may not last, the Department on "
+                "Aging&rsquo;s booklet describes a different setting: "
+                "&ldquo;The Department of Healthcare and Family Services developed "
+                "the Supportive Living Program as an alternative to nursing home care "
+                "for low-income older adults and persons with disabilities under "
+                "Medicaid.&rdquo; It gives the HFS number as 1-800-226-0768. See "
+                '<a href="/guides/illinois-supportive-living-program/">the Illinois '
+                "Supportive Living Program, explained</a>.</p>",
+            ]),
+            ("Free help before you sign", [
+                "<p>The Illinois Long-Term Care Ombudsman Program is free, and it is "
+                "not only for people who already live in a facility. The Department "
+                "on Aging&rsquo;s page lists, among the people it serves, "
+                "&ldquo;Individuals and families who are considering long-term care "
+                "facility placement as a long-term care option&rdquo;, and names "
+                "&ldquo;facility regulations&rdquo; and &ldquo;residents&rsquo; "
+                "rights&rdquo; among the reasons to contact an ombudsman. Call the "
+                "Department on Aging&rsquo;s <strong>Senior HelpLine at "
+                "1-800-252-8966 (711 TRS)</strong>. The brochure&rsquo;s back page "
+                "lists, under Area 13, <strong>1-847-448-8696</strong> for the City "
+                "of Evanston and <strong>1-888-401-8200</strong> for &ldquo;All "
+                "except Evanston&rdquo;; other areas have their own numbers on that "
+                "list, so for a community outside Evanston, check the brochure&rsquo;s "
+                "list for its area or call the Senior HelpLine.</p>",
+                "<p>If you are still unsure which level of care fits, the "
+                '<a href="/">free six-question assessment</a> on this site can help '
+                "you think it through. It asks for no name, no email and no phone "
+                "number, and your answers never leave your device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -10201,7 +10750,7 @@ RELATED = {
     "assisted-living-cost-illinois": [
         "senior-care-cost-calculator",
         "independent-living-evanston",
-        "long-term-care-insurance-assisted-living-illinois"],
+        "assisted-living-quote-checklist-illinois"],
     "does-medicare-pay-for-senior-care": [
         "medicare-guide-model-dementia-care",
         "medicare-durable-medical-equipment-coverage",
@@ -10221,7 +10770,7 @@ RELATED = {
     "illinois-community-care-program": [
         "illinois-money-management-program",
         "va-veteran-directed-care-program",
-        "illinois-nursing-home-preadmission-screening"],
+        "adult-day-care-medicare-illinois-va"],
     "illinois-medicaid-long-term-care": [
         "illinois-medicaid-estate-recovery",
         "life-insurance-pay-for-assisted-living-illinois",
@@ -10332,7 +10881,7 @@ RELATED = {
         "illinois-senior-health-insurance-program",
         "illinois-medicaid-long-term-care"],
     "illinois-assisted-living-involuntary-move-out": [
-        "illinois-nursing-home-resident-rights",
+        "assisted-living-quote-checklist-illinois",
         "illinois-care-facility-complaint",
         "levels-of-senior-care-explained"],
     "illinois-nursing-home-responsible-party": [
@@ -10360,7 +10909,7 @@ RELATED = {
         "va-caregiver-support-program",
         "va-veteran-directed-care-program"],
     "long-term-care-insurance-assisted-living-illinois": [
-        "assisted-living-cost-illinois",
+        "assisted-living-tax-deduction-parent",
         "illinois-supportive-living-program",
         "life-insurance-pay-for-assisted-living-illinois"],
     "illinois-memory-care-assisted-living": [
@@ -10378,7 +10927,7 @@ RELATED = {
     # 2026-11-30: the care cost calculator replaces the Supportive Living
     # guide here (still named from other guides).
     "home-care-or-assisted-living-illinois": [
-        "assisted-living-cost-illinois",
+        "adult-day-care-medicare-illinois-va",
         "illinois-community-care-program",
         "senior-care-cost-calculator"],
     "moving-parent-to-illinois-from-another-state": [
@@ -10408,11 +10957,25 @@ RELATED = {
     "senior-care-cost-calculator": [
         "assisted-living-cost-illinois",
         "home-care-or-assisted-living-illinois",
-        "illinois-supportive-living-program"],
+        "assisted-living-tax-deduction-parent"],
     "rehab-hospital-or-nursing-home-rehab-medicare": [
         "does-medicare-pay-for-senior-care",
         "medicare-fast-appeal-hospital-rehab-discharge",
         "hospital-discharge-not-safe-to-go-home"],
+    # 2026-11-30: adult day care guide (publish batch 20261130-1); named from
+    # the Community Care Program and home-care-or-assisted-living guides.
+    "adult-day-care-medicare-illinois-va": [
+        "illinois-community-care-program",
+        "va-veteran-directed-care-program",
+        "home-care-or-assisted-living-illinois"],
+    "assisted-living-tax-deduction-parent": [
+        "assisted-living-cost-illinois",
+        "long-term-care-insurance-assisted-living-illinois",
+        "senior-care-cost-calculator"],
+    "assisted-living-quote-checklist-illinois": [
+        "assisted-living-cost-illinois",
+        "illinois-assisted-living-involuntary-move-out",
+        "illinois-supportive-living-program"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -10947,6 +11510,22 @@ CARDS = {
         "Rehab hospital or rehab in a nursing home?",
         "Who qualifies for each after a hospital stay, what Original Medicare "
         "pays in 2026, and what to ask before discharge."),
+    "adult-day-care-medicare-illinois-va": (
+        "Staying at home",
+        "Does Medicare pay for adult day care?",
+        "What Illinois Medicaid pays through the Community Care Program, what "
+        "the VA pays through Adult Day Health Care, and a program in "
+        "Evanston."),
+    "assisted-living-tax-deduction-parent": (
+        "Costs",
+        "Can we deduct our parent's assisted living costs?",
+        "The IRS medical expense rules for 2025 returns, the chronically ill "
+        "and nursing home rules, and when a child who pays can claim."),
+    "assisted-living-quote-checklist-illinois": (
+        "Costs",
+        "Is this assisted living quote complete?",
+        "A printable checklist of what to ask about the services, care levels, "
+        "other charges, rate changes and signatures before signing."),
 }
 
 
