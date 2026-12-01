@@ -376,21 +376,6 @@
    "found_utc": "2026-12-01T00:38Z"
   },
   {
-   "id": "ACQ-347",
-   "task": "Verify the corrections to assisted-living-quote-checklist-illinois",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:assisted-living-quote-checklist-illinois:be896c9",
-   "priority": 1,
-   "evidence": "drafts 1dab5fb (ACQ-346 Area 13 correction)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-01T02:39Z"
-  },
-  {
    "id": "ACQ-348",
    "key": "quote-printable-statute-lines",
    "task": "After the printable 'Is this assisted living quote complete?' (ACQ-334) is live on main: add the statute-backed lines as a review pull request against main. What 210 ILCS 9/90 says the written contract must state (the base rate and what it covers, additional services and their fee schedules, the community fee and its refund, how the contract is changed) and the 30-day written notice rule for fee changes in 77 Ill. Adm. Code 295.2030(b)(4), each read through WebFetch as ops/research/ilga-reading-route-2026-12-01.md describes. If ACQ-334 closed without a page, build the whole printable in this pull request instead.",
@@ -9686,6 +9671,30 @@
    },
    "done_utc": "2026-12-01T02:39Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-347",
+   "task": "Verify the corrections to assisted-living-quote-checklist-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:assisted-living-quote-checklist-illinois:be896c9",
+   "priority": 1,
+   "evidence": "drafts 1dab5fb (ACQ-346 Area 13 correction)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-01T02:39Z",
+   "result": "Reader agent checked drafts be896c9: the ombudsman sentence now scopes 1-847-448-8696 (City of Evanston) and 1-888-401-8200 ('All except Evanston') to Area 13 and sends other readers to their area's number or the Senior HelpLine; matches brochure IL-402-1444 (9/25). quotecheck 11/11. Counts: Scope defects 0, Corrections required 0. Corrections verified. Additions 2-3 (f0683a5: SLP sentence and HFS number) were verified same scope in the previous check; the page's latest drafts commit has now been through a reader.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/assisted-living-quote-checklist-illinois.md"
+   },
+   "done_utc": "2026-12-01T02:40Z"
   }
  ],
  "blocked": [],
@@ -9696,7 +9705,7 @@
   "picked": "ACQ-212 done, ACQ-336 done, ACQ-337 done, ACQ-338 done (reopened), ACQ-339 done, ACQ-340 done, ACQ-334 waiting_on_data, ACQ-341 ready (added)",
   "why": "Worked: built and verified the parent tax-deduction guide on drafts (a703ba2, corrected 1331882, corrections verified); ACQ-334 waits on ilga.gov; stopped: no-worthwhile-work; resume: 04:13Z monitor, 05:00Z package cut"
  },
- "last_verified_action": "ACQ-346 done 2026-12-01T02:39Z: Replaced the ombudsman sentence on drafts be896c9 with the reader's corrected sentence: under Area 13, 1-847-448-8696 for the City of Evanston and 1-888-401-82…",
+ "last_verified_action": "ACQ-347 done 2026-12-01T02:40Z: Reader agent checked drafts be896c9: the ombudsman sentence now scopes 1-847-448-8696 (City of Evanston) and 1-888-401-8200 ('All except Evanston') to Area 13 …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -10460,7 +10469,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbicAg83RR2t6AVdhd",
-   "utc": "2026-12-01T02:39Z",
+   "utc": "2026-12-01T02:40Z",
    "since_utc": "2026-12-01T02:27Z",
    "productive_min": 8,
    "deliverables": [
@@ -10470,7 +10479,8 @@
     "checklist:drafts 02fcc6e",
     "correction:drafts f0683a5",
     "verification:ops/reviews/assisted-living-quote-checklist-illinois.md",
-    "correction:drafts be896c9"
+    "correction:drafts be896c9",
+    "verification:ops/reviews/assisted-living-quote-checklist-illinois.md"
    ]
   },
   "monitor": {

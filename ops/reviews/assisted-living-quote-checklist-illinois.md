@@ -65,3 +65,15 @@ Reopened: the ombudsman sentence applies Area 13's "All except Evanston" number 
 Reader: agent in cse_014eaiSbicAg83RR2t6AVdhd
 
 Corrections applied: drafts be896c9, 2026-12-01, cse_014eaiSbicAg83RR2t6AVdhd (ombudsman sentence per Reader check, Area 13)
+
+## Reader check 2026-12-01
+
+Checked drafts at be896c9 (fresh clone /tmp/reader-assisted-living-quote-checklist-illinois; no repository file changed). quotecheck.py run on this slug, whole output read: 11 quotations, 11 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 4 short terms, 0 not found; 7 cited pages, 0 unreadable. I fetched the brochure (ltc-resrights.pdf, "IL-402-1444 (9/25)") myself and read its back-page regional list. The commit changes one sentence; _dist and build-guides.py carry the same text; it adds or changes no link.
+
+- "The brochure's back page lists, under Area 13, 1-847-448-8696 for the City of Evanston and 1-888-401-8200 for "All except Evanston"; other areas have their own numbers on that list, so for a community outside Evanston, check the brochure's list for its area or call the Senior HelpLine." / Source: brochure back page, regional ombudsman list: "Area 13: 1-847-448-8696 (City of Evanston) / 1-888-401-8200 (All except Evanston)", with separate entries for Areas 1-12 (e.g. "Area 12: 1-312-744-4016"; Area 2 lists Lake, DuPage, Kane/Kendall/McHenry, Grundy/Kankakee/Will separately). Both numbers and the quoted words "All except Evanston" match exactly; the "All except Evanston" number is now limited to Area 13, and readers elsewhere are sent to their own area's number or the Senior HelpLine (1-800-252-8966, unchanged, LTCOP page "How to contact an Ombudsman"). Same scope; the earlier "on the same line" error is gone.
+
+Quotations checked: 1 (changed sentence; 11 on the page, all FOUND). Claims scope-checked: 3. Scope defects: 0. Corrections required: 0.
+Corrections verified
+
+Reader: agent in cse_014eaiSbicAg83RR2t6AVdhd
+Corrections verified: 2026-12-01, agent in cse_014eaiSbicAg83RR2t6AVdhd
