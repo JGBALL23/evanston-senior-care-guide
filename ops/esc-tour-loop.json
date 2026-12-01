@@ -11720,13 +11720,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaav2uWGhY6KsYcgRo",
-   "utc": "2026-12-01T17:48Z",
+   "utc": "2026-12-01T17:49Z",
    "since_utc": "2026-12-01T17:44Z",
-   "productive_min": 2,
-   "current": {
-    "what": "explore:frontier:L06",
-    "since_utc": "2026-12-01T17:48Z"
-   }
+   "productive_min": 4
   },
   "monitor": {
    "last_utc": "2026-12-01T15:43Z"
@@ -17184,6 +17180,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-01T17:49Z",
+     "run": "cse_014eaiSaav2uWGhY6KsYcgRo",
+     "key": "frontier-l06",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "Read 1 Dec 2026: Google Search Central 'Influencing your title links' and 'Control your snippets in search results'; main _dist title, h1, og:title, description and robots of the ten pages with the most impressions (Make read of 25 Nov), plus a duplicate scan of every title and description in _dist. All ten follow Goo…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-01T17:48Z",
      "run": "cse_014eaiSaav2uWGhY6KsYcgRo",
      "key": "frontier-l05",
@@ -19758,9 +19765,14 @@
      "evidence": "I05 (inspect-log, 1 Dec 2026): Google's results pages cannot be read from worker sessions, so what Google prints for our pages is unknown; 8 of 10 titles exceed 60 characters with the site name; 0 clicks on 1,242 impressions in the 25 Nov read.",
      "output": "The note in ops/strategy/; title or description fixes as one review branch held for the next live-page slot, or 'nothing to apply' with why.",
      "why": "Owner, 1 Dec 2026: learn, then apply immediately. With no browser view of Google's results, Google's own rules are the best evidence of what it prints.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-01T17:46Z",
-     "added_by": "cse_014eaiSaav2uWGhY6KsYcgRo"
+     "added_by": "cse_014eaiSaav2uWGhY6KsYcgRo",
+     "verdict": "drop",
+     "explored_utc": "2026-12-01T17:49Z",
+     "run": "cse_014eaiSaav2uWGhY6KsYcgRo",
+     "added": 0,
+     "result": "Read 1 Dec 2026: Google Search Central 'Influencing your title links' and 'Control your snippets in search results'; main _dist title, h1, og:title, description and robots of the ten pages with the most impressions (Make read of 25 Nov), plus a duplicate scan of every title and description in _dist. All ten follow Google's stated rules: distinct titles with the site name after a pipe, no dates, og:title equal to the title, unique descriptions (148-159 chars) that state the answer; no duplicates site-wide; no robots limits. Google sets no length limit for either. Candidates 2 (shorten titles; …"
     },
     {
      "id": "L07",
