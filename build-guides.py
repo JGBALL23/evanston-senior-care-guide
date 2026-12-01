@@ -619,6 +619,9 @@ SRC = {
                     'https://www.cityofevanston.org/departments/prcs/facilities/levy_senior_center/index.php'),
     "evanston_dementia": ('City of Evanston — Dementia Friendly Evanston Resources',
                           'https://cityofevanston.org/departments/prcs/facilities/levy_senior_center/senior_services/dementia_friendly_evanston_resources.php'),
+    # Respite care in Evanston, 2026-11-29.
+    "idoa_crc2": ('Illinois Department on Aging — Family and Caregiver Resource Centers (Regions 7 to 13, including suburban Cook)',
+                  'https://ilaging.illinois.gov/programs/caregiver/crc2.html'),
     "mambulance": ('Medicare.gov — Ambulance services',
                    'https://www.medicare.gov/coverage/ambulance-services'),
     "mpt": ('Medicare.gov — Physical therapy services',
@@ -8955,6 +8958,136 @@ GUIDES = [
         ],
         "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
     },
+    # ----------------------------------------------------------------------
+    # Respite care in Evanston, 2026-11-29 (ESCG worker, task ACQ-256).
+    # Local-intent page for 'respite care evanston il' (Google autocomplete,
+    # 29 Nov 2026). Each route is read off the programme's own page that day;
+    # the Caregiver Resource Center for Evanston Township is from the
+    # Department on Aging's regional list. No provider is ranked; no price.
+    # ----------------------------------------------------------------------
+    {
+        "slug": "evanston-respite-care",
+        "bridge": ("A break for the caregiver can help for a while, but it does "
+                   "not answer whether your parent now needs more care than one "
+                   "family can give."),
+        "reviewed": "2026-11-29",
+        "title": "Respite Care in Evanston: Short Breaks for a Family Caregiver",
+        "h1": "Respite care in Evanston: where a family caregiver can get a break",
+        "desc": ("Respite for Evanston family caregivers: the state's local "
+                 "Caregiver Resource Center, adult day, hospice and VA respite, "
+                 "and the City's dementia programmes."),
+        "intent": "local / caregiver relief",
+        "answer": ("<strong>For a family caregiver in Evanston, the first call is "
+                   "the local Caregiver Resource Center.</strong> The Illinois "
+                   "Department on Aging lists North Shore Senior Center in Niles, "
+                   "847-864-3721, as the resource center for Evanston and Niles "
+                   "Townships; the Department says each center can help locate "
+                   "adult day service for the older person and respite services "
+                   "for the caregiver. Other routes depend on your parent: the "
+                   "state&rsquo;s Community Care Program includes adult day "
+                   "service; Medicare&rsquo;s hospice benefit can cover inpatient "
+                   "respite care for someone in hospice; and VA respite is open to "
+                   "enrolled veterans who meet its clinical criteria, where the "
+                   "service is available (for respite from a community agency, "
+                   "adult day health care center or nursing home, the veteran must "
+                   "also meet VA&rsquo;s community care eligibility)."),
+        "sources": srcs("idoa_crc2", "idoa_crc", "idoa_caregiver", "idoa_ccp",
+                        "mhospice", "va_respite", "evanston_dementia",
+                        "idoa_helpline"),
+        "body": [
+            ("Start with the Caregiver Resource Center", [
+                "<p>The Illinois Family Caregiver Support Program is run by the "
+                "Department on Aging with Area Agencies on Aging and local "
+                "partners. One of its stated aims is to lead family caregivers to "
+                "respite care so they can be temporarily relieved of caregiving. "
+                "It is for an adult family member or another person giving "
+                "unpaid care at home to an older person.</p>",
+                "<p>For an Evanston address, the Department&rsquo;s list of "
+                "Family and Caregiver Resource Centers gives North Shore Senior "
+                "Center &ndash; Niles, 7900 N. Milwaukee Avenue, Niles, "
+                '<a href="tel:+18478643721">847-864-3721</a>, for Evanston and '
+                "Niles Townships. The Department says each center can help you "
+                "locate adult day service, respite services, counseling and "
+                "support groups, caregiver training and services that help an "
+                "older person stay at home. For care during evenings or weekends, "
+                "its caregiver page says to ask your local resource center about "
+                "respite care.</p>",
+                "<p>More on the programme itself is in "
+                '<a href="/guides/illinois-family-caregiver-support-program/">the '
+                "Illinois family caregiver support guide</a>.</p>"
+            ]),
+            ("Adult day service through the Community Care Program", [
+                "<p>The state&rsquo;s Community Care Program describes adult day "
+                "service as designed for older adults who cannot be home alone "
+                "during the day, and says it provides respite for family "
+                "caregivers, especially those who work outside the home. The "
+                "programme has eligibility rules: age 60 or older, Illinois "
+                "residence, U.S. citizenship or eligible non-citizen status, "
+                "non-exempt assets of $17,500 or less, an assessed need for "
+                "long-term care, and applying for Medicaid and enrolling if "
+                "eligible; "
+                '<a href="/guides/illinois-community-care-program/">the Community '
+                "Care Program guide</a> covers them. The Senior HelpLine, "
+                '<a href="tel:+18002528966">1-800-252-8966</a>, can connect you '
+                "with the local care coordination unit that arranges it.</p>"
+            ]),
+            ("If your parent is in hospice", [
+                "<p>Medicare.gov says that if the hospice team determines a "
+                "patient needs short-term inpatient or respite care services that "
+                "the team arranges, Medicare covers the stay in the facility. It "
+                "describes inpatient respite care as short-term care to help give "
+                "caregivers a rest, and says the person in hospice (here, your "
+                "parent) may pay 5% of the Medicare-approved amount for it, with "
+                "the copayment capped at the inpatient deductible amount. Ask the "
+                "hospice team; "
+                '<a href="/guides/medicare-hospice-benefit-explained/">the '
+                "Medicare hospice guide</a> explains the benefit.</p>"
+            ]),
+            ("If your parent is a veteran", [
+                "<p>VA says its Respite Care pays for care for a short time when "
+                "family caregivers need a break. Home respite pays for someone to "
+                "come to the veteran&rsquo;s home or for the veteran to attend an "
+                "adult day health care program; nursing home respite, in a VA "
+                "Community Living Center or a community nursing home, should be "
+                "scheduled in advance. All enrolled veterans are eligible if they "
+                "meet the clinical criteria and the service is available; services "
+                "vary by location. If the respite is provided by a community "
+                "agency, adult day health care center or nursing home, the veteran "
+                "also needs to meet community care eligibility. A copay may be "
+                "charged depending on service-connected disability status and "
+                "financial information; VA says to contact the veteran&rsquo;s VA "
+                "social worker or case manager to complete the Application for "
+                "Extended Care Benefits (VA Form 10-10EC) to learn the amount. "
+                '<a href="/guides/va-nursing-home-and-respite-care/">VA nursing '
+                "home and respite care</a> has more.</p>"
+            ]),
+            ("If your parent has dementia", [
+                "<p>The City of Evanston&rsquo;s Dementia Friendly Evanston "
+                "Resources page lists two adult day programmes, caregiver and family "
+                "support groups, a weekly virtual memory caf&eacute; on Thursday "
+                "afternoons and a monthly in-person memory caf&eacute; at the "
+                "Robert Crown Community Center. For a parent with dementia on "
+                "Original Medicare, "
+                '<a href="/guides/medicare-guide-model-dementia-care/">Medicare&rsquo;s '
+                "GUIDE dementia programme</a> can include some respite for "
+                "eligible families.</p>"
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>Respite is for keeping care at home going. If it is becoming "
+                "hard to keep going at all, the free "
+                '<a href="/">six-question assessment</a> on this site walks '
+                "through which level of care fits now. It asks for no name, no "
+                "email and no phone number, and your answers never leave your "
+                "device. For the other public offices in Evanston, see "
+                '<a href="/guides/evanston-who-to-call/">who to call in Evanston '
+                "when an older parent needs help</a>.</p>",
+                "<p>Numbers and details are as printed on each programme&rsquo;s "
+                "own page on 29 November 2026. This page does not rate or "
+                "recommend any provider.</p>"
+            ]),
+        ],
+        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
+    },
     {
         "slug": "parent-keeps-falling-at-home-illinois",
         "bridge": ("Knowing what Medicare pays for after a fall is a different "
@@ -10891,6 +11024,10 @@ def local_al_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    "evanston-respite-care": [
+        "illinois-family-caregiver-support-program",
+        "evanston-who-to-call",
+        "medicare-guide-model-dementia-care"],
     "evanston-who-to-call": [
         "illinois-community-care-program",
         "illinois-elder-abuse-reporting",
@@ -10958,7 +11095,7 @@ RELATED = {
         "va-nursing-home-and-respite-care",
         "va-caregiver-support-program"],
     "illinois-family-caregiver-support-program": [
-        "illinois-community-care-program",
+        "evanston-respite-care",
         "medicare-guide-model-dementia-care",
         "illinois-home-caregiver-background-check"],
     "illinois-senior-health-insurance-program": [
@@ -11025,7 +11162,7 @@ RELATED = {
     "va-nursing-home-and-respite-care": [
         "va-aid-and-attendance-benefit",
         "va-caregiver-support-program",
-        "check-illinois-inspection-records"],
+        "evanston-respite-care"],
     "illinois-home-caregiver-background-check": [
         "illinois-community-care-program",
         "illinois-home-care-ombudsman-program",
@@ -11366,6 +11503,11 @@ def category_count(cat):
 
 
 CARDS = {
+    "evanston-respite-care": (
+        "Staying at home",
+        "Respite care in Evanston",
+        "Where an Evanston family caregiver can get a break: the local "
+        "Caregiver Resource Center, adult day, hospice and VA respite."),
     "evanston-who-to-call": (
         "Getting oriented",
         "Who to call in Evanston when a parent needs help",
