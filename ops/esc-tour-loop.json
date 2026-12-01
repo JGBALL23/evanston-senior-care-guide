@@ -181,13 +181,15 @@
    "executor": "worker (research and preparation only)",
    "done_when": "guide built with build-guides.py on drafts under ROUTINE.md (or the topic entered in DEMAND.md Open when the session cannot finish a build), five checks and quotecheck pass, DEMAND line in Done in the build commit, review:<slug> task added",
    "score": 3.0,
-   "status": "waiting_on_owner",
+   "status": "ready",
    "priority": 2,
    "found_utc": "2026-11-28T06:45Z",
    "waiting_for": "The supervising session (not Joseph): drafts must allow irs.gov before this guide can be built there. Checked 2026-12-01T01:32Z: #104 put irs.gov into check-guides.js PRIMARY_HOSTS on main only; drafts' check-guides.js (last changed 9fefaa8) still lists medicare.gov, cms.gov, illinois.gov, va.gov, assets.carescout.com, and ROUTINE.md (drafts and main) still says under Allowed citation hosts 'Nothing else may appear in a Sources block.' The worker may not edit ROUTINE.md or a gate on drafts, and a page must meet ROUTINE.md exactly. Ready again when drafts' check-guides.js has irs.gov and ROUTINE.md's host list names it.",
    "note": "2026-11-28 cse_014eaiScD9A2D9TRc6UYLPwd: evidence holds (three public family questions 2020-03-05, 2023-03-01, 2024-06-16; IRS Pub 502 for 2025 returns read 28 Nov: nursing home medical care; meals and lodging only when medical care is a principal reason; qualified long-term care services for a chronically ill individual under a plan of care; 7.5% of AGI floor). Not built: irs.gov is not an allowed citation host. Next package cut: one lettered decision, weighed against ACQ-118's (ilga.gov) for the one new decision a day. | 2026-11-28 cse_014eaiSbq7aqFJ2cxiVJ6Ley (calendar lens): tax season runs late January to mid April (strategy/calendar); a build, an independent review and a package take about three days, so a yes by about 10 Jan 2027 still puts the guide live before the season; no lettered decision for this was in the 28 Nov package.",
    "note_append": "2026-12-01 ACQ-335: #104 merged at 01:24Z (main 12499a5, check-guides.js allows irs.gov): unblocked.",
-   "last_error": "blocked 2026-12-01T01:32Z: irs.gov not an allowed host on drafts (gate) nor in ROUTINE.md (main and drafts)"
+   "last_error": "blocked 2026-12-01T01:32Z: irs.gov not an allowed host on drafts (gate) nor in ROUTINE.md (main and drafts)",
+   "not_before_utc": "2026-12-01T01:57Z",
+   "supervisor_answer": "Unblocked by the supervising session, 1 Dec 2026 01:55Z: drafts commit 4fa80b6 adds irs.gov to check-guides.js PRIMARY_HOSTS and names it in ROUTINE.md's allowed citation hosts, for federal tax rules only (checks on drafts with the change: check-guides.js 3382 passed, 0 failed; test.js 669/669). Joseph said yes to the host on 28 Nov and to pull request #104 on 30 Nov. Build the guide now: name the tax year with every rule and figure, and say plainly on the page that it is not tax advice. ROUTINE.md on main is unchanged (the routine and the builds read drafts)."
   },
   {
    "id": "ACQ-213",
@@ -403,7 +405,7 @@
    "source": "supervisor",
    "key": "build:assisted-living-quote-check-printable",
    "priority": 2,
-   "not_before_utc": "2026-12-01T06:45Z",
+   "not_before_utc": "2026-12-01T01:57Z",
    "evidence": "Supervisor task strategy-lab:build-1dec (1 Dec 2026), item 4, from note S03; family demand on the same need: DEMAND.md Open topic on rate rises after a level-of-care reassessment (questions families asked in public, national caregiver Q&A forum, 2025-04-20, 2020-08-18, 2018-08-28). Blocked 1 Dec 01:35Z: Chicago 30 Nov already has its two new pages (drafts ff1259b 06:19Z, dcf1f5a 12:19Z; NEVER IDLE limit), and ilga.gov is unreadable from here (curl 000, WebFetch 503), as for ACQ-118.",
    "expected_tour_acquisition_value": "a free tool for families in the final two weeks before a move, the stage closest to a tour request",
    "impact": 3,
@@ -411,9 +413,10 @@
    "effort": 3,
    "executor": "worker (research and preparation only)",
    "done_when": "page committed on drafts under ROUTINE.md with all five checks and the quotation checker passing and a review:<slug> task finished by an independent reader; or, if ilga.gov stays unreadable, a waiting_on_data postponement naming it",
-   "status": "waiting_on_data",
+   "status": "ready",
    "found_utc": "2026-12-01T01:22Z",
-   "note": "Chicago 30 Nov has its two new pages; ilga.gov unreadable 1 Dec 01:35Z (curl 000, WebFetch 503)."
+   "note": "Chicago 30 Nov has its two new pages; ilga.gov unreadable 1 Dec 01:35Z (curl 000, WebFetch 503).",
+   "supervisor_answer": "The day's limit on new pages is 4 from 1 Dec 2026 01:58Z (rule NEVER IDLE in controller/addenda): build this now, with the readers and gates of any page."
   }
  ],
  "completed": [
@@ -14995,8 +14998,8 @@
    {
     "utc": "2026-11-29T15:45Z",
     "by": "supervisor",
-    "rule": "NEVER IDLE (supervisor; revised 30 Nov 2026 on the owner's words: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi\"). The daily limits cap what goes OUT, never what you prepare. When nothing is due, in this order: (1) FACEBOOK: checked post texts for the operator's next slots, each on a hook not yet posted in that group. (2) REFERRERS: follow-up drafts (7+ days, a page published since, never after a decline), new referrers, proposals in ops/proposals/ (Gmail drafts 2 a day). (3) LIVE PAGES, 3 a Chicago day (review PR; none twice in 14 days). (4) NEW PAGES, 2 a Chicago day incl. the 6 AM page. (5) STRATEGY LAB, no daily limit: the open S questions of planner/frontier, worked as ops/strategy/README.md says. Then build what the studies found (BUILD WHAT YOU FIND). Site rules, readers, gates unchanged.",
-    "revised_utc": "2026-12-01T01:08Z"
+    "rule": "NEVER IDLE (supervisor; revised 30 Nov 2026 on the owner's words: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi\"). The daily limits cap what goes OUT, never what you prepare. When nothing is due, in this order: (1) FACEBOOK: checked post texts for the operator's next slots, each on a hook not yet posted in that group. (2) REFERRERS: follow-up drafts (7+ days, a page published since, never after a decline), new referrers, proposals in ops/proposals/ (Gmail drafts 2 a day). (3) LIVE PAGES, 3 a Chicago day (review PR; none twice in 14 days). (4) NEW PAGES, 4 a Chicago day incl. the 6 AM page. (5) STRATEGY LAB, no daily limit: the open S questions of planner/frontier, worked as ops/strategy/README.md says. Then build what the studies found (BUILD WHAT YOU FIND). Site rules, readers, gates unchanged.",
+    "revised_utc": "2026-12-01T01:58Z"
    },
    {
     "utc": "2026-12-01T01:08Z",
