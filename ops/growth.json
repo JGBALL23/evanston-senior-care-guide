@@ -171,7 +171,6 @@
   ]
  },
  "log": [
-  "2026-12-01T14:59Z worker (NEVER IDLE 1, PJ03): post texts for Fri 11 Dec Highland Park (P-HP-1211, Illinois health care power of attorney over the holidays) and Sat 12 Dec Edgewater (P-EDG-1212, before the December visits: signs and first steps) added as ready, sources re-read 1 Dec; next unprepared slots: Sun 13 Dec Winnetka, Mon 14 Dec Rogers Park.",
   "2026-11-28T18:00Z worker: em-1128c follow-up draft to City of Evanston Senior Services (PJ06), held until PR #97 is live",
   "2026-11-18T16:28Z session operator (daytime loop): channel verdicts for Facebook caregiver groups, national groups, Reddit, Nextdoor, library events; 6 organizations assessed, 2 Gmail drafts created (City of Evanston Senior Services, North Shore Senior Center); search baseline done (site not visible in the research index)",
   "2026-11-18T16:33Z Search Console: key pages indexed; 1 indexing request (caregiver background check guide); 16 Nov performance 38 impressions, 0 clicks, Medicare cost queries",
@@ -210,7 +209,8 @@
   "2026-12-01T10:44Z worker cse_014eaiSefBd1gR51j5Q7a8Do: Gmail draft em-1201c (Cornerstone Caregiving Northbrook, home care agency class, first) ready for the operator from 1 Dec 15:00Z; Chicago 1 Dec drafts 1 of 2",
   "2026-12-01T11:13Z worker cse_014eaiSeMevtHSoAMUQYFmYb: email_draft em-1129c ACE Senior Care Navigators ready for the operator (care managers, 2nd of 3); Chicago 1 Dec drafts 2 of 2",
   "2026-12-01T13:15Z worker cse_014eaiScGVZKn4CWeea3bG9U ACQ-378: proposal ops/proposals/mow-nei-who-to-call-sheet.md (Meals on Wheels NEI, nonprofit class, first offer of the who-to-call printable; tag em-1202w); Gmail draft on or after 2 Dec within 2 a day",
-  "2026-12-01T16:00Z worker cse_014eaiSbjA9abjeV32bFu4CT ACQ-379: audit of 13 sent outreach emails (all with google.com/url link text; 9 from the second identity); Gmail connector create_draft shown to rewrite every link (test draft, deleted); 6 follow-ups rewritten as corrected first emails; link_defect note on every ready email item"
+  "2026-12-01T16:00Z worker cse_014eaiSbjA9abjeV32bFu4CT ACQ-379: audit of 13 sent outreach emails (all with google.com/url link text; 9 from the second identity); Gmail connector create_draft shown to rewrite every link (test draft, deleted); 6 follow-ups rewritten as corrected first emails; link_defect note on every ready email item",
+  "2026-12-01T15:46Z worker cse_014eaiSbjA9abjeV32bFu4CT: 9 ready email items set to hold (link_defect) so no connector draft with redirect links is sent"
  ],
  "ready": [
   {
@@ -267,7 +267,7 @@
    "type": "email_draft",
    "org": "Evanston RoundTable (published news-tips route on its contact-us page)",
    "for": "operator",
-   "status": "ready",
+   "status": "hold",
    "source": "PJ02 angle A (research/local-press-pitch-plan.md on drafts); PJ04 asset",
    "ref": "em-1128a",
    "created_utc": "2026-11-28T00:55Z",
@@ -278,13 +278,14 @@
    "checks": "HFS quotation re-read word for word on hfs.illinois.gov/info/fedresctr/faqshowwillfedchimpactmedicaid.html on 2026-11-28; route is the outlet's published tips address (contact-us page, read 28 Nov per the pitch plan); before drafting into Gmail: re-read the live guide and the HFS page that day, Gmail in:sent to the outlet's domain (duplicate check), at most one pitch per outlet per angle; angle B (holiday visit) is the second item, prepared in a later session (one outreach item per session).",
    "words": 140,
    "go_condition_check": "2026-11-29T16:50Z worker check (ACQ-261): the named page is live and returns 200 with the required text; go condition met. not_before_utc still applies. 2026-12-01 worker re-check (PJ02): page live with the two-month rule; HFS sentence re-read word for word, holds; not_before_utc passed; not sent; Gmail draft left for 2 Dec (daily draft cap used).",
-   "link_defect": "1 Dec 2026 (ACQ-379): any Gmail draft made for this item through the Gmail connector stores every link as a google.com/url redirect. Do not send that draft. Compose in Gmail's own window from the guide's address with the plain link from this item's text or its ops/proposals file, then open the sent copy and check for google.com/url."
+   "link_defect": "1 Dec 2026 (ACQ-379): any Gmail draft made for this item through the Gmail connector stores every link as a google.com/url redirect. Do not send that draft. Compose in Gmail's own window from the guide's address with the plain link from this item's text or its ops/proposals file, then open the sent copy and check for google.com/url.",
+   "hold_reason": "link_defect (ACQ-379, 1 Dec 2026): set back to ready only when it will be composed in Gmail's own window, not sent from a connector draft"
   },
   {
    "type": "email_draft",
    "org": "Evanston RoundTable (published news-tips route on its contact-us page)",
    "for": "operator",
-   "status": "ready",
+   "status": "hold",
    "source": "PJ02 angle B (research/local-press-pitch-plan.md on drafts)",
    "ref": "em-1128b",
    "created_utc": "2026-11-28T06:47Z",
@@ -295,13 +296,14 @@
    "checks": "Re-read 2026-11-28 (this session): the guide on package branch claude/package-20261125 (head 2b9e9cf) states the HelpLine number, the Wellness-visit cognitive assessment and the APS hotline as the tip does; sources re-read the same day by web fetch: ilaging.illinois.gov helpline-main (1-800-252-8966, Mon-Fri 8:30-5:00), adult-protective-services page (1-866-800-1409; adults 60+ and 18-59 with disabilities living in the community), medicare.gov yearly-wellness-visits ('Perform a cognitive assessment to look for signs of dementia, including Alzheimer's disease.'). Duplicate check Gmail in:sent to:evanstonroundtable.com: one earlier thread, a guest essay submission to the letters route (tour-questions topic); no tip sent; different route and angle, so not a duplicate, but the operator should know the RoundTable already has an essay from this project under consideration (the pitch plan assumed the essay went to Evanston Now). Before sending: re-read the live page and the three sources that day. Second of at most three proposals in this class before a response is seen (A, B, and at most one more).",
    "words": 122,
    "go_condition_check": "2026-12-01T14:59Z worker check (PJ02): the named page is live (200); go condition met. Send a few days after em-1128a.",
-   "link_defect": "1 Dec 2026 (ACQ-379): any Gmail draft made for this item through the Gmail connector stores every link as a google.com/url redirect. Do not send that draft. Compose in Gmail's own window from the guide's address with the plain link from this item's text or its ops/proposals file, then open the sent copy and check for google.com/url."
+   "link_defect": "1 Dec 2026 (ACQ-379): any Gmail draft made for this item through the Gmail connector stores every link as a google.com/url redirect. Do not send that draft. Compose in Gmail's own window from the guide's address with the plain link from this item's text or its ops/proposals file, then open the sent copy and check for google.com/url.",
+   "hold_reason": "link_defect (ACQ-379, 1 Dec 2026): set back to ready only when it will be composed in Gmail's own window, not sent from a connector draft"
   },
   {
    "type": "email_draft",
    "org": "City of Evanston Senior Services (Dementia Friendly Evanston resources page)",
    "for": "operator",
-   "status": "ready",
+   "status": "hold",
    "source": "PJ06 stage 3 (verdict ACT, 28 Nov 2026); the one follow-up P-OUT-FOLLOWUP allows (its note: revisit when a new verified resource ships)",
    "ref": "em-1128c",
    "created_utc": "2026-11-28T18:00Z",
@@ -311,7 +313,8 @@
    "checks": "Gmail Sent to the domain: E-1118-01 (aging@, 18 Nov, no reply) and E-1118-09 (library, same parent domain); no reply or decline in either thread; no other draft for the domain; the City page lists outside non-government resources under Long-term care and dementia (read 28 Nov 2026)",
    "note": "Gmail draft created by the loop worker in the E-1118-01 thread, under 150 words, standard disclosure, link with ?ref=em-1128c to the memory care section; not sent.",
    "go_condition_check": "2026-11-29T16:50Z worker check (ACQ-261): the named page is live and returns 200 with the required text; go condition met. not_before_utc still applies.",
-   "link_defect": "1 Dec 2026 (ACQ-379): any Gmail draft made for this item through the Gmail connector stores every link as a google.com/url redirect. Do not send that draft. Compose in Gmail's own window from the guide's address with the plain link from this item's text or its ops/proposals file, then open the sent copy and check for google.com/url."
+   "link_defect": "1 Dec 2026 (ACQ-379): any Gmail draft made for this item through the Gmail connector stores every link as a google.com/url redirect. Do not send that draft. Compose in Gmail's own window from the guide's address with the plain link from this item's text or its ops/proposals file, then open the sent copy and check for google.com/url.",
+   "hold_reason": "link_defect (ACQ-379, 1 Dec 2026): set back to ready only when it will be composed in Gmail's own window, not sent from a connector draft"
   },
   {
    "type": "post_text",
@@ -331,7 +334,7 @@
    "type": "email_draft",
    "org": "Edgewater Village Chicago (aging-in-place village; published general address on its site)",
    "for": "operator",
-   "status": "ready",
+   "status": "hold",
    "source": "PJ07 stage execute (map R12 verdict ACT, 28 Nov 2026)",
    "ref": "em-1129a",
    "created_utc": "2026-11-29T06:20Z",
@@ -339,7 +342,8 @@
    "domain_sha256": "4411ded0c91f1cf3",
    "checks": "29 Nov 2026: Gmail in:sent evchicago.org none; domain hash not in state.json or growth.json; evchicago.org/housing fetched today, no link to the site; both linked guides HTTP 200 today",
    "lane": "partnerships",
-   "link_defect": "1 Dec 2026 (ACQ-379): any Gmail draft made for this item through the Gmail connector stores every link as a google.com/url redirect. Do not send that draft. Compose in Gmail's own window from the guide's address with the plain link from this item's text or its ops/proposals file, then open the sent copy and check for google.com/url."
+   "link_defect": "1 Dec 2026 (ACQ-379): any Gmail draft made for this item through the Gmail connector stores every link as a google.com/url redirect. Do not send that draft. Compose in Gmail's own window from the guide's address with the plain link from this item's text or its ops/proposals file, then open the sent copy and check for google.com/url.",
+   "hold_reason": "link_defect (ACQ-379, 1 Dec 2026): set back to ready only when it will be composed in Gmail's own window, not sent from a connector draft"
   },
   {
    "type": "post_text",
@@ -360,7 +364,7 @@
    "type": "email_draft",
    "org": "Options for Aging (geriatric care management, Wilmette; keeps a public senior care resources page)",
    "for": "operator",
-   "status": "ready",
+   "status": "hold",
    "source": "ACQ-248 referrer list (research/evanston-referrer-list.md on drafts c6f0c93), 29 Nov 2026",
    "ref": "em-1129b",
    "created_utc": "2026-11-29T16:12Z",
@@ -369,7 +373,8 @@
    "checks": "29 Nov 2026: Gmail in:sent and anywhere for options4aging: none; domain not in state.json or growth.json; its about and resources pages read (200), resources page lists outside links incl. Illinois Department on Aging; landing guide with ?ref=em-1129b returns 200 and matches the draft's description (what to write down, Wellness visit and memory check, Senior HelpLine).",
    "note": "Gmail draft created by the loop worker (new thread), about 110 words before the standard disclosure, offers one live guide, asks for no referral. Spread: the two Edgewater/City drafts are for 30 Nov-1 Dec; this one from 1 Dec.",
    "lane": "partnerships",
-   "link_defect": "1 Dec 2026 (ACQ-379): any Gmail draft made for this item through the Gmail connector stores every link as a google.com/url redirect. Do not send that draft. Compose in Gmail's own window from the guide's address with the plain link from this item's text or its ops/proposals file, then open the sent copy and check for google.com/url."
+   "link_defect": "1 Dec 2026 (ACQ-379): any Gmail draft made for this item through the Gmail connector stores every link as a google.com/url redirect. Do not send that draft. Compose in Gmail's own window from the guide's address with the plain link from this item's text or its ops/proposals file, then open the sent copy and check for google.com/url.",
+   "hold_reason": "link_defect (ACQ-379, 1 Dec 2026): set back to ready only when it will be composed in Gmail's own window, not sent from a connector draft"
   },
   {
    "type": "post_text",
@@ -428,23 +433,25 @@
    "type": "email_draft",
    "org": "Village of Morton Grove Family and Senior Services (follow-up in 18 Nov thread)",
    "for": "operator",
-   "status": "ready",
+   "status": "hold",
    "tag": "em-1130w",
    "created_utc": "2026-11-30T06:13Z",
    "not_before_utc": "2026-11-30T15:00Z",
    "note": "Gmail draft in the existing thread; the only follow-up for this organization; landing guide noticed-changes-in-parent-holiday-visit (200 on 30 Nov); send before mid-December or not at all",
-   "link_defect": "1 Dec 2026 (ACQ-379): any Gmail draft made for this item through the Gmail connector stores every link as a google.com/url redirect. Do not send that draft. Compose in Gmail's own window from the guide's address with the plain link from this item's text or its ops/proposals file, then open the sent copy and check for google.com/url."
+   "link_defect": "1 Dec 2026 (ACQ-379): any Gmail draft made for this item through the Gmail connector stores every link as a google.com/url redirect. Do not send that draft. Compose in Gmail's own window from the guide's address with the plain link from this item's text or its ops/proposals file, then open the sent copy and check for google.com/url.",
+   "hold_reason": "link_defect (ACQ-379, 1 Dec 2026): set back to ready only when it will be composed in Gmail's own window, not sent from a connector draft"
   },
   {
    "type": "email_draft",
    "org": "North Shore Senior Center (follow-up in 18 Nov thread)",
    "for": "operator",
-   "status": "ready",
+   "status": "hold",
    "tag": "em-1130x",
    "created_utc": "2026-11-30T06:13Z",
    "not_before_utc": "2026-11-30T15:00Z",
    "note": "Gmail draft in the existing thread; the only follow-up for this organization; landing guide noticed-changes-in-parent-holiday-visit (200 on 30 Nov)",
-   "link_defect": "1 Dec 2026 (ACQ-379): any Gmail draft made for this item through the Gmail connector stores every link as a google.com/url redirect. Do not send that draft. Compose in Gmail's own window from the guide's address with the plain link from this item's text or its ops/proposals file, then open the sent copy and check for google.com/url."
+   "link_defect": "1 Dec 2026 (ACQ-379): any Gmail draft made for this item through the Gmail connector stores every link as a google.com/url redirect. Do not send that draft. Compose in Gmail's own window from the guide's address with the plain link from this item's text or its ops/proposals file, then open the sent copy and check for google.com/url.",
+   "hold_reason": "link_defect (ACQ-379, 1 Dec 2026): set back to ready only when it will be composed in Gmail's own window, not sent from a connector draft"
   },
   {
    "type": "post_text",
@@ -678,27 +685,29 @@
    "type": "email_draft",
    "org": "Cornerstone Caregiving - Northbrook (home care agency; Evanston among cities served; published general address on its location page)",
    "for": "operator",
-   "status": "ready",
+   "status": "hold",
    "created_utc": "2026-12-01T10:44Z",
    "not_before_utc": "2026-12-01T15:00Z",
    "ref_tag": "em-1201c",
    "domain_sha256": "d224965da6a2ae71",
    "proposal": "ops/proposals/cornerstone-northbrook-caregiver-check.md",
    "note": "Class home care agencies, first proposal. Duplicate check 1 Dec: Gmail in:anywhere for the domain none; no draft made earlier in Chicago 1 Dec. Landing returned 200 with the tag.",
-   "link_defect": "1 Dec 2026 (ACQ-379): any Gmail draft made for this item through the Gmail connector stores every link as a google.com/url redirect. Do not send that draft. Compose in Gmail's own window from the guide's address with the plain link from this item's text or its ops/proposals file, then open the sent copy and check for google.com/url."
+   "link_defect": "1 Dec 2026 (ACQ-379): any Gmail draft made for this item through the Gmail connector stores every link as a google.com/url redirect. Do not send that draft. Compose in Gmail's own window from the guide's address with the plain link from this item's text or its ops/proposals file, then open the sent copy and check for google.com/url.",
+   "hold_reason": "link_defect (ACQ-379, 1 Dec 2026): set back to ready only when it will be composed in Gmail's own window, not sent from a connector draft"
   },
   {
    "type": "email_draft",
    "org": "ACE Senior Care Navigators (geriatric care management, Glenview; published general address on its site)",
    "for": "operator",
-   "status": "ready",
+   "status": "hold",
    "created_utc": "2026-12-01T11:13Z",
    "not_before_utc": "2026-12-01T15:00Z",
    "ref_tag": "em-1129c",
    "domain_sha256": "8fdf909442d68aa0",
    "proposal": "ops/proposals/ace-senior-care-navigators.md",
    "note": "Class professional referrers (care managers), second of three before a response (after em-1129b). Duplicate check 1 Dec: Gmail in:anywhere for the domain none, no draft to the domain, no state.json hash. About-page quote re-read 1 Dec; landing returned 200. Chicago 1 Dec drafts 2 of 2.",
-   "link_defect": "1 Dec 2026 (ACQ-379): any Gmail draft made for this item through the Gmail connector stores every link as a google.com/url redirect. Do not send that draft. Compose in Gmail's own window from the guide's address with the plain link from this item's text or its ops/proposals file, then open the sent copy and check for google.com/url."
+   "link_defect": "1 Dec 2026 (ACQ-379): any Gmail draft made for this item through the Gmail connector stores every link as a google.com/url redirect. Do not send that draft. Compose in Gmail's own window from the guide's address with the plain link from this item's text or its ops/proposals file, then open the sent copy and check for google.com/url.",
+   "hold_reason": "link_defect (ACQ-379, 1 Dec 2026): set back to ready only when it will be composed in Gmail's own window, not sent from a connector draft"
   },
   {
    "type": "post_text",
