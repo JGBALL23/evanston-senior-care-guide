@@ -291,6 +291,25 @@
    "found_utc": "2026-12-01T19:43Z",
    "note": "Blocked by the citation-host gate: alz.org is not an allowed host (check-guides.js PRIMARY_HOSTS; ROUTINE.md). Tried: illinois.gov sources for the Helpline (none found by search), City of Evanston Dementia Friendly page (allowed host; curl 403, fetch text has no Helpline sentence). Decision for the next package: may guides cite alz.org's Helpline page for the Helpline only (as irs.gov was opened for tax rules)? Yes = supervisor adds the host; then this task runs unchanged. Details: ops/proposals/L14-memory-care-helpline-line.md.",
    "owner_question": "May guides cite alz.org's 24/7 Helpline page, for the Helpline only? Yes adds one allowed host and lets two memory care guides point families to the free Helpline and support groups; 1 minute."
+  },
+  {
+   "id": "ACQ-397",
+   "task": "Add one sourced paragraph to the live guide dementia-evaluation-parent-illinois (section 'Whom to call in Illinois') pointing to the two Evanston memory cafes on the City of Evanston's Dementia Friendly Evanston Resources page, as a small review pull request against main from claude/dementia-eval-memory-cafes, per ops/strategy/F32-memory-cafes.md",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-F32-city-memory-cafes-dementia-eval",
+   "priority": 2,
+   "evidence": "F32 read 1 Dec 2026: cityofevanston.org Dementia Friendly Evanston Resources (curl, full text): virtual cafe weekly Thursdays, no registration; OAsis in-person cafe at Robert Crown, monthly 3rd Saturday, register by phone or online. grep of main _dist 1 Dec 2026: the page is cited on /assisted-living-evanston/, evanston-respite-care and evanston-who-to-call but not on dementia-evaluation-parent-illinois, which names nothing local.",
+   "expected_tour_acquisition_value": "Gives Evanston families at the first dementia step a free local thing to do this week from a page that already links memory care and the assessment, keeping the site the one they return to before memory care decisions; measured as tour-form views from that guide.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main open with the paragraph, build and all suites pass, quotation checker FOUND on the slug, verify-live task finished by an independent reader, PR number in planner/lanes[id=search]/open_prs",
+   "score": 8.0,
+   "status": "ready",
+   "found_utc": "2026-12-01T20:29Z"
   }
  ],
  "completed": [
@@ -11792,8 +11811,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbtQWtXMAsU2MrdJCP",
-   "utc": "2026-12-01T20:27Z",
-   "since_utc": "2026-12-01T20:27Z"
+   "utc": "2026-12-01T20:30Z",
+   "since_utc": "2026-12-01T20:27Z",
+   "productive_min": 3
   },
   "monitor": {
    "last_utc": "2026-12-01T15:43Z"
@@ -17164,6 +17184,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-01T20:30Z",
+     "run": "cse_014eaiSbtQWtXMAsU2MrdJCP",
+     "key": "frontier-f32",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 4,
+     "added": 1,
+     "result": "Read 1 Dec 2026: City of Evanston Dementia Friendly Evanston Resources page (cityofevanston.org, full text by curl); the two library calendar links it gives for the memory cafes (evanston.libnet.info; script-rendered, no event text readable from here, so current cafe dates not seen); main _dist grep. Found: the page l…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-01T19:44Z",
      "run": "cse_014eaiSchXTRRkxkUqzLuygY",
      "key": "frontier-l14",
@@ -20162,9 +20193,14 @@
      "evidence": "L14 (1 Dec 2026): the City's Dementia Friendly Evanston page lists the memory cafes, ALZConnected and respite help, and disagrees with the Alzheimer's Association finder on whether groups meet in person; alz.org is not an allowed host (ACQ-396 waiting), cityofevanston.org is. No L, S, F or I note has read the memory cafes.",
      "output": "The note in ops/strategy/; one carry-over prepared (a sourced line for a memory care guide as a review PR task, citing cityofevanston.org), or 'nothing to apply' with why.",
      "why": "Gives the memory care guides a free, local, citable next step without widening any gate; Evanston families at a dementia decision are the tour audience. LEARN.md: six L questions open.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-01T19:46Z",
-     "added_by": "cse_014eaiSchXTRRkxkUqzLuygY"
+     "added_by": "cse_014eaiSchXTRRkxkUqzLuygY",
+     "verdict": "act",
+     "explored_utc": "2026-12-01T20:30Z",
+     "run": "cse_014eaiSbtQWtXMAsU2MrdJCP",
+     "added": 1,
+     "result": "Read 1 Dec 2026: City of Evanston Dementia Friendly Evanston Resources page (cityofevanston.org, full text by curl); the two library calendar links it gives for the memory cafes (evanston.libnet.info; script-rendered, no event text readable from here, so current cafe dates not seen); main _dist grep. Found: the page lists the weekly Evanston Virtual Memory Cafe (Thursdays 2-3pm, no registration) and the monthly in-person OAsis cafe at Robert Crown (3rd Saturday 1-2 pm, register by phone or online); it tells a first-time family nothing about what to expect; it still says caregiver support grou…"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
