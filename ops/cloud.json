@@ -240,7 +240,6 @@
  },
  "demand_candidates": [],
  "log": [
-  "2026-11-25T06:26Z worker monitor: site OK (no 5xx); 1 probable genuine visitor (Google search, complaint guide); 0 tour requests; 0 org replies; no merges (#78-#91 open, all clean); operator last run 03:40Z",
   "2026-11-20T05:24Z run: 0 tour requests (no POSTs); outreach watch: no org replies; site OK (no 5xx); session operator still idle since 16:22Z 19 Nov (interruption recorded, watchdog owns alert); metrics 04:24Z-05:24Z: 0 genuine (checks, previews, scanners, crawlers); acquisition loop idle gate holds (PR #78 open, ACQ-007 awaiting owner, no send/reply, E1 +48h 20 Nov 17:44Z, ACQ-005 25 Nov), no new task",
   "2026-11-20T06:24Z run: 0 tour requests (no POSTs); outreach watch: no org replies; site OK (no 5xx); session operator still idle since 16:22Z 19 Nov (interruption recorded, watchdog owns alert); metrics 05:24Z-06:24Z: 0 genuine (checks, previews, scanner); acquisition loop idle gate holds (PR #78 open, ACQ-007 awaiting owner, no send/reply, E1 +48h 20 Nov 17:44Z, ACQ-005 25 Nov), no new task",
   "2026-11-20T07:24Z run: 0 tour requests (no POSTs); outreach watch: no org replies; site OK (no 5xx); session operator still idle since 16:22Z 19 Nov (interruption recorded, watchdog owns alert); metrics 06:24Z-07:24Z: 0 genuine (checks, contact-path scanner); acquisition loop idle gate holds (PR #78 open, ACQ-007 awaiting owner, no send/reply, E1 +48h 20 Nov 17:44Z, ACQ-005 25 Nov), no new task",
@@ -299,7 +298,8 @@
   "2026-11-30T16:25Z worker monitor: site OK (no 5xx; new nursing-homes-evanston page live); 0 genuine visitors (no beacons; fb-rp-1130 fetched only by a link checker); 0 tour requests; 0 org replies; #119 merged 15:00Z and live 15:31Z (#105 in it); #106, #109, #112, #104 open; Search Console read 25 Nov 20:35Z already recorded; operator last run 15:28Z",
   "2026-12-01T03:59Z worker monitor: site OK (no 5xx); 0 genuine visitors counted (no beacons; 1 probable Google visit to a guide, uncounted); 0 tour requests; 0 org replies; #104 merged 1 Dec 01:24Z; #106, #109, #112, #120, #121, #122 open and clean; Search Console read 25 Nov 20:35Z already recorded; operator last run 03:34Z",
   "2026-12-01T15:45Z worker monitor: site OK (no 5xx); 7 genuine visitors 1 Dec so far (6 fb-wnk-1201 landings, 1 direct); 0 tour requests; 0 org replies (13 sent threads unanswered); Search Console read 25 Nov 20:35Z already recorded",
-  "2026-12-01T16:52Z worker I03 own checks (not visitors): 1 Dec 16:36-17:00Z phone walks and curl of tagged links fb-nsh-1203, fb-evsk-wtc, fb-evsk-1202, fb-hp-1204, fb-wnk-1206, fb-wil-1208, fb-hp-1211, fb-wnk-1213, warm-1201 (fired one landed?s=warm-1201 beacon), warm-1202d, em-1201n, and /?tour=form and the assessment on the home page; exclude these from genuine counts"
+  "2026-12-01T16:52Z worker I03 own checks (not visitors): 1 Dec 16:36-17:00Z phone walks and curl of tagged links fb-nsh-1203, fb-evsk-wtc, fb-evsk-1202, fb-hp-1204, fb-wnk-1206, fb-wil-1208, fb-hp-1211, fb-wnk-1213, warm-1201 (fired one landed?s=warm-1201 beacon), warm-1202d, em-1201n, and /?tour=form and the assessment on the home page; exclude these from genuine counts",
+  "2026-12-01T17:03Z worker sweep asset-gaps: FOR THE SUPERVISING SESSION: drafts' check-guides.js lacks ilga.gov, cityofevanston.org, thehacc.org (main has them since 4/6 Nov); this blocks the open DEMAND couples topic. Map G1."
  ],
  "facebook_interruptions_past": [
   {

@@ -11121,6 +11121,14 @@
     "status": "owner",
     "note": "2026-12-01T17:00Z (frontier L03): Trulee Evanston, Three Crowns Park and Mather walked 1 Dec on a phone. All print a phone number beside the form; Three Crowns asks a preferred day and time; none says when they reply. Both changes touch the tour form's fields or how Westminster Place appears: Joseph's alone. Candidates for one lettered decision in a coming package (with L02a; at most one new decision a day): (a) show the Westminster Place team line already in the closed panel next to the button, or (b) add an optional 'when would suit you for a visit?' field. ops/strategy/L03-local-visit-pages.md",
     "checked_utc": "2026-12-01T17:00Z"
+   },
+   {
+    "id": "G1",
+    "lane": "build",
+    "class": "drafts' citation gate is behind main: check-guides.js on drafts lacks ilga.gov, cityofevanston.org and thehacc.org (on main since 4 and 6 Nov)",
+    "status": "owner",
+    "note": "2026-12-01T17:03Z (sweep asset-gaps): the open DEMAND topic (a couple where only one parent needs assisted living or memory care; 4 public-question evidence items) was left undrafted on 1 Dec because 'check-guides.js does not allow ilga.gov'. That is true only on drafts: main's PRIMARY_HOSTS has allowed ilga.gov since 4 Nov (5a3116c) and cityofevanston.org and thehacc.org since 6 Nov; drafts got irs.gov today but not these three. The worker may not edit gates on drafts. FOR THE SUPERVISING SESSION: sync drafts' PRIMARY_HOSTS with main's (the three hosts and their comments). ilga.gov is readable from worker sessions (ACQ-366) and answers at /Documents/legislation/ilcs/documents/FILE.htm to any agent (I01, 1 Dec). Then the 6 AM routine or, after 30 hours open, the worker can build the couples guide.",
+    "checked_utc": "2026-12-01T17:03Z"
    }
   ],
   "channel_yield": [
@@ -11424,9 +11432,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
-   "utc": "2026-12-01T17:02Z",
+   "utc": "2026-12-01T17:03Z",
    "since_utc": "2026-12-01T16:27Z",
-   "productive_min": 25,
+   "productive_min": 27,
    "deliverables": [
     "verification:PR #133 @ 186a009",
     "email_draft:ops/proposals/northwestern-wellbeing-senior-adult-care.md",
@@ -16601,10 +16609,10 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-12-01T05:27Z",
-    "next_check_utc": "2026-12-01T17:27Z",
-    "last_result": "Read 1 Dec 2026: Search Console read of 25 Nov in this start's payload (73 queries with 3+ impressions; every one has a live guide: Medicare and assisted living or nursing homes, VA caregiver and nursing home, advance directive, elder abuse, home-delivered meals, QMB, UAI screening); Google autocom…",
-    "last_added": 1
+    "last_checked_utc": "2026-12-01T17:03Z",
+    "next_check_utc": "2026-12-02T05:03Z",
+    "last_result": "Checked 1 Dec 2026: the Search Console read of 25 Nov (every query with 3+ impressions already has a live guide, as the last sweep found; no newer read), slugs on main (60 guides) and drafts (57), DEMAND.md Open (1 topic) and Done, today's inspection and learn findings. No new need with evidence an…",
+    "last_added": 0
    },
    {
     "id": "publish-ready",
@@ -16788,6 +16796,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-01T17:03Z asset-gaps +0: Checked 1 Dec 2026: the Search Console read of 25 Nov (every query with 3+ impressions already has a live guide, as the last sweep found; no newer read), slugs…",
    "2026-12-01T08:59Z demand-questions +0: Read 1 Dec 2026: drafts build-guides.py (56 slugs) and DEMAND.md (2 Open: rate increase after reassessment; paid family caregiver via CCP; 22 Done); the Make S…",
    "2026-12-01T08:57Z draft-review +0: Read 1 Dec 2026: drafts build-guides.py (56 slugs) vs main (54) and batch #120 (58): no drafts page is outside main or the batch, and every one of the 4 batch …",
    "2026-12-01T06:02Z search-console +0: Checked 1 Dec 2026: this start's Make Search Console payload carries read=2026-11-25T20:35Z, the same read already in cloud.json scoreboard.search_console and …",
@@ -16846,8 +16855,7 @@
    "2026-11-26T00:50Z asset-gaps +0: Guide index: main 32, drafts 40 (+ LTC insurance now in batch #90). DEMAND Open has 2 worker topics added 24 Nov 06:34Z (over 30h; the 6 AM routine did not wri…",
    "2026-11-26T00:41Z live-accuracy +2: quotecheck --all on main 4dc2468 unchanged: 32 live guides, 1 NOT FOUND (pace, corrected in #89), 2 NEAR MATCH (preadmission in #89; VDC audited). 13 packets n…",
    "2026-11-26T00:32Z draft-review +0: main 4dc2468 has 32 guide slugs, drafts 2c15ef1 has 40: the 8 not on main all have packets in ops/reviews/ (7 in publish batch #90; long-term-care-insurance-as…",
-   "2026-11-26T00:32Z channel-yield +0: Last 7 days (cloud.json per_tag, scoreboard to 25 Nov): Facebook is the only channel with genuine visitors: fb-rp-1122 7, fb-evsk-1125 3 (25 Nov, Evanston/Skok…",
-   "2026-11-26T00:31Z search-console +0: Make read 25 Nov 20:35Z (26 Oct-22 Nov, data only 16-22 Nov): 1242 impressions, 2 clicks, avg pos 32.8; 74 queries >=3 impr. 63% of impressions go to does-medi…"
+   "2026-11-26T00:32Z channel-yield +0: Last 7 days (cloud.json per_tag, scoreboard to 25 Nov): Facebook is the only channel with genuine visitors: fb-rp-1122 7, fb-evsk-1125 3 (25 Nov, Evanston/Skok…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
