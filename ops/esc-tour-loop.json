@@ -327,21 +327,6 @@
    "last_error": "2026-12-01T02:41Z cse_014eaiSbicAg83RR2t6AVdhd: WebFetch HTTP 503 on every ilga.gov address tried, including the four the supervising session's route note lists as loading at 02:33-02:40Z: https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=1224&ChapterID=21, https://lrb.ilga.gov/legislation/ilcs/documents/021000400K2.htm, https://lrb.ilga.gov/legislation/ilcs/documents/021000090K90.htm, https://ilga.gov/ftp/JCAR/AdminCode/077/077003960000500R.html, https://www.ilga.gov/commission/jcar/admincode/077/077002950B20300R.html. Not routed around (no third-party copies). Possibly intermittent; rechecks at 06:45Z.",
    "note_append": "2026-12-01 cse_014eaiSbicAg83RR2t6AVdhd: duplicate check for when it is worked: the live guide illinois-assisted-living-involuntary-move-out (on main) already answers can an assisted living make a parent leave and what notice is due, from the IDPH ITR form; this task should be an Improve of that live page (2026 law change), not a new guide.",
    "note": "2026-12-01T06:17Z cse_014eaiSbL37PCNmHXHrQzW92: recheck: ilga.gov still unreadable from the worker session (WebFetch HTTP 503 on lrb.ilga.gov/legislation/ilcs/documents/021000090K90.htm and on ilga.gov/ftp/JCAR/AdminCode/077/077002950B20300R.html, the routes in ops/research/ilga-reading-route-2026-12-01.md). Not routed around; postponed 24 h."
-  },
-  {
-   "id": "ACQ-363",
-   "task": "Verify the corrections to pay-for-memory-care-illinois (drafts 162cf86)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:pay-for-memory-care-illinois:162cf86",
-   "priority": 1,
-   "evidence": "drafts commit 162cf86; ops/reviews/pay-for-memory-care-illinois.md",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-01T06:20Z"
   }
  ],
  "completed": [
@@ -10063,6 +10048,31 @@
    },
    "done_utc": "2026-12-01T06:20Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-363",
+   "task": "Verify the corrections to pay-for-memory-care-illinois (drafts 162cf86)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:pay-for-memory-care-illinois:162cf86",
+   "priority": 1,
+   "evidence": "drafts commit 162cf86; ops/reviews/pay-for-memory-care-illinois.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-01T06:20Z",
+   "result": "Independent reader agent (fresh context) checked every sentence drafts 162cf86 changed in pay-for-memory-care-illinois: quotecheck 16/16 FOUND, 7/7 pages read, sources refetched; life insurance, hospice, SLP attribution and dated count, repeated phrase, R1 and R7 all same scope as their sources; 9 links on main. Corrections verified. Page now qualifies for a publish batch (packet has counts line, 'publish-ready after corrections' and 'Corrections verified'). R2-R6 remain optional additions.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "drafts 162cf86"
+   },
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "done_utc": "2026-12-01T06:22Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -10073,7 +10083,7 @@
   "picked": "ACQ-352 done, ACQ-322 done, ACQ-332 done, ACQ-331 done, ACQ-325 done, ACQ-354 done, ACQ-355 done, ACQ-356 done, ACQ-357 done, ACQ-358 done, ACQ-359 done, ACQ-360 done, ACQ-353 ready",
   "why": "Worked: cut package #123 (5 guides, printable, byline, assessment name) and re-cut it with #124, #125, #126 verified; stopped: time; resume: ACQ-353 build and ilga retries 06:45Z"
  },
- "last_verified_action": "ACQ-362 done 2026-12-01T06:20Z: Applied packet corrections 1-5 (life insurance quotation scoped to policies bought with long-term care benefits; hospice eligibility with Part A, both doctors,…",
+ "last_verified_action": "ACQ-363 done 2026-12-01T06:22Z: Independent reader agent (fresh context) checked every sentence drafts 162cf86 changed in pay-for-memory-care-illinois: quotecheck 16/16 FOUND, 7/7 pages read,…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -10836,15 +10846,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbL37PCNmHXHrQzW92",
-   "utc": "2026-12-01T06:20Z",
+   "utc": "2026-12-01T06:22Z",
    "since_utc": "2026-12-01T06:11Z",
    "deliverables": [
     "guide:drafts f5e45ed",
     "verdict:ACQ-353",
     "review_packet:ops/reviews/pay-for-memory-care-illinois.md",
-    "correction:drafts 162cf86"
+    "correction:drafts 162cf86",
+    "verification:drafts 162cf86"
    ],
-   "productive_min": 3
+   "productive_min": 5
   },
   "monitor": {
    "last_utc": "2026-12-01T03:59Z"
