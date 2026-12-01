@@ -11749,7 +11749,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaav2uWGhY6KsYcgRo",
-   "utc": "2026-12-01T18:04Z",
+   "utc": "2026-12-01T18:05Z",
    "since_utc": "2026-12-01T17:44Z",
    "productive_min": 8,
    "deliverables": [
@@ -17213,6 +17213,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-01T18:05Z",
+     "run": "cse_014eaiSaav2uWGhY6KsYcgRo",
+     "key": "frontier-l19",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 1 Dec 2026: digital.gov Plain language guide (plainlanguage.gov redirects there) and 'Writing for understanding' (active voice, present tense, no hidden verbs, shorter words). Scored the short answers of the five guides with the most impressions (main _dist): direct first sentence, reader addressed, present tense…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-01T18:04Z",
      "run": "cse_014eaiSaav2uWGhY6KsYcgRo",
      "key": "frontier-l21",
@@ -20114,9 +20125,14 @@
      "evidence": "F28 (1 Dec, CDC Clear Communication Index) scored items about the main message and phone layout, not sentence-level plain-language rules; several high-impression guides lead with program acronyms (PCAFC, DON, PASRR, QMB, SLMB) in titles and short answers (main _dist read 1 Dec).",
      "output": "The note in ops/strategy/; one short answer rewritten as a review branch for the next live-page slot (sources unchanged), or 'nothing to apply' with why.",
      "why": "Owner, 1 Dec 2026: 'be creative and look around'. LEARN.md step 5: six L questions open.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-01T18:02Z",
-     "added_by": "cse_014eaiSaav2uWGhY6KsYcgRo"
+     "added_by": "cse_014eaiSaav2uWGhY6KsYcgRo",
+     "verdict": "drop",
+     "explored_utc": "2026-12-01T18:05Z",
+     "run": "cse_014eaiSaav2uWGhY6KsYcgRo",
+     "added": 0,
+     "result": "Read 1 Dec 2026: digital.gov Plain language guide (plainlanguage.gov redirects there) and 'Writing for understanding' (active voice, present tense, no hidden verbs, shorter words). Scored the short answers of the five guides with the most impressions (main _dist): direct first sentence, reader addressed, present tense, acronyms spelled out; passive only inside agency quotations and two clauses; two sentences of about 70 words (estate recovery, home health). Candidate 1 (split them) fails the gate: a rewording of live text with no evidence of effect; noted for those guides' next accuracy audit…"
     },
     {
      "id": "L20",
@@ -20157,6 +20173,18 @@
      "why": "Owner, 1 Dec 2026: 'look at any other company's and find out how they do it'. LEARN.md step 5: six L questions open.",
      "status": "open",
      "added_utc": "2026-12-01T18:04Z",
+     "added_by": "cse_014eaiSaav2uWGhY6KsYcgRo"
+    },
+    {
+     "id": "L23",
+     "priority": 3,
+     "lever": "teacher: loss aversion and defaults, ho…",
+     "question": "LEARN. TEACHER (field not yet read: behavioural economics in public policy): read the UK Behavioural Insights Team's own EAST framework paper (Make it Easy, Attractive, Social, Timely; bi.team, free PDF). Apply its 'Easy' and 'Timely' sections to the two steps between a guide and the tour request (the assessment start and the checklist download): which friction or timing fault does it name that we have, and which honest fix fits without touching the form?",
+     "evidence": "S16 (Fogg) and S20 (Nielsen) examined motivation and usability; EAST adds timing and social norms from public-policy trials. Measured 4 Nov-1 Dec: 41 genuine visitors, 1 assessment start, 2 checklist opens (loopctl outcomes).",
+     "output": "The note in ops/strategy/; one fix as a review branch for the next live-page slot (BUILD WHAT YOU FIND if a clear fault), or 'nothing to apply' with why.",
+     "why": "Owner, 1 Dec 2026: 'use the power of psychology'. LEARN.md step 5: six L questions open.",
+     "status": "open",
+     "added_utc": "2026-12-01T18:05Z",
      "added_by": "cse_014eaiSaav2uWGhY6KsYcgRo"
     }
    ],
