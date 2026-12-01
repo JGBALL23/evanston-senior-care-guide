@@ -310,6 +310,24 @@
    "score": 8.0,
    "status": "ready",
    "found_utc": "2026-12-01T20:29Z"
+  },
+  {
+   "id": "ACQ-399",
+   "task": "Verify the sentences commit 65dc07b on claude/dementia-eval-memory-cafes changed in dementia-evaluation-parent-illinois (recommended additions)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:dementia-evaluation-parent-illinois:65dc07b",
+   "priority": 1,
+   "evidence": "commit 65dc07b on claude/dementia-eval-memory-cafes (ACQ-397)",
+   "expected_tour_acquisition_value": "quality gate before the change reaches families",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-01T20:38Z"
   }
  ],
  "completed": [
@@ -10973,6 +10991,31 @@
    },
    "done_utc": "2026-12-01T19:42Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-398",
+   "task": "Verify the sentences commit 4a73e11 on claude/dementia-eval-memory-cafes changed in dementia-evaluation-parent-illinois (Evanston memory cafes paragraph)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:dementia-evaluation-parent-illinois:4a73e11",
+   "priority": 1,
+   "evidence": "commit 4a73e11 on claude/dementia-eval-memory-cafes (ACQ-397)",
+   "expected_tour_acquisition_value": "quality gate before the change reaches families",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-01T20:33Z",
+   "result": "Independent reader (agent in this session, fresh context) checked commit 4a73e11 on PR #139: quotecheck 33/33 FOUND, 6 cited pages read; the three new quotations match the City page exactly (en dash included); every claim under the right cafe; links 200. Counts: Quotations checked 3, Claims scope-checked 8, Scope defects 0, Corrections required 0. Verdict publish-ready. Four recommended additions; 1, 2, 4 applied in 65dc07b (verify task ACQ-399), 3 declined as stale.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/dementia-evaluation-parent-illinois.md"
+   },
+   "done_utc": "2026-12-01T20:38Z",
+   "minutes": 6
   }
  ],
  "blocked": [],
@@ -10983,7 +11026,7 @@
   "picked": "x",
   "why": "x"
  },
- "last_verified_action": "ACQ-395 done 2026-12-01T19:42Z: Wrote ops/research/worker-effort-2026-12-01.md. Model line: claude-opus-5-5 (configured; serving model may differ by fallback). Effort line: the context carrie…",
+ "last_verified_action": "ACQ-398 done 2026-12-01T20:38Z: Independent reader (agent in this session, fresh context) checked commit 4a73e11 on PR #139: quotecheck 33/33 FOUND, 6 cited pages read; the three new quotatio…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -11811,9 +11854,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbtQWtXMAsU2MrdJCP",
-   "utc": "2026-12-01T20:30Z",
+   "utc": "2026-12-01T20:38Z",
    "since_utc": "2026-12-01T20:27Z",
-   "productive_min": 3
+   "productive_min": 9,
+   "deliverables": [
+    "verification:ops/reviews/live/dementia-evaluation-parent-illinois.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-01T15:43Z"
