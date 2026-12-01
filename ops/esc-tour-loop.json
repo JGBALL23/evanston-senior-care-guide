@@ -380,7 +380,7 @@
    "source": "supervisor",
    "key": "build:assisted-living-quote-check-printable",
    "priority": 2,
-   "not_before_utc": "2026-12-01T01:57Z",
+   "not_before_utc": "2026-12-01T06:45Z",
    "evidence": "Supervisor task strategy-lab:build-1dec (1 Dec 2026), item 4, from note S03; family demand on the same need: DEMAND.md Open topic on rate rises after a level-of-care reassessment (questions families asked in public, national caregiver Q&A forum, 2025-04-20, 2020-08-18, 2018-08-28). Blocked 1 Dec 01:35Z: Chicago 30 Nov already has its two new pages (drafts ff1259b 06:19Z, dcf1f5a 12:19Z; NEVER IDLE limit), and ilga.gov is unreadable from here (curl 000, WebFetch 503), as for ACQ-118.",
    "expected_tour_acquisition_value": "a free tool for families in the final two weeks before a move, the stage closest to a tour request",
    "impact": 3,
@@ -388,10 +388,12 @@
    "effort": 3,
    "executor": "worker (research and preparation only)",
    "done_when": "page committed on drafts under ROUTINE.md with all five checks and the quotation checker passing and a review:<slug> task finished by an independent reader; or, if ilga.gov stays unreadable, a waiting_on_data postponement naming it",
-   "status": "ready",
+   "status": "waiting_on_data",
    "found_utc": "2026-12-01T01:22Z",
    "note": "Chicago 30 Nov has its two new pages; ilga.gov unreadable 1 Dec 01:35Z (curl 000, WebFetch 503).",
-   "supervisor_answer": "The day's limit on new pages is 4 from 1 Dec 2026 01:58Z (rule NEVER IDLE in controller/addenda): build this now, with the readers and gates of any page."
+   "supervisor_answer": "The day's limit on new pages is 4 from 1 Dec 2026 01:58Z (rule NEVER IDLE in controller/addenda): build this now, with the readers and gates of any page.",
+   "last_error": "ilga.gov unreadable 2026-12-01T02:2xZ cse_014eaiSewpjkddgUCo3tu3hj: curl www.ilga.gov and ilga.gov (ilcs3/ilcs5 ActID=1314, JCAR 077 Part 295) exit 000; WebFetch fulltext.asp DocName=021000090K90 HTTP 503. Not routed around.",
+   "note_append": "2026-12-01 cse_014eaiSewpjkddgUCo3tu3hj: postponed with ACQ-118 (same sources, same blocker); rechecks together at 06:45Z. The sources (210 ILCS 9/90, 77 Ill. Adm. Code 295) are for the supervising session or operator to fetch (FOR THE OPERATOR line), not for Joseph."
   },
   {
    "id": "ACQ-336",
@@ -10153,12 +10155,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSewpjkddgUCo3tu3hj",
-   "utc": "2026-12-01T02:16Z",
+   "utc": "2026-12-01T02:17Z",
    "since_utc": "2026-12-01T02:12Z",
    "productive_min": 4,
    "deliverables": [
     "guide:drafts a703ba2"
-   ]
+   ],
+   "current": {
+    "what": "ACQ-334",
+    "since_utc": "2026-12-01T02:16Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-11-30T16:13Z"
