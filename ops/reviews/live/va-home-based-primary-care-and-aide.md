@@ -11,3 +11,20 @@ Commit 6d16571 (branch claude/outside-links-20261201). Read in /tmp/reader-va-ho
 Quotations checked: 13. Claims scope-checked: 3. Scope defects: 0. Corrections required: 0.
 Corrections verified
 Reader: agent in cse_014eaiSdo9a9aAZ9LgFyzQoY
+
+## Reader check 2026-12-01
+
+Commit 56ce0b5 (branch claude/va-respite-20261201), read in /tmp/reader4-va. Changed on this page: one body sentence replaced, the fine-print read date, the "Last reviewed" line and dateModified. quotecheck: 15 quotations, 15 found, 0 near match, 0 not found; 6 cited pages, 0 unreadable. I fetched source 6 myself: the old address 301-redirects to /family-and-caregiver-benefits/health-and-disability/comprehensive-assistance-for-family-caregivers/ (200, "Last updated: November 10, 2026").
+
+- Removed sentence "Neither involves an outside aide or clinician visiting the veteran." It is gone from build-guides.py and from _dist. This closes the note left by the earlier check.
+- New sentence: "For an eligible primary family caregiver, VA.gov also lists “At least 30 days of respite care per year”, which it describes as “a period of rest or a break from caregiving”; ask the VA caregiver support team how that respite would be arranged." Source, under "What benefits can eligible primary and secondary caregivers receive?", in the sub-list "Eligible primary family caregivers may also receive these benefits:": "At least 30 days of respite care per year. Respite is a period of rest or a break from caregiving." Both quotations are FOUND and copied character for character. The scope is the same: VA is the payer, the programme is PCAFC (the sentence before names it, and "also" ties to it), the person is the eligible primary family caregiver and not a secondary one, the period is per year, and neither side limits it to a state. The guide says nothing about where the respite is given, and neither does the source. Same scope.
+- Instruction inside that sentence, "ask the VA caregiver support team": the same source names the "caregiver support team at your nearest VA medical center" as the local contact, which can be found through the teams directory or the Caregiver Support Line. Same scope. Holds.
+- Changed fine print: "Every figure on this page was read from the source listed above on 1 December 2026." Today's quotecheck read all 6 cited pages and all 15 quotations are FOUND. I checked the figures against the pages as they read today: the five items under "Services at Home and in the Community" on the VA Long Term Care Services page, "30 days" on the PCAFC page, VA Form 10-10EC on the HBPC page, and the 2018 MISSION Act in VHA Notice 2024-01. All hold. True as stated.
+- Changed lines "Last reviewed 1 December 2026" and dateModified "2026-12-01". These match "reviewed": "2026-12-01" in build-guides.py, and "listed" stays at 2026-11-23. Consistent.
+- Links against main (a376f81): /guides/va-caregiver-support-program/ and /guides/va-veteran-directed-care-program/ exist. Holds.
+- Not opened by this commit, but note it for packaging: on this branch and on main, Sources entry 6 still has the old title, "How are the 2 VA caregiver support programs different?", and the old address, which redirects to the PCAFC page. Commit 6d16571 (claude/outside-links-20261201) fixes it. When the two branches merge, keep both changes.
+- Recommended addition (Improve, not a defect): readers who are caring for a veteran but are not in PCAFC can turn to the VA Long Term Care Services page, under "Services at Home and in the Community". It says "All enrolled Veterans are eligible for these services" if there is a clinical need and the service is available locally, and it lists "Respite Care". The scope is any enrolled veteran, not tied to PCAFC. The guide already names Respite Care in its first section. A clause after the new sentence could point there for families outside PCAFC.
+
+Quotations checked: 2. Claims scope-checked: 4. Scope defects: 0. Corrections required: 0.
+Corrections verified
+Reader: agent in cse_014eaiSdo9a9aAZ9LgFyzQoY
