@@ -10100,10 +10100,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-01T08:12Z",
+  "utc": "2026-12-01T09:00Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
   "picked": "none",
-  "why": "Worked: rechecked PRs and NEVER IDLE items; nothing new since 07:12Z. stopped: no-worthwhile-work; resume: 08:57Z planner and draft-review sweep"
+  "why": "Worked: publish plan +0, draft-review +0, demand-questions +0 (driving-review topic: no allowed source host); stopped: no-worthwhile-work; resume: 09:35Z demand planner"
  },
  "last_verified_action": "ACQ-364 done 2026-12-01T06:28Z: Ported pay-for-memory-care-illinois (packet publish-ready after corrections, Corrections verified, drafts 162cf86) into open batch #120 as 9336734 (description…",
  "last_stop": {
@@ -10184,7 +10184,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "Next: planner and draft-review sweep at 08:57Z, ACQ-348 and the 6 AM drafts page at 12:00Z, backlog discovery at 12:42Z. Waiting: package #123 merge (unlocks referrer follow-ups); ilga.gov tasks retry 2 Dec 06:17Z.",
+ "next_discovery": "Next: 09:35Z demand planner cooldown and 09:58Z search lane; 12:00Z ACQ-348 and the 6 AM drafts page; 12:42Z backlog discovery. Waiting on the #123 package merge for referrer follow-ups and live checks.",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -10867,15 +10867,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSfEZZBkScvYsHQUWfE",
-   "utc": "2026-12-01T09:00Z",
-   "since_utc": "2026-12-01T08:57Z",
-   "productive_min": 2
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-01T03:59Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSfEZZBkScvYsHQUWfE",
+    "start_utc": "2026-12-01T08:57Z",
+    "end_utc": "2026-12-01T09:00Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: publish plan +0, draft-review +0, demand-questions +0 (driving-review topic: no allowed source host); stopped: no-worthwhile-work; resume: 09:35Z demand planner",
+    "done": 0,
+    "changed": 3,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 30,
+    "next_due_utc": "2026-12-01T09:35Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.7,
+    "budget_used_hours_7d": 15.9,
+    "productive_min": 2,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Make GSC read 2026-11-25T20:35Z already recorded. plan publish +0 (all 28 packets on main, in batch #120 or the Evanston stack in #123; batch pages match drafts apart from deliberate desc ports; #120 and #123 open, clean). sweep draft-review +0 (no unreviewed drafts page). sweep demand-questions +0, recorded at 08:59Z, 34 min before its 09:33Z due time (my mistake: the session clock read earlier than I assumed): unsafe-driver family review topic fails, because the only sources are ilsos.gov and ilga.gov (not allowed hosts; ilga 503); watch. NEVER IDLE 1-5 as at 08:12Z: post texts ready to 10 Dec; referrer follow-ups wait on #123; live-page GSC candidates all changed within 28 days or too th…",
+    "resume_when": "09:35Z demand planner cooldown end; 09:58Z search lane; 12:00Z ACQ-348 and 6 AM drafts page; 12:42Z backlog discovery; a merge of #123; a new Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 29,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSaqT9GuQeGCPHzokZ2",
     "start_utc": "2026-12-01T08:12Z",
@@ -15553,104 +15601,15 @@
      ],
      "open_left": 15
     }
-   },
-   {
-    "run": "cse_014eaiSan3kSKEb4rtUHknYk",
-    "start_utc": "2026-11-26T17:32Z",
-    "end_utc": "2026-11-26T18:01Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: 6 live-guide accuracy audits (4 corrected, incl. a wrong payer on hospice and home health; Access Evanston income limit), all reader-verified in #89; stopped: no-worthwhile-work; resume: package cut 27 Nov 05:00Z or #91 merge",
-    "done": 18,
-    "changed": 24,
-    "tasks": "ACQ-150 done, ACQ-151 done, ACQ-152 done(reopened), ACQ-153 done, ACQ-154 done, ACQ-155 done, ACQ-156 done, ACQ-157 done, ACQ-158 done, ACQ-159 done, ACQ-160 done, ACQ-161 done, ACQ-162 done, ACQ-163 done(reopened), ACQ-164 waiting_on_data, ACQ-165 done, ACQ-166 done(reopened), ACQ-167 done, ACQ-168 done",
-    "next": "no",
-    "wake_minutes": 660,
-    "next_due_utc": "2026-11-27T01:30Z",
-    "plan_due": false,
-    "saturated": [
-     "search",
-     "conversion"
-    ],
-    "budget_used_hours_24h": 2.3,
-    "budget_used_hours_7d": 5.5,
-    "productive_min": 32,
-    "deliverables": [
-     "correction:#89 99cc346; ops/reviews/live/medicare-hospice-benefit-explained.md",
-     "correction:#89 e587023; ops/reviews/live/illinois-nursing-home-resident-rights.md",
-     "verification:ops/reviews/live/medicare-hospice-benefit-explained.md",
-     "verification:ops/reviews/live/illinois-nursing-home-resident-rights.md",
-     "correction:#89 aebfca9",
-     "verification:ops/reviews/live/medicare-hospice-benefit-explained.md",
-     "audit:ops/reviews/live/illinois-senior-health-insurance-program.md",
-     "correction:#89 e9d405f; ops/reviews/live/illinois-family-caregiver-support-program.md",
-     "verification:ops/reviews/live/illinois-family-caregiver-support-program.md",
-     "correction:#89 8b2b0cd; ops/reviews/live/independent-living-evanston.md",
-     "audit:ops/reviews/live/levels-of-senior-care-explained.md",
-     "verification:ops/reviews/live/independent-living-evanston.md",
-     "correction:#89 7cfef07; ops/reviews/live/medicare-home-health-care.md",
-     "verification:ops/reviews/live/medicare-home-health-care.md",
-     "correction:#89 7a71f92",
-     "verification:ops/reviews/live/medicare-home-health-care.md",
-     "correction:#89 9d57bf0",
-     "verification:ops/reviews/live/medicare-home-health-care.md"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "monitor (site OK, 6 genuine visitors, 0 tour requests, 0 replies, no merges); plan build +0 (no new Search Console read, DEMAND Open only ACQ-118 blocked on ilga.gov), plan publish +0 (all 10 drafts in batch #90); sweeps live-accuracy +2, publish-ready +0, draft-review +0, asset-gaps +0 (money-runs-out need already covered, notice rule on unreachable ilga.gov); explore quality +2, quality +2, search +0 (VA caregiver title: search lane waiting on Joseph), needs +0 (respite short stay: no family-question evidence, covered); payer-error sweep across main/drafts/batch +1 (home health); check-illinois-inspection-records left: its 9 ilga.gov sources unreachable (curl and WebFetch 503); search and…",
-    "resume_when": "daily package cut 27 Nov 05:00Z (adds #89 through 9d57bf0), ACQ-118 recheck 27 Nov 01:30Z, or Joseph merging package #91",
-    "sweep_due_left": [],
-    "sessions_24h": 6,
-    "handoff": null,
-    "make_ops": {
-     "day_from_utc": "2026-11-26T05:00Z",
-     "used_estimate": 10,
-     "per_day": 13,
-     "chain_held": false,
-     "why": "Make's operations for this day are used (about 10 of 13, counting this report); the next session opens the next day at 2026-11-27T05:00Z UTC"
-    },
-    "package": {
-     "due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 4,
-     "avenue_classes": [
-      "needs",
-      "quality",
-      "search"
-     ],
-     "tasks_added": 4,
-     "concluded": {
-      "utc": "2026-11-26T18:01Z",
-      "run": "cse_014eaiSan3kSKEb4rtUHknYk",
-      "explorations": 4,
-      "avenue_classes": [
-       "needs",
-       "quality",
-       "search"
-      ],
-      "tasks_added": 4,
-      "skipped": null,
-      "rest_hours": 12
-     }
-    }
    }
   ],
   "next": {
-   "written_utc": "2026-12-01T08:12Z",
+   "written_utc": "2026-12-01T09:00Z",
    "eligible_now": 0,
    "next_due": [
     {
-     "utc": "2026-12-01T08:57Z",
+     "utc": "2026-12-01T09:35Z",
      "what": "planner cooldown ends"
-    },
-    {
-     "utc": "2026-12-01T08:57Z",
-     "what": "sweep angle draft-review"
-    },
-    {
-     "utc": "2026-12-01T09:33Z",
-     "what": "sweep angle demand-questions"
     },
     {
      "utc": "2026-12-01T12:00Z",
@@ -15663,6 +15622,14 @@
     {
      "utc": "2026-12-01T15:00Z",
      "what": "project step"
+    },
+    {
+     "utc": "2026-12-01T15:59Z",
+     "what": "monitor"
+    },
+    {
+     "utc": "2026-12-01T17:13Z",
+     "what": "sweep angle publish-ready"
     }
    ]
   },
