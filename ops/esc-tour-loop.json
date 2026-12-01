@@ -327,6 +327,21 @@
    "last_error": "2026-12-01T02:41Z cse_014eaiSbicAg83RR2t6AVdhd: WebFetch HTTP 503 on every ilga.gov address tried, including the four the supervising session's route note lists as loading at 02:33-02:40Z: https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=1224&ChapterID=21, https://lrb.ilga.gov/legislation/ilcs/documents/021000400K2.htm, https://lrb.ilga.gov/legislation/ilcs/documents/021000090K90.htm, https://ilga.gov/ftp/JCAR/AdminCode/077/077003960000500R.html, https://www.ilga.gov/commission/jcar/admincode/077/077002950B20300R.html. Not routed around (no third-party copies). Possibly intermittent; rechecks at 06:45Z.",
    "note_append": "2026-12-01 cse_014eaiSbicAg83RR2t6AVdhd: duplicate check for when it is worked: the live guide illinois-assisted-living-involuntary-move-out (on main) already answers can an assisted living make a parent leave and what notice is due, from the IDPH ITR form; this task should be an Improve of that live page (2026 law change), not a new guide.",
    "note": "2026-12-01T06:17Z cse_014eaiSbL37PCNmHXHrQzW92: recheck: ilga.gov still unreadable from the worker session (WebFetch HTTP 503 on lrb.ilga.gov/legislation/ilcs/documents/021000090K90.htm and on ilga.gov/ftp/JCAR/AdminCode/077/077002950B20300R.html, the routes in ops/research/ilga-reading-route-2026-12-01.md). Not routed around; postponed 24 h."
+  },
+  {
+   "id": "ACQ-366",
+   "key": "ilga-certificate-chain",
+   "task": "Make ilga.gov readable from worker sessions without weakening TLS. Its servers leave out their intermediate certificate (header of check-citations.sh on main, 4 Nov 2026), so curl stops with exit 60 and WebFetch from a worker session returns 503. Try the fix that header names: supply the missing intermediate. (1) Read ~/.ccr/README.md on TLS failures behind the session's proxy. (2) Read the server's own certificate and the 'CA Issuers' address inside it, and fetch that issuer certificate from the certificate authority's address. (3) Prove with openssl verify that server certificate, that intermediate and a root already in the system trust store form a valid chain. Only then (4) fetch pages with curl, giving it the system roots plus that verified intermediate. Never -k, never --insecure, never an empty or replaced trust store. If the proxy does its own validation and refuses the host, no client-side fix exists: say so in one line. Write the result either way into ops/research/ilga-reading-route-2026-12-01.md. If it works: read what ACQ-118, ACQ-238, ACQ-243, ACQ-349 and ACQ-350 need, set them ready, and prepare (never merge) a review pull request against main that teaches check-citations.sh the same verified chain (item U11); that pull request changes a check and waits for Joseph's word.",
+   "evidence": "Supervising session, 1 Dec 2026 09:45Z, curl from its own cloud shell: lrb.ilga.gov and my.ilga.gov both 'SSL certificate problem: unable to get local issuer certificate' (verify result 20); beta.ilga.gov: CONNECT tunnel failed, response 502. Worker records, 1 Dec 06:17Z: WebFetch HTTP 503 on the lrb.ilga.gov and ilga.gov/ftp/JCAR routes, curl exit 60. Five tasks wait on this host: ACQ-118, ACQ-238, ACQ-243, ACQ-349, ACQ-350 (and ACQ-348 after them).",
+   "expected_tour_acquisition_value": "unblocks five waiting tasks (one new guide, one guide waiting since 1 Nov, two accuracy audits of live pages, one update for the 2026 law change) and the statute lines of the quote checklist",
+   "done_when": "Either 210 ILCS 9/90 is fetched with full certificate validation, its source line is in the note and the five tasks are ready; or one line in the note names the step that failed and its exact error.",
+   "workstream": "technical",
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "source": "supervisor",
+   "lane": "technical",
+   "status": "ready",
+   "found_utc": "2026-12-01T09:51Z"
   }
  ],
  "completed": [

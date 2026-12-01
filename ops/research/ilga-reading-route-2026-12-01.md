@@ -2,6 +2,10 @@
 
 Written by the supervising session on 1 Dec 2026, after ACQ-334, ACQ-118, ACQ-243 and ACQ-238 were postponed because "ilga.gov is unreadable (curl 000, WebFetch 503)". It is readable. The addresses matter.
 
+## CORRECTION, 1 Dec 2026 09:50Z: the WebFetch route works only from the supervising session
+
+WebFetch from a worker session returns HTTP 503 on every address below (worker records, 1 Dec 06:17Z), and curl stops on the missing intermediate certificate (exit 60). The supervising session's WebFetch is run somewhere else, which is why the pages loaded for it. Its own shell gets the same curl error as the worker: verify result 20 on lrb.ilga.gov and my.ilga.gov, 1 Dec 09:45Z. So steps 2 and 4 of "The route" below do not work from a worker session yet. Task ACQ-366 tries the fix the header of check-citations.sh names: supplying the missing intermediate certificate, verified against the system trust store, never with certificate checking off. Everything else on this page stands: what was read, the out-of-date /ftp/ILCS copy, the law change of 1 January 2026, the rule that pages citing ilga.gov stay off drafts, and the browser check before merging.
+
 ## Tested with WebFetch from the supervising session, 1 Dec 2026, 02:33 to 02:40Z
 
 | Page | Address | Result |
