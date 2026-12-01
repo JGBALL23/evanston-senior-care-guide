@@ -228,15 +228,15 @@ SRC = {
     # Sections 85 and 90 are unamended since 2005.
     "ilcs_al_15": ('Assisted Living and Shared Housing Act, 210 ILCS 9/15 \u2014 '
                    'assessment and service plan',
-                   'https://www.ilga.gov/legislation/ilcs/documents/021000090K15.htm'),
+                   'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000090K15.htm'),
     "pa_104_0589": ('Public Act 104-0589 \u2014 amends 210 ILCS 9/15',
                     'https://ilga.gov/Legislation/PublicActs/View/104-0589'),
     "ilcs_al_85": ('Assisted Living and Shared Housing Act, 210 ILCS 9/85 \u2014 '
                    'contract requirements',
-                   'https://www.ilga.gov/legislation/ilcs/documents/021000090K85.htm'),
+                   'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000090K85.htm'),
     "ilcs_al_90": ('Assisted Living and Shared Housing Act, 210 ILCS 9/90 \u2014 '
                    'contents of the contract',
-                   'https://www.ilga.gov/legislation/ilcs/documents/021000090K90.htm'),
+                   'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000090K90.htm'),
     # 2026-11-05: this site is the Illinois Hospital Report Card. It covers
     # hospitals and surgery centres only, not nursing homes or assisted living.
     # The inspection guide no longer cites it (Experiment 2).
@@ -257,25 +257,25 @@ SRC = {
                           'nursing-homes/violator-quarterly-reports.html'),
     "ilcs_nh_3_210": ('Nursing Home Care Act, 210 ILCS 45/3-210 — records a facility '
                       'keeps for public inspection',
-                      'https://ilga.gov/legislation/ilcs/documents/021000450K3-210.htm'),
+                      'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K3-210.htm'),
     "ilcs_nh_aa": ('Nursing Home Care Act, 210 ILCS 45/1-128.5 — Type “AA” '
                    'violation',
                    'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K1-128.5.htm'),
     "ilcs_nh_a": ('Nursing Home Care Act, 210 ILCS 45/1-129 — Type “A” violation',
-                  'https://ilga.gov/legislation/ilcs/documents/021000450K1-129.htm'),
+                  'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K1-129.htm'),
     "ilcs_nh_b": ('Nursing Home Care Act, 210 ILCS 45/1-130 — Type “B” violation',
-                  'https://ilga.gov/legislation/ilcs/documents/021000450K1-130.htm'),
+                  'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K1-130.htm'),
     "ilcs_nh_c": ('Nursing Home Care Act, 210 ILCS 45/1-132 — Type “C” violation',
-                  'https://ilga.gov/legislation/ilcs/documents/021000450K1-132.htm'),
+                  'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K1-132.htm'),
     # 9/10 excludes nursing homes from "assisted living establishment" but lets
     # a nursing home convert distinct parts, and a life care facility convert
     # sections, to assisted living: one campus, more than one licence.
     "ilcs_al_10": ('Assisted Living and Shared Housing Act, 210 ILCS 9/10 — '
                    'definitions',
-                   'https://ilga.gov/legislation/ilcs/documents/021000090K10.htm'),
+                   'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000090K10.htm'),
     "ilcs_al_110": ('Assisted Living and Shared Housing Act, 210 ILCS 9/110 — powers '
                     'and duties of the Department',
-                    'https://www.ilga.gov/legislation/ilcs/documents/021000090K110.htm'),
+                    'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000090K110.htm'),
     "iac_al_1020": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.1020 — '
                     'information to be made available to the resident',
                     'https://ilga.gov/ftp/JCAR/AdminCode/077/077002950A10200R.html'),
@@ -283,7 +283,7 @@ SRC = {
     # shared housing, life care facilities and supportive living.
     "ilcs_alz_15": ('Alzheimer’s Disease and Related Dementias Special Care '
                     'Disclosure Act, 210 ILCS 4/15 — disclosure requirements',
-                    'https://ilga.gov/legislation/ilcs/documents/021000040K15.htm'),
+                    'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000040K15.htm'),
     "idoa_ccp": ('Illinois Department on Aging — Community Care Program',
                  'https://ilaging.illinois.gov/programs/ccp.html'),
     "hfs_elderly": ('Illinois HFS — Persons who are Elderly waiver',
