@@ -11438,6 +11438,14 @@
     "status": "watch",
     "note": "2026-12-01T17:27Z (frontier F28, CDC Clear Communication Index items 2 and 10: the main message section must be fully visible without scrolling): measured on the live site 1 Dec with Playwright. iPhone 13 (664 px): the 'Written by ...' byline (134 px, from 278 px) puts the short answer at 492-1051 px on the Medicare guide, 492-962 px on the VA caregiver and estate recovery guides: about four lines visible. iPhone SE (568 px): the answer starts at 519-553 px, almost entirely below the fold. The byline went live today (8c020a0, package #123), so the 28-day rule forbids a second change before 29 Dec; measure meanwhile (guide landings to assessment and tour-form steps). The fix that keeps every word: move the byline below the short answer. For the package cut: may be offered as one lettered decision, since Joseph merged the byline today.",
     "checked_utc": "2026-12-01T17:27Z"
+   },
+   {
+    "id": "L17a",
+    "lane": "conversion",
+    "class": "a way for readers to report an error on a guide (Trust Project indicator 'Actionable Feedback')",
+    "status": "owner",
+    "note": "2026-12-01T18:05Z (frontier L17): the Trust Project's eight indicators (thetrustproject.org, read 1 Dec). Our guides show seven in some form (sourcing page = best practices and methods; byline = expertise; 'educational, not medical, legal or financial advice' = label; Sources section = references; Evanston focus = locally sourced); the eighth, a way to tell us something is wrong, is absent: no correction or contact line on any guide page (main _dist read 1 Dec). The only published address is the privacy notice's. Adding a line that sends readers to an address is a choice about Joseph's address and inbox, so for the next package cut: one lettered decision, 'May each guide end with: Spot an error or an out-of-date figure? Write to <the guide's address>, and we will check it against the source? (yes = one review PR on the guide template; no form, nothing collected on the site)'. ops/strategy/L17-trust-indicators.md",
+    "checked_utc": "2026-12-01T18:05Z"
    }
   ],
   "channel_yield": [
@@ -11741,7 +11749,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaav2uWGhY6KsYcgRo",
-   "utc": "2026-12-01T18:03Z",
+   "utc": "2026-12-01T18:04Z",
    "since_utc": "2026-12-01T17:44Z",
    "productive_min": 8,
    "deliverables": [
@@ -17205,6 +17213,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-01T18:04Z",
+     "run": "cse_014eaiSaav2uWGhY6KsYcgRo",
+     "key": "frontier-l17",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 1 Dec 2026: The Trust Project 'Trust Indicators' (eight). Against main _dist (a guide and /sourcing/): best practices and methods (/sourcing/), expertise (byline), labels (educational, not advice), references (Sources), locally sourced present; diverse voices not applicable; actionable feedback absent (no correct…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-01T18:03Z",
      "run": "cse_014eaiSaav2uWGhY6KsYcgRo",
      "key": "frontier-l16",
@@ -20055,9 +20074,14 @@
      "evidence": "S08 (1 Dec) found authority missing on guide pages before the byline was added (ACQ-335, live in the 1 Dec package); S17 found the /sourcing/ page and publishingPrinciples. No note has measured the pages against a published journalism trust standard.",
      "output": "The note in ops/strategy/; one missing indicator added as a review branch for the next live-page slot, or 'nothing to apply' with why.",
      "why": "Owner, 1 Dec 2026: 'use the power of psychology, philosophy, and etc.' LEARN.md step 5: six L questions open.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-01T17:56Z",
-     "added_by": "cse_014eaiSaav2uWGhY6KsYcgRo"
+     "added_by": "cse_014eaiSaav2uWGhY6KsYcgRo",
+     "verdict": "watch",
+     "explored_utc": "2026-12-01T18:04Z",
+     "run": "cse_014eaiSaav2uWGhY6KsYcgRo",
+     "added": 0,
+     "result": "Read 1 Dec 2026: The Trust Project 'Trust Indicators' (eight). Against main _dist (a guide and /sourcing/): best practices and methods (/sourcing/), expertise (byline), labels (educational, not advice), references (Sources), locally sourced present; diverse voices not applicable; actionable feedback absent (no correction or contact line on any guide; only the privacy notice's address is published). Candidate 1: a 'Spot an error? Write to ...' line on every guide. Held: publishing an address for corrections is Joseph's choice of address and inbox; map item L17a (status owner) carries one lette…"
     },
     {
      "id": "L18",
@@ -20093,6 +20117,18 @@
      "why": "Owner, 1 Dec 2026: 'look at any other company's and find out how they do it'. LEARN.md step 5: six L questions open.",
      "status": "open",
      "added_utc": "2026-12-01T18:03Z",
+     "added_by": "cse_014eaiSaav2uWGhY6KsYcgRo"
+    },
+    {
+     "id": "L21",
+     "priority": 3,
+     "lever": "teacher: questions people ask aloud",
+     "question": "LEARN. TEACHER (field not yet read: how people search by voice and by question): read Google's own 'People also ask' and featured-snippet documentation on developers.google.com (how Google picks a passage to answer a question). Do the short answers of our three guides with the most impressions sit in the form Google says it can lift (a direct answer in the first sentence under a heading that states the question)? Which one does not?",
+     "evidence": "L05/L06 (1 Dec): content and printed titles comply; position is the limit. A featured passage can show a page from deeper positions only if the passage is the clearest answer; not yet checked against Google's own guidance.",
+     "output": "The note in ops/strategy/; one short answer restructured as a review branch for the next live-page slot, or 'nothing to apply' with why.",
+     "why": "Owner, 1 Dec 2026: 'be creative and look around'. LEARN.md step 5: six L questions open.",
+     "status": "open",
+     "added_utc": "2026-12-01T18:04Z",
      "added_by": "cse_014eaiSaav2uWGhY6KsYcgRo"
     }
    ],
