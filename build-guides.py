@@ -6583,7 +6583,7 @@ GUIDES = [
                 "Social Security Administration to manage the monthly benefits "
                 "of certain beneficiaries.&rdquo; That is the same role the "
                 "Illinois Department on Aging's own resident-rights brochure "
-                "warns a care facility may not take on &ldquo;without your "
+                "warns a long-term care facility may not take on &ldquo;without your "
                 "permission&rdquo; &mdash; this programme is one way to have that role filled by a trained volunteer from a Program Site the department monitors.</p>",
             ]),
             ("What this guide could not verify, and will not guess at", [
