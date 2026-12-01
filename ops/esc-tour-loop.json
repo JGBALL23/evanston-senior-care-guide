@@ -10009,9 +10009,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScovS4XD9jwFboYvDL",
-   "utc": "2026-12-01T00:32Z",
+   "utc": "2026-12-01T00:34Z",
    "since_utc": "2026-12-01T00:11Z",
-   "productive_min": 26,
+   "productive_min": 27,
    "deliverables": [
     "data:strategy/reviews/log 2026-11"
    ]
@@ -15264,6 +15264,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-01T00:34Z",
+     "run": "cse_014eaiScovS4XD9jwFboYvDL",
+     "key": "frontier-s20",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 1 Dec 2026: nngroup.com ten usability heuristics; the live path on an emulated iPhone 13 with beacons blocked (first question screen, empty-form submit message, result sections on the no-significant-needs branch); main 71be59e app.js renderQuestion and the click handler (progress bar, Question N of 6, Previous qu…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-01T00:32Z",
      "run": "cse_014eaiScovS4XD9jwFboYvDL",
      "key": "frontier-s19",
@@ -16972,9 +16983,14 @@
      "evidence": "nngroup.com's own page on the ten heuristics, read by you today. The live tour path on an emulated phone with beacons blocked. S03, S07 and S16 notes in ops/strategy so the answer does not repeat them.",
      "output": "A note ops/strategy/S20-<slug>.md built as ops/strategy/README.md says, with ONE test, metric and kill date; fixes go as review pull requests within the day's live-page limit, conversion changes only after 30 genuine visitors at the step. Verdict act, watch or drop.",
      "why": "S03 (1 Dec 2026): the assessment result page is about 20 phone screens long and the form starts about 3 screens below the first result block. Source list in ops/strategy/README.md.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-01T00:32Z",
-     "added_by": "cse_014eaiScovS4XD9jwFboYvDL"
+     "added_by": "cse_014eaiScovS4XD9jwFboYvDL",
+     "verdict": "watch",
+     "explored_utc": "2026-12-01T00:34Z",
+     "run": "cse_014eaiScovS4XD9jwFboYvDL",
+     "added": 0,
+     "result": "Read 1 Dec 2026: nngroup.com ten usability heuristics; the live path on an emulated iPhone 13 with beacons blocked (first question screen, empty-form submit message, result sections on the no-significant-needs branch); main 71be59e app.js renderQuestion and the click handler (progress bar, Question N of 6, Previous question). Passes 8 of 10 (status, language, control, error prevention, recognition, shortcuts, error messages, help). Weak: consistency (the assessment has five names across header, home and guides) and minimalism (result about 20 screens, form about 3 screens below the first bloc…"
     },
     {
      "id": "S21",
