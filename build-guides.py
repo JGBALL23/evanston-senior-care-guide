@@ -698,6 +698,8 @@ SRC = {
                        'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K90.html'),
     "ilcs_al_10_cur": ('Assisted Living and Shared Housing Act, 210 ILCS 9/10 \u2014 definitions (current text, ILGA file repository)',
                        'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K10.html'),
+    "iac_al_4000": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.4000 \u2014 physician\u2019s assessment',
+                    'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950D40000R.html'),
     "iac_al_2030": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.2030 \u2014 establishment contracts',
                     'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20300R.html'),
 }
@@ -11062,8 +11064,9 @@ GUIDES = [
         "intent": "assisted living raised monthly charge after level of care reassessment Illinois notice",
         "answer": ("<strong>Illinois requires the contract to promise at least 30 "
                    "days&rsquo; written notice before any fee or charge changes, with "
-                   "one exception: a higher charge because your parent&rsquo;s service "
-                   "needs changed, as documented in the service plan.</strong> Care "
+                   "one exception: the community does not have to give that notice of "
+                   "an increase to a resident whose service needs change, as "
+                   "documented in the resident&rsquo;s service plan.</strong> Care "
                    "needs are set by a comprehensive assessment by a physician, "
                    "physician assistant or advanced practice registered nurse, done "
                    "before admission, at least once a year, and again when a "
@@ -11071,7 +11074,7 @@ GUIDES = [
                    "The service plan built from it is agreed between the community, "
                    "your parent and their representative, and you can ask for a copy "
                    "of the latest assessment and service plan."),
-        "sources": srcs("ilcs_al_10_cur", "ilcs_al_15_cur", "ilcs_al_90_cur", "iac_al_2030",
+        "sources": srcs("ilcs_al_10_cur", "ilcs_al_15_cur", "ilcs_al_90_cur", "iac_al_2030", "iac_al_4000",
                         "idph_al_div"),
         "body": [
             ("Who these rules cover", [
@@ -11080,7 +11083,9 @@ GUIDES = [
                 "under the Assisted Living and Shared Housing Act, and about the "
                 "contract each resident signs with one. The Act&rsquo;s definition "
                 "leaves out nursing homes licensed under the Nursing Home Care Act and "
-                "Supportive Living facilities, which work under other rules.</p>"
+                "Supportive Living facilities, which work under other rules. In a "
+                "Life Plan or continuing care community, the Act covers only the part "
+                "licensed as assisted living under it.</p>"
             ]),
             ("How the care level is set", [
                 "<p>Under the Act, a comprehensive assessment of your parent&rsquo;s "
@@ -11101,6 +11106,11 @@ GUIDES = [
                 "representative can ask for a copy of the most recent assessment, "
                 "any supplemental assessment the community made, and the service "
                 "plan.</p>",
+                "<p>IDPH&rsquo;s rule adds two points. A community may use its own "
+                "tools to evaluate residents, but its own evaluation does not replace "
+                "the required assessment. And it is the responsibility of the "
+                "resident or their representative to have the assessments and "
+                "reassessments completed.</p>",
                 "<p>The law does not set the price of a care level. What each level "
                 "or added service costs is in the contract&rsquo;s fee schedules, "
                 "below.</p>"
@@ -11116,9 +11126,14 @@ GUIDES = [
                 "service plan. So a higher charge that follows a reassessment can "
                 "start sooner, but only where the change in needs is written into "
                 "the service plan.</p>",
-                "<p>A general rise in the base rate, or a new or higher fee that is "
-                "not tied to a documented change in your parent&rsquo;s needs, falls "
-                "under the 30-day rule.</p>"
+                "<p>If your parent&rsquo;s service needs have not changed, as "
+                "documented in the service plan, every increase, including a general "
+                "rise in the base rate, needs 30 days&rsquo; written notice. The rule "
+                "does not say whether a general rise or an unrelated new fee that "
+                "arrives at the same time as a documented change in needs is also "
+                "exempt. Ask the community in writing which part of the new charge "
+                "comes from the change in the service plan, and when it gave written "
+                "notice of the rest.</p>"
             ]),
             ("What the contract has to show", [
                 "<p>Illinois law lists what every assisted living contract must "
@@ -11143,9 +11158,9 @@ GUIDES = [
                 "recent assessment and the updated service plan, and the fee schedule "
                 "in your parent&rsquo;s contract.</li>"
                 "<li><strong>Check the reason.</strong> Does the updated service plan "
-                "record a change in your parent&rsquo;s service needs that matches "
-                "the new charge? If the increase is not tied to a documented change "
-                "in needs, ask when you received 30 days&rsquo; written notice.</li>"
+                "record a change in your parent&rsquo;s service needs? Ask in writing "
+                "which part of the new charge comes from that change, and when you "
+                "were given 30 days&rsquo; written notice of the rest.</li>"
                 "<li><strong>Check the price.</strong> Is the new charge the amount "
                 "the fee schedule gives for the new level or service?</li>"
                 "<li><strong>Ask about the plan.</strong> The service plan is meant "
@@ -11153,7 +11168,10 @@ GUIDES = [
                 "disagree with what it says your parent needs, say so in writing and "
                 "ask for it to be reviewed.</li>"
                 "<li><strong>Use the complaint route.</strong> Start with the "
-                "community&rsquo;s own complaint process named in the contract. "
+                "community&rsquo;s own complaint process named in the contract. IDPH&rsquo;s "
+                "rule says the contract must also give notice of the Department on "
+                "Aging&rsquo;s Senior Helpline and the Long-Term Care Ombudsman Program "
+                "for help with complaints. "
                 '<a href="/guides/illinois-care-facility-complaint/">How to file a '
                 "complaint about an Illinois care facility</a> explains the state "
                 "routes if that does not settle it.</li></ol>"
