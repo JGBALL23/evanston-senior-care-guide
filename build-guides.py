@@ -237,6 +237,18 @@ SRC = {
     "ilcs_al_90": ('Assisted Living and Shared Housing Act, 210 ILCS 9/90 \u2014 '
                    'contents of the contract',
                    'https://www.ilga.gov/legislation/ilcs/documents/021000090K90.htm'),
+    # 2026-12-01 (ESCG worker ACQ-348): Section 90 as amended by P.A. 104-191
+    # (eff. 1-1-26) and the IDPH contract rule, both read with curl from
+    # ILGA's public file repository (ftp.ilga.gov, "synchronized nightly from
+    # ILGA production systems"), full certificate validation, 1 December 2026.
+    # Cited by the quote checklist only; the cost guide keeps ilcs_al_90.
+    "ilcs_al_90_current": ('Assisted Living and Shared Housing Act, 210 ILCS 9/90 \u2014 '
+                           'contents of the contract (as amended by P.A. 104-191, '
+                           'effective 1 January 2026)',
+                           'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K90.html'),
+    "iac_295_2030": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.2030 \u2014 '
+                     'Establishment Contracts (assisted living and shared housing)',
+                     'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20300R.html'),
     # 2026-11-05: this site is the Illinois Hospital Report Card. It covers
     # hospitals and surgery centres only, not nursing homes or assisted living.
     # The inspection guide no longer cites it (Experiment 2).
@@ -10732,7 +10744,8 @@ GUIDES = [
                    "will talk to families who are still deciding."),
         "sources": srcs("idoa_resident_rights_brochure", "idoa_ltc_rights_page",
                         "idoa_state_federal_book", "idph_al_div", "idph_al_itr_form",
-                        "idoa_ombudsman", "medicare_ltc_cov"),
+                        "idoa_ombudsman", "medicare_ltc_cov",
+                        "ilcs_al_90_current", "iac_295_2030"),
         "body": [
             ("What the state says the contract must show", [
                 "<p>Families usually get a price in pieces: a monthly figure on a "
@@ -10761,6 +10774,23 @@ GUIDES = [
                 "surveying them, and its Assisted Living page links to the full "
                 "Assisted Living and Shared Housing Act and to Part 295 of the "
                 "Illinois Administrative Code.</p>",
+                "<p>The Act lists what the contract itself must contain. Section 90 "
+                "of the Assisted Living and Shared Housing Act, as it reads since 1 "
+                "January 2026, requires &ldquo;the base rate to be paid by the "
+                "resident and a description of the services to be provided as part "
+                "of this rate&rdquo;, &ldquo;a description of any additional services "
+                "to be provided for an additional fee&rdquo;, &ldquo;the fee schedules "
+                "outlining the cost of any additional services&rdquo;, &ldquo;a "
+                "description of the process through which the contract may be "
+                "modified, amended, or terminated&rdquo;, and a statement on "
+                "&ldquo;whether the establishment charges a community fee and, if so, "
+                "the amount of the fee and whether it is refundable&rdquo;. The "
+                "Department of Public Health&rsquo;s rule on these contracts, Section "
+                "295.2030 of Part 295, adds &ldquo;The amount and purpose of any fee, "
+                "charge, and deposit&rdquo; and &ldquo;The establishment&rsquo;s policy "
+                "for refunding fees, charges, or deposits&rdquo;. These are the rules "
+                "for assisted living and shared housing establishments licensed under "
+                "that Act.</p>",
             ]),
             ("The checklist: is everything in writing?", [
                 "<p>Print this page and take it to the last conversation before a "
@@ -10778,7 +10808,12 @@ GUIDES = [
                 "cost extra? Is anything else your parent will use charged on top? "
                 "Each one should appear with its price.</li>"
                 "<li><strong>One-time charges.</strong> Is there a move-in or "
-                "community fee, and is any part of it refundable?</li>"
+                "community fee, and is any part of it refundable? If it is, Section "
+                "90 says the contract must describe the conditions for a refund and how the "
+                "refund is worked out.</li>"
+                "<li><strong>Deposits and days away.</strong> What deposits are "
+                "there and what are they for? Is there a charge for days your parent "
+                "is away from the community? What is the refund policy?</li>"
                 "<li><strong>A second person.</strong> If two people share the "
                 "apartment, what does the second person pay?</li>"
                 "<li><strong>The written care plan.</strong> When will it be written, "
@@ -10806,12 +10841,21 @@ GUIDES = [
                 "<li>What happens if your parent&rsquo;s needs grow beyond what this "
                 "community can provide?</li>"
                 "</ul>",
-                "<p>This page does not state a notice period for rate increases. "
-                "The rules are in the Assisted Living and Shared Housing Act and Part "
-                "295, which IDPH&rsquo;s Assisted Living page links to, and this "
-                "guide could not open those texts on the state legislature&rsquo;s "
-                "site on the day it was written. The Long-Term Care Ombudsman "
-                "Program, below, can tell you what applies.</p>",
+                "<p>Illinois sets a floor for the first question. Section 295.2030 says "
+                "the contract must include &ldquo;The establishment&rsquo;s "
+                "responsibility to provide at least 30 days written notice before "
+                "the effective date of any change in a fee or charge.&rdquo; It makes "
+                "one exception: &ldquo;A licensee is not required to provide 30 days "
+                "written notice of increase to a resident whose service needs change, "
+                "as documented in the resident&rsquo;s service plan&rdquo;. So the "
+                "30-day written notice does not cover a higher charge that follows a "
+                "documented change in your parent&rsquo;s needs; ask how and when the "
+                "community tells families about that kind of increase, and ask for "
+                "the answer in writing. The same section says: &ldquo;Any "
+                "modifications to the contract shall be made in writing and signed "
+                "by both parties.&rdquo; The Long-Term Care Ombudsman Program, below, "
+                "can explain how these rules apply to the contract in front of "
+                "you.</p>",
                 "<p>On the last question, the state&rsquo;s own form is clear that a "
                 "move-out is a formal process. IDPH&rsquo;s Assisted Living and "
                 "Shared Housing Involuntary Termination of Residency form says: "
