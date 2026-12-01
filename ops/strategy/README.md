@@ -90,3 +90,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F23 How hospice and home-care agencies take a first call (1 Dec 2026): watch. JourneyCare states the next step ('in writing or schedule a call'); folded into L02a. ops/strategy/F23-first-call-hospice-home-care.md
 - F24 Hospitality, replies with no dead ends (1 Dec 2026): act. Three no-dead-end replies added to ops/proposals/first-reply-to-tour-request.md. ops/strategy/F24-hospitality-no-dead-ends.md
 - F25 How an Evanston apartment building gets a tour booked (1 Dec 2026): drop. Carry-overs already in L03a or not the guide's to offer. ops/strategy/F25-apartment-tour-paths.md
+- F26 What family caregivers say they need (1 Dec 2026): act. Top need is their own stress, top support respite; no waiting post spoke to either; P-EVSK-1209 for the 9 Dec slot. ops/strategy/F26-what-caregivers-need.md
