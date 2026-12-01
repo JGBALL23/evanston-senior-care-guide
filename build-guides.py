@@ -688,6 +688,32 @@ SRC = {
                                 'Older Adults (booklet, Rev. 07/26)',
                                 'https://ilaging.illinois.gov/content/dam/soi/en/web/aging/resources/'
                                 'newsandpublications/publications/documents/state-federal_book.pdf'),
+    # Life Plan contracts guide, 1 Dec 2026 (ESCG worker ACQ-243, rebuilt from
+    # PR #10). Read from ILGA's public file repository (ftp.ilga.gov), which
+    # ILGA names for automated access and which carries the current text:
+    # Section 5.1 shows "(Source: P.A. 103-812, eff. 1-1-25.)" and Section
+    # 396.50 shows "(Source: Amended at 50 Ill. Reg. 13936, effective
+    # September 3, 2026)".
+    "lcfa_2": ('Illinois General Assembly \u2014 Life Care Facilities Act, 210 ILCS 40/2 (definitions)',
+               'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200040/021000400K2.html'),
+    "lcfa_5": ('Illinois General Assembly \u2014 Life Care Facilities Act, 210 ILCS 40/5 (financial disclosure and 14-day rescission)',
+               'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200040/021000400K5.html'),
+    "lcfa_5_1": ('Illinois General Assembly \u2014 Life Care Facilities Act, 210 ILCS 40/5.1 (entry fee refund pre-sale disclosure)',
+                 'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200040/021000400K5.1.html'),
+    "lcfa_5_2": ('Illinois General Assembly \u2014 Life Care Facilities Act, 210 ILCS 40/5.2 (living unit reappropriation)',
+                 'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200040/021000400K5.2.html'),
+    "lcfa_6": ('Illinois General Assembly \u2014 Life Care Facilities Act, 210 ILCS 40/6 (permits)',
+               'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200040/021000400K6.html'),
+    "lcfa_7": ('Illinois General Assembly \u2014 Life Care Facilities Act, 210 ILCS 40/7 (escrow and letter of credit)',
+               'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200040/021000400K7.html'),
+    "lcfa_9": ('Illinois General Assembly \u2014 Life Care Facilities Act, 210 ILCS 40/9 (action through the Attorney General)',
+               'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200040/021000400K9.html'),
+    "lcfa_12": ('Illinois General Assembly \u2014 Life Care Facilities Act, 210 ILCS 40/12 (penalty)',
+                'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200040/021000400K12.html'),
+    "iac_lc_396_50": ('Illinois Administrative Code \u2014 77 Ill. Adm. Code 396.50, Provider Responsibilities (amended effective 3 September 2026)',
+                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077003960A00500R.html'),
+    "idph_lifecare": ('Illinois Department of Public Health \u2014 Life Care Facilities Program',
+                      'https://dph.illinois.gov/topics-services/health-care-regulation/life-care-facilities-program.html'),
 }
 
 
@@ -2742,12 +2768,14 @@ GUIDES = [
                 "daily activities such as bathing or dressing, or meets one of "
                 "VA&rsquo;s other conditions. Living in a nursing home is not "
                 "required.</p>",
-                "<p>This guide did not research entrance-fee refund law, Life Plan or "
-                "continuing-care contract regulation in Illinois, or how an entrance "
-                "fee interacts with Medicaid eligibility later. Those are real "
-                "questions and they are not answered here &mdash; ask a lawyer who "
-                "practises elder law in Illinois before signing anything carrying an "
-                "entrance fee.</p>"
+                "<p>If a community asks for an entrance fee, "
+                '<a href="/guides/illinois-life-plan-contracts/">Life Plan contracts '
+                "and entrance fees in Illinois</a> explains what Illinois&rsquo; life "
+                "care law requires, including the 14-day right to cancel and the "
+                "refund notice. How an entrance fee interacts with Medicaid "
+                "eligibility later is not answered on this site &mdash; ask a lawyer "
+                "who practises elder law in Illinois before signing anything carrying "
+                "an entrance fee.</p>"
             ])
         ]
     },
@@ -11036,6 +11064,234 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "illinois-life-plan-contracts",
+        "bridge": ("A contract tells you what happens if care is needed later. It "
+                   "cannot tell you which level of living fits your parent now."),
+        "reviewed": "2026-12-01",
+        "title": "Illinois Life Plan Contracts and Entrance Fees, Explained",
+        "h1": "Life Plan contracts and entrance fees in Illinois, explained",
+        "desc": ("Is an entrance fee refundable? What Illinois&rsquo; life care law "
+                 "requires, the 14-day right to cancel, the refund notice, and what "
+                 "to ask before you tour."),
+        "intent": "Life Plan community entrance fee and contract question",
+        "answer": ("<strong>What an entrance fee buys, and whether any of it comes "
+                   "back, depends on the contract.</strong> In Illinois, a contract "
+                   "that pairs an entrance fee with personal, nursing or medical care "
+                   "for life, or for more than a year, is a &ldquo;life care "
+                   "contract&rdquo;. The community needs a permit from the Illinois "
+                   "Department of Public Health, must give you a statement of its "
+                   "finances before you pay, and must let you cancel within 14 days "
+                   "for a full refund. If the entrance fee is refundable, it must "
+                   "also give you a signed paper notice showing how long its refunds "
+                   "have taken. The law sets no deadline for paying a refund: the "
+                   "amount and the date are whatever your contract says."),
+        "sources": srcs("lcfa_2", "lcfa_5", "lcfa_5_1", "lcfa_5_2", "lcfa_6",
+                        "lcfa_7", "lcfa_9", "lcfa_12", "iac_lc_396_50",
+                        "idph_lifecare"),
+        "body": [
+            ("Is this community covered by Illinois&rsquo; life care law?", [
+                "<p>Not every independent-living community is. Illinois&rsquo; Life "
+                "Care Facilities Act covers a contract that does all three of these "
+                "things:</p>"
+                '<ul class="res__list">'
+                "<li>is conditioned on an entrance fee, paid at the start or "
+                "promised for later;</li>"
+                "<li>provides food, shelter and laundry, plus nursing, medical or "
+                "personal care services;</li>"
+                "<li>runs for life, or for more than one year.</li></ul>",
+                "<p>A community offering that kind of contract needs a life care "
+                "permit from the Illinois Department of Public Health (IDPH). "
+                "Entering into one without a permit is a Class A misdemeanor.</p>",
+                "<p>A rental community with no entrance fee falls outside this law. "
+                "Names such as Life Plan community or continuing care retirement "
+                "community are what communities call themselves; the law looks at "
+                "the contract.</p>",
+                "<p><strong>How to check.</strong> IDPH says about 90 facilities or "
+                "campus communities in Illinois hold life care permits, with more "
+                "than 23,000 living units, most of them in the greater Chicago area. "
+                "To find out whether a community holds a permit today, IDPH asks you "
+                "to contact its Life Care Program (DPH.Lifecare@Illinois.gov) with "
+                "the community&rsquo;s name and address. A permit is not a rating: "
+                "the law requires every permit to state that it "
+                "&ldquo;neither constitutes approval, recommendation or "
+                "endorsement&rdquo; by the Department.</p>"
+            ]),
+            ("What the two fees pay for", [
+                "<p>Most of these contracts pair an entrance fee with a monthly fee. "
+                "What each one covers, and how much future care the entrance fee "
+                "secures, is written in the contract and its fee schedule, not in "
+                "state law. Two communities can use the same words for very "
+                "different promises, so read what the contract says happens to the "
+                "monthly fee if your parent later needs assisted living, memory care "
+                "or nursing care.</p>"
+            ]),
+            ("Will you get the entrance fee back, and when?", [
+                "<p>That depends entirely on the contract. Find four answers in the "
+                "refund clause:</p>"
+                '<ol class="res__list">'
+                "<li>How much comes back.</li>"
+                "<li>Whether that amount shrinks the longer you live there.</li>"
+                "<li>When it is paid, and whether payment waits for the apartment to "
+                "be resold.</li>"
+                "<li>Who receives it: your parent, a spouse, or the estate.</li></ol>",
+                "<p><strong>The refund notice Illinois has required since 1 January "
+                "2025.</strong> Before you sign a refundable life care contract or "
+                "pay anything, the community must give you a notice printed on "
+                "paper, titled &ldquo;ENTRY FEE REFUNDS: CONSUMER NOTICE&rdquo;, "
+                "and you sign it before the contract. For the last full calendar "
+                "year it shows:</p>"
+                '<ul class="res__list">'
+                "<li>the average and the median number of months its refunds "
+                "took;</li>"
+                "<li>of contracts still waiting for a refund at the end of that "
+                "year, the share waiting more than 24, 36 and 60 months;</li>"
+                "<li>how many contracts were waiting, and how many refunds were "
+                "paid.</li></ul>",
+                "<p>The notice must also say that past refund times may not predict "
+                "yours, and that your ability to collect the full calculated refund "
+                "&ldquo;may be modified or nullified pending market conditions, any "
+                "future sale of this organization, or in the event of "
+                "bankruptcy.&rdquo; Current residents with refundable contracts, "
+                "former residents still waiting for a refund, and their estates can "
+                "ask for the latest figures.</p>",
+                "<p><strong>When the waiting time starts.</strong> For those "
+                "figures, the law starts the clock when the apartment has been "
+                "permanently vacated, returned to resalable condition and the "
+                "account is paid up, or 30 days after it is permanently vacated with "
+                "the account paid up, whichever is shorter. Delays caused by estate "
+                "problems outside the community&rsquo;s control, such as probate "
+                "challenges, are left out of the figures. These rules decide how the "
+                "notice counts; they do not set a date by which a refund must be "
+                "paid. Only your contract can do that.</p>",
+                "<p><strong>If the community wants to use an empty apartment for "
+                "something else</strong>, such as storage or an exam room, while "
+                "someone is still waiting for that apartment&rsquo;s refund, the "
+                "people owed the refund must first sign an agreement titled "
+                "&ldquo;ENTRY FEE REFUND DELAYS: CONSUMER NOTICE&rdquo;, which can "
+                "run up to a set date and warns that it may delay the resale and the "
+                "refund. The rights in that section cannot be waived.</p>"
+            ]),
+            ("What Illinois law protects, and what it leaves to you", [
+                "<p><strong>The law and IDPH&rsquo;s rules require:</strong></p>"
+                '<ul class="res__list">'
+                "<li>A life care permit from IDPH.</li>"
+                "<li>A financial disclosure statement showing the community&rsquo;s "
+                "financial condition, including its short-term assets and "
+                "liabilities, at or before signing and before you pay "
+                "anything.</li>"
+                "<li>A 14-day right to cancel without penalty, with everything you "
+                "paid fully refunded. The 14 days begin on the first full calendar "
+                "day after the last of three events: signing the contract, paying a "
+                "first deposit or application fee, or receiving the financial "
+                "disclosure statement. No one can be required to move in before the "
+                "14 days end.</li>"
+                "<li>For a refundable contract, the signed refund notice described "
+                "above.</li>"
+                "<li>For an apartment no one has lived in before, entrance fee "
+                "payments go into escrow and are released to the community in "
+                "stages as sales and construction milestones are met.</li>"
+                "<li>An escrow account or letter of credit at an Illinois financial "
+                "institution holding at least the next six months of principal and "
+                "interest on the community&rsquo;s first mortgage or other long-term "
+                "financing.</li>"
+                "<li>An audited financial statement sent to IDPH every year, within "
+                "120 days after the end of the community&rsquo;s fiscal year, and an "
+                "immediate written report to IDPH of any change in its finances "
+                "that could threaten its ability to keep operating or meet its "
+                "obligations to residents.</li>"
+                "<li>If IDPH&rsquo;s Director has reason to believe a community may "
+                "be unable to keep its contracts, a court action filed through the "
+                "Attorney General on behalf of the State and residents.</li></ul>",
+                "<p><strong>The law leaves to your contract:</strong></p>"
+                '<ul class="res__list">'
+                "<li>How much of the entrance fee is refunded, and by when.</li>"
+                "<li>What happens when care needs change.</li>"
+                "<li>What happens if your parent can no longer pay.</li>"
+                "<li>How much the monthly fee can rise.</li></ul>",
+                "<p>A permit is not an endorsement, and the refund notice itself "
+                "warns that a refund may be reduced or lost if the community is sold "
+                "or goes bankrupt. Everything else you have to ask, and the "
+                "questions below cover it.</p>"
+            ]),
+            ("When care needs change", [
+                "<p>This is the promise you are paying for, so get it in writing. "
+                "The contract, not the life care law, decides:</p>"
+                '<ul class="res__list">'
+                "<li>whether your parent has priority for a place in the "
+                "campus&rsquo;s assisted living, memory care or nursing care, or "
+                "joins a waitlist;</li>"
+                "<li>what happens if no place is free: care elsewhere, and who pays "
+                "for it;</li>"
+                "<li>who decides that a move is needed, and what say your parent, "
+                "the family and the doctor have;</li>"
+                "<li>what the monthly fee becomes after a move;</li>"
+                "<li>what happens to the apartment, and to a spouse who stays in "
+                "it.</li></ul>",
+                "<p>Where a campus includes a nursing home, IDPH&rsquo;s rule says "
+                "that part must also meet the Nursing Home Care Act and its rules. "
+                "Inspection records of licensed care settings are public: "
+                '<a href="/guides/check-illinois-inspection-records/">how to check '
+                "an Illinois care community&rsquo;s inspection record</a> shows "
+                "where to look.</p>"
+            ]),
+            ("If the money runs out", [
+                "<p>Illinois&rsquo; life care law does not answer this, so the "
+                "contract has to. Ask before you sign:</p>"
+                '<ul class="res__list">'
+                "<li>Does the contract promise any help if your parent can no longer "
+                "pay the monthly fee? Is it a written promise or a policy that can "
+                "change?</li>"
+                "<li>If Medicaid might pay for nursing care later, does the "
+                "campus&rsquo;s nursing care accept Medicaid?</li></ul>",
+                "<p>How a refundable entrance fee would count if your parent later "
+                "applies for Medicaid is not answered here. Ask an attorney who "
+                "practices elder law in Illinois before signing.</p>"
+            ]),
+            ("Ten questions to ask before you tour", [
+                "<p><strong>Ask them to send these first:</strong></p>"
+                '<ol class="res__list">'
+                "<li>Do you hold a life care permit from IDPH? Then confirm it with "
+                "IDPH&rsquo;s Life Care Program.</li>"
+                "<li>Your financial disclosure statement and your latest audited "
+                "financial statement.</li>"
+                "<li>A sample contract and the residents&rsquo; handbook. If the two "
+                "disagree, which one controls?</li>"
+                "<li>If any contract is refundable, your &ldquo;ENTRY FEE REFUNDS: "
+                "CONSUMER NOTICE&rdquo; with the latest figures.</li>"
+                "<li>The fee schedule, and how the monthly fee changed in each of "
+                "the last five years.</li></ol>",
+                "<p><strong>Ask on the visit:</strong></p>"
+                '<ol class="res__list" start="6">'
+                "<li>Exactly how much of the entrance fee comes back, to whom, and "
+                "by what date? If the contract sets no date, what does payment wait "
+                "for?</li>"
+                "<li>If care is needed, is a place promised or waitlisted, who "
+                "decides, and what does the monthly fee become?</li>"
+                "<li>What happens if we can no longer pay, and does your nursing "
+                "care accept Medicaid?</li>"
+                "<li>Can we talk with two residents about what surprised them after "
+                "they moved in?</li></ol>",
+                "<p><strong>Before signing:</strong></p>"
+                '<ol class="res__list" start="10">'
+                "<li>Have an attorney who practices elder law in Illinois read the "
+                "contract, and keep a copy of everything you sign. The 14-day "
+                "cancellation clock starts after the last of signing, paying, or "
+                "receiving the financial disclosure statement.</li></ol>"
+            ]),
+            ("Where this fits", [
+                "<p>Still deciding whether independent living suits at all? Start "
+                'with <a href="/guides/independent-living-evanston/">Independent '
+                "living in Evanston and the North Shore, explained</a>. If the "
+                "question is care rather than housing, see "
+                '<a href="/guides/levels-of-senior-care-explained/">the levels of '
+                "senior care explained</a>.</p>",
+                "<p>This page explains Illinois law in plain words, from the "
+                "sources listed below. It is not legal advice, and it cannot tell "
+                "you whether a particular contract is right for your family.</p>"
+            ])
+        ]
+    },
 ]
 
 
@@ -11293,7 +11549,7 @@ RELATED = {
     "levels-of-senior-care-explained": [
         "independent-living-evanston",
         "illinois-memory-care-assisted-living",
-        "illinois-parent-refuses-to-move-guardianship"],
+        "illinois-life-plan-contracts"],
     "illinois-community-care-program": [
         "illinois-money-management-program",
         "va-veteran-directed-care-program",
@@ -11317,7 +11573,7 @@ RELATED = {
     "independent-living-evanston": [
         "levels-of-senior-care-explained",
         "assisted-living-cost-illinois",
-        "check-illinois-inspection-records"],
+        "illinois-life-plan-contracts"],
     "va-aid-and-attendance-benefit": [
         "va-veteran-directed-care-program",
         "assisted-living-cost-illinois",
@@ -11507,6 +11763,10 @@ RELATED = {
         "illinois-memory-care-assisted-living",
         "illinois-supportive-living-program",
         "illinois-medicaid-long-term-care"],
+    "illinois-life-plan-contracts": [
+        "independent-living-evanston",
+        "levels-of-senior-care-explained",
+        "check-illinois-inspection-records"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -12121,6 +12381,12 @@ CARDS = {
         "How do families pay for memory care in Illinois?",
         "What Medicare does not pay, Supportive Living dementia care settings, "
         "nursing home Medicaid, VA Aid and Attendance and insurance."),
+    "illinois-life-plan-contracts": (
+        "Costs",
+        "Life Plan contracts and entrance fees in Illinois",
+        "Whether an entrance fee comes back, the 14-day right to cancel, the "
+        "refund notice Illinois has required since 2025, and what to ask "
+        "before you pay."),
 }
 
 
