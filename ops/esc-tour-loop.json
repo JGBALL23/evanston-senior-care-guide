@@ -9261,10 +9261,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-01T00:39Z",
-  "event": "Make controller: completion of cse_014eaiScovS4XD9jwFboYvDL",
-  "picked": "ACQ-332 added (waiting_on_data 06:00Z)",
-  "why": "Worked: live-guide audit of illinois-money-management-program (holds; one-word scope fix queued as ACQ-332 for 06:00Z); needs avenue 3 candidates, all covered or ungated; stopped: no-worthwhile-work; resume: monitor 04:13Z, package cut 05:00Z"
+  "utc": "2026-12-01T00:42Z",
+  "event": "Make controller: completion of cse_014eaiScuDv1EG1vhDfU1Vce",
+  "picked": "-",
+  "why": "Worked: 3 fallback avenues explored (search, channels, needs), 0 qualified; stopped: no-worthwhile-work; resume: 04:13Z monitor, 05:00Z package cut"
  },
  "last_verified_action": "ACQ-330 done 2026-12-01T00:13Z: First monthly review (Nov 2026). Read outcomes --days 28, metrics --days 7, scoreboard daily rows 22-30 Nov, the 25 Nov Make Search Console read (still the new…",
  "last_stop": {
@@ -10029,15 +10029,82 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScjrcCTfjh3YMCjQ7W",
-   "utc": "2026-12-01T00:42Z",
-   "since_utc": "2026-12-01T00:40Z",
-   "productive_min": 3
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-11-30T16:13Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScjrcCTfjh3YMCjQ7W",
+    "start_utc": "2026-12-01T00:40Z",
+    "end_utc": "2026-12-01T00:42Z",
+    "launch": "completion of cse_014eaiScuDv1EG1vhDfU1Vce",
+    "outcome": "Worked: 3 fallback avenues explored (search, channels, needs), 0 qualified; stopped: no-worthwhile-work; resume: 04:13Z monitor, 05:00Z package cut",
+    "done": 0,
+    "changed": 3,
+    "tasks": "-",
+    "next": "no",
+    "wake_minutes": 181,
+    "next_due_utc": "2026-12-01T04:13Z",
+    "plan_due": false,
+    "saturated": [
+     "distribution",
+     "partnerships"
+    ],
+    "budget_used_hours_24h": 3.7,
+    "budget_used_hours_7d": 17.1,
+    "productive_min": 3,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready: none (ACQ-322 package 05:00Z; ACQ-325/329/331/332 wait for 06:00Z daily caps: live pages 3/3, new pages 2/2; ACQ-118/238/243 wait on ilga.gov readability 06:45Z/15:00Z; ACQ-212 waits on #104 merge); monitor not due until 04:13Z; plan not due (distribution, partnerships saturated); sweep none due (channel-yield waiting on owner); frontier open 0 (21 answered in 24h); projects none due; project discovery not due; package cut window opens 05:00Z; operator prep: growth.json holds 7 email drafts and 5 post texts through 7 Dec, Gmail draft cap reached; fallback: search medicare-AL page (changed 28 Nov, measure first), channels realtor/lifelong-learning/library venues (all mapped or already…",
+    "resume_when": "monitor 2026-12-01T04:13Z; daily package cut 05:00Z (ACQ-322); daily caps reset 06:00Z (ACQ-325, ACQ-329, ACQ-331, ACQ-332); or a new Make Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 24,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 3,
+     "avenue_classes": [
+      "channels",
+      "needs",
+      "search"
+     ],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-01T00:42Z",
+      "run": "cse_014eaiScjrcCTfjh3YMCjQ7W",
+      "explorations": 3,
+      "avenue_classes": [
+       "channels",
+       "needs",
+       "search"
+      ],
+      "tasks_added": 0,
+      "skipped": null,
+      "rest_hours": 12
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScuDv1EG1vhDfU1Vce",
     "start_utc": "2026-12-01T00:36Z",
@@ -14670,30 +14737,11 @@
     "considered": "plan build +0 (no uncovered evidenced need; cooling to 2026-11-24T05:41Z); plan publish +0 then 2 publish PRs once packets existed (lane now 2/2, waiting on Joseph); sweeps: draft-review +4 (all worked), freshness +1 (2027 Medicare figures, ACQ-043 due 8 Dec), asset-gaps +0, search-console +0 (no read newer than 18 Nov), channel-yield +0 (only fb-rp-1122 yielded; no pending post), search-presence +0 (checked 22 Nov 21:30Z, inside 72h), competitor-gaps +0 (directories: rankings and unsourced prices barred); publish-ready waits on Joseph (#87, #88) for the VA and money-management packages; demand lane cooling to 2026-11-24T06:28Z; conversion saturated; technical cooling to 2026-11-26; monitor…",
     "resume_when": "PR #87 or #88 merged or closed (frees the publish lane for the VA and money-management packages), or the monitor at 2026-11-24T03:25Z, or planner/draft-review cooldowns ending 2026-11-24T05:41Z",
     "sweep_due_left": []
-   },
-   {
-    "run": "cse_014eaiSbAqDkDmCzdBFtk8Fg",
-    "start_utc": "2026-11-23T15:24Z",
-    "end_utc": "2026-11-23T15:25Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: monitor only; nothing else due (waiting on Joseph: conversion, search PRs)",
-    "done": 0,
-    "changed": 1,
-    "tasks": "-",
-    "next": "no",
-    "wake_minutes": 720,
-    "next_due_utc": "2026-11-24T03:25Z",
-    "plan_due": false,
-    "saturated": [
-     "conversion"
-    ],
-    "budget_used_hours_24h": 0.1,
-    "budget_used_hours_7d": 0.1
    }
   ],
   "next": {
-   "written_utc": "2026-12-01T00:39Z",
-   "eligible_now": 1,
+   "written_utc": "2026-12-01T00:42Z",
+   "eligible_now": 0,
    "next_due": [
     {
      "utc": "2026-12-01T04:13Z",
@@ -14760,7 +14808,7 @@
    "note": "2026-11-30T10:16Z second cut by the ESCG worker (cse_014eaiSao23oSz82u9bb61X7, ACQ-322) after #114 merged at 09:48Z: new package #119 from main 4752c12 with #105 at 851e5f3 (main merged into #105: SOURCES-LIST UNION in SRC and GUIDES; RELATED of illinois-nursing-home-resident-rights per the supervisor's keep-both decision: bed-hold kept, nursing-homes-evanston replaces illinois-care-facility-complaint, which the page text already links) -> bbbc729; rebuild clean (58 URLs), all suites pass (check-mobile-nav not run: websockets), quotecheck 1/1. | 2026-11-30T09:19Z sixth cut by the ESCG worker (cse_014eaiSe5wNUBxHLWf7WibG9, after ACQ-320): #118 at 9486de1 (illinois-advance-directive-power-of-attorney search title and description) merged into #114 without conflict -> 0a46dae; rebuild clean, all suites pass (check-mobile-nav not run: websockets), quotecheck 5/5; #114 title and body rewritten in place. | 2026-11-30T07:30Z fifth cut by the ESCG worker (cse_014eaiSbYCr8LqoFfqd1ZK8B, after ACQ-317/ACQ-319): accuracy #117 at 3da572e (illinois-medicaid-estate-recovery hardship-waiver deadline; every commit verified) merged into #114 without conflict -> 6950708; rebuild clean, all suites pass (check-mobile-nav not run: websockets), quotecheck 14/14; #114 title and body rewritten in place. | 2026-11-30T07:19Z fourth cut by the ESCG worker (cse_014eaiSbYCr8LqoFfqd1ZK8B, after ACQ-314/ACQ-316): #116 at 9c12ee1 (va-nursing-home-and-respite-care, Illinois Veterans' Homes admission and cost; contains #111; Corrections verified) merged into #114 without conflict -> 8c2babc; rebuild clean, all suites pass (check-mobile-nav not run: websockets), quotecheck 41/41; #114 title and body rewritten in place. | 2026-11-30T06:38Z third cut by the ESCG worker (cse_014eaiSe7Ws8vgQmthUHLCKE, ACQ-310): #110 at 4be42e8 (rehab-hospital-or-nursing-home-rehab-medicare, Corrections verified) merged into #114 with a SOURCES-LIST UNION (SRC, GUIDES, RELATED, CARDS end entries; parses, no duplicate key) -> ad2f5fe; rebuild clean (57 URLs), all suites pass (check-mobile-nav not run: websockets); #110 and #114 titles and bodies rewritten in place. | 2026-11-30T06:03Z second cut by the ESCG worker (cse_014eaiSbpGEwmv1cHqCCxptd): #115 (care cost calculator, PJ09; Corrections verified) merged into #114 with a SOURCES-LIST UNION (GUIDES, CARDS, RELATED end entries) -> fbe3cb4; rebuild clean, all suites pass (check-mobile-nav not run: websockets); title and body rewritten in place. | 2026-11-30T05:00Z cut by the ESCG worker (cse_014eaiSemuCBhs9LZMfj6169, ACQ-297) as new PR #114 from main f6ef68e (#102 merged 29 Nov 09:44Z): #110, #107 (SRC union), #108, #111, #113 (after its fix 715b0d5, ACQ-296) -> 8d89f3f. Rebuild clean, all eleven suites pass, check-mobile-nav not run (websockets). OUT: #105 stack (related-list conflict with #110), #104. | Previous: 29 Nov 05:18Z cut by the ESCG worker (cse_014eaiSfD51uwrdEz93TW2cV, ACQ-234) on a new branch from main 86b8b6a (#91 merged 28 Nov 21:16Z): #101, #97, #98, #99, #100 merged -> b6eb609; #99 conflicted with the batch in _dist only, rebuilt. Rebuild clean, all eleven suites pass, quotecheck 27/27, 22/22, 8/8, 5/5. #90 superseded (its only leftover duplicates #101). Previous: package #91 (claude/package-20261125) merged 28 Nov 21:16Z, live 21:30Z. Second cut 29 Nov 05:25Z by the same session: #103 (VA caregiver search title, 4bf86bf) merged clean -> ecd4c00; rebuild clean, all eleven suites pass; t",
    "merged_utc": "2026-11-30T15:00Z"
   },
-  "next_discovery": "Next: 1 Dec 04:13Z monitor, 05:00Z daily package cut (ACQ-322 brings #106/#109/#112), 06:00Z ACQ-325, ACQ-329, ACQ-331 and ACQ-332 (one-word scope fix to the money-management guide), new Search Console read about 2 Dec. Waiting on Joseph: his own merge of #104 (ACQ-212).",
+  "next_discovery": "Next: 1 Dec 04:13Z monitor, 05:00Z daily package cut (ACQ-322: #105 stack #106/#109/#112), 06:00Z caps reset for ACQ-325, ACQ-329, ACQ-331, ACQ-332. Backlog discovery rests 12h after 3 empty avenues. Waiting on Joseph: his merge of #104 (ACQ-212).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -15409,8 +15457,8 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 12,
    "exhausted_max_hours": 96,
-   "exhausted_until_utc": "",
-   "empty_streak": 0,
+   "exhausted_until_utc": "2026-12-01T12:42Z",
+   "empty_streak": 1,
    "log": [
     {
      "utc": "2026-12-01T00:42Z",
@@ -16510,16 +16558,17 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after an empty conclusion discovery rests 12 hours, doubling to 96.",
    "last_conclusion": {
-    "utc": "2026-12-01T00:39Z",
-    "run": "cse_014eaiScuDv1EG1vhDfU1Vce",
-    "explorations": 2,
+    "utc": "2026-12-01T00:42Z",
+    "run": "cse_014eaiScjrcCTfjh3YMCjQ7W",
+    "explorations": 3,
     "avenue_classes": [
+     "channels",
      "needs",
-     "quality"
+     "search"
     ],
-    "tasks_added": 1,
-    "skipped": "channels and search: lanes partnerships and distribution saturated (gate would refuse), and the previous session recorded channels, search and frontier avenues at 00:35Z today; repeating them minutes…",
-    "rest_hours": 0
+    "tasks_added": 0,
+    "skipped": null,
+    "rest_hours": 12
    }
   },
   "package": {
