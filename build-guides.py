@@ -688,6 +688,19 @@ SRC = {
                                 'Older Adults (booklet, Rev. 07/26)',
                                 'https://ilaging.illinois.gov/content/dam/soi/en/web/aging/resources/'
                                 'newsandpublications/publications/documents/state-federal_book.pdf'),
+    # Move-out guide, 1 Dec 2026 (ESCG worker ACQ-350): the Act's own text on
+    # involuntary termination, read on ftp.ilga.gov. Sections 80 and 95 show
+    # "(Source: P.A. 104-191, eff. 1-1-26.)"; the Public Act marks what it
+    # inserted (80(g) to (k), the no-service-cut words of 80(d), 95(14)'s
+    # withdrawn-notice clause and 95(16)).
+    "ilcs_al_75_cur": ('Assisted Living and Shared Housing Act, 210 ILCS 9/75 \u2014 residency requirements (current text, ILGA file repository)',
+                       'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K75.html'),
+    "ilcs_al_80_cur": ('Assisted Living and Shared Housing Act, 210 ILCS 9/80 \u2014 involuntary termination of residency (current text, ILGA file repository)',
+                       'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K80.html'),
+    "ilcs_al_95_cur": ('Assisted Living and Shared Housing Act, 210 ILCS 9/95 \u2014 resident rights (current text, ILGA file repository)',
+                       'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K95.html'),
+    "pa_104_0191": ('Public Act 104-0191 (House Bill 1597), effective 1 January 2026 \u2014 amends 210 ILCS 9/80 and 9/95',
+                    'https://ftp.ilga.gov/Public%20Acts/104/104-0191.htm'),
 }
 
 
@@ -6070,7 +6083,8 @@ GUIDES = [
         "bridge": ("Knowing the notice and appeal process is a different question "
                "from knowing whether your parent actually needs a higher level of "
                "care than this community can give."),
-        "reviewed": "2026-11-23",
+        "reviewed": "2026-12-01",
+        "listed": "2026-11-23",
         "title": "Can an Illinois Assisted Living Make Your Parent Move Out?",
         "h1": "Can an Illinois assisted living make your parent move out, and how much notice must it give?",
         "desc": ("IDPH's form requires 30 days' written notice and a right to "
@@ -6090,7 +6104,8 @@ GUIDES = [
                    "which it says is &ldquo;appropriate for nursing homes and "
                    "assisted living&rdquo;, lists four reasons a facility can make "
                    "a resident leave &mdash; see below."),
-        "sources": srcs("idph_al_itr_form", "idoa_ltc_rights_page", "idoa_resident_rights_brochure", "idph_al_div", "idoa_ombudsman", "idoa_ombudsman_contact"),
+        "sources": srcs("idph_al_itr_form", "idoa_ltc_rights_page", "idoa_resident_rights_brochure", "idph_al_div", "idoa_ombudsman", "idoa_ombudsman_contact",
+                        "ilcs_al_75_cur", "ilcs_al_80_cur", "ilcs_al_95_cur", "pa_104_0191"),
         "body": [
             ("What IDPH's own form requires before a move-out", [
                 "<p>When a family searches for whether an Illinois assisted "
@@ -6154,6 +6169,52 @@ GUIDES = [
                 "Long-Term Care Ombudsman Program to ask whether that reason "
                 "matches a recognised ground for termination before deciding "
                 "whether to appeal.</p>",
+            ]),
+            ("What the Act itself says, as amended on 1 January 2026", [
+                "<p>The Assisted Living and Shared Housing Act sets out the rules "
+                "behind those forms. Its current text includes changes made by "
+                "Public Act 104-0191, which took effect on 1 January 2026.</p>",
+                "<p><strong>The reasons it allows.</strong> Under the Act, "
+                "residency can be ended involuntarily only:</p>"
+                '<ul class="res__list">'
+                "<li>when the establishment cannot provide or secure appropriate "
+                "services, the resident needs a level or type of service it is "
+                "not licensed for or does not provide, or it does not have staff "
+                "in the numbers and with the skills those services need;</li>"
+                "<li>for not paying contracted charges, after the resident and "
+                "their representative have had at least 30 days&rsquo; written "
+                "notice of the delinquency and at least 15 days to cure it;</li>"
+                "<li>for not signing the service delivery contract or not "
+                "substantially complying with it, with the lease, or with the "
+                "required assessments.</li></ul>",
+                "<p><strong>Before the move.</strong> The establishment must try "
+                "to resolve the problem with the resident or their representative "
+                "and record that it tried, except in an emergency. It must also "
+                "offer help with the move, including information on other places "
+                "to live, and the resident chooses among the available places "
+                "except when an emergency makes that impossible.</p>",
+                "<p><strong>While an appeal is pending.</strong> A request for a "
+                "hearing stops the termination until IDPH decides. During that "
+                "time the establishment may not end or reduce a service, without "
+                "the consent of the resident or their representative, to make it "
+                "harder or impossible for the resident to stay.</p>",
+                "<p><strong>After a hospital stay.</strong> Since 1 January 2026, an "
+                "establishment that can safely care for the resident may not start "
+                "an emergency termination when the resident has been in hospital "
+                "and the resident&rsquo;s physician, the establishment&rsquo;s "
+                "manager and its director of nursing state that coming back would "
+                "not put the resident in imminent danger of death or serious "
+                "physical harm. If the dispute is about an establishment not "
+                "taking a resident back after a hospital stay or other absence, "
+                "and IDPH finds the termination does not meet the Act, IDPH orders "
+                "immediate readmission, unless a condition that would have allowed "
+                "the move develops in that time. An establishment that does not "
+                "readmit after such an order is fined.</p>",
+                "<p><strong>Two rights added in 2026.</strong> If an establishment "
+                "withdraws a notice of involuntary termination, the resident has "
+                "the right to keep living there. And the Act&rsquo;s list of "
+                "resident rights now includes the right not to be unlawfully "
+                "transferred or discharged.</p>",
             ]),
             ("Your parent's broader rights as a resident", [
                 "<p>The Illinois Department on Aging's page on residents' "
