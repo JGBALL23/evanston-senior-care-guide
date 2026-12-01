@@ -327,25 +327,6 @@
    "note_append": "2026-12-01 cse_014eaiSbicAg83RR2t6AVdhd: duplicate check for when it is worked: the live guide illinois-assisted-living-involuntary-move-out (on main) already answers can an assisted living make a parent leave and what notice is due, from the IDPH ITR form; this task should be an Improve of that live page (2026 law change), not a new guide."
   },
   {
-   "id": "ACQ-353",
-   "task": "Build a checklist page on drafts: moving a parent into an Illinois assisted living, the first weeks before and after move-in (what the community needs before admission, medications and prescriptions, changes of address for Social Security, Medicare and the post office, what to bring and what to leave, who to tell). Every rule from an official source (illinois.gov, ssa.gov, medicare.gov, usps.com as allowed by ROUTINE.md); no community named, no prices; the existing one-line tour shortcut only.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "build:moving-parent-into-assisted-living-checklist",
-   "evidence": "Google autocomplete read 1 Dec 2026: 'moving parent to assisted living checklist' gives 'moving parent into assisted living checklist', 'moving parents into assisted living checklist template' and 'printable checklist for moving parent to assisted living'; 'what to bring to assisted living' gives 10 suggestions (incl. 'list of what to bring to assisted living', 'what not to bring to assisted living'). No guide on main, in package #123 or on drafts covers the move itself (h1 list and build-guides.py searched 1 Dec); DEMAND.md Open and Done do not list it.",
-   "expected_tour_acquisition_value": "Reaches families at the end of the decision, often still comparing two or three places; the page carries the disclosed tour shortcut and links the quote checklist and tour checklist. Lower tour value than pre-decision pages.",
-   "impact": 2,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker (research and preparation only)",
-   "done_when": "Page on drafts with Build's five checks passing and every quotation FOUND, DEMAND.md Done line, and a review:<slug> task for an independent reader; or a verdict that the official sources do not carry it.",
-   "score": 2.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-01T05:27Z"
-  },
-  {
    "id": "ACQ-361",
    "task": "Review pay-for-memory-care-illinois under the review rules",
    "workstream": "build",
@@ -10000,6 +9981,40 @@
    ],
    "lesson": "A hub page on paying can be built entirely from sources the library already cites; the new value is the single answer to a state-specific query.",
    "done_utc": "2026-12-01T06:16Z"
+  },
+  {
+   "id": "ACQ-353",
+   "task": "Build a checklist page on drafts: moving a parent into an Illinois assisted living, the first weeks before and after move-in (what the community needs before admission, medications and prescriptions, changes of address for Social Security, Medicare and the post office, what to bring and what to leave, who to tell). Every rule from an official source (illinois.gov, ssa.gov, medicare.gov, usps.com as allowed by ROUTINE.md); no community named, no prices; the existing one-line tour shortcut only.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:moving-parent-into-assisted-living-checklist",
+   "evidence": "Google autocomplete read 1 Dec 2026: 'moving parent to assisted living checklist' gives 'moving parent into assisted living checklist', 'moving parents into assisted living checklist template' and 'printable checklist for moving parent to assisted living'; 'what to bring to assisted living' gives 10 suggestions (incl. 'list of what to bring to assisted living', 'what not to bring to assisted living'). No guide on main, in package #123 or on drafts covers the move itself (h1 list and build-guides.py searched 1 Dec); DEMAND.md Open and Done do not list it.",
+   "expected_tour_acquisition_value": "Reaches families at the end of the decision, often still comparing two or three places; the page carries the disclosed tour shortcut and links the quote checklist and tour checklist. Lower tour value than pre-decision pages.",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "Page on drafts with Build's five checks passing and every quotation FOUND, DEMAND.md Done line, and a review:<slug> task for an independent reader; or a verdict that the official sources do not carry it.",
+   "score": 2.0,
+   "status": "dropped",
+   "priority": 2,
+   "found_utc": "2026-12-01T05:27Z",
+   "result": "Verdict: not built; the allowed official sources do not carry it. Read 1 Dec 2026: IDPH Assisted Living page (admission and contract rules sit in 77 Ill. Adm. Code 295, linked only on ilga.gov, which is not an allowed citation host in check-guides.js); Medicare.gov change-address page (contact SSA) and Special Enrollment Periods (move outside plan area; its institution examples are a nursing home or rehabilitation hospital, not assisted living); VA.gov change-address page; IDPH complaints page; HFS address-update URL 404. The sourceable parts (Medicare address via SSA, plan switch after a move) are already on the live guide moving-parent-to-illinois-from-another-state, and complaints on illinois-care-facility-complaint. What families search for (what to bring, what not to bring, medications, admission paperwork) has no page on an allowed host, so a page would be either unsourced or a near-duplicate. Reopen only if the citation gate opens ilga.gov or an IDPH/IDoA page sets out assisted living admission steps.",
+   "deliverable": {
+    "type": "verdict",
+    "ref": "ACQ-353"
+   },
+   "sources": [
+    "https://dph.illinois.gov/topics-services/health-care-regulation/assisted-living.html",
+    "https://www.medicare.gov/basics/change-address",
+    "https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan/special-enrollment-periods",
+    "https://www.va.gov/resources/change-your-address-on-file-with-va/",
+    "https://dph.illinois.gov/topics-services/health-care-regulation/complaints.html"
+   ],
+   "lesson": "Before queueing a checklist page, confirm that its core steps have a page on an allowed citation host; practical move-in advice usually does not.",
+   "done_utc": "2026-12-01T06:17Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -10010,7 +10025,7 @@
   "picked": "ACQ-352 done, ACQ-322 done, ACQ-332 done, ACQ-331 done, ACQ-325 done, ACQ-354 done, ACQ-355 done, ACQ-356 done, ACQ-357 done, ACQ-358 done, ACQ-359 done, ACQ-360 done, ACQ-353 ready",
   "why": "Worked: cut package #123 (5 guides, printable, byline, assessment name) and re-cut it with #124, #125, #126 verified; stopped: time; resume: ACQ-353 build and ilga retries 06:45Z"
  },
- "last_verified_action": "ACQ-329 done 2026-12-01T06:16Z: Built pay-for-memory-care-illinois on drafts (f5e45ed): a hub page answering how Illinois families pay for memory care. Sections: Medicare does not pay for lon…",
+ "last_verified_action": "ACQ-353 dropped 2026-12-01T06:17Z: Verdict: not built; the allowed official sources do not carry it. Read 1 Dec 2026: IDPH Assisted Living page (admission and contract rules sit in 77 Ill. Adm. …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -10773,15 +10788,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbL37PCNmHXHrQzW92",
-   "utc": "2026-12-01T06:16Z",
+   "utc": "2026-12-01T06:17Z",
    "since_utc": "2026-12-01T06:11Z",
-   "current": {
-    "what": "ACQ-361",
-    "since_utc": "2026-12-01T06:15Z"
-   },
    "deliverables": [
-    "guide:drafts f5e45ed"
-   ]
+    "guide:drafts f5e45ed",
+    "verdict:ACQ-353"
+   ],
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-01T03:59Z"
