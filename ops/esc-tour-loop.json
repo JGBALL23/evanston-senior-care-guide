@@ -350,6 +350,26 @@
    "found_utc": "2026-11-30T17:55Z",
    "not_before_utc": "2026-12-01T06:00Z",
    "note": "TOURS FIRST: 2 new pages already on 30 Nov Chicago (6 AM routine adult day guide; ACQ-302)"
+  },
+  {
+   "id": "ACQ-331",
+   "task": "Review pull request against main: give /assisted-living-evanston/ the same sourcing signals every guide already carries: the link line to /sourcing/ ('How these guides are sourced and checked') in its Sources block and publishingPrinciples in its structured data. No date claim unless a real review date exists; no change to its title, description, tour link, disclosure or any sentence about Westminster Place",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-S17-al-evanston-sourcing",
+   "priority": 2,
+   "not_before_utc": "2026-12-01T06:00Z",
+   "evidence": "frontier S17, 1 Dec 2026: Google Search Central 'Creating helpful, reliable, people-first content' (read 1 Dec) asks whether content shows clear sourcing and explains how it was created; main 71be59e: _dist/assisted-living-evanston/index.html has 0 links to /sourcing/ and no publishingPrinciples, while nursing-homes-evanston and independent-living-evanston have both (ACQ-190, PR #94). Search Console 25 Nov: 'assisted living cost evanston il' 5 impressions, position 78.2. The live-page limit for the Chicago day of 30 Nov is used (#116, #117, #118), hence not before 06:00Z",
+   "expected_tour_acquisition_value": "the Evanston assisted-living page is the local landing for the tour path; matching the trust signals of the other local pages supports its ranking for Evanston queries (Q1-2, P7)",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review pull request open against main with build and all suites passing, the diff limited to the sourcing link and structured data, and its number in planner/lanes[id=search]/open_prs",
+   "score": 6.0,
+   "status": "ready",
+   "found_utc": "2026-12-01T00:31Z"
   }
  ],
  "completed": [
@@ -9988,9 +10008,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScovS4XD9jwFboYvDL",
-   "utc": "2026-12-01T00:30Z",
+   "utc": "2026-12-01T00:31Z",
    "since_utc": "2026-12-01T00:11Z",
-   "productive_min": 22,
+   "productive_min": 24,
    "deliverables": [
     "data:strategy/reviews/log 2026-11"
    ]
@@ -15239,9 +15259,20 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 12,
    "exhausted_max_hours": 96,
-   "exhausted_until_utc": "2026-12-01T19:29Z",
-   "empty_streak": 2,
+   "exhausted_until_utc": "",
+   "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-01T00:31Z",
+     "run": "cse_014eaiScovS4XD9jwFboYvDL",
+     "key": "frontier-s17",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "Read 1 Dec 2026: Google Search Central 'Creating helpful, reliable, people-first content' (quality, expertise, Who/How/Why questions); main 71be59e built pages _dist/assisted-living-evanston, guides/nursing-homes-evanston, guides/independent-living-evanston (counts of /sourcing/ links, publishingPrinciples, Last revie…",
+     "verdict": "act"
+    },
     {
      "utc": "2026-12-01T00:30Z",
      "run": "cse_014eaiScovS4XD9jwFboYvDL",
@@ -16867,9 +16898,14 @@
      "evidence": "Google Search Central's own page on creating helpful, reliable, people-first content, read by you today. The live Evanston pages. Frontier F04 and map item T1 (trust line) so the answer does not repeat them. The latest Search Console read for local queries.",
      "output": "A note ops/strategy/S17-<slug>.md built as ops/strategy/README.md says, with ONE test, metric and kill date; page fixes go as one review pull request against main within the day's live-page limit, or as a lettered decision where they concern Joseph or Westminster Place. Verdict act, watch or drop.",
      "why": "Strategy review of 1 Dec 2026: local-intent impressions are 5 a week against a working target of 300 (Q1-2). Source list in ops/strategy/README.md.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-01T00:23Z",
-     "added_by": "cse_014eaiScovS4XD9jwFboYvDL"
+     "added_by": "cse_014eaiScovS4XD9jwFboYvDL",
+     "verdict": "act",
+     "explored_utc": "2026-12-01T00:31Z",
+     "run": "cse_014eaiScovS4XD9jwFboYvDL",
+     "added": 1,
+     "result": "Read 1 Dec 2026: Google Search Central 'Creating helpful, reliable, people-first content' (quality, expertise, Who/How/Why questions); main 71be59e built pages _dist/assisted-living-evanston, guides/nursing-homes-evanston, guides/independent-living-evanston (counts of /sourcing/ links, publishingPrinciples, Last reviewed, author); ACQ-190 result (PR #94); map T1; GitHub pull requests of the Chicago day 30 Nov (#116, #117, #118: live-page limit used). Finding: all three pages are original and local; /assisted-living-evanston/ alone lacks the /sourcing/ link, publishingPrinciples and a review d…"
     },
     {
      "id": "S18",
