@@ -230,19 +230,52 @@
    "found_utc": "2026-12-01T12:30Z"
   },
   {
-   "id": "ACQ-384",
-   "task": "Review illinois-hire-family-member-caregiver under the review rules",
+   "id": "ACQ-385",
+   "task": "Improve live guide va-home-based-primary-care-and-aide per its reader check of 1 Dec: the sentence 'Neither involves an outside aide or clinician visiting the veteran' is not supported by the VA PCAFC page; that page lists 'At least 30 days of respite care per year' for eligible primary family caregivers. Small review PR against main from current main (after #133 merges, or from main with #133's source line), sourced sentence only, reader-verified",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "improve:va-home-based-primary-care-and-aide:respite-neither",
+   "priority": 2,
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "evidence": "ops/reviews/live/va-home-based-primary-care-and-aide.md, Reader check 2026-12-01 (agent in cse_014eaiSdo9a9aAZ9LgFyzQoY): recommended addition and unsupported sentence; VA PCAFC page read 1 Dec 2026",
+   "expected_tour_acquisition_value": "a family comparing VA help at home gets the respite benefit right and no unsupported claim; keeps the checked-sources promise on a live page",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the corrected or sourced sentence and the respite line scoped to eligible primary family caregivers; checks pass; verify-live task finished by an independent reader",
+   "status": "ready",
+   "found_utc": "2026-12-01T17:04Z"
+  },
+  {
+   "id": "ACQ-386",
+   "task": "Verify the correction to va-home-based-primary-care-and-aide (PR #134)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:va-home-based-primary-care-and-aide:56ce0b5",
+   "priority": 1,
+   "evidence": "PR #134 commit 56ce0b5",
+   "expected_tour_acquisition_value": "quality gate before the correction enters the package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-01T17:06Z"
+  },
+  {
+   "id": "ACQ-387",
+   "task": "Apply the review corrections and recommended additions to illinois-hire-family-member-caregiver on drafts (Improve), per ops/reviews/illinois-hire-family-member-caregiver.md",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:illinois-hire-family-member-caregiver",
+   "key": "correct:illinois-hire-family-member-caregiver",
    "priority": 1,
-   "evidence": "drafts 0b45fec (6 AM routine, 1 Dec 2026)",
-   "expected_tour_acquisition_value": "quality gate before publication",
+   "evidence": "review packet of 1 Dec 2026: publish-ready after corrections (6 corrections, 2 scope defects, 2 recommended additions)",
+   "expected_tour_acquisition_value": "brings a new guide for families paying a relative to care for a parent at home to publish-ready",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/illinois-hire-family-member-caregiver.md with its counts and verdict",
+   "done_when": "one drafts commit applying every listed correction with its source sentence; checks pass; Corrections applied line in the packet; verify task added",
    "status": "ready",
-   "found_utc": "2026-12-01T17:04Z"
+   "found_utc": "2026-12-01T17:07Z"
   }
  ],
  "completed": [
@@ -10625,6 +10658,33 @@
     "ref": "PR #133 @ 27a591a"
    },
    "done_utc": "2026-12-01T16:46Z"
+  },
+  {
+   "id": "ACQ-384",
+   "task": "Review illinois-hire-family-member-caregiver under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:illinois-hire-family-member-caregiver",
+   "priority": 1,
+   "evidence": "drafts 0b45fec (6 AM routine, 1 Dec 2026)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/illinois-hire-family-member-caregiver.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-01T17:04Z",
+   "result": "Independent review (agent in cse_014eaiSdo9a9aAZ9LgFyzQoY) of illinois-hire-family-member-caregiver at drafts 0b45fec (written by the 6 AM routine). Quotations checked 8 (7/7 FOUND by the checker; 'hiring help' in quotation marks is on no cited page). Claims scope-checked 13. Scope defects 2: the short answer 'Often, yes' applies only to Community Care Program participants whose provider hires relatives and the source gives no frequency; the 24-hour training is stated only for a hired relative or friend, not 'the same as any other aide'. Other required corrections: a CCU 'named below' that is not named; eligibility list missing the citizenship and Medicaid application rules; 'the rate is set by the employing provider' unsupported. Recommended additions: Medicaid managed care members contact their plan's care coordinator (HFS); Emergency Home Response and Adult Day Service for falls and being alone. Verdict: publish-ready after corrections. Packet ops/reviews/illinois-hire-family-member-caregiver.md.",
+   "verdicts": [
+    "publish-ready after corrections"
+   ],
+   "sources": [
+    "ops/reviews/illinois-hire-family-member-caregiver.md"
+   ],
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/illinois-hire-family-member-caregiver.md"
+   },
+   "done_utc": "2026-12-01T17:07Z"
   }
  ],
  "blocked": [],
@@ -10635,7 +10695,7 @@
   "picked": "none",
   "why": "Worked: NEVER IDLE list rechecked, every daily quota used and the fire payload's Search Console read (25 Nov) already recorded; stopped: no-worthwhile-work; resume: sweep publish-ready 17:13Z"
  },
- "last_verified_action": "ACQ-381 done 2026-12-01T16:46Z: Independent reader (agent in cse_014eaiSdo9a9aAZ9LgFyzQoY) checked commit 27a591a on assisted-living-cost-illinois: only the Sources line changed (210 ILCS 9/1…",
+ "last_verified_action": "ACQ-384 done 2026-12-01T17:07Z: Independent review (agent in cse_014eaiSdo9a9aAZ9LgFyzQoY) of illinois-hire-family-member-caregiver at drafts 0b45fec (written by the 6 AM routine). Quotations…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -11447,18 +11507,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
-   "utc": "2026-12-01T17:04Z",
+   "utc": "2026-12-01T17:07Z",
    "since_utc": "2026-12-01T16:27Z",
    "productive_min": 28,
    "deliverables": [
     "verification:PR #133 @ 186a009",
     "email_draft:ops/proposals/northwestern-wellbeing-senior-adult-care.md",
     "verification:PR #133 @ 27a591a",
-    "verification:PR #133 @ 27a591a"
+    "verification:PR #133 @ 27a591a",
+    "review_packet:ops/reviews/illinois-hire-family-member-caregiver.md"
    ],
    "current": {
-    "what": "ACQ-384",
-    "since_utc": "2026-12-01T17:04Z"
+    "what": "ACQ-387",
+    "since_utc": "2026-12-01T17:07Z"
    }
   },
   "monitor": {
@@ -16356,9 +16417,10 @@
     "open_prs": [
      127,
      131,
-     133
+     133,
+     134
     ],
-    "owner_open": 2,
+    "owner_open": 3,
     "cooldown_until_utc": "2026-12-02T10:04Z",
     "last_planned_utc": "2026-11-29T10:04Z",
     "last_plan_result": "Checked 29 Nov 2026 on a clone of main f6ef68e (package #102, merged 09:44 UTC): node test.js 768/768 passed; node check-guides.js 3797 passed, 0 failed; check-mobile-nav.py reports the portable suites only. Live sitemap: 49 URLs, every one HTTP 200. check-citations.sh: 173 citations, 15 'dead', al…"
