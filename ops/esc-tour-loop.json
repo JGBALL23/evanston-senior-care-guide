@@ -249,21 +249,6 @@
    "found_utc": "2026-12-01T02:39Z",
    "not_before_utc": "2026-12-01T12:00Z",
    "note_append": "2026-12-01 cse_014eaiSbfojctuvGiy8ugnLM: precondition not met at 02:44Z. ACQ-334's page assisted-living-quote-checklist-illinois is on drafts (02fcc6e) only: not in main's build-guides.py (main 12499a5), live URL /guides/assisted-living-quote-checklist-illinois/ returns 404. Recheck after the 05:00Z package cut is merged and published; ready when the slug is in main's build-guides.py."
-  },
-  {
-   "id": "ACQ-372",
-   "task": "Verify the corrections to illinois-assisted-living-involuntary-move-out",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:illinois-assisted-living-involuntary-move-out:374d3f0",
-   "priority": 1,
-   "evidence": "correction commit 374d3f0 on claude/move-out-guide-2026-law (PR #131)",
-   "expected_tour_acquisition_value": "quality gate before a live page changes",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-01T10:32Z"
   }
  ],
  "completed": [
@@ -10302,6 +10287,48 @@
     "ref": "ops/reviews/live/illinois-assisted-living-involuntary-move-out.md"
    },
    "done_utc": "2026-12-01T10:32Z"
+  },
+  {
+   "id": "ACQ-372",
+   "task": "Verify the corrections to illinois-assisted-living-involuntary-move-out",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-assisted-living-involuntary-move-out:374d3f0",
+   "priority": 1,
+   "evidence": "ops/reviews/live/illinois-assisted-living-involuntary-move-out.md",
+   "expected_tour_acquisition_value": "quality gate before a live page changes",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-01T10:32Z",
+   "result": "Independent reader (agent) checked 374d3f0: K1, K2 and R1 verified; R3 reopened (only the 30-day period is waivable, per 80(b)). Fixed in 3ea8082 exactly as the reader worded it; a final check is queued.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "374d3f0"
+   },
+   "done_utc": "2026-12-01T10:33Z"
+  },
+  {
+   "id": "ACQ-373",
+   "task": "Verify the emergency-notice correction to illinois-assisted-living-involuntary-move-out",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-assisted-living-involuntary-move-out:3ea8082",
+   "priority": 1,
+   "evidence": "ops/reviews/live/illinois-assisted-living-involuntary-move-out.md",
+   "expected_tour_acquisition_value": "quality gate before a live page changes",
+   "executor": "worker (research and preparation only)",
+   "done_when": "the changed sentence re-read against 210 ILCS 9/80(b) and 9/10; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-01T10:33Z",
+   "result": "Independent reader (agent) re-read the sentence changed in 3ea8082 against 210 ILCS 9/80(b) and 9/10: same scope. Corrections verified. PR #131 is ready for the next package (all its commits verified).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "3ea8082"
+   },
+   "done_utc": "2026-12-01T10:34Z"
   }
  ],
  "blocked": [],
@@ -10312,7 +10339,7 @@
   "picked": "ACQ-365 done",
   "why": "Worked: planned demand (+1 topic on drafts 0cedca0: couples where one needs more care) and search (+0); stopped: no-worthwhile-work; resume: 12:00Z ACQ-348 / 12:42Z backlog discovery"
  },
- "last_verified_action": "ACQ-371 done 2026-12-01T10:32Z: Independent reader (agent) checked 9d308f8: 8/8 quotations FOUND, 21 claims scope-checked, 1 scope defect (the 'only' list of reasons left out the 75(c)-(e) gr…",
+ "last_verified_action": "ACQ-373 done 2026-12-01T10:34Z: Independent reader (agent) re-read the sentence changed in 3ea8082 against 210 ILCS 9/80(b) and 9/10: same scope. Corrections verified. PR #131 is ready for th…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -11076,7 +11103,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeHp11XgMNnJ9in5uP",
-   "utc": "2026-12-01T10:32Z",
+   "utc": "2026-12-01T10:34Z",
    "since_utc": "2026-12-01T09:57Z",
    "productive_min": 18,
    "deliverables": [
@@ -11089,7 +11116,9 @@
     "review_packet:ops/reviews/illinois-assisted-living-rate-increase.md",
     "pr:#131",
     "verification:984de88",
-    "review_packet:ops/reviews/live/illinois-assisted-living-involuntary-move-out.md"
+    "review_packet:ops/reviews/live/illinois-assisted-living-involuntary-move-out.md",
+    "verification:374d3f0",
+    "verification:3ea8082"
    ]
   },
   "monitor": {
