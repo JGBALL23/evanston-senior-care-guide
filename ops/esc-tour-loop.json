@@ -207,6 +207,27 @@
    "found_utc": "2026-11-29T16:50Z",
    "not_before_utc": "2026-12-12T15:00Z",
    "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
+  },
+  {
+   "id": "ACQ-377",
+   "task": "Build the DEMAND.md Open topic 'our parents want to move together, but only one of them needs assisted living or memory care' as a new guide, as a review pull request against main from claude/couple-different-care-needs-illinois (main's check-guides.js has allowed ilga.gov as a citation host since 4 Nov 2026; drafts' copy does not, which is why the 6 AM routine left the topic open on 1 Dec). Sources: the Assisted Living and Shared Housing Act and 77 Ill. Adm. Code 295 on ilga.gov (now readable from worker sessions, ACQ-366), IDPH assisted living pages; occupancy and second-occupant rules only as those sources state them; no community prices. Move the DEMAND.md line to Done is the drafts routine's file: record instead in the task result. Only when the topic is still open and its line has been open more than 30 hours (after 2026-12-02T15:45Z), and only within the day's new-page limit.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:couple-different-care-needs-illinois",
+   "evidence": "drafts DEMAND.md ## Open (commit 0cedca0, 1 Dec 2026): four public family questions on a national caregiver Q&A forum (2018-03, 2021-02, 2022-06, 2022-07); its note says it was not drafted because ilga.gov is not an allowed citation host in drafts' check-guides.js. Read 1 Dec 2026: main a376f81 check-guides.js line 63 allows ilga.gov (added 2026-11-04); drafts check-guides.js has no ilga entry. Not covered by any of the 60 guide slugs on main.",
+   "expected_tour_acquisition_value": "Couples who want to move together tour together; an Illinois answer on whether and how a couple with different care needs can live in one assisted living or memory care meets them at the decision step, next to the tour request.",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "a tested review PR against main with the guide (quotation checker FOUND for every quotation, five checks passing) and an independent reader's packet, or a verdict that the sources do not carry the topic",
+   "status": "waiting_on_data",
+   "not_before_utc": "2026-12-02T15:45Z",
+   "not_before": "the DEMAND.md line has been open 30 hours and the 6 AM routine has not written it; a new-page slot is free that Chicago day",
+   "priority": 2,
+   "score": 4.0,
+   "found_utc": "2026-12-01T12:30Z"
   }
  ],
  "completed": [
@@ -11188,9 +11209,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeyeNiaEMHii2iQcoS",
-   "utc": "2026-12-01T12:29Z",
+   "utc": "2026-12-01T12:30Z",
    "since_utc": "2026-12-01T12:27Z",
-   "productive_min": 1
+   "productive_min": 2
   },
   "monitor": {
    "last_utc": "2026-12-01T03:59Z"
@@ -16564,9 +16585,29 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 12,
    "exhausted_max_hours": 96,
-   "exhausted_until_utc": "2026-12-01T12:42Z",
-   "empty_streak": 1,
+   "exhausted_until_utc": "",
+   "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-01T12:30Z",
+     "run": "cse_014eaiSeyeNiaEMHii2iQcoS",
+     "key": "needs-couple-topic-citation-host-block",
+     "avenue": "needs",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "Question: why did the one open evidence-backed demand topic (couple who want to move together, only one needing assisted living or memory care; drafts DEMAND.md Open, 0cedca0, four public family questions on a national caregiver Q&A forum 2018-2022) stay unbuilt on 1 Dec, and is there a permitted route? Read 1 Dec 202…"
+    },
+    {
+     "utc": "2026-12-01T12:30Z",
+     "run": "cse_014eaiSeyeNiaEMHii2iQcoS",
+     "key": "search-page-one-zero-click-guides",
+     "avenue": "search",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "Question: do the live guides that sit on Google's first page with 0 clicks in the Make Search Console read of 25 Nov 2026 (period 26 Oct-22 Nov; rows only for 16-22 Nov) show a title or description fault worth a review PR? Read 1 Dec 2026: cloud.json scoreboard pages and queries; main a376f81 titles and descriptions. …"
+    },
     {
      "utc": "2026-12-01T12:29Z",
      "run": "cse_014eaiSeyeNiaEMHii2iQcoS",
