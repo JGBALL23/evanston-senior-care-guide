@@ -32,6 +32,10 @@ When the day's quotas are used, the work is not finished. Look at what already w
 | Live pages Google does not show | live 14 days or more and absent from the Search Console pages list: indexed or not, linked or not, and why | weekly |
 | How a shared link looks | the card a pasted link produces (title, description, image) for the home page and the five most-shared pages | monthly |
 
+## Every session
+
+At the start of every session read ops/strategy/inspect-log.md and open an I question (frontier-add) for every row of the rota that is past its interval or has never been looked at. Add a row to the rota when you meet something that goes out and is not on it.
+
 ## Records
 
 One line per inspection in ops/strategy/inspect-log.md: date, what, how, result. Never an email address or a private person's name in this repository; name the organization only.
