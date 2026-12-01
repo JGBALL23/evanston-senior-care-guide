@@ -228,25 +228,6 @@
    "priority": 2,
    "score": 4.0,
    "found_utc": "2026-12-01T12:30Z"
-  },
-  {
-   "id": "ACQ-392",
-   "task": "Per-guide share cards: make the picture a pasted guide link shows name that guide's own question (title on the card), generated at build time from the existing card design, as a small tested review pull request against main. Today all 64 pages share og-card.png, which promises the six-question assessment, so each of the 13 waiting post texts would show a card for a different thing than the post says.",
-   "workstream": "distribution",
-   "lane": "distribution",
-   "source": "plan",
-   "key": "distribution:per-guide-share-cards",
-   "evidence": "Inspection I09, 1 Dec 2026 (ops/strategy/inspect-log.md): og:image of /, /assisted-living-evanston/ and 12 post landing guides fetched with Facebook's crawler agent, all og-card.png; card read: 'What level of care does your parent need? Free - No signup - Six questions'. 13 post texts wait in growth.json linking to those guides. Facebook image guide read 1 Dec 2026.",
-   "expected_tour_acquisition_value": "Every shared guide link (operator posts, emails, families passing a link on) shows a picture that matches what the post promises, which should lift the click-through of each post that reaches Evanston and North Shore families; clicks are the top of the tour path.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "priority": 3,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main whose build writes one 1200x630 card per guide with the guide's h1, og:image points to it, all suites pass, three cards viewed as images; or a verdict with evidence that the change is not worth it",
-   "score": 3.0,
-   "status": "ready",
-   "found_utc": "2026-12-01T17:37Z"
   }
  ],
  "completed": [
@@ -10861,6 +10842,33 @@
    },
    "done_utc": "2026-12-01T17:31Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-392",
+   "task": "Per-guide share cards: make the picture a pasted guide link shows name that guide's own question (title on the card), generated at build time from the existing card design, as a small tested review pull request against main. Today all 64 pages share og-card.png, which promises the six-question assessment, so each of the 13 waiting post texts would show a card for a different thing than the post says.",
+   "workstream": "distribution",
+   "lane": "distribution",
+   "source": "plan",
+   "key": "distribution:per-guide-share-cards",
+   "evidence": "Inspection I09, 1 Dec 2026 (ops/strategy/inspect-log.md): og:image of /, /assisted-living-evanston/ and 12 post landing guides fetched with Facebook's crawler agent, all og-card.png; card read: 'What level of care does your parent need? Free - No signup - Six questions'. 13 post texts wait in growth.json linking to those guides. Facebook image guide read 1 Dec 2026.",
+   "expected_tour_acquisition_value": "Every shared guide link (operator posts, emails, families passing a link on) shows a picture that matches what the post promises, which should lift the click-through of each post that reaches Evanston and North Shore families; clicks are the top of the tour path.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "priority": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main whose build writes one 1200x630 card per guide with the guide's h1, og:image points to it, all suites pass, three cards viewed as images; or a verdict with evidence that the change is not worth it",
+   "score": 3.0,
+   "status": "done",
+   "found_utc": "2026-12-01T17:37Z",
+   "result": "Opened review PR #137 (branch claude/per-guide-share-cards-20261201, 119b5e8 from main): tools/make_share_cards.mjs draws share-cards/<slug>.jpg (1200x630, ~65 KB, og-card background and logo with the guide's h1; footer 'Free guide - Sources cited - Evanston, Illinois') for all 60 guides; build-guides.py only copies them to _dist/share-cards/ and points og:image (and twitter:image / og:image:alt when #136's tags exist) at them, so the build stays reproducible (second build: git status empty). Three cards viewed as images incl. the 131-character title. Not stacked on #136; different lines of build-guides.py. Checks: test.js 768/768, check-guides 4725/0, paying_nav 359/359, direct_inquiry 29/29, all tools tests pass, mobile-nav not run (websockets missing). Effect to read once posts go out: click-through per post tag.",
+   "lesson": "Pillow is broken in this environment; Playwright canvas renders cards reliably. Keep image drawing out of build-guides.py so built files stay byte-identical across machines.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #137"
+   },
+   "done_utc": "2026-12-01T17:41Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -10871,7 +10879,7 @@
   "picked": "ACQ-380 done, ACQ-381 done, ACQ-382 done, ACQ-383 done, ACQ-384 done, ACQ-385 done, ACQ-386 done, ACQ-387 done, ACQ-388 done, ACQ-389 done, ACQ-390 done, ACQ-391 dropped-verdict done",
   "why": "Worked: 3 PRs (#133 outside links, #134 VA respite, #135 publish batch), 18 frontier answers, 2 posts, reply templates; stopped: no-worthwhile-work; resume: planner 18:10Z"
  },
- "last_verified_action": "ACQ-391 done 2026-12-01T17:31Z: Read 1 Dec 2026 in a phone browser: epl.org/community-organizations-directory/ and its housing category page both answer 'The page you requested no longer exis…",
+ "last_verified_action": "ACQ-392 done 2026-12-01T17:41Z: Opened review PR #137 (branch claude/per-guide-share-cards-20261201, 119b5e8 from main): tools/make_share_cards.mjs draws share-cards/<slug>.jpg (1200x630, ~65…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -11691,9 +11699,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfCPqTWuMQu7bVC3ZD",
-   "utc": "2026-12-01T17:37Z",
+   "utc": "2026-12-01T17:41Z",
    "since_utc": "2026-12-01T17:33Z",
-   "productive_min": 4
+   "productive_min": 7,
+   "deliverables": [
+    "pr:PR #137"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-01T15:43Z"
@@ -16653,8 +16664,10 @@
     "outcome": "genuine visitors by ref tag",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
-    "open_prs": [],
-    "owner_open": 6,
+    "open_prs": [
+     137
+    ],
+    "owner_open": 7,
     "cooldown_until_utc": "2026-12-03T06:28Z",
     "last_planned_utc": "2026-12-01T06:28Z",
     "last_plan_result": "Distribution lane, 1 Dec 2026: read planner lane state, growth.json ready (27 items: post texts ready for every operator slot 2, 3, 4, 5, 6, 7, 8 and 10 Dec, the profile post from 1 Dec, six banked January texts, seven email drafts) and the 30 Nov brief (0 genuine visitors from the 30 Nov Rogers Pa…"
