@@ -13,7 +13,7 @@ Subject: Re: Free tour checklist for North Shore families comparing senior livin
 
 Hello North Shore Senior Center team,
 
-A short follow-up to my note of 18 November, which reached you from another of my addresses and with a broken link; the guide's address is https://evanstonseniorcareguide.com/ . After Thanksgiving, many adult children call because they noticed changes in a parent during the visit. I wrote a free, sourced first-week plan for Illinois families: what to write down, the yearly Medicare Wellness visit and its memory check, and the Illinois Senior HelpLine as the first call. It names no community and asks nothing of the family.
+A short follow-up to my note of 18 November, which reached you from another of my addresses and with a broken link; the guide's address is https://evanstonseniorcareguide.com/ . After Thanksgiving, many adult children call because they noticed changes in a parent during the visit. I wrote a free, sourced first-week plan for Illinois families: what to write down, the yearly Medicare Wellness visit and its memory check, and the Illinois Senior HelpLine as the first call. It names no community and asks nothing of the family. Our Evanston respite page names your Niles center as a caregiver's first call.
 
 https://evanstonseniorcareguide.com/guides/noticed-changes-in-parent-holiday-visit/?ref=em-1130x
 
@@ -22,3 +22,5 @@ If it is useful to your caregiver support families, you're welcome to share it. 
 Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
 
 Joseph Gonzales
+
+- Updated 1 Dec 2026 by the ESCG worker (cse_014eaiSdo9a9aAZ9LgFyzQoY, fallback channels avenue): one sentence added. Read 1 Dec 2026 on the Illinois Department on Aging's Family and Caregiver Resource Centers page: North Shore Senior Center - Niles is the center for Evanston and Niles Townships, and North Shore Senior Center (Northfield) for Maine, New Trier and Northfield Townships; the live guide /guides/evanston-respite-care/ names the Niles center as the first call. No new link: the email keeps one link.
