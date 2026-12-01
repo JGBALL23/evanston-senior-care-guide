@@ -246,8 +246,9 @@ SRC = {
     # kept. Every page below was read on 2026-11-05. The quarterly reports list
     # IDPH's actions under the Nursing Home Care Act, one entry per facility
     # with its name, address, survey date, violation types and fines. The
-    # Type "AA" page is cited on lig.ilga.gov because the web tool could read
-    # it there; the other three types were read on ilga.gov.
+    # Type "AA" page was first cited on lig.ilga.gov; that host answered 404
+    # on 2026-12-01, so it is cited at ILGA's /Documents/ address, which loads
+    # directly. The other three types were read on ilga.gov.
     "idph_nh": ('Illinois Department of Public Health — Nursing Homes',
                 'https://dph.illinois.gov/topics-services/health-care-regulation/nursing-homes.html'),
     "idph_nh_quarterly": ('Illinois Department of Public Health — Quarterly Reports '
@@ -259,7 +260,7 @@ SRC = {
                       'https://ilga.gov/legislation/ilcs/documents/021000450K3-210.htm'),
     "ilcs_nh_aa": ('Nursing Home Care Act, 210 ILCS 45/1-128.5 — Type “AA” '
                    'violation',
-                   'https://www.ilga.gov/legislation/ilcs/documents/021000450K1-128.5.htm'),
+                   'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K1-128.5.htm'),
     "ilcs_nh_a": ('Nursing Home Care Act, 210 ILCS 45/1-129 — Type “A” violation',
                   'https://ilga.gov/legislation/ilcs/documents/021000450K1-129.htm'),
     "ilcs_nh_b": ('Nursing Home Care Act, 210 ILCS 45/1-130 — Type “B” violation',
