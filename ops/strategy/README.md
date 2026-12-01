@@ -52,7 +52,7 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - Ries and Trout, positioning: the one word or phrase this guide can own in a family's mind.
 - ~~Google's own guidance on people-first content and its questions for self-assessment, applied to the five Evanston pages.~~ (S17, 1 Dec)
 - ~~A teardown of the first search results for the query with the most impressions (does Medicare cover assisted living): what the pages above ours do that ours does not.~~ (L05, 1 Dec)
-- How Area Agencies on Aging, libraries and senior centers choose the outside resources they list, from their own published criteria.
+- ~~How Area Agencies on Aging, libraries and senior centers choose the outside resources they list, from their own published criteria.~~ (F31, L10, 1 Dec)
 - Published practice of professional referral in senior living (hospital case managers, elder-law firms, care managers): what makes a referrer pass something on.
 - ~~The year's calendar of family decisions (after the holidays, tax season, spring moves, Medicare enrollment in autumn): which month has no guide and no post planned.~~ (S19, 1 Dec)
 
@@ -101,3 +101,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - L07 Seth Godin, permission (1 Dec 2026): act. The one reminder keeps its promise today, but its date passes on 11 Jan 2027 with nothing to replace it: ACQ-394 queued, rota row added. ops/strategy/L07-permission-reminder.md
 - L08 How Evanston Now and the RoundTable ask a reader back (1 Dec 2026): drop. Exact send times, local beats, past issues shown before the ask; ours already shows before it asks, and the reply-time gap is L02a. ops/strategy/L08-local-news-sign-up.md
 - L09 Implementation intentions, if-then plans (1 Dec 2026): watch. Strong goals plus a named day help most; a two-line plan for the checklist is drafted but held by the 30-visitor rule (2 checklist opens in 28 days). ops/strategy/L09-if-then-plans.md
+- L10 How libraries choose listed resources (1 Dec 2026): drop. State and DuPage lists state no criteria; North Shore libraries reach caregivers by programs, not lists; no route near Evanston. ops/strategy/L10-library-resource-guides.md
