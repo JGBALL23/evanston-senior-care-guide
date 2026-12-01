@@ -16058,8 +16058,8 @@
    {
     "utc": "2026-11-29T15:45Z",
     "by": "supervisor",
-    "rule": "NEVER IDLE (owner 30 Nov 2026: \"You have to find [...] work no matter [...] what\"; 1 Dec: \"just because the quotas are done doesn't mean you're done\"). Daily limits cap what goes OUT, never what you prepare or check. When nothing is due, in this order: (1) INSPECT what already went out, as its recipient meets it (ops/strategy/INSPECT.md: sent emails, replies, links, the tour path, posts, printables, search results). A zero result is a reason to inspect, never a verdict. (2) FACEBOOK post texts for the next slots. (3) REFERRERS: follow-ups, new referrers, proposals (Gmail drafts 2 a day). (4) LIVE PAGES, 3 a Chicago day. (5) NEW PAGES, 4 a Chicago day incl. the 6 AM page. (6) STRATEGY LAB: open S and I questions of planner/frontier. Then build what you found (BUILD WHAT YOU FIND). Never close 'nothing to do' while an INSPECT item is overdue. Site rules, readers, gates unchanged.",
-    "revised_utc": "2026-12-01T16:03Z"
+    "rule": "NEVER IDLE (owner 30 Nov 2026: \"You have to find [...] work no matter [...] what\"; 1 Dec: \"just because the quotas are done doesn't mean you're done\"). Limits cap what goes OUT, never what you prepare, check or learn. When nothing is due, in order: (1) INSPECT what already went out, as its recipient meets it (ops/strategy/INSPECT.md). A zero result is a reason to inspect, never a verdict. (2) LEARN AND APPLY (ops/strategy/LEARN.md): one source, one thing applied the same session, the next two queued. (3) FACEBOOK post texts for the next slots. (4) REFERRERS: follow-ups, new referrers, proposals (Gmail drafts 2 a day). (5) LIVE PAGES, 3 a Chicago day. (6) NEW PAGES, 4 a Chicago day incl. the 6 AM page. Open S, I and L questions of planner/frontier are due work. Then BUILD WHAT YOU FIND. Never close 'nothing to do' while an INSPECT or LEARN item is open. Site rules, readers, gates stay.",
+    "revised_utc": "2026-12-01T16:19Z"
    },
    {
     "utc": "2026-12-01T01:08Z",
@@ -17870,7 +17870,7 @@
   "frontier": {
    "enabled": true,
    "min_per_session": 1,
-   "per_day": 36,
+   "per_day": 16,
    "why": "Joseph, 26 Nov 2026 19:00 Chicago: \"My goal is to build a reliable, autonomous AI workforce that continuously grows Evanston Senior Care Guide over the next 12 months.\" \"Proactively discover and execute high-value business opportunities.\" \"Continuously replenish your own backlog instead of waiting for instructions.\" \"Prioritize qualified traffic, customer acquisition, inquiries, tours, and revenue.\" \"Build upon previous work so improvements compound over time.\" \"Do not create meaningless work just to remain active. However, an empty queue, discovery cooldown, or pending approval should not prevent you from exploring genuinely new opportunities.\" \"Think about what 365 consecutive days of meaningful business improvements could accomplish.\"",
    "how": "Procedure step 7, FRONTIER. Status shows frontier.due and frontier.next. Each question is a genuinely new kind of opportunity with the evidence to read and the output allowed. Answer it once: start explore:frontier:<id>, do the research, put every candidate through the gate, add what passes, then explore frontier:<id> --avenue frontier --verdict act|watch|drop --candidates N --added N --result TEXT. A drop or a watch is a complete result. Add a new question with frontier-add only when evidence found on the way points to a kind of opportunity that is neither in this list nor on the opportunity map; a rewording is refused. close refuses no-worthwhile-work while frontier.due holds.",
    "questions": [
@@ -18682,6 +18682,54 @@
      "why": "A dead number on a page that promises checked sources is worse than no number.",
      "status": "open",
      "added_utc": "2026-12-01T16:03Z",
+     "added_by": "supervisor"
+    },
+    {
+     "id": "L01",
+     "priority": 1,
+     "lever": "learn from a teacher, apply today",
+     "question": "LEARN (ops/strategy/LEARN.md). Take the next lesson of Alex Hormozi's free $100M Leads course that no S note has covered yet (S02 took the lead sources, S18 took More Better New). Read the lesson itself. What is the one thing in it that would bring a tour request sooner for a site with about 5 visitors a day, and what is the smallest honest version of it that can go live, or go to the operator, today?",
+     "evidence": "acquisition.com/training/leads, the free course read for notes S02 and S18 on 1 Dec 2026. Scoreboard: 0 to 5 genuine visitors a day and 0 tour requests since 22 Nov. Note S11: the constraint is reach.",
+     "output": "The note in ops/strategy/; the one thing applied in this same session (a fix pull request, a post text, an email draft, a printable or one line for Joseph); and, before closing, the next teacher question and the next company question added with frontier-add.",
+     "why": "Owner, 1 Dec 2026: \"I would even look at any other company's and find out how they do it. Once I learn, i apply it immediately\".",
+     "status": "open",
+     "added_utc": "2026-12-01T16:19Z",
+     "added_by": "supervisor"
+    },
+    {
+     "id": "L02",
+     "priority": 1,
+     "lever": "how the top directory wins the inquiry",
+     "question": "LEARN. Walk the inquiry path of the national directory that ranks highest today for 'assisted living Evanston IL', as a daughter on a phone would: what the first screen shows, what it asks for and when, what it says happens after the form, every place a telephone number appears. Which single mechanism gets them the inquiry that our path lacks, and what is our honest version of it, with no call centre, no sign-up wall and no pressure?",
+     "evidence": "Benchmarks lens, 28 Nov 2026: directories hold the top results for 'assisted living Evanston IL' and 'memory care Evanston Illinois'. Our path, note S11: 34 genuine visitors in nine measured days, 1 tour-form view, 0 requests.",
+     "output": "The note in ops/strategy/; the one thing applied in this same session (a fix pull request, a post text, an email draft, a printable or one line for Joseph); and, before closing, the next teacher question and the next company question added with frontier-add.",
+     "why": "Owner, 1 Dec 2026: \"I would even look at any other company's and find out how they do it. Once I learn, i apply it immediately\".",
+     "status": "open",
+     "added_utc": "2026-12-01T16:19Z",
+     "added_by": "supervisor"
+    },
+    {
+     "id": "L03",
+     "priority": 2,
+     "lever": "local communities' own tour pages",
+     "question": "LEARN. Open the tour or contact page of three senior living communities in or beside Evanston, taken from the first results page for 'senior living Evanston IL'. As a family member: how many taps from the home page to asking for a visit, what does the page say will happen next and how soon, what reassurance sits beside the form, and what can be done without giving a phone number? What do all three do that our tour request screen does not? Describe mechanics only, as LEARN.md requires.",
+     "evidence": "Notes S01 and S10, 1 Dec 2026: our form does not say when an inquiry is read or what contact follows. Our tour request starts from the home page and /assisted-living-evanston/.",
+     "output": "The note in ops/strategy/; the one thing applied in this same session (a fix pull request, a post text, an email draft, a printable or one line for Joseph); and, before closing, the next teacher question and the next company question added with frontier-add. Anything that needs the tour form's own text goes to Joseph as one line.",
+     "why": "Owner, 1 Dec 2026: \"I would even look at any other company's and find out how they do it. Once I learn, i apply it immediately\".",
+     "status": "open",
+     "added_utc": "2026-12-01T16:19Z",
+     "added_by": "supervisor"
+    },
+    {
+     "id": "L04",
+     "priority": 2,
+     "lever": "other businesses that live on tours",
+     "question": "LEARN. Private schools and child care centers also depend on a booked visit after a rare family decision. Read how two well-regarded ones near Evanston invite a tour on their own sites (the page before the form, the form itself, the confirmation) and one article by an admissions or enrollment practitioner on what raises tour bookings. What do they do before, on and after the form that carries over to a family choosing senior care?",
+     "evidence": "No note so far looks outside senior living (S01 to S21, F21). Our tour path, note S11: 1 tour-form view from 34 genuine visitors.",
+     "output": "The note in ops/strategy/; the one thing applied in this same session (a fix pull request, a post text, an email draft, a printable or one line for Joseph); and, before closing, the next teacher question and the next company question added with frontier-add.",
+     "why": "Owner, 1 Dec 2026: \"I would even look at any other company's and find out how they do it. Once I learn, i apply it immediately\".",
+     "status": "open",
+     "added_utc": "2026-12-01T16:19Z",
      "added_by": "supervisor"
     }
    ],
@@ -19516,6 +19564,12 @@
    "by": "owner (in the supervising chat, Tue 1 Dec 2026 09:58 Chicago)",
    "decision": "\"but how about our conversation about how there's so many things you can think of on how to improve the business. just ebcause the quotas are done doesn't mean you're done\"",
    "effect": "NEVER IDLE revised: inspection of what already went out comes first when nothing is due (ops/strategy/INSPECT.md, questions I01 to I08). No quota was changed."
+  },
+  {
+   "utc": "2026-12-01T16:19Z",
+   "by": "owner (in the supervising chat, Tue 1 Dec 2026 10:11 Chicago)",
+   "decision": "\"I want 24/7 work every 15min from make.com and there's always something to do. Even if the quotas are met, there is always another way to improve. Like if it were me, i would've looked up ways on how to improve my chances to get more tours. I would watch some alex hormozi's videos to see what he says so i can apply it to the business. I would even look at any other company's and find out how they do it. Once I learn, i apply it immediately\"",
+   "effect": "ops/strategy/LEARN.md (learn from a teacher or a company, apply one thing the same session, queue the next two); NEVER IDLE revised; questions L01 to L04 opened; frontier per_day 36 to 16 as the pace the owner's Claude plan can carry; Make start allowance ops_per_day 120 to 150."
   }
  ],
  "strategy": {
