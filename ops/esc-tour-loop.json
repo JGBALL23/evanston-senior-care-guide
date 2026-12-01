@@ -228,6 +228,25 @@
    "priority": 2,
    "score": 4.0,
    "found_utc": "2026-12-01T12:30Z"
+  },
+  {
+   "id": "ACQ-392",
+   "task": "Per-guide share cards: make the picture a pasted guide link shows name that guide's own question (title on the card), generated at build time from the existing card design, as a small tested review pull request against main. Today all 64 pages share og-card.png, which promises the six-question assessment, so each of the 13 waiting post texts would show a card for a different thing than the post says.",
+   "workstream": "distribution",
+   "lane": "distribution",
+   "source": "plan",
+   "key": "distribution:per-guide-share-cards",
+   "evidence": "Inspection I09, 1 Dec 2026 (ops/strategy/inspect-log.md): og:image of /, /assisted-living-evanston/ and 12 post landing guides fetched with Facebook's crawler agent, all og-card.png; card read: 'What level of care does your parent need? Free - No signup - Six questions'. 13 post texts wait in growth.json linking to those guides. Facebook image guide read 1 Dec 2026.",
+   "expected_tour_acquisition_value": "Every shared guide link (operator posts, emails, families passing a link on) shows a picture that matches what the post promises, which should lift the click-through of each post that reaches Evanston and North Shore families; clicks are the top of the tour path.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "priority": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main whose build writes one 1200x630 card per guide with the guide's h1, og:image points to it, all suites pass, three cards viewed as images; or a verdict with evidence that the change is not worth it",
+   "score": 3.0,
+   "status": "ready",
+   "found_utc": "2026-12-01T17:37Z"
   }
  ],
  "completed": [
@@ -11672,8 +11691,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfCPqTWuMQu7bVC3ZD",
-   "utc": "2026-12-01T17:33Z",
-   "since_utc": "2026-12-01T17:33Z"
+   "utc": "2026-12-01T17:37Z",
+   "since_utc": "2026-12-01T17:33Z",
+   "productive_min": 4
   },
   "monitor": {
    "last_utc": "2026-12-01T15:43Z"
@@ -16601,9 +16621,10 @@
      127,
      131,
      133,
-     134
+     134,
+     136
     ],
-    "owner_open": 3,
+    "owner_open": 4,
     "cooldown_until_utc": "2026-12-02T10:04Z",
     "last_planned_utc": "2026-11-29T10:04Z",
     "last_plan_result": "Checked 29 Nov 2026 on a clone of main f6ef68e (package #102, merged 09:44 UTC): node test.js 768/768 passed; node check-guides.js 3797 passed, 0 failed; check-mobile-nav.py reports the portable suites only. Live sitemap: 49 URLs, every one HTTP 200. check-citations.sh: 173 citations, 15 'dead', al…"
@@ -17133,6 +17154,16 @@
    "exhausted_until_utc": "",
    "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-01T17:37Z",
+     "run": "cse_014eaiSfCPqTWuMQu7bVC3ZD",
+     "key": "quality-shared-link-cards",
+     "avenue": "quality",
+     "lane": null,
+     "candidates": 2,
+     "added": 1,
+     "result": "Inspection I09 (how a shared link looks), 1 Dec 2026: fetched with Facebook's crawler agent the home page, /assisted-living-evanston/, /guides/ and the 12 guides the waiting post texts link to; downloaded og-card.png (1200x630) and viewed it; read Facebook's sharing image guide. Candidate 1, missing og:image:width/hei…"
+    },
     {
      "utc": "2026-12-01T17:32Z",
      "run": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
