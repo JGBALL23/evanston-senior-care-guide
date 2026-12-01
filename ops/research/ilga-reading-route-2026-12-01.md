@@ -2,6 +2,27 @@
 
 Written by the supervising session on 1 Dec 2026, after ACQ-334, ACQ-118, ACQ-243 and ACQ-238 were postponed because "ilga.gov is unreadable (curl 000, WebFetch 503)". It is readable. The addresses matter.
 
+## SOLVED, 1 Dec 2026 (ACQ-366, worker session cse_014eaiSeHp11XgMNnJ9in5uP): curl reads ilga.gov with full certificate validation
+
+1. The proxy does not re-sign ilga.gov: `openssl s_client` through it shows the server's own certificate (CN *.ilga.gov, issuer "Sectigo Public Server Authentication CA OV R40", valid to 23 Dec 2026) and verify error 20/21. So the fix is client side.
+2. The certificate's own "CA Issuers" address is http://crt.sectigo.com/SectigoPublicServerAuthenticationCAOVR40.crt. Fetched it (DER, converted to PEM): subject "Sectigo Public Server Authentication CA OV R40", issuer "Sectigo Public Server Authentication Root R46", valid 14 May 2025 to 13 May 2040, SHA-256 8E:B2:F1:7D:66:89:41:C3:9A:7F:CA:0C:EE:12:7A:E0:EB:AF:44:46:10:63:1C:CA:3C:D1:9E:AB:46:C5:82:4A. Stored at ops/certs/sectigo-public-server-authentication-ca-ov-r40.pem.
+3. `openssl verify -CAfile /etc/ssl/certs/ca-certificates.crt -untrusted <intermediate> <server cert>` = OK (the root R46 is in the system store). Same with /root/.ccr/ca-bundle.crt.
+4. HOW TO READ: `cat /root/.ccr/ca-bundle.crt /tmp/loop/ops/certs/sectigo-public-server-authentication-ca-ov-r40.pem > /tmp/ilga-bundle.pem`, then `curl -sS -L -A "Mozilla/5.0" --cacert /tmp/ilga-bundle.pem URL`. Never -k. (The plain curl user agent gets HTTP 403 "Automated Request Blocked" on www.ilga.gov; that page points automated clients to the public file repository, ftp.ilga.gov.)
+
+### Addresses that return the CURRENT text with full validation (1 Dec 2026)
+
+| What | Address | Result |
+|---|---|---|
+| 210 ILCS 9/90 | https://www.ilga.gov/Documents/legislation/ilcs/documents/021000090K90.htm | 200; "(Source: P.A. 104-191, eff. 1-1-26 .)" |
+| 210 ILCS 9/90 | https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K90.html (ILGA's public file repository, "synchronized nightly from ILGA production systems") | 200; "(Source: P.A. 104-191, eff. 1-1-26.)". Unlike the old ilga.gov/ftp/ILCS copy above, ftp.ilga.gov is CURRENT |
+| 77 Ill. Adm. Code 295.2030 | https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20300R.html | 200 |
+| Public Act 104-0191 | https://ftp.ilga.gov/Public%20Acts/104/104-0191.htm | 200 |
+| other registered sections | /Documents/legislation/ilcs/documents/ + 021000090K10, K15, K85, K110, 021000040K15, 021000450K1-129, 021000450K3-210 | 200 each |
+
+### NEW FINDING: the registered statute addresses return 404
+
+With the verified chain and user agent "Mozilla/5.0" (what check-citations.sh sends), all 11 statute addresses registered in build-guides.py on main in the shape https://(www.|lig.)?ilga.gov/legislation/ilcs/documents/FILE.htm, and lrb.ilga.gov/legislation/ilcs/documents/021000090K90.htm, return HTTP 404 (ILGA's own "Error" page), while the same FILE under /Documents/legislation/ilcs/documents/ returns 200. The two other registered ilga.gov addresses (PublicActs/View/104-0589, ftp/JCAR/.../077002950A10200R.html) return 200. Not confirmed in a browser: headless Chromium through this session's proxy gets 502 "upstream request failed" for every ilga.gov address. If a browser confirms the 404, these are dead citations on live guides and their correction is a normal source correction in a review pull request (route step 7).
+
 ## CORRECTION, 1 Dec 2026 09:50Z: the WebFetch route works only from the supervising session
 
 WebFetch from a worker session returns HTTP 503 on every address below (worker records, 1 Dec 06:17Z), and curl stops on the missing intermediate certificate (exit 60). The supervising session's WebFetch is run somewhere else, which is why the pages loaded for it. Its own shell gets the same curl error as the worker: verify result 20 on lrb.ilga.gov and my.ilga.gov, 1 Dec 09:45Z. So steps 2 and 4 of "The route" below do not work from a worker session yet. Task ACQ-366 tries the fix the header of check-citations.sh names: supplying the missing intermediate certificate, verified against the system trust store, never with certificate checking off. Everything else on this page stands: what was read, the out-of-date /ftp/ILCS copy, the law change of 1 January 2026, the rule that pages citing ilga.gov stay off drafts, and the browser check before merging.
