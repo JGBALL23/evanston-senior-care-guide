@@ -10467,10 +10467,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-01T13:58Z",
+  "utc": "2026-12-01T15:01Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "-",
-  "why": "Worked: NEVER IDLE list checked, all of today's quotas used and every parked study fix live; stopped: no-worthwhile-work; resume: PJ02 project step 15:00Z, monitor 15:59Z"
+  "picked": "project:PJ02 step (waiting, 2 Dec 06:00Z); project:PJ03 steps x2 (waiting, 2 Dec 15:14Z); project:PJ09 step (waiting, 5 Dec 15:00Z)",
+  "why": "Worked: PJ02 tip pages live, RoundTable draft due 2 Dec; 4 Facebook texts for 11-14 Dec; PJ09 posts already queued. stopped: no-worthwhile-work; resume: 15:59Z monitor"
  },
  "last_verified_action": "ACQ-378 done 2026-12-01T13:15Z: Proposal ops/proposals/mow-nei-who-to-call-sheet.md ready for the outreach operator: Meals on Wheels Northeastern Illinois (Evanston), first offer anywhere of …",
  "last_stop": {
@@ -11235,20 +11235,68 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdksQNGx7TMD4ZGP2L",
-   "utc": "2026-12-01T15:00Z",
-   "since_utc": "2026-12-01T14:57Z",
-   "productive_min": 1,
-   "deliverables": [
-    "project:PJ02 execute",
-    "project:PJ03 execute",
-    "project:PJ03 execute"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-01T03:59Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdksQNGx7TMD4ZGP2L",
+    "start_utc": "2026-12-01T14:57Z",
+    "end_utc": "2026-12-01T15:01Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: PJ02 tip pages live, RoundTable draft due 2 Dec; 4 Facebook texts for 11-14 Dec; PJ09 posts already queued. stopped: no-worthwhile-work; resume: 15:59Z monitor",
+    "done": 0,
+    "changed": 5,
+    "tasks": "project:PJ02 step (waiting, 2 Dec 06:00Z); project:PJ03 steps x2 (waiting, 2 Dec 15:14Z); project:PJ09 step (waiting, 5 Dec 15:00Z)",
+    "next": "no",
+    "wake_minutes": 30,
+    "next_due_utc": "2026-12-01T15:59Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.5,
+    "budget_used_hours_7d": 14.1,
+    "productive_min": 1,
+    "deliverables": [
+     "project:PJ02 execute",
+     "project:PJ03 execute",
+     "project:PJ03 execute",
+     "project:PJ09 build"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Make GSC read 25 Nov already recorded (skipped). Ready queue empty; plan cooling to 18:10Z; sweeps due from 17:13Z; backlog discovery resting to 2 Dec 00:35Z; frontier: no open questions; project discovery not due. Projects: PJ02, PJ03, PJ09 stepped; others waiting on dates or merges. NEVER IDLE: (1) Facebook texts done to 14 Dec; (2) Gmail draft cap for 1 Dec Chicago day used, RoundTable tip A draft left for 2 Dec; (3) live-page PRs today at cap; (4) new pages today at cap; (5) strategy studies S01-S21 explored, no parked fix found.",
+    "resume_when": "Monitor due 15:59Z; sweep publish-ready 17:13Z; planner 18:10Z; PJ02 RoundTable draft after 2 Dec 06:00Z; package cut 2 Dec 05:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 34,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 4,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScMCaxjirj8KQU3P1J",
     "start_utc": "2026-12-01T13:57Z",
@@ -15927,60 +15975,12 @@
      "explored": [],
      "open_left": 0
     }
-   },
-   {
-    "run": "cse_014eaiSddUeMjnHqKdcHsnn4",
-    "start_utc": "2026-11-28T07:27Z",
-    "end_utc": "2026-11-28T07:28Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: build plan and sweeps asset-gaps, live-accuracy found nothing new (same 25 Nov GSC read; ilga.gov still unreadable); stopped: no-worthwhile-work; resume: backlog discovery 08:26Z",
-    "done": 0,
-    "changed": 3,
-    "tasks": "-",
-    "next": "no",
-    "wake_minutes": 30,
-    "next_due_utc": "2026-11-28T08:26Z",
-    "plan_due": false,
-    "saturated": [
-     "demand"
-    ],
-    "budget_used_hours_24h": 1.8,
-    "budget_used_hours_7d": 8.2,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "plan build: 0 (evidence unchanged, cooling until 19:28Z); sweep asset-gaps: 0; sweep live-accuracy: 0 (check-illinois-inspection-records blocked by ilga.gov TLS/503), recheck 30 Nov; frontier: list empty (20 explored, open 0); backlog fallback resting until 08:26Z after the last session's exhausted conclusion; projects: none due (PJ01 waits on #96 live); publish cooling until 18:46Z; search and technical cooling until 29 Nov 06:3xZ; demand saturated (ACQ-118 open); package cut done today; GSC payload 25 Nov read already recorded; monitor not due (last 05:58Z)",
-    "resume_when": "backlog discovery due 2026-11-28T08:26Z; monitor 17:58Z; a new Make Search Console read; Joseph merging #91",
-    "sweep_due_left": [],
-    "sessions_24h": 9,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    }
    }
   ],
   "next": {
-   "written_utc": "2026-12-01T13:58Z",
+   "written_utc": "2026-12-01T15:01Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-01T15:00Z",
-     "what": "project step"
-    },
     {
      "utc": "2026-12-01T15:59Z",
      "what": "monitor"
@@ -16000,6 +16000,10 @@
     {
      "utc": "2026-12-01T20:57Z",
      "what": "sweep angle draft-review"
+    },
+    {
+     "utc": "2026-12-02T00:13Z",
+     "what": "sweep angle channel-yield"
     }
    ]
   },
@@ -16029,7 +16033,7 @@
    "owner_actions": [],
    "note": "2026-12-01T10:22Z third cut of 1 Dec by the ESCG worker (cse_014eaiSeHp11XgMNnJ9in5uP, after ACQ-243/367/368): new package #129 from main a376f81 merging #128 (Life Plan contracts guide, e061818, Corrections verified); build clean, every suite passes (check-mobile-nav not run: browser), quotecheck 4/4; #127 left OUT as decision A. | 2026-12-01T10:06Z second cut of 1 Dec by the ESCG worker (cse_014eaiSeHp11XgMNnJ9in5uP, after ACQ-366): package #123 merged at 09:50Z, so the package is #127 alone (check-citations.sh supplies the verified ilga.gov intermediate); every suite passes (check-mobile-nav not run: browser); #127 title and body rewritten in place. Previous package: #123 (merged 2026-12-01T09:50Z, a376f816). | 2026-12-01T06:28Z fourth cut by the ESCG worker (cse_014eaiSbL37PCNmHXHrQzW92, after ACQ-364): batch #120 at 9336734 (pay-for-memory-care-illinois ported; Corrections verified) merged into #123; built-file conflict in _dist/guides/index.html resolved by rebuilding -> 4887497; rebuild clean (64 URLs), every suite passes (check-mobile-nav not run: websockets), quotecheck 16/16; #120 and #123 titles and bodies rewritten in place. | 2026-12-01T06:10Z third cut by the ESCG worker (cse_014eaiSd6ZHoFSF4wtVLQd2v, after ACQ-358/360): #126 at 5fea763 (A2 added and verified) merged into #123 -> c2091ea; rebuild clean, every suite passes, quotecheck 16/16; #123 body rewritten in place. | 2026-12-01T06:05Z second cut by the ESCG worker (cse_014eaiSd6ZHoFSF4wtVLQd2v, after ACQ-325/331/332): #124 (14b585b, accuracy, verified), #125 (22e73ba), #126 (244f5e6, verified) merged into #123 without conflict -> 6254cfc; rebuild clean (63 URLs), every suite passes (check-mobile-nav not run: websockets), quotecheck 13/13 and 13/13; #123 title and body rewritten in place. | 2026-12-01T05:03Z first cut by the ESCG worker (cse_014eaiSd6ZHoFSF4wtVLQd2v, ACQ-352 with ACQ-322): new package #123 from main 12499a5 merging #120 (4e7e675), #106 (7ec720e), #109 (38d3228), #112 (0f72972), #121 (b49d407), #122 (8c020a0); built-file conflicts only (_dist/guides/index.html on #106 and #109) resolved by rebuilding; one rebuild commit so byline and assessment name reach the new guides -> 6367391; rebuild clean (63 URLs), every suite passes (check-mobile-nav not run: websockets), quotecheck 48/48 FOUND on the five new guides. | 2026-11-30T10:16Z second cut by the ESCG worker (cse_014eaiSao23oSz82u9bb61X7, ACQ-322) after #114 merged at 09:48Z: new package #119 from main 4752c12 with #105 at 851e5f3 (main merged into #105: SOURCES-LIST UNION in SRC and GUIDES; RELATED of illinois-nursing-home-resident-rights per the supervisor's keep-both decision: bed-hold kept, nursing-homes-evanston replaces illinois-care-facility-complaint, which the page text already links) -> bbbc729; rebuild clean (58 URLs), all suites pass (check-mobile-nav not run: websockets), quotecheck 1/1. | 2026-11-30T09:19Z sixth cut by the ESCG worker (cse_014eaiSe5wNUBxHLWf7WibG9, after ACQ-320): #118 at 9486de1 (illinois-advance-directive-power-of-attorney search title and description) merged into #114 without conflict -> 0a46dae; rebuild clean, all suites pass (check-mobile-nav not run: websockets), quotecheck 5/5; #114 title and body rewritten in place. | 2026-11-30T07:30Z fifth cut by the ESCG worker (cse_014eaiSbYCr8LqoFfqd1ZK8B, after A"
   },
-  "next_discovery": "Next: PJ02 project step 15:00Z (tip go-checks), monitor 15:59Z, sweeps from 17:13Z, ACQ-377 couple guide 2 Dec 15:45Z. PJ08: printable live; first offer prepared (Meals on Wheels NEI, Gmail draft from 2 Dec); professionals page waits for a reply. Drafts check-guides.js lacks main ilga.gov allowlist entry (for the supervising session).",
+  "next_discovery": "Monitor due 15:59Z (measure fb-rp-1130 +24h); sweeps publish-ready 17:13Z and asset-gaps 17:27Z; planner 18:10Z; package cut 2 Dec 05:00Z; PJ02 RoundTable tip A Gmail draft after 2 Dec 06:00Z; Facebook texts ready to 14 Dec (next: 15 Dec Lake Forest).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -18944,7 +18948,7 @@
     "metric": "Genuine visitors, checklist opens and tour-form views from posts that use the calculator as their hook; outside pages that link to it.",
     "why": "30 Nov 2026 (corrected 00:24Z; each item re-read in the records). Facebook groups are the only channel with visitors: 21 of 33 genuine visitors in the 7 Chicago days 23-29 Nov (ops/cloud.json scoreboard.daily). The operator may not post the same text twice within 7 days, so every week needs a new hook. Whether a cost hook pulls is NOT known: experiment E1 (cost-guide hook, Wilmette, 18 Nov) has no recorded result; its link tag was malformed on 7 of 9 landings (ops/cloud.json opportunities, OP1-wil-link-tag) and the operator was stopped from 19 Nov 16:22Z to 21 Nov 02:25Z, across both measuring times. The only query in the 25 Nov Search Console read that names a town is 'assisted living cost evanston il' (5 impressions, position 78). The owner on 29 Nov: \"how about other stuff that focuses on getting us tours\". Supervisor's judgment, NOT evidence: a tool that gives a family its own number is a stronger offer in a post than an article. The kill rule tests it; the first post with it must carry a clean tag so that it can be measured.",
     "plan": "1. One page with a calculator: kind of care, number of years, yearly increase; the result from the survey medians for the Chicago area that the cost guide already cites, with source and date. It says plainly that it is an estimate and shows no community's own prices. Nothing the visitor enters is stored or sent. 2. One Facebook post text that uses it as the hook, for the operator. 3. Measure by tag.",
-    "next_step": "After #115 is live: write one Facebook post text for the operator that uses the calculator as its hook, with a clean ?ref= tag (fb-<group>-<MMDD>-calc), for the next calendar slot whose group has not seen a cost hook; then measure genuine visitors, checklist opens and tour-form views from that tag at +24h/+48h.",
+    "next_step": "Measure fb-hp-1204 at +24h/+48h from its post time (not before 5 Dec 15:00Z) and fb-nsh-1210 (not before 11 Dec 15:08Z): genuine visitors, checklist opens and tour-form views from each tag, from the monitor's per_tag; if both bring under 3 genuine visitors, record that cost hooks underperform in those groups and stop adding calculator posts; if one brings 5+, prepare one more calculator text for the next group without a cost hook.",
     "kill_when": "By 15 Jan 2027: three posts with the calculator as hook and fewer than 10 genuine visitors from them in total.",
     "id": "PJ09",
     "status": "waiting",
@@ -18963,10 +18967,16 @@
       "run": "cse_014eaiSbpGEwmv1cHqCCxptd",
       "result": "Step 2 done: review PR #115 (branch claude/care-cost-calculator, head 2315bf9), opened 30 Nov 06:00Z (30 Nov Chicago page slot; first commit made 05:51Z, 23:51 on 29 Nov Chicago, noted in the PR). New page /guides/senior-care-cost-calculator/ via build-guides.py with its own /calc.js (arithmetic only; no request, nothing stored). Figures re-read 30 Nov 2026 from the CareScout 2025 state tables PDF and the methodology PDF: IL yearly $74,628 assisted living, $99,645 / $110,595 nursing home (daily rate x 365 per methodology), $82,368 home care (44 h x 52 wk, $36/h), $23,725 adult day (5 d x 52 wk, $91/d); added to F with a dated comment. Payer scope stated per kind of care (methodology: private pay for assisted living; private pay or community subsidy for adult day; no payer named for nursing homes and home care). Static figures for no-JS readers; checklist block and existing tour-ask line beside the result. Tests: new tools/test_cost_calculator.mjs (33 checks, worked examples $223,884 and $230,668); check-guides.js CL_SLUGS re-pinned (Tests changed). All suites pass (check-mobile-nav not run here). Independent readers in this session: review (publish-ready after corrections, 3 corrections), check of 08eb9ac (reopened 2), check of 2315bf9: Corrections verified. Browser check at 390px clean.",
       "stage": "build"
+     },
+     {
+      "utc": "2026-12-01T15:01Z",
+      "run": "cse_014eaiSdksQNGx7TMD4ZGP2L",
+      "result": "Step 3 (distribution) already covered, checked 1 Dec 2026: the calculator is live (/guides/senior-care-cost-calculator/ returns 200), and two checked post texts that use it as their hook wait in growth.json ready for the operator: P-HP-1204 (fb-hp-1204, Fri 4 Dec, Highland Park, a group that has seen no cost hook) and P-NSH-1210 (fb-nsh-1210, Thu 10 Dec, North Shore, its earlier posts were assessment and OEP). Their tags follow the calendar's fb-<group>-<MMDD> form rather than the -calc suffix; each is unique to the calculator post, so no new text is written (a third would repeat a hook inside the 7-a-week cap). Nothing sent by the worker.",
+      "stage": "build"
      }
     ],
-    "updated_utc": "2026-11-30T06:00Z",
-    "not_before_utc": "2026-12-01T15:00Z",
+    "updated_utc": "2026-12-01T15:01Z",
+    "not_before_utc": "2026-12-05T15:00Z",
     "priority": 3
    },
    {
