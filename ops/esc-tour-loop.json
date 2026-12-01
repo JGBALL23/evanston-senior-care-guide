@@ -167,31 +167,6 @@
    "found_utc": "2026-11-27T20:17Z"
   },
   {
-   "id": "ACQ-212",
-   "task": "Build a guide on drafts: can we deduct our parent's assisted living or memory care costs as a medical expense on federal taxes, and who claims it (the parent or the child who pays)?",
-   "workstream": "demand",
-   "lane": "demand",
-   "source": "plan",
-   "key": "demand:assisted-living-tax-deduction",
-   "evidence": "Questions families asked in public: national tax-software community forum 2020-03-05 (memory care for a spouse's mother, cost shared by siblings) and 2024-06-16 (mother in assisted living); national retiree community forum 2023-03-01 (what portion of assisted living fees is deductible). Official source read 2026-11-28: IRS Publication 502 (2025 returns): nursing home medical care, qualified long-term care services for a chronically ill individual under a plan of care, 7.5% of AGI floor. Not covered by any slug on main or drafts (build-guides.py read 2026-11-28) nor DEMAND.md Open/Done.",
-   "expected_tour_acquisition_value": "families already budgeting for assisted living or memory care learn what part of the cost is deductible, which lowers the net cost of a move and keeps them on the site's cost and tour path",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker (research and preparation only)",
-   "done_when": "guide built with build-guides.py on drafts under ROUTINE.md (or the topic entered in DEMAND.md Open when the session cannot finish a build), five checks and quotecheck pass, DEMAND line in Done in the build commit, review:<slug> task added",
-   "score": 3.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-11-28T06:45Z",
-   "waiting_for": "The supervising session (not Joseph): drafts must allow irs.gov before this guide can be built there. Checked 2026-12-01T01:32Z: #104 put irs.gov into check-guides.js PRIMARY_HOSTS on main only; drafts' check-guides.js (last changed 9fefaa8) still lists medicare.gov, cms.gov, illinois.gov, va.gov, assets.carescout.com, and ROUTINE.md (drafts and main) still says under Allowed citation hosts 'Nothing else may appear in a Sources block.' The worker may not edit ROUTINE.md or a gate on drafts, and a page must meet ROUTINE.md exactly. Ready again when drafts' check-guides.js has irs.gov and ROUTINE.md's host list names it.",
-   "note": "2026-11-28 cse_014eaiScD9A2D9TRc6UYLPwd: evidence holds (three public family questions 2020-03-05, 2023-03-01, 2024-06-16; IRS Pub 502 for 2025 returns read 28 Nov: nursing home medical care; meals and lodging only when medical care is a principal reason; qualified long-term care services for a chronically ill individual under a plan of care; 7.5% of AGI floor). Not built: irs.gov is not an allowed citation host. Next package cut: one lettered decision, weighed against ACQ-118's (ilga.gov) for the one new decision a day. | 2026-11-28 cse_014eaiSbq7aqFJ2cxiVJ6Ley (calendar lens): tax season runs late January to mid April (strategy/calendar); a build, an independent review and a package take about three days, so a yes by about 10 Jan 2027 still puts the guide live before the season; no lettered decision for this was in the 28 Nov package.",
-   "note_append": "2026-12-01 ACQ-335: #104 merged at 01:24Z (main 12499a5, check-guides.js allows irs.gov): unblocked.",
-   "last_error": "blocked 2026-12-01T01:32Z: irs.gov not an allowed host on drafts (gate) nor in ROUTINE.md (main and drafts)",
-   "not_before_utc": "2026-12-01T01:57Z",
-   "supervisor_answer": "Unblocked by the supervising session, 1 Dec 2026 01:55Z: drafts commit 4fa80b6 adds irs.gov to check-guides.js PRIMARY_HOSTS and names it in ROUTINE.md's allowed citation hosts, for federal tax rules only (checks on drafts with the change: check-guides.js 3382 passed, 0 failed; test.js 669/669). Joseph said yes to the host on 28 Nov and to pull request #104 on 30 Nov. Build the guide now: name the tax year with every rule and figure, and say plainly on the page that it is not tax advice. ROUTINE.md on main is unchanged (the routine and the builds read drafts)."
-  },
-  {
    "id": "ACQ-213",
    "task": "January 2027 figure refresh not covered by ACQ-043/076/201: (1) Supportive Living Program room and board, $874 single / $625.50 double 'effective 1 January 2026' (HFS provider notice prn251126a), stated on the live guide illinois-supportive-living-program, the home page and the hfs_room_board entry of build-guides.py; (2) the Extra Help cap 'no more than $12.65 for each covered drug' labelled 2026 on the live guide illinois-medicare-savings-program (medicare.gov/medicare-savings-programs). When HFS posts its 2027 SLP room-and-board notice and Medicare.gov shows the 2027 cap, prepare one small tested review pull request against main (claude/jan-2027-slp-msp-figures), or fold the changes into ACQ-043's PR if that one is still unopened; each figure with its source sentence in the PR body; keep library dates (listed).",
    "workstream": "technical",
@@ -417,6 +392,21 @@
    "found_utc": "2026-12-01T01:22Z",
    "note": "Chicago 30 Nov has its two new pages; ilga.gov unreadable 1 Dec 01:35Z (curl 000, WebFetch 503).",
    "supervisor_answer": "The day's limit on new pages is 4 from 1 Dec 2026 01:58Z (rule NEVER IDLE in controller/addenda): build this now, with the readers and gates of any page."
+  },
+  {
+   "id": "ACQ-336",
+   "task": "Review assisted-living-tax-deduction-parent under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:assisted-living-tax-deduction-parent",
+   "priority": 1,
+   "evidence": "drafts commit a703ba2 (ACQ-212 build, cse_014eaiSewpjkddgUCo3tu3hj)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/assisted-living-tax-deduction-parent.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-01T02:16Z"
   }
  ],
  "completed": [
@@ -9350,6 +9340,45 @@
    },
    "done_utc": "2026-12-01T01:31Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-212",
+   "task": "Build a guide on drafts: can we deduct our parent's assisted living or memory care costs as a medical expense on federal taxes, and who claims it (the parent or the child who pays)?",
+   "workstream": "demand",
+   "lane": "demand",
+   "source": "plan",
+   "key": "demand:assisted-living-tax-deduction",
+   "evidence": "build-guides.py 57 URLs; test.js 669/669; check-guides.js 3440 passed 0 failed; check-citations all 156 resolve; check-mobile-nav SKIPPED (websockets missing); quotecheck 13/13 FOUND",
+   "expected_tour_acquisition_value": "families already budgeting for assisted living or memory care learn what part of the cost is deductible, which lowers the net cost of a move and keeps them on the site's cost and tour path",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "guide built with build-guides.py on drafts under ROUTINE.md (or the topic entered in DEMAND.md Open when the session cannot finish a build), five checks and quotecheck pass, DEMAND line in Done in the build commit, review:<slug> task added",
+   "score": 3.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-11-28T06:45Z",
+   "waiting_for": "The supervising session (not Joseph): drafts must allow irs.gov before this guide can be built there. Checked 2026-12-01T01:32Z: #104 put irs.gov into check-guides.js PRIMARY_HOSTS on main only; drafts' check-guides.js (last changed 9fefaa8) still lists medicare.gov, cms.gov, illinois.gov, va.gov, assets.carescout.com, and ROUTINE.md (drafts and main) still says under Allowed citation hosts 'Nothing else may appear in a Sources block.' The worker may not edit ROUTINE.md or a gate on drafts, and a page must meet ROUTINE.md exactly. Ready again when drafts' check-guides.js has irs.gov and ROUTINE.md's host list names it.",
+   "note": "2026-11-28 cse_014eaiScD9A2D9TRc6UYLPwd: evidence holds (three public family questions 2020-03-05, 2023-03-01, 2024-06-16; IRS Pub 502 for 2025 returns read 28 Nov: nursing home medical care; meals and lodging only when medical care is a principal reason; qualified long-term care services for a chronically ill individual under a plan of care; 7.5% of AGI floor). Not built: irs.gov is not an allowed citation host. Next package cut: one lettered decision, weighed against ACQ-118's (ilga.gov) for the one new decision a day. | 2026-11-28 cse_014eaiSbq7aqFJ2cxiVJ6Ley (calendar lens): tax season runs late January to mid April (strategy/calendar); a build, an independent review and a package take about three days, so a yes by about 10 Jan 2027 still puts the guide live before the season; no lettered decision for this was in the 28 Nov package.",
+   "note_append": "2026-12-01 ACQ-335: #104 merged at 01:24Z (main 12499a5, check-guides.js allows irs.gov): unblocked.",
+   "last_error": "blocked 2026-12-01T01:32Z: irs.gov not an allowed host on drafts (gate) nor in ROUTINE.md (main and drafts)",
+   "not_before_utc": "2026-12-01T01:57Z",
+   "supervisor_answer": "Unblocked by the supervising session, 1 Dec 2026 01:55Z: drafts commit 4fa80b6 adds irs.gov to check-guides.js PRIMARY_HOSTS and names it in ROUTINE.md's allowed citation hosts, for federal tax rules only (checks on drafts with the change: check-guides.js 3382 passed, 0 failed; test.js 669/669). Joseph said yes to the host on 28 Nov and to pull request #104 on 30 Nov. Build the guide now: name the tax year with every rule and figure, and say plainly on the page that it is not tax advice. ROUTINE.md on main is unchanged (the routine and the builds read drafts).",
+   "result": "Built on drafts a703ba2: /guides/assisted-living-tax-deduction-parent/ ('Can we deduct our parent's assisted living or memory care costs, and who claims them?'), category Costs. From IRS Pub 502 (2025 returns), Topic 502 and Pub 501 (2025), all read 1 Dec 2026: 7.5% AGI floor on Schedule A; Pub 502 index sends 'Assisted living homes' to its Nursing Home section (meals and lodging only when medical care is a principal reason); qualified long-term care services for a certified chronically ill individual under a plan of care; household help excluded; who claims (parent's own return, or the child if the parent is a dependent or would be but for $5,200 gross income); multiple support agreement and Form 2120; decedent rules. Tax year named; says it is not tax advice. DEMAND line in Done in the same commit. Independent review queued as ACQ-336.",
+   "verdicts": [],
+   "sources": [
+    "https://www.irs.gov/publications/p502",
+    "https://www.irs.gov/taxtopics/tc502",
+    "https://www.irs.gov/publications/p501"
+   ],
+   "lesson": "Pub 502 has no assisted-living heading; its index maps assisted living homes to Nursing Home, which is the citable link.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "drafts a703ba2"
+   },
+   "done_utc": "2026-12-01T02:16Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -9360,7 +9389,7 @@
   "picked": "-",
   "why": "Worked: rechecked NEVER IDLE list, nothing open within today's caps; stopped: no-worthwhile-work; resume: monitor 04:13Z, package cut 05:00Z, caps reset 06:00Z"
  },
- "last_verified_action": "ACQ-335 done 2026-12-01T01:31Z: All four parts done. (1) Byline: review PR #122 (claude/guide-byline, from main 12499a5) puts the approved line 'Written by Joseph Gonzales. Researched and dra…",
+ "last_verified_action": "ACQ-212 done 2026-12-01T02:16Z: Built on drafts a703ba2: /guides/assisted-living-tax-deduction-parent/ ('Can we deduct our parent's assisted living or memory care costs, and who claims them?'…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -10124,8 +10153,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSewpjkddgUCo3tu3hj",
-   "utc": "2026-12-01T02:12Z",
-   "since_utc": "2026-12-01T02:12Z"
+   "utc": "2026-12-01T02:16Z",
+   "since_utc": "2026-12-01T02:12Z",
+   "productive_min": 4,
+   "deliverables": [
+    "guide:drafts a703ba2"
+   ]
   },
   "monitor": {
    "last_utc": "2026-11-30T16:13Z"
