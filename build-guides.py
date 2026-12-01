@@ -11640,7 +11640,13 @@ def build_guide(g):
     parts = [HEAD.format(title=g["title"], desc=strip_tags(g["desc"]),
                          canon=canon, site=SITE, jsonld=article_jsonld(g, canon),
                          wrapcls="narrow")]
-    parts.append('<p class="eyebrow"><a href="/guides/">Care Guides</a></p>\n')
+    # SITE NAME ON THE FIRST SCREEN (ESCG worker, 1 Dec 2026, strategy note
+    # L13): under 480px the nav hides the wordmark (styles.css), so a phone
+    # reader arriving on a guide from a post or a search saw no name for the
+    # site at all. Steve Krug's test asks first "whose site is this". The
+    # eyebrow now names the site and keeps the Care Guides link.
+    parts.append('<p class="eyebrow"><a href="/">Evanston Senior Care Guide</a>'
+                 ' &middot; <a href="/guides/">Care Guides</a></p>\n')
     parts.append('<h1 class="h2">%s</h1>\n' % g["h1"])
     # BYLINE (added 2026-12-01 on Joseph's yes of 30 Nov 2026 to the line
     # proposed on 27 Nov): who writes the guide and how it is made, visible
