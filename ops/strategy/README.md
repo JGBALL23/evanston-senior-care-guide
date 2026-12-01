@@ -109,3 +109,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - L17 Trust Project indicators (1 Dec 2026): watch. Seven of eight present; missing is a way to report an error. The address is Joseph's to give: map L17a for the next package. ops/strategy/L17-trust-indicators.md
 - L21 Google on featured snippets (1 Dec 2026): drop. No mark-up exists, only opt-outs; our top three guides already open with a direct answer and block nothing. ops/strategy/L21-featured-snippets.md
 - L19 Plain-language rules on our top short answers (1 Dec 2026): drop. Direct, active, present tense, acronyms spelled out; two long sentences (estate recovery, home health) to split at their next audit, not as a rewording. ops/strategy/L19-plain-language.md
+- L15 (1 Dec 2026): AHRQ SHARE approach. Assess step missing on /assisted-living-evanston/; branch claude/al-evanston-what-matters prepared for the next live-page slot. Verdict: act.

@@ -291,6 +291,26 @@
    "found_utc": "2026-12-01T19:43Z",
    "note": "Blocked by the citation-host gate: alz.org is not an allowed host (check-guides.js PRIMARY_HOSTS; ROUTINE.md). Tried: illinois.gov sources for the Helpline (none found by search), City of Evanston Dementia Friendly page (allowed host; curl 403, fetch text has no Helpline sentence). Decision for the next package: may guides cite alz.org's Helpline page for the Helpline only (as irs.gov was opened for tax rules)? Yes = supervisor adds the host; then this task runs unchanged. Details: ops/proposals/L14-memory-care-helpline-line.md.",
    "owner_question": "May guides cite alz.org's 24/7 Helpline page, for the Helpline only? Yes adds one allowed host and lets two memory care guides point families to the free Helpline and support groups; 1 minute."
+  },
+  {
+   "id": "ACQ-400",
+   "task": "Open the review pull request for branch claude/al-evanston-what-matters (commit 19274e3: 'Ask your parent what matters most' on /assisted-living-evanston/) in the next live-page slot",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "plan",
+   "key": "improve:al-evanston-what-matters",
+   "priority": 2,
+   "evidence": "ops/strategy/L15-shared-decision-making.md (AHRQ SHARE poster and user's guide, read 1 Dec 2026): the Assess step is absent from the page that precedes the tour request; branch built and all suites passed 1 Dec 2026 from main a376f81. 1 Dec live-page slots were used (#131, #132, #134, #139).",
+   "expected_tour_acquisition_value": "families arrive on tours with the parent's wishes in hand and the parent included, which makes a tour request from this page more likely and more useful",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "branch merged with current main without a source conflict, build and every suite pass, review PR opened against main with the evidence in its body, number added to the lane's open_prs",
+   "not_before_utc": "2026-12-02T06:00Z",
+   "score": 6.0,
+   "status": "ready",
+   "found_utc": "2026-12-01T22:31Z"
   }
  ],
  "completed": [
@@ -11868,8 +11888,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbFXVtg7VXSNa8GuMX",
-   "utc": "2026-12-01T22:27Z",
-   "since_utc": "2026-12-01T22:27Z"
+   "utc": "2026-12-01T22:31Z",
+   "since_utc": "2026-12-01T22:27Z",
+   "productive_min": 4
   },
   "monitor": {
    "last_utc": "2026-12-01T15:43Z"
@@ -17300,6 +17321,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-01T22:31Z",
+     "run": "cse_014eaiSbFXVtg7VXSNa8GuMX",
+     "key": "frontier-l15",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 1,
+     "result": "Sources opened 1 Dec 2026 on ahrq.gov: the SHARE poster page (five steps; last reviewed September 2020), the SHARE user's guide for clinical teams (opening; patients include caregivers and family members), the current SHARE Approach page (last reviewed February 2026) and its fact sheet PDF (October 2024). Compared wit…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-01T20:30Z",
      "run": "cse_014eaiSbtQWtXMAsU2MrdJCP",
      "key": "frontier-f32",
@@ -18870,16 +18902,6 @@
      "candidates": 3,
      "added": 2,
      "result": "Read main 4dc2468 build-guides.py (2026-11-25): live guides with consequential figures and no packet in ops/reviews/live. Added illinois-medicaid-long-term-care (HFS 2026 spousal figures) and va-aid-and-attendance-benefit (VA rate tables reset each 1 Dec). Not added: illinois-community-care-program (fewer figures; aft…"
-    },
-    {
-     "utc": "2026-11-25T00:58Z",
-     "run": "cse_014eaiSarrUfj6PScmQNGxys",
-     "key": "quality-audit-live-income-limits",
-     "avenue": "quality",
-     "lane": "technical",
-     "candidates": 4,
-     "added": 2,
-     "result": "Read quotecheck --all on main 4dc2468 (2026-11-25) and review dates of live guides with figures. Candidates: illinois-medicare-savings-program, illinois-benefit-access-program (added: income/asset limits by household, no live packet), illinois-medicaid-estate-recovery (not added: open PR #78 touches it; audit after it…"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -20181,9 +20203,14 @@
      "evidence": "No note has read a decision-making method from health care (S01-S21, F21-F31, L01-L09). S15 (1 Dec, PMC4193628) found families decide in four styles; the guides present options but none was checked against a published decision-support method.",
      "output": "The note in ops/strategy/; one missing step added to a guide as a review branch for the next live-page slot, or 'nothing to apply' with why.",
      "why": "Owner, 1 Dec 2026: 'use the power of psychology, philosophy, and etc.' LEARN.md step 5: six L questions open.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-01T17:54Z",
-     "added_by": "cse_014eaiSaav2uWGhY6KsYcgRo"
+     "added_by": "cse_014eaiSaav2uWGhY6KsYcgRo",
+     "verdict": "act",
+     "explored_utc": "2026-12-01T22:31Z",
+     "run": "cse_014eaiSbFXVtg7VXSNa8GuMX",
+     "added": 1,
+     "result": "Sources opened 1 Dec 2026 on ahrq.gov: the SHARE poster page (five steps; last reviewed September 2020), the SHARE user's guide for clinical teams (opening; patients include caregivers and family members), the current SHARE Approach page (last reviewed February 2026) and its fact sheet PDF (October 2024). Compared with main a376f81 /assisted-living-evanston/: Help and Reach are present; Seek partly (a choice exists, but the parent is never brought in); Evaluate partly (tour questions on changing needs); Assess (what matters most to the parent) is missing. Candidate 1 passed and was built: one…"
     },
     {
      "id": "L16",
@@ -20317,6 +20344,18 @@
      "run": "cse_014eaiSbtQWtXMAsU2MrdJCP",
      "added": 1,
      "result": "Read 1 Dec 2026: City of Evanston Dementia Friendly Evanston Resources page (cityofevanston.org, full text by curl); the two library calendar links it gives for the memory cafes (evanston.libnet.info; script-rendered, no event text readable from here, so current cafe dates not seen); main _dist grep. Found: the page lists the weekly Evanston Virtual Memory Cafe (Thursdays 2-3pm, no registration) and the monthly in-person OAsis cafe at Robert Crown (3rd Saturday 1-2 pm, register by phone or online); it tells a first-time family nothing about what to expect; it still says caregiver support grou…"
+    },
+    {
+     "id": "F33",
+     "priority": 3,
+     "lever": "company: elder law practices' first step",
+     "question": "LEARN. COMPANY (field not yet read: legal services): walk the own websites of two or three elder law practices that serve Evanston and the North Shore as a family member meets them after searching a Medicaid or estate recovery question on a phone. What do they show first, what free resource do they offer before a consultation, what do they ask for, and what do they say happens after a family reaches out? Which mechanism (not words or design) carries over to our Medicaid guides' next step?",
+     "evidence": "No S, F or L note has read a legal-services business (S01-S21, F21-F32, L01-L23). Search Console read of 25 Nov 2026: /guides/illinois-medicaid-estate-recovery/ is one of only two guides with a click (51 impressions, position 7.2); /guides/illinois-medicaid-look-back-period/ and /guides/illinois-medicaid-long-term-care/ have impressions at positions 4-18.",
+     "output": "The note in ops/strategy/; one carry-over prepared (a page change for the next live-page slot on a Medicaid guide, or a referrer proposal in ops/proposals/), or 'nothing to apply' with why. Describe only what public pages do; no judgment of any firm.",
+     "why": "Owner, 1 Dec 2026: 'I would even look at any other company's and find out how they do it'. LEARN.md step 5: six L questions open; the last added was TEACHER, so this one is COMPANY.",
+     "status": "open",
+     "added_utc": "2026-12-01T22:27Z",
+     "added_by": "cse_014eaiSbFXVtg7VXSNa8GuMX"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
