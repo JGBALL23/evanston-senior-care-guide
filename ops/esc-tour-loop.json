@@ -327,6 +327,25 @@
    "last_error": "2026-12-01T02:41Z cse_014eaiSbicAg83RR2t6AVdhd: WebFetch HTTP 503 on every ilga.gov address tried, including the four the supervising session's route note lists as loading at 02:33-02:40Z: https://www.ilga.gov/legislation/ilcs/ilcs3.asp?ActID=1224&ChapterID=21, https://lrb.ilga.gov/legislation/ilcs/documents/021000400K2.htm, https://lrb.ilga.gov/legislation/ilcs/documents/021000090K90.htm, https://ilga.gov/ftp/JCAR/AdminCode/077/077003960000500R.html, https://www.ilga.gov/commission/jcar/admincode/077/077002950B20300R.html. Not routed around (no third-party copies). Possibly intermittent; rechecks at 06:45Z.",
    "note_append": "2026-12-01 cse_014eaiSbicAg83RR2t6AVdhd: duplicate check for when it is worked: the live guide illinois-assisted-living-involuntary-move-out (on main) already answers can an assisted living make a parent leave and what notice is due, from the IDPH ITR form; this task should be an Improve of that live page (2026 law change), not a new guide.",
    "note": "2026-12-01T06:17Z cse_014eaiSbL37PCNmHXHrQzW92: recheck: ilga.gov still unreadable from the worker session (WebFetch HTTP 503 on lrb.ilga.gov/legislation/ilcs/documents/021000090K90.htm and on ilga.gov/ftp/JCAR/AdminCode/077/077002950B20300R.html, the routes in ops/research/ilga-reading-route-2026-12-01.md). Not routed around; postponed 24 h."
+  },
+  {
+   "id": "ACQ-365",
+   "task": "Add to DEMAND.md Open on drafts the evidence-backed topic: our parents want to move together but only one needs assisted living or memory care: can an Illinois couple live together, how is it priced, and what happens when one needs more care?",
+   "workstream": "demand",
+   "lane": "demand",
+   "source": "plan",
+   "key": "demand:couple-one-needs-more-care",
+   "priority": 2,
+   "evidence": "Four questions families asked in public on a national caregiver Q&A forum (asked Feb 2021, Jun 2022, Jul 2022, Mar 2018; read 1 Dec 2026). No guide on main (54 slugs) or drafts (56) covers couples moving together; assisted-living-cost-illinois and illinois-memory-care-assisted-living do not address it; DEMAND.md Open (2) and Done do not list it.",
+   "expected_tour_acquisition_value": "A couple deciding whether to move together is at the decision stage; a guide that answers it brings decision-stage families to the site and the tour path",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "topic line committed under DEMAND.md ## Open on drafts (third open topic) and pushed before 10:45 UTC",
+   "score": 9.0,
+   "status": "ready",
+   "found_utc": "2026-12-01T09:44Z"
   }
  ],
  "completed": [
@@ -10868,8 +10887,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSemyuTywGjdpV4Mhgb",
-   "utc": "2026-12-01T09:42Z",
-   "since_utc": "2026-12-01T09:42Z"
+   "utc": "2026-12-01T09:44Z",
+   "since_utc": "2026-12-01T09:42Z",
+   "current": {
+    "what": "plan:demand",
+    "since_utc": "2026-12-01T09:44Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-01T03:59Z"
@@ -15774,9 +15797,9 @@
     "plan_cooldown_hours": 24,
     "open_prs": [],
     "owner_open": 0,
-    "cooldown_until_utc": "2026-12-01T09:35Z",
-    "last_planned_utc": "2026-11-30T09:35Z",
-    "last_plan_result": "Demand lane planned 30 Nov 2026: DEMAND.md Open on drafts now holds 3 topics (rate increase after a care-level reassessment, adult day services, paid family caregiver added by ACQ-321 this session), the limit, so no new topic may be added. The one worker-added topic open more than 30 hours (assiste…"
+    "cooldown_until_utc": "",
+    "last_planned_utc": "2026-12-01T09:44Z",
+    "last_plan_result": "Demand lane planned 1 Dec 2026: DEMAND.md Open on drafts holds 2 topics (one slot). Checked main (54) and drafts (56) slugs, DEMAND.md Open and Done, Make Search Console read of 25 Nov (every query with 3+ impressions maps to an existing guide). Candidates: couples moving together when one needs mo…"
    },
    {
     "id": "search",
@@ -16011,6 +16034,7 @@
    }
   ],
   "log": [
+   "2026-12-01T09:44Z demand +1: Demand lane planned 1 Dec 2026: DEMAND.md Open on drafts holds 2 topics (one slot). Checked main (54) and drafts (56) slugs, DEMAND.md Open and Done, Make Sear…",
    "2026-12-01T08:57Z publish +0: Read 1 Dec 2026: ops/reviews packets (28) against main, drafts and batch #120 build-guides.py; PRs #120 and #123 via gh api (both open, mergeable clean). Every…",
    "2026-12-01T06:28Z distribution +0: Distribution lane, 1 Dec 2026: read planner lane state, growth.json ready (27 items: post texts ready for every operator slot 2, 3, 4, 5, 6, 7, 8 and 10 Dec, t…",
    "2026-12-01T06:10Z build +0: Planned build on 1 Dec 2026 with the evidence of the asset-gaps sweep of this session (Search Console read of 25 Nov in this start's payload; Google autocomple…",
@@ -16049,8 +16073,7 @@
    "2026-11-27T07:06Z publish +0: Batch #90 now holds all 11 verified worker pages (holiday guide added eea57b7); package #91 re-cut 27 Nov; #93 verified for the 28 Nov package. Nothing else qu…",
    "2026-11-27T07:06Z build +0: This session built the one need with fresh evidence (holiday-visit guide, F01; ported to #90). DEMAND.md Open holds ACQ-118 (waits on ilga.gov). Adult day serv…",
    "2026-11-27T06:47Z demand +0: Search Console queries (25 Nov read): every Medicare/assisted living, nursing home, VA caregiver, advance directive, QMB, home-delivered-meals and MSP query ma…",
-   "2026-11-27T06:47Z search +0: Search Console read 25 Nov (pages and queries in the 27 Nov payload, same read): Medicare page 781 imp pos 32.5 -> new section PR #93 (frontier F02) and title/…",
-   "2026-11-26T17:34Z build +0: 26 Nov 17:45Z: no new Search Console read since 25 Nov 20:35Z (already examined 26 Nov 01:35Z: the Medicare/assisted-living/nursing-home queries land on does-m…"
+   "2026-11-27T06:47Z search +0: Search Console read 25 Nov (pages and queries in the 27 Nov payload, same read): Medicare page 781 imp pos 32.5 -> new section PR #93 (frontier F02) and title/…"
   ],
   "budget_hours_per_day": 0,
   "budget_hours_per_week": 0,
