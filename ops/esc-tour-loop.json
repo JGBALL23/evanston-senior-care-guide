@@ -11089,6 +11089,14 @@
     "status": "owner",
     "note": "2026-12-01T16:41Z (frontier I02): walked on an iPhone-13 screen with /api blocked. Guide -> form 1 tap (lands on the section heading, name field one scroll below); /assisted-living-evanston/ -> 1 tap; assessment result -> 1 tap (also an inline Request a tour button). Consent label identical to CONSENT_STATEMENT on main; privacy line matches the path. Empty submit shows 'Add a first name. Add a last name. Add a phone number or an email address. Tick the box ...'; names without contact shows 'Add a phone number or an email address.' Endpoint POST with empty body: HTTP 400 {\"ok\":false,\"error\":\"Send a JSON body.\"} (collection enabled, function answering). Last notification in the inbox: 5 Nov 2026, filed under Updates. Nothing found that would stop a request; only a marked live test proves delivery after the post-5-Nov changes. For the next package cut: one line asking for that test (Joseph's own submission marked TEST, or the supervising session's), and for the operator: a Gmail filter so notifications from the tour sender skip the Updates tab. Becomes due under the rota on 5 Dec (30 days).",
     "checked_utc": "2026-12-01T16:41Z"
+   },
+   {
+    "id": "L02a",
+    "lane": "conversion",
+    "class": "say when the family hears back: one sentence in Joseph's words on when and how he replies, above the tour button and in the thank-you text",
+    "status": "owner",
+    "note": "2026-12-01T16:50Z (frontier L02): the top directory for 'assisted living Evanston IL' (seniorliving.org, walked 1 Dec on a phone) answers 'what happens next, and when' before and after its form; our thank-you says who reads the inquiry but never when. A reply-time sentence is a promise about Joseph's time, so for the next package cut: one lettered decision, 'May the tour form say you reply yourself within one working day?' (yes = review PR outside the form's fields, consent and privacy text). ops/strategy/L02-what-happens-next.md",
+    "checked_utc": "2026-12-01T16:50Z"
    }
   ],
   "channel_yield": [
@@ -11392,9 +11400,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
-   "utc": "2026-12-01T16:48Z",
+   "utc": "2026-12-01T16:50Z",
    "since_utc": "2026-12-01T16:27Z",
-   "productive_min": 10,
+   "productive_min": 11,
    "deliverables": [
     "verification:PR #133 @ 186a009",
     "email_draft:ops/proposals/northwestern-wellbeing-senior-adult-care.md",
@@ -16830,6 +16838,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-01T16:50Z",
+     "run": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
+     "key": "frontier-l02",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 1 Dec 2026: web results for 'assisted living Evanston IL' (seniorliving.org first, then caring.com, aplaceformom.com, seniorly.com, care.com); seniorliving.org/assisted-living/illinois/evanston/ walked on an iPhone-13 screen with non-GET requests blocked, no form filled; our own main app.js thank-you text. Their …",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-01T16:48Z",
      "run": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
      "key": "frontier-l01",
@@ -18903,9 +18922,14 @@
      "evidence": "Benchmarks lens, 28 Nov 2026: directories hold the top results for 'assisted living Evanston IL' and 'memory care Evanston Illinois'. Our path, note S11: 34 genuine visitors in nine measured days, 1 tour-form view, 0 requests.",
      "output": "The note in ops/strategy/; the one thing applied in this same session (a fix pull request, a post text, an email draft, a printable or one line for Joseph); and, before closing, the next teacher question and the next company question added with frontier-add.",
      "why": "Owner, 1 Dec 2026: \"I would even look at any other company's and find out how they do it. Once I learn, i apply it immediately\".",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-01T16:19Z",
-     "added_by": "supervisor"
+     "added_by": "supervisor",
+     "verdict": "watch",
+     "explored_utc": "2026-12-01T16:50Z",
+     "run": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
+     "added": 0,
+     "result": "Read 1 Dec 2026: web results for 'assisted living Evanston IL' (seniorliving.org first, then caring.com, aplaceformom.com, seniorly.com, care.com); seniorliving.org/assisted-living/illinois/evanston/ walked on an iPhone-13 screen with non-GET requests blocked, no form filled; our own main app.js thank-you text. Their path: phone number with hours three times; 'Get A Quote' on each listing offering cost and availability, an advisor and tour scheduling; name, phone, email; consent to a national referral company and its advertisers; after the form 'What Happens Next?' with a time ('calling you s…"
     },
     {
      "id": "L03",
@@ -18953,6 +18977,30 @@
      "why": "Owner, 1 Dec 2026: 'I would even look at any other company's and find out how they do it.' A family that has just decided on hospice or home care makes the same kind of first call our form asks for.",
      "status": "open",
      "added_utc": "2026-12-01T16:48Z",
+     "added_by": "cse_014eaiSdo9a9aAZ9LgFyzQoY"
+    },
+    {
+     "id": "F24",
+     "priority": 3,
+     "lever": "learn from a teacher, apply today",
+     "question": "LEARN. TEACHER, a field no note has touched: hospitality. Read Danny Meyer's own account of 'enlightened hospitality' (his own published essay, talk transcript or interview in his words; say which you read). What does a first contact need so that a stranger feels expected rather than processed, and what one change to our first reply to a tour request, or to the page before it, follows from that without promising anything for Joseph or Westminster Place?",
+     "evidence": "L02 (1 Dec 2026): the top directory answers 'what happens next' with a call centre; our thank-you says who reads the inquiry but not when or how it will feel. I02: the path is one tap away but 0 requests since 22 Nov.",
+     "output": "The note in ops/strategy/; one thing applied the same session (a drafted first-reply template for Joseph in ops/proposals, a page line within the day's limits, or one line for Joseph); the next teacher and company questions added with frontier-add.",
+     "why": "Owner, 1 Dec 2026: 'be creative and use the power of psychology, philosophy, and etc.' A family's first contact decides whether a tour follows.",
+     "status": "open",
+     "added_utc": "2026-12-01T16:50Z",
+     "added_by": "cse_014eaiSdo9a9aAZ9LgFyzQoY"
+    },
+    {
+     "id": "F25",
+     "priority": 3,
+     "lever": "other businesses that live on tours",
+     "question": "LEARN. COMPANY: apartment communities in Evanston live on a booked tour from a stranger. Walk the public 'schedule a tour' path of two Evanston apartment buildings on a phone, without filling any form: what the page shows before the booking, whether a family can pick a time themselves, what it says happens after. Which mechanism carries over to a guide that cannot book anything for Westminster Place, and what is its honest version?",
+     "evidence": "L02 (1 Dec 2026): directories say exactly what happens next; L04 covers schools and child care, not housing. Our form cannot book a time (the thank-you says so).",
+     "output": "The note in ops/strategy/; one change applied the same session, or one line for Joseph when only he can give it; never a judgment of the buildings or their prices.",
+     "why": "Owner, 1 Dec 2026: 'I would even look at any other company's and find out how they do it.' Renters and families choosing senior living both decide after a visit; leasing sites are built around getting that visit booked.",
+     "status": "open",
+     "added_utc": "2026-12-01T16:50Z",
      "added_by": "cse_014eaiSdo9a9aAZ9LgFyzQoY"
     }
    ],
