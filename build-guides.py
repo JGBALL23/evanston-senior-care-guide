@@ -669,6 +669,10 @@ SRC = {
                   'https://www.irs.gov/taxtopics/tc502'),
     "irs_p501": ('IRS \u2014 Publication 501 (2025), Dependents, Standard Deduction, and Filing Information',
                  'https://www.irs.gov/publications/p501'),
+    "idoa_state_federal_book": ('Illinois Department on Aging — State & Federal Programs for '
+                                'Older Adults (booklet, Rev. 07/26)',
+                                'https://ilaging.illinois.gov/content/dam/soi/en/web/aging/resources/'
+                                'newsandpublications/publications/documents/state-federal_book.pdf'),
 }
 
 
@@ -10351,6 +10355,168 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "assisted-living-quote-checklist-illinois",
+        "bridge": ("A complete quote tells you what a community will charge; it "
+                   "cannot tell you which level of care your parent needs in the "
+                   "first place."),
+        "reviewed": "2026-12-01",
+        "title": "Is This Assisted Living Quote Complete? A Checklist",
+        "h1": "Is this assisted living quote complete? A checklist to take before you sign",
+        # port: shortened to main's 160-character limit; the same words
+        # minus "and contract" and "from state sources".
+        "desc": ("Questions to ask about an Illinois assisted living quote before "
+                 "a family signs: services, care levels, other charges, rate "
+                 "changes and who signs."),
+        "intent": "checking an assisted living price quote and contract before deciding",
+        "answer": ("<strong>A quote is complete when it states, in writing, every "
+                   "service your parent will get and what each costs.</strong> The "
+                   "Illinois Department on Aging&rsquo;s residents&rsquo; rights "
+                   "brochure, which the Department says is &ldquo;appropriate for "
+                   "nursing homes and assisted living&rdquo;, says: &ldquo;You must be "
+                   "given a contract that states what services are provided and how "
+                   "much they cost.&rdquo; Medicare will not cover the bill. The "
+                   "checklist below turns that into questions to ask before you "
+                   "sign, and the state&rsquo;s free Long-Term Care Ombudsman Program "
+                   "will talk to families who are still deciding."),
+        "sources": srcs("idoa_resident_rights_brochure", "idoa_ltc_rights_page",
+                        "idoa_state_federal_book", "idph_al_div", "idph_al_itr_form",
+                        "idoa_ombudsman", "medicare_ltc_cov"),
+        "body": [
+            ("What the state says the contract must show", [
+                "<p>Families usually get a price in pieces: a monthly figure on a "
+                "brochure, a care level after an assessment, a move-in charge in an "
+                "email. The Illinois Department on Aging publishes a brochure, "
+                "<em>Residents&rsquo; Rights for People in Long-Term Care "
+                "Facilities</em>, and its residents&rsquo; rights page says that "
+                "brochure is &ldquo;appropriate for nursing homes and assisted "
+                "living&rdquo;. Under the heading &ldquo;Contract information&rdquo; "
+                "it says: &ldquo;You must be given a contract that states what "
+                "services are provided and how much they cost.&rdquo;</p>",
+                "<p>That one sentence is the test for every quote. If a service your "
+                "parent will use is not written down with its price, the quote is "
+                "not complete yet. The same brochure adds two lines worth knowing "
+                "before you sign: &ldquo;Your facility must develop a written care "
+                "plan that states all the services it provides&rdquo;, and "
+                "&ldquo;The facility must give you an itemized statement at least "
+                "once every 3 months.&rdquo;</p>",
+                "<p>Assisted living in Illinois is licensed by the state. The "
+                "Department on Aging&rsquo;s booklet <em>State &amp; Federal Programs "
+                "for Older Adults</em> says &ldquo;The Illinois Department of Public "
+                "Health licenses all ALFs&rdquo; and that residents are provided "
+                "certain services, including &ldquo;meals, housekeeping, laundry, "
+                "and assistance with activities of daily living.&rdquo; IDPH&rsquo;s "
+                "Division of Assisted Living is responsible for licensing and "
+                "surveying them, and its Assisted Living page links to the full "
+                "Assisted Living and Shared Housing Act and to Part 295 of the "
+                "Illinois Administrative Code.</p>",
+            ]),
+            ("The checklist: is everything in writing?", [
+                "<p>Print this page and take it to the last conversation before a "
+                "decision. Each line is a question to ask; the answer belongs in the "
+                "written quote or the contract, not only in a conversation.</p>"
+                '<ul class="res__list">'
+                "<li><strong>The base rate.</strong> What is the monthly figure, and "
+                "which services does it include? Ask for the list in writing.</li>"
+                "<li><strong>The care level.</strong> Which care level or tier has "
+                "your parent been assessed at, what does it add each month, and which "
+                "services does it pay for?</li>"
+                "<li><strong>Services charged separately.</strong> Of the services "
+                "the state booklet lists (meals, housekeeping, laundry and help with "
+                "activities of daily living), which are in the base rate and which "
+                "cost extra? Is anything else your parent will use charged on top? "
+                "Each one should appear with its price.</li>"
+                "<li><strong>One-time charges.</strong> Is there a move-in or "
+                "community fee, and is any part of it refundable?</li>"
+                "<li><strong>A second person.</strong> If two people share the "
+                "apartment, what does the second person pay?</li>"
+                "<li><strong>The written care plan.</strong> When will it be written, "
+                "and do the services in it match the services in the quote?</li>"
+                "<li><strong>The bill.</strong> Will each statement be itemised, so "
+                "you can match every charge to a line of the contract?</li>"
+                "</ul>",
+                "<p>For what these charges typically look like, and why a statewide "
+                "median cannot price any one community, see "
+                '<a href="/guides/assisted-living-cost-illinois/">How much does '
+                "assisted living cost in Illinois?</a></p>",
+            ]),
+            ("When the price changes", [
+                "<p>The quote you are given is the price today. Ask the questions "
+                "that decide what happens next, and ask for the answers in the "
+                "contract:</p>"
+                '<ul class="res__list">'
+                "<li>How much written notice will you give before the base rate or a "
+                "care-level charge goes up?</li>"
+                "<li>Who decides that your parent has moved to a higher care level, "
+                "how often are residents reassessed, and will you tell us the new "
+                "charge before it starts?</li>"
+                "<li>What did the monthly rate rise by in each of the last few "
+                "years?</li>"
+                "<li>What happens if your parent&rsquo;s needs grow beyond what this "
+                "community can provide?</li>"
+                "</ul>",
+                "<p>This page does not state a notice period for rate increases. "
+                "The rules are in the Assisted Living and Shared Housing Act and Part "
+                "295, which IDPH&rsquo;s Assisted Living page links to, and this "
+                "guide could not open those texts on the state legislature&rsquo;s "
+                "site on the day it was written. The Long-Term Care Ombudsman "
+                "Program, below, can tell you what applies.</p>",
+                "<p>On the last question, the state&rsquo;s own form is clear that a "
+                "move-out is a formal process. IDPH&rsquo;s Assisted Living and "
+                "Shared Housing Involuntary Termination of Residency form says: "
+                "&ldquo;A 30-day prior written notice must be provided to the "
+                "resident, resident&rsquo;s representative, or both, and to the "
+                "long-term care ombudsman.&rdquo; The steps, the appeal and its "
+                "deadline are in "
+                '<a href="/guides/illinois-assisted-living-involuntary-move-out/">Can '
+                "an Illinois assisted living make your parent move out?</a></p>",
+            ]),
+            ("Who signs, and who pays", [
+                "<p>Look at every signature line before anyone signs. Under "
+                "&ldquo;Contract information&rdquo; the Department on Aging&rsquo;s "
+                "brochure says: &ldquo;Your facility must not require anyone else to "
+                "sign an agreement stating they will pay for your bill unless they "
+                "are your court appointed guardian.&rdquo; If a page asks an adult "
+                "child to promise to pay, ask what that line means and whether it "
+                "is required, and ask the ombudsman before signing it. For signing "
+                "on a parent&rsquo;s behalf in a nursing home, see "
+                '<a href="/guides/illinois-nursing-home-responsible-party/">Should '
+                "you sign as the responsible party?</a></p>",
+                "<p>Plan for who pays, too. Medicare.gov says Medicare does not pay "
+                "for long-term care, and adds: &ldquo;You pay all costs for "
+                "non-covered services, including most long-term care.&rdquo; It lists "
+                "an assisted living facility among the places that care is "
+                "given. If your parent&rsquo;s money may not last, the Department on "
+                "Aging&rsquo;s booklet describes a different setting: "
+                "&ldquo;The Department of Healthcare and Family Services developed "
+                "the Supportive Living Program as an alternative to nursing home care "
+                "for low-income older adults and persons with disabilities under "
+                "Medicaid.&rdquo; It gives the HFS number as 1-800-226-0768. See "
+                '<a href="/guides/illinois-supportive-living-program/">the Illinois '
+                "Supportive Living Program, explained</a>.</p>",
+            ]),
+            ("Free help before you sign", [
+                "<p>The Illinois Long-Term Care Ombudsman Program is free, and it is "
+                "not only for people who already live in a facility. The Department "
+                "on Aging&rsquo;s page lists, among the people it serves, "
+                "&ldquo;Individuals and families who are considering long-term care "
+                "facility placement as a long-term care option&rdquo;, and names "
+                "&ldquo;facility regulations&rdquo; and &ldquo;residents&rsquo; "
+                "rights&rdquo; among the reasons to contact an ombudsman. Call the "
+                "Department on Aging&rsquo;s <strong>Senior HelpLine at "
+                "1-800-252-8966 (711 TRS)</strong>. The brochure&rsquo;s back page "
+                "lists, under Area 13, <strong>1-847-448-8696</strong> for the City "
+                "of Evanston and <strong>1-888-401-8200</strong> for &ldquo;All "
+                "except Evanston&rdquo;; other areas have their own numbers on that "
+                "list, so for a community outside Evanston, check the brochure&rsquo;s "
+                "list for its area or call the Senior HelpLine.</p>",
+                "<p>If you are still unsure which level of care fits, the "
+                '<a href="/">free six-question assessment</a> on this site can help '
+                "you think it through. It asks for no name, no email and no phone "
+                "number, and your answers never leave your device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -10584,7 +10750,7 @@ RELATED = {
     "assisted-living-cost-illinois": [
         "senior-care-cost-calculator",
         "independent-living-evanston",
-        "long-term-care-insurance-assisted-living-illinois"],
+        "assisted-living-quote-checklist-illinois"],
     "does-medicare-pay-for-senior-care": [
         "medicare-guide-model-dementia-care",
         "medicare-durable-medical-equipment-coverage",
@@ -10715,7 +10881,7 @@ RELATED = {
         "illinois-senior-health-insurance-program",
         "illinois-medicaid-long-term-care"],
     "illinois-assisted-living-involuntary-move-out": [
-        "illinois-nursing-home-resident-rights",
+        "assisted-living-quote-checklist-illinois",
         "illinois-care-facility-complaint",
         "levels-of-senior-care-explained"],
     "illinois-nursing-home-responsible-party": [
@@ -10806,6 +10972,10 @@ RELATED = {
         "assisted-living-cost-illinois",
         "long-term-care-insurance-assisted-living-illinois",
         "senior-care-cost-calculator"],
+    "assisted-living-quote-checklist-illinois": [
+        "assisted-living-cost-illinois",
+        "illinois-assisted-living-involuntary-move-out",
+        "illinois-supportive-living-program"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -11351,6 +11521,11 @@ CARDS = {
         "Can we deduct our parent's assisted living costs?",
         "The IRS medical expense rules for 2025 returns, the chronically ill "
         "and nursing home rules, and when a child who pays can claim."),
+    "assisted-living-quote-checklist-illinois": (
+        "Costs",
+        "Is this assisted living quote complete?",
+        "A printable checklist of what to ask about the services, care levels, "
+        "other charges, rate changes and signatures before signing."),
 }
 
 
