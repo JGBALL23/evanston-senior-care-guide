@@ -10902,7 +10902,7 @@
     "demand_topic:drafts 0cedca0"
    ],
    "current": {
-    "what": "plan:search",
+    "what": "plan:demand",
     "since_utc": "2026-12-01T09:45Z"
    }
   },
@@ -15809,9 +15809,9 @@
     "plan_cooldown_hours": 24,
     "open_prs": [],
     "owner_open": 0,
-    "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-01T09:44Z",
-    "last_plan_result": "Demand lane planned 1 Dec 2026: DEMAND.md Open on drafts holds 2 topics (one slot). Checked main (54) and drafts (56) slugs, DEMAND.md Open and Done, Make Search Console read of 25 Nov (every query with 3+ impressions maps to an existing guide). Candidates: couples moving together when one needs mo…"
+    "cooldown_until_utc": "2026-12-02T09:45Z",
+    "last_planned_utc": "2026-12-01T09:45Z",
+    "last_plan_result": "Second demand pass 1 Dec 2026: DEMAND.md Open on drafts now holds 3 topics (rate increase after reassessment, paid family caregiver, couples moving together added by ACQ-365 at 0cedca0), the limit, so no topic may be added until the 6 AM routine writes one."
    },
    {
     "id": "search",
@@ -16046,6 +16046,7 @@
    }
   ],
   "log": [
+   "2026-12-01T09:45Z demand +0: Second demand pass 1 Dec 2026: DEMAND.md Open on drafts now holds 3 topics (rate increase after reassessment, paid family caregiver, couples moving together ad…",
    "2026-12-01T09:45Z search +0: Search lane planned 1 Dec 2026. Read: a crawl of all 58 URLs in the live sitemap today (every page 200, self-canonical, one JSON-LD block, titles 69-99 and des…",
    "2026-12-01T09:44Z demand +1: Demand lane planned 1 Dec 2026: DEMAND.md Open on drafts holds 2 topics (one slot). Checked main (54) and drafts (56) slugs, DEMAND.md Open and Done, Make Sear…",
    "2026-12-01T08:57Z publish +0: Read 1 Dec 2026: ops/reviews packets (28) against main, drafts and batch #120 build-guides.py; PRs #120 and #123 via gh api (both open, mergeable clean). Every…",
@@ -16084,8 +16085,7 @@
    "2026-11-27T07:06Z distribution +0: F05 answered: operator writes its own posts; cap frees 29 Nov 15:08Z; no pending facebook_post action for step 8b; D1 set to watch. Nothing passes.",
    "2026-11-27T07:06Z conversion +0: Tour-path beacons now readable (F03): 0 assessment starts, 0 tour-form views in the last 24 h; conversion changes wait until 30 genuine visitors reach a step (…",
    "2026-11-27T07:06Z publish +0: Batch #90 now holds all 11 verified worker pages (holiday guide added eea57b7); package #91 re-cut 27 Nov; #93 verified for the 28 Nov package. Nothing else qu…",
-   "2026-11-27T07:06Z build +0: This session built the one need with fresh evidence (holiday-visit guide, F01; ported to #90). DEMAND.md Open holds ACQ-118 (waits on ilga.gov). Adult day serv…",
-   "2026-11-27T06:47Z demand +0: Search Console queries (25 Nov read): every Medicare/assisted living, nursing home, VA caregiver, advance directive, QMB, home-delivered-meals and MSP query ma…"
+   "2026-11-27T07:06Z build +0: This session built the one need with fresh evidence (holiday-visit guide, F01; ported to #90). DEMAND.md Open holds ACQ-118 (waits on ilga.gov). Adult day serv…"
   ],
   "budget_hours_per_day": 0,
   "budget_hours_per_week": 0,
