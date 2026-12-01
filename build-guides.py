@@ -610,6 +610,15 @@ SRC = {
                            'https://www.cityofevanston.org/departments/health_human_services/ombudsman_unit/index.php'),
     "idoa_ombudsman_regions": ('Illinois Department on Aging — Regional Long-Term Care Ombudsman Program contact list',
                                'https://ilaging.illinois.gov/programs/ltcombudsman/ltcop-regional-ombudsman-public-contact-list.html'),
+    # Who to call in Evanston, 2026-11-29.
+    "evanston_senior_services": ('City of Evanston — Senior Services',
+                                 'https://www.cityofevanston.org/departments/prcs/facilities/levy_senior_center/senior_services/index.php'),
+    "evanston_senior_resources": ('City of Evanston — Levy Senior Center, Senior Resources',
+                                  'https://www.cityofevanston.org/departments/prcs/facilities/levy_senior_center/senior_resources.php'),
+    "levy_center": ('City of Evanston — Levy Senior Center',
+                    'https://www.cityofevanston.org/departments/prcs/facilities/levy_senior_center/index.php'),
+    "evanston_dementia": ('City of Evanston — Dementia Friendly Evanston Resources',
+                          'https://cityofevanston.org/departments/prcs/facilities/levy_senior_center/senior_services/dementia_friendly_evanston_resources.php'),
     "mambulance": ('Medicare.gov — Ambulance services',
                    'https://www.medicare.gov/coverage/ambulance-services'),
     "mpt": ('Medicare.gov — Physical therapy services',
@@ -8801,6 +8810,151 @@ GUIDES = [
         ],
         "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
     },
+    # ----------------------------------------------------------------------
+    # Who to call in Evanston, 2026-11-29 (ESCG worker, task ACQ-247). One
+    # short section per situation, each naming the public office that
+    # handles it for an Evanston address, its number and hours as printed
+    # on that office's own page on 29 Nov 2026, and the guide on this site
+    # for the next step. No private agency, facility or community named.
+    # ----------------------------------------------------------------------
+    {
+        "slug": "evanston-who-to-call",
+        "bridge": ("Knowing whom to call is not the same as knowing what kind "
+                   "of help your parent needs."),
+        "reviewed": "2026-11-29",
+        "title": "Who to Call in Evanston When a Parent Needs Help",
+        "h1": "Who to call in Evanston when an older parent needs help",
+        "desc": ("The public offices that help Evanston families with an older "
+                 "parent: City senior services, the state Senior HelpLine, abuse "
+                 "reporting and the ombudsman."),
+        "intent": "local / first call",
+        "answer": ("<strong>For most first questions, start with one of two public "
+                   "offices.</strong> The City of Evanston&rsquo;s Senior Services "
+                   "division, 847-866-2919, knows the local options for older "
+                   "adults, though it does not provide care itself. The Illinois "
+                   "Department on Aging&rsquo;s Senior HelpLine, 1-800-252-8966, "
+                   "Monday to Friday 8:30 a.m. to 5:00 p.m., can assess needs and "
+                   "connect you with local care coordination services. For "
+                   "suspected abuse, neglect or exploitation of a parent 60 or "
+                   "older living in the community, the 24-hour Adult Protective "
+                   "Services Hotline is 1-866-800-1409; for a parent living in a "
+                   "nursing facility, the Illinois Department of Public "
+                   "Health&rsquo;s Nursing Home Complaint Hotline is "
+                   "1-800-252-4343, and the City&rsquo;s long-term care ombudsman "
+                   "for an Evanston nursing home is 847-448-8696."),
+        "sources": srcs("evanston_senior_services", "evanston_senior_resources",
+                        "levy_center", "idoa_helpline", "idoa_ccp",
+                        "idoa_aps_program", "idoa_abuse_reporting",
+                        "evanston_ombudsman", "evanston_dementia"),
+        "body": [
+            ("Not sure where to start", [
+                "<p><strong>City of Evanston Senior Services.</strong> The "
+                "City&rsquo;s page says its Senior Services office "
+                "doesn&rsquo;t provide direct-care services, but its staff know a "
+                "wide range of options for older adults in and around Evanston. "
+                "Its senior resources list gives "
+                '<a href="tel:+18478662919">847-866-2919</a> and '
+                "aging@cityofevanston.org. Many of its own programs, grouped "
+                "under Access Evanston, have age and income requirements, "
+                "typically 65 or older; the City says someone younger with a "
+                "disability who meets other criteria may still qualify.</p>",
+                "<p><strong>Levy Senior Center</strong>, 300 Dodge Avenue, "
+                '<a href="tel:+18474488250">847-448-8250</a>, for its programs, '
+                "events and resources. Its office hours are listed as 8:30 a.m. "
+                "to 8 p.m. Monday to Friday.</p>",
+                "<p><strong>Illinois Senior HelpLine</strong>, "
+                '<a href="tel:+18002528966">1-800-252-8966</a> (711 for Illinois '
+                "Relay), Monday to Friday, 8:30 a.m. to 5:00 p.m. The Department "
+                "on Aging says its staff can help you locate services, evaluate "
+                "needs, answer questions and connect you with local care "
+                "coordination services, for people 60 and older and their "
+                "caregivers.</p>"
+            ]),
+            ("Your parent may be unsafe, abused, neglected or exploited", [
+                "<p>If someone is in danger right now, call 911 first.</p>",
+                "<p>To report suspected abuse, neglect, financial exploitation or "
+                "self-neglect of someone 60 or older living in the community, call "
+                "the statewide, 24-hour Adult Protective Services Hotline, "
+                '<a href="tel:+18668001409">1-866-800-1409</a>. The Department on '
+                "Aging says anyone can report and anonymous reports are accepted. "
+                "Be ready to describe the person&rsquo;s address and general "
+                "condition, what makes you believe they are being harmed, and "
+                "whether they are in immediate danger.</p>",
+                "<p>For someone living in a nursing facility, the same page points "
+                "to the Illinois Department of Public Health&rsquo;s Nursing Home "
+                'Complaint Hotline, <a href="tel:+18002524343">1-800-252-4343</a>, '
+                "and for someone in a Supportive Living Program setting to the "
+                "Department of Healthcare and Family Services&rsquo; SLP Complaint "
+                'Hotline, <a href="tel:+18445288444">1-844-528-8444</a>. '
+                '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
+                "elder abuse in Illinois</a> explains what happens after a "
+                "report.</p>"
+            ]),
+            ("Your parent needs help to keep living at home", [
+                "<p>The state&rsquo;s Community Care Program provides in-home and "
+                "community-based services for older adults who might otherwise "
+                "need nursing home care, such as in-home help, adult day services "
+                "and emergency home response. It is coordinated locally by Care "
+                "Coordination Units; the Senior HelpLine can connect you with "
+                "yours, and the Department on Aging&rsquo;s map tool shows which "
+                "one serves an area. To be eligible, a person must be 60 or older, "
+                "live in Illinois, be a U.S. citizen or an eligible non-citizen, "
+                "have non-exempt assets of $17,500 or less (the home, car and "
+                "personal furnishings are exempt), have an assessed need for "
+                "long-term care, and apply for Medicaid and enroll if eligible. "
+                '<a href="/guides/illinois-community-care-program/">The Community '
+                "Care Program guide</a> covers the rest.</p>"
+            ]),
+            ("A hospital or rehab says discharge is soon", [
+                "<p>If you think a parent on Medicare is being discharged from the "
+                "hospital or from skilled nursing care too soon, there is a fast "
+                "appeal with short deadlines. "
+                '<a href="/guides/medicare-fast-appeal-hospital-rehab-discharge/">The '
+                "fast appeal guide</a> gives the notices, the deadlines and whom "
+                "to call. If rehab in a skilled nursing facility is next, "
+                '<a href="/guides/nursing-homes-evanston/">nursing homes and '
+                "short-term rehab in Evanston</a> explains what Medicare pays and "
+                "how to check a facility.</p>"
+            ]),
+            ("A care facility is not treating your parent right", [
+                "<p>Evanston has its own long-term care ombudsman, run by the "
+                "City&rsquo;s Health and Human Services department. The City says "
+                "it helps with questions about long-term care options and "
+                "concerns about current or former residents of an Evanston nursing "
+                "home. Call the Ombudsman Hotline, "
+                '<a href="tel:+18474488696">847-448-8696</a>, or email '
+                "ombudsman@cityofevanston.org. For a nursing home outside "
+                "Evanston, the City says to call the same number and you will be "
+                "referred to the ombudsman office for that area. "
+                '<a href="/guides/illinois-care-facility-complaint/">How to file a '
+                "complaint about an Illinois care facility</a> covers the state "
+                "route.</p>"
+            ]),
+            ("You suspect dementia", [
+                "<p>The City&rsquo;s Dementia Friendly Evanston Resources page "
+                "lists local memory caf&eacute;s, adult day services and "
+                "caregiver support groups, and gives the Senior Services "
+                "division&rsquo;s email, aging@cityofevanston.org, for "
+                "questions. A diagnosis is a doctor&rsquo;s question; the page is "
+                "for what comes alongside it.</p>",
+                "<p>If memory care may be needed later, "
+                '<a href="/guides/illinois-memory-care-assisted-living/">what '
+                "Illinois requires of memory care in assisted living</a> explains "
+                "the state rules.</p>"
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>These offices answer the first questions. The slower one, "
+                "what level of care your parent needs now, is what the free "
+                '<a href="/">six-question assessment</a> on this site walks '
+                "through. It asks for no name, no email and no phone number, and "
+                "your answers never leave your device.</p>",
+                "<p>Numbers and hours are as printed on each office&rsquo;s own "
+                "page on 29 November 2026; offices can change them, so the "
+                "sources below link to each page.</p>"
+            ]),
+        ],
+        "after_section": {"Where this fits with the rest of this site": TOUR_ASK},
+    },
     {
         "slug": "parent-keeps-falling-at-home-illinois",
         "bridge": ("Knowing what Medicare pays for after a fall is a different "
@@ -10737,6 +10891,10 @@ def local_al_line(g):
 # blurb (CARDS below), so no new factual claim is introduced here.
 # --------------------------------------------------------------------------
 RELATED = {
+    "evanston-who-to-call": [
+        "illinois-community-care-program",
+        "illinois-elder-abuse-reporting",
+        "nursing-homes-evanston"],
     "nursing-homes-evanston": [
         "medicare-fast-appeal-hospital-rehab-discharge",
         "check-illinois-inspection-records",
@@ -10826,7 +10984,7 @@ RELATED = {
         "illinois-supportive-living-program"],
     "illinois-home-care-ombudsman-program": [
         "illinois-elder-abuse-reporting",
-        "illinois-care-facility-complaint",
+        "evanston-who-to-call",
         "medicare-home-health-care"],
     "illinois-advance-directive-power-of-attorney": [
         "illinois-money-management-program",
@@ -10855,7 +11013,7 @@ RELATED = {
     "illinois-elder-abuse-reporting": [
         "illinois-parent-refuses-to-move-guardianship",
         "illinois-home-care-ombudsman-program",
-        "illinois-family-caregiver-support-program"],
+        "evanston-who-to-call"],
     "illinois-benefit-access-program": [
         "illinois-medicare-savings-program",
         "medicare-extra-help-prescription-drug-costs",
@@ -11208,6 +11366,11 @@ def category_count(cat):
 
 
 CARDS = {
+    "evanston-who-to-call": (
+        "Getting oriented",
+        "Who to call in Evanston when a parent needs help",
+        "City senior services, the state Senior HelpLine, abuse reporting, "
+        "in-home help, discharge appeals and the ombudsman, with numbers."),
     "nursing-homes-evanston": (
         "Checking a community",
         "Nursing homes and short-term rehab in Evanston",
