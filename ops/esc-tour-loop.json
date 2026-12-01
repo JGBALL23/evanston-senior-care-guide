@@ -10100,10 +10100,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-01T07:12Z",
+  "utc": "2026-12-01T08:12Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
   "picked": "none",
-  "why": "Worked: rechecked open PRs and NEVER IDLE items; nothing new since 06:43Z. stopped: no-worthwhile-work; resume: 08:57Z planner and draft-review sweep"
+  "why": "Worked: rechecked PRs and NEVER IDLE items; nothing new since 07:12Z. stopped: no-worthwhile-work; resume: 08:57Z planner and draft-review sweep"
  },
  "last_verified_action": "ACQ-364 done 2026-12-01T06:28Z: Ported pay-for-memory-care-illinois (packet publish-ready after corrections, Corrections verified, drafts 162cf86) into open batch #120 as 9336734 (description…",
  "last_stop": {
@@ -10184,7 +10184,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "Next: planner and draft-review sweep at 08:57Z, ACQ-348 and the 6 AM drafts page at 12:00Z, backlog discovery at 12:42Z. Waiting: package #123 merge (unlocks referrer follow-ups); ilga.gov still unreachable (ACQ-118/238/243/349/350 retry 2 Dec 06:17Z).",
+ "next_discovery": "Next: planner and draft-review sweep at 08:57Z, ACQ-348 and the 6 AM drafts page at 12:00Z, backlog discovery at 12:42Z. Waiting: package #123 merge (unlocks referrer follow-ups); ilga.gov tasks retry 2 Dec 06:17Z.",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -10867,14 +10867,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSaqT9GuQeGCPHzokZ2",
-   "utc": "2026-12-01T08:12Z",
-   "since_utc": "2026-12-01T08:12Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-01T03:59Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSaqT9GuQeGCPHzokZ2",
+    "start_utc": "2026-12-01T08:12Z",
+    "end_utc": "2026-12-01T08:12Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: rechecked PRs and NEVER IDLE items; nothing new since 07:12Z. stopped: no-worthwhile-work; resume: 08:57Z planner and draft-review sweep",
+    "done": 0,
+    "changed": 0,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 30,
+    "next_due_utc": "2026-12-01T08:57Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.6,
+    "budget_used_hours_7d": 16.3,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Search Console payload read 2026-11-25T20:35Z already recorded (no new read). PRs #120-#126 open, not merged, mergeable_state clean (gh api 08:12Z); #123 unmerged, so referrer follow-ups (NEVER IDLE 2) and live checks still wait. NEVER IDLE 1: post texts ready to 10 Dec. 3: live-page GSC candidates already weighed 06:42Z and 07:12Z with no new query evidence. 4: build lane cooling to 18:10Z, no new demand evidence. 5: frontier/strategy lab 0 open. Fallback resting to 12:42Z. ilga.gov tasks parked to 2 Dec 06:17Z. Planner and draft-review sweep not yet due (08:57Z).",
+    "resume_when": "08:57Z planner cooldown and draft-review sweep; #123 merge; new Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 28,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdfzCqEAMxLzNfmFW5",
     "start_utc": "2026-12-01T07:12Z",
@@ -15583,57 +15632,10 @@
       "rest_hours": 12
      }
     }
-   },
-   {
-    "run": "cse_014eaiSe8SBqppdHD1M3fw41",
-    "start_utc": "2026-11-26T06:24Z",
-    "end_utc": "2026-11-26T06:47Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: package #91 re-cut for 26 Nov (10 guides, 17 live-guide corrections, #92), 2 verified additions to top search pages; stopped: no-worthwhile-work; resume: monitor 12:26Z, sweeps 12:32Z",
-    "done": 7,
-    "changed": 12,
-    "tasks": "ACQ-143 done, ACQ-144 done, ACQ-145 done, ACQ-146 done, ACQ-147 done (reopened), ACQ-148 done, ACQ-149 done",
-    "next": "no",
-    "wake_minutes": 309,
-    "next_due_utc": "2026-11-26T12:26Z",
-    "plan_due": false,
-    "saturated": [
-     "search",
-     "conversion"
-    ],
-    "budget_used_hours_24h": 2.7,
-    "budget_used_hours_7d": 5.0,
-    "productive_min": 21,
-    "deliverables": [
-     "publish_pr:PR #91 at 4d047b4; batch #90 at 40e9da0",
-     "correction:claude/accuracy-20261125 6876bfd (PR #89)",
-     "verification:claude/accuracy-20261125 6876bfd; ops/reviews/live/does-medicare-pay-for-senior-care.md",
-     "correction:claude/accuracy-20261125 64feb14 (PR #89)",
-     "verification:ops/reviews/live/illinois-medicaid-estate-recovery.md reader check of 64feb14",
-     "correction:claude/accuracy-20261125 c964f99 (PR #89)",
-     "verification:claude/accuracy-20261125 c964f99; ops/reviews/live/illinois-medicaid-estate-recovery.md"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "package: cut and re-cut (#91 at a176f70); plan demand +0 (Search Console queries all covered; respite stays lack dated family questions), technical +0 (36 live URLs 200, links and suites clean), partnerships +0 (no unhandled ACT); sweeps site-health and demand-questions +0; follow-ups: reader-recommended additions on does-medicare-pay-for-senior-care and illinois-medicaid-estate-recovery applied and verified on #89; skipped: search and conversion lanes waiting on Joseph (#81, #85, #92; #78-#86); backlog discovery resting until 13:53Z; draft-review, live-accuracy, asset-gaps, publish-ready angles cooling until 12:32-12:50Z; build ACQ-118 waits for ilga.gov (27 Nov 01:30Z); step 8: no reply, …",
-    "resume_when": "monitor due 12:26Z and sweep angles from 12:32Z; or a merge of #91",
-    "sweep_due_left": [],
-    "sessions_24h": 6,
-    "handoff": null,
-    "package": {
-     "due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    }
    }
   ],
   "next": {
-   "written_utc": "2026-12-01T07:12Z",
+   "written_utc": "2026-12-01T08:12Z",
    "eligible_now": 0,
    "next_due": [
     {
