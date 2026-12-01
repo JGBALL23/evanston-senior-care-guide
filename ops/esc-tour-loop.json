@@ -10959,10 +10959,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-01T18:05Z",
-  "event": "Make controller: completion of cse_014eaiSfCPqTWuMQu7bVC3ZD",
-  "picked": "ACQ-394 added (waiting_on_data, 4 Jan 2027)",
-  "why": "Worked: 13 LEARN questions answered (L05-L13, L16, L17, L19, L21; 3 act, 3 watch, 7 drop), PR #138 site name on guide pages, ACQ-394 reminder rollover, P-LF-1215-AS post text. stopped: no-worthwhile-work; resume: 20:57Z sweep"
+  "utc": "2026-12-01T19:46Z",
+  "event": "Make controller: x",
+  "picked": "x",
+  "why": "x"
  },
  "last_verified_action": "ACQ-395 done 2026-12-01T19:42Z: Wrote ops/research/worker-effort-2026-12-01.md. Model line: claude-opus-5-5 (configured; serving model may differ by fallback). Effort line: the context carrie…",
  "last_stop": {
@@ -11791,19 +11791,70 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSchXTRRkxkUqzLuygY",
-   "utc": "2026-12-01T19:46Z",
-   "since_utc": "2026-12-01T19:42Z",
-   "productive_min": 3,
-   "deliverables": [
-    "data:ops/research/worker-effort-2026-12-01.md",
-    "project:PJ03 execute"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-01T15:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSchXTRRkxkUqzLuygY",
+    "start_utc": "2026-12-01T19:42Z",
+    "end_utc": "2026-12-01T19:46Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: ACQ-396 effort record done, L14 answered (act; Helpline line blocked by citation-host gate, decision queued), PJ03 16 Dec post text ready; stopped: no-worthwhile-work; resume: draft-review and planner 20:57Z",
+    "done": 1,
+    "changed": 6,
+    "tasks": "ACQ-395 done, ACQ-396 waiting_on_owner",
+    "next": "no",
+    "wake_minutes": 41,
+    "next_due_utc": "2026-12-01T20:57Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 6.8,
+    "budget_used_hours_7d": 14.9,
+    "productive_min": 3,
+    "deliverables": [
+     "data:ops/research/worker-effort-2026-12-01.md",
+     "project:PJ03 execute"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready: ACQ-395 done. frontier L14 answered act (+1 task ACQ-396, blocked: alz.org not an allowed citation host; decision for the next package). project PJ03: P-EVSK-1216-AS prepared, next step 10 Dec. INSPECT rota: all rows inspected today; post-link check of the new text clean. L questions: F32 added, 6 open. frontier.due false (usage-reserve room for discovery returns 02 Dec 01:28Z). plan cooling until 20:57Z; sweep draft-review 20:57Z, channel-yield 02 Dec 00:13Z; fallback not due; package done today, next cut 02 Dec 05:00Z; monitor next 02 Dec 03:43Z; GSC read of 25 Nov already recorded.",
+    "resume_when": "2026-12-01T20:57Z planner cooldown and draft-review sweep; discovery room from 2026-12-02T01:28Z; owner yes on alz.org host unblocks ACQ-396",
+    "sweep_due_left": [],
+    "sessions_24h": 35,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 1,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 1,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-l14"
+     ],
+     "open_left": 6
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "next_work": [],
+    "discovery_room": false
+   },
    {
     "run": "cse_014eaiSaav2uWGhY6KsYcgRo",
     "start_utc": "2026-12-01T17:44Z",
@@ -16372,151 +16423,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbq7aqFJ2cxiVJ6Ley",
-    "start_utc": "2026-11-28T18:10Z",
-    "end_utc": "2026-11-28T18:13Z",
-    "launch": "completion of cse_014eaiScuivKeRhjfyzjYVBX",
-    "outcome": "Worked: calendar-lens project discovery found no new project (every dated moment to 11 Feb has an asset or queued step); queued ACQ-221 Medigap caveat for the Jan-Mar MA window; stopped: no-worthwhile-work; resume: planner and publish-ready sweep at 18:46Z",
-    "done": 0,
-    "changed": 2,
-    "tasks": "ACQ-221 waiting_on_data (added); ACQ-212 note updated",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-11-28T18:46Z",
-    "plan_due": false,
-    "saturated": [
-     "demand"
-    ],
-    "budget_used_hours_24h": 2.7,
-    "budget_used_hours_7d": 9.1,
-    "productive_min": 3,
-    "deliverables": [
-     "discovery:calendar no project"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "project discovery lens calendar: recorded, no project (A queued as ACQ-221, B blocked on Joseph via ACQ-212, C queued ACQ-043/076/201/213); event waits ACQ-012/017/102 (PRs #81/#85/#89 still open), ACQ-007/212 waiting on Joseph; monitor not due (last 17:43Z); plan cooling until 18:46Z; sweep publish-ready 18:46Z, asset-gaps 19:28Z, search-presence 29 Nov 00:50Z; demand-questions and draft-review wait on Joseph; frontier list empty; no project step due; package cut done today, next 29 Nov 05:00Z; fallback replaced by the discovery assignment (addendum 28 Nov 16:30Z)",
-    "resume_when": "2026-11-28T18:46Z planner cooldown and publish-ready sweep; next discovery lenses assets and benchmarks; a merge of #91",
-    "sweep_due_left": [],
-    "sessions_24h": 16,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-11-28T18:13Z",
-      "run": "cse_014eaiSbq7aqFJ2cxiVJ6Ley",
-      "covered_by": "project discovery",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "calendar",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "assets",
-      "benchmarks"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "project discovery: lens assets, benchmarks",
-     "backlog discovery"
-    ],
-    "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScuivKeRhjfyzjYVBX",
-    "start_utc": "2026-11-28T18:08Z",
-    "end_utc": "2026-11-28T18:09Z",
-    "launch": "completion of cse_014eaiSeHRfvS7seeirHN4eT",
-    "outcome": "Worked: visitors-lens project discovery found no project (28 genuine visitors in 7 days; every landing guide has a next step); stopped: no-worthwhile-work; resume: next lens or 18:46Z cooldowns",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-11-28T18:46Z",
-    "plan_due": false,
-    "saturated": [
-     "demand"
-    ],
-    "budget_used_hours_24h": 2.7,
-    "budget_used_hours_7d": 9.0,
-    "productive_min": 0,
-    "deliverables": [
-     "discovery:visitors no project"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "event waits ACQ-012/017/102 (#81/#85/#89 still open, unchanged), ACQ-007/ACQ-212 waiting on Joseph; monitor not due (17:43Z); plan cooling until 18:46Z; sweep publish-ready 18:46Z, asset-gaps 19:28Z, search-presence 29 Nov 00:50Z; frontier list empty; package cut done today (next 29 Nov 05:00Z); projects PJ01-PJ07 no step due; project discovery lens visitors answered (no project); demand-questions and draft-review angles waiting on Joseph",
-    "resume_when": "next project-discovery lens (calendar, assets, benchmarks) in a new session, or 18:46Z when the planner cooldown and publish-ready sweep come due",
-    "sweep_due_left": [],
-    "sessions_24h": 15,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-11-28T18:09Z",
-      "run": "cse_014eaiScuivKeRhjfyzjYVBX",
-      "covered_by": "project discovery",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "visitors",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [
-      "calendar",
-      "assets",
-      "benchmarks"
-     ],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "project discovery: lens calendar, assets, benchmarks",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-01T18:05Z",
+   "written_utc": "2026-12-01T19:46Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -16532,7 +16442,7 @@
      "what": "sweep angle channel-yield"
     },
     {
-     "utc": "2026-12-02T01:28Z",
+     "utc": "2026-12-02T01:32Z",
      "what": "usage reserve has room for discovery again"
     },
     {
@@ -16571,7 +16481,7 @@
    "owner_actions": [],
    "note": "2026-12-01T10:22Z third cut of 1 Dec by the ESCG worker (cse_014eaiSeHp11XgMNnJ9in5uP, after ACQ-243/367/368): new package #129 from main a376f81 merging #128 (Life Plan contracts guide, e061818, Corrections verified); build clean, every suite passes (check-mobile-nav not run: browser), quotecheck 4/4; #127 left OUT as decision A. | 2026-12-01T10:06Z second cut of 1 Dec by the ESCG worker (cse_014eaiSeHp11XgMNnJ9in5uP, after ACQ-366): package #123 merged at 09:50Z, so the package is #127 alone (check-citations.sh supplies the verified ilga.gov intermediate); every suite passes (check-mobile-nav not run: browser); #127 title and body rewritten in place. Previous package: #123 (merged 2026-12-01T09:50Z, a376f816). | 2026-12-01T06:28Z fourth cut by the ESCG worker (cse_014eaiSbL37PCNmHXHrQzW92, after ACQ-364): batch #120 at 9336734 (pay-for-memory-care-illinois ported; Corrections verified) merged into #123; built-file conflict in _dist/guides/index.html resolved by rebuilding -> 4887497; rebuild clean (64 URLs), every suite passes (check-mobile-nav not run: websockets), quotecheck 16/16; #120 and #123 titles and bodies rewritten in place. | 2026-12-01T06:10Z third cut by the ESCG worker (cse_014eaiSd6ZHoFSF4wtVLQd2v, after ACQ-358/360): #126 at 5fea763 (A2 added and verified) merged into #123 -> c2091ea; rebuild clean, every suite passes, quotecheck 16/16; #123 body rewritten in place. | 2026-12-01T06:05Z second cut by the ESCG worker (cse_014eaiSd6ZHoFSF4wtVLQd2v, after ACQ-325/331/332): #124 (14b585b, accuracy, verified), #125 (22e73ba), #126 (244f5e6, verified) merged into #123 without conflict -> 6254cfc; rebuild clean (63 URLs), every suite passes (check-mobile-nav not run: websockets), quotecheck 13/13 and 13/13; #123 title and body rewritten in place. | 2026-12-01T05:03Z first cut by the ESCG worker (cse_014eaiSd6ZHoFSF4wtVLQd2v, ACQ-352 with ACQ-322): new package #123 from main 12499a5 merging #120 (4e7e675), #106 (7ec720e), #109 (38d3228), #112 (0f72972), #121 (b49d407), #122 (8c020a0); built-file conflicts only (_dist/guides/index.html on #106 and #109) resolved by rebuilding; one rebuild commit so byline and assessment name reach the new guides -> 6367391; rebuild clean (63 URLs), every suite passes (check-mobile-nav not run: websockets), quotecheck 48/48 FOUND on the five new guides. | 2026-11-30T10:16Z second cut by the ESCG worker (cse_014eaiSao23oSz82u9bb61X7, ACQ-322) after #114 merged at 09:48Z: new package #119 from main 4752c12 with #105 at 851e5f3 (main merged into #105: SOURCES-LIST UNION in SRC and GUIDES; RELATED of illinois-nursing-home-resident-rights per the supervisor's keep-both decision: bed-hold kept, nursing-homes-evanston replaces illinois-care-facility-complaint, which the page text already links) -> bbbc729; rebuild clean (58 URLs), all suites pass (check-mobile-nav not run: websockets), quotecheck 1/1. | 2026-11-30T09:19Z sixth cut by the ESCG worker (cse_014eaiSe5wNUBxHLWf7WibG9, after ACQ-320): #118 at 9486de1 (illinois-advance-directive-power-of-attorney search title and description) merged into #114 without conflict -> 0a46dae; rebuild clean, all suites pass (check-mobile-nav not run: websockets), quotecheck 5/5; #114 title and body rewritten in place. | 2026-11-30T07:30Z fifth cut by the ESCG worker (cse_014eaiSbYCr8LqoFfqd1ZK8B, after A"
   },
-  "next_discovery": "Sweeps publish-ready 17:13Z and asset-gaps 17:27Z, planner 18:10Z; package cut 2 Dec 05:00Z; ACQ-377 couple guide 2 Dec 15:45Z. Waiting on Joseph: merge of #129 and decision A (#127).",
+  "next_discovery": "Planner and sweep draft-review 20:57Z, channel-yield 2 Dec 00:13Z, discovery room 2 Dec 01:32Z (frontier F32/L15 next), package cut 2 Dec 05:00Z, PJ03 next 10 Dec. Waiting on Joseph/supervisor: alz.org citation host for ACQ-396 (next package decision).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
