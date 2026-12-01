@@ -171,7 +171,6 @@
   ]
  },
  "log": [
-  "2026-11-18T22:45Z tour engine replaces night growth (every 3 hours, 24/7): prepares reply drafts, tour-path page fixes, post texts and referral drafts for the operator; never ships",
   "2026-11-19T00:15Z tour engine: no org replies; top-visited pages already have tour next steps; P-1120-01 waits for E1 verdict; referral drafts at daily cap (2 on 18 Nov); brief set; no action",
   "2026-11-19T12:10Z tour engine: no org replies; P-1120-01 waits for E1 verdict; referral drafts held until the operator reviews replies (outreach plan 19-20 Nov); brief set; no action",
   "2026-11-20T12:10Z tour engine: no org replies; P-1120-01 waits for E1 +48h verdict (17:44Z); referral drafts held (operator reply review pending, operator idle since 19 Nov 16:22Z); brief set; no action",
@@ -210,7 +209,8 @@
   "2026-12-01T16:48Z worker L01: P-WARM-DIRECT ready (one-to-one ask for Joseph to send himself, tag warm-<MMDD>d)",
   "2026-12-01T17:14Z worker F22: Sources blocks moved to the first comment in 6 unposted texts (P-1203-OEP, P-WIL-1208, P-HP-1211, P-EDG-1212, P-WNK-1213, P-RP-1214) so the preview card is the guide's",
   "2026-12-01T17:25Z worker F26: P-EVSK-1209 ready (caregiver stress and respite, Wed 9 Dec Evanston/Skokie slot, fb-evsk-1209)",
-  "2026-12-01 worker cse_014eaiSaav2uWGhY6KsYcgRo: post text P-LF-1215-AS ready (Lake Forest, Tue 15 Dec, assessment hook that brought 6 in Winnetka)"
+  "2026-12-01 worker cse_014eaiSaav2uWGhY6KsYcgRo: post text P-LF-1215-AS ready (Lake Forest, Tue 15 Dec, assessment hook that brought 6 in Winnetka)",
+  "2026-12-01 worker cse_014eaiSchXTRRkxkUqzLuygY: post text P-EVSK-1216-AS ready (Evanston/Skokie, Wed 16 Dec, assessment hook that brought 6 in Winnetka, first time in this group)"
  ],
  "ready": [
   {
@@ -859,6 +859,25 @@
    "project": "PJ03",
    "created_utc": "2026-12-01T18:00Z",
    "text": "Lake Forest families: home care, assisted living or memory care? If you are trying to work out which one a parent actually needs, there is a free check of six questions about daily life. It takes about two minutes, shows which kind of care fits and why, and then what that care costs and how people pay for it. It returns a level of care, never a particular community, and it asks for no name, no email and no phone number.\n\n#employed Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.\n\nhttps://evanstonseniorcareguide.com/?ref=fb-lf-1215#assessment"
+  },
+  {
+   "type": "post_text",
+   "action_id": "P-EVSK-1216-AS",
+   "for": "operator",
+   "status": "ready",
+   "venue": "group:280339146984145 (Evanston/Skokie group; PJ03 slot Wed 16 Dec; 7-day gap from P-EVSK-1209 on 9 Dec holds; this group has had the checklist (fb-evsk-1117), fb-evsk-1125, the holiday-visit and who-to-call texts and respite, never the assessment)",
+   "not_before_utc": "2026-12-16T15:00Z",
+   "not_after_utc": "2026-12-23T23:00Z",
+   "tag": "fb-evsk-1216",
+   "form": "A: text with the link last",
+   "hook": "the six-question assessment (template C), the best-measured hook so far: fb-wnk-1201 brought 6 genuine visitors (cloud.json per_tag, read 1 Dec 2026); not yet posted in this group",
+   "source": "PJ03 next step (Wed 16 Dec slot, hook with the most measured visitors the group has not seen); ESCG worker cse_014eaiSchXTRRkxkUqzLuygY, 1 Dec 2026",
+   "claims_checked": "Live home page read 1 Dec 2026 (200 with ?ref=fb-evsk-1216; id=assessment present): 'Answer 6 questions about daily life. About two minutes.', 'See which kind of care fits, and why.', 'See what it costs, and how people pay for it.', 'returns a level of care - never a community', 'No account, no name, no email and no phone number', 'the assessment runs entirely in your browser'. No quotation marks in the post. Evanston and Skokie in the first sentence; disclosure before the link; link last.",
+   "lane": "distribution",
+   "project": "PJ03",
+   "created_utc": "2026-12-01T19:50Z",
+   "text": "Evanston and Skokie families: if a parent is starting to need more help and you are not sure whether that means help at home, assisted living or memory care, there is a free check of six questions about daily life. It takes about two minutes, shows which kind of care fits and why, and then what that care costs and how people pay for it. It returns a level of care, never a particular community, and it runs in your browser with no name, no email and no phone number.\n\nDisclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.\n\nhttps://evanstonseniorcareguide.com/?ref=fb-evsk-1216#assessment",
+   "measure": "fb-evsk-1216 genuine visitors, assessment starts and completions, tour-form views for 14 days (cloud.json per_tag)"
   }
  ]
 }
