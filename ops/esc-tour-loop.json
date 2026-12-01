@@ -10341,10 +10341,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-01T09:45Z",
+  "utc": "2026-12-01T10:35Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-365 done",
-  "why": "Worked: planned demand (+1 topic on drafts 0cedca0: couples where one needs more care) and search (+0); stopped: no-worthwhile-work; resume: 12:00Z ACQ-348 / 12:42Z backlog discovery"
+  "picked": "ACQ-366 done, ACQ-243 done, ACQ-367 done, ACQ-368 done, ACQ-349 done, ACQ-118 done, ACQ-369 done, ACQ-370 done, ACQ-350 done, ACQ-371 done, ACQ-372 done, ACQ-373 done, ACQ-238 done",
+  "why": "Worked: ilga.gov readable (verified intermediate, ftp.ilga.gov); Life Plan guide #128 verified in package #129; new rate-increase guide #130 and move-out law update #131 verified; 2 audits hold; stopped: no-worthwhile-work; resume: 12:00Z ACQ-348"
  },
  "last_verified_action": "ACQ-238 done 2026-12-01T10:35Z: Audit of the live guide check-illinois-inspection-records: 10 claims scope-checked against 210 ILCS 45/3-210, 1-128.5, 1-129, 1-130, 1-132, 210 ILCS 9/10, 9/11…",
  "last_stop": {
@@ -10426,7 +10426,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "Next: 12:00Z ACQ-348 (after the printable is live), 12:42Z backlog discovery, 15:00Z project step, 15:59Z monitor; demand lane full (3 Open) until the 6 AM routine writes one; search lane cooling to 3 Dec 09:45Z unless a new Search Console read arrives. Waiting on the #123 package merge for referrer follow-ups and live checks.",
+ "next_discovery": "12:00Z ACQ-348 (quote checklist statute lines; the rate-increase guide #130 now holds the sourced 30-day rule); 12:27Z the publish task should put package #123 live; 12:42Z backlog discovery; tomorrow 05:00Z package cut takes #130 and #131 (both verified). Waiting on Joseph/supervisor: package #129 (Life Plan guide) and decision A (#127).",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -11109,30 +11109,77 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeHp11XgMNnJ9in5uP",
-   "utc": "2026-12-01T10:35Z",
-   "since_utc": "2026-12-01T09:57Z",
-   "productive_min": 20,
-   "deliverables": [
-    "pr:#127",
-    "audit:ops/reviews/live/assisted-living-act-2026.md",
-    "review_packet:ops/reviews/illinois-life-plan-contracts.md",
-    "verification:e061818",
-    "guide:#128",
-    "guide:#130",
-    "review_packet:ops/reviews/illinois-assisted-living-rate-increase.md",
-    "pr:#131",
-    "verification:984de88",
-    "review_packet:ops/reviews/live/illinois-assisted-living-involuntary-move-out.md",
-    "verification:374d3f0",
-    "verification:3ea8082",
-    "audit:ops/reviews/live/check-illinois-inspection-records.md"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-01T03:59Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeHp11XgMNnJ9in5uP",
+    "start_utc": "2026-12-01T09:57Z",
+    "end_utc": "2026-12-01T10:35Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: ilga.gov readable (verified intermediate, ftp.ilga.gov); Life Plan guide #128 verified in package #129; new rate-increase guide #130 and move-out law update #131 verified; 2 audits hold; stopped: no-worthwhile-work; resume: 12:00Z ACQ-348",
+    "done": 12,
+    "changed": 16,
+    "tasks": "ACQ-366 done, ACQ-243 done, ACQ-367 done, ACQ-368 done, ACQ-349 done, ACQ-118 done, ACQ-369 done, ACQ-370 done, ACQ-350 done, ACQ-371 done, ACQ-372 done, ACQ-373 done, ACQ-238 done",
+    "next": "no",
+    "wake_minutes": 55,
+    "next_due_utc": "2026-12-01T12:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.0,
+    "budget_used_hours_7d": 15.4,
+    "productive_min": 20,
+    "deliverables": [
+     "pr:#127",
+     "audit:ops/reviews/live/assisted-living-act-2026.md",
+     "review_packet:ops/reviews/illinois-life-plan-contracts.md",
+     "verification:e061818",
+     "guide:#128",
+     "guide:#130",
+     "review_packet:ops/reviews/illinois-assisted-living-rate-increase.md",
+     "pr:#131",
+     "verification:984de88",
+     "review_packet:ops/reviews/live/illinois-assisted-living-involuntary-move-out.md",
+     "verification:374d3f0",
+     "verification:3ea8082",
+     "audit:ops/reviews/live/check-illinois-inspection-records.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready queue emptied (ACQ-366, 243, 118, 349, 350, 238 and their review/verify tasks); package recut twice (#127 then #129) inside the window; backlog discovery resting until 12:42Z; frontier not due (21 answered in 24h); no project or sweep due; plan not due; monitor not due until 15:59Z; ACQ-348 waits until 12:00Z for the checklist to be live",
+    "resume_when": "2026-12-01T12:00Z ACQ-348 due, then 12:42Z backlog discovery",
+    "sweep_due_left": [],
+    "sessions_24h": 28,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSemyuTywGjdpV4Mhgb",
     "start_utc": "2026-12-01T09:42Z",
@@ -15774,60 +15821,10 @@
      ],
      "open_left": 13
     }
-   },
-   {
-    "run": "cse_014eaiSaU9VKyTkRhekq5VFJ",
-    "start_utc": "2026-11-27T07:07Z",
-    "end_utc": "2026-11-27T07:16Z",
-    "launch": "completion of cse_014eaiSeY3WV1Qzjy2ZNkkuN",
-    "outcome": "Worked: audited live cost guide, 1 date correction in #89 (166f2d1) verified by an independent reader; stopped: no-worthwhile-work; resume: monitor 18:26Z",
-    "done": 2,
-    "changed": 4,
-    "tasks": "ACQ-188 done, ACQ-189 done",
-    "next": "no",
-    "wake_minutes": 640,
-    "next_due_utc": "2026-11-27T18:26Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 1.4,
-    "budget_used_hours_7d": 6.4,
-    "productive_min": 9,
-    "deliverables": [
-     "audit:ops/reviews/live/assisted-living-cost-illinois.md; #89 166f2d1",
-     "verification:ops/reviews/live/assisted-living-cost-illinois.md; #89 166f2d1"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "live-accuracy sweep: 30/32 live guides audited; assisted-living-cost-illinois audited (11 claims hold, 1 footer-date correction, 2 ilga.gov statute claims unchecked); check-illinois-inspection-records not queued (9/13 sources on unreadable ilga.gov, no quotations). ilga.gov: WebFetch 503, direct fetch refused by permission check, not retried. Frontier not due (4 answered today); backlog discovery resting until 19:07Z; planner cooling until 19:06Z; package already cut today (166f2d1 enters tomorrow's; #89 body line not updated: gh API not used here). Other angles cooling (draft-review 18:48Z, publish-ready 18:57Z, asset-gaps 19:06Z).",
-    "resume_when": "monitor due 18:26Z; draft-review sweep 18:48Z; planner and backlog discovery 19:06-19:07Z; or a merge of #91",
-    "sweep_due_left": [],
-    "sessions_24h": 3,
-    "handoff": null,
-    "make_ops": {
-     "day_from_utc": "2026-11-27T05:00Z",
-     "used_estimate": 8,
-     "per_day": 13,
-     "chain_held": false,
-     "why": "Make's operations allow one more session today (about 8 of 13 used); it is kept for the next monitoring pass"
-    },
-    "package": {
-     "due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 15
-    }
    }
   ],
   "next": {
-   "written_utc": "2026-12-01T09:45Z",
+   "written_utc": "2026-12-01T10:35Z",
    "eligible_now": 0,
    "next_due": [
     {
