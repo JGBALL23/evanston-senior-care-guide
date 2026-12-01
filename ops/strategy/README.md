@@ -32,7 +32,9 @@ The questions are in `planner/frontier/questions`, with ids that start with S. T
 
 ## Keeping the list full
 
-Keep at least 8 S questions open. When fewer are open, add new ones with `frontier-add` (ids S16, S17, ...), each about ONE source and ONE angle on this business, taken from the list below or from your own reading. When the list below is used up, find the next sources yourself: who is the recognized authority on the bottleneck that the newest scoreboard shows?
+The first 21 studies (S01 to S15, and S16 to S21 added by the worker from the list below) were worked in ONE session on 1 Dec 2026, in 24 minutes: 20 ended in watch, 1 in act. A study takes minutes. The list is therefore not what keeps the worker busy, and it is not meant to: what counts is that each finding is BUILT (rule BUILD WHAT YOU FIND in controller/addenda; the fixes those 21 notes parked are task `strategy-lab:build-1dec`).
+
+Add a new S question (`frontier-add`, next free id, ONE source and ONE angle on this business) when a source from the list below, or one you find, bears on the bottleneck that the newest scoreboard shows, or when a measurement comes in that tests an earlier finding. The remaining sources below may be worked whenever nothing else is due.
 
 Sources not yet turned into questions (strike one out when it becomes a question):
 

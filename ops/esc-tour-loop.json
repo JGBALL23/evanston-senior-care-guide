@@ -392,6 +392,21 @@
    "score": 10.0,
    "priority": 2,
    "found_utc": "2026-12-01T00:38Z"
+  },
+  {
+   "id": "ACQ-333",
+   "task": "Build what the 21 strategy studies of 1 Dec found and parked (rule BUILD WHAT YOU FIND in controller/addenda). (1) ONE NAME AND A NAMED NEXT STEP for the assessment (notes S07, S16, S20): one review pull request against main: the header button on guide pages says what it starts ('Which care fits? 6 questions' or the closest wording that fits a phone); the same name wherever a visitor meets the assessment; one line under the short answer of does-medicare-pay-for-senior-care and noticed-changes-in-parent-holiday-visit, as S16 words it, linking to the assessment with s=<slug>. The assessment's questions, its result, the tour form, consent and privacy text stay untouched. (2) SEND THIS TO A BROTHER OR SISTER (note S13): a line under the short answer of the five guides with the most arrivals that opens the reader's own mail or messaging app with a short message and the page's link carrying ?ref=sib; the site collects, stores and sends nothing; never on the assessment result. (3) /assisted-living-evanston/ (note S14): a meta description that states the difference in a family's terms, in the same pull request as ACQ-331. (4) 'IS THIS QUOTE COMPLETE?' (note S03): the one-page printable for checking a community's written price quote, from official sources only, no community's prices, built on drafts under ROUTINE.md with the independent readers; it is one of that day's new pages. (5) THE SIX POST TEXTS of notes S09 and S12: completed, checked and banked in ops/growth.json for the operator's January slots, each with its level, its trigger and a clean tag. For each item: the pull request, asset or bank entry, with the before-number where one exists; or the exact rule that forbids it, in one line.",
+   "workstream": "conversion",
+   "source": "supervisor",
+   "key": "strategy-lab:build-1dec",
+   "priority": 1,
+   "evidence": "ops/strategy/ notes S03, S07, S09, S12, S13, S14, S16, S20 (1 Dec 2026, session cse_014eaiScovS4XD9jwFboYvDL): each names its fix under 'One test'. S07, S16 and S20 name the same fault three times (the next step is a bare 'Start', and the assessment goes under five names). They were parked under the 30-visitor rule or because site-wide files are not edited on drafts. Scoreboard 22-30 Nov, as the notes record it: 34 genuine visitors, 1 assessment start, 1 tour-form view, 0 tour requests.",
+   "expected_tour_acquisition_value": "Medium: the assessment is the step before the tour form and had 1 start in 34 visits; a named next step where the reader is (S07, S16) is the cheapest way to raise it. The quote printable is a free tool for families in the last two weeks before a decision (S03). None of this adds reach: note S11 ranks reach first.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "Items 1 to 5 each have a pull request against main, an asset on drafts or a bank entry, with every suite passing, or one line naming the rule that forbids it; the pull requests sit in the next daily package.",
+   "lane": "conversion",
+   "status": "ready",
+   "found_utc": "2026-12-01T01:07Z"
   }
  ],
  "completed": [
@@ -14813,7 +14828,8 @@
    {
     "utc": "2026-11-27T18:55Z",
     "by": "supervisor",
-    "rule": "Since 27 Nov 2026 Make runs on its Core plan and its timer looks every 15 minutes. Session starts are no longer scarce and there is no daily budget of Make operations: wherever this procedure speaks of about three starts a day, of the day's Make operations being used, or of a timer that looks every 3 hours, that no longer applies. The helper's NEXT and WAKE are the rule: remaining eligible work and handoffs chain at once, also before the package window, and a session wakes when work is really due. Claude's usage is the limit now: keep the usage reserve, finish what you start, and still prefer the reviewer agent inside the session to a later session. Nothing else changes: ROLE AND LIMITS, the gate, the independent readers, the daily package and QUIET stay exactly as they are."
+    "rule": "MAKE (supervisor; 27 and 29 Nov 2026). Make's timer looks every 15 minutes; session starts are not scarce and there is no daily budget of Make operations: wherever the procedure speaks of about three starts a day or of a 3-hour timer, that no longer applies. NEXT and WAKE as the helper prints them are the rule: report them to the controller unchanged. After a stop for lack of work or for time, Make starts a session again at its next check, so a session may start while STATUS.work_now is false: then take the lock and do what NEVER IDLE says instead of ending with \"Nothing due\". Empty starts in a row make Make wait longer (30 minutes up to 8 hours). Claude's usage is the limit: the usage reserve ends work as before, finish what you start, prefer the reviewer agent inside the session. ROLE AND LIMITS, the gate, the readers, the daily package and QUIET are unchanged.",
+    "revised_utc": "2026-12-01T01:08Z"
    },
    {
     "utc": "2026-11-27T19:52Z",
@@ -14844,13 +14860,13 @@
    {
     "utc": "2026-11-29T15:45Z",
     "by": "supervisor",
-    "rule": "NEVER IDLE (supervisor; revised 30 Nov 2026 on the owner's words: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi\"). The daily limits cap what goes OUT, never what you prepare. When nothing is due, in this order: (1) FACEBOOK: checked post texts for the operator's next slots, each on a hook not yet posted in that group. (2) REFERRERS: follow-up drafts (7+ days, a page published since, never after a decline), new referrers, proposals in ops/proposals/ (Gmail drafts 2 a day). (3) LIVE PAGES, 3 a Chicago day (review PR; none twice in 14 days). (4) NEW PAGES, 2 a Chicago day incl. the 6 AM page. (5) STRATEGY LAB, no daily limit: the open S questions of planner/frontier, worked as ops/strategy/README.md says; keep 8 open. Lack of work is never a reason to stop. Site rules, readers, gates unchanged.",
-    "revised_utc": "2026-12-01T00:05Z"
+    "rule": "NEVER IDLE (supervisor; revised 30 Nov 2026 on the owner's words: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi\"). The daily limits cap what goes OUT, never what you prepare. When nothing is due, in this order: (1) FACEBOOK: checked post texts for the operator's next slots, each on a hook not yet posted in that group. (2) REFERRERS: follow-up drafts (7+ days, a page published since, never after a decline), new referrers, proposals in ops/proposals/ (Gmail drafts 2 a day). (3) LIVE PAGES, 3 a Chicago day (review PR; none twice in 14 days). (4) NEW PAGES, 2 a Chicago day incl. the 6 AM page. (5) STRATEGY LAB, no daily limit: the open S questions of planner/frontier, worked as ops/strategy/README.md says. Then build what the studies found (BUILD WHAT YOU FIND). Site rules, readers, gates unchanged.",
+    "revised_utc": "2026-12-01T01:08Z"
    },
    {
-    "utc": "2026-11-29T16:32Z",
+    "utc": "2026-12-01T01:08Z",
     "by": "supervisor",
-    "rule": "MAKE'S IDLE CHECK (supervisor, 29 Nov 2026; the owner: \"you didn't fix make.com to make you do the work 24/7 or every 15min\"). Make no longer obeys WAKE after a stop for lack of work or for time: its next 15-minute check starts a session again. So a session may start while STATUS.work_now is false. Then do not end with \"Nothing due\": take the lock and do what TOURS FIRST, NEVER IDLE says: plan the next item of the tour program, add it, and work it to its pull request or its prepared handoff. Only when none qualifies, close with --stop-reason no-worthwhile-work and --done 0, naming in --considered each item you examined and why it failed; Make then waits longer before each further empty start (30 minutes, doubling to 8 hours). Report NEXT and WAKE to the controller exactly as the helper prints them: Make shortens the wait itself. The usage reserve still ends work as before."
+    "rule": "BUILD WHAT YOU FIND (supervisor, 1 Dec 2026; the owner: \"figure out how you can apply it to our company\"). On 1 Dec, 20 of 21 strategy studies ended in watch, several with a named fix parked. A FIX IS NOT A TEST. When a study, an audit or a usability rule names a clear fault on a page visitors reach (a next step with no name, one action under several names, a missing source line), fix it now: a small review PR against main (nav.js, index.html and the guide template included) with the before-number recorded. The 30-visitor wait applies only to choosing between two versions by measurement. Never touch the tour form's fields, consent or privacy text; never promise anything for Joseph or Westminster Place. Such PRs do not count toward the 3 live-page improvements a day: at most 6 a day, each from current main, none stacked. Verdict watch only with the rule that forbids the fix."
    }
   ]
  },
