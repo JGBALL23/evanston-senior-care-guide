@@ -10878,7 +10878,11 @@
     "verification:drafts 162cf86",
     "publish_pr:#120 9336734; #123 4887497"
    ],
-   "productive_min": 12
+   "productive_min": 12,
+   "current": {
+    "what": "plan:distribution",
+    "since_utc": "2026-12-01T06:28Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-01T03:59Z"
@@ -15889,9 +15893,9 @@
     "plan_cooldown_hours": 48,
     "open_prs": [],
     "owner_open": 6,
-    "cooldown_until_utc": "2026-12-01T06:57Z",
-    "last_planned_utc": "2026-11-29T06:57Z",
-    "last_plan_result": "Distribution lane, 29 Nov 2026: read opportunity_map D1-D15 and channel_yield, ops/state.json (operator last run 29 Nov; actions list, posting_cap, next_actions) and growth.json ready. No new post shipped since F-1126-01 (fb-nsh-1126), so no new measured result since the 27 Nov pass. Candidates: (1…"
+    "cooldown_until_utc": "2026-12-03T06:28Z",
+    "last_planned_utc": "2026-12-01T06:28Z",
+    "last_plan_result": "Distribution lane, 1 Dec 2026: read planner lane state, growth.json ready (27 items: post texts ready for every operator slot 2, 3, 4, 5, 6, 7, 8 and 10 Dec, the profile post from 1 Dec, six banked January texts, seven email drafts) and the 30 Nov brief (0 genuine visitors from the 30 Nov Rogers Pa…"
    },
    {
     "id": "partnerships",
@@ -16058,6 +16062,7 @@
    }
   ],
   "log": [
+   "2026-12-01T06:28Z distribution +0: Distribution lane, 1 Dec 2026: read planner lane state, growth.json ready (27 items: post texts ready for every operator slot 2, 3, 4, 5, 6, 7, 8 and 10 Dec, t…",
    "2026-12-01T06:10Z build +0: Planned build on 1 Dec 2026 with the evidence of the asset-gaps sweep of this session (Search Console read of 25 Nov in this start's payload; Google autocomple…",
    "2026-11-30T20:57Z publish +0: Read 30 Nov 2026: open PRs via gh api. Every publish-ready page is in open batch #120 (adult-day-care, mergeable clean); the five pages of #110 are on main (me…",
    "2026-11-30T18:12Z build +0: Build lane planned 30 Nov 2026 (third pass of the Chicago day). Evidence read this session: the Make Search Console read of 25 Nov (period 26 Oct to 22 Nov; al…",
@@ -16096,8 +16101,7 @@
    "2026-11-27T06:47Z demand +0: Search Console queries (25 Nov read): every Medicare/assisted living, nursing home, VA caregiver, advance directive, QMB, home-delivered-meals and MSP query ma…",
    "2026-11-27T06:47Z search +0: Search Console read 25 Nov (pages and queries in the 27 Nov payload, same read): Medicare page 781 imp pos 32.5 -> new section PR #93 (frontier F02) and title/…",
    "2026-11-26T17:34Z build +0: 26 Nov 17:45Z: no new Search Console read since 25 Nov 20:35Z (already examined 26 Nov 01:35Z: the Medicare/assisted-living/nursing-home queries land on does-m…",
-   "2026-11-26T17:34Z publish +0: 26 Nov 17:45Z: drafts has 10 guides not on main (main 32, drafts 42); all 10 have packets and are in publish batch #90 inside package #91 (open, clean); no pac…",
-   "2026-11-26T06:34Z partnerships +0: 26 Nov: no map item with an unhandled ACT verdict. R8's one ACT (Open Communities) already handed off 22 Nov; R1 closed (6 municipal sends, 0 replies); referra…"
+   "2026-11-26T17:34Z publish +0: 26 Nov 17:45Z: drafts has 10 guides not on main (main 32, drafts 42); all 10 have packets and are in publish batch #90 inside package #91 (open, clean); no pac…"
   ],
   "budget_hours_per_day": 0,
   "budget_hours_per_week": 0,
