@@ -171,6 +171,7 @@
   ]
  },
  "log": [
+  "2026-12-01T15:00Z worker (NEVER IDLE 1, PJ03): post texts for Sun 13 Dec Winnetka (P-WNK-1213, VA caregiver programs, #employed) and Mon 14 Dec Rogers Park (P-RP-1214, Illinois health care power of attorney, sources in body) added as ready, sources re-read 1 Dec; texts now cover every slot to Mon 14 Dec; next unprepared: Tue 15 Dec Lake Forest.",
   "2026-12-01T14:59Z worker (NEVER IDLE 1, PJ03): post texts for Fri 11 Dec Highland Park (P-HP-1211, Illinois health care power of attorney over the holidays) and Sat 12 Dec Edgewater (P-EDG-1212, before the December visits: signs and first steps) added as ready, sources re-read 1 Dec; next unprepared slots: Sun 13 Dec Winnetka, Mon 14 Dec Rogers Park.",
   "2026-11-28T18:00Z worker: em-1128c follow-up draft to City of Evanston Senior Services (PJ06), held until PR #97 is live",
   "2026-11-18T16:28Z session operator (daytime loop): channel verdicts for Facebook caregiver groups, national groups, Reddit, Nextdoor, library events; 6 organizations assessed, 2 Gmail drafts created (City of Evanston Senior Services, North Shore Senior Center); search baseline done (site not visible in the research index)",
@@ -723,6 +724,40 @@
    "lane": "distribution",
    "project": "PJ03",
    "created_utc": "2026-12-01T14:59Z"
+  },
+  {
+   "type": "post_text",
+   "action_id": "P-WNK-1213",
+   "for": "operator",
+   "status": "ready",
+   "venue": "group:1316163449754368 What's Happening in Winnetka illinois (PJ03, slot Sun 13 Dec; posts there: checklist 22 Nov, rehab fb-wnk-1206 on 6 Dec; network rules: licensed businesses, #employed, ads at most 2-3 a week)",
+   "not_before_utc": "2026-12-13T15:00Z",
+   "not_after_utc": "2027-01-31T23:00Z",
+   "tag": "fb-wnk-1213",
+   "hook": "families caring for a veteran parent at home: VA's caregiver programs, which one pays a stipend and who qualifies (guide /guides/va-caregiver-support-program/: 84 impressions in the 25 Nov Search Console read, VA caregiver queries); not yet posted in any group",
+   "source": "NEVER IDLE (1), ESCG worker cse_014eaiSdksQNGx7TMD4ZGP2L, 1 Dec 2026",
+   "text": "Winnetka families caring for a parent who is a veteran: VA has two caregiver programs, and only one of them pays the caregiver. The Program of Comprehensive Assistance for Family Caregivers can pay a monthly stipend to an approved primary family caregiver, but VA.gov says all of these must be true for the veteran: a VA disability rating (individual or combined) of 70% or higher, a discharge or a date of medical discharge, a need for \"at least 6 months of continuous, in-person personal care services\", and enrollment in VA health care. VA.gov also says family caregivers of veterans who aren't eligible \"may still be able to get support and resources\" through the Program of General Caregiver Support Services. Your parent's VA medical center has a caregiver support team that can tell you which one fits. I wrote a free, plain-language guide to both programs, who can be the caregiver and what each one includes.\n\nSource: VA.gov, Program of Comprehensive Assistance for Family Caregivers: https://www.va.gov/family-and-caregiver-benefits/health-and-disability/comprehensive-assistance-for-family-caregivers/\n\n#employed Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.\n\nhttps://evanstonseniorcareguide.com/guides/va-caregiver-support-program/?ref=fb-wnk-1213",
+   "checks": "Read 1 Dec 2026 on the VA.gov PCAFC page (last updated 10 Nov 2026): 'All of these must be true for the Veteran you're caring for: The Veteran has a VA disability rating (individual or combined) of 70% or higher, and The Veteran was discharged from the U.S. military or has a date of medical discharge, and The Veteran needs at least 6 months of continuous, in-person personal care services, and The Veteran needs to be enrolled in VA healthcare'; 'Family caregivers of Veterans who aren't eligible for this program may still be able to get support and resources through the Program of General Caregiver Support Services (PGCSS).'; 'Eligible primary family caregivers may also receive these benefits: A monthly stipend (payment).'; caregiver support teams at the nearest VA medical center. Every quotation copied exactly. No stipend amount and no phone number (the page renders the number by script). Scope: federal VA program, applies in Illinois. Live guide with ?ref=fb-wnk-1213 returned 200 on 1 Dec 2026 and carries the same four requirements and PGCSS. Winnetka in the first sentence; #employed per network rules; disclosure before the link; link last (OP1). Network ads at most 2-3 a week: fb-wnk-1206 (6 Dec) and this one in the same group are 7 days apart. Caps on 13 Dec: one that Chicago day, 7 in 7 days with the calendar.",
+   "lane": "distribution",
+   "project": "PJ03",
+   "created_utc": "2026-12-01T15:00Z"
+  },
+  {
+   "type": "post_text",
+   "action_id": "P-RP-1214",
+   "for": "operator",
+   "status": "ready",
+   "venue": "group:RogersParkNeighborhoodNews Rogers Park News (PJ03, slot Mon 14 Dec; posts there: checklist 22/23 Nov, Medicare fb-rp-1130 on 30 Nov; group rule: verifiable information with sources)",
+   "not_before_utc": "2026-12-14T15:00Z",
+   "not_after_utc": "2027-01-03T23:00Z",
+   "tag": "fb-rp-1214",
+   "hook": "holiday gatherings as the moment to ask about an Illinois Power of Attorney for Health Care, and the surrogate order when there is none; not yet posted in this group; same facts as P-HP-1211 (Highland Park, 11 Dec), reworded, different area, 3 days apart",
+   "source": "NEVER IDLE (1), ESCG worker cse_014eaiSdksQNGx7TMD4ZGP2L, 1 Dec 2026",
+   "text": "Rogers Park neighbors with an older parent in Illinois: who would make medical decisions for your parent if they could not? If your parent has not signed a Power of Attorney for Health Care, Illinois law answers that question, not your family. The Illinois Department of Public Health explains that two doctors must first certify that the person cannot make their own health care decisions, and then a health care \"surrogate\" is appointed from a fixed order of priority: guardian of the person, spouse, any adult child, either parent, any adult brother or sister, any adult grandchild, a close friend, and finally guardian of the estate. Signing a Power of Attorney for Health Care is how your parent picks that person instead. IDPH posts the standard form on its website, and it says no health care facility, health care professional or insurer can make someone sign an advance directive as a condition of treatment or insurance. With family together over the holidays, it is a good conversation to start. My free guide explains the four Illinois advance directives and where to find free legal help. General information, not legal advice.\n\nSources: Illinois Department of Public Health, Advance Directives: https://dph.illinois.gov/topics-services/health-care-regulation/nursing-homes/advance-directives.html\nIllinois Department on Aging, Legal Assistance: https://ilaging.illinois.gov/programs/legalassistance.html\n\nDisclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.\n\nhttps://evanstonseniorcareguide.com/guides/illinois-advance-directive-power-of-attorney/?ref=fb-rp-1214",
+   "checks": "Read 1 Dec 2026 on dph.illinois.gov advance-directives page: 'two doctors must certify that you cannot make health care decisions for yourself before a health care surrogate can be appointed. A health care surrogate can be one of the following persons (in order of priority): guardian of the person, spouse, any adult child(ren), either parent, any adult brother or sister, any adult grandchild(ren), a close friend, or guardian of the estate.'; 'No health care facility, health care professional or insurer can make you execute an advance directive as a condition of providing treatment or insurance.'; the page lists the Power of Attorney for Health Care form. Free legal help: ilaging.illinois.gov legal assistance page, cited on the live guide (AAA-funded legal aid). Only quoted word: \"surrogate\". Scope: Illinois law, stated as 'a parent in Illinois' (Rogers Park readers' parents may live elsewhere). Live guide with ?ref=fb-rp-1214 returned 200 on 1 Dec 2026. Rogers Park in the first sentence; sources in the body per group rule; disclosure before the link; link last (OP1). Group gap 7 days from 30 Nov (fb-rp-1130). Caps on 14 Dec: one that Chicago day, 7 in 7 days with the calendar.",
+   "lane": "distribution",
+   "project": "PJ03",
+   "created_utc": "2026-12-01T15:00Z"
   }
  ]
 }
