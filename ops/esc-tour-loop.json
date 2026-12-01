@@ -9988,7 +9988,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScovS4XD9jwFboYvDL",
-   "utc": "2026-12-01T00:22Z",
+   "utc": "2026-12-01T00:23Z",
    "since_utc": "2026-12-01T00:11Z",
    "productive_min": 13,
    "deliverables": [
@@ -16718,6 +16718,30 @@
      "status": "open",
      "added_utc": "2026-12-01T00:01Z",
      "added_by": "supervisor"
+    },
+    {
+     "id": "S16",
+     "priority": 3,
+     "lever": "the step from reading a guide to the as…",
+     "question": "BJ Fogg's behavior model: a behavior happens when motivation, ability and a prompt meet at the same moment. Take the guide pages Facebook and search visitors land on: at the moment a reader finishes the short answer, how strong is the motivation to check which care fits, how easy is the next step (taps, scrolling, what it asks), and is there a prompt at that spot? Which of the three is missing, and what is the one change inside the rules that adds it?",
+     "evidence": "Fogg's own published material (behaviormodel.org), read by you today. Live guide pages at phone width, read as a visitor from a post. ops/cloud.json scoreboard and per_tag: assessment starts and their s= tags. S07's note (ops/strategy/S07-first-screen.md) so the answer does not repeat it.",
+     "output": "A note ops/strategy/S16-<slug>.md built as ops/strategy/README.md says, with ONE test, metric and kill date; add it as a task if it passes the gate (conversion changes wait for 30 genuine visitors at the step). Verdict act, watch or drop.",
+     "why": "S03 and S07 (1 Dec 2026): 1 assessment start against 34 genuine visitors in nine days; guide pages end their first screen without a named next step. Source list in ops/strategy/README.md.",
+     "status": "open",
+     "added_utc": "2026-12-01T00:23Z",
+     "added_by": "cse_014eaiScovS4XD9jwFboYvDL"
+    },
+    {
+     "id": "S17",
+     "priority": 3,
+     "lever": "people-first content on the local pages",
+     "question": "Google's guidance on helpful, people-first content lists self-assessment questions (original information, a clear sense of who wrote it and why, first-hand expertise, a satisfying answer). Apply them to the Evanston pages (/assisted-living-evanston/, nursing-homes-evanston, independent-living-evanston and the who-to-call page once live). For each page: which questions it answers well, which it fails, and the one fix per page that the guidance asks for and the site's rules allow.",
+     "evidence": "Google Search Central's own page on creating helpful, reliable, people-first content, read by you today. The live Evanston pages. Frontier F04 and map item T1 (trust line) so the answer does not repeat them. The latest Search Console read for local queries.",
+     "output": "A note ops/strategy/S17-<slug>.md built as ops/strategy/README.md says, with ONE test, metric and kill date; page fixes go as one review pull request against main within the day's live-page limit, or as a lettered decision where they concern Joseph or Westminster Place. Verdict act, watch or drop.",
+     "why": "Strategy review of 1 Dec 2026: local-intent impressions are 5 a week against a working target of 300 (Q1-2). Source list in ops/strategy/README.md.",
+     "status": "open",
+     "added_utc": "2026-12-01T00:23Z",
+     "added_by": "cse_014eaiScovS4XD9jwFboYvDL"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",

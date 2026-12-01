@@ -38,7 +38,7 @@ Sources not yet turned into questions (strike one out when it becomes a question
 
 - Hormozi, $100M Leads: "more, better, new" as the order in which to scale what already works (here: the Facebook group posts).
 - Chip and Dan Heath, Made to Stick: the six traits of an idea that is remembered, applied to guide titles and post hooks.
-- BJ Fogg's behavior model (motivation, ability, prompt), applied to the step from reading a guide to opening the tour form.
+- ~~BJ Fogg's behavior model (motivation, ability, prompt), applied to the step from reading a guide to opening the tour form.~~ (S16, 1 Dec)
 - Nielsen Norman Group's usability heuristics, applied to the tour path on a phone.
 - Conversion research as CXL teaches it (heuristic review, then evidence from analytics), applied to the three most visited pages.
 - Voice-of-customer mining (Joanna Wiebe): the exact words families use in public questions, set against our headlines.
@@ -48,7 +48,7 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - Seth Godin, permission marketing: what a family should get, and how often, once the opt-in reminder list exists.
 - Sean Ellis, growth experiments: a weekly rhythm of small tests with a score for impact, confidence and ease; is our list of tests ordered that way?
 - Ries and Trout, positioning: the one word or phrase this guide can own in a family's mind.
-- Google's own guidance on people-first content and its questions for self-assessment, applied to the five Evanston pages.
+- ~~Google's own guidance on people-first content and its questions for self-assessment, applied to the five Evanston pages.~~ (S17, 1 Dec)
 - A teardown of the first search results for the query with the most impressions (does Medicare cover assisted living): what the pages above ours do that ours does not.
 - How Area Agencies on Aging, libraries and senior centers choose the outside resources they list, from their own published criteria.
 - Published practice of professional referral in senior living (hospital case managers, elder-law firms, care managers): what makes a referrer pass something on.
