@@ -275,27 +275,6 @@
    "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
   },
   {
-   "id": "ACQ-329",
-   "task": "Build a guide on drafts: how do families pay for memory care in Illinois? What Medicare does and does not pay (custodial care), Illinois Medicaid (no general assisted-living memory care payment; Supportive Living Program dementia care settings for 65+ with a dementia diagnosis; nursing home Medicaid), VA Aid and Attendance, long-term care and life insurance, each in a sentence or two linking the live guide that covers it, with official sources (HFS SLP pages and the Dementia Care Settings list, Medicare.gov, VA.gov). Never rank or recommend communities; no Westminster Place prices.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "build:pay-for-memory-care-illinois",
-   "priority": 2,
-   "evidence": "Google autocomplete read 30 Nov 2026: 'how to pay for memory care' -> 'with no money', 'facility', 'in california', 'in texas', 'in florida' (state-specific demand), 'how to pay for dementia care', 'how to pay for assisted living memory care'; 'memory care vs assisted living' -> 'memory care assisted living that accepts medicaid', 'memory care assisted living medicaid', 'cost'. No guide on main or drafts has paying for memory care as its subject (slugs and h1 of build-guides.py on main and drafts, 30 Nov): illinois-memory-care-assisted-living covers IDPH requirements; illinois-supportive-living-program mentions dementia care settings in one paragraph. Not in DEMAND.md Open or Done. HFS sources found 30 Nov: SLP Dementia Care Settings list and FAQ PDFs, SLP resident fact sheet. New-page cap (2 per Chicago day) used on 30 Nov by the 6 AM routine's adult day guide and ACQ-302, so not before 1 Dec 06:00Z.",
-   "expected_tour_acquisition_value": "Memory care is a decision-stage, tour-producing need; a family asking how to pay for it is choosing a setting now. The page links the site's paying-for-care guides and the tour path.",
-   "impact": 4,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker (research and preparation only)",
-   "done_when": "page built on drafts by build-guides.py under ROUTINE.md with the five checks and quotecheck all FOUND, DEMAND.md Done line, and a review:<slug> task finished by an independent reader",
-   "score": 4.0,
-   "status": "ready",
-   "found_utc": "2026-11-30T17:55Z",
-   "not_before_utc": "2026-12-01T06:00Z",
-   "note": "Recheck 1 Dec 06:11Z: the new-page wait has passed (Chicago date 1 Dec, no new page yet today; NEVER IDLE allows 4 a Chicago day). Ready."
-  },
-  {
    "id": "ACQ-348",
    "key": "quote-printable-statute-lines",
    "task": "After the printable 'Is this assisted living quote complete?' (ACQ-334) is live on main: add the statute-backed lines as a review pull request against main. What 210 ILCS 9/90 says the written contract must state (the base rate and what it covers, additional services and their fee schedules, the community fee and its refund, how the contract is changed) and the 30-day written notice rule for fee changes in 77 Ill. Adm. Code 295.2030(b)(4), each read through WebFetch as ops/research/ilga-reading-route-2026-12-01.md describes. If ACQ-334 closed without a page, build the whole printable in this pull request instead.",
@@ -365,6 +344,21 @@
    "status": "ready",
    "priority": 2,
    "found_utc": "2026-12-01T05:27Z"
+  },
+  {
+   "id": "ACQ-361",
+   "task": "Review pay-for-memory-care-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:pay-for-memory-care-illinois",
+   "priority": 1,
+   "evidence": "build commit f5e45ed on drafts (ACQ-329, cse_014eaiSbL37PCNmHXHrQzW92)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/pay-for-memory-care-illinois.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-01T06:15Z"
   }
  ],
  "completed": [
@@ -9969,6 +9963,43 @@
     "ref": "PR #126 5fea763"
    },
    "done_utc": "2026-12-01T06:08Z"
+  },
+  {
+   "id": "ACQ-329",
+   "task": "Build a guide on drafts: how do families pay for memory care in Illinois? What Medicare does and does not pay (custodial care), Illinois Medicaid (no general assisted-living memory care payment; Supportive Living Program dementia care settings for 65+ with a dementia diagnosis; nursing home Medicaid), VA Aid and Attendance, long-term care and life insurance, each in a sentence or two linking the live guide that covers it, with official sources (HFS SLP pages and the Dementia Care Settings list, Medicare.gov, VA.gov). Never rank or recommend communities; no Westminster Place prices.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:pay-for-memory-care-illinois",
+   "priority": 2,
+   "evidence": "Google autocomplete read 30 Nov 2026: 'how to pay for memory care' -> 'with no money', 'facility', 'in california', 'in texas', 'in florida' (state-specific demand), 'how to pay for dementia care', 'how to pay for assisted living memory care'; 'memory care vs assisted living' -> 'memory care assisted living that accepts medicaid', 'memory care assisted living medicaid', 'cost'. No guide on main or drafts has paying for memory care as its subject (slugs and h1 of build-guides.py on main and drafts, 30 Nov): illinois-memory-care-assisted-living covers IDPH requirements; illinois-supportive-living-program mentions dementia care settings in one paragraph. Not in DEMAND.md Open or Done. HFS sources found 30 Nov: SLP Dementia Care Settings list and FAQ PDFs, SLP resident fact sheet. New-page cap (2 per Chicago day) used on 30 Nov by the 6 AM routine's adult day guide and ACQ-302, so not before 1 Dec 06:00Z.",
+   "expected_tour_acquisition_value": "Memory care is a decision-stage, tour-producing need; a family asking how to pay for it is choosing a setting now. The page links the site's paying-for-care guides and the tour path.",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "page built on drafts by build-guides.py under ROUTINE.md with the five checks and quotecheck all FOUND, DEMAND.md Done line, and a review:<slug> task finished by an independent reader",
+   "score": 4.0,
+   "status": "done",
+   "found_utc": "2026-11-30T17:55Z",
+   "not_before_utc": "2026-12-01T06:00Z",
+   "note": "Recheck 1 Dec 06:11Z: the new-page wait has passed (Chicago date 1 Dec, no new page yet today; NEVER IDLE allows 4 a Chicago day). Ready.",
+   "result": "Built pay-for-memory-care-illinois on drafts (f5e45ed): a hub page answering how Illinois families pay for memory care. Sections: Medicare does not pay for long-term care (Medicare.gov), hospice room and board caveat; IDPH plan: assisted living and memory care areas are private pay through an establishment contract; Supportive Living dementia care settings (20 settings, ~520 apartments; Medicaid resident keeps $120 PNA; private-pay rate may differ); nursing home Medicaid (HFS: apply through DHS, needs screening); VA Aid and Attendance (pension holders only); LTC and life insurance (IDOI). Links only to live guides on main. Checks: build OK, test.js 669/669, check-guides.js 3556 passed, citations all 157 resolve, mobile-nav SKIPPED (websockets missing); quotecheck 15/15 FOUND. Refused: an eligibility line for dementia care settings (diagnosis and age) because no fetched page states it; frequency claims ('many families') cut. Review queued as ACQ-361 with an in-session reader agent.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "drafts f5e45ed"
+   },
+   "sources": [
+    "https://www.medicare.gov/coverage/long-term-care",
+    "https://www.medicare.gov/coverage/hospice-care",
+    "https://dph.illinois.gov/content/dam/soi/en/web/idph/publications/idph/topics-and-services/diseases-and-conditions/alzheimers/alzheimers-state-plan-20262029.pdf",
+    "https://hfs.illinois.gov/medicalprograms/slf/residentfactsheet.html",
+    "https://hfs.illinois.gov/medicalclients/ltc",
+    "https://www.va.gov/pension/aid-attendance-housebound/",
+    "https://idoi.illinois.gov/consumers/consumerinsurance/lifeannuities/long-term-care.html"
+   ],
+   "lesson": "A hub page on paying can be built entirely from sources the library already cites; the new value is the single answer to a state-specific query.",
+   "done_utc": "2026-12-01T06:16Z"
   }
  ],
  "blocked": [],
@@ -9979,7 +10010,7 @@
   "picked": "ACQ-352 done, ACQ-322 done, ACQ-332 done, ACQ-331 done, ACQ-325 done, ACQ-354 done, ACQ-355 done, ACQ-356 done, ACQ-357 done, ACQ-358 done, ACQ-359 done, ACQ-360 done, ACQ-353 ready",
   "why": "Worked: cut package #123 (5 guides, printable, byline, assessment name) and re-cut it with #124, #125, #126 verified; stopped: time; resume: ACQ-353 build and ilga retries 06:45Z"
  },
- "last_verified_action": "ACQ-358 done 2026-12-01T06:08Z: Applied recommended addition A2 to PR #126 (claude/home-health-ending-appeal 7abae25, corrected in 5fea763): for an Original Medicare parent who missed the noo…",
+ "last_verified_action": "ACQ-329 done 2026-12-01T06:16Z: Built pay-for-memory-care-illinois on drafts (f5e45ed): a hub page answering how Illinois families pay for memory care. Sections: Medicare does not pay for lon…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -10742,8 +10773,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbL37PCNmHXHrQzW92",
-   "utc": "2026-12-01T06:11Z",
-   "since_utc": "2026-12-01T06:11Z"
+   "utc": "2026-12-01T06:16Z",
+   "since_utc": "2026-12-01T06:11Z",
+   "current": {
+    "what": "ACQ-361",
+    "since_utc": "2026-12-01T06:15Z"
+   },
+   "deliverables": [
+    "guide:drafts f5e45ed"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-01T03:59Z"
@@ -15648,7 +15686,7 @@
      106,
      109
     ],
-    "owner_open": 2,
+    "owner_open": 4,
     "cooldown_until_utc": "2026-12-01T18:10Z",
     "last_planned_utc": "2026-12-01T06:10Z",
     "last_plan_result": "Planned build on 1 Dec 2026 with the evidence of the asset-gaps sweep of this session (Search Console read of 25 Nov in this start's payload; Google autocomplete for five stems read 1 Dec; h1 of every guide on main and in package #123; DEMAND.md on drafts be896c9). The lane already holds six live t…",
