@@ -275,27 +275,6 @@
    "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
   },
   {
-   "id": "ACQ-325",
-   "task": "Review pull request against main: add to the live guide medicare-home-health-care one short sourced section on what to do when the agency says Medicare home health visits are ending (Notice of Medicare Non-Coverage at least 2 days before covered services end; fast appeal to the BFCC-QIO no later than noon the day before the termination date; what the decision means for who pays), linking the live fast-appeal guide. Original Medicare terms; plan members per Medicare.gov's own wording. Independent reader verifies the commit (verify-live).",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "search:home-health-ending-fast-appeal",
-   "priority": 2,
-   "evidence": "Search Console read 25 Nov 2026 (Make): /guides/medicare-home-health-care/ 44 impressions, 0 clicks, position 47.6; queries 'does medicare pay for home health aides' (5, pos 56.6), 'does medicare cover home health aide' (3), 'medicare home health aide' (3), 'does medicare pay for any home health care' (3). Web results read 30 Nov 2026 for 'does medicare pay for home health aides' (Healthline, AARP, NerdWallet, Center for Medicare Advocacy issue brief on aide coverage) cover what to do when an agency cuts or ends aide care; our page does not. Medicare.gov 'Fast appeals' (read 30 Nov 2026) lists Home health agency (HHA) among covered providers: 'Notice of Medicare Non-Coverage' 'at least 2 days before covered services end'; request 'no later than noon the day before the termination date listed on the notice'. Medicare.gov home health services page (read 30 Nov 2026) has no appeal text. Our live fast-appeal guide covers HHA but the home-health guide's body never says services ending can be appealed. Live-page cap (3 per Chicago day) used on 30 Nov, so not before 1 Dec 06:00Z.",
-   "expected_tour_acquisition_value": "Answers the decision-stage moment when home health ends and a family weighs more help at home versus a move; better answer depth for the site's Medicare theme (its strongest search theme) keeps those searchers on a page with the tour path.",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main from claude/home-health-ending-appeal with the section, every suite passing, quotecheck FOUND for each quotation, a verify-live task finished by an independent reader with 'Corrections verified'; PR number in the search lane's open_prs",
-   "score": 6.0,
-   "status": "waiting_on_data",
-   "found_utc": "2026-11-30T17:44Z",
-   "not_before_utc": "2026-12-01T06:00Z",
-   "note": "TOURS FIRST cap: 3 live-page improvements already on 30 Nov Chicago (ACQ-314, ACQ-317, ACQ-320)"
-  },
-  {
    "id": "ACQ-329",
    "task": "Build a guide on drafts: how do families pay for memory care in Illinois? What Medicare does and does not pay (custodial care), Illinois Medicaid (no general assisted-living memory care payment; Supportive Living Program dementia care settings for 65+ with a dementia diagnosis; nursing home Medicaid), VA Aid and Attendance, long-term care and life insurance, each in a sentence or two linking the live guide that covers it, with official sources (HFS SLP pages and the Dementia Care Settings list, Medicare.gov, VA.gov). Never rank or recommend communities; no Westminster Place prices.",
    "workstream": "build",
@@ -315,48 +294,6 @@
    "found_utc": "2026-11-30T17:55Z",
    "not_before_utc": "2026-12-01T06:00Z",
    "note": "TOURS FIRST: 2 new pages already on 30 Nov Chicago (6 AM routine adult day guide; ACQ-302)"
-  },
-  {
-   "id": "ACQ-331",
-   "task": "Review pull request against main: give /assisted-living-evanston/ the same sourcing signals every guide already carries: the link line to /sourcing/ ('How these guides are sourced and checked') in its Sources block and publishingPrinciples in its structured data. No date claim unless a real review date exists; no change to its title, tour link, disclosure or any sentence about Westminster Place. ADDED 1 Dec by ACQ-333 item 3 (note S14, supervisor task strategy-lab:build-1dec): in the same pull request, replace the meta description (now 'Looking for assisted living in Evanston, Illinois? Compare care, costs and licenses, bring the right questions to tours, and explore your next step.') with one that states the difference in a family's terms, e.g. 'Compare assisted living in Evanston without giving a phone number: care levels, real Illinois costs with sources, license checks and tour questions.' (check each claim against the page as built; record the before-number: Search Console 25 Nov, 'assisted living cost evanston il' 5 impressions, 0 clicks, position 78.2)",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "frontier-S17-al-evanston-sourcing",
-   "priority": 2,
-   "not_before_utc": "2026-12-01T06:00Z",
-   "evidence": "frontier S17, 1 Dec 2026: Google Search Central 'Creating helpful, reliable, people-first content' (read 1 Dec) asks whether content shows clear sourcing and explains how it was created; main 71be59e: _dist/assisted-living-evanston/index.html has 0 links to /sourcing/ and no publishingPrinciples, while nursing-homes-evanston and independent-living-evanston have both (ACQ-190, PR #94). Search Console 25 Nov: 'assisted living cost evanston il' 5 impressions, position 78.2. The live-page limit for the Chicago day of 30 Nov is used (#116, #117, #118), hence not before 06:00Z",
-   "expected_tour_acquisition_value": "the Evanston assisted-living page is the local landing for the tour path; matching the trust signals of the other local pages supports its ranking for Evanston queries (Q1-2, P7)",
-   "impact": 2,
-   "confidence": 3,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review pull request open against main with build and all suites passing, the diff limited to the sourcing link, structured data and the meta description, and its number in planner/lanes[id=search]/open_prs",
-   "score": 6.0,
-   "status": "waiting_on_data",
-   "found_utc": "2026-12-01T00:31Z",
-   "note": "The live-page limit (3 a Chicago day) for 30 Nov is used by #116, #117, #118; open the review PR from 06:00Z (Chicago day 1 Dec)."
-  },
-  {
-   "id": "ACQ-332",
-   "task": "Correct the live guide illinois-money-management-program per ops/reviews/live/illinois-money-management-program.md C1: 'warns a care facility may not take on' becomes 'warns a long-term care facility may not take on' (the IDoA brochure covers long-term care facilities). One commit on a new rolling accuracy branch claude/accuracy-<YYYYMMDD> from main with the LIBRARY DATE rule, a verify-live reader task, then into the next package.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "plan",
-   "key": "audit-fix:illinois-money-management-program:c1",
-   "evidence": "Accuracy audit 2026-12-01 (cse_014eaiScuDv1EG1vhDfU1Vce): quotecheck 13/13 FOUND; brochure ltc-resrights.pdf read 1 Dec 2026, Money Management: 'Your facility may not become your money manager nor your Social Security representative payee without your permission.'",
-   "expected_tour_acquisition_value": "keeps a live guide's claims inside their source's scope, so families (and search engines) can trust the site that carries the tour path",
-   "impact": 2,
-   "confidence": 5,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "commit on claude/accuracy-<date> with build and suites passing, packet line 'Corrections applied', verify-live reader task finished",
-   "status": "waiting_on_data",
-   "not_before_utc": "2026-12-01T06:00Z",
-   "note": "TOURS FIRST: live-page cap (3 per Chicago day) used on 30 Nov Chicago; not a wrong figure, deadline or eligibility rule, so it waits.",
-   "score": 10.0,
-   "priority": 2,
-   "found_utc": "2026-12-01T00:38Z"
   },
   {
    "id": "ACQ-348",
@@ -9894,6 +9831,88 @@
    },
    "done_utc": "2026-12-01T05:43Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-332",
+   "task": "Correct the live guide illinois-money-management-program per ops/reviews/live/illinois-money-management-program.md C1: 'warns a care facility may not take on' becomes 'warns a long-term care facility may not take on' (the IDoA brochure covers long-term care facilities). One commit on a new rolling accuracy branch claude/accuracy-<YYYYMMDD> from main with the LIBRARY DATE rule, a verify-live reader task, then into the next package.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit-fix:illinois-money-management-program:c1",
+   "evidence": "Accuracy audit 2026-12-01 (cse_014eaiScuDv1EG1vhDfU1Vce): quotecheck 13/13 FOUND; brochure ltc-resrights.pdf read 1 Dec 2026, Money Management: 'Your facility may not become your money manager nor your Social Security representative payee without your permission.'",
+   "expected_tour_acquisition_value": "keeps a live guide's claims inside their source's scope, so families (and search engines) can trust the site that carries the tour path",
+   "impact": 2,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "commit on claude/accuracy-<date> with build and suites passing, packet line 'Corrections applied', verify-live reader task finished",
+   "status": "done",
+   "not_before_utc": "2026-12-01T06:00Z",
+   "note": "TOURS FIRST: live-page cap (3 per Chicago day) used on 30 Nov Chicago; not a wrong figure, deadline or eligibility rule, so it waits.",
+   "score": 10.0,
+   "priority": 2,
+   "found_utc": "2026-12-01T00:38Z",
+   "result": "Opened rolling accuracy PR #124 (claude/accuracy-20261201, commit 14b585b from main 12499a5): C1 of ops/reviews/live/illinois-money-management-program.md, 'warns a care facility' becomes 'warns a long-term care facility' (IDoA brochure 'Residents' Rights for People in Long-Term Care Facilities', Money Management). Review date unchanged, so index and sitemap do not move. Every suite passes; quotecheck 13/13 FOUND. Independent reader (ACQ-354): Corrections verified. Ready for the package.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "PR #124"
+   },
+   "done_utc": "2026-12-01T06:00Z"
+  },
+  {
+   "id": "ACQ-331",
+   "task": "Review pull request against main: give /assisted-living-evanston/ the same sourcing signals every guide already carries: the link line to /sourcing/ ('How these guides are sourced and checked') in its Sources block and publishingPrinciples in its structured data. No date claim unless a real review date exists; no change to its title, tour link, disclosure or any sentence about Westminster Place. ADDED 1 Dec by ACQ-333 item 3 (note S14, supervisor task strategy-lab:build-1dec): in the same pull request, replace the meta description (now 'Looking for assisted living in Evanston, Illinois? Compare care, costs and licenses, bring the right questions to tours, and explore your next step.') with one that states the difference in a family's terms, e.g. 'Compare assisted living in Evanston without giving a phone number: care levels, real Illinois costs with sources, license checks and tour questions.' (check each claim against the page as built; record the before-number: Search Console 25 Nov, 'assisted living cost evanston il' 5 impressions, 0 clicks, position 78.2)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-S17-al-evanston-sourcing",
+   "priority": 2,
+   "not_before_utc": "2026-12-01T06:00Z",
+   "evidence": "frontier S17, 1 Dec 2026: Google Search Central 'Creating helpful, reliable, people-first content' (read 1 Dec) asks whether content shows clear sourcing and explains how it was created; main 71be59e: _dist/assisted-living-evanston/index.html has 0 links to /sourcing/ and no publishingPrinciples, while nursing-homes-evanston and independent-living-evanston have both (ACQ-190, PR #94). Search Console 25 Nov: 'assisted living cost evanston il' 5 impressions, position 78.2. The live-page limit for the Chicago day of 30 Nov is used (#116, #117, #118), hence not before 06:00Z",
+   "expected_tour_acquisition_value": "the Evanston assisted-living page is the local landing for the tour path; matching the trust signals of the other local pages supports its ranking for Evanston queries (Q1-2, P7)",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review pull request open against main with build and all suites passing, the diff limited to the sourcing link, structured data and the meta description, and its number in planner/lanes[id=search]/open_prs",
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-12-01T00:31Z",
+   "note": "The live-page limit (3 a Chicago day) for 30 Nov is used by #116, #117, #118; open the review PR from 06:00Z (Chicago day 1 Dec).",
+   "result": "Opened review PR #125 (claude/al-evanston-sourcing, 22e73ba from main 12499a5): /assisted-living-evanston/ gains the /sourcing/ link line under its sources and publishingPrinciples in its structured data, and a new meta, og and structured-data description (158 characters: 'Assisted living in Evanston, IL, with no sign-up or phone number: how it differs from other care, Illinois costs with sources, license checks, tour questions.'), each claim checked against the page. Title, review date, tour links and the Westminster Place section unchanged. Before number: 'assisted living cost evanston il' 5 impressions, 0 clicks, position 78.2 (25 Nov). Every suite passes.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #125"
+   },
+   "done_utc": "2026-12-01T06:00Z"
+  },
+  {
+   "id": "ACQ-325",
+   "task": "Review pull request against main: add to the live guide medicare-home-health-care one short sourced section on what to do when the agency says Medicare home health visits are ending (Notice of Medicare Non-Coverage at least 2 days before covered services end; fast appeal to the BFCC-QIO no later than noon the day before the termination date; what the decision means for who pays), linking the live fast-appeal guide. Original Medicare terms; plan members per Medicare.gov's own wording. Independent reader verifies the commit (verify-live).",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:home-health-ending-fast-appeal",
+   "priority": 2,
+   "evidence": "Search Console read 25 Nov 2026 (Make): /guides/medicare-home-health-care/ 44 impressions, 0 clicks, position 47.6; queries 'does medicare pay for home health aides' (5, pos 56.6), 'does medicare cover home health aide' (3), 'medicare home health aide' (3), 'does medicare pay for any home health care' (3). Web results read 30 Nov 2026 for 'does medicare pay for home health aides' (Healthline, AARP, NerdWallet, Center for Medicare Advocacy issue brief on aide coverage) cover what to do when an agency cuts or ends aide care; our page does not. Medicare.gov 'Fast appeals' (read 30 Nov 2026) lists Home health agency (HHA) among covered providers: 'Notice of Medicare Non-Coverage' 'at least 2 days before covered services end'; request 'no later than noon the day before the termination date listed on the notice'. Medicare.gov home health services page (read 30 Nov 2026) has no appeal text. Our live fast-appeal guide covers HHA but the home-health guide's body never says services ending can be appealed. Live-page cap (3 per Chicago day) used on 30 Nov, so not before 1 Dec 06:00Z.",
+   "expected_tour_acquisition_value": "Answers the decision-stage moment when home health ends and a family weighs more help at home versus a move; better answer depth for the site's Medicare theme (its strongest search theme) keeps those searchers on a page with the tour path.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main from claude/home-health-ending-appeal with the section, every suite passing, quotecheck FOUND for each quotation, a verify-live task finished by an independent reader with 'Corrections verified'; PR number in the search lane's open_prs",
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-11-30T17:44Z",
+   "not_before_utc": "2026-12-01T06:00Z",
+   "note": "TOURS FIRST cap: 3 live-page improvements already on 30 Nov Chicago (ACQ-314, ACQ-317, ACQ-320)",
+   "result": "Opened review PR #126 (claude/home-health-ending-appeal, head 244f5e6 from main 12499a5): the live guide medicare-home-health-care gains 'If the agency says Medicare home health visits are ending' (Notice of Medicare Non-Coverage at least 2 days before; appeal by noon the day before the termination date; both review outcomes with Medicare.gov's cost limits; the health-plan missed-deadline route with its scope; link to the fast-appeal guide), cites Medicare.gov Fast appeals, and after re-reading every source moves reviewed to 2026-12-01 with listed 2026-11-17. Three independent reader checks; final one: Corrections verified. quotecheck 13/13 FOUND; every suite passes. A2 open as ACQ-358.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #126"
+   },
+   "done_utc": "2026-12-01T06:00Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -9904,7 +9923,7 @@
   "picked": "ACQ-351 done",
   "why": "Worked: monitor (0 genuine visitors counted, 0 tour requests, #104 merged) and ported the tax-deduction guide and quote checklist into publish batch #120 (now 3 guides); stopped: no-worthwhile-work; resume: package cut 05:00Z"
  },
- "last_verified_action": "ACQ-357 done 2026-12-01T05:43Z: Independent reader agent checked 244f5e6 on claude/home-health-ending-appeal: the corrected sentence now quotes Medicare.gov Fast appeals ('In other settings',…",
+ "last_verified_action": "ACQ-325 done 2026-12-01T06:00Z: Opened review PR #126 (claude/home-health-ending-appeal, head 244f5e6 from main 12499a5): the live guide medicare-home-health-care gains 'If the agency says Me…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -10667,16 +10686,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd6ZHoFSF4wtVLQd2v",
-   "utc": "2026-12-01T05:43Z",
+   "utc": "2026-12-01T06:00Z",
    "since_utc": "2026-12-01T04:12Z",
-   "productive_min": 8,
+   "productive_min": 9,
    "deliverables": [
     "publish_pr:PR #123",
     "publish_pr:PR #123",
     "verification:ops/reviews/live/illinois-money-management-program.md",
     "verification:ops/reviews/live/medicare-home-health-care.md",
     "verification:ops/reviews/live/medicare-home-health-care.md",
-    "verification:ops/reviews/live/medicare-home-health-care.md"
+    "verification:ops/reviews/live/medicare-home-health-care.md",
+    "correction:PR #124",
+    "pr:PR #125",
+    "pr:PR #126"
    ]
   },
   "monitor": {
@@ -15494,7 +15516,7 @@
     122
    ],
    "batch": 120,
-   "accuracy": null,
+   "accuracy": 124,
    "out": [],
    "excluded": [],
    "superseded": [
@@ -15630,9 +15652,11 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
     "open_prs": [
-     122
+     122,
+     125,
+     126
     ],
-    "owner_open": 1,
+    "owner_open": 3,
     "cooldown_until_utc": "2026-12-01T09:58Z",
     "last_planned_utc": "2026-11-29T09:58Z",
     "last_plan_result": "Read 29 Nov 2026: Make's Search Console read of 25 Nov (period to 22 Nov, already in scoreboard), main's build-guides.py and _dist titles, descriptions and h1 of the pages with impressions, and main's git log since 1 Nov. The Medicare-and-assisted-living query cluster (most of the 1,242 impressions…"
@@ -15646,8 +15670,10 @@
     "outcome": "pages that load, get crawled and keep visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     124
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-02T10:04Z",
     "last_planned_utc": "2026-11-29T10:04Z",
     "last_plan_result": "Checked 29 Nov 2026 on a clone of main f6ef68e (package #102, merged 09:44 UTC): node test.js 768/768 passed; node check-guides.js 3797 passed, 0 failed; check-mobile-nav.py reports the portable suites only. Live sitemap: 49 URLs, every one HTTP 200. check-citations.sh: 173 citations, 15 'dead', al…"
