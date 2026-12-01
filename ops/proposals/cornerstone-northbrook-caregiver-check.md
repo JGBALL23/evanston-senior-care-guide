@@ -22,3 +22,5 @@ If it would help families who contact you, you're welcome to share it or list it
 Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
 
 Joseph Gonzales
+
+- Gmail draft made 1 Dec 2026 (cse_014eaiSefBd1gR51j5Q7a8Do) to the location's published general address, after a fresh duplicate check (none). Ready for the operator from 1 Dec 15:00Z (growth.json ready).
