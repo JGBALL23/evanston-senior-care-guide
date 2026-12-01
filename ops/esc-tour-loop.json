@@ -228,25 +228,6 @@
    "priority": 2,
    "score": 4.0,
    "found_utc": "2026-12-01T12:30Z"
-  },
-  {
-   "id": "ACQ-391",
-   "task": "Evanston Public Library community organizations directory (epl.org/community-organizations-directory): read its own pages for what it lists and how an entry is suggested; check whether the library takes part in AgeOptions' Library CARES program; verdict ACT (one corrected first contact for the operator through the route the library names, replacing the defective 18 Nov email) or WATCH/DROP with the reason",
-   "workstream": "partnerships",
-   "lane": "partnerships",
-   "source": "plan",
-   "key": "frontier-F31-epl-community-directory",
-   "priority": 2,
-   "impact": 3,
-   "confidence": 3,
-   "effort": 1,
-   "evidence": "Web results 1 Dec 2026 show epl.org/community-organizations-directory with a housing category; AgeOptions Library CARES page (read 1 Dec 2026) connects suburban Cook County libraries with aging services 'to share resources'; the 18 Nov email to the library's community directory contact was defective (ACQ-379) and has no corrected version in ops/proposals.",
-   "expected_tour_acquisition_value": "a listing in the Evanston library's public directory reaches Evanston families looking for local senior help at the moment they look",
-   "executor": "worker (research and preparation only)",
-   "done_when": "verdict from the library's own pages; for ACT a corrected first contact in ops/proposals and a growth.json ready item, no contact made by the worker",
-   "score": 9.0,
-   "status": "ready",
-   "found_utc": "2026-12-01T17:30Z"
   }
  ],
  "completed": [
@@ -10827,6 +10808,40 @@
    },
    "done_utc": "2026-12-01T17:21Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-391",
+   "task": "Evanston Public Library community organizations directory (epl.org/community-organizations-directory): read its own pages for what it lists and how an entry is suggested; check whether the library takes part in AgeOptions' Library CARES program; verdict ACT (one corrected first contact for the operator through the route the library names, replacing the defective 18 Nov email) or WATCH/DROP with the reason",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "plan",
+   "key": "frontier-F31-epl-community-directory",
+   "priority": 2,
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "evidence": "Web results 1 Dec 2026 show epl.org/community-organizations-directory with a housing category; AgeOptions Library CARES page (read 1 Dec 2026) connects suburban Cook County libraries with aging services 'to share resources'; the 18 Nov email to the library's community directory contact was defective (ACQ-379) and has no corrected version in ops/proposals.",
+   "expected_tour_acquisition_value": "a listing in the Evanston library's public directory reaches Evanston families looking for local senior help at the moment they look",
+   "executor": "worker (research and preparation only)",
+   "done_when": "verdict from the library's own pages; for ACT a corrected first contact in ops/proposals and a growth.json ready item, no contact made by the worker",
+   "score": 9.0,
+   "status": "done",
+   "found_utc": "2026-12-01T17:30Z",
+   "result": "Read 1 Dec 2026 in a phone browser: epl.org/community-organizations-directory/ and its housing category page both answer 'The page you requested no longer exists' (404); the library's site search for the directory leads only to epl.org/directory/, its own locations, departments and staff. The public community organizations directory seen in web results has been removed, so there is no listing route to prepare a contact for. Library CARES partnership not established from the pages read. Verdict DROP for this route: the directory no longer exists. Reopens only if the library publishes a new community resource list.",
+   "verdicts": [
+    "Evanston Public Library community organizations directory: DROP (removed, 404)"
+   ],
+   "sources": [
+    "https://epl.org/community-organizations-directory/",
+    "https://epl.org/directory/"
+   ],
+   "lesson": "Directory URLs in search results can be stale; open the page before preparing outreach.",
+   "deliverable": {
+    "type": "verdict",
+    "ref": "ACQ-391"
+   },
+   "done_utc": "2026-12-01T17:31Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -10837,7 +10852,7 @@
   "picked": "none",
   "why": "Worked: NEVER IDLE list rechecked, every daily quota used and the fire payload's Search Console read (25 Nov) already recorded; stopped: no-worthwhile-work; resume: sweep publish-ready 17:13Z"
  },
- "last_verified_action": "ACQ-390 done 2026-12-01T17:21Z: Publish batch PR #135 against main (claude/publish-batch-20261201-1, 36117c5, from main; no batch was open, #90 superseded): ports illinois-hire-family-member-…",
+ "last_verified_action": "ACQ-391 done 2026-12-01T17:31Z: Read 1 Dec 2026 in a phone browser: epl.org/community-organizations-directory/ and its housing category page both answer 'The page you requested no longer exis…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -11657,9 +11672,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
-   "utc": "2026-12-01T17:30Z",
+   "utc": "2026-12-01T17:31Z",
    "since_utc": "2026-12-01T16:27Z",
-   "productive_min": 48,
+   "productive_min": 49,
    "deliverables": [
     "verification:PR #133 @ 186a009",
     "email_draft:ops/proposals/northwestern-wellbeing-senior-adult-care.md",
@@ -11671,7 +11686,8 @@
     "correction:drafts da0b1e8",
     "verification:drafts da0b1e8",
     "verification:drafts 9d91d05",
-    "publish_pr:PR #135"
+    "publish_pr:PR #135",
+    "verdict:ACQ-391"
    ]
   },
   "monitor": {
