@@ -10010,7 +10010,7 @@
    "holder": "cse_014eaiScovS4XD9jwFboYvDL",
    "utc": "2026-12-01T00:32Z",
    "since_utc": "2026-12-01T00:11Z",
-   "productive_min": 25,
+   "productive_min": 26,
    "deliverables": [
     "data:strategy/reviews/log 2026-11"
    ]
@@ -15265,6 +15265,17 @@
     {
      "utc": "2026-12-01T00:32Z",
      "run": "cse_014eaiScovS4XD9jwFboYvDL",
+     "key": "frontier-s19",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "Read 1 Dec 2026: strategy/calendar (ten moments); main 71be59e guides (MA Open Enrollment section found in does-medicare-pay-for-senior-care); loopctl dupes (ACQ-043, 076, 201, 213 January figures waiting on data; ACQ-212 tax guide waiting on #104); fallback log (homestead exemption explored 29 Nov, 0 added). Mapped 2…",
+     "verdict": "watch"
+    },
+    {
+     "utc": "2026-12-01T00:32Z",
+     "run": "cse_014eaiScovS4XD9jwFboYvDL",
      "key": "frontier-s18",
      "avenue": "frontier",
      "lane": null,
@@ -16943,9 +16954,14 @@
      "evidence": "strategy/calendar in the loop file; official dated pages for each moment (Medicare.gov, IRS, Cook County Assessor, IDPH), read by you today; main's guide list; research/facebook-four-week-calendar.md on drafts; the 25 Nov Search Console read for seasonal queries.",
      "output": "A note ops/strategy/S19-<slug>.md built as ops/strategy/README.md says, with ONE test, metric and kill date; a new dated moment goes into strategy/calendar with its official source; a page goes through the build lane. Verdict act, watch or drop.",
      "why": "Program P3 (calendar) and the strategy review of 1 Dec 2026; source list in ops/strategy/README.md.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-01T00:26Z",
-     "added_by": "cse_014eaiScovS4XD9jwFboYvDL"
+     "added_by": "cse_014eaiScovS4XD9jwFboYvDL",
+     "verdict": "watch",
+     "explored_utc": "2026-12-01T00:32Z",
+     "run": "cse_014eaiScovS4XD9jwFboYvDL",
+     "added": 0,
+     "result": "Read 1 Dec 2026: strategy/calendar (ten moments); main 71be59e guides (MA Open Enrollment section found in does-medicare-pay-for-senior-care); loopctl dupes (ACQ-043, 076, 201, 213 January figures waiting on data; ACQ-212 tax guide waiting on #104); fallback log (homestead exemption explored 29 Nov, 0 added). Mapped 2027 months: January, June, September and October-December covered; May a press moment; July-August no moment with evidence; February-April (tax season) empty, and its page is ACQ-212, blocked on Joseph's merge of #104 (package line A). No new moment added (none without a page or …"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
