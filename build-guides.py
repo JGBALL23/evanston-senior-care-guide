@@ -9358,7 +9358,7 @@ GUIDES = [
                    "&mdash; and the Department adds: "
                    "&ldquo;Not all In-Home Service providers employ family members "
                    "as home care aides.&rdquo; Your local Care Coordination Unit "
-                   "can tell you which ones near you do. These two state pages cover "
+                   "can tell you which ones near you do. The Department on Aging&rsquo;s two pages cover "
                    "only the Community Care Program; they do not say whether any "
                    "other route pays a relative."),
         "sources": srcs("idoa_homemaker", "idoa_ccp", "hfs_elderly"),
@@ -9390,9 +9390,10 @@ GUIDES = [
                 "HelpLine, and ask which of its providers hire relatives before you "
                 "assume any one of them will.</p>",
             ]),
-            ("The background check and training apply to a relative too", [
-                "<p>A family member does not skip the steps a stranger would go "
-                "through. The Department on Aging says In-Home Service providers "
+            ("The background check and training a relative must complete", [
+                "<p>A family member hired this way goes through the criminal "
+                "background check the Department requires for every applicant. "
+                "The Department on Aging says In-Home Service providers "
                 "&ldquo;are mandated to follow the requirements of Public Act "
                 "91-0598&rdquo;, and that &ldquo;No In-Home Service provider shall "
                 "knowingly hire any individual or retain an employee in a Home Care "
