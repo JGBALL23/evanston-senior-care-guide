@@ -122,3 +122,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F43 AARP caregiving guides (2 Dec 2026): print-by-mail and phone routes need personal data or Joseph; no listing route (drop).
 - F44 First response / service recovery (2 Dec 2026): template already same-day with a recovery line; 'by when' would promise for WP or Joseph (drop).
 - F46 Rater guidelines 2.5.2/2.5.3 (2 Dec 2026): authorship and responsibility met; contact line is L17a (drop).
+- L20 Faith care ministries (2 Dec 2026): member-internal, no route for outside resources (drop).
