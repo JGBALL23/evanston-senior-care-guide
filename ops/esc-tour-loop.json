@@ -12287,7 +12287,7 @@
    "holder": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
    "utc": "2026-12-02T06:20Z",
    "since_utc": "2026-12-02T05:41Z",
-   "productive_min": 18,
+   "productive_min": 19,
    "deliverables": [
     "pr:#145",
     "guide:drafts 7e81a53",
@@ -17716,6 +17716,17 @@
     {
      "utc": "2026-12-02T06:20Z",
      "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "key": "frontier-f64",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "2 Dec 2026: Census sources unreadable from the worker environment: api.census.gov ACS subject tables for Evanston (place 24582) returned 302 without data; QuickFacts Evanston returned 403 to curl and web fetch. Nothing read, nothing applied. Watch; reopens when a session can read QuickFacts/ACS (data.census.gov downlo…",
+     "verdict": "watch"
+    },
+    {
+     "utc": "2026-12-02T06:20Z",
+     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
      "key": "frontier-f63",
      "avenue": "frontier",
      "lane": null,
@@ -19305,17 +19316,6 @@
      "candidates": 0,
      "added": 0,
      "result": "27 Nov 2026: exact-phrase searches for the domain and the site name return no page naming it; target pages read directly (Evanston Dementia Friendly resources, Glenview PL older-adult resources, Open Communities resources, Wilmette PL) carry no mention; referral visitors 0 in every scoreboard.daily row 22-27 Nov. plac…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-11-27T20:12Z",
-     "run": "cse_014eaiSeGWreJzfEyfVMTtWN",
-     "key": "frontier-f09",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 6,
-     "added": 0,
-     "result": "Read 27 Nov 2026: agingcare.com/help (outside links removed) DROP; city-data.com forum terms announcement (no links to own websites) DROP; caring.com community guidelines (403; referral-business venue) DROP; Quora/national dementia forums not local DROP; Evanston Now and RoundTable article comment sections (open to lo…",
      "verdict": "watch"
     }
    ],
@@ -21316,9 +21316,14 @@
      "evidence": "Reach is the bottleneck (S11); no note has read census figures for Evanston's older population.",
      "output": "The note in ops/strategy/; one change to a post text, channel list or proposal, or 'nothing to apply' with why.",
      "why": "LEARN.md step 5: keep six L questions open, alternating TEACHER and COMPANY; fields not yet touched.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-02T06:07Z",
-     "added_by": "cse_014eaiSbPiNUsSWJ2DuuJSq4"
+     "added_by": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "verdict": "watch",
+     "explored_utc": "2026-12-02T06:20Z",
+     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "added": 0,
+     "result": "2 Dec 2026: Census sources unreadable from the worker environment: api.census.gov ACS subject tables for Evanston (place 24582) returned 302 without data; QuickFacts Evanston returned 403 to curl and web fetch. Nothing read, nothing applied. Watch; reopens when a session can read QuickFacts/ACS (data.census.gov download or an API key via the supervising session). Note ops/strategy/F64-evanston-demography.md."
     },
     {
      "id": "F65",
