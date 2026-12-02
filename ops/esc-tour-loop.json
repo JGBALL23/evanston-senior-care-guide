@@ -248,7 +248,7 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-01T17:42Z",
    "not_before_utc": "2026-12-02T06:00Z",
-   "note": "Held to the next Chicago day: 4 new pages were built on 1 Dec (NEVER IDLE cap)."
+   "note": "Held to the next Chicago day: 4 new pages were built on 1 Dec (NEVER IDLE cap). 2 Dec 05:20Z (cse_014eaiScFBSNN9PzNQxe9rrt): ilga.gov unreachable from the worker environment (curl: no connection to ilga.gov, www.ilga.gov and ftp.ilga.gov; web fetch: HTTP 503 on www.ilga.gov/commission/jcar/admincode/077/07700295sections.html and ilga.gov/ftp/JCAR/AdminCode/077/077002950B04000R.html). Test one 77 IAC 295 address first; if it still cannot be read, do not build without the rule: record the task as blocked with that evidence (the physician-certification and pre-admission assessment claims need the rule itself)."
   },
   {
    "id": "ACQ-394",
@@ -12082,9 +12082,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScFBSNN9PzNQxe9rrt",
-   "utc": "2026-12-02T05:13Z",
+   "utc": "2026-12-02T05:14Z",
    "since_utc": "2026-12-02T04:42Z",
-   "productive_min": 24,
+   "productive_min": 25,
    "deliverables": [
     "publish_pr:#143"
    ]
@@ -17463,6 +17463,16 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-02T05:14Z",
+     "run": "cse_014eaiScFBSNN9PzNQxe9rrt",
+     "key": "search-uai-preadmission-snippet",
+     "avenue": "search",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 2 Dec 2026: the Make Search Console read of 25 Nov (pages: illinois-nursing-home-preadmission-screening 42 impr, 0 clicks, pos 8.5; query 'what is a uai screening' 6 impr, pos 10.5) and main's built page (title 'Illinois Nursing Home Pre-Admission Screening (DON, PASRR)', description and short answer answer the I…"
+    },
+    {
      "utc": "2026-12-02T05:13Z",
      "run": "cse_014eaiScFBSNN9PzNQxe9rrt",
      "key": "frontier-f47",
@@ -19052,16 +19062,6 @@
      "candidates": 1,
      "added": 0,
      "result": "26 Nov web search for public family questions on a short respite/trial stay in Illinois assisted living (cost, Medicare): results were listing sites, agency blogs and national explainers (caring.com, seniorliving.org, NCOA, assistinghands), no family-question venue with a dated question; the need is answered on live g…"
-    },
-    {
-     "utc": "2026-11-26T17:48Z",
-     "run": "cse_014eaiSan3kSKEb4rtUHknYk",
-     "key": "search-va-caregiver-cluster-26nov",
-     "avenue": "search",
-     "lane": "search",
-     "candidates": 1,
-     "added": 0,
-     "result": "Make Search Console read 25 Nov 20:35Z (only read available): 11 VA caregiver queries (va caregiver program, comprehensive assistance for family caregivers, va home caregiver, ~45 impressions, 0 clicks) land on va-caregiver-support-program (84 impressions, pos 51.3, 0 clicks); content audited 25 Nov (ACQ-069, correcte…"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
