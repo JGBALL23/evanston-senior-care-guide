@@ -332,23 +332,19 @@
    "found_utc": "2026-12-02T05:35Z"
   },
   {
-   "id": "ACQ-412",
-   "task": "Build a guide on drafts: what happens when a parent's money runs out in an Illinois assisted living. Answer from official sources only: private-pay assisted living is not paid by Medicare (Medicare.gov) or by regular Illinois Medicaid; the Supportive Living Program is the Medicaid-covered assisted-living-style setting (HFS SLP pages) and its waiting and eligibility rules; nursing-home Medicaid and spend-down (HFS) when care needs are higher; what notice a community must give before a move-out for nonpayment as the live guide illinois-assisted-living-involuntary-move-out already sources it; plan-ahead steps (ask the community in writing whether it accepts SLP or keeps residents who spend down). Link to the existing guides rather than repeating them; never rank or name communities.",
+   "id": "ACQ-413",
+   "task": "Review assisted-living-money-runs-out-illinois under the review rules",
    "workstream": "build",
    "lane": "build",
-   "source": "plan",
-   "key": "build:assisted-living-money-runs-out-illinois",
-   "evidence": "Google autocomplete read 2 Dec 2026: the stem 'what happens when money runs out in assisted living' returns 5 phrasings (incl. 'what happens when you run out of money in assisted living', 'what happens when elderly run out of money in assisted living'). No guide on main (60 slugs read 2 Dec) has the phrase 'run out of money'/'money runs out' (grep of main _dist 2 Dec); the pieces sit in illinois-supportive-living-program, illinois-medicaid-long-term-care and illinois-assisted-living-involuntary-move-out without one page answering the question. DEMAND.md Open and Done (drafts, 2 Dec) do not list it.",
-   "expected_tour_acquisition_value": "Families weighing a private-pay assisted living ask this before they commit to tours; a clear Illinois answer with the plan-ahead questions keeps them on the site and on the tour checklist and tour request path.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "priority": 2,
+   "source": "followup",
+   "key": "review:assisted-living-money-runs-out-illinois",
+   "priority": 1,
+   "evidence": "build commit drafts 7e81a53 (ACQ-412, cse_014eaiSbPiNUsSWJ2DuuJSq4)",
+   "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "page on drafts built to ROUTINE.md rules with every claim read from its official source, the five checks and quotecheck passing, DEMAND.md Done line, and a review task for an independent reader; or a verdict that the allowed official sources do not support a useful page",
-   "score": 3.0,
+   "done_when": "packet at ops/reviews/assisted-living-money-runs-out-illinois.md with its counts and verdict",
    "status": "ready",
-   "found_utc": "2026-12-02T05:44Z"
+   "found_utc": "2026-12-02T06:00Z"
   }
  ],
  "completed": [
@@ -11346,6 +11342,40 @@
    "lesson": "A one-line live-page addition prepared the day before merges cleanly next day when it touches only its own page.",
    "done_utc": "2026-12-02T05:43Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-412",
+   "task": "Build a guide on drafts: what happens when a parent's money runs out in an Illinois assisted living. Answer from official sources only: private-pay assisted living is not paid by Medicare (Medicare.gov) or by regular Illinois Medicaid; the Supportive Living Program is the Medicaid-covered assisted-living-style setting (HFS SLP pages) and its waiting and eligibility rules; nursing-home Medicaid and spend-down (HFS) when care needs are higher; what notice a community must give before a move-out for nonpayment as the live guide illinois-assisted-living-involuntary-move-out already sources it; plan-ahead steps (ask the community in writing whether it accepts SLP or keeps residents who spend down). Link to the existing guides rather than repeating them; never rank or name communities.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:assisted-living-money-runs-out-illinois",
+   "evidence": "Google autocomplete read 2 Dec 2026: the stem 'what happens when money runs out in assisted living' returns 5 phrasings (incl. 'what happens when you run out of money in assisted living', 'what happens when elderly run out of money in assisted living'). No guide on main (60 slugs read 2 Dec) has the phrase 'run out of money'/'money runs out' (grep of main _dist 2 Dec); the pieces sit in illinois-supportive-living-program, illinois-medicaid-long-term-care and illinois-assisted-living-involuntary-move-out without one page answering the question. DEMAND.md Open and Done (drafts, 2 Dec) do not list it.",
+   "expected_tour_acquisition_value": "Families weighing a private-pay assisted living ask this before they commit to tours; a clear Illinois answer with the plan-ahead questions keeps them on the site and on the tour checklist and tour request path.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "page on drafts built to ROUTINE.md rules with every claim read from its official source, the five checks and quotecheck passing, DEMAND.md Done line, and a review task for an independent reader; or a verdict that the allowed official sources do not support a useful page",
+   "score": 3.0,
+   "status": "done",
+   "found_utc": "2026-12-02T05:44Z",
+   "result": "Built assisted-living-money-runs-out-illinois on drafts (7e81a53): Medicare does not pay (Medicare.gov), Supportive Living Program (HFS page and fact sheet: what Medicaid pays, room and board, $120 PNA, private-pay and Medicaid residents in certified settings), nursing home Medicaid steps (HFS LTC page), IDPH termination form (30-day notice, right to stay until decision, appeal line), questions to ask before signing, Ombudsman for families considering placement. Links only to 5 live guides. Five checks: build ok; test.js 669/669; check-guides 3672/0; citations 158 resolve; mobile-nav skipped (no websockets). Quotecheck 15/15 FOUND. DEMAND.md Done line added. Review task ACQ-413 for an independent reader.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "drafts 7e81a53"
+   },
+   "sources": [
+    "medicare.gov/coverage/long-term-care",
+    "hfs.illinois.gov/medicalprograms/slf.html",
+    "hfs.illinois.gov/medicalprograms/slf/residentfactsheet.html",
+    "hfs.illinois.gov/medicalclients/ltc",
+    "ilaging state-federal booklet Rev 07/26",
+    "IDPH ITR form",
+    "ilaging ltcombudsman"
+   ],
+   "done_utc": "2026-12-02T06:00Z"
   }
  ],
  "blocked": [],
@@ -11356,7 +11386,7 @@
   "picked": "ACQ-408 done, ACQ-409 done, ACQ-410 done, ACQ-411 waiting_on_data",
   "why": "Worked: 8 frontier answers (F48-F55: 2 act, 3 watch, 3 drop), review PR #144 (move-out appeal deadline on first screen, reader-verified twice) added to package #143 by a second cut, ACQ-411 queued for 29 Dec; stopped: time; resume: next session takes F56-F61"
  },
- "last_verified_action": "ACQ-400 done 2026-12-02T05:43Z: Merged claude/al-evanston-what-matters with main (no conflict), build left no diff, every suite passed (test.js 768/768, check-guides 4938/0, test_paying_nav 3…",
+ "last_verified_action": "ACQ-412 done 2026-12-02T06:00Z: Built assisted-living-money-runs-out-illinois on drafts (7e81a53): Medicare does not pay (Medicare.gov), Supportive Living Program (HFS page and fact sheet: wh…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -12206,11 +12236,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
-   "utc": "2026-12-02T05:55Z",
+   "utc": "2026-12-02T06:00Z",
    "since_utc": "2026-12-02T05:41Z",
    "productive_min": 11,
    "deliverables": [
-    "pr:#145"
+    "pr:#145",
+    "guide:drafts 7e81a53"
    ]
   },
   "monitor": {
