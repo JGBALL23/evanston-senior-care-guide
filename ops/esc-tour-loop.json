@@ -498,25 +498,6 @@
    "note": "After the 2 Dec package; live-page slots for 2 Dec used.",
    "score": 8.0,
    "found_utc": "2026-12-02T07:15Z"
-  },
-  {
-   "id": "ACQ-425",
-   "task": "Live-page improvement to va-caregiver-support-program: add one sourced sentence where the guide sends families to 'your nearest VA facility', naming the Illinois caregiver support teams VA's own locator lists for the Chicago area and the North Shore (VA Chicago, VA Hines, VA Lovell) and linking VA's 'Find your local caregiver support team' page (va.gov/resources/caregiver-support-teams/). No staff names. Small review pull request against main from claude/<short-name>; build, every suite, quotation checker FOUND; then one verify-live task read by an independent reader.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "improve:va-caregiver-local-teams",
-   "evidence": "VA.gov PCAFC page (updated 10 Nov 2026) and VA.gov caregiver support team locator (updated 9 Jul 2025; Illinois: VA Chicago, Hines, Illiana, Lovell, Marion), both read 2 Dec 2026; live guide main _dist (reviewed 17 Nov 2026) names no local team and does not link the locator; Make Search Console read 25 Nov 2026: page 84 impressions, 0 clicks, VA caregiver queries without a click. Note ops/strategy/F89-va-caregiver-pages.md.",
-   "expected_tour_acquisition_value": "Gives North Shore veteran families the local step VA itself requires, a reason to choose this page over VA's national pages in results, and keeps them on the site where the care-level assessment and tour path sit.",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main open with the sentence and the locator link, build and all suites pass, quotation checker FOUND on the slug, verify-live task queued or done by an independent reader",
-   "priority": 2,
-   "score": 8.0,
-   "status": "ready",
-   "found_utc": "2026-12-02T08:59Z"
   }
  ],
  "completed": [
@@ -11633,6 +11614,107 @@
     "ref": "ops/reviews/live/check-illinois-inspection-records.md"
    },
    "done_utc": "2026-12-02T06:26Z"
+  },
+  {
+   "id": "ACQ-426",
+   "task": "Verify the sentences commit bde9217 on claude/va-caregiver-local-teams (PR #149) changed in va-caregiver-support-program, by an independent reader",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:va-caregiver-support-program:bde9217",
+   "priority": 1,
+   "evidence": "PR #149, commit bde9217 (ACQ-425)",
+   "expected_tour_acquisition_value": "quality gate before the change reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added at ops/reviews/live/va-caregiver-support-program.md",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-02T09:06Z",
+   "result": "Independent reader (agent in cse_014eaiSc1YtBBBrZB8G2Zyhs) checked every sentence commit bde9217 changed in va-caregiver-support-program (PR #149): quotecheck 35/35 FOUND, both new VA pages fetched and read, five Illinois systems and the Lovell coordinator number and Evanston CBOC group as stated, review date and figures hold. 'Corrections verified'. Two recommended additions (not defects): the same Lovell number also registers caregivers; the national Caregiver Support Line connects callers to their local VA Medical Center's team.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/va-caregiver-support-program.md"
+   },
+   "done_utc": "2026-12-02T09:08Z",
+   "minutes": 3
+  },
+  {
+   "id": "ACQ-427",
+   "task": "Apply both recommended additions of the reader check of 2 Dec in ops/reviews/live/va-caregiver-support-program.md to PR #149 in one commit (the Lovell number also registers caregivers; the national Caregiver Support Line connects callers to their local VA Medical Center's team), then one verify by an independent reader.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "improve:va-caregiver-local-teams-additions",
+   "priority": 1,
+   "evidence": "Reader check 2026-12-02 in ops/reviews/live/va-caregiver-support-program.md (VA Lovell caregiver support page, last updated 24 Jul 2026)",
+   "expected_tour_acquisition_value": "a caregiver not yet enrolled, or served by VA Chicago or Hines, gets the right first call",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit on claude/va-caregiver-local-teams with both additions, checks pass, quotecheck FOUND, verify task done by an independent reader",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-02T09:08Z",
+   "result": "Applied both recommended additions of the 2 Dec reader check in one commit 50779e7 on claude/va-caregiver-local-teams (PR #149): the Lovell number also registers caregivers; the national Caregiver Support Line is there 'for assistance connecting with the caregiver support team at your local VA Medical Center.' Build clean; test.js 768/768, check-guides.js 4938/0, test_paying_nav 362/362, direct_inquiry_consistency 29/29, all tools tests pass; quotecheck 36/36 FOUND. Verify queued as ACQ-428.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "50779e7"
+   },
+   "done_utc": "2026-12-02T09:10Z",
+   "minutes": 3
+  },
+  {
+   "id": "ACQ-428",
+   "task": "Verify the sentences commit 50779e7 on claude/va-caregiver-local-teams (PR #149) changed in va-caregiver-support-program, by an independent reader",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:va-caregiver-support-program:50779e7",
+   "priority": 1,
+   "evidence": "PR #149, commit 50779e7 (ACQ-427)",
+   "expected_tour_acquisition_value": "quality gate before the change reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added at ops/reviews/live/va-caregiver-support-program.md",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-02T09:10Z",
+   "result": "Independent reader (agent in cse_014eaiSc1YtBBBrZB8G2Zyhs) checked both sentences commit 50779e7 changed in va-caregiver-support-program (PR #149) against VA Lovell's caregiver support page (updated 24 Jul 2026): register-or-verify number and national Caregiver Support Line sentence, exact wording and same scope; quotecheck 36/36 FOUND; no new links. 'Corrections verified'. PR #149 is verified through its head 50779e7.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/va-caregiver-support-program.md"
+   },
+   "done_utc": "2026-12-02T09:11Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-425",
+   "task": "Live-page improvement to va-caregiver-support-program: add one sourced sentence where the guide sends families to 'your nearest VA facility', naming the Illinois caregiver support teams VA's own locator lists for the Chicago area and the North Shore (VA Chicago, VA Hines, VA Lovell) and linking VA's 'Find your local caregiver support team' page (va.gov/resources/caregiver-support-teams/). No staff names. Small review pull request against main from claude/<short-name>; build, every suite, quotation checker FOUND; then one verify-live task read by an independent reader.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "improve:va-caregiver-local-teams",
+   "evidence": "VA.gov PCAFC page (updated 10 Nov 2026) and VA.gov caregiver support team locator (updated 9 Jul 2025; Illinois: VA Chicago, Hines, Illiana, Lovell, Marion), both read 2 Dec 2026; live guide main _dist (reviewed 17 Nov 2026) names no local team and does not link the locator; Make Search Console read 25 Nov 2026: page 84 impressions, 0 clicks, VA caregiver queries without a click. Note ops/strategy/F89-va-caregiver-pages.md.",
+   "expected_tour_acquisition_value": "Gives North Shore veteran families the local step VA itself requires, a reason to choose this page over VA's national pages in results, and keeps them on the site where the care-level assessment and tour path sit.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main open with the sentence and the locator link, build and all suites pass, quotation checker FOUND on the slug, verify-live task queued or done by an independent reader",
+   "priority": 2,
+   "score": 8.0,
+   "status": "done",
+   "found_utc": "2026-12-02T08:59Z",
+   "result": "Review PR #149 against main (claude/va-caregiver-local-teams, head 50779e7): va-caregiver-support-program now names the five Illinois VA caregiver support teams from VA's locator, links it, and gives VA Lovell's support-coordinator number, the Evanston CBOC Caregiver Support Group (last Monday, 11 a.m. to noon, enrolled caregivers; same number registers or verifies times) and the national line's local-team help. reviewed 2026-12-02 with listed 2026-11-17 (index unchanged). All suites pass (check-mobile-nav not run here: websockets missing); quotecheck 36/36 FOUND; both readers: Corrections verified. Ready for the next package.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "149"
+   },
+   "lesson": "VA facility pages on va.gov carry local caregiver groups by clinic (Evanston CBOC): a local hook for VA guides from an allowed host.",
+   "done_utc": "2026-12-02T09:11Z"
   }
  ],
  "blocked": [],
@@ -11643,7 +11725,7 @@
   "picked": "none worked; ACQ-396 still waiting_on_owner (alz.org host not added on main)",
   "why": "Worked: publish lane planned (+0; #148 already holds the verified corrections) and draft-review swept (+0); stopped: no-worthwhile-work; resume: 08:59Z when discovery room returns"
  },
- "last_verified_action": "ACQ-416 done 2026-12-02T06:26Z: Independent reader (fresh agent) checked commit 31e37e5 on claude/inspection-star-ratings: 3/3 quotations FOUND on the CMS Five-Star page (read 2 Dec, last mod…",
+ "last_verified_action": "ACQ-425 done 2026-12-02T09:11Z: Review PR #149 against main (claude/va-caregiver-local-teams, head 50779e7): va-caregiver-support-program now names the five Illinois VA caregiver support team…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -12493,9 +12575,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc1YtBBBrZB8G2Zyhs",
-   "utc": "2026-12-02T08:59Z",
+   "utc": "2026-12-02T09:11Z",
    "since_utc": "2026-12-02T08:57Z",
-   "productive_min": 2
+   "productive_min": 10,
+   "deliverables": [
+    "verification:ops/reviews/live/va-caregiver-support-program.md",
+    "correction:50779e7",
+    "verification:ops/reviews/live/va-caregiver-support-program.md",
+    "pr:149"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-02T03:28Z"
@@ -17390,9 +17478,10 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
     "open_prs": [
-     141
+     141,
+     149
     ],
-    "owner_open": 2,
+    "owner_open": 3,
     "cooldown_until_utc": "2026-12-03T09:45Z",
     "last_planned_utc": "2026-12-01T09:45Z",
     "last_plan_result": "Search lane planned 1 Dec 2026. Read: a crawl of all 58 URLs in the live sitemap today (every page 200, self-canonical, one JSON-LD block, titles 69-99 and descriptions 133-167 characters; privacy.html has no description, by design not a search page); Make's Search Console read of 25 Nov in this st…"
