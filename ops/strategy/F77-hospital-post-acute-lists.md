@@ -9,3 +9,7 @@ At discharge a family is handed a list and asked to choose quickly. Our discharg
 ## Verdict: watch
 
 Saying that families may choose needs an allowed official source for the hospital's duty (the CMS discharge planning rule). Medicare's discharge-planning checklist at the address tried answered 404, and no cms.gov or medicare.gov page stating the rule was read this session. Reopens with that source; then one sourced line on the hospital-discharge guide pointing to Care Compare and the inspection-records guide for checking the names on the list.
+
+## Correction, same session (F84)
+
+The gap above was overstated. hospital-discharge-not-safe-to-go-home and rehab-hospital-or-nursing-home-rehab-medicare already cite Medicare's "Your discharge planning checklist" (11376, December 2025), and include its line on getting help choosing a home health agency or nursing home by comparing quality on Care Compare. What is still missing is only that the hospital must offer a list and respect the family's choice, which needs the CMS rule as a source. The watch stands for that one point.

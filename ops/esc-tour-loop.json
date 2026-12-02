@@ -12411,9 +12411,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
-   "utc": "2026-12-02T06:37Z",
+   "utc": "2026-12-02T06:38Z",
    "since_utc": "2026-12-02T05:41Z",
-   "productive_min": 37,
+   "productive_min": 41,
    "deliverables": [
     "pr:#145",
     "guide:drafts 7e81a53",
@@ -17841,6 +17841,39 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-02T06:38Z",
+     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "key": "frontier-f84",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "2 Dec 2026: no standalone Medicare caregiver guide (11542 address 404); read 'Your discharge planning checklist' (11376, Dec 2025): questions before leaving, drug list, BFCC-QIO fast appeal, Care Compare for choosing agencies and nursing homes. Discharge guides already cite it and its Care Compare line; nothing to app…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-02T06:37Z",
+     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "key": "frontier-f83",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "2 Dec 2026: IDPH Assisted Living page read (licensed-establishment list, complaint forms, termination/appeal forms, Part 295 and the Act). Every next step it offers is already on our live guides (inspection-records names the licensed list; complaint and move-out guides cover the rest). Nothing to apply. Note ops/strat…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-02T06:37Z",
+     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "key": "frontier-f82",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "2 Dec 2026: cms.gov MSP pages (2 addresses) and medicare.gov publication 10126 answered 404; no further guessing. Nothing read. Watch. Note ops/strategy/F82-msp-outreach.md.",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-02T06:37Z",
      "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
      "key": "frontier-f81",
@@ -19423,36 +19456,6 @@
      "candidates": 1,
      "added": 1,
      "result": "Quality avenue, live guides never audited under the scope rule. Read 29 Nov 2026: the completed and queued task keys (31 audit: keys) against the 45 slugs in main's build-guides.py. Of the 14 without an audit, 13 were built after 23 Nov and passed an independent reader's packet under the scope rule; check-illinois-ins…"
-    },
-    {
-     "utc": "2026-11-29T07:06Z",
-     "run": "cse_014eaiSaqPvaqCTpPogL8jYA",
-     "key": "channels-evanston-senior-apartment-buildings",
-     "avenue": "channels",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Channels avenue, Evanston affordable senior apartment buildings as a route to residents nearing a move. Read 29 Nov 2026: the Housing Authority of Cook County Ann Rainey Apartments property page (no resident services, coordinator or resource-sharing route; only HACC general phone and address), a web search for the bui…"
-    },
-    {
-     "utc": "2026-11-29T07:00Z",
-     "run": "cse_014eaiSaqPvaqCTpPogL8jYA",
-     "key": "needs-poa-for-property-illinois",
-     "avenue": "needs",
-     "lane": null,
-     "candidates": 1,
-     "added": 1,
-     "result": "Needs avenue, Power of Attorney for Property in Illinois at the move moment. Read 29 Nov 2026: main and drafts build-guides.py (no guide or sentence covers a Power of Attorney for Property; only the health care POA guide), DEMAND.md Open and Done (the responsible-party admission-contract question is Done as illinois-n…"
-    },
-    {
-     "utc": "2026-11-28T18:49Z",
-     "run": "cse_014eaiSeLrZ8RcaF3AZEJ9dZ",
-     "key": "channels-chicago-border-ward-senior-resource-pages",
-     "avenue": "channels",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "Checked 28 Nov 2026 (session from 18:45Z): idea from today's BAP search results (a Chicago ward's senior-resources page links state programs). The loop file already holds this class: ACQ-031 examined the 49th and 46th Ward pages and dropped them; no new evidence (no ward page found listing outside guide websites), so …"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -21758,9 +21761,14 @@
      "evidence": "Allowed and reachable hosts; the MSP guide is live.",
      "output": "The note in ops/strategy/; one change queued, or 'nothing to apply' with why.",
      "why": "LEARN.md step 5; sources chosen readable from the worker environment (2 Dec: most failures were unreachable hosts).",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-02T06:36Z",
-     "added_by": "cse_014eaiSbPiNUsSWJ2DuuJSq4"
+     "added_by": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "verdict": "watch",
+     "explored_utc": "2026-12-02T06:37Z",
+     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "added": 0,
+     "result": "2 Dec 2026: cms.gov MSP pages (2 addresses) and medicare.gov publication 10126 answered 404; no further guessing. Nothing read. Watch. Note ops/strategy/F82-msp-outreach.md."
     },
     {
      "id": "F83",
@@ -21770,9 +21778,14 @@
      "evidence": "dph.illinois.gov is reachable and allowed; the inspection and move-out guides cite it.",
      "output": "The note in ops/strategy/; one sourced line queued, or 'nothing to apply' with why.",
      "why": "LEARN.md step 5; sources chosen readable from the worker environment (2 Dec: most failures were unreachable hosts).",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-02T06:36Z",
-     "added_by": "cse_014eaiSbPiNUsSWJ2DuuJSq4"
+     "added_by": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "verdict": "drop",
+     "explored_utc": "2026-12-02T06:37Z",
+     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "added": 0,
+     "result": "2 Dec 2026: IDPH Assisted Living page read (licensed-establishment list, complaint forms, termination/appeal forms, Part 295 and the Act). Every next step it offers is already on our live guides (inspection-records names the licensed list; complaint and move-out guides cover the rest). Nothing to apply. Note ops/strategy/F83-idph-assisted-living-page.md."
     },
     {
      "id": "F84",
@@ -21782,9 +21795,14 @@
      "evidence": "medicare.gov PDFs are readable from here; no note has read Medicare's caregiver publication.",
      "output": "The note in ops/strategy/; one sourced line queued, or 'nothing to apply' with why.",
      "why": "LEARN.md step 5; sources chosen readable from the worker environment (2 Dec: most failures were unreachable hosts).",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-02T06:36Z",
-     "added_by": "cse_014eaiSbPiNUsSWJ2DuuJSq4"
+     "added_by": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "verdict": "drop",
+     "explored_utc": "2026-12-02T06:38Z",
+     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "added": 0,
+     "result": "2 Dec 2026: no standalone Medicare caregiver guide (11542 address 404); read 'Your discharge planning checklist' (11376, Dec 2025): questions before leaving, drug list, BFCC-QIO fast appeal, Care Compare for choosing agencies and nursing homes. Discharge guides already cite it and its Care Compare line; nothing to apply. Also corrected F77's note (gap was overstated). Note ops/strategy/F84-medicare-caregiver-publications.md."
     },
     {
      "id": "F85",
