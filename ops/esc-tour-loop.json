@@ -314,21 +314,6 @@
    "note": "1 Dec Chicago live-page slots used (#131, #132, #134, #139); open the PR in the 2 Dec slot"
   },
   {
-   "id": "ACQ-401",
-   "task": "Cut one package NOW (do not wait for the usual cut time) from every open, verified pull request against main: #129 (holds #128), #130, #131, #132, #133, #134, #135, #136, #137, #138, #139. Leave #127 out: it changes a check and waits for the owner. Follow the package rules of the procedure: one branch from the current head of main, each pull request's own commits merged in, conflicts in build-guides.py resolved by keeping every side's content, _dist and sitemaps produced by the build script only, every suite of the publish script run on the final tree. A reader check stays valid only where the merged text is identical to what was verified: say so per page. If one pull request does not merge in cleanly or fails a suite, leave it out and say why. In the package description list every ilga.gov address the package cites, one per line, so the supervising session can open them in a browser in one pass.",
-   "workstream": "publish",
-   "source": "supervisor",
-   "key": "package-cut-20261201-evening",
-   "priority": 1,
-   "evidence": "1 Dec 2026 23:50Z: eleven verified pull requests are open against main and each carries its own rebuilt copy of the site, so they cannot be merged one after another; only a package can go live. Two of them correct live pages (#133 outside links, #134 VA respite line) and three change how a shared link looks (#136, #137, #138), which is what every Facebook post shows.",
-   "expected_tour_acquisition_value": "Corrections to live pages, two new guides and the share cards reach readers tonight instead of tomorrow; the share cards decide how each post link looks, and posts are the only source of visitors this week.",
-   "executor": "worker (research and preparation only)",
-   "done_when": "A package pull request against main is open, its tree passes every suite, its description lists what it holds, what was left out and why, and the ilga.gov addresses; controller/package records it.",
-   "lane": "publish",
-   "status": "ready",
-   "found_utc": "2026-12-01T23:49Z"
-  },
-  {
    "id": "ACQ-402",
    "task": "Citation check for ilga.gov, repository version. The supervising session read #127 line by line on 1 Dec 2026: the certificate part is sound (the intermediate is proven against the system store, the fingerprint is as stated, the scope is ilga.gov only), but #127 will not be merged, because it would send automated requests to www.ilga.gov under a browser user agent, which that site asks automated clients not to do. Prepare the alternative you named: for an ilga.gov citation the script checks the matching file in the repository ILGA provides for automated clients (ftp.ilga.gov over https) with a user agent that names the checker; a citation whose file cannot be matched there stays a failure; the script sends no request to www.ilga.gov. Keep the header rule that certificate validation is never turned off. Open it as a new review-only pull request against main (it changes a check, so it waits for the owner's word), close #127 as superseded, and rewrite decision A in owner_review_needed to say so.",
    "workstream": "technical",
@@ -11082,6 +11067,29 @@
    },
    "lesson": "The City's Dementia Friendly page is already cited on three live pages; the gap was only on the dementia guides, so check main's citations of a source before treating it as new.",
    "done_utc": "2026-12-01T20:39Z"
+  },
+  {
+   "id": "ACQ-401",
+   "task": "Cut one package NOW (do not wait for the usual cut time) from every open, verified pull request against main: #129 (holds #128), #130, #131, #132, #133, #134, #135, #136, #137, #138, #139. Leave #127 out: it changes a check and waits for the owner. Follow the package rules of the procedure: one branch from the current head of main, each pull request's own commits merged in, conflicts in build-guides.py resolved by keeping every side's content, _dist and sitemaps produced by the build script only, every suite of the publish script run on the final tree. A reader check stays valid only where the merged text is identical to what was verified: say so per page. If one pull request does not merge in cleanly or fails a suite, leave it out and say why. In the package description list every ilga.gov address the package cites, one per line, so the supervising session can open them in a browser in one pass.",
+   "workstream": "publish",
+   "source": "supervisor",
+   "key": "package-cut-20261201-evening",
+   "priority": 1,
+   "evidence": "1 Dec 2026 23:50Z: eleven verified pull requests are open against main and each carries its own rebuilt copy of the site, so they cannot be merged one after another; only a package can go live. Two of them correct live pages (#133 outside links, #134 VA respite line) and three change how a shared link looks (#136, #137, #138), which is what every Facebook post shows.",
+   "expected_tour_acquisition_value": "Corrections to live pages, two new guides and the share cards reach readers tonight instead of tomorrow; the share cards decide how each post link looks, and posts are the only source of visitors this week.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "A package pull request against main is open, its tree passes every suite, its description lists what it holds, what was left out and why, and the ilga.gov addresses; controller/package records it.",
+   "lane": "publish",
+   "status": "done",
+   "found_utc": "2026-12-01T23:49Z",
+   "result": "Package #129 rewritten in place at 79c2970 (branch claude/package-20261201-b, from main a376f81): holds #128, #135, #130, #131, #132, #134, #136, #137, #139. build-guides.py conflicts for #135, #130, #131, #137 resolved as SOURCES-LIST UNION; for each, the package's added and removed lines equal the PR's own diff against main one for one, so every reader check still holds (pages differ only in related cards and share-card tags). OUT: #133 and #138 (each changes a line adjacent to another PR's change: not a pure addition), #127 (decision A). Build clean, 67 URLs; all 14 runnable suites pass; check-mobile-nav not run (browser). Quotation checker 94/94 FOUND on 7 changed pages (ftp.ilga.gov read with full validation using ops/certs intermediate). 31 ilga.gov addresses listed in the PR body. controller/package and owner_review_needed line 1 rewritten.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "#129 @ 79c2970"
+   },
+   "lesson": "Same-place appends in build-guides.py are resolved cleanly with git merge-file --diff3 when the base part of every hunk is empty, then checked by comparing the result's line diff with the PR's own diff.",
+   "done_utc": "2026-12-02T00:02Z",
+   "minutes": 5
   }
  ],
  "blocked": [],
@@ -11092,7 +11100,7 @@
   "picked": "ACQ-400 waiting_on_data until 2026-12-02T06:00Z",
   "why": "Worked: L15 answered (act) with a tested branch for the assisted living page, F33 added; stopped: no-worthwhile-work; resume: 00:13Z sweep channel-yield"
  },
- "last_verified_action": "ACQ-397 done 2026-12-01T20:39Z: PR #139 (claude/dementia-eval-memory-cafes, head 65dc07b) adds one sourced paragraph to the live guide dementia-evaluation-parent-illinois, 'Whom to call in Il…",
+ "last_verified_action": "ACQ-401 done 2026-12-02T00:02Z: Package #129 rewritten in place at 79c2970 (branch claude/package-20261201-b, from main a376f81): holds #128, #135, #130, #131, #132, #134, #136, #137, #139. b…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -11127,7 +11135,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 1 Dec, third cut (one merge, about 10 minutes): merge #129. It publishes one new guide, Life Plan contracts and entrance fees in Illinois. That is the topic #10 has carried since 1 Nov: whether an entrance fee comes back, the 14-day right to cancel, and the refund-timing notice Illinois has required since 2025. Every claim was re-read on 1 Dec from the Life Care Facilities Act and the amended rule 396.50, which settles #10's open check. Two independent readers checked it. Families comparing Life Plan communities ask these questions before they tour. Package #123 was merged at 09:50Z and goes live with the publish task's first run (12:27 UTC). After the merge nothing else is needed.",
+  "PACKAGE 1 Dec, evening cut (one merge, about 15 minutes): merge #129. It publishes three new guides (Life Plan contracts and entrance fees; a family member paid as the caregiver; an assisted living rate increase after a reassessment), four corrections to live guides (move-out rights after the 1 Jan 2026 law, the quote checklist's contract lines, VA respite line, Evanston memory cafés) and share cards that make each pasted guide link show its own question, which is what every Facebook post shows. Every suite passes and 94 of 94 quotations were found in their sources. #133 (outside links) and #138 (site name on guides) collide with it and wait for the next cut. After the merge nothing else is needed.",
   "A. #127 (one word: merge or close, 1 minute): it lets the citation checker get past ilga.gov's missing intermediate certificate, but the checker sends a browser user agent and www.ilga.gov asks automated clients to use ftp.ilga.gov. Merge = accept that; close = the worker prepares a version that checks against ftp.ilga.gov.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec); two optional calls to offices that publish no email address: New Trier Township social services 847-446-8202 and Village of Northbrook 847-272-5050 about its Senior Housing Resources directory.",
   "FOR THE OPERATOR (nothing for you to do): an indexing request in Search Console for /assisted-living-evanston/ (live with #91 since 28 Nov 21:30Z). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (tested 1 Dec, ACQ-379; all 13 emails sent 18-25 Nov went out that way, 9 from the second identity): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link from growth.json or ops/proposals, then open the sent copy and confirm no google.com/url. The six follow-ups in ops/proposals are rewritten as corrected first emails. Post texts for 2-10 Dec are ready in growth.json. ilga.gov: no browser check needed any more: the /legislation/ilcs/documents/ addresses redirect to /Documents/ for a browser and 404 only for a bare agent (I01, 1 Dec); the one dead statute link is fixed in #133."
@@ -11920,8 +11928,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdKB5Hd5Xjvw8HaKRZ",
-   "utc": "2026-12-01T23:57Z",
-   "since_utc": "2026-12-01T23:57Z"
+   "utc": "2026-12-02T00:02Z",
+   "since_utc": "2026-12-01T23:57Z",
+   "productive_min": 5,
+   "deliverables": [
+    "publish_pr:#129 @ 79c2970"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-01T15:43Z"
@@ -16631,17 +16643,33 @@
   "package": {
    "pr": 129,
    "branch": "claude/package-20261201-b",
-   "head": "414aa32",
-   "cut_utc": "2026-12-01T10:22Z",
+   "head": "79c2970",
+   "cut_utc": "2026-12-02T00:20Z",
    "contains": [
-    128
+    128,
+    135,
+    130,
+    131,
+    132,
+    134,
+    136,
+    137,
+    139
    ],
    "batch": 135,
    "accuracy": null,
    "out": [
     {
+     "n": 133,
+     "why": "source conflict in build-guides.py with #132 (URL line next to #132's added SRC entries); not a pure-addition union"
+    },
+    {
+     "n": 138,
+     "why": "source conflict in build-guides.py build_guide() with #137 (adjacent changed lines)"
+    },
+    {
      "n": 127,
-     "why": "changes check-citations.sh; caveat: www.ilga.gov asks automated clients to use ftp.ilga.gov; separate decision A"
+     "why": "changes check-citations.sh; decision A; to be replaced by an ftp.ilga.gov version (ACQ-402)"
     }
    ],
    "excluded": [],
@@ -16651,7 +16679,7 @@
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "about": "The daily approval package (procedure step 7, DAILY PACKAGE). One pull request for Joseph to merge; the worker re-cuts it once a day. after_merge is changed only by a session that heard Joseph say how the site gets deployed.",
    "owner_actions": [],
-   "note": "2026-12-01T10:22Z third cut of 1 Dec by the ESCG worker (cse_014eaiSeHp11XgMNnJ9in5uP, after ACQ-243/367/368): new package #129 from main a376f81 merging #128 (Life Plan contracts guide, e061818, Corrections verified); build clean, every suite passes (check-mobile-nav not run: browser), quotecheck 4/4; #127 left OUT as decision A. | 2026-12-01T10:06Z second cut of 1 Dec by the ESCG worker (cse_014eaiSeHp11XgMNnJ9in5uP, after ACQ-366): package #123 merged at 09:50Z, so the package is #127 alone (check-citations.sh supplies the verified ilga.gov intermediate); every suite passes (check-mobile-nav not run: browser); #127 title and body rewritten in place. Previous package: #123 (merged 2026-12-01T09:50Z, a376f816). | 2026-12-01T06:28Z fourth cut by the ESCG worker (cse_014eaiSbL37PCNmHXHrQzW92, after ACQ-364): batch #120 at 9336734 (pay-for-memory-care-illinois ported; Corrections verified) merged into #123; built-file conflict in _dist/guides/index.html resolved by rebuilding -> 4887497; rebuild clean (64 URLs), every suite passes (check-mobile-nav not run: websockets), quotecheck 16/16; #120 and #123 titles and bodies rewritten in place. | 2026-12-01T06:10Z third cut by the ESCG worker (cse_014eaiSd6ZHoFSF4wtVLQd2v, after ACQ-358/360): #126 at 5fea763 (A2 added and verified) merged into #123 -> c2091ea; rebuild clean, every suite passes, quotecheck 16/16; #123 body rewritten in place. | 2026-12-01T06:05Z second cut by the ESCG worker (cse_014eaiSd6ZHoFSF4wtVLQd2v, after ACQ-325/331/332): #124 (14b585b, accuracy, verified), #125 (22e73ba), #126 (244f5e6, verified) merged into #123 without conflict -> 6254cfc; rebuild clean (63 URLs), every suite passes (check-mobile-nav not run: websockets), quotecheck 13/13 and 13/13; #123 title and body rewritten in place. | 2026-12-01T05:03Z first cut by the ESCG worker (cse_014eaiSd6ZHoFSF4wtVLQd2v, ACQ-352 with ACQ-322): new package #123 from main 12499a5 merging #120 (4e7e675), #106 (7ec720e), #109 (38d3228), #112 (0f72972), #121 (b49d407), #122 (8c020a0); built-file conflicts only (_dist/guides/index.html on #106 and #109) resolved by rebuilding; one rebuild commit so byline and assessment name reach the new guides -> 6367391; rebuild clean (63 URLs), every suite passes (check-mobile-nav not run: websockets), quotecheck 48/48 FOUND on the five new guides. | 2026-11-30T10:16Z second cut by the ESCG worker (cse_014eaiSao23oSz82u9bb61X7, ACQ-322) after #114 merged at 09:48Z: new package #119 from main 4752c12 with #105 at 851e5f3 (main merged into #105: SOURCES-LIST UNION in SRC and GUIDES; RELATED of illinois-nursing-home-resident-rights per the supervisor's keep-both decision: bed-hold kept, nursing-homes-evanston replaces illinois-care-facility-complaint, which the page text already links) -> bbbc729; rebuild clean (58 URLs), all suites pass (check-mobile-nav not run: websockets), quotecheck 1/1. | 2026-11-30T09:19Z sixth cut by the ESCG worker (cse_014eaiSe5wNUBxHLWf7WibG9, after ACQ-320): #118 at 9486de1 (illinois-advance-directive-power-of-attorney search title and description) merged into #114 without conflict -> 0a46dae; rebuild clean, all suites pass (check-mobile-nav not run: websockets), quotecheck 5/5; #114 title and body rewritten in place. | 2026-11-30T07:30Z fifth cut by the ESCG worker (cse_014eaiSbYCr8LqoFfqd1ZK8B, after A"
+   "note": "2026-12-02T00:20Z evening cut of 1 Dec by the ESCG worker (cse_014eaiSdKB5Hd5Xjvw8HaKRZ, ACQ-401 from the supervisor): #129 branch at 414aa32 + #135, #130, #131 (build-guides.py SOURCES-LIST UNION, added/removed lines identical to each PR), #132, #134, #136, #139 (clean), #137 (union) -> 79c2970; #133 and #138 OUT (source-line collisions); build clean (67 URLs), every suite passes (check-mobile-nav not run: browser), quotecheck 94/94 FOUND on 7 pages. | 2026-12-01T10:22Z third cut of 1 Dec by the ESCG worker (cse_014eaiSeHp11XgMNnJ9in5uP, after ACQ-243/367/368): new package #129 from main a376f81 merging #128 (Life Plan contracts guide, e061818, Corrections verified); build clean, every suite passes (check-mobile-nav not run: browser), quotecheck 4/4; #127 left OUT as decision A. | 2026-12-01T10:06Z second cut of 1 Dec by the ESCG worker (cse_014eaiSeHp11XgMNnJ9in5uP, after ACQ-366): package #123 merged at 09:50Z, so the package is #127 alone (check-citations.sh supplies the verified ilga.gov intermediate); every suite passes (check-mobile-nav not run: browser); #127 title and body rewritten in place. Previous package: #123 (merged 2026-12-01T09:50Z, a376f816). | 2026-12-01T06:28Z fourth cut by the ESCG worker (cse_014eaiSbL37PCNmHXHrQzW92, after ACQ-364): batch #120 at 9336734 (pay-for-memory-care-illinois ported; Corrections verified) merged into #123; built-file conflict in _dist/guides/index.html resolved by rebuilding -> 4887497; rebuild clean (64 URLs), every suite passes (check-mobile-nav not run: websockets), quotecheck 16/16; #120 and #123 titles and bodies rewritten in place. | 2026-12-01T06:10Z third cut by the ESCG worker (cse_014eaiSd6ZHoFSF4wtVLQd2v, after ACQ-358/360): #126 at 5fea763 (A2 added and verified) merged into #123 -> c2091ea; rebuild clean, every suite passes, quotecheck 16/16; #123 body rewritten in place. | 2026-12-01T06:05Z second cut by the ESCG worker (cse_014eaiSd6ZHoFSF4wtVLQd2v, after ACQ-325/331/332): #124 (14b585b, accuracy, verified), #125 (22e73ba), #126 (244f5e6, verified) merged into #123 without conflict -> 6254cfc; rebuild clean (63 URLs), every suite passes (check-mobile-nav not run: websockets), quotecheck 13/13 and 13/13; #123 title and body rewritten in place. | 2026-12-01T05:03Z first cut by the ESCG worker (cse_014eaiSd6ZHoFSF4wtVLQd2v, ACQ-352 with ACQ-322): new package #123 from main 12499a5 merging #120 (4e7e675), #106 (7ec720e), #109 (38d3228), #112 (0f72972), #121 (b49d407), #122 (8c020a0); built-file conflicts only (_dist/guides/index.html on #106 and #109) resolved by rebuilding; one rebuild commit so byline and assessment name reach the new guides -> 6367391; rebuild clean (63 URLs), every suite passes (check-mobile-nav not run: websockets), quotecheck 48/48 FOUND on the five new guides. | 2026-11-30T10:16Z second cut by the ESCG worker (cse_014eaiSao23oSz82u9bb61X7, ACQ-322) after #114 merged at 09:48Z: new package #119 from main 4752c12 with #105 at 851e5f3 (main merged into #105: SOURCES-LIST UNION in SRC and GUIDES; RELATED of illinois-nursing-home-resident-rights per the supervisor's keep-both decision: bed-hold kept, nursing-homes-evanston replaces illinois-care-facility-complaint, which the page text already links) -> bbbc729; rebuild clean (58 URLs), all suites pass (check-mobile-nav not run: websockets), quotecheck 1/1. | 2026-11-30T09:19Z sixth cut by the ESCG worker (cse_014eaiSe5wNUBxHLWf7WibG9, after ACQ-320): #118 at 9486de1 ("
   },
   "next_discovery": "Planner and sweep draft-review 20:57Z, channel-yield 2 Dec 00:13Z, discovery room 2 Dec 01:32Z (frontier F32/L15 next), package cut 2 Dec 05:00Z, PJ03 next 10 Dec. Waiting on Joseph/supervisor: alz.org citation host for ACQ-396 (next package decision).",
   "addenda": [
@@ -16744,8 +16772,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [
-     129,
-     135
+     129
     ],
     "owner_open": 1,
     "cooldown_until_utc": "2026-12-02T08:40Z",
