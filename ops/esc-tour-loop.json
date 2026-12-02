@@ -12749,8 +12749,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbZUysV62TazL365Ja",
-   "utc": "2026-12-02T18:27Z",
-   "since_utc": "2026-12-02T18:27Z"
+   "utc": "2026-12-02T18:28Z",
+   "since_utc": "2026-12-02T18:27Z",
+   "productive_min": 1,
+   "deliverables": [
+    "project:PJ08 build"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-02T17:13Z"
@@ -22674,7 +22678,7 @@
     "metric": "Replies and placements after an offer of the sheet; downloads of the sheet; genuine visitors and tour-form views with a referrer tag.",
     "why": "30 Nov 2026 (corrected 00:24Z; each item re-read in the records). By the scoreboard 11 referral emails sent since 18 Nov (the operator's action log holds 13 completed email actions, one of them to a local publication), 0 replies from an organization, 0 placements (ops/cloud.json scoreboard.totals and outside_links). By the records the emails asked organizations to list the guide and linked its home page (ops/state.json outreach.tags; ops/cloud.json outside_links.method); nothing in the records shows an offer of something an office can hand to a family. On 25 Nov the operator held the one allowed follow-up: \"no new content since 18 Nov that would add something useful (a bare reminder would be spam); revisit when a new verified resource ships\" (ops/state.json, P-OUT-FOLLOWUP). The who-to-call page (pull request #106, not yet live when this was written) is the content for such a sheet. The owner on 29 Nov: \"how about other stuff that focuses on getting us tours\". Supervisor's judgment, NOT evidence: an office passes on a printed sheet of local numbers more readily than it adds a link. The kill rule tests it.",
     "plan": "1. A one-page printable of the who-to-call page: the same numbers, each with its source and the date checked, and the standard disclosure line; offered the way the tour checklist is offered. 2. A short page for professionals: what the guide is, the two printables, the disclosure. 3. Follow-up drafts that offer the sheet, through the operator and within his limits. 4. Measure replies, downloads and tagged visitors.",
-    "next_step": "Next: Northfield Township and Village of Niles published addresses (if any), library homebound services; measure em-1202w, em-1203n and the PDF at each monitor; step 2 only after a reply.",
+    "next_step": "Next: Northfield Township (site refuses curl; try a web fetch), library homebound services; measure em-1202w, em-1203n, em-1204v and the PDF at each monitor; step 2 only after a reply.",
     "kill_when": "By 31 Dec 2026: 20 offers of the sheet made and no reply, no placement and no tagged visitor.",
     "id": "PJ08",
     "status": "waiting",
@@ -22711,9 +22715,15 @@
       "run": "cse_014eaiSdtAwUEtdmRfmjCJAv",
       "result": "Step: prepared one first-contact email text offering the who-to-call printable to Niles Township's Social Services Department (department address published on nilestownshipgov.com/167, read 2 Dec 2026; duplicate check clear), ops/proposals/niles-township-social-services-who-to-call.md, growth.json ready item em-1203n for the operator (no Gmail-connector draft). Measured: no em-1202w or PDF requests from genuine visitors in Netlify 2 Dec 03:28-17:12Z.",
       "stage": "build"
+     },
+     {
+      "utc": "2026-12-02T18:28Z",
+      "run": "cse_014eaiSbZUysV62TazL365Ja",
+      "result": "Step: prepared the one allowed follow-up to Niles Senior Center (Village of Niles department address in vniles.com/Directory.aspx, read 2 Dec 2026), offering the who-to-call printable: ops/proposals/niles-senior-center-who-to-call-followup.md, growth.json ready item em-1204v (reply in the 21 Nov thread, E-1120-01; Gmail 2 Dec: one message, no reply, no earlier follow-up). Northfield Township's site refused the request (HTTP 403) from here; not checked. Kill count: 4 offers prepared.",
+      "stage": "build"
      }
     ],
-    "updated_utc": "2026-12-02T17:40Z",
+    "updated_utc": "2026-12-02T18:28Z",
     "not_before_utc": null,
     "priority": 2
    },
