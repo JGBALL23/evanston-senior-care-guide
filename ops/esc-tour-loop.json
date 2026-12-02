@@ -12750,7 +12750,8 @@
   "lock": {
    "holder": "cse_014eaiSauZSvzdRJBrQCwGVm",
    "utc": "2026-12-02T19:12Z",
-   "since_utc": "2026-12-02T19:12Z"
+   "since_utc": "2026-12-02T19:12Z",
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-02T17:13Z"
@@ -18194,6 +18195,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-02T19:12Z",
+     "run": "cse_014eaiSauZSvzdRJBrQCwGVm",
+     "key": "frontier-f94",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read ilaging.illinois.gov/programs/nutrition.html and main's built illinois-home-delivered-meals page (2 Dec 2026). State gives only age 60+, contact your AAA (map tool), HelpLine; no income test, fee or wait. Guide's short answer already states all of these in the state's terms. Nothing to apply: query is national, p…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-02T18:32Z",
      "run": "cse_014eaiSetoAov4q6WhHq18Mc",
      "key": "frontier-f93",
@@ -19807,16 +19819,6 @@
      "candidates": 2,
      "added": 0,
      "result": "Question: does Evanston's largest employer give its staff a caregiver resource page that could list the guide (families of employees choosing senior care near Evanston)? Read 30 Nov 2026 via web search results for Northwestern University HR elder care: hr.northwestern.edu Senior and Adult Care pages (Senior and Adult …"
-    },
-    {
-     "utc": "2026-11-30T19:28Z",
-     "run": "cse_014eaiScawaCewYZKmGRCzaF",
-     "key": "needs-parent-house-when-moving-to-care-illinois",
-     "avenue": "needs",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "Question: when a parent moves to assisted living or a nursing home in Illinois, what happens to the house (is it counted for Medicaid, must it be sold, will the state take it)? Is that a decision-stage need with no page of its own? Read 30 Nov 2026 on main _dist: illinois-medicaid-estate-recovery (title 'Is the House …"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -22327,9 +22329,14 @@
      "evidence": "Search Console read of 25 Nov 2026 (Make): query 'home delivered meals program eligibility' 6 impressions, position 51.5; /guides/illinois-home-delivered-meals/ 8 impressions, 0 clicks, position 44.4.",
      "output": "The note in ops/strategy/; one sourced first-screen line queued for a live-page slot, or 'nothing to apply' with why.",
      "why": "LEARN.md step 5 (COMPANY); a query with impressions whose page may not answer it in its first lines.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-02T07:15Z",
-     "added_by": "cse_014eaiSbtYxkZM2Yk27HK2j2"
+     "added_by": "cse_014eaiSbtYxkZM2Yk27HK2j2",
+     "verdict": "drop",
+     "explored_utc": "2026-12-02T19:12Z",
+     "run": "cse_014eaiSauZSvzdRJBrQCwGVm",
+     "added": 0,
+     "result": "Read ilaging.illinois.gov/programs/nutrition.html and main's built illinois-home-delivered-meals page (2 Dec 2026). State gives only age 60+, contact your AAA (map tool), HelpLine; no income test, fee or wait. Guide's short answer already states all of these in the state's terms. Nothing to apply: query is national, pos 51.5. Note ops/strategy/F94-idoa-home-delivered-meals.md. Reopen on an Illinois-qualified meals query or a new state eligibility rule."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
