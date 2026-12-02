@@ -124,3 +124,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F46 Rater guidelines 2.5.2/2.5.3 (2 Dec 2026): authorship and responsibility met; contact line is L17a (drop).
 - L20 Faith care ministries (2 Dec 2026): member-internal, no route for outside resources (drop).
 - F45 Hospice family pages (2 Dec 2026): signs-list already in the assessment; staffed-nurse step doesn't fit (drop).
+- F47 Adult day enrollment (2 Dec 2026): call-first and needs assessment; no fit under citation rules, no route (drop).

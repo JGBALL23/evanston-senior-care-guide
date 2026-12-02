@@ -17465,6 +17465,17 @@
     {
      "utc": "2026-12-02T05:13Z",
      "run": "cse_014eaiScFBSNN9PzNQxe9rrt",
+     "key": "frontier-f47",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 2 Dec 2026: CJE SeniorLife Adult Day Services page and the Zoller/Kaplan Families Center for Cognitive Services (Evanston) page; web search for Evanston adult day enrollment. First step is a call; 'Individual needs assessment upon enrollment with care plans created and regularly reviewed'; caregiver resources are…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-02T05:13Z",
+     "run": "cse_014eaiScFBSNN9PzNQxe9rrt",
      "key": "frontier-f45",
      "avenue": "frontier",
      "lane": null,
@@ -19051,16 +19062,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Make Search Console read 25 Nov 20:35Z (only read available): 11 VA caregiver queries (va caregiver program, comprehensive assistance for family caregivers, va home caregiver, ~45 impressions, 0 clicks) land on va-caregiver-support-program (84 impressions, pos 51.3, 0 clicks); content audited 25 Nov (ACQ-069, correcte…"
-    },
-    {
-     "utc": "2026-11-26T17:45Z",
-     "run": "cse_014eaiSan3kSKEb4rtUHknYk",
-     "key": "quality-audit-live-ship-caregiver",
-     "avenue": "quality",
-     "lane": null,
-     "candidates": 2,
-     "added": 2,
-     "result": "26 Nov: of the 5 live guides still without a packet (after hospice and resident rights today), SHIP (8/8 FOUND) and family caregiver support (8/8 FOUND) carry eligibility and how-to-reach rules families act on; levels-of-care and independent-living have no quotations and few rules; inspection-records cites 9 ilga.gov …"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -20770,9 +20771,14 @@
      "evidence": "The live guide adult-day-care-medicare-illinois-va cites official sources only; no note has walked a local adult day program's own enrollment path.",
      "output": "The note in ops/strategy/; a prepared handoff in ops/proposals/ only where a published route exists, otherwise watch or drop with why.",
      "why": "LEARN.md step 5: six L questions open, alternating TEACHER and COMPANY.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-02T05:08Z",
-     "added_by": "cse_014eaiScFBSNN9PzNQxe9rrt"
+     "added_by": "cse_014eaiScFBSNN9PzNQxe9rrt",
+     "verdict": "drop",
+     "explored_utc": "2026-12-02T05:13Z",
+     "run": "cse_014eaiScFBSNN9PzNQxe9rrt",
+     "added": 0,
+     "result": "Read 2 Dec 2026: CJE SeniorLife Adult Day Services page and the Zoller/Kaplan Families Center for Cognitive Services (Evanston) page; web search for Evanston adult day enrollment. First step is a call; 'Individual needs assessment upon enrollment with care plans created and regularly reviewed'; caregiver resources are CJE's own services, no outside-resource list or listing route. Our adult-day guide cites official hosts only (build check), so a provider's steps cannot be cited; no referral route. Drop. Note ops/strategy/F47-adult-day-enrollment.md."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
