@@ -456,6 +456,27 @@
    "note": "Held to a 3 Dec live-page slot (2 Dec used: #145, #146, #147).",
    "score": 4.0,
    "found_utc": "2026-12-02T07:13Z"
+  },
+  {
+   "id": "ACQ-423",
+   "task": "Add one sourced paragraph to the live guide does-medicare-pay-for-senior-care (section 'What Medicare still pays for if your parent lives in assisted living' or beside it): Medicare & You 2027 (CMS 10050) p. 37 'Caregiver training services' (Part B covers training for a family or unpaid caregiver when the provider finds it appropriate for the treatment plan; sessions without the patient present, in person or telehealth; 20% of the Medicare-approved amount, Part B deductible applies) and p. 39 GUIDE dementia model line (participating providers only). Quote exactly, keep scope; new SRC entry for the handbook; review PR against main in a live-page slot, reader-checked",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "improve:medicare-caregiver-training",
+   "priority": 2,
+   "evidence": "ops/strategy/F87-medicare-and-you-2027.md: https://www.medicare.gov/publications/10050-medicare-and-you.pdf read 2 Dec 2026 (p. 37, 39, 59-60). Search Console read 25 Nov 2026: /guides/does-medicare-pay-for-senior-care/ 781 impressions, 0 clicks, position 32.5 (largest page). No live guide mentions the Part B caregiver training benefit.",
+   "expected_tour_acquisition_value": "the site's largest search page answers the one Medicare benefit aimed at the family caregiver, which makes it more useful to the adult children who search it and who later choose a community",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the paragraph and the SRC entry, build and every suite pass, quotations FOUND, reader check verified, number in the lane's open_prs; reviewed date set per LIBRARY DATE",
+   "status": "waiting_on_data",
+   "not_before_utc": "2026-12-03T06:00Z",
+   "note": "Held to a 3 Dec live-page slot (2 Dec used: #145, #146, #147).",
+   "score": 4.0,
+   "found_utc": "2026-12-02T07:14Z"
   }
  ],
  "completed": [
@@ -12432,9 +12453,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbtYxkZM2Yk27HK2j2",
-   "utc": "2026-12-02T07:13Z",
+   "utc": "2026-12-02T07:14Z",
    "since_utc": "2026-12-02T07:12Z",
-   "productive_min": 2
+   "productive_min": 3
   },
   "monitor": {
    "last_utc": "2026-12-02T03:28Z"
@@ -17901,6 +17922,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-02T07:14Z",
+     "run": "cse_014eaiSbtYxkZM2Yk27HK2j2",
+     "key": "frontier-f87",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "Read 2 Dec 2026: Medicare & You 2027 (medicare.gov 10050 PDF) p.3, 29-30, 37, 39, 59-60. Long-term care exclusion unchanged and already on does-medicare-pay-for-senior-care. Gap: Part B caregiver training (p.37) and GUIDE dementia model (p.39) missing from every live guide; passed gate as ACQ-423 improve:medicare-care…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-02T07:13Z",
      "run": "cse_014eaiSbtYxkZM2Yk27HK2j2",
      "key": "frontier-f86",
@@ -19508,16 +19540,6 @@
      "candidates": 2,
      "added": 1,
      "result": "Read 29 Nov 2026: Google autocomplete for 8 decision-stage stems (senior living evanston; independent living vs assisted living; continuing care retirement community illinois; how to pay for assisted living illinois; moving parent to assisted living; life insurance to pay for assisted living; assisted living medicaid …"
-    },
-    {
-     "utc": "2026-11-29T18:58Z",
-     "run": "cse_014eaiSe18du6eWQ2mfTS4Az",
-     "key": "search-va-nursing-home-query-title",
-     "avenue": "search",
-     "lane": null,
-     "candidates": 3,
-     "added": 1,
-     "result": "Read 29 Nov 2026: Make Search Console read of 25 Nov (pages and queries) against live titles on main _dist. Candidates: (1) va-nursing-home-and-respite-care, 20 impr pos 45, queries 'does va pay for nursing home' / 'does the va help with nursing home costs', title names neither: passed (ACQ-284). (2) illinois-advance-…"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -21909,9 +21931,14 @@
      "evidence": "The 2027 handbook is current and readable; F84 saw it only in a search summary.",
      "output": "The note in ops/strategy/; one sourced line queued, or 'nothing to apply' with why.",
      "why": "LEARN.md step 5; sources readable from the worker environment.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-02T06:39Z",
-     "added_by": "cse_014eaiSbPiNUsSWJ2DuuJSq4"
+     "added_by": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "verdict": "act",
+     "explored_utc": "2026-12-02T07:14Z",
+     "run": "cse_014eaiSbtYxkZM2Yk27HK2j2",
+     "added": 1,
+     "result": "Read 2 Dec 2026: Medicare & You 2027 (medicare.gov 10050 PDF) p.3, 29-30, 37, 39, 59-60. Long-term care exclusion unchanged and already on does-medicare-pay-for-senior-care. Gap: Part B caregiver training (p.37) and GUIDE dementia model (p.39) missing from every live guide; passed gate as ACQ-423 improve:medicare-caregiver-training (3 Dec live-page slot). Note ops/strategy/F87-medicare-and-you-2027.md."
     },
     {
      "id": "F88",
@@ -21971,6 +21998,18 @@
      "why": "LEARN.md step 5 (COMPANY after a TEACHER); a page with impressions and no clicks whose first lines may not answer the query.",
      "status": "open",
      "added_utc": "2026-12-02T07:13Z",
+     "added_by": "cse_014eaiSbtYxkZM2Yk27HK2j2"
+    },
+    {
+     "id": "F93",
+     "priority": 3,
+     "lever": "teacher: medicare.gov caregiver trainin…",
+     "question": "LEARN. TEACHER (field not yet read: Medicare's own coverage page for caregiver training, medicare.gov/coverage): find by search and read the Medicare.gov coverage page for caregiver training services. Apply it to the family-caregiver guides that are live (va-caregiver-support-program, illinois-hire-family-member-caregiver, evanston-who-to-call): is there one place where a family caring at home should be told Part B may pay for training, with its condition and cost?",
+     "evidence": "F87 (2 Dec 2026) found the benefit in Medicare & You 2027 p.37 and no live guide naming it; ACQ-423 covers only does-medicare-pay-for-senior-care. Search Console 25 Nov: VA caregiver queries (va caregiver program 6, va comprehensive assistance for family caregivers 6) reach va-caregiver-support-program (84 impressions).",
+     "output": "The note in ops/strategy/; one sourced line queued for a live-page slot, or 'nothing to apply' with why.",
+     "why": "LEARN.md step 5 (TEACHER after a COMPANY); the family caregiver is the reader of the site's caregiver pages.",
+     "status": "open",
+     "added_utc": "2026-12-02T07:14Z",
      "added_by": "cse_014eaiSbtYxkZM2Yk27HK2j2"
     }
    ],
