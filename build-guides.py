@@ -10951,7 +10951,11 @@ GUIDES = [
                 "and do the services in it match the services in the quote?</li>"
                 "<li><strong>The bill.</strong> Will each statement be itemised, so "
                 "you can match every charge to a line of the contract?</li>"
-                "</ul>",
+                "</ul>"
+                "<p>If you are considering more than one community, ask each one the "
+                "same questions and put the written answers side by side. A line "
+                "missing from one quote is easier to see next to a quote that has "
+                "it, and it gives you a specific question to ask before you sign.</p>",
                 "<p>For what these charges typically look like, and why a statewide "
                 "median cannot price any one community, see "
                 '<a href="/guides/assisted-living-cost-illinois/">How much does '
