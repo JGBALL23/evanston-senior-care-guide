@@ -330,6 +330,42 @@
    "not_before": "28 days after the guide went live (1 Dec 2026)",
    "score": 8.0,
    "found_utc": "2026-12-02T05:35Z"
+  },
+  {
+   "id": "ACQ-416",
+   "task": "Verify the addition to check-illinois-inspection-records (commit 31e37e5 on claude/inspection-star-ratings: Care Compare star ratings and CMS's caution)",
+   "workstream": "search",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:check-illinois-inspection-records:31e37e5",
+   "priority": 1,
+   "evidence": "branch claude/inspection-star-ratings 31e37e5 from main 4983546 (frontier F68)",
+   "expected_tour_acquisition_value": "quality gate before a live-page change",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added in ops/reviews/live/check-illinois-inspection-records.md",
+   "status": "ready",
+   "found_utc": "2026-12-02T06:25Z"
+  },
+  {
+   "id": "ACQ-417",
+   "task": "Open the review pull request for branch claude/inspection-star-ratings (31e37e5: Care Compare star ratings and CMS's caution to visit, on check-illinois-inspection-records) in the 3 Dec live-page slot, once ACQ-416's reader check says Corrections verified",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "improve:inspection-star-ratings",
+   "priority": 2,
+   "evidence": "ops/strategy/F68-care-compare-stars.md (CMS Five-Star page read 2 Dec 2026); branch built and all suites passed 2 Dec from main 4983546; 2 Dec live-page slots used (#145, #146, #147)",
+   "expected_tour_acquisition_value": "families who check star ratings are told by CMS itself to visit; the guide sits on the path before a tour",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "branch merged with current main without a source conflict, build and every suite pass, review PR opened against main with the evidence and the reader check in its body, number in the lane's open_prs",
+   "status": "waiting_on_data",
+   "not_before_utc": "2026-12-03T06:00Z",
+   "note": "Held to the 3 Dec Chicago live-page slot; needs ACQ-416 verified first.",
+   "score": 8.0,
+   "found_utc": "2026-12-02T06:25Z"
   }
  ],
  "completed": [
@@ -12285,7 +12321,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
-   "utc": "2026-12-02T06:22Z",
+   "utc": "2026-12-02T06:25Z",
    "since_utc": "2026-12-02T05:41Z",
    "productive_min": 20,
    "deliverables": [
@@ -12295,7 +12331,11 @@
     "review_packet:ops/reviews/assisted-living-money-runs-out-illinois.md",
     "correction:drafts 6babc78",
     "verification:ops/reviews/assisted-living-money-runs-out-illinois.md"
-   ]
+   ],
+   "current": {
+    "what": "ACQ-416",
+    "since_utc": "2026-12-02T06:25Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-02T03:28Z"
@@ -17714,6 +17754,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-02T06:25Z",
+     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "key": "frontier-f68",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "2 Dec 2026: Medicare.gov star-rating pages render empty here; CMS Five-Star Quality Rating System page (cms.gov) and Medicare guide 02174 (rev. Oct 2019) read. check-illinois-inspection-records never mentions the stars. Built branch claude/inspection-star-ratings 31e37e5: one paragraph (what the stars rate, CMS cautio…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-02T06:21Z",
      "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
      "key": "frontier-f67",
@@ -19306,17 +19357,6 @@
      "added": 0,
      "result": "Read 27 Nov 2026: IDPH Assisted Living/Shared Housing page and its Public Data Assets 'Tracking' page (directory is an interactive application; no current file); data.illinois.gov assisted-living listing (last updated 24 Jun 2019, stale, not citable as current). Where to read inspection results: already plain on live …",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-11-27T20:14Z",
-     "run": "cse_014eaiSeGWreJzfEyfVMTtWN",
-     "key": "frontier-f20",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 4,
-     "added": 0,
-     "result": "Read 27 Nov 2026: northwestern.edu/hr/benefits/work-life (Caregiving Resources with a 'Senior & Adult Care' page; university excluded since E-1118-03, emailed 18 Nov, no reply); endeavorhealth.org careers benefits (404; staff caregiver support is vendor/EAP per D9); district65.net (school-family caregiver councils onl…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -21384,9 +21424,14 @@
      "evidence": "No note has read Care Compare's own explanation; the inspection-records guide is on the path before tours; medicare.gov is an allowed host.",
      "output": "The note in ops/strategy/; one sourced line as a review branch, or 'nothing to apply' with why.",
      "why": "LEARN.md step 5: keep six L questions open, alternating TEACHER and COMPANY.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-02T06:22Z",
-     "added_by": "cse_014eaiSbPiNUsSWJ2DuuJSq4"
+     "added_by": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "verdict": "act",
+     "explored_utc": "2026-12-02T06:25Z",
+     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "added": 1,
+     "result": "2 Dec 2026: Medicare.gov star-rating pages render empty here; CMS Five-Star Quality Rating System page (cms.gov) and Medicare guide 02174 (rev. Oct 2019) read. check-illinois-inspection-records never mentions the stars. Built branch claude/inspection-star-ratings 31e37e5: one paragraph (what the stars rate, CMS caution, 'including a visit to the nursing home'); 3/3 quotations FOUND, all suites pass; reader check ACQ-416 started; PR task ACQ-417 for the 3 Dec slot. Note ops/strategy/F68-care-compare-stars.md."
     },
     {
      "id": "F69",
