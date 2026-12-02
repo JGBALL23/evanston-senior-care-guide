@@ -12069,7 +12069,7 @@
    "holder": "cse_014eaiScFBSNN9PzNQxe9rrt",
    "utc": "2026-12-02T05:06Z",
    "since_utc": "2026-12-02T04:42Z",
-   "productive_min": 14,
+   "productive_min": 15,
    "deliverables": [
     "publish_pr:#143"
    ]
@@ -17450,6 +17450,17 @@
     {
      "utc": "2026-12-02T05:06Z",
      "run": "cse_014eaiScFBSNN9PzNQxe9rrt",
+     "key": "frontier-f41",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 2 Dec 2026: Northfield Township home and service menu (web fetch; curl gets Cloudflare check): Dial-A-Ride, financial and property-tax help, Human Services Funding, no senior resource list and no route for outside listings; web search for Niles and Northfield Township senior services (only the Niles Township Inte…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-02T05:06Z",
+     "run": "cse_014eaiScFBSNN9PzNQxe9rrt",
      "key": "frontier-f42",
      "avenue": "frontier",
      "lane": null,
@@ -19030,16 +19041,6 @@
      "candidates": 3,
      "added": 0,
      "result": "Make Search Console read 25 Nov 20:35Z, 40 queries: 33 Medicare/assisted-living/nursing-home cost queries land on does-medicare-pay-for-senior-care (audited and corrected 26 Nov, in #89); 'what is a uai screening' (6 impr, pos 10.5) is another state's form (rejected earlier, no new evidence); 'home delivered meals pro…"
-    },
-    {
-     "utc": "2026-11-26T01:25Z",
-     "run": "cse_014eaiSdDK6VjczHrPrWrgM1",
-     "key": "quality-audit-live-elder-abuse-va-nursing",
-     "avenue": "quality",
-     "lane": null,
-     "candidates": 2,
-     "added": 2,
-     "result": "Search Console pages read 25 Nov 20:35Z against ops/reviews/live: the two most-seen live guides without a packet are illinois-elder-abuse-reporting (24 impr, pos 41.1) and va-nursing-home-and-respite-care (20, pos 45.0); both queued as audits (live accuracy audits found 1-3 corrections in each of the last six guides)."
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -20637,9 +20638,14 @@
      "evidence": "Outreach so far went to village senior services and libraries (growth.json, 13 sends 17-25 Nov); no note has read township pages, which publish their own resource lists.",
      "output": "The note in ops/strategy/; a prepared handoff in ops/proposals/ only where a page shows a published route for outside resources, otherwise watch or drop with why.",
      "why": "LEARN.md step 5: six L questions open; note S11 makes reach the bottleneck.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-02T05:01Z",
-     "added_by": "cse_014eaiScFBSNN9PzNQxe9rrt"
+     "added_by": "cse_014eaiScFBSNN9PzNQxe9rrt",
+     "verdict": "drop",
+     "explored_utc": "2026-12-02T05:06Z",
+     "run": "cse_014eaiScFBSNN9PzNQxe9rrt",
+     "added": 0,
+     "result": "Read 2 Dec 2026: Northfield Township home and service menu (web fetch; curl gets Cloudflare check): Dial-A-Ride, financial and property-tax help, Human Services Funding, no senior resource list and no route for outside listings; web search for Niles and Northfield Township senior services (only the Niles Township Interagency Network, a provider membership group); Niles Township sites did not connect from here; no Evanston Township site found. NSSC already emailed 18 Nov, no re-contact. Drop; reopens if a township publishes a resource list taking outside listings. Note ops/strategy/F41-townshi…"
     },
     {
      "id": "F42",
