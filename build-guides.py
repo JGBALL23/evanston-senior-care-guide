@@ -554,6 +554,8 @@ SRC = {
                                 'shoppers-guide-ltc-insur.pdf'),
     "ship_ltc": ('Illinois Department on Aging — SHIP, Long-Term Care Insurance',
                  'https://ilaging.illinois.gov/ship/long-term-care-insurance.html'),
+    "hfs_slp_complaint": ('Illinois HFS — Supportive Living Program (SLP) Complaint Process',
+                          'https://hfs.illinois.gov/medicalprograms/slf/complaintprocess.html'),
     "hfs_slp": ('Illinois HFS — Supportive Living Program',
                 'https://hfs.illinois.gov/medicalprograms/slf.html'),
     "idph_alz_plan": ('Illinois Department of Public Health \u2014 State of Illinois Alzheimer\u2019s Disease Plan 2026\u20132029',
@@ -11730,6 +11732,182 @@ GUIDES = [
             ])
         ]
     },
+    {
+        "slug": "assisted-living-money-runs-out-illinois",
+        "bridge": ("Knowing what happens when the money runs out is a different "
+                   "question from knowing which level of care your parent needs "
+                   "now."),
+        "reviewed": "2026-12-02",
+        "title": "When a Parent's Money Runs Out in Illinois Assisted Living",
+        "h1": "What happens when your parent&rsquo;s money runs out in an Illinois assisted living?",
+        "desc": ("Medicare does not pay for assisted living. What Illinois offers "
+                 "instead: the Supportive Living Program, nursing home Medicaid, "
+                 "notice rules and what to ask."),
+        "intent": "running out of money to pay for assisted living in Illinois",
+        "answer": ("<strong>Medicare will not take over the bill.</strong> Medicare.gov "
+                   "says: &ldquo;You pay all costs for non-covered services, including "
+                   "most long-term care&rdquo;, and lists an assisted living facility "
+                   "among the places that care is given. In Illinois, the Medicaid route "
+                   "that looks most like assisted living is the "
+                   "<strong>Supportive Living Program</strong>, which the state&rsquo;s "
+                   "Medicaid agency describes as &ldquo;an alternative to nursing home "
+                   "care for low-income older persons and persons with physical "
+                   "disabilities under Medicaid&rdquo;. It is provided by Supportive "
+                   "Living settings that HFS certifies, so the question to ask before your "
+                   "parent moves anywhere is whether that building is one. Where care "
+                   "needs are higher, Illinois Medicaid can pay for a nursing home. An "
+                   "assisted living or shared housing establishment that wants a resident "
+                   "to leave has to follow a written-notice and appeal process overseen by "
+                   "the Illinois Department of Public Health; certified Supportive Living "
+                   "settings are exempt from the law behind that process."),
+        "sources": srcs("medicare_ltc_cov", "hfs_slp", "hfs_slf", "hfs_ltc_clients",
+                        "idoa_state_federal_book", "idph_al_itr_form", "hfs_slp_complaint",
+                        "idoa_ombudsman"),
+        "body": [
+            ("Medicare and most health insurance will not step in", [
+                "<p>Families often hope that when savings run low, Medicare will "
+                "start to pay. It will not. Medicare.gov&rsquo;s long-term care page "
+                "says: &ldquo;Medicare doesn&rsquo;t pay for long-term care&rdquo;. "
+                "It explains that most long-term care helps with everyday personal "
+                "tasks such as dressing and bathing, and that &ldquo;Medicare and "
+                "most health insurance, including Medicare Supplement Insurance "
+                "(Medigap), don&rsquo;t pay for long-term care services, including "
+                "care in a nursing home or in the community.&rdquo; The same page "
+                "says: &ldquo;You can get non-medical long-term care services at "
+                "home, in the community, in an assisted living facility, or in a "
+                "nursing home.&rdquo;</p>",
+                "<p>Medicare.gov points to the other route: although people are not "
+                "eligible for long-term care under Medicare, they may be eligible "
+                "for it through Medicaid if they meet their state&rsquo;s "
+                "eligibility requirements, or they can buy private long-term care "
+                "insurance. In Illinois, Medicaid reaches assisted-living-style care "
+                "through one programme in particular.</p>",
+                "<p>Short stays are a different matter. The same page says: "
+                "&ldquo;Long-term care is different from skilled nursing facility "
+                "care.&rdquo; What Medicare can pay for a skilled nursing stay, for "
+                "example after a hospital stay, is in "
+                '<a href="/guides/does-medicare-pay-for-senior-care/">Does Medicare '
+                "pay for assisted living or nursing home care?</a></p>",
+            ]),
+            ("Illinois&rsquo; Supportive Living Program", [
+                "<p>The Illinois Department of Healthcare and Family Services (HFS) "
+                "runs the Supportive Living Program. Its page says: &ldquo;Illinois "
+                "developed the Supportive Living Program (SLP) as an alternative to "
+                "nursing home care for low-income older persons and persons with "
+                "physical disabilities under Medicaid.&rdquo; HFS has a waiver to pay "
+                "for services Medicaid does not routinely cover, which it lists as "
+                "&ldquo;personal care, homemaking, laundry, medication assistance, "
+                "social and health activities, recreation, and 24-hour staff to meet "
+                "residents' scheduled and unscheduled needs.&rdquo; It adds: "
+                "&ldquo;The resident is responsible for paying the cost of room and "
+                "board at the facility.&rdquo;</p>",
+                "<p>It is not open to everyone who runs short of money. HFS&rsquo;s "
+                "resident fact sheet describes it as serving &ldquo;older persons (65 +) "
+                "or persons with physical disabilities (ages 22-64)&rdquo;, and says "
+                "the aim is to serve &ldquo;persons who would otherwise need nursing "
+                "facility care.&rdquo;</p>",
+                "<p>Supportive Living is provided by settings that HFS certifies, and "
+                "HFS lists the Assisted Living and Shared Housing Act among the laws "
+                "certified providers are exempt from. HFS&rsquo;s fact sheet says "
+                "&ldquo;Certified providers can charge a different rate for private "
+                "pay residents and must accept the Department's rate for "
+                "services rendered on behalf of Medicaid-eligible persons.&rdquo; So "
+                "a certified Supportive Living setting can have residents who pay "
+                "privately and residents covered by Medicaid.</p>",
+                "<p>Supportive Living is not free. The fact sheet says &ldquo;All SLP "
+                "residents will have a monthly room and board charge&rdquo; and that "
+                "&ldquo;Each Medicaid-eligible resident must have income equal to or "
+                "greater than the current SSI and must contribute all but $120 (PNA) "
+                "each month to the provider for lodging and meals.&rdquo; Savings count "
+                "too: &ldquo;Additionally, all excess resources will be counted "
+                "towards the cost of care.&rdquo; How the "
+                "rest of a resident&rsquo;s share is worked out, with HFS&rsquo;s "
+                "own example, is in "
+                '<a href="/guides/illinois-supportive-living-program/">the '
+                "Supportive Living Program, explained</a>. For more information, the "
+                "Department on Aging&rsquo;s booklet gives the HFS number as "
+                "<strong>1-800-226-0768</strong> (TTY 1-866-214-8325), and the fact "
+                "sheet gives HFS&rsquo;s Bureau of Long-Term Care as "
+                "<strong>217-782-0545 or 844-528-8444</strong> (toll free).</p>",
+            ]),
+            ("When care needs are higher: a nursing home under Medicaid", [
+                "<p>For a parent who needs more care than a Supportive Living "
+                "setting provides, HFS&rsquo;s long-term care page says: "
+                "&ldquo;Payment for long-term nursing home services may be "
+                "available from the state of Illinois.&rdquo; To have the state pay, "
+                "it says you must apply for medical benefits through the Department "
+                "of Human Services and obtain a needs screening through the "
+                "Department on Aging or the Department of Human Services. How "
+                "eligibility, income and spend-down work is in "
+                '<a href="/guides/illinois-medicaid-long-term-care/">how Illinois '
+                "Medicaid pays for long-term care</a>, and the rules on gifts and "
+                "transfers in "
+                '<a href="/guides/illinois-medicaid-look-back-period/">the Illinois '
+                "Medicaid look-back period</a>.</p>",
+            ]),
+            ("If the community asks your parent to leave", [
+                "<p>Ending a resident&rsquo;s stay in an Illinois assisted living or "
+                "shared housing establishment is a formal process. "
+                "The Illinois Department of Public Health&rsquo;s Assisted Living and "
+                "Shared Housing Involuntary Termination of Residency form says: "
+                "&ldquo;A 30-day prior written notice must be provided to the "
+                "resident, resident&rsquo;s representative, or both, and to the "
+                "long-term care ombudsman.&rdquo; The form gives the resident two "
+                "ways to appeal, one of them by calling IDPH&rsquo;s Division of "
+                "Assisted Living at <strong>217-782-2448</strong>, and its Hearing "
+                "Request form says: &ldquo;Please submit completed forms within 10 "
+                "DAYS after receiving the Involuntary Termination of Residency form "
+                "from the facility.&rdquo; For a resident who appeals, the form says: "
+                "&ldquo;The resident has the right to continue to reside in the "
+                "establishment until a decision is rendered.&rdquo;</p>",
+                "<p>This IDPH process does not cover a certified Supportive Living "
+                "setting, which HFS says is exempt from the Assisted Living and Shared "
+                "Housing Act. The HFS pages read for this guide do not say what notice "
+                "a Supportive Living setting must give before a resident leaves. "
+                "HFS&rsquo;s Supportive Living complaint page says a complaint is about "
+                "any service matter &ldquo;other than a denied, reduced, or terminated "
+                "service (these actions should be reported as an appeal through our "
+                "existing appeal process).&rdquo; Its Supportive Living complaint "
+                "hotline is <strong>1-844-528-8444</strong>.</p>",
+                "<p>The reasons a move-out is allowed, unpaid charges included, the "
+                "appeal and its deadline are set out in "
+                '<a href="/guides/illinois-assisted-living-involuntary-move-out/">Can '
+                "an Illinois assisted living make your parent move out?</a></p>",
+            ]),
+            ("Questions to ask before your parent moves in", [
+                "<p>The time to plan for this is before the contract is signed, "
+                "while there is still a choice. Ask each community, and ask for the "
+                "answers in writing:</p>"
+                '<ul class="res__list">'
+                "<li>Is this building certified for the Supportive Living Program? "
+                "If not, what happens to a resident whose savings run out?</li>"
+                "<li>If it is certified, does a resident who starts out paying "
+                "privately and later qualifies for Medicaid stay in the same "
+                "apartment?</li>"
+                "<li>How much notice do you give before a rate or care-level charge "
+                "goes up?</li>"
+                "</ul>",
+                "<p>For the full list of what a quote and contract should state, see "
+                '<a href="/guides/assisted-living-quote-checklist-illinois/">Is this '
+                "assisted living quote complete?</a></p>",
+                "<p>Free, independent help is available before a decision as well as "
+                "after one. The Department on Aging&rsquo;s Long-Term Care Ombudsman "
+                "Program lists among the people it serves &ldquo;Individuals and "
+                "families who are considering long-term care facility placement as a "
+                "long-term care option&rdquo;. Reach it through the "
+                "<strong>Senior HelpLine at 1-800-252-8966</strong> (711 TRS).</p>",
+            ]),
+            ("What this guide could not verify", [
+                "<p>The HFS pages read for this guide do not say how long a parent "
+                "might wait for a place in a Supportive Living setting, or whether "
+                "a given setting has a Medicaid place free; ask the setting and "
+                "HFS. The Illinois Assisted Living and Shared Housing Act and its "
+                "rules (Part 295 of the Illinois Administrative Code) could not be "
+                "read for this guide, so it does not restate them; the guide linked "
+                "above on move-outs does.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -11983,7 +12161,7 @@ RELATED = {
     "illinois-supportive-living-program": [
         "illinois-pace-program",
         "pay-for-memory-care-illinois",
-        "illinois-medicaid-look-back-period"],
+        "assisted-living-money-runs-out-illinois"],
     "check-illinois-inspection-records": [
         "illinois-care-facility-complaint",
         "illinois-assisted-living-involuntary-move-out",
@@ -12198,7 +12376,7 @@ RELATED = {
         "long-term-care-insurance-assisted-living-illinois",
         "senior-care-cost-calculator"],
     "assisted-living-quote-checklist-illinois": [
-        "assisted-living-cost-illinois",
+        "assisted-living-money-runs-out-illinois",
         "illinois-assisted-living-involuntary-move-out",
         "illinois-assisted-living-rate-increase"],
     "pay-for-memory-care-illinois": [
@@ -12217,6 +12395,10 @@ RELATED = {
         "assisted-living-quote-checklist-illinois",
         "assisted-living-cost-illinois",
         "illinois-care-facility-complaint"],
+    "assisted-living-money-runs-out-illinois": [
+        "illinois-supportive-living-program",
+        "illinois-assisted-living-involuntary-move-out",
+        "illinois-medicaid-look-back-period"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -12865,6 +13047,11 @@ CARDS = {
         "How Illinois care levels are set, the 30 days&rsquo; written notice "
         "before a fee changes, the exception for changed care needs, and what "
         "to ask."),
+    "assisted-living-money-runs-out-illinois": (
+        "Costs",
+        "What happens when the money for assisted living runs out?",
+        "Medicare will not pay; Illinois' Supportive Living Program, nursing "
+        "home Medicaid, the 30-day notice rule and what to ask before signing."),
 }
 
 
