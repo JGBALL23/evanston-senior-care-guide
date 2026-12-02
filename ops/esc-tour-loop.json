@@ -499,6 +499,21 @@
    "note": "After the 2 Dec package; live-page slots for 2 Dec used.",
    "score": 8.0,
    "found_utc": "2026-12-02T07:15Z"
+  },
+  {
+   "id": "ACQ-431",
+   "task": "Review couple-different-care-needs-assisted-living-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:couple-different-care-needs-assisted-living-illinois",
+   "priority": 1,
+   "evidence": "build commit 47b12cf on claude/couple-different-care-needs-illinois (PR #150)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/couple-different-care-needs-assisted-living-illinois.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-02T17:23Z"
   }
  ],
  "completed": [
@@ -12628,12 +12643,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdtAwUEtdmRfmjCJAv",
-   "utc": "2026-12-02T17:14Z",
+   "utc": "2026-12-02T17:26Z",
    "since_utc": "2026-12-02T17:12Z",
    "productive_min": 1,
    "deliverables": [
     "verification:2b35400"
-   ]
+   ],
+   "current": {
+    "what": "ACQ-431",
+    "since_utc": "2026-12-02T17:24Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-02T17:13Z"
@@ -17468,8 +17487,10 @@
     "outcome": "assets that, once Joseph publishes them, earn search visitors and tour-path clicks",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [],
-    "owner_open": 1,
+    "open_prs": [
+     150
+    ],
+    "owner_open": 2,
     "cooldown_until_utc": "2026-12-02T18:42Z",
     "last_planned_utc": "2026-12-02T06:42Z",
     "last_plan_result": "2 Dec 06:5xZ: no new evidence since the 05:44Z pass (autocomplete for 12 stems, built assisted-living-money-runs-out-illinois). Search Console read still 25 Nov 20:35Z (no ||gsc|| in launch); every query >=3 impressions maps to a live page. DEMAND Open holds only the couple topic (ACQ-377, waits un…",
