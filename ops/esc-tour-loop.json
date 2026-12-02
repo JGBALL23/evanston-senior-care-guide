@@ -11119,10 +11119,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-02T00:07Z",
-  "event": "Make controller: completion of cse_014eaiSdKB5Hd5Xjvw8HaKRZ",
-  "picked": "ACQ-402 waiting_on_data until 2026-12-02T16:00Z",
-  "why": "Worked: ACQ-402 held to its 16:00Z start (it was restarting sessions); L18 answered (drop, note written), F34/F35 added. stopped: no-worthwhile-work; resume: 02:35Z reserve room"
+  "utc": "2026-12-02T00:55Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "picked": "ACQ-403 done",
+  "why": "Worked: #133 and #138 brought up to main and passing every suite; share cards PR #140 (3 new, 7 live cards fixed); F34, F35 watch; stopped: usage-reserve; resume: reserve room at 02:38Z, package cut 05:00Z"
  },
  "last_verified_action": "ACQ-403 done 2026-12-02T00:49Z: (1) #133 and #138: main 4983546 merged into each branch (no force). #133 build-guides.py: one-line URL change next to main's added SRC entries, both kept; #138…",
  "last_stop": {
@@ -11204,7 +11204,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "Next: usage reserve room 02:29Z, monitor 03:43Z, daily package window 05:00Z (package #129 evening cut holds 9 PRs; #133 and #138 need a refresh on top of it once it merges). ACQ-402 (ilga.gov repository check) carries not_before 16:00Z from the supervisor.",
+ "next_discovery": "Next: the daily package cut at 05:00Z takes #133 and #138 (both brought up to main on 2 Dec, every suite passing) and #140 (share cards); discovery resumes when the usage reserve has room (02:38Z) with F36 (elder law pages), F37 (W3C older users), F38 (pharmacies). Waiting on Joseph: ACQ-396 (may guides cite alz.org for the Helpline). For the supervisor: closing #10 and #90 (ACQ-403 part 3) is outside the worker limits; check-guides.js section-id assertion blocks the F35 jump line.",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -11951,18 +11951,70 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeWykTqPsLkD6sXCTZ",
-   "utc": "2026-12-02T00:55Z",
-   "since_utc": "2026-12-02T00:42Z",
-   "productive_min": 13,
-   "deliverables": [
-    "pr:#140; #133 49e18e2; #138 0fb9225"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-01T15:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeWykTqPsLkD6sXCTZ",
+    "start_utc": "2026-12-02T00:42Z",
+    "end_utc": "2026-12-02T00:55Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: #133 and #138 brought up to main and passing every suite; share cards PR #140 (3 new, 7 live cards fixed); F34, F35 watch; stopped: usage-reserve; resume: reserve room at 02:38Z, package cut 05:00Z",
+    "done": 1,
+    "changed": 9,
+    "tasks": "ACQ-403 done",
+    "next": "no",
+    "wake_minutes": 138,
+    "next_due_utc": "2026-12-02T03:43Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 6.9,
+    "budget_used_hours_7d": 15.0,
+    "productive_min": 13,
+    "deliverables": [
+     "pr:#140; #133 49e18e2; #138 0fb9225"
+    ],
+    "stop_reason": "usage-reserve",
+    "considered": "ACQ-403 done (part 3, closing #10/#90, skipped: commenting and closing leftovers are outside worker limits); package cut not done: outside the 05:00-10:30Z window; frontier F34 watch, F35 watch (jump line built, blocked by check-guides.js section-id assertion); F36-F38 added to keep six L questions; INSPECT rota: no row past interval, share-card inspection logged; monitor not due until 03:43Z; GSC read of 25 Nov already recorded; plan and sweeps not due; frontier and fallback have no reserve room until 02:38Z after the supervisor set the reserve back to 8 h",
+    "resume_when": "usage reserve room at 02:38Z for discovery (F36 next); monitor at 03:43Z; daily package cut at 05:00Z with #133, #138, #140",
+    "sweep_due_left": [],
+    "sessions_24h": 36,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 2,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f35",
+      "frontier-f34"
+     ],
+     "open_left": 6
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": false
+   },
    {
     "run": "cse_014eaiSdQR5jcAJQ6aNEMQU2",
     "start_utc": "2026-12-02T00:04Z",
@@ -16530,89 +16582,19 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeLrZ8RcaF3AZEJ9dZ",
-    "start_utc": "2026-11-28T18:45Z",
-    "end_utc": "2026-11-28T18:49Z",
-    "launch": "completion of cse_014eaiScbwrV3He7oNLsZu4e",
-    "outcome": "Worked: backlog discovery, 4 avenues (search, quality, needs, channels), 0 new tasks; stopped: no-worthwhile-work; resume: 19:28Z planner and asset-gaps sweep",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none ready",
-    "next": "no",
-    "wake_minutes": 30,
-    "next_due_utc": "2026-11-28T19:28Z",
-    "plan_due": false,
-    "saturated": [
-     "demand"
-    ],
-    "budget_used_hours_24h": 3.1,
-    "budget_used_hours_7d": 9.6,
-    "productive_min": 4,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready queue empty; package cut done today (next 29 Nov 05:00Z); frontier none open; projects none due (PJ07 29 Nov 06:00Z); plan not due (build cooling to 19:28Z, publish to 29 Nov 06:18Z, search to 29 Nov 06:47Z, demand saturated); sweep none due (asset-gaps 19:28Z; demand-questions and draft-review wait on Joseph); fallback: search:benefit-access-program-results +0 (live guide matches ilaging source; no query evidence), quality:medicaid-ltc-personal-needs-allowance-figure +0 ($60 PNA already in #91/#95), needs:dementia-wandering-illinois +0 (no allowed-host source, no dated family question), channels:chicago-border-ward-senior-resource-pages +0 (already dropped in ACQ-031); ACQ-118 still …",
-    "resume_when": "2026-11-28T19:28Z planner cooldown ends and sweep asset-gaps is due; or Joseph merges package #91",
-    "sweep_due_left": [],
-    "sessions_24h": 19,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 4,
-     "avenue_classes": [
-      "channels",
-      "needs",
-      "quality",
-      "search"
-     ],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-11-28T18:49Z",
-      "run": "cse_014eaiSeLrZ8RcaF3AZEJ9dZ",
-      "explorations": 4,
-      "avenue_classes": [
-       "channels",
-       "needs",
-       "quality",
-       "search"
-      ],
-      "tasks_added": 0,
-      "skipped": null,
-      "rest_hours": 12
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-02T00:07Z",
+   "written_utc": "2026-12-02T00:55Z",
    "eligible_now": 0,
    "next_due": [
     {
-     "utc": "2026-12-02T02:38Z",
-     "what": "usage reserve has room for discovery again"
-    },
-    {
      "utc": "2026-12-02T03:43Z",
      "what": "monitor"
+    },
+    {
+     "utc": "2026-12-02T04:06Z",
+     "what": "usage reserve has room for discovery again"
     },
     {
      "utc": "2026-12-02T05:00Z",
