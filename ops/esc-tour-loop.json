@@ -12037,9 +12037,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScFBSNN9PzNQxe9rrt",
-   "utc": "2026-12-02T04:43Z",
+   "utc": "2026-12-02T04:54Z",
    "since_utc": "2026-12-02T04:42Z",
-   "productive_min": 1
+   "productive_min": 6
   },
   "monitor": {
    "last_utc": "2026-12-02T03:28Z"
@@ -16890,9 +16890,10 @@
     "open_prs": [
      127,
      133,
-     138
+     138,
+     142
     ],
-    "owner_open": 5,
+    "owner_open": 6,
     "cooldown_until_utc": "2026-12-02T10:04Z",
     "last_planned_utc": "2026-11-29T10:04Z",
     "last_plan_result": "Checked 29 Nov 2026 on a clone of main f6ef68e (package #102, merged 09:44 UTC): node test.js 768/768 passed; node check-guides.js 3797 passed, 0 failed; check-mobile-nav.py reports the portable suites only. Live sitemap: 49 URLs, every one HTTP 200. check-citations.sh: 173 citations, 15 'dead', al…"
@@ -17424,6 +17425,17 @@
    "exhausted_until_utc": "",
    "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-02T04:54Z",
+     "run": "cse_014eaiScFBSNN9PzNQxe9rrt",
+     "key": "frontier-f37",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 2 Dec 2026: W3C WAI older-users, developing-websites (WCAG 2.0 mapping), literature-review overview, WAI-AGE archive. Measured live on iPhone 13 (Playwright): top guide does-medicare-pay-for-senior-care, va-caregiver-support-program, assisted-living-evanston. Body 18px, no small targets, no motion; section labels…",
+     "verdict": "act"
+    },
     {
      "utc": "2026-12-02T04:43Z",
      "run": "cse_014eaiScFBSNN9PzNQxe9rrt",
@@ -19002,16 +19014,6 @@
      "candidates": 1,
      "added": 0,
      "result": "2026-11-25: web results for 'how to file a complaint against a nursing home or assisted living in Illinois' (IDPH forms, IDoA ombudsman reporting page, legal aid, a law firm) name a separate HFS complaint line for supportive living facilities that the live complaint guide lacked. Verified on HFS's SLP resident fact sh…"
-    },
-    {
-     "utc": "2026-11-25T06:44Z",
-     "run": "cse_014eaiSeZV5K4aUnZndensii",
-     "key": "needs-moving-parent-from-another-state",
-     "avenue": "needs",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "2026-11-25: 4 dated public family questions on a national caregiver Q&A forum (2018-02, 2017-02, 2016-08, 2015-04: moving a parent on Medicaid to Illinois, to a Chicago-area nursing home). No guide covers it. Allowed-host sources read: Medicare.gov Special Enrollment Periods (moving: 2 full months, plan dropped to Ori…"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -20536,9 +20538,14 @@
      "evidence": "Many readers who reach the guides are spouses and older relatives as well as adult children (the Search Console read of 25 Nov 2026 lists queries such as 'does medicare pay for nursing home care for the elderly' and 'medicare senior living'); L19 and F28 covered plain language, L13 the first phone screen; no note has read W3C's guidance for older users.",
      "output": "The note in ops/strategy/; a measured fault fixed as a small review pull request against main (BUILD WHAT YOU FIND), or watch naming the rule that stops the fix.",
      "why": "LEARN.md step 5: six L questions open, alternating TEACHER and COMPANY (F36 is a company question), one in three from a field not touched.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-02T00:55Z",
-     "added_by": "cse_014eaiSeWykTqPsLkD6sXCTZ"
+     "added_by": "cse_014eaiSeWykTqPsLkD6sXCTZ",
+     "verdict": "act",
+     "explored_utc": "2026-12-02T04:54Z",
+     "run": "cse_014eaiScFBSNN9PzNQxe9rrt",
+     "added": 0,
+     "result": "Read 2 Dec 2026: W3C WAI older-users, developing-websites (WCAG 2.0 mapping), literature-review overview, WAI-AGE archive. Measured live on iPhone 13 (Playwright): top guide does-medicare-pay-for-senior-care, va-caregiver-support-program, assisted-living-evanston. Body 18px, no small targets, no motion; section labels and review lines --ink-faint #6d8098 at 3.88:1 (WCAG 1.4.3 needs 4.5:1), 9-17 runs per page. Fixed: review PR #142 (one token -> #586a80, same hue, >=4.65:1 on every site background; 0 failing runs after; every suite passes). Note ops/strategy/F37-older-readers.md."
     },
     {
      "id": "F38",
