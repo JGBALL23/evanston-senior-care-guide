@@ -12181,7 +12181,7 @@
    "holder": "cse_014eaiSf7sUzjxM5qn5CNqCg",
    "utc": "2026-12-02T05:36Z",
    "since_utc": "2026-12-02T05:16Z",
-   "productive_min": 13,
+   "productive_min": 14,
    "deliverables": [
     "verification:ops/reviews/live/illinois-assisted-living-involuntary-move-out.md",
     "verification:ops/reviews/live/illinois-assisted-living-involuntary-move-out.md",
@@ -17585,6 +17585,17 @@
     {
      "utc": "2026-12-02T05:36Z",
      "run": "cse_014eaiSf7sUzjxM5qn5CNqCg",
+     "key": "frontier-f53",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "Read 2 Dec 2026: Endeavor Health Medicare resources page (monthly Medicare 101 seminars and broker tables, registration via a benefits-broker site; links only Medicare.gov, SSA, SHIP); Northwestern Medicine classes and events page (class finder by hospital, North Shore = Lake Forest; no Medicare/LTC session shown; no …",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-02T05:36Z",
+     "run": "cse_014eaiSf7sUzjxM5qn5CNqCg",
      "key": "frontier-f52",
      "avenue": "frontier",
      "lane": null,
@@ -19174,17 +19185,6 @@
      "added": 0,
      "result": "Read 2026-11-27: ops/state.json (posts, venues, posting_cap, next_actions, actions), ops/growth.json ready (all shipped), cloud.json campaigns and scoreboard by_source, Netlify landed beacons by tag. Best yield Rogers Park (7, template A + sources), North Shore (5-6, template C); 0 tour-form views from any post. The c…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-11-27T07:02Z",
-     "run": "cse_014eaiSeY3WV1Qzjy2ZNkkuN",
-     "key": "frontier-f03",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 2026-11-27: main's app.js, assessment.js and paying-nav.js send each tour-path step as a GET of /t/<event>.txt?s=<tag> (18 events, incl. checklist-click, assessment-started, direct-inquiry-form-view, plan-visit-form-view, inquiry-submitted); Netlify observability get-topk urls_with_query with OR-ed URL filters re…",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -20997,9 +20997,14 @@
      "evidence": "L16 read hospital discharge pages; Medicare questions hold most of our Search Console impressions (25 Nov read); no note has read the hospitals' community education calendars.",
      "output": "The note in ops/strategy/; a prepared handoff in ops/proposals/ only where a published route exists, otherwise drop with why.",
      "why": "LEARN.md step 5: alternating TEACHER and COMPANY.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-02T05:15Z",
-     "added_by": "cse_014eaiScFBSNN9PzNQxe9rrt"
+     "added_by": "cse_014eaiScFBSNN9PzNQxe9rrt",
+     "verdict": "drop",
+     "explored_utc": "2026-12-02T05:36Z",
+     "run": "cse_014eaiSf7sUzjxM5qn5CNqCg",
+     "added": 0,
+     "result": "Read 2 Dec 2026: Endeavor Health Medicare resources page (monthly Medicare 101 seminars and broker tables, registration via a benefits-broker site; links only Medicare.gov, SSA, SHIP); Northwestern Medicine classes and events page (class finder by hospital, North Shore = Lake Forest; no Medicare/LTC session shown; no suggestion route). ACQ-024/L16 already closed hospital staff contact. No published route to list a guide. Drop; reopens with a published caregiver/LTC resource list or a free LTC family session in Evanston. Note ops/strategy/F53-hospital-community-education.md."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
