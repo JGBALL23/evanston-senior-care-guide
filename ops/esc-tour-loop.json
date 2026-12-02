@@ -372,6 +372,27 @@
    "note": "Held to a 3 Dec live-page slot (2 Dec used: #145, #146, #147).",
    "score": 4.0,
    "found_utc": "2026-12-02T06:27Z"
+  },
+  {
+   "id": "ACQ-419",
+   "task": "Add a short 'Choosing the agency' passage to the live guide medicare-home-health-care: quote Medicare booklet 10969 (07/2025) Section 2 ('you may choose an agency from the participating Medicare-certified home health agencies that serve your area'; 'You have a say in which agency you use') and point to its Home health agency checklist, with the booklet's own scope for plan members; review PR against main in a live-page slot, reader-checked",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "improve:home-health-choose-agency",
+   "priority": 2,
+   "evidence": "ops/strategy/F74-home-health-agency-choice.md: CMS Product No. 10969 (07/2025) read 2 Dec 2026; the live guide has no passage on choosing the agency",
+   "expected_tour_acquisition_value": "families at the home-health step get the official checklist from the guide they already trust, which keeps them on the site through the later assisted-living decision",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the passage, build and every suite pass, quotations FOUND, reader check verified, number in the lane's open_prs; reviewed date set per LIBRARY DATE",
+   "status": "waiting_on_data",
+   "not_before_utc": "2026-12-03T06:00Z",
+   "note": "Held to a 3 Dec live-page slot (2 Dec used: #145, #146, #147).",
+   "score": 4.0,
+   "found_utc": "2026-12-02T06:32Z"
   }
  ],
  "completed": [
@@ -12350,7 +12371,7 @@
    "holder": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
    "utc": "2026-12-02T06:32Z",
    "since_utc": "2026-12-02T05:41Z",
-   "productive_min": 29,
+   "productive_min": 30,
    "deliverables": [
     "pr:#145",
     "guide:drafts 7e81a53",
@@ -17778,6 +17799,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-02T06:32Z",
+     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "key": "frontier-f74",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "2 Dec 2026: Medicare booklet 10969 (07/2025) Section 2 read: choice of Medicare-certified agency, 'You have a say in which agency you use', and a printable agency checklist. Live guide medicare-home-health-care has nothing on choosing an agency. Queued ACQ-419 for a 3 Dec live-page slot. Note ops/strategy/F74-home-hea…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-02T06:31Z",
      "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
      "key": "channels-epl-older-adult-programs-calendar",
@@ -19372,16 +19404,6 @@
      "candidates": 1,
      "added": 1,
      "result": "Public questions read 28 Nov 2026 on a national caregiver Q&A forum: Feb 2018 (Texas nursing home to Chicago area, Illinois Medicaid), Oct 2024 (moving a parent on Medicaid between states), Jul 2017 (Illinois move and benefits). No live or drafts guide covers moving a parent into Illinois. Official sources found: HFS …"
-    },
-    {
-     "utc": "2026-11-28T08:15Z",
-     "run": "cse_014eaiSatXS1q27vkUDbsXyD",
-     "key": "search-rung2-elder-abuse-msp-results",
-     "avenue": "search",
-     "lane": null,
-     "candidates": 3,
-     "added": 0,
-     "result": "Web results read 28 Nov 2026 for 'elderly abuse hotline illinois' (ilaging APS and abuse-reporting pages, Illinois Legal Aid, AG senior advocacy, Chicago FSS lead) and 'illinois medicare savings program qmb slmb income limits' (IDoA 2026 MSP chart, HFS 3757/3352, Illinois Legal Aid, NCOA 2026 MSP chart). Gap 1: SLP co…"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -21551,9 +21573,14 @@
      "evidence": "Home health is a step before assisted living for many families; the guide exists; CMS consumer guidance not yet read for it.",
      "output": "The note in ops/strategy/; one sourced line as a review branch in a free live-page slot, or 'nothing to apply' with why.",
      "why": "LEARN.md step 5: keep six L questions open, alternating TEACHER and COMPANY.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-02T06:32Z",
-     "added_by": "cse_014eaiSbPiNUsSWJ2DuuJSq4"
+     "added_by": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "verdict": "act",
+     "explored_utc": "2026-12-02T06:32Z",
+     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "added": 1,
+     "result": "2 Dec 2026: Medicare booklet 10969 (07/2025) Section 2 read: choice of Medicare-certified agency, 'You have a say in which agency you use', and a printable agency checklist. Live guide medicare-home-health-care has nothing on choosing an agency. Queued ACQ-419 for a 3 Dec live-page slot. Note ops/strategy/F74-home-health-agency-choice.md."
     },
     {
      "id": "F75",
