@@ -11895,10 +11895,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-02T09:19Z",
-  "event": "Make controller: completion of cse_014eaiSc1YtBBBrZB8G2Zyhs",
-  "picked": "ACQ-429 done",
-  "why": "Worked: demand lane planned, 1 topic added to DEMAND.md Open on drafts (selling a parent's house to pay for care, e13ac4e); stopped: usage-reserve; resume: 10:12Z when the reserve has room for discovery"
+  "utc": "2026-12-02T17:40Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "picked": "ACQ-430 done, ACQ-377 done, ACQ-431 done, ACQ-432 done, ACQ-433 done (reopened A-4), ACQ-434 done, ACQ-435 done, ACQ-402 done",
+  "why": "Worked: package #143 confirmed merged and live; new couples guide built, reviewed and corrected (PR #150, verified); ilga citation check via ILGA repository (PR #151); F90 answered; PJ08 email text; stopped: no-worthwhile-work; resume: 20:12Z sweep / 20:35Z reserve"
  },
  "last_verified_action": "ACQ-435 done 2026-12-02T17:38Z: Second reader check (fresh agent) of 4a140ca: the A-4 sentence now matches 295.4010(e) in scope; quotecheck 19/20 plus the 4.04 quotation found by hand on the …",
  "last_stop": {
@@ -12748,28 +12748,79 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdtAwUEtdmRfmjCJAv",
-   "utc": "2026-12-02T17:40Z",
-   "since_utc": "2026-12-02T17:12Z",
-   "productive_min": 18,
-   "deliverables": [
-    "verification:2b35400",
-    "review_packet:ops/reviews/couple-different-care-needs-assisted-living-illinois.md",
-    "guide:PR #150 (47b12cf)",
-    "correction:d41cc81",
-    "verification:ops/reviews/couple-different-care-needs-assisted-living-illinois.md",
-    "correction:4a140ca",
-    "pr:151",
-    "verification:ops/reviews/couple-different-care-needs-assisted-living-illinois.md",
-    "project:PJ08 build",
-    "project:PJ01 measure",
-    "project:PJ04 measure"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-02T17:13Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdtAwUEtdmRfmjCJAv",
+    "start_utc": "2026-12-02T17:12Z",
+    "end_utc": "2026-12-02T17:40Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: package #143 confirmed merged and live; new couples guide built, reviewed and corrected (PR #150, verified); ilga citation check via ILGA repository (PR #151); F90 answered; PJ08 email text; stopped: no-worthwhile-work; resume: 20:12Z sweep / 20:35Z reserve",
+    "done": 9,
+    "changed": 16,
+    "tasks": "ACQ-430 done, ACQ-377 done, ACQ-431 done, ACQ-432 done, ACQ-433 done (reopened A-4), ACQ-434 done, ACQ-435 done, ACQ-402 done",
+    "next": "no",
+    "wake_minutes": 32,
+    "next_due_utc": "2026-12-02T18:42Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.3,
+    "budget_used_hours_7d": 15.5,
+    "productive_min": 18,
+    "deliverables": [
+     "verification:2b35400",
+     "review_packet:ops/reviews/couple-different-care-needs-assisted-living-illinois.md",
+     "guide:PR #150 (47b12cf)",
+     "correction:d41cc81",
+     "verification:ops/reviews/couple-different-care-needs-assisted-living-illinois.md",
+     "correction:4a140ca",
+     "pr:151",
+     "verification:ops/reviews/couple-different-care-needs-assisted-living-illinois.md",
+     "project:PJ08 build",
+     "project:PJ01 measure",
+     "project:PJ04 measure"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "monitor: done (site OK, 0 tour requests, 0 org replies, package #143 merged 09:49Z live 12:31Z); recheck ACQ-377/402: ready and worked; ACQ-396 waiting on Joseph (alz.org host); plan technical: crawl clean +0; sweeps publish-ready +0 (no drafts-only pages) and asset-gaps +0 (GSC queries all covered); frontier F90 drop; F91-F93 not due (usage reserve room for discovery returns 20:35Z); fallback not due (room false); projects PJ01/PJ04 waiting on a Make Search Console read after 28 Nov, PJ08 step done (Niles Township text); package window closed (next cut 3 Dec 05:00Z)",
+    "resume_when": "2026-12-02T20:12Z sweep draft-review; 20:35Z usage reserve room for frontier F91-F93; a new Make Search Console read; 3 Dec 05:00Z package cut",
+    "sweep_due_left": [],
+    "sessions_24h": 18,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 1,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f90"
+     ],
+     "open_left": 4
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 3,
+    "next_work": [],
+    "discovery_room": false
+   },
    {
     "run": "cse_014eaiSaeEiF4fh8Ew5M5mDn",
     "start_utc": "2026-12-02T09:16Z",
@@ -17404,87 +17455,35 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdP5Dz1VMn4Ho5oh9d",
-    "start_utc": "2026-11-29T16:48Z",
-    "end_utc": "2026-11-29T16:52Z",
-    "launch": "completion of cse_014eaiScmZ3tFCUaHmUKKC9k",
-    "outcome": "Worked: SC5 recheck reopened C1/C2 (measure from 12 Dec), cleared 3 held operator drafts (pages live); stopped: no-worthwhile-work; resume: publish-ready sweep 18:13Z",
-    "done": 1,
-    "changed": 4,
-    "tasks": "ACQ-261 done, ACQ-262 waiting_on_data, ACQ-263 waiting_on_data",
-    "next": "no",
-    "wake_minutes": 51,
-    "next_due_utc": "2026-11-29T18:13Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.7,
-    "budget_used_hours_7d": 12.3,
-    "productive_min": 0,
-    "deliverables": [
-     "map_item:C1, C2, S5, S6, S2, R1"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "SC5 recheck done (6 items changed). TOURS FIRST examined: (a) independent living vs assisted living (autocomplete 29 Nov) = duplicate of live independent-living-evanston section 'How it differs from assisted living'; when-is-it-time = covered by holiday-visit, levels and home-care-or-assisted-living guides; senior apartments/housing Evanston = independent-living-evanston and #108; (b) Life Plan contracts ACQ-243: IDPH program page readable but refund-notice, escrow and GAO/SSA claims need ilga.gov (TLS blocked) or hosts not on main, FAQ 500, so not built (note added); (c) Facebook slot PJ03: no operator facebook_post due within 48h, P-1203-OEP and P-EV-WTC already prepared; partnerships R8 …",
-    "resume_when": "sweep angle publish-ready 18:13Z; planner and asset-gaps 19:08Z; backlog discovery 19:25Z; package cut 30 Nov 05:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 20,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-02T09:19Z",
+   "written_utc": "2026-12-02T17:40Z",
    "eligible_now": 0,
    "next_due": [
     {
-     "utc": "2026-12-02T10:04Z",
+     "utc": "2026-12-02T18:42Z",
      "what": "planner cooldown ends"
     },
     {
-     "utc": "2026-12-02T10:15Z",
+     "utc": "2026-12-02T20:12Z",
+     "what": "sweep angle draft-review"
+    },
+    {
+     "utc": "2026-12-03T00:53Z",
      "what": "usage reserve has room for discovery again"
     },
     {
-     "utc": "2026-12-02T12:00Z",
-     "what": "project step"
+     "utc": "2026-12-03T02:10Z",
+     "what": "SC3"
     },
     {
-     "utc": "2026-12-02T15:28Z",
-     "what": "monitor"
+     "utc": "2026-12-03T04:50Z",
+     "what": "SC5"
     },
     {
-     "utc": "2026-12-02T15:45Z",
-     "what": "ACQ-377"
-    },
-    {
-     "utc": "2026-12-02T16:00Z",
-     "what": "ACQ-402"
+     "utc": "2026-12-03T05:00Z",
+     "what": "daily package cut"
     }
    ]
   },
@@ -17529,7 +17528,7 @@
    "note": "2026-12-02T09:14Z fourth cut of 2 Dec by the ESCG worker (cse_014eaiSc1YtBBBrZB8G2Zyhs, after ACQ-425/426/427/428): #149 merged clean onto f409d42 -> 034532a; build clean (68 URLs), every suite passes (check-mobile-nav not run: websockets); quotecheck va-caregiver-support-program 36/36 FOUND. Earlier: 2026-12-02T05:34Z second cut of 2 Dec by the ESCG worker (cse_014eaiSf7sUzjxM5qn5CNqCg, after ACQ-408/409/410): #144 merged clean onto 3a60e07 -> 9ad93a1; build clean (67 URLs), every suite passes (check-mobile-nav not run: browser); quotecheck 8/8 on the move-out guide. | 2026-12-02T05:01Z morning cut of 2 Dec by the ESCG worker (cse_014eaiScFBSNN9PzNQxe9rrt, ACQ-407): new package #143 from main 4983546 merging #133, #138, #140 (clean), #141 (build-guides.py SRC union: #133's URL line and #141's added idoa_legal entry both kept), #142 (clean) -> 3a60e07; build clean (67 URLs), every suite passes (check-mobile-nav not run: browser); quotecheck 20/20 on the look-back guide; #127 OUT. | 2026-12-02T00:02Z evening cut of 1 Dec by the ESCG worker (cse_014eaiSdKB5Hd5Xjvw8HaKRZ, ACQ-401 from the supervisor): #129 branch at 414aa32 + #135, #130, #131 (build-guides.py SOURCES-LIST UNION, added/removed lines identical to each PR), #132, #134, #136, #139 (clean), #137 (union) -> 79c2970; #133 and #138 OUT (source-line collisions); build clean (67 URLs), every suite passes (check-mobile-nav not run: browser), quotecheck 94/94 FOUND on 7 pages. | 2026-12-01T10:22Z third cut of 1 Dec by the ESCG worker (cse_014eaiSeHp11XgMNnJ9in5uP, after ACQ-243/367/368): new package #129 from main a376f81 merging #128 (Life Plan contracts guide, e061818, Corrections verified); build clean, every suite passes (check-mobile-nav not run: browser), quotecheck 4/4; #127 left OUT as decision A. | 2026-12-01T10:06Z second cut of 1 Dec by the ESCG worker (cse_014eaiSeHp11XgMNnJ9in5uP, after ACQ-366): package #123 merged at 09:50Z, so the package is #127 alone (check-citations.sh supplies the verified ilga",
    "merged_utc": "2026-12-02T09:49Z"
   },
-  "next_discovery": "Next: 10:12Z usage reserve has room for discovery again; 12:00Z project step; 15:28Z monitor; 15:45Z ACQ-377, 16:00Z ACQ-402; 16:49Z frontier F90. Waiting on Joseph/supervisor: package #143 merge (now includes #149); ACQ-396 alz.org host decision.",
+  "next_discovery": "Next due: sweep draft-review 20:12Z, usage reserve room for discovery and frontier F91-F93 from 20:35Z, Make Search Console read for PJ01/PJ04, daily package cut 3 Dec 05:00Z (will carry #150 couples guide, corrections verified). Waiting on Joseph: decision A (#151, the ilga citation check) and ACQ-396 (alz.org host).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -23741,5 +23740,5 @@
    ]
   }
  },
- "next_discovery": "Usage reserve has room for discovery again about 10:12Z (frontier F90-F94 next); project step 12:00Z; monitor 15:28Z; demand lane cools until 3 Dec 09:18Z with 2 topics open on drafts. ACQ-396 waits on Joseph."
+ "next_discovery": "Next due: sweep draft-review 20:12Z, usage reserve room for discovery and frontier F91-F93 from 20:35Z, Make Search Console read for PJ01/PJ04, daily package cut 3 Dec 05:00Z (will carry #150 couples guide, corrections verified). Waiting on Joseph: decision A (#151, the ilga citation check) and ACQ-396 (alz.org host)."
 }
