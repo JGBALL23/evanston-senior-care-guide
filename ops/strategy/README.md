@@ -115,3 +115,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F37 W3C WAI older users (2 Dec 2026): contrast of secondary text 3.88:1 -> PR #142 (act).
 - F38 Evanston pharmacies (2 Dec 2026): no published route for outside resources (drop).
 - L22 Levy / Aging Well (2 Dec 2026): presenter and Expo vendor interest forms -> handoff for Joseph (act).
+- F40 VitalTalk REMAP/family conference (2 Dec 2026): guides already lead with the answer and bring siblings in; 'what matters most' is in ACQ-400; nothing new to apply (drop).
