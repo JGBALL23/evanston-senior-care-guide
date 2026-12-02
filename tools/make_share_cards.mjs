@@ -17,10 +17,12 @@ const { chromium } = createRequire(import.meta.url)("playwright");
 const ROOT = path.resolve(path.dirname(new URL(import.meta.url).pathname), "..");
 const OUT = path.join(ROOT, "share-cards");
 const dump = execFileSync("python3", ["-c", `
-import importlib.util, json, re
+import html, importlib.util, json, re
 s = importlib.util.spec_from_file_location("bg", "build-guides.py")
 m = importlib.util.module_from_spec(s); s.loader.exec_module(m)
-print(json.dumps([{"slug": g["slug"], "h1": re.sub(r"<[^>]+>", "", g["h1"])} for g in m.GUIDES]))
+# 2 Dec 2026: titles hold HTML entities (&rsquo;, &mdash;); a canvas draws
+# text literally, so they are decoded here (seven cards showed "&rsquo;").
+print(json.dumps([{"slug": g["slug"], "h1": html.unescape(re.sub(r"<[^>]+>", "", g["h1"]))} for g in m.GUIDES]))
 `], { cwd: ROOT, maxBuffer: 1 << 26 }).toString();
 let guides = JSON.parse(dump.trim().split("\n").pop());
 const only = process.argv.slice(2);
