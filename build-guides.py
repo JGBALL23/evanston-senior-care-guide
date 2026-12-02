@@ -5913,8 +5913,12 @@ GUIDES = [
                 "Caregiver Support Group&rdquo; on the &ldquo;Last Monday of "
                 "the month from 11 a.m. to noon.&rdquo; It says "
                 "&ldquo;Caregivers must be enrolled in the Caregiver Support "
-                "program to attend,&rdquo; and to call that number &ldquo;to "
-                "verify the group times.&rdquo;</p>",
+                "program to attend,&rdquo; and to call that number to register "
+                "for the program or &ldquo;to verify the group times.&rdquo; "
+                "The same page says the national Caregiver Support Line, "
+                "1-855-260-3274, is also there &ldquo;for assistance "
+                "connecting with the caregiver support team at your local VA "
+                "Medical Center.&rdquo;</p>",
             ]),
             ("How to apply for PCAFC", [
                 "<p>VA.gov says &ldquo;You and the Veteran will need to apply "
