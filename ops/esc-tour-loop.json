@@ -12749,7 +12749,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdtAwUEtdmRfmjCJAv",
-   "utc": "2026-12-02T17:38Z",
+   "utc": "2026-12-02T17:40Z",
    "since_utc": "2026-12-02T17:12Z",
    "productive_min": 18,
    "deliverables": [
@@ -12760,7 +12760,10 @@
     "verification:ops/reviews/couple-different-care-needs-assisted-living-illinois.md",
     "correction:4a140ca",
     "pr:151",
-    "verification:ops/reviews/couple-different-care-needs-assisted-living-illinois.md"
+    "verification:ops/reviews/couple-different-care-needs-assisted-living-illinois.md",
+    "project:PJ08 build",
+    "project:PJ01 measure",
+    "project:PJ04 measure"
    ]
   },
   "monitor": {
@@ -22330,7 +22333,7 @@
     "metric": "Search Console: position and clicks of that page and of its 20 biggest queries (weekly Make read); genuine search visitors to it; checklist opens from it.",
     "why": "Search Console read of 25 Nov 2026 (28 days): this page had 781 of the site's 1,242 impressions at position 32.5 and 0 clicks; 'does medicare cover assisted living' alone 87 impressions. It is the site's largest search asset by far.",
     "plan": "1 Investigate: read the top 5 results for the 10 biggest queries; what they answer that this page does not, how they are structured, their titles and opening lines. 2 Strategy: one written plan (title, description, the first 100 words answering the question directly, sections that match the searches, internal links from the 32 live guides, a related cluster page only if a query group has no answer). 3 Build: one review pull request with the restructured page, sourced to the review rules, independent reader. 4 After his merge: watch position weekly; second iteration from what moved.",
-    "next_step": "When PR #96 is live, compare Make's weekly Search Console reads with the 25 Nov baseline; then Rec 4 internal links as iteration 2.",
+    "next_step": "A Make Search Console read newer than 2026-11-25T20:35Z covering days after 28 Nov",
     "kill_when": "Two iterations live for 6 weeks each with no position gain on the main queries: write down why and move effort elsewhere.",
     "stage": "measure",
     "status": "waiting",
@@ -22360,10 +22363,16 @@
       "run": "cse_014eaiSauSkeGhjrd8SZfMJD",
       "result": "Waiting to measure: PR #96 open; the next Make Search Console read after a deploy is the evidence.",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-02T17:40Z",
+      "run": "cse_014eaiSdtAwUEtdmRfmjCJAv",
+      "result": "Checked 2 Dec: PR #96 merged and live since 28 Nov (live.json history); the newest Make Search Console read is still 2026-11-25T20:35Z (period to 22 Nov), so there is no post-deploy read to compare with the baseline. Waiting on Make's next weekly read.",
+      "stage": "measure"
      }
     ],
-    "not_before_utc": "2026-12-02T12:00Z",
-    "updated_utc": "2026-11-28T00:52Z"
+    "not_before_utc": "2026-12-03T20:35Z",
+    "updated_utc": "2026-12-02T17:40Z"
    },
    {
     "id": "PJ02",
@@ -22514,7 +22523,7 @@
     "metric": "Search impressions for the change's queries; use by local outlets or agencies.",
     "why": "Frontier F12 act (27 Nov 2026): a federal change to retroactive Medicaid coverage takes effect in 2027 and the live guides need a correction; families who apply late for nursing-home Medicaid are the ones it affects.",
     "plan": "1 Investigate: the official rule text and Illinois HFS guidance, dates, who it affects. 2 Build: the correction (already queued) and a short dedicated page if searches exist; reader-reviewed. 3 Execute: hand it to PJ02 as an angle.",
-    "next_step": "When #95 is live, check Make reads for retroactive/backdating queries; hand the pending guide to PJ02 (tip em-1128a).",
+    "next_step": "A Make Search Console read newer than 2026-11-25T20:35Z",
     "kill_when": "No official Illinois guidance by the time it takes effect and no searches: keep only the correction.",
     "stage": "measure",
     "status": "waiting",
@@ -22544,10 +22553,16 @@
       "run": "cse_014eaiSauSkeGhjrd8SZfMJD",
       "result": "Waiting to measure: PR #95 open (after #90).",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-02T17:40Z",
+      "run": "cse_014eaiSdtAwUEtdmRfmjCJAv",
+      "result": "Checked 2 Dec: PR #95 merged and live since 28 Nov; no Search Console read after the deploy (newest 2026-11-25T20:35Z); retroactive/backdating queries cannot be measured yet.",
+      "stage": "measure"
      }
     ],
-    "not_before_utc": "2026-12-02T12:00Z",
-    "updated_utc": "2026-11-28T00:52Z"
+    "not_before_utc": "2026-12-03T20:35Z",
+    "updated_utc": "2026-12-02T17:40Z"
    },
    {
     "id": "PJ05",
@@ -22659,7 +22674,7 @@
     "metric": "Replies and placements after an offer of the sheet; downloads of the sheet; genuine visitors and tour-form views with a referrer tag.",
     "why": "30 Nov 2026 (corrected 00:24Z; each item re-read in the records). By the scoreboard 11 referral emails sent since 18 Nov (the operator's action log holds 13 completed email actions, one of them to a local publication), 0 replies from an organization, 0 placements (ops/cloud.json scoreboard.totals and outside_links). By the records the emails asked organizations to list the guide and linked its home page (ops/state.json outreach.tags; ops/cloud.json outside_links.method); nothing in the records shows an offer of something an office can hand to a family. On 25 Nov the operator held the one allowed follow-up: \"no new content since 18 Nov that would add something useful (a bare reminder would be spam); revisit when a new verified resource ships\" (ops/state.json, P-OUT-FOLLOWUP). The who-to-call page (pull request #106, not yet live when this was written) is the content for such a sheet. The owner on 29 Nov: \"how about other stuff that focuses on getting us tours\". Supervisor's judgment, NOT evidence: an office passes on a printed sheet of local numbers more readily than it adds a link. The kill rule tests it.",
     "plan": "1. A one-page printable of the who-to-call page: the same numbers, each with its source and the date checked, and the standard disclosure line; offered the way the tour checklist is offered. 2. A short page for professionals: what the guide is, the two printables, the disclosure. 3. Follow-up drafts that offer the sheet, through the operator and within his limits. 4. Measure replies, downloads and tagged visitors.",
-    "next_step": "Offer the who-to-call printable as the lead item in each next first-contact proposal to an Evanston or near-North-Shore organization on the referrer list with a published email (Niles Township, Northfield Township, Village of Niles, the libraries' homebound-delivery services), at most 2 Gmail drafts a Chicago day; measure em-1202w and the PDF's requests at each monitor; step 2 only after a reply.",
+    "next_step": "Next: Northfield Township and Village of Niles published addresses (if any), library homebound services; measure em-1202w, em-1203n and the PDF at each monitor; step 2 only after a reply.",
     "kill_when": "By 31 Dec 2026: 20 offers of the sheet made and no reply, no placement and no tagged visitor.",
     "id": "PJ08",
     "status": "waiting",
@@ -22690,10 +22705,16 @@
       "run": "cse_014eaiScGVZKn4CWeea3bG9U",
       "result": "Step 1 is live: package #123 (merged 1 Dec 09:50Z) carried #106 and #112, and ops/live.json shows a376f81 published 1 Dec 12:31Z. Checked 1 Dec 2026: https://evanstonseniorcareguide.com/guides/evanston-who-to-call/ returns 200 and links /downloads/evanston-who-to-call.pdf, which returns 200 (one page: City Senior Services, Senior HelpLine, Levy Senior Center, 911, APS hotline, IDPH and HFS complaint lines, Evanston ombudsman, Community Care Program route; numbers checked 30 Nov; disclosure printed). Step 3 begun with the first offer of the sheet: ACQ-378, ops/proposals/mow-nei-who-to-call-sheet.md (Meals on Wheels Northeastern Illinois, Evanston; tag em-1202w; Gmail draft on or after 2 Dec within the 2-a-day limit). Constraint found: every organization emailed on 18 Nov has already had its one allowed follow-up drafted (on the holiday-visit guide), so the sheet can reach referrers only as first contacts to organizations on research/evanston-referrer-list.md; of its Evanston-based rows with a published email, Evanston Church of God falls under D12 (DROP) and Amada North Shore publishes phone and forms only (WebFetch 1 Dec). Step 2 (a short page for professionals) not built: no evidence yet that an office wants it, and a new standalone page on main is outside what the worker may open as a review pull request; revisit when an offer gets a reply. Kill count: 1 of 20 offers prepared, 0 shipped.",
       "stage": "build"
+     },
+     {
+      "utc": "2026-12-02T17:40Z",
+      "run": "cse_014eaiSdtAwUEtdmRfmjCJAv",
+      "result": "Step: prepared one first-contact email text offering the who-to-call printable to Niles Township's Social Services Department (department address published on nilestownshipgov.com/167, read 2 Dec 2026; duplicate check clear), ops/proposals/niles-township-social-services-who-to-call.md, growth.json ready item em-1203n for the operator (no Gmail-connector draft). Measured: no em-1202w or PDF requests from genuine visitors in Netlify 2 Dec 03:28-17:12Z.",
+      "stage": "build"
      }
     ],
-    "updated_utc": "2026-12-01T13:15Z",
-    "not_before_utc": "2026-12-02T15:00Z",
+    "updated_utc": "2026-12-02T17:40Z",
+    "not_before_utc": null,
     "priority": 2
    },
    {
