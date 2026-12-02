@@ -492,6 +492,8 @@ SRC = {
                              'Long-Term Care Facilities',
                              'https://ilaging.illinois.gov/programs/ltcombudsman/'
                              'residents-rights-in-long-term-care-facilities1.html'),
+    "cms_five_star": ('CMS — Five-Star Quality Rating System',
+                      'https://www.cms.gov/medicare/health-safety-standards/certification-compliance/five-star-quality-rating-system'),
     "cms_qso2514_nh": ('CMS — QSO-25-14-NH, Revised Long-Term Care Surveyor Guidance '
                        '(Admission Agreements, §483.15(a)(3))',
                        'https://www.cms.gov/files/document/qso-25-14-nh.pdf'),
@@ -1591,7 +1593,7 @@ GUIDES = [
                    "to show you its most recent state survey. Illinois rules require it "
                    "to make the results available for residents to review, so ask "
                    "before your parent becomes one."),
-        "sources": srcs("mcompare", "idph_nh", "idph_nh_quarterly", "ilcs_nh_3_210",
+        "sources": srcs("mcompare", "cms_five_star", "idph_nh", "idph_nh_quarterly", "ilcs_nh_3_210",
                         "ilcs_nh_aa", "ilcs_nh_a", "ilcs_nh_b", "ilcs_nh_c",
                         "ilcs_al_10", "idph_al_div", "ilcs_al_110", "iac_al_1020",
                         "ilcs_alz_15"),
@@ -1613,6 +1615,16 @@ GUIDES = [
                 "Besides inspection results, it publishes reported staffing levels, "
                 "including registered nurse hours per resident per day, and staff "
                 "turnover.</p>",
+                "<p>Care Compare also rates each nursing home from 1 to 5 stars. CMS, "
+                "which runs it, says there is &ldquo;one Overall 5-star rating for each "
+                "nursing home, and separate ratings for health inspections, staffing and "
+                "quality measures.&rdquo; It adds a caution: &ldquo;No rating system can "
+                "address all of the important considerations that go into a decision "
+                "about which nursing home may be best for a particular person.&rdquo; "
+                "CMS advises using the site &ldquo;together with other sources of "
+                "information for the nursing homes (including a visit to the nursing "
+                "home)&rdquo;. Read the stars as a reason to ask questions on the visit, "
+                "not as the answer.</p>",
                 "<p>Staffing is the measure most closely tied to daily experience, "
                 "and turnover is worth understanding rather than predicting. A turnover "
                 "rate describes the staff of a building over a year. It does not tell "
