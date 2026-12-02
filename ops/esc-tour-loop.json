@@ -332,21 +332,6 @@
    "found_utc": "2026-12-02T05:35Z"
   },
   {
-   "id": "ACQ-416",
-   "task": "Verify the addition to check-illinois-inspection-records (commit 31e37e5 on claude/inspection-star-ratings: Care Compare star ratings and CMS's caution)",
-   "workstream": "search",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:check-illinois-inspection-records:31e37e5",
-   "priority": 1,
-   "evidence": "branch claude/inspection-star-ratings 31e37e5 from main 4983546 (frontier F68)",
-   "expected_tour_acquisition_value": "quality gate before a live-page change",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added in ops/reviews/live/check-illinois-inspection-records.md",
-   "status": "ready",
-   "found_utc": "2026-12-02T06:25Z"
-  },
-  {
    "id": "ACQ-417",
    "task": "Open the review pull request for branch claude/inspection-star-ratings (31e37e5: Care Compare star ratings and CMS's caution to visit, on check-illinois-inspection-records) in the 3 Dec live-page slot, once ACQ-416's reader check says Corrections verified",
    "workstream": "search",
@@ -363,7 +348,7 @@
    "done_when": "branch merged with current main without a source conflict, build and every suite pass, review PR opened against main with the evidence and the reader check in its body, number in the lane's open_prs",
    "status": "waiting_on_data",
    "not_before_utc": "2026-12-03T06:00Z",
-   "note": "Held to the 3 Dec Chicago live-page slot; needs ACQ-416 verified first.",
+   "note": "Held to the 3 Dec Chicago live-page slot. ACQ-416 verified 31e37e5 (Corrections verified). Before opening: set the guide reviewed date to 2026-12-02 (it has listed 2026-10-18, so the library date stays; check git diff main --stat shows no _dist/guides/index.html), and consider the reader R-addition (CMS points to the State Ombudsman program; cite ilaging ltcombudsman) in the same commit, then one reader check of the changed sentences.",
    "score": 8.0,
    "found_utc": "2026-12-02T06:25Z"
   }
@@ -11461,6 +11446,27 @@
     "ref": "ops/reviews/assisted-living-money-runs-out-illinois.md"
    },
    "done_utc": "2026-12-02T06:09Z"
+  },
+  {
+   "id": "ACQ-416",
+   "task": "Verify the addition to check-illinois-inspection-records (commit 31e37e5 on claude/inspection-star-ratings: Care Compare star ratings and CMS's caution)",
+   "workstream": "search",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:check-illinois-inspection-records:31e37e5",
+   "priority": 1,
+   "evidence": "branch claude/inspection-star-ratings 31e37e5 from main 4983546 (frontier F68)",
+   "expected_tour_acquisition_value": "quality gate before a live-page change",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added in ops/reviews/live/check-illinois-inspection-records.md",
+   "status": "done",
+   "found_utc": "2026-12-02T06:25Z",
+   "result": "Independent reader (fresh agent) checked commit 31e37e5 on claude/inspection-star-ratings: 3/3 quotations FOUND on the CMS Five-Star page (read 2 Dec, last modified 12/01/2026), scope same (nursing homes on Care Compare, federal), links fine. Corrections verified. Recommended addition (not a defect): CMS also points to the State Ombudsman program. Packaging note: the guide footer says sources read 5 Nov 2026; the PR should set reviewed to the date of the read (the guide already has listed, so the library date stays).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/check-illinois-inspection-records.md"
+   },
+   "done_utc": "2026-12-02T06:26Z"
   }
  ],
  "blocked": [],
@@ -11471,7 +11477,7 @@
   "picked": "ACQ-408 done, ACQ-409 done, ACQ-410 done, ACQ-411 waiting_on_data",
   "why": "Worked: 8 frontier answers (F48-F55: 2 act, 3 watch, 3 drop), review PR #144 (move-out appeal deadline on first screen, reader-verified twice) added to package #143 by a second cut, ACQ-411 queued for 29 Dec; stopped: time; resume: next session takes F56-F61"
  },
- "last_verified_action": "ACQ-415 done 2026-12-02T06:09Z: Independent reader (second agent, fresh context) checked every sentence drafts 6babc78 changed: C1-C4 closed, R1-R4 correctly scoped, 21/21 quotations FOUND, 8…",
+ "last_verified_action": "ACQ-416 done 2026-12-02T06:26Z: Independent reader (fresh agent) checked commit 31e37e5 on claude/inspection-star-ratings: 3/3 quotations FOUND on the CMS Five-Star page (read 2 Dec, last mod…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -12330,7 +12336,8 @@
     "project:PJ02 execute",
     "review_packet:ops/reviews/assisted-living-money-runs-out-illinois.md",
     "correction:drafts 6babc78",
-    "verification:ops/reviews/assisted-living-money-runs-out-illinois.md"
+    "verification:ops/reviews/assisted-living-money-runs-out-illinois.md",
+    "verification:ops/reviews/live/check-illinois-inspection-records.md"
    ]
   },
   "monitor": {
