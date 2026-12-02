@@ -11928,9 +11928,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdKB5Hd5Xjvw8HaKRZ",
-   "utc": "2026-12-02T00:02Z",
+   "utc": "2026-12-02T00:03Z",
    "since_utc": "2026-12-01T23:57Z",
-   "productive_min": 5,
+   "productive_min": 6,
    "deliverables": [
     "publish_pr:#129 @ 79c2970"
    ]
@@ -17364,6 +17364,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-02T00:03Z",
+     "run": "cse_014eaiSdKB5Hd5Xjvw8HaKRZ",
+     "key": "frontier-f33",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "Sources read 2 Dec 2026 (UTC): four web searches (elder law Evanston Medicaid planning; Medicaid estate recovery elder law Skokie/Northbrook/Wilmette; one Northbrook firm by name; one Evanston firm by name; North Shore elder law excluding directories). Every result was a directory listing (Justia, Avvo, Cornell LII, O…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-01T22:31Z",
      "run": "cse_014eaiSbFXVtg7VXSNa8GuMX",
      "key": "frontier-l15",
@@ -18935,16 +18946,6 @@
      "candidates": 2,
      "added": 0,
      "result": "Checked 2026-11-25: (1) tax deductibility of a parent's assisted living / nursing home costs: public family questions exist (tax-software community forum, AARP community), no guide covers it, but the authoritative source is IRS Publication 502 and irs.gov is not an allowed citation host in check-guides.js PRIMARY_HOST…"
-    },
-    {
-     "utc": "2026-11-25T01:11Z",
-     "run": "cse_014eaiSaeYoez1bK3E9MFwz4",
-     "key": "quality-audit-live-medicaid-ltc-va-pension",
-     "avenue": "quality",
-     "lane": "technical",
-     "candidates": 3,
-     "added": 2,
-     "result": "Read main 4dc2468 build-guides.py (2026-11-25): live guides with consequential figures and no packet in ops/reviews/live. Added illinois-medicaid-long-term-care (HFS 2026 spousal figures) and va-aid-and-attendance-benefit (VA rate tables reset each 1 Dec). Not added: illinois-community-care-program (fewer figures; aft…"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -20396,9 +20397,14 @@
      "evidence": "No S, F or L note has read a legal-services business (S01-S21, F21-F32, L01-L23). Search Console read of 25 Nov 2026: /guides/illinois-medicaid-estate-recovery/ is one of only two guides with a click (51 impressions, position 7.2); /guides/illinois-medicaid-look-back-period/ and /guides/illinois-medicaid-long-term-care/ have impressions at positions 4-18.",
      "output": "The note in ops/strategy/; one carry-over prepared (a page change for the next live-page slot on a Medicaid guide, or a referrer proposal in ops/proposals/), or 'nothing to apply' with why. Describe only what public pages do; no judgment of any firm.",
      "why": "Owner, 1 Dec 2026: 'I would even look at any other company's and find out how they do it'. LEARN.md step 5: six L questions open; the last added was TEACHER, so this one is COMPANY.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-01T22:27Z",
-     "added_by": "cse_014eaiSbFXVtg7VXSNa8GuMX"
+     "added_by": "cse_014eaiSbFXVtg7VXSNa8GuMX",
+     "verdict": "watch",
+     "explored_utc": "2026-12-02T00:03Z",
+     "run": "cse_014eaiSdKB5Hd5Xjvw8HaKRZ",
+     "added": 0,
+     "result": "Sources read 2 Dec 2026 (UTC): four web searches (elder law Evanston Medicaid planning; Medicaid estate recovery elder law Skokie/Northbrook/Wilmette; one Northbrook firm by name; one Evanston firm by name; North Shore elder law excluding directories). Every result was a directory listing (Justia, Avvo, Cornell LII, Oyez, LawInfo, Martindale, Sencarta, BBB) or a staging page with no firm name; none gave the own website of an elder law practice serving Evanston or the North Shore. Justia profile pages answer automated fetches with HTTP 403 (WebFetch) and expose no outbound website link to curl…"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
