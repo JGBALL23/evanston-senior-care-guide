@@ -118,3 +118,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F40 VitalTalk REMAP/family conference (2 Dec 2026): guides already lead with the answer and bring siblings in; 'what matters most' is in ACQ-400; nothing new to apply (drop).
 - F42 Information scent (2 Dec 2026): end-of-guide links carry context; '/' lands on the assessment intro; nothing to apply (drop).
 - F41 Township senior services (2 Dec 2026): no listing route found (drop).
+- L23 EAST (2 Dec 2026): checklist already one tap; assessment pre-step is an effort/personalisation trade-off; watch until 30 visitors reach it.
