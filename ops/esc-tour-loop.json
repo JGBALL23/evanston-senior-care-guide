@@ -393,6 +393,27 @@
    "note": "Held to a 3 Dec live-page slot (2 Dec used: #145, #146, #147).",
    "score": 4.0,
    "found_utc": "2026-12-02T06:32Z"
+  },
+  {
+   "id": "ACQ-420",
+   "task": "Add one sourced line to the VA guide families reach first (va-aid-and-attendance-benefit or va-nursing-home-and-respite-care) pointing to VA's Patient Priorities Care self-directed guide ('identify their health priorities', 'What Matters') before choosing a care setting; review PR in a free live-page slot, reader-checked",
+   "workstream": "conversion",
+   "lane": "search",
+   "source": "plan",
+   "key": "improve:va-what-matters-tool",
+   "priority": 3,
+   "evidence": "ops/strategy/F80-va-making-decisions.md: va.gov Making Decisions page read 2 Dec 2026",
+   "expected_tour_acquisition_value": "veterans' families arrive at visits with the veteran's priorities written down, as PR #145 does for the Evanston page",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the line, build and suites pass, quotation FOUND, reader check verified, number in the lane's open_prs",
+   "status": "waiting_on_data",
+   "not_before_utc": "2026-12-04T06:00Z",
+   "note": "3 Dec live-page slots are taken by ACQ-417, ACQ-418, ACQ-419.",
+   "score": 6.0,
+   "found_utc": "2026-12-02T06:36Z"
   }
  ],
  "completed": [
@@ -12371,7 +12392,7 @@
    "holder": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
    "utc": "2026-12-02T06:36Z",
    "since_utc": "2026-12-02T05:41Z",
-   "productive_min": 35,
+   "productive_min": 36,
    "deliverables": [
     "pr:#145",
     "guide:drafts 7e81a53",
@@ -17799,6 +17820,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-02T06:36Z",
+     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "key": "frontier-f80",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "2 Dec 2026: VA 'Making Decisions: Current Care Planning' read: Patient Priorities Care, a self-directed guide for veterans and caregivers to identify 'What Matters' and care preferences, one-page summary. VA guides on the site don't point to it. Queued ACQ-420 (priority 3, from 4 Dec). Note ops/strategy/F80-va-making-…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-02T06:35Z",
      "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
      "key": "frontier-f79",
@@ -19399,16 +19431,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 28 Nov 2026 (session from 18:45Z): drafts guides (no page mentions Silver Search; 'wander' only in levels-of-senior-care and community-care-program); web results: NPR 17 Feb 2026 reports wandering/elopement as a common turning point toward memory care (journalism, not a family question); Illinois Silver Search sources are…"
-    },
-    {
-     "utc": "2026-11-28T18:48Z",
-     "run": "cse_014eaiSeLrZ8RcaF3AZEJ9dZ",
-     "key": "quality-medicaid-ltc-personal-needs-allowance-figure",
-     "avenue": "quality",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 28 Nov 2026 (session from 18:45Z): live /guides/illinois-medicaid-long-term-care/ still says it could not read a verifiable personal needs allowance; HFS provider notice prn240125a (hfs.illinois.gov, fetched) states PNA rose from $30 to $60 a month effective 1 Jan 2024 for Medicaid residents of facilities licensed under t…"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -21680,9 +21702,14 @@
      "evidence": "va.gov is reachable and allowed; the VA guides are live; VA's care-choice guidance not yet compared.",
      "output": "The note in ops/strategy/; one sourced line queued for a live-page slot, or 'nothing to apply' with why.",
      "why": "LEARN.md step 5; sources chosen readable from the worker environment (2 Dec: most failures were unreachable hosts).",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-02T06:36Z",
-     "added_by": "cse_014eaiSbPiNUsSWJ2DuuJSq4"
+     "added_by": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "verdict": "act",
+     "explored_utc": "2026-12-02T06:36Z",
+     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "added": 1,
+     "result": "2 Dec 2026: VA 'Making Decisions: Current Care Planning' read: Patient Priorities Care, a self-directed guide for veterans and caregivers to identify 'What Matters' and care preferences, one-page summary. VA guides on the site don't point to it. Queued ACQ-420 (priority 3, from 4 Dec). Note ops/strategy/F80-va-making-decisions.md."
     },
     {
      "id": "F81",
