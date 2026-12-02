@@ -11720,10 +11720,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-02T08:13Z",
+  "utc": "2026-12-02T09:15Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none worked; ACQ-396 still waiting_on_owner (alz.org host not added on main)",
-  "why": "Worked: publish lane planned (+0; #148 already holds the verified corrections) and draft-review swept (+0); stopped: no-worthwhile-work; resume: 08:59Z when discovery room returns"
+  "picked": "ACQ-425 done, ACQ-426 done, ACQ-427 done, ACQ-428 done",
+  "why": "Worked: PR #149 (VA caregiver guide names Illinois VA caregiver teams and Lovell's Evanston support group), two reader checks verified, added to package #143; stopped: no-worthwhile-work; resume: 12:00Z project step"
  },
  "last_verified_action": "ACQ-425 done 2026-12-02T09:11Z: Review PR #149 against main (claude/va-caregiver-local-teams, head 50779e7): va-caregiver-support-program now names the five Illinois VA caregiver support team…",
  "last_stop": {
@@ -12574,21 +12574,76 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSc1YtBBBrZB8G2Zyhs",
-   "utc": "2026-12-02T09:15Z",
-   "since_utc": "2026-12-02T08:57Z",
-   "productive_min": 11,
-   "deliverables": [
-    "verification:ops/reviews/live/va-caregiver-support-program.md",
-    "correction:50779e7",
-    "verification:ops/reviews/live/va-caregiver-support-program.md",
-    "pr:149"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-02T03:28Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSc1YtBBBrZB8G2Zyhs",
+    "start_utc": "2026-12-02T08:57Z",
+    "end_utc": "2026-12-02T09:15Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: PR #149 (VA caregiver guide names Illinois VA caregiver teams and Lovell's Evanston support group), two reader checks verified, added to package #143; stopped: no-worthwhile-work; resume: 12:00Z project step",
+    "done": 4,
+    "changed": 9,
+    "tasks": "ACQ-425 done, ACQ-426 done, ACQ-427 done, ACQ-428 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-02T10:12Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 6.3,
+    "budget_used_hours_7d": 16.3,
+    "productive_min": 11,
+    "deliverables": [
+     "verification:ops/reviews/live/va-caregiver-support-program.md",
+     "correction:50779e7",
+     "verification:ops/reviews/live/va-caregiver-support-program.md",
+     "pr:149"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "sweep demand-questions: +0 (memory-care move conversation has no allowed-host source; house/Medicaid covered); frontier F89: act +1 (ACQ-425 -> PR #149, verified twice, fourth package cut 034532a); explore search:va-guides-local-facility-hooks +0 (no Lovell geriatrics page; foster home page 404); explore channels:va-lovell-caregiver-team-referrer +0 (partnerships lane 7, 19 operator items unsent); INSPECT rota: all rows inside their interval (last 1-2 Dec); frontier not due (96/day reached), 6 L/F questions open; plan cooling; projects none due; monitor not due until 15:28Z; Search Console payload of 25 Nov already recorded",
+    "resume_when": "12:00Z project step; 15:28Z monitor; 15:45Z ACQ-377 and 16:00Z ACQ-402; frontier next at 16:46Z; a new Make Search Console read; merge of package #143",
+    "sweep_due_left": [],
+    "sessions_24h": 30,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 3,
+     "avenue_classes": [
+      "channels",
+      "frontier",
+      "search"
+     ],
+     "tasks_added": 1,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f89"
+     ],
+     "open_left": 5
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "planning: demand"
+    ],
+    "discovery_room": false
+   },
    {
     "run": "cse_014eaiSbwdVnKn2TrrNw9aBm",
     "start_utc": "2026-12-02T08:12Z",
@@ -17232,75 +17287,15 @@
      "scouts: SC5"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScoBH9h6nhKP1p3tCa",
-    "start_utc": "2026-11-29T14:41Z",
-    "end_utc": "2026-11-29T14:42Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: ACQ-238 audit postponed (ilga.gov still unreadable), PJ03 waiting for operator's first calendar slot; stopped: no-worthwhile-work; resume: SC5 scout 16:00Z, monitor 17:15Z",
-    "done": 0,
-    "changed": 2,
-    "tasks": "ACQ-238 waiting_on_data (postponement 2, to 30 Nov 15:00Z); PJ03 project step waiting; ACQ-212 still waiting_on_owner (#104 open)",
-    "next": "no",
-    "wake_minutes": 48,
-    "next_due_utc": "2026-11-29T16:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 2.3,
-    "budget_used_hours_7d": 10.9,
-    "productive_min": 0,
-    "deliverables": [
-     "project:PJ03 execute"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "recheck ACQ-238: ilga.gov curl TLS exit 60 and WebFetch 503, postponed 24h; event wait ACQ-212: #104 still open; project PJ03 due: no pending facebook_post in state.json, P-1203-OEP already ready; other projects not due until 1-7 Dec; GSC read 2026-11-25T20:35Z already recorded; monitor not due (last 05:15Z); plan not due (cooldown to 19:08Z); sweep none due (publish-ready 18:13Z, asset-gaps 19:08Z); fallback resting until 19:25Z after 07:25Z exhausted conclusion; frontier no open questions; package done today",
-    "resume_when": "SC5 scout due 2026-11-29T16:00Z; monitor 17:15Z; sweep publish-ready 18:13Z",
-    "sweep_due_left": [],
-    "sessions_24h": 18,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-02T08:13Z",
-   "eligible_now": 0,
+   "written_utc": "2026-12-02T09:15Z",
+   "eligible_now": 1,
    "next_due": [
     {
-     "utc": "2026-12-02T08:59Z",
-     "what": "sweep angle demand-questions"
-    },
-    {
-     "utc": "2026-12-02T09:00Z",
+     "utc": "2026-12-02T10:12Z",
      "what": "usage reserve has room for discovery again"
-    },
-    {
-     "utc": "2026-12-02T09:45Z",
-     "what": "planner cooldown ends"
     },
     {
      "utc": "2026-12-02T12:00Z",
@@ -17313,6 +17308,14 @@
     {
      "utc": "2026-12-02T15:45Z",
      "what": "ACQ-377"
+    },
+    {
+     "utc": "2026-12-02T16:00Z",
+     "what": "ACQ-402"
+    },
+    {
+     "utc": "2026-12-02T16:49Z",
+     "what": "frontier: next question"
     }
    ]
   },
@@ -17356,7 +17359,7 @@
    "owner_actions": [],
    "note": "2026-12-02T09:14Z fourth cut of 2 Dec by the ESCG worker (cse_014eaiSc1YtBBBrZB8G2Zyhs, after ACQ-425/426/427/428): #149 merged clean onto f409d42 -> 034532a; build clean (68 URLs), every suite passes (check-mobile-nav not run: websockets); quotecheck va-caregiver-support-program 36/36 FOUND. Earlier: 2026-12-02T05:34Z second cut of 2 Dec by the ESCG worker (cse_014eaiSf7sUzjxM5qn5CNqCg, after ACQ-408/409/410): #144 merged clean onto 3a60e07 -> 9ad93a1; build clean (67 URLs), every suite passes (check-mobile-nav not run: browser); quotecheck 8/8 on the move-out guide. | 2026-12-02T05:01Z morning cut of 2 Dec by the ESCG worker (cse_014eaiScFBSNN9PzNQxe9rrt, ACQ-407): new package #143 from main 4983546 merging #133, #138, #140 (clean), #141 (build-guides.py SRC union: #133's URL line and #141's added idoa_legal entry both kept), #142 (clean) -> 3a60e07; build clean (67 URLs), every suite passes (check-mobile-nav not run: browser); quotecheck 20/20 on the look-back guide; #127 OUT. | 2026-12-02T00:02Z evening cut of 1 Dec by the ESCG worker (cse_014eaiSdKB5Hd5Xjvw8HaKRZ, ACQ-401 from the supervisor): #129 branch at 414aa32 + #135, #130, #131 (build-guides.py SOURCES-LIST UNION, added/removed lines identical to each PR), #132, #134, #136, #139 (clean), #137 (union) -> 79c2970; #133 and #138 OUT (source-line collisions); build clean (67 URLs), every suite passes (check-mobile-nav not run: browser), quotecheck 94/94 FOUND on 7 pages. | 2026-12-01T10:22Z third cut of 1 Dec by the ESCG worker (cse_014eaiSeHp11XgMNnJ9in5uP, after ACQ-243/367/368): new package #129 from main a376f81 merging #128 (Life Plan contracts guide, e061818, Corrections verified); build clean, every suite passes (check-mobile-nav not run: browser), quotecheck 4/4; #127 left OUT as decision A. | 2026-12-01T10:06Z second cut of 1 Dec by the ESCG worker (cse_014eaiSeHp11XgMNnJ9in5uP, after ACQ-366): package #123 merged at 09:50Z, so the package is #127 alone (check-citations.sh supplies the verified ilga"
   },
-  "next_discovery": "Next: 08:59Z discovery room returns (sweep demand-questions; frontier F89-F94); 09:45Z demand planner cooldown ends; 12:00Z project step; 15:28Z monitor. Waiting on Joseph/supervisor: package #143 merge; ACQ-396 alz.org host decision.",
+  "next_discovery": "Next: 10:12Z usage reserve has room for discovery again; 12:00Z project step; 15:28Z monitor; 15:45Z ACQ-377, 16:00Z ACQ-402; 16:49Z frontier F90. Waiting on Joseph/supervisor: package #143 merge (now includes #149); ACQ-396 alz.org host decision.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
