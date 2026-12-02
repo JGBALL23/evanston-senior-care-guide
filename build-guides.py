@@ -3919,10 +3919,15 @@ GUIDES = [
                 "Aging (AAA) to contract with legal aid representatives throughout "
                 "the State,&rdquo; and that &ldquo;Legal aid representatives may "
                 "help with a wide variety of civil law issues.&rdquo; Its page "
-                "does not say which questions a given office takes on, so ask: "
+                "does not say who qualifies &mdash; whether your parent or you, "
+                "the family member helping, can be the client &mdash; or which "
+                "questions a given office takes on, so ask: "
                 "&ldquo;To learn what is available in your area, contact your "
                 "local AAA&rdquo; &mdash; the Department&rsquo;s map tool on the "
-                "same page finds it. A private elder law attorney is the other "
+                "same page finds it. Among its related resources the same page "
+                "also lists &ldquo;Illinois Attorney General &ndash; Legal "
+                "Assistance Referrals&rdquo; and the &ldquo;Illinois State Bar "
+                "Association&rdquo;. A private elder law attorney is the other "
                 "route; this site does not recommend one.</p>",
             ]),
             ("Where this fits with the rest of this site", [
