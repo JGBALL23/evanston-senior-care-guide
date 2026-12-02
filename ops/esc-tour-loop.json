@@ -12037,8 +12037,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScFBSNN9PzNQxe9rrt",
-   "utc": "2026-12-02T04:42Z",
-   "since_utc": "2026-12-02T04:42Z"
+   "utc": "2026-12-02T04:43Z",
+   "since_utc": "2026-12-02T04:42Z",
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-02T03:28Z"
@@ -17424,6 +17425,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-02T04:43Z",
+     "run": "cse_014eaiScFBSNN9PzNQxe9rrt",
+     "key": "frontier-f39",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "Read 2 Dec 2026 with the Gmail connector: in:sent since 16 Nov (the same 13 outreach threads, each still one message; no new send since 1 Dec), all folders and trash since 1 Dec for bounce/auto-reply/tour-inquiry words (only 2 vendor newsletters), spam since 30 Nov (empty). Clean: replies 0, bounces 0, auto-replies 0;…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-02T03:31Z",
      "run": "cse_014eaiSe6jVTmMVFrb8oJbMf",
      "key": "frontier-f36",
@@ -19000,16 +19012,6 @@
      "candidates": 1,
      "added": 0,
      "result": "2026-11-25: 4 dated public family questions on a national caregiver Q&A forum (2018-02, 2017-02, 2016-08, 2015-04: moving a parent on Medicaid to Illinois, to a Chicago-area nursing home). No guide covers it. Allowed-host sources read: Medicare.gov Special Enrollment Periods (moving: 2 full months, plan dropped to Ori…"
-    },
-    {
-     "utc": "2026-11-25T06:42Z",
-     "run": "cse_014eaiSeZV5K4aUnZndensii",
-     "key": "quality-audit-live-care-facility-complaint",
-     "avenue": "quality",
-     "lane": null,
-     "candidates": 1,
-     "added": 1,
-     "result": "2026-11-25: Netlify logs showed the only Google-referred visit (03:00Z) on illinois-care-facility-complaint, an unaudited live guide; audit added and done (ACQ-085): 2 scope defects corrected in #89 (1cc1b98), verification queued."
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -20558,9 +20560,14 @@
      "evidence": "INSPECT.md rota: replies are looked at daily; inspect-log shows the last look on 1 Dec 2026 (I07). Scoreboard totals on 1 Dec: org_replies 0.",
      "output": "A dated line in ops/strategy/inspect-log.md by organization name, never an address; corrected scoreboard totals; a FOR THE OPERATOR line for any reply or defect.",
      "why": "INSPECT.md 'Every session': the daily row is past its interval.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-02T04:42Z",
-     "added_by": "cse_014eaiScFBSNN9PzNQxe9rrt"
+     "added_by": "cse_014eaiScFBSNN9PzNQxe9rrt",
+     "verdict": "drop",
+     "explored_utc": "2026-12-02T04:43Z",
+     "run": "cse_014eaiScFBSNN9PzNQxe9rrt",
+     "added": 0,
+     "result": "Read 2 Dec 2026 with the Gmail connector: in:sent since 16 Nov (the same 13 outreach threads, each still one message; no new send since 1 Dec), all folders and trash since 1 Dec for bounce/auto-reply/tour-inquiry words (only 2 vendor newsletters), spam since 30 Nov (empty). Clean: replies 0, bounces 0, auto-replies 0; nothing to answer or fix. Logged in ops/strategy/inspect-log.md; next look is the daily row tomorrow."
     },
     {
      "id": "F40",
