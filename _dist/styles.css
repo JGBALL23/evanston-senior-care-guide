@@ -1647,7 +1647,11 @@ section[id], header[id] { scroll-margin-top: calc(var(--nav-h) + 14px); }
   /* Ink carries a trace of the navy so text and brand agree. */
   --ink:        #0b1a2b;
   --ink-soft:   #40536a;
-  --ink-faint:  #6d8098;
+  /* 2 Dec 2026: was #6d8098, 3.88:1 on --paper (WCAG 1.4.3 needs 4.5:1
+     for the 13.5px section labels and the review lines; W3C WAI
+     'Developing Websites for Older People'). #586a80 is the same hue,
+     5.31:1 on --paper, 4.91:1 on --paper-warm, 4.65:1 on --line-soft. */
+  --ink-faint:  #586a80;
   --ink-ghost:  #9fb0c2;
 
   --paper:      #fbfaf7;
