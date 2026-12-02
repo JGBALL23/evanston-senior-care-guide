@@ -12610,7 +12610,11 @@
    "productive_min": 0,
    "deliverables": [
     "demand_topic:drafts e13ac4e"
-   ]
+   ],
+   "current": {
+    "what": "plan:demand",
+    "since_utc": "2026-12-02T09:18Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-02T03:28Z"
@@ -17503,9 +17507,9 @@
     "plan_cooldown_hours": 24,
     "open_prs": [],
     "owner_open": 0,
-    "cooldown_until_utc": "",
+    "cooldown_until_utc": "2026-12-03T09:18Z",
     "last_planned_utc": "2026-12-02T09:18Z",
-    "last_plan_result": "Demand pass 2 Dec 2026: GSC 25 Nov read rechecked (Medicare/assisted living queries all covered by existing guides; 'what is a uai screening' is a Virginia instrument, not a local need); public family questions searched: selling a parent's house to pay for care and its Medicaid effect passed (2 for…"
+    "last_plan_result": "Second demand look 2 Dec 2026: checked personal needs allowance, hospice in assisted living, representative payee (all covered in existing guides) and 'parent wants to come home in the first weeks' (public forum questions exist, but it is post-move, after the tour decision, and has no official sour…"
    },
    {
     "id": "search",
@@ -17761,6 +17765,7 @@
    }
   ],
   "log": [
+   "2026-12-02T09:18Z demand +0: Second demand look 2 Dec 2026: checked personal needs allowance, hospice in assisted living, representative payee (all covered in existing guides) and 'parent …",
    "2026-12-02T09:18Z demand +1: Demand pass 2 Dec 2026: GSC 25 Nov read rechecked (Medicare/assisted living queries all covered by existing guides; 'what is a uai screening' is a Virginia ins…",
    "2026-12-02T08:12Z publish +0: Read 2 Dec 2026: drafts vs main build-guides.py slugs (one page not on main: assisted-living-money-runs-out-illinois); its packet carries counts, verdict and '…",
    "2026-12-02T06:42Z build +0: 2 Dec 06:5xZ: no new evidence since the 05:44Z pass (autocomplete for 12 stems, built assisted-living-money-runs-out-illinois). Search Console read still 25 No…",
@@ -17799,8 +17804,7 @@
    "2026-11-28T22:16Z technical +0: Crawl of the live site on 28 Nov 2026 after package #91 went live (main 86b8b6a): sitemap.xml 49 URLs, all HTTP 200, and identical to main's _dist sitemap; rob…",
    "2026-11-28T19:28Z build +0: 28 Nov 2026 pass: evidence the lane names, read in this session. Search Console: the newest read is still Make's 25 Nov 2026 read (period 26 Oct-22 Nov), alrea…",
    "2026-11-28T18:18Z publish +0: 28 Nov 18:20Z: drafts head 64665a7 (last change 08:29Z) vs batch #90 head effa23b vs main: 13 worker pages not on main, all 13 in #90; GUIDES dicts identical e…",
-   "2026-11-28T07:28Z build +0: 28 Nov 07:3xZ: evidence unchanged since the 27 Nov 19:33Z pass. Make GSC read is still 25 Nov 20:35Z (recorded); every query with >=3 impressions maps to a liv…",
-   "2026-11-28T06:46Z publish +0: Same evidence as the publish-ready sweep 28 Nov 07:10Z: every qualifying drafts page is in batch #90 and unchanged since port; batch and package #91 clean and …"
+   "2026-11-28T07:28Z build +0: 28 Nov 07:3xZ: evidence unchanged since the 27 Nov 19:33Z pass. Make GSC read is still 25 Nov 20:35Z (recorded); every query with >=3 impressions maps to a liv…"
   ],
   "budget_hours_per_day": 8,
   "budget_hours_per_week": 0,
