@@ -414,6 +414,27 @@
    "note": "3 Dec live-page slots are taken by ACQ-417, ACQ-418, ACQ-419.",
    "score": 6.0,
    "found_utc": "2026-12-02T06:36Z"
+  },
+  {
+   "id": "ACQ-421",
+   "task": "Add two sourced sentences to the live guide illinois-medicaid-long-term-care: HFS's 'There is no penalty for applying, even if you are not found eligible.' and 'The Application for Benefits Eligibility (ABE) at ABE.Illinois.gov is the State of Illinois' Official website for applying for and managing Medical, SNAP and Cash benefits.'; review PR in a free live-page slot, reader-checked",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "improve:medicaid-ltc-apply-no-penalty",
+   "priority": 2,
+   "evidence": "ops/strategy/F81-hfs-medicaid-customer-guide.md: HFS Medicaid Customer Guide apply and manage pages read 2 Dec 2026",
+   "expected_tour_acquisition_value": "families unsure whether a parent qualifies are told by the state to apply and where; keeps the Medicaid path open for families choosing care",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with both sentences, build and suites pass, quotations FOUND, reader check verified, number in the lane's open_prs",
+   "status": "waiting_on_data",
+   "not_before_utc": "2026-12-04T06:00Z",
+   "note": "3 Dec live-page slots taken (ACQ-417, ACQ-418, ACQ-419).",
+   "score": 12.0,
+   "found_utc": "2026-12-02T06:37Z"
   }
  ],
  "completed": [
@@ -12390,9 +12411,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
-   "utc": "2026-12-02T06:36Z",
+   "utc": "2026-12-02T06:37Z",
    "since_utc": "2026-12-02T05:41Z",
-   "productive_min": 36,
+   "productive_min": 37,
    "deliverables": [
     "pr:#145",
     "guide:drafts 7e81a53",
@@ -17820,6 +17841,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-02T06:37Z",
+     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "key": "frontier-f81",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "2 Dec 2026: HFS Medicaid Customer Guide apply and manage pages read: 'There is no penalty for applying, even if you are not found eligible.'; ABE.Illinois.gov is the official application site. Live guide illinois-medicaid-long-term-care names neither. Queued ACQ-421 (from 4 Dec). Note ops/strategy/F81-hfs-medicaid-cus…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-02T06:36Z",
      "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
      "key": "frontier-f80",
@@ -19421,16 +19453,6 @@
      "candidates": 0,
      "added": 0,
      "result": "Checked 28 Nov 2026 (session from 18:45Z): idea from today's BAP search results (a Chicago ward's senior-resources page links state programs). The loop file already holds this class: ACQ-031 examined the 49th and 46th Ward pages and dropped them; no new evidence (no ward page found listing outside guide websites), so …"
-    },
-    {
-     "utc": "2026-11-28T18:48Z",
-     "run": "cse_014eaiSeLrZ8RcaF3AZEJ9dZ",
-     "key": "needs-dementia-wandering-illinois",
-     "avenue": "needs",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 28 Nov 2026 (session from 18:45Z): drafts guides (no page mentions Silver Search; 'wander' only in levels-of-senior-care and community-care-program); web results: NPR 17 Feb 2026 reports wandering/elopement as a common turning point toward memory care (journalism, not a family question); Illinois Silver Search sources are…"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -21719,9 +21741,14 @@
      "evidence": "hfs.illinois.gov is reachable and allowed; the Medicaid guides sit on the money path.",
      "output": "The note in ops/strategy/; one sourced line queued for a live-page slot, or 'nothing to apply' with why.",
      "why": "LEARN.md step 5; sources chosen readable from the worker environment (2 Dec: most failures were unreachable hosts).",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-02T06:36Z",
-     "added_by": "cse_014eaiSbPiNUsSWJ2DuuJSq4"
+     "added_by": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "verdict": "act",
+     "explored_utc": "2026-12-02T06:37Z",
+     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "added": 1,
+     "result": "2 Dec 2026: HFS Medicaid Customer Guide apply and manage pages read: 'There is no penalty for applying, even if you are not found eligible.'; ABE.Illinois.gov is the official application site. Live guide illinois-medicaid-long-term-care names neither. Queued ACQ-421 (from 4 Dec). Note ops/strategy/F81-hfs-medicaid-customer-guide.md."
     },
     {
      "id": "F82",
