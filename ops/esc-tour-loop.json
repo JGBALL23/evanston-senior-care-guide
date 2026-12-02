@@ -11205,10 +11205,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-02T00:55Z",
+  "utc": "2026-12-02T03:43Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-403 done",
-  "why": "Worked: #133 and #138 brought up to main and passing every suite; share cards PR #140 (3 new, 7 live cards fixed); F34, F35 watch; stopped: usage-reserve; resume: reserve room at 02:38Z, package cut 05:00Z"
+  "picked": "ACQ-404 done, ACQ-405 done (reopened), ACQ-406 done (verified)",
+  "why": "Worked: monitor (0 tour requests), frontier F36 watch +1, PR #141 look-back legal-help line reader-verified; stopped: usage-reserve; resume: 04:28Z discovery room, 05:00Z package cut"
  },
  "last_verified_action": "ACQ-404 done 2026-12-02T03:43Z: Review PR #141 against main (claude/lookback-legal-help, head f67816f): the live look-back guide gains 'Getting legal advice before anything is moved', citing …",
  "last_stop": {
@@ -11290,7 +11290,7 @@
   "primary_metric": "qualified voluntary tour inquiries; track visitors and intermediate steps separately",
   "caution": "Never invent tasks just to reach 10, duplicate outreach, perform sends from the queue builder, or create artificial heartbeat commits."
  },
- "next_discovery": "Next: the daily package cut at 05:00Z takes #133 and #138 (both brought up to main on 2 Dec, every suite passing) and #140 (share cards); discovery resumes when the usage reserve has room (02:38Z) with F36 (elder law pages), F37 (W3C older users), F38 (pharmacies). Waiting on Joseph: ACQ-396 (may guides cite alz.org for the Helpline). For the supervisor: closing #10 and #90 (ACQ-403 part 3) is outside the worker limits; check-guides.js section-id assertion blocks the F35 jump line.",
+ "next_discovery": "About 04:28Z the usage reserve has room for discovery again (frontier F37, F38 open); 05:00Z daily package cut (#141 reader-verified joins #133, #138, #140); ACQ-402 at 16:00Z. Waiting on Joseph: alz.org citation host (ACQ-396).",
  "opportunity_map": {
   "version": 1,
   "added_utc": "2026-11-22T17:40Z",
@@ -12037,20 +12037,71 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSe6jVTmMVFrb8oJbMf",
-   "utc": "2026-12-02T03:43Z",
-   "since_utc": "2026-12-02T03:27Z",
-   "productive_min": 10,
-   "deliverables": [
-    "verification:PR #141 75a43b3",
-    "verification:PR #141 f67816f",
-    "pr:#141"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-02T03:28Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSe6jVTmMVFrb8oJbMf",
+    "start_utc": "2026-12-02T03:27Z",
+    "end_utc": "2026-12-02T03:43Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: monitor (0 tour requests), frontier F36 watch +1, PR #141 look-back legal-help line reader-verified; stopped: usage-reserve; resume: 04:28Z discovery room, 05:00Z package cut",
+    "done": 3,
+    "changed": 6,
+    "tasks": "ACQ-404 done, ACQ-405 done (reopened), ACQ-406 done (verified)",
+    "next": "no",
+    "wake_minutes": 45,
+    "next_due_utc": "2026-12-02T04:28Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 6.4,
+    "budget_used_hours_7d": 15.2,
+    "productive_min": 10,
+    "deliverables": [
+     "verification:PR #141 75a43b3",
+     "verification:PR #141 f67816f",
+     "pr:#141"
+    ],
+    "stop_reason": "usage-reserve",
+    "considered": "monitor done (site OK, 2 genuine visitors, 0 tour requests, 0 replies, PRs #127 #133 #138 #140 open and clean, GSC read of 25 Nov already recorded); frontier F36 answered (watch, +1 task worked to PR #141); F37/F38 and backlog discovery held: usage reserve has no discovery room until about 04:28Z (6.4 of 8 h); no ready tasks, no plan or sweep due; package cut not before 05:00Z; ACQ-396 waits on the alz.org host decision",
+    "resume_when": "about 04:28Z when the usage reserve has discovery room (frontier F37, F38), 05:00Z daily package cut (adds #141, #140, #133, #138)",
+    "sweep_due_left": [],
+    "sessions_24h": 30,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 1,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 1,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f36"
+     ],
+     "open_left": 5
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": false
+   },
    {
     "run": "cse_014eaiSeWykTqPsLkD6sXCTZ",
     "start_utc": "2026-12-02T00:42Z",
@@ -16623,70 +16674,14 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeWU15meHLhDdMuywA",
-    "start_utc": "2026-11-28T19:27Z",
-    "end_utc": "2026-11-28T19:28Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: build plan pass and asset-gaps sweep, 0 added (evidence unchanged since 25 Nov GSC read; ACQ-118 still blocked by ilga.gov); stopped: no-worthwhile-work; resume: search-presence sweep 29 Nov 00:50Z",
-    "done": 0,
-    "changed": 2,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 292,
-    "next_due_utc": "2026-11-29T00:50Z",
-    "plan_due": false,
-    "saturated": [
-     "demand"
-    ],
-    "budget_used_hours_24h": 2.8,
-    "budget_used_hours_7d": 9.6,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "build lane plan: 0 (GSC 25 Nov read unchanged, all queries map to pages, drafts/main slugs and DEMAND checked, two fresh searches covered); asset-gaps sweep: 0 (same evidence); demand lane saturated; publish cooling until 29 Nov 06:18Z; search cooling until 29 Nov 06:47Z; sweeps demand-questions and draft-review waiting on Joseph; backlog fallback resting until 29 Nov 06:49Z; frontier not due (13 answered in 24h, none open); projects PJ01-PJ07 have no step due; package cut done today; monitor ran 17:43Z",
-    "resume_when": "sweep angle search-presence at 2026-11-29T00:50Z; package cut 05:00Z; a new Make Search Console read; merge of package #91",
-    "sweep_due_left": [],
-    "sessions_24h": 20,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-02T00:55Z",
+   "written_utc": "2026-12-02T03:43Z",
    "eligible_now": 0,
    "next_due": [
     {
-     "utc": "2026-12-02T03:43Z",
-     "what": "monitor"
-    },
-    {
-     "utc": "2026-12-02T04:06Z",
+     "utc": "2026-12-02T04:28Z",
      "what": "usage reserve has room for discovery again"
     },
     {
@@ -16704,6 +16699,10 @@
     {
      "utc": "2026-12-02T05:24Z",
      "what": "sweep angle search-presence"
+    },
+    {
+     "utc": "2026-12-02T06:00Z",
+     "what": "ACQ-393"
     }
    ]
   },
