@@ -12285,9 +12285,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
-   "utc": "2026-12-02T06:19Z",
+   "utc": "2026-12-02T06:20Z",
    "since_utc": "2026-12-02T05:41Z",
-   "productive_min": 17,
+   "productive_min": 18,
    "deliverables": [
     "pr:#145",
     "guide:drafts 7e81a53",
@@ -17714,6 +17714,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-02T06:20Z",
+     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "key": "frontier-f63",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "2 Dec 2026: Cook County Assessor Low-Income Senior Freeze page read (Senior Exemption URL 404): eligibility needs occupancy as principal residence on 1 Jan of both years; nothing on owners in assisted living or nursing homes. Real family question (do a parent's exemptions survive the move?) but the Assessor host is no…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-02T06:10Z",
      "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
      "key": "frontier-f62",
@@ -19305,17 +19316,6 @@
      "candidates": 6,
      "added": 0,
      "result": "Read 27 Nov 2026: agingcare.com/help (outside links removed) DROP; city-data.com forum terms announcement (no links to own websites) DROP; caring.com community guidelines (403; referral-business venue) DROP; Quora/national dementia forums not local DROP; Evanston Now and RoundTable article comment sections (open to lo…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-11-27T20:11Z",
-     "run": "cse_014eaiSeGWreJzfEyfVMTtWN",
-     "key": "frontier-f07",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "27 Nov 2026: Google results pages cannot be read from the worker's environment: curl to google.com/search returns a JavaScript redirect stub (no results, no 'People also ask', no AI summary); the WebSearch tool returns links only, without page features; Bing renders 'People Also Ask' and Copilot but is a different eng…",
      "verdict": "watch"
     }
    ],
@@ -21299,9 +21299,14 @@
      "evidence": "Families paying for care weigh the parent's house and its costs; no guide covers property-tax exemptions; no note has read the Assessor's outreach.",
      "output": "The note in ops/strategy/; a demand topic or build task where an allowed source supports it, otherwise drop with why.",
      "why": "LEARN.md step 5: keep six L questions open, alternating TEACHER and COMPANY; fields not yet touched.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-02T06:07Z",
-     "added_by": "cse_014eaiSbPiNUsSWJ2DuuJSq4"
+     "added_by": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "verdict": "watch",
+     "explored_utc": "2026-12-02T06:20Z",
+     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "added": 0,
+     "result": "2 Dec 2026: Cook County Assessor Low-Income Senior Freeze page read (Senior Exemption URL 404): eligibility needs occupancy as principal residence on 1 Jan of both years; nothing on owners in assisted living or nursing homes. Real family question (do a parent's exemptions survive the move?) but the Assessor host is not an allowed citation host and the statute (ilga.gov) is unreachable from here. Watch; reopens when ilga.gov is readable or an illinois.gov page states the facility rule. Note ops/strategy/F63-county-senior-exemptions.md."
     },
     {
      "id": "F64",
