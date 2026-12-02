@@ -11556,10 +11556,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-02T05:40Z",
-  "event": "Make controller: completion of cse_014eaiScFBSNN9PzNQxe9rrt",
-  "picked": "ACQ-408 done, ACQ-409 done, ACQ-410 done, ACQ-411 waiting_on_data",
-  "why": "Worked: 8 frontier answers (F48-F55: 2 act, 3 watch, 3 drop), review PR #144 (move-out appeal deadline on first screen, reader-verified twice) added to package #143 by a second cut, ACQ-411 queued for 29 Dec; stopped: time; resume: next session takes F56-F61"
+  "utc": "2026-12-02T06:39Z",
+  "event": "Make controller: completion of cse_014eaiSf7sUzjxM5qn5CNqCg",
+  "picked": "ACQ-400 done (PR #145); ACQ-393 blocked (ilga.gov unreachable); ACQ-412 done (guide drafts 7e81a53); ACQ-413 done (review packet); ACQ-414 done (corrections 6babc78); ACQ-415 done (verified); ACQ-416 done (star-ratings branch verified); ACQ-417/418/419 waiting to 3 Dec; ACQ-420/421 waiting to 4 Dec",
+  "why": "Worked: new guide (money runs out in Illinois assisted living) built, reader-reviewed, corrected, verified, ported as #148; package #143 now holds 10 PRs incl. #145-#148; 18 frontier answers; stopped: no-worthwhile-work; resume: 3 Dec 06:00Z live-page slots (ACQ-417/418/419)"
  },
  "last_verified_action": "ACQ-416 done 2026-12-02T06:26Z: Independent reader (fresh agent) checked commit 31e37e5 on claude/inspection-star-ratings: 3/3 quotations FOUND on the CMS Five-Star page (read 2 Dec, last mod…",
  "last_stop": {
@@ -12410,24 +12410,121 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
-   "utc": "2026-12-02T06:39Z",
-   "since_utc": "2026-12-02T05:41Z",
-   "productive_min": 42,
-   "deliverables": [
-    "pr:#145",
-    "guide:drafts 7e81a53",
-    "project:PJ02 execute",
-    "review_packet:ops/reviews/assisted-living-money-runs-out-illinois.md",
-    "correction:drafts 6babc78",
-    "verification:ops/reviews/assisted-living-money-runs-out-illinois.md",
-    "verification:ops/reviews/live/check-illinois-inspection-records.md"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-02T03:28Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+    "start_utc": "2026-12-02T05:41Z",
+    "end_utc": "2026-12-02T06:39Z",
+    "launch": "completion of cse_014eaiSf7sUzjxM5qn5CNqCg",
+    "outcome": "Worked: new guide (money runs out in Illinois assisted living) built, reader-reviewed, corrected, verified, ported as #148; package #143 now holds 10 PRs incl. #145-#148; 18 frontier answers; stopped: no-worthwhile-work; resume: 3 Dec 06:00Z live-page slots (ACQ-417/418/419)",
+    "done": 6,
+    "changed": 34,
+    "tasks": "ACQ-400 done (PR #145); ACQ-393 blocked (ilga.gov unreachable); ACQ-412 done (guide drafts 7e81a53); ACQ-413 done (review packet); ACQ-414 done (corrections 6babc78); ACQ-415 done (verified); ACQ-416 done (star-ratings branch verified); ACQ-417/418/419 waiting to 3 Dec; ACQ-420/421 waiting to 4 Dec",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-02T08:40Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 5.9,
+    "budget_used_hours_7d": 16.5,
+    "productive_min": 42,
+    "deliverables": [
+     "pr:#145",
+     "guide:drafts 7e81a53",
+     "project:PJ02 execute",
+     "review_packet:ops/reviews/assisted-living-money-runs-out-illinois.md",
+     "correction:drafts 6babc78",
+     "verification:ops/reviews/assisted-living-money-runs-out-illinois.md",
+     "verification:ops/reviews/live/check-illinois-inspection-records.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "plan build +1 (ACQ-412) and partnerships +0 at 05:44Z; site-health sweep clean (67 URLs 200, suites pass); project PJ02 step (em-1128a re-checked, plain text for operator, no connector draft per addendum); frontier F56-F85 answered (act: F56 PR #146, F62 PR #147, F68/F70/F74/F80/F81 queued live-page tasks, F69 EPL programme proposal prepared for Joseph; watch/drop the rest, many sources unreachable from here); fallback avenues: frontier, needs (SNAP in assisted living: sources not allowed/unreachable), channels (EPL calendar: no route); daily frontier cap 96 reached; 2 Dec live-page slots used (#145-#147) and 3 Dec slots filled; demand lane cooling until 09:45Z; draft-review and demand-ques…",
+    "resume_when": "2026-12-02T08:40Z draft-review sweep; 2026-12-03T06:00Z live-page slots for ACQ-417, ACQ-418, ACQ-419; Joseph's merge of #143",
+    "sweep_due_left": [],
+    "sessions_24h": 30,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 32,
+     "avenue_classes": [
+      "channels",
+      "frontier",
+      "needs"
+     ],
+     "tasks_added": 5,
+     "concluded": {
+      "utc": "2026-12-02T06:39Z",
+      "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+      "explorations": 32,
+      "avenue_classes": [
+       "channels",
+       "frontier",
+       "needs"
+      ],
+      "tasks_added": 5,
+      "skipped": null,
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f85",
+      "frontier-f84",
+      "frontier-f83",
+      "frontier-f82",
+      "frontier-f81",
+      "frontier-f80",
+      "frontier-f79",
+      "frontier-f77",
+      "frontier-f78",
+      "frontier-f76",
+      "frontier-f75",
+      "frontier-f74",
+      "frontier-f73",
+      "frontier-f72",
+      "frontier-f71",
+      "frontier-f70",
+      "frontier-f69",
+      "frontier-f68",
+      "frontier-f67",
+      "frontier-f66",
+      "frontier-f65",
+      "frontier-f64",
+      "frontier-f63",
+      "frontier-f62",
+      "frontier-f61",
+      "frontier-f60",
+      "frontier-f59",
+      "frontier-f58",
+      "frontier-f57",
+      "frontier-f56"
+     ],
+     "open_left": 6
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "next_work": [
+     "planning: build",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSf7sUzjxM5qn5CNqCg",
     "start_utc": "2026-12-02T05:16Z",
@@ -17038,74 +17135,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScmMPc2UEoDUfoat8T",
-    "start_utc": "2026-11-29T06:12Z",
-    "end_utc": "2026-11-29T06:16Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: PJ07 Edgewater Village draft em-1129a ready for operator; partnerships planned +0; publish-ready, site-health, search-console sweeps clean; ACQ-118 postponed (ilga.gov unreadable). stopped: no-worthwhile-work; resume: backlog discovery 06:49Z",
-    "done": 0,
-    "changed": 6,
-    "tasks": "ACQ-118 waiting_on_data; PJ07 step measure/waiting",
-    "next": "no",
-    "wake_minutes": 30,
-    "next_due_utc": "2026-11-29T06:49Z",
-    "plan_due": false,
-    "saturated": [
-     "demand"
-    ],
-    "budget_used_hours_24h": 2.3,
-    "budget_used_hours_7d": 10.3,
-    "productive_min": 5,
-    "deliverables": [
-     "project:PJ07 measure"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "PJ07 execute: done (Gmail draft em-1129a, growth ready). plan partnerships: +0 (only ACT target R12 handed off; R8 at three proposals without response). sweep publish-ready +0 (all 14 packets on main or in batch #101/package #102). sweep site-health +0 (49 live URLs 200, all runnable suites pass, mobile-nav not run: websockets missing). sweep search-console +0 (no read newer than 25 Nov). ACQ-118 recheck: ilga.gov TLS/503, postponed to 30 Nov 06:45Z. Skipped: demand lane saturated; demand-questions and draft-review waiting on Joseph; build, publish, search, technical planning cooling; backlog discovery resting until 06:49Z; frontier list empty (0 open); package already cut 05:25Z, next 30 N…",
-    "resume_when": "2026-11-29T06:49Z backlog discovery; 07:28Z asset-gaps sweep; 15:00Z project step",
-    "sweep_due_left": [],
-    "sessions_24h": 17,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-02T05:40Z",
-   "eligible_now": 5,
+   "written_utc": "2026-12-02T06:39Z",
+   "eligible_now": 2,
    "next_due": [
-    {
-     "utc": "2026-12-02T06:00Z",
-     "what": "project step"
-    },
-    {
-     "utc": "2026-12-02T06:15Z",
-     "what": "sweep angle site-health"
-    },
     {
      "utc": "2026-12-02T08:40Z",
      "what": "sweep angle draft-review"
@@ -17113,6 +17148,14 @@
     {
      "utc": "2026-12-02T08:59Z",
      "what": "sweep angle demand-questions"
+    },
+    {
+     "utc": "2026-12-02T12:00Z",
+     "what": "project step"
+    },
+    {
+     "utc": "2026-12-02T12:30Z",
+     "what": "frontier: next question"
     },
     {
      "utc": "2026-12-02T15:28Z",
@@ -19466,16 +19509,17 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after an empty conclusion discovery rests 12 hours, doubling to 96.",
    "last_conclusion": {
-    "utc": "2026-12-02T05:15Z",
-    "run": "cse_014eaiScFBSNN9PzNQxe9rrt",
-    "explorations": 15,
+    "utc": "2026-12-02T06:39Z",
+    "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+    "explorations": 32,
     "avenue_classes": [
+     "channels",
      "frontier",
-     "search"
+     "needs"
     ],
-    "tasks_added": 0,
-    "skipped": "real lack of applicable unexplored avenues: this session's 14 frontier answers covered the channels avenue (L22, F38, F41, F43, L20, F47: six local routes read, one act) and quality (F37), the search…",
-    "rest_hours": 12
+    "tasks_added": 5,
+    "skipped": null,
+    "rest_hours": 0
    }
   },
   "package": {
@@ -23301,5 +23345,5 @@
    ]
   }
  },
- "next_discovery": "Frontier questions F56-F61 are open for the next session (negotiation, ward newsletters, NIA, credit unions, SHIP sites, plain-language checklist). ACQ-411 (hire-a-family-member guide to respite/support link) waits until 29 Dec; package #143 now holds #144 and waits on Joseph's merge; next package cut 3 Dec 05:00Z."
+ "next_discovery": "Next: draft-review sweep 08:40Z and demand-questions 08:59Z (2 Dec); on 3 Dec 06:00Z open PRs for ACQ-417 (star ratings, verified), ACQ-418 (who-to-call caregiver help) and ACQ-419 (home health agency choice); ACQ-420/421 from 4 Dec. Waiting on Joseph: merge of package #143 (10 PRs incl. new guide #148); EPL programme proposal (ops/proposals/epl-program-proposal.md) and em-1128a for the operator."
 }
