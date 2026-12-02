@@ -12206,16 +12206,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
-   "utc": "2026-12-02T05:44Z",
+   "utc": "2026-12-02T05:48Z",
    "since_utc": "2026-12-02T05:41Z",
-   "productive_min": 2,
+   "productive_min": 5,
    "deliverables": [
     "pr:#145"
-   ],
-   "current": {
-    "what": "ACQ-393",
-    "since_utc": "2026-12-02T05:43Z"
-   }
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-02T03:28Z"
@@ -17108,9 +17104,10 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
     "open_prs": [
-     145
+     145,
+     146
     ],
-    "owner_open": 1,
+    "owner_open": 2,
     "cooldown_until_utc": "2026-12-03T06:38Z",
     "last_planned_utc": "2026-11-30T06:38Z",
     "last_plan_result": "Read 30 Nov 2026: outcomes --days 28 (34 genuine visitors, 22 from Facebook; 2 checklist opens, 1 assessment start, 1 tour-form view, 0 inquiries) and the conversion queue (ACQ-262/263 measure the 28 Nov checklist tour line and arrival-tag fix from 12 Dec; ACQ-007 from 5 Dec; PJ05 measures landing …"
@@ -17627,6 +17624,17 @@
    "exhausted_until_utc": "",
    "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-02T05:48Z",
+     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "key": "frontier-f56",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "Read 2 Dec 2026: PON Harvard 'A Negotiation Preparation Checklist' (5 May 2026, 32 questions) and the live page assisted-living-quote-checklist-illinois on main. BATNA question applied: the page never tells families to compare the other written quotes; added one neutral paragraph as review PR #146 (all suites pass). B…",
+     "verdict": "act"
+    },
     {
      "utc": "2026-12-02T05:39Z",
      "run": "cse_014eaiSf7sUzjxM5qn5CNqCg",
@@ -19219,17 +19227,6 @@
      "candidates": 1,
      "added": 0,
      "result": "SC read 25 Nov: guide illinois-advance-directive-power-of-attorney 26 impressions, pos 53.3; queries 'illinois advance directive' (3, pos 87), 'advance directive form illinois' (3, pos 68), 'medical power of attorney illinois' (3, pos 23.3). Live title 'Power of Attorney for Health Care in Illinois, Explained' (publis…"
-    },
-    {
-     "utc": "2026-11-27T18:33Z",
-     "run": "cse_014eaiSbgkYkmzevMK2yQoyV",
-     "key": "frontier-f06",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "Read 27 Nov: web results for assisted living in Skokie, Wilmette (cost), Glenview/Northbrook, Rogers Park/Edgewater, Winnetka/Lincolnwood (cost): all referral directories (APFM, Seniorly, Caring, seniorliving.org, Checkbook), no independent official-source explainer; SC 25 Nov read: only 'assisted living cost evanston…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -21093,9 +21090,14 @@
      "evidence": "S03 named checking a written quote as the unsolved problem; the quote-check printable went live; no note has read negotiation practice.",
      "output": "The note in ops/strategy/; one sourced change to the printable as a review branch, or 'nothing to apply' with why.",
      "why": "LEARN.md step 5: alternating TEACHER and COMPANY; a field not touched.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-02T05:37Z",
-     "added_by": "cse_014eaiSf7sUzjxM5qn5CNqCg"
+     "added_by": "cse_014eaiSf7sUzjxM5qn5CNqCg",
+     "verdict": "act",
+     "explored_utc": "2026-12-02T05:48Z",
+     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "added": 0,
+     "result": "Read 2 Dec 2026: PON Harvard 'A Negotiation Preparation Checklist' (5 May 2026, 32 questions) and the live page assisted-living-quote-checklist-illinois on main. BATNA question applied: the page never tells families to compare the other written quotes; added one neutral paragraph as review PR #146 (all suites pass). Benchmarks, third parties, deadlines and signing already covered. Bargaining tactics not applied (outside sourced guidance). Note ops/strategy/F56-negotiation-preparation.md."
     },
     {
      "id": "F57",
