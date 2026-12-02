@@ -11556,10 +11556,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-02T06:39Z",
-  "event": "Make controller: completion of cse_014eaiSf7sUzjxM5qn5CNqCg",
-  "picked": "ACQ-400 done (PR #145); ACQ-393 blocked (ilga.gov unreachable); ACQ-412 done (guide drafts 7e81a53); ACQ-413 done (review packet); ACQ-414 done (corrections 6babc78); ACQ-415 done (verified); ACQ-416 done (star-ratings branch verified); ACQ-417/418/419 waiting to 3 Dec; ACQ-420/421 waiting to 4 Dec",
-  "why": "Worked: new guide (money runs out in Illinois assisted living) built, reader-reviewed, corrected, verified, ported as #148; package #143 now holds 10 PRs incl. #145-#148; 18 frontier answers; stopped: no-worthwhile-work; resume: 3 Dec 06:00Z live-page slots (ACQ-417/418/419)"
+  "utc": "2026-12-02T06:44Z",
+  "event": "Make controller: completion of cse_014eaiSbPiNUsSWJ2DuuJSq4",
+  "picked": "none worked; ACQ-393 still blocked (ilga.gov unreachable)",
+  "why": "Worked: build lane planned (+0) and 3 avenues explored (+0): live site matches main 4983546 on all 67 pages; stopped: no-worthwhile-work; resume: ACQ-377 at 15:45Z, sweeps 08:40Z"
  },
  "last_verified_action": "ACQ-416 done 2026-12-02T06:26Z: Independent reader (fresh agent) checked commit 31e37e5 on claude/inspection-star-ratings: 3/3 quotations FOUND on the CMS Five-Star page (read 2 Dec, last mod…",
  "last_stop": {
@@ -12410,15 +12410,79 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbmbzqmi9z7GKBJnCi",
-   "utc": "2026-12-02T06:44Z",
-   "since_utc": "2026-12-02T06:40Z",
-   "productive_min": 1
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-02T03:28Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbmbzqmi9z7GKBJnCi",
+    "start_utc": "2026-12-02T06:40Z",
+    "end_utc": "2026-12-02T06:44Z",
+    "launch": "completion of cse_014eaiSbPiNUsSWJ2DuuJSq4",
+    "outcome": "Worked: build lane planned (+0) and 3 avenues explored (+0): live site matches main 4983546 on all 67 pages; stopped: no-worthwhile-work; resume: ACQ-377 at 15:45Z, sweeps 08:40Z",
+    "done": 0,
+    "changed": 4,
+    "tasks": "none worked; ACQ-393 still blocked (ilga.gov unreachable)",
+    "next": "no",
+    "wake_minutes": 86,
+    "next_due_utc": "2026-12-02T08:40Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.9,
+    "budget_used_hours_7d": 16.5,
+    "productive_min": 1,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "build plan +0 (no evidence newer than the 05:44Z pass; GSC read still 25 Nov); ACQ-393 recheck: ilga.gov curl 000, WebFetch 503; avenues: quality live drift (clean), needs emergency respite (source blocked), search hospice-in-assisted-living (watch, page silent under I06a); publish lane cooling until 08:40Z, demand until 09:45Z, search until 3 Dec 09:45Z; frontier not due (96 answered in 24h, 6 open); package cut done today, next 3 Dec 05:00Z; monitor next 15:28Z",
+    "resume_when": "sweep draft-review 08:40Z, demand-questions 08:59Z, project step 12:00Z, ACQ-377 at 15:45Z, a new Search Console read, or ilga.gov answering",
+    "sweep_due_left": [],
+    "sessions_24h": 30,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 3,
+     "avenue_classes": [
+      "needs",
+      "quality",
+      "search"
+     ],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-02T06:44Z",
+      "run": "cse_014eaiSbmbzqmi9z7GKBJnCi",
+      "explorations": 3,
+      "avenue_classes": [
+       "needs",
+       "quality",
+       "search"
+      ],
+      "tasks_added": 0,
+      "skipped": null,
+      "rest_hours": 12
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 6
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
     "start_utc": "2026-12-02T05:41Z",
@@ -17061,88 +17125,16 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSaqPvaqCTpPogL8jYA",
-    "start_utc": "2026-11-29T06:57Z",
-    "end_utc": "2026-11-29T07:21Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: built, reviewed, corrected and verified the Illinois power-of-attorney-for-property guide, ported it into batch #101 and re-cut package #102; stopped: no-worthwhile-work; resume: 15:00Z ACQ-238 retry",
-    "done": 5,
-    "changed": 10,
-    "tasks": "ACQ-236 done, ACQ-237 done, ACQ-239 done, ACQ-240 done, ACQ-241 done, ACQ-238 waiting_on_data",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-11-29T10:20Z",
-    "plan_due": false,
-    "saturated": [
-     "demand"
-    ],
-    "budget_used_hours_24h": 2.6,
-    "budget_used_hours_7d": 10.7,
-    "productive_min": 21,
-    "deliverables": [
-     "guide:drafts d609368",
-     "review_packet:ops/reviews/illinois-power-of-attorney-for-property.md",
-     "correction:drafts 01e1c97",
-     "verification:ops/reviews/illinois-power-of-attorney-for-property.md",
-     "publish_pr:#101 a249484; #102 07fafcb"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "plan distribution +0 (operator writes own posts, no pending post action, holiday and OEP posts already prepared); plan build +0 and sweep asset-gaps +0 (POA guide built; rate-increase and assessment rules only on unreadable ilga.gov); fallback needs:poa-for-property +1, channels:evanston-senior-apartment-buildings 0 (R13 drop), quality:audit-live-inspection-records +1 (ACQ-238, blocked by ilga.gov 503), needs:homestead-exemption-after-move 0 (no allowed-host source); search, technical, conversion, partnerships, publish lanes cooling until 10:20Z to 2 Dec; demand saturated waiting on Joseph (A, irs.gov); frontier list empty; monitor not due (last 05:15Z); package cut done and third cut made",
-    "resume_when": "2026-11-29T15:00Z: ACQ-238 retry and the project step; or a merge of #102, a new Search Console read, or an operator post",
-    "sweep_due_left": [],
-    "sessions_24h": 17,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 4,
-     "avenue_classes": [
-      "channels",
-      "needs",
-      "quality"
-     ],
-     "tasks_added": 2,
-     "concluded": {
-      "utc": "2026-11-29T07:21Z",
-      "run": "cse_014eaiSaqPvaqCTpPogL8jYA",
-      "explorations": 4,
-      "avenue_classes": [
-       "channels",
-       "needs",
-       "quality"
-      ],
-      "tasks_added": 2,
-      "skipped": null,
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-02T06:39Z",
-   "eligible_now": 2,
+   "written_utc": "2026-12-02T06:44Z",
+   "eligible_now": 0,
    "next_due": [
+    {
+     "utc": "2026-12-02T08:40Z",
+     "what": "planner cooldown ends"
+    },
     {
      "utc": "2026-12-02T08:40Z",
      "what": "sweep angle draft-review"
@@ -17162,10 +17154,6 @@
     {
      "utc": "2026-12-02T15:28Z",
      "what": "monitor"
-    },
-    {
-     "utc": "2026-12-02T15:45Z",
-     "what": "ACQ-377"
     }
    ]
   },
@@ -17886,8 +17874,8 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 12,
    "exhausted_max_hours": 96,
-   "exhausted_until_utc": "",
-   "empty_streak": 0,
+   "exhausted_until_utc": "2026-12-02T18:44Z",
+   "empty_streak": 1,
    "log": [
     {
      "utc": "2026-12-02T06:44Z",
@@ -19511,17 +19499,17 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after an empty conclusion discovery rests 12 hours, doubling to 96.",
    "last_conclusion": {
-    "utc": "2026-12-02T06:39Z",
-    "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
-    "explorations": 32,
+    "utc": "2026-12-02T06:44Z",
+    "run": "cse_014eaiSbmbzqmi9z7GKBJnCi",
+    "explorations": 3,
     "avenue_classes": [
-     "channels",
-     "frontier",
-     "needs"
+     "needs",
+     "quality",
+     "search"
     ],
-    "tasks_added": 5,
+    "tasks_added": 0,
     "skipped": null,
-    "rest_hours": 0
+    "rest_hours": 12
    }
   },
   "package": {
@@ -23347,5 +23335,5 @@
    ]
   }
  },
- "next_discovery": "Next: draft-review sweep 08:40Z and demand-questions 08:59Z (2 Dec); on 3 Dec 06:00Z open PRs for ACQ-417 (star ratings, verified), ACQ-418 (who-to-call caregiver help) and ACQ-419 (home health agency choice); ACQ-420/421 from 4 Dec. Waiting on Joseph: merge of package #143 (10 PRs incl. new guide #148); EPL programme proposal (ops/proposals/epl-program-proposal.md) and em-1128a for the operator."
+ "next_discovery": "Next: sweeps draft-review 08:40Z and demand-questions 08:59Z, project step 12:00Z, ACQ-377 (couple guide) after 15:45Z, monitor 15:28Z, package cut 3 Dec 05:00Z. ACQ-393 waits for ilga.gov to answer from the worker environment."
 }
