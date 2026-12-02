@@ -330,6 +330,25 @@
    "found_utc": "2026-12-01T23:51Z",
    "not_before_utc": "2026-12-02T16:00Z",
    "note": "Supervisor set not_before 16:00Z on 1 Dec (commit 2db227e: queued for 2 Dec). Held as waiting_on_data until then so the helper stops counting it as ready work; sessions at 00:03Z and 00:05Z were started only for it. Also: closing #127 is not among the worker's authorized GitHub actions (only opening review PRs), so that part goes to the supervising session."
+  },
+  {
+   "id": "ACQ-408",
+   "task": "Live-page fix (BUILD WHAT YOU FIND, from F50): put the appeal deadline and the two ways to contest into the short answer of illinois-assisted-living-involuntary-move-out, from text already on the page and its cited IDPH form, as a small review PR against main; independent reader verifies the changed sentence.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "plan",
+   "key": "frontier-f50-move-out-deadline-first-screen",
+   "evidence": "CDC CERC manual, 'Messages and Audiences' (2018; read 2 Dec 2026): 'Keep the first messages simple and only include immediately relevant information. Do not start out with a lot of background.' and 'Create action steps in threes or fours'. Live and main page read 2 Dec 2026: the short answer gives the 30-day notice and the right to stay during an appeal but not the 10-day hearing-request deadline or the phone number; both appear only in the second section. The answer text is unchanged since publication (ae266a5, 23 Nov 2026).",
+   "expected_tour_acquisition_value": "A family facing a move-out notice sees the deadline and whom to call on the first screen, so the guide does its job for a reader acting under time pressure and earns trust before the care-fit and tour steps.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main from claude/<name> changing only the answer of that guide (plus built files), build and every suite passing, quotation checker FOUND, independent reader's check recorded in ops/reviews/live/illinois-assisted-living-involuntary-move-out.md; PR in the conversion lane's open_prs",
+   "score": 12.0,
+   "status": "ready",
+   "found_utc": "2026-12-02T05:20Z"
   }
  ],
  "completed": [
@@ -12083,9 +12102,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf7sUzjxM5qn5CNqCg",
-   "utc": "2026-12-02T05:19Z",
+   "utc": "2026-12-02T05:21Z",
    "since_utc": "2026-12-02T05:16Z",
-   "productive_min": 3
+   "productive_min": 5
   },
   "monitor": {
    "last_utc": "2026-12-02T03:28Z"
@@ -17477,9 +17496,20 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 12,
    "exhausted_max_hours": 96,
-   "exhausted_until_utc": "2026-12-02T17:15Z",
-   "empty_streak": 1,
+   "exhausted_until_utc": "",
+   "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-02T05:21Z",
+     "run": "cse_014eaiSf7sUzjxM5qn5CNqCg",
+     "key": "frontier-f50",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 1,
+     "result": "Read 2 Dec 2026: CDC CERC manual 'Messages and Audiences' (2018 PDF): first messages simple, no background first, three action steps, positives, repeat. Applied to live move-out, rehab comparison and fast-appeal guides. Move-out short answer lacks the 10-day hearing deadline and IDPH phone (only in section 2): ACQ-408…",
+     "verdict": "act"
+    },
     {
      "utc": "2026-12-02T05:19Z",
      "run": "cse_014eaiSf7sUzjxM5qn5CNqCg",
@@ -19070,17 +19100,6 @@
      "candidates": 1,
      "added": 1,
      "result": "Read 2026-11-27: Medicare.gov joining-a-plan (Open Enrollment Oct 15-Dec 7, coverage from Jan 1; MA Open Enrollment Jan 1-Mar 31 only for people already in MA), special-enrollment-periods (institution SEP lasts while living in the institution and 2 full months after moving out; new-address SEP), SNF coverage (MA may w…",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-11-27T06:32Z",
-     "run": "cse_014eaiSeY3WV1Qzjy2ZNkkuN",
-     "key": "frontier-f01",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 1,
-     "result": "Read 2026-11-27: web results for 'signs aging parent needs help holiday visit' and 'noticed changes in mom at Thanksgiving ... assisted living Evanston' (provider and chain blogs, including North Shore town pages of a senior-living chain; no official Illinois page); live guides on main and drafts (no page for the mome…",
      "verdict": "act"
     }
    ],
@@ -20843,9 +20862,14 @@
      "evidence": "Search Console 25 Nov: Medicare nursing-home queries dominate; the two guides serve families acting against a deadline; F28 read the Clear Communication Index but not CERC's time-pressure guidance.",
      "output": "The note in ops/strategy/; one wording fix as a review branch (BUILD WHAT YOU FIND) or 'nothing to apply' with why.",
      "why": "LEARN.md step 5: one in three from a field not touched.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-02T05:15Z",
-     "added_by": "cse_014eaiScFBSNN9PzNQxe9rrt"
+     "added_by": "cse_014eaiScFBSNN9PzNQxe9rrt",
+     "verdict": "act",
+     "explored_utc": "2026-12-02T05:21Z",
+     "run": "cse_014eaiSf7sUzjxM5qn5CNqCg",
+     "added": 1,
+     "result": "Read 2 Dec 2026: CDC CERC manual 'Messages and Audiences' (2018 PDF): first messages simple, no background first, three action steps, positives, repeat. Applied to live move-out, rehab comparison and fast-appeal guides. Move-out short answer lacks the 10-day hearing deadline and IDPH phone (only in section 2): ACQ-408 adds one sourced sentence via review PR. Rehab comparison has no deadline to lead with; fast-appeal already leads with it. Act. Note ops/strategy/F50-cerc-first-screen.md."
     },
     {
      "id": "F51",
