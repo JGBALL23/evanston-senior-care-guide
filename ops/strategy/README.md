@@ -114,3 +114,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F35 RUSA reference interview guidelines (2 Dec 2026): watch. The question behind 'does Medicare pay' (how we pay) sits in section 7 of 11 of the top guide; a jump line under the short answer was built and passed every suite but one: check-guides.js allows a section id on no other guide. Reopens when that assertion is widened. ops/strategy/F35-reference-interview.md
 - F37 W3C WAI older users (2 Dec 2026): contrast of secondary text 3.88:1 -> PR #142 (act).
 - F38 Evanston pharmacies (2 Dec 2026): no published route for outside resources (drop).
+- L22 Levy / Aging Well (2 Dec 2026): presenter and Expo vendor interest forms -> handoff for Joseph (act).
