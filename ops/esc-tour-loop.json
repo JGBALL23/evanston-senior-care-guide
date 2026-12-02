@@ -12285,9 +12285,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
-   "utc": "2026-12-02T06:20Z",
+   "utc": "2026-12-02T06:21Z",
    "since_utc": "2026-12-02T05:41Z",
-   "productive_min": 19,
+   "productive_min": 20,
    "deliverables": [
     "pr:#145",
     "guide:drafts 7e81a53",
@@ -17714,6 +17714,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-02T06:21Z",
+     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "key": "frontier-f65",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "2 Dec 2026: Main Street Evanston home page read: business directory, news/event listing submissions, paid banners, shopping newsletter; no resident/senior resources or outside guides. Downtown Evanston: no connection / 503; Evanston Chamber: host unresolvable from this environment; not read. Drop; reopens if Downtown …",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-02T06:20Z",
      "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
      "key": "frontier-f64",
@@ -19306,17 +19317,6 @@
      "added": 0,
      "result": "Read 27 Nov 2026: main data/indexnow-ledger.json (33 URLs submitted, last 18 Nov 00:28Z), tools/publish.py (submits changed URLs by page hash; no longer the publish path), _dist on main (3 URLs never announced, 21 changed since submission); Netlify 24 h: bingbot 2 req, Googlebot 2, referrers bing.com 1 and google.com …",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-11-27T20:13Z",
-     "run": "cse_014eaiSeGWreJzfEyfVMTtWN",
-     "key": "frontier-f16",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "27 Nov 2026: exact-phrase searches for the domain and the site name return no page naming it; target pages read directly (Evanston Dementia Friendly resources, Glenview PL older-adult resources, Open Communities resources, Wilmette PL) carry no mention; referral visitors 0 in every scoreboard.daily row 22-27 Nov. plac…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -21333,9 +21333,14 @@
      "evidence": "Reach is the bottleneck; F57 dropped ward newsletters for lack of a route; business associations have not been read.",
      "output": "The note in ops/strategy/; a prepared listing request for the operator only where a free published route exists, otherwise drop with why.",
      "why": "LEARN.md step 5: keep six L questions open, alternating TEACHER and COMPANY; fields not yet touched.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-02T06:07Z",
-     "added_by": "cse_014eaiSbPiNUsSWJ2DuuJSq4"
+     "added_by": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "verdict": "drop",
+     "explored_utc": "2026-12-02T06:21Z",
+     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "added": 0,
+     "result": "2 Dec 2026: Main Street Evanston home page read: business directory, news/event listing submissions, paid banners, shopping newsletter; no resident/senior resources or outside guides. Downtown Evanston: no connection / 503; Evanston Chamber: host unresolvable from this environment; not read. Drop; reopens if Downtown Evanston or the Chamber can be read and publishes a free resident-resources listing. Note ops/strategy/F65-business-associations.md."
     },
     {
      "id": "F66",
