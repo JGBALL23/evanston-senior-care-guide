@@ -1,0 +1,7 @@
+# F76: Medicare booklet 02174 on assisted living, against our pages
+
+2 Dec 2026 (session cse_014eaiSbPiNUsSWJ2DuuJSq4). Read: "Your Guide to Choosing a Nursing Home or Other Long-Term Services & Supports" (CMS 02174, revised October 2019), the passages on assisted living. They cover: check other options before a nursing home; Part A doesn't cover "Custodial care if that's the only care you need"; group living arrangements (residential care and assisted living), where "Whether they offer nursing services or help with medications varies by state" and residents "pay a regular monthly rent and additional fees depending on the type of personal care services they get"; CCRCs; subsidized senior housing; paying with long-term care insurance or personal resources.
+
+## Applied: nothing to apply
+
+Each point is already on the live pages from newer or Illinois-specific sources: levels-of-senior-care-explained, does-medicare-pay-for-senior-care, the quote checklist (base rate and extra fees), illinois-life-plan-contracts (CCRCs), long-term-care-insurance-assisted-living-illinois and life-insurance-pay-for-assisted-living-illinois. The booklet is from 2019, so a 2019 national line would be weaker than what the pages cite. Its one assisted-living question that the pages lack, whether nursing services and medication help are offered, depends on the Illinois rule in Part 295 (ilga.gov, unreachable from here, see ACQ-393).
