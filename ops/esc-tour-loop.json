@@ -12208,7 +12208,7 @@
    "holder": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
    "utc": "2026-12-02T05:49Z",
    "since_utc": "2026-12-02T05:41Z",
-   "productive_min": 6,
+   "productive_min": 7,
    "deliverables": [
     "pr:#145"
    ]
@@ -17627,6 +17627,17 @@
     {
      "utc": "2026-12-02T05:49Z",
      "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "key": "frontier-f58",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "2 Dec 2026: levels-of-senior-care-explained has one doctor sentence and no questions to bring; NIA pages found by search (choose a nursing home or other LTC facility; Alzheimer's caregiving finding LTC; what to tell the doctor; Talking With Your Doctor) all return HTTP 405 to curl and web fetch; nia.nih.gov is not in …",
+     "verdict": "watch"
+    },
+    {
+     "utc": "2026-12-02T05:49Z",
+     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
      "key": "frontier-f57",
      "avenue": "frontier",
      "lane": null,
@@ -19217,17 +19228,6 @@
      "added": 0,
      "result": "Read 27 Nov 2026: web results for 'Evanston senior services' (City of Evanston pages first, then the library directory, BBB and commercial directories); City Senior Services page (Access Evanston; Senior Services Division as the first contact; Levy Center; Evanston LTC Ombudsman 847-448-8696; it says the office gives …",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-11-27T18:34Z",
-     "run": "cse_014eaiSbgkYkmzevMK2yQoyV",
-     "key": "channels-sralab-life-center-resource-lists",
-     "avenue": "channels",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "Read 27 Nov via WebFetch: sralab.org LIFE Center 'Listing: Advance Directives Forms' (reviewed 1 Jul 2026) and 'Listing: Assisted Living Facilities, Chicago metropolitan area' (reviewed 8 Jul 2026). Both list only government forms/pages and providers' own sites; no independent guides; no suggestion route except phone …",
-     "new_evidence": "R3 said no public resource list; two public LIFE Center lists surfaced in 27 Nov searches"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -21125,9 +21125,14 @@
      "evidence": "The care-fit assessment and levels guide sit on the tour path; no note has read NIA's family guidance; NIA is a federal source our citation rules accept.",
      "output": "The note in ops/strategy/; one sourced line as a review branch, or 'nothing to apply' with why.",
      "why": "LEARN.md step 5: TEACHER; one source that can change a live page the same session.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-02T05:37Z",
-     "added_by": "cse_014eaiSf7sUzjxM5qn5CNqCg"
+     "added_by": "cse_014eaiSf7sUzjxM5qn5CNqCg",
+     "verdict": "watch",
+     "explored_utc": "2026-12-02T05:49Z",
+     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "added": 0,
+     "result": "2 Dec 2026: levels-of-senior-care-explained has one doctor sentence and no questions to bring; NIA pages found by search (choose a nursing home or other LTC facility; Alzheimer's caregiving finding LTC; what to tell the doctor; Talking With Your Doctor) all return HTTP 405 to curl and web fetch; nia.nih.gov is not in check-guides.js PRIMARY_HOSTS (premise wrong). Watch: reopens when nia.nih.gov is an allowed host (supervisor decision, with ACQ-396's alz.org) and its pages can be read. Note ops/strategy/F58-nia-talking-with-doctors.md."
     },
     {
      "id": "F59",
