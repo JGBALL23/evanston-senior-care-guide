@@ -265,6 +265,9 @@ SRC = {
     "iac_295_200": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.200 \u2014 '
                     'Definitions (assisted living and shared housing)',
                     'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950A02000R.html'),
+    "ilcs_aoa_404": ('Illinois Act on Aging, 20 ILCS 105/4.04 \u2014 Long Term Care '
+                     'Ombudsman Program',
+                     'https://ftp.ilga.gov/ILCS/Ch%200020/Act%200105/002001050K4.04.html'),
     "iac_295_4010": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.4010 \u2014 '
                      'Service Plan (assisted living and shared housing)',
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950D40100R.html'),
@@ -12009,15 +12012,16 @@ GUIDES = [
                    "is a resident in their own right. The state&rsquo;s rules require a "
                    "written service plan for each resident and a contract that states "
                    "the base rate and the fee schedules for additional services, so ask "
-                   "each building for both parents&rsquo; charges in writing; the law "
-                   "does not set a price for a second person. The Act&rsquo;s limits on "
+                   "each building for both parents&rsquo; charges in writing; no Illinois "
+                   "law or rule read for this guide sets a price for a second person. The Act&rsquo;s limits on "
                    "who may be accepted or stay are written about each resident: when "
                    "the services available to one parent are no longer adequate to meet "
                    "that parent&rsquo;s needs, the Act says that parent&rsquo;s residency "
                    "shall be terminated. Ask before you sign what would then happen for "
                    "the other parent."),
         "sources": srcs("ilcs_al_10_repo", "iac_295_200", "iac_295_4010", "iac_295_2030",
-                        "ilcs_al_75", "ilcs_al_150", "idoa_ombudsman"),
+                        "ilcs_al_75", "ilcs_al_150", "idoa_ombudsman",
+                        "ilcs_aoa_404"),
         "body": [
             ("Sharing one apartment is allowed", [
                 "<p>Illinois licenses assisted living and shared housing "
@@ -12034,13 +12038,18 @@ GUIDES = [
                 "consistent with a social model that is based on the premise that the "
                 "resident's unit in assisted living and shared housing is his or her "
                 "own home&rdquo;.</p>",
-                "<p>Two kinds of building are outside this Act. A nursing home is one, "
-                "though the Act adds: &ldquo;However, a facility licensed under any of "
-                "those Acts may convert distinct parts of the facility to assisted "
-                "living.&rdquo; So one campus can hold both a nursing home licence and "
-                "an assisted living licence; ask whether a campus you are considering "
-                "does, because that can keep a couple on one site when their needs "
-                "differ. The other is &ldquo;A supportive living facility as described "
+                "<p>The Act&rsquo;s definition of an assisted living establishment "
+                "excludes twelve kinds of building; two matter most here. A nursing "
+                "home is one, though the Act adds: &ldquo;However, a facility licensed "
+                "under any of those Acts may convert distinct parts of the facility to "
+                "assisted living.&rdquo; So one campus can hold both a nursing home "
+                "licence and an assisted living licence; ask whether a campus you are "
+                "considering does, because that can keep a couple on one site when "
+                "their needs differ. The same list says that &ldquo;a life care facility "
+                "may apply under this Act to convert sections of the community to "
+                "assisted living&rdquo;; life care communities are explained in "
+                '<a href="/guides/illinois-life-plan-contracts/">the life plan contracts '
+                "guide</a>. The other building that matters here is &ldquo;A supportive living facility as described "
                 "in Section 5-5.01a of the Illinois Public Aid Code.&rdquo; Settings in "
                 "Illinois&rsquo; Supportive Living Program follow that programme&rsquo;s "
                 "own rules, explained in "
@@ -12059,6 +12068,11 @@ GUIDES = [
                 "with bathing, dressing or medication and a parent who needs none will "
                 "therefore have different plans, and the care side of their bills can "
                 "differ.</p>",
+                "<p>The plans do not stay fixed. The rules say: &ldquo;The service plan "
+                "shall be reviewed and revised if necessary immediately after a "
+                "significant change in the resident's physical, cognitive, or "
+                "functional condition&rdquo;. A change in one parent&rsquo;s health "
+                "changes that parent&rsquo;s plan, not the other&rsquo;s.</p>",
             ]),
             ("How a second person is priced", [
                 "<p>No Illinois law or rule read for this guide sets what a second "
@@ -12069,7 +12083,12 @@ GUIDES = [
                 "services to be provided as part of this rate&rdquo;, &ldquo;The fee "
                 "schedules outlining the cost of any additional services&rdquo;, and "
                 "&ldquo;A description of the process through which the contract may be "
-                "modified, amended, or terminated&rdquo;.</p>",
+                "modified, amended, or terminated&rdquo;. The same section requires &ldquo;A "
+                "statement that medical assistance under Article V or Article VI of the "
+                "Illinois Public Aid Code is not available for payment for services "
+                "provided in an establishment&rdquo;: in a licensed assisted living or "
+                "shared housing establishment, Illinois Medicaid will not pay either "
+                "parent&rsquo;s bill.</p>",
                 "<p>Ask each building, and ask for the answers in writing:</p>"
                 '<ul class="res__list">'
                 "<li>What is the base rate for each of them, and is there a separate "
@@ -12104,6 +12123,11 @@ GUIDES = [
                 "by a licensed home health agency, where the establishment and all "
                 "parties agree to the continued residency. The Act states that "
                 "exception for the listed conditions only.</p>",
+                "<p>Every contract must also include &ldquo;A statement detailing the "
+                "admission and residency termination criteria and procedures as set "
+                "forth in the Act and this Part&rdquo;. Read that part of both "
+                "parents&rsquo; contracts before signing, and ask what it means for the "
+                "parent who can stay.</p>",
                 "<p>When a building does want one parent to leave, it has to follow "
                 "the written-notice and appeal process explained in "
                 '<a href="/guides/illinois-assisted-living-involuntary-move-out/">'
@@ -12131,12 +12155,13 @@ GUIDES = [
                 "an Illinois memory care unit tell you?</a></p>",
             ]),
             ("If one parent needs a nursing home", [
-                "<p>When one parent moves to a nursing home and the other stays in "
-                "assisted living or at home, the Medicaid rules for a spouse who "
-                "stays behind are explained, with the state&rsquo;s current figures, "
-                "in "
+                "<p>When one parent moves to a nursing home and the other stays at "
+                "home, the Medicaid rules for a spouse who stays behind are explained, "
+                "with the state&rsquo;s current figures, in "
                 '<a href="/guides/illinois-medicaid-long-term-care/">Illinois Medicaid '
-                "for nursing home care</a>.</p>",
+                "for nursing home care</a>. That guide does not say how those rules "
+                "apply when the other parent lives in assisted living; ask the DHS "
+                "caseworker before relying on them.</p>",
             ]),
             ("Free help before you decide", [
                 "<p>The Department on Aging&rsquo;s Long-Term Care Ombudsman Program "
@@ -12144,13 +12169,22 @@ GUIDES = [
                 "are considering long-term care facility placement as a long-term care "
                 "option&rdquo;. Reach it through the "
                 "<strong>Senior HelpLine at 1-800-252-8966</strong> (711 TRS).</p>",
+                "<p>That page speaks of long-term care facilities and does not mention "
+                "assisted living. Illinois law gives the Program the job to "
+                "&ldquo;investigate and resolve complaints made by or on behalf of "
+                "residents of long term care facilities, supportive living facilities, "
+                "and assisted living and shared housing establishments&rdquo;, and every "
+                "Illinois assisted living contract must tell residents about the "
+                "Senior HelpLine and the Ombudsman Program. Ask the HelpLine whether an "
+                "ombudsman can help you compare assisted living buildings before a "
+                "move.</p>",
                 "<p>If you are still working out what each parent needs, the "
                 '<a href="/">six-question assessment</a> on this site is a place to '
                 "start.</p>",
             ]),
             ("What this guide could not verify", [
-                "<p>The law sets no price for a second person, so this guide gives "
-                "none; prices are each building&rsquo;s own. The pages read for this "
+                "<p>No Illinois law or rule read for this guide sets a price for a "
+                "second person, so this guide gives none; prices are each building&rsquo;s own. The pages read for this "
                 "guide do not say how Supportive Living settings handle couples, or "
                 "whether a spouse without dementia may live in a memory care unit; "
                 "ask the setting.</p>",
