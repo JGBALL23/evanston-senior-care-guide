@@ -12206,9 +12206,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
-   "utc": "2026-12-02T05:54Z",
+   "utc": "2026-12-02T05:55Z",
    "since_utc": "2026-12-02T05:41Z",
-   "productive_min": 9,
+   "productive_min": 11,
    "deliverables": [
     "pr:#145"
    ]
@@ -17625,6 +17625,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-02T05:55Z",
+     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "key": "frontier-f61",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "2 Dec 2026: digital.gov plain-language guide, Design and Headings pages read (question > statement > topic headings). /guides/ on main: card headings mostly questions, the rest specific statements; title rewrites stay with search-lane evidence. One vague chip label 'Getting oriented' is a CATEGORIES value shared with …",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-02T05:54Z",
      "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
      "key": "frontier-f60",
@@ -19217,17 +19228,6 @@
      "added": 1,
      "result": "Read 27 Nov 2026 via the outlets' own archives (WordPress API, after 2025-11-27): Evanston RoundTable and Evanston Now, ~190 items for senior-care terms. Story types: (1) state enforcement at a licensed long-term-care facility (Albany Care: 7 stories Jan-Nov 2026; an assisted-living abuse case Jun 2026), served by liv…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-11-27T20:00Z",
-     "run": "cse_014eaiSeGWreJzfEyfVMTtWN",
-     "key": "frontier-f11",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 6,
-     "added": 0,
-     "result": "Read 27 Nov 2026: journeycare.org /resources/ and /hospice-locations/ (national-only list, stale, contact form only); secure.aadmm.com find-a-dmm (login widget, unreadable); web results for daily money managers in Evanston/Wilmette/Skokie/Glenview/Winnetka (one Skokie advocacy firm, R4 class); home-modification result…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -21176,9 +21176,14 @@
      "evidence": "L19 read plain-language law, L21 questions asked aloud; no note has read the federal plain-language checklist itself; /guides/ groups 60+ guides into topics.",
      "output": "The note in ops/strategy/; one heading fix as a review branch, or 'nothing to apply' with why.",
      "why": "LEARN.md step 5: alternating TEACHER and COMPANY; keeps six open.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-02T05:40Z",
-     "added_by": "cse_014eaiSf7sUzjxM5qn5CNqCg"
+     "added_by": "cse_014eaiSf7sUzjxM5qn5CNqCg",
+     "verdict": "watch",
+     "explored_utc": "2026-12-02T05:55Z",
+     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "added": 0,
+     "result": "2 Dec 2026: digital.gov plain-language guide, Design and Headings pages read (question > statement > topic headings). /guides/ on main: card headings mostly questions, the rest specific statements; title rewrites stay with search-lane evidence. One vague chip label 'Getting oriented' is a CATEGORIES value shared with pages awaiting port; renaming it on main would break the next port's build. Watch: reopens when no page with that category waits to be ported. Note ops/strategy/F61-plain-language-headings.md."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
