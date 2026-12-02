@@ -120,3 +120,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F41 Township senior services (2 Dec 2026): no listing route found (drop).
 - L23 EAST (2 Dec 2026): checklist already one tap; assessment pre-step is an effort/personalisation trade-off; watch until 30 visitors reach it.
 - F43 AARP caregiving guides (2 Dec 2026): print-by-mail and phone routes need personal data or Joseph; no listing route (drop).
+- F44 First response / service recovery (2 Dec 2026): template already same-day with a recovery line; 'by when' would promise for WP or Joseph (drop).
