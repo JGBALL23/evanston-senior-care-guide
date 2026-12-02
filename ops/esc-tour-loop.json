@@ -12285,9 +12285,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
-   "utc": "2026-12-02T06:09Z",
+   "utc": "2026-12-02T06:10Z",
    "since_utc": "2026-12-02T05:41Z",
-   "productive_min": 14,
+   "productive_min": 17,
    "deliverables": [
     "pr:#145",
     "guide:drafts 7e81a53",
@@ -12295,11 +12295,7 @@
     "review_packet:ops/reviews/assisted-living-money-runs-out-illinois.md",
     "correction:drafts 6babc78",
     "verification:ops/reviews/assisted-living-money-runs-out-illinois.md"
-   ],
-   "current": {
-    "what": "explore:frontier:F62",
-    "since_utc": "2026-12-02T06:07Z"
-   }
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-02T03:28Z"
@@ -17193,9 +17189,10 @@
     "plan_cooldown_hours": 72,
     "open_prs": [
      145,
-     146
+     146,
+     147
     ],
-    "owner_open": 2,
+    "owner_open": 3,
     "cooldown_until_utc": "2026-12-03T06:38Z",
     "last_planned_utc": "2026-11-30T06:38Z",
     "last_plan_result": "Read 30 Nov 2026: outcomes --days 28 (34 genuine visitors, 22 from Facebook; 2 checklist opens, 1 assessment start, 1 tour-form view, 0 inquiries) and the conversion queue (ACQ-262/263 measure the 28 Nov checklist tour line and arrival-tag fix from 12 Dec; ACQ-007 from 5 Dec; PJ05 measures landing …"
@@ -17712,6 +17709,17 @@
    "exhausted_until_utc": "",
    "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-02T06:10Z",
+     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "key": "frontier-f62",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "2 Dec 2026: OES 'Timely Reporting Intervention Packs' (Jan 2023) read: action-oriented to-do lists and subject lines raised sign-up significantly; reminders and peer comparisons showed no significant effect. Applied: the January reminder (.ics and Google link on 3 pages) gets an action title and a 3-step to-do list, r…",
+     "verdict": "act"
+    },
     {
      "utc": "2026-12-02T05:55Z",
      "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
@@ -19305,17 +19313,6 @@
      "added": 0,
      "result": "27 Nov 2026: Google results pages cannot be read from the worker's environment: curl to google.com/search returns a JavaScript redirect stub (no results, no 'People also ask', no AI summary); the WebSearch tool returns links only, without page features; Bing renders 'People Also Ask' and Copilot but is a different eng…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-11-27T20:04Z",
-     "run": "cse_014eaiSeGWreJzfEyfVMTtWN",
-     "key": "frontier-f12",
-     "avenue": "frontier",
-     "lane": "build",
-     "candidates": 4,
-     "added": 1,
-     "result": "Read 27 Nov 2026 via the outlets' own archives (WordPress API, after 2025-11-27): Evanston RoundTable and Evanston Now, ~190 items for senior-care terms. Story types: (1) state enforcement at a licensed long-term-care facility (Albany Care: 7 stories Jan-Nov 2026; an assisted-living abuse case Jun 2026), served by liv…",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -21281,9 +21278,14 @@
      "evidence": "No note has read OES; the checklist PDF and the January reminder are the site's two take-home steps before a tour request.",
      "output": "The note in ops/strategy/; one change as a review branch, or 'nothing to apply' with why.",
      "why": "LEARN.md step 5: keep six L questions open, alternating TEACHER and COMPANY; fields not yet touched.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-02T06:07Z",
-     "added_by": "cse_014eaiSbPiNUsSWJ2DuuJSq4"
+     "added_by": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "verdict": "act",
+     "explored_utc": "2026-12-02T06:10Z",
+     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "added": 0,
+     "result": "2 Dec 2026: OES 'Timely Reporting Intervention Packs' (Jan 2023) read: action-oriented to-do lists and subject lines raised sign-up significantly; reminders and peer comparisons showed no significant effect. Applied: the January reminder (.ics and Google link on 3 pages) gets an action title and a 3-step to-do list, review PR #147, all suites pass (test_reminder_link 35/0). Note ops/strategy/F62-oes-action-to-do-lists.md."
     },
     {
      "id": "F63",
