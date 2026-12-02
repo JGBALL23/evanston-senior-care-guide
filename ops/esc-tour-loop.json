@@ -329,6 +329,25 @@
    "found_utc": "2026-12-01T23:51Z",
    "not_before_utc": "2026-12-02T16:00Z",
    "note": "Supervisor set not_before 16:00Z on 1 Dec (commit 2db227e: queued for 2 Dec). Held as waiting_on_data until then so the helper stops counting it as ready work; sessions at 00:03Z and 00:05Z were started only for it. Also: closing #127 is not among the worker's authorized GitHub actions (only opening review PRs), so that part goes to the supervising session."
+  },
+  {
+   "id": "ACQ-404",
+   "task": "Add one sourced sentence to the live guide illinois-medicaid-look-back-period telling families where to get legal help before moving assets: the free legal assistance the Illinois Department on Aging funds through local Area Agencies on Aging (ilaging.illinois.gov/programs/legalassistance.html), as a small review pull request against main from claude/lookback-legal-help, per ops/strategy/F36-elder-law-firm-pages.md. No firm is named or recommended.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-F36-free-legal-help-line",
+   "priority": 2,
+   "evidence": "F36 read 2 Dec 2026: three North Shore elder law firm sites (Peck Ritchey, Jeffrey P. Story, Pestinger Law) explain transfers only as a reason to book a consultation; IL Dept on Aging Legal Assistance page (illinois.gov, allowed host) read 2 Dec 2026: 'The Illinois Department on Aging provides funding to local Area Agencies on Aging (AAA) to contract with legal aid representatives throughout the State.' grep of main _dist 2 Dec 2026: the look-back guide has no legal-help route. Search Console read 25 Nov: look-back guide 7 impressions, estate-recovery 51.",
+   "expected_tour_acquisition_value": "Gives families weighing a move and asset transfers a free, neutral next step on the money guide they find in search, keeping the site the trusted source they return to before a tour; measured as visits and tour-form views from the look-back guide.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main open with the sentence on illinois-medicaid-look-back-period, build and all suites pass, quotation checker FOUND, verify-live task finished by an independent reader, PR number in planner/lanes[id=search]/open_prs",
+   "score": 4.0,
+   "status": "ready",
+   "found_utc": "2026-12-02T03:31Z"
   }
  ],
  "completed": [
@@ -11952,8 +11971,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe6jVTmMVFrb8oJbMf",
-   "utc": "2026-12-02T03:28Z",
-   "since_utc": "2026-12-02T03:27Z"
+   "utc": "2026-12-02T03:31Z",
+   "since_utc": "2026-12-02T03:27Z",
+   "productive_min": 3
   },
   "monitor": {
    "last_utc": "2026-12-02T03:28Z"
@@ -17331,6 +17351,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-02T03:31Z",
+     "run": "cse_014eaiSe6jVTmMVFrb8oJbMf",
+     "key": "frontier-f36",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 1,
+     "result": "Read 2 Dec 2026: Peck Ritchey (home, /elder-law/, /law-resource-center/), Jeffrey P. Story (/elder-law/, /resources/), Pestinger Law (/elder-law/), IL Dept on Aging Legal Assistance page. Firms explain little (no look-back figure, no Life Plan contracts) and ask for a consultation by phone/form; Story's /resources/ is…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-02T00:54Z",
      "run": "cse_014eaiSeWykTqPsLkD6sXCTZ",
      "key": "frontier-f35",
@@ -18906,16 +18937,6 @@
      "candidates": 1,
      "added": 1,
      "result": "2026-11-25: Netlify logs showed the only Google-referred visit (03:00Z) on illinois-care-facility-complaint, an unaudited live guide; audit added and done (ACQ-085): 2 scope defects corrected in #89 (1cc1b98), verification queued."
-    },
-    {
-     "utc": "2026-11-25T01:17Z",
-     "run": "cse_014eaiSaeYoez1bK3E9MFwz4",
-     "key": "quality-audit-live-cost-guide",
-     "avenue": "quality",
-     "lane": "technical",
-     "candidates": 1,
-     "added": 0,
-     "result": "assisted-living-cost-illinois (main 4dc2468, 2026-11-25): quotecheck 0 quotations, 4 of 10 cited pages unreadable (ilga.gov 210 ILCS 9/15, 9/85, 9/90 and PA 104-0589: connection fails from this environment; WebFetch 503), so the contract-content claims cannot be checked here; not queued as a ready task. Noted for the …"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -20423,9 +20444,14 @@
      "evidence": "S06 (Dream 100) names elder law attorneys as people who meet families at the decision, but no note has read their own pages; Search Console read of 25 Nov 2026 (period 26 Oct-22 Nov): /guides/illinois-medicaid-estate-recovery/ 51 impressions and 1 click, /guides/illinois-medicaid-look-back-period/ 7 impressions, the money questions elder law pages also answer.",
      "output": "The note in ops/strategy/; a prepared handoff in ops/proposals/ only when a page shows a published route for outside resources, otherwise watch or drop with why.",
      "why": "LEARN.md step 5: six L questions open (five were open at 00:51Z on 2 Dec), alternating TEACHER and COMPANY (the newest open one, F35, is a teacher), one in three from a field not touched.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-02T00:49Z",
-     "added_by": "cse_014eaiSeWykTqPsLkD6sXCTZ"
+     "added_by": "cse_014eaiSeWykTqPsLkD6sXCTZ",
+     "verdict": "watch",
+     "explored_utc": "2026-12-02T03:31Z",
+     "run": "cse_014eaiSe6jVTmMVFrb8oJbMf",
+     "added": 1,
+     "result": "Read 2 Dec 2026: Peck Ritchey (home, /elder-law/, /law-resource-center/), Jeffrey P. Story (/elder-law/, /resources/), Pestinger Law (/elder-law/), IL Dept on Aging Legal Assistance page. Firms explain little (no look-back figure, no Life Plan contracts) and ask for a consultation by phone/form; Story's /resources/ is a curated North Shore list with no suggestion route; no published route for a free guide on any page: watch (reopens on an elder-law referral class with replies or a page inviting suggestions). Applied: ACQ-404, a sourced free-legal-help line for the live look-back guide. Not ad…"
     },
     {
      "id": "F37",
