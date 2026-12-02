@@ -222,12 +222,13 @@
    "effort": 3,
    "executor": "worker (research and preparation only)",
    "done_when": "a tested review PR against main with the guide (quotation checker FOUND for every quotation, five checks passing) and an independent reader's packet, or a verdict that the sources do not carry the topic",
-   "status": "waiting_on_data",
+   "status": "ready",
    "not_before_utc": "2026-12-02T15:45Z",
    "not_before": "the DEMAND.md line has been open 30 hours and the 6 AM routine has not written it; a new-page slot is free that Chicago day",
    "priority": 2,
    "score": 4.0,
-   "found_utc": "2026-12-01T12:30Z"
+   "found_utc": "2026-12-01T12:30Z",
+   "note_recheck": "2 Dec 17:25Z: drafts DEMAND.md (e13ac4e) still lists the couples topic under Open, added 1 Dec; the 2 Dec 6 AM routine did not write it (>30 h). Ready."
   },
   {
    "id": "ACQ-393",
@@ -305,7 +306,7 @@
    "executor": "worker (research and preparation only)",
    "done_when": "A new pull request is open with the repository-based check and its test run, #127 is closed as superseded, and decision A in owner_review_needed is rewritten.",
    "lane": "technical",
-   "status": "waiting_on_data",
+   "status": "ready",
    "found_utc": "2026-12-01T23:51Z",
    "not_before_utc": "2026-12-02T16:00Z",
    "note": "Supervisor set not_before 16:00Z on 1 Dec (commit 2db227e: queued for 2 Dec). Held as waiting_on_data until then so the helper stops counting it as ready work; sessions at 00:03Z and 00:05Z were started only for it. Also: closing #127 is not among the worker's authorized GitHub actions (only opening review PRs), so that part goes to the supervising session."
@@ -12627,7 +12628,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdtAwUEtdmRfmjCJAv",
-   "utc": "2026-12-02T17:13Z",
+   "utc": "2026-12-02T17:14Z",
    "since_utc": "2026-12-02T17:12Z",
    "productive_min": 1,
    "deliverables": [
