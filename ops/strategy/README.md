@@ -126,3 +126,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F45 Hospice family pages (2 Dec 2026): signs-list already in the assessment; staffed-nurse step doesn't fit (drop).
 - F47 Adult day enrollment (2 Dec 2026): call-first and needs assessment; no fit under citation rules, no route (drop).
 - F48 Newsletter practitioners, NPR Training and Lenfest (2 Dec 2026): rhythm and identity need a send channel (no list, no new data); the one data-free carry-over is placing the come-back reminder where traffic lands (guide pages), held for ACQ-394 on 4 Jan with the cal-jan count (watch). ops/strategy/F48-newsletter-practitioners.md
+- F49 Two North Shore communities' family resources (2 Dec 2026): both gate their guides behind a form and link no independent guide; our printables are already ungated; a hospital-to-rehab packing list lacks demand evidence (watch). ops/strategy/F49-community-resource-pages.md
