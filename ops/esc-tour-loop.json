@@ -209,28 +209,6 @@
    "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
   },
   {
-   "id": "ACQ-377",
-   "task": "Build the DEMAND.md Open topic 'our parents want to move together, but only one of them needs assisted living or memory care' as a new guide, as a review pull request against main from claude/couple-different-care-needs-illinois (main's check-guides.js has allowed ilga.gov as a citation host since 4 Nov 2026; drafts' copy does not, which is why the 6 AM routine left the topic open on 1 Dec). Sources: the Assisted Living and Shared Housing Act and 77 Ill. Adm. Code 295 on ilga.gov (now readable from worker sessions, ACQ-366), IDPH assisted living pages; occupancy and second-occupant rules only as those sources state them; no community prices. Move the DEMAND.md line to Done is the drafts routine's file: record instead in the task result. Only when the topic is still open and its line has been open more than 30 hours (after 2026-12-02T15:45Z), and only within the day's new-page limit.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "build:couple-different-care-needs-illinois",
-   "evidence": "drafts DEMAND.md ## Open (commit 0cedca0, 1 Dec 2026): four public family questions on a national caregiver Q&A forum (2018-03, 2021-02, 2022-06, 2022-07); its note says it was not drafted because ilga.gov is not an allowed citation host in drafts' check-guides.js. Read 1 Dec 2026: main a376f81 check-guides.js line 63 allows ilga.gov (added 2026-11-04); drafts check-guides.js has no ilga entry. Not covered by any of the 60 guide slugs on main.",
-   "expected_tour_acquisition_value": "Couples who want to move together tour together; an Illinois answer on whether and how a couple with different care needs can live in one assisted living or memory care meets them at the decision step, next to the tour request.",
-   "impact": 4,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker (research and preparation only)",
-   "done_when": "a tested review PR against main with the guide (quotation checker FOUND for every quotation, five checks passing) and an independent reader's packet, or a verdict that the sources do not carry the topic",
-   "status": "ready",
-   "not_before_utc": "2026-12-02T15:45Z",
-   "not_before": "the DEMAND.md line has been open 30 hours and the 6 AM routine has not written it; a new-page slot is free that Chicago day",
-   "priority": 2,
-   "score": 4.0,
-   "found_utc": "2026-12-01T12:30Z",
-   "note_recheck": "2 Dec 17:25Z: drafts DEMAND.md (e13ac4e) still lists the couples topic under Open, added 1 Dec; the 2 Dec 6 AM routine did not write it (>30 h). Ready."
-  },
-  {
    "id": "ACQ-393",
    "task": "Build a guide: how long it takes to move a parent into assisted living in Illinois, step by step (tour, the community's own pre-admission assessment and the physician's certification Illinois requires for licensed assisted living, the contract, move-in), and what makes it faster or slower; Supportive Living and nursing home paths where they differ. Cites the Assisted Living and Shared Housing rules (77 Ill. Adm. Code 295) on ilga.gov, which drafts' check-guides does not allow, so build it as a review pull request against main the way #130 was. Start no earlier than 2 Dec 2026 (Chicago): the day's 4 new pages were built on 1 Dec.",
    "workstream": "build",
@@ -501,19 +479,19 @@
    "found_utc": "2026-12-02T07:15Z"
   },
   {
-   "id": "ACQ-431",
-   "task": "Review couple-different-care-needs-assisted-living-illinois under the review rules",
+   "id": "ACQ-432",
+   "task": "Apply every correction (C-1..C-4) and recommended addition (A-1..A-4) of ops/reviews/couple-different-care-needs-assisted-living-illinois.md to PR #150 in one commit",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:couple-different-care-needs-assisted-living-illinois",
+   "key": "correct:couple-different-care-needs-assisted-living-illinois:1",
    "priority": 1,
-   "evidence": "build commit 47b12cf on claude/couple-different-care-needs-illinois (PR #150)",
-   "expected_tour_acquisition_value": "quality gate before publication",
+   "evidence": "reader packet 2 Dec 2026 (ACQ-431)",
+   "expected_tour_acquisition_value": "the couples guide can go into the next package",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/couple-different-care-needs-assisted-living-illinois.md with its counts and verdict",
+   "done_when": "one commit on claude/couple-different-care-needs-illinois with all corrections and additions, checks pass, quotecheck FOUND; packet line 'Corrections applied'; verify task queued",
    "status": "ready",
-   "found_utc": "2026-12-02T17:23Z"
+   "found_utc": "2026-12-02T17:29Z"
   }
  ],
  "completed": [
@@ -11784,6 +11762,56 @@
    "lesson": "The package was merged 09:49Z but the next monitor ran only at 17:13Z; nothing was lost because the publish task handled the deploy.",
    "done_utc": "2026-12-02T17:13Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-431",
+   "task": "Review couple-different-care-needs-assisted-living-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:couple-different-care-needs-assisted-living-illinois",
+   "priority": 1,
+   "evidence": "build commit 47b12cf on claude/couple-different-care-needs-illinois (PR #150)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/couple-different-care-needs-assisted-living-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-02T17:23Z",
+   "result": "Independent reader (agent in cse_014eaiSdtAwUEtdmRfmjCJAv, fresh context, brief word for word) reviewed couple-different-care-needs-assisted-living-illinois at 47b12cf (PR #150). Quotations checked: 15 (all FOUND). Claims scope-checked: 31. Scope defects: 2 (C-1 Medicaid spouse link said 'assisted living or at home', linked section covers a spouse at home only; C-3 Ombudsman quote is about long-term care facilities, assisted living needs 20 ILCS 105/4.04 and 295.2030(a)(11)). Also C-2 ('two kinds of building' vs twelve exclusions) and C-4 (answer and could-not-verify say 'the law' sets no second-person price). Recommended additions A-1..A-4 (295.2030(a)(16),(a)(17), 9/10 life care conversion, 295.4010(e)). Verdict: publish-ready after corrections.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/couple-different-care-needs-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-02T17:29Z",
+   "minutes": 6
+  },
+  {
+   "id": "ACQ-377",
+   "task": "Build the DEMAND.md Open topic 'our parents want to move together, but only one of them needs assisted living or memory care' as a new guide, as a review pull request against main from claude/couple-different-care-needs-illinois (main's check-guides.js has allowed ilga.gov as a citation host since 4 Nov 2026; drafts' copy does not, which is why the 6 AM routine left the topic open on 1 Dec). Sources: the Assisted Living and Shared Housing Act and 77 Ill. Adm. Code 295 on ilga.gov (now readable from worker sessions, ACQ-366), IDPH assisted living pages; occupancy and second-occupant rules only as those sources state them; no community prices. Move the DEMAND.md line to Done is the drafts routine's file: record instead in the task result. Only when the topic is still open and its line has been open more than 30 hours (after 2026-12-02T15:45Z), and only within the day's new-page limit.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:couple-different-care-needs-illinois",
+   "evidence": "drafts DEMAND.md ## Open (commit 0cedca0, 1 Dec 2026): four public family questions on a national caregiver Q&A forum (2018-03, 2021-02, 2022-06, 2022-07); its note says it was not drafted because ilga.gov is not an allowed citation host in drafts' check-guides.js. Read 1 Dec 2026: main a376f81 check-guides.js line 63 allows ilga.gov (added 2026-11-04); drafts check-guides.js has no ilga entry. Not covered by any of the 60 guide slugs on main.",
+   "expected_tour_acquisition_value": "Couples who want to move together tour together; an Illinois answer on whether and how a couple with different care needs can live in one assisted living or memory care meets them at the decision step, next to the tour request.",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "a tested review PR against main with the guide (quotation checker FOUND for every quotation, five checks passing) and an independent reader's packet, or a verdict that the sources do not carry the topic",
+   "status": "done",
+   "not_before_utc": "2026-12-02T15:45Z",
+   "not_before": "the DEMAND.md line has been open 30 hours and the 6 AM routine has not written it; a new-page slot is free that Chicago day",
+   "priority": 2,
+   "score": 4.0,
+   "found_utc": "2026-12-01T12:30Z",
+   "note_recheck": "2 Dec 17:25Z: drafts DEMAND.md (e13ac4e) still lists the couples topic under Open, added 1 Dec; the 2 Dec 6 AM routine did not write it (>30 h). Ready.",
+   "result": "Built the DEMAND.md Open couples topic (open since 1 Dec, the 6 AM routine did not write it) as guide couple-different-care-needs-assisted-living-illinois on claude/couple-different-care-needs-illinois, commit 47b12cf, review PR #150 against main. Sources read 2 Dec 2026 from ftp.ilga.gov with full certificate validation: 210 ILCS 9/10, 9/75, 9/150; 77 IAC 295.200, 295.4010, 295.2030; IDoA Ombudsman page. Checks: build 69 URLs; test.js 768/768; check-guides.js 5080/5080; all tools suites pass; check-citations 36 dead, all TLS 000 to ilga hosts (known, ACQ-402); check-mobile-nav skipped (websockets); quotecheck 15/15 FOUND. Independent reader packet: publish-ready after corrections (ACQ-431); corrections follow in one task. DEMAND.md is the drafts routine's file: its line should move to Done once the guide is live.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "PR #150 (47b12cf)"
+   },
+   "done_utc": "2026-12-02T17:29Z"
   }
  ],
  "blocked": [],
@@ -11794,7 +11822,7 @@
   "picked": "ACQ-429 done",
   "why": "Worked: demand lane planned, 1 topic added to DEMAND.md Open on drafts (selling a parent's house to pay for care, e13ac4e); stopped: usage-reserve; resume: 10:12Z when the reserve has room for discovery"
  },
- "last_verified_action": "ACQ-430 done 2026-12-02T17:13Z: Package #143 merged 2026-12-02T09:49:45Z (merge 2b35400). All 11 pull requests it contained (#133, #138, #140, #141, #142, #144, #145, #146, #147, #148, #149) …",
+ "last_verified_action": "ACQ-377 done 2026-12-02T17:29Z: Built the DEMAND.md Open couples topic (open since 1 Dec, the 6 AM routine did not write it) as guide couple-different-care-needs-assisted-living-illinois on c…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -12643,16 +12671,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdtAwUEtdmRfmjCJAv",
-   "utc": "2026-12-02T17:26Z",
+   "utc": "2026-12-02T17:29Z",
    "since_utc": "2026-12-02T17:12Z",
-   "productive_min": 1,
+   "productive_min": 7,
    "deliverables": [
-    "verification:2b35400"
-   ],
-   "current": {
-    "what": "ACQ-431",
-    "since_utc": "2026-12-02T17:24Z"
-   }
+    "verification:2b35400",
+    "review_packet:ops/reviews/couple-different-care-needs-assisted-living-illinois.md",
+    "guide:PR #150 (47b12cf)"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-02T17:13Z"
