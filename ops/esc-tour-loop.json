@@ -329,25 +329,6 @@
    "found_utc": "2026-12-01T23:51Z",
    "not_before_utc": "2026-12-02T16:00Z",
    "note": "Supervisor set not_before 16:00Z on 1 Dec (commit 2db227e: queued for 2 Dec). Held as waiting_on_data until then so the helper stops counting it as ready work; sessions at 00:03Z and 00:05Z were started only for it. Also: closing #127 is not among the worker's authorized GitHub actions (only opening review PRs), so that part goes to the supervising session."
-  },
-  {
-   "id": "ACQ-404",
-   "task": "Add one sourced sentence to the live guide illinois-medicaid-look-back-period telling families where to get legal help before moving assets: the free legal assistance the Illinois Department on Aging funds through local Area Agencies on Aging (ilaging.illinois.gov/programs/legalassistance.html), as a small review pull request against main from claude/lookback-legal-help, per ops/strategy/F36-elder-law-firm-pages.md. No firm is named or recommended.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "frontier-F36-free-legal-help-line",
-   "priority": 2,
-   "evidence": "F36 read 2 Dec 2026: three North Shore elder law firm sites (Peck Ritchey, Jeffrey P. Story, Pestinger Law) explain transfers only as a reason to book a consultation; IL Dept on Aging Legal Assistance page (illinois.gov, allowed host) read 2 Dec 2026: 'The Illinois Department on Aging provides funding to local Area Agencies on Aging (AAA) to contract with legal aid representatives throughout the State.' grep of main _dist 2 Dec 2026: the look-back guide has no legal-help route. Search Console read 25 Nov: look-back guide 7 impressions, estate-recovery 51.",
-   "expected_tour_acquisition_value": "Gives families weighing a move and asset transfers a free, neutral next step on the money guide they find in search, keeping the site the trusted source they return to before a tour; measured as visits and tour-form views from the look-back guide.",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main open with the sentence on illinois-medicaid-look-back-period, build and all suites pass, quotation checker FOUND, verify-live task finished by an independent reader, PR number in planner/lanes[id=search]/open_prs",
-   "score": 4.0,
-   "status": "ready",
-   "found_utc": "2026-12-02T03:31Z"
   }
  ],
  "completed": [
@@ -11133,6 +11114,92 @@
    "lesson": "A canvas draws text literally: decode HTML entities before drawing any title; look at every card, not only the new ones.",
    "done_utc": "2026-12-02T00:49Z",
    "minutes": 7
+  },
+  {
+   "id": "ACQ-405",
+   "task": "Verify the sentences commit 75a43b3 on claude/lookback-legal-help (PR #141) changed in the live guide illinois-medicaid-look-back-period",
+   "workstream": "search",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-medicaid-look-back-period:75a43b3",
+   "priority": 1,
+   "evidence": "PR #141, commit 75a43b3 (ACQ-404)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-02T03:37Z",
+   "result": "Independent reader (agent in cse_014eaiSe6jVTmMVFrb8oJbMf) checked 75a43b3 on PR #141: 18/18 quotations FOUND, 7 claims scope-checked, 1 scope defect (legal-aid section addressed the family member without saying the IDoA page does not state who qualifies), 1 recommended addition (IDoA related resources). Reopened. Both applied together in f67816f (ACL page suggested by the reader is not an allowed citation host, so the gap is stated plainly from the IDoA page); one new verify task covers 75a43b3+f67816f.",
+   "verdicts": [
+    "Reopened"
+   ],
+   "sources": [
+    "ops/reviews/live/illinois-medicaid-look-back-period.md"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR #141 75a43b3"
+   },
+   "done_utc": "2026-12-02T03:41Z",
+   "minutes": 5
+  },
+  {
+   "id": "ACQ-406",
+   "task": "Verify the sentences commits 75a43b3 and f67816f on claude/lookback-legal-help (PR #141) changed in the live guide illinois-medicaid-look-back-period",
+   "workstream": "search",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-medicaid-look-back-period:f67816f",
+   "priority": 1,
+   "evidence": "PR #141, commits 75a43b3 (ACQ-404) and f67816f (reader corrections)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-02T03:41Z",
+   "result": "Independent reader (second fresh agent in cse_014eaiSe6jVTmMVFrb8oJbMf) checked 75a43b3+f67816f on PR #141: 20/20 quotations FOUND, 4 cited pages read, scope defect closed (page now says plainly the IDoA page does not state who qualifies), recommended addition verified word for word. Note only: a comma inside the closing quotation mark where the source has a period (accepted by rule (a)). Corrections verified.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "sources": [
+    "ops/reviews/live/illinois-medicaid-look-back-period.md"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR #141 f67816f"
+   },
+   "done_utc": "2026-12-02T03:43Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-404",
+   "task": "Add one sourced sentence to the live guide illinois-medicaid-look-back-period telling families where to get legal help before moving assets: the free legal assistance the Illinois Department on Aging funds through local Area Agencies on Aging (ilaging.illinois.gov/programs/legalassistance.html), as a small review pull request against main from claude/lookback-legal-help, per ops/strategy/F36-elder-law-firm-pages.md. No firm is named or recommended.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-F36-free-legal-help-line",
+   "priority": 2,
+   "evidence": "F36 read 2 Dec 2026: three North Shore elder law firm sites (Peck Ritchey, Jeffrey P. Story, Pestinger Law) explain transfers only as a reason to book a consultation; IL Dept on Aging Legal Assistance page (illinois.gov, allowed host) read 2 Dec 2026: 'The Illinois Department on Aging provides funding to local Area Agencies on Aging (AAA) to contract with legal aid representatives throughout the State.' grep of main _dist 2 Dec 2026: the look-back guide has no legal-help route. Search Console read 25 Nov: look-back guide 7 impressions, estate-recovery 51.",
+   "expected_tour_acquisition_value": "Gives families weighing a move and asset transfers a free, neutral next step on the money guide they find in search, keeping the site the trusted source they return to before a tour; measured as visits and tour-form views from the look-back guide.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main open with the sentence on illinois-medicaid-look-back-period, build and all suites pass, quotation checker FOUND, verify-live task finished by an independent reader, PR number in planner/lanes[id=search]/open_prs",
+   "score": 4.0,
+   "status": "done",
+   "found_utc": "2026-12-02T03:31Z",
+   "result": "Review PR #141 against main (claude/lookback-legal-help, head f67816f): the live look-back guide gains 'Getting legal advice before anything is moved', citing IDoA's Legal Assistance page (AAA-funded legal aid, map tool, its related referral routes), saying plainly the page does not state who qualifies; no firm named. Reviewed 2026-12-02, listed unchanged. All suites pass; quotecheck 20/20; independent reader verified after one reopened scope defect fixed. Goes into the next daily package.",
+   "lesson": "IDoA program pages cite cleanly on illinois.gov; acl.gov and illinoisattorneygeneral.gov are not allowed citation hosts, so scope gaps are stated plainly instead.",
+   "sources": [
+    "https://ilaging.illinois.gov/programs/legalassistance.html",
+    "ops/strategy/F36-elder-law-firm-pages.md"
+   ],
+   "deliverable": {
+    "type": "pr",
+    "ref": "#141"
+   },
+   "done_utc": "2026-12-02T03:43Z"
   }
  ],
  "blocked": [],
@@ -11143,7 +11210,7 @@
   "picked": "ACQ-403 done",
   "why": "Worked: #133 and #138 brought up to main and passing every suite; share cards PR #140 (3 new, 7 live cards fixed); F34, F35 watch; stopped: usage-reserve; resume: reserve room at 02:38Z, package cut 05:00Z"
  },
- "last_verified_action": "ACQ-403 done 2026-12-02T00:49Z: (1) #133 and #138: main 4983546 merged into each branch (no force). #133 build-guides.py: one-line URL change next to main's added SRC entries, both kept; #138…",
+ "last_verified_action": "ACQ-404 done 2026-12-02T03:43Z: Review PR #141 against main (claude/lookback-legal-help, head f67816f): the live look-back guide gains 'Getting legal advice before anything is moved', citing …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -11971,9 +12038,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe6jVTmMVFrb8oJbMf",
-   "utc": "2026-12-02T03:31Z",
+   "utc": "2026-12-02T03:43Z",
    "since_utc": "2026-12-02T03:27Z",
-   "productive_min": 3
+   "productive_min": 10,
+   "deliverables": [
+    "verification:PR #141 75a43b3",
+    "verification:PR #141 f67816f",
+    "pr:#141"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-02T03:28Z"
@@ -16798,8 +16870,10 @@
     "outcome": "impressions, clicks, search visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
-    "open_prs": [],
-    "owner_open": 1,
+    "open_prs": [
+     141
+    ],
+    "owner_open": 2,
     "cooldown_until_utc": "2026-12-03T09:45Z",
     "last_planned_utc": "2026-12-01T09:45Z",
     "last_plan_result": "Search lane planned 1 Dec 2026. Read: a crawl of all 58 URLs in the live sitemap today (every page 200, self-canonical, one JSON-LD block, titles 69-99 and descriptions 133-167 characters; privacy.html has no description, by design not a search page); Make's Search Console read of 25 Nov in this st…"
