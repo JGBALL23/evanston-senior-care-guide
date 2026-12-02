@@ -11895,10 +11895,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-02T19:12Z",
+  "utc": "2026-12-02T19:57Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none (frontier F94 drop)",
-  "why": "Worked: frontier F94 answered (drop: meals guide's first screen already answers eligibility in the state's terms); stopped: no-worthwhile-work within the near-full usage reserve; resume: 20:12Z planner/draft-review, 00:56Z discovery room"
+  "picked": "none worked; ACQ-396 still waiting on decision (alz.org host)",
+  "why": "Worked: draft-review sweep +0 and publish plan +0 (package #143 already merged, live 12:31Z, after-merge done); stopped: no-worthwhile-work; resume: 3 Dec live-page slots and package cut"
  },
  "last_verified_action": "ACQ-435 done 2026-12-02T17:38Z: Second reader check (fresh agent) of 4a140ca: the A-4 sentence now matches 295.4010(e) in scope; quotecheck 19/20 plus the 4.04 quotation found by hand on the …",
  "last_stop": {
@@ -12748,19 +12748,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbYG4ZX5DLPvL16WXG",
-   "utc": "2026-12-02T19:57Z",
-   "since_utc": "2026-12-02T19:57Z",
-   "productive_min": 1,
-   "current": {
-    "what": "plan:publish",
-    "since_utc": "2026-12-02T19:57Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-02T17:13Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbYG4ZX5DLPvL16WXG",
+    "start_utc": "2026-12-02T19:57Z",
+    "end_utc": "2026-12-02T19:57Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: draft-review sweep +0 and publish plan +0 (package #143 already merged, live 12:31Z, after-merge done); stopped: no-worthwhile-work; resume: 3 Dec live-page slots and package cut",
+    "done": 0,
+    "changed": 2,
+    "tasks": "none worked; ACQ-396 still waiting on decision (alz.org host)",
+    "next": "no",
+    "wake_minutes": 343,
+    "next_due_utc": "2026-12-03T02:10Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.9,
+    "budget_used_hours_7d": 14.3,
+    "productive_min": 1,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "draft-review: no draft off main (+0); publish lane: nothing to batch (+0); ACQ-396 waits on Joseph's alz.org host answer (no owner_decisions entry); PJ08 next step is measurement at the monitor (monitor not due until 05:13Z) and its next offer needs a reply first; live-page improvements ACQ-417..424 are held for the 3 Dec daily slots; frontier: none open; fallback not due (resting/no room); usage 3.9 of 4.3 h in 24h, reserve near; GSC read of 25 Nov already recorded",
+    "resume_when": "2026-12-03T00:56Z reserve room; ACQ-417/418/419/422/423/424 at 06:00Z 3 Dec; package cut 05:00Z 3 Dec; monitor 05:13Z",
+    "sweep_due_left": [],
+    "sessions_24h": 19,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": false
+   },
    {
     "run": "cse_014eaiSauZSvzdRJBrQCwGVm",
     "start_utc": "2026-12-02T19:12Z",
@@ -17375,78 +17419,12 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdPgSQaaGzsJPTTs3d",
-    "start_utc": "2026-11-29T19:17Z",
-    "end_utc": "2026-11-29T19:18Z",
-    "launch": "completion of cse_014eaiSe18du6eWQ2mfTS4Az",
-    "outcome": "Worked: re-checked tour program one minute after cse_014eaiSe18du6eWQ2mfTS4Az concluded; nothing new qualifies. stopped: no-worthwhile-work; resume: 30 Nov 05:00Z package cut and 06:00Z Chicago-day caps reset",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none ready",
-    "next": "no",
-    "wake_minutes": 106,
-    "next_due_utc": "2026-11-29T21:34Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.9,
-    "budget_used_hours_7d": 13.5,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "TOURS FIRST order checked at 19:17-19:25Z. (1) Outreach: Gmail drafts 2 of 2 today; professional/caregiver-group proposals at 3 (no more before a reply); R1 closed, R8 at cap, R12 waiting; other referrer classes dropped on the map. (2) Live pages: 3 of 3 today (#107, #108, #111); next slot after 06:00Z. Re-checked the one local query in the 25 Nov Search Console read ('assisted living cost evanston il', 5 impressions, pos 78): already judged by SC3 on 26 Nov as covered by /assisted-living-evanston/ (title and description name costs) and its indexing request for the operator; no new read since 25 Nov. (3) New pages: 0 until 30 Nov (6 today); verified life-insurance page waits for the next ba…",
-    "resume_when": "30 Nov 05:00Z package cut; 30 Nov 06:00Z new Chicago day (live-page, new-page and Gmail-draft slots); SC4 21:34Z; next Make Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 14,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-11-29T19:18Z",
-      "run": "cse_014eaiSdPgSQaaGzsJPTTs3d",
-      "explorations": 0,
-      "avenue_classes": [],
-      "tasks_added": 0,
-      "skipped": "the previous session cse_014eaiSe18du6eWQ2mfTS4Az explored channels, needs and search at 18:58-19:11Z and concluded at 19:16Z, one minute before this session started; repeating those avenues now woul…",
-      "rest_hours": 12
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-02T19:12Z",
+   "written_utc": "2026-12-02T19:57Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-02T20:12Z",
-     "what": "planner cooldown ends"
-    },
-    {
-     "utc": "2026-12-02T20:12Z",
-     "what": "sweep angle draft-review"
-    },
     {
      "utc": "2026-12-03T02:10Z",
      "what": "SC3"
@@ -17462,6 +17440,14 @@
     {
      "utc": "2026-12-03T05:00Z",
      "what": "daily package cut"
+    },
+    {
+     "utc": "2026-12-03T05:13Z",
+     "what": "monitor"
+    },
+    {
+     "utc": "2026-12-03T05:37Z",
+     "what": "sweep angle search-console"
     }
    ]
   },
@@ -17506,7 +17492,7 @@
    "note": "2026-12-02T09:14Z fourth cut of 2 Dec by the ESCG worker (cse_014eaiSc1YtBBBrZB8G2Zyhs, after ACQ-425/426/427/428): #149 merged clean onto f409d42 -> 034532a; build clean (68 URLs), every suite passes (check-mobile-nav not run: websockets); quotecheck va-caregiver-support-program 36/36 FOUND. Earlier: 2026-12-02T05:34Z second cut of 2 Dec by the ESCG worker (cse_014eaiSf7sUzjxM5qn5CNqCg, after ACQ-408/409/410): #144 merged clean onto 3a60e07 -> 9ad93a1; build clean (67 URLs), every suite passes (check-mobile-nav not run: browser); quotecheck 8/8 on the move-out guide. | 2026-12-02T05:01Z morning cut of 2 Dec by the ESCG worker (cse_014eaiScFBSNN9PzNQxe9rrt, ACQ-407): new package #143 from main 4983546 merging #133, #138, #140 (clean), #141 (build-guides.py SRC union: #133's URL line and #141's added idoa_legal entry both kept), #142 (clean) -> 3a60e07; build clean (67 URLs), every suite passes (check-mobile-nav not run: browser); quotecheck 20/20 on the look-back guide; #127 OUT. | 2026-12-02T00:02Z evening cut of 1 Dec by the ESCG worker (cse_014eaiSdKB5Hd5Xjvw8HaKRZ, ACQ-401 from the supervisor): #129 branch at 414aa32 + #135, #130, #131 (build-guides.py SOURCES-LIST UNION, added/removed lines identical to each PR), #132, #134, #136, #139 (clean), #137 (union) -> 79c2970; #133 and #138 OUT (source-line collisions); build clean (67 URLs), every suite passes (check-mobile-nav not run: browser), quotecheck 94/94 FOUND on 7 pages. | 2026-12-01T10:22Z third cut of 1 Dec by the ESCG worker (cse_014eaiSeHp11XgMNnJ9in5uP, after ACQ-243/367/368): new package #129 from main a376f81 merging #128 (Life Plan contracts guide, e061818, Corrections verified); build clean, every suite passes (check-mobile-nav not run: browser), quotecheck 4/4; #127 left OUT as decision A. | 2026-12-01T10:06Z second cut of 1 Dec by the ESCG worker (cse_014eaiSeHp11XgMNnJ9in5uP, after ACQ-366): package #123 merged at 09:50Z, so the package is #127 alone (check-citations.sh supplies the verified ilga",
    "merged_utc": "2026-12-02T09:49Z"
   },
-  "next_discovery": "Next: planner cooldown and draft-review sweep at 20:12Z; usage reserve room for discovery at 00:56Z on 3 Dec; daily package cut from 05:00Z. Frontier list empty after F94 (drop). PJ08 waits on ref-tag measurement at the next monitor and a referrer reply.",
+  "next_discovery": "Next: reserve room 3 Dec 00:56Z, package cut 05:00Z, monitor 05:13Z, live-page improvements ACQ-417..424 from 06:00Z. Waiting on Joseph: decision A (#151) and the alz.org host for ACQ-396.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
