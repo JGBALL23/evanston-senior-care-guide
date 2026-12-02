@@ -12071,8 +12071,9 @@ GUIDES = [
                 "<p>The plans do not stay fixed. The rules say: &ldquo;The service plan "
                 "shall be reviewed and revised if necessary immediately after a "
                 "significant change in the resident's physical, cognitive, or "
-                "functional condition&rdquo;. A change in one parent&rsquo;s health "
-                "changes that parent&rsquo;s plan, not the other&rsquo;s.</p>",
+                "functional condition&rdquo;. A significant change in one parent&rsquo;s "
+                "health means that parent&rsquo;s plan is reviewed, and revised if "
+                "necessary; the other parent&rsquo;s plan is not part of that review.</p>",
             ]),
             ("How a second person is priced", [
                 "<p>No Illinois law or rule read for this guide sets what a second "
