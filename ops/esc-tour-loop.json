@@ -273,23 +273,6 @@
    "owner_question": "May guides cite alz.org's 24/7 Helpline page, for the Helpline only? Yes adds one allowed host and lets two memory care guides point families to the free Helpline and support groups; 1 minute."
   },
   {
-   "id": "ACQ-402",
-   "task": "Citation check for ilga.gov, repository version. The supervising session read #127 line by line on 1 Dec 2026: the certificate part is sound (the intermediate is proven against the system store, the fingerprint is as stated, the scope is ilga.gov only), but #127 will not be merged, because it would send automated requests to www.ilga.gov under a browser user agent, which that site asks automated clients not to do. Prepare the alternative you named: for an ilga.gov citation the script checks the matching file in the repository ILGA provides for automated clients (ftp.ilga.gov over https) with a user agent that names the checker; a citation whose file cannot be matched there stays a failure; the script sends no request to www.ilga.gov. Keep the header rule that certificate validation is never turned off. Open it as a new review-only pull request against main (it changes a check, so it waits for the owner's word), close #127 as superseded, and rewrite decision A in owner_review_needed to say so.",
-   "workstream": "technical",
-   "source": "supervisor",
-   "key": "ilga-citation-check-repository-version",
-   "priority": 3,
-   "evidence": "#127 description, caveat paragraph (worker, 1 Dec 2026): www.ilga.gov answers automated clients with 'Automated Request Blocked' and points them to its file repository. check-citations.sh on main is not part of the publish suites, so nothing that is live depends on this change.",
-   "expected_tour_acquisition_value": "Every package that cites Illinois law waits for a hand check of each law link before it can go live. A checker that verifies them the way the state asks removes that delay from every such package.",
-   "executor": "worker (research and preparation only)",
-   "done_when": "A new pull request is open with the repository-based check and its test run, #127 is closed as superseded, and decision A in owner_review_needed is rewritten.",
-   "lane": "technical",
-   "status": "ready",
-   "found_utc": "2026-12-01T23:51Z",
-   "not_before_utc": "2026-12-02T16:00Z",
-   "note": "Supervisor set not_before 16:00Z on 1 Dec (commit 2db227e: queued for 2 Dec). Held as waiting_on_data until then so the helper stops counting it as ready work; sessions at 00:03Z and 00:05Z were started only for it. Also: closing #127 is not among the worker's authorized GitHub actions (only opening review PRs), so that part goes to the supervising session."
-  },
-  {
    "id": "ACQ-411",
    "task": "Live-page link fix (from F52): the guide illinois-hire-family-member-caregiver (a relative doing the caregiving) links neither /guides/evanston-respite-care/ nor /guides/illinois-family-caregiver-support-program/. After its 28-day window, read its arrivals and next clicks, then a small review PR against main adding one of them to its RELATED entry (or a sentence with a sourced line from the support-program guide), tests re-pinned only if one pins the list.",
    "workstream": "search",
@@ -11877,6 +11860,29 @@
    },
    "done_utc": "2026-12-02T17:37Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-402",
+   "task": "Citation check for ilga.gov, repository version. The supervising session read #127 line by line on 1 Dec 2026: the certificate part is sound (the intermediate is proven against the system store, the fingerprint is as stated, the scope is ilga.gov only), but #127 will not be merged, because it would send automated requests to www.ilga.gov under a browser user agent, which that site asks automated clients not to do. Prepare the alternative you named: for an ilga.gov citation the script checks the matching file in the repository ILGA provides for automated clients (ftp.ilga.gov over https) with a user agent that names the checker; a citation whose file cannot be matched there stays a failure; the script sends no request to www.ilga.gov. Keep the header rule that certificate validation is never turned off. Open it as a new review-only pull request against main (it changes a check, so it waits for the owner's word), close #127 as superseded, and rewrite decision A in owner_review_needed to say so.",
+   "workstream": "technical",
+   "source": "supervisor",
+   "key": "ilga-citation-check-repository-version",
+   "priority": 3,
+   "evidence": "#127 description, caveat paragraph (worker, 1 Dec 2026): www.ilga.gov answers automated clients with 'Automated Request Blocked' and points them to its file repository. check-citations.sh on main is not part of the publish suites, so nothing that is live depends on this change.",
+   "expected_tour_acquisition_value": "Every package that cites Illinois law waits for a hand check of each law link before it can go live. A checker that verifies them the way the state asks removes that delay from every such package.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "A new pull request is open with the repository-based check and its test run, #127 is closed as superseded, and decision A in owner_review_needed is rewritten.",
+   "lane": "technical",
+   "status": "done",
+   "found_utc": "2026-12-01T23:51Z",
+   "not_before_utc": "2026-12-02T16:00Z",
+   "note": "Supervisor set not_before 16:00Z on 1 Dec (commit 2db227e: queued for 2 Dec). Held as waiting_on_data until then so the helper stops counting it as ready work; sessions at 00:03Z and 00:05Z were started only for it. Also: closing #127 is not among the worker's authorized GitHub actions (only opening review PRs), so that part goes to the supervising session.",
+   "result": "Review PR #151 (claude/ilga-citation-repository, f128d92) against main: check-citations.sh maps every ilga.gov citation to its file on ftp.ilga.gov (ILCS documents, /ftp/ paths, Public Act view pages), requests only that file with a user agent naming the checker, and sends nothing to www.ilga.gov; unmapped or missing files stay FAIL; the Sectigo intermediate is added only after openssl verify against the system store. Test run 2 Dec: 233 citations, all 31 ilga citations 200, 2 dead (truleeevanston.com 403, pre-existing). Decision A rewritten. Closing #127 is not among the worker's GitHub actions: left for the supervising session (named in decision A).",
+   "deliverable": {
+    "type": "pr",
+    "ref": "151"
+   },
+   "done_utc": "2026-12-02T17:38Z"
   }
  ],
  "blocked": [],
@@ -11887,7 +11893,7 @@
   "picked": "ACQ-429 done",
   "why": "Worked: demand lane planned, 1 topic added to DEMAND.md Open on drafts (selling a parent's house to pay for care, e13ac4e); stopped: usage-reserve; resume: 10:12Z when the reserve has room for discovery"
  },
- "last_verified_action": "ACQ-434 done 2026-12-02T17:37Z: Replaced the A-4 follow-on sentence with the reader's scoped wording (295.4010(e): significant change, reviewed and revised if necessary) in commit 4a140ca on …",
+ "last_verified_action": "ACQ-402 done 2026-12-02T17:38Z: Review PR #151 (claude/ilga-citation-repository, f128d92) against main: check-citations.sh maps every ilga.gov citation to its file on ftp.ilga.gov (ILCS docum…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -11922,7 +11928,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "A. #127: nothing for you to decide. The supervising session read it on 1 Dec and is not merging it: it would send automated requests to www.ilga.gov under a browser user agent, which that site asks automated clients not to do. The worker prepares a version that checks the General Assembly's file repository (ACQ-402); that one will need your word, because it changes a check.",
+  "A. #151 (check-citations.sh checks Illinois-law links through ILGA's file repository, never www.ilga.gov; replaces #127, which the supervising session declined): it changes a check, so it waits for your word. Yes = it joins the next package; 1 minute. #127 can then be closed as superseded (supervising session).",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec); two optional calls to offices that publish no email address: New Trier Township social services 847-446-8202 and Village of Northbrook 847-272-5050 about its Senior Housing Resources directory.",
   "FOR THE OPERATOR (nothing for you to do): an indexing request in Search Console for /assisted-living-evanston/ (live with #91 since 28 Nov 21:30Z). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (tested 1 Dec, ACQ-379; all 13 emails sent 18-25 Nov went out that way, 9 from the second identity): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link from growth.json or ops/proposals, then open the sent copy and confirm no google.com/url. The six follow-ups in ops/proposals are rewritten as corrected first emails. Post texts for 2-10 Dec are ready in growth.json. ilga.gov: no browser check needed any more: the /legislation/ilcs/documents/ addresses redirect to /Documents/ for a browser and 404 only for a bare agent (I01, 1 Dec); the one dead statute link is fixed in #133."
  ],
@@ -12736,7 +12742,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdtAwUEtdmRfmjCJAv",
-   "utc": "2026-12-02T17:37Z",
+   "utc": "2026-12-02T17:38Z",
    "since_utc": "2026-12-02T17:12Z",
    "productive_min": 15,
    "deliverables": [
@@ -12745,8 +12751,13 @@
     "guide:PR #150 (47b12cf)",
     "correction:d41cc81",
     "verification:ops/reviews/couple-different-care-needs-assisted-living-illinois.md",
-    "correction:4a140ca"
-   ]
+    "correction:4a140ca",
+    "pr:151"
+   ],
+   "current": {
+    "what": "ACQ-435",
+    "since_utc": "2026-12-02T17:37Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-02T17:13Z"
@@ -17649,12 +17660,13 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
     "open_prs": [
-     127
+     127,
+     151
     ],
-    "owner_open": 1,
-    "cooldown_until_utc": "2026-12-02T10:04Z",
-    "last_planned_utc": "2026-11-29T10:04Z",
-    "last_plan_result": "Checked 29 Nov 2026 on a clone of main f6ef68e (package #102, merged 09:44 UTC): node test.js 768/768 passed; node check-guides.js 3797 passed, 0 failed; check-mobile-nav.py reports the portable suites only. Live sitemap: 49 URLs, every one HTTP 200. check-citations.sh: 173 citations, 15 'dead', al…"
+    "owner_open": 2,
+    "cooldown_until_utc": "2026-12-05T17:38Z",
+    "last_planned_utc": "2026-12-02T17:38Z",
+    "last_plan_result": "Crawled the live site 2 Dec: sitemap 200 with 68 URLs, every page 200, every internal link (15 outside the sitemap) 200; Netlify 404s in the window were scanners (wp-admin, xmlrpc) and one /contact/ and /llms.txt probe; repository suites all pass on main + #150; check-citations with #151: only trul…"
    },
    {
     "id": "conversion",
@@ -17867,6 +17879,7 @@
    }
   ],
   "log": [
+   "2026-12-02T17:38Z technical +0: Crawled the live site 2 Dec: sitemap 200 with 68 URLs, every page 200, every internal link (15 outside the sitemap) 200; Netlify 404s in the window were scanne…",
    "2026-12-02T09:18Z demand +0: Second demand look 2 Dec 2026: checked personal needs allowance, hospice in assisted living, representative payee (all covered in existing guides) and 'parent …",
    "2026-12-02T09:18Z demand +1: Demand pass 2 Dec 2026: GSC 25 Nov read rechecked (Medicare/assisted living queries all covered by existing guides; 'what is a uai screening' is a Virginia ins…",
    "2026-12-02T08:12Z publish +0: Read 2 Dec 2026: drafts vs main build-guides.py slugs (one page not on main: assisted-living-money-runs-out-illinois); its packet carries counts, verdict and '…",
@@ -17905,8 +17918,7 @@
    "2026-11-28T22:16Z publish +1: Drafts holds one guide whose packet qualifies and that is not on main 86b8b6a or in an open publish pull request: medicare-guide-model-dementia-care (ops/revie…",
    "2026-11-28T22:16Z technical +0: Crawl of the live site on 28 Nov 2026 after package #91 went live (main 86b8b6a): sitemap.xml 49 URLs, all HTTP 200, and identical to main's _dist sitemap; rob…",
    "2026-11-28T19:28Z build +0: 28 Nov 2026 pass: evidence the lane names, read in this session. Search Console: the newest read is still Make's 25 Nov 2026 read (period 26 Oct-22 Nov), alrea…",
-   "2026-11-28T18:18Z publish +0: 28 Nov 18:20Z: drafts head 64665a7 (last change 08:29Z) vs batch #90 head effa23b vs main: 13 worker pages not on main, all 13 in #90; GUIDES dicts identical e…",
-   "2026-11-28T07:28Z build +0: 28 Nov 07:3xZ: evidence unchanged since the 27 Nov 19:33Z pass. Make GSC read is still 25 Nov 20:35Z (recorded); every query with >=3 impressions maps to a liv…"
+   "2026-11-28T18:18Z publish +0: 28 Nov 18:20Z: drafts head 64665a7 (last change 08:29Z) vs batch #90 head effa23b vs main: 13 worker pages not on main, all 13 in #90; GUIDES dicts identical e…"
   ],
   "budget_hours_per_day": 4.3,
   "budget_hours_per_week": 0,
