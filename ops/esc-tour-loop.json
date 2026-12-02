@@ -12749,9 +12749,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSetoAov4q6WhHq18Mc",
-   "utc": "2026-12-02T18:30Z",
+   "utc": "2026-12-02T18:31Z",
    "since_utc": "2026-12-02T18:30Z",
-   "productive_min": 1,
+   "productive_min": 2,
    "deliverables": [
     "project:PJ08 build"
    ]
@@ -18197,6 +18197,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-02T18:31Z",
+     "run": "cse_014eaiSetoAov4q6WhHq18Mc",
+     "key": "frontier-f92",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 2 Dec 2026: ilaging.illinois.gov/protectionadvocacy/abuse.html (first step: call the 24-hour APS Hotline 1-866-800-1409, 711; caseworkers investigate; no online report form; no 'elder abuse hotline' wording) and the live guide on main (Short answer gives the same number, hours and 711 plus scope). First screen al…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-02T18:28Z",
      "run": "cse_014eaiSbZUysV62TazL365Ja",
      "key": "frontier-f91",
@@ -19808,16 +19819,6 @@
      "candidates": 2,
      "added": 0,
      "result": "Question: the live guide illinois-nursing-home-preadmission-screening sits at average position 8.5 (42 impressions, 0 clicks) in the Make Search Console read of 25 Nov 2026, and its one named query is 'what is a uai screening' (6 impressions, position 10.5). Does a title or answer change for that query serve families …"
-    },
-    {
-     "utc": "2026-11-30T07:20Z",
-     "run": "cse_014eaiSbYCr8LqoFfqd1ZK8B",
-     "key": "quality-unverified-sentences-live-guides",
-     "avenue": "quality",
-     "lane": null,
-     "candidates": 6,
-     "added": 1,
-     "result": "Read 30 Nov 2026: every live guide on main f6ef68e searched for sentences that say the guide could not verify or find something (about 20 such sentences in 13 guides); for the ones whose answer could sit on an allowed host, the official pages again: IDVA Veterans' Homes pages (already fixed in #116 this session), HFS …"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -22294,9 +22295,14 @@
      "evidence": "Search Console read of 25 Nov 2026 (Make): /guides/illinois-elder-abuse-reporting/ 24 impressions, 0 clicks, position 41.1; query 'elderly abuse hotline illinois' 4 impressions, position 38.8. The guide cites idoa_aps_program; the state's own first screen has not been walked as a family.",
      "output": "The note in ops/strategy/; one sourced first-screen line queued for a live-page slot, or 'nothing to apply' with why.",
      "why": "LEARN.md step 5 (COMPANY after a TEACHER); a page with impressions and no clicks whose first lines may not answer the query.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-02T07:13Z",
-     "added_by": "cse_014eaiSbtYxkZM2Yk27HK2j2"
+     "added_by": "cse_014eaiSbtYxkZM2Yk27HK2j2",
+     "verdict": "watch",
+     "explored_utc": "2026-12-02T18:31Z",
+     "run": "cse_014eaiSetoAov4q6WhHq18Mc",
+     "added": 0,
+     "result": "Read 2 Dec 2026: ilaging.illinois.gov/protectionadvocacy/abuse.html (first step: call the 24-hour APS Hotline 1-866-800-1409, 711; caseworkers investigate; no online report form; no 'elder abuse hotline' wording) and the live guide on main (Short answer gives the same number, hours and 711 plus scope). First screen already matches: nothing to apply. Candidate: add 'hotline' to title; fails the gate on 4 impressions at position ~39 (ranking, not snippet). WATCH: reopens on a GSC read with 10+ impressions at position under 20 for the page or a hotline query, or a state online report route. Note…"
     },
     {
      "id": "F93",
