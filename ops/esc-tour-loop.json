@@ -12206,9 +12206,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
-   "utc": "2026-12-02T05:48Z",
+   "utc": "2026-12-02T05:49Z",
    "since_utc": "2026-12-02T05:41Z",
-   "productive_min": 5,
+   "productive_min": 6,
    "deliverables": [
     "pr:#145"
    ]
@@ -17625,6 +17625,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-02T05:49Z",
+     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "key": "frontier-f57",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "Read 2 Dec 2026: City GovDelivery bulletins of the 9th Ward (13 Feb 2026) and 7th Ward (19 Mar 2026) newsletters; 7th Ward City page 404. Neither has a standing senior/caregiver resource section naming outside guides; outside links only tied to ward business; no published route to suggest items. Cold outreach to an el…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-02T05:48Z",
      "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
      "key": "frontier-f56",
@@ -19217,16 +19228,6 @@
      "added": 0,
      "result": "Read 27 Nov via WebFetch: sralab.org LIFE Center 'Listing: Advance Directives Forms' (reviewed 1 Jul 2026) and 'Listing: Assisted Living Facilities, Chicago metropolitan area' (reviewed 8 Jul 2026). Both list only government forms/pages and providers' own sites; no independent guides; no suggestion route except phone …",
      "new_evidence": "R3 said no public resource list; two public LIFE Center lists surfaced in 27 Nov searches"
-    },
-    {
-     "utc": "2026-11-27T18:33Z",
-     "run": "cse_014eaiSbgkYkmzevMK2yQoyV",
-     "key": "search-advance-directive-illinois-results",
-     "avenue": "search",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "SC read 25 Nov: guide illinois-advance-directive-power-of-attorney 26 impressions, pos 53.3; queries 'illinois advance directive' (3, pos 87), 'advance directive form illinois' (3, pos 68), 'medical power of attorney illinois' (3, pos 23.3). Live title 'Power of Attorney for Health Care in Illinois, Explained' (publis…"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -21107,9 +21108,14 @@
      "evidence": "Ward newsletters reach Evanston households directly; no note has read them; F51 found the City calendar shows no submission route.",
      "output": "The note in ops/strategy/; a prepared suggestion for the operator only where a published route exists, otherwise drop with why.",
      "why": "S11 makes reach the bottleneck; at least every second cycle changes something about reach.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-02T05:37Z",
-     "added_by": "cse_014eaiSf7sUzjxM5qn5CNqCg"
+     "added_by": "cse_014eaiSf7sUzjxM5qn5CNqCg",
+     "verdict": "drop",
+     "explored_utc": "2026-12-02T05:49Z",
+     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "added": 0,
+     "result": "Read 2 Dec 2026: City GovDelivery bulletins of the 9th Ward (13 Feb 2026) and 7th Ward (19 Mar 2026) newsletters; 7th Ward City page 404. Neither has a standing senior/caregiver resource section naming outside guides; outside links only tied to ward business; no published route to suggest items. Cold outreach to an elected office without a route is not one the guide should use. Drop; reopens if a ward newsletter starts a resources section or publishes a submission route. Note ops/strategy/F57-ward-newsletters.md."
     },
     {
      "id": "F58",
