@@ -12158,9 +12158,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf7sUzjxM5qn5CNqCg",
-   "utc": "2026-12-02T05:34Z",
+   "utc": "2026-12-02T05:35Z",
    "since_utc": "2026-12-02T05:16Z",
-   "productive_min": 11,
+   "productive_min": 12,
    "deliverables": [
     "verification:ops/reviews/live/illinois-assisted-living-involuntary-move-out.md",
     "verification:ops/reviews/live/illinois-assisted-living-involuntary-move-out.md",
@@ -17562,6 +17562,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-02T05:35Z",
+     "run": "cse_014eaiSf7sUzjxM5qn5CNqCg",
+     "key": "frontier-f51",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 3,
+     "added": 0,
+     "result": "Read 2 Dec 2026: Evanston Now North Shore Calendar (Add an event -> CitySpark event form); City of Evanston calendar event page (no submission route served; guessed addresses 404); RoundTable submit page 404, none found by search; EPL directory 404 since 1 Dec; Patch needs an account (evaluated before). Calendars take…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-02T05:21Z",
      "run": "cse_014eaiSf7sUzjxM5qn5CNqCg",
      "key": "frontier-f50",
@@ -19152,17 +19163,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Web results read 2026-11-27 for 'adult day care Evanston IL cost Medicaid': aggregator listings and one local provider, no published Evanston price; official route is CCP adult day service. Live guides already cover it: illinois-community-care-program (adult day service section), illinois-pace-program, VA respite/nurs…"
-    },
-    {
-     "utc": "2026-11-27T06:40Z",
-     "run": "cse_014eaiSeY3WV1Qzjy2ZNkkuN",
-     "key": "frontier-f02",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 1,
-     "result": "Read 2026-11-27: Medicare.gov joining-a-plan (Open Enrollment Oct 15-Dec 7, coverage from Jan 1; MA Open Enrollment Jan 1-Mar 31 only for people already in MA), special-enrollment-periods (institution SEP lasts while living in the institution and 2 full months after moving out; new-address SEP), SNF coverage (MA may w…",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -20941,9 +20941,14 @@
      "evidence": "growth.json: posting relies on Facebook groups (several DROP); L08 read a local news sign-up; no note has read the submission rules of public community calendars.",
      "output": "The note in ops/strategy/; a prepared listing text in ops/proposals/ (for the operator) only where a free published route exists, otherwise drop with why.",
      "why": "LEARN.md step 5: S11 makes reach the bottleneck.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-02T05:15Z",
-     "added_by": "cse_014eaiScFBSNN9PzNQxe9rrt"
+     "added_by": "cse_014eaiScFBSNN9PzNQxe9rrt",
+     "verdict": "drop",
+     "explored_utc": "2026-12-02T05:35Z",
+     "run": "cse_014eaiSf7sUzjxM5qn5CNqCg",
+     "added": 0,
+     "result": "Read 2 Dec 2026: Evanston Now North Shore Calendar (Add an event -> CitySpark event form); City of Evanston calendar event page (no submission route served; guessed addresses 404); RoundTable submit page 404, none found by search; EPL directory 404 since 1 Dec; Patch needs an account (evaluated before). Calendars take dated events; we hold none, and listing a resource as an event would misuse the form. Drop; reopens with a dated free public session. Note ops/strategy/F51-community-calendars.md."
     },
     {
      "id": "F52",
