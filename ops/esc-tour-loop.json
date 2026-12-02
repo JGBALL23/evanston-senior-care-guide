@@ -351,6 +351,27 @@
    "note": "Held to the 3 Dec Chicago live-page slot. ACQ-416 verified 31e37e5 (Corrections verified). Before opening: set the guide reviewed date to 2026-12-02 (it has listed 2026-10-18, so the library date stays; check git diff main --stat shows no _dist/guides/index.html), and consider the reader R-addition (CMS points to the State Ombudsman program; cite ilaging ltcombudsman) in the same commit, then one reader check of the changed sentences.",
    "score": 8.0,
    "found_utc": "2026-12-02T06:25Z"
+  },
+  {
+   "id": "ACQ-418",
+   "task": "Add a 'Help for you, the caregiver' line to the live sheet evanston-who-to-call: quote the Illinois Department on Aging's Caregiver Resource Centers sentence (respite, counselling, support groups, training) and link the live guide illinois-family-caregiver-support-program; review PR against main in a live-page slot, reader-checked; keep the printable PDF consistent if it draws from the same text",
+   "workstream": "conversion",
+   "lane": "search",
+   "source": "plan",
+   "key": "improve:who-to-call-caregiver-help",
+   "priority": 2,
+   "evidence": "ops/strategy/F70-idoa-caregiver-pages.md: ilaging.illinois.gov caregiver pages read 2 Dec 2026; the who-to-call sheet has no caregiver-support line though the state lists Caregiver Resource Centers as the caregiver's own help",
+   "expected_tour_acquisition_value": "the most printable local asset becomes complete for the family member doing the caring, who is the one who books tours",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the line, build and every suite pass (test_who_to_call_pdf included), quotation FOUND, reader check verified, number in the lane's open_prs",
+   "status": "waiting_on_data",
+   "not_before_utc": "2026-12-03T06:00Z",
+   "note": "Held to a 3 Dec live-page slot (2 Dec used: #145, #146, #147).",
+   "score": 4.0,
+   "found_utc": "2026-12-02T06:27Z"
   }
  ],
  "completed": [
@@ -12327,9 +12348,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
-   "utc": "2026-12-02T06:26Z",
+   "utc": "2026-12-02T06:27Z",
    "since_utc": "2026-12-02T05:41Z",
-   "productive_min": 22,
+   "productive_min": 23,
    "deliverables": [
     "pr:#145",
     "guide:drafts 7e81a53",
@@ -17757,6 +17778,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-02T06:27Z",
+     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "key": "frontier-f70",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "2 Dec 2026: IDoA caregiver pages read (Support for Caregivers menu, Who are caregivers, Hospital Discharge Planning, Caregiver Resource Centers). Gap: evanston-who-to-call has no line for the caregiver's own help (respite, counselling, training) though the live Family Caregiver Support guide covers it. Queued ACQ-418 …",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-02T06:26Z",
      "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
      "key": "frontier-f69",
@@ -19349,17 +19381,6 @@
      "added": 0,
      "result": "Read 27 Nov 2026: Google autocomplete (suggestqueries) for 8 either-or stems: strong national pairs (assisted living vs nursing home / cost / criteria; vs memory care; vs skilled nursing; vs independent living; home care vs assisted living); Illinois and Evanston variants return no suggestions; Search Console 25 Nov r…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-11-27T20:15Z",
-     "run": "cse_014eaiSeGWreJzfEyfVMTtWN",
-     "key": "frontier-f14",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 4,
-     "added": 0,
-     "result": "27 Nov 2026: candidates memory-care visit questions, two-community cost sheet, Illinois LTC Medicaid application documents, move-in week list. Only the documents list has an official source (HFS 3654 'Additional Financial Information for Long Term Care Applicants', HFS 3191, HFS LTC FAQ on hfs.illinois.gov) and no liv…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -21461,9 +21482,14 @@
      "evidence": "Allowed host; the who-to-call sheet is the most printable local asset; no note has read IDoA's caregiver education pages.",
      "output": "The note in ops/strategy/; one sourced line as a review branch, or 'nothing to apply' with why.",
      "why": "LEARN.md step 5: keep six L questions open, alternating TEACHER and COMPANY.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-02T06:22Z",
-     "added_by": "cse_014eaiSbPiNUsSWJ2DuuJSq4"
+     "added_by": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "verdict": "act",
+     "explored_utc": "2026-12-02T06:27Z",
+     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "added": 1,
+     "result": "2 Dec 2026: IDoA caregiver pages read (Support for Caregivers menu, Who are caregivers, Hospital Discharge Planning, Caregiver Resource Centers). Gap: evanston-who-to-call has no line for the caregiver's own help (respite, counselling, training) though the live Family Caregiver Support guide covers it. Queued ACQ-418 for a 3 Dec live-page slot. Note ops/strategy/F70-idoa-caregiver-pages.md."
     },
     {
      "id": "F71",
