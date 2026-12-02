@@ -12236,12 +12236,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
-   "utc": "2026-12-02T06:00Z",
+   "utc": "2026-12-02T06:03Z",
    "since_utc": "2026-12-02T05:41Z",
    "productive_min": 11,
    "deliverables": [
     "pr:#145",
-    "guide:drafts 7e81a53"
+    "guide:drafts 7e81a53",
+    "project:PJ02 execute"
    ]
   },
   "monitor": {
@@ -17046,7 +17047,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [],
-    "owner_open": 3,
+    "owner_open": 1,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-02T05:44Z",
     "last_plan_result": "Read 2 Dec 2026: Google autocomplete for 12 new stems (respite care evanston, assisted living waiting list, trial stay, tour what to bring, vs staying home, staff ratio illinois, medication, pets, questions to ask, contract, money runs out, sell house). Passed: 'what happens when money runs out in …",
@@ -21272,7 +21273,7 @@
     "metric": "Mentions or links in local outlets (search and referral visitors with those referrers); replies to pitches.",
     "why": "Frontier F12 (27 Nov 2026): about 190 items in the last 12 months on senior-care terms in the two outlets' archives; recurring story types include state enforcement at a local long-term-care facility (7 stories Jan-Nov 2026) and benefit changes. The 2027 change to retroactive Medicaid found the same day is a fresh, checkable story.",
     "plan": "1 Investigate: which reporters cover these beats, how each outlet takes tips and community contributions (published routes only), what explainer readers lacked in the last stories. 2 Strategy: two or three story angles with the guide's sourced page behind each. 3 Build: the explainer pages (drafts, reader-reviewed) and short pitch drafts for the outreach operator to the outlets' published tip or newsroom addresses, with the standard disclosure. 4 Execute through the operator; follow up once; measure.",
-    "next_step": "On 2 Dec (first session after 06:00Z, a new Chicago day): re-read the RoundTable contact-us page for its published tips route, run the Gmail in:sent duplicate check, and create the Gmail draft of em-1128a (text in growth.json) for the operator, unless the operator has sent it; em-1128b a few days after A is sent. Then measure per_tag em-1128a/em-1128b and evanstonroundtable.com referrers at each monitor; one follow-up 14 days after a send; angle C only once ilga.gov is readable.",
+    "next_step": "Operator sends em-1128a from Gmail's own window (state.json action or Gmail in:sent to the RoundTable domain); then em-1128b a few days later; measure per_tag em-1128a and RoundTable referrers at monitors.",
     "kill_when": "Three well-founded pitches with no reply or use within 6 weeks.",
     "stage": "execute",
     "status": "waiting",
@@ -21314,10 +21315,16 @@
       "run": "cse_014eaiSdksQNGx7TMD4ZGP2L",
       "result": "Execute check, 1 Dec 2026. Both tip pages are live (curl 200 on 1 Dec 2026): /guides/illinois-medicaid-pending-nursing-home/ states the HFS two-month rule from 1 January 2027 with the HFS quotation, and /guides/noticed-changes-in-parent-holiday-visit/ is live, so the go_conditions of em-1128a and em-1128b are both met. Neither tip has been sent: state.json actions hold no em-1128a/b entry; Gmail in:sent to the RoundTable domain shows only the earlier letters-route essay; no Gmail draft exists to that domain. HFS federal-changes FAQ re-read 1 Dec 2026: \"Effective January 1, 2027, retroactive coverage will be decreased from 3 months to 2 months for all Illinois Medicaid customers.\" holds word for word, so tip A's text is still accurate. per_tag shows no em-1128 visits (nothing sent yet, so no measurement). Gmail drafts: the 2-per-Chicago-day cap for 1 Dec is already used (two referral drafts created earlier today), so the tip A Gmail draft is left for 2 Dec. Tip A is time-critical (worthless after mid-January); tip B is seasonal (early January). Send order for the operator: A first, B a few days later. Angle C still waits on ilga.gov readability.",
       "stage": "execute"
+     },
+     {
+      "utc": "2026-12-02T06:03Z",
+      "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+      "result": "2 Dec 2026: RoundTable contact-us page re-read (published story-tip address); Gmail in:sent duplicate check: only the earlier letters-desk essay; HFS 2027 retroactive-coverage sentence re-read word for word (FOUND); live guide quotes it. No Gmail connector draft created: the 29 Nov addendum forbids connector drafts and ACQ-379 found they corrupt links. Wrote the ready-to-compose text to ops/proposals/em-1128a-roundtable-tip.md for the operator to send from Gmail's own window; em-1128a stays hold until the operator composes it that way.",
+      "stage": "execute"
      }
     ],
-    "not_before_utc": "2026-12-02T06:00Z",
-    "updated_utc": "2026-12-01T14:58Z",
+    "not_before_utc": "2026-12-03T15:00Z",
+    "updated_utc": "2026-12-02T06:03Z",
     "email_results_note": "Not a measurement of the channel (ESCG worker ACQ-379, 1 Dec 2026, ops/research/outreach-email-audit-2026-12-01.md): all 13 outreach emails sent 18-25 Nov showed a google.com/url redirect address as their visible link text, 9 of them came from a second Gmail identity with an unrelated display name, and the essay had an empty phone line. 0 replies and 0 visitors from emails that looked like spam say nothing about whether this channel works. For PJ02: the 18 Nov guest essay to the RoundTable letters desk had the defect and an empty phone line."
    },
    {
