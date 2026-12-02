@@ -11930,7 +11930,7 @@
    "holder": "cse_014eaiSdKB5Hd5Xjvw8HaKRZ",
    "utc": "2026-12-02T00:03Z",
    "since_utc": "2026-12-01T23:57Z",
-   "productive_min": 6,
+   "productive_min": 7,
    "deliverables": [
     "publish_pr:#129 @ 79c2970"
    ]
@@ -17178,9 +17178,9 @@
     "evidence": "cloud.json metrics (per_tag) and scoreboard; state.json actions (the operator's posting plan and cap); opportunity_map channel_yield.",
     "output": "The final post text for the operator's next slot in that channel (step 8b), a similar venue added to the map with its own evidence, or the verdict that the channel is at its cap. Deliverable type post_text or map_item.",
     "why": "Local posts are the only channel with measured visitors so far.",
-    "last_checked_utc": "2026-11-30T00:13Z",
-    "next_check_utc": "2026-12-02T00:13Z",
-    "last_result": "Read 30 Nov 2026: cloud.json scoreboard.daily 22-29 Nov and state.json posts/actions/due/next_actions/posting_cap. Facebook remains the only producing channel: fb-rp-1122 7, fb-nsh-1126 5, fb-lkf-1129 about 4, fb-evsk-1125 3, fb-glv-1124 1 genuine visitors; search 1 a day at most; email and referra…",
+    "last_checked_utc": "2026-12-02T00:03Z",
+    "next_check_utc": "2026-12-04T00:03Z",
+    "last_result": "Read 2 Dec 2026: cloud.json scoreboard.daily 25 Nov-1 Dec and metrics.per_tag; growth.json ready. Facebook remains the only channel producing genuine visitors in the last 7 days (25 Nov 3, 26 Nov 6, 29 Nov 5, 1 Dec 6 from fb-wnk-1201; search 0-1 a day; referral and email 0). No tour-form views or i…",
     "last_added": 0
    },
    {
@@ -17290,6 +17290,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-02T00:03Z channel-yield +0: Read 2 Dec 2026: cloud.json scoreboard.daily 25 Nov-1 Dec and metrics.per_tag; growth.json ready. Facebook remains the only channel producing genuine visitors …",
    "2026-12-01T20:40Z draft-review +0: Read 1 Dec 2026: drafts build-guides.py vs main: one drafts page not on main (illinois-hire-family-member-caregiver); its packet ops/reviews/illinois-hire-fami…",
    "2026-12-01T17:03Z publish-ready +0: Checked 1 Dec 2026: slugs in build-guides.py on drafts (0b45fec, 57) against main (a376f81, 60), ops/reviews/ packets, and the 17 open pull requests. One draft…",
    "2026-12-01T17:03Z asset-gaps +0: Checked 1 Dec 2026: the Search Console read of 25 Nov (every query with 3+ impressions already has a live guide, as the last sweep found; no newer read), slugs…",
@@ -17348,8 +17349,7 @@
    "2026-11-26T06:34Z site-health +0: Covered by this session's technical planning crawl (26 Nov): 36 live URLs 200, internal links all resolve, main's suites pass; only bot-blocked third-party pag…",
    "2026-11-26T00:50Z publish-ready +0: 8 drafts not on main, all with packets: 7 already in publish batch #90 at the drafts text they were ported from (latest drafts commits for them predate the 25 …",
    "2026-11-26T00:50Z search-presence +0: Answered from Google data this time (Make Search Console read 25 Nov) instead of the research index: the site appears in Google for national program questions …",
-   "2026-11-26T00:50Z asset-gaps +0: Guide index: main 32, drafts 40 (+ LTC insurance now in batch #90). DEMAND Open has 2 worker topics added 24 Nov 06:34Z (over 30h; the 6 AM routine did not wri…",
-   "2026-11-26T00:41Z live-accuracy +2: quotecheck --all on main 4dc2468 unchanged: 32 live guides, 1 NOT FOUND (pace, corrected in #89), 2 NEAR MATCH (preadmission in #89; VDC audited). 13 packets n…"
+   "2026-11-26T00:50Z asset-gaps +0: Guide index: main 32, drafts 40 (+ LTC insurance now in batch #90). DEMAND Open has 2 worker topics added 24 Nov 06:34Z (over 30h; the 6 AM routine did not wri…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
