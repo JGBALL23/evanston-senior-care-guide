@@ -12475,7 +12475,11 @@
   "lock": {
    "holder": "cse_014eaiSbwdVnKn2TrrNw9aBm",
    "utc": "2026-12-02T08:12Z",
-   "since_utc": "2026-12-02T08:12Z"
+   "since_utc": "2026-12-02T08:12Z",
+   "current": {
+    "what": "plan:publish",
+    "since_utc": "2026-12-02T08:12Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-02T03:28Z"
@@ -17340,9 +17344,9 @@
      143
     ],
     "owner_open": 1,
-    "cooldown_until_utc": "2026-12-02T08:40Z",
-    "last_planned_utc": "2026-12-01T20:40Z",
-    "last_plan_result": "Read 1 Dec 2026: drafts vs main (one page not on main, illinois-hire-family-member-caregiver, already ported in open publish batch #135 with verified packet); no other verified page outside the batch; review PRs waiting (incl. #139 opened this session) go into the 2 Dec package cut, not a new publi…",
+    "cooldown_until_utc": "2026-12-02T20:12Z",
+    "last_planned_utc": "2026-12-02T08:12Z",
+    "last_plan_result": "Read 2 Dec 2026: drafts vs main build-guides.py slugs (one page not on main: assisted-living-money-runs-out-illinois); its packet carries counts, verdict and 'Corrections verified 2026-12-02'; batch #148 (open, clean, in package #143) already holds the corrected text (head 4b62bf6). No other verifi…",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request"
    },
@@ -17616,6 +17620,7 @@
    }
   ],
   "log": [
+   "2026-12-02T08:12Z publish +0: Read 2 Dec 2026: drafts vs main build-guides.py slugs (one page not on main: assisted-living-money-runs-out-illinois); its packet carries counts, verdict and '…",
    "2026-12-02T06:42Z build +0: 2 Dec 06:5xZ: no new evidence since the 05:44Z pass (autocomplete for 12 stems, built assisted-living-money-runs-out-illinois). Search Console read still 25 No…",
    "2026-12-02T05:44Z partnerships +0: Read 2 Dec 2026: opportunity_map items with status act (W1 warm outreach and L1 posting cap: owner and distribution, not referral targets); channel_yield (R1 c…",
    "2026-12-02T05:44Z build +1: Read 2 Dec 2026: Google autocomplete for 12 new stems (respite care evanston, assisted living waiting list, trial stay, tour what to bring, vs staying home, st…",
@@ -17654,8 +17659,7 @@
    "2026-11-28T18:18Z publish +0: 28 Nov 18:20Z: drafts head 64665a7 (last change 08:29Z) vs batch #90 head effa23b vs main: 13 worker pages not on main, all 13 in #90; GUIDES dicts identical e…",
    "2026-11-28T07:28Z build +0: 28 Nov 07:3xZ: evidence unchanged since the 27 Nov 19:33Z pass. Make GSC read is still 25 Nov 20:35Z (recorded); every query with >=3 impressions maps to a liv…",
    "2026-11-28T06:46Z publish +0: Same evidence as the publish-ready sweep 28 Nov 07:10Z: every qualifying drafts page is in batch #90 and unchanged since port; batch and package #91 clean and …",
-   "2026-11-28T06:45Z demand +1: Search Console (25 Nov read, same as last pass): no new uncovered Illinois query. Public questions searched 28 Nov: deducting a parent's assisted living or mem…",
-   "2026-11-27T19:33Z build +0: Second pass this session, no new evidence since 19:1xZ: the one qualifying need (home care vs assisted living) is built, verified and ported to #90; ACQ-118 wa…"
+   "2026-11-28T06:45Z demand +1: Search Console (25 Nov read, same as last pass): no new uncovered Illinois query. Public questions searched 28 Nov: deducting a parent's assisted living or mem…"
   ],
   "budget_hours_per_day": 8,
   "budget_hours_per_week": 0,
