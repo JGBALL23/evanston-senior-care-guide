@@ -2,7 +2,7 @@
   "schema": 1,
   "about": "State for Claude's hourly Evanston Senior Care Guide operator. Public: statuses, venue IDs, tags, times and counts only.",
   "updated_utc": "2026-11-18T23:05Z",
-  "last_run_utc": "2026-12-02T03:36Z",
+  "last_run_utc": "2026-12-02T15:14Z",
   "facebook": {
     "access": {
       "value": "yes",
@@ -172,6 +172,14 @@
       "visible_utc": "2026-12-01T15:21Z",
       "template": "C (assessment, Winnetka hook, #employed)",
       "note": "rules re-read 1 Dec: licensed/insured, disclose with #employed, ads 2-3/week; posted after 15:20Z so 7-day count stays at 5"
+    },
+    {
+      "tag": "fb-evsk-1202",
+      "venue": "group:280339146984145",
+      "status": "live",
+      "utc": "2026-12-02T15:14Z",
+      "template": "B (costs; first line 'Evanston and Skokie families')",
+      "checked_utc": "2026-12-02T15:14Z"
     }
   ],
   "venues": [
@@ -221,9 +229,9 @@
       "rules": "public, no membership questions; no rules posted even for members; business promotions appear in the feed",
       "notes": "1.8K members, about 17 posts a day; no rules (re-read 17 Nov); home-care businesses post there",
       "min_gap_days": 7,
-      "next_ok_utc": "2026-12-02T15:05Z",
+      "next_ok_utc": "2026-12-09T15:30Z",
       "checked_utc": "2026-11-17T14:59Z",
-      "last_post_utc": "2026-11-25T15:05Z"
+      "last_post_utc": "2026-12-02T15:14Z"
     },
     {
       "id": "group:1398934874303150",
@@ -532,7 +540,6 @@
     ]
   },
   "log": [
-    "2026-11-26T15:08Z posted template C to Chicago North Shore What's Happening (fb-nsh-1126), pending admin approval; 5 posts in trailing 7 days (cap reached until 22 Nov post ages out 29 Nov 15:08Z); no org replies",
     "2026-11-26T15:20Z morning lead scan 11 groups, 387 posts, 0 new leads; outreach email paused for Thanksgiving (offices closed), resume Mon 30 Nov",
     "2026-11-26T17:08Z check: fb-nsh-1126 still pending admin approval (this group approved the 15 Nov post after ~11h); no org replies",
     "2026-11-26T19:28Z afternoon lead scan 11 groups, 216 posts, 0 new leads; fb-nsh-1126 still pending; no org replies",
@@ -571,7 +578,8 @@
     "2026-12-01T17:26Z fb-wnk-1201 2h check: live, 0 reactions, 0 comments",
     "2026-12-01T19:31Z Tue afternoon lead scan 11 groups 213 posts 0 leads",
     "2026-12-01T23:31Z Tue evening: wnk/lkf/nsh/evsk 0 reactions 0 comments; lead scan 11 groups 214 posts 0 leads; inbox no org replies",
-    "2026-12-02T03:36Z Tue late lead scan (21:3x Chicago), 11 groups, 174 posts, 0 leads. FB access yes."
+    "2026-12-02T03:36Z Tue late lead scan (21:3x Chicago), 11 groups, 174 posts, 0 leads. FB access yes.",
+    "2026-12-02T15:14Z Wed: posted fb-evsk-1202 (template B costs, Evanston/Skokie) published live; facts re-checked (cost guide shows CareScout 2025 $6,219; medicare.gov long-term care page: not covered incl. assisted living facility); wnk/lkf/nsh/evsk-1125 0/0; Edgewater review still pending; EE post still pending"
   ],
   "next_actions": [
     "Tue ~17:25Z: fb-wnk-1201 2h check",
@@ -698,8 +706,8 @@
     "last_scan_utc": "2026-11-23T15:30Z"
   },
   "due": {
-    "post_next": "2026-12-02T15:10Z",
-    "fb_checks": "2026-12-02T15:10Z",
+    "post_next": "2026-12-03T15:10Z",
+    "fb_checks": "2026-12-02T17:20Z",
     "lead_scan": "2026-12-02T15:10Z",
     "metrics": "2026-11-19T00:05Z",
     "venues": "2026-12-04T15:00Z",
@@ -1260,6 +1268,16 @@
       "venue": "group:1316163449754368",
       "tag": "fb-wnk-1201",
       "kind": "group post (published)",
+      "by": "operator"
+    },
+    {
+      "id": "F-1202-01",
+      "type": "facebook_post",
+      "status": "completed",
+      "utc": "2026-12-02T15:14Z",
+      "venue": "group:280339146984145",
+      "tag": "fb-evsk-1202",
+      "kind": "group post template B",
       "by": "operator"
     }
   ],
