@@ -427,7 +427,7 @@
    "source": "plan",
    "key": "improve:medicare-caregiver-training",
    "priority": 2,
-   "evidence": "ops/strategy/F87-medicare-and-you-2027.md: https://www.medicare.gov/publications/10050-medicare-and-you.pdf read 2 Dec 2026 (p. 37, 39, 59-60). Search Console read 25 Nov 2026: /guides/does-medicare-pay-for-senior-care/ 781 impressions, 0 clicks, position 32.5 (largest page). No live guide mentions the Part B caregiver training benefit.",
+   "evidence": "ops/strategy/F87-medicare-and-you-2027.md: https://www.medicare.gov/publications/10050-medicare-and-you.pdf read 2 Dec 2026 (p. 37, 39, 59-60). Search Console read 25 Nov 2026: /guides/does-medicare-pay-for-senior-care/ 781 impressions, 0 clicks, position 32.5 (largest page). No live guide mentions the Part B caregiver training benefit. Also (F93, 2 Dec 2026): https://www.medicare.gov/coverage/caregiver-training-services, headings 'Who's eligible' and 'Costs': \"Medicare Part B (Medical Insurance) covers caregiver training services if certain conditions apply.\"; training must help \"the patient meet the health and treatment goals\" set with their provider; \"After the Part B deductible, you pay 20% of the Medicare-approved amount.\" (quote check against the page at build time).",
    "expected_tour_acquisition_value": "the site's largest search page answers the one Medicare benefit aimed at the family caregiver, which makes it more useful to the adult children who search it and who later choose a community",
    "impact": 2,
    "confidence": 4,
@@ -12749,9 +12749,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSetoAov4q6WhHq18Mc",
-   "utc": "2026-12-02T18:31Z",
+   "utc": "2026-12-02T18:32Z",
    "since_utc": "2026-12-02T18:30Z",
-   "productive_min": 2,
+   "productive_min": 4,
    "deliverables": [
     "project:PJ08 build"
    ]
@@ -18197,6 +18197,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-02T18:32Z",
+     "run": "cse_014eaiSetoAov4q6WhHq18Mc",
+     "key": "frontier-f93",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 3,
+     "added": 0,
+     "result": "Read 2 Dec 2026: medicare.gov/coverage/caregiver-training-services (Part B covers it when training helps the patient meet treatment goals set with a provider; 20% after the Part B deductible) and the three named live guides on main. None is the right home: VA guide is VA benefits, hire-family guide is state pay progra…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-02T18:31Z",
      "run": "cse_014eaiSetoAov4q6WhHq18Mc",
      "key": "frontier-f92",
@@ -19809,16 +19820,6 @@
      "candidates": 2,
      "added": 0,
      "result": "Question: when a parent moves to assisted living or a nursing home in Illinois, what happens to the house (is it counted for Medicaid, must it be sold, will the state take it)? Is that a decision-stage need with no page of its own? Read 30 Nov 2026 on main _dist: illinois-medicaid-estate-recovery (title 'Is the House …"
-    },
-    {
-     "utc": "2026-11-30T19:28Z",
-     "run": "cse_014eaiScawaCewYZKmGRCzaF",
-     "key": "search-preadmission-screening-uai-query",
-     "avenue": "search",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "Question: the live guide illinois-nursing-home-preadmission-screening sits at average position 8.5 (42 impressions, 0 clicks) in the Make Search Console read of 25 Nov 2026, and its one named query is 'what is a uai screening' (6 impressions, position 10.5). Does a title or answer change for that query serve families …"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -22312,9 +22313,14 @@
      "evidence": "F87 (2 Dec 2026) found the benefit in Medicare & You 2027 p.37 and no live guide naming it; ACQ-423 covers only does-medicare-pay-for-senior-care. Search Console 25 Nov: VA caregiver queries (va caregiver program 6, va comprehensive assistance for family caregivers 6) reach va-caregiver-support-program (84 impressions).",
      "output": "The note in ops/strategy/; one sourced line queued for a live-page slot, or 'nothing to apply' with why.",
      "why": "LEARN.md step 5 (TEACHER after a COMPANY); the family caregiver is the reader of the site's caregiver pages.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-02T07:14Z",
-     "added_by": "cse_014eaiSbtYxkZM2Yk27HK2j2"
+     "added_by": "cse_014eaiSbtYxkZM2Yk27HK2j2",
+     "verdict": "drop",
+     "explored_utc": "2026-12-02T18:32Z",
+     "run": "cse_014eaiSetoAov4q6WhHq18Mc",
+     "added": 0,
+     "result": "Read 2 Dec 2026: medicare.gov/coverage/caregiver-training-services (Part B covers it when training helps the patient meet treatment goals set with a provider; 20% after the Part B deductible) and the three named live guides on main. None is the right home: VA guide is VA benefits, hire-family guide is state pay programs (and has ACQ-411 pending), who-to-call is phone numbers. The one place is ACQ-423 (does-medicare-pay-for-senior-care, 781 impressions); the coverage page was added to its evidence. Note ops/strategy/F93-medicare-caregiver-training-2026-12-02.md."
     },
     {
      "id": "F94",
