@@ -97,3 +97,12 @@ Reopened: the A-4 sentence "A change in one parent's health changes that parent'
 Reader: agent in cse_014eaiSdtAwUEtdmRfmjCJAv
 
 Corrections applied: claude/couple-different-care-needs-illinois 4a140ca, 2026-12-02, cse_014eaiSdtAwUEtdmRfmjCJAv (reopened A-4 sentence replaced with the reader's wording)
+
+## Reader check 2026-12-02 (commit 4a140ca)
+
+Commit 4a140ca on claude/couple-different-care-needs-illinois, read in /tmp/reader-couple-different-care-needs-assisted-living-illinois; it changes one sentence, identically in build-guides.py and _dist/guides/couple-different-care-needs-assisted-living-illinois/index.html. quotecheck: 20 quotations, 19 FOUND, 0 NEAR MATCH, 1 NOT FOUND (no. 21, on the one unreadable page, 20 ILCS 105/4.04, HTTP 000); I fetched that page myself today with full certificate validation (CA bundle plus the Sectigo intermediate): HTTP 200, quotation present word for word, so it holds. I also fetched 77 IAC 295.4010 myself today (HTTP 200); subsection (e) reads as quoted. No link changed in this commit. No repository file changed.
+
+- "A significant change in one parent's health means that parent's plan is reviewed, and revised if necessary; the other parent's plan is not part of that review." Source: 77 Ill. Adm. Code 295.4010 (Service Plan), (e): "The service plan shall be reviewed and revised if necessary immediately after a significant change in the resident's physical, cognitive, or functional condition (see Section 295.4000)." Same scope: each resident's own plan, triggered by a significant change in that resident's condition, revision only if necessary; the sentence matches the wording the previous reader check required.
+Corrections verified
+Reader: agent in cse_014eaiSdtAwUEtdmRfmjCJAv
+Corrections verified: 2026-12-02, agent in cse_014eaiSdtAwUEtdmRfmjCJAv (d41cc81 and 4a140ca)

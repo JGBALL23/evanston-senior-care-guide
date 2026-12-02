@@ -460,21 +460,6 @@
    "note": "After the 2 Dec package; live-page slots for 2 Dec used.",
    "score": 8.0,
    "found_utc": "2026-12-02T07:15Z"
-  },
-  {
-   "id": "ACQ-435",
-   "task": "Verify the corrections to couple-different-care-needs-assisted-living-illinois (the sentence changed by 4a140ca)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:couple-different-care-needs-assisted-living-illinois:4a140ca",
-   "priority": 1,
-   "evidence": "commit 4a140ca on claude/couple-different-care-needs-illinois (PR #150)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-02T17:37Z"
   }
  ],
  "completed": [
@@ -11883,6 +11868,28 @@
     "ref": "151"
    },
    "done_utc": "2026-12-02T17:38Z"
+  },
+  {
+   "id": "ACQ-435",
+   "task": "Verify the corrections to couple-different-care-needs-assisted-living-illinois (the sentence changed by 4a140ca)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:couple-different-care-needs-assisted-living-illinois:4a140ca",
+   "priority": 1,
+   "evidence": "commit 4a140ca on claude/couple-different-care-needs-illinois (PR #150)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-02T17:37Z",
+   "result": "Second reader check (fresh agent) of 4a140ca: the A-4 sentence now matches 295.4010(e) in scope; quotecheck 19/20 plus the 4.04 quotation found by hand on the unreadable page. Corrections verified. PR #150 (head 4a140ca) is publish-ready after corrections with corrections verified: eligible for the next package.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/couple-different-care-needs-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-02T17:38Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -11893,7 +11900,7 @@
   "picked": "ACQ-429 done",
   "why": "Worked: demand lane planned, 1 topic added to DEMAND.md Open on drafts (selling a parent's house to pay for care, e13ac4e); stopped: usage-reserve; resume: 10:12Z when the reserve has room for discovery"
  },
- "last_verified_action": "ACQ-402 done 2026-12-02T17:38Z: Review PR #151 (claude/ilga-citation-repository, f128d92) against main: check-citations.sh maps every ilga.gov citation to its file on ftp.ilga.gov (ILCS docum…",
+ "last_verified_action": "ACQ-435 done 2026-12-02T17:38Z: Second reader check (fresh agent) of 4a140ca: the A-4 sentence now matches 295.4010(e) in scope; quotecheck 19/20 plus the 4.04 quotation found by hand on the …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -12744,7 +12751,7 @@
    "holder": "cse_014eaiSdtAwUEtdmRfmjCJAv",
    "utc": "2026-12-02T17:38Z",
    "since_utc": "2026-12-02T17:12Z",
-   "productive_min": 15,
+   "productive_min": 16,
    "deliverables": [
     "verification:2b35400",
     "review_packet:ops/reviews/couple-different-care-needs-assisted-living-illinois.md",
@@ -12752,12 +12759,9 @@
     "correction:d41cc81",
     "verification:ops/reviews/couple-different-care-needs-assisted-living-illinois.md",
     "correction:4a140ca",
-    "pr:151"
-   ],
-   "current": {
-    "what": "ACQ-435",
-    "since_utc": "2026-12-02T17:37Z"
-   }
+    "pr:151",
+    "verification:ops/reviews/couple-different-care-needs-assisted-living-illinois.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-02T17:13Z"
