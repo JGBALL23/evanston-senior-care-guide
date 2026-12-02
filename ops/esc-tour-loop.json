@@ -12693,9 +12693,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdtAwUEtdmRfmjCJAv",
-   "utc": "2026-12-02T17:32Z",
+   "utc": "2026-12-02T17:33Z",
    "since_utc": "2026-12-02T17:12Z",
-   "productive_min": 10,
+   "productive_min": 12,
    "deliverables": [
     "verification:2b35400",
     "review_packet:ops/reviews/couple-different-care-needs-assisted-living-illinois.md",
@@ -18137,6 +18137,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-02T17:33Z",
+     "run": "cse_014eaiSdtAwUEtdmRfmjCJAv",
+     "key": "frontier-f90",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "Read IDoA CCP page (ilaging.illinois.gov/programs/ccp.html, 2 Dec 2026; CCU and DON sub-pages 404, the map tool is the state's route). Compared with live illinois-community-care-program and evanston-who-to-call on main 2b35400: both already give the HelpLine first, the CCU and map tool, the DON without a score and the…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-02T09:15Z",
      "run": "cse_014eaiSc1YtBBBrZB8G2Zyhs",
      "key": "channels-va-lovell-caregiver-team-referrer",
@@ -19746,16 +19757,6 @@
      "candidates": 3,
      "added": 1,
      "result": "Read 30 Nov 2026: Google autocomplete for 'illinois veterans home' (quincy, manteno, at chicago, lasalle, reviews) and 'state veterans home illinois' ('state veterans home eligibility'); Search Console read of 25 Nov in cloud.json (va-nursing-home-and-respite-care 20 impressions, position 45, 0 clicks); the live secti…"
-    },
-    {
-     "utc": "2026-11-30T07:06Z",
-     "run": "cse_014eaiSbYCr8LqoFfqd1ZK8B",
-     "key": "needs-medicare-plan-when-parent-moves-to-nursing-home",
-     "avenue": "needs",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "Read 30 Nov 2026: Google autocomplete for 'medicare advantage nursing home', 'medicare advantage assisted living', 'institutional special needs plan', 'change medicare plan when moving to nursing home' (no suggestions for the last); build-guides.py on main (f6ef68e) and drafts. Candidates: (A) a guide on what happens …"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -22198,9 +22199,14 @@
      "evidence": "Reachable and allowed; CCUs are the door to in-home help before assisted living.",
      "output": "The note in ops/strategy/; one sourced line queued, or 'nothing to apply' with why.",
      "why": "LEARN.md step 5; sources readable from the worker environment.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-02T06:39Z",
-     "added_by": "cse_014eaiSbPiNUsSWJ2DuuJSq4"
+     "added_by": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "verdict": "drop",
+     "explored_utc": "2026-12-02T17:33Z",
+     "run": "cse_014eaiSdtAwUEtdmRfmjCJAv",
+     "added": 0,
+     "result": "Read IDoA CCP page (ilaging.illinois.gov/programs/ccp.html, 2 Dec 2026; CCU and DON sub-pages 404, the map tool is the state's route). Compared with live illinois-community-care-program and evanston-who-to-call on main 2b35400: both already give the HelpLine first, the CCU and map tool, the DON without a score and the Medicaid enrolment condition, as the state does. Nothing to apply. Note ops/strategy/F90-idoa-care-coordination-units.md."
     },
     {
      "id": "F91",
