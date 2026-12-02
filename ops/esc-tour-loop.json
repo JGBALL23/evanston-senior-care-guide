@@ -11324,10 +11324,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-02T05:15Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-407 done (package #143); ACQ-393 note (ilga.gov unreachable)",
-  "why": "Worked: package #143 cut (5 PRs), contrast fix PR #142, 14 frontier answers (2 act); stopped: no-worthwhile-work; resume: 06:00Z ACQ-400, project step, ACQ-393"
+  "utc": "2026-12-02T05:40Z",
+  "event": "Make controller: completion of cse_014eaiScFBSNN9PzNQxe9rrt",
+  "picked": "ACQ-408 done, ACQ-409 done, ACQ-410 done, ACQ-411 waiting_on_data",
+  "why": "Worked: 8 frontier answers (F48-F55: 2 act, 3 watch, 3 drop), review PR #144 (move-out appeal deadline on first screen, reader-verified twice) added to package #143 by a second cut, ACQ-411 queued for 29 Dec; stopped: time; resume: next session takes F56-F61"
  },
  "last_verified_action": "ACQ-408 done 2026-12-02T05:31Z: Review PR #144 against main (claude/move-out-deadline-first-screen, head e28342d): the move-out guide's short answer now gives the two ways to contest a termin…",
  "last_stop": {
@@ -12178,20 +12178,83 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSf7sUzjxM5qn5CNqCg",
-   "utc": "2026-12-02T05:39Z",
-   "since_utc": "2026-12-02T05:16Z",
-   "productive_min": 18,
-   "deliverables": [
-    "verification:ops/reviews/live/illinois-assisted-living-involuntary-move-out.md",
-    "verification:ops/reviews/live/illinois-assisted-living-involuntary-move-out.md",
-    "pr:#144"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-02T03:28Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSf7sUzjxM5qn5CNqCg",
+    "start_utc": "2026-12-02T05:16Z",
+    "end_utc": "2026-12-02T05:40Z",
+    "launch": "completion of cse_014eaiScFBSNN9PzNQxe9rrt",
+    "outcome": "Worked: 8 frontier answers (F48-F55: 2 act, 3 watch, 3 drop), review PR #144 (move-out appeal deadline on first screen, reader-verified twice) added to package #143 by a second cut, ACQ-411 queued for 29 Dec; stopped: time; resume: next session takes F56-F61",
+    "done": 3,
+    "changed": 14,
+    "tasks": "ACQ-408 done, ACQ-409 done, ACQ-410 done, ACQ-411 waiting_on_data",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-02T06:00Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 5.7,
+    "budget_used_hours_7d": 15.8,
+    "productive_min": 18,
+    "deliverables": [
+     "verification:ops/reviews/live/illinois-assisted-living-involuntary-move-out.md",
+     "verification:ops/reviews/live/illinois-assisted-living-involuntary-move-out.md",
+     "pr:#144"
+    ],
+    "stop_reason": "time",
+    "considered": "frontier F48 watch, F49 watch, F50 act (ACQ-408 -> PR #144), F51 drop, F52 act (ACQ-411), F53 drop, F54 drop, F55 watch; sweep search-console +0 (no new read); package second cut done (#144 into #143); monitor not due (last 03:28Z); plan not due; project discovery not due; fallback: frontier class answered 8 times this session; F56-F61 left open for the next session (worker ended the session early to keep it bounded, not at SESSION_MINUTES)",
+    "resume_when": "now: six frontier questions open (F56-F61); package cut 3 Dec 05:00Z; ACQ-411 on 29 Dec",
+    "sweep_due_left": [],
+    "sessions_24h": 31,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 8,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 2,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f55",
+      "frontier-f54",
+      "frontier-f53",
+      "frontier-f52",
+      "frontier-f51",
+      "frontier-f50",
+      "frontier-f49",
+      "frontier-f48"
+     ],
+     "open_left": 6
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "rechecks: ACQ-393, ACQ-400",
+     "frontier questions: 6",
+     "planning: build",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScFBSNN9PzNQxe9rrt",
     "start_utc": "2026-12-02T04:42Z",
@@ -16786,91 +16849,35 @@
     "projects_stepped": 1,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSfD51uwrdEz93TW2cV",
-    "start_utc": "2026-11-29T05:12Z",
-    "end_utc": "2026-11-29T05:26Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: #91 confirmed live and #90 superseded; package #102 cut (six PRs, second cut added #103); 1 genuine visitor reached the assessment and plan-visit form, 0 tour requests. stopped: no-worthwhile-work; resume: project step 06:00Z",
-    "done": 3,
-    "changed": 9,
-    "tasks": "ACQ-233 done, ACQ-234 done, ACQ-235 done",
-    "next": "no",
-    "wake_minutes": 30,
-    "next_due_utc": "2026-11-29T06:00Z",
-    "plan_due": false,
-    "saturated": [
-     "demand"
-    ],
-    "budget_used_hours_24h": 2.2,
-    "budget_used_hours_7d": 10.3,
-    "productive_min": 9,
-    "deliverables": [
-     "verification:#91 86b8b6a",
-     "publish_pr:#102 b6eb609",
-     "pr:#103 4bf86bf"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "monitor: done (site OK, 1 genuine visitor, 0 tour requests, 0 org replies, GSC read 25 Nov already recorded); after-merge #91: done; package: cut #102 and second cut with #103; search lane: planned twice (+1 ACQ-235 -> PR #103; second look +0: national 3-9 impression pages wait for the measured effect of #98/#103); more links to /assisted-living-evanston/: rejected, first four measured by ACQ-017 after 12 Dec; sweep search-presence: +0 (directories own local results; respite page watch); demand lane saturated (ACQ-212 waits on line A); build cooling until 07:28Z; publish cooling until 10:20Z; technical cooling until 1 Dec 22:16Z; sweeps publish-ready 06:18Z, site-health 06:34Z, search-conso…",
-    "resume_when": "project step due 06:00Z, then sweeps from 06:18Z and backlog discovery at 06:49Z; or the merge of #102",
-    "sweep_due_left": [],
-    "sessions_24h": 17,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-02T05:15Z",
-   "eligible_now": 1,
+   "written_utc": "2026-12-02T05:40Z",
+   "eligible_now": 5,
    "next_due": [
-    {
-     "utc": "2026-12-02T06:00Z",
-     "what": "ACQ-393"
-    },
-    {
-     "utc": "2026-12-02T06:00Z",
-     "what": "ACQ-400"
-    },
     {
      "utc": "2026-12-02T06:00Z",
      "what": "project step"
     },
     {
-     "utc": "2026-12-02T06:02Z",
-     "what": "sweep angle search-console"
-    },
-    {
-     "utc": "2026-12-02T06:05Z",
-     "what": "planner cooldown ends"
-    },
-    {
      "utc": "2026-12-02T06:15Z",
      "what": "sweep angle site-health"
+    },
+    {
+     "utc": "2026-12-02T08:40Z",
+     "what": "sweep angle draft-review"
+    },
+    {
+     "utc": "2026-12-02T08:59Z",
+     "what": "sweep angle demand-questions"
+    },
+    {
+     "utc": "2026-12-02T15:28Z",
+     "what": "monitor"
+    },
+    {
+     "utc": "2026-12-02T15:45Z",
+     "what": "ACQ-377"
     }
    ]
   },
@@ -21087,6 +21094,30 @@
      "status": "open",
      "added_utc": "2026-12-02T05:37Z",
      "added_by": "cse_014eaiSf7sUzjxM5qn5CNqCg"
+    },
+    {
+     "id": "F60",
+     "priority": 3,
+     "lever": "company: Medicare counselors' pages",
+     "question": "LEARN. COMPANY: read the own public pages of the free Medicare counseling sites serving Evanston (the Illinois Senior Health Insurance Program's site finder and the local SHIP site's page, for example at the Levy Senior Center or a township office) as a family meets them: what do they hand families after open enrollment about long-term care and nursing-home coverage, and is there a published route to suggest a free sourced guide as a take-away?",
+     "evidence": "Medicare queries hold most Search Console impressions (25 Nov read); F53 found the hospitals point families to SHIP; no note has read SHIP sites' own pages.",
+     "output": "The note in ops/strategy/; a prepared suggestion for the operator only where a published route exists, otherwise drop with why.",
+     "why": "S11: reach; SHIP counselors meet the families our Medicare guides serve.",
+     "status": "open",
+     "added_utc": "2026-12-02T05:40Z",
+     "added_by": "cse_014eaiSf7sUzjxM5qn5CNqCg"
+    },
+    {
+     "id": "F61",
+     "priority": 3,
+     "lever": "teacher: Plain Writing Act checklists",
+     "question": "LEARN. TEACHER (field not yet read: federal plain-writing practice): read the federal plainlanguage.gov checklist (the 'Checklist for Plain Language' or its guidelines on headings written as questions). Apply it to the /guides/ index a family scans first: are the section headings and guide titles the questions families ask, and which one heading fix fits under BUILD WHAT YOU FIND?",
+     "evidence": "L19 read plain-language law, L21 questions asked aloud; no note has read the federal plain-language checklist itself; /guides/ groups 60+ guides into topics.",
+     "output": "The note in ops/strategy/; one heading fix as a review branch, or 'nothing to apply' with why.",
+     "why": "LEARN.md step 5: alternating TEACHER and COMPANY; keeps six open.",
+     "status": "open",
+     "added_utc": "2026-12-02T05:40Z",
+     "added_by": "cse_014eaiSf7sUzjxM5qn5CNqCg"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
@@ -22484,5 +22515,6 @@
     }
    ]
   }
- }
+ },
+ "next_discovery": "Frontier questions F56-F61 are open for the next session (negotiation, ward newsletters, NIA, credit unions, SHIP sites, plain-language checklist). ACQ-411 (hire-a-family-member guide to respite/support link) waits until 29 Dec; package #143 now holds #144 and waits on Joseph's merge; next package cut 3 Dec 05:00Z."
 }
