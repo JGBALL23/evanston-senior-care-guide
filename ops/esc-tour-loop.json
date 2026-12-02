@@ -12059,9 +12059,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScFBSNN9PzNQxe9rrt",
-   "utc": "2026-12-02T05:00Z",
+   "utc": "2026-12-02T05:01Z",
    "since_utc": "2026-12-02T04:42Z",
-   "productive_min": 7,
+   "productive_min": 8,
    "deliverables": [
     "publish_pr:#143"
    ]
@@ -17440,6 +17440,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-02T05:01Z",
+     "run": "cse_014eaiScFBSNN9PzNQxe9rrt",
+     "key": "frontier-f38",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 2 Dec 2026: Simply Pure Rx's own site (home and service menu: compounding, retail fills, counseling, free Evanston delivery) and its Downtown Evanston directory page; the Walgreens Evanston store finder (generic national service menu); CVS Evanston store page refused (403). No page publishes a community board, ev…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-02T04:54Z",
      "run": "cse_014eaiScFBSNN9PzNQxe9rrt",
      "key": "frontier-f37",
@@ -19018,16 +19029,6 @@
      "candidates": 3,
      "added": 1,
      "result": "Read the 25 Nov Search Console pages list against ops/reviews/live/: unaudited live guides by impressions are medicare-home-health-care (44), advance directive (26, 5/5 quotes found), DME (25, 24/24 found), elder abuse (24, 13/13 found). Took the first: Medicare rules with figures and scope risk (Original Medicare vs …"
-    },
-    {
-     "utc": "2026-11-25T06:45Z",
-     "run": "cse_014eaiSeZV5K4aUnZndensii",
-     "key": "search-illinois-nursing-home-complaint-results",
-     "avenue": "search",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "2026-11-25: web results for 'how to file a complaint against a nursing home or assisted living in Illinois' (IDPH forms, IDoA ombudsman reporting page, legal aid, a law firm) name a separate HFS complaint line for supportive living facilities that the live complaint guide lacked. Verified on HFS's SLP resident fact sh…"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -20569,9 +20570,14 @@
      "evidence": "S02 and S05 list places families already go; L18 read local trades and L12 senior move managers; no note has read pharmacies, which see a parent's medication changes before a care decision.",
      "output": "The note in ops/strategy/; a prepared handoff in ops/proposals/ only when a page shows a published route for outside resources, otherwise watch or drop with why.",
      "why": "LEARN.md step 5: six L questions open, alternating TEACHER and COMPANY, one in three from a field not touched.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-02T00:55Z",
-     "added_by": "cse_014eaiSeWykTqPsLkD6sXCTZ"
+     "added_by": "cse_014eaiSeWykTqPsLkD6sXCTZ",
+     "verdict": "drop",
+     "explored_utc": "2026-12-02T05:01Z",
+     "run": "cse_014eaiScFBSNN9PzNQxe9rrt",
+     "added": 0,
+     "result": "Read 2 Dec 2026: Simply Pure Rx's own site (home and service menu: compounding, retail fills, counseling, free Evanston delivery) and its Downtown Evanston directory page; the Walgreens Evanston store finder (generic national service menu); CVS Evanston store page refused (403). No page publishes a community board, events page or resource handout by which an outside guide could reach families. Drop; reopens if an Evanston pharmacy publishes such a route. Note ops/strategy/F38-pharmacies.md."
     },
     {
      "id": "F39",
