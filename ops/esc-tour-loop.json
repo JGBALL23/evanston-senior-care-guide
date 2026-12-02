@@ -479,19 +479,19 @@
    "found_utc": "2026-12-02T07:15Z"
   },
   {
-   "id": "ACQ-433",
-   "task": "Verify the corrections to couple-different-care-needs-assisted-living-illinois (every sentence changed since 47b12cf)",
+   "id": "ACQ-435",
+   "task": "Verify the corrections to couple-different-care-needs-assisted-living-illinois (the sentence changed by 4a140ca)",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify:couple-different-care-needs-assisted-living-illinois:d41cc81",
+   "key": "verify:couple-different-care-needs-assisted-living-illinois:4a140ca",
    "priority": 1,
-   "evidence": "commit d41cc81 on claude/couple-different-care-needs-illinois (PR #150)",
+   "evidence": "commit 4a140ca on claude/couple-different-care-needs-illinois (PR #150)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-02T17:32Z"
+   "found_utc": "2026-12-02T17:37Z"
   }
  ],
  "completed": [
@@ -11834,6 +11834,49 @@
    },
    "done_utc": "2026-12-02T17:32Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-433",
+   "task": "Verify the corrections to couple-different-care-needs-assisted-living-illinois (every sentence changed since 47b12cf)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:couple-different-care-needs-assisted-living-illinois:d41cc81",
+   "priority": 1,
+   "evidence": "commit d41cc81 on claude/couple-different-care-needs-illinois (PR #150)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-02T17:32Z",
+   "result": "Independent reader (fresh agent) checked every sentence changed by d41cc81: C-1..C-4, A-1..A-3 hold in scope; quotecheck 19/20 FOUND, the 4.04 quotation found by the reader on the page quotecheck could not read. Reopened: A-4's follow-on sentence 'A change in one parent's health changes that parent's plan, not the other's.' overstates 295.4010(e) (review after a significant change, revised if necessary). Fix queued as one task.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/couple-different-care-needs-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-02T17:34Z"
+  },
+  {
+   "id": "ACQ-434",
+   "task": "Fix the A-4 sentence reopened by the reader check of ops/reviews/couple-different-care-needs-assisted-living-illinois.md to PR #150 in one commit",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:couple-different-care-needs-assisted-living-illinois:2",
+   "priority": 1,
+   "evidence": "reader packet 2 Dec 2026 (ACQ-431)",
+   "expected_tour_acquisition_value": "the couples guide can go into the next package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit on claude/couple-different-care-needs-illinois with all corrections and additions, checks pass, quotecheck FOUND; packet line 'Corrections applied'; verify task queued",
+   "status": "done",
+   "found_utc": "2026-12-02T17:34Z",
+   "result": "Replaced the A-4 follow-on sentence with the reader's scoped wording (295.4010(e): significant change, reviewed and revised if necessary) in commit 4a140ca on PR #150. Build clean, test.js 768/768, check-guides.js 5080/5080, every tools suite passes.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "4a140ca"
+   },
+   "done_utc": "2026-12-02T17:37Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -11844,7 +11887,7 @@
   "picked": "ACQ-429 done",
   "why": "Worked: demand lane planned, 1 topic added to DEMAND.md Open on drafts (selling a parent's house to pay for care, e13ac4e); stopped: usage-reserve; resume: 10:12Z when the reserve has room for discovery"
  },
- "last_verified_action": "ACQ-432 done 2026-12-02T17:32Z: All four corrections (C-1 spouse-at-home scope, C-2 twelve exclusions, C-3 Ombudsman scope with 20 ILCS 105/4.04 added as a source, C-4 'read for this guide') …",
+ "last_verified_action": "ACQ-434 done 2026-12-02T17:37Z: Replaced the A-4 follow-on sentence with the reader's scoped wording (295.4010(e): significant change, reviewed and revised if necessary) in commit 4a140ca on …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -12693,14 +12736,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdtAwUEtdmRfmjCJAv",
-   "utc": "2026-12-02T17:33Z",
+   "utc": "2026-12-02T17:37Z",
    "since_utc": "2026-12-02T17:12Z",
-   "productive_min": 12,
+   "productive_min": 15,
    "deliverables": [
     "verification:2b35400",
     "review_packet:ops/reviews/couple-different-care-needs-assisted-living-illinois.md",
     "guide:PR #150 (47b12cf)",
-    "correction:d41cc81"
+    "correction:d41cc81",
+    "verification:ops/reviews/couple-different-care-needs-assisted-living-illinois.md",
+    "correction:4a140ca"
    ]
   },
   "monitor": {
