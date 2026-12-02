@@ -11750,10 +11750,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-02T09:15Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-425 done, ACQ-426 done, ACQ-427 done, ACQ-428 done",
-  "why": "Worked: PR #149 (VA caregiver guide names Illinois VA caregiver teams and Lovell's Evanston support group), two reader checks verified, added to package #143; stopped: no-worthwhile-work; resume: 12:00Z project step"
+  "utc": "2026-12-02T09:19Z",
+  "event": "Make controller: completion of cse_014eaiSc1YtBBBrZB8G2Zyhs",
+  "picked": "ACQ-429 done",
+  "why": "Worked: demand lane planned, 1 topic added to DEMAND.md Open on drafts (selling a parent's house to pay for care, e13ac4e); stopped: usage-reserve; resume: 10:12Z when the reserve has room for discovery"
  },
  "last_verified_action": "ACQ-429 done 2026-12-02T09:18Z: Added one topic under DEMAND.md ## Open on drafts (e13ac4e, pushed 2 Dec 2026 before the 6 AM routine window): selling a parent's house to pay for assisted liv…",
  "last_stop": {
@@ -12604,22 +12604,65 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSaeEiF4fh8Ew5M5mDn",
-   "utc": "2026-12-02T09:18Z",
-   "since_utc": "2026-12-02T09:16Z",
-   "productive_min": 0,
-   "deliverables": [
-    "demand_topic:drafts e13ac4e"
-   ],
-   "current": {
-    "what": "plan:demand",
-    "since_utc": "2026-12-02T09:18Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-02T03:28Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSaeEiF4fh8Ew5M5mDn",
+    "start_utc": "2026-12-02T09:16Z",
+    "end_utc": "2026-12-02T09:19Z",
+    "launch": "completion of cse_014eaiSc1YtBBBrZB8G2Zyhs",
+    "outcome": "Worked: demand lane planned, 1 topic added to DEMAND.md Open on drafts (selling a parent's house to pay for care, e13ac4e); stopped: usage-reserve; resume: 10:12Z when the reserve has room for discovery",
+    "done": 1,
+    "changed": 3,
+    "tasks": "ACQ-429 done",
+    "next": "no",
+    "wake_minutes": 30,
+    "next_due_utc": "2026-12-02T10:04Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 6.3,
+    "budget_used_hours_7d": 16.4,
+    "productive_min": 0,
+    "deliverables": [
+     "demand_topic:drafts e13ac4e"
+    ],
+    "stop_reason": "usage-reserve",
+    "considered": "demand: planned twice (+1, then +0, cooling until 2026-12-03T09:18Z); frontier F90-F94 and backlog fallback: no room under the usage reserve (100 frontier answers in 24h, 6.3 of 8 worker hours) until 10:12Z; package: cut today, next 2026-12-03T05:00Z; monitor: next 15:28Z; inspect rota: no row past its interval (weekly and monthly rows checked 1 Dec, replies 2 Dec); projects: none due until 12:00Z; ACQ-396 waits on owner",
+    "resume_when": "2026-12-02T10:12Z usage reserve room for discovery (frontier F90 next); 12:00Z project step; 15:28Z monitor",
+    "sweep_due_left": [],
+    "sessions_24h": 31,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 5
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": false
+   },
    {
     "run": "cse_014eaiSc1YtBBBrZB8G2Zyhs",
     "start_utc": "2026-12-02T08:57Z",
@@ -17254,86 +17297,18 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScmZ3tFCUaHmUKKC9k",
-    "start_utc": "2026-11-29T15:27Z",
-    "end_utc": "2026-11-29T16:48Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: 3 new Evanston guides (#105 nursing homes and rehab, #106 who to call, #109 respite) and 2 live-guide fixes (#107, #108), all reader-verified; 31-org referrer list; 1 operator email draft; monitor clean, 0 tour requests",
-    "done": 16,
-    "changed": 22,
-    "tasks": "ACQ-243 waiting_on_data (ilga.gov unreadable); ACQ-244..ACQ-259 done; ACQ-260 dropped",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-11-29T18:13Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.7,
-    "budget_used_hours_7d": 12.3,
-    "productive_min": 33,
-    "deliverables": [
-     "review_packet:ops/reviews/nursing-homes-evanston.md",
-     "verification:ops/reviews/nursing-homes-evanston.md",
-     "publish_pr:#105",
-     "project:PJ06 build",
-     "review_packet:ops/reviews/evanston-who-to-call.md",
-     "verification:ops/reviews/evanston-who-to-call.md",
-     "publish_pr:#106",
-     "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
-     "verification:ops/reviews/live/medicare-fast-appeal-hospital-rehab-discharge.md",
-     "pr:#107",
-     "pr:#107",
-     "research_report:drafts c6f0c93",
-     "pr:#108",
-     "project:PJ06 build",
-     "review_packet:ops/reviews/evanston-respite-care.md",
-     "verification:ops/reviews/evanston-respite-care.md",
-     "publish_pr:#109",
-     "verification:#102",
-     "verdict:local:evanston-home-care"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "PJ06 steps 1 and 2 done (#105, #108); ACQ-247 who-to-call (#106) with post P-EV-WTC; ACQ-248 referrer list + em-1129b (2 drafts today = operator limit); ACQ-249 fast-appeal improve (#107); respite page from autocomplete (#109); examined and not built: Evanston home care (keyword variant of 3 live guides, IDPH has no town lookup), hospice evanston il (only Medicare/Care Compare, covered by the hospice guide), adult day evanston (explored 27 Nov, covered by CCP guide and now the respite page), 55+/senior apartments (covered by the IL guide, improved in #108), Life Plan contracts (ACQ-243: ilga.gov unreadable, curl TLS 60 and WebFetch 503); frontier list empty; fallback resting until 19:25Z; p…",
-    "resume_when": "18:13Z sweep angle publish-ready; 19:25Z backlog discovery; 30 Nov 05:00Z package cut (#105-#109 ready for it); 30 Nov 15:00Z ACQ-243 recheck; next operator draft day 30 Nov",
-    "sweep_due_left": [],
-    "sessions_24h": 19,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 2,
-    "next_work": [
-     "scouts: SC5"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-02T09:15Z",
-   "eligible_now": 1,
+   "written_utc": "2026-12-02T09:19Z",
+   "eligible_now": 0,
    "next_due": [
     {
-     "utc": "2026-12-02T10:12Z",
+     "utc": "2026-12-02T10:04Z",
+     "what": "planner cooldown ends"
+    },
+    {
+     "utc": "2026-12-02T10:15Z",
      "what": "usage reserve has room for discovery again"
     },
     {
@@ -17351,10 +17326,6 @@
     {
      "utc": "2026-12-02T16:00Z",
      "what": "ACQ-402"
-    },
-    {
-     "utc": "2026-12-02T16:49Z",
-     "what": "frontier: next question"
     }
    ]
   },
@@ -23596,5 +23567,5 @@
    ]
   }
  },
- "next_discovery": "Next: sweeps draft-review 08:40Z and demand-questions 08:59Z, project step 12:00Z, frontier 12:30Z (F89-F94 open), monitor 15:28Z, ACQ-377 after 15:45Z, package cut 3 Dec 05:00Z; 3 Dec live-page slots for ACQ-419 to ACQ-424 (discharge list and choice, Medicare caregiver training, SLP list line among them). ACQ-393 waits for ilga.gov."
+ "next_discovery": "Usage reserve has room for discovery again about 10:12Z (frontier F90-F94 next); project step 12:00Z; monitor 15:28Z; demand lane cools until 3 Dec 09:18Z with 2 topics open on drafts. ACQ-396 waits on Joseph."
 }
