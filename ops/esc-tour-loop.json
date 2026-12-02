@@ -477,6 +477,27 @@
    "note": "Held to a 3 Dec live-page slot (2 Dec used: #145, #146, #147).",
    "score": 4.0,
    "found_utc": "2026-12-02T07:14Z"
+  },
+  {
+   "id": "ACQ-424",
+   "task": "Recommended addition to assisted-living-money-runs-out-illinois: beside 'Is this building certified for the Supportive Living Program?', one sourced sentence that HFS lists certified settings by county (hfs.illinois.gov/medicalprograms/slf/cook.html, read on the day of the change) and that the Cook County list shows none in Evanston, Skokie, Wilmette, Niles, Morton Grove, Lincolnwood, Glenview or Park Ridge (re-check that day), with a link to illinois-supportive-living-program. No ranking, no community named. If publish batch #148 has merged, as a live-page review PR against main in a live-page slot (LIBRARY DATE); otherwise on drafts with the packet updated, then re-port. Reader-checked either way",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "improve:money-runs-out-slp-list",
+   "priority": 3,
+   "evidence": "ops/strategy/F88-hfs-slp-locator.md: HFS slf.html, slf/locate.html, slf/cook.html read 2 Dec 2026 (0 settings in the eight North Shore towns); drafts page asks families to check certification without saying where.",
+   "expected_tour_acquisition_value": "an Evanston family planning for savings running out learns from the state's own list what the local options are, which keeps the planning conversation, and the tour decision, on this site",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "the sentence is on the page (drafts commit re-ported, or review PR against main), build and every suite pass, quotations FOUND, reader check verified, recorded in ops/reviews/assisted-living-money-runs-out-illinois.md",
+   "status": "waiting_on_data",
+   "not_before_utc": "2026-12-03T06:00Z",
+   "note": "After the 2 Dec package; live-page slots for 2 Dec used.",
+   "score": 8.0,
+   "found_utc": "2026-12-02T07:15Z"
   }
  ],
  "completed": [
@@ -12453,9 +12474,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbtYxkZM2Yk27HK2j2",
-   "utc": "2026-12-02T07:14Z",
+   "utc": "2026-12-02T07:15Z",
    "since_utc": "2026-12-02T07:12Z",
-   "productive_min": 3
+   "productive_min": 5
   },
   "monitor": {
    "last_utc": "2026-12-02T03:28Z"
@@ -17922,6 +17943,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-02T07:15Z",
+     "run": "cse_014eaiSbtYxkZM2Yk27HK2j2",
+     "key": "frontier-f88",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "Read 2 Dec 2026: HFS slf.html, slf/locate.html, slf/cook.html. Cook County list: no SLP setting in Evanston or seven neighbouring towns (matches live SLP guide). Drafts guide assisted-living-money-runs-out-illinois (batch #148) says ask if certified but not where to check; passed gate as improve:money-runs-out-slp-lis…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-02T07:14Z",
      "run": "cse_014eaiSbtYxkZM2Yk27HK2j2",
      "key": "frontier-f87",
@@ -19530,16 +19562,6 @@
      "candidates": 3,
      "added": 0,
      "result": "Read 29 Nov 2026: cloud.json outreach_watch and scoreboard totals (11 referral emails sent, 0 organisation replies, 0 placements; inbox check 29 Nov found none), growth.json ready list (4 email drafts and 2 posts already waiting for the operator, 30 Nov-3 Dec) and map items R1, R8, R10, R11, R12, D8. Question: does th…"
-    },
-    {
-     "utc": "2026-11-29T19:06Z",
-     "run": "cse_014eaiSe18du6eWQ2mfTS4Az",
-     "key": "needs-life-insurance-to-pay-for-assisted-living",
-     "avenue": "needs",
-     "lane": null,
-     "candidates": 2,
-     "added": 1,
-     "result": "Read 29 Nov 2026: Google autocomplete for 8 decision-stage stems (senior living evanston; independent living vs assisted living; continuing care retirement community illinois; how to pay for assisted living illinois; moving parent to assisted living; life insurance to pay for assisted living; assisted living medicaid …"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -21948,9 +21970,14 @@
      "evidence": "The new money-runs-out guide tells families to ask whether a building is certified; the state's list would let them check.",
      "output": "The note in ops/strategy/; one sourced line queued (drafts correction before publication, or a live-page slot), or 'nothing to apply' with why.",
      "why": "LEARN.md step 5; sources readable from the worker environment.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-02T06:39Z",
-     "added_by": "cse_014eaiSbPiNUsSWJ2DuuJSq4"
+     "added_by": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "verdict": "act",
+     "explored_utc": "2026-12-02T07:15Z",
+     "run": "cse_014eaiSbtYxkZM2Yk27HK2j2",
+     "added": 1,
+     "result": "Read 2 Dec 2026: HFS slf.html, slf/locate.html, slf/cook.html. Cook County list: no SLP setting in Evanston or seven neighbouring towns (matches live SLP guide). Drafts guide assisted-living-money-runs-out-illinois (batch #148) says ask if certified but not where to check; passed gate as improve:money-runs-out-slp-list (from 3 Dec). Note ops/strategy/F88-hfs-slp-locator.md."
     },
     {
      "id": "F89",
@@ -22010,6 +22037,18 @@
      "why": "LEARN.md step 5 (TEACHER after a COMPANY); the family caregiver is the reader of the site's caregiver pages.",
      "status": "open",
      "added_utc": "2026-12-02T07:14Z",
+     "added_by": "cse_014eaiSbtYxkZM2Yk27HK2j2"
+    },
+    {
+     "id": "F94",
+     "priority": 3,
+     "lever": "company: IDoA home-delivered meals elig…",
+     "question": "LEARN. COMPANY: walk the Illinois Department on Aging's home-delivered meals page (ilaging.illinois.gov, readable from here) as a family asking whether a parent qualifies: who is eligible, whom to call, what it costs. Compare with the live guide illinois-home-delivered-meals, which Search Console shows for 'home delivered meals program eligibility' at position 51: does its first screen answer eligibility in the state's own words?",
+     "evidence": "Search Console read of 25 Nov 2026 (Make): query 'home delivered meals program eligibility' 6 impressions, position 51.5; /guides/illinois-home-delivered-meals/ 8 impressions, 0 clicks, position 44.4.",
+     "output": "The note in ops/strategy/; one sourced first-screen line queued for a live-page slot, or 'nothing to apply' with why.",
+     "why": "LEARN.md step 5 (COMPANY); a query with impressions whose page may not answer it in its first lines.",
+     "status": "open",
+     "added_utc": "2026-12-02T07:15Z",
      "added_by": "cse_014eaiSbtYxkZM2Yk27HK2j2"
     }
    ],
