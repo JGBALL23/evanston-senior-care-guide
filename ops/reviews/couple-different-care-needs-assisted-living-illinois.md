@@ -74,3 +74,5 @@ Quotations checked: 15. Claims scope-checked: 31. Scope defects: 2. Corrections 
 Verdict: publish-ready after corrections (two scope defects, C-1 and C-3, plus C-2 and C-4, are open; all 15 quotations are word-perfect and every link holds).
 
 Reader: agent in cse_014eaiSdtAwUEtdmRfmjCJAv
+
+Corrections applied: claude/couple-different-care-needs-illinois d41cc81, 2026-12-02, cse_014eaiSdtAwUEtdmRfmjCJAv (C-1 to C-4 and A-1 to A-4, one commit)

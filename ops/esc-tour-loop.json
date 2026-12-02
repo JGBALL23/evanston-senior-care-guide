@@ -479,19 +479,19 @@
    "found_utc": "2026-12-02T07:15Z"
   },
   {
-   "id": "ACQ-432",
-   "task": "Apply every correction (C-1..C-4) and recommended addition (A-1..A-4) of ops/reviews/couple-different-care-needs-assisted-living-illinois.md to PR #150 in one commit",
+   "id": "ACQ-433",
+   "task": "Verify the corrections to couple-different-care-needs-assisted-living-illinois (every sentence changed since 47b12cf)",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "correct:couple-different-care-needs-assisted-living-illinois:1",
+   "key": "verify:couple-different-care-needs-assisted-living-illinois:d41cc81",
    "priority": 1,
-   "evidence": "reader packet 2 Dec 2026 (ACQ-431)",
-   "expected_tour_acquisition_value": "the couples guide can go into the next package",
+   "evidence": "commit d41cc81 on claude/couple-different-care-needs-illinois (PR #150)",
+   "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "one commit on claude/couple-different-care-needs-illinois with all corrections and additions, checks pass, quotecheck FOUND; packet line 'Corrections applied'; verify task queued",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-02T17:29Z"
+   "found_utc": "2026-12-02T17:32Z"
   }
  ],
  "completed": [
@@ -11812,6 +11812,28 @@
     "ref": "PR #150 (47b12cf)"
    },
    "done_utc": "2026-12-02T17:29Z"
+  },
+  {
+   "id": "ACQ-432",
+   "task": "Apply every correction (C-1..C-4) and recommended addition (A-1..A-4) of ops/reviews/couple-different-care-needs-assisted-living-illinois.md to PR #150 in one commit",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:couple-different-care-needs-assisted-living-illinois:1",
+   "priority": 1,
+   "evidence": "reader packet 2 Dec 2026 (ACQ-431)",
+   "expected_tour_acquisition_value": "the couples guide can go into the next package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit on claude/couple-different-care-needs-illinois with all corrections and additions, checks pass, quotecheck FOUND; packet line 'Corrections applied'; verify task queued",
+   "status": "done",
+   "found_utc": "2026-12-02T17:29Z",
+   "result": "All four corrections (C-1 spouse-at-home scope, C-2 twelve exclusions, C-3 Ombudsman scope with 20 ILCS 105/4.04 added as a source, C-4 'read for this guide') and all four additions (A-1 Medicaid-not-available statement, A-2 termination criteria statement, A-3 life care conversion with link to the live life plan contracts guide, A-4 service plan review after significant change) applied in one commit d41cc81 on PR #150. Every new quotation re-read against its source with curl and full certificate validation on 2 Dec. Build clean, test.js 768/768, check-guides.js 5080/5080, all tools suites pass, quotecheck 19/20 FOUND plus the 4.04 quotation found by hand on the page quotecheck could not read.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "d41cc81"
+   },
+   "done_utc": "2026-12-02T17:32Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -11822,7 +11844,7 @@
   "picked": "ACQ-429 done",
   "why": "Worked: demand lane planned, 1 topic added to DEMAND.md Open on drafts (selling a parent's house to pay for care, e13ac4e); stopped: usage-reserve; resume: 10:12Z when the reserve has room for discovery"
  },
- "last_verified_action": "ACQ-377 done 2026-12-02T17:29Z: Built the DEMAND.md Open couples topic (open since 1 Dec, the 6 AM routine did not write it) as guide couple-different-care-needs-assisted-living-illinois on c…",
+ "last_verified_action": "ACQ-432 done 2026-12-02T17:32Z: All four corrections (C-1 spouse-at-home scope, C-2 twelve exclusions, C-3 Ombudsman scope with 20 ILCS 105/4.04 added as a source, C-4 'read for this guide') …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -12671,13 +12693,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdtAwUEtdmRfmjCJAv",
-   "utc": "2026-12-02T17:29Z",
+   "utc": "2026-12-02T17:32Z",
    "since_utc": "2026-12-02T17:12Z",
-   "productive_min": 7,
+   "productive_min": 10,
    "deliverables": [
     "verification:2b35400",
     "review_packet:ops/reviews/couple-different-care-needs-assisted-living-illinois.md",
-    "guide:PR #150 (47b12cf)"
+    "guide:PR #150 (47b12cf)",
+    "correction:d41cc81"
    ]
   },
   "monitor": {
