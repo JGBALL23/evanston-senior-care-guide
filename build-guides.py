@@ -467,6 +467,12 @@ SRC = {
         'https://www.caregiver.va.gov/pdfs/FactSheets/Monthly-Caregiver-Stipend-Factsheet.pdf'),
     "va_pgcss_res": ('VA.gov — The Program of General Caregiver Support Services',
         'https://www.va.gov/resources/the-program-of-general-caregiver-support-services/'),
+    # ESCG worker ACQ-425, 2 Dec 2026: VA's own locator and VA Lovell's
+    # caregiver support page (the local step VA's PCAFC page sends families to).
+    "va_caregiver_teams": ('VA.gov — Caregiver support teams',
+        'https://www.va.gov/resources/caregiver-support-teams/'),
+    "va_lovell_caregiver": ('VA Lovell health care — Caregiver support',
+        'https://www.va.gov/lovell-federal-health-care-va/health-services/caregiver-support/'),
     "hfs_fide_enroll": ('Illinois HFS — How To Enroll in a FIDE SNP',
                         'https://hfs.illinois.gov/medicalproviders/cc/mmai/howtoenrollinafidesnp'),
     "hfs_fide_info": ('Illinois HFS — Fully Integrated Dual Eligible Special Needs Plans in Illinois',
@@ -5755,7 +5761,8 @@ GUIDES = [
         "bridge": ("Whether VA will pay a family caregiver says nothing about "
                    "whether the care a parent needs has moved past what one "
                    "caregiver can safely provide at home."),
-        "reviewed": "2026-11-17",
+        "reviewed": "2026-12-02",
+        "listed": "2026-11-17",
         # Search title (ESCG worker ACQ-235, 29 Nov 2026): the Search Console read
         # of 25 Nov shows this page for "va caregiver program", "va comprehensive
         # assistance for family caregivers" and "va family caregiver program"
@@ -5777,7 +5784,8 @@ GUIDES = [
                    "VA&rsquo;s Program of General Caregiver Support Services "
                    "(PGCSS)."),
         "sources": srcs("va_pcafc", "va_pcafc_stipend", "va_pgcss_res",
-                        "va_csp_pgcss"),
+                        "va_csp_pgcss", "va_caregiver_teams",
+                        "va_lovell_caregiver"),
         "body": [
             ("Two programmes, and only one of them pays the caregiver", [
                 "<p>Families researching VA help often find "
@@ -5891,6 +5899,22 @@ GUIDES = [
                 "health care team for a referral. &ldquo;The Veteran must agree "
                 "to receive care from you and have you listed as their "
                 "caregiver in their health care record.&rdquo;</p>",
+                "<p>To find that team, VA.gov&rsquo;s "
+                '<a href="https://www.va.gov/resources/caregiver-support-teams/">'
+                "caregiver support teams</a> page says to &ldquo;Select your "
+                "state to get the contact information for your local "
+                "team.&rdquo; For Illinois it lists five VA health care "
+                "systems: VA Chicago, VA Hines, VA Illiana, VA Lovell and VA "
+                "Marion. "
+                '<a href="https://www.va.gov/lovell-federal-health-care-va/health-services/caregiver-support/">'
+                "VA Lovell&rsquo;s caregiver support page</a> gives "
+                "224-610-2273 to &ldquo;Connect with a support "
+                "coordinator&rdquo; and lists an &ldquo;Evanston CBOC "
+                "Caregiver Support Group&rdquo; on the &ldquo;Last Monday of "
+                "the month from 11 a.m. to noon.&rdquo; It says "
+                "&ldquo;Caregivers must be enrolled in the Caregiver Support "
+                "program to attend,&rdquo; and to call that number &ldquo;to "
+                "verify the group times.&rdquo;</p>",
             ]),
             ("How to apply for PCAFC", [
                 "<p>VA.gov says &ldquo;You and the Veteran will need to apply "
