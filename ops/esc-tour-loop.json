@@ -11745,6 +11745,29 @@
    },
    "done_utc": "2026-12-02T09:18Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-430",
+   "task": "After the merge of package #143: sort out what it contained (step 5d THE PACKAGE)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "after-merge:143",
+   "priority": 1,
+   "evidence": "gh api pulls/143: merged 2026-12-02T09:49:45Z as 2b35400; ops/live.json main=2b35400 published 12:31Z",
+   "expected_tour_acquisition_value": "confirms the merged guides and fixes are live for families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "every PR in controller/package/contains is merged or superseded and the merged commit is live",
+   "status": "done",
+   "found_utc": "2026-12-02T17:13Z",
+   "result": "Package #143 merged 2026-12-02T09:49:45Z (merge 2b35400). All 11 pull requests it contained (#133, #138, #140, #141, #142, #144, #145, #146, #147, #148, #149) show merged on GitHub at 09:49:47Z, so none is left open and none is superseded. ops/live.json: main = 2b35400 published 12:31Z by the publish-after-merge task (62 pages checked). Spot check from here: the new guide /guides/assisted-living-money-runs-out-illinois/ answers 200 and the VA caregiver guide shows the Lovell support lines from #149. Lanes' open_prs cleared of merged numbers; only #127 remains open (technical, out of package).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "2b35400"
+   },
+   "lesson": "The package was merged 09:49Z but the next monitor ran only at 17:13Z; nothing was lost because the publish task handled the deploy.",
+   "done_utc": "2026-12-02T17:13Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -11755,7 +11778,7 @@
   "picked": "ACQ-429 done",
   "why": "Worked: demand lane planned, 1 topic added to DEMAND.md Open on drafts (selling a parent's house to pay for care, e13ac4e); stopped: usage-reserve; resume: 10:12Z when the reserve has room for discovery"
  },
- "last_verified_action": "ACQ-429 done 2026-12-02T09:18Z: Added one topic under DEMAND.md ## Open on drafts (e13ac4e, pushed 2 Dec 2026 before the 6 AM routine window): selling a parent's house to pay for assisted liv…",
+ "last_verified_action": "ACQ-430 done 2026-12-02T17:13Z: Package #143 merged 2026-12-02T09:49:45Z (merge 2b35400). All 11 pull requests it contained (#133, #138, #140, #141, #142, #144, #145, #146, #147, #148, #149) …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -11790,7 +11813,6 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 2 Dec (one merge, 4 minutes): merge #143. It holds a new guide, #148 (what happens when a parent's money runs out in Illinois assisted living: Medicare does not pay, the Supportive Living Program, nursing home Medicaid, the move-out notice and appeal; checked by two readers), #144 (move-out guide: the 10-day appeal deadline and IDPH's number on the first screen, checked twice), #141 (look-back guide: free legal advice before moving money, checked twice), #133 (dead and retired outside links fixed), #142 (grey labels darkened to pass 4.5:1 contrast; colour only, site-wide), #138 (site name on guides' first phone screen), #140 (share cards), #145 ('ask your parent what matters most' on the Evanston assisted living page), #146 (quote checklist: compare written answers side by side) and #147 (January reminder becomes a three-step to-do list) and #149 (VA caregiver guide: VA's Illinois caregiver support teams, Lovell's support coordinator and its Evanston caregiver support group; checked by two readers). #133 and #138 have waited since 1 Dec. After the merge nothing else is needed: the publish task puts it live and notifies you.",
   "A. #127: nothing for you to decide. The supervising session read it on 1 Dec and is not merging it: it would send automated requests to www.ilga.gov under a browser user agent, which that site asks automated clients not to do. The worker prepares a version that checks the General Assembly's file repository (ACQ-402); that one will need your word, because it changes a check.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec); two optional calls to offices that publish no email address: New Trier Township social services 847-446-8202 and Village of Northbrook 847-272-5050 about its Senior Housing Resources directory.",
   "FOR THE OPERATOR (nothing for you to do): an indexing request in Search Console for /assisted-living-evanston/ (live with #91 since 28 Nov 21:30Z). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (tested 1 Dec, ACQ-379; all 13 emails sent 18-25 Nov went out that way, 9 from the second identity): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link from growth.json or ops/proposals, then open the sent copy and confirm no google.com/url. The six follow-ups in ops/proposals are rewritten as corrected first emails. Post texts for 2-10 Dec are ready in growth.json. ilga.gov: no browser check needed any more: the /legislation/ilcs/documents/ addresses redirect to /Documents/ for a browser and 404 only for a bare agent (I01, 1 Dec); the one dead statute link is fixed in #133."
@@ -12605,11 +12627,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdtAwUEtdmRfmjCJAv",
-   "utc": "2026-12-02T17:12Z",
-   "since_utc": "2026-12-02T17:12Z"
+   "utc": "2026-12-02T17:13Z",
+   "since_utc": "2026-12-02T17:12Z",
+   "productive_min": 1,
+   "deliverables": [
+    "verification:2b35400"
+   ]
   },
   "monitor": {
-   "last_utc": "2026-12-02T03:28Z"
+   "last_utc": "2026-12-02T17:13Z"
   },
   "sessions": [
    {
@@ -17458,10 +17484,8 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [
-     143
-    ],
-    "owner_open": 1,
+    "open_prs": [],
+    "owner_open": 0,
     "cooldown_until_utc": "2026-12-02T20:12Z",
     "last_planned_utc": "2026-12-02T08:12Z",
     "last_plan_result": "Read 2 Dec 2026: drafts vs main build-guides.py slugs (one page not on main: assisted-living-money-runs-out-illinois); its packet carries counts, verdict and 'Corrections verified 2026-12-02'; batch #148 (open, clean, in package #143) already holds the corrected text (head 4b62bf6). No other verifi…",
@@ -17493,10 +17517,8 @@
     "outcome": "impressions, clicks, search visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
-    "open_prs": [
-     141
-    ],
-    "owner_open": 2,
+    "open_prs": [],
+    "owner_open": 0,
     "cooldown_until_utc": "2026-12-03T09:45Z",
     "last_planned_utc": "2026-12-01T09:45Z",
     "last_plan_result": "Search lane planned 1 Dec 2026. Read: a crawl of all 58 URLs in the live sitemap today (every page 200, self-canonical, one JSON-LD block, titles 69-99 and descriptions 133-167 characters; privacy.html has no description, by design not a search page); Make's Search Console read of 25 Nov in this st…"
@@ -17511,12 +17533,9 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
     "open_prs": [
-     127,
-     133,
-     138,
-     142
+     127
     ],
-    "owner_open": 6,
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-02T10:04Z",
     "last_planned_utc": "2026-11-29T10:04Z",
     "last_plan_result": "Checked 29 Nov 2026 on a clone of main f6ef68e (package #102, merged 09:44 UTC): node test.js 768/768 passed; node check-guides.js 3797 passed, 0 failed; check-mobile-nav.py reports the portable suites only. Live sitemap: 49 URLs, every one HTTP 200. check-citations.sh: 173 citations, 15 'dead', al…"
@@ -17530,12 +17549,8 @@
     "outcome": "tour-form views and tour requests",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [
-     145,
-     146,
-     147
-    ],
-    "owner_open": 3,
+    "open_prs": [],
+    "owner_open": 0,
     "cooldown_until_utc": "2026-12-03T06:38Z",
     "last_planned_utc": "2026-11-30T06:38Z",
     "last_plan_result": "Read 30 Nov 2026: outcomes --days 28 (34 genuine visitors, 22 from Facebook; 2 checklist opens, 1 assessment start, 1 tour-form view, 0 inquiries) and the conversion queue (ACQ-262/263 measure the 28 Nov checklist tour line and arrival-tag fix from 12 Dec; ACQ-007 from 5 Dec; PJ05 measures landing …"
@@ -17549,10 +17564,8 @@
     "outcome": "genuine visitors by ref tag",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
-    "open_prs": [
-     140
-    ],
-    "owner_open": 7,
+    "open_prs": [],
+    "owner_open": 0,
     "cooldown_until_utc": "2026-12-03T06:28Z",
     "last_planned_utc": "2026-12-01T06:28Z",
     "last_plan_result": "Distribution lane, 1 Dec 2026: read planner lane state, growth.json ready (27 items: post texts ready for every operator slot 2, 3, 4, 5, 6, 7, 8 and 10 Dec, the profile post from 1 Dec, six banked January texts, seven email drafts) and the 30 Nov brief (0 genuine visitors from the 30 Nov Rogers Pa…"
