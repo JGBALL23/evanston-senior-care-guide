@@ -11895,10 +11895,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-02T19:57Z",
+  "utc": "2026-12-02T21:58Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none worked; ACQ-396 still waiting on decision (alz.org host)",
-  "why": "Worked: draft-review sweep +0 and publish plan +0 (package #143 already merged, live 12:31Z, after-merge done); stopped: no-worthwhile-work; resume: 3 Dec live-page slots and package cut"
+  "picked": "none",
+  "why": "Worked: recorded Make Search Console read of 2 Dec (2-29 Nov: 2461 impressions, 8 clicks, pos 32.3); stopped: no-worthwhile-work; resume: usage reserve room 00:56Z, then SC3 and the 3 Dec live-page slots"
  },
  "last_verified_action": "ACQ-435 done 2026-12-02T17:38Z: Second reader check (fresh agent) of 4a140ca: the A-4 sentence now matches 295.4010(e) in scope; quotecheck 19/20 plus the 4.04 quotation found by hand on the …",
  "last_stop": {
@@ -12748,14 +12748,65 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSaUhUtdppvrp48cz9G",
-   "utc": "2026-12-02T21:57Z",
-   "since_utc": "2026-12-02T21:57Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-02T17:13Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSaUhUtdppvrp48cz9G",
+    "start_utc": "2026-12-02T21:57Z",
+    "end_utc": "2026-12-02T21:58Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: recorded Make Search Console read of 2 Dec (2-29 Nov: 2461 impressions, 8 clicks, pos 32.3); stopped: no-worthwhile-work; resume: usage reserve room 00:56Z, then SC3 and the 3 Dec live-page slots",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 222,
+    "next_due_utc": "2026-12-03T02:10Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.7,
+    "budget_used_hours_7d": 14.3,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "monitor not due (last 17:13Z) except the new gsc read, recorded; no ready tasks; 19 waiting_on_data tasks checked, none waits on this read (ACQ-417..423 held to 3 Dec live-page slots, ACQ-012/262/263 to 12 Dec); plan not due, sweep.due empty, fallback not due (room false), frontier not due, projects PJ08 next step is measuring em- tags at each monitor (monitor not due); package done today, next cut 05:00Z; budget 3.6 of 4.3 h used",
+    "resume_when": "2026-12-03T00:56Z usage reserve has room for discovery; SC3 02:10Z; package cut 05:00Z; 3 Dec live-page slots 06:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 19,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [
+      "search-demand"
+     ],
+     "waiting_for": "a project step is due: develop what exists before looking for more"
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": false
+   },
    {
     "run": "cse_014eaiSbYG4ZX5DLPvL16WXG",
     "start_utc": "2026-12-02T19:57Z",
@@ -17370,60 +17421,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSb87VisoirQ8TWQ7Yr",
-    "start_utc": "2026-11-29T20:57Z",
-    "end_utc": "2026-11-29T20:58Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Idle start: nothing due and no TOURS FIRST item qualifies today; stopped: no-worthwhile-work; resume: SC4 21:34Z, draft-review and planner 21:58Z, page caps reset 30 Nov Chicago",
-    "done": 0,
-    "changed": 0,
-    "tasks": "-",
-    "next": "no",
-    "wake_minutes": 30,
-    "next_due_utc": "2026-11-29T21:34Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.9,
-    "budget_used_hours_7d": 13.6,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "TOURS FIRST (1) outreach: referrer list (drafts research/evanston-referrer-list.md, 31 orgs) re-read; professional class (care managers, elder law R4) holds 3 proposals without a response (em-1129b plus ops/proposals ACE, Northshore, St. Philip), R8 holds 3, R1 closed after 6 sends with 0 responses, libraries R2 and home-care franchises R5 dropped, congregations D12 dropped, Meals at Home explored 29 Nov 07:25Z with 0; 6 email drafts and 2 posts already wait on the operator (30 Nov-3 Dec); no new class with evidence. (2) live pages: 3 review PRs today (#107 fast appeal, #108 independent-living-evanston, #111 VA nursing home title) = the day's cap; does-medicare-pay-for-senior-care (781 impr…",
-    "resume_when": "SC4 scout due 2026-11-29T21:34Z; planner cooldown and draft-review angle 21:58Z; live-page and new-page day caps reset at 2026-11-30T06:00Z; package cut 05:00Z; any reply to the outreach drafts",
-    "sweep_due_left": [],
-    "sessions_24h": 14,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-02T19:57Z",
+   "written_utc": "2026-12-02T21:58Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -23741,5 +23742,5 @@
    ]
   }
  },
- "next_discovery": "Next: sweep angle draft-review at 20:12Z; frontier F94 (IDoA home-delivered meals) when the reserve has room; PJ08 waits on replies to em-1202w, em-1203n, em-1204v. Nothing waits on Joseph beyond the daily package."
+ "next_discovery": "Next: usage reserve room 00:56Z, scout SC3 02:10Z, SC5 04:50Z, package cut 05:00Z, then 3 Dec live-page slots (ACQ-417..419, 422..424) from 06:00Z. New Search Console read (2-29 Nov) recorded 2 Dec for the search lane: does-medicare-pay-for-senior-care 1239 impressions, 0 clicks."
 }
