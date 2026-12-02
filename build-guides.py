@@ -296,6 +296,8 @@ SRC = {
     "ilcs_alz_15": ('Alzheimer’s Disease and Related Dementias Special Care '
                     'Disclosure Act, 210 ILCS 4/15 — disclosure requirements',
                     'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000040K15.htm'),
+    "idoa_legal": ('Illinois Department on Aging — Legal Assistance',
+                   'https://ilaging.illinois.gov/programs/legalassistance.html'),
     "idoa_ccp": ('Illinois Department on Aging — Community Care Program',
                  'https://ilaging.illinois.gov/programs/ccp.html'),
     "idoa_homemaker": ('Illinois Department on Aging — In-Home Service',
@@ -3787,7 +3789,7 @@ GUIDES = [
         "bridge": ("Whether a past gift still counts against your parent today is "
                "a different question from whether assisted living, memory care "
                "or skilled nursing is the right fit for them now."),
-        "reviewed": "2026-11-25",
+        "reviewed": "2026-12-02",
         "listed": "2026-11-17",
         "title": "Illinois Medicaid's Five-Year Look-Back and Transfer Penalties",
         "h1": "Will giving money away affect my parent&rsquo;s Illinois Medicaid eligibility?",
@@ -3808,7 +3810,8 @@ GUIDES = [
                    "which HFS raises each year and the caseworker works out once, "
                    "when your parent applies or when long-term care eligibility "
                    "is decided."),
-        "sources": srcs("hfs_ltc_brochure", "hfs_ltc_clients", "hfs_spousal2026"),
+        "sources": srcs("hfs_ltc_brochure", "hfs_ltc_clients", "hfs_spousal2026",
+                        "idoa_legal"),
         "body": [
             ("The 60-month look-back, and what it looks back at", [
                 "<p>Illinois HFS's own brochure for long-term care applicants, "
@@ -3909,6 +3912,25 @@ GUIDES = [
                 "set at an earlier application or long-term care determination is "
                 "not updated. The FCRC confirms "
                 "the amount for a specific couple.</p>",
+            ]),
+            ("Getting legal advice before anything is moved", [
+                "<p>The simplest time to ask for legal advice is before a gift, "
+                "a sale or a change in who owns the home is made, not after an "
+                "application has been filed. The Illinois Department on Aging "
+                "states that it &ldquo;provides funding to local Area Agencies on "
+                "Aging (AAA) to contract with legal aid representatives throughout "
+                "the State,&rdquo; and that &ldquo;Legal aid representatives may "
+                "help with a wide variety of civil law issues.&rdquo; Its page "
+                "does not say who qualifies &mdash; whether your parent or you, "
+                "the family member helping, can be the client &mdash; or which "
+                "questions a given office takes on, so ask: "
+                "&ldquo;To learn what is available in your area, contact your "
+                "local AAA&rdquo; &mdash; the Department&rsquo;s map tool on the "
+                "same page finds it. Among its related resources the same page "
+                "also lists &ldquo;Illinois Attorney General &ndash; Legal "
+                "Assistance Referrals&rdquo; and the &ldquo;Illinois State Bar "
+                "Association&rdquo;. A private elder law attorney is the other "
+                "route; this site does not recommend one.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>This page only covers whether a past transfer can delay "
