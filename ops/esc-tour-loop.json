@@ -498,6 +498,25 @@
    "note": "After the 2 Dec package; live-page slots for 2 Dec used.",
    "score": 8.0,
    "found_utc": "2026-12-02T07:15Z"
+  },
+  {
+   "id": "ACQ-425",
+   "task": "Live-page improvement to va-caregiver-support-program: add one sourced sentence where the guide sends families to 'your nearest VA facility', naming the Illinois caregiver support teams VA's own locator lists for the Chicago area and the North Shore (VA Chicago, VA Hines, VA Lovell) and linking VA's 'Find your local caregiver support team' page (va.gov/resources/caregiver-support-teams/). No staff names. Small review pull request against main from claude/<short-name>; build, every suite, quotation checker FOUND; then one verify-live task read by an independent reader.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "improve:va-caregiver-local-teams",
+   "evidence": "VA.gov PCAFC page (updated 10 Nov 2026) and VA.gov caregiver support team locator (updated 9 Jul 2025; Illinois: VA Chicago, Hines, Illiana, Lovell, Marion), both read 2 Dec 2026; live guide main _dist (reviewed 17 Nov 2026) names no local team and does not link the locator; Make Search Console read 25 Nov 2026: page 84 impressions, 0 clicks, VA caregiver queries without a click. Note ops/strategy/F89-va-caregiver-pages.md.",
+   "expected_tour_acquisition_value": "Gives North Shore veteran families the local step VA itself requires, a reason to choose this page over VA's national pages in results, and keeps them on the site where the care-level assessment and tour path sit.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main open with the sentence and the locator link, build and all suites pass, quotation checker FOUND on the slug, verify-live task queued or done by an independent reader",
+   "priority": 2,
+   "score": 8.0,
+   "status": "ready",
+   "found_utc": "2026-12-02T08:59Z"
   }
  ],
  "completed": [
@@ -12474,9 +12493,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc1YtBBBrZB8G2Zyhs",
-   "utc": "2026-12-02T08:58Z",
+   "utc": "2026-12-02T08:59Z",
    "since_utc": "2026-12-02T08:57Z",
-   "productive_min": 1
+   "productive_min": 2
   },
   "monitor": {
    "last_utc": "2026-12-02T03:28Z"
@@ -17930,6 +17949,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-02T08:59Z",
+     "run": "cse_014eaiSc1YtBBBrZB8G2Zyhs",
+     "key": "frontier-f89",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "Read 2 Dec 2026: VA.gov PCAFC page (updated 10 Nov 2026), VA.gov caregiver support team locator (updated 9 Jul 2025; Illinois lists VA Chicago, Hines, Illiana, Lovell, Marion), VA Lovell caregiver support page listing; live guide va-caregiver-support-program on main. VA's path ends at the local caregiver support team;…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-02T07:16Z",
      "run": "cse_014eaiSbtYxkZM2Yk27HK2j2",
      "key": "search-gsc-25nov-query-to-page-map",
@@ -19538,17 +19568,6 @@
      "candidates": 3,
      "added": 0,
      "result": "Question: do the home care agencies on the referrer list (research/evanston-referrer-list.md, drafts c6f0c93) that keep a resource page or serve Evanston have a place where an outside free guide could be listed? Read 30 Nov 2026: Senior Helpers of Wilmette-Evanston resources-links page (curl 200: the only outside link…"
-    },
-    {
-     "utc": "2026-11-30T07:01Z",
-     "run": "cse_014eaiSdkgEr2Yk5NMZWDWRB",
-     "key": "needs-adult-day-services-evanston",
-     "avenue": "needs",
-     "lane": null,
-     "candidates": 1,
-     "added": 1,
-     "result": "Question: which decision-stage family need has public search demand and no page of its own? Read 30 Nov 2026: Google autocomplete for 'adult day care evanston', 'adult day care illinois cost', 'adult day care medicaid illinois', 'does medicare pay for adult day care', 'adult day services near'; grep of every live guid…",
-     "new_evidence": "Autocomplete for the Medicare question (10 suggestions, read 30 Nov 2026), not read on 27 Nov; no live guide answers whether Medicare pays for adult day care"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -21974,9 +21993,14 @@
      "evidence": "va.gov reachable and allowed; the guide is live.",
      "output": "The note in ops/strategy/; one sourced line queued, or 'nothing to apply' with why.",
      "why": "LEARN.md step 5; sources readable from the worker environment.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-02T06:39Z",
-     "added_by": "cse_014eaiSbPiNUsSWJ2DuuJSq4"
+     "added_by": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
+     "verdict": "act",
+     "explored_utc": "2026-12-02T08:59Z",
+     "run": "cse_014eaiSc1YtBBBrZB8G2Zyhs",
+     "added": 1,
+     "result": "Read 2 Dec 2026: VA.gov PCAFC page (updated 10 Nov 2026), VA.gov caregiver support team locator (updated 9 Jul 2025; Illinois lists VA Chicago, Hines, Illiana, Lovell, Marion), VA Lovell caregiver support page listing; live guide va-caregiver-support-program on main. VA's path ends at the local caregiver support team; the guide stops at 'your nearest VA facility' with no locator link and no Chicago-area team named. Passed: one sourced sentence naming VA Chicago, Hines and Lovell teams with the locator link (ACQ-425, improve:va-caregiver-local-teams). Note ops/strategy/F89-va-caregiver-pages.m…"
     },
     {
      "id": "F90",
