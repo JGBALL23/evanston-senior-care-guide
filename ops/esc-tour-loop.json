@@ -330,6 +330,27 @@
    "found_utc": "2026-12-01T23:51Z",
    "not_before_utc": "2026-12-02T16:00Z",
    "note": "Supervisor set not_before 16:00Z on 1 Dec (commit 2db227e: queued for 2 Dec). Held as waiting_on_data until then so the helper stops counting it as ready work; sessions at 00:03Z and 00:05Z were started only for it. Also: closing #127 is not among the worker's authorized GitHub actions (only opening review PRs), so that part goes to the supervising session."
+  },
+  {
+   "id": "ACQ-411",
+   "task": "Live-page link fix (from F52): the guide illinois-hire-family-member-caregiver (a relative doing the caregiving) links neither /guides/evanston-respite-care/ nor /guides/illinois-family-caregiver-support-program/. After its 28-day window, read its arrivals and next clicks, then a small review PR against main adding one of them to its RELATED entry (or a sentence with a sourced line from the support-program guide), tests re-pinned only if one pins the list.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-f52-hire-family-caregiver-respite-link",
+   "evidence": "Family Caregiver Alliance, 'Taking Care of YOU: Self-Care for Family Caregivers' (caregiver.org; read 2 Dec 2026): sample goals 'Take a break from caregiving.' and 'Get help with caregiving tasks like bathing and preparing meals.' Main _dist read 2 Dec 2026: the guide's outbound guide links are community-care-program, home-caregiver-background-check, home-care-or-assisted-living-illinois and levels-of-senior-care-explained; no respite or caregiver-support link, though both guides are live. Guide published 1 Dec 2026 (36117c5), so its related links are inside the 28-day rule until 29 Dec.",
+   "expected_tour_acquisition_value": "A relative caring at home reaches the respite and support guides, the step before considering a community; keeps an exhausted caregiver on the site's path toward care options and a tour.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "priority": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "a tested review PR against main adding the link, every suite passing, reader check of any changed sentence; or a verdict with the reason",
+   "status": "waiting_on_data",
+   "not_before_utc": "2026-12-29T15:00Z",
+   "not_before": "28 days after the guide went live (1 Dec 2026)",
+   "score": 8.0,
+   "found_utc": "2026-12-02T05:35Z"
   }
  ],
  "completed": [
@@ -12158,9 +12179,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf7sUzjxM5qn5CNqCg",
-   "utc": "2026-12-02T05:35Z",
+   "utc": "2026-12-02T05:36Z",
    "since_utc": "2026-12-02T05:16Z",
-   "productive_min": 12,
+   "productive_min": 13,
    "deliverables": [
     "verification:ops/reviews/live/illinois-assisted-living-involuntary-move-out.md",
     "verification:ops/reviews/live/illinois-assisted-living-involuntary-move-out.md",
@@ -17562,6 +17583,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-02T05:36Z",
+     "run": "cse_014eaiSf7sUzjxM5qn5CNqCg",
+     "key": "frontier-f52",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 1,
+     "result": "Read 2 Dec 2026: FCA 'Taking Care of YOU: Self-Care for Family Caregivers' (two other FCA sheets 404); main and live va-caregiver-support-program and illinois-hire-family-member-caregiver. VA guide already links respite and the Illinois caregiver support guide. Hire-a-family-member guide links neither, though both are…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-02T05:35Z",
      "run": "cse_014eaiSf7sUzjxM5qn5CNqCg",
      "key": "frontier-f51",
@@ -19153,16 +19185,6 @@
      "added": 0,
      "result": "Read 2026-11-27: main's app.js, assessment.js and paying-nav.js send each tour-path step as a GET of /t/<event>.txt?s=<tag> (18 events, incl. checklist-click, assessment-started, direct-inquiry-form-view, plan-visit-form-view, inquiry-submitted); Netlify observability get-topk urls_with_query with OR-ed URL filters re…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-11-27T06:59Z",
-     "run": "cse_014eaiSeY3WV1Qzjy2ZNkkuN",
-     "key": "needs-adult-day-services-evanston",
-     "avenue": "needs",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Web results read 2026-11-27 for 'adult day care Evanston IL cost Medicaid': aggregator listings and one local provider, no published Evanston price; official route is CCP adult day service. Live guides already cover it: illinois-community-care-program (adult day service section), illinois-pace-program, VA respite/nurs…"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -20958,9 +20980,14 @@
      "evidence": "Search Console 25 Nov: va-caregiver-support-program 84 impressions; the respite guide and Illinois family caregiver support guide are live; no note has read FCA's caregiver material.",
      "output": "The note in ops/strategy/; one sourced line as a review branch (BUILD WHAT YOU FIND) or 'nothing to apply' with why.",
      "why": "LEARN.md step 5: one in three from a field not touched.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-02T05:15Z",
-     "added_by": "cse_014eaiScFBSNN9PzNQxe9rrt"
+     "added_by": "cse_014eaiScFBSNN9PzNQxe9rrt",
+     "verdict": "act",
+     "explored_utc": "2026-12-02T05:36Z",
+     "run": "cse_014eaiSf7sUzjxM5qn5CNqCg",
+     "added": 1,
+     "result": "Read 2 Dec 2026: FCA 'Taking Care of YOU: Self-Care for Family Caregivers' (two other FCA sheets 404); main and live va-caregiver-support-program and illinois-hire-family-member-caregiver. VA guide already links respite and the Illinois caregiver support guide. Hire-a-family-member guide links neither, though both are live: ACQ-411 queued for 29 Dec (guide published 1 Dec, 28-day rule on its related links). FCA statistics not used (not an official source; no next step). Act. Note ops/strategy/F52-caregiver-self-care.md."
     },
     {
      "id": "F53",
