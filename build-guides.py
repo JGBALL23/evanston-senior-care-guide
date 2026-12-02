@@ -228,15 +228,15 @@ SRC = {
     # Sections 85 and 90 are unamended since 2005.
     "ilcs_al_15": ('Assisted Living and Shared Housing Act, 210 ILCS 9/15 \u2014 '
                    'assessment and service plan',
-                   'https://www.ilga.gov/legislation/ilcs/documents/021000090K15.htm'),
+                   'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000090K15.htm'),
     "pa_104_0589": ('Public Act 104-0589 \u2014 amends 210 ILCS 9/15',
                     'https://ilga.gov/Legislation/PublicActs/View/104-0589'),
     "ilcs_al_85": ('Assisted Living and Shared Housing Act, 210 ILCS 9/85 \u2014 '
                    'contract requirements',
-                   'https://www.ilga.gov/legislation/ilcs/documents/021000090K85.htm'),
+                   'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000090K85.htm'),
     "ilcs_al_90": ('Assisted Living and Shared Housing Act, 210 ILCS 9/90 \u2014 '
                    'contents of the contract',
-                   'https://www.ilga.gov/legislation/ilcs/documents/021000090K90.htm'),
+                   'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000090K90.htm'),
     # 2026-12-01 (ESCG worker ACQ-348): Section 90 as amended by P.A. 104-191
     # (eff. 1-1-26) and the IDPH contract rule, both read with curl from
     # ILGA's public file repository (ftp.ilga.gov, "synchronized nightly from
@@ -258,8 +258,9 @@ SRC = {
     # kept. Every page below was read on 2026-11-05. The quarterly reports list
     # IDPH's actions under the Nursing Home Care Act, one entry per facility
     # with its name, address, survey date, violation types and fines. The
-    # Type "AA" page is cited on lig.ilga.gov because the web tool could read
-    # it there; the other three types were read on ilga.gov.
+    # Type "AA" page was first cited on lig.ilga.gov; that host answered 404
+    # on 2026-12-01, so it is cited at ILGA's /Documents/ address, which loads
+    # directly. The other three types were read on ilga.gov.
     "idph_nh": ('Illinois Department of Public Health — Nursing Homes',
                 'https://dph.illinois.gov/topics-services/health-care-regulation/nursing-homes.html'),
     "idph_nh_quarterly": ('Illinois Department of Public Health — Quarterly Reports '
@@ -268,25 +269,25 @@ SRC = {
                           'nursing-homes/violator-quarterly-reports.html'),
     "ilcs_nh_3_210": ('Nursing Home Care Act, 210 ILCS 45/3-210 — records a facility '
                       'keeps for public inspection',
-                      'https://ilga.gov/legislation/ilcs/documents/021000450K3-210.htm'),
+                      'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K3-210.htm'),
     "ilcs_nh_aa": ('Nursing Home Care Act, 210 ILCS 45/1-128.5 — Type “AA” '
                    'violation',
-                   'https://lig.ilga.gov/legislation/ilcs/documents/021000450K1-128.5.htm'),
+                   'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K1-128.5.htm'),
     "ilcs_nh_a": ('Nursing Home Care Act, 210 ILCS 45/1-129 — Type “A” violation',
-                  'https://ilga.gov/legislation/ilcs/documents/021000450K1-129.htm'),
+                  'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K1-129.htm'),
     "ilcs_nh_b": ('Nursing Home Care Act, 210 ILCS 45/1-130 — Type “B” violation',
-                  'https://ilga.gov/legislation/ilcs/documents/021000450K1-130.htm'),
+                  'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K1-130.htm'),
     "ilcs_nh_c": ('Nursing Home Care Act, 210 ILCS 45/1-132 — Type “C” violation',
-                  'https://ilga.gov/legislation/ilcs/documents/021000450K1-132.htm'),
+                  'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K1-132.htm'),
     # 9/10 excludes nursing homes from "assisted living establishment" but lets
     # a nursing home convert distinct parts, and a life care facility convert
     # sections, to assisted living: one campus, more than one licence.
     "ilcs_al_10": ('Assisted Living and Shared Housing Act, 210 ILCS 9/10 — '
                    'definitions',
-                   'https://ilga.gov/legislation/ilcs/documents/021000090K10.htm'),
+                   'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000090K10.htm'),
     "ilcs_al_110": ('Assisted Living and Shared Housing Act, 210 ILCS 9/110 — powers '
                     'and duties of the Department',
-                    'https://www.ilga.gov/legislation/ilcs/documents/021000090K110.htm'),
+                    'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000090K110.htm'),
     "iac_al_1020": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.1020 — '
                     'information to be made available to the resident',
                     'https://ilga.gov/ftp/JCAR/AdminCode/077/077002950A10200R.html'),
@@ -294,7 +295,7 @@ SRC = {
     # shared housing, life care facilities and supportive living.
     "ilcs_alz_15": ('Alzheimer’s Disease and Related Dementias Special Care '
                     'Disclosure Act, 210 ILCS 4/15 — disclosure requirements',
-                    'https://ilga.gov/legislation/ilcs/documents/021000040K15.htm'),
+                    'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000040K15.htm'),
     "idoa_ccp": ('Illinois Department on Aging — Community Care Program',
                  'https://ilaging.illinois.gov/programs/ccp.html'),
     "idoa_homemaker": ('Illinois Department on Aging — In-Home Service',
@@ -536,8 +537,9 @@ SRC = {
     "medicare_fast_appeals": ('Medicare.gov — Fast appeals',
                               'https://www.medicare.gov/providers-services/'
                               'claims-appeals-complaints/appeals/fast-appeals'),
-    "va_caregiver_compare": ('VA.gov — How are the 2 VA caregiver support programs different?',
-                'https://www.va.gov/resources/how-are-the-2-va-caregiver-support-programs-different/'),
+    "va_caregiver_compare": ('VA.gov — Program of Comprehensive Assistance for Family Caregivers',
+                'https://www.va.gov/family-and-caregiver-benefits/health-and-disability/'
+                'comprehensive-assistance-for-family-caregivers/'),
     "va_hbpc": ('VA.gov — Home Based Primary Care',
                'https://www.va.gov/geriatrics/pages/Home_Based_Primary_Care.asp'),
     "va_hhha": ('VA.gov — Homemaker and Home Health Aide Care',
