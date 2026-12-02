@@ -228,15 +228,15 @@ SRC = {
     # Sections 85 and 90 are unamended since 2005.
     "ilcs_al_15": ('Assisted Living and Shared Housing Act, 210 ILCS 9/15 \u2014 '
                    'assessment and service plan',
-                   'https://www.ilga.gov/legislation/ilcs/documents/021000090K15.htm'),
+                   'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000090K15.htm'),
     "pa_104_0589": ('Public Act 104-0589 \u2014 amends 210 ILCS 9/15',
                     'https://ilga.gov/Legislation/PublicActs/View/104-0589'),
     "ilcs_al_85": ('Assisted Living and Shared Housing Act, 210 ILCS 9/85 \u2014 '
                    'contract requirements',
-                   'https://www.ilga.gov/legislation/ilcs/documents/021000090K85.htm'),
+                   'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000090K85.htm'),
     "ilcs_al_90": ('Assisted Living and Shared Housing Act, 210 ILCS 9/90 \u2014 '
                    'contents of the contract',
-                   'https://www.ilga.gov/legislation/ilcs/documents/021000090K90.htm'),
+                   'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000090K90.htm'),
     # 2026-12-01 (ESCG worker ACQ-348): Section 90 as amended by P.A. 104-191
     # (eff. 1-1-26) and the IDPH contract rule, both read with curl from
     # ILGA's public file repository (ftp.ilga.gov, "synchronized nightly from
@@ -258,8 +258,9 @@ SRC = {
     # kept. Every page below was read on 2026-11-05. The quarterly reports list
     # IDPH's actions under the Nursing Home Care Act, one entry per facility
     # with its name, address, survey date, violation types and fines. The
-    # Type "AA" page is cited on lig.ilga.gov because the web tool could read
-    # it there; the other three types were read on ilga.gov.
+    # Type "AA" page was first cited on lig.ilga.gov; that host answered 404
+    # on 2026-12-01, so it is cited at ILGA's /Documents/ address, which loads
+    # directly. The other three types were read on ilga.gov.
     "idph_nh": ('Illinois Department of Public Health — Nursing Homes',
                 'https://dph.illinois.gov/topics-services/health-care-regulation/nursing-homes.html'),
     "idph_nh_quarterly": ('Illinois Department of Public Health — Quarterly Reports '
@@ -268,25 +269,25 @@ SRC = {
                           'nursing-homes/violator-quarterly-reports.html'),
     "ilcs_nh_3_210": ('Nursing Home Care Act, 210 ILCS 45/3-210 — records a facility '
                       'keeps for public inspection',
-                      'https://ilga.gov/legislation/ilcs/documents/021000450K3-210.htm'),
+                      'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K3-210.htm'),
     "ilcs_nh_aa": ('Nursing Home Care Act, 210 ILCS 45/1-128.5 — Type “AA” '
                    'violation',
-                   'https://lig.ilga.gov/legislation/ilcs/documents/021000450K1-128.5.htm'),
+                   'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K1-128.5.htm'),
     "ilcs_nh_a": ('Nursing Home Care Act, 210 ILCS 45/1-129 — Type “A” violation',
-                  'https://ilga.gov/legislation/ilcs/documents/021000450K1-129.htm'),
+                  'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K1-129.htm'),
     "ilcs_nh_b": ('Nursing Home Care Act, 210 ILCS 45/1-130 — Type “B” violation',
-                  'https://ilga.gov/legislation/ilcs/documents/021000450K1-130.htm'),
+                  'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K1-130.htm'),
     "ilcs_nh_c": ('Nursing Home Care Act, 210 ILCS 45/1-132 — Type “C” violation',
-                  'https://ilga.gov/legislation/ilcs/documents/021000450K1-132.htm'),
+                  'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000450K1-132.htm'),
     # 9/10 excludes nursing homes from "assisted living establishment" but lets
     # a nursing home convert distinct parts, and a life care facility convert
     # sections, to assisted living: one campus, more than one licence.
     "ilcs_al_10": ('Assisted Living and Shared Housing Act, 210 ILCS 9/10 — '
                    'definitions',
-                   'https://ilga.gov/legislation/ilcs/documents/021000090K10.htm'),
+                   'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000090K10.htm'),
     "ilcs_al_110": ('Assisted Living and Shared Housing Act, 210 ILCS 9/110 — powers '
                     'and duties of the Department',
-                    'https://www.ilga.gov/legislation/ilcs/documents/021000090K110.htm'),
+                    'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000090K110.htm'),
     "iac_al_1020": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.1020 — '
                     'information to be made available to the resident',
                     'https://ilga.gov/ftp/JCAR/AdminCode/077/077002950A10200R.html'),
@@ -294,7 +295,9 @@ SRC = {
     # shared housing, life care facilities and supportive living.
     "ilcs_alz_15": ('Alzheimer’s Disease and Related Dementias Special Care '
                     'Disclosure Act, 210 ILCS 4/15 — disclosure requirements',
-                    'https://ilga.gov/legislation/ilcs/documents/021000040K15.htm'),
+                    'https://www.ilga.gov/Documents/legislation/ilcs/documents/021000040K15.htm'),
+    "idoa_legal": ('Illinois Department on Aging — Legal Assistance',
+                   'https://ilaging.illinois.gov/programs/legalassistance.html'),
     "idoa_ccp": ('Illinois Department on Aging — Community Care Program',
                  'https://ilaging.illinois.gov/programs/ccp.html'),
     "idoa_homemaker": ('Illinois Department on Aging — In-Home Service',
@@ -467,6 +470,12 @@ SRC = {
         'https://www.caregiver.va.gov/pdfs/FactSheets/Monthly-Caregiver-Stipend-Factsheet.pdf'),
     "va_pgcss_res": ('VA.gov — The Program of General Caregiver Support Services',
         'https://www.va.gov/resources/the-program-of-general-caregiver-support-services/'),
+    # ESCG worker ACQ-425, 2 Dec 2026: VA's own locator and VA Lovell's
+    # caregiver support page (the local step VA's PCAFC page sends families to).
+    "va_caregiver_teams": ('VA.gov — Caregiver support teams',
+        'https://www.va.gov/resources/caregiver-support-teams/'),
+    "va_lovell_caregiver": ('VA Lovell health care — Caregiver support',
+        'https://www.va.gov/lovell-federal-health-care-va/health-services/caregiver-support/'),
     "hfs_fide_enroll": ('Illinois HFS — How To Enroll in a FIDE SNP',
                         'https://hfs.illinois.gov/medicalproviders/cc/mmai/howtoenrollinafidesnp'),
     "hfs_fide_info": ('Illinois HFS — Fully Integrated Dual Eligible Special Needs Plans in Illinois',
@@ -536,8 +545,9 @@ SRC = {
     "medicare_fast_appeals": ('Medicare.gov — Fast appeals',
                               'https://www.medicare.gov/providers-services/'
                               'claims-appeals-complaints/appeals/fast-appeals'),
-    "va_caregiver_compare": ('VA.gov — How are the 2 VA caregiver support programs different?',
-                'https://www.va.gov/resources/how-are-the-2-va-caregiver-support-programs-different/'),
+    "va_caregiver_compare": ('VA.gov — Program of Comprehensive Assistance for Family Caregivers',
+                'https://www.va.gov/family-and-caregiver-benefits/health-and-disability/'
+                'comprehensive-assistance-for-family-caregivers/'),
     "va_hbpc": ('VA.gov — Home Based Primary Care',
                'https://www.va.gov/geriatrics/pages/Home_Based_Primary_Care.asp'),
     "va_hhha": ('VA.gov — Homemaker and Home Health Aide Care',
@@ -554,6 +564,8 @@ SRC = {
                                 'shoppers-guide-ltc-insur.pdf'),
     "ship_ltc": ('Illinois Department on Aging — SHIP, Long-Term Care Insurance',
                  'https://ilaging.illinois.gov/ship/long-term-care-insurance.html'),
+    "hfs_slp_complaint": ('Illinois HFS — Supportive Living Program (SLP) Complaint Process',
+                          'https://hfs.illinois.gov/medicalprograms/slf/complaintprocess.html'),
     "hfs_slp": ('Illinois HFS — Supportive Living Program',
                 'https://hfs.illinois.gov/medicalprograms/slf.html'),
     "idph_alz_plan": ('Illinois Department of Public Health \u2014 State of Illinois Alzheimer\u2019s Disease Plan 2026\u20132029',
@@ -3785,7 +3797,7 @@ GUIDES = [
         "bridge": ("Whether a past gift still counts against your parent today is "
                "a different question from whether assisted living, memory care "
                "or skilled nursing is the right fit for them now."),
-        "reviewed": "2026-11-25",
+        "reviewed": "2026-12-02",
         "listed": "2026-11-17",
         "title": "Illinois Medicaid's Five-Year Look-Back and Transfer Penalties",
         "h1": "Will giving money away affect my parent&rsquo;s Illinois Medicaid eligibility?",
@@ -3806,7 +3818,8 @@ GUIDES = [
                    "which HFS raises each year and the caseworker works out once, "
                    "when your parent applies or when long-term care eligibility "
                    "is decided."),
-        "sources": srcs("hfs_ltc_brochure", "hfs_ltc_clients", "hfs_spousal2026"),
+        "sources": srcs("hfs_ltc_brochure", "hfs_ltc_clients", "hfs_spousal2026",
+                        "idoa_legal"),
         "body": [
             ("The 60-month look-back, and what it looks back at", [
                 "<p>Illinois HFS's own brochure for long-term care applicants, "
@@ -3907,6 +3920,25 @@ GUIDES = [
                 "set at an earlier application or long-term care determination is "
                 "not updated. The FCRC confirms "
                 "the amount for a specific couple.</p>",
+            ]),
+            ("Getting legal advice before anything is moved", [
+                "<p>The simplest time to ask for legal advice is before a gift, "
+                "a sale or a change in who owns the home is made, not after an "
+                "application has been filed. The Illinois Department on Aging "
+                "states that it &ldquo;provides funding to local Area Agencies on "
+                "Aging (AAA) to contract with legal aid representatives throughout "
+                "the State,&rdquo; and that &ldquo;Legal aid representatives may "
+                "help with a wide variety of civil law issues.&rdquo; Its page "
+                "does not say who qualifies &mdash; whether your parent or you, "
+                "the family member helping, can be the client &mdash; or which "
+                "questions a given office takes on, so ask: "
+                "&ldquo;To learn what is available in your area, contact your "
+                "local AAA&rdquo; &mdash; the Department&rsquo;s map tool on the "
+                "same page finds it. Among its related resources the same page "
+                "also lists &ldquo;Illinois Attorney General &ndash; Legal "
+                "Assistance Referrals&rdquo; and the &ldquo;Illinois State Bar "
+                "Association&rdquo;. A private elder law attorney is the other "
+                "route; this site does not recommend one.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>This page only covers whether a past transfer can delay "
@@ -5755,7 +5787,8 @@ GUIDES = [
         "bridge": ("Whether VA will pay a family caregiver says nothing about "
                    "whether the care a parent needs has moved past what one "
                    "caregiver can safely provide at home."),
-        "reviewed": "2026-11-17",
+        "reviewed": "2026-12-02",
+        "listed": "2026-11-17",
         # Search title (ESCG worker ACQ-235, 29 Nov 2026): the Search Console read
         # of 25 Nov shows this page for "va caregiver program", "va comprehensive
         # assistance for family caregivers" and "va family caregiver program"
@@ -5777,7 +5810,8 @@ GUIDES = [
                    "VA&rsquo;s Program of General Caregiver Support Services "
                    "(PGCSS)."),
         "sources": srcs("va_pcafc", "va_pcafc_stipend", "va_pgcss_res",
-                        "va_csp_pgcss"),
+                        "va_csp_pgcss", "va_caregiver_teams",
+                        "va_lovell_caregiver"),
         "body": [
             ("Two programmes, and only one of them pays the caregiver", [
                 "<p>Families researching VA help often find "
@@ -5891,6 +5925,26 @@ GUIDES = [
                 "health care team for a referral. &ldquo;The Veteran must agree "
                 "to receive care from you and have you listed as their "
                 "caregiver in their health care record.&rdquo;</p>",
+                "<p>To find that team, VA.gov&rsquo;s "
+                '<a href="https://www.va.gov/resources/caregiver-support-teams/">'
+                "caregiver support teams</a> page says to &ldquo;Select your "
+                "state to get the contact information for your local "
+                "team.&rdquo; For Illinois it lists five VA health care "
+                "systems: VA Chicago, VA Hines, VA Illiana, VA Lovell and VA "
+                "Marion. "
+                '<a href="https://www.va.gov/lovell-federal-health-care-va/health-services/caregiver-support/">'
+                "VA Lovell&rsquo;s caregiver support page</a> gives "
+                "224-610-2273 to &ldquo;Connect with a support "
+                "coordinator&rdquo; and lists an &ldquo;Evanston CBOC "
+                "Caregiver Support Group&rdquo; on the &ldquo;Last Monday of "
+                "the month from 11 a.m. to noon.&rdquo; It says "
+                "&ldquo;Caregivers must be enrolled in the Caregiver Support "
+                "program to attend,&rdquo; and to call that number to register "
+                "for the program or &ldquo;to verify the group times.&rdquo; "
+                "The same page says the national Caregiver Support Line, "
+                "1-855-260-3274, is also there &ldquo;for assistance "
+                "connecting with the caregiver support team at your local VA "
+                "Medical Center.&rdquo;</p>",
             ]),
             ("How to apply for PCAFC", [
                 "<p>VA.gov says &ldquo;You and the Veteran will need to apply "
@@ -6155,7 +6209,14 @@ GUIDES = [
                    "or both, and to the long-term care ombudsman, and that a "
                    "resident who appeals the termination &ldquo;has the right to "
                    "continue to reside in the "
-                   "establishment until a decision is rendered.&rdquo; The Illinois "
+                   "establishment until a decision is rendered.&rdquo; To contest "
+                   "it, call IDPH&rsquo;s Division of Assisted Living at "
+                   "<strong>217-782-2448</strong> or send IDPH a signed Appeal "
+                   "Hearing Request form, which says: &ldquo;Please submit completed "
+                   "forms within 10 DAYS after receiving the Involuntary "
+                   "Termination of Residency form from the facility.&rdquo; The form "
+                   "gives no separate deadline for an appeal by phone, so ask for "
+                   "the hearing within those 10 days either way. The Illinois "
                    "Department on Aging&rsquo;s residents&rsquo; rights brochure, "
                    "which it says is &ldquo;appropriate for nursing homes and "
                    "assisted living&rdquo;, lists four reasons a facility can make "
@@ -8018,7 +8079,7 @@ GUIDES = [
                 "assessment</a> on this site walks through that question. It asks for "
                 "no name, no email and no phone number, and your answers never leave "
                 "your device.</p>",
-                "<p class=\"narrow-p remind-line\">If a decision is not for now, come back to it after the holidays. Add one reminder for Monday, 11 January, to your own calendar: <a href=\"/downloads/remind-me-january.ics\" download=\"Senior-Care-Reminder-January.ics\">download the calendar file</a> or <a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Look+again+at+senior+care+options+for+your+parent&amp;dates=20270111%2F20270112&amp;details=The+reminder+you+set+on+Evanston+Senior+Care+Guide.+The+free+tour+checklist%2C+the+twelve+questions+and+the+guides%3A+https%3A%2F%2Fevanstonseniorcareguide.com%2F%3Fref%3Dcal-jan%23tour\" rel=\"noopener\" target=\"_blank\">add it to Google Calendar</a>. It links back to the free tour checklist and asks for no name, email or phone number.</p>",
+                "<p class=\"narrow-p remind-line\">If a decision is not for now, come back to it after the holidays. Add one reminder for Monday, 11 January, to your own calendar: <a href=\"/downloads/remind-me-january.ics\" download=\"Senior-Care-Reminder-January.ics\">download the calendar file</a> or <a href=\"https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Senior+care+to-do%3A+print+the+tour+checklist+and+choose+places+to+visit&amp;dates=20270111%2F20270112&amp;details=Your+reminder+from+Evanston+Senior+Care+Guide.+To+do%3A+1.+Print+the+free+tour+checklist.+2.+Choose+the+places+you+want+to+see.+3.+Book+the+visits.+Checklist+and+guides%3A+https%3A%2F%2Fevanstonseniorcareguide.com%2F%3Fref%3Dcal-jan%23tour\" rel=\"noopener\" target=\"_blank\">add it to Google Calendar</a>. It links back to the free tour checklist and asks for no name, email or phone number.</p>",
             ]),
         ],
     },
@@ -10951,7 +11012,11 @@ GUIDES = [
                 "and do the services in it match the services in the quote?</li>"
                 "<li><strong>The bill.</strong> Will each statement be itemised, so "
                 "you can match every charge to a line of the contract?</li>"
-                "</ul>",
+                "</ul>"
+                "<p>If you are considering more than one community, ask each one the "
+                "same questions and put the written answers side by side. A line "
+                "missing from one quote is easier to see next to a quote that has "
+                "it, and it gives you a specific question to ask before you sign.</p>",
                 "<p>For what these charges typically look like, and why a statewide "
                 "median cannot price any one community, see "
                 '<a href="/guides/assisted-living-cost-illinois/">How much does '
@@ -11730,6 +11795,182 @@ GUIDES = [
             ])
         ]
     },
+    {
+        "slug": "assisted-living-money-runs-out-illinois",
+        "bridge": ("Knowing what happens when the money runs out is a different "
+                   "question from knowing which level of care your parent needs "
+                   "now."),
+        "reviewed": "2026-12-02",
+        "title": "When a Parent's Money Runs Out in Illinois Assisted Living",
+        "h1": "What happens when your parent&rsquo;s money runs out in an Illinois assisted living?",
+        "desc": ("Medicare does not pay for assisted living. What Illinois offers "
+                 "instead: the Supportive Living Program, nursing home Medicaid, "
+                 "notice rules and what to ask."),
+        "intent": "running out of money to pay for assisted living in Illinois",
+        "answer": ("<strong>Medicare will not take over the bill.</strong> Medicare.gov "
+                   "says: &ldquo;You pay all costs for non-covered services, including "
+                   "most long-term care&rdquo;, and lists an assisted living facility "
+                   "among the places that care is given. In Illinois, the Medicaid route "
+                   "that looks most like assisted living is the "
+                   "<strong>Supportive Living Program</strong>, which the state&rsquo;s "
+                   "Medicaid agency describes as &ldquo;an alternative to nursing home "
+                   "care for low-income older persons and persons with physical "
+                   "disabilities under Medicaid&rdquo;. It is provided by Supportive "
+                   "Living settings that HFS certifies, so the question to ask before your "
+                   "parent moves anywhere is whether that building is one. Where care "
+                   "needs are higher, Illinois Medicaid can pay for a nursing home. An "
+                   "assisted living or shared housing establishment that wants a resident "
+                   "to leave has to follow a written-notice and appeal process overseen by "
+                   "the Illinois Department of Public Health; certified Supportive Living "
+                   "settings are exempt from the law behind that process."),
+        "sources": srcs("medicare_ltc_cov", "hfs_slp", "hfs_slf", "hfs_ltc_clients",
+                        "idoa_state_federal_book", "idph_al_itr_form", "hfs_slp_complaint",
+                        "idoa_ombudsman"),
+        "body": [
+            ("Medicare and most health insurance will not step in", [
+                "<p>Families often hope that when savings run low, Medicare will "
+                "start to pay. It will not. Medicare.gov&rsquo;s long-term care page "
+                "says: &ldquo;Medicare doesn&rsquo;t pay for long-term care&rdquo;. "
+                "It explains that most long-term care helps with everyday personal "
+                "tasks such as dressing and bathing, and that &ldquo;Medicare and "
+                "most health insurance, including Medicare Supplement Insurance "
+                "(Medigap), don&rsquo;t pay for long-term care services, including "
+                "care in a nursing home or in the community.&rdquo; The same page "
+                "says: &ldquo;You can get non-medical long-term care services at "
+                "home, in the community, in an assisted living facility, or in a "
+                "nursing home.&rdquo;</p>",
+                "<p>Medicare.gov points to the other route: although people are not "
+                "eligible for long-term care under Medicare, they may be eligible "
+                "for it through Medicaid if they meet their state&rsquo;s "
+                "eligibility requirements, or they can buy private long-term care "
+                "insurance. In Illinois, Medicaid reaches assisted-living-style care "
+                "through one programme in particular.</p>",
+                "<p>Short stays are a different matter. The same page says: "
+                "&ldquo;Long-term care is different from skilled nursing facility "
+                "care.&rdquo; What Medicare can pay for a skilled nursing stay, for "
+                "example after a hospital stay, is in "
+                '<a href="/guides/does-medicare-pay-for-senior-care/">Does Medicare '
+                "pay for assisted living or nursing home care?</a></p>",
+            ]),
+            ("Illinois&rsquo; Supportive Living Program", [
+                "<p>The Illinois Department of Healthcare and Family Services (HFS) "
+                "runs the Supportive Living Program. Its page says: &ldquo;Illinois "
+                "developed the Supportive Living Program (SLP) as an alternative to "
+                "nursing home care for low-income older persons and persons with "
+                "physical disabilities under Medicaid.&rdquo; HFS has a waiver to pay "
+                "for services Medicaid does not routinely cover, which it lists as "
+                "&ldquo;personal care, homemaking, laundry, medication assistance, "
+                "social and health activities, recreation, and 24-hour staff to meet "
+                "residents' scheduled and unscheduled needs.&rdquo; It adds: "
+                "&ldquo;The resident is responsible for paying the cost of room and "
+                "board at the facility.&rdquo;</p>",
+                "<p>It is not open to everyone who runs short of money. HFS&rsquo;s "
+                "resident fact sheet describes it as serving &ldquo;older persons (65 +) "
+                "or persons with physical disabilities (ages 22-64)&rdquo;, and says "
+                "the aim is to serve &ldquo;persons who would otherwise need nursing "
+                "facility care.&rdquo;</p>",
+                "<p>Supportive Living is provided by settings that HFS certifies, and "
+                "HFS lists the Assisted Living and Shared Housing Act among the laws "
+                "certified providers are exempt from. HFS&rsquo;s fact sheet says "
+                "&ldquo;Certified providers can charge a different rate for private "
+                "pay residents and must accept the Department's rate for "
+                "services rendered on behalf of Medicaid-eligible persons.&rdquo; So "
+                "a certified Supportive Living setting can have residents who pay "
+                "privately and residents covered by Medicaid.</p>",
+                "<p>Supportive Living is not free. The fact sheet says &ldquo;All SLP "
+                "residents will have a monthly room and board charge&rdquo; and that "
+                "&ldquo;Each Medicaid-eligible resident must have income equal to or "
+                "greater than the current SSI and must contribute all but $120 (PNA) "
+                "each month to the provider for lodging and meals.&rdquo; Savings count "
+                "too: &ldquo;Additionally, all excess resources will be counted "
+                "towards the cost of care.&rdquo; How the "
+                "rest of a resident&rsquo;s share is worked out, with HFS&rsquo;s "
+                "own example, is in "
+                '<a href="/guides/illinois-supportive-living-program/">the '
+                "Supportive Living Program, explained</a>. For more information, the "
+                "Department on Aging&rsquo;s booklet gives the HFS number as "
+                "<strong>1-800-226-0768</strong> (TTY 1-866-214-8325), and the fact "
+                "sheet gives HFS&rsquo;s Bureau of Long-Term Care as "
+                "<strong>217-782-0545 or 844-528-8444</strong> (toll free).</p>",
+            ]),
+            ("When care needs are higher: a nursing home under Medicaid", [
+                "<p>For a parent who needs more care than a Supportive Living "
+                "setting provides, HFS&rsquo;s long-term care page says: "
+                "&ldquo;Payment for long-term nursing home services may be "
+                "available from the state of Illinois.&rdquo; To have the state pay, "
+                "it says you must apply for medical benefits through the Department "
+                "of Human Services and obtain a needs screening through the "
+                "Department on Aging or the Department of Human Services. How "
+                "eligibility, income and spend-down work is in "
+                '<a href="/guides/illinois-medicaid-long-term-care/">how Illinois '
+                "Medicaid pays for long-term care</a>, and the rules on gifts and "
+                "transfers in "
+                '<a href="/guides/illinois-medicaid-look-back-period/">the Illinois '
+                "Medicaid look-back period</a>.</p>",
+            ]),
+            ("If the community asks your parent to leave", [
+                "<p>Ending a resident&rsquo;s stay in an Illinois assisted living or "
+                "shared housing establishment is a formal process. "
+                "The Illinois Department of Public Health&rsquo;s Assisted Living and "
+                "Shared Housing Involuntary Termination of Residency form says: "
+                "&ldquo;A 30-day prior written notice must be provided to the "
+                "resident, resident&rsquo;s representative, or both, and to the "
+                "long-term care ombudsman.&rdquo; The form gives the resident two "
+                "ways to appeal, one of them by calling IDPH&rsquo;s Division of "
+                "Assisted Living at <strong>217-782-2448</strong>, and its Hearing "
+                "Request form says: &ldquo;Please submit completed forms within 10 "
+                "DAYS after receiving the Involuntary Termination of Residency form "
+                "from the facility.&rdquo; For a resident who appeals, the form says: "
+                "&ldquo;The resident has the right to continue to reside in the "
+                "establishment until a decision is rendered.&rdquo;</p>",
+                "<p>This IDPH process does not cover a certified Supportive Living "
+                "setting, which HFS says is exempt from the Assisted Living and Shared "
+                "Housing Act. The HFS pages read for this guide do not say what notice "
+                "a Supportive Living setting must give before a resident leaves. "
+                "HFS&rsquo;s Supportive Living complaint page says a complaint is about "
+                "any service matter &ldquo;other than a denied, reduced, or terminated "
+                "service (these actions should be reported as an appeal through our "
+                "existing appeal process).&rdquo; Its Supportive Living complaint "
+                "hotline is <strong>1-844-528-8444</strong>.</p>",
+                "<p>The reasons a move-out is allowed, unpaid charges included, the "
+                "appeal and its deadline are set out in "
+                '<a href="/guides/illinois-assisted-living-involuntary-move-out/">Can '
+                "an Illinois assisted living make your parent move out?</a></p>",
+            ]),
+            ("Questions to ask before your parent moves in", [
+                "<p>The time to plan for this is before the contract is signed, "
+                "while there is still a choice. Ask each community, and ask for the "
+                "answers in writing:</p>"
+                '<ul class="res__list">'
+                "<li>Is this building certified for the Supportive Living Program? "
+                "If not, what happens to a resident whose savings run out?</li>"
+                "<li>If it is certified, does a resident who starts out paying "
+                "privately and later qualifies for Medicaid stay in the same "
+                "apartment?</li>"
+                "<li>How much notice do you give before a rate or care-level charge "
+                "goes up?</li>"
+                "</ul>",
+                "<p>For the full list of what a quote and contract should state, see "
+                '<a href="/guides/assisted-living-quote-checklist-illinois/">Is this '
+                "assisted living quote complete?</a></p>",
+                "<p>Free, independent help is available before a decision as well as "
+                "after one. The Department on Aging&rsquo;s Long-Term Care Ombudsman "
+                "Program lists among the people it serves &ldquo;Individuals and "
+                "families who are considering long-term care facility placement as a "
+                "long-term care option&rdquo;. Reach it through the "
+                "<strong>Senior HelpLine at 1-800-252-8966</strong> (711 TRS).</p>",
+            ]),
+            ("What this guide could not verify", [
+                "<p>The HFS pages read for this guide do not say how long a parent "
+                "might wait for a place in a Supportive Living setting, or whether "
+                "a given setting has a Medicaid place free; ask the setting and "
+                "HFS. The Illinois Assisted Living and Shared Housing Act and its "
+                "rules (Part 295 of the Illinois Administrative Code) could not be "
+                "read for this guide, so it does not restate them; the guide linked "
+                "above on move-outs does.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -11983,7 +12224,7 @@ RELATED = {
     "illinois-supportive-living-program": [
         "illinois-pace-program",
         "pay-for-memory-care-illinois",
-        "illinois-medicaid-look-back-period"],
+        "assisted-living-money-runs-out-illinois"],
     "check-illinois-inspection-records": [
         "illinois-care-facility-complaint",
         "illinois-assisted-living-involuntary-move-out",
@@ -12198,7 +12439,7 @@ RELATED = {
         "long-term-care-insurance-assisted-living-illinois",
         "senior-care-cost-calculator"],
     "assisted-living-quote-checklist-illinois": [
-        "assisted-living-cost-illinois",
+        "assisted-living-money-runs-out-illinois",
         "illinois-assisted-living-involuntary-move-out",
         "illinois-assisted-living-rate-increase"],
     "pay-for-memory-care-illinois": [
@@ -12217,6 +12458,10 @@ RELATED = {
         "assisted-living-quote-checklist-illinois",
         "assisted-living-cost-illinois",
         "illinois-care-facility-complaint"],
+    "assisted-living-money-runs-out-illinois": [
+        "illinois-supportive-living-program",
+        "illinois-assisted-living-involuntary-move-out",
+        "illinois-medicaid-look-back-period"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -12367,7 +12612,13 @@ def build_guide(g):
     parts = [share_card(g, HEAD.format(title=g["title"], desc=strip_tags(g["desc"]),
                          canon=canon, site=SITE, jsonld=article_jsonld(g, canon),
                          wrapcls="narrow"))]
-    parts.append('<p class="eyebrow"><a href="/guides/">Care Guides</a></p>\n')
+    # SITE NAME ON THE FIRST SCREEN (ESCG worker, 1 Dec 2026, strategy note
+    # L13): under 480px the nav hides the wordmark (styles.css), so a phone
+    # reader arriving on a guide from a post or a search saw no name for the
+    # site at all. Steve Krug's test asks first "whose site is this". The
+    # eyebrow now names the site and keeps the Care Guides link.
+    parts.append('<p class="eyebrow"><a href="/">Evanston Senior Care Guide</a>'
+                 ' &middot; <a href="/guides/">Care Guides</a></p>\n')
     parts.append('<h1 class="h2">%s</h1>\n' % g["h1"])
     # BYLINE (added 2026-12-01 on Joseph's yes of 30 Nov 2026 to the line
     # proposed on 27 Nov): who writes the guide and how it is made, visible
@@ -12865,6 +13116,11 @@ CARDS = {
         "How Illinois care levels are set, the 30 days&rsquo; written notice "
         "before a fee changes, the exception for changed care needs, and what "
         "to ask."),
+    "assisted-living-money-runs-out-illinois": (
+        "Costs",
+        "What happens when the money for assisted living runs out?",
+        "Medicare will not pay; Illinois' Supportive Living Program, nursing "
+        "home Medicaid, the 30-day notice rule and what to ask before signing."),
 }
 
 
