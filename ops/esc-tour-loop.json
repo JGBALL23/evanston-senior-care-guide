@@ -12411,12 +12411,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbmbzqmi9z7GKBJnCi",
-   "utc": "2026-12-02T06:42Z",
+   "utc": "2026-12-02T06:44Z",
    "since_utc": "2026-12-02T06:40Z",
-   "current": {
-    "what": "plan:build",
-    "since_utc": "2026-12-02T06:41Z"
-   }
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-02T03:28Z"
@@ -17893,6 +17890,36 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-02T06:44Z",
+     "run": "cse_014eaiSbmbzqmi9z7GKBJnCi",
+     "key": "search-hospice-in-assisted-living-cluster",
+     "avenue": "search",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 2 Dec 2026: Google suggestions for 'hospice in assisted living' (10: facilities, while in, respite care in, benefits of, vs). Live medicare-hospice-benefit-explained already answers it in its body (Medicare says hospice is provided wherever the parent lives, including assisted living; room and board not paid), bu…"
+    },
+    {
+     "utc": "2026-12-02T06:44Z",
+     "run": "cse_014eaiSbmbzqmi9z7GKBJnCi",
+     "key": "needs-emergency-respite-care-elderly-illinois",
+     "avenue": "needs",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 2 Dec 2026: Google suggestions for 'emergency respite' (10, incl. 'emergency respite care for elderly', 'for dementia patients'), 'parent dementia refuses help' (7), 'assisted living after stroke' (6), 'parent with dementia wandering' (none). Live evanston-respite-care has no emergency section. Candidate: emergen…"
+    },
+    {
+     "utc": "2026-12-02T06:44Z",
+     "run": "cse_014eaiSbmbzqmi9z7GKBJnCi",
+     "key": "quality-live-drift-after-4983546",
+     "avenue": "quality",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "Read 2 Dec 2026: all 67 URLs of main 4983546's sitemap.xml fetched live (deployed 01:31Z per ops/live.json): 67 x 200; each page byte-compared with main's _dist: 66 identical and the home page identical once Netlify's pretty-URL rewrite of the privacy link (/privacy.html -> /privacy) is normalised; that rewrite is Net…"
+    },
+    {
      "utc": "2026-12-02T06:39Z",
      "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
      "key": "frontier-f85",
@@ -19479,36 +19506,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Question: does Evanston's home-delivered meals nonprofit (Meals at Home, now Meals on Wheels Northeastern Illinois, serving Evanston and North Shore towns; not yet on the opportunity map) publish a resource list, partner page or newsletter that could list the guide, reaching families of homebound older adults near a c…"
-    },
-    {
-     "utc": "2026-11-29T07:24Z",
-     "run": "cse_014eaiSd9TAq1vaX5CKy2E7D",
-     "key": "search-gsc-25nov-unclaimed-queries",
-     "avenue": "search",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "Question: does any query in the newest Search Console read (Make, read 25 Nov 2026, 28 days to 22 Nov) go unanswered or land on a page that has not been changed or queued? Read in this session: cloud.json scoreboard.search_console_queries (40 queries) and search_console_pages (24 pages); the loop file's records for th…"
-    },
-    {
-     "utc": "2026-11-29T07:24Z",
-     "run": "cse_014eaiSd9TAq1vaX5CKy2E7D",
-     "key": "needs-older-parent-driving-illinois-license-renewal",
-     "avenue": "needs",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Question: older parent's driving and Illinois license renewal as a decision-stage need (losing driving often precedes a move). Read 29 Nov 2026: web results for the Illinois renewal rule change (CBS Chicago, WTTW, NPR Illinois, Daily Herald, WILL, Carscoops, Nolo; ilga.gov SB0091 and SB2783 PDFs; ilga.gov SOS age-rela…"
-    },
-    {
-     "utc": "2026-11-29T07:21Z",
-     "run": "cse_014eaiSaqPvaqCTpPogL8jYA",
-     "key": "needs-homestead-exemption-after-move-to-assisted-living",
-     "avenue": "needs",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Needs avenue, whether a parent keeps the Senior Citizens Homestead Exemption on the house after moving into assisted living or a nursing home (a sell-or-keep question for Evanston homeowners). Read 29 Nov 2026: main build-guides.py (no page mentions property tax, homestead or senior exemption); two web searches for Il…"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
