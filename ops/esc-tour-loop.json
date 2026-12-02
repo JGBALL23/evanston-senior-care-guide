@@ -329,21 +329,6 @@
    "found_utc": "2026-12-01T23:51Z",
    "not_before_utc": "2026-12-02T16:00Z",
    "note": "Supervisor set not_before 16:00Z on 1 Dec (commit 2db227e: queued for 2 Dec). Held as waiting_on_data until then so the helper stops counting it as ready work; sessions at 00:03Z and 00:05Z were started only for it. Also: closing #127 is not among the worker's authorized GitHub actions (only opening review PRs), so that part goes to the supervising session."
-  },
-  {
-   "id": "ACQ-403",
-   "task": "Next package, first thing. (1) Rebase #133 (outside source links) and #138 (site name on the first phone screen) onto main 4983546: their conflicts were with #132 and #137, which are now in main. Rebuild, run every suite, verify again any sentence whose merged text differs from what was verified, and cut them as a package. (2) Draw share cards for the three guides that went live without one (illinois-life-plan-contracts, illinois-assisted-living-rate-increase, illinois-hire-family-member-caregiver) with tools/make_share_cards.mjs, look at each picture before committing it, and put them in the same package. (3) Close #10 (superseded by #128, which is in main as part of 4983546) and #90 (superseded) with one line each saying where the content went. Leave #17, #76 and #77 alone.",
-   "workstream": "publish",
-   "source": "supervisor",
-   "key": "package-20261202-rebase-133-138-cards",
-   "priority": 1,
-   "evidence": "Package #129 was merged on 2 Dec 2026 00:30Z as 4983546; its tree equals the tree the suites passed on. controller/package.out names the two source conflicts. The three new guides have no file in share-cards/ and show the default card.",
-   "expected_tour_acquisition_value": "#133 corrects a dead law link and a retired VA page on live guides; #138 puts the site's name on the first phone screen of every guide; the cards decide how the three newest guides look when someone shares the link.",
-   "executor": "worker (research and preparation only)",
-   "done_when": "A package pull request holding #133, #138 and the three cards is open and passes every suite; #10 and #90 are closed with a pointer; controller/package records the package.",
-   "lane": "publish",
-   "status": "ready",
-   "found_utc": "2026-12-02T00:31Z"
   }
  ],
  "completed": [
@@ -11106,6 +11091,29 @@
    "lesson": "Same-place appends in build-guides.py are resolved cleanly with git merge-file --diff3 when the base part of every hunk is empty, then checked by comparing the result's line diff with the PR's own diff.",
    "done_utc": "2026-12-02T00:02Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-403",
+   "task": "Next package, first thing. (1) Rebase #133 (outside source links) and #138 (site name on the first phone screen) onto main 4983546: their conflicts were with #132 and #137, which are now in main. Rebuild, run every suite, verify again any sentence whose merged text differs from what was verified, and cut them as a package. (2) Draw share cards for the three guides that went live without one (illinois-life-plan-contracts, illinois-assisted-living-rate-increase, illinois-hire-family-member-caregiver) with tools/make_share_cards.mjs, look at each picture before committing it, and put them in the same package. (3) Close #10 (superseded by #128, which is in main as part of 4983546) and #90 (superseded) with one line each saying where the content went. Leave #17, #76 and #77 alone.",
+   "workstream": "publish",
+   "source": "supervisor",
+   "key": "package-20261202-rebase-133-138-cards",
+   "priority": 1,
+   "evidence": "Package #129 was merged on 2 Dec 2026 00:30Z as 4983546; its tree equals the tree the suites passed on. controller/package.out names the two source conflicts. The three new guides have no file in share-cards/ and show the default card.",
+   "expected_tour_acquisition_value": "#133 corrects a dead law link and a retired VA page on live guides; #138 puts the site's name on the first phone screen of every guide; the cards decide how the three newest guides look when someone shares the link.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "A package pull request holding #133, #138 and the three cards is open and passes every suite; #10 and #90 are closed with a pointer; controller/package records the package.",
+   "lane": "publish",
+   "status": "done",
+   "found_utc": "2026-12-02T00:31Z",
+   "result": "(1) #133 and #138: main 4983546 merged into each branch (no force). #133 build-guides.py: one-line URL change next to main's added SRC entries, both kept; #138 build_guide(): main's share_card() wrapper kept around this branch's eyebrow. For both, the source diff against main is line-for-line identical to the PR's original diff, so no verified sentence changed; built files by build-guides.py; every suite passes (14 of 14). Pushed: #133 49e18e2, #138 0fb9225. (2) Cards drawn and looked at; the drawer printed HTML entities literally, so 7 live cards showed '&rsquo;'/'&mdash;': tool fixed with html.unescape and those redrawn too; PR #140, every suite passes. NOT DONE: the package cut, because the procedure cuts only in the 05:00-10:30Z window (now 01:0xZ); #133, #138 and #140 are in the lanes' open_prs, so package:20261202 takes them. (3) Closing #10 and #90 with a comment is outside the worker's limits (no comments; closing leftovers is not the worker's job): left for the supervising session.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#140; #133 49e18e2; #138 0fb9225"
+   },
+   "lesson": "A canvas draws text literally: decode HTML entities before drawing any title; look at every card, not only the new ones.",
+   "done_utc": "2026-12-02T00:49Z",
+   "minutes": 7
   }
  ],
  "blocked": [],
@@ -11116,7 +11124,7 @@
   "picked": "ACQ-402 waiting_on_data until 2026-12-02T16:00Z",
   "why": "Worked: ACQ-402 held to its 16:00Z start (it was restarting sessions); L18 answered (drop, note written), F34/F35 added. stopped: no-worthwhile-work; resume: 02:35Z reserve room"
  },
- "last_verified_action": "ACQ-401 done 2026-12-02T00:02Z: Package #129 rewritten in place at 79c2970 (branch claude/package-20261201-b, from main a376f81): holds #128, #135, #130, #131, #132, #134, #136, #137, #139. b…",
+ "last_verified_action": "ACQ-403 done 2026-12-02T00:49Z: (1) #133 and #138: main 4983546 merged into each branch (no force). #133 build-guides.py: one-line URL change next to main's added SRC entries, both kept; #138…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -11151,7 +11159,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 1 Dec, evening cut (one merge, about 15 minutes): merge #129. It publishes three new guides (Life Plan contracts and entrance fees; a family member paid as the caregiver; an assisted living rate increase after a reassessment), four corrections to live guides (move-out rights after the 1 Jan 2026 law, the quote checklist's contract lines, VA respite line, Evanston memory cafés) and share cards that make each pasted guide link show its own question, which is what every Facebook post shows. Every suite passes and 94 of 94 quotations were found in their sources. #133 (outside links) and #138 (site name on guides) collide with it and wait for the next cut. After the merge nothing else is needed.",
+  "PACKAGE 2 Dec: #129 was merged on 2 Dec 00:30Z (4983546); nothing needs your merge until the next cut. Waiting for that cut: #133 (outside source links) and #138 (site name on guides), both brought up to date with main on 2 Dec and passing every suite, and #140 (share cards for the three newest guides; seven live cards that showed '&rsquo;' redrawn).",
   "A. #127: nothing for you to decide. The supervising session read it on 1 Dec and is not merging it: it would send automated requests to www.ilga.gov under a browser user agent, which that site asks automated clients not to do. The worker prepares a version that checks the General Assembly's file repository (ACQ-402); that one will need your word, because it changes a check.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec); two optional calls to offices that publish no email address: New Trier Township social services 847-446-8202 and Village of Northbrook 847-272-5050 about its Senior Housing Resources directory.",
   "FOR THE OPERATOR (nothing for you to do): an indexing request in Search Console for /assisted-living-evanston/ (live with #91 since 28 Nov 21:30Z). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (tested 1 Dec, ACQ-379; all 13 emails sent 18-25 Nov went out that way, 9 from the second identity): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link from growth.json or ops/proposals, then open the sent copy and confirm no google.com/url. The six follow-ups in ops/proposals are rewritten as corrected first emails. Post texts for 2-10 Dec are ready in growth.json. ilga.gov: no browser check needed any more: the /legislation/ilcs/documents/ addresses redirect to /Documents/ for a browser and 404 only for a bare agent (I01, 1 Dec); the one dead statute link is fixed in #133."
@@ -11944,8 +11952,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeWykTqPsLkD6sXCTZ",
-   "utc": "2026-12-02T00:42Z",
-   "since_utc": "2026-12-02T00:42Z"
+   "utc": "2026-12-02T00:49Z",
+   "since_utc": "2026-12-02T00:42Z",
+   "productive_min": 7,
+   "deliverables": [
+    "pr:#140; #133 49e18e2; #138 0fb9225"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-01T15:43Z"
@@ -16733,11 +16745,7 @@
     "outcome": "assets that, once Joseph publishes them, earn search visitors and tour-path clicks",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [
-     128,
-     130,
-     132
-    ],
+    "open_prs": [],
     "owner_open": 3,
     "cooldown_until_utc": "2026-12-02T06:05Z",
     "last_planned_utc": "2026-12-01T18:05Z",
@@ -16754,9 +16762,7 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [
-     129
-    ],
+    "open_prs": [],
     "owner_open": 1,
     "cooldown_until_utc": "2026-12-02T08:40Z",
     "last_planned_utc": "2026-12-01T20:40Z",
@@ -16789,9 +16795,7 @@
     "outcome": "impressions, clicks, search visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
-    "open_prs": [
-     139
-    ],
+    "open_prs": [],
     "owner_open": 1,
     "cooldown_until_utc": "2026-12-03T09:45Z",
     "last_planned_utc": "2026-12-01T09:45Z",
@@ -16808,10 +16812,7 @@
     "plan_cooldown_hours": 72,
     "open_prs": [
      127,
-     131,
      133,
-     134,
-     136,
      138
     ],
     "owner_open": 5,
@@ -16844,7 +16845,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
     "open_prs": [
-     137
+     140
     ],
     "owner_open": 7,
     "cooldown_until_utc": "2026-12-03T06:28Z",
