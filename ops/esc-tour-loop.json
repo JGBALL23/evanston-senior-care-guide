@@ -12067,9 +12067,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScFBSNN9PzNQxe9rrt",
-   "utc": "2026-12-02T05:04Z",
+   "utc": "2026-12-02T05:06Z",
    "since_utc": "2026-12-02T04:42Z",
-   "productive_min": 12,
+   "productive_min": 14,
    "deliverables": [
     "publish_pr:#143"
    ]
@@ -17448,6 +17448,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-02T05:06Z",
+     "run": "cse_014eaiScFBSNN9PzNQxe9rrt",
+     "key": "frontier-f42",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "Read 2 Dec 2026: NN/g 'Information Scent' (the next-steps URL is 404; no standalone NN/g article found by search). Walked live on iPhone 13: ends of does-medicare-pay-for-senior-care (4 question-labelled related links) and va-caregiver-support-program (context sentence + 'free six-question assessment' -> '/'); home '/…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-02T05:04Z",
      "run": "cse_014eaiScFBSNN9PzNQxe9rrt",
      "key": "frontier-f40",
@@ -19029,16 +19040,6 @@
      "candidates": 2,
      "added": 2,
      "result": "Search Console pages read 25 Nov 20:35Z against ops/reviews/live: the two most-seen live guides without a packet are illinois-elder-abuse-reporting (24 impr, pos 41.1) and va-nursing-home-and-respite-care (20, pos 45.0); both queued as audits (live accuracy audits found 1-3 corrections in each of the last six guides)."
-    },
-    {
-     "utc": "2026-11-26T01:08Z",
-     "run": "cse_014eaiSdvHByATtNdterRhh7",
-     "key": "needs-memory-care-and-dementia",
-     "avenue": "needs",
-     "lane": "build",
-     "candidates": 3,
-     "added": 0,
-     "result": "Dated public questions (forum, 2019-04-08, 2020-03-25, 2020-06-04) on memory care: built this session as illinois-memory-care-assisted-living (ACQ-107) and ported to #90. Two other candidates rejected: assisted living rate notice after reassessment (rule only on ilga.gov, not an allowed host) and unsafe hospital disch…"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -20648,9 +20649,14 @@
      "evidence": "Search Console read of 25 Nov 2026: the two pages hold 865 of 1,242 impressions; loopctl outcomes 4 Nov-1 Dec show 1 assessment start and 2 checklist opens.",
      "output": "The note in ops/strategy/; one fix as a review branch (BUILD WHAT YOU FIND) or 'nothing to apply' with why.",
      "why": "LEARN.md step 5: six L questions open, alternating TEACHER and COMPANY, one in three from a field not touched.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-02T05:01Z",
-     "added_by": "cse_014eaiScFBSNN9PzNQxe9rrt"
+     "added_by": "cse_014eaiScFBSNN9PzNQxe9rrt",
+     "verdict": "drop",
+     "explored_utc": "2026-12-02T05:06Z",
+     "run": "cse_014eaiScFBSNN9PzNQxe9rrt",
+     "added": 0,
+     "result": "Read 2 Dec 2026: NN/g 'Information Scent' (the next-steps URL is 404; no standalone NN/g article found by search). Walked live on iPhone 13: ends of does-medicare-pay-for-senior-care (4 question-labelled related links) and va-caregiver-support-program (context sentence + 'free six-question assessment' -> '/'); home '/' first screen is the assessment intro with 'Start the 6 questions' at 416/664px. 56 such links on main point to '/', others to '/#assessment': scent holds (one extra tap); moving them would shift assessment-start attribution under measurement (ACQ-262/263), so not applied. VA fi…"
     },
     {
      "id": "F43",

@@ -116,3 +116,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F38 Evanston pharmacies (2 Dec 2026): no published route for outside resources (drop).
 - L22 Levy / Aging Well (2 Dec 2026): presenter and Expo vendor interest forms -> handoff for Joseph (act).
 - F40 VitalTalk REMAP/family conference (2 Dec 2026): guides already lead with the answer and bring siblings in; 'what matters most' is in ACQ-400; nothing new to apply (drop).
+- F42 Information scent (2 Dec 2026): end-of-guide links carry context; '/' lands on the assessment intro; nothing to apply (drop).
