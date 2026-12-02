@@ -12751,7 +12751,7 @@
    "holder": "cse_014eaiSdtAwUEtdmRfmjCJAv",
    "utc": "2026-12-02T17:38Z",
    "since_utc": "2026-12-02T17:12Z",
-   "productive_min": 16,
+   "productive_min": 18,
    "deliverables": [
     "verification:2b35400",
     "review_packet:ops/reviews/couple-different-care-needs-assisted-living-illinois.md",
@@ -17937,9 +17937,9 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-12-02T05:00Z",
-    "next_check_utc": "2026-12-02T17:00Z",
-    "last_result": "Checked 2 Dec 2026: the Search Console read of 25 Nov (still the newest; every query with 3+ impressions maps to a live guide: Medicare/assisted living -> does-medicare-pay-for-senior-care, VA caregiver -> va-caregiver-support-program, UAI -> illinois-nursing-home-preadmission-screening, QMB -> ill…",
+    "last_checked_utc": "2026-12-02T17:38Z",
+    "next_check_utc": "2026-12-03T05:38Z",
+    "last_result": "Checked the 25 Nov Search Console queries (Make read, payload 2 Dec) against main's 61 guides: Medicare-and-assisted-living queries map to does-medicare-pay-for-senior-care (PJ01 owns it), VA caregiver queries to va-caregiver-support-program, advance directive and POA to illinois-advance-directive-…",
     "last_added": 0
    },
    {
@@ -17952,9 +17952,9 @@
     "evidence": "ops/reviews/ packets; open pull requests; the asset on drafts and its absence from main.",
     "output": "One publish-batch task for this session (key publish-batch:<YYYYMMDD>-<n>) covering all of them: procedure step 7, Publish package.",
     "why": "Publishing is the step that turns drafts into visitors.",
-    "last_checked_utc": "2026-12-02T05:00Z",
-    "next_check_utc": "2026-12-02T17:00Z",
-    "last_result": "Read every packet in ops/reviews/ on 2 Dec 2026 against main's build-guides.py: every reviewed page is on main already (#135 merged with #129); nothing on drafts to port; no batch needed.",
+    "last_checked_utc": "2026-12-02T17:38Z",
+    "next_check_utc": "2026-12-03T05:38Z",
+    "last_result": "Compared drafts (e13ac4e) and main (2b35400) guide slugs: no page on drafts is missing from main, so nothing to port into a publish batch. The new couples guide is a review PR against main (#150, corrections verified) and enters tomorrow's package from the build lane's open_prs.",
     "last_added": 0
    },
    {
@@ -18124,6 +18124,8 @@
    }
   ],
   "sweep_log": [
+   "2026-12-02T17:38Z asset-gaps +0: Checked the 25 Nov Search Console queries (Make read, payload 2 Dec) against main's 61 guides: Medicare-and-assisted-living queries map to does-medicare-pay-fo…",
+   "2026-12-02T17:38Z publish-ready +0: Compared drafts (e13ac4e) and main (2b35400) guide slugs: no page on drafts is missing from main, so nothing to port into a publish batch. The new couples guid…",
    "2026-12-02T08:58Z demand-questions +0: Read 2 Dec 2026: drafts DEMAND.md (1 Open: couples with different care needs; 23 Done) and build-guides.py (57 slugs); Make Search Console read of 25 Nov (alre…",
    "2026-12-02T08:12Z draft-review +0: Read 2 Dec 2026 drafts@6babc78 vs main@4983546 build-guides.py: one draft not on main (assisted-living-money-runs-out-illinois); it has ops/reviews packet with…",
    "2026-12-02T06:04Z site-health +0: 2 Dec 2026: live sitemap 67 URLs all HTTP 200; tour checklist PDF, who-to-call PDF and /?tour=form 200. On main 4983546: rebuild leaves git status clean; test.…",
@@ -18181,9 +18183,7 @@
    "2026-11-27T06:58Z page-ladder +0: First ladder pass on the 25 Nov Make read (25 pages): rung 5 (a click) home and estate recovery; rung 4 (position <=10) preadmission 8.5, SLP 8.0, Medicaid LTC…",
    "2026-11-27T06:58Z seasonal +0: Calendar moments in the next 45 days (strategy/calendar, read 2026-11-27): holiday visits -> frontier F01 built noticed-changes-in-parent-holiday-visit (in #90…",
    "2026-11-27T06:57Z publish-ready +1: Of 11 worker pages on drafts not on main, 10 were already in batch #90 at their verified text; the holiday-visit guide qualified after its corrections were ver…",
-   "2026-11-27T06:48Z draft-review +0: All 11 worker pages on drafts not on main have packets with the counts line; the newest (noticed-changes-in-parent-holiday-visit) was reviewed, corrected and v…",
-   "2026-11-26T17:45Z asset-gaps +0: 26 Nov 17:50Z: guide index main 32 / drafts 42; DEMAND Open holds only ACQ-118. Fresh searches 26 Nov: listing sites only for Evanston/Skokie AL questions (no …",
-   "2026-11-26T17:34Z draft-review +0: 26 Nov 17:50Z: drafts 42 slugs vs main 32: the 10 not on main all have packets in ops/reviews/. No unreviewed draft."
+   "2026-11-27T06:48Z draft-review +0: All 11 worker pages on drafts not on main have packets with the counts line; the newest (noticed-changes-in-parent-holiday-visit) was reviewed, corrected and v…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
