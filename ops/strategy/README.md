@@ -123,3 +123,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F44 First response / service recovery (2 Dec 2026): template already same-day with a recovery line; 'by when' would promise for WP or Joseph (drop).
 - F46 Rater guidelines 2.5.2/2.5.3 (2 Dec 2026): authorship and responsibility met; contact line is L17a (drop).
 - L20 Faith care ministries (2 Dec 2026): member-internal, no route for outside resources (drop).
+- F45 Hospice family pages (2 Dec 2026): signs-list already in the assessment; staffed-nurse step doesn't fit (drop).

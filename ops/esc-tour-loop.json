@@ -12082,9 +12082,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScFBSNN9PzNQxe9rrt",
-   "utc": "2026-12-02T05:12Z",
+   "utc": "2026-12-02T05:13Z",
    "since_utc": "2026-12-02T04:42Z",
-   "productive_min": 23,
+   "productive_min": 24,
    "deliverables": [
     "publish_pr:#143"
    ]
@@ -17463,6 +17463,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-02T05:13Z",
+     "run": "cse_014eaiScFBSNN9PzNQxe9rrt",
+     "key": "frontier-f45",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 2 Dec 2026: Endeavor Health hospice page (signs list 'It may be time for hospice care if...', one next step 'Residential Hospice nurses are available to answer questions and discuss eligibility', 24/7 on-call); JourneyCare home (cookie banner/brands only); web search for Evanston hospice 'when is it time' pages. …",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-02T05:12Z",
      "run": "cse_014eaiScFBSNN9PzNQxe9rrt",
      "key": "frontier-l20",
@@ -19050,16 +19061,6 @@
      "candidates": 2,
      "added": 2,
      "result": "26 Nov: of the 5 live guides still without a packet (after hospice and resident rights today), SHIP (8/8 FOUND) and family caregiver support (8/8 FOUND) carry eligibility and how-to-reach rules families act on; levels-of-care and independent-living have no quotations and few rules; inspection-records cites 9 ilga.gov …"
-    },
-    {
-     "utc": "2026-11-26T01:52Z",
-     "run": "cse_014eaiSf2v59RahpHN2G6JvZ",
-     "key": "quality-audit-live-background-check",
-     "avenue": "quality",
-     "lane": null,
-     "candidates": 1,
-     "added": 1,
-     "result": "Last unaudited live guide with impressions in the 25 Nov Make read (illinois-home-caregiver-background-check, 3, pos 97.7), left over from quality-audit-live-meals-ombudsman; queued now that time allows. Remaining unaudited live guides have no impressions."
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -20735,9 +20736,14 @@
      "evidence": "F23 read first calls to hospice and home care in general; no note has walked an Evanston-serving hospice's own family page.",
      "output": "The note in ops/strategy/; one wording fix as a review branch (BUILD WHAT YOU FIND) or 'nothing to apply' with why.",
      "why": "LEARN.md step 5: six L questions open, alternating TEACHER and COMPANY.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-02T05:08Z",
-     "added_by": "cse_014eaiScFBSNN9PzNQxe9rrt"
+     "added_by": "cse_014eaiScFBSNN9PzNQxe9rrt",
+     "verdict": "drop",
+     "explored_utc": "2026-12-02T05:13Z",
+     "run": "cse_014eaiScFBSNN9PzNQxe9rrt",
+     "added": 0,
+     "result": "Read 2 Dec 2026: Endeavor Health hospice page (signs list 'It may be time for hospice care if...', one next step 'Residential Hospice nurses are available to answer questions and discuss eligibility', 24/7 on-call); JourneyCare home (cookie banner/brands only); web search for Evanston hospice 'when is it time' pages. Our assessment already is a scored signs list on every guide; a staffed nurse line does not exist here and would promise for Joseph; hospice eligibility is clinical. Drop. Note ops/strategy/F45-hospice-family-pages.md."
     },
     {
      "id": "F46",
