@@ -12179,9 +12179,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf7sUzjxM5qn5CNqCg",
-   "utc": "2026-12-02T05:36Z",
+   "utc": "2026-12-02T05:38Z",
    "since_utc": "2026-12-02T05:16Z",
-   "productive_min": 14,
+   "productive_min": 15,
    "deliverables": [
     "verification:ops/reviews/live/illinois-assisted-living-involuntary-move-out.md",
     "verification:ops/reviews/live/illinois-assisted-living-involuntary-move-out.md",
@@ -17412,9 +17412,9 @@
     "evidence": "The operator's Search Console record in state.json and scoreboard.search_console.",
     "output": "Demand topics for queries with no page; a title or description fix task for a low click-through page (search lane capacity permitting). No new read is a one-line result.",
     "why": "Real queries are the strongest demand evidence the site can get.",
-    "last_checked_utc": "2026-12-01T06:02Z",
-    "next_check_utc": "2026-12-02T06:02Z",
-    "last_result": "Checked 1 Dec 2026: this start's Make Search Console payload carries read=2026-11-25T20:35Z, the same read already in cloud.json scoreboard.search_console and search_console_queries (no newer read). Its evidence was already used: the home health guide (44 impressions, 0 clicks, position 47.6) got P…",
+    "last_checked_utc": "2026-12-02T05:37Z",
+    "next_check_utc": "2026-12-03T05:37Z",
+    "last_result": "Checked 2 Dec 2026: this start's launch payload carries no Search Console read; newest in cloud.json is 2026-11-25T20:35Z and state.json's is 18 Nov, both already used. No new read.",
     "last_added": 0
    },
    {
@@ -17509,6 +17509,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-02T05:37Z search-console +0: Checked 2 Dec 2026: this start's launch payload carries no Search Console read; newest in cloud.json is 2026-11-25T20:35Z and state.json's is 18 Nov, both alre…",
    "2026-12-02T05:09Z search-presence +0: Checked 2 Dec 2026 in the research web-search index (not Google): 'assisted living cost evanston il', 'respite care evanston il elderly parent' and the domain.…",
    "2026-12-02T05:00Z asset-gaps +0: Checked 2 Dec 2026: the Search Console read of 25 Nov (still the newest; every query with 3+ impressions maps to a live guide: Medicare/assisted living -> does…",
    "2026-12-02T05:00Z publish-ready +0: Read every packet in ops/reviews/ on 2 Dec 2026 against main's build-guides.py: every reviewed page is on main already (#135 merged with #129); nothing on draf…",
@@ -17567,8 +17568,7 @@
    "2026-11-26T17:34Z draft-review +0: 26 Nov 17:50Z: drafts 42 slugs vs main 32: the 10 not on main all have packets in ops/reviews/. No unreviewed draft.",
    "2026-11-26T17:34Z publish-ready +0: 26 Nov 17:50Z: 10 drafts guides not on main, all with packets, all in publish batch #90 (in package #91); no drafts change since their ports. Nothing to packag…",
    "2026-11-26T17:34Z live-accuracy +2: 26 Nov 17:50Z: quotecheck on main for the 7 live guides without a packet: hospice 1/1, resident rights 10/10, SHIP 8/8, family caregiver 8/8, independent livin…",
-   "2026-11-26T06:34Z demand-questions +0: Answered from this session's demand planning pass (26 Nov 06:33Z): Search Console queries of the 25 Nov Make read all map to live guides; public-question searc…",
-   "2026-11-26T06:34Z site-health +0: Covered by this session's technical planning crawl (26 Nov): 36 live URLs 200, internal links all resolve, main's suites pass; only bot-blocked third-party pag…"
+   "2026-11-26T06:34Z demand-questions +0: Answered from this session's demand planning pass (26 Nov 06:33Z): Search Console queries of the 25 Nov Make read all map to live guides; public-question searc…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
@@ -21005,6 +21005,78 @@
      "run": "cse_014eaiSf7sUzjxM5qn5CNqCg",
      "added": 0,
      "result": "Read 2 Dec 2026: Endeavor Health Medicare resources page (monthly Medicare 101 seminars and broker tables, registration via a benefits-broker site; links only Medicare.gov, SSA, SHIP); Northwestern Medicine classes and events page (class finder by hospital, North Shore = Lake Forest; no Medicare/LTC session shown; no suggestion route). ACQ-024/L16 already closed hospital staff contact. No published route to list a guide. Drop; reopens with a published caregiver/LTC resource list or a free LTC family session in Evanston. Note ops/strategy/F53-hospital-community-education.md."
+    },
+    {
+     "id": "F54",
+     "priority": 3,
+     "lever": "teacher: risk literacy fact boxes",
+     "question": "LEARN. TEACHER (field not yet read: risk literacy): read the Harding Center for Risk Literacy's own free explanation of 'fact boxes' (how to present numbers so lay readers compare options correctly). Apply it to the live cost guide a family reads when comparing care types (assisted-living-cost-illinois or home-care-or-assisted-living-illinois): are medians, ranges and what is included shown so a family compares like with like, and which honest display fix fits?",
+     "evidence": "Search Console 25 Nov: cost and Medicare-pay queries hold most impressions (does-medicare-pay-for-senior-care 781); our cost guides show state medians; no note has read research on presenting numbers to lay readers.",
+     "output": "The note in ops/strategy/; one display fix as a review branch (BUILD WHAT YOU FIND) or 'nothing to apply' with why.",
+     "why": "LEARN.md step 5: one in three from a field not touched (risk literacy).",
+     "status": "open",
+     "added_utc": "2026-12-02T05:37Z",
+     "added_by": "cse_014eaiSf7sUzjxM5qn5CNqCg"
+    },
+    {
+     "id": "F55",
+     "priority": 3,
+     "lever": "company: legislators' senior pages",
+     "question": "LEARN. COMPANY: read the own public pages of the Illinois state senator and state representative whose districts include Evanston (constituent services, senior resources, any published resource list or newsletter resource section). Do they publish a list of senior or caregiver resources, and is there a published route by which a free, sourced local guide could be suggested? No political content, no endorsement.",
+     "evidence": "S05 and S06 list referral sources; no note has read elected officials' constituent resource pages; F41 found township pages, F51 found calendars take events only.",
+     "output": "The note in ops/strategy/; a prepared suggestion text in ops/proposals/ for the operator only where a published route exists, otherwise drop with why.",
+     "why": "S11: reach is the bottleneck; a constituent-service resource list is a new kind of outside page that could list the guide.",
+     "status": "open",
+     "added_utc": "2026-12-02T05:37Z",
+     "added_by": "cse_014eaiSf7sUzjxM5qn5CNqCg"
+    },
+    {
+     "id": "F56",
+     "priority": 3,
+     "lever": "teacher: negotiation preparation",
+     "question": "LEARN. TEACHER (field not yet read: negotiation): read a free article from the Program on Negotiation at Harvard Law School on preparing questions and walking through an offer before agreeing. Apply it to the live printable 'Is this assisted living quote complete?': does it help a family prepare the questions that change the price or terms before signing, and which sourced line, if any, is missing?",
+     "evidence": "S03 named checking a written quote as the unsolved problem; the quote-check printable went live; no note has read negotiation practice.",
+     "output": "The note in ops/strategy/; one sourced change to the printable as a review branch, or 'nothing to apply' with why.",
+     "why": "LEARN.md step 5: alternating TEACHER and COMPANY; a field not touched.",
+     "status": "open",
+     "added_utc": "2026-12-02T05:37Z",
+     "added_by": "cse_014eaiSf7sUzjxM5qn5CNqCg"
+    },
+    {
+     "id": "F57",
+     "priority": 3,
+     "lever": "company: council member newsletters",
+     "question": "LEARN. COMPANY: read the public ward newsletters or ward pages of two Evanston City Council members (as published on the City site or their own public pages) for how they share senior and caregiver resources with residents. Do any carry a standing resource section that names outside guides, and how is an item suggested? No political content, no endorsement.",
+     "evidence": "Ward newsletters reach Evanston households directly; no note has read them; F51 found the City calendar shows no submission route.",
+     "output": "The note in ops/strategy/; a prepared suggestion for the operator only where a published route exists, otherwise drop with why.",
+     "why": "S11 makes reach the bottleneck; at least every second cycle changes something about reach.",
+     "status": "open",
+     "added_utc": "2026-12-02T05:37Z",
+     "added_by": "cse_014eaiSf7sUzjxM5qn5CNqCg"
+    },
+    {
+     "id": "F58",
+     "priority": 3,
+     "lever": "teacher: NIA on talking with doctors",
+     "question": "LEARN. TEACHER (field not yet read: clinician-family communication guidance from a federal health agency): read the U.S. National Institute on Aging's own page on talking with a parent's doctor or on choosing a nursing home or long-term care. Apply it to the guide families reach before a care decision (levels-of-senior-care-explained): does it tell the family which questions to bring to the doctor before choosing a care level, and which sourced line (nia.nih.gov) is missing?",
+     "evidence": "The care-fit assessment and levels guide sit on the tour path; no note has read NIA's family guidance; NIA is a federal source our citation rules accept.",
+     "output": "The note in ops/strategy/; one sourced line as a review branch, or 'nothing to apply' with why.",
+     "why": "LEARN.md step 5: TEACHER; one source that can change a live page the same session.",
+     "status": "open",
+     "added_utc": "2026-12-02T05:37Z",
+     "added_by": "cse_014eaiSf7sUzjxM5qn5CNqCg"
+    },
+    {
+     "id": "F59",
+     "priority": 3,
+     "lever": "company: credit unions' elder pages",
+     "question": "LEARN. COMPANY: read the public senior or elder financial-safety pages of two banks or credit unions with Evanston branches. Do they publish resources for families managing a parent's money or paying for care, link outside guides, or run free community seminars with a published sign-up for speakers or resources?",
+     "evidence": "Paying for care and Medicaid look-back guides are live; no note has read how local financial institutions talk to families about a parent's money.",
+     "output": "The note in ops/strategy/; a prepared handoff in ops/proposals/ only where a published route exists, otherwise drop with why.",
+     "why": "S11: reach; a new kind of local referrer families already trust with money questions.",
+     "status": "open",
+     "added_utc": "2026-12-02T05:37Z",
+     "added_by": "cse_014eaiSf7sUzjxM5qn5CNqCg"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
