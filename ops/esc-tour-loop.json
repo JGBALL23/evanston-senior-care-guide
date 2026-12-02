@@ -330,25 +330,6 @@
    "found_utc": "2026-12-01T23:51Z",
    "not_before_utc": "2026-12-02T16:00Z",
    "note": "Supervisor set not_before 16:00Z on 1 Dec (commit 2db227e: queued for 2 Dec). Held as waiting_on_data until then so the helper stops counting it as ready work; sessions at 00:03Z and 00:05Z were started only for it. Also: closing #127 is not among the worker's authorized GitHub actions (only opening review PRs), so that part goes to the supervising session."
-  },
-  {
-   "id": "ACQ-408",
-   "task": "Live-page fix (BUILD WHAT YOU FIND, from F50): put the appeal deadline and the two ways to contest into the short answer of illinois-assisted-living-involuntary-move-out, from text already on the page and its cited IDPH form, as a small review PR against main; independent reader verifies the changed sentence.",
-   "workstream": "conversion",
-   "lane": "conversion",
-   "source": "plan",
-   "key": "frontier-f50-move-out-deadline-first-screen",
-   "evidence": "CDC CERC manual, 'Messages and Audiences' (2018; read 2 Dec 2026): 'Keep the first messages simple and only include immediately relevant information. Do not start out with a lot of background.' and 'Create action steps in threes or fours'. Live and main page read 2 Dec 2026: the short answer gives the 30-day notice and the right to stay during an appeal but not the 10-day hearing-request deadline or the phone number; both appear only in the second section. The answer text is unchanged since publication (ae266a5, 23 Nov 2026).",
-   "expected_tour_acquisition_value": "A family facing a move-out notice sees the deadline and whom to call on the first screen, so the guide does its job for a reader acting under time pressure and earns trust before the care-fit and tour steps.",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "priority": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main from claude/<name> changing only the answer of that guide (plus built files), build and every suite passing, quotation checker FOUND, independent reader's check recorded in ops/reviews/live/illinois-assisted-living-involuntary-move-out.md; PR in the conversion lane's open_prs",
-   "score": 12.0,
-   "status": "ready",
-   "found_utc": "2026-12-02T05:20Z"
   }
  ],
  "completed": [
@@ -11242,6 +11223,81 @@
    },
    "done_utc": "2026-12-02T05:00Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-409",
+   "task": "Verify the change to illinois-assisted-living-involuntary-move-out (claude/move-out-deadline-first-screen cbe46e4)",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "followup",
+   "key": "verify-live:illinois-assisted-living-involuntary-move-out:cbe46e4",
+   "priority": 1,
+   "evidence": "ACQ-408 commit cbe46e4 on claude/move-out-deadline-first-screen",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-02T05:27Z",
+   "result": "Independent reader (agent in this session) checked cbe46e4's one changed sentence: quotation FOUND character for character on the IDPH termination/hearing-request form; phone number and two appeal routes match the form; scope same (IDPH-licensed assisted living and shared housing, Illinois, any payer). Corrections verified. One recommended addition: the 10-day line covers the written form only and no phone deadline is stated; applied in e28342d and sent to one further reader check (ACQ-410).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-assisted-living-involuntary-move-out.md"
+   },
+   "done_utc": "2026-12-02T05:30Z",
+   "minutes": 4
+  },
+  {
+   "id": "ACQ-410",
+   "task": "Verify the addition to illinois-assisted-living-involuntary-move-out (claude/move-out-deadline-first-screen e28342d)",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "followup",
+   "key": "verify-live:illinois-assisted-living-involuntary-move-out:e28342d",
+   "priority": 1,
+   "evidence": "ACQ-408 commit e28342d, the reader's recommended addition",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-02T05:30Z",
+   "result": "Second independent reader (agent in this session) checked e28342d: the added sentence (no separate phone deadline in the form, so ask within the 10 days either way) matches the IDPH form, which states the 10-day limit only for the written Hearing Request; 210 ILCS 9/80 sets none; advice worded as advice. Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-assisted-living-involuntary-move-out.md"
+   },
+   "done_utc": "2026-12-02T05:31Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-408",
+   "task": "Live-page fix (BUILD WHAT YOU FIND, from F50): put the appeal deadline and the two ways to contest into the short answer of illinois-assisted-living-involuntary-move-out, from text already on the page and its cited IDPH form, as a small review PR against main; independent reader verifies the changed sentence.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "plan",
+   "key": "frontier-f50-move-out-deadline-first-screen",
+   "evidence": "CDC CERC manual, 'Messages and Audiences' (2018; read 2 Dec 2026): 'Keep the first messages simple and only include immediately relevant information. Do not start out with a lot of background.' and 'Create action steps in threes or fours'. Live and main page read 2 Dec 2026: the short answer gives the 30-day notice and the right to stay during an appeal but not the 10-day hearing-request deadline or the phone number; both appear only in the second section. The answer text is unchanged since publication (ae266a5, 23 Nov 2026).",
+   "expected_tour_acquisition_value": "A family facing a move-out notice sees the deadline and whom to call on the first screen, so the guide does its job for a reader acting under time pressure and earns trust before the care-fit and tour steps.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main from claude/<name> changing only the answer of that guide (plus built files), build and every suite passing, quotation checker FOUND, independent reader's check recorded in ops/reviews/live/illinois-assisted-living-involuntary-move-out.md; PR in the conversion lane's open_prs",
+   "score": 12.0,
+   "status": "done",
+   "found_utc": "2026-12-02T05:20Z",
+   "result": "Review PR #144 against main (claude/move-out-deadline-first-screen, head e28342d): the move-out guide's short answer now gives the two ways to contest a termination, IDPH's number 217-782-2448 and the Hearing Request form's 10-day deadline (quoted), plus that the form sets no separate phone deadline. Only the answer field and its built page changed; reviewed/listed dates unchanged; no test changed. Build clean, every suite passing, quotation checker 8/8 FOUND, check-mobile-nav not runnable here. Two independent reader checks: Corrections verified. From F50 (CDC CERC).",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#144"
+   },
+   "done_utc": "2026-12-02T05:31Z"
   }
  ],
  "blocked": [],
@@ -11252,7 +11308,7 @@
   "picked": "ACQ-407 done (package #143); ACQ-393 note (ilga.gov unreachable)",
   "why": "Worked: package #143 cut (5 PRs), contrast fix PR #142, 14 frontier answers (2 act); stopped: no-worthwhile-work; resume: 06:00Z ACQ-400, project step, ACQ-393"
  },
- "last_verified_action": "ACQ-407 done 2026-12-02T05:00Z: Package #143 opened (branch claude/package-20261202, head 3a60e07, from main 4983546): holds #133, #138, #140, #141, #142. #141 conflicted with #133 in build-g…",
+ "last_verified_action": "ACQ-408 done 2026-12-02T05:31Z: Review PR #144 against main (claude/move-out-deadline-first-screen, head e28342d): the move-out guide's short answer now gives the two ways to contest a termin…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -12102,9 +12158,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf7sUzjxM5qn5CNqCg",
-   "utc": "2026-12-02T05:21Z",
+   "utc": "2026-12-02T05:32Z",
    "since_utc": "2026-12-02T05:16Z",
-   "productive_min": 5
+   "productive_min": 11,
+   "deliverables": [
+    "verification:ops/reviews/live/illinois-assisted-living-involuntary-move-out.md",
+    "verification:ops/reviews/live/illinois-assisted-living-involuntary-move-out.md",
+    "pr:#144"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-02T03:28Z"
@@ -16981,8 +17042,10 @@
     "outcome": "tour-form views and tour requests",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     144
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-03T06:38Z",
     "last_planned_utc": "2026-11-30T06:38Z",
     "last_plan_result": "Read 30 Nov 2026: outcomes --days 28 (34 genuine visitors, 22 from Facebook; 2 checklist opens, 1 assessment start, 1 tour-form view, 0 inquiries) and the conversion queue (ACQ-262/263 measure the 28 Nov checklist tour line and arrival-tag fix from 12 Dec; ACQ-007 from 5 Dec; PJ05 measures landing …"
