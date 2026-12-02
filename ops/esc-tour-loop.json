@@ -12750,7 +12750,12 @@
   "lock": {
    "holder": "cse_014eaiSbYG4ZX5DLPvL16WXG",
    "utc": "2026-12-02T19:57Z",
-   "since_utc": "2026-12-02T19:57Z"
+   "since_utc": "2026-12-02T19:57Z",
+   "productive_min": 1,
+   "current": {
+    "what": "plan:publish",
+    "since_utc": "2026-12-02T19:57Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-02T17:13Z"
@@ -17592,9 +17597,9 @@
     "plan_cooldown_hours": 12,
     "open_prs": [],
     "owner_open": 0,
-    "cooldown_until_utc": "2026-12-02T20:12Z",
-    "last_planned_utc": "2026-12-02T08:12Z",
-    "last_plan_result": "Read 2 Dec 2026: drafts vs main build-guides.py slugs (one page not on main: assisted-living-money-runs-out-illinois); its packet carries counts, verdict and 'Corrections verified 2026-12-02'; batch #148 (open, clean, in package #143) already holds the corrected text (head 4b62bf6). No other verifi…",
+    "cooldown_until_utc": "2026-12-03T07:57Z",
+    "last_planned_utc": "2026-12-02T19:57Z",
+    "last_plan_result": "Read 2 Dec 2026: package #143 and batch #148 merged 09:49Z and live 12:31Z (ops/live.json); no drafts page off main, so no page qualifies for a batch; #151 waits on decision A. Nothing to plan.",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request"
    },
@@ -17858,6 +17863,7 @@
    }
   ],
   "log": [
+   "2026-12-02T19:57Z publish +0: Read 2 Dec 2026: package #143 and batch #148 merged 09:49Z and live 12:31Z (ops/live.json); no drafts page off main, so no page qualifies for a batch; #151 wai…",
    "2026-12-02T18:32Z build +0: 2 Dec 18:3xZ: no new evidence since the 06:42Z pass: Search Console read still 25 Nov (top queries all Medicare/assisted-living, answered by live does-medicare…",
    "2026-12-02T17:38Z technical +0: Crawled the live site 2 Dec: sitemap 200 with 68 URLs, every page 200, every internal link (15 outside the sitemap) 200; Netlify 404s in the window were scanne…",
    "2026-12-02T09:18Z demand +0: Second demand look 2 Dec 2026: checked personal needs allowance, hospice in assisted living, representative payee (all covered in existing guides) and 'parent …",
@@ -17896,8 +17902,7 @@
    "2026-11-29T05:19Z search +1: Search lane, 29 Nov 2026: crawl of the 49 live sitemap URLs (all 200, one h1 each, canonicals right, structured data on every guide) and the Make Search Consol…",
    "2026-11-28T22:20Z publish +0: Second look this session after ACQ-232: every ops/reviews packet whose page is not on main is now in batch #101 (only medicare-guide-model-dementia-care qualif…",
    "2026-11-28T22:16Z publish +1: Drafts holds one guide whose packet qualifies and that is not on main 86b8b6a or in an open publish pull request: medicare-guide-model-dementia-care (ops/revie…",
-   "2026-11-28T22:16Z technical +0: Crawl of the live site on 28 Nov 2026 after package #91 went live (main 86b8b6a): sitemap.xml 49 URLs, all HTTP 200, and identical to main's _dist sitemap; rob…",
-   "2026-11-28T19:28Z build +0: 28 Nov 2026 pass: evidence the lane names, read in this session. Search Console: the newest read is still Make's 25 Nov 2026 read (period 26 Oct-22 Nov), alrea…"
+   "2026-11-28T22:16Z technical +0: Crawl of the live site on 28 Nov 2026 after package #91 went live (main 86b8b6a): sitemap.xml 49 URLs, all HTTP 200, and identical to main's _dist sitemap; rob…"
   ],
   "budget_hours_per_day": 4.3,
   "budget_hours_per_week": 0,
@@ -17942,9 +17947,9 @@
     "evidence": "git diff of main...drafts for new guide slugs; each draft's own cited sources, fetched and read now.",
     "output": "One review task per page (key review:<slug>), worked under the review rules of procedure step 7: quotation checker, wording, the scope rule, figures, links, advice; packet at ops/reviews/<slug>.md with its table, counts line and verdict. Never a page this session built. Deliverable type review_packet.",
     "why": "A draft only helps families once Joseph publishes it; a verified packet turns that into a few-minute decision.",
-    "last_checked_utc": "2026-12-02T08:12Z",
-    "next_check_utc": "2026-12-02T20:12Z",
-    "last_result": "Read 2 Dec 2026 drafts@6babc78 vs main@4983546 build-guides.py: one draft not on main (assisted-living-money-runs-out-illinois); it has ops/reviews packet with counts, verdict and corrections verified 2 Dec. No draft lacks a packet.",
+    "last_checked_utc": "2026-12-02T19:57Z",
+    "next_check_utc": "2026-12-03T07:57Z",
+    "last_result": "Read 2 Dec 2026 drafts@e13ac4e vs main build-guides.py slugs: every drafts slug is on main (main has 6 more); no draft awaits a review packet. Nothing to add.",
     "last_added": 0
    },
    {
@@ -18099,6 +18104,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-02T19:57Z draft-review +0: Read 2 Dec 2026 drafts@e13ac4e vs main build-guides.py slugs: every drafts slug is on main (main has 6 more); no draft awaits a review packet. Nothing to add.",
    "2026-12-02T17:38Z asset-gaps +0: Checked the 25 Nov Search Console queries (Make read, payload 2 Dec) against main's 61 guides: Medicare-and-assisted-living queries map to does-medicare-pay-fo…",
    "2026-12-02T17:38Z publish-ready +0: Compared drafts (e13ac4e) and main (2b35400) guide slugs: no page on drafts is missing from main, so nothing to port into a publish batch. The new couples guid…",
    "2026-12-02T08:58Z demand-questions +0: Read 2 Dec 2026: drafts DEMAND.md (1 Open: couples with different care needs; 23 Done) and build-guides.py (57 slugs); Make Search Console read of 25 Nov (alre…",
@@ -18157,8 +18163,7 @@
    "2026-11-27T06:58Z search-console +0: No Search Console read newer than 2026-11-25T20:35Z (the 27 Nov payload repeats it; already recorded 26 Nov). Its uncovered-query and low-CTR candidates were w…",
    "2026-11-27T06:58Z page-ladder +0: First ladder pass on the 25 Nov Make read (25 pages): rung 5 (a click) home and estate recovery; rung 4 (position <=10) preadmission 8.5, SLP 8.0, Medicaid LTC…",
    "2026-11-27T06:58Z seasonal +0: Calendar moments in the next 45 days (strategy/calendar, read 2026-11-27): holiday visits -> frontier F01 built noticed-changes-in-parent-holiday-visit (in #90…",
-   "2026-11-27T06:57Z publish-ready +1: Of 11 worker pages on drafts not on main, 10 were already in batch #90 at their verified text; the holiday-visit guide qualified after its corrections were ver…",
-   "2026-11-27T06:48Z draft-review +0: All 11 worker pages on drafts not on main have packets with the counts line; the newest (noticed-changes-in-parent-holiday-visit) was reviewed, corrected and v…"
+   "2026-11-27T06:57Z publish-ready +1: Of 11 worker pages on drafts not on main, 10 were already in batch #90 at their verified text; the holiday-visit guide qualified after its corrections were ver…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
