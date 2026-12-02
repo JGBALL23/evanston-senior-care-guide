@@ -245,7 +245,7 @@
    "executor": "worker (research and preparation only)",
    "done_when": "review PR against main with the guide built to ROUTINE.md rules, every claim read from its official source, the five checks and quotecheck passing, and an independent reader's packet; or a verdict that the official sources do not support a useful page",
    "score": 4.0,
-   "status": "waiting_on_data",
+   "status": "ready",
    "found_utc": "2026-12-01T17:42Z",
    "not_before_utc": "2026-12-02T06:00Z",
    "note": "Held to the next Chicago day: 4 new pages were built on 1 Dec (NEVER IDLE cap). 2 Dec 05:20Z (cse_014eaiScFBSNN9PzNQxe9rrt): ilga.gov unreachable from the worker environment (curl: no connection to ilga.gov, www.ilga.gov and ftp.ilga.gov; web fetch: HTTP 503 on www.ilga.gov/commission/jcar/admincode/077/07700295sections.html and ilga.gov/ftp/JCAR/AdminCode/077/077002950B04000R.html). Test one 77 IAC 295 address first; if it still cannot be read, do not build without the rule: record the task as blocked with that evidence (the physician-certification and pre-admission assessment claims need the rule itself)."
@@ -292,27 +292,6 @@
    "found_utc": "2026-12-01T19:43Z",
    "note": "Blocked by the citation-host gate: alz.org is not an allowed host (check-guides.js PRIMARY_HOSTS; ROUTINE.md). Tried: illinois.gov sources for the Helpline (none found by search), City of Evanston Dementia Friendly page (allowed host; curl 403, fetch text has no Helpline sentence). Decision for the next package: may guides cite alz.org's Helpline page for the Helpline only (as irs.gov was opened for tax rules)? Yes = supervisor adds the host; then this task runs unchanged. Details: ops/proposals/L14-memory-care-helpline-line.md.",
    "owner_question": "May guides cite alz.org's 24/7 Helpline page, for the Helpline only? Yes adds one allowed host and lets two memory care guides point families to the free Helpline and support groups; 1 minute."
-  },
-  {
-   "id": "ACQ-400",
-   "task": "Open the review pull request for branch claude/al-evanston-what-matters (commit 19274e3: 'Ask your parent what matters most' on /assisted-living-evanston/) in the next live-page slot",
-   "workstream": "conversion",
-   "lane": "conversion",
-   "source": "plan",
-   "key": "improve:al-evanston-what-matters",
-   "priority": 2,
-   "evidence": "ops/strategy/L15-shared-decision-making.md (AHRQ SHARE poster and user's guide, read 1 Dec 2026): the Assess step is absent from the page that precedes the tour request; branch built and all suites passed 1 Dec 2026 from main a376f81. 1 Dec live-page slots were used (#131, #132, #134, #139).",
-   "expected_tour_acquisition_value": "families arrive on tours with the parent's wishes in hand and the parent included, which makes a tour request from this page more likely and more useful",
-   "impact": 2,
-   "confidence": 3,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "branch merged with current main without a source conflict, build and every suite pass, review PR opened against main with the evidence in its body, number added to the lane's open_prs",
-   "not_before_utc": "2026-12-02T06:00Z",
-   "score": 6.0,
-   "status": "waiting_on_data",
-   "found_utc": "2026-12-01T22:31Z",
-   "note": "1 Dec Chicago live-page slots used (#131, #132, #134, #139); open the PR in the 2 Dec slot"
   },
   {
    "id": "ACQ-402",
@@ -11319,6 +11298,35 @@
     "ref": "#144"
    },
    "done_utc": "2026-12-02T05:31Z"
+  },
+  {
+   "id": "ACQ-400",
+   "task": "Open the review pull request for branch claude/al-evanston-what-matters (commit 19274e3: 'Ask your parent what matters most' on /assisted-living-evanston/) in the next live-page slot",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "plan",
+   "key": "improve:al-evanston-what-matters",
+   "priority": 2,
+   "evidence": "ops/strategy/L15-shared-decision-making.md (AHRQ SHARE poster and user's guide, read 1 Dec 2026): the Assess step is absent from the page that precedes the tour request; branch built and all suites passed 1 Dec 2026 from main a376f81. 1 Dec live-page slots were used (#131, #132, #134, #139).",
+   "expected_tour_acquisition_value": "families arrive on tours with the parent's wishes in hand and the parent included, which makes a tour request from this page more likely and more useful",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "branch merged with current main without a source conflict, build and every suite pass, review PR opened against main with the evidence in its body, number added to the lane's open_prs",
+   "not_before_utc": "2026-12-02T06:00Z",
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-12-01T22:31Z",
+   "note": "1 Dec Chicago live-page slots used; 2 Dec slot open: readied 2 Dec 05:4xZ by cse_014eaiSbPiNUsSWJ2DuuJSq4",
+   "result": "Merged claude/al-evanston-what-matters with main (no conflict), build left no diff, every suite passed (test.js 768/768, check-guides 4938/0, test_paying_nav 362/362, direct_inquiry 29/29, all tools/test_*.mjs and *.py). Opened review PR #145 against main with the AHRQ SHARE evidence and checks in its body. Added #145 to the conversion lane's open_prs. 2 Dec live-page slot 1 of 3.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#145"
+   },
+   "lesson": "A one-line live-page addition prepared the day before merges cleanly next day when it touches only its own page.",
+   "done_utc": "2026-12-02T05:43Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -11329,7 +11337,7 @@
   "picked": "ACQ-408 done, ACQ-409 done, ACQ-410 done, ACQ-411 waiting_on_data",
   "why": "Worked: 8 frontier answers (F48-F55: 2 act, 3 watch, 3 drop), review PR #144 (move-out appeal deadline on first screen, reader-verified twice) added to package #143 by a second cut, ACQ-411 queued for 29 Dec; stopped: time; resume: next session takes F56-F61"
  },
- "last_verified_action": "ACQ-408 done 2026-12-02T05:31Z: Review PR #144 against main (claude/move-out-deadline-first-screen, head e28342d): the move-out guide's short answer now gives the two ways to contest a termin…",
+ "last_verified_action": "ACQ-400 done 2026-12-02T05:43Z: Merged claude/al-evanston-what-matters with main (no conflict), build left no diff, every suite passed (test.js 768/768, check-guides 4938/0, test_paying_nav 3…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -12179,8 +12187,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
-   "utc": "2026-12-02T05:41Z",
-   "since_utc": "2026-12-02T05:41Z"
+   "utc": "2026-12-02T05:43Z",
+   "since_utc": "2026-12-02T05:41Z",
+   "productive_min": 2,
+   "deliverables": [
+    "pr:#145"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-02T03:28Z"
@@ -17072,8 +17084,10 @@
     "outcome": "tour-form views and tour requests",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     145
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-03T06:38Z",
     "last_planned_utc": "2026-11-30T06:38Z",
     "last_plan_result": "Read 30 Nov 2026: outcomes --days 28 (34 genuine visitors, 22 from Facebook; 2 checklist opens, 1 assessment start, 1 tour-form view, 0 inquiries) and the conversion queue (ACQ-262/263 measure the 28 Nov checklist tour line and arrival-tag fix from 12 Dec; ACQ-007 from 5 Dec; PJ05 measures landing …"
