@@ -332,19 +332,19 @@
    "found_utc": "2026-12-02T05:35Z"
   },
   {
-   "id": "ACQ-413",
-   "task": "Review assisted-living-money-runs-out-illinois under the review rules",
+   "id": "ACQ-415",
+   "task": "Verify the corrections to assisted-living-money-runs-out-illinois (drafts 6babc78)",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:assisted-living-money-runs-out-illinois",
+   "key": "verify:assisted-living-money-runs-out-illinois:6babc78",
    "priority": 1,
-   "evidence": "build commit drafts 7e81a53 (ACQ-412, cse_014eaiSbPiNUsSWJ2DuuJSq4)",
+   "evidence": "drafts 6babc78 applying C1-C4 and R1-R4",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/assisted-living-money-runs-out-illinois.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-02T06:00Z"
+   "found_utc": "2026-12-02T06:06Z"
   }
  ],
  "completed": [
@@ -11376,6 +11376,49 @@
     "ilaging ltcombudsman"
    ],
    "done_utc": "2026-12-02T06:00Z"
+  },
+  {
+   "id": "ACQ-413",
+   "task": "Review assisted-living-money-runs-out-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:assisted-living-money-runs-out-illinois",
+   "priority": 1,
+   "evidence": "build commit drafts 7e81a53 (ACQ-412, cse_014eaiSbPiNUsSWJ2DuuJSq4)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/assisted-living-money-runs-out-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-02T06:00Z",
+   "result": "Independent reader (agent in cse_014eaiSbPiNUsSWJ2DuuJSq4) reviewed drafts 7e81a53: 15 quotations FOUND, 35 claims scope-checked, 4 scope defects (heading drops 'most'; IDPH move-out process presented as covering SLP settings exempt from the Act, twice; right to stay given without the appeal and its 10-day deadline), 4 recommended additions. Verdict: publish-ready after corrections. Packet ops/reviews/assisted-living-money-runs-out-illinois.md.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/assisted-living-money-runs-out-illinois.md"
+   },
+   "done_utc": "2026-12-02T06:04Z"
+  },
+  {
+   "id": "ACQ-414",
+   "task": "Apply corrections C1-C4 and recommended additions R1-R4 from ops/reviews/assisted-living-money-runs-out-illinois.md to the drafts page, in one commit",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:assisted-living-money-runs-out-illinois",
+   "priority": 1,
+   "evidence": "review packet (reader agent, 2 Dec 2026) on drafts 7e81a53",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one drafts commit applying C1-C4 and R1-R4 with the checks passing; 'Corrections applied' line in the packet; verify task queued",
+   "status": "done",
+   "found_utc": "2026-12-02T06:04Z",
+   "result": "Applied C1-C4 (heading 'most'; IDPH process limited to assisted living and shared housing with SLP exemption in answer and body; right to stay tied to an appeal with the 10-day hearing-request sentence; SLP complaint/appeal route and hotline 1-844-528-8444 with new SRC hfs_slp_complaint) and R1-R4 (SLP age band and nursing-facility need; excess resources count; Bureau of LTC numbers; Medicare SNF pointer to does-medicare-pay-for-senior-care) in one drafts commit 6babc78. Each source sentence re-read by this session before applying. Checks: test.js 669/669, check-guides 3672/0, 159 citations resolve, mobile-nav skipped; quotecheck 21/21 FOUND. Verify task queued.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "drafts 6babc78"
+   },
+   "done_utc": "2026-12-02T06:06Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -11386,7 +11429,7 @@
   "picked": "ACQ-408 done, ACQ-409 done, ACQ-410 done, ACQ-411 waiting_on_data",
   "why": "Worked: 8 frontier answers (F48-F55: 2 act, 3 watch, 3 drop), review PR #144 (move-out appeal deadline on first screen, reader-verified twice) added to package #143 by a second cut, ACQ-411 queued for 29 Dec; stopped: time; resume: next session takes F56-F61"
  },
- "last_verified_action": "ACQ-412 done 2026-12-02T06:00Z: Built assisted-living-money-runs-out-illinois on drafts (7e81a53): Medicare does not pay (Medicare.gov), Supportive Living Program (HFS page and fact sheet: wh…",
+ "last_verified_action": "ACQ-414 done 2026-12-02T06:06Z: Applied C1-C4 (heading 'most'; IDPH process limited to assisted living and shared housing with SLP exemption in answer and body; right to stay tied to an appea…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -12236,13 +12279,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
-   "utc": "2026-12-02T06:04Z",
+   "utc": "2026-12-02T06:06Z",
    "since_utc": "2026-12-02T05:41Z",
-   "productive_min": 12,
+   "productive_min": 14,
    "deliverables": [
     "pr:#145",
     "guide:drafts 7e81a53",
-    "project:PJ02 execute"
+    "project:PJ02 execute",
+    "review_packet:ops/reviews/assisted-living-money-runs-out-illinois.md",
+    "correction:drafts 6babc78"
    ]
   },
   "monitor": {
