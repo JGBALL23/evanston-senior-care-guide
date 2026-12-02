@@ -12181,7 +12181,7 @@
    "holder": "cse_014eaiSf7sUzjxM5qn5CNqCg",
    "utc": "2026-12-02T05:38Z",
    "since_utc": "2026-12-02T05:16Z",
-   "productive_min": 15,
+   "productive_min": 16,
    "deliverables": [
     "verification:ops/reviews/live/illinois-assisted-living-involuntary-move-out.md",
     "verification:ops/reviews/live/illinois-assisted-living-involuntary-move-out.md",
@@ -17583,6 +17583,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-02T05:38Z",
+     "run": "cse_014eaiSf7sUzjxM5qn5CNqCg",
+     "key": "frontier-f54",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 2 Dec 2026: McDowell et al. 2016 'A Guide for Creating a Fact Box' (MDM Policy & Practice, PMC full text); main's home-care-or-assisted-living-illinois and assisted-living-cost-illinois. Both give absolute whole-dollar medians from one source and year, the same monthly unit, the home-care hours basis, statewide s…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-02T05:36Z",
      "run": "cse_014eaiSf7sUzjxM5qn5CNqCg",
      "key": "frontier-f53",
@@ -19174,17 +19185,6 @@
      "added": 1,
      "result": "Read 27 Nov 18:40Z: web results for 5 SC queries (does medicare cover assisted living; how much does medicare pay for assisted living; does medicare pay for nursing home care for the elderly; va caregiver support program; illinois medicaid estate recovery) and the structured data/visible lines of Healthline, NerdWalle…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-11-27T07:04Z",
-     "run": "cse_014eaiSeY3WV1Qzjy2ZNkkuN",
-     "key": "frontier-f05",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 2026-11-27: ops/state.json (posts, venues, posting_cap, next_actions, actions), ops/growth.json ready (all shipped), cloud.json campaigns and scoreboard by_source, Netlify landed beacons by tag. Best yield Rogers Park (7, template A + sources), North Shore (5-6, template C); 0 tour-form views from any post. The c…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -21014,9 +21014,14 @@
      "evidence": "Search Console 25 Nov: cost and Medicare-pay queries hold most impressions (does-medicare-pay-for-senior-care 781); our cost guides show state medians; no note has read research on presenting numbers to lay readers.",
      "output": "The note in ops/strategy/; one display fix as a review branch (BUILD WHAT YOU FIND) or 'nothing to apply' with why.",
      "why": "LEARN.md step 5: one in three from a field not touched (risk literacy).",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-02T05:37Z",
-     "added_by": "cse_014eaiSf7sUzjxM5qn5CNqCg"
+     "added_by": "cse_014eaiSf7sUzjxM5qn5CNqCg",
+     "verdict": "drop",
+     "explored_utc": "2026-12-02T05:38Z",
+     "run": "cse_014eaiSf7sUzjxM5qn5CNqCg",
+     "added": 0,
+     "result": "Read 2 Dec 2026: McDowell et al. 2016 'A Guide for Creating a Fact Box' (MDM Policy & Practice, PMC full text); main's home-care-or-assisted-living-illinois and assisted-living-cost-illinois. Both give absolute whole-dollar medians from one source and year, the same monthly unit, the home-care hours basis, statewide scope and collection period. No fault; a table is a taste change under the 30-visitor rule. Drop. Note ops/strategy/F54-fact-boxes.md."
     },
     {
      "id": "F55",
