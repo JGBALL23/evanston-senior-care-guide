@@ -237,6 +237,18 @@ SRC = {
     "ilcs_al_90": ('Assisted Living and Shared Housing Act, 210 ILCS 9/90 \u2014 '
                    'contents of the contract',
                    'https://www.ilga.gov/legislation/ilcs/documents/021000090K90.htm'),
+    # 2026-12-01 (ESCG worker ACQ-348): Section 90 as amended by P.A. 104-191
+    # (eff. 1-1-26) and the IDPH contract rule, both read with curl from
+    # ILGA's public file repository (ftp.ilga.gov, "synchronized nightly from
+    # ILGA production systems"), full certificate validation, 1 December 2026.
+    # Cited by the quote checklist only; the cost guide keeps ilcs_al_90.
+    "ilcs_al_90_current": ('Assisted Living and Shared Housing Act, 210 ILCS 9/90 \u2014 '
+                           'contents of the contract (as amended by P.A. 104-191, '
+                           'effective 1 January 2026)',
+                           'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K90.html'),
+    "iac_295_2030": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.2030 \u2014 '
+                     'Establishment Contracts (assisted living and shared housing)',
+                     'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20300R.html'),
     # 2026-11-05: this site is the Illinois Hospital Report Card. It covers
     # hospitals and surgery centres only, not nursing homes or assisted living.
     # The inspection guide no longer cites it (Experiment 2).
@@ -285,6 +297,8 @@ SRC = {
                     'https://ilga.gov/legislation/ilcs/documents/021000040K15.htm'),
     "idoa_ccp": ('Illinois Department on Aging — Community Care Program',
                  'https://ilaging.illinois.gov/programs/ccp.html'),
+    "idoa_homemaker": ('Illinois Department on Aging — In-Home Service',
+                       'https://ilaging.illinois.gov/programs/homemaker.html'),
     "hfs_elderly": ('Illinois HFS — Persons who are Elderly waiver',
                     'https://hfs.illinois.gov/medicalclients/hcbs/elderly.html'),
     "hfs_ltc_clients": ('Illinois HFS — Long Term Care (for clients)',
@@ -688,6 +702,59 @@ SRC = {
                                 'Older Adults (booklet, Rev. 07/26)',
                                 'https://ilaging.illinois.gov/content/dam/soi/en/web/aging/resources/'
                                 'newsandpublications/publications/documents/state-federal_book.pdf'),
+    # Life Plan contracts guide, 1 Dec 2026 (ESCG worker ACQ-243, rebuilt from
+    # PR #10). Read from ILGA's public file repository (ftp.ilga.gov), which
+    # ILGA names for automated access and which carries the current text:
+    # Section 5.1 shows "(Source: P.A. 103-812, eff. 1-1-25.)" and Section
+    # 396.50 shows "(Source: Amended at 50 Ill. Reg. 13936, effective
+    # September 3, 2026)".
+    "lcfa_2": ('Illinois General Assembly \u2014 Life Care Facilities Act, 210 ILCS 40/2 (definitions)',
+               'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200040/021000400K2.html'),
+    "lcfa_5": ('Illinois General Assembly \u2014 Life Care Facilities Act, 210 ILCS 40/5 (financial disclosure and 14-day rescission)',
+               'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200040/021000400K5.html'),
+    "lcfa_5_1": ('Illinois General Assembly \u2014 Life Care Facilities Act, 210 ILCS 40/5.1 (entry fee refund pre-sale disclosure)',
+                 'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200040/021000400K5.1.html'),
+    "lcfa_5_2": ('Illinois General Assembly \u2014 Life Care Facilities Act, 210 ILCS 40/5.2 (living unit reappropriation)',
+                 'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200040/021000400K5.2.html'),
+    "lcfa_6": ('Illinois General Assembly \u2014 Life Care Facilities Act, 210 ILCS 40/6 (permits)',
+               'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200040/021000400K6.html'),
+    "lcfa_7": ('Illinois General Assembly \u2014 Life Care Facilities Act, 210 ILCS 40/7 (escrow and letter of credit)',
+               'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200040/021000400K7.html'),
+    "lcfa_9": ('Illinois General Assembly \u2014 Life Care Facilities Act, 210 ILCS 40/9 (action through the Attorney General)',
+               'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200040/021000400K9.html'),
+    "lcfa_12": ('Illinois General Assembly \u2014 Life Care Facilities Act, 210 ILCS 40/12 (penalty)',
+                'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200040/021000400K12.html'),
+    "iac_lc_396_50": ('Illinois Administrative Code \u2014 77 Ill. Adm. Code 396.50, Provider Responsibilities (amended effective 3 September 2026)',
+                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077003960A00500R.html'),
+    "idph_lifecare": ('Illinois Department of Public Health \u2014 Life Care Facilities Program',
+                      'https://dph.illinois.gov/topics-services/health-care-regulation/life-care-facilities-program.html'),
+    # Assisted living rate-increase guide, 1 Dec 2026 (ESCG worker ACQ-118).
+    # Current texts read on ILGA's public file repository (ftp.ilga.gov):
+    # 9/15 "(Source: P.A. 104-191, eff. 1-1-26; 104-589, eff. 7-24-26;
+    # 104-641, eff. 7-24-26.)", 9/90 "(Source: P.A. 104-191, eff. 1-1-26.)".
+    "ilcs_al_15_cur": ('Assisted Living and Shared Housing Act, 210 ILCS 9/15 \u2014 assessment and service plan (current text, ILGA file repository)',
+                       'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K15.html'),
+    "ilcs_al_90_cur": ('Assisted Living and Shared Housing Act, 210 ILCS 9/90 \u2014 contents of the service delivery contract (current text, ILGA file repository)',
+                       'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K90.html'),
+    "ilcs_al_10_cur": ('Assisted Living and Shared Housing Act, 210 ILCS 9/10 \u2014 definitions (current text, ILGA file repository)',
+                       'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K10.html'),
+    "iac_al_4000": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.4000 \u2014 physician\u2019s assessment',
+                    'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950D40000R.html'),
+    "iac_al_2030": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.2030 \u2014 establishment contracts',
+                    'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20300R.html'),
+    # Move-out guide, 1 Dec 2026 (ESCG worker ACQ-350): the Act's own text on
+    # involuntary termination, read on ftp.ilga.gov. Sections 80 and 95 show
+    # "(Source: P.A. 104-191, eff. 1-1-26.)"; the Public Act marks what it
+    # inserted (80(g) to (k), the no-service-cut words of 80(d), 95(14)'s
+    # withdrawn-notice clause and 95(16)).
+    "ilcs_al_75_cur": ('Assisted Living and Shared Housing Act, 210 ILCS 9/75 \u2014 residency requirements (current text, ILGA file repository)',
+                       'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K75.html'),
+    "ilcs_al_80_cur": ('Assisted Living and Shared Housing Act, 210 ILCS 9/80 \u2014 involuntary termination of residency (current text, ILGA file repository)',
+                       'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K80.html'),
+    "ilcs_al_95_cur": ('Assisted Living and Shared Housing Act, 210 ILCS 9/95 \u2014 resident rights (current text, ILGA file repository)',
+                       'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K95.html'),
+    "pa_104_0191": ('Public Act 104-0191 (House Bill 1597), effective 1 January 2026 \u2014 amends 210 ILCS 9/80 and 9/95',
+                    'https://ftp.ilga.gov/Public%20Acts/104/104-0191.htm'),
 }
 
 
@@ -2742,12 +2809,14 @@ GUIDES = [
                 "daily activities such as bathing or dressing, or meets one of "
                 "VA&rsquo;s other conditions. Living in a nursing home is not "
                 "required.</p>",
-                "<p>This guide did not research entrance-fee refund law, Life Plan or "
-                "continuing-care contract regulation in Illinois, or how an entrance "
-                "fee interacts with Medicaid eligibility later. Those are real "
-                "questions and they are not answered here &mdash; ask a lawyer who "
-                "practises elder law in Illinois before signing anything carrying an "
-                "entrance fee.</p>"
+                "<p>If a community asks for an entrance fee, "
+                '<a href="/guides/illinois-life-plan-contracts/">Life Plan contracts '
+                "and entrance fees in Illinois</a> explains what Illinois&rsquo; life "
+                "care law requires, including the 14-day right to cancel and the "
+                "refund notice. How an entrance fee interacts with Medicaid "
+                "eligibility later is not answered on this site &mdash; ask a lawyer "
+                "who practises elder law in Illinois before signing anything carrying "
+                "an entrance fee.</p>"
             ])
         ]
     },
@@ -6070,7 +6139,8 @@ GUIDES = [
         "bridge": ("Knowing the notice and appeal process is a different question "
                "from knowing whether your parent actually needs a higher level of "
                "care than this community can give."),
-        "reviewed": "2026-11-23",
+        "reviewed": "2026-12-01",
+        "listed": "2026-11-23",
         "title": "Can an Illinois Assisted Living Make Your Parent Move Out?",
         "h1": "Can an Illinois assisted living make your parent move out, and how much notice must it give?",
         "desc": ("IDPH's form requires 30 days' written notice and a right to "
@@ -6090,7 +6160,8 @@ GUIDES = [
                    "which it says is &ldquo;appropriate for nursing homes and "
                    "assisted living&rdquo;, lists four reasons a facility can make "
                    "a resident leave &mdash; see below."),
-        "sources": srcs("idph_al_itr_form", "idoa_ltc_rights_page", "idoa_resident_rights_brochure", "idph_al_div", "idoa_ombudsman", "idoa_ombudsman_contact"),
+        "sources": srcs("idph_al_itr_form", "idoa_ltc_rights_page", "idoa_resident_rights_brochure", "idph_al_div", "idoa_ombudsman", "idoa_ombudsman_contact",
+                        "ilcs_al_75_cur", "ilcs_al_80_cur", "ilcs_al_95_cur", "pa_104_0191"),
         "body": [
             ("What IDPH's own form requires before a move-out", [
                 "<p>When a family searches for whether an Illinois assisted "
@@ -6154,6 +6225,63 @@ GUIDES = [
                 "Long-Term Care Ombudsman Program to ask whether that reason "
                 "matches a recognised ground for termination before deciding "
                 "whether to appeal.</p>",
+            ]),
+            ("What the Act itself says, as amended on 1 January 2026", [
+                "<p>The Assisted Living and Shared Housing Act sets out the rules "
+                "behind those forms. Its current text includes changes made by "
+                "Public Act 104-0191, which took effect on 1 January 2026.</p>",
+                "<p><strong>The reasons it allows.</strong> Under the Act, "
+                "residency can be ended involuntarily only:</p>"
+                '<ul class="res__list">'
+                "<li>under Section 75 of the Act: when the establishment cannot "
+                "provide or secure appropriate services, the resident needs a level "
+                "or type of service it is not licensed for or does not provide, or "
+                "it does not have staff in the numbers and with the skills those "
+                "services need; when the services available are no longer adequate "
+                "to meet the resident&rsquo;s needs; or when the resident has one of "
+                "the conditions Section 75 lists, such as posing a serious threat to "
+                "themselves or others or needing total assistance with two or more "
+                "activities of daily living;</li>"
+                "<li>for not paying contracted charges, after the resident and "
+                "their representative have had at least 30 days&rsquo; written "
+                "notice of the delinquency and at least 15 days to cure it;</li>"
+                "<li>for not signing the service delivery contract or not "
+                "substantially complying with its terms or with the lease, or for "
+                "not complying with the assessment requirements in Section 15 of "
+                "the Act.</li></ul>",
+                "<p>In an emergency, the 30-day period of the written notice can be "
+                "waived; the Act defines an emergency as imminent danger of death or "
+                "serious physical harm to a resident.</p>",
+                "<p><strong>Before the move.</strong> The establishment must try "
+                "to resolve the problem with the resident or their representative "
+                "and record that it tried, except in an emergency. It must also "
+                "offer help with the move, including information on other places "
+                "to live, and the resident chooses among the available places "
+                "except when an emergency makes that impossible.</p>",
+                "<p><strong>While an appeal is pending.</strong> A request for a "
+                "hearing stops the termination until IDPH decides. During that "
+                "time the establishment may not end or reduce a service, without "
+                "the consent of the resident or their representative, to make it "
+                "harder or impossible for the resident to stay.</p>",
+                "<p><strong>Emergencies and hospital stays.</strong> Since 1 January 2026, an "
+                "establishment that can safely care for the resident may not start "
+                "an emergency termination when the resident has been in hospital "
+                "and the resident&rsquo;s physician, the establishment&rsquo;s "
+                "manager and its director of nursing state that coming back would "
+                "not put the resident in imminent danger of death or serious "
+                "physical harm, or when the emergency can be removed by changes in "
+                "activities, health care, personal care or available rooms that fit "
+                "the establishment&rsquo;s license and services. If the dispute is about an establishment not "
+                "taking a resident back after a hospital stay or other absence, "
+                "and IDPH finds the termination does not meet the Act, IDPH orders "
+                "immediate readmission, unless a condition that would have allowed "
+                "the move develops in that time. An establishment that does not "
+                "readmit after such an order is fined.</p>",
+                "<p><strong>Two rights added in 2026.</strong> If an establishment "
+                "withdraws a notice of involuntary termination, the resident has "
+                "the right to keep living there. And the Act&rsquo;s list of "
+                "resident rights now includes the right not to be unlawfully "
+                "transferred or discharged.</p>",
             ]),
             ("Your parent's broader rights as a resident", [
                 "<p>The Illinois Department on Aging's page on residents' "
@@ -7068,7 +7196,8 @@ GUIDES = [
         "bridge": ("Knowing which VA programme sends help to the house is a "
                "different question from knowing whether a house, even with "
                "help, is still the safest place for your veteran parent."),
-        "reviewed": "2026-11-23",
+        "reviewed": "2026-12-01",
+        "listed": "2026-11-23",
         "title": "VA Home-Based Primary Care and Home Health Aide Care, Explained",
         "h1": "Can the VA send a doctor or a home health aide to your veteran&rsquo;s house?",
         "desc": ("VA.gov names two separate home programmes for an eligible "
@@ -7171,7 +7300,7 @@ GUIDES = [
                 "veteran directing their own hire.</p>",
                 "<p>Separately again, "
                 '<a href="/guides/va-caregiver-support-program/">the VA '
-                "caregiver programmes</a> support the family member doing the caring, and one of them, the Program of Comprehensive Assistance for Family Caregivers, pays an eligible primary family caregiver a monthly stipend. Neither involves an outside aide or clinician visiting the veteran. Both VA pages say their service &ldquo;can be used in combination with other Home and Community Based Services&rdquo;. Ask the VA social worker which combination fits the veteran's assessed needs.</p>",
+                "caregiver programmes</a> support the family member doing the caring, and one of them, the Program of Comprehensive Assistance for Family Caregivers, pays an eligible primary family caregiver a monthly stipend. For an eligible primary family caregiver, VA.gov also lists &ldquo;At least 30 days of respite care per year&rdquo;, which it describes as &ldquo;a period of rest or a break from caregiving&rdquo;; ask the VA caregiver support team how that respite would be arranged. Both VA pages say their service &ldquo;can be used in combination with other Home and Community Based Services&rdquo;. Ask the VA social worker which combination fits the veteran's assessed needs.</p>",
             ]),
             ("What this guide could not verify", [
                 "<p>Neither VA.gov page this guide read gives a dollar "
@@ -9658,7 +9787,8 @@ GUIDES = [
         "bridge": ("Finding out what is behind the changes in your parent is a "
                    "different question from knowing what kind of help or setting "
                    "they need now."),
-        "reviewed": "2026-11-29",
+        "reviewed": "2026-12-01",
+        "listed": "2026-11-29",
         "title": "Getting a Parent Evaluated for Dementia in Illinois",
         "h1": "How do we get our parent evaluated for dementia near Evanston?",
         "desc": ("The Medicare visits that check memory and their cost, why "
@@ -9680,7 +9810,7 @@ GUIDES = [
                    "Northwestern and Rush centres, both in Chicago, serve the Chicago "
                    "metropolitan area, which includes Cook County."),
         "sources": srcs("medicare_cog", "medicare_awv", "idoa_alz_dementia",
-                        "idph_alz_programs", "idph_alz_plan"),
+                        "idph_alz_programs", "idph_alz_plan", "evanston_dementia"),
         "body": [
             ("Why a provider should look first, even if you feel sure", [
                 "<p>The Illinois Department on Aging says: &ldquo;If you suspect a "
@@ -9840,6 +9970,19 @@ GUIDES = [
                 "counseling services, and gap filling services.&rdquo; To learn more, "
                 "it says to contact your local Area Agency on Aging, which it lets "
                 "you find with a map tool.</p>",
+                "<p>Close to home, the City of Evanston&rsquo;s Dementia Friendly "
+                "Evanston Resources page lists two memory caf&eacute;s. The Evanston "
+                "Virtual Memory Caf&eacute; meets on Zoom &ldquo;Weekly on Thursdays "
+                "from 2-3pm&rdquo; and, the page says, &ldquo;No registration is "
+                "required&rdquo;; the page links to the Zoom details. OAsis, an "
+                "&ldquo;In-person Memory Caf&eacute; that also includes other Older "
+                "Adults&rdquo;, at the Robert Crown Community Center, meets "
+                "&ldquo;Monthly on 3rd Saturday "
+                "from 1 pm &ndash; 2 pm&rdquo;; the page says to register by calling "
+                "847-448-8630 or online. The same page lists adult day services and "
+                "caregiver support groups, and gives the contact details of the "
+                "City&rsquo;s Senior Services division: 847-866-2919 and "
+                "aging@cityofevanston.org.</p>",
                 "<p>For a break for the family carer, the Department says: "
                 "&ldquo;Respite services are intended to provide caregivers with "
                 "short-term relief; the length and locations may vary, but respite "
@@ -10732,7 +10875,8 @@ GUIDES = [
                    "will talk to families who are still deciding."),
         "sources": srcs("idoa_resident_rights_brochure", "idoa_ltc_rights_page",
                         "idoa_state_federal_book", "idph_al_div", "idph_al_itr_form",
-                        "idoa_ombudsman", "medicare_ltc_cov"),
+                        "idoa_ombudsman", "medicare_ltc_cov",
+                        "ilcs_al_90_current", "iac_295_2030"),
         "body": [
             ("What the state says the contract must show", [
                 "<p>Families usually get a price in pieces: a monthly figure on a "
@@ -10761,6 +10905,23 @@ GUIDES = [
                 "surveying them, and its Assisted Living page links to the full "
                 "Assisted Living and Shared Housing Act and to Part 295 of the "
                 "Illinois Administrative Code.</p>",
+                "<p>The Act lists what the contract itself must contain. Section 90 "
+                "of the Assisted Living and Shared Housing Act, as it reads since 1 "
+                "January 2026, requires &ldquo;the base rate to be paid by the "
+                "resident and a description of the services to be provided as part "
+                "of this rate&rdquo;, &ldquo;a description of any additional services "
+                "to be provided for an additional fee&rdquo;, &ldquo;the fee schedules "
+                "outlining the cost of any additional services&rdquo;, &ldquo;a "
+                "description of the process through which the contract may be "
+                "modified, amended, or terminated&rdquo;, and a statement on "
+                "&ldquo;whether the establishment charges a community fee and, if so, "
+                "the amount of the fee and whether it is refundable&rdquo;. The "
+                "Department of Public Health&rsquo;s rule on these contracts, Section "
+                "295.2030 of Part 295, adds &ldquo;The amount and purpose of any fee, "
+                "charge, and deposit&rdquo; and &ldquo;The establishment&rsquo;s policy "
+                "for refunding fees, charges, or deposits&rdquo;. These are the rules "
+                "for assisted living and shared housing establishments licensed under "
+                "that Act.</p>",
             ]),
             ("The checklist: is everything in writing?", [
                 "<p>Print this page and take it to the last conversation before a "
@@ -10778,7 +10939,12 @@ GUIDES = [
                 "cost extra? Is anything else your parent will use charged on top? "
                 "Each one should appear with its price.</li>"
                 "<li><strong>One-time charges.</strong> Is there a move-in or "
-                "community fee, and is any part of it refundable?</li>"
+                "community fee, and is any part of it refundable? If it is, Section "
+                "90 says the contract must describe the conditions for a refund and how the "
+                "refund is worked out.</li>"
+                "<li><strong>Deposits and days away.</strong> What deposits are "
+                "there and what are they for? Is there a charge for days your parent "
+                "is away from the community? What is the refund policy?</li>"
                 "<li><strong>A second person.</strong> If two people share the "
                 "apartment, what does the second person pay?</li>"
                 "<li><strong>The written care plan.</strong> When will it be written, "
@@ -10805,13 +10971,28 @@ GUIDES = [
                 "years?</li>"
                 "<li>What happens if your parent&rsquo;s needs grow beyond what this "
                 "community can provide?</li>"
+                "<li>Whom will you call, and when, if there is an emergency or a "
+                "significant change in my parent&rsquo;s condition? Section 295.2030 "
+                "says the contract must include &ldquo;The establishment&rsquo;s policy "
+                "concerning notification of a relative or other individual in an "
+                "emergency, significant change in the resident&rsquo;s condition, or "
+                "termination of residency.&rdquo;</li>"
                 "</ul>",
-                "<p>This page does not state a notice period for rate increases. "
-                "The rules are in the Assisted Living and Shared Housing Act and Part "
-                "295, which IDPH&rsquo;s Assisted Living page links to, and this "
-                "guide could not open those texts on the state legislature&rsquo;s "
-                "site on the day it was written. The Long-Term Care Ombudsman "
-                "Program, below, can tell you what applies.</p>",
+                "<p>Illinois sets a floor for the first question. Section 295.2030 says "
+                "the contract must include &ldquo;The establishment&rsquo;s "
+                "responsibility to provide at least 30 days written notice before "
+                "the effective date of any change in a fee or charge.&rdquo; It makes "
+                "one exception: &ldquo;A licensee is not required to provide 30 days "
+                "written notice of increase to a resident whose service needs change, "
+                "as documented in the resident&rsquo;s service plan&rdquo;. So the "
+                "30-day written notice does not cover a higher charge that follows a "
+                "documented change in your parent&rsquo;s needs; ask how and when the "
+                "community tells families about that kind of increase, and ask for "
+                "the answer in writing. The same section says: &ldquo;Any "
+                "modifications to the contract shall be made in writing and signed "
+                "by both parties.&rdquo; The Long-Term Care Ombudsman Program, below, "
+                "can explain how these rules apply to the contract in front of "
+                "you.</p>",
                 "<p>On the last question, the state&rsquo;s own form is clear that a "
                 "move-out is a formal process. IDPH&rsquo;s Assisted Living and "
                 "Shared Housing Involuntary Termination of Residency form says: "
@@ -10832,7 +11013,11 @@ GUIDES = [
                 "is required, and ask the ombudsman before signing it. For signing "
                 "on a parent&rsquo;s behalf in a nursing home, see "
                 '<a href="/guides/illinois-nursing-home-responsible-party/">Should '
-                "you sign as the responsible party?</a></p>",
+                "you sign as the responsible party?</a> Once the contract is signed, "
+                "make sure your parent, or you if you are their representative, has "
+                "a copy: Section 295.2030 says &ldquo;A copy of the establishment "
+                "contract shall be given to the resident or the resident&rsquo;s "
+                "representative.&rdquo;</p>",
                 "<p>Plan for who pays, too. Medicare.gov says Medicare does not pay "
                 "for long-term care, and adds: &ldquo;You pay all costs for "
                 "non-covered services, including most long-term care.&rdquo; It lists "
@@ -11036,6 +11221,515 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "illinois-life-plan-contracts",
+        "bridge": ("A contract tells you what happens if care is needed later. It "
+                   "cannot tell you which level of living fits your parent now."),
+        "reviewed": "2026-12-01",
+        "title": "Illinois Life Plan Contracts and Entrance Fees, Explained",
+        "h1": "Life Plan contracts and entrance fees in Illinois, explained",
+        "desc": ("Is an entrance fee refundable? What Illinois&rsquo; life care law "
+                 "requires, the 14-day right to cancel, the refund notice, and what "
+                 "to ask before you tour."),
+        "intent": "Life Plan community entrance fee and contract question",
+        "answer": ("<strong>What an entrance fee buys, and whether any of it comes "
+                   "back, depends on the contract.</strong> In Illinois, a contract "
+                   "that pairs an entrance fee with personal, nursing or medical care "
+                   "for life, or for more than a year, is a &ldquo;life care "
+                   "contract&rdquo;. The community needs a permit from the Illinois "
+                   "Department of Public Health, must give you a statement of its "
+                   "finances before you pay, and must let you cancel within 14 days "
+                   "for a full refund. If the entrance fee is refundable, it must "
+                   "also give you a signed paper notice showing how long its refunds "
+                   "have taken. The law sets no deadline for paying a refund: the "
+                   "amount and the date are whatever your contract says."),
+        "sources": srcs("lcfa_2", "lcfa_5", "lcfa_5_1", "lcfa_5_2", "lcfa_6",
+                        "lcfa_7", "lcfa_9", "lcfa_12", "iac_lc_396_50",
+                        "idph_lifecare"),
+        "body": [
+            ("Is this community covered by Illinois&rsquo; life care law?", [
+                "<p>Not every independent-living community is. Illinois&rsquo; Life "
+                "Care Facilities Act covers a contract that does all three of these "
+                "things:</p>"
+                '<ul class="res__list">'
+                "<li>is conditioned on an entrance fee, paid at the start or "
+                "promised for later;</li>"
+                "<li>provides food, shelter and laundry, plus nursing, medical or "
+                "personal care services;</li>"
+                "<li>runs for life, or for more than one year.</li></ul>",
+                "<p>A community offering that kind of contract needs a life care "
+                "permit from the Illinois Department of Public Health (IDPH). "
+                "A community that enters into or extends one without a permit is "
+                "guilty of a Class A misdemeanor.</p>",
+                "<p>A rental community with no entrance fee falls outside this law. "
+                "Names such as Life Plan community or continuing care retirement "
+                "community are what communities call themselves; the law looks at "
+                "the contract.</p>",
+                "<p><strong>How to check.</strong> IDPH says about 90 facilities or "
+                "campus communities in Illinois hold life care permits, with more "
+                "than 23,000 living units, most of them in the greater Chicago area. "
+                "To find out whether a community holds a permit today, IDPH asks you "
+                "to contact its Life Care Program (DPH.Lifecare@Illinois.gov) with "
+                "the community&rsquo;s name and address. A permit is not a rating: "
+                "the law requires every permit to state that it "
+                "&ldquo;neither constitutes approval, recommendation or "
+                "endorsement&rdquo; by the Department.</p>"
+            ]),
+            ("What the two fees pay for", [
+                "<p>Most of these contracts pair an entrance fee with a monthly fee. "
+                "What each one covers, and how much future care the entrance fee "
+                "secures, is written in the contract and its fee schedule, not in "
+                "state law. Two communities can use the same words for very "
+                "different promises, so read what the contract says happens to the "
+                "monthly fee if your parent later needs assisted living, memory care "
+                "or nursing care.</p>"
+            ]),
+            ("Will you get the entrance fee back, and when?", [
+                "<p>That depends entirely on the contract. Find four answers in the "
+                "refund clause:</p>"
+                '<ol class="res__list">'
+                "<li>How much comes back.</li>"
+                "<li>Whether that amount shrinks the longer you live there.</li>"
+                "<li>When it is paid, and whether payment waits for the apartment to "
+                "be resold.</li>"
+                "<li>Who receives it: your parent, a spouse, or the estate.</li></ol>",
+                "<p><strong>The refund notice Illinois has required since 1 January "
+                "2025.</strong> Before you sign a refundable life care contract or "
+                "pay anything, the community must give you a notice printed on "
+                "paper, titled &ldquo;ENTRY FEE REFUNDS: CONSUMER NOTICE&rdquo;, "
+                "and you sign it before the contract. For the last full calendar "
+                "year it shows:</p>"
+                '<ul class="res__list">'
+                "<li>the average and the median number of months its refunds "
+                "took;</li>"
+                "<li>of contracts still waiting for a refund at the end of that "
+                "year, the share waiting more than 24, 36 and 60 months;</li>"
+                "<li>how many contracts were waiting, and how many refunds were "
+                "paid.</li></ul>",
+                "<p>The notice must also say that past refund times may not predict "
+                "yours, and that your ability to collect the full calculated refund "
+                "&ldquo;may be modified or nullified pending market conditions, any "
+                "future sale of this organization, or in the event of "
+                "bankruptcy.&rdquo; Current residents with refundable contracts, "
+                "former residents still waiting for a refund, and their estates can "
+                "ask for the latest figures.</p>",
+                "<p><strong>When the waiting time starts.</strong> In the section on "
+                "this notice, the law says that, for determining when a refund is "
+                "due, the clock starts once the apartment has been permanently "
+                "vacated, returned to resalable condition and the resident owes "
+                "nothing (balances that Medicare, Medicaid or Medicare managed care "
+                "will pay do not count), or 30 days after it is permanently vacated "
+                "with nothing owed, whichever is shorter. Delays caused by estate "
+                "problems outside the community&rsquo;s control, such as probate "
+                "challenges, are left out of the figures. Even so, the law sets no "
+                "number of days or months within which a refund must be paid; only "
+                "your contract can do that.</p>",
+                "<p>A community that does not give this notice can be fined at least "
+                "$500, at IDPH&rsquo;s discretion. If you were not given one before "
+                "signing a refundable contract, tell IDPH&rsquo;s Life Care "
+                "Program.</p>",
+                "<p><strong>If the community wants to use an empty apartment for "
+                "something else</strong>, such as storage or an exam room, while "
+                "someone is still waiting for that apartment&rsquo;s refund, the "
+                "people owed the refund must first sign an agreement titled "
+                "&ldquo;ENTRY FEE REFUND DELAYS: CONSUMER NOTICE&rdquo;, which can "
+                "run up to a set date and warns that it may delay the resale and the "
+                "refund. The rights in that section cannot be waived.</p>"
+            ]),
+            ("What Illinois law protects, and what it leaves to you", [
+                "<p><strong>The law and IDPH&rsquo;s rules require:</strong></p>"
+                '<ul class="res__list">'
+                "<li>A life care permit from IDPH.</li>"
+                "<li>A financial disclosure statement showing the community&rsquo;s "
+                "financial condition, including its short-term assets and "
+                "liabilities, at or before signing and before you pay "
+                "anything.</li>"
+                "<li>A 14-day right to cancel without penalty, with everything you "
+                "paid fully refunded. The 14 days begin on the first full calendar "
+                "day after the last of three events: signing the contract, paying a "
+                "first deposit or application fee, or receiving the financial "
+                "disclosure statement. No one can be required to move in before the "
+                "14 days end.</li>"
+                "<li>For a refundable contract, the signed refund notice described "
+                "above.</li>"
+                "<li>For an apartment no one has lived in before, entrance fee "
+                "payments go into escrow and are released to the community in "
+                "stages as sales and construction milestones are met.</li>"
+                "<li>An escrow account or letter of credit at an Illinois financial "
+                "institution holding at least the next six months of principal and "
+                "interest on the community&rsquo;s first mortgage or other long-term "
+                "financing.</li>"
+                "<li>An audited financial statement sent to IDPH every year, within "
+                "120 days after the end of the community&rsquo;s fiscal year, and an "
+                "immediate written report to IDPH of any change in its finances "
+                "that could threaten its ability to keep operating or meet its "
+                "obligations to residents.</li>"
+                "<li>If IDPH&rsquo;s Director has reason to believe a community may "
+                "be unable to keep its contracts, a court action filed through the "
+                "Attorney General on behalf of the State and residents.</li></ul>",
+                "<p><strong>The law leaves to your contract:</strong></p>"
+                '<ul class="res__list">'
+                "<li>How much of the entrance fee is refunded, and by when.</li>"
+                "<li>What happens when care needs change.</li>"
+                "<li>What happens if your parent can no longer pay.</li>"
+                "<li>How much the monthly fee can rise.</li></ul>",
+                "<p>A permit is not an endorsement, and the refund notice itself "
+                "warns that a refund may be reduced or lost if the community is sold "
+                "or goes bankrupt. Everything else you have to ask, and the "
+                "questions below cover it.</p>"
+            ]),
+            ("When care needs change", [
+                "<p>This is the promise you are paying for, so get it in writing. "
+                "The contract, not the life care law, decides:</p>"
+                '<ul class="res__list">'
+                "<li>whether your parent has priority for a place in the "
+                "campus&rsquo;s assisted living, memory care or nursing care, or "
+                "joins a waitlist;</li>"
+                "<li>what happens if no place is free: care elsewhere, and who pays "
+                "for it;</li>"
+                "<li>who decides that a move is needed, and what say your parent, "
+                "the family and the doctor have;</li>"
+                "<li>what the monthly fee becomes after a move;</li>"
+                "<li>what happens to the apartment, and to a spouse who stays in "
+                "it.</li></ul>",
+                "<p>Where a campus includes a nursing home, IDPH&rsquo;s rule says "
+                "that part must also meet the Nursing Home Care Act and its rules. "
+                "Inspection records of licensed care settings are public: "
+                '<a href="/guides/check-illinois-inspection-records/">how to check '
+                "an Illinois care community&rsquo;s inspection record</a> shows "
+                "where to look.</p>"
+            ]),
+            ("If the money runs out", [
+                "<p>Illinois&rsquo; life care law does not answer this, so the "
+                "contract has to. Ask before you sign:</p>"
+                '<ul class="res__list">'
+                "<li>Does the contract promise any help if your parent can no longer "
+                "pay the monthly fee? Is it a written promise or a policy that can "
+                "change?</li>"
+                "<li>If Medicaid might pay for nursing care later, does the "
+                "campus&rsquo;s nursing care accept Medicaid?</li></ul>",
+                "<p>How a refundable entrance fee would count if your parent later "
+                "applies for Medicaid is not answered here. Ask an attorney who "
+                "practices elder law in Illinois before signing.</p>"
+            ]),
+            ("Ten questions to ask before you tour", [
+                "<p><strong>Ask them to send these first:</strong></p>"
+                '<ol class="res__list">'
+                "<li>Do you hold a life care permit from IDPH? Then confirm it with "
+                "IDPH&rsquo;s Life Care Program.</li>"
+                "<li>Your financial disclosure statement and your latest audited "
+                "financial statement.</li>"
+                "<li>A sample contract and the residents&rsquo; handbook. If the two "
+                "disagree, which one controls?</li>"
+                "<li>If any contract is refundable, your &ldquo;ENTRY FEE REFUNDS: "
+                "CONSUMER NOTICE&rdquo; with the latest figures.</li>"
+                "<li>The fee schedule, and how the monthly fee changed in each of "
+                "the last five years.</li></ol>",
+                "<p><strong>Ask on the visit:</strong></p>"
+                '<ol class="res__list" start="6">'
+                "<li>Exactly how much of the entrance fee comes back, to whom, and "
+                "by what date? If the contract sets no date, what does payment wait "
+                "for?</li>"
+                "<li>If care is needed, is a place promised or waitlisted, who "
+                "decides, and what does the monthly fee become?</li>"
+                "<li>What happens if we can no longer pay, and does your nursing "
+                "care accept Medicaid?</li>"
+                "<li>Can we talk with two residents about what surprised them after "
+                "they moved in?</li></ol>",
+                "<p><strong>Before signing:</strong></p>"
+                '<ol class="res__list" start="10">'
+                "<li>Have an attorney who practices elder law in Illinois read the "
+                "contract, and keep a copy of everything you sign. The 14-day "
+                "cancellation clock starts after the last of signing, paying, or "
+                "receiving the financial disclosure statement.</li></ol>"
+            ]),
+            ("Where this fits", [
+                "<p>Still deciding whether independent living suits at all? Start "
+                'with <a href="/guides/independent-living-evanston/">Independent '
+                "living in Evanston and the North Shore, explained</a>. If the "
+                "question is care rather than housing, see "
+                '<a href="/guides/levels-of-senior-care-explained/">the levels of '
+                "senior care explained</a>.</p>",
+                "<p>This page explains Illinois law in plain words, from the "
+                "sources listed below. It is not legal advice, and it cannot tell "
+                "you whether a particular contract is right for your family.</p>"
+            ])
+        ]
+    },
+    {
+        "slug": "illinois-hire-family-member-caregiver",
+        "bridge": ("Knowing a relative can be the paid aide is a different question "
+                   "from knowing whether your parent will qualify for the programme "
+                   "that pays for one."),
+        "reviewed": "2026-12-01",
+        "title": "Can a Family Member Get Paid to Care for My Parent in Illinois?",
+        "h1": "Can a family member get paid to care for my parent in Illinois?",
+        "desc": ("Illinois&rsquo;s Community Care Program lets some in-home service "
+                 "providers hire a relative, including a spouse, as a paid Home "
+                 "Care Aide. What the state requires."),
+        "intent": "paid family caregiving at home in Illinois",
+        "answer": ("<strong>Yes, if your parent is enrolled in the Illinois Department "
+                   "on Aging&rsquo;s Community Care Program</strong> (for people 60 or "
+                   "older who meet its eligibility rules) and their In-Home Service "
+                   "provider is one that hires relatives: the Department says "
+                   "providers taking part in the program &ldquo;may choose to hire any "
+                   "family member (including a spouse), a Power of Attorney, "
+                   "representative payee, legal guardian, friend or neighbor&rdquo; as "
+                   "a Home Care Aide. That relative has to meet the conditions the "
+                   "Department sets &mdash; qualifications, a background check, 24 "
+                   "hours of pre-service training, and supervision by the provider "
+                   "&mdash; and the Department adds: "
+                   "&ldquo;Not all In-Home Service providers employ family members "
+                   "as home care aides.&rdquo; Your local Care Coordination Unit "
+                   "can tell you which ones near you do. The Department on Aging&rsquo;s two pages cover "
+                   "only the Community Care Program; they do not say whether any "
+                   "other route pays a relative."),
+        "sources": srcs("idoa_homemaker", "idoa_ccp", "hfs_elderly"),
+        "body": [
+            ("What the state actually allows", [
+                "<p>Families searching for this usually assume the answer is no "
+                "&mdash; that paid help means a stranger. Illinois&rsquo; "
+                "Community Care Program says otherwise. On its In-Home Service page, "
+                "the Department on Aging states: &ldquo;In-Home Service providers "
+                "participating in the Community Care Program may choose to hire any "
+                "family member (including a spouse), a Power of Attorney, "
+                "representative payee, legal guardian, friend or neighbor who meets "
+                "qualifications, passes a background check, completes 24-hours of "
+                "pre-service training, and agrees to be supervised by the "
+                "provider.&rdquo;</p>",
+                "<p>Read that sentence closely, because the employer in it is the "
+                "<strong>provider</strong>, not your parent. A relative who takes "
+                "this on becomes an employee of the In-Home Service provider agency, "
+                "paid and supervised by that agency, rather than someone your parent "
+                "pays directly out of pocket. That matters for how the arrangement "
+                "is set up and who is responsible for the training and the "
+                "background check below.</p>",
+                "<p>It also is not automatic everywhere. The same page says: "
+                "&ldquo;Not all In-Home Service providers employ family members as "
+                "home care aides.&rdquo; and that &ldquo;Your Care Coordination Unit "
+                "(CCU) will discuss options with you and you are free to change "
+                "your mind at any time.&rdquo; Find the CCU that covers your area "
+                "with the Department on Aging&rsquo;s map tool, or ask the Senior "
+                "HelpLine, and ask which of its providers hire relatives before you "
+                "assume any one of them will.</p>",
+            ]),
+            ("The background check and training a relative must complete", [
+                "<p>A family member hired this way goes through the criminal "
+                "background check the Department requires for every applicant. "
+                "The Department on Aging says In-Home Service providers "
+                "&ldquo;are mandated to follow the requirements of Public Act "
+                "91-0598&rdquo;, and that &ldquo;No In-Home Service provider shall "
+                "knowingly hire any individual or retain an employee in a Home Care "
+                "Aide position who has been convicted of committing or attempting "
+                "to commit any of the crimes under the Criminal Code of "
+                "1961.&rdquo; It adds: &ldquo;The provider must initiate, on each "
+                "applicant's behalf, a Non-Fingerprint Criminal History Check upon a "
+                "conditional offer of employment.&rdquo;</p>",
+                "<p>On top of the background check, the Department says a relative "
+                "hired this way must meet qualifications, complete 24 hours of "
+                "pre-service training and agree to be supervised by the provider. "
+                "Build the time for the background check and training into "
+                "your plan &mdash; a relative cannot start providing paid hours on "
+                "day one.</p>",
+            ]),
+            ("Your parent still has to qualify for the programme itself", [
+                "<p>Hiring a relative is a feature of the Community Care Program; "
+                "it is not a separate benefit your parent can get on its own. Your "
+                "parent still has to meet the programme&rsquo;s own eligibility "
+                "rules: 60 or older, a U.S. citizen or eligible non-citizen, an "
+                "Illinois resident, non-exempt assets of $17,500 or less, an "
+                "assessed need for long-term care measured by the state&rsquo;s "
+                "Determination of Need assessment, and applying for Medicaid and "
+                "enrolling if eligible. "
+                '<a href="/guides/illinois-community-care-program/">The guide to '
+                "the Community Care Program</a> covers that eligibility test and how "
+                "the assessment works in full; this guide only covers the question "
+                "of who can be paid once your parent is in it.</p>",
+                "<p>To find out whether your parent qualifies, or to ask a Care "
+                "Coordination Unit whether it hires family members, call the "
+                "<strong>Senior HelpLine at " + F["ccp_line"] + "</strong> (711 TRS "
+                "for deaf and speech-impaired callers).</p>",
+                "<p>If your parent already gets Medicaid home and community-based "
+                "services through a managed care plan, the state&rsquo;s Medicaid "
+                "agency says: &ldquo;Customers who get their HCBS waiver services "
+                "through an Illinois Medicaid Managed Care Organization (MCO) should "
+                "contact their care coordinator about the need for in home services "
+                "and for assistance with a referral.&rdquo; Start with the plan&rsquo;s "
+                "care coordinator in that case.</p>",
+            ]),
+            ("What this guide could not verify", [
+                "<p>Neither the Department on Aging&rsquo;s In-Home Service page "
+                "nor its Community Care Program page states an hourly wage or pay "
+                "rate for a Home Care Aide, related or not. This guide will not "
+                "publish a number it could not read off a state page. Ask the "
+                "specific In-Home Service provider what it pays before your "
+                "relative agrees to take the job; neither state page says what the "
+                "aide is paid.</p>",
+            ]),
+            ("If this isn't the right fit", [
+                "<p>A paid relative works for help with household tasks and "
+                "personal care while your parent is safe to stay home. If the "
+                "concern has moved from <em>help</em> to <em>safety</em> &mdash; "
+                "wandering, falls, a home that can no longer be adapted &mdash; "
+                "an in-home aide, related or not, is not the tool for that. "
+                '<a href="/guides/levels-of-senior-care-explained/">Assisted '
+                "living, memory care, skilled nursing and rehabilitation &mdash; "
+                "what is the difference?</a> sets out what each setting actually "
+                "provides.</p>",
+                "<p>Within the same Community Care Program, the Department on "
+                "Aging lists two services aimed at those worries for participants: "
+                "&ldquo;Emergency Home Response Service (EHRS) is a 24-hour emergency "
+                "communication link to assistance outside the home for older adults "
+                "with documented health and safety needs and mobility "
+                "limitations.&rdquo; and &ldquo;Adult Day Service is designed "
+                "especially for older adults who want to remain in the community but "
+                "who cannot be home alone during the day due to a physical, social, "
+                "and/or mental impairment.&rdquo; Ask the CCU whether either fits.</p>",
+                "<p>If you are not sure which of those describes your parent, the "
+                '<a href="/">free six-question assessment</a> on this site can help '
+                "you think it through. It asks for no name, no email and no phone "
+                "number, and your answers never leave your device.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "illinois-assisted-living-rate-increase",
+        "bridge": ("Knowing the notice rules tells you whether a new charge was "
+                   "handled properly. It does not tell you whether the new care "
+                   "level matches what your parent needs now."),
+        "reviewed": "2026-12-01",
+        "title": "Assisted Living Raised the Rate After a Reassessment? Illinois Rules",
+        "h1": "Your parent&rsquo;s assisted living raised the rate after a reassessment: what Illinois requires",
+        "desc": ("How Illinois assisted living sets care levels, the 30 days&rsquo; "
+                 "written notice before a fee changes, its one exception, and what "
+                 "to ask."),
+        "intent": "assisted living raised monthly charge after level of care reassessment Illinois notice",
+        "answer": ("<strong>Illinois requires the contract to promise at least 30 "
+                   "days&rsquo; written notice before any fee or charge changes, with "
+                   "one exception: the community does not have to give that notice of "
+                   "an increase to a resident whose service needs change, as "
+                   "documented in the resident&rsquo;s service plan.</strong> Care "
+                   "needs are set by a comprehensive assessment by a physician, "
+                   "physician assistant or advanced practice registered nurse, done "
+                   "before admission, at least once a year, and again when a "
+                   "significant change in your parent&rsquo;s condition is identified. "
+                   "The service plan built from it is agreed between the community, "
+                   "your parent and their representative, and you can ask for a copy "
+                   "of the latest assessment and service plan."),
+        "sources": srcs("ilcs_al_10_cur", "ilcs_al_15_cur", "ilcs_al_90_cur", "iac_al_2030", "iac_al_4000",
+                        "idph_al_div"),
+        "body": [
+            ("Who these rules cover", [
+                "<p>This page is about assisted living and shared housing "
+                "establishments licensed by the Illinois Department of Public Health "
+                "under the Assisted Living and Shared Housing Act, and about the "
+                "contract each resident signs with one. The Act&rsquo;s definition "
+                "leaves out nursing homes licensed under the Nursing Home Care Act and "
+                "Supportive Living facilities, which work under other rules. In a "
+                "Life Plan or continuing care community, the Act covers only the part "
+                "licensed as assisted living under it.</p>"
+            ]),
+            ("How the care level is set", [
+                "<p>Under the Act, a comprehensive assessment of your parent&rsquo;s "
+                "physical, cognitive and psychosocial condition is completed by a "
+                "physician, a physician assistant or an advanced practice registered "
+                "nurse:</p>"
+                '<ul class="res__list">'
+                "<li>before admission;</li>"
+                "<li>at least once a year;</li>"
+                "<li>and again when a significant change in your parent&rsquo;s "
+                "condition is identified, including a diagnosis of Alzheimer&rsquo;s "
+                "disease or a related dementia.</li></ul>",
+                "<p>From the assessment, a written service plan is developed and "
+                "agreed by the community, your parent and their representative, if "
+                "they have one. It is reviewed at least once a year, or more often "
+                "when your parent&rsquo;s condition, preferences or service needs "
+                "change, and it is the basis for the contract. Your parent and their "
+                "representative can ask for a copy of the most recent assessment, "
+                "any supplemental assessment the community made, and the service "
+                "plan.</p>",
+                "<p>IDPH&rsquo;s rule adds two points. A community may use its own "
+                "tools to evaluate residents, but its own evaluation does not replace "
+                "the required assessment. And it is the responsibility of the "
+                "resident or their representative to have the assessments and "
+                "reassessments completed.</p>",
+                "<p>The law does not set the price of a care level. What each level "
+                "or added service costs is in the contract&rsquo;s fee schedules, "
+                "below.</p>"
+            ]),
+            ("What notice the community must give", [
+                "<p>IDPH&rsquo;s rule for these contracts says the contract must "
+                "include the community&rsquo;s responsibility to give at least 30 "
+                "days&rsquo; written notice before the effective date of any change "
+                "in a fee or charge.</p>",
+                "<p>The same rule adds one exception: the community does not have to "
+                "give 30 days&rsquo; written notice of an increase to a resident "
+                "whose service needs change, as documented in the resident&rsquo;s "
+                "service plan. So a higher charge that follows a reassessment can "
+                "start sooner, but only where the change in needs is written into "
+                "the service plan.</p>",
+                "<p>If your parent&rsquo;s service needs have not changed, as "
+                "documented in the service plan, every increase, including a general "
+                "rise in the base rate, needs 30 days&rsquo; written notice. The rule "
+                "does not say whether a general rise or an unrelated new fee that "
+                "arrives at the same time as a documented change in needs is also "
+                "exempt. Ask the community in writing which part of the new charge "
+                "comes from the change in the service plan, and when it gave written "
+                "notice of the rest.</p>"
+            ]),
+            ("What the contract has to show", [
+                "<p>Illinois law lists what every assisted living contract must "
+                "contain. The items that matter for a rate question are:</p>"
+                '<ul class="res__list">'
+                "<li>the base rate and the services it covers;</li>"
+                "<li>any additional services provided for an additional fee, and the "
+                "fee schedules for them;</li>"
+                "<li>how the contract can be modified, amended or ended;</li>"
+                "<li>the community&rsquo;s complaint resolution process, and notice "
+                "that the Illinois Department on Aging&rsquo;s Senior Helpline takes "
+                "complaints;</li>"
+                "<li>the amount and purpose of every fee, charge and deposit, and the "
+                "refund policy for them.</li></ul>",
+                "<p>Your parent or their representative must be given a copy of the "
+                "contract. IDPH&rsquo;s rule also says that any modifications to the "
+                "contract are made in writing and signed by both parties.</p>"
+            ]),
+            ("What to do when a new charge arrives", [
+                '<ol class="res__list">'
+                "<li><strong>Ask for the papers.</strong> Request a copy of the most "
+                "recent assessment and the updated service plan, and the fee schedule "
+                "in your parent&rsquo;s contract.</li>"
+                "<li><strong>Check the reason.</strong> Does the updated service plan "
+                "record a change in your parent&rsquo;s service needs? Ask in writing "
+                "which part of the new charge comes from that change, and when you "
+                "were given 30 days&rsquo; written notice of the rest.</li>"
+                "<li><strong>Check the price.</strong> Is the new charge the amount "
+                "the fee schedule gives for the new level or service?</li>"
+                "<li><strong>Ask about the plan.</strong> The service plan is meant "
+                "to be agreed with your parent and their representative. If you "
+                "disagree with what it says your parent needs, say so in writing and "
+                "ask for it to be reviewed.</li>"
+                "<li><strong>Use the complaint route.</strong> Start with the "
+                "community&rsquo;s own complaint process named in the contract. IDPH&rsquo;s "
+                "rule says the contract must also give notice of the Department on "
+                "Aging&rsquo;s Senior Helpline and the Long-Term Care Ombudsman Program "
+                "for help with complaints. "
+                '<a href="/guides/illinois-care-facility-complaint/">How to file a '
+                "complaint about an Illinois care facility</a> explains the state "
+                "routes if that does not settle it.</li></ol>"
+            ]),
+            ("Before your parent moves in", [
+                "<p>Ask for the fee schedule for every care level, how often "
+                "residents are reassessed, and how much the base rate rose in each of "
+                "the last few years. "
+                '<a href="/guides/assisted-living-quote-checklist-illinois/">Is this '
+                "assisted living quote complete?</a> is a printable list of what to "
+                "ask before signing.</p>",
+                "<p>This page explains Illinois rules in plain words, from the "
+                "sources listed below. It is not legal advice.</p>"
+            ])
+        ]
+    },
 ]
 
 
@@ -11057,7 +11751,11 @@ HEAD = """<!DOCTYPE html>
 <meta property="og:url" content="{canon}" />
 <meta property="og:site_name" content="Evanston Senior Care Guide" />
 <meta property="og:image" content="{site}/og-card.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Evanston Senior Care Guide: what level of care does your parent need? Free, no signup, six questions." />
 <meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:image" content="{site}/og-card.png" />
 <link rel="icon" href="/favicon.ico" sizes="any" />
 <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
 <link rel="apple-touch-icon" sizes="180x180" href="/favicon-180.png" />
@@ -11293,10 +11991,10 @@ RELATED = {
     "levels-of-senior-care-explained": [
         "independent-living-evanston",
         "illinois-memory-care-assisted-living",
-        "illinois-parent-refuses-to-move-guardianship"],
+        "illinois-life-plan-contracts"],
     "illinois-community-care-program": [
         "illinois-money-management-program",
-        "va-veteran-directed-care-program",
+        "illinois-hire-family-member-caregiver",
         "adult-day-care-medicare-illinois-va"],
     "illinois-medicaid-long-term-care": [
         "illinois-medicaid-estate-recovery",
@@ -11317,7 +12015,7 @@ RELATED = {
     "independent-living-evanston": [
         "levels-of-senior-care-explained",
         "assisted-living-cost-illinois",
-        "check-illinois-inspection-records"],
+        "illinois-life-plan-contracts"],
     "va-aid-and-attendance-benefit": [
         "va-veteran-directed-care-program",
         "assisted-living-cost-illinois",
@@ -11329,7 +12027,7 @@ RELATED = {
     "illinois-family-caregiver-support-program": [
         "evanston-respite-care",
         "medicare-guide-model-dementia-care",
-        "illinois-home-caregiver-background-check"],
+        "illinois-hire-family-member-caregiver"],
     "illinois-senior-health-insurance-program": [
         "illinois-fide-snp-explained",
         "medicare-hospice-benefit-explained",
@@ -11410,7 +12108,7 @@ RELATED = {
     "illinois-assisted-living-involuntary-move-out": [
         "assisted-living-quote-checklist-illinois",
         "illinois-care-facility-complaint",
-        "levels-of-senior-care-explained"],
+        "illinois-assisted-living-rate-increase"],
     "illinois-nursing-home-responsible-party": [
         "illinois-nursing-home-resident-rights",
         "illinois-nursing-home-bed-hold-hospitalization",
@@ -11502,11 +12200,23 @@ RELATED = {
     "assisted-living-quote-checklist-illinois": [
         "assisted-living-cost-illinois",
         "illinois-assisted-living-involuntary-move-out",
-        "illinois-supportive-living-program"],
+        "illinois-assisted-living-rate-increase"],
     "pay-for-memory-care-illinois": [
         "illinois-memory-care-assisted-living",
         "illinois-supportive-living-program",
         "illinois-medicaid-long-term-care"],
+    "illinois-life-plan-contracts": [
+        "independent-living-evanston",
+        "levels-of-senior-care-explained",
+        "check-illinois-inspection-records"],
+    "illinois-hire-family-member-caregiver": [
+        "illinois-community-care-program",
+        "illinois-home-caregiver-background-check",
+        "home-care-or-assisted-living-illinois"],
+    "illinois-assisted-living-rate-increase": [
+        "assisted-living-quote-checklist-illinois",
+        "assisted-living-cost-illinois",
+        "illinois-care-facility-complaint"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -11635,11 +12345,28 @@ SHARE_GUIDES = (
     "medicare-home-health-care",
 )
 
+def share_card(g, head):
+    """SHARE CARDS (ACQ-392, 1 Dec 2026): a pasted guide link showed the
+    home page's card, which asks "What level of care does your parent
+    need?", whatever the guide was about. When share-cards/<slug>.jpg exists
+    (drawn by tools/make_share_cards.mjs, never by this build), the guide's
+    og:image and twitter:image point to it and its alt text names the guide.
+    Without a card the head is returned unchanged."""
+    if not os.path.isfile(os.path.join("share-cards", g["slug"] + ".jpg")):
+        return head
+    card = "%s/share-cards/%s.jpg" % (SITE, g["slug"])
+    head = head.replace('content="%s/og-card.png"' % SITE, 'content="%s"' % card)
+    alt = "Evanston Senior Care Guide: %s" % strip_tags(g["h1"])
+    return re.sub(r'(<meta property="og:image:alt" content=")[^"]*(")',
+                  lambda m: m.group(1) + alt.replace('"', "&quot;") + m.group(2),
+                  head)
+
+
 def build_guide(g):
     canon = "%s/guides/%s/" % (SITE, g["slug"])
-    parts = [HEAD.format(title=g["title"], desc=strip_tags(g["desc"]),
+    parts = [share_card(g, HEAD.format(title=g["title"], desc=strip_tags(g["desc"]),
                          canon=canon, site=SITE, jsonld=article_jsonld(g, canon),
-                         wrapcls="narrow")]
+                         wrapcls="narrow"))]
     # SITE NAME ON THE FIRST SCREEN (ESCG worker, 1 Dec 2026, strategy note
     # L13): under 480px the nav hides the wordmark (styles.css), so a phone
     # reader arriving on a guide from a post or a search saw no name for the
@@ -12127,6 +12854,23 @@ CARDS = {
         "How do families pay for memory care in Illinois?",
         "What Medicare does not pay, Supportive Living dementia care settings, "
         "nursing home Medicaid, VA Aid and Attendance and insurance."),
+    "illinois-life-plan-contracts": (
+        "Costs",
+        "Life Plan contracts and entrance fees in Illinois",
+        "Whether an entrance fee comes back, the 14-day right to cancel, the "
+        "refund notice Illinois has required since 2025, and what to ask "
+        "before you pay."),
+    "illinois-hire-family-member-caregiver": (
+        "Staying at home",
+        "Can a family member get paid to give care in Illinois?",
+        "How the Community Care Program lets an in-home service provider hire "
+        "a relative, including a spouse, as a paid Home Care Aide."),
+    "illinois-assisted-living-rate-increase": (
+        "Costs",
+        "Assisted living raised the rate after a reassessment?",
+        "How Illinois care levels are set, the 30 days&rsquo; written notice "
+        "before a fee changes, the exception for changed care needs, and what "
+        "to ask."),
 }
 
 
@@ -12477,12 +13221,34 @@ def sync_assets():
     return copied
 
 
+def sync_share_cards():
+    """Copy share-cards/*.jpg to _dist/share-cards/ byte for byte (see
+    share_card). Cards whose guide no longer exists are not copied."""
+    import shutil
+    copied = []
+    if not os.path.isdir("share-cards"):
+        return copied
+    slugs = set(g["slug"] for g in GUIDES)
+    for name in sorted(os.listdir("share-cards")):
+        if not name.endswith(".jpg") or name[:-4] not in slugs:
+            continue
+        src = os.path.join("share-cards", name)
+        dest = os.path.join("_dist", "share-cards", name)
+        if not os.path.isfile(dest) or io.open(src, "rb").read() != io.open(dest, "rb").read():
+            os.makedirs(os.path.dirname(dest), exist_ok=True)
+            shutil.copyfile(src, dest)
+            copied.append(name)
+    return copied
+
+
 def main():
     check_categories()
     check_related()
     os.makedirs(OUT, exist_ok=True)
     for name in sync_assets():
         print("  synced to _dist: %s" % name)
+    for name in sync_share_cards():
+        print("  share card synced to _dist: %s" % name)
     for b in write_beacons():
         print("  beacon file created: %s" % b)
     if write_indexnow_key():
