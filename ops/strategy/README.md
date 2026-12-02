@@ -119,3 +119,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F42 Information scent (2 Dec 2026): end-of-guide links carry context; '/' lands on the assessment intro; nothing to apply (drop).
 - F41 Township senior services (2 Dec 2026): no listing route found (drop).
 - L23 EAST (2 Dec 2026): checklist already one tap; assessment pre-step is an effort/personalisation trade-off; watch until 30 visitors reach it.
+- F43 AARP caregiving guides (2 Dec 2026): print-by-mail and phone routes need personal data or Joseph; no listing route (drop).
