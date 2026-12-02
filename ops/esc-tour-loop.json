@@ -11952,9 +11952,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeWykTqPsLkD6sXCTZ",
-   "utc": "2026-12-02T00:49Z",
+   "utc": "2026-12-02T00:51Z",
    "since_utc": "2026-12-02T00:42Z",
-   "productive_min": 7,
+   "productive_min": 9,
    "deliverables": [
     "pr:#140; #133 49e18e2; #138 0fb9225"
    ]
@@ -17348,6 +17348,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-02T00:51Z",
+     "run": "cse_014eaiSeWykTqPsLkD6sXCTZ",
+     "key": "frontier-f34",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "Read 2 Dec 2026: a Compass agent's \"A Real Estate Guide for Seniors and Their Families\" PDF (Glenview area, uploaded Apr 2023; read in full), a Coldwell Banker Evanston agent profile (SRES listed, no content), an @properties agent's \"Thinking About Downsizing? A Guide for Homeowners 50+\" (IL/NW Indiana). Unreadable: a…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-02T00:06Z",
      "run": "cse_014eaiSdQR5jcAJQ6aNEMQU2",
      "key": "frontier-l18",
@@ -18921,16 +18932,6 @@
      "candidates": 1,
      "added": 1,
      "result": "Main 4dc2468 (2026-11-25): illinois-community-care-program has the asset limit, age bands and a 2027 waiver amendment with no packet in ops/reviews/live. Added as audit:illinois-community-care-program (ACQ-077) and worked in this session."
-    },
-    {
-     "utc": "2026-11-25T01:16Z",
-     "run": "cse_014eaiSaeYoez1bK3E9MFwz4",
-     "key": "search-production-crawl-indexability",
-     "avenue": "search",
-     "lane": "technical",
-     "candidates": 1,
-     "added": 0,
-     "result": "Crawled production 2026-11-25: sitemap 36 URLs all 200 with self canonicals, no noindex, title and description present; 40 internal links all 200; 33 guides all on /guides/ index; robots allows all; http and www 301 to https apex; unknown path 404. Only finding: privacy.html has no meta description (not reached by fam…"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -20404,9 +20405,14 @@
      "evidence": "L18 (2 Dec 2026): local trades that serve a parent's home were read; L12 read senior move managers; no note has read real-estate agents, who meet families at the moment a house sale funds a move.",
      "output": "The note in ops/strategy/; a prepared handoff in ops/proposals/ only when a page shows a route for outside resources, otherwise watch or drop with why.",
      "why": "Owner, 1 Dec 2026: 'look at any other company's and find out how they do it'. LEARN.md step 5: six L questions open, one in three from a field not touched.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-02T00:06Z",
-     "added_by": "cse_014eaiSdQR5jcAJQ6aNEMQU2"
+     "added_by": "cse_014eaiSdQR5jcAJQ6aNEMQU2",
+     "verdict": "watch",
+     "explored_utc": "2026-12-02T00:51Z",
+     "run": "cse_014eaiSeWykTqPsLkD6sXCTZ",
+     "added": 0,
+     "result": "Read 2 Dec 2026: a Compass agent's \"A Real Estate Guide for Seniors and Their Families\" PDF (Glenview area, uploaded Apr 2023; read in full), a Coldwell Banker Evanston agent profile (SRES listed, no content), an @properties agent's \"Thinking About Downsizing? A Guide for Homeowners 50+\" (IL/NW Indiana). Unreadable: a second @properties downsizing page and an Evanston team blog post (404), the Compass agent's site (unreachable), Sencarta Evanston (503). Finding: agents name the family's triggers (illness, memory loss, loss of a partner) but describe care only in national terms; the one resour…"
     },
     {
      "id": "F35",
