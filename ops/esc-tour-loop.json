@@ -11227,10 +11227,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-02T03:43Z",
+  "utc": "2026-12-02T05:15Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-404 done, ACQ-405 done (reopened), ACQ-406 done (verified)",
-  "why": "Worked: monitor (0 tour requests), frontier F36 watch +1, PR #141 look-back legal-help line reader-verified; stopped: usage-reserve; resume: 04:28Z discovery room, 05:00Z package cut"
+  "picked": "ACQ-407 done (package #143); ACQ-393 note (ilga.gov unreachable)",
+  "why": "Worked: package #143 cut (5 PRs), contrast fix PR #142, 14 frontier answers (2 act); stopped: no-worthwhile-work; resume: 06:00Z ACQ-400, project step, ACQ-393"
  },
  "last_verified_action": "ACQ-407 done 2026-12-02T05:00Z: Package #143 opened (branch claude/package-20261202, head 3a60e07, from main 4983546): holds #133, #138, #140, #141, #142. #141 conflicted with #133 in build-g…",
  "last_stop": {
@@ -12081,18 +12081,96 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScFBSNN9PzNQxe9rrt",
-   "utc": "2026-12-02T05:15Z",
-   "since_utc": "2026-12-02T04:42Z",
-   "productive_min": 25,
-   "deliverables": [
-    "publish_pr:#143"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-02T03:28Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScFBSNN9PzNQxe9rrt",
+    "start_utc": "2026-12-02T04:42Z",
+    "end_utc": "2026-12-02T05:15Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: package #143 cut (5 PRs), contrast fix PR #142, 14 frontier answers (2 act); stopped: no-worthwhile-work; resume: 06:00Z ACQ-400, project step, ACQ-393",
+    "done": 1,
+    "changed": 22,
+    "tasks": "ACQ-407 done (package #143); ACQ-393 note (ilga.gov unreachable)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-02T06:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.7,
+    "budget_used_hours_7d": 15.8,
+    "productive_min": 25,
+    "deliverables": [
+     "publish_pr:#143"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Package cut 05:00Z (#143: #133, #138, #140, #141, #142; #127 OUT). Frontier F39 inbox (clean, drop), F37 W3C older users (act: PR #142), F38 pharmacies (drop), L22 Levy/Aging Well (act: presenter and Expo vendor forms handoff, map L22a), F40 VitalTalk (drop), F42 information scent (drop), F41 townships (drop), L23 EAST (watch: 30-visitor rule), F43 AARP (drop), F44 first response (drop), F46 rater guidelines (drop; L17a stands), L20 faith ministries (drop), F45 hospice pages (drop), F47 adult day (drop). Sweeps publish-ready +0 (every reviewed page on main), asset-gaps +0 (25 Nov read fully covered), search-presence +0. Search avenue uai-preadmission-snippet +0 (out-of-state query). ACQ-400…",
+    "resume_when": "06:00Z: ACQ-400, project step, ACQ-393 come due; or Joseph merges #143",
+    "sweep_due_left": [],
+    "sessions_24h": 30,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 15,
+     "avenue_classes": [
+      "frontier",
+      "search"
+     ],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-02T05:15Z",
+      "run": "cse_014eaiScFBSNN9PzNQxe9rrt",
+      "explorations": 15,
+      "avenue_classes": [
+       "frontier",
+       "search"
+      ],
+      "tasks_added": 0,
+      "skipped": "real lack of applicable unexplored avenues: this session's 14 frontier answers covered the channels avenue (L22, F38, F41, F43, L20, F47: six local routes read, one act) and quality (F37), the search…",
+      "rest_hours": 12
+     }
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f47",
+      "frontier-f45",
+      "frontier-l20",
+      "frontier-f46",
+      "frontier-f44",
+      "frontier-f43",
+      "frontier-l23",
+      "frontier-f41",
+      "frontier-f42",
+      "frontier-f40",
+      "frontier-l22",
+      "frontier-f38",
+      "frontier-f37",
+      "frontier-f39"
+     ],
+     "open_left": 6
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "frontier questions: 6"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSe6jVTmMVFrb8oJbMf",
     "start_utc": "2026-12-02T03:27Z",
@@ -16660,98 +16738,35 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScZMLLVQZNL95EFCjS",
-    "start_utc": "2026-11-28T21:57Z",
-    "end_utc": "2026-11-28T22:20Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: 4 released tasks plus 4 reader checks and a publish batch; review PRs #98, #99 (verified), #100 (verified), batch #101; stopped: no-worthwhile-work; resume: package cut 29 Nov 05:00Z",
-    "done": 9,
-    "changed": 14,
-    "tasks": "ACQ-017 done, ACQ-102 done, ACQ-164 done, ACQ-228 done (reopened #99), ACQ-229 done (verified), ACQ-230 done (reopened #100), ACQ-231 done (verified), ACQ-221 done, ACQ-232 done",
-    "next": "no",
-    "wake_minutes": 400,
-    "next_due_utc": "2026-11-29T05:00Z",
-    "plan_due": false,
-    "saturated": [
-     "demand",
-     "search"
-    ],
-    "budget_used_hours_24h": 2.6,
-    "budget_used_hours_7d": 10.0,
-    "productive_min": 13,
-    "deliverables": [
-     "verification:main 86b8b6a",
-     "pr:#98",
-     "pr:#99",
-     "verification:ops/reviews/live/medicare-home-health-care.md",
-     "verification:ops/reviews/live/medicare-home-health-care.md",
-     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
-     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
-     "pr:#100",
-     "publish_pr:#101"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Ready tasks: all four released by the supervisor worked. Plan: technical crawl of 49 live URLs and 56 internal links all 200, sitemap matches main (+0, cooling to 1 Dec); publish +1 (GUIDE dementia guide, batch #101) then +0. Search and demand lanes saturated (waiting on the package: #97, #98, #100). Sweeps: none due; search-presence, search-console, page-ladder, competitor-gaps, demand-questions, draft-review wait on owner limits. Backlog fallback resting until 29 Nov 06:49Z after the 18:49Z session found avenues exhausted; frontier list empty (20 explored); no project step or discovery lens due; package already cut today, outside the window; monitor last 17:43Z (next 05:43Z). Step 8: no p…",
-    "resume_when": "Daily package cut 29 Nov 05:00Z (then #98-#101 enter the package), monitor 29 Nov 05:43Z, or a merge that frees the search lane",
-    "sweep_due_left": [],
-    "sessions_24h": 19,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-02T03:43Z",
-   "eligible_now": 0,
+   "written_utc": "2026-12-02T05:15Z",
+   "eligible_now": 1,
    "next_due": [
-    {
-     "utc": "2026-12-02T04:28Z",
-     "what": "usage reserve has room for discovery again"
-    },
-    {
-     "utc": "2026-12-02T05:00Z",
-     "what": "daily package cut"
-    },
-    {
-     "utc": "2026-12-02T05:03Z",
-     "what": "sweep angle asset-gaps"
-    },
-    {
-     "utc": "2026-12-02T05:03Z",
-     "what": "sweep angle publish-ready"
-    },
-    {
-     "utc": "2026-12-02T05:24Z",
-     "what": "sweep angle search-presence"
-    },
     {
      "utc": "2026-12-02T06:00Z",
      "what": "ACQ-393"
+    },
+    {
+     "utc": "2026-12-02T06:00Z",
+     "what": "ACQ-400"
+    },
+    {
+     "utc": "2026-12-02T06:00Z",
+     "what": "project step"
+    },
+    {
+     "utc": "2026-12-02T06:02Z",
+     "what": "sweep angle search-console"
+    },
+    {
+     "utc": "2026-12-02T06:05Z",
+     "what": "planner cooldown ends"
+    },
+    {
+     "utc": "2026-12-02T06:15Z",
+     "what": "sweep angle site-health"
     }
    ]
   },
@@ -16785,7 +16800,7 @@
    "owner_actions": [],
    "note": "2026-12-02T05:01Z morning cut of 2 Dec by the ESCG worker (cse_014eaiScFBSNN9PzNQxe9rrt, ACQ-407): new package #143 from main 4983546 merging #133, #138, #140 (clean), #141 (build-guides.py SRC union: #133's URL line and #141's added idoa_legal entry both kept), #142 (clean) -> 3a60e07; build clean (67 URLs), every suite passes (check-mobile-nav not run: browser); quotecheck 20/20 on the look-back guide; #127 OUT. | 2026-12-02T00:02Z evening cut of 1 Dec by the ESCG worker (cse_014eaiSdKB5Hd5Xjvw8HaKRZ, ACQ-401 from the supervisor): #129 branch at 414aa32 + #135, #130, #131 (build-guides.py SOURCES-LIST UNION, added/removed lines identical to each PR), #132, #134, #136, #139 (clean), #137 (union) -> 79c2970; #133 and #138 OUT (source-line collisions); build clean (67 URLs), every suite passes (check-mobile-nav not run: browser), quotecheck 94/94 FOUND on 7 pages. | 2026-12-01T10:22Z third cut of 1 Dec by the ESCG worker (cse_014eaiSeHp11XgMNnJ9in5uP, after ACQ-243/367/368): new package #129 from main a376f81 merging #128 (Life Plan contracts guide, e061818, Corrections verified); build clean, every suite passes (check-mobile-nav not run: browser), quotecheck 4/4; #127 left OUT as decision A. | 2026-12-01T10:06Z second cut of 1 Dec by the ESCG worker (cse_014eaiSeHp11XgMNnJ9in5uP, after ACQ-366): package #123 merged at 09:50Z, so the package is #127 alone (check-citations.sh supplies the verified ilga.gov intermediate); every suite passes (check-mobile-nav not run: browser); #127 title and body rewritten in place. Previous package: #123 (merged 2026-12-01T09:50Z, a376f816). | 2026-12-01T06:28Z fourth cut by the ESCG worker (cse_014eaiSbL37PCNmHXHrQzW92, after ACQ-364): batch #120 at 9336734 (pay-for-memory-care-illinois ported; Corrections verified) merged into #123; built-file conflict in _dist/guides/index.html resolved by rebuilding -> 4887497; rebuild clean (64 URLs), every suite passes (check-mobile-nav not run: websockets), quotecheck 16/16; #120 and #123 titles and bodies rewritten in place. | 2026-12-01T06:10Z third cut by the ESCG worker (cse_014eaiSd6ZHoFSF4wtVLQd2v, after ACQ-358/360): #126 at 5fea763 (A2 added and verified) merged into #123 -> c2091ea; rebuild clean, every suite passes, quotecheck 16/16; #123 body rewritten in place. | 2026-12-01T06:05Z second cut by the ESCG worker (cse_014eaiSd6ZHoFSF4wtVLQd2v, after ACQ-325/331/332): #124 (14b585b, accuracy, verified), #125 (22e73ba), #126 (244f5e6, verified) merged into #123 without conflict -> 6254cfc; rebuild clean (63 URLs), every suite passes (check-mobile-nav not run: websockets), quotecheck 13/13 and 13/13; #123 title and body rewritten in place. | 2026-12-01T05:03Z first cut by the ESCG worker (cse_014eaiSd6ZHoFSF4wtVLQd2v, ACQ-352 with ACQ-322): new package #123 from main 12499a5 merging #120 (4e7e675), #106 (7ec720e), #109 (38d3228), #112 (0f72972), #121 (b49d407), #122 (8c020a0); built-file conflicts only (_dist/guides/index.html on #106 and #109) resolved by rebuilding; one rebuild commit so byline and assessment name reach the new guides -> 6367391; rebuild clean (63 URLs), every suite passes (check-mobile-nav not run: websockets), quotecheck 48/48 FOUND on the five new guides. | 2026-11-30T10:16Z second cut by the ESCG worker (cse_014eaiSao23oSz82u9bb61X7, ACQ-322) after #114 merged at 09:48Z: new package #119 from main 4752c12 with #105 at 851e5f3 (main merged into #105: SOURCES-LIST UNION in SRC and GUIDES; RELATED of illinois-nursing-home-resident-rights per the supervisor's keep-both decision: bed-hold kept, nursing-homes-evanston replaces illinois-care-facility-complaint, which the page text already links) -> bbbc729; rebuild clean (58 URLs), all suites pass (check-mobile-nav not run: websockets), quotecheck 1/1. | 2026-11-30T09:19Z sixth cut by the ESCG worker (cse_014eaiSe5wNUBxHLWf7WibG9, after ACQ-320): #118 at 9486de1 ("
   },
-  "next_discovery": "About 04:28Z the usage reserve has room for discovery again (frontier F37, F38 open); 05:00Z daily package cut (#141 reader-verified joins #133, #138, #140); ACQ-402 at 16:00Z. Waiting on Joseph: alz.org citation host (ACQ-396).",
+  "next_discovery": "06:00Z: ACQ-400 (open the what-matters PR in the 2 Dec live-page slot), a project step, and ACQ-393 (check that ilga.gov is readable first; it was unreachable at 05:20Z); six new L questions (F48-F53) open; ACQ-377 at 15:45Z, ACQ-402 at 16:00Z. Waiting on Joseph: merge of package #143.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -17459,8 +17474,8 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 12,
    "exhausted_max_hours": 96,
-   "exhausted_until_utc": "",
-   "empty_streak": 0,
+   "exhausted_until_utc": "2026-12-02T17:15Z",
+   "empty_streak": 1,
    "log": [
     {
      "utc": "2026-12-02T05:14Z",
@@ -19067,15 +19082,16 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after an empty conclusion discovery rests 12 hours, doubling to 96.",
    "last_conclusion": {
-    "utc": "2026-12-01T17:43Z",
-    "run": "cse_014eaiSfCPqTWuMQu7bVC3ZD",
-    "explorations": 1,
+    "utc": "2026-12-02T05:15Z",
+    "run": "cse_014eaiScFBSNN9PzNQxe9rrt",
+    "explorations": 15,
     "avenue_classes": [
-     "quality"
+     "frontier",
+     "search"
     ],
-    "tasks_added": 1,
-    "skipped": "quality avenue done this session (I09); needs, search, channels and frontier avenues were explored 22 times between 16:36Z and 17:32Z today by the previous session (fallback.recent), and the 10 fresh…",
-    "rest_hours": 0
+    "tasks_added": 0,
+    "skipped": "real lack of applicable unexplored avenues: this session's 14 frontier answers covered the channels avenue (L22, F38, F41, F43, L20, F47: six local routes read, one act) and quality (F37), the search…",
+    "rest_hours": 12
    }
   },
   "package": {
