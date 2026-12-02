@@ -325,9 +325,10 @@
    "executor": "worker (research and preparation only)",
    "done_when": "A new pull request is open with the repository-based check and its test run, #127 is closed as superseded, and decision A in owner_review_needed is rewritten.",
    "lane": "technical",
-   "status": "ready",
+   "status": "waiting_on_data",
    "found_utc": "2026-12-01T23:51Z",
-   "not_before_utc": "2026-12-02T16:00Z"
+   "not_before_utc": "2026-12-02T16:00Z",
+   "note": "Supervisor set not_before 16:00Z on 1 Dec (commit 2db227e: queued for 2 Dec). Held as waiting_on_data until then so the helper stops counting it as ready work; sessions at 00:03Z and 00:05Z were started only for it. Also: closing #127 is not among the worker's authorized GitHub actions (only opening review PRs), so that part goes to the supervising session."
   }
  ],
  "completed": [
@@ -11928,7 +11929,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdQR5jcAJQ6aNEMQU2",
-   "utc": "2026-12-02T00:04Z",
+   "utc": "2026-12-02T00:05Z",
    "since_utc": "2026-12-02T00:04Z"
   },
   "monitor": {
