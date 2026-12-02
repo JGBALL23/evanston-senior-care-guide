@@ -330,21 +330,6 @@
    "not_before": "28 days after the guide went live (1 Dec 2026)",
    "score": 8.0,
    "found_utc": "2026-12-02T05:35Z"
-  },
-  {
-   "id": "ACQ-415",
-   "task": "Verify the corrections to assisted-living-money-runs-out-illinois (drafts 6babc78)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:assisted-living-money-runs-out-illinois:6babc78",
-   "priority": 1,
-   "evidence": "drafts 6babc78 applying C1-C4 and R1-R4",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-02T06:06Z"
   }
  ],
  "completed": [
@@ -11419,6 +11404,27 @@
    },
    "done_utc": "2026-12-02T06:06Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-415",
+   "task": "Verify the corrections to assisted-living-money-runs-out-illinois (drafts 6babc78)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:assisted-living-money-runs-out-illinois:6babc78",
+   "priority": 1,
+   "evidence": "drafts 6babc78 applying C1-C4 and R1-R4",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-02T06:06Z",
+   "result": "Independent reader (second agent, fresh context) checked every sentence drafts 6babc78 changed: C1-C4 closed, R1-R4 correctly scoped, 21/21 quotations FOUND, 8 sources readable, links resolve on main. Corrections verified. One further recommended addition R5 (HFS complaint overview: DHS form 377 for denied or terminated Medicaid coverage) noted in the packet, not a defect.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/assisted-living-money-runs-out-illinois.md"
+   },
+   "done_utc": "2026-12-02T06:09Z"
   }
  ],
  "blocked": [],
@@ -11429,7 +11435,7 @@
   "picked": "ACQ-408 done, ACQ-409 done, ACQ-410 done, ACQ-411 waiting_on_data",
   "why": "Worked: 8 frontier answers (F48-F55: 2 act, 3 watch, 3 drop), review PR #144 (move-out appeal deadline on first screen, reader-verified twice) added to package #143 by a second cut, ACQ-411 queued for 29 Dec; stopped: time; resume: next session takes F56-F61"
  },
- "last_verified_action": "ACQ-414 done 2026-12-02T06:06Z: Applied C1-C4 (heading 'most'; IDPH process limited to assisted living and shared housing with SLP exemption in answer and body; right to stay tied to an appea…",
+ "last_verified_action": "ACQ-415 done 2026-12-02T06:09Z: Independent reader (second agent, fresh context) checked every sentence drafts 6babc78 changed: C1-C4 closed, R1-R4 correctly scoped, 21/21 quotations FOUND, 8…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -12279,7 +12285,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
-   "utc": "2026-12-02T06:07Z",
+   "utc": "2026-12-02T06:09Z",
    "since_utc": "2026-12-02T05:41Z",
    "productive_min": 14,
    "deliverables": [
@@ -12287,11 +12293,12 @@
     "guide:drafts 7e81a53",
     "project:PJ02 execute",
     "review_packet:ops/reviews/assisted-living-money-runs-out-illinois.md",
-    "correction:drafts 6babc78"
+    "correction:drafts 6babc78",
+    "verification:ops/reviews/assisted-living-money-runs-out-illinois.md"
    ],
    "current": {
-    "what": "ACQ-415",
-    "since_utc": "2026-12-02T06:06Z"
+    "what": "explore:frontier:F62",
+    "since_utc": "2026-12-02T06:07Z"
    }
   },
   "monitor": {
