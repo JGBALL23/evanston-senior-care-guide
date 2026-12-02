@@ -6,7 +6,7 @@ Read: "Question headings are useful if you know what questions your audience wil
 
 ## Applied to the /guides/ index on main (63 cards)
 
-- Card headings (the h2 a family scans) are already questions for about three in four guides ("Does Medicare pay for assisted living or nursing home care?", "Can an assisted living make your parent move out?"). The rest are specific statement headings ("Respite care in Evanston", "Memory care in Illinois assisted living"), which digital.gov calls the next best choice. Rewriting them would change the live guides' titles, which the search lane changes only on Search Console evidence.
+- Card headings (the h2 a family scans) are already questions for 41 of 63 guides ("Does Medicare pay for assisted living or nursing home care?", "Can an assisted living make your parent move out?"). The rest are specific statement headings ("Respite care in Evanston", "Memory care in Illinois assisted living"), which digital.gov calls the next best choice. Rewriting them would change the live guides' titles, which the search lane changes only on Search Console evidence.
 - The filter chips are short topic labels (Costs, Medicare, Paying with Medicaid, ...). They are filters, not headings to read. One is vague in digital.gov's sense: "Getting oriented". It is a CATEGORIES value in build-guides.py, and every page waiting in publish batches and on drafts names its category. Renaming it on main would make the next port of a page with that category fail the build ("uses the category ..., which is not in CATEGORIES").
 
 ## Verdict: watch, nothing applied now
