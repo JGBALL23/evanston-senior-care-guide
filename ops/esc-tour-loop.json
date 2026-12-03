@@ -14798,9 +14798,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T19:40Z",
+   "utc": "2026-12-03T19:41Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 94,
+   "productive_min": 95,
    "deliverables": [
     "publish_pr:PR #169",
     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
@@ -20739,6 +20739,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T19:41Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f453",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: read namiccns.org home, Communities We Serve (Skokie HQ; serves Evanston and 18 other towns; partnering via a named program director, not recorded) and Housing Resources (curl). Its 'Senior Counseling & Support Services' local list returned an empty page to curl and a bot-verification page to the browser; …",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-03T19:40Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f452",
@@ -22370,17 +22381,6 @@
      "candidates": 0,
      "added": 0,
      "result": "3 Dec 2026: read IDoA Family Caregiver Support Program and Caregiver Resource Centers pages and the live evanston-respite-care guide: the guide states the program's aim, eligibility, the Evanston resource center and the evenings/weekends line in the Department's words; no emergency respite fund or voucher is described…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T10:18Z",
-     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
-     "key": "frontier-f301",
-     "avenue": "frontier",
-     "lane": "partnerships",
-     "candidates": 1,
-     "added": 0,
-     "result": "3 Dec 2026: searched for Northwestern Alumni Association caregiving or aging-parent programming and Evanston alumni clubs: none; results were NU HR employee caregiving pages (already contacted via HR Well-being, re-sent 3 Dec). Alumni are worldwide; no route. Drop. Note ops/strategy/F301-northwestern-alumni.md.",
      "verdict": "drop"
     }
    ],
@@ -30973,9 +30973,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'NAMI' (upper case), 'mental health america' and 'family-to-family' appear in no question and no note in ops/strategy (contents checked).",
      "output": "An organization added to the referral map with its route, one email text for the operator if a route is published, a task, or 'not applied' with the reason.",
      "why": "REACH: families of older adults with mental illness face the care and housing decision with fewer guides, and NAMI affiliates meet them every week in family groups.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T19:36Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T19:41Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 0,
+     "result": "3 Dec 2026: read namiccns.org home, Communities We Serve (Skokie HQ; serves Evanston and 18 other towns; partnering via a named program director, not recorded) and Housing Resources (curl). Its 'Senior Counseling & Support Services' local list returned an empty page to curl and a bot-verification page to the browser; not retried another way, not read. Nothing applied. Reopen when that page can be read (then: does it list outside guides; is there a general route). Note ops/strategy/F453-nami-ccns.md."
     },
     {
      "id": "F454",
@@ -31035,6 +31040,18 @@
      "why": "A family stuck comparing never books a visit; helping them limit the field honestly is the step before a tour request.",
      "status": "open",
      "added_utc": "2026-12-03T19:40Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F459",
+     "priority": 3,
+     "lever": "company: City of Evanston social media …",
+     "question": "LEARN. COMPANY (the City of Evanston's own published social media policy or comment rules, and the public pages of its senior services or Levy Senior Center social accounts as far as they are readable without an account): does the City share or allow community members to post third-party resources in comments, what does its policy forbid (commercial content, links), and is there any published route for suggesting a free community resource for its senior-services posts? Read only; nothing is posted or sent.",
+     "evidence": "Keyword search 3 Dec 2026: 'social media policy', 'instagram' and the City's or Levy Center's social accounts appear in no question and no note in ops/strategy (contents checked); the City's newsletters (ward and Levy e-News) were read, its social accounts were not.",
+     "output": "A dated rule line in ops/strategy/inspect-log.md (what is allowed and by whom), or 'not applied' with the reason.",
+     "why": "REACH: the City's senior-services posts reach older residents and their families; whether a resource can travel there depends entirely on its published rules.",
+     "status": "open",
+     "added_utc": "2026-12-03T19:41Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
     }
    ],
