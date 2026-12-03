@@ -1104,6 +1104,25 @@
    "status": "ready",
    "priority": 2,
    "found_utc": "2026-12-03T19:54Z"
+  },
+  {
+   "id": "ACQ-522",
+   "task": "Assessment back-button fix (review PR against main, app.js only, under the home page's 28-day and 30-visitor rules; can share a PR with ACQ-515 if both are due): make the browser/phone Back button step back one question inside the six-question assessment instead of leaving the site, e.g. history.pushState with the step number on each answer and a popstate handler that re-renders the previous step with earlier answers kept; no answers stored beyond the page's memory (privacy text unchanged), no change to questions, result, tour form, consent or privacy text. Test on a phone viewport: start, answer two questions, press Back: question 1 shows with its answer kept.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "plan",
+   "key": "frontier-F472-assessment-back-button",
+   "evidence": "Frontier F472, 3 Dec 2026: W3C 'Making Content Usable for People with Cognitive and Learning Disabilities' (w3.org/TR/coga-usable, curl), pattern 4.5.2 'Let Users Go Back': 'The standard back button is the best way to do this as it is familiar to the user. Many users will try the back button first. The user should never lose their work if they press back.' Live test (Playwright, iPhone 13, ref=walk-1203f): arriving at /?ref=walk-1203f#assessment from another page, choosing 'I'm helping a parent', answering question 1 (Question 2 of 6 shown), then pressing Back left the site entirely (URL returned to the previous site); live app.js has no pushState/popstate handling (grep 3 Dec 2026). The in-page '← Previous question' button exists but the phone's Back does not use it.",
+   "expected_tour_acquisition_value": "fewer families lose their answers and abandon the assessment, the last step before the result and the optional tour request",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "a review PR makes Back step through the assessment with answers kept, tested on a phone viewport, build and suites pass, before-numbers of started vs result shown recorded",
+   "score": 3.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-03T19:58Z"
   }
  ],
  "completed": [
@@ -14855,9 +14874,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T19:57Z",
+   "utc": "2026-12-03T19:58Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 113,
+   "productive_min": 114,
    "deliverables": [
     "publish_pr:PR #169",
     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
@@ -20796,6 +20815,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T19:58Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f472",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 1,
+     "result": "3 Dec 2026: read W3C COGA (w3.org/TR/coga-usable): 4.2.4 Make Each Step Clear (met, apart from ACQ-515) and 4.5.2 Let Users Go Back ('never lose their work if they press back'). Live test (Playwright iPhone 13, ref=walk-1203f): after answering question 1, the phone's Back left the site and the answers were lost; app.j…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T19:57Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f471",
@@ -22429,17 +22459,6 @@
      "added": 0,
      "result": "3 Dec 2026: read Medicare.gov 'Insulin' ($35 a month per product, no deductible; Part B pumps vs Part D). Universal, widely published, and not part of the care-setting decision our pages answer; would muddle the Extra Help guide. Drop. Note ops/strategy/F320-insulin.md.",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T10:35Z",
-     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
-     "key": "frontier-f319",
-     "avenue": "frontier",
-     "lane": "search",
-     "candidates": 1,
-     "added": 1,
-     "result": "3 Dec 2026: read Medicare.gov 'Oxygen equipment & accessories' (Part B, 20% after deductible, 36-month rental incl. refills, supplier must fit mobility needs). The equipment guide never mentions oxygen. Queued ACQ-500 from 15 Dec (with F311's line if sourced by then). Note ops/strategy/F319-oxygen.md.",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -31354,9 +31373,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'coga', 'cognitive and learning' and 'making content usable' appear in no question and no note in ops/strategy (contents checked); F37 read W3C's older-users material, not COGA.",
      "output": "A task for one fix, or 'not applied' with the reason.",
      "why": "A parent or tired adult child who can follow the assessment to its result reaches the step before a tour request.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T19:52Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T19:58Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 1,
+     "result": "3 Dec 2026: read W3C COGA (w3.org/TR/coga-usable): 4.2.4 Make Each Step Clear (met, apart from ACQ-515) and 4.5.2 Let Users Go Back ('never lose their work if they press back'). Live test (Playwright iPhone 13, ref=walk-1203f): after answering question 1, the phone's Back left the site and the answers were lost; app.js has no pushState/popstate. Added ACQ-522: Back steps through the assessment with answers kept, app.js only, under home-page rules. Note ops/strategy/F472-w3c-coga.md."
     },
     {
      "id": "F473",
@@ -31416,6 +31440,18 @@
      "why": "REACH: service-club members on the North Shore are often adult children of aging parents and connectors in their towns; a talk is an honest, one-to-many way to be passed on.",
      "status": "open",
      "added_utc": "2026-12-03T19:57Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F478",
+     "priority": 3,
+     "lever": "teacher: GOV.UK Design System, question…",
+     "question": "LEARN. TEACHER (the GOV.UK Design System's own pattern pages: 'Question pages', 'Check answers' and 'Confirmation pages', in their words, and the Service Manual's 'Structuring forms' / one thing per page guidance). The six-question assessment is a short question flow that ends in a result. Compared with these patterns (one question per page, a back link, a clear page heading that is the question, a summary to check answers, a confirmation that says what happens next), which pattern does our assessment or its result screen miss that is not already tracked (ACQ-515 progress, ACQ-522 back button), and is a fix allowed now or a task? The tour form, consent and privacy text are out of scope.",
+     "evidence": "Keyword search 3 Dec 2026: 'one thing per page' and 'question pages' appear in no question and no note in ops/strategy (contents checked); F286 read GOV.UK content design (titles and summaries), not its form and question patterns.",
+     "output": "A task for one fix outside the form, or 'not applied' with the reason.",
+     "why": "The assessment is the last step before the result and the optional tour request; patterns tested on millions of users cut drop-off.",
+     "status": "open",
+     "added_utc": "2026-12-03T19:58Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
     }
    ],
