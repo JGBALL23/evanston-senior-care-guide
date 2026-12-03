@@ -171,6 +171,7 @@
   ]
  },
  "log": [
+  "2026-12-03T15:25Z worker cse_014eaiSe53nY4ekUsA2Bdx1g (PJ02): em-1128b set ready for 6 Dec with compose file ops/proposals/em-1128b-roundtable-tip.md; tip A sent 3 Dec, no reply yet.",
   "2026-11-28T00:55Z worker cse_014eaiSauSkeGhjrd8SZfMJD: PJ02 tip A (retroactive Medicaid, RoundTable tips route) prepared, status ready, held until the pending-nursing-home guide is live",
   "2026-11-28T18:23Z worker cse_014eaiScbwrV3He7oNLsZu4e: ACQ-222 Open Enrollment (7 Dec) post text ready for the operator as P-1203-OEP, PJ03 slot Thu 3 Dec North Shore What's Happening, landing on the live SHIP guide (fb-nsh-1203); not posted",
   "2026-11-29T06:20Z worker: Gmail draft em-1129a for Edgewater Village Chicago (PJ07), ready for operator from 30 Nov 15:00Z",
@@ -209,8 +210,7 @@
   "2026-12-03T05:48Z worker F224: email text ready for Evanston Latinos' community resources list (em-1203l)",
   "2026-12-03 worker F244: banked post text P-DRIVE-1 for the driving guide (#163), usable once it is live",
   "2026-12-03T08:25Z worker cse_014eaiScmiioyvGKQtcMtwcp: 2 email texts ready (VFW Post 7186, American Legion Post 42; F254)",
-  "2026-12-03T08:40Z worker cse_014eaiScmiioyvGKQtcMtwcp: post text P-LIHEAP-1 banked (F257)",
-  "2026-12-03T10:04Z worker: email_draft ready for the operator: guest pitch to The 602 (Evanston community podcast), em-1203p, needs Joseph's yes to appear"
+  "2026-12-03T08:40Z worker cse_014eaiScmiioyvGKQtcMtwcp: post text P-LIHEAP-1 banked (F257)"
  ],
  "ready": [
   {
@@ -287,19 +287,20 @@
    "type": "email_draft",
    "org": "Evanston RoundTable (published news-tips route on its contact-us page)",
    "for": "operator",
-   "status": "hold",
+   "status": "ready",
    "source": "PJ02 angle B (research/local-press-pitch-plan.md on drafts)",
    "ref": "em-1128b",
    "created_utc": "2026-11-28T06:47Z",
-   "not_before_utc": "2026-11-30T15:00Z",
+   "not_before_utc": "2026-12-06T15:00Z",
    "go_condition": "Send only once https://evanstonseniorcareguide.com/guides/noticed-changes-in-parent-holiday-visit/ is live (package #91 merged and published). Until then hold, even after not_before_utc. Seasonal: worthless after early January 2027. Send tip A and tip B at least a few days apart, not together.",
    "subject": "A practical checklist for families after the holiday visit",
    "text": "Holiday visits are often when adult children first notice a parent struggling: unopened mail, missed medications, a fall nobody mentioned. Our free, independent guide gives Illinois families a first-week plan: what to write down, the yearly Medicare Wellness visit and its memory check, and the one call to make first, the Illinois Department on Aging's Senior HelpLine (1-800-252-8966), with the statewide Adult Protective Services Hotline (1-866-800-1409) for the cases that need it. It names no community and sells nothing: https://evanstonseniorcareguide.com/guides/noticed-changes-in-parent-holiday-visit/?ref=em-1128b\n\nIt may be useful for a seasonal service note.\n\nDisclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.\n\nJoseph Gonzales",
    "checks": "Re-read 2026-11-28 (this session): the guide on package branch claude/package-20261125 (head 2b9e9cf) states the HelpLine number, the Wellness-visit cognitive assessment and the APS hotline as the tip does; sources re-read the same day by web fetch: ilaging.illinois.gov helpline-main (1-800-252-8966, Mon-Fri 8:30-5:00), adult-protective-services page (1-866-800-1409; adults 60+ and 18-59 with disabilities living in the community), medicare.gov yearly-wellness-visits ('Perform a cognitive assessment to look for signs of dementia, including Alzheimer's disease.'). Duplicate check Gmail in:sent to:evanstonroundtable.com: one earlier thread, a guest essay submission to the letters route (tour-questions topic); no tip sent; different route and angle, so not a duplicate, but the operator should know the RoundTable already has an essay from this project under consideration (the pitch plan assumed the essay went to Evanston Now). Before sending: re-read the live page and the three sources that day. Second of at most three proposals in this class before a response is seen (A, B, and at most one more).",
    "words": 122,
-   "go_condition_check": "2026-12-01T14:59Z worker check (PJ02): the named page is live (200); go condition met. Send a few days after em-1128a.",
+   "go_condition_check": "2026-12-01T14:59Z worker check (PJ02): the named page is live (200); go condition met. Send a few days after em-1128a. | 2026-12-03 worker re-check: page live (200); HelpLine, APS hotline and Wellness-visit sentences re-read on their sources, all hold.",
    "link_defect": "1 Dec 2026 (ACQ-379): any Gmail draft made for this item through the Gmail connector stores every link as a google.com/url redirect. Do not send that draft. Compose in Gmail's own window from the guide's address with the plain link from this item's text or its ops/proposals file, then open the sent copy and check for google.com/url.",
-   "hold_reason": "link_defect (ACQ-379, 1 Dec 2026): set back to ready only when it will be composed in Gmail's own window, not sent from a connector draft"
+   "compose_file": "ops/proposals/em-1128b-roundtable-tip.md",
+   "hold_reason_cleared": "3 Dec 2026 (worker, PJ02): compose file written for Gmail's own window, as em-1128a was sent on 3 Dec; send from 6 Dec, a few days after tip A."
   },
   {
    "type": "email_draft",
