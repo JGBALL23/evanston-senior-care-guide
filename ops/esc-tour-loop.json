@@ -1028,6 +1028,25 @@
    "status": "ready",
    "priority": 2,
    "found_utc": "2026-12-03T19:34Z"
+  },
+  {
+   "id": "ACQ-518",
+   "task": "In the next FOR THE OPERATOR package line, ask the operator to record, for each Facebook group post from now on, the member count the group shows publicly on its About tab on the day of posting (a number only; no member names), next to the post's tag; then in the weekly read report genuine visitors per post both raw and per 1,000 members, so a small group's 2 visitors and a large group's 2 visitors are not read as the same result. Add the field to the post-outcome records in growth.json when the first counts arrive.",
+   "workstream": "distribution",
+   "lane": "distribution",
+   "source": "plan",
+   "key": "frontier-F447-seed-size-per-post",
+   "evidence": "Frontier F447, 3 Dec 2026: Watts, Peretti and Frumin, 'Viral Marketing for the Real World' (long version, Word file on Microsoft Research's site, read in full): most campaigns have a reproduction rate R below 1, so reach is about the seed times 1/(1-R) ('even a reproduction rate closer to zero ... will generate more than a 10% gain'); 'Big seeds limit risk and high values of R expand growth'. Our posts bring 0 to 3 genuine visitors each (fb-evsk-1125: 3; F392: fb-evsk-1202 0 in 36 h); no file records any group's size (grep of growth.json, state.json, cloud.json, 3 Dec 2026: no member counts), so the calendar cannot tell a weak text from a small seed.",
+   "expected_tour_acquisition_value": "lets the post calendar move toward the groups that deliver the most visitors per post for their size, the main source of the site's 44 visitors in 28 days",
+   "impact": 2,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "the operator line is in the next package and, once counts arrive, post outcomes carry a member count and visitors per 1,000 members",
+   "score": 4.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-03T19:37Z"
   }
  ],
  "completed": [
@@ -14779,9 +14798,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T19:36Z",
+   "utc": "2026-12-03T19:37Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 89,
+   "productive_min": 90,
    "deliverables": [
     "publish_pr:PR #169",
     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
@@ -20720,6 +20739,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T19:37Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f447",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "3 Dec 2026: read Watts, Peretti and Frumin, 'Viral Marketing for the Real World' (long version, Microsoft Research Word file, in full): with R<1 reach is about seed x 1/(1-R); no tracked campaign exceeded R=1; big seeds limit risk. HBR short version and the Influentials paper not read. Our records hold no group member…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T19:36Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f446",
@@ -22352,17 +22382,6 @@
      "added": 0,
      "result": "3 Dec 2026: read IDoA 'Illinois Care Connections' (free assistive devices for 60+ in the community, no income or asset test, referral only via AAA/CCU/APS/ADS/HCO; not grab bars). No live guide mentions it. Act: folded into the falls guide's pending addition ACQ-464 (one commit, 4 Dec slot). Note ops/strategy/F297-ill…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T10:14Z",
-     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
-     "key": "frontier-f296",
-     "avenue": "frontier",
-     "lane": "search",
-     "candidates": 0,
-     "added": 0,
-     "result": "3 Dec 2026: searched the live who-to-call sheet and money-runs-out guide (main 8bf3790); the sheet already names the City's Emergency Assistance with F221's rules read this morning; township wording only for the caregiver center's service area as IDoA words it; tax questions already held by F63/F276. Re-reading the Ci…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -30852,9 +30871,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'duncan watts', 'influentials', 'two-step flow' and 'big seed' appear in no question and no note in ops/strategy (contents checked); Centola (F425) argued for clustered reinforcement, Gladwell and Rogers (F376, F358) for connectors.",
      "output": "A note on one ready post's venue or a calendar line changed, or 'not applied' with the reason.",
      "why": "REACH: with 44 visitors in 28 days, whether to seed wider or deeper decides where the next posts go.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T19:31Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T19:37Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 1,
+     "result": "3 Dec 2026: read Watts, Peretti and Frumin, 'Viral Marketing for the Real World' (long version, Microsoft Research Word file, in full): with R<1 reach is about seed x 1/(1-R); no tracked campaign exceeded R=1; big seeds limit risk. HBR short version and the Influentials paper not read. Our records hold no group member counts, so a 0-3 visitor post cannot be told apart from a small seed. Added ACQ-518: operator records each group's public member count at posting; weekly read reports visitors per 1,000 members. Note ops/strategy/F447-watts-big-seed.md."
     },
     {
      "id": "F448",
@@ -30931,6 +30955,18 @@
      "why": "REACH: families of older adults with mental illness face the care and housing decision with fewer guides, and NAMI affiliates meet them every week in family groups.",
      "status": "open",
      "added_utc": "2026-12-03T19:36Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F454",
+     "priority": 3,
+     "lever": "teacher: Leventhal's tetanus study, cha…",
+     "question": "LEARN. TEACHER (Howard Leventhal, Robert Singer and Susan Jones, 'Effects of fear and specificity of recommendation upon attitudes and behavior', Journal of Personality and Social Psychology 1965, from its abstract or an open copy, and Lee Ross and Richard Nisbett's own account of 'channel factors' in 'The Person and the Situation', free online edition). Students given a campus map with the health center circled and a time to go were far more likely to get the shot, whatever the fear level. Which of our ready post or email texts gives a reader a concrete next action as specific as a circled map (a named office, a phone number, a time, a one-tap link), and which one ends vaguely? Change the …",
+     "evidence": "Keyword search 3 Dec 2026: 'channel factor', 'lewin', 'leventhal' and 'tetanus' appear in no question and no note in ops/strategy (contents checked).",
+     "output": "One ready post or email text edited (old text kept), or 'not applied' with the reason.",
+     "why": "A family or referrer who knows exactly what to do next is more likely to do it, including passing the sheet on; specificity is cheap and honest.",
+     "status": "open",
+     "added_utc": "2026-12-03T19:37Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
     }
    ],
