@@ -14893,9 +14893,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T20:03Z",
+   "utc": "2026-12-03T20:04Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 120,
+   "productive_min": 121,
    "deliverables": [
     "publish_pr:PR #169",
     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
@@ -20834,6 +20834,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T20:04Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f479",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: read Medicare.gov PACE page (55+, service area, nursing-home level of care, safe at home; no premium with Medicaid) and HFS PACE and Designated PACE Organizations pages (regions: West Side Chicago, South Side Chicago, Southern Cook, Peoria, East St. Louis; served ZIP lists contain none of Evanston 60201-03…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T20:03Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f478",
@@ -22467,17 +22478,6 @@
      "added": 0,
      "result": "3 Dec 2026: read the Thaler/Sunstein/Balz 'Choice Architecture' (2012) record and quoted definitions (nudge; tools: defaults, expecting error, mappings, feedback, structuring complex choices, incentives). Structuring choices already applied via ACQ-498 (levels page); feedback via the assessment. Tour-path defaults are…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T10:40Z",
-     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
-     "key": "frontier-f326",
-     "avenue": "frontier",
-     "lane": "distribution",
-     "candidates": 1,
-     "added": 0,
-     "result": "3 Dec 2026: reviewed S12 (Berger's six principles; trigger post texts drafted), S13 (sibling share line under a 30-day test) and F66 (Pew); the levers word-of-mouth research names are applied or under test, and S12 found the group, not the wording, moved results. No new change without spoiling the tests. Drop. Note op…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -31511,9 +31511,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'all-inclusive care' and 'PACE program' appear in no question and no note in ops/strategy (contents checked); 'pace' elsewhere means the Pace bus agency.",
      "output": "A task for a sourced content line, an organization added to the referral map with its route, or 'not applied' with the reason.",
      "why": "REACH and content: PACE is the one Medicare and Medicaid program built for nursing-home-eligible people who want to stay home; families weighing a move ask about it, and its intake staff meet those families.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T19:59Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T20:04Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 0,
+     "result": "3 Dec 2026: read Medicare.gov PACE page (55+, service area, nursing-home level of care, safe at home; no premium with Medicaid) and HFS PACE and Designated PACE Organizations pages (regions: West Side Chicago, South Side Chicago, Southern Cook, Peoria, East St. Louis; served ZIP lists contain none of Evanston 60201-03, Skokie, Wilmette, Rogers Park, Edgewater). No route or local enrolment line. Reopen if HFS adds a north Cook/North Shore region. Note ops/strategy/F479-pace-cook-county.md."
     },
     {
      "id": "F480",
@@ -31573,6 +31578,18 @@
      "why": "REACH: people pass on what a person they trust made; a guide that reads like an institution is passed on less.",
      "status": "open",
      "added_utc": "2026-12-03T20:03Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F485",
+     "priority": 3,
+     "lever": "company: TurboTax's interview flow",
+     "question": "LEARN. COMPANY (TurboTax's own public pages that describe its step-by-step interview, read as an anxious first-time filer: how it explains what it will ask, how it shows progress, how it handles 'I'm not sure' or 'skip for now', and how it says what happens at the end). Only public pages; no account. Take one mechanism (not words) relevant to our six-question assessment or its result, and say whether it fits under the home page's rules (28-day, 30-visitor), without touching the tour form, consent or privacy text.",
+     "evidence": "Keyword search 3 Dec 2026: 'turbotax', 'duolingo' and 'calm.com' appear in no question and no note in ops/strategy (contents checked); F478 found our assessment has no 'not sure' answers and the gate declined a task for it, so a second, strong example would matter.",
+     "output": "A task for one change outside the form, or 'not applied' with the reason.",
+     "why": "A worried family answering hard questions about a parent needs the same reassurance a nervous tax filer gets; finishing the assessment is the step before the result and the optional tour request.",
+     "status": "open",
+     "added_utc": "2026-12-03T20:04Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
     }
    ],
