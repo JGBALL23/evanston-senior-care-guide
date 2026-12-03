@@ -603,19 +603,19 @@
    "note": "3 Dec 2026: today's three live-page slots are used; takes a later slot (4 Dec has ACQ-464 and ACQ-465 first)."
   },
   {
-   "id": "ACQ-470",
-   "task": "Review illinois-parent-unsafe-driving-family-report under the review rules",
+   "id": "ACQ-472",
+   "task": "Verify the corrections to illinois-parent-unsafe-driving-family-report",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:illinois-parent-unsafe-driving-family-report",
+   "key": "verify:illinois-parent-unsafe-driving-family-report:6f7436c",
    "priority": 1,
-   "evidence": "build commit db1612a on claude/guide-parent-driving-illinois, PR #163",
+   "evidence": "commit 6f7436c on claude/guide-parent-driving-illinois (PR #163)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/illinois-parent-unsafe-driving-family-report.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-03T06:58Z"
+   "found_utc": "2026-12-03T07:03Z"
   }
  ],
  "completed": [
@@ -12771,6 +12771,49 @@
     "ref": "PR #163, commit db1612a"
    },
    "done_utc": "2026-12-03T06:59Z"
+  },
+  {
+   "id": "ACQ-470",
+   "task": "Review illinois-parent-unsafe-driving-family-report under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:illinois-parent-unsafe-driving-family-report",
+   "priority": 1,
+   "evidence": "build commit db1612a on claude/guide-parent-driving-illinois, PR #163",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/illinois-parent-unsafe-driving-family-report.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-03T06:58Z",
+   "result": "Independent reader (agent in cse_014eaiSehRZVPBhsE8EPdaa6, fresh context, brief word for word) reviewed illinois-parent-unsafe-driving-family-report at db1612a (PR #163). Quotations checked: 16 (all FOUND; all 7 ilga pages read). Claims scope-checked: 33. Scope defects: 3 (C1 1030.16(a)(7) needs 'sufficient information'; C2 extra re-test dates need notice before the grace period ends, letterhead, at most twice; C3 panel review is for medical decisions only, no stated route for a failed road test). Recommended additions A1-A4 (late favourable report rescinds; hearing after medical cancellation; at-fault crash on road test; guardian of the estate only triggers a medical report). Verdict: publish-ready after corrections.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/illinois-parent-unsafe-driving-family-report.md"
+   },
+   "done_utc": "2026-12-03T07:01Z"
+  },
+  {
+   "id": "ACQ-471",
+   "task": "Correct illinois-parent-unsafe-driving-family-report: apply C1-C3 and A1-A4 from its review packet in one commit on PR #163",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:illinois-parent-unsafe-driving-family-report:1",
+   "priority": 1,
+   "evidence": "ops/reviews/illinois-parent-unsafe-driving-family-report.md (verdict publish-ready after corrections, 3 Dec 2026)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "every correction and addition applied with its source sentence in one commit; build, suites and quotecheck pass; one verify task queued",
+   "status": "done",
+   "found_utc": "2026-12-03T07:01Z",
+   "result": "Applied all three corrections (C1 'sufficient information' quoted, C2 extra re-test dates need notice before the grace period ends with a letterhead statement and at most two extra sets, C3 panel review limited to medical decisions with a plain line that the pages give no route for a failed road test) and all four additions (A1 late favourable report rescinds, A2 hearing after medical cancellation, A3 at-fault crash on road test, A4 guardian of the estate triggers a medical report) in one commit 6f7436c on PR #163. Build 70 URLs, test.js 768/768, check-guides.js 5151/5151, every tools suite passes, quotecheck 16/16 FOUND. One verify task queued for a fresh reader.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "PR #163 commit 6f7436c"
+   },
+   "done_utc": "2026-12-03T07:03Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -12781,7 +12824,7 @@
   "picked": "ACQ-418 done, ACQ-419 done, ACQ-459 done, ACQ-460 done, ACQ-461 done, ACQ-462 done, ACQ-463 done, ACQ-466 done, ACQ-467 done, ACQ-464 waiting (4 Dec slot), ACQ-465 waiting, ACQ-468 waiting",
   "why": "Worked: PR #161 (who-to-call caregiver, emergency-bill and Premise Alert lines) and #162 (home health agency choice) built, reader-verified after 3 scope fixes, added to package #159; frontier F235-F240 answered, 3 tasks queued for 4 Dec slots"
  },
- "last_verified_action": "ACQ-469 done 2026-12-03T06:59Z: Built guide illinois-parent-unsafe-driving-family-report (worried about a parent's driving in Illinois) as review PR #163 against main, branch claude/guide-par…",
+ "last_verified_action": "ACQ-471 done 2026-12-03T07:03Z: Applied all three corrections (C1 'sufficient information' quoted, C2 extra re-test dates need notice before the grace period ends with a letterhead statement …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -13658,16 +13701,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSehRZVPBhsE8EPdaa6",
-   "utc": "2026-12-03T07:01Z",
+   "utc": "2026-12-03T07:03Z",
    "since_utc": "2026-12-03T06:46Z",
-   "productive_min": 0,
-   "current": {
-    "what": "plan:conversion",
-    "since_utc": "2026-12-03T06:59Z"
-   },
+   "productive_min": 4,
    "deliverables": [
-    "guide:PR #163, commit db1612a"
-   ]
+    "guide:PR #163, commit db1612a",
+    "review_packet:ops/reviews/illinois-parent-unsafe-driving-family-report.md",
+    "correction:PR #163 commit 6f7436c"
+   ],
+   "current": {
+    "what": "ACQ-472",
+    "since_utc": "2026-12-03T07:03Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
@@ -19329,6 +19374,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T07:01Z",
+     "run": "cse_014eaiSehRZVPBhsE8EPdaa6",
+     "key": "frontier-f241",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "3 Dec 2026: opened every outside content link (22) on the four live pages package #154 changed, from the live site with a browser agent: all 200 and on the named page (ftp.ilga.gov 4.04, 9/10, 9/75, 9/90, 9/150 and three Part 295 sections confirmed by heading; IDPH, IDoA, City of Evanston, Medicare.gov pages by title)…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T06:43Z",
      "run": "cse_014eaiSduWK9vACKtGJNxG5o",
      "key": "frontier-f240",
@@ -20961,17 +21017,6 @@
      "added": 0,
      "result": "Read 3 Dec 2026: NN/g 'FAQs Still Deliver Great Value' (summary, objections, strategic value); main _dist/assisted-living-evanston/ headings; 2 Dec Search Console read. Nothing to apply: the only evidenced local question (cost) has its own question-shaped h2; an FAQ block would need invented questions, which the sourc…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T00:02Z",
-     "run": "cse_014eaiSefhcnKu5jfAwCB111",
-     "key": "frontier-f100",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: Iyengar and Lepper (2000) in full (PDF), main _dist/guides/index.html, live /guides/ on an iPhone 13 screen (Playwright). Page already has the paper's remedies: topic chips of 5-12 and the header '6 questions' route on the first screen. Weaker: the 'Not sure which guide applies?' helper sits after all…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -25985,9 +26030,14 @@
      "evidence": "inspect-log.md: last I01 3 Dec on main 2b35400 (after #143); git log shows #154 merged after it.",
      "output": "One inspect-log line; a fix review PR for any dead or wrong link (BUILD WHAT YOU FIND).",
      "why": "A dead statute or agency link on a new guide loses the trust the guide is built to earn.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T07:00Z",
-     "added_by": "cse_014eaiSehRZVPBhsE8EPdaa6"
+     "added_by": "cse_014eaiSehRZVPBhsE8EPdaa6",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T07:01Z",
+     "run": "cse_014eaiSehRZVPBhsE8EPdaa6",
+     "added": 0,
+     "result": "3 Dec 2026: opened every outside content link (22) on the four live pages package #154 changed, from the live site with a browser agent: all 200 and on the named page (ftp.ilga.gov 4.04, 9/10, 9/75, 9/90, 9/150 and three Part 295 sections confirmed by heading; IDPH, IDoA, City of Evanston, Medicare.gov pages by title). Clean; logged in inspect-log. Next I01 after #159 merges."
     },
     {
      "id": "F242",
