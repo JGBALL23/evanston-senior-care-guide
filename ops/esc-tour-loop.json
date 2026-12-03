@@ -12749,9 +12749,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSefhcnKu5jfAwCB111",
-   "utc": "2026-12-03T00:08Z",
+   "utc": "2026-12-03T00:09Z",
    "since_utc": "2026-12-02T23:56Z",
-   "productive_min": 13,
+   "productive_min": 14,
    "deliverables": [
     "project:PJ08 build",
     "discovery:search-demand no project",
@@ -18174,6 +18174,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T00:09Z",
+     "run": "cse_014eaiSefhcnKu5jfAwCB111",
+     "key": "frontier-f109",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 4,
+     "added": 0,
+     "result": "Read 3 Dec 2026: ops/state.json venues (24) and venue_discovery (operator's own Facebook evaluations, 17-18 Nov). Glenview: all four groups ineligible (admin pre-approval by email; admins declined the disclosed checklist post 24 Nov; Tuesday-ads-only with full contact details; residents only). Northbrook/Glenview/Nile…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T00:08Z",
      "run": "cse_014eaiSefhcnKu5jfAwCB111",
      "key": "frontier-f108",
@@ -19787,17 +19798,6 @@
      "candidates": 0,
      "added": 0,
      "result": "Read 1 Dec 2026: 'Personal Decisionmaking Styles and Long-Term Care Choices' (PMC4193628, full text: 63 older people and 56 relatives; four styles: Scramblers after a hospital crisis, Reluctant Consenters, Wake-Up Call after a near miss, Advance Planners; Scramblers' relatives lacked understanding of care types, openi…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-01T00:27Z",
-     "run": "cse_014eaiScovS4XD9jwFboYvDL",
-     "key": "frontier-s14",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 1 Dec 2026: web results for 'assisted living Evanston IL' (seniorliving.org, caring.com, aplaceformom.com, seniorly.com, care.com); aplaceformom.com and seniorliving.org Evanston pages (both ask for name, phone and email with consent to telemarketing or autodialer calls; A Place for Mom states it is paid by parti…",
      "verdict": "watch"
     }
    ],
@@ -22554,9 +22554,14 @@
      "evidence": "F105 (3 Dec): post text tags cover Evanston/Skokie, Highland Park, Winnetka, Wilmette, NSH, Edgewater, Rogers Park, Lake Forest only.",
      "output": "One post_text for the operator, or a verdict per town with why.",
      "why": "LEARN.md: reach every second cycle; S11 says reach is the bottleneck.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T00:07Z",
-     "added_by": "cse_014eaiSefhcnKu5jfAwCB111"
+     "added_by": "cse_014eaiSefhcnKu5jfAwCB111",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T00:09Z",
+     "run": "cse_014eaiSefhcnKu5jfAwCB111",
+     "added": 0,
+     "result": "Read 3 Dec 2026: ops/state.json venues (24) and venue_discovery (operator's own Facebook evaluations, 17-18 Nov). Glenview: all four groups ineligible (admin pre-approval by email; admins declined the disclosed checklist post 24 Nov; Tuesday-ads-only with full contact details; residents only). Northbrook/Glenview/Niles/Des Plaines neighbors group: operator skipped (towns the owner neither lives nor works in). Morton Grove, Niles, Lincolnwood: no group found or evaluated by the operator; Facebook group pages cannot be read from this session. No post text prepared: no eligible venue. Reopens if…"
     },
     {
      "id": "F110",
@@ -22592,6 +22597,18 @@
      "why": "LEARN.md: reach every second cycle; a new field (sandwich-generation research).",
      "status": "open",
      "added_utc": "2026-12-03T00:08Z",
+     "added_by": "cse_014eaiSefhcnKu5jfAwCB111"
+    },
+    {
+     "id": "F113",
+     "priority": 3,
+     "lever": "company: Nextdoor's public agency and b…",
+     "question": "LEARN. COMPANY (reach): read ops/state.json nextdoor (the operator's record) and Nextdoor's own public help pages on how public agencies and local businesses post to a neighborhood. Is there a route, within the owner's rules and without a new account by the worker, for the who-to-call printable to reach Evanston neighborhoods (for example through a public agency that already posts there)?",
+     "evidence": "F109 (3 Dec 2026): Facebook groups for Glenview/Niles/Morton Grove/Lincolnwood ineligible or unknown; state.json has a nextdoor section not read by any frontier note.",
+     "output": "A verdict (act with one prepared handoff, watch or drop).",
+     "why": "LEARN.md: reach every second cycle.",
+     "status": "open",
+     "added_utc": "2026-12-03T00:09Z",
      "added_by": "cse_014eaiSefhcnKu5jfAwCB111"
     }
    ],
