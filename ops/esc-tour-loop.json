@@ -13494,10 +13494,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-03T10:43Z",
-  "event": "Make controller: completion of cse_014eaiSbmDfvsNvz8nFdjTGV",
-  "picked": "ACQ-489 waiting_on_data (package #159 merged; live check 12:45Z), ACQ-490 done, ACQ-491 done, ACQ-492-500 waiting_on_data (new, for their 28-day or live-page windows), ACQ-043/421/451/455/464/478/494 widened",
-  "why": "Worked: PR #167 (Medicare guide headings, sixth SNF condition; two readers verified) cut into package #168; 53 frontier questions answered; 9 sourced live-page additions queued or widened; stopped: no-worthwhile-work; resume: 12:45Z #159 live check"
+  "utc": "2026-12-03T10:48Z",
+  "event": "Make controller: completion of cse_014eaiScRfyH4YksxzjLfbN7",
+  "picked": "none worked; frontier F332 drop, F333 drop, F338 drop (duplicate of F332); added F339, F340, F341",
+  "why": "Worked: I01 links after #159 (14 of 14 clean, before deploy) and I07 Gmail (clean); 3 LEARN questions added; stopped: no-worthwhile-work; resume: ACQ-489 at 12:45Z, daily caps reset 4 Dec 06:00Z"
  },
  "last_verified_action": "ACQ-491 done 2026-12-03T10:00Z: Second independent reader (agent in this session) checked every line commits e0d28eb and 65c2913 changed on does-medicare-pay-for-senior-care (PR #167): six ch…",
  "last_stop": {
@@ -14391,15 +14391,79 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbk8T598h6PsG8ALxi",
-   "utc": "2026-12-03T10:47Z",
-   "since_utc": "2026-12-03T10:44Z",
-   "productive_min": 1
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbk8T598h6PsG8ALxi",
+    "start_utc": "2026-12-03T10:44Z",
+    "end_utc": "2026-12-03T10:48Z",
+    "launch": "completion of cse_014eaiScRfyH4YksxzjLfbN7",
+    "outcome": "Worked: I01 links after #159 (14 of 14 clean, before deploy) and I07 Gmail (clean); 3 LEARN questions added; stopped: no-worthwhile-work; resume: ACQ-489 at 12:45Z, daily caps reset 4 Dec 06:00Z",
+    "done": 0,
+    "changed": 6,
+    "tasks": "none worked; frontier F332 drop, F333 drop, F338 drop (duplicate of F332); added F339, F340, F341",
+    "next": "no",
+    "wake_minutes": 87,
+    "next_due_utc": "2026-12-03T12:45Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 8.5,
+    "budget_used_hours_7d": 19.1,
+    "productive_min": 1,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Event waits ACQ-396, ACQ-484: still blocked by the citation-host gate (alz.org, consumerfinance.gov, hud.gov not in main's check-guides.js or ROUTINE.md). Monitor not due (last 05:03Z). Package cut done today, no recut due. Frontier: F332/F338 I01 after #159 answered (clean), F333 I07 answered (clean); F334-F337 deferred to 4 Dec by the previous session (post not yet a day old; live-page cap used). Search avenue: 2 Dec Search Console read already mined today (F95, search-assisted-living-cost-evanston-query); top queries are Medicare and assisted living, served by #167 in package #168. Queue: 35 tasks waiting on data or dates, 20+ of them live-page additions deferred by the 3-a-day cap to 4-…",
+    "resume_when": "ACQ-489 after-merge check of #159 at 12:45Z (publish task from 12:27Z); ACQ-076 and project step at 15:00Z; daily caps and F334-F341 from 4 Dec 06:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 24,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 3,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-03T10:48Z",
+      "run": "cse_014eaiSbk8T598h6PsG8ALxi",
+      "explorations": 3,
+      "avenue_classes": [
+       "frontier"
+      ],
+      "tasks_added": 0,
+      "skipped": "Previous session (ended 10:43Z, one minute before this one) recorded 54 explorations across frontier, quality, needs, search and channels and queued 11 tasks, all now deferred by daily caps; a new ne…",
+      "rest_hours": 12
+     }
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f333",
+      "frontier-f332",
+      "frontier-f338"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
     "start_utc": "2026-12-03T09:45Z",
@@ -19441,61 +19505,11 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSevDWFUoyxpqF5fHHp",
-    "start_utc": "2026-11-30T11:27Z",
-    "end_utc": "2026-11-30T11:28Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: idle-check start, tour program examined, nothing qualified; stopped: no-worthwhile-work; resume: ACQ-238/ACQ-243 due 15:00Z",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 182,
-    "next_due_utc": "2026-11-30T15:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.8,
-    "budget_used_hours_7d": 16.6,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "TOURS FIRST at 11:30Z: (1) Facebook: checked texts ready for every usable slot to 7 Dec (RP 30 Nov, EVSK 2 Dec x2 options, NSH 3 Dec, EDG 5 Dec, LF 7 Dec); 1 Dec and 4 Dec would break the 5-in-7-days cap (LF 29 Nov counts through 5 Dec); next open slot 8 Dec, left for a later session. (2) Referrers: Chicago 30 Nov Gmail draft limit used (ACQ-301); follow-ups for 7+ day orgs already prepared; 25 Nov sends not 7 days old until 2 Dec; remaining referrer-list rows fall in held/dropped classes (care managers R8 holds 3 before a response, libraries R2, home care R5, congregations D12, municipal R1). (3) Live pages: 3 improved this Chicago day (ACQ-314, ACQ-317, ACQ-320). (4) New pages: 2 this Chi…",
-    "resume_when": "ACQ-238 and ACQ-243 not_before 15:00Z (with grace 14:30Z); monitor 16:29Z; backlog discovery 19:33Z; or an answer to decision B / merge of #104",
-    "sweep_due_left": [],
-    "sessions_24h": 26,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-03T10:43Z",
-   "eligible_now": 1,
+   "written_utc": "2026-12-03T10:48Z",
+   "eligible_now": 0,
    "next_due": [
     {
      "utc": "2026-12-03T12:45Z",
@@ -20209,8 +20223,8 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 12,
    "exhausted_max_hours": 96,
-   "exhausted_until_utc": "",
-   "empty_streak": 0,
+   "exhausted_until_utc": "2026-12-03T22:48Z",
+   "empty_streak": 1,
    "log": [
     {
      "utc": "2026-12-03T10:46Z",
@@ -21857,16 +21871,15 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after an empty conclusion discovery rests 12 hours, doubling to 96.",
    "last_conclusion": {
-    "utc": "2026-12-03T10:43Z",
-    "run": "cse_014eaiScRfyH4YksxzjLfbN7",
-    "explorations": 54,
+    "utc": "2026-12-03T10:48Z",
+    "run": "cse_014eaiSbk8T598h6PsG8ALxi",
+    "explorations": 3,
     "avenue_classes": [
-     "frontier",
-     "quality"
+     "frontier"
     ],
-    "tasks_added": 11,
-    "skipped": "This session recorded 53 frontier answers that were themselves channels, search and needs investigations (podcasts, funeral homes, Patch, event platforms, AARP, neighborhood associations, planners, t…",
-    "rest_hours": 0
+    "tasks_added": 0,
+    "skipped": "Previous session (ended 10:43Z, one minute before this one) recorded 54 explorations across frontier, quality, needs, search and channels and queued 11 tasks, all now deferred by daily caps; a new ne…",
+    "rest_hours": 12
    }
   },
   "package": {
@@ -30025,5 +30038,5 @@
    ]
   }
  },
- "next_discovery": "Next: 12:45Z live check of package #159 (ACQ-489; publish task runs 12:27Z); 13:00Z F332 outside-link inspection of the pages #159 changed; 15:00Z VA pension rates (ACQ-076, not posted at 10:30Z); monitor 17:03Z; package cut 4 Dec 05:00Z with #168 (#167 Medicare headings, reader-verified) and the 4 Dec live-page slots (ACQ-420-423, 464, 465, 468, 478, now widened with Care Connections, HelpLine language help, home and asset rules). Queued for later windows: ACQ-492-500. Waiting on Joseph: alz.org host (ACQ-396), CFPB/HUD hosts (ACQ-484), the phone line (A), ONLY YOU items incl. new map items F284a (podcast) and F300a (funeral home note)."
+ "next_discovery": "Next: 12:45Z live check of package #159 (ACQ-489; publish task from 12:27Z; its new outside links were already checked clean, F332); 15:00Z VA pension rates (ACQ-076) and a project step; monitor 17:03Z; 4 Dec 05:00Z package cut with #168 (Medicare headings, reader-verified); from 4 Dec 06:00Z the deferred live-page additions and LEARN questions F334-F341. Waiting on Joseph: whether guides may cite alz.org (ACQ-396) and consumerfinance.gov/hud.gov (ACQ-484)."
 }
