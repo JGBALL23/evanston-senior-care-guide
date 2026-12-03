@@ -13186,9 +13186,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSen4rNcMdnXbztr96W",
-   "utc": "2026-12-03T05:35Z",
+   "utc": "2026-12-03T05:36Z",
    "since_utc": "2026-12-03T03:57Z",
-   "productive_min": 47,
+   "productive_min": 48,
    "deliverables": [
     "map_item:S2, R1, SC5",
     "verification:main b7e3a41",
@@ -13196,8 +13196,8 @@
     "publish_pr:#159"
    ],
    "current": {
-    "what": "explore:frontier:F207",
-    "since_utc": "2026-12-03T05:35Z"
+    "what": "explore:frontier:F208",
+    "since_utc": "2026-12-03T05:36Z"
    }
   },
   "monitor": {
@@ -18742,6 +18742,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T05:36Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "key": "frontier-f207",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: CMS 'Frequently Asked Questions (FAQs) and Enrollment Scenarios for § 422.514(h)', updated April 2026 for the CY2027 Final Rule (beginning 2027, where an MA organization's D-SNP has an affiliated Medicaid MCO in the same area, new D-SNP enrollment is limited to people in, or enrolling in, that MCO; un…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T05:35Z",
      "run": "cse_014eaiSen4rNcMdnXbztr96W",
      "key": "frontier-f206",
@@ -20366,17 +20377,6 @@
      "added": 0,
      "result": "2 Dec 2026: Care Compare nursing home results for 60201 (5 mi) walked with headless Chromium (no personal data): distance first, rating in words, one next step 'Compare', sort closest/highest rated, 37 homes in 5 mi; no visit/ask-questions cue on results. Nothing new to apply: side-by-side comparison already in PR #14…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-02T06:27Z",
-     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
-     "key": "frontier-f70",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 1,
-     "result": "2 Dec 2026: IDoA caregiver pages read (Support for Caregivers menu, Who are caregivers, Hospital Discharge Planning, Caregiver Resource Centers). Gap: evanston-who-to-call has no line for the caregiver's own help (respite, counselling, training) though the live Family Caregiver Support guide covers it. Queued ACQ-418 …",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -24810,9 +24810,14 @@
      "evidence": "illinois-fide-snp-explained ranks for 'fide-snp' (8 impressions, position 44.4) and 'medicare fide' queries; CMS changed D-SNP rules for 2025-2027; the guide was not checked against them.",
      "output": "Note; a correction or addition by review PR (outside the 28-day rule) or 'nothing to apply'.",
      "why": "Dual-eligible parents are the ones whose Medicaid pays for Supportive Living or a nursing home; a wrong plan rule costs them coverage.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T05:33Z",
-     "added_by": "cse_014eaiSen4rNcMdnXbztr96W"
+     "added_by": "cse_014eaiSen4rNcMdnXbztr96W",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T05:36Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "added": 0,
+     "result": "Read 3 Dec 2026: CMS 'Frequently Asked Questions (FAQs) and Enrollment Scenarios for § 422.514(h)', updated April 2026 for the CY2027 Final Rule (beginning 2027, where an MA organization's D-SNP has an affiliated Medicaid MCO in the same area, new D-SNP enrollment is limited to people in, or enrolling in, that MCO; unaligned members may stay until 2030), plus CMS's CY2025 rule summary (the integrated care SEP). Compared with live illinois-fide-snp-explained (reviewed 27 Nov): Illinois's FIDE SNPs are already the aligned model the rule moves plans toward; the guide's 'Who can join' and 'How an…"
     },
     {
      "id": "F208",
