@@ -1173,19 +1173,19 @@
    "found_utc": "2026-12-03T20:52Z"
   },
   {
-   "id": "ACQ-533",
-   "task": "Review parent-belongings-moving-assisted-living-evanston under the review rules",
+   "id": "ACQ-535",
+   "task": "Verify the corrections to parent-belongings-moving-assisted-living-evanston",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:parent-belongings-moving-assisted-living-evanston",
+   "key": "verify:parent-belongings-moving-assisted-living-evanston:b8d456a",
    "priority": 1,
-   "evidence": "build commit 0db88b8 on claude/guide-parent-belongings-evanston (PR #172)",
+   "evidence": "correction commit b8d456a on claude/guide-parent-belongings-evanston (PR #172)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/parent-belongings-moving-assisted-living-evanston.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-03T21:29Z"
+   "found_utc": "2026-12-03T21:34Z"
   }
  ],
  "completed": [
@@ -14267,6 +14267,50 @@
    },
    "done_utc": "2026-12-03T21:29Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-533",
+   "task": "Review parent-belongings-moving-assisted-living-evanston under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:parent-belongings-moving-assisted-living-evanston",
+   "priority": 1,
+   "evidence": "build commit 0db88b8 on claude/guide-parent-belongings-evanston (PR #172)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/parent-belongings-moving-assisted-living-evanston.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-03T21:29Z",
+   "result": "Independent reader agent (fresh context) reviewed parent-belongings-moving-assisted-living-evanston at 0db88b8 (PR #172): quotecheck 4/4 FOUND, 3 cited pages read, internal links on main. Counts: Quotations checked: 4. Claims scope-checked: 24. Scope defects: 3. Corrections required: 3. Verdict: publish-ready after corrections. Corrections: Pub 526 edition year vs 2026 donations; fee sentence (outside program charged, in program may be charged); electronics drop-off covers only some items. Seven recommended additions (appliances/tires free via 311, daily scheduling limits, small appliances in garbage, hazardous waste to IEPA sites, SWANCC electronics, mercury thermometers via SWANCC, IRS over-$500 appraisal exception). Reader: agent in cse_014eaiSfEfm9MzbAfED8dBmW.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/parent-belongings-moving-assisted-living-evanston.md"
+   },
+   "done_utc": "2026-12-03T21:32Z",
+   "minutes": 4
+  },
+  {
+   "id": "ACQ-534",
+   "task": "Apply every correction and recommended addition in ops/reviews/parent-belongings-moving-assisted-living-evanston.md to PR #172 in one commit",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "improve:parent-belongings-moving-assisted-living-evanston:1",
+   "priority": 1,
+   "evidence": "review packet of 3 Dec 2026, verdict publish-ready after corrections",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit on claude/guide-parent-belongings-evanston with corrections 1-3 and additions A1-A7 as the sources carry them, checks passing, 'Corrections applied' line in the packet, verify task queued",
+   "status": "done",
+   "found_utc": "2026-12-03T21:32Z",
+   "result": "Applied corrections C1-C3 and additions A1-A4, A6, A7 from the review packet in one commit b8d456a on claude/guide-parent-belongings-evanston (PR #172): Pub 526 edition covers 2025 returns, check IRS.gov/Pub526 for 2026; fees charged outside the program, may be charged inside it; electronics drop-off narrowed; appliances/tires free via 311 outside limits; daily scheduling limits; hazardous waste not collected, IEPA sites; small appliances in garbage; mercury thermometers via SWANCC; IRS over-$500 appraisal exception. A5 not applied (SWANCC weekly drop-off dates on the page are from 2021). Build, test.js 768/768, check-guides 5293/0, all suites, quotecheck 5/5 FOUND. Verify task queued.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "b8d456a"
+   },
+   "done_utc": "2026-12-03T21:34Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -14277,7 +14321,7 @@
   "picked": "none (no ready tasks)",
   "why": "Worked: 6 frontier questions answered from their own sources (F532 act: Senior Connections handoff em-1209s prepared; F527, F533 drop; F531, F534, F535 watch); stopped: time; resume: next session continues study questions"
  },
- "last_verified_action": "ACQ-532 done 2026-12-03T21:29Z: Built guide parent-belongings-moving-assisted-living-evanston as review PR #172 against main (claude/guide-parent-belongings-evanston, 0db88b8; cites cityofeva…",
+ "last_verified_action": "ACQ-534 done 2026-12-03T21:34Z: Applied corrections C1-C3 and additions A1-A4, A6, A7 from the review packet in one commit b8d456a on claude/guide-parent-belongings-evanston (PR #172): Pub 52…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -15186,19 +15230,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfEfm9MzbAfED8dBmW",
-   "utc": "2026-12-03T21:29Z",
+   "utc": "2026-12-03T21:34Z",
    "since_utc": "2026-12-03T21:03Z",
-   "productive_min": 18,
+   "productive_min": 24,
    "deliverables": [
     "guide:PR #171",
     "review_packet:ops/reviews/parent-with-dementia-wandering-missing-illinois.md",
     "correction:ec697ff",
     "verification:ec697ff",
-    "guide:PR #172"
+    "guide:PR #172",
+    "review_packet:ops/reviews/parent-belongings-moving-assisted-living-evanston.md",
+    "correction:b8d456a"
    ],
    "current": {
-    "what": "ACQ-533",
-    "since_utc": "2026-12-03T21:29Z"
+    "what": "ACQ-535",
+    "since_utc": "2026-12-03T21:34Z"
    }
   },
   "monitor": {
