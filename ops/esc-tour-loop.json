@@ -315,27 +315,6 @@
    "found_utc": "2026-12-02T06:27Z"
   },
   {
-   "id": "ACQ-419",
-   "task": "Add a short 'Choosing the agency' passage to the live guide medicare-home-health-care: quote Medicare booklet 10969 (07/2025) Section 2 ('you may choose an agency from the participating Medicare-certified home health agencies that serve your area'; 'You have a say in which agency you use') and point to its Home health agency checklist, with the booklet's own scope for plan members; review PR against main in a live-page slot, reader-checked",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "improve:home-health-choose-agency",
-   "priority": 2,
-   "evidence": "ops/strategy/F74-home-health-agency-choice.md: CMS Product No. 10969 (07/2025) read 2 Dec 2026; the live guide has no passage on choosing the agency",
-   "expected_tour_acquisition_value": "families at the home-health step get the official checklist from the guide they already trust, which keeps them on the site through the later assisted-living decision",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with the passage, build and every suite pass, quotations FOUND, reader check verified, number in the lane's open_prs; reviewed date set per LIBRARY DATE",
-   "status": "ready",
-   "not_before_utc": "2026-12-03T06:00Z",
-   "note": "3 Dec 2026 06:00Z: the 3 Dec Chicago live-page slot opened (one of three today).",
-   "score": 4.0,
-   "found_utc": "2026-12-02T06:32Z"
-  },
-  {
    "id": "ACQ-420",
    "task": "Add one sourced line to the VA guide families reach first (va-aid-and-attendance-benefit or va-nursing-home-and-respite-care) pointing to VA's Patient Priorities Care self-directed guide ('identify their health priorities', 'What Matters') before choosing a care setting; review PR in a free live-page slot, reader-checked",
    "workstream": "conversion",
@@ -598,8 +577,9 @@
    "done_when": "review PR against main with the line, build and every suite pass, quotation checker FOUND, reader check verified, number in the lane's open_prs",
    "not_before_utc": "2026-12-04T06:00Z",
    "score": 8.0,
-   "status": "ready",
-   "found_utc": "2026-12-03T06:34Z"
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-03T06:34Z",
+   "note": "3 Dec 2026: today's three live-page slots are used (ACQ-417, ACQ-418, ACQ-419); this takes a 4 Dec slot."
   },
   {
    "id": "ACQ-465",
@@ -618,23 +598,9 @@
    "done_when": "review PR against main with the sentence, build and every suite pass, quotation checker FOUND, reader check verified, number in the lane's open_prs",
    "not_before_utc": "2026-12-04T06:00Z",
    "score": 4.0,
-   "status": "ready",
-   "found_utc": "2026-12-03T06:35Z"
-  },
-  {
-   "id": "ACQ-466",
-   "task": "Verify the corrections to medicare-home-health-care in PR #162 (commit 160a0a3 on claude/home-health-choose-agency)",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "verify-live:medicare-home-health-care:160a0a3",
-   "priority": 1,
-   "evidence": "PR #162, commit 160a0a3 (ACQ-419)",
-   "expected_tour_acquisition_value": "quality gate before the change reaches families",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source by an independent reader; Reader check lines and verdict in ops/reviews/live/medicare-home-health-care.md",
-   "status": "ready",
-   "found_utc": "2026-12-03T06:36Z"
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-03T06:35Z",
+   "note": "3 Dec 2026: today's three live-page slots are used (ACQ-417, ACQ-418, ACQ-419); this takes a 4 Dec slot."
   },
   {
    "id": "ACQ-467",
@@ -12660,6 +12626,60 @@
     "Reopened; corrections applied"
    ],
    "done_utc": "2026-12-03T06:36Z"
+  },
+  {
+   "id": "ACQ-466",
+   "task": "Verify the corrections to medicare-home-health-care in PR #162 (commit 160a0a3 on claude/home-health-choose-agency)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:medicare-home-health-care:160a0a3",
+   "priority": 1,
+   "evidence": "PR #162, commit 160a0a3 (ACQ-419)",
+   "expected_tour_acquisition_value": "quality gate before the change reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source by an independent reader; Reader check lines and verdict in ops/reviews/live/medicare-home-health-care.md",
+   "status": "done",
+   "found_utc": "2026-12-03T06:36Z",
+   "result": "Reader agent (fresh context) checked 160a0a3 on PR #162: both changed sentences same scope as booklet 10969 (Original Medicare switching rule; no plan rule given), quotecheck 18/18 FOUND, links on main. Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/medicare-home-health-care.md"
+   },
+   "verdicts": [
+    "Corrections verified (Reader: agent in cse_014eaiSduWK9vACKtGJNxG5o)"
+   ],
+   "done_utc": "2026-12-03T06:37Z"
+  },
+  {
+   "id": "ACQ-419",
+   "task": "Add a short 'Choosing the agency' passage to the live guide medicare-home-health-care: quote Medicare booklet 10969 (07/2025) Section 2 ('you may choose an agency from the participating Medicare-certified home health agencies that serve your area'; 'You have a say in which agency you use') and point to its Home health agency checklist, with the booklet's own scope for plan members; review PR against main in a live-page slot, reader-checked",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "improve:home-health-choose-agency",
+   "priority": 2,
+   "evidence": "ops/strategy/F74-home-health-agency-choice.md: CMS Product No. 10969 (07/2025) read 2 Dec 2026; the live guide has no passage on choosing the agency",
+   "expected_tour_acquisition_value": "families at the home-health step get the official checklist from the guide they already trust, which keeps them on the site through the later assisted-living decision",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the passage, build and every suite pass, quotations FOUND, reader check verified, number in the lane's open_prs; reviewed date set per LIBRARY DATE",
+   "status": "done",
+   "not_before_utc": "2026-12-03T06:00Z",
+   "note": "3 Dec 2026 06:00Z: the 3 Dec Chicago live-page slot opened (one of three today).",
+   "score": 4.0,
+   "found_utc": "2026-12-02T06:32Z",
+   "result": "PR #162 (claude/home-health-choose-agency, head 160a0a3): new section Choosing the agency on the live guide medicare-home-health-care, from Medicare booklet 10969 (07/2025) and Medicare.gov Home health services: provider gives a list of area agencies and discloses financial interest; choice among participating Medicare-certified agencies (Original Medicare); You have a say; one agency at a time and switching (Original Medicare); plan members may be limited to contracted agencies; the booklet checklist. Reviewed 2026-12-03, listed unchanged. Three reader rounds in this session (2 scope defects found and fixed); final check: Corrections verified. All suites pass; quotecheck 18/18.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "162"
+   },
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "done_utc": "2026-12-03T06:37Z"
   }
  ],
  "blocked": [],
@@ -12670,7 +12690,7 @@
   "picked": "ACQ-448 done, ACQ-449 done, ACQ-447 done, ACQ-450 done, ACQ-453 done, ACQ-454 done, ACQ-458 done, ACQ-417 done (#160), ACQ-452 done; added ACQ-451, 455, 456, 457 (waiting); ACQ-418, ACQ-419 ready for next session",
   "why": "Worked: monitor, SC5, package #159 cut and recut (+#160 inspection guide, two readers), 52 frontier answers, NSSC and Evanston Latinos list asks; stopped: time; resume: ACQ-418/419 ready"
  },
- "last_verified_action": "ACQ-463 done 2026-12-03T06:36Z: Reader agent checked 3ebaf69 (PR #161): gross income and document list hold; Reopened: pay-the-difference rule not scoped to rent or mortgage help. Fixed with …",
+ "last_verified_action": "ACQ-419 done 2026-12-03T06:37Z: PR #162 (claude/home-health-choose-agency, head 160a0a3): new section Choosing the agency on the live guide medicare-home-health-care, from Medicare booklet 10…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -13547,18 +13567,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSduWK9vACKtGJNxG5o",
-   "utc": "2026-12-03T06:36Z",
+   "utc": "2026-12-03T06:37Z",
    "since_utc": "2026-12-03T06:16Z",
    "deliverables": [
     "verification:ops/reviews/live/evanston-who-to-call.md",
     "verification:ops/reviews/live/medicare-home-health-care.md",
     "verification:ops/reviews/live/evanston-who-to-call.md",
     "verification:ops/reviews/live/medicare-home-health-care.md",
-    "verification:ops/reviews/live/evanston-who-to-call.md"
+    "verification:ops/reviews/live/evanston-who-to-call.md",
+    "verification:ops/reviews/live/medicare-home-health-care.md",
+    "pr:162"
    ],
    "productive_min": 3,
    "current": {
-    "what": "ACQ-466",
+    "what": "explore:frontier:F238",
     "since_utc": "2026-12-03T06:36Z"
    }
   },

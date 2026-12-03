@@ -54,3 +54,13 @@ Quotations checked: 1. Claims scope-checked: 3. Scope defects: 1. Corrections re
 Reopened: the pay-the-difference rule ("more than one month behind") is stated without its scope; the City gives it under Rental & Mortgage Assistance only, and the guide must say "for rent or mortgage help" in that sentence.
 Reader: agent in cse_014eaiSduWK9vACKtGJNxG5o
 Corrections applied: claude/who-to-call-caregiver-help 61a2236, 3 Dec 2026, cse_014eaiSduWK9vACKtGJNxG5o
+
+## Reader check 3 Dec 2026
+
+Commit 61a2236 on claude/who-to-call-caregiver-help (build-guides.py and rebuilt _dist page; PDF unchanged). Independent reader, fresh clone at /tmp/reader-evanston-who-to-call. quotecheck: 1 quotation, 1 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 13 cited pages, 0 unreadable; the commit adds no quotation and no link. Emergency Assistance page (cityofevanston.org/departments/health_human_services/human_services/emergency_assistance.php) fetched by the reader on 3 Dec 2026; the rebuilt _dist paragraph matches build-guides.py.
+
+- "The City's list of documents includes a mortgage delinquency notice, a pending court order for eviction, or a 10-day or 5-day delinquency notice for someone seeking help with overdue rent, and says a referral from a housing counseling agency is required." | Source (What are the eligibility requirements? > Documentation requirements): "Mortgage Delinquency Notice, Pending court order for eviction, or 10/5 Day Delinquency Notice for an individual seeking delinquent rental assistance. Referral from the Housing Counseling Agency required." | Same scope (the 10/5-day notice tied to rent, as the source ties it; "required" now carried, as recommended); no quotation marks, paraphrase holds.
+- "For rent or mortgage help, if your parent is more than one month behind, or the monthly mortgage is above the program's maximum payment, the City says you must first pay or arrange to pay the difference before it can help." | Source (Rental & Mortgage Assistance): "If you are more than one month delinquent, or your monthly mortgage exceeds the Emergency Assistance maximum payment level, you must first pay or make arrangements to pay the difference before assistance can be provided." | Same scope (rent and mortgage help only, as the heading limits it; the scope defect of 3ebaf69 is resolved; utilities, condo fees and food no longer read as covered by it).
+
+Quotations checked: 1. Claims scope-checked: 2. Scope defects: 0. Corrections required: 0.
+Corrections verified
