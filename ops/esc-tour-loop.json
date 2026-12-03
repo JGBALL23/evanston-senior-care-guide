@@ -13052,9 +13052,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd49BhSq5BA8C72iLR",
-   "utc": "2026-12-03T03:20Z",
+   "utc": "2026-12-03T03:23Z",
    "since_utc": "2026-12-03T02:27Z",
-   "productive_min": 58,
+   "productive_min": 63,
    "deliverables": [
     "publish_pr:#154",
     "research_report:ops/research/high-intent-referrers-2026-12-03.md",
@@ -18016,9 +18016,10 @@
     "open_prs": [
      127,
      151,
-     153
+     153,
+     158
     ],
-    "owner_open": 3,
+    "owner_open": 4,
     "cooldown_until_utc": "2026-12-05T17:38Z",
     "last_planned_utc": "2026-12-02T17:38Z",
     "last_plan_result": "Crawled the live site 2 Dec: sitemap 200 with 68 URLs, every page 200, every internal link (15 outside the sitemap) 200; Netlify 404s in the window were scanners (wp-admin, xmlrpc) and one /contact/ and /llms.txt probe; repository suites all pass on main + #150; check-citations with #151: only trul…"
@@ -18550,6 +18551,28 @@
    "exhausted_until_utc": "",
    "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-03T03:23Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "key": "frontier-f165",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "Read 3 Dec 2026: W3C 'PDF Techniques for WCAG 2.0' (all information reachable 'by means of the structure hierarchy'; 'The reading order of a PDF document is determined primarily by the tag order of document elements'; headings as H elements, PDF9); Section508.gov 'Create accessible PDFs' index (links only). Checked bo…",
+     "verdict": "act"
+    },
+    {
+     "utc": "2026-12-03T03:20Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "key": "frontier-f164",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: web search for Endeavor Health caregiver or dementia support groups and classes at or near Evanston Hospital found none on Endeavor's pages; Evanston groups found instead are the Alzheimer's Association group at Evanston Public Library (library event listings), groups hosted by senior living communities (A…",
+     "verdict": "drop"
+    },
     {
      "utc": "2026-12-03T03:20Z",
      "run": "cse_014eaiSd49BhSq5BA8C72iLR",
@@ -20163,28 +20186,6 @@
      "added": 0,
      "result": "Read 2 Dec 2026: House Doctors Chicago and North Shore, Aging in Place Services page (a grab-bar and home-modification trade with an Evanston address), and Amada Senior Care NorthShore, Evanston Home Care page; web results for in-home care and grab-bar installers in Evanston (mostly directories). Non-review trust elem…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-02T00:03Z",
-     "run": "cse_014eaiSdKB5Hd5Xjvw8HaKRZ",
-     "key": "frontier-f33",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "Sources read 2 Dec 2026 (UTC): four web searches (elder law Evanston Medicaid planning; Medicaid estate recovery elder law Skokie/Northbrook/Wilmette; one Northbrook firm by name; one Evanston firm by name; North Shore elder law excluding directories). Every result was a directory listing (Justia, Avvo, Cornell LII, O…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-01T22:31Z",
-     "run": "cse_014eaiSbFXVtg7VXSNa8GuMX",
-     "key": "frontier-l15",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 1,
-     "result": "Sources opened 1 Dec 2026 on ahrq.gov: the SHARE poster page (five steps; last reviewed September 2020), the SHARE user's guide for clinical teams (opening; patients include caregivers and family members), the current SHARE Approach page (last reviewed February 2026) and its fact sheet PDF (October 2024). Compared wit…",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -23884,9 +23885,14 @@
      "evidence": "F118 and F126 read Northwestern's and Rush's family programmes; Endeavor's Evanston Hospital programmes have not been read; ACQ-443 found Endeavor's hospitals publish no email for case management.",
      "output": "Note; one sourced line on a live guide by review PR (allowed host permitting) or a verdict.",
      "why": "Families at the hospital stage are the closest to a move.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T03:19Z",
-     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR"
+     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T03:20Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "added": 0,
+     "result": "3 Dec 2026: web search for Endeavor Health caregiver or dementia support groups and classes at or near Evanston Hospital found none on Endeavor's pages; Evanston groups found instead are the Alzheimer's Association group at Evanston Public Library (library event listings), groups hosted by senior living communities (Alzheimer's Association Community Resource Finder; never named or recommended on our site), and the City's Dementia Friendly Evanston resources page, which the memory care guide now cites (PR #152, live with package #154, merged 3 Dec). Pointing families to the Alzheimer's Associa…"
     },
     {
      "id": "F165",
@@ -23896,9 +23902,14 @@
      "evidence": "I04 (1 Dec) checked the printables for legibility, not accessibility; both are linked from many guides and outreach emails.",
      "output": "Note; one fix PR to the PDF generators if a simple property (title, language, tags) is missing, or 'nothing to apply'.",
      "why": "Screen-reader users and people who enlarge text should be able to use the free printables.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T03:19Z",
-     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR"
+     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T03:23Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "added": 0,
+     "result": "Read 3 Dec 2026: W3C 'PDF Techniques for WCAG 2.0' (all information reachable 'by means of the structure hierarchy'; 'The reading order of a PDF document is determined primarily by the tag order of document elements'; headings as H elements, PDF9); Section508.gov 'Create accessible PDFs' index (links only). Checked both printables on main with pdfinfo/pdffonts/pdftotext: both titled and with embedded fonts and selectable text, both 'Tagged: no'; the checklist's letter-spaced wordmark extracts as 'E VA N S TO N'. Fixed now: PR #158 (claude/tagged-who-to-call-pdf) sets tagged: true in tools/who…"
     },
     {
      "id": "F166",
