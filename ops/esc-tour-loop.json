@@ -14464,8 +14464,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T18:09Z",
-   "since_utc": "2026-12-03T18:09Z"
+   "utc": "2026-12-03T18:11Z",
+   "since_utc": "2026-12-03T18:09Z",
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -20393,6 +20394,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T18:11Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f386",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: PBS Frontline Gawande interview (questions on priorities, goals, fears, trade-offs; all applied to serious illness, none to a move); New Yorker 'Letting Go' could not be fetched; main: assisted-living-evanston already asks what matters most (PR #145, AHRQ), ACQ-420 queued for VA priorities guide. Drop…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T18:08Z",
      "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
      "key": "frontier-f385",
@@ -22018,17 +22030,6 @@
      "added": 0,
      "result": "3 Dec 2026: tried to read the Secretary of State's older-driver and Request for Driver Review pages: curl to www.ilsos.gov fails (HTTP/2 INTERNAL_ERROR; HTTP/1.1 timeout), WebFetch 403, web search returns only ilga.gov rule texts (1030.15, 1030.16) and no ilsos page with the form. Candidate 'May guides cite ilsos.gov?…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T07:01Z",
-     "run": "cse_014eaiSehRZVPBhsE8EPdaa6",
-     "key": "frontier-f241",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "3 Dec 2026: opened every outside content link (22) on the four live pages package #154 changed, from the live site with a browser agent: all 200 and on the named page (ftp.ilga.gov 4.04, 9/10, 9/75, 9/90, 9/150 and three Part 295 sections confirmed by heading; IDPH, IDoA, City of Evanston, Medicare.gov pages by title)…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -29481,9 +29482,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'gawande' and 'being mortal' appear in no question or note.",
      "output": "One post text or a candidate guide line under the live-page limit, or 'not applied'.",
      "why": "The conversation inside the family comes before any tour; helping it start helps the family reach the decision.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T18:08Z",
-     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6"
+     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T18:11Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 0,
+     "result": "Read 3 Dec 2026: PBS Frontline Gawande interview (questions on priorities, goals, fears, trade-offs; all applied to serious illness, none to a move); New Yorker 'Letting Go' could not be fetched; main: assisted-living-evanston already asks what matters most (PR #145, AHRQ), ACQ-420 queued for VA priorities guide. Drop: scope is serious-illness treatment, hosts not allowed, idea already live from an in-scope source. Notes ops/strategy/F386-gawande-questions.md."
     },
     {
      "id": "F387",
