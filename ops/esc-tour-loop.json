@@ -13157,19 +13157,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSen4rNcMdnXbztr96W",
-   "utc": "2026-12-03T05:24Z",
+   "utc": "2026-12-03T05:25Z",
    "since_utc": "2026-12-03T03:57Z",
-   "productive_min": 33,
+   "productive_min": 34,
    "deliverables": [
     "map_item:S2, R1, SC5",
     "verification:main b7e3a41",
     "publish_pr:#159",
     "publish_pr:#159"
-   ],
-   "current": {
-    "what": "explore:frontier:F190",
-    "since_utc": "2026-12-03T05:24Z"
-   }
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
@@ -18713,6 +18709,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T05:25Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "key": "frontier-f190",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: searched Evanston Public Library's site and catalog pages for caregiving or aging-parent reading lists, research guides or LibGuides: none found (search results were other libraries' lists: NYPL, Seattle, Wake County). EPL's memory-care page (epl.org/memory-care) answers 404 today; an EPL caregiving self-c…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T05:24Z",
      "run": "cse_014eaiSen4rNcMdnXbztr96W",
      "key": "frontier-f189",
@@ -20336,17 +20343,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 2 Dec 2026: McDowell et al. 2016 'A Guide for Creating a Fact Box' (MDM Policy & Practice, PMC full text); main's home-care-or-assisted-living-illinois and assisted-living-cost-illinois. Both give absolute whole-dollar medians from one source and year, the same monthly unit, the home-care hours basis, statewide s…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-02T05:36Z",
-     "run": "cse_014eaiSf7sUzjxM5qn5CNqCg",
-     "key": "frontier-f53",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "Read 2 Dec 2026: Endeavor Health Medicare resources page (monthly Medicare 101 seminars and broker tables, registration via a benefits-broker site; links only Medicare.gov, SSA, SHIP); Northwestern Medicine classes and events page (class finder by hospital, North Shore = Lake Forest; no Medicare/LTC session shown; no …",
      "verdict": "drop"
     }
    ],
@@ -24492,9 +24488,14 @@
      "evidence": "R2 (22 Nov) found library resource lists hold no outside guides across 10 libraries, but read their resource pages, not curated reading lists; EPL's social worker was read separately.",
      "output": "A verdict (act with one prepared suggestion through a published route, watch or drop).",
      "why": "A librarian's list is where a careful family member goes first.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T05:21Z",
-     "added_by": "cse_014eaiSen4rNcMdnXbztr96W"
+     "added_by": "cse_014eaiSen4rNcMdnXbztr96W",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T05:25Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "added": 0,
+     "result": "3 Dec 2026: searched Evanston Public Library's site and catalog pages for caregiving or aging-parent reading lists, research guides or LibGuides: none found (search results were other libraries' lists: NYPL, Seattle, Wake County). EPL's memory-care page (epl.org/memory-care) answers 404 today; an EPL caregiving self-care event is a past one-off. The City's Dementia Friendly Evanston page (already cited, map L14) is the local list that exists. DROP: no curated EPL list to join, consistent with R2 (22 Nov, 10 libraries); the library's social worker route was read separately. Reopen if EPL publi…"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
