@@ -14249,7 +14249,7 @@
    "holder": "cse_014eaiScRfyH4YksxzjLfbN7",
    "utc": "2026-12-03T10:23Z",
    "since_utc": "2026-12-03T09:45Z",
-   "productive_min": 29,
+   "productive_min": 30,
    "deliverables": [
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md"
@@ -20001,6 +20001,17 @@
     {
      "utc": "2026-12-03T10:23Z",
      "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "key": "frontier-f306",
+     "avenue": "frontier",
+     "lane": "search",
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: read Medicare.gov dental, hearing aids and eyeglasses pages; the Medicare guide already quotes that Original Medicare doesn't cover 'some vision, hearing and dental services' that Advantage plans may offer, with ask-the-plan advice. A separate list would lengthen a page under measurement (PJ01, #167). Drop…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-03T10:23Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
      "key": "frontier-f305",
      "avenue": "frontier",
      "lane": "technical",
@@ -21628,17 +21639,6 @@
      "added": 0,
      "result": "Read 3 Dec 2026: W3C 'PDF Techniques for WCAG 2.0' (all information reachable 'by means of the structure hierarchy'; 'The reading order of a PDF document is determined primarily by the tag order of document elements'; headings as H elements, PDF9); Section508.gov 'Create accessible PDFs' index (links only). Checked bo…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T03:20Z",
-     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
-     "key": "frontier-f164",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "3 Dec 2026: web search for Endeavor Health caregiver or dementia support groups and classes at or near Evanston Hospital found none on Endeavor's pages; Evanston groups found instead are the Alzheimer's Association group at Evanston Public Library (library event listings), groups hosted by senior living communities (A…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -27759,9 +27759,14 @@
      "evidence": "Keyword search 3 Dec 2026: dental, hearing aid and eyeglasses appear in no question. medicare.gov is an allowed host.",
      "output": "One sourced line on the live guide as a review PR, or 'nothing to apply' with the reason.",
      "why": "Unexpected bills after a move are a reason families lose trust in the plan they made.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T10:21Z",
-     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T10:23Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "added": 0,
+     "result": "3 Dec 2026: read Medicare.gov dental, hearing aids and eyeglasses pages; the Medicare guide already quotes that Original Medicare doesn't cover 'some vision, hearing and dental services' that Advantage plans may offer, with ask-the-plan advice. A separate list would lengthen a page under measurement (PJ01, #167). Drop. Note ops/strategy/F306-dental-hearing-vision.md."
     },
     {
      "id": "F307",
