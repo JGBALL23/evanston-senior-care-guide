@@ -211,3 +211,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F558 peak-end rule (Kahneman), 3 Dec 2026: drop (guides already end with a calm next step)
 - F559 AmeriCorps Seniors RSVP, 3 Dec 2026: drop (routes already prepared or covered)
 - F560 IDoA Aging Matters, 3 Dec 2026: drop (no submission route)
+- F561 retiree associations, 3 Dec 2026: drop (NEO already dropped; no other route)
