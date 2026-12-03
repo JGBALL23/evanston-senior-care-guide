@@ -12938,9 +12938,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd49BhSq5BA8C72iLR",
-   "utc": "2026-12-03T02:36Z",
+   "utc": "2026-12-03T02:37Z",
    "since_utc": "2026-12-03T02:27Z",
-   "productive_min": 10,
+   "productive_min": 11,
    "deliverables": [
     "publish_pr:#154"
    ]
@@ -18429,6 +18429,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-03T02:37Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "key": "frontier-f136",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 5,
+     "added": 0,
+     "result": "Inspected 3 Dec 2026 in Gmail (sent copies, full HTML) the five outreach sends of 3 Dec (Niles Township social services; Niles Senior Center follow-up; Northwestern HR Well-being re-send; Evanston RoundTable tip on Medicaid retroactive coverage; City of Evanston Senior Services follow-up). Clean: guide's own sender id…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T02:35Z",
      "run": "cse_014eaiSd49BhSq5BA8C72iLR",
      "key": "frontier-f135",
@@ -20051,17 +20062,6 @@
      "added": 0,
      "result": "Read 1 Dec 2026: Childtime of Evanston's school page (walked on a phone, nothing submitted: tour link in the header, address, phone and hours on top, 'choose your ideal date and time, then confirm'); Roycemore School /admissions (page not found, not read further); Cube Creative, 'Automating First Response' (26 Jun 202…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-01T17:01Z",
-     "run": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
-     "key": "frontier-l03",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "Read 1 Dec 2026: web results for 'senior living Evanston IL' (all directories; they name Trulee Evanston, The Merion, Avidor); walked on an iPhone-13 screen with non-GET requests blocked, no form filled: truleeevanston.com home and /contact/, threecrownspark.org home and /contact-us/life-plan-schedule-tour/, mather.co…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -23285,9 +23285,14 @@
      "evidence": "ops/operator-state commit 850cd25 (3 Dec 2026): 'two more outreach emails sent (RoundTable tip, City Senior Services follow-up), recorded'; INSPECT.md rota; 1 Dec inspection found redirect links and the wrong sender on 9 of 13 sends.",
      "output": "One line in inspect-log.md; a defect goes to the FOR THE OPERATOR line and the package.",
      "why": "INSPECT.md: what went out is checked the same day; the last defect went unseen for 13 days.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T02:36Z",
-     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR"
+     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T02:37Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "added": 0,
+     "result": "Inspected 3 Dec 2026 in Gmail (sent copies, full HTML) the five outreach sends of 3 Dec (Niles Township social services; Niles Senior Center follow-up; Northwestern HR Well-being re-send; Evanston RoundTable tip on Medicaid retroactive coverage; City of Evanston Senior Services follow-up). Clean: guide's own sender identity on all five; every link a plain evanstonseniorcareguide.com address with its tag, no google.com/url; each opened with curl (200) and delivers what the email promises (quoted HFS sentence on the Medicaid pending guide; IDPH 2026-2029 plan, dementia-training hours, Supportiv…"
     },
     {
      "id": "F137",
