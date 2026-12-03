@@ -379,13 +379,13 @@
   },
   {
    "id": "ACQ-421",
-   "task": "Add two sourced sentences to the live guide illinois-medicaid-long-term-care: HFS's 'There is no penalty for applying, even if you are not found eligible.' and 'The Application for Benefits Eligibility (ABE) at ABE.Illinois.gov is the State of Illinois' Official website for applying for and managing Medical, SNAP and Cash benefits.'; review PR in a free live-page slot, reader-checked",
+   "task": "Add two sourced sentences to the live guide illinois-medicaid-long-term-care: HFS's 'There is no penalty for applying, even if you are not found eligible.' and 'The Application for Benefits Eligibility (ABE) at ABE.Illinois.gov is the State of Illinois' Official website for applying for and managing Medical, SNAP and Cash benefits.'; review PR in a free live-page slot, reader-checked ALSO in the same commit (added 3 Dec 2026, F185; one round per page): in 'How to apply', one sourced passage for an adult child applying for a parent, from the ABE application page (abe.illinois.gov/access/jsp/access/ABApplyWithoutAccount.jsp, read 3 Dec 2026): 'An approved representative means you give permission for this person (1) to sign your application for you, (2) to receive official information about this application, and (3) to act for you on all matters with this agency. It is not necessary to be an Approved Representative to help someone complete this application to apply for benefits.' and, scoped as the page scopes it, that an applicant who is 'mentally and physically able to apply' and wants someone else to apply 'must attach a written statement that gives the person permission'.",
    "workstream": "search",
    "lane": "search",
    "source": "plan",
    "key": "improve:medicaid-ltc-apply-no-penalty",
    "priority": 2,
-   "evidence": "ops/strategy/F81-hfs-medicaid-customer-guide.md: HFS Medicaid Customer Guide apply and manage pages read 2 Dec 2026",
+   "evidence": "ops/strategy/F81-hfs-medicaid-customer-guide.md: HFS Medicaid Customer Guide apply and manage pages read 2 Dec 2026; ABE application page (abe.illinois.gov), Approved Representative section and signature terms, read 3 Dec 2026 (F185)",
    "expected_tour_acquisition_value": "families unsure whether a parent qualifies are told by the state to apply and where; keeps the Medicaid path open for families choosing care",
    "impact": 3,
    "confidence": 4,
@@ -13157,9 +13157,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSen4rNcMdnXbztr96W",
-   "utc": "2026-12-03T05:21Z",
+   "utc": "2026-12-03T05:22Z",
    "since_utc": "2026-12-03T03:57Z",
-   "productive_min": 26,
+   "productive_min": 28,
    "deliverables": [
     "map_item:S2, R1, SC5",
     "verification:main b7e3a41",
@@ -18709,6 +18709,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T05:22Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "key": "frontier-f185",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: ABE 'Apply Without Account' application page (abe.illinois.gov): Approved Representative section ('(1) to sign your application for you, (2) to receive official information about this application, and (3) to act for you on all matters with this agency. It is not necessary to be an Approved Representat…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T05:21Z",
      "run": "cse_014eaiSen4rNcMdnXbztr96W",
      "key": "frontier-f184",
@@ -20332,17 +20343,6 @@
      "candidates": 2,
      "added": 0,
      "result": "Read 2 Dec 2026 (public pages, nothing submitted): Three Crowns Park resources page and assisted living FAQ; The Mather home, 'Guide to The Mather', 'Around Evanston'; Mather parent site. Both gate family resources behind a form; no outside resource list, no independent guide linked, no suggestion route. Candidates: (…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-02T05:17Z",
-     "run": "cse_014eaiSf7sUzjxM5qn5CNqCg",
-     "key": "frontier-f48",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 2 Dec 2026: NPR Training 'How to develop a strong, sustainable local newsletter'; Lenfest 'Using Newsletters to Drive Loyalty' (Medill retention post and Shorenstein summary unreachable). Rhythm, cadence and identity-specific issues need a send channel (new personal data: Joseph's, L08). One data-free carry-over:…",
      "verdict": "watch"
     }
    ],
@@ -24403,9 +24403,14 @@
      "evidence": "Both guides are live; ABE's own help pages for applying on someone's behalf have not been read (F81 read the HFS customer guide).",
      "output": "Note; one sourced addition by review PR (outside the 28-day rule) or 'nothing to apply'.",
      "why": "A family that cannot finish the Medicaid application cannot pay for the move.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T05:21Z",
-     "added_by": "cse_014eaiSen4rNcMdnXbztr96W"
+     "added_by": "cse_014eaiSen4rNcMdnXbztr96W",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T05:22Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "added": 0,
+     "result": "Read 3 Dec 2026: ABE 'Apply Without Account' application page (abe.illinois.gov): Approved Representative section ('(1) to sign your application for you, (2) to receive official information about this application, and (3) to act for you on all matters with this agency. It is not necessary to be an Approved Representative to help someone complete this application') and the signature terms (an applicant 'mentally and physically able to apply' who wants someone else to apply 'must attach a written statement'); HFS 'Introduction to ABE' PDF (2013, appendix on appointing an Approved Representative…"
     },
     {
      "id": "F186",
