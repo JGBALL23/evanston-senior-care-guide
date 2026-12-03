@@ -14463,9 +14463,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdVmJKE6g4NmuriKa6",
-   "utc": "2026-12-03T17:52Z",
+   "utc": "2026-12-03T17:53Z",
    "since_utc": "2026-12-03T17:42Z",
-   "productive_min": 8
+   "productive_min": 9
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -20360,6 +20360,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T17:53Z",
+     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "key": "frontier-f361",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "F361 drop, 3 Dec 2026. Read: aplaceformom.com/ai-info (serves families; paid by communities and home care providers); APFM partnercentral page 404; Caring.com partner and how-we-make-money pages and Seniorly partners/communities via search (addressed to paying providers). The directories' professional reach is paid ac…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T17:52Z",
      "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
      "key": "frontier-f363",
@@ -21985,17 +21996,6 @@
      "added": 0,
      "result": "3 Dec 2026: JCFS Chicago's home page renders its content by script (nothing about older adults readable by curl); a site-restricted search shows JCFS's caregiver offers are for families of children and adults with intellectual and developmental disabilities (respite stipend, West Rogers Park), plus older-adult grief g…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T05:43Z",
-     "run": "cse_014eaiSen4rNcMdnXbztr96W",
-     "key": "frontier-f216",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 1,
-     "result": "Read 3 Dec 2026: IDoA SHIP 'Medicare Choices' booklet (2026 edition, PDF of 19 Feb 2026), section 'The IL Medigap Birthday Law' (65 to 75 with an existing Medigap policy; 45 days from each birthday; any policy with the same company or an affiliate with equal or lesser benefits; no denial, conditions or pricing on heal…",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -29018,9 +29018,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'referral partner' and 'professional referral' appear in no question; S02 and S05 read lead sources from the business side, not the directories' professional pages.",
      "output": "One change to the prepared professional outreach or a proposal in ops/proposals/, or 'not applied' with the rule that stops it.",
      "why": "Directories win the top results and the professionals; knowing what they offer professionals shows what a free guide can honestly offer instead.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T17:44Z",
-     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6"
+     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T17:53Z",
+     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "added": 0,
+     "result": "F361 drop, 3 Dec 2026. Read: aplaceformom.com/ai-info (serves families; paid by communities and home care providers); APFM partnercentral page 404; Caring.com partner and how-we-make-money pages and Seniorly partners/communities via search (addressed to paying providers). The directories' professional reach is paid account executives, not a free tool page; our texts already state free and no referral fees. Note ops/strategy/F361-directories-professional-pages.md."
     },
     {
      "id": "F362",
@@ -29061,6 +29066,30 @@
      "why": "Group members pass on a post that already helped them; a post that only links out travels less.",
      "status": "open",
      "added_utc": "2026-12-03T17:50Z",
+     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6"
+    },
+    {
+     "id": "F365",
+     "priority": 3,
+     "lever": "teacher: Heath brothers, bright spots",
+     "question": "LEARN. TEACHER (well-known authors, not read: Chip and Dan Heath, 'Switch', the 'find the bright spots' idea, from their own site heathbrothers.com and its free resources). Our scoreboard has a few bright spots (the only tagged links that brought genuine visitors; the referral emails that drew a reply). What do they share that the others lack, and what one change to the next prepared email or post text copies it?",
+     "evidence": "Keyword search 3 Dec 2026: 'bright spots' and 'shrink the change' appear in no question or note; F115 read the Heaths' 'Made to Stick', not 'Switch'.",
+     "output": "One change to a prepared email or post text in ops/proposals/ or growth.json, or 'not applied' with the reason.",
+     "why": "Copying what already worked once is cheaper and surer than inventing a new channel.",
+     "status": "open",
+     "added_utc": "2026-12-03T17:52Z",
+     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6"
+    },
+    {
+     "id": "F366",
+     "priority": 3,
+     "lever": "company: Airbnb host guidance on first …",
+     "question": "LEARN. COMPANY (big company: Airbnb's own Resource Centre for hosts, articles on writing a listing and answering a first inquiry). How does Airbnb teach hosts to make a stranger's first small step (an inquiry) feel safe and easy, and which one mechanism fits the text a family reads right after our guides' tour link (never the form's fields, consent or privacy text)?",
+     "evidence": "Keyword search 3 Dec 2026: 'airbnb' appears in no question or note.",
+     "output": "A candidate for the next conversion change under PJ05's counts, or 'not applied' with the 30-visitor rule named.",
+     "why": "Airbnb turns strangers into booked visits at scale and publishes how it coaches the people who answer them.",
+     "status": "open",
+     "added_utc": "2026-12-03T17:52Z",
      "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6"
     }
    ],

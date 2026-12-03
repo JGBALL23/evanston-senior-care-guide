@@ -162,3 +162,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F358 (3 Dec 2026): Rogers, opinion leaders and homophily; drop (every opinion-leader role already judged: R8, F292, F138, L14, D15, F346).
 - F359 (3 Dec 2026): university gerontology programs (Northwestern, Loyola, NEIU); drop (no family-facing resource list or general address; contacts are named faculty).
 - F363 (3 Dec 2026): HubSpot topic clusters; act (ACQ-502: three cluster guides link to the Medicare hub, from 4 Dec).
+- F361 (3 Dec 2026): directories' professional referral pages (A Place for Mom, Caring.com, Seniorly); drop (pages sell to paying providers; reach into hospitals is paid staff).
