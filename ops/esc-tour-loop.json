@@ -14760,9 +14760,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T19:29Z",
+   "utc": "2026-12-03T19:30Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 81,
+   "productive_min": 82,
    "deliverables": [
     "publish_pr:PR #169",
     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
@@ -20701,6 +20701,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T19:30Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f440",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "3 Dec 2026: web search found no IRTA unit or NARFE chapter for Evanston or north Cook (other units: McHenry, DuPage; RTAC Chicago; a Skokie retired educators group only as a name). irtaonline.org (curl): related websites are government and pension sites only; no unit list, no aging resources, no suggestion route. narf…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T19:29Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f439",
@@ -22332,17 +22343,6 @@
      "candidates": 3,
      "added": 0,
      "result": "3 Dec 2026: web search for Evanston/Skokie outpatient PT/OT and fall-prevention clinics; results are hospital-system departments (Northwestern Medicine rehab and its Community Fall Prevention and Balance Program, Endeavor Health) and national chains (NovaCare, ATI, Luna in-home PT). None publishes an outside resource …",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T10:09Z",
-     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
-     "key": "frontier-f288",
-     "avenue": "frontier",
-     "lane": "search",
-     "candidates": 1,
-     "added": 0,
-     "result": "3 Dec 2026: read Saint Francis Hospital Evanston's GEDA news page (bronze, Oct 2025) and search results on ACEP GEDA near Evanston. The page names staff, equipment and screenings, no family-facing step (no social work, transition or follow-up described); acep.org and hospital sites are not allowed citation hosts; nami…",
      "verdict": "drop"
     }
    ],
@@ -30714,9 +30714,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'narfe', 'retired teachers', 'league of women voters' and 'aauw' appear in no question and no note in ops/strategy (contents checked); 'IRTA' once in passing in task text; 'retiree' only for university emeriti (dropped).",
      "output": "An organization added to the referral map with its route, one email text for the operator if a route is published, or 'not applied' with the reason.",
      "why": "REACH: retiree associations reach older Evanston residents and their spouses through newsletters they read, at the age when the move-or-stay question starts.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T19:22Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T19:30Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 0,
+     "result": "3 Dec 2026: web search found no IRTA unit or NARFE chapter for Evanston or north Cook (other units: McHenry, DuPage; RTAC Chicago; a Skokie retired educators group only as a name). irtaonline.org (curl): related websites are government and pension sites only; no unit list, no aging resources, no suggestion route. narfe.org/chapters is a script search; not used. Nothing applied. Reopen if a unit or chapter covering Evanston publishes a public newsletter or program list. Note ops/strategy/F440-retiree-associations.md."
     },
     {
      "id": "F441",
@@ -30776,6 +30781,18 @@
      "why": "REACH: a forwarded link is only passed on again if the stranger who opens it finds their answer at once.",
      "status": "open",
      "added_utc": "2026-12-03T19:29Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F446",
+     "priority": 3,
+     "lever": "company: U.S. News Best Senior Living",
+     "question": "LEARN. COMPANY (U.S. News & World Report's 'Best Senior Living' pages, read as a family searching 'assisted living Evanston IL': its methodology page and its Evanston or North Shore results page). What does a family see first, how does it say its ratings are made (resident and family surveys), what does it ask a family to do next (a request form, a phone number, nothing), and what does it say happens after? Only what its own public pages say; no form is filled. Then name one thing about how we explain our own sourcing and independence that their page makes clearer or less clear, without ranking or recommending any community.",
+     "evidence": "Keyword search 3 Dec 2026: 'u.s. news', 'usnews' and 'senioradvisor' appear in no question and no note in ops/strategy (contents checked); the national directories read so far are A Place for Mom, Caring.com and Seniorly.",
+     "output": "A task or one ready post text changed about how the guide explains its sourcing, or 'not applied' with the reason.",
+     "why": "A family comparing sources decides whom to trust before it decides whom to tour with; a big name sets what 'independent' looks like to them.",
+     "status": "open",
+     "added_utc": "2026-12-03T19:30Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
     }
    ],
