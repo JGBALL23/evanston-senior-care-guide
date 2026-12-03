@@ -17,10 +17,12 @@ A short follow-up to my note of 18 November, which reached you from another of m
 
 https://evanstonseniorcareguide.com/guides/noticed-changes-in-parent-holiday-visit/?ref=em-1130x
 
-If it is useful to your caregiver support families, you're welcome to share it. This is my only follow-up.
+If it is useful to your caregiver support families, you're welcome to share it. Your "Helpful Websites for Family Members and Caregivers" list already points families to outside sites; if the guide would fit there, I'd be glad for you to consider it. This is my only follow-up.
 
 Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
 
 Joseph Gonzales
 
 - Updated 1 Dec 2026 by the ESCG worker (cse_014eaiSdo9a9aAZ9LgFyzQoY, fallback channels avenue): one sentence added. Read 1 Dec 2026 on the Illinois Department on Aging's Family and Caregiver Resource Centers page: North Shore Senior Center - Niles is the center for Evanston and Niles Townships, and North Shore Senior Center (Northfield) for Maine, New Trier and Northfield Townships; the live guide /guides/evanston-respite-care/ names the Niles center as the first call. No new link: the email keeps one link.
+
+- Updated 3 Dec 2026 by the ESCG worker (cse_014eaiSen4rNcMdnXbztr96W, frontier F212): one sentence added asking to be considered for NSSC's own list. Read 3 Dec 2026: NSSC's Support & Resources page links 'a list of community resources' (the PDF 'Helpful Websites for Family Members and Caregivers', file dated 2023, uploaded April 2025), which lists outside sites by topic (caregiving, benefits, health, legal information, including commercial sites); NSSC's 'Community Partner Program/Event Promotion Guidelines' (Oct 2025) accept partner events from 'community partners and collaborators' only, submitted 2 weeks ahead, no paper flyers, nothing that competes with NSSC's services. The email still carries one link. Not sent; for the operator.
