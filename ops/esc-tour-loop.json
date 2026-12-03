@@ -603,19 +603,19 @@
    "note": "3 Dec 2026: today's three live-page slots are used; takes a later slot (4 Dec has ACQ-464 and ACQ-465 first)."
   },
   {
-   "id": "ACQ-472",
+   "id": "ACQ-474",
    "task": "Verify the corrections to illinois-parent-unsafe-driving-family-report",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify:illinois-parent-unsafe-driving-family-report:6f7436c",
+   "key": "verify:illinois-parent-unsafe-driving-family-report:eb11243",
    "priority": 1,
-   "evidence": "commit 6f7436c on claude/guide-parent-driving-illinois (PR #163)",
+   "evidence": "commit eb11243 on claude/guide-parent-driving-illinois (PR #163)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-03T07:03Z"
+   "found_utc": "2026-12-03T07:05Z"
   }
  ],
  "completed": [
@@ -12814,6 +12814,49 @@
    },
    "done_utc": "2026-12-03T07:03Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-472",
+   "task": "Verify the corrections to illinois-parent-unsafe-driving-family-report",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:illinois-parent-unsafe-driving-family-report:6f7436c",
+   "priority": 1,
+   "evidence": "commit 6f7436c on claude/guide-parent-driving-illinois (PR #163)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-03T07:03Z",
+   "result": "Fresh reader checked 6f7436c: C1, C3, A1-A4 and the two-set limit in C2 hold in scope; quotecheck 16/16. Reopened: C2 deadline is prior to the final day of the 10-day grace period, not before it ends. Fix queued as one task.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/illinois-parent-unsafe-driving-family-report.md"
+   },
+   "done_utc": "2026-12-03T07:05Z"
+  },
+  {
+   "id": "ACQ-473",
+   "task": "Correct illinois-parent-unsafe-driving-family-report: apply the reader check reopening (C2 deadline) in one commit on PR #163",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:illinois-parent-unsafe-driving-family-report:2",
+   "priority": 1,
+   "evidence": "ops/reviews/illinois-parent-unsafe-driving-family-report.md (verdict publish-ready after corrections, 3 Dec 2026)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "every correction and addition applied with its source sentence in one commit; build, suites and quotecheck pass; one verify task queued",
+   "status": "done",
+   "found_utc": "2026-12-03T07:05Z",
+   "result": "C2 deadline now reads before the last day of that grace period (1030.15(b) prior to the final day of the 10-day grace period), commit eb11243 on PR #163. Build, test.js 768/768, check-guides 5151/5151, paying_nav 365/365, quotecheck 16/16.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "PR #163 commit eb11243"
+   },
+   "done_utc": "2026-12-03T07:05Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -12824,7 +12867,7 @@
   "picked": "ACQ-418 done, ACQ-419 done, ACQ-459 done, ACQ-460 done, ACQ-461 done, ACQ-462 done, ACQ-463 done, ACQ-466 done, ACQ-467 done, ACQ-464 waiting (4 Dec slot), ACQ-465 waiting, ACQ-468 waiting",
   "why": "Worked: PR #161 (who-to-call caregiver, emergency-bill and Premise Alert lines) and #162 (home health agency choice) built, reader-verified after 3 scope fixes, added to package #159; frontier F235-F240 answered, 3 tasks queued for 4 Dec slots"
  },
- "last_verified_action": "ACQ-471 done 2026-12-03T07:03Z: Applied all three corrections (C1 'sufficient information' quoted, C2 extra re-test dates need notice before the grace period ends with a letterhead statement …",
+ "last_verified_action": "ACQ-473 done 2026-12-03T07:05Z: C2 deadline now reads before the last day of that grace period (1030.15(b) prior to the final day of the 10-day grace period), commit eb11243 on PR #163. Build…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -13701,17 +13744,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSehRZVPBhsE8EPdaa6",
-   "utc": "2026-12-03T07:03Z",
+   "utc": "2026-12-03T07:05Z",
    "since_utc": "2026-12-03T06:46Z",
-   "productive_min": 4,
+   "productive_min": 6,
    "deliverables": [
     "guide:PR #163, commit db1612a",
     "review_packet:ops/reviews/illinois-parent-unsafe-driving-family-report.md",
-    "correction:PR #163 commit 6f7436c"
+    "correction:PR #163 commit 6f7436c",
+    "verification:ops/reviews/illinois-parent-unsafe-driving-family-report.md",
+    "correction:PR #163 commit eb11243"
    ],
    "current": {
-    "what": "ACQ-472",
-    "since_utc": "2026-12-03T07:03Z"
+    "what": "ACQ-474",
+    "since_utc": "2026-12-03T07:05Z"
    }
   },
   "monitor": {
@@ -19374,6 +19419,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T07:04Z",
+     "run": "cse_014eaiSehRZVPBhsE8EPdaa6",
+     "key": "frontier-f242",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: tried to read the Secretary of State's older-driver and Request for Driver Review pages: curl to www.ilsos.gov fails (HTTP/2 INTERNAL_ERROR; HTTP/1.1 timeout), WebFetch 403, web search returns only ilga.gov rule texts (1030.15, 1030.16) and no ilsos page with the form. Candidate 'May guides cite ilsos.gov?…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-03T07:01Z",
      "run": "cse_014eaiSehRZVPBhsE8EPdaa6",
      "key": "frontier-f241",
@@ -21005,17 +21061,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 3 Dec 2026: Purdue OWL 'The Inverted Pyramid' (Poynter refused); main short answers of does-medicare-pay-for-senior-care, va-caregiver-support-program, illinois-benefit-access-program; IDoA license-plate-discount page. Nothing to apply: all three lead with the direct answer; the plate discount amount is not on th…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T00:03Z",
-     "run": "cse_014eaiSefhcnKu5jfAwCB111",
-     "key": "frontier-f96",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: NN/g 'FAQs Still Deliver Great Value' (summary, objections, strategic value); main _dist/assisted-living-evanston/ headings; 2 Dec Search Console read. Nothing to apply: the only evidenced local question (cost) has its own question-shaped h2; an FAQ block would need invented questions, which the sourc…",
      "verdict": "drop"
     }
    ],
@@ -26047,9 +26092,14 @@
      "evidence": "ACQ-469 (3 Dec 2026) built the driving guide from ilga.gov texts only; its 'could not verify' paragraph says the form and filing steps are on the Secretary of State's site, which is not an allowed citation host.",
      "output": "Note; if the office's page holds family-critical facts the law does not, one lettered decision 'May guides cite ilsos.gov?' with the evidence, or 'nothing to apply'.",
      "why": "A family that wants to act needs the form and the address, not only the statute.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T07:00Z",
-     "added_by": "cse_014eaiSehRZVPBhsE8EPdaa6"
+     "added_by": "cse_014eaiSehRZVPBhsE8EPdaa6",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T07:04Z",
+     "run": "cse_014eaiSehRZVPBhsE8EPdaa6",
+     "added": 0,
+     "result": "3 Dec 2026: tried to read the Secretary of State's older-driver and Request for Driver Review pages: curl to www.ilsos.gov fails (HTTP/2 INTERNAL_ERROR; HTTP/1.1 timeout), WebFetch 403, web search returns only ilga.gov rule texts (1030.15, 1030.16) and no ilsos page with the form. Candidate 'May guides cite ilsos.gov?' not raised: no page read to show it holds facts the rules lack. WATCH: reopens when a session or the operator's browser can read ilsos.gov (operator: the Request for Driver Review form page and where it is sent)."
     },
     {
      "id": "F243",
