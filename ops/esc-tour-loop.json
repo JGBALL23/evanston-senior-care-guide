@@ -13328,7 +13328,11 @@
     "publish_pr:#159",
     "research_report:ops/research/resource-lists-2026-12-03.md",
     "research_report:ops/research/resource-lists-2026-12-03.md"
-   ]
+   ],
+   "current": {
+    "what": "explore:frontier:F229",
+    "since_utc": "2026-12-03T05:51Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
@@ -18872,6 +18876,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T05:51Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "key": "frontier-f228",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: EvanstonCareNetwork.org rendered in Playwright (curl had returned an empty script page) as a parked GoDaddy domain ('evanstoncarenetwork.org is parked free') with search-ad links for senior care terms; the directory no longer exists. DROP. Applied the finding: the prepared Evanston Latinos email (em-1203l)…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T05:50Z",
      "run": "cse_014eaiSen4rNcMdnXbztr96W",
      "key": "frontier-f227",
@@ -20500,17 +20515,6 @@
      "candidates": 1,
      "added": 1,
      "result": "Read 2 Dec 2026: Medicare & You 2027 (medicare.gov 10050 PDF) p.3, 29-30, 37, 39, 59-60. Long-term care exclusion unchanged and already on does-medicare-pay-for-senior-care. Gap: Part B caregiver training (p.37) and GUIDE dementia model (p.39) missing from every live guide; passed gate as ACQ-423 improve:medicare-care…",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-02T07:13Z",
-     "run": "cse_014eaiSbtYxkZM2Yk27HK2j2",
-     "key": "frontier-f86",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 1,
-     "result": "Read 2 Dec 2026: CMS QSO-25-24-Hospitals (5 Sep 2025, cms.gov PDF), Appendix A A-0812 to A-0815, §482.43(d)(1)-(3): hospital must include a list of Medicare-participating HHAs/SNFs/IRFs/LTCHs, tell the patient or representative of their freedom to choose, not limit qualified providers, explain an unmet preference; pla…",
      "verdict": "act"
     }
    ],
@@ -25302,9 +25306,14 @@
      "evidence": "F224 (3 Dec): Evanston Latinos' list sends people to EvanstonCareNetwork.org 'to find support'; curl returned an empty script-rendered page.",
      "output": "A verdict (act with one prepared text or a listing request through its published route, watch or drop).",
      "why": "A local directory that Evanston organizations point families to is a lasting referral route.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T05:51Z",
-     "added_by": "cse_014eaiSen4rNcMdnXbztr96W"
+     "added_by": "cse_014eaiSen4rNcMdnXbztr96W",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T05:51Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "added": 0,
+     "result": "3 Dec 2026: EvanstonCareNetwork.org rendered in Playwright (curl had returned an empty script page) as a parked GoDaddy domain ('evanstoncarenetwork.org is parked free') with search-ad links for senior care terms; the directory no longer exists. DROP. Applied the finding: the prepared Evanston Latinos email (em-1203l) now tells them, as a courtesy, that this link on their list opens a parked page."
     },
     {
      "id": "F229",
