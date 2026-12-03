@@ -197,3 +197,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F543 Wirecutter trust pages, 3 Dec 2026: watch (host not readable here)
 - F544 starving crowd (Halbert), 3 Dec 2026: drop (December posts already follow the searched questions)
 - F545 Kaiser get-care page, 3 Dec 2026: drop (a directory; our assessment already serves the undecided)
+- F546 Conversation Project starter guide, 3 Dec 2026: act, first-step sentence in P-HP-1211
