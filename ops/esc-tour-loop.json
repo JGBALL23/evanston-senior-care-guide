@@ -1109,6 +1109,26 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-03T20:36Z",
    "note": "starts from current main after #170 (who-to-call printable link) merges or closes; never stacked on it"
+  },
+  {
+   "id": "ACQ-525",
+   "task": "At the 4 Dec package cut, put one line on the FOR THE OPERATOR line for the supervising session (the worker may not edit gates or ROUTINE.md on drafts): drafts' check-guides.js PRIMARY_HOSTS lists only medicare.gov, cms.gov, illinois.gov, va.gov, assets.carescout.com and irs.gov, while main's also allows ilga.gov, cityofevanston.org and thehacc.org; ROUTINE.md's allowed-host list on drafts lacks the same three. Effect: the 6 AM drafts routine cannot cite statutes or City/HACC pages that main accepts (DEMAND.md's couple topic was left 'Not drafted 2026-12-01' because ilga.gov was not allowed; the guide was later built on main as couple-different-care-needs-assisted-living-illinois, but its line still sits under DEMAND.md ## Open). Ask: sync drafts' gate and ROUTINE.md host list with main, and move the couple line to ## Done. Before the cut, re-check both files on drafts and main the same day; drop the line if already synced.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "drafts-gate-sync:20261203",
+   "evidence": "3 Dec 2026 (cse_014eaiSdbX5hV6nhVdpEYTtT): drafts@0da4815 check-guides.js PRIMARY_HOSTS = medicare.gov, cms.gov, illinois.gov, va.gov, assets.carescout.com, irs.gov; main@8bf3790 check-guides.js adds ilga.gov (comment: added 2026-11-04), cityofevanston.org and thehacc.org (2026-11-06); drafts ROUTINE.md lines 121-125 list the six only; DEMAND.md ## Open couple line 'Not drafted 2026-12-01: ... ilga.gov, which check-guides.js does not allow'; main build-guides.py has slug couple-different-care-needs-assisted-living-illinois.",
+   "expected_tour_acquisition_value": "the daily drafts routine can build guides on Illinois statute and City programs (move-in rules, contracts, local services) that families search for, instead of leaving them undrafted",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "the line is on the FOR THE OPERATOR line of the 4 Dec package, or dropped because the two files already match main",
+   "priority": 2,
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-03T20:38Z",
+   "not_before_utc": "2026-12-04T05:00Z",
+   "note": "output is a FOR THE OPERATOR line, written at the 4 Dec cut (window 05:00-10:30 UTC)"
   }
  ],
  "completed": [
@@ -14978,7 +14998,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdbX5hV6nhVdpEYTtT",
-   "utc": "2026-12-03T20:37Z",
+   "utc": "2026-12-03T20:38Z",
    "since_utc": "2026-12-03T20:14Z",
    "productive_min": 26,
    "deliverables": [
