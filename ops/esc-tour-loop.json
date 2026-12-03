@@ -12475,10 +12475,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-03T03:27Z",
-  "event": "Make controller: completion of cse_014eaiSd49BhSq5BA8C72iLR",
-  "picked": "none",
-  "why": "Worked: checked due work; nothing due before 04:50Z. stopped: no-worthwhile-work; resume: 05:00Z package cut"
+  "utc": "2026-12-03T06:15Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "picked": "ACQ-448 done, ACQ-449 done, ACQ-447 done, ACQ-450 done, ACQ-453 done, ACQ-454 done, ACQ-458 done, ACQ-417 done (#160), ACQ-452 done; added ACQ-451, 455, 456, 457 (waiting); ACQ-418, ACQ-419 ready for next session",
+  "why": "Worked: monitor, SC5, package #159 cut and recut (+#160 inspection guide, two readers), 52 frontier answers, NSSC and Evanston Latinos list asks; stopped: time; resume: ACQ-418/419 ready"
  },
  "last_verified_action": "ACQ-452 done 2026-12-03T06:12Z: Done inside ACQ-417's commit 9ed1bc6 / PR #160 (one round per page): the six staffing measures and the weekend total-nurse-staffing measure quoted from CMS's T…",
  "last_stop": {
@@ -13356,26 +13356,154 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSen4rNcMdnXbztr96W",
-   "utc": "2026-12-03T06:14Z",
-   "since_utc": "2026-12-03T03:57Z",
-   "productive_min": 77,
-   "deliverables": [
-    "map_item:S2, R1, SC5",
-    "verification:main b7e3a41",
-    "publish_pr:#159",
-    "publish_pr:#159",
-    "research_report:ops/research/resource-lists-2026-12-03.md",
-    "research_report:ops/research/resource-lists-2026-12-03.md",
-    "verification:ops/reviews/live/check-illinois-inspection-records.md",
-    "pr:#160",
-    "pr:#160"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSen4rNcMdnXbztr96W",
+    "start_utc": "2026-12-03T03:57Z",
+    "end_utc": "2026-12-03T06:15Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: monitor, SC5, package #159 cut and recut (+#160 inspection guide, two readers), 52 frontier answers, NSSC and Evanston Latinos list asks; stopped: time; resume: ACQ-418/419 ready",
+    "done": 9,
+    "changed": 31,
+    "tasks": "ACQ-448 done, ACQ-449 done, ACQ-447 done, ACQ-450 done, ACQ-453 done, ACQ-454 done, ACQ-458 done, ACQ-417 done (#160), ACQ-452 done; added ACQ-451, 455, 456, 457 (waiting); ACQ-418, ACQ-419 ready for next session",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-03T07:57Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 5.8,
+    "budget_used_hours_7d": 17.1,
+    "productive_min": 77,
+    "deliverables": [
+     "map_item:S2, R1, SC5",
+     "verification:main b7e3a41",
+     "publish_pr:#159",
+     "publish_pr:#159",
+     "research_report:ops/research/resource-lists-2026-12-03.md",
+     "research_report:ops/research/resource-lists-2026-12-03.md",
+     "verification:ops/reviews/live/check-illinois-inspection-records.md",
+     "pr:#160",
+     "pr:#160"
+    ],
+    "stop_reason": "time",
+    "considered": "Monitor (site 200 x4; 0 genuine visitors 17:12Z-05:05Z; 0 tour requests; 0 new replies); SC5 (0 reopened, S2/R1 updated); package cut 05:0xZ (#159 = #155-#158) and second cut (+#160, head ad36eb2); live-page slot 3 Dec: ACQ-417 done with two reader checks, ACQ-418/419 left (each needs build + reader, more than the 18 minutes left), ACQ-422-424 spread to 4-6 Dec; frontier F167-F233 answered (acts: F171a ombudsman meeting, F175 profile post, F181 January timing, F184/F194/F216/F222/F226 queued sourced additions, F185/F189/F197/F221/F227/F234 folded into due tasks, F212 NSSC list ask, F223 MA OEP post, F224 Evanston Latinos text); resource-list sweep ACQ-453/454; fallback resting until 15:27Z;…",
+    "resume_when": "now: ACQ-418 and ACQ-419 ready; then monitor ~17:05Z, ACQ-076 recheck 15:00Z, Joseph's merge of #159",
+    "sweep_due_left": [
+     "asset-gaps",
+     "publish-ready",
+     "search-console"
+    ],
+    "sessions_24h": 21,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 68,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 6,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f234",
+      "frontier-f233",
+      "frontier-f232",
+      "frontier-f231",
+      "frontier-f230",
+      "frontier-f229",
+      "frontier-f228",
+      "frontier-f227",
+      "frontier-f226",
+      "frontier-f225",
+      "frontier-f224",
+      "frontier-f223",
+      "frontier-f222",
+      "frontier-f221",
+      "frontier-f220",
+      "frontier-f219",
+      "frontier-f218",
+      "frontier-f217",
+      "frontier-f216",
+      "frontier-f215",
+      "frontier-f214",
+      "frontier-f213",
+      "frontier-f212",
+      "frontier-f211",
+      "frontier-f210",
+      "frontier-f209",
+      "frontier-f208",
+      "frontier-f207",
+      "frontier-f206",
+      "frontier-f205",
+      "frontier-f204",
+      "frontier-f203",
+      "frontier-f202",
+      "frontier-f201",
+      "frontier-f200",
+      "frontier-f199",
+      "frontier-f198",
+      "frontier-f197",
+      "frontier-f196",
+      "frontier-f195",
+      "frontier-f194",
+      "frontier-f193",
+      "frontier-f192",
+      "frontier-f191",
+      "frontier-f190",
+      "frontier-f189",
+      "frontier-f188",
+      "frontier-f187",
+      "frontier-f186",
+      "frontier-f185",
+      "frontier-f184",
+      "frontier-f183",
+      "frontier-f182",
+      "frontier-f181",
+      "frontier-f180",
+      "frontier-f179",
+      "frontier-f178",
+      "frontier-f177",
+      "frontier-f176",
+      "frontier-f175",
+      "frontier-f174",
+      "frontier-f173",
+      "frontier-f172",
+      "frontier-f171",
+      "frontier-f170",
+      "frontier-f169",
+      "frontier-f168",
+      "frontier-f167"
+     ],
+     "open_left": 5
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "ready tasks: ACQ-418, ACQ-419",
+     "frontier questions: 5",
+     "planning: build, conversion, distribution",
+     "sweep angles: asset-gaps, publish-ready, search-console",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScrsmu6Sz22iQfY26d",
     "start_utc": "2026-12-03T03:25Z",
@@ -18123,96 +18251,35 @@
     "projects_stepped": 1,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSe7Ws8vgQmthUHLCKE",
-    "start_utc": "2026-11-30T06:12Z",
-    "end_utc": "2026-11-30T06:38Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: 2 referrer follow-up drafts; new rehab-hospital vs nursing-home-rehab guide built, reader-verified, in package #114 (third cut); stopped: no-worthwhile-work; resume: backlog discovery 07:18Z",
-    "done": 10,
-    "changed": 16,
-    "tasks": "ACQ-301 done, ACQ-118 waiting_on_data (ilga.gov, postponement 5), ACQ-302 done, ACQ-303 done, ACQ-304 done, ACQ-305 done (reopened), ACQ-306 done, ACQ-307 done, ACQ-308 done, ACQ-309 done, ACQ-310 done",
-    "next": "no",
-    "wake_minutes": 30,
-    "next_due_utc": "2026-11-30T07:18Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.3,
-    "budget_used_hours_7d": 15.5,
-    "productive_min": 22,
-    "deliverables": [
-     "email_draft:Gmail drafts in threads 1a1f129632e71e43 and 1a1ef7c493e056b4; growth.json ready em-1130w, em-1130x",
-     "guide:drafts ff1259b",
-     "review_packet:ops/reviews/rehab-hospital-or-nursing-home-rehab-medicare.md",
-     "correction:drafts c997417",
-     "verification:ops/reviews/rehab-hospital-or-nursing-home-rehab-medicare.md (Reader check 2026-11-30)",
-     "correction:drafts 99bc0db",
-     "verification:ops/reviews/rehab-hospital-or-nursing-home-rehab-medicare.md (Reader check 2026-11-30 second)",
-     "correction:drafts 9fefaa8",
-     "verification:ops/reviews/rehab-hospital-or-nursing-home-rehab-medicare.md (Reader check third)",
-     "publish_pr:#110 4be42e8; #114 ad2f5fe"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "TOURS FIRST: (1) Facebook post texts ready for every slot to 5 Dec; PJ11's 7-8 Dec form-B text waits for the operator's answers on P-EDG-1205-B; (2) referrers: 2 Gmail drafts made (Chicago 30 Nov limit used), 7 more proposals wait for 1-2 Dec; (3) live pages: titles of medicare-home-health-care, estate-recovery, benefit-access, elder-abuse and MSP already match the 25 Nov Search Console queries (elder-abuse hotline examined 28 Nov); (4) new pages: one built today (rehab guide), the second slot left for the 6 AM routine. Plan build +1 then +0, conversion +0 (no step at 30 visitors); sweep asset-gaps +0; ACQ-118 ilga.gov still unreadable; Search Console read in the fire payload (25 Nov) alrea…",
-    "resume_when": "backlog discovery due 07:18Z and sweep live-accuracy 07:28Z; Gmail draft room 1 Dec; supervisor merge of #114",
-    "sweep_due_left": [],
-    "sessions_24h": 20,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-03T03:27Z",
-   "eligible_now": 0,
+   "written_utc": "2026-12-03T06:15Z",
+   "eligible_now": 8,
    "next_due": [
     {
-     "utc": "2026-12-03T04:50Z",
-     "what": "SC5"
+     "utc": "2026-12-03T07:57Z",
+     "what": "sweep angle draft-review"
     },
     {
-     "utc": "2026-12-03T05:00Z",
-     "what": "ACQ-447"
+     "utc": "2026-12-03T08:58Z",
+     "what": "sweep angle demand-questions"
     },
     {
-     "utc": "2026-12-03T05:00Z",
-     "what": "daily package cut"
+     "utc": "2026-12-03T15:00Z",
+     "what": "ACQ-076"
     },
     {
-     "utc": "2026-12-03T05:13Z",
+     "utc": "2026-12-03T15:00Z",
+     "what": "project step"
+    },
+    {
+     "utc": "2026-12-03T17:03Z",
      "what": "monitor"
     },
     {
-     "utc": "2026-12-03T05:37Z",
-     "what": "sweep angle search-console"
-    },
-    {
-     "utc": "2026-12-03T05:38Z",
-     "what": "sweep angle asset-gaps"
+     "utc": "2026-12-04T00:03Z",
+     "what": "sweep angle channel-yield"
     }
    ]
   },
@@ -18239,7 +18306,7 @@
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": []
   },
-  "next_discovery": "Next: SC5 04:50Z, daily package cut 05:00Z (ACQ-447 with #155-#158), F167-F172 from 05:00Z, monitor 05:13Z, live-page tasks ACQ-417-424 from 06:00Z, VA rate recheck ACQ-076 15:00Z. Waiting on the supervising session: IDPH Evanston rows for ACQ-444.",
+  "next_discovery": "Next: ACQ-418 (who-to-call sheet: caregiver line, Emergency Assistance and Premise Alert lines folded in, PDF kept consistent) and ACQ-419 (home health agency choice) are ready in the 3 Dec live-page slot; 6 L questions open (F234 answered; F235-F239). Package #159 (#155-#158, #160) waits for Joseph's merge; decision A asks whether (847) 570-3422 is still Westminster Place's line. Monitor due about 17:05Z; SC5 6 Dec; ACQ-076 VA rates recheck 15:00Z.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
