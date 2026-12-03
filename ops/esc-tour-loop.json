@@ -14953,7 +14953,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdbX5hV6nhVdpEYTtT",
-   "utc": "2026-12-03T20:17Z",
+   "utc": "2026-12-03T20:18Z",
    "since_utc": "2026-12-03T20:14Z",
    "productive_min": 3,
    "deliverables": [
@@ -20395,9 +20395,9 @@
      169
     ],
     "owner_open": 1,
-    "cooldown_until_utc": "2026-12-03T19:33Z",
-    "last_planned_utc": "2026-12-03T07:33Z",
-    "last_plan_result": "3 Dec 2026: drafts@e13ac4e has no guide slug that main b7e3a41 lacks; every reviewed page is live or inside package #159 (cut 07:10Z). No page qualifies for a new batch.",
+    "cooldown_until_utc": "2026-12-04T08:18Z",
+    "last_planned_utc": "2026-12-03T20:18Z",
+    "last_plan_result": "3 Dec 2026 20:20Z: drafts@0da4815 holds 2 slugs main lacks (incontinence-supplies-medicare-medicaid-illinois, selling-parents-house-illinois-medicaid); both have packets and are already in open publish batch #169 (ported after the last drafts correction 0da4815 by ACQ-509). No other page qualifies;…",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request"
    },
@@ -20680,6 +20680,7 @@
    }
   ],
   "log": [
+   "2026-12-03T20:18Z publish +0: 3 Dec 2026 20:20Z: drafts@0da4815 holds 2 slugs main lacks (incontinence-supplies-medicare-medicaid-illinois, selling-parents-house-illinois-medicaid); both ha…",
    "2026-12-03T18:17Z build +0: 3 Dec 2026: read Make's Search Console read of 2 Dec (top 40 queries) against main build-guides.py, DEMAND.md Open/Done on drafts, and the build queue. Every M…",
    "2026-12-03T09:18Z search +0: 3 Dec: read the 2 Dec Search Console rows (queries, pages), main and package #159 _dist titles, descriptions and inbound links to the local pages. Passed earli…",
    "2026-12-03T08:51Z demand +0: Demand plan 3 Dec 2026: read cloud.json Search Console queries (Make read 2 Dec, period 2-29 Nov, 40 queries): Medicare+assisted living cluster (covered by mai…",
@@ -20718,8 +20719,7 @@
    "2026-11-29T10:04Z demand +0: Planned 29 Nov 2026 from the demand-questions sweep run minutes earlier in this session (same evidence: public family questions and Make's 25 Nov Search Consol…",
    "2026-11-29T10:04Z technical +0: Checked 29 Nov 2026 on a clone of main f6ef68e (package #102, merged 09:44 UTC): node test.js 768/768 passed; node check-guides.js 3797 passed, 0 failed; check…",
    "2026-11-29T09:58Z publish +0: Read 29 Nov 2026: slugs in build-guides.py on drafts (47) and on main (47) after package #102 merged: no page on drafts is missing from main, so no packet wait…",
-   "2026-11-29T09:58Z search +0: Read 29 Nov 2026: Make's Search Console read of 25 Nov (period to 22 Nov, already in scoreboard), main's build-guides.py and _dist titles, descriptions and h1 …",
-   "2026-11-29T07:08Z build +0: Build lane, 29 Nov 2026. Evidence read in this session: Make's Search Console read of 25 Nov (period 26 Oct-22 Nov, already recorded; no newer read) - every qu…"
+   "2026-11-29T09:58Z search +0: Read 29 Nov 2026: Make's Search Console read of 25 Nov (period to 22 Nov, already in scoreboard), main's build-guides.py and _dist titles, descriptions and h1 …"
   ],
   "budget_hours_per_day": 20,
   "budget_hours_per_week": 0,
@@ -20764,9 +20764,9 @@
     "evidence": "git diff of main...drafts for new guide slugs; each draft's own cited sources, fetched and read now.",
     "output": "One review task per page (key review:<slug>), worked under the review rules of procedure step 7: quotation checker, wording, the scope rule, figures, links, advice; packet at ops/reviews/<slug>.md with its table, counts line and verdict. Never a page this session built. Deliverable type review_packet.",
     "why": "A draft only helps families once Joseph publishes it; a verified packet turns that into a few-minute decision.",
-    "last_checked_utc": "2026-12-03T07:33Z",
-    "next_check_utc": "2026-12-03T19:33Z",
-    "last_result": "Read 3 Dec 2026 drafts@e13ac4e (58 guide slugs) vs main b7e3a41 (65): no guide on drafts is missing from main, so no draft needs a review packet.",
+    "last_checked_utc": "2026-12-03T20:18Z",
+    "next_check_utc": "2026-12-04T08:18Z",
+    "last_result": "3 Dec 2026: drafts@0da4815 vs main build-guides.py slugs: the only 2 drafts not on main both have review packets in ops/reviews/ and are in publish batch #169. No unreviewed draft.",
     "last_added": 0
    },
    {
@@ -20921,6 +20921,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-03T20:18Z draft-review +0: 3 Dec 2026: drafts@0da4815 vs main build-guides.py slugs: the only 2 drafts not on main both have review packets in ops/reviews/ and are in publish batch #169.…",
    "2026-12-03T18:23Z asset-gaps +0: 3 Dec 2026 evening: main 8bf3790 (67 guides + #169 incontinence batch), drafts e09c8d4, DEMAND.md Open (couples: blocked on citation hosts; low vision: the 6 A…",
    "2026-12-03T18:17Z publish-ready +1: 3 Dec 2026: drafts e09c8d4 has 60 slugs, main 8bf3790 67; two drafts slugs not on main. incontinence-supplies-medicare-medicaid-illinois: packet with counts, p…",
    "2026-12-03T08:35Z demand-questions +0: 3 Dec 2026: read drafts DEMAND.md (2 Open: couples, selling the house; 24 Done), slugs on main (65) and drafts (58), Make Search Console read of 2 Dec (queries…",
@@ -20979,8 +20980,7 @@
    "2026-11-28T00:20Z channel-yield +0: cloud.json daily 21-27 Nov: facebook 17 of 28 genuine visitors (fb-rp-1122 7, fb-nsh-1126 5, fb-evsk-1125 3, fb-glv-1124 1), search 3-4, email 0 (em-1125a/b be…",
    "2026-11-27T19:21Z asset-gaps +0: Answered by this session's build plan pass minutes earlier on the same evidence (Search Console 25 Nov read, DEMAND.md, slugs on main and drafts, CareScout 202…",
    "2026-11-27T19:21Z live-accuracy +0: 27 Nov 19:2xZ: 31/32 live guides have packets in ops/reviews/live/. The only one without, check-illinois-inspection-records, cites 9 ilga.gov pages: quotecheck…",
-   "2026-11-27T18:31Z publish-ready +0: 11 worker pages on drafts not on main; all 11 qualify and all 11 are in open batch #90 (head eea57b7). Body text, h1 and short answer identical between batch a…",
-   "2026-11-27T18:26Z draft-review +0: drafts 12e63bd vs main: 11 worker pages not on main, all 11 have packets in ops/reviews with the counts line; newest commit 12e63bd already reader-verified; th…"
+   "2026-11-27T18:31Z publish-ready +0: 11 worker pages on drafts not on main; all 11 qualify and all 11 are in open batch #90 (head eea57b7). Body text, h1 and short answer identical between batch a…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
