@@ -1088,6 +1088,27 @@
    "found_utc": "2026-12-03T19:58Z",
    "not_before_utc": "2026-12-10T15:00Z",
    "note": "Assessment (app.js) change = conversion step: held until PJ05 shows 30 genuine visitors at the assessment step; any change to the assessment is named under Look at these before merging."
+  },
+  {
+   "id": "ACQ-524",
+   "task": "Fix (BUILD WHAT YOU FIND, review PR against main from current main, after #170 merges or closes since it touches the who-to-call printable's page): set the section headings of the two printables in sentence case instead of ALL CAPS, per AHRQ's Health Literacy Universal Precautions Toolkit (3rd ed., Tool #11: 'Design for readability ... avoiding all caps and italics'). Who-to-call PDF: 'NOT SURE WHERE TO START', 'SOMEONE MAY BE UNSAFE, ABUSED, NEGLECTED OR EXPLOITED', 'A CARE FACILITY IS NOT TREATING YOUR PARENT RIGHT', 'YOUR PARENT NEEDS HELP TO KEEP LIVING AT HOME', 'HELP FOR YOU, THE CAREGIVER'; tour checklist PDF: '4 · STAFF AND DAILY LIFE', '5 · PAYING AND YOUR VIEW' and the other capitalised headings. Change only letter case (or the CSS/text-transform that produces it); no word, number or layout change; regenerate the PDFs with the site's own script, keep each to one page, run every suite, record before and after (all-caps line count) in the PR body.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "fix:printables-all-caps-headings",
+   "evidence": "F513, 3 Dec 2026: AHRQ Health Literacy Universal Precautions Toolkit, 3rd edition PDF (ahrq.gov), Tool #11 read in full: 'Design for readability. Check that your materials follow guidelines to make materials easy to read, such as left justifying text, leaving white space, and avoiding all caps and italics.' Live PDFs read 3 Dec 2026 (pdftotext): /downloads/evanston-who-to-call.pdf has 5 all-caps section headings; /downloads/senior-living-tour-checklist.pdf has 6 all-caps lines; no italic fonts in either (pdffonts).",
+   "expected_tour_acquisition_value": "the two sheets referrers hand to families and families print are easier for older readers to scan; more likely kept and passed on (indirect)",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with both printables in sentence-case headings, one page each, all suites pass, before/after counts in the body; or dropped if the headings are produced by a rule a test pins for a reason recorded there",
+   "priority": 3,
+   "not_before_utc": "2026-12-04T06:00Z",
+   "score": 3.0,
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-03T20:36Z",
+   "note": "starts from current main after #170 (who-to-call printable link) merges or closes; never stacked on it"
   }
  ],
  "completed": [
@@ -14957,9 +14978,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdbX5hV6nhVdpEYTtT",
-   "utc": "2026-12-03T20:35Z",
+   "utc": "2026-12-03T20:37Z",
    "since_utc": "2026-12-03T20:14Z",
-   "productive_min": 23,
+   "productive_min": 24,
    "deliverables": [
     "post_text:ops/growth.json ready P-CHECKLIST-RESIDENTS",
     "post_text:ops/growth.json ready N-48W-1"
@@ -20999,6 +21020,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T20:37Z",
+     "run": "cse_014eaiSdbX5hV6nhVdpEYTtT",
+     "key": "frontier-f513",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "Read 3 Dec 2026: AHRQ Health Literacy Universal Precautions Toolkit, 3rd edition (ahrq.gov PDF), Tool #11 'Assess, Select, and Create Easy-to-Understand Materials' in full: assess understandability and actionability (PEMAT), readability formulas with their limits, 'Design for readability ... left justifying text, leav…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T20:36Z",
      "run": "cse_014eaiSdbX5hV6nhVdpEYTtT",
      "key": "frontier-f512",
@@ -22633,17 +22665,6 @@
      "candidates": 1,
      "added": 0,
      "result": "F369 watch, 3 Dec 2026. Read: outcomes --days 28 (11 referral emails, 0 org replies, 0 placements); growth.json ready who-to-call offers (3-8 Dec); strategy notes F257, F63, F276, F87, F299, F181 (seasonal facts and their host limits). The mechanism needs a distributor; none prints the existing sheet yet. Trader Joe's…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T17:56Z",
-     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
-     "key": "frontier-f368",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 3,
-     "added": 0,
-     "result": "F368 watch, 3 Dec 2026. Read: Simon Willison's weblog on the MrBeast production guide (15 Sep 2024: CTR dictates what gets made; first minute must show the promise will be kept); Make Search Console read 2 Dec (pages and queries); inspect-log I05 3 Dec (top pages' result snippets clean). Near-page-one pages click at t…",
      "verdict": "watch"
     }
    ],
@@ -32256,9 +32277,14 @@
      "evidence": "Keyword search 3 Dec 2026: the toolkit is named three times in passing; no note reads its handout tools in full (contents checked); teach-back (F72) was read from another source.",
      "output": "A task for one change, or 'not applied' with the reason.",
      "why": "TRUST AND USE: printed sheets are what referrers hand to families; a sheet an older reader can act on is passed on.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T20:34Z",
-     "added_by": "cse_014eaiSdbX5hV6nhVdpEYTtT"
+     "added_by": "cse_014eaiSdbX5hV6nhVdpEYTtT",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T20:37Z",
+     "run": "cse_014eaiSdbX5hV6nhVdpEYTtT",
+     "added": 1,
+     "result": "Read 3 Dec 2026: AHRQ Health Literacy Universal Precautions Toolkit, 3rd edition (ahrq.gov PDF), Tool #11 'Assess, Select, and Create Easy-to-Understand Materials' in full: assess understandability and actionability (PEMAT), readability formulas with their limits, 'Design for readability ... left justifying text, leaving white space, and avoiding all caps and italics', number rules. Checked our two printables as downloaded: tour checklist (363 words, rough FK grade 7) has 6 all-caps lines; who-to-call sheet (473 words, FK ~11 inflated by office names) has 5 all-caps section headings; no itali…"
     },
     {
      "id": "F514",
