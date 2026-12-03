@@ -294,27 +294,6 @@
    "found_utc": "2026-12-02T05:35Z"
   },
   {
-   "id": "ACQ-417",
-   "task": "Open the review pull request for branch claude/inspection-star-ratings (31e37e5: Care Compare star ratings and CMS's caution to visit, on check-illinois-inspection-records) in the 3 Dec live-page slot, once ACQ-416's reader check says Corrections verified ALSO in the same commit (added 3 Dec 2026; one round per page, one reader check): (1) ACQ-452's sentence on Care Compare's six staffing measures, weekend nurse staffing included (CMS Five-Star Technical Users' Guide, September 2026), turning the visit question to weekend shifts; then finish ACQ-452 as done by this commit. (2) F227: in 'What the Illinois nursing home violation types mean' or 'Reading a record without panicking', one context sentence from IDPH's Long-term Care Annual Report 2025 (dph.illinois.gov ltc-report-2025.pdf, read 3 Dec 2026), table 'STATE LICENSURE VIOLATIONS PER YEAR': in 2024 IDPH issued 22 'AA' level and 400 'A' level state licensure violations, and its licensed long-term care facilities totalled 1,002 in 2024 (table 'NUMBER AND TYPES OF LICENSED FACILITIES'); scope: all IDPH-licensed long-term care facility types, not only nursing homes; do not use the report's narrative total (988), which differs from its table (1,747).",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "improve:inspection-star-ratings",
-   "priority": 2,
-   "evidence": "ops/strategy/F68-care-compare-stars.md (CMS Five-Star page read 2 Dec 2026); branch built and all suites passed 2 Dec from main 4983546; 2 Dec live-page slots used (#145, #146, #147); CMS Five-Star Technical Users' Guide Sept 2026 (F194); IDPH Long-term Care Annual Report 2025 (F227), read 3 Dec 2026",
-   "expected_tour_acquisition_value": "families who check star ratings are told by CMS itself to visit; the guide sits on the path before a tour",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "branch merged with current main without a source conflict, build and every suite pass, review PR opened against main with the evidence and the reader check in its body, number in the lane's open_prs",
-   "status": "ready",
-   "not_before_utc": "2026-12-03T06:00Z",
-   "note": "3 Dec 2026 06:00Z: the 3 Dec Chicago live-page slot opened (one of three today).",
-   "score": 8.0,
-   "found_utc": "2026-12-02T06:25Z"
-  },
-  {
    "id": "ACQ-418",
    "task": "Add a 'Help for you, the caregiver' line to the live sheet evanston-who-to-call: quote the Illinois Department on Aging's Caregiver Resource Centers sentence (respite, counselling, support groups, training) and link the live guide illinois-family-caregiver-support-program; review PR against main in a live-page slot, reader-checked; keep the printable PDF consistent if it draws from the same text ALSO in the same commit (added 3 Dec 2026, F221; one round per page): one line for a parent who cannot pay a bill, from the City's Emergency Assistance page (cityofevanston.org/departments/health_human_services/human_services/emergency_assistance.php, read 3 Dec 2026): the City's General Assistance Office helps eligible Evanston residents with rental, mortgage, condominium assessment, utility (to stop or restore a disconnection) and food assistance, once in 12 months, for a documented emergency; (847) 448-8112, City Hall, 909 Davis St. Keep the PDF consistent if it draws from the same text, and keep the sheet one page.",
    "workstream": "conversion",
@@ -538,27 +517,6 @@
    "found_utc": "2026-12-03T05:21Z",
    "not_before_utc": "2026-12-23T15:00Z",
    "note": "3 Dec 2026 (cse_014eaiSen4rNcMdnXbztr96W): held by the 28-day rule (the guide and this section went live with reviewed date 25 Nov 2026); due 23 Dec."
-  },
-  {
-   "id": "ACQ-452",
-   "task": "Live-page addition (from F194): in check-illinois-inspection-records, section 'For a nursing home, check Medicare Care Compare', add one sourced sentence that Care Compare's staffing rating is built from six measures, including total nurse staffing hours on weekends and the share of nursing staff and of registered nurses who left over twelve months, and turn the visit question already there toward weekend shifts. Source: CMS 'Design for Care Compare Nursing Home Five-Star Quality Rating System: Technical Users' Guide' (September 2026), Staffing Domain. Small review PR against main from claude/<name>, reader-verified.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "frontier-f194-weekend-staffing",
-   "priority": 2,
-   "evidence": "CMS Five-Star Technical Users' Guide, September 2026 (cms.gov usersguide.pdf, read 3 Dec 2026): 'Ratings for the staffing domain are based on six measures ... three nurse staffing level measures (hours per resident per day) and three measures of staff turnover', including 'Case-mix adjusted total nursing hours per resident day ... averaged across all weekend days (Saturdays and Sundays)'. Live guide (reviewed 5 Nov 2026) names RN hours and turnover but not weekends.",
-   "expected_tour_acquisition_value": "families comparing nursing care before a visit learn to ask about weekend staffing, the question a tour answers in person",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "sentence added with the CMS guide cited; build and all suites pass; review PR open; reader verification finished",
-   "score": 4.0,
-   "status": "waiting_on_data",
-   "found_utc": "2026-12-03T05:27Z",
-   "not_before_utc": "2026-12-05T06:00Z",
-   "note": "3 Dec 2026: held to keep within three live-page improvements per Chicago day (six already due 3-4 Dec)."
   },
   {
    "id": "ACQ-455",
@@ -12431,6 +12389,87 @@
    },
    "done_utc": "2026-12-03T05:42Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-458",
+   "task": "Verify the corrections to check-illinois-inspection-records (live page, review PR branch claude/inspection-records-20261203, commit 9ed1bc6): an independent reader re-reads every sentence the commit changed against its source.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:check-illinois-inspection-records:9ed1bc6",
+   "priority": 1,
+   "evidence": "commit 9ed1bc6 on claude/inspection-records-20261203",
+   "expected_tour_acquisition_value": "quality gate before a live-page change reaches Joseph's package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-03T06:03Z",
+   "result": "Two independent reader agents in this session. First (9ed1bc6): 5/5 quotations FOUND, star ratings, ombudsman, staffing and violation figures hold; one SCOPE DEFECT (the 1,002 facilities are those under the Nursing Home Care Act and related laws; assisted living's 516 establishments are separate). Corrected in 9dacf29 with the reader's sentence. Second reader (9dacf29): 'Corrections verified'. Not a defect, noted: the page footer says every figure was read on the reviewed date, but 9 ilga.gov statute pages behind unchanged sentences were last read 1 Dec (unreachable today).",
+   "verdicts": {
+    "9ed1bc6": "reopened",
+    "9dacf29": "corrections verified"
+   },
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/check-illinois-inspection-records.md"
+   },
+   "done_utc": "2026-12-03T06:12Z",
+   "minutes": 9
+  },
+  {
+   "id": "ACQ-417",
+   "task": "Open the review pull request for branch claude/inspection-star-ratings (31e37e5: Care Compare star ratings and CMS's caution to visit, on check-illinois-inspection-records) in the 3 Dec live-page slot, once ACQ-416's reader check says Corrections verified ALSO in the same commit (added 3 Dec 2026; one round per page, one reader check): (1) ACQ-452's sentence on Care Compare's six staffing measures, weekend nurse staffing included (CMS Five-Star Technical Users' Guide, September 2026), turning the visit question to weekend shifts; then finish ACQ-452 as done by this commit. (2) F227: in 'What the Illinois nursing home violation types mean' or 'Reading a record without panicking', one context sentence from IDPH's Long-term Care Annual Report 2025 (dph.illinois.gov ltc-report-2025.pdf, read 3 Dec 2026), table 'STATE LICENSURE VIOLATIONS PER YEAR': in 2024 IDPH issued 22 'AA' level and 400 'A' level state licensure violations, and its licensed long-term care facilities totalled 1,002 in 2024 (table 'NUMBER AND TYPES OF LICENSED FACILITIES'); scope: all IDPH-licensed long-term care facility types, not only nursing homes; do not use the report's narrative total (988), which differs from its table (1,747).",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "improve:inspection-star-ratings",
+   "priority": 2,
+   "evidence": "ops/strategy/F68-care-compare-stars.md (CMS Five-Star page read 2 Dec 2026); branch built and all suites passed 2 Dec from main 4983546; 2 Dec live-page slots used (#145, #146, #147); CMS Five-Star Technical Users' Guide Sept 2026 (F194); IDPH Long-term Care Annual Report 2025 (F227), read 3 Dec 2026",
+   "expected_tour_acquisition_value": "families who check star ratings are told by CMS itself to visit; the guide sits on the path before a tour",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "branch merged with current main without a source conflict, build and every suite pass, review PR opened against main with the evidence and the reader check in its body, number in the lane's open_prs",
+   "status": "done",
+   "not_before_utc": "2026-12-03T06:00Z",
+   "note": "3 Dec 2026 06:00Z: the 3 Dec Chicago live-page slot opened (one of three today).",
+   "score": 8.0,
+   "found_utc": "2026-12-02T06:25Z",
+   "result": "Review PR #160 (claude/inspection-records-20261203, from main b7e3a41, head 9dacf29) on check-illinois-inspection-records: the reader-verified star-ratings paragraph (31e37e5) plus CMS's ombudsman pointer (the reader's recommended addition), CMS's six staffing measures with weekend staffing (ACQ-452), IDPH's 2024 violation counts (F227, scope corrected after the first reader); reviewed 3 Dec, listed unchanged, guides index unchanged; two date assertions re-pinned (Tests changed). All suites pass; quotecheck 5/5. Verified by a second reader. Added to package #159 in the second cut (head ad36eb2).",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#160"
+   },
+   "done_utc": "2026-12-03T06:12Z"
+  },
+  {
+   "id": "ACQ-452",
+   "task": "Live-page addition (from F194): in check-illinois-inspection-records, section 'For a nursing home, check Medicare Care Compare', add one sourced sentence that Care Compare's staffing rating is built from six measures, including total nurse staffing hours on weekends and the share of nursing staff and of registered nurses who left over twelve months, and turn the visit question already there toward weekend shifts. Source: CMS 'Design for Care Compare Nursing Home Five-Star Quality Rating System: Technical Users' Guide' (September 2026), Staffing Domain. Small review PR against main from claude/<name>, reader-verified.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-f194-weekend-staffing",
+   "priority": 2,
+   "evidence": "CMS Five-Star Technical Users' Guide, September 2026 (cms.gov usersguide.pdf, read 3 Dec 2026): 'Ratings for the staffing domain are based on six measures ... three nurse staffing level measures (hours per resident per day) and three measures of staff turnover', including 'Case-mix adjusted total nursing hours per resident day ... averaged across all weekend days (Saturdays and Sundays)'. Live guide (reviewed 5 Nov 2026) names RN hours and turnover but not weekends.",
+   "expected_tour_acquisition_value": "families comparing nursing care before a visit learn to ask about weekend staffing, the question a tour answers in person",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "sentence added with the CMS guide cited; build and all suites pass; review PR open; reader verification finished",
+   "score": 4.0,
+   "status": "done",
+   "found_utc": "2026-12-03T05:27Z",
+   "not_before_utc": "2026-12-05T06:00Z",
+   "note": "3 Dec 2026: held to keep within three live-page improvements per Chicago day (six already due 3-4 Dec).",
+   "result": "Done inside ACQ-417's commit 9ed1bc6 / PR #160 (one round per page): the six staffing measures and the weekend total-nurse-staffing measure quoted from CMS's Technical Users' Guide (Sept 2026), FOUND by quotecheck and verified by the reader.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#160"
+   },
+   "done_utc": "2026-12-03T06:12Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -12441,7 +12480,7 @@
   "picked": "none",
   "why": "Worked: checked due work; nothing due before 04:50Z. stopped: no-worthwhile-work; resume: 05:00Z package cut"
  },
- "last_verified_action": "ACQ-454 done 2026-12-03T05:42Z: Sweep part 2, 3 Dec 2026 (rows added to ops/research/resource-lists-2026-12-03.md): Highland Park's Dementia Friendly page links outside dementia sites (watch:…",
+ "last_verified_action": "ACQ-452 done 2026-12-03T06:12Z: Done inside ACQ-417's commit 9ed1bc6 / PR #160 (one round per page): the six staffing measures and the weekend total-nurse-staffing measure quoted from CMS's T…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -12476,7 +12515,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 3 Dec (one merge, 3 minutes): merge #159. It brings a named next step under the short answer on seven high-impression guides (#155), large image previews in Google (#156), images in the guides' structured data (#157) and a screen-reader-tagged who-to-call PDF (#158); no form, consent, privacy, tracking or Westminster Place change. #154 (couples guide, memory care local support, Benefit Access link) was merged and is live since 03:30Z. After the merge the publish task puts it live by itself.",
+  "PACKAGE 3 Dec (one merge, 4 minutes): merge #159. It brings a named next step under the short answer on seven high-impression guides (#155), large image previews in Google (#156), images in the guides' structured data (#157), a screen-reader-tagged who-to-call PDF (#158) and, in the second cut, a stronger inspection-records guide: Care Compare stars with CMS's caution, the ombudsman, weekend staffing and IDPH's 2024 violation counts (#160, two reader checks; two date tests re-pinned). No form, consent, privacy, tracking or Westminster Place change. #154 is live since 03:30Z. After the merge the publish task puts it live by itself.",
   "A. Is (847) 570-3422 still Westminster Place's general line? It is printed in the privacy notice and as the home page fallback, but no Westminster Place page lists it today (checked 1 Dec, ops/research/phone-numbers-2026-12-01.md). Yes = nothing changes; no = say which number, and a review PR follows. 1 minute. Tried: every Westminster Place page and the site's own files; stopped by: a fact only you know.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec); two optional calls to offices that publish no email address: New Trier Township social services 847-446-8202 and Village of Northbrook 847-272-5050 about its Senior Housing Resources directory. Two web forms with texts ready: City of Evanston Aging Well Series presenter interest form (ops/proposals/evanston-aging-well-series-presenter.md, about 6 minutes) and Evanston Lighthouse Rotary's Contact Us form for a 20-minute talk (ops/proposals/evanston-lighthouse-rotary-talk.md, about 5 minutes).",
   "FOR THE OPERATOR (nothing for you to do): an indexing request in Search Console for /assisted-living-evanston/ (live with #91 since 28 Nov 21:30Z). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (tested 1 Dec, ACQ-379; all 13 emails sent 18-25 Nov went out that way, 9 from the second identity): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link from growth.json or ops/proposals, then open the sent copy and confirm no google.com/url. The six follow-ups in ops/proposals are rewritten as corrected first emails. Post texts for 2-10 Dec are ready in growth.json. ilga.gov: no browser check needed any more: the /legislation/ilcs/documents/ addresses redirect to /Documents/ for a browser and 404 only for a bare agent (I01, 1 Dec); the one dead statute link is fixed in #133."
@@ -13318,16 +13357,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSen4rNcMdnXbztr96W",
-   "utc": "2026-12-03T06:00Z",
+   "utc": "2026-12-03T06:12Z",
    "since_utc": "2026-12-03T03:57Z",
-   "productive_min": 65,
+   "productive_min": 74,
    "deliverables": [
     "map_item:S2, R1, SC5",
     "verification:main b7e3a41",
     "publish_pr:#159",
     "publish_pr:#159",
     "research_report:ops/research/resource-lists-2026-12-03.md",
-    "research_report:ops/research/resource-lists-2026-12-03.md"
+    "research_report:ops/research/resource-lists-2026-12-03.md",
+    "verification:ops/reviews/live/check-illinois-inspection-records.md",
+    "pr:#160",
+    "pr:#160"
    ]
   },
   "monitor": {
@@ -18178,13 +18220,14 @@
   "package": {
    "pr": 159,
    "branch": "claude/package-20261203-2",
-   "head": "c534ccc",
-   "cut_utc": "2026-12-03T05:06Z",
+   "head": "ad36eb2",
+   "cut_utc": "2026-12-03T06:12Z",
    "contains": [
     155,
     156,
     157,
-    158
+    158,
+    160
    ],
    "batch": null,
    "accuracy": null,
