@@ -13297,9 +13297,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSen4rNcMdnXbztr96W",
-   "utc": "2026-12-03T05:47Z",
+   "utc": "2026-12-03T05:48Z",
    "since_utc": "2026-12-03T03:57Z",
-   "productive_min": 59,
+   "productive_min": 60,
    "deliverables": [
     "map_item:S2, R1, SC5",
     "verification:main b7e3a41",
@@ -18851,6 +18851,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T05:48Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "key": "frontier-f223",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: Medicare.gov 'Joining a plan' (MA Open Enrollment Period, 'only if you're already in a Medicare Advantage Plan', January 1-March 31: switch MA plans or 'Drop your Medicare Advantage Plan and return to Original Medicare', then join a separate drug plan; starts the first of the month after the request).…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T05:47Z",
      "run": "cse_014eaiSen4rNcMdnXbztr96W",
      "key": "frontier-f222",
@@ -20476,17 +20487,6 @@
      "candidates": 1,
      "added": 0,
      "result": "2 Dec 2026: IDoA Benefit Access Program page read (two benefits; age, residence, disability rules; income 3,562 one person, 4,533 two). Live guide illinois-benefit-access-program (reviewed 25 Nov) matches the figures and framing. Nothing to apply. Note ops/strategy/F85-benefit-access-page.md.",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-02T06:38Z",
-     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
-     "key": "frontier-f84",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "2 Dec 2026: no standalone Medicare caregiver guide (11542 address 404); read 'Your discharge planning checklist' (11376, Dec 2025): questions before leaving, drug list, BFCC-QIO fast appeal, Care Compare for choosing agencies and nursing homes. Discharge guides already cite it and its Care Compare line; nothing to app…",
      "verdict": "drop"
     }
    ],
@@ -25193,9 +25193,14 @@
      "evidence": "growth.json banks 6 January texts; none mentions the MA OEP (read 3 Dec); does-medicare-pay-for-senior-care quotes 'Switch from ... Medicare Advantage Plan ...' for the OEP.",
      "output": "Note; one January post text rewritten or added with the OEP in Medicare's words, or 'nothing to apply'.",
      "why": "A parent whose plan network excludes a needed facility can still switch in January; the post that says so in time is the one shared.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T05:46Z",
-     "added_by": "cse_014eaiSen4rNcMdnXbztr96W"
+     "added_by": "cse_014eaiSen4rNcMdnXbztr96W",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T05:48Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "added": 0,
+     "result": "Read 3 Dec 2026: Medicare.gov 'Joining a plan' (MA Open Enrollment Period, 'only if you're already in a Medicare Advantage Plan', January 1-March 31: switch MA plans or 'Drop your Medicare Advantage Plan and return to Original Medicare', then join a separate drug plan; starts the first of the month after the request). None of the six banked January texts mentions it. Applied: new banked post text P-JAN-MAOEP in growth.json (from 4 Jan 2027, Medicare's words, scoped Medigap caution quoted from the live guide's verified source, landing on does-medicare-pay-for-senior-care's plan-change section)."
     },
     {
      "id": "F224",

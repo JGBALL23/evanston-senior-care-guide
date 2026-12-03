@@ -171,7 +171,6 @@
   ]
  },
  "log": [
-  "2026-11-21T12:10Z tour engine: no org replies; no page with real visitors lacks a tour step (one bounced elder-abuse visit is not evidence); both post texts already ready; referral search (Wilmette, Winnetka, Northbrook) found only franchises and directories; brief set; no action",
   "2026-11-22T00:07Z tour engine: no org replies (inbox: account notices, Nextdoor digests); 0 genuine visitors in latest metrics window; both post texts already ready (P-1120-01 still pending); township senior-services search (New Trier, Northfield) found no page with a general address; no action",
   "2026-11-22T12:08Z tour engine: no org replies (inbox: app notices, promos); 0 genuine visitors in latest metrics; both post texts already ready; referral sources already searched produced no fit; brief set; no action",
   "2026-11-22T18:10Z tour engine: no org replies (inbox: Nextdoor digests, app notices); 0 genuine visitors 16:25-17:25Z; P-1120-01 marked shipped, P-1122-01 already ready (now Mon 15:00Z); Morton Grove and Niles senior services already contacted; no action",
@@ -210,7 +209,8 @@
   "2026-12-03T05:14Z worker F175: P-PROFILE-WARM opening rewritten problem-first (StoryBrand one-liner); claims unchanged",
   "2026-12-03T05:19Z worker F181: 5 banked January texts carry a timing preference for the first day of a week (fresh start effect)",
   "2026-12-03T05:30Z worker F197: P-EDG-1205-B gains one sourced MOON sentence (CMS fact sheet)",
-  "2026-12-03T05:38Z worker F212: followup-north-shore-senior-center.md (em-1130x, unsent) now asks to be considered for NSSC's 'Helpful Websites for Family Members and Caregivers' list, which already lists outside sites"
+  "2026-12-03T05:38Z worker F212: followup-north-shore-senior-center.md (em-1130x, unsent) now asks to be considered for NSSC's 'Helpful Websites for Family Members and Caregivers' list, which already lists outside sites",
+  "2026-12-03T05:48Z worker F223: P-JAN-MAOEP banked for January 2027 (Medicare Advantage Open Enrollment Period in Medicare's words)"
  ],
  "ready": [
   {
@@ -1025,6 +1025,23 @@
    "domain_sha256": "2618c4db9de1338d",
    "file": "ops/proposals/mow-nei-who-to-call-sheet.md",
    "note": "ACQ-443 high-intent referrers (ops/research/high-intent-referrers-2026-12-03.md); send from Gmail's own window, never a connector draft; dup-checked 3 Dec (Gmail in:sent, state.json, growth.json)"
+  },
+  {
+   "type": "post_text",
+   "action_id": "P-JAN-MAOEP",
+   "for": "operator",
+   "status": "banked",
+   "venue": "any group on the posting plan where Medicare posts have run (operator's choice), January 2027",
+   "not_before_utc": "2027-01-04T15:00Z",
+   "not_after_utc": "2027-03-20T23:00Z",
+   "use_when": "First week of January 2027 inside the group spacing and the 7-in-7 cap; prefer the first day of a week (F181). Replace <tag> with fb-<group>-<MMDD>.",
+   "tag_rule": "fb-<group>-<MMDD> with the posting date",
+   "hook": "time-bound window (MA OEP, 1 Jan-31 Mar), strategy calendar moment medicare-advantage-open-enrollment",
+   "source": "F223, ESCG worker cse_014eaiSen4rNcMdnXbztr96W, 2026-12-03",
+   "text": "If a parent's Medicare Advantage plan turned out to be a poor fit this year, there is one more window, and it is open now. From January 1 to March 31, Medicare.gov says someone already in a Medicare Advantage Plan can “Switch to another Medicare Advantage Plan with or without drug coverage” or “Drop your Medicare Advantage Plan and return to Original Medicare,” and can then join a separate Medicare drug plan. The change starts the first of the month after the plan gets the request. One caution if your parent once dropped a Medigap policy to join the plan: Medicare.gov warns that on switching back “you may not be able to get the same policy back, or in some cases, any Medigap policy unless you leave your Medicare Advantage Plan during your trial right period.” Illinois's free Senior Health Insurance Program (SHIP) counsellors can compare plans with you before anything changes. I put the windows and the questions to ask on one free page; it names no plan and asks for nothing.\n\nSources: Medicare.gov, joining a plan: https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan\n\nDisclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.\n\nhttps://evanstonseniorcareguide.com/guides/does-medicare-pay-for-senior-care/?ref=<tag>",
+   "checks": "Read 3 Dec 2026 on medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan: 'Medicare Advantage Open Enrollment Period (only if you're already in a Medicare Advantage Plan) January 1-March 31'; 'Switch to another Medicare Advantage Plan with or without drug coverage.'; 'Drop your Medicare Advantage Plan and return to Original Medicare. You'll also be able to join a separate Medicare drug plan.'; 'First of the month after the plan gets your request to join.' The Medigap warning is quoted from the live does-medicare-pay-for-senior-care guide's Medicare.gov source (quotecheck FOUND, 3 Dec), scoped to a parent who dropped Medigap to join. The landing page's section 'Choosing or changing a Medicare plan when a move may be coming' covers the same window. No SHIP phone number given (none verified this session). Re-read the Medicare.gov page the week before posting.",
+   "lane": "distribution",
+   "created_utc": "2026-12-03T05:48Z"
   }
  ]
 }
