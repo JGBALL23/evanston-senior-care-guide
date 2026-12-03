@@ -933,6 +933,25 @@
    "status": "ready",
    "priority": 2,
    "found_utc": "2026-12-03T19:16Z"
+  },
+  {
+   "id": "ACQ-513",
+   "task": "Live-page improvement (review PR against main, one PR, under the live-page limits): on illinois-family-caregiver-support-program, in the part on caregiver training, add one sourced sentence: AgeOptions, the Area Agency on Aging for suburban Cook County, offers a free online caregiver-training platform (Trualta: short lessons on bathing and dressing, falls, hospital-to-home, dementia care; weekly live caregiver groups; sign-up at ageoptions-caregivers.com). Read ageoptions.org/resources/trualta/ the same day and cite it; say only what that page says; no claim about quality; if the page is gone, drop the task.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-F430-caregiver-training-portal",
+   "evidence": "Frontier F430, 3 Dec 2026: ageoptions.org/resources/trualta/ (curl, 200) says Trualta is free ('Sign up for free at ageoptions-caregivers.com'), lessons 'about 5 minutes', topics listed (bathing, toileting, dressing; hospital to home; falls; power of attorney; dementia types and behaviour changes), drop-in Care Companions groups; ageoptions-caregivers.com (Playwright, 200): 'Offered at no cost through local partnerships', 'AgeOptions is the Area Agency on Aging of suburban Cook County'. Live site (all 71 sitemap pages fetched 3 Dec 2026): 'caregiver training' appears only as a generic service of Caregiver Resource Centers; no page names a free online option a family can start tonight.",
+   "expected_tour_acquisition_value": "one concrete free thing a caregiver can start tonight on the guide most sent to caregivers' helpers; a reason to keep and pass on the page; indirect",
+   "impact": 1,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "the sentence is in a review PR with ageoptions.org cited and read the same day, build and suites pass; or dropped if the page no longer offers the program",
+   "score": 3.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-03T19:17Z"
   }
  ],
  "completed": [
@@ -14684,9 +14703,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T19:16Z",
+   "utc": "2026-12-03T19:18Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 67,
+   "productive_min": 69,
    "deliverables": [
     "publish_pr:PR #169",
     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
@@ -20625,6 +20644,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T19:18Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f430",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 1,
+     "result": "3 Dec 2026: read ageoptions.org/resources/trualta/ (curl: free sign-up at ageoptions-caregivers.com, 5-minute lessons, topics, Care Companions groups) and the public landing page of ageoptions-caregivers.com (Playwright, no account: free 'through local partnerships', AgeOptions as suburban Cook AAA; events, learning, …",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T19:16Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f429",
@@ -22257,16 +22287,6 @@
      "added": 1,
      "result": "3 Dec 2026: read NN/g 'F-Shaped Pattern of Reading on the Web' (2017, reviewed 19 Aug 2026) and Nielsen 'How Users Read on the Web' (1997), and does-medicare-pay-for-senior-care on main 8bf3790. Three headings from 23 Oct were clever, not meaningful; rewritten to lead with the answer in PR #167 (e0d28eb), no sentence …",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T09:24Z",
-     "run": "cse_014eaiSbmDfvsNvz8nFdjTGV",
-     "key": "needs-moving-in-after-choosing",
-     "avenue": "needs",
-     "lane": null,
-     "candidates": 3,
-     "added": 0,
-     "result": "3 Dec 2026: Google suggestions for the move-in stage ('how to help parent adjust to assisted living' 2, 'what to bring to assisted living' 8+, dementia move-telling and downsizing 0); main and drafts guides and DEMAND.md searched (no move-in, adjustment or downsizing page). 'What to bring' and 'adjusting' fold into AC…"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -30467,9 +30487,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'trualta' appears in no question and no note in ops/strategy (contents checked); AgeOptions has been read only for its own services, not for caregiver training portals.",
      "output": "An organization or portal added to the referral map with its route, one email text for the operator if a route exists, or 'not applied' with the reason.",
      "why": "REACH: caregivers who sign up for training are exactly the families who later look for more care, and agencies curate the local links they see.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T19:10Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T19:18Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 1,
+     "result": "3 Dec 2026: read ageoptions.org/resources/trualta/ (curl: free sign-up at ageoptions-caregivers.com, 5-minute lessons, topics, Care Companions groups) and the public landing page of ageoptions-caregivers.com (Playwright, no account: free 'through local partnerships', AgeOptions as suburban Cook AAA; events, learning, members-only forum; no public local-resources section). No route for a guide. Our 71 live pages name no free caregiver-training option. Added ACQ-513: one cited sentence on illinois-family-caregiver-support-program. No account, post or contact. Reopen route if the portal publishe…"
     },
     {
      "id": "F431",
@@ -30529,6 +30554,18 @@
      "why": "The assessment is the last step a family takes before the tour form; a family that finishes it sees the next step.",
      "status": "open",
      "added_utc": "2026-12-03T19:16Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F436",
+     "priority": 3,
+     "lever": "company: Cancer Wellness Center, Northb…",
+     "question": "LEARN. COMPANY (the Cancer Wellness Center in Northbrook's own public pages, and Gilda's Club Chicago's, read as the adult child of an older parent with cancer on the North Shore): what free programs do they offer families and caregivers, do they publish a resource list or resource library of outside organizations, who may suggest an addition, and is there a published general route? Public pages only; nothing is sent.",
+     "evidence": "Keyword search 3 Dec 2026: 'cancer' appears in no question in ops/esc-tour-loop.json and only in passing in two notes; 'cancer wellness', 'gilda' and 'wellness house' appear nowhere (contents checked).",
+     "output": "An organization added to the referral map with its route, one email text for the operator if a route is published, or 'not applied' with the reason.",
+     "why": "REACH: a parent's cancer is a common moment a family starts weighing more care, and cancer support centers keep family resource lists and meet caregivers every week.",
+     "status": "open",
+     "added_utc": "2026-12-03T19:18Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
     }
    ],
