@@ -1173,23 +1173,19 @@
    "found_utc": "2026-12-03T20:52Z"
   },
   {
-   "id": "ACQ-538",
-   "task": "Build a guide on drafts: can I call Medicare for my parent? Verbal permission on the call, naming a family member with the Authorization to Disclose Personal Health Information (CMS-10106, online in the parent's Medicare.gov account or on paper, how long it lasts, revoking it), what it does not do (no medical or legal decisions: link the live power of attorney guides), and where a family gets free help instead (SHIP). Sources from medicare.gov and cms.gov only, each fetched and read.",
+   "id": "ACQ-539",
+   "task": "Review call-medicare-for-parent-authorization under the review rules",
    "workstream": "build",
    "lane": "build",
-   "source": "plan",
-   "key": "frontier-F541-call-medicare-for-parent",
-   "evidence": "Study F541 (3 Dec 2026): Medicare.gov's Talk to someone page routes callers by need (1-800-MEDICARE, chat, SSA, state office, SHIP) but says nothing on that page about calling for someone else; search results show Medicare's own fact sheet for friends and family and the CMS-10106 form page (cms.gov) answer it. No live guide mentions CMS-10106 or calling Medicare on a parent's behalf (grep of main _dist, 3 Dec 2026). The Medicare guides carry most of the site's impressions (Search Console read of 2 Dec 2026).",
-   "expected_tour_acquisition_value": "Answers a practical first task of an adult child taking over a parent's affairs, on the site's strongest search topic (Medicare), and leads to the power of attorney and level-of-care guides.",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 2,
-   "priority": 3,
+   "source": "followup",
+   "key": "review:call-medicare-for-parent-authorization",
+   "priority": 1,
+   "evidence": "build commit 57ee2c7 on drafts",
+   "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "guide on drafts with every check passing and a review:<slug> task worked by an independent reader, or a verdict that the allowed sources do not carry it",
-   "score": 6.0,
+   "done_when": "packet at ops/reviews/call-medicare-for-parent-authorization.md with its counts and verdict",
    "status": "ready",
-   "found_utc": "2026-12-03T21:42Z"
+   "found_utc": "2026-12-03T21:45Z"
   }
  ],
  "completed": [
@@ -14381,6 +14377,37 @@
    },
    "done_utc": "2026-12-03T21:38Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-538",
+   "task": "Build a guide on drafts: can I call Medicare for my parent? Verbal permission on the call, naming a family member with the Authorization to Disclose Personal Health Information (CMS-10106, online in the parent's Medicare.gov account or on paper, how long it lasts, revoking it), what it does not do (no medical or legal decisions: link the live power of attorney guides), and where a family gets free help instead (SHIP). Sources from medicare.gov and cms.gov only, each fetched and read.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "frontier-F541-call-medicare-for-parent",
+   "evidence": "Study F541 (3 Dec 2026): Medicare.gov's Talk to someone page routes callers by need (1-800-MEDICARE, chat, SSA, state office, SHIP) but says nothing on that page about calling for someone else; search results show Medicare's own fact sheet for friends and family and the CMS-10106 form page (cms.gov) answer it. No live guide mentions CMS-10106 or calling Medicare on a parent's behalf (grep of main _dist, 3 Dec 2026). The Medicare guides carry most of the site's impressions (Search Console read of 2 Dec 2026).",
+   "expected_tour_acquisition_value": "Answers a practical first task of an adult child taking over a parent's affairs, on the site's strongest search topic (Medicare), and leads to the power of attorney and level-of-care guides.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "priority": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "guide on drafts with every check passing and a review:<slug> task worked by an independent reader, or a verdict that the allowed sources do not carry it",
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-12-03T21:42Z",
+   "result": "Built guide call-medicare-for-parent-authorization on drafts (57ee2c7), category Medicare: verbal permission on the call; the CMS-10106 authorization (what it lets 1-800-MEDICARE share, any or limited information, indefinite or dated, online for immediate calls vs mail and a few weeks, PO Box, revoking); what it does not do (Medicare.gov account login, doctor's permission, personal representative paperwork; links to the two Illinois power of attorney guides); SHIP via the live SHIP guide. Sources read 3 Dec 2026: CMS Product 11441 (04/2025), Form CMS-10106 (03/2026), Medicare.gov Talk to someone. Build, test.js 669/669, check-guides 3846/0, citations all 171 resolve, quotecheck 5/5 FOUND; DEMAND.md Done line added. Review task queued.",
+   "sources": [
+    "https://www.medicare.gov/publications/11441-talking-with-a-friends-or-family-members-doctor-during-an-appointment.pdf",
+    "https://www.cms.gov/medicare/cms-forms/cms-forms/downloads/cms10106.pdf",
+    "https://www.medicare.gov/talk-to-someone"
+   ],
+   "deliverable": {
+    "type": "guide",
+    "ref": "drafts 57ee2c7"
+   },
+   "done_utc": "2026-12-03T21:45Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -14391,7 +14418,7 @@
   "picked": "none (no ready tasks)",
   "why": "Worked: 6 frontier questions answered from their own sources (F532 act: Senior Connections handoff em-1209s prepared; F527, F533 drop; F531, F534, F535 watch); stopped: time; resume: next session continues study questions"
  },
- "last_verified_action": "ACQ-537 done 2026-12-03T21:38Z: Independent reader agent checked ba6a185 (PR #172): the household chemicals sentence is now scoped to oil-based and aerosol paint for the IEPA sites, and the l…",
+ "last_verified_action": "ACQ-538 done 2026-12-03T21:45Z: Built guide call-medicare-for-parent-authorization on drafts (57ee2c7), category Medicare: verbal permission on the call; the CMS-10106 authorization (what it …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -15300,9 +15327,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfEfm9MzbAfED8dBmW",
-   "utc": "2026-12-03T21:43Z",
+   "utc": "2026-12-03T21:45Z",
    "since_utc": "2026-12-03T21:03Z",
-   "productive_min": 37,
+   "productive_min": 40,
    "deliverables": [
     "guide:PR #171",
     "review_packet:ops/reviews/parent-with-dementia-wandering-missing-illinois.md",
@@ -15313,8 +15340,13 @@
     "correction:b8d456a",
     "verification:b8d456a",
     "correction:ba6a185",
-    "verification:ba6a185"
-   ]
+    "verification:ba6a185",
+    "guide:drafts 57ee2c7"
+   ],
+   "current": {
+    "what": "ACQ-539",
+    "since_utc": "2026-12-03T21:45Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -20733,7 +20765,7 @@
      171,
      172
     ],
-    "owner_open": 4,
+    "owner_open": 5,
     "cooldown_until_utc": "2026-12-04T06:17Z",
     "last_planned_utc": "2026-12-03T18:17Z",
     "last_plan_result": "3 Dec 2026: read Make's Search Console read of 2 Dec (top 40 queries) against main build-guides.py, DEMAND.md Open/Done on drafts, and the build queue. Every Medicare/assisted living, VA caregiver, POA, advance directive, meals and nursing-home cost query maps to a live guide (cost guide already ti…",
