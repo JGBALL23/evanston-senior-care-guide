@@ -7,12 +7,13 @@ Prepared by the ESCG worker, 3 Dec 2026 (cse_014eaiSd49BhSq5BA8C72iLR, ACQ-443).
 - Duplicate check 3 Dec 2026: Gmail in:sent to the address: none; state.json and growth.json: none.
 - Class: congregations (St. Philip Lutheran was the first proposal; this is the second before a reply).
 - Tag: em-1204e.
+- 3 Dec 2026, F416 (Kathy Sierra, BoS 2012 'Building the Minimum Badass User', 'design for our user's users'): the second sentence now says what the ministry can do for a family that asks (hand them one page with the right office), not what the sheet is. Previous sentence: "A free one-page sheet may be useful to keep on hand: the public offices in Evanston to call for each situation, ...". Same facts, same link, disclosure unchanged.
 
 Subject: A free one-page "who to call" sheet for your Senior Adult Ministry
 
 Hello Evanston Church of God,
 
-Your Senior Adult Ministry is often where a family first says a parent needs more help. A free one-page sheet may be useful to keep on hand: the public offices in Evanston to call for each situation, from City Senior Services and the Illinois Senior HelpLine to the Adult Protective Services hotline and the long-term care ombudsman, each number checked on the office's own page:
+Your Senior Adult Ministry is often where a family first says a parent needs more help. When someone asks you where to start, you can hand them one free page with the right public office for their situation, from City Senior Services and the Illinois Senior HelpLine to the Adult Protective Services hotline and the long-term care ombudsman, each number checked on the office's own page:
 
 https://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=em-1204e
 
