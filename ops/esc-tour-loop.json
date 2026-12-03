@@ -14798,9 +14798,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T19:47Z",
+   "utc": "2026-12-03T19:48Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 101,
+   "productive_min": 102,
    "deliverables": [
     "publish_pr:PR #169",
     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
@@ -20741,6 +20741,17 @@
     {
      "utc": "2026-12-03T19:47Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f461",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "3 Dec 2026: read invisalign.com smile quiz first screen (counter '1/5' on the 'Tell us who you are' question: the audience step counts as step one) and find-a-doctor (ZIP and age band only; says what the visit gives: scan, preview, monitoring), Playwright, nothing entered. Counting the audience step is already queued …",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-03T19:47Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f460",
      "avenue": "frontier",
      "lane": null,
@@ -22371,17 +22382,6 @@
      "added": 1,
      "result": "3 Dec 2026: quotecheck on va-nursing-home-and-respite-care 41/41 FOUND; packet shows audit, corrections and reader verification on 30 Nov, so no re-audit. The 30 Nov reader's recommended addition (leave pass needs a physician's order, IDVA FAQ Q12) was never queued: ACQ-495, waiting until 28 Dec. Note ops/strategy/F31…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T10:26Z",
-     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
-     "key": "frontier-f309",
-     "avenue": "frontier",
-     "lane": "search",
-     "candidates": 1,
-     "added": 0,
-     "result": "3 Dec 2026: read 89 IAC 120.381 (home exempt while principal residence; not exempt once moved out without intent to return; exempt in a facility regardless of intent while a spouse or dependent relative lives there) and 120.382 ($17,500 disregard) on ftp.ilga.gov. The live Medicaid LTC guide has no asset or home secti…",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -31109,9 +31109,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'orthodont', 'invisalign' and 'dentist' (as a booking example) appear in no question and no note in ops/strategy (contents checked); outside-industry booking paths read so far: private schools, child care, campus visits, weddings, open houses.",
      "output": "A task for one change outside the form (live-page limits apply), or 'not applied' with the reason.",
      "why": "A costly, uncertain decision booked online at scale; how it lowers the first step may apply to the visitor who finishes our assessment but does not ask for a visit.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T19:43Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T19:47Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 0,
+     "result": "3 Dec 2026: read invisalign.com smile quiz first screen (counter '1/5' on the 'Tell us who you are' question: the audience step counts as step one) and find-a-doctor (ZIP and age band only; says what the visit gives: scan, preview, monitoring), Playwright, nothing entered. Counting the audience step is already queued as ACQ-515 (F435); a 'what the visit gives you' line would promise for Westminster Place and sit by the form, so not applied. Note ops/strategy/F461-invisalign-first-step.md."
     },
     {
      "id": "F462",
@@ -31171,6 +31176,18 @@
      "why": "Families arriving from a forwarded link are often tired and on a phone; a page they can act on is a page they pass on.",
      "status": "open",
      "added_utc": "2026-12-03T19:47Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F467",
+     "priority": 3,
+     "lever": "company: Legal Aid Chicago older adults",
+     "question": "LEARN. COMPANY (Legal Aid Chicago's own public pages for older adults and caregivers, read as the adult child of an Evanston parent: who it serves in suburban Cook County, which elder-law problems it takes (guardianship alternatives, nursing home rights, benefits), how a family applies, and whether it publishes community-education resources, a speakers' program, or a resource list with a route for suggesting a free local guide). Public pages only; nothing is sent.",
+     "evidence": "Keyword search 3 Dec 2026: 'legal aid chicago' appears in no question and no note in ops/strategy (contents checked); legal-help sources read so far are Illinois Legal Aid Online (F258), the Illinois Department on Aging's legal assistance page and elder-law firms (F-series, dropped as fee-based).",
+     "output": "An organization added to the referral map with its route, a task for a sourced content line, or 'not applied' with the reason.",
+     "why": "REACH: a free legal-aid program for older adults meets families at the POA, guardianship and nursing-home moments, and a guide that answers the non-legal questions is useful next to it.",
+     "status": "open",
+     "added_utc": "2026-12-03T19:48Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
     }
    ],
