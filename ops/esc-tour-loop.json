@@ -501,6 +501,21 @@
    "not_before_utc": "2026-12-05T06:00Z",
    "note": "Held to a 5 Dec live-page slot.",
    "found_utc": "2026-12-03T00:49Z"
+  },
+  {
+   "id": "ACQ-442",
+   "task": "Cut the next package NOW (owner asked for catch-up work tonight), not at 05:00Z: from every open, verified pull request against main: #150 (couples guide), #152 (memory care: local dementia support), #153 (Benefit Access apply link), and any other verified one opened since. Same package rules as always (one branch from current main, each PR's commits merged in, build-guides.py conflicts resolved keeping every side, _dist and sitemaps from the build script only, every suite on the final tree, a reader check stays valid only where the merged text is identical). List every ilga.gov address in the description. Cut it before 21:00 Chicago so it can go live on the 23:27 publish run.",
+   "workstream": "publish",
+   "source": "supervisor",
+   "key": "package-cut-20261202-night",
+   "priority": 1,
+   "evidence": "2 Dec 20:23 Chicago: owner asked for catch-up work now. Three verified PRs are open (#150, #152, #153); the publish task's last run of the day is 23:27 Chicago.",
+   "expected_tour_acquisition_value": "Two new verified guides and a fixed apply link reach readers tonight instead of tomorrow afternoon.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "A package PR against main is open, passes every suite, and controller/package records it.",
+   "lane": "publish",
+   "status": "ready",
+   "found_utc": "2026-12-03T02:23Z"
   }
  ],
  "completed": [
