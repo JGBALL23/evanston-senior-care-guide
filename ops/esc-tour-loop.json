@@ -684,6 +684,27 @@
    "found_utc": "2026-12-03T10:13Z",
    "not_before_utc": "2026-12-29T15:00Z",
    "note": "Byline element changed 1 Dec (8c020a0); 28-day rule until 29 Dec."
+  },
+  {
+   "id": "ACQ-494",
+   "task": "Live-page addition (from F308): in illinois-supportive-living-program (reviewed 18 Oct, outside the 28-day rule), where the guide says what Supportive Living provides, add one sourced passage on rides to medical appointments for a resident on Medicaid, in HFS's words: 'Managed Care customers should contact the phone number on the back of their membership card to schedule transportation'; fee-for-service customers 'should visit www.netspap.com or call Transdev at 877-725-0569', and 'Transdev does not schedule transportation but can provide a list of providers to contact'; if unsure which applies, HFS's automated line 1-855-828-4995 with the Medicaid RIN. Source: HFS 'Medical Transportation (Non-Emergency)' (hfs.illinois.gov/medicalclients/medicaltransportationnonemergency.html, read 3 Dec 2026; allowed host). Scope: Illinois Medicaid members; say nothing about what a Supportive Living building itself arranges unless an HFS page states it. Small review PR from current main, reader-verified.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-F308-slp-medical-rides",
+   "evidence": "F308 3 Dec 2026: HFS non-emergency medical transportation page read; no live guide on main 8bf3790 tells a Medicaid family how a resident gets to medical appointments (grep of transportation across guides: only adult day, caregiver program, PACE, independent living, holiday-visit and falls guides). Supportive Living guide: 22 impressions at position 7.0 (Make read 2 Dec).",
+   "expected_tour_acquisition_value": "Answers a practical question families ask before choosing a Supportive Living or assisted living move ('who takes Mom to the doctor?'), on one of our best-ranked pages; measured as clicks and tour-path steps from that page.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the passage, build and all suites pass, quotation checker FOUND, reader verified, PR number in planner/lanes[id=search]/open_prs",
+   "score": 8.0,
+   "status": "waiting_on_data",
+   "priority": 2,
+   "found_utc": "2026-12-03T10:24Z",
+   "not_before_utc": "2026-12-06T06:00Z",
+   "note": "3 Dec 2026: held for a free live-page slot (three a Chicago day; 3-5 Dec taken by ACQ-420-423, 438, 440, 455, 464, 465, 468, 478)."
   }
  ],
  "completed": [
@@ -14247,9 +14268,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScRfyH4YksxzjLfbN7",
-   "utc": "2026-12-03T10:24Z",
+   "utc": "2026-12-03T10:25Z",
    "since_utc": "2026-12-03T09:45Z",
-   "productive_min": 30,
+   "productive_min": 31,
    "deliverables": [
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md"
@@ -19999,6 +20020,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T10:25Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "key": "frontier-f308",
+     "avenue": "frontier",
+     "lane": "search",
+     "candidates": 1,
+     "added": 1,
+     "result": "3 Dec 2026: read HFS 'Medical Transportation (Non-Emergency)': managed-care members call the number on the card; fee-for-service via netspap.com / Transdev 877-725-0569 (provider list, no scheduling); MCO lookup 1-855-828-4995. No live guide answers how a Medicaid resident gets to appointments. Queued ACQ-494 (Support…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T10:24Z",
      "run": "cse_014eaiScRfyH4YksxzjLfbN7",
      "key": "frontier-f307",
@@ -21628,17 +21660,6 @@
      "added": 0,
      "result": "Read 3 Dec 2026: Evanston Sunrise Lions Club's e-Clubhouse home and Club Projects pages (meets every 3rd Wednesday 6:30 PM at a Skokie restaurant; projects are vision and hearing collection drives, drop-off at the Levy Senior Center; no speaker route stated; its Contact Us page answers 404): DROP as a talk room (no ro…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T03:24Z",
-     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
-     "key": "frontier-f166",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: Evanston Age-Friendly Action Plan (approved June 2016, WHO Global Network page; Evanston joined WHO's network in Dec 2014 and AARP's in 2015): a three-year plan whose 'communication and information' area found older residents had trouble 'accessing information across a broad range of sectors' and reco…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -27793,9 +27814,14 @@
      "evidence": "Keyword search 3 Dec 2026: transportation appears only in older-driver and public transit questions (F140, F183, F246); no question names medical transportation. Both hosts are allowed.",
      "output": "One sourced line as a review PR, or 'nothing to apply' with the reason.",
      "why": "A family that no longer drives Mom to appointments needs to know before the move who will.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T10:21Z",
-     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T10:25Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "added": 1,
+     "result": "3 Dec 2026: read HFS 'Medical Transportation (Non-Emergency)': managed-care members call the number on the card; fee-for-service via netspap.com / Transdev 877-725-0569 (provider list, no scheduling); MCO lookup 1-855-828-4995. No live guide answers how a Medicaid resident gets to appointments. Queued ACQ-494 (Supportive Living guide, position 7.0), waiting for a live-page slot from 6 Dec. Note ops/strategy/F308-medical-rides.md."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
