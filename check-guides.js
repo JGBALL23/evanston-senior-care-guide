@@ -1571,9 +1571,13 @@ check("local assisted living landing page is canonical and disclosed", (() => {
     read(path.join(DIST, "index.html")).includes('/assisted-living-evanston/');
 })());
 /* 22 Nov 2026: the four choosing-stage guides link to the local assisted
-   living page; no other guide does. */
+   living page; no other guide does.
+   3 Dec 2026 (ESCG worker F274): the Medicare guide, the site's page with the
+   most search impressions, links to it too (same sentence); still exactly
+   one link on each listed guide and none on any other. */
 const LOCAL_AL = ["assisted-living-cost-illinois", "levels-of-senior-care-explained",
-  "check-illinois-inspection-records", "independent-living-evanston"];
+  "check-illinois-inspection-records", "independent-living-evanston",
+  "does-medicare-pay-for-senior-care"];
 SLUGS.forEach((s) => {
   const n = (page[s].match(/href="\/assisted-living-evanston\/"/g) || []).length;
   check("local assisted living link: " + s, n === (LOCAL_AL.includes(s) ? 1 : 0), n + " links");
