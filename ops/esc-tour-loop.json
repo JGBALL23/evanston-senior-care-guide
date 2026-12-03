@@ -14665,9 +14665,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T19:04Z",
+   "utc": "2026-12-03T19:05Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 54,
+   "productive_min": 55,
    "deliverables": [
     "publish_pr:PR #169",
     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
@@ -20606,6 +20606,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T19:05Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f419",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "3 Dec 2026: chicagosfoodbank.org (home, /older-adults/, /find-food/) answered 403 to curl; not retried another way, so the Depository's own pages were not read (search summaries only: CSFP boxes for income-qualified 60+, Community Markets; no Evanston CSFP site). Read City of Evanston SNAP benefits page (web fetch): D…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-03T19:04Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f418",
@@ -22234,17 +22245,6 @@
      "candidates": 4,
      "added": 0,
      "result": "3 Dec 2026: web results for stroke support groups in Evanston, Skokie and the North Shore: the American Stroke Association's group registry lists an Evanston Hospital group and a Skokie survivors group as inactive in its result summaries, a NorthShore Stroke Club whose only dated page found is a 2019 event, and virtua…"
-    },
-    {
-     "utc": "2026-12-03T08:53Z",
-     "run": "cse_014eaiSbJiEERrLNmhbrTeCx",
-     "key": "frontier-f272",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "3 Dec 2026: read chicagolighthouse.org/glenview/ (Huber Vision Rehabilitation Center, 222 Waukegan Rd, Glenview; low vision clinic with optometry, counseling and occupational therapy; appointment-based), /program/seniors-program/ (free weekly programming for adults 55+ facing vision loss) and /patients-clients/ and /a…",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -30258,9 +30258,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'food depository', 'csfp' and 'food pantry' appear in no question or note; Evanston Latinos lists the Depository's mobile produce at the Levy Center (F410).",
      "output": "An organization added to the referral map, one email text for the operator, or 'not applied'.",
      "why": "REACH: pantry staff meet older residents and their family helpers every week.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T18:57Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T19:05Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 0,
+     "result": "3 Dec 2026: chicagosfoodbank.org (home, /older-adults/, /find-food/) answered 403 to curl; not retried another way, so the Depository's own pages were not read (search summaries only: CSFP boxes for income-qualified 60+, Community Markets; no Evanston CSFP site). Read City of Evanston SNAP benefits page (web fetch): Depository as a bare link, Hillside Free Methodist pantry with phone, Levy 'Senior Resources' link; no CSFP, no delivery; old Food Accessibility URL 404; EPL community directory still 404. Meals already covered (live meals guide, ACQ-510). No resource list or route to suggest a gu…"
     },
     {
      "id": "F420",
@@ -30337,6 +30342,18 @@
      "why": "REACH: 0 replies from one-per-class emails; a family may need to hear of the guide from two trusted places before opening it.",
      "status": "open",
      "added_utc": "2026-12-03T19:04Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F426",
+     "priority": 3,
+     "lever": "company: CaringBridge, how a family's l…",
+     "question": "LEARN. COMPANY (CaringBridge's own public pages: how a site is started, its help-center articles on inviting and sharing, and any resource or partner pages, read as a family member during a health crisis). CaringBridge spreads because one family member shares one link with everyone who asks how a parent is doing. What exactly do its pages ask the author to do to share (which words, which channels, which moment), and which one step could our guide copy as a mechanism (not words) so a family member who finds the who-to-call sheet passes it to siblings? Public pages only; no account is created.",
+     "evidence": "Keyword search 3 Dec 2026: 'caringbridge', 'lotsa helping hands' and 'caring village' appear in no question and no note in ops/strategy (contents checked); S13 studied siblings as an audience but not a sharing mechanism used by families in a crisis.",
+     "output": "One ready post text or proposal text changed to add the sharing step, a task, or 'not applied' with the reason.",
+     "why": "REACH: the sibling who finds the guide is the cheapest route to the sibling who books the visit; families already pass on one link in a crisis.",
+     "status": "open",
+     "added_utc": "2026-12-03T19:05Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
     }
    ],
