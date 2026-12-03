@@ -159,3 +159,5 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F271 (3 Dec 2026): Evanston Community Foundation; drop (duplicate of F180).
 - F356 (3 Dec 2026): Granovetter, weak ties; act (new class: building and community-association managers; one email text for the operator to CAI Illinois, em-1208c).
 - F357 (3 Dec 2026): hospice/home health pages for professionals (VITAS, Amedisys); act (by-situation block for professional outreach, ops/proposals/for-professionals-by-situation.md).
+- F358 (3 Dec 2026): Rogers, opinion leaders and homophily; drop (every opinion-leader role already judged: R8, F292, F138, L14, D15, F346).
+- F359 (3 Dec 2026): university gerontology programs (Northwestern, Loyola, NEIU); drop (no family-facing resource list or general address; contacts are named faculty).
