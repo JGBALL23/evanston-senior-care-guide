@@ -200,3 +200,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F546 Conversation Project starter guide, 3 Dec 2026: act, first-step sentence in P-HP-1211
 - F547 TurboTax guided interview, 3 Dec 2026: watch (assessment-result change waits for 30 visitors)
 - F549 Mayo Clinic caregiver pages, 3 Dec 2026: watch (403 to the fetch tool)
+- F550 Hubbard, information value, 3 Dec 2026: act, test_decides on two post tests
