@@ -12869,10 +12869,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-03T06:45Z",
-  "event": "Make controller: completion of cse_014eaiSen4rNcMdnXbztr96W",
-  "picked": "ACQ-418 done, ACQ-419 done, ACQ-459 done, ACQ-460 done, ACQ-461 done, ACQ-462 done, ACQ-463 done, ACQ-466 done, ACQ-467 done, ACQ-464 waiting (4 Dec slot), ACQ-465 waiting, ACQ-468 waiting",
-  "why": "Worked: PR #161 (who-to-call caregiver, emergency-bill and Premise Alert lines) and #162 (home health agency choice) built, reader-verified after 3 scope fixes, added to package #159; frontier F235-F240 answered, 3 tasks queued for 4 Dec slots"
+  "utc": "2026-12-03T07:13Z",
+  "event": "Make controller: completion of cse_014eaiSduWK9vACKtGJNxG5o",
+  "picked": "ACQ-469 done, ACQ-470 done, ACQ-471 done, ACQ-472 done (reopened), ACQ-473 done, ACQ-474 done",
+  "why": "Worked: new guide on a parent's driving (PA 104-0169) built, reader-verified and added to package #159; stopped: no-worthwhile-work; resume: #159 merge or next Search Console read"
  },
  "last_verified_action": "ACQ-474 done 2026-12-03T07:06Z: Fresh reader checked eb11243: the C2 sentence now says before the last day of that grace period, matching 1030.15(b); two-set limit matches; quotecheck 16/16. …",
  "last_stop": {
@@ -13750,23 +13750,94 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSehRZVPBhsE8EPdaa6",
-   "utc": "2026-12-03T07:13Z",
-   "since_utc": "2026-12-03T06:46Z",
-   "productive_min": 10,
-   "deliverables": [
-    "guide:PR #163, commit db1612a",
-    "review_packet:ops/reviews/illinois-parent-unsafe-driving-family-report.md",
-    "correction:PR #163 commit 6f7436c",
-    "verification:ops/reviews/illinois-parent-unsafe-driving-family-report.md",
-    "correction:PR #163 commit eb11243",
-    "verification:ops/reviews/illinois-parent-unsafe-driving-family-report.md"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSehRZVPBhsE8EPdaa6",
+    "start_utc": "2026-12-03T06:46Z",
+    "end_utc": "2026-12-03T07:13Z",
+    "launch": "completion of cse_014eaiSduWK9vACKtGJNxG5o",
+    "outcome": "Worked: new guide on a parent's driving (PA 104-0169) built, reader-verified and added to package #159; stopped: no-worthwhile-work; resume: #159 merge or next Search Console read",
+    "done": 6,
+    "changed": 14,
+    "tasks": "ACQ-469 done, ACQ-470 done, ACQ-471 done, ACQ-472 done (reopened), ACQ-473 done, ACQ-474 done",
+    "next": "no",
+    "wake_minutes": 30,
+    "next_due_utc": "2026-12-03T07:57Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 6.3,
+    "budget_used_hours_7d": 17.5,
+    "productive_min": 10,
+    "deliverables": [
+     "guide:PR #163, commit db1612a",
+     "review_packet:ops/reviews/illinois-parent-unsafe-driving-family-report.md",
+     "correction:PR #163 commit 6f7436c",
+     "verification:ops/reviews/illinois-parent-unsafe-driving-family-report.md",
+     "correction:PR #163 commit eb11243",
+     "verification:ops/reviews/illinois-parent-unsafe-driving-family-report.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Sweeps: publish-ready +0 (no drafts page missing from main), search-console +0 (2 Dec read already worked by the search-demand lens and I05), asset-gaps +1 (driving guide, built as ACQ-469, PR #163, reviewed and verified, in package #159 fourth cut). Plan: conversion +0 (no step with 30 genuine visitors; measurements due 5 and 12 Dec). Frontier: F241 I01 links after #154 clean; F242 ilsos.gov watch (unreadable from the cloud); F243 driver rehab programs drop; F244 Hartford/MIT AgeLab act (post text P-DRIVE-1 banked); F245 Brookdale watch (tour label is how Westminster Place is presented); F246 transport watch (reopens on #159 merge); F247 AARP drop. Fallback: channels older-driver-class-hosts +0; quality benefit-access-income-limits holds. Lanes cooling: build until 18:44Z, publish 07:57Z, demand 09:18Z, search 09:45Z, conversion 6 Dec. Projects: none due (next step 15:00Z).",
+    "resume_when": "Sweep angle draft-review at 07:57Z and demand-questions at 08:58Z; the merge of package #159 (then I01 links, F246 transport link, P-DRIVE-1 post usable); the next weekly Search Console read about 9 Dec.",
+    "sweep_due_left": [],
+    "sessions_24h": 21,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 9,
+     "avenue_classes": [
+      "channels",
+      "frontier",
+      "quality"
+     ],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-03T07:13Z",
+      "run": "cse_014eaiSehRZVPBhsE8EPdaa6",
+      "explorations": 9,
+      "avenue_classes": [
+       "channels",
+       "frontier",
+       "quality"
+      ],
+      "tasks_added": 0,
+      "skipped": null,
+      "rest_hours": 12
+     }
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f247",
+      "frontier-f246",
+      "frontier-f245",
+      "frontier-f244",
+      "frontier-f243",
+      "frontier-f242",
+      "frontier-f241"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSduWK9vACKtGJNxG5o",
     "start_utc": "2026-12-03T06:16Z",
@@ -18618,82 +18689,16 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdkgEr2Yk5NMZWDWRB",
-    "start_utc": "2026-11-30T06:56Z",
-    "end_utc": "2026-11-30T07:03Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: live-accuracy sweep (47 live guides, all quotations found, 0 audits due); DEMAND topic adult day services (drafts f8cab78); 3 avenues explored; stopped: no-worthwhile-work; resume: sweeps 09:48Z",
-    "done": 1,
-    "changed": 4,
-    "tasks": "ACQ-313 done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-11-30T09:48Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.3,
-    "budget_used_hours_7d": 15.7,
-    "productive_min": 5,
-    "deliverables": [
-     "demand_topic:drafts f8cab78"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Sweep live-accuracy: quotecheck --all on main, 0 NOT FOUND/NEAR MATCH, all 47 live guides have a live or pre-publication packet except check-illinois-inspection-records (ACQ-238 queued), +0, recheck 168h. Fallback: needs adult-day-services (+1, DEMAND topic), channels home-care-agency resource pages (0 of 3), quality live sitemap/drift (51 URLs 200, main f6ef68e live, +0). TOURS FIRST: (1) Facebook texts ready for 30 Nov, 2, 3, 5, 7 Dec; (2) referrer follow-ups drafted today (em-1130w/x), Gmail drafts 2/2 used, 7 proposals in ops/proposals wait for drafts, professional class at 3 before reply; (3) live pages: every 25 Nov Search Console candidate already judged (search-gsc-25nov-unclaimed-q…",
-    "resume_when": "2026-11-30T09:48Z: sweep draft-review and planner cooldown end; 10:02Z demand-questions; 15:00Z ACQ-238/ACQ-243; a new Search Console read (Wed 2 Dec) or the merge of #114 or #104",
-    "sweep_due_left": [],
-    "sessions_24h": 22,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 3,
-     "avenue_classes": [
-      "channels",
-      "needs",
-      "quality"
-     ],
-     "tasks_added": 1,
-     "concluded": {
-      "utc": "2026-11-30T07:03Z",
-      "run": "cse_014eaiSdkgEr2Yk5NMZWDWRB",
-      "explorations": 3,
-      "avenue_classes": [
-       "channels",
-       "needs",
-       "quality"
-      ],
-      "tasks_added": 1,
-      "skipped": null,
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-03T06:45Z",
-   "eligible_now": 5,
+   "written_utc": "2026-12-03T07:13Z",
+   "eligible_now": 0,
    "next_due": [
+    {
+     "utc": "2026-12-03T07:57Z",
+     "what": "planner cooldown ends"
+    },
     {
      "utc": "2026-12-03T07:57Z",
      "what": "sweep angle draft-review"
@@ -18713,10 +18718,6 @@
     {
      "utc": "2026-12-03T17:03Z",
      "what": "monitor"
-    },
-    {
-     "utc": "2026-12-04T00:03Z",
-     "what": "sweep angle channel-yield"
     }
    ]
   },
@@ -18746,7 +18747,7 @@
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": []
   },
-  "next_discovery": "Next: ACQ-418 (who-to-call sheet: caregiver line, Emergency Assistance and Premise Alert lines folded in, PDF kept consistent) and ACQ-419 (home health agency choice) are ready in the 3 Dec live-page slot; 6 L questions open (F234 answered; F235-F239). Package #159 (#155-#158, #160) waits for Joseph's merge; decision A asks whether (847) 570-3422 is still Westminster Place's line. Monitor due about 17:05Z; SC5 6 Dec; ACQ-076 VA rates recheck 15:00Z.",
+  "next_discovery": "Next: draft-review sweep 07:57Z, demand-questions 08:58Z, ACQ-076 VA rates recheck and a project step 15:00Z, monitor about 17:03Z. Package #159 (#155-#158, #160-#163; fourth cut 3 Dec added the parent's driving guide #163) waits for the merge; decision A asks whether (847) 570-3422 is still Westminster Place's line. After the merge: I01 outside links, the Benefit Access link in the driving guide (F246), post text P-DRIVE-1.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -19418,8 +19419,8 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 12,
    "exhausted_max_hours": 96,
-   "exhausted_until_utc": "",
-   "empty_streak": 0,
+   "exhausted_until_utc": "2026-12-03T19:13Z",
+   "empty_streak": 1,
    "log": [
     {
      "utc": "2026-12-03T07:13Z",
@@ -21068,15 +21069,17 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after an empty conclusion discovery rests 12 hours, doubling to 96.",
    "last_conclusion": {
-    "utc": "2026-12-03T06:45Z",
-    "run": "cse_014eaiSduWK9vACKtGJNxG5o",
-    "explorations": 6,
+    "utc": "2026-12-03T07:13Z",
+    "run": "cse_014eaiSehRZVPBhsE8EPdaa6",
+    "explorations": 9,
     "avenue_classes": [
-     "frontier"
+     "channels",
+     "frontier",
+     "quality"
     ],
-    "tasks_added": 3,
-    "skipped": "search and needs avenues were explored at 03:02Z today with 0 added on the same Search Console read and public-question sources, no new evidence since; channels hold 19 ready post texts and 10 email …",
-    "rest_hours": 0
+    "tasks_added": 0,
+    "skipped": null,
+    "rest_hours": 12
    }
   },
   "package": {
