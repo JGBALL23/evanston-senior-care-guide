@@ -14210,9 +14210,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScRfyH4YksxzjLfbN7",
-   "utc": "2026-12-03T10:07Z",
+   "utc": "2026-12-03T10:08Z",
    "since_utc": "2026-12-03T09:45Z",
-   "productive_min": 9,
+   "productive_min": 10,
    "deliverables": [
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md"
@@ -19962,6 +19962,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T10:09Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "key": "frontier-f288",
+     "avenue": "frontier",
+     "lane": "search",
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: read Saint Francis Hospital Evanston's GEDA news page (bronze, Oct 2025) and search results on ACEP GEDA near Evanston. The page names staff, equipment and screenings, no family-facing step (no social work, transition or follow-up described); acep.org and hospital sites are not allowed citation hosts; nami…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T10:08Z",
      "run": "cse_014eaiScRfyH4YksxzjLfbN7",
      "key": "frontier-f287",
@@ -21589,17 +21600,6 @@
      "candidates": 6,
      "added": 0,
      "result": "3 Dec 2026, Make Search Console read of 2 Dec (cloud.json, 40 top queries, period 2-29 Nov) checked term by term against the live guides on main 700bc22 for queries a page does not answer: 'benefit access program license plate discount' (answered: illinois-benefit-access-program names the Secretary of State sticker di…"
-    },
-    {
-     "utc": "2026-12-03T03:01Z",
-     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
-     "key": "frontier-f148",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: Northwestern Neighborhood and Community Relations, 'Our Neighborhood News' page (northwestern.edu/communityrelations/news-events/newsletter/) and its Fall 2026 edition summary: feature stories on the university's own partnerships (workforce with Youth Job Center, sustainability grants to Evanston Grow…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -27414,9 +27414,14 @@
      "evidence": "Keyword search 3 Dec 2026: no question names emergency departments, ACEP or geriatric EDs; the falls and hospital-discharge guides start after admission.",
      "output": "One sourced line on a live guide as a review PR (only from an allowed citation host), or 'not applied' with the host or scope reason.",
      "why": "The ER after a fall is where many families first face the question of more care.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T10:05Z",
-     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T10:09Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "added": 0,
+     "result": "3 Dec 2026: read Saint Francis Hospital Evanston's GEDA news page (bronze, Oct 2025) and search results on ACEP GEDA near Evanston. The page names staff, equipment and screenings, no family-facing step (no social work, transition or follow-up described); acep.org and hospital sites are not allowed citation hosts; naming one hospital edges toward ranking. Drop. Note ops/strategy/F288-geriatric-emergency-departments.md."
     },
     {
      "id": "F289",
