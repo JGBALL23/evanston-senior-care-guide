@@ -14392,8 +14392,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbk8T598h6PsG8ALxi",
-   "utc": "2026-12-03T10:44Z",
-   "since_utc": "2026-12-03T10:44Z"
+   "utc": "2026-12-03T10:46Z",
+   "since_utc": "2026-12-03T10:44Z",
+   "productive_min": 0
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
@@ -20212,6 +20213,28 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T10:46Z",
+     "run": "cse_014eaiSbk8T598h6PsG8ALxi",
+     "key": "frontier-f332",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "3 Dec 2026: opened every outside href on main 8bf3790 not on b7e3a41 (14 new of 260) with curl, browser agent, ilga.gov via the verified chain: 7 ilga statute, rule and Public Act pages show the labelled section; IDPH POA form and LTC report 2025 PDFs; City of Evanston Emergency Assistance and Premise Alert; CMS Five-…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-03T10:46Z",
+     "run": "cse_014eaiSbk8T598h6PsG8ALxi",
+     "key": "frontier-f338",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "3 Dec 2026: duplicate of F332 (opened 10:42Z by the previous session); answered there: 14 of 14 new outside links on main 8bf3790 clean. Logged in inspect-log.",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T10:42Z",
      "run": "cse_014eaiScRfyH4YksxzjLfbN7",
      "key": "frontier-f331",
@@ -21829,28 +21852,6 @@
      "added": 0,
      "result": "Read 3 Dec 2026: Northwestern Emeriti Organization home page (emeriti.northwestern.edu: speaker series, tours, mini-courses with EPL, quarterly Emeriti News sent to members; next event a faculty lecture; contact emeritus-org@northwestern.edu) and the Provost's retirement Programs and Services page (no aging, housing o…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T05:26Z",
-     "run": "cse_014eaiSen4rNcMdnXbztr96W",
-     "key": "frontier-f192",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: IDPH Assisted Living page ('The Division of Assisted Living is responsible for all state licensure and survey processes for Assisted Living and Shared Housing establishments'), IDPH Nursing Homes page (quarterly 'listing of disciplinary action initiated by the Illinois Department of Public Health in t…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T05:26Z",
-     "run": "cse_014eaiSen4rNcMdnXbztr96W",
-     "key": "frontier-f191",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "3 Dec 2026: mindhaven.org and www.mindhaven.org do not answer from this session (curl connection failure); a search finds no Mindhaven site, only Endeavor's page ('Mindhaven is expected to open in Evanston in late 2027'), a builder's project page naming it Mindhaven's first facility, and Endeavor Foundation news of a …",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -28412,10 +28413,15 @@
      "evidence": "INSPECT.md rota row 'Links that leave the site: weekly, and after every package'; inspect-log last row for #154 says 'Next: after package #159 merges'.",
      "output": "inspect-log line; a broken link fixed as a small review PR (BUILD WHAT YOU FIND).",
      "why": "A dead source link on a newly published page costs trust the day families first see it.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T10:42Z",
      "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
-     "not_before_utc": "2026-12-03T13:00Z"
+     "not_before_utc": "2026-12-03T13:00Z",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T10:46Z",
+     "run": "cse_014eaiSbk8T598h6PsG8ALxi",
+     "added": 0,
+     "result": "3 Dec 2026: opened every outside href on main 8bf3790 not on b7e3a41 (14 new of 260) with curl, browser agent, ilga.gov via the verified chain: 7 ilga statute, rule and Public Act pages show the labelled section; IDPH POA form and LTC report 2025 PDFs; City of Evanston Emergency Assistance and Premise Alert; CMS Five-Star page and Users' Guide Sept 2026; Medicare 10969 (07/2025). Clean, checked before deploy from main's built pages (the publish task deploys them unchanged). Logged in inspect-log."
     },
     {
      "id": "F333",
@@ -28481,6 +28487,23 @@
      "added_utc": "2026-12-03T10:42Z",
      "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
      "not_before_utc": "2026-12-04T06:00Z"
+    },
+    {
+     "id": "F338",
+     "priority": 2,
+     "lever": "inspect: outside links after #159",
+     "question": "INSPECT (I01, links that leave the site; weekly and after every package). Package #159 merged 3 Dec 09:46Z (main 8bf3790: parent's driving guide with ilga statute and rule links, move-timing guide, advance directive what-to-have-ready, who-to-call additions, Medicare home health, inspection records) after the last I01 look (#154 on b7e3a41). Open every outside href on main 8bf3790 that is not on b7e3a41 and confirm each loads the page its label names.",
+     "evidence": "inspect-log.md: last I01 3 Dec after #154 ('Next: after package #159 merges'); PR #159 merged_at 2026-12-03T09:46:38Z; live.json still b7e3a41.",
+     "output": "One inspect-log line; a fix review PR for any dead or wrong link (BUILD WHAT YOU FIND).",
+     "why": "The publish task deploys #159 from 12:27Z; a dead statute or agency link found before it goes live never reaches a family.",
+     "status": "explored",
+     "added_utc": "2026-12-03T10:46Z",
+     "added_by": "cse_014eaiSbk8T598h6PsG8ALxi",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T10:46Z",
+     "run": "cse_014eaiSbk8T598h6PsG8ALxi",
+     "added": 0,
+     "result": "3 Dec 2026: duplicate of F332 (opened 10:42Z by the previous session); answered there: 14 of 14 new outside links on main 8bf3790 clean. Logged in inspect-log."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
