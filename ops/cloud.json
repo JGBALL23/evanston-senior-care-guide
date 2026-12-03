@@ -6,8 +6,8 @@
   "note": "tour-request alerts: sha256(message id) and time only"
  },
  "metrics": {
-  "last_utc": "2026-12-03T05:03Z",
-  "window_utc": "2026-12-02T17:12Z/2026-12-03T05:05Z",
+  "last_utc": "2026-12-03T16:43Z",
+  "window_utc": "2026-12-03T05:03Z/2026-12-03T16:43Z",
   "note": "incremental since previous window; Netlify topk urls_with_query + user_agents + request logs",
   "per_tag": {
    "fb-wil-1118": {
@@ -142,7 +142,7 @@
   "assessment_completions": 0,
   "tour_form_views": 0,
   "tour_requests": 0,
-  "genuine_detail": "2 Dec 17:12Z-3 Dec 05:05Z: 698 requests (284 browser, 139 other, 85 page-preview, 61 crawler, 58 tooling, 22 ai-agent). Landed beacons: 3 s=direct (17:36Z and 04:46Z Sao Paulo cloud Chrome 121 Mac = bots; 00:40Z inconsistent iPhone UA from an AI-provider address = an automated check), 5 s=em-1201n (01:27-01:28Z Boydton, Virginia cloud = the recipient's mail link scanner at send time; 03:24-03:25Z Ashburn cloud Linux = worker inspection F136), 3 s=walk-1203 and 2 s=em-test1202 (own tests). Tagged guide fetches em-1204v (5 in one second at 01:28Z = scanner), em-1203n, em-1128c, em-1128a, fb-evsk-1202 (2 = this worker's I03 walk 03:58Z), fb-wnk-1201 (2 = this worker's walk), fb-hp-1204 (1, before its post date). ?tour=form 18:01Z and checklist PDF 17:51Z from Tencent cloud with iOS 13 UA, 18:13Z Boston datacenter = crawlers. 0 genuine visitors, 0 checklist opens, 0 assessment starts, 0 tour-form views, 0 tour requests.",
+  "genuine_detail": "3 Dec 05:03Z-16:42Z: text/plain beacons: 10:36Z landed s=direct (Sao Paulo cloud, Chrome 121 Mac = bot, as before); 12:30Z landed on the deploy-preview host (publish task check); 13:01Z landed s=direct + viewed-costs + viewed-tour-questions (meta-webindexer crawler, Ashburn). fb-nsh-1203 post link: guide fetched with the full tag 8 times plus many truncated-prefix fetches (link-preview scanners), no beacon. 0 genuine visitors, 0 checklist opens, 0 assessment starts, 0 tour-form views, 0 tour requests.",
   "tour_path_read": "TOUR-PATH READ (worker, 27 Nov 2026, frontier F03): the site records each tour-path step as a GET of a beacon file /t/<event>.txt?s=<arrival tag> (app.js, assessment.js, paying-nav.js on main). Read them with the Netlify observability tool: get-topk, query_name urls_with_query, one URL filter per event (filters on the same field are ORed), e.g. https://evanstonseniorcareguide.com/t/checklist-click.txt, /t/assessment-started.txt, /t/assessment-completed.txt, /t/direct-inquiry-form-view.txt, /t/plan-visit-form-view.txt, /t/inquiry-submitted.txt, /t/landed.txt, /t/viewed-tour-questions.txt. The key's ?s= value is the arrival channel. An event absent from the result had 0 requests in the window: record 0, not null. Map: checklist_opens = checklist-click beacons (plus browser fetches of the PDF from an outside link such as fbclid, named in the note); assessment_starts = assessment-started; tour_form_views = direct-inquiry-form-view + plan-visit-form-view; tour_requests = inquiry-submitted (Gmail stays the check). Netlify keeps 24 hours, so a window older than that stays null.",
   "guide_landing_read": "GUIDE LANDINGS (worker, frontier I03, 2026-12-01T16:52Z): guide pages fire no beacon (nav.js on main; the privacy notice lists landing on the home page only, so no beacon is added). 12 of 13 waiting post texts link to a guide. Count a tagged guide landing from Netlify's request log instead: get-topk query_name user_agents with a URL filter on the tagged guide address (or urls_with_query on the guide path), then keep only browser user agents and drop every Meta crawler and preview agent ('facebookexternalhit', 'Facebot', 'meta-webindexer', 'HatchFeed ... link preview', 'meta-externalagent'), bots, curl/python/ESCG-publish-check and the worker's own phone walks (Playwright 'iPhone OS 15_0 ... Version/26.6 Mobile/15E148 Safari/604.1'). A Facebook in-app browser carries 'FBAN' or 'FBAV' or '[FB_IAB' in its agent: count those first. Record the guide landings per tag in per_tag.genuine_visitors with the note 'from the request log (guide landing)'. Tested 2026-12-01T16:52Z on /guides/does-medicare-pay-for-senior-care/: the 24-hour top agents separate cleanly (curl 5, worker iPhone walk 5, meta-webindexer 8, HatchFeed preview 1, ExaSearchBot 2, publish check 2, one desktop Chrome)."
  },
@@ -153,8 +153,8 @@
  "site": {
   "fail_count": 0,
   "down_since_utc": null,
-  "last_check_utc": "2026-12-03T05:03Z",
-  "last_check_method": "curl (loop worker cse_014eaiSen4rNcMdnXbztr96W): home 200, ?tour=form 200, /assisted-living-evanston/ 200, checklist PDF 200 application/pdf"
+  "last_check_utc": "2026-12-03T16:43Z",
+  "last_check_method": "curl (loop worker cse_014eaiSeJSwXRgMLkr5ne7Xc): home 200, ?tour=form 200, /assisted-living-evanston/ 200, checklist PDF 200 application/pdf"
  },
  "recovery": {
   "last_attempt_utc": "2026-11-18T01:39Z",
@@ -250,6 +250,7 @@
  },
  "demand_candidates": [],
  "log": [
+  "2026-12-03T16:43Z worker monitor: site OK (4/4 200); 0 genuine visitors 05:03-16:42Z; 0 tour requests; 0 org replies (2 auto-replies, one says the MOW NEI contact left); #159 live 12:31Z; package #168 open, clean",
   "2026-12-03T03:00Z worker: FOR THE SUPERVISING SESSION (no action needed unless wanted): ACQ-446 dropped: linking /assisted-living-evanston/ from home-care-or-assisted-living, nursing-homes-evanston and money-runs-out needs check-guides.js LOCAL_AL (line 1575) extended with LOCAL_AL_GUIDES in build-guides.py; tested clean otherwise. A gate change is not the worker's.",
   "2026-12-03T02:50Z worker: FOR THE OPERATOR (supervising session): ACQ-444 needs the IDPH facility lookup (llcs.dph.illinois.gov/s/facility-lookup) read in Chrome: Evanston assisted living, shared housing and dementia-program rows saved to ops/research/idph-evanston-al-2026-12.csv on ops/operator-state; the portal does not load in a cloud session (scripts 400). Own test loads 3 Dec ~02:45Z tagged ref=cwv-test (5).",
   "2026-11-20T08:24Z run: site OK; 0 genuine, 0 tour requests; no org replies; no reactivation trigger fired (next: E1 +48h 17:44Z); no new loop task",
@@ -308,8 +309,7 @@
   "2026-12-01T03:59Z worker monitor: site OK (no 5xx); 0 genuine visitors counted (no beacons; 1 probable Google visit to a guide, uncounted); 0 tour requests; 0 org replies; #104 merged 1 Dec 01:24Z; #106, #109, #112, #120, #121, #122 open and clean; Search Console read 25 Nov 20:35Z already recorded; operator last run 03:34Z",
   "2026-12-01T15:45Z worker monitor: site OK (no 5xx); 7 genuine visitors 1 Dec so far (6 fb-wnk-1201 landings, 1 direct); 0 tour requests; 0 org replies (13 sent threads unanswered); Search Console read 25 Nov 20:35Z already recorded",
   "2026-12-01T16:52Z worker I03 own checks (not visitors): 1 Dec 16:36-17:00Z phone walks and curl of tagged links fb-nsh-1203, fb-evsk-wtc, fb-evsk-1202, fb-hp-1204, fb-wnk-1206, fb-wil-1208, fb-hp-1211, fb-wnk-1213, warm-1201 (fired one landed?s=warm-1201 beacon), warm-1202d, em-1201n, and /?tour=form and the assessment on the home page; exclude these from genuine counts",
-  "2026-12-01T17:03Z worker sweep asset-gaps: FOR THE SUPERVISING SESSION: drafts' check-guides.js lacks ilga.gov, cityofevanston.org, thehacc.org (main has them since 4/6 Nov); this blocks the open DEMAND couples topic. Map G1.",
-  "2026-12-03T05:03Z worker monitor: site 200 x4 (home, tour form, assisted living page, checklist PDF); genuine visitors 0 (2 Dec 17:12Z-3 Dec 05:05Z); tour requests 0; org replies 0 new (Northwestern automatic reply already recorded); merged since last monitor: #150, #151, #152, #153 and package #154 (live 03:30Z, ops/live.json); #127 closed; open #155-#158 mergeable (clean)"
+  "2026-12-01T17:03Z worker sweep asset-gaps: FOR THE SUPERVISING SESSION: drafts' check-guides.js lacks ilga.gov, cityofevanston.org, thehacc.org (main has them since 4/6 Nov); this blocks the open DEMAND couples topic. Map G1."
  ],
  "facebook_interruptions_past": [
   {
@@ -338,8 +338,20 @@
   "replies_alerted": [],
   "last_utc": "2026-12-01T15:45Z",
   "note": "no org replies (in:sent evanstonseniorcareguide: 13 threads, each 1 message, no reply)",
-  "inbox_check_utc": "2026-12-01T16:45Z",
-  "inbox_check": "I01-I07 inspection 2026-12-01T16:45Z: all 13 outreach threads sent since 17 Nov read across every tab, spam and trash. Replies 0; bounces 0; spam empty; automatic replies 1 (Northwestern HR Benefits Well-being, 18 Nov, Personal tab, separate thread: answers within 2-3 business days and routes general wellbeing and caregiving questions to its AskHR desk)."
+  "inbox_check_utc": "2026-12-03T16:43Z",
+  "inbox_check": "I01-I07 inspection 2026-12-01T16:45Z: all 13 outreach threads sent since 17 Nov read across every tab, spam and trash. Replies 0; bounces 0; spam empty; automatic replies 1 (Northwestern HR Benefits Well-being, 18 Nov, Personal tab, separate thread: answers within 2-3 business days and routes general wellbeing and caregiving questions to its AskHR desk). | 2026-12-03T16:43Z: in:inbox newer_than:3d: 0 tour inquiries; 2 automatic replies, separate threads, not counted as replies: HR Benefits Well-being auto-reply again (3 Dec), and Meals on Wheels Northeastern Illinois out-of-office saying the addressed staff member is no longer with the organization (3 Dec) = that outreach did not reach a reader; a different published address is needed before any follow-up. Hashes in auto_replies.",
+  "auto_replies": [
+   {
+    "sha": "6a6cc3dca5992789",
+    "utc": "2026-12-03T16:43Z",
+    "kind": "automatic reply"
+   },
+   {
+    "sha": "dd18692ebaf61ca1",
+    "utc": "2026-12-03T16:43Z",
+    "kind": "automatic reply"
+   }
+  ]
  },
  "facebook_interruption": {
   "since_utc": "2026-11-19T16:22Z",
@@ -515,7 +527,22 @@
     "assessment_starts": 0,
     "tour_form_views": 0,
     "tour_requests": 0,
-    "note": "00:00-11:12 Chicago (worker 17:20Z): 0 beacons; fb-evsk-1202 post: 2 browser fbclid fetches without beacon (not counted); package #143 merged 09:49Z and live 12:31Z; 0 tour requests; 11:12-23:05 Chicago (worker 3 Dec 05:05Z): 0 genuine visitors (beacons were bots, mail scanners and own checks); 0 tour requests"
+    "note": "00:00-11:12 Chicago (worker 17:20Z): 0 beacons; fb-evsk-1202 post: 2 browser fbclid fetches without beacon (not counted); package #143 merged 09:49Z and live 12:31Z; 0 tour requests; 11:12-23:05 Chicago (worker 3 Dec 05:05Z): 0 genuine visitors (beacons were bots, mail scanners and own checks); 0 tour requests; 23:05-23:59 Chicago (worker 3 Dec 16:50Z): 0 genuine visitors"
+   },
+   {
+    "date_chicago": "2026-12-03",
+    "genuine_visitors": 0,
+    "by_source": {
+     "facebook": 0,
+     "referral": 0,
+     "search": 0,
+     "other": 0
+    },
+    "checklist_opens": 0,
+    "assessment_starts": 0,
+    "tour_form_views": 0,
+    "tour_requests": 0,
+    "note": "00:00-10:42 Chicago (worker 16:50Z): 0 genuine visitors (beacons: Sao Paulo cloud bot, meta-webindexer, publish-task check on preview host); fb-nsh-1203 link fetched only by preview scanners; 0 tour requests"
    }
   ],
   "totals": {
