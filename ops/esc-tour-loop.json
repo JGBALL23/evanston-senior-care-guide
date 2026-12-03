@@ -12749,7 +12749,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSefhcnKu5jfAwCB111",
-   "utc": "2026-12-03T00:06Z",
+   "utc": "2026-12-03T00:07Z",
    "since_utc": "2026-12-02T23:56Z",
    "productive_min": 11,
    "deliverables": [
@@ -18174,6 +18174,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T00:07Z",
+     "run": "cse_014eaiSefhcnKu5jfAwCB111",
+     "key": "frontier-f105",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "Tried 3 Dec 2026: census.gov QuickFacts for Skokie, Wilmette, Glenview, Evanston refused (HTTP 403, curl and WebFetch); api.census.gov requires a key (creating one is an account: not allowed). Read growth.json ready tags: post texts already cover Evanston/Skokie (evsk), Highland Park, Winnetka, Wilmette, Northbrook-ar…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-03T00:06Z",
      "run": "cse_014eaiSefhcnKu5jfAwCB111",
      "key": "frontier-f104",
@@ -19787,17 +19798,6 @@
      "candidates": 3,
      "added": 0,
      "result": "Read 1 Dec 2026: The Personal MBA, Levels of Awareness (an account of Schwartz's five levels; other accounts via search agree on the names); ops/growth.json ready (8 post texts), scoreboard daily notes for per-post visitors, strategy calendar. Sorted: level 1 one post (observation status), level 2 five (holiday change…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-01T00:22Z",
-     "run": "cse_014eaiScovS4XD9jwFboYvDL",
-     "key": "frontier-s07",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 1 Dec 2026: storybrand.com (process and canvas only; no seven parts or grunt test text), published grunt-test explanations via search (Inc., impactplus, Elementor); live first screens on an emulated iPhone 13 (beacons blocked) of the home page, the Medicare guide, the holiday-visit guide and /assisted-living-evan…",
      "verdict": "watch"
     }
    ],
@@ -22486,9 +22486,14 @@
      "evidence": "F64 read Evanston's demography (watch); PJ03 post texts cover Evanston, Highland Park, Winnetka, Wilmette, Northbrook, Edgewater, Rogers Park, Lake Forest per growth.json tags.",
      "output": "Note; one reach change (a post text or referrer target) or 'nothing to apply'.",
      "why": "LEARN.md: while S11 stands, every second cycle changes something about reach.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T00:05Z",
-     "added_by": "cse_014eaiSefhcnKu5jfAwCB111"
+     "added_by": "cse_014eaiSefhcnKu5jfAwCB111",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T00:07Z",
+     "run": "cse_014eaiSefhcnKu5jfAwCB111",
+     "added": 0,
+     "result": "Tried 3 Dec 2026: census.gov QuickFacts for Skokie, Wilmette, Glenview, Evanston refused (HTTP 403, curl and WebFetch); api.census.gov requires a key (creating one is an account: not allowed). Read growth.json ready tags: post texts already cover Evanston/Skokie (evsk), Highland Park, Winnetka, Wilmette, Northbrook-area NSH, Edgewater, Rogers Park, Lake Forest. Glenview, Morton Grove, Niles and Lincolnwood have no post text tag. No figures read, so no reach change. Watch: reopens in a session that can read QuickFacts or an ACS table."
     },
     {
      "id": "F106",
@@ -22524,6 +22529,18 @@
      "why": "LEARN.md: reach every second cycle; widens PJ08's pool with evidence.",
      "status": "open",
      "added_utc": "2026-12-03T00:06Z",
+     "added_by": "cse_014eaiSefhcnKu5jfAwCB111"
+    },
+    {
+     "id": "F109",
+     "priority": 3,
+     "lever": "company: Glenview and Lincolnwood commu…",
+     "question": "LEARN. COMPANY (reach): Glenview, Morton Grove, Niles and Lincolnwood have no post text among the operator's ready items (growth.json tags, 3 Dec 2026). From the operator's own venue records (ops/state.json venues and venue_discovery) and public group pages readable from here, is there a community group for one of these towns whose rules allow a resource post? If so, prepare one post text for the operator under the template and cap.",
+     "evidence": "F105 (3 Dec): post text tags cover Evanston/Skokie, Highland Park, Winnetka, Wilmette, NSH, Edgewater, Rogers Park, Lake Forest only.",
+     "output": "One post_text for the operator, or a verdict per town with why.",
+     "why": "LEARN.md: reach every second cycle; S11 says reach is the bottleneck.",
+     "status": "open",
+     "added_utc": "2026-12-03T00:07Z",
      "added_by": "cse_014eaiSefhcnKu5jfAwCB111"
     }
    ],
