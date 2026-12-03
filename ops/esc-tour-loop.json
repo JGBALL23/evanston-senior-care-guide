@@ -13751,8 +13751,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScmiioyvGKQtcMtwcp",
-   "utc": "2026-12-03T08:13Z",
-   "since_utc": "2026-12-03T08:12Z"
+   "utc": "2026-12-03T08:15Z",
+   "since_utc": "2026-12-03T08:12Z",
+   "productive_min": 2
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
@@ -19408,6 +19409,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-03T08:15Z",
+     "run": "cse_014eaiScmiioyvGKQtcMtwcp",
+     "key": "frontier-f254",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 3,
+     "added": 0,
+     "result": "3 Dec 2026: read VFW Post 7186's site (home, About, Benefits & Assistance with its Long Term Care links, Evanston Area Resources, Veteran's Outreach), American Legion Post 42's site (home, About, The Shrapnel quarterly), VA.gov PCAFC page, Cook County VAC pages via search. Act: 2 email texts for the operator in growth…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T07:33Z",
      "run": "cse_014eaiSf5rvWVFd6tEHYDWnu",
      "key": "frontier-f253",
@@ -21037,17 +21049,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 3 Dec 2026 in a browser: Belmont Village Glenview's community page and schedule-a-tour page, Artis Senior Living of Wilmette's community page and tour form (public pages only; nothing filled); the guide's own tour path on main (index.html #tour, app.js plan-visit confirmation). Both ask name, phone, email, relati…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T00:13Z",
-     "run": "cse_014eaiSdG4YwCJNGLfCF2J8k",
-     "key": "frontier-f113",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: ops/state.json nextdoor (operator record of 18 Nov: personal-account promotion not allowed under Nextdoor's 19 Aug 2026 rule; a Business Page is reserved to the owner) and Nextdoor's public-agency pages via search (about.nextdoor.com/public-agency, business.nextdoor.com public-agency FAQ and training …",
      "verdict": "drop"
     }
    ],
@@ -26285,9 +26286,14 @@
      "evidence": "Make Search Console read of 2 Dec 2026 (period 2-29 Nov): /guides/va-caregiver-support-program/ 290 impressions, 0 clicks, position 51; 25+ VA caregiver queries (va comprehensive assistance for family caregivers 22, va home caregiver 15, va caregiver program 15). No question or map item has read veterans service organizations.",
      "output": "A verdict per organization (act with one prepared email text for the operator, watch or drop).",
      "why": "Veteran families show measured search demand that our pages reach only on page five; a local veterans organization reaches the same families directly (S11: reach).",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T08:13Z",
-     "added_by": "cse_014eaiScmiioyvGKQtcMtwcp"
+     "added_by": "cse_014eaiScmiioyvGKQtcMtwcp",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T08:15Z",
+     "run": "cse_014eaiScmiioyvGKQtcMtwcp",
+     "added": 0,
+     "result": "3 Dec 2026: read VFW Post 7186's site (home, About, Benefits & Assistance with its Long Term Care links, Evanston Area Resources, Veteran's Outreach), American Legion Post 42's site (home, About, The Shrapnel quarterly), VA.gov PCAFC page, Cook County VAC pages via search. Act: 2 email texts for the operator in growth.json (em-1203v VFW resource list; em-1203g Post 42 newsletter/Service Officer), offering the VA caregiver (290 impressions, 0 clicks, pos 51 in the 2 Dec read) and VA nursing home guides; dup-checked. Cook County VAC: watch (no resource list or suggestion route). Note ops/strate…"
     },
     {
      "id": "F255",

@@ -171,7 +171,6 @@
   ]
  },
  "log": [
-  "2026-11-22T18:10Z tour engine: no org replies (inbox: Nextdoor digests, app notices); 0 genuine visitors 16:25-17:25Z; P-1120-01 marked shipped, P-1122-01 already ready (now Mon 15:00Z); Morton Grove and Niles senior services already contacted; no action",
   "2026-11-23T00:26Z loop worker: Open Communities email draft (em-1122a) ready for operator, from ACQ-027 ACT; not sent",
   "2026-11-28T00:25Z worker cse_014eaiSeLUyuyJkYCTLw4xJi: PJ03 four-week Facebook calendar (30 Nov-26 Dec, 15 posts, cap-checked) with per-post results and two prepared texts at research/facebook-four-week-calendar.md on drafts c808dca; first slot Mon 30 Nov Rogers Park News (Medicare topic, sources). For the operator to schedule; nothing posted.",
   "2026-11-28T00:55Z worker cse_014eaiSauSkeGhjrd8SZfMJD: PJ02 tip A (retroactive Medicaid, RoundTable tips route) prepared, status ready, held until the pending-nursing-home guide is live",
@@ -210,7 +209,8 @@
   "2026-12-03T05:38Z worker F212: followup-north-shore-senior-center.md (em-1130x, unsent) now asks to be considered for NSSC's 'Helpful Websites for Family Members and Caregivers' list, which already lists outside sites",
   "2026-12-03T05:48Z worker F223: P-JAN-MAOEP banked for January 2027 (Medicare Advantage Open Enrollment Period in Medicare's words)",
   "2026-12-03T05:48Z worker F224: email text ready for Evanston Latinos' community resources list (em-1203l)",
-  "2026-12-03 worker F244: banked post text P-DRIVE-1 for the driving guide (#163), usable once it is live"
+  "2026-12-03 worker F244: banked post text P-DRIVE-1 for the driving guide (#163), usable once it is live",
+  "2026-12-03T08:25Z worker cse_014eaiScmiioyvGKQtcMtwcp: 2 email texts ready (VFW Post 7186, American Legion Post 42; F254)"
  ],
  "ready": [
   {
@@ -1067,6 +1067,28 @@
    "source": "F244, ESCG worker cse_014eaiSehRZVPBhsE8EPdaa6, 2026-12-03",
    "text": "For Evanston families quietly worried about a parent's driving: two things changed this year that most people have not heard about. Since July 1, 2026, Illinois law lets an immediate family member (the law says “spouse, parent, grandparent, sibling, or child”) ask the Secretary of State to review a driver whose medical condition affects their driving. The request has to be in writing and signed: “The Secretary may not accept or act on anonymous reports.” It can lead to a driving test or a request for a doctor's report, not an automatic loss of the licence. The same law moved the in-person renewal to age 79 and the required road test to 87. Before any of that, a conversation usually works better, and who starts it matters: in The Hartford and MIT AgeLab's family guide, most married drivers said they would rather hear it first from their spouse, and people living alone from their doctor, an adult child or a close friend. I put the rules, what happens after a request, and the renewal ages on one free page; it asks for nothing.\n\nSources: 625 ILCS 5/6-911 (ilga.gov); The Hartford/MIT AgeLab, We Need to Talk (July 2025).\n\nDisclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.\n\nhttps://evanstonseniorcareguide.com/guides/illinois-parent-unsafe-driving-family-report/?ref=<tag>",
    "checks": "Read 3 Dec 2026: ftp.ilga.gov 625 ILCS 5/6-911 (both quotations word for word; Source P.A. 104-169, eff. 7-1-26) and 6-109(c) (79 in person, 87 demonstration, for renewals with a clean record); 92 Ill. Adm. Code 1030.15/1030.16 (re-test or medical report). The Hartford/MIT AgeLab 'We Need to Talk' PDF, (c) July 2025, p. 4: '57 percent of married drivers prefer to first hear from their spouse about driving concerns. Older drivers who live alone prefer to talk to their doctors, adult children or a close friend.' Paraphrased, not quoted. No Westminster Place claim beyond the standard disclosure."
+  },
+  {
+   "type": "email_draft",
+   "org": "VFW Post 7186, Evanston (general address on its home page)",
+   "for": "operator",
+   "status": "ready",
+   "created_utc": "2026-12-03T08:25Z",
+   "tag": "em-1203v",
+   "domain_sha256": "3517d25d7923cc82",
+   "file": "ops/proposals/vfw-post-7186-long-term-care.md",
+   "note": "F254 (3 Dec): veterans service organizations; VA caregiver page 290 impressions, 0 clicks (Make read 2 Dec); dup-checked 3 Dec (Gmail in:sent, state.json, growth.json); send from Gmail's own window, never a connector draft; counts toward the 5-a-day email limit"
+  },
+  {
+   "type": "email_draft",
+   "org": "American Legion Post 42, Evanston (general address in its site footer)",
+   "for": "operator",
+   "status": "ready",
+   "created_utc": "2026-12-03T08:25Z",
+   "tag": "em-1203g",
+   "domain_sha256": "4020a8251c5b214a",
+   "file": "ops/proposals/american-legion-post-42-shrapnel.md",
+   "note": "F254 (3 Dec): veterans service organizations; VA caregiver page 290 impressions, 0 clicks (Make read 2 Dec); dup-checked 3 Dec (Gmail in:sent, state.json, growth.json); send from Gmail's own window, never a connector draft; counts toward the 5-a-day email limit"
   }
  ]
 }

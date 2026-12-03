@@ -139,3 +139,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F118 Mesulam Institute family pages (3 Dec 2026): act. Free monthly family support groups for rarer dementias; ACQ-438 adds them to the live dementia guide (5 Dec slot). ops/strategy/F118-mesulam-family-pages.md
 - F119 CXL heuristic analysis of the top pages (3 Dec 2026): act. The Benefit Access guide said online only with no link to apply; fixed in PR #153, reader-verified. ops/strategy/F119-cxl-heuristic-analysis.md
 - F120 Evanston RoundTable submissions (3 Dec 2026): watch. Site answered 429 to this environment; reopens when it can be read. (no note: nothing read)
+- F254 (3 Dec 2026): veterans service organizations near Evanston; act: two email texts (VFW Post 7186 resource list, American Legion Post 42 newsletter) for the VA caregiver and nursing home guides.
