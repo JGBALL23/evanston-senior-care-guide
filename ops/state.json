@@ -2,7 +2,7 @@
   "schema": 1,
   "about": "State for Claude's hourly Evanston Senior Care Guide operator. Public: statuses, venue IDs, tags, times and counts only.",
   "updated_utc": "2026-11-18T23:05Z",
-  "last_run_utc": "2026-12-03T03:50Z",
+  "last_run_utc": "2026-12-03T15:13Z",
   "facebook": {
     "access": {
       "value": "yes",
@@ -180,6 +180,13 @@
       "utc": "2026-12-02T15:14Z",
       "template": "B (costs; first line 'Evanston and Skokie families')",
       "checked_utc": "2026-12-02T15:14Z"
+    },
+    {
+      "tag": "fb-nsh-1203",
+      "venue": "group:311248470375848",
+      "status": "pending admin approval",
+      "submitted_utc": "2026-12-03T15:13Z",
+      "template": "B (costs; first line 'North Shore families')"
     }
   ],
   "venues": [
@@ -190,9 +197,9 @@
       "eligible": true,
       "rules": "public; promotion allowed (rule 3: promote your business or someone else's); no day limit",
       "min_gap_days": 7,
-      "next_ok_utc": "2026-12-03T15:08Z",
+      "next_ok_utc": "2026-12-10T15:20Z",
       "checked_utc": "2026-11-15T17:00Z",
-      "last_post_utc": "2026-11-26T15:08Z"
+      "last_post_utc": "2026-12-03T15:13Z"
     },
     {
       "id": "group:535636991652468",
@@ -540,7 +547,6 @@
     ]
   },
   "log": [
-    "2026-11-27T19:25Z afternoon lead scan 11 groups 230 posts 0 leads (1 filter hit: unhoused older man, not a care lead); no org replies; Make.com receipt seen in guide inbox (not operator action), Joseph notified once",
     "2026-11-27T22:16Z check: no org replies; evening scan at 23:25Z",
     "2026-11-27T23:30Z evening lead scan 11 groups 242 posts 0 leads; no org replies",
     "2026-11-28T02:26Z check: no org replies; late scan 03:30Z",
@@ -579,7 +585,8 @@
     "2026-12-03T01:31Z supervising session: 3 outreach emails sent from Gmail's own window (em-1203n, em-1201n, em-1204v), sent copies checked clean",
     "2026-12-03T02:27Z supervising session: 2 more emails sent (em-1128a RoundTable tip, em-1128c City Senior Services follow-up); 5 today",
     "2026-12-03T03:50Z Wed late lead scan 11 groups 190 posts 0 leads",
-    "2026-12-03T15:17Z supervising session: 5 high-intent referrer emails sent from Gmail's own window; 3 skipped (no published address or site down)"
+    "2026-12-03T15:17Z supervising session: 5 high-intent referrer emails sent from Gmail's own window; 3 skipped (no published address or site down)",
+    "2026-12-03T15:13Z Thu: submitted fb-nsh-1203 (template B costs, North Shore) - pending admin approval; nsh-1126 0/0"
   ],
   "next_actions": [
     "EMAIL: 3 Dec 5 sent 15:10-15:16Z (em-1204a Pestinger Law, em-1205a Residential Home Health, em-1204c CDEL, em-1204b ElderSmart, em-1202w Meals on Wheels NEI) from Gmail's own window; links clean. Skipped: Northshore Eldercare (site down), Dwelling Spaces and Amada (no published address; form or phone only). Watch replies; next 5 from growth.json ready on 4 Dec.",
@@ -707,8 +714,8 @@
     "last_scan_utc": "2026-11-23T15:30Z"
   },
   "due": {
-    "post_next": "2026-12-03T15:10Z",
-    "fb_checks": "2026-12-03T15:10Z",
+    "post_next": "2026-12-04T15:10Z",
+    "fb_checks": "2026-12-03T17:20Z",
     "lead_scan": "2026-12-03T15:10Z",
     "metrics": "2026-11-19T00:05Z",
     "venues": "2026-12-04T15:00Z",
@@ -1390,6 +1397,16 @@
       "msg_sha256": "59782f182b3cb865",
       "kind": "first contact, Meals on Wheels client coordination (who-to-call sheet)",
       "by": "supervising session on Joseph's standing yes, Gmail's own window, sent copy link clean"
+    },
+    {
+      "id": "F-1203-01",
+      "type": "facebook_post",
+      "status": "completed",
+      "utc": "2026-12-03T15:13Z",
+      "venue": "group:311248470375848",
+      "tag": "fb-nsh-1203",
+      "kind": "group post template B (pending approval)",
+      "by": "operator"
     }
   ],
   "measurement_notes": [
