@@ -14442,8 +14442,8 @@
     "done": 0,
     "changed": 1,
     "tasks": "ACQ-501 ready, held to not_before 2026-12-04T06:00Z (day's 3 live-page improvements used); none worked",
-    "next": "yes",
-    "wake_minutes": null,
+    "next": "no",
+    "wake_minutes": 70,
     "next_due_utc": "2026-12-03T18:44Z",
     "plan_due": false,
     "saturated": [],
@@ -14495,7 +14495,8 @@
     "next_work": [
      "ready tasks: ACQ-501"
     ],
-    "discovery_room": true
+    "discovery_room": true,
+    "note_after_close": "close printed next yes only because ACQ-501 was status ready with not_before 4 Dec 06:00Z; set to waiting_on_data, status then shows work_now false, wake 70; reported next no, wake 70."
    },
    {
     "run": "cse_014eaiSeJSwXRgMLkr5ne7Xc",
@@ -30373,5 +30374,5 @@
    ]
   }
  },
- "next_discovery": "Next due: planner cooldown and sweeps from about 18:44Z, backlog discovery 22:48Z, the daily package cut 4 Dec 05:00Z (carry to the ONLY YOU line: ops/proposals/hospital-case-management-call.md, two hospital case management calls and an optional memory loss support group call; and the INSPECT line letting Joseph allow a marked tour test, the last notification being 5 Nov). From 4 Dec 06:00Z: ACQ-501 and seven deferred frontier questions (F334-F341). Waiting on Joseph: the citation-host decision for alz.org (ACQ-396) and consumerfinance.gov/hud.gov (ACQ-484)."
+ "next_discovery": "Next due: planner cooldown 18:44Z with sweeps publish-ready 18:47Z and asset-gaps 18:50Z; the daily package cut 4 Dec 05:00Z; ACQ-501 (discharge guide next steps) becomes ready 4 Dec 06:00Z. Waiting on Joseph: citation hosts for ACQ-396 (alz.org) and ACQ-484 (consumerfinance.gov, hud.gov)."
 }
