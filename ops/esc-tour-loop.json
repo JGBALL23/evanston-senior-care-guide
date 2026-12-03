@@ -14893,9 +14893,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T20:05Z",
+   "utc": "2026-12-03T20:06Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 122,
+   "productive_min": 123,
    "deliverables": [
     "publish_pr:PR #169",
     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
@@ -20834,6 +20834,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T20:06Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f481",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: read nm.org Appointments page (curl; 'request an appointment' URLs 404): sorted by situation (new patient: schedule online without account or call a referral line; current patient: MyNM or call; immediate care; diagnostics by phone); no proxy-booking text; booking flow not opened. Our result step (app.js) …",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T20:05Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f480",
@@ -22466,17 +22477,6 @@
      "candidates": 0,
      "added": 0,
      "result": "3 Dec 2026: searched for patient/family resource libraries at Evanston Hospital and Saint Francis: none described publicly (Family Care Center is a clinic; MH line, chaplaincy, volunteers listed). Discharge/social work routes already judged (L16, F53). Drop. Note ops/strategy/F329-hospital-family-libraries.md.",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T10:40Z",
-     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
-     "key": "frontier-f328",
-     "avenue": "frontier",
-     "lane": "partnerships",
-     "candidates": 2,
-     "added": 0,
-     "result": "3 Dec 2026: searched Evanston/Wilmette/Skokie estate-planning and elder-law attorneys' resource pages: only lawyer directories; no firm keeps a public senior-care resource list (banks F59, elder-law firms F36). Cold requests excluded by P5. Drop. Note ops/strategy/F328-estate-attorneys-trust.md.",
      "verdict": "drop"
     }
    ],
@@ -31545,9 +31545,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'request an appointment' and 'mychart' appear in no question and no note in ops/strategy (contents checked); hospital pages were read for case management and advisory councils (R3, F451), not their booking path.",
      "output": "A task for one change outside the form, or 'not applied' with the reason.",
      "why": "Families already book visits for parents with a health system; matching what they expect next lowers the step from result to request.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T20:01Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T20:06Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 0,
+     "result": "3 Dec 2026: read nm.org Appointments page (curl; 'request an appointment' URLs 404): sorted by situation (new patient: schedule online without account or call a referral line; current patient: MyNM or call; immediate care; diagnostics by phone); no proxy-booking text; booking flow not opened. Our result step (app.js) already offers next steps, a no-account optional request, Westminster's published direct lines, and an adult-child audience step; the area borders the tour form. Nothing applied. Note ops/strategy/F481-nm-appointment-path.md."
     },
     {
      "id": "F482",
@@ -31607,6 +31612,18 @@
      "why": "REACH: a guide that is not in the local storytelling network is not seen; the theory says which kind of link matters most.",
      "status": "open",
      "added_utc": "2026-12-03T20:05Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F487",
+     "priority": 3,
+     "lever": "company: Khan Academy's mastery and nex…",
+     "question": "LEARN. COMPANY (Khan Academy's own public pages explaining how a learner is guided from one lesson to the next: its help-center or about pages on mastery, 'up next' suggestions and progress), read as a newcomer. Take one mechanism (not words) for how a free educational site turns finishing one page into starting the next, and say whether our guides' end-of-page next steps (the 'Where this fits with the rest of this site' sections) use it, and what one honest change (a task within the live-page limits) follows.",
+     "evidence": "Keyword search 3 Dec 2026: 'khan academy' appears in no question and no note in ops/strategy (contents checked); our guides end with a 'Where this fits' section (ACQ-501 adds the checklist to one of them).",
+     "output": "A task for one change, or 'not applied' with the reason.",
+     "why": "A visitor who reads a second guide is closer to the assessment and the tour request; free educational sites are good at the next step.",
+     "status": "open",
+     "added_utc": "2026-12-03T20:06Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
     }
    ],
