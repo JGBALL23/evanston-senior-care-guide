@@ -622,21 +622,6 @@
    "not_before": "the next Chicago day (3 Dec's three live-page changes are used: #160, #161, #162, #164) and after PR #161, which edits the same page, has merged or closed",
    "score": 6.0,
    "found_utc": "2026-12-03T08:43Z"
-  },
-  {
-   "id": "ACQ-482",
-   "task": "Verify the corrections to incontinence-supplies-medicare-medicaid-illinois",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:incontinence-supplies-medicare-medicaid-illinois:661db05",
-   "priority": 1,
-   "evidence": "correction commit 661db05 on drafts (ACQ-481)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-03T09:05Z"
   }
  ],
  "completed": [
@@ -13052,6 +13037,31 @@
    },
    "done_utc": "2026-12-03T09:05Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-482",
+   "task": "Verify the corrections to incontinence-supplies-medicare-medicaid-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:incontinence-supplies-medicare-medicaid-illinois:661db05",
+   "priority": 1,
+   "evidence": "correction commit 661db05 on drafts (ACQ-481)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-03T09:05Z",
+   "result": "Independent reader (agent in cse_014eaiSbJiEERrLNmhbrTeCx, fresh context, not the writer) checked every sentence changed by drafts 661db05: quotation checker 14/14 FOUND, all 6 cited pages readable, each changed sentence re-read against the M-200 handbook sections (Basic Provisions, M-204, M-205, M-210.2, M-210.6, M-211, M-270) with same scope; links to live guides exist on main. Packet line: Corrections verified. The page now qualifies for the publish batch (publish-ready after corrections + Corrections verified).",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/incontinence-supplies-medicare-medicaid-illinois.md"
+   },
+   "done_utc": "2026-12-03T09:06Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -13062,7 +13072,7 @@
   "picked": "ACQ-478 waiting_on_data (added)",
   "why": "Worked: 12 L questions (F260-F271) opened and answered: 1 act (ACQ-478 who-to-call home repair help, from 4 Dec), 4 watch, 7 drop; stopped: no-worthwhile-work; resume: planner cooldown 09:18Z"
  },
- "last_verified_action": "ACQ-481 done 2026-12-03T09:05Z: Applied C1-C5 and recommended additions 1-4 from the review packet in one commit on drafts (661db05): HFS handbook rules now scoped to traditional fee-for-serv…",
+ "last_verified_action": "ACQ-482 done 2026-12-03T09:06Z: Independent reader (agent in cse_014eaiSbJiEERrLNmhbrTeCx, fresh context, not the writer) checked every sentence changed by drafts 661db05: quotation checker 1…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -13939,18 +13949,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbJiEERrLNmhbrTeCx",
-   "utc": "2026-12-03T09:05Z",
+   "utc": "2026-12-03T09:06Z",
    "since_utc": "2026-12-03T08:49Z",
-   "productive_min": 13,
+   "productive_min": 15,
    "deliverables": [
     "guide:drafts 1e10bbd",
     "review_packet:ops/reviews/incontinence-supplies-medicare-medicaid-illinois.md",
-    "correction:drafts 661db05"
-   ],
-   "current": {
-    "what": "ACQ-482",
-    "since_utc": "2026-12-03T09:05Z"
-   }
+    "correction:drafts 661db05",
+    "verification:ops/reviews/incontinence-supplies-medicare-medicaid-illinois.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
