@@ -1137,7 +1137,7 @@
    "lane": "conversion",
    "source": "plan",
    "key": "frontier-F518-checklist-see-actual-apartment",
-   "evidence": "F518, 3 Dec 2026: model-home touring advice read in search results (NewHomeSource 'Getting the Most From Your Model Home Visit'; KB Home '7 tips for touring a model home'; Brookfield Residential 'what to expect when touring a model home'): look past the decor to the floor plan and 'Ask to see an unfurnished, undecorated home with the same floor plan as the model home'. Live checklist PDF (3 Dec 2026, pdftotext): 17 questions on licence, costs, care changes, staff and paying; none asks to see the actual apartment offered rather than a model or show unit.",
+   "evidence": "F518, 3 Dec 2026: KB Home '7 tips for touring a model home' (kbhome.com, read with curl): bring 'a handy list of must-haves and deal breakers', a sales counselor 'can explain which features are included, which are upgrades and your floor plan options'; the advice to ask to see an unfurnished home with the same plan appeared only in search-result snippets (NewHomeSource answered 403 to curl and web fetch), so it is not cited. Live checklist PDF (3 Dec 2026, pdftotext): 17 questions on licence, costs, care changes, staff and paying; none asks to see the actual apartment offered rather than a model or show unit.",
    "expected_tour_acquisition_value": "the free checklist gains the one question families most often forget on a first tour; a more useful sheet is kept and passed on (indirect)",
    "impact": 2,
    "confidence": 3,
@@ -15025,7 +15025,11 @@
    "deliverables": [
     "post_text:ops/growth.json ready P-CHECKLIST-RESIDENTS",
     "post_text:ops/growth.json ready N-48W-1"
-   ]
+   ],
+   "current": {
+    "what": "explore:frontier:F519",
+    "since_utc": "2026-12-03T20:41Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -32409,7 +32413,7 @@
      "explored_utc": "2026-12-03T20:41Z",
      "run": "cse_014eaiSdbX5hV6nhVdpEYTtT",
      "added": 1,
-     "result": "Read 3 Dec 2026: toll brothers model-tour page served no text (curl); web search results and snippets of builders' and portals' model-home advice (NewHomeSource, KB Home, Brookfield Residential, Perry Homes, Zillow): bring a list of must-haves, ask which features are standard and which are upgrades, look past the decor to the floor plan, 'Ask to see an unfurnished, undecorated home with the same floor plan as the model home', follow up afterwards. Compared the live tour checklist (17 questions): costs and inclusions are covered; seeing the actual unit offered is not. Added ACQ-526 (conversion…"
+     "result": "Read 3 Dec 2026: toll brothers model-tour page served no text (curl); web search results and snippets of builders' and portals' model-home advice (NewHomeSource, KB Home, Brookfield Residential, Perry Homes, Zillow): bring a list of must-haves, ask which features are standard and which are upgrades, look past the decor to the floor plan, 'Ask to see an unfurnished, undecorated home with the same floor plan as the model home', follow up afterwards. Compared the live tour checklist (17 questions): costs and inclusions are covered; seeing the actual unit offered is not. Added ACQ-526 (conversion… CORRECTION (same session): only KB Home's page was read directly ('which features are included, which are upgrades and your floor plan options'); the 'unfurnished, undecorated home' wording came from search snippets (NewHomeSource 403) and is not relied on."
     },
     {
      "id": "F519",
