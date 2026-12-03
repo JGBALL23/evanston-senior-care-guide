@@ -1173,19 +1173,19 @@
    "found_utc": "2026-12-03T20:52Z"
   },
   {
-   "id": "ACQ-529",
-   "task": "Review parent-with-dementia-wandering-missing-illinois under the review rules",
+   "id": "ACQ-531",
+   "task": "Verify the corrections to parent-with-dementia-wandering-missing-illinois",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:parent-with-dementia-wandering-missing-illinois",
+   "key": "verify:parent-with-dementia-wandering-missing-illinois:ec697ff",
    "priority": 1,
-   "evidence": "build commit 60a3521 on claude/guide-dementia-wandering-illinois (PR #171)",
+   "evidence": "correction commit ec697ff on claude/guide-dementia-wandering-illinois (PR #171)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/parent-with-dementia-wandering-missing-illinois.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-03T21:15Z"
+   "found_utc": "2026-12-03T21:20Z"
   }
  ],
  "completed": [
@@ -14171,6 +14171,49 @@
    },
    "done_utc": "2026-12-03T21:15Z",
    "minutes": 7
+  },
+  {
+   "id": "ACQ-529",
+   "task": "Review parent-with-dementia-wandering-missing-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:parent-with-dementia-wandering-missing-illinois",
+   "priority": 1,
+   "evidence": "build commit 60a3521 on claude/guide-dementia-wandering-illinois (PR #171)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/parent-with-dementia-wandering-missing-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-03T21:15Z",
+   "result": "Independent reader agent (fresh context) reviewed parent-with-dementia-wandering-missing-illinois at 60a3521 (PR #171): quotecheck 9/9 FOUND, all 6 cited pages read, 6 internal links on main. Counts: Quotations checked: 9. Claims scope-checked: 22. Scope defects: 2. Corrections required: 3. Verdict: publish-ready after corrections. Corrections: health-information sentence is from 2605-485(c) outreach, not Silver Search (e); answer box attributed 'not by the family' to ISP; GUIDE link needs Original Medicare A+B / not MA, PACE or hospice scope. Recommended additions: NamUs contact for 18+ (722/5(d)(1)); reassessment on new information (722/10(b)(2)); missing from a licensed nursing home is high-risk (722/10(a)(1)(G)(vii)). Reader: agent in cse_014eaiSfEfm9MzbAfED8dBmW.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/parent-with-dementia-wandering-missing-illinois.md"
+   },
+   "done_utc": "2026-12-03T21:18Z"
+  },
+  {
+   "id": "ACQ-530",
+   "task": "Apply every correction and recommended addition in ops/reviews/parent-with-dementia-wandering-missing-illinois.md to PR #171 in one commit",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "improve:parent-with-dementia-wandering-missing-illinois:1",
+   "priority": 1,
+   "evidence": "review packet of 3 Dec 2026, verdict publish-ready after corrections",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit on claude/guide-dementia-wandering-illinois with corrections 1-3 and additions A-C, checks passing, 'Corrections applied' line in the packet, verify task queued",
+   "status": "done",
+   "found_utc": "2026-12-03T21:18Z",
+   "result": "Applied all 3 required corrections and recommended additions A-C from the review packet in one commit ec697ff on claude/guide-dementia-wandering-illinois (PR #171): health-information sentence now scoped to 2605-485(c) outreach; answer box uses the ISP instructions' own claim; GUIDE link scoped to Original Medicare A+B, not MA/PACE/hospice (CMS GUIDE FAQ added as a source, read 3 Dec 2026); added nursing-home high-risk case, reassessment on new information and NamUs contact for 18+. Build, test.js 768/768, check-guides 5293/0, all tools suites, quotecheck 10/10 FOUND. Verify task queued.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "ec697ff"
+   },
+   "done_utc": "2026-12-03T21:20Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -14181,7 +14224,7 @@
   "picked": "none (no ready tasks)",
   "why": "Worked: 6 frontier questions answered from their own sources (F532 act: Senior Connections handoff em-1209s prepared; F527, F533 drop; F531, F534, F535 watch); stopped: time; resume: next session continues study questions"
  },
- "last_verified_action": "ACQ-528 done 2026-12-03T21:15Z: Built guide parent-with-dementia-wandering-missing-illinois as review PR #171 against main (branch claude/guide-dementia-wandering-illinois, 60a3521), as with …",
+ "last_verified_action": "ACQ-530 done 2026-12-03T21:20Z: Applied all 3 required corrections and recommended additions A-C from the review packet in one commit ec697ff on claude/guide-dementia-wandering-illinois (PR #…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -15090,12 +15133,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfEfm9MzbAfED8dBmW",
-   "utc": "2026-12-03T21:15Z",
+   "utc": "2026-12-03T21:20Z",
    "since_utc": "2026-12-03T21:03Z",
-   "productive_min": 7,
+   "productive_min": 10,
    "deliverables": [
-    "guide:PR #171"
-   ]
+    "guide:PR #171",
+    "review_packet:ops/reviews/parent-with-dementia-wandering-missing-illinois.md",
+    "correction:ec697ff"
+   ],
+   "current": {
+    "what": "ACQ-531",
+    "since_utc": "2026-12-03T21:20Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -21134,6 +21183,26 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T21:18Z",
+     "run": "cse_014eaiSfEfm9MzbAfED8dBmW",
+     "key": "channels-dementia-friendly-evanston-wandering-guide",
+     "avenue": "channels",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: City of Evanston Dementia Friendly Evanston Resources page (lists outside guides; maintained by city staff and the DFE subcommittee; has a Wandering link under Home safety) as a place for the new wandering guide (PR #171) once live; growth.json shows City of Evanston Senior Services already received f…"
+    },
+    {
+     "utc": "2026-12-03T21:17Z",
+     "run": "cse_014eaiSfEfm9MzbAfED8dBmW",
+     "key": "needs-dementia-wandering-illinois",
+     "avenue": "needs",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "Read 3 Dec 2026: national caregiver Q&A forum's dementia-wandering topic (10+ pages of family questions); main and drafts guides (no Silver Search or missing-parent coverage; memory care guide silent on wandering); 50 ILCS 722/5, 722/10, 20 ILCS 2605/2605-485 (ilga.gov), ISP Endangered Missing Person Advisory instruct…"
+    },
+    {
      "utc": "2026-12-03T21:01Z",
      "run": "cse_014eaiSb72GzXhyLeuuoMkKW",
      "key": "frontier-f535",
@@ -22756,28 +22825,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 3 Dec 2026: Christensen Institute JTBD theory page (milkshake jobs, competition = bananas and bagels); HBSWK 403, HBR paywalled; S10 not repeated. Live first screens (iPhone 13): hospital-discharge-not-safe-to-go-home and medicare-fast-appeal open with the action and the deadline; Medicare pay guide gives post-ho…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T18:15Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f390",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: MindTools 'Humble Inquiry' (Schein's definition: asking questions to which you do not already know the answer); publisher/O'Reilly refused. All 9 ready email texts in growth.json tell, none asks; 0 replies to 11 sent in 28 days. Act: em-1205c (Unitarian pastoral care, not before 5 Dec, unsent) now end…",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T18:14Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f389",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: live first screens (iPhone 13, Playwright) of the top three Search Console pages (Medicare pay, VA caregiver, Benefit Access). All show byline, 'every quotation and figure is checked against its official source', and the sourcing link above the short answer. Only the reviewed date is below the fold, a…",
      "verdict": "drop"
     }
    ],
