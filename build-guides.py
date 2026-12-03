@@ -789,6 +789,25 @@ SRC = {
                        'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K95.html'),
     "pa_104_0191": ('Public Act 104-0191 (House Bill 1597), effective 1 January 2026 \u2014 amends 210 ILCS 9/80 and 9/95',
                     'https://ftp.ilga.gov/Public%20Acts/104/104-0191.htm'),
+    # Parent's driving guide, 3 Dec 2026 (ESCG worker ACQ-469): current texts
+    # read on ftp.ilga.gov. 6-911 shows "(Source: P.A. 104-169, eff. 7-1-26.)";
+    # 1030.15 and 1030.16 show "Amended at 50 Ill. Reg. 9349, effective July
+    # 1, 2026"; the Public Act marks family members and the renewal ages as
+    # inserted text.
+    "pa_104_0169": ('Public Act 104-0169 (House Bill 1226), effective 1 July 2026 \u2014 amends 625 ILCS 5/6-109, 6-207 and 6-911',
+                    'https://ftp.ilga.gov/Public%20Acts/104/104-0169.htm'),
+    "ilcs_ivc_6_911": ('Illinois Vehicle Code, 625 ILCS 5/6-911 \u2014 information submitted by medical practitioners, police, courts or immediate family members (current text, ILGA file repository)',
+                       'https://ftp.ilga.gov/ILCS/Ch%200625/Act%200005/062500050K6-911.html'),
+    "ilcs_ivc_6_109": ('Illinois Vehicle Code, 625 ILCS 5/6-109 \u2014 examination of applicants (current text, ILGA file repository)',
+                       'https://ftp.ilga.gov/ILCS/Ch%200625/Act%200005/062500050K6-109.html'),
+    "ilcs_ivc_6_115": ('Illinois Vehicle Code, 625 ILCS 5/6-115 \u2014 expiration of driver\u2019s license (current text, ILGA file repository)',
+                       'https://ftp.ilga.gov/ILCS/Ch%200625/Act%200005/062500050K6-115.html'),
+    "ilcs_ivc_6_116_5": ('Illinois Vehicle Code, 625 ILCS 5/6-116.5 \u2014 driver\u2019s duty to report medical condition (current text, ILGA file repository)',
+                         'https://ftp.ilga.gov/ILCS/Ch%200625/Act%200005/062500050K6-116.5.html'),
+    "iac_sos_1030_15": ('Illinois Administrative Code, 92 Ill. Adm. Code 1030.15 \u2014 cite for re-testing',
+                        'https://ftp.ilga.gov/JCAR/AdminCode/092/092010300000150R.html'),
+    "iac_sos_1030_16": ('Illinois Administrative Code, 92 Ill. Adm. Code 1030.16 \u2014 physical and mental evaluation',
+                        'https://ftp.ilga.gov/JCAR/AdminCode/092/092010300000160R.html'),
 }
 
 
@@ -12209,6 +12228,173 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "illinois-parent-unsafe-driving-family-report",
+        "bridge": ("Knowing what the state can do about your parent&rsquo;s driving "
+                   "is a different question from knowing how much help your parent "
+                   "needs day to day."),
+        "reviewed": "2026-12-03",
+        "title": "Worried About a Parent's Driving? Illinois Rules Since July 2026",
+        "h1": "We&rsquo;re worried about our parent&rsquo;s driving. What can a family do in Illinois?",
+        "desc": ("Since 1 July 2026 an Illinois family member can ask the Secretary of "
+                 "State to review a parent&rsquo;s driving: who may ask, what follows, "
+                 "renewal at 79, 81 and 87."),
+        "intent": "family worried about an older parent's unsafe driving in Illinois",
+        "answer": ("<strong>Since 1 July 2026, Illinois law lets close family ask the "
+                   "Secretary of State to look at a driver&rsquo;s fitness.</strong> "
+                   "Public Act 104-0169 added immediate family members to the people "
+                   "who may tell the Secretary about a driver&rsquo;s medical condition "
+                   "&ldquo;if the condition interferes with the person&rsquo;s ability "
+                   "to operate a motor vehicle safely.&rdquo; The law defines immediate "
+                   "family as &ldquo;spouse, parent, grandparent, sibling, or "
+                   "child&rdquo;, so an adult son or daughter may report. The report "
+                   "must be in writing, on the Secretary&rsquo;s form, and must carry "
+                   "your name: &ldquo;The Secretary may not accept or act on anonymous "
+                   "reports.&rdquo; A report can lead to a driving test or a request "
+                   "for a medical report; it does not end your parent&rsquo;s driving "
+                   "by itself."),
+        "sources": srcs("ilcs_ivc_6_911", "pa_104_0169", "iac_sos_1030_15",
+                        "iac_sos_1030_16", "ilcs_ivc_6_109", "ilcs_ivc_6_115",
+                        "ilcs_ivc_6_116_5"),
+        "body": [
+            ("Who may report, and how", [
+                "<p>Section 6-911 of the Illinois Vehicle Code lists who may submit "
+                "information to the Secretary of State about a person&rsquo;s "
+                "medical condition: a qualified medical practitioner, a police "
+                "officer, a State&rsquo;s attorney, a judge acting in that capacity, "
+                "or an immediate family member. Public Act 104-0169, which took "
+                "effect on 1 July 2026, added the family members. The law means "
+                "&ldquo;spouse, parent, grandparent, sibling, or child&rdquo;. A "
+                "son- or daughter-in-law, a niece or a friend is not on that list.</p>",
+                "<p>The same section says: &ldquo;Information must be submitted in "
+                "writing in a manner and form approved by the Secretary and shall "
+                "include the name of the person submitting the information.&rdquo; "
+                "The Secretary of State&rsquo;s rules name the form: &ldquo;An "
+                "immediate family member reporting information to the Department "
+                "must do so by submitting a Request for Driver Review form.&rdquo; "
+                "The law calls what you send confidential, and the rules say the "
+                "Secretary of State &ldquo;shall not release the information without "
+                "a court order.&rdquo; Your name is on the form, though, so the "
+                "state knows who sent it.</p>",
+                "<p>Write down what you have seen, with dates: the rules ask for "
+                "&ldquo;sufficient information&rdquo; that points to a condition "
+                "that may impair safe driving, and the driving test the state gives "
+                "after a family report is chosen from what the family describes "
+                "(both below).</p>",
+            ]),
+            ("What can happen after a family report", [
+                "<p>The Secretary of State&rsquo;s rules describe two routes. The "
+                "pages read for this guide do not say which one the state takes for "
+                "a given report.</p>",
+                "<p><strong>A driving test.</strong> Under section 1030.15 of the "
+                "rules, &ldquo;Upon receipt of a written request citing good cause, "
+                "the Department shall require a driver to submit to driver&rsquo;s "
+                "license re-testing.&rdquo; For a driver cited after a family "
+                "report, the state decides which parts of the test to give, "
+                "&ldquo;which shall be based on the driving behavior specified by "
+                "the immediate family member.&rdquo; Your parent is sent three dates "
+                "to choose from at a Driver Services facility near the address on "
+                "their licence, with a 10-day grace period after the last one. A "
+                "statement from a medical specialist that your parent cannot attend "
+                "for a medical reason brings further dates; a parent who does not "
+                "appear loses the licence. &ldquo;Drivers cited "
+                "for any portion of the test shall receive only one opportunity to "
+                "pass the test.&rdquo; Failing a required part cancels the licence; "
+                "passing every part keeps it. The rules add: &ldquo;Driver&rsquo;s "
+                "license tests shall be administered to the cited driver at no "
+                "fee.&rdquo;</p>",
+                "<p><strong>A medical report.</strong> Under section 1030.16, the "
+                "state must ask the driver for a report from a medical specialist "
+                "when a family member&rsquo;s Request for Driver Review contains "
+                "information that the driver has &ldquo;a physical, mental, vision, "
+                "or behavioral condition that is likely to cause a loss of "
+                "consciousness or may impair the driver&rsquo;s ability to safely "
+                "operate a motor vehicle.&rdquo; The state sends the form for the "
+                "doctor to complete. &ldquo;The driver must resubmit the completed "
+                "medical report or requested information to the Department within "
+                "20 days.&rdquo; If no report arrives in that time, the licence is "
+                "cancelled or driving privileges are medically denied. A favourable "
+                "report means the state allows the licence, unless your parent is "
+                "ineligible for another reason; an unfavourable one means it is "
+                "cancelled or denied. A questionable report can go to the "
+                "state&rsquo;s Driver&rsquo;s License Medical Advisory Board, whose "
+                "members may ask for further examinations or a driving assessment "
+                "by a driver rehabilitation specialist, at the driver&rsquo;s own "
+                "expense.</p>",
+                "<p>A driver who disagrees with a restriction, cancellation or "
+                "denial can ask for a review of the medical case by a panel of three "
+                "Board members; the state must receive the written request within "
+                "30 days of its action.</p>",
+            ]),
+            ("Renewing a licence at 79, 81 and 87", [
+                "<p>Public Act 104-0169 also changed the renewal rules. For a driver "
+                "who renews with a record free of traffic convictions, section "
+                "6-109(c) now says that &ldquo;every applicant for the renewal of a "
+                "driver&rsquo;s license who is 79 years of age or older must renew "
+                "in person&rdquo;, and that a driving test (in the law&rsquo;s words, "
+                "proof &ldquo;by an actual demonstration&rdquo;) is required at "
+                "renewal from age 87, or from 75 for a driver who holds a commercial "
+                "licence. For other applicants, section 6-109(b) still says the "
+                "examination of an applicant aged 75 or older, or of an older age "
+                "the Secretary sets by rule, includes a driving test. The same "
+                "section lets the Secretary of State examine or re-examine any "
+                "licensed driver, so a younger parent can be tested too.</p>",
+                "<p>Under section 6-115, a licence issued to someone aged 81 to 86 "
+                "expires two years after it is issued, and one issued to someone "
+                "aged 87 or older expires after 12 months, in each case unless the "
+                "Secretary sets a later date by rule, of no more than 12 further "
+                "months. The renewal date is therefore a natural time for a family "
+                "conversation about driving.</p>",
+            ]),
+            ("Your parent&rsquo;s own duty to report", [
+                "<p>The law also puts a duty on the driver. Section 6-116.5 says "
+                "every driver must report to the Secretary of State a medical "
+                "condition that is likely to cause loss of consciousness or any loss "
+                "of ability to drive safely, &ldquo;within 10 days of the driver "
+                "becoming aware of the condition.&rdquo; The rules allow the state "
+                "to cancel a licence when a driver did not report such a condition, "
+                "and say the cancellation is rescinded if a favourable medical "
+                "report is later received. If a doctor has just given your parent a "
+                "diagnosis, ask the doctor whether it is a condition the driver must "
+                "report.</p>",
+            ]),
+            ("If a court has appointed a guardian", [
+                "<p>Section 1030.16 says the state shall cancel or medically deny "
+                "driving privileges when it receives a court order that appoints a "
+                "plenary guardian for the person, or a limited guardian with a "
+                "finding that the person could not keep a driver&rsquo;s licence. "
+                "The cancellation lasts until a court ends the guardianship; the "
+                "state then asks for a favourable medical report before your parent "
+                "may apply again. Guardianship is a court "
+                "process with its own rules, and it is not a way to deal with "
+                "driving alone; "
+                '<a href="/guides/illinois-parent-refuses-to-move-guardianship/">the '
+                "guide to a parent who refuses to move</a> explains what it "
+                "involves.</p>",
+            ]),
+            ("When the car keys go", [
+                "<p>Giving up driving changes how a parent shops, gets to the doctor "
+                "and sees friends, and for some families it is the point at which "
+                "they start asking whether home is still the right place. "
+                '<a href="/guides/evanston-who-to-call/">The Evanston who-to-call '
+                "guide</a> lists the local and state offices that help older "
+                "residents stay at home. If you are not sure how much help your "
+                'parent needs, the <a href="/">six-question assessment</a> on this '
+                "site is a place to start.</p>",
+            ]),
+            ("What this guide could not verify", [
+                "<p>The Request for Driver Review form itself, where to send it and "
+                "how long a review takes are published by the Illinois Secretary of "
+                "State, whose pages this guide does not cite; ask a Secretary of "
+                "State Driver Services facility for the current form. The law and "
+                "rules read for this guide do not say whether the state tells the "
+                "driver that a family member made the report, beyond keeping the "
+                "information confidential. The immunity the law gives people who "
+                "report is defined in another section that was not read for this "
+                "guide, so this guide does not describe it.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -12438,7 +12624,7 @@ RELATED = {
         "evanston-who-to-call",
         "medicare-guide-model-dementia-care"],
     "evanston-who-to-call": [
-        "illinois-community-care-program",
+        "illinois-parent-unsafe-driving-family-report",
         "illinois-elder-abuse-reporting",
         "nursing-homes-evanston"],
     "nursing-homes-evanston": [
@@ -12601,7 +12787,7 @@ RELATED = {
         "illinois-community-care-program",
         "illinois-elder-abuse-reporting"],
     "illinois-parent-refuses-to-move-guardianship": [
-        "illinois-advance-directive-power-of-attorney",
+        "illinois-parent-unsafe-driving-family-report",
         "noticed-changes-in-parent-holiday-visit",
         "illinois-power-of-attorney-for-property"],
     "medicare-fast-appeal-hospital-rehab-discharge": [
@@ -12704,6 +12890,14 @@ RELATED = {
         "illinois-memory-care-assisted-living",
         "illinois-assisted-living-involuntary-move-out",
         "assisted-living-quote-checklist-illinois"],
+    # 2026-12-03 (ESCG worker, ACQ-469): parent's driving guide; named from
+    # the guardianship guide (replacing the advance directive guide, which
+    # keeps 3 inbound) and the who-to-call guide (replacing the Community Care
+    # Program guide, which keeps 6).
+    "illinois-parent-unsafe-driving-family-report": [
+        "illinois-parent-refuses-to-move-guardianship",
+        "dementia-evaluation-parent-illinois",
+        "home-care-or-assisted-living-illinois"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -13368,6 +13562,11 @@ CARDS = {
         "Can a couple share assisted living when only one needs care?",
         "Illinois law lets 2 residents share a unit; each parent's own service "
         "plan and contract, pricing a second person, and when one needs more care."),
+    "illinois-parent-unsafe-driving-family-report": (
+        "Staying at home",
+        "Worried about a parent's driving in Illinois?",
+        "Since July 2026 close family can ask the Secretary of State to review a "
+        "driver; what follows, and the renewal rules at 79, 81 and 87."),
 }
 
 
