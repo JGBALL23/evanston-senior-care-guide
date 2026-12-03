@@ -14189,9 +14189,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScRfyH4YksxzjLfbN7",
-   "utc": "2026-12-03T10:02Z",
+   "utc": "2026-12-03T10:04Z",
    "since_utc": "2026-12-03T09:45Z",
-   "productive_min": 3,
+   "productive_min": 5,
    "deliverables": [
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md"
@@ -19941,6 +19941,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T10:04Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "key": "frontier-f284",
+     "avenue": "frontier",
+     "lane": "distribution",
+     "candidates": 3,
+     "added": 0,
+     "result": "3 Dec 2026: read wnur.org and wnurnews.org (student station; no aging coverage), The 602's Buzzsprout page and feed (Evanston parents' podcast, 18 episodes, local guests, nothing on aging parents), RoundTable's Evanston Rules (history). Act: guest pitch for Joseph prepared for the operator (ops/proposals/the-602-guest…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T10:00Z",
      "run": "cse_014eaiScRfyH4YksxzjLfbN7",
      "key": "frontier-f283",
@@ -21567,17 +21578,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 3 Dec 2026: Google Business Profile Help, 'Guidelines for representing your business on Google' (support.google.com/business/answer/3038177): eligibility requires in-person contact, 'a physical location that customers can visit, or travels to customers where they are', contactable 'at the verified location during…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T02:57Z",
-     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
-     "key": "frontier-f144",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: 211metrochicago.org home page, For Service Providers page and its Resource Listing Application ('Database Inclusion Request Form'). The database is for service providers ('agencies wanting to be listed'); the form requires an agency site address and hours of operation, a program description with 'elig…",
      "verdict": "drop"
     }
    ],
@@ -27325,9 +27325,14 @@
      "evidence": "Keyword search 3 Dec 2026: no question names radio, podcast or WNUR. The ONLY YOU line already holds an Evanston Now essay; audio is a different door.",
      "output": "A prepared pitch text in ops/proposals/ with one ONLY YOU line (Joseph's voice is his), or a drop with the reason.",
      "why": "A guest spot puts the guide in front of local listeners at no cost and earns a link from a local outlet.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T09:47Z",
-     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T10:04Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "added": 0,
+     "result": "3 Dec 2026: read wnur.org and wnurnews.org (student station; no aging coverage), The 602's Buzzsprout page and feed (Evanston parents' podcast, 18 episodes, local guests, nothing on aging parents), RoundTable's Evanston Rules (history). Act: guest pitch for Joseph prepared for the operator (ops/proposals/the-602-guest-pitch.md, em-1203p, growth.json ready), needs his one yes to appear (ONLY YOU). WNUR and Evanston Rules dropped (no fit). Note ops/strategy/F284-local-audio.md."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
