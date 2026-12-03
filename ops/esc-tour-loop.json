@@ -876,19 +876,19 @@
    "note": "28-day rule: illinois-parent-refuses-to-move-guardianship published 25 Nov 2026; element eligible 23 Dec 2026."
   },
   {
-   "id": "ACQ-508",
-   "task": "Verify the corrections to selling-parents-house-illinois-medicaid",
-   "workstream": "build",
-   "lane": "build",
+   "id": "ACQ-509",
+   "task": "Publish batch: add selling-parents-house-illinois-medicaid (drafts 0da4815) to the open batch #169 (branch claude/publish-batch-20261203-1): port dict, CARDS, SRC, RELATED (two inbound picks), build, five checks and every suite, quotation checker; rewrite #169's title and body ('Publish batch: 2 guides').",
+   "workstream": "publish",
+   "lane": "publish",
    "source": "followup",
-   "key": "verify:selling-parents-house-illinois-medicaid:0da4815",
+   "key": "publish-batch:20261203-2",
    "priority": 1,
-   "evidence": "drafts 0da4815 applies the packet's corrections and additions (ACQ-506).",
-   "expected_tour_acquisition_value": "quality gate before publication",
+   "evidence": "ops/reviews/selling-parents-house-illinois-medicaid.md: counts line, 'Verdict: publish-ready after corrections', 'Corrections verified: 2026-12-03, agent in cse_014eaiSdDjtvnBfn6i5iwhT6'. Batch #169 open.",
+   "expected_tour_acquisition_value": "a verified guide on selling a parent's house for care reaches families with the next package",
    "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
+   "done_when": "#169 holds both pages with build and suites passing; its title and body rewritten; enters the next package",
    "status": "ready",
-   "found_utc": "2026-12-03T18:35Z"
+   "found_utc": "2026-12-03T18:37Z"
   }
  ],
  "completed": [
@@ -13677,6 +13677,27 @@
     "ref": "drafts 0da4815"
    },
    "done_utc": "2026-12-03T18:35Z"
+  },
+  {
+   "id": "ACQ-508",
+   "task": "Verify the corrections to selling-parents-house-illinois-medicaid",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:selling-parents-house-illinois-medicaid:0da4815",
+   "priority": 1,
+   "evidence": "drafts 0da4815 applies the packet's corrections and additions (ACQ-506).",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-03T18:35Z",
+   "result": "Independent reader agent (not the writer of 0da4815) checked every changed sentence: 28/28 quotations FOUND, 6 cited pages readable; rule PDFs carry the 2012-13 emergency dates; quoted passages match today's 89 IAC 120.380/120.385 wording; 2026 figures ($752,000, $17,500, $162,660) match the IDoA 2026 sheet; scope of each changed claim matches its source; links exist on main. Reader check counts: 28 quotations, 21 claims, 0 scope defects, 0 corrections. Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/selling-parents-house-illinois-medicaid.md"
+   },
+   "done_utc": "2026-12-03T18:37Z"
   }
  ],
  "blocked": [],
@@ -13687,7 +13708,7 @@
   "picked": "ACQ-502 added (waiting_on_data to 4 Dec 06:00Z); ACQ-501 untouched (4 Dec 06:00Z)",
   "why": "Worked: 31 study blocks (8 act); site absent from Bing/DuckDuckGo found (S10); ACQ-502 queued; stopped: time; resume: next session on F386-F391"
  },
- "last_verified_action": "ACQ-506 done 2026-12-03T18:35Z: drafts 0da4815 (fast-forward, no force): all 10 corrections and 5 recommended additions of ops/reviews/selling-parents-house-illinois-medicaid.md applied in on…",
+ "last_verified_action": "ACQ-508 done 2026-12-03T18:37Z: Independent reader agent (not the writer of 0da4815) checked every changed sentence: 28/28 quotations FOUND, 6 cited pages readable; rule PDFs carry the 2012-1…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -14603,7 +14624,8 @@
     "publish_pr:PR #169",
     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
     "pr:PR #170",
-    "correction:drafts 0da4815"
+    "correction:drafts 0da4815",
+    "verification:ops/reviews/selling-parents-house-illinois-medicaid.md"
    ]
   },
   "monitor": {
