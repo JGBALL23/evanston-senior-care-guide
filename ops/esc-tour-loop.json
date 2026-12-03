@@ -12060,10 +12060,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-03T01:06Z",
-  "event": "Make controller: completion of cse_014eaiSezDr1PCJRFfwQey4m",
-  "picked": "none worked; ACQ-396 still waiting_on_owner (alz.org host decision)",
-  "why": "Worked: inspected Gmail (clean), explored quality and search avenues, nothing new qualified; stopped: no-worthwhile-work; resume: SC3 at 02:10Z, package cut 05:00Z, live-page window 06:00Z"
+  "utc": "2026-12-03T01:43Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "picked": "ACQ-441 done",
+  "why": "Worked: SC3 scout run on the 2 Dec Search Console read, 0 new candidates; stopped: no-worthwhile-work; resume: frontier question 04:44Z, package cut 05:00Z"
  },
  "last_verified_action": "ACQ-441 done 2026-12-03T01:43Z: SC3 run 3 Dec 2026. Read cloud.json scoreboard daily rows 25 Nov-2 Dec (genuine visitors 0-10 a day, almost all from Facebook post tags; 0 tour requests), metr…",
  "last_stop": {
@@ -12914,18 +12914,65 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSce753Rmr1hbzy5jyE",
-   "utc": "2026-12-03T01:43Z",
-   "since_utc": "2026-12-03T01:42Z",
-   "productive_min": 0,
-   "deliverables": [
-    "verdict:opportunity_map/discovery/scouts[id=SC3]"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-02T17:13Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSce753Rmr1hbzy5jyE",
+    "start_utc": "2026-12-03T01:42Z",
+    "end_utc": "2026-12-03T01:43Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: SC3 scout run on the 2 Dec Search Console read, 0 new candidates; stopped: no-worthwhile-work; resume: frontier question 04:44Z, package cut 05:00Z",
+    "done": 1,
+    "changed": 1,
+    "tasks": "ACQ-441 done",
+    "next": "no",
+    "wake_minutes": 157,
+    "next_due_utc": "2026-12-03T04:44Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.4,
+    "budget_used_hours_7d": 15.0,
+    "productive_min": 0,
+    "deliverables": [
+     "verdict:opportunity_map/discovery/scouts[id=SC3]"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "SC3 scout due: worked (ACQ-441, 0 passed). ACQ-396 waiting on Joseph (alz.org host), no answer in owner_decisions. Monitor not due (last 17:13Z); Search Console read 2 Dec already recorded. Plan not due, no sweep angle due. Frontier: day's count reached (97 of 96 in 24h), next F130 at 04:44Z. Backlog fallback resting until 13:06Z after 3 Dec 01:05Z explorations. Projects: none due; project discovery not due. Inspection rota current (inspect-log 3 Dec). Package cut window opens 05:00Z.",
+    "resume_when": "frontier question F130 due 04:44Z; SC5 04:50Z; daily package cut 05:00Z; monitor 05:13Z",
+    "sweep_due_left": [],
+    "sessions_24h": 21,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 6
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbTLtg9RBqM8rEXaPh",
     "start_utc": "2026-12-03T01:04Z",
@@ -17622,77 +17669,12 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSfB6D77P4U5AcVa1tP",
-    "start_utc": "2026-11-30T01:12Z",
-    "end_utc": "2026-11-30T01:27Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: PJ11 form-B post text, PJ10 reminder PR #113 and list spec, 3 referrer follow-ups; stopped: no-worthwhile-work; resume: monitor 04:47Z, package 05:00Z",
-    "done": 1,
-    "changed": 7,
-    "tasks": "ACQ-295 done",
-    "next": "no",
-    "wake_minutes": 170,
-    "next_due_utc": "2026-11-30T04:47Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.2,
-    "budget_used_hours_7d": 14.2,
-    "productive_min": 13,
-    "deliverables": [
-     "project:PJ11 investigate",
-     "project:PJ10 investigate",
-     "project:PJ10 investigate",
-     "discovery:channels no project",
-     "email_draft:ops/proposals/followup-highland-park-senior-services.md, followup-lake-forest-dickinson-hall.md, followup-m…"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "PJ11: form-B text P-EDG-1205-B (5 Dec Edgewater) prepared; next step not before 1 Dec 06:00Z. PJ10: step 1 PR #113 opened (no beacon: privacy notice's closed tally list); step 2 spec on drafts 868d66a; build is the supervisor's (privacy notice and collection), postal address Joseph's. Project discovery channels: no project (ward/city newsletters, employer pages, library directory judged 22 Nov inside 60 days; AI assistants unreadable here per F18; Patch/Nextdoor/video/LinkedIn need Joseph's accounts). TOURS FIRST: (1) Facebook: one growth item per session used by PJ11; (2) referrers: ACQ-295 three follow-up proposals, Niles page unreadable, Gmail drafts 2/day used on 29 Nov Chicago; (3) liv…",
-    "resume_when": "2026-11-30T04:47Z monitor, then 05:00Z daily package cut",
-    "sweep_due_left": [],
-    "sessions_24h": 19,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "channels",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 3,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-03T01:06Z",
+   "written_utc": "2026-12-03T01:43Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-03T02:10Z",
-     "what": "SC3"
-    },
     {
      "utc": "2026-12-03T04:44Z",
      "what": "frontier: next question"
@@ -17712,6 +17694,10 @@
     {
      "utc": "2026-12-03T05:37Z",
      "what": "sweep angle search-console"
+    },
+    {
+     "utc": "2026-12-03T05:38Z",
+     "what": "sweep angle asset-gaps"
     }
    ]
   },
@@ -24713,5 +24699,5 @@
    ]
   }
  },
- "next_discovery": "F130-F135 (learn questions) are open for the next session. F125 leaves one line for the 3 Dec package cut (05:00Z): should the guides show a contact address for corrections, and which. PR #152 and #153 go into that cut; ACQ-438 and ACQ-440 wait for the 5 Dec live-page slot; ACQ-396 still waits on the allowed-host decision (F122 and F126 hit the same rule). SC3 due 02:10Z."
+ "next_discovery": "Next: frontier question F130 at 04:44Z, scout SC5 at 04:50Z, daily package cut 05:00Z, monitor 05:13Z. Waiting on Joseph: ACQ-396 (may guides cite alz.org Helpline page) and decision A (#151)."
 }
