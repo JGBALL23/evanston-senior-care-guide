@@ -12277,7 +12277,7 @@ GUIDES = [
                 "community&rsquo;s owner or operator or a company related to them "
                 "(residents under a life care contract at a campus with both assisted "
                 "living and a skilled nursing facility are an exception);</li>"
-                "<li>needs 5 or more skilled nursing visits a week for 3 weeks or more, "
+                "<li>needs 5 or more skilled nursing visits a week for 3 weeks in a row or more, "
                 "unless a physician certifies the treatment as temporary and for "
                 "rehabilitation.</li></ul>",
                 "<p>The list has more items, and the Act sets an exception to some of "
@@ -12292,8 +12292,11 @@ GUIDES = [
                 "<p>What this means for the timeline: tell each community you tour "
                 "about every treatment your parent needs, and ask whether it can "
                 "provide or secure each one, before you book the assessment. For "
-                "intravenous therapy or feedings, tube feedings or sterile wound care, "
-                "ask who outside the community will give it.</p>"
+                "intravenous therapy or feedings, gastrostomy feedings or sterile wound "
+                "care that your parent does not give themselves, ask who outside the "
+                "community will give it, unless your parent is moving in under a life "
+                "care contract at a campus with both assisted living and a skilled "
+                "nursing facility.</p>"
             ]),
             ("Step 2: the comprehensive assessment", [
                 "<p>Under the Act, before admission a comprehensive assessment of your "
@@ -12399,7 +12402,8 @@ GUIDES = [
                 "living contract says Medicaid is not available to pay; if your parent "
                 "will need Medicaid, Supportive Living is the assisted-living-style "
                 "program Medicaid can pay toward. HFS&rsquo;s fact sheet says each "
-                "Medicaid-eligible resident must have income equal to or greater than "
+                "Medicaid-eligible Supportive Living resident must have income equal to "
+                "or greater than "
                 "the current SSI and contributes all but $120 a month to the provider "
                 "for lodging and meals; "
                 '<a href="/guides/illinois-supportive-living-program/">the Supportive '
