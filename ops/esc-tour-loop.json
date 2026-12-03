@@ -14798,9 +14798,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T19:37Z",
+   "utc": "2026-12-03T19:38Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 90,
+   "productive_min": 91,
    "deliverables": [
     "publish_pr:PR #169",
     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
@@ -20741,6 +20741,17 @@
     {
      "utc": "2026-12-03T19:37Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f449",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "3 Dec 2026: goodrx.com home, /hcp (to /hcp/join) and /healthcare-professionals answered 403; not retried another way; nothing read or applied. Reopen when its professional pages can be read. Note ops/strategy/F449-goodrx-clinic-materials.md.",
+     "verdict": "watch"
+    },
+    {
+     "utc": "2026-12-03T19:37Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f447",
      "avenue": "frontier",
      "lane": null,
@@ -22371,17 +22382,6 @@
      "added": 0,
      "result": "3 Dec 2026: read Illinois GATA listing CSFA 252 (omb.illinois.gov): Illinois's MFP/Pathways ended 31 Dec 2017, referrals stopped 30 Jun 2017, closed with CMS. No live page mentions it (correct). Drop. Note ops/strategy/F298-money-follows-the-person.md.",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T10:16Z",
-     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
-     "key": "frontier-f297",
-     "avenue": "frontier",
-     "lane": "search",
-     "candidates": 1,
-     "added": 0,
-     "result": "3 Dec 2026: read IDoA 'Illinois Care Connections' (free assistive devices for 60+ in the community, no income or asset test, referral only via AAA/CCU/APS/ADS/HCO; not grab bars). No live guide mentions it. Act: folded into the falls guide's pending addition ACQ-464 (one commit, 4 Dec slot). Note ops/strategy/F297-ill…",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -30905,9 +30905,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'goodrx' appears only as a national publisher in a search teardown (L05), never for how it reaches people through clinics; 'wallet card' and 'business card' appear nowhere (contents checked).",
      "output": "A task, or 'not applied' with the reason.",
      "why": "REACH: a free tool that a professional can hand over in one second (a card, one line in a visit summary) travels further than a page that must be found.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T19:32Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T19:37Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 0,
+     "result": "3 Dec 2026: goodrx.com home, /hcp (to /hcp/join) and /healthcare-professionals answered 403; not retried another way; nothing read or applied. Reopen when its professional pages can be read. Note ops/strategy/F449-goodrx-clinic-materials.md."
     },
     {
      "id": "F450",
@@ -30967,6 +30972,18 @@
      "why": "A family or referrer who knows exactly what to do next is more likely to do it, including passing the sheet on; specificity is cheap and honest.",
      "status": "open",
      "added_utc": "2026-12-03T19:37Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F455",
+     "priority": 3,
+     "lever": "company: Wikipedia's external-links and…",
+     "question": "LEARN. COMPANY (Wikipedia's own policy pages, read as someone who works on a local guide: 'Wikipedia:External links', 'Wikipedia:Conflict of interest' and the guideline on spam). Evanston's and the North Shore towns' articles are where many people first read about a place. Do the policies allow a link to a free, sourced local senior-care guide written by someone with a disclosed employer interest, by its author or anyone else, and what exactly do they say about how a person with a conflict may suggest one (a talk-page request)? Record the rule; do not edit Wikipedia.",
+     "evidence": "Keyword search 3 Dec 2026: 'external links', 'wp:el' and 'conflict of interest' in this sense appear in no question and no note in ops/strategy (contents checked); Wikipedia was read once, only for the theory of constraints.",
+     "output": "A dated rule line in ops/strategy/inspect-log.md (allowed or not, and by what route), or 'not applied' with the reason.",
+     "why": "REACH: an encyclopedia link would put the guide where people look up the town; it is only worth anything if its rules allow it honestly.",
+     "status": "open",
+     "added_utc": "2026-12-03T19:38Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
     }
    ],
