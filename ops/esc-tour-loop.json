@@ -13347,6 +13347,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
+  "PACKAGE 3 Dec, second cut (one merge, 2 minutes): merge #168. It holds #167 on the Medicare guide, the site's top search page: three headings that lead with the answer, and the skilled nursing list now includes Medicare.gov's first condition (Part A with days left in the benefit period), which it had left out; two readers verified it. After the merge the publish task deploys it; nothing else to do. (#159 merged this morning; its pages go live at the publish task's next run.)",
   "A. Is (847) 570-3422 still Westminster Place's general line? It is printed in the privacy notice and as the home page fallback, but no Westminster Place page lists it today (checked 1 Dec, ops/research/phone-numbers-2026-12-01.md). Yes = nothing changes; no = say which number, and a review PR follows. 1 minute. Tried: every Westminster Place page and the site's own files; stopped by: a fact only you know.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec); two optional calls to offices that publish no email address: New Trier Township social services 847-446-8202 and Village of Northbrook 847-272-5050 about its Senior Housing Resources directory. Two web forms with texts ready: City of Evanston Aging Well Series presenter interest form (ops/proposals/evanston-aging-well-series-presenter.md, about 6 minutes) and Evanston Lighthouse Rotary's Contact Us form for a 20-minute talk (ops/proposals/evanston-lighthouse-rotary-talk.md, about 5 minutes).",
   "FOR THE OPERATOR (nothing for you to do): an indexing request in Search Console for /assisted-living-evanston/ (live with #91 since 28 Nov 21:30Z). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (tested 1 Dec, ACQ-379; all 13 emails sent 18-25 Nov went out that way, 9 from the second identity): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link from growth.json or ops/proposals, then open the sent copy and confirm no google.com/url. The six follow-ups in ops/proposals are rewritten as corrected first emails. Post texts for 2-10 Dec are ready in growth.json. ilga.gov: no browser check needed any more: the /legislation/ilcs/documents/ addresses redirect to /Documents/ for a browser and 404 only for a bare agent (I01, 1 Dec); the one dead statute link is fixed in #133."
@@ -14188,7 +14189,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScRfyH4YksxzjLfbN7",
-   "utc": "2026-12-03T10:00Z",
+   "utc": "2026-12-03T10:02Z",
    "since_utc": "2026-12-03T09:45Z",
    "productive_min": 3,
    "deliverables": [
@@ -19252,22 +19253,12 @@
   },
   "procedure": "v4.3.3 with the daily package and the independent reader (25 Nov 2026 15:29Z: a reviewer agent inside the session checks what the session wrote, so a check no longer waits for another session; work that still needs another session is started by Make at once, except before the day's package cut and when the day's Make operations are used; Search Console data arrives from Make in the start message once Joseph has signed in)",
   "package": {
-   "pr": 159,
-   "branch": "claude/package-20261203-2",
-   "head": "7aa6c69",
-   "cut_utc": "2026-12-03T09:43Z",
+   "pr": 168,
+   "branch": "claude/package-20261203-3",
+   "head": "ef20fc3",
+   "cut_utc": "2026-12-03T10:05Z",
    "contains": [
-    155,
-    156,
-    157,
-    158,
-    160,
-    161,
-    162,
-    163,
-    164,
-    165,
-    166
+    167
    ],
    "batch": null,
    "accuracy": null,
@@ -19277,8 +19268,7 @@
     90
    ],
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
-   "owner_actions": [],
-   "merged_utc": "2026-12-03T09:46Z"
+   "owner_actions": []
   },
   "next_discovery": "Next: open and answer six L questions (none open); ACQ-076 and a project step at 15:00Z; monitor 17:03Z; planner cooldown 18:44Z; package cut 4 Dec 05:00Z. Waiting on Joseph's merge: package #159 (now 11 PRs incl. #165 Medicare local link and #166 move-in steps guide); host decisions for ACQ-396 (alz.org) and ACQ-484 (consumerfinance.gov, hud.gov).",
   "addenda": [
@@ -19367,8 +19357,10 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     168
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-03T19:33Z",
     "last_planned_utc": "2026-12-03T07:33Z",
     "last_plan_result": "3 Dec 2026: drafts@e13ac4e has no guide slug that main b7e3a41 lacks; every reviewed page is live or inside package #159 (cut 07:10Z). No page qualifies for a new batch.",
