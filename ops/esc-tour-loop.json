@@ -13052,9 +13052,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd49BhSq5BA8C72iLR",
-   "utc": "2026-12-03T03:19Z",
+   "utc": "2026-12-03T03:20Z",
    "since_utc": "2026-12-03T02:27Z",
-   "productive_min": 55,
+   "productive_min": 58,
    "deliverables": [
     "publish_pr:#154",
     "research_report:ops/research/high-intent-referrers-2026-12-03.md",
@@ -18551,6 +18551,39 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T03:20Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "key": "frontier-f163",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: Google Search Central 'Breadcrumb (BreadcrumbList) structured data': required itemListElement with ListItem position, name and item (item optional for the last crumb); breadcrumbs should 'represent a typical user path'; the feature is 'available on desktop' (most of our visitors are on phones). Ours: …",
+     "verdict": "watch"
+    },
+    {
+     "utc": "2026-12-03T03:20Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "key": "frontier-f162",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: City of Evanston 'Public Access Television' page: Evanston Access TV is 'a publicly funded cable channel' run by the City (Comcast 6, AT&T U-verse *99); submission only (no studio, equipment or classes); free membership limited to Evanston residents (60201, 60202) by appointment with proof of residenc…",
+     "verdict": "watch"
+    },
+    {
+     "utc": "2026-12-03T03:19Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "key": "frontier-f161",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: Google Search Central 'Site names in Google Search': WebSite structured data with name and url 'must be on the home page'; alternateName optional; Google also considers og:site_name, <title> and headings, so 'Use your site name consistently across your home page'. Checked main: the home page carries W…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-03T03:18Z",
      "run": "cse_014eaiSd49BhSq5BA8C72iLR",
      "key": "frontier-f160",
@@ -20152,39 +20185,6 @@
      "added": 1,
      "result": "Sources opened 1 Dec 2026 on ahrq.gov: the SHARE poster page (five steps; last reviewed September 2020), the SHARE user's guide for clinical teams (opening; patients include caregivers and family members), the current SHARE Approach page (last reviewed February 2026) and its fact sheet PDF (October 2024). Compared wit…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-01T20:30Z",
-     "run": "cse_014eaiSbtQWtXMAsU2MrdJCP",
-     "key": "frontier-f32",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 4,
-     "added": 1,
-     "result": "Read 1 Dec 2026: City of Evanston Dementia Friendly Evanston Resources page (cityofevanston.org, full text by curl); the two library calendar links it gives for the memory cafes (evanston.libnet.info; script-rendered, no event text readable from here, so current cafe dates not seen); main _dist grep. Found: the page l…",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-01T19:44Z",
-     "run": "cse_014eaiSchXTRRkxkUqzLuygY",
-     "key": "frontier-l14",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 1,
-     "result": "Sources opened 1 Dec 2026: alz.org/illinois; alz.org/help-support/resources/helpline (wording checked by curl); communityresourcefinder.org home and the Evanston Public Library group listing; City of Evanston Dementia Friendly Evanston Resources page; web search for chapter groups in Evanston; main _dist memory care g…",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-01T18:05Z",
-     "run": "cse_014eaiSaav2uWGhY6KsYcgRo",
-     "key": "frontier-l19",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 1 Dec 2026: digital.gov Plain language guide (plainlanguage.gov redirects there) and 'Writing for understanding' (active voice, present tense, no hidden verbs, shorter words). Scored the short answers of the five guides with the most impressions (main _dist): direct first sentence, reader addressed, present tense…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -23833,9 +23833,14 @@
      "evidence": "Search results print the site name above each result; no note has checked WebSite structured data; titles end with '| Evanston Senior Care Guide' (guides).",
      "output": "Note; one fix PR (BUILD WHAT YOU FIND) if the home page lacks it, or 'nothing to apply'.",
      "why": "A clear site name in results is a trust cue for a family scanning results.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T03:19Z",
-     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR"
+     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T03:19Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "added": 0,
+     "result": "Read 3 Dec 2026: Google Search Central 'Site names in Google Search': WebSite structured data with name and url 'must be on the home page'; alternateName optional; Google also considers og:site_name, <title> and headings, so 'Use your site name consistently across your home page'. Checked main: the home page carries WebSite JSON-LD (name 'Evanston Senior Care Guide', url the home page), og:site_name is the same on home, guides and /assisted-living-evanston/, and every guide title ends '| Evanston Senior Care Guide'. One inconsistency: the home page <title> ('Evanston Assisted Living & Memory …"
     },
     {
      "id": "F162",
@@ -23845,9 +23850,14 @@
      "evidence": "No note has read public access media; older Evanston residents still watch local cable; the who-to-call sheet is a public-service resource.",
      "output": "A verdict (act with one prepared text or an ONLY YOU line, watch or drop).",
      "why": "Reach to older Evanston residents through a channel no other note has tried.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T03:19Z",
-     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR"
+     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T03:20Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "added": 0,
+     "result": "Read 3 Dec 2026: City of Evanston 'Public Access Television' page: Evanston Access TV is 'a publicly funded cable channel' run by the City (Comcast 6, AT&T U-verse *99); submission only (no studio, equipment or classes); free membership limited to Evanston residents (60201, 60202) by appointment with proof of residency, state ID and a signed form; shows are emailed as a Drive link and air twice a week for two weeks; non-residents may email to request airtime, decided 'based on relevance to Evanston'; technical specs MPEG-2 720x480 in the membership manual. No bulletin board or PSA route is de…"
     },
     {
      "id": "F163",
@@ -23857,9 +23867,14 @@
      "evidence": "Guides' JSON-LD checked 3 Dec (F158) holds an Article only; the eyebrow breadcrumb exists since 1 Dec (PR #138).",
      "output": "Note; one fix PR or 'nothing to apply'.",
      "why": "Results with a breadcrumb path show where the page sits, which helps a family trust an unknown site.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T03:19Z",
-     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR"
+     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T03:20Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "added": 0,
+     "result": "Read 3 Dec 2026: Google Search Central 'Breadcrumb (BreadcrumbList) structured data': required itemListElement with ListItem position, name and item (item optional for the last crumb); breadcrumbs should 'represent a typical user path'; the feature is 'available on desktop' (most of our visitors are on phones). Ours: guides show the eyebrow 'Evanston Senior Care Guide · Care Guides' (since 1 Dec) but their JSON-LD holds only an Article, no BreadcrumbList. Adding Home > Care Guides > guide would be correct for the two-level structure, but the same JSON-LD block (article_jsonld) has a change pe…"
     },
     {
      "id": "F164",
