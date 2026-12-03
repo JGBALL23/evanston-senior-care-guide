@@ -12797,8 +12797,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdei4zfJPK3orpgSSv",
-   "utc": "2026-12-03T00:34Z",
-   "since_utc": "2026-12-03T00:33Z"
+   "utc": "2026-12-03T00:35Z",
+   "since_utc": "2026-12-03T00:33Z",
+   "productive_min": 2
   },
   "monitor": {
    "last_utc": "2026-12-02T17:13Z"
@@ -18274,6 +18275,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T00:35Z",
+     "run": "cse_014eaiSdei4zfJPK3orpgSSv",
+     "key": "frontier-f114",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "Read 3 Dec 2026: every outside href on main 2b35400 (live since 2 Dec 12:31Z with package #143), 239 addresses opened with a browser agent, titles read, redirects compared; ilga.gov (31) with the verified Sectigo chain. Clean: 0 dead, 0 wrong page, 0 soft 404; redirects are the same-document ones of 1 Dec. Nothing to …",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T00:20Z",
      "run": "cse_014eaiSdG4YwCJNGLfCF2J8k",
      "key": "needs-dementia-caregiver-support-allowed-source",
@@ -19886,17 +19898,6 @@
      "candidates": 0,
      "added": 0,
      "result": "Read 1 Dec 2026: marketingscience.info/how-brands-grow (general Institute page; ideas taken from the question's own statement); the live tour checklist PDF (carries the site address), the live holiday-visit guide (Google Calendar reminder for 11 Jan 2027, ref cal-jan); the 25 Nov Search Console read in this start's pa…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-01T00:34Z",
-     "run": "cse_014eaiScovS4XD9jwFboYvDL",
-     "key": "frontier-s20",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 1 Dec 2026: nngroup.com ten usability heuristics; the live path on an emulated iPhone 13 with beacons blocked (first question screen, empty-form submit message, result sections on the no-significant-needs branch); main 71be59e app.js renderQuestion and the click handler (progress bar, Question N of 6, Previous qu…",
      "verdict": "watch"
     }
    ],
@@ -22747,9 +22748,14 @@
      "evidence": "ops/strategy/INSPECT.md rota; ops/strategy/inspect-log.md last I01 line 1 Dec; ops/live.json main 2b35400 (merges #143) published 2 Dec 12:31Z.",
      "output": "ops/research/outside-links-2026-12-03.md; one inspect-log line; a fix review PR against main for each dead or wrong link (BUILD WHAT YOU FIND).",
      "why": "INSPECT.md 'Every session': the row is past its interval (after every package).",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T00:34Z",
-     "added_by": "cse_014eaiSdei4zfJPK3orpgSSv"
+     "added_by": "cse_014eaiSdei4zfJPK3orpgSSv",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T00:35Z",
+     "run": "cse_014eaiSdei4zfJPK3orpgSSv",
+     "added": 0,
+     "result": "Read 3 Dec 2026: every outside href on main 2b35400 (live since 2 Dec 12:31Z with package #143), 239 addresses opened with a browser agent, titles read, redirects compared; ilga.gov (31) with the verified Sectigo chain. Clean: 0 dead, 0 wrong page, 0 soft 404; redirects are the same-document ones of 1 Dec. Nothing to fix. ops/research/outside-links-2026-12-03.md; next look 10 Dec or after the next merged package."
     },
     {
      "id": "F115",
