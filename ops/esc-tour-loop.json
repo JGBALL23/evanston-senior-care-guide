@@ -13843,12 +13843,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbJiEERrLNmhbrTeCx",
-   "utc": "2026-12-03T08:51Z",
+   "utc": "2026-12-03T08:53Z",
    "since_utc": "2026-12-03T08:49Z",
-   "current": {
-    "what": "plan:demand",
-    "since_utc": "2026-12-03T08:50Z"
-   }
+   "productive_min": 2
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
@@ -19554,6 +19551,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T08:53Z",
+     "run": "cse_014eaiSbJiEERrLNmhbrTeCx",
+     "key": "frontier-f272",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "3 Dec 2026: read chicagolighthouse.org/glenview/ (Huber Vision Rehabilitation Center, 222 Waukegan Rd, Glenview; low vision clinic with optometry, counseling and occupational therapy; appointment-based), /program/seniors-program/ (free weekly programming for adults 55+ facing vision loss) and /patients-clients/ and /a…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T08:48Z",
      "run": "cse_014eaiSdsgfaLtEsJvbRRLET",
      "key": "frontier-f271",
@@ -21184,16 +21192,6 @@
      "candidates": 3,
      "added": 0,
      "result": "Read 3 Dec 2026: cloud.json Make Search Console read of 2 Dec (period 2-29 Nov, 40 queries, 21 pages) and main 2b35400 titles, descriptions and first screens. (1) Medicare and assisted living cluster (about 800 impressions, positions 14-65, 0 clicks): the live page already answers it in its title, description and firs…"
-    },
-    {
-     "utc": "2026-12-03T01:05Z",
-     "run": "cse_014eaiSbTLtg9RBqM8rEXaPh",
-     "key": "quality-top-impression-guides-audit-recency",
-     "avenue": "quality",
-     "lane": null,
-     "candidates": 9,
-     "added": 0,
-     "result": "Read 3 Dec 2026: the live review packets (ops/reviews/live) of the nine guides with the most impressions in Make's 2 Dec read (va-caregiver-support-program, illinois-benefit-access-program, illinois-nursing-home-preadmission-screening, illinois-medicaid-estate-recovery, medicare-home-health-care, illinois-care-facilit…"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -26725,6 +26723,23 @@
      "run": "cse_014eaiSdsgfaLtEsJvbRRLET",
      "added": 0,
      "result": "3 Dec 2026: duplicate of F180, answered earlier the same day (Evanston Community Foundation grantees page and 2026 Grant Slates PDF: no grantee serves older adults or caregivers; only the City's Aging Well series, map L22a). Added in error by this session; not re-read. Nothing to apply."
+    },
+    {
+     "id": "F272",
+     "priority": 3,
+     "lever": "company: low-vision services for older …",
+     "question": "LEARN. COMPANY (field not yet read: vision loss). Walk the public pages of the Chicago Lighthouse (its North Shore location and its services for older adults with low vision) and the State of Illinois' own vision-rehabilitation pages for older adults. Do they publish a resource list, a caregiver page or a referral route a guide could appear on, and does our site give a family whose parent is losing sight anything they can use (what pays for low-vision rehab, who to call near Evanston)?",
+     "evidence": "A search of all 323 frontier questions on 3 Dec 2026 finds no question on vision loss, low vision or macular degeneration; vision loss is a common reason a parent can no longer live alone.",
+     "output": "Map items with ACT, WATCH or DROP; for ACT one prepared email text for the operator; a demand or Improve task if a family need is uncovered; or 'nothing to apply'.",
+     "why": "Reach is the bottleneck (S11): an organization that sees families at the moment a parent's sight fails meets them near a housing decision.",
+     "status": "explored",
+     "added_utc": "2026-12-03T08:51Z",
+     "added_by": "cse_014eaiSbJiEERrLNmhbrTeCx",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T08:53Z",
+     "run": "cse_014eaiSbJiEERrLNmhbrTeCx",
+     "added": 0,
+     "result": "3 Dec 2026: read chicagolighthouse.org/glenview/ (Huber Vision Rehabilitation Center, 222 Waukegan Rd, Glenview; low vision clinic with optometry, counseling and occupational therapy; appointment-based), /program/seniors-program/ (free weekly programming for adults 55+ facing vision loss) and /patients-clients/ and /about/faqs/; web results for the IDHS Older Blind program (CSFA 444-30-0189, adults 55+); medicare.gov coverage pages for macular degeneration and routine eye exams (both 200) and va.gov vision-care (links to blind and low vision Veteran services). Google suggestions 3 Dec: 'does …"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
