@@ -12271,11 +12271,19 @@ GUIDES = [
                 "sores);</li>"
                 "<li>needs intravenous therapy or feedings, gastrostomy feedings, "
                 "sterile wound care or routine insulin injections, unless they give "
-                "these themselves or a licensed health care professional gives "
-                "them.</li></ul>",
+                "these themselves or a licensed health care professional gives them; "
+                "for intravenous therapy or feedings, gastrostomy feedings and sterile "
+                "wound care, the Act says that professional may not be employed by the "
+                "community&rsquo;s owner or operator or a company related to them "
+                "(residents under a life care contract at a campus with both assisted "
+                "living and a skilled nursing facility are an exception);</li>"
+                "<li>needs 5 or more skilled nursing visits a week for 3 weeks or more, "
+                "unless a physician certifies the treatment as temporary and for "
+                "rehabilitation.</li></ul>",
                 "<p>The list has more items, and the Act sets an exception to some of "
-                "them for people with quadriplegia, paraplegia or neuromuscular "
-                "diseases who can communicate their needs and do not need help with "
+                "them for people with quadriplegia, paraplegia, neuromuscular "
+                "diseases or other chronic diseases and conditions defined by IDPH "
+                "rule who can communicate their needs and do not need help with "
                 "complex medical problems, where the community can accommodate them. "
                 "The Act&rsquo;s bar on severe mental illness says it does not mean "
                 "Alzheimer&rsquo;s disease and other forms of dementia; "
@@ -12283,7 +12291,9 @@ GUIDES = [
                 "care guide</a> explains the further rules for dementia care.</p>",
                 "<p>What this means for the timeline: tell each community you tour "
                 "about every treatment your parent needs, and ask whether it can "
-                "provide or secure each one, before you book the assessment.</p>"
+                "provide or secure each one, before you book the assessment. For "
+                "intravenous therapy or feedings, tube feedings or sterile wound care, "
+                "ask who outside the community will give it.</p>"
             ]),
             ("Step 2: the comprehensive assessment", [
                 "<p>Under the Act, before admission a comprehensive assessment of your "
@@ -12358,7 +12368,7 @@ GUIDES = [
                 "<p>The contract must also include a statement that &ldquo;medical "
                 "assistance under Article V or Article VI of the Illinois Public Aid "
                 "Code is not available for payment for services provided in an "
-                "establishment.&rdquo; In Supportive Living, by contrast, HFS&rsquo;s "
+                "establishment&rdquo;. In Supportive Living, by contrast, HFS&rsquo;s "
                 "fact sheet says that for a resident covered under Medicaid, Medicaid "
                 "pays the remainder of the cost of care after the resident&rsquo;s own "
                 "share.</p>",
@@ -12372,8 +12382,10 @@ GUIDES = [
                 "writing, whether it can provide or secure every service your parent "
                 "needs (Step 1). A no after the assessment costs the most time.</li>"
                 "<li><strong>The assessment appointment.</strong> Book it once you "
-                "have a shortlist; it counts for up to 120 days, and it is the "
-                "family&rsquo;s job to get it done (Step 2).</li>"
+                "have a shortlist; it counts for up to 120 days if it still reflects "
+                "your parent&rsquo;s condition at the move, and it is your "
+                "parent&rsquo;s or their representative&rsquo;s responsibility to get "
+                "it done (Step 2).</li>"
                 "<li><strong>The people at the service plan meeting.</strong> Your "
                 "parent, their representative, the manager and, where needed, a "
                 "registered nurse all sign it (Step 3).</li>"
@@ -12386,7 +12398,12 @@ GUIDES = [
                 "<li><strong>How it will be paid for.</strong> A licensed assisted "
                 "living contract says Medicaid is not available to pay; if your parent "
                 "will need Medicaid, Supportive Living is the assisted-living-style "
-                "program Medicaid can pay toward.</li></ol>"
+                "program Medicaid can pay toward. HFS&rsquo;s fact sheet says each "
+                "Medicaid-eligible resident must have income equal to or greater than "
+                "the current SSI and contributes all but $120 a month to the provider "
+                "for lodging and meals; "
+                '<a href="/guides/illinois-supportive-living-program/">the Supportive '
+                "Living guide</a> explains the rest.</li></ol>"
             ]),
             ("Before you tour", [
                 "<p>The free tour checklist lists what to look at and ask on each "
