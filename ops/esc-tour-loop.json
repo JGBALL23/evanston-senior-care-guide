@@ -14800,7 +14800,7 @@
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
    "utc": "2026-12-03T19:38Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 91,
+   "productive_min": 92,
    "deliverables": [
     "publish_pr:PR #169",
     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
@@ -20739,6 +20739,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T19:38Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f450",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: CDC community health worker pages 404 (two addresses). Read Ubels et al., 'Evidence Based Principles to Accelerate Health Information Flow and Uptake Among Older Adults' (EBLIP 2024, open full text): trust in the source mediates acceptance; peers, providers, friends, relatives, librarians, community servic…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T19:37Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f449",
@@ -22370,17 +22381,6 @@
      "candidates": 2,
      "added": 0,
      "result": "3 Dec 2026: read Medicare.gov 'Flu vaccines' (Part B, $0 with assignment, once a season) and the pneumococcal summary; COVID/RSV pages 404 at tried URLs. No guide is about vaccines, so a post would land off-promise and duplicate every pharmacy's reminder; the Medicare guide already names preventive services. Drop. Not…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T10:17Z",
-     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
-     "key": "frontier-f298",
-     "avenue": "frontier",
-     "lane": "search",
-     "candidates": 0,
-     "added": 0,
-     "result": "3 Dec 2026: read Illinois GATA listing CSFA 252 (omb.illinois.gov): Illinois's MFP/Pathways ended 31 Dec 2017, referrals stopped 30 Jun 2017, closed with CMS. No live page mentions it (correct). Drop. Note ops/strategy/F298-money-follows-the-person.md.",
      "verdict": "drop"
     }
    ],
@@ -30922,9 +30922,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'community health worker', 'promotora', 'trusted messenger' and 'lay health' appear in no question and no note in ops/strategy (contents checked).",
      "output": "A task, one ready text changed, or 'not applied' with the reason.",
      "why": "REACH: who says it matters as much as what is said; the guide needs messengers families already trust.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T19:33Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T19:38Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 0,
+     "result": "3 Dec 2026: CDC community health worker pages 404 (two addresses). Read Ubels et al., 'Evidence Based Principles to Accelerate Health Information Flow and Uptake Among Older Adults' (EBLIP 2024, open full text): trust in the source mediates acceptance; peers, providers, friends, relatives, librarians, community service providers and spiritual leaders are trusted; relatives act as proxy seekers (80% topic overlap); print is the most preferred format. Every class is already on our map or in outreach (congregations, EPL, Levy/MOW/City, case managers, adult-children posts, one-page printables). N…"
     },
     {
      "id": "F451",
@@ -30982,6 +30987,18 @@
      "evidence": "Keyword search 3 Dec 2026: 'external links', 'wp:el' and 'conflict of interest' in this sense appear in no question and no note in ops/strategy (contents checked); Wikipedia was read once, only for the theory of constraints.",
      "output": "A dated rule line in ops/strategy/inspect-log.md (allowed or not, and by what route), or 'not applied' with the reason.",
      "why": "REACH: an encyclopedia link would put the guide where people look up the town; it is only worth anything if its rules allow it honestly.",
+     "status": "open",
+     "added_utc": "2026-12-03T19:38Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F456",
+     "priority": 3,
+     "lever": "teacher: Chip and Dan Heath, Decisive (…",
+     "question": "LEARN. TEACHER (Chip and Dan Heath, 'Decisive', from heathbrothers.com's own free resources, e.g. the WRAP process summary and workbook pages). Their WRAP process: Widen your options, Reality-test your assumptions, Attain distance, Prepare to be wrong. A family choosing care for a parent faces a hard, one-time decision. Which step does our guide already support (the six-question assessment, the tour checklist, cost figures), which one it leaves out, and is there one honest sentence or task that would help a family with the missing step without ranking communities or pressuring anyone?",
+     "evidence": "Keyword search 3 Dec 2026: 'WRAP', 'Decisive' (as the Heaths' book) and 'attain distance' appear in no question and no note in ops/strategy beyond one passing mention (contents checked); F365 read the Heaths' 'Switch' (bright spots) only.",
+     "output": "A task or one ready text changed, or 'not applied' with the reason.",
+     "why": "A family that feels ready to decide is the family that books a visit; the guide should help them decide well, not faster.",
      "status": "open",
      "added_utc": "2026-12-03T19:38Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
