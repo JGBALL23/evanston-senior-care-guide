@@ -163,3 +163,6 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F359 (3 Dec 2026): university gerontology programs (Northwestern, Loyola, NEIU); drop (no family-facing resource list or general address; contacts are named faculty).
 - F363 (3 Dec 2026): HubSpot topic clusters; act (ACQ-502: three cluster guides link to the Medicare hub, from 4 Dec).
 - F361 (3 Dec 2026): directories' professional referral pages (A Place for Mom, Caring.com, Seniorly); drop (pages sell to paying providers; reach into hospitals is paid staff).
+- F362 (3 Dec 2026): Godin, smallest viable audience; drop (post texts already open with one town and one moment; home page first line under the 28-day and 30-visitor rules).
+- F365 (3 Dec 2026): Heath brothers, bright spots; drop (the bright-spot analysis of posts was done in F121 and S18 and already reordered the post calendar).
+- F360 (3 Dec 2026): Putnam, bridging social capital; drop (no new Evanston bridging group with a general address; intergenerational tech help already runs through Levy Senior Center).
