@@ -14665,9 +14665,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T19:00Z",
+   "utc": "2026-12-03T19:02Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 50,
+   "productive_min": 52,
    "deliverables": [
     "publish_pr:PR #169",
     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
@@ -20606,6 +20606,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T19:02Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f417",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 3,
+     "added": 0,
+     "result": "3 Dec 2026: no Habitat affiliate serves Evanston. Read habitatchicago.org (Homeowner Support, Service Resources Directory: Chicago providers only, Neighborhood Selection, Contact; /home-repair 404; no repair program for older owners) and habitatlmc.org (Lake-McHenry; Critical Home Repair: 'not accepting new applicatio…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T19:00Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f416",
@@ -22234,17 +22245,6 @@
      "added": 0,
      "result": "3 Dec 2026: duplicate of F180, answered earlier the same day (Evanston Community Foundation grantees page and 2026 Grant Slates PDF: no grantee serves older adults or caregivers; only the City's Aging Well series, map L22a). Added in error by this session; not re-read. Nothing to apply.",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T08:48Z",
-     "run": "cse_014eaiSdsgfaLtEsJvbRRLET",
-     "key": "frontier-f270",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "3 Dec 2026: read theconversationproject.org Get started and the Conversation Starter Guide PDF (4 steps: what matters statement; plan with two-pole sliders; who and where; keep talking). No guide of ours on starting the conversation; no query or DEMAND entry asks for it; no allowed-host source; advance directive page …",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -30224,9 +30224,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'habitat' appears in no question or note; F265 read only the City's own repair programs.",
      "output": "An organization added to the referral map, one email text for the operator, or 'not applied'.",
      "why": "REACH: home repair staff visit older owners at the moment families weigh staying home or moving.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T18:57Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T19:02Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 0,
+     "result": "3 Dec 2026: no Habitat affiliate serves Evanston. Read habitatchicago.org (Homeowner Support, Service Resources Directory: Chicago providers only, Neighborhood Selection, Contact; /home-repair 404; no repair program for older owners) and habitatlmc.org (Lake-McHenry; Critical Home Repair: 'not accepting new applications', interest form, 2-1-1 for urgent needs; no resource list or route). Campus chapter not a repair program. City programs already queued (F265/ACQ-478). Reopen if Lake-McHenry reopens applications and we have a Lake County who-to-call page, or an affiliate covers suburban Cook. …"
     },
     {
      "id": "F418",
@@ -30303,6 +30308,18 @@
      "why": "REACH: 44 genuine visitors in 28 days and no shares; a stranger passes on a link only when there is one thing to say about it.",
      "status": "open",
      "added_utc": "2026-12-03T19:00Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F424",
+     "priority": 3,
+     "lever": "company: Buy Nothing Project gift groups",
+     "question": "LEARN. COMPANY (the Buy Nothing Project's own public pages: its principles, community rules and FAQ on buynothingproject.org, read as a neighbor who wants to share something free): do its rules allow offering free information or a free printable (not goods) in a local gift group, what do they forbid (promotion, links, businesses), and does an Evanston or North Shore group exist publicly? Answer from the project's own pages only; no group is joined.",
+     "evidence": "Keyword search 3 Dec 2026: 'buy nothing' appears in no question and in no note in ops/strategy (contents checked); 'mutual aid' twice in task text, never studied.",
+     "output": "A dated rule line in ops/strategy/INSPECT.md or inspect-log.md (allowed or not), a post text if the rules plainly allow it, or 'not applied'.",
+     "why": "REACH: hyperlocal gift groups are where neighbors pass on free things to each other; the who-to-call printable is free.",
+     "status": "open",
+     "added_utc": "2026-12-03T19:02Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
     }
    ],
