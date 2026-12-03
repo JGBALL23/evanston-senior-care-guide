@@ -1085,6 +1085,25 @@
    "status": "ready",
    "priority": 2,
    "found_utc": "2026-12-03T19:53Z"
+  },
+  {
+   "id": "ACQ-521",
+   "task": "Bank one post text (status ready, for the next open post slot after the keyed test pair, not before 15 Dec) for the free tour checklist that leads with its resident question: on a tour, ask two residents 'did you choose to move here? What do you wish you'd known?', because a 2009 Science study (Gilbert, Killingsworth, Eyre and Wilson) found people predicted how they would feel about an event far more accurately from how someone who had just been through it felt than from a description of the event, and that people do not expect this. Say only that; no claim about any community; standard disclosure; link to the checklist PDF with its own ref tag; pass the usual post checks.",
+   "workstream": "distribution",
+   "lane": "distribution",
+   "source": "plan",
+   "key": "frontier-F468-checklist-post-surrogation",
+   "evidence": "Frontier F468, 3 Dec 2026: Gilbert, Killingsworth, Eyre and Wilson, 'The Surprising Power of Neighborly Advice', Science 323:1617 (2009), full text on Harvard DASH (curl): 'people can more accurately predict their affective reactions to a future event when they know how a neighbor in their social network reacted to the event than when they know about the event itself and (ii) people do not believe this'; surrogation cut forecasting error by 49% and 63% in two experiments; 'it seems likely that in everyday life, La Rochefoucauld's advice ... is more often than not ignored.' The live tour checklist PDF already asks 'Ask two residents: did you choose to move here? What do you wish you'd known?'; no ready post text offers the checklist (growth.json ready items, 3 Dec 2026).",
+   "expected_tour_acquisition_value": "a post that gives families a reason to take the checklist on a tour; the checklist is the guide's most direct link to a visit",
+   "impact": 2,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "one ready post text exists in growth.json with the study cited by name and year, the checklist link tagged, disclosure unchanged, and the post checks recorded",
+   "score": 4.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-03T19:54Z"
   }
  ],
  "completed": [
@@ -14836,9 +14855,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T19:54Z",
+   "utc": "2026-12-03T19:55Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 109,
+   "productive_min": 110,
    "deliverables": [
     "publish_pr:PR #169",
     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
@@ -20777,6 +20796,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T19:54Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f468",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "3 Dec 2026: read Gilbert, Killingsworth, Eyre and Wilson, 'The Surprising Power of Neighborly Advice' (Science 2009) in full on Harvard DASH: others' reported reactions predict one's own better than event details (error cut 49% and 63%), and people do not believe it, so they skip it. Our tour checklist already asks 'A…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T19:53Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f467",
@@ -22410,17 +22440,6 @@
      "added": 0,
      "result": "3 Dec 2026: read HFS slf.html and the Resident Fact Sheet (two other HFS addresses 404). HFS describes no individual application route (only provider certification) and points to the Bureau of Long-Term Care, which the guide already gives with a question on who at the setting helps apply. Nothing sourced to add. Drop.…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T10:32Z",
-     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
-     "key": "frontier-f315",
-     "avenue": "frontier",
-     "lane": "search",
-     "candidates": 1,
-     "added": 1,
-     "result": "3 Dec 2026: the levels guide (main 8bf3790, reviewed 18 Oct) names assisted living, memory care, skilled nursing, rehab and (in its diagram) independent living, but never care at home or Supportive Living, though live guides exist on both. Queued ACQ-498: one sourced paragraph (IDoA CCP, HFS SLP) with links, no diagra…",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -31267,9 +31286,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'daniel gilbert', 'affective forecast' and 'stumbling on happiness' appear in no question and no note in ops/strategy (contents checked); 'surrogate' appears only in the legal (health care surrogate) sense.",
      "output": "A task or one ready text changed, or 'not applied' with the reason.",
      "why": "A family that can picture life after the move decides; residents' own reports are the evidence a tour can give them.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T19:49Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T19:54Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 1,
+     "result": "3 Dec 2026: read Gilbert, Killingsworth, Eyre and Wilson, 'The Surprising Power of Neighborly Advice' (Science 2009) in full on Harvard DASH: others' reported reactions predict one's own better than event details (error cut 49% and 63%), and people do not believe it, so they skip it. Our tour checklist already asks 'Ask two residents...'; no ready post offers the checklist. Added ACQ-521: bank one checklist post text citing the finding, not before 15 Dec. Note ops/strategy/F468-gilbert-surrogation.md."
     },
     {
      "id": "F469",
@@ -31329,6 +31353,18 @@
      "why": "REACH: 211 call takers and its database are where families and professionals in Cook County are sent first; a listing there would be passed on by people whose job is referral.",
      "status": "open",
      "added_utc": "2026-12-03T19:54Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F474",
+     "priority": 3,
+     "lever": "teacher: Chip Heath and Karla Starr, Ma…",
+     "question": "LEARN. TEACHER (Chip Heath and Karla Starr, 'Making Numbers Count', from the authors' own free pages or excerpts on heathbrothers.com that do not require registration, or interviews in their own words). They teach translating numbers into concrete, familiar comparisons. Our posts and guides lead with large figures (for example $6,219 a month, $74,628 a year, $217 a day). In their own words, what makes a number land, and which one figure in a ready post text could be translated honestly (same source, no new claim) into a comparison a family grasps at once?",
+     "evidence": "Keyword search 3 Dec 2026: 'making numbers count' and 'numeracy' appear in no question and no note in ops/strategy (contents checked); F54 read fact boxes (Harding Center), not translation of single figures.",
+     "output": "One ready post text edited (old text kept), or 'not applied' with the reason.",
+     "why": "A cost figure a reader can feel is one they repeat to a sibling; a figure they skim is lost.",
+     "status": "open",
+     "added_utc": "2026-12-03T19:55Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
     }
    ],
