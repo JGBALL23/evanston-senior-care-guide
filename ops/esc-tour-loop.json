@@ -13508,10 +13508,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-03T15:30Z",
+  "utc": "2026-12-03T16:13Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none (frontier F342 watch)",
-  "why": "Worked: I06 inspection after the 2 Dec Search Console read (4 October guides still unseen by Google, all indexable; operator item narrowed from 9 to 4) and restored 11 missing page rows in the stored read; stopped: no-worthwhile-work; resume: monitor 17:03Z"
+  "picked": "none (frontier F343 drop)",
+  "why": "Worked: inspected the 5 outreach sends of 3 Dec 15:03-15:05Z in full (F343: clean, 7/7 tagged links land, claims on the pages, disclosure present); stopped: no-worthwhile-work; resume: monitor 17:03Z"
  },
  "last_verified_action": "ACQ-489 done 2026-12-03T15:12Z: Live check 3 Dec 2026 15:1xZ: ops/live.json main = 8bf3790 (the #159 merge commit), deployed 12:31Z by the publish-after-merge task, 62 pages checked, nothing …",
  "last_stop": {
@@ -14405,15 +14405,67 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSegzmGNKNarroVthLb",
-   "utc": "2026-12-03T16:13Z",
-   "since_utc": "2026-12-03T16:12Z",
-   "productive_min": 1
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSegzmGNKNarroVthLb",
+    "start_utc": "2026-12-03T16:12Z",
+    "end_utc": "2026-12-03T16:13Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: inspected the 5 outreach sends of 3 Dec 15:03-15:05Z in full (F343: clean, 7/7 tagged links land, claims on the pages, disclosure present); stopped: no-worthwhile-work; resume: monitor 17:03Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none (frontier F343 drop)",
+    "next": "no",
+    "wake_minutes": 30,
+    "next_due_utc": "2026-12-03T17:03Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 8.6,
+    "budget_used_hours_7d": 19.2,
+    "productive_min": 1,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "NEVER IDLE: inspect rota read; 'every outreach email sent' was past interval (5 new sends at 15:03-15:05Z after the F136 ones): opened and answered as F343, clean. Other rows within interval (I01/I05/I06/I07 3 Dec; I03 F334 timed 4 Dec 15:30Z; I02 8 Dec; monthly rows 1-2 Dec). Seven questions open (six L), timed from 4 Dec 06:00Z. Daily limits on new pages (4) and live-page improvements (3) used this Chicago day; post texts ready through 16 Dec; referrer email texts 5 ready. Search Console read of 2 Dec already recorded (skipped). Plan cooling until 18:44Z; sweeps from 18:47Z; backlog discovery resting until 22:48Z; package cut done today; ACQ-396/ACQ-484 wait on citation-host decision in t…",
+    "resume_when": "monitor 17:03Z; planner and sweeps from 18:44Z; backlog discovery 22:48Z; package cut 4 Dec 05:00Z; L questions 4 Dec 06:00Z; any new outreach send (inspect same day)",
+    "sweep_due_left": [],
+    "sessions_24h": 27,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 1,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f343"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeTFXZvSG2KH5RYFq5",
     "start_utc": "2026-12-03T15:27Z",
@@ -19473,65 +19525,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSb4dQ4dKape9YFcvQc",
-    "start_utc": "2026-11-30T16:11Z",
-    "end_utc": "2026-11-30T16:22Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: #119 confirmed live; #106/#109/#112 rebased on main per decision B, all suites pass, for the 1 Dec package. stopped: no-worthwhile-work; resume: sweep angles due 17:42Z",
-    "done": 1,
-    "changed": 4,
-    "tasks": "ACQ-323 done; ACQ-322 waiting_on_data (1 Dec package cut)",
-    "next": "no",
-    "wake_minutes": 50,
-    "next_due_utc": "2026-11-30T17:42Z",
-    "plan_due": false,
-    "saturated": [
-     "distribution",
-     "partnerships"
-    ],
-    "budget_used_hours_24h": 5.0,
-    "budget_used_hours_7d": 16.7,
-    "productive_min": 1,
-    "deliverables": [
-     "verification:#119"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Monitor done (0 genuine visitors, 0 tour requests, 0 replies, #119 merged+live). TOURS FIRST: (1) Facebook: 5 post texts ready through 7 Dec, distribution lane saturated; (2) referrers: 7 email drafts ready, 2 Gmail drafts already made today, partnerships saturated; (3) live-page improvements: 3 already today (VA #116, estate recovery #117, advance directive #118), and the GSC candidates (Medicare guide, preadmission screening title 28 Nov) were changed within 14 days; supervisor's optional holiday-visit sentence waits until who-to-call is live; (4) new pages: 2 today (rehab comparison + 6 AM routine). Planner not due (cooldown to 18:38Z); sweep angles publish-ready, freshness, competitor-g…",
-    "resume_when": "17:42Z when the sweep angles publish-ready, freshness and competitor-gaps fall due; 1 Dec 05:00Z package cut; a new Search Console read from Make",
-    "sweep_due_left": [],
-    "sessions_24h": 28,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-03T15:30Z",
+   "written_utc": "2026-12-03T16:13Z",
    "eligible_now": 0,
    "next_due": [
     {
