@@ -81,3 +81,12 @@ Commit 6f7436c on claude/guide-parent-driving-illinois, read in /tmp/reader-illi
 Reopened: the 1030.15(b) extra-dates deadline is "prior to the final day of the 10-day grace period", but the guide says "before that grace period ends"; change to "before the last day of that grace period" (sentence above), in build-guides.py and the built page.
 Reader: agent in cse_014eaiSehRZVPBhsE8EPdaa6
 Corrections applied: claude/guide-parent-driving-illinois eb11243 (PR #163), 2026-12-03, cse_014eaiSehRZVPBhsE8EPdaa6 (reader check reopening, C2 deadline)
+
+## Reader check 2026-12-03 (eb11243)
+
+Commit eb11243 on claude/guide-parent-driving-illinois, read in /tmp/reader-illinois-parent-unsafe-driving-family-report-check2. One sentence changed, identically in build-guides.py and _dist/guides/illinois-parent-unsafe-driving-family-report/index.html. Quotecheck: 16 quotations, 16 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 7 cited pages, 0 unreadable. 92 IAC 1030.15 fetched by the reader (HTTP 200) and read. No quotation, figure or link added or changed by this commit.
+
+- "If your parent tells the state before the last day of that grace period that they cannot attend for a medical reason, and sends a statement on official letterhead signed by a medical specialist, the state gives three more dates; this can happen twice, and after the final set no more dates are given." Source 92 IAC 1030.15(b) (Cite for Re-testing): "If the driver notifies the Department that he/she will be unable to appear on any of the three designated dates but prior to the final day of the 10-day grace period and provides a statement on official letterhead, signed by a competent medical specialist ... the Department shall issue three more dates ..."; second statement, again "prior to the final day of the 10-day grace period", brings "a final set of three dates"; "The driver may not request additional dates to appear for re-testing." Same scope (cited driver, Illinois, re-testing route); deadline now matches "prior to the final day"; two extensions and no further dates right.
+Corrections verified
+Reader: agent in cse_014eaiSehRZVPBhsE8EPdaa6
+Corrections verified: 2026-12-03, agent in cse_014eaiSehRZVPBhsE8EPdaa6 (checks of 6f7436c and eb11243)

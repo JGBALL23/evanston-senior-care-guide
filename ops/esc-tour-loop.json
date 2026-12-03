@@ -601,21 +601,6 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-03T06:42Z",
    "note": "3 Dec 2026: today's three live-page slots are used; takes a later slot (4 Dec has ACQ-464 and ACQ-465 first)."
-  },
-  {
-   "id": "ACQ-474",
-   "task": "Verify the corrections to illinois-parent-unsafe-driving-family-report",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:illinois-parent-unsafe-driving-family-report:eb11243",
-   "priority": 1,
-   "evidence": "commit eb11243 on claude/guide-parent-driving-illinois (PR #163)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-03T07:05Z"
   }
  ],
  "completed": [
@@ -12857,6 +12842,28 @@
    },
    "done_utc": "2026-12-03T07:05Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-474",
+   "task": "Verify the corrections to illinois-parent-unsafe-driving-family-report",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:illinois-parent-unsafe-driving-family-report:eb11243",
+   "priority": 1,
+   "evidence": "commit eb11243 on claude/guide-parent-driving-illinois (PR #163)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-03T07:05Z",
+   "result": "Fresh reader checked eb11243: the C2 sentence now says before the last day of that grace period, matching 1030.15(b); two-set limit matches; quotecheck 16/16. Corrections verified. PR #163 (head eb11243) is publish-ready after corrections with corrections verified: eligible for the package.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/illinois-parent-unsafe-driving-family-report.md"
+   },
+   "done_utc": "2026-12-03T07:06Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -12867,7 +12874,7 @@
   "picked": "ACQ-418 done, ACQ-419 done, ACQ-459 done, ACQ-460 done, ACQ-461 done, ACQ-462 done, ACQ-463 done, ACQ-466 done, ACQ-467 done, ACQ-464 waiting (4 Dec slot), ACQ-465 waiting, ACQ-468 waiting",
   "why": "Worked: PR #161 (who-to-call caregiver, emergency-bill and Premise Alert lines) and #162 (home health agency choice) built, reader-verified after 3 scope fixes, added to package #159; frontier F235-F240 answered, 3 tasks queued for 4 Dec slots"
  },
- "last_verified_action": "ACQ-473 done 2026-12-03T07:05Z: C2 deadline now reads before the last day of that grace period (1030.15(b) prior to the final day of the 10-day grace period), commit eb11243 on PR #163. Build…",
+ "last_verified_action": "ACQ-474 done 2026-12-03T07:06Z: Fresh reader checked eb11243: the C2 sentence now says before the last day of that grace period, matching 1030.15(b); two-set limit matches; quotecheck 16/16. …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -12902,7 +12909,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 3 Dec (one merge, 4 minutes): merge #159. It brings a named next step under the short answer on seven high-impression guides (#155), large image previews in Google (#156), images in the guides' structured data (#157), a screen-reader-tagged who-to-call PDF (#158) and, in the second cut, a stronger inspection-records guide: Care Compare stars with CMS's caution, the ombudsman, weekend staffing and IDPH's 2024 violation counts (#160, two reader checks; two date tests re-pinned) and, in the third cut, new help lines on the who-to-call guide and PDF: the caregiver's resource center, City emergency bill help and the police Premise Alert program (#161), plus how to choose and switch a home health agency (#162), each reader-verified. No form, consent, privacy, tracking or Westminster Place change. #154 is live since 03:30Z. After the merge the publish task puts it live by itself.",
+  "PACKAGE 3 Dec (one merge, 4 minutes): merge #159. It brings a named next step under the short answer on seven high-impression guides (#155), large image previews in Google (#156), images in the guides' structured data (#157), a screen-reader-tagged who-to-call PDF (#158) and, in the second cut, a stronger inspection-records guide: Care Compare stars with CMS's caution, the ombudsman, weekend staffing and IDPH's 2024 violation counts (#160, two reader checks; two date tests re-pinned) and, in the third cut, new help lines on the who-to-call guide and PDF: the caregiver's resource center, City emergency bill help and the police Premise Alert program (#161), plus how to choose and switch a home health agency (#162), and, in the fourth cut, a new guide for families worried about a parent's driving: the July 2026 Illinois law that lets close family ask the Secretary of State for a driver review, what follows, and renewal at 79, 81 and 87 (#163), each reader-verified. No form, consent, privacy, tracking or Westminster Place change. #154 is live since 03:30Z. After the merge the publish task puts it live by itself.",
   "A. Is (847) 570-3422 still Westminster Place's general line? It is printed in the privacy notice and as the home page fallback, but no Westminster Place page lists it today (checked 1 Dec, ops/research/phone-numbers-2026-12-01.md). Yes = nothing changes; no = say which number, and a review PR follows. 1 minute. Tried: every Westminster Place page and the site's own files; stopped by: a fact only you know.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec); two optional calls to offices that publish no email address: New Trier Township social services 847-446-8202 and Village of Northbrook 847-272-5050 about its Senior Housing Resources directory. Two web forms with texts ready: City of Evanston Aging Well Series presenter interest form (ops/proposals/evanston-aging-well-series-presenter.md, about 6 minutes) and Evanston Lighthouse Rotary's Contact Us form for a 20-minute talk (ops/proposals/evanston-lighthouse-rotary-talk.md, about 5 minutes).",
   "FOR THE OPERATOR (nothing for you to do): an indexing request in Search Console for /assisted-living-evanston/ (live with #91 since 28 Nov 21:30Z). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (tested 1 Dec, ACQ-379; all 13 emails sent 18-25 Nov went out that way, 9 from the second identity): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link from growth.json or ops/proposals, then open the sent copy and confirm no google.com/url. The six follow-ups in ops/proposals are rewritten as corrected first emails. Post texts for 2-10 Dec are ready in growth.json. ilga.gov: no browser check needed any more: the /legislation/ilcs/documents/ addresses redirect to /Documents/ for a browser and 404 only for a bare agent (I01, 1 Dec); the one dead statute link is fixed in #133."
@@ -13744,20 +13751,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSehRZVPBhsE8EPdaa6",
-   "utc": "2026-12-03T07:05Z",
+   "utc": "2026-12-03T07:10Z",
    "since_utc": "2026-12-03T06:46Z",
-   "productive_min": 6,
+   "productive_min": 7,
    "deliverables": [
     "guide:PR #163, commit db1612a",
     "review_packet:ops/reviews/illinois-parent-unsafe-driving-family-report.md",
     "correction:PR #163 commit 6f7436c",
     "verification:ops/reviews/illinois-parent-unsafe-driving-family-report.md",
-    "correction:PR #163 commit eb11243"
-   ],
-   "current": {
-    "what": "ACQ-474",
-    "since_utc": "2026-12-03T07:05Z"
-   }
+    "correction:PR #163 commit eb11243",
+    "verification:ops/reviews/illinois-parent-unsafe-driving-family-report.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
@@ -18720,8 +18724,8 @@
   "package": {
    "pr": 159,
    "branch": "claude/package-20261203-2",
-   "head": "a7ac545",
-   "cut_utc": "2026-12-03T06:41Z",
+   "head": "0dc8754",
+   "cut_utc": "2026-12-03T07:10Z",
    "contains": [
     155,
     156,
@@ -18729,7 +18733,8 @@
     158,
     160,
     161,
-    162
+    162,
+    163
    ],
    "batch": null,
    "accuracy": null,
@@ -18811,10 +18816,8 @@
     "outcome": "assets that, once Joseph publishes them, earn search visitors and tour-path clicks",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [
-     163
-    ],
-    "owner_open": 3,
+    "open_prs": [],
+    "owner_open": 2,
     "cooldown_until_utc": "2026-12-03T18:44Z",
     "last_planned_utc": "2026-12-03T06:44Z",
     "last_plan_result": "3 Dec 2026: Search Console read of 2 Dec (period 2-29 Nov, 40 queries) against 65 slugs on main and 75 on drafts and DEMAND.md: every query with impressions maps to a live guide (Medicare and assisted living -> does-medicare-pay-for-senior-care; VA caregiver -> va-caregiver-support-program; UAI scr…",
