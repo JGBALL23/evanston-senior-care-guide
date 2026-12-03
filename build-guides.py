@@ -849,6 +849,13 @@ SRC = {
                                   'Income Standards & Resource Limits (PDF)',
                                   'https://ilaging.illinois.gov/content/dam/soi/en/web/aging/ship/'
                                   'documents/medicaidincomeassetlimits.pdf'),
+    # Calling Medicare for a parent, 2026-12-03 (ESCG worker ACQ-538). Read 3 December 2026.
+    "cms_10106": ('CMS \u2014 Form CMS-10106, Authorization to Disclose Personal Health Information (03/2026)',
+                  'https://www.cms.gov/medicare/cms-forms/cms-forms/downloads/cms10106.pdf'),
+    "medicare_11441": ('Medicare.gov \u2014 Talking with a Friend\u2019s or Family Member\u2019s Doctor During an Appointment (CMS Product No. 11441, 04/2025)',
+                       'https://www.medicare.gov/publications/11441-talking-with-a-friends-or-family-members-doctor-during-an-appointment.pdf'),
+    "medicare_talk": ('Medicare.gov \u2014 Talk to someone',
+                      'https://www.medicare.gov/talk-to-someone'),
 }
 
 
@@ -13249,7 +13256,105 @@ GUIDES = [
             ]),
         ],
     },
-]
+    {
+        "slug": "call-medicare-for-parent-authorization",
+        "bridge": ("Getting Medicare to talk to you is a different question from "
+                   "knowing what kind of care your parent now needs."),
+        "reviewed": "2026-12-03",
+        "title": "Can I Call Medicare for My Parent? Permission and the CMS-10106 Form",
+        "h1": "Can I call Medicare for my parent? How a family member gets permission",
+        "desc": ("1-800-MEDICARE talks to you about a parent only with their verbal "
+                 "permission on the call or a signed authorization. How each works."),
+        "intent": "can I call Medicare on behalf of my parent authorization form CMS-10106",
+        "answer": ("<strong>Only with your parent&rsquo;s permission.</strong> "
+                   "Medicare&rsquo;s fact sheet for family members says: &ldquo;Medicare "
+                   "can only give you personal health information about your friend or "
+                   "family member if they give verbal permission while you&rsquo;re on the "
+                   "phone with Medicare or if they&rsquo;ve added you as an authorized "
+                   "representative.&rdquo; Your parent adds you with the form "
+                   "&ldquo;Authorization to Disclose Personal Health Information&rdquo; "
+                   "(CMS-10106). Done online in your parent&rsquo;s Medicare.gov account, "
+                   "you can call for them straight away; on paper by post, the fact sheet "
+                   "says you will generally need to wait a few weeks."),
+        "sources": srcs("medicare_11441", "cms_10106", "medicare_talk"),
+        "body": [
+            ("The quickest way: your parent on the call", [
+                "<p>If your parent can join the call, they can give "
+                "1-800-MEDICARE permission out loud to talk to you. The fact sheet "
+                "says 1-800-MEDICARE (1-800-633-4227) gives Medicare information 24 "
+                "hours a day, including weekends, and to have your parent&rsquo;s "
+                "Medicare card ready when you call. TTY users can call "
+                "1-877-486-2048. Medicare.gov&rsquo;s Talk to someone page says you "
+                "can talk or live chat with a real person &ldquo;24 hours a day, 7 "
+                "days a week (except some federal holidays.)&rdquo;</p>",
+            ]),
+            ("For ongoing help: the authorization form", [
+                "<p>The form says: &ldquo;By law, you must give 1-800-MEDICARE "
+                "permission in writing before 1-800-MEDICARE can share any information "
+                "with someone other than you.&rdquo; On it your parent names up to two "
+                "people or organizations (more can be listed on the back), chooses "
+                "&ldquo;Any information&rdquo; or limited information (such as "
+                "Medicare eligibility, claims, health and drug plan enrollment, or "
+                "premium payments), and chooses whether the permission lasts "
+                "indefinitely or only between a start and an end date. The form adds "
+                "that your state may have different limits on how long Medicare can "
+                "share the information.</p>",
+                "<p>There are two ways to send it. Online: the form says to log in to "
+                "your parent&rsquo;s secure Medicare.gov account &ldquo;For faster "
+                "service&rdquo;, and the fact sheet says that if you choose this "
+                "option, &ldquo;you can immediately call and talk on behalf of your "
+                "friend or family member.&rdquo; By post: the signed form goes to "
+                "1-800-MEDICARE Written Authorization Dept., PO Box 1270, Lawrence, KS "
+                "66044, and the fact sheet says you will generally need to wait a few "
+                "weeks before you can call for your parent. You can also call "
+                "1-800-MEDICARE for help with the form; the fact sheet says the "
+                "representative will then mail the completed form to your parent to "
+                "sign and return.</p>",
+                "<p>Your parent can cancel the permission at any time by writing to "
+                "the same address, the form says; information already released under "
+                "it is not taken back.</p>",
+                "<p>After a parent has died, the same form can be used to get their "
+                "information if you have the legal right to it, for example as "
+                "executor; the form says to include a copy of the legal "
+                "documentation that gives you that authority.</p>",
+            ]),
+            ("What the permission does not do", [
+                "<p>The form gives permission to 1-800-MEDICARE to share your "
+                "parent&rsquo;s information with you. Logging in to your parent&rsquo;s "
+                "Medicare.gov account is separate: the fact sheet says your parent "
+                "must give you permission to log into it, and describes how to add a "
+                "representative under &ldquo;My representatives&rdquo; in the account "
+                "settings. Talking to your parent&rsquo;s doctor is separate again: "
+                "the fact sheet says the doctor must get your parent&rsquo;s permission "
+                "to talk to you about their care.</p>",
+                "<p>Both Medicare sources used here speak only of 1-800-MEDICARE. "
+                "They do not say whether a Medicare Advantage plan or a drug plan "
+                "accepts this permission, so if your parent is in one, call the "
+                "number on the plan card and ask what it needs.</p>",
+                "<p>If someone signs the form for your parent as a personal "
+                "representative, the form asks for a copy of the paperwork that shows "
+                "they can act for the person, &ldquo;like a Power of Attorney&rdquo;. "
+                "Making health care decisions for a parent is a different matter, set "
+                "by Illinois law: see "
+                '<a href="/guides/illinois-advance-directive-power-of-attorney/">Does '
+                "my parent need a power of attorney for health care in Illinois?</a> "
+                "and, for money, "
+                '<a href="/guides/illinois-power-of-attorney-for-property/">the '
+                "power of attorney for property</a>.</p>",
+            ]),
+            ("Free help choosing or checking a plan", [
+                "<p>Medicare.gov&rsquo;s Talk to someone page lists the State Health "
+                "Insurance Assistance Programs (SHIP) for free counselling on choosing "
+                "a plan, reviewing coverage, costs, appeals and complaints. In "
+                "Illinois that programme is described in "
+                '<a href="/guides/illinois-senior-health-insurance-program/">who can '
+                "help your parent choose a Medicare plan for free</a>.</p>",
+                "<p>If the calls to Medicare are part of a larger change, such as a "
+                "parent who needs more help at home, the "
+                '<a href="/">six-question assessment</a> is a place to start.</p>',
+            ]),
+        ],
+    },]
 
 
 # --------------------------------------------------------------------------
@@ -13516,7 +13621,7 @@ RELATED = {
         "illinois-nursing-home-resident-rights"],
     "illinois-power-of-attorney-for-property": [
         "illinois-advance-directive-power-of-attorney",
-        "illinois-parent-refuses-to-move-guardianship",
+        "call-medicare-for-parent-authorization",
         "illinois-nursing-home-responsible-party"],
     # 2026-11-30: the care cost calculator replaces the Medicare guide here
     # (the Medicare guide is still named from other guides).
@@ -13583,7 +13688,7 @@ RELATED = {
     "illinois-senior-health-insurance-program": [
         "illinois-fide-snp-explained",
         "medicare-hospice-benefit-explained",
-        "illinois-medicare-savings-program"],
+        "call-medicare-for-parent-authorization"],
     "illinois-nursing-home-resident-rights": [
         # 2026-11-30 (ESCG worker, ACQ-322): keep the bed-hold guide (#110) and
         # add nursing-homes-evanston (#105). Exactly three are required, so the
@@ -13797,6 +13902,14 @@ RELATED = {
         "illinois-medicaid-look-back-period",
         "illinois-medicaid-estate-recovery",
         "assisted-living-money-runs-out-illinois"],
+    # 2026-12-03 (ESCG worker ACQ-542): calling Medicare for a parent. Named
+    # from the SHIP guide (replacing the Medicare Savings Program guide, which
+    # keeps 3 inbound) and the property power of attorney guide (replacing the
+    # guardianship guide, which keeps 2).
+    "call-medicare-for-parent-authorization": [
+        "illinois-advance-directive-power-of-attorney",
+        "illinois-power-of-attorney-for-property",
+        "illinois-senior-health-insurance-program"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -14494,6 +14607,11 @@ CARDS = {
         "How Illinois HFS treats the home while lived in, while listed for "
         "sale, and after it actually sells, read off the state's own "
         "resource and long-term-care eligibility rules."),
+    "call-medicare-for-parent-authorization": (
+        "Medicare",
+        "Can I call Medicare for my parent?",
+        "1-800-MEDICARE needs your parent's verbal permission or the CMS-10106 "
+        "form; online, you can call straight away."),
 }
 
 
