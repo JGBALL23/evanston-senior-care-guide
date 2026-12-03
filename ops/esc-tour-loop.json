@@ -13494,10 +13494,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-03T09:44Z",
-  "event": "Make controller: completion of cse_014eaiSbJiEERrLNmhbrTeCx",
-  "picked": "ACQ-483 done, ACQ-484 waiting_on_owner, ACQ-485 done, ACQ-393 done, ACQ-486 done, ACQ-487 done, ACQ-488 done",
-  "why": "Worked: PR #165 Medicare guide local link, PR #166 move-in steps guide (reader-verified), live audit holds, package #159 recut twice"
+  "utc": "2026-12-03T10:43Z",
+  "event": "Make controller: completion of cse_014eaiSbmDfvsNvz8nFdjTGV",
+  "picked": "ACQ-489 waiting_on_data (package #159 merged; live check 12:45Z), ACQ-490 done, ACQ-491 done, ACQ-492-500 waiting_on_data (new, for their 28-day or live-page windows), ACQ-043/421/451/455/464/478/494 widened",
+  "why": "Worked: PR #167 (Medicare guide headings, sixth SNF condition; two readers verified) cut into package #168; 53 frontier questions answered; 9 sourced live-page additions queued or widened; stopped: no-worthwhile-work; resume: 12:45Z #159 live check"
  },
  "last_verified_action": "ACQ-491 done 2026-12-03T10:00Z: Second independent reader (agent in this session) checked every line commits e0d28eb and 65c2913 changed on does-medicare-pay-for-senior-care (PR #167): six ch…",
  "last_stop": {
@@ -14391,19 +14391,136 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScRfyH4YksxzjLfbN7",
-   "utc": "2026-12-03T10:42Z",
-   "since_utc": "2026-12-03T09:45Z",
-   "productive_min": 53,
-   "deliverables": [
-    "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
-    "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+    "start_utc": "2026-12-03T09:45Z",
+    "end_utc": "2026-12-03T10:43Z",
+    "launch": "completion of cse_014eaiSbmDfvsNvz8nFdjTGV",
+    "outcome": "Worked: PR #167 (Medicare guide headings, sixth SNF condition; two readers verified) cut into package #168; 53 frontier questions answered; 9 sourced live-page additions queued or widened; stopped: no-worthwhile-work; resume: 12:45Z #159 live check",
+    "done": 2,
+    "changed": 30,
+    "tasks": "ACQ-489 waiting_on_data (package #159 merged; live check 12:45Z), ACQ-490 done, ACQ-491 done, ACQ-492-500 waiting_on_data (new, for their 28-day or live-page windows), ACQ-043/421/451/455/464/478/494 widened",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-03T12:45Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 8.5,
+    "budget_used_hours_7d": 19.2,
+    "productive_min": 53,
+    "deliverables": [
+     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
+     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Package #159 merged 09:46Z: all 11 PRs merged, lanes cleared, live check queued (ACQ-489). Second cut: #168 holds #167. Frontier F279-F331 answered (act: F279 PR #167, F284 podcast pitch, F292 Levy SHIP, F294 HelpLine language, F297 Care Connections, F300 funeral-home note, F303 LTC Partnership, F305 rehab audit holds + 2027 IRF figures, F308/F321 medical rides, F309 Medicaid home and assets, F313 Evanston congregate meals closed, F315 levels page, F318 medication line, F319 oxygen; watch: F280, F283 (Trends blocked), F286, F293, F310, F311, F327; the rest drop with reasons). Quality: orphaned recommended additions (ACQ-495, ACQ-496). Sweeps: none due (page-ladder 4 Dec 06:58Z, publish-read…",
+    "resume_when": "12:45Z: package #159 live check (ACQ-489); 13:00Z: F332 outside-link inspection; 15:00Z: VA pension rates (ACQ-076); 17:03Z monitor; 4 Dec 05:00Z package cut and 06:00Z live-page slots",
+    "sweep_due_left": [],
+    "sessions_24h": 23,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 54,
+     "avenue_classes": [
+      "frontier",
+      "quality"
+     ],
+     "tasks_added": 11,
+     "concluded": {
+      "utc": "2026-12-03T10:43Z",
+      "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+      "explorations": 54,
+      "avenue_classes": [
+       "frontier",
+       "quality"
+      ],
+      "tasks_added": 11,
+      "skipped": "This session recorded 53 frontier answers that were themselves channels, search and needs investigations (podcasts, funeral homes, Patch, event platforms, AARP, neighborhood associations, planners, t…",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f331",
+      "frontier-f330",
+      "frontier-f329",
+      "frontier-f328",
+      "frontier-f327",
+      "frontier-f326",
+      "frontier-f325",
+      "frontier-f324",
+      "frontier-f323",
+      "frontier-f322",
+      "frontier-f321",
+      "frontier-f320",
+      "frontier-f319",
+      "frontier-f318",
+      "frontier-f317",
+      "frontier-f316",
+      "frontier-f315",
+      "frontier-f314",
+      "frontier-f313",
+      "frontier-f312",
+      "frontier-f311",
+      "frontier-f310",
+      "frontier-f309",
+      "frontier-f308",
+      "frontier-f307",
+      "frontier-f306",
+      "frontier-f305",
+      "frontier-f304",
+      "frontier-f303",
+      "frontier-f302",
+      "frontier-f301",
+      "frontier-f300",
+      "frontier-f299",
+      "frontier-f298",
+      "frontier-f297",
+      "frontier-f296",
+      "frontier-f295",
+      "frontier-f294",
+      "frontier-f293",
+      "frontier-f292",
+      "frontier-f291",
+      "frontier-f290",
+      "frontier-f289",
+      "frontier-f288",
+      "frontier-f287",
+      "frontier-f286",
+      "frontier-f285",
+      "frontier-f284",
+      "frontier-f283",
+      "frontier-f282",
+      "frontier-f281",
+      "frontier-f280",
+      "frontier-f279"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbmDfvsNvz8nFdjTGV",
     "start_utc": "2026-12-03T09:07Z",
@@ -19372,62 +19489,16 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSao23oSz82u9bb61X7",
-    "start_utc": "2026-11-30T10:12Z",
-    "end_utc": "2026-11-30T10:17Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: #105 rebased onto main with both related links kept and cut into second package #119; #106 stack hit a second related-link clash (decision B); stopped: no-worthwhile-work; resume: supervisor answer to B, or 15:00Z due tasks",
-    "done": 0,
-    "changed": 3,
-    "tasks": "ACQ-322 waiting_on_owner (part 1 done: #105 -> #119)",
-    "next": "no",
-    "wake_minutes": 253,
-    "next_due_utc": "2026-11-30T15:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.8,
-    "budget_used_hours_7d": 16.5,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ACQ-322 worked (main merged into #105 with keep-both RELATED; second cut #119; #106 merge aborted on a new same-line RELATED clash with #110, put to the supervisor as B). TOURS FIRST: (1) Facebook: six post texts already ready for the operator through 7 Dec, no open slot; (2) referrers: two follow-up Gmail drafts made today (Morton Grove, North Shore Senior Center), daily limit of 2 reached, who-to-call page not live yet to offer; (3) live pages: three improved this Chicago day (#118 advance directive title, #116 VA homes, #117 estate recovery), daily limit 3 reached; does-medicare-pay-for-senior-care (781 impressions, 0 clicks) was changed within 14 days (PJ01, Medigap caveat 28 Nov); (4) …",
-    "resume_when": "Supervisor answer to decision B (then rebase #106/#109/#112), ACQ-238 and ACQ-243 due 15:00Z, monitor 16:29Z, sweeps from 17:42Z, package cut 1 Dec 05:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 25,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-03T09:44Z",
+   "written_utc": "2026-12-03T10:43Z",
    "eligible_now": 1,
    "next_due": [
+    {
+     "utc": "2026-12-03T12:45Z",
+     "what": "ACQ-489"
+    },
     {
      "utc": "2026-12-03T15:00Z",
      "what": "ACQ-076"
@@ -19447,10 +19518,6 @@
     {
      "utc": "2026-12-03T18:47Z",
      "what": "sweep angle publish-ready"
-    },
-    {
-     "utc": "2026-12-03T18:50Z",
-     "what": "sweep angle asset-gaps"
     }
    ]
   },
@@ -21788,16 +21855,15 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after an empty conclusion discovery rests 12 hours, doubling to 96.",
    "last_conclusion": {
-    "utc": "2026-12-03T09:44Z",
-    "run": "cse_014eaiSbmDfvsNvz8nFdjTGV",
-    "explorations": 8,
+    "utc": "2026-12-03T10:43Z",
+    "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+    "explorations": 54,
     "avenue_classes": [
      "frontier",
-     "needs",
      "quality"
     ],
-    "tasks_added": 3,
-    "skipped": null,
+    "tasks_added": 11,
+    "skipped": "This session recorded 53 frontier answers that were themselves channels, search and needs investigations (podcasts, funeral homes, Patch, event platforms, AARP, neighborhood associations, planners, t…",
     "rest_hours": 0
    }
   },
@@ -29891,5 +29957,5 @@
    ]
   }
  },
- "next_discovery": "New drafts guide incontinence-supplies-medicare-medicaid-illinois (661db05) is reviewed and its corrections verified: the publish-ready sweep (18:47Z) ports it into the next publish batch. The low-vision topic waits in DEMAND.md Open for the 6 AM routine. ACQ-076 VA rates recheck 15:00Z; ACQ-478 opens after PR #161 merges. Package #159 waits on the supervising session."
+ "next_discovery": "Next: 12:45Z live check of package #159 (ACQ-489; publish task runs 12:27Z); 13:00Z F332 outside-link inspection of the pages #159 changed; 15:00Z VA pension rates (ACQ-076, not posted at 10:30Z); monitor 17:03Z; package cut 4 Dec 05:00Z with #168 (#167 Medicare headings, reader-verified) and the 4 Dec live-page slots (ACQ-420-423, 464, 465, 468, 478, now widened with Care Connections, HelpLine language help, home and asset rules). Queued for later windows: ACQ-492-500. Waiting on Joseph: alz.org host (ACQ-396), CFPB/HUD hosts (ACQ-484), the phone line (A), ONLY YOU items incl. new map items F284a (podcast) and F300a (funeral home note)."
 }
