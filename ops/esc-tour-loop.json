@@ -13822,9 +13822,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScmiioyvGKQtcMtwcp",
-   "utc": "2026-12-03T08:31Z",
+   "utc": "2026-12-03T08:33Z",
    "since_utc": "2026-12-03T08:12Z",
-   "productive_min": 10,
+   "productive_min": 12,
    "deliverables": [
     "verification:ops/reviews/live/illinois-advance-directive-power-of-attorney.md",
     "verification:ops/reviews/live/illinois-advance-directive-power-of-attorney.md",
@@ -19486,6 +19486,28 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T08:33Z",
+     "run": "cse_014eaiScmiioyvGKQtcMtwcp",
+     "key": "frontier-f259",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "3 Dec 2026: hhs.gov refused every attempt from this environment (advisory PDF, Surgeon General connection page, HHS press release: HTTP 403 Access Denied; WebFetch 403). Not read, so nothing applied. Watch: reopen in a session that can read hhs.gov or when an official copy on a readable host is found. Note ops/strateg…",
+     "verdict": "watch"
+    },
+    {
+     "utc": "2026-12-03T08:32Z",
+     "run": "cse_014eaiScmiioyvGKQtcMtwcp",
+     "key": "frontier-f256",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 4,
+     "added": 0,
+     "result": "3 Dec 2026: read Northwestern HALAB Hearing Loss Support, NUCASLL Community Hearing Screenings, HLAA Chicago North Shore (home, local support, additional resources, contact, hospital safety); Audibel Evanston blocked (Cloudflare). No clinic keeps a community resource list; HLAA CNS lists hearing organizations only, co…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-03T08:17Z",
      "run": "cse_014eaiScmiioyvGKQtcMtwcp",
      "key": "frontier-f258",
@@ -21106,27 +21128,6 @@
      "added": 0,
      "result": "Read 3 Dec 2026: Heath brothers' NPR interview transcript (nhpr.org, 19 Feb 2007; six principles, curse of knowledge) and heathbrothers.com book and resources pages (SUCCESs PDF and chapter need an account: not read). Applied to the next two post texts: P-1203-OEP already simple, concrete, credible (no change); P-HP-1…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T00:35Z",
-     "run": "cse_014eaiSdei4zfJPK3orpgSSv",
-     "key": "frontier-f114",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "Read 3 Dec 2026: every outside href on main 2b35400 (live since 2 Dec 12:31Z with package #143), 239 addresses opened with a browser agent, titles read, redirects compared; ilga.gov (31) with the verified Sectigo chain. Clean: 0 dead, 0 wrong page, 0 soft 404; redirects are the same-document ones of 1 Dec. Nothing to …",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T00:20Z",
-     "run": "cse_014eaiSdG4YwCJNGLfCF2J8k",
-     "key": "needs-dementia-caregiver-support-allowed-source",
-     "avenue": "needs",
-     "lane": null,
-     "candidates": 1,
-     "added": 1,
-     "result": "Read 3 Dec 2026: cityofevanston.org Dementia Friendly Evanston Resources (rendered in a browser; memory cafes, support groups, adult day); search results for Evanston dementia caregiver groups (library and Community Resource Finder listings, not allowed hosts); main _dist for both memory care guides (no support-group,…"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -26392,9 +26393,14 @@
      "evidence": "No question or map item has read audiology or hearing clinics; the who-to-call printable is live (1 Dec 2026) and wants referrers whose waiting rooms hold older adults and their families.",
      "output": "A verdict per clinic (act with one prepared email text for the operator, watch or drop).",
      "why": "S11: reach. A clinic most of whose patients are older adults is a referrer outside the senior-living field the notes have covered.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T08:13Z",
-     "added_by": "cse_014eaiScmiioyvGKQtcMtwcp"
+     "added_by": "cse_014eaiScmiioyvGKQtcMtwcp",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T08:32Z",
+     "run": "cse_014eaiScmiioyvGKQtcMtwcp",
+     "added": 0,
+     "result": "3 Dec 2026: read Northwestern HALAB Hearing Loss Support, NUCASLL Community Hearing Screenings, HLAA Chicago North Shore (home, local support, additional resources, contact, hospital safety); Audibel Evanston blocked (Cloudflare). No clinic keeps a community resource list; HLAA CNS lists hearing organizations only, contact by web form, newsletter address is for subscriptions. Watch: HLAA CNS monthly meetings (North Shore Senior Center) as a talk venue once one of Joseph's two waiting talks is given. Clinics: drop. Note ops/strategy/F256-hearing-care.md."
     },
     {
      "id": "F257",
@@ -26438,9 +26444,14 @@
      "evidence": "No question or note has read a public-health advisory on isolation; winter months and holiday visits are on the strategy calendar as moments families notice changes in a parent.",
      "output": "A post text in growth.json (no fear, no urgency, official facts only), a sentence for a guide's next review round, or 'nothing to apply'.",
      "why": "Noticing a parent's isolation is a common first trigger of a senior-living conversation; a careful, sourced post reaches families before they search.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T08:13Z",
-     "added_by": "cse_014eaiScmiioyvGKQtcMtwcp"
+     "added_by": "cse_014eaiScmiioyvGKQtcMtwcp",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T08:33Z",
+     "run": "cse_014eaiScmiioyvGKQtcMtwcp",
+     "added": 0,
+     "result": "3 Dec 2026: hhs.gov refused every attempt from this environment (advisory PDF, Surgeon General connection page, HHS press release: HTTP 403 Access Denied; WebFetch 403). Not read, so nothing applied. Watch: reopen in a session that can read hhs.gov or when an official copy on a readable host is found. Note ops/strategy/F259-isolation-advisory.md."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
