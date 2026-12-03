@@ -20739,6 +20739,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T19:51Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f465",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: read centralstreetneighbors.com home and contact (curl): a land-use and neighborhood advocacy association; member posts on zoning, planning and development; topic list has no aging, health or caregiving; one general email. Off topic for a senior-care guide and would read as promotion; no resource list or n…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T19:50Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f464",
@@ -22372,17 +22383,6 @@
      "added": 1,
      "result": "3 Dec 2026: no Evanston neighborhood association or block club newsletter with a seniors' resource route found (search results were City pages; ward newsletters under F57). Side finding on the City's Senior Social Services page: Evanston's Senior Congregate Meal Program closed in August 2026 (nearest alternative Niles…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T10:29Z",
-     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
-     "key": "frontier-f312",
-     "avenue": "frontier",
-     "lane": "search",
-     "candidates": 0,
-     "added": 0,
-     "result": "3 Dec 2026: read IDoA nutrition page (meals for 'older adults age 60+') and the live meals guide: title asks the question, description and short answer state 60+ and no published income limit or fee, and how to start. The query is national at position 58.8: rank, not answer. Clean. Note ops/strategy/F312-meals-eligibi…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -31178,9 +31178,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'central street' appears once in passing in the loop file and in no note in ops/strategy (contents checked); a 3 Dec web search showed the association passing along an Evanston RoundTable survey to its members, i.e. it relays other organizations' notices. Neighborhood associations were mentioned in F360 (Putnam) but this one was not read.",
      "output": "An organization added to the referral map with its route, one email text for the operator if a route is published, or 'not applied' with the reason.",
      "why": "REACH: a neighborhood association that relays notices reaches many older homeowners in north Evanston directly, by name of their own street.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T19:46Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T19:51Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 0,
+     "result": "3 Dec 2026: read centralstreetneighbors.com home and contact (curl): a land-use and neighborhood advocacy association; member posts on zoning, planning and development; topic list has no aging, health or caregiving; one general email. Off topic for a senior-care guide and would read as promotion; no resource list or notices section. Reopen if it starts a residents' services or notices section. Note ops/strategy/F465-central-street-neighbors.md."
     },
     {
      "id": "F466",
@@ -31238,6 +31243,18 @@
      "evidence": "Keyword search 3 Dec 2026: 'PEMAT' and 'suitability assessment' appear in no question and no note in ops/strategy (contents checked); AHRQ was read for other topics (teach-back, health literacy toolkit), not for scoring printables.",
      "output": "A task for one printable fix, or 'not applied' with the reason.",
      "why": "The printables are what organizations are asked to hand out; a sheet that scores well on understandability and actionability is one a professional will keep handing out.",
+     "status": "open",
+     "added_utc": "2026-12-03T19:51Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F471",
+     "priority": 3,
+     "lever": "company: Evanston Public Library homebo…",
+     "question": "LEARN. COMPANY (Evanston Public Library's own public pages on its service for homebound residents, e.g. books delivered at home or to senior buildings, read as the adult child of a homebound parent): who qualifies, how a family signs a parent up, which senior buildings or residences it visits, and whether delivered items can include free community information (a flyer rule) or the program publishes a resource list. Public pages only; nothing is sent.",
+     "evidence": "Keyword search 3 Dec 2026: 'homebound' appears in task text only for Meals on Wheels and Medicare home health, and 'books by mail' and 'outreach services' nowhere (contents checked); the library was read for its bulletin boards (F204), programs (L08, L10) and directory (F384), not its homebound service.",
+     "output": "A dated rule line in ops/strategy/inspect-log.md, an organization added to the referral map with its route, or 'not applied' with the reason.",
+     "why": "REACH: a library service that visits homebound older residents reaches exactly the parents whose families are weighing more care.",
      "status": "open",
      "added_utc": "2026-12-03T19:51Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
