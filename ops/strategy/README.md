@@ -191,3 +191,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F537 library one-to-one sessions, 3 Dec 2026: watch (visit length is a fact only Joseph can state)
 - F538 Upstream (Heath), 3 Dec 2026: watch (R.U.O.K. check-ins found only in news; reopens on a City page)
 - F539 veterinary end-of-life pages, 3 Dec 2026: drop (the assessment-first mechanism is already ours)
+- F540 weak ties (Granovetter), 3 Dec 2026: act, pass-on line added to P-WNK-1206
