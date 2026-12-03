@@ -7606,7 +7606,8 @@ GUIDES = [
         "slug": "illinois-memory-care-assisted-living",
         "bridge": ("Knowing what Illinois requires of a memory care setting is a "
                    "different question from knowing whether your parent needs one yet."),
-        "reviewed": "2026-11-26",
+        "reviewed": "2026-12-03",
+        "listed": "2026-11-26",
         "title": "Memory Care in Illinois Assisted Living: What the State Requires",
         "h1": "What does Illinois require of memory care in an assisted living community?",
         "desc": ("Who licenses memory care in Illinois assisted living, the dementia "
@@ -7625,7 +7626,7 @@ GUIDES = [
                    "offering specialised dementia care must disclose information "
                    "about their program to the agency that licenses them. Those are "
                    "the facts you can check before a tour."),
-        "sources": srcs("idph_alz_plan", "idph_al_div"),
+        "sources": srcs("idph_alz_plan", "idph_al_div", "evanston_dementia"),
         "body": [
             ("Who licenses memory care in Illinois assisted living", [
                 "<p>IDPH&rsquo;s Division of Assisted Living is "
@@ -7716,6 +7717,19 @@ GUIDES = [
                 "availability of even costly assisted living facilities (ALFs) with "
                 "dementia care does not meet the demand.&rdquo; If memory care is "
                 "likely, it is worth visiting communities early.</p>",
+            ]),
+            ("Support for you while you decide, in Evanston", [
+                "<p>Choosing memory care is easier with people who have been "
+                "through it. The City of Evanston&rsquo;s Dementia Friendly Evanston "
+                "Resources page lists a weekly virtual memory caf&eacute; on Thursday "
+                "afternoons that needs no registration, a monthly in-person memory "
+                "caf&eacute; on the third Saturday at the Robert Crown Community "
+                "Center (register by calling 847-448-8630), adult day programmes, "
+                "and caregiver and family "
+                "support groups, which it says are held virtually for now. If you "
+                "need a break while you look, "
+                '<a href="/guides/evanston-respite-care/">respite care in Evanston</a> '
+                "explains where to start, including adult day services.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>For how memory care differs from assisted living and skilled "
