@@ -13035,15 +13035,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd49BhSq5BA8C72iLR",
-   "utc": "2026-12-03T03:03Z",
+   "utc": "2026-12-03T03:04Z",
    "since_utc": "2026-12-03T02:27Z",
-   "productive_min": 39,
+   "productive_min": 41,
    "deliverables": [
     "publish_pr:#154",
     "research_report:ops/research/high-intent-referrers-2026-12-03.md",
     "pr:#155",
     "verdict:check-guides.js:1575"
-   ]
+   ],
+   "current": {
+    "what": "explore:frontier:F151",
+    "since_utc": "2026-12-03T03:04Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-02T17:13Z"
@@ -18531,6 +18535,28 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T03:04Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "key": "frontier-f150",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: searched for Ogilvy's own text on headlines (Confessions of an Advertising Man, 1963; Ogilvy on Advertising, 1983). Both are copyrighted books; no publisher or author page with the chapter text was found, only secondary summaries and quote pages (Copyblogger, ReferralCandy, swipe files, a Substack book clu…",
+     "verdict": "watch"
+    },
+    {
+     "utc": "2026-12-03T03:04Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "key": "frontier-f149",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: two web searches for District 65 (Evanston/Skokie) and ETHS community-flyer or Peachjar routes found no District 65 or ETHS page; the results were other districts' published policies: Monroe SD (approval 'only to nonprofit organizations and government entities'), Seattle Public Schools (school-parent group…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T03:02Z",
      "run": "cse_014eaiSd49BhSq5BA8C72iLR",
      "key": "needs-public-questions-evanston-north-shore-dec",
@@ -20143,28 +20169,6 @@
      "added": 1,
      "result": "Read 1 Dec 2026: Seth Godin, 'Permission Marketing' (seths.blog, 31 Jan 2008) and 'Ten years of Permission Marketing' (6 May 2009); his free chapters need a sign-up (not read). Our only opt-in is a self-set calendar reminder for Mon 11 Jan 2027 (homepage, assessment result, holiday-visit guide; live .ics read today, l…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-01T17:49Z",
-     "run": "cse_014eaiSaav2uWGhY6KsYcgRo",
-     "key": "frontier-l06",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "Read 1 Dec 2026: Google Search Central 'Influencing your title links' and 'Control your snippets in search results'; main _dist title, h1, og:title, description and robots of the ten pages with the most impressions (Make read of 25 Nov), plus a duplicate scan of every title and description in _dist. All ten follow Goo…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-01T17:48Z",
-     "run": "cse_014eaiSaav2uWGhY6KsYcgRo",
-     "key": "frontier-l05",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 1 Dec 2026: the search results list for 'does medicare cover assisted living' (AARP, Healthline, Humana, Care.com, NerdWallet, GoodRx, Caring, NCOA, UHC, Aetna and others; not Google's order); NCOA's article (7 Apr 2026) and Healthline's (updated 1 Jul 2025) read in full; AARP and Caring refused (403), NerdWallet…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -23609,9 +23613,14 @@
      "evidence": "No note has read school flyer routes; F108 read ETHS as a visit-booking example, not its community flyers; the owner wants reach to adult children near Evanston (2 Dec).",
      "output": "A verdict (act with an ONLY YOU line if a form or fee is involved, watch or drop).",
      "why": "Reach: the sandwich generation sits in school parent lists.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T03:03Z",
-     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR"
+     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T03:04Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "added": 0,
+     "result": "3 Dec 2026: two web searches for District 65 (Evanston/Skokie) and ETHS community-flyer or Peachjar routes found no District 65 or ETHS page; the results were other districts' published policies: Monroe SD (approval 'only to nonprofit organizations and government entities'), Seattle Public Schools (school-parent group, another nonprofit or a government entity), Churchill CSD (for-profit vendors 'will be denied'), Las Virgenes (IRS nonprofit letter required), Peachjar's Community Free tier (one posting per 30 days, nonprofits). Illinois districts number this board policy 8:25 (Advertising and …"
     },
     {
      "id": "F150",
@@ -23621,9 +23630,14 @@
      "evidence": "Post texts in growth.json ready for 3-10 Dec; Facebook landings 0-10 a day in the scoreboard (26 Nov-2 Dec); no note has read advertising copy rules.",
      "output": "Note; one post text rewritten in growth.json, or 'nothing to apply' with the rule.",
      "why": "Facebook is the main source of visitors; the first line decides the click.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T03:03Z",
-     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR"
+     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T03:04Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "added": 0,
+     "result": "3 Dec 2026: searched for Ogilvy's own text on headlines (Confessions of an Advertising Man, 1963; Ogilvy on Advertising, 1983). Both are copyrighted books; no publisher or author page with the chapter text was found, only secondary summaries and quote pages (Copyblogger, ReferralCandy, swipe files, a Substack book club) repeating 'five times as many people read the headline as read the body copy' and 'Never use tricky or irrelevant headlines'. LEARN.md requires the source itself, not a summary, so nothing is applied. Looked at the 19 ready post texts in growth.json: each already opens with th…"
     },
     {
      "id": "F151",
