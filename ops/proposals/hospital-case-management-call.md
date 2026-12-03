@@ -20,3 +20,8 @@ Not used: named staff addresses, the media contacts, the Swedish Hospital CARE p
 
 ## After the call
 If an email address is given, tell the supervising session; the worker then writes a one-paragraph email text for the operator (Gmail's own window, plain links).
+
+## Optional third call (added 3 Dec 2026, F353)
+Endeavor Health Neurosciences Institute runs a virtual **memory loss support group** for "individuals caring for loved ones with memory loss" (second Thursday of each month, 10-11 am) and a Parkinson's group at Glenbrook (second Tuesday, 11 am-12 pm). Both list one facilitator (a licensed clinical social worker) with a department phone line on https://www.endeavorhealth.org/services/neurosciences-institute/patient-support/support-groups (read 3 Dec 2026); no email. Ask the same question as above (may the facilitator share a free who-to-call sheet with the group), plus the link to https://evanstonseniorcareguide.com/guides/illinois-memory-care-assisted-living/?ref=hosp-mlsg . Same disclosure. About 3 minutes.
+
+Not found (3 Dec 2026): Saint Francis Hospital's events calendar lists only a hiring event in December; Endeavor's community page lists no senior or caregiver events and no way to submit one.
