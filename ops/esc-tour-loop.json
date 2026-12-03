@@ -13062,6 +13062,33 @@
    },
    "done_utc": "2026-12-03T09:06Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-483",
+   "task": "Link /assisted-living-evanston/ from the Medicare guide (the site's top-impression page) with the existing local line, as a small review PR against main",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-F274-medicare-local-al-link",
+   "priority": 2,
+   "evidence": "Search Console read 2 Dec 2026: does-medicare-pay-for-senior-care 1,239 of 2,461 impressions, no link to /assisted-living-evanston/ (10 impressions, 5 inbound pages) on main b7e3a41; Google SEO Starter Guide 'Link to relevant resources' read 3 Dec 2026.",
+   "expected_tour_acquisition_value": "Puts the local tour-path page one tap from the site's largest search audience and gives Google an internal link to it; measured as visits to /assisted-living-evanston/ from the Medicare guide.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main open with build and all suites passing, PR number in planner/lanes[id=search]/open_prs",
+   "score": 9.0,
+   "status": "done",
+   "found_utc": "2026-12-03T09:15Z",
+   "result": "PR #165 (claude/medicare-local-al-link, 8341f44, from main b7e3a41): does-medicare-pay-for-senior-care added to LOCAL_AL_GUIDES, so it carries the same 'Looking in Evanston itself?' line as four choosing-stage guides; check-guides.js LOCAL_AL re-pinned with a dated comment (listed under Tests changed). Build clean; test.js 768/768; check-guides.js 5080/0; test_paying_nav 364/364; every tools/test_*.mjs and *.py pass; direct_inquiry_consistency 29/29; check-mobile-nav not run here (websockets missing); check-citations: 2 dead truleeevanston.com pages (403 to the script), unchanged from main, not on this page. No new factual claim, so no reader check needed.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#165"
+   },
+   "lesson": "The page with half the impressions had no path to the local tour page; check inbound links to the local pages whenever impressions shift.",
+   "done_utc": "2026-12-03T09:15Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -13072,7 +13099,7 @@
   "picked": "ACQ-479 done, ACQ-480 done, ACQ-481 done, ACQ-482 done",
   "why": "Worked: built and reader-verified a new drafts guide on who pays for incontinence supplies (Medicare, Illinois Medicaid, tax); queued a low-vision demand topic; stopped: no-worthwhile-work; resume: publish-ready sweep 18:47Z"
  },
- "last_verified_action": "ACQ-482 done 2026-12-03T09:06Z: Independent reader (agent in cse_014eaiSbJiEERrLNmhbrTeCx, fresh context, not the writer) checked every sentence changed by drafts 661db05: quotation checker 1…",
+ "last_verified_action": "ACQ-483 done 2026-12-03T09:15Z: PR #165 (claude/medicare-local-al-link, 8341f44, from main b7e3a41): does-medicare-pay-for-senior-care added to LOCAL_AL_GUIDES, so it carries the same 'Lookin…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -13949,8 +13976,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbmDfvsNvz8nFdjTGV",
-   "utc": "2026-12-03T09:10Z",
-   "since_utc": "2026-12-03T09:07Z"
+   "utc": "2026-12-03T09:15Z",
+   "since_utc": "2026-12-03T09:07Z",
+   "productive_min": 1,
+   "deliverables": [
+    "pr:#165"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
@@ -19127,9 +19158,10 @@
     "plan_cooldown_hours": 48,
     "open_prs": [
      156,
-     157
+     157,
+     165
     ],
-    "owner_open": 2,
+    "owner_open": 3,
     "cooldown_until_utc": "2026-12-03T09:45Z",
     "last_planned_utc": "2026-12-01T09:45Z",
     "last_plan_result": "Search lane planned 1 Dec 2026. Read: a crawl of all 58 URLs in the live sitemap today (every page 200, self-canonical, one JSON-LD block, titles 69-99 and descriptions 133-167 characters; privacy.html has no description, by design not a search page); Make's Search Console read of 25 Nov in this st…"
@@ -19678,6 +19710,17 @@
    "exhausted_until_utc": "",
    "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-03T09:15Z",
+     "run": "cse_014eaiSbmDfvsNvz8nFdjTGV",
+     "key": "frontier-f274",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "3 Dec 2026: read Google Search Central SEO Starter Guide ('Link to relevant resources', 'Write good link text'); main b7e3a41 _dist: the Medicare guide (1,239 of 2,461 impressions, 2 Dec Make read) links to the cost guide but not to /assisted-living-evanston/ (5 inbound pages, 10 impressions) or the nursing homes page…",
+     "verdict": "act"
+    },
     {
      "utc": "2026-12-03T08:55Z",
      "run": "cse_014eaiSbJiEERrLNmhbrTeCx",
@@ -21308,17 +21351,6 @@
      "added": 0,
      "result": "Read 3 Dec 2026 on sps.northwestern.edu/osher-lifelong-learning: about.html (over 1,100 members, 'seasoned learners'; study groups 'proposed, designed, and facilitated by fellow members'; Evanston, Chicago and virtual; weekly newsletter about events, catalogs and registration); beyond-study-groups.html (Noontime Lectu…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T02:32Z",
-     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
-     "key": "frontier-f131",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: Think with Google 'I-Want-to-Go Moments: From Search to Store' (Matt Lawson, April 2015, thinkwithgoogle.com PDF): I-want-to-go = 'searches specific to location when we are trying to find something nearby'; 'near me' interest up 34X since 2011, 80% mobile; 50% of local smartphone searchers visit a sto…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -26890,9 +26922,14 @@
      "evidence": "Search Console read of 2 Dec 2026 (cloud.json): the Medicare guide holds about half of all impressions; /assisted-living-evanston/ has 10 impressions; no frontier question has read Google's guidance on links or anchor text (keyword search of 272 questions, 3 Dec).",
      "output": "A small review PR against main adding or renaming internal links on the Medicare guide, or 'holds' with what was checked.",
      "why": "Reach is the bottleneck (S11): the site's biggest audience should find the local next step.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T09:09Z",
-     "added_by": "cse_014eaiSbmDfvsNvz8nFdjTGV"
+     "added_by": "cse_014eaiSbmDfvsNvz8nFdjTGV",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T09:15Z",
+     "run": "cse_014eaiSbmDfvsNvz8nFdjTGV",
+     "added": 1,
+     "result": "3 Dec 2026: read Google Search Central SEO Starter Guide ('Link to relevant resources', 'Write good link text'); main b7e3a41 _dist: the Medicare guide (1,239 of 2,461 impressions, 2 Dec Make read) links to the cost guide but not to /assisted-living-evanston/ (5 inbound pages, 10 impressions) or the nursing homes page. Passed: one link via the existing LOCAL_AL line, ACQ-483 done as PR #165. Not taken: adding the line to more guides (no evidence beyond this page's impressions; measure first)."
     },
     {
      "id": "F275",
