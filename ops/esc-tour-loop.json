@@ -14268,7 +14268,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScRfyH4YksxzjLfbN7",
-   "utc": "2026-12-03T10:26Z",
+   "utc": "2026-12-03T10:27Z",
    "since_utc": "2026-12-03T09:45Z",
    "productive_min": 32,
    "deliverables": [
@@ -27839,6 +27839,66 @@
      "run": "cse_014eaiScRfyH4YksxzjLfbN7",
      "added": 0,
      "result": "3 Dec 2026: read 89 IAC 120.381 (home exempt while principal residence; not exempt once moved out without intent to return; exempt in a facility regardless of intent while a spouse or dependent relative lives there) and 120.382 ($17,500 disregard) on ftp.ilga.gov. The live Medicaid LTC guide has no asset or home section. Folded into ACQ-421 (4 Dec; to be one commit with ACQ-468). Note ops/strategy/F309-medicaid-home-and-assets.md."
+    },
+    {
+     "id": "F310",
+     "priority": 2,
+     "lever": "teacher: VA nursing home and respite pa…",
+     "question": "LEARN. TEACHER (field partly read: F21, F254 touched VA nursing homes). Read VA.gov's current pages on VA nursing homes (Community Living Centers), community nursing homes, State Veterans Homes and respite care as they stand today, and check va-nursing-home-and-respite-care (20 impressions, position 45, 2 Dec read) for scope and completeness: who pays what, and what a family near Evanston should ask first.",
+     "evidence": "Keyword search of planner/frontier 3 Dec 2026: no question has audited this guide against VA.gov; va.gov is an allowed host.",
+     "output": "An audit packet with 'Verdict: holds' or corrections queued as a review PR task, or a sourced addition.",
+     "why": "Veteran families are a measurable search audience for us (VA pages hold 310 impressions).",
+     "status": "open",
+     "added_utc": "2026-12-03T10:27Z",
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+    },
+    {
+     "id": "F311",
+     "priority": 2,
+     "lever": "teacher: Medicare equipment pages vs ou…",
+     "question": "LEARN. TEACHER (field partly read: the equipment guide is live). Read Medicare.gov's durable medical equipment pages for the items families ask about most (lift chairs, shower or bath chairs, grab bars, commode chairs, hospital beds, wheelchairs) and check medicare-durable-medical-equipment-coverage (25 impressions, position 40.5): does it answer which of these Medicare does not pay for, in Medicare.gov's words?",
+     "evidence": "Keyword search 3 Dec 2026: 'durable medical' and 'lift chair' appear in no question. medicare.gov is an allowed host. Illinois Care Connections (F297) supplies some items Medicare does not.",
+     "output": "A sourced addition or correction as a review PR task, or 'clean'.",
+     "why": "Equipment is often the first purchase when a parent starts to struggle at home; a clear answer keeps the family on our pages.",
+     "status": "open",
+     "added_utc": "2026-12-03T10:27Z",
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+    },
+    {
+     "id": "F312",
+     "priority": 2,
+     "lever": "teacher: home-delivered meals eligibili…",
+     "question": "LEARN. TEACHER (field partly read: F94, F263). Search Console shows 'home delivered meals program eligibility' (11 impressions, position 58.8). Read the Department on Aging's current home-delivered meals page and compare with illinois-home-delivered-meals: does the guide's first screen state who is eligible in the Department's words?",
+     "evidence": "Make Search Console read of 2 Dec 2026 (query list). ilaging.illinois.gov is an allowed host.",
+     "output": "A first-screen or wording change as a review PR task (outside elements changed in the last 28 days), or 'clean'.",
+     "why": "A query we already show for, answered on the first screen, is a click we are close to earning.",
+     "status": "open",
+     "added_utc": "2026-12-03T10:27Z",
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+    },
+    {
+     "id": "F313",
+     "priority": 2,
+     "lever": "company: Evanston neighborhood associat…",
+     "question": "LEARN. COMPANY (field not yet read: neighborhood associations). Read the public pages and newsletters of Evanston neighborhood associations and block clubs that publish online (and the City's list of them, if any): do they carry resource notes for older neighbours, and how is an item submitted? Judge each ACT, WATCH or DROP.",
+     "evidence": "Keyword search 3 Dec 2026: no question names neighborhood associations or block clubs; ward newsletters were read under F57.",
+     "output": "Targets with verdicts (ACT with one prepared handoff for the operator), or a drop.",
+     "why": "Neighbours notice first when an older resident on the block needs help.",
+     "status": "open",
+     "added_utc": "2026-12-03T10:27Z",
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+    },
+    {
+     "id": "F314",
+     "priority": 2,
+     "lever": "company: Chicago-area senior print and …",
+     "question": "LEARN. COMPANY (field not yet read: senior press). Find and read the public pages of print or online publications for older adults in the Chicago area that cover the North Shore (for example a senior newsmagazine or a caregiver newsletter): what they publish, whether they run community resource listings or contributed articles, and how to submit. Judge each ACT, WATCH or DROP.",
+     "evidence": "Keyword search 3 Dec 2026: 'senior news' and 'magazine' appear in no question; local news outlets were read (Evanston Now, RoundTable), senior-specific press was not.",
+     "output": "Targets with verdicts (ACT with one prepared handoff), or a drop.",
+     "why": "Older readers and their families read senior press for exactly these decisions.",
+     "status": "open",
+     "added_utc": "2026-12-03T10:27Z",
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
