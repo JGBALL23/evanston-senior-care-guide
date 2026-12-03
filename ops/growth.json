@@ -171,8 +171,6 @@
   ]
  },
  "log": [
-  "2026-12-03T00:38Z worker F117: P-JAN-S09-L1 (falls guide) released to an event trigger (NWS winter advisory for Cook/Lake or an Evanston snow emergency), text_event added; caps unchanged.",
-  "2026-12-03T00:36Z worker F115: P-HP-1204 reworded to lead with the monthly figure ($6,219, private one-bedroom; survey basis); same facts and link; compare with fb-nsh-1210 (yearly framing).",
   "2026-11-20T12:10Z tour engine: no org replies; P-1120-01 waits for E1 +48h verdict (17:44Z); referral drafts held (operator reply review pending, operator idle since 19 Nov 16:22Z); brief set; no action",
   "2026-11-20T18:15Z tour engine: no org replies (inbox: auto-reply and digests only); E1 +48h: template A (tour checklist) beat template B (0 genuine); P-1120-01 Winnetka post text ready for the operator",
   "2026-11-20T18:55Z esc-tour-loop ACQ-008: P-1120-01 landing path passes the anchor and visibility checks at 390px; the tour click drops ref (counts as direct). Fix in review PR #79. The post is not blocked.",
@@ -211,7 +209,8 @@
   "2026-12-01T17:25Z worker F26: P-EVSK-1209 ready (caregiver stress and respite, Wed 9 Dec Evanston/Skokie slot, fb-evsk-1209)",
   "2026-12-01 worker cse_014eaiSaav2uWGhY6KsYcgRo: post text P-LF-1215-AS ready (Lake Forest, Tue 15 Dec, assessment hook that brought 6 in Winnetka)",
   "2026-12-01 worker cse_014eaiSchXTRRkxkUqzLuygY: post text P-EVSK-1216-AS ready (Evanston/Skokie, Wed 16 Dec, assessment hook that brought 6 in Winnetka, first time in this group)",
-  "2026-12-02T17:40Z worker cse_014eaiSdtAwUEtdmRfmjCJAv: PJ08 email text ready for Niles Township Social Services (em-1203n), ops/proposals/niles-township-social-services-who-to-call.md"
+  "2026-12-02T17:40Z worker cse_014eaiSdtAwUEtdmRfmjCJAv: PJ08 email text ready for Niles Township Social Services (em-1203n), ops/proposals/niles-township-social-services-who-to-call.md",
+  "2026-12-03 worker cse_014eaiSezDr1PCJRFfwQey4m: F121 ICE ordering: Evanston/Skokie slots swapped, assessment (fb-evsk-1209a) now Wed 9 Dec, respite (fb-evsk-1216r) now Wed 16 Dec"
  ],
  "ready": [
   {
@@ -836,18 +835,19 @@
    "action_id": "P-EVSK-1209",
    "for": "operator",
    "status": "ready",
-   "venue": "group:280339146984145 (Evanston/Skokie group; PJ03 slot Wed 9 Dec; 7-day gap from the 2 Dec post in this group)",
-   "not_before_utc": "2026-12-09T15:00Z",
+   "venue": "group:280339146984145 (Evanston/Skokie group; PJ03 slot Wed 16 Dec, moved from 9 Dec by F121 ICE ordering on 3 Dec 2026; 7-day gap from the 9 Dec assessment post)",
+   "not_before_utc": "2026-12-16T15:00Z",
    "not_after_utc": "2026-12-23T23:00Z",
-   "tag": "fb-evsk-1209",
+   "tag": "fb-evsk-1216r",
    "form": "A: content in the body, one link, last",
    "hook": "caregiver stress and respite (F26: AARP/NAC Caregiving in the US 2025, Figure 41 top need 30%, Figure 40 respite 39%); no other waiting text covers it",
    "created_utc": "2026-12-01T17:25Z",
    "source": "ESCG worker, frontier F26, cse_014eaiSdo9a9aAZ9LgFyzQoY",
-   "text": "For Evanston and Skokie families caring for a parent at home: in AARP and the National Alliance for Caregiving's 2025 national survey of family caregivers, managing their own emotional and physical stress was the topic caregivers most often said they needed more help or information on (30 percent), and \"the highest demand is for respite services\" (39 percent): someone taking over the care for a while so the caregiver gets a break.\n\nLocally, the first call is the Caregiver Resource Center. The Illinois Department on Aging lists North Shore Senior Center in Niles, 847-864-3721, for Evanston and Niles Townships, and says each center can help locate adult day service, respite services, counseling and support groups. I put the local options for a short break, including adult day service, hospice respite and VA respite, on one free page. It names no community and asks for nothing.\n\nDisclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.\n\nhttps://evanstonseniorcareguide.com/guides/evanston-respite-care/?ref=fb-evsk-1209",
+   "text": "For Evanston and Skokie families caring for a parent at home: in AARP and the National Alliance for Caregiving's 2025 national survey of family caregivers, managing their own emotional and physical stress was the topic caregivers most often said they needed more help or information on (30 percent), and \"the highest demand is for respite services\" (39 percent): someone taking over the care for a while so the caregiver gets a break.\n\nLocally, the first call is the Caregiver Resource Center. The Illinois Department on Aging lists North Shore Senior Center in Niles, 847-864-3721, for Evanston and Niles Townships, and says each center can help locate adult day service, respite services, counseling and support groups. I put the local options for a short break, including adult day service, hospice respite and VA respite, on one free page. It names no community and asks for nothing.\n\nDisclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.\n\nhttps://evanstonseniorcareguide.com/guides/evanston-respite-care/?ref=fb-evsk-1216r",
    "first_comment": "Sources: AARP and National Alliance for Caregiving, Caregiving in the US 2025 (Figures 40 and 41): https://www.aarp.org/pri/topics/ltss/family-caregiving/caregiving-in-the-us-2025/\nIllinois Department on Aging, Family and Caregiver Resource Centers: https://ilaging.illinois.gov/programs/caregiver/crc2.html",
    "checks": "Read 1 Dec 2026: the report PDF (caregiving-in-us-2025.doi.10.26419-2fppi.00373.001.pdf) Figure 41 'Managing emotional/physical stress 30%' (Q48, n = 6,549, top of the list) and the text 'The highest demand is for respite services, with 39 percent valuing programs that provide temporary relief and breaks from caregiving'; the live guide /guides/evanston-respite-care/ short answer (North Shore Senior Center - Niles, 847-864-3721, for Evanston and Niles Townships; adult day service, respite services, counseling and support groups; hospice and VA respite sections), which cites the Department on Aging page; landing ?ref=fb-evsk-1209 returned 200. Evanston and Skokie in the first sentence; disclosure before the link; link last with nothing after it (OP1); the guide link is the only body link, sources in the first comment (F22). Re-read the group's rules on the day.",
-   "lane": "distribution"
+   "lane": "distribution",
+   "reordered": "3 Dec 2026, frontier F121 (ICE): swapped with P-EVSK-1216-AS; text unchanged except the tag; landing ?ref=fb-evsk-1216r returned 200 with the Caregiver Resource Center number on 3 Dec 2026"
   },
   {
    "type": "post_text",
@@ -872,10 +872,10 @@
    "action_id": "P-EVSK-1216-AS",
    "for": "operator",
    "status": "ready",
-   "venue": "group:280339146984145 (Evanston/Skokie group; PJ03 slot Wed 16 Dec; 7-day gap from P-EVSK-1209 on 9 Dec holds; this group has had the checklist (fb-evsk-1117), fb-evsk-1125, the holiday-visit and who-to-call texts and respite, never the assessment)",
-   "not_before_utc": "2026-12-16T15:00Z",
+   "venue": "group:280339146984145 (Evanston/Skokie group; PJ03 slot Wed 9 Dec, moved from 16 Dec by F121 ICE ordering on 3 Dec 2026; 7-day gap from the 2 Dec post in this group; this group has never had the assessment)",
+   "not_before_utc": "2026-12-09T15:00Z",
    "not_after_utc": "2026-12-23T23:00Z",
-   "tag": "fb-evsk-1216",
+   "tag": "fb-evsk-1209a",
    "form": "A: text with the link last",
    "hook": "the six-question assessment (template C), the best-measured hook so far: fb-wnk-1201 brought 6 genuine visitors (cloud.json per_tag, read 1 Dec 2026); not yet posted in this group",
    "source": "PJ03 next step (Wed 16 Dec slot, hook with the most measured visitors the group has not seen); ESCG worker cse_014eaiSchXTRRkxkUqzLuygY, 1 Dec 2026",
@@ -883,8 +883,9 @@
    "lane": "distribution",
    "project": "PJ03",
    "created_utc": "2026-12-01T19:50Z",
-   "text": "Evanston and Skokie families: if a parent is starting to need more help and you are not sure whether that means help at home, assisted living or memory care, there is a free check of six questions about daily life. It takes about two minutes, shows which kind of care fits and why, and then what that care costs and how people pay for it. It returns a level of care, never a particular community, and it runs in your browser with no name, no email and no phone number.\n\nDisclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.\n\nhttps://evanstonseniorcareguide.com/?ref=fb-evsk-1216#assessment",
-   "measure": "fb-evsk-1216 genuine visitors, assessment starts and completions, tour-form views for 14 days (cloud.json per_tag)"
+   "text": "Evanston and Skokie families: if a parent is starting to need more help and you are not sure whether that means help at home, assisted living or memory care, there is a free check of six questions about daily life. It takes about two minutes, shows which kind of care fits and why, and then what that care costs and how people pay for it. It returns a level of care, never a particular community, and it runs in your browser with no name, no email and no phone number.\n\nDisclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.\n\nhttps://evanstonseniorcareguide.com/?ref=fb-evsk-1209a#assessment",
+   "measure": "fb-evsk-1209a genuine visitors, assessment starts and completions, tour-form views for 14 days (cloud.json per_tag)",
+   "reordered": "3 Dec 2026, frontier F121 (ICE): swapped with P-EVSK-1209 so the only hook with measured visitors (fb-wnk-1201: 7) runs first in this group; landing ?ref=fb-evsk-1209a returned 200 with id=assessment on 3 Dec 2026"
   },
   {
    "type": "email_draft",
