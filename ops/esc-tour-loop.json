@@ -580,6 +580,27 @@
    "found_utc": "2026-12-03T05:43Z",
    "not_before_utc": "2026-12-05T06:00Z",
    "note": "3 Dec 2026: held for a free live-page slot (three a Chicago day; 3-4 Dec already full)."
+  },
+  {
+   "id": "ACQ-456",
+   "task": "When the Illinois Secretary of State's advance directives registry is live (due by 1 January 2027 under P.A. 103-0908): read the Secretary of State's own registry page, then add one sourced passage to illinois-advance-directive-power-of-attorney (what the registry holds, who can see it, how a parent files a directive, any fee) and prepare one post text for January; review PR against main, reader-verified. If the registry is not live, record that and recheck monthly.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-f222-advance-directive-registry",
+   "priority": 2,
+   "evidence": "IDPH Alzheimer's Disease State Plan 2026-2029 (January 2026, read 3 Dec 2026): 'The General Assembly acted in 2024 (P.A. 103-0908) to create an advance directives registry, which would include POLST forms. This registry will be hosted by the Secretary of State and will be operational by January 1, 2027'. The advance directive guide had 94 impressions in the 2 Dec read.",
+   "expected_tour_acquisition_value": "a new state service in January is a reason for families to search and share; the guide that explains it first earns the click",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "registry page read; passage added and reader-verified in a review PR, and one post text ready; or a dated note that it is not live yet",
+   "score": 4.5,
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-03T05:47Z",
+   "not_before_utc": "2027-01-04T15:00Z",
+   "note": "3 Dec 2026: due when the registry should be live (1 Jan 2027); first working day after."
   }
  ],
  "completed": [
@@ -13276,9 +13297,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSen4rNcMdnXbztr96W",
-   "utc": "2026-12-03T05:46Z",
+   "utc": "2026-12-03T05:47Z",
    "since_utc": "2026-12-03T03:57Z",
-   "productive_min": 58,
+   "productive_min": 59,
    "deliverables": [
     "map_item:S2, R1, SC5",
     "verification:main b7e3a41",
@@ -18830,6 +18851,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T05:47Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "key": "frontier-f222",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 1,
+     "result": "Read 3 Dec 2026: IDPH Alzheimer's Disease State Plan 2026-2029 (January 2026 PDF; searched for dated actions and read the legislation section). Two dated 2027 moments: the Secretary of State's advance directives registry with POLST forms 'operational by January 1, 2027' (P.A. 103-0908), and insurance coverage of Alzhe…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T05:45Z",
      "run": "cse_014eaiSen4rNcMdnXbztr96W",
      "key": "frontier-f221",
@@ -20455,17 +20487,6 @@
      "candidates": 1,
      "added": 0,
      "result": "2 Dec 2026: no standalone Medicare caregiver guide (11542 address 404); read 'Your discharge planning checklist' (11376, Dec 2025): questions before leaving, drug list, BFCC-QIO fast appeal, Care Compare for choosing agencies and nursing homes. Discharge guides already cite it and its Care Compare line; nothing to app…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-02T06:37Z",
-     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
-     "key": "frontier-f83",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "2 Dec 2026: IDPH Assisted Living page read (licensed-establishment list, complaint forms, termination/appeal forms, Part 295 and the Act). Every next step it offers is already on our live guides (inspection-records names the licensed list; complaint and move-out guides cover the rest). Nothing to apply. Note ops/strat…",
      "verdict": "drop"
     }
    ],
@@ -25155,9 +25176,14 @@
      "evidence": "/assisted-living-evanston/#memory-care cites the IDPH 2026-2029 plan (inspected 3 Dec); its dated actions have not been read for the calendar.",
      "output": "Calendar lines in strategy (set) for each dated public action that affects families, or 'nothing to apply'.",
      "why": "Posts timed to a state announcement reach families when local news does.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T05:46Z",
-     "added_by": "cse_014eaiSen4rNcMdnXbztr96W"
+     "added_by": "cse_014eaiSen4rNcMdnXbztr96W",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T05:47Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "added": 1,
+     "result": "Read 3 Dec 2026: IDPH Alzheimer's Disease State Plan 2026-2029 (January 2026 PDF; searched for dated actions and read the legislation section). Two dated 2027 moments: the Secretary of State's advance directives registry with POLST forms 'operational by January 1, 2027' (P.A. 103-0908), and insurance coverage of Alzheimer's treatments in all state-regulated plans from 1 January 2027 (P.A. 104-0001). Both added to strategy/calendar/moments with source and scope. Added ACQ-456 (from 4 Jan 2027): read the registry page when live, then one sourced passage on illinois-advance-directive-power-of-at…"
     },
     {
      "id": "F223",
@@ -26664,6 +26690,18 @@
      "id": "winter-weather",
      "when": "December to March, on the event (NWS Chicago winter advisory or warning for Cook or Lake County; an Evanston snow emergency)",
      "what": "falls on ice and a parent alone in bad weather; the falls guide is the answer (P-JAN-S09-L1 text_event). Source: F117 newsjacking note, 3 Dec 2026"
+    },
+    {
+     "id": "il-advance-directive-registry-2027",
+     "when": "1 January 2027 (verify on the Secretary of State site before use)",
+     "what": "Illinois advance directives registry hosted by the Secretary of State, including POLST forms, to be operational by 1 January 2027 (P.A. 103-0908), so paramedics and clinicians can see a directive in an emergency; a timely update for illinois-advance-directive-power-of-attorney and a January post",
+     "source": "IDPH Alzheimer’s Disease State Plan 2026-2029 (January 2026), read 3 Dec 2026 (F222)"
+    },
+    {
+     "id": "il-alzheimers-treatment-coverage-2027",
+     "when": "1 January 2027",
+     "what": "Illinois requires all state-regulated insurance plans to cover FDA-approved Alzheimer’s treatments from 1 January 2027 (P.A. 104-0001; state employee plans from 1 January 2026); relevant to the memory care and dementia evaluation pages, scoped to state-regulated plans only (not Medicare)",
+     "source": "IDPH Alzheimer’s Disease State Plan 2026-2029 (January 2026), read 3 Dec 2026 (F222)"
     }
    ]
   },
