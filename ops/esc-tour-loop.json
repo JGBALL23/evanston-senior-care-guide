@@ -538,6 +538,27 @@
    "found_utc": "2026-12-03T05:21Z",
    "not_before_utc": "2026-12-23T15:00Z",
    "note": "3 Dec 2026 (cse_014eaiSen4rNcMdnXbztr96W): held by the 28-day rule (the guide and this section went live with reviewed date 25 Nov 2026); due 23 Dec."
+  },
+  {
+   "id": "ACQ-452",
+   "task": "Live-page addition (from F194): in check-illinois-inspection-records, section 'For a nursing home, check Medicare Care Compare', add one sourced sentence that Care Compare's staffing rating is built from six measures, including total nurse staffing hours on weekends and the share of nursing staff and of registered nurses who left over twelve months, and turn the visit question already there toward weekend shifts. Source: CMS 'Design for Care Compare Nursing Home Five-Star Quality Rating System: Technical Users' Guide' (September 2026), Staffing Domain. Small review PR against main from claude/<name>, reader-verified.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-f194-weekend-staffing",
+   "priority": 2,
+   "evidence": "CMS Five-Star Technical Users' Guide, September 2026 (cms.gov usersguide.pdf, read 3 Dec 2026): 'Ratings for the staffing domain are based on six measures ... three nurse staffing level measures (hours per resident per day) and three measures of staff turnover', including 'Case-mix adjusted total nursing hours per resident day ... averaged across all weekend days (Saturdays and Sundays)'. Live guide (reviewed 5 Nov 2026) names RN hours and turnover but not weekends.",
+   "expected_tour_acquisition_value": "families comparing nursing care before a visit learn to ask about weekend staffing, the question a tour answers in person",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "sentence added with the CMS guide cited; build and all suites pass; review PR open; reader verification finished",
+   "score": 4.0,
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-03T05:27Z",
+   "not_before_utc": "2026-12-05T06:00Z",
+   "note": "3 Dec 2026: held to keep within three live-page improvements per Chicago day (six already due 3-4 Dec)."
   }
  ],
  "completed": [
@@ -13167,17 +13188,13 @@
    "holder": "cse_014eaiSen4rNcMdnXbztr96W",
    "utc": "2026-12-03T05:27Z",
    "since_utc": "2026-12-03T03:57Z",
-   "productive_min": 37,
+   "productive_min": 38,
    "deliverables": [
     "map_item:S2, R1, SC5",
     "verification:main b7e3a41",
     "publish_pr:#159",
     "publish_pr:#159"
-   ],
-   "current": {
-    "what": "explore:frontier:F194",
-    "since_utc": "2026-12-03T05:27Z"
-   }
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
@@ -18723,6 +18740,17 @@
     {
      "utc": "2026-12-03T05:27Z",
      "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "key": "frontier-f194",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "Read 3 Dec 2026: CMS Care Compare Nursing Home Five-Star Technical Users' Guide (September 2026), Staffing Domain: six measures, three staffing levels (total nurse hours, RN hours, and total nurse hours on weekend days) and three turnover measures (nursing staff, RNs, administrators). Live nursing-homes-evanston (revi…",
+     "verdict": "act"
+    },
+    {
+     "utc": "2026-12-03T05:27Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
      "key": "frontier-f193",
      "avenue": "frontier",
      "lane": null,
@@ -20345,17 +20373,6 @@
      "added": 0,
      "result": "2 Dec 2026: levels-of-senior-care-explained has one doctor sentence and no questions to bring; NIA pages found by search (choose a nursing home or other LTC facility; Alzheimer's caregiving finding LTC; what to tell the doctor; Talking With Your Doctor) all return HTTP 405 to curl and web fetch; nia.nih.gov is not in …",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-02T05:49Z",
-     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
-     "key": "frontier-f57",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "Read 2 Dec 2026: City GovDelivery bulletins of the 9th Ward (13 Feb 2026) and 7th Ward (19 Mar 2026) newsletters; 7th Ward City page 404. Neither has a standing senior/caregiver resource section naming outside guides; outside links only tied to ward business; no published route to suggest items. Cold outreach to an el…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -24568,9 +24585,14 @@
      "evidence": "F68 read Care Compare stars from the consumer page; the technical guide (cms.gov, allowed host) has not been read.",
      "output": "Note; one sourced sentence by review PR (outside the 28-day rule) or 'nothing to apply'.",
      "why": "Staffing is what families ask about first on a tour; knowing what the star means makes them better at asking.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T05:25Z",
-     "added_by": "cse_014eaiSen4rNcMdnXbztr96W"
+     "added_by": "cse_014eaiSen4rNcMdnXbztr96W",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T05:27Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "added": 1,
+     "result": "Read 3 Dec 2026: CMS Care Compare Nursing Home Five-Star Technical Users' Guide (September 2026), Staffing Domain: six measures, three staffing levels (total nurse hours, RN hours, and total nurse hours on weekend days) and three turnover measures (nursing staff, RNs, administrators). Live nursing-homes-evanston (reviewed 29 Nov) does not discuss the staffing rating; check-illinois-inspection-records (reviewed 5 Nov) names RN hours and turnover but not weekend staffing. Added ACQ-452: one sourced sentence on the six measures, the visit question turned to weekend shifts; held to 5 Dec for the …"
     },
     {
      "id": "F195",
