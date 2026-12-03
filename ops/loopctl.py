@@ -1804,7 +1804,15 @@ def main():
         # learning room lasts (planner/learn_hours_per_day) and --fallback-skipped no longer passes it (at 17:03Z a
         # session used it with "explored already"). A session that cannot go on closes with --stop-reason time,
         # or with another reason that names the blocker (usage-limit, store-error, permission-refused).
-        if a.stop_reason in NO_WORK_REASONS and st["frontier"].get("refill"):
+        # ROUND DONE (supervising session, 3 Dec 2026 23:50Z): cse_014eaiSfEfm9MzbAfED8dBmW stopped at 22:08Z without
+        # a close (ops/research/worker-close-refused-2026-12-03.md) because these two guards left no honest close
+        # before the session deadline: each answer left a question open and due, and the worker rightly would not
+        # label an early stop "time". Once this session has answered LEARN_MIN_OPEN questions, a close for
+        # no-worthwhile-work is accepted; while the learning room lasts the refill keeps eligible work, so that close
+        # prints NEXT yes and Make starts a fresh session at once. The hours come from the chain of sessions, never
+        # from one session filling its time with answers it judges shallow.
+        fr_round = int(st["frontier"].get("this_session") or 0) >= LEARN_MIN_OPEN
+        if a.stop_reason in NO_WORK_REASONS and st["frontier"].get("refill") and not fr_round:
             out({"refused": True, "wrote": "nothing",
                  "reason": "fewer than %d questions are open (%s) while today's learning hours have room (%s of %s h used "
                            "in 24 h): the owner wants about 16 hours of work a day, and once the regular work is done the "
@@ -1812,13 +1820,17 @@ def main():
                            "session (ops/strategy/LEARN.md, STUDY BLOCKS). Before closing with %s, open questions with "
                            "frontier-add until %d are open (an S question for each study block: a teacher or a company "
                            "read in depth; I questions for inspections due; L questions from the three projects of 2 Dec) "
-                           "and answer the first one now. If the session is out of time, close with --stop-reason time; "
-                           "if a usage limit, a store error or a refused permission stops it, close with --stop-reason "
-                           "usage-limit, store-error or permission-refused and say what happened in --considered."
+                           "and answer them, deep rather than many. A close for %s is accepted once this session has "
+                           "answered %d (so far %s); it prints NEXT yes and the next session starts at once. If the "
+                           "session is out of time, close with --stop-reason time; if your working context is too large "
+                           "to go on well, close with --stop-reason context-full; if a usage limit, a store error or a "
+                           "refused permission stops it, close with --stop-reason usage-limit, store-error or "
+                           "permission-refused and say what happened in --considered. Never stop without a close."
                            % (LEARN_MIN_OPEN, st["frontier"].get("open"), st["budget"].get("used_hours_24h"),
-                              st["budget"].get("learn_hours_per_day") or "the reserve's", a.stop_reason, LEARN_MIN_OPEN),
-                 "frontier": {k: st["frontier"].get(k) for k in ("open", "last_24h", "per_day", "min_open")}}, 6)
-        if (a.stop_reason in NO_WORK_REASONS and st["frontier"]["due"]
+                              st["budget"].get("learn_hours_per_day") or "the reserve's", a.stop_reason, LEARN_MIN_OPEN,
+                              a.stop_reason, LEARN_MIN_OPEN, st["frontier"].get("this_session")),
+                 "frontier": {k: st["frontier"].get(k) for k in ("open", "last_24h", "per_day", "min_open", "this_session")}}, 6)
+        if (a.stop_reason in NO_WORK_REASONS and st["frontier"]["due"] and not fr_round
                 and (st["frontier"].get("room") or not a.fallback_skipped.strip())):
             out({"refused": True, "wrote": "nothing",
                  "reason": "open frontier questions wait (planner/frontier): an empty queue, a cooldown or a pending "
@@ -1826,10 +1838,13 @@ def main():
                            "Before closing with %s, answer the first one: start explore:frontier:<id>, do the research "
                            "its evidence field names, add what passes the gate, then explore frontier:<id> --avenue "
                            "frontier --verdict act|watch|drop --candidates N --added N --result TEXT, and work what it "
-                           "added. If the session is out of time, close with --stop-reason time; if a usage limit, a "
-                           "store error or a refused permission stops it, close with --stop-reason usage-limit, "
-                           "store-error or permission-refused and say what happened in --considered (while today's "
-                           "learning hours have room, --fallback-skipped does not pass this)." % a.stop_reason,
+                           "added. A close for no-worthwhile-work is accepted once this session has answered %d "
+                           "(so far %s). If the session is out of time, close with --stop-reason time; if your working "
+                           "context is too large to go on well, --stop-reason context-full; if a usage limit, a store "
+                           "error or a refused permission stops it, --stop-reason usage-limit, store-error or "
+                           "permission-refused, saying what happened in --considered (while today's learning hours have "
+                           "room, --fallback-skipped does not pass this). Never stop without a close."
+                           % (a.stop_reason, LEARN_MIN_OPEN, st["frontier"].get("this_session")),
                  "next": st["frontier"]["next"]}, 6)
         if a.stop_reason in NO_WORK_REASONS and st["project_discovery"]["due"] and not a.fallback_skipped.strip():
             out({"refused": True, "wrote": "nothing",

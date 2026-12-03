@@ -14,7 +14,7 @@ Once the regular work is done (package, ready tasks, projects due, inspections, 
 2. STUDY one source in depth: a whole lesson, chapter or case, or a company's whole path from the search result to the booked visit. At least every second block is a big company or a well-known entrepreneur: Alex Hormozi's free courses and books, lesson by lesson, and companies that win a first call or a booked visit at scale. A fact for a guide (one Medicare page, one rule) is content research: queue it as a task, it is not a study block.
 3. APPLY one thing in the same session (step 4 below) and record the question with what changed.
 
-The helper keeps six questions open while those hours have room, and refuses a close for "no worthwhile work" until they are used. A block that honestly changes nothing is still recorded, with the reason.
+The helper keeps six questions open while those hours have room. A close for "no worthwhile work" is accepted once the session has answered six, and the next session starts at once: the day's hours come from that chain of sessions, never from padding one session. Deep beats many: when the sources run thin, take a deeper one (a whole course module, a company's complete path) rather than a quicker question. A block that honestly changes nothing is still recorded, with the reason. Never stop without a close: if your working context is too large to go on well, close with --stop-reason context-full.
 
 ## The loop
 
