@@ -14665,9 +14665,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T19:09Z",
+   "utc": "2026-12-03T19:10Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 59,
+   "productive_min": 60,
    "deliverables": [
     "publish_pr:PR #169",
     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
@@ -20606,6 +20606,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T19:09Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f424",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: read buynothingproject.org About, Facebook Groups, Quick Start, Terms of Service, and the Community Agreement (Google Doc export). Terms: personal non-commercial use only; no 'advertising or promotional material without our prior written consent ... or any other similar solicitation'. Agreement silent on p…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T19:08Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f423",
@@ -22235,17 +22246,6 @@
      "candidates": 1,
      "added": 0,
      "result": "3 Dec 2026: read nar.realtor/sres (designation for clients 50+; designees listed in nar.realtor and realtor.com directories, no SRES filter stated); web results naming five Evanston-office agents with SRES; a Coldwell Banker Evanston SRES agent profile (no resource list, no senior content, individual address only); a …",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T09:19Z",
-     "run": "cse_014eaiSbmDfvsNvz8nFdjTGV",
-     "key": "frontier-f273",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 1,
-     "result": "3 Dec 2026: read consumerfinance.gov ask-cfpb results on reverse mortgages and a move to a nursing home or assisted living (12 consecutive months away with no co-borrower ends principal residence; eligible non-borrowing spouse may stay); Google suggestions (4 decision-stage queries); illinois.gov and ilga.gov searches…",
      "verdict": "watch"
     }
    ],
@@ -30345,9 +30345,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'buy nothing' appears in no question and in no note in ops/strategy (contents checked); 'mutual aid' twice in task text, never studied.",
      "output": "A dated rule line in ops/strategy/INSPECT.md or inspect-log.md (allowed or not), a post text if the rules plainly allow it, or 'not applied'.",
      "why": "REACH: hyperlocal gift groups are where neighbors pass on free things to each other; the who-to-call printable is free.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T19:02Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T19:09Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 0,
+     "result": "3 Dec 2026: read buynothingproject.org About, Facebook Groups, Quick Start, Terms of Service, and the Community Agreement (Google Doc export). Terms: personal non-commercial use only; no 'advertising or promotional material without our prior written consent ... or any other similar solicitation'. Agreement silent on promotion; each group's admins decide; finding a local group needs an account (not created). A guide with an optional tour request at the author's employer is promotional in that sense; asking for consent would be contact. Reopen only if a local admin asks for senior resources or …"
     },
     {
      "id": "F425",
@@ -30407,6 +30412,18 @@
      "why": "REACH: the first organization that replies is our first referrer; what it retells about us decides whether it refers again.",
      "status": "open",
      "added_utc": "2026-12-03T19:09Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F430",
+     "priority": 3,
+     "lever": "company: Trualta caregiver training por…",
+     "question": "LEARN. COMPANY (Trualta's own public pages and the public page of any Illinois Area Agency on Aging that offers it, e.g. AgeOptions for suburban Cook County, read as a family caregiver): is a free Trualta caregiver-training portal offered to Evanston families, what does the sign-up page show before any account, and do these portals carry a local-resources section that an agency fills and that a free local guide could be suggested for? Public pages only; no account is created.",
+     "evidence": "Keyword search 3 Dec 2026: 'trualta' appears in no question and no note in ops/strategy (contents checked); AgeOptions has been read only for its own services, not for caregiver training portals.",
+     "output": "An organization or portal added to the referral map with its route, one email text for the operator if a route exists, or 'not applied' with the reason.",
+     "why": "REACH: caregivers who sign up for training are exactly the families who later look for more care, and agencies curate the local links they see.",
+     "status": "open",
+     "added_utc": "2026-12-03T19:10Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
     }
    ],
