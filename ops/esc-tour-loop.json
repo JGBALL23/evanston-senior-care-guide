@@ -11943,10 +11943,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-03T00:09Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none (projects PJ08, PJ01, PJ04 steps; frontier F95-F109 answered: F95 watch, F96 drop, F98 drop, F100 watch, F101 watch, F102 watch, F103 watch, F104 drop, F105 watch, F106 drop, F107 drop, F108 drop, F109 drop)",
-  "why": "Worked: PJ08 Evanston referrer pool used up; search-demand lens no project; PJ01/PJ04 read cannot measure yet; 13 frontier questions answered (I05 clean; 0 tasks); stopped: frontier handoff; resume: open L questions"
+  "utc": "2026-12-03T00:32Z",
+  "event": "Make controller: completion of cse_014eaiSefhcnKu5jfAwCB111",
+  "picked": "ACQ-436 done, ACQ-437 done",
+  "why": "Worked: PR #152 (memory care guide: local dementia support, reader verified); 6 frontier answers (F110, F112, F113, F99 drop; F111, F97 watch, sites refuse this environment)"
  },
  "last_verified_action": "ACQ-436 done 2026-12-03T00:31Z: PR #152 against main (claude/memory-care-local-support, head 2a0fd3b): new section on illinois-memory-care-assisted-living pointing Evanston families to the Ci…",
  "last_stop": {
@@ -12796,19 +12796,89 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdG4YwCJNGLfCF2J8k",
-   "utc": "2026-12-03T00:32Z",
-   "since_utc": "2026-12-03T00:10Z",
-   "productive_min": 20,
-   "deliverables": [
-    "verification:ops/reviews/live/illinois-memory-care-assisted-living.md",
-    "pr:152"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-02T17:13Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdG4YwCJNGLfCF2J8k",
+    "start_utc": "2026-12-03T00:10Z",
+    "end_utc": "2026-12-03T00:32Z",
+    "launch": "completion of cse_014eaiSefhcnKu5jfAwCB111",
+    "outcome": "Worked: PR #152 (memory care guide: local dementia support, reader verified); 6 frontier answers (F110, F112, F113, F99 drop; F111, F97 watch, sites refuse this environment)",
+    "done": 2,
+    "changed": 9,
+    "tasks": "ACQ-436 done, ACQ-437 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-03T02:10Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.0,
+    "budget_used_hours_7d": 14.7,
+    "productive_min": 20,
+    "deliverables": [
+     "verification:ops/reviews/live/illinois-memory-care-assisted-living.md",
+     "pr:152"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "frontier F110 F111 F112 F113 F99 F97 answered (list now empty); needs avenue: dementia caregiver support on an allowed host -> ACQ-436/PR #152; channels: F110 (Chamber, Downtown Evanston: paid or member routes only) and F113 (Nextdoor: no route) this session, PJ08 pool used up 2 Dec; search: search-demand lens explored 23:59Z by the previous session on the 2 Dec Make read, next read due weekly; ACQ-396 waiting on owner (alz.org host); package not in window (05:00Z)",
+    "resume_when": "2026-12-03T02:10Z SC3 due; 05:00Z daily package cut (include PR #152)",
+    "sweep_due_left": [],
+    "sessions_24h": 18,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 7,
+     "avenue_classes": [
+      "frontier",
+      "needs"
+     ],
+     "tasks_added": 1,
+     "concluded": {
+      "utc": "2026-12-03T00:32Z",
+      "run": "cse_014eaiSdG4YwCJNGLfCF2J8k",
+      "explorations": 7,
+      "avenue_classes": [
+       "frontier",
+       "needs"
+      ],
+      "tasks_added": 1,
+      "skipped": "two avenue classes this session plus channel routes covered by F110/F113; search lens explored 11 minutes before this session began; no unexamined applicable avenue with fresh evidence",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f97",
+      "frontier-f99",
+      "frontier-f113",
+      "frontier-f112",
+      "frontier-f111",
+      "frontier-f110"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSefhcnKu5jfAwCB111",
     "start_utc": "2026-12-02T23:56Z",
@@ -17456,61 +17526,11 @@
     "projects_stepped": 2,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScEkdVoKw4vTPjYPM8",
-    "start_utc": "2026-11-29T22:27Z",
-    "end_utc": "2026-11-29T22:28Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: Make idle start, TOURS FIRST checked, nothing qualifies; stopped: no-worthwhile-work; resume: sweep channel-yield 30 Nov 00:20Z, new Search Console read, or 30 Nov Chicago page allowance",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 82,
-    "next_due_utc": "2026-11-30T00:20Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.7,
-    "budget_used_hours_7d": 13.7,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "TOURS FIRST order checked 29 Nov 2026 (work_now false, Make idle start). (1) OUTREACH: referrer list on drafts (research/evanston-referrer-list.md, 31 orgs) re-read: the professional class (care managers) already holds 3 proposals before any response (ACQ-289: ACE, Northshore Eldercare, Options for Aging), so the 4th, the Glenview elder-law firm, is barred by the three-before-a-response rule; remaining email rows fall in dropped classes without new evidence: libraries R2, home-care agencies R5, congregations D12, public bodies R1 closed, Meals at Home explored today (channels-evanston-meals-at-home-resource-page, 0). No new referrer class with evidence beyond today's explorations (senior ap…",
-    "resume_when": "sweep angle channel-yield due 2026-11-30T00:20Z; monitor 04:47Z; package cut 05:00Z; a new Make Search Console read; a reply to the three professional proposals; 30 Nov Chicago live-page and new-page allowance",
-    "sweep_due_left": [],
-    "sessions_24h": 15,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-03T00:09Z",
-   "eligible_now": 2,
+   "written_utc": "2026-12-03T00:32Z",
+   "eligible_now": 1,
    "next_due": [
     {
      "utc": "2026-12-03T02:10Z",
@@ -19882,17 +19902,16 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after an empty conclusion discovery rests 12 hours, doubling to 96.",
    "last_conclusion": {
-    "utc": "2026-12-02T06:44Z",
-    "run": "cse_014eaiSbmbzqmi9z7GKBJnCi",
-    "explorations": 3,
+    "utc": "2026-12-03T00:32Z",
+    "run": "cse_014eaiSdG4YwCJNGLfCF2J8k",
+    "explorations": 7,
     "avenue_classes": [
-     "needs",
-     "quality",
-     "search"
+     "frontier",
+     "needs"
     ],
-    "tasks_added": 0,
-    "skipped": null,
-    "rest_hours": 12
+    "tasks_added": 1,
+    "skipped": "two avenue classes this session plus channel routes covered by F110/F113; search lens explored 11 minutes before this session began; no unexamined applicable avenue with fresh evidence",
+    "rest_hours": 0
    }
   },
   "package": {
@@ -24178,5 +24197,5 @@
    ]
   }
  },
- "next_discovery": "Next: usage reserve room 00:56Z, scout SC3 02:10Z, SC5 04:50Z, package cut 05:00Z, then 3 Dec live-page slots (ACQ-417..419, 422..424) from 06:00Z. New Search Console read (2-29 Nov) recorded 2 Dec for the search lane: does-medicare-pay-for-senior-care 1239 impressions, 0 clicks."
+ "next_discovery": "PR #152 (memory care guide, local dementia support; reader verified) goes into the 3 Dec package cut at 05:00Z. ACQ-396 still waits on the alz.org host decision. Frontier list empty after this session; SC3 due 02:10Z."
 }
