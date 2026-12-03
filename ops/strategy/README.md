@@ -217,3 +217,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F564 Swedish death cleaning (Magnusson), 3 Dec 2026: watch (post text once PR #172 is live)
 - F565 Duarte, desired outcome, 3 Dec 2026: act, optional last sentence in the Rotary talk proposal
 - F566 senior move managers (NASMM), 3 Dec 2026: drop (directory of businesses; excluded by rule)
+- F567 Gawande, what matters, 3 Dec 2026: watch (tour checklist change waits for 30 visitors)
