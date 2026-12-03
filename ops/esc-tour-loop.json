@@ -952,6 +952,25 @@
    "status": "ready",
    "priority": 2,
    "found_utc": "2026-12-03T19:17Z"
+  },
+  {
+   "id": "ACQ-514",
+   "task": "Not before 4 Dec 2026 (em-1208c's block was already changed today): in ops/proposals/for-professionals-by-situation.md add one bullet for the transition a rehab social worker meets: \"Rehab is ending and the facility says Mom can't go home: how is a long stay paid?\" linking /guides/nursing-homes-evanston/?ref=TAG (it says Medicare Part A doesn't cover long-term or custodial care) and, on the same line, /guides/illinois-medicaid-long-term-care/?ref=TAG. Open both links the same day (HTTP 200) and check the sentence against the live pages; no other change to the block; mark it with the date and F434.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "plan",
+   "key": "frontier-F434-rehab-to-long-term-bullet",
+   "evidence": "Frontier F434, 3 Dec 2026: United Hospital Fund's Next Step in Care (nextstepincare.org, read with curl) sorts its family guides by the move between settings ('I'm caring for someone in a [Home / Hospital / Subacute Rehab] moving to ...') and has a guide for exactly this moment, 'When Short-Term Rehab Turns into a Long-Term Stay'; its provider pages pair a staff version and a family version of each tool. Our by-situation block (F357) has 'Will Medicare pay for rehab, and for how long?' but no line for rehab ending in a long stay, the transition where a rehab social worker most needs a page to hand over.",
+   "expected_tour_acquisition_value": "a professional at the rehab-to-long-term moment can hand a family the right page; that family is deciding on longer-term care, the step before tours",
+   "impact": 2,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "the bullet is in the block with both links opened the same day and the date and F434 noted; nothing else changed",
+   "score": 4.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-03T19:21Z"
   }
  ],
  "completed": [
@@ -14703,9 +14722,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T19:21Z",
+   "utc": "2026-12-03T19:22Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 72,
+   "productive_min": 73,
    "deliverables": [
     "publish_pr:PR #169",
     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
@@ -20646,6 +20665,17 @@
     {
      "utc": "2026-12-03T19:21Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f434",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 1,
+     "result": "3 Dec 2026: read nextstepincare.org (home with a 'caring for someone in a [setting] moving to ...' chooser; For Health Care Providers; What Do I Need: staff and family versions of one assessment; When Short Term Turns into Long Term). Our F357 block already sorts by family question; it lacks the rehab-to-long-stay tra…",
+     "verdict": "act"
+    },
+    {
+     "utc": "2026-12-03T19:21Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f433",
      "avenue": "frontier",
      "lane": null,
@@ -22276,17 +22306,6 @@
      "added": 0,
      "result": "3 Dec 2026: Google Trends data endpoint answered 429 to a script; a browser read was refused by this session's permissions (not retried). Nothing read. Watch: reopens when Search Console reads cover 12 months or the supervising session/operator can read Trends in a browser for 'assisted living', 'memory care', 'nursin…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T09:59Z",
-     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
-     "key": "frontier-f282",
-     "avenue": "frontier",
-     "lane": "partnerships",
-     "candidates": 2,
-     "added": 0,
-     "result": "3 Dec 2026: read Eventbrite's Evanston searches (caregiver, dementia, alzheimers, senior-living, medicare, aging; ~120 events from page structured data) and Meetup's caregiver search near Evanston. Only two relevant events, both out of area (South Side Chicago symposium 19 Dec, Naperville support group); Meetup none. …",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -30555,9 +30574,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'next step in care' and 'united hospital fund' appear in no question and no note in ops/strategy (contents checked); F357 read VITAS and Amedisys professional pages, not a nonprofit built for staff-to-family hand-offs.",
      "output": "One ready email text or ops/proposals/for-professionals-by-situation.md edited, or 'not applied' with the reason.",
      "why": "REACH: a guide a social worker can hand over in one motion is passed on to families at the exact moment care changes.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T19:15Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T19:21Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 1,
+     "result": "3 Dec 2026: read nextstepincare.org (home with a 'caring for someone in a [setting] moving to ...' chooser; For Health Care Providers; What Do I Need: staff and family versions of one assessment; When Short Term Turns into Long Term). Our F357 block already sorts by family question; it lacks the rehab-to-long-stay transition. Added ACQ-514 (not before 4 Dec, since em-1208c's block was changed today): one bullet linking nursing-homes-evanston and illinois-medicaid-long-term-care. Paired staff/family printables not applied (new page; no professional demand yet). Note ops/strategy/F434-next-step…"
     },
     {
      "id": "F435",
@@ -30617,6 +30641,18 @@
      "why": "REACH: a family passes on a piece it can lift in one motion (a phone number, a page, one section link), not a whole website.",
      "status": "open",
      "added_utc": "2026-12-03T19:21Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F440",
+     "priority": 3,
+     "lever": "company: retiree associations (IRTA, NA…",
+     "question": "LEARN. COMPANY (the public pages of the Illinois Retired Teachers Association's division covering Evanston and north Cook County, and of the NARFE chapter nearest Evanston, read as a retired member and as a member's adult child): do they publish a newsletter, a resources or 'member services' page with outside links, or a speakers/program list, who may suggest an item, and is there a published general route? Public pages only; nothing is sent.",
+     "evidence": "Keyword search 3 Dec 2026: 'narfe', 'retired teachers', 'league of women voters' and 'aauw' appear in no question and no note in ops/strategy (contents checked); 'IRTA' once in passing in task text; 'retiree' only for university emeriti (dropped).",
+     "output": "An organization added to the referral map with its route, one email text for the operator if a route is published, or 'not applied' with the reason.",
+     "why": "REACH: retiree associations reach older Evanston residents and their spouses through newsletters they read, at the age when the move-or-stay question starts.",
+     "status": "open",
+     "added_utc": "2026-12-03T19:22Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
     }
    ],
