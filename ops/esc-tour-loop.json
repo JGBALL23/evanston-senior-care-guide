@@ -13194,11 +13194,7 @@
     "verification:main b7e3a41",
     "publish_pr:#159",
     "publish_pr:#159"
-   ],
-   "current": {
-    "what": "explore:frontier:F208",
-    "since_utc": "2026-12-03T05:36Z"
-   }
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
@@ -18744,6 +18740,17 @@
     {
      "utc": "2026-12-03T05:36Z",
      "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "key": "frontier-f208",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: McGaw YMCA home page (mcgawymca.org): 'Active Older Adults' is listed under Health & Fitness (fitness classes); a general newsletter sign-up for members and supporters; general contact at 1000 Grove Street; no older-adult resource board, caregiver program or partner page; the guessed active-older-adul…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-03T05:36Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
      "key": "frontier-f207",
      "avenue": "frontier",
      "lane": null,
@@ -20366,17 +20373,6 @@
      "added": 0,
      "result": "2 Dec 2026: AHRQ teach-back tool page refused the worker environment (403 to curl and web fetch; CloudFront 'Request blocked' in headless Chromium). Nothing read, nothing applied. Watch; reopens when a session can read AHRQ's page. Note ops/strategy/F72-teach-back.md.",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-02T06:29Z",
-     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
-     "key": "frontier-f71",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "2 Dec 2026: Care Compare nursing home results for 60201 (5 mi) walked with headless Chromium (no personal data): distance first, rating in words, one next step 'Compare', sort closest/highest rated, 37 homes in 5 mi; no visit/ask-questions cue on results. Nothing new to apply: side-by-side comparison already in PR #14…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -24827,9 +24823,14 @@
      "evidence": "D11 named the North Shore YMCA's fair (watch); McGaw YMCA's older-adult programs and communications have not been read.",
      "output": "A verdict (act with one prepared text, watch or drop).",
      "why": "Active older members and the adult children who bring them are near the next step.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T05:33Z",
-     "added_by": "cse_014eaiSen4rNcMdnXbztr96W"
+     "added_by": "cse_014eaiSen4rNcMdnXbztr96W",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T05:36Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "added": 0,
+     "result": "Read 3 Dec 2026: McGaw YMCA home page (mcgawymca.org): 'Active Older Adults' is listed under Health & Fitness (fitness classes); a general newsletter sign-up for members and supporters; general contact at 1000 Grove Street; no older-adult resource board, caregiver program or partner page; the guessed active-older-adults address answers 404. DROP: the Y's older-adult offer is exercise, not decision support, with no route for outside resources; consistent with D11's fair watch for the North Shore Y."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
