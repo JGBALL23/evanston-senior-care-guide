@@ -824,6 +824,16 @@ SRC = {
                         'https://ftp.ilga.gov/JCAR/AdminCode/092/092010300000150R.html'),
     "iac_sos_1030_16": ('Illinois Administrative Code, 92 Ill. Adm. Code 1030.16 \u2014 physical and mental evaluation',
                         'https://ftp.ilga.gov/JCAR/AdminCode/092/092010300000160R.html'),
+    # Dementia wandering guide, 2026-12-03 (ESCG worker ACQ-528). Read on
+    # www.ilga.gov and isp.illinois.gov on 3 December 2026.
+    "ilcs_mpia_5": ('Missing Persons Identification Act, 50 ILCS 722/5 \u2014 missing person reports',
+                    'https://www.ilga.gov/Documents/legislation/ilcs/documents/005007220K5.htm'),
+    "ilcs_mpia_10": ('Missing Persons Identification Act, 50 ILCS 722/10 \u2014 law enforcement risk assessment',
+                     'https://www.ilga.gov/Documents/legislation/ilcs/documents/005007220K10.htm'),
+    "ilcs_isp_silver": ('20 ILCS 2605/2605-485 \u2014 Endangered Missing Person Advisory and Silver Search',
+                        'https://www.ilga.gov/Documents/legislation/ilcs/documents/002026050K2605-485.htm'),
+    "isp_emp_advisory": ('Illinois State Police \u2014 Endangered Missing Person Advisory: instructions and form',
+                         'https://isp.illinois.gov/LawEnforcement/GetFile/9658e742-10f7-4b0f-9d86-0e1ce1641003'),
 }
 
 
@@ -12798,6 +12808,148 @@ GUIDES = [
             ])
         ]
     },
+    {
+        "slug": "parent-with-dementia-wandering-missing-illinois",
+        "bridge": ("Knowing what to do when a parent goes missing is a different "
+                   "question from knowing what level of care would keep them safe "
+                   "from now on."),
+        "reviewed": "2026-12-03",
+        "title": "Parent With Dementia Wandering or Missing in Illinois: What to Do",
+        "h1": "Our parent with dementia wandered off or got lost: what can an Illinois family do?",
+        "desc": ("Illinois police must take a missing person report without a "
+                 "waiting period. Silver Search, what police ask for, and help near "
+                 "Evanston."),
+        "intent": "parent with dementia wandering missing what to do Illinois Silver Search",
+        "answer": ("<strong>Call the police at once. Illinois law says &ldquo;Law "
+                   "enforcement agencies shall accept without delay any report of a "
+                   "missing person.&rdquo;</strong> An agency may not require a "
+                   "waiting period, and may not refuse the report because the missing "
+                   "person is an adult or because of their mental state or medical "
+                   "condition. For a missing person believed to have Alzheimer&rsquo;s "
+                   "disease or another dementia, the Illinois State Police&rsquo;s "
+                   "statewide awareness program is called Silver Search. It is part of "
+                   "the Endangered Missing Person Advisory, which, the State Police "
+                   "say, is started by the local law enforcement agency, not by the "
+                   "family."),
+        "sources": srcs("ilcs_mpia_5", "ilcs_mpia_10", "ilcs_isp_silver",
+                        "isp_emp_advisory", "idoa_alz_dementia", "evanston_dementia"),
+        "body": [
+            ("If your parent is missing now", [
+                "<p>Illinois&rsquo;s Missing Persons Identification Act says: "
+                "&ldquo;Law enforcement agencies shall accept without delay any report "
+                "of a missing person.&rdquo; It says an agency may not keep a policy "
+                "that requires a waiting period before it accepts a report. It also "
+                "lists reasons an agency may not use to refuse one, among them that the "
+                "missing person is an adult, that the person has been missing for only "
+                "a short time, that the person reporting cannot provide all of the "
+                "information the agency asks for, and &ldquo;the missing person&rsquo;s "
+                "mental state or medical condition.&rdquo;</p>",
+                "<p>The Act says all law enforcement agencies must accept missing "
+                "person reports in person, and it encourages them to accept reports by "
+                "phone or other means where their own policies allow.</p>",
+                "<p>Tell the officer about the dementia. The Act sets out when a "
+                "missing person counts as high risk: someone whose circumstances "
+                "indicate that they may be at risk of injury or death. Its list of "
+                "those circumstances "
+                "includes a person who is in need of medical attention, &ldquo;including "
+                "but not limited to persons with dementia-like symptoms&rdquo;. It says "
+                "that when a report first comes in, the agency must immediately decide "
+                "whether there is a basis for treating the person as high "
+                "risk.</p>",
+            ]),
+            ("Silver Search and the Endangered Missing Person Advisory", [
+                "<p>Illinois law sets up the Endangered Missing Person Advisory within "
+                "the Illinois State Police. The law says its purpose is to provide a "
+                "regional system for spreading information quickly about a missing "
+                "person who is believed to be at high risk.</p>",
+                "<p>Under the same law, the State Police and the Silver Search Task "
+                "Force develop a statewide awareness program and toolkit to be used "
+                "when a person &ldquo;21 years of age or older who is believed to have "
+                "Alzheimer&rsquo;s disease, other related dementia, or other "
+                "dementia-like cognitive impairment is reported missing&rdquo;. The law "
+                "calls this Silver Search. It also says the guidelines must ensure that "
+                "&ldquo;specific health information about the missing person is not "
+                "made public through the alert or otherwise.&rdquo;</p>",
+                "<p>A family does not apply for an advisory. The State Police&rsquo;s "
+                "instructions for the advisory say: &ldquo;The advisory is initiated by "
+                "the local law enforcement agency utilizing the criteria for an "
+                "Endangered Missing Person as stated above.&rdquo; Those criteria are "
+                "that the person is missing under unexplained or suspicious "
+                "circumstances; is believed to be in danger because of age, health, "
+                "mental or physical disability, environment or weather conditions, "
+                "among other factors; that public information is available that could "
+                "help bring the person home safely; and that the case does not fit "
+                "the criteria of an AMBER Alert. You can ask the officer taking your "
+                "report whether an advisory will go out.</p>",
+            ]),
+            ("What the police will ask for: write it down now", [
+                "<p>The Act lists information the agency &ldquo;shall attempt to gather "
+                "at the time of the report&rdquo;. Much of it is easy to have ready on "
+                "one sheet of paper, kept where every family member can find it:</p>",
+                "<ul>"
+                "<li>your parent&rsquo;s full name, including other names they use, "
+                "and date of birth;</li>"
+                "<li>height, weight, hair and eye colour, and identifying marks such as "
+                "birthmarks, moles, tattoos and scars;</li>"
+                "<li>a photograph. The Act says &ldquo;recent photographs are "
+                "preferable&rdquo;;</li>"
+                "<li>a description of what they were believed to be wearing, and of "
+                "items that might be with them, such as jewellery, shoes or "
+                "boots;</li>"
+                "<li>their mobile phone number;</li>"
+                "<li>the name and location of their dentist or primary care physician "
+                "or provider;</li>"
+                "<li>any car they might be using: make, model, colour and licence "
+                "number;</li>"
+                "<li>the date of last contact.</li>"
+                "</ul>",
+                "<p>The same list includes the missing person&rsquo;s driving "
+                "licence number and Social Security number, each &ldquo;if "
+                "known&rdquo;. Keep that sheet somewhere safe, not on the "
+                "fridge.</p>",
+            ]),
+            ("Help near Evanston, so it is less likely to happen again", [
+                "<p>The City of Evanston&rsquo;s Dementia Friendly Evanston Resources "
+                "page lists local, regional and national help for families. Under home "
+                "safety it links to information on wandering and to the "
+                "Alzheimer&rsquo;s Association&rsquo;s Wandering Support Program. It "
+                "also lists memory caf&eacute;s and caregiver support groups, and gives "
+                "311 or (847) 448-4311 for questions to the City.</p>",
+                "<p>The Illinois Department on Aging&rsquo;s page on Alzheimer&rsquo;s "
+                "and dementia says respite &ldquo;may be provided for an afternoon, "
+                "several days, at home or in a facility-based setting&rdquo;, and sends "
+                "families to their local Area Agency on Aging to learn more. It names "
+                "three Regional Alzheimer&rsquo;s Disease Assistance Centers in the "
+                "state, among them the Northwestern Mesulam Center for Cognitive "
+                "Neurology and Alzheimer&rsquo;s Disease and the Rush Alzheimer&rsquo;s "
+                "Disease Assistance Center for Northern Illinois. Its Senior HelpLine "
+                "is 1-800-252-8966.</p>",
+                "<p>For where a caregiver in Evanston can get a break, see "
+                '<a href="/guides/evanston-respite-care/">respite care in '
+                "Evanston</a>. For a Medicare program that can include respite for a "
+                "parent with dementia who lives at home, see "
+                '<a href="/guides/medicare-guide-model-dementia-care/">Does Medicare '
+                "help with dementia care and respite for a parent at home?</a></p>",
+            ]),
+            ("When wandering means home may no longer be enough", [
+                "<p>A parent who leaves home and cannot find the way back once may do "
+                "it again. If it keeps happening, the question for the family becomes "
+                "how much supervision your parent now needs, and whether it can be "
+                "given at home. "
+                '<a href="/guides/home-care-or-assisted-living-illinois/">Home care or '
+                "assisted living</a> sets out what each costs and what pays for it, "
+                "and "
+                '<a href="/guides/illinois-memory-care-assisted-living/">what Illinois '
+                "requires of memory care in an assisted living community</a> explains "
+                "what a dementia care setting must provide. If your parent has not "
+                "been evaluated for dementia, "
+                '<a href="/guides/dementia-evaluation-parent-illinois/">how to get a '
+                "parent evaluated near Evanston</a> is the place to start.</p>",
+                "<p>If you are not sure which level of care fits your parent now, the "
+                '<a href="/">six-question assessment</a> is a place to start.</p>',
+            ]),
+        ],
+    },
 ]
 
 
@@ -13240,7 +13392,7 @@ RELATED = {
         "life-insurance-pay-for-assisted-living-illinois"],
     "illinois-memory-care-assisted-living": [
         "pay-for-memory-care-illinois",
-        "dementia-evaluation-parent-illinois",
+        "parent-with-dementia-wandering-missing-illinois",
         "couple-different-care-needs-assisted-living-illinois"],
     "hospital-discharge-not-safe-to-go-home": [
         "parent-keeps-falling-at-home-illinois",
@@ -13261,7 +13413,7 @@ RELATED = {
         "illinois-nursing-home-preadmission-screening",
         "illinois-senior-health-insurance-program"],
     "medicare-guide-model-dementia-care": [
-        "illinois-family-caregiver-support-program",
+        "parent-with-dementia-wandering-missing-illinois",
         "illinois-memory-care-assisted-living",
         "medicare-hospice-benefit-explained"],
     "parent-keeps-falling-at-home-illinois": [
@@ -13338,6 +13490,14 @@ RELATED = {
         "assisted-living-quote-checklist-illinois",
         "illinois-supportive-living-program",
         "check-illinois-inspection-records"],
+    # 2026-12-03 (ESCG worker ACQ-528): the dementia wandering guide. Named from
+    # the memory care guide (replacing the dementia evaluation guide, which
+    # keeps 2 inbound) and the GUIDE model guide (replacing the caregiver
+    # support guide, which keeps 3).
+    "parent-with-dementia-wandering-missing-illinois": [
+        "illinois-memory-care-assisted-living",
+        "medicare-guide-model-dementia-care",
+        "evanston-respite-care"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -14024,6 +14184,11 @@ CARDS = {
         "How long does it take to move a parent into assisted living?",
         "The steps Illinois sets before a move: who a community can accept, the "
         "assessment, the service plan and the contract."),
+    "parent-with-dementia-wandering-missing-illinois": (
+        "Staying at home",
+        "A parent with dementia wandered off or got lost?",
+        "Illinois police must take the report without a waiting period; Silver "
+        "Search, what to keep ready, and help near Evanston."),
 }
 
 
