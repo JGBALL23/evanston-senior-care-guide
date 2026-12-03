@@ -12295,7 +12295,7 @@ GUIDES = [
                 "the immediate family member.&rdquo; Your parent is sent three dates "
                 "to choose from at a Driver Services facility near the address on "
                 "their licence, with a 10-day grace period after the last one. If your "
-                "parent tells the state before that grace period ends that they "
+                "parent tells the state before the last day of that grace period that they "
                 "cannot attend for a medical reason, and sends a statement on "
                 "official letterhead signed by a medical specialist, the state gives "
                 "three more dates; this can happen twice, and after the final set "
