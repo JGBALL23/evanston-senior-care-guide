@@ -622,6 +622,25 @@
    "not_before": "the next Chicago day (3 Dec's three live-page changes are used: #160, #161, #162, #164) and after PR #161, which edits the same page, has merged or closed",
    "score": 6.0,
    "found_utc": "2026-12-03T08:43Z"
+  },
+  {
+   "id": "ACQ-479",
+   "task": "Build a guide on drafts: does Medicare or Illinois Medicaid pay for a parent's incontinence supplies (adult briefs, pads, catheter supplies), what a Medicare Advantage plan may add, and how to get them through Illinois Medicaid. Sources on medicare.gov, cms.gov and hfs.illinois.gov only.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:incontinence-supplies-medicare-medicaid-illinois",
+   "evidence": "Google suggestions read 3 Dec 2026: 'does medicare cover incontinence' (10 completions: supplies, products, pads, briefs, underwear, wipes), 'medicaid incontinence supplies illinois' (6, including 'does illinois medicaid cover incontinence supplies'), 'elderly parent incontinence' (8, including 'what to do when elderly parent becomes incontinent'). grep of build-guides.py on main and drafts 3 Dec: no guide mentions incontinence. DEMAND.md Open already holds three topics, so the worker builds it.",
+   "expected_tour_acquisition_value": "Families paying for incontinence supplies are caregivers at home near a care decision; a sourced Illinois answer brings search visitors to the guide and its assessment bridge.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "guide committed to drafts with the five checks passing and the quotation checker FOUND on every quotation, DEMAND.md Done line added, review task queued for an independent reader",
+   "priority": 2,
+   "score": 4.0,
+   "status": "ready",
+   "found_utc": "2026-12-03T08:54Z"
   }
  ],
  "completed": [
@@ -13843,9 +13862,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbJiEERrLNmhbrTeCx",
-   "utc": "2026-12-03T08:53Z",
+   "utc": "2026-12-03T08:55Z",
    "since_utc": "2026-12-03T08:49Z",
-   "productive_min": 3
+   "productive_min": 3,
+   "current": {
+    "what": "ACQ-479",
+    "since_utc": "2026-12-03T08:55Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
@@ -19551,6 +19574,16 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T08:55Z",
+     "run": "cse_014eaiSbJiEERrLNmhbrTeCx",
+     "key": "needs-incontinence-supplies-who-pays",
+     "avenue": "needs",
+     "lane": null,
+     "candidates": 3,
+     "added": 1,
+     "result": "3 Dec 2026: Google suggestions read for 'does medicare cover incontinence' (10), 'medicaid incontinence supplies illinois' (6) and 'elderly parent incontinence' (8); grep of main and drafts: no guide mentions incontinence, medication management or sundowning. Official pages located: medicare.gov/coverage/incontinence-…"
+    },
+    {
      "utc": "2026-12-03T08:53Z",
      "run": "cse_014eaiSbJiEERrLNmhbrTeCx",
      "key": "channels-stroke-support-groups-north-shore",
@@ -21181,17 +21214,6 @@
      "added": 0,
      "result": "Read 3 Dec 2026: Think with Google 'I-Want-to-Go Moments: From Search to Store' (Matt Lawson, April 2015, thinkwithgoogle.com PDF): I-want-to-go = 'searches specific to location when we are trying to find something nearby'; 'near me' interest up 34X since 2011, 80% mobile; 50% of local smartphone searchers visit a sto…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T02:31Z",
-     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
-     "key": "frontier-f130",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: Amada Senior Care Evanston page (amadaseniorcare.com/north-shore-senior-care/evanston-home-care): first screen asks 'Would you or a loved one benefit from in-home senior care?', one named button 'FREE CARE NEEDS CONSULTATION', phone 'Phones Answered 24/7', no stated response time. TheKey Evanston (the…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
