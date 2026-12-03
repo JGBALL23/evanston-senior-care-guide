@@ -15019,8 +15019,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbp7ok2f66vpxhXNvZ",
-   "utc": "2026-12-03T20:50Z",
-   "since_utc": "2026-12-03T20:49Z"
+   "utc": "2026-12-03T20:51Z",
+   "since_utc": "2026-12-03T20:49Z",
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -21099,6 +21100,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T20:51Z",
+     "run": "cse_014eaiSbp7ok2f66vpxhXNvZ",
+     "key": "frontier-f526",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "Read 3 Dec 2026: Evanston Sunrise Lions Club e-Clubhouse (home, projects, calendar: monthly dinner meeting in Skokie, no speaker or program route, Contact page 404); Kiwanis Club of Evanston: no own site found (2 web searches), EPL directory entries 404, kiwanis.org speaker article 403. Neither publishes a route for a…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T20:47Z",
      "run": "cse_014eaiSdbX5hV6nhVdpEYTtT",
      "key": "frontier-f525",
@@ -22732,17 +22744,6 @@
      "candidates": 2,
      "added": 0,
      "result": "F381 drop, 3 Dec 2026. Read: Make read 2 Dec ('eps reporting' 3 impressions pos 64.3; 'senior living reporting' 4, pos 15.5); web results for 'eps reporting' senior Illinois (no Illinois program by that name: equal-pay filings, pension reports); main _dist: no page uses 'EPS'. Likely another state's Elder Protective S…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T18:04Z",
-     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
-     "key": "frontier-f377",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "F377 drop, 3 Dec 2026. Tried warbyparker.com/home-try-on (HTTP 403; not retried). The verdict rests on our own live pages (read today in F364/F362): the six-question assessment says it asks for no name, no email and no phone number and runs in the browser; the tour checklist and the who-to-call sheet are free printabl…",
      "verdict": "drop"
     }
    ],
@@ -32576,9 +32577,14 @@
      "evidence": "S11 names reach as the constraint; scoreboard 29 Nov-3 Dec: 15 genuine visitors, all but 3 from Facebook, 0 from referral. F477 read North Shore Rotary only; no note or question has read Kiwanis or Lions clubs (grep of ops/strategy and planner/frontier, 3 Dec 2026).",
      "output": "The note in ops/strategy/; a prepared ONLY YOU line or operator handoff in ops/proposals/ for one club with a published route, or 'nothing to apply' with why.",
      "why": "Owner, 1 Dec 2026: 'look at any other company's and find out how they do it'. LEARN.md step 5: six questions open; reach is the bottleneck (S11).",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T20:50Z",
-     "added_by": "cse_014eaiSbp7ok2f66vpxhXNvZ"
+     "added_by": "cse_014eaiSbp7ok2f66vpxhXNvZ",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T20:51Z",
+     "run": "cse_014eaiSbp7ok2f66vpxhXNvZ",
+     "added": 0,
+     "result": "Read 3 Dec 2026: Evanston Sunrise Lions Club e-Clubhouse (home, projects, calendar: monthly dinner meeting in Skokie, no speaker or program route, Contact page 404); Kiwanis Club of Evanston: no own site found (2 web searches), EPL directory entries 404, kiwanis.org speaker article 403. Neither publishes a route for an outside speaker; Rotary route already with Joseph. Note ops/strategy/F526-service-clubs.md. Nothing to apply."
     },
     {
      "id": "F527",
