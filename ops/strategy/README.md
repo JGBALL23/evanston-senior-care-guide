@@ -167,3 +167,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F365 (3 Dec 2026): Heath brothers, bright spots; drop (the bright-spot analysis of posts was done in F121 and S18 and already reordered the post calendar).
 - F360 (3 Dec 2026): Putnam, bridging social capital; drop (no new Evanston bridging group with a general address; intergenerational tech help already runs through Levy Senior Center).
 - F368 (3 Dec 2026): MrBeast production rules (title promise, first minute); watch (no page on page one with impressions and no clicks; far-down pages are a ranking problem, ACQ-502).
+- F369 (3 Dec 2026): Trader Joe's Fearless Flyer, a recurring printable; watch (no organization prints the who-to-call sheet yet; reopen on the first reply or placement).
