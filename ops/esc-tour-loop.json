@@ -601,6 +601,27 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-03T06:42Z",
    "note": "3 Dec 2026: today's three live-page slots are used; takes a later slot (4 Dec has ACQ-464 and ACQ-465 first)."
+  },
+  {
+   "id": "ACQ-478",
+   "task": "Live sheet evanston-who-to-call, section 'Your parent needs help to keep living at home': add one sourced paragraph on the City of Evanston's Housing Rehabilitation Program (0% deferred loans for health, safety and accessibility repairs for owner-occupied homes under 80% of Area Median Income; pre-application on the City page, or call 311 for the Housing Loan Specialist) and the Senior Services Handyman program (one in-person Senior Services application; most programs 65+ with income rules). Quote only words on the two City pages as read that day; review PR against main from current main after PR #161 has merged (or is closed), with one in-session independent reader verifying every changed sentence.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:who-to-call-home-repair-help",
+   "evidence": "Read 3 Dec 2026: cityofevanston.org housing_rehab_loans.php ('Eligible homeowners may receive financial help to make eligible improvements to address health, safety, and accessibility challenges. In most cases, this help comes as 0% interest loans that are deferred'; '<80% Area Median Income'; pre-application link; 'call 311 and ask to speak to the Housing Loan Specialist'); Levy Senior Center senior_services/index.php ('With just one in-person application, eligible seniors can explore ... assistance through the Handyman program'; 'typically set at 65 years or older'). grep of build-guides.py on main b7e3a41 and on PR #161's branch: no 'handyman', 'housing rehab' or home repair help anywhere on the site. cityofevanston.org is already a cited host on this page. From frontier F265 (ops/strategy/F265-home-repair-programs.md).",
+   "expected_tour_acquisition_value": "Families weighing 'stay home or move' are at the decision stage; a complete, local answer on the sheet families print and share keeps them using the guide, whose next step is the tour checklist and tour request.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "a review PR against main with the paragraph, build and every suite passing, quotation checker FOUND on evanston-who-to-call, and 'Corrections verified' from an independent reader in ops/reviews/live/evanston-who-to-call.md; or a verdict with the reason (for example the City pages changed)",
+   "not_before_utc": "2026-12-04T06:00Z",
+   "status": "waiting_on_data",
+   "not_before": "the next Chicago day (3 Dec's three live-page changes are used: #160, #161, #162, #164) and after PR #161, which edits the same page, has merged or closed",
+   "score": 6.0,
+   "found_utc": "2026-12-03T08:43Z"
   }
  ],
  "completed": [
@@ -13822,8 +13843,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdsgfaLtEsJvbRRLET",
-   "utc": "2026-12-03T08:38Z",
-   "since_utc": "2026-12-03T08:37Z"
+   "utc": "2026-12-03T08:43Z",
+   "since_utc": "2026-12-03T08:37Z",
+   "productive_min": 8
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
@@ -19501,6 +19523,72 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T08:43Z",
+     "run": "cse_014eaiSdsgfaLtEsJvbRRLET",
+     "key": "frontier-f265",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "3 Dec 2026: read cityofevanston.org housing_rehab_loans.php (0% deferred loans for health, safety, accessibility; <80% AMI; pre-application; 311) and Levy Senior Services index.php (Handyman program in one in-person application; mostly 65+). No page on main or PR #161 mentions home repair help. Added ACQ-478: a source…",
+     "verdict": "act"
+    },
+    {
+     "utc": "2026-12-03T08:42Z",
+     "run": "cse_014eaiSdsgfaLtEsJvbRRLET",
+     "key": "frontier-f264",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: consumer.ftc.gov PassItOn, May 2026 alert and sharing blog all 404 to curl; alert read only as a WebFetch summary (short practical articles, printable bookmarks, 13 ready-to-use presentations others can give). Our printables exist; the talk route is prepared (ops/proposals/epl-program-proposal.md, map D8, …",
+     "verdict": "watch"
+    },
+    {
+     "utc": "2026-12-03T08:41Z",
+     "run": "cse_014eaiSdsgfaLtEsJvbRRLET",
+     "key": "frontier-f263",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: no new source needed: Evanston's home-delivered meal provider (Meals on Wheels Northeastern Illinois) is already handled: live guide illinois-home-delivered-meals; email text em-1202w ready in growth.json (high-intent referrers, 3 Dec); its site walked 1 and 3 Dec (mealsonwheelsnei.org/home-meal-delivery) …",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-03T08:41Z",
+     "run": "cse_014eaiSdsgfaLtEsJvbRRLET",
+     "key": "frontier-f262",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: read medicare.gov basics/costs/help/drug-costs (ssa.gov not an allowed host). Live guide medicare-extra-help-prescription-drug-costs (reviewed 25 Nov) already carries the 2026 limits (23,940/18,090; 32,460/36,100) and 2027 costs (5.80, 14.40, 2,400, 4.90); all match today. Nothing to apply. Note ops/strate…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-03T08:41Z",
+     "run": "cse_014eaiSdsgfaLtEsJvbRRLET",
+     "key": "frontier-f261",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: read veterans.illinois.gov homes.html, homes-faq.html, chicago-veterans-home.html. Already covered: the live veterans long-term care guide's State Veterans Homes section (ACQ-314, 30 Nov) cites all three; its $1,659 maximum, 70%-100% rule, Chicago Adjutant (773) 794-3763 and the waiting-list wording all ma…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-03T08:40Z",
+     "run": "cse_014eaiSdsgfaLtEsJvbRRLET",
+     "key": "frontier-f260",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: read nia.nih.gov 'Long-distance caregiving' and 'What Is Long-Distance Caregiving?' (reviewed 12 Oct 2023; the named 'Getting Started' URL is 404). No page on main or drafts mentions long-distance caregiving; best fit is the live holiday-visit guide. Not applied: nia.nih.gov is not an allowed citation host…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-03T08:36Z",
      "run": "cse_014eaiScmiioyvGKQtcMtwcp",
      "key": "channels-evanston-veteran-resource-lists",
@@ -21075,72 +21163,6 @@
      "added": 0,
      "result": "Read 3 Dec 2026 on skokielibrary.info: Resources & Services (no older-adult/caregiver audience page; those paths 404), Information Guides, Health & Wellness guide (government and national medical bodies only, incl. Village of Skokie HHS senior services, NIA; no choosing-care section), Propose an Event (presenter form,…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T00:56Z",
-     "run": "cse_014eaiSezDr1PCJRFfwQey4m",
-     "key": "frontier-f123",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: ries.com/books ('look inside the mind of the consumer to find a position you can own'); two ries.com articles 404. One idea: work out which care fits in Evanston and what it costs without giving a phone number (from S14's directory comparison). Live home: first screen says it; description says it last…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T00:55Z",
-     "run": "cse_014eaiSezDr1PCJRFfwQey4m",
-     "key": "frontier-f122",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026 on cje.net: home, Caregiver Resources, Support & Therapy Groups. Free groups incl. virtual dementia Family Caregiver Support Group, Care Partners groups, free Memory Cafe (Chicago), free legal/benefits help; runs Evanston Adult Day and Center for Cognitive Services; no outside-resource list or listing …",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T00:53Z",
-     "run": "cse_014eaiSezDr1PCJRFfwQey4m",
-     "key": "frontier-f121",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "Read 3 Dec 2026: Sean Ellis Substack 'Supercharging Growth: The Role of AI in ICE Scoring' (3 Oct 2024, preview) and Lenny's Newsletter interview (5 Sep 2024): ICE = impact, confidence, ease, each 1-10. Scored waiting post hooks from cloud.json per_tag (assessment 7 visitors, checklist 4, Medicare 0, holiday 0, rest u…",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T00:50Z",
-     "run": "cse_014eaiSdei4zfJPK3orpgSSv",
-     "key": "frontier-f120",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "3 Dec 2026: evanstonroundtable.com answered HTTP 429 (Too Many Requests) to curl with a browser agent and to the web fetch tool (home page and /submit/); not retried by another route. No source read, so no verdict on its submission routes. Reopens when a session can read evanstonroundtable.com (its submission, letters…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T00:50Z",
-     "run": "cse_014eaiSdei4zfJPK3orpgSSv",
-     "key": "frontier-f119",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 3,
-     "added": 1,
-     "result": "Read 3 Dec 2026: cxl.com heuristic-analysis article and CRO overview. Walked home, Benefit Access guide and Medicare guide on iPhone 13 (main 2b35400 served locally), scored per CXL. Severity 3: Benefit Access guide says online only but linked the Department only in sources: fixed in PR #153 (6226e1f), reader-verified…",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T00:40Z",
-     "run": "cse_014eaiSdei4zfJPK3orpgSSv",
-     "key": "frontier-f118",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 1,
-     "result": "Read 3 Dec 2026: brain.northwestern.edu home, Get Care & Support, Support Groups, Community Partners. Free monthly virtual family groups (PPA, FTD, younger-onset; social-work facilitated; no fee; phone screening) not on any live page; the dementia-evaluation guide names the centre for diagnosis only. Added ACQ-438 (so…",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -26479,9 +26501,14 @@
      "evidence": "No question or note has read a source on long-distance caregiving; the Search Console reads include national and out-of-area queries, and holiday travel (December) is when distant children see a parent in person.",
      "output": "A sentence or section for a live guide's next review round (review PR), a post text, or 'nothing to apply' with the reason.",
      "why": "Adult children living elsewhere are a large share of senior-living decision makers; a visit planned around a trip is a tour request.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T08:38Z",
-     "added_by": "cse_014eaiSdsgfaLtEsJvbRRLET"
+     "added_by": "cse_014eaiSdsgfaLtEsJvbRRLET",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T08:40Z",
+     "run": "cse_014eaiSdsgfaLtEsJvbRRLET",
+     "added": 0,
+     "result": "3 Dec 2026: read nia.nih.gov 'Long-distance caregiving' and 'What Is Long-Distance Caregiving?' (reviewed 12 Oct 2023; the named 'Getting Started' URL is 404). No page on main or drafts mentions long-distance caregiving; best fit is the live holiday-visit guide. Not applied: nia.nih.gov is not an allowed citation host (ROUTINE.md, check-guides.js gate); two medicare.gov caregiver URLs 404; live-page limit for 3 Dec used (#160-#162, #164). Watch: reopen when an allowed host carries the guidance or nih.gov is allowed. Note ops/strategy/F260-long-distance-caregiving.md."
     },
     {
      "id": "F261",
@@ -26491,9 +26518,14 @@
      "evidence": "F254 read local veterans posts and F89 the VA caregiver pages; no note has read the state veterans homes, a care option veterans' families in Cook County weigh.",
      "output": "A sentence for the VA-related live guide's next review round, a fix PR, or 'nothing to apply'.",
      "why": "Veterans' families compare a state veterans home with assisted living; a clear, sourced comparison keeps them on our tour path.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T08:38Z",
-     "added_by": "cse_014eaiSdsgfaLtEsJvbRRLET"
+     "added_by": "cse_014eaiSdsgfaLtEsJvbRRLET",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T08:41Z",
+     "run": "cse_014eaiSdsgfaLtEsJvbRRLET",
+     "added": 0,
+     "result": "3 Dec 2026: read veterans.illinois.gov homes.html, homes-faq.html, chicago-veterans-home.html. Already covered: the live veterans long-term care guide's State Veterans Homes section (ACQ-314, 30 Nov) cites all three; its $1,659 maximum, 70%-100% rule, Chicago Adjutant (773) 794-3763 and the waiting-list wording all match today's pages. Nothing new to apply. Note ops/strategy/F261-illinois-veterans-homes.md."
     },
     {
      "id": "F262",
@@ -26503,9 +26535,14 @@
      "evidence": "Benefit Access, Medicare Savings Programs and Medicaid pages were read (F82, F85, F81); no question has read SSA's Extra Help pages.",
      "output": "A sourced sentence in a live guide via a review PR, or 'nothing to apply'.",
      "why": "Drug costs are part of the monthly budget a family adds up before touring; a correct pointer builds trust in the guide.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T08:38Z",
-     "added_by": "cse_014eaiSdsgfaLtEsJvbRRLET"
+     "added_by": "cse_014eaiSdsgfaLtEsJvbRRLET",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T08:41Z",
+     "run": "cse_014eaiSdsgfaLtEsJvbRRLET",
+     "added": 0,
+     "result": "3 Dec 2026: read medicare.gov basics/costs/help/drug-costs (ssa.gov not an allowed host). Live guide medicare-extra-help-prescription-drug-costs (reviewed 25 Nov) already carries the 2026 limits (23,940/18,090; 32,460/36,100) and 2027 costs (5.80, 14.40, 2,400, 4.90); all match today. Nothing to apply. Note ops/strategy/F262-extra-help.md."
     },
     {
      "id": "F263",
@@ -26515,9 +26552,14 @@
      "evidence": "F94 read IDoA's home-delivered meals program page; no question has walked a local provider's own site as a family meets it.",
      "output": "A map item with ACT, WATCH or DROP for the provider as a referrer, an email text for the operator, or 'nothing to apply'.",
      "why": "Families who arrange meals for a parent living alone are often a step before assisted living; the provider meets them.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T08:38Z",
-     "added_by": "cse_014eaiSdsgfaLtEsJvbRRLET"
+     "added_by": "cse_014eaiSdsgfaLtEsJvbRRLET",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T08:41Z",
+     "run": "cse_014eaiSdsgfaLtEsJvbRRLET",
+     "added": 0,
+     "result": "3 Dec 2026: no new source needed: Evanston's home-delivered meal provider (Meals on Wheels Northeastern Illinois) is already handled: live guide illinois-home-delivered-meals; email text em-1202w ready in growth.json (high-intent referrers, 3 Dec); its site walked 1 and 3 Dec (mealsonwheelsnei.org/home-meal-delivery) and judged DROP as a resource-list host (ops/research/resource-lists-2026-12-03.md: volunteer resources only, no partner list). Re-walking it would repeat 3 Dec work. Nothing new to apply."
     },
     {
      "id": "F264",
@@ -26527,9 +26569,14 @@
      "evidence": "S12 'what travels' read general sharing research; no note has read a government campaign built for older adults to pass information on.",
      "output": "A change to a printable or a post text, or 'nothing to apply' with the reason.",
      "why": "Word of mouth among older adults and their children is a reach channel the guide has no paid alternative for.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T08:38Z",
-     "added_by": "cse_014eaiSdsgfaLtEsJvbRRLET"
+     "added_by": "cse_014eaiSdsgfaLtEsJvbRRLET",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T08:42Z",
+     "run": "cse_014eaiSdsgfaLtEsJvbRRLET",
+     "added": 0,
+     "result": "3 Dec 2026: consumer.ftc.gov PassItOn, May 2026 alert and sharing blog all 404 to curl; alert read only as a WebFetch summary (short practical articles, printable bookmarks, 13 ready-to-use presentations others can give). Our printables exist; the talk route is prepared (ops/proposals/epl-program-proposal.md, map D8, L22a, F138a) and waits on a presenter. A presenter-free kit has no venue evidence. Watch: reopen when a venue says it uses outside materials without the author, or the FTC pages are readable. Note ops/strategy/F264-ftc-pass-it-on.md."
     },
     {
      "id": "F265",
@@ -26539,9 +26586,14 @@
      "evidence": "No question has read home modification or repair programs; 'stay home or move' is a decision-stage question the guides address.",
      "output": "A sourced sentence for a live guide via a review PR, a map item, or 'nothing to apply'.",
      "why": "A family who learns the honest limits of modifying a home is closer to touring; a fair guide earns their trust.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T08:38Z",
-     "added_by": "cse_014eaiSdsgfaLtEsJvbRRLET"
+     "added_by": "cse_014eaiSdsgfaLtEsJvbRRLET",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T08:43Z",
+     "run": "cse_014eaiSdsgfaLtEsJvbRRLET",
+     "added": 1,
+     "result": "3 Dec 2026: read cityofevanston.org housing_rehab_loans.php (0% deferred loans for health, safety, accessibility; <80% AMI; pre-application; 311) and Levy Senior Services index.php (Handyman program in one in-person application; mostly 65+). No page on main or PR #161 mentions home repair help. Added ACQ-478: a sourced paragraph in who-to-call 'help to keep living at home', review PR from 4 Dec after #161 merges (3 Dec live-page limit used). Note ops/strategy/F265-home-repair-programs.md."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",

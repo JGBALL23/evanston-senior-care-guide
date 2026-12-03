@@ -145,3 +145,9 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F256 (3 Dec 2026): hearing care clinics and HLAA North Shore; watch (no resource list or suggestion route; HLAA meetings a later talk venue).
 - F259 (3 Dec 2026): Surgeon General isolation advisory; watch (hhs.gov 403 from this environment).
 - F255 (3 Dec 2026): Parkinson's Foundation on planning for more care; watch (no measured demand; groups have no published route).
+- F260 (3 Dec 2026): NIA on long-distance caregiving; watch (nia.nih.gov not an allowed citation host; no page mentions long-distance caregivers).
+- F261 (3 Dec 2026): Illinois Veterans' Homes pages; drop (veterans guide section current, figures match).
+- F262 (3 Dec 2026): Medicare Extra Help; drop (Extra Help guide figures match Medicare.gov today).
+- F263 (3 Dec 2026): home-delivered meal provider; drop (guide live, email text ready, list host judged DROP the same day).
+- F264 (3 Dec 2026): FTC Pass It On; watch (pages 404 here; talk kit has no venue evidence).
+- F265 (3 Dec 2026): City home repair and Handyman programs; act (ACQ-478, who-to-call paragraph from 4 Dec).
