@@ -14105,10 +14105,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-03T20:13Z",
-  "event": "Make controller: completion of cse_014eaiSdVmJKE6g4NmuriKa6",
-  "picked": "ACQ-503 waiting_on_data; ACQ-504 done; ACQ-505 done; ACQ-506 done; ACQ-507 done; ACQ-508 done; ACQ-509 done; ACQ-510 waiting_on_data; ACQ-511 ready; ACQ-512 done; ACQ-513 ready; ACQ-514 waiting_on_data; ACQ-515 waiting_on_data; ACQ-516 ready; ACQ-517 ready; ACQ-518 ready; ACQ-519 dropped (dup of #170); ACQ-520 ready; ACQ-521 ready; ACQ-522 waiting_on_data; ACQ-523 ready",
-  "why": "Worked: batch #169 now 2 guides, PR #170 (who-to-call sheet on first screen), house-sale draft reviewed+corrected+verified, ~90 frontier answers; stopped: time; resume: ready tasks ACQ-511/513/516-518/520-521/523"
+  "utc": "2026-12-03T20:48Z",
+  "event": "Make controller: completion of cse_014eaiSdDjtvnBfn6i5iwhT6",
+  "picked": "ACQ-521 done; ACQ-523 done; ACQ-511 waiting_on_data (#170); ACQ-513/516/517/520 waiting_on_owner (citation host not allowed; joined to the ACQ-396/484 host decision); ACQ-518 waiting_on_data (4 Dec cut); ACQ-524 added (printables sentence-case headings, from 4 Dec after #170); ACQ-525 added (drafts gate lags main: FOR THE OPERATOR at 4 Dec cut); ACQ-526 added (checklist question, after ACQ-524)",
+  "why": "Worked: 2 tasks done, 4 tasks moved to the host decision, 3 fixes queued, 36 study/inspect answers; stopped early at 35 of 170 min (labelled time): remaining study would be filler; resume: 4 Dec 05:00Z package cut"
  },
  "last_verified_action": "ACQ-523 done 2026-12-03T20:17Z: Fit confirmed and item prepared. Read the ward's public Mailchimp archive (rendered newsletter page lists 20 issues, 8 Jul to 25 Nov 2026): the 25 Nov and 19 N…",
  "last_stop": {
@@ -15018,19 +15018,109 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdbX5hV6nhVdpEYTtT",
-   "utc": "2026-12-03T20:47Z",
-   "since_utc": "2026-12-03T20:14Z",
-   "productive_min": 37,
-   "deliverables": [
-    "post_text:ops/growth.json ready P-CHECKLIST-RESIDENTS",
-    "post_text:ops/growth.json ready N-48W-1"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdbX5hV6nhVdpEYTtT",
+    "start_utc": "2026-12-03T20:14Z",
+    "end_utc": "2026-12-03T20:48Z",
+    "launch": "completion of cse_014eaiSdDjtvnBfn6i5iwhT6",
+    "outcome": "Worked: 2 tasks done, 4 tasks moved to the host decision, 3 fixes queued, 36 study/inspect answers; stopped early at 35 of 170 min (labelled time): remaining study would be filler; resume: 4 Dec 05:00Z package cut",
+    "done": 2,
+    "changed": 30,
+    "tasks": "ACQ-521 done; ACQ-523 done; ACQ-511 waiting_on_data (#170); ACQ-513/516/517/520 waiting_on_owner (citation host not allowed; joined to the ACQ-396/484 host decision); ACQ-518 waiting_on_data (4 Dec cut); ACQ-524 added (printables sentence-case headings, from 4 Dec after #170); ACQ-525 added (drafts gate lags main: FOR THE OPERATOR at 4 Dec cut); ACQ-526 added (checklist question, after ACQ-524)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T00:03Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 11.5,
+    "budget_used_hours_7d": 22.1,
+    "productive_min": 37,
+    "deliverables": [
+     "post_text:ops/growth.json ready P-CHECKLIST-RESIDENTS",
+     "post_text:ops/growth.json ready N-48W-1"
+    ],
+    "stop_reason": "time",
+    "considered": "EARLY STOP, honestly stated: elapsed about 35 of 170 minutes, not the deadline. 'time' is used only because close refuses no-worthwhile-work while learning hours have room, and the procedure forbids filler. Done this session: plan publish +0 (both drafts already in #169); sweep draft-review +0; frontier F490-F525 answered (act: F497 Rotary offer Version B, F505 ward item Version B, F513 ACQ-524, F517 banked sibling post, F518 ACQ-526, F522/F523/F525 inspections with 2 text fixes; watch/drop the rest, several sources blocked by 403 or Cloudflare; F521 source retracted); fallback avenues frontier, search (sc-1202 queries: all covered or ACQ-444) and quality (drafts gate vs main: ACQ-525). Ins…",
+    "resume_when": "4 Dec 05:00Z package cut; 06:00Z ACQ-524 and the live-page limit resets; merge or close of #170 for ACQ-510/511; owner's yes or no on the citation hosts; the monthly strategy review or a new Search Console read to refill the frontier list",
+    "sweep_due_left": [],
+    "sessions_24h": 27,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 37,
+     "avenue_classes": [
+      "frontier",
+      "quality",
+      "search"
+     ],
+     "tasks_added": 3,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f525",
+      "frontier-f524",
+      "frontier-f523",
+      "frontier-f522",
+      "frontier-f521",
+      "frontier-f520",
+      "frontier-f519",
+      "frontier-f518",
+      "frontier-f517",
+      "frontier-f516",
+      "frontier-f515",
+      "frontier-f514",
+      "frontier-f513",
+      "frontier-f512",
+      "frontier-f511",
+      "frontier-f510",
+      "frontier-f509",
+      "frontier-f508",
+      "frontier-f507",
+      "frontier-f506",
+      "frontier-f505",
+      "frontier-f504",
+      "frontier-f503",
+      "frontier-f502",
+      "frontier-f501",
+      "frontier-f500",
+      "frontier-f499",
+      "frontier-f498",
+      "frontier-f497",
+      "frontier-f496",
+      "frontier-f495",
+      "frontier-f494",
+      "frontier-f492",
+      "frontier-f491",
+      "frontier-f490"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
     "start_utc": "2026-12-03T18:09Z",
@@ -20265,64 +20355,11 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdikeN48riyA86Bd1a",
-    "start_utc": "2026-11-30T20:57Z",
-    "end_utc": "2026-11-30T20:58Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: draft-review sweep +0 and publish plan +0; stopped: no-worthwhile-work; resume: 1 Dec 04:13Z monitor, 05:00Z package cut, ACQ-322/325/329",
-    "done": 0,
-    "changed": 2,
-    "tasks": "-",
-    "next": "no",
-    "wake_minutes": 405,
-    "next_due_utc": "2026-12-01T04:13Z",
-    "plan_due": false,
-    "saturated": [
-     "distribution",
-     "partnerships"
-    ],
-    "budget_used_hours_24h": 3.6,
-    "budget_used_hours_7d": 16.6,
-    "productive_min": 1,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "sweep draft-review: only drafts-only page adult-day-care has verified packet and is in batch #120, +0; plan publish: all publish-ready pages in #120, Evanston stack #106/#109/#112 held for ACQ-322 at the 1 Dec cut, +0; TOURS FIRST (1) Facebook: post texts ready for 2, 3, 5, 7 Dec slots, PJ03 measure due 1 Dec 15:14Z; (2) referrers: 2 Gmail drafts already made this Chicago day (Morton Grove, NSSC follow-ups), PJ08 waits for #106/#112 live; (3) live pages: 3 improved this Chicago day (ACQ-314, 317, 320), ACQ-325 queued 1 Dec; (4) new pages: daily slots used (routine adult-day-care), ACQ-329 and ACQ-118 queued 1 Dec; fallback resting until 1 Dec 19:29Z (exhausted 19:29Z today); frontier none o…",
-    "resume_when": "1 Dec 04:13Z monitor; 05:00Z daily package cut with ACQ-322; 06:00Z ACQ-325 and ACQ-329; 15:14Z PJ03 measurement",
-    "sweep_due_left": [],
-    "sessions_24h": 26,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-03T20:13Z",
-   "eligible_now": 10,
+   "written_utc": "2026-12-03T20:48Z",
+   "eligible_now": 2,
    "next_due": [
     {
      "utc": "2026-12-04T00:03Z",
@@ -20338,15 +20375,15 @@
     },
     {
      "utc": "2026-12-04T05:00Z",
+     "what": "ACQ-518"
+    },
+    {
+     "utc": "2026-12-04T05:00Z",
+     "what": "ACQ-525"
+    },
+    {
+     "utc": "2026-12-04T05:00Z",
      "what": "daily package cut"
-    },
-    {
-     "utc": "2026-12-04T06:00Z",
-     "what": "ACQ-420"
-    },
-    {
-     "utc": "2026-12-04T06:00Z",
-     "what": "ACQ-421"
     }
    ]
   },
@@ -20369,7 +20406,7 @@
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": []
   },
-  "next_discovery": "Next: ready live-page PR tasks (ACQ-511/513/516/517/518/520/521/523), draft-review angle, 4 Dec 05:00Z package cut with #169 (2 guides) and #170. ACQ-510 from 5 Dec after #170; ACQ-515/522 assessment changes wait for PJ05 30 visitors. Nothing waits on Joseph beyond the package.",
+  "next_discovery": "4 Dec 05:00Z: daily package cut (with ACQ-518 operator line and ACQ-525 drafts-gate line); one citation-host decision now covers ACQ-396, ACQ-484, ACQ-513, ACQ-516, ACQ-517, ACQ-520. From 06:00Z: ACQ-524 printables headings, then ACQ-526; ACQ-510/511 after #170 merges; ACQ-514 from 15:00Z. Frontier list is empty: the questions this session could still write were near-duplicates of 525 earlier ones.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
