@@ -601,6 +601,27 @@
    "found_utc": "2026-12-03T05:47Z",
    "not_before_utc": "2027-01-04T15:00Z",
    "note": "3 Dec 2026: due when the registry should be live (1 Jan 2027); first working day after."
+  },
+  {
+   "id": "ACQ-457",
+   "task": "Live-page link (from F226): in illinois-benefit-access-program (the site's best-performing guide), add one related link to illinois-senior-health-insurance-program where the guide names the Senior HelpLine or Medicare help, so the SHIP guide (no impressions, map I06a) gets a link from a page Google shows. Small review PR against main from claude/<name>; the link sentence is reader-checked like any change.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-f226-bap-to-ship-link",
+   "priority": 3,
+   "evidence": "IDoA FY25 Annual Report (read 3 Dec 2026): the Senior HelpLine 'answered 135,995 calls'; 'Approximately 43 percent ... regarding the Benefit Access Program'; 'Medicare counseling, private health insurance and related health coverage plans were 12 percent'. Make read 2 Dec: BAP guide 145 impressions, 3 clicks, position 13.6; SHIP guide absent. BAP guide links CCP but not SHIP (grep, 3 Dec).",
+   "expected_tour_acquisition_value": "helps Google find and index the SHIP guide through the site's strongest page; families calling about one state program usually need the next",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "link added; build and all suites pass; review PR open; reader check finished",
+   "score": 6.0,
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-03T05:49Z",
+   "not_before_utc": "2026-12-23T15:00Z",
+   "note": "3 Dec 2026: the BAP guide changed 3 Dec (package #154, online-application link) and is reviewed 25 Nov: held by the 28-day rule."
   }
  ],
  "completed": [
@@ -13299,7 +13320,7 @@
    "holder": "cse_014eaiSen4rNcMdnXbztr96W",
    "utc": "2026-12-03T05:49Z",
    "since_utc": "2026-12-03T03:57Z",
-   "productive_min": 62,
+   "productive_min": 63,
    "deliverables": [
     "map_item:S2, R1, SC5",
     "verification:main b7e3a41",
@@ -13307,11 +13328,7 @@
     "publish_pr:#159",
     "research_report:ops/research/resource-lists-2026-12-03.md",
     "research_report:ops/research/resource-lists-2026-12-03.md"
-   ],
-   "current": {
-    "what": "explore:frontier:F226",
-    "since_utc": "2026-12-03T05:49Z"
-   }
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
@@ -18857,6 +18874,17 @@
     {
      "utc": "2026-12-03T05:49Z",
      "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "key": "frontier-f226",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 1,
+     "result": "Read 3 Dec 2026: IDoA FY25 Annual Report (PDF): Senior HelpLine 135,995 calls; Benefit Access Program 43%, Elder Rights 17%, CCP 14%, Medicare and health coverage counseling 12%, OAS services 3%. Every top category already has a live guide (BAP, elder abuse/ombudsman, CCP, SHIP), and the BAP guide is the site's best p…",
+     "verdict": "act"
+    },
+    {
+     "utc": "2026-12-03T05:49Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
      "key": "frontier-f225",
      "avenue": "frontier",
      "lane": null,
@@ -20483,16 +20511,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 2 Dec 2026: Google suggestions for 'hospice in assisted living' (10: facilities, while in, respite care in, benefits of, vs). Live medicare-hospice-benefit-explained already answers it in its body (Medicare says hospice is provided wherever the parent lives, including assisted living; room and board not paid), bu…"
-    },
-    {
-     "utc": "2026-12-02T06:44Z",
-     "run": "cse_014eaiSbmbzqmi9z7GKBJnCi",
-     "key": "needs-emergency-respite-care-elderly-illinois",
-     "avenue": "needs",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 2 Dec 2026: Google suggestions for 'emergency respite' (10, incl. 'emergency respite care for elderly', 'for dementia patients'), 'parent dementia refuses help' (7), 'assisted living after stroke' (6), 'parent with dementia wandering' (none). Live evanston-respite-care has no emergency section. Candidate: emergen…"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -25249,9 +25267,14 @@
      "evidence": "Demand evidence so far is Search Console and public questions; IDoA's own call data has not been read; ilaging.illinois.gov is an allowed host.",
      "output": "Note; demand topics added to DEMAND.md on drafts only if the evidence type DEMAND.md accepts is met, otherwise a planning note; or 'nothing to apply'.",
      "why": "The state's call log is the largest record of what families ask; it shows the questions we have not answered.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T05:46Z",
-     "added_by": "cse_014eaiSen4rNcMdnXbztr96W"
+     "added_by": "cse_014eaiSen4rNcMdnXbztr96W",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T05:49Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "added": 1,
+     "result": "Read 3 Dec 2026: IDoA FY25 Annual Report (PDF): Senior HelpLine 135,995 calls; Benefit Access Program 43%, Elder Rights 17%, CCP 14%, Medicare and health coverage counseling 12%, OAS services 3%. Every top category already has a live guide (BAP, elder abuse/ombudsman, CCP, SHIP), and the BAP guide is the site's best performer, consistent with the state's call mix, so no new demand topic (DEMAND.md takes Search Console or public-question evidence anyway). Gap found: the BAP guide links CCP but not the SHIP guide, which has no impressions (I06a). Added ACQ-457: one related link BAP -> SHIP, hel…"
     },
     {
      "id": "F227",
