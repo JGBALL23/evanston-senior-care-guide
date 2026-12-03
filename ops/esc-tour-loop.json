@@ -14466,7 +14466,7 @@
    "holder": "cse_014eaiSdVmJKE6g4NmuriKa6",
    "utc": "2026-12-03T17:57Z",
    "since_utc": "2026-12-03T17:42Z",
-   "productive_min": 14
+   "productive_min": 15
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -20361,6 +20361,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T17:57Z",
+     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "key": "frontier-f367",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "F367 act, 3 Dec 2026. Read: AP 'Chewy sends pet paintings to keep customers from straying' (1 Jan 2021, Spokesman-Review copy), search summaries of Bloomberg 2016 (handwritten cards). Mechanism: unprompted, specific, personal thanks, then proof it mattered. Applied: ops/proposals/thank-you-first-referrer.md (note 1 wi…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T17:56Z",
      "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
      "key": "frontier-f369",
@@ -21985,17 +21996,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 3 Dec 2026: Medicare.gov 'Joining a plan' (MA Open Enrollment Period, 'only if you're already in a Medicare Advantage Plan', January 1-March 31: switch MA plans or 'Drop your Medicare Advantage Plan and return to Original Medicare', then join a separate drug plan; starts the first of the month after the request).…",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T05:47Z",
-     "run": "cse_014eaiSen4rNcMdnXbztr96W",
-     "key": "frontier-f222",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 1,
-     "result": "Read 3 Dec 2026: IDPH Alzheimer's Disease State Plan 2026-2029 (January 2026 PDF; searched for dated actions and read the legislation section). Two dated 2027 moments: the Secretary of State's advance directives registry with POLST forms 'operational by January 1, 2027' (P.A. 103-0908), and insurance coverage of Alzhe…",
      "verdict": "act"
     }
    ],
@@ -29116,9 +29116,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'chewy' appears in no question or note; outcomes 28 days: 0 organization replies so far, 11 referral emails sent.",
      "output": "One prepared thank-you or follow-up text pattern in ops/proposals/ for the first organization that replies or links, or 'not applied' with the reason.",
      "why": "The first organization that helps us is the most likely second referrer; how we thank it decides whether it does it again.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T17:55Z",
-     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6"
+     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T17:57Z",
+     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "added": 0,
+     "result": "F367 act, 3 Dec 2026. Read: AP 'Chewy sends pet paintings to keep customers from straying' (1 Jan 2021, Spokesman-Review copy), search summaries of Bloomberg 2016 (handwritten cards). Mechanism: unprompted, specific, personal thanks, then proof it mattered. Applied: ops/proposals/thank-you-first-referrer.md (note 1 within two working days of an organization's reply; note 2 after ~4 weeks with tag visitor counts only); growth.json log line. Not applied: gifts or printing (money). Note ops/strategy/F367-thank-the-first-referrer.md."
     },
     {
      "id": "F368",
