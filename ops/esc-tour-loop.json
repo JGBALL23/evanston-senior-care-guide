@@ -460,25 +460,6 @@
    "note": "After the 2 Dec package; live-page slots for 2 Dec used.",
    "score": 8.0,
    "found_utc": "2026-12-02T07:15Z"
-  },
-  {
-   "id": "ACQ-436",
-   "task": "Add one sourced paragraph to the live guide illinois-memory-care-assisted-living pointing Evanston families to the City of Evanston's Dementia Friendly Evanston Resources page (memory cafes and caregiver support groups, quoted from the page) and to the live guide evanston-respite-care, as a small review pull request against main from claude/memory-care-local-support",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "needs:memory-care-local-support-line",
-   "evidence": "Read 3 Dec 2026: cityofevanston.org Dementia Friendly Evanston Resources page (allowed host; already in SRC; rendered in a browser): lists the Evanston Virtual Memory Cafe (weekly, Thursdays 2-3pm), the OAsis in-person memory cafe (monthly, Robert Crown), House of Welcome's virtual dementia family support group. main _dist/guides/illinois-memory-care-assisted-living has no support group, memory cafe or respite link (grep, 3 Dec 2026). ACQ-396 (Alzheimer's Helpline line) is blocked on the alz.org host; this uses an allowed host.",
-   "expected_tour_acquisition_value": "Families at a dementia decision get a free local next step from the memory care guide, keeping the guide the one they trust and return to before asking for a tour; measured as tour-form views from that guide.",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main open with the paragraph, build and all suites pass, quotation checker FOUND for the new quotations, verify-live task finished by an independent reader, PR number in planner/lanes[id=search]/open_prs",
-   "score": 6.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-03T00:20Z"
   }
  ],
  "completed": [
@@ -11909,6 +11890,54 @@
    },
    "done_utc": "2026-12-02T17:38Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-437",
+   "task": "Verify the paragraph commit 502a27d on branch claude/memory-care-local-support added to illinois-memory-care-assisted-living",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-memory-care-assisted-living:502a27d",
+   "priority": 1,
+   "evidence": "ACQ-436 commit 502a27d",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-03T00:26Z",
+   "result": "Independent reader agent (fresh context) checked 502a27d: 10 quotations FOUND, 23 claims scope-checked, 0 scope defects, 1 correction (review date) plus 2 recommended additions; applied together in 2a0fd3b; a second reader agent checked 2a0fd3b: every changed sentence same scope as the City page, 'Corrections verified'.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-memory-care-assisted-living.md"
+   },
+   "done_utc": "2026-12-03T00:31Z",
+   "minutes": 6
+  },
+  {
+   "id": "ACQ-436",
+   "task": "Add one sourced paragraph to the live guide illinois-memory-care-assisted-living pointing Evanston families to the City of Evanston's Dementia Friendly Evanston Resources page (memory cafes and caregiver support groups, quoted from the page) and to the live guide evanston-respite-care, as a small review pull request against main from claude/memory-care-local-support",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "needs:memory-care-local-support-line",
+   "evidence": "Read 3 Dec 2026: cityofevanston.org Dementia Friendly Evanston Resources page (allowed host; already in SRC; rendered in a browser): lists the Evanston Virtual Memory Cafe (weekly, Thursdays 2-3pm), the OAsis in-person memory cafe (monthly, Robert Crown), House of Welcome's virtual dementia family support group. main _dist/guides/illinois-memory-care-assisted-living has no support group, memory cafe or respite link (grep, 3 Dec 2026). ACQ-396 (Alzheimer's Helpline line) is blocked on the alz.org host; this uses an allowed host.",
+   "expected_tour_acquisition_value": "Families at a dementia decision get a free local next step from the memory care guide, keeping the guide the one they trust and return to before asking for a tour; measured as tour-form views from that guide.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main open with the paragraph, build and all suites pass, quotation checker FOUND for the new quotations, verify-live task finished by an independent reader, PR number in planner/lanes[id=search]/open_prs",
+   "score": 6.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-03T00:20Z",
+   "result": "PR #152 against main (claude/memory-care-local-support, head 2a0fd3b): new section on illinois-memory-care-assisted-living pointing Evanston families to the City's Dementia Friendly Evanston Resources (weekly virtual memory cafe, monthly in-person cafe at Robert Crown with phone registration, adult day, support groups virtual for now) and the live respite guide; source already in SRC on an allowed host. reviewed 2026-12-03 with listed 2026-11-26 (guides index unchanged; sitemap lastmod of this guide only). All suites pass; quotecheck 10/10 FOUND; independent reader verified (ACQ-437).",
+   "deliverable": {
+    "type": "pr",
+    "ref": "152"
+   },
+   "lesson": "When a citation host blocks a line (ACQ-396 alz.org), check whether an allowed host already in SRC covers the same family need.",
+   "done_utc": "2026-12-03T00:31Z"
   }
  ],
  "blocked": [],
@@ -11919,7 +11948,7 @@
   "picked": "none (projects PJ08, PJ01, PJ04 steps; frontier F95-F109 answered: F95 watch, F96 drop, F98 drop, F100 watch, F101 watch, F102 watch, F103 watch, F104 drop, F105 watch, F106 drop, F107 drop, F108 drop, F109 drop)",
   "why": "Worked: PJ08 Evanston referrer pool used up; search-demand lens no project; PJ01/PJ04 read cannot measure yet; 13 frontier questions answered (I05 clean; 0 tasks); stopped: frontier handoff; resume: open L questions"
  },
- "last_verified_action": "ACQ-435 done 2026-12-02T17:38Z: Second reader check (fresh agent) of 4a140ca: the A-4 sentence now matches 295.4010(e) in scope; quotecheck 19/20 plus the 4.04 quotation found by hand on the …",
+ "last_verified_action": "ACQ-436 done 2026-12-03T00:31Z: PR #152 against main (claude/memory-care-local-support, head 2a0fd3b): new section on illinois-memory-care-assisted-living pointing Evanston families to the Ci…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -12768,9 +12797,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdG4YwCJNGLfCF2J8k",
-   "utc": "2026-12-03T00:20Z",
+   "utc": "2026-12-03T00:32Z",
    "since_utc": "2026-12-03T00:10Z",
-   "productive_min": 14
+   "productive_min": 20,
+   "deliverables": [
+    "verification:ops/reviews/live/illinois-memory-care-assisted-living.md",
+    "pr:152"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-02T17:13Z"
@@ -17668,8 +17701,10 @@
     "outcome": "impressions, clicks, search visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     152
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-03T09:45Z",
     "last_planned_utc": "2026-12-01T09:45Z",
     "last_plan_result": "Search lane planned 1 Dec 2026. Read: a crawl of all 58 URLs in the live sitemap today (every page 200, self-canonical, one JSON-LD block, titles 69-99 and descriptions 133-167 characters; privacy.html has no description, by design not a search page); Make's Search Console read of 25 Nov in this st…"
