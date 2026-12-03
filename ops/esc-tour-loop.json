@@ -13035,19 +13035,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd49BhSq5BA8C72iLR",
-   "utc": "2026-12-03T03:04Z",
+   "utc": "2026-12-03T03:07Z",
    "since_utc": "2026-12-03T02:27Z",
-   "productive_min": 41,
+   "productive_min": 45,
    "deliverables": [
     "publish_pr:#154",
     "research_report:ops/research/high-intent-referrers-2026-12-03.md",
     "pr:#155",
     "verdict:check-guides.js:1575"
-   ],
-   "current": {
-    "what": "explore:frontier:F151",
-    "since_utc": "2026-12-03T03:04Z"
-   }
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-02T17:13Z"
@@ -17981,9 +17977,10 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
     "open_prs": [
-     152
+     152,
+     156
     ],
-    "owner_open": 1,
+    "owner_open": 2,
     "cooldown_until_utc": "2026-12-03T09:45Z",
     "last_planned_utc": "2026-12-01T09:45Z",
     "last_plan_result": "Search lane planned 1 Dec 2026. Read: a crawl of all 58 URLs in the live sitemap today (every page 200, self-canonical, one JSON-LD block, titles 69-99 and descriptions 133-167 characters; privacy.html has no description, by design not a search page); Make's Search Console read of 25 Nov in this st…"
@@ -18534,6 +18531,28 @@
    "exhausted_until_utc": "",
    "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-03T03:07Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "key": "frontier-f152",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: Google Search Central, 'Get on Discover' (developers.google.com/search/docs/appearance/google-discover): images 'At least 1200 px wide'; enable large previews with the 'max-image-preview:large setting, or by using AMP'; titles that 'capture the essence of the content'; content 'timely for current inte…",
+     "verdict": "act"
+    },
+    {
+     "utc": "2026-12-03T03:05Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "key": "frontier-f151",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: Evanston Public Library 'Supporting Community Wellness' (epl.org/connect/support/): wellness services run by partners (Turning Point's Mobile Living Room, the Mobile Crisis Response Team table, Impact Behavioral Health's monthly table, the Alzheimer's Association caregiver group, brain-health classes …",
+     "verdict": "drop"
+    },
     {
      "utc": "2026-12-03T03:04Z",
      "run": "cse_014eaiSd49BhSq5BA8C72iLR",
@@ -20147,28 +20166,6 @@
      "added": 0,
      "result": "Read 1 Dec 2026: NCI Behavioral Research Program page 'Implementation Intentions' (reports Gollwitzer and Sheeran 2006: 94 tests, d = .61 starting, d = .65 attainment; strongest with strong goals and forgetting); Wang, Wang and Gai 2021, Frontiers in Psychology (PMC8149892: MCII g = 0.336, document-based g = 0.277, pu…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-01T17:53Z",
-     "run": "cse_014eaiSaav2uWGhY6KsYcgRo",
-     "key": "frontier-l08",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 3,
-     "added": 0,
-     "result": "Read 1 Dec 2026 (phone user agent, nothing submitted): Evanston Now home sign-up block and 'Why subscribe'; Evanston RoundTable /newsletter/ page and pop-up. Both name exact send times and rhythm, list local contents, ask for one field; the RoundTable shows past issues before the ask and claims 10,000 subscribers; Eva…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-01T17:50Z",
-     "run": "cse_014eaiSaav2uWGhY6KsYcgRo",
-     "key": "frontier-l07",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 1,
-     "result": "Read 1 Dec 2026: Seth Godin, 'Permission Marketing' (seths.blog, 31 Jan 2008) and 'Ten years of Permission Marketing' (6 May 2009); his free chapters need a sign-up (not read). Our only opt-in is a self-set calendar reminder for Mon 11 Jan 2027 (homepage, assessment result, holiday-visit guide; live .ics read today, l…",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -23647,9 +23644,14 @@
      "evidence": "City of Evanston's Senior Resources page lists an 'Evanston Public Library Social Worker' (search results 3 Dec); earlier EPL contacts were about programs and the retired organizations directory (F146), not the social worker.",
      "output": "A verdict (act with one prepared text for the operator, watch or drop).",
      "why": "High intent: a social worker meets families in a crisis about a parent.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T03:03Z",
-     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR"
+     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T03:05Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "added": 0,
+     "result": "Read 3 Dec 2026: Evanston Public Library 'Supporting Community Wellness' (epl.org/connect/support/): wellness services run by partners (Turning Point's Mobile Living Room, the Mobile Crisis Response Team table, Impact Behavioral Health's monthly table, the Alzheimer's Association caregiver group, brain-health classes for older adults); no library social worker is named and no wellness email or phone beyond the library's main line. Search results of 3 Dec: the City's Senior Resources page still lists an 'Evanston Public Library Social Worker' phone line, and a FindHelp entry describes it as pr…"
     },
     {
      "id": "F152",
@@ -23659,9 +23661,14 @@
      "evidence": "No note has read Discover; share cards exist for many guides (PR #136, #140); the 1 Jan 2027 retroactive change is timely news for Illinois families.",
      "output": "Note; one fix PR (BUILD WHAT YOU FIND) if a meta tag is missing, or 'nothing to apply'.",
      "why": "Discover reaches phone readers who did not search; timely Illinois changes fit it.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T03:03Z",
-     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR"
+     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T03:07Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "added": 0,
+     "result": "Read 3 Dec 2026: Google Search Central, 'Get on Discover' (developers.google.com/search/docs/appearance/google-discover): images 'At least 1200 px wide'; enable large previews with the 'max-image-preview:large setting, or by using AMP'; titles that 'capture the essence of the content'; content 'timely for current interests'; avoid clickbait and sensationalism. Checked main 700bc22: every guide has a 1200 px share card (og:image:width 1200) but no page sets max-image-preview (no robots meta on guides, home, /assisted-living-evanston/). Fixed now (BUILD WHAT YOU FIND): PR #156 (claude/max-image…"
     },
     {
      "id": "F153",
