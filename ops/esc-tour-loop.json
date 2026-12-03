@@ -14665,9 +14665,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T19:14Z",
+   "utc": "2026-12-03T19:15Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 64,
+   "productive_min": 65,
    "deliverables": [
     "publish_pr:PR #169",
     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
@@ -20606,6 +20606,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T19:15Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f428",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: read littlefreelibrary.org help pages (rules; inappropriate books; donating). A box is 'a free book-sharing box'; guidance: 'Instead of a messy collection of handouts and brochures promoting almost anything, try limiting pamphlets to recruitment for tutoring or reading programs'; stewards are private peopl…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T19:14Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f427",
@@ -22236,17 +22247,6 @@
      "candidates": 1,
      "added": 1,
      "result": "3 Dec 2026: no live packet existed for home-care-or-assisted-living-illinois; audited as ACQ-485 against all 9 cited pages read today (Medicare.gov x2, IDoA x2, IDPH FAQ, HFS x2, CareScout PDF). Verdict holds, 12 quotations and 12 claims in scope."
-    },
-    {
-     "utc": "2026-12-03T09:21Z",
-     "run": "cse_014eaiSbmDfvsNvz8nFdjTGV",
-     "key": "frontier-f278",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "3 Dec 2026: read the authors' abstract of Kahneman, Knetsch and Thaler (JEP 1991) on aeaweb.org (full text not read); read home-care-or-assisted-living-illinois on main and package #159. The guide already sets the cost of staying home and of moving side by side from one source in its short answer. Failed: a computed 2…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -30413,9 +30413,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'little free' appears in no question and no note in ops/strategy (contents checked); the who-to-call printable has been offered only to organizations by email.",
      "output": "A dated rule line in ops/strategy/inspect-log.md or INSPECT.md (allowed or not, and on whose say), a task, or 'not applied' with the reason.",
      "why": "REACH: a printed sheet in a neighborhood box is passed on by strangers without any account or post; it only makes sense if the organization's own rules allow it.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T19:07Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T19:15Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 0,
+     "result": "3 Dec 2026: read littlefreelibrary.org help pages (rules; inappropriate books; donating). A box is 'a free book-sharing box'; guidance: 'Instead of a messy collection of handouts and brochures promoting almost anything, try limiting pamphlets to recruitment for tutoring or reading programs'; stewards are private people; steward FAQ 404. Applied: a dated rule line in ops/strategy/inspect-log.md (do not leave sheets in book boxes). Reopen only if the organization publishes guidance welcoming community-resource sheets. Note ops/strategy/F428-little-free-library.md."
     },
     {
      "id": "F429",
@@ -30475,6 +30480,18 @@
      "why": "REACH: where parents and adult children meet in person, a printed sheet on a community board travels without any account or post.",
      "status": "open",
      "added_utc": "2026-12-03T19:14Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F434",
+     "priority": 3,
+     "lever": "company: Next Step in Care (United Hosp…",
+     "question": "LEARN. COMPANY (United Hospital Fund's 'Next Step in Care' program, its own public pages at nextstepincare.org, read as a hospital social worker and then as a family). Its free guides are written for health care staff to hand to family caregivers at transitions (hospital to home, to rehab). What exactly makes a professional hand its guide to a family: how the pages are sorted, what the professional's version says, whether each guide is one printable page, how it is labelled and dated? Compare with our for-professionals block and who-to-call printable and name one honest change to a ready email text or proposal file.",
+     "evidence": "Keyword search 3 Dec 2026: 'next step in care' and 'united hospital fund' appear in no question and no note in ops/strategy (contents checked); F357 read VITAS and Amedisys professional pages, not a nonprofit built for staff-to-family hand-offs.",
+     "output": "One ready email text or ops/proposals/for-professionals-by-situation.md edited, or 'not applied' with the reason.",
+     "why": "REACH: a guide a social worker can hand over in one motion is passed on to families at the exact moment care changes.",
+     "status": "open",
+     "added_utc": "2026-12-03T19:15Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
     }
    ],
