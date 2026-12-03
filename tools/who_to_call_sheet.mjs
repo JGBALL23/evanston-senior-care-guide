@@ -146,7 +146,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   const ok = await page.evaluate(() => ["600 12px Fraunces", "400 12px Inter", "600 12px Inter"].every((f) => document.fonts.check(f)));
   const loaded = await page.evaluate(() => [...document.fonts].filter((f) => f.status === "loaded").length);
   if (!ok || loaded < 3) { await browser.close(); console.error("web fonts did not load; not writing the PDF"); process.exit(1); }
-  await page.pdf({ path: OUT, format: "Letter", printBackground: true, preferCSSPageSize: true });
+  await page.pdf({ path: OUT, format: "Letter", printBackground: true, preferCSSPageSize: true, tagged: true });
   await browser.close();
   console.log("wrote " + OUT);
 }
