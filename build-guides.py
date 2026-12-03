@@ -408,6 +408,8 @@ SRC = {
                                'https://ilaging.illinois.gov/aboutus/legal-adv-directives.html'),
     "ilaging_legal_assistance": ('Illinois Department on Aging — Legal Assistance',
                                  'https://ilaging.illinois.gov/programs/legalassistance.html'),
+    "idph_poa_form": ('Illinois Department of Public Health — Illinois Statutory Short Form Power of Attorney for Health Care (PDF)',
+                      'https://dph.illinois.gov/content/dam/soi/en/web/idph/files/forms/powerofattorneyhealthcareform.pdf'),
     "hfs_qmb": ('Illinois HFS — Qualified Medicare Beneficiary (QMB) Program brochure (HFS 3352)',
                'https://hfs.illinois.gov/info/brochures-and-forms/brochures/hfs3352.html'),
     "ilaging_msp_chart": ('Illinois Department on Aging — 2026 Medicare Savings Programs chart (QMB, SLMB, QI-1)',
@@ -424,6 +426,9 @@ SRC = {
              'https://www.medicare.gov/health-drug-plans/health-plans/your-coverage-options/other-medicare-health-plans/PACE'),
     "mhha": ('Medicare.gov — Home health services',
              'https://www.medicare.gov/coverage/home-health-services'),
+    # Medicare home health guide, addition of 2026-12-03 (ESCG worker, ACQ-419).
+    "mhh_booklet": ('Medicare — Medicare & Home Health Care (CMS Product No. 10969, July 2025)',
+                    'https://www.medicare.gov/publications/10969-medicare-and-home-health-care.pdf'),
     "extra_help": ('Medicare.gov — Costs for prescription drug coverage (Extra Help)',
                    'https://www.medicare.gov/basics/costs/help/drug-costs'),
     "msp_extra_help_link": ('Medicare.gov — Medicare Savings Programs',
@@ -523,6 +528,12 @@ SRC = {
                              'Long-Term Care Facilities',
                              'https://ilaging.illinois.gov/programs/ltcombudsman/'
                              'residents-rights-in-long-term-care-facilities1.html'),
+    "cms_five_star_tug": ('CMS — Design for Care Compare Nursing Home Five-Star Quality Rating System: Technical Users’ Guide (September 2026)',
+                          'https://www.cms.gov/medicare/provider-enrollment-and-certification/certificationandcomplianc/downloads/usersguide.pdf'),
+    "idph_ltc_report_2025": ('Illinois Department of Public Health — Long-term Care Annual Report 2025',
+                             'https://dph.illinois.gov/content/dam/soi/en/web/idph/publications/idph/topics-and-services/health-care-regulation/nursing-homes/ltc-report-2025.pdf'),
+    "cms_five_star": ('CMS — Five-Star Quality Rating System',
+                      'https://www.cms.gov/medicare/health-safety-standards/certification-compliance/five-star-quality-rating-system'),
     "cms_qso2514_nh": ('CMS — QSO-25-14-NH, Revised Long-Term Care Surveyor Guidance '
                        '(Admission Agreements, §483.15(a)(3))',
                        'https://www.cms.gov/files/document/qso-25-14-nh.pdf'),
@@ -673,6 +684,11 @@ SRC = {
     # Respite care in Evanston, 2026-11-29.
     "idoa_crc2": ('Illinois Department on Aging — Family and Caregiver Resource Centers (Regions 7 to 13, including suburban Cook)',
                   'https://ilaging.illinois.gov/programs/caregiver/crc2.html'),
+    # Who to call in Evanston, additions of 2026-12-03 (ESCG worker, ACQ-418).
+    "evanston_emergency_assistance": ('City of Evanston — Emergency Assistance',
+                                      'https://www.cityofevanston.org/departments/health_human_services/human_services/emergency_assistance.php'),
+    "evanston_premise_alert": ('City of Evanston — Premise Alert Program (Evanston Police Department)',
+                               'https://www.cityofevanston.org/departments/police/premise_alert_program.php'),
     "mambulance": ('Medicare.gov — Ambulance services',
                    'https://www.medicare.gov/coverage/ambulance-services'),
     "mpt": ('Medicare.gov — Physical therapy services',
@@ -789,6 +805,25 @@ SRC = {
                        'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K95.html'),
     "pa_104_0191": ('Public Act 104-0191 (House Bill 1597), effective 1 January 2026 \u2014 amends 210 ILCS 9/80 and 9/95',
                     'https://ftp.ilga.gov/Public%20Acts/104/104-0191.htm'),
+    # Parent's driving guide, 3 Dec 2026 (ESCG worker ACQ-469): current texts
+    # read on ftp.ilga.gov. 6-911 shows "(Source: P.A. 104-169, eff. 7-1-26.)";
+    # 1030.15 and 1030.16 show "Amended at 50 Ill. Reg. 9349, effective July
+    # 1, 2026"; the Public Act marks family members and the renewal ages as
+    # inserted text.
+    "pa_104_0169": ('Public Act 104-0169 (House Bill 1226), effective 1 July 2026 \u2014 amends 625 ILCS 5/6-109, 6-207 and 6-911',
+                    'https://ftp.ilga.gov/Public%20Acts/104/104-0169.htm'),
+    "ilcs_ivc_6_911": ('Illinois Vehicle Code, 625 ILCS 5/6-911 \u2014 information submitted by medical practitioners, police, courts or immediate family members (current text, ILGA file repository)',
+                       'https://ftp.ilga.gov/ILCS/Ch%200625/Act%200005/062500050K6-911.html'),
+    "ilcs_ivc_6_109": ('Illinois Vehicle Code, 625 ILCS 5/6-109 \u2014 examination of applicants (current text, ILGA file repository)',
+                       'https://ftp.ilga.gov/ILCS/Ch%200625/Act%200005/062500050K6-109.html'),
+    "ilcs_ivc_6_115": ('Illinois Vehicle Code, 625 ILCS 5/6-115 \u2014 expiration of driver\u2019s license (current text, ILGA file repository)',
+                       'https://ftp.ilga.gov/ILCS/Ch%200625/Act%200005/062500050K6-115.html'),
+    "ilcs_ivc_6_116_5": ('Illinois Vehicle Code, 625 ILCS 5/6-116.5 \u2014 driver\u2019s duty to report medical condition (current text, ILGA file repository)',
+                         'https://ftp.ilga.gov/ILCS/Ch%200625/Act%200005/062500050K6-116.5.html'),
+    "iac_sos_1030_15": ('Illinois Administrative Code, 92 Ill. Adm. Code 1030.15 \u2014 cite for re-testing',
+                        'https://ftp.ilga.gov/JCAR/AdminCode/092/092010300000150R.html'),
+    "iac_sos_1030_16": ('Illinois Administrative Code, 92 Ill. Adm. Code 1030.16 \u2014 physical and mental evaluation',
+                        'https://ftp.ilga.gov/JCAR/AdminCode/092/092010300000160R.html'),
 }
 
 
@@ -1608,7 +1643,7 @@ GUIDES = [
         # is kept, with an Evanston section that checks a campus part by part.
         # The title is kept until Search Console shows the queries this page
         # earns; a title change needs its own approval.
-        "reviewed": "2026-11-05",
+        "reviewed": "2026-12-03",
         "listed": "2026-10-18",
         "title": "How to Check Illinois Nursing Home Inspection Records",
         "h1": "How to check an Illinois care community's inspection record",
@@ -1625,10 +1660,10 @@ GUIDES = [
                    "to show you its most recent state survey. Illinois rules require it "
                    "to make the results available for residents to review, so ask "
                    "before your parent becomes one."),
-        "sources": srcs("mcompare", "idph_nh", "idph_nh_quarterly", "ilcs_nh_3_210",
+        "sources": srcs("mcompare", "cms_five_star", "cms_five_star_tug", "idoa_ombudsman", "idph_nh", "idph_nh_quarterly", "ilcs_nh_3_210",
                         "ilcs_nh_aa", "ilcs_nh_a", "ilcs_nh_b", "ilcs_nh_c",
                         "ilcs_al_10", "idph_al_div", "ilcs_al_110", "iac_al_1020",
-                        "ilcs_alz_15"),
+                        "ilcs_alz_15", "idph_ltc_report_2025"),
         "body": [
             ("Start with what each part is licensed as", [
                 "<p>Illinois licenses nursing homes and assisted living under "
@@ -1647,6 +1682,20 @@ GUIDES = [
                 "Besides inspection results, it publishes reported staffing levels, "
                 "including registered nurse hours per resident per day, and staff "
                 "turnover.</p>",
+                "<p>Care Compare also rates each nursing home from 1 to 5 stars. CMS, "
+                "which runs it, says there is &ldquo;one Overall 5-star rating for each "
+                "nursing home, and separate ratings for health inspections, staffing and "
+                "quality measures.&rdquo; It adds a caution: &ldquo;No rating system can "
+                "address all of the important considerations that go into a decision "
+                "about which nursing home may be best for a particular person.&rdquo; "
+                "CMS advises using the site &ldquo;together with other sources of "
+                "information for the nursing homes (including a visit to the nursing "
+                "home) and State or local organizations (such as local advocacy groups "
+                "and the State Ombudsman program)&rdquo;. In Illinois that is the "
+                "Department on Aging&rsquo;s Long-Term Care Ombudsman Program; "
+                "<a href=\"/guides/illinois-care-facility-complaint/\">the complaint guide</a> "
+                "explains how to reach it. Read the stars as a reason to ask questions on "
+                "the visit, not as the answer.</p>",
                 "<p>Staffing is the measure most closely tied to daily experience, "
                 "and turnover is worth understanding rather than predicting. A turnover "
                 "rate describes the staff of a building over a year. It does not tell "
@@ -1654,6 +1703,12 @@ GUIDES = [
                 "not pretend otherwise — a high-turnover community can still have a "
                 "stable team on one floor, and a low-turnover one can rotate your "
                 "parent&rsquo;s aide weekly.</p>",
+                "<p>CMS&rsquo;s technical guide to the ratings says &ldquo;Ratings for the "
+                "staffing domain are based on six measures&rdquo;: three of nurse staffing "
+                "hours per resident per day and three of staff turnover. One of the hours "
+                "measures is total nurse staffing &ldquo;averaged across all weekend days "
+                "(Saturdays and Sundays)&rdquo;, so ask on the visit who is on duty at the "
+                "weekend as well.</p>",
                 "<p>What the number is genuinely useful for is as a question, not a "
                 "verdict. Bring it to the visit. Ask who would be caring for your parent "
                 "on a weekday morning, how long those specific people have worked there, "
@@ -1725,6 +1780,14 @@ GUIDES = [
                 "</ul>",
                 "<p>These four types come from the nursing home law. They do not "
                 "describe assisted living findings.</p>",
+                "<p>Type AA findings are the fewest. In its Long-term Care Annual Report "
+                "2025, the Illinois Department of Public Health counts 22 &ldquo;AA&rdquo; "
+                "level and 400 &ldquo;A&rdquo; level state licensure violations in 2024, "
+                "across the 1,002 facilities it regulated that year under the Nursing Home "
+                "Care Act and related laws (nursing homes and other types together, such "
+                "as facilities for people with developmental disabilities). Assisted living "
+                "is not in that count: the report lists 516 licensed assisted living "
+                "establishments separately and does not grade their findings AA or A.</p>",
             ]),
             ("Reading a record without panicking", [
                 "<ul class=\"res__list\">"
@@ -4100,7 +4163,7 @@ GUIDES = [
                    "close friend. A Power of Attorney for Health Care lets your "
                    "parent name that person themselves, while they still can."),
         "sources": srcs("idph_adv_directives", "ilaging_adv_directives",
-                        "ilaging_legal_assistance"),
+                        "ilaging_legal_assistance", "idph_poa_form"),
         "body": [
             ("The four advance directives Illinois recognises", [
                 "<p>The Illinois Department of Public Health describes four "
@@ -4149,6 +4212,43 @@ GUIDES = [
                 "<li>Illinois accepts an electronic copy if the signed original "
                 "is unavailable</li></ul>",
                 "<p>Free standard forms, including a &ldquo;Power of Attorney for Health Care&rdquo;, are published by both the Illinois Department of Public Health (which also offers Spanish versions) and the Illinois Department on Aging.</p>",
+            ]),
+            ("Before your parent fills in the state form: what to have ready", [
+                "<p>The Illinois Department of Public Health&rsquo;s free "
+                "<a href=\"https://dph.illinois.gov/content/dam/soi/en/web/idph/files/forms/powerofattorneyhealthcareform.pdf\">"
+                "Illinois Statutory Short Form Power of Attorney for Health "
+                "Care</a> (PDF) asks for these, so it helps to have them "
+                "settled before your parent sits down with it:</p>",
+                "<ul class=\"res__list\">"
+                "<li>Your parent&rsquo;s own full name and address</li>"
+                "<li>The name, address and phone number of the person they "
+                "choose as their agent</li>"
+                "<li>Optionally, the name, address and phone number of one or "
+                "more successor agents (the form has lines for two and says to "
+                "add another page for more), who act one at a time, in the "
+                "order listed, if the first agent cannot or will not</li>"
+                "<li>When the agent may start: the form offers three boxes, "
+                "from only when your parent can no longer decide for "
+                "themselves to starting now. Tick only one: the form says "
+                "&ldquo;If no box is checked, or if more than one box is "
+                "checked, the directive in the first box below shall be "
+                "implemented.&rdquo;</li>"
+                "<li>Optionally, which of two statements about "
+                "life-sustaining treatment fits your parent&rsquo;s wishes, "
+                "and any limits they want to put on the agent</li>"
+                "<li>One adult witness who is not the agent or a successor "
+                "agent; not related to your parent or to the agents by blood, "
+                "marriage or adoption; not your parent&rsquo;s physician, "
+                "advanced practice registered nurse, dentist, podiatric "
+                "physician, optometrist or psychologist, or a relative of one; "
+                "and not an owner or operator (or a relative of one) of the "
+                "health care facility where your parent is a patient or "
+                "resident</li></ul>",
+                "<p>The form&rsquo;s own instructions say: &ldquo;There is no "
+                "need to have the form notarized.&rdquo; Once it is signed, "
+                "they say to give a copy to the agent and to each successor "
+                "agent, another to your parent&rsquo;s physician, and to take a "
+                "copy along to the hospital.</p>",
             ]),
             ("If there is no Power of Attorney, Illinois still picks someone "
              "&mdash; just not who your family might choose", [
@@ -4492,7 +4592,7 @@ GUIDES = [
                "&ldquo;homebound&rdquo; &mdash; not on whether your parent is safe "
                "to leave alone, which is usually the real question a family is "
                "asking."),
-        "reviewed": "2026-12-01",
+        "reviewed": "2026-12-03",
         "listed": "2026-11-17",
         "title": "Does Medicare Pay for a Home Health Aide or Nurse at Home?",
         "h1": "Does Medicare pay for a home health aide or nurse at home?",
@@ -4511,7 +4611,8 @@ GUIDES = [
                    "bathing, feeding or help walking is covered only alongside that "
                    "skilled care &mdash; Medicare does not pay for an aide, or for "
                    "ongoing personal care, by itself."),
-        "sources": srcs("mhha", "mcosts", "medicare_fast_appeals", "medicare_appeals_original"),
+        "sources": srcs("mhha", "mcosts", "medicare_fast_appeals", "medicare_appeals_original",
+                        "mhh_booklet"),
         "body": [
             ("What the home health benefit actually covers", [
                 "<p>Medicare.gov describes home health as a defined set of services "
@@ -4549,6 +4650,43 @@ GUIDES = [
                 "<li><strong>A doctor&rsquo;s order</strong>, carried out by a "
                 "Medicare-certified home health agency</li></ul>",
                 "<p>Occupational therapy has its own rule worth knowing: a doctor or health care provider must first order it along with nursing care, physical therapy or speech-language pathology, and after that, Medicare.gov says, &ldquo;you can keep getting occupational therapy on its own.&rdquo;</p>",
+            ]),
+            ("Choosing the agency", [
+                "<p>The agency is partly your parent&rsquo;s choice. Medicare.gov "
+                "says that if your provider decides you need home health care, "
+                "they should give you a list of agencies that serve your area, "
+                "and must tell you if their organization has a financial interest "
+                "in any agency listed. Medicare&rsquo;s booklet <em>Medicare &amp; "
+                "Home Health Care</em>, which describes how home health works in "
+                "Original Medicare, says that if your doctor or allowed provider "
+                "decides you need home health care, "
+                "&ldquo;you may choose an agency from the participating "
+                "Medicare-certified home health agencies that serve your "
+                "area.&rdquo; It adds: &ldquo;You have a say in which agency you "
+                "use, and your doctor (or allowed provider), hospital discharge "
+                "planner, or other referring agency should honor your "
+                "choice.&rdquo; The booklet also says the choices may be limited "
+                "by which agencies are available or by insurance coverage.</p>",
+                "<p>The booklet also says that, in Original Medicare, Medicare "
+                "will only pay for care from one home health agency at a time, and "
+                "that you may end the relationship with one agency and choose "
+                "another at any time: contact the doctor or allowed provider for a "
+                "referral to the new agency, and tell both agencies about the "
+                "change. The booklet does not give a switching rule for a Medicare "
+                "Advantage Plan or other Medicare health plan; call the plan.</p>",
+                "<p>If your parent has a Medicare Advantage Plan or other Medicare "
+                "health plan, the booklet says the plan may require home health "
+                "services from agencies it contracts with, and to call the plan "
+                "for more information.</p>",
+                "<p>The same booklet has a <strong>home health agency "
+                "checklist</strong> to use when considering an agency. Its "
+                "questions include whether the agency is Medicare-certified, "
+                "whether it is Medicaid-certified (if your parent has both "
+                "Medicare and Medicaid), whether it offers the specific services "
+                "your parent needs, whether staff are available at night and on "
+                "weekends for emergencies, and whether the agency has explained "
+                "what Medicare will cover and what your parent must pay. The "
+                "booklet is linked in the sources below.</p>",
             ]),
             ("What it has never covered, however much the need", [
                 "<p>Medicare.gov lists this explicitly as not covered by the home "
@@ -9117,7 +9255,8 @@ GUIDES = [
         "slug": "evanston-who-to-call",
         "bridge": ("Knowing whom to call is not the same as knowing what kind "
                    "of help your parent needs."),
-        "reviewed": "2026-11-29",
+        "reviewed": "2026-12-03",
+        "listed": "2026-11-29",
         "title": "Who to Call in Evanston When a Parent Needs Help",
         "h1": "Who to call in Evanston when an older parent needs help",
         "desc": ("The public offices that help Evanston families with an older "
@@ -9141,7 +9280,10 @@ GUIDES = [
         "sources": srcs("evanston_senior_services", "evanston_senior_resources",
                         "levy_center", "idoa_helpline", "idoa_ccp",
                         "idoa_aps_program", "idoa_abuse_reporting",
-                        "evanston_ombudsman", "evanston_dementia"),
+                        "evanston_ombudsman", "evanston_dementia",
+                        "idoa_crc", "idoa_crc2",
+                        "evanston_emergency_assistance",
+                        "evanston_premise_alert"),
         "body": [
             ("Not sure where to start", [
                 "<p><strong>City of Evanston Senior Services.</strong> The "
@@ -9184,7 +9326,19 @@ GUIDES = [
                 'Hotline, <a href="tel:+18445288444">1-844-528-8444</a>. '
                 '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
                 "elder abuse in Illinois</a> explains what happens after a "
-                "report.</p>"
+                "report.</p>",
+                "<p>If your parent has a disability, the Evanston Police "
+                "Department&rsquo;s Premise Alert Program is, in the City&rsquo;s "
+                "words, &ldquo;a confidential computer-aided dispatch (CAD) "
+                "database designed to enhance the safety of people with "
+                "disabilities.&rdquo; The City says individuals, their families "
+                "or caregivers can voluntarily submit information about their "
+                "circumstances at no cost, so that officers responding to a call "
+                "have important information about the resident&rsquo;s "
+                "disability. Enrollment forms are available at the Evanston "
+                "Police Department, all fire stations and the Lorraine H. Morton "
+                "Civic Center (Department of Health and Human Services), and on "
+                "the City&rsquo;s page.</p>"
             ]),
             ("Your parent needs help to keep living at home", [
                 "<p>The state&rsquo;s Community Care Program provides in-home and "
@@ -9200,6 +9354,47 @@ GUIDES = [
                 "long-term care, and apply for Medicaid and enroll if eligible. "
                 '<a href="/guides/illinois-community-care-program/">The Community '
                 "Care Program guide</a> covers the rest.</p>"
+            ]),
+            ("Help for you, the caregiver", [
+                "<p>The Illinois Department on Aging says there is a Caregiver "
+                "Resource Center near you, and that each center "
+                "can help you locate services such as respite for the caregiver, "
+                "individual counseling and support groups, and caregiver "
+                "training. For Evanston and Niles Townships, its list gives North "
+                "Shore Senior Center &ndash; Niles, 7900 N. Milwaukee Avenue, "
+                'Niles, <a href="tel:+18478643721">847-864-3721</a>. '
+                '<a href="/guides/illinois-family-caregiver-support-program/">The '
+                "Illinois family caregiver support guide</a> explains the "
+                "programme, and "
+                '<a href="/guides/evanston-respite-care/">respite care in '
+                "Evanston</a> covers the other ways to get a break.</p>"
+            ]),
+            ("A bill cannot be paid in an emergency", [
+                "<p>The City of Evanston&rsquo;s Emergency Assistance program "
+                "gives short-term financial help to eligible Evanston residents "
+                "facing an emergency such as imminent eviction, a utility "
+                "shutoff or lack of food. The City lists help with rent, a "
+                "mortgage, condominium assessment fees, utilities (where the "
+                "payment stops a disconnection or restores service) and food "
+                "vouchers. Support is limited to one occurrence within 12 months. "
+                "The City says an applicant must be 18 or older, live in Evanston, "
+                "be income eligible, not be eligible for General Assistance and "
+                "have documentation of the emergency. For mortgage and "
+                "condominium assessment help, household gross income must be at "
+                "or below 80% of the HUD median. The City&rsquo;s list of "
+                "documents includes a mortgage delinquency notice, a pending "
+                "court order for eviction, or a 10-day or 5-day delinquency "
+                "notice for someone seeking help with overdue rent, and says a "
+                "referral from a housing counseling agency is required. For rent "
+                "or mortgage help, if your parent is more than one month behind, "
+                "or the monthly mortgage is above the program&rsquo;s maximum "
+                "payment, the City says you must first pay or arrange to pay the "
+                "difference before it can help. The City&rsquo;s page has "
+                "an online "
+                "application; if applying or sending documents is difficult, "
+                "or for any question, call the City&rsquo;s General Assistance "
+                "Office at City Hall, 909 Davis Street, "
+                '<a href="tel:+18474488112">847-448-8112</a>.</p>'
             ]),
             ("A hospital or rehab says discharge is soon", [
                 "<p>If you think a parent on Medicare is being discharged from the "
@@ -9245,7 +9440,7 @@ GUIDES = [
                 "through. It asks for no name, no email and no phone number, and "
                 "your answers never leave your device.</p>",
                 "<p>Numbers and hours are as printed on each office&rsquo;s own "
-                "page on 29 November 2026; offices can change them, so the "
+                "page on 3 December 2026; offices can change them, so the "
                 "sources below link to each page.</p>"
             ]),
         ],
@@ -12209,17 +12404,417 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "illinois-parent-unsafe-driving-family-report",
+        "bridge": ("Knowing what the state can do about your parent&rsquo;s driving "
+                   "is a different question from knowing how much help your parent "
+                   "needs day to day."),
+        "reviewed": "2026-12-03",
+        "title": "Worried About a Parent's Driving? Illinois Rules Since July 2026",
+        "h1": "We&rsquo;re worried about our parent&rsquo;s driving. What can a family do in Illinois?",
+        "desc": ("Since 1 July 2026 an Illinois family member can ask the Secretary of "
+                 "State to review a parent&rsquo;s driving: who may ask, what follows, "
+                 "renewal at 79, 81 and 87."),
+        "intent": "family worried about an older parent's unsafe driving in Illinois",
+        "answer": ("<strong>Since 1 July 2026, Illinois law lets close family ask the "
+                   "Secretary of State to look at a driver&rsquo;s fitness.</strong> "
+                   "Public Act 104-0169 added immediate family members to the people "
+                   "who may tell the Secretary about a driver&rsquo;s medical condition "
+                   "&ldquo;if the condition interferes with the person&rsquo;s ability "
+                   "to operate a motor vehicle safely.&rdquo; The law defines immediate "
+                   "family as &ldquo;spouse, parent, grandparent, sibling, or "
+                   "child&rdquo;, so an adult son or daughter may report. The report "
+                   "must be in writing, on the Secretary&rsquo;s form, and must carry "
+                   "your name: &ldquo;The Secretary may not accept or act on anonymous "
+                   "reports.&rdquo; A report can lead to a driving test or a request "
+                   "for a medical report; it does not end your parent&rsquo;s driving "
+                   "by itself."),
+        "sources": srcs("ilcs_ivc_6_911", "pa_104_0169", "iac_sos_1030_15",
+                        "iac_sos_1030_16", "ilcs_ivc_6_109", "ilcs_ivc_6_115",
+                        "ilcs_ivc_6_116_5"),
+        "body": [
+            ("Who may report, and how", [
+                "<p>Section 6-911 of the Illinois Vehicle Code lists who may submit "
+                "information to the Secretary of State about a person&rsquo;s "
+                "medical condition: a qualified medical practitioner, a police "
+                "officer, a State&rsquo;s attorney, a judge acting in that capacity, "
+                "or an immediate family member. Public Act 104-0169, which took "
+                "effect on 1 July 2026, added the family members. The law means "
+                "&ldquo;spouse, parent, grandparent, sibling, or child&rdquo;. A "
+                "son- or daughter-in-law, a niece or a friend is not on that list.</p>",
+                "<p>The same section says: &ldquo;Information must be submitted in "
+                "writing in a manner and form approved by the Secretary and shall "
+                "include the name of the person submitting the information.&rdquo; "
+                "The Secretary of State&rsquo;s rules name the form: &ldquo;An "
+                "immediate family member reporting information to the Department "
+                "must do so by submitting a Request for Driver Review form.&rdquo; "
+                "The law calls what you send confidential, and the rules say the "
+                "Secretary of State &ldquo;shall not release the information without "
+                "a court order.&rdquo; Your name is on the form, though, so the "
+                "state knows who sent it.</p>",
+                "<p>Write down what you have seen, with dates: the rules ask for "
+                "&ldquo;sufficient information&rdquo; that points to a condition "
+                "that may impair safe driving, and the driving test the state gives "
+                "after a family report is chosen from what the family describes "
+                "(both below).</p>",
+            ]),
+            ("What can happen after a family report", [
+                "<p>The Secretary of State&rsquo;s rules describe two routes. The "
+                "pages read for this guide do not say which one the state takes for "
+                "a given report.</p>",
+                "<p><strong>A driving test.</strong> Under section 1030.15 of the "
+                "rules, &ldquo;Upon receipt of a written request citing good cause, "
+                "the Department shall require a driver to submit to driver&rsquo;s "
+                "license re-testing.&rdquo; For a driver cited after a family "
+                "report, the state decides which parts of the test to give, "
+                "&ldquo;which shall be based on the driving behavior specified by "
+                "the immediate family member.&rdquo; Your parent is sent three dates "
+                "to choose from at a Driver Services facility near the address on "
+                "their licence, with a 10-day grace period after the last one. If your "
+                "parent tells the state before the last day of that grace period that they "
+                "cannot attend for a medical reason, and sends a statement on "
+                "official letterhead signed by a medical specialist, the state gives "
+                "three more dates; this can happen twice, and after the final set "
+                "no more dates are given. A parent who does not appear loses the "
+                "licence. &ldquo;Drivers cited "
+                "for any portion of the test shall receive only one opportunity to "
+                "pass the test.&rdquo; Failing a required part cancels the licence; "
+                "passing every part keeps it. &ldquo;A driver involved in an "
+                "at-fault motor vehicle crash during the road exam is deemed to have "
+                "failed the road test.&rdquo; That driver must also send a medical "
+                "report, and the licence stays cancelled until the chair of the "
+                "state&rsquo;s Driver&rsquo;s License Medical Advisory Board advises "
+                "that the driver is medically fit. The rules add: &ldquo;Driver&rsquo;s "
+                "license tests shall be administered to the cited driver at no "
+                "fee.&rdquo;</p>",
+                "<p><strong>A medical report.</strong> Under section 1030.16, the "
+                "state must ask the driver for a report from a medical specialist "
+                "when a family member&rsquo;s Request for Driver Review contains "
+                "&ldquo;sufficient information&rdquo; that indicates the driver has "
+                "&ldquo;a physical, mental, vision, "
+                "or behavioral condition that is likely to cause a loss of "
+                "consciousness or may impair the driver&rsquo;s ability to safely "
+                "operate a motor vehicle.&rdquo; The state sends the form for the "
+                "doctor to complete. &ldquo;The driver must resubmit the completed "
+                "medical report or requested information to the Department within "
+                "20 days.&rdquo; If no report arrives in that time, the licence is "
+                "cancelled or driving privileges are medically denied; if a favourable "
+                "medical report arrives later, the cancellation is rescinded, "
+                "provided no unfavourable report has been received. A favourable "
+                "report means the state allows the licence, unless your parent is "
+                "ineligible for another reason; an unfavourable one means it is "
+                "cancelled or denied. A questionable report can go to the "
+                "state&rsquo;s Driver&rsquo;s License Medical Advisory Board, whose "
+                "members may ask for further examinations or a driving assessment "
+                "by a driver rehabilitation specialist, at the driver&rsquo;s own "
+                "expense.</p>",
+                "<p>A driver who disagrees with a restriction, cancellation or "
+                "denial made on medical grounds under section 1030.16 can ask for a "
+                "review of the medical case by a panel of three Board members; the "
+                "state must receive the written request within 30 days of its "
+                "action. The same section says a driver who wants to contest a "
+                "cancellation or medical denial for medical reasons is entitled to "
+                "a hearing. The pages read for this guide do not say how to contest "
+                "a cancellation for failing the driving test.</p>",
+            ]),
+            ("Renewing a licence at 79, 81 and 87", [
+                "<p>Public Act 104-0169 also changed the renewal rules. For a driver "
+                "who renews with a record free of traffic convictions, section "
+                "6-109(c) now says that &ldquo;every applicant for the renewal of a "
+                "driver&rsquo;s license who is 79 years of age or older must renew "
+                "in person&rdquo;, and that a driving test (in the law&rsquo;s words, "
+                "proof &ldquo;by an actual demonstration&rdquo;) is required at "
+                "renewal from age 87, or from 75 for a driver who holds a commercial "
+                "licence. For other applicants, section 6-109(b) still says the "
+                "examination of an applicant aged 75 or older, or of an older age "
+                "the Secretary sets by rule, includes a driving test. The same "
+                "section lets the Secretary of State examine or re-examine any "
+                "licensed driver, so a younger parent can be tested too.</p>",
+                "<p>Under section 6-115, a licence issued to someone aged 81 to 86 "
+                "expires two years after it is issued, and one issued to someone "
+                "aged 87 or older expires after 12 months, in each case unless the "
+                "Secretary sets a later date by rule, of no more than 12 further "
+                "months. The renewal date is therefore a natural time for a family "
+                "conversation about driving.</p>",
+            ]),
+            ("Your parent&rsquo;s own duty to report", [
+                "<p>The law also puts a duty on the driver. Section 6-116.5 says "
+                "every driver must report to the Secretary of State a medical "
+                "condition that is likely to cause loss of consciousness or any loss "
+                "of ability to drive safely, &ldquo;within 10 days of the driver "
+                "becoming aware of the condition.&rdquo; The rules allow the state "
+                "to cancel a licence when a driver did not report such a condition, "
+                "and say the cancellation is rescinded if a favourable medical "
+                "report is later received. If a doctor has just given your parent a "
+                "diagnosis, ask the doctor whether it is a condition the driver must "
+                "report.</p>",
+            ]),
+            ("If a court has appointed a guardian", [
+                "<p>Section 1030.16 says the state shall cancel or medically deny "
+                "driving privileges when it receives a court order that appoints a "
+                "plenary guardian for the person, or a limited guardian with a "
+                "finding that the person could not keep a driver&rsquo;s licence. "
+                "The cancellation lasts until a court ends the guardianship; the "
+                "state then asks for a favourable medical report before your parent "
+                "may apply again. A court order that appoints a guardian only for "
+                "a person&rsquo;s money or estate does not cancel the licence by "
+                "itself; under the same section it leads the state to ask for a "
+                "medical report. Guardianship is a court "
+                "process with its own rules, and it is not a way to deal with "
+                "driving alone; "
+                '<a href="/guides/illinois-parent-refuses-to-move-guardianship/">the '
+                "guide to a parent who refuses to move</a> explains what it "
+                "involves.</p>",
+            ]),
+            ("When the car keys go", [
+                "<p>Giving up driving changes how a parent shops, gets to the doctor "
+                "and sees friends, and for some families it is the point at which "
+                "they start asking whether home is still the right place. "
+                '<a href="/guides/evanston-who-to-call/">The Evanston who-to-call '
+                "guide</a> lists the local and state offices that help older "
+                "residents stay at home. If you are not sure how much help your "
+                'parent needs, the <a href="/">six-question assessment</a> on this '
+                "site is a place to start.</p>",
+            ]),
+            ("What this guide could not verify", [
+                "<p>The Request for Driver Review form itself, where to send it and "
+                "how long a review takes are published by the Illinois Secretary of "
+                "State, whose pages this guide does not cite; ask a Secretary of "
+                "State Driver Services facility for the current form. The law and "
+                "rules read for this guide do not say whether the state tells the "
+                "driver that a family member made the report, beyond keeping the "
+                "information confidential. The immunity the law gives people who "
+                "report is defined in another section that was not read for this "
+                "guide, so this guide does not describe it.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "how-long-to-move-into-assisted-living-illinois",
+        "bridge": ("Knowing the steps tells you how a move into assisted living is "
+                   "scheduled. It does not tell you whether assisted living is the "
+                   "level of care your parent needs now."),
+        "reviewed": "2026-12-03",
+        "title": "How Long Does It Take to Move Into Assisted Living in Illinois?",
+        "h1": "How long does it take to move a parent into assisted living in Illinois? The steps that set the pace",
+        "desc": ("The steps Illinois requires before a move into assisted living: "
+                 "who the community can accept, the physician&rsquo;s assessment, the "
+                 "service plan and the contract."),
+        "intent": "how long does it take to get a parent into assisted living Illinois steps admission",
+        "answer": ("<strong>The Illinois rules on admission to a licensed assisted "
+                   "living community do not set a number of days. They set what must "
+                   "happen first: a comprehensive assessment of your parent, a written "
+                   "service plan agreed with the community, and a contract.</strong> "
+                   "IDPH&rsquo;s rule says the assessment is completed no more than 120 "
+                   "days before admission and must reflect your parent&rsquo;s condition "
+                   "at the time of admission, and that it is the resident&rsquo;s or "
+                   "their representative&rsquo;s responsibility to have it completed. "
+                   "So the pace is set mostly by how soon that assessment can be done, "
+                   "and by whether the community can serve your parent&rsquo;s needs at "
+                   "all."),
+        "sources": srcs("ilcs_al_15_cur", "ilcs_al_75_cur", "iac_al_4000", "iac_295_4010",
+                        "iac_al_2030", "hfs_slf"),
+        "body": [
+            ("Who this page covers", [
+                "<p>This page is about assisted living and shared housing "
+                "establishments licensed under the Illinois Assisted Living and "
+                "Shared Housing Act, and about the rules the Illinois Department of "
+                "Public Health (IDPH) has written for them.</p>",
+                "<p>Two other moves work differently. Supportive Living is a separate "
+                "program: the Illinois Department of Healthcare and Family Services "
+                "(HFS) describes it as an affordable assisted living model it "
+                "administers for people 65 or older, or 22 to 64 with physical "
+                "disabilities, who would otherwise need nursing facility care. "
+                '<a href="/guides/illinois-supportive-living-program/">The Supportive '
+                "Living guide</a> explains it. A move into a nursing home has its own "
+                "state screening, explained in "
+                '<a href="/guides/illinois-nursing-home-preadmission-screening/">the '
+                "guide to nursing home pre-admission screening</a>.</p>"
+            ]),
+            ("Step 1: can the community serve your parent?", [
+                "<p>The Act says no one may be accepted, or stay, if the community "
+                "cannot provide or secure appropriate services, if the person needs a "
+                "level or type of service the community is not licensed for or does "
+                "not provide, or if it does not have enough staff with the right "
+                "skills to provide those services.</p>",
+                "<p>The Act also lists people who may not be accepted. Among them, a "
+                "person who:</p>"
+                '<ul class="res__list">'
+                "<li>poses a serious threat to themselves or to others;</li>"
+                "<li>needs total assistance with 2 or more activities of daily "
+                "living;</li>"
+                "<li>needs more than one paid caregiver at a time to help with an "
+                "activity of daily living;</li>"
+                "<li>needs more than minimal assistance to move to a safe area in an "
+                "emergency;</li>"
+                "<li>needs treatment of stage 3 or stage 4 decubitus ulcers (pressure "
+                "sores);</li>"
+                "<li>needs intravenous therapy or feedings, gastrostomy feedings, "
+                "sterile wound care or routine insulin injections, unless they give "
+                "these themselves or a licensed health care professional gives them; "
+                "for intravenous therapy or feedings, gastrostomy feedings and sterile "
+                "wound care, the Act says that professional may not be employed by the "
+                "community&rsquo;s owner or operator or a company related to them "
+                "(residents under a life care contract at a campus with both assisted "
+                "living and a skilled nursing facility are an exception);</li>"
+                "<li>needs 5 or more skilled nursing visits a week for 3 weeks in a row or more, "
+                "unless a physician certifies the treatment as temporary and for "
+                "rehabilitation.</li></ul>",
+                "<p>The list has more items, and the Act sets an exception to some of "
+                "them for people with quadriplegia, paraplegia, neuromuscular "
+                "diseases or other chronic diseases and conditions defined by IDPH "
+                "rule who can communicate their needs and do not need help with "
+                "complex medical problems, where the community can accommodate them. "
+                "The Act&rsquo;s bar on severe mental illness says it does not mean "
+                "Alzheimer&rsquo;s disease and other forms of dementia; "
+                '<a href="/guides/illinois-memory-care-assisted-living/">the memory '
+                "care guide</a> explains the further rules for dementia care.</p>",
+                "<p>What this means for the timeline: tell each community you tour "
+                "about every treatment your parent needs, and ask whether it can "
+                "provide or secure each one, before you book the assessment. For "
+                "intravenous therapy or feedings, gastrostomy feedings or sterile wound "
+                "care that your parent does not give themselves, ask who outside the "
+                "community will give it, unless your parent is moving in under a life "
+                "care contract at a campus with both assisted living and a skilled "
+                "nursing facility.</p>"
+            ]),
+            ("Step 2: the comprehensive assessment", [
+                "<p>Under the Act, before admission a comprehensive assessment of your "
+                "parent&rsquo;s physical, cognitive and psychosocial condition is "
+                "completed by a physician, a physician assistant or an advanced "
+                "practice registered nurse. IDPH&rsquo;s rule on the assessment, last "
+                "amended in 2004, still names only a physician, so ask the community "
+                "which clinicians it accepts.</p>",
+                "<p>IDPH&rsquo;s rule adds:</p>"
+                '<ul class="res__list">'
+                "<li>the assessment is completed no more than 120 days before "
+                "admission, and at the time of admission it must reflect your "
+                "parent&rsquo;s current condition;</li>"
+                "<li>it includes documentation of the presence or absence of "
+                "tuberculosis infection, under the state&rsquo;s Control of "
+                "Tuberculosis Code;</li>"
+                "<li>it is the responsibility of the resident or their representative "
+                "to have the assessment completed;</li>"
+                "<li>the community may use its own tools to evaluate residents, but "
+                "its own evaluation does not replace the required assessment.</li>"
+                "</ul>",
+                "<p>What this means for the timeline: the assessment can be done while "
+                "you are still deciding, as long as it is within 120 days of the move "
+                "and still reflects your parent&rsquo;s condition when they move in. "
+                "Ask the community for the form it wants completed, and ask your "
+                "parent&rsquo;s clinician how the tuberculosis documentation will be "
+                "done.</p>"
+            ]),
+            ("Step 3: the service plan", [
+                "<p>Based on the assessment and the community&rsquo;s own "
+                "evaluation, a written service plan is developed and agreed by the "
+                "community and your parent. IDPH&rsquo;s rule says it is developed "
+                "by:</p>"
+                '<ul class="res__list">'
+                "<li>your parent, their representative or anyone your parent asks to "
+                "take part;</li>"
+                "<li>the manager or the manager&rsquo;s designee;</li>"
+                "<li>a registered nurse, if your parent will receive nursing services "
+                "or medication administration, or is unable to direct their own "
+                "care.</li></ul>",
+                "<p>Everyone involved signs and dates it. It covers the help your "
+                "parent will get with activities of daily living, the amount, type "
+                "and frequency of health-related services, the staff responsible, "
+                "any risk being negotiated, and whether your parent needs medication "
+                "reminders, supervision of medication they take themselves, or "
+                "medication administration. The service plan is the basis for the "
+                "contract. Your parent may refuse services the assessment would "
+                "suggest, if they have been given clear information about the risks "
+                "and benefits and the choice does not put other residents or staff at "
+                "risk; the risks of refusing are written into the plan.</p>",
+                "<p>Under the Act, your parent and their representative can ask for a "
+                "copy of the most recent assessment, any supplemental assessment the "
+                "community made, and the service plan.</p>"
+            ]),
+            ("Step 4: the contract", [
+                "<p>IDPH&rsquo;s rule lists what every contract must include. Among "
+                "the items a family reads before signing:</p>"
+                '<ul class="res__list">'
+                "<li>the base rate and the services it covers;</li>"
+                "<li>any additional services for an additional fee, and the fee "
+                "schedules for them;</li>"
+                "<li>the amount and purpose of every fee, charge and deposit, "
+                "including any charge for days your parent is away, and the refund "
+                "policy;</li>"
+                "<li>the admission and residency termination criteria;</li>"
+                "<li>the community&rsquo;s complaint process, with notice of the "
+                "Department on Aging&rsquo;s Senior Helpline and the Long-Term Care "
+                "Ombudsman Program;</li>"
+                "<li>at least 30 days&rsquo; written notice before any fee or charge "
+                "changes, except an increase for a resident whose service needs "
+                "change, as documented in the service plan.</li></ul>",
+                "<p>The contract must also include a statement that &ldquo;medical "
+                "assistance under Article V or Article VI of the Illinois Public Aid "
+                "Code is not available for payment for services provided in an "
+                "establishment&rdquo;. In Supportive Living, by contrast, HFS&rsquo;s "
+                "fact sheet says that for a resident covered under Medicaid, Medicaid "
+                "pays the remainder of the cost of care after the resident&rsquo;s own "
+                "share.</p>",
+                "<p>A copy of the contract must be given to your parent or their "
+                "representative, and any change to it is made in writing and signed "
+                "by both parties.</p>"
+            ]),
+            ("What makes it faster or slower", [
+                '<ol class="res__list">'
+                "<li><strong>A shortlist that fits.</strong> Ask each community, in "
+                "writing, whether it can provide or secure every service your parent "
+                "needs (Step 1). A no after the assessment costs the most time.</li>"
+                "<li><strong>The assessment appointment.</strong> Book it once you "
+                "have a shortlist; it counts for up to 120 days if it still reflects "
+                "your parent&rsquo;s condition at the move, and it is your "
+                "parent&rsquo;s or their representative&rsquo;s responsibility to get "
+                "it done (Step 2).</li>"
+                "<li><strong>The people at the service plan meeting.</strong> Your "
+                "parent, their representative, the manager and, where needed, a "
+                "registered nurse all sign it (Step 3).</li>"
+                "<li><strong>The contract and fee schedules.</strong> Ask for them "
+                "before the move date, not on it, so questions about charges do not "
+                "hold up the move (Step 4). "
+                '<a href="/guides/assisted-living-quote-checklist-illinois/">Is this '
+                "assisted living quote complete?</a> lists what to ask for in "
+                "writing.</li>"
+                "<li><strong>How it will be paid for.</strong> A licensed assisted "
+                "living contract says Medicaid is not available to pay; if your parent "
+                "will need Medicaid, Supportive Living is the assisted-living-style "
+                "program Medicaid can pay toward. HFS&rsquo;s fact sheet says each "
+                "Medicaid-eligible Supportive Living resident must have income equal to "
+                "or greater than "
+                "the current SSI and contributes all but $120 a month to the provider "
+                "for lodging and meals; "
+                '<a href="/guides/illinois-supportive-living-program/">the Supportive '
+                "Living guide</a> explains the rest.</li></ol>"
+            ]),
+            ("Before you tour", [
+                "<p>The free tour checklist lists what to look at and ask on each "
+                'visit: <a href="/downloads/senior-living-tour-checklist.pdf">download '
+                "the tour checklist (PDF)</a>. If you are not yet sure assisted living "
+                'is the right level of care, <a href="/">the six-question assessment</a> '
+                "is a place to start.</p>"
+            ])
+        ]
+    },
 ]
 
 
 # --------------------------------------------------------------------------
 # TEMPLATE
 # --------------------------------------------------------------------------
+# max-image-preview:large (ESCG worker, 3 Dec 2026, frontier F152): Google's
+# Discover documentation asks for images at least 1200 px wide AND the
+# max-image-preview:large setting; every guide already has a 1200 px share
+# card but no robots setting, so Google could show only a small preview.
+# It permits a larger preview and changes nothing else about indexing.
 HEAD = """<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="max-image-preview:large" />
 <title>{title} | Evanston Senior Care Guide</title>
 <meta name="description" content="{desc}" />
 <meta name="theme-color" content="#001e44" />
@@ -12317,9 +12912,11 @@ def article_jsonld(g, canon):
             '  "inLanguage": "en-US",\n'
             '  "isAccessibleForFree": true,\n'
             '  "dateModified": "%s",\n'
+            '  "image": [%s],\n'
             '  "author": {\n'
             '    "@type": "Person",\n'
             '    "name": "Joseph Gonzales",\n'
+            '    "url": %s,\n'
             '    "description": "Independent developer of the Evanston Senior Care '
             'Guide. Employed at Westminster Place; the guide is not an official '
             'Westminster Place website and receives no referral fees."\n'
@@ -12329,7 +12926,21 @@ def article_jsonld(g, canon):
             '  "publishingPrinciples": %s\n'
             '}\n</script>') % (
         js(unescape(g["title"])), js(unescape(strip_tags(g["desc"]))), js(canon), reviewed_iso(g),
-        js(SOURCING_URL))
+        js(article_image(g)), js(SOURCING_URL), js(SOURCING_URL))
+
+
+# ARTICLE IMAGE AND AUTHOR URL (ESCG worker, 3 Dec 2026, frontier F158):
+# Google's Article structured data page recommends "image" (images
+# representative of the article) and author.url ("A link to a web page that
+# uniquely identifies the author"). Every guide's JSON-LD had neither. The
+# image is the guide's own share card when one exists (the same file its
+# og:image names), otherwise the site card; the author url is the sourcing
+# page, which names the author and how the guides are made. datePublished is
+# left out: no first-publication date is recorded, and none is invented.
+def article_image(g):
+    if os.path.isfile(os.path.join("share-cards", g["slug"] + ".jpg")):
+        return "%s/share-cards/%s.jpg" % (SITE, g["slug"])
+    return "%s/og-card.png" % SITE
 
 
 def js(s):
@@ -12400,6 +13011,13 @@ LOCAL_AL_GUIDES = [
     "levels-of-senior-care-explained",
     "check-illinois-inspection-records",
     "independent-living-evanston",
+    # 3 Dec 2026 (ESCG worker F274): the Medicare guide holds about half of
+    # the site's Search Console impressions (1,239 of 2,461, 2-29 Nov) for
+    # "does medicare cover assisted living" and had no link to the local
+    # page. Google's SEO Starter Guide: links connect users and search
+    # engines to other parts of a site, and link text says what the linked
+    # page contains. Same quiet sentence, no new claim.
+    "does-medicare-pay-for-senior-care",
 ]
 LOCAL_AL_HREF = "/assisted-living-evanston/"
 
@@ -12438,7 +13056,7 @@ RELATED = {
         "evanston-who-to-call",
         "medicare-guide-model-dementia-care"],
     "evanston-who-to-call": [
-        "illinois-community-care-program",
+        "illinois-parent-unsafe-driving-family-report",
         "illinois-elder-abuse-reporting",
         "nursing-homes-evanston"],
     "nursing-homes-evanston": [
@@ -12466,10 +13084,14 @@ RELATED = {
     "check-illinois-inspection-records": [
         "illinois-care-facility-complaint",
         "illinois-assisted-living-involuntary-move-out",
-        "illinois-memory-care-assisted-living"],
+        # 2026-12-03 (ESCG worker, ACQ-393): the move-in steps guide replaces
+        # the memory care guide here (memory care keeps 5 inbound).
+        "how-long-to-move-into-assisted-living-illinois"],
     "levels-of-senior-care-explained": [
         "independent-living-evanston",
-        "illinois-memory-care-assisted-living",
+        # 2026-12-03 (ESCG worker, ACQ-393): the move-in steps guide replaces
+        # the memory care guide here (memory care keeps 4 inbound).
+        "how-long-to-move-into-assisted-living-illinois",
         "illinois-life-plan-contracts"],
     "illinois-community-care-program": [
         "illinois-money-management-program",
@@ -12601,7 +13223,7 @@ RELATED = {
         "illinois-community-care-program",
         "illinois-elder-abuse-reporting"],
     "illinois-parent-refuses-to-move-guardianship": [
-        "illinois-advance-directive-power-of-attorney",
+        "illinois-parent-unsafe-driving-family-report",
         "noticed-changes-in-parent-holiday-visit",
         "illinois-power-of-attorney-for-property"],
     "medicare-fast-appeal-hospital-rehab-discharge": [
@@ -12704,6 +13326,18 @@ RELATED = {
         "illinois-memory-care-assisted-living",
         "illinois-assisted-living-involuntary-move-out",
         "assisted-living-quote-checklist-illinois"],
+    # 2026-12-03 (ESCG worker, ACQ-469): parent's driving guide; named from
+    # the guardianship guide (replacing the advance directive guide, which
+    # keeps 3 inbound) and the who-to-call guide (replacing the Community Care
+    # Program guide, which keeps 6).
+    "illinois-parent-unsafe-driving-family-report": [
+        "illinois-parent-refuses-to-move-guardianship",
+        "dementia-evaluation-parent-illinois",
+        "home-care-or-assisted-living-illinois"],
+    "how-long-to-move-into-assisted-living-illinois": [
+        "assisted-living-quote-checklist-illinois",
+        "illinois-supportive-living-program",
+        "check-illinois-inspection-records"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -12821,6 +13455,18 @@ def bridge_block(g):
 ANSWER_NEXT = {
     "does-medicare-pay-for-senior-care": "g-medicare",
     "noticed-changes-in-parent-holiday-visit": "g-holiday",
+    # 3 Dec 2026 (ESCG worker ACQ-445, ops/research/path-to-tour-2026-12-03.md
+    # on ops/operator-state): the same line on the other guides with the most
+    # Search Console impressions (Make read of 2 Dec) and the cost guide. A
+    # phone walk found no next step in their first two screens; the tour link
+    # sat 5 or more screens down, and the VA guide had none outside the menu.
+    "assisted-living-cost-illinois": "g-cost",
+    "va-caregiver-support-program": "g-va",
+    "illinois-benefit-access-program": "g-bap",
+    "illinois-nursing-home-preadmission-screening": "g-pas",
+    "illinois-medicaid-estate-recovery": "g-estate",
+    "medicare-home-health-care": "g-homehealth",
+    "illinois-advance-directive-power-of-attorney": "g-poa",
 }
 # The five guides with the most arrivals (Search Console pages of the
 # 25 Nov 2026 read; the holiday guide is where two Facebook posts land).
@@ -13368,6 +14014,16 @@ CARDS = {
         "Can a couple share assisted living when only one needs care?",
         "Illinois law lets 2 residents share a unit; each parent's own service "
         "plan and contract, pricing a second person, and when one needs more care."),
+    "illinois-parent-unsafe-driving-family-report": (
+        "Staying at home",
+        "Worried about a parent's driving in Illinois?",
+        "Since July 2026 close family can ask the Secretary of State to review a "
+        "driver; what follows, and the renewal rules at 79, 81 and 87."),
+    "how-long-to-move-into-assisted-living-illinois": (
+        "Checking a community",
+        "How long does it take to move a parent into assisted living?",
+        "The steps Illinois sets before a move: who a community can accept, the "
+        "assessment, the service plan and the contract."),
 }
 
 

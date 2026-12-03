@@ -28,7 +28,7 @@ import { fileURLToPath } from "node:url";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..");
 export const OUT = join(ROOT, "_dist", "downloads", "evanston-who-to-call.pdf");
-export const CHECKED = "30 November 2026";
+export const CHECKED = "3 December 2026";
 export const REF = "sheet-wtc";
 const SITE = "https://evanstonseniorcareguide.com";
 export const GUIDE_URL = `${SITE}/guides/evanston-who-to-call/?ref=${REF}`;
@@ -53,6 +53,12 @@ const SRC = {
         "https://ilaging.illinois.gov/programs/ccp.html"],
   omb: ["City of Evanston, Long-Term Care Ombudsman",
         "https://www.cityofevanston.org/departments/health_human_services/ombudsman_unit/index.php"],
+  crc: ["Illinois Department on Aging, Family and Caregiver Resource Centers",
+        "https://ilaging.illinois.gov/programs/caregiver/crc.html"],
+  crc2: ["Illinois Department on Aging, Resource Centers list (suburban Cook)",
+         "https://ilaging.illinois.gov/programs/caregiver/crc2.html"],
+  ea: ["City of Evanston, Emergency Assistance",
+       "https://www.cityofevanston.org/departments/health_human_services/human_services/emergency_assistance.php"],
 };
 
 // [situation, [[office, number, tel, note, source key]]]
@@ -81,6 +87,12 @@ export const ROWS = [
   ["Your parent needs help to keep living at home", [
     ["Illinois Senior HelpLine", "1-800-252-8966", "+18002528966",
      "The state’s Community Care Program (in-home services, adult day services, emergency home response) is coordinated by local Care Coordination Units, for people 60+ who meet its eligibility rules. The HelpLine connects you with local care coordination services.", ["ccp", "help"]],
+    ["City of Evanston Emergency Assistance", "847-448-8112", "+18474488112",
+     "If a bill cannot be paid in an emergency: short-term help for eligible residents facing eviction, a utility shutoff or lack of food; once in 12 months.", "ea"],
+  ]],
+  ["Help for you, the caregiver", [
+    ["North Shore Senior Center – Niles", "847-864-3721", "+18478643721",
+     "The state’s Caregiver Resource Center for Evanston and Niles Townships: respite, counseling, support groups, training.", ["crc", "crc2"]],
   ]],
 ];
 
@@ -102,21 +114,21 @@ export function html() {
 <style>
 @page { size: Letter; margin: 0.5in 0.55in; }
 * { box-sizing: border-box; }
-body { font-family: "Inter", sans-serif; color: #1d2a33; font-size: 9.6pt; line-height: 1.32; margin: 0; }
+body { font-family: "Inter", sans-serif; color: #1d2a33; font-size: 9.6pt; line-height: 1.28; margin: 0; }
 a { color: inherit; text-decoration: none; }
 h1 { font-family: "Fraunces", serif; font-weight: 600; font-size: 18pt; line-height: 1.15; margin: 0 0 3pt; color: #12324a; letter-spacing: -0.01em; }
-.lead { margin: 0 0 8pt; color: #3c4a55; }
-h2 { font-weight: 600; font-size: 9.5pt; text-transform: uppercase; letter-spacing: .06em; color: #8a5a12; margin: 9pt 0 3pt; border-bottom: 1px solid #d9d2c3; padding-bottom: 2pt; }
-.row { display: flex; justify-content: space-between; gap: 14pt; padding: 3pt 0; border-bottom: 1px dotted #e2ddd2; break-inside: avoid; }
+.lead { margin: 0 0 4pt; color: #3c4a55; }
+h2 { font-weight: 600; font-size: 9.5pt; text-transform: uppercase; letter-spacing: .06em; color: #8a5a12; margin: 7pt 0 2pt; border-bottom: 1px solid #d9d2c3; padding-bottom: 2pt; }
+.row { display: flex; justify-content: space-between; gap: 14pt; padding: 2pt 0; border-bottom: 1px dotted #e2ddd2; break-inside: avoid; }
 .row:last-child { border-bottom: 0; }
 .who { flex: 1; } .who b, .site { font-weight: 600; }
-.note { color: #44525c; font-size: 8.6pt; }
+.note { color: #44525c; font-size: 8.4pt; }
 .num { white-space: nowrap; font-size: 12.5pt; font-weight: 600; color: #12324a; min-width: 1.6in; text-align: right; }
 .num sup, li sup { font-size: 6.5pt; font-weight: 400; color: #6b7780; margin-left: 2pt; }
-.foot { margin-top: 10pt; border-top: 2px solid #12324a; padding-top: 6pt; display: flex; gap: 16pt; font-size: 8pt; color: #44525c; }
+.foot { margin-top: 7pt; border-top: 2px solid #12324a; padding-top: 6pt; display: flex; gap: 16pt; font-size: 8pt; color: #44525c; }
 .foot .l { flex: 1.1; } .foot .r { flex: 1; }
 .foot ol { list-style: none; padding: 0; margin: 2pt 0 0; }
-.foot li { margin: 0 0 1pt; }
+.foot li { display: inline; margin: 0 4pt 0 0; }
 .site { color: #12324a; font-size: 9pt; }
 .tour { text-decoration: underline; text-underline-offset: 2px; }
 </style></head><body>
@@ -146,7 +158,7 @@ if (import.meta.url === `file://${process.argv[1]}`) {
   const ok = await page.evaluate(() => ["600 12px Fraunces", "400 12px Inter", "600 12px Inter"].every((f) => document.fonts.check(f)));
   const loaded = await page.evaluate(() => [...document.fonts].filter((f) => f.status === "loaded").length);
   if (!ok || loaded < 3) { await browser.close(); console.error("web fonts did not load; not writing the PDF"); process.exit(1); }
-  await page.pdf({ path: OUT, format: "Letter", printBackground: true, preferCSSPageSize: true });
+  await page.pdf({ path: OUT, format: "Letter", printBackground: true, preferCSSPageSize: true, tagged: true });
   await browser.close();
   console.log("wrote " + OUT);
 }

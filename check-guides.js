@@ -1159,11 +1159,16 @@ check("the cost guide is dated the day it was re-verified",
   String(dates[SLUGS.indexOf("assisted-living-cost-illinois")]));
 check("the cost guide's JSON-LD dateModified agrees with its printed date",
   page["assisted-living-cost-illinois"].indexOf('"dateModified": "2026-11-04"') !== -1);
+/* 2026-12-03: re-pinned from 5 November 2026 to 3 December 2026. The guide was
+   re-verified and extended that day (Care Compare stars and CMS's caution, CMS's
+   six staffing measures, IDPH's 2024 violation counts), so its reviewed date
+   moved; its "listed" date stays 2026-10-18 (library footer and sitemap
+   unchanged). ESCG worker ACQ-417. */
 check("the inspection guide is dated the day it was re-verified",
-  dates[SLUGS.indexOf("check-illinois-inspection-records")] === "5 November 2026",
+  dates[SLUGS.indexOf("check-illinois-inspection-records")] === "3 December 2026",
   String(dates[SLUGS.indexOf("check-illinois-inspection-records")]));
 check("the inspection guide's JSON-LD dateModified agrees with its printed date",
-  page["check-illinois-inspection-records"].indexOf('"dateModified": "2026-11-05"') !== -1);
+  page["check-illinois-inspection-records"].indexOf('"dateModified": "2026-12-03"') !== -1);
 /* 2026-11-06: the independent-living guide was re-verified when its Evanston
    section was added, so it carries its own date. Its "listed" date stays
    2026-10-26, the day it was added to the library. */
@@ -1571,9 +1576,13 @@ check("local assisted living landing page is canonical and disclosed", (() => {
     read(path.join(DIST, "index.html")).includes('/assisted-living-evanston/');
 })());
 /* 22 Nov 2026: the four choosing-stage guides link to the local assisted
-   living page; no other guide does. */
+   living page; no other guide does.
+   3 Dec 2026 (ESCG worker F274): the Medicare guide, the site's page with the
+   most search impressions, links to it too (same sentence); still exactly
+   one link on each listed guide and none on any other. */
 const LOCAL_AL = ["assisted-living-cost-illinois", "levels-of-senior-care-explained",
-  "check-illinois-inspection-records", "independent-living-evanston"];
+  "check-illinois-inspection-records", "independent-living-evanston",
+  "does-medicare-pay-for-senior-care"];
 SLUGS.forEach((s) => {
   const n = (page[s].match(/href="\/assisted-living-evanston\/"/g) || []).length;
   check("local assisted living link: " + s, n === (LOCAL_AL.includes(s) ? 1 : 0), n + " links");
