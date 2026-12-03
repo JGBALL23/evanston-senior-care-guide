@@ -14426,8 +14426,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaVizBaax8PrpdAzmH",
-   "utc": "2026-12-03T17:02Z",
-   "since_utc": "2026-12-03T17:02Z"
+   "utc": "2026-12-03T17:03Z",
+   "since_utc": "2026-12-03T17:02Z",
+   "productive_min": 0
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -20315,6 +20316,16 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T17:03Z",
+     "run": "cse_014eaiSaVizBaax8PrpdAzmH",
+     "key": "quality-audit-medicaid-pending-nursing-home",
+     "avenue": "quality",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "3 Dec 2026: no live audit packet existed for illinois-medicaid-pending-nursing-home (pre-publish packet ops/reviews/illinois-medicaid-pending-nursing-home.md; re-checked and verified 27 Nov as ACQ-198/199). Ran quotecheck on main 7aa6c69 against the 7 cited pages fetched today (HFS hfs3191 brochure, HFS provisional el…"
+    },
+    {
      "utc": "2026-12-03T16:59Z",
      "run": "cse_014eaiSeJSwXRgMLkr5ne7Xc",
      "key": "frontier-f355",
@@ -21941,17 +21952,6 @@
      "added": 0,
      "result": "3 Dec 2026: quotation checker on live illinois-nursing-home-preadmission-screening against its 3 cited HFS/IDoA pages read today: 8 of 8 quotations FOUND, 0 unreadable. The first screen already answers in the state's words (HFS notice: 'state statutes require that all persons age 18 or older seeking admission to a nur…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T05:37Z",
-     "run": "cse_014eaiSen4rNcMdnXbztr96W",
-     "key": "frontier-f210",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: City of Evanston 'Senior Resources' page under the Levy Senior Center (cityofevanston.org/.../levy_senior_center/senior_resources.php): an A-to-Z list of service organizations with phone and link (Access Evanston, AgeOptions, Center for Disability and Elder Law, North Suburban Legal Aid Clinic, Meals …",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
