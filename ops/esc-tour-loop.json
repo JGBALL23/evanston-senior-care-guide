@@ -12749,9 +12749,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSefhcnKu5jfAwCB111",
-   "utc": "2026-12-03T00:07Z",
+   "utc": "2026-12-03T00:08Z",
    "since_utc": "2026-12-02T23:56Z",
-   "productive_min": 11,
+   "productive_min": 12,
    "deliverables": [
     "project:PJ08 build",
     "discovery:search-demand no project",
@@ -18174,6 +18174,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T00:08Z",
+     "run": "cse_014eaiSefhcnKu5jfAwCB111",
+     "key": "frontier-f107",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: CareScout Cost of Care Survey 2025 Methodology PDF (assets.carescout.com 131168: 'monthly private pay rates as they ranged from basic care to more substantial care for a one-bedroom unit'; midpoint of a range; annual = monthly x 12) and the ranked state tables PDF (Illinois assisted living $74,628 / $…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T00:07Z",
      "run": "cse_014eaiSefhcnKu5jfAwCB111",
      "key": "frontier-f105",
@@ -19787,17 +19798,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read or tried 1 Dec 2026: accounts of the four forces via search (jobstobedone.org page 404); AgingCare search pages for three queries (HTTP 200, results drawn by script, no question links in the HTML); Reddit refused by the research tool (since 18 Nov); web search for family questions on tour sales pressure (industry…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-01T00:24Z",
-     "run": "cse_014eaiScovS4XD9jwFboYvDL",
-     "key": "frontier-s09",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 3,
-     "added": 0,
-     "result": "Read 1 Dec 2026: The Personal MBA, Levels of Awareness (an account of Schwartz's five levels; other accounts via search agree on the names); ops/growth.json ready (8 post texts), scoreboard daily notes for per-post visitors, strategy calendar. Sorted: level 1 one post (observation status), level 2 five (holiday change…",
      "verdict": "watch"
     }
    ],
@@ -22515,9 +22515,14 @@
      "evidence": "F103 (3 Dec 2026): carescout.com/cost-of-care gives the survey window and sample but not what the fee includes; /assisted-living-evanston/ and assisted-living-cost-illinois quote $6,219.",
      "output": "One sourced line queued for a live-page slot, or 'nothing to apply'.",
      "why": "Cost is the one local query with evidence (Search Console 2 Dec).",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T00:06Z",
-     "added_by": "cse_014eaiSefhcnKu5jfAwCB111"
+     "added_by": "cse_014eaiSefhcnKu5jfAwCB111",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T00:08Z",
+     "run": "cse_014eaiSefhcnKu5jfAwCB111",
+     "added": 0,
+     "result": "Read 3 Dec 2026: CareScout Cost of Care Survey 2025 Methodology PDF (assets.carescout.com 131168: 'monthly private pay rates as they ranged from basic care to more substantial care for a one-bedroom unit'; midpoint of a range; annual = monthly x 12) and the ranked state tables PDF (Illinois assisted living $74,628 / $6,219). Nothing to apply: main's assisted-living-cost-illinois already states exactly this (private one-bedroom, midpoint of a quoted range, entrance fee noted separately), and /assisted-living-evanston/ links to it beside the figure."
     },
     {
      "id": "F108",
@@ -22541,6 +22546,18 @@
      "why": "LEARN.md: reach every second cycle; S11 says reach is the bottleneck.",
      "status": "open",
      "added_utc": "2026-12-03T00:07Z",
+     "added_by": "cse_014eaiSefhcnKu5jfAwCB111"
+    },
+    {
+     "id": "F110",
+     "priority": 3,
+     "lever": "company: Evanston Chamber and Downtown …",
+     "question": "LEARN. COMPANY (reach): do Downtown Evanston or the Evanston Chamber of Commerce publish a community newsletter or resource page that lists free local resources, with a published submission route (not a paid listing)? If so, is the who-to-call printable a fit for one prepared submission text for the operator?",
+     "evidence": "F65 (business associations) dropped on its own question; PJ08's Evanston-area pool was used up on 2 Dec 2026; a newsletter submission route was not checked.",
+     "output": "A verdict per organization (act with one prepared text, watch or drop).",
+     "why": "LEARN.md: reach every second cycle.",
+     "status": "open",
+     "added_utc": "2026-12-03T00:08Z",
      "added_by": "cse_014eaiSefhcnKu5jfAwCB111"
     }
    ],
