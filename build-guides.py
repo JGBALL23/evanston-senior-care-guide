@@ -9246,9 +9246,16 @@ GUIDES = [
                 "vouchers. Support is limited to one occurrence within 12 months. "
                 "The City says an applicant must be 18 or older, live in Evanston, "
                 "be income eligible, not be eligible for General Assistance and "
-                "have documentation of the emergency. Questions go to the "
-                "City&rsquo;s General Assistance Office at City Hall, 909 Davis "
-                'Street, <a href="tel:+18474488112">847-448-8112</a>.</p>'
+                "have documentation of the emergency. For mortgage and "
+                "condominium assessment help, household income must be at or "
+                "below 80% of the HUD median, and overdue rent or mortgage help "
+                "is paid once the applicant presents a 10-day or 5-day notice "
+                "from the landlord or a court order for eviction. The "
+                "City&rsquo;s page has an online "
+                "application; if applying or sending documents is difficult, "
+                "or for any question, call the City&rsquo;s General Assistance "
+                "Office at City Hall, 909 Davis Street, "
+                '<a href="tel:+18474488112">847-448-8112</a>.</p>'
             ]),
             ("A hospital or rehab says discharge is soon", [
                 "<p>If you think a parent on Medicare is being discharged from the "
