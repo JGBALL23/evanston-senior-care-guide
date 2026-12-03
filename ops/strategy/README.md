@@ -177,3 +177,5 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F366 (3 Dec 2026): Airbnb's host guidance on answering inquiries; drop (fast prepared first replies already exist: ops/proposals/first-reply-to-tour-request.md, L04; anything about timing on the site would promise for Westminster Place).
 - F370 (3 Dec 2026): Southwest's 'Transfarency' fee promise; drop (the page no longer exists, 404; our disclosure wording is fixed by procedure step 8c and already states the no-fee fact in one plain sentence).
 - F375 (3 Dec 2026): Hopkins, keyed test campaigns; act (P-LF-1207-B vs P-EDG-1212: same hook, list vs paragraph).
+- F376 (3 Dec 2026): Gladwell, connectors and mavens; drop (the Law of the Few draws on the same weak-tie and opinion-leader research answered today in F356 and F358; the maven roles near Evanston are already on the map).
+- F378 (3 Dec 2026): Zinsser, clutter; watch (no readable copy of the chapter from here; the longest post text is now in the F375 keyed test and must stay unchanged).
