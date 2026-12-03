@@ -15019,9 +15019,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdbX5hV6nhVdpEYTtT",
-   "utc": "2026-12-03T20:43Z",
+   "utc": "2026-12-03T20:44Z",
    "since_utc": "2026-12-03T20:14Z",
-   "productive_min": 35,
+   "productive_min": 36,
    "deliverables": [
     "post_text:ops/growth.json ready P-CHECKLIST-RESIDENTS",
     "post_text:ops/growth.json ready N-48W-1"
@@ -21061,6 +21061,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T20:45Z",
+     "run": "cse_014eaiSdbX5hV6nhVdpEYTtT",
+     "key": "frontier-f523",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Inspected 3 Dec 2026 (curl): 21 links in the 9 proposal files behind ready email drafts in growth.json. All guide links answer 200 with tags; two Meals on Wheels NEI note links redirect www to bare host (200). Fixed one: the Unitarian Church email (em-1205c) linked the checklist PDF in its body without a ref tag, so t…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T20:44Z",
      "run": "cse_014eaiSdbX5hV6nhVdpEYTtT",
      "key": "frontier-f522",
@@ -22695,17 +22706,6 @@
      "added": 0,
      "result": "F378 watch, 3 Dec 2026. Tried: Macmillan's reprint of 'Clutter' (host does not resolve from this session's network), Emory excerpt PDF (empty response, 202), book under copyright; only search snippets read, which is not reading the source. Also: the longest ready post (P-LF-1207-B, 261 words) is now one side of the F3…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T18:03Z",
-     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
-     "key": "frontier-f376",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "F376 drop, 3 Dec 2026. Read: the publisher's page for The Tipping Point (gladwellbooks.com; description only, the chapter is not free). The Law of the Few (connectors, mavens) restates Granovetter's weak ties and Rogers' opinion leaders, both read in full or near-full today (F356 act: building managers; F358 drop: eve…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -32487,9 +32487,14 @@
      "evidence": "INSPECT.md rota; growth.json ready lists email drafts dated 3-8 Dec that point to proposal files written 28 Nov-3 Dec; pages changed with packages #159 and #163.",
      "output": "inspect-log line; a proposal corrected.",
      "why": "REACH: a referrer who clicks a dead or changed link does not pass the guide on.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T20:43Z",
-     "added_by": "cse_014eaiSdbX5hV6nhVdpEYTtT"
+     "added_by": "cse_014eaiSdbX5hV6nhVdpEYTtT",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T20:45Z",
+     "run": "cse_014eaiSdbX5hV6nhVdpEYTtT",
+     "added": 0,
+     "result": "Inspected 3 Dec 2026 (curl): 21 links in the 9 proposal files behind ready email drafts in growth.json. All guide links answer 200 with tags; two Meals on Wheels NEI note links redirect www to bare host (200). Fixed one: the Unitarian Church email (em-1205c) linked the checklist PDF in its body without a ref tag, so that click could not be measured; now ?ref=em-1205c (200, application/pdf), old link kept in the file. inspect-log updated."
     },
     {
      "id": "F524",
