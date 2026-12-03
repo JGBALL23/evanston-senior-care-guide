@@ -12797,7 +12797,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdei4zfJPK3orpgSSv",
-   "utc": "2026-12-03T00:33Z",
+   "utc": "2026-12-03T00:34Z",
    "since_utc": "2026-12-03T00:33Z"
   },
   "monitor": {
@@ -22738,6 +22738,90 @@
      "run": "cse_014eaiSdG4YwCJNGLfCF2J8k",
      "added": 0,
      "result": "Read 3 Dec 2026: ops/state.json nextdoor (operator record of 18 Nov: personal-account promotion not allowed under Nextdoor's 19 Aug 2026 rule; a Business Page is reserved to the owner) and Nextdoor's public-agency pages via search (about.nextdoor.com/public-agency, business.nextdoor.com public-agency FAQ and training manual): agency pages are only for verified government agencies posting their own updates to their service area; programs and elected officials do not qualify. The only route for the who-to-call sheet is a city office choosing to post it, which means asking the City of Evanston; …"
+    },
+    {
+     "id": "F114",
+     "priority": 2,
+     "lever": "inspect: outside links after #143",
+     "question": "INSPECT (rota row 'Links that leave the site', weekly and after every package; last 1 Dec at a376f81). Package #143 was merged 2 Dec 09:49Z and is live as 2b35400 since 12:31Z with new and changed guides. Open every outside href on every live page of main's _dist with a browser user agent, read titles of 200 answers, and compare each redirect with what the source line names. Is any link dead, retired or pointing at a different document?",
+     "evidence": "ops/strategy/INSPECT.md rota; ops/strategy/inspect-log.md last I01 line 1 Dec; ops/live.json main 2b35400 (merges #143) published 2 Dec 12:31Z.",
+     "output": "ops/research/outside-links-2026-12-03.md; one inspect-log line; a fix review PR against main for each dead or wrong link (BUILD WHAT YOU FIND).",
+     "why": "INSPECT.md 'Every session': the row is past its interval (after every package).",
+     "status": "open",
+     "added_utc": "2026-12-03T00:34Z",
+     "added_by": "cse_014eaiSdei4zfJPK3orpgSSv"
+    },
+    {
+     "id": "F115",
+     "priority": 3,
+     "lever": "teacher: Heath brothers, Made to Stick",
+     "question": "LEARN. TEACHER (field not yet read: idea stickiness). Read the Heath brothers' own free material on Made to Stick (heathbrothers.com: the SUCCESs model page or their free resources) and apply its six traits to the post texts waiting in ops/growth.json for the next two Facebook slots: which trait does each hook lack, and can one text be made more concrete or unexpected without saying more than its guide says?",
+     "evidence": "ops/strategy/README.md 'Sources not yet turned into questions' lists Made to Stick; S12 (1 Dec) found no post uses a story or everyday trigger; growth.json holds the waiting post texts.",
+     "output": "Note; one post text rewritten in growth.json (same facts, same link) or 'nothing to apply'.",
+     "why": "LEARN.md step 5 (TEACHER); the posts are the only producing channel (S18).",
+     "status": "open",
+     "added_utc": "2026-12-03T00:34Z",
+     "added_by": "cse_014eaiSdei4zfJPK3orpgSSv"
+    },
+    {
+     "id": "F116",
+     "priority": 3,
+     "lever": "company: Aging Life Care Association",
+     "question": "LEARN. COMPANY (field not yet read: professional geriatric care managers). Read the Aging Life Care Association's own public pages (aginglifecare.org: what an Aging Life Care Professional does, how families find one) and the public pages of one or two Evanston-area members it lists. Do care managers publish resource lists or hand families printed material, and is there a published, free route to offer them the who-to-call printable?",
+     "evidence": "README 'Sources not yet turned into questions': professional referral practice in senior living (care managers); PJ08's who-to-call printable is the referrer asset (live 1 Dec 2026); no note has read care managers.",
+     "output": "A verdict per organization (act with one prepared text for the operator, watch or drop).",
+     "why": "LEARN.md: reach every second cycle; a field the notes have not touched.",
+     "status": "open",
+     "added_utc": "2026-12-03T00:34Z",
+     "added_by": "cse_014eaiSdei4zfJPK3orpgSSv"
+    },
+    {
+     "id": "F117",
+     "priority": 3,
+     "lever": "teacher: David Meerman Scott, newsjacki…",
+     "question": "LEARN. TEACHER (field not yet read: newsjacking). Read David Meerman Scott's own pages on newsjacking (davidmeermanscott.com) and list the dated news moments in December 2026 that a North Shore family would meet (Medicare Open Enrollment ending 7 Dec, holiday visits, winter weather, any Illinois or Evanston announcement found today in official news pages). Which one has a live guide that answers it and no post text yet?",
+     "evidence": "README lists newsjacking as unread; strategy calendar holds dated moments; growth.json post texts cover 2-10 Dec.",
+     "output": "Note; one post text or press line prepared for the operator, or 'nothing to apply' with the reason.",
+     "why": "LEARN.md step 5 (TEACHER); reach.",
+     "status": "open",
+     "added_utc": "2026-12-03T00:34Z",
+     "added_by": "cse_014eaiSdei4zfJPK3orpgSSv"
+    },
+    {
+     "id": "F118",
+     "priority": 3,
+     "lever": "company: Mesulam Center family pages",
+     "question": "LEARN. COMPANY (field not yet read: academic dementia centers' family programs). Read the public family and caregiver pages of Northwestern's Mesulam Center for Cognitive Neurology and Alzheimer's Disease (its own site): what programs and resource lists does it give families of people with dementia near Evanston, and does it publish a way for outside resources to be listed or handed to families?",
+     "evidence": "PR #152 (memory care guide, local dementia support) is in the 3 Dec package; F77 read an academic medical centre's discharge pages, not its dementia center; ACQ-396 waits on an Alzheimer's Association host decision.",
+     "output": "A verdict (act with one prepared handoff or a sourced line for a live page within the day's limits, watch or drop).",
+     "why": "LEARN.md: reach every second cycle; memory care families are a decision-stage segment.",
+     "status": "open",
+     "added_utc": "2026-12-03T00:34Z",
+     "added_by": "cse_014eaiSdei4zfJPK3orpgSSv"
+    },
+    {
+     "id": "F119",
+     "priority": 3,
+     "lever": "teacher: CXL heuristic analysis",
+     "question": "LEARN. TEACHER (field not yet read: conversion research method). Read CXL's own free articles on heuristic analysis and conversion research (cxl.com: ResearchXL or the heuristic-analysis framework: relevance, clarity, value, friction, distraction) and apply them, page by page, to the three live pages with the most genuine arrivals in cloud.json metrics: which named fault on a first phone screen can be fixed today without touching the tour form, consent or privacy text?",
+     "evidence": "README lists 'Conversion research as CXL teaches it' as not yet a question; cloud.json metrics per_tag and scoreboard daily rows give the most visited pages.",
+     "output": "Note; one fix review PR (BUILD WHAT YOU FIND, within the 6-a-day fix limit) or 'nothing to apply' with the rule that stops it.",
+     "why": "LEARN.md step 5 (TEACHER); conversion is 15% of the time split.",
+     "status": "open",
+     "added_utc": "2026-12-03T00:34Z",
+     "added_by": "cse_014eaiSdei4zfJPK3orpgSSv"
+    },
+    {
+     "id": "F120",
+     "priority": 3,
+     "lever": "company: Evanston RoundTable submissions",
+     "question": "LEARN. COMPANY (field not yet read: local journalism's own community pages). Read the Evanston RoundTable's own public pages for community submissions, its senior or aging coverage and its free newsletter sections. Is there a free, published route for an independent local guide's resource (the who-to-call printable, the Medicare deadline guide) to appear, and what does the paper ask a submitter to send?",
+     "evidence": "L08 read local news sign-ups, not submission routes; F110 dropped Downtown Evanston and the Chamber; ONLY YOU line already holds an Evanston Now essay, so the RoundTable is the other local outlet.",
+     "output": "A verdict (act with one prepared submission text for the operator or Joseph, watch or drop).",
+     "why": "LEARN.md: reach every second cycle.",
+     "status": "open",
+     "added_utc": "2026-12-03T00:34Z",
+     "added_by": "cse_014eaiSdei4zfJPK3orpgSSv"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
