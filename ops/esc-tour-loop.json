@@ -14798,9 +14798,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T19:43Z",
+   "utc": "2026-12-03T19:44Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 97,
+   "productive_min": 98,
    "deliverables": [
     "publish_pr:PR #169",
     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
@@ -20739,6 +20739,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T19:43Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f456",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "3 Dec 2026: heathbrothers.com Decisive page read (description only; the four steps are not described there). Its free resources ('Decisive: Chapter 1', 'Six Simple Questions That Yield Better Decisions') require registering a name and email; no account created, not read. Nothing assessed or applied. Reopen when an ung…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-03T19:42Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f455",
@@ -22371,17 +22382,6 @@
      "added": 0,
      "result": "3 Dec 2026: read Medicare.gov 'Inpatient rehabilitation care'; audited the live rehab guide: quotecheck 20/20, 2026 amounts, deductible rule and certification sentence same scope; packet ops/reviews/live/rehab-hospital-or-nursing-home-rehab-medicare.md 'Verdict: holds'. Medicare.gov already prints 2027 IRF amounts ($1…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T10:22Z",
-     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
-     "key": "frontier-f304",
-     "avenue": "frontier",
-     "lane": "search",
-     "candidates": 0,
-     "added": 0,
-     "result": "3 Dec 2026: read 210 ILCS 45/2-108 and 2-110 on ftp.ilga.gov and searched Article II for an essential-support-person right (none). The resident-rights guide's visiting line (private visits unless a doctor limits them) matches 2-108's scope. Clean. Note ops/strategy/F304-visiting-rights.md.",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -31024,9 +31024,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'WRAP', 'Decisive' (as the Heaths' book) and 'attain distance' appear in no question and no note in ops/strategy beyond one passing mention (contents checked); F365 read the Heaths' 'Switch' (bright spots) only.",
      "output": "A task or one ready text changed, or 'not applied' with the reason.",
      "why": "A family that feels ready to decide is the family that books a visit; the guide should help them decide well, not faster.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T19:38Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T19:43Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 0,
+     "result": "3 Dec 2026: heathbrothers.com Decisive page read (description only; the four steps are not described there). Its free resources ('Decisive: Chapter 1', 'Six Simple Questions That Yield Better Decisions') require registering a name and email; no account created, not read. Nothing assessed or applied. Reopen when an ungated text by the Heaths describing the steps can be read. Note ops/strategy/F456-heath-decisive.md."
     },
     {
      "id": "F457",
@@ -31086,6 +31091,18 @@
      "why": "A costly, uncertain decision booked online at scale; how it lowers the first step may apply to the visitor who finishes our assessment but does not ask for a visit.",
      "status": "open",
      "added_utc": "2026-12-03T19:43Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F462",
+     "priority": 3,
+     "lever": "teacher: Andrew Chen, the law of shitty…",
+     "question": "LEARN. TEACHER (Andrew Chen's essay 'The Law of Shitty Clickthroughs' on andrewchen.com, in his words). He argues that every channel's response rate falls over time as audiences get used to it, and that the answer is new channels and novelty, not more of the same. Our posts go to a small set of North Shore Facebook groups on a repeating calendar, and our emails follow a few templates. Using our own tagged-visit records (growth.json, cloud.json: visitors per post by group and date), is there any sign of decline in repeat groups, and what one honest change to the calendar or a ready text follows?",
+     "evidence": "Keyword search 3 Dec 2026: 'clickthrough' appears in no question and no note in ops/strategy (contents checked); Andrew Chen was read only for the atomic network (F394).",
+     "output": "A calendar note or one ready text changed, or 'not applied' with the reason.",
+     "why": "REACH: if repeat groups are tiring of the same kind of post, the next posts should go elsewhere or look different; the numbers can show it.",
+     "status": "open",
+     "added_utc": "2026-12-03T19:44Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
     }
    ],
