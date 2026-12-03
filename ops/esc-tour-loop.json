@@ -13978,8 +13978,8 @@
     "lane": "search",
     "class": "IndexNow announcement after each automatic publish (Bing, Yandex and other IndexNow engines)",
     "status": "owner",
-    "note": "27 Nov (frontier F17, worker cse_014eaiSeGWreJzfEyfVMTtWN): data/indexnow-ledger.json on main: 33 URLs, all 'submitted', last entry 2026-11-18T00:28Z; since then tools/publish.py is no longer the publish step, and on main 3 live URLs were never announced and 21 have changed since their last submission. Key file f7fdf3f8...txt is live in _dist. Netlify (24 h only, 26-27 Nov): bingbot 2 requests, Googlebot 2; visitor referrers bing.com 1, google.com 1; the window since 1 Nov cannot be read (Netlify keeps 24 h). IndexNow is free (POST of changed URLs with the key already published). PROPOSED LETTERED DECISION for the next package cut (new, at most one a day): 'Let the publish-after-merge task announce the changed pages to IndexNow after each publish, the way tools/publish.py did until 18 Nov (free, no account; the key is already on the site). Yes = the supervising session adds that step to the publish task and records each submission in data/indexnow-ledger.json. 1 minute.' The worker never announces to a search engine; a yes is carried out by the supervising session (owner_decisions for 'supervisor').",
-    "checked_utc": "2026-11-27T20:14Z",
+    "note": "27 Nov (frontier F17, worker cse_014eaiSeGWreJzfEyfVMTtWN): data/indexnow-ledger.json on main: 33 URLs, all 'submitted', last entry 2026-11-18T00:28Z; since then tools/publish.py is no longer the publish step, and on main 3 live URLs were never announced and 21 have changed since their last submission. Key file f7fdf3f8...txt is live in _dist. Netlify (24 h only, 26-27 Nov): bingbot 2 requests, Googlebot 2; visitor referrers bing.com 1, google.com 1; the window since 1 Nov cannot be read (Netlify keeps 24 h). IndexNow is free (POST of changed URLs with the key already published). PROPOSED LETTERED DECISION for the next package cut (new, at most one a day): 'Let the publish-after-merge task announce the changed pages to IndexNow after each publish, the way tools/publish.py did until 18 Nov (free, no account; the key is already on the site). Yes = the supervising session adds that step to the publish task and records each submission in data/indexnow-ledger.json. 1 minute.' The worker never announces to a search engine; a yes is carried out by the supervising session (owner_decisions for 'supervisor'). | NEW EVIDENCE 3 Dec 2026 18:07Z (frontier F380, cse_014eaiSdVmJKE6g4NmuriKa6): DuckDuckGo's HTML results (Bing-backed) return 0 results for site:evanstonseniorcareguide.com and for site:...+medicare, and the brand name \"Evanston Senior Care Guide\" and the bare domain find only directories; for 'illinois benefit access program license plate discount' and 'illinois medicaid estate recovery' (our two best Google pages, positions 13.6 and 7.6) we are absent from DuckDuckGo's top 10. bing.com itself serves unrelated results to an automated client, so Bing was not read directly. Reading: the 33 URLs announced by 18 Nov have not made the site visible in the Bing family, so S10 (IndexNow after each publish) alone may not be enough; S8 (Bing Webmaster Tools: import the Google Search Console property, his sign-in) is the step that shows why. For the next package cut: one lettered decision covering both, saying 'tried: DuckDuckGo site: and brand queries, Bing (unreadable to automation); stopped by: a sign-in only you can give'.",
+    "checked_utc": "2026-12-03T18:07Z",
     "added_utc": "2026-11-27T20:14Z",
     "source": "frontier F17"
    },
@@ -14464,9 +14464,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdVmJKE6g4NmuriKa6",
-   "utc": "2026-12-03T18:06Z",
+   "utc": "2026-12-03T18:07Z",
    "since_utc": "2026-12-03T17:42Z",
-   "productive_min": 27
+   "productive_min": 29
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -20361,6 +20361,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T18:07Z",
+     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "key": "frontier-f380",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "F380 act, 3 Dec 2026. Read: DuckDuckGo HTML results (Bing-backed): 0 results for site:evanstonseniorcareguide.com (and +medicare); brand name and domain find only directories; absent from top 10 for our two best Google queries (benefit access license plate, Medicaid estate recovery). bing.com unreadable to automation …",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T18:06Z",
      "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
      "key": "frontier-f384",
@@ -21986,17 +21997,6 @@
      "added": 0,
      "result": "Read 3 Dec 2026: City of Evanston Levy Senior Center 'Fitness & Wellness' (classes include Stability & Balance, Tai Chi and Qi Gong; current schedule in the Parks and Recreation Guide; fitness room free for members, residents $26 a month otherwise; Medicare Advantage or Medigap plans may pay for certain fitness classe…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T06:43Z",
-     "run": "cse_014eaiSduWK9vACKtGJNxG5o",
-     "key": "frontier-f239",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "Read 3 Dec 2026: CDC STEADI 'Stay Independent' brochure (2023; fetched through the web fetch tool, cdc.gov refuses curl): 12-item checklist (fallen in past year 2 points, cane or walker advised 2, others 1; 4 or more means possible risk; discuss with your doctor) and four steps (speak up; keep moving with strength and…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -29347,9 +29347,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'duckduckgo' appears in no question; 'bing' in two only in passing. Older searchers use default browsers whose engine is often Bing.",
      "output": "A verdict with the counts seen; a line for the supervisor if a step needs an account; nothing that announces to a search engine without the owner's rule allowing it.",
      "why": "A second engine is reach for pages we already have, at no cost.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T18:05Z",
-     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6"
+     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T18:07Z",
+     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "added": 0,
+     "result": "F380 act, 3 Dec 2026. Read: DuckDuckGo HTML results (Bing-backed): 0 results for site:evanstonseniorcareguide.com (and +medicare); brand name and domain find only directories; absent from top 10 for our two best Google queries (benefit access license plate, Medicaid estate recovery). bing.com unreadable to automation (unrelated results). robots.txt allows all with sitemap. The 33 IndexNow URLs of 18 Nov have not produced visibility. Evidence written into map item S10 (with S8) for one lettered decision at the next cut: Bing Webmaster Tools sign-in (his) and IndexNow after each publish. Nothin…"
     },
     {
      "id": "F381",

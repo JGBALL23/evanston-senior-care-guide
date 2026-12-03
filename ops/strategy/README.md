@@ -185,3 +185,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F382 (3 Dec 2026): Kahneman and Tversky, planning fallacy; drop (the live guide how-long-to-move-into-assisted-living-illinois already gives the sourced sequence and the 120-day assessment rule; a timeline line elsewhere would duplicate it).
 - F383 (3 Dec 2026): Endeavor Health caregiver pages; drop (health articles that send caregivers to the hospital's social work team; no public resource list and no route to suggest one; R3 stands).
 - F384 (3 Dec 2026): Evanston Public Library resource listing criteria; drop (the community organizations directory still answers 404, as on 22 Nov under D10; epl.org/directory is the staff directory; the 'Evanston Care Network' page is gone, 404).
+- F380 (3 Dec 2026): Bing coverage; act (DuckDuckGo/Bing show none of the site's pages, even for its own name; evidence added to S10/S8 for the next package's decision).
