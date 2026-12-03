@@ -14874,9 +14874,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T19:58Z",
+   "utc": "2026-12-03T19:59Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 114,
+   "productive_min": 115,
    "deliverables": [
     "publish_pr:PR #169",
     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
@@ -20815,6 +20815,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T19:59Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f473",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: read 211metrochicago.org About, For Service Providers and the Inclusion/Exclusion Criteria PDF (Apr 2026): providers apply by email or database form, no payment; web-only sites eligible only if giving 'unbiased professional advice' with a mandatory contact email; individual practitioners excluded unless fr…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-03T19:58Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f472",
@@ -22448,17 +22459,6 @@
      "added": 0,
      "result": "3 Dec 2026: read Medicare.gov 'Ambulance services': non-emergency ambulance only when medically necessary with a written order (ESRD dialysis as its example). Folded into ACQ-494 as a Medicare-scoped clause beside the Medicaid rides passage. No separate dialysis page (no demand evidence). Note ops/strategy/F321-dialys…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T10:35Z",
-     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
-     "key": "frontier-f320",
-     "avenue": "frontier",
-     "lane": "search",
-     "candidates": 1,
-     "added": 0,
-     "result": "3 Dec 2026: read Medicare.gov 'Insulin' ($35 a month per product, no deductible; Part B pumps vs Part D). Universal, widely published, and not part of the care-setting decision our pages answer; would muddle the Extra Help guide. Drop. Note ops/strategy/F320-insulin.md.",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -31390,9 +31390,14 @@
      "evidence": "Keyword search 3 Dec 2026: '211 metro' appears in task text and two notes only as a phone number families can call (Gilda's Club list F436, helpline mentions), never as a database with inclusion rules; 'unite us' nowhere; the Evanston Care Network directory (Aunt Bertha/findhelp) is parked (F224, F437).",
      "output": "A dated rule line in ops/strategy/inspect-log.md (eligible or not, by what route), or 'not applied' with the reason.",
      "why": "REACH: 211 call takers and its database are where families and professionals in Cook County are sent first; a listing there would be passed on by people whose job is referral.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T19:54Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T19:59Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 0,
+     "result": "3 Dec 2026: read 211metrochicago.org About, For Service Providers and the Inclusion/Exclusion Criteria PDF (Apr 2026): providers apply by email or database form, no payment; web-only sites eligible only if giving 'unbiased professional advice' with a mandatory contact email; individual practitioners excluded unless free; promotional services excluded. Our guide lacks a public contact address (L17a, F464) and has an employer tour option a reviewer may judge biased; applying is Joseph's call. Applied: dated venue rule in ops/strategy/inspect-log.md. Reopen when L17a yields a contact address. No…"
     },
     {
      "id": "F474",
@@ -31452,6 +31457,18 @@
      "why": "The assessment is the last step before the result and the optional tour request; patterns tested on millions of users cut drop-off.",
      "status": "open",
      "added_utc": "2026-12-03T19:58Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F479",
+     "priority": 3,
+     "lever": "company: PACE programs serving Cook Cou…",
+     "question": "LEARN. COMPANY (the public pages of any PACE organization (Program of All-Inclusive Care for the Elderly) serving Evanston or north Cook County, and Medicare.gov's own PACE page and PACE search, read as the adult child of a frail parent who wants to stay home): is there a PACE program whose service area includes Evanston, who qualifies, what it covers, how a family enrols, and do its pages offer a referral route for community organizations or a resource list? Then: does any live guide on our site mention PACE, and is one sourced line warranted?",
+     "evidence": "Keyword search 3 Dec 2026: 'all-inclusive care' and 'PACE program' appear in no question and no note in ops/strategy (contents checked); 'pace' elsewhere means the Pace bus agency.",
+     "output": "A task for a sourced content line, an organization added to the referral map with its route, or 'not applied' with the reason.",
+     "why": "REACH and content: PACE is the one Medicare and Medicaid program built for nursing-home-eligible people who want to stay home; families weighing a move ask about it, and its intake staff meet those families.",
+     "status": "open",
+     "added_utc": "2026-12-03T19:59Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
     }
    ],
