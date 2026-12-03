@@ -12863,7 +12863,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSezDr1PCJRFfwQey4m",
-   "utc": "2026-12-03T00:59Z",
+   "utc": "2026-12-03T01:00Z",
    "since_utc": "2026-12-03T00:52Z",
    "productive_min": 7
   },
@@ -23048,6 +23048,78 @@
      "run": "cse_014eaiSezDr1PCJRFfwQey4m",
      "added": 0,
      "result": "Read 3 Dec 2026: Rush Alzheimer's Disease Center Community Education and Outreach page (free community talks, no centre-run family groups) and the undated Rush Caring for Caregivers flyer (caregivers of adults 60+, initial session no cost, phone/virtual). Third-party 'Rush caregiver support group' listings carry the Alzheimer's Association helpline: not used. Watch: undated flyer cannot carry a 'no cost' claim; rush.edu outside allowed hosts (ACQ-396 question). Reopens on a dated rush.edu page or the host decision; then one line beside ACQ-438. Note ops/strategy/F126-rush-family-programs.md."
+    },
+    {
+     "id": "F127",
+     "priority": 3,
+     "lever": "teacher: Gmail sender guidelines",
+     "question": "LEARN. TEACHER (field not yet read: email deliverability). Read Google's own Email sender guidelines (support.google.com/a/answer/81126) and the Gmail help page on why messages go to spam. Set the operator's sent outreach emails (in:sent threads since 16 Nov, read only, counts and patterns only) against them: link count, redirect or tracking URLs, sender name versus address, plain text versus formatting. Is anything in our sending pattern likely to send a first email from a stranger to spam?",
+     "evidence": "INSPECT.md (1 Dec 2026) found google.com/url redirect links and the wrong sender identity in 9 of 13 sent emails; 13 threads since 16 Nov, each still one message, no reply.",
+     "output": "One FOR THE OPERATOR line for the next package naming the change, or 'nothing to apply' with the reason.",
+     "why": "LEARN.md: reach every second cycle; a zero is a reason to inspect.",
+     "status": "open",
+     "added_utc": "2026-12-03T01:00Z",
+     "added_by": "cse_014eaiSezDr1PCJRFfwQey4m"
+    },
+    {
+     "id": "F128",
+     "priority": 3,
+     "lever": "company: park district adult program gu…",
+     "question": "LEARN. COMPANY (field not yet read: park districts' printed program guides for older adults). Read the Wilmette Park District's own pages for adults 55+ or seniors (wilmettepark.org: program guide, community resources). Does the guide carry outside community resources or a resource page, by what criteria, and is there a published, free route for a nonprofit or community listing? A paid ad is money: one line for Joseph at most.",
+     "evidence": "Park districts appear in the loop only as resource-fair hosts (Skokie, Glenview); no note has read a park district's own older-adult pages; Wilmette is in the Facebook calendar (fb-wil-1208).",
+     "output": "A verdict (act with one prepared text for the operator, watch or drop).",
+     "why": "LEARN.md: alternate COMPANY; reach.",
+     "status": "open",
+     "added_utc": "2026-12-03T01:00Z",
+     "added_by": "cse_014eaiSezDr1PCJRFfwQey4m"
+    },
+    {
+     "id": "F129",
+     "priority": 3,
+     "lever": "teacher: Mailchimp content style guide",
+     "question": "LEARN. TEACHER (field not yet read: published content style guides). Read Mailchimp's Content Style Guide sections on writing for accessibility and voice and tone (styleguide.mailchimp.com). Apply its rules to the next three waiting post texts in ops/growth.json (P-HP-1204, P-EDG-1205-B, P-WNK-1206): what one rule would make each clearer to a tired adult child on a phone?",
+     "evidence": "No note has read a company style guide; growth.json holds the 4-6 Dec post texts; F22 and L19 set plain-language and one-ask rules but not reading-on-a-phone rules from a style guide.",
+     "output": "Note; edits to the waiting texts in growth.json (claims unchanged), or 'nothing to apply'.",
+     "why": "LEARN.md step 5 (TEACHER); posts are the producing channel.",
+     "status": "open",
+     "added_utc": "2026-12-03T01:00Z",
+     "added_by": "cse_014eaiSezDr1PCJRFfwQey4m"
+    },
+    {
+     "id": "F130",
+     "priority": 3,
+     "lever": "company: home-care agencies' get-starte…",
+     "question": "LEARN. COMPANY (field not yet read: home-care agencies' first step). Read the get-started or free-consultation pages of two home-care agencies that serve Evanston, as an adult child meets them from a search: what they show first, what they ask for, what they say happens next and how fast. What does that teach our assessment result and tour-question pages about the step after reading?",
+     "evidence": "S10 and S16 studied the step from reading to asking; F74 read CMS on choosing home health (federal, not an agency's page); the assessment's home-care result has no named next step beyond the guides.",
+     "output": "Note; one fix PR (BUILD WHAT YOU FIND) or 'nothing to apply' with the rule that stops it.",
+     "why": "LEARN.md: companies that win this customer.",
+     "status": "open",
+     "added_utc": "2026-12-03T01:00Z",
+     "added_by": "cse_014eaiSezDr1PCJRFfwQey4m"
+    },
+    {
+     "id": "F131",
+     "priority": 3,
+     "lever": "teacher: Think with Google micro-moments",
+     "question": "LEARN. TEACHER (field not yet read: search-moment research). Read Think with Google's own articles on micro-moments (I-want-to-know, I-want-to-go, I-want-to-do). Which Search Console queries in cloud.json (read of 2 Dec 2026) are I-want-to-go moments for senior living near Evanston, and does the page Google shows for each offer the visit step on its first screen?",
+     "evidence": "Search Console read 2 Dec 2026 (2461 impressions, 8 clicks); no note has classified our queries by moment; the tour step sits below the fold on most guides (S07).",
+     "output": "Note; one live-page change by review PR (outside the 28-day rule), or 'nothing to apply'.",
+     "why": "LEARN.md step 5 (TEACHER); search reach.",
+     "status": "open",
+     "added_utc": "2026-12-03T01:00Z",
+     "added_by": "cse_014eaiSezDr1PCJRFfwQey4m"
+    },
+    {
+     "id": "F132",
+     "priority": 3,
+     "lever": "company: lifelong-learning institutes",
+     "question": "LEARN. COMPANY (field not yet read: university lifelong-learning programmes for older adults). Read Northwestern's Osher Lifelong Learning Institute (OLLI) public pages (sps.northwestern.edu/olli): who its members are, where it meets, whether it publishes a members' resource page, newsletter or a route for outside speakers or resource notices. Could it carry a free educational talk or a resource listing to Evanston families?",
+     "evidence": "No note has read a lifelong-learning programme; its members are older North Shore adults and their peers, the independent-living audience; F53 read hospital community education, not member programmes.",
+     "output": "A verdict (act with one prepared text for the operator, watch or drop).",
+     "why": "LEARN.md: reach every second cycle.",
+     "status": "open",
+     "added_utc": "2026-12-03T01:00Z",
+     "added_by": "cse_014eaiSezDr1PCJRFfwQey4m"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
