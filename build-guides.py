@@ -10135,7 +10135,9 @@ GUIDES = [
                 "says 1-800-MEDICARE (1-800-633-4227) gives Medicare information 24 "
                 "hours a day, including weekends, and to have your parent&rsquo;s "
                 "Medicare card ready when you call. TTY users can call "
-                "1-877-486-2048.</p>",
+                "1-877-486-2048. Medicare.gov&rsquo;s Talk to someone page says you "
+                "can talk or live chat with a real person &ldquo;24 hours a day, 7 "
+                "days a week (except some federal holidays.)&rdquo;</p>",
             ]),
             ("For ongoing help: the authorization form", [
                 "<p>The form says: &ldquo;By law, you must give 1-800-MEDICARE "
@@ -10162,6 +10164,10 @@ GUIDES = [
                 "<p>Your parent can cancel the permission at any time by writing to "
                 "the same address, the form says; information already released under "
                 "it is not taken back.</p>",
+                "<p>After a parent has died, the same form can be used to get their "
+                "information if you have the legal right to it, for example as "
+                "executor; the form says to include a copy of the legal "
+                "documentation that gives you that authority.</p>",
             ]),
             ("What the permission does not do", [
                 "<p>The form gives permission to 1-800-MEDICARE to share your "
@@ -10172,6 +10178,10 @@ GUIDES = [
                 "settings. Talking to your parent&rsquo;s doctor is separate again: "
                 "the fact sheet says the doctor must get your parent&rsquo;s permission "
                 "to talk to you about their care.</p>",
+                "<p>Both Medicare sources used here speak only of 1-800-MEDICARE. "
+                "They do not say whether a Medicare Advantage plan or a drug plan "
+                "accepts this permission, so if your parent is in one, call the "
+                "number on the plan card and ask what it needs.</p>",
                 "<p>If someone signs the form for your parent as a personal "
                 "representative, the form asks for a copy of the paperwork that shows "
                 "they can act for the person, &ldquo;like a Power of Attorney&rdquo;. "
