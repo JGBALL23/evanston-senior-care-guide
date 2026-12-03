@@ -990,6 +990,25 @@
    "status": "ready",
    "priority": 2,
    "found_utc": "2026-12-03T19:24Z"
+  },
+  {
+   "id": "ACQ-516",
+   "task": "Live-page improvement (review PR against main, in the same PR as ACQ-510/511 or the next PR on that page, never stacked): on evanston-who-to-call, section 'Your parent needs help to keep living at home', add one line for a parent with a disability who wants to stay home: Progress Center for Independent Living, the Center for Independent Living for suburban Cook County, free, run by people with disabilities; information and referral, personal-assistant referrals, help applying for benefits, housing help, Medicare counseling (SHIP); 708-209-1500. Every fact read on progresscil.org (Services and advocacy, FAQ) the same day and cited; say only what those pages say.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-F438-who-to-call-progress-center",
+   "evidence": "Frontier F438, 3 Dec 2026: progresscil.org (curl): 'Progress Center is the Center for Independent Living that serves Suburban Cook County', 'one of 22 centers serving Illinois'; FAQ: 'open to people with any type of disability, and people with disabilities of all ages', 'All Progress Center services are free of charge', contact 708-209-1500; Services: Information and Referral, Personal Assistance referral, SHIP, Housing, Community Reintegration ('helps people leave institutions to live in the community of their choice'). None of the 71 live pages (sitemap fetched 3 Dec 2026) names Progress Center or any Center for Independent Living.",
+   "expected_tour_acquisition_value": "one more first question answered on the sheet outreach already sends, for families whose parent's new disability raises the stay-home question; a reason to keep and pass the sheet on",
+   "impact": 1,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "the line is in a review PR on evanston-who-to-call with progresscil.org cited and read the same day, the printable updated only if its test requires, build and suites pass; or dropped if the pages change",
+   "score": 3.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-03T19:27Z"
   }
  ],
  "completed": [
@@ -14741,9 +14760,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T19:26Z",
+   "utc": "2026-12-03T19:28Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 78,
+   "productive_min": 80,
    "deliverables": [
     "publish_pr:PR #169",
     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
@@ -20682,6 +20701,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T19:28Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f438",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 1,
+     "result": "3 Dec 2026: read progresscil.org home, Services and advocacy, FAQ (suburban Cook CIL; free; any disability, all ages; I&R, personal-assistant referrals, benefits, housing, SHIP, community reintegration) and iltech.org home only. No resource list or suggestion route; mission (community living) does not fit passing on a…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T19:26Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f437",
@@ -22314,17 +22344,6 @@
      "added": 0,
      "result": "3 Dec 2026: two web searches for Evanston/North Shore planners on paying for a parent's care: only national articles (EP Wealth, Wealthspire, William Blair, Mesirow, Edelman, LPL) and one Evanston fee-only explainer (Savant) with no resource list. No local listing route; a cold request class is excluded by P5. Side fi…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T10:07Z",
-     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
-     "key": "frontier-f286",
-     "avenue": "frontier",
-     "lane": "search",
-     "candidates": 2,
-     "added": 1,
-     "result": "3 Dec 2026: read GOV.UK 'Write clear titles' and 'Write clear summaries'; checked titles and descriptions of 69 pages on main 8bf3790. All descriptions within 160 and end with a full stop; titles over 65 only by the site-name suffix (as GOV.UK's own). Two misses: PCAFC unexpanded in the VA caregiver title; 'medical po…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -30661,9 +30680,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'center for independent living', 'progress center', 'access living' and 'IATP' appear in no question and no note in ops/strategy (contents checked); 'assistive technology' twice in task text only.",
      "output": "An organization added to the referral map with its route, one email text for the operator if a route is published, a task for a content line, or 'not applied' with the reason.",
      "why": "REACH: independent living centers meet older adults and families at the moment a disability forces the stay-home-or-move question, and they run information and referral lines.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T19:20Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T19:28Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 1,
+     "result": "3 Dec 2026: read progresscil.org home, Services and advocacy, FAQ (suburban Cook CIL; free; any disability, all ages; I&R, personal-assistant referrals, benefits, housing, SHIP, community reintegration) and iltech.org home only. No resource list or suggestion route; mission (community living) does not fit passing on a guide with a senior-living tour request, so no email. None of our 71 live pages names a CIL. Added ACQ-516: one cited Progress Center line on evanston-who-to-call (same PR series as ACQ-510/511). Note ops/strategy/F438-centers-for-independent-living.md."
     },
     {
      "id": "F439",
@@ -30723,6 +30747,18 @@
      "why": "REACH and the tour: a checklist families actually carry to tours, and pass on, is the guide's most direct link to a visit.",
      "status": "open",
      "added_utc": "2026-12-03T19:26Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F444",
+     "priority": 3,
+     "lever": "company: ILHousingSearch.org",
+     "question": "LEARN. COMPANY (ILHousingSearch.org, the state-sponsored Illinois housing locator, read as a family looking for an accessible or senior apartment for a parent near Evanston): what does it show for Evanston senior and accessible units, does it carry a 'resources' or 'helpful links' page for seekers, who maintains it, and is there a published route for suggesting a free local resource? Public pages only; no account or listing is created.",
+     "evidence": "Keyword search 3 Dec 2026: 'ilhousingsearch', 'socialserve' and 'HUD resource locator' appear in no question and no note in ops/strategy (contents checked); 'housing search' once in task text.",
+     "output": "An organization added to the referral map with its route, one email text for the operator if a route is published, a task for a content line, or 'not applied' with the reason.",
+     "why": "REACH: families searching for a parent's next home use the state's housing locator before they look at care; its resources page is where they look next.",
+     "status": "open",
+     "added_utc": "2026-12-03T19:28Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
     }
    ],
