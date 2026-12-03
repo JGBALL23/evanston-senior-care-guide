@@ -14464,9 +14464,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdVmJKE6g4NmuriKa6",
-   "utc": "2026-12-03T18:04Z",
+   "utc": "2026-12-03T18:06Z",
    "since_utc": "2026-12-03T17:42Z",
-   "productive_min": 25
+   "productive_min": 26
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -20361,6 +20361,28 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T18:06Z",
+     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "key": "frontier-f382",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "F382 drop, 3 Dec 2026. Read: main _dist how-long-to-move-into-assisted-living-illinois (Short answer: Illinois sets no number of days; assessment no more than 120 days before admission per the IDPH rule; Supportive Living handled separately). The outside-view timeline a family needs is already one live page; Kahneman'…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-03T18:05Z",
+     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "key": "frontier-f381",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "F381 drop, 3 Dec 2026. Read: Make read 2 Dec ('eps reporting' 3 impressions pos 64.3; 'senior living reporting' 4, pos 15.5); web results for 'eps reporting' senior Illinois (no Illinois program by that name: equal-pay filings, pension reports); main _dist: no page uses 'EPS'. Likely another state's Elder Protective S…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T18:04Z",
      "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
      "key": "frontier-f377",
@@ -21975,28 +21997,6 @@
      "added": 1,
      "result": "Read 3 Dec 2026: IDPH Long-term Care Annual Report 2025, 'Division of Long-Term Care: Assisted Living' (p. 30): 516 licensed establishments; 2024: 670 complaints, 1,650 allegations (464 substantiated, 1,114 unsubstantiated, 72 pending); 21,418 reported incidents, 1,063 qualifying as complaints; fines collected 16,450.…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T06:34Z",
-     "run": "cse_014eaiSduWK9vACKtGJNxG5o",
-     "key": "frontier-f236",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 1,
-     "result": "Read 3 Dec 2026 on cityofevanston.org: Fire 'Community Programs and Opportunities' (CPR classes, Fire Explorers, Citizen Fire Academy, CERT, File of L.I.F.E., Premise Alert), 'File of L.I.F.E' (free pouches at Levy Senior Center or any of five fire stations, printable form, 847-448-4311), 'Home Safety Tips' and 'Smoke…",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T06:32Z",
-     "run": "cse_014eaiSduWK9vACKtGJNxG5o",
-     "key": "frontier-f235",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: cityofevanston.org Age-Friendly Business Initiative page and its Wufoo Age-Friendly Business Checklist (Tier I questions: seating to rest, background noise, courteous handling of concerns, staff speaking to the customer, senior discounts) and its feedback survey link ('Age-Friendly Business Feedback S…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -29338,6 +29338,88 @@
      "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
      "added": 0,
      "result": "F379 drop, 3 Dec 2026. Read: gogograndparent.com home (site map), /location/chicago (service description for Chicago neighbourhoods, phone booking), /for-business/senior-living (sells a partner portal to communities; 'Schedule a Demo' form), /member-perks and /resources (navigation only), /partners 404. No page lists local guides or senior services; routes are sales forms. Not a referral route for a free guide."
+    },
+    {
+     "id": "F380",
+     "priority": 3,
+     "lever": "search: Bing and DuckDuckGo index cover…",
+     "question": "SEARCH. COMPANY (Microsoft Bing's own Webmaster Guidelines page, and DuckDuckGo's help page on where its results come from). Is the site indexed in Bing (site: query on bing.com for the guides) and does Bing show our pages for the three queries where Google shows us best (benefit access, preadmission screening, estate recovery)? If Bing lacks pages, is there a step that needs no account (the sitemap already in robots.txt, IndexNow), and is it ours to take or the supervisor's?",
+     "evidence": "Keyword search 3 Dec 2026: 'duckduckgo' appears in no question; 'bing' in two only in passing. Older searchers use default browsers whose engine is often Bing.",
+     "output": "A verdict with the counts seen; a line for the supervisor if a step needs an account; nothing that announces to a search engine without the owner's rule allowing it.",
+     "why": "A second engine is reach for pages we already have, at no cost.",
+     "status": "open",
+     "added_utc": "2026-12-03T18:05Z",
+     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6"
+    },
+    {
+     "id": "F381",
+     "priority": 3,
+     "lever": "search: the 'eps reporting' and 'senior…",
+     "question": "NEEDS. What are searchers looking for with 'eps reporting' and 'senior living reporting' (Make read 2 Dec: impressions with no click at positions 64 and 15) and which of our pages Google shows for them? Read the results page for each query and the page of ours Google matched. Is there a family need behind them we do not answer, or are they someone else's jargon?",
+     "evidence": "Make Search Console read 2 Dec 2026: 'eps reporting' 3 impressions position 64.3; 'senior living reporting' 4 impressions position 15.5; keyword search 3 Dec: neither appears in any question.",
+     "output": "A verdict; a DEMAND.md topic only if the evidence fits DEMAND.md's rule.",
+     "why": "A query we rank for by accident shows either a gap or a page that confuses Google.",
+     "status": "explored",
+     "added_utc": "2026-12-03T18:05Z",
+     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T18:05Z",
+     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "added": 0,
+     "result": "F381 drop, 3 Dec 2026. Read: Make read 2 Dec ('eps reporting' 3 impressions pos 64.3; 'senior living reporting' 4, pos 15.5); web results for 'eps reporting' senior Illinois (no Illinois program by that name: equal-pay filings, pension reports); main _dist: no page uses 'EPS'. Likely another state's Elder Protective Services term; the family need (how to report) is answered by illinois-elder-abuse-reporting (69 impressions) and illinois-care-facility-complaint (27). Too small and no unmet need; not DEMAND evidence."
+    },
+    {
+     "id": "F382",
+     "priority": 3,
+     "lever": "teacher: Kahneman and Tversky, the plan…",
+     "question": "LEARN. TEACHER (well-known researchers: Kahneman and Tversky on the planning fallacy, and the 'outside view', from Kahneman's own Nobel lecture or a primary paper). Families underestimate how long a move to assisted living takes (waitlists, assessments, Medicaid applications). Does any guide give a realistic, sourced timeline (official processing times we already cite, such as Benefit Access 'up to 8 weeks') in one place, and would a timeline line on the levels-of-care guide help a family start sooner without inventing urgency?",
+     "evidence": "Keyword search 3 Dec 2026: 'planning fallacy' and 'outside view' appear in no question; F331 looked at senior housing waitlists.",
+     "output": "A candidate live-page addition with each duration sourced, queued under the live-page limit, or 'not applied' with the reason.",
+     "why": "A family that knows the real lead times starts in time, and tours early.",
+     "status": "explored",
+     "added_utc": "2026-12-03T18:05Z",
+     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T18:06Z",
+     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "added": 0,
+     "result": "F382 drop, 3 Dec 2026. Read: main _dist how-long-to-move-into-assisted-living-illinois (Short answer: Illinois sets no number of days; assessment no more than 120 days before admission per the IDPH rule; Supportive Living handled separately). The outside-view timeline a family needs is already one live page; Kahneman's primary text was not needed since nothing remains to apply. No change."
+    },
+    {
+     "id": "F383",
+     "priority": 3,
+     "lever": "company: hospital patient-portal and af…",
+     "question": "LEARN. COMPANY (big health system: Endeavor Health's public patient education or 'caregiver resources' pages). Do they link outside resources for families after discharge, and is there a published route to suggest a free Illinois resource?",
+     "evidence": "Keyword search 3 Dec 2026: R3 dropped hospital social work routes on 22 Nov (no public resource list); F345 found only phone routes for case management; Endeavor's caregiver education pages themselves were not read.",
+     "output": "A verdict (act with one prepared handoff, watch or drop); reopening R3 only with the new evidence named.",
+     "why": "The hospital is where most families first meet the decision; any public resource page there is the highest-intent placement we could get.",
+     "status": "open",
+     "added_utc": "2026-12-03T18:05Z",
+     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6"
+    },
+    {
+     "id": "F384",
+     "priority": 3,
+     "lever": "company: Evanston Public Library's 'ask…",
+     "question": "LEARN. COMPANY (Evanston Public Library's own reference service pages and its senior or caregiver resource guides). When a resident asks the library about senior care options, what does the library point to, and is our free guide eligible under the library's stated criteria for its resource lists?",
+     "evidence": "growth.json orgs lists Evanston Public Library (status open); L10 read library resource guides generally on 1 Dec; the EPL directory link was a 404 on 22 Nov (D10). The criteria page itself has not been read.",
+     "output": "A verdict with the criteria quoted; one prepared handoff only if the criteria allow independent guides.",
+     "why": "Librarians answer exactly the 'where do I start' question, and their lists are trusted.",
+     "status": "open",
+     "added_utc": "2026-12-03T18:05Z",
+     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6"
+    },
+    {
+     "id": "F385",
+     "priority": 3,
+     "lever": "teacher: Robert Cialdini, unity",
+     "question": "LEARN. TEACHER (Cialdini's seventh principle, unity, from his own site influenceatwork.com or a published interview). Is there an honest 'we' that Joseph shares with Evanston families (a fact already public on the site, never invented), and should it appear in the disclosure-free part of post texts? If the only shared identity needs a fact only Joseph can give, say so in one line.",
+     "evidence": "Keyword search 3 Dec 2026: 'unity' as Cialdini's principle appears in no question; S08 read his six principles before unity was added; F335 covers Pre-Suasion only.",
+     "output": "One wording change to a post pattern, or one line for Joseph, or 'not applied'.",
+     "why": "People act with those they see as one of their own; an honest shared identity is the strongest trust signal a stranger's post can carry.",
+     "status": "open",
+     "added_utc": "2026-12-03T18:05Z",
+     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
