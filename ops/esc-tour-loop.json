@@ -14893,9 +14893,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T20:01Z",
+   "utc": "2026-12-03T20:02Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 117,
+   "productive_min": 118,
    "deliverables": [
     "publish_pr:PR #169",
     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
@@ -20836,6 +20836,17 @@
     {
      "utc": "2026-12-03T20:01Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f476",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: read Norman's 'Signifiers, not affordances' (jnd.org): signifiers are perceivable cues, incl. social signifiers (traces of others' behaviour). Read live app.js renderResult(): result level, 'Why this result?', headed sections (what the care provides, before you look anywhere, costs), then the Westminster P…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-03T20:01Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f475",
      "avenue": "frontier",
      "lane": null,
@@ -22466,17 +22477,6 @@
      "candidates": 0,
      "added": 0,
      "result": "3 Dec 2026: Google's FAQPage documentation log: FAQ rich results stopped appearing 7 May 2026 and the docs were removed 15 Jun 2026. No built page on main carries FAQPage markup. Clean. Note ops/strategy/F324-faq-markup.md.",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T10:38Z",
-     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
-     "key": "frontier-f323",
-     "avenue": "frontier",
-     "lane": "search",
-     "candidates": 0,
-     "added": 0,
-     "result": "3 Dec 2026: read OpenAI's crawler docs (OAI-SearchBot must be allowed for ChatGPT search). Live robots.txt allows all but /t/; no noindex or X-Robots-Tag; OAI-SearchBot, ChatGPT-User, GPTBot, PerplexityBot, Google-Extended and ClaudeBot user agents all get 200 with the full page. Clean. Note ops/strategy/F323-ai-searc…",
      "verdict": "drop"
     }
    ],
@@ -31460,9 +31460,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'don norman', 'signifier' and 'affordance' appear in no question and no note in ops/strategy (contents checked).",
      "output": "A task for one fix outside the form, or 'not applied' with the reason.",
      "why": "The result screen is the last step before a tour request; a family that cannot see its next step stops there.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T19:56Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T20:01Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 0,
+     "result": "3 Dec 2026: read Norman's 'Signifiers, not affordances' (jnd.org): signifiers are perceivable cues, incl. social signifiers (traces of others' behaviour). Read live app.js renderResult(): result level, 'Why this result?', headed sections (what the care provides, before you look anywhere, costs), then the Westminster Place section and tour buttons; deliberate signifiers present. Social signifiers would need usage numbers we do not have (1 assessment start in 28 days); the later area borders the tour form. Nothing applied. Note ops/strategy/F476-norman-signifiers.md."
     },
     {
      "id": "F477",
@@ -31522,6 +31527,18 @@
      "why": "Families already book visits for parents with a health system; matching what they expect next lowers the step from result to request.",
      "status": "open",
      "added_utc": "2026-12-03T20:01Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F482",
+     "priority": 3,
+     "lever": "teacher: Ethan Zuckerman, bridge figures",
+     "question": "LEARN. TEACHER (Ethan Zuckerman's essay on spreadablemedia.org (essays/zuckerman) and his own writing on 'bridge figures' and xenophilia, in his words). He describes people who carry information between communities that do not otherwise talk (for example bilingual or cross-cultural connectors). Which communities near Evanston that our posts and emails do not reach could a bridge figure connect us to (beyond Evanston Latinos, F224/F410, and the Skokie language communities, F269), and does any organization serving them publish a route? One honest step within the limits, or 'not applied'.",
+     "evidence": "Keyword search 3 Dec 2026: 'zuckerman' and 'bridge figure' appear in no question and no note in ops/strategy (contents checked); F269 (Skokie language communities) and F224/F410 (Evanston Latinos) were read, not the bridge-figure idea itself.",
+     "output": "An organization added to the referral map with its route, a task, or 'not applied' with the reason.",
+     "why": "REACH: families outside the English-language Facebook groups never see our posts; a bridge person or group is the only honest way in.",
+     "status": "open",
+     "added_utc": "2026-12-03T20:02Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
     }
    ],
