@@ -13658,12 +13658,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSehRZVPBhsE8EPdaa6",
-   "utc": "2026-12-03T06:59Z",
+   "utc": "2026-12-03T07:01Z",
    "since_utc": "2026-12-03T06:46Z",
    "productive_min": 0,
    "current": {
-    "what": "ACQ-470",
-    "since_utc": "2026-12-03T06:58Z"
+    "what": "plan:conversion",
+    "since_utc": "2026-12-03T06:59Z"
    },
    "deliverables": [
     "guide:PR #163, commit db1612a"
@@ -18814,9 +18814,9 @@
      155
     ],
     "owner_open": 1,
-    "cooldown_until_utc": "2026-12-03T06:38Z",
-    "last_planned_utc": "2026-11-30T06:38Z",
-    "last_plan_result": "Read 30 Nov 2026: outcomes --days 28 (34 genuine visitors, 22 from Facebook; 2 checklist opens, 1 assessment start, 1 tour-form view, 0 inquiries) and the conversion queue (ACQ-262/263 measure the 28 Nov checklist tour line and arrival-tag fix from 12 Dec; ACQ-007 from 5 Dec; PJ05 measures landing …"
+    "cooldown_until_utc": "2026-12-06T06:59Z",
+    "last_planned_utc": "2026-12-03T06:59Z",
+    "last_plan_result": "Read 3 Dec 2026: outcomes --days 28 (44 genuine visitors: 29 Facebook, 3 search, 12 other; 2 checklist opens, 1 assessment start, 1 tour-form view, 0 inquiries; 3 days unreadable) and the conversion queue: ACQ-007 (5 Dec), ACQ-262/263 (measure 28 Nov changes from 12 Dec), ACQ-394 (Jan reminder), AC…"
    },
    {
     "id": "distribution",
@@ -19014,6 +19014,7 @@
    }
   ],
   "log": [
+   "2026-12-03T06:59Z conversion +0: Read 3 Dec 2026: outcomes --days 28 (44 genuine visitors: 29 Facebook, 3 search, 12 other; 2 checklist opens, 1 assessment start, 1 tour-form view, 0 inquiries…",
    "2026-12-03T06:44Z build +0: 3 Dec 2026: Search Console read of 2 Dec (period 2-29 Nov, 40 queries) against 65 slugs on main and 75 on drafts and DEMAND.md: every query with impressions ma…",
    "2026-12-03T06:44Z distribution +0: 3 Dec 2026: growth.json holds 19 post texts ready and 6 banked for the operator (posts are capped by group rules; operator last ran 03:50Z); channel_yield: D1 …",
    "2026-12-02T19:57Z publish +0: Read 2 Dec 2026: package #143 and batch #148 merged 09:49Z and live 12:31Z (ops/live.json); no drafts page off main, so no page qualifies for a batch; #151 wai…",
@@ -19052,8 +19053,7 @@
    "2026-11-29T06:57Z distribution +0: Distribution lane, 29 Nov 2026: read opportunity_map D1-D15 and channel_yield, ops/state.json (operator last run 29 Nov; actions list, posting_cap, next_action…",
    "2026-11-29T06:13Z partnerships +0: 29 Nov 2026: read the opportunity map for referral_partnerships items with an ACT verdict and channel_yield. The only unhandled ACT (R12, Edgewater Village Chi…",
    "2026-11-29T05:26Z search +0: Second look, 29 Nov 2026, same Make Search Console read of 25 Nov, at the pages the first pass left: advance directive guide (26 impressions; 'illinois advance…",
-   "2026-11-29T05:19Z search +1: Search lane, 29 Nov 2026: crawl of the 49 live sitemap URLs (all 200, one h1 each, canonicals right, structured data on every guide) and the Make Search Consol…",
-   "2026-11-28T22:20Z publish +0: Second look this session after ACQ-232: every ops/reviews packet whose page is not on main is now in batch #101 (only medicare-guide-model-dementia-care qualif…"
+   "2026-11-29T05:19Z search +1: Search lane, 29 Nov 2026: crawl of the 49 live sitemap URLs (all 200, one h1 each, canonicals right, structured data on every guide) and the Make Search Consol…"
   ],
   "budget_hours_per_day": 20,
   "budget_hours_per_week": 0,
@@ -25976,6 +25976,90 @@
      "run": "cse_014eaiSduWK9vACKtGJNxG5o",
      "added": 0,
      "result": "Read 3 Dec 2026: City of Evanston Levy Senior Center 'Fitness & Wellness' (classes include Stability & Balance, Tai Chi and Qi Gong; current schedule in the Parks and Recreation Guide; fitness room free for members, residents $26 a month otherwise; Medicare Advantage or Medigap plans may pay for certain fitness classes for 65+ through SilverSneakers, Renew Active or Silver Fit, and several Levy classes qualify). Web search found older Levy class lists (2022-2024 Tai Chi for Arthritis & Fall Prevention) only on content.govdelivery.com, not an allowed host and not current: not used. No Matter o…"
+    },
+    {
+     "id": "F241",
+     "priority": 2,
+     "lever": "inspect: outside links after #154",
+     "question": "INSPECT (I01, links that leave the site; weekly and after every package). Package #154 merged 3 Dec 03:08Z (main b7e3a41: couples guide with 7 ftp.ilga.gov citations, memory care local support, Benefit Access apply link) after the last I01 look (main 2b35400). Open every outside href on main b7e3a41's live pages that changed in #154 and confirm each loads the page it names.",
+     "evidence": "inspect-log.md: last I01 3 Dec on main 2b35400 (after #143); git log shows #154 merged after it.",
+     "output": "One inspect-log line; a fix review PR for any dead or wrong link (BUILD WHAT YOU FIND).",
+     "why": "A dead statute or agency link on a new guide loses the trust the guide is built to earn.",
+     "status": "open",
+     "added_utc": "2026-12-03T07:00Z",
+     "added_by": "cse_014eaiSehRZVPBhsE8EPdaa6"
+    },
+    {
+     "id": "F242",
+     "priority": 3,
+     "lever": "teacher: Secretary of State older-drive…",
+     "question": "LEARN. TEACHER (field not yet read: the Illinois Secretary of State's own public pages for older drivers and for the Request for Driver Review created by Public Act 104-0169). Read what the office tells a family: the form, where it goes, what the driver is told, how long it takes. Does the new driving guide (#163) need a source it cannot cite today?",
+     "evidence": "ACQ-469 (3 Dec 2026) built the driving guide from ilga.gov texts only; its 'could not verify' paragraph says the form and filing steps are on the Secretary of State's site, which is not an allowed citation host.",
+     "output": "Note; if the office's page holds family-critical facts the law does not, one lettered decision 'May guides cite ilsos.gov?' with the evidence, or 'nothing to apply'.",
+     "why": "A family that wants to act needs the form and the address, not only the statute.",
+     "status": "open",
+     "added_utc": "2026-12-03T07:00Z",
+     "added_by": "cse_014eaiSehRZVPBhsE8EPdaa6"
+    },
+    {
+     "id": "F243",
+     "priority": 3,
+     "lever": "company: driver rehabilitation programs…",
+     "question": "LEARN. COMPANY (field not yet read: clinical driver rehabilitation and driving evaluation programs that serve Evanston families, such as hospital occupational therapy programs on the North Shore and in Chicago). Walk their public pages as a family would: who refers, what the evaluation costs, what they say happens after. Are they a referrer who meets families at the driving moment, and is there a prepared handoff the operator could use?",
+     "evidence": "92 Ill. Adm. Code 1030.16(l)(3) lets the Medical Advisory Board require 'a driving assessment conducted by a driver rehabilitation specialist' (read 3 Dec 2026); referrer lists in growth.json name no driving program.",
+     "output": "Verdict per program (act, watch, drop); for an act, one referrer entry and an email text in ops/proposals (never a Gmail-connector draft).",
+     "why": "Reach: these clinicians speak with families exactly when a parent may stop driving and home may stop working.",
+     "status": "open",
+     "added_utc": "2026-12-03T07:00Z",
+     "added_by": "cse_014eaiSehRZVPBhsE8EPdaa6"
+    },
+    {
+     "id": "F244",
+     "priority": 3,
+     "lever": "teacher: family conversations about dri…",
+     "question": "LEARN. TEACHER (field not yet read: published research and guides on how families talk with an older driver about giving up the keys, such as the MIT AgeLab and The Hartford's family conversation guides). Read the original guide itself and take the one mechanism that makes the conversation go better.",
+     "evidence": "The driving guide (#163) says what the state can do but not how to raise it with a parent; post texts in growth.json have no driving topic.",
+     "output": "A post text for the driving guide in growth.json (held until #163 is live) or a sentence for the guide's next review round, or 'nothing to apply'.",
+     "why": "A family that cannot start the conversation will not read the rules; the first step is the talk.",
+     "status": "open",
+     "added_utc": "2026-12-03T07:00Z",
+     "added_by": "cse_014eaiSehRZVPBhsE8EPdaa6"
+    },
+    {
+     "id": "F245",
+     "priority": 3,
+     "lever": "company: national chain tour booking",
+     "question": "LEARN. COMPANY (field not yet read: a national senior living operator's own 'schedule a visit' path, such as Brookdale's). Walk from its search result to the moment a visit is booked: what it shows first, what it asks for, what it says happens after, by which channel and how fast. Take the mechanism, not the words.",
+     "evidence": "inspect-log and F-notes walked directories (seniorliving.org, Caring, A Place for Mom) and apartment, campus and hospice pages, not a national operator's own booking path; 1 tour-form view in 28 days (outcomes 3 Dec).",
+     "output": "Note; one change to text around the tour path that touches no form field, consent or privacy text, or 'nothing to apply'.",
+     "why": "Operators who live on booked visits have tested what makes a stranger take the step.",
+     "status": "open",
+     "added_utc": "2026-12-03T07:00Z",
+     "added_by": "cse_014eaiSehRZVPBhsE8EPdaa6"
+    },
+    {
+     "id": "F246",
+     "priority": 3,
+     "lever": "teacher: getting around without a car n…",
+     "question": "LEARN. TEACHER (field not yet read here: public transport options for an older Evanston resident who stops driving, as an allowed host lists them, such as the Department on Aging's transportation pages or Benefit Access free transit, and Pace ADA paratransit). Read what an allowed host says and whether the driving guide or the who-to-call guide should name one next step.",
+     "evidence": "The driving guide's last section links to who-to-call but names no transport; illinois-benefit-access-program covers free fixed-route rides only.",
+     "output": "Note; one sourced sentence by review PR (driving guide round 2 or who-to-call), or 'nothing to apply' with the host rule named.",
+     "why": "Losing the car is when isolation starts; a concrete ride option keeps the guide useful and trusted.",
+     "status": "open",
+     "added_utc": "2026-12-03T07:00Z",
+     "added_by": "cse_014eaiSehRZVPBhsE8EPdaa6"
+    },
+    {
+     "id": "F247",
+     "priority": 3,
+     "lever": "teacher: AARP Smart Driver and AARP Ill…",
+     "question": "LEARN. TEACHER (field not yet read: AARP's Smart Driver refresher course page and AARP Illinois's public statements on the 2026 renewal law). Read what they offer an older driver and a worried family, and whether one fact or offer belongs in a post text or the guide.",
+     "evidence": "Web search 3 Dec 2026: AARP Illinois welcomed the end of the age-79 road test; aarp.org is not an allowed citation host.",
+     "output": "A post text line in growth.json for the driving guide, or 'nothing to apply' with the host rule named.",
+     "why": "A course a parent can take by choice is a gentler first step than a report to the state.",
+     "status": "open",
+     "added_utc": "2026-12-03T07:00Z",
+     "added_by": "cse_014eaiSehRZVPBhsE8EPdaa6"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
