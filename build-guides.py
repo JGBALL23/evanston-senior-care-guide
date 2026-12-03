@@ -12317,9 +12317,11 @@ def article_jsonld(g, canon):
             '  "inLanguage": "en-US",\n'
             '  "isAccessibleForFree": true,\n'
             '  "dateModified": "%s",\n'
+            '  "image": [%s],\n'
             '  "author": {\n'
             '    "@type": "Person",\n'
             '    "name": "Joseph Gonzales",\n'
+            '    "url": %s,\n'
             '    "description": "Independent developer of the Evanston Senior Care '
             'Guide. Employed at Westminster Place; the guide is not an official '
             'Westminster Place website and receives no referral fees."\n'
@@ -12329,7 +12331,21 @@ def article_jsonld(g, canon):
             '  "publishingPrinciples": %s\n'
             '}\n</script>') % (
         js(unescape(g["title"])), js(unescape(strip_tags(g["desc"]))), js(canon), reviewed_iso(g),
-        js(SOURCING_URL))
+        js(article_image(g)), js(SOURCING_URL), js(SOURCING_URL))
+
+
+# ARTICLE IMAGE AND AUTHOR URL (ESCG worker, 3 Dec 2026, frontier F158):
+# Google's Article structured data page recommends "image" (images
+# representative of the article) and author.url ("A link to a web page that
+# uniquely identifies the author"). Every guide's JSON-LD had neither. The
+# image is the guide's own share card when one exists (the same file its
+# og:image names), otherwise the site card; the author url is the sourcing
+# page, which names the author and how the guides are made. datePublished is
+# left out: no first-publication date is recorded, and none is invented.
+def article_image(g):
+    if os.path.isfile(os.path.join("share-cards", g["slug"] + ".jpg")):
+        return "%s/share-cards/%s.jpg" % (SITE, g["slug"])
+    return "%s/og-card.png" % SITE
 
 
 def js(s):
