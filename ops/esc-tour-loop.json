@@ -14855,9 +14855,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T19:56Z",
+   "utc": "2026-12-03T19:57Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 112,
+   "productive_min": 113,
    "deliverables": [
     "publish_pr:PR #169",
     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
@@ -20796,6 +20796,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T19:57Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f471",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: read epl.org library-cards FAQ and Books on Wheels page (curl): volunteers deliver books, movies or music to Evanston residents of any age with illness or disability; anyone may sign someone up by web form; staff reply within 5 business days; nothing on inserts, flyers or resource lists. F204's board rule …",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T19:56Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f470",
@@ -22428,17 +22439,6 @@
      "candidates": 1,
      "added": 1,
      "result": "3 Dec 2026: read Medicare.gov 'Oxygen equipment & accessories' (Part B, 20% after deductible, 36-month rental incl. refills, supplier must fit mobility needs). The equipment guide never mentions oxygen. Queued ACQ-500 from 15 Dec (with F311's line if sourced by then). Note ops/strategy/F319-oxygen.md.",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T10:35Z",
-     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
-     "key": "frontier-f318",
-     "avenue": "frontier",
-     "lane": "search",
-     "candidates": 1,
-     "added": 1,
-     "result": "3 Dec 2026: read 77 IAC 295.4010 and 295.4020 on ftp.ilga.gov: the service plan states whether the resident needs medication reminders, supervision or administration (RN in the plan for administration); mandatory services do not include medication. The live quote checklist never mentions medication. Queued ACQ-499 (on…",
      "verdict": "act"
     }
    ],
@@ -31337,9 +31337,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'homebound' appears in task text only for Meals on Wheels and Medicare home health, and 'books by mail' and 'outreach services' nowhere (contents checked); the library was read for its bulletin boards (F204), programs (L08, L10) and directory (F384), not its homebound service.",
      "output": "A dated rule line in ops/strategy/inspect-log.md, an organization added to the referral map with its route, or 'not applied' with the reason.",
      "why": "REACH: a library service that visits homebound older residents reaches exactly the parents whose families are weighing more care.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T19:51Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T19:57Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 0,
+     "result": "3 Dec 2026: read epl.org library-cards FAQ and Books on Wheels page (curl): volunteers deliver books, movies or music to Evanston residents of any age with illness or disability; anyone may sign someone up by web form; staff reply within 5 business days; nothing on inserts, flyers or resource lists. F204's board rule (nonprofits only) stands. No route; marginal as content. Reopen if the library publishes an outreach resource packet for patrons. Note ops/strategy/F471-epl-books-on-wheels.md."
     },
     {
      "id": "F472",
@@ -31399,6 +31404,18 @@
      "why": "The result screen is the last step before a tour request; a family that cannot see its next step stops there.",
      "status": "open",
      "added_utc": "2026-12-03T19:56Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F477",
+     "priority": 3,
+     "lever": "company: Wilmette and Winnetka-Northfie…",
+     "question": "LEARN. COMPANY (the public pages of the Rotary Club of Wilmette and the Winnetka-Northfield Rotary Club, read as a community speaker): who attends their weekly meetings (members' ages and roles), how speakers are chosen, whether they publish a route for proposing a community-interest talk, and whether a free talk on 'what to know before a parent needs more care' fits their stated program rules? Nothing is proposed; this only records whether a route exists for Joseph to decide on later.",
+     "evidence": "Keyword search 3 Dec 2026: Rotary was studied only for Evanston clubs (F167 class and the Evanston Lighthouse Rotary proposal); no question or note reads a Rotary club in Wilmette, Winnetka or Northfield (contents checked). Wilmette and Winnetka are post venues with no organizational route yet.",
+     "output": "A route recorded for Joseph's decision (map line via task) or 'not applied' with the reason.",
+     "why": "REACH: service-club members on the North Shore are often adult children of aging parents and connectors in their towns; a talk is an honest, one-to-many way to be passed on.",
+     "status": "open",
+     "added_utc": "2026-12-03T19:57Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
     }
    ],
