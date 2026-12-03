@@ -208,3 +208,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F555 hospital family resource routes, 3 Dec 2026: drop (no published route)
 - F556 OLLI at Northwestern, 3 Dec 2026: watch (member-only route)
 - F557 Chicago Public Library (Rogers Park, Edgewater), 3 Dec 2026: watch (no published route; Memory Café partner already prepared)
+- F558 peak-end rule (Kahneman), 3 Dec 2026: drop (guides already end with a calm next step)
