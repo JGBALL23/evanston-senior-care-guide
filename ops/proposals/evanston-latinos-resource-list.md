@@ -15,10 +15,11 @@ Your Resources page invites suggestions, so here is one for families caring for 
 
 https://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=em-1203l
 
-If it fits your list, you are welcome to add it. One small note while I was reading your list: the EvanstonCareNetwork.org link now opens a parked-domain page with advertising, so it may be worth removing.
+If it fits, a line ready to paste: "Who to call in Evanston when an older parent needs help: a free one-page sheet of public numbers" with the link above. One small note while I was reading your list: the EvanstonCareNetwork.org link now opens a parked-domain page with advertising, so it may be worth removing.
 
 Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
 
 Joseph Gonzales
 
 - Updated 3 Dec 2026 (F228): EvanstonCareNetwork.org, linked from the organization's list, rendered in a browser on 3 Dec 2026 as a parked GoDaddy domain with search ads; the email now mentions it as a courtesy.
+- Updated 3 Dec 2026 (F410, Paul Graham 'Do Things That Don't Scale', the 'Collison installation'): instead of asking the list's editors to write an entry, the email now gives them one line ready to paste, in the plain name-and-description form their list uses. Nothing else changed; disclosure unchanged.
