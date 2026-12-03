@@ -13976,12 +13976,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbmDfvsNvz8nFdjTGV",
-   "utc": "2026-12-03T09:17Z",
+   "utc": "2026-12-03T09:18Z",
    "since_utc": "2026-12-03T09:07Z",
    "productive_min": 1,
    "deliverables": [
     "pr:#165"
-   ]
+   ],
+   "current": {
+    "what": "plan:search",
+    "since_utc": "2026-12-03T09:18Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
@@ -19163,9 +19167,9 @@
      165
     ],
     "owner_open": 3,
-    "cooldown_until_utc": "2026-12-03T09:45Z",
-    "last_planned_utc": "2026-12-01T09:45Z",
-    "last_plan_result": "Search lane planned 1 Dec 2026. Read: a crawl of all 58 URLs in the live sitemap today (every page 200, self-canonical, one JSON-LD block, titles 69-99 and descriptions 133-167 characters; privacy.html has no description, by design not a search page); Make's Search Console read of 25 Nov in this st…"
+    "cooldown_until_utc": "2026-12-05T09:18Z",
+    "last_planned_utc": "2026-12-03T09:18Z",
+    "last_plan_result": "3 Dec: read the 2 Dec Search Console rows (queries, pages), main and package #159 _dist titles, descriptions and inbound links to the local pages. Passed earlier this session: Medicare guide -> /assisted-living-evanston/ (ACQ-483, PR #165). Failed: a nursing-homes-evanston link from the Medicare gu…"
    },
    {
     "id": "technical",
@@ -19397,6 +19401,7 @@
    }
   ],
   "log": [
+   "2026-12-03T09:18Z search +0: 3 Dec: read the 2 Dec Search Console rows (queries, pages), main and package #159 _dist titles, descriptions and inbound links to the local pages. Passed earli…",
    "2026-12-03T08:51Z demand +0: Demand plan 3 Dec 2026: read cloud.json Search Console queries (Make read 2 Dec, period 2-29 Nov, 40 queries): Medicare+assisted living cluster (covered by mai…",
    "2026-12-03T07:33Z publish +0: 3 Dec 2026: drafts@e13ac4e has no guide slug that main b7e3a41 lacks; every reviewed page is live or inside package #159 (cut 07:10Z). No page qualifies for a …",
    "2026-12-03T06:59Z conversion +0: Read 3 Dec 2026: outcomes --days 28 (44 genuine visitors: 29 Facebook, 3 search, 12 other; 2 checklist opens, 1 assessment start, 1 tour-form view, 0 inquiries…",
@@ -19435,8 +19440,7 @@
    "2026-11-29T09:58Z publish +0: Read 29 Nov 2026: slugs in build-guides.py on drafts (47) and on main (47) after package #102 merged: no page on drafts is missing from main, so no packet wait…",
    "2026-11-29T09:58Z search +0: Read 29 Nov 2026: Make's Search Console read of 25 Nov (period to 22 Nov, already in scoreboard), main's build-guides.py and _dist titles, descriptions and h1 …",
    "2026-11-29T07:08Z build +0: Build lane, 29 Nov 2026. Evidence read in this session: Make's Search Console read of 25 Nov (period 26 Oct-22 Nov, already recorded; no newer read) - every qu…",
-   "2026-11-29T06:57Z distribution +0: Distribution lane, 29 Nov 2026: read opportunity_map D1-D15 and channel_yield, ops/state.json (operator last run 29 Nov; actions list, posting_cap, next_action…",
-   "2026-11-29T06:13Z partnerships +0: 29 Nov 2026: read the opportunity map for referral_partnerships items with an ACT verdict and channel_yield. The only unhandled ACT (R12, Edgewater Village Chi…"
+   "2026-11-29T06:57Z distribution +0: Distribution lane, 29 Nov 2026: read opportunity_map D1-D15 and channel_yield, ops/state.json (operator last run 29 Nov; actions list, posting_cap, next_action…"
   ],
   "budget_hours_per_day": 20,
   "budget_hours_per_week": 0,
