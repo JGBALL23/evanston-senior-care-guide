@@ -213,3 +213,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F560 IDoA Aging Matters, 3 Dec 2026: drop (no submission route)
 - F561 retiree associations, 3 Dec 2026: drop (NEO already dropped; no other route)
 - F562 motivational interviewing, 3 Dec 2026: watch (sources unreadable here)
+- F563 Getting to Yes (PON), 3 Dec 2026: act, sibling share line in P-JAN-S12-CALL
