@@ -15000,7 +15000,7 @@
    "holder": "cse_014eaiSdbX5hV6nhVdpEYTtT",
    "utc": "2026-12-03T20:39Z",
    "since_utc": "2026-12-03T20:14Z",
-   "productive_min": 26,
+   "productive_min": 28,
    "deliverables": [
     "post_text:ops/growth.json ready P-CHECKLIST-RESIDENTS",
     "post_text:ops/growth.json ready N-48W-1"
@@ -21040,6 +21040,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T20:40Z",
+     "run": "cse_014eaiSdbX5hV6nhVdpEYTtT",
+     "key": "frontier-f516",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026 (Playwright; the site is script-rendered): findtreatment.gov home and What To Expect: 'Calling a Facility' (before the call: 'facility staff will ask questions about yourself. You can ask questions too'; questions you may be asked, 'If you're calling for yourself or someone else'; questions to ask: app…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T20:39Z",
      "run": "cse_014eaiSdbX5hV6nhVdpEYTtT",
      "key": "quality-drafts-gate-vs-main",
@@ -22674,17 +22685,6 @@
      "added": 0,
      "result": "F372 watch, 3 Dec 2026. Tried: yelp.com search for Evanston assisted living (HTTP 403 to this environment; not retried, no other route sought); web search for Yelp 'Ask the Community' questions on Evanston senior-care listings (no Yelp pages indexed; results were directories only). No public family question read, so n…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T18:00Z",
-     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
-     "key": "frontier-f371",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "F371 act, 3 Dec 2026. Read: Econlib, Caplan 'How to Win Friends... Book Club, Part 2' (8 Apr 2020; principles named); dalecarnegie.com principles page 403; book under copyright. Scored the 7 ready email texts' first sentences: 6 open with the recipient; em-1207m (MOW NEI re-route) opened with our bounced email: reorde…",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -32347,9 +32347,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'findtreatment' appears in no question and no note; SAMHSA is named twice in passing (contents checked).",
      "output": "A task for one change, or 'not applied' with the reason.",
      "why": "CONVERSION: a government locator built for families deciding for someone else is the closest public model of our reader's task.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T20:39Z",
-     "added_by": "cse_014eaiSdbX5hV6nhVdpEYTtT"
+     "added_by": "cse_014eaiSdbX5hV6nhVdpEYTtT",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T20:40Z",
+     "run": "cse_014eaiSdbX5hV6nhVdpEYTtT",
+     "added": 0,
+     "result": "Read 3 Dec 2026 (Playwright; the site is script-rendered): findtreatment.gov home and What To Expect: 'Calling a Facility' (before the call: 'facility staff will ask questions about yourself. You can ask questions too'; questions you may be asked, 'If you're calling for yourself or someone else'; questions to ask: appointment, cost and insurance, what to bring, transport, family contact; 'If a facility can't see you within 48 hours, try another one') and 'What Happens Next?' (assessment first). Mechanism: prepare the family for the first call by saying what they will be asked and what to ask.…"
     },
     {
      "id": "F517",
