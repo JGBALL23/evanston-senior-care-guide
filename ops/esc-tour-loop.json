@@ -14392,7 +14392,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScRfyH4YksxzjLfbN7",
-   "utc": "2026-12-03T10:36Z",
+   "utc": "2026-12-03T10:38Z",
    "since_utc": "2026-12-03T09:45Z",
    "productive_min": 46,
    "deliverables": [
@@ -28183,6 +28183,42 @@
      "run": "cse_014eaiScRfyH4YksxzjLfbN7",
      "added": 0,
      "result": "3 Dec 2026: no AARP chapter meets near Evanston; AARP runs its own one-off events (EPL scams session Apr 2026, NSSC sessions) with its own volunteer speakers; venues already on referrer lists. Drop. Note ops/strategy/F322-aarp-chapters.md."
+    },
+    {
+     "id": "F323",
+     "priority": 2,
+     "lever": "teacher: AI search crawlers and our rob…",
+     "question": "LEARN. TEACHER (field not yet read: AI assistants as a way families find pages). Read OpenAI's own documentation of its crawlers (OAI-SearchBot, ChatGPT-User, GPTBot) and Google's note on Google-Extended, and check the live robots.txt and headers of evanstonseniorcareguide.com: can AI search assistants that families now ask about senior care reach and cite our guides, and is anything blocking them by accident?",
+     "evidence": "Keyword search of planner/frontier 3 Dec 2026: chatgpt, perplexity and gemini appear in no question; F248 read Google's AI features page only.",
+     "output": "A fix as a review PR (robots.txt is site-wide: review PR against main only) or 'clean' with what was checked.",
+     "why": "If families ask an assistant instead of a search engine, a blocked crawler makes the guide invisible to them.",
+     "status": "open",
+     "added_utc": "2026-12-03T10:38Z",
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+    },
+    {
+     "id": "F324",
+     "priority": 2,
+     "lever": "teacher: Google's FAQ rich result policy",
+     "question": "LEARN. TEACHER (field not yet read: FAQ structured data policy). Read Google Search Central's FAQPage structured data documentation as it stands (who is eligible for FAQ rich results since 2023) and check whether our guides carry FAQPage markup and whether it is valid and honest. Is anything to fix or remove?",
+     "evidence": "Keyword search 3 Dec 2026: no question names FAQPage markup; F96 read FAQ pages as content.",
+     "output": "A fix as a review PR or 'clean'.",
+     "why": "Invalid or ineligible markup is wasted weight; valid markup helps Google read our answers.",
+     "status": "open",
+     "added_utc": "2026-12-03T10:38Z",
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+    },
+    {
+     "id": "F325",
+     "priority": 2,
+     "lever": "teacher: how Search Console counts posi…",
+     "question": "LEARN. TEACHER (field not yet read: Search Console's own definitions). Read Google's Search Console Help on the Performance report (how impressions, clicks and average position are counted, anonymized queries, data freshness). Do our scoreboard notes and project measures (PJ01's 'position 32.4, 0 clicks') read the numbers the way Google defines them?",
+     "evidence": "Keyword search 3 Dec 2026: no question names the Performance report's definitions; several projects (PJ01, PJ04, PJ06) are measured on these numbers.",
+     "output": "A correction to how strategy or cloud.json describes a measure (set), or 'clean'.",
+     "why": "Measuring by the wrong definition would steer the whole search program.",
+     "status": "open",
+     "added_utc": "2026-12-03T10:38Z",
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
