@@ -1136,7 +1136,7 @@ GUIDES = [
         "slug": "does-medicare-pay-for-senior-care",
         "reviewed": "2026-11-26",
         "listed": "2026-10-18",
-        "after_section": {"So who does pay for assisted living?": TOUR_CHECKLIST + TOUR_ASK},
+        "after_section": {"Who pays for assisted living instead of Medicare?": TOUR_CHECKLIST + TOUR_ASK},
         "bridge": ("Knowing what Medicare covers is a different question from knowing "
                "what kind of care your parent actually needs. Coverage follows the "
                "care; it does not decide it."),
@@ -1162,7 +1162,7 @@ GUIDES = [
                         "mhospice", "medicare_cog", "mcompare_ma", "mpace", "hfs_slf",
                         "cms_bp7_hh", "hfs_pace_zip"),
         "body": [
-            ("The distinction that decides everything", [
+            ("Skilled care or custodial care: the line that decides whether Medicare pays", [
                 "<p>Medicare divides care into <em>skilled</em> and <em>custodial</em>, "
                 "and that single distinction decides whether it pays anything at all.</p>",
                 "<p><strong>Skilled care</strong> is nursing or therapy that, in "
@@ -1239,17 +1239,18 @@ GUIDES = [
                 "<li><strong>Hospital stays (Part A).</strong> Part A &ldquo;helps pay for "
                 "inpatient care you get in hospitals, critical access hospitals, and "
                 "skilled nursing facilities.&rdquo; Whether a nursing stay after the "
-                "hospital is covered depends on the five conditions below.</li></ul>",
+                "hospital is covered depends on the six conditions below.</li></ul>",
                 "<p>If your parent is in a Medicare Advantage Plan or another Medicare "
                 "health plan, Medicare.gov says on its Part B page that the plan "
                 "&ldquo;may have different rules. But your plan must give you at least "
                 "the same coverage as Original Medicare.&rdquo;</p>",
             ]),
-            ("The five conditions, all of which must hold", [
+            ("Six conditions for Medicare to cover a skilled nursing stay", [
                 "<p>Medicare requires every one of these for a skilled nursing stay to "
                 "be covered. One missing condition is enough to make the whole stay "
                 "private-pay:</p>",
                 "<ul class=\"res__list\">"
+                "<li><strong>Part A, with days left in the benefit period</strong> to use</li>"
                 "<li>A <strong>qualifying inpatient hospital stay</strong> — at least "
                 "3 days in a row, counting from the day of inpatient admission and not "
                 "counting the day of discharge</li>"
@@ -1261,7 +1262,7 @@ GUIDES = [
                 "nursing facility</li>"
                 "<li>Skilled services for a condition treated during that hospital stay, "
                 "or one that arose while being treated for it</li></ul>",
-                "<p><strong>The trap inside the first condition.</strong> Hours spent "
+                "<p><strong>The trap inside the hospital-stay condition.</strong> Hours spent "
                 "under observation or in the emergency room do not count toward the three "
                 "days, even if your parent was in a hospital bed overnight. A family can "
                 "spend four days in a hospital and have zero qualifying days. Ask, out "
@@ -1430,7 +1431,7 @@ GUIDES = [
                 '<a href="/guides/illinois-senior-health-insurance-program/">Who '
                 "helps my parent choose a Medicare plan for free in Illinois?</a>.</p>",
             ]),
-            ("So who does pay for assisted living?", [
+            ("Who pays for assisted living instead of Medicare?", [
                 "<p>Three realistic sources. Private funds, including savings, pension "
                 "income and the proceeds of a house. A long-term care insurance policy, "
                 "if one was bought years ago. Or Illinois Medicaid, through the "
