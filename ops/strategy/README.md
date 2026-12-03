@@ -158,3 +158,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F270 (3 Dec 2026): The Conversation Project starter guide; watch (no demand evidence, no allowed-host source).
 - F271 (3 Dec 2026): Evanston Community Foundation; drop (duplicate of F180).
 - F356 (3 Dec 2026): Granovetter, weak ties; act (new class: building and community-association managers; one email text for the operator to CAI Illinois, em-1208c).
+- F357 (3 Dec 2026): hospice/home health pages for professionals (VITAS, Amedisys); act (by-situation block for professional outreach, ops/proposals/for-professionals-by-situation.md).

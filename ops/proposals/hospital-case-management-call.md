@@ -18,6 +18,9 @@ Not used: named staff addresses, the media contacts, the Swedish Hospital CARE p
 - When a discharge does not feel safe: https://evanstonseniorcareguide.com/guides/hospital-discharge-not-safe-to-go-home/?ref=hosp-cm
 - Medicare and rehab after a hospital stay: https://evanstonseniorcareguide.com/guides/nursing-homes-evanston/?ref=hosp-cm
 
+## By situation (added 3 Dec 2026, F357)
+If the case manager asks which page fits which family, read from ops/proposals/for-professionals-by-situation.md (tag hosp-cm): nine questions families bring, one free page each, all checked live on 3 Dec 2026.
+
 ## After the call
 If an email address is given, tell the supervising session; the worker then writes a one-paragraph email text for the operator (Gmail's own window, plain links).
 

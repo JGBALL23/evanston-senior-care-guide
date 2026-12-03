@@ -14435,9 +14435,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdVmJKE6g4NmuriKa6",
-   "utc": "2026-12-03T17:47Z",
+   "utc": "2026-12-03T17:49Z",
    "since_utc": "2026-12-03T17:42Z",
-   "productive_min": 3
+   "productive_min": 5
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -20332,6 +20332,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-03T17:49Z",
+     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "key": "frontier-f357",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "F357 act, 3 Dec 2026. Read: VITAS 'For Healthcare Professionals' (whole page: tools sorted by topic, eligibility by diagnosis, 24/7 line, CE), Amedisys 'Partnering with us' (institutional, nothing for frontline staff); JourneyCare and Amedisys referral pages 404; Evanston-area agency search gave directories only. Appl…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T17:47Z",
      "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
      "key": "frontier-f356",
@@ -21957,17 +21968,6 @@
      "added": 0,
      "result": "3 Dec 2026: live illinois-elder-abuse-reporting (reviewed 17 Nov) already has a section 'How to report, and what the state says happens next', quoting IDoA's pages read for it (APS hotline 1-866-800-1409, 24 hours; 'Anonymous reports are accepted'; 'Your name as the reporter is confidential'; 'a trained caseworker res…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T05:38Z",
-     "run": "cse_014eaiSen4rNcMdnXbztr96W",
-     "key": "frontier-f212",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "Read 3 Dec 2026: NSSC home, Support & Resources page, Community Partner Events page, its 'Community Partner Program/Event Promotion Guidelines' PDF (Oct 2025: partners and collaborators only, requests 2 weeks ahead to Marketing & Communications, e-newsletter/social/website/TV monitor channels, no paper flyers, nothing…",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -28927,9 +28927,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'for professionals' appears in no question; F45 and F101 walked the family side only.",
      "output": "One change to the prepared professional outreach text or a one-page sheet for professionals in ops/proposals/, or 'not applied' with the reason.",
      "why": "Organizations that live on referrals have tested how to ask a busy professional for one; our outreach asks the same people.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T17:44Z",
-     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6"
+     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T17:49Z",
+     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "added": 0,
+     "result": "F357 act, 3 Dec 2026. Read: VITAS 'For Healthcare Professionals' (whole page: tools sorted by topic, eligibility by diagnosis, 24/7 line, CE), Amedisys 'Partnering with us' (institutional, nothing for frontline staff); JourneyCare and Amedisys referral pages 404; Evanston-area agency search gave directories only. Applied: ops/proposals/for-professionals-by-situation.md, nine family questions each mapped to one live guide (all HTTP 200 3 Dec), linked from the hospital call script and noted on growth.json em-1208c; note ops/strategy/F357-for-professionals-pages.md. Not applied: 24/7 line or res…"
     },
     {
      "id": "F358",
@@ -28977,6 +28982,18 @@
      "why": "Directories win the top results and the professionals; knowing what they offer professionals shows what a free guide can honestly offer instead.",
      "status": "open",
      "added_utc": "2026-12-03T17:44Z",
+     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6"
+    },
+    {
+     "id": "F362",
+     "priority": 3,
+     "lever": "teacher: Godin, smallest viable audience",
+     "question": "LEARN. TEACHER (well-known entrepreneur; Godin's permission idea was read in L07, this book was not). Read Seth Godin's own posts on 'the smallest viable audience' (seths.blog) and the matching chapter summary he published for This Is Marketing. Who exactly is our smallest viable audience (which families, at which moment, in which towns), and what one change to an existing post text, email text or the home page's first lines would speak only to them?",
+     "evidence": "Keyword search 3 Dec 2026: 'smallest viable' appears in no question or note; L07 read Godin on permission only.",
+     "output": "One change to a prepared post or email text, or one review PR within the day's live-page limit, or 'not applied' with the rule that stops it.",
+     "why": "A guide written for everyone is found by no one near Evanston; naming the smallest audience sharpens every text we hand the operator.",
+     "status": "open",
+     "added_utc": "2026-12-03T17:47Z",
      "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6"
     }
    ],
