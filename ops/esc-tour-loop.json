@@ -14126,10 +14126,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-03T20:55Z",
-  "event": "Make controller: completion of cse_014eaiSdbX5hV6nhVdpEYTtT",
-  "picked": "ACQ-527 added (waiting_on_data until 31 Dec)",
-  "why": "Worked: 4 study questions answered (F526 drop, F528 drop, F529 act +ACQ-527, F530 drop), 10 new study questions added; stopped: time (early close by this session); resume: next session takes F527/F531-F535"
+  "utc": "2026-12-03T21:01Z",
+  "event": "Make controller: completion of cse_014eaiSbp7ok2f66vpxhXNvZ",
+  "picked": "none (no ready tasks)",
+  "why": "Worked: 6 frontier questions answered from their own sources (F532 act: Senior Connections handoff em-1209s prepared; F527, F533 drop; F531, F534, F535 watch); stopped: time; resume: next session continues study questions"
  },
  "last_verified_action": "ACQ-523 done 2026-12-03T20:17Z: Fit confirmed and item prepared. Read the ward's public Mailchimp archive (rendered newsletter page lists 20 issues, 8 Jul to 25 Nov 2026): the 25 Nov and 19 N…",
  "last_stop": {
@@ -15039,15 +15039,75 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSb72GzXhyLeuuoMkKW",
-   "utc": "2026-12-03T21:01Z",
-   "since_utc": "2026-12-03T20:56Z",
-   "productive_min": 7
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSb72GzXhyLeuuoMkKW",
+    "start_utc": "2026-12-03T20:56Z",
+    "end_utc": "2026-12-03T21:01Z",
+    "launch": "completion of cse_014eaiSbp7ok2f66vpxhXNvZ",
+    "outcome": "Worked: 6 frontier questions answered from their own sources (F532 act: Senior Connections handoff em-1209s prepared; F527, F533 drop; F531, F534, F535 watch); stopped: time; resume: next session continues study questions",
+    "done": 0,
+    "changed": 6,
+    "tasks": "none (no ready tasks)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T00:03Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 11.7,
+    "budget_used_hours_7d": 21.9,
+    "productive_min": 7,
+    "deliverables": [],
+    "stop_reason": "time",
+    "considered": "Ended by the worker after six questions answered in full (wall clock 20:56-21:01Z by date; 'time' is the label the helper accepts, since it refuses no-worthwhile-work until 6 questions are open and the worker would not invent questions to fill the count). Frontier: F532 act (+1 prepared handoff, not sent), F527 drop, F531 watch, F533 drop, F534 watch (author's text unreadable), F535 watch (Expo already L22a). Observation for the supervisor: 147 frontier answers in 24h, almost all drop/watch, from questions sessions add for themselves; yield per answer is low. No ready tasks; plan not due; no sweep due (channel-yield 2026-12-04T00:03Z); package already cut today (next 05:00Z); monitor next 0…",
+    "resume_when": "next session (Make chain) for study questions; sweep channel-yield 2026-12-04T00:03Z; monitor 04:44Z; package cut 05:00Z; a new Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 29,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 6,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f535",
+      "frontier-f533",
+      "frontier-f534",
+      "frontier-f531",
+      "frontier-f527",
+      "frontier-f532"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbp7ok2f66vpxhXNvZ",
     "start_utc": "2026-12-03T20:49Z",
@@ -20274,79 +20334,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScuDv1EG1vhDfU1Vce",
-    "start_utc": "2026-12-01T00:36Z",
-    "end_utc": "2026-12-01T00:39Z",
-    "launch": "completion of cse_014eaiScovS4XD9jwFboYvDL",
-    "outcome": "Worked: live-guide audit of illinois-money-management-program (holds; one-word scope fix queued as ACQ-332 for 06:00Z); needs avenue 3 candidates, all covered or ungated; stopped: no-worthwhile-work; resume: monitor 04:13Z, package cut 05:00Z",
-    "done": 0,
-    "changed": 2,
-    "tasks": "ACQ-332 added (waiting_on_data 06:00Z)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-01T04:13Z",
-    "plan_due": false,
-    "saturated": [
-     "distribution",
-     "partnerships"
-    ],
-    "budget_used_hours_24h": 3.7,
-    "budget_used_hours_7d": 17.1,
-    "productive_min": 3,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "quality: audit illinois-money-management-program (13/13 quotes found, roster PDF unchanged, 1 scope defect -> ACQ-332, waits for live-page cap reset 06:00Z). needs: hospice in assisted living (covered), subsidized Evanston senior apartments (covered), Medicaid renewal for a nursing-home parent (no demand evidence, post-decision) -> 0. channels: partnerships 8/3 and distribution 6/3 saturated, any channel task would be gate-refused; previous session explored channels 00:35Z. search: newest Search Console read 25 Nov fully mined (previous session 00:35Z). frontier: list empty, all 21 answered 00:14-00:35Z. Caps: new pages 2/day and live pages 3/day used for 30 Nov Chicago; ACQ-325/329/331 wai…",
-    "resume_when": "monitor 04:13Z; daily package cut 05:00Z; ACQ-325/329/331/332 at 06:00Z; new Search Console read about 2 Dec; Joseph's merge of #104",
-    "sweep_due_left": [],
-    "sessions_24h": 24,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 2,
-     "avenue_classes": [
-      "needs",
-      "quality"
-     ],
-     "tasks_added": 1,
-     "concluded": {
-      "utc": "2026-12-01T00:39Z",
-      "run": "cse_014eaiScuDv1EG1vhDfU1Vce",
-      "explorations": 2,
-      "avenue_classes": [
-       "needs",
-       "quality"
-      ],
-      "tasks_added": 1,
-      "skipped": "channels and search: lanes partnerships and distribution saturated (gate would refuse), and the previous session recorded channels, search and frontier avenues at 00:35Z today; repeating them minutes…",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-03T20:55Z",
+   "written_utc": "2026-12-03T21:01Z",
    "eligible_now": 2,
    "next_due": [
     {
