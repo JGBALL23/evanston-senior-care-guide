@@ -642,6 +642,24 @@
    "found_utc": "2026-12-03T09:48Z",
    "not_before_utc": "2026-12-03T12:45Z",
    "note": "3 Dec 09:50Z: all 11 contained PRs (#155-#158, #160-#166) show merged on GitHub, nothing left to supersede; lanes' open_prs cleared (publish, search, technical, conversion, build); package line removed from owner_review_needed; merged_utc corrected to 09:46Z from the GitHub API. Remaining: live check. The new page /guides/how-long-to-move-into-assisted-living-illinois/ answers 404 at 09:50Z, as expected before the publish task's first run of the day (06:27 Chicago = 12:27Z). At 12:45Z: curl that page and compare with main's _dist; check ops/live.json main = 8bf3790 or held."
+  },
+  {
+   "id": "ACQ-490",
+   "task": "Verify the headings commit e0d28eb on branch claude/medicare-headings-20261203 changed in the live guide does-medicare-pay-for-senior-care (PR #167)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:does-medicare-pay-for-senior-care:e0d28eb",
+   "priority": 1,
+   "evidence": "PR #167, commit e0d28eb",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 2,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed heading re-read against its section and sources; 'Corrections verified' or 'Reopened' line in ops/reviews/live/does-medicare-pay-for-senior-care.md",
+   "status": "ready",
+   "found_utc": "2026-12-03T09:54Z"
   }
  ],
  "completed": [
@@ -14125,11 +14143,11 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScRfyH4YksxzjLfbN7",
-   "utc": "2026-12-03T09:48Z",
+   "utc": "2026-12-03T09:55Z",
    "since_utc": "2026-12-03T09:45Z",
    "current": {
-    "what": "ACQ-489",
-    "since_utc": "2026-12-03T09:48Z"
+    "what": "ACQ-490",
+    "since_utc": "2026-12-03T09:54Z"
    }
   },
   "monitor": {
@@ -19336,8 +19354,10 @@
     "outcome": "impressions, clicks, search visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     167
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-05T09:18Z",
     "last_planned_utc": "2026-12-03T09:18Z",
     "last_plan_result": "3 Dec: read the 2 Dec Search Console rows (queries, pages), main and package #159 _dist titles, descriptions and inbound links to the local pages. Passed earlier this session: Medicare guide -> /assisted-living-evanston/ (ACQ-483, PR #165). Failed: a nursing-homes-evanston link from the Medicare gu…"
@@ -19882,6 +19902,17 @@
    "exhausted_until_utc": "",
    "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-03T09:55Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "key": "frontier-f279",
+     "avenue": "frontier",
+     "lane": "search",
+     "candidates": 1,
+     "added": 1,
+     "result": "3 Dec 2026: read NN/g 'F-Shaped Pattern of Reading on the Web' (2017, reviewed 19 Aug 2026) and Nielsen 'How Users Read on the Web' (1997), and does-medicare-pay-for-senior-care on main 8bf3790. Three headings from 23 Oct were clever, not meaningful; rewritten to lead with the answer in PR #167 (e0d28eb), no sentence …",
+     "verdict": "act"
+    },
     {
      "utc": "2026-12-03T09:24Z",
      "run": "cse_014eaiSbmDfvsNvz8nFdjTGV",
@@ -21509,17 +21540,6 @@
      "candidates": 2,
      "added": 0,
      "result": "Read 3 Dec 2026: City of Evanston 'Transportation for Seniors' (Levy Senior Center page): Levy Bus 'free for Levy Center members who live in Evanston', Mon-Fri, booked by 311; Subsidized Taxicab Program, 'each coupon costs just $5 per trip', details on the Access Evanston page; Transportation Debit Card with a City ma…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T02:40Z",
-     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
-     "key": "frontier-f139",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 5,
-     "added": 0,
-     "result": "Read 3 Dec 2026: web.dev 'Web Vitals' (good = LCP 2.5 s or less, INP 200 ms or less, CLS 0.1 or less, at the 75th percentile). Measured 3 Dec with the session's Chromium (Playwright, Moto G4 profile, 4x CPU throttle, 1.6 Mbps / 150 ms network) the five live pages with most impressions in the 2 Dec Make read: does-medi…",
      "verdict": "drop"
     }
    ],
@@ -27182,9 +27202,14 @@
      "evidence": "Keyword search of planner/frontier 3 Dec 2026: no question names the F-pattern, scanning or 'how users read'; S20/F42/F96 read other NN/g topics. Search Console 2 Dec: the Medicare guide holds half of all impressions and no click.",
      "output": "One change to a live guide as a review PR (first words of headings or the short answer), or 'not applied' with the rule or element-changed-in-28-days that stops it.",
      "why": "The page with half our impressions gets no clicks and an average position of 32; a page that answers in its first words is the one Google and readers keep.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T09:47Z",
-     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T09:55Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "added": 1,
+     "result": "3 Dec 2026: read NN/g 'F-Shaped Pattern of Reading on the Web' (2017, reviewed 19 Aug 2026) and Nielsen 'How Users Read on the Web' (1997), and does-medicare-pay-for-senior-care on main 8bf3790. Three headings from 23 Oct were clever, not meaningful; rewritten to lead with the answer in PR #167 (e0d28eb), no sentence or figure changed, all suites pass; reader check ACQ-490. Short answer and 28 Nov question headings left alone (under PJ01 measurement). Note ops/strategy/F279-f-pattern.md."
     },
     {
      "id": "F280",
