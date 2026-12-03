@@ -1173,19 +1173,19 @@
    "found_utc": "2026-12-03T20:52Z"
   },
   {
-   "id": "ACQ-539",
-   "task": "Review call-medicare-for-parent-authorization under the review rules",
+   "id": "ACQ-541",
+   "task": "Verify the corrections to call-medicare-for-parent-authorization",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:call-medicare-for-parent-authorization",
+   "key": "verify:call-medicare-for-parent-authorization:be5ad4c",
    "priority": 1,
-   "evidence": "build commit 57ee2c7 on drafts",
+   "evidence": "drafts commit be5ad4c",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/call-medicare-for-parent-authorization.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-03T21:45Z"
+   "found_utc": "2026-12-03T21:48Z"
   }
  ],
  "completed": [
@@ -14408,6 +14408,50 @@
    },
    "done_utc": "2026-12-03T21:45Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-539",
+   "task": "Review call-medicare-for-parent-authorization under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:call-medicare-for-parent-authorization",
+   "priority": 1,
+   "evidence": "build commit 57ee2c7 on drafts",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/call-medicare-for-parent-authorization.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-03T21:45Z",
+   "result": "Independent reader agent (fresh context) reviewed call-medicare-for-parent-authorization at drafts 57ee2c7: quotecheck 5/5 FOUND plus 3 short terms, all 3 sources read, internal links on main. Counts: Quotations checked: 8. Claims scope-checked: 24. Scope defects: 0. Corrections required: 0. Verdict: publish-ready. Recommended additions: Medicare Advantage/drug plan scope line; CMS-10106 use after a death (executor with legal papers); 24/7 hours except some federal holidays and live chat from Talk to someone. Reader: agent in cse_014eaiSfEfm9MzbAfED8dBmW.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/call-medicare-for-parent-authorization.md"
+   },
+   "done_utc": "2026-12-03T21:48Z",
+   "minutes": 3
+  },
+  {
+   "id": "ACQ-540",
+   "task": "Apply the three recommended additions in ops/reviews/call-medicare-for-parent-authorization.md to the drafts page in one commit",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "improve:call-medicare-for-parent-authorization:1",
+   "priority": 1,
+   "evidence": "review packet of 3 Dec 2026, verdict publish-ready with recommended additions",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one drafts commit with the additions, checks passing, 'Corrections applied' line in the packet, verify task queued",
+   "status": "done",
+   "found_utc": "2026-12-03T21:48Z",
+   "result": "Applied the three recommended additions in one drafts commit be5ad4c: Talk to someone hours (24/7 except some federal holidays) and live chat; CMS-10106 use after a death with the legal documentation; both sources speak only of 1-800-MEDICARE, so a parent in a Medicare Advantage or drug plan should ask the plan. test.js 669/669, check-guides 3846/0, quotecheck 6/6 FOUND. Verify task queued.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "drafts be5ad4c"
+   },
+   "done_utc": "2026-12-03T21:48Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -14418,7 +14462,7 @@
   "picked": "none (no ready tasks)",
   "why": "Worked: 6 frontier questions answered from their own sources (F532 act: Senior Connections handoff em-1209s prepared; F527, F533 drop; F531, F534, F535 watch); stopped: time; resume: next session continues study questions"
  },
- "last_verified_action": "ACQ-538 done 2026-12-03T21:45Z: Built guide call-medicare-for-parent-authorization on drafts (57ee2c7), category Medicare: verbal permission on the call; the CMS-10106 authorization (what it …",
+ "last_verified_action": "ACQ-540 done 2026-12-03T21:48Z: Applied the three recommended additions in one drafts commit be5ad4c: Talk to someone hours (24/7 except some federal holidays) and live chat; CMS-10106 use af…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -15327,9 +15371,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfEfm9MzbAfED8dBmW",
-   "utc": "2026-12-03T21:45Z",
+   "utc": "2026-12-03T21:48Z",
    "since_utc": "2026-12-03T21:03Z",
-   "productive_min": 40,
+   "productive_min": 44,
    "deliverables": [
     "guide:PR #171",
     "review_packet:ops/reviews/parent-with-dementia-wandering-missing-illinois.md",
@@ -15341,11 +15385,13 @@
     "verification:b8d456a",
     "correction:ba6a185",
     "verification:ba6a185",
-    "guide:drafts 57ee2c7"
+    "guide:drafts 57ee2c7",
+    "review_packet:ops/reviews/call-medicare-for-parent-authorization.md",
+    "correction:drafts be5ad4c"
    ],
    "current": {
-    "what": "ACQ-539",
-    "since_utc": "2026-12-03T21:45Z"
+    "what": "ACQ-541",
+    "since_utc": "2026-12-03T21:48Z"
    }
   },
   "monitor": {
