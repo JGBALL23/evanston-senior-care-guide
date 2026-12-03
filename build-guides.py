@@ -486,6 +486,20 @@ SRC = {
     "hfs_m200": ('Illinois HFS \u2014 Handbook for Providers of Medical Equipment and Supplies, '
                  'Chapter M-200 (PDF)',
                  'https://hfs.illinois.gov/content/dam/soi/en/web/hfs/medicalproviders/handbooks/m200.pdf'),
+    "idoa_medicaid_limits_2026": ('Illinois Department on Aging \u2014 2026 Illinois Medicaid '
+                                  'Income Standards & Resource Limits (PDF)',
+                                  'https://ilaging.illinois.gov/content/dam/soi/en/web/aging/ship/'
+                                  'documents/medicaidincomeassetlimits.pdf'),
+    "hfs_resources_rule": ('Illinois HFS \u2014 89 Ill. Adm. Code 120.380, Resources (PDF)',
+                           'https://hfs.illinois.gov/content/dam/soi/en/web/hfs/'
+                           'sitecollectiondocuments/emergencyrules120_380.pdf'),
+    "hfs_exempt_resources_rule": ('Illinois HFS \u2014 89 Ill. Adm. Code 120.381, Exempt Resources (PDF)',
+                                  'https://hfs.illinois.gov/content/dam/soi/en/web/hfs/'
+                                  'sitecollectiondocuments/emergencyrules120_381.pdf'),
+    "hfs_ltc_factors_rule": ('Illinois HFS \u2014 89 Ill. Adm. Code 120.385, Factors Affecting '
+                             'Eligibility for Long Term Care Services (PDF)',
+                             'https://hfs.illinois.gov/content/dam/soi/en/web/hfs/'
+                             'sitecollectiondocuments/emergencyrules120_385.pdf'),
 }
 
 
@@ -9822,6 +9836,209 @@ GUIDES = [
             ]),
         ],
     },
+
+    {
+        "slug": "selling-parents-house-illinois-medicaid",
+        "bridge": ("Working out what happens to the house is a separate problem "
+                   "from working out whether assisted living or memory care is "
+                   "actually the right level of care for your parent."),
+        "reviewed": "2026-12-03",
+        "title": "Selling Your Parent's House to Pay for Care in Illinois Medicaid",
+        "h1": "Should we sell our parent&rsquo;s house before or after a move, and what does it do to Illinois Medicaid?",
+        "desc": ("Illinois HFS rules treat a parent&rsquo;s home very differently "
+                 "while it is lived in, while it is listed for sale, and after it "
+                 "is actually sold. What the state&rsquo;s own rule text says about "
+                 "each stage, and what this guide could not confirm."),
+        "intent": "worry / paying for care",
+        "answer": ("<strong>It depends on whether anyone still lives there and "
+                   "whether the home has actually sold.</strong> Illinois HFS's "
+                   "own administrative rule treats your parent&rsquo;s home as an "
+                   "<strong>exempt resource</strong> &mdash; not counted toward "
+                   "Medicaid&rsquo;s asset limit &mdash; for as long as your parent "
+                   "lives there, or has left it for a nursing home while a spouse "
+                   "or dependent relative stays behind, or while it is genuinely "
+                   "for sale. Once your parent moves out for good with no spouse or "
+                   "dependent relative remaining, or once the home actually "
+                   "<strong>sells</strong>, that protection changes: the equity, or "
+                   "the cash in hand, becomes a resource HFS counts toward "
+                   "eligibility. Neither HFS&rsquo;s own 2026 notice nor any other "
+                   "page this guide could read states a grace period for "
+                   "reinvesting sale proceeds into another home &mdash; see "
+                   "below."),
+        "sources": srcs("hfs_exempt_resources_rule", "hfs_resources_rule",
+                        "hfs_ltc_factors_rule", "idoa_medicaid_limits_2026",
+                        "hfs_ltc_brochure", "hfs_estate_liens"),
+        "body": [
+            ("While your parent lives there, the home is exempt", [
+                "<p>Illinois HFS's administrative rule on exempt resources (89 Ill. "
+                "Adm. Code 120.381) states that &ldquo;homestead property&rdquo; "
+                "&mdash; the home and the land it sits on &mdash; is exempt from "
+                "Medicaid's asset test as long as it is the person's "
+                "&ldquo;principal place of residence.&rdquo; That exemption does "
+                "not disappear the day your parent moves into a nursing home. The "
+                "rule states: &ldquo;If a person leaves his or her home to live in "
+                "a long term care facility, the property is considered exempt, "
+                "irrespective of the person's intent to return, as long as a "
+                "spouse or dependent relative of the eligible person continues to "
+                "live there.&rdquo;</p>",
+                "<p>What ends the exemption is moving out <em>without</em> a "
+                "spouse or dependent relative staying behind, and without intent "
+                "to return. HFS's rule is specific about the date this takes "
+                "effect: &ldquo;If a person (and spouse, if any) moves out of his "
+                "or her home without the intent to return, the home is no longer "
+                "exempt because it is no longer the person's principal place of "
+                "residence&hellip; The person's equity in the former home is "
+                "treated as an available resource effective with the first day of "
+                "the month following the month it is no longer his or her "
+                "principal place of residence.&rdquo; In plain terms: the clock "
+                "does not start on moving day itself, but it does start the very "
+                "next month.</p>",
+            ]),
+            ("A home equity limit applies too &mdash; but it has exceptions", [
+                "<p>Separately from whether the home is exempt as a residence, "
+                "HFS's rule on long-term-care eligibility (89 Ill. Adm. Code "
+                "120.385) caps how much equity an exempt home can carry. The rule "
+                "states a person &ldquo;shall not be eligible for long term care "
+                "services if the person's equity interest in his or her "
+                "homestead exceeds the minimum home equity as allowed and "
+                "increased annually under federal law,&rdquo; with the dollar "
+                "figure rising every year by the Consumer Price Index, rounded to "
+                "the nearest $1,000. The Illinois Department on Aging's own 2026 "
+                "Medicaid income and resource standards sheet lists that figure "
+                "for 2026 as a <strong>Home Equity Limit of $752,000</strong>. "
+                "Like the spousal allowance figures elsewhere on this site, this "
+                "is reissued every year &mdash; do not carry it past 2026; ask "
+                "the Family Community Resource Center (FCRC) handling the "
+                "application for the current year's figure.</p>",
+                "<p>HFS's rule also states the equity limit does not apply at "
+                "all &mdash; whatever the home is worth &mdash; when certain "
+                "people are &ldquo;lawfully residing in the person's home&rdquo;: "
+                "&ldquo;the person's spouse; the person's child who is under age "
+                "21; or the person's adult child who is blind&hellip; or "
+                "disabled.&rdquo; Where none of those apply and the equity limit "
+                "would otherwise cut off eligibility, the same rule allows a "
+                "person to &ldquo;request a hardship waiver,&rdquo; and lists "
+                "what HFS considers: how long the person owned and lived in the "
+                "home, whether a local property boom inflated its value after "
+                "they bought it, whether the home is a substantial share of the "
+                "person's total assets, and whether it can realistically be sold "
+                "or rented out.</p>",
+            ]),
+            ("If the home is listed for sale but has not sold yet", [
+                "<p>This is the detail that matters most for the "
+                "&ldquo;should we sell before or after the move&rdquo; question. "
+                "Once a home stops being exempt as a residence, HFS's rule on "
+                "resources (89 Ill. Adm. Code 120.380) does not automatically "
+                "count it as an available asset if it is genuinely for sale: "
+                "&ldquo;the property has been listed for sale, in which case the "
+                "property will not be counted as available for at least six "
+                "months as long as the person continues to make a good faith "
+                "effort to sell the property.&rdquo; HFS says that effort can be "
+                "shown with &ldquo;advertisements or documentation of the "
+                "listing of the property with licensed real estate agents or "
+                "brokers that includes a report of any offer from prospective "
+                "buyers.&rdquo;</p>",
+                "<p>If six months pass without a sale, HFS does not simply end "
+                "the protection. The rule states the Department will review the "
+                "case and consider extending it based on factors including "
+                "whether &ldquo;the asking price is less than the fair market "
+                "value of the property,&rdquo; whether a &ldquo;qualified "
+                "realtor&rdquo; is marketing it in good faith, whether there is "
+                "a thin market for that type of property, and whether the "
+                "person has &ldquo;rejected any reasonable offer to buy the "
+                "property.&rdquo; A family that prices realistically and keeps "
+                "paperwork from the listing agent is in a stronger position than "
+                "one that cannot show the effort.</p>",
+            ]),
+            ("Once the home actually sells", [
+                "<p>HFS's resources rule defines a &ldquo;resource&rdquo; as "
+                "&ldquo;cash or any other personal or real property that a "
+                "person owns and has the right, authority or power to "
+                "liquidate.&rdquo; A house is one kind of property; the money it "
+                "sells for is another, and the rule's home exemption is written "
+                "for the <em>home</em>, not for sale proceeds sitting in a bank "
+                "account. Once the sale closes, your parent holds cash &mdash; a "
+                "resource like any other &mdash; and HFS counts it against the "
+                "same asset limit as any other money they own.</p>",
+                "<p>For a single applicant on traditional (fee-for-service) "
+                "Medicaid, the Department on Aging's 2026 standards sheet lists "
+                "the AABD Medical resource limit as <strong>$17,500</strong>. "
+                "Sale proceeds that push total non-exempt resources above that "
+                "figure do not necessarily end eligibility outright &mdash; "
+                '<a href="/guides/illinois-medicaid-long-term-care/">How Illinois '
+                "Medicaid pays for long-term care, and what spend-down "
+                "means</a> covers spenddown, which exists for exactly this kind "
+                "of situation &mdash; but the caseworker, not this guide, works "
+                "out what counts and what a spenddown obligation would be once "
+                "that cash is in hand.</p>",
+            ]),
+            ("Giving the house away, or selling it for less than it is worth", [
+                "<p>Selling at a fair price and selling cheaply to keep more in "
+                "the family are treated very differently. HFS's own long-term "
+                "care brochure states that transfers &ldquo;within 60 months (5 "
+                "years) of the date you apply for medical coverage&rdquo; for "
+                "less than fair value can trigger a penalty period during which "
+                "Medicaid will not pay for long-term care &mdash; the same "
+                "look-back rule covered in full in "
+                '<a href="/guides/illinois-medicaid-look-back-period/">Illinois '
+                "Medicaid&rsquo;s five-year look-back period and transfer "
+                "penalties, explained</a>. Selling the house to a family member "
+                "for well under its market value, even with good intentions, is "
+                "a transfer for less than fair value under this rule, exactly "
+                "like a cash gift would be.</p>",
+            ]),
+            ("If HFS has already filed a lien on the house", [
+                "<p>A lien is a separate issue from the resource rules above, "
+                "and it can exist at the same time your parent still owns and "
+                "lives in the home. HFS's own estate recovery page states that "
+                "if your parent &ldquo;receive[s] AABD, MAG and/or MANG cash "
+                "and medical assistance&rdquo; during their lifetime, &ldquo;a "
+                "lien will be filed in the amount of the cash assistance that "
+                "was received,&rdquo; and that &ldquo;the lien will be released "
+                "if you are discharged from the medical institution to return to "
+                "your home.&rdquo; The same page is explicit that a lien does "
+                "not force a sale: &ldquo;No action will be taken to force the "
+                "sale of your property&rdquo; while your parent is alive, but "
+                "&ldquo;if and when the property is sold, the lien will be paid "
+                "from the sale proceeds.&rdquo; The page also notes that "
+                "&ldquo;Effective June 2, 2022, Public Act 102-1037 restricts "
+                "the filing of new liens on real property,&rdquo; though liens "
+                "filed before that date are still pursued.</p>",
+            ]),
+            ("What this guide could not verify", [
+                "<p>Some state Medicaid programs give a family a window to put "
+                "sale proceeds into a new, smaller home and keep that money "
+                "exempt. Nothing on HFS's own pages this guide could read &mdash; "
+                "including the 2026 notice that sets the Community Spouse "
+                "Resource Allowance and Community Spouse Maintenance Needs "
+                "Allowance &mdash; states whether Illinois offers a reinvestment "
+                "window like that, or how long it would last. Rather than guess, "
+                "this guide leaves that question open: ask the FCRC caseworker "
+                "handling the application before assuming the proceeds can be "
+                "protected by buying another home.</p>",
+                "<p>This guide also could not find an HFS page stating, in plain "
+                "language, how a sale is supposed to be reported mid-application "
+                "or mid-eligibility, or within how many days. That is a process "
+                "question for the FCRC, not something this guide will invent an "
+                "answer to.</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>This page covers only how a home and its sale proceeds are "
+                "treated as a resource. It does not cover what happens to the "
+                "house after your parent dies &mdash; see "
+                '<a href="/guides/illinois-medicaid-estate-recovery/">Will '
+                "Illinois take my parent's house after Medicaid pays for "
+                "care?</a> for that separate question &mdash; and it does not "
+                "cover whether your parent needs assisted living, memory care or "
+                "skilled nursing in the first place.</p>",
+                "<p>If you are not yet sure which level of care applies, the "
+                '<a href="/">free six-question assessment</a> on this site walks '
+                "through that question and shows its reasoning. It asks for no "
+                "name, no email and no phone number, and your answers never "
+                "leave your device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -10486,7 +10703,13 @@ CARDS = {
         "Medicare",
         "Does Medicare or Medicaid pay for incontinence supplies?",
         "Original Medicare does not; what Part B covers, what Illinois Medicaid "
-        "pays for, Medicare Advantage extras and the federal tax rule."),}
+        "pays for, Medicare Advantage extras and the federal tax rule."),
+    "selling-parents-house-illinois-medicaid": (
+        "Paying with Medicaid",
+        "Should we sell our parent's house to pay for care in Illinois?",
+        "How Illinois HFS treats the home while lived in, while listed for "
+        "sale, and after it actually sells, read off the state's own "
+        "resource and long-term-care eligibility rules."),}
 
 
 def esc_attr(s):
