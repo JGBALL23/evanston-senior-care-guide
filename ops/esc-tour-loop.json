@@ -14233,7 +14233,7 @@
    "holder": "cse_014eaiScRfyH4YksxzjLfbN7",
    "utc": "2026-12-03T10:14Z",
    "since_utc": "2026-12-03T09:45Z",
-   "productive_min": 18,
+   "productive_min": 19,
    "deliverables": [
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md"
@@ -19985,6 +19985,17 @@
     {
      "utc": "2026-12-03T10:14Z",
      "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "key": "frontier-f296",
+     "avenue": "frontier",
+     "lane": "search",
+     "candidates": 0,
+     "added": 0,
+     "result": "3 Dec 2026: searched the live who-to-call sheet and money-runs-out guide (main 8bf3790); the sheet already names the City's Emergency Assistance with F221's rules read this morning; township wording only for the caregiver center's service area as IDoA words it; tax questions already held by F63/F276. Re-reading the Ci…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-03T10:14Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
      "key": "frontier-f295",
      "avenue": "frontier",
      "lane": "search",
@@ -21611,17 +21622,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 3 Dec 2026: Catholic Charities of the Archdiocese of Chicago, Service Coordination (catholiccharities.net/senior-care/service-coordination/): for adults 'over age 60 in Cook or Lake County' living independently at home; 'person-centered, in-home assessments', care plans, benefits help, home-delivered meals, chore…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T03:08Z",
-     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
-     "key": "frontier-f154",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 4,
-     "added": 0,
-     "result": "Read 3 Dec 2026: W3C WAI 'What's New in WCAG 2.2' (new AA criteria include 2.4.11 Focus Not Obscured (Minimum) and 2.5.8 Target Size (Minimum), targets 'at least 24 by 24 CSS pixels' with spacing, equivalent, inline, user-agent and essential exceptions). Ran axe-core 4.10.2 (cdnjs, pinned) in the session's Chromium, i…",
      "verdict": "drop"
     }
    ],
@@ -27573,9 +27573,14 @@
      "evidence": "Keyword search 3 Dec 2026: F221 read the City's General Assistance page for a different question; F73 could not read township pages. cityofevanston.org is an allowed host.",
      "output": "A correction or addition to a live page as a review PR, or 'clean' with what was checked.",
      "why": "A wrong or missing local office on a who-to-call sheet costs a family a day.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T10:10Z",
-     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T10:14Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "added": 0,
+     "result": "3 Dec 2026: searched the live who-to-call sheet and money-runs-out guide (main 8bf3790); the sheet already names the City's Emergency Assistance with F221's rules read this morning; township wording only for the caregiver center's service area as IDoA words it; tax questions already held by F63/F276. Re-reading the City pages would repeat F221. Clean. Note ops/strategy/F296-city-emergency-help.md."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
