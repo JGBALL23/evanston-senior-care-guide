@@ -705,6 +705,26 @@
    "found_utc": "2026-12-03T10:24Z",
    "not_before_utc": "2026-12-06T06:00Z",
    "note": "3 Dec 2026: held for a free live-page slot (three a Chicago day; 3-5 Dec taken by ACQ-420-423, 438, 440, 455, 464, 465, 468, 478)."
+  },
+  {
+   "id": "ACQ-495",
+   "task": "Recommended addition left open by the reader check of 30 Nov 2026 (ops/reviews/live/va-nursing-home-and-respite-care.md): in va-nursing-home-and-respite-care, beside the IDVA FAQ sentence on leaves ('Leaves are limited to 30 consecutive days and up to 60 days per year. Monthly fees will apply regardless of length of absence.'), add that 'Skilled care residents may request a daily or an overnight leave pass with a physician's order' (IDVA Homes FAQ Q12, re-read the same day). Scope: skilled care residents of the Illinois Veterans' Homes. Small review PR from current main, reader-verified.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "improve:va-nursing-home-leave-pass",
+   "priority": 2,
+   "evidence": "Reader check 2026-11-30 'Recommended additions (Improve; a later session verifies them): Leave pass' was never queued (queue and completed searched 3 Dec 2026); F310 quotecheck 3 Dec: 41/41 FOUND.",
+   "expected_tour_acquisition_value": "A family weighing a State Veterans Home learns the condition for bringing a parent home for a holiday; keeps the page complete and trusted.",
+   "impact": 1,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the clause, build and suites pass, quotation checker FOUND, reader verified",
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-03T10:28Z",
+   "not_before_utc": "2026-12-28T15:00Z",
+   "note": "Guide changed 30 Nov (9c12ee1); 28-day rule until 28 Dec."
   }
  ],
  "completed": [
@@ -14270,7 +14290,7 @@
    "holder": "cse_014eaiScRfyH4YksxzjLfbN7",
    "utc": "2026-12-03T10:27Z",
    "since_utc": "2026-12-03T09:45Z",
-   "productive_min": 32,
+   "productive_min": 33,
    "deliverables": [
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md"
@@ -20020,6 +20040,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T10:28Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "key": "frontier-f310",
+     "avenue": "frontier",
+     "lane": "search",
+     "candidates": 1,
+     "added": 1,
+     "result": "3 Dec 2026: quotecheck on va-nursing-home-and-respite-care 41/41 FOUND; packet shows audit, corrections and reader verification on 30 Nov, so no re-audit. The 30 Nov reader's recommended addition (leave pass needs a physician's order, IDVA FAQ Q12) was never queued: ACQ-495, waiting until 28 Dec. Note ops/strategy/F31…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-03T10:26Z",
      "run": "cse_014eaiScRfyH4YksxzjLfbN7",
      "key": "frontier-f309",
@@ -21649,17 +21680,6 @@
      "added": 0,
      "result": "Read 3 Dec 2026: CFPB 'Managing someone else's money' page (consumerfinance.gov/consumer-tools/managing-someone-elses-money/): four national guides, no state edition listed, no Illinois agent edition (a search found only Florida and Georgia agent editions and an Illinois trustee edition); the national 'Help for agents…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T05:08Z",
-     "run": "cse_014eaiSen4rNcMdnXbztr96W",
-     "key": "frontier-f168",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: Google's spam policies (scaled content abuse, scraping, doorway, thin affiliation), its guidance on generative AI content (updated 1 Dec 2026) and the 2023 AI-content FAQ. Byline (named author, AI disclosure, /sourcing/ link) matches the Who/How/Why guidance; the reader and duplicate rules are the val…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -27848,9 +27868,14 @@
      "evidence": "Keyword search of planner/frontier 3 Dec 2026: no question has audited this guide against VA.gov; va.gov is an allowed host.",
      "output": "An audit packet with 'Verdict: holds' or corrections queued as a review PR task, or a sourced addition.",
      "why": "Veteran families are a measurable search audience for us (VA pages hold 310 impressions).",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T10:27Z",
-     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T10:28Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "added": 1,
+     "result": "3 Dec 2026: quotecheck on va-nursing-home-and-respite-care 41/41 FOUND; packet shows audit, corrections and reader verification on 30 Nov, so no re-audit. The 30 Nov reader's recommended addition (leave pass needs a physician's order, IDVA FAQ Q12) was never queued: ACQ-495, waiting until 28 Dec. Note ops/strategy/F310-va-nursing-home-guide.md."
     },
     {
      "id": "F311",
