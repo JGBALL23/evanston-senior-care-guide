@@ -849,9 +849,10 @@
    "done_when": "review PR open against main with the three RELATED entries, build clean and every suite passing, PR number in planner/lanes[id=search]/open_prs; or a verdict that RELATED rules (inbound minimum, three per page) make it impossible, with the reason",
    "not_before_utc": "2026-12-04T06:00Z",
    "score": 9.0,
-   "status": "ready",
+   "status": "waiting_on_data",
    "priority": 2,
-   "found_utc": "2026-12-03T17:51Z"
+   "found_utc": "2026-12-03T17:51Z",
+   "note": "3 Dec 17:56Z (cse_014eaiSdVmJKE6g4NmuriKa6): held to 4 Dec 06:00Z because the day's three live-page changes are used; waiting_on_data (as ACQ-501) so status does not count it as eligible today; the recheck turns it ready."
   }
  ],
  "completed": [
@@ -14463,9 +14464,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdVmJKE6g4NmuriKa6",
-   "utc": "2026-12-03T17:55Z",
+   "utc": "2026-12-03T17:56Z",
    "since_utc": "2026-12-03T17:42Z",
-   "productive_min": 12
+   "productive_min": 13
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -20360,6 +20361,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T17:56Z",
+     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "key": "frontier-f368",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 3,
+     "added": 0,
+     "result": "F368 watch, 3 Dec 2026. Read: Simon Willison's weblog on the MrBeast production guide (15 Sep 2024: CTR dictates what gets made; first minute must show the promise will be kept); Make Search Console read 2 Dec (pages and queries); inspect-log I05 3 Dec (top pages' result snippets clean). Near-page-one pages click at t…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-03T17:55Z",
      "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
      "key": "frontier-f360",
@@ -21985,17 +21997,6 @@
      "added": 0,
      "result": "Read 3 Dec 2026: City of Evanston Emergency Assistance page (rental, mortgage, condominium assessment, utility and food assistance for Evanston residents 18+ not eligible for General Assistance, income eligible, documented emergency; General Assistance Office, City Hall, (847) 448-8112) and the Vulnerable Populations …",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T05:45Z",
-     "run": "cse_014eaiSen4rNcMdnXbztr96W",
-     "key": "frontier-f220",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "3 Dec 2026: HUD's Section 202 program page (hud.gov/program_offices/housing/mfh/progdesc/eld202) returned a page with none of its eligibility text readable by curl (script-rendered), and hud.gov is not in PRIMARY_HOSTS. The live independent-living-evanston already answers the modest-income question from allowed local …",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -29105,6 +29106,59 @@
      "why": "Airbnb turns strangers into booked visits at scale and publishes how it coaches the people who answer them.",
      "status": "open",
      "added_utc": "2026-12-03T17:52Z",
+     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6"
+    },
+    {
+     "id": "F367",
+     "priority": 3,
+     "lever": "company: Chewy's handwritten-card servi…",
+     "question": "LEARN. COMPANY (big company: Chewy, known for unprompted personal follow-ups such as handwritten cards; read its own public pages and its founders' or company blog posts about it). What is the mechanism that makes customers tell others, and is there an honest, free version for the organizations that already replied or linked to us (a thank-you that shows them what their families used), within the rule that the operator alone sends?",
+     "evidence": "Keyword search 3 Dec 2026: 'chewy' appears in no question or note; outcomes 28 days: 0 organization replies so far, 11 referral emails sent.",
+     "output": "One prepared thank-you or follow-up text pattern in ops/proposals/ for the first organization that replies or links, or 'not applied' with the reason.",
+     "why": "The first organization that helps us is the most likely second referrer; how we thank it decides whether it does it again.",
+     "status": "open",
+     "added_utc": "2026-12-03T17:55Z",
+     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6"
+    },
+    {
+     "id": "F368",
+     "priority": 3,
+     "lever": "teacher: MrBeast's production notes on …",
+     "question": "LEARN. TEACHER (well-known entrepreneur: Jimmy Donaldson's leaked-then-published production handbook 'How to succeed in MrBeast production', as reported in full by a reputable outlet). Read its rules on titles, thumbnails and the first seconds. Which one rule, made honest and calm for families, applies to the first line of our post texts or guide titles that Search Console shows with impressions and no clicks?",
+     "evidence": "Keyword search 3 Dec 2026: 'mrbeast' appears in no question or note; Make read 2 Dec: 2461 impressions, 8 clicks over 28 days.",
+     "output": "A candidate title or first-line change for a guide with impressions and no clicks (as a task under the live-page limit), or 'not applied' with the reason.",
+     "why": "Click-through on what Google already shows is the cheapest reach we have; this author studies nothing but whether people click and keep watching.",
+     "status": "explored",
+     "added_utc": "2026-12-03T17:55Z",
+     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T17:56Z",
+     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "added": 0,
+     "result": "F368 watch, 3 Dec 2026. Read: Simon Willison's weblog on the MrBeast production guide (15 Sep 2024: CTR dictates what gets made; first minute must show the promise will be kept); Make Search Console read 2 Dec (pages and queries); inspect-log I05 3 Dec (top pages' result snippets clean). Near-page-one pages click at their positions' rate; zero-click pages sit at 32-51 (ranking problem; ACQ-502 covers the Medicare hub). Reopens when a read shows a page at position <=10 with >=50 impressions and 0 clicks. Note ops/strategy/F368-titles-and-first-seconds.md."
+    },
+    {
+     "id": "F369",
+     "priority": 3,
+     "lever": "company: Trader Joe's Fearless Flyer",
+     "question": "LEARN. COMPANY (big company: Trader Joe's and its printed and emailed Fearless Flyer). Read the company's own pages about the Flyer and one current issue: how it makes product information worth reading and passing on. Would a short, printable seasonal one-page for Evanston families (what to check this month) fit our who-to-call sheet's channels, and what would its first issue hold?",
+     "evidence": "Keyword search 3 Dec 2026: 'trader joe' appears in no question or note; who-to-call printable live; F357 by-situation block made 3 Dec.",
+     "output": "A one-page draft for January in ops/proposals/ with every fact sourced, or 'not applied' with the reason.",
+     "why": "A printed sheet that is useful every month gets pinned and passed on in senior centers and building lobbies, which is reach we do not have to buy.",
+     "status": "open",
+     "added_utc": "2026-12-03T17:55Z",
+     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6"
+    },
+    {
+     "id": "F370",
+     "priority": 3,
+     "lever": "company: Southwest Airlines' plain fee …",
+     "question": "LEARN. COMPANY (big company: Southwest Airlines' public 'Transfarency' pages on fees). Read how it states what it does not charge and why customers believe it. Does our disclosure line and the guide's 'free, no referral fees' statement say the same thing as plainly at the moment a family decides whether to trust a link, and would a clearer wording fit the post and email texts (never the form, consent or privacy text)?",
+     "evidence": "Keyword search 3 Dec 2026: 'southwest' appears in no question or note; every prepared text ends with the same disclosure paragraph (growth.json ready, read 3 Dec).",
+     "output": "One wording change to the shared post and email disclosure pattern, or 'not applied' with the reason.",
+     "why": "A family deciding whether to click a stranger's link reads the disclosure as the trust signal; it should be as clear as the best fee promise in any industry.",
+     "status": "open",
+     "added_utc": "2026-12-03T17:55Z",
      "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6"
     }
    ],
