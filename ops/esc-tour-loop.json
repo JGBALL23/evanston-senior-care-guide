@@ -582,19 +582,34 @@
    "note": "3 Dec 2026: the BAP guide changed 3 Dec (package #154, online-application link) and is reviewed 25 Nov: held by the 28-day rule."
   },
   {
-   "id": "ACQ-459",
-   "task": "Verify the changes to evanston-who-to-call in PR #161 (commit 779b354 on claude/who-to-call-caregiver-help)",
+   "id": "ACQ-460",
+   "task": "Verify the changes to medicare-home-health-care in PR #162 (commit b230377 on claude/home-health-choose-agency)",
    "workstream": "search",
    "lane": "search",
    "source": "followup",
-   "key": "verify-live:evanston-who-to-call:779b354",
+   "key": "verify-live:medicare-home-health-care:b230377",
    "priority": 1,
-   "evidence": "PR #161, commit 779b354 (ACQ-418)",
+   "evidence": "PR #162, commit b230377 (ACQ-419)",
+   "expected_tour_acquisition_value": "quality gate before the change reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source by an independent reader; 'Reader check' lines and verdict added to ops/reviews/live/medicare-home-health-care.md",
+   "status": "ready",
+   "found_utc": "2026-12-03T06:31Z"
+  },
+  {
+   "id": "ACQ-461",
+   "task": "Verify the recommended additions to evanston-who-to-call in PR #161 (commit 515fc03 on claude/who-to-call-caregiver-help)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:evanston-who-to-call:515fc03",
+   "priority": 1,
+   "evidence": "PR #161, commit 515fc03 (ACQ-418, reader's recommended additions)",
    "expected_tour_acquisition_value": "quality gate before the change reaches families",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source by an independent reader; 'Reader check' lines and verdict added to ops/reviews/live/evanston-who-to-call.md",
    "status": "ready",
-   "found_utc": "2026-12-03T06:28Z"
+   "found_utc": "2026-12-03T06:32Z"
   }
  ],
  "completed": [
@@ -12485,6 +12500,30 @@
    },
    "done_utc": "2026-12-03T06:12Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-459",
+   "task": "Verify the changes to evanston-who-to-call in PR #161 (commit 779b354 on claude/who-to-call-caregiver-help)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:evanston-who-to-call:779b354",
+   "priority": 1,
+   "evidence": "PR #161, commit 779b354 (ACQ-418)",
+   "expected_tour_acquisition_value": "quality gate before the change reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source by an independent reader; 'Reader check' lines and verdict added to ops/reviews/live/evanston-who-to-call.md",
+   "status": "done",
+   "found_utc": "2026-12-03T06:28Z",
+   "result": "Independent reader agent (fresh context) checked every sentence commit 779b354 (PR #161) changed on evanston-who-to-call against its source pages, ran the quotation checker (1/1 FOUND, 13 cited pages readable) and re-read all numbers, hours and the $17,500 figure on 13 pages: 14 claims scope-checked, 0 scope defects, 0 corrections required; 'Corrections verified'. Two recommended additions (Emergency Assistance application route; notice and 80% HUD median income rules) were applied in commit 515fc03 and get one further reader check (verify-live:evanston-who-to-call:515fc03).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/evanston-who-to-call.md"
+   },
+   "verdicts": [
+    "Corrections verified (Reader: agent in cse_014eaiSduWK9vACKtGJNxG5o)"
+   ],
+   "done_utc": "2026-12-03T06:32Z"
   }
  ],
  "blocked": [],
@@ -12495,7 +12534,7 @@
   "picked": "ACQ-448 done, ACQ-449 done, ACQ-447 done, ACQ-450 done, ACQ-453 done, ACQ-454 done, ACQ-458 done, ACQ-417 done (#160), ACQ-452 done; added ACQ-451, 455, 456, 457 (waiting); ACQ-418, ACQ-419 ready for next session",
   "why": "Worked: monitor, SC5, package #159 cut and recut (+#160 inspection guide, two readers), 52 frontier answers, NSSC and Evanston Latinos list asks; stopped: time; resume: ACQ-418/419 ready"
  },
- "last_verified_action": "ACQ-452 done 2026-12-03T06:12Z: Done inside ACQ-417's commit 9ed1bc6 / PR #160 (one round per page): the six staffing measures and the weekend total-nurse-staffing measure quoted from CMS's T…",
+ "last_verified_action": "ACQ-459 done 2026-12-03T06:32Z: Independent reader agent (fresh context) checked every sentence commit 779b354 (PR #161) changed on evanston-who-to-call against its source pages, ran the quot…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -13372,12 +13411,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSduWK9vACKtGJNxG5o",
-   "utc": "2026-12-03T06:29Z",
+   "utc": "2026-12-03T06:32Z",
    "since_utc": "2026-12-03T06:16Z",
    "current": {
-    "what": "ACQ-459",
-    "since_utc": "2026-12-03T06:28Z"
-   }
+    "what": "ACQ-461",
+    "since_utc": "2026-12-03T06:32Z"
+   },
+   "deliverables": [
+    "verification:ops/reviews/live/evanston-who-to-call.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
@@ -18451,7 +18493,8 @@
     "open_prs": [
      156,
      157,
-     161
+     161,
+     162
     ],
     "owner_open": 2,
     "cooldown_until_utc": "2026-12-03T09:45Z",
