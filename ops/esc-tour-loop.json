@@ -1150,6 +1150,27 @@
    "found_utc": "2026-12-03T20:41Z",
    "not_before_utc": "2026-12-05T15:00Z",
    "note": "waits for ACQ-524 (same printable) to be in a merged or closed PR; one change to the checklist at a time"
+  },
+  {
+   "id": "ACQ-527",
+   "task": "Live-page link fix (from F529): the guide illinois-parent-unsafe-driving-family-report (live since package #159, 3 Dec 2026) tells a family how to ask the state to review a parent's driving but never says how the parent gets around afterwards. The live guide independent-living-evanston already has a sourced item 'Getting around without the car' (NITA reduced fare and Ride Free, Access Evanston $5 taxi coupons or matched transportation card, applications at City community centers). After the driving guide's 28-day window, a small review PR against main from current main adding one sentence or a RELATED entry that points the driving guide's reader to that section (re-read the City's Access Evanston page first; tests re-pinned only if one pins the list).",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-f529-driving-guide-rides-link",
+   "evidence": "Main 8bf3790 read 3 Dec 2026: build-guides.py entry illinois-parent-unsafe-driving-family-report has 0 mentions of ride, transport, taxi, Pace or township, and links only /guides/illinois-parent-refuses-to-move-guardianship/ and /guides/evanston-who-to-call/; independent-living-evanston holds the sourced 'Getting around without the car' item (sources read 6 Nov, audited 26 Nov 2026). Live URL answers 200 (curl, 3 Dec 2026). Guide went live with package #159 merged 3 Dec 2026, so it is inside the 28-day rule until 31 Dec.",
+   "expected_tour_acquisition_value": "A family that has just taken the car keys meets the next practical question (how will Mom get around) on the same site, keeping them on the path to care options and a tour instead of leaving to search again.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "priority": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "a tested review PR against main adding the link, every suite passing, reader check of any changed sentence; or a verdict with the reason",
+   "status": "waiting_on_data",
+   "not_before_utc": "2026-12-31T15:00Z",
+   "not_before": "28 days after the guide went live (3 Dec 2026)",
+   "score": 8.0,
+   "found_utc": "2026-12-03T20:52Z"
   }
  ],
  "completed": [
@@ -15019,9 +15040,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbp7ok2f66vpxhXNvZ",
-   "utc": "2026-12-03T20:51Z",
+   "utc": "2026-12-03T20:52Z",
    "since_utc": "2026-12-03T20:49Z",
-   "productive_min": 1
+   "productive_min": 2
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -21100,6 +21121,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T20:52Z",
+     "run": "cse_014eaiSbp7ok2f66vpxhXNvZ",
+     "key": "frontier-f529",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "Read 3 Dec 2026: main 8bf3790 build-guides.py (driving guide live via #159: no rides/transport/taxi/Pace mention; links only guardianship and who-to-call), independent-living-evanston's sourced 'Getting around without the car' item, live URL 200, Search Console read of 2 Dec (no driving/ride queries; guide postdates i…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T20:51Z",
      "run": "cse_014eaiSbp7ok2f66vpxhXNvZ",
      "key": "frontier-f526",
@@ -22733,17 +22765,6 @@
      "candidates": 1,
      "added": 0,
      "result": "F382 drop, 3 Dec 2026. Read: main _dist how-long-to-move-into-assisted-living-illinois (Short answer: Illinois sets no number of days; assessment no more than 120 days before admission per the IDPH rule; Supportive Living handled separately). The outside-view timeline a family needs is already one live page; Kahneman'…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T18:05Z",
-     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
-     "key": "frontier-f381",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "F381 drop, 3 Dec 2026. Read: Make read 2 Dec ('eps reporting' 3 impressions pos 64.3; 'senior living reporting' 4, pos 15.5); web results for 'eps reporting' senior Illinois (no Illinois program by that name: equal-pay filings, pension reports); main _dist: no page uses 'EPS'. Likely another state's Elder Protective S…",
      "verdict": "drop"
     }
    ],
@@ -32618,9 +32639,14 @@
      "evidence": "No note or question names senior drivers (grep 'senior driver' 0, 3 Dec 2026). Driving cessation is a common trigger for a move; F308 read medical rides, F479 PACE Cook County.",
      "output": "The note in ops/strategy/; a demand topic or task with evidence if the need is uncovered, or 'nothing to apply' with why.",
      "why": "Owner, 1 Dec 2026: 'be creative and look around'. A trigger moment the guide may not meet yet.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T20:50Z",
-     "added_by": "cse_014eaiSbp7ok2f66vpxhXNvZ"
+     "added_by": "cse_014eaiSbp7ok2f66vpxhXNvZ",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T20:52Z",
+     "run": "cse_014eaiSbp7ok2f66vpxhXNvZ",
+     "added": 1,
+     "result": "Read 3 Dec 2026: main 8bf3790 build-guides.py (driving guide live via #159: no rides/transport/taxi/Pace mention; links only guardianship and who-to-call), independent-living-evanston's sourced 'Getting around without the car' item, live URL 200, Search Console read of 2 Dec (no driving/ride queries; guide postdates it). Gap: the guide never says how a parent gets around after the keys. Added ACQ-527 (link fix PR after the 28-day window, 31 Dec). Note ops/strategy/F529-older-drivers.md."
     },
     {
      "id": "F530",
