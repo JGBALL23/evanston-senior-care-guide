@@ -517,25 +517,6 @@
    "found_utc": "2026-12-03T02:42Z",
    "not_before_utc": "2026-12-04T03:00Z",
    "note": "3 Dec (cse_014eaiSd49BhSq5BA8C72iLR): research done (ops/research/local-intent-search-2026-12-03.md): local searches are won by directories; /assisted-living-evanston/ already answers the cost query on-page and lacks only the list. Nursing-home rows ready from CMS data (8 in Evanston). Blocked: IDPH's assisted living list (llcs.dph.illinois.gov facility-lookup) will not load from this session (scripts answer 400 / ERR_BLOCKED_BY_ORB; curl gets only the shell); the open-data copy is from 2019. Tried: curl, Chromium via Playwright, data.illinois.gov, IDPH data catalog. Needs: the supervising session's Chrome to save the Evanston assisted living / shared housing / dementia-program rows to ops/research/idph-evanston-al-2026-12.csv; then the build runs unchanged. Title and link changes wait for the directory (the page's on-page answer to the one local query is already there)."
-  },
-  {
-   "id": "ACQ-446",
-   "task": "Add a contextual link to /assisted-living-evanston/ (anchor text 'Assisted living in Evanston, Illinois', the same RELATED card the cost, levels, independent living and inspection guides already carry) to the related-guide lists of home-care-or-assisted-living-illinois, nursing-homes-evanston and assisted-living-money-runs-out-illinois, as one small review PR against main from claude/al-evanston-internal-links; not the memory care guide (its related list is pending in package #154).",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "frontier-f147-al-evanston-internal-links",
-   "priority": 2,
-   "evidence": "Whitespark 2026 Local Search Ranking Factors (read 3 Dec 2026): top local organic factors include 'Geographic (City/Neighborhood) Keyword Relevance of Content' and 'Internal Linking Across Entire Website'. Main 700bc22: only 4 of 64 guides link /assisted-living-evanston/ in the body; the three named guides discuss choosing or paying for assisted living and do not. Make Search Console read 2 Dec: /assisted-living-evanston/ position 51.0, 'assisted living cost evanston il' position 74.2.",
-   "expected_tour_acquisition_value": "Moves the local page that carries the tour step up for Evanston searches by linking it from the guides where families compare assisted living; measured as the page's impressions and position in the next Make reads.",
-   "impact": 2,
-   "confidence": 3,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main open with the three RELATED entries added, build clean, every suite passes, PR number in planner/lanes[id=search]/open_prs",
-   "score": 6.0,
-   "status": "ready",
-   "found_utc": "2026-12-03T02:58Z"
   }
  ],
  "completed": [
@@ -12158,6 +12139,33 @@
    "lesson": "Guides are where search visitors land, and they carry neither a landing beacon nor a next step in the first two phone screens; the tag on the next-step link is the only way their clicks get counted.",
    "done_utc": "2026-12-03T02:55Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-446",
+   "task": "Add a contextual link to /assisted-living-evanston/ (anchor text 'Assisted living in Evanston, Illinois', the same RELATED card the cost, levels, independent living and inspection guides already carry) to the related-guide lists of home-care-or-assisted-living-illinois, nursing-homes-evanston and assisted-living-money-runs-out-illinois, as one small review PR against main from claude/al-evanston-internal-links; not the memory care guide (its related list is pending in package #154).",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-f147-al-evanston-internal-links",
+   "priority": 2,
+   "evidence": "Whitespark 2026 Local Search Ranking Factors (read 3 Dec 2026): top local organic factors include 'Geographic (City/Neighborhood) Keyword Relevance of Content' and 'Internal Linking Across Entire Website'. Main 700bc22: only 4 of 64 guides link /assisted-living-evanston/ in the body; the three named guides discuss choosing or paying for assisted living and do not. Make Search Console read 2 Dec: /assisted-living-evanston/ position 51.0, 'assisted living cost evanston il' position 74.2.",
+   "expected_tour_acquisition_value": "Moves the local page that carries the tour step up for Evanston searches by linking it from the guides where families compare assisted living; measured as the page's impressions and position in the next Make reads.",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main open with the three RELATED entries added, build clean, every suite passes, PR number in planner/lanes[id=search]/open_prs",
+   "score": 6.0,
+   "status": "dropped",
+   "found_utc": "2026-12-03T02:58Z",
+   "result": "Built and tested the change (LOCAL_AL_GUIDES + home-care-or-assisted-living-illinois, nursing-homes-evanston, assisted-living-money-runs-out-illinois; build clean, test.js 768/768, every tools suite passes), but check-guides.js line 1575 pins the exact LOCAL_AL list (3 checks fail: 'local assisted living link' must be 0 on every other guide). The procedure re-pins an assertion only for a sourced correction or figure refresh, not for an improvement, so no commit and no PR; nothing pushed. The gain is small (the nav already links the page from every page; 4 guides carry the line), so it is not worth a lettered decision; noted for the supervising session, which may extend the list in check-guides.js and build-guides.py together if it wants the links.",
+   "deliverable": {
+    "type": "verdict",
+    "ref": "check-guides.js:1575"
+   },
+   "lesson": "The local assisted-living line is governed by a pinned list in check-guides.js (LOCAL_AL); extending it is a gate change, not a worker change.",
+   "done_utc": "2026-12-03T03:00Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -12168,7 +12176,7 @@
   "picked": "ACQ-441 done",
   "why": "Worked: SC3 scout run on the 2 Dec Search Console read, 0 new candidates; stopped: no-worthwhile-work; resume: frontier question 04:44Z, package cut 05:00Z"
  },
- "last_verified_action": "ACQ-445 done 2026-12-03T02:55Z: ops/research/path-to-tour-2026-12-03.md: phone walk (iPhone 13, live, 3 Dec) of home, /assisted-living-evanston/ and the Medicare, cost and VA guides: first sc…",
+ "last_verified_action": "ACQ-446 dropped 2026-12-03T03:00Z: Built and tested the change (LOCAL_AL_GUIDES + home-care-or-assisted-living-illinois, nursing-homes-evanston, assisted-living-money-runs-out-illinois; build cl…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -13026,13 +13034,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd49BhSq5BA8C72iLR",
-   "utc": "2026-12-03T02:58Z",
+   "utc": "2026-12-03T03:00Z",
    "since_utc": "2026-12-03T02:27Z",
-   "productive_min": 33,
+   "productive_min": 36,
    "deliverables": [
     "publish_pr:#154",
     "research_report:ops/research/high-intent-referrers-2026-12-03.md",
-    "pr:#155"
+    "pr:#155",
+    "verdict:check-guides.js:1575"
    ]
   },
   "monitor": {
