@@ -176,3 +176,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F374 (3 Dec 2026): Ann Handley, Everybody Writes; watch (her free pages do not carry the writing rules; the hub page's short answer is under the 28-day rule, PJ01).
 - F366 (3 Dec 2026): Airbnb's host guidance on answering inquiries; drop (fast prepared first replies already exist: ops/proposals/first-reply-to-tour-request.md, L04; anything about timing on the site would promise for Westminster Place).
 - F370 (3 Dec 2026): Southwest's 'Transfarency' fee promise; drop (the page no longer exists, 404; our disclosure wording is fixed by procedure step 8c and already states the no-fee fact in one plain sentence).
+- F375 (3 Dec 2026): Hopkins, keyed test campaigns; act (P-LF-1207-B vs P-EDG-1212: same hook, list vs paragraph).
