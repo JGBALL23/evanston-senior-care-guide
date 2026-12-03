@@ -295,13 +295,13 @@
   },
   {
    "id": "ACQ-421",
-   "task": "Add two sourced sentences to the live guide illinois-medicaid-long-term-care: HFS's 'There is no penalty for applying, even if you are not found eligible.' and 'The Application for Benefits Eligibility (ABE) at ABE.Illinois.gov is the State of Illinois' Official website for applying for and managing Medical, SNAP and Cash benefits.'; review PR in a free live-page slot, reader-checked ALSO in the same commit (added 3 Dec 2026, F185; one round per page): in 'How to apply', one sourced passage for an adult child applying for a parent, from the ABE application page (abe.illinois.gov/access/jsp/access/ABApplyWithoutAccount.jsp, read 3 Dec 2026): 'An approved representative means you give permission for this person (1) to sign your application for you, (2) to receive official information about this application, and (3) to act for you on all matters with this agency. It is not necessary to be an Approved Representative to help someone complete this application to apply for benefits.' and, scoped as the page scopes it, that an applicant who is 'mentally and physically able to apply' and wants someone else to apply 'must attach a written statement that gives the person permission'.",
+   "task": "Add two sourced sentences to the live guide illinois-medicaid-long-term-care: HFS's 'There is no penalty for applying, even if you are not found eligible.' and 'The Application for Benefits Eligibility (ABE) at ABE.Illinois.gov is the State of Illinois' Official website for applying for and managing Medical, SNAP and Cash benefits.'; review PR in a free live-page slot, reader-checked ALSO in the same commit (added 3 Dec 2026, F185; one round per page): in 'How to apply', one sourced passage for an adult child applying for a parent, from the ABE application page (abe.illinois.gov/access/jsp/access/ABApplyWithoutAccount.jsp, read 3 Dec 2026): 'An approved representative means you give permission for this person (1) to sign your application for you, (2) to receive official information about this application, and (3) to act for you on all matters with this agency. It is not necessary to be an Approved Representative to help someone complete this application to apply for benefits.' and, scoped as the page scopes it, that an applicant who is 'mentally and physically able to apply' and wants someone else to apply 'must attach a written statement that gives the person permission'. ALSO IN THE SAME COMMIT (from F309, 3 Dec 2026; and do ACQ-468 in this same commit too, ONE CHECK rule: one task, one commit, one reader check for every addition on this page): a short section answering 'Does my parent's house or savings count?', which the guide never answers. Source: HFS rule 89 Ill. Adm. Code 120.381 'Exempt Resources' (read 3 Dec 2026 on ftp.ilga.gov; Source: amended at 49 Ill. Reg. 3055, effective 26 Feb 2025): (a)(1)(A) homestead property is exempt while it is the principal place of residence; (a)(1)(B) 'If a person (and spouse, if any) moves out of his or her home without the intent to return, the home is no longer exempt'; 'If a person leaves his or her home to live in a long term care facility, the property is considered exempt, irrespective of the person's intent to return, as long as a spouse or dependent relative of the eligible person continues to live there'; equity in the former home counts 'effective with the first day of the month following the month it is no longer his or her principal place of residence'. And 89 Ill. Adm. Code 120.382(a)(1): '$17,500 for a single person or married couple' is disregarded (AABD MANG). Before writing, read 89 IAC 120.385 (equity value) and check whether Illinois applies a home equity limit for long-term care, quoting only what the rules say; scope every sentence (single parent vs spouse at home; nursing home vs Supportive Living) and link the estate recovery guide for what happens after death. Cite ftp.ilga.gov / ilga.gov only.",
    "workstream": "search",
    "lane": "search",
    "source": "plan",
    "key": "improve:medicaid-ltc-apply-no-penalty",
    "priority": 2,
-   "evidence": "ops/strategy/F81-hfs-medicaid-customer-guide.md: HFS Medicaid Customer Guide apply and manage pages read 2 Dec 2026; ABE application page (abe.illinois.gov), Approved Representative section and signature terms, read 3 Dec 2026 (F185)",
+   "evidence": "ops/strategy/F81-hfs-medicaid-customer-guide.md: HFS Medicaid Customer Guide apply and manage pages read 2 Dec 2026; ABE application page (abe.illinois.gov), Approved Representative section and signature terms, read 3 Dec 2026 (F185) | F309 3 Dec 2026: 89 IAC 120.381 and 120.382 read on ftp.ilga.gov; the live guide (reviewed 25 Nov) has no asset or home section (headings checked).",
    "expected_tour_acquisition_value": "families unsure whether a parent qualifies are told by the state to apply and where; keeps the Medicaid path open for families choosing care",
    "impact": 3,
    "confidence": 4,
@@ -14268,9 +14268,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScRfyH4YksxzjLfbN7",
-   "utc": "2026-12-03T10:25Z",
+   "utc": "2026-12-03T10:26Z",
    "since_utc": "2026-12-03T09:45Z",
-   "productive_min": 31,
+   "productive_min": 32,
    "deliverables": [
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md"
@@ -20020,6 +20020,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T10:26Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "key": "frontier-f309",
+     "avenue": "frontier",
+     "lane": "search",
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: read 89 IAC 120.381 (home exempt while principal residence; not exempt once moved out without intent to return; exempt in a facility regardless of intent while a spouse or dependent relative lives there) and 120.382 ($17,500 disregard) on ftp.ilga.gov. The live Medicaid LTC guide has no asset or home secti…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T10:25Z",
      "run": "cse_014eaiScRfyH4YksxzjLfbN7",
      "key": "frontier-f308",
@@ -21649,17 +21660,6 @@
      "added": 0,
      "result": "Read 3 Dec 2026: Google's spam policies (scaled content abuse, scraping, doorway, thin affiliation), its guidance on generative AI content (updated 1 Dec 2026) and the 2023 AI-content FAQ. Byline (named author, AI disclosure, /sourcing/ link) matches the Who/How/Why guidance; the reader and duplicate rules are the val…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T05:07Z",
-     "run": "cse_014eaiSen4rNcMdnXbztr96W",
-     "key": "frontier-f167",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "Read 3 Dec 2026: Evanston Sunrise Lions Club's e-Clubhouse home and Club Projects pages (meets every 3rd Wednesday 6:30 PM at a Skokie restaurant; projects are vision and hearing collection drives, drop-off at the Levy Senior Center; no speaker route stated; its Contact Us page answers 404): DROP as a talk room (no ro…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -27822,6 +27822,23 @@
      "run": "cse_014eaiScRfyH4YksxzjLfbN7",
      "added": 1,
      "result": "3 Dec 2026: read HFS 'Medical Transportation (Non-Emergency)': managed-care members call the number on the card; fee-for-service via netspap.com / Transdev 877-725-0569 (provider list, no scheduling); MCO lookup 1-855-828-4995. No live guide answers how a Medicaid resident gets to appointments. Queued ACQ-494 (Supportive Living guide, position 7.0), waiting for a live-page slot from 6 Dec. Note ops/strategy/F308-medical-rides.md."
+    },
+    {
+     "id": "F309",
+     "priority": 2,
+     "lever": "teacher: HFS rule on exempt resources (…",
+     "question": "LEARN. TEACHER (field not yet read: HFS's exempt-resources rule). Read 89 Ill. Adm. Code 120.381 and 120.382 on ftp.ilga.gov: when does a parent's home count as an asset for Illinois Medicaid long-term care, and what is the resource disregard? Does illinois-medicaid-long-term-care answer 'will we have to sell Mom's house to qualify?'",
+     "evidence": "Keyword search of planner/frontier 3 Dec 2026: 'intent to return', 'home exemption' and 'exempt home' appear in no question; the live guide's headings (checked 3 Dec) have no asset or home section; the estate recovery guide covers only what happens after death.",
+     "output": "A sourced section on the live guide as a review PR, or 'nothing to apply' with the reason.",
+     "why": "Whether the house must be sold is the first money question families ask when a parent may need a nursing home.",
+     "status": "explored",
+     "added_utc": "2026-12-03T10:26Z",
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T10:26Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "added": 0,
+     "result": "3 Dec 2026: read 89 IAC 120.381 (home exempt while principal residence; not exempt once moved out without intent to return; exempt in a facility regardless of intent while a spouse or dependent relative lives there) and 120.382 ($17,500 disregard) on ftp.ilga.gov. The live Medicaid LTC guide has no asset or home section. Folded into ACQ-421 (4 Dec; to be one commit with ACQ-468). Note ops/strategy/F309-medicaid-home-and-assets.md."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
