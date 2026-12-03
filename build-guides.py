@@ -12879,12 +12879,17 @@ GUIDES = [
                 "847-448-4311 to arrange their free removal, scheduled separately. It "
                 "also says there are limits to the number of special pick-ups that can "
                 "be scheduled each day, so book well before the move-out.</p>",
-                "<p>For paint, cleaning products and other household chemicals, the "
+                "<p>For oil-based or aerosol paint, cleaning products and other "
+                "household chemicals, the "
                 "City&rsquo;s Special Collection Services page says: &ldquo;The City of "
                 "Evanston does NOT collect hazardous waste materials.&rdquo; It points "
                 "residents to collection sites around Chicagoland provided by the "
                 "Illinois Environmental Protection Agency, and lists them with their "
-                "days and hours; check with the site before you go.</p>",
+                "days and hours; check with the site before you go. Those sites do "
+                "not take latex paint: the page says the Illinois EPA recommends using "
+                "it up or drying it out by stirring in kitty litter, shredded paper or "
+                "sand, and that residents can then throw the dried paint out in the "
+                "trash.</p>",
                 "<p>These rules are the City of Evanston&rsquo;s. If your parent "
                 "lives in another town, ask that town or its waste hauler.</p>",
             ]),
