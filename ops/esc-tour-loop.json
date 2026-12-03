@@ -13751,7 +13751,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSehRZVPBhsE8EPdaa6",
-   "utc": "2026-12-03T07:10Z",
+   "utc": "2026-12-03T07:11Z",
    "since_utc": "2026-12-03T06:46Z",
    "productive_min": 7,
    "deliverables": [
@@ -19422,6 +19422,28 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T07:11Z",
+     "run": "cse_014eaiSehRZVPBhsE8EPdaa6",
+     "key": "frontier-f244",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: read The Hartford/MIT AgeLab 'We Need to Talk: Family conversations with older drivers' (PDF, (c) July 2025, Easterseals-hosted copy; pp. 1-9 read: messenger choice, reactions, openers, timing, preparation, alternatives). Mechanism: choose the messenger the driver prefers (57% of married drivers: spouse fi…",
+     "verdict": "act"
+    },
+    {
+     "utc": "2026-12-03T07:10Z",
+     "run": "cse_014eaiSehRZVPBhsE8EPdaa6",
+     "key": "frontier-f243",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 4,
+     "added": 0,
+     "result": "3 Dec 2026: read Shirley Ryan AbilityLab's Chicago-area driver rehabilitation list (reviewed 24 Jul 2026: Alexian Brothers Elk Grove Village, Chicago Lighthouse, Marianjoy Wheaton, Rush Chicago, Strive Lombard, VA Hines; none in Evanston, Skokie, Glenview or the North Shore; phone only, no email), web results for Nort…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T07:04Z",
      "run": "cse_014eaiSehRZVPBhsE8EPdaa6",
      "key": "frontier-f242",
@@ -21043,28 +21065,6 @@
      "added": 0,
      "result": "Tried 3 Dec 2026: web search 'Evanston IL wedding venue schedule a tour' returns marketplaces (Zola, The Knot, WeddingWire, Here Comes The Guide), not venues' own pages; The Knot listing refused (HTTP 403); The Woman's Club of Evanston's own site did not answer from here (connection failed). No venue's own visit page …",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T00:05Z",
-     "run": "cse_014eaiSefhcnKu5jfAwCB111",
-     "key": "frontier-f101",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: journeycare.org contact pages (Seasons referral/contact pages 404 from here); main app.js tour confirmation text. Mechanism: family chooses written answer or call, phone beside the form. Applying it changes the tour form's fields/confirmation (owner-only by ROLE AND LIMITS): watch, reopens only on Jos…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T00:04Z",
-     "run": "cse_014eaiSefhcnKu5jfAwCB111",
-     "key": "frontier-f98",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: Purdue OWL 'The Inverted Pyramid' (Poynter refused); main short answers of does-medicare-pay-for-senior-care, va-caregiver-support-program, illinois-benefit-access-program; IDoA license-plate-discount page. Nothing to apply: all three lead with the direct answer; the plate discount amount is not on th…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -26112,9 +26112,14 @@
      "evidence": "92 Ill. Adm. Code 1030.16(l)(3) lets the Medical Advisory Board require 'a driving assessment conducted by a driver rehabilitation specialist' (read 3 Dec 2026); referrer lists in growth.json name no driving program.",
      "output": "Verdict per program (act, watch, drop); for an act, one referrer entry and an email text in ops/proposals (never a Gmail-connector draft).",
      "why": "Reach: these clinicians speak with families exactly when a parent may stop driving and home may stop working.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T07:00Z",
-     "added_by": "cse_014eaiSehRZVPBhsE8EPdaa6"
+     "added_by": "cse_014eaiSehRZVPBhsE8EPdaa6",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T07:10Z",
+     "run": "cse_014eaiSehRZVPBhsE8EPdaa6",
+     "added": 0,
+     "result": "3 Dec 2026: read Shirley Ryan AbilityLab's Chicago-area driver rehabilitation list (reviewed 24 Jul 2026: Alexian Brothers Elk Grove Village, Chicago Lighthouse, Marianjoy Wheaton, Rush Chicago, Strive Lombard, VA Hines; none in Evanston, Skokie, Glenview or the North Shore; phone only, no email), web results for Northwestern Medicine Marianjoy and Ascension Alexian Brothers (physician's order required; behind-the-wheel part out of pocket at Alexian), and the old NorthShore driving page (now redirects to an Endeavor Health physiatry page that did not answer). DROP as referrers: clinical progr…"
     },
     {
      "id": "F244",
@@ -26124,9 +26129,14 @@
      "evidence": "The driving guide (#163) says what the state can do but not how to raise it with a parent; post texts in growth.json have no driving topic.",
      "output": "A post text for the driving guide in growth.json (held until #163 is live) or a sentence for the guide's next review round, or 'nothing to apply'.",
      "why": "A family that cannot start the conversation will not read the rules; the first step is the talk.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T07:00Z",
-     "added_by": "cse_014eaiSehRZVPBhsE8EPdaa6"
+     "added_by": "cse_014eaiSehRZVPBhsE8EPdaa6",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T07:11Z",
+     "run": "cse_014eaiSehRZVPBhsE8EPdaa6",
+     "added": 0,
+     "result": "3 Dec 2026: read The Hartford/MIT AgeLab 'We Need to Talk: Family conversations with older drivers' (PDF, (c) July 2025, Easterseals-hosted copy; pp. 1-9 read: messenger choice, reactions, openers, timing, preparation, alternatives). Mechanism: choose the messenger the driver prefers (57% of married drivers: spouse first; those living alone: doctor, adult child or close friend; police last), start early, praise self-limiting, plan rides. Applied the same session: banked post text P-DRIVE-1 in growth.json pairing the 2026 Illinois law with the messenger finding, held until the driving guide (#…"
     },
     {
      "id": "F245",

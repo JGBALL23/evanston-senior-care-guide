@@ -171,7 +171,6 @@
   ]
  },
  "log": [
-  "2026-11-22T12:08Z tour engine: no org replies (inbox: app notices, promos); 0 genuine visitors in latest metrics; both post texts already ready; referral sources already searched produced no fit; brief set; no action",
   "2026-11-22T18:10Z tour engine: no org replies (inbox: Nextdoor digests, app notices); 0 genuine visitors 16:25-17:25Z; P-1120-01 marked shipped, P-1122-01 already ready (now Mon 15:00Z); Morton Grove and Niles senior services already contacted; no action",
   "2026-11-23T00:26Z loop worker: Open Communities email draft (em-1122a) ready for operator, from ACQ-027 ACT; not sent",
   "2026-11-28T00:25Z worker cse_014eaiSeLUyuyJkYCTLw4xJi: PJ03 four-week Facebook calendar (30 Nov-26 Dec, 15 posts, cap-checked) with per-post results and two prepared texts at research/facebook-four-week-calendar.md on drafts c808dca; first slot Mon 30 Nov Rogers Park News (Medicare topic, sources). For the operator to schedule; nothing posted.",
@@ -210,7 +209,8 @@
   "2026-12-03T05:30Z worker F197: P-EDG-1205-B gains one sourced MOON sentence (CMS fact sheet)",
   "2026-12-03T05:38Z worker F212: followup-north-shore-senior-center.md (em-1130x, unsent) now asks to be considered for NSSC's 'Helpful Websites for Family Members and Caregivers' list, which already lists outside sites",
   "2026-12-03T05:48Z worker F223: P-JAN-MAOEP banked for January 2027 (Medicare Advantage Open Enrollment Period in Medicare's words)",
-  "2026-12-03T05:48Z worker F224: email text ready for Evanston Latinos' community resources list (em-1203l)"
+  "2026-12-03T05:48Z worker F224: email text ready for Evanston Latinos' community resources list (em-1203l)",
+  "2026-12-03 worker F244: banked post text P-DRIVE-1 for the driving guide (#163), usable once it is live"
  ],
  "ready": [
   {
@@ -1053,6 +1053,20 @@
    "domain_sha256": "591bfe88c880df96",
    "file": "ops/proposals/evanston-latinos-resource-list.md",
    "note": "F224 (3 Dec): the organization's Resources page invites additions by email; dup-checked 3 Dec (Gmail in:sent: none); English-only limit stated; send from Gmail's own window, never a connector draft; counts toward the 5-a-day email limit"
+  },
+  {
+   "type": "post_text",
+   "action_id": "P-DRIVE-1",
+   "for": "operator",
+   "status": "banked",
+   "venue": "Evanston, Skokie or North Shore caregiver/neighbourhood groups on the posting plan (operator's choice)",
+   "not_before_utc": null,
+   "use_when": "Only after the driving guide is live: ops/live.json main includes the merge of PR #159 (fourth cut, #163) and /guides/illinois-parent-unsafe-driving-family-report/ answers 200. Inside the group spacing and the 7-in-7 cap. Replace <tag> with fb-<group>-<MMDD>.",
+   "tag_rule": "fb-<group>-<MMDD> with the posting date",
+   "hook": "new Illinois law (PA 104-0169, in force 1 Jul 2026) plus the messenger finding of The Hartford/MIT AgeLab guide (F244)",
+   "source": "F244, ESCG worker cse_014eaiSehRZVPBhsE8EPdaa6, 2026-12-03",
+   "text": "For Evanston families quietly worried about a parent's driving: two things changed this year that most people have not heard about. Since July 1, 2026, Illinois law lets an immediate family member (the law says “spouse, parent, grandparent, sibling, or child”) ask the Secretary of State to review a driver whose medical condition affects their driving. The request has to be in writing and signed: “The Secretary may not accept or act on anonymous reports.” It can lead to a driving test or a request for a doctor's report, not an automatic loss of the licence. The same law moved the in-person renewal to age 79 and the required road test to 87. Before any of that, a conversation usually works better, and who starts it matters: in The Hartford and MIT AgeLab's family guide, most married drivers said they would rather hear it first from their spouse, and people living alone from their doctor, an adult child or a close friend. I put the rules, what happens after a request, and the renewal ages on one free page; it asks for nothing.\n\nSources: 625 ILCS 5/6-911 (ilga.gov); The Hartford/MIT AgeLab, We Need to Talk (July 2025).\n\nDisclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.\n\nhttps://evanstonseniorcareguide.com/guides/illinois-parent-unsafe-driving-family-report/?ref=<tag>",
+   "checks": "Read 3 Dec 2026: ftp.ilga.gov 625 ILCS 5/6-911 (both quotations word for word; Source P.A. 104-169, eff. 7-1-26) and 6-109(c) (79 in person, 87 demonstration, for renewals with a clean record); 92 Ill. Adm. Code 1030.15/1030.16 (re-test or medical report). The Hartford/MIT AgeLab 'We Need to Talk' PDF, (c) July 2025, p. 4: '57 percent of married drivers prefer to first hear from their spouse about driving concerns. Older drivers who live alone prefer to talk to their doctors, adult children or a close friend.' Paraphrased, not quoted. No Westminster Place claim beyond the standard disclosure."
   }
  ]
 }
