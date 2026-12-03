@@ -179,3 +179,5 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F375 (3 Dec 2026): Hopkins, keyed test campaigns; act (P-LF-1207-B vs P-EDG-1212: same hook, list vs paragraph).
 - F376 (3 Dec 2026): Gladwell, connectors and mavens; drop (the Law of the Few draws on the same weak-tie and opinion-leader research answered today in F356 and F358; the maven roles near Evanston are already on the map).
 - F378 (3 Dec 2026): Zinsser, clutter; watch (no readable copy of the chapter from here; the longest post text is now in the F375 keyed test and must stay unchanged).
+- F379 (3 Dec 2026): GoGoGrandparent; drop (a paid service whose partner pages sell to communities, health systems and governments; no resource list for local guides, contact through demo forms).
+- F377 (3 Dec 2026): Warby Parker home try-on; drop (warbyparker.com refused the request, 403; our first steps are already free and commit to nothing: the assessment asks for no name, email or phone, the checklist and who-to-call sheet are free downloads).

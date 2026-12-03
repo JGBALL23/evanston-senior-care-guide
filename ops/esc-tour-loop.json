@@ -14466,7 +14466,7 @@
    "holder": "cse_014eaiSdVmJKE6g4NmuriKa6",
    "utc": "2026-12-03T18:04Z",
    "since_utc": "2026-12-03T17:42Z",
-   "productive_min": 23
+   "productive_min": 25
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -20363,6 +20363,28 @@
     {
      "utc": "2026-12-03T18:04Z",
      "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "key": "frontier-f377",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "F377 drop, 3 Dec 2026. Tried warbyparker.com/home-try-on (HTTP 403; not retried). The verdict rests on our own live pages (read today in F364/F362): the six-question assessment says it asks for no name, no email and no phone number and runs in the browser; the tour checklist and the who-to-call sheet are free printabl…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-03T18:04Z",
+     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "key": "frontier-f379",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "F379 drop, 3 Dec 2026. Read: gogograndparent.com home (site map), /location/chicago (service description for Chicago neighbourhoods, phone booking), /for-business/senior-living (sells a partner portal to communities; 'Schedule a Demo' form), /member-perks and /resources (navigation only), /partners 404. No page lists …",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-03T18:04Z",
+     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
      "key": "frontier-f378",
      "avenue": "frontier",
      "lane": null,
@@ -21975,28 +21997,6 @@
      "added": 0,
      "result": "Read 3 Dec 2026: cityofevanston.org Age-Friendly Business Initiative page and its Wufoo Age-Friendly Business Checklist (Tier I questions: seating to rest, background noise, courteous handling of concerns, staff speaking to the customer, senior discounts) and its feedback survey link ('Age-Friendly Business Feedback S…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T06:14Z",
-     "run": "cse_014eaiSen4rNcMdnXbztr96W",
-     "key": "frontier-f234",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: City of Evanston Premise Alert Program page: a 'confidential computer-aided dispatch (CAD) database designed to enhance the safety of people with disabilities'; families or caregivers can submit information 'at no cost'; mandated by law since 28 Aug 2009; forms at the police department, all fire stati…",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T06:13Z",
-     "run": "cse_014eaiSen4rNcMdnXbztr96W",
-     "key": "frontier-f233",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "3 Dec 2026: the Eldercare Locator's housing booklet is 'Housing Options for Older Adults: A Guide for Making Housing Decisions' (listed on eldercare.acl.gov's Housing Options topic page, per search), but no copy on eldercare.acl.gov itself was found; the PDFs that surfaced are on third-party hosts (a Virginia director…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -29296,9 +29296,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'warby' and 'home try-on' appear in no question or note.",
      "output": "A candidate for PJ05 under the 30-visitor rule, or 'not applied' with the reason.",
      "why": "A step that costs nothing and commits to nothing is the one a hesitant family takes first.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T18:02Z",
-     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6"
+     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T18:04Z",
+     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "added": 0,
+     "result": "F377 drop, 3 Dec 2026. Tried warbyparker.com/home-try-on (HTTP 403; not retried). The verdict rests on our own live pages (read today in F364/F362): the six-question assessment says it asks for no name, no email and no phone number and runs in the browser; the tour checklist and the who-to-call sheet are free printables. The first step is already small, free and reversible; nothing to apply."
     },
     {
      "id": "F378",
@@ -29325,9 +29330,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'gogograndparent' appears in no question or note.",
      "output": "A verdict (act with one prepared handoff, watch or drop).",
      "why": "Families who set up rides for a parent are the adult children at the moment care needs grow.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T18:02Z",
-     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6"
+     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T18:04Z",
+     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "added": 0,
+     "result": "F379 drop, 3 Dec 2026. Read: gogograndparent.com home (site map), /location/chicago (service description for Chicago neighbourhoods, phone booking), /for-business/senior-living (sells a partner portal to communities; 'Schedule a Demo' form), /member-perks and /resources (navigation only), /partners 404. No page lists local guides or senior services; routes are sales forms. Not a referral route for a free guide."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
