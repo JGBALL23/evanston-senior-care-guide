@@ -14798,7 +14798,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T19:45Z",
+   "utc": "2026-12-03T19:46Z",
    "since_utc": "2026-12-03T18:09Z",
    "productive_min": 100,
    "deliverables": [
@@ -20739,6 +20739,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T19:46Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f459",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "3 Dec 2026: web search listed cityofevanston.org/government/social-media-comment-policy and /how-to/social-media; both 404 to web fetch today; an old ICMA example of Evanston guidelines not used as current. Accounts not opened (need a social session). Nothing applied. Reopen when the City's comment policy is readable.…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-03T19:45Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f458",
@@ -22371,17 +22382,6 @@
      "added": 1,
      "result": "3 Dec 2026: read HFS 'Medical Transportation (Non-Emergency)': managed-care members call the number on the card; fee-for-service via netspap.com / Transdev 877-725-0569 (provider list, no scheduling); MCO lookup 1-855-828-4995. No live guide answers how a Medicaid resident gets to appointments. Queued ACQ-494 (Support…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T10:24Z",
-     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
-     "key": "frontier-f307",
-     "avenue": "frontier",
-     "lane": "search",
-     "candidates": 0,
-     "added": 0,
-     "result": "3 Dec 2026: searched for HFS adult dental and vision pages; found only statute excerpts (305 ILCS 5/5-5, P.A. 102-0043 eyeglasses one pair every two years), nothing on residents of care settings or current HFS practice. Off the care decision; drop. Note ops/strategy/F307-medicaid-dental-vision.md.",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -31075,9 +31075,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'social media policy', 'instagram' and the City's or Levy Center's social accounts appear in no question and no note in ops/strategy (contents checked); the City's newsletters (ward and Levy e-News) were read, its social accounts were not.",
      "output": "A dated rule line in ops/strategy/inspect-log.md (what is allowed and by whom), or 'not applied' with the reason.",
      "why": "REACH: the City's senior-services posts reach older residents and their families; whether a resource can travel there depends entirely on its published rules.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T19:41Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T19:46Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 0,
+     "result": "3 Dec 2026: web search listed cityofevanston.org/government/social-media-comment-policy and /how-to/social-media; both 404 to web fetch today; an old ICMA example of Evanston guidelines not used as current. Accounts not opened (need a social session). Nothing applied. Reopen when the City's comment policy is readable. Note ops/strategy/F459-city-social-media-rules.md."
     },
     {
      "id": "F460",
@@ -31137,6 +31142,18 @@
      "why": "A visitor who doubts the site in the first seconds neither passes it on nor asks for a visit.",
      "status": "open",
      "added_utc": "2026-12-03T19:45Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F465",
+     "priority": 3,
+     "lever": "company: Central Street Neighbors Assoc…",
+     "question": "LEARN. COMPANY (the Central Street Neighbors Association's own public site, centralstreetneighbors.com, read as a north Evanston resident and as the adult child of one): what does it publish (news posts, passed-along notices from other organizations, a newsletter), whose notices does it pass along and on what terms, and is there a published route (an email or a submission rule) by which a free, non-commercial local resource could be suggested? Public pages only; nothing is sent.",
+     "evidence": "Keyword search 3 Dec 2026: 'central street' appears once in passing in the loop file and in no note in ops/strategy (contents checked); a 3 Dec web search showed the association passing along an Evanston RoundTable survey to its members, i.e. it relays other organizations' notices. Neighborhood associations were mentioned in F360 (Putnam) but this one was not read.",
+     "output": "An organization added to the referral map with its route, one email text for the operator if a route is published, or 'not applied' with the reason.",
+     "why": "REACH: a neighborhood association that relays notices reaches many older homeowners in north Evanston directly, by name of their own street.",
+     "status": "open",
+     "added_utc": "2026-12-03T19:46Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
     }
    ],
