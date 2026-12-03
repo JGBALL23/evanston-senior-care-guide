@@ -914,6 +914,25 @@
    "status": "ready",
    "priority": 2,
    "found_utc": "2026-12-03T18:54Z"
+  },
+  {
+   "id": "ACQ-512",
+   "task": "In ops/proposals/first-reply-to-tour-request.md (Joseph's own templates, never sent by the worker), add one optional fill-in line to the email template after 'I read every inquiry myself': 'You wrote [one thing from their message, in their words, not about anyone's health]; [one honest sentence that answers it, or names who can].' Rules line unchanged; no promise of a tour, time, price or availability for Westminster Place; nothing from any real inquiry written into the repository. Mark the change with the date and F429.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "plan",
+   "key": "frontier-F429-first-reply-specific-line",
+   "evidence": "Frontier F429, 3 Dec 2026: Will Guidara's TED talk as quoted by CNBC (22 Nov 2022): 'So often, we have such long to-do lists that we aren't able to slow down enough to actually listen to the people around us'; 'one size fits one'; the hot dog made for one table after something the guests said. Our first-reply email template (ops/proposals/first-reply-to-tour-request.md, 1 Dec 2026) answers only '[their interest]'; the thank-you pattern for referrers (F367) already has a specific fill-in. The file is not a ready growth item, so the worker did not edit it under the study-block limits.",
+   "expected_tour_acquisition_value": "a family that writes through the form hears back about the thing it actually said, which makes the next step (passing details on for a visit) more likely; applies to the first tour request",
+   "impact": 2,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "the template carries the optional line with its date and source, the rules section is unchanged, and validate passes",
+   "score": 4.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-03T19:16Z"
   }
  ],
  "completed": [
@@ -14665,9 +14684,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T19:15Z",
+   "utc": "2026-12-03T19:16Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 65,
+   "productive_min": 67,
    "deliverables": [
     "publish_pr:PR #169",
     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
@@ -20606,6 +20625,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T19:16Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f429",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 1,
+     "result": "3 Dec 2026: read CNBC (22 Nov 2022) for Guidara's quoted TED-talk sentences (listen to the people around us; 'one size fits one'; the hot dog for one table); book and TED transcript not read. Thank-you pattern (F367) already starts from the specific thing a referrer did; first-reply-to-tour-request template answers on…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T19:15Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f428",
@@ -22237,16 +22267,6 @@
      "candidates": 3,
      "added": 0,
      "result": "3 Dec 2026: Google suggestions for the move-in stage ('how to help parent adjust to assisted living' 2, 'what to bring to assisted living' 8+, dementia move-telling and downsizing 0); main and drafts guides and DEMAND.md searched (no move-in, adjustment or downsizing page). 'What to bring' and 'adjusting' fold into AC…"
-    },
-    {
-     "utc": "2026-12-03T09:23Z",
-     "run": "cse_014eaiSbmDfvsNvz8nFdjTGV",
-     "key": "quality-audit-home-care-or-assisted-living",
-     "avenue": "quality",
-     "lane": null,
-     "candidates": 1,
-     "added": 1,
-     "result": "3 Dec 2026: no live packet existed for home-care-or-assisted-living-illinois; audited as ACQ-485 against all 9 cited pages read today (Medicare.gov x2, IDoA x2, IDPH FAQ, HFS x2, CareScout PDF). Verdict holds, 12 quotations and 12 claims in scope."
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -30430,9 +30450,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'guidara' and 'unreasonable hospitality' appear in no question and no note in ops/strategy (contents checked); Danny Meyer is mentioned once in passing, never read.",
      "output": "One of the two proposal files edited with a fill-in line for a specific detail, or 'not applied' with the reason.",
      "why": "REACH: the first organization that replies is our first referrer; what it retells about us decides whether it refers again.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T19:09Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T19:16Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 1,
+     "result": "3 Dec 2026: read CNBC (22 Nov 2022) for Guidara's quoted TED-talk sentences (listen to the people around us; 'one size fits one'; the hot dog for one table); book and TED transcript not read. Thank-you pattern (F367) already starts from the specific thing a referrer did; first-reply-to-tour-request template answers only '[their interest]'. Added ACQ-512: one optional 'You wrote [...]; [answer or who can]' line in that template (not edited directly: not a ready growth item). Note ops/strategy/F429-guidara-unreasonable-hospitality.md."
     },
     {
      "id": "F430",
@@ -30492,6 +30517,18 @@
      "why": "REACH: a guide a social worker can hand over in one motion is passed on to families at the exact moment care changes.",
      "status": "open",
      "added_utc": "2026-12-03T19:15Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F435",
+     "priority": 3,
+     "lever": "teacher: Nunes and Dreze, endowed progr…",
+     "question": "LEARN. TEACHER (Joseph Nunes and Xavier Drèze, 'The Endowed Progress Effect', Journal of Consumer Research 2006, from an open copy on the authors' university pages or the journal's free abstract). They found people are more likely to finish a task when shown they have already made progress toward it. Our site's 'Which care fits? 6 questions' assessment is the step before the tour form. Read the paper's own findings and limits, walk the live assessment on a phone (without submitting anything that leaves the browser), and say whether it shows progress honestly and what one change, if any, the paper supports.",
+     "evidence": "Keyword search 3 Dec 2026: 'endowed progress', 'goal gradient', 'nunes' and 'zeigarnik' appear in no question and no note in ops/strategy (contents checked).",
+     "output": "A task for one honest progress cue on the assessment (live-page limits apply), or 'not applied' with the reason.",
+     "why": "The assessment is the last step a family takes before the tour form; a family that finishes it sees the next step.",
+     "status": "open",
+     "added_utc": "2026-12-03T19:16Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
     }
    ],
