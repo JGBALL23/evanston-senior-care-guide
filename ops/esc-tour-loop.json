@@ -13136,19 +13136,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSen4rNcMdnXbztr96W",
-   "utc": "2026-12-03T05:15Z",
+   "utc": "2026-12-03T05:16Z",
    "since_utc": "2026-12-03T03:57Z",
-   "productive_min": 19,
+   "productive_min": 20,
    "deliverables": [
     "map_item:S2, R1, SC5",
     "verification:main b7e3a41",
     "publish_pr:#159",
     "publish_pr:#159"
-   ],
-   "current": {
-    "what": "explore:frontier:F178",
-    "since_utc": "2026-12-03T05:15Z"
-   }
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
@@ -18692,6 +18688,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-03T05:16Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "key": "frontier-f178",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 3,
+     "added": 0,
+     "result": "Read 3 Dec 2026: Endeavor Health Geriatric Medicine page (support services include 'Community resources: Connections to local services, support groups and social activities', given by its own staff; no public list of outside resources, no route to suggest one); Endeavor Alzheimer's and memory disorders page (family su…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-03T05:15Z",
      "run": "cse_014eaiSen4rNcMdnXbztr96W",
      "key": "frontier-f177",
@@ -20314,17 +20321,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 2 Dec 2026: Susskind & Viccari 2011 (Cornell Hospitality Quarterly, eCommons PDF: immediate recovery -> higher return intent, citing Wirtz & Mattila 2004) and Susskind 2004 (Cornell working paper on complaint remedies). Checked ops/proposals/first-reply-to-tour-request.md: same-day first reply, never-ends-at-no s…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-02T05:08Z",
-     "run": "cse_014eaiScFBSNN9PzNQxe9rrt",
-     "key": "frontier-f43",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "Read 2 Dec 2026: AARP 'Easy to Download Family Caregiving Guides' page (curl; web fetch 403): three routes to one free guide (download, print copy by request, phone), versions for Spanish, Chinese, AAPI and military readers, onward links to state resources and AARP/United Way 211; AARP state/local pages need JavaScrip…",
      "verdict": "drop"
     }
    ],
@@ -24266,9 +24262,14 @@
      "evidence": "Hospital discharge pages (R3) and hospital caregiver groups were read; outpatient geriatric clinic pages were not; dementia-evaluation-parent-illinois is live.",
      "output": "A verdict (act with one prepared handoff, watch or drop).",
      "why": "Geriatricians see families exactly when a parent's needs change.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T05:12Z",
-     "added_by": "cse_014eaiSen4rNcMdnXbztr96W"
+     "added_by": "cse_014eaiSen4rNcMdnXbztr96W",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T05:16Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "added": 0,
+     "result": "Read 3 Dec 2026: Endeavor Health Geriatric Medicine page (support services include 'Community resources: Connections to local services, support groups and social activities', given by its own staff; no public list of outside resources, no route to suggest one); Endeavor Alzheimer's and memory disorders page (family support 'educational workshops, counseling and support groups'; 'Endeavor Health is joining forces with Mindhaven, a nonprofit organization ... Mindhaven is expected to open in Evanston in late 2027'); Northwestern Medicine Geriatrics page (geriatricians, nurse specialists and clin…"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
