@@ -14857,7 +14857,7 @@
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
    "utc": "2026-12-03T19:55Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 110,
+   "productive_min": 111,
    "deliverables": [
     "publish_pr:PR #169",
     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
@@ -20796,6 +20796,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T19:55Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f469",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "3 Dec 2026: ncoa.org Aging Mastery pages (three addresses) 404 to curl; agingmasteryprogram.org no connection; a site-limited search gave only snippets (an NCOA title in the past tense 'What was the Aging Mastery Program?', AgeOptions as Illinois hub), not used as findings. Nothing applied. Reopen when a current NCOA …",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-03T19:54Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f468",
@@ -22428,17 +22439,6 @@
      "candidates": 0,
      "added": 0,
      "result": "3 Dec 2026: searched Evanston home care agencies' family/resource pages: results were national directories, BBB, a franchise locator and the removed EPL directory; no agency resource list or listing route. Cold requests excluded by P5. Drop. Note ops/strategy/F317-home-care-agencies.md.",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T10:32Z",
-     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
-     "key": "frontier-f316",
-     "avenue": "frontier",
-     "lane": "search",
-     "candidates": 0,
-     "added": 0,
-     "result": "3 Dec 2026: read HFS slf.html and the Resident Fact Sheet (two other HFS addresses 404). HFS describes no individual application route (only provider certification) and points to the Bureau of Long-Term Care, which the guide already gives with a question on who at the setting helps apply. Nothing sourced to add. Drop.…",
      "verdict": "drop"
     }
    ],
@@ -31303,9 +31303,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'aging mastery' appears in no question and no note in ops/strategy (contents checked); NCOA was read only as a search competitor for Medicare questions (L05).",
      "output": "An organization added to the referral map with its route, one email text for the operator if a route is published, or 'not applied' with the reason.",
      "why": "REACH: classes for older adults on planning ahead are where families' first care questions come up, and class handouts travel home.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T19:50Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T19:55Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 0,
+     "result": "3 Dec 2026: ncoa.org Aging Mastery pages (three addresses) 404 to curl; agingmasteryprogram.org no connection; a site-limited search gave only snippets (an NCOA title in the past tense 'What was the Aging Mastery Program?', AgeOptions as Illinois hub), not used as findings. Nothing applied. Reopen when a current NCOA program page or Illinois provider list can be read. Note ops/strategy/F469-ncoa-aging-mastery.md."
     },
     {
      "id": "F470",
@@ -31363,6 +31368,18 @@
      "evidence": "Keyword search 3 Dec 2026: 'making numbers count' and 'numeracy' appear in no question and no note in ops/strategy (contents checked); F54 read fact boxes (Harding Center), not translation of single figures.",
      "output": "One ready post text edited (old text kept), or 'not applied' with the reason.",
      "why": "A cost figure a reader can feel is one they repeat to a sibling; a figure they skim is lost.",
+     "status": "open",
+     "added_utc": "2026-12-03T19:55Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F475",
+     "priority": 3,
+     "lever": "company: Chicago 48th Ward office (Edge…",
+     "question": "LEARN. COMPANY (the Chicago 48th Ward alderperson's own public site, 48thward.org, read as the adult child of an Edgewater parent): does it publish a senior services or community resources page and a ward newsletter, does it list outside nonprofit or independent resources, and is there a published route (an email or newsletter submission rule) for suggesting a free resource? Check against the 49th Ward community-assets page (already judged: fails gate 5) so as not to repeat it. Public pages only; nothing is sent.",
+     "evidence": "Keyword search 3 Dec 2026: '48th ward' appears in no question and no note (contents checked); the 49th and 46th wards were judged in ACQ-031 (drop); Edgewater is a post venue (P-EDG-1205-B, P-EDG-1212) with no organizational route yet.",
+     "output": "An organization added to the referral map with its route, one email text for the operator if a route is published, or 'not applied' with the reason.",
+     "why": "REACH: Edgewater families already see our posts in its neighborhood group; a ward resource list would reach the ones who are not in that group.",
      "status": "open",
      "added_utc": "2026-12-03T19:55Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
