@@ -15019,7 +15019,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdbX5hV6nhVdpEYTtT",
-   "utc": "2026-12-03T20:45Z",
+   "utc": "2026-12-03T20:47Z",
    "since_utc": "2026-12-03T20:14Z",
    "productive_min": 37,
    "deliverables": [
@@ -21061,6 +21061,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T20:47Z",
+     "run": "cse_014eaiSdbX5hV6nhVdpEYTtT",
+     "key": "frontier-f525",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Inspected 3 Dec 2026: 14 quoted spans in ready/banked post texts against landing pages (curl) and named sources; VA.gov PCAFC quotations re-read today (present). One correction: P-EVSK-1209 lower-cased the first letter of a quotation from the AARP/NAC Caregiving in the US 2025 report; now bracketed '[t]he highest dema…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T20:45Z",
      "run": "cse_014eaiSdbX5hV6nhVdpEYTtT",
      "key": "frontier-f524",
@@ -22694,17 +22705,6 @@
      "candidates": 0,
      "added": 0,
      "result": "F377 drop, 3 Dec 2026. Tried warbyparker.com/home-try-on (HTTP 403; not retried). The verdict rests on our own live pages (read today in F364/F362): the six-question assessment says it asks for no name, no email and no phone number and runs in the browser; the tour checklist and the who-to-call sheet are free printabl…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T18:04Z",
-     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
-     "key": "frontier-f379",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "F379 drop, 3 Dec 2026. Read: gogograndparent.com home (site map), /location/chicago (service description for Chicago neighbourhoods, phone booking), /for-business/senior-living (sells a partner portal to communities; 'Schedule a Demo' form), /member-perks and /resources (navigation only), /partners 404. No page lists …",
      "verdict": "drop"
     }
    ],
@@ -32512,6 +32512,23 @@
      "run": "cse_014eaiSdbX5hV6nhVdpEYTtT",
      "added": 0,
      "result": "Inspected 3 Dec 2026 (curl): all 71 URLs in the live sitemap.xml answer 200 with no redirect; each HTML page's rel=canonical equals its sitemap URL; the /guides/ index and the sitemap list the same guide URLs. Clean; nothing to fix. inspect-log line added."
+    },
+    {
+     "id": "F525",
+     "priority": 3,
+     "lever": "inspect: quotations in ready post texts",
+     "question": "INSPECT (rota row 'Post links', the claims inside ready post texts). For every ready or banked post_text, check each quotation against its landing page or the source its claims field names, as served today: same words, same scope? Correct a ready text (old kept) where a quotation no longer matches.",
+     "evidence": "growth.json ready holds 39 ready or banked post texts (3 Dec 2026), many written 28 Nov-3 Dec before package #159 changed several landing guides.",
+     "output": "inspect-log line; ready texts corrected with the old text kept.",
+     "why": "TRUST: a post that misquotes Medicare.gov or the VA in a neighbourhood group costs the guide its credibility with the people who would pass it on.",
+     "status": "explored",
+     "added_utc": "2026-12-03T20:47Z",
+     "added_by": "cse_014eaiSdbX5hV6nhVdpEYTtT",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T20:47Z",
+     "run": "cse_014eaiSdbX5hV6nhVdpEYTtT",
+     "added": 0,
+     "result": "Inspected 3 Dec 2026: 14 quoted spans in ready/banked post texts against landing pages (curl) and named sources; VA.gov PCAFC quotations re-read today (present). One correction: P-EVSK-1209 lower-cased the first letter of a quotation from the AARP/NAC Caregiving in the US 2025 report; now bracketed '[t]he highest demand is for respite services', old text kept in text_before_quote_fix. Others hold or are not citations. inspect-log updated."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
