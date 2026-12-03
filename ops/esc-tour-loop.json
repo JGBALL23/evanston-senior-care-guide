@@ -601,25 +601,6 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-03T06:42Z",
    "note": "3 Dec 2026: today's three live-page slots are used; takes a later slot (4 Dec has ACQ-464 and ACQ-465 first)."
-  },
-  {
-   "id": "ACQ-475",
-   "task": "Live guide illinois-advance-directive-power-of-attorney: add a short 'Before you fill in the form: what to have ready' list next to where the guide sends readers for the free state forms, built only from the Illinois statutory short form Power of Attorney for Health Care and the IDPH/IDoA advance directive pages (allowed *.illinois.gov hosts; fetch and read each), as a small tested review pull request against main from claude/advance-directive-what-to-have-ready. Do not change the title or description (changed by PR #118, under measurement).",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "improve:advance-directive-what-to-have-ready",
-   "evidence": "Make Search Console read 2 Dec 2026 (2-29 Nov): guide 94 impressions, 0 clicks, position 46.5; queries 'advance directive form illinois' 10 at 66.9, 'medical power of attorney illinois' 13 at 23.6, 'illinois advance directive' 10 at 92.0. F258 (3 Dec 2026): Illinois Legal Aid Online's Power of Attorney for Health Care page (reviewed 17 Nov 2025, revised 21 Sep 2026) puts 'What do I need first?' (agent and successor names and contact, when the agent starts, what the agent should do) and the documents produced on the first screen; our guide has no such list. ILAO itself is not an allowed citation host, so the list must come from the state's own form.",
-   "expected_tour_acquisition_value": "A searcher who wants the form gets the next step answered on our page, which raises clicks from a query family with impressions and no clicks and keeps families on the guide that bridges to the assessment and tour section.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main open with the list sourced to illinois.gov pages, quotecheck FOUND for every quotation, all suites pass, and an independent reader verified the changed sentences; or a verdict that the state's form does not support such a list.",
-   "score": 4.5,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-03T08:17Z"
   }
  ],
  "completed": [
@@ -12883,6 +12864,77 @@
    },
    "done_utc": "2026-12-03T07:06Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-476",
+   "task": "Verify the sentences commit aeab6b0 on branch claude/advance-directive-what-to-have-ready added to the live guide illinois-advance-directive-power-of-attorney",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-advance-directive-power-of-attorney:aeab6b0",
+   "priority": 1,
+   "evidence": "ACQ-475 commit aeab6b0",
+   "expected_tour_acquisition_value": "quality gate before the change reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-03T08:24Z",
+   "result": "Independent reader (fresh-context agent in this session) checked the 9 sentences aeab6b0 added to illinois-advance-directive-power-of-attorney against the IDPH statutory short form PDF: quotecheck 6/6 FOUND, link OK; 8 sentences same scope; 1 reopened ('up to two successor agents' false: the form says to add another page for more) plus 1 recommended addition (tick one start box; quoted rule). Both applied together in c31c90a (quotecheck 7/7, all suites pass); its check is ACQ-477.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-advance-directive-power-of-attorney.md"
+   },
+   "lesson": "Read every optional field of a state form for 'add another page' before stating a maximum.",
+   "done_utc": "2026-12-03T08:28Z",
+   "minutes": 3
+  },
+  {
+   "id": "ACQ-477",
+   "task": "Verify the sentences commit c31c90a on branch claude/advance-directive-what-to-have-ready added to the live guide illinois-advance-directive-power-of-attorney",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-advance-directive-power-of-attorney:c31c90a",
+   "priority": 1,
+   "evidence": "ACQ-476 correction commit c31c90a",
+   "expected_tour_acquisition_value": "quality gate before the change reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-03T08:28Z",
+   "result": "Second independent reader (fresh-context agent in this session) checked the two sentences c31c90a changed (successor agents: one or more, the form has lines for two and says to add another page; tick only one start box, with the form's quoted default rule): quotecheck 7/7 FOUND, IDPH PDF re-read, same scope, no link changes. 'Corrections verified'.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-advance-directive-power-of-attorney.md"
+   },
+   "done_utc": "2026-12-03T08:29Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-475",
+   "task": "Live guide illinois-advance-directive-power-of-attorney: add a short 'Before you fill in the form: what to have ready' list next to where the guide sends readers for the free state forms, built only from the Illinois statutory short form Power of Attorney for Health Care and the IDPH/IDoA advance directive pages (allowed *.illinois.gov hosts; fetch and read each), as a small tested review pull request against main from claude/advance-directive-what-to-have-ready. Do not change the title or description (changed by PR #118, under measurement).",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "improve:advance-directive-what-to-have-ready",
+   "evidence": "Make Search Console read 2 Dec 2026 (2-29 Nov): guide 94 impressions, 0 clicks, position 46.5; queries 'advance directive form illinois' 10 at 66.9, 'medical power of attorney illinois' 13 at 23.6, 'illinois advance directive' 10 at 92.0. F258 (3 Dec 2026): Illinois Legal Aid Online's Power of Attorney for Health Care page (reviewed 17 Nov 2025, revised 21 Sep 2026) puts 'What do I need first?' (agent and successor names and contact, when the agent starts, what the agent should do) and the documents produced on the first screen; our guide has no such list. ILAO itself is not an allowed citation host, so the list must come from the state's own form.",
+   "expected_tour_acquisition_value": "A searcher who wants the form gets the next step answered on our page, which raises clicks from a query family with impressions and no clicks and keeps families on the guide that bridges to the assessment and tour section.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main open with the list sourced to illinois.gov pages, quotecheck FOUND for every quotation, all suites pass, and an independent reader verified the changed sentences; or a verdict that the state's form does not support such a list.",
+   "score": 4.5,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-03T08:17Z",
+   "result": "Review PR #164 (claude/advance-directive-what-to-have-ready, head c31c90a, from main b7e3a41): new section 'Before your parent fills in the state form: what to have ready' on the live guide illinois-advance-directive-power-of-attorney, linking the IDPH statutory short form PDF (added to Sources) and listing from the form itself what to have ready, the start box rule, the witness rules, no notary, who gets copies. Title/description untouched (#118 under measurement). Checks: test.js 768/768, check-guides 5080/0, quotecheck 7/7, all tools suites pass, citations 2 dead pre-existing on main (trulee 403), check-mobile-nav not run here (websockets). Two in-session readers: first reopened one sentence + one addition, both fixed in c31c90a, second verified. Evidence: 94 impressions, 0 clicks, pos 46.5 (Make read 2 Dec).",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#164"
+   },
+   "lesson": "A query family wanting 'the form' is answered by linking the official form and saying what it asks for, sourced to the form itself.",
+   "done_utc": "2026-12-03T08:29Z"
   }
  ],
  "blocked": [],
@@ -12893,7 +12945,7 @@
   "picked": "none",
   "why": "Worked: opened and answered six L questions (F248-F253: 3 watch, 3 drop, nothing to change on live pages), draft-review sweep and publish plan found nothing; stopped: no-worthwhile-work; resume: demand-questions sweep 08:58Z"
  },
- "last_verified_action": "ACQ-474 done 2026-12-03T07:06Z: Fresh reader checked eb11243: the C2 sentence now says before the last day of that grace period, matching 1030.15(b); two-set limit matches; quotecheck 16/16. …",
+ "last_verified_action": "ACQ-475 done 2026-12-03T08:29Z: Review PR #164 (claude/advance-directive-what-to-have-ready, head c31c90a, from main b7e3a41): new section 'Before your parent fills in the state form: what to…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -13770,9 +13822,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScmiioyvGKQtcMtwcp",
-   "utc": "2026-12-03T08:17Z",
+   "utc": "2026-12-03T08:29Z",
    "since_utc": "2026-12-03T08:12Z",
-   "productive_min": 5
+   "productive_min": 10,
+   "deliverables": [
+    "verification:ops/reviews/live/illinois-advance-directive-power-of-attorney.md",
+    "verification:ops/reviews/live/illinois-advance-directive-power-of-attorney.md",
+    "pr:#164"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
@@ -18876,9 +18933,10 @@
     "plan_cooldown_hours": 48,
     "open_prs": [
      156,
-     157
+     157,
+     164
     ],
-    "owner_open": 2,
+    "owner_open": 3,
     "cooldown_until_utc": "2026-12-03T09:45Z",
     "last_planned_utc": "2026-12-01T09:45Z",
     "last_plan_result": "Search lane planned 1 Dec 2026. Read: a crawl of all 58 URLs in the live sitemap today (every page 200, self-canonical, one JSON-LD block, titles 69-99 and descriptions 133-167 characters; privacy.html has no description, by design not a search page); Make's Search Console read of 25 Nov in this st…"
