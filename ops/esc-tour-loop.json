@@ -14703,9 +14703,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T19:19Z",
+   "utc": "2026-12-03T19:20Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 70,
+   "productive_min": 71,
    "deliverables": [
     "publish_pr:PR #169",
     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
@@ -20644,6 +20644,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T19:20Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f432",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: web search found the ETHS Alumni Association page and its newsletter The KIT (Fall 2024, Spring 2025 PDFs) on il01903927.schoolwires.net; that host was unreachable through the agent proxy (502, twice), www.eths.k12.il.us no connection, www.eths202.org/alumni 403; not retried another way; a third-party mirr…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-03T19:19Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f431",
@@ -22276,17 +22287,6 @@
      "added": 0,
      "result": "3 Dec 2026: read Medicare.gov 'Reporting Medicare fraud & abuse' and searched main 8bf3790's built pages: no guide mentions fraud or SMP; Medicare.gov does not name SMP (links smpresource.org, not an allowed host). A fraud-check line is not a step in a care decision and moves no visitors or tours. Drop; reopen only if…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T09:55Z",
-     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
-     "key": "frontier-f280",
-     "avenue": "frontier",
-     "lane": "distribution",
-     "candidates": 1,
-     "added": 0,
-     "result": "3 Dec 2026: read Patch Evanston home, calendar and classifieds as served, and patch.com/info/posting-instructions. Events need an event; classified announcements sit among restaurant ads; no senior or caregiving item on Evanston Patch today. Neighbor News columns need Joseph's own account and contributor verification.…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -30521,9 +30521,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'ETHS' appears only for staff benefits (D9, F-series EAP check) and school flyers; 'alumni' only for Northwestern's association (F301, drop: alumni worldwide, no route); no question or note has read ETHS alumni pages. ETHS graduates' parents are, by definition, Evanston families.",
      "output": "An organization added to the referral map with its route, one email text for the operator if a route is published, or 'not applied' with the reason.",
      "why": "REACH: the far-away adult child is the sibling who most needs one link to a parent's town, and a hometown alumni channel is where they still read about Evanston.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T19:13Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T19:20Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 0,
+     "result": "3 Dec 2026: web search found the ETHS Alumni Association page and its newsletter The KIT (Fall 2024, Spring 2025 PDFs) on il01903927.schoolwires.net; that host was unreachable through the agent proxy (502, twice), www.eths.k12.il.us no connection, www.eths202.org/alumni 403; not retried another way; a third-party mirror of old issues not used. Nothing assessed or applied. Reopen when the alumni page or a KIT issue can be read on the district's own site. Note ops/strategy/F432-eths-alumni.md."
     },
     {
      "id": "F433",
@@ -30583,6 +30588,18 @@
      "why": "REACH: a link on an organization's resource page sends families for years without anyone posting again.",
      "status": "open",
      "added_utc": "2026-12-03T19:19Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F438",
+     "priority": 3,
+     "lever": "company: Centers for Independent Living",
+     "question": "LEARN. COMPANY (the public pages of the Center for Independent Living that serves Evanston, e.g. Progress Center for Independent Living for suburban Cook County, and the Illinois Assistive Technology Program, read as the family of an older parent with a new disability): what do they offer older adults (information and referral, nursing-home transition, device loans), do they publish a resource list of outside organizations, who may suggest an addition, and is there a published general route? Public pages only; nothing is sent.",
+     "evidence": "Keyword search 3 Dec 2026: 'center for independent living', 'progress center', 'access living' and 'IATP' appear in no question and no note in ops/strategy (contents checked); 'assistive technology' twice in task text only.",
+     "output": "An organization added to the referral map with its route, one email text for the operator if a route is published, a task for a content line, or 'not applied' with the reason.",
+     "why": "REACH: independent living centers meet older adults and families at the moment a disability forces the stay-home-or-move question, and they run information and referral lines.",
+     "status": "open",
+     "added_utc": "2026-12-03T19:20Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
     }
    ],
