@@ -215,3 +215,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F562 motivational interviewing, 3 Dec 2026: watch (sources unreadable here)
 - F563 Getting to Yes (PON), 3 Dec 2026: act, sibling share line in P-JAN-S12-CALL
 - F564 Swedish death cleaning (Magnusson), 3 Dec 2026: watch (post text once PR #172 is live)
+- F565 Duarte, desired outcome, 3 Dec 2026: act, optional last sentence in the Rotary talk proposal

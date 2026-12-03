@@ -22,6 +22,9 @@ Subject: Program idea for January: what Evanston families should know before cho
 
 Checks (3 Dec 2026): "arrive at a decision this large already exhausted" and "plain language, for this town" paraphrase the live home page section "Who made this" (Joseph's own words); the club's speaker list (evlrc.org/Speakers, read for F138) runs from 8 Dec 2026 to 27 Apr 2027 with no program on aging. The holiday sentence makes no statistical claim. Disclosure unchanged.
 
+## Optional last sentence for either version (F565, 3 Dec 2026)
+Nancy Duarte's Audience Needs Map asks a speaker to settle the "desired outcome": what the audience should do or take away. Both versions above say what the talk covers, not what a listener leaves with. If Joseph wants it, end the message with: "Everyone would leave with the one-page list of free Evanston offices to call first, so they know where to start if a parent needs help." (The list is the live printable at /guides/evanston-who-to-call/; printing copies is his choice.)
+
 ## Same talk, other rooms
 The talk is the one prepared for the City's Aging Well Series (ops/proposals/evanston-aging-well-series-presenter.md, map item L22a); one preparation serves both.
 
