@@ -138,3 +138,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F117 Newsjacking (3 Dec 2026): act. Winter weather was the one December moment with no text; the falls post now goes out on the first winter advisory. ops/strategy/F117-newsjacking.md
 - F118 Mesulam Institute family pages (3 Dec 2026): act. Free monthly family support groups for rarer dementias; ACQ-438 adds them to the live dementia guide (5 Dec slot). ops/strategy/F118-mesulam-family-pages.md
 - F119 CXL heuristic analysis of the top pages (3 Dec 2026): act. The Benefit Access guide said online only with no link to apply; fixed in PR #153, reader-verified. ops/strategy/F119-cxl-heuristic-analysis.md
+- F120 Evanston RoundTable submissions (3 Dec 2026): watch. Site answered 429 to this environment; reopens when it can be read. (no note: nothing read)
