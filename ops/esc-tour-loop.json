@@ -13528,10 +13528,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-03T16:13Z",
+  "utc": "2026-12-03T17:00Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none (frontier F343 drop)",
-  "why": "Worked: inspected the 5 outreach sends of 3 Dec 15:03-15:05Z in full (F343: clean, 7/7 tagged links land, claims on the pages, disclosure present); stopped: no-worthwhile-work; resume: monitor 17:03Z"
+  "picked": "ACQ-501 ready (not before 4 Dec 06:00Z)",
+  "why": "Worked: monitor (0 genuine visitors, 0 tour requests); 12 frontier questions answered (3 act: ACQ-501 for 4 Dec, hospital call script, MOW re-route em-1207m; congregation text em-1205c); stopped: no-worthwhile-work; resume: sweeps 18:44Z"
  },
  "last_verified_action": "ACQ-489 done 2026-12-03T15:12Z: Live check 3 Dec 2026 15:1xZ: ops/live.json main = 8bf3790 (the #159 merge commit), deployed 12:31Z by the publish-after-merge task, 62 pages checked, nothing …",
  "last_stop": {
@@ -14425,15 +14425,95 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeJSwXRgMLkr5ne7Xc",
-   "utc": "2026-12-03T16:59Z",
-   "since_utc": "2026-12-03T16:42Z",
-   "productive_min": 18
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeJSwXRgMLkr5ne7Xc",
+    "start_utc": "2026-12-03T16:42Z",
+    "end_utc": "2026-12-03T17:00Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: monitor (0 genuine visitors, 0 tour requests); 12 frontier questions answered (3 act: ACQ-501 for 4 Dec, hospital call script, MOW re-route em-1207m; congregation text em-1205c); stopped: no-worthwhile-work; resume: sweeps 18:44Z",
+    "done": 0,
+    "changed": 5,
+    "tasks": "ACQ-501 ready (not before 4 Dec 06:00Z)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-03T18:44Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 8.9,
+    "budget_used_hours_7d": 19.3,
+    "productive_min": 18,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "monitor done (site 4/4, 0 genuine, 0 tour requests, 0 replies, #159 live, #168 clean); event waits ACQ-396 and ACQ-484 still on the host decision; frontier F344 watch, F345 watch (call script), F346 watch (em-1205c), F347 watch (AL page window to 29 Dec), F348 act (+ACQ-501), F349 watch (tour path works), F350 act (em-1207m), F351 drop, F352 watch (NorthShore PDFs unreadable here), F353 act (memory loss group call), F354 drop, F355 watch (village hosts not allowed); search and needs avenues +0; live-page quota for 3 Dec used; planner cooling until 18:44Z; sweeps publish-ready 18:47Z, asset-gaps 18:50Z, draft-review 19:33Z; package cut done today; F334-F341 deferred to 4 Dec 06:00Z; every IN…",
+    "resume_when": "2026-12-03T18:44Z planner cooldown and sweep angles; ACQ-501 and F334-F341 from 2026-12-04T06:00Z; a merge of #168; a reply or tour request",
+    "sweep_due_left": [],
+    "sessions_24h": 28,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 14,
+     "avenue_classes": [
+      "frontier",
+      "needs",
+      "search"
+     ],
+     "tasks_added": 1,
+     "concluded": {
+      "utc": "2026-12-03T17:00Z",
+      "run": "cse_014eaiSeJSwXRgMLkr5ne7Xc",
+      "explorations": 14,
+      "avenue_classes": [
+       "frontier",
+       "needs",
+       "search"
+      ],
+      "tasks_added": 1,
+      "skipped": "a real lack of applicable avenues: this session answered 12 frontier questions, 6 of them added from its own fresh evidence; every INSPECT.md rota row is within its interval (inspect-log 1-3 Dec); th…",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f355",
+      "frontier-f354",
+      "frontier-f353",
+      "frontier-f352",
+      "frontier-f351",
+      "frontier-f350",
+      "frontier-f349",
+      "frontier-f348",
+      "frontier-f347",
+      "frontier-f346",
+      "frontier-f345",
+      "frontier-f344"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "ready tasks: ACQ-501",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSegzmGNKNarroVthLb",
     "start_utc": "2026-12-03T16:12Z",
@@ -19494,69 +19574,12 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbDuWfX5rSCLJ6Phse",
-    "start_utc": "2026-11-30T16:57Z",
-    "end_utc": "2026-11-30T16:58Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: idle-check start, examined the four TOURS FIRST items, none qualifies today; stopped: no-worthwhile-work; resume: sweeps due from 17:42Z, backlog discovery 19:33Z, new Chicago day 1 Dec 06:00Z",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 30,
-    "next_due_utc": "2026-11-30T17:42Z",
-    "plan_due": false,
-    "saturated": [
-     "distribution",
-     "partnerships"
-    ],
-    "budget_used_hours_24h": 4.6,
-    "budget_used_hours_7d": 16.8,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Started by Make's idle check with work_now false; took the lock and ran TOURS FIRST. (1) Facebook: next slot without text is Tue 8 Dec Winnetka (topic 1 Medicare, #employed); add rejected by the gate (distribution has 6 of 3 items waiting on the operator), not rephrased. (2) Referrers: partnerships lane saturated; today's 2 Gmail drafts already made (ACQ-301). (3) Live pages: 3 changed this Chicago day (ACQ-314 VA, ACQ-317 estate recovery, ACQ-320 advance directive); the pages with Search Console impressions in the 25 Nov read (does-medicare-pay 781, va-caregiver 84, preadmission 42, medicare-home-health 44, benefit-access 31, msp 25, dme 25, elder-abuse 24) were all changed in the last 14 …",
-    "resume_when": "sweep angles publish-ready, freshness and competitor-gaps from 17:42Z; planner cooldown ends 18:38Z; backlog discovery 19:33Z; the live-page and new-page caps reset at 06:00Z on 1 Dec (Winnetka 8 Dec post text once the distribution lane ha…",
-    "sweep_due_left": [],
-    "sessions_24h": 27,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-03T16:13Z",
-   "eligible_now": 0,
+   "written_utc": "2026-12-03T17:00Z",
+   "eligible_now": 2,
    "next_due": [
-    {
-     "utc": "2026-12-03T17:03Z",
-     "what": "monitor"
-    },
     {
      "utc": "2026-12-03T18:44Z",
      "what": "planner cooldown ends"
@@ -19574,8 +19597,12 @@
      "what": "sweep angle draft-review"
     },
     {
-     "utc": "2026-12-03T22:48Z",
-     "what": "backlog discovery"
+     "utc": "2026-12-04T00:03Z",
+     "what": "sweep angle channel-yield"
+    },
+    {
+     "utc": "2026-12-04T03:00Z",
+     "what": "ACQ-444"
     }
    ]
   },
@@ -21929,15 +21956,17 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after an empty conclusion discovery rests 12 hours, doubling to 96.",
    "last_conclusion": {
-    "utc": "2026-12-03T10:48Z",
-    "run": "cse_014eaiSbk8T598h6PsG8ALxi",
-    "explorations": 3,
+    "utc": "2026-12-03T17:00Z",
+    "run": "cse_014eaiSeJSwXRgMLkr5ne7Xc",
+    "explorations": 14,
     "avenue_classes": [
-     "frontier"
+     "frontier",
+     "needs",
+     "search"
     ],
-    "tasks_added": 0,
-    "skipped": "Previous session (ended 10:43Z, one minute before this one) recorded 54 explorations across frontier, quality, needs, search and channels and queued 11 tasks, all now deferred by daily caps; a new ne…",
-    "rest_hours": 12
+    "tasks_added": 1,
+    "skipped": "a real lack of applicable avenues: this session answered 12 frontier questions, 6 of them added from its own fresh evidence; every INSPECT.md rota row is within its interval (inspect-log 1-3 Dec); th…",
+    "rest_hours": 0
    }
   },
   "package": {
@@ -30340,5 +30369,5 @@
    ]
   }
  },
- "next_discovery": "Next due: planner cooldown and sweeps from about 18:44Z, backlog discovery 22:48Z, the daily package cut 4 Dec 05:00Z (carry: F345 call script on the ONLY YOU line; the 30-day tour-test line from 5 Dec). ACQ-501 (discharge guide next steps) is ready from 4 Dec 06:00Z. Waiting on Joseph: the citation-host decision for alz.org (ACQ-396) and consumerfinance.gov/hud.gov (ACQ-484)."
+ "next_discovery": "Next due: planner cooldown and sweeps from about 18:44Z, backlog discovery 22:48Z, the daily package cut 4 Dec 05:00Z (carry to the ONLY YOU line: ops/proposals/hospital-case-management-call.md, two hospital case management calls and an optional memory loss support group call; and the INSPECT line letting Joseph allow a marked tour test, the last notification being 5 Nov). From 4 Dec 06:00Z: ACQ-501 and seven deferred frontier questions (F334-F341). Waiting on Joseph: the citation-host decision for alz.org (ACQ-396) and consumerfinance.gov/hud.gov (ACQ-484)."
 }
