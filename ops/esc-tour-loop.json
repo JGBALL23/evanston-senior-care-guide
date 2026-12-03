@@ -745,6 +745,27 @@
    "found_utc": "2026-12-03T10:28Z",
    "not_before_utc": "2026-12-28T15:00Z",
    "note": "Guide changed 30 Nov (3da572e); 28-day rule until 28 Dec."
+  },
+  {
+   "id": "ACQ-497",
+   "task": "Live-page addition (from F313): in illinois-home-delivered-meals, section on group (congregate) dining or 'Finding the agency that covers Evanston', add one sourced local sentence: the City of Evanston's Levy Senior Center page says 'The Senior Congregate Meal Program has closed as of August 2026' and lists other meal programs, the nearest being 'The Niles Senior Center at 999 Civic Center Drive. 847-588-8420.' (cityofevanston.org/departments/prcs/facilities/levy_senior_center/senior_social_services.php, read 3 Dec 2026; re-read the same day). Scope: Evanston's own group-dining program; home-delivered meals are not affected by that sentence. Small review PR from current main, reader-verified.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-F313-evanston-congregate-closed",
+   "evidence": "F313 3 Dec 2026: City of Evanston Senior Social Services page (allowed host) states the closure and lists alternatives; the live meals guide (reviewed 17 Nov) speaks only of statewide group dining and names no Evanston change.",
+   "expected_tour_acquisition_value": "Gives Evanston families a correct, current local answer on the meals page they reach; local accuracy builds the trust that precedes a tour request.",
+   "impact": 2,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the sentence, build and suites pass, quotation checker FOUND, reader verified",
+   "score": 10.0,
+   "status": "waiting_on_data",
+   "priority": 2,
+   "found_utc": "2026-12-03T10:30Z",
+   "not_before_utc": "2026-12-15T15:00Z",
+   "note": "Meals guide reviewed 17 Nov; 28-day rule until 15 Dec."
   }
  ],
  "completed": [
@@ -14308,9 +14329,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScRfyH4YksxzjLfbN7",
-   "utc": "2026-12-03T10:29Z",
+   "utc": "2026-12-03T10:30Z",
    "since_utc": "2026-12-03T09:45Z",
-   "productive_min": 37,
+   "productive_min": 39,
    "deliverables": [
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md"
@@ -20060,6 +20081,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T10:30Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "key": "frontier-f313",
+     "avenue": "frontier",
+     "lane": "search",
+     "candidates": 2,
+     "added": 1,
+     "result": "3 Dec 2026: no Evanston neighborhood association or block club newsletter with a seniors' resource route found (search results were City pages; ward newsletters under F57). Side finding on the City's Senior Social Services page: Evanston's Senior Congregate Meal Program closed in August 2026 (nearest alternative Niles…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T10:29Z",
      "run": "cse_014eaiScRfyH4YksxzjLfbN7",
      "key": "frontier-f312",
@@ -21688,17 +21720,6 @@
      "added": 0,
      "result": "Read 3 Dec 2026: momtestbook.com (home: 'How to talk to customers & learn if your business is a good idea when everyone is lying to you'; 'How to avoid biased feedback? ... How to figure out whether someone is really going to buy?') and its Teachers page, which names the core ideas only by chapter: turning bad questio…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T05:11Z",
-     "run": "cse_014eaiSen4rNcMdnXbztr96W",
-     "key": "frontier-f172",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: City of Evanston Mental Health Board page (its duties 'reassigned to the Social Services Committee'; only archived packets) and the Social Services Funding Application page (grants go to 'programs that serve primarily low and moderate-income Evanston residents', in two categories, case management or s…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -27938,9 +27959,14 @@
      "evidence": "Keyword search 3 Dec 2026: no question names neighborhood associations or block clubs; ward newsletters were read under F57.",
      "output": "Targets with verdicts (ACT with one prepared handoff for the operator), or a drop.",
      "why": "Neighbours notice first when an older resident on the block needs help.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T10:27Z",
-     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T10:30Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "added": 1,
+     "result": "3 Dec 2026: no Evanston neighborhood association or block club newsletter with a seniors' resource route found (search results were City pages; ward newsletters under F57). Side finding on the City's Senior Social Services page: Evanston's Senior Congregate Meal Program closed in August 2026 (nearest alternative Niles Senior Center). Queued ACQ-497: one local sentence on the meals guide from 15 Dec. Note ops/strategy/F313-neighborhood-associations.md."
     },
     {
      "id": "F314",
