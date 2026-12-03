@@ -624,23 +624,19 @@
    "found_utc": "2026-12-03T08:43Z"
   },
   {
-   "id": "ACQ-479",
-   "task": "Build a guide on drafts: does Medicare or Illinois Medicaid pay for a parent's incontinence supplies (adult briefs, pads, catheter supplies), what a Medicare Advantage plan may add, and how to get them through Illinois Medicaid. Sources on medicare.gov, cms.gov and hfs.illinois.gov only.",
+   "id": "ACQ-480",
+   "task": "Review incontinence-supplies-medicare-medicaid-illinois under the review rules",
    "workstream": "build",
    "lane": "build",
-   "source": "plan",
-   "key": "build:incontinence-supplies-medicare-medicaid-illinois",
-   "evidence": "Google suggestions read 3 Dec 2026: 'does medicare cover incontinence' (10 completions: supplies, products, pads, briefs, underwear, wipes), 'medicaid incontinence supplies illinois' (6, including 'does illinois medicaid cover incontinence supplies'), 'elderly parent incontinence' (8, including 'what to do when elderly parent becomes incontinent'). grep of build-guides.py on main and drafts 3 Dec: no guide mentions incontinence. DEMAND.md Open already holds three topics, so the worker builds it.",
-   "expected_tour_acquisition_value": "Families paying for incontinence supplies are caregivers at home near a care decision; a sourced Illinois answer brings search visitors to the guide and its assessment bridge.",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 3,
+   "source": "followup",
+   "key": "review:incontinence-supplies-medicare-medicaid-illinois",
+   "priority": 1,
+   "evidence": "build commit 1e10bbd on drafts (ACQ-479, cse_014eaiSbJiEERrLNmhbrTeCx)",
+   "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "guide committed to drafts with the five checks passing and the quotation checker FOUND on every quotation, DEMAND.md Done line added, review task queued for an independent reader",
-   "priority": 2,
-   "score": 4.0,
+   "done_when": "packet at ops/reviews/incontinence-supplies-medicare-medicaid-illinois.md with its counts and verdict",
    "status": "ready",
-   "found_utc": "2026-12-03T08:54Z"
+   "found_utc": "2026-12-03T08:59Z"
   }
  ],
  "completed": [
@@ -12975,6 +12971,40 @@
    },
    "lesson": "A query family wanting 'the form' is answered by linking the official form and saying what it asks for, sourced to the form itself.",
    "done_utc": "2026-12-03T08:29Z"
+  },
+  {
+   "id": "ACQ-479",
+   "task": "Build a guide on drafts: does Medicare or Illinois Medicaid pay for a parent's incontinence supplies (adult briefs, pads, catheter supplies), what a Medicare Advantage plan may add, and how to get them through Illinois Medicaid. Sources on medicare.gov, cms.gov and hfs.illinois.gov only.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:incontinence-supplies-medicare-medicaid-illinois",
+   "evidence": "Google suggestions read 3 Dec 2026: 'does medicare cover incontinence' (10 completions: supplies, products, pads, briefs, underwear, wipes), 'medicaid incontinence supplies illinois' (6, including 'does illinois medicaid cover incontinence supplies'), 'elderly parent incontinence' (8, including 'what to do when elderly parent becomes incontinent'). grep of build-guides.py on main and drafts 3 Dec: no guide mentions incontinence. DEMAND.md Open already holds three topics, so the worker builds it.",
+   "expected_tour_acquisition_value": "Families paying for incontinence supplies are caregivers at home near a care decision; a sourced Illinois answer brings search visitors to the guide and its assessment bridge.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "guide committed to drafts with the five checks passing and the quotation checker FOUND on every quotation, DEMAND.md Done line added, review task queued for an independent reader",
+   "priority": 2,
+   "score": 4.0,
+   "status": "done",
+   "found_utc": "2026-12-03T08:54Z",
+   "result": "Built incontinence-supplies-medicare-medicaid-illinois on drafts (1e10bbd): Original Medicare does not pay (medicare.gov incontinence page, quoted); Part B urological supplies as prosthetic devices (medicare.gov); Medicare Advantage extras (ask the plan); Illinois Medicaid Medical Programs pay for medical equipment and supplies (HFS 591) and HFS's M-200 supplier handbook names incontinence supplies dispensed monthly, practitioner's order, monthly quantity rule, MCO route; LTC per diem and SLF rule; IRS Pub 502 (2025) diaper rule. Links only to live guides. Checks: build 62 URLs; test.js 669/669; check-guides.js 3730/0; citations 164 resolve; mobile-nav skipped (no websockets). Quotation checker 11/11 FOUND. Refused: product lists and monthly quantity numbers (no current HFS page states them); the 2014 HFS notice URL served a different 2001 notice, so not cited.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "drafts 1e10bbd"
+   },
+   "sources": [
+    "https://www.medicare.gov/coverage/incontinence-supplies-adult-diapers",
+    "https://www.medicare.gov/coverage/supplies",
+    "https://www.medicare.gov/coverage/prosthetic-devices",
+    "https://hfs.illinois.gov/info/brochures-and-forms/brochures/hfs591.html",
+    "https://hfs.illinois.gov/content/dam/soi/en/web/hfs/medicalproviders/handbooks/m200.pdf",
+    "https://www.irs.gov/publications/p502"
+   ],
+   "done_utc": "2026-12-03T08:59Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -12985,7 +13015,7 @@
   "picked": "ACQ-478 waiting_on_data (added)",
   "why": "Worked: 12 L questions (F260-F271) opened and answered: 1 act (ACQ-478 who-to-call home repair help, from 4 Dec), 4 watch, 7 drop; stopped: no-worthwhile-work; resume: planner cooldown 09:18Z"
  },
- "last_verified_action": "ACQ-475 done 2026-12-03T08:29Z: Review PR #164 (claude/advance-directive-what-to-have-ready, head c31c90a, from main b7e3a41): new section 'Before your parent fills in the state form: what to…",
+ "last_verified_action": "ACQ-479 done 2026-12-03T08:59Z: Built incontinence-supplies-medicare-medicaid-illinois on drafts (1e10bbd): Original Medicare does not pay (medicare.gov incontinence page, quoted); Part B uro…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -13862,12 +13892,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbJiEERrLNmhbrTeCx",
-   "utc": "2026-12-03T08:55Z",
+   "utc": "2026-12-03T09:01Z",
    "since_utc": "2026-12-03T08:49Z",
-   "productive_min": 3,
+   "productive_min": 7,
+   "deliverables": [
+    "guide:drafts 1e10bbd"
+   ],
    "current": {
-    "what": "ACQ-479",
-    "since_utc": "2026-12-03T08:55Z"
+    "what": "ACQ-480",
+    "since_utc": "2026-12-03T08:59Z"
    }
   },
   "monitor": {
@@ -18969,7 +19002,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [],
-    "owner_open": 2,
+    "owner_open": 3,
     "cooldown_until_utc": "2026-12-03T18:44Z",
     "last_planned_utc": "2026-12-03T06:44Z",
     "last_plan_result": "3 Dec 2026: Search Console read of 2 Dec (period 2-29 Nov, 40 queries) against 65 slugs on main and 75 on drafts and DEMAND.md: every query with impressions maps to a live guide (Medicare and assisted living -> does-medicare-pay-for-senior-care; VA caregiver -> va-caregiver-support-program; UAI scr…",
