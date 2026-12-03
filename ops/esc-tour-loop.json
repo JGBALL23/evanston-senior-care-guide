@@ -622,6 +622,27 @@
    "not_before": "the next Chicago day (3 Dec's three live-page changes are used: #160, #161, #162, #164) and after PR #161, which edits the same page, has merged or closed",
    "score": 6.0,
    "found_utc": "2026-12-03T08:43Z"
+  },
+  {
+   "id": "ACQ-484",
+   "task": "Build a guide on drafts: our parent has a reverse mortgage and needs assisted living or a nursing home in Illinois: when the loan comes due (more than 12 consecutive months away in a care facility with no co-borrower at home), what a spouse who stays can do, the heirs' options, and who counsels for free; once guides may cite the federal pages that state the rule",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "frontier-F273-reverse-mortgage-care-move",
+   "priority": 2,
+   "evidence": "Google suggestions read 3 Dec 2026: 'reverse mortgage move to assisted living', 'reverse mortgage to pay for assisted living', 'can you use a reverse mortgage to pay for assisted living', 'what happens to my reverse mortgage if i go into a nursing home'. No page on main (b7e3a41) or drafts (661db05) mentions reverse mortgages. The rule is stated by the CFPB (consumerfinance.gov ask-cfpb en-235, en-243) and HUD; neither host is allowed by ROUTINE.md / check-guides.js PRIMARY_HOSTS; illinois.gov has no page stating it (IDFPR search 3 Dec); ilga.gov 765 ILCS 945 covers only disclosures and the cooling-off period.",
+   "expected_tour_acquisition_value": "Families deciding how to pay for a move with a parent's home equity are at the decision stage; a correct answer on the 12-month rule brings them to the site at the moment they plan the move.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "guide on drafts with every check passing, reviewed by an independent reader; or dropped if the host stays closed",
+   "score": 3.0,
+   "status": "waiting_on_owner",
+   "found_utc": "2026-12-03T09:19Z",
+   "note": "Blocked by the citation-host gate: the reverse mortgage rule for a move to a care facility (12 consecutive months, eligible non-borrowing spouse, heirs) is written by HUD and the CFPB, neither an allowed host. Tried 3 Dec 2026: illinois.gov (IDFPR, no page states it), ilga.gov 765 ILCS 945 (disclosures and cooling-off only), Illinois Attorney General PDF (illinoisattorneygeneral.gov, not an allowed host either). Decision for the next package, can be joined with ACQ-396's alz.org question as one host decision.",
+   "owner_question": "May guides cite consumerfinance.gov and hud.gov for federal housing-loan rules only (as irs.gov for tax)? Yes lets the worker build a reverse-mortgage-and-a-move guide (Google suggests 4 such searches); 1 minute."
   }
  ],
  "completed": [
@@ -13976,16 +13997,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbmDfvsNvz8nFdjTGV",
-   "utc": "2026-12-03T09:18Z",
+   "utc": "2026-12-03T09:19Z",
    "since_utc": "2026-12-03T09:07Z",
-   "productive_min": 1,
+   "productive_min": 2,
    "deliverables": [
     "pr:#165"
-   ],
-   "current": {
-    "what": "plan:search",
-    "since_utc": "2026-12-03T09:18Z"
-   }
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
@@ -19716,6 +19733,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T09:19Z",
+     "run": "cse_014eaiSbmDfvsNvz8nFdjTGV",
+     "key": "frontier-f273",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "3 Dec 2026: read consumerfinance.gov ask-cfpb results on reverse mortgages and a move to a nursing home or assisted living (12 consecutive months away with no co-borrower ends principal residence; eligible non-borrowing spouse may stay); Google suggestions (4 decision-stage queries); illinois.gov and ilga.gov searches…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-03T09:15Z",
      "run": "cse_014eaiSbmDfvsNvz8nFdjTGV",
      "key": "frontier-f274",
@@ -21345,17 +21373,6 @@
      "added": 0,
      "result": "Read 3 Dec 2026: Arbor Terrace Highland Park's own cost article (arborcompany.com, 'Senior Living Costs in Highland Park, IL'): publishes ranges, not its own rates (Illinois median 'approximately $5,000', memory care 'often $6,500 to $9,000 or more per month in the Highland Park area'); after each cost section it atta…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T02:33Z",
-     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
-     "key": "frontier-f132",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026 on sps.northwestern.edu/osher-lifelong-learning: about.html (over 1,100 members, 'seasoned learners'; study groups 'proposed, designed, and facilitated by fellow members'; Evanston, Chicago and virtual; weekly newsletter about events, catalogs and registration); beyond-study-groups.html (Noontime Lectu…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -26915,9 +26932,14 @@
      "evidence": "A search of all 272 frontier questions on 3 Dec 2026 finds none on reverse mortgages; main's _dist (b7e3a41) has no page mentioning 'reverse mortgage'; DEMAND.md Open lists selling the house to pay for care, the closest neighbour.",
      "output": "A build task for one sourced page or section if the gap holds and the evidence DEMAND.md accepts exists; otherwise 'nothing to apply' with the reason.",
      "why": "Home equity is how most Evanston families pay for assisted living; a family weighing it is at the decision stage.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T09:09Z",
-     "added_by": "cse_014eaiSbmDfvsNvz8nFdjTGV"
+     "added_by": "cse_014eaiSbmDfvsNvz8nFdjTGV",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T09:19Z",
+     "run": "cse_014eaiSbmDfvsNvz8nFdjTGV",
+     "added": 1,
+     "result": "3 Dec 2026: read consumerfinance.gov ask-cfpb results on reverse mortgages and a move to a nursing home or assisted living (12 consecutive months away with no co-borrower ends principal residence; eligible non-borrowing spouse may stay); Google suggestions (4 decision-stage queries); illinois.gov and ilga.gov searches (765 ILCS 945: disclosures, cooling-off; IDFPR: none). Gap holds: no page on main or drafts. Blocked: CFPB and HUD are not allowed citation hosts. ACQ-484 queued waiting_on_owner with one host question for the next package. Reopens on the supervisor's yes."
     },
     {
      "id": "F274",
