@@ -171,6 +171,7 @@
   ]
  },
  "log": [
+  "2026-12-03T16:48Z worker F346: 7 Evanston congregations with a published care ministry recorded; 1 email text ready (em-1205c, Unitarian Church of Evanston); class congregations now at 3 before a reply",
   "2026-12-03T15:25Z worker cse_014eaiSe53nY4ekUsA2Bdx1g (PJ02): em-1128b set ready for 6 Dec with compose file ops/proposals/em-1128b-roundtable-tip.md; tip A sent 3 Dec, no reply yet.",
   "2026-11-28T00:55Z worker cse_014eaiSauSkeGhjrd8SZfMJD: PJ02 tip A (retroactive Medicaid, RoundTable tips route) prepared, status ready, held until the pending-nursing-home guide is live",
   "2026-11-28T18:23Z worker cse_014eaiScbwrV3He7oNLsZu4e: ACQ-222 Open Enrollment (7 Dec) post text ready for the operator as P-1203-OEP, PJ03 slot Thu 3 Dec North Shore What's Happening, landing on the live SHIP guide (fb-nsh-1203); not posted",
@@ -209,8 +210,7 @@
   "2026-12-03T05:48Z worker F223: P-JAN-MAOEP banked for January 2027 (Medicare Advantage Open Enrollment Period in Medicare's words)",
   "2026-12-03T05:48Z worker F224: email text ready for Evanston Latinos' community resources list (em-1203l)",
   "2026-12-03 worker F244: banked post text P-DRIVE-1 for the driving guide (#163), usable once it is live",
-  "2026-12-03T08:25Z worker cse_014eaiScmiioyvGKQtcMtwcp: 2 email texts ready (VFW Post 7186, American Legion Post 42; F254)",
-  "2026-12-03T08:40Z worker cse_014eaiScmiioyvGKQtcMtwcp: post text P-LIHEAP-1 banked (F257)"
+  "2026-12-03T08:25Z worker cse_014eaiScmiioyvGKQtcMtwcp: 2 email texts ready (VFW Post 7186, American Legion Post 42; F254)"
  ],
  "ready": [
   {
@@ -1132,6 +1132,18 @@
    "tag": "em-1203p",
    "file": "ops/proposals/the-602-guest-pitch.md",
    "note": "F284 (3 Dec): Evanston parents' podcast with no episode on aging parents; asks Joseph to be a guest, so send only after his one yes (ONLY YOU line); dup-checked 3 Dec (Gmail in:sent, growth.json, state.json); send from Gmail's own window, never a connector draft; counts toward the 5-a-day email limit"
+  },
+  {
+   "type": "email_draft",
+   "org": "Unitarian Church of Evanston, Pastoral Care Team and Caregiver Support Group (published general address, 3 Dec)",
+   "for": "operator",
+   "status": "ready",
+   "created_utc": "2026-12-03T16:48Z",
+   "not_before_utc": "2026-12-05T15:00Z",
+   "tag": "em-1205c",
+   "domain_sha256": "8ba8e7e712b0c6ba",
+   "file": "ops/proposals/unitarian-church-evanston-pastoral-care.md",
+   "note": "F346 congregations (ops/research/evanston-congregations-care-ministries-2026-12-03.md); third and last of the congregations class before a reply; send from Gmail's own window with plain links, never a connector draft; dup-checked 3 Dec (Gmail in:sent, state.json, growth.json)"
   }
  ]
 }
