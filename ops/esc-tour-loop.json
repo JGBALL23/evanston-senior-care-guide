@@ -874,25 +874,6 @@
    "found_utc": "2026-12-03T18:13Z",
    "not_before_utc": "2026-12-23T15:00Z",
    "note": "28-day rule: illinois-parent-refuses-to-move-guardianship published 25 Nov 2026; element eligible 23 Dec 2026."
-  },
-  {
-   "id": "ACQ-504",
-   "task": "Publish batch: port incontinence-supplies-medicare-medicaid-illinois from drafts (661db05) to a new branch claude/publish-batch-20261203-1 from main, build, five checks and every suite, quotation checker, open one review PR 'Publish batch: 1 guide' for tomorrow's package.",
-   "workstream": "publish",
-   "lane": "publish",
-   "source": "plan",
-   "key": "publish-batch:20261203-1",
-   "priority": 1,
-   "evidence": "ops/reviews/incontinence-supplies-medicare-medicaid-illinois.md: counts line, 'Verdict: publish-ready after corrections', 'Corrections verified: 2026-12-03, agent in cse_014eaiSbJiEERrLNmhbrTeCx'. Slug on drafts e09c8d4, absent from main 8bf3790; no open publish batch (#90 superseded).",
-   "expected_tour_acquisition_value": "publishing turns a verified draft into a page families can find",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main open with the page ported, build clean, all suites pass or listed as not run, quotation checker FOUND; controller/package/batch set",
-   "score": 6.0,
-   "status": "ready",
-   "found_utc": "2026-12-03T18:17Z"
   }
  ],
  "completed": [
@@ -13585,6 +13566,33 @@
    ],
    "done_utc": "2026-12-03T15:12Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-504",
+   "task": "Publish batch: port incontinence-supplies-medicare-medicaid-illinois from drafts (661db05) to a new branch claude/publish-batch-20261203-1 from main, build, five checks and every suite, quotation checker, open one review PR 'Publish batch: 1 guide' for tomorrow's package.",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "plan",
+   "key": "publish-batch:20261203-1",
+   "priority": 1,
+   "evidence": "ops/reviews/incontinence-supplies-medicare-medicaid-illinois.md: counts line, 'Verdict: publish-ready after corrections', 'Corrections verified: 2026-12-03, agent in cse_014eaiSbJiEERrLNmhbrTeCx'. Slug on drafts e09c8d4, absent from main 8bf3790; no open publish batch (#90 superseded).",
+   "expected_tour_acquisition_value": "publishing turns a verified draft into a page families can find",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main open with the page ported, build clean, all suites pass or listed as not run, quotation checker FOUND; controller/package/batch set",
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-12-03T18:17Z",
+   "result": "Publish batch PR #169 (claude/publish-batch-20261203-1 from main 8bf3790, commit on branch): incontinence-supplies-medicare-medicaid-illinois ported from drafts 661db05 with its dict unchanged, CARDS, 5 SRC entries, RELATED; named from medicare-durable-medical-equipment-coverage and illinois-fide-snp-explained (build requires two inbound). Build clean; test.js 768/768; check-guides 5293 passed; every tools suite and direct_inquiry_consistency pass; check-mobile-nav not run here; check-citations 2 dead, both pre-existing truleeevanston.com links on the cost guide (403 to the script, 200 to a browser). Quotation checker 14/14 FOUND. Package window closed (cut done 10:02Z), so it enters the 4 Dec package.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "PR #169"
+   },
+   "lesson": "A ported guide needs two inbound RELATED picks; replace a pick whose guide keeps two or more inbound links, or the build rejects it.",
+   "done_utc": "2026-12-03T18:23Z",
+   "minutes": 6
   }
  ],
  "blocked": [],
@@ -13595,7 +13603,7 @@
   "picked": "ACQ-502 added (waiting_on_data to 4 Dec 06:00Z); ACQ-501 untouched (4 Dec 06:00Z)",
   "why": "Worked: 31 study blocks (8 act); site absent from Bing/DuckDuckGo found (S10); ACQ-502 queued; stopped: time; resume: next session on F386-F391"
  },
- "last_verified_action": "ACQ-489 done 2026-12-03T15:12Z: Live check 3 Dec 2026 15:1xZ: ops/live.json main = 8bf3790 (the #159 merge commit), deployed 12:31Z by the publish-after-merge task, 62 pages checked, nothing …",
+ "last_verified_action": "ACQ-504 done 2026-12-03T18:23Z: Publish batch PR #169 (claude/publish-batch-20261203-1 from main 8bf3790, commit on branch): incontinence-supplies-medicare-medicaid-illinois ported from draft…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -14504,9 +14512,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T18:17Z",
+   "utc": "2026-12-03T18:23Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 9
+   "productive_min": 15,
+   "deliverables": [
+    "publish_pr:PR #169"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -19735,7 +19746,7 @@
    "contains": [
     167
    ],
-   "batch": null,
+   "batch": 169,
    "accuracy": null,
    "out": [],
    "excluded": [],
@@ -19833,7 +19844,8 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [
-     168
+     168,
+     169
     ],
     "owner_open": 1,
     "cooldown_until_utc": "2026-12-03T19:33Z",
