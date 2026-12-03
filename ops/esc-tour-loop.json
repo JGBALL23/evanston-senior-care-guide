@@ -13052,9 +13052,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd49BhSq5BA8C72iLR",
-   "utc": "2026-12-03T03:13Z",
+   "utc": "2026-12-03T03:15Z",
    "since_utc": "2026-12-03T02:27Z",
-   "productive_min": 47,
+   "productive_min": 50,
    "deliverables": [
     "publish_pr:#154",
     "research_report:ops/research/high-intent-referrers-2026-12-03.md",
@@ -18550,6 +18550,28 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T03:15Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "key": "frontier-f156",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: Nielsen Norman Group, 'Reading Content on Mobile Devices' (Kate Moran, 11 Dec 2016: no practical comprehension gap on phones, but 'reading on mobile becomes more difficult as the complexity of the content increases'; 'prioritizing brevity') and 'Table of Contents: The Ultimate Design Guide' (6 Oct 202…",
+     "verdict": "watch"
+    },
+    {
+     "utc": "2026-12-03T03:13Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "key": "frontier-f155",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: Catholic Charities of the Archdiocese of Chicago, Service Coordination (catholiccharities.net/senior-care/service-coordination/): for adults 'over age 60 in Cook or Lake County' living independently at home; 'person-centered, in-home assessments', care plans, benefits help, home-delivered meals, chore…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T03:08Z",
      "run": "cse_014eaiSd49BhSq5BA8C72iLR",
      "key": "frontier-f154",
@@ -20162,28 +20184,6 @@
      "added": 0,
      "result": "Read 1 Dec 2026: Steve Krug's 'Usability test script - Web sites' (sensible.com, from Rocket Surgery Made Easy), home page tour question: whose site, what can you do, what is it for; his free downloads page (the trunk test's book is not free, not read). Walked the live home, /assisted-living-evanston/ and a guide at i…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-01T17:58Z",
-     "run": "cse_014eaiSaav2uWGhY6KsYcgRo",
-     "key": "frontier-l11",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 1 Dec 2026: garyvaynerchuk.com 'The GaryVee Content Strategy' (pillar piece cut into many platform-native pieces); cloud.json per_tag (fb-wnk-1201 assessment hook, Winnetka: 6 genuine visitors, the best tag; fb-lkf-1129: 4); growth.json ready (16 texts to 14 Dec, 6 banked); state.json Lake Forest venue (same netw…",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-01T17:56Z",
-     "run": "cse_014eaiSaav2uWGhY6KsYcgRo",
-     "key": "frontier-l12",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 1 Dec 2026: NASMM FAQs (services, written estimates, questions to ask; senior living, care managers, physicians, social workers and attorneys named among those who contact move managers); web search for move managers serving Evanston and the North Shore. Sencarta's Evanston list returned HTTP 500; the one North S…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -23730,9 +23730,14 @@
      "evidence": "F153 (3 Dec): HACC's Evanston senior building pages name no coordinator; search results of 3 Dec show Catholic Charities runs senior-care service coordination in Cook County.",
      "output": "A verdict (act with one prepared text for the operator, watch or drop).",
      "why": "High intent: coordinators see the moment independent living stops being enough, in Evanston buildings.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T03:13Z",
-     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR"
+     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T03:13Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "added": 0,
+     "result": "Read 3 Dec 2026: Catholic Charities of the Archdiocese of Chicago, Service Coordination (catholiccharities.net/senior-care/service-coordination/): for adults 'over age 60 in Cook or Lake County' living independently at home; 'person-centered, in-home assessments', care plans, benefits help, home-delivered meals, chore housekeeping, caregiver services, 'Nursing Home Pre-Screening', adult day and emergency home response; Cook and Lake County, no towns or buildings named (map not readable); phone only (two numbers on the page disagree), weekdays 8:30-4:30. Findings: this is care coordination of …"
     },
     {
      "id": "F156",
@@ -23742,9 +23747,14 @@
      "evidence": "ops/research/path-to-tour-2026-12-03.md: does-medicare-pay-for-senior-care 34.8 screens, va-caregiver 17.4, cost 15.0 on an iPhone 13; no note has read mobile long-form research.",
      "output": "Note; one fix PR (BUILD WHAT YOU FIND, outside elements changed in 28 days) or 'nothing to apply'.",
      "why": "A reader lost 20 screens into a guide never reaches its next step.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T03:13Z",
-     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR"
+     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T03:15Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "added": 0,
+     "result": "Read 3 Dec 2026: Nielsen Norman Group, 'Reading Content on Mobile Devices' (Kate Moran, 11 Dec 2016: no practical comprehension gap on phones, but 'reading on mobile becomes more difficult as the complexity of the content increases'; 'prioritizing brevity') and 'Table of Contents: The Ultimate Design Guide' (6 Oct 2023): a table of contents 'increases the discoverability of the content that is low on the page', belongs near the top, on phones in the main body and nonsticky, labelled 'On This Page' or 'Contents', link labels matching the headings, plus back-to-top links. Ours (main 700bc22+#15…"
     },
     {
      "id": "F157",
