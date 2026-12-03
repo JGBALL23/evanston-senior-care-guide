@@ -400,13 +400,13 @@
   },
   {
    "id": "ACQ-422",
-   "task": "Add one sourced paragraph to the live guide hospital-discharge-not-safe-to-go-home, section 'If the next step is a nursing home or rehab': per CMS QSO-25-24-Hospitals (5 Sep 2025), Appendix A A-0813/A-0814, §482.43(d)(1)-(2): the hospital must include in the discharge plan a list of Medicare-participating HHAs, SNFs, IRFs or LTCHs (for a SNF in the area the patient requests), must inform the patient or representative of their freedom to choose and must not limit the qualified providers; if the preference cannot be arranged it must explain why; plan members are told to verify the network. Quote the regulation text exactly, keep its scope (hospital, Medicare-participating providers, managed care line for plan members); new SRC entry for the cms.gov memo; review PR against main in a live-page slot, reader-checked",
+   "task": "Add one sourced paragraph to the live guide hospital-discharge-not-safe-to-go-home, section 'If the next step is a nursing home or rehab': per CMS QSO-25-24-Hospitals (5 Sep 2025), Appendix A A-0813/A-0814, §482.43(d)(1)-(2): the hospital must include in the discharge plan a list of Medicare-participating HHAs, SNFs, IRFs or LTCHs (for a SNF in the area the patient requests), must inform the patient or representative of their freedom to choose and must not limit the qualified providers; if the preference cannot be arranged it must explain why; plan members are told to verify the network. Quote the regulation text exactly, keep its scope (hospital, Medicare-participating providers, managed care line for plan members); new SRC entry for the cms.gov memo; review PR against main in a live-page slot, reader-checked ALSO in the same commit (added 3 Dec 2026, F197; one round per page): where the guide mentions observation status, one sourced sentence from the CMS MOON fact sheet (cms.gov/newsroom/fact-sheets/medicare-outpatient-observation-notice-moon, read 3 Dec 2026): hospitals must give the Medicare Outpatient Observation Notice to people 'receiving observation services as outpatients for more than 24 hours', 'no later than 36 hours after observation services are initiated or, if sooner, upon release', with an oral explanation.",
    "workstream": "search",
    "lane": "search",
    "source": "plan",
    "key": "improve:discharge-list-and-choice",
    "priority": 2,
-   "evidence": "ops/strategy/F86-cms-discharge-list-and-choice.md: https://www.cms.gov/files/document/qso-25-24-hospitals-original-release-date-2025-09-05.pdf read 2 Dec 2026 (A-0813, A-0814); live guide has no list/choice line (F77 watch). Search Console 25 Nov read: discharge-stage and nursing-home Medicare queries dominate impressions (does-medicare-pay-for-senior-care 781 impressions).",
+   "evidence": "ops/strategy/F86-cms-discharge-list-and-choice.md: https://www.cms.gov/files/document/qso-25-24-hospitals-original-release-date-2025-09-05.pdf read 2 Dec 2026 (A-0813, A-0814); live guide has no list/choice line (F77 watch). Search Console 25 Nov read: discharge-stage and nursing-home Medicare queries dominate impressions (does-medicare-pay-for-senior-care 781 impressions).; CMS MOON fact sheet read 3 Dec 2026 (F197)",
    "expected_tour_acquisition_value": "families at hospital discharge learn they may choose the place and the area, which is the moment a nearby community is named; keeps the decision-stage reader on the guide that leads to the tour path",
    "impact": 2,
    "confidence": 4,
@@ -13186,9 +13186,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSen4rNcMdnXbztr96W",
-   "utc": "2026-12-03T05:29Z",
+   "utc": "2026-12-03T05:30Z",
    "since_utc": "2026-12-03T03:57Z",
-   "productive_min": 39,
+   "productive_min": 40,
    "deliverables": [
     "map_item:S2, R1, SC5",
     "verification:main b7e3a41",
@@ -18738,6 +18738,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T05:30Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "key": "frontier-f197",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "Read 3 Dec 2026: CMS fact sheet 'Medicare Outpatient Observation Notice (MOON)' (NOTICE Act: notice to people 'receiving observation services as outpatients for more than 24 hours', 'no later than 36 hours after observation services are initiated or, if sooner, upon release', oral explanation, signature) and the CMS m…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T05:28Z",
      "run": "cse_014eaiSen4rNcMdnXbztr96W",
      "key": "frontier-f196",
@@ -20362,17 +20373,6 @@
      "added": 0,
      "result": "2 Dec 2026: digital.gov plain-language guide, Design and Headings pages read (question > statement > topic headings). /guides/ on main: card headings mostly questions, the rest specific statements; title rewrites stay with search-lane evidence. One vague chip label 'Getting oriented' is a CATEGORIES value shared with …",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-02T05:54Z",
-     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
-     "key": "frontier-f60",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "2 Dec 2026: Levy Senior Center Senior Social Services page (SHIP counsellor on Medicare supplements; no LTC content, no outside guides, no take-away route) and ilaging SHIP page (state handouts incl. Medicaid spenddown and income/asset limit PDFs; partner contacts for sites only) read. No published route for a guide; …",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -24636,9 +24636,14 @@
      "evidence": "P-EDG-1205-B (ready, 5 Dec) asks families the inpatient-or-observation question; the MOON form has not been read in any note.",
      "output": "Note; the post text or a guide line corrected if the form differs, or 'nothing to apply'.",
      "why": "Observation status decides whether Medicare pays for rehab; a family that knows the notice asks in time.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T05:29Z",
-     "added_by": "cse_014eaiSen4rNcMdnXbztr96W"
+     "added_by": "cse_014eaiSen4rNcMdnXbztr96W",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T05:30Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "added": 0,
+     "result": "Read 3 Dec 2026: CMS fact sheet 'Medicare Outpatient Observation Notice (MOON)' (NOTICE Act: notice to people 'receiving observation services as outpatients for more than 24 hours', 'no later than 36 hours after observation services are initiated or, if sooner, upon release', oral explanation, signature) and the CMS manual search results (Claims Processing Manual ch. 30). No live guide names the MOON. Applied same session: P-EDG-1205-B (ready for 5 Dec) gains one sourced MOON sentence and the CMS link (old text kept); the same fact is folded into ACQ-422 (hospital-discharge-not-safe-to-go-hom…"
     },
     {
      "id": "F198",
