@@ -517,6 +517,25 @@
    "found_utc": "2026-12-03T02:42Z",
    "not_before_utc": "2026-12-04T03:00Z",
    "note": "3 Dec (cse_014eaiSd49BhSq5BA8C72iLR): research done (ops/research/local-intent-search-2026-12-03.md): local searches are won by directories; /assisted-living-evanston/ already answers the cost query on-page and lacks only the list. Nursing-home rows ready from CMS data (8 in Evanston). Blocked: IDPH's assisted living list (llcs.dph.illinois.gov facility-lookup) will not load from this session (scripts answer 400 / ERR_BLOCKED_BY_ORB; curl gets only the shell); the open-data copy is from 2019. Tried: curl, Chromium via Playwright, data.illinois.gov, IDPH data catalog. Needs: the supervising session's Chrome to save the Evanston assisted living / shared housing / dementia-program rows to ops/research/idph-evanston-al-2026-12.csv; then the build runs unchanged. Title and link changes wait for the directory (the page's on-page answer to the one local query is already there)."
+  },
+  {
+   "id": "ACQ-446",
+   "task": "Add a contextual link to /assisted-living-evanston/ (anchor text 'Assisted living in Evanston, Illinois', the same RELATED card the cost, levels, independent living and inspection guides already carry) to the related-guide lists of home-care-or-assisted-living-illinois, nursing-homes-evanston and assisted-living-money-runs-out-illinois, as one small review PR against main from claude/al-evanston-internal-links; not the memory care guide (its related list is pending in package #154).",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-f147-al-evanston-internal-links",
+   "priority": 2,
+   "evidence": "Whitespark 2026 Local Search Ranking Factors (read 3 Dec 2026): top local organic factors include 'Geographic (City/Neighborhood) Keyword Relevance of Content' and 'Internal Linking Across Entire Website'. Main 700bc22: only 4 of 64 guides link /assisted-living-evanston/ in the body; the three named guides discuss choosing or paying for assisted living and do not. Make Search Console read 2 Dec: /assisted-living-evanston/ position 51.0, 'assisted living cost evanston il' position 74.2.",
+   "expected_tour_acquisition_value": "Moves the local page that carries the tour step up for Evanston searches by linking it from the guides where families compare assisted living; measured as the page's impressions and position in the next Make reads.",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main open with the three RELATED entries added, build clean, every suite passes, PR number in planner/lanes[id=search]/open_prs",
+   "score": 6.0,
+   "status": "ready",
+   "found_utc": "2026-12-03T02:58Z"
   }
  ],
  "completed": [
@@ -13007,18 +13026,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd49BhSq5BA8C72iLR",
-   "utc": "2026-12-03T02:57Z",
+   "utc": "2026-12-03T02:58Z",
    "since_utc": "2026-12-03T02:27Z",
-   "productive_min": 31,
+   "productive_min": 33,
    "deliverables": [
     "publish_pr:#154",
     "research_report:ops/research/high-intent-referrers-2026-12-03.md",
     "pr:#155"
-   ],
-   "current": {
-    "what": "explore:frontier:F147",
-    "since_utc": "2026-12-03T02:57Z"
-   }
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-02T17:13Z"
@@ -18502,9 +18517,20 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 12,
    "exhausted_max_hours": 96,
-   "exhausted_until_utc": "2026-12-03T13:06Z",
-   "empty_streak": 1,
+   "exhausted_until_utc": "",
+   "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-03T02:58Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "key": "frontier-f147",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 1,
+     "result": "Read 3 Dec 2026: Whitespark 2026 Local Search Ranking Factors (whitespark.ca/local-search-ranking-factors, published 6 Nov 2025), local organic top factors: 'Dedicated Page for Each Service', 'Geographic (City/Neighborhood) Keyword Relevance of Content', 'Quality/Authority of Inbound Links to Domain', 'Internal Linkin…",
+     "verdict": "act"
+    },
     {
      "utc": "2026-12-03T02:57Z",
      "run": "cse_014eaiSd49BhSq5BA8C72iLR",
@@ -20128,17 +20154,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Question: which organizations are the state-designated Caregiver Resource Centers for Evanston and the North Shore townships, and is there an honest, prepared way to reach them? Read 1 Dec 2026: Illinois Department on Aging, Family and Caregiver Resource Centers page (ilaging.illinois.gov/programs/caregiver/crc2.html)…"
-    },
-    {
-     "utc": "2026-12-01T17:30Z",
-     "run": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
-     "key": "frontier-f31",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 1,
-     "result": "Read 1 Dec 2026: ageoptions.org home, contact page, resource menu and the Library CARES page (rendered). AgeOptions lists its own programs and a provider referral search; no outside guides and no suggestion route in what was read. Contact page: 'Our goal is to respond to all inquiries within 24 hours' (added to L02a a…",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -23549,9 +23564,14 @@
      "evidence": "ACQ-444 research of 3 Dec: directories own 'assisted living Evanston IL'; /assisted-living-evanston/ at position 51 with the cost answer already on the page; no note has read local SEO research.",
      "output": "Note; one task (a link earned from a local site, a content change outside the 28-day rule) or 'nothing to apply'.",
      "why": "The owner's 2 Dec project: local search, not national.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T02:56Z",
-     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR"
+     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T02:58Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "added": 1,
+     "result": "Read 3 Dec 2026: Whitespark 2026 Local Search Ranking Factors (whitespark.ca/local-search-ranking-factors, published 6 Nov 2025), local organic top factors: 'Dedicated Page for Each Service', 'Geographic (City/Neighborhood) Keyword Relevance of Content', 'Quality/Authority of Inbound Links to Domain', 'Internal Linking Across Entire Website', 'Website's Degree of Focus on a Specific Niche' (group weights only in a chart image, not read). Applied to main 700bc22: dedicated local pages exist for assisted living (/assisted-living-evanston/), independent living and nursing homes in Evanston; a me…"
     },
     {
      "id": "F148",
