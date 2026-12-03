@@ -20,11 +20,41 @@
 #
 # Do NOT work around this by turning certificate validation off (-k,
 # --insecure, or an empty CA bundle): a citation this script cannot verify
-# must stay a failure. Until the script is taught to supply ilga.gov's
-# missing intermediate, open each ilga.gov citation in a browser and record
-# the date in the pull request. The daily drafts routine stops on any FAIL,
-# so ilga.gov citations must not reach the drafts branch before then.
-# Tracked as U11 in the Project Control Center.
+# must stay a failure.
+#
+# ILGA CITATIONS, 2 Dec 2026 (replaces pull request #127, which the
+# supervising session declined on 1 Dec: it sent automated requests to
+# www.ilga.gov under a browser user agent, and www.ilga.gov answers
+# automated clients with "Automated Request Blocked" and points them to its
+# file repository). This script now sends NO request to www.ilga.gov or
+# ilga.gov. Every ilga.gov citation is checked against the matching file in
+# ILGA's public file repository, https://ftp.ilga.gov/ ("synchronized
+# nightly from ILGA production systems"), with a user agent that names this
+# checker:
+#   (www.)ilga.gov/Documents/legislation/ilcs/documents/CCCCAAAA<rest>.htm
+#       -> ftp.ilga.gov/ILCS/Ch CCCC/Act AAAA/CCCCAAAA<rest>.html
+#   (www.)ilga.gov/ftp/<path>  -> ftp.ilga.gov/<path>
+#   (www.)ilga.gov/Legislation/PublicActs/View/GGG-NNNN
+#       -> ftp.ilga.gov/Public Acts/GGG/GGG-NNNN.htm
+#   ftp.ilga.gov/<path>        -> itself
+# A citation that matches none of these, or whose file is not in the
+# repository, stays a FAIL ("nomap" or the HTTP code).
+#
+# ftp.ilga.gov sends its server certificate without the intermediate.
+# certs/sectigo-public-server-authentication-ca-ov-r40.pem is the
+# certificate named in the "CA Issuers" field of ilga.gov's own certificate
+# (http://crt.sectigo.com/SectigoPublicServerAuthenticationCAOVR40.crt,
+# subject "Sectigo Public Server Authentication CA OV R40", issued by
+# "Sectigo Public Server Authentication Root R46", valid to 13 May 2040,
+# SHA-256 8E:B2:F1:7D:66:89:41:C3:9A:7F:CA:0C:EE:12:7A:E0:EB:AF:44:46:10:63:1C:CA:3C:D1:9E:AB:46:C5:82:4A).
+# Before every run the script proves with `openssl verify` that this
+# intermediate chains to a root already in the system trust store, and only
+# then adds it to that store's roots for ILGA repository requests. The root
+# still has to come from the system store and the server certificate is
+# still fully validated. If openssl or a system CA file is missing, or the
+# proof fails, ILGA citations fail as before. When the intermediate expires
+# or ILGA changes certificate authority, replace the file from the new
+# certificate's "CA Issuers" address.
 
 set -u
 cd "$(dirname "$0")" || exit 1
@@ -41,6 +71,46 @@ else
   echo "  no curl available - cannot resolve citations"
   exit 1
 fi
+
+# ILGA's missing intermediate (see the header). Only with a plain curl that
+# reads a CA file: curl.exe on Windows uses the Windows store, which fetches
+# the intermediate itself.
+ILGA_BUNDLE=""
+ILGA_INTER=certs/sectigo-public-server-authentication-ca-ov-r40.pem
+ILGA_UA="evanstonseniorcareguide.com check-citations.sh (citation link checker)"
+if ! command -v curl.exe >/dev/null 2>&1 && command -v openssl >/dev/null 2>&1 && [ -f "$ILGA_INTER" ]; then
+  SYS_CA=""
+  for f in "${CURL_CA_BUNDLE:-}" "${SSL_CERT_FILE:-}" /etc/ssl/certs/ca-certificates.crt /etc/pki/tls/certs/ca-bundle.crt /etc/ssl/cert.pem; do
+    if [ -n "$f" ] && [ -f "$f" ]; then SYS_CA=$f; break; fi
+  done
+  if [ -n "$SYS_CA" ] && openssl verify -CAfile "$SYS_CA" "$ILGA_INTER" >/dev/null 2>&1; then
+    ILGA_BUNDLE=.ilga-bundle.pem
+    cat "$SYS_CA" "$ILGA_INTER" > "$ILGA_BUNDLE"
+    echo "  ILGA intermediate verified against $SYS_CA"
+  else
+    echo "  ILGA intermediate NOT verified - ILGA citations will fail"
+  fi
+fi
+
+# Print the ftp.ilga.gov repository address for an ilga.gov citation, or
+# nothing when it has no mapping.
+ilga_repo() {
+  python -c "
+import re, sys
+u = sys.argv[1]
+m = re.match(r'https?://(?:www\\.)?ilga\\.gov/Documents/legislation/ilcs/documents/((\\d{4})(\\d{4})[^/]*)\\.htm\$', u, re.I)
+if m:
+    print('https://ftp.ilga.gov/ILCS/Ch%%20%s/Act%%20%s/%s.html' % (m.group(2), m.group(3), m.group(1))); sys.exit()
+m = re.match(r'https?://(?:www\\.)?ilga\\.gov/ftp/(.+)\$', u, re.I)
+if m:
+    print('https://ftp.ilga.gov/' + m.group(1)); sys.exit()
+m = re.match(r'https?://(?:www\\.)?ilga\\.gov/Legislation/PublicActs/View/((\\d+)-\\d+)\$', u, re.I)
+if m:
+    print('https://ftp.ilga.gov/Public%%20Acts/%s/%s.htm' % (m.group(2), m.group(1))); sys.exit()
+if re.match(r'https://ftp\\.ilga\\.gov/', u, re.I):
+    print(u)
+" "$1"
+}
 
 # The slug list is DERIVED from build-guides.py. It used to be five names
 # typed in here, which meant a sixth guide's citations were silently never
@@ -73,14 +143,25 @@ echo "  resolving $total unique citations"
 
 while IFS= read -r u; do
   [ -z "$u" ] && continue
-  code=$(CURL -s -o /dev/null -L --max-time 35 -A "Mozilla/5.0" -w '%{http_code}' "$u")
+  case "$u" in
+    http://ilga.gov/*|https://ilga.gov/*|http://*.ilga.gov/*|https://*.ilga.gov/*)
+      r=$(ilga_repo "$u")
+      if [ -z "$r" ]; then
+        code=nomap
+      elif [ -n "$ILGA_BUNDLE" ]; then
+        code=$(CURL -s -o /dev/null --max-time 35 -A "$ILGA_UA" --cacert "$ILGA_BUNDLE" -w '%{http_code}' "$r")
+      else
+        code=$(CURL -s -o /dev/null --max-time 35 -A "$ILGA_UA" -w '%{http_code}' "$r")
+      fi ;;
+    *) code=$(CURL -s -o /dev/null -L --max-time 35 -A "Mozilla/5.0" -w '%{http_code}' "$u") ;;
+  esac
   case "$code" in
     200|301|302) printf "  %-4s %s\n" "$code" "$u" ;;
     *) printf "  FAIL %-4s %s\n" "$code" "$u"; fail=$((fail + 1)) ;;
   esac
 done < .cites.txt
 
-rm -f .cite-count
+rm -f .cite-count .ilga-bundle.pem
 if [ "$fail" -eq 0 ]; then
   echo ""
   echo "  all $total citations resolve"
