@@ -14394,7 +14394,7 @@
    "holder": "cse_014eaiScRfyH4YksxzjLfbN7",
    "utc": "2026-12-03T10:35Z",
    "since_utc": "2026-12-03T09:45Z",
-   "productive_min": 44,
+   "productive_min": 45,
    "deliverables": [
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md"
@@ -20146,6 +20146,17 @@
     {
      "utc": "2026-12-03T10:35Z",
      "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "key": "frontier-f320",
+     "avenue": "frontier",
+     "lane": "search",
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: read Medicare.gov 'Insulin' ($35 a month per product, no deductible; Part B pumps vs Part D). Universal, widely published, and not part of the care-setting decision our pages answer; would muddle the Extra Help guide. Drop. Note ops/strategy/F320-insulin.md.",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-03T10:35Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
      "key": "frontier-f319",
      "avenue": "frontier",
      "lane": "search",
@@ -21771,17 +21782,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 3 Dec 2026: Evanston Community Foundation grantees page (evanstonforever.org/grantees) and its '2026 Grant Slates' PDF (community-led grants, total $444,450: youth, early childhood, food access, housing, climate, cultural groups); searched the slate for senior, older, aging, elder, caregiver, dementia, memory, me…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T05:17Z",
-     "run": "cse_014eaiSen4rNcMdnXbztr96W",
-     "key": "frontier-f179",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "3 Dec 2026: CMS 'Toolkit for Making Written Material Clear and Effective'. Read: Part 6 Chapter 7 (cms.gov PDF: which feedback methods work best; testing, not design). Part 5 (graphic design guidelines) and Part 9 (older adults) are no longer at cms.gov's Toolkit addresses (404 for every chapter address tried), and th…",
      "verdict": "drop"
     }
    ],
@@ -28141,9 +28141,14 @@
      "evidence": "Text search 3 Dec 2026: 'insulin' appears only in the move-timing guide (assisted living rules). medicare.gov is an allowed host.",
      "output": "A sourced line as a review PR task, or 'nothing to apply'.",
      "why": "Monthly drug costs change what a family can afford after a move.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T10:34Z",
-     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T10:35Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "added": 0,
+     "result": "3 Dec 2026: read Medicare.gov 'Insulin' ($35 a month per product, no deductible; Part B pumps vs Part D). Universal, widely published, and not part of the care-setting decision our pages answer; would muddle the Extra Help guide. Drop. Note ops/strategy/F320-insulin.md."
     },
     {
      "id": "F321",
