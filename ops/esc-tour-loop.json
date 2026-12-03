@@ -663,6 +663,27 @@
    "found_utc": "2026-12-03T10:07Z",
    "not_before_utc": "2026-12-28T15:00Z",
    "note": "Titles and descriptions of both pages changed 29-30 Nov; the 28-day rule holds this until the Search Console reads after 28 Dec measure the first change."
+  },
+  {
+   "id": "ACQ-493",
+   "task": "From 29 Dec 2026 (the byline added by 8c020a0 on 1 Dec is then out of its 28-day window): put the guide's reviewed date into the byline line on the first screen of every guide ('Last reviewed <date>' next to 'Written by Joseph Gonzales'), in the guide template of build-guides.py, keeping it equal to the footer date and to dateModified; one small review PR from current main with the before-number (arrivals and onward clicks on guide pages over 28 days); reader-verified.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-F293-review-date-first-screen",
+   "evidence": "Google Search Central 'Help Google Search know the best date for your web page' read 3 Dec 2026: 'Add a user-visible date to the page and feature it prominently.' MedlinePlus 'Evaluating Health Information' (F125, 3 Dec): 'Is the information up to date?'. Main 8bf3790: all 67 guides show 'Last reviewed' only at 98% of the page; dates equal dateModified on all 67 (checked 3 Dec). F125 parked the same fix to 29 Dec under the 28-day rule; no task held it.",
+   "expected_tour_acquisition_value": "A family sees at once that a Medicare or Medicaid figure is current, which earns the trust that precedes a tour request; Google is told the same date it reads in the markup.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the date in the byline on every guide, build and all suites pass, reader verified, PR number in planner/lanes[id=search]/open_prs",
+   "score": 8.0,
+   "status": "waiting_on_data",
+   "priority": 2,
+   "found_utc": "2026-12-03T10:13Z",
+   "not_before_utc": "2026-12-29T15:00Z",
+   "note": "Byline element changed 1 Dec (8c020a0); 28-day rule until 29 Dec."
   }
  ],
  "completed": [
@@ -14212,7 +14233,7 @@
    "holder": "cse_014eaiScRfyH4YksxzjLfbN7",
    "utc": "2026-12-03T10:12Z",
    "since_utc": "2026-12-03T09:45Z",
-   "productive_min": 14,
+   "productive_min": 16,
    "deliverables": [
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md"
@@ -19962,6 +19983,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T10:13Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "key": "frontier-f293",
+     "avenue": "frontier",
+     "lane": "search",
+     "candidates": 1,
+     "added": 1,
+     "result": "3 Dec 2026: read Google's 'Help Google Search know the best date for your web page'; checked 67 guides on main: 'Last reviewed' equals dateModified on all, but sits at the page foot (not prominent). Same fix as F125, parked to 29 Dec by the 28-day rule on the byline (1 Dec) and never queued: now ACQ-493 waiting until …",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-03T10:12Z",
      "run": "cse_014eaiScRfyH4YksxzjLfbN7",
      "key": "frontier-f292",
@@ -21591,17 +21623,6 @@
      "added": 0,
      "result": "Read 3 Dec 2026: Google Search Central, 'Get on Discover' (developers.google.com/search/docs/appearance/google-discover): images 'At least 1200 px wide'; enable large previews with the 'max-image-preview:large setting, or by using AMP'; titles that 'capture the essence of the content'; content 'timely for current inte…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T03:05Z",
-     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
-     "key": "frontier-f151",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: Evanston Public Library 'Supporting Community Wellness' (epl.org/connect/support/): wellness services run by partners (Turning Point's Mobile Living Room, the Mobile Crisis Response Team table, Impact Behavioral Health's monthly table, the Alzheimer's Association caregiver group, brain-health classes …",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -27501,9 +27522,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'freshness' appears in no question; F158 touched dateModified for structured data only. ACQ-043 waits to move Medicare figures to 2027.",
      "output": "One template or page fix as a review PR (outside the tour form), or 'clean' with what was checked.",
      "why": "A family reading a 2026 figure in January must see its year at once; a clear date also earns trust.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T10:10Z",
-     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T10:13Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "added": 1,
+     "result": "3 Dec 2026: read Google's 'Help Google Search know the best date for your web page'; checked 67 guides on main: 'Last reviewed' equals dateModified on all, but sits at the page foot (not prominent). Same fix as F125, parked to 29 Dec by the 28-day rule on the byline (1 Dec) and never queued: now ACQ-493 waiting until 29 Dec. 2026 figures state their year; 2027 refresh already queued. Note ops/strategy/F293-page-dates.md."
     },
     {
      "id": "F294",
