@@ -1065,25 +1065,6 @@
    "note": "live-page limit reached for 3 Dec Chicago (review PRs #164, #165, #167 and #170 opened today); one per PR from current main from 4 Dec (cse_014eaiSdbX5hV6nhVdpEYTtT)"
   },
   {
-   "id": "ACQ-521",
-   "task": "Bank one post text (status ready, for the next open post slot after the keyed test pair, not before 15 Dec) for the free tour checklist that leads with its resident question: on a tour, ask two residents 'did you choose to move here? What do you wish you'd known?', because a 2009 Science study (Gilbert, Killingsworth, Eyre and Wilson) found people predicted how they would feel about an event far more accurately from how someone who had just been through it felt than from a description of the event, and that people do not expect this. Say only that; no claim about any community; standard disclosure; link to the checklist PDF with its own ref tag; pass the usual post checks.",
-   "workstream": "distribution",
-   "lane": "distribution",
-   "source": "plan",
-   "key": "frontier-F468-checklist-post-surrogation",
-   "evidence": "Frontier F468, 3 Dec 2026: Gilbert, Killingsworth, Eyre and Wilson, 'The Surprising Power of Neighborly Advice', Science 323:1617 (2009), full text on Harvard DASH (curl): 'people can more accurately predict their affective reactions to a future event when they know how a neighbor in their social network reacted to the event than when they know about the event itself and (ii) people do not believe this'; surrogation cut forecasting error by 49% and 63% in two experiments; 'it seems likely that in everyday life, La Rochefoucauld's advice ... is more often than not ignored.' The live tour checklist PDF already asks 'Ask two residents: did you choose to move here? What do you wish you'd known?'; no ready post text offers the checklist (growth.json ready items, 3 Dec 2026).",
-   "expected_tour_acquisition_value": "a post that gives families a reason to take the checklist on a tour; the checklist is the guide's most direct link to a visit",
-   "impact": 2,
-   "confidence": 2,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "one ready post text exists in growth.json with the study cited by name and year, the checklist link tagged, disclosure unchanged, and the post checks recorded",
-   "score": 4.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-03T19:54Z"
-  },
-  {
    "id": "ACQ-522",
    "task": "Assessment back-button fix (review PR against main, app.js only, under the home page's 28-day and 30-visitor rules; can share a PR with ACQ-515 if both are due): make the browser/phone Back button step back one question inside the six-question assessment instead of leaving the site, e.g. history.pushState with the step number on each answer and a popstate handler that re-renders the previous step with earlier answers kept; no answers stored beyond the page's memory (privacy text unchanged), no change to questions, result, tour form, consent or privacy text. Test on a phone viewport: start, answer two questions, press Back: question 1 shows with its answer kept.",
    "workstream": "conversion",
@@ -14005,6 +13986,37 @@
    },
    "done_utc": "2026-12-03T20:13Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-521",
+   "task": "Bank one post text (status ready, for the next open post slot after the keyed test pair, not before 15 Dec) for the free tour checklist that leads with its resident question: on a tour, ask two residents 'did you choose to move here? What do you wish you'd known?', because a 2009 Science study (Gilbert, Killingsworth, Eyre and Wilson) found people predicted how they would feel about an event far more accurately from how someone who had just been through it felt than from a description of the event, and that people do not expect this. Say only that; no claim about any community; standard disclosure; link to the checklist PDF with its own ref tag; pass the usual post checks.",
+   "workstream": "distribution",
+   "lane": "distribution",
+   "source": "plan",
+   "key": "frontier-F468-checklist-post-surrogation",
+   "evidence": "Frontier F468, 3 Dec 2026: Gilbert, Killingsworth, Eyre and Wilson, 'The Surprising Power of Neighborly Advice', Science 323:1617 (2009), full text on Harvard DASH (curl): 'people can more accurately predict their affective reactions to a future event when they know how a neighbor in their social network reacted to the event than when they know about the event itself and (ii) people do not believe this'; surrogation cut forecasting error by 49% and 63% in two experiments; 'it seems likely that in everyday life, La Rochefoucauld's advice ... is more often than not ignored.' The live tour checklist PDF already asks 'Ask two residents: did you choose to move here? What do you wish you'd known?'; no ready post text offers the checklist (growth.json ready items, 3 Dec 2026).",
+   "expected_tour_acquisition_value": "a post that gives families a reason to take the checklist on a tour; the checklist is the guide's most direct link to a visit",
+   "impact": 2,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "one ready post text exists in growth.json with the study cited by name and year, the checklist link tagged, disclosure unchanged, and the post checks recorded",
+   "score": 4.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-03T19:54Z",
+   "result": "Banked post text P-CHECKLIST-RESIDENTS in growth.json ready (status ready, not before 15 Dec, tag fb-<group>-<MMDD>): leads with the tour checklist's resident question, cites Gilbert, Killingsworth, Eyre and Wilson, Science 2009, with its scope (students, everyday events, not moves), standard disclosure, checklist PDF link last with its own tag. Checks 3 Dec: PubMed abstract read; checklist PDF 200, one page, question present; no quotation marks, no community claim.",
+   "sources": [
+    "pubmed.ncbi.nlm.nih.gov/19299622 (abstract via NCBI eutils, 3 Dec 2026)",
+    "evanstonseniorcareguide.com/downloads/senior-living-tour-checklist.pdf (3 Dec 2026)"
+   ],
+   "lesson": "The study's participants were undergraduates on a speed date and a peer evaluation; a post that cites it says so in one sentence rather than implying it studied moves.",
+   "deliverable": {
+    "type": "post_text",
+    "ref": "ops/growth.json ready P-CHECKLIST-RESIDENTS"
+   },
+   "done_utc": "2026-12-03T20:16Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -14015,7 +14027,7 @@
   "picked": "ACQ-503 waiting_on_data; ACQ-504 done; ACQ-505 done; ACQ-506 done; ACQ-507 done; ACQ-508 done; ACQ-509 done; ACQ-510 waiting_on_data; ACQ-511 ready; ACQ-512 done; ACQ-513 ready; ACQ-514 waiting_on_data; ACQ-515 waiting_on_data; ACQ-516 ready; ACQ-517 ready; ACQ-518 ready; ACQ-519 dropped (dup of #170); ACQ-520 ready; ACQ-521 ready; ACQ-522 waiting_on_data; ACQ-523 ready",
   "why": "Worked: batch #169 now 2 guides, PR #170 (who-to-call sheet on first screen), house-sale draft reviewed+corrected+verified, ~90 frontier answers; stopped: time; resume: ready tasks ACQ-511/513/516-518/520-521/523"
  },
- "last_verified_action": "ACQ-512 done 2026-12-03T20:13Z: ops/proposals/first-reply-to-tour-request.md: optional fill-in line added after I read every inquiry myself in the email-only template, marked 3 Dec 2026 (F429…",
+ "last_verified_action": "ACQ-521 done 2026-12-03T20:16Z: Banked post text P-CHECKLIST-RESIDENTS in growth.json ready (status ready, not before 15 Dec, tag fb-<group>-<MMDD>): leads with the tour checklist's resident …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -14924,8 +14936,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdbX5hV6nhVdpEYTtT",
-   "utc": "2026-12-03T20:15Z",
-   "since_utc": "2026-12-03T20:14Z"
+   "utc": "2026-12-03T20:16Z",
+   "since_utc": "2026-12-03T20:14Z",
+   "productive_min": 1,
+   "deliverables": [
+    "post_text:ops/growth.json ready P-CHECKLIST-RESIDENTS"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
