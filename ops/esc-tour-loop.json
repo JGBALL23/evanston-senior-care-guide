@@ -13370,11 +13370,7 @@
     "verification:ops/reviews/live/check-illinois-inspection-records.md",
     "pr:#160",
     "pr:#160"
-   ],
-   "current": {
-    "what": "explore:frontier:F233",
-    "since_utc": "2026-12-03T06:13Z"
-   }
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
@@ -18921,6 +18917,17 @@
     {
      "utc": "2026-12-03T06:13Z",
      "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "key": "frontier-f233",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: the Eldercare Locator's housing booklet is 'Housing Options for Older Adults: A Guide for Making Housing Decisions' (listed on eldercare.acl.gov's Housing Options topic page, per search), but no copy on eldercare.acl.gov itself was found; the PDFs that surfaced are on third-party hosts (a Virginia director…",
+     "verdict": "watch"
+    },
+    {
+     "utc": "2026-12-03T06:13Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
      "key": "frontier-f232",
      "avenue": "frontier",
      "lane": null,
@@ -20550,16 +20557,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 2 Dec 2026: VA Lovell caregiver support page (va.gov, updated 24 Jul 2026: support coordinator line, Evanston CBOC Caregiver Support Group monthly, caregivers enrolled), ops/growth.json (19 operator items ready and unsent), planner lanes (partnerships owner_open 7, distribution 7), map/INSPECT notes (Claude-made …"
-    },
-    {
-     "utc": "2026-12-02T09:14Z",
-     "run": "cse_014eaiSc1YtBBBrZB8G2Zyhs",
-     "key": "search-va-guides-local-facility-hooks",
-     "avenue": "search",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "Read 2 Dec 2026: main _dist of va-nursing-home-and-respite-care (20 impr, pos 45 in the 25 Nov read), va-home-based-primary-care-and-aide, va-veteran-directed-care-program, va-aid-and-attendance-benefit (none names a local VA facility); VA Lovell's health services index on va.gov (no geriatrics, community living cente…"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -25435,9 +25432,14 @@
      "evidence": "The Eldercare Locator is cited by NIA (F170) and listed by NSSC (F212); its brochures have not been read.",
      "output": "Note; one change to a post text or the who-to-call sheet's wording plan, or 'nothing to apply'.",
      "why": "A national I&R service has refined the first steps over decades; borrowing the order (not the words) can make our first screen clearer.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T05:51Z",
-     "added_by": "cse_014eaiSen4rNcMdnXbztr96W"
+     "added_by": "cse_014eaiSen4rNcMdnXbztr96W",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T06:13Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "added": 0,
+     "result": "3 Dec 2026: the Eldercare Locator's housing booklet is 'Housing Options for Older Adults: A Guide for Making Housing Decisions' (listed on eldercare.acl.gov's Housing Options topic page, per search), but no copy on eldercare.acl.gov itself was found; the PDFs that surfaced are on third-party hosts (a Virginia directory, a California county agency), which are not the source, and its author is given differently in two places. Nothing read in full, nothing applied. WATCH: reopens when the booklet is opened from eldercare.acl.gov or USAging's consumer brochures page (usaging.org/consumerbrochures…"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
