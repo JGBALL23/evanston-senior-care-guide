@@ -295,13 +295,13 @@
   },
   {
    "id": "ACQ-418",
-   "task": "Add a 'Help for you, the caregiver' line to the live sheet evanston-who-to-call: quote the Illinois Department on Aging's Caregiver Resource Centers sentence (respite, counselling, support groups, training) and link the live guide illinois-family-caregiver-support-program; review PR against main in a live-page slot, reader-checked; keep the printable PDF consistent if it draws from the same text ALSO in the same commit (added 3 Dec 2026, F221; one round per page): one line for a parent who cannot pay a bill, from the City's Emergency Assistance page (cityofevanston.org/departments/health_human_services/human_services/emergency_assistance.php, read 3 Dec 2026): the City's General Assistance Office helps eligible Evanston residents with rental, mortgage, condominium assessment, utility (to stop or restore a disconnection) and food assistance, once in 12 months, for a documented emergency; (847) 448-8112, City Hall, 909 Davis St. Keep the PDF consistent if it draws from the same text, and keep the sheet one page.",
+   "task": "Add a 'Help for you, the caregiver' line to the live sheet evanston-who-to-call: quote the Illinois Department on Aging's Caregiver Resource Centers sentence (respite, counselling, support groups, training) and link the live guide illinois-family-caregiver-support-program; review PR against main in a live-page slot, reader-checked; keep the printable PDF consistent if it draws from the same text ALSO in the same commit (added 3 Dec 2026, F221; one round per page): one line for a parent who cannot pay a bill, from the City's Emergency Assistance page (cityofevanston.org/departments/health_human_services/human_services/emergency_assistance.php, read 3 Dec 2026): the City's General Assistance Office helps eligible Evanston residents with rental, mortgage, condominium assessment, utility (to stop or restore a disconnection) and food assistance, once in 12 months, for a documented emergency; (847) 448-8112, City Hall, 909 Davis St. Keep the PDF consistent if it draws from the same text, and keep the sheet one page. ALSO in the same commit (added 3 Dec 2026, F234): one line from the City's Premise Alert Program page (cityofevanston.org/departments/police/premise_alert_program.php, read 3 Dec 2026), scoped as the page scopes it: a 'confidential computer-aided dispatch (CAD) database designed to enhance the safety of people with disabilities'; 'Individuals, their families, or caregivers can voluntarily submit information ... at no cost'; forms at the Evanston Police Department, all fire stations and the Lorraine H. Morton Civic Center. Do not say it is for dementia unless the page says so; the page says 'people with disabilities'.",
    "workstream": "conversion",
    "lane": "search",
    "source": "plan",
    "key": "improve:who-to-call-caregiver-help",
    "priority": 2,
-   "evidence": "ops/strategy/F70-idoa-caregiver-pages.md: ilaging.illinois.gov caregiver pages read 2 Dec 2026; the who-to-call sheet has no caregiver-support line though the state lists Caregiver Resource Centers as the caregiver's own help; City of Evanston Emergency Assistance page read 3 Dec 2026 (F221)",
+   "evidence": "ops/strategy/F70-idoa-caregiver-pages.md: ilaging.illinois.gov caregiver pages read 2 Dec 2026; the who-to-call sheet has no caregiver-support line though the state lists Caregiver Resource Centers as the caregiver's own help; City of Evanston Emergency Assistance page read 3 Dec 2026 (F221); City Premise Alert Program page read 3 Dec 2026 (F234)",
    "expected_tour_acquisition_value": "the most printable local asset becomes complete for the family member doing the caring, who is the one who books tours",
    "impact": 2,
    "confidence": 4,
@@ -13357,9 +13357,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSen4rNcMdnXbztr96W",
-   "utc": "2026-12-03T06:13Z",
+   "utc": "2026-12-03T06:14Z",
    "since_utc": "2026-12-03T03:57Z",
-   "productive_min": 76,
+   "productive_min": 77,
    "deliverables": [
     "map_item:S2, R1, SC5",
     "verification:main b7e3a41",
@@ -18915,6 +18915,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T06:14Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "key": "frontier-f234",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: City of Evanston Premise Alert Program page: a 'confidential computer-aided dispatch (CAD) database designed to enhance the safety of people with disabilities'; families or caregivers can submit information 'at no cost'; mandated by law since 28 Aug 2009; forms at the police department, all fire stati…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T06:13Z",
      "run": "cse_014eaiSen4rNcMdnXbztr96W",
      "key": "frontier-f233",
@@ -20547,16 +20558,6 @@
      "added": 0,
      "result": "Read IDoA CCP page (ilaging.illinois.gov/programs/ccp.html, 2 Dec 2026; CCU and DON sub-pages 404, the map tool is the state's route). Compared with live illinois-community-care-program and evanston-who-to-call on main 2b35400: both already give the HelpLine first, the CCU and map tool, the DON without a score and the…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-02T09:15Z",
-     "run": "cse_014eaiSc1YtBBBrZB8G2Zyhs",
-     "key": "channels-va-lovell-caregiver-team-referrer",
-     "avenue": "channels",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 2 Dec 2026: VA Lovell caregiver support page (va.gov, updated 24 Jul 2026: support coordinator line, Evanston CBOC Caregiver Support Group monthly, caregivers enrolled), ops/growth.json (19 operator items ready and unsent), planner lanes (partnerships owner_open 7, distribution 7), map/INSPECT notes (Claude-made …"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -25440,6 +25441,83 @@
      "run": "cse_014eaiSen4rNcMdnXbztr96W",
      "added": 0,
      "result": "3 Dec 2026: the Eldercare Locator's housing booklet is 'Housing Options for Older Adults: A Guide for Making Housing Decisions' (listed on eldercare.acl.gov's Housing Options topic page, per search), but no copy on eldercare.acl.gov itself was found; the PDFs that surfaced are on third-party hosts (a Virginia directory, a California county agency), which are not the source, and its author is given differently in two places. Nothing read in full, nothing applied. WATCH: reopens when the booklet is opened from eldercare.acl.gov or USAging's consumer brochures page (usaging.org/consumerbrochures…"
+    },
+    {
+     "id": "F234",
+     "priority": 3,
+     "lever": "company: Evanston Police Premise Alert …",
+     "question": "LEARN. COMPANY (field not yet read: the Evanston Police Department's Premise Alert Program, listed in the City's police navigation). Read the City's page: who can enroll (for example residents with dementia or disabilities), what police learn, how to sign up. Should the who-to-call sheet or the memory care pages name it, in the City's words?",
+     "evidence": "The City site's police menu lists 'Premise Alert Program' (seen 3 Dec 2026 on cityofevanston.org); no guide or the sheet mentions it.",
+     "output": "Note; one sourced line by review PR on the who-to-call sheet or a memory care page (outside the 28-day rule), or 'nothing to apply'.",
+     "why": "A family with a parent who may wander needs this before an emergency, not after.",
+     "status": "explored",
+     "added_utc": "2026-12-03T06:14Z",
+     "added_by": "cse_014eaiSen4rNcMdnXbztr96W",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T06:14Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "added": 0,
+     "result": "Read 3 Dec 2026: City of Evanston Premise Alert Program page: a 'confidential computer-aided dispatch (CAD) database designed to enhance the safety of people with disabilities'; families or caregivers can submit information 'at no cost'; mandated by law since 28 Aug 2009; forms at the police department, all fire stations and the Civic Center. No guide or the who-to-call sheet mentions it. Applied: one line, scoped to people with disabilities as the City says (not claimed for dementia), folded into ACQ-418 (the who-to-call sheet's change, ready for the next session)."
+    },
+    {
+     "id": "F235",
+     "priority": 3,
+     "lever": "company: City of Evanston Age-Friendly …",
+     "question": "LEARN. COMPANY (field not yet read: the City's Age-Friendly Business Initiative, listed under Senior Services). Read its page: what it recognizes, who may join, whether the City lists participants, and whether an online information project can take part.",
+     "evidence": "cityofevanston.org Senior Services navigation lists 'Age-Friendly Business Initiative' (seen 3 Dec 2026); not read.",
+     "output": "A verdict (act with one ONLY YOU line or a prepared text, watch or drop).",
+     "why": "A City-listed age-friendly mark would put the guide on a City page families already trust.",
+     "status": "open",
+     "added_utc": "2026-12-03T06:14Z",
+     "added_by": "cse_014eaiSen4rNcMdnXbztr96W"
+    },
+    {
+     "id": "F236",
+     "priority": 3,
+     "lever": "company: Evanston Fire Department senio…",
+     "question": "LEARN. COMPANY (field not yet read: the Evanston Fire Department's community programs for older residents, such as home safety or fall-related visits). Read its Community Programs pages and compare with parent-keeps-falling-at-home-illinois and the who-to-call sheet: is there a free local service a family should call after a fall?",
+     "evidence": "The City's fire menu lists 'Community Programs and Opportunities' (seen 3 Dec 2026); the falls guide cites Medicare and state sources, no local fire department program.",
+     "output": "Note; one sourced local line by review PR (outside the 28-day rule) or 'nothing to apply'.",
+     "why": "After a fall, a free local home-safety visit is the next step families can take that week.",
+     "status": "open",
+     "added_utc": "2026-12-03T06:14Z",
+     "added_by": "cse_014eaiSen4rNcMdnXbztr96W"
+    },
+    {
+     "id": "F237",
+     "priority": 3,
+     "lever": "teacher: IDPH assisted living complaint…",
+     "question": "LEARN. TEACHER (field partly read: IDPH's Long-term Care Annual Report 2025, F227). Read its assisted living section (p. 30: 516 licensed establishments; complaints, allegations, incidents and fines in 2024) and compare with illinois-memory-care-assisted-living and the assisted living part of check-illinois-inspection-records: would one figure help a family read an assisted living record in context?",
+     "evidence": "F227 used the nursing home tables; the reader noted the assisted living division reports complaints and fines, not AA/A grades.",
+     "output": "Note; one sourced figure by review PR (outside the 28-day rule; check-illinois-inspection-records changed 3 Dec) or 'nothing to apply'.",
+     "why": "Families choosing assisted living have no Care Compare; the state's own totals are the only context they get.",
+     "status": "open",
+     "added_utc": "2026-12-03T06:14Z",
+     "added_by": "cse_014eaiSen4rNcMdnXbztr96W"
+    },
+    {
+     "id": "F238",
+     "priority": 3,
+     "lever": "teacher: HFS Medicaid renewal for long-…",
+     "question": "LEARN. TEACHER (field not yet read: HFS's current pages on Medicaid redetermination (renewal) for people in nursing homes or Supportive Living). Read what HFS says a resident or the family must do at renewal, how notices arrive, and what happens if a renewal is missed. Do our Medicaid long-term care and SLP guides tell families to watch for the renewal?",
+     "evidence": "illinois-medicaid-long-term-care and illinois-supportive-living-program cover applying, not renewing; HFS renewal pages have not been read.",
+     "output": "Note; one sourced addition by review PR (outside the 28-day rule) or 'nothing to apply'.",
+     "why": "A missed renewal can end coverage for a parent already in care, which is when families scramble.",
+     "status": "open",
+     "added_utc": "2026-12-03T06:14Z",
+     "added_by": "cse_014eaiSen4rNcMdnXbztr96W"
+    },
+    {
+     "id": "F239",
+     "priority": 3,
+     "lever": "teacher: CDC STEADI 'Stay Independent' …",
+     "question": "LEARN. TEACHER (field not yet read: CDC's STEADI 'Stay Independent' brochure and its 12-question falls risk checklist). Read it and compare with parent-keeps-falling-at-home-illinois: is there a family-usable first step the guide lacks? (cdc.gov is not an allowed host: the output is a note or a post idea, or a lettered decision only with strong evidence.)",
+     "evidence": "The falls guide is live; F-notes never read CDC's falls materials; post text P-JAN-S09-L1 is about falls.",
+     "output": "Note; a change to the falls post text in growth.json, or 'nothing to apply' with the host rule named.",
+     "why": "Falls are the most common reason a family starts looking; a clear first step earns trust.",
+     "status": "open",
+     "added_utc": "2026-12-03T06:14Z",
+     "added_by": "cse_014eaiSen4rNcMdnXbztr96W"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
