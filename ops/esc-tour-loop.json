@@ -1171,6 +1171,21 @@
    "not_before": "28 days after the guide went live (3 Dec 2026)",
    "score": 8.0,
    "found_utc": "2026-12-03T20:52Z"
+  },
+  {
+   "id": "ACQ-529",
+   "task": "Review parent-with-dementia-wandering-missing-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:parent-with-dementia-wandering-missing-illinois",
+   "priority": 1,
+   "evidence": "build commit 60a3521 on claude/guide-dementia-wandering-illinois (PR #171)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/parent-with-dementia-wandering-missing-illinois.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-03T21:15Z"
   }
  ],
  "completed": [
@@ -14121,6 +14136,41 @@
    },
    "done_utc": "2026-12-03T20:17Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-528",
+   "task": "Build a guide: a parent with dementia who wanders or gets lost in Illinois: what to do the moment they are missing (police must take the report without a waiting period; Silver Search and the Endangered Missing Person Advisory), what to keep ready, where the state's dementia and respite help is, and when wandering means home is no longer safe (links to memory care, GUIDE model, respite). Review pull request against main from claude/guide-dementia-wandering-illinois, as with #150, #163 and #166 (drafts' gate does not allow ilga.gov).",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "needs:dementia-wandering-illinois",
+   "evidence": "Question families asked in public: national caregiver Q&A forum, its 'dementia wandering' topic holds more than ten pages of family questions (read 3 Dec 2026). Not covered: no guide on main or drafts mentions Silver Search or a missing parent (grep 3 Dec 2026); illinois-memory-care-assisted-living never mentions wandering. Sources read 3 Dec 2026: 50 ILCS 722/5 and 722/10, 20 ILCS 2605/2605-485 (ilga.gov), ISP Endangered Missing Person Advisory instructions (isp.illinois.gov), IDoA Alzheimer's and Dementia page.",
+   "expected_tour_acquisition_value": "Wandering is one of the moments a family decides home is no longer safe; the guide answers the urgent question and leads to the memory care guide and the tour path.",
+   "impact": 4,
+   "confidence": 4,
+   "effort": 3,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the guide, build and every suite passing, quotation checker FOUND for every quotation, and a review:<slug> task worked by an independent reader agent",
+   "score": 5.33,
+   "status": "done",
+   "found_utc": "2026-12-03T21:08Z",
+   "result": "Built guide parent-with-dementia-wandering-missing-illinois as review PR #171 against main (branch claude/guide-dementia-wandering-illinois, 60a3521), as with #150/#163/#166 since drafts' gate excludes ilga.gov. Covers: police must accept a missing person report without delay or waiting period, not refused for adulthood or mental state/medical condition (50 ILCS 722/5, same wording in the P.A. 104-650 text eff. 1 Jan 2027); dementia-like symptoms among high-risk circumstances (722/10); Silver Search and the Endangered Missing Person Advisory, health info not public (20 ILCS 2605/2605-485); advisory started by local police, its criteria (ISP instructions); what police gather as a keep-ready sheet; IDoA respite and assistance centers; Evanston Dementia Friendly resources; links to memory care, home care vs AL, dementia evaluation, respite, GUIDE model. Build, test.js 768/768, check-guides 5293/0, all tools suites, citations (2 pre-existing Trulee 403s), quotecheck 9/9 FOUND. Review task ACQ-529 queued.",
+   "sources": [
+    "https://www.ilga.gov/Documents/legislation/ilcs/documents/005007220K5.htm",
+    "https://www.ilga.gov/Documents/legislation/ilcs/documents/005007220K10.htm",
+    "https://www.ilga.gov/Documents/legislation/ilcs/documents/002026050K2605-485.htm",
+    "https://isp.illinois.gov/LawEnforcement/GetFile/9658e742-10f7-4b0f-9d86-0e1ce1641003",
+    "https://ilaging.illinois.gov/programs/alzheimersanddementia.html",
+    "https://cityofevanston.org/departments/prcs/facilities/levy_senior_center/senior_services/dementia_friendly_evanston_resources.php"
+   ],
+   "lesson": "quotecheck reads ilga.gov when run with CURL_CA_BUNDLE set to the proxy bundle plus ops/certs (full validation kept).",
+   "deliverable": {
+    "type": "guide",
+    "ref": "PR #171"
+   },
+   "done_utc": "2026-12-03T21:15Z",
+   "minutes": 7
   }
  ],
  "blocked": [],
@@ -14131,7 +14181,7 @@
   "picked": "none (no ready tasks)",
   "why": "Worked: 6 frontier questions answered from their own sources (F532 act: Senior Connections handoff em-1209s prepared; F527, F533 drop; F531, F534, F535 watch); stopped: time; resume: next session continues study questions"
  },
- "last_verified_action": "ACQ-523 done 2026-12-03T20:17Z: Fit confirmed and item prepared. Read the ward's public Mailchimp archive (rendered newsletter page lists 20 issues, 8 Jul to 25 Nov 2026): the 25 Nov and 19 N…",
+ "last_verified_action": "ACQ-528 done 2026-12-03T21:15Z: Built guide parent-with-dementia-wandering-missing-illinois as review PR #171 against main (branch claude/guide-dementia-wandering-illinois, 60a3521), as with …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -15040,8 +15090,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfEfm9MzbAfED8dBmW",
-   "utc": "2026-12-03T21:03Z",
-   "since_utc": "2026-12-03T21:03Z"
+   "utc": "2026-12-03T21:15Z",
+   "since_utc": "2026-12-03T21:03Z",
+   "productive_min": 7,
+   "deliverables": [
+    "guide:PR #171"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -20456,8 +20510,10 @@
     "outcome": "assets that, once Joseph publishes them, earn search visitors and tour-path clicks",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [],
-    "owner_open": 2,
+    "open_prs": [
+     171
+    ],
+    "owner_open": 3,
     "cooldown_until_utc": "2026-12-04T06:17Z",
     "last_planned_utc": "2026-12-03T18:17Z",
     "last_plan_result": "3 Dec 2026: read Make's Search Console read of 2 Dec (top 40 queries) against main build-guides.py, DEMAND.md Open/Done on drafts, and the build queue. Every Medicare/assisted living, VA caregiver, POA, advance directive, meals and nursing-home cost query maps to a live guide (cost guide already ti…",
