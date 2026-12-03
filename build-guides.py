@@ -1136,7 +1136,7 @@ GUIDES = [
         "slug": "does-medicare-pay-for-senior-care",
         "reviewed": "2026-11-26",
         "listed": "2026-10-18",
-        "after_section": {"So who does pay for assisted living?": TOUR_CHECKLIST + TOUR_ASK},
+        "after_section": {"Who pays for assisted living instead of Medicare?": TOUR_CHECKLIST + TOUR_ASK},
         "bridge": ("Knowing what Medicare covers is a different question from knowing "
                "what kind of care your parent actually needs. Coverage follows the "
                "care; it does not decide it."),
@@ -1162,7 +1162,7 @@ GUIDES = [
                         "mhospice", "medicare_cog", "mcompare_ma", "mpace", "hfs_slf",
                         "cms_bp7_hh", "hfs_pace_zip"),
         "body": [
-            ("The distinction that decides everything", [
+            ("Skilled care or custodial care: the line that decides whether Medicare pays", [
                 "<p>Medicare divides care into <em>skilled</em> and <em>custodial</em>, "
                 "and that single distinction decides whether it pays anything at all.</p>",
                 "<p><strong>Skilled care</strong> is nursing or therapy that, in "
@@ -1245,7 +1245,7 @@ GUIDES = [
                 "&ldquo;may have different rules. But your plan must give you at least "
                 "the same coverage as Original Medicare.&rdquo;</p>",
             ]),
-            ("The five conditions, all of which must hold", [
+            ("Five conditions for Medicare to cover a skilled nursing stay", [
                 "<p>Medicare requires every one of these for a skilled nursing stay to "
                 "be covered. One missing condition is enough to make the whole stay "
                 "private-pay:</p>",
@@ -1430,7 +1430,7 @@ GUIDES = [
                 '<a href="/guides/illinois-senior-health-insurance-program/">Who '
                 "helps my parent choose a Medicare plan for free in Illinois?</a>.</p>",
             ]),
-            ("So who does pay for assisted living?", [
+            ("Who pays for assisted living instead of Medicare?", [
                 "<p>Three realistic sources. Private funds, including savings, pension "
                 "income and the proceeds of a house. A long-term care insurance policy, "
                 "if one was bought years ago. Or Illinois Medicaid, through the "
