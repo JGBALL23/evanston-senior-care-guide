@@ -205,3 +205,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F552 grocery pharmacy boards, 3 Dec 2026: drop (no published route)
 - F553 Tax-Aide sites, 3 Dec 2026: watch (2027 listings, 15 Jan 2027)
 - F554 Handley, reader first, 3 Dec 2026: drop (new guides' openings already lead with the action)
+- F555 hospital family resource routes, 3 Dec 2026: drop (no published route)
