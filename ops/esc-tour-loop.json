@@ -501,6 +501,49 @@
    "not_before_utc": "2026-12-05T06:00Z",
    "note": "Held to a 5 Dec live-page slot.",
    "found_utc": "2026-12-03T00:49Z"
+  },
+  {
+   "id": "ACQ-443",
+   "task": "PROJECT: high-intent referrers. Families who tour are mostly sent by someone: hospital discharge planners and case managers (Evanston Hospital, Saint Francis in Evanston, nearby rehab and skilled nursing units), home health agencies, geriatric care managers, elder law attorneys, and clergy who run senior ministries in Evanston congregations. Build the list from their own published pages (department address or general address only; no personal addresses), one line each: who they are, why their families are close to a move, the published route to reach them, and which of the guide's assets fits them (who-to-call sheet, tour checklist, Medicaid-pending guide). Write ops/research/high-intent-referrers-2026-12-03.md, then write a short, individual email text per organisation into ops/proposals/ (the supervising session sends 5 a Chicago day from Gmail's own window; never a connector draft) and add each to ops/growth.json ready with status ready.",
+   "workstream": "partnerships",
+   "source": "supervisor",
+   "key": "project-high-intent-referrers",
+   "priority": 1,
+   "evidence": "Owner 2 Dec 20:41 Chicago: the work has been only emails to senior centers, Facebook posts and new pages. 0 tour requests ever; 25 visitors in 7 days. Senior centers and township offices are low intent; discharge planners and care managers meet families in the week a move is decided.",
+   "expected_tour_acquisition_value": "Puts the guide in front of the people who hand families a list the week they must choose a community; one referrer can send several families a month.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "The research file lists at least 15 high-intent referrers with their published routes, and at least 8 individual email texts are ready in growth.json.",
+   "status": "ready",
+   "found_utc": "2026-12-03T02:42Z"
+  },
+  {
+   "id": "ACQ-444",
+   "task": "PROJECT: local search, not national. Search Console 2 Dec: 2461 impressions, 8 clicks; almost all impressions are national Medicare questions (does Medicare cover assisted living) that bring readers from anywhere, while the local searches that become tours rank badly ('assisted living cost evanston il' position 74, /assisted-living-evanston/ position 51). Read the top local-intent searches a family near Evanston makes the week they choose (assisted living / memory care / nursing home / senior living + Evanston, Skokie, Wilmette, North Shore, near me), see who ranks on page one and why, and build what would earn page one: start with a neutral directory page of every licensed assisted living, memory care and nursing home setting in Evanston from IDPH's own lookup (alphabetical, license type, latest inspection date with the official link, published prices only from the community's own site; never a ranking or recommendation; Westminster Place listed like every other with the employment disclosure). Then fix titles, internal links and the first screen of /assisted-living-evanston/ and /guides/independent-living-evanston/ toward those searches. Report each change with the search it targets.",
+   "workstream": "search",
+   "source": "supervisor",
+   "key": "project-local-intent-search",
+   "priority": 1,
+   "evidence": "Make Search Console read 2 Dec (gsc_payload in V3): national Medicare queries dominate; local Evanston queries at positions 51-74.",
+   "expected_tour_acquisition_value": "A family searching for assisted living in Evanston is days or weeks from a tour; page-one local rankings are the most direct free source of tour requests.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "A directory page is built on drafts with every licensed Evanston setting and its official inspection link, reviewed and verified, plus a list of title and link changes each tied to a named local search.",
+   "status": "ready",
+   "found_utc": "2026-12-03T02:42Z"
+  },
+  {
+   "id": "ACQ-445",
+   "task": "CONVERSION: walk the path from a Facebook or Google landing to the tour request as a hurried adult child on a phone, on the live site, for the five pages that get the most visitors. Count the taps from landing to the tour form and to the six-question assessment; note what a reader sees on the first screen and what the next step is. The scoreboard shows 25 visitors in 7 days, 1 assessment start, 2 checklist opens and 0 tour form views: either the next step is not visible or the beacons undercount; find out which (check one beacon end to end on the live site). Then propose and build the smallest change that puts one clear next step on the first screen of those pages (a short 'Not sure what to do next?' line pointing to the assessment or the checklist), without changing the tour form, its fields, consent or privacy text. Write ops/research/path-to-tour-2026-12-03.md with before and after.",
+   "workstream": "conversion",
+   "source": "supervisor",
+   "key": "project-path-to-tour",
+   "priority": 1,
+   "evidence": "cloud.json scoreboard 26 Nov-2 Dec: 25 genuine visitors, assessment starts 1, checklist opens 2, tour form views 0, tour requests 0.",
+   "expected_tour_acquisition_value": "Every visitor the other projects bring is wasted if the next step is hidden; a visible next step is the cheapest way to turn visitors into tour requests.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "The research file shows the tap count and first screen for the five pages, the beacon check result, and a verified pull request with the first-screen next step.",
+   "lane": "conversion",
+   "status": "ready",
+   "found_utc": "2026-12-03T02:42Z"
   }
  ],
  "completed": [
