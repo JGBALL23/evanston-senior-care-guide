@@ -1171,6 +1171,25 @@
    "not_before": "28 days after the guide went live (3 Dec 2026)",
    "score": 8.0,
    "found_utc": "2026-12-03T20:52Z"
+  },
+  {
+   "id": "ACQ-538",
+   "task": "Build a guide on drafts: can I call Medicare for my parent? Verbal permission on the call, naming a family member with the Authorization to Disclose Personal Health Information (CMS-10106, online in the parent's Medicare.gov account or on paper, how long it lasts, revoking it), what it does not do (no medical or legal decisions: link the live power of attorney guides), and where a family gets free help instead (SHIP). Sources from medicare.gov and cms.gov only, each fetched and read.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "frontier-F541-call-medicare-for-parent",
+   "evidence": "Study F541 (3 Dec 2026): Medicare.gov's Talk to someone page routes callers by need (1-800-MEDICARE, chat, SSA, state office, SHIP) but says nothing on that page about calling for someone else; search results show Medicare's own fact sheet for friends and family and the CMS-10106 form page (cms.gov) answer it. No live guide mentions CMS-10106 or calling Medicare on a parent's behalf (grep of main _dist, 3 Dec 2026). The Medicare guides carry most of the site's impressions (Search Console read of 2 Dec 2026).",
+   "expected_tour_acquisition_value": "Answers a practical first task of an adult child taking over a parent's affairs, on the site's strongest search topic (Medicare), and leads to the power of attorney and level-of-care guides.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "priority": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "guide on drafts with every check passing and a review:<slug> task worked by an independent reader, or a verdict that the allowed sources do not carry it",
+   "score": 6.0,
+   "status": "ready",
+   "found_utc": "2026-12-03T21:42Z"
   }
  ],
  "completed": [
@@ -15281,9 +15300,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfEfm9MzbAfED8dBmW",
-   "utc": "2026-12-03T21:42Z",
+   "utc": "2026-12-03T21:43Z",
    "since_utc": "2026-12-03T21:03Z",
-   "productive_min": 36,
+   "productive_min": 37,
    "deliverables": [
     "guide:PR #171",
     "review_packet:ops/reviews/parent-with-dementia-wandering-missing-illinois.md",
@@ -21335,6 +21354,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T21:43Z",
+     "run": "cse_014eaiSfEfm9MzbAfED8dBmW",
+     "key": "frontier-f541",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "Read 3 Dec 2026: medicare.gov/talk-to-someone (routes by need: 1-800-MEDICARE and chat 24/7, SSA, state office, SHIP; nothing there on calling for someone else); one search pointing to Medicare's fact sheet for friends and family and the CMS-10106 form page. Gap: no live guide tells an adult child how to get permissio…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T21:42Z",
      "run": "cse_014eaiSfEfm9MzbAfED8dBmW",
      "key": "frontier-f540",
@@ -22968,17 +22998,6 @@
      "added": 0,
      "result": "Read 3 Dec 2026: Handley's own chapter 'Swap Places with Your Reader' refused (O'Reilly 403); idea from agreeing summaries (Shortform; Business Grow 7 Nov 2022). First sentences of 19 ready post texts: 17 reader-first. Act: fb-lf-1207b ('many families find useful' removed, no evidence) and fb-wil-1208 (opens with the …",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T18:29Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f395",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "Tried 3 Dec 2026: roycemoreschool.org/admissions 404 (Playwright iPhone 13); home page rendered and curled, no admissions/visit/tour/inquiry link readable (script-drawn menu). Watch: blocked by unreadable source; reopens when the admissions address can be read or another local school's visit page substitutes. Note ops…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -33066,9 +33085,14 @@
      "evidence": "Medicare guides are the site's top search pages (Search Console read of 2 Dec 2026); no note walks Medicare.gov's help path as a service design (grep 'get help' and '1-800-MEDICARE' in ops/strategy notes, 3 Dec 2026).",
      "output": "The note in ops/strategy/; one sentence changed on a live Medicare guide on a review branch, or 'nothing to apply' with why.",
      "why": "LEARN.md step 5; the Medicare guides carry most impressions.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T21:23Z",
-     "added_by": "cse_014eaiSfEfm9MzbAfED8dBmW"
+     "added_by": "cse_014eaiSfEfm9MzbAfED8dBmW",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T21:43Z",
+     "run": "cse_014eaiSfEfm9MzbAfED8dBmW",
+     "added": 1,
+     "result": "Read 3 Dec 2026: medicare.gov/talk-to-someone (routes by need: 1-800-MEDICARE and chat 24/7, SSA, state office, SHIP; nothing there on calling for someone else); one search pointing to Medicare's fact sheet for friends and family and the CMS-10106 form page. Gap: no live guide tells an adult child how to get permission to talk to Medicare for a parent. Applied: ACQ-538 (guide on drafts from medicare.gov/cms.gov). Live Medicare guides not changed: package #168 changed them today (28-day rule). Note ops/strategy/F541-medicare-help-path.md."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
