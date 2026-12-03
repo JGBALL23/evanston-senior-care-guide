@@ -84,3 +84,14 @@ Checked commit b8d456a (branch claude/guide-parent-belongings-evanston) in /tmp/
 
 Reopened: the household chemicals sentence sends all paint to the IEPA sites, but the source says those sites take only oil-based and aerosol paint and not latex paint, and gives a separate way to get rid of latex paint (use it up or dry it out, then trash); apply the corrected sentence above.
 Corrections applied: claude/guide-parent-belongings-evanston ba6a185, 2026-12-03, cse_014eaiSfEfm9MzbAfED8dBmW (reopened latex paint sentence)
+
+## Reader check 2026-12-03 (ba6a185)
+
+Checked commit ba6a185 (branch claude/guide-parent-belongings-evanston) in /tmp/reader-parent-belongings-moving-assisted-living-evanston; the commit changes one paragraph (build-guides.py and the built page agree). quotecheck.py: 5 quotations, 5 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 3 cited pages, 0 unreadable. Source read from the checker's fetch of 3 Dec 2026. The commit adds or changes no link; internal targets still exist on origin/main.
+
+- "For oil-based or aerosol paint, cleaning products and other household chemicals, the City's Special Collection Services page says: "The City of Evanston does NOT collect hazardous waste materials." It points residents to collection sites around Chicagoland provided by the Illinois Environmental Protection Agency, and lists them with their days and hours; check with the site before you go." Source (Special Collection Services > Household Hazardous Waste Disposal): "The City of Evanston does NOT collect hazardous waste materials." (FOUND); "Evanston community members are asked to help preserve our environment by taking advantage of hazardous waste collection sites around Chicagoland, provided by the Illinois Environmental Protection Agency (IEPA)."; "Use these sites to dispose of: aerosol paints, antifreeze, cleaning products, ... oil-based paints, ..." Same scope: Evanston residents, IEPA sites, oil-based and aerosol paint only.
+- "Those sites do not take latex paint: the page says the Illinois EPA recommends using it up or drying it out by stirring in kitty litter, shredded paper or sand, and that residents can then throw the dried paint out in the trash." Source (same section): each listed site "NO LATEX PAINT"; "Unacceptable wastes include: latex paints, ..."; "The Illinois EPA no longer accepts latex paints. Disposal methods recommended by the IEPA include using up your paint or drying it out by stirring in kitty litter, shredded paper or sand and leaving the lid off until it has hardened. Residents can throw the dried paint out in the trash." Same scope: Evanston residents, latex paint (the paragraph that follows limits the rules to the City of Evanston). The guide leaves out "leaving the lid off until it has hardened"; "dried paint" carries the meaning, so not a defect.
+
+Corrections verified
+Corrections verified: 2026-12-03, agent in cse_014eaiSfEfm9MzbAfED8dBmW
+Reader: agent in cse_014eaiSfEfm9MzbAfED8dBmW

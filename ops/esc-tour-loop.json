@@ -1171,21 +1171,6 @@
    "not_before": "28 days after the guide went live (3 Dec 2026)",
    "score": 8.0,
    "found_utc": "2026-12-03T20:52Z"
-  },
-  {
-   "id": "ACQ-537",
-   "task": "Verify the corrections to parent-belongings-moving-assisted-living-evanston",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:parent-belongings-moving-assisted-living-evanston:ba6a185",
-   "priority": 1,
-   "evidence": "correction commit ba6a185 on claude/guide-parent-belongings-evanston (PR #172)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-03T21:37Z"
   }
  ],
  "completed": [
@@ -14355,6 +14340,28 @@
    },
    "done_utc": "2026-12-03T21:37Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-537",
+   "task": "Verify the corrections to parent-belongings-moving-assisted-living-evanston",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:parent-belongings-moving-assisted-living-evanston:ba6a185",
+   "priority": 1,
+   "evidence": "correction commit ba6a185 on claude/guide-parent-belongings-evanston (PR #172)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-03T21:37Z",
+   "result": "Independent reader agent checked ba6a185 (PR #172): the household chemicals sentence is now scoped to oil-based and aerosol paint for the IEPA sites, and the latex paint method matches the City page's Household Hazardous Waste Disposal section. quotecheck 5/5 FOUND; links unchanged and on main. Corrections verified. PR #172 is ready for the next package.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ba6a185"
+   },
+   "done_utc": "2026-12-03T21:38Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -14365,7 +14372,7 @@
   "picked": "none (no ready tasks)",
   "why": "Worked: 6 frontier questions answered from their own sources (F532 act: Senior Connections handoff em-1209s prepared; F527, F533 drop; F531, F534, F535 watch); stopped: time; resume: next session continues study questions"
  },
- "last_verified_action": "ACQ-536 done 2026-12-03T21:37Z: Fixed the reopened finding in one commit ba6a185 on claude/guide-parent-belongings-evanston (PR #172): IEPA collection sites now scoped to oil-based or aerosol…",
+ "last_verified_action": "ACQ-537 done 2026-12-03T21:38Z: Independent reader agent checked ba6a185 (PR #172): the household chemicals sentence is now scoped to oil-based and aerosol paint for the IEPA sites, and the l…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -15274,9 +15281,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfEfm9MzbAfED8dBmW",
-   "utc": "2026-12-03T21:37Z",
+   "utc": "2026-12-03T21:38Z",
    "since_utc": "2026-12-03T21:03Z",
-   "productive_min": 29,
+   "productive_min": 31,
    "deliverables": [
     "guide:PR #171",
     "review_packet:ops/reviews/parent-with-dementia-wandering-missing-illinois.md",
@@ -15286,12 +15293,9 @@
     "review_packet:ops/reviews/parent-belongings-moving-assisted-living-evanston.md",
     "correction:b8d456a",
     "verification:b8d456a",
-    "correction:ba6a185"
-   ],
-   "current": {
-    "what": "ACQ-537",
-    "since_utc": "2026-12-03T21:37Z"
-   }
+    "correction:ba6a185",
+    "verification:ba6a185"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
