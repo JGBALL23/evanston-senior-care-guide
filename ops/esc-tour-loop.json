@@ -517,6 +517,27 @@
    "found_utc": "2026-12-03T02:42Z",
    "not_before_utc": "2026-12-04T03:00Z",
    "note": "3 Dec (cse_014eaiSd49BhSq5BA8C72iLR): research done (ops/research/local-intent-search-2026-12-03.md): local searches are won by directories; /assisted-living-evanston/ already answers the cost query on-page and lacks only the list. Nursing-home rows ready from CMS data (8 in Evanston). Blocked: IDPH's assisted living list (llcs.dph.illinois.gov facility-lookup) will not load from this session (scripts answer 400 / ERR_BLOCKED_BY_ORB; curl gets only the shell); the open-data copy is from 2019. Tried: curl, Chromium via Playwright, data.illinois.gov, IDPH data catalog. Needs: the supervising session's Chrome to save the Evanston assisted living / shared housing / dementia-program rows to ops/research/idph-evanston-al-2026-12.csv; then the build runs unchanged. Title and link changes wait for the directory (the page's on-page answer to the one local query is already there)."
+  },
+  {
+   "id": "ACQ-451",
+   "task": "Live-page addition (from F184): in long-term-care-insurance-assisted-living-illinois, section 'If the claim stalls or is refused', add one sourced sentence: when a claim is denied and the insured asks in writing, the insurer must answer within 60 days with the reasons and make related information available. Verify the wording against 215 ILCS 5/351A-9.3 on ilga.gov first; small review PR against main from claude/<name>, reader-verified.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-f184-ltc-denial-60-days",
+   "priority": 2,
+   "evidence": "IDOI 'Long Term Care Traditional & Partnership Program Checklist' (idoi.illinois.gov, read 3 Dec 2026), item 1.B.8 'Claim Denial / Explanation, 215 ILCS 5/351A-9.3: If a claim is denied and the insured provides a written inquiry, the insurer is required to respond within 60 days and provide the reasons for denial as well as make available all information directly related to it.' The live guide (reviewed 25 Nov 2026) has the complaint route but not this right.",
+   "expected_tour_acquisition_value": "a family whose policy claim for assisted living is refused learns it can demand the reasons in writing, which can unlock payment and bring the move forward",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "statute text read on ilga.gov; one sentence added with its citation; build and all suites pass; review PR open; reader verification finished",
+   "score": 6.0,
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-03T05:21Z",
+   "not_before_utc": "2026-12-23T15:00Z",
+   "note": "3 Dec 2026 (cse_014eaiSen4rNcMdnXbztr96W): held by the 28-day rule (the guide and this section went live with reviewed date 25 Nov 2026); due 23 Dec."
   }
  ],
  "completed": [
@@ -13136,19 +13157,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSen4rNcMdnXbztr96W",
-   "utc": "2026-12-03T05:20Z",
+   "utc": "2026-12-03T05:21Z",
    "since_utc": "2026-12-03T03:57Z",
-   "productive_min": 25,
+   "productive_min": 26,
    "deliverables": [
     "map_item:S2, R1, SC5",
     "verification:main b7e3a41",
     "publish_pr:#159",
     "publish_pr:#159"
-   ],
-   "current": {
-    "what": "explore:frontier:F184",
-    "since_utc": "2026-12-03T05:20Z"
-   }
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
@@ -18688,9 +18705,20 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 12,
    "exhausted_max_hours": 96,
-   "exhausted_until_utc": "2026-12-03T15:27Z",
-   "empty_streak": 1,
+   "exhausted_until_utc": "",
+   "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-03T05:21Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "key": "frontier-f184",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 1,
+     "result": "Read 3 Dec 2026: IDOI 'Long Term Care Traditional & Partnership Program Checklist' (idoi.illinois.gov PDF) and IDOI complaint material (search summary of the Help Center PDF and complaint-process page; the guide already quotes that page), plus the live guide long-term-care-insurance-assisted-living-illinois (h2s: poli…",
+     "verdict": "act"
+    },
     {
      "utc": "2026-12-03T05:20Z",
      "run": "cse_014eaiSen4rNcMdnXbztr96W",
@@ -20316,16 +20344,6 @@
      "added": 0,
      "result": "Read 2 Dec 2026: NPR Training 'How to develop a strong, sustainable local newsletter'; Lenfest 'Using Newsletters to Drive Loyalty' (Medill retention post and Shorenstein summary unreachable). Rhythm, cadence and identity-specific issues need a send channel (new personal data: Joseph's, L08). One data-free carry-over:…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-02T05:14Z",
-     "run": "cse_014eaiScFBSNN9PzNQxe9rrt",
-     "key": "search-uai-preadmission-snippet",
-     "avenue": "search",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 2 Dec 2026: the Make Search Console read of 25 Nov (pages: illinois-nursing-home-preadmission-screening 42 impr, 0 clicks, pos 8.5; query 'what is a uai screening' 6 impr, pos 10.5) and main's built page (title 'Illinois Nursing Home Pre-Admission Screening (DON, PASRR)', description and short answer answer the I…"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -24368,9 +24386,14 @@
      "evidence": "The LTC insurance guide is live; SHIP's LTC material was read (F91); the Department of Insurance's own consumer pages were not.",
      "output": "Note; one sourced addition by review PR (outside the 28-day rule) or 'nothing to apply'.",
      "why": "Families with a policy can afford assisted living sooner; a missed claim step delays the move.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T05:17Z",
-     "added_by": "cse_014eaiSen4rNcMdnXbztr96W"
+     "added_by": "cse_014eaiSen4rNcMdnXbztr96W",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T05:21Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "added": 1,
+     "result": "Read 3 Dec 2026: IDOI 'Long Term Care Traditional & Partnership Program Checklist' (idoi.illinois.gov PDF) and IDOI complaint material (search summary of the Help Center PDF and complaint-process page; the guide already quotes that page), plus the live guide long-term-care-insurance-assisted-living-illinois (h2s: policy, coverage, benefit triggers, elimination period, two features, if the claim stalls or is refused). The guide already covers the elimination period (SHIP shopper's guide), family-care exclusion and the IDOI written-complaint route with its 21-day insurer response. Missing: chec…"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
