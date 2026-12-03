@@ -14798,9 +14798,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T19:38Z",
+   "utc": "2026-12-03T19:39Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 92,
+   "productive_min": 93,
    "deliverables": [
     "publish_pr:PR #169",
     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
@@ -20739,6 +20739,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T19:39Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f451",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "3 Dec 2026: web search found no Endeavor Health Evanston Hospital PFAC page. Read nm.org PFAC index and the Lake Forest Hospital PFAC page (curl): councils of staff, community members and patients/families, joined by application, meet bimonthly, members request presentations; no resource-list role or outside route. Jo…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T19:38Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f450",
@@ -22371,17 +22382,6 @@
      "added": 0,
      "result": "3 Dec 2026: searched Evanston-area funeral homes' aftercare pages; read Chicago Jewish Funerals' Community resources and contact pages (Skokie chapel): it lists grief groups, hospice explainers and senior links (NSSC, Eldercare Locator, caregiver.org, Medicare.gov); contact by form only. Act: note prepared (ops/propos…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T10:17Z",
-     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
-     "key": "frontier-f299",
-     "avenue": "frontier",
-     "lane": "distribution",
-     "candidates": 2,
-     "added": 0,
-     "result": "3 Dec 2026: read Medicare.gov 'Flu vaccines' (Part B, $0 with assignment, once a season) and the pneumococcal summary; COVID/RSV pages 404 at tried URLs. No guide is about vaccines, so a post would land off-promise and duplicate every pharmacy's reminder; the Medicare guide already names preventive services. Drop. Not…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -30939,9 +30939,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'advisory council', 'PFAC' and 'family advisory' appear in no question and no note in ops/strategy (contents checked); hospital pages were read only for case management, caregiver articles and staff benefits (F383, R3, D9).",
      "output": "An organization added to the referral map with its route, a task, or 'not applied' with the reason.",
      "why": "REACH: family advisors shape what hospitals hand families at discharge, the moment many families first need a guide.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T19:34Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T19:39Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 0,
+     "result": "3 Dec 2026: web search found no Endeavor Health Evanston Hospital PFAC page. Read nm.org PFAC index and the Lake Forest Hospital PFAC page (curl): councils of staff, community members and patients/families, joined by application, meet bimonthly, members request presentations; no resource-list role or outside route. Joining is Joseph's personal choice and mixes a disclosed employer interest into a hospital feedback body. Nothing applied. Reopen if a council serving Evanston calls for community resources. Note ops/strategy/F451-hospital-pfacs.md."
     },
     {
      "id": "F452",
@@ -31001,6 +31006,18 @@
      "why": "A family that feels ready to decide is the family that books a visit; the guide should help them decide well, not faster.",
      "status": "open",
      "added_utc": "2026-12-03T19:38Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F457",
+     "priority": 3,
+     "lever": "company: Village of Lincolnwood senior …",
+     "question": "LEARN. COMPANY (the Village of Lincolnwood's own public pages for older residents: senior services or resources page, its community newsletter, and any senior or community resource list, read as the adult child of a Lincolnwood parent): what does the village offer or list for older residents and caregivers, does it list outside resources (including private or nonprofit guides), and is there a published route (a general address, a newsletter submission rule) by which a free local guide could be suggested? Public pages only; nothing is sent.",
+     "evidence": "Keyword search 3 Dec 2026: Lincolnwood appears only in lists of towns (Supportive Living map, a move-manager service area, town landing pages T2, search checks F06); its own senior pages have not been read in any question or note (contents checked). Morton Grove, Niles Township, Glenview, Highland Park and Lake Forest village pages were read.",
+     "output": "An organization added to the referral map with its route, one email text for the operator if a route is published, or 'not applied' with the reason.",
+     "why": "REACH: Lincolnwood borders Evanston and Skokie; its village newsletter and senior pages reach its older residents and their families directly.",
+     "status": "open",
+     "added_utc": "2026-12-03T19:39Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
     }
    ],
