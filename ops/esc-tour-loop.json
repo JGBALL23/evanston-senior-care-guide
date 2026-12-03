@@ -12751,7 +12751,7 @@
    "holder": "cse_014eaiSefhcnKu5jfAwCB111",
    "utc": "2026-12-03T00:08Z",
    "since_utc": "2026-12-02T23:56Z",
-   "productive_min": 12,
+   "productive_min": 13,
    "deliverables": [
     "project:PJ08 build",
     "discovery:search-demand no project",
@@ -18176,6 +18176,17 @@
     {
      "utc": "2026-12-03T00:08Z",
      "run": "cse_014eaiSefhcnKu5jfAwCB111",
+     "key": "frontier-f108",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "Searched 3 Dec 2026 (web results pages): District 65 family pages (temporary housing, SACC, student services, a caregiver council for disability inclusion) and ETHS 'Resources for Students and Families' (a list of agencies serving Evanston/Skokie teens and families, mental-health lines). Neither district lists resourc…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-03T00:08Z",
+     "run": "cse_014eaiSefhcnKu5jfAwCB111",
      "key": "frontier-f106",
      "avenue": "frontier",
      "lane": null,
@@ -19787,17 +19798,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 1 Dec 2026: web results for 'assisted living Evanston IL' (seniorliving.org, caring.com, aplaceformom.com, seniorly.com, care.com); aplaceformom.com and seniorliving.org Evanston pages (both ask for name, phone and email with consent to telemarketing or autodialer calls; A Place for Mom states it is paid by parti…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-01T00:25Z",
-     "run": "cse_014eaiScovS4XD9jwFboYvDL",
-     "key": "frontier-s13",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "Read 1 Dec 2026: acquisition.com/training/leads (Referral Playbook lesson title only); main 71be59e app.js, nav.js, build-guides.py (no share link, mailto, sms or navigator.share anywhere); the calculator page (inputs not in the URL); scoreboard 22-30 Nov (2 checklist opens, 1 assessment start). What to pass on: guide…",
      "verdict": "watch"
     }
    ],
@@ -22537,9 +22537,14 @@
      "evidence": "PJ08 found the Evanston-area referrer pool used up on 2 Dec 2026 (ops/research/pj08-referrer-pool-2026-12-02b.md); schools were not on research/evanston-referrer-list.md.",
      "output": "A verdict per district (act with one prepared email text for the operator, watch or drop).",
      "why": "LEARN.md: reach every second cycle; widens PJ08's pool with evidence.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T00:06Z",
-     "added_by": "cse_014eaiSefhcnKu5jfAwCB111"
+     "added_by": "cse_014eaiSefhcnKu5jfAwCB111",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T00:08Z",
+     "run": "cse_014eaiSefhcnKu5jfAwCB111",
+     "added": 0,
+     "result": "Searched 3 Dec 2026 (web results pages): District 65 family pages (temporary housing, SACC, student services, a caregiver council for disability inclusion) and ETHS 'Resources for Students and Families' (a list of agencies serving Evanston/Skokie teens and families, mental-health lines). Neither district lists resources for families caring for an older relative or names a department that meets that decision. DROP both as PJ08 targets: the audience is students and parents of students, not older-adult caregivers. Reopens only if a district adds a caregiver or aging resource page."
     },
     {
      "id": "F109",
@@ -22573,6 +22578,18 @@
      "evidence": "PJ08's who-to-call PDF is the asset offered to referrers (live since 1 Dec 2026); F72 (teach-back) read AHRQ only on teach-back.",
      "output": "Note; one fix PR to the printable or 'nothing to apply'.",
      "why": "LEARN.md step 5 (TEACHER); the printable is what referrers would hand out.",
+     "status": "open",
+     "added_utc": "2026-12-03T00:08Z",
+     "added_by": "cse_014eaiSefhcnKu5jfAwCB111"
+    },
+    {
+     "id": "F112",
+     "priority": 3,
+     "lever": "teacher: Census Bureau's own pages on t…",
+     "question": "LEARN. TEACHER: read a Census Bureau or Pew Research Center page (their own site) on adults caring both for children and an aging parent. Who are they, how many, where do they look for help? Does it point to a channel the site does not yet reach (workplaces, parent groups, pediatric offices)?",
+     "evidence": "F108 (3 Dec 2026): Evanston school districts list no aging resources; F66 (Pew caregivers online) dropped on a different question.",
+     "output": "Note; one reach change or 'nothing to apply'.",
+     "why": "LEARN.md: reach every second cycle; a new field (sandwich-generation research).",
      "status": "open",
      "added_utc": "2026-12-03T00:08Z",
      "added_by": "cse_014eaiSefhcnKu5jfAwCB111"
