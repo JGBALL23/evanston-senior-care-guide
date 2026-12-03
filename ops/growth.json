@@ -171,7 +171,6 @@
   ]
  },
  "log": [
-  "2026-11-30T00:55Z worker: post_text P-EVSK-1202-HOL ready as the 2 Dec Evanston/Skokie fallback while P-EV-WTC waits for #106 (holiday-visit guide, fb-evsk-1202)",
   "2026-11-30T01:13Z worker cse_014eaiSfB6D77P4U5AcVa1tP: post_text P-EDG-1205-B ready (PJ11 form B, Edgewater, 5 Dec, tag fb-edg-1205b)",
   "2026-11-30T06:13Z worker cse_014eaiSe7Ws8vgQmthUHLCKE: ACQ-301 Gmail drafts em-1130w (Morton Grove) and em-1130x (North Shore Senior Center), follow-ups in their 18 Nov threads, ready for the operator from 30 Nov 15:00Z; Chicago 30 Nov draft limit now used",
   "2026-11-30T06:50Z worker cse_014eaiSc5ZjdT36u7JJpZwyx: post_text P-LF-1207-B ready (Lake Forest, Mon 7 Dec, PJ11 form B, holiday first-week topic, tag fb-lf-1207b)",
@@ -210,7 +209,8 @@
   "2026-12-03 worker F412: P-PROFILE-WARM now teaches one checked Medicare fact (no long-term care; short-term skilled nursing after a hospital stay) instead of only listing the guide's features; re-read before posting",
   "2026-12-03T19:10Z worker F416: em-1204e (Church of God senior ministry, unsent) now frames the sheet as what the ministry can hand a family that asks; re-read before sending",
   "2026-12-03T19:15Z worker F423: P-HP-1211 (unposted) gains one clause, the guide's own checked-against-official-pages fact, as the one thing a reader can repeat; re-read before posting",
-  "2026-12-03T19:20Z worker F425: em-1203v and em-1203g (veterans posts, unsent) now carry a note to send them in the same week (complex contagion: two similar sources close together); texts unchanged"
+  "2026-12-03T19:20Z worker F425: em-1203v and em-1203g (veterans posts, unsent) now carry a note to send them in the same week (complex contagion: two similar sources close together); texts unchanged",
+  "2026-12-03T19:25Z worker F426: P-EV-WTC (unposted) now says the who-to-call page is one link or printout to send the rest of the family; re-read before posting"
  ],
  "ready": [
   {
@@ -364,9 +364,11 @@
    "tag": "fb-evsk-wtc",
    "hook": "a short list of verified public numbers for Evanston families with an older parent; landing on the new who-to-call page",
    "source": "ACQ-247 (ESCG worker cse_014eaiScmZ3tFCUaHmUKKC9k, 29 Nov 2026)",
-   "text": "For Evanston families helping an older parent: a few public numbers worth keeping, each checked on the office's own page this week. City of Evanston Senior Services: 847-866-2919 (they don't provide care themselves, but know the local options). Illinois Senior HelpLine: 1-800-252-8966, weekdays 8:30 to 5. Concerns about an Evanston nursing home: the City's long-term care ombudsman, 847-448-8696. Suspected abuse or neglect of someone 60+ living in the community: the 24-hour Adult Protective Services hotline, 1-866-800-1409. I put them on one page, with what each office handles and what to have ready when you call.\n\nDisclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.\n\nhttps://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=fb-evsk-wtc",
+   "text": "For Evanston families helping an older parent: a few public numbers worth keeping, each checked on the office's own page this week. City of Evanston Senior Services: 847-866-2919 (they don't provide care themselves, but know the local options). Illinois Senior HelpLine: 1-800-252-8966, weekdays 8:30 to 5. Concerns about an Evanston nursing home: the City's long-term care ombudsman, 847-448-8696. Suspected abuse or neglect of someone 60+ living in the community: the 24-hour Adult Protective Services hotline, 1-866-800-1409. I put them on one page, with what each office handles and what to have ready when you call. It is one link or one printed page you can send the rest of the family, so everyone has the same numbers.\n\nDisclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.\n\nhttps://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=fb-evsk-wtc",
    "checks": "Numbers and hours read 29 Nov 2026 off cityofevanston.org senior_resources.php and senior_services/index.php, ombudsman_unit/index.php, ilaging.illinois.gov helpline-main.html and adult-protective-services page; the same numbers in the reader-verified page (ops/reviews/evanston-who-to-call.md, 835a65c). Evanston in the first sentence; disclosure before the link; link last. Re-check the landing URL returns 200 before posting.",
-   "lane": "distribution"
+   "lane": "distribution",
+   "previous_text_1203": "For Evanston families helping an older parent: a few public numbers worth keeping, each checked on the office's own page this week. City of Evanston Senior Services: 847-866-2919 (they don't provide care themselves, but know the local options). Illinois Senior HelpLine: 1-800-252-8966, weekdays 8:30 to 5. Concerns about an Evanston nursing home: the City's long-term care ombudsman, 847-448-8696. Suspected abuse or neglect of someone 60+ living in the community: the 24-hour Adult Protective Services hotline, 1-866-800-1409. I put them on one page, with what each office handles and what to have ready when you call.\n\nDisclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.\n\nhttps://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=fb-evsk-wtc",
+   "note": "3 Dec F426 (cse_014eaiSdDjtvnBfn6i5iwhT6): one sentence added, the page as one link or printout for the whole family (CaringBridge's home page sells 'Communicate to everyone all at once ... relieving the burden of individually updating people'; mechanism only, our words); old text in previous_text_1203. Before posting: 'checked ... this week' must still be true (the printable says checked 3 Dec 2026); if posted after 9 Dec, change it to 'checked on each office's own page in December'"
   },
   {
    "type": "email_draft",
