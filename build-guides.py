@@ -249,6 +249,28 @@ SRC = {
     "iac_295_2030": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.2030 \u2014 '
                      'Establishment Contracts (assisted living and shared housing)',
                      'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950B20300R.html'),
+    # 2026-12-02 (ESCG worker ACQ-377): the couples guide. Sections 10, 75 and
+    # 150 of the Act and Sections 295.200 and 295.4010 of the IDPH rules, all
+    # read with curl from ILGA's public file repository (ftp.ilga.gov), full
+    # certificate validation, 2 December 2026.
+    "ilcs_al_10_repo": ('Assisted Living and Shared Housing Act, 210 ILCS 9/10 \u2014 '
+                        'definitions',
+                        'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K10.html'),
+    "ilcs_al_75": ('Assisted Living and Shared Housing Act, 210 ILCS 9/75 \u2014 '
+                   'residency requirements',
+                   'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K75.html'),
+    "ilcs_al_150": ('Assisted Living and Shared Housing Act, 210 ILCS 9/150 \u2014 '
+                    'Alzheimer and dementia programs',
+                    'https://ftp.ilga.gov/ILCS/Ch%200210/Act%200009/021000090K150.html'),
+    "iac_295_200": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.200 \u2014 '
+                    'Definitions (assisted living and shared housing)',
+                    'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950A02000R.html'),
+    "ilcs_aoa_404": ('Illinois Act on Aging, 20 ILCS 105/4.04 \u2014 Long Term Care '
+                     'Ombudsman Program',
+                     'https://ftp.ilga.gov/ILCS/Ch%200020/Act%200105/002001050K4.04.html'),
+    "iac_295_4010": ('Illinois Administrative Code, 77 Ill. Adm. Code 295.4010 \u2014 '
+                     'Service Plan (assisted living and shared housing)',
+                     'https://ftp.ilga.gov/JCAR/AdminCode/077/077002950D40100R.html'),
     # 2026-11-05: this site is the Illinois Hospital Report Card. It covers
     # hospitals and surgery centres only, not nursing homes or assisted living.
     # The inspection guide no longer cites it (Experiment 2).
@@ -11971,6 +11993,205 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "couple-different-care-needs-assisted-living-illinois",
+        "bridge": ("Knowing whether your parents can stay together is a different "
+                   "question from knowing what level of care each of them needs "
+                   "now."),
+        "reviewed": "2026-12-02",
+        "title": "Can a Couple Share Illinois Assisted Living if Only One Needs Care?",
+        "h1": "Can your parents live together in an Illinois assisted living when only one of them needs the care?",
+        "desc": ("What Illinois law says about two residents sharing a unit, why each "
+                 "parent has their own service plan and contract, and what happens "
+                 "when one needs more care."),
+        "intent": "couple moving into assisted living or memory care together in Illinois when only one needs care",
+        "answer": ("<strong>Yes, Illinois law allows two residents to share.</strong> "
+                   "The Assisted Living and Shared Housing Act says: &ldquo;Units shall "
+                   "be maintained for single occupancy except in cases in which 2 "
+                   "residents choose to share a unit.&rdquo; Each parent who lives there "
+                   "is a resident in their own right. The state&rsquo;s rules require a "
+                   "written service plan for each resident and a contract that states "
+                   "the base rate and the fee schedules for additional services, so ask "
+                   "each building for both parents&rsquo; charges in writing; no Illinois "
+                   "law or rule read for this guide sets a price for a second person. The Act&rsquo;s limits on "
+                   "who may be accepted or stay are written about each resident: when "
+                   "the services available to one parent are no longer adequate to meet "
+                   "that parent&rsquo;s needs, the Act says that parent&rsquo;s residency "
+                   "shall be terminated. Ask before you sign what would then happen for "
+                   "the other parent."),
+        "sources": srcs("ilcs_al_10_repo", "iac_295_200", "iac_295_4010", "iac_295_2030",
+                        "ilcs_al_75", "ilcs_al_150", "idoa_ombudsman",
+                        "ilcs_aoa_404"),
+        "body": [
+            ("Sharing one apartment is allowed", [
+                "<p>Illinois licenses assisted living and shared housing "
+                "establishments under the Assisted Living and Shared Housing Act. Its "
+                "definition of an assisted living establishment describes "
+                "&ldquo;individual living units&rdquo; and then says: &ldquo;Units "
+                "shall be maintained for single occupancy except in cases in which 2 "
+                "residents choose to share a unit.&rdquo; The Illinois Department of "
+                "Public Health&rsquo;s rules for these establishments (Part 295 of the "
+                "Illinois Administrative Code) repeat the same sentence. The "
+                "choice is the residents&rsquo; to make; a given building may still "
+                "have no shared apartment free, so ask.</p>",
+                "<p>The Act also describes the model it expects: &ldquo;services "
+                "consistent with a social model that is based on the premise that the "
+                "resident's unit in assisted living and shared housing is his or her "
+                "own home&rdquo;.</p>",
+                "<p>The Act&rsquo;s definition of an assisted living establishment "
+                "excludes twelve kinds of building; two matter most here. A nursing "
+                "home is one, though the Act adds: &ldquo;However, a facility licensed "
+                "under any of those Acts may convert distinct parts of the facility to "
+                "assisted living.&rdquo; So one campus can hold both a nursing home "
+                "licence and an assisted living licence; ask whether a campus you are "
+                "considering does, because that can keep a couple on one site when "
+                "their needs differ. The same list says that &ldquo;a life care facility "
+                "may apply under this Act to convert sections of the community to "
+                "assisted living&rdquo;; life care communities are explained in "
+                '<a href="/guides/illinois-life-plan-contracts/">the life plan contracts '
+                "guide</a>. The other building that matters here is &ldquo;A supportive living facility as described "
+                "in Section 5-5.01a of the Illinois Public Aid Code.&rdquo; Settings in "
+                "Illinois&rsquo; Supportive Living Program follow that programme&rsquo;s "
+                "own rules, explained in "
+                '<a href="/guides/illinois-supportive-living-program/">the Supportive '
+                "Living Program guide</a>; ask the setting directly how it handles a "
+                "couple.</p>",
+            ]),
+            ("Each parent has their own service plan and contract", [
+                "<p>Moving in together does not make a couple one resident. The IDPH "
+                "rules say that, based on the physician&rsquo;s assessment and the "
+                "establishment&rsquo;s evaluation, &ldquo;a written service plan shall "
+                "be developed and mutually agreed upon by the establishment and the "
+                "resident.&rdquo; The plan is reviewed at least once a year and "
+                "&ldquo;shall serve as a basis for the service delivery contract "
+                "between the provider and the resident&rdquo;. A parent who needs help "
+                "with bathing, dressing or medication and a parent who needs none will "
+                "therefore have different plans, and the care side of their bills can "
+                "differ.</p>",
+                "<p>The plans do not stay fixed. The rules say: &ldquo;The service plan "
+                "shall be reviewed and revised if necessary immediately after a "
+                "significant change in the resident's physical, cognitive, or "
+                "functional condition&rdquo;. A significant change in one parent&rsquo;s "
+                "health means that parent&rsquo;s plan is reviewed, and revised if "
+                "necessary; the other parent&rsquo;s plan is not part of that review.</p>",
+            ]),
+            ("How a second person is priced", [
+                "<p>No Illinois law or rule read for this guide sets what a second "
+                "person in a shared apartment pays; each establishment sets its own "
+                "prices. What the rules do require is that the contract says what the "
+                "price is. Under Section 295.2030 a contract must include &ldquo;The "
+                "base rate to be paid by the resident and a description of the "
+                "services to be provided as part of this rate&rdquo;, &ldquo;The fee "
+                "schedules outlining the cost of any additional services&rdquo;, and "
+                "&ldquo;A description of the process through which the contract may be "
+                "modified, amended, or terminated&rdquo;. The same section requires &ldquo;A "
+                "statement that medical assistance under Article V or Article VI of the "
+                "Illinois Public Aid Code is not available for payment for services "
+                "provided in an establishment&rdquo;: in a licensed assisted living or "
+                "shared housing establishment, Illinois Medicaid will not pay either "
+                "parent&rsquo;s bill.</p>",
+                "<p>Ask each building, and ask for the answers in writing:</p>"
+                '<ul class="res__list">'
+                "<li>What is the base rate for each of them, and is there a separate "
+                "charge for a second person in the same apartment?</li>"
+                "<li>Which care charges apply to each parent, based on each "
+                "one&rsquo;s own assessment?</li>"
+                "<li>If one parent moves out or dies, what happens to the other "
+                "parent&rsquo;s rent, and can they stay in the same apartment?</li>"
+                "<li>If one parent later needs memory care or a nursing home, does the "
+                "campus offer it, and can the other parent stay on site?</li>"
+                "</ul>",
+                "<p>For the full list of what a quote and contract should state, see "
+                '<a href="/guides/assisted-living-quote-checklist-illinois/">Is this '
+                "assisted living quote complete?</a></p>",
+            ]),
+            ("When one of them needs more care than the building provides", [
+                "<p>The Act&rsquo;s residency rules start: &ldquo;No individual shall "
+                "be accepted for residency or remain in residence if the establishment "
+                "cannot provide or secure appropriate services&rdquo;, and they go on "
+                "to list conditions that rule a person out. They are written about "
+                "each individual. The Act then says: &ldquo;Residency shall be "
+                "terminated when services available to the resident in the "
+                "establishment are no longer adequate to meet the needs of the "
+                "resident.&rdquo; It also says: &ldquo;The establishment shall notify "
+                "the resident and the resident's representative, if any, when there is "
+                "a significant change in the resident's condition that affects the "
+                "establishment's ability to meet the resident's needs.&rdquo;</p>",
+                "<p>There is one narrow exception. The ending of residency for the "
+                "listed conditions does not apply to terminally ill residents who "
+                "receive or would qualify for hospice care coordinated by a licensed "
+                "hospice programme or by a licensed health care professional employed "
+                "by a licensed home health agency, where the establishment and all "
+                "parties agree to the continued residency. The Act states that "
+                "exception for the listed conditions only.</p>",
+                "<p>Every contract must also include &ldquo;A statement detailing the "
+                "admission and residency termination criteria and procedures as set "
+                "forth in the Act and this Part&rdquo;. Read that part of both "
+                "parents&rsquo; contracts before signing, and ask what it means for the "
+                "parent who can stay.</p>",
+                "<p>When a building does want one parent to leave, it has to follow "
+                "the written-notice and appeal process explained in "
+                '<a href="/guides/illinois-assisted-living-involuntary-move-out/">'
+                "Assisted living says your parent has to move out</a>.</p>",
+            ]),
+            ("If one parent has dementia", [
+                "<p>An assisted living or shared housing establishment that runs an "
+                "Alzheimer and dementia programme follows an extra section of the "
+                "Act. It says: &ldquo;No person shall be accepted for residency or "
+                "remain in residence if the person's mental or physical condition has "
+                "so deteriorated to render residency in such a program to be "
+                "detrimental to the health, welfare or safety of the person or of "
+                "other residents of the establishment.&rdquo; Each resident in such a "
+                "programme is assessed with a dementia-specific tool, and the "
+                "assessment &ldquo;shall occur prior to acceptance for residency, "
+                "annually, and at such time that a change in the resident's condition "
+                "is identified by a family member&rdquo;, staff or the resident&rsquo;s "
+                "clinician.</p>",
+                "<p>That section is about the parent with dementia. Before a move, "
+                "ask the building whether a spouse without dementia may live in the "
+                "memory care unit with them, and if not, whether the other parent "
+                "can live in the same building&rsquo;s assisted living and visit "
+                "freely. What a memory care unit has to disclose to you is set out in "
+                '<a href="/guides/illinois-memory-care-assisted-living/">What must '
+                "an Illinois memory care unit tell you?</a></p>",
+            ]),
+            ("If one parent needs a nursing home", [
+                "<p>When one parent moves to a nursing home and the other stays at "
+                "home, the Medicaid rules for a spouse who stays behind are explained, "
+                "with the state&rsquo;s current figures, in "
+                '<a href="/guides/illinois-medicaid-long-term-care/">Illinois Medicaid '
+                "for nursing home care</a>. That guide does not say how those rules "
+                "apply when the other parent lives in assisted living; ask the DHS "
+                "caseworker before relying on them.</p>",
+            ]),
+            ("Free help before you decide", [
+                "<p>The Department on Aging&rsquo;s Long-Term Care Ombudsman Program "
+                "lists among the people it serves &ldquo;Individuals and families who "
+                "are considering long-term care facility placement as a long-term care "
+                "option&rdquo;. Reach it through the "
+                "<strong>Senior HelpLine at 1-800-252-8966</strong> (711 TRS).</p>",
+                "<p>That page speaks of long-term care facilities and does not mention "
+                "assisted living. Illinois law gives the Program the job to "
+                "&ldquo;investigate and resolve complaints made by or on behalf of "
+                "residents of long term care facilities, supportive living facilities, "
+                "and assisted living and shared housing establishments&rdquo;, and every "
+                "Illinois assisted living contract must tell residents about the "
+                "Senior HelpLine and the Ombudsman Program. Ask the HelpLine whether an "
+                "ombudsman can help you compare assisted living buildings before a "
+                "move.</p>",
+                "<p>If you are still working out what each parent needs, the "
+                '<a href="/">six-question assessment</a> on this site is a place to '
+                "start.</p>",
+            ]),
+            ("What this guide could not verify", [
+                "<p>No Illinois law or rule read for this guide sets a price for a "
+                "second person, so this guide gives none; prices are each building&rsquo;s own. The pages read for this "
+                "guide do not say how Supportive Living settings handle couples, or "
+                "whether a spouse without dementia may live in a memory care unit; "
+                "ask the setting.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -12379,9 +12600,9 @@ RELATED = {
         "illinois-supportive-living-program",
         "life-insurance-pay-for-assisted-living-illinois"],
     "illinois-memory-care-assisted-living": [
-        "levels-of-senior-care-explained",
         "pay-for-memory-care-illinois",
-        "dementia-evaluation-parent-illinois"],
+        "dementia-evaluation-parent-illinois",
+        "couple-different-care-needs-assisted-living-illinois"],
     "hospital-discharge-not-safe-to-go-home": [
         "parent-keeps-falling-at-home-illinois",
         "rehab-hospital-or-nursing-home-rehab-medicare",
@@ -12440,7 +12661,7 @@ RELATED = {
         "senior-care-cost-calculator"],
     "assisted-living-quote-checklist-illinois": [
         "assisted-living-money-runs-out-illinois",
-        "illinois-assisted-living-involuntary-move-out",
+        "couple-different-care-needs-assisted-living-illinois",
         "illinois-assisted-living-rate-increase"],
     "pay-for-memory-care-illinois": [
         "illinois-memory-care-assisted-living",
@@ -12462,6 +12683,10 @@ RELATED = {
         "illinois-supportive-living-program",
         "illinois-assisted-living-involuntary-move-out",
         "illinois-medicaid-look-back-period"],
+    "couple-different-care-needs-assisted-living-illinois": [
+        "illinois-memory-care-assisted-living",
+        "illinois-assisted-living-involuntary-move-out",
+        "assisted-living-quote-checklist-illinois"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -13121,6 +13346,11 @@ CARDS = {
         "What happens when the money for assisted living runs out?",
         "Medicare will not pay; Illinois' Supportive Living Program, nursing "
         "home Medicaid, the 30-day notice rule and what to ask before signing."),
+    "couple-different-care-needs-assisted-living-illinois": (
+        "Checking a community",
+        "Can a couple share assisted living when only one needs care?",
+        "Illinois law lets 2 residents share a unit; each parent's own service "
+        "plan and contract, pricing a second person, and when one needs more care."),
 }
 
 
