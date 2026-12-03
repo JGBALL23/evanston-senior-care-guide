@@ -13050,9 +13050,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd49BhSq5BA8C72iLR",
-   "utc": "2026-12-03T03:07Z",
+   "utc": "2026-12-03T03:08Z",
    "since_utc": "2026-12-03T02:27Z",
-   "productive_min": 45,
+   "productive_min": 47,
    "deliverables": [
     "publish_pr:#154",
     "research_report:ops/research/high-intent-referrers-2026-12-03.md",
@@ -18548,6 +18548,28 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T03:08Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "key": "frontier-f154",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 4,
+     "added": 0,
+     "result": "Read 3 Dec 2026: W3C WAI 'What's New in WCAG 2.2' (new AA criteria include 2.4.11 Focus Not Obscured (Minimum) and 2.5.8 Target Size (Minimum), targets 'at least 24 by 24 CSS pixels' with spacing, equivalent, inline, user-agent and essential exceptions). Ran axe-core 4.10.2 (cdnjs, pinned) in the session's Chromium, i…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-03T03:08Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "key": "frontier-f153",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: Housing Authority of Cook County property page for Victor Walchirk Apartments (Evanston Senior Redevelopment; 'Independent Senior Living'; income limits per HUD; amenities and an on-site manager; 'Elderly Safe At Home Program' for crime prevention); search results naming HACC's Jane R. Perlman Apartme…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-03T03:07Z",
      "run": "cse_014eaiSd49BhSq5BA8C72iLR",
      "key": "frontier-f152",
@@ -20159,28 +20181,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 1 Dec 2026: NASMM FAQs (services, written estimates, questions to ask; senior living, care managers, physicians, social workers and attorneys named among those who contact move managers); web search for move managers serving Evanston and the North Shore. Sencarta's Evanston list returned HTTP 500; the one North S…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-01T17:55Z",
-     "run": "cse_014eaiSaav2uWGhY6KsYcgRo",
-     "key": "frontier-l10",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 1 Dec 2026: College of DuPage Library 'Caregiving websites' guide (updated 20 Nov 2026; ~45 sites, no criteria, librarian and comments form, no suggestion invitation); IDoA 'Caregiver links' (government and nonprofits, no criteria, no suggestion route); web search for Skokie, Wilmette, Winnetka-Northfield, Glenco…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-01T17:54Z",
-     "run": "cse_014eaiSaav2uWGhY6KsYcgRo",
-     "key": "frontier-l09",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 1 Dec 2026: NCI Behavioral Research Program page 'Implementation Intentions' (reports Gollwitzer and Sheeran 2006: 94 tests, d = .61 starting, d = .65 attainment; strongest with strong goals and forgetting); Wang, Wang and Gai 2021, Frontiers in Psychology (PMC8149892: MCII g = 0.336, document-based g = 0.277, pu…",
      "verdict": "watch"
     }
    ],
@@ -23694,9 +23694,14 @@
      "evidence": "No note has read subsidized senior housing; residents there are older Evanston adults living independently, the group that moves to supportive living or assisted living next; HFS Supportive Living guide exists.",
      "output": "A verdict (act with one prepared text for the operator, watch or drop).",
      "why": "High intent and local: coordinators see the moment independent living stops being enough.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T03:03Z",
-     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR"
+     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T03:08Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "added": 0,
+     "result": "Read 3 Dec 2026: Housing Authority of Cook County property page for Victor Walchirk Apartments (Evanston Senior Redevelopment; 'Independent Senior Living'; income limits per HUD; amenities and an on-site manager; 'Elderly Safe At Home Program' for crime prevention); search results naming HACC's Jane R. Perlman Apartments (1900 Sherman Ave) as the other Evanston senior building. No resident service coordinator or case management is described on HACC's own page; the published routes are a property-information phone line and a protected leasing email for applicants. Findings: the person who woul…"
     },
     {
      "id": "F154",
@@ -23706,9 +23711,14 @@
      "evidence": "No note has run an accessibility checker; F37 read older readers' needs but tested nothing; most visitors come from Facebook on phones.",
      "output": "Note; one fix PR (BUILD WHAT YOU FIND) for a real violation outside the tour form, or 'nothing to apply' with the counts.",
      "why": "An older or tired reader who cannot tap the next step never reaches the tour request.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T03:03Z",
-     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR"
+     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T03:08Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "added": 0,
+     "result": "Read 3 Dec 2026: W3C WAI 'What's New in WCAG 2.2' (new AA criteria include 2.4.11 Focus Not Obscured (Minimum) and 2.5.8 Target Size (Minimum), targets 'at least 24 by 24 CSS pixels' with spacing, equivalent, inline, user-agent and essential exceptions). Ran axe-core 4.10.2 (cdnjs, pinned) in the session's Chromium, iPhone 13 profile, tags wcag2a, wcag2aa, wcag21aa, wcag22aa (target-size included), on the live home page, /assisted-living-evanston/, does-medicare-pay-for-senior-care and illinois-benefit-access-program (each with ?ref=walk-1203, own visits): 0 violations on all four. Automated …"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
