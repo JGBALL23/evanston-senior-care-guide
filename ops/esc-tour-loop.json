@@ -13110,6 +13110,32 @@
    "lesson": "The page with half the impressions had no path to the local tour page; check inbound links to the local pages whenever impressions shift.",
    "done_utc": "2026-12-03T09:15Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-485",
+   "task": "Accuracy audit of the live guide home-care-or-assisted-living-illinois: quotation checker and the review rules (scope included) against its sources as they read today; packet ops/reviews/live/home-care-or-assisted-living-illinois.md",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:home-care-or-assisted-living-illinois",
+   "priority": 2,
+   "evidence": "No packet in ops/reviews/live/ for this guide (listing of 3 Dec 2026); the guide is the decision-stage page between staying home and assisted living and quotes Medicare.gov and CareScout 2025 figures.",
+   "expected_tour_acquisition_value": "Keeps the figures a family uses to choose between home care and a move correct, so the page stays trustworthy at the decision point.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/live/home-care-or-assisted-living-illinois.md ending 'Verdict: holds' or listing each correction with its source sentence",
+   "score": 4.5,
+   "status": "done",
+   "found_utc": "2026-12-03T09:22Z",
+   "result": "Audit of live home-care-or-assisted-living-illinois (main b7e3a41): quotation checker 12/12 FOUND, 9 pages read; CareScout 2025 Illinois figures ($36/h, $6,864 on 44 h/week, $91/day and $1,977 adult day, $6,219 assisted living) match the PDF rows and bases; Medicare.gov home health and long-term care quotations in scope (Original Medicare, plan members referred to their plan); IDoA CCP eligibility and cost, IDPH Home Services payers and HFS SLP all hold. Verdict: holds. Packet ops/reviews/live/home-care-or-assisted-living-illinois.md.",
+   "deliverable": {
+    "type": "audit",
+    "ref": "ops/reviews/live/home-care-or-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-03T09:23Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -13120,7 +13146,7 @@
   "picked": "ACQ-479 done, ACQ-480 done, ACQ-481 done, ACQ-482 done",
   "why": "Worked: built and reader-verified a new drafts guide on who pays for incontinence supplies (Medicare, Illinois Medicaid, tax); queued a low-vision demand topic; stopped: no-worthwhile-work; resume: publish-ready sweep 18:47Z"
  },
- "last_verified_action": "ACQ-483 done 2026-12-03T09:15Z: PR #165 (claude/medicare-local-al-link, 8341f44, from main b7e3a41): does-medicare-pay-for-senior-care added to LOCAL_AL_GUIDES, so it carries the same 'Lookin…",
+ "last_verified_action": "ACQ-485 done 2026-12-03T09:23Z: Audit of live home-care-or-assisted-living-illinois (main b7e3a41): quotation checker 12/12 FOUND, 9 pages read; CareScout 2025 Illinois figures ($36/h, $6,864…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -13997,11 +14023,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbmDfvsNvz8nFdjTGV",
-   "utc": "2026-12-03T09:21Z",
+   "utc": "2026-12-03T09:23Z",
    "since_utc": "2026-12-03T09:07Z",
-   "productive_min": 5,
+   "productive_min": 6,
    "deliverables": [
-    "pr:#165"
+    "pr:#165",
+    "audit:ops/reviews/live/home-care-or-assisted-living-illinois.md"
    ]
   },
   "monitor": {
@@ -19733,6 +19760,16 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T09:23Z",
+     "run": "cse_014eaiSbmDfvsNvz8nFdjTGV",
+     "key": "quality-audit-home-care-or-assisted-living",
+     "avenue": "quality",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "3 Dec 2026: no live packet existed for home-care-or-assisted-living-illinois; audited as ACQ-485 against all 9 cited pages read today (Medicare.gov x2, IDoA x2, IDPH FAQ, HFS x2, CareScout PDF). Verdict holds, 12 quotations and 12 claims in scope."
+    },
+    {
      "utc": "2026-12-03T09:21Z",
      "run": "cse_014eaiSbmDfvsNvz8nFdjTGV",
      "key": "frontier-f278",
@@ -21362,17 +21399,6 @@
      "added": 0,
      "result": "Read 3 Dec 2026: evlrc.org (Evanston Lighthouse Rotary Club) home and Speakers pages: weekly Tuesday programs; 11 listed for 8 Dec 2026 to 27 Apr 2027, mostly City of Evanston, city boards and local groups, none on aging, caregiving or senior services; membership open to 'service-oriented residents and workers of the …",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T02:38Z",
-     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
-     "key": "frontier-f137",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "3 Dec 2026: located SAMHSA TIP 35 'Enhancing Motivation for Change' (2019 update, NCBI Bookshelf; chapter 3 'Motivational Interviewing as a Counseling Style' has the Ambivalence section) by web search, but every NCBI Bookshelf page and PDF returned only a 'Checking your browser' verification screen and the SAMHSA stor…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
