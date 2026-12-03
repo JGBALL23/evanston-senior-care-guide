@@ -874,6 +874,21 @@
    "found_utc": "2026-12-03T18:13Z",
    "not_before_utc": "2026-12-23T15:00Z",
    "note": "28-day rule: illinois-parent-refuses-to-move-guardianship published 25 Nov 2026; element eligible 23 Dec 2026."
+  },
+  {
+   "id": "ACQ-505",
+   "task": "Review selling-parents-house-illinois-medicaid under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:selling-parents-house-illinois-medicaid",
+   "priority": 1,
+   "evidence": "drafts 215a81f (3 Dec 2026, built by the 6 AM drafts routine); no packet in ops/reviews/; not on main 8bf3790.",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/selling-parents-house-illinois-medicaid.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-03T18:23Z"
   }
  ],
  "completed": [
@@ -14512,12 +14527,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T18:23Z",
+   "utc": "2026-12-03T18:24Z",
    "since_utc": "2026-12-03T18:09Z",
    "productive_min": 16,
    "deliverables": [
     "publish_pr:PR #169"
-   ]
+   ],
+   "current": {
+    "what": "ACQ-505",
+    "since_utc": "2026-12-03T18:24Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -20446,6 +20465,16 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T18:24Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "quality-review-selling-parents-house",
+     "avenue": "quality",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "3 Dec 2026: drafts e09c8d4 against main 8bf3790 and ops/reviews/: selling-parents-house-illinois-medicaid (drafts 215a81f, built by the 6 AM routine 3 Dec) is the only drafts page not on main without a review packet. Added ACQ-505 review:selling-parents-house-illinois-medicaid, worked by an independent reader agent in…"
+    },
+    {
      "utc": "2026-12-03T18:16Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f391",
@@ -22071,17 +22100,6 @@
      "candidates": 3,
      "added": 0,
      "result": "3 Dec 2026: web search for driver-safety classes for older drivers near Evanston (AARP Smart Driver locator listings, Levy Senior Center pages and e-news, Glenview Public Library events). Levy's 2026 pages list no driver course (only a 2008 news item); AARP listings show Niles Senior Center (2 Feb 2026) and Glenview P…"
-    },
-    {
-     "utc": "2026-12-03T07:12Z",
-     "run": "cse_014eaiSehRZVPBhsE8EPdaa6",
-     "key": "frontier-f247",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "3 Dec 2026: read aarp.org/auto/driver-safety (curl): the AARP Smart Driver course online and in classrooms, 'you could be eligible for a multi-year discount on auto insurance' (asterisked), members save 20% on the classroom course; also CarFit events and a 'We Need To Talk' self-assessment built on the Hartford/MIT Ag…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
