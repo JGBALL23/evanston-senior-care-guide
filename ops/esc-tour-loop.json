@@ -13629,6 +13629,33 @@
     "ref": "ops/reviews/selling-parents-house-illinois-medicaid.md"
    },
    "done_utc": "2026-12-03T18:28Z"
+  },
+  {
+   "id": "ACQ-507",
+   "task": "Site fix (review PR against main): on evanston-who-to-call, link the one-page printable from the short answer; today it sits 8,434 px down an 11,439 px page (about 13 iPhone screens), while 9 ready outreach texts tell recipients 'the printable is linked on that page'.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "fix:who-to-call-printable-top",
+   "priority": 1,
+   "evidence": "Frontier F398 (Hormozi value equation: time delay and effort), 3 Dec 2026: Playwright iPhone 13 on the live page, printable link at y=8434 of 11439; growth.json ready email texts em-1204e, em-1203l, em-1205c, em-1207m, em-1208c point recipients to the page for the sheet. PDF and page hold the same 9 numbers (checked 3 Dec).",
+   "expected_tour_acquisition_value": "the sheet our outreach offers is one tap from the first screen, so a volunteer or family who arrives from an email gets it and can pass it on",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with build and every suite passing; enters the next package",
+   "score": 12.0,
+   "status": "done",
+   "found_utc": "2026-12-03T18:32Z",
+   "result": "PR #170 (claude/who-to-call-printable-top from main): the who-to-call short answer ends 'These numbers and the others below are on a one-page printable sheet' linking /downloads/evanston-who-to-call.pdf; the only link had been at 8,434 of 11,439 px (about 13 iPhone screens). Page and PDF carry the same 9 numbers (checked 3 Dec). Build changes only this page; test.js 768/768; check-guides 5222 passed; every tools suite and direct_inquiry_consistency pass. Enters the 4 Dec package.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #170"
+   },
+   "lesson": "check-guides pins the who-to-call download block's exact markup and count; a plain extra link to the same PDF passes.",
+   "done_utc": "2026-12-03T18:33Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -13639,7 +13666,7 @@
   "picked": "ACQ-502 added (waiting_on_data to 4 Dec 06:00Z); ACQ-501 untouched (4 Dec 06:00Z)",
   "why": "Worked: 31 study blocks (8 act); site absent from Bing/DuckDuckGo found (S10); ACQ-502 queued; stopped: time; resume: next session on F386-F391"
  },
- "last_verified_action": "ACQ-505 done 2026-12-03T18:28Z: Independent reader agent reviewed selling-parents-house-illinois-medicaid at drafts 215a81f. Quotation checker: 20 quotations, 17 FOUND, 3 NOT FOUND; 6 cited p…",
+ "last_verified_action": "ACQ-507 done 2026-12-03T18:33Z: PR #170 (claude/who-to-call-printable-top from main): the who-to-call short answer ends 'These numbers and the others below are on a one-page printable sheet' …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -14548,12 +14575,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T18:31Z",
+   "utc": "2026-12-03T18:33Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 20,
+   "productive_min": 22,
    "deliverables": [
     "publish_pr:PR #169",
-    "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md"
+    "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
+    "pr:PR #170"
    ]
   },
   "monitor": {
@@ -19933,7 +19961,9 @@
     "outcome": "pages that load, get crawled and keep visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [],
+    "open_prs": [
+     170
+    ],
     "owner_open": 0,
     "cooldown_until_utc": "2026-12-05T17:38Z",
     "last_planned_utc": "2026-12-02T17:38Z",
@@ -20482,6 +20512,17 @@
    "exhausted_until_utc": "",
    "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-03T18:33Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f398",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "Read 3 Dec 2026: value-equation summaries of $100M Offers (acquisition.com page not found); live who-to-call page on iPhone 13: printable link at 8434 of 11439 px while 5 ready emails send recipients there for the sheet. Act: ACQ-507, PR #170 links the sheet from the short answer (page and PDF hold the same 9 numbers;…",
+     "verdict": "act"
+    },
     {
      "utc": "2026-12-03T18:30Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
@@ -22108,17 +22149,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 3 Dec 2026: Ritz-Carlton Leadership Center 'Foundations of our brand' (Three Steps of Service; greeting, anticipation, fond farewell by name). Read the ends of 3 live guides on main b7e3a41: each ends with related guides naming the next question, then the assessment button; no dead end. Farewell by name does not …",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T07:32Z",
-     "run": "cse_014eaiSf5rvWVFd6tEHYDWnu",
-     "key": "frontier-f252",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: SEP 'Paternalism' (rev. 9 Sep 2020) definition, sections 2.1-2.5 and 5. Read on main b7e3a41: refuses-to-move guide short answer (adult parent decides; guardianship last resort), home first screen ('you or someone you love', tour 'only if you want'), 13 bridge lines in guides, first waiting post text.…",
      "verdict": "drop"
     }
    ],
@@ -29776,9 +29806,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'grand slam' appears in no question or note (Hormozi's lead sources and lead magnets were studied, S02 and S03, not the offer chapter).",
      "output": "One change to a printable, a post text or a guide line under the live-page limit, or 'not applied'.",
      "why": "The free sheets are our offer; a stronger offer travels further between families.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T18:31Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T18:33Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 1,
+     "result": "Read 3 Dec 2026: value-equation summaries of $100M Offers (acquisition.com page not found); live who-to-call page on iPhone 13: printable link at 8434 of 11439 px while 5 ready emails send recipients there for the sheet. Act: ACQ-507, PR #170 links the sheet from the short answer (page and PDF hold the same 9 numbers; all suites pass). Note ops/strategy/F398-value-equation.md."
     },
     {
      "id": "F399",
