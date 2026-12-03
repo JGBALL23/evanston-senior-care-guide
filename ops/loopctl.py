@@ -311,19 +311,36 @@ def fallback_view(d, now, soon, pipeline, plan, room=True):
 
 
 FR_ROOM_SHARE = 0.75
+# 16 HOURS (Joseph, 3 Dec 2026: "why can't it be set to 16 hours? like it should be once the regular stuff is
+# done, you do some planning, studying from other big companies or big entreprenuers like alex hormozi. After
+# studying, use that informaiton and try applying on to our company"). planner/learn_hours_per_day, when set and
+# not above budget_hours_per_day, is how much worker time in a rolling 24 hours the learning loop (L, S and I
+# questions, discovery) may fill; without it FR_ROOM_SHARE of the day's limit applies. While that room lasts,
+# LEARN_MIN_OPEN questions are kept open (frontier refill), and the refill itself is work that starts sessions.
+LEARN_MIN_OPEN = 6
+
+
+def learn_hours(pl):
+    """planner/learn_hours_per_day when it is a positive number not above budget_hours_per_day, else None."""
+    lh, lim = pl.get("learn_hours_per_day"), pl.get("budget_hours_per_day")
+    ok = lambda v: isinstance(v, (int, float)) and not isinstance(v, bool) and v > 0
+    return lh if ok(lh) and ok(lim) and lh <= lim else None
 
 
 def discovery_room(bud):
-    """True while the worker's usage reserve has room for discovery: below FR_ROOM_SHARE of its limit for
-    24 hours and for 7 days. The last quarter stays for what must not wait: monitoring, the daily package,
-    ready tasks."""
+    """True while the worker's usage reserve has room for discovery: below learn_hours_per_day (or FR_ROOM_SHARE
+    of the limit) for 24 hours, and below FR_ROOM_SHARE of the limit for 7 days. The rest stays for what must
+    not wait: monitoring, the daily package, ready tasks."""
     for used_key, min_key, lim_key in (("used_hours_24h", "used_minutes_24h", "limit_hours_per_day"),
                                        ("used_hours_7d", "used_minutes_7d", "limit_hours_per_week")):
         lim = bud.get(lim_key)
         if not lim:
             continue
+        share = FR_ROOM_SHARE * lim
+        if lim_key == "limit_hours_per_day" and bud.get("learn_hours_per_day"):
+            share = bud["learn_hours_per_day"]
         used = bud[min_key] / 60.0 if isinstance(bud.get(min_key), (int, float)) else (bud.get(used_key) or 0)
-        if used >= FR_ROOM_SHARE * lim:
+        if used >= share:
             return False
     return True
 
@@ -354,7 +371,8 @@ def room_free_at(d, now, extra_start=None, extra_end=None):
             continue
         since = now - dt.timedelta(days=days)
         spans = sorted((max(a, since), b) for a, b in spans_all if b > since)
-        need = sum((b - a).total_seconds() for a, b in spans) - FR_ROOM_SHARE * limit * 3600
+        share = learn_hours(pl) if (days == 1 and learn_hours(pl)) else FR_ROOM_SHARE * limit
+        need = sum((b - a).total_seconds() for a, b in spans) - share * 3600
         if need < 0:
             continue
         free = None
@@ -397,10 +415,14 @@ def frontier_view(d, now, run=None, room=True):
     mine = [e for e in log if run and e.get("run") == run]
     need, cap = num(fr.get("min_per_session"), FR_MIN_SESSION), num(fr.get("per_day"), FR_PER_DAY)
     more = enabled and bool(open_q) and len(day) < cap
+    # refill (3 Dec 2026): fewer than LEARN_MIN_OPEN open while the learning room lasts is work in itself:
+    # it starts a session, whose first job is to open questions until six are open (LEARN.md)
+    refill = enabled and bool(room) and len(open_q) < LEARN_MIN_OPEN and len(day) < cap
     times = sorted(t_ for t_ in (parse_ts(e.get("utc")) for e in day) if t_)
     slot = (times[len(day) - cap] + dt.timedelta(hours=24, minutes=1)) if (enabled and open_q and len(day) >= cap and len(times) == len(day) and cap > 0) else None
     return {"enabled": enabled, "due": more and (len(mine) < need or bool(room)),
-            "more": more, "room": bool(room), "starts_sessions": more and bool(room), "_slot": slot,
+            "more": more, "room": bool(room), "starts_sessions": (more or refill) and bool(room), "_slot": slot,
+            "refill": refill, "min_open": LEARN_MIN_OPEN,
             "open": len(open_q), "explored": sum(1 for q in qs if q.get("status") == "explored"),
             "this_session": len(mine), "last_24h": len(day), "min_per_session": need, "per_day": cap,
             "next": [{"id": q.get("id"), "lever": q.get("lever"), "question": short(q.get("question") or "", 220)}
@@ -607,8 +629,10 @@ def eligible_work(st):
         w.append("scouts: " + ", ".join(str(s.get("id")) for s in st["scouts_due"][:4]))
     if st["projects"]["starts_sessions"]:
         w.append("project steps: " + ", ".join(str(p.get("id")) for p in st["projects"]["due"]))
-    if st["frontier"].get("starts_sessions"):
+    if st["frontier"].get("starts_sessions") and st["frontier"].get("more"):
         w.append("frontier questions: %s" % st["frontier"]["open"])
+    elif st["frontier"].get("starts_sessions"):
+        w.append("learn: open questions until %s are open (%s now), then study and apply" % (LEARN_MIN_OPEN, st["frontier"]["open"]))
     if st["project_discovery"]["starts_sessions"]:
         w.append("project discovery: lens " + ", ".join(st["project_discovery"]["lenses_due"][:8]))
     if st["plan"]["due"]:
@@ -818,10 +842,10 @@ def compute(d, now, monitor_hours, run=None, _probe=False, closing=None):
     fbv = fallback_view(d, now, soon, pipeline, plan, room)
     frv = frontier_view(d, now, run, room)
     pjv = projects_view(d, now, run, room)
-    pdv = project_discovery_view(d, now, run, room, bool(pjv["due"]), bool(frv["starts_sessions"]))
+    pdv = project_discovery_view(d, now, run, room, bool(pjv["due"]), bool(frv["more"] and frv["room"]))
     for when_, lens_id in pdv.pop("_later"):
         future.append((when_, "project discovery: lens " + lens_id))
-    if not room and (fbv["wanted"] or frv["more"] or pjv["due"] or pdv["lenses_due"]):
+    if not room and (fbv["wanted"] or frv["more"] or frv["enabled"] or pjv["due"] or pdv["lenses_due"]):
         free = room_free_at(d, now, *(closing or ()))
         if free is not None and free > now:
             future.append((free, "usage reserve has room for discovery again"))
@@ -986,6 +1010,7 @@ def budget_view(d, now, extra_start=None, extra_end=None):
                 need -= dur
             wake = max(wake or now + dt.timedelta(hours=12), now + dt.timedelta(minutes=60))
             resume = wake if resume is None else max(resume, wake)
+    res["learn_hours_per_day"] = learn_hours(pl)
     if resume:
         res["resume_utc"] = fmt(resume)
         res["wake_minutes"] = wake_minutes(fmt(resume), now)
@@ -1775,28 +1800,36 @@ def main():
         # SIX OPEN (supervising session, 3 Dec 2026, on Joseph's standing yes of 2 Dec): sessions kept closing with
         # no-worthwhile-work and no open frontier question, so Make backed off for up to 4.4 hours while the usage
         # reserve had room (rolling 24 h 8.6 of 20 h on 3 Dec). ADD7 and LEARN.md ask for six open questions before
-        # such a close; this makes it mechanical. Only while the reserve has room; --fallback-skipped still works.
-        if (a.stop_reason in NO_WORK_REASONS and st["frontier"].get("enabled") and not st["budget"].get("over")
-                and int(st["frontier"].get("open") or 0) < 6 and not a.fallback_skipped.strip()):
+        # such a close; this makes it mechanical. 16 HOURS (Joseph, 3 Dec 2026, 11:32 Chicago): it holds while the
+        # learning room lasts (planner/learn_hours_per_day) and --fallback-skipped no longer passes it (at 17:03Z a
+        # session used it with "explored already"). A session that cannot go on closes with --stop-reason time,
+        # or with another reason that names the blocker (usage-limit, store-error, permission-refused).
+        if a.stop_reason in NO_WORK_REASONS and st["frontier"].get("refill"):
             out({"refused": True, "wrote": "nothing",
-                 "reason": "fewer than six frontier questions are open (%s) while the usage reserve has room: before "
-                           "closing with %s, open new questions with frontier-add until six are open (ops/strategy/LEARN.md "
-                           "and INSPECT.md say where they come from: the three projects of 2 Dec (high-intent referrers, "
-                           "local search, path to the tour), teachers and companies, inspections due), then answer the "
-                           "first one in this session. If time, a usage limit, a store error or a refused permission "
-                           "prevents it, repeat close with --fallback-skipped \"<the reason>\"; if the session is out of "
-                           "time, close with --stop-reason time." % (st["frontier"].get("open"), a.stop_reason),
-                 "frontier": {k: st["frontier"].get(k) for k in ("open", "last_24h", "per_day")}}, 6)
-        if a.stop_reason in NO_WORK_REASONS and st["frontier"]["due"] and not a.fallback_skipped.strip():
+                 "reason": "fewer than %d questions are open (%s) while today's learning hours have room (%s of %s h used "
+                           "in 24 h): the owner wants about 16 hours of work a day, and once the regular work is done the "
+                           "rest is planning, studying big companies and entrepreneurs, and applying it to ESCG the same "
+                           "session (ops/strategy/LEARN.md, STUDY BLOCKS). Before closing with %s, open questions with "
+                           "frontier-add until %d are open (an S question for each study block: a teacher or a company "
+                           "read in depth; I questions for inspections due; L questions from the three projects of 2 Dec) "
+                           "and answer the first one now. If the session is out of time, close with --stop-reason time; "
+                           "if a usage limit, a store error or a refused permission stops it, close with --stop-reason "
+                           "usage-limit, store-error or permission-refused and say what happened in --considered."
+                           % (LEARN_MIN_OPEN, st["frontier"].get("open"), st["budget"].get("used_hours_24h"),
+                              st["budget"].get("learn_hours_per_day") or "the reserve's", a.stop_reason, LEARN_MIN_OPEN),
+                 "frontier": {k: st["frontier"].get(k) for k in ("open", "last_24h", "per_day", "min_open")}}, 6)
+        if (a.stop_reason in NO_WORK_REASONS and st["frontier"]["due"]
+                and (st["frontier"].get("room") or not a.fallback_skipped.strip())):
             out({"refused": True, "wrote": "nothing",
                  "reason": "open frontier questions wait (planner/frontier): an empty queue, a cooldown or a pending "
                            "approval does not end the search for genuinely new opportunities (Joseph, 26 Nov 2026). "
                            "Before closing with %s, answer the first one: start explore:frontier:<id>, do the research "
                            "its evidence field names, add what passes the gate, then explore frontier:<id> --avenue "
                            "frontier --verdict act|watch|drop --candidates N --added N --result TEXT, and work what it "
-                           "added. If time, a usage limit, a store error or a refused permission prevents it, repeat "
-                           "close with --fallback-skipped \"<the reason>\"; if the session is out of time, close with "
-                           "--stop-reason time instead." % a.stop_reason,
+                           "added. If the session is out of time, close with --stop-reason time; if a usage limit, a "
+                           "store error or a refused permission stops it, close with --stop-reason usage-limit, "
+                           "store-error or permission-refused and say what happened in --considered (while today's "
+                           "learning hours have room, --fallback-skipped does not pass this)." % a.stop_reason,
                  "next": st["frontier"]["next"]}, 6)
         if a.stop_reason in NO_WORK_REASONS and st["project_discovery"]["due"] and not a.fallback_skipped.strip():
             out({"refused": True, "wrote": "nothing",

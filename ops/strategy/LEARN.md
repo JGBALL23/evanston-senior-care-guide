@@ -4,6 +4,18 @@ The owner, 1 Dec 2026: "if it were me, i would've looked up ways on how to impro
 
 And later the same morning: "alex hormozi is a good example but you can always be creative and look around. It wouldn't hurt to be creative and use the power of psychology, philosophy, and etc. There's so many ways and that's the point of what i'm trying to say." "All i want is simple: 24/7 make.com every 15min and grow the [...] business and importantly get us a bunch of tours."
 
+The owner, 3 Dec 2026: "why can't it be set to 16 hours? like it should be once the regular stuff is done, you do some planning, studying from other big companies or big entreprenuers like alex hormozi. After studying, use that informaiton and try applying on to our company"
+
+## Study blocks: the rest of a 16-hour day
+
+Once the regular work is done (package, ready tasks, projects due, inspections, the day's emails, posts and page changes), the rest of the day is study blocks, until the worker's time in the last 24 hours reaches planner/learn_hours_per_day (16). A block is one cycle of the loop below, done in depth:
+
+1. PLAN, one line at the top of the note: today's bottleneck from the newest scoreboard (by S11 it is reach; no tour request yet) and what this block should move.
+2. STUDY one source in depth: a whole lesson, chapter or case, or a company's whole path from the search result to the booked visit. At least every second block is a big company or a well-known entrepreneur: Alex Hormozi's free courses and books, lesson by lesson, and companies that win a first call or a booked visit at scale. A fact for a guide (one Medicare page, one rule) is content research: queue it as a task, it is not a study block.
+3. APPLY one thing in the same session (step 4 below) and record the question with what changed.
+
+The helper keeps six questions open while those hours have room, and refuses a close for "no worthwhile work" until they are used. A block that honestly changes nothing is still recorded, with the reason.
+
 ## The loop
 
 One cycle is one source, one note, one thing changed, and the list kept full.
@@ -36,4 +48,4 @@ Walk each as a family member would, from the search result to the moment a visit
 - Never copy another company's words, images or page design. Take the mechanism and write our own.
 - Persuasion here means making a true thing clear and easy. Nothing that pressures a family, plays on fear or guilt, invents urgency, or says more than we know. A technique that only works if the reader is misled is recorded as "not applied" with that reason.
 - Nothing applied may touch the tour form's fields, consent or privacy text, promise anything for Westminster Place or for Joseph, rank or recommend communities, or collect new personal data. Those go to Joseph as one line.
-- Pace: the loop has no pace of its own. The only brake is the usage reserve in planner (budget_hours_per_day), which keeps the owner's Claude plan good for all seven days of its week. He first said of nonstop work "30% is low tho and i'm fine with that", then, once it was clear that this meant about 30 percent a day, "i thought we strategized that everything is all good for 7 days". What limits what goes OUT each day is unchanged (new pages, live-page changes, fix pull requests, posts, emails). Only the supervising session changes this paragraph.
+- Pace: since 3 Dec 2026 the loop runs until the worker's time in the last 24 hours reaches planner/learn_hours_per_day (16, the owner's number); budget_hours_per_day (20) keeps the last hours for monitoring, the package and ready tasks. The supervising session watches the weekly limit of the owner's Claude plan and lowers these numbers only if the week would run out. He first said of nonstop work "30% is low tho and i'm fine with that", then, once it was clear that this meant about 30 percent a day, "i thought we strategized that everything is all good for 7 days". What limits what goes OUT each day is unchanged (new pages, live-page changes, fix pull requests, posts, emails). Only the supervising session changes this paragraph.
