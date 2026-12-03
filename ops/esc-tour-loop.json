@@ -13751,9 +13751,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSehRZVPBhsE8EPdaa6",
-   "utc": "2026-12-03T07:11Z",
+   "utc": "2026-12-03T07:12Z",
    "since_utc": "2026-12-03T06:46Z",
-   "productive_min": 7,
+   "productive_min": 9,
    "deliverables": [
     "guide:PR #163, commit db1612a",
     "review_packet:ops/reviews/illinois-parent-unsafe-driving-family-report.md",
@@ -19422,6 +19422,39 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T07:12Z",
+     "run": "cse_014eaiSehRZVPBhsE8EPdaa6",
+     "key": "frontier-f247",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: read aarp.org/auto/driver-safety (curl): the AARP Smart Driver course online and in classrooms, 'you could be eligible for a multi-year discount on auto insurance' (asterisked), members save 20% on the classroom course; also CarFit events and a 'We Need To Talk' self-assessment built on the Hartford/MIT Ag…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-03T07:12Z",
+     "run": "cse_014eaiSehRZVPBhsE8EPdaa6",
+     "key": "frontier-f246",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: read IDoA's Ride Free Transit Benefit page (ilaging.illinois.gov): seniors and people with disabilities qualify through the Benefit Access Application, income limits $33,562 (1), $44,533 (2), $55,500 (3), apply every other year. The live illinois-benefit-access-program guide already covers it; the who-to-c…",
+     "verdict": "watch"
+    },
+    {
+     "utc": "2026-12-03T07:11Z",
+     "run": "cse_014eaiSehRZVPBhsE8EPdaa6",
+     "key": "frontier-f245",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: walked brookdale.com's home page as a phone visitor (curl, iPhone agent; text and header markup read). First screen: a location search ('City, State or Zip') and a phone number labelled 'Pricing & Availability' in the header and menu, repeated; no 'schedule a tour' page at the obvious addresses (404); guid…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-03T07:11Z",
      "run": "cse_014eaiSehRZVPBhsE8EPdaa6",
      "key": "frontier-f244",
@@ -21031,39 +21064,6 @@
      "candidates": 0,
      "added": 0,
      "result": "Tried 3 Dec 2026: census.gov QuickFacts for Skokie, Wilmette, Glenview, Evanston refused (HTTP 403, curl and WebFetch); api.census.gov requires a key (creating one is an account: not allowed). Read growth.json ready tags: post texts already cover Evanston/Skokie (evsk), Highland Park, Winnetka, Wilmette, Northbrook-ar…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T00:06Z",
-     "run": "cse_014eaiSefhcnKu5jfAwCB111",
-     "key": "frontier-f104",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: Childcare Network of Evanston /for-families/new-families and /for-families/faqs (Evanston Day Nursery's site did not answer; Infant Welfare Society home has no visit page link). Mechanism: a numbered five-step 'new families' path (review programs, contact form, intake meeting, documents, placement). S…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T00:06Z",
-     "run": "cse_014eaiSefhcnKu5jfAwCB111",
-     "key": "frontier-f103",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: main /assisted-living-evanston/ cost section ('Illinois statewide median of $6,219 per month', 'not an Evanston quote', get a dated written estimate); CareScout cost-of-care page (survey July-November 2025, 4,944 assisted living surveys, 'based on the monthly fee'; it does not say what the fee include…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T00:05Z",
-     "run": "cse_014eaiSefhcnKu5jfAwCB111",
-     "key": "frontier-f102",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "Tried 3 Dec 2026: web search 'Evanston IL wedding venue schedule a tour' returns marketplaces (Zola, The Knot, WeddingWire, Here Comes The Guide), not venues' own pages; The Knot listing refused (HTTP 403); The Woman's Club of Evanston's own site did not answer from here (connection failed). No venue's own visit page …",
      "verdict": "watch"
     }
    ],
@@ -26146,9 +26146,14 @@
      "evidence": "inspect-log and F-notes walked directories (seniorliving.org, Caring, A Place for Mom) and apartment, campus and hospice pages, not a national operator's own booking path; 1 tour-form view in 28 days (outcomes 3 Dec).",
      "output": "Note; one change to text around the tour path that touches no form field, consent or privacy text, or 'nothing to apply'.",
      "why": "Operators who live on booked visits have tested what makes a stranger take the step.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T07:00Z",
-     "added_by": "cse_014eaiSehRZVPBhsE8EPdaa6"
+     "added_by": "cse_014eaiSehRZVPBhsE8EPdaa6",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T07:11Z",
+     "run": "cse_014eaiSehRZVPBhsE8EPdaa6",
+     "added": 0,
+     "result": "3 Dec 2026: walked brookdale.com's home page as a phone visitor (curl, iPhone agent; text and header markup read). First screen: a location search ('City, State or Zip') and a phone number labelled 'Pricing & Availability' in the header and menu, repeated; no 'schedule a tour' page at the obvious addresses (404); guidance articles ('How to Talk to Your Loved One About Senior Living') sit under 'Where to Begin'. Mechanism: the contact step is labelled with what the family wants to know (price, availability), not with the seller's action. Not applied: our tour step is the Westminster Place tour…"
     },
     {
      "id": "F246",
@@ -26158,9 +26163,14 @@
      "evidence": "The driving guide's last section links to who-to-call but names no transport; illinois-benefit-access-program covers free fixed-route rides only.",
      "output": "Note; one sourced sentence by review PR (driving guide round 2 or who-to-call), or 'nothing to apply' with the host rule named.",
      "why": "Losing the car is when isolation starts; a concrete ride option keeps the guide useful and trusted.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T07:00Z",
-     "added_by": "cse_014eaiSehRZVPBhsE8EPdaa6"
+     "added_by": "cse_014eaiSehRZVPBhsE8EPdaa6",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T07:12Z",
+     "run": "cse_014eaiSehRZVPBhsE8EPdaa6",
+     "added": 0,
+     "result": "3 Dec 2026: read IDoA's Ride Free Transit Benefit page (ilaging.illinois.gov): seniors and people with disabilities qualify through the Benefit Access Application, income limits $33,562 (1), $44,533 (2), $55,500 (3), apply every other year. The live illinois-benefit-access-program guide already covers it; the who-to-call guide on main names no transport. Candidate: one sentence in the driving guide's 'When the car keys go' linking the Benefit Access guide for free rides. WATCH: the driving guide is inside today's package #159 with verified text; changing it now would reopen two reader rounds …"
     },
     {
      "id": "F247",
@@ -26170,9 +26180,14 @@
      "evidence": "Web search 3 Dec 2026: AARP Illinois welcomed the end of the age-79 road test; aarp.org is not an allowed citation host.",
      "output": "A post text line in growth.json for the driving guide, or 'nothing to apply' with the host rule named.",
      "why": "A course a parent can take by choice is a gentler first step than a report to the state.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T07:00Z",
-     "added_by": "cse_014eaiSehRZVPBhsE8EPdaa6"
+     "added_by": "cse_014eaiSehRZVPBhsE8EPdaa6",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T07:12Z",
+     "run": "cse_014eaiSehRZVPBhsE8EPdaa6",
+     "added": 0,
+     "result": "3 Dec 2026: read aarp.org/auto/driver-safety (curl): the AARP Smart Driver course online and in classrooms, 'you could be eligible for a multi-year discount on auto insurance' (asterisked), members save 20% on the classroom course; also CarFit events and a 'We Need To Talk' self-assessment built on the Hartford/MIT AgeLab work read in F244. Mechanism: offer the driver a voluntary, self-interested first step (a refresher course, a free car-fit check) before any family action. Nothing to apply today: aarp.org is not an allowed citation host for the guide, the insurance discount is conditional a…"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
