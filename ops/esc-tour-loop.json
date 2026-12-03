@@ -874,6 +874,27 @@
    "found_utc": "2026-12-03T18:13Z",
    "not_before_utc": "2026-12-23T15:00Z",
    "note": "28-day rule: illinois-parent-refuses-to-move-guardianship published 25 Nov 2026; element eligible 23 Dec 2026."
+  },
+  {
+   "id": "ACQ-510",
+   "task": "Live-page improvement (review PR against main, from current main after #170 is merged or closed): on evanston-who-to-call add one short section for the two needs Evanston's 311 knowledge base answers and the guide does not: meals (the senior congregate lunch program and a link to the live illinois-home-delivered-meals guide) and senior affordable housing (the City office 311 refers seniors to). Every number and route read on the City's or the State's own page and cited; the printable PDF and its test updated only if the numbers change.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-F404-who-to-call-meals-housing",
+   "evidence": "Frontier F404, 3 Dec 2026: City of Evanston 311 knowledge base, category Health & Human Services (evanstonil.qscend.com/311/knowledgebase/category/411) holds 'Senior Affordable Housing' (updated 3 May 2026) and 'Senior congregate lunch program through a grant administered by AgeOptions'; main's evanston-who-to-call has 0 mentions of meals, lunch or affordable housing.",
+   "expected_tour_acquisition_value": "the page Evanston outreach sends people to answers two more first questions families take to the City, so referrers have more reason to keep and pass it on",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 2,
+   "priority": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the section, sources read the same day, build and all suites pass, verify-live by an independent reader; or dropped if no official page states the route",
+   "score": 3.0,
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-03T18:43Z",
+   "not_before_utc": "2026-12-05T15:00Z",
+   "note": "waits for PR #170 (same page) to merge or close, so the change starts from current main and is not stacked"
   }
  ],
  "completed": [
@@ -14625,9 +14646,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T18:42Z",
+   "utc": "2026-12-03T18:43Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 32,
+   "productive_min": 33,
    "deliverables": [
     "publish_pr:PR #169",
     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
@@ -20566,6 +20587,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T18:43Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f404",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 1,
+     "result": "Read 3 Dec 2026: Evanston 311 knowledge base category Health & Human Services (titles) and article 953 'Senior Affordable Housing' (call script, updated 3 May 2026); search pages 404; main who-to-call has no meals or affordable-housing entry. No listing route (internal script). Act: ACQ-510 adds a meals + senior affor…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T18:41Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f403",
@@ -22191,17 +22223,6 @@
      "candidates": 2,
      "added": 0,
      "result": "3 Dec 2026: read parkinson.org 'Getting outside help' and 'Advanced Parkinson's' care partner pages; support-group listings via search (Foundation Illinois PDFs, Northwestern, Endeavor Glenview). Mechanism: name the trigger (balance of life and physical burden), learn options before they are needed, prepare the caregi…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T08:33Z",
-     "run": "cse_014eaiScmiioyvGKQtcMtwcp",
-     "key": "frontier-f259",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "3 Dec 2026: hhs.gov refused every attempt from this environment (advisory PDF, Surgeon General connection page, HHS press release: HTTP 403 Access Denied; WebFetch 403). Not read, so nothing applied. Watch: reopen in a session that can read hhs.gov or when an official copy on a readable host is found. Note ops/strateg…",
      "verdict": "watch"
     }
    ],
@@ -29961,9 +29982,14 @@
      "evidence": "Search 3 Dec 2026 found a 311 knowledge base article referring seniors seeking affordable housing to the City ombudsman; '311 knowledge base' and 'qscend' appear in no question or note.",
      "output": "A guide line or demand topic with the 311 evidence, a prepared handoff if a route exists, or a drop with the reason.",
      "why": "311 is where Evanston residents ask the City first; its answers show the questions and the routes.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T18:42Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T18:43Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 1,
+     "result": "Read 3 Dec 2026: Evanston 311 knowledge base category Health & Human Services (titles) and article 953 'Senior Affordable Housing' (call script, updated 3 May 2026); search pages 404; main who-to-call has no meals or affordable-housing entry. No listing route (internal script). Act: ACQ-510 adds a meals + senior affordable housing section to who-to-call, waiting to 5 Dec for PR #170. Note ops/strategy/F404-evanston-311.md."
     },
     {
      "id": "F405",
