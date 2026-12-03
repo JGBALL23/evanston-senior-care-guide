@@ -14191,7 +14191,7 @@
    "holder": "cse_014eaiScRfyH4YksxzjLfbN7",
    "utc": "2026-12-03T10:06Z",
    "since_utc": "2026-12-03T09:45Z",
-   "productive_min": 5,
+   "productive_min": 6,
    "deliverables": [
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md"
@@ -19941,6 +19941,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T10:06Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "key": "frontier-f285",
+     "avenue": "frontier",
+     "lane": "conversion",
+     "candidates": 2,
+     "added": 0,
+     "result": "3 Dec 2026: read wellthy.com (home, For Families) and cariloop.com (home, FAQs). Mechanisms: one short first step then a named person; bring the family in (Cariloop 'Care Team'). Ours: who-to-call sheet names the public helpers with hours; reply promise waits on Joseph (L02); sibling share line on 5 guides under the S…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T10:04Z",
      "run": "cse_014eaiScRfyH4YksxzjLfbN7",
      "key": "frontier-f284",
@@ -21567,17 +21578,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Tried 3 Dec 2026: Evanston Public Library's Community Organizations Directory (epl.org/community-organizations-directory/ and its Senior Services category, both www and bare domain, plus the old ?p= links that web results still show): every address answers 404 with the library's new site saying 'The page you requested…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T02:57Z",
-     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
-     "key": "frontier-f145",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: Google Business Profile Help, 'Guidelines for representing your business on Google' (support.google.com/business/answer/3038177): eligibility requires in-person contact, 'a physical location that customers can visit, or travels to customers where they are', contactable 'at the verified location during…",
      "verdict": "drop"
     }
    ],
@@ -27342,9 +27342,14 @@
      "evidence": "Keyword search of planner/frontier 3 Dec 2026: no question names Wellthy, Cariloop or caregiving-benefit platforms; F20/F112 read employers' HR pages, not the services they buy.",
      "output": "One change to a live page as a review PR (next-step wording, not the tour form), or 'not applied' with the reason.",
      "why": "These services exist only to move a stressed adult child to a first step; their mechanism is tested on the same customer.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T10:05Z",
-     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T10:06Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "added": 0,
+     "result": "3 Dec 2026: read wellthy.com (home, For Families) and cariloop.com (home, FAQs). Mechanisms: one short first step then a named person; bring the family in (Cariloop 'Care Team'). Ours: who-to-call sheet names the public helpers with hours; reply promise waits on Joseph (L02); sibling share line on 5 guides under the S13 30-day test, so extending now would spoil it. Drop; reopen at the S13 measurement. Note ops/strategy/F285-caregiving-benefit-platforms.md."
     },
     {
      "id": "F286",
