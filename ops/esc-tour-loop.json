@@ -12724,10 +12724,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-03T06:15Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-448 done, ACQ-449 done, ACQ-447 done, ACQ-450 done, ACQ-453 done, ACQ-454 done, ACQ-458 done, ACQ-417 done (#160), ACQ-452 done; added ACQ-451, 455, 456, 457 (waiting); ACQ-418, ACQ-419 ready for next session",
-  "why": "Worked: monitor, SC5, package #159 cut and recut (+#160 inspection guide, two readers), 52 frontier answers, NSSC and Evanston Latinos list asks; stopped: time; resume: ACQ-418/419 ready"
+  "utc": "2026-12-03T06:45Z",
+  "event": "Make controller: completion of cse_014eaiSen4rNcMdnXbztr96W",
+  "picked": "ACQ-418 done, ACQ-419 done, ACQ-459 done, ACQ-460 done, ACQ-461 done, ACQ-462 done, ACQ-463 done, ACQ-466 done, ACQ-467 done, ACQ-464 waiting (4 Dec slot), ACQ-465 waiting, ACQ-468 waiting",
+  "why": "Worked: PR #161 (who-to-call caregiver, emergency-bill and Premise Alert lines) and #162 (home health agency choice) built, reader-verified after 3 scope fixes, added to package #159; frontier F235-F240 answered, 3 tasks queued for 4 Dec slots"
  },
  "last_verified_action": "ACQ-418 done 2026-12-03T06:37Z: PR #161 (claude/who-to-call-caregiver-help, head 61a2236): live guide evanston-who-to-call gains Help for you, the caregiver (IDoA Caregiver Resource Centers; …",
  "last_stop": {
@@ -13605,26 +13605,100 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSduWK9vACKtGJNxG5o",
-   "utc": "2026-12-03T06:43Z",
-   "since_utc": "2026-12-03T06:16Z",
-   "deliverables": [
-    "verification:ops/reviews/live/evanston-who-to-call.md",
-    "verification:ops/reviews/live/medicare-home-health-care.md",
-    "verification:ops/reviews/live/evanston-who-to-call.md",
-    "verification:ops/reviews/live/medicare-home-health-care.md",
-    "verification:ops/reviews/live/evanston-who-to-call.md",
-    "verification:ops/reviews/live/medicare-home-health-care.md",
-    "pr:162",
-    "verification:ops/reviews/live/evanston-who-to-call.md",
-    "pr:161"
-   ],
-   "productive_min": 11
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSduWK9vACKtGJNxG5o",
+    "start_utc": "2026-12-03T06:16Z",
+    "end_utc": "2026-12-03T06:45Z",
+    "launch": "completion of cse_014eaiSen4rNcMdnXbztr96W",
+    "outcome": "Worked: PR #161 (who-to-call caregiver, emergency-bill and Premise Alert lines) and #162 (home health agency choice) built, reader-verified after 3 scope fixes, added to package #159; frontier F235-F240 answered, 3 tasks queued for 4 Dec slots",
+    "done": 6,
+    "changed": 14,
+    "tasks": "ACQ-418 done, ACQ-419 done, ACQ-459 done, ACQ-460 done, ACQ-461 done, ACQ-462 done, ACQ-463 done, ACQ-466 done, ACQ-467 done, ACQ-464 waiting (4 Dec slot), ACQ-465 waiting, ACQ-468 waiting",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-03T07:57Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 5.9,
+    "budget_used_hours_7d": 17.1,
+    "productive_min": 11,
+    "deliverables": [
+     "verification:ops/reviews/live/evanston-who-to-call.md",
+     "verification:ops/reviews/live/medicare-home-health-care.md",
+     "verification:ops/reviews/live/evanston-who-to-call.md",
+     "verification:ops/reviews/live/medicare-home-health-care.md",
+     "verification:ops/reviews/live/evanston-who-to-call.md",
+     "verification:ops/reviews/live/medicare-home-health-care.md",
+     "pr:162",
+     "verification:ops/reviews/live/evanston-who-to-call.md",
+     "pr:161"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready tasks ACQ-418/419 done with 6 reader rounds; package third cut done (#159 head a7ac545); frontier F235 drop, F236 act, F237 act, F238 act, F239 watch, F240 act (list now empty); plan distribution 0 (19 post texts ready, 6 banked), plan build 0 (every Search Console query maps to a live guide); sweeps asset-gaps (same evidence as build plan), publish-ready (no drafts packet newly qualified; publish cooling to 07:57Z), search-console (no read newer than 2 Dec); fallback search and needs explored 03:02Z with 0 added on the same evidence; live-page slots for 3 Dec used (ACQ-417/418/419)",
+    "resume_when": "2026-12-04T06:00Z live-page slots for ACQ-464, ACQ-465, ACQ-468; earlier: sweep draft-review 07:57Z, demand-questions 08:58Z, or Joseph's merge of #159",
+    "sweep_due_left": [
+     "asset-gaps",
+     "publish-ready",
+     "search-console"
+    ],
+    "sessions_24h": 20,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 6,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 3,
+     "concluded": {
+      "utc": "2026-12-03T06:45Z",
+      "run": "cse_014eaiSduWK9vACKtGJNxG5o",
+      "explorations": 6,
+      "avenue_classes": [
+       "frontier"
+      ],
+      "tasks_added": 3,
+      "skipped": "search and needs avenues were explored at 03:02Z today with 0 added on the same Search Console read and public-question sources, no new evidence since; channels hold 19 ready post texts and 10 email …",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f240",
+      "frontier-f239",
+      "frontier-f238",
+      "frontier-f237",
+      "frontier-f236",
+      "frontier-f235"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "planning: conversion",
+     "sweep angles: asset-gaps, publish-ready, search-console",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSen4rNcMdnXbztr96W",
     "start_utc": "2026-12-03T03:57Z",
@@ -18459,65 +18533,11 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSc5ZjdT36u7JJpZwyx",
-    "start_utc": "2026-11-30T06:42Z",
-    "end_utc": "2026-11-30T06:46Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: form-B Facebook text for 7 Dec Lake Forest (PJ11), home-care-agency referral proposal, elder-law referrer dropped; stopped: no-worthwhile-work; resume: backlog discovery 07:18Z",
-    "done": 2,
-    "changed": 3,
-    "tasks": "PJ11 step (P-LF-1207-B ready); ACQ-311 done (DROP); ACQ-312 done",
-    "next": "no",
-    "wake_minutes": 30,
-    "next_due_utc": "2026-11-30T07:18Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.3,
-    "budget_used_hours_7d": 15.6,
-    "productive_min": 2,
-    "deliverables": [
-     "project:PJ11 investigate",
-     "verdict:research/evanston-referrer-list.md row: The Heartland Law Firm (ElderSmart)",
-     "email_draft:ops/proposals/cornerstone-northbrook-caregiver-check.md"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "TOURS FIRST (1) Facebook: next unprepared calendar slot Mon 7 Dec Lake Forest prepared as PJ11 form B (holiday topic); 2, 3 and 5 Dec already ready; 8 Dec Winnetka is the same network the next day, so left. (2) Referrers: Gmail drafts at 2 for Chicago 30 Nov (em-1130w, em-1130x); care-manager class at 3 proposals without reply; public bodies 11 emails no reply; elder law ElderSmart DROP (publishes its own Medicaid explainers); home care agency Cornerstone Northbrook proposal written. (3) Live pages: Search Console read of 25 Nov already recorded; preadmission, VA caregiver, VA nursing home and does-medicare pages changed in the last 14 days; medicare-home-health-care title already matches i…",
-    "resume_when": "2026-11-30T07:18Z backlog discovery, then 07:28Z sweep live-accuracy; ACQ-238 and ACQ-243 at 15:00Z; a new Make Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 21,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-03T06:15Z",
-   "eligible_now": 8,
+   "written_utc": "2026-12-03T06:45Z",
+   "eligible_now": 5,
    "next_due": [
     {
      "utc": "2026-12-03T07:57Z",
@@ -18642,9 +18662,9 @@
     "plan_cooldown_hours": 12,
     "open_prs": [],
     "owner_open": 2,
-    "cooldown_until_utc": "2026-12-03T06:32Z",
-    "last_planned_utc": "2026-12-02T18:32Z",
-    "last_plan_result": "2 Dec 18:3xZ: no new evidence since the 06:42Z pass: Search Console read still 25 Nov (top queries all Medicare/assisted-living, answered by live does-medicare-pay-for-senior-care; 'home delivered meals program eligibility' 6 imp is frontier F94's); no new demand topic in DEMAND.md; F92 and F93 thi…",
+    "cooldown_until_utc": "2026-12-03T18:44Z",
+    "last_planned_utc": "2026-12-03T06:44Z",
+    "last_plan_result": "3 Dec 2026: Search Console read of 2 Dec (period 2-29 Nov, 40 queries) against 65 slugs on main and 75 on drafts and DEMAND.md: every query with impressions maps to a live guide (Medicare and assisted living -> does-medicare-pay-for-senior-care; VA caregiver -> va-caregiver-support-program; UAI scr…",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count."
    },
    {
@@ -18746,9 +18766,9 @@
     "plan_cooldown_hours": 48,
     "open_prs": [],
     "owner_open": 0,
-    "cooldown_until_utc": "2026-12-03T06:28Z",
-    "last_planned_utc": "2026-12-01T06:28Z",
-    "last_plan_result": "Distribution lane, 1 Dec 2026: read planner lane state, growth.json ready (27 items: post texts ready for every operator slot 2, 3, 4, 5, 6, 7, 8 and 10 Dec, the profile post from 1 Dec, six banked January texts, seven email drafts) and the 30 Nov brief (0 genuine visitors from the 30 Nov Rogers Pa…"
+    "cooldown_until_utc": "2026-12-05T06:44Z",
+    "last_planned_utc": "2026-12-03T06:44Z",
+    "last_plan_result": "3 Dec 2026: growth.json holds 19 post texts ready and 6 banked for the operator (posts are capped by group rules; operator last ran 03:50Z); channel_yield: D1 local posts are the only measured channel (29 facebook visitors in 28 days). A further post text would only queue behind 25 unsent ones; new…"
    },
    {
     "id": "partnerships",
@@ -18931,6 +18951,8 @@
    }
   ],
   "log": [
+   "2026-12-03T06:44Z build +0: 3 Dec 2026: Search Console read of 2 Dec (period 2-29 Nov, 40 queries) against 65 slugs on main and 75 on drafts and DEMAND.md: every query with impressions ma…",
+   "2026-12-03T06:44Z distribution +0: 3 Dec 2026: growth.json holds 19 post texts ready and 6 banked for the operator (posts are capped by group rules; operator last ran 03:50Z); channel_yield: D1 …",
    "2026-12-02T19:57Z publish +0: Read 2 Dec 2026: package #143 and batch #148 merged 09:49Z and live 12:31Z (ops/live.json); no drafts page off main, so no page qualifies for a batch; #151 wai…",
    "2026-12-02T18:32Z build +0: 2 Dec 18:3xZ: no new evidence since the 06:42Z pass: Search Console read still 25 Nov (top queries all Medicare/assisted-living, answered by live does-medicare…",
    "2026-12-02T17:38Z technical +0: Crawled the live site 2 Dec: sitemap 200 with 68 URLs, every page 200, every internal link (15 outside the sitemap) 200; Netlify 404s in the window were scanne…",
@@ -18968,9 +18990,7 @@
    "2026-11-29T06:13Z partnerships +0: 29 Nov 2026: read the opportunity map for referral_partnerships items with an ACT verdict and channel_yield. The only unhandled ACT (R12, Edgewater Village Chi…",
    "2026-11-29T05:26Z search +0: Second look, 29 Nov 2026, same Make Search Console read of 25 Nov, at the pages the first pass left: advance directive guide (26 impressions; 'illinois advance…",
    "2026-11-29T05:19Z search +1: Search lane, 29 Nov 2026: crawl of the 49 live sitemap URLs (all 200, one h1 each, canonicals right, structured data on every guide) and the Make Search Consol…",
-   "2026-11-28T22:20Z publish +0: Second look this session after ACQ-232: every ops/reviews packet whose page is not on main is now in batch #101 (only medicare-guide-model-dementia-care qualif…",
-   "2026-11-28T22:16Z publish +1: Drafts holds one guide whose packet qualifies and that is not on main 86b8b6a or in an open publish pull request: medicare-guide-model-dementia-care (ops/revie…",
-   "2026-11-28T22:16Z technical +0: Crawl of the live site on 28 Nov 2026 after package #91 went live (main 86b8b6a): sitemap.xml 49 URLs, all HTTP 200, and identical to main's _dist sitemap; rob…"
+   "2026-11-28T22:20Z publish +0: Second look this session after ACQ-232: every ops/reviews packet whose page is not on main is now in batch #101 (only medicare-guide-model-dementia-care qualif…"
   ],
   "budget_hours_per_day": 20,
   "budget_hours_per_week": 0,
@@ -20894,13 +20914,15 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after an empty conclusion discovery rests 12 hours, doubling to 96.",
    "last_conclusion": {
-    "utc": "2026-12-03T03:27Z",
-    "run": "cse_014eaiScrsmu6Sz22iQfY26d",
-    "explorations": 0,
-    "avenue_classes": [],
-    "tasks_added": 0,
-    "skipped": "previous session concluded backlog discovery at 03:24Z after 39 explorations across frontier, needs and search; no distinct unexamined avenue with fresh evidence one minute later; the VA rate recheck…",
-    "rest_hours": 12
+    "utc": "2026-12-03T06:45Z",
+    "run": "cse_014eaiSduWK9vACKtGJNxG5o",
+    "explorations": 6,
+    "avenue_classes": [
+     "frontier"
+    ],
+    "tasks_added": 3,
+    "skipped": "search and needs avenues were explored at 03:02Z today with 0 added on the same Search Console read and public-question sources, no new evidence since; channels hold 19 ready post texts and 10 email …",
+    "rest_hours": 0
    }
   },
   "package": {
@@ -27368,5 +27390,5 @@
    ]
   }
  },
- "next_discovery": "Next: frontier question F130 at 04:44Z, scout SC5 at 04:50Z, daily package cut 05:00Z, monitor 05:13Z. Waiting on Joseph: ACQ-396 (may guides cite alz.org Helpline page) and decision A (#151)."
+ "next_discovery": "Next: 4 Dec 06:00Z live-page slots take ACQ-464 (File of L.I.F.E. and Levy balance classes on the falls guide), ACQ-465 (IDPH 2024 assisted living complaint context on the memory care guide) and ACQ-468 (Medicaid renewal passage) in that order; sweeps draft-review 07:57Z and demand-questions 08:58Z; package #159 now holds #155-#158, #160, #161, #162 and waits on Joseph's merge."
 }
