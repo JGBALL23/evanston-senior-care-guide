@@ -559,6 +559,27 @@
    "found_utc": "2026-12-03T05:27Z",
    "not_before_utc": "2026-12-05T06:00Z",
    "note": "3 Dec 2026: held to keep within three live-page improvements per Chicago day (six already due 3-4 Dec)."
+  },
+  {
+   "id": "ACQ-455",
+   "task": "Live-page addition (from F216): in illinois-senior-health-insurance-program (reviewed 29 Oct, outside the 28-day rule), section 'What a SHIP counsellor actually does' or beside the Medigap tool line, add the Illinois Medigap 'Birthday Law' in the state's words: a person 65 to 75 with an existing Medicare supplement policy has a 45-day annual open enrollment period starting on their birthday to buy any Medicare supplement policy from the same company or an affiliate authorized in Illinois with benefits equal to or lesser than the current one, without being denied or priced on health; revised by Public Act 103-0747 from 1 January 2026. Source: Illinois Department on Aging SHIP booklet 'Medicare Choices' (ilaging.illinois.gov, 2026 edition), section 'The IL Medigap Birthday Law'; check 215 ILCS 5/363 on ilga.gov the same day if reachable. Scope: existing Medigap holders only, not Medicare Advantage members. Small review PR against main from claude/<name>, reader-verified.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-f216-il-medigap-birthday-law",
+   "priority": 2,
+   "evidence": "IDoA SHIP 'Medicare Choices' PDF (created 19 Feb 2026), read 3 Dec 2026: 'If an individual is at least 65 years of age, but no more than 75 years of age, and has an existing Medicare supplement policy the individual is entitled to a New Medicare Supplement Annual Open enrollment period ... begins on the individuals birthdate each year and lasts for 45 days ... with the same company/issuer or with any affiliate ... that offers benefits equal to or lesser than those provided by the previous coverage' and 'Public Act 103-0747 revised with new updates starting 1/1/2026.' No live guide mentions it (grep 'birthday', 3 Dec).",
+   "expected_tour_acquisition_value": "a family paying for assisted living can lower a parent's Medigap premium every year without underwriting; a concrete Illinois-only answer the national directories do not give",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "passage added with its source and scope; build and all suites pass; review PR open; reader verification finished",
+   "score": 6.0,
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-03T05:43Z",
+   "not_before_utc": "2026-12-05T06:00Z",
+   "note": "3 Dec 2026: held for a free live-page slot (three a Chicago day; 3-4 Dec already full)."
   }
  ],
  "completed": [
@@ -13255,9 +13276,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSen4rNcMdnXbztr96W",
-   "utc": "2026-12-03T05:42Z",
+   "utc": "2026-12-03T05:43Z",
    "since_utc": "2026-12-03T03:57Z",
-   "productive_min": 54,
+   "productive_min": 55,
    "deliverables": [
     "map_item:S2, R1, SC5",
     "verification:main b7e3a41",
@@ -18809,6 +18830,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T05:43Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "key": "frontier-f216",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "Read 3 Dec 2026: IDoA SHIP 'Medicare Choices' booklet (2026 edition, PDF of 19 Feb 2026), section 'The IL Medigap Birthday Law' (65 to 75 with an existing Medigap policy; 45 days from each birthday; any policy with the same company or an affiliate with equal or lesser benefits; no denial, conditions or pricing on heal…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T05:40Z",
      "run": "cse_014eaiSen4rNcMdnXbztr96W",
      "key": "frontier-f215",
@@ -20435,17 +20467,6 @@
      "added": 0,
      "result": "2 Dec 2026: Northwestern Medicine post-acute preferred provider network article (Nov 2018) read: families are offered the full list of providers and keep the right to choose; no printed sheet or quality data mentioned. Gap: our discharge guides don't prepare families for the list or tell them to check names on Care Co…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-02T06:34Z",
-     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
-     "key": "frontier-f78",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "2 Dec 2026: AG Senior Advocacy page read (fraud helpline, abuse hotlines already on who-to-call, Medicaid fraud reporting); no AG care-contract guidance found by site search; AG contract tips are home-repair specific (scope error to borrow). AG host not allowed. Nothing to apply. Note ops/strategy/F78-attorney-general…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -25032,9 +25053,14 @@
      "evidence": "The Medicare guide quotes federal Medigap rules (trial right); Illinois-specific Medigap rights have not been read in any note.",
      "output": "Note; one sourced addition by review PR (outside the 28-day rule) or 'nothing to apply'.",
      "why": "A parent who changes Medicare coverage around a move can lose Medigap for good; a state right changes that advice.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T05:42Z",
-     "added_by": "cse_014eaiSen4rNcMdnXbztr96W"
+     "added_by": "cse_014eaiSen4rNcMdnXbztr96W",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T05:43Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "added": 1,
+     "result": "Read 3 Dec 2026: IDoA SHIP 'Medicare Choices' booklet (2026 edition, PDF of 19 Feb 2026), section 'The IL Medigap Birthday Law' (65 to 75 with an existing Medigap policy; 45 days from each birthday; any policy with the same company or an affiliate with equal or lesser benefits; no denial, conditions or pricing on health; 'Public Act 103-0747 revised with new updates starting 1/1/2026'); NAIC state chart (search summary) lists Illinois with a 45-day birthday rule for ages 65-75. 215 ILCS 5/363 on ilga.gov did not answer from this session (curl 000, fetch 503). No live guide mentions it. Added …"
     },
     {
      "id": "F217",
