@@ -2,7 +2,7 @@
   "schema": 1,
   "about": "State for Claude's hourly Evanston Senior Care Guide operator. Public: statuses, venue IDs, tags, times and counts only.",
   "updated_utc": "2026-11-18T23:05Z",
-  "last_run_utc": "2026-12-03T19:27Z",
+  "last_run_utc": "2026-12-03T22:23Z",
   "facebook": {
     "access": {
       "value": "yes",
@@ -184,9 +184,11 @@
     {
       "tag": "fb-nsh-1203",
       "venue": "group:311248470375848",
-      "status": "pending admin approval",
+      "status": "live",
       "submitted_utc": "2026-12-03T15:13Z",
-      "template": "B (costs; first line 'North Shore families')"
+      "template": "B (costs; first line 'North Shore families')",
+      "approved_utc": "2026-12-03T22:23Z",
+      "post_id": "1686672792833402"
     }
   ],
   "venues": [
@@ -547,7 +549,6 @@
     ]
   },
   "log": [
-    "2026-11-28T03:34Z late lead scan 11 groups 195 posts 0 leads; sleeping to Sat 15:00Z",
     "2026-11-28T15:07Z Sat morning lead scan 11 groups 389 posts 0 leads; fb-nsh-1126 and fb-evsk-1125 0/0; no org replies; no post (cap to 29 Nov 15:08Z)",
     "2026-11-28T18:06Z Sat light check: no org replies; cloud 28 Nov 0 genuine visitors, 0 tour requests; scan due 19:10Z",
     "2026-11-28T19:14Z Sat afternoon lead scan 11 groups 241 posts 0 leads",
@@ -586,7 +587,8 @@
     "2026-12-03T15:13Z Thu: submitted fb-nsh-1203 (template B costs, North Shore) - pending admin approval; nsh-1126 0/0",
     "2026-12-03T15:18Z Thu morning lead scan 11 groups 264 posts 0 leads; Edgewater review still pending; inbox: 2 auto-replies (out of office) to supervising-session emails, no real org replies",
     "2026-12-03T17:23Z fb-nsh-1203 2h check: still pending admin approval (not declined/removed)",
-    "2026-12-03T19:27Z Thu afternoon lead scan 11 groups 247 posts 0 leads; fb-nsh-1203 still pending"
+    "2026-12-03T19:27Z Thu afternoon lead scan 11 groups 247 posts 0 leads; fb-nsh-1203 still pending",
+    "2026-12-03T22:23Z operator: fb-nsh-1203 approved+live (post 1686672792833402); Joseph notified. Engagement wnk/lkf/evsk-1125/evsk-1202 0/0. Next: evening lead scan + nsh 2h check 23:36Z."
   ],
   "next_actions": [
     "Thu ~17:20Z: fb-nsh-1203 approval check (pending) + push link when live",
