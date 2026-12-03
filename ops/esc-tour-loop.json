@@ -13136,15 +13136,19 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSen4rNcMdnXbztr96W",
-   "utc": "2026-12-03T05:17Z",
+   "utc": "2026-12-03T05:18Z",
    "since_utc": "2026-12-03T03:57Z",
-   "productive_min": 21,
+   "productive_min": 22,
    "deliverables": [
     "map_item:S2, R1, SC5",
     "verification:main b7e3a41",
     "publish_pr:#159",
     "publish_pr:#159"
-   ]
+   ],
+   "current": {
+    "what": "explore:frontier:F181",
+    "since_utc": "2026-12-03T05:18Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
@@ -18688,6 +18692,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-03T05:18Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "key": "frontier-f180",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: Evanston Community Foundation grantees page (evanstonforever.org/grantees) and its '2026 Grant Slates' PDF (community-led grants, total $444,450: youth, early childhood, food access, housing, climate, cultural groups); searched the slate for senior, older, aging, elder, caregiver, dementia, memory, me…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T05:17Z",
      "run": "cse_014eaiSen4rNcMdnXbztr96W",
      "key": "frontier-f179",
@@ -20310,17 +20325,6 @@
      "candidates": 2,
      "added": 0,
      "result": "2 Dec 2026: web search for Evanston care ministries / parish nurse / Stephen Ministry (Episcopal asset map: Stephen Ministry near St. Matthew's; Unitarian Church of Evanston care teams); St. Matthew's home page opened (contact only, no ministry page); UCE care page did not connect (curl) and 404 (web fetch). Ministrie…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-02T05:10Z",
-     "run": "cse_014eaiScFBSNN9PzNQxe9rrt",
-     "key": "frontier-f46",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 2 Dec 2026: Google Search Quality Rater Guidelines (Sept 11, 2025 PDF) sections 2.5.2 (who is responsible / who created the content) and 2.5.3 (about, contact; less needed for sites not handling money). Live check: every guide has a byline naming the author and linking /sourcing/ (method page); home has 'About th…",
      "verdict": "drop"
     }
    ],
@@ -24296,9 +24300,14 @@
      "evidence": "Referrer lists were built from search, townships and libraries; the community foundation's own grantee or partner lists have not been read.",
      "output": "A verdict per new organization (act with a prepared text, watch or drop), at most three new texts.",
      "why": "A foundation's grantees are the established local helpers families are referred to.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T05:17Z",
-     "added_by": "cse_014eaiSen4rNcMdnXbztr96W"
+     "added_by": "cse_014eaiSen4rNcMdnXbztr96W",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T05:18Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "added": 0,
+     "result": "Read 3 Dec 2026: Evanston Community Foundation grantees page (evanstonforever.org/grantees) and its '2026 Grant Slates' PDF (community-led grants, total $444,450: youth, early childhood, food access, housing, climate, cultural groups); searched the slate for senior, older, aging, elder, caregiver, dementia, memory, meals, adult day: no grantee serves older adults or caregivers. The sponsorship list shows only a '2023 Aging Well Conference' (the City's Aging Well series, already map L22a). DROP: the foundation's lists hold no organization near a senior-living decision that our referrer lists l…"
     },
     {
      "id": "F181",
