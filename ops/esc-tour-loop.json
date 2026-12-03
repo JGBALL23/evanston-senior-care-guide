@@ -15040,9 +15040,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSb72GzXhyLeuuoMkKW",
-   "utc": "2026-12-03T20:59Z",
+   "utc": "2026-12-03T21:01Z",
    "since_utc": "2026-12-03T20:56Z",
-   "productive_min": 5
+   "productive_min": 7
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -21086,6 +21086,28 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T21:01Z",
+     "run": "cse_014eaiSb72GzXhyLeuuoMkKW",
+     "key": "frontier-f535",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: search for 2027 senior/health fairs (Evanston, Skokie, Wilmette), event listing for Evanston/Skokie Senior Expo (8 Oct 2026; no terms), RoundTable Aging Well Expo article (429; snippet: $250 vendor table), own notes S05/L22 (2027 Aging Well Expo 7 May, vendor form; L22a already owner). WATCH: no free …",
+     "verdict": "watch"
+    },
+    {
+     "utc": "2026-12-03T21:00Z",
+     "run": "cse_014eaiSb72GzXhyLeuuoMkKW",
+     "key": "frontier-f533",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "Read 3 Dec 2026: 3 searches for Evanston/Skokie medical equipment stores (directory listings only: BBB, MapQuest, NPI), Erie Family Health medical-supply list (2023; suppliers, no route). DROP: no store website, resources page, newsletter or published address; a counter visit is not worth Joseph's minutes; ACQ-464 cov…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T20:59Z",
      "run": "cse_014eaiSb72GzXhyLeuuoMkKW",
      "key": "frontier-f534",
@@ -22709,28 +22731,6 @@
      "added": 0,
      "result": "Read 3 Dec 2026: live first screens (iPhone 13, Playwright) of the top three Search Console pages (Medicare pay, VA caregiver, Benefit Access). All show byline, 'every quotation and figure is checked against its official source', and the sourcing link above the short answer. Only the reviewed date is below the fold, a…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T18:14Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f388",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: PCMA Convene interview with Annie Duke (9 May 2023; kill criteria as 'unlesses' planned in advance); search summaries of her state-and-date rule (newsletter not found, Wharton Global Youth 404); main home tour section (January reminder has a date, no state; L09 holds the checklist if-then line). Watch…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T18:13Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f387",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 1,
-     "result": "Read 3 Dec 2026: Knowledge at Wharton on Berger's Catalyst (resistance, bounded-choice menu, questions); main refuses-to-move guide (calm-conversation line, no concrete choices). Act: ACQ-503 adds a linked menu line (home help, adult day, respite) as a review PR; waits for the 28-day rule until 23 Dec 2026 (page publi…",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -32682,9 +32682,14 @@
      "evidence": "No note or question reads medical equipment stores (grep 'medical supply' and 'medical equipment store' 0, 3 Dec 2026). Buying the first walker or grab bar comes at the same trigger moments the guide serves (falls, discharge); the live guide medicare-durable-medical-equipment-coverage covers the payment side only.",
      "output": "The note in ops/strategy/; a prepared handoff in ops/proposals/ for one store with a published route, or 'nothing to apply' with why.",
      "why": "Reach is the bottleneck (S11): places families stand at the moment of need. LEARN.md step 5: six questions open.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T20:55Z",
-     "added_by": "cse_014eaiSbp7ok2f66vpxhXNvZ"
+     "added_by": "cse_014eaiSbp7ok2f66vpxhXNvZ",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T21:00Z",
+     "run": "cse_014eaiSb72GzXhyLeuuoMkKW",
+     "added": 0,
+     "result": "Read 3 Dec 2026: 3 searches for Evanston/Skokie medical equipment stores (directory listings only: BBB, MapQuest, NPI), Erie Family Health medical-supply list (2023; suppliers, no route). DROP: no store website, resources page, newsletter or published address; a counter visit is not worth Joseph's minutes; ACQ-464 covers free equipment on the falls guide. Note ops/strategy/F533-medical-equipment-stores.md."
     },
     {
      "id": "F534",
@@ -32711,9 +32716,14 @@
      "evidence": "No note or question reads health or senior fairs as a route (grep 'health fair' 0; 'senior fair' 1 unrelated, 3 Dec 2026). F55 read legislators' senior pages and F51 community calendars, but not fair exhibitor terms.",
      "output": "The note in ops/strategy/; one ONLY YOU line (if it needs Joseph in person or money) or a prepared handoff, or 'nothing to apply' with why.",
      "why": "Reach is the bottleneck (S11): a resource bag reaches older adults and families who never search. LEARN.md step 5: six questions open.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T20:55Z",
-     "added_by": "cse_014eaiSbp7ok2f66vpxhXNvZ"
+     "added_by": "cse_014eaiSbp7ok2f66vpxhXNvZ",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T21:01Z",
+     "run": "cse_014eaiSb72GzXhyLeuuoMkKW",
+     "added": 0,
+     "result": "Read 3 Dec 2026: search for 2027 senior/health fairs (Evanston, Skokie, Wilmette), event listing for Evanston/Skokie Senior Expo (8 Oct 2026; no terms), RoundTable Aging Well Expo article (429; snippet: $250 vendor table), own notes S05/L22 (2027 Aging Well Expo 7 May, vendor form; L22a already owner). WATCH: no free bag-insert or unstaffed option found; a table needs money and presence; reopens when 2027 vendor terms appear (by March 2027). Note ops/strategy/F535-senior-fairs-2027.md."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
