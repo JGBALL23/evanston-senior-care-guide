@@ -1171,21 +1171,6 @@
    "not_before": "28 days after the guide went live (3 Dec 2026)",
    "score": 8.0,
    "found_utc": "2026-12-03T20:52Z"
-  },
-  {
-   "id": "ACQ-531",
-   "task": "Verify the corrections to parent-with-dementia-wandering-missing-illinois",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:parent-with-dementia-wandering-missing-illinois:ec697ff",
-   "priority": 1,
-   "evidence": "correction commit ec697ff on claude/guide-dementia-wandering-illinois (PR #171)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-03T21:20Z"
   }
  ],
  "completed": [
@@ -14214,6 +14199,28 @@
    },
    "done_utc": "2026-12-03T21:20Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-531",
+   "task": "Verify the corrections to parent-with-dementia-wandering-missing-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:parent-with-dementia-wandering-missing-illinois:ec697ff",
+   "priority": 1,
+   "evidence": "correction commit ec697ff on claude/guide-dementia-wandering-illinois (PR #171)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-03T21:20Z",
+   "result": "Independent reader agent (fresh context) checked commit ec697ff on claude/guide-dementia-wandering-illinois: all six changed sentences hold against their sources (answer box, health-information scope, GUIDE eligibility, nursing-home case, reassessment/follow-up, NamUs 18+); quotecheck 10/10 FOUND, 7 cited pages read; links resolve on main. Counts: Quotations checked: 10. Claims scope-checked: 7. Scope defects: 0. Corrections required: 0. Corrections verified. PR #171 is ready for the next package.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ec697ff"
+   },
+   "done_utc": "2026-12-03T21:22Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -14224,7 +14231,7 @@
   "picked": "none (no ready tasks)",
   "why": "Worked: 6 frontier questions answered from their own sources (F532 act: Senior Connections handoff em-1209s prepared; F527, F533 drop; F531, F534, F535 watch); stopped: time; resume: next session continues study questions"
  },
- "last_verified_action": "ACQ-530 done 2026-12-03T21:20Z: Applied all 3 required corrections and recommended additions A-C from the review packet in one commit ec697ff on claude/guide-dementia-wandering-illinois (PR #…",
+ "last_verified_action": "ACQ-531 done 2026-12-03T21:22Z: Independent reader agent (fresh context) checked commit ec697ff on claude/guide-dementia-wandering-illinois: all six changed sentences hold against their sourc…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -15133,18 +15140,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfEfm9MzbAfED8dBmW",
-   "utc": "2026-12-03T21:20Z",
+   "utc": "2026-12-03T21:22Z",
    "since_utc": "2026-12-03T21:03Z",
-   "productive_min": 10,
+   "productive_min": 13,
    "deliverables": [
     "guide:PR #171",
     "review_packet:ops/reviews/parent-with-dementia-wandering-missing-illinois.md",
-    "correction:ec697ff"
-   ],
-   "current": {
-    "what": "ACQ-531",
-    "since_utc": "2026-12-03T21:20Z"
-   }
+    "correction:ec697ff",
+    "verification:ec697ff"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
