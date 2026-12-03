@@ -424,6 +424,9 @@ SRC = {
              'https://www.medicare.gov/health-drug-plans/health-plans/your-coverage-options/other-medicare-health-plans/PACE'),
     "mhha": ('Medicare.gov — Home health services',
              'https://www.medicare.gov/coverage/home-health-services'),
+    # Medicare home health guide, addition of 2026-12-03 (ESCG worker, ACQ-419).
+    "mhh_booklet": ('Medicare — Medicare & Home Health Care (CMS Product No. 10969, July 2025)',
+                    'https://www.medicare.gov/publications/10969-medicare-and-home-health-care.pdf'),
     "extra_help": ('Medicare.gov — Costs for prescription drug coverage (Extra Help)',
                    'https://www.medicare.gov/basics/costs/help/drug-costs'),
     "msp_extra_help_link": ('Medicare.gov — Medicare Savings Programs',
@@ -4492,7 +4495,7 @@ GUIDES = [
                "&ldquo;homebound&rdquo; &mdash; not on whether your parent is safe "
                "to leave alone, which is usually the real question a family is "
                "asking."),
-        "reviewed": "2026-12-01",
+        "reviewed": "2026-12-03",
         "listed": "2026-11-17",
         "title": "Does Medicare Pay for a Home Health Aide or Nurse at Home?",
         "h1": "Does Medicare pay for a home health aide or nurse at home?",
@@ -4511,7 +4514,8 @@ GUIDES = [
                    "bathing, feeding or help walking is covered only alongside that "
                    "skilled care &mdash; Medicare does not pay for an aide, or for "
                    "ongoing personal care, by itself."),
-        "sources": srcs("mhha", "mcosts", "medicare_fast_appeals", "medicare_appeals_original"),
+        "sources": srcs("mhha", "mcosts", "medicare_fast_appeals", "medicare_appeals_original",
+                        "mhh_booklet"),
         "body": [
             ("What the home health benefit actually covers", [
                 "<p>Medicare.gov describes home health as a defined set of services "
@@ -4549,6 +4553,31 @@ GUIDES = [
                 "<li><strong>A doctor&rsquo;s order</strong>, carried out by a "
                 "Medicare-certified home health agency</li></ul>",
                 "<p>Occupational therapy has its own rule worth knowing: a doctor or health care provider must first order it along with nursing care, physical therapy or speech-language pathology, and after that, Medicare.gov says, &ldquo;you can keep getting occupational therapy on its own.&rdquo;</p>",
+            ]),
+            ("Choosing the agency", [
+                "<p>The agency is partly your parent&rsquo;s choice. Medicare&rsquo;s "
+                "booklet <em>Medicare &amp; Home Health Care</em> says that if your "
+                "doctor or allowed provider decides you need home health care, "
+                "&ldquo;you may choose an agency from the participating "
+                "Medicare-certified home health agencies that serve your "
+                "area.&rdquo; It adds: &ldquo;You have a say in which agency you "
+                "use, and your doctor (or allowed provider), hospital discharge "
+                "planner, or other referring agency should honor your "
+                "choice.&rdquo; The booklet also says the choices may be limited "
+                "by which agencies are available or by insurance coverage.</p>",
+                "<p>The booklet describes Original Medicare. If your parent has a "
+                "Medicare Advantage Plan or other Medicare health plan, it says the "
+                "plan may require home health services from agencies it contracts "
+                "with, and to call the plan for more information.</p>",
+                "<p>The same booklet has a <strong>home health agency "
+                "checklist</strong> to use when considering an agency. Its "
+                "questions include whether the agency is Medicare-certified, "
+                "whether it is Medicaid-certified (if your parent has both "
+                "Medicare and Medicaid), whether it offers the specific services "
+                "your parent needs, whether staff are available at night and on "
+                "weekends for emergencies, and whether the agency has explained "
+                "what Medicare will cover and what your parent must pay. The "
+                "booklet is linked in the sources below.</p>",
             ]),
             ("What it has never covered, however much the need", [
                 "<p>Medicare.gov lists this explicitly as not covered by the home "
