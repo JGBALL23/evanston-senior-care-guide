@@ -7584,7 +7584,8 @@ GUIDES = [
         "slug": "illinois-memory-care-assisted-living",
         "bridge": ("Knowing what Illinois requires of a memory care setting is a "
                    "different question from knowing whether your parent needs one yet."),
-        "reviewed": "2026-11-26",
+        "reviewed": "2026-12-03",
+        "listed": "2026-11-26",
         "title": "Memory Care in Illinois Assisted Living: What the State Requires",
         "h1": "What does Illinois require of memory care in an assisted living community?",
         "desc": ("Who licenses memory care in Illinois assisted living, the dementia "
@@ -7699,8 +7700,10 @@ GUIDES = [
                 "<p>Choosing memory care is easier with people who have been "
                 "through it. The City of Evanston&rsquo;s Dementia Friendly Evanston "
                 "Resources page lists a weekly virtual memory caf&eacute; on Thursday "
-                "afternoons, a monthly in-person memory caf&eacute; at the Robert Crown "
-                "Community Center, adult day programmes, and caregiver and family "
+                "afternoons that needs no registration, a monthly in-person memory "
+                "caf&eacute; on the third Saturday at the Robert Crown Community "
+                "Center (register by calling 847-448-8630), adult day programmes, "
+                "and caregiver and family "
                 "support groups, which it says are held virtually for now. If you "
                 "need a break while you look, "
                 '<a href="/guides/evanston-respite-care/">respite care in Evanston</a> '
