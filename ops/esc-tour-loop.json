@@ -968,9 +968,11 @@
    "executor": "worker (research and preparation only)",
    "done_when": "the bullet is in the block with both links opened the same day and the date and F434 noted; nothing else changed",
    "score": 4.0,
-   "status": "ready",
+   "status": "waiting_on_data",
    "priority": 2,
-   "found_utc": "2026-12-03T19:21Z"
+   "found_utc": "2026-12-03T19:21Z",
+   "not_before_utc": "2026-12-04T15:00Z",
+   "note": "not before 4 Dec (same block changed today)"
   },
   {
    "id": "ACQ-515",
@@ -987,9 +989,11 @@
    "executor": "worker (research and preparation only)",
    "done_when": "a review PR changes only the progress arithmetic and label in app.js, with before-numbers for started vs result shown recorded in the PR, build and all suites pass; or closed if the home-page rules hold it past 31 Jan 2027",
    "score": 4.0,
-   "status": "ready",
+   "status": "waiting_on_data",
    "priority": 2,
-   "found_utc": "2026-12-03T19:24Z"
+   "found_utc": "2026-12-03T19:24Z",
+   "not_before_utc": "2026-12-10T15:00Z",
+   "note": "Assessment (app.js) change = conversion step: held until PJ05 shows 30 genuine visitors at the assessment step; any change to the assessment is named under Look at these before merging."
   },
   {
    "id": "ACQ-516",
@@ -1049,25 +1053,6 @@
    "found_utc": "2026-12-03T19:37Z"
   },
   {
-   "id": "ACQ-519",
-   "task": "Live-page improvement (review PR against main, in the same PR series as ACQ-510/511/516 on evanston-who-to-call or the next PR on that page, never stacked; check the 28-day rule for the element first): add one plain link to the existing printable right after the Short answer box, e.g. 'Print these numbers on one page (PDF)', pointing to /downloads/evanston-who-to-call.pdf, keeping the existing link at the bottom. No other change; measure printable opens by ref tag before and after.",
-   "workstream": "distribution",
-   "lane": "distribution",
-   "source": "plan",
-   "key": "frontier-F466-who-to-call-print-link-top",
-   "evidence": "Frontier F466, 3 Dec 2026: ODPHP 'Health Literacy Online' (3rd ed.), section 4.7 'Make it easy to share and print' (odphp.health.gov, curl): 'Many web users with limited literacy skills prefer to print pages ... They may also want to share health information with family members or friends who don't have access to a computer'; 'For pages meant to be printed ... prompt users with a print button. Make the print button or icon clearly visible on each page.' Live evanston-who-to-call on iPhone 13 (Playwright, ref=walk-1203f): the only print/PDF link, 'Print these numbers on one page', sits at 8,434 px of an 11,439 px page, about 13 screens down; body text 16-18 px (meets section 5.3). Every ready outreach email asks organizations to print or pass on this sheet.",
-   "expected_tour_acquisition_value": "more families and referrers find and print the one-page sheet the outreach offers; printed copies travel to siblings and front desks",
-   "impact": 2,
-   "confidence": 2,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "the review PR adds the link after the Short answer with build and suites passing, and the before-number of printable opens is recorded in the PR",
-   "score": 4.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-03T19:52Z"
-  },
-  {
    "id": "ACQ-520",
    "task": "Live-page improvement (review PR against main, under the live-page limits; first check that legalaidchicago.org passes the guide's allowed-host rule, otherwise drop): on illinois-advance-directive-power-of-attorney, in the passage on free legal help, add one sourced sentence naming the provider for Evanston: Legal Aid Chicago gives free civil legal help to residents of Chicago and suburban Cook County with limited income, with higher income limits for seniors; its listed areas include powers of attorney for financial and property matters and financial exploitation of older adults; apply online through Illinois Legal Aid Online or call 312-341-1070 (it does not take requests by email). Read its 'How We Help' and 'Am I Eligible' pages the same day and cite them; say only what they say.",
    "workstream": "search",
@@ -1120,9 +1105,11 @@
    "executor": "worker (research and preparation only)",
    "done_when": "a review PR makes Back step through the assessment with answers kept, tested on a phone viewport, build and suites pass, before-numbers of started vs result shown recorded",
    "score": 3.0,
-   "status": "ready",
+   "status": "waiting_on_data",
    "priority": 2,
-   "found_utc": "2026-12-03T19:58Z"
+   "found_utc": "2026-12-03T19:58Z",
+   "not_before_utc": "2026-12-10T15:00Z",
+   "note": "Assessment (app.js) change = conversion step: held until PJ05 shows 30 genuine visitors at the assessment step; any change to the assessment is named under Look at these before merging."
   },
   {
    "id": "ACQ-523",
@@ -13974,6 +13961,31 @@
    "lesson": "Main's check-guides caps meta descriptions at 160 characters and drafts' copy does not; check desc length before porting.",
    "done_utc": "2026-12-03T18:41Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-519",
+   "task": "Live-page improvement (review PR against main, in the same PR series as ACQ-510/511/516 on evanston-who-to-call or the next PR on that page, never stacked; check the 28-day rule for the element first): add one plain link to the existing printable right after the Short answer box, e.g. 'Print these numbers on one page (PDF)', pointing to /downloads/evanston-who-to-call.pdf, keeping the existing link at the bottom. No other change; measure printable opens by ref tag before and after.",
+   "workstream": "distribution",
+   "lane": "distribution",
+   "source": "plan",
+   "key": "frontier-F466-who-to-call-print-link-top",
+   "evidence": "Frontier F466, 3 Dec 2026: ODPHP 'Health Literacy Online' (3rd ed.), section 4.7 'Make it easy to share and print' (odphp.health.gov, curl): 'Many web users with limited literacy skills prefer to print pages ... They may also want to share health information with family members or friends who don't have access to a computer'; 'For pages meant to be printed ... prompt users with a print button. Make the print button or icon clearly visible on each page.' Live evanston-who-to-call on iPhone 13 (Playwright, ref=walk-1203f): the only print/PDF link, 'Print these numbers on one page', sits at 8,434 px of an 11,439 px page, about 13 screens down; body text 16-18 px (meets section 5.3). Every ready outreach email asks organizations to print or pass on this sheet.",
+   "expected_tour_acquisition_value": "more families and referrers find and print the one-page sheet the outreach offers; printed copies travel to siblings and front desks",
+   "impact": 2,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "the review PR adds the link after the Short answer with build and suites passing, and the before-number of printable opens is recorded in the PR",
+   "score": 4.0,
+   "status": "dropped",
+   "priority": 2,
+   "found_utc": "2026-12-03T19:52Z",
+   "result": "Dropped as duplicate: PR #170 (ACQ-507, this session) already links the printable from the who-to-call short answer.",
+   "deliverable": {
+    "type": "none",
+    "ref": "PR #170"
+   },
+   "done_utc": "2026-12-03T20:12Z"
   }
  ],
  "blocked": [],
@@ -13984,7 +13996,7 @@
   "picked": "ACQ-502 added (waiting_on_data to 4 Dec 06:00Z); ACQ-501 untouched (4 Dec 06:00Z)",
   "why": "Worked: 31 study blocks (8 act); site absent from Bing/DuckDuckGo found (S10); ACQ-502 queued; stopped: time; resume: next session on F386-F391"
  },
- "last_verified_action": "ACQ-509 done 2026-12-03T18:41Z: Batch #169 now holds 2 guides (title and body rewritten): selling-parents-house-illinois-medicaid ported from drafts 0da4815 as commit 1345526, page text uncha…",
+ "last_verified_action": "ACQ-519 dropped 2026-12-03T20:12Z: Dropped as duplicate: PR #170 (ACQ-507, this session) already links the printable from the who-to-call short answer.",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -14902,7 +14914,8 @@
     "pr:PR #170",
     "correction:drafts 0da4815",
     "verification:ops/reviews/selling-parents-house-illinois-medicaid.md",
-    "publish_pr:PR #169"
+    "publish_pr:PR #169",
+    "none:PR #170"
    ]
   },
   "monitor": {
