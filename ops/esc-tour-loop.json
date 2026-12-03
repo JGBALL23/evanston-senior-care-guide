@@ -14394,7 +14394,7 @@
    "holder": "cse_014eaiScRfyH4YksxzjLfbN7",
    "utc": "2026-12-03T10:41Z",
    "since_utc": "2026-12-03T09:45Z",
-   "productive_min": 52,
+   "productive_min": 53,
    "deliverables": [
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md"
@@ -20144,6 +20144,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T10:42Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "key": "frontier-f331",
+     "avenue": "frontier",
+     "lane": "search",
+     "candidates": 0,
+     "added": 0,
+     "result": "3 Dec 2026: the independent living guide already covers HACC's Evanston senior building (62+, very low income, 30% of income, 2021 online-only waitlist opening, 'no available units' read 29 Nov, waitlist alerts); F153/F182/F220 covered the rest. Clean. Note ops/strategy/F331-senior-housing-waitlists.md.",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T10:41Z",
      "run": "cse_014eaiScRfyH4YksxzjLfbN7",
      "key": "frontier-f330",
@@ -21772,17 +21783,6 @@
      "added": 0,
      "result": "3 Dec 2026: mindhaven.org and www.mindhaven.org do not answer from this session (curl connection failure); a search finds no Mindhaven site, only Endeavor's page ('Mindhaven is expected to open in Evanston in late 2027'), a builder's project page naming it Mindhaven's first facility, and Endeavor Foundation news of a …",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T05:25Z",
-     "run": "cse_014eaiSen4rNcMdnXbztr96W",
-     "key": "frontier-f190",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "3 Dec 2026: searched Evanston Public Library's site and catalog pages for caregiving or aging-parent reading lists, research guides or LibGuides: none found (search results were other libraries' lists: NYPL, Seattle, Wake County). EPL's memory-care page (epl.org/memory-care) answers 404 today; an EPL caregiving self-c…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -28328,9 +28328,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'senior housing waitlist' appears in no question; the independent living guide says what the lists leave out.",
      "output": "A sourced addition from an allowed host as a review PR task, or 'nothing to apply'.",
      "why": "For a parent who cannot afford assisted living, an affordable apartment is the realistic next home, and lists are long.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T10:40Z",
-     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T10:42Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "added": 0,
+     "result": "3 Dec 2026: the independent living guide already covers HACC's Evanston senior building (62+, very low income, 30% of income, 2021 online-only waitlist opening, 'no available units' read 29 Nov, waitlist alerts); F153/F182/F220 covered the rest. Clean. Note ops/strategy/F331-senior-housing-waitlists.md."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
