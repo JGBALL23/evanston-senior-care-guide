@@ -12821,6 +12821,18 @@ def bridge_block(g):
 ANSWER_NEXT = {
     "does-medicare-pay-for-senior-care": "g-medicare",
     "noticed-changes-in-parent-holiday-visit": "g-holiday",
+    # 3 Dec 2026 (ESCG worker ACQ-445, ops/research/path-to-tour-2026-12-03.md
+    # on ops/operator-state): the same line on the other guides with the most
+    # Search Console impressions (Make read of 2 Dec) and the cost guide. A
+    # phone walk found no next step in their first two screens; the tour link
+    # sat 5 or more screens down, and the VA guide had none outside the menu.
+    "assisted-living-cost-illinois": "g-cost",
+    "va-caregiver-support-program": "g-va",
+    "illinois-benefit-access-program": "g-bap",
+    "illinois-nursing-home-preadmission-screening": "g-pas",
+    "illinois-medicaid-estate-recovery": "g-estate",
+    "medicare-home-health-care": "g-homehealth",
+    "illinois-advance-directive-power-of-attorney": "g-poa",
 }
 # The five guides with the most arrivals (Search Console pages of the
 # 25 Nov 2026 read; the holiday guide is where two Facebook posts land).
