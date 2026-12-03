@@ -28615,6 +28615,78 @@
      "run": "cse_014eaiSegzmGNKNarroVthLb",
      "added": 0,
      "result": "3 Dec 2026, Gmail read only: 5 outreach sends of 15:03-15:05Z inspected in full (sender identity, text, 7 tagged links, disclosure). Clean: own identity, plain tagged links, 7/7 load the page promised, claims (HFS Jan 2027 retroactive change, who-to-call offices and PDF, 755 ILCS/IDPH on POA pages, home health aide) on the live pages. Logged in inspect-log. Next: each new send the same day."
+    },
+    {
+     "id": "F344",
+     "priority": 1,
+     "lever": "local directory: nursing homes first",
+     "question": "Every licensed nursing home in Evanston and the next towns from CMS Care Compare (Medicare's official data): build the neutral local directory page starting with nursing homes, since the IDPH assisted living lookup is unreadable from the worker (ACQ-444). Alphabetical, CMS star ratings shown only with CMS's own caution text, latest inspection link, no ranking or recommendation, Westminster Place listed like every other with the disclosure.",
+     "evidence": "ACQ-444 blocked on the IDPH lookup; Care Compare data is public; local searches 'nursing home evanston' rank us at 30-50 (Make SC read 2 Dec).",
+     "output": "A verified drafts page and a pull request, plus the data file it is built from.",
+     "why": "Local decision-stage searches are where tours come from.",
+     "status": "open",
+     "added_utc": "2026-12-03T16:40Z",
+     "added_by": "supervisor"
+    },
+    {
+     "id": "F345",
+     "priority": 1,
+     "lever": "hospital discharge planners",
+     "question": "How do families leaving Evanston Hospital (Endeavor Health) and Ascension Saint Francis in Evanston get pointed to senior living, and which published department route (case management, social work, patient and family services) accepts a resource for families? Find the published general addresses and write one short email text each (the supervising session sends 5 a day from Gmail's own window).",
+     "evidence": "2 Dec owner: work went only to senior centers; discharge planners meet families the week a move is decided. ACQ-443 found 22 referrers but no hospital route yet.",
+     "output": "ops/proposals files with the published route and text, added to growth.json ready.",
+     "why": "The highest-intent referral moment there is.",
+     "status": "open",
+     "added_utc": "2026-12-03T16:40Z",
+     "added_by": "supervisor"
+    },
+    {
+     "id": "F346",
+     "priority": 1,
+     "lever": "congregations with senior ministries",
+     "question": "Which Evanston congregations publish a senior adult, caring or visitation ministry with a general address? Find at least eight (all faiths), note what each ministry does, and write one short email text each offering the who-to-call sheet and the tour checklist.",
+     "evidence": "ACQ-443 found one congregation (Evanston Church of God); trust in a town of 13,600 seniors is local and faith communities are a main source of advice.",
+     "output": "Proposals in ops/proposals and growth.json ready items.",
+     "why": "Warm, trusted channels reach adult children before they search.",
+     "status": "open",
+     "added_utc": "2026-12-03T16:40Z",
+     "added_by": "supervisor"
+    },
+    {
+     "id": "F347",
+     "priority": 1,
+     "lever": "page one for 'assisted living evanston'",
+     "question": "Search Google for the ten local searches a family near Evanston makes the week it chooses (assisted living, memory care, nursing home, senior living, independent living + Evanston, Skokie, Wilmette, near me). Record who holds page one and what each result shows that our pages do not. Then change the title, first screen and internal links of /assisted-living-evanston/ and the two closest guides toward those searches.",
+     "evidence": "Search Console 2 Dec: local queries at positions 51-74; national Medicare queries take most impressions.",
+     "output": "A gap list per search and a verified pull request with the changes, each tied to a named search.",
+     "why": "Page one on local searches is the most direct free source of tour requests.",
+     "status": "open",
+     "added_utc": "2026-12-03T16:40Z",
+     "added_by": "supervisor"
+    },
+    {
+     "id": "F348",
+     "priority": 1,
+     "lever": "72-hour discharge checklist",
+     "question": "A family told on Tuesday that a parent cannot go home from rehab on Friday needs one page: what to ask the hospital and rehab social worker, what Medicare pays after a hospital stay, the questions for a same-week tour, and the public offices to call. Build it as a printable on the site (sourced to Medicare and IDPH, no new data collected), linked from the who-to-call and home health guides.",
+     "evidence": "Hormozi: a lead magnet solves one narrow, urgent problem completely; discharge week is when families decide fastest and our guides have no page for it.",
+     "output": "A verified drafts page and printable, plus a pull request.",
+     "why": "Turns the most urgent visitors into users of the tour path.",
+     "status": "open",
+     "added_utc": "2026-12-03T16:40Z",
+     "added_by": "supervisor"
+    },
+    {
+     "id": "F349",
+     "priority": 1,
+     "lever": "does the tour form work on a phone",
+     "question": "Walk the tour request path on a phone-sized viewport on the live site after #155: every button from the seven guides' next-step line to the form; check the form loads and validates without submitting; check the plan-visit function answers its health check if one exists. Record taps, load time and any break.",
+     "evidence": "Tour form views were 0 in 7 days; the path was 5.5-26 screens down until #155; the form's last proven submission is 5 Nov.",
+     "output": "ops/research/tour-path-check-2026-12-03.md with the result; a fix pull request if anything breaks.",
+     "why": "A broken or hidden form costs every tour the other work earns.",
+     "status": "open",
+     "added_utc": "2026-12-03T16:40Z",
+     "added_by": "supervisor"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",

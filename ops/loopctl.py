@@ -1772,6 +1772,21 @@ def main():
                  "reason": "growth projects have a due next step (%s): work it (THE PROJECTS rule in controller/addenda), record it with "
                            "project-step, then close; or close with --stop-reason time when out of time." % ", ".join(str(x["id"]) for x in st["projects"]["due"]),
                  "projects": st["projects"]}, 6)
+        # SIX OPEN (supervising session, 3 Dec 2026, on Joseph's standing yes of 2 Dec): sessions kept closing with
+        # no-worthwhile-work and no open frontier question, so Make backed off for up to 4.4 hours while the usage
+        # reserve had room (rolling 24 h 8.6 of 20 h on 3 Dec). ADD7 and LEARN.md ask for six open questions before
+        # such a close; this makes it mechanical. Only while the reserve has room; --fallback-skipped still works.
+        if (a.stop_reason in NO_WORK_REASONS and st["frontier"].get("enabled") and not st["budget"].get("over")
+                and int(st["frontier"].get("open") or 0) < 6 and not a.fallback_skipped.strip()):
+            out({"refused": True, "wrote": "nothing",
+                 "reason": "fewer than six frontier questions are open (%s) while the usage reserve has room: before "
+                           "closing with %s, open new questions with frontier-add until six are open (ops/strategy/LEARN.md "
+                           "and INSPECT.md say where they come from: the three projects of 2 Dec (high-intent referrers, "
+                           "local search, path to the tour), teachers and companies, inspections due), then answer the "
+                           "first one in this session. If time, a usage limit, a store error or a refused permission "
+                           "prevents it, repeat close with --fallback-skipped \"<the reason>\"; if the session is out of "
+                           "time, close with --stop-reason time." % (st["frontier"].get("open"), a.stop_reason),
+                 "frontier": {k: st["frontier"].get(k) for k in ("open", "last_24h", "per_day")}}, 6)
         if a.stop_reason in NO_WORK_REASONS and st["frontier"]["due"] and not a.fallback_skipped.strip():
             out({"refused": True, "wrote": "nothing",
                  "reason": "open frontier questions wait (planner/frontier): an empty queue, a cooldown or a pending "
