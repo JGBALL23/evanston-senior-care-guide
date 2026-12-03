@@ -644,22 +644,22 @@
    "note": "3 Dec 09:50Z: all 11 contained PRs (#155-#158, #160-#166) show merged on GitHub, nothing left to supersede; lanes' open_prs cleared (publish, search, technical, conversion, build); package line removed from owner_review_needed; merged_utc corrected to 09:46Z from the GitHub API. Remaining: live check. The new page /guides/how-long-to-move-into-assisted-living-illinois/ answers 404 at 09:50Z, as expected before the publish task's first run of the day (06:27 Chicago = 12:27Z). At 12:45Z: curl that page and compare with main's _dist; check ops/live.json main = 8bf3790 or held."
   },
   {
-   "id": "ACQ-490",
-   "task": "Verify the headings commit e0d28eb on branch claude/medicare-headings-20261203 changed in the live guide does-medicare-pay-for-senior-care (PR #167)",
+   "id": "ACQ-491",
+   "task": "Verify every sentence changed on does-medicare-pay-for-senior-care in PR #167 (commits e0d28eb and 65c2913 on claude/medicare-headings-20261203) after the reader reopening",
    "workstream": "search",
    "lane": "search",
    "source": "followup",
-   "key": "verify-live:does-medicare-pay-for-senior-care:e0d28eb",
+   "key": "verify-live:does-medicare-pay-for-senior-care:65c2913",
    "priority": 1,
-   "evidence": "PR #167, commit e0d28eb",
+   "evidence": "PR #167; reader check 2026-12-03 reopened the SNF condition count",
    "expected_tour_acquisition_value": "quality gate before publication",
    "impact": 2,
    "confidence": 5,
    "effort": 1,
    "executor": "worker (research and preparation only)",
-   "done_when": "each changed heading re-read against its section and sources; 'Corrections verified' or 'Reopened' line in ops/reviews/live/does-medicare-pay-for-senior-care.md",
+   "done_when": "'Corrections verified' or 'Reopened' line under a new reader check in ops/reviews/live/does-medicare-pay-for-senior-care.md",
    "status": "ready",
-   "found_utc": "2026-12-03T09:54Z"
+   "found_utc": "2026-12-03T09:58Z"
   }
  ],
  "completed": [
@@ -13257,6 +13257,38 @@
    "lesson": "ilga.gov is readable from the worker environment with ops/certs; tasks blocked only on ilga.gov can be reopened.",
    "done_utc": "2026-12-03T09:41Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-490",
+   "task": "Verify the headings commit e0d28eb on branch claude/medicare-headings-20261203 changed in the live guide does-medicare-pay-for-senior-care (PR #167)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:does-medicare-pay-for-senior-care:e0d28eb",
+   "priority": 1,
+   "evidence": "PR #167, commit e0d28eb",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 2,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed heading re-read against its section and sources; 'Corrections verified' or 'Reopened' line in ops/reviews/live/does-medicare-pay-for-senior-care.md",
+   "status": "done",
+   "found_utc": "2026-12-03T09:54Z",
+   "result": "Independent reader (agent in this session) checked the three headings commit e0d28eb changed on does-medicare-pay-for-senior-care (PR #167): two hold with the same scope as Medicare.gov's long-term care and SNF pages; one reopened: 'Five conditions' states a count the source does not support (Medicare.gov SNF 'Who's eligible' lists six, first 'You have Part A and have days left in your benefit period to use'). Confirmed by curl the same day and corrected in 65c2913 (heading 'Six conditions', the Part A item added, 'six conditions below', 'hospital-stay condition'); all suites pass; one further reader check queued.",
+   "verdicts": [
+    "reopened: five vs six SNF conditions"
+   ],
+   "sources": [
+    "https://www.medicare.gov/coverage/skilled-nursing-facility-care",
+    "https://www.medicare.gov/coverage/long-term-care"
+   ],
+   "lesson": "A heading that states a count makes a pre-existing gap in the list under it a visible error; check the list against the source before numbering it.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/does-medicare-pay-for-senior-care.md"
+   },
+   "done_utc": "2026-12-03T09:58Z"
   }
  ],
  "blocked": [],
@@ -13267,7 +13299,7 @@
   "picked": "ACQ-483 done, ACQ-484 waiting_on_owner, ACQ-485 done, ACQ-393 done, ACQ-486 done, ACQ-487 done, ACQ-488 done",
   "why": "Worked: PR #165 Medicare guide local link, PR #166 move-in steps guide (reader-verified), live audit holds, package #159 recut twice"
  },
- "last_verified_action": "ACQ-393 done 2026-12-03T09:41Z: New guide how-long-to-move-into-assisted-living-illinois as review PR #166 against main (head 801d1b4): the steps Illinois sets before a move into licensed ass…",
+ "last_verified_action": "ACQ-490 done 2026-12-03T09:58Z: Independent reader (agent in this session) checked the three headings commit e0d28eb changed on does-medicare-pay-for-senior-care (PR #167): two hold with the …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -14143,9 +14175,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScRfyH4YksxzjLfbN7",
-   "utc": "2026-12-03T09:56Z",
+   "utc": "2026-12-03T09:58Z",
    "since_utc": "2026-12-03T09:45Z",
-   "productive_min": 2
+   "productive_min": 2,
+   "deliverables": [
+    "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md"
+   ],
+   "current": {
+    "what": "ACQ-491",
+    "since_utc": "2026-12-03T09:58Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
