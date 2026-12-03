@@ -971,6 +971,25 @@
    "status": "ready",
    "priority": 2,
    "found_utc": "2026-12-03T19:21Z"
+  },
+  {
+   "id": "ACQ-515",
+   "task": "Assessment progress cue (review PR against main, app.js only, under the home page's 28-day and 30-visitor rules; record the before-numbers first): today, after the visitor answers 'Who are we thinking about?', question one shows 'Question 1 of 6' and '0% complete' with an empty bar. Make the bar count that answered step honestly, e.g. the bar and percentage over 7 steps with 1 done ('Question 1 of 6' text unchanged, '14% complete'), so the visitor sees the assessment as begun, not as not-yet-started. No change to the questions, the result, the tour form, its consent or privacy text, or what is measured. Metric: the existing funnel beacons (assessment started vs result shown) for 28 days before vs 28 days after.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "plan",
+   "key": "frontier-F435-assessment-endowed-progress",
+   "evidence": "Frontier F435, 3 Dec 2026: Nunes and Drèze, 'The Endowed Progress Effect' (Journal of Consumer Research 32(4), 2006), abstract read on ideas.repec.org: people given advancement toward a goal 'exhibit greater persistence'; reframing a task as 'undertaken and incomplete rather than not yet begun ... increases the likelihood of task completion'; moderators include 'the reason, if any, offered for the endowment' (here the progress is real: an answered step). Full paper not read (USC copy: proxy tunnel closed twice; core.ac.uk 403). Live assessment (Playwright, iPhone 13, ref=walk-1203f) and live app.js renderQuestion(): 'Question ${step + 1} of ${QUESTIONS.length}', '${Math.round((step / QUESTIONS.length) * 100)}% complete', so question one shows 0% after the audience step was answered.",
+   "expected_tour_acquisition_value": "more families finish the six questions and reach the result, where the only tour form sits; the assessment is the last step before a tour request",
+   "impact": 2,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "a review PR changes only the progress arithmetic and label in app.js, with before-numbers for started vs result shown recorded in the PR, build and all suites pass; or closed if the home-page rules hold it past 31 Jan 2027",
+   "score": 4.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-03T19:24Z"
   }
  ],
  "completed": [
@@ -14722,9 +14741,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T19:22Z",
+   "utc": "2026-12-03T19:24Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 73,
+   "productive_min": 75,
    "deliverables": [
     "publish_pr:PR #169",
     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
@@ -20663,6 +20682,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T19:24Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f435",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "3 Dec 2026: read the abstract of Nunes and Dreze, 'The Endowed Progress Effect' (JCR 2006) on ideas.repec.org; full paper not read (USC copy: proxy tunnel closed twice; core.ac.uk 403). Live assessment (Playwright iPhone 13, ref=walk-1203f, nothing clicked) and app.js: question one shows '0% complete' right after the …",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T19:21Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f434",
@@ -22295,17 +22325,6 @@
      "added": 0,
      "result": "3 Dec 2026: read wnur.org and wnurnews.org (student station; no aging coverage), The 602's Buzzsprout page and feed (Evanston parents' podcast, 18 episodes, local guests, nothing on aging parents), RoundTable's Evanston Rules (history). Act: guest pitch for Joseph prepared for the operator (ops/proposals/the-602-guest…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T10:00Z",
-     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
-     "key": "frontier-f283",
-     "avenue": "frontier",
-     "lane": "search",
-     "candidates": 0,
-     "added": 0,
-     "result": "3 Dec 2026: Google Trends data endpoint answered 429 to a script; a browser read was refused by this session's permissions (not retried). Nothing read. Watch: reopens when Search Console reads cover 12 months or the supervising session/operator can read Trends in a browser for 'assisted living', 'memory care', 'nursin…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -30591,9 +30610,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'endowed progress', 'goal gradient', 'nunes' and 'zeigarnik' appear in no question and no note in ops/strategy (contents checked).",
      "output": "A task for one honest progress cue on the assessment (live-page limits apply), or 'not applied' with the reason.",
      "why": "The assessment is the last step a family takes before the tour form; a family that finishes it sees the next step.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T19:16Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T19:24Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 1,
+     "result": "3 Dec 2026: read the abstract of Nunes and Dreze, 'The Endowed Progress Effect' (JCR 2006) on ideas.repec.org; full paper not read (USC copy: proxy tunnel closed twice; core.ac.uk 403). Live assessment (Playwright iPhone 13, ref=walk-1203f, nothing clicked) and app.js: question one shows '0% complete' right after the visitor answered 'Who are we thinking about?'. Added ACQ-515: count that answered step in the progress bar (7 steps, 1 done), app.js only, under the home page rules, measured by existing started vs result beacons. Note ops/strategy/F435-endowed-progress.md."
     },
     {
      "id": "F436",
@@ -30653,6 +30677,18 @@
      "why": "REACH: retiree associations reach older Evanston residents and their spouses through newsletters they read, at the age when the move-or-stay question starts.",
      "status": "open",
      "added_utc": "2026-12-03T19:22Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F441",
+     "priority": 3,
+     "lever": "teacher: David Maister, the trust equat…",
+     "question": "LEARN. TEACHER (David Maister, 'The Trusted Advisor' with Green and Galford, from Maister's own free articles at davidmaister.com, or Charles Green's own pages on the trust equation at trustedadvisor.com). The trust equation divides credibility, reliability and intimacy by self-orientation. Every post and email we send carries a disclosure that the author works at a senior living community and that the guide includes an optional tour request there. In their own words, what lowers perceived self-orientation without hiding a conflict, and which one ready, unsent post or email text could honestly show lower self-orientation (for example by what it gives first or how it ends), with the disclosu…",
+     "evidence": "Keyword search 3 Dec 2026: 'maister', 'trusted advisor' and 'trust equation' appear in no question and no note in ops/strategy (contents checked); F420 (Brené Brown on trust) was blocked by a 403.",
+     "output": "One ready post or email text edited (disclosure unchanged, old text kept), or 'not applied' with the reason.",
+     "why": "REACH: a stranger passes on a link only from a source that seems to be on their side; our disclosure is honest, and the rest of the text must not read as a pitch.",
+     "status": "open",
+     "added_utc": "2026-12-03T19:24Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
     }
    ],
