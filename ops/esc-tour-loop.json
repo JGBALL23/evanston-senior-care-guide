@@ -642,24 +642,6 @@
    "found_utc": "2026-12-03T09:48Z",
    "not_before_utc": "2026-12-03T12:45Z",
    "note": "3 Dec 09:50Z: all 11 contained PRs (#155-#158, #160-#166) show merged on GitHub, nothing left to supersede; lanes' open_prs cleared (publish, search, technical, conversion, build); package line removed from owner_review_needed; merged_utc corrected to 09:46Z from the GitHub API. Remaining: live check. The new page /guides/how-long-to-move-into-assisted-living-illinois/ answers 404 at 09:50Z, as expected before the publish task's first run of the day (06:27 Chicago = 12:27Z). At 12:45Z: curl that page and compare with main's _dist; check ops/live.json main = 8bf3790 or held."
-  },
-  {
-   "id": "ACQ-491",
-   "task": "Verify every sentence changed on does-medicare-pay-for-senior-care in PR #167 (commits e0d28eb and 65c2913 on claude/medicare-headings-20261203) after the reader reopening",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "verify-live:does-medicare-pay-for-senior-care:65c2913",
-   "priority": 1,
-   "evidence": "PR #167; reader check 2026-12-03 reopened the SNF condition count",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "impact": 2,
-   "confidence": 5,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "'Corrections verified' or 'Reopened' line under a new reader check in ops/reviews/live/does-medicare-pay-for-senior-care.md",
-   "status": "ready",
-   "found_utc": "2026-12-03T09:58Z"
   }
  ],
  "completed": [
@@ -13289,6 +13271,37 @@
     "ref": "ops/reviews/live/does-medicare-pay-for-senior-care.md"
    },
    "done_utc": "2026-12-03T09:58Z"
+  },
+  {
+   "id": "ACQ-491",
+   "task": "Verify every sentence changed on does-medicare-pay-for-senior-care in PR #167 (commits e0d28eb and 65c2913 on claude/medicare-headings-20261203) after the reader reopening",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:does-medicare-pay-for-senior-care:65c2913",
+   "priority": 1,
+   "evidence": "PR #167; reader check 2026-12-03 reopened the SNF condition count",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 2,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "'Corrections verified' or 'Reopened' line under a new reader check in ops/reviews/live/does-medicare-pay-for-senior-care.md",
+   "status": "done",
+   "found_utc": "2026-12-03T09:58Z",
+   "result": "Second independent reader (agent in this session) checked every line commits e0d28eb and 65c2913 changed on does-medicare-pay-for-senior-care (PR #167): six changed lines, each matching Medicare.gov's SNF and long-term care pages in wording and scope; SNF page re-fetched today lists exactly six conditions; quotecheck 22/22; no link or anchor affected; no 'five conditions' left. Corrections verified.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "sources": [
+    "https://www.medicare.gov/coverage/skilled-nursing-facility-care",
+    "https://www.medicare.gov/coverage/long-term-care"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/does-medicare-pay-for-senior-care.md"
+   },
+   "done_utc": "2026-12-03T10:00Z"
   }
  ],
  "blocked": [],
@@ -13299,7 +13312,7 @@
   "picked": "ACQ-483 done, ACQ-484 waiting_on_owner, ACQ-485 done, ACQ-393 done, ACQ-486 done, ACQ-487 done, ACQ-488 done",
   "why": "Worked: PR #165 Medicare guide local link, PR #166 move-in steps guide (reader-verified), live audit holds, package #159 recut twice"
  },
- "last_verified_action": "ACQ-490 done 2026-12-03T09:58Z: Independent reader (agent in this session) checked the three headings commit e0d28eb changed on does-medicare-pay-for-senior-care (PR #167): two hold with the …",
+ "last_verified_action": "ACQ-491 done 2026-12-03T10:00Z: Second independent reader (agent in this session) checked every line commits e0d28eb and 65c2913 changed on does-medicare-pay-for-senior-care (PR #167): six ch…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -14175,10 +14188,11 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScRfyH4YksxzjLfbN7",
-   "utc": "2026-12-03T09:59Z",
+   "utc": "2026-12-03T10:00Z",
    "since_utc": "2026-12-03T09:45Z",
    "productive_min": 3,
    "deliverables": [
+    "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md"
    ]
   },
@@ -19935,6 +19949,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T10:00Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "key": "frontier-f283",
+     "avenue": "frontier",
+     "lane": "search",
+     "candidates": 0,
+     "added": 0,
+     "result": "3 Dec 2026: Google Trends data endpoint answered 429 to a script; a browser read was refused by this session's permissions (not retried). Nothing read. Watch: reopens when Search Console reads cover 12 months or the supervising session/operator can read Trends in a browser for 'assisted living', 'memory care', 'nursin…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-03T09:59Z",
      "run": "cse_014eaiScRfyH4YksxzjLfbN7",
      "key": "frontier-f282",
@@ -21561,17 +21586,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 3 Dec 2026: 211metrochicago.org home page, For Service Providers page and its Resource Listing Application ('Database Inclusion Request Form'). The database is for service providers ('agencies wanting to be listed'); the form requires an agency site address and hours of operation, a program description with 'elig…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T02:56Z",
-     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
-     "key": "frontier-f143",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: Inform USA Standards for Professional Information and Referral, Version 10.0 (July 2024), Standard 7 'Inclusion Criteria' (each I&R service publishes its own criteria for 'government, nonprofit, and relevant for-profit organizations'; no fee for inclusion; a minimum time providing services before incl…",
      "verdict": "drop"
     }
    ],
@@ -27302,9 +27316,14 @@
      "evidence": "Keyword search 3 Dec 2026: no question names Google Trends or seasonality data; strategy/calendar is built from dated program events, not from search demand.",
      "output": "One dated change to strategy/calendar (set) with the evidence, or 'watch' naming what blocks reading Trends from here.",
      "why": "Prepared ten days before demand peaks, a page and a post meet families when most of them are looking.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T09:47Z",
-     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T10:00Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "added": 0,
+     "result": "3 Dec 2026: Google Trends data endpoint answered 429 to a script; a browser read was refused by this session's permissions (not retried). Nothing read. Watch: reopens when Search Console reads cover 12 months or the supervising session/operator can read Trends in a browser for 'assisted living', 'memory care', 'nursing home' (Illinois, 5 years). Note ops/strategy/F283-search-seasonality.md."
     },
     {
      "id": "F284",

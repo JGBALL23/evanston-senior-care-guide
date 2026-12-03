@@ -427,3 +427,23 @@ Reader: agent in cse_014eaiScZMLLVQZNL95EFCjS
 Reopened: heading "Five conditions for Medicare to cover a skilled nursing stay" states a count the source does not support; Medicare.gov's SNF page ("Who's eligible") lists six conditions, including "You have Part A and have days left in your benefit period to use"; change the heading to "Six conditions for Medicare to cover a skilled nursing stay" and add that condition as the first list item
 
 Corrections applied: claude/medicare-headings-20261203 65c2913, 2026-12-03, cse_014eaiScRfyH4YksxzjLfbN7 (heading "Six conditions for Medicare to cover a skilled nursing stay"; list item "Part A, with days left in the benefit period to use" added first; "the six conditions below" in the Part A line; "The trap inside the hospital-stay condition"). Reader of the check above: agent in cse_014eaiScRfyH4YksxzjLfbN7 (its "Reader:" line repeats an earlier run id).
+
+## Reader check 2026-12-03 (2)
+
+Independent reader, branch claude/medicare-headings-20261203 at 65c2913 (on top of e0d28eb), read in /tmp/reader2-does-medicare-pay-for-senior-care. quotecheck: 22/22 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 20 cited pages, 0 unreadable (short term "$0 coinsurance" in an unchanged sentence, carried). No quotation sits in a changed line. build-guides.py and _dist agree; diff against main is these two commits only (2 files). No link changed; no page on main anchors to this page's headings; no "five conditions" left anywhere in build-guides.py or _dist; the tour checklist still renders after "Who pays for assisted living instead of Medicare?". Source re-read today (3 Dec 2026, HTTP 200): Medicare.gov Skilled nursing facility care (https://www.medicare.gov/coverage/skilled-nursing-facility-snf-care); its "Who's eligible" list has exactly six top-level items.
+
+- "Skilled care or custodial care: the line that decides whether Medicare pays" (e0d28eb heading) — Long-term care, "Coverage details": "Since most long-term care is non-medical, Medicare and most health insurance ... don't pay for long-term care services"; SNF page, "Description": "Skilled care is nursing and therapy care that can only be safely and effectively performed by, or under the supervision of, professionals or technical personnel." Same scope.
+- "Who pays for assisted living instead of Medicare?" (e0d28eb heading) — Long-term care, "Who's eligible": "Although you're not eligible for long-term care under Medicare, you may be eligible for it through Medicaid (if you meet eligibility requirements in your state), or you can choose to buy private long-term care insurance." Same scope (the section names Illinois for Medicaid).
+- "Six conditions for Medicare to cover a skilled nursing stay" (65c2913 heading, replacing the reopened "Five conditions ...") — SNF page, "Who's eligible": "You must meet all of these conditions : You have Part A ... You have a qualifying inpatient hospital stay. You enter the SNF within a short time (generally 30 days) ... Your doctor or other health care provider has decided that you need daily skilled care ... You get these skilled services in a Medicare-certified SNF. You need skilled services for one of these: ..." Six items; same scope (Medicare Part A; the section gives the ACO and Medicare Advantage 3-day waivers as the source does under "Coverage details").
+- "Part A, with days left in the benefit period to use" (new first list item) — SNF page, "Who's eligible": "You have Part A and have days left in your benefit period to use." Same scope; the lead-in "Medicare requires every one of these" now holds, and the costs section below already gives "Part A limits SNF coverage to 100 days in each benefit period" for the parent who has used them.
+- "Whether a nursing stay after the hospital is covered depends on the six conditions below." (Part A line under "What Medicare still pays for if your parent lives in assisted living") — same SNF "Who's eligible" list; count now matches. Same scope.
+- "The trap inside the hospital-stay condition." (label, formerly "first condition", now the second item) — SNF page, "Coverage details": "Time you spend at the hospital under observation or in the emergency room before you're admitted doesn't count toward the 3-day qualifying inpatient hospital stay, even if you're there overnight." Same scope; the relabel keeps it pointing at the right condition.
+
+Quotations checked: 0. Claims scope-checked: 6. Scope defects: 0. Corrections required: 0.
+
+Reader: agent in cse_014eaiScRfyH4YksxzjLfbN7 (independent reader 2)
+
+Corrections verified
+
+Reader: agent in cse_014eaiScRfyH4YksxzjLfbN7
+Corrections verified: 2026-12-03, agent in cse_014eaiScRfyH4YksxzjLfbN7 (PR #167 e0d28eb + 65c2913)
