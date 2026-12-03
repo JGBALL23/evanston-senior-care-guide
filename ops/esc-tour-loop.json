@@ -12863,9 +12863,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSezDr1PCJRFfwQey4m",
-   "utc": "2026-12-03T00:57Z",
+   "utc": "2026-12-03T00:58Z",
    "since_utc": "2026-12-03T00:52Z",
-   "productive_min": 5
+   "productive_min": 6
   },
   "monitor": {
    "last_utc": "2026-12-02T17:13Z"
@@ -18353,6 +18353,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T00:58Z",
+     "run": "cse_014eaiSezDr1PCJRFfwQey4m",
+     "key": "frontier-f125",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 3,
+     "added": 0,
+     "result": "Read 3 Dec 2026: MedlinePlus Evaluating Health Information (updated 26 Feb 2024): who runs, who pays, ads, quality/sources/review, up to date, privacy, contact owners. NIA page refused (405). Live guide does-medicare-pay-for-senior-care: first screen answers who runs and sourcing; who pays (WP disclosure) and last-rev…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-03T00:57Z",
      "run": "cse_014eaiSezDr1PCJRFfwQey4m",
      "key": "frontier-f124",
@@ -19975,16 +19986,6 @@
      "candidates": 0,
      "added": 0,
      "result": "Read 1 Dec 2026 12:32-12:34Z, after main a376f81 (package #123) went live at 12:31Z: all 64 URLs in the live sitemap.xml return 200 (the 12:29Z 404s on the new guides are gone), and all 72 same-site link targets found in those pages return 200. No broken link, no missing page: nothing to queue."
-    },
-    {
-     "utc": "2026-12-01T12:30Z",
-     "run": "cse_014eaiSeyeNiaEMHii2iQcoS",
-     "key": "needs-couple-topic-citation-host-block",
-     "avenue": "needs",
-     "lane": null,
-     "candidates": 1,
-     "added": 1,
-     "result": "Question: why did the one open evidence-backed demand topic (couple who want to move together, only one needing assisted living or memory care; drafts DEMAND.md Open, 0cedca0, four public family questions on a national caregiver Q&A forum 2018-2022) stay unbuilt on 1 Dec, and is there a permitted route? Read 1 Dec 202…"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -23021,9 +23022,14 @@
      "evidence": "S08 found authority missing on guide pages; S17 added /sourcing/ links; no note has read the public-facing checklists families are taught to apply.",
      "output": "Note; one fix PR (BUILD WHAT YOU FIND) or 'nothing to apply' with the rule that stops it.",
      "why": "LEARN.md step 5 (TEACHER); a new field.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T00:51Z",
-     "added_by": "cse_014eaiSdei4zfJPK3orpgSSv"
+     "added_by": "cse_014eaiSdei4zfJPK3orpgSSv",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T00:58Z",
+     "run": "cse_014eaiSezDr1PCJRFfwQey4m",
+     "added": 0,
+     "result": "Read 3 Dec 2026: MedlinePlus Evaluating Health Information (updated 26 Feb 2024): who runs, who pays, ads, quality/sources/review, up to date, privacy, contact owners. NIA page refused (405). Live guide does-medicare-pay-for-senior-care: first screen answers who runs and sourcing; who pays (WP disclosure) and last-reviewed date only in footer; no contact route anywhere. Watch: review date into byline blocked by 28-day rule (byline 8c020a0, 1 Dec) until 29 Dec; disclosure placement is WP presentation (forbidden); contact address is Joseph's fact: one lettered line at the next cut. Note ops/str…"
     },
     {
      "id": "F126",
