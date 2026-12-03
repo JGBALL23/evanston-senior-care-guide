@@ -7,6 +7,7 @@ Prepared by the ESCG worker, 3 Dec 2026 (cse_014eaiSeJSwXRgMLkr5ne7Xc, frontier 
 - Duplicate check 3 Dec 2026: Gmail in:sent to ucevanston.org and uucevanston.org: none; state.json domain hashes: none; growth.json: none.
 - Class: congregations. Third and last proposal of this class before a reply (St. Philip Lutheran, Evanston Church of God, this one).
 - Tag: em-1205c. Links checked 200 on 3 Dec.
+- Keyed test (F390, Schein's Humble Inquiry, 3 Dec 2026): the only ready email that ends with a genuine question to the recipient. Metric: a reply within 14 days of its send, compared with the 11 sent before it (0 replies) and the other ready texts (no question). Kill: no reply from this and the next two texts that carry a question.
 
 Subject: A free one-page "who to call" sheet for your Pastoral Care Team and caregivers group
 
@@ -18,7 +19,7 @@ https://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=em-1205c
 
 The printable version is linked on that page, and a printable checklist for visiting a senior living community is here: https://evanstonseniorcareguide.com/downloads/senior-living-tour-checklist.pdf
 
-You are welcome to print either or pass them on; nothing is asked in return.
+You are welcome to print either or pass them on. If you have a moment, one question: when families come to your team about an aging parent, what do they ask about most? Answers like yours help me decide which page to write next.
 
 Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
 
