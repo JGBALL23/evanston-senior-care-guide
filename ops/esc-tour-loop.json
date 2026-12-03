@@ -14189,7 +14189,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScRfyH4YksxzjLfbN7",
-   "utc": "2026-12-03T10:04Z",
+   "utc": "2026-12-03T10:06Z",
    "since_utc": "2026-12-03T09:45Z",
    "productive_min": 5,
    "deliverables": [
@@ -19256,7 +19256,7 @@
    "pr": 168,
    "branch": "claude/package-20261203-3",
    "head": "ef20fc3",
-   "cut_utc": "2026-12-03T10:05Z",
+   "cut_utc": "2026-12-03T10:02Z",
    "contains": [
     167
    ],
@@ -27333,6 +27333,78 @@
      "run": "cse_014eaiScRfyH4YksxzjLfbN7",
      "added": 0,
      "result": "3 Dec 2026: read wnur.org and wnurnews.org (student station; no aging coverage), The 602's Buzzsprout page and feed (Evanston parents' podcast, 18 episodes, local guests, nothing on aging parents), RoundTable's Evanston Rules (history). Act: guest pitch for Joseph prepared for the operator (ops/proposals/the-602-guest-pitch.md, em-1203p, growth.json ready), needs his one yes to appear (ONLY YOU). WNUR and Evanston Rules dropped (no fit). Note ops/strategy/F284-local-audio.md."
+    },
+    {
+     "id": "F285",
+     "priority": 2,
+     "lever": "company: employer caregiving-benefit pl…",
+     "question": "LEARN. COMPANY (field not yet read: employer caregiving-benefit services such as Wellthy and Cariloop). Walk their public pages as an adult child whose parent just fell: what do they show first, what is the very first step they ask for, and what do they say happens next and how fast? Which one honest mechanism could make our own next step (the who-to-call sheet or the assessment, never the tour form's fields) clearer?",
+     "evidence": "Keyword search of planner/frontier 3 Dec 2026: no question names Wellthy, Cariloop or caregiving-benefit platforms; F20/F112 read employers' HR pages, not the services they buy.",
+     "output": "One change to a live page as a review PR (next-step wording, not the tour form), or 'not applied' with the reason.",
+     "why": "These services exist only to move a stressed adult child to a first step; their mechanism is tested on the same customer.",
+     "status": "open",
+     "added_utc": "2026-12-03T10:05Z",
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+    },
+    {
+     "id": "F286",
+     "priority": 2,
+     "lever": "teacher: GOV.UK content design",
+     "question": "LEARN. TEACHER (field not yet read: GOV.UK content design). Read GOV.UK's 'Content design: planning, writing and managing content' guidance on titles, summaries and writing for how people search (its own pages). What does it say a page title and summary must do, and does the title or meta description of va-caregiver-support-program (290 impressions, 0 clicks, position 51 in the 2 Dec read) or illinois-advance-directive-power-of-attorney (94 impressions, position 46.5) break one of its rules?",
+     "evidence": "Keyword search 3 Dec 2026: no question names GOV.UK or content design; F168/F187 read meta descriptions under Google's rules only.",
+     "output": "One title or description change as a review PR (none on an element changed in the last 28 days), or 'not applied' with the reason.",
+     "why": "A government service writes for people in a hurry who arrive from search, as ours do.",
+     "status": "open",
+     "added_utc": "2026-12-03T10:05Z",
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+    },
+    {
+     "id": "F287",
+     "priority": 2,
+     "lever": "company: financial planners near Evanst…",
+     "question": "LEARN. COMPANY (field not yet read: fee-only financial planners and advisers in Evanston and the North Shore). Read their public resource and blog pages: do they write about paying for a parent's care, and do any keep a list of outside resources for clients' aging parents? Which of them could honestly hand a family our cost or Medicaid pages?",
+     "evidence": "Keyword search 3 Dec 2026: no question names financial planners or advisers; S06 (Dream 100) names referrers in general. Paying for care is the question behind most of our search impressions (Medicare page, 2 Dec read).",
+     "output": "Targets with a verdict each (ACT with one prepared email text for the operator, WATCH, DROP), or a drop.",
+     "why": "An adviser meets the family exactly when they ask how to pay for a move.",
+     "status": "open",
+     "added_utc": "2026-12-03T10:05Z",
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+    },
+    {
+     "id": "F288",
+     "priority": 2,
+     "lever": "teacher: geriatric emergency departments",
+     "question": "LEARN. TEACHER (field not yet read: geriatric emergency care). Read the American College of Emergency Physicians' public pages on Geriatric Emergency Department Accreditation and its list of accredited departments: which emergency departments near Evanston are accredited, and what do accredited departments offer a family (a social worker, a care-transition step) that our hospital-discharge or falls guide should tell them to ask for?",
+     "evidence": "Keyword search 3 Dec 2026: no question names emergency departments, ACEP or geriatric EDs; the falls and hospital-discharge guides start after admission.",
+     "output": "One sourced line on a live guide as a review PR (only from an allowed citation host), or 'not applied' with the host or scope reason.",
+     "why": "The ER after a fall is where many families first face the question of more care.",
+     "status": "open",
+     "added_utc": "2026-12-03T10:05Z",
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+    },
+    {
+     "id": "F289",
+     "priority": 2,
+     "lever": "company: outpatient physical therapy cl…",
+     "question": "LEARN. COMPANY (field partly read: F159 touched therapy). Walk the public pages of outpatient physical and occupational therapy clinics in Evanston and Skokie that treat older adults after falls or hospital stays: do they publish patient resources or community links, and is there one that could honestly hand our falls or home-or-assisted-living guide to a family?",
+     "evidence": "Keyword search 3 Dec 2026: 'physical therap' appears only in F159; no question has walked therapy clinics as referrers.",
+     "output": "Targets with verdicts (ACT with one prepared handoff, WATCH, DROP), or a drop.",
+     "why": "Therapists see, week after week, which patients cannot safely go home alone.",
+     "status": "open",
+     "added_utc": "2026-12-03T10:05Z",
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+    },
+    {
+     "id": "F290",
+     "priority": 2,
+     "lever": "teacher: anticipated regret in care dec…",
+     "question": "LEARN. TEACHER (field not yet read: regret and decision research). Read a primary source on anticipated regret in decisions (for example Zeelenberg and Pieters, 'A Theory of Regret Regulation 1.0', Journal of Consumer Psychology 2007, its abstract and the authors' summary) and the NIA's own page on choosing long-term care or moving a parent. What do they say helps people act without being stuck by fear of regret, and is there one honest change (never guilt or pressure) to a live guide's decision section?",
+     "evidence": "Keyword search 3 Dec 2026: 'regret' appears in no question; guilt only in S10 and F176.",
+     "output": "One change in a live guide as a review PR, or 'not applied' with the reason.",
+     "why": "Fear of choosing wrong keeps families from the first visit; honest help with that fear is not pressure.",
+     "status": "open",
+     "added_utc": "2026-12-03T10:05Z",
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
