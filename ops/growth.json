@@ -171,6 +171,7 @@
   ]
  },
  "log": [
+  "2026-12-03T00:38Z worker F117: P-JAN-S09-L1 (falls guide) released to an event trigger (NWS winter advisory for Cook/Lake or an Evanston snow emergency), text_event added; caps unchanged.",
   "2026-12-03T00:36Z worker F115: P-HP-1204 reworded to lead with the monthly figure ($6,219, private one-bedroom; survey basis); same facts and link; compare with fb-nsh-1210 (yearly framing).",
   "2026-11-20T12:10Z tour engine: no org replies; P-1120-01 waits for E1 +48h verdict (17:44Z); referral drafts held (operator reply review pending, operator idle since 19 Nov 16:22Z); brief set; no action",
   "2026-11-20T18:15Z tour engine: no org replies (inbox: auto-reply and digests only); E1 +48h: template A (tour checklist) beat template B (0 genuine); P-1120-01 Winnetka post text ready for the operator",
@@ -520,9 +521,9 @@
   {
    "type": "post_text",
    "for": "operator",
-   "status": "banked",
+   "status": "ready",
    "venue": "unassigned: a January slot in an Evanston or North Shore group the operator picks (read the group's rules again; one post per group within its limits)",
-   "not_before_utc": "2027-01-02T15:00Z",
+   "not_before_utc": "2026-12-03T15:00Z",
    "not_after_utc": "2027-01-31T23:00Z",
    "tag_rule": "replace <group> with the group's short code and <MMDD> with the posting date; lowercase letters, digits and hyphens only, at most 24 characters",
    "form": "A: text with the link last",
@@ -535,7 +536,11 @@
    "tag": "fb-<group>-<MMDD>-fall",
    "landing": "/guides/parent-keeps-falling-at-home-illinois/",
    "claims_checked": "live page headings: 'Right after a fall: the ambulance and the hospital', 'Rehab after a serious fall', 'Back at home: therapy, home health and equipment', 'Ask for a falls review at the yearly Wellness visit', 'Help in Illinois when falls keep happening'",
-   "text": "If a parent has had a fall this winter, a free guide for Illinois families covers what Medicare pays for after a fall (the ambulance, rehab, therapy and equipment at home), the falls review you can ask for at the yearly Wellness visit, and where to get help in Illinois when falls keep happening.\n\nDisclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.\n\nhttps://evanstonseniorcareguide.com/guides/parent-keeps-falling-at-home-illinois/?ref=fb-<group>-<MMDD>-fall"
+   "text": "If a parent has had a fall this winter, a free guide for Illinois families covers what Medicare pays for after a fall (the ambulance, rehab, therapy and equipment at home), the falls review you can ask for at the yearly Wellness visit, and where to get help in Illinois when falls keep happening.\n\nDisclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.\n\nhttps://evanstonseniorcareguide.com/guides/parent-keeps-falling-at-home-illinois/?ref=fb-<group>-<MMDD>-fall",
+   "go_condition": "Post on the event, not on a date (F115/F117, newsjacking: be there within hours when the news is already on a family's mind, and only with a legitimate tie). Event: the National Weather Service Chicago office (weather.gov/lot) issues a Winter Weather Advisory, Ice Storm Warning or Winter Storm Warning that covers Cook or Lake County, Illinois, or the City of Evanston declares a snow emergency. Within 24 hours of it, use the next slot of a group whose 7-day gap and rules allow a post that day, replacing that slot's topic (posts per day and per 7 days unchanged; the replaced text keeps its own later window). Once only. Never mention an injury, a death or a named person from the news; the tie is the weather, not anyone's misfortune. If no such event by 2 Jan 2027, the January slot use described in venue applies.",
+   "text_event": "<Town> families: with ice and snow on the way, a word for anyone whose parent lives alone. If a parent does fall this winter, a free guide for Illinois families covers what Medicare pays for afterwards (the ambulance, rehab, therapy and equipment at home), the falls review you can ask for at the yearly Wellness visit, and where to get help in Illinois when falls keep happening.\n\nDisclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.\n\nhttps://evanstonseniorcareguide.com/guides/parent-keeps-falling-at-home-illinois/?ref=fb-<group>-<MMDD>-ice",
+   "tag_event": "fb-<group>-<MMDD>-ice",
+   "f117_change": "2026-12-03 (worker, frontier F117, D. M. Scott, newsjacking): released from the January bank to an event trigger with a text that names the weather in its first sentence; claims unchanged from the checked text (live page headings read again on main 2b35400, 3 Dec 2026). Measure: genuine visitors on the -ice tag at 48 hours against the group's previous post."
   },
   {
    "type": "post_text",

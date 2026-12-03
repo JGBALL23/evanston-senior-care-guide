@@ -135,3 +135,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F55 Legislators' senior pages (2 Dec 2026): office sites unreachable or parked from here, ilga.gov unreachable; no published resource list or route found by search (watch). ops/strategy/F55-legislators-senior-pages.md
 - F115 Made to Stick on post texts (3 Dec 2026): act. Cost post for Highland Park now leads with one monthly figure, the survey's own unit; OEP text already sticky. ops/strategy/F115-made-to-stick.md
 - F116 Professional care managers (3 Dec 2026): drop. ALCA has no route for outside resources; local practices reachable only by a call. ops/strategy/F116-aging-life-care.md
+- F117 Newsjacking (3 Dec 2026): act. Winter weather was the one December moment with no text; the falls post now goes out on the first winter advisory. ops/strategy/F117-newsjacking.md
