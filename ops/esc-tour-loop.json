@@ -14394,7 +14394,7 @@
    "holder": "cse_014eaiSbk8T598h6PsG8ALxi",
    "utc": "2026-12-03T10:46Z",
    "since_utc": "2026-12-03T10:44Z",
-   "productive_min": 0
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
@@ -20215,6 +20215,17 @@
     {
      "utc": "2026-12-03T10:46Z",
      "run": "cse_014eaiSbk8T598h6PsG8ALxi",
+     "key": "frontier-f333",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "3 Dec 2026, Gmail read only: 0 tour requests (3 days), 0 replies, 0 bounces, 0 new outreach sends after 02:26Z (in:sent holds only the 5 sends inspected under F136 and 2 internal self-addressed link-check notes), the known Northwestern automatic reply, spam empty. Clean; logged in inspect-log.",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-03T10:46Z",
+     "run": "cse_014eaiSbk8T598h6PsG8ALxi",
      "key": "frontier-f332",
      "avenue": "frontier",
      "lane": null,
@@ -21841,17 +21852,6 @@
      "added": 1,
      "result": "Read 3 Dec 2026: CMS Care Compare Nursing Home Five-Star Technical Users' Guide (September 2026), Staffing Domain: six measures, three staffing levels (total nurse hours, RN hours, and total nurse hours on weekend days) and three turnover measures (nursing staff, RNs, administrators). Live nursing-homes-evanston (revi…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T05:27Z",
-     "run": "cse_014eaiSen4rNcMdnXbztr96W",
-     "key": "frontier-f193",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "Read 3 Dec 2026: Northwestern Emeriti Organization home page (emeriti.northwestern.edu: speaker series, tours, mini-courses with EPL, quarterly Emeriti News sent to members; next event a faculty lecture; contact emeritus-org@northwestern.edu) and the Provost's retirement Programs and Services page (no aging, housing o…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -28431,10 +28431,15 @@
      "evidence": "INSPECT.md rota: replies daily, each new send the same day; last rows 3 Dec (I07 and F136).",
      "output": "inspect-log line; cloud.json totals if a reply or bounce appears; an ALERT only for a tour request.",
      "why": "A reply or bounce unseen for days is a lost referrer.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T10:42Z",
      "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
-     "not_before_utc": "2026-12-04T06:00Z"
+     "not_before_utc": "2026-12-04T06:00Z",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T10:46Z",
+     "run": "cse_014eaiSbk8T598h6PsG8ALxi",
+     "added": 0,
+     "result": "3 Dec 2026, Gmail read only: 0 tour requests (3 days), 0 replies, 0 bounces, 0 new outreach sends after 02:26Z (in:sent holds only the 5 sends inspected under F136 and 2 internal self-addressed link-check notes), the known Northwestern automatic reply, spam empty. Clean; logged in inspect-log."
     },
     {
      "id": "F334",
