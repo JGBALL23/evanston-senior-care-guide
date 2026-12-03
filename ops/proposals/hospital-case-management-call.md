@@ -1,0 +1,22 @@
+# Call script: case management at the two Evanston hospitals (F345, 3 Dec 2026)
+
+For Joseph (ONLY YOU: a phone call; neither hospital publishes an email or form for its case management or social work office). About 5 minutes per call.
+
+## Routes found (read 3 Dec 2026)
+| Hospital | Published route | Source read |
+|---|---|---|
+| Saint Francis Hospital, 355 Ridge Ave, Evanston (Prime Healthcare since 2025; formerly Ascension Saint Francis) | main line 847-316-4000; ask for Case Management or Social Work Services (job postings describe a Case Management Department and a Social Work Services department, weekdays 8:00-4:30) | saintfrancisevanston.org/contact-us/ (only the main line and two named media contacts, not used); Prime Healthcare careers postings |
+| Endeavor Health Evanston Hospital, 2650 Ridge Ave | main hospital line on endeavorhealth.org/locations/evanston-hospital; ask for Case Management (discharge planning) | ops/research/high-intent-referrers-2026-12-03.md row 1 |
+
+Not used: named staff addresses, the media contacts, the Swedish Hospital CARE program (another campus).
+
+## What to say (under a minute)
+"Hi, I run Evanston Senior Care Guide, a free, independent website for families in Evanston and the North Shore who are working out senior care after a hospital stay. I'd like to offer your case managers a free one-page 'who to call in Evanston' sheet and the guide's pages on Medicare rehab coverage and what to do when a discharge doesn't feel safe. Could you tell me the best general email or fax for your case management office, or should I drop printed copies off? Full disclosure: I work at Westminster Place in Evanston; the guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees."
+
+## Links to give
+- Who-to-call sheet (PDF): https://evanstonseniorcareguide.com/downloads/evanston-who-to-call.pdf?ref=hosp-cm
+- When a discharge does not feel safe: https://evanstonseniorcareguide.com/guides/hospital-discharge-not-safe-to-go-home/?ref=hosp-cm
+- Medicare and rehab after a hospital stay: https://evanstonseniorcareguide.com/guides/nursing-homes-evanston/?ref=hosp-cm
+
+## After the call
+If an email address is given, tell the supervising session; the worker then writes a one-paragraph email text for the operator (Gmail's own window, plain links).
