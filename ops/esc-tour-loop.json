@@ -14394,7 +14394,7 @@
    "holder": "cse_014eaiScRfyH4YksxzjLfbN7",
    "utc": "2026-12-03T10:38Z",
    "since_utc": "2026-12-03T09:45Z",
-   "productive_min": 46,
+   "productive_min": 47,
    "deliverables": [
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md"
@@ -20144,6 +20144,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T10:38Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "key": "frontier-f323",
+     "avenue": "frontier",
+     "lane": "search",
+     "candidates": 0,
+     "added": 0,
+     "result": "3 Dec 2026: read OpenAI's crawler docs (OAI-SearchBot must be allowed for ChatGPT search). Live robots.txt allows all but /t/; no noindex or X-Robots-Tag; OAI-SearchBot, ChatGPT-User, GPTBot, PerplexityBot, Google-Extended and ClaudeBot user agents all get 200 with the full page. Clean. Note ops/strategy/F323-ai-searc…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T10:36Z",
      "run": "cse_014eaiScRfyH4YksxzjLfbN7",
      "key": "frontier-f322",
@@ -21771,17 +21782,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 3 Dec 2026: Village of Skokie Human Services page (skokie.org/1534): Senior and Disability Services 'to make daily life easier and more secure for older adults and residents with disabilities'; social work staff give 'information and referrals' (community and home care resources) by phone 847-933-8208, 5127 Oakto…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T05:19Z",
-     "run": "cse_014eaiSen4rNcMdnXbztr96W",
-     "key": "frontier-f182",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 3,
-     "added": 0,
-     "result": "Read 3 Dec 2026: Catholic Charities of the Archdiocese of Chicago program pages Seniors Under Stress (counseling; no outside-resource list), In-Home Care Coordination ('If you are over age 60 in Cook or Lake County and live independently at home ... care coordinators ... will visit you'; services include Nursing Home …",
      "verdict": "drop"
     }
    ],
@@ -28192,9 +28192,14 @@
      "evidence": "Keyword search of planner/frontier 3 Dec 2026: chatgpt, perplexity and gemini appear in no question; F248 read Google's AI features page only.",
      "output": "A fix as a review PR (robots.txt is site-wide: review PR against main only) or 'clean' with what was checked.",
      "why": "If families ask an assistant instead of a search engine, a blocked crawler makes the guide invisible to them.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T10:38Z",
-     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T10:38Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "added": 0,
+     "result": "3 Dec 2026: read OpenAI's crawler docs (OAI-SearchBot must be allowed for ChatGPT search). Live robots.txt allows all but /t/; no noindex or X-Robots-Tag; OAI-SearchBot, ChatGPT-User, GPTBot, PerplexityBot, Google-Extended and ClaudeBot user agents all get 200 with the full page. Clean. Note ops/strategy/F323-ai-search-crawlers.md."
     },
     {
      "id": "F324",
