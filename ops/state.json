@@ -540,7 +540,6 @@
     ]
   },
   "log": [
-    "2026-11-27T02:27Z fb-nsh-1126 APPROVED and live (seen); pushed Joseph; no org replies",
     "2026-11-27T03:34Z late lead scan 11 groups, 188 posts, 0 new leads; fb-nsh-1126 live 0 reactions/0 comments; no org replies; sleeping to Fri 15:00Z",
     "2026-11-27T15:07Z Fri morning: identity ok; lead scan 11 groups 383 posts 0 leads; fb-nsh-1126 and fb-evsk-1125 0 reactions/0 comments; venue search (caregivers/Evanston seniors) found only already-rejected groups; no org replies; no post (5-in-7 cap to 29 Nov 15:08Z)",
     "2026-11-27T18:16Z midday check: no org replies; nothing else due before 19:20Z scan",
@@ -579,10 +578,11 @@
     "2026-12-02T17:26Z fb-evsk-1202 2h check: live, 0 reactions, 0 comments; wnk-1201 0/0",
     "2026-12-02T19:28Z Wed afternoon lead scan 11 groups 231 posts 0 leads",
     "2026-12-02T22:27Z Wed evening engagement: evsk-1202 0 reactions, no comment count shown; wnk/lkf/nsh/evsk-1125 0/0",
-    "2026-12-02T23:46Z Wed evening lead scan 11 groups 242 posts 0 leads"
+    "2026-12-02T23:46Z Wed evening lead scan 11 groups 242 posts 0 leads",
+    "2026-12-03T01:31Z supervising session: 3 outreach emails sent from Gmail's own window (em-1203n, em-1201n, em-1204v), sent copies checked clean"
   ],
   "next_actions": [
-    "EMAIL FIRST (note from the supervising session, 2 Dec; your step 5d already covers it): no outreach email has left since 25 Nov. Three are ready in ops/growth.json 'ready' (type email_draft, status ready; each entry names its text file): the corrected first email to the Northwestern well-being desk, em-1203n, and em-1204v (a reply in its existing thread). Run the PREFLIGHT for each, then send from Gmail's own window in Chrome, From = the guide's own address shown as Evanston Senior Care Guide (not Norven), never from a connector draft: connector drafts turn every link into a google.com/url address (ops/research/outreach-email-audit-2026-12-01.md). After each send open the sent copy and confirm the link reads evanstonseniorcareguide.com with its ?ref tag. A login or permission prompt for Gmail: stop and tell Joseph once. Record counts and tags only, then set due.outreach_next.",
+    "EMAIL: the three ready emails went out 3 Dec 01:26-01:30Z (supervising session). Gmail connector send_message ALSO turns links into google.com/url (tested 3 Dec): send only from Gmail's own window. Watch replies; next first contacts from growth.json ready, 5 a day.",
     "Wed 19:20Z + 23:30Z: lead scans; 23:30Z engagement check all live posts",
     "Wed 19:20Z + 23:30Z: lead scans",
     "Thu 3 Dec after 15:10Z: next post; venue with next_ok passed (check venues), new content per venue",
@@ -716,7 +716,7 @@
     "rollup": "2026-11-19T01:00Z",
     "guides": "no drafts left worth publishing today (two deferred with reasons); next drafts run 18 Nov ~12:02Z",
     "search_console": "2026-11-25T15:00Z",
-    "outreach_next": "2026-12-02T20:33Z"
+    "outreach_next": "2026-12-03T15:00Z"
   },
   "site": {
     "guides_published_1117": 17,
@@ -1280,6 +1280,39 @@
       "tag": "fb-evsk-1202",
       "kind": "group post template B",
       "by": "operator"
+    },
+    {
+      "id": "E-em-1203n",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-03T01:26Z",
+      "tag": "em-1203n",
+      "domain_sha256": "cabc9bdea2f0b04b",
+      "msg_sha256": "d937b4e1e48e1862",
+      "kind": "first contact",
+      "by": "supervising session on Joseph's standing yes (2 Dec 19:23 Chicago), composed in Gmail's own window from the guide's address; sent copy checked: link clean"
+    },
+    {
+      "id": "E-em-1201n",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-03T01:28Z",
+      "tag": "em-1201n",
+      "domain_sha256": "4357990659af1ff8",
+      "msg_sha256": "3687912c96eb4539",
+      "kind": "corrected first email",
+      "by": "supervising session on Joseph's standing yes (2 Dec 19:23 Chicago), composed in Gmail's own window from the guide's address; sent copy checked: link clean"
+    },
+    {
+      "id": "E-em-1204v",
+      "type": "email",
+      "status": "completed",
+      "utc": "2026-12-03T01:30Z",
+      "tag": "em-1204v",
+      "domain_sha256": "8b3af4515eca6297",
+      "msg_sha256": "1bd18c50cf195dd4",
+      "kind": "one follow-up in existing thread",
+      "by": "supervising session on Joseph's standing yes (2 Dec 19:23 Chicago), composed in Gmail's own window from the guide's address; sent copy checked: link clean"
     }
   ],
   "measurement_notes": [
