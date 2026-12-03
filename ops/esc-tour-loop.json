@@ -1123,6 +1123,25 @@
    "status": "ready",
    "priority": 2,
    "found_utc": "2026-12-03T19:58Z"
+  },
+  {
+   "id": "ACQ-523",
+   "task": "Prepare (do not submit) one short item, under 100 words, for the operator to send through the Chicago 48th Ward newsletter's content-submission form: a free, sourced Illinois guide for Edgewater families helping an older parent (Medicare, costs, who to call), with the standard disclosure and a tagged link (ref=nl-48w-MMDD). First read two recent newsletter issues (from the ward's newsletter page or its public Mailchimp archive) to confirm the newsletter carries community resources from outside groups; if it carries only ward and City items, close the task as not a fit. Also note the date of the ward's next older adult resource fair if the calendar lists one.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "plan",
+   "key": "frontier-F475-48th-ward-newsletter",
+   "evidence": "Frontier F475, 3 Dec 2026 (curl): the48thward.org/newsletter: 'Our office sends out a weekly newsletter ... To submit content for consideration for publication in the newsletter, please use this form'; Health & Safety: the office hosts 'Older adult resource fairs' among its wellness events; no senior resource list on the site; recent issues load by script (not read). Edgewater is a post venue (P-EDG-1205-B, P-EDG-1212) with no organizational route until now (49th and 46th wards dropped in ACQ-031).",
+   "expected_tour_acquisition_value": "a ward newsletter reaches Edgewater households beyond the Facebook group, including adult children of older residents; tagged visits measurable",
+   "impact": 2,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "either a ready item for the operator exists in growth.json (status ready, <100 words, disclosure, tagged link, two issues read and cited) or the task is closed as not a fit with the reason",
+   "score": 4.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-03T20:01Z"
   }
  ],
  "completed": [
@@ -14874,9 +14893,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T20:00Z",
+   "utc": "2026-12-03T20:01Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 116,
+   "productive_min": 117,
    "deliverables": [
     "publish_pr:PR #169",
     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
@@ -20815,6 +20834,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T20:01Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f475",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "3 Dec 2026: read 48thward.org (inactive, points to the48thward.org) and the48thward.org Newsletter (weekly; content-submission form), Health & Safety (older adult resource fairs; senior well-being checks via 311), City Resources, Services (curl); no senior resource list; recent issues load by script, not read. Applied…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T19:59Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f474",
@@ -22447,17 +22477,6 @@
      "candidates": 0,
      "added": 0,
      "result": "3 Dec 2026: read OpenAI's crawler docs (OAI-SearchBot must be allowed for ChatGPT search). Live robots.txt allows all but /t/; no noindex or X-Robots-Tag; OAI-SearchBot, ChatGPT-User, GPTBot, PerplexityBot, Google-Extended and ClaudeBot user agents all get 200 with the full page. Clean. Note ops/strategy/F323-ai-searc…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T10:36Z",
-     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
-     "key": "frontier-f322",
-     "avenue": "frontier",
-     "lane": "partnerships",
-     "candidates": 0,
-     "added": 0,
-     "result": "3 Dec 2026: no AARP chapter meets near Evanston; AARP runs its own one-off events (EPL scams session Apr 2026, NSSC sessions) with its own volunteer speakers; venues already on referrer lists. Drop. Note ops/strategy/F322-aarp-chapters.md.",
      "verdict": "drop"
     }
    ],
@@ -31424,9 +31443,14 @@
      "evidence": "Keyword search 3 Dec 2026: '48th ward' appears in no question and no note (contents checked); the 49th and 46th wards were judged in ACQ-031 (drop); Edgewater is a post venue (P-EDG-1205-B, P-EDG-1212) with no organizational route yet.",
      "output": "An organization added to the referral map with its route, one email text for the operator if a route is published, or 'not applied' with the reason.",
      "why": "REACH: Edgewater families already see our posts in its neighborhood group; a ward resource list would reach the ones who are not in that group.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T19:55Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T20:01Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 1,
+     "result": "3 Dec 2026: read 48thward.org (inactive, points to the48thward.org) and the48thward.org Newsletter (weekly; content-submission form), Health & Safety (older adult resource fairs; senior well-being checks via 311), City Resources, Services (curl); no senior resource list; recent issues load by script, not read. Applied: venue rule in ops/strategy/inspect-log.md; ACQ-523: read two issues, then prepare a <100-word item for the operator to submit via the form, or close as not a fit. Note ops/strategy/F475-48th-ward.md."
     },
     {
      "id": "F476",
@@ -31486,6 +31510,18 @@
      "why": "REACH: readers who can contribute are readers who pass the guide on; a correction from a reader is also proof the guide is kept right.",
      "status": "open",
      "added_utc": "2026-12-03T20:00Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F481",
+     "priority": 3,
+     "lever": "company: Northwestern Medicine's appoin…",
+     "question": "LEARN. COMPANY (Northwestern Medicine's own public 'request an appointment' or 'schedule' path at nm.org, read as an adult child arranging a geriatric or memory visit for a parent): what it shows first, what it asks for and in what order, how it handles booking for someone else (a proxy), and what it says happens after a request and how fast. Only its public pages; no form is filled. Take one mechanism (not words) that could make the step after our assessment result clearer, outside the tour form, consent and privacy text.",
+     "evidence": "Keyword search 3 Dec 2026: 'request an appointment' and 'mychart' appear in no question and no note in ops/strategy (contents checked); hospital pages were read for case management and advisory councils (R3, F451), not their booking path.",
+     "output": "A task for one change outside the form, or 'not applied' with the reason.",
+     "why": "Families already book visits for parents with a health system; matching what they expect next lowers the step from result to request.",
+     "status": "open",
+     "added_utc": "2026-12-03T20:01Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
     }
    ],
