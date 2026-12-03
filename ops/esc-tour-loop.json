@@ -580,6 +580,21 @@
    "found_utc": "2026-12-03T05:49Z",
    "not_before_utc": "2026-12-23T15:00Z",
    "note": "3 Dec 2026: the BAP guide changed 3 Dec (package #154, online-application link) and is reviewed 25 Nov: held by the 28-day rule."
+  },
+  {
+   "id": "ACQ-459",
+   "task": "Verify the changes to evanston-who-to-call in PR #161 (commit 779b354 on claude/who-to-call-caregiver-help)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:evanston-who-to-call:779b354",
+   "priority": 1,
+   "evidence": "PR #161, commit 779b354 (ACQ-418)",
+   "expected_tour_acquisition_value": "quality gate before the change reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source by an independent reader; 'Reader check' lines and verdict added to ops/reviews/live/evanston-who-to-call.md",
+   "status": "ready",
+   "found_utc": "2026-12-03T06:28Z"
   }
  ],
  "completed": [
@@ -13357,8 +13372,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSduWK9vACKtGJNxG5o",
-   "utc": "2026-12-03T06:16Z",
-   "since_utc": "2026-12-03T06:16Z"
+   "utc": "2026-12-03T06:29Z",
+   "since_utc": "2026-12-03T06:16Z",
+   "current": {
+    "what": "ACQ-459",
+    "since_utc": "2026-12-03T06:28Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
@@ -18431,7 +18450,8 @@
     "plan_cooldown_hours": 48,
     "open_prs": [
      156,
-     157
+     157,
+     161
     ],
     "owner_open": 2,
     "cooldown_until_utc": "2026-12-03T09:45Z",
