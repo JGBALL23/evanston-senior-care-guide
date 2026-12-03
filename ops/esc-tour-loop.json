@@ -15400,9 +15400,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfEfm9MzbAfED8dBmW",
-   "utc": "2026-12-03T21:51Z",
+   "utc": "2026-12-03T21:53Z",
    "since_utc": "2026-12-03T21:03Z",
-   "productive_min": 48,
+   "productive_min": 49,
    "deliverables": [
     "guide:PR #171",
     "review_packet:ops/reviews/parent-with-dementia-wandering-missing-illinois.md",
@@ -21459,6 +21459,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T21:53Z",
+     "run": "cse_014eaiSfEfm9MzbAfED8dBmW",
+     "key": "frontier-f542",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "Searched 3 Dec 2026 for Russell Brunson's own text: his show transcripts on podscripts.co answered 503 twice; other results were third-party summaries (not sources) and an unauthorised book copy (not used). Watch: reopen when the author's own transcript or excerpt is readable. Note ops/strategy/F542-value-ladder.md.",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-03T21:43Z",
      "run": "cse_014eaiSfEfm9MzbAfED8dBmW",
      "key": "frontier-f541",
@@ -23092,17 +23103,6 @@
      "added": 0,
      "result": "Tried 3 Dec 2026: Zocdoc Evanston listing (Playwright iPhone 13) 403; zocdoc.com/about/howitworks 403. Watch: source refuses this environment; reopens when a Zocdoc doctor page can be loaded (operator's browser). Related visit-path studies F393, F25, F27, F99 already done. Note ops/strategy/F397-zocdoc-booking.md.",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T18:30Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f396",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "Read 3 Dec 2026: Handley's own chapter 'Swap Places with Your Reader' refused (O'Reilly 403); idea from agreeing summaries (Shortform; Business Grow 7 Nov 2022). First sentences of 19 ready post texts: 17 reader-first. Act: fb-lf-1207b ('many families find useful' removed, no evidence) and fb-wil-1208 (opens with the …",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -33198,6 +33198,96 @@
      "run": "cse_014eaiSfEfm9MzbAfED8dBmW",
      "added": 1,
      "result": "Read 3 Dec 2026: medicare.gov/talk-to-someone (routes by need: 1-800-MEDICARE and chat 24/7, SSA, state office, SHIP; nothing there on calling for someone else); one search pointing to Medicare's fact sheet for friends and family and the CMS-10106 form page. Gap: no live guide tells an adult child how to get permission to talk to Medicare for a parent. Applied: ACQ-538 (guide on drafts from medicare.gov/cms.gov). Live Medicare guides not changed: package #168 changed them today (28-day rule). Note ops/strategy/F541-medicare-help-path.md."
+    },
+    {
+     "id": "F542",
+     "priority": 3,
+     "lever": "teacher: Brunson, value ladder",
+     "question": "LEARN. TEACHER (not yet read in a note: Russell Brunson, 'Dotcom Secrets', the value ladder, read in the author's own free excerpt or his own site; say which part). He orders a customer's steps from a free first step to the main offer, each small enough to take. Lay our own path out the same way (guide, printable, assessment, tour checklist, tour request): which rung is missing or too big a step, and what honest change on a live page would fill it, within the tour-form rules?",
+     "evidence": "grep 'Brunson' 0 in ops/strategy and the loop file (3 Dec 2026). 17 qualified visitors and 1 tour-form view in 7 days (ops/cloud.json): the drop is between reading and the tour path.",
+     "output": "The note in ops/strategy/; one change on a review branch or a printable, or 'nothing to apply' with why.",
+     "why": "LEARN.md step 5: six questions open; owner, 3 Dec 2026: study and apply the same session.",
+     "status": "explored",
+     "added_utc": "2026-12-03T21:52Z",
+     "added_by": "cse_014eaiSfEfm9MzbAfED8dBmW",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T21:53Z",
+     "run": "cse_014eaiSfEfm9MzbAfED8dBmW",
+     "added": 0,
+     "result": "Searched 3 Dec 2026 for Russell Brunson's own text: his show transcripts on podscripts.co answered 503 twice; other results were third-party summaries (not sources) and an unauthorised book copy (not used). Watch: reopen when the author's own transcript or excerpt is readable. Note ops/strategy/F542-value-ladder.md."
+    },
+    {
+     "id": "F543",
+     "priority": 3,
+     "lever": "company: Wirecutter, why trust us",
+     "question": "LEARN. COMPANY (outside senior care: a publisher whose business depends on readers trusting its recommendations): read Wirecutter's own public pages on how it tests and how it makes money. How does it show its method and its conflicts, and where on the page? Compare our /sourcing/ page and the disclosure on guides: which one honest change would make our independence and our Westminster Place disclosure clearer to a first-time reader, without changing what the disclosure says?",
+     "evidence": "grep 'Wirecutter' 0 in ops/strategy notes (3 Dec 2026). The site's disclosure and /sourcing/ page are what a first-time reader uses to judge trust.",
+     "output": "The note in ops/strategy/; one layout or link change on a review branch (never the disclosure's words), or 'nothing to apply' with why.",
+     "why": "LEARN.md step 5: six questions open; owner, 3 Dec 2026: study and apply the same session.",
+     "status": "open",
+     "added_utc": "2026-12-03T21:52Z",
+     "added_by": "cse_014eaiSfEfm9MzbAfED8dBmW"
+    },
+    {
+     "id": "F544",
+     "priority": 3,
+     "lever": "teacher: Halbert, starving crowd",
+     "question": "LEARN. TEACHER (not yet read in a note: Gary Halbert, 'The Boron Letters', the chapter on the 'starving crowd', in the author's own published letters; say which letter). He argues the best advantage is a crowd already hungry for what you offer. Which group near Evanston is already looking for help with a parent this month (by our Search Console queries, the posts that drew visitors, the calendar of dated moments), and is our next post or email aimed at them? Change one prepared post or proposal, or record 'nothing to apply' with why.",
+     "evidence": "grep 'Halbert' 0 in ops/strategy and the loop file (3 Dec 2026). Reach is the bottleneck (S11).",
+     "output": "The note in ops/strategy/; one post text or proposal changed, or 'nothing to apply' with why.",
+     "why": "LEARN.md step 5: six questions open; owner, 3 Dec 2026: study and apply the same session.",
+     "status": "open",
+     "added_utc": "2026-12-03T21:52Z",
+     "added_by": "cse_014eaiSfEfm9MzbAfED8dBmW"
+    },
+    {
+     "id": "F545",
+     "priority": 3,
+     "lever": "company: Kaiser care chooser",
+     "question": "LEARN. COMPANY (a large health system that routes members to the right kind of care): walk Kaiser Permanente's public 'get care' or 'where to go for care' page as a member deciding where to go: how it sorts the choices (urgency, setting, cost), how many questions it asks before it answers, and what it says to do next. Which one mechanism could make our assessment result or our levels-of-care guide easier to act on, without touching the assessment's promise?",
+     "evidence": "grep 'Kaiser' 0 in ops/strategy and the loop file (3 Dec 2026). The assessment is the site's conversion goal (ROUTINE.md); its result page leads to the tour path.",
+     "output": "The note in ops/strategy/; one change on a review branch, or 'nothing to apply' with why.",
+     "why": "LEARN.md step 5: six questions open; owner, 3 Dec 2026: study and apply the same session.",
+     "status": "open",
+     "added_utc": "2026-12-03T21:52Z",
+     "added_by": "cse_014eaiSfEfm9MzbAfED8dBmW"
+    },
+    {
+     "id": "F546",
+     "priority": 3,
+     "lever": "teacher: Conversation Project kit",
+     "question": "LEARN. TEACHER (health communication, a field the notes have barely touched: the Institute for Healthcare Improvement's Conversation Project starter kit, read in its own published text; say which part). How does it help a family begin a hard conversation with a parent? Which of our guides asks a family to raise a hard subject (a move, driving, a power of attorney) without telling them how to start, and what one honest sentence would help?",
+     "evidence": "grep 'Conversation Project' in ops/strategy notes and the loop file, 3 Dec 2026. Several post texts for December ask families to raise a power of attorney over the holidays (ops/growth.json P-HP-1211, P-RP-1214).",
+     "output": "The note in ops/strategy/; one sentence on a live page (review branch) or in a post text, or 'nothing to apply' with why.",
+     "why": "LEARN.md step 5: six questions open; owner, 3 Dec 2026: study and apply the same session.",
+     "status": "open",
+     "added_utc": "2026-12-03T21:52Z",
+     "added_by": "cse_014eaiSfEfm9MzbAfED8dBmW"
+    },
+    {
+     "id": "F547",
+     "priority": 3,
+     "lever": "company: TurboTax interview flow",
+     "question": "LEARN. COMPANY (outside senior care: a product that turns a frightening form into one question at a time): read Intuit TurboTax's own public pages on how its guided interview works. How does it explain why it asks each question, show progress and say what happens next? Compare our six-question assessment and its result: which one honest change would make the result's next step clearer, without changing its questions or its privacy promise?",
+     "evidence": "grep 'TurboTax' in ops/strategy notes and the loop file, 3 Dec 2026. The assessment is the site's conversion goal (ROUTINE.md).",
+     "output": "The note in ops/strategy/; one change on a review branch, or 'nothing to apply' with why.",
+     "why": "LEARN.md step 5: six questions open; owner, 3 Dec 2026: study and apply the same session.",
+     "status": "open",
+     "added_utc": "2026-12-03T21:52Z",
+     "added_by": "cse_014eaiSfEfm9MzbAfED8dBmW"
+    },
+    {
+     "id": "F548",
+     "priority": 3,
+     "lever": "inspect: new guides after publish",
+     "question": "INSPECT (I-new pages). After the next package merges, open each of the three guides built on 3 Dec (dementia wandering #171, belongings #172, calling Medicare in #169) on a phone-sized screen as a family would arrive from search: first screen answers the question, the related guides and the assessment link work, no page error, and the sources open. Record in inspect-log.",
+     "evidence": "Three guides were built, reviewed and verified on 3 Dec 2026 (ACQ-528 to ACQ-542); INSPECT.md: look at what went out, on the real thing.",
+     "output": "One line per page in ops/strategy/inspect-log.md; a fix PR for anything broken.",
+     "why": "INSPECT.md rota: open what went out, the way its reader meets it.",
+     "status": "open",
+     "added_utc": "2026-12-03T21:52Z",
+     "added_by": "cse_014eaiSfEfm9MzbAfED8dBmW",
+     "not_before_utc": "2026-12-04T12:00Z"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
