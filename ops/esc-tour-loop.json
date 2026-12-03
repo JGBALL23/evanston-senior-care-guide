@@ -520,13 +520,13 @@
   },
   {
    "id": "ACQ-464",
-   "task": "Add one sourced local line on the City of Evanston's File of L.I.F.E. to the live guide parent-keeps-falling-at-home-illinois: free pouches (medical history, prescriptions, allergies, emergency contacts; kept in the freezer where responders are trained to look) at the Levy Senior Center, 300 Dodge Ave., or any of Evanston's five fire stations, or a printable online form; call/text 847-448-4311; scoped to Evanston residents as the page says. Review PR against main in a live-page slot, reader-checked; one round per page. ALSO in the same commit (F240, 3 Dec 2026; one round per page): one line from the City's Levy Center 'Fitness & Wellness' page (cityofevanston.org/departments/prcs/facilities/levy_senior_center/fitness_wellness.php, read 3 Dec 2026): its classes include 'Stability & Balance' and 'Tai Chi, Qi Gong' (current programmes in the City's Parks and Recreation Guide); and, scoped as the page scopes it, if a parent has a Medicare Advantage or Medigap plan the insurance may include a benefit that pays for certain fitness classes for adults 65+, and the Levy Center offers several classes that qualify (SilverSneakers, Renew Active or Silver Fit). Fitness room free for Levy members; never name a price for classes the page does not give.",
+   "task": "Add one sourced local line on the City of Evanston's File of L.I.F.E. to the live guide parent-keeps-falling-at-home-illinois: free pouches (medical history, prescriptions, allergies, emergency contacts; kept in the freezer where responders are trained to look) at the Levy Senior Center, 300 Dodge Ave., or any of Evanston's five fire stations, or a printable online form; call/text 847-448-4311; scoped to Evanston residents as the page says. Review PR against main in a live-page slot, reader-checked; one round per page. ALSO in the same commit (F240, 3 Dec 2026; one round per page): one line from the City's Levy Center 'Fitness & Wellness' page (cityofevanston.org/departments/prcs/facilities/levy_senior_center/fitness_wellness.php, read 3 Dec 2026): its classes include 'Stability & Balance' and 'Tai Chi, Qi Gong' (current programmes in the City's Parks and Recreation Guide); and, scoped as the page scopes it, if a parent has a Medicare Advantage or Medigap plan the insurance may include a benefit that pays for certain fitness classes for adults 65+, and the Levy Center offers several classes that qualify (SilverSneakers, Renew Active or Silver Fit). Fitness room free for Levy members; never name a price for classes the page does not give. ALSO IN THE SAME COMMIT (from F297, 3 Dec 2026): one sourced passage on Illinois Care Connections from the Department on Aging's page (ilaging.illinois.gov/programs/illinois-care-connections.html, read 3 Dec 2026, allowed host): 'provides technology and assistive devices to older adults living in the community'; eligibility 60+ with 'a physical, functional, cognitive, or psychological need that prevents them from completing a task in their home or community or causes them to be socially isolated'; 'ICC does not have income or asset requirements'; examples include a cane, walker, wheelchair and shower chair; 'Older adults may not submit an ICC referral directly': a referral comes from an Area Agency on Aging, AAA-funded provider, Adult Day Service, Adult Protective Services, Care Coordination Unit or Home Care Ombudsman; it does not provide 'installed grab bars or shower benches/seats'. Scope: Illinois, 60+, living in the community; quote the cost sentence only as the page words it. One task, one commit, one reader check for both additions (ONE CHECK rule).",
    "workstream": "search",
    "lane": "search",
    "source": "plan",
    "key": "frontier-F236-file-of-life-falls",
    "priority": 2,
-   "evidence": "F236, 3 Dec 2026: cityofevanston.org Fire 'Community Programs and Opportunities' and 'File of L.I.F.E' pages read 3 Dec 2026; the falls guide cites Medicare and state sources and names no local step; grep of main finds no 'File of L.I.F.E.' anywhere on the site. No fall-specific home-safety visit is offered (Home Safety Tips and Smoke Alarms pages read: tips only). F240, 3 Dec 2026: Levy Center Fitness & Wellness page read; CDC STEADI brochure (2023, not citable: host rule) names balance exercise and local senior-centre programmes as a first step; the falls guide has no exercise or local programme (grep of main).",
+   "evidence": "F236, 3 Dec 2026: cityofevanston.org Fire 'Community Programs and Opportunities' and 'File of L.I.F.E' pages read 3 Dec 2026; the falls guide cites Medicare and state sources and names no local step; grep of main finds no 'File of L.I.F.E.' anywhere on the site. No fall-specific home-safety visit is offered (Home Safety Tips and Smoke Alarms pages read: tips only). F240, 3 Dec 2026: Levy Center Fitness & Wellness page read; CDC STEADI brochure (2023, not citable: host rule) names balance exercise and local senior-centre programmes as a first step; the falls guide has no exercise or local programme (grep of main). | F297 3 Dec 2026: IDoA Illinois Care Connections page.",
    "expected_tour_acquisition_value": "gives families of an Evanston parent who keeps falling a free, same-week local step from the guide they found, keeping the site the useful local resource they return to before a move",
    "impact": 2,
    "confidence": 4,
@@ -14233,7 +14233,7 @@
    "holder": "cse_014eaiScRfyH4YksxzjLfbN7",
    "utc": "2026-12-03T10:16Z",
    "since_utc": "2026-12-03T09:45Z",
-   "productive_min": 19,
+   "productive_min": 20,
    "deliverables": [
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md"
@@ -19983,6 +19983,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T10:16Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "key": "frontier-f297",
+     "avenue": "frontier",
+     "lane": "search",
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: read IDoA 'Illinois Care Connections' (free assistive devices for 60+ in the community, no income or asset test, referral only via AAA/CCU/APS/ADS/HCO; not grab bars). No live guide mentions it. Act: folded into the falls guide's pending addition ACQ-464 (one commit, 4 Dec slot). Note ops/strategy/F297-ill…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T10:14Z",
      "run": "cse_014eaiScRfyH4YksxzjLfbN7",
      "key": "frontier-f296",
@@ -21612,17 +21623,6 @@
      "added": 0,
      "result": "Read 3 Dec 2026: Nielsen Norman Group, 'Reading Content on Mobile Devices' (Kate Moran, 11 Dec 2016: no practical comprehension gap on phones, but 'reading on mobile becomes more difficult as the complexity of the content increases'; 'prioritizing brevity') and 'Table of Contents: The Ultimate Design Guide' (6 Oct 202…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T03:13Z",
-     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
-     "key": "frontier-f155",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: Catholic Charities of the Archdiocese of Chicago, Service Coordination (catholiccharities.net/senior-care/service-coordination/): for adults 'over age 60 in Cook or Lake County' living independently at home; 'person-centered, in-home assessments', care plans, benefits help, home-delivered meals, chore…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -27590,9 +27590,14 @@
      "evidence": "Keyword search of planner/frontier 3 Dec 2026: no question names Illinois Care Connections or assistive technology; the program's fact cards appeared in a search for the Senior HelpLine (F294). ilaging.illinois.gov is an allowed host.",
      "output": "One sourced line on a live guide as a review PR, or 'nothing to apply' with the reason.",
      "why": "A family weighing whether a parent can stay home needs to know what help exists at home before the move.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T10:16Z",
-     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T10:16Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "added": 0,
+     "result": "3 Dec 2026: read IDoA 'Illinois Care Connections' (free assistive devices for 60+ in the community, no income or asset test, referral only via AAA/CCU/APS/ADS/HCO; not grab bars). No live guide mentions it. Act: folded into the falls guide's pending addition ACQ-464 (one commit, 4 Dec slot). Note ops/strategy/F297-illinois-care-connections.md."
     },
     {
      "id": "F298",
