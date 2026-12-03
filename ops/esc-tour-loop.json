@@ -294,27 +294,6 @@
    "found_utc": "2026-12-02T05:35Z"
   },
   {
-   "id": "ACQ-418",
-   "task": "Add a 'Help for you, the caregiver' line to the live sheet evanston-who-to-call: quote the Illinois Department on Aging's Caregiver Resource Centers sentence (respite, counselling, support groups, training) and link the live guide illinois-family-caregiver-support-program; review PR against main in a live-page slot, reader-checked; keep the printable PDF consistent if it draws from the same text ALSO in the same commit (added 3 Dec 2026, F221; one round per page): one line for a parent who cannot pay a bill, from the City's Emergency Assistance page (cityofevanston.org/departments/health_human_services/human_services/emergency_assistance.php, read 3 Dec 2026): the City's General Assistance Office helps eligible Evanston residents with rental, mortgage, condominium assessment, utility (to stop or restore a disconnection) and food assistance, once in 12 months, for a documented emergency; (847) 448-8112, City Hall, 909 Davis St. Keep the PDF consistent if it draws from the same text, and keep the sheet one page. ALSO in the same commit (added 3 Dec 2026, F234): one line from the City's Premise Alert Program page (cityofevanston.org/departments/police/premise_alert_program.php, read 3 Dec 2026), scoped as the page scopes it: a 'confidential computer-aided dispatch (CAD) database designed to enhance the safety of people with disabilities'; 'Individuals, their families, or caregivers can voluntarily submit information ... at no cost'; forms at the Evanston Police Department, all fire stations and the Lorraine H. Morton Civic Center. Do not say it is for dementia unless the page says so; the page says 'people with disabilities'.",
-   "workstream": "conversion",
-   "lane": "search",
-   "source": "plan",
-   "key": "improve:who-to-call-caregiver-help",
-   "priority": 2,
-   "evidence": "ops/strategy/F70-idoa-caregiver-pages.md: ilaging.illinois.gov caregiver pages read 2 Dec 2026; the who-to-call sheet has no caregiver-support line though the state lists Caregiver Resource Centers as the caregiver's own help; City of Evanston Emergency Assistance page read 3 Dec 2026 (F221); City Premise Alert Program page read 3 Dec 2026 (F234)",
-   "expected_tour_acquisition_value": "the most printable local asset becomes complete for the family member doing the caring, who is the one who books tours",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with the line, build and every suite pass (test_who_to_call_pdf included), quotation FOUND, reader check verified, number in the lane's open_prs",
-   "status": "ready",
-   "not_before_utc": "2026-12-03T06:00Z",
-   "note": "3 Dec 2026 06:00Z: the 3 Dec Chicago live-page slot opened (one of three today).",
-   "score": 4.0,
-   "found_utc": "2026-12-02T06:27Z"
-  },
-  {
    "id": "ACQ-420",
    "task": "Add one sourced line to the VA guide families reach first (va-aid-and-attendance-benefit or va-nursing-home-and-respite-care) pointing to VA's Patient Priorities Care self-directed guide ('identify their health priorities', 'What Matters') before choosing a care setting; review PR in a free live-page slot, reader-checked",
    "workstream": "conversion",
@@ -601,21 +580,6 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-03T06:35Z",
    "note": "3 Dec 2026: today's three live-page slots are used (ACQ-417, ACQ-418, ACQ-419); this takes a 4 Dec slot."
-  },
-  {
-   "id": "ACQ-467",
-   "task": "Verify the corrections to evanston-who-to-call in PR #161 (commit 61a2236 on claude/who-to-call-caregiver-help)",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "verify-live:evanston-who-to-call:61a2236",
-   "priority": 1,
-   "evidence": "PR #161, commit 61a2236 (ACQ-418)",
-   "expected_tour_acquisition_value": "quality gate before the change reaches families",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source by an independent reader; Reader check lines and verdict in ops/reviews/live/evanston-who-to-call.md",
-   "status": "ready",
-   "found_utc": "2026-12-03T06:36Z"
   }
  ],
  "completed": [
@@ -12680,6 +12644,60 @@
     "Corrections verified"
    ],
    "done_utc": "2026-12-03T06:37Z"
+  },
+  {
+   "id": "ACQ-467",
+   "task": "Verify the corrections to evanston-who-to-call in PR #161 (commit 61a2236 on claude/who-to-call-caregiver-help)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:evanston-who-to-call:61a2236",
+   "priority": 1,
+   "evidence": "PR #161, commit 61a2236 (ACQ-418)",
+   "expected_tour_acquisition_value": "quality gate before the change reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source by an independent reader; Reader check lines and verdict in ops/reviews/live/evanston-who-to-call.md",
+   "status": "done",
+   "found_utc": "2026-12-03T06:36Z",
+   "result": "Reader agent (fresh context) checked 61a2236 on PR #161: referral required and pay-the-difference rule now same scope as the City Emergency Assistance page; quotecheck 1/1, 13 pages readable. Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/evanston-who-to-call.md"
+   },
+   "verdicts": [
+    "Corrections verified (Reader: agent in cse_014eaiSduWK9vACKtGJNxG5o)"
+   ],
+   "done_utc": "2026-12-03T06:37Z"
+  },
+  {
+   "id": "ACQ-418",
+   "task": "Add a 'Help for you, the caregiver' line to the live sheet evanston-who-to-call: quote the Illinois Department on Aging's Caregiver Resource Centers sentence (respite, counselling, support groups, training) and link the live guide illinois-family-caregiver-support-program; review PR against main in a live-page slot, reader-checked; keep the printable PDF consistent if it draws from the same text ALSO in the same commit (added 3 Dec 2026, F221; one round per page): one line for a parent who cannot pay a bill, from the City's Emergency Assistance page (cityofevanston.org/departments/health_human_services/human_services/emergency_assistance.php, read 3 Dec 2026): the City's General Assistance Office helps eligible Evanston residents with rental, mortgage, condominium assessment, utility (to stop or restore a disconnection) and food assistance, once in 12 months, for a documented emergency; (847) 448-8112, City Hall, 909 Davis St. Keep the PDF consistent if it draws from the same text, and keep the sheet one page. ALSO in the same commit (added 3 Dec 2026, F234): one line from the City's Premise Alert Program page (cityofevanston.org/departments/police/premise_alert_program.php, read 3 Dec 2026), scoped as the page scopes it: a 'confidential computer-aided dispatch (CAD) database designed to enhance the safety of people with disabilities'; 'Individuals, their families, or caregivers can voluntarily submit information ... at no cost'; forms at the Evanston Police Department, all fire stations and the Lorraine H. Morton Civic Center. Do not say it is for dementia unless the page says so; the page says 'people with disabilities'.",
+   "workstream": "conversion",
+   "lane": "search",
+   "source": "plan",
+   "key": "improve:who-to-call-caregiver-help",
+   "priority": 2,
+   "evidence": "ops/strategy/F70-idoa-caregiver-pages.md: ilaging.illinois.gov caregiver pages read 2 Dec 2026; the who-to-call sheet has no caregiver-support line though the state lists Caregiver Resource Centers as the caregiver's own help; City of Evanston Emergency Assistance page read 3 Dec 2026 (F221); City Premise Alert Program page read 3 Dec 2026 (F234)",
+   "expected_tour_acquisition_value": "the most printable local asset becomes complete for the family member doing the caring, who is the one who books tours",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the line, build and every suite pass (test_who_to_call_pdf included), quotation FOUND, reader check verified, number in the lane's open_prs",
+   "status": "done",
+   "not_before_utc": "2026-12-03T06:00Z",
+   "note": "3 Dec 2026 06:00Z: the 3 Dec Chicago live-page slot opened (one of three today).",
+   "score": 4.0,
+   "found_utc": "2026-12-02T06:27Z",
+   "result": "PR #161 (claude/who-to-call-caregiver-help, head 61a2236): live guide evanston-who-to-call gains Help for you, the caregiver (IDoA Caregiver Resource Centers; North Shore Senior Center - Niles 847-864-3721), A bill cannot be paid in an emergency (City Emergency Assistance 847-448-8112 with eligibility, income, documents and pay-the-difference rules as the City scopes them), and the Premise Alert Program (quoted; people with disabilities). Printable PDF: two new numbers, still one page, checked 3 December 2026 after every number and hour was re-read. Reviewed 2026-12-03, listed 2026-11-29. Four reader rounds in this session (3 scope points found and fixed); final: Corrections verified. All suites pass; test_who_to_call_pdf PASS.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "161"
+   },
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "done_utc": "2026-12-03T06:37Z"
   }
  ],
  "blocked": [],
@@ -12690,7 +12708,7 @@
   "picked": "ACQ-448 done, ACQ-449 done, ACQ-447 done, ACQ-450 done, ACQ-453 done, ACQ-454 done, ACQ-458 done, ACQ-417 done (#160), ACQ-452 done; added ACQ-451, 455, 456, 457 (waiting); ACQ-418, ACQ-419 ready for next session",
   "why": "Worked: monitor, SC5, package #159 cut and recut (+#160 inspection guide, two readers), 52 frontier answers, NSSC and Evanston Latinos list asks; stopped: time; resume: ACQ-418/419 ready"
  },
- "last_verified_action": "ACQ-419 done 2026-12-03T06:37Z: PR #162 (claude/home-health-choose-agency, head 160a0a3): new section Choosing the agency on the live guide medicare-home-health-care, from Medicare booklet 10…",
+ "last_verified_action": "ACQ-418 done 2026-12-03T06:37Z: PR #161 (claude/who-to-call-caregiver-help, head 61a2236): live guide evanston-who-to-call gains Help for you, the caregiver (IDoA Caregiver Resource Centers; …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -13576,7 +13594,9 @@
     "verification:ops/reviews/live/medicare-home-health-care.md",
     "verification:ops/reviews/live/evanston-who-to-call.md",
     "verification:ops/reviews/live/medicare-home-health-care.md",
-    "pr:162"
+    "pr:162",
+    "verification:ops/reviews/live/evanston-who-to-call.md",
+    "pr:161"
    ],
    "productive_min": 3,
    "current": {
