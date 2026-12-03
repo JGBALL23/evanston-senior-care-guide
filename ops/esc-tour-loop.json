@@ -13052,7 +13052,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd49BhSq5BA8C72iLR",
-   "utc": "2026-12-03T03:12Z",
+   "utc": "2026-12-03T03:13Z",
    "since_utc": "2026-12-03T02:27Z",
    "productive_min": 47,
    "deliverables": [
@@ -23721,6 +23721,78 @@
      "run": "cse_014eaiSd49BhSq5BA8C72iLR",
      "added": 0,
      "result": "Read 3 Dec 2026: W3C WAI 'What's New in WCAG 2.2' (new AA criteria include 2.4.11 Focus Not Obscured (Minimum) and 2.5.8 Target Size (Minimum), targets 'at least 24 by 24 CSS pixels' with spacing, equivalent, inline, user-agent and essential exceptions). Ran axe-core 4.10.2 (cdnjs, pinned) in the session's Chromium, iPhone 13 profile, tags wcag2a, wcag2aa, wcag21aa, wcag22aa (target-size included), on the live home page, /assisted-living-evanston/, does-medicare-pay-for-senior-care and illinois-benefit-access-program (each with ?ref=walk-1203, own visits): 0 violations on all four. Automated …"
+    },
+    {
+     "id": "F155",
+     "priority": 3,
+     "lever": "company: senior-building service coordi…",
+     "question": "LEARN. COMPANY (field not yet read: service coordination in subsidized senior buildings). Read Catholic Charities of the Archdiocese of Chicago's Service Coordination page and its list of buildings: does it place service coordinators in Evanston or Skokie senior buildings (HACC's Perlman or Walchirk, or others), what they do when a resident needs more care, and is there a published route for free resources?",
+     "evidence": "F153 (3 Dec): HACC's Evanston senior building pages name no coordinator; search results of 3 Dec show Catholic Charities runs senior-care service coordination in Cook County.",
+     "output": "A verdict (act with one prepared text for the operator, watch or drop).",
+     "why": "High intent: coordinators see the moment independent living stops being enough, in Evanston buildings.",
+     "status": "open",
+     "added_utc": "2026-12-03T03:13Z",
+     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR"
+    },
+    {
+     "id": "F156",
+     "priority": 3,
+     "lever": "teacher: NN/g on long mobile pages",
+     "question": "LEARN. TEACHER (field not yet read: long-form reading on phones). Read Nielsen Norman Group's articles on mobile content (e.g. 'Mobile Content Is Twice as Difficult' and its guidance on in-page navigation or accordions for long pages). Our Medicare guide is 35 phone screens long and the cost guide 15 (phone walk, 3 Dec). What does the research say a reader needs on a page that long, and does any of our long guides lack it?",
+     "evidence": "ops/research/path-to-tour-2026-12-03.md: does-medicare-pay-for-senior-care 34.8 screens, va-caregiver 17.4, cost 15.0 on an iPhone 13; no note has read mobile long-form research.",
+     "output": "Note; one fix PR (BUILD WHAT YOU FIND, outside elements changed in 28 days) or 'nothing to apply'.",
+     "why": "A reader lost 20 screens into a guide never reaches its next step.",
+     "status": "open",
+     "added_utc": "2026-12-03T03:13Z",
+     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR"
+    },
+    {
+     "id": "F157",
+     "priority": 3,
+     "lever": "company: AARP Tax-Aide sites",
+     "question": "LEARN. COMPANY (field not yet read: volunteer tax preparation for older adults). Read AARP Foundation Tax-Aide's site locator and pages for Evanston and Skokie sites (library, Levy Center): when they run, who comes, and whether sites accept free resource handouts from outside groups. Could the who-to-call sheet be offered there in the 2027 season?",
+     "evidence": "No note has read tax-preparation sites; older Evanston residents and the adult children who drive them meet volunteers there every February to April; who-to-call sheet live since 1 Dec.",
+     "output": "A verdict (act with one prepared text, watch with the season date, or drop).",
+     "why": "Reach: a seasonal, trusted place where older adults and their families sit with a volunteer.",
+     "status": "open",
+     "added_utc": "2026-12-03T03:13Z",
+     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR"
+    },
+    {
+     "id": "F158",
+     "priority": 3,
+     "lever": "teacher: Article structured data rules",
+     "question": "LEARN. TEACHER (field not yet read: Google's Article structured data documentation). Read Google Search Central's 'Article structured data' page: recommended properties (headline, image with sizes, datePublished, dateModified, author with url). Check our guides' JSON-LD against it with a script over _dist: does any recommended property miss or disagree with the page (e.g. image absent though a share card exists)?",
+     "evidence": "Guides carry Article JSON-LD (build-guides.py article_jsonld); share cards exist for most guides since 1-2 Dec; no note has checked the JSON-LD against Google's own list.",
+     "output": "Note; one fix PR (BUILD WHAT YOU FIND) or 'nothing to apply' with the counts.",
+     "why": "Correct structured data helps Google show the guide with its image and date, which lifts clicks at the same rank.",
+     "status": "open",
+     "added_utc": "2026-12-03T03:13Z",
+     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR"
+    },
+    {
+     "id": "F159",
+     "priority": 3,
+     "lever": "company: outpatient physical therapy",
+     "question": "LEARN. COMPANY (field not yet read: outpatient physical therapy clinics). Read the public pages of two outpatient physical therapy or fall-prevention clinics in Evanston: whom they treat after a fall or hospital stay, whether they publish patient or caregiver resources, and any route for outside free resources. Could the who-to-call sheet or the falls-related guide help their patients' families?",
+     "evidence": "No note has read therapy clinics; a fall and the rehab after it is a common trigger for a move; the site has fall and rehab guides (rehab-hospital-or-nursing-home-rehab-medicare).",
+     "output": "A verdict (act with one prepared text, watch or drop).",
+     "why": "High intent: families of a parent in rehab after a fall are deciding what comes next.",
+     "status": "open",
+     "added_utc": "2026-12-03T03:13Z",
+     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR"
+    },
+    {
+     "id": "F160",
+     "priority": 3,
+     "lever": "teacher: checklist design research",
+     "question": "LEARN. TEACHER (field not yet read: checklist design in medicine). Read the published abstract and the WHO materials of Haynes et al. 2009 (NEJM, the Surgical Safety Checklist study) and WHO's own Surgical Safety Checklist page on how its checklist is built (pause points, few items, read aloud). Does our printed tour checklist follow those design rules (short, grouped by moment, items that are easy to miss)?",
+     "evidence": "The tour checklist PDF is the site's main printable (I04 inspection 1 Dec: one page, legible); no note has read checklist-design research.",
+     "output": "Note; one change to the checklist by review PR (outside the 28-day rule) or 'nothing to apply'.",
+     "why": "A checklist families actually use on a tour is the guide's most direct link to visits.",
+     "status": "open",
+     "added_utc": "2026-12-03T03:13Z",
+     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
