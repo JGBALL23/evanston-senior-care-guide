@@ -12589,6 +12589,215 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "how-long-to-move-into-assisted-living-illinois",
+        "bridge": ("Knowing the steps tells you how a move into assisted living is "
+                   "scheduled. It does not tell you whether assisted living is the "
+                   "level of care your parent needs now."),
+        "reviewed": "2026-12-03",
+        "title": "How Long Does It Take to Move Into Assisted Living in Illinois?",
+        "h1": "How long does it take to move a parent into assisted living in Illinois? The steps that set the pace",
+        "desc": ("The steps Illinois requires before a move into assisted living: "
+                 "who the community can accept, the physician&rsquo;s assessment, the "
+                 "service plan and the contract."),
+        "intent": "how long does it take to get a parent into assisted living Illinois steps admission",
+        "answer": ("<strong>The Illinois rules on admission to a licensed assisted "
+                   "living community do not set a number of days. They set what must "
+                   "happen first: a comprehensive assessment of your parent, a written "
+                   "service plan agreed with the community, and a contract.</strong> "
+                   "IDPH&rsquo;s rule says the assessment is completed no more than 120 "
+                   "days before admission and must reflect your parent&rsquo;s condition "
+                   "at the time of admission, and that it is the resident&rsquo;s or "
+                   "their representative&rsquo;s responsibility to have it completed. "
+                   "So the pace is set mostly by how soon that assessment can be done, "
+                   "and by whether the community can serve your parent&rsquo;s needs at "
+                   "all."),
+        "sources": srcs("ilcs_al_15_cur", "ilcs_al_75_cur", "iac_al_4000", "iac_295_4010",
+                        "iac_al_2030", "hfs_slf"),
+        "body": [
+            ("Who this page covers", [
+                "<p>This page is about assisted living and shared housing "
+                "establishments licensed under the Illinois Assisted Living and "
+                "Shared Housing Act, and about the rules the Illinois Department of "
+                "Public Health (IDPH) has written for them.</p>",
+                "<p>Two other moves work differently. Supportive Living is a separate "
+                "program: the Illinois Department of Healthcare and Family Services "
+                "(HFS) describes it as an affordable assisted living model it "
+                "administers for people 65 or older, or 22 to 64 with physical "
+                "disabilities, who would otherwise need nursing facility care. "
+                '<a href="/guides/illinois-supportive-living-program/">The Supportive '
+                "Living guide</a> explains it. A move into a nursing home has its own "
+                "state screening, explained in "
+                '<a href="/guides/illinois-nursing-home-preadmission-screening/">the '
+                "guide to nursing home pre-admission screening</a>.</p>"
+            ]),
+            ("Step 1: can the community serve your parent?", [
+                "<p>The Act says no one may be accepted, or stay, if the community "
+                "cannot provide or secure appropriate services, if the person needs a "
+                "level or type of service the community is not licensed for or does "
+                "not provide, or if it does not have enough staff with the right "
+                "skills to provide those services.</p>",
+                "<p>The Act also lists people who may not be accepted. Among them, a "
+                "person who:</p>"
+                '<ul class="res__list">'
+                "<li>poses a serious threat to themselves or to others;</li>"
+                "<li>needs total assistance with 2 or more activities of daily "
+                "living;</li>"
+                "<li>needs more than one paid caregiver at a time to help with an "
+                "activity of daily living;</li>"
+                "<li>needs more than minimal assistance to move to a safe area in an "
+                "emergency;</li>"
+                "<li>needs treatment of stage 3 or stage 4 decubitus ulcers (pressure "
+                "sores);</li>"
+                "<li>needs intravenous therapy or feedings, gastrostomy feedings, "
+                "sterile wound care or routine insulin injections, unless they give "
+                "these themselves or a licensed health care professional gives them; "
+                "for intravenous therapy or feedings, gastrostomy feedings and sterile "
+                "wound care, the Act says that professional may not be employed by the "
+                "community&rsquo;s owner or operator or a company related to them "
+                "(residents under a life care contract at a campus with both assisted "
+                "living and a skilled nursing facility are an exception);</li>"
+                "<li>needs 5 or more skilled nursing visits a week for 3 weeks in a row or more, "
+                "unless a physician certifies the treatment as temporary and for "
+                "rehabilitation.</li></ul>",
+                "<p>The list has more items, and the Act sets an exception to some of "
+                "them for people with quadriplegia, paraplegia, neuromuscular "
+                "diseases or other chronic diseases and conditions defined by IDPH "
+                "rule who can communicate their needs and do not need help with "
+                "complex medical problems, where the community can accommodate them. "
+                "The Act&rsquo;s bar on severe mental illness says it does not mean "
+                "Alzheimer&rsquo;s disease and other forms of dementia; "
+                '<a href="/guides/illinois-memory-care-assisted-living/">the memory '
+                "care guide</a> explains the further rules for dementia care.</p>",
+                "<p>What this means for the timeline: tell each community you tour "
+                "about every treatment your parent needs, and ask whether it can "
+                "provide or secure each one, before you book the assessment. For "
+                "intravenous therapy or feedings, gastrostomy feedings or sterile wound "
+                "care that your parent does not give themselves, ask who outside the "
+                "community will give it, unless your parent is moving in under a life "
+                "care contract at a campus with both assisted living and a skilled "
+                "nursing facility.</p>"
+            ]),
+            ("Step 2: the comprehensive assessment", [
+                "<p>Under the Act, before admission a comprehensive assessment of your "
+                "parent&rsquo;s physical, cognitive and psychosocial condition is "
+                "completed by a physician, a physician assistant or an advanced "
+                "practice registered nurse. IDPH&rsquo;s rule on the assessment, last "
+                "amended in 2004, still names only a physician, so ask the community "
+                "which clinicians it accepts.</p>",
+                "<p>IDPH&rsquo;s rule adds:</p>"
+                '<ul class="res__list">'
+                "<li>the assessment is completed no more than 120 days before "
+                "admission, and at the time of admission it must reflect your "
+                "parent&rsquo;s current condition;</li>"
+                "<li>it includes documentation of the presence or absence of "
+                "tuberculosis infection, under the state&rsquo;s Control of "
+                "Tuberculosis Code;</li>"
+                "<li>it is the responsibility of the resident or their representative "
+                "to have the assessment completed;</li>"
+                "<li>the community may use its own tools to evaluate residents, but "
+                "its own evaluation does not replace the required assessment.</li>"
+                "</ul>",
+                "<p>What this means for the timeline: the assessment can be done while "
+                "you are still deciding, as long as it is within 120 days of the move "
+                "and still reflects your parent&rsquo;s condition when they move in. "
+                "Ask the community for the form it wants completed, and ask your "
+                "parent&rsquo;s clinician how the tuberculosis documentation will be "
+                "done.</p>"
+            ]),
+            ("Step 3: the service plan", [
+                "<p>Based on the assessment and the community&rsquo;s own "
+                "evaluation, a written service plan is developed and agreed by the "
+                "community and your parent. IDPH&rsquo;s rule says it is developed "
+                "by:</p>"
+                '<ul class="res__list">'
+                "<li>your parent, their representative or anyone your parent asks to "
+                "take part;</li>"
+                "<li>the manager or the manager&rsquo;s designee;</li>"
+                "<li>a registered nurse, if your parent will receive nursing services "
+                "or medication administration, or is unable to direct their own "
+                "care.</li></ul>",
+                "<p>Everyone involved signs and dates it. It covers the help your "
+                "parent will get with activities of daily living, the amount, type "
+                "and frequency of health-related services, the staff responsible, "
+                "any risk being negotiated, and whether your parent needs medication "
+                "reminders, supervision of medication they take themselves, or "
+                "medication administration. The service plan is the basis for the "
+                "contract. Your parent may refuse services the assessment would "
+                "suggest, if they have been given clear information about the risks "
+                "and benefits and the choice does not put other residents or staff at "
+                "risk; the risks of refusing are written into the plan.</p>",
+                "<p>Under the Act, your parent and their representative can ask for a "
+                "copy of the most recent assessment, any supplemental assessment the "
+                "community made, and the service plan.</p>"
+            ]),
+            ("Step 4: the contract", [
+                "<p>IDPH&rsquo;s rule lists what every contract must include. Among "
+                "the items a family reads before signing:</p>"
+                '<ul class="res__list">'
+                "<li>the base rate and the services it covers;</li>"
+                "<li>any additional services for an additional fee, and the fee "
+                "schedules for them;</li>"
+                "<li>the amount and purpose of every fee, charge and deposit, "
+                "including any charge for days your parent is away, and the refund "
+                "policy;</li>"
+                "<li>the admission and residency termination criteria;</li>"
+                "<li>the community&rsquo;s complaint process, with notice of the "
+                "Department on Aging&rsquo;s Senior Helpline and the Long-Term Care "
+                "Ombudsman Program;</li>"
+                "<li>at least 30 days&rsquo; written notice before any fee or charge "
+                "changes, except an increase for a resident whose service needs "
+                "change, as documented in the service plan.</li></ul>",
+                "<p>The contract must also include a statement that &ldquo;medical "
+                "assistance under Article V or Article VI of the Illinois Public Aid "
+                "Code is not available for payment for services provided in an "
+                "establishment&rdquo;. In Supportive Living, by contrast, HFS&rsquo;s "
+                "fact sheet says that for a resident covered under Medicaid, Medicaid "
+                "pays the remainder of the cost of care after the resident&rsquo;s own "
+                "share.</p>",
+                "<p>A copy of the contract must be given to your parent or their "
+                "representative, and any change to it is made in writing and signed "
+                "by both parties.</p>"
+            ]),
+            ("What makes it faster or slower", [
+                '<ol class="res__list">'
+                "<li><strong>A shortlist that fits.</strong> Ask each community, in "
+                "writing, whether it can provide or secure every service your parent "
+                "needs (Step 1). A no after the assessment costs the most time.</li>"
+                "<li><strong>The assessment appointment.</strong> Book it once you "
+                "have a shortlist; it counts for up to 120 days if it still reflects "
+                "your parent&rsquo;s condition at the move, and it is your "
+                "parent&rsquo;s or their representative&rsquo;s responsibility to get "
+                "it done (Step 2).</li>"
+                "<li><strong>The people at the service plan meeting.</strong> Your "
+                "parent, their representative, the manager and, where needed, a "
+                "registered nurse all sign it (Step 3).</li>"
+                "<li><strong>The contract and fee schedules.</strong> Ask for them "
+                "before the move date, not on it, so questions about charges do not "
+                "hold up the move (Step 4). "
+                '<a href="/guides/assisted-living-quote-checklist-illinois/">Is this '
+                "assisted living quote complete?</a> lists what to ask for in "
+                "writing.</li>"
+                "<li><strong>How it will be paid for.</strong> A licensed assisted "
+                "living contract says Medicaid is not available to pay; if your parent "
+                "will need Medicaid, Supportive Living is the assisted-living-style "
+                "program Medicaid can pay toward. HFS&rsquo;s fact sheet says each "
+                "Medicaid-eligible Supportive Living resident must have income equal to "
+                "or greater than "
+                "the current SSI and contributes all but $120 a month to the provider "
+                "for lodging and meals; "
+                '<a href="/guides/illinois-supportive-living-program/">the Supportive '
+                "Living guide</a> explains the rest.</li></ol>"
+            ]),
+            ("Before you tour", [
+                "<p>The free tour checklist lists what to look at and ask on each "
+                'visit: <a href="/downloads/senior-living-tour-checklist.pdf">download '
+                "the tour checklist (PDF)</a>. If you are not yet sure assisted living "
+                'is the right level of care, <a href="/">the six-question assessment</a> '
+                "is a place to start.</p>"
+            ])
+        ]
+    },
 ]
 
 
@@ -12875,10 +13084,14 @@ RELATED = {
     "check-illinois-inspection-records": [
         "illinois-care-facility-complaint",
         "illinois-assisted-living-involuntary-move-out",
-        "illinois-memory-care-assisted-living"],
+        # 2026-12-03 (ESCG worker, ACQ-393): the move-in steps guide replaces
+        # the memory care guide here (memory care keeps 5 inbound).
+        "how-long-to-move-into-assisted-living-illinois"],
     "levels-of-senior-care-explained": [
         "independent-living-evanston",
-        "illinois-memory-care-assisted-living",
+        # 2026-12-03 (ESCG worker, ACQ-393): the move-in steps guide replaces
+        # the memory care guide here (memory care keeps 4 inbound).
+        "how-long-to-move-into-assisted-living-illinois",
         "illinois-life-plan-contracts"],
     "illinois-community-care-program": [
         "illinois-money-management-program",
@@ -13121,6 +13334,10 @@ RELATED = {
         "illinois-parent-refuses-to-move-guardianship",
         "dementia-evaluation-parent-illinois",
         "home-care-or-assisted-living-illinois"],
+    "how-long-to-move-into-assisted-living-illinois": [
+        "assisted-living-quote-checklist-illinois",
+        "illinois-supportive-living-program",
+        "check-illinois-inspection-records"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -13802,6 +14019,11 @@ CARDS = {
         "Worried about a parent's driving in Illinois?",
         "Since July 2026 close family can ask the Secretary of State to review a "
         "driver; what follows, and the renewal rules at 79, 81 and 87."),
+    "how-long-to-move-into-assisted-living-illinois": (
+        "Checking a community",
+        "How long does it take to move a parent into assisted living?",
+        "The steps Illinois sets before a move: who a community can accept, the "
+        "assessment, the service plan and the contract."),
 }
 
 
