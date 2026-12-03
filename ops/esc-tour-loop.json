@@ -14231,9 +14231,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScRfyH4YksxzjLfbN7",
-   "utc": "2026-12-03T10:13Z",
+   "utc": "2026-12-03T10:14Z",
    "since_utc": "2026-12-03T09:45Z",
-   "productive_min": 17,
+   "productive_min": 18,
    "deliverables": [
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md"
@@ -19985,6 +19985,17 @@
     {
      "utc": "2026-12-03T10:14Z",
      "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "key": "frontier-f295",
+     "avenue": "frontier",
+     "lane": "search",
+     "candidates": 0,
+     "added": 0,
+     "result": "3 Dec 2026: read Google's 'Provide a site name to Google Search'; main 8bf3790 home page has WebSite structured data (name, url), og:site_name equal on home and guides, guide titles end with the name. Home title lacks it but is under measurement (PR #81, ACQ-012). alternateName optional. Clean. Note ops/strategy/F295-…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-03T10:14Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
      "key": "frontier-f294",
      "avenue": "frontier",
      "lane": "search",
@@ -21612,17 +21623,6 @@
      "added": 0,
      "result": "Read 3 Dec 2026: W3C WAI 'What's New in WCAG 2.2' (new AA criteria include 2.4.11 Focus Not Obscured (Minimum) and 2.5.8 Target Size (Minimum), targets 'at least 24 by 24 CSS pixels' with spacing, equivalent, inline, user-agent and essential exceptions). Ran axe-core 4.10.2 (cdnjs, pinned) in the session's Chromium, i…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T03:08Z",
-     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
-     "key": "frontier-f153",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: Housing Authority of Cook County property page for Victor Walchirk Apartments (Evanston Senior Redevelopment; 'Independent Senior Living'; income limits per HUD; amenities and an on-site manager; 'Elderly Safe At Home Program' for crime prevention); search results naming HACC's Jane R. Perlman Apartme…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -27556,9 +27556,14 @@
      "evidence": "Keyword search 3 Dec 2026: no question names sitelinks or site names; F04/F163 read structured data for articles and breadcrumbs.",
      "output": "One fix as a review PR (home page structured data or title), or 'clean' with what was checked.",
      "why": "A recognisable name beside a result is a reason to click it; it costs nothing if it is missing.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T10:10Z",
-     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T10:14Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "added": 0,
+     "result": "3 Dec 2026: read Google's 'Provide a site name to Google Search'; main 8bf3790 home page has WebSite structured data (name, url), og:site_name equal on home and guides, guide titles end with the name. Home title lacks it but is under measurement (PR #81, ACQ-012). alternateName optional. Clean. Note ops/strategy/F295-site-name.md."
     },
     {
      "id": "F296",
