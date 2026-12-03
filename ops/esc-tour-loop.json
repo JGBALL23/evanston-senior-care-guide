@@ -12749,8 +12749,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdG4YwCJNGLfCF2J8k",
-   "utc": "2026-12-03T00:10Z",
-   "since_utc": "2026-12-03T00:10Z"
+   "utc": "2026-12-03T00:12Z",
+   "since_utc": "2026-12-03T00:10Z",
+   "productive_min": 2
   },
   "monitor": {
    "last_utc": "2026-12-02T17:13Z"
@@ -18198,6 +18199,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T00:11Z",
+     "run": "cse_014eaiSdG4YwCJNGLfCF2J8k",
+     "key": "frontier-f110",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "Read 3 Dec 2026 (rendered in a browser; F65 could not read either site). Downtown Evanston (downtownevanston.org: home, Living Here, Get Healthy, New Event Submission, New Business Submission, December e-newsletter on mailchi.mp): the only free submission routes are events held downtown and new downtown businesses; th…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T00:09Z",
      "run": "cse_014eaiSefhcnKu5jfAwCB111",
      "key": "frontier-f109",
@@ -19811,17 +19823,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 1 Dec 2026: influenceatwork.com 7 Principles of Persuasion (Cialdini's firm); live home page, assessment result and tour form, the Medicare guide and checklist link (from this session's S01, S03, S07 walks); scoreboard 22-30 Nov; map T1 and frontier F04. Mapped the seven levers: reciprocity, consistency, liking a…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-01T00:28Z",
-     "run": "cse_014eaiScovS4XD9jwFboYvDL",
-     "key": "frontier-s15",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "Read 1 Dec 2026: 'Personal Decisionmaking Styles and Long-Term Care Choices' (PMC4193628, full text: 63 older people and 56 relatives; four styles: Scramblers after a hospital crisis, Reluctant Consenters, Wake-Up Call after a near miss, Advance Planners; Scramblers' relatives lacked understanding of care types, openi…",
      "verdict": "watch"
     }
    ],
@@ -22595,9 +22596,14 @@
      "evidence": "F65 (business associations) dropped on its own question; PJ08's Evanston-area pool was used up on 2 Dec 2026; a newsletter submission route was not checked.",
      "output": "A verdict per organization (act with one prepared text, watch or drop).",
      "why": "LEARN.md: reach every second cycle.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T00:08Z",
-     "added_by": "cse_014eaiSefhcnKu5jfAwCB111"
+     "added_by": "cse_014eaiSefhcnKu5jfAwCB111",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T00:11Z",
+     "run": "cse_014eaiSdG4YwCJNGLfCF2J8k",
+     "added": 0,
+     "result": "Read 3 Dec 2026 (rendered in a browser; F65 could not read either site). Downtown Evanston (downtownevanston.org: home, Living Here, Get Healthy, New Event Submission, New Business Submission, December e-newsletter on mailchi.mp): the only free submission routes are events held downtown and new downtown businesses; the newsletter carries downtown events and shopping; no resident or senior resource listing. DROP. Evanston Chamber (evchamber.com sitemap, Community Guide, News & Announcements, Resources, Advertising Opportunities): News & Announcements are posts by member organizations; the Comm…"
     },
     {
      "id": "F111",
