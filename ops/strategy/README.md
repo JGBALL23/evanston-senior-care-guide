@@ -187,3 +187,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F384 (3 Dec 2026): Evanston Public Library resource listing criteria; drop (the community organizations directory still answers 404, as on 22 Nov under D10; epl.org/directory is the staff directory; the 'Evanston Care Network' page is gone, 404).
 - F380 (3 Dec 2026): Bing coverage; act (DuckDuckGo/Bing show none of the site's pages, even for its own name; evidence added to S10/S8 for the next package's decision).
 - F385 (3 Dec 2026): Cialdini, unity; drop (influenceatwork.com lists unity without an account of it; the only honest shared identity, working in Evanston, is already in every disclosure; anything more needs a personal fact from Joseph that F358 judged not worth his minute).
+- F536 struggling moment (Moesta), 3 Dec 2026: act, ACQ-532 belongings guide

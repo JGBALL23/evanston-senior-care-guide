@@ -1171,6 +1171,25 @@
    "not_before": "28 days after the guide went live (3 Dec 2026)",
    "score": 8.0,
    "found_utc": "2026-12-03T20:52Z"
+  },
+  {
+   "id": "ACQ-532",
+   "task": "Build a guide: moving a parent into assisted living in Evanston: what to do with the furniture and belongings that will not fit (what the City of Evanston offers for bulk items, donation and recycling; the federal tax rule on donated household goods from irs.gov; questions to ask the community about what the apartment includes). Sources from allowed hosts only (cityofevanston.org, irs.gov, illinois.gov); no business named or recommended. Review PR against main from claude/<name> if cityofevanston.org is cited (drafts' gate does not list it), otherwise on drafts.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "frontier-F536-belongings-before-move",
+   "evidence": "Study F536 (3 Dec 2026): Bob Moesta's own account (Demand-Side Sales 101, as quoted on Commoncog's case page; his Business of Software talk transcript) of downsizing buyers who would not move until the question of their belongings (a dining table) was answered: anxiety and habit outweighed push and pull. Families ask it in public: national caregiver Q&A forum threads on how much furniture to take to an assisted living or independent living studio and how to move a parent's things in a week (read 3 Dec 2026). No live or drafts guide mentions belongings, furniture or downsizing (grep 3 Dec 2026).",
+   "expected_tour_acquisition_value": "Removes one of the anxieties that stops a family from moving a parent at all; leads to the move-timing guide and the tour path.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "priority": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "guide built with every check passing and an independent reader review queued, or a verdict that the allowed sources do not carry it",
+   "score": 3.0,
+   "status": "ready",
+   "found_utc": "2026-12-03T21:25Z"
   }
  ],
  "completed": [
@@ -15140,7 +15159,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfEfm9MzbAfED8dBmW",
-   "utc": "2026-12-03T21:22Z",
+   "utc": "2026-12-03T21:25Z",
    "since_utc": "2026-12-03T21:03Z",
    "productive_min": 13,
    "deliverables": [
@@ -21187,6 +21206,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T21:25Z",
+     "run": "cse_014eaiSfEfm9MzbAfED8dBmW",
+     "key": "frontier-f536",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "Read 3 Dec 2026: Moesta's Business of Software talk transcript (forces section), Commoncog case page quoting Demand-Side Sales 101 on downsizing condo buyers (belongings/dining table as the anxiety), Moesta's Intercom podcast interview; forum threads on furniture for an assisted living move; grep of main and drafts gu…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T21:18Z",
      "run": "cse_014eaiSfEfm9MzbAfED8dBmW",
      "key": "channels-dementia-friendly-evanston-wandering-guide",
@@ -22819,17 +22849,6 @@
      "candidates": 1,
      "added": 1,
      "result": "3 Dec 2026: drafts e09c8d4 against main 8bf3790 and ops/reviews/: selling-parents-house-illinois-medicaid (drafts 215a81f, built by the 6 AM routine 3 Dec) is the only drafts page not on main without a review packet. Added ACQ-505 review:selling-parents-house-illinois-medicaid, worked by an independent reader agent in…"
-    },
-    {
-     "utc": "2026-12-03T18:16Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f391",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: Christensen Institute JTBD theory page (milkshake jobs, competition = bananas and bagels); HBSWK 403, HBR paywalled; S10 not repeated. Live first screens (iPhone 13): hospital-discharge-not-safe-to-go-home and medicare-fast-appeal open with the action and the deadline; Medicare pay guide gives post-ho…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -32823,6 +32842,83 @@
      "run": "cse_014eaiSb72GzXhyLeuuoMkKW",
      "added": 0,
      "result": "Read 3 Dec 2026: search for 2027 senior/health fairs (Evanston, Skokie, Wilmette), event listing for Evanston/Skokie Senior Expo (8 Oct 2026; no terms), RoundTable Aging Well Expo article (429; snippet: $250 vendor table), own notes S05/L22 (2027 Aging Well Expo 7 May, vendor form; L22a already owner). WATCH: no free bag-insert or unstaffed option found; a table needs money and presence; reopens when 2027 vendor terms appear (by March 2027). Note ops/strategy/F535-senior-fairs-2027.md."
+    },
+    {
+     "id": "F536",
+     "priority": 3,
+     "lever": "teacher: Moesta, struggling moment",
+     "question": "LEARN. TEACHER (not yet read in a note: Bob Moesta, 'Demand-Side Sales 101', the 'struggling moment', read in his own published writing or the publisher's excerpt; say which part). Which of our live guides meets a family at a struggling moment (a parent who fell, went missing, was discharged) and does its first screen name that moment in the family's words and offer the next small step? Change one first line or one next-step sentence on a live page, or record 'nothing to apply' with why.",
+     "evidence": "grep of ops/strategy and the loop file for 'Demand-Side' and 'struggling moment': 0 (3 Dec 2026). The guide on a parent with dementia who goes missing (PR #171, 3 Dec) is built around such a moment.",
+     "output": "The note in ops/strategy/; one live-page change on a review branch, or 'nothing to apply' with why.",
+     "why": "LEARN.md step 5: six questions open; owner, 3 Dec 2026: study and apply the same session.",
+     "status": "explored",
+     "added_utc": "2026-12-03T21:23Z",
+     "added_by": "cse_014eaiSfEfm9MzbAfED8dBmW",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T21:25Z",
+     "run": "cse_014eaiSfEfm9MzbAfED8dBmW",
+     "added": 1,
+     "result": "Read 3 Dec 2026: Moesta's Business of Software talk transcript (forces section), Commoncog case page quoting Demand-Side Sales 101 on downsizing condo buyers (belongings/dining table as the anxiety), Moesta's Intercom podcast interview; forum threads on furniture for an assisted living move; grep of main and drafts guides (no guide on belongings). Applied: ACQ-532, a guide on what to do with a parent's belongings before a move, through the gate. Note ops/strategy/F536-struggling-moment.md."
+    },
+    {
+     "id": "F537",
+     "priority": 3,
+     "lever": "company: library one-to-one bookings",
+     "question": "LEARN. COMPANY (local, a booked one-to-one visit): walk the Evanston Public Library's public pages for booking a one-to-one appointment with a librarian (or the nearest equivalent it publishes) as an adult child would: how it names the appointment, what it asks first, what it says happens next and how fast. Which one mechanism could make our own next step to a tour clearer, within the tour-form rules?",
+     "evidence": "grep 'Book a Librarian' 0 in ops/strategy and the loop file (3 Dec 2026); notes read libraries as places to leave material, not as models of a booked visit.",
+     "output": "The note in ops/strategy/; one change on a review branch or a proposal, or 'nothing to apply' with why.",
+     "why": "LEARN.md: companies that win a booked visit; at least one in three from a field not yet touched.",
+     "status": "open",
+     "added_utc": "2026-12-03T21:23Z",
+     "added_by": "cse_014eaiSfEfm9MzbAfED8dBmW"
+    },
+    {
+     "id": "F538",
+     "priority": 3,
+     "lever": "teacher: Dan Heath, Upstream",
+     "question": "LEARN. TEACHER (Dan Heath, 'Upstream', the chapter on finding the people in a position to see a problem early, read in the author's own excerpt or talk text; say which part). Who sees an Evanston family's senior-care problem before the family searches (pharmacists, building managers, faith staff, primary care offices) and which of them has a published route for a sourced sheet such as the who-to-call printable?",
+     "evidence": "grep 'Upstream' 0 in ops/strategy notes (3 Dec 2026). Reach is the bottleneck (S11); 17 qualified visitors in 7 days, 12 from Facebook.",
+     "output": "The note in ops/strategy/; a prepared handoff for one route with a published contact, or 'nothing to apply' with why.",
+     "why": "Reach is the bottleneck (S11). LEARN.md step 5.",
+     "status": "open",
+     "added_utc": "2026-12-03T21:23Z",
+     "added_by": "cse_014eaiSfEfm9MzbAfED8dBmW"
+    },
+    {
+     "id": "F539",
+     "priority": 3,
+     "lever": "company: veterinary end-of-life consults",
+     "question": "LEARN. COMPANY (outside senior living, a rare hard family decision): walk the public pages of two veterinary practices in or near Evanston that offer a quality-of-life or end-of-life consultation: how they name the first conversation, how they lower its weight, what they say happens after a request. Which honest mechanism fits our tour path, within the tour-form rules?",
+     "evidence": "grep 'veterinar' 0 in ops/strategy notes (3 Dec 2026); a field the notes have not touched.",
+     "output": "The note in ops/strategy/; one change on a review branch or a proposal, or 'nothing to apply' with why.",
+     "why": "LEARN.md: at least one in three from a field the notes have not touched.",
+     "status": "open",
+     "added_utc": "2026-12-03T21:23Z",
+     "added_by": "cse_014eaiSfEfm9MzbAfED8dBmW"
+    },
+    {
+     "id": "F540",
+     "priority": 3,
+     "lever": "teacher: Granovetter, weak ties",
+     "question": "LEARN. TEACHER (Mark Granovetter, 'The Strength of Weak Ties', the 1973 paper's own text or abstract; say which part). Information about a new option travels through acquaintances more than close friends. Which of our prepared post texts or emails asks the reader to pass the page to someone outside their close circle, and what honest one-line change would make that easier?",
+     "evidence": "grep 'Granovetter' 0 in ops/strategy and the loop file (3 Dec 2026). Reach is the bottleneck (S11).",
+     "output": "The note in ops/strategy/; one post text or proposal changed, or 'nothing to apply' with why.",
+     "why": "Reach is the bottleneck (S11). LEARN.md step 5.",
+     "status": "open",
+     "added_utc": "2026-12-03T21:23Z",
+     "added_by": "cse_014eaiSfEfm9MzbAfED8dBmW"
+    },
+    {
+     "id": "F541",
+     "priority": 3,
+     "lever": "company: Medicare plan-finder help path",
+     "question": "LEARN. COMPANY: walk Medicare.gov's own 'get help' paths for a family member (1-800-MEDICARE, SHIP referral, chat) as an adult child helping a parent: what it asks first, what it promises next, and how it hands off to local help. Which one hand-off pattern could our guides use when a family needs a person, not a page?",
+     "evidence": "Medicare guides are the site's top search pages (Search Console read of 2 Dec 2026); no note walks Medicare.gov's help path as a service design (grep 'get help' and '1-800-MEDICARE' in ops/strategy notes, 3 Dec 2026).",
+     "output": "The note in ops/strategy/; one sentence changed on a live Medicare guide on a review branch, or 'nothing to apply' with why.",
+     "why": "LEARN.md step 5; the Medicare guides carry most impressions.",
+     "status": "open",
+     "added_utc": "2026-12-03T21:23Z",
+     "added_by": "cse_014eaiSfEfm9MzbAfED8dBmW"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
