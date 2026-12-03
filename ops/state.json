@@ -2,7 +2,7 @@
   "schema": 1,
   "about": "State for Claude's hourly Evanston Senior Care Guide operator. Public: statuses, venue IDs, tags, times and counts only.",
   "updated_utc": "2026-11-18T23:05Z",
-  "last_run_utc": "2026-12-03T22:23Z",
+  "last_run_utc": "2026-12-03T23:42Z",
   "facebook": {
     "access": {
       "value": "yes",
@@ -549,7 +549,6 @@
     ]
   },
   "log": [
-    "2026-11-28T15:07Z Sat morning lead scan 11 groups 389 posts 0 leads; fb-nsh-1126 and fb-evsk-1125 0/0; no org replies; no post (cap to 29 Nov 15:08Z)",
     "2026-11-28T18:06Z Sat light check: no org replies; cloud 28 Nov 0 genuine visitors, 0 tour requests; scan due 19:10Z",
     "2026-11-28T19:14Z Sat afternoon lead scan 11 groups 241 posts 0 leads",
     "2026-11-28T22:11Z Sat light check: fb-nsh-1126 and fb-evsk-1125 no reactions/comments; no org replies",
@@ -588,14 +587,15 @@
     "2026-12-03T15:18Z Thu morning lead scan 11 groups 264 posts 0 leads; Edgewater review still pending; inbox: 2 auto-replies (out of office) to supervising-session emails, no real org replies",
     "2026-12-03T17:23Z fb-nsh-1203 2h check: still pending admin approval (not declined/removed)",
     "2026-12-03T19:27Z Thu afternoon lead scan 11 groups 247 posts 0 leads; fb-nsh-1203 still pending",
-    "2026-12-03T22:23Z operator: fb-nsh-1203 approved+live (post 1686672792833402); Joseph notified. Engagement wnk/lkf/evsk-1125/evsk-1202 0/0. Next: evening lead scan + nsh 2h check 23:36Z."
+    "2026-12-03T22:23Z operator: fb-nsh-1203 approved+live (post 1686672792833402); Joseph notified. Engagement wnk/lkf/evsk-1125/evsk-1202 0/0. Next: evening lead scan + nsh 2h check 23:36Z.",
+    "2026-12-03T23:42Z operator: evening lead scan 11 groups 255 posts 0 leads; fb-nsh-1203 0/0 at ~1h live. Outreach: Niles senior center + Niles Township already in Sent (no repeat); Skokie Human Services not yet contacted but today's 5 first-contact cap is used (supervising session) -> Fri. 1 new auto-reply: a 1202 recipient has left her org (bounce-equivalent); org's general line offered, no human reply yet."
   ],
   "next_actions": [
-    "Thu ~17:20Z: fb-nsh-1203 approval check (pending) + push link when live",
-    "Thu 19:20Z + 23:30Z: lead scans; evening engagement check",
-    "Fri 4 Dec after 15:10Z: next post (EE Friday rule n/a while its post pending; candidates Wilmette A/C, Lake Forest after 6 Dec)",
+    "Fri ~03:40Z: late lead scan + nsh-1203 engagement",
+    "Fri after 15:00Z: Skokie Human Services first contact if PREFLIGHT passes (cap 5/day)",
+    "Fri post blocked by 5-in-7 cap until lkf-1129 drops 6 Dec 15:19Z; Sat/Sun candidates Wilmette A/C, Lake Forest",
     "Edgewater: post only once participant review clears",
-    "Outreach email is being handled by the supervising session; do not duplicate"
+    "Watch inbox for real org replies (only auto-replies so far)"
   ],
   "one_offs": {
     "pr22": "done: released 2026-11-17T00:54Z. Merged with main (all suites passed: check-guides 1501, test.js 768, inquiry validation 36, checklist-click 30, start-source 21, tour-source 23, paying-nav 314, checklist PDF, publish 32; build reproduces _dist); consent wording, form fields, server code and inquiry payload unchanged; merge commit 1dc0004; Netlify deploy 6afba5a9ea3f94d69014251e (4 functions); live check 33/33 files, 0 problems; also shipped the reviewed #27 and #28",
@@ -716,15 +716,15 @@
   },
   "due": {
     "post_next": "2026-12-04T15:10Z",
-    "fb_checks": "2026-12-03T23:30Z",
-    "lead_scan": "2026-12-03T23:30Z",
+    "fb_checks": "2026-12-04T15:10Z",
+    "lead_scan": "2026-12-04T03:40Z",
     "metrics": "2026-11-19T00:05Z",
     "venues": "2026-12-04T15:00Z",
     "evanston_join_status": "2026-11-19T15:00Z",
     "rollup": "2026-11-19T01:00Z",
     "guides": "no drafts left worth publishing today (two deferred with reasons); next drafts run 18 Nov ~12:02Z",
     "search_console": "2026-11-25T15:00Z",
-    "outreach_next": "2026-12-03T15:00Z"
+    "outreach_next": "2026-12-04T15:00Z"
   },
   "site": {
     "guides_published_1117": 17,
@@ -1408,6 +1408,23 @@
       "tag": "fb-nsh-1203",
       "kind": "group post template B (pending approval)",
       "by": "operator"
+    },
+    {
+      "id": "P-1204-skokie",
+      "type": "email",
+      "status": "pending",
+      "not_before_utc": "2026-12-04T15:00Z",
+      "kind": "first contact, municipal human services (Skokie); verify published address + full PREFLIGHT first",
+      "owner": "operator"
+    },
+    {
+      "id": "B-1202w-left",
+      "type": "email",
+      "status": "blocked",
+      "utc": "2026-12-03T23:42Z",
+      "tag": "em-1202w",
+      "kind": "recipient no longer at org (auto-reply); possible one reply in that thread to the org team after Fri, only if it adds value",
+      "owner": "operator"
     }
   ],
   "measurement_notes": [
