@@ -5098,8 +5098,9 @@ GUIDES = [
                    "person, <strong>$44,533</strong> for two, or "
                    "<strong>$55,500</strong> for three, as stated on the "
                    "Department&rsquo;s own page. Applications are online "
-                   "only, and eligibility can take up to eight weeks to "
-                   "determine."),
+                   "only, from the <a href=\"https://ilaging.illinois.gov/benefitsaccess.html\">"
+                   "Department&rsquo;s Benefit Access page</a>, and "
+                   "eligibility can take up to eight weeks to determine."),
         "sources": srcs("idoa_benefit_access", "idoa_benefit_access_faq",
                         "idoa_benefit_access_ridefree"),
         "body": [
@@ -5164,7 +5165,9 @@ GUIDES = [
             ]),
             ("How to apply, what happens after, and how long it lasts", [
                 "<p>The Department is explicit that the <strong>Benefit "
-                "Access Application must be filed online</strong> &mdash; "
+                "Access Application must be filed online</strong>, from its "
+                "<a href=\"https://ilaging.illinois.gov/benefitsaccess.html\">"
+                "Benefit Access page</a> &mdash; "
                 "&ldquo;Paper applications are not available.&rdquo; A "
                 "married couple living together files one joint application "
                 "reporting combined income, except where one or both live "
