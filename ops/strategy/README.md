@@ -151,3 +151,9 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F263 (3 Dec 2026): home-delivered meal provider; drop (guide live, email text ready, list host judged DROP the same day).
 - F264 (3 Dec 2026): FTC Pass It On; watch (pages 404 here; talk kit has no venue evidence).
 - F265 (3 Dec 2026): City home repair and Handyman programs; act (ACQ-478, who-to-call paragraph from 4 Dec).
+- F266 (3 Dec 2026): Illinois law on short or respite stays in assisted living; drop (Act and rule silent).
+- F267 (3 Dec 2026): Center on Halsted Pride in Aging; watch (no measured demand near Evanston; lists are of affirming providers).
+- F268 (3 Dec 2026): Medicare Advantage extra benefits; drop (top Medicare guide already answers it).
+- F269 (3 Dec 2026): Skokie language communities; watch (no local language-specific program with a route; provider network costs money).
+- F270 (3 Dec 2026): The Conversation Project starter guide; watch (no demand evidence, no allowed-host source).
+- F271 (3 Dec 2026): Evanston Community Foundation; drop (duplicate of F180).
