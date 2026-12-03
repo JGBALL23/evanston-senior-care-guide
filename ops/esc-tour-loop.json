@@ -876,19 +876,19 @@
    "note": "28-day rule: illinois-parent-refuses-to-move-guardianship published 25 Nov 2026; element eligible 23 Dec 2026."
   },
   {
-   "id": "ACQ-505",
-   "task": "Review selling-parents-house-illinois-medicaid under the review rules",
+   "id": "ACQ-506",
+   "task": "Correct selling-parents-house-illinois-medicaid on drafts: apply every required correction (10) and recommended addition (5) in ops/reviews/selling-parents-house-illinois-medicaid.md in one commit under Build's checks; then one verify task by an independent reader.",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:selling-parents-house-illinois-medicaid",
+   "key": "correct:selling-parents-house-illinois-medicaid:r1",
    "priority": 1,
-   "evidence": "drafts 215a81f (3 Dec 2026, built by the 6 AM drafts routine); no packet in ops/reviews/; not on main 8bf3790.",
-   "expected_tour_acquisition_value": "quality gate before publication",
+   "evidence": "ops/reviews/selling-parents-house-illinois-medicaid.md (reader agent, 3 Dec 2026): Verdict publish-ready after corrections; 6 scope defects, 10 corrections, 5 additions.",
+   "expected_tour_acquisition_value": "a house-sale guide for Illinois families deciding how to pay for care becomes publishable without a wrong rule",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/selling-parents-house-illinois-medicaid.md with its counts and verdict",
+   "done_when": "one drafts commit applying all corrections and additions with the five checks passing; packet line 'Corrections applied'; verify task added",
    "status": "ready",
-   "found_utc": "2026-12-03T18:23Z"
+   "found_utc": "2026-12-03T18:28Z"
   }
  ],
  "completed": [
@@ -13608,6 +13608,27 @@
    "lesson": "A ported guide needs two inbound RELATED picks; replace a pick whose guide keeps two or more inbound links, or the build rejects it.",
    "done_utc": "2026-12-03T18:23Z",
    "minutes": 6
+  },
+  {
+   "id": "ACQ-505",
+   "task": "Review selling-parents-house-illinois-medicaid under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:selling-parents-house-illinois-medicaid",
+   "priority": 1,
+   "evidence": "drafts 215a81f (3 Dec 2026, built by the 6 AM drafts routine); no packet in ops/reviews/; not on main 8bf3790.",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/selling-parents-house-illinois-medicaid.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-03T18:23Z",
+   "result": "Independent reader agent reviewed selling-parents-house-illinois-medicaid at drafts 215a81f. Quotation checker: 20 quotations, 17 FOUND, 3 NOT FOUND; 6 cited pages readable. 6 scope defects (for-sale protection has a 6-month frame under 120.380(k)(3); cited rule PDFs are 2012-13 emergency amendments; $17,500 limit not limited to fee-for-service; look-back quotation cut before its condition; lien filing restricted since PA 102-1037; lien release sentence attached to the wrong lien) and 4 other corrections (2 altered quotations, 1 quotation of the guide's own words, an uncited '2026 notice'). 5 recommended additions. Counts: Quotations 20, claims 29, scope defects 6, corrections 10. Verdict: publish-ready after corrections.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/selling-parents-house-illinois-medicaid.md"
+   },
+   "done_utc": "2026-12-03T18:28Z"
   }
  ],
  "blocked": [],
@@ -13618,7 +13639,7 @@
   "picked": "ACQ-502 added (waiting_on_data to 4 Dec 06:00Z); ACQ-501 untouched (4 Dec 06:00Z)",
   "why": "Worked: 31 study blocks (8 act); site absent from Bing/DuckDuckGo found (S10); ACQ-502 queued; stopped: time; resume: next session on F386-F391"
  },
- "last_verified_action": "ACQ-504 done 2026-12-03T18:23Z: Publish batch PR #169 (claude/publish-batch-20261203-1 from main 8bf3790, commit on branch): incontinence-supplies-medicare-medicaid-illinois ported from draft…",
+ "last_verified_action": "ACQ-505 done 2026-12-03T18:28Z: Independent reader agent reviewed selling-parents-house-illinois-medicaid at drafts 215a81f. Quotation checker: 20 quotations, 17 FOUND, 3 NOT FOUND; 6 cited p…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -14527,11 +14548,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T18:28Z",
+   "utc": "2026-12-03T18:29Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 18,
+   "productive_min": 19,
    "deliverables": [
-    "publish_pr:PR #169"
+    "publish_pr:PR #169",
+    "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md"
    ]
   },
   "monitor": {
@@ -20461,6 +20483,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T18:29Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f395",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "Tried 3 Dec 2026: roycemoreschool.org/admissions 404 (Playwright iPhone 13); home page rendered and curled, no admissions/visit/tour/inquiry link readable (script-drawn menu). Watch: blocked by unreadable source; reopens when the admissions address can be read or another local school's visit page substitutes. Note ops…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-03T18:28Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f394",
@@ -22086,17 +22119,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 3 Dec 2026: 38 CFR 71.40(c)(4) on eCFR; live va-caregiver-support-program (main b7e3a41); ROUTINE.md allowed hosts. The guide already gives the formula (GS-4 step 1 locality rate / 12 x 0.625 or 1.00) matching the regulation. The 'pay chart' searcher wants the Chicago-area dollar figure, which only opm.gov prints…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T07:30Z",
-     "run": "cse_014eaiSf5rvWVFd6tEHYDWnu",
-     "key": "frontier-f249",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "3 Dec 2026: medicareinteractive.org answer pages (long-term care overview, assisted living) return 403 with a bot challenge to curl and WebFetch; a headless-browser read was refused by this session's permission check (not retried). A web search for the query shows the same answer everywhere (Original Medicare does not…",
      "verdict": "watch"
     }
    ],
@@ -29703,9 +29725,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'roycemore' appears once, only as a place name, never as an admissions path studied.",
      "output": "A candidate change under the live-page and PJ05 rules, or 'not applied'.",
      "why": "Local schools win visits from the same Evanston families, on the same streets.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T18:25Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T18:29Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 0,
+     "result": "Tried 3 Dec 2026: roycemoreschool.org/admissions 404 (Playwright iPhone 13); home page rendered and curled, no admissions/visit/tour/inquiry link readable (script-drawn menu). Watch: blocked by unreadable source; reopens when the admissions address can be read or another local school's visit page substitutes. Note ops/strategy/F395-school-admissions.md."
     },
     {
      "id": "F396",
