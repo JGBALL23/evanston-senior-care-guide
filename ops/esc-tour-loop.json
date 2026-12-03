@@ -13751,8 +13751,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf5rvWVFd6tEHYDWnu",
-   "utc": "2026-12-03T07:29Z",
-   "since_utc": "2026-12-03T07:27Z"
+   "utc": "2026-12-03T07:31Z",
+   "since_utc": "2026-12-03T07:27Z",
+   "productive_min": 4
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
@@ -19424,6 +19425,39 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-03T07:31Z",
+     "run": "cse_014eaiSf5rvWVFd6tEHYDWnu",
+     "key": "frontier-f250",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: 38 CFR 71.40(c)(4) on eCFR; live va-caregiver-support-program (main b7e3a41); ROUTINE.md allowed hosts. The guide already gives the formula (GS-4 step 1 locality rate / 12 x 0.625 or 1.00) matching the regulation. The 'pay chart' searcher wants the Chicago-area dollar figure, which only opm.gov prints…",
+     "verdict": "watch"
+    },
+    {
+     "utc": "2026-12-03T07:30Z",
+     "run": "cse_014eaiSf5rvWVFd6tEHYDWnu",
+     "key": "frontier-f249",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "3 Dec 2026: medicareinteractive.org answer pages (long-term care overview, assisted living) return 403 with a bot challenge to curl and WebFetch; a headless-browser read was refused by this session's permission check (not retried). A web search for the query shows the same answer everywhere (Original Medicare does not…",
+     "verdict": "watch"
+    },
+    {
+     "utc": "2026-12-03T07:30Z",
+     "run": "cse_014eaiSf5rvWVFd6tEHYDWnu",
+     "key": "frontier-f248",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: Google Search Central 'AI features and your website' (updated 2 Dec 2026) and Search Console Help 16908024. Eligibility = indexed with a snippet plus the Search Console 'Search generative AI' setting, included by default; no special markup. Our Medicare page is indexed with a snippet and answers in it…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-03T07:13Z",
      "run": "cse_014eaiSehRZVPBhsE8EPdaa6",
      "key": "quality-benefit-access-income-limits",
@@ -21031,39 +21065,6 @@
      "candidates": 2,
      "added": 0,
      "result": "Read 3 Dec 2026 (rendered in a browser; F65 could not read either site). Downtown Evanston (downtownevanston.org: home, Living Here, Get Healthy, New Event Submission, New Business Submission, December e-newsletter on mailchi.mp): the only free submission routes are events held downtown and new downtown businesses; th…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T00:09Z",
-     "run": "cse_014eaiSefhcnKu5jfAwCB111",
-     "key": "frontier-f109",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 4,
-     "added": 0,
-     "result": "Read 3 Dec 2026: ops/state.json venues (24) and venue_discovery (operator's own Facebook evaluations, 17-18 Nov). Glenview: all four groups ineligible (admin pre-approval by email; admins declined the disclosed checklist post 24 Nov; Tuesday-ads-only with full contact details; residents only). Northbrook/Glenview/Nile…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T00:08Z",
-     "run": "cse_014eaiSefhcnKu5jfAwCB111",
-     "key": "frontier-f108",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "Searched 3 Dec 2026 (web results pages): District 65 family pages (temporary housing, SACC, student services, a caregiver council for disability inclusion) and ETHS 'Resources for Students and Families' (a list of agencies serving Evanston/Skokie teens and families, mental-health lines). Neither district lists resourc…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T00:08Z",
-     "run": "cse_014eaiSefhcnKu5jfAwCB111",
-     "key": "frontier-f106",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: evanstonhistorycenter.org/visit/ (states plainly 'wheelchair accessible on the first floor only', a staff-operated lift, call ahead; groups of eight or more reserve two weeks ahead); blockmuseum.northwestern.edu/visit/ (no accessibility detail on the page; its accessibility URL 404). Mechanism: state …",
      "verdict": "drop"
     }
    ],
@@ -26199,9 +26200,14 @@
      "evidence": "Make Search Console read of 2 Dec 2026 (period 2-29 Nov): /guides/does-medicare-pay-for-senior-care/ 1239 impressions, 0 clicks, position 32.4; 'does medicare cover assisted living' 140 impressions, 0 clicks.",
      "output": "One change to the page's first screen or snippet in a small review PR, a task with evidence, or 'nothing to apply' naming what Google's page says.",
      "why": "The site's largest impression source turns into no visits; if the cause is how Google answers the query, the fix differs from a title change.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T07:29Z",
-     "added_by": "cse_014eaiSf5rvWVFd6tEHYDWnu"
+     "added_by": "cse_014eaiSf5rvWVFd6tEHYDWnu",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T07:30Z",
+     "run": "cse_014eaiSf5rvWVFd6tEHYDWnu",
+     "added": 0,
+     "result": "Read 3 Dec 2026: Google Search Central 'AI features and your website' (updated 2 Dec 2026) and Search Console Help 16908024. Eligibility = indexed with a snippet plus the Search Console 'Search generative AI' setting, included by default; no special markup. Our Medicare page is indexed with a snippet and answers in its first sentence (F189). Nothing to change on the page; the setting state and AI impression share are visible only in Search Console (supervisor/Make). Watch: reopens on a read that shows them. ops/strategy/F248-google-ai-features.md"
     },
     {
      "id": "F249",
@@ -26211,9 +26217,14 @@
      "evidence": "Make Search Console read of 2 Dec 2026: 25+ Medicare assisted-living and nursing-home queries, each 0 clicks; the guide's page sits at position 32.4.",
      "output": "One concrete improvement to the guide's next step or first screen (review PR or task with the evidence), or 'nothing to apply' with the reason.",
      "why": "A nonprofit that wins the same question shows what a family expects to find next after 'Medicare does not pay'.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T07:29Z",
-     "added_by": "cse_014eaiSf5rvWVFd6tEHYDWnu"
+     "added_by": "cse_014eaiSf5rvWVFd6tEHYDWnu",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T07:30Z",
+     "run": "cse_014eaiSf5rvWVFd6tEHYDWnu",
+     "added": 0,
+     "result": "3 Dec 2026: medicareinteractive.org answer pages (long-term care overview, assisted living) return 403 with a bot challenge to curl and WebFetch; a headless-browser read was refused by this session's permission check (not retried). A web search for the query shows the same answer everywhere (Original Medicare does not pay; Medicaid, LTC insurance, VA as other payers), which F189 found already on our first screen. Watch: reopens when the pages can be read from here or a reader with a browser walks them."
     },
     {
      "id": "F250",
@@ -26223,9 +26234,14 @@
      "evidence": "Make Search Console read of 2 Dec 2026: /guides/va-caregiver-support-program/ 290 impressions, 0 clicks, position 51; stipend and pay-chart queries at 75-82.",
      "output": "A sourced sentence for the live guide in a small review PR (Improve), or 'nothing to apply' with the rule that stops it.",
      "why": "A family caring for a veteran in Evanston searches for the money first; a page that answers it with the official rule can earn the click.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T07:29Z",
-     "added_by": "cse_014eaiSf5rvWVFd6tEHYDWnu"
+     "added_by": "cse_014eaiSf5rvWVFd6tEHYDWnu",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T07:31Z",
+     "run": "cse_014eaiSf5rvWVFd6tEHYDWnu",
+     "added": 0,
+     "result": "Read 3 Dec 2026: 38 CFR 71.40(c)(4) on eCFR; live va-caregiver-support-program (main b7e3a41); ROUTINE.md allowed hosts. The guide already gives the formula (GS-4 step 1 locality rate / 12 x 0.625 or 1.00) matching the regulation. The 'pay chart' searcher wants the Chicago-area dollar figure, which only opm.gov prints; opm.gov and ecfr.gov are not allowed citation hosts, so nothing to apply. Watch: reopens if the host list adds opm.gov/ecfr.gov or a va.gov page prints amounts. ops/strategy/F250-pcafc-stipend-rule.md"
     },
     {
      "id": "F251",
