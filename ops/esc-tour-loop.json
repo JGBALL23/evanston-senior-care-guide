@@ -12863,9 +12863,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSezDr1PCJRFfwQey4m",
-   "utc": "2026-12-03T01:00Z",
+   "utc": "2026-12-03T01:01Z",
    "since_utc": "2026-12-03T00:52Z",
-   "productive_min": 7
+   "productive_min": 8
   },
   "monitor": {
    "last_utc": "2026-12-02T17:13Z"
@@ -18353,6 +18353,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T01:01Z",
+     "run": "cse_014eaiSezDr1PCJRFfwQey4m",
+     "key": "frontier-f127",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: Google 'Email sender guidelines' (support.google.com/a/answer/81126): visible links, same From address per category, SPF/DKIM for sending domain, DMARC/unsubscribe for bulk only. Applies: the two defects ACQ-379 found (google.com/url visible links; second identity) and its sending rule already fixes; …",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T00:59Z",
      "run": "cse_014eaiSezDr1PCJRFfwQey4m",
      "key": "frontier-f126",
@@ -19977,16 +19988,6 @@
      "added": 1,
      "result": "Read 1 Dec 2026: main a376f81 _dist (64 pages) and every outside link on it, 216 addresses, opened with curl and a browser agent (ilga.gov with the verified Sectigo chain), titles read for soft errors; the VA PCAFC page; ops/research/ilga-reading-route-2026-12-01.md. Result: 1 dead (lig.ilga.gov 210 ILCS 45/1-128.5 on…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-01T12:34Z",
-     "run": "cse_014eaiSbrHmXrZzuhwbxFuGu",
-     "key": "needs-winter-move-timing-assisted-living",
-     "avenue": "needs",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 1 Dec 2026 12:34Z: web results for families asking whether to move a parent to assisted living before winter or after the holidays (Illinois). Every result is senior-living or placement marketing, a regional parents' blog, a newspaper advice column and an insurer's tips page; no official source (medicare.gov, cms…"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -23057,9 +23058,14 @@
      "evidence": "INSPECT.md (1 Dec 2026) found google.com/url redirect links and the wrong sender identity in 9 of 13 sent emails; 13 threads since 16 Nov, each still one message, no reply.",
      "output": "One FOR THE OPERATOR line for the next package naming the change, or 'nothing to apply' with the reason.",
      "why": "LEARN.md: reach every second cycle; a zero is a reason to inspect.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T01:00Z",
-     "added_by": "cse_014eaiSezDr1PCJRFfwQey4m"
+     "added_by": "cse_014eaiSezDr1PCJRFfwQey4m",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T01:01Z",
+     "run": "cse_014eaiSezDr1PCJRFfwQey4m",
+     "added": 0,
+     "result": "Read 3 Dec 2026: Google 'Email sender guidelines' (support.google.com/a/answer/81126): visible links, same From address per category, SPF/DKIM for sending domain, DMARC/unsubscribe for bulk only. Applies: the two defects ACQ-379 found (google.com/url visible links; second identity) and its sending rule already fixes; domain has no MX/DMARC (dns.google, 3 Dec) so sends are Gmail-authenticated; volume far below bulk. Nothing to apply; reopens if outreach moves to a custom-domain address or a sent copy shows a redirect again. Sent mail not opened (outside this worker's Gmail scope). Note ops/str…"
     },
     {
      "id": "F128",
