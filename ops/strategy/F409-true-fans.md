@@ -11,6 +11,6 @@
 Our "true fans" would be the few people, such as a pastoral care team, a building manager or a senior-centre worker, who pass the guide on whenever a family asks. They come back when what they hand out stays current and they know it. The sheet already carries the date its numbers were checked, but none of our email texts tells the recipient so.
 
 ## Applied
-em-1208c (CAI Illinois, not before 8 Dec, unsent): "The printable is linked on that page and shows the date its numbers were last checked." That is true of the PDF today, and it promises nothing about how often it changes. Body 98 words. The direct relationship Kelly describes is already F367's thank-you pattern for the first referrer.
+em-1208c (CAI Illinois, not before 8 Dec, unsent): "The printable is linked on that page and shows the date its numbers were last checked." That is true of the PDF today, and it promises nothing about how often it changes. Body 111 words (limit 150). The direct relationship Kelly describes is already F367's thank-you pattern for the first referrer.
 
 Verdict: act (one ready email text changed).
