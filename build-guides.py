@@ -9276,7 +9276,10 @@ GUIDES = [
                    "nursing facility, the Illinois Department of Public "
                    "Health&rsquo;s Nursing Home Complaint Hotline is "
                    "1-800-252-4343, and the City&rsquo;s long-term care ombudsman "
-                   "for an Evanston nursing home is 847-448-8696."),
+                   "for an Evanston nursing home is 847-448-8696. These numbers "
+                   "and the others below are on a "
+                   "<a href=\"/downloads/evanston-who-to-call.pdf\">one-page "
+                   "printable sheet</a>."),
         "sources": srcs("evanston_senior_services", "evanston_senior_resources",
                         "levy_center", "idoa_helpline", "idoa_ccp",
                         "idoa_aps_program", "idoa_abuse_reporting",
