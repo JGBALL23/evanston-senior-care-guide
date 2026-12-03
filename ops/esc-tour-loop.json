@@ -14407,7 +14407,8 @@
   "lock": {
    "holder": "cse_014eaiSeJSwXRgMLkr5ne7Xc",
    "utc": "2026-12-03T16:44Z",
-   "since_utc": "2026-12-03T16:42Z"
+   "since_utc": "2026-12-03T16:42Z",
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -20266,6 +20267,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-03T16:44Z",
+     "run": "cse_014eaiSeJSwXRgMLkr5ne7Xc",
+     "key": "frontier-f344",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "F344 watch, 3 Dec 2026. Read this session: drafts ROUTINE.md step 2 (\"Never name, rank or recommend individual communities\"); main 8bf3790 check-guides.js lines 282-285, 356-357, 453 (assertions that Evanston sections name no community, Westminster Place included); main build-guides.py nursing-homes-evanston (live sin…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-03T16:13Z",
      "run": "cse_014eaiSegzmGNKNarroVthLb",
      "key": "frontier-f343",
@@ -21894,17 +21906,6 @@
      "added": 0,
      "result": "Read 3 Dec 2026: CMS fact sheet 'Medicare Outpatient Observation Notice (MOON)' (NOTICE Act: notice to people 'receiving observation services as outpatients for more than 24 hours', 'no later than 36 hours after observation services are initiated or, if sooner, upon release', oral explanation, signature) and the CMS m…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T05:28Z",
-     "run": "cse_014eaiSen4rNcMdnXbztr96W",
-     "key": "frontier-f196",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: HFS Supportive Living Program Resident Fact Sheet (hfs.illinois.gov/medicalprograms/slf/residentfactsheet.html: who it serves, the service menu, the resident's cost of care liability with its worked example ($874 room and board, $120 PNA), 'The minimum income that a SLP participant can have should be …",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -28643,9 +28644,14 @@
      "evidence": "ACQ-444 blocked on the IDPH lookup; Care Compare data is public; local searches 'nursing home evanston' rank us at 30-50 (Make SC read 2 Dec).",
      "output": "A verified drafts page and a pull request, plus the data file it is built from.",
      "why": "Local decision-stage searches are where tours come from.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T16:40Z",
-     "added_by": "supervisor"
+     "added_by": "supervisor",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T16:44Z",
+     "run": "cse_014eaiSeJSwXRgMLkr5ne7Xc",
+     "added": 0,
+     "result": "F344 watch, 3 Dec 2026. Read this session: drafts ROUTINE.md step 2 (\"Never name, rank or recommend individual communities\"); main 8bf3790 check-guides.js lines 282-285, 356-357, 453 (assertions that Evanston sections name no community, Westminster Place included); main build-guides.py nursing-homes-evanston (live since 29 Nov; its source comment: \"No facility is named, counted or ranked\"; it already sends families to Medicare.gov Care Compare to look facilities up, with 2026 Medicare SNF figures). A page listing every nursing home by name, with Westminster Place among them, cannot be built u…"
     },
     {
      "id": "F345",
