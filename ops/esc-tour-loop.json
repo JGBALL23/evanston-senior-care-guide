@@ -1047,6 +1047,25 @@
    "status": "ready",
    "priority": 2,
    "found_utc": "2026-12-03T19:37Z"
+  },
+  {
+   "id": "ACQ-519",
+   "task": "Live-page improvement (review PR against main, in the same PR series as ACQ-510/511/516 on evanston-who-to-call or the next PR on that page, never stacked; check the 28-day rule for the element first): add one plain link to the existing printable right after the Short answer box, e.g. 'Print these numbers on one page (PDF)', pointing to /downloads/evanston-who-to-call.pdf, keeping the existing link at the bottom. No other change; measure printable opens by ref tag before and after.",
+   "workstream": "distribution",
+   "lane": "distribution",
+   "source": "plan",
+   "key": "frontier-F466-who-to-call-print-link-top",
+   "evidence": "Frontier F466, 3 Dec 2026: ODPHP 'Health Literacy Online' (3rd ed.), section 4.7 'Make it easy to share and print' (odphp.health.gov, curl): 'Many web users with limited literacy skills prefer to print pages ... They may also want to share health information with family members or friends who don't have access to a computer'; 'For pages meant to be printed ... prompt users with a print button. Make the print button or icon clearly visible on each page.' Live evanston-who-to-call on iPhone 13 (Playwright, ref=walk-1203f): the only print/PDF link, 'Print these numbers on one page', sits at 8,434 px of an 11,439 px page, about 13 screens down; body text 16-18 px (meets section 5.3). Every ready outreach email asks organizations to print or pass on this sheet.",
+   "expected_tour_acquisition_value": "more families and referrers find and print the one-page sheet the outreach offers; printed copies travel to siblings and front desks",
+   "impact": 2,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "the review PR adds the link after the Short answer with build and suites passing, and the before-number of printable opens is recorded in the PR",
+   "score": 4.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-03T19:52Z"
   }
  ],
  "completed": [
@@ -14798,9 +14817,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T19:51Z",
+   "utc": "2026-12-03T19:52Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 105,
+   "productive_min": 107,
    "deliverables": [
     "publish_pr:PR #169",
     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
@@ -20739,6 +20758,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T19:52Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f466",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 1,
+     "result": "3 Dec 2026: read ODPHP Health Literacy Online 3rd ed. contents, 4.7 'Make it easy to share and print' (print prompt clearly visible on pages meant to be printed; families without computers get printouts) and 5.3 (16 px minimum). Live evanston-who-to-call on iPhone 13: body text 16-18 px (meets); the only print link si…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T19:51Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f465",
@@ -22372,17 +22402,6 @@
      "added": 0,
      "result": "3 Dec 2026: searched Chicago/North Shore senior press: Sun-Times 'Your Time' is a sponsored (paid) section, excluded; no free local senior publication with a listing or contributor route found; national outlets (Next Avenue) do not reach Evanston families specifically. Drop. Note ops/strategy/F314-senior-press.md.",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T10:30Z",
-     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
-     "key": "frontier-f313",
-     "avenue": "frontier",
-     "lane": "search",
-     "candidates": 2,
-     "added": 1,
-     "result": "3 Dec 2026: no Evanston neighborhood association or block club newsletter with a seniors' resource route found (search results were City pages; ward newsletters under F57). Side finding on the City's Senior Social Services page: Evanston's Senior Congregate Meal Program closed in August 2026 (nearest alternative Niles…",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -31195,9 +31214,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'health literacy online', 'odphp' and 'health.gov' appear in no question and no note in ops/strategy (contents checked); CDC's Clear Communication Index (F28) and plain language (L19) were read, not ODPHP's web guide.",
      "output": "A task for one fix, or 'not applied' with the reason.",
      "why": "Families arriving from a forwarded link are often tired and on a phone; a page they can act on is a page they pass on.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T19:47Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T19:52Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 1,
+     "result": "3 Dec 2026: read ODPHP Health Literacy Online 3rd ed. contents, 4.7 'Make it easy to share and print' (print prompt clearly visible on pages meant to be printed; families without computers get printouts) and 5.3 (16 px minimum). Live evanston-who-to-call on iPhone 13: body text 16-18 px (meets); the only print link sits at 8,434 px of 11,439 px (about 13 screens down). Added ACQ-519: a second link to the same PDF right after the Short answer, same PR series as ACQ-510/511/516. Note ops/strategy/F466-health-literacy-online.md."
     },
     {
      "id": "F467",
@@ -31257,6 +31281,18 @@
      "why": "REACH: a library service that visits homebound older residents reaches exactly the parents whose families are weighing more care.",
      "status": "open",
      "added_utc": "2026-12-03T19:51Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F472",
+     "priority": 3,
+     "lever": "teacher: W3C COGA, Making Content Usable",
+     "question": "LEARN. TEACHER (W3C's 'Making Content Usable for People with Cognitive and Learning Disabilities', w3.org/TR/coga-usable, its objectives and design patterns in its own words). Many readers are older adults with memory or attention changes, or tired family members. Pick the patterns that apply to our six-question assessment and one guide on a phone (clear purpose, one thing per step, no memory load, easy way back, familiar words): which pattern does the live site break most clearly, and is a fix allowed now under the live-page limits or a task for later? The tour form, consent and privacy text are out of scope.",
+     "evidence": "Keyword search 3 Dec 2026: 'coga', 'cognitive and learning' and 'making content usable' appear in no question and no note in ops/strategy (contents checked); F37 read W3C's older-users material, not COGA.",
+     "output": "A task for one fix, or 'not applied' with the reason.",
+     "why": "A parent or tired adult child who can follow the assessment to its result reaches the step before a tour request.",
+     "status": "open",
+     "added_utc": "2026-12-03T19:52Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
     }
    ],
