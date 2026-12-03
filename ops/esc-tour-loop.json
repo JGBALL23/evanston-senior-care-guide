@@ -13278,7 +13278,7 @@
    "holder": "cse_014eaiSen4rNcMdnXbztr96W",
    "utc": "2026-12-03T05:44Z",
    "since_utc": "2026-12-03T03:57Z",
-   "productive_min": 55,
+   "productive_min": 56,
    "deliverables": [
     "map_item:S2, R1, SC5",
     "verification:main b7e3a41",
@@ -13288,7 +13288,7 @@
     "research_report:ops/research/resource-lists-2026-12-03.md"
    ],
    "current": {
-    "what": "explore:frontier:F218",
+    "what": "explore:frontier:F219",
     "since_utc": "2026-12-03T05:44Z"
    }
   },
@@ -18836,6 +18836,17 @@
     {
      "utc": "2026-12-03T05:44Z",
      "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "key": "frontier-f218",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: ssa.gov answers 403 to this session (curl and WebFetch: /payee/ and /payee/faqbene.htm), so SSA's own words on representative payees versus a power of attorney could not be read; ssa.gov is also not in PRIMARY_HOSTS. The live illinois-power-of-attorney-for-property (reviewed 29 Nov) quotes the Illinois for…",
+     "verdict": "watch"
+    },
+    {
+     "utc": "2026-12-03T05:44Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
      "key": "frontier-f217",
      "avenue": "frontier",
      "lane": null,
@@ -20460,17 +20471,6 @@
      "added": 1,
      "result": "2 Dec 2026: VA 'Making Decisions: Current Care Planning' read: Patient Priorities Care, a self-directed guide for veterans and caregivers to identify 'What Matters' and care preferences, one-page summary. VA guides on the site don't point to it. Queued ACQ-420 (priority 3, from 4 Dec). Note ops/strategy/F80-va-making-…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-02T06:35Z",
-     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
-     "key": "frontier-f79",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "2 Dec 2026: CJE SeniorLife site refused the request (406); an Evanston community services address unreachable; the 'North Shore Senior Center' site that answered is in Washington State (off-topic). Nothing local read. Watch. Note ops/strategy/F79-local-senior-nonprofits.md.",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -25091,9 +25091,14 @@
      "evidence": "The POA-for-property guide covers 'Social Security, employment and military service benefits' as a POA category; SSA's own payee rules have not been read; ssa.gov is not in PRIMARY_HOSTS.",
      "output": "Note; if SSA's rule contradicts or limits our guide, one line for the owner on adding ssa.gov as a host (a gate change), or 'nothing to apply'.",
      "why": "A family that relies on a POA for a parent's Social Security can find the checks stuck in the month the move is paid for.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T05:42Z",
-     "added_by": "cse_014eaiSen4rNcMdnXbztr96W"
+     "added_by": "cse_014eaiSen4rNcMdnXbztr96W",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T05:44Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "added": 0,
+     "result": "3 Dec 2026: ssa.gov answers 403 to this session (curl and WebFetch: /payee/ and /payee/faqbene.htm), so SSA's own words on representative payees versus a power of attorney could not be read; ssa.gov is also not in PRIMARY_HOSTS. The live illinois-power-of-attorney-for-property (reviewed 29 Nov) quotes the Illinois form's category 'Social Security, employment and military service benefits' correctly as the form's words, but says nothing about how SSA treats an agent; if SSA does not accept a POA to manage benefits (to be read at source, not assumed), families relying on the form would meet tha…"
     },
     {
      "id": "F219",
