@@ -13186,9 +13186,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSen4rNcMdnXbztr96W",
-   "utc": "2026-12-03T05:34Z",
+   "utc": "2026-12-03T05:35Z",
    "since_utc": "2026-12-03T03:57Z",
-   "productive_min": 46,
+   "productive_min": 47,
    "deliverables": [
     "map_item:S2, R1, SC5",
     "verification:main b7e3a41",
@@ -13196,8 +13196,8 @@
     "publish_pr:#159"
    ],
    "current": {
-    "what": "explore:frontier:F205",
-    "since_utc": "2026-12-03T05:34Z"
+    "what": "explore:frontier:F206",
+    "since_utc": "2026-12-03T05:35Z"
    }
   },
   "monitor": {
@@ -18742,6 +18742,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T05:35Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "key": "frontier-f205",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: VA Geriatrics and Extended Care 'Assisted Living Facilities' ('The VA does not pay for the Veteran's rent, which usually includes basic services. However, the VA may pay for some of the extra services the Veteran may need in an Assisted Living Facility') and VA.gov 'Nursing homes, assisted living, and…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T05:34Z",
      "run": "cse_014eaiSen4rNcMdnXbztr96W",
      "key": "frontier-f204",
@@ -20365,17 +20376,6 @@
      "candidates": 1,
      "added": 0,
      "result": "2 Dec 2026: EPL home, Adults (Older Adults row: Medicare, healthy aging, art workshops; Virtual Memory Cafe on the calendar) and Programming Proposal pages read. No list of outside guides, but a published free route: the programme proposal form (8 weeks lead; presenter, reference, contact details; reply only if accept…",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-02T06:25Z",
-     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
-     "key": "frontier-f68",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 1,
-     "result": "2 Dec 2026: Medicare.gov star-rating pages render empty here; CMS Five-Star Quality Rating System page (cms.gov) and Medicare guide 02174 (rev. Oct 2019) read. check-illinois-inspection-records never mentions the stars. Built branch claude/inspection-star-ratings 31e37e5: one paragraph (what the stars rate, CMS cautio…",
      "verdict": "act"
     }
    ],
@@ -24776,9 +24776,14 @@
      "evidence": "Make read 2 Dec: 'does va pay for nursing home' 4 and 'does the va help with nursing home costs' 3 impressions; va-nursing-home-and-respite-care 20 impressions at position 45.",
      "output": "Note; one sourced addition by review PR (outside the 28-day rule) or 'nothing to apply'.",
      "why": "Veteran families are a large share of the guide's search audience; the assisted-living answer is what decides a move.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T05:33Z",
-     "added_by": "cse_014eaiSen4rNcMdnXbztr96W"
+     "added_by": "cse_014eaiSen4rNcMdnXbztr96W",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T05:35Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "added": 0,
+     "result": "Read 3 Dec 2026: VA Geriatrics and Extended Care 'Assisted Living Facilities' ('The VA does not pay for the Veteran's rent, which usually includes basic services. However, the VA may pay for some of the extra services the Veteran may need in an Assisted Living Facility') and VA.gov 'Nursing homes, assisted living, and home health care' (some services covered under VA health care with copays; others paid 'through Medicaid, Medicare, or your own private insurance'). Live va-nursing-home-and-respite-care already says 'VA says it does not pay room and board in assisted living or adult family home…"
     },
     {
      "id": "F206",
