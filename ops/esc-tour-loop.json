@@ -12751,7 +12751,7 @@
    "holder": "cse_014eaiSefhcnKu5jfAwCB111",
    "utc": "2026-12-03T00:06Z",
    "since_utc": "2026-12-02T23:56Z",
-   "productive_min": 10,
+   "productive_min": 11,
    "deliverables": [
     "project:PJ08 build",
     "discovery:search-demand no project",
@@ -18176,6 +18176,17 @@
     {
      "utc": "2026-12-03T00:06Z",
      "run": "cse_014eaiSefhcnKu5jfAwCB111",
+     "key": "frontier-f104",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: Childcare Network of Evanston /for-families/new-families and /for-families/faqs (Evanston Day Nursery's site did not answer; Infant Welfare Society home has no visit page link). Mechanism: a numbered five-step 'new families' path (review programs, contact form, intake meeting, documents, placement). S…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-03T00:06Z",
+     "run": "cse_014eaiSefhcnKu5jfAwCB111",
      "key": "frontier-f103",
      "avenue": "frontier",
      "lane": null,
@@ -19787,17 +19798,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 1 Dec 2026: storybrand.com (process and canvas only; no seven parts or grunt test text), published grunt-test explanations via search (Inc., impactplus, Elementor); live first screens on an emulated iPhone 13 (beacons blocked) of the home page, the Medicare guide, the holiday-visit guide and /assisted-living-evan…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-01T00:21Z",
-     "run": "cse_014eaiScovS4XD9jwFboYvDL",
-     "key": "frontier-s06",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "Read 1 Dec 2026: published accounts of the Dream 100 via search (steps: list, value, calendar, follow-up, educational briefing) and the Shortform overview (education-based marketing; no Dream 100 text); research/evanston-referrer-list.md on drafts (31 organizations, pages opened 29 Nov by ACQ-248); opportunity map R1-…",
      "verdict": "watch"
     }
    ],
@@ -22469,9 +22469,14 @@
      "evidence": "LEARN.md Companies list names child care centers; no note in ops/strategy reads one.",
      "output": "Note in ops/strategy/; one change or 'nothing to apply' with why.",
      "why": "LEARN.md step 5 (COMPANY); keeps six L questions open.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T00:04Z",
-     "added_by": "cse_014eaiSefhcnKu5jfAwCB111"
+     "added_by": "cse_014eaiSefhcnKu5jfAwCB111",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T00:06Z",
+     "run": "cse_014eaiSefhcnKu5jfAwCB111",
+     "added": 0,
+     "result": "Read 3 Dec 2026: Childcare Network of Evanston /for-families/new-families and /for-families/faqs (Evanston Day Nursery's site did not answer; Infant Welfare Society home has no visit page link). Mechanism: a numbered five-step 'new families' path (review programs, contact form, intake meeting, documents, placement). Same finding as L02 (1 Dec, watch): a stated after-request path belongs to the tour form's confirmation, which is owner-only; nothing new to apply."
     },
     {
      "id": "F105",
@@ -22505,6 +22510,18 @@
      "evidence": "F103 (3 Dec 2026): carescout.com/cost-of-care gives the survey window and sample but not what the fee includes; /assisted-living-evanston/ and assisted-living-cost-illinois quote $6,219.",
      "output": "One sourced line queued for a live-page slot, or 'nothing to apply'.",
      "why": "Cost is the one local query with evidence (Search Console 2 Dec).",
+     "status": "open",
+     "added_utc": "2026-12-03T00:06Z",
+     "added_by": "cse_014eaiSefhcnKu5jfAwCB111"
+    },
+    {
+     "id": "F108",
+     "priority": 3,
+     "lever": "company: Evanston Township High School …",
+     "question": "LEARN. COMPANY (reach): read the public family-resource or community-services pages of Evanston Township High School District 202 and District 65: do they list outside resources for families caring for an older relative (a sandwich-generation audience) and name a published department address? If so, is the who-to-call printable a fit for one prepared offer (PJ08)?",
+     "evidence": "PJ08 found the Evanston-area referrer pool used up on 2 Dec 2026 (ops/research/pj08-referrer-pool-2026-12-02b.md); schools were not on research/evanston-referrer-list.md.",
+     "output": "A verdict per district (act with one prepared email text for the operator, watch or drop).",
+     "why": "LEARN.md: reach every second cycle; widens PJ08's pool with evidence.",
      "status": "open",
      "added_utc": "2026-12-03T00:06Z",
      "added_by": "cse_014eaiSefhcnKu5jfAwCB111"
