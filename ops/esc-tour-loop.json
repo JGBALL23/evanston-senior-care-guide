@@ -13288,7 +13288,7 @@
     "research_report:ops/research/resource-lists-2026-12-03.md"
    ],
    "current": {
-    "what": "explore:frontier:F220",
+    "what": "explore:frontier:F221",
     "since_utc": "2026-12-03T05:45Z"
    }
   },
@@ -18836,6 +18836,17 @@
     {
      "utc": "2026-12-03T05:45Z",
      "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "key": "frontier-f220",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: HUD's Section 202 program page (hud.gov/program_offices/housing/mfh/progdesc/eld202) returned a page with none of its eligibility text readable by curl (script-rendered), and hud.gov is not in PRIMARY_HOSTS. The live independent-living-evanston already answers the modest-income question from allowed local …",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-03T05:45Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
      "key": "frontier-f219",
      "avenue": "frontier",
      "lane": null,
@@ -20460,17 +20471,6 @@
      "added": 0,
      "result": "2 Dec 2026: cms.gov MSP pages (2 addresses) and medicare.gov publication 10126 answered 404; no further guessing. Nothing read. Watch. Note ops/strategy/F82-msp-outreach.md.",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-02T06:37Z",
-     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
-     "key": "frontier-f81",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 1,
-     "result": "2 Dec 2026: HFS Medicaid Customer Guide apply and manage pages read: 'There is no penalty for applying, even if you are not found eligible.'; ABE.Illinois.gov is the official application site. Live guide illinois-medicaid-long-term-care names neither. Queued ACQ-421 (from 4 Dec). Note ops/strategy/F81-hfs-medicaid-cus…",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -25125,9 +25125,14 @@
      "evidence": "independent-living-evanston has 1 impression; HACC's Ann Rainey building was read (F188); HUD's rules were not.",
      "output": "Note; one sourced addition by review PR if hud.gov becomes an allowed host, or 'nothing to apply' with the host rule named.",
      "why": "Families with modest income ask what comes before assisted living; subsidized senior apartments are a real answer.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T05:42Z",
-     "added_by": "cse_014eaiSen4rNcMdnXbztr96W"
+     "added_by": "cse_014eaiSen4rNcMdnXbztr96W",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T05:45Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "added": 0,
+     "result": "3 Dec 2026: HUD's Section 202 program page (hud.gov/program_offices/housing/mfh/progdesc/eld202) returned a page with none of its eligibility text readable by curl (script-rendered), and hud.gov is not in PRIMARY_HOSTS. The live independent-living-evanston already answers the modest-income question from allowed local sources: HACC's income-restricted Evanston building for people 62 or older on very low incomes, 30% of income toward rent, the waitlist, and Access Evanston's transport help. DROP: the guide covers it with local official sources; a national HUD line would add nothing a family act…"
     },
     {
      "id": "F221",
