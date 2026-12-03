@@ -523,6 +523,12 @@ SRC = {
                              'Long-Term Care Facilities',
                              'https://ilaging.illinois.gov/programs/ltcombudsman/'
                              'residents-rights-in-long-term-care-facilities1.html'),
+    "cms_five_star_tug": ('CMS — Design for Care Compare Nursing Home Five-Star Quality Rating System: Technical Users’ Guide (September 2026)',
+                          'https://www.cms.gov/medicare/provider-enrollment-and-certification/certificationandcomplianc/downloads/usersguide.pdf'),
+    "idph_ltc_report_2025": ('Illinois Department of Public Health — Long-term Care Annual Report 2025',
+                             'https://dph.illinois.gov/content/dam/soi/en/web/idph/publications/idph/topics-and-services/health-care-regulation/nursing-homes/ltc-report-2025.pdf'),
+    "cms_five_star": ('CMS — Five-Star Quality Rating System',
+                      'https://www.cms.gov/medicare/health-safety-standards/certification-compliance/five-star-quality-rating-system'),
     "cms_qso2514_nh": ('CMS — QSO-25-14-NH, Revised Long-Term Care Surveyor Guidance '
                        '(Admission Agreements, §483.15(a)(3))',
                        'https://www.cms.gov/files/document/qso-25-14-nh.pdf'),
@@ -1608,7 +1614,7 @@ GUIDES = [
         # is kept, with an Evanston section that checks a campus part by part.
         # The title is kept until Search Console shows the queries this page
         # earns; a title change needs its own approval.
-        "reviewed": "2026-11-05",
+        "reviewed": "2026-12-03",
         "listed": "2026-10-18",
         "title": "How to Check Illinois Nursing Home Inspection Records",
         "h1": "How to check an Illinois care community's inspection record",
@@ -1625,10 +1631,10 @@ GUIDES = [
                    "to show you its most recent state survey. Illinois rules require it "
                    "to make the results available for residents to review, so ask "
                    "before your parent becomes one."),
-        "sources": srcs("mcompare", "idph_nh", "idph_nh_quarterly", "ilcs_nh_3_210",
+        "sources": srcs("mcompare", "cms_five_star", "cms_five_star_tug", "idoa_ombudsman", "idph_nh", "idph_nh_quarterly", "ilcs_nh_3_210",
                         "ilcs_nh_aa", "ilcs_nh_a", "ilcs_nh_b", "ilcs_nh_c",
                         "ilcs_al_10", "idph_al_div", "ilcs_al_110", "iac_al_1020",
-                        "ilcs_alz_15"),
+                        "ilcs_alz_15", "idph_ltc_report_2025"),
         "body": [
             ("Start with what each part is licensed as", [
                 "<p>Illinois licenses nursing homes and assisted living under "
@@ -1647,6 +1653,20 @@ GUIDES = [
                 "Besides inspection results, it publishes reported staffing levels, "
                 "including registered nurse hours per resident per day, and staff "
                 "turnover.</p>",
+                "<p>Care Compare also rates each nursing home from 1 to 5 stars. CMS, "
+                "which runs it, says there is &ldquo;one Overall 5-star rating for each "
+                "nursing home, and separate ratings for health inspections, staffing and "
+                "quality measures.&rdquo; It adds a caution: &ldquo;No rating system can "
+                "address all of the important considerations that go into a decision "
+                "about which nursing home may be best for a particular person.&rdquo; "
+                "CMS advises using the site &ldquo;together with other sources of "
+                "information for the nursing homes (including a visit to the nursing "
+                "home) and State or local organizations (such as local advocacy groups "
+                "and the State Ombudsman program)&rdquo;. In Illinois that is the "
+                "Department on Aging&rsquo;s Long-Term Care Ombudsman Program; "
+                "<a href=\"/guides/illinois-care-facility-complaint/\">the complaint guide</a> "
+                "explains how to reach it. Read the stars as a reason to ask questions on "
+                "the visit, not as the answer.</p>",
                 "<p>Staffing is the measure most closely tied to daily experience, "
                 "and turnover is worth understanding rather than predicting. A turnover "
                 "rate describes the staff of a building over a year. It does not tell "
@@ -1654,6 +1674,12 @@ GUIDES = [
                 "not pretend otherwise — a high-turnover community can still have a "
                 "stable team on one floor, and a low-turnover one can rotate your "
                 "parent&rsquo;s aide weekly.</p>",
+                "<p>CMS&rsquo;s technical guide to the ratings says &ldquo;Ratings for the "
+                "staffing domain are based on six measures&rdquo;: three of nurse staffing "
+                "hours per resident per day and three of staff turnover. One of the hours "
+                "measures is total nurse staffing &ldquo;averaged across all weekend days "
+                "(Saturdays and Sundays)&rdquo;, so ask on the visit who is on duty at the "
+                "weekend as well.</p>",
                 "<p>What the number is genuinely useful for is as a question, not a "
                 "verdict. Bring it to the visit. Ask who would be caring for your parent "
                 "on a weekday morning, how long those specific people have worked there, "
@@ -1725,6 +1751,14 @@ GUIDES = [
                 "</ul>",
                 "<p>These four types come from the nursing home law. They do not "
                 "describe assisted living findings.</p>",
+                "<p>Type AA findings are the fewest. In its Long-term Care Annual Report "
+                "2025, the Illinois Department of Public Health counts 22 &ldquo;AA&rdquo; "
+                "level and 400 &ldquo;A&rdquo; level state licensure violations in 2024, "
+                "across the 1,002 facilities it regulated that year under the Nursing Home "
+                "Care Act and related laws (nursing homes and other types together, such "
+                "as facilities for people with developmental disabilities). Assisted living "
+                "is not in that count: the report lists 516 licensed assisted living "
+                "establishments separately and does not grade their findings AA or A.</p>",
             ]),
             ("Reading a record without panicking", [
                 "<ul class=\"res__list\">"

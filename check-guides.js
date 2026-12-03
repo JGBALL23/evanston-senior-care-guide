@@ -1159,11 +1159,16 @@ check("the cost guide is dated the day it was re-verified",
   String(dates[SLUGS.indexOf("assisted-living-cost-illinois")]));
 check("the cost guide's JSON-LD dateModified agrees with its printed date",
   page["assisted-living-cost-illinois"].indexOf('"dateModified": "2026-11-04"') !== -1);
+/* 2026-12-03: re-pinned from 5 November 2026 to 3 December 2026. The guide was
+   re-verified and extended that day (Care Compare stars and CMS's caution, CMS's
+   six staffing measures, IDPH's 2024 violation counts), so its reviewed date
+   moved; its "listed" date stays 2026-10-18 (library footer and sitemap
+   unchanged). ESCG worker ACQ-417. */
 check("the inspection guide is dated the day it was re-verified",
-  dates[SLUGS.indexOf("check-illinois-inspection-records")] === "5 November 2026",
+  dates[SLUGS.indexOf("check-illinois-inspection-records")] === "3 December 2026",
   String(dates[SLUGS.indexOf("check-illinois-inspection-records")]));
 check("the inspection guide's JSON-LD dateModified agrees with its printed date",
-  page["check-illinois-inspection-records"].indexOf('"dateModified": "2026-11-05"') !== -1);
+  page["check-illinois-inspection-records"].indexOf('"dateModified": "2026-12-03"') !== -1);
 /* 2026-11-06: the independent-living guide was re-verified when its Evanston
    section was added, so it carries its own date. Its "listed" date stays
    2026-10-26, the day it was added to the library. */
