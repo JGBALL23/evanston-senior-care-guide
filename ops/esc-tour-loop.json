@@ -209,27 +209,6 @@
    "note": "needs 14 days of post-deploy data (live 28 Nov 21:30Z)"
   },
   {
-   "id": "ACQ-393",
-   "task": "Build a guide: how long it takes to move a parent into assisted living in Illinois, step by step (tour, the community's own pre-admission assessment and the physician's certification Illinois requires for licensed assisted living, the contract, move-in), and what makes it faster or slower; Supportive Living and nursing home paths where they differ. Cites the Assisted Living and Shared Housing rules (77 Ill. Adm. Code 295) on ilga.gov, which drafts' check-guides does not allow, so build it as a review pull request against main the way #130 was. Start no earlier than 2 Dec 2026 (Chicago): the day's 4 new pages were built on 1 Dec.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "build:how-long-to-move-into-assisted-living-illinois",
-   "evidence": "Google autocomplete read 1 Dec 2026: 'how long does it take to get into assisted living' returns 8 suggestions incl. 'how long does it take to get someone into assisted living', 'how long does it take to move into assisted living', 'how long does it take to get approved for assisted living'. Illinois Council on Aging minutes 18 Sep 2018 (ilaging.illinois.gov) state licensed assisted living needs a physician certification for admission and SLP does not (to be re-checked against the current rule). No guide on main or drafts (60 and 57 slugs read 1 Dec) and no DEMAND.md line covers the move-in timeline.",
-   "expected_tour_acquisition_value": "Answers the question a family asks right before booking tours; the page's natural next step is the tour checklist and the tour request, so it sits on the last step of the tour path.",
-   "impact": 4,
-   "confidence": 3,
-   "effort": 3,
-   "priority": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with the guide built to ROUTINE.md rules, every claim read from its official source, the five checks and quotecheck passing, and an independent reader's packet; or a verdict that the official sources do not support a useful page",
-   "score": 4.0,
-   "status": "ready",
-   "found_utc": "2026-12-01T17:42Z",
-   "not_before_utc": "2026-12-02T06:00Z",
-   "note": "3 Dec 2026 (cse_014eaiSbmDfvsNvz8nFdjTGV): reopened. ilga.gov answers from this environment with ILGA's intermediate certificate (ops/certs): 77 IAC 295.4000 read (HTTP 200, ilga.gov/ftp/JCAR/AdminCode/077/077002950D40000R.html)."
-  },
-  {
    "id": "ACQ-394",
    "task": "Before the January reminder date passes, prepare a review PR against main that replaces the one reminder line (homepage tour section, assessment result in app.js, holiday-visit guide in build-guides.py) and /downloads/remind-me-january.ics with the next dated moment on strategy/calendar (or removes the line if none fits), keeping its promise: one reminder, nothing collected, link back with a ref tag; update tools/test_reminder_link.py in the same PR with a dated comment. Read cal-jan arrivals in the request log first and record them in the PR body.",
    "workstream": "conversion",
@@ -643,24 +622,6 @@
    "found_utc": "2026-12-03T09:19Z",
    "note": "Blocked by the citation-host gate: the reverse mortgage rule for a move to a care facility (12 consecutive months, eligible non-borrowing spouse, heirs) is written by HUD and the CFPB, neither an allowed host. Tried 3 Dec 2026: illinois.gov (IDFPR, no page states it), ilga.gov 765 ILCS 945 (disclosures and cooling-off only), Illinois Attorney General PDF (illinoisattorneygeneral.gov, not an allowed host either). Decision for the next package, can be joined with ACQ-396's alz.org question as one host decision.",
    "owner_question": "May guides cite consumerfinance.gov and hud.gov for federal housing-loan rules only (as irs.gov for tax)? Yes lets the worker build a reverse-mortgage-and-a-move guide (Google suggests 4 such searches); 1 minute."
-  },
-  {
-   "id": "ACQ-486",
-   "task": "Review how-long-to-move-into-assisted-living-illinois under the review rules",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "review:how-long-to-move-into-assisted-living-illinois",
-   "priority": 1,
-   "evidence": "build commit f9d2ff2 on claude/guide-move-into-assisted-living (ACQ-393)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/how-long-to-move-into-assisted-living-illinois.md with its counts and verdict",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "status": "ready",
-   "found_utc": "2026-12-03T09:30Z"
   }
  ],
  "completed": [
@@ -13154,6 +13115,110 @@
    },
    "done_utc": "2026-12-03T09:23Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-486",
+   "task": "Review how-long-to-move-into-assisted-living-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:how-long-to-move-into-assisted-living-illinois",
+   "priority": 1,
+   "evidence": "build commit f9d2ff2 on claude/guide-move-into-assisted-living (ACQ-393)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/how-long-to-move-into-assisted-living-illinois.md with its counts and verdict",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-03T09:30Z",
+   "result": "Independent reader (agent in this session) reviewed how-long-to-move-into-assisted-living-illinois at f9d2ff2: quotation checker 1/1 FOUND, 6 cited pages read; 42 claims scope-checked; 2 scope defects (C2 the Act's bar on employed professionals for IV, tube feeding and wound care; C3 'the family's job' vs 'the resident or his/her representative'), 1 wording fix (C1 period outside the quotation), 3 recommended additions (R1 5+ skilled nursing visits a week, R2 'other chronic diseases and conditions as defined by rule', R3 SLP income at least SSI and all but $120). Verdict: publish-ready after corrections.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/how-long-to-move-into-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-03T09:33Z",
+   "minutes": 3
+  },
+  {
+   "id": "ACQ-487",
+   "task": "Verify the corrections to how-long-to-move-into-assisted-living-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:how-long-to-move-into-assisted-living-illinois:fa8a6ff",
+   "priority": 1,
+   "evidence": "correction commit fa8a6ff on claude/guide-move-into-assisted-living (PR #166), per ops/reviews/how-long-to-move-into-assisted-living-illinois.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-03T09:35Z",
+   "result": "Independent reader (agent in this session) checked the seven sentences fa8a6ff changed: C1, the C2 bullet, R2 and C3 match their sources; reopened three: the Step 1 timeline line ('tube feedings' vs 'gastrostomy feedings', and no self-administered or life care contract case), R1 ('3 weeks' vs '3 consecutive weeks'), R3 (the HFS SSI and $120 rule not limited to Supportive Living residents). Corrections reopened; fixed together and checked again under the next verify task.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/how-long-to-move-into-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-03T09:37Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-488",
+   "task": "Verify the corrections to how-long-to-move-into-assisted-living-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:how-long-to-move-into-assisted-living-illinois:801d1b4",
+   "priority": 1,
+   "evidence": "correction commit 801d1b4 on claude/guide-move-into-assisted-living (PR #166), per ops/reviews/how-long-to-move-into-assisted-living-illinois.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-03T09:40Z",
+   "result": "Independent reader (agent in this session) checked the three sentences 801d1b4 changed (gastrostomy wording with self-given and life care cases; 3 consecutive weeks; Supportive Living scope of the SSI and $120 rule): all match 210 ILCS 9/75 and the HFS fact sheet in wording and scope; quotecheck 1/1 FOUND, 6 pages read. Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/how-long-to-move-into-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-03T09:41Z",
+   "minutes": 1
+  },
+  {
+   "id": "ACQ-393",
+   "task": "Build a guide: how long it takes to move a parent into assisted living in Illinois, step by step (tour, the community's own pre-admission assessment and the physician's certification Illinois requires for licensed assisted living, the contract, move-in), and what makes it faster or slower; Supportive Living and nursing home paths where they differ. Cites the Assisted Living and Shared Housing rules (77 Ill. Adm. Code 295) on ilga.gov, which drafts' check-guides does not allow, so build it as a review pull request against main the way #130 was. Start no earlier than 2 Dec 2026 (Chicago): the day's 4 new pages were built on 1 Dec.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:how-long-to-move-into-assisted-living-illinois",
+   "evidence": "Google autocomplete read 1 Dec 2026: 'how long does it take to get into assisted living' returns 8 suggestions incl. 'how long does it take to get someone into assisted living', 'how long does it take to move into assisted living', 'how long does it take to get approved for assisted living'. Illinois Council on Aging minutes 18 Sep 2018 (ilaging.illinois.gov) state licensed assisted living needs a physician certification for admission and SLP does not (to be re-checked against the current rule). No guide on main or drafts (60 and 57 slugs read 1 Dec) and no DEMAND.md line covers the move-in timeline.",
+   "expected_tour_acquisition_value": "Answers the question a family asks right before booking tours; the page's natural next step is the tour checklist and the tour request, so it sits on the last step of the tour path.",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 3,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the guide built to ROUTINE.md rules, every claim read from its official source, the five checks and quotecheck passing, and an independent reader's packet; or a verdict that the official sources do not support a useful page",
+   "score": 4.0,
+   "status": "done",
+   "found_utc": "2026-12-01T17:42Z",
+   "not_before_utc": "2026-12-02T06:00Z",
+   "note": "3 Dec 2026 (cse_014eaiSbmDfvsNvz8nFdjTGV): reopened. ilga.gov answers from this environment with ILGA's intermediate certificate (ops/certs): 77 IAC 295.4000 read (HTTP 200, ilga.gov/ftp/JCAR/AdminCode/077/077002950D40000R.html).",
+   "result": "New guide how-long-to-move-into-assisted-living-illinois as review PR #166 against main (head 801d1b4): the steps Illinois sets before a move into licensed assisted living (9/75 residency rules incl. 9/75(h) and (c)(14), 9/15 and 77 IAC 295.4000 assessment within 120 days, 295.4010 service plan, 295.2030 contract), Supportive Living and nursing home paths linked; named from the inspection-records and levels guides. Build and every suite pass (test.js 768/768, check-guides 5151/0); quotecheck 1/1, 6 pages read with ILGA's intermediate certificate. Reader review: 3 corrections and 3 additions applied (fa8a6ff); reader check reopened 3 sentences, fixed in 801d1b4; second check: Corrections verified.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "#166"
+   },
+   "lesson": "ilga.gov is readable from the worker environment with ops/certs; tasks blocked only on ilga.gov can be reopened.",
+   "done_utc": "2026-12-03T09:41Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -13164,7 +13229,7 @@
   "picked": "ACQ-479 done, ACQ-480 done, ACQ-481 done, ACQ-482 done",
   "why": "Worked: built and reader-verified a new drafts guide on who pays for incontinence supplies (Medicare, Illinois Medicaid, tax); queued a low-vision demand topic; stopped: no-worthwhile-work; resume: publish-ready sweep 18:47Z"
  },
- "last_verified_action": "ACQ-485 done 2026-12-03T09:23Z: Audit of live home-care-or-assisted-living-illinois (main b7e3a41): quotation checker 12/12 FOUND, 9 pages read; CareScout 2025 Illinois figures ($36/h, $6,864…",
+ "last_verified_action": "ACQ-393 done 2026-12-03T09:41Z: New guide how-long-to-move-into-assisted-living-illinois as review PR #166 against main (head 801d1b4): the steps Illinois sets before a move into licensed ass…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -14041,17 +14106,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbmDfvsNvz8nFdjTGV",
-   "utc": "2026-12-03T09:33Z",
+   "utc": "2026-12-03T09:41Z",
    "since_utc": "2026-12-03T09:07Z",
-   "productive_min": 6,
+   "productive_min": 12,
    "deliverables": [
     "pr:#165",
-    "audit:ops/reviews/live/home-care-or-assisted-living-illinois.md"
-   ],
-   "current": {
-    "what": "ACQ-486",
-    "since_utc": "2026-12-03T09:30Z"
-   }
+    "audit:ops/reviews/live/home-care-or-assisted-living-illinois.md",
+    "review_packet:ops/reviews/how-long-to-move-into-assisted-living-illinois.md",
+    "verification:ops/reviews/how-long-to-move-into-assisted-living-illinois.md",
+    "verification:ops/reviews/how-long-to-move-into-assisted-living-illinois.md",
+    "guide:#166"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
