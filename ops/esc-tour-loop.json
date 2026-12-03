@@ -14106,7 +14106,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScRfyH4YksxzjLfbN7",
-   "utc": "2026-12-03T09:45Z",
+   "utc": "2026-12-03T09:47Z",
    "since_utc": "2026-12-03T09:45Z"
   },
   "monitor": {
@@ -27162,6 +27162,78 @@
      "run": "cse_014eaiSbmDfvsNvz8nFdjTGV",
      "added": 0,
      "result": "3 Dec 2026: read the authors' abstract of Kahneman, Knetsch and Thaler (JEP 1991) on aeaweb.org (full text not read); read home-care-or-assisted-living-illinois on main and package #159. The guide already sets the cost of staying home and of moving side by side from one source in its short answer. Failed: a computed 24-hour monthly figure (not on the source page) and loss-framed wording (pressure). Note ops/strategy/F278-status-quo-bias.md."
+    },
+    {
+     "id": "F279",
+     "priority": 2,
+     "lever": "teacher: how people read web pages (F-p…",
+     "question": "LEARN. TEACHER (field not yet read: how people read on the web). Read Nielsen Norman Group's own articles 'F-Shaped Pattern of Reading on the Web: Misunderstood, But Still Relevant (Even on Mobile)' and 'How Users Read on the Web'. What do they say makes a reader skip past the part of a page that answers them, and what single change to the first screen and the first two headings of does-medicare-pay-for-senior-care (1,239 impressions, 0 clicks, position 32 in the 2 Dec read) would let a scanning adult child find the answer in its first words?",
+     "evidence": "Keyword search of planner/frontier 3 Dec 2026: no question names the F-pattern, scanning or 'how users read'; S20/F42/F96 read other NN/g topics. Search Console 2 Dec: the Medicare guide holds half of all impressions and no click.",
+     "output": "One change to a live guide as a review PR (first words of headings or the short answer), or 'not applied' with the rule or element-changed-in-28-days that stops it.",
+     "why": "The page with half our impressions gets no clicks and an average position of 32; a page that answers in its first words is the one Google and readers keep.",
+     "status": "open",
+     "added_utc": "2026-12-03T09:47Z",
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+    },
+    {
+     "id": "F280",
+     "priority": 2,
+     "lever": "company: Patch Evanston community board",
+     "question": "LEARN. COMPANY (field not yet read: Patch's Evanston edition). Read Patch's own public pages for Evanston and its help pages on posting community announcements and events: who may post, whether it is free, what a post looks like when published, and whether senior and caregiving notices appear there. Is there an honest, free route for a resource notice (e.g. a caregiver talk or the who-to-call sheet) that families in Evanston would see?",
+     "evidence": "Keyword search 3 Dec 2026: 'patch' appears only incidentally (F51 community calendars, F234, F277); Patch Evanston itself has never been walked. Reach is the bottleneck (note S11).",
+     "output": "A post text for the operator with a tagged link (ref=pt-...), an ONLY YOU line if an account is needed, or a drop with the reason.",
+     "why": "A free local news board read by Evanston residents is reach we do not yet use.",
+     "status": "open",
+     "added_utc": "2026-12-03T09:47Z",
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+    },
+    {
+     "id": "F281",
+     "priority": 2,
+     "lever": "teacher: Senior Medicare Patrol",
+     "question": "LEARN. TEACHER (field not yet read: Senior Medicare Patrol). Read Medicare.gov's own pages on reporting Medicare fraud and on checking a Medicare Summary Notice, and the ACL page on the SMP program. What does the source tell a family to check on a parent's statements, whom to call in Illinois, and does any live guide a family reads after a hospital or nursing home stay leave that step out?",
+     "evidence": "Keyword search 3 Dec 2026: no question names Senior Medicare Patrol or SMP; F59, F78, F199 read bank, attorney-general and scam pages, not Medicare billing checks. medicare.gov is an allowed citation host.",
+     "output": "One sourced line on a live guide as a review PR, or 'nothing to apply' with the reason.",
+     "why": "The Medicare guides are where our search traffic lands; a correct, practical next step keeps them the page families trust.",
+     "status": "open",
+     "added_utc": "2026-12-03T09:47Z",
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+    },
+    {
+     "id": "F282",
+     "priority": 2,
+     "lever": "company: Eventbrite and Meetup caregive…",
+     "question": "LEARN. COMPANY (field not yet read: event platforms). Walk Eventbrite's and Meetup's public search pages for caregiver, dementia, Medicare and senior-living events in Evanston, Skokie and the North Shore for December 2026 to February 2027. Which organizations host events there that families attend, and which of them are not yet on research/evanston-referrer-list.md or ops/research/high-intent-referrers-2026-12-03.md?",
+     "evidence": "Keyword search 3 Dec 2026: no question names Eventbrite or Meetup. Program P5 (listings) and S11 (reach) want more people who could send a family.",
+     "output": "New hosts added to the referrer list with their public page and date, each judged ACT/WATCH/DROP, or a drop.",
+     "why": "The people who run caregiver events meet families at the decision stage every month.",
+     "status": "open",
+     "added_utc": "2026-12-03T09:47Z",
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+    },
+    {
+     "id": "F283",
+     "priority": 2,
+     "lever": "teacher: Google Trends seasonality for …",
+     "question": "LEARN. TEACHER (field not yet read: search seasonality). Read Google Trends for 'assisted living', 'memory care' and 'nursing home' in Illinois over the past five years (or Google's own Trends help on reading it). In which months do searches peak and dip, and does strategy/calendar put our posts and pages ahead of the peak?",
+     "evidence": "Keyword search 3 Dec 2026: no question names Google Trends or seasonality data; strategy/calendar is built from dated program events, not from search demand.",
+     "output": "One dated change to strategy/calendar (set) with the evidence, or 'watch' naming what blocks reading Trends from here.",
+     "why": "Prepared ten days before demand peaks, a page and a post meet families when most of them are looking.",
+     "status": "open",
+     "added_utc": "2026-12-03T09:47Z",
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+    },
+    {
+     "id": "F284",
+     "priority": 2,
+     "lever": "company: local radio and podcasts in Ev…",
+     "question": "LEARN. COMPANY (field not yet read: local radio and podcasts). Read the public pages of Evanston and North Shore audio outlets that interview community resources (for example WNUR's public-affairs programming, the Evanston RoundTable's or Evanston Now's podcasts, a library or senior center podcast): who they interview, how a guest is proposed, and whether a caregiving or senior-care topic has run. Is there one honest pitch Joseph could make?",
+     "evidence": "Keyword search 3 Dec 2026: no question names radio, podcast or WNUR. The ONLY YOU line already holds an Evanston Now essay; audio is a different door.",
+     "output": "A prepared pitch text in ops/proposals/ with one ONLY YOU line (Joseph's voice is his), or a drop with the reason.",
+     "why": "A guest spot puts the guide in front of local listeners at no cost and earns a link from a local outlet.",
+     "status": "open",
+     "added_utc": "2026-12-03T09:47Z",
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
