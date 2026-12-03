@@ -12749,9 +12749,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSefhcnKu5jfAwCB111",
-   "utc": "2026-12-03T00:04Z",
+   "utc": "2026-12-03T00:05Z",
    "since_utc": "2026-12-02T23:56Z",
-   "productive_min": 7,
+   "productive_min": 8,
    "deliverables": [
     "project:PJ08 build",
     "discovery:search-demand no project",
@@ -18174,6 +18174,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T00:05Z",
+     "run": "cse_014eaiSefhcnKu5jfAwCB111",
+     "key": "frontier-f101",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: journeycare.org contact pages (Seasons referral/contact pages 404 from here); main app.js tour confirmation text. Mechanism: family chooses written answer or call, phone beside the form. Applying it changes the tour form's fields/confirmation (owner-only by ROLE AND LIMITS): watch, reopens only on Jos…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-03T00:04Z",
      "run": "cse_014eaiSefhcnKu5jfAwCB111",
      "key": "frontier-f98",
@@ -19787,17 +19798,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 1 Dec 2026: acquisition.com/training/leads (outline with Lead Magnet Mastery; video unreadable); the live assessment on an emulated iPhone 13 with beacons blocked (7 taps to a result; tour form about 3 screens below the first result block; result page about 20 screens), the live calculator page and the home page'…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-01T00:18Z",
-     "run": "cse_014eaiScovS4XD9jwFboYvDL",
-     "key": "frontier-s11",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 1 Dec 2026: Wikipedia, Theory of constraints (the five focusing steps); loopctl outcomes --days 28 (34 genuine visitors, 1 tour-form view, 0 requests); cloud.json scoreboard daily notes 22-30 Nov (accepted posts 7, 3, 5, 4, 0: mean 3.8 visitors; post-free days 0-1) and totals (11 emails, 0 replies, 0 em-* visitor…",
      "verdict": "watch"
     }
    ],
@@ -22418,9 +22418,14 @@
      "evidence": "F23 covered first calls to hospice and home care in general; F45 hospice family pages (drop). This asks about the stated after-request timeline, not read before.",
      "output": "Note; one change or 'nothing to apply'.",
      "why": "LEARN.md step 5 (COMPANY).",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T00:00Z",
-     "added_by": "cse_014eaiSefhcnKu5jfAwCB111"
+     "added_by": "cse_014eaiSefhcnKu5jfAwCB111",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T00:05Z",
+     "run": "cse_014eaiSefhcnKu5jfAwCB111",
+     "added": 0,
+     "result": "Read 3 Dec 2026: journeycare.org contact pages (Seasons referral/contact pages 404 from here); main app.js tour confirmation text. Mechanism: family chooses written answer or call, phone beside the form. Applying it changes the tour form's fields/confirmation (owner-only by ROLE AND LIMITS): watch, reopens only on Joseph's request. ops/strategy/F101-hospice-first-call.md"
     },
     {
      "id": "F102",
@@ -22444,6 +22449,30 @@
      "why": "LEARN.md: keeps six L questions open (F96, F98 answered 3 Dec); cost is the one local query with evidence.",
      "status": "open",
      "added_utc": "2026-12-03T00:04Z",
+     "added_by": "cse_014eaiSefhcnKu5jfAwCB111"
+    },
+    {
+     "id": "F104",
+     "priority": 3,
+     "lever": "company: Evanston child care centers' v…",
+     "question": "LEARN. COMPANY: walk the public 'schedule a visit' or enrollment pages of two Evanston child care centers as a parent would (public pages only; no form filled): what the first step is called, what the page says happens next and how soon. What mechanism applies to the guide's own next steps (never the tour form's fields, consent or privacy text)?",
+     "evidence": "LEARN.md Companies list names child care centers; no note in ops/strategy reads one.",
+     "output": "Note in ops/strategy/; one change or 'nothing to apply' with why.",
+     "why": "LEARN.md step 5 (COMPANY); keeps six L questions open.",
+     "status": "open",
+     "added_utc": "2026-12-03T00:04Z",
+     "added_by": "cse_014eaiSefhcnKu5jfAwCB111"
+    },
+    {
+     "id": "F105",
+     "priority": 3,
+     "lever": "teacher: Census QuickFacts for North Sh…",
+     "question": "LEARN. TEACHER (field: local demography, applied to reach): read the Census Bureau's QuickFacts pages for Skokie, Wilmette and Glenview (65+ share and population) and compare with the towns the site's Facebook post texts and referrer offers already cover. Is there a North Shore town with many older residents that no channel reaches?",
+     "evidence": "F64 read Evanston's demography (watch); PJ03 post texts cover Evanston, Highland Park, Winnetka, Wilmette, Northbrook, Edgewater, Rogers Park, Lake Forest per growth.json tags.",
+     "output": "Note; one reach change (a post text or referrer target) or 'nothing to apply'.",
+     "why": "LEARN.md: while S11 stands, every second cycle changes something about reach.",
+     "status": "open",
+     "added_utc": "2026-12-03T00:05Z",
      "added_by": "cse_014eaiSefhcnKu5jfAwCB111"
     }
    ],
