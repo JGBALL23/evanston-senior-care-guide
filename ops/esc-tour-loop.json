@@ -14800,7 +14800,7 @@
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
    "utc": "2026-12-03T19:45Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 99,
+   "productive_min": 100,
    "deliverables": [
     "publish_pr:PR #169",
     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
@@ -20741,6 +20741,17 @@
     {
      "utc": "2026-12-03T19:45Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f458",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: read Schwartz's TED talk transcript on ted.com: many options cause paralysis and lower satisfaction (regret, opportunity cost, escalating expectations); some limits help. 'Satisficing' not in the talk; book not read. Our guide already narrows twice (assessment returns one care level, never a community; che…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-03T19:45Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f457",
      "avenue": "frontier",
      "lane": null,
@@ -22370,17 +22381,6 @@
      "candidates": 0,
      "added": 0,
      "result": "3 Dec 2026: searched for HFS adult dental and vision pages; found only statute excerpts (305 ILCS 5/5-5, P.A. 102-0043 eyeglasses one pair every two years), nothing on residents of care settings or current HFS practice. Off the care decision; drop. Note ops/strategy/F307-medicaid-dental-vision.md.",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T10:23Z",
-     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
-     "key": "frontier-f306",
-     "avenue": "frontier",
-     "lane": "search",
-     "candidates": 1,
-     "added": 0,
-     "result": "3 Dec 2026: read Medicare.gov dental, hearing aids and eyeglasses pages; the Medicare guide already quotes that Original Medicare doesn't cover 'some vision, hearing and dental services' that Advantage plans may offer, with ask-the-plan advice. A separate list would lengthen a page under measurement (PJ01, #167). Drop…",
      "verdict": "drop"
     }
    ],
@@ -31058,9 +31058,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'paradox of choice', 'barry schwartz' and 'satisfic' appear in no question and no note in ops/strategy (contents checked); Iyengar's choice-overload work was read once (F-series), not Schwartz.",
      "output": "A task or one ready text changed, or 'not applied' with the reason.",
      "why": "A family stuck comparing never books a visit; helping them limit the field honestly is the step before a tour request.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T19:40Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T19:45Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 0,
+     "result": "3 Dec 2026: read Schwartz's TED talk transcript on ted.com: many options cause paralysis and lower satisfaction (regret, opportunity cost, escalating expectations); some limits help. 'Satisficing' not in the talk; book not read. Our guide already narrows twice (assessment returns one care level, never a community; checklist compares up to three places with the same questions). Further narrowing would be ranking. Nothing applied. Note ops/strategy/F458-schwartz-paradox-of-choice.md."
     },
     {
      "id": "F459",
@@ -31118,6 +31123,18 @@
      "evidence": "Keyword search 3 Dec 2026: 'winnetka senior' and 'community house' appear in no question and no note in ops/strategy (contents checked); Winnetka appears only as a Facebook group venue in the post calendar; Wilmette, Skokie, Lincolnwood (F457), Glenview, Highland Park and Lake Forest village pages were read.",
      "output": "An organization added to the referral map with its route, one email text for the operator if a route is published, or 'not applied' with the reason.",
      "why": "REACH: Winnetka is a post venue with no organizational route yet; a village or community-house list would reach its families beyond the Facebook group.",
+     "status": "open",
+     "added_utc": "2026-12-03T19:45Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F464",
+     "priority": 3,
+     "lever": "teacher: Stanford Web Credibility guide…",
+     "question": "LEARN. TEACHER (B.J. Fogg's Stanford Web Credibility Project, its ten guidelines at credibility.stanford.edu/guidelines, in their own words). Families judge a site's credibility in seconds. Walk our home page and one guide on a phone against each of the ten guidelines: which ones we already meet (named people, sources, contact, update dates) and which one we fail most visibly, and is a fix allowed now under the live-page limits (28-day and 30-visitor rules), or is it a task for later?",
+     "evidence": "Keyword search 3 Dec 2026: 'web credibility', 'credibility guidelines' and 'prominence-interpretation' appear in no question and no note in ops/strategy (contents checked); Fogg was read for his behavior model (S16), not his credibility work.",
+     "output": "A task for one credibility fix, or 'not applied' with the reason.",
+     "why": "A visitor who doubts the site in the first seconds neither passes it on nor asks for a visit.",
      "status": "open",
      "added_utc": "2026-12-03T19:45Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
