@@ -876,19 +876,19 @@
    "note": "28-day rule: illinois-parent-refuses-to-move-guardianship published 25 Nov 2026; element eligible 23 Dec 2026."
   },
   {
-   "id": "ACQ-506",
-   "task": "Correct selling-parents-house-illinois-medicaid on drafts: apply every required correction (10) and recommended addition (5) in ops/reviews/selling-parents-house-illinois-medicaid.md in one commit under Build's checks; then one verify task by an independent reader.",
+   "id": "ACQ-508",
+   "task": "Verify the corrections to selling-parents-house-illinois-medicaid",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "correct:selling-parents-house-illinois-medicaid:r1",
+   "key": "verify:selling-parents-house-illinois-medicaid:0da4815",
    "priority": 1,
-   "evidence": "ops/reviews/selling-parents-house-illinois-medicaid.md (reader agent, 3 Dec 2026): Verdict publish-ready after corrections; 6 scope defects, 10 corrections, 5 additions.",
-   "expected_tour_acquisition_value": "a house-sale guide for Illinois families deciding how to pay for care becomes publishable without a wrong rule",
+   "evidence": "drafts 0da4815 applies the packet's corrections and additions (ACQ-506).",
+   "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "one drafts commit applying all corrections and additions with the five checks passing; packet line 'Corrections applied'; verify task added",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-03T18:28Z"
+   "found_utc": "2026-12-03T18:35Z"
   }
  ],
  "completed": [
@@ -13656,6 +13656,27 @@
    "lesson": "check-guides pins the who-to-call download block's exact markup and count; a plain extra link to the same PDF passes.",
    "done_utc": "2026-12-03T18:33Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-506",
+   "task": "Correct selling-parents-house-illinois-medicaid on drafts: apply every required correction (10) and recommended addition (5) in ops/reviews/selling-parents-house-illinois-medicaid.md in one commit under Build's checks; then one verify task by an independent reader.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:selling-parents-house-illinois-medicaid:r1",
+   "priority": 1,
+   "evidence": "ops/reviews/selling-parents-house-illinois-medicaid.md (reader agent, 3 Dec 2026): Verdict publish-ready after corrections; 6 scope defects, 10 corrections, 5 additions.",
+   "expected_tour_acquisition_value": "a house-sale guide for Illinois families deciding how to pay for care becomes publishable without a wrong rule",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one drafts commit applying all corrections and additions with the five checks passing; packet line 'Corrections applied'; verify task added",
+   "status": "done",
+   "found_utc": "2026-12-03T18:28Z",
+   "result": "drafts 0da4815 (fast-forward, no force): all 10 corrections and 5 recommended additions of ops/reviews/selling-parents-house-illinois-medicaid.md applied in one commit. Two made the packet's other way: no allowed host carries the current text of 89 IAC 120.380/381/385, so the three HFS rule PDFs are labelled as the 2012-13 emergency amendments and the reader is told to ask the FCRC caseworker; the 120.385 equity quote was removed. Checks: build 63 URLs; test.js 669/669; check-guides 3788 passed; check-citations all 168 resolve; check-mobile-nav skipped (websockets missing). Quotecheck 28/28 FOUND. Reviewed date kept (as 661db05). Verify task added.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "drafts 0da4815"
+   },
+   "done_utc": "2026-12-03T18:35Z"
   }
  ],
  "blocked": [],
@@ -13666,7 +13687,7 @@
   "picked": "ACQ-502 added (waiting_on_data to 4 Dec 06:00Z); ACQ-501 untouched (4 Dec 06:00Z)",
   "why": "Worked: 31 study blocks (8 act); site absent from Bing/DuckDuckGo found (S10); ACQ-502 queued; stopped: time; resume: next session on F386-F391"
  },
- "last_verified_action": "ACQ-507 done 2026-12-03T18:33Z: PR #170 (claude/who-to-call-printable-top from main): the who-to-call short answer ends 'These numbers and the others below are on a one-page printable sheet' …",
+ "last_verified_action": "ACQ-506 done 2026-12-03T18:35Z: drafts 0da4815 (fast-forward, no force): all 10 corrections and 5 recommended additions of ops/reviews/selling-parents-house-illinois-medicaid.md applied in on…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -14575,13 +14596,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T18:34Z",
+   "utc": "2026-12-03T18:35Z",
    "since_utc": "2026-12-03T18:09Z",
    "productive_min": 23,
    "deliverables": [
     "publish_pr:PR #169",
     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
-    "pr:PR #170"
+    "pr:PR #170",
+    "correction:drafts 0da4815"
    ]
   },
   "monitor": {

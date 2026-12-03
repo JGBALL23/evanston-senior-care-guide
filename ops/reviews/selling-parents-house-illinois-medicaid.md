@@ -74,3 +74,4 @@
 Quotations checked: 20. Claims scope-checked: 29. Scope defects: 6. Corrections required: 10.
 Verdict: publish-ready after corrections
 Reader: agent in cse_014eaiSdDjtvnBfn6i5iwhT6
+Corrections applied: drafts 0da4815, 2026-12-03, cse_014eaiSdDjtvnBfn6i5iwhT6 (corrections 1-10 and recommended additions 1-5; item 2 by labelling the 2012-13 emergency-rule copies, since no allowed host carries the current code text; the 120.385 equity quote removed)
