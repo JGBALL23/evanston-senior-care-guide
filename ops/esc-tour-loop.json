@@ -787,6 +787,27 @@
    "found_utc": "2026-12-03T10:32Z",
    "not_before_utc": "2026-12-06T06:00Z",
    "note": "3 Dec 2026: held for a free live-page slot (three a Chicago day; 4-5 Dec taken)."
+  },
+  {
+   "id": "ACQ-499",
+   "task": "Live-page addition (from F318): in assisted-living-quote-checklist-illinois, in 'The checklist: is everything in writing?', add one line on medication help: which of the three levels the quote includes and what each costs, sourced to 77 Ill. Adm. Code 295.4010(g)(5): the service plan states 'Whether the resident requires medication reminders, supervision of self-administered medication, or medication administration' (and 295.4010(b)(3): a registered nurse joins the plan when the resident receives 'medication administration'). Read on ftp.ilga.gov 3 Dec 2026; re-read the same day and cite ilga.gov. Scope: licensed Illinois assisted living and shared housing establishments. Small review PR from current main, reader-verified.",
+   "workstream": "conversion",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-F318-quote-checklist-medication",
+   "evidence": "F318 3 Dec 2026: the live quote checklist (reviewed 1 Dec) never mentions medication; 77 IAC 295.4010 read on ftp.ilga.gov; the move-timing guide already quotes the same rule for the service plan.",
+   "expected_tour_acquisition_value": "A family comparing quotes before a tour asks about the line item most likely to change the monthly price; the checklist stays the tool they bring to tours.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the line, build and suites pass, quotation checker FOUND, reader verified",
+   "score": 8.0,
+   "status": "waiting_on_data",
+   "priority": 2,
+   "found_utc": "2026-12-03T10:35Z",
+   "not_before_utc": "2026-12-29T15:00Z",
+   "note": "Quote checklist changed 1 Dec; 28-day rule until 29 Dec."
   }
  ],
  "completed": [
@@ -14352,7 +14373,7 @@
    "holder": "cse_014eaiScRfyH4YksxzjLfbN7",
    "utc": "2026-12-03T10:34Z",
    "since_utc": "2026-12-03T09:45Z",
-   "productive_min": 43,
+   "productive_min": 44,
    "deliverables": [
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md"
@@ -20102,6 +20123,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T10:35Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "key": "frontier-f318",
+     "avenue": "frontier",
+     "lane": "search",
+     "candidates": 1,
+     "added": 1,
+     "result": "3 Dec 2026: read 77 IAC 295.4010 and 295.4020 on ftp.ilga.gov: the service plan states whether the resident needs medication reminders, supervision or administration (RN in the plan for administration); mandatory services do not include medication. The live quote checklist never mentions medication. Queued ACQ-499 (on…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T10:32Z",
      "run": "cse_014eaiScRfyH4YksxzjLfbN7",
      "key": "frontier-f317",
@@ -21729,17 +21761,6 @@
      "candidates": 3,
      "added": 0,
      "result": "Read 3 Dec 2026: Endeavor Health Geriatric Medicine page (support services include 'Community resources: Connections to local services, support groups and social activities', given by its own staff; no public list of outside resources, no route to suggest one); Endeavor Alzheimer's and memory disorders page (family su…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T05:15Z",
-     "run": "cse_014eaiSen4rNcMdnXbztr96W",
-     "key": "frontier-f177",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "3 Dec 2026: every score.org page tried answered 403 to this session (curl and WebFetch: '10 Free Advertising Ideas For Small Business', the Austin chapter's 'Four Free Small Business Marketing Ideas', '11 Free Ways To Get Publicity', the Westmoreland marketing resource). Search snippets (not read at source, so not use…",
      "verdict": "watch"
     }
    ],
@@ -28065,9 +28086,14 @@
      "evidence": "Text search of the live quote checklist 3 Dec 2026: no mention of medication; the move-timing guide quotes the service plan's medication levels. ilga.gov is an allowed host.",
      "output": "A sourced checklist line as a review PR task, or 'nothing to apply'.",
      "why": "Medication help is one of the largest line items in a quote and a common surprise after move-in.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T10:34Z",
-     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T10:35Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "added": 1,
+     "result": "3 Dec 2026: read 77 IAC 295.4010 and 295.4020 on ftp.ilga.gov: the service plan states whether the resident needs medication reminders, supervision or administration (RN in the plan for administration); mandatory services do not include medication. The live quote checklist never mentions medication. Queued ACQ-499 (one sourced checklist line, from 29 Dec). Note ops/strategy/F318-medication-help.md."
     },
     {
      "id": "F319",
