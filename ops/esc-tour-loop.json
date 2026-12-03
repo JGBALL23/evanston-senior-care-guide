@@ -832,6 +832,26 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-03T16:51Z",
    "note": "3 Dec 17:05Z (cse_014eaiSaVizBaax8PrpdAzmH): was status ready with a future not_before_utc, so status counted it as eligible and every close reported next yes for work no session may start before 4 Dec 06:00Z (the Chicago day's 3 live-page improvements were used). Held as waiting_on_data until then; recheck_due makes it ready."
+  },
+  {
+   "id": "ACQ-502",
+   "task": "Link the Medicare hub page from the three cluster guides that Search Console shows and that never link to it: add does-medicare-pay-for-senior-care to the related guides (RELATED in build-guides.py) of illinois-nursing-home-preadmission-screening, illinois-fide-snp-explained and nursing-homes-evanston, as one small review PR against main from current main (live-page change: counts toward the day's three).",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:medicare-hub-backlinks",
+   "evidence": "Make Search Console read 2 Dec 2026 (period 2-29 Nov): /guides/does-medicare-pay-for-senior-care/ 1239 impressions, 0 clicks, position 32.4; illinois-nursing-home-preadmission-screening 113 impressions, illinois-fide-snp-explained 68; 'does medicare pay for nursing home care' and similar queries recur. main 3 Dec: _dist shows none of the three pages links to the hub (18 other pages do). HubSpot 'Topic clusters' (updated 17 Jun 2026, read 3 Dec): every cluster page links to the pillar. Frontier F363.",
+   "expected_tour_acquisition_value": "a stronger hub page for the site's largest query family moves it toward page one, where Illinois families searching Medicare and nursing-home costs can find the guide and its tour path",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR open against main with the three RELATED entries, build clean and every suite passing, PR number in planner/lanes[id=search]/open_prs; or a verdict that RELATED rules (inbound minimum, three per page) make it impossible, with the reason",
+   "not_before_utc": "2026-12-04T06:00Z",
+   "score": 9.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-03T17:51Z"
   }
  ],
  "completed": [
@@ -14443,9 +14463,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdVmJKE6g4NmuriKa6",
-   "utc": "2026-12-03T17:51Z",
+   "utc": "2026-12-03T17:52Z",
    "since_utc": "2026-12-03T17:42Z",
-   "productive_min": 7
+   "productive_min": 8
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -20336,9 +20356,20 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 12,
    "exhausted_max_hours": 96,
-   "exhausted_until_utc": "2026-12-04T05:03Z",
-   "empty_streak": 1,
+   "exhausted_until_utc": "",
+   "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-03T17:52Z",
+     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "key": "frontier-f363",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 5,
+     "added": 1,
+     "result": "F363 act, 3 Dec 2026. Read: HubSpot 'Topic clusters: The next evolution of SEO' (updated 17 Jun 2026); main 3 Dec _dist link graph and RELATED; Make Search Console read 2 Dec. Hub /guides/does-medicare-pay-for-senior-care/ 1239 impr, 0 clicks, pos 32.4; 18 pages link to it; 3 cluster pages in the read do not (preadmis…",
+     "verdict": "act"
+    },
     {
      "utc": "2026-12-03T17:51Z",
      "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
@@ -21965,17 +21996,6 @@
      "added": 1,
      "result": "Read 3 Dec 2026: IDoA SHIP 'Medicare Choices' booklet (2026 edition, PDF of 19 Feb 2026), section 'The IL Medigap Birthday Law' (65 to 75 with an existing Medigap policy; 45 days from each birthday; any policy with the same company or an affiliate with equal or lesser benefits; no denial, conditions or pricing on heal…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T05:40Z",
-     "run": "cse_014eaiSen4rNcMdnXbztr96W",
-     "key": "frontier-f215",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 1,
-     "result": "Read 3 Dec 2026: CJE SeniorLife home and 'Caregiver Resources' page (cje.net/supportiveservices/caregiver-resources/): a list of CJE's own services (clinical intake 773.508.1000, counseling, support groups, consultations); outside links only to its own projects and funders; no list of outside information sites and no …",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -29022,9 +29042,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'hubspot' and 'topic cluster' appear in no question or note; Make Search Console read 2 Dec: /guides/does-medicare-pay-for-senior-care/ 1239 impressions, 0 clicks, position 32.4.",
      "output": "One review PR adding missing internal links (live-page limit applies), or 'not applied' with the reason.",
      "why": "Internal links tell Google which page is the hub for a topic; the page with most of our impressions sits on page three.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T17:50Z",
-     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6"
+     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T17:52Z",
+     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "added": 1,
+     "result": "F363 act, 3 Dec 2026. Read: HubSpot 'Topic clusters: The next evolution of SEO' (updated 17 Jun 2026); main 3 Dec _dist link graph and RELATED; Make Search Console read 2 Dec. Hub /guides/does-medicare-pay-for-senior-care/ 1239 impr, 0 clicks, pos 32.4; 18 pages link to it; 3 cluster pages in the read do not (preadmission screening 113, FIDE SNP 68, nursing-homes-evanston). Added ACQ-502 (RELATED links, review PR, not before 4 Dec 06:00Z: live-page cap used today). Not added: extra-help and Medicaid-pending pages (no impressions in the read); hub content (changed within 28 days, PJ01). Note o…"
     },
     {
      "id": "F364",
