@@ -580,6 +580,27 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-03T06:35Z",
    "note": "3 Dec 2026: today's three live-page slots are used (ACQ-417, ACQ-418, ACQ-419); this takes a 4 Dec slot."
+  },
+  {
+   "id": "ACQ-468",
+   "task": "Add a short 'After approval: the yearly renewal' passage to the live guide illinois-medicaid-long-term-care, scoped exactly as the sources scope it: HFS 'Renewing My Medicaid' (hfs.illinois.gov/healthchoice/renewingmymedicaid.html, read 3 Dec 2026) says people getting care through HealthChoice Illinois are asked to renew every year, a letter comes by mail, Manage My Case can renew automatically, and 'If you do not respond, your coverage will automatically end'; questions 1-866-255-5437. Plus HFS's SNAP & Medicaid fact sheet (read 3 Dec 2026): update contact details at abe.illinois.gov (Manage My Case) and respond to state mail at once; its 6-month renewals and work rules apply to ACA adults 19-64 without Medicare, not to a parent on Medicare, and the passage says so only if it mentions them. Review PR against main in a live-page slot, reader-checked; one round per page.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-F238-medicaid-renewal",
+   "priority": 3,
+   "evidence": "F238, 3 Dec 2026: HFS 'Renewing My Medicaid' page and HFS SNAP & Medicaid joint fact sheet read; IDHS MR #13.09 (2013, Form 1229A mailed to nursing home and SLF customers) and DD.19.012 read as background only (internal manuals, not cited). grep of main: illinois-medicaid-long-term-care, illinois-supportive-living-program and illinois-medicaid-pending-nursing-home say nothing about renewal.",
+   "expected_tour_acquisition_value": "keeps the Medicaid guide the complete answer for families paying for care with Medicaid; small direct tour effect, mainly trust and return visits",
+   "impact": 1,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the passage, build and every suite pass, quotation checker FOUND, reader check verified, number in the lane's open_prs",
+   "not_before_utc": "2026-12-04T06:00Z",
+   "score": 3.0,
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-03T06:42Z",
+   "note": "3 Dec 2026: today's three live-page slots are used; takes a later slot (4 Dec has ACQ-464 and ACQ-465 first)."
   }
  ],
  "completed": [
@@ -13585,7 +13606,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSduWK9vACKtGJNxG5o",
-   "utc": "2026-12-03T06:41Z",
+   "utc": "2026-12-03T06:42Z",
    "since_utc": "2026-12-03T06:16Z",
    "deliverables": [
     "verification:ops/reviews/live/evanston-who-to-call.md",
@@ -13598,11 +13619,7 @@
     "verification:ops/reviews/live/evanston-who-to-call.md",
     "pr:161"
    ],
-   "productive_min": 3,
-   "current": {
-    "what": "explore:frontier:F238",
-    "since_utc": "2026-12-03T06:36Z"
-   }
+   "productive_min": 9
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
@@ -19229,6 +19246,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T06:42Z",
+     "run": "cse_014eaiSduWK9vACKtGJNxG5o",
+     "key": "frontier-f238",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "Read 3 Dec 2026: HFS 'Renewing My Medicaid' (HealthChoice Illinois members renew yearly; mailed letter; Manage My Case; no response ends coverage; 1-866-255-5437), HFS SNAP & Medicaid joint fact sheet (6-month renewals and work rules for ACA adults 19-64 without Medicare from 1 Jan 2027; update contact details at abe.…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T06:35Z",
      "run": "cse_014eaiSduWK9vACKtGJNxG5o",
      "key": "frontier-f237",
@@ -20860,17 +20888,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read ilaging.illinois.gov/programs/nutrition.html and main's built illinois-home-delivered-meals page (2 Dec 2026). State gives only age 60+, contact your AAA (map tool), HelpLine; no income test, fee or wait. Guide's short answer already states all of these in the state's terms. Nothing to apply: query is national, p…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-02T18:32Z",
-     "run": "cse_014eaiSetoAov4q6WhHq18Mc",
-     "key": "frontier-f93",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 3,
-     "added": 0,
-     "result": "Read 2 Dec 2026: medicare.gov/coverage/caregiver-training-services (Part B covers it when training helps the patient meet treatment goals set with a provider; 20% after the Part B deductible) and the three named live guides on main. None is the right home: VA guide is VA benefits, hire-family guide is state pay progra…",
      "verdict": "drop"
     }
    ],
@@ -25832,9 +25849,14 @@
      "evidence": "illinois-medicaid-long-term-care and illinois-supportive-living-program cover applying, not renewing; HFS renewal pages have not been read.",
      "output": "Note; one sourced addition by review PR (outside the 28-day rule) or 'nothing to apply'.",
      "why": "A missed renewal can end coverage for a parent already in care, which is when families scramble.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T06:14Z",
-     "added_by": "cse_014eaiSen4rNcMdnXbztr96W"
+     "added_by": "cse_014eaiSen4rNcMdnXbztr96W",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T06:42Z",
+     "run": "cse_014eaiSduWK9vACKtGJNxG5o",
+     "added": 1,
+     "result": "Read 3 Dec 2026: HFS 'Renewing My Medicaid' (HealthChoice Illinois members renew yearly; mailed letter; Manage My Case; no response ends coverage; 1-866-255-5437), HFS SNAP & Medicaid joint fact sheet (6-month renewals and work rules for ACA adults 19-64 without Medicare from 1 Jan 2027; update contact details at abe.illinois.gov; answer state mail), IDHS MR #13.09 (2013: Form 1229A mailed to nursing home and SLF customers) and DD.19.012 (developmental disability waivers) as background. Our three Medicaid long-term care guides say nothing on renewal. Act: ACQ-468, one scoped passage on illino…"
     },
     {
      "id": "F239",
