@@ -1173,23 +1173,19 @@
    "found_utc": "2026-12-03T20:52Z"
   },
   {
-   "id": "ACQ-532",
-   "task": "Build a guide: moving a parent into assisted living in Evanston: what to do with the furniture and belongings that will not fit (what the City of Evanston offers for bulk items, donation and recycling; the federal tax rule on donated household goods from irs.gov; questions to ask the community about what the apartment includes). Sources from allowed hosts only (cityofevanston.org, irs.gov, illinois.gov); no business named or recommended. Review PR against main from claude/<name> if cityofevanston.org is cited (drafts' gate does not list it), otherwise on drafts.",
+   "id": "ACQ-533",
+   "task": "Review parent-belongings-moving-assisted-living-evanston under the review rules",
    "workstream": "build",
    "lane": "build",
-   "source": "plan",
-   "key": "frontier-F536-belongings-before-move",
-   "evidence": "Study F536 (3 Dec 2026): Bob Moesta's own account (Demand-Side Sales 101, as quoted on Commoncog's case page; his Business of Software talk transcript) of downsizing buyers who would not move until the question of their belongings (a dining table) was answered: anxiety and habit outweighed push and pull. Families ask it in public: national caregiver Q&A forum threads on how much furniture to take to an assisted living or independent living studio and how to move a parent's things in a week (read 3 Dec 2026). No live or drafts guide mentions belongings, furniture or downsizing (grep 3 Dec 2026).",
-   "expected_tour_acquisition_value": "Removes one of the anxieties that stops a family from moving a parent at all; leads to the move-timing guide and the tour path.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "priority": 3,
+   "source": "followup",
+   "key": "review:parent-belongings-moving-assisted-living-evanston",
+   "priority": 1,
+   "evidence": "build commit 0db88b8 on claude/guide-parent-belongings-evanston (PR #172)",
+   "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "guide built with every check passing and an independent reader review queued, or a verdict that the allowed sources do not carry it",
-   "score": 3.0,
+   "done_when": "packet at ops/reviews/parent-belongings-moving-assisted-living-evanston.md with its counts and verdict",
    "status": "ready",
-   "found_utc": "2026-12-03T21:25Z"
+   "found_utc": "2026-12-03T21:29Z"
   }
  ],
  "completed": [
@@ -14240,6 +14236,37 @@
    },
    "done_utc": "2026-12-03T21:22Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-532",
+   "task": "Build a guide: moving a parent into assisted living in Evanston: what to do with the furniture and belongings that will not fit (what the City of Evanston offers for bulk items, donation and recycling; the federal tax rule on donated household goods from irs.gov; questions to ask the community about what the apartment includes). Sources from allowed hosts only (cityofevanston.org, irs.gov, illinois.gov); no business named or recommended. Review PR against main from claude/<name> if cityofevanston.org is cited (drafts' gate does not list it), otherwise on drafts.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "frontier-F536-belongings-before-move",
+   "evidence": "Study F536 (3 Dec 2026): Bob Moesta's own account (Demand-Side Sales 101, as quoted on Commoncog's case page; his Business of Software talk transcript) of downsizing buyers who would not move until the question of their belongings (a dining table) was answered: anxiety and habit outweighed push and pull. Families ask it in public: national caregiver Q&A forum threads on how much furniture to take to an assisted living or independent living studio and how to move a parent's things in a week (read 3 Dec 2026). No live or drafts guide mentions belongings, furniture or downsizing (grep 3 Dec 2026).",
+   "expected_tour_acquisition_value": "Removes one of the anxieties that stops a family from moving a parent at all; leads to the move-timing guide and the tour path.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "priority": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "guide built with every check passing and an independent reader review queued, or a verdict that the allowed sources do not carry it",
+   "score": 3.0,
+   "status": "done",
+   "found_utc": "2026-12-03T21:25Z",
+   "result": "Built guide parent-belongings-moving-assisted-living-evanston as review PR #172 against main (claude/guide-parent-belongings-evanston, 0db88b8; cites cityofevanston.org, not on drafts' gate). Covers: ask what the apartment includes first (links quote checklist and move-timing guides); City of Evanston special pick-ups after a move-out under the 2026 pilot (limits by building size, fees outside them, 311, set-out rules, no electronics in trash); medication drop-off at Police HQ, sharps at Fire HQ, electronics at Levy Senior Center and Ecology Center; IRS Pub 526 (2025 returns) good-used-condition rule, low value of used items, Schedule A, not tax advice. Build, test.js 768/768, check-guides 5293/0, all tools suites, citations (2 pre-existing Trulee 403s), quotecheck 4/4 FOUND. Review task queued.",
+   "sources": [
+    "https://cityofevanston.org/departments/public_works/services/waste_services/special_pick_ups.php",
+    "https://cityofevanston.org/departments/public_works/services/waste_services/special_collection_services.php",
+    "https://www.irs.gov/publications/p526"
+   ],
+   "deliverable": {
+    "type": "guide",
+    "ref": "PR #172"
+   },
+   "done_utc": "2026-12-03T21:29Z",
+   "minutes": 5
   }
  ],
  "blocked": [],
@@ -14250,7 +14277,7 @@
   "picked": "none (no ready tasks)",
   "why": "Worked: 6 frontier questions answered from their own sources (F532 act: Senior Connections handoff em-1209s prepared; F527, F533 drop; F531, F534, F535 watch); stopped: time; resume: next session continues study questions"
  },
- "last_verified_action": "ACQ-531 done 2026-12-03T21:22Z: Independent reader agent (fresh context) checked commit ec697ff on claude/guide-dementia-wandering-illinois: all six changed sentences hold against their sourc…",
+ "last_verified_action": "ACQ-532 done 2026-12-03T21:29Z: Built guide parent-belongings-moving-assisted-living-evanston as review PR #172 against main (claude/guide-parent-belongings-evanston, 0db88b8; cites cityofeva…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -15159,15 +15186,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfEfm9MzbAfED8dBmW",
-   "utc": "2026-12-03T21:25Z",
+   "utc": "2026-12-03T21:29Z",
    "since_utc": "2026-12-03T21:03Z",
-   "productive_min": 13,
+   "productive_min": 18,
    "deliverables": [
     "guide:PR #171",
     "review_packet:ops/reviews/parent-with-dementia-wandering-missing-illinois.md",
     "correction:ec697ff",
-    "verification:ec697ff"
-   ]
+    "verification:ec697ff",
+    "guide:PR #172"
+   ],
+   "current": {
+    "what": "ACQ-533",
+    "since_utc": "2026-12-03T21:29Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -20583,9 +20615,10 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [
-     171
+     171,
+     172
     ],
-    "owner_open": 3,
+    "owner_open": 4,
     "cooldown_until_utc": "2026-12-04T06:17Z",
     "last_planned_utc": "2026-12-03T18:17Z",
     "last_plan_result": "3 Dec 2026: read Make's Search Console read of 2 Dec (top 40 queries) against main build-guides.py, DEMAND.md Open/Done on drafts, and the build queue. Every Medicare/assisted living, VA caregiver, POA, advance directive, meals and nursing-home cost query maps to a live guide (cost guide already ti…",
