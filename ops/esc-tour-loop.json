@@ -13159,7 +13159,7 @@
    "holder": "cse_014eaiSen4rNcMdnXbztr96W",
    "utc": "2026-12-03T05:23Z",
    "since_utc": "2026-12-03T03:57Z",
-   "productive_min": 30,
+   "productive_min": 31,
    "deliverables": [
     "map_item:S2, R1, SC5",
     "verification:main b7e3a41",
@@ -13167,7 +13167,7 @@
     "publish_pr:#159"
    ],
    "current": {
-    "what": "explore:frontier:F188",
+    "what": "explore:frontier:F189",
     "since_utc": "2026-12-03T05:23Z"
    }
   },
@@ -18715,6 +18715,17 @@
     {
      "utc": "2026-12-03T05:23Z",
      "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "key": "frontier-f188",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: HACC Ann Rainey Apartments page (thehacc.org: senior building at 1011 Howard Street, Evanston, 62+, very-low-income limit $32,650 for one person, 'No Available Units'; links only HACC's generic 'Helpful Resources'), HACC Residents hub (forms, waitlists, recertification), and /resident-services/ (404).…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-03T05:23Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
      "key": "frontier-f187",
      "avenue": "frontier",
      "lane": null,
@@ -20337,17 +20348,6 @@
      "added": 1,
      "result": "Read 2 Dec 2026: FCA 'Taking Care of YOU: Self-Care for Family Caregivers' (two other FCA sheets 404); main and live va-caregiver-support-program and illinois-hire-family-member-caregiver. VA guide already links respite and the Illinois caregiver support guide. Hire-a-family-member guide links neither, though both are…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-02T05:35Z",
-     "run": "cse_014eaiSf7sUzjxM5qn5CNqCg",
-     "key": "frontier-f51",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 3,
-     "added": 0,
-     "result": "Read 2 Dec 2026: Evanston Now North Shore Calendar (Add an event -> CitySpark event form); City of Evanston calendar event page (no submission route served; guessed addresses 404); RoundTable submit page 404, none found by search; EPL directory 404 since 1 Dec; Patch needs an account (evaluated before). Calendars take…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -24458,9 +24458,14 @@
      "evidence": "R13 (29 Nov) found no route at one building; HACC's Evanston senior buildings are cited in the independent-living guide; their resident services pages have not been read.",
      "output": "A verdict per building (act with one prepared handoff, watch or drop).",
      "why": "Residents of independent senior apartments are the people most likely to need assisted living next, and their families visit.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T05:21Z",
-     "added_by": "cse_014eaiSen4rNcMdnXbztr96W"
+     "added_by": "cse_014eaiSen4rNcMdnXbztr96W",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T05:23Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "added": 0,
+     "result": "Read 3 Dec 2026: HACC Ann Rainey Apartments page (thehacc.org: senior building at 1011 Howard Street, Evanston, 62+, very-low-income limit $32,650 for one person, 'No Available Units'; links only HACC's generic 'Helpful Resources'), HACC Residents hub (forms, waitlists, recertification), and /resident-services/ (404). No resident newsletter, resource board or route to offer a resource sheet is published; consistent with R13 (29 Nov, another Evanston senior building: no route). DROP: no published route; residents' likely next step at that income is Supportive Living or Medicaid, which the live…"
     },
     {
      "id": "F189",
