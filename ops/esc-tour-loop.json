@@ -13067,10 +13067,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-03T08:49Z",
-  "event": "Make controller: completion of cse_014eaiScmiioyvGKQtcMtwcp",
-  "picked": "ACQ-478 waiting_on_data (added)",
-  "why": "Worked: 12 L questions (F260-F271) opened and answered: 1 act (ACQ-478 who-to-call home repair help, from 4 Dec), 4 watch, 7 drop; stopped: no-worthwhile-work; resume: planner cooldown 09:18Z"
+  "utc": "2026-12-03T09:06Z",
+  "event": "Make controller: completion of cse_014eaiSdsgfaLtEsJvbRRLET",
+  "picked": "ACQ-479 done, ACQ-480 done, ACQ-481 done, ACQ-482 done",
+  "why": "Worked: built and reader-verified a new drafts guide on who pays for incontinence supplies (Medicare, Illinois Medicaid, tax); queued a low-vision demand topic; stopped: no-worthwhile-work; resume: publish-ready sweep 18:47Z"
  },
  "last_verified_action": "ACQ-482 done 2026-12-03T09:06Z: Independent reader (agent in cse_014eaiSbJiEERrLNmhbrTeCx, fresh context, not the writer) checked every sentence changed by drafts 661db05: quotation checker 1…",
  "last_stop": {
@@ -13948,21 +13948,88 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbJiEERrLNmhbrTeCx",
-   "utc": "2026-12-03T09:06Z",
-   "since_utc": "2026-12-03T08:49Z",
-   "productive_min": 15,
-   "deliverables": [
-    "guide:drafts 1e10bbd",
-    "review_packet:ops/reviews/incontinence-supplies-medicare-medicaid-illinois.md",
-    "correction:drafts 661db05",
-    "verification:ops/reviews/incontinence-supplies-medicare-medicaid-illinois.md"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbJiEERrLNmhbrTeCx",
+    "start_utc": "2026-12-03T08:49Z",
+    "end_utc": "2026-12-03T09:06Z",
+    "launch": "completion of cse_014eaiSdsgfaLtEsJvbRRLET",
+    "outcome": "Worked: built and reader-verified a new drafts guide on who pays for incontinence supplies (Medicare, Illinois Medicaid, tax); queued a low-vision demand topic; stopped: no-worthwhile-work; resume: publish-ready sweep 18:47Z",
+    "done": 4,
+    "changed": 9,
+    "tasks": "ACQ-479 done, ACQ-480 done, ACQ-481 done, ACQ-482 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-03T09:45Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 7.1,
+    "budget_used_hours_7d": 17.9,
+    "productive_min": 15,
+    "deliverables": [
+     "guide:drafts 1e10bbd",
+     "review_packet:ops/reviews/incontinence-supplies-medicare-medicaid-illinois.md",
+     "correction:drafts 661db05",
+     "verification:ops/reviews/incontinence-supplies-medicare-medicaid-illinois.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "demand lane planned (+0: Search Console 2 Dec queries all covered; ilga.gov still TLS-blocked for F63); frontier F272 low vision (act: DEMAND topic da27aa3, Lighthouse dropped as channel); channels stroke support groups (drop, registry blocked 403); needs incontinence supplies (+1, built 1e10bbd, corrected 661db05, verified); INSPECT rota: no row past its interval (last entries 1-3 Dec); publish-ready port of the new page left to sweep angle publish-ready at 18:47Z because package #159 was cut and awaits merge; sweeps cooling (asset-gaps 18:50Z, draft-review 19:33Z); ACQ-478 waits for PR #161; ACQ-076 VA rates recheck 15:00Z",
+    "resume_when": "publish-ready sweep 18:47Z or ACQ-076 VA rate recheck 15:00Z, or merge of package #159",
+    "sweep_due_left": [],
+    "sessions_24h": 23,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 3,
+     "avenue_classes": [
+      "channels",
+      "frontier",
+      "needs"
+     ],
+     "tasks_added": 1,
+     "concluded": {
+      "utc": "2026-12-03T09:06Z",
+      "run": "cse_014eaiSbJiEERrLNmhbrTeCx",
+      "explorations": 3,
+      "avenue_classes": [
+       "channels",
+       "frontier",
+       "needs"
+      ],
+      "tasks_added": 1,
+      "skipped": null,
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f272"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdsgfaLtEsJvbRRLET",
     "start_utc": "2026-12-03T08:37Z",
@@ -18876,64 +18943,16 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSe5wNUBxHLWf7WibG9",
-    "start_utc": "2026-11-30T09:12Z",
-    "end_utc": "2026-11-30T09:20Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: review PR #118 (advance directive guide search title) and sixth cut of package #114; stopped: no-worthwhile-work; resume: demand-questions sweep 10:02Z",
-    "done": 1,
-    "changed": 5,
-    "tasks": "ACQ-320 done",
-    "next": "no",
-    "wake_minutes": 30,
-    "next_due_utc": "2026-11-30T10:02Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.6,
-    "budget_used_hours_7d": 16.3,
-    "productive_min": 5,
-    "deliverables": [
-     "pr:#118"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Idle-check start (work_now false). TOURS FIRST: (1) Facebook: growth.json holds checked post texts for 30 Nov, 2, 3, 5 and 7 Dec slots, nothing to add; (2) referrers: today's 2 Gmail drafts already made (ACQ-301), follow-up proposals for 18 Nov orgs written (ACQ-292/295); (3) live pages: Search Console read of 25 Nov -> ACQ-320 advance directive title, PR #118 (now 3 live-page changes today with #116, #117; limit reached); does-medicare-pay-for-senior-care (781 impr) changed 28 Nov, inside 14 days; benefit-access results explored 28 Nov; (4) new pages: rehab guide built today plus the 6 AM routine's page = 2, limit reached; ACQ-118 blocked by ilga.gov, named in FOR THE OPERATOR. Plan publis…",
-    "resume_when": "sweep demand-questions at 10:02Z; then ACQ-238/ACQ-243 at 15:00Z and monitor at 16:29Z",
-    "sweep_due_left": [],
-    "sessions_24h": 24,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-03T08:49Z",
-   "eligible_now": 2,
+   "written_utc": "2026-12-03T09:06Z",
+   "eligible_now": 1,
    "next_due": [
+    {
+     "utc": "2026-12-03T09:45Z",
+     "what": "planner cooldown ends"
+    },
     {
      "utc": "2026-12-03T15:00Z",
      "what": "ACQ-076"
@@ -18953,10 +18972,6 @@
     {
      "utc": "2026-12-03T18:50Z",
      "what": "sweep angle asset-gaps"
-    },
-    {
-     "utc": "2026-12-03T19:33Z",
-     "what": "sweep angle draft-review"
     }
    ]
   },
@@ -21308,14 +21323,16 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after an empty conclusion discovery rests 12 hours, doubling to 96.",
    "last_conclusion": {
-    "utc": "2026-12-03T08:49Z",
-    "run": "cse_014eaiSdsgfaLtEsJvbRRLET",
-    "explorations": 12,
+    "utc": "2026-12-03T09:06Z",
+    "run": "cse_014eaiSbJiEERrLNmhbrTeCx",
+    "explorations": 3,
     "avenue_classes": [
-     "frontier"
+     "channels",
+     "frontier",
+     "needs"
     ],
     "tasks_added": 1,
-    "skipped": "the previous session (ended 08:36Z) recorded channels, search and quality avenues 1-3 minutes before this session started, and 154 frontier answers in 24 hours ended mostly watch or drop with sources…",
+    "skipped": null,
     "rest_hours": 0
    }
   },
@@ -28328,5 +28345,5 @@
    ]
   }
  },
- "next_discovery": "Planning (demand) and backlog discovery are due from 09:18Z. ACQ-478 (who-to-call home repair paragraph) opens 4 Dec 06:00Z after PR #161 merges. Package #159 waits on the supervising session."
+ "next_discovery": "New drafts guide incontinence-supplies-medicare-medicaid-illinois (661db05) is reviewed and its corrections verified: the publish-ready sweep (18:47Z) ports it into the next publish batch. The low-vision topic waits in DEMAND.md Open for the 6 AM routine. ACQ-076 VA rates recheck 15:00Z; ACQ-478 opens after PR #161 merges. Package #159 waits on the supervising session."
 }
