@@ -1171,21 +1171,6 @@
    "not_before": "28 days after the guide went live (3 Dec 2026)",
    "score": 8.0,
    "found_utc": "2026-12-03T20:52Z"
-  },
-  {
-   "id": "ACQ-541",
-   "task": "Verify the corrections to call-medicare-for-parent-authorization",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:call-medicare-for-parent-authorization:be5ad4c",
-   "priority": 1,
-   "evidence": "drafts commit be5ad4c",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-03T21:48Z"
   }
  ],
  "completed": [
@@ -14452,6 +14437,28 @@
    },
    "done_utc": "2026-12-03T21:48Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-541",
+   "task": "Verify the corrections to call-medicare-for-parent-authorization",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:call-medicare-for-parent-authorization:be5ad4c",
+   "priority": 1,
+   "evidence": "drafts commit be5ad4c",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-03T21:48Z",
+   "result": "Independent reader agent checked drafts be5ad4c: the three added sentences (Talk to someone hours and live chat; form use after a death with legal documentation; sources cover 1-800-MEDICARE only, ask a Medicare Advantage or drug plan) match their sources with the same scope; quotecheck 6/6 FOUND; no links added. Corrections verified. The page is ready for the next publish batch.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "drafts be5ad4c"
+   },
+   "done_utc": "2026-12-03T21:49Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -14462,7 +14469,7 @@
   "picked": "none (no ready tasks)",
   "why": "Worked: 6 frontier questions answered from their own sources (F532 act: Senior Connections handoff em-1209s prepared; F527, F533 drop; F531, F534, F535 watch); stopped: time; resume: next session continues study questions"
  },
- "last_verified_action": "ACQ-540 done 2026-12-03T21:48Z: Applied the three recommended additions in one drafts commit be5ad4c: Talk to someone hours (24/7 except some federal holidays) and live chat; CMS-10106 use af…",
+ "last_verified_action": "ACQ-541 done 2026-12-03T21:49Z: Independent reader agent checked drafts be5ad4c: the three added sentences (Talk to someone hours and live chat; form use after a death with legal documentatio…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -15371,9 +15378,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfEfm9MzbAfED8dBmW",
-   "utc": "2026-12-03T21:48Z",
+   "utc": "2026-12-03T21:49Z",
    "since_utc": "2026-12-03T21:03Z",
-   "productive_min": 44,
+   "productive_min": 46,
    "deliverables": [
     "guide:PR #171",
     "review_packet:ops/reviews/parent-with-dementia-wandering-missing-illinois.md",
@@ -15387,12 +15394,9 @@
     "verification:ba6a185",
     "guide:drafts 57ee2c7",
     "review_packet:ops/reviews/call-medicare-for-parent-authorization.md",
-    "correction:drafts be5ad4c"
-   ],
-   "current": {
-    "what": "ACQ-541",
-    "since_utc": "2026-12-03T21:48Z"
-   }
+    "correction:drafts be5ad4c",
+    "verification:drafts be5ad4c"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
