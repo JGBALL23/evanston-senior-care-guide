@@ -134,3 +134,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F54 Fact boxes, Harding Center (2 Dec 2026): absolute numbers, same unit, clear reference class and year; the two cost guides already meet each rule (drop). ops/strategy/F54-fact-boxes.md
 - F55 Legislators' senior pages (2 Dec 2026): office sites unreachable or parked from here, ilga.gov unreachable; no published resource list or route found by search (watch). ops/strategy/F55-legislators-senior-pages.md
 - F115 Made to Stick on post texts (3 Dec 2026): act. Cost post for Highland Park now leads with one monthly figure, the survey's own unit; OEP text already sticky. ops/strategy/F115-made-to-stick.md
+- F116 Professional care managers (3 Dec 2026): drop. ALCA has no route for outside resources; local practices reachable only by a call. ops/strategy/F116-aging-life-care.md
