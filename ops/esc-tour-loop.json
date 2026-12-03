@@ -11895,10 +11895,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-02T21:58Z",
+  "utc": "2026-12-03T00:09Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: recorded Make Search Console read of 2 Dec (2-29 Nov: 2461 impressions, 8 clicks, pos 32.3); stopped: no-worthwhile-work; resume: usage reserve room 00:56Z, then SC3 and the 3 Dec live-page slots"
+  "picked": "none (projects PJ08, PJ01, PJ04 steps; frontier F95-F109 answered: F95 watch, F96 drop, F98 drop, F100 watch, F101 watch, F102 watch, F103 watch, F104 drop, F105 watch, F106 drop, F107 drop, F108 drop, F109 drop)",
+  "why": "Worked: PJ08 Evanston referrer pool used up; search-demand lens no project; PJ01/PJ04 read cannot measure yet; 13 frontier questions answered (I05 clean; 0 tasks); stopped: frontier handoff; resume: open L questions"
  },
  "last_verified_action": "ACQ-435 done 2026-12-02T17:38Z: Second reader check (fresh agent) of 4a140ca: the A-4 sentence now matches 295.4010(e) in scope; quotecheck 19/20 plus the 4.04 quotation found by hand on the …",
  "last_stop": {
@@ -12748,21 +12748,97 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSefhcnKu5jfAwCB111",
-   "utc": "2026-12-03T00:09Z",
-   "since_utc": "2026-12-02T23:56Z",
-   "productive_min": 14,
-   "deliverables": [
-    "project:PJ08 build",
-    "discovery:search-demand no project",
-    "project:PJ01 measure",
-    "project:PJ04 measure"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-02T17:13Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSefhcnKu5jfAwCB111",
+    "start_utc": "2026-12-02T23:56Z",
+    "end_utc": "2026-12-03T00:09Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: PJ08 Evanston referrer pool used up; search-demand lens no project; PJ01/PJ04 read cannot measure yet; 13 frontier questions answered (I05 clean; 0 tasks); stopped: frontier handoff; resume: open L questions",
+    "done": 0,
+    "changed": 16,
+    "tasks": "none (projects PJ08, PJ01, PJ04 steps; frontier F95-F109 answered: F95 watch, F96 drop, F98 drop, F100 watch, F101 watch, F102 watch, F103 watch, F104 drop, F105 watch, F106 drop, F107 drop, F108 drop, F109 drop)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-03T02:10Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.7,
+    "budget_used_hours_7d": 14.5,
+    "productive_min": 14,
+    "deliverables": [
+     "project:PJ08 build",
+     "discovery:search-demand no project",
+     "project:PJ01 measure",
+     "project:PJ04 measure"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "PJ08 (no Evanston-area office with a department address left uncontacted; Skokie library DROP); project discovery lens search-demand (5 clusters, none qualifies: national or owned by PJ01/PJ06, UAI query is Virginia's); PJ01/PJ04 (2 Dec read covers one post-deploy day); I05 inspection after the 2 Dec read (clean; SLP hotline confirmed); 13 frontier questions, all drop or watch, several blocked by unreadable sources (Census 403, venue sites, Facebook); no ready task, no sweep or plan due, package done today, monitor not due until 05:13Z.",
+    "resume_when": "Next session continues the six open L questions (F97, F110-F113 and later); daily package cut 05:00Z; next Make Search Console read ~9 Dec for PJ01/PJ04/PJ06; a reply or tagged visitor for PJ08.",
+    "sweep_due_left": [],
+    "sessions_24h": 17,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 13,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-03T00:09Z",
+      "run": "cse_014eaiSefhcnKu5jfAwCB111",
+      "covered_by": "project discovery",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f109",
+      "frontier-f108",
+      "frontier-f106",
+      "frontier-f107",
+      "frontier-f105",
+      "frontier-f104",
+      "frontier-f103",
+      "frontier-f102",
+      "frontier-f101",
+      "frontier-f98",
+      "frontier-f96",
+      "frontier-f100",
+      "frontier-f95"
+     ],
+     "open_left": 6
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "search-demand",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 3,
+    "next_work": [
+     "frontier questions: 6",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSaUhUtdppvrp48cz9G",
     "start_utc": "2026-12-02T21:57Z",
@@ -17376,72 +17452,15 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSevjzhCGdtogqB81VL",
-    "start_utc": "2026-11-29T21:41Z",
-    "end_utc": "2026-11-29T21:50Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: life insurance guide ported into publish batch #110 (now 4 guides, all suites pass); Calendar scout 0 passed. stopped: no-worthwhile-work; resume: channel-yield sweep 30 Nov 00:20Z, package cut 05:00Z",
-    "done": 2,
-    "changed": 5,
-    "tasks": "ACQ-290 done, ACQ-291 done",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-11-30T00:20Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.1,
-    "budget_used_hours_7d": 13.7,
-    "productive_min": 6,
-    "deliverables": [
-     "publish_pr:PR #110 cead112",
-     "verdict:opportunity_map/discovery/scouts SC4"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "plan publish: +1 (ACQ-290), then +0 (all 4 drafts-only pages in #110); sweep draft-review +0 (all 4 have verified packets); scout SC4 calendar 0 of 5 passed (Levy winter series unpublished, recheck 6 Dec); event wait ACQ-212: PR #104 still open (Joseph's own merge); monitor not due (next 30 Nov 04:47Z), GSC read 25 Nov already recorded; TOURS FIRST (1) outreach: professional class (care managers and elder law) holds 3 proposals before a response, home care agencies R5 drop, congregations D12 drop, libraries R2 drop, municipal R1 closed, Meals at Home explored today, CJE SeniorLife rechecked and stays low fit (runs competing senior living); (2) live pages: no new Search Console read since 25…",
-    "resume_when": "sweep angle channel-yield due 30 Nov 00:20Z; monitor 04:47Z; daily package cut 05:00Z (includes #110 with the life insurance guide); new pages allowed again on 30 Nov Chicago; a new Make Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 15,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-02T21:58Z",
-   "eligible_now": 0,
+   "written_utc": "2026-12-03T00:09Z",
+   "eligible_now": 2,
    "next_due": [
     {
      "utc": "2026-12-03T02:10Z",
      "what": "SC3"
-    },
-    {
-     "utc": "2026-12-03T03:29Z",
-     "what": "usage reserve has room for discovery again"
     },
     {
      "utc": "2026-12-03T04:50Z",
@@ -17458,6 +17477,10 @@
     {
      "utc": "2026-12-03T05:37Z",
      "what": "sweep angle search-console"
+    },
+    {
+     "utc": "2026-12-03T05:38Z",
+     "what": "sweep angle asset-gaps"
     }
    ]
   },
@@ -17502,7 +17525,7 @@
    "note": "2026-12-02T09:14Z fourth cut of 2 Dec by the ESCG worker (cse_014eaiSc1YtBBBrZB8G2Zyhs, after ACQ-425/426/427/428): #149 merged clean onto f409d42 -> 034532a; build clean (68 URLs), every suite passes (check-mobile-nav not run: websockets); quotecheck va-caregiver-support-program 36/36 FOUND. Earlier: 2026-12-02T05:34Z second cut of 2 Dec by the ESCG worker (cse_014eaiSf7sUzjxM5qn5CNqCg, after ACQ-408/409/410): #144 merged clean onto 3a60e07 -> 9ad93a1; build clean (67 URLs), every suite passes (check-mobile-nav not run: browser); quotecheck 8/8 on the move-out guide. | 2026-12-02T05:01Z morning cut of 2 Dec by the ESCG worker (cse_014eaiScFBSNN9PzNQxe9rrt, ACQ-407): new package #143 from main 4983546 merging #133, #138, #140 (clean), #141 (build-guides.py SRC union: #133's URL line and #141's added idoa_legal entry both kept), #142 (clean) -> 3a60e07; build clean (67 URLs), every suite passes (check-mobile-nav not run: browser); quotecheck 20/20 on the look-back guide; #127 OUT. | 2026-12-02T00:02Z evening cut of 1 Dec by the ESCG worker (cse_014eaiSdKB5Hd5Xjvw8HaKRZ, ACQ-401 from the supervisor): #129 branch at 414aa32 + #135, #130, #131 (build-guides.py SOURCES-LIST UNION, added/removed lines identical to each PR), #132, #134, #136, #139 (clean), #137 (union) -> 79c2970; #133 and #138 OUT (source-line collisions); build clean (67 URLs), every suite passes (check-mobile-nav not run: browser), quotecheck 94/94 FOUND on 7 pages. | 2026-12-01T10:22Z third cut of 1 Dec by the ESCG worker (cse_014eaiSeHp11XgMNnJ9in5uP, after ACQ-243/367/368): new package #129 from main a376f81 merging #128 (Life Plan contracts guide, e061818, Corrections verified); build clean, every suite passes (check-mobile-nav not run: browser), quotecheck 4/4; #127 left OUT as decision A. | 2026-12-01T10:06Z second cut of 1 Dec by the ESCG worker (cse_014eaiSeHp11XgMNnJ9in5uP, after ACQ-366): package #123 merged at 09:50Z, so the package is #127 alone (check-citations.sh supplies the verified ilga",
    "merged_utc": "2026-12-02T09:49Z"
   },
-  "next_discovery": "Next: reserve room 3 Dec 00:56Z, package cut 05:00Z, monitor 05:13Z, live-page improvements ACQ-417..424 from 06:00Z. Waiting on Joseph: decision A (#151) and the alz.org host for ACQ-396.",
+  "next_discovery": "Next due: SC3 at 02:10Z, the daily package cut from 05:00Z, monitor 05:13Z, sweeps 05:37Z. Open L questions F97, F110-F113 continue in the next session. PJ01/PJ04 wait for the next weekly Make Search Console read (~9 Dec); PJ08 waits for replies to em-1202w/1203n/1204v.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
