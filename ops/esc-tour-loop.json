@@ -14231,9 +14231,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScRfyH4YksxzjLfbN7",
-   "utc": "2026-12-03T10:16Z",
+   "utc": "2026-12-03T10:17Z",
    "since_utc": "2026-12-03T09:45Z",
-   "productive_min": 21,
+   "productive_min": 22,
    "deliverables": [
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md"
@@ -19985,6 +19985,17 @@
     {
      "utc": "2026-12-03T10:17Z",
      "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "key": "frontier-f299",
+     "avenue": "frontier",
+     "lane": "distribution",
+     "candidates": 2,
+     "added": 0,
+     "result": "3 Dec 2026: read Medicare.gov 'Flu vaccines' (Part B, $0 with assignment, once a season) and the pneumococcal summary; COVID/RSV pages 404 at tried URLs. No guide is about vaccines, so a post would land off-promise and duplicate every pharmacy's reminder; the Medicare guide already names preventive services. Drop. Not…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-03T10:17Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
      "key": "frontier-f298",
      "avenue": "frontier",
      "lane": "search",
@@ -21612,17 +21623,6 @@
      "added": 0,
      "result": "Read 3 Dec 2026: Google Search Central 'Article structured data': no required properties; recommended author (name, url), dateModified, datePublished, headline, image ('multiple high-resolution images', 'minimum of 50K pixels', aspect ratios 16x9, 4x3, 1x1). Script over main's _dist (with #154): 65 guide Article recor…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T03:15Z",
-     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
-     "key": "frontier-f157",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "3 Dec 2026: searched AARP Foundation Tax-Aide for Evanston and Skokie sites. Tax-Aide's own site (taxaide.aarpfoundation.org) says service is closed for the 2026 season; its site locator lists sites only during the season (about February to mid-April). The only library listing found (evpl.org, 'AARP tax professionals …",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -27624,9 +27624,14 @@
      "evidence": "Keyword search 3 Dec 2026: vaccine, COVID and pneumonia appear in no question; flu only in passing (S08, S19, L06, F134). medicare.gov is an allowed host; program P4 wants post texts for every operator slot through mid-December.",
      "output": "A post text in growth.json ready with its claims checked, or a sourced line as a review PR, or a drop.",
      "why": "A useful, seasonal, no-ask post keeps the guide in front of local caregivers between care posts.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T10:16Z",
-     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T10:17Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "added": 0,
+     "result": "3 Dec 2026: read Medicare.gov 'Flu vaccines' (Part B, $0 with assignment, once a season) and the pneumococcal summary; COVID/RSV pages 404 at tried URLs. No guide is about vaccines, so a post would land off-promise and duplicate every pharmacy's reminder; the Medicare guide already names preventive services. Drop. Note ops/strategy/F299-winter-vaccines.md."
     },
     {
      "id": "F300",
