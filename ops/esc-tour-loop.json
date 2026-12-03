@@ -1009,6 +1009,25 @@
    "status": "ready",
    "priority": 2,
    "found_utc": "2026-12-03T19:27Z"
+  },
+  {
+   "id": "ACQ-517",
+   "task": "Live-page improvement (review PR against main, in the next PR on independent-living-evanston, under the live-page limits): after the guide's HACC waitlist passage, add one sourced sentence: to search listed affordable and accessible rentals beyond one building's waitlist, the State's housing locator ILHousingSearch.org (sponsored by the Illinois Housing Development Authority, HFS, DHS and the Illinois Department on Aging) is free, with a toll-free call center, 1-877-428-8844, weekdays 8 a.m. to 7 p.m. Central. Read ilhousingsearch.org/About.html and the home page the same day and cite them; say only what they say; check the guide's allowed-host rule first and drop the task if ilhousingsearch.org is not an allowed host.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-F444-ilhousingsearch-line",
+   "evidence": "Frontier F444, 3 Dec 2026 (curl): ilhousingsearch.org home: 'a free, online resource for renters and property providers in Illinois', 'affordable, accessible, and market-rate housing', call 1.877.428.8844 Monday-Friday 8am-7pm Central, TTY 7-1-1; About: 'sponsored by the Illinois Housing Development Authority, Illinois Department of Healthcare and Family Services, Illinois Department of Human Services, and Illinois Department on Aging'; Resources page lists only statewide public and national resources (no suggestion route). None of the 71 live pages (3 Dec 2026) names it; independent-living-evanston covers only HACC's waitlist (F331).",
+   "expected_tour_acquisition_value": "a family pricing independent living sees the public alternative searched in one place; trust in the guide's completeness; small",
+   "impact": 1,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "the sentence is in a review PR with both pages cited and read the same day, build and suites pass; or dropped under the allowed-host rule",
+   "score": 2.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-03T19:34Z"
   }
  ],
  "completed": [
@@ -14760,9 +14779,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T19:33Z",
+   "utc": "2026-12-03T19:34Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 85,
+   "productive_min": 87,
    "deliverables": [
     "publish_pr:PR #169",
     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
@@ -20701,6 +20720,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T19:34Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f444",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 1,
+     "result": "3 Dec 2026: read ilhousingsearch.org home, About, Resources (curl): free state-sponsored rental locator (IHDA, HFS, DHS, IDoA; Emphasys), call center 1-877-428-8844 weekdays 8-7 Central; resources list statewide/national only (Alzheimer's Association finder, AAAs, SLP), no suggestion route. No route for our guide. Non…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T19:33Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f443",
@@ -22333,17 +22363,6 @@
      "added": 0,
      "result": "3 Dec 2026: read IDoA 'Language Accessibility' (language assistance through the Senior HelpLine 1-800-252-8966, weekdays 8:30-5; no language named); who-to-call sheet on main lists the HelpLine without saying so. Act: folded into ACQ-478 (same page, one commit, 4 Dec slot), quoting the sentence and not claiming Spanis…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T10:13Z",
-     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
-     "key": "frontier-f293",
-     "avenue": "frontier",
-     "lane": "search",
-     "candidates": 1,
-     "added": 1,
-     "result": "3 Dec 2026: read Google's 'Help Google Search know the best date for your web page'; checked 67 guides on main: 'Last reviewed' equals dateModified on all, but sits at the page foot (not prominent). Same fix as F125, parked to 29 Dec by the 28-day rule on the byline (1 Dec) and never queued: now ACQ-493 waiting until …",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -30782,9 +30801,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'ilhousingsearch', 'socialserve' and 'HUD resource locator' appear in no question and no note in ops/strategy (contents checked); 'housing search' once in task text.",
      "output": "An organization added to the referral map with its route, one email text for the operator if a route is published, a task for a content line, or 'not applied' with the reason.",
      "why": "REACH: families searching for a parent's next home use the state's housing locator before they look at care; its resources page is where they look next.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T19:28Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T19:34Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 1,
+     "result": "3 Dec 2026: read ilhousingsearch.org home, About, Resources (curl): free state-sponsored rental locator (IHDA, HFS, DHS, IDoA; Emphasys), call center 1-877-428-8844 weekdays 8-7 Central; resources list statewide/national only (Alzheimer's Association finder, AAAs, SLP), no suggestion route. No route for our guide. None of our 71 live pages names it. Added ACQ-517: one cited sentence on independent-living-evanston after the HACC passage, subject to the allowed-host rule. Note ops/strategy/F444-ilhousingsearch.md."
     },
     {
      "id": "F445",
@@ -30861,6 +30885,18 @@
      "why": "REACH: who says it matters as much as what is said; the guide needs messengers families already trust.",
      "status": "open",
      "added_utc": "2026-12-03T19:33Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F451",
+     "priority": 3,
+     "lever": "company: hospital patient and family ad…",
+     "question": "LEARN. COMPANY (the public pages of the patient and family advisory councils of the hospitals serving Evanston: Endeavor Health Evanston Hospital and Northwestern Medicine, read as a family member who has been through a parent's hospital stay). What do the councils do, who serves on them, do they review or produce patient-family materials or resource lists, and is there a published route by which a free, sourced local guide could be put in front of them? Public pages only; no application or contact.",
+     "evidence": "Keyword search 3 Dec 2026: 'advisory council', 'PFAC' and 'family advisory' appear in no question and no note in ops/strategy (contents checked); hospital pages were read only for case management, caregiver articles and staff benefits (F383, R3, D9).",
+     "output": "An organization added to the referral map with its route, a task, or 'not applied' with the reason.",
+     "why": "REACH: family advisors shape what hospitals hand families at discharge, the moment many families first need a guide.",
+     "status": "open",
+     "added_utc": "2026-12-03T19:34Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
     }
    ],
