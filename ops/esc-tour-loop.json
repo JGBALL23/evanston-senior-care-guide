@@ -316,13 +316,13 @@
   },
   {
    "id": "ACQ-418",
-   "task": "Add a 'Help for you, the caregiver' line to the live sheet evanston-who-to-call: quote the Illinois Department on Aging's Caregiver Resource Centers sentence (respite, counselling, support groups, training) and link the live guide illinois-family-caregiver-support-program; review PR against main in a live-page slot, reader-checked; keep the printable PDF consistent if it draws from the same text",
+   "task": "Add a 'Help for you, the caregiver' line to the live sheet evanston-who-to-call: quote the Illinois Department on Aging's Caregiver Resource Centers sentence (respite, counselling, support groups, training) and link the live guide illinois-family-caregiver-support-program; review PR against main in a live-page slot, reader-checked; keep the printable PDF consistent if it draws from the same text ALSO in the same commit (added 3 Dec 2026, F221; one round per page): one line for a parent who cannot pay a bill, from the City's Emergency Assistance page (cityofevanston.org/departments/health_human_services/human_services/emergency_assistance.php, read 3 Dec 2026): the City's General Assistance Office helps eligible Evanston residents with rental, mortgage, condominium assessment, utility (to stop or restore a disconnection) and food assistance, once in 12 months, for a documented emergency; (847) 448-8112, City Hall, 909 Davis St. Keep the PDF consistent if it draws from the same text, and keep the sheet one page.",
    "workstream": "conversion",
    "lane": "search",
    "source": "plan",
    "key": "improve:who-to-call-caregiver-help",
    "priority": 2,
-   "evidence": "ops/strategy/F70-idoa-caregiver-pages.md: ilaging.illinois.gov caregiver pages read 2 Dec 2026; the who-to-call sheet has no caregiver-support line though the state lists Caregiver Resource Centers as the caregiver's own help",
+   "evidence": "ops/strategy/F70-idoa-caregiver-pages.md: ilaging.illinois.gov caregiver pages read 2 Dec 2026; the who-to-call sheet has no caregiver-support line though the state lists Caregiver Resource Centers as the caregiver's own help; City of Evanston Emergency Assistance page read 3 Dec 2026 (F221)",
    "expected_tour_acquisition_value": "the most printable local asset becomes complete for the family member doing the caring, who is the one who books tours",
    "impact": 2,
    "confidence": 4,
@@ -13278,7 +13278,7 @@
    "holder": "cse_014eaiSen4rNcMdnXbztr96W",
    "utc": "2026-12-03T05:45Z",
    "since_utc": "2026-12-03T03:57Z",
-   "productive_min": 57,
+   "productive_min": 58,
    "deliverables": [
     "map_item:S2, R1, SC5",
     "verification:main b7e3a41",
@@ -13286,11 +13286,7 @@
     "publish_pr:#159",
     "research_report:ops/research/resource-lists-2026-12-03.md",
     "research_report:ops/research/resource-lists-2026-12-03.md"
-   ],
-   "current": {
-    "what": "explore:frontier:F221",
-    "since_utc": "2026-12-03T05:45Z"
-   }
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
@@ -18836,6 +18832,17 @@
     {
      "utc": "2026-12-03T05:45Z",
      "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "key": "frontier-f221",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "Read 3 Dec 2026: City of Evanston Emergency Assistance page (rental, mortgage, condominium assessment, utility and food assistance for Evanston residents 18+ not eligible for General Assistance, income eligible, documented emergency; General Assistance Office, City Hall, (847) 448-8112) and the Vulnerable Populations …",
+     "verdict": "act"
+    },
+    {
+     "utc": "2026-12-03T05:45Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
      "key": "frontier-f220",
      "avenue": "frontier",
      "lane": null,
@@ -20460,17 +20467,6 @@
      "added": 0,
      "result": "2 Dec 2026: IDPH Assisted Living page read (licensed-establishment list, complaint forms, termination/appeal forms, Part 295 and the Act). Every next step it offers is already on our live guides (inspection-records names the licensed list; complaint and move-out guides cover the rest). Nothing to apply. Note ops/strat…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-02T06:37Z",
-     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
-     "key": "frontier-f82",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "2 Dec 2026: cms.gov MSP pages (2 addresses) and medicare.gov publication 10126 answered 404; no further guessing. Nothing read. Watch. Note ops/strategy/F82-msp-outreach.md.",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -25142,9 +25138,14 @@
      "evidence": "Evanston Township was dissolved into the City in 2014; the who-to-call sheet lists Senior Services, APS, the HelpLine and the ombudsman; General Assistance has not been read.",
      "output": "Note; one sourced line by review PR on the who-to-call sheet (outside the 28-day rule) or 'nothing to apply'.",
      "why": "A parent in financial trouble is often the moment a family starts looking at other living arrangements.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T05:42Z",
-     "added_by": "cse_014eaiSen4rNcMdnXbztr96W"
+     "added_by": "cse_014eaiSen4rNcMdnXbztr96W",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T05:45Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "added": 0,
+     "result": "Read 3 Dec 2026: City of Evanston Emergency Assistance page (rental, mortgage, condominium assessment, utility and food assistance for Evanston residents 18+ not eligible for General Assistance, income eligible, documented emergency; General Assistance Office, City Hall, (847) 448-8112) and the Vulnerable Populations Assistance Program page (basic needs fund, immigrant-focused partner list). General Assistance itself targets adults seeking work, not older residents. The who-to-call sheet has no line for a parent who cannot pay a bill. Applied: the Emergency Assistance line is folded into ACQ-…"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
