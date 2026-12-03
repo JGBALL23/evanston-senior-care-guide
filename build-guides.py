@@ -12826,8 +12826,10 @@ GUIDES = [
                    "5 units), a pick-up of up to 3 cubic yards is scheduled through "
                    "311 at no extra charge under a pilot that started on 1 April 2026, "
                    "up to 12 cubic yards in a calendar year. Medicines, sharps and "
-                   "electronics do not go in that pick-up; the City names where each "
-                   "goes."),
+                   "electronics do not go in that pick-up; the City names drop-off "
+                   "points for medicines, sharps and some electronics such as phones, "
+                   "laptops and monitors, but says desktop computers are no longer "
+                   "accepted there."),
         "sources": srcs("evanston_special_pickups", "evanston_special_collection", "irs_p526"),
         "body": [
             ("Before anything is given away", [
@@ -12860,18 +12862,29 @@ GUIDES = [
                 "</ul>",
                 "<p>The page gives a sense of size: about 1 cubic yard is a recliner "
                 "chair, 3 cubic yards a couch or twin mattress, and 6 cubic yards one "
-                "mattress and box spring or 25 medium garbage bags. Going over the "
-                "limits, or a property outside the City&rsquo;s residential or condo "
-                "program, means a fee on the water bill: $100 for a pick-up of up to 3 "
-                "cubic yards and $25 for each further cubic yard.</p>",
+                "mattress and box spring or 25 medium garbage bags. A property outside "
+                "the City&rsquo;s residential or condo program is charged for each "
+                "special pick-up on its water bill: $100 for up to 3 cubic yards and "
+                "$25 for each further cubic yard. A property in the program that does "
+                "not schedule through 311, or puts out more than the limits at one "
+                "time or over a calendar year, may be charged those fees.</p>",
                 "<p>To book one, the page says to call or text the Public Works "
                 "Agency at 847-448-4311, or dial 311 in Evanston. Everything must be "
                 "out by 7 a.m. on the day, placed on the alley line or parkway, "
                 "because crews will not remove items from private property. The page "
                 "says no hazardous materials or construction material are collected, "
-                "that tires and appliances are scheduled separately through 311, and "
-                "that &ldquo;It is illegal in Illinois to dispose of electronics in "
-                "the trash.&rdquo;</p>",
+                "and that &ldquo;It is illegal in Illinois to dispose of electronics in "
+                "the trash.&rdquo; Tires and appliances, such as a refrigerator or a "
+                "washer, do not count towards the limits: the page says to call 311 or "
+                "847-448-4311 to arrange their free removal, scheduled separately. It "
+                "also says there are limits to the number of special pick-ups that can "
+                "be scheduled each day, so book well before the move-out.</p>",
+                "<p>For paint, cleaning products and other household chemicals, the "
+                "City&rsquo;s Special Collection Services page says: &ldquo;The City of "
+                "Evanston does NOT collect hazardous waste materials.&rdquo; It points "
+                "residents to collection sites around Chicagoland provided by the "
+                "Illinois Environmental Protection Agency, and lists them with their "
+                "days and hours; check with the site before you go.</p>",
                 "<p>These rules are the City of Evanston&rsquo;s. If your parent "
                 "lives in another town, ask that town or its waste hauler.</p>",
             ]),
@@ -12889,7 +12902,14 @@ GUIDES = [
                 "the Evanston Ecology Center, 2024 McCormick Blvd., as places to drop "
                 "off cable receivers, mobile phones, computer monitors, laptops and "
                 "tablets, and MP3 players for recycling during their business hours. "
-                "It says desktop computers are no longer accepted at either.</p>",
+                "It says desktop computers are no longer accepted at either. Small "
+                "household appliances such as toasters, microwaves, vacuum cleaners "
+                "and lamps can go in the garbage, it says, if they cannot be donated "
+                "for reuse or recycled elsewhere.</p>",
+                "<p>Mercury thermometers do not go in the pill collection unit: the "
+                "page says they can only be disposed of by contacting the Solid Waste "
+                "Agency of Northern Cook County (SWANCC) directly, at (847) "
+                "724-9205.</p>",
             ]),
             ("Giving furniture and household goods away: the federal tax rule", [
                 "<p>IRS Publication 526, for 2025 returns, says: &ldquo;You can&rsquo;t "
@@ -12901,7 +12921,13 @@ GUIDES = [
                 "price paid when new.&rdquo; It also says that, generally, a "
                 "charitable contribution can only be deducted by itemizing deductions "
                 "on Schedule A, and it explains which organizations qualify to "
-                "receive deductible contributions. This page is not tax advice; for "
+                "receive deductible contributions. For an item that is not in good "
+                "used condition, it allows a deduction only if more than $500 is "
+                "deducted for it and a qualified appraisal and Form 8283, Section B "
+                "are included. That edition covers 2025 returns; a donation made in "
+                "2026 goes on the 2026 return, and this page does not have the 2026 "
+                "edition&rsquo;s rules, so check the current edition at IRS.gov/Pub526 "
+                "or ask a tax preparer. This page is not tax advice; for "
                 "your parent&rsquo;s own return, ask a tax preparer.</p>",
             ]),
             ("What to keep for the new apartment", [
