@@ -490,14 +490,14 @@ SRC = {
                                   'Income Standards & Resource Limits (PDF)',
                                   'https://ilaging.illinois.gov/content/dam/soi/en/web/aging/ship/'
                                   'documents/medicaidincomeassetlimits.pdf'),
-    "hfs_resources_rule": ('Illinois HFS \u2014 89 Ill. Adm. Code 120.380, Resources (PDF)',
+    "hfs_resources_rule": ('Illinois HFS \u2014 89 Ill. Adm. Code 120.380, Resources, emergency amendment effective July 1, 2012 through June 30, 2013 (PDF)',
                            'https://hfs.illinois.gov/content/dam/soi/en/web/hfs/'
                            'sitecollectiondocuments/emergencyrules120_380.pdf'),
-    "hfs_exempt_resources_rule": ('Illinois HFS \u2014 89 Ill. Adm. Code 120.381, Exempt Resources (PDF)',
+    "hfs_exempt_resources_rule": ('Illinois HFS \u2014 89 Ill. Adm. Code 120.381, Exempt Resources, emergency amendment effective July 1, 2012 through June 30, 2013 (PDF)',
                                   'https://hfs.illinois.gov/content/dam/soi/en/web/hfs/'
                                   'sitecollectiondocuments/emergencyrules120_381.pdf'),
     "hfs_ltc_factors_rule": ('Illinois HFS \u2014 89 Ill. Adm. Code 120.385, Factors Affecting '
-                             'Eligibility for Long Term Care Services (PDF)',
+                             'Eligibility for Long Term Care Services, emergency amendment effective July 1, 2012 through June 30, 2013 (PDF)',
                              'https://hfs.illinois.gov/content/dam/soi/en/web/hfs/'
                              'sitecollectiondocuments/emergencyrules120_385.pdf'),
 }
@@ -9856,13 +9856,16 @@ GUIDES = [
                    "<strong>exempt resource</strong> &mdash; not counted toward "
                    "Medicaid&rsquo;s asset limit &mdash; for as long as your parent "
                    "lives there, or has left it for a nursing home while a spouse "
-                   "or dependent relative stays behind, or while it is genuinely "
-                   "for sale. Once your parent moves out for good with no spouse or "
+                   "or dependent relative stays behind. A home that is no longer "
+                   "exempt is still not counted for at least six months while it "
+                   "is listed for sale and your parent keeps making a good-faith "
+                   "effort to sell it; after six months HFS reviews whether to "
+                   "extend that. Once your parent moves out for good with no spouse or "
                    "dependent relative remaining, or once the home actually "
                    "<strong>sells</strong>, that protection changes: the equity, or "
                    "the cash in hand, becomes a resource HFS counts toward "
-                   "eligibility. Neither HFS&rsquo;s own 2026 notice nor any other "
-                   "page this guide could read states a grace period for "
+                   "eligibility. None of the state pages this guide read "
+                   "states a grace period for "
                    "reinvesting sale proceeds into another home &mdash; see "
                    "below."),
         "sources": srcs("hfs_exempt_resources_rule", "hfs_resources_rule",
@@ -9893,40 +9896,53 @@ GUIDES = [
                 "principal place of residence.&rdquo; In plain terms: the clock "
                 "does not start on moving day itself, but it does start the very "
                 "next month.</p>",
+                "<p>A note on the rule text quoted on this page: the copies of 89 "
+                "Ill. Adm. Code 120.380, 120.381 and 120.385 that HFS publishes on "
+                "its own website are emergency amendments, which each copy dates "
+                "as &ldquo;effective July 1, 2012 through June 30, 2013&rdquo;. "
+                "This guide quotes those HFS copies. Before relying on any detail "
+                "of them, ask the Family Community Resource Center (FCRC) "
+                "caseworker handling the application how the rule reads "
+                "today.</p>",
             ]),
             ("A home equity limit applies too &mdash; but it has exceptions", [
                 "<p>Separately from whether the home is exempt as a residence, "
                 "HFS's rule on long-term-care eligibility (89 Ill. Adm. Code "
-                "120.385) caps how much equity an exempt home can carry. The rule "
-                "states a person &ldquo;shall not be eligible for long term care "
-                "services if the person's equity interest in his or her "
-                "homestead exceeds the minimum home equity as allowed and "
-                "increased annually under federal law,&rdquo; with the dollar "
-                "figure rising every year by the Consumer Price Index, rounded to "
-                "the nearest $1,000. The Illinois Department on Aging's own 2026 "
+                "120.385) caps how much home equity a person can have and still "
+                "be eligible for long term care services. HFS's 2012-13 "
+                "emergency copy of that rule ties the cap to the minimum home "
+                "equity figure under federal law, raised every year by the "
+                "Consumer Price Index and rounded to the nearest $1000; this "
+                "guide does not quote that copy's wording as the rule in force "
+                "today. The Illinois Department on Aging's own 2026 "
                 "Medicaid income and resource standards sheet lists that figure "
                 "for 2026 as a <strong>Home Equity Limit of $752,000</strong>. "
                 "Like the spousal allowance figures elsewhere on this site, this "
                 "is reissued every year &mdash; do not carry it past 2026; ask "
-                "the Family Community Resource Center (FCRC) handling the "
+                "the FCRC handling the "
                 "application for the current year's figure.</p>",
                 "<p>HFS's rule also states the equity limit does not apply at "
                 "all &mdash; whatever the home is worth &mdash; when certain "
                 "people are &ldquo;lawfully residing in the person's home&rdquo;: "
-                "&ldquo;the person's spouse; the person's child who is under age "
-                "21; or the person's adult child who is blind&hellip; or "
-                "disabled.&rdquo; Where none of those apply and the equity limit "
+                "&ldquo;the person's spouse&rdquo;; &ldquo;the person's child "
+                "who is under age 21&rdquo;; or &ldquo;the person's adult child "
+                "who is blind&rdquo; or &ldquo;disabled&rdquo; (as the rule "
+                "defines those terms). Where none of those apply and the equity limit "
                 "would otherwise cut off eligibility, the same rule allows a "
                 "person to &ldquo;request a hardship waiver,&rdquo; and lists "
                 "what HFS considers: how long the person owned and lived in the "
                 "home, whether a local property boom inflated its value after "
                 "they bought it, whether the home is a substantial share of the "
-                "person's total assets, and whether it can realistically be sold "
-                "or rented out.</p>",
+                "person's total assets, and &ldquo;whether the person intends to "
+                "return to the home after a period of institutionalization or, "
+                "if the person does not intend to return, whether the home can "
+                "be sold after being listed for sale or, if it cannot be sold, "
+                "can produce income commensurate with similar income producing "
+                "properties in the geographic area.&rdquo;</p>",
             ]),
             ("If the home is listed for sale but has not sold yet", [
                 "<p>This is the detail that matters most for the "
-                "&ldquo;should we sell before or after the move&rdquo; question. "
+                "<em>should we sell before or after the move?</em> question. "
                 "Once a home stops being exempt as a residence, HFS's rule on "
                 "resources (89 Ill. Adm. Code 120.380) does not automatically "
                 "count it as an available asset if it is genuinely for sale: "
@@ -9949,6 +9965,13 @@ GUIDES = [
                 "property.&rdquo; A family that prices realistically and keeps "
                 "paperwork from the listing agent is in a stronger position than "
                 "one that cannot show the effort.</p>",
+                "<p>Renting the house out instead of selling it is treated "
+                "differently again. The same rule says a former home that is no "
+                "longer exempt is not counted as available if it &ldquo;is "
+                "producing annual net income for the person in an amount that is "
+                "not less than six percent of the person's equity value in the "
+                "property,&rdquo; with net income worked out after the business "
+                "expenses allowed for federal income tax purposes.</p>",
             ]),
             ("Once the home actually sells", [
                 "<p>HFS's resources rule defines a &ldquo;resource&rdquo; as "
@@ -9960,9 +9983,10 @@ GUIDES = [
                 "account. Once the sale closes, your parent holds cash &mdash; a "
                 "resource like any other &mdash; and HFS counts it against the "
                 "same asset limit as any other money they own.</p>",
-                "<p>For a single applicant on traditional (fee-for-service) "
-                "Medicaid, the Department on Aging's 2026 standards sheet lists "
-                "the AABD Medical resource limit as <strong>$17,500</strong>. "
+                "<p>For a single applicant for AABD Medical (AABD is Aid to the "
+                "Aged, Blind or Disabled), the Department on Aging's 2026 "
+                "standards sheet lists the resource limit as "
+                "<strong>$17,500</strong>. "
                 "Sale proceeds that push total non-exempt resources above that "
                 "figure do not necessarily end eligibility outright &mdash; "
                 '<a href="/guides/illinois-medicaid-long-term-care/">How Illinois '
@@ -9971,14 +9995,32 @@ GUIDES = [
                 "of situation &mdash; but the caseworker, not this guide, works "
                 "out what counts and what a spenddown obligation would be once "
                 "that cash is in hand.</p>",
+                "<p>If your parent is applying for long-term care while a husband "
+                "or wife still lives in the community, HFS's resources rule "
+                "counts the couple's money together: &ldquo;all nonexempt "
+                "resources owned by the institutionalized spouse, the community "
+                "spouse, or both shall be considered available to the "
+                "institutionalized spouse&rdquo;, and &ldquo;From the total "
+                "amount of such resources may be deducted a Community Spouse "
+                "Resource Allowance&rdquo;. The Department on Aging's 2026 "
+                "standards sheet lists the Spousal Impoverishment Resource "
+                "Allowance for 2026 as <strong>$162,660</strong>. That is a "
+                "published figure, not the amount a particular spouse keeps: "
+                "HFS's long-term care brochure says the FCRC caseworker "
+                "&ldquo;will tell you the actual amount you may give to your "
+                "spouse.&rdquo;</p>",
             ]),
             ("Giving the house away, or selling it for less than it is worth", [
                 "<p>Selling at a fair price and selling cheaply to keep more in "
                 "the family are treated very differently. HFS's own long-term "
-                "care brochure states that transfers &ldquo;within 60 months (5 "
-                "years) of the date you apply for medical coverage&rdquo; for "
-                "less than fair value can trigger a penalty period during which "
-                "Medicaid will not pay for long-term care &mdash; the same "
+                "care brochure states that transfers for less than fair value "
+                "made &ldquo;within 60 months (5 years) of the date you apply for "
+                "medical coverage and are living in a nursing home, SLF or you "
+                "apply for or receive in-home care services through DoA&rdquo; "
+                "can trigger a penalty period during which the state will not "
+                "pay for care in a nursing home, a supportive living facility or "
+                "home and community-based services; other medical coverage "
+                "continues if your parent is eligible &mdash; the same "
                 "look-back rule covered in full in "
                 '<a href="/guides/illinois-medicaid-look-back-period/">Illinois '
                 "Medicaid&rsquo;s five-year look-back period and transfer "
@@ -9986,32 +10028,51 @@ GUIDES = [
                 "for well under its market value, even with good intentions, is "
                 "a transfer for less than fair value under this rule, exactly "
                 "like a cash gift would be.</p>",
+                "<p>If the house has already been given away or sold cheaply, "
+                "the same brochure says: &ldquo;You may eliminate a penalty by "
+                "getting back the property that was transferred or you can apply "
+                "for a hardship if it can be proven that the penalty would cause "
+                "you to be without food, shelter, clothing or necessary medical "
+                "care.&rdquo;</p>",
             ]),
             ("If HFS has already filed a lien on the house", [
                 "<p>A lien is a separate issue from the resource rules above, "
                 "and it can exist at the same time your parent still owns and "
-                "lives in the home. HFS's own estate recovery page states that "
-                "if your parent &ldquo;receive[s] AABD, MAG and/or MANG cash "
-                "and medical assistance&rdquo; during their lifetime, &ldquo;a "
-                "lien will be filed in the amount of the cash assistance that "
-                "was received,&rdquo; and that &ldquo;the lien will be released "
-                "if you are discharged from the medical institution to return to "
-                "your home.&rdquo; The same page is explicit that a lien does "
+                "lives in the home. HFS's own estate recovery page says that "
+                "from June 2, 2022, &ldquo;Public Act 102-1037 restricts the "
+                "filing of new liens on real property as a means of collection "
+                "in these cases&rdquo;; &ldquo;Liens filed prior to the effective "
+                "date will still be pursued.&rdquo; For a lien filed before "
+                "then, the page lists two situations: &ldquo;If you receive AABD, "
+                "MAG and/or MANG cash and medical assistance during your "
+                "lifetime, a lien will be filed in the amount of the cash "
+                "assistance that was received&rdquo;, and, for someone on AABD "
+                "medical assistance only who lived in a long-term care facility "
+                "and had been in a medical institution for at least 120 "
+                "consecutive days, &ldquo;a lien will be filed in the amount of "
+                "all medical assistance received, both before and during the "
+                "time&rdquo; in a long-term care facility. For a lien filed "
+                "because your parent was in a medical institution, the page says "
+                "&ldquo;The lien will be released if you are discharged from the "
+                "medical institution to return to your home.&rdquo; It also says "
+                "&ldquo;A lien will not be filed against your real property when "
+                "you reside in a long-term care facility if your property is "
+                "occupied by your spouse, your child under age 21, your child "
+                "over age 21 who is blind or disabled or, in some cases your "
+                "siblings.&rdquo; The same page is explicit that a lien does "
                 "not force a sale: &ldquo;No action will be taken to force the "
                 "sale of your property&rdquo; while your parent is alive, but "
                 "&ldquo;if and when the property is sold, the lien will be paid "
-                "from the sale proceeds.&rdquo; The page also notes that "
-                "&ldquo;Effective June 2, 2022, Public Act 102-1037 restricts "
-                "the filing of new liens on real property,&rdquo; though liens "
-                "filed before that date are still pursued.</p>",
+                "from the sale proceeds.&rdquo;</p>",
             ]),
             ("What this guide could not verify", [
                 "<p>Some state Medicaid programs give a family a window to put "
                 "sale proceeds into a new, smaller home and keep that money "
-                "exempt. Nothing on HFS's own pages this guide could read &mdash; "
-                "including the 2026 notice that sets the Community Spouse "
-                "Resource Allowance and Community Spouse Maintenance Needs "
-                "Allowance &mdash; states whether Illinois offers a reinvestment "
+                "exempt. None of the pages this guide read &mdash; HFS's copies "
+                "of the three rule sections quoted above, HFS's long-term care "
+                "brochure (HFS 3191), HFS's estate recovery page and the "
+                "Department on Aging's 2026 standards sheet &mdash; states "
+                "whether Illinois offers a reinvestment "
                 "window like that, or how long it would last. Rather than guess, "
                 "this guide leaves that question open: ask the FCRC caseworker "
                 "handling the application before assuming the proceeds can be "
