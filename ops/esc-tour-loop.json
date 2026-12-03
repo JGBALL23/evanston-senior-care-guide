@@ -14855,9 +14855,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T19:55Z",
+   "utc": "2026-12-03T19:56Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 111,
+   "productive_min": 112,
    "deliverables": [
     "publish_pr:PR #169",
     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
@@ -20796,6 +20796,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T19:56Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f470",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "3 Dec 2026: ahrq.gov PEMAT pages (pemat.html, pemat-p.html) answered 403; not retried another way; no scoring done. Reopen when the PEMAT-P item list can be read from AHRQ or an AHRQ-published PDF. Note ops/strategy/F470-ahrq-pemat.md.",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-03T19:55Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f469",
@@ -22429,17 +22440,6 @@
      "added": 1,
      "result": "3 Dec 2026: read 77 IAC 295.4010 and 295.4020 on ftp.ilga.gov: the service plan states whether the resident needs medication reminders, supervision or administration (RN in the plan for administration); mandatory services do not include medication. The live quote checklist never mentions medication. Queued ACQ-499 (on…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T10:32Z",
-     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
-     "key": "frontier-f317",
-     "avenue": "frontier",
-     "lane": "partnerships",
-     "candidates": 0,
-     "added": 0,
-     "result": "3 Dec 2026: searched Evanston home care agencies' family/resource pages: results were national directories, BBB, a franchise locator and the removed EPL directory; no agency resource list or listing route. Cold requests excluded by P5. Drop. Note ops/strategy/F317-home-care-agencies.md.",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -31320,9 +31320,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'PEMAT' and 'suitability assessment' appear in no question and no note in ops/strategy (contents checked); AHRQ was read for other topics (teach-back, health literacy toolkit), not for scoring printables.",
      "output": "A task for one printable fix, or 'not applied' with the reason.",
      "why": "The printables are what organizations are asked to hand out; a sheet that scores well on understandability and actionability is one a professional will keep handing out.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T19:51Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T19:56Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 0,
+     "result": "3 Dec 2026: ahrq.gov PEMAT pages (pemat.html, pemat-p.html) answered 403; not retried another way; no scoring done. Reopen when the PEMAT-P item list can be read from AHRQ or an AHRQ-published PDF. Note ops/strategy/F470-ahrq-pemat.md."
     },
     {
      "id": "F471",
@@ -31382,6 +31387,18 @@
      "why": "REACH: Edgewater families already see our posts in its neighborhood group; a ward resource list would reach the ones who are not in that group.",
      "status": "open",
      "added_utc": "2026-12-03T19:55Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F476",
+     "priority": 3,
+     "lever": "teacher: Don Norman, signifiers",
+     "question": "LEARN. TEACHER (Don Norman's own essay 'Signifiers, not affordances' on jnd.org, and his related writing there). He argues people need clear signals of what they can do and what will happen. On a phone, walk from the end of our six-question assessment's result to the next steps it offers (guides, the checklist, the optional tour request): is each next action signalled clearly, with what will happen stated, and which one signifier is weakest? Propose one fix as a task within the live-page limits; the tour form's fields, consent and privacy text stay untouched.",
+     "evidence": "Keyword search 3 Dec 2026: 'don norman', 'signifier' and 'affordance' appear in no question and no note in ops/strategy (contents checked).",
+     "output": "A task for one fix outside the form, or 'not applied' with the reason.",
+     "why": "The result screen is the last step before a tour request; a family that cannot see its next step stops there.",
+     "status": "open",
+     "added_utc": "2026-12-03T19:56Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
     }
    ],
