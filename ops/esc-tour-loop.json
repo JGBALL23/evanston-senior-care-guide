@@ -14392,7 +14392,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScRfyH4YksxzjLfbN7",
-   "utc": "2026-12-03T10:40Z",
+   "utc": "2026-12-03T10:41Z",
    "since_utc": "2026-12-03T09:45Z",
    "productive_min": 51,
    "deliverables": [
@@ -20144,6 +20144,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T10:41Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "key": "frontier-f329",
+     "avenue": "frontier",
+     "lane": "partnerships",
+     "candidates": 0,
+     "added": 0,
+     "result": "3 Dec 2026: searched for patient/family resource libraries at Evanston Hospital and Saint Francis: none described publicly (Family Care Center is a clinic; MH line, chaplaincy, volunteers listed). Discharge/social work routes already judged (L16, F53). Drop. Note ops/strategy/F329-hospital-family-libraries.md.",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T10:40Z",
      "run": "cse_014eaiScRfyH4YksxzjLfbN7",
      "key": "frontier-f328",
@@ -21772,17 +21783,6 @@
      "added": 0,
      "result": "Read 3 Dec 2026: medicare.gov long-term care, SNF care and Medicare costs pages (through the quotation checker and directly). Quotation checker on live does-medicare-pay-for-senior-care: 22 quotations, 22 FOUND, 20 cited pages readable; the answer is in the first sentence ('Medicare pays $0 toward assisted living'). O…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T05:23Z",
-     "run": "cse_014eaiSen4rNcMdnXbztr96W",
-     "key": "frontier-f188",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: HACC Ann Rainey Apartments page (thehacc.org: senior building at 1011 Howard Street, Evanston, 62+, very-low-income limit $32,650 for one person, 'No Available Units'; links only HACC's generic 'Helpful Resources'), HACC Residents hub (forms, waitlists, recertification), and /resident-services/ (404).…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -28294,9 +28294,14 @@
      "evidence": "Keyword search 3 Dec 2026: no question names hospital patient libraries or resource centers; L16 and F53 read discharge and community education pages.",
      "output": "A verdict with one prepared handoff, or a drop.",
      "why": "A family at a parent's bedside after a fall is at the decision point.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T10:40Z",
-     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T10:41Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "added": 0,
+     "result": "3 Dec 2026: searched for patient/family resource libraries at Evanston Hospital and Saint Francis: none described publicly (Family Care Center is a clinic; MH line, chaplaincy, volunteers listed). Discharge/social work routes already judged (L16, F53). Drop. Note ops/strategy/F329-hospital-family-libraries.md."
     },
     {
      "id": "F330",
