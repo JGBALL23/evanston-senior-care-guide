@@ -14394,7 +14394,7 @@
    "holder": "cse_014eaiScRfyH4YksxzjLfbN7",
    "utc": "2026-12-03T10:38Z",
    "since_utc": "2026-12-03T09:45Z",
-   "productive_min": 48,
+   "productive_min": 49,
    "deliverables": [
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md"
@@ -20144,6 +20144,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T10:39Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "key": "frontier-f325",
+     "avenue": "frontier",
+     "lane": "search",
+     "candidates": 0,
+     "added": 0,
+     "result": "3 Dec 2026: read Search Console Help on impressions, clicks and position (impression counted when the link is on the loaded results page, scrolled or not; position = topmost per query, averaged). The scoreboard's impression-weighted average and PJ01's page-row position read the numbers as Google defines them. Clean; s…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T10:38Z",
      "run": "cse_014eaiScRfyH4YksxzjLfbN7",
      "key": "frontier-f324",
@@ -21771,17 +21782,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 3 Dec 2026: ABE 'Apply Without Account' application page (abe.illinois.gov): Approved Representative section ('(1) to sign your application for you, (2) to receive official information about this application, and (3) to act for you on all matters with this agency. It is not necessary to be an Approved Representat…",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T05:21Z",
-     "run": "cse_014eaiSen4rNcMdnXbztr96W",
-     "key": "frontier-f184",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 1,
-     "result": "Read 3 Dec 2026: IDOI 'Long Term Care Traditional & Partnership Program Checklist' (idoi.illinois.gov PDF) and IDOI complaint material (search summary of the Help Center PDF and complaint-process page; the guide already quotes that page), plus the live guide long-term-care-insurance-assisted-living-illinois (h2s: poli…",
      "verdict": "act"
     }
    ],
@@ -28226,9 +28226,14 @@
      "evidence": "Keyword search 3 Dec 2026: no question names the Performance report's definitions; several projects (PJ01, PJ04, PJ06) are measured on these numbers.",
      "output": "A correction to how strategy or cloud.json describes a measure (set), or 'clean'.",
      "why": "Measuring by the wrong definition would steer the whole search program.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T10:38Z",
-     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T10:39Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "added": 0,
+     "result": "3 Dec 2026: read Search Console Help on impressions, clicks and position (impression counted when the link is on the loaded results page, scrolled or not; position = topmost per query, averaged). The scoreboard's impression-weighted average and PJ01's page-row position read the numbers as Google defines them. Clean; supports F291 (position first, not snippet). Note ops/strategy/F325-search-console-definitions.md."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
