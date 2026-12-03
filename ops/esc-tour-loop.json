@@ -457,13 +457,13 @@
   },
   {
    "id": "ACQ-455",
-   "task": "Live-page addition (from F216): in illinois-senior-health-insurance-program (reviewed 29 Oct, outside the 28-day rule), section 'What a SHIP counsellor actually does' or beside the Medigap tool line, add the Illinois Medigap 'Birthday Law' in the state's words: a person 65 to 75 with an existing Medicare supplement policy has a 45-day annual open enrollment period starting on their birthday to buy any Medicare supplement policy from the same company or an affiliate authorized in Illinois with benefits equal to or lesser than the current one, without being denied or priced on health; revised by Public Act 103-0747 from 1 January 2026. Source: Illinois Department on Aging SHIP booklet 'Medicare Choices' (ilaging.illinois.gov, 2026 edition), section 'The IL Medigap Birthday Law'; check 215 ILCS 5/363 on ilga.gov the same day if reachable. Scope: existing Medigap holders only, not Medicare Advantage members. Small review PR against main from claude/<name>, reader-verified.",
+   "task": "Live-page addition (from F216): in illinois-senior-health-insurance-program (reviewed 29 Oct, outside the 28-day rule), section 'What a SHIP counsellor actually does' or beside the Medigap tool line, add the Illinois Medigap 'Birthday Law' in the state's words: a person 65 to 75 with an existing Medicare supplement policy has a 45-day annual open enrollment period starting on their birthday to buy any Medicare supplement policy from the same company or an affiliate authorized in Illinois with benefits equal to or lesser than the current one, without being denied or priced on health; revised by Public Act 103-0747 from 1 January 2026. Source: Illinois Department on Aging SHIP booklet 'Medicare Choices' (ilaging.illinois.gov, 2026 edition), section 'The IL Medigap Birthday Law'; check 215 ILCS 5/363 on ilga.gov the same day if reachable. Scope: existing Medigap holders only, not Medicare Advantage members. Small review PR against main from claude/<name>, reader-verified. ALSO IN THE SAME COMMIT (from F292, 3 Dec 2026): the guide's 'What this guide could not pin down' says no Department on Aging page names local counsellors; the City of Evanston's Levy Senior Center page (cityofevanston.org/departments/prcs/facilities/levy_senior_center/senior_social_services.php, read 3 Dec 2026, allowed host) says under 'Senior Health Insurance Counseling (SHIP)': 'To make an appointment with a SHIP volunteer, please call 847-866-2919.' Add one sourced sentence for Evanston families (scope: the Levy Senior Center's SHIP volunteers; the page states no hours or wait) and narrow the 'could not pin down' sentence so it stays true. One task, one commit, one reader check for both additions (ONE CHECK rule).",
    "workstream": "search",
    "lane": "search",
    "source": "plan",
    "key": "frontier-f216-il-medigap-birthday-law",
    "priority": 2,
-   "evidence": "IDoA SHIP 'Medicare Choices' PDF (created 19 Feb 2026), read 3 Dec 2026: 'If an individual is at least 65 years of age, but no more than 75 years of age, and has an existing Medicare supplement policy the individual is entitled to a New Medicare Supplement Annual Open enrollment period ... begins on the individuals birthdate each year and lasts for 45 days ... with the same company/issuer or with any affiliate ... that offers benefits equal to or lesser than those provided by the previous coverage' and 'Public Act 103-0747 revised with new updates starting 1/1/2026.' No live guide mentions it (grep 'birthday', 3 Dec).",
+   "evidence": "IDoA SHIP 'Medicare Choices' PDF (created 19 Feb 2026), read 3 Dec 2026: 'If an individual is at least 65 years of age, but no more than 75 years of age, and has an existing Medicare supplement policy the individual is entitled to a New Medicare Supplement Annual Open enrollment period ... begins on the individuals birthdate each year and lasts for 45 days ... with the same company/issuer or with any affiliate ... that offers benefits equal to or lesser than those provided by the previous coverage' and 'Public Act 103-0747 revised with new updates starting 1/1/2026.' No live guide mentions it (grep 'birthday', 3 Dec). | F292 3 Dec 2026: City of Evanston Senior Social Services page, SHIP appointments 847-866-2919; Commission on Aging and Disabilities minutes 8 Oct 2026 (Medicare Open Enrollment, SHIP counseling at the Levy Center).",
    "expected_tour_acquisition_value": "a family paying for assisted living can lower a parent's Medigap premium every year without underwriting; a concrete Illinois-only answer the national directories do not give",
    "impact": 3,
    "confidence": 4,
@@ -14210,9 +14210,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScRfyH4YksxzjLfbN7",
-   "utc": "2026-12-03T10:10Z",
+   "utc": "2026-12-03T10:12Z",
    "since_utc": "2026-12-03T09:45Z",
-   "productive_min": 12,
+   "productive_min": 14,
    "deliverables": [
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md"
@@ -19962,6 +19962,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T10:12Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "key": "frontier-f292",
+     "avenue": "frontier",
+     "lane": "search",
+     "candidates": 2,
+     "added": 0,
+     "result": "3 Dec 2026: read the Commission on Aging and Disabilities pages (cityofevanston.org, CivicWeb), the 12 Nov agenda with 8 Oct minutes, and the Levy Senior Social Services page. Minutes: ADA sidewalks, Dementia Friendly committee, SHIP counseling at Levy; no resident care-finding question. Act: SHIP guide says no local …",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T10:11Z",
      "run": "cse_014eaiScRfyH4YksxzjLfbN7",
      "key": "frontier-f291",
@@ -21591,17 +21602,6 @@
      "added": 0,
      "result": "Read 3 Dec 2026: Evanston Public Library 'Supporting Community Wellness' (epl.org/connect/support/): wellness services run by partners (Turning Point's Mobile Living Room, the Mobile Crisis Response Team table, Impact Behavioral Health's monthly table, the Alzheimer's Association caregiver group, brain-health classes …",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T03:04Z",
-     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
-     "key": "frontier-f150",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "3 Dec 2026: searched for Ogilvy's own text on headlines (Confessions of an Advertising Man, 1963; Ogilvy on Advertising, 1983). Both are copyrighted books; no publisher or author page with the chapter text was found, only secondary summaries and quote pages (Copyblogger, ReferralCandy, swipe files, a Substack book clu…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -27484,9 +27484,14 @@
      "evidence": "Keyword search 3 Dec 2026: no question names the Commission on Aging; F166 read Age-Friendly Evanston only. cityofevanston.org is an allowed citation host.",
      "output": "A demand topic or build task with the evidence, a live-page addition from an allowed host, or a drop.",
      "why": "The questions residents bring to their own city commission are local demand in their own words.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T10:10Z",
-     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T10:12Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "added": 0,
+     "result": "3 Dec 2026: read the Commission on Aging and Disabilities pages (cityofevanston.org, CivicWeb), the 12 Nov agenda with 8 Oct minutes, and the Levy Senior Social Services page. Minutes: ADA sidewalks, Dementia Friendly committee, SHIP counseling at Levy; no resident care-finding question. Act: SHIP guide says no local counsellors named, but the City page books SHIP appointments at 847-866-2919 (allowed host); folded into ACQ-455 (same page, one commit, 5 Dec slot). Note ops/strategy/F292-commission-on-aging.md."
     },
     {
      "id": "F293",
