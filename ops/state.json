@@ -2,7 +2,7 @@
   "schema": 1,
   "about": "State for Claude's hourly Evanston Senior Care Guide operator. Public: statuses, venue IDs, tags, times and counts only.",
   "updated_utc": "2026-11-18T23:05Z",
-  "last_run_utc": "2026-12-03T15:13Z",
+  "last_run_utc": "2026-12-03T15:18Z",
   "facebook": {
     "access": {
       "value": "yes",
@@ -547,7 +547,6 @@
     ]
   },
   "log": [
-    "2026-11-27T22:16Z check: no org replies; evening scan at 23:25Z",
     "2026-11-27T23:30Z evening lead scan 11 groups 242 posts 0 leads; no org replies",
     "2026-11-28T02:26Z check: no org replies; late scan 03:30Z",
     "2026-11-28T03:34Z late lead scan 11 groups 195 posts 0 leads; sleeping to Sat 15:00Z",
@@ -586,15 +585,15 @@
     "2026-12-03T02:27Z supervising session: 2 more emails sent (em-1128a RoundTable tip, em-1128c City Senior Services follow-up); 5 today",
     "2026-12-03T03:50Z Wed late lead scan 11 groups 190 posts 0 leads",
     "2026-12-03T15:17Z supervising session: 5 high-intent referrer emails sent from Gmail's own window; 3 skipped (no published address or site down)",
-    "2026-12-03T15:13Z Thu: submitted fb-nsh-1203 (template B costs, North Shore) - pending admin approval; nsh-1126 0/0"
+    "2026-12-03T15:13Z Thu: submitted fb-nsh-1203 (template B costs, North Shore) - pending admin approval; nsh-1126 0/0",
+    "2026-12-03T15:18Z Thu morning lead scan 11 groups 264 posts 0 leads; Edgewater review still pending; inbox: 2 auto-replies (out of office) to supervising-session emails, no real org replies"
   ],
   "next_actions": [
-    "EMAIL: 3 Dec 5 sent 15:10-15:16Z (em-1204a Pestinger Law, em-1205a Residential Home Health, em-1204c CDEL, em-1204b ElderSmart, em-1202w Meals on Wheels NEI) from Gmail's own window; links clean. Skipped: Northshore Eldercare (site down), Dwelling Spaces and Amada (no published address; form or phone only). Watch replies; next 5 from growth.json ready on 4 Dec.",
-    "Wed 19:20Z + 23:30Z: lead scans; 23:30Z engagement check all live posts",
-    "Wed 19:20Z + 23:30Z: lead scans",
-    "Thu 3 Dec after 15:10Z: next post; venue with next_ok passed (check venues), new content per venue",
+    "Thu ~17:20Z: fb-nsh-1203 approval check (pending) + push link when live",
+    "Thu 19:20Z + 23:30Z: lead scans; evening engagement check",
+    "Fri 4 Dec after 15:10Z: next post (EE Friday rule n/a while its post pending; candidates Wilmette A/C, Lake Forest after 6 Dec)",
     "Edgewater: post only once participant review clears",
-    "Rogers Park: no post before 14 Dec"
+    "Outreach email is being handled by the supervising session; do not duplicate"
   ],
   "one_offs": {
     "pr22": "done: released 2026-11-17T00:54Z. Merged with main (all suites passed: check-guides 1501, test.js 768, inquiry validation 36, checklist-click 30, start-source 21, tour-source 23, paying-nav 314, checklist PDF, publish 32; build reproduces _dist); consent wording, form fields, server code and inquiry payload unchanged; merge commit 1dc0004; Netlify deploy 6afba5a9ea3f94d69014251e (4 functions); live check 33/33 files, 0 problems; also shipped the reviewed #27 and #28",
@@ -716,7 +715,7 @@
   "due": {
     "post_next": "2026-12-04T15:10Z",
     "fb_checks": "2026-12-03T17:20Z",
-    "lead_scan": "2026-12-03T15:10Z",
+    "lead_scan": "2026-12-03T19:20Z",
     "metrics": "2026-11-19T00:05Z",
     "venues": "2026-12-04T15:00Z",
     "evanston_join_status": "2026-11-19T15:00Z",
