@@ -503,20 +503,6 @@
    "found_utc": "2026-12-03T00:49Z"
   },
   {
-   "id": "ACQ-443",
-   "task": "PROJECT: high-intent referrers. Families who tour are mostly sent by someone: hospital discharge planners and case managers (Evanston Hospital, Saint Francis in Evanston, nearby rehab and skilled nursing units), home health agencies, geriatric care managers, elder law attorneys, and clergy who run senior ministries in Evanston congregations. Build the list from their own published pages (department address or general address only; no personal addresses), one line each: who they are, why their families are close to a move, the published route to reach them, and which of the guide's assets fits them (who-to-call sheet, tour checklist, Medicaid-pending guide). Write ops/research/high-intent-referrers-2026-12-03.md, then write a short, individual email text per organisation into ops/proposals/ (the supervising session sends 5 a Chicago day from Gmail's own window; never a connector draft) and add each to ops/growth.json ready with status ready.",
-   "workstream": "partnerships",
-   "source": "supervisor",
-   "key": "project-high-intent-referrers",
-   "priority": 1,
-   "evidence": "Owner 2 Dec 20:41 Chicago: the work has been only emails to senior centers, Facebook posts and new pages. 0 tour requests ever; 25 visitors in 7 days. Senior centers and township offices are low intent; discharge planners and care managers meet families in the week a move is decided.",
-   "expected_tour_acquisition_value": "Puts the guide in front of the people who hand families a list the week they must choose a community; one referrer can send several families a month.",
-   "executor": "worker (research and preparation only)",
-   "done_when": "The research file lists at least 15 high-intent referrers with their published routes, and at least 8 individual email texts are ready in growth.json.",
-   "status": "ready",
-   "found_utc": "2026-12-03T02:42Z"
-  },
-  {
    "id": "ACQ-444",
    "task": "PROJECT: local search, not national. Search Console 2 Dec: 2461 impressions, 8 clicks; almost all impressions are national Medicare questions (does Medicare cover assisted living) that bring readers from anywhere, while the local searches that become tours rank badly ('assisted living cost evanston il' position 74, /assisted-living-evanston/ position 51). Read the top local-intent searches a family near Evanston makes the week they choose (assisted living / memory care / nursing home / senior living + Evanston, Skokie, Wilmette, North Shore, near me), see who ranks on page one and why, and build what would earn page one: start with a neutral directory page of every licensed assisted living, memory care and nursing home setting in Evanston from IDPH's own lookup (alphabetical, license type, latest inspection date with the official link, published prices only from the community's own site; never a ranking or recommendation; Westminster Place listed like every other with the employment disclosure). Then fix titles, internal links and the first screen of /assisted-living-evanston/ and /guides/independent-living-evanston/ toward those searches. Report each change with the search it targets.",
    "workstream": "search",
@@ -12121,6 +12107,28 @@
    "lesson": "ftp.ilga.gov fails TLS verification through this session's proxy (unable to get local issuer certificate); quotecheck lists those pages unreadable, so readers must check them with a web fetch tool.",
    "done_utc": "2026-12-03T02:30Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-443",
+   "task": "PROJECT: high-intent referrers. Families who tour are mostly sent by someone: hospital discharge planners and case managers (Evanston Hospital, Saint Francis in Evanston, nearby rehab and skilled nursing units), home health agencies, geriatric care managers, elder law attorneys, and clergy who run senior ministries in Evanston congregations. Build the list from their own published pages (department address or general address only; no personal addresses), one line each: who they are, why their families are close to a move, the published route to reach them, and which of the guide's assets fits them (who-to-call sheet, tour checklist, Medicaid-pending guide). Write ops/research/high-intent-referrers-2026-12-03.md, then write a short, individual email text per organisation into ops/proposals/ (the supervising session sends 5 a Chicago day from Gmail's own window; never a connector draft) and add each to ops/growth.json ready with status ready.",
+   "workstream": "partnerships",
+   "source": "supervisor",
+   "key": "project-high-intent-referrers",
+   "priority": 1,
+   "evidence": "Owner 2 Dec 20:41 Chicago: the work has been only emails to senior centers, Facebook posts and new pages. 0 tour requests ever; 25 visitors in 7 days. Senior centers and township offices are low intent; discharge planners and care managers meet families in the week a move is decided.",
+   "expected_tour_acquisition_value": "Puts the guide in front of the people who hand families a list the week they must choose a community; one referrer can send several families a month.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "The research file lists at least 15 high-intent referrers with their published routes, and at least 8 individual email texts are ready in growth.json.",
+   "status": "done",
+   "found_utc": "2026-12-03T02:42Z",
+   "result": "ops/research/high-intent-referrers-2026-12-03.md lists 22 high-intent referrers near Evanston from their own pages (hospital case management, Medicare home health, hospice, elder law, legal aid, care managers, move managers, home care, memory programmes, congregations' senior ministries), each with why its families are near a move, the published route by kind and the guide that fits. 9 individual email texts ready in growth.json for the supervising session: 7 new (Pestinger Law, Heartland Law/ElderSmart, Center for Disability & Elder Law, Dwelling Spaces + Places, Evanston Church of God Senior Adult Ministry, Residential Home Health, Amada North Shore; tags em-1204a-e, em-1205a-b) and 2 prepared earlier but never queued (Northshore Eldercare em-1129d, Meals on Wheels NEI em-1202w). All dup-checked (Gmail in:sent, state.json hashes, growth.json); every link 200 and every claim checked against the live page (three texts corrected before saving). Hospitals and hospices publish no email: phone/form only, for an ONLY YOU line if wanted.",
+   "deliverable": {
+    "type": "research_report",
+    "ref": "ops/research/high-intent-referrers-2026-12-03.md"
+   },
+   "lesson": "Hospital case management and hospices publish no email route; the closest high-intent emailable classes are home health (Endeavor's Residential Home Health), elder law, legal aid and move managers.",
+   "done_utc": "2026-12-03T02:47Z",
+   "minutes": 6
   }
  ],
  "blocked": [],
@@ -12131,7 +12139,7 @@
   "picked": "ACQ-441 done",
   "why": "Worked: SC3 scout run on the 2 Dec Search Console read, 0 new candidates; stopped: no-worthwhile-work; resume: frontier question 04:44Z, package cut 05:00Z"
  },
- "last_verified_action": "ACQ-442 done 2026-12-03T02:30Z: Package #154 (claude/package-20261203, head c65b81b) cut from main 700bc22 at 2026-12-03T02:30Z: #150 couples guide, #152 memory care local dementia support, #…",
+ "last_verified_action": "ACQ-443 done 2026-12-03T02:47Z: ops/research/high-intent-referrers-2026-12-03.md lists 22 high-intent referrers near Evanston from their own pages (hospital case management, Medicare home hea…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -12989,11 +12997,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd49BhSq5BA8C72iLR",
-   "utc": "2026-12-03T02:42Z",
+   "utc": "2026-12-03T02:47Z",
    "since_utc": "2026-12-03T02:27Z",
-   "productive_min": 16,
+   "productive_min": 22,
    "deliverables": [
-    "publish_pr:#154"
+    "publish_pr:#154",
+    "research_report:ops/research/high-intent-referrers-2026-12-03.md"
    ]
   },
   "monitor": {

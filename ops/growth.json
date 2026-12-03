@@ -171,7 +171,6 @@
   ]
  },
  "log": [
-  "2026-11-20T18:15Z tour engine: no org replies (inbox: auto-reply and digests only); E1 +48h: template A (tour checklist) beat template B (0 genuine); P-1120-01 Winnetka post text ready for the operator",
   "2026-11-20T18:55Z esc-tour-loop ACQ-008: P-1120-01 landing path passes the anchor and visibility checks at 390px; the tour click drops ref (counts as direct). Fix in review PR #79. The post is not blocked.",
   "2026-11-20T19:40Z esc-tour-loop ACQ-009/010: a tagged GUIDE landing fires no beacon and its tour click drops ref (fix in review PR #80). Until #80 merges, link the Skokie/Niles referral notes to https://evanstonseniorcareguide.com/?ref=em-<org>-<MMDD>#tour (homepage), not to a guide.",
   "2026-11-20T18:55Z esc-tour-loop ACQ-013 (for the tour engine, P-1122-01 Rogers Park News, not before 22 Nov 17:29Z): landing /?ref=fb-rp-1122#tour passes at 390px and keeps the tag on landing. The group requires source links: use template A and cite the checklist's own sources, IDPH assisted living https://dph.illinois.gov/topics-services/health-care-regulation/assisted-living.html and Medicare Care Compare https://www.medicare.gov/care-compare/ (optionally City of Chicago senior services https://www.chicago.gov/city/en/depts/fss/provdrs/senior.html), all 200 on 20 Nov. Site link last on its own line, homepage #tour not a guide; in the composer confirm the preview card is the site's (a source link placed first may become the card).",
@@ -210,7 +209,8 @@
   "2026-12-01 worker cse_014eaiSchXTRRkxkUqzLuygY: post text P-EVSK-1216-AS ready (Evanston/Skokie, Wed 16 Dec, assessment hook that brought 6 in Winnetka, first time in this group)",
   "2026-12-02T17:40Z worker cse_014eaiSdtAwUEtdmRfmjCJAv: PJ08 email text ready for Niles Township Social Services (em-1203n), ops/proposals/niles-township-social-services-who-to-call.md",
   "2026-12-03 worker cse_014eaiSezDr1PCJRFfwQey4m: F121 ICE ordering: Evanston/Skokie slots swapped, assessment (fb-evsk-1209a) now Wed 9 Dec, respite (fb-evsk-1216r) now Wed 16 Dec",
-  "2026-12-03 worker cse_014eaiSezDr1PCJRFfwQey4m: F129 style pass: P-EDG-1205-B long sentence split; P-WNK-1206 Part A glossed (hospital insurance); P-HP-1204 unchanged"
+  "2026-12-03 worker cse_014eaiSezDr1PCJRFfwQey4m: F129 style pass: P-EDG-1205-B long sentence split; P-WNK-1206 Part A glossed (hospital insurance); P-HP-1204 unchanged",
+  "2026-12-03T02:47Z worker cse_014eaiSd49BhSq5BA8C72iLR ACQ-443: high-intent referrer list (22) in ops/research/high-intent-referrers-2026-12-03.md; 7 new email texts (em-1204a-e, em-1205a-b) and 2 earlier unqueued ones (em-1129d, em-1202w) now ready for the supervising session (5 a Chicago day)"
  ],
  "ready": [
   {
@@ -919,6 +919,105 @@
    "note": "PJ08 who-to-call sheet; the one allowed follow-up to E-1120-01 (21 Nov, no reply); reply in the existing thread from Gmail's own window (no connector draft)",
    "shipped_utc": "2026-12-03T01:30Z",
    "shipped_by": "supervising session"
+  },
+  {
+   "type": "email_draft",
+   "org": "Pestinger Law (elder law and Medicaid planning, Evanston; published general address on its contact page)",
+   "for": "operator",
+   "status": "ready",
+   "created_utc": "2026-12-03T02:47Z",
+   "tag": "em-1204a",
+   "domain_sha256": "1d68b998c398df21",
+   "file": "ops/proposals/pestinger-law-medicaid-guides.md",
+   "note": "ACQ-443 high-intent referrers (ops/research/high-intent-referrers-2026-12-03.md); send from Gmail's own window, never a connector draft; dup-checked 3 Dec (Gmail in:sent, state.json, growth.json)"
+  },
+  {
+   "type": "email_draft",
+   "org": "The Heartland Law Firm / ElderSmart (Medicaid planning, Glenview; published general address)",
+   "for": "operator",
+   "status": "ready",
+   "created_utc": "2026-12-03T02:47Z",
+   "tag": "em-1204b",
+   "domain_sha256": "02a507591789d4eb",
+   "file": "ops/proposals/heartland-law-eldersmart-medicaid.md",
+   "note": "ACQ-443 high-intent referrers (ops/research/high-intent-referrers-2026-12-03.md); send from Gmail's own window, never a connector draft; dup-checked 3 Dec (Gmail in:sent, state.json, growth.json)"
+  },
+  {
+   "type": "email_draft",
+   "org": "Center for Disability & Elder Law (free legal services for older adults, Cook County; published general address)",
+   "for": "operator",
+   "status": "ready",
+   "created_utc": "2026-12-03T02:47Z",
+   "tag": "em-1204c",
+   "domain_sha256": "eb46d0ef6ff31c20",
+   "file": "ops/proposals/cdel-poa-guides.md",
+   "note": "ACQ-443 high-intent referrers (ops/research/high-intent-referrers-2026-12-03.md); send from Gmail's own window, never a connector draft; dup-checked 3 Dec (Gmail in:sent, state.json, growth.json)"
+  },
+  {
+   "type": "email_draft",
+   "org": "Dwelling Spaces + Places (senior move management, North Shore; published general address)",
+   "for": "operator",
+   "status": "ready",
+   "created_utc": "2026-12-03T02:47Z",
+   "tag": "em-1204d",
+   "domain_sha256": "c93f551773769fd7",
+   "file": "ops/proposals/dwelling-spaces-move-manager.md",
+   "note": "ACQ-443 high-intent referrers (ops/research/high-intent-referrers-2026-12-03.md); send from Gmail's own window, never a connector draft; dup-checked 3 Dec (Gmail in:sent, state.json, growth.json)"
+  },
+  {
+   "type": "email_draft",
+   "org": "Evanston Church of God, Senior Adult Ministry (published general address)",
+   "for": "operator",
+   "status": "ready",
+   "created_utc": "2026-12-03T02:47Z",
+   "tag": "em-1204e",
+   "domain_sha256": "3257359d5d4a4019",
+   "file": "ops/proposals/evanston-church-of-god-senior-ministry.md",
+   "note": "ACQ-443 high-intent referrers (ops/research/high-intent-referrers-2026-12-03.md); send from Gmail's own window, never a connector draft; dup-checked 3 Dec (Gmail in:sent, state.json, growth.json)"
+  },
+  {
+   "type": "email_draft",
+   "org": "Residential Home Health (Endeavor Health home health; published general care address)",
+   "for": "operator",
+   "status": "ready",
+   "created_utc": "2026-12-03T02:47Z",
+   "tag": "em-1205a",
+   "domain_sha256": "6be07e6f029446b4",
+   "file": "ops/proposals/residential-home-health-endeavor.md",
+   "note": "ACQ-443 high-intent referrers (ops/research/high-intent-referrers-2026-12-03.md); send from Gmail's own window, never a connector draft; dup-checked 3 Dec (Gmail in:sent, state.json, growth.json)"
+  },
+  {
+   "type": "email_draft",
+   "org": "Amada Senior Care - North Shore (home care, Evanston; published general address, 29 Nov)",
+   "for": "operator",
+   "status": "ready",
+   "created_utc": "2026-12-03T02:47Z",
+   "tag": "em-1205b",
+   "domain_sha256": "8c87310dffd32cff",
+   "file": "ops/proposals/amada-north-shore-home-care.md",
+   "note": "ACQ-443 high-intent referrers (ops/research/high-intent-referrers-2026-12-03.md); send from Gmail's own window, never a connector draft; dup-checked 3 Dec (Gmail in:sent, state.json, growth.json)"
+  },
+  {
+   "type": "email_draft",
+   "org": "Northshore Eldercare Management (care manager, Evanston; published general address; prepared 29 Nov, queued 3 Dec)",
+   "for": "operator",
+   "status": "ready",
+   "created_utc": "2026-12-03T02:47Z",
+   "tag": "em-1129d",
+   "domain_sha256": "a2f76b40ca1b3bd4",
+   "file": "ops/proposals/northshore-eldercare-management.md",
+   "note": "ACQ-443 high-intent referrers (ops/research/high-intent-referrers-2026-12-03.md); send from Gmail's own window, never a connector draft; dup-checked 3 Dec (Gmail in:sent, state.json, growth.json)"
+  },
+  {
+   "type": "email_draft",
+   "org": "Meals on Wheels Northeastern Illinois (client coordinator role address; prepared 1 Dec, queued 3 Dec)",
+   "for": "operator",
+   "status": "ready",
+   "created_utc": "2026-12-03T02:47Z",
+   "tag": "em-1202w",
+   "domain_sha256": "2618c4db9de1338d",
+   "file": "ops/proposals/mow-nei-who-to-call-sheet.md",
+   "note": "ACQ-443 high-intent referrers (ops/research/high-intent-referrers-2026-12-03.md); send from Gmail's own window, never a connector draft; dup-checked 3 Dec (Gmail in:sent, state.json, growth.json)"
   }
  ]
 }

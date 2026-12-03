@@ -1,0 +1,23 @@
+# Proposal: Evanston Church of God, Senior Adult Ministry
+
+Prepared by the ESCG worker, 3 Dec 2026 (cse_014eaiSd49BhSq5BA8C72iLR, ACQ-443). For the operator; not sent.
+
+- Page read 3 Dec 2026: https://www.evanstonchurchofgod.org/ (FAMILY MINISTRIES lists a "Senior Adult Ministry"; 1332 Davis Street, Evanston). Listed in research/evanston-referrer-list.md on drafts (29 Nov).
+- Route: the church's general address on its home page (operator's records).
+- Duplicate check 3 Dec 2026: Gmail in:sent to the address: none; state.json and growth.json: none.
+- Class: congregations (St. Philip Lutheran was the first proposal; this is the second before a reply).
+- Tag: em-1204e.
+
+Subject: A free one-page "who to call" sheet for your Senior Adult Ministry
+
+Hello Evanston Church of God,
+
+Your Senior Adult Ministry is often where a family first says a parent needs more help. A free one-page sheet may be useful to keep on hand: the public offices in Evanston to call for each situation, from City Senior Services and the Illinois Senior HelpLine to the Adult Protective Services hotline and the long-term care ombudsman, each number checked on the office's own page:
+
+https://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=em-1204e
+
+The printable is linked on that page. You are welcome to print it or pass it on; nothing is asked in return.
+
+Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+
+Joseph Gonzales
