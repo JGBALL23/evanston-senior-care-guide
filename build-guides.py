@@ -679,6 +679,11 @@ SRC = {
     # Respite care in Evanston, 2026-11-29.
     "idoa_crc2": ('Illinois Department on Aging — Family and Caregiver Resource Centers (Regions 7 to 13, including suburban Cook)',
                   'https://ilaging.illinois.gov/programs/caregiver/crc2.html'),
+    # Who to call in Evanston, additions of 2026-12-03 (ESCG worker, ACQ-418).
+    "evanston_emergency_assistance": ('City of Evanston — Emergency Assistance',
+                                      'https://www.cityofevanston.org/departments/health_human_services/human_services/emergency_assistance.php'),
+    "evanston_premise_alert": ('City of Evanston — Premise Alert Program (Evanston Police Department)',
+                               'https://www.cityofevanston.org/departments/police/premise_alert_program.php'),
     "mambulance": ('Medicare.gov — Ambulance services',
                    'https://www.medicare.gov/coverage/ambulance-services'),
     "mpt": ('Medicare.gov — Physical therapy services',
@@ -9151,7 +9156,8 @@ GUIDES = [
         "slug": "evanston-who-to-call",
         "bridge": ("Knowing whom to call is not the same as knowing what kind "
                    "of help your parent needs."),
-        "reviewed": "2026-11-29",
+        "reviewed": "2026-12-03",
+        "listed": "2026-11-29",
         "title": "Who to Call in Evanston When a Parent Needs Help",
         "h1": "Who to call in Evanston when an older parent needs help",
         "desc": ("The public offices that help Evanston families with an older "
@@ -9175,7 +9181,10 @@ GUIDES = [
         "sources": srcs("evanston_senior_services", "evanston_senior_resources",
                         "levy_center", "idoa_helpline", "idoa_ccp",
                         "idoa_aps_program", "idoa_abuse_reporting",
-                        "evanston_ombudsman", "evanston_dementia"),
+                        "evanston_ombudsman", "evanston_dementia",
+                        "idoa_crc", "idoa_crc2",
+                        "evanston_emergency_assistance",
+                        "evanston_premise_alert"),
         "body": [
             ("Not sure where to start", [
                 "<p><strong>City of Evanston Senior Services.</strong> The "
@@ -9218,7 +9227,19 @@ GUIDES = [
                 'Hotline, <a href="tel:+18445288444">1-844-528-8444</a>. '
                 '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
                 "elder abuse in Illinois</a> explains what happens after a "
-                "report.</p>"
+                "report.</p>",
+                "<p>If your parent has a disability, the Evanston Police "
+                "Department&rsquo;s Premise Alert Program is, in the City&rsquo;s "
+                "words, &ldquo;a confidential computer-aided dispatch (CAD) "
+                "database designed to enhance the safety of people with "
+                "disabilities.&rdquo; The City says individuals, their families "
+                "or caregivers can voluntarily submit information about their "
+                "circumstances at no cost, so that officers responding to a call "
+                "have important information about the resident&rsquo;s "
+                "disability. Enrollment forms are available at the Evanston "
+                "Police Department, all fire stations and the Lorraine H. Morton "
+                "Civic Center (Department of Health and Human Services), and on "
+                "the City&rsquo;s page.</p>"
             ]),
             ("Your parent needs help to keep living at home", [
                 "<p>The state&rsquo;s Community Care Program provides in-home and "
@@ -9234,6 +9255,47 @@ GUIDES = [
                 "long-term care, and apply for Medicaid and enroll if eligible. "
                 '<a href="/guides/illinois-community-care-program/">The Community '
                 "Care Program guide</a> covers the rest.</p>"
+            ]),
+            ("Help for you, the caregiver", [
+                "<p>The Illinois Department on Aging says there is a Caregiver "
+                "Resource Center near you, and that each center "
+                "can help you locate services such as respite for the caregiver, "
+                "individual counseling and support groups, and caregiver "
+                "training. For Evanston and Niles Townships, its list gives North "
+                "Shore Senior Center &ndash; Niles, 7900 N. Milwaukee Avenue, "
+                'Niles, <a href="tel:+18478643721">847-864-3721</a>. '
+                '<a href="/guides/illinois-family-caregiver-support-program/">The '
+                "Illinois family caregiver support guide</a> explains the "
+                "programme, and "
+                '<a href="/guides/evanston-respite-care/">respite care in '
+                "Evanston</a> covers the other ways to get a break.</p>"
+            ]),
+            ("A bill cannot be paid in an emergency", [
+                "<p>The City of Evanston&rsquo;s Emergency Assistance program "
+                "gives short-term financial help to eligible Evanston residents "
+                "facing an emergency such as imminent eviction, a utility "
+                "shutoff or lack of food. The City lists help with rent, a "
+                "mortgage, condominium assessment fees, utilities (where the "
+                "payment stops a disconnection or restores service) and food "
+                "vouchers. Support is limited to one occurrence within 12 months. "
+                "The City says an applicant must be 18 or older, live in Evanston, "
+                "be income eligible, not be eligible for General Assistance and "
+                "have documentation of the emergency. For mortgage and "
+                "condominium assessment help, household gross income must be at "
+                "or below 80% of the HUD median. The City&rsquo;s list of "
+                "documents includes a mortgage delinquency notice, a pending "
+                "court order for eviction, or a 10-day or 5-day delinquency "
+                "notice for someone seeking help with overdue rent, and says a "
+                "referral from a housing counseling agency is required. For rent "
+                "or mortgage help, if your parent is more than one month behind, "
+                "or the monthly mortgage is above the program&rsquo;s maximum "
+                "payment, the City says you must first pay or arrange to pay the "
+                "difference before it can help. The City&rsquo;s page has "
+                "an online "
+                "application; if applying or sending documents is difficult, "
+                "or for any question, call the City&rsquo;s General Assistance "
+                "Office at City Hall, 909 Davis Street, "
+                '<a href="tel:+18474488112">847-448-8112</a>.</p>'
             ]),
             ("A hospital or rehab says discharge is soon", [
                 "<p>If you think a parent on Medicare is being discharged from the "
@@ -9279,7 +9341,7 @@ GUIDES = [
                 "through. It asks for no name, no email and no phone number, and "
                 "your answers never leave your device.</p>",
                 "<p>Numbers and hours are as printed on each office&rsquo;s own "
-                "page on 29 November 2026; offices can change them, so the "
+                "page on 3 December 2026; offices can change them, so the "
                 "sources below link to each page.</p>"
             ]),
         ],
