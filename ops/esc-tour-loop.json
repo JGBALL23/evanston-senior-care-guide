@@ -119,10 +119,12 @@
    "executor": "worker (research and preparation only)",
    "done_when": "a tested review PR against main with the new figures and their VA.gov sentences, or a verdict that VA.gov has not posted the new table yet (postpone)",
    "status": "waiting_on_data",
-   "not_before_utc": "2026-12-03T15:00Z",
+   "not_before_utc": "2026-12-04T15:00Z",
    "not_before": "VA.gov rate pages show the table effective 1 December 2026",
    "priority": 2,
-   "found_utc": "2026-11-25T01:14Z"
+   "found_utc": "2026-11-25T01:14Z",
+   "postponements": 1,
+   "note": "3 Dec 2026 15:13Z, postponement 1: va.gov/pension/veterans-pension-rates/ and /survivors-pension-rates/ (both 200, last updated 18 Dec 2025) still show the COLA of 1 December 2025 (2.8%) and the net worth limit $163,699 'From December 1, 2025, to November 30, 2026'; no table effective 1 December 2026 yet (VA posted last year's on 18 Dec). Recheck in 24 hours."
   },
   {
    "id": "ACQ-201",
@@ -622,26 +624,6 @@
    "found_utc": "2026-12-03T09:19Z",
    "note": "Blocked by the citation-host gate: the reverse mortgage rule for a move to a care facility (12 consecutive months, eligible non-borrowing spouse, heirs) is written by HUD and the CFPB, neither an allowed host. Tried 3 Dec 2026: illinois.gov (IDFPR, no page states it), ilga.gov 765 ILCS 945 (disclosures and cooling-off only), Illinois Attorney General PDF (illinoisattorneygeneral.gov, not an allowed host either). Decision for the next package, can be joined with ACQ-396's alz.org question as one host decision.",
    "owner_question": "May guides cite consumerfinance.gov and hud.gov for federal housing-loan rules only (as irs.gov for tax)? Yes lets the worker build a reverse-mortgage-and-a-move guide (Google suggests 4 such searches); 1 minute."
-  },
-  {
-   "id": "ACQ-489",
-   "task": "After-merge check of package #159: confirm every pull request it contained is merged with nothing left on its branch, clear the lanes' open_prs, and confirm the merged commit 8bf3790 is live once the publish task has run",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "after-merge:159",
-   "priority": 1,
-   "evidence": "GitHub API 3 Dec 2026: #159 merged 09:46:38Z, merge commit 8bf3790; contains #155-#158, #160-#166",
-   "expected_tour_acquisition_value": "the merged guides and fixes reach families only once they are live",
-   "impact": 3,
-   "confidence": 5,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "each contained PR shows merged with no open leftover; lanes' open_prs cleared; live site serves a page #159 changed, or line 1 of the next package says why not",
-   "status": "waiting_on_data",
-   "found_utc": "2026-12-03T09:48Z",
-   "not_before_utc": "2026-12-03T12:45Z",
-   "note": "3 Dec 09:50Z: all 11 contained PRs (#155-#158, #160-#166) show merged on GitHub, nothing left to supersede; lanes' open_prs cleared (publish, search, technical, conversion, build); package line removed from owner_review_needed; merged_utc corrected to 09:46Z from the GitHub API. Remaining: live check. The new page /guides/how-long-to-move-into-assisted-living-illinois/ answers 404 at 09:50Z, as expected before the publish task's first run of the day (06:27 Chicago = 12:27Z). At 12:45Z: curl that page and compare with main's _dist; check ops/live.json main = 8bf3790 or held."
   },
   {
    "id": "ACQ-492",
@@ -13489,6 +13471,38 @@
     "ref": "ops/reviews/live/does-medicare-pay-for-senior-care.md"
    },
    "done_utc": "2026-12-03T10:00Z"
+  },
+  {
+   "id": "ACQ-489",
+   "task": "After-merge check of package #159: confirm every pull request it contained is merged with nothing left on its branch, clear the lanes' open_prs, and confirm the merged commit 8bf3790 is live once the publish task has run",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "after-merge:159",
+   "priority": 1,
+   "evidence": "GitHub API 3 Dec 2026: #159 merged 09:46:38Z, merge commit 8bf3790; contains #155-#158, #160-#166",
+   "expected_tour_acquisition_value": "the merged guides and fixes reach families only once they are live",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each contained PR shows merged with no open leftover; lanes' open_prs cleared; live site serves a page #159 changed, or line 1 of the next package says why not",
+   "status": "done",
+   "found_utc": "2026-12-03T09:48Z",
+   "not_before_utc": "2026-12-03T12:45Z",
+   "note": "3 Dec 09:50Z: all 11 contained PRs (#155-#158, #160-#166) show merged on GitHub, nothing left to supersede; lanes' open_prs cleared (publish, search, technical, conversion, build); package line removed from owner_review_needed; merged_utc corrected to 09:46Z from the GitHub API. Remaining: live check. The new page /guides/how-long-to-move-into-assisted-living-illinois/ answers 404 at 09:50Z, as expected before the publish task's first run of the day (06:27 Chicago = 12:27Z). At 12:45Z: curl that page and compare with main's _dist; check ops/live.json main = 8bf3790 or held.",
+   "result": "Live check 3 Dec 2026 15:1xZ: ops/live.json main = 8bf3790 (the #159 merge commit), deployed 12:31Z by the publish-after-merge task, 62 pages checked, nothing held. The new page /guides/how-long-to-move-into-assisted-living-illinois/ now answers 200 and its HTML matches main's _dist copy except the footer privacy link, which Netlify's pretty-URL processing rewrites (/privacy.html to /privacy) on every page. All 11 contained PRs were already confirmed merged at 09:50Z and lanes' open_prs cleared then; the only open PRs now are the second-cut package #168 and its content #167 (both clean). Nothing for line 1 of the next package.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "8bf3790"
+   },
+   "sources": [
+    "ops/live.json",
+    "https://evanstonseniorcareguide.com/guides/how-long-to-move-into-assisted-living-illinois/",
+    "main _dist"
+   ],
+   "done_utc": "2026-12-03T15:12Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -13499,7 +13513,7 @@
   "picked": "none worked; frontier F332 drop, F333 drop, F338 drop (duplicate of F332); added F339, F340, F341",
   "why": "Worked: I01 links after #159 (14 of 14 clean, before deploy) and I07 Gmail (clean); 3 LEARN questions added; stopped: no-worthwhile-work; resume: ACQ-489 at 12:45Z, daily caps reset 4 Dec 06:00Z"
  },
- "last_verified_action": "ACQ-491 done 2026-12-03T10:00Z: Second independent reader (agent in this session) checked every line commits e0d28eb and 65c2913 changed on does-medicare-pay-for-senior-care (PR #167): six ch…",
+ "last_verified_action": "ACQ-489 done 2026-12-03T15:12Z: Live check 3 Dec 2026 15:1xZ: ops/live.json main = 8bf3790 (the #159 merge commit), deployed 12:31Z by the publish-after-merge task, 62 pages checked, nothing …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -14393,7 +14407,15 @@
   "lock": {
    "holder": "cse_014eaiSe53nY4ekUsA2Bdx1g",
    "utc": "2026-12-03T15:12Z",
-   "since_utc": "2026-12-03T15:12Z"
+   "since_utc": "2026-12-03T15:12Z",
+   "productive_min": 1,
+   "deliverables": [
+    "verification:8bf3790"
+   ],
+   "current": {
+    "what": "ACQ-076",
+    "since_utc": "2026-12-03T15:12Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
