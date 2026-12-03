@@ -14310,7 +14310,7 @@
    "holder": "cse_014eaiScRfyH4YksxzjLfbN7",
    "utc": "2026-12-03T10:28Z",
    "since_utc": "2026-12-03T09:45Z",
-   "productive_min": 34,
+   "productive_min": 36,
    "deliverables": [
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md"
@@ -20060,6 +20060,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T10:29Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "key": "frontier-f311",
+     "avenue": "frontier",
+     "lane": "search",
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: equipment guide says what Part B covers but not what it excludes (shower chairs, grab bars, lift chairs). Medicare.gov addresses tried for seat lift, DME, bathroom safety, patient lifts and booklet 11045 all 404; only non-allowed secondary sources state the exclusions. Watch until a Medicare.gov/CMS statem…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-03T10:28Z",
      "run": "cse_014eaiScRfyH4YksxzjLfbN7",
      "key": "quality-orphaned-recommended-additions",
@@ -21688,17 +21699,6 @@
      "added": 0,
      "result": "Read 3 Dec 2026: City of Evanston Long-Term Care Ombudsman page (cityofevanston.org/departments/health_human_services/ombudsman_unit/). Who may contact it includes 'Individuals and families who are considering nursing home placement'; reasons include 'To seek information about long-term care facilities'; hotline 847-4…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T05:10Z",
-     "run": "cse_014eaiSen4rNcMdnXbztr96W",
-     "key": "frontier-f170",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "Read 3 Dec 2026: NIA 'Long-Term Care Facilities: Assisted Living, Nursing Homes, and Other Residential Care' (nia.nih.gov; the old 'residential-facilities' address answers 404). It explains board and care homes, nursing homes, assisted living and CCRCs, payment per setting, finding resources (Eldercare Locator, Care C…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -27904,9 +27904,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'durable medical' and 'lift chair' appear in no question. medicare.gov is an allowed host. Illinois Care Connections (F297) supplies some items Medicare does not.",
      "output": "A sourced addition or correction as a review PR task, or 'clean'.",
      "why": "Equipment is often the first purchase when a parent starts to struggle at home; a clear answer keeps the family on our pages.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T10:27Z",
-     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T10:29Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "added": 0,
+     "result": "3 Dec 2026: equipment guide says what Part B covers but not what it excludes (shower chairs, grab bars, lift chairs). Medicare.gov addresses tried for seat lift, DME, bathroom safety, patient lifts and booklet 11045 all 404; only non-allowed secondary sources state the exclusions. Watch until a Medicare.gov/CMS statement is found; Care Connections (ACQ-464) covers the free route meanwhile. Note ops/strategy/F311-equipment-not-covered.md."
     },
     {
      "id": "F312",
