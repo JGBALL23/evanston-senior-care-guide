@@ -12749,9 +12749,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSefhcnKu5jfAwCB111",
-   "utc": "2026-12-02T23:59Z",
+   "utc": "2026-12-03T00:01Z",
    "since_utc": "2026-12-02T23:56Z",
-   "productive_min": 2,
+   "productive_min": 4,
    "deliverables": [
     "project:PJ08 build",
     "discovery:search-demand no project",
@@ -18174,6 +18174,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T00:01Z",
+     "run": "cse_014eaiSefhcnKu5jfAwCB111",
+     "key": "frontier-f95",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 3,
+     "added": 0,
+     "result": "Read 2-3 Dec 2026: Make Search Console read of 2 Dec (2-29 Nov) top ten pages and queries; web results pages for 'what is a uai screening', 'benefit access program license plate discount', 'illinois care facility complaint hotline'; cityofevanston.org Levy Benefit Access page; ilaging.illinois.gov/benefitsaccess.html;…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-02T19:12Z",
      "run": "cse_014eaiSauZSvzdRJBrQCwGVm",
      "key": "frontier-f94",
@@ -19788,16 +19799,6 @@
      "added": 0,
      "result": "Read 1 Dec 2026: acquisition.com/training and /training/offers (lesson titles only: Value Equation, Guarantees, Scarcity and Urgency; the videos are not readable here), web-search summaries of the book's value equation (the podscripts transcript returned 503), the live tour path on main 71be59e (home page, assessment …",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-11-30T19:29Z",
-     "run": "cse_014eaiScawaCewYZKmGRCzaF",
-     "key": "channels-northwestern-employee-caregiver-benefits",
-     "avenue": "channels",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "Question: does Evanston's largest employer give its staff a caregiver resource page that could list the guide (families of employees choosing senior care near Evanston)? Read 30 Nov 2026 via web search results for Northwestern University HR elder care: hr.northwestern.edu Senior and Adult Care pages (Senior and Adult …"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -22316,6 +22317,95 @@
      "run": "cse_014eaiSauZSvzdRJBrQCwGVm",
      "added": 0,
      "result": "Read ilaging.illinois.gov/programs/nutrition.html and main's built illinois-home-delivered-meals page (2 Dec 2026). State gives only age 60+, contact your AAA (map tool), HelpLine; no income test, fee or wait. Guide's short answer already states all of these in the state's terms. Nothing to apply: query is national, pos 51.5. Note ops/strategy/F94-idoa-home-delivered-meals.md. Reopen on an Illinois-qualified meals query or a new state eligibility rule."
+    },
+    {
+     "id": "F95",
+     "priority": 3,
+     "lever": "inspect: how Google prints our results …",
+     "question": "INSPECT (rota row 'How Google prints our results', weekly after the Search Console read; last 1 Dec on the 25 Nov read). With Make's read of 2 Dec 2026 (period 2-29 Nov), list the ten pages with the most impressions, the queries behind each, and for the two or three on pages 1-2 read today's first results page for their main query. Is any of our printed results broken, or answering a query from another state or program?",
+     "evidence": "cloud.json scoreboard.search_console_pages and _queries, read 2026-12-02T20:11Z; ops/research/serp-top10-2026-12-01.md (reopens on the next read).",
+     "output": "One line in ops/strategy/inspect-log.md and ops/research/serp-top10-2026-12-02.md; a fix only where a printed result is broken; no second title change to a page changed in the last 28 days.",
+     "why": "INSPECT.md rota: weekly after the Search Console read; the 2 Dec read is the first since 25 Nov.",
+     "status": "explored",
+     "added_utc": "2026-12-03T00:00Z",
+     "added_by": "cse_014eaiSefhcnKu5jfAwCB111",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T00:01Z",
+     "run": "cse_014eaiSefhcnKu5jfAwCB111",
+     "added": 0,
+     "result": "Read 2-3 Dec 2026: Make Search Console read of 2 Dec (2-29 Nov) top ten pages and queries; web results pages for 'what is a uai screening', 'benefit access program license plate discount', 'illinois care facility complaint hotline'; cityofevanston.org Levy Benefit Access page; ilaging.illinois.gov/benefitsaccess.html; hfs.illinois.gov SLF complaint process. Clean: nothing broken. UAI query is Virginia's (not answered); City page stale vs IDoA (guide correct); SLP hotline confirmed. 3 candidates (UAI section, Levy line, title change) failed: out-of-state, stale source, title under measurement.…"
+    },
+    {
+     "id": "F96",
+     "priority": 3,
+     "lever": "teacher: Nielsen Norman on FAQ pages",
+     "question": "LEARN. TEACHER (field not yet read: usability research on FAQ pages). Read Nielsen Norman Group's own articles on FAQ design. Apply them to the live /assisted-living-evanston/ page and the home page's tour section: do the questions a family asks just before booking a visit get answered where they are asked?",
+     "evidence": "Search Console 2 Dec read: /assisted-living-evanston/ 10 impressions, position 51.0; query 'assisted living cost evanston il' 14 impressions.",
+     "output": "Note in ops/strategy/; one fix PR or 'nothing to apply' with why.",
+     "why": "LEARN.md step 5; the page closest to a tour request.",
+     "status": "open",
+     "added_utc": "2026-12-03T00:00Z",
+     "added_by": "cse_014eaiSefhcnKu5jfAwCB111"
+    },
+    {
+     "id": "F97",
+     "priority": 3,
+     "lever": "company: Evanston private schools' visi…",
+     "question": "LEARN. COMPANY: walk two Evanston-area private schools' admission 'visit us' pages as a parent would (only their public pages): what they show first, what the visit is called, what they say happens after the request. What mechanism applies to the guide's tour section?",
+     "evidence": "LEARN.md Companies list: businesses that live on a booked visit after a rare, high-stakes family decision; not read before (F25, F27 covered tours and other booked visits generally).",
+     "output": "Note in ops/strategy/; one change or 'nothing to apply'.",
+     "why": "LEARN.md step 5 (COMPANY after a TEACHER).",
+     "status": "open",
+     "added_utc": "2026-12-03T00:00Z",
+     "added_by": "cse_014eaiSefhcnKu5jfAwCB111"
+    },
+    {
+     "id": "F98",
+     "priority": 3,
+     "lever": "teacher: Fogg-free field: journalism's …",
+     "question": "LEARN. TEACHER (field not yet touched: news writing). Read a journalism school's own teaching page on the inverted pyramid and lede writing. Apply it to the first paragraph of the three guides with the most impressions in the 2 Dec read: does the first sentence carry the answer a searcher came for?",
+     "evidence": "Search Console 2 Dec read: does-medicare-pay-for-senior-care 1239 impressions, va-caregiver-support-program 290, illinois-benefit-access-program 145.",
+     "output": "Note; one first-sentence fix queued for a live-page slot, or 'nothing to apply'.",
+     "why": "LEARN.md: one in three from a new field.",
+     "status": "open",
+     "added_utc": "2026-12-03T00:00Z",
+     "added_by": "cse_014eaiSefhcnKu5jfAwCB111"
+    },
+    {
+     "id": "F99",
+     "priority": 3,
+     "lever": "company: North Shore senior living tour…",
+     "question": "LEARN. COMPANY: walk the public tour or contact pages of two North Shore senior living communities other than Westminster Place (public pages only; no form filled): what they ask, what they promise happens next, how fast. What would make the guide's own tour path clearer? No judgment of their care or prices.",
+     "evidence": "LEARN.md Companies list; not read in L01-L23 or F21-F94 (F25 apartment tours, F27 campus visits).",
+     "output": "Note; one change (never the tour form's fields, consent or privacy text) or 'nothing to apply'.",
+     "why": "LEARN.md step 5; the competing next step a family sees.",
+     "status": "open",
+     "added_utc": "2026-12-03T00:00Z",
+     "added_by": "cse_014eaiSefhcnKu5jfAwCB111"
+    },
+    {
+     "id": "F100",
+     "priority": 3,
+     "lever": "teacher: Cialdini-free field: decision …",
+     "question": "LEARN. TEACHER (field not yet touched: research on choice overload). Read a primary paper or the author's own summary on choice overload (for example Iyengar and Lepper) and apply it to the /guides/ index (64 guides): does a family arriving from search see too many choices before the one next step?",
+     "evidence": "main _dist/guides/index.html lists every live guide in topic groups; no note on choice overload in ops/strategy.",
+     "output": "Note; one fix PR or 'nothing to apply'.",
+     "why": "LEARN.md: new field; the index is the page every guide links back to.",
+     "status": "open",
+     "added_utc": "2026-12-03T00:00Z",
+     "added_by": "cse_014eaiSefhcnKu5jfAwCB111"
+    },
+    {
+     "id": "F101",
+     "priority": 3,
+     "lever": "company: hospice intake pages' first ca…",
+     "question": "LEARN. COMPANY: walk the public 'refer a patient' or 'get started' pages of two hospices serving Evanston (public pages only) as a daughter would: what they say happens in the first call and within how many hours. Apply to what the guide says happens after a tour request.",
+     "evidence": "F23 covered first calls to hospice and home care in general; F45 hospice family pages (drop). This asks about the stated after-request timeline, not read before.",
+     "output": "Note; one change or 'nothing to apply'.",
+     "why": "LEARN.md step 5 (COMPANY).",
+     "status": "open",
+     "added_utc": "2026-12-03T00:00Z",
+     "added_by": "cse_014eaiSefhcnKu5jfAwCB111"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
