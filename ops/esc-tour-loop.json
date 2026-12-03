@@ -12940,10 +12940,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-03T07:33Z",
+  "utc": "2026-12-03T08:36Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: opened and answered six L questions (F248-F253: 3 watch, 3 drop, nothing to change on live pages), draft-review sweep and publish plan found nothing; stopped: no-worthwhile-work; resume: demand-questions sweep 08:58Z"
+  "picked": "ACQ-475 done, ACQ-476 done, ACQ-477 done",
+  "why": "Worked: PR #164 (advance directive form help, reader-verified) added to package #159; 6 L questions answered (2 veterans-post emails, LIHEAP post banked); stopped: no-worthwhile-work; resume: planner cooldown 09:18Z"
  },
  "last_verified_action": "ACQ-475 done 2026-12-03T08:29Z: Review PR #164 (claude/advance-directive-what-to-have-ready, head c31c90a, from main b7e3a41): new section 'Before your parent fills in the state form: what to…",
  "last_stop": {
@@ -13821,20 +13821,92 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScmiioyvGKQtcMtwcp",
-   "utc": "2026-12-03T08:36Z",
-   "since_utc": "2026-12-03T08:12Z",
-   "productive_min": 16,
-   "deliverables": [
-    "verification:ops/reviews/live/illinois-advance-directive-power-of-attorney.md",
-    "verification:ops/reviews/live/illinois-advance-directive-power-of-attorney.md",
-    "pr:#164"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScmiioyvGKQtcMtwcp",
+    "start_utc": "2026-12-03T08:12Z",
+    "end_utc": "2026-12-03T08:36Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: PR #164 (advance directive form help, reader-verified) added to package #159; 6 L questions answered (2 veterans-post emails, LIHEAP post banked); stopped: no-worthwhile-work; resume: planner cooldown 09:18Z",
+    "done": 3,
+    "changed": 12,
+    "tasks": "ACQ-475 done, ACQ-476 done, ACQ-477 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-03T09:18Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 6.7,
+    "budget_used_hours_7d": 17.4,
+    "productive_min": 16,
+    "deliverables": [
+     "verification:ops/reviews/live/illinois-advance-directive-power-of-attorney.md",
+     "verification:ops/reviews/live/illinois-advance-directive-power-of-attorney.md",
+     "pr:#164"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Frontier F254 act (VFW 7186, Post 42 email texts), F257 act (LIHEAP post banked), F258 act (ACQ-475 -> PR #164), F255 watch (no Parkinson's demand), F256 watch (no clinic resource lists; HLAA talk venue later), F259 watch (hhs.gov 403). Package fifth cut done (#164 into #159, all suites pass). Sweep demand-questions +0 (Veterans Homes covered). Fallback: search assisted-living-cost-evanston +0 (no local figure on an allowed host), channels evanston-veteran-resource-lists +0. Monitor not due (next 17:03Z); planning cooling until 09:18Z; GSC read of 2 Dec already recorded.",
+    "resume_when": "planner cooldown ends 2026-12-03T09:18Z, or Joseph's merge of #159, or a new Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 21,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 8,
+     "avenue_classes": [
+      "channels",
+      "frontier",
+      "search"
+     ],
+     "tasks_added": 1,
+     "concluded": {
+      "utc": "2026-12-03T08:36Z",
+      "run": "cse_014eaiScmiioyvGKQtcMtwcp",
+      "explorations": 8,
+      "avenue_classes": [
+       "channels",
+       "frontier",
+       "search"
+      ],
+      "tasks_added": 1,
+      "skipped": null,
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f255",
+      "frontier-f259",
+      "frontier-f256",
+      "frontier-f258",
+      "frontier-f257",
+      "frontier-f254"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSf5rvWVFd6tEHYDWnu",
     "start_utc": "2026-12-03T07:27Z",
@@ -18693,74 +18765,12 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScdQuc18G94rJhZjCy",
-    "start_utc": "2026-11-30T07:31Z",
-    "end_utc": "2026-11-30T07:33Z",
-    "launch": "completion of cse_014eaiSbYCr8LqoFfqd1ZK8B",
-    "outcome": "Worked: checked all lanes, no new evidence since the 07:30Z session; stopped: no-worthwhile-work; resume: 09:48Z sweeps and planner, 15:00Z ACQ-238/ACQ-243",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 105,
-    "next_due_utc": "2026-11-30T09:48Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.5,
-    "budget_used_hours_7d": 16.2,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Started 1 min after cse_014eaiSbYCr8LqoFfqd1ZK8B concluded (07:30Z) with needs/search/quality explored 07:06-07:20Z and channels 07:02Z. Re-checked: queue 13, none ready (waiting_on_data to 30 Nov 15:00Z or later; ACQ-212 waiting on Joseph's merge of #104). Search: Make GSC read still 25 Nov (next ~2 Dec); remaining unjudged query 'what is a uai screening' is a Virginia instrument (UAI), not an Illinois need: drop. Needs: hospice in assisted living already covered by medicare-hospice-benefit-explained; other ideas need hosts the gate refuses (ssa.gov for representative payee, HUD/CFPB for reverse mortgage). Channels/TOURS FIRST: FB post texts ready for every slot to 7 Dec (PJ03 next 3 Dec 1…",
-    "resume_when": "2026-11-30T09:48Z sweep draft-review and planner cooldown end; 10:02Z demand-questions; 15:00Z ACQ-238/ACQ-243; merge of #114; next Search Console read ~2 Dec",
-    "sweep_due_left": [],
-    "sessions_24h": 22,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-11-30T07:33Z",
-      "run": "cse_014eaiScdQuc18G94rJhZjCy",
-      "explorations": 0,
-      "avenue_classes": [],
-      "tasks_added": 0,
-      "skipped": "documented lack of applicable avenues: all four avenue classes were explored by the session that ended at 07:30Z (one minute before this start), and no evidence source has changed since (GSC read 25 …",
-      "rest_hours": 12
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-03T07:33Z",
-   "eligible_now": 0,
+   "written_utc": "2026-12-03T08:36Z",
+   "eligible_now": 1,
    "next_due": [
-    {
-     "utc": "2026-12-03T08:58Z",
-     "what": "sweep angle demand-questions"
-    },
     {
      "utc": "2026-12-03T09:18Z",
      "what": "planner cooldown ends"
@@ -18780,6 +18790,10 @@
     {
      "utc": "2026-12-03T18:47Z",
      "what": "sweep angle publish-ready"
+    },
+    {
+     "utc": "2026-12-03T18:50Z",
+     "what": "sweep angle asset-gaps"
     }
    ]
   },
@@ -18810,7 +18824,7 @@
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": []
   },
-  "next_discovery": "Next: demand-questions sweep 08:58Z, planner cooldown ends 09:18Z (demand, search), ACQ-076 and a project step 15:00Z, monitor 17:03Z, backlog fallback rests until 19:13Z. Waiting on Joseph: package #159 (cut 3 Dec 07:10Z).",
+  "next_discovery": "Next: planner cooldown ends 09:18Z; ACQ-076 and a project step at 15:00Z; monitor 17:03Z; sweep publish-ready 18:47Z; package cut 4 Dec 05:00Z. Waiting on Joseph's merge: package #159 (now with #164); the operator holds 12 email texts (2 new: VFW 7186, Post 42) and the banked LIHEAP post.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -21131,17 +21145,17 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after an empty conclusion discovery rests 12 hours, doubling to 96.",
    "last_conclusion": {
-    "utc": "2026-12-03T07:13Z",
-    "run": "cse_014eaiSehRZVPBhsE8EPdaa6",
-    "explorations": 9,
+    "utc": "2026-12-03T08:36Z",
+    "run": "cse_014eaiScmiioyvGKQtcMtwcp",
+    "explorations": 8,
     "avenue_classes": [
      "channels",
      "frontier",
-     "quality"
+     "search"
     ],
-    "tasks_added": 0,
+    "tasks_added": 1,
     "skipped": null,
-    "rest_hours": 12
+    "rest_hours": 0
    }
   },
   "package": {
@@ -27932,5 +27946,5 @@
    ]
   }
  },
- "next_discovery": "Next: 4 Dec 06:00Z live-page slots take ACQ-464 (File of L.I.F.E. and Levy balance classes on the falls guide), ACQ-465 (IDPH 2024 assisted living complaint context on the memory care guide) and ACQ-468 (Medicaid renewal passage) in that order; sweeps draft-review 07:57Z and demand-questions 08:58Z; package #159 now holds #155-#158, #160, #161, #162 and waits on Joseph's merge."
+ "next_discovery": "Next: planner cooldown ends 09:18Z; ACQ-076 and a project step at 15:00Z; monitor 17:03Z; sweep publish-ready 18:47Z; package cut 4 Dec 05:00Z. Waiting on Joseph's merge: package #159 (now with #164); the operator holds 12 email texts (2 new: VFW 7186, Post 42) and the banked LIHEAP post."
 }
