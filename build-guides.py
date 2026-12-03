@@ -1754,8 +1754,11 @@ GUIDES = [
                 "<p>Type AA findings are the fewest. In its Long-term Care Annual Report "
                 "2025, the Illinois Department of Public Health counts 22 &ldquo;AA&rdquo; "
                 "level and 400 &ldquo;A&rdquo; level state licensure violations in 2024, "
-                "across all the long-term care facilities it licenses (1,002 in 2024, "
-                "nursing homes and other types together).</p>",
+                "across the 1,002 facilities it regulated that year under the Nursing Home "
+                "Care Act and related laws (nursing homes and other types together, such "
+                "as facilities for people with developmental disabilities). Assisted living "
+                "is not in that count: the report lists 516 licensed assisted living "
+                "establishments separately and does not grade their findings AA or A.</p>",
             ]),
             ("Reading a record without panicking", [
                 "<ul class=\"res__list\">"
