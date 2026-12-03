@@ -4555,9 +4555,14 @@ GUIDES = [
                 "<p>Occupational therapy has its own rule worth knowing: a doctor or health care provider must first order it along with nursing care, physical therapy or speech-language pathology, and after that, Medicare.gov says, &ldquo;you can keep getting occupational therapy on its own.&rdquo;</p>",
             ]),
             ("Choosing the agency", [
-                "<p>The agency is partly your parent&rsquo;s choice. Medicare&rsquo;s "
-                "booklet <em>Medicare &amp; Home Health Care</em> says that if your "
-                "doctor or allowed provider decides you need home health care, "
+                "<p>The agency is partly your parent&rsquo;s choice. Medicare.gov "
+                "says that if your provider decides you need home health care, "
+                "they should give you a list of agencies that serve your area, "
+                "and must tell you if their organization has a financial interest "
+                "in any agency listed. Medicare&rsquo;s booklet <em>Medicare &amp; "
+                "Home Health Care</em>, which describes how home health works in "
+                "Original Medicare, says that if your doctor or allowed provider "
+                "decides you need home health care, "
                 "&ldquo;you may choose an agency from the participating "
                 "Medicare-certified home health agencies that serve your "
                 "area.&rdquo; It adds: &ldquo;You have a say in which agency you "
@@ -4565,10 +4570,15 @@ GUIDES = [
                 "planner, or other referring agency should honor your "
                 "choice.&rdquo; The booklet also says the choices may be limited "
                 "by which agencies are available or by insurance coverage.</p>",
-                "<p>The booklet describes Original Medicare. If your parent has a "
-                "Medicare Advantage Plan or other Medicare health plan, it says the "
-                "plan may require home health services from agencies it contracts "
-                "with, and to call the plan for more information.</p>",
+                "<p>The booklet also says that Medicare will only pay for care "
+                "from one home health agency at a time, and that you may end the "
+                "relationship with one agency and choose another at any time: "
+                "contact the doctor or allowed provider for a referral to the new "
+                "agency, and tell both agencies about the change.</p>",
+                "<p>If your parent has a Medicare Advantage Plan or other Medicare "
+                "health plan, the booklet says the plan may require home health "
+                "services from agencies it contracts with, and to call the plan "
+                "for more information.</p>",
                 "<p>The same booklet has a <strong>home health agency "
                 "checklist</strong> to use when considering an agency. Its "
                 "questions include whether the agency is Medicare-certified, "
