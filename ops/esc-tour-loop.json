@@ -14798,9 +14798,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T19:42Z",
+   "utc": "2026-12-03T19:43Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 96,
+   "productive_min": 97,
    "deliverables": [
     "publish_pr:PR #169",
     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
@@ -20741,6 +20741,17 @@
     {
      "utc": "2026-12-03T19:42Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f455",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: read raw text of Wikipedia:External links (avoid linking a site you own, maintain or represent; EL1 not unique, EL4 promotion; search engines ignore Wikipedia links) and Wikipedia:Conflict of interest (do not edit in your own interests; disclose; COI editors may only propose changes on talk pages with {{ed…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-03T19:42Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f454",
      "avenue": "frontier",
      "lane": null,
@@ -22371,17 +22382,6 @@
      "added": 0,
      "result": "3 Dec 2026: read 210 ILCS 45/2-108 and 2-110 on ftp.ilga.gov and searched Article II for an essential-support-person right (none). The resident-rights guide's visiting line (private visits unless a doctor limits them) matches 2-108's scope. Clean. Note ops/strategy/F304-visiting-rights.md.",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T10:22Z",
-     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
-     "key": "frontier-f303",
-     "avenue": "frontier",
-     "lane": "search",
-     "candidates": 1,
-     "added": 0,
-     "result": "3 Dec 2026: read 215 ILCS 132/10, /15, /20 and HFS rule 89 IAC 120.382 (amended 2023) on ftp.ilga.gov: benefits paid under an Illinois Partnership (QLTCIP) policy are disregarded as resources for Medicaid. The LTC insurance guide never mentions it. Folded into its pending addition ACQ-451 (28-day rule to 23 Dec). IDOI…",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -31007,9 +31007,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'external links', 'wp:el' and 'conflict of interest' in this sense appear in no question and no note in ops/strategy (contents checked); Wikipedia was read once, only for the theory of constraints.",
      "output": "A dated rule line in ops/strategy/inspect-log.md (allowed or not, and by what route), or 'not applied' with the reason.",
      "why": "REACH: an encyclopedia link would put the guide where people look up the town; it is only worth anything if its rules allow it honestly.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T19:38Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T19:42Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 0,
+     "result": "3 Dec 2026: read raw text of Wikipedia:External links (avoid linking a site you own, maintain or represent; EL1 not unique, EL4 promotion; search engines ignore Wikipedia links) and Wikipedia:Conflict of interest (do not edit in your own interests; disclose; COI editors may only propose changes on talk pages with {{edit COI}}, which editors may decline). Applied: a dated venue rule in ops/strategy/inspect-log.md (no adding or requesting links; only an independent editor's own citation would be appropriate). Note ops/strategy/F455-wikipedia-links.md."
     },
     {
      "id": "F456",
@@ -31069,6 +31074,18 @@
      "why": "REACH: a second, practical channel playbook may name a cheap test we have not run.",
      "status": "open",
      "added_utc": "2026-12-03T19:42Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F461",
+     "priority": 3,
+     "lever": "company: Invisalign's free consultation…",
+     "question": "LEARN. COMPANY (Invisalign's own US 'find a doctor' and free-consultation pages at invisalign.com, read as a cautious adult considering a costly, high-stakes decision): what does it show first, what small first step does it offer before any commitment (a quiz, a smile assessment, a doctor locator), what does it ask for and when, and what does it say happens after a request? Only its public pages; no form is filled. Take one mechanism (not words) and say whether it fits our six-question assessment or the step from result to tour request, without touching the tour form, consent or privacy text.",
+     "evidence": "Keyword search 3 Dec 2026: 'orthodont', 'invisalign' and 'dentist' (as a booking example) appear in no question and no note in ops/strategy (contents checked); outside-industry booking paths read so far: private schools, child care, campus visits, weddings, open houses.",
+     "output": "A task for one change outside the form (live-page limits apply), or 'not applied' with the reason.",
+     "why": "A costly, uncertain decision booked online at scale; how it lowers the first step may apply to the visitor who finishes our assessment but does not ask for a visit.",
+     "status": "open",
+     "added_utc": "2026-12-03T19:43Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
     }
    ],
