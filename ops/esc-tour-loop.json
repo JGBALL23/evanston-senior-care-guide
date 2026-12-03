@@ -14247,9 +14247,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScRfyH4YksxzjLfbN7",
-   "utc": "2026-12-03T10:21Z",
+   "utc": "2026-12-03T10:22Z",
    "since_utc": "2026-12-03T09:45Z",
-   "productive_min": 26,
+   "productive_min": 27,
    "deliverables": [
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md"
@@ -20001,6 +20001,17 @@
     {
      "utc": "2026-12-03T10:22Z",
      "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "key": "frontier-f304",
+     "avenue": "frontier",
+     "lane": "search",
+     "candidates": 0,
+     "added": 0,
+     "result": "3 Dec 2026: read 210 ILCS 45/2-108 and 2-110 on ftp.ilga.gov and searched Article II for an essential-support-person right (none). The resident-rights guide's visiting line (private visits unless a doctor limits them) matches 2-108's scope. Clean. Note ops/strategy/F304-visiting-rights.md.",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-03T10:22Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
      "key": "frontier-f303",
      "avenue": "frontier",
      "lane": "search",
@@ -21627,17 +21638,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 3 Dec 2026: Google Search Central 'Breadcrumb (BreadcrumbList) structured data': required itemListElement with ListItem position, name and item (item optional for the last crumb); breadcrumbs should 'represent a typical user path'; the feature is 'available on desktop' (most of our visitors are on phones). Ours: …",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T03:20Z",
-     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
-     "key": "frontier-f162",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: City of Evanston 'Public Access Television' page: Evanston Access TV is 'a publicly funded cable channel' run by the City (Comcast 6, AT&T U-verse *99); submission only (no studio, equipment or classes); free membership limited to Evanston residents (60201, 60202) by appointment with proof of residenc…",
      "verdict": "watch"
     }
    ],
@@ -27725,9 +27725,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'resident rights', 'essential support' and 'visitation' appear in no question. ilga.gov is an allowed host.",
      "output": "A sourced correction or addition as a review PR, or 'clean' with what was checked.",
      "why": "Families choosing a nursing home ask first whether they can visit freely.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T10:21Z",
-     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T10:22Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "added": 0,
+     "result": "3 Dec 2026: read 210 ILCS 45/2-108 and 2-110 on ftp.ilga.gov and searched Article II for an essential-support-person right (none). The resident-rights guide's visiting line (private visits unless a doctor limits them) matches 2-108's scope. Clean. Note ops/strategy/F304-visiting-rights.md."
     },
     {
      "id": "F305",
