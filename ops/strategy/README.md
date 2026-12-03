@@ -173,3 +173,5 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F371 (3 Dec 2026): Carnegie, the other person's interests; act (em-1207m now opens with the recipient's work).
 - F372 (3 Dec 2026): Yelp community questions as demand evidence; watch (yelp.com refuses requests from here, 403; its Q&A is not in web search results).
 - F373 (3 Dec 2026): YouTube results for Illinois questions; watch (Benefit Access application and Illinois spend-down have almost no independent video; a video needs Joseph's voice, demand not yet shown).
+- F374 (3 Dec 2026): Ann Handley, Everybody Writes; watch (her free pages do not carry the writing rules; the hub page's short answer is under the 28-day rule, PJ01).
+- F366 (3 Dec 2026): Airbnb's host guidance on answering inquiries; drop (fast prepared first replies already exist: ops/proposals/first-reply-to-tour-request.md, L04; anything about timing on the site would promise for Westminster Place).
