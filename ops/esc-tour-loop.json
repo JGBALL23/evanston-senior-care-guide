@@ -541,13 +541,13 @@
   },
   {
    "id": "ACQ-464",
-   "task": "Add one sourced local line on the City of Evanston's File of L.I.F.E. to the live guide parent-keeps-falling-at-home-illinois: free pouches (medical history, prescriptions, allergies, emergency contacts; kept in the freezer where responders are trained to look) at the Levy Senior Center, 300 Dodge Ave., or any of Evanston's five fire stations, or a printable online form; call/text 847-448-4311; scoped to Evanston residents as the page says. Review PR against main in a live-page slot, reader-checked; one round per page.",
+   "task": "Add one sourced local line on the City of Evanston's File of L.I.F.E. to the live guide parent-keeps-falling-at-home-illinois: free pouches (medical history, prescriptions, allergies, emergency contacts; kept in the freezer where responders are trained to look) at the Levy Senior Center, 300 Dodge Ave., or any of Evanston's five fire stations, or a printable online form; call/text 847-448-4311; scoped to Evanston residents as the page says. Review PR against main in a live-page slot, reader-checked; one round per page. ALSO in the same commit (F240, 3 Dec 2026; one round per page): one line from the City's Levy Center 'Fitness & Wellness' page (cityofevanston.org/departments/prcs/facilities/levy_senior_center/fitness_wellness.php, read 3 Dec 2026): its classes include 'Stability & Balance' and 'Tai Chi, Qi Gong' (current programmes in the City's Parks and Recreation Guide); and, scoped as the page scopes it, if a parent has a Medicare Advantage or Medigap plan the insurance may include a benefit that pays for certain fitness classes for adults 65+, and the Levy Center offers several classes that qualify (SilverSneakers, Renew Active or Silver Fit). Fitness room free for Levy members; never name a price for classes the page does not give.",
    "workstream": "search",
    "lane": "search",
    "source": "plan",
    "key": "frontier-F236-file-of-life-falls",
    "priority": 2,
-   "evidence": "F236, 3 Dec 2026: cityofevanston.org Fire 'Community Programs and Opportunities' and 'File of L.I.F.E' pages read 3 Dec 2026; the falls guide cites Medicare and state sources and names no local step; grep of main finds no 'File of L.I.F.E.' anywhere on the site. No fall-specific home-safety visit is offered (Home Safety Tips and Smoke Alarms pages read: tips only).",
+   "evidence": "F236, 3 Dec 2026: cityofevanston.org Fire 'Community Programs and Opportunities' and 'File of L.I.F.E' pages read 3 Dec 2026; the falls guide cites Medicare and state sources and names no local step; grep of main finds no 'File of L.I.F.E.' anywhere on the site. No fall-specific home-safety visit is offered (Home Safety Tips and Smoke Alarms pages read: tips only). F240, 3 Dec 2026: Levy Center Fitness & Wellness page read; CDC STEADI brochure (2023, not citable: host rule) names balance exercise and local senior-centre programmes as a first step; the falls guide has no exercise or local programme (grep of main).",
    "expected_tour_acquisition_value": "gives families of an Evanston parent who keeps falling a free, same-week local step from the guide they found, keeping the site the useful local resource they return to before a move",
    "impact": 2,
    "confidence": 4,
@@ -13606,7 +13606,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSduWK9vACKtGJNxG5o",
-   "utc": "2026-12-03T06:42Z",
+   "utc": "2026-12-03T06:43Z",
    "since_utc": "2026-12-03T06:16Z",
    "deliverables": [
     "verification:ops/reviews/live/evanston-who-to-call.md",
@@ -13619,7 +13619,7 @@
     "verification:ops/reviews/live/evanston-who-to-call.md",
     "pr:161"
    ],
-   "productive_min": 9
+   "productive_min": 11
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
@@ -19246,6 +19246,28 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T06:43Z",
+     "run": "cse_014eaiSduWK9vACKtGJNxG5o",
+     "key": "frontier-f240",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: City of Evanston Levy Senior Center 'Fitness & Wellness' (classes include Stability & Balance, Tai Chi and Qi Gong; current schedule in the Parks and Recreation Guide; fitness room free for members, residents $26 a month otherwise; Medicare Advantage or Medigap plans may pay for certain fitness classe…",
+     "verdict": "act"
+    },
+    {
+     "utc": "2026-12-03T06:43Z",
+     "run": "cse_014eaiSduWK9vACKtGJNxG5o",
+     "key": "frontier-f239",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "Read 3 Dec 2026: CDC STEADI 'Stay Independent' brochure (2023; fetched through the web fetch tool, cdc.gov refuses curl): 12-item checklist (fallen in past year 2 points, cane or walker advised 2, others 1; 4 or more means possible risk; discuss with your doctor) and four steps (speak up; keep moving with strength and…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-03T06:42Z",
      "run": "cse_014eaiSduWK9vACKtGJNxG5o",
      "key": "frontier-f238",
@@ -20867,28 +20889,6 @@
      "added": 0,
      "result": "Read 3 Dec 2026: Iyengar and Lepper (2000) in full (PDF), main _dist/guides/index.html, live /guides/ on an iPhone 13 screen (Playwright). Page already has the paper's remedies: topic chips of 5-12 and the header '6 questions' route on the first screen. Weaker: the 'Not sure which guide applies?' helper sits after all…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T00:01Z",
-     "run": "cse_014eaiSefhcnKu5jfAwCB111",
-     "key": "frontier-f95",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 3,
-     "added": 0,
-     "result": "Read 2-3 Dec 2026: Make Search Console read of 2 Dec (2-29 Nov) top ten pages and queries; web results pages for 'what is a uai screening', 'benefit access program license plate discount', 'illinois care facility complaint hotline'; cityofevanston.org Levy Benefit Access page; ilaging.illinois.gov/benefitsaccess.html;…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-02T19:12Z",
-     "run": "cse_014eaiSauZSvzdRJBrQCwGVm",
-     "key": "frontier-f94",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read ilaging.illinois.gov/programs/nutrition.html and main's built illinois-home-delivered-meals page (2 Dec 2026). State gives only age 60+, contact your AAA (map tool), HelpLine; no income test, fee or wait. Guide's short answer already states all of these in the state's terms. Nothing to apply: query is national, p…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -25866,9 +25866,31 @@
      "evidence": "The falls guide is live; F-notes never read CDC's falls materials; post text P-JAN-S09-L1 is about falls.",
      "output": "Note; a change to the falls post text in growth.json, or 'nothing to apply' with the host rule named.",
      "why": "Falls are the most common reason a family starts looking; a clear first step earns trust.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T06:14Z",
-     "added_by": "cse_014eaiSen4rNcMdnXbztr96W"
+     "added_by": "cse_014eaiSen4rNcMdnXbztr96W",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T06:43Z",
+     "run": "cse_014eaiSduWK9vACKtGJNxG5o",
+     "added": 0,
+     "result": "Read 3 Dec 2026: CDC STEADI 'Stay Independent' brochure (2023; fetched through the web fetch tool, cdc.gov refuses curl): 12-item checklist (fallen in past year 2 points, cane or walker advised 2, others 1; 4 or more means possible risk; discuss with your doctor) and four steps (speak up; keep moving with strength and balance exercise; yearly eye exam; make the home safer; ask a doctor or pharmacist to review medicines; contact a local senior center for fall prevention programs). Compared with parent-keeps-falling-at-home-illinois: it lacks the medicine review, exercise and a local programme.…"
+    },
+    {
+     "id": "F240",
+     "priority": 3,
+     "lever": "teacher: local falls-prevention classes",
+     "question": "LEARN. TEACHER (field not yet read: evidence-based falls-prevention classes offered to Evanston residents, such as A Matter of Balance, Tai Chi or other balance and strength programs, as listed by the Illinois Department on Aging or the City of Evanston (Levy Senior Center programs)). Read what an allowed host lists, where, when and at what cost, and whether parent-keeps-falling-at-home-illinois or the who-to-call sheet should name one local class as the next step.",
+     "evidence": "F239, 3 Dec 2026: CDC's STEADI 'Stay Independent' brochure (2023) tells older adults to keep moving with leg-strength and balance exercise, ask a doctor or pharmacist to review medicines, and contact a local community or senior center for fall prevention programs; the live falls guide names no exercise or balance program, no medicine review and no senior center (grep of main, 3 Dec 2026). cdc.gov is not an allowed citation host, so the step needs an allowed-host source.",
+     "output": "Note; one sourced local line by review PR in a live-page slot, or 'nothing to apply'.",
+     "why": "A free local balance class is the concrete next step families of a parent who keeps falling can take that week, and it keeps the site the local guide they return to.",
+     "status": "explored",
+     "added_utc": "2026-12-03T06:43Z",
+     "added_by": "cse_014eaiSduWK9vACKtGJNxG5o",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T06:43Z",
+     "run": "cse_014eaiSduWK9vACKtGJNxG5o",
+     "added": 0,
+     "result": "Read 3 Dec 2026: City of Evanston Levy Senior Center 'Fitness & Wellness' (classes include Stability & Balance, Tai Chi and Qi Gong; current schedule in the Parks and Recreation Guide; fitness room free for members, residents $26 a month otherwise; Medicare Advantage or Medigap plans may pay for certain fitness classes for 65+ through SilverSneakers, Renew Active or Silver Fit, and several Levy classes qualify). Web search found older Levy class lists (2022-2024 Tai Chi for Arthritis & Fall Prevention) only on content.govdelivery.com, not an allowed host and not current: not used. No Matter o…"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
