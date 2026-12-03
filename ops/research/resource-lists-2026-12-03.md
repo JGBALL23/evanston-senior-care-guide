@@ -21,3 +21,16 @@ Why: F212 found that North Shore Senior Center publishes a list of outside websi
 Result: one list that takes outside information sites and fits (NSSC), one that takes outside sites on another topic (AgeOptions, watch). Six organizations could not be judged from this session because their senior pages were not found at the addresses tried or their sites refused; a later session with their current page addresses should finish them.
 
 Lesson: "local lists hold no outside guides" was true of the libraries read on 22 Nov, not of senior centers. Before writing any organization off as a referrer, look for its caregiver resources PDF.
+
+## Part 2 (ACQ-454, same day)
+
+| Organization | List of outside websites found | Outside information sites on it | Route | Verdict |
+|---|---|---|---|---|
+| City of Highland Park Senior Center | partly: the Dementia Friendly Highland Park page links outside dementia sites (Alzheimer's Association, Dementia Friendly America, BACOA); Programs and Services page has none | yes, dementia-specific | a named social services specialist by phone; no general address on the page | WATCH: dementia-only and in Lake County; reopen if the City publishes a caregiver or housing links page |
+| Village of Niles Family Services & Senior Center | no: the home page leads only to program registration | no | - | DROP |
+| Niles Township | no: the Services page links only the township assessor | no | - | DROP (its social services already received the who-to-call text) |
+| Northfield Township | no: 'Additional Services' links county and state offices only | no | - | DROP |
+| New Trier Township | site answered 403 again | - | - | not judged; stays on the ONLY YOU line by phone |
+| Family Service of Glencoe | site did not answer again | - | - | not judged |
+
+Sweep result: of 19 organizations, one list fits and is now asked for (NSSC), two hold outside sites on narrower topics (AgeOptions fraud links, Highland Park dementia links: watch), two could not be read from this session.
