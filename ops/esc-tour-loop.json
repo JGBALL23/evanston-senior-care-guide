@@ -14392,7 +14392,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScRfyH4YksxzjLfbN7",
-   "utc": "2026-12-03T10:41Z",
+   "utc": "2026-12-03T10:42Z",
    "since_utc": "2026-12-03T09:45Z",
    "productive_min": 53,
    "deliverables": [
@@ -28336,6 +28336,84 @@
      "run": "cse_014eaiScRfyH4YksxzjLfbN7",
      "added": 0,
      "result": "3 Dec 2026: the independent living guide already covers HACC's Evanston senior building (62+, very low income, 30% of income, 2021 online-only waitlist opening, 'no available units' read 29 Nov, waitlist alerts); F153/F182/F220 covered the rest. Clean. Note ops/strategy/F331-senior-housing-waitlists.md."
+    },
+    {
+     "id": "F332",
+     "priority": 1,
+     "lever": "inspect: links leaving the site after p…",
+     "question": "INSPECT (I01, links that leave the site; weekly and after every package). Package #159 merged 3 Dec 09:46Z (merge 8bf3790); once it is live, curl with a browser agent every outside link on the pages whose text it changed (check-illinois-inspection-records, evanston-who-to-call, medicare-home-health-care, illinois-parent-unsafe-driving-family-report, illinois-advance-directive-power-of-attorney, how-long-to-move-into-assisted-living-illinois, and the tagged who-to-call PDF), read each page's title, and record the result in ops/strategy/inspect-log.md. ilga.gov only through ftp.ilga.gov per the reading-route note.",
+     "evidence": "INSPECT.md rota row 'Links that leave the site: weekly, and after every package'; inspect-log last row for #154 says 'Next: after package #159 merges'.",
+     "output": "inspect-log line; a broken link fixed as a small review PR (BUILD WHAT YOU FIND).",
+     "why": "A dead source link on a newly published page costs trust the day families first see it.",
+     "status": "open",
+     "added_utc": "2026-12-03T10:42Z",
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "not_before_utc": "2026-12-03T13:00Z"
+    },
+    {
+     "id": "F333",
+     "priority": 1,
+     "lever": "inspect: replies, bounces and new sends…",
+     "question": "INSPECT (I07, replies, bounces, auto-replies and new sends; daily). In Gmail, read only: tour-inquiry search for 3 days; in:sent of the guide's outreach since 3 Dec 02:26Z (any new send gets the full sent-copy check of the 'Every outreach email sent' row the same day); bounce and auto-reply subjects anywhere for 2 days; spam for 3 days. Record counts only in inspect-log; no names or text.",
+     "evidence": "INSPECT.md rota: replies daily, each new send the same day; last rows 3 Dec (I07 and F136).",
+     "output": "inspect-log line; cloud.json totals if a reply or bounce appears; an ALERT only for a tour request.",
+     "why": "A reply or bounce unseen for days is a lost referrer.",
+     "status": "open",
+     "added_utc": "2026-12-03T10:42Z",
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "not_before_utc": "2026-12-04T06:00Z"
+    },
+    {
+     "id": "F334",
+     "priority": 2,
+     "lever": "inspect: post links the day after (fb-n…",
+     "question": "INSPECT (I03, post links: each post the day after). If the operator posted P-1203-OEP (fb-nsh-1203) on 3 Dec, open its tagged link on a phone-sized screen the day after: the first screen delivers the post's promise (Open Enrollment ends 7 Dec; free SHIP help), the tag survives load, no page error. Record in inspect-log.",
+     "evidence": "INSPECT.md rota row 'Post links: each post the day after'; growth.json P-1203-OEP ready from 3 Dec 15:08Z.",
+     "output": "inspect-log line; a broken landing fixed as a small review PR.",
+     "why": "A post whose landing does not deliver its promise wastes the one channel that brings visitors.",
+     "status": "open",
+     "added_utc": "2026-12-03T10:42Z",
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "not_before_utc": "2026-12-04T15:30Z"
+    },
+    {
+     "id": "F335",
+     "priority": 2,
+     "lever": "teacher: Cialdini's Pre-Suasion (the mo…",
+     "question": "LEARN. TEACHER (field not yet read: Pre-Suasion). Read Robert Cialdini's own summary of Pre-Suasion (influenceatwork.com or the author's interviews) on what happens in the moment before a request. What honest change to the sentence just above the tour-checklist and tour links on our guides (never the form's fields, consent or privacy text) would make the next step clearer without pressure? Apply only if PJ05's counts allow a conversion change; otherwise record the candidate for PJ05.",
+     "evidence": "Keyword search of planner/frontier 3 Dec 2026: 'pre-suasion' appears in no question; S08 read Cialdini's principles (honest persuasion), not Pre-Suasion.",
+     "output": "One change as a review PR, or 'not applied' with the rule that stops it (30-visitor rule).",
+     "why": "The words right before the ask decide whether a ready family takes it.",
+     "status": "open",
+     "added_utc": "2026-12-03T10:42Z",
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "not_before_utc": "2026-12-04T06:00Z"
+    },
+    {
+     "id": "F336",
+     "priority": 2,
+     "lever": "company: a home care franchise's free c…",
+     "question": "LEARN. COMPANY (field partly read: F23 named home care in a list). Walk a national home care franchise's public 'free consultation' path as an adult child would (its own pages only; never submit its form): what it asks first, what it promises happens next and how fast. Which one mechanism could make our own 'what happens next' on the tour path clearer, within the tour-form rules?",
+     "evidence": "Keyword search 3 Dec 2026: 'free consultation' and 'care consultation' appear in no question; F245 walked a senior living operator's visit path, not home care's.",
+     "output": "One change as a review PR, or 'not applied' with the reason.",
+     "why": "Home care companies live on turning a worried call into a booked visit; their path is tested on our customer.",
+     "status": "open",
+     "added_utc": "2026-12-03T10:42Z",
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "not_before_utc": "2026-12-04T06:00Z"
+    },
+    {
+     "id": "F337",
+     "priority": 2,
+     "lever": "teacher: Illinois State Plan on Aging",
+     "question": "LEARN. TEACHER (field not yet read: the Illinois State Plan on Aging). Read the Illinois Department on Aging's current State Plan on Aging (ilaging.illinois.gov): what needs of older adults and caregivers it names as priorities for 2026-2029, and which of them no guide of ours answers for an Evanston family.",
+     "evidence": "Keyword search 3 Dec 2026: 'state plan on aging' appears in no question; ilaging.illinois.gov is an allowed host.",
+     "output": "A demand candidate or a sourced addition queued, or 'nothing to apply'.",
+     "why": "The state's own priority list names the needs families will bring to us next.",
+     "status": "open",
+     "added_utc": "2026-12-03T10:42Z",
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "not_before_utc": "2026-12-04T06:00Z"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
