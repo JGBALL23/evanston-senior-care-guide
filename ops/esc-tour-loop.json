@@ -14893,9 +14893,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T20:11Z",
+   "utc": "2026-12-03T20:12Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 131,
+   "productive_min": 132,
    "deliverables": [
     "publish_pr:PR #169",
     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
@@ -20836,6 +20836,17 @@
     {
      "utc": "2026-12-03T20:11Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f489",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "3 Dec 2026: mayoclinic.org home and two caregiver articles (assisted living; caregiver stress) answered 403; not retried another way; nothing read or applied. Reopen when the articles can be read. Note ops/strategy/F489-mayo-caregiver-pages.md.",
+     "verdict": "watch"
+    },
+    {
+     "utc": "2026-12-03T20:11Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f488",
      "avenue": "frontier",
      "lane": null,
@@ -22466,17 +22477,6 @@
      "candidates": 2,
      "added": 0,
      "result": "F345 watch, 3 Dec 2026. Read this session: saintfrancisevanston.org home, contact-us, patients-visitors, our-services and community-health-needs-assessments pages (Saint Francis Hospital, Prime Healthcare since 2025): only the main line 847-316-4000 and two named media contacts, no case management, social work or disc…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T16:44Z",
-     "run": "cse_014eaiSeJSwXRgMLkr5ne7Xc",
-     "key": "frontier-f344",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "F344 watch, 3 Dec 2026. Read this session: drafts ROUTINE.md step 2 (\"Never name, rank or recommend individual communities\"); main 8bf3790 check-guides.js lines 282-285, 356-357, 453 (assertions that Evanston sections name no community, Westminster Place included); main build-guides.py nursing-homes-evanston (live sin…",
      "verdict": "watch"
     }
    ],
@@ -31681,9 +31681,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'mayo clinic' appears in no question and no note in ops/strategy as a studied source (contents checked); national health publishers were read as search competitors for Medicare queries (L05: Healthline, NCOA, AARP), not for caregiver page structure.",
      "output": "A task for one change within the live-page limits, or 'not applied' with the reason.",
      "why": "Families compare our page with the most trusted names; matching their clearest structural cue raises trust without new claims.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T20:07Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T20:11Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 0,
+     "result": "3 Dec 2026: mayoclinic.org home and two caregiver articles (assisted living; caregiver stress) answered 403; not retried another way; nothing read or applied. Reopen when the articles can be read. Note ops/strategy/F489-mayo-caregiver-pages.md."
     },
     {
      "id": "F490",
@@ -31760,6 +31765,18 @@
      "why": "A page written for the conversation a real visitor starts is a page they finish and pass on.",
      "status": "open",
      "added_utc": "2026-12-03T20:11Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F496",
+     "priority": 3,
+     "lever": "company: Lotsa Helping Hands care calen…",
+     "question": "LEARN. COMPANY (Lotsa Helping Hands' own public pages: how a family sets up a free care community and invites helpers, what the invitation says, and any partner or resources pages for organizations, read as the adult child organizing help for a parent; no account). What exactly does it ask the organizer to share and with whom, and is there one mechanism (not words), different from CaringBridge's one-link sharing (F426), that could help a family pass our who-to-call sheet to the people helping a parent? Answer within our limits: a ready text change or a task, or 'not applied'.",
+     "evidence": "Keyword search 3 Dec 2026: 'lotsa' appears in no question and no note in ops/strategy (contents checked); F426 read CaringBridge only.",
+     "output": "One ready text changed (old text kept) or a task, or 'not applied' with the reason.",
+     "why": "REACH: the helpers around a parent (neighbors, friends, relatives) are exactly who needs the local numbers, and a care calendar is how families already organize them.",
+     "status": "open",
+     "added_utc": "2026-12-03T20:12Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
     }
    ],
