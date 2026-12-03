@@ -530,8 +530,10 @@
    "executor": "worker (research and preparation only)",
    "done_when": "#155's content is in a package PR based on current main that passes every suite.",
    "lane": "publish",
-   "status": "ready",
-   "found_utc": "2026-12-03T03:08Z"
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-03T03:08Z",
+   "not_before_utc": "2026-12-03T05:00Z",
+   "note": "3 Dec (cse_014eaiSd49BhSq5BA8C72iLR): main (with #154) merged into #155 (claude/guide-next-step-20261203, head 1e471bb) and into #156 (claude/max-image-preview-20261203, head ac36d55), no conflicts, no force; build leaves git status clean; test.js 768/768, check-guides 5080/5080, paying_nav 364/364, direct_inquiry 29/29, every tools suite passes (check-mobile-nav not run: websockets). The package itself is cut inside the 05:00-10:30Z window (package:20261203): #155 first, then #156."
   }
  ],
  "completed": [
@@ -13050,7 +13052,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd49BhSq5BA8C72iLR",
-   "utc": "2026-12-03T03:08Z",
+   "utc": "2026-12-03T03:12Z",
    "since_utc": "2026-12-03T02:27Z",
    "productive_min": 47,
    "deliverables": [
