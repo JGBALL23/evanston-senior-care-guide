@@ -530,25 +530,10 @@
    "executor": "worker (research and preparation only)",
    "done_when": "#155's content is in a package PR based on current main that passes every suite.",
    "lane": "publish",
-   "status": "waiting_on_data",
+   "status": "ready",
    "found_utc": "2026-12-03T03:08Z",
    "not_before_utc": "2026-12-03T05:00Z",
-   "note": "3 Dec (cse_014eaiSd49BhSq5BA8C72iLR): main (with #154) merged into #155 (claude/guide-next-step-20261203, head 1e471bb) and into #156 (claude/max-image-preview-20261203, head ac36d55), no conflicts, no force; build leaves git status clean; test.js 768/768, check-guides 5080/5080, paying_nav 364/364, direct_inquiry 29/29, every tools suite passes (check-mobile-nav not run: websockets). The package itself is cut inside the 05:00-10:30Z window (package:20261203): #155 first, then #156."
-  },
-  {
-   "id": "ACQ-449",
-   "task": "After-merge check of package #154: confirm #150, #152 and #153 show merged with nothing left on their branches, that the pages they changed are live as in main's _dist, and record superseded numbers.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "after-merge:154",
-   "priority": 1,
-   "evidence": "PR #154 merged 2026-12-03T03:08Z; ops/live.json main b7e3a41 published 03:30Z",
-   "expected_tour_acquisition_value": "confirms the merged couples guide, the memory care local-support section and the Benefit Access link reach families",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each contained PR merged or superseded; one changed page per PR compared live against main's _dist",
-   "status": "ready",
-   "found_utc": "2026-12-03T05:03Z"
+   "note": "3 Dec 05:05Z (cse_014eaiSen4rNcMdnXbztr96W): not_before passed; #155 open, mergeable clean, head 1e471bb already contains main with #154; worked with the package cut."
   }
  ],
  "completed": [
@@ -12221,6 +12206,28 @@
    },
    "done_utc": "2026-12-03T04:22Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-449",
+   "task": "After-merge check of package #154: confirm #150, #152 and #153 show merged with nothing left on their branches, that the pages they changed are live as in main's _dist, and record superseded numbers.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "after-merge:154",
+   "priority": 1,
+   "evidence": "PR #154 merged 2026-12-03T03:08Z; ops/live.json main b7e3a41 published 03:30Z",
+   "expected_tour_acquisition_value": "confirms the merged couples guide, the memory care local-support section and the Benefit Access link reach families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each contained PR merged or superseded; one changed page per PR compared live against main's _dist",
+   "status": "done",
+   "found_utc": "2026-12-03T05:03Z",
+   "result": "Package #154 (merged 3 Dec 03:08Z) checked 3 Dec 05:1xZ: #150, #152 and #153 all show merged and their head commits are ancestors of main b7e3a41; nothing left on their branches, nothing superseded. Live pages compared with main's _dist: couple-different-care-needs-assisted-living-illinois, illinois-memory-care-assisted-living and illinois-benefit-access-program are identical apart from Netlify's pretty-URL rewrite of the footer privacy link (/privacy.html served as /privacy, quote style); 0 content lines differ. ops/live.json records b7e3a41 published 03:30Z. Package lane open_prs cleared; #154 line removed from owner_review_needed.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "main b7e3a41"
+   },
+   "done_utc": "2026-12-03T05:03Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -12231,7 +12238,7 @@
   "picked": "none",
   "why": "Worked: checked due work; nothing due before 04:50Z. stopped: no-worthwhile-work; resume: 05:00Z package cut"
  },
- "last_verified_action": "ACQ-448 done 2026-12-03T04:22Z: SC5 Recheck 3 Dec 2026 against cloud.json, ops/state.json, growth.json, owner_decisions, the 2 Dec Make Search Console read and the inspect log. 0 items reopen…",
+ "last_verified_action": "ACQ-449 done 2026-12-03T05:03Z: Package #154 (merged 3 Dec 03:08Z) checked 3 Dec 05:1xZ: #150, #152 and #153 all show merged and their head commits are ancestors of main b7e3a41; nothing left…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -13092,9 +13099,10 @@
    "holder": "cse_014eaiSen4rNcMdnXbztr96W",
    "utc": "2026-12-03T05:03Z",
    "since_utc": "2026-12-03T03:57Z",
-   "productive_min": 1,
+   "productive_min": 2,
    "deliverables": [
-    "map_item:S2, R1, SC5"
+    "map_item:S2, R1, SC5",
+    "verification:main b7e3a41"
    ]
   },
   "monitor": {
