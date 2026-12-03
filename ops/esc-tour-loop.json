@@ -14426,9 +14426,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeJSwXRgMLkr5ne7Xc",
-   "utc": "2026-12-03T16:51Z",
+   "utc": "2026-12-03T16:53Z",
    "since_utc": "2026-12-03T16:42Z",
-   "productive_min": 9
+   "productive_min": 12
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -20287,6 +20287,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T16:53Z",
+     "run": "cse_014eaiSeJSwXRgMLkr5ne7Xc",
+     "key": "frontier-f349",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "F349 watch (path holds), 3 Dec 2026. Walked the live tour path with Playwright on an iPhone 13 viewport, ref=walk-1203b, nothing submitted: all 12 pages that link the form (home, /assisted-living-evanston/, 10 guides) land on /?tour=...#plan-visit with the form present, tag carried, no page errors; empty send is block…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-03T16:51Z",
      "run": "cse_014eaiSeJSwXRgMLkr5ne7Xc",
      "key": "frontier-f348",
@@ -21914,17 +21925,6 @@
      "candidates": 1,
      "added": 0,
      "result": "3 Dec 2026: City of Evanston Levy Senior Center pages (search, cityofevanston.org): the center publishes a monthly eNewsletter 'to stay up to date on Levy's programs and events' with a sign-up, shared with Evanston Public Library on the Dementia Friendly page; no submission route for community notices or outside resou…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T05:32Z",
-     "run": "cse_014eaiSen4rNcMdnXbztr96W",
-     "key": "frontier-f201",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: Google Search Console Help, Page indexing report ('Crawled - currently not indexed ... a common message for many sites and doesn't necessarily indicate an issue'; use URL Inspection; 'Discovered - currently not indexed': Google rescheduled the crawl). Compared with map I06a and the 2 Dec Make read: 4 …",
      "verdict": "drop"
     }
    ],
@@ -28749,9 +28749,14 @@
      "evidence": "Tour form views were 0 in 7 days; the path was 5.5-26 screens down until #155; the form's last proven submission is 5 Nov.",
      "output": "ops/research/tour-path-check-2026-12-03.md with the result; a fix pull request if anything breaks.",
      "why": "A broken or hidden form costs every tour the other work earns.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T16:40Z",
-     "added_by": "supervisor"
+     "added_by": "supervisor",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T16:53Z",
+     "run": "cse_014eaiSeJSwXRgMLkr5ne7Xc",
+     "added": 0,
+     "result": "F349 watch (path holds), 3 Dec 2026. Walked the live tour path with Playwright on an iPhone 13 viewport, ref=walk-1203b, nothing submitted: all 12 pages that link the form (home, /assisted-living-evanston/, 10 guides) land on /?tour=...#plan-visit with the form present, tag carried, no page errors; empty send is blocked by required first name, last name and consent with no request sent; GET /api/plan-visit answers 405 JSON \"Use POST.\" (deployed); live app.js and privacy.html identical to main 8bf3790. Tour links sit 0.9 to 25.3 screens down (home 0.9, cost guide 4.7, Medicare guide 25.3); fir…"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
