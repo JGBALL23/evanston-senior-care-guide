@@ -624,19 +624,19 @@
    "found_utc": "2026-12-03T08:43Z"
   },
   {
-   "id": "ACQ-480",
-   "task": "Review incontinence-supplies-medicare-medicaid-illinois under the review rules",
+   "id": "ACQ-482",
+   "task": "Verify the corrections to incontinence-supplies-medicare-medicaid-illinois",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:incontinence-supplies-medicare-medicaid-illinois",
+   "key": "verify:incontinence-supplies-medicare-medicaid-illinois:661db05",
    "priority": 1,
-   "evidence": "build commit 1e10bbd on drafts (ACQ-479, cse_014eaiSbJiEERrLNmhbrTeCx)",
+   "evidence": "correction commit 661db05 on drafts (ACQ-481)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/incontinence-supplies-medicare-medicaid-illinois.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-03T08:59Z"
+   "found_utc": "2026-12-03T09:05Z"
   }
  ],
  "completed": [
@@ -13005,6 +13005,53 @@
    ],
    "done_utc": "2026-12-03T08:59Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-480",
+   "task": "Review incontinence-supplies-medicare-medicaid-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:incontinence-supplies-medicare-medicaid-illinois",
+   "priority": 1,
+   "evidence": "build commit 1e10bbd on drafts (ACQ-479, cse_014eaiSbJiEERrLNmhbrTeCx)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/incontinence-supplies-medicare-medicaid-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-03T08:59Z",
+   "result": "Independent reader (agent in cse_014eaiSbJiEERrLNmhbrTeCx) reviewed incontinence-supplies-medicare-medicaid-illinois at drafts 1e10bbd: 14 quotations FOUND, 29 claims scope-checked, 3 scope defects (HFS M-200 rules presented for all Illinois Medicaid; they are fee-for-service rules, managed care goes to the plan), 5 corrections required (C1-C5, including a merged rule in M-210.2 and a wrong could-not-find sentence about Appendix M-6), 4 recommended additions. Verdict: publish-ready after corrections.",
+   "verdicts": [
+    "publish-ready after corrections"
+   ],
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/incontinence-supplies-medicare-medicaid-illinois.md"
+   },
+   "done_utc": "2026-12-03T09:03Z",
+   "minutes": 4
+  },
+  {
+   "id": "ACQ-481",
+   "task": "Apply corrections C1-C5 and recommended additions 1-4 from ops/reviews/incontinence-supplies-medicare-medicaid-illinois.md to the page on drafts, in one commit",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:incontinence-supplies-medicare-medicaid-illinois:r1",
+   "priority": 1,
+   "evidence": "review packet verdict publish-ready after corrections (ACQ-480)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one correction commit on drafts with checks passing; 'Corrections applied' line in the packet; verify task queued",
+   "status": "done",
+   "found_utc": "2026-12-03T09:03Z",
+   "result": "Applied C1-C5 and recommended additions 1-4 from the review packet in one commit on drafts (661db05): HFS handbook rules now scoped to traditional fee-for-service Medicaid with managed-care prior approval going to the plan (answer box, Medicaid section, nursing home section); M-210.2 quantity rule restated with its three exceptions and the convenience-charge sentence quoted; Appendix M-6 and DME Fee Schedule named as the routine-supply lists not in the file read; monthly confirmation (14 days, unconfirmed not shipped), M-270 duty and the SLF own-home sentence added. Checks: test.js 669/669, check-guides.js 3730/0, 164 citations resolve, mobile-nav skipped; quotation checker 14/14 FOUND.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "drafts 661db05"
+   },
+   "done_utc": "2026-12-03T09:05Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -13015,7 +13062,7 @@
   "picked": "ACQ-478 waiting_on_data (added)",
   "why": "Worked: 12 L questions (F260-F271) opened and answered: 1 act (ACQ-478 who-to-call home repair help, from 4 Dec), 4 watch, 7 drop; stopped: no-worthwhile-work; resume: planner cooldown 09:18Z"
  },
- "last_verified_action": "ACQ-479 done 2026-12-03T08:59Z: Built incontinence-supplies-medicare-medicaid-illinois on drafts (1e10bbd): Original Medicare does not pay (medicare.gov incontinence page, quoted); Part B uro…",
+ "last_verified_action": "ACQ-481 done 2026-12-03T09:05Z: Applied C1-C5 and recommended additions 1-4 from the review packet in one commit on drafts (661db05): HFS handbook rules now scoped to traditional fee-for-serv…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -13892,15 +13939,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbJiEERrLNmhbrTeCx",
-   "utc": "2026-12-03T09:01Z",
+   "utc": "2026-12-03T09:05Z",
    "since_utc": "2026-12-03T08:49Z",
-   "productive_min": 7,
+   "productive_min": 13,
    "deliverables": [
-    "guide:drafts 1e10bbd"
+    "guide:drafts 1e10bbd",
+    "review_packet:ops/reviews/incontinence-supplies-medicare-medicaid-illinois.md",
+    "correction:drafts 661db05"
    ],
    "current": {
-    "what": "ACQ-480",
-    "since_utc": "2026-12-03T08:59Z"
+    "what": "ACQ-482",
+    "since_utc": "2026-12-03T09:05Z"
    }
   },
   "monitor": {
