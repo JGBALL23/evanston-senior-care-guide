@@ -513,8 +513,10 @@
    "expected_tour_acquisition_value": "A family searching for assisted living in Evanston is days or weeks from a tour; page-one local rankings are the most direct free source of tour requests.",
    "executor": "worker (research and preparation only)",
    "done_when": "A directory page is built on drafts with every licensed Evanston setting and its official inspection link, reviewed and verified, plus a list of title and link changes each tied to a named local search.",
-   "status": "ready",
-   "found_utc": "2026-12-03T02:42Z"
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-03T02:42Z",
+   "not_before_utc": "2026-12-04T03:00Z",
+   "note": "3 Dec (cse_014eaiSd49BhSq5BA8C72iLR): research done (ops/research/local-intent-search-2026-12-03.md): local searches are won by directories; /assisted-living-evanston/ already answers the cost query on-page and lacks only the list. Nursing-home rows ready from CMS data (8 in Evanston). Blocked: IDPH's assisted living list (llcs.dph.illinois.gov facility-lookup) will not load from this session (scripts answer 400 / ERR_BLOCKED_BY_ORB; curl gets only the shell); the open-data copy is from 2019. Tried: curl, Chromium via Playwright, data.illinois.gov, IDPH data catalog. Needs: the supervising session's Chrome to save the Evanston assisted living / shared housing / dementia-program rows to ops/research/idph-evanston-al-2026-12.csv; then the build runs unchanged. Title and link changes wait for the directory (the page's on-page answer to the one local query is already there)."
   },
   {
    "id": "ACQ-445",
@@ -12997,13 +12999,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd49BhSq5BA8C72iLR",
-   "utc": "2026-12-03T02:47Z",
+   "utc": "2026-12-03T02:50Z",
    "since_utc": "2026-12-03T02:27Z",
    "productive_min": 22,
    "deliverables": [
     "publish_pr:#154",
     "research_report:ops/research/high-intent-referrers-2026-12-03.md"
-   ]
+   ],
+   "current": {
+    "what": "ACQ-444",
+    "since_utc": "2026-12-03T02:50Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-02T17:13Z"
