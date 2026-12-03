@@ -14212,7 +14212,7 @@
    "holder": "cse_014eaiScRfyH4YksxzjLfbN7",
    "utc": "2026-12-03T10:10Z",
    "since_utc": "2026-12-03T09:45Z",
-   "productive_min": 11,
+   "productive_min": 12,
    "deliverables": [
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md"
@@ -19962,6 +19962,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T10:11Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "key": "frontier-f291",
+     "avenue": "frontier",
+     "lane": "search",
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: read Google's 'A guide to Google Search ranking systems'. For the VA caregiver page (position 51): passage ranking already served by its sections, freshness not expected for these queries, originality bounded by VA.gov; what separates a new site at 51 is link analysis and site-wide signals, i.e. listings a…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T10:09Z",
      "run": "cse_014eaiScRfyH4YksxzjLfbN7",
      "key": "frontier-f290",
@@ -21591,17 +21602,6 @@
      "added": 0,
      "result": "3 Dec 2026: searched for Ogilvy's own text on headlines (Confessions of an Advertising Man, 1963; Ogilvy on Advertising, 1983). Both are copyrighted books; no publisher or author page with the chapter text was found, only secondary summaries and quote pages (Copyblogger, ReferralCandy, swipe files, a Substack book clu…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T03:04Z",
-     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
-     "key": "frontier-f149",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "3 Dec 2026: two web searches for District 65 (Evanston/Skokie) and ETHS community-flyer or Peachjar routes found no District 65 or ETHS page; the results were other districts' published policies: Monroe SD (approval 'only to nonprofit organizations and government entities'), Seattle Public Schools (school-parent group…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -27467,9 +27467,14 @@
      "evidence": "Keyword search of planner/frontier 3 Dec 2026: no question names Google's ranking systems guide; F30 read indexing, F46 rater guidelines, F248 AI features.",
      "output": "One change to a live page as a review PR, or 'not applied' with the system or rule that stops it.",
      "why": "Most of our impressions sit on page 3-5; knowing what Google says it rewards tells us which honest change could move them.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T10:10Z",
-     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T10:11Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "added": 0,
+     "result": "3 Dec 2026: read Google's 'A guide to Google Search ranking systems'. For the VA caregiver page (position 51): passage ranking already served by its sections, freshness not expected for these queries, originality bounded by VA.gov; what separates a new site at 51 is link analysis and site-wide signals, i.e. listings and referrers (P5). Title/description/first screen changed 29 Nov-3 Dec, under measurement. Drop on-page; lesson: favour listing work for national queries. Note ops/strategy/F291-google-ranking-systems.md."
     },
     {
      "id": "F292",
