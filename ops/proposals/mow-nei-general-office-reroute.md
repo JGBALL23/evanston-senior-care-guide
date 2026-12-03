@@ -11,14 +11,15 @@ Subject: A free one-page "who to call" sheet for Evanston clients' families
 
 Hello Meals on Wheels Northeastern Illinois team,
 
-I sent this to your client coordinator address last week, but an automatic reply said the person there has moved on, so I am sending it to your main address instead.
-
 Your drivers and coordinators see older adults at home, sometimes while they recover from surgery. When a family then asks where to turn, this may help: a free one-page sheet of the public offices that handle each situation for an Evanston address (City Senior Services, the Senior HelpLine, Adult Protective Services, the long-term care ombudsman), each number checked on the office's own page:
 
 https://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=em-1207m
 
-The printable is linked on that page. You're welcome to print it or pass it on; nothing is asked in return.
+The printable is linked on that page. You're welcome to print it or pass it on; nothing is asked in return. (I first sent this to your client coordinator address; an automatic reply said that person has moved on, so I am writing to your main address.)
 
 Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
 
 Joseph Gonzales
+
+
+Revised 3 Dec 2026 18:01Z (F371, Carnegie: talk in terms of the other person's interests): the first sentence is now about the drivers' and coordinators' work; the note about the earlier address moved to the end. No fact changed.

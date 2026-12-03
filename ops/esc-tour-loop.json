@@ -14464,9 +14464,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdVmJKE6g4NmuriKa6",
-   "utc": "2026-12-03T17:58Z",
+   "utc": "2026-12-03T18:00Z",
    "since_utc": "2026-12-03T17:42Z",
-   "productive_min": 16
+   "productive_min": 17
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -20361,6 +20361,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T18:00Z",
+     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "key": "frontier-f371",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "F371 act, 3 Dec 2026. Read: Econlib, Caplan 'How to Win Friends... Book Club, Part 2' (8 Apr 2020; principles named); dalecarnegie.com principles page 403; book under copyright. Scored the 7 ready email texts' first sentences: 6 open with the recipient; em-1207m (MOW NEI re-route) opened with our bounced email: reorde…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T17:58Z",
      "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
      "key": "frontier-f364",
@@ -21986,17 +21997,6 @@
      "added": 0,
      "result": "3 Dec 2026 (City pages and documents via search, cityofevanston.org): Fleetwood-Jourdain Community Center (1655 Foster St., (847) 448-8254) hosts a weekly senior congregate lunch (caterer contract 2023-24: up to 30 meals on Wednesdays, AgeOptions-funded), Access Evanston applications and wheel-tax discounts; the City …",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T05:48Z",
-     "run": "cse_014eaiSen4rNcMdnXbztr96W",
-     "key": "frontier-f224",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "Read 3 Dec 2026: Evanston Latinos home and Resources page (a community list of health, food, housing and financial resources, including City services and the City's General and Emergency Assistance, that says 'If you know of any resources that should be added to this list, please email us ... so we can add and share t…",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -29174,6 +29174,59 @@
      "why": "A family deciding whether to click a stranger's link reads the disclosure as the trust signal; it should be as clear as the best fee promise in any industry.",
      "status": "open",
      "added_utc": "2026-12-03T17:55Z",
+     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6"
+    },
+    {
+     "id": "F371",
+     "priority": 3,
+     "lever": "teacher: Dale Carnegie, the other perso…",
+     "question": "LEARN. TEACHER (well-known author, not read: Dale Carnegie, How to Win Friends and Influence People, Part One and the principle 'talk in terms of the other person's interests'; the public-domain 1936 text). Read the chapter itself. Score our prepared outreach emails in ops/proposals/ (the ready ones in growth.json) on whether the first sentence is about the recipient's work or about us, and rewrite the first sentence of the weakest ready one.",
+     "evidence": "Keyword search 3 Dec 2026: 'carnegie' appears in no question or note; outcomes 28 days: 11 referral emails, 0 organization replies.",
+     "output": "One first-sentence change to a ready email text, or 'not applied' with the reason.",
+     "why": "Zero replies from eleven emails: the opening line is the cheapest thing to fix before more go out.",
+     "status": "explored",
+     "added_utc": "2026-12-03T17:59Z",
+     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T18:00Z",
+     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "added": 0,
+     "result": "F371 act, 3 Dec 2026. Read: Econlib, Caplan 'How to Win Friends... Book Club, Part 2' (8 Apr 2020; principles named); dalecarnegie.com principles page 403; book under copyright. Scored the 7 ready email texts' first sentences: 6 open with the recipient; em-1207m (MOW NEI re-route) opened with our bounced email: reordered so it opens with the drivers' and coordinators' work, re-route note at the end, no fact changed. Note ops/strategy/F371-the-other-persons-interest.md."
+    },
+    {
+     "id": "F372",
+     "priority": 3,
+     "lever": "company: Yelp's guidance for answering …",
+     "question": "LEARN. COMPANY (big company: Yelp's own support and business-owner pages on 'Ask the Community' questions and on how answers are shown). Do Evanston senior-care listings on Yelp carry public questions from families that no official page answers, and is any such question demand evidence under DEMAND.md for a new page?",
+     "evidence": "Keyword search 3 Dec 2026: 'yelp' appears in no question or note; DEMAND.md accepts questions families asked in public.",
+     "output": "Demand evidence recorded (type, venue kind, date, no names) or a DEMAND.md entry, or 'not applied' with the reason.",
+     "why": "Families ask practical questions where they compare places; an unanswered one is a page that would meet them at the decision.",
+     "status": "open",
+     "added_utc": "2026-12-03T17:59Z",
+     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6"
+    },
+    {
+     "id": "F373",
+     "priority": 3,
+     "lever": "company: YouTube search for Illinois se…",
+     "question": "LEARN. COMPANY (big company: YouTube, as the second search engine; read its own Creator pages on how search and suggested videos rank). Which Illinois senior-care questions our guides answer have only national or sales videos in YouTube results today, and does that make a narrated walkthrough worth one lettered decision for Joseph (his voice), or not?",
+     "evidence": "Keyword search 3 Dec 2026: 'youtube' appears in no question or note.",
+     "output": "A verdict and, only if the evidence holds, one lettered decision line for the next package.",
+     "why": "Families who will not read a long page will watch five minutes; if no one local answers there, the slot is open.",
+     "status": "open",
+     "added_utc": "2026-12-03T17:59Z",
+     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6"
+    },
+    {
+     "id": "F374",
+     "priority": 3,
+     "lever": "teacher: Ann Handley, Everybody Writes",
+     "question": "LEARN. TEACHER (well-known author, not read: Ann Handley, 'Everybody Writes', her own free materials at annhandley.com). Read her rules on the reader-first opening and cutting. Apply one rule to the 'Short answer' block of the guide with the most impressions and no clicks, as a candidate under the live-page limit and the 28-day rule.",
+     "evidence": "Keyword search 3 Dec 2026: 'handley' appears in no question or note; Make read 2 Dec: the Medicare hub 1239 impressions, 0 clicks.",
+     "output": "A candidate change recorded for after the 28-day window, or 'not applied' with the reason.",
+     "why": "The first lines are what a searcher reads before deciding to stay.",
+     "status": "open",
+     "added_utc": "2026-12-03T17:59Z",
      "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6"
     }
    ],
