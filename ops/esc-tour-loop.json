@@ -13136,19 +13136,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSen4rNcMdnXbztr96W",
-   "utc": "2026-12-03T05:18Z",
+   "utc": "2026-12-03T05:19Z",
    "since_utc": "2026-12-03T03:57Z",
-   "productive_min": 22,
+   "productive_min": 23,
    "deliverables": [
     "map_item:S2, R1, SC5",
     "verification:main b7e3a41",
     "publish_pr:#159",
     "publish_pr:#159"
-   ],
-   "current": {
-    "what": "explore:frontier:F181",
-    "since_utc": "2026-12-03T05:18Z"
-   }
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
@@ -18692,6 +18688,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-03T05:19Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "key": "frontier-f181",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: Dai, Milkman and Riis, 'The Fresh Start Effect' (Management Science 2014, Wharton faculty copy: abstract, introduction, General Discussion): searches for 'diet', gym visits and goal commitments rise after temporal landmarks, including 'the start of a new week, month, year'. Applied same session: the 5…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T05:18Z",
      "run": "cse_014eaiSen4rNcMdnXbztr96W",
      "key": "frontier-f180",
@@ -20314,17 +20321,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 2 Dec 2026: Endeavor Health hospice page (signs list 'It may be time for hospice care if...', one next step 'Residential Hospice nurses are available to answer questions and discuss eligibility', 24/7 on-call); JourneyCare home (cookie banner/brands only); web search for Evanston hospice 'when is it time' pages. …",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-02T05:12Z",
-     "run": "cse_014eaiScFBSNN9PzNQxe9rrt",
-     "key": "frontier-l20",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "2 Dec 2026: web search for Evanston care ministries / parish nurse / Stephen Ministry (Episcopal asset map: Stephen Ministry near St. Matthew's; Unitarian Church of Evanston care teams); St. Matthew's home page opened (contact only, no ministry page); UCE care page did not connect (curl) and 404 (web fetch). Ministrie…",
      "verdict": "drop"
     }
    ],
@@ -24317,9 +24313,14 @@
      "evidence": "growth.json holds 6 texts banked for January; the calendar reminder is set for 11 Jan 2027 (ACQ-394); no note has read research on temporal landmarks.",
      "output": "Note; the January texts' dates or first lines changed where the paper supports it, or 'nothing to apply'.",
      "why": "A family that has put off 'the talk about Mom' may act at the New Year; posts timed for that week meet them.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T05:17Z",
-     "added_by": "cse_014eaiSen4rNcMdnXbztr96W"
+     "added_by": "cse_014eaiSen4rNcMdnXbztr96W",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T05:19Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "added": 0,
+     "result": "Read 3 Dec 2026: Dai, Milkman and Riis, 'The Fresh Start Effect' (Management Science 2014, Wharton faculty copy: abstract, introduction, General Discussion): searches for 'diet', gym visits and goal commitments rise after temporal landmarks, including 'the start of a new week, month, year'. Applied same session: the 5 banked January texts in growth.json now prefer Mon 4 Jan 2027 or the first day of a later week (inside spacing and cap); no wording changed (no invented urgency); the effect is untested for family care planning, so the test is visitors by posting weekday. Note ops/strategy/F181-…"
     },
     {
      "id": "F182",
