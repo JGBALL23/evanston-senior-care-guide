@@ -12828,11 +12828,13 @@ GUIDES = [
                    "condition. For a missing person believed to have Alzheimer&rsquo;s "
                    "disease or another dementia, the Illinois State Police&rsquo;s "
                    "statewide awareness program is called Silver Search. It is part of "
-                   "the Endangered Missing Person Advisory, which, the State Police "
-                   "say, is started by the local law enforcement agency, not by the "
-                   "family."),
+                   "the Endangered Missing Person Advisory, which the State "
+                   "Police&rsquo;s instructions say is initiated by the local law "
+                   "enforcement agency, so ask the officer taking your report "
+                   "whether one will go out."),
         "sources": srcs("ilcs_mpia_5", "ilcs_mpia_10", "ilcs_isp_silver",
-                        "isp_emp_advisory", "idoa_alz_dementia", "evanston_dementia"),
+                        "isp_emp_advisory", "idoa_alz_dementia", "evanston_dementia",
+                        "cms_guide_faq"),
         "body": [
             ("If your parent is missing now", [
                 "<p>Illinois&rsquo;s Missing Persons Identification Act says: "
@@ -12855,7 +12857,19 @@ GUIDES = [
                 "but not limited to persons with dementia-like symptoms&rdquo;. It says "
                 "that when a report first comes in, the agency must immediately decide "
                 "whether there is a basis for treating the person as high "
-                "risk.</p>",
+                "risk. The same list includes a person who &ldquo;has gone missing from "
+                "a facility licensed under the Nursing Home Care Act&rdquo;, so the "
+                "rule covers a parent who walks out of a nursing home as well as one "
+                "who leaves home.</p>",
+                "<p>Keep telling the police what you learn. The Act says that if an "
+                "agency has decided a missing person is not high risk but then gets "
+                "new information, it must immediately decide again whether that "
+                "information makes the person high risk. It also says the agency "
+                "tells the family to contact it promptly if the person is still "
+                "missing, with further information that could help. For a missing "
+                "person 18 or older, the Act says the agency gives the person who "
+                "reported it contact information for the National Missing and "
+                "Unidentified Persons System (NamUs).</p>",
             ]),
             ("Silver Search and the Endangered Missing Person Advisory", [
                 "<p>Illinois law sets up the Endangered Missing Person Advisory within "
@@ -12867,9 +12881,12 @@ GUIDES = [
                 "when a person &ldquo;21 years of age or older who is believed to have "
                 "Alzheimer&rsquo;s disease, other related dementia, or other "
                 "dementia-like cognitive impairment is reported missing&rdquo;. The law "
-                "calls this Silver Search. It also says the guidelines must ensure that "
-                "&ldquo;specific health information about the missing person is not "
-                "made public through the alert or otherwise.&rdquo;</p>",
+                "calls this Silver Search. In its part on the State Police&rsquo;s "
+                "outreach about the Advisory to healthcare facilities, nursing homes, "
+                "assisted living facilities and senior centers, the same law says the "
+                "guidelines and procedures must ensure that &ldquo;specific health "
+                "information about the missing person is not made public through the "
+                "alert or otherwise.&rdquo;</p>",
                 "<p>A family does not apply for an advisory. The State Police&rsquo;s "
                 "instructions for the advisory say: &ldquo;The advisory is initiated by "
                 "the local law enforcement agency utilizing the criteria for an "
@@ -12927,7 +12944,9 @@ GUIDES = [
                 "<p>For where a caregiver in Evanston can get a break, see "
                 '<a href="/guides/evanston-respite-care/">respite care in '
                 "Evanston</a>. For a Medicare program that can include respite for a "
-                "parent with dementia who lives at home, see "
+                "parent with dementia who lives at home and has Original Medicare "
+                "(Parts A and B, not a Medicare Advantage plan or PACE, and not in "
+                "hospice), see "
                 '<a href="/guides/medicare-guide-model-dementia-care/">Does Medicare '
                 "help with dementia care and respite for a parent at home?</a></p>",
             ]),
