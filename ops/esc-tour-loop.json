@@ -13508,10 +13508,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-03T10:48Z",
-  "event": "Make controller: completion of cse_014eaiScRfyH4YksxzjLfbN7",
-  "picked": "none worked; frontier F332 drop, F333 drop, F338 drop (duplicate of F332); added F339, F340, F341",
-  "why": "Worked: I01 links after #159 (14 of 14 clean, before deploy) and I07 Gmail (clean); 3 LEARN questions added; stopped: no-worthwhile-work; resume: ACQ-489 at 12:45Z, daily caps reset 4 Dec 06:00Z"
+  "utc": "2026-12-03T15:14Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "picked": "ACQ-489 done; ACQ-076 waiting_on_data (to 2026-12-04T15:00Z); PJ02 project-step waiting (to 2026-12-06T15:00Z)",
+  "why": "Worked: #159 confirmed live (8bf3790), VA Dec 2026 pension rates not posted yet (ACQ-076 to 4 Dec), PJ02 tip B ready for operator from 6 Dec; stopped: no-worthwhile-work; resume: monitor 17:03Z, sweeps from 18:44Z, L questions from 4 Dec 06:00Z"
  },
  "last_verified_action": "ACQ-489 done 2026-12-03T15:12Z: Live check 3 Dec 2026 15:1xZ: ops/live.json main = 8bf3790 (the #159 merge commit), deployed 12:31Z by the publish-after-merge task, 62 pages checked, nothing …",
  "last_stop": {
@@ -14405,19 +14405,66 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSe53nY4ekUsA2Bdx1g",
-   "utc": "2026-12-03T15:13Z",
-   "since_utc": "2026-12-03T15:12Z",
-   "productive_min": 2,
-   "deliverables": [
-    "verification:8bf3790",
-    "project:PJ02 execute"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSe53nY4ekUsA2Bdx1g",
+    "start_utc": "2026-12-03T15:12Z",
+    "end_utc": "2026-12-03T15:14Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: #159 confirmed live (8bf3790), VA Dec 2026 pension rates not posted yet (ACQ-076 to 4 Dec), PJ02 tip B ready for operator from 6 Dec; stopped: no-worthwhile-work; resume: monitor 17:03Z, sweeps from 18:44Z, L questions from 4 Dec 06:00Z",
+    "done": 1,
+    "changed": 3,
+    "tasks": "ACQ-489 done; ACQ-076 waiting_on_data (to 2026-12-04T15:00Z); PJ02 project-step waiting (to 2026-12-06T15:00Z)",
+    "next": "no",
+    "wake_minutes": 79,
+    "next_due_utc": "2026-12-03T17:03Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 8.6,
+    "budget_used_hours_7d": 19.2,
+    "productive_min": 2,
+    "deliverables": [
+     "verification:8bf3790",
+     "project:PJ02 execute"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready: none after ACQ-489/ACQ-076; projects: PJ02 worked (tip A sent 3 Dec, tip B compose file + ready for 6 Dec); event_waits ACQ-396 and ACQ-484 wait on the citation-host decision in the package; plan: cooling until 18:44Z; sweeps publish-ready 18:47Z, asset-gaps 18:50Z, draft-review 19:33Z; backlog discovery resting until 22:48Z; frontier: 7 open questions held to 2026-12-04 (F334 15:30Z, F335-F341 06:00Z); INSPECT rota: nothing past interval (I01/I05/I07 done 3 Dec, I02/I06 due 8 Dec, monthly rows 1 Dec); package: cut done today, #168 and #167 clean; Search Console read of 2 Dec already recorded; monitor due 17:03Z",
+    "resume_when": "2026-12-03T17:03Z monitor; 18:44Z planner and sweeps; 2026-12-04T06:00Z frontier L questions; 2026-12-04T15:00Z VA rate recheck",
+    "sweep_due_left": [],
+    "sessions_24h": 25,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbk8T598h6PsG8ALxi",
     "start_utc": "2026-12-03T10:44Z",
@@ -19475,74 +19522,12 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdp9qhdqJCktA5fhAP",
-    "start_utc": "2026-11-30T13:27Z",
-    "end_utc": "2026-11-30T13:27Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: idle-check start, tour program re-examined, nothing qualified; stopped: no-worthwhile-work; resume: ACQ-238/ACQ-243 due 15:00Z",
-    "done": 0,
-    "changed": 0,
-    "tasks": "-",
-    "next": "no",
-    "wake_minutes": 63,
-    "next_due_utc": "2026-11-30T15:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.8,
-    "budget_used_hours_7d": 16.6,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Idle-check start 13:26Z (work_now false). Make GSC read 2026-11-25T20:35Z already recorded. PR check: #104 open, #119 open clean (package second cut), #106 dirty (waits on decision B, ACQ-322), #110 merged earlier with #114; no new owner_decisions entry. TOURS FIRST: (1) Facebook: checked texts ready for every usable slot to 7 Dec; 1 and 4 Dec break the 5-in-7 cap; next text waits on fb-edg-1205b measurement (PJ11) from 6 Dec. (2) Referrers: Chicago 30 Nov Gmail draft limit of 2 used (ACQ-301); 25 Nov sends reach 7 days on 2 Dec. (3) Live pages: 3 improved this Chicago day (#116, #117, #118), limit reached. (4) New pages: 2 this Chicago day, limit reached. Fallback resting until 19:33Z; fro…",
-    "resume_when": "ACQ-238 and ACQ-243 at 15:00Z (grace 14:30Z); monitor 16:29Z; sweeps from 17:42Z; fallback 19:33Z; an answer to decision B or a merge of #104/#119",
-    "sweep_due_left": [],
-    "sessions_24h": 27,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-03T10:48Z",
+   "written_utc": "2026-12-03T15:14Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-03T12:45Z",
-     "what": "ACQ-489"
-    },
-    {
-     "utc": "2026-12-03T15:00Z",
-     "what": "ACQ-076"
-    },
-    {
-     "utc": "2026-12-03T15:00Z",
-     "what": "project step"
-    },
     {
      "utc": "2026-12-03T17:03Z",
      "what": "monitor"
@@ -19554,6 +19539,18 @@
     {
      "utc": "2026-12-03T18:47Z",
      "what": "sweep angle publish-ready"
+    },
+    {
+     "utc": "2026-12-03T18:50Z",
+     "what": "sweep angle asset-gaps"
+    },
+    {
+     "utc": "2026-12-03T19:33Z",
+     "what": "sweep angle draft-review"
+    },
+    {
+     "utc": "2026-12-03T22:48Z",
+     "what": "backlog discovery"
     }
    ]
   },
@@ -19576,7 +19573,7 @@
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": []
   },
-  "next_discovery": "Next: open and answer six L questions (none open); ACQ-076 and a project step at 15:00Z; monitor 17:03Z; planner cooldown 18:44Z; package cut 4 Dec 05:00Z. Waiting on Joseph's merge: package #159 (now 11 PRs incl. #165 Medicare local link and #166 move-in steps guide); host decisions for ACQ-396 (alz.org) and ACQ-484 (consumerfinance.gov, hud.gov).",
+  "next_discovery": "Next: monitor 17:03Z; planner and sweeps (publish-ready, asset-gaps, draft-review) from 18:44Z; L questions F335-F341 from 4 Dec 06:00Z; VA Dec 2026 pension rates recheck 4 Dec 15:00Z; PJ02 tip B for the operator from 6 Dec. Waiting on Joseph: citation-host decision (alz.org; consumerfinance.gov/hud.gov) for ACQ-396 and ACQ-484, package #168.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
