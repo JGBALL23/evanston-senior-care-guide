@@ -14233,7 +14233,7 @@
    "holder": "cse_014eaiScRfyH4YksxzjLfbN7",
    "utc": "2026-12-03T10:16Z",
    "since_utc": "2026-12-03T09:45Z",
-   "productive_min": 20,
+   "productive_min": 21,
    "deliverables": [
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md"
@@ -19983,6 +19983,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T10:17Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "key": "frontier-f298",
+     "avenue": "frontier",
+     "lane": "search",
+     "candidates": 0,
+     "added": 0,
+     "result": "3 Dec 2026: read Illinois GATA listing CSFA 252 (omb.illinois.gov): Illinois's MFP/Pathways ended 31 Dec 2017, referrals stopped 30 Jun 2017, closed with CMS. No live page mentions it (correct). Drop. Note ops/strategy/F298-money-follows-the-person.md.",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T10:16Z",
      "run": "cse_014eaiScRfyH4YksxzjLfbN7",
      "key": "frontier-f297",
@@ -21611,17 +21622,6 @@
      "candidates": 1,
      "added": 0,
      "result": "3 Dec 2026: searched AARP Foundation Tax-Aide for Evanston and Skokie sites. Tax-Aide's own site (taxaide.aarpfoundation.org) says service is closed for the 2026 season; its site locator lists sites only during the season (about February to mid-April). The only library listing found (evpl.org, 'AARP tax professionals …",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T03:15Z",
-     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
-     "key": "frontier-f156",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: Nielsen Norman Group, 'Reading Content on Mobile Devices' (Kate Moran, 11 Dec 2016: no practical comprehension gap on phones, but 'reading on mobile becomes more difficult as the complexity of the content increases'; 'prioritizing brevity') and 'Table of Contents: The Ultimate Design Guide' (6 Oct 202…",
      "verdict": "watch"
     }
    ],
@@ -27607,9 +27607,14 @@
      "evidence": "Keyword search 3 Dec 2026: no question names Money Follows the Person or Pathways; the Supportive Living guide (22 impressions, position 7.0, 2 Dec read) is one of our best-ranked pages. hfs.illinois.gov is an allowed host.",
      "output": "One sourced passage on a live guide as a review PR, or 'nothing to apply' with the reason.",
      "why": "Families with a parent stuck in a nursing home after rehab are close to a move into assisted living or Supportive Living.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T10:16Z",
-     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T10:17Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "added": 0,
+     "result": "3 Dec 2026: read Illinois GATA listing CSFA 252 (omb.illinois.gov): Illinois's MFP/Pathways ended 31 Dec 2017, referrals stopped 30 Jun 2017, closed with CMS. No live page mentions it (correct). Drop. Note ops/strategy/F298-money-follows-the-person.md."
     },
     {
      "id": "F299",
