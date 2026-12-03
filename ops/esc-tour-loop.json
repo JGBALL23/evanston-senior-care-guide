@@ -460,6 +460,25 @@
    "note": "After the 2 Dec package; live-page slots for 2 Dec used.",
    "score": 8.0,
    "found_utc": "2026-12-02T07:15Z"
+  },
+  {
+   "id": "ACQ-436",
+   "task": "Add one sourced paragraph to the live guide illinois-memory-care-assisted-living pointing Evanston families to the City of Evanston's Dementia Friendly Evanston Resources page (memory cafes and caregiver support groups, quoted from the page) and to the live guide evanston-respite-care, as a small review pull request against main from claude/memory-care-local-support",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "needs:memory-care-local-support-line",
+   "evidence": "Read 3 Dec 2026: cityofevanston.org Dementia Friendly Evanston Resources page (allowed host; already in SRC; rendered in a browser): lists the Evanston Virtual Memory Cafe (weekly, Thursdays 2-3pm), the OAsis in-person memory cafe (monthly, Robert Crown), House of Welcome's virtual dementia family support group. main _dist/guides/illinois-memory-care-assisted-living has no support group, memory cafe or respite link (grep, 3 Dec 2026). ACQ-396 (Alzheimer's Helpline line) is blocked on the alz.org host; this uses an allowed host.",
+   "expected_tour_acquisition_value": "Families at a dementia decision get a free local next step from the memory care guide, keeping the guide the one they trust and return to before asking for a tour; measured as tour-form views from that guide.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main open with the paragraph, build and all suites pass, quotation checker FOUND for the new quotations, verify-live task finished by an independent reader, PR number in planner/lanes[id=search]/open_prs",
+   "score": 6.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-03T00:20Z"
   }
  ],
  "completed": [
@@ -12749,9 +12768,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdG4YwCJNGLfCF2J8k",
-   "utc": "2026-12-03T00:19Z",
+   "utc": "2026-12-03T00:20Z",
    "since_utc": "2026-12-03T00:10Z",
-   "productive_min": 12
+   "productive_min": 14
   },
   "monitor": {
    "last_utc": "2026-12-02T17:13Z"
@@ -18199,6 +18218,16 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T00:20Z",
+     "run": "cse_014eaiSdG4YwCJNGLfCF2J8k",
+     "key": "needs-dementia-caregiver-support-allowed-source",
+     "avenue": "needs",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "Read 3 Dec 2026: cityofevanston.org Dementia Friendly Evanston Resources (rendered in a browser; memory cafes, support groups, adult day); search results for Evanston dementia caregiver groups (library and Community Resource Finder listings, not allowed hosts); main _dist for both memory care guides (no support-group,…"
+    },
+    {
      "utc": "2026-12-03T00:19Z",
      "run": "cse_014eaiSdG4YwCJNGLfCF2J8k",
      "key": "frontier-f97",
@@ -19812,17 +19841,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 1 Dec 2026: nngroup.com ten usability heuristics; the live path on an emulated iPhone 13 with beacons blocked (first question screen, empty-form submit message, result sections on the no-significant-needs branch); main 71be59e app.js renderQuestion and the click handler (progress bar, Question N of 6, Previous qu…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-01T00:32Z",
-     "run": "cse_014eaiScovS4XD9jwFboYvDL",
-     "key": "frontier-s19",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "Read 1 Dec 2026: strategy/calendar (ten moments); main 71be59e guides (MA Open Enrollment section found in does-medicare-pay-for-senior-care); loopctl dupes (ACQ-043, 076, 201, 213 January figures waiting on data; ACQ-212 tax guide waiting on #104); fallback log (homestead exemption explored 29 Nov, 0 added). Mapped 2…",
      "verdict": "watch"
     }
    ],
