@@ -642,6 +642,27 @@
    "found_utc": "2026-12-03T09:48Z",
    "not_before_utc": "2026-12-03T12:45Z",
    "note": "3 Dec 09:50Z: all 11 contained PRs (#155-#158, #160-#166) show merged on GitHub, nothing left to supersede; lanes' open_prs cleared (publish, search, technical, conversion, build); package line removed from owner_review_needed; merged_utc corrected to 09:46Z from the GitHub API. Remaining: live check. The new page /guides/how-long-to-move-into-assisted-living-illinois/ answers 404 at 09:50Z, as expected before the publish task's first run of the day (06:27 Chicago = 12:27Z). At 12:45Z: curl that page and compare with main's _dist; check ops/live.json main = 8bf3790 or held."
+  },
+  {
+   "id": "ACQ-492",
+   "task": "After the 28-day window (from 28 Dec 2026), if the Search Console reads show the first change did not lift clicks: (1) va-caregiver-support-program title: write out the acronym PCAFC (GOV.UK 'Write clear titles': 'If the abbreviation is not well known, write it out in full if you use it in a title'), using the searched words 'Comprehensive Assistance for Family Caregivers'; (2) illinois-advance-directive-power-of-attorney description: add the public's term 'medical power of attorney' (query 'medical power of attorney illinois', 13 impressions, position 23.6), within 160 characters, ending with a full stop. One small review PR against main, both checked by an independent reader.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-F286-titles-gov-uk-rules",
+   "evidence": "GOV.UK 'Write clear titles' and 'Write clear summaries' read 3 Dec 2026; Make Search Console read 2 Dec (2-29 Nov): VA caregiver page 290 impressions, 0 clicks, position 51; queries 'va comprehensive assistance for family caregivers' 22, 'va family caregiver' 12; 'medical power of attorney illinois' 13 at 23.6. Titles changed 29 and 30 Nov (4bf86bf, 9486de1), so not before 28 Dec.",
+   "expected_tour_acquisition_value": "Families searching the program's full name or the common term see a title and summary in their own words; measured as clicks on the two pages.",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with both changes, all suites pass, reader verified; or a note that the first change already lifted clicks",
+   "score": 6.0,
+   "status": "waiting_on_data",
+   "priority": 2,
+   "found_utc": "2026-12-03T10:07Z",
+   "not_before_utc": "2026-12-28T15:00Z",
+   "note": "Titles and descriptions of both pages changed 29-30 Nov; the 28-day rule holds this until the Search Console reads after 28 Dec measure the first change."
   }
  ],
  "completed": [
@@ -14189,9 +14210,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScRfyH4YksxzjLfbN7",
-   "utc": "2026-12-03T10:06Z",
+   "utc": "2026-12-03T10:07Z",
    "since_utc": "2026-12-03T09:45Z",
-   "productive_min": 6,
+   "productive_min": 8,
    "deliverables": [
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md"
@@ -19941,6 +19962,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T10:07Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "key": "frontier-f286",
+     "avenue": "frontier",
+     "lane": "search",
+     "candidates": 2,
+     "added": 1,
+     "result": "3 Dec 2026: read GOV.UK 'Write clear titles' and 'Write clear summaries'; checked titles and descriptions of 69 pages on main 8bf3790. All descriptions within 160 and end with a full stop; titles over 65 only by the site-name suffix (as GOV.UK's own). Two misses: PCAFC unexpanded in the VA caregiver title; 'medical po…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-03T10:06Z",
      "run": "cse_014eaiScRfyH4YksxzjLfbN7",
      "key": "frontier-f285",
@@ -21568,17 +21600,6 @@
      "added": 1,
      "result": "Read 3 Dec 2026: Whitespark 2026 Local Search Ranking Factors (whitespark.ca/local-search-ranking-factors, published 6 Nov 2025), local organic top factors: 'Dedicated Page for Each Service', 'Geographic (City/Neighborhood) Keyword Relevance of Content', 'Quality/Authority of Inbound Links to Domain', 'Internal Linkin…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T02:57Z",
-     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
-     "key": "frontier-f146",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Tried 3 Dec 2026: Evanston Public Library's Community Organizations Directory (epl.org/community-organizations-directory/ and its Senior Services category, both www and bare domain, plus the old ?p= links that web results still show): every address answers 404 with the library's new site saying 'The page you requested…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -27359,9 +27380,14 @@
      "evidence": "Keyword search 3 Dec 2026: no question names GOV.UK or content design; F168/F187 read meta descriptions under Google's rules only.",
      "output": "One title or description change as a review PR (none on an element changed in the last 28 days), or 'not applied' with the reason.",
      "why": "A government service writes for people in a hurry who arrive from search, as ours do.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T10:05Z",
-     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T10:07Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "added": 1,
+     "result": "3 Dec 2026: read GOV.UK 'Write clear titles' and 'Write clear summaries'; checked titles and descriptions of 69 pages on main 8bf3790. All descriptions within 160 and end with a full stop; titles over 65 only by the site-name suffix (as GOV.UK's own). Two misses: PCAFC unexpanded in the VA caregiver title; 'medical power of attorney' absent from the advance directive summary. Both elements changed 29-30 Nov, so queued as ACQ-492 waiting until 28 Dec. Note ops/strategy/F286-gov-uk-content-design.md."
     },
     {
      "id": "F287",
