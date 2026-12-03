@@ -408,6 +408,8 @@ SRC = {
                                'https://ilaging.illinois.gov/aboutus/legal-adv-directives.html'),
     "ilaging_legal_assistance": ('Illinois Department on Aging — Legal Assistance',
                                  'https://ilaging.illinois.gov/programs/legalassistance.html'),
+    "idph_poa_form": ('Illinois Department of Public Health — Illinois Statutory Short Form Power of Attorney for Health Care (PDF)',
+                      'https://dph.illinois.gov/content/dam/soi/en/web/idph/files/forms/powerofattorneyhealthcareform.pdf'),
     "hfs_qmb": ('Illinois HFS — Qualified Medicare Beneficiary (QMB) Program brochure (HFS 3352)',
                'https://hfs.illinois.gov/info/brochures-and-forms/brochures/hfs3352.html'),
     "ilaging_msp_chart": ('Illinois Department on Aging — 2026 Medicare Savings Programs chart (QMB, SLMB, QI-1)',
@@ -4161,7 +4163,7 @@ GUIDES = [
                    "close friend. A Power of Attorney for Health Care lets your "
                    "parent name that person themselves, while they still can."),
         "sources": srcs("idph_adv_directives", "ilaging_adv_directives",
-                        "ilaging_legal_assistance"),
+                        "ilaging_legal_assistance", "idph_poa_form"),
         "body": [
             ("The four advance directives Illinois recognises", [
                 "<p>The Illinois Department of Public Health describes four "
@@ -4210,6 +4212,43 @@ GUIDES = [
                 "<li>Illinois accepts an electronic copy if the signed original "
                 "is unavailable</li></ul>",
                 "<p>Free standard forms, including a &ldquo;Power of Attorney for Health Care&rdquo;, are published by both the Illinois Department of Public Health (which also offers Spanish versions) and the Illinois Department on Aging.</p>",
+            ]),
+            ("Before your parent fills in the state form: what to have ready", [
+                "<p>The Illinois Department of Public Health&rsquo;s free "
+                "<a href=\"https://dph.illinois.gov/content/dam/soi/en/web/idph/files/forms/powerofattorneyhealthcareform.pdf\">"
+                "Illinois Statutory Short Form Power of Attorney for Health "
+                "Care</a> (PDF) asks for these, so it helps to have them "
+                "settled before your parent sits down with it:</p>",
+                "<ul class=\"res__list\">"
+                "<li>Your parent&rsquo;s own full name and address</li>"
+                "<li>The name, address and phone number of the person they "
+                "choose as their agent</li>"
+                "<li>Optionally, the name, address and phone number of one or "
+                "more successor agents (the form has lines for two and says to "
+                "add another page for more), who act one at a time, in the "
+                "order listed, if the first agent cannot or will not</li>"
+                "<li>When the agent may start: the form offers three boxes, "
+                "from only when your parent can no longer decide for "
+                "themselves to starting now. Tick only one: the form says "
+                "&ldquo;If no box is checked, or if more than one box is "
+                "checked, the directive in the first box below shall be "
+                "implemented.&rdquo;</li>"
+                "<li>Optionally, which of two statements about "
+                "life-sustaining treatment fits your parent&rsquo;s wishes, "
+                "and any limits they want to put on the agent</li>"
+                "<li>One adult witness who is not the agent or a successor "
+                "agent; not related to your parent or to the agents by blood, "
+                "marriage or adoption; not your parent&rsquo;s physician, "
+                "advanced practice registered nurse, dentist, podiatric "
+                "physician, optometrist or psychologist, or a relative of one; "
+                "and not an owner or operator (or a relative of one) of the "
+                "health care facility where your parent is a patient or "
+                "resident</li></ul>",
+                "<p>The form&rsquo;s own instructions say: &ldquo;There is no "
+                "need to have the form notarized.&rdquo; Once it is signed, "
+                "they say to give a copy to the agent and to each successor "
+                "agent, another to your parent&rsquo;s physician, and to take a "
+                "copy along to the hospital.</p>",
             ]),
             ("If there is no Power of Attorney, Illinois still picks someone "
              "&mdash; just not who your family might choose", [
