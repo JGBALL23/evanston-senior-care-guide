@@ -13550,10 +13550,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-03T17:03Z",
-  "event": "Make controller: completion of cse_014eaiSeJSwXRgMLkr5ne7Xc",
-  "picked": "ACQ-501 ready, held to not_before 2026-12-04T06:00Z (day's 3 live-page improvements used); none worked",
-  "why": "Worked: Medicaid-pending guide re-checked (21/21 quotations found, 1 Jan 2027 rule in scope); stopped: no-worthwhile-work; resume: 18:44Z planner and sweeps, 4 Dec 06:00Z ACQ-501"
+  "utc": "2026-12-03T18:09Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "picked": "ACQ-502 added (waiting_on_data to 4 Dec 06:00Z); ACQ-501 untouched (4 Dec 06:00Z)",
+  "why": "Worked: 31 study blocks (8 act); site absent from Bing/DuckDuckGo found (S10); ACQ-502 queued; stopped: time; resume: next session on F386-F391"
  },
  "last_verified_action": "ACQ-489 done 2026-12-03T15:12Z: Live check 3 Dec 2026 15:1xZ: ops/live.json main = 8bf3790 (the #159 merge commit), deployed 12:31Z by the publish-after-merge task, 62 pages checked, nothing …",
  "last_stop": {
@@ -14463,15 +14463,99 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdVmJKE6g4NmuriKa6",
-   "utc": "2026-12-03T18:08Z",
-   "since_utc": "2026-12-03T17:42Z",
-   "productive_min": 30
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
+    "start_utc": "2026-12-03T17:42Z",
+    "end_utc": "2026-12-03T18:09Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: 31 study blocks (8 act); site absent from Bing/DuckDuckGo found (S10); ACQ-502 queued; stopped: time; resume: next session on F386-F391",
+    "done": 0,
+    "changed": 14,
+    "tasks": "ACQ-502 added (waiting_on_data to 4 Dec 06:00Z); ACQ-501 untouched (4 Dec 06:00Z)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-03T18:44Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 8.9,
+    "budget_used_hours_7d": 19.5,
+    "productive_min": 30,
+    "deliverables": [],
+    "stop_reason": "time",
+    "considered": "Closed by the worker at about 26 of 170 minutes, not at the deadline: after 31 study blocks (F356-F385) this session's working context was large and the last 15 answers gave 2 acts (most were duplicates of earlier notes or unreadable sources), so a fresh session continues at once with 6 open questions (F386-F391); 'time' is the only reason the helper accepts while questions are open. Acts: F356 building managers class + em-1208c CAI Illinois; F357 by-situation block for professionals; F363 ACQ-502; F364 falls post answers in-post; F367 thank-you pattern; F371 MOW email opening; F375 keyed post pair; F380 Bing/DuckDuckGo absence evidence on S10. Watch: F368, F369, F372 (yelp 403), F373, F374…",
+    "resume_when": "now: 6 open frontier questions F386-F391 (fresh session); 18:44Z planner and sweeps; 4 Dec 05:00Z package cut; 4 Dec 06:00Z ACQ-501 and ACQ-502",
+    "sweep_due_left": [],
+    "sessions_24h": 29,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 30,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 1,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f385",
+      "frontier-f380",
+      "frontier-f384",
+      "frontier-f383",
+      "frontier-f382",
+      "frontier-f381",
+      "frontier-f377",
+      "frontier-f379",
+      "frontier-f378",
+      "frontier-f376",
+      "frontier-f375",
+      "frontier-f370",
+      "frontier-f366",
+      "frontier-f374",
+      "frontier-f373",
+      "frontier-f372",
+      "frontier-f371",
+      "frontier-f364",
+      "frontier-f367",
+      "frontier-f369",
+      "frontier-f368",
+      "frontier-f360",
+      "frontier-f365",
+      "frontier-f362",
+      "frontier-f361",
+      "frontier-f363",
+      "frontier-f359",
+      "frontier-f358",
+      "frontier-f357",
+      "frontier-f356"
+     ],
+     "open_left": 6
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "frontier questions: 6",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSaVizBaax8PrpdAzmH",
     "start_utc": "2026-12-03T17:02Z",
@@ -19568,64 +19652,11 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSb4hsdGqSFfWWNU7i6",
-    "start_utc": "2026-11-30T18:11Z",
-    "end_utc": "2026-11-30T18:13Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: build lane planned, +0 (day's new-page budget used; no new evidence). stopped: no-worthwhile-work; resume: backlog discovery 19:33Z, ACQ-329/ACQ-322/package 1 Dec 05:00-06:00Z",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 50,
-    "next_due_utc": "2026-11-30T19:33Z",
-    "plan_due": false,
-    "saturated": [
-     "distribution",
-     "partnerships"
-    ],
-    "budget_used_hours_24h": 4.3,
-    "budget_used_hours_7d": 16.6,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "build lane planned +0 (new-page budget for Chicago 30 Nov used by ACQ-302 and the routine's adult-day page; ACQ-329, ACQ-118 wait for 1 Dec); TOURS FIRST: (1) Facebook post text: distribution saturated, owner_wip 6 of 3, several post_text items already ready in growth.json; (2) referrer follow-ups: partnerships saturated, owner_wip 8 of 3; (3) live pages: medicare-pay-for-senior-care already titled for its queries and changed within 28 days, preadmission-screening title re-applied after 28 Nov merge (measure first), benefit-access and supportive-living have no query evidence, uai query is Virginia-only; (4) new pages: day budget used. Sweep: none due (channel-yield waits on Joseph); frontie…",
-    "resume_when": "backlog discovery due 30 Nov 19:33Z; sweep draft-review 21:19Z; daily package cut and ACQ-322 1 Dec 05:00Z; ACQ-329 1 Dec 06:00Z; or a new Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 29,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-03T17:03Z",
-   "eligible_now": 1,
+   "written_utc": "2026-12-03T18:09Z",
+   "eligible_now": 2,
    "next_due": [
     {
      "utc": "2026-12-03T18:44Z",
@@ -19672,7 +19703,7 @@
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": []
   },
-  "next_discovery": "Next: monitor 17:03Z; sweeps from 18:47Z; backlog discovery 22:48Z; 4 Dec 05:00Z package cut with #168; from 4 Dec 06:00Z the deferred live-page additions and L questions F335-F341, I03 (F334) at 15:30Z. Operator: URL Inspection of the four still-silent October guides (map I06a). Waiting on Joseph: whether guides may cite alz.org (ACQ-396) and consumerfinance.gov/hud.gov (ACQ-484).",
+  "next_discovery": "Next: 6 open study questions F386-F391 (Gawande, Berger, Duke, Sutherland, Schein, Christensen) for the next session; planner and sweeps from 18:44Z; 4 Dec 05:00Z package cut (#168 if unmerged; add the S10/S8 Bing decision: site absent from DuckDuckGo/Bing, F380); 4 Dec 06:00Z ACQ-501, ACQ-502 (Medicare hub backlinks) and L questions F335-F341. Operator: em-1208c (CAI Illinois) from 8 Dec; thank-you pattern ready for the first org reply. Waiting on Joseph: ACQ-396 (alz.org), ACQ-484 (consumerfinance.gov/hud.gov).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
