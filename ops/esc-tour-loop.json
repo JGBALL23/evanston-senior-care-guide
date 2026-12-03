@@ -12751,7 +12751,7 @@
    "holder": "cse_014eaiSdG4YwCJNGLfCF2J8k",
    "utc": "2026-12-03T00:13Z",
    "since_utc": "2026-12-03T00:10Z",
-   "productive_min": 3
+   "productive_min": 4
   },
   "monitor": {
    "last_utc": "2026-12-02T17:13Z"
@@ -18201,6 +18201,17 @@
     {
      "utc": "2026-12-03T00:13Z",
      "run": "cse_014eaiSdG4YwCJNGLfCF2J8k",
+     "key": "frontier-f113",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: ops/state.json nextdoor (operator record of 18 Nov: personal-account promotion not allowed under Nextdoor's 19 Aug 2026 rule; a Business Page is reserved to the owner) and Nextdoor's public-agency pages via search (about.nextdoor.com/public-agency, business.nextdoor.com public-agency FAQ and training …",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-03T00:13Z",
+     "run": "cse_014eaiSdG4YwCJNGLfCF2J8k",
      "key": "frontier-f112",
      "avenue": "frontier",
      "lane": null,
@@ -19813,17 +19824,6 @@
      "added": 1,
      "result": "Read 1 Dec 2026: Google Search Central 'Creating helpful, reliable, people-first content' (quality, expertise, Who/How/Why questions); main 71be59e built pages _dist/assisted-living-evanston, guides/nursing-homes-evanston, guides/independent-living-evanston (counts of /sourcing/ links, publishingPrinciples, Last revie…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-01T00:30Z",
-     "run": "cse_014eaiScovS4XD9jwFboYvDL",
-     "key": "frontier-s16",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 1 Dec 2026: behaviormodel.org (B=MAP; when a behavior does not happen, one of the three is missing); live does-medicare-pay-for-senior-care and noticed-changes-in-parent-holiday-visit on an emulated iPhone 13 with beacons blocked (short answer ends at 918 and 1,216 px; first in-text assessment link at 2,314 and 2…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -22647,9 +22647,14 @@
      "evidence": "F109 (3 Dec 2026): Facebook groups for Glenview/Niles/Morton Grove/Lincolnwood ineligible or unknown; state.json has a nextdoor section not read by any frontier note.",
      "output": "A verdict (act with one prepared handoff, watch or drop).",
      "why": "LEARN.md: reach every second cycle.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T00:09Z",
-     "added_by": "cse_014eaiSefhcnKu5jfAwCB111"
+     "added_by": "cse_014eaiSefhcnKu5jfAwCB111",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T00:13Z",
+     "run": "cse_014eaiSdG4YwCJNGLfCF2J8k",
+     "added": 0,
+     "result": "Read 3 Dec 2026: ops/state.json nextdoor (operator record of 18 Nov: personal-account promotion not allowed under Nextdoor's 19 Aug 2026 rule; a Business Page is reserved to the owner) and Nextdoor's public-agency pages via search (about.nextdoor.com/public-agency, business.nextdoor.com public-agency FAQ and training manual): agency pages are only for verified government agencies posting their own updates to their service area; programs and elected officials do not qualify. The only route for the who-to-call sheet is a city office choosing to post it, which means asking the City of Evanston; …"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
