@@ -14426,9 +14426,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeJSwXRgMLkr5ne7Xc",
-   "utc": "2026-12-03T16:54Z",
+   "utc": "2026-12-03T16:56Z",
    "since_utc": "2026-12-03T16:42Z",
-   "productive_min": 12
+   "productive_min": 13
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -20287,6 +20287,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T16:56Z",
+     "run": "cse_014eaiSeJSwXRgMLkr5ne7Xc",
+     "key": "frontier-f350",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "F350 act (one prepared handoff), 3 Dec 2026. Read this session: the 3 Dec out-of-office in the guide's inbox (separate thread; addressee has left Meals on Wheels Northeastern Illinois); Gmail in:sent since 17 Nov (23 threads, by recipient kind only); mealsonwheelsnei.org /home-meal-delivery (still links the Client Coo…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T16:54Z",
      "run": "cse_014eaiSeJSwXRgMLkr5ne7Xc",
      "key": "needs-gsc-1202-unanswered-queries",
@@ -21912,17 +21923,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 3 Dec 2026: VA Geriatrics and Extended Care 'Assisted Living Facilities' ('The VA does not pay for the Veteran's rent, which usually includes basic services. However, the VA may pay for some of the extra services the Veteran may need in an Assisted Living Facility') and VA.gov 'Nursing homes, assisted living, and…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T05:34Z",
-     "run": "cse_014eaiSen4rNcMdnXbztr96W",
-     "key": "frontier-f204",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: Evanston Public Library Facilities Policy (epl.org/facilities-policy), section 'Library Bulletin Boards, Flyers, and Community Marketing': 'A limited amount of bulletin board space is available for postings by nonprofit organizations engaged in educational, cultural, intellectual, or charitable activi…",
      "verdict": "drop"
     }
    ],
@@ -28755,6 +28755,83 @@
      "run": "cse_014eaiSeJSwXRgMLkr5ne7Xc",
      "added": 0,
      "result": "F349 watch (path holds), 3 Dec 2026. Walked the live tour path with Playwright on an iPhone 13 viewport, ref=walk-1203b, nothing submitted: all 12 pages that link the form (home, /assisted-living-evanston/, 10 guides) land on /?tour=...#plan-visit with the form present, tag carried, no page errors; empty send is blocked by required first name, last name and consent with no request sent; GET /api/plan-visit answers 405 JSON \"Use POST.\" (deployed); live app.js and privacy.html identical to main 8bf3790. Tour links sit 0.9 to 25.3 screens down (home 0.9, cost guide 4.7, Medicare guide 25.3); fir…"
+    },
+    {
+     "id": "F350",
+     "priority": 1,
+     "lever": "inspect: outreach to departed staff",
+     "question": "INSPECT (replies and auto-replies). On 3 Dec an out-of-office from Meals on Wheels Northeastern Illinois said the person our 'who to call' email went to no longer works there. Find the organization's current published general route on its own site, and check the other outreach emails sent since 17 Nov (Gmail in:sent, sender and recipient kind only) for any other address that belongs to a named staff member rather than a general office. Record each as reached, departed or unknown, and prepare a corrected first email for any departed one.",
+     "evidence": "Gmail inbox 3 Dec 2026: out-of-office from the MOW NEI addressee saying they left; cloud.json outreach_watch: 0 replies from 13 sends.",
+     "output": "inspect-log line; growth.json ready item with a corrected email text for each departed route.",
+     "why": "An email to a departed person is a send that never reached a reader; the channel is judged on it.",
+     "status": "explored",
+     "added_utc": "2026-12-03T16:55Z",
+     "added_by": "cse_014eaiSeJSwXRgMLkr5ne7Xc",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T16:56Z",
+     "run": "cse_014eaiSeJSwXRgMLkr5ne7Xc",
+     "added": 0,
+     "result": "F350 act (one prepared handoff), 3 Dec 2026. Read this session: the 3 Dec out-of-office in the guide's inbox (separate thread; addressee has left Meals on Wheels Northeastern Illinois); Gmail in:sent since 17 Nov (23 threads, by recipient kind only); mealsonwheelsnei.org /home-meal-delivery (still links the Client Coordinator role address) and /contact (general information address), both 200. The em-1202w email went to the role address, which forwards to the departed person's mailbox, so it likely has no reader. Prepared: ops/proposals/mow-nei-general-office-reroute.md, a re-route text to the…"
+    },
+    {
+     "id": "F351",
+     "priority": 2,
+     "lever": "interfaith body reaching many congregat…",
+     "question": "Is there an Evanston interfaith or clergy association (for example an interfaith action group or a ministerial alliance) that publishes a general address and a newsletter or meeting that reaches many congregations at once? Read its own pages: who belongs, what it shares with members, how a community resource is put in front of them.",
+     "evidence": "F346 on 3 Dec found 7 congregations with care ministries but the congregations class is capped at three proposals before a reply; one body that reaches all of them is not capped the same way.",
+     "output": "A verdict and, if it qualifies, one email text in growth.json ready.",
+     "why": "One trusted route to every congregation's care team instead of eight cold emails.",
+     "status": "open",
+     "added_utc": "2026-12-03T16:55Z",
+     "added_by": "cse_014eaiSeJSwXRgMLkr5ne7Xc"
+    },
+    {
+     "id": "F352",
+     "priority": 2,
+     "lever": "hospital community health needs assessm…",
+     "question": "Read the latest Community Health Needs Assessment and implementation plan of Saint Francis Hospital Evanston (Prime Healthcare) and of Endeavor Health Evanston Hospital, on their own sites. Which needs of older adults and family caregivers in Evanston do they name, and which of those does no guide on main answer? Each uncovered one is a demand candidate with the hospital's report as evidence.",
+     "evidence": "saintfrancisevanston.org links 'community-health-needs-assessments' (seen 3 Dec, F345); no frontier question names a CHNA.",
+     "output": "Demand candidates (DEMAND.md evidence rules) or 'covered', with the report pages cited.",
+     "why": "Hospitals survey Evanston families every three years; their list is local demand evidence we have not used.",
+     "status": "open",
+     "added_utc": "2026-12-03T16:55Z",
+     "added_by": "cse_014eaiSeJSwXRgMLkr5ne7Xc"
+    },
+    {
+     "id": "F353",
+     "priority": 3,
+     "lever": "hospital community events",
+     "question": "Does Saint Francis Hospital Evanston's public events calendar (saintfrancisevanston.org/events) or Endeavor Health's community events list hold recurring talks or fairs for older adults and family caregivers in Evanston, and how does a community resource take part (a table, a talk, a handout)? Read the calendars and each event page.",
+     "evidence": "saintfrancisevanston.org/events/list and an events API are linked from its home page (seen 3 Dec, F345).",
+     "output": "A verdict per calendar; a prepared ONLY YOU line or operator item if a route exists.",
+     "why": "A hospital event puts the guide in front of families who already trust that hospital.",
+     "status": "open",
+     "added_utc": "2026-12-03T16:55Z",
+     "added_by": "cse_014eaiSeJSwXRgMLkr5ne7Xc"
+    },
+    {
+     "id": "F354",
+     "priority": 3,
+     "lever": "employer caregiver resource pages",
+     "question": "Northwestern University's HR Benefits Well-being office auto-replied twice to our email about its Senior & Adult Care resources. Read Northwestern's own Senior & Adult Care benefit pages and find who maintains the list of outside resources and how an item is added; do the same for the City of Evanston's and Evanston Township High School District 202's employee assistance or caregiver pages if they publish one.",
+     "evidence": "Gmail 18 Nov and 3 Dec 2026: two automatic replies from the Well-being office, no human reply; F301 read alumni pages, not the HR benefit pages.",
+     "output": "A verdict per employer; a corrected route or 'drop' with the reason.",
+     "why": "Large Evanston employers reach thousands of adult children in caregiving at work.",
+     "status": "open",
+     "added_utc": "2026-12-03T16:55Z",
+     "added_by": "cse_014eaiSeJSwXRgMLkr5ne7Xc"
+    },
+    {
+     "id": "F355",
+     "priority": 3,
+     "lever": "village senior services for town pages",
+     "question": "For Skokie and Wilmette, what do the village's own senior services pages publish that a family choosing care would need (senior services office, transport, home help, emergency registries)? Would that sourced, town-specific content make a town section on an existing guide genuinely different from /assisted-living-evanston/, or is it a keyword variant under ROUTINE.md?",
+     "evidence": "F347 on 3 Dec: 'assisted living Skokie IL' and 'assisted living Wilmette IL' pages one are all directories; we have no page for either town.",
+     "output": "A verdict; a build or improve candidate only if the content is town-specific and sourced.",
+     "why": "Skokie and Wilmette families tour Evanston communities; their searches show no non-directory answer.",
+     "status": "open",
+     "added_utc": "2026-12-03T16:55Z",
+     "added_by": "cse_014eaiSeJSwXRgMLkr5ne7Xc"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
@@ -30238,5 +30315,5 @@
    ]
   }
  },
- "next_discovery": "Next: 12:45Z live check of package #159 (ACQ-489; publish task from 12:27Z; its new outside links were already checked clean, F332); 15:00Z VA pension rates (ACQ-076) and a project step; monitor 17:03Z; 4 Dec 05:00Z package cut with #168 (Medicare headings, reader-verified); from 4 Dec 06:00Z the deferred live-page additions and LEARN questions F334-F341. Waiting on Joseph: whether guides may cite alz.org (ACQ-396) and consumerfinance.gov/hud.gov (ACQ-484)."
+ "next_discovery": "Next due: planner cooldown and sweeps from about 18:44Z, backlog discovery 22:48Z, the daily package cut 4 Dec 05:00Z (carry: F345 call script on the ONLY YOU line; the 30-day tour-test line from 5 Dec). ACQ-501 (discharge guide next steps) is ready from 4 Dec 06:00Z. Waiting on Joseph: the citation-host decision for alz.org (ACQ-396) and consumerfinance.gov/hud.gov (ACQ-484)."
 }

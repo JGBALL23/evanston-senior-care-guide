@@ -171,6 +171,7 @@
   ]
  },
  "log": [
+  "2026-12-03T16:56Z worker F350: em-1202w to MOW NEI reached a departed staff member's mailbox (out-of-office 3 Dec); re-route text em-1207m ready for 7 Dec to the general office",
   "2026-12-03T16:48Z worker F346: 7 Evanston congregations with a published care ministry recorded; 1 email text ready (em-1205c, Unitarian Church of Evanston); class congregations now at 3 before a reply",
   "2026-12-03T15:25Z worker cse_014eaiSe53nY4ekUsA2Bdx1g (PJ02): em-1128b set ready for 6 Dec with compose file ops/proposals/em-1128b-roundtable-tip.md; tip A sent 3 Dec, no reply yet.",
   "2026-11-28T00:55Z worker cse_014eaiSauSkeGhjrd8SZfMJD: PJ02 tip A (retroactive Medicaid, RoundTable tips route) prepared, status ready, held until the pending-nursing-home guide is live",
@@ -209,8 +210,7 @@
   "2026-12-03T05:38Z worker F212: followup-north-shore-senior-center.md (em-1130x, unsent) now asks to be considered for NSSC's 'Helpful Websites for Family Members and Caregivers' list, which already lists outside sites",
   "2026-12-03T05:48Z worker F223: P-JAN-MAOEP banked for January 2027 (Medicare Advantage Open Enrollment Period in Medicare's words)",
   "2026-12-03T05:48Z worker F224: email text ready for Evanston Latinos' community resources list (em-1203l)",
-  "2026-12-03 worker F244: banked post text P-DRIVE-1 for the driving guide (#163), usable once it is live",
-  "2026-12-03T08:25Z worker cse_014eaiScmiioyvGKQtcMtwcp: 2 email texts ready (VFW Post 7186, American Legion Post 42; F254)"
+  "2026-12-03 worker F244: banked post text P-DRIVE-1 for the driving guide (#163), usable once it is live"
  ],
  "ready": [
   {
@@ -1144,6 +1144,18 @@
    "domain_sha256": "8ba8e7e712b0c6ba",
    "file": "ops/proposals/unitarian-church-evanston-pastoral-care.md",
    "note": "F346 congregations (ops/research/evanston-congregations-care-ministries-2026-12-03.md); third and last of the congregations class before a reply; send from Gmail's own window with plain links, never a connector draft; dup-checked 3 Dec (Gmail in:sent, state.json, growth.json)"
+  },
+  {
+   "type": "email_draft",
+   "org": "Meals on Wheels Northeastern Illinois, general office address (re-route of em-1202w, whose role address answers with a departed staff member's out-of-office)",
+   "for": "operator",
+   "status": "ready",
+   "created_utc": "2026-12-03T16:56Z",
+   "not_before_utc": "2026-12-07T15:00Z",
+   "tag": "em-1207m",
+   "domain_sha256": "2618c4db9de1338d",
+   "file": "ops/proposals/mow-nei-general-office-reroute.md",
+   "note": "F350 inspection 3 Dec; send from Gmail's own window with the plain link, never a connector draft"
   }
  ]
 }
