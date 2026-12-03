@@ -202,3 +202,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F549 Mayo Clinic caregiver pages, 3 Dec 2026: watch (403 to the fetch tool)
 - F550 Hubbard, information value, 3 Dec 2026: act, test_decides on two post tests
 - F551 McKenzie, evergreen content, 3 Dec 2026: drop (already in place)
+- F552 grocery pharmacy boards, 3 Dec 2026: drop (no published route)
