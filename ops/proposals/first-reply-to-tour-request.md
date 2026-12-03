@@ -18,6 +18,8 @@ Hello [first name],
 
 Thank you for writing through the Evanston Senior Care Guide. I read every inquiry myself, and I wanted you to hear back today.
 
+[Optional, added 3 Dec 2026 (F429): You wrote [one thing from their message, in their words, not about anyone's health]; [one honest sentence that answers it, or names who can]. Leave this line out if their message gave nothing to answer.]
+
 You ticked the box to let me pass your details to Westminster Place. Would you like me to do that now, so their [team] can contact you about a visit, or would you like to ask me anything first? Either is fine, and there is no rush.
 
 If you are comparing places, the free tour checklist may help on every visit, Westminster Place's included: https://evanstonseniorcareguide.com/downloads/senior-living-tour-checklist.pdf
