@@ -7603,7 +7603,7 @@ GUIDES = [
                    "offering specialised dementia care must disclose information "
                    "about their program to the agency that licenses them. Those are "
                    "the facts you can check before a tour."),
-        "sources": srcs("idph_alz_plan", "idph_al_div"),
+        "sources": srcs("idph_alz_plan", "idph_al_div", "evanston_dementia"),
         "body": [
             ("Who licenses memory care in Illinois assisted living", [
                 "<p>IDPH&rsquo;s Division of Assisted Living is "
@@ -7694,6 +7694,17 @@ GUIDES = [
                 "availability of even costly assisted living facilities (ALFs) with "
                 "dementia care does not meet the demand.&rdquo; If memory care is "
                 "likely, it is worth visiting communities early.</p>",
+            ]),
+            ("Support for you while you decide, in Evanston", [
+                "<p>Choosing memory care is easier with people who have been "
+                "through it. The City of Evanston&rsquo;s Dementia Friendly Evanston "
+                "Resources page lists a weekly virtual memory caf&eacute; on Thursday "
+                "afternoons, a monthly in-person memory caf&eacute; at the Robert Crown "
+                "Community Center, adult day programmes, and caregiver and family "
+                "support groups, which it says are held virtually for now. If you "
+                "need a break while you look, "
+                '<a href="/guides/evanston-respite-care/">respite care in Evanston</a> '
+                "explains where to start, including adult day services.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>For how memory care differs from assisted living and skilled "
