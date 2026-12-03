@@ -534,6 +534,21 @@
    "found_utc": "2026-12-03T03:08Z",
    "not_before_utc": "2026-12-03T05:00Z",
    "note": "3 Dec (cse_014eaiSd49BhSq5BA8C72iLR): main (with #154) merged into #155 (claude/guide-next-step-20261203, head 1e471bb) and into #156 (claude/max-image-preview-20261203, head ac36d55), no conflicts, no force; build leaves git status clean; test.js 768/768, check-guides 5080/5080, paying_nav 364/364, direct_inquiry 29/29, every tools suite passes (check-mobile-nav not run: websockets). The package itself is cut inside the 05:00-10:30Z window (package:20261203): #155 first, then #156."
+  },
+  {
+   "id": "ACQ-449",
+   "task": "After-merge check of package #154: confirm #150, #152 and #153 show merged with nothing left on their branches, that the pages they changed are live as in main's _dist, and record superseded numbers.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "after-merge:154",
+   "priority": 1,
+   "evidence": "PR #154 merged 2026-12-03T03:08Z; ops/live.json main b7e3a41 published 03:30Z",
+   "expected_tour_acquisition_value": "confirms the merged couples guide, the memory care local-support section and the Benefit Access link reach families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each contained PR merged or superseded; one changed page per PR compared live against main's _dist",
+   "status": "ready",
+   "found_utc": "2026-12-03T05:03Z"
   }
  ],
  "completed": [
@@ -12251,7 +12266,6 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 3 Dec (one merge, 3 minutes): merge #154. It holds the new guide on couples where only one parent needs care (#150), a local dementia-support section on the memory care guide (#152) and the online-application link on the Benefit Access guide (#153); no form, consent, privacy or tracking change. It brings two verified guide changes and one new verified guide to families tonight; publishing then follows automatically.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec); two optional calls to offices that publish no email address: New Trier Township social services 847-446-8202 and Village of Northbrook 847-272-5050 about its Senior Housing Resources directory.",
   "FOR THE OPERATOR (nothing for you to do): an indexing request in Search Console for /assisted-living-evanston/ (live with #91 since 28 Nov 21:30Z). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (tested 1 Dec, ACQ-379; all 13 emails sent 18-25 Nov went out that way, 9 from the second identity): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link from growth.json or ops/proposals, then open the sent copy and confirm no google.com/url. The six follow-ups in ops/proposals are rewritten as corrected first emails. Post texts for 2-10 Dec are ready in growth.json. ilga.gov: no browser check needed any more: the /legislation/ilcs/documents/ addresses redirect to /Documents/ for a browser and 404 only for a bare agent (I01, 1 Dec); the one dead statute link is fixed in #133."
  ],
@@ -13076,7 +13090,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSen4rNcMdnXbztr96W",
-   "utc": "2026-12-03T04:22Z",
+   "utc": "2026-12-03T05:03Z",
    "since_utc": "2026-12-03T03:57Z",
    "productive_min": 1,
    "deliverables": [
@@ -13084,7 +13098,7 @@
    ]
   },
   "monitor": {
-   "last_utc": "2026-12-02T17:13Z"
+   "last_utc": "2026-12-03T05:03Z"
   },
   "sessions": [
    {
@@ -18021,9 +18035,7 @@
     "outcome": "assets that, once Joseph publishes them, earn search visitors and tour-path clicks",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [
-     150
-    ],
+    "open_prs": [],
     "owner_open": 2,
     "cooldown_until_utc": "2026-12-03T06:32Z",
     "last_planned_utc": "2026-12-02T18:32Z",
@@ -18040,9 +18052,7 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [
-     154
-    ],
+    "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "2026-12-03T07:57Z",
     "last_planned_utc": "2026-12-02T19:57Z",
@@ -18076,11 +18086,10 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
     "open_prs": [
-     152,
      156,
      157
     ],
-    "owner_open": 3,
+    "owner_open": 2,
     "cooldown_until_utc": "2026-12-03T09:45Z",
     "last_planned_utc": "2026-12-01T09:45Z",
     "last_plan_result": "Search lane planned 1 Dec 2026. Read: a crawl of all 58 URLs in the live sitemap today (every page 200, self-canonical, one JSON-LD block, titles 69-99 and descriptions 133-167 characters; privacy.html has no description, by design not a search page); Make's Search Console read of 25 Nov in this st…"
@@ -18095,12 +18104,9 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
     "open_prs": [
-     127,
-     151,
-     153,
      158
     ],
-    "owner_open": 4,
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-05T17:38Z",
     "last_planned_utc": "2026-12-02T17:38Z",
     "last_plan_result": "Crawled the live site 2 Dec: sitemap 200 with 68 URLs, every page 200, every internal link (15 outside the sitemap) 200; Netlify 404s in the window were scanners (wp-admin, xmlrpc) and one /contact/ and /llms.txt probe; repository suites all pass on main + #150; check-citations with #151: only trul…"
