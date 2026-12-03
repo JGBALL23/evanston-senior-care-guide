@@ -13007,14 +13007,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd49BhSq5BA8C72iLR",
-   "utc": "2026-12-03T02:56Z",
+   "utc": "2026-12-03T02:57Z",
    "since_utc": "2026-12-03T02:27Z",
-   "productive_min": 27,
+   "productive_min": 29,
    "deliverables": [
     "publish_pr:#154",
     "research_report:ops/research/high-intent-referrers-2026-12-03.md",
     "pr:#155"
-   ]
+   ],
+   "current": {
+    "what": "explore:frontier:F145",
+    "since_utc": "2026-12-03T02:57Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-02T17:13Z"
@@ -18502,6 +18506,28 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-03T02:57Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "key": "frontier-f144",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: 211metrochicago.org home page, For Service Providers page and its Resource Listing Application ('Database Inclusion Request Form'). The database is for service providers ('agencies wanting to be listed'); the form requires an agency site address and hours of operation, a program description with 'elig…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-03T02:56Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "key": "frontier-f143",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: Inform USA Standards for Professional Information and Referral, Version 10.0 (July 2024), Standard 7 'Inclusion Criteria' (each I&R service publishes its own criteria for 'government, nonprofit, and relevant for-profit organizations'; no fee for inclusion; a minimum time providing services before incl…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T02:42Z",
      "run": "cse_014eaiSd49BhSq5BA8C72iLR",
      "key": "frontier-f142",
@@ -20113,28 +20139,6 @@
      "added": 0,
      "result": "Read 1 Dec 2026: web results for 'Evanston IL funeral home pre-planning pre-arrangement guide': 11 of the first 19 are one Evanston-area cremation provider's short single-question articles, several with a town in the title; also Everloved, BBB, Legacy and the IDFPR consumer PDF. Mechanism: many short town-named questi…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-01T17:27Z",
-     "run": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
-     "key": "frontier-f28",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 1 Dec 2026: CDC Clear Communication Index overview (web fetch; curl got 403) and the Full Index Score Sheet (Part A items 1-11). Scored the Medicare guide on main: items 1, 3, 5, 6, 8, 9, 11 yes; items 2 and 10 (main message fully visible without scrolling) NO on phones; 4 and 7 not scored item by item; the home …",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-01T17:26Z",
-     "run": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
-     "key": "frontier-f27",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "Walked 1 Dec 2026 on a phone, nothing registered: admissions.northwestern.edu/visit/visit-campus/. Mechanics: a welcome; visit options by audience (themed programs, guided and self-guided tours, audio tours to explore on your own, group visits for schools and community organizations); dates promised when available. Ca…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -23477,9 +23481,14 @@
      "evidence": "No note has read I&R standards; 13 outreach emails to public offices since 18 Nov drew 0 listings (outreach_watch); the guide discloses an employer and a tour option, which inclusion policies often address.",
      "output": "Note; one change to the outreach texts in ops/proposals or growth.json, or 'nothing to apply' with the reason.",
      "why": "Reach: I&R specialists send families to listed resources every day; knowing their criteria turns outreach into listings.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T02:56Z",
-     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR"
+     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T02:56Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "added": 0,
+     "result": "Read 3 Dec 2026: Inform USA Standards for Professional Information and Referral, Version 10.0 (July 2024), Standard 7 'Inclusion Criteria' (each I&R service publishes its own criteria for 'government, nonprofit, and relevant for-profit organizations'; no fee for inclusion; a minimum time providing services before inclusion); and one published local policy built on it, 211 Virginia Inclusion/Exclusion Policy 2025 (agencies/service providers with 'a degree of permanence'; for-profit organizations meeting critical needs may be included; exclusions include 'Individual practitioners' and 'Organiza…"
     },
     {
      "id": "F144",
@@ -23489,9 +23498,14 @@
      "evidence": "No note has read 211; families in Evanston dial 211 for help finding services; the guide is free and sourced (who-to-call sheet live since 1 Dec).",
      "output": "A verdict (act with one prepared text or an ONLY YOU line for a form, watch or drop).",
      "why": "Reach: 211 call specialists refer families at the moment they ask for help.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T02:56Z",
-     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR"
+     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T02:57Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "added": 0,
+     "result": "Read 3 Dec 2026: 211metrochicago.org home page, For Service Providers page and its Resource Listing Application ('Database Inclusion Request Form'). The database is for service providers ('agencies wanting to be listed'); the form requires an agency site address and hours of operation, a program description with 'eligibility, application process, and/or required documents', a main contact person and the submitter's own name and email. Its Inclusion Policy PDF is linked but was not opened. Applying F143 (Inform USA Standard 7; 211 Virginia's published policy excludes individual practitioners a…"
     },
     {
      "id": "F145",
