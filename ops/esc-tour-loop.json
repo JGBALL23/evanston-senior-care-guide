@@ -295,13 +295,13 @@
   },
   {
    "id": "ACQ-417",
-   "task": "Open the review pull request for branch claude/inspection-star-ratings (31e37e5: Care Compare star ratings and CMS's caution to visit, on check-illinois-inspection-records) in the 3 Dec live-page slot, once ACQ-416's reader check says Corrections verified",
+   "task": "Open the review pull request for branch claude/inspection-star-ratings (31e37e5: Care Compare star ratings and CMS's caution to visit, on check-illinois-inspection-records) in the 3 Dec live-page slot, once ACQ-416's reader check says Corrections verified ALSO in the same commit (added 3 Dec 2026; one round per page, one reader check): (1) ACQ-452's sentence on Care Compare's six staffing measures, weekend nurse staffing included (CMS Five-Star Technical Users' Guide, September 2026), turning the visit question to weekend shifts; then finish ACQ-452 as done by this commit. (2) F227: in 'What the Illinois nursing home violation types mean' or 'Reading a record without panicking', one context sentence from IDPH's Long-term Care Annual Report 2025 (dph.illinois.gov ltc-report-2025.pdf, read 3 Dec 2026), table 'STATE LICENSURE VIOLATIONS PER YEAR': in 2024 IDPH issued 22 'AA' level and 400 'A' level state licensure violations, and its licensed long-term care facilities totalled 1,002 in 2024 (table 'NUMBER AND TYPES OF LICENSED FACILITIES'); scope: all IDPH-licensed long-term care facility types, not only nursing homes; do not use the report's narrative total (988), which differs from its table (1,747).",
    "workstream": "search",
    "lane": "search",
    "source": "plan",
    "key": "improve:inspection-star-ratings",
    "priority": 2,
-   "evidence": "ops/strategy/F68-care-compare-stars.md (CMS Five-Star page read 2 Dec 2026); branch built and all suites passed 2 Dec from main 4983546; 2 Dec live-page slots used (#145, #146, #147)",
+   "evidence": "ops/strategy/F68-care-compare-stars.md (CMS Five-Star page read 2 Dec 2026); branch built and all suites passed 2 Dec from main 4983546; 2 Dec live-page slots used (#145, #146, #147); CMS Five-Star Technical Users' Guide Sept 2026 (F194); IDPH Long-term Care Annual Report 2025 (F227), read 3 Dec 2026",
    "expected_tour_acquisition_value": "families who check star ratings are told by CMS itself to visit; the guide sits on the path before a tour",
    "impact": 2,
    "confidence": 4,
@@ -13318,9 +13318,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSen4rNcMdnXbztr96W",
-   "utc": "2026-12-03T05:49Z",
+   "utc": "2026-12-03T05:50Z",
    "since_utc": "2026-12-03T03:57Z",
-   "productive_min": 63,
+   "productive_min": 64,
    "deliverables": [
     "map_item:S2, R1, SC5",
     "verification:main b7e3a41",
@@ -18872,6 +18872,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T05:50Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "key": "frontier-f227",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: IDPH Long-term Care Annual Report 2025 (dated 1 July 2025, linked from IDPH's nursing homes page): licensed facilities 1,032 (2023) and 1,002 (2024) across all long-term care types; state licensure violations by level 2022-2024 (AA: 23, 16, 22; A: 445, 429, 400; totals 1,115, 1,313, 1,747; the narrati…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T05:49Z",
      "run": "cse_014eaiSen4rNcMdnXbztr96W",
      "key": "frontier-f226",
@@ -20501,16 +20512,6 @@
      "added": 1,
      "result": "Read 2 Dec 2026: CMS QSO-25-24-Hospitals (5 Sep 2025, cms.gov PDF), Appendix A A-0812 to A-0815, §482.43(d)(1)-(3): hospital must include a list of Medicare-participating HHAs/SNFs/IRFs/LTCHs, tell the patient or representative of their freedom to choose, not limit qualified providers, explain an unmet preference; pla…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-02T06:44Z",
-     "run": "cse_014eaiSbmbzqmi9z7GKBJnCi",
-     "key": "search-hospice-in-assisted-living-cluster",
-     "avenue": "search",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 2 Dec 2026: Google suggestions for 'hospice in assisted living' (10: facilities, while in, respite care in, benefits of, vs). Live medicare-hospice-benefit-explained already answers it in its body (Medicare says hospice is provided wherever the parent lives, including assisted living; room and board not paid), bu…"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -25284,9 +25285,14 @@
      "evidence": "F192 (3 Dec) saw the report listed on IDPH's nursing homes page; not read.",
      "output": "Note; one sourced figure by review PR (outside the 28-day rule) or 'nothing to apply'.",
      "why": "A family reading one violation needs to know how common violations are; context keeps them from panicking or ignoring it.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T05:46Z",
-     "added_by": "cse_014eaiSen4rNcMdnXbztr96W"
+     "added_by": "cse_014eaiSen4rNcMdnXbztr96W",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T05:50Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "added": 0,
+     "result": "Read 3 Dec 2026: IDPH Long-term Care Annual Report 2025 (dated 1 July 2025, linked from IDPH's nursing homes page): licensed facilities 1,032 (2023) and 1,002 (2024) across all long-term care types; state licensure violations by level 2022-2024 (AA: 23, 16, 22; A: 445, 429, 400; totals 1,115, 1,313, 1,747; the narrative's '988' differs from the table); 2024 fines imposed $12,628,350. Applied: one context sentence (22 AA and 400 A violations in 2024 among 1,002 licensed facilities, scoped to all IDPH-licensed long-term care types) folded into ACQ-417 for check-illinois-inspection-records, toge…"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
