@@ -14893,7 +14893,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T20:09Z",
+   "utc": "2026-12-03T20:10Z",
    "since_utc": "2026-12-03T18:09Z",
    "productive_min": 129,
    "deliverables": [
@@ -20834,6 +20834,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T20:10Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f487",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "3 Dec 2026: support.khanacademy.org help articles answered 403 to curl; not retried; khanacademy.org/about has no next-step mechanics; site-limited search snippets ('Up Next' to the next suggested skill) not used as findings. Nothing applied (our 'Where this fits' sections and ACQ-501 stand). Reopen when the help arti…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-03T20:09Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f486",
@@ -22467,17 +22478,6 @@
      "added": 0,
      "result": "3 Dec 2026: main 8bf3790 sitemap (71) vs Make Search Console read of 2 Dec (32 pages). Of the nine October guides silent on 1 Dec, five now show; four still have 0 impressions yet are 200, indexable (no noindex, header noindex only on /t/ and /api/), self-canonical, in sitemap and /guides/, linked from 6-24 pages; exa…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T10:46Z",
-     "run": "cse_014eaiSbk8T598h6PsG8ALxi",
-     "key": "frontier-f333",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "3 Dec 2026, Gmail read only: 0 tour requests (3 days), 0 replies, 0 bounces, 0 new outreach sends after 02:26Z (in:sent holds only the 5 sends inspected under F136 and 2 internal self-addressed link-check notes), the known Northwestern automatic reply, spam empty. Clean; logged in inspect-log.",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -31647,9 +31647,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'khan academy' appears in no question and no note in ops/strategy (contents checked); our guides end with a 'Where this fits' section (ACQ-501 adds the checklist to one of them).",
      "output": "A task for one change, or 'not applied' with the reason.",
      "why": "A visitor who reads a second guide is closer to the assessment and the tour request; free educational sites are good at the next step.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T20:06Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T20:10Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 0,
+     "result": "3 Dec 2026: support.khanacademy.org help articles answered 403 to curl; not retried; khanacademy.org/about has no next-step mechanics; site-limited search snippets ('Up Next' to the next suggested skill) not used as findings. Nothing applied (our 'Where this fits' sections and ACQ-501 stand). Reopen when the help articles can be read. Note ops/strategy/F487-khan-academy-next-step.md."
     },
     {
      "id": "F488",
@@ -31709,6 +31714,18 @@
      "why": "REACH: a practical guide from the same research may name a first step for a small local publisher that our outreach has skipped.",
      "status": "open",
      "added_utc": "2026-12-03T20:09Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F493",
+     "priority": 3,
+     "lever": "company: CareScout cost-of-care survey …",
+     "question": "LEARN. COMPANY (CareScout's own public methodology page for its Cost of Care Survey, the source of every cost figure in our posts and guides, read as a careful family): how the survey is collected, what 'median' covers (which care settings, private vs semi-private, hours of home care), what the regional breakdown for the Chicago area shows versus the Illinois figure we quote, and any caveat the publisher itself states. Then: does any ready post or guide line overstate what the figure means, and is one honest clarification warranted (a ready text change or a task)?",
+     "evidence": "Keyword search 3 Dec 2026: CareScout figures appear throughout ready posts (P-HP-1204, P-NSH-1210 edited today by F474) and guides, but no question or note reads CareScout's own methodology page (contents checked).",
+     "output": "One ready text changed (old text kept) or a task, or 'not applied' with the reason.",
+     "why": "Cost figures are the guide's most repeated facts; if a family or a professional finds one overstated, trust in everything else falls.",
+     "status": "open",
+     "added_utc": "2026-12-03T20:10Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
     }
    ],
