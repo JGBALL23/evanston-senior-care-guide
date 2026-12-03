@@ -13052,7 +13052,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd49BhSq5BA8C72iLR",
-   "utc": "2026-12-03T03:18Z",
+   "utc": "2026-12-03T03:19Z",
    "since_utc": "2026-12-03T02:27Z",
    "productive_min": 55,
    "deliverables": [
@@ -23824,6 +23824,78 @@
      "run": "cse_014eaiSd49BhSq5BA8C72iLR",
      "added": 0,
      "result": "Read 3 Dec 2026: WHO Safe Surgery 'Tools and resources' page for the Surgical Safety Checklist (19 items; three pause points, 'pre-anesthesia, pre-incision and before the patient leaves the OR'; the team should 'verbally confirm each item'; items verified from a form, not memory; adapt locally and test on a few cases). Haynes et al. 2009 (NEJM) abstract not opened this session; nothing is taken from it. Compared with our tour checklist PDF on main (live, last changed 22 Nov 2026): one page, three community columns, five topic groups (licence and inspection, costs, care changes, staff and dail…"
+    },
+    {
+     "id": "F161",
+     "priority": 3,
+     "lever": "teacher: Google site names",
+     "question": "LEARN. TEACHER (field not yet read: how Google chooses a site name). Read Google Search Central's 'Site names in Google Search' page (WebSite structured data with name and alternateName on the home page, consistent naming). Does our home page carry WebSite structured data with the name 'Evanston Senior Care Guide', and does every page name the site the same way in its title?",
+     "evidence": "Search results print the site name above each result; no note has checked WebSite structured data; titles end with '| Evanston Senior Care Guide' (guides).",
+     "output": "Note; one fix PR (BUILD WHAT YOU FIND) if the home page lacks it, or 'nothing to apply'.",
+     "why": "A clear site name in results is a trust cue for a family scanning results.",
+     "status": "open",
+     "added_utc": "2026-12-03T03:19Z",
+     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR"
+    },
+    {
+     "id": "F162",
+     "priority": 3,
+     "lever": "company: community media center",
+     "question": "LEARN. COMPANY (field not yet read: public access media). Read Evanston Community Media Center's (ECMC) public pages: does it run a community bulletin board, public service announcements or resident-produced shows on its cable channels and online, with what rules for nonprofits or individuals? Could a short, free, non-promotional senior-care resource notice run there?",
+     "evidence": "No note has read public access media; older Evanston residents still watch local cable; the who-to-call sheet is a public-service resource.",
+     "output": "A verdict (act with one prepared text or an ONLY YOU line, watch or drop).",
+     "why": "Reach to older Evanston residents through a channel no other note has tried.",
+     "status": "open",
+     "added_utc": "2026-12-03T03:19Z",
+     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR"
+    },
+    {
+     "id": "F163",
+     "priority": 3,
+     "lever": "teacher: breadcrumb structured data",
+     "question": "LEARN. TEACHER (field not yet read: Google's breadcrumb structured data). Read Google Search Central's 'Breadcrumb (BreadcrumbList) structured data' page. Our guides show an eyebrow 'Evanston Senior Care Guide · Care Guides'. Do they carry BreadcrumbList JSON-LD matching it, and would adding it be correct for our two-level structure?",
+     "evidence": "Guides' JSON-LD checked 3 Dec (F158) holds an Article only; the eyebrow breadcrumb exists since 1 Dec (PR #138).",
+     "output": "Note; one fix PR or 'nothing to apply'.",
+     "why": "Results with a breadcrumb path show where the page sits, which helps a family trust an unknown site.",
+     "status": "open",
+     "added_utc": "2026-12-03T03:19Z",
+     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR"
+    },
+    {
+     "id": "F164",
+     "priority": 3,
+     "lever": "company: hospital caregiver groups",
+     "question": "LEARN. COMPANY (field not yet read: Endeavor Health's caregiver support groups). Read Endeavor Health's public pages on caregiver and dementia support groups and classes held at or near Evanston Hospital: who runs them, how often, and whether they list outside free resources. Do any of our guides point families to them, and should one?",
+     "evidence": "F118 and F126 read Northwestern's and Rush's family programmes; Endeavor's Evanston Hospital programmes have not been read; ACQ-443 found Endeavor's hospitals publish no email for case management.",
+     "output": "Note; one sourced line on a live guide by review PR (allowed host permitting) or a verdict.",
+     "why": "Families at the hospital stage are the closest to a move.",
+     "status": "open",
+     "added_utc": "2026-12-03T03:19Z",
+     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR"
+    },
+    {
+     "id": "F165",
+     "priority": 3,
+     "lever": "teacher: accessible PDFs",
+     "question": "LEARN. TEACHER (field not yet read: PDF accessibility). Read the W3C or Section508.gov guidance on accessible PDFs (tagged PDF, document title, language, reading order). Check our two printables (tour checklist, who-to-call sheet) with pdfinfo and pdffonts: tagged or not, title set, language set, text selectable.",
+     "evidence": "I04 (1 Dec) checked the printables for legibility, not accessibility; both are linked from many guides and outreach emails.",
+     "output": "Note; one fix PR to the PDF generators if a simple property (title, language, tags) is missing, or 'nothing to apply'.",
+     "why": "Screen-reader users and people who enlarge text should be able to use the free printables.",
+     "status": "open",
+     "added_utc": "2026-12-03T03:19Z",
+     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR"
+    },
+    {
+     "id": "F166",
+     "priority": 3,
+     "lever": "company: Age-Friendly Evanston",
+     "question": "LEARN. COMPANY (field not yet read: age-friendly community plans). Read the City of Evanston's Age-Friendly Evanston pages and its action plan (AARP Network of Age-Friendly Communities): what it says about information for older residents and caregivers, who runs it, and whether it lists community resources or invites partners. Could the guide's free printables serve one of its goals?",
+     "evidence": "No note has read Evanston's age-friendly plan; the City's Senior Services and Commission on Aging were contacted, but not the age-friendly initiative.",
+     "output": "A verdict (act with one prepared text, watch or drop).",
+     "why": "Reach: a city plan for information access names the channels the City itself trusts.",
+     "status": "open",
+     "added_utc": "2026-12-03T03:19Z",
+     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
