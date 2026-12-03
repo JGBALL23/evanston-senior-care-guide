@@ -12802,6 +12802,13 @@ LOCAL_AL_GUIDES = [
     "levels-of-senior-care-explained",
     "check-illinois-inspection-records",
     "independent-living-evanston",
+    # 3 Dec 2026 (ESCG worker F274): the Medicare guide holds about half of
+    # the site's Search Console impressions (1,239 of 2,461, 2-29 Nov) for
+    # "does medicare cover assisted living" and had no link to the local
+    # page. Google's SEO Starter Guide: links connect users and search
+    # engines to other parts of a site, and link text says what the linked
+    # page contains. Same quiet sentence, no new claim.
+    "does-medicare-pay-for-senior-care",
 ]
 LOCAL_AL_HREF = "/assisted-living-evanston/"
 
