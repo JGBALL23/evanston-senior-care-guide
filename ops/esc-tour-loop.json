@@ -13508,10 +13508,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-03T15:14Z",
+  "utc": "2026-12-03T15:30Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-489 done; ACQ-076 waiting_on_data (to 2026-12-04T15:00Z); PJ02 project-step waiting (to 2026-12-06T15:00Z)",
-  "why": "Worked: #159 confirmed live (8bf3790), VA Dec 2026 pension rates not posted yet (ACQ-076 to 4 Dec), PJ02 tip B ready for operator from 6 Dec; stopped: no-worthwhile-work; resume: monitor 17:03Z, sweeps from 18:44Z, L questions from 4 Dec 06:00Z"
+  "picked": "none (frontier F342 watch)",
+  "why": "Worked: I06 inspection after the 2 Dec Search Console read (4 October guides still unseen by Google, all indexable; operator item narrowed from 9 to 4) and restored 11 missing page rows in the stored read; stopped: no-worthwhile-work; resume: monitor 17:03Z"
  },
  "last_verified_action": "ACQ-489 done 2026-12-03T15:12Z: Live check 3 Dec 2026 15:1xZ: ops/live.json main = 8bf3790 (the #159 merge commit), deployed 12:31Z by the publish-after-merge task, 62 pages checked, nothing …",
  "last_stop": {
@@ -14405,15 +14405,67 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeTFXZvSG2KH5RYFq5",
-   "utc": "2026-12-03T15:29Z",
-   "since_utc": "2026-12-03T15:27Z",
-   "productive_min": 2
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeTFXZvSG2KH5RYFq5",
+    "start_utc": "2026-12-03T15:27Z",
+    "end_utc": "2026-12-03T15:30Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: I06 inspection after the 2 Dec Search Console read (4 October guides still unseen by Google, all indexable; operator item narrowed from 9 to 4) and restored 11 missing page rows in the stored read; stopped: no-worthwhile-work; resume: monitor 17:03Z",
+    "done": 0,
+    "changed": 2,
+    "tasks": "none (frontier F342 watch)",
+    "next": "no",
+    "wake_minutes": 63,
+    "next_due_utc": "2026-12-03T17:03Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 8.6,
+    "budget_used_hours_7d": 19.2,
+    "productive_min": 2,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "NEVER IDLE: inspect rota read; only I06 (live pages Google does not show) was past its interval after the 2 Dec read: opened and answered as F342 (watch, +0, no page fault). Other rows within interval (I01 and I07 done 3 Dec, I03 F334 timed 4 Dec 15:30Z, tour path, printables, numbers, shared link, calendar 1-2 Dec). Six L questions open, timed from 4 Dec 06:00Z by the previous session. Facebook post texts ready through 16 Dec; referrer email texts 5 ready today (F224, F254, F284, ACQ-443); live-page improvements 3 and new pages 4 already made this Chicago day. Title or description changes for the 11 restored pages (elder abuse 69 impressions at 30.1, FIDE-SNP 68 at 22.0, MSP 47 at 40.9): n…",
+    "resume_when": "monitor 17:03Z; planner cooldown 18:44Z; sweep angles from 18:47Z; backlog discovery 22:48Z; L questions and live-page additions from 4 Dec 06:00Z; next Make Search Console read reopens I06",
+    "sweep_due_left": [],
+    "sessions_24h": 26,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 1,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f342"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSe53nY4ekUsA2Bdx1g",
     "start_utc": "2026-12-03T15:12Z",
@@ -19474,60 +19526,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbeRQHA2KSzf7vFnFD",
-    "start_utc": "2026-11-30T14:42Z",
-    "end_utc": "2026-11-30T14:43Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: rechecked ACQ-238 and ACQ-243 (ilga.gov still unreadable, postponed to 1 Dec 15:00Z; ACQ-238 at its third postponement goes into the next package as one decision); stopped: no-worthwhile-work; resume: ilga.gov readable, decision B answered, sweeps from 17:42Z",
-    "done": 0,
-    "changed": 1,
-    "tasks": "ACQ-238 waiting_on_data (postponement 3), ACQ-243 waiting_on_data (postponement 2)",
-    "next": "no",
-    "wake_minutes": 76,
-    "next_due_utc": "2026-11-30T16:29Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.8,
-    "budget_used_hours_7d": 16.6,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "TOURS FIRST: (1) Facebook: growth.json ready holds post texts for every calendar slot 30 Nov-7 Dec (P-RP-1130, P-EVSK-1202-HOL, P-EV-WTC, P-1203-OEP, P-EDG-1205-B, P-LF-1207-B); PJ03 next step is measuring fb-rp-1130 from 1 Dec 15:14Z; nothing to add. Note for the operator: P-EV-WTC and P-EVSK-1202-HOL both name group 280339146984145 on 2 Dec (7-day gap); P-EV-WTC also needs #106 live, which it is not. (2) Referrers: two Gmail drafts already made this Chicago day (Morton Grove and North Shore Senior Center follow-ups, 06:13Z); plain-request class closed; asset-led follow-ups (PJ08) wait on #106/#112 going live. (3) Live pages: 2 of 3 used today (#116, #118); Search Console 25 Nov read: prea…",
-    "resume_when": "17:42Z sweeps (publish-ready, freshness, competitor-gaps), 18:16Z asset-gaps, 18:38Z planner cooldown end; or the supervising session answering decision B (unblocks ACQ-322); or ilga.gov becoming readable (ACQ-238, ACQ-243, ACQ-118); 1 Dec…",
-    "sweep_due_left": [],
-    "sessions_24h": 27,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-03T15:14Z",
+   "written_utc": "2026-12-03T15:30Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -19575,7 +19577,7 @@
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": []
   },
-  "next_discovery": "Next: monitor 17:03Z; planner and sweeps (publish-ready, asset-gaps, draft-review) from 18:44Z; L questions F335-F341 from 4 Dec 06:00Z; VA Dec 2026 pension rates recheck 4 Dec 15:00Z; PJ02 tip B for the operator from 6 Dec. Waiting on Joseph: citation-host decision (alz.org; consumerfinance.gov/hud.gov) for ACQ-396 and ACQ-484, package #168.",
+  "next_discovery": "Next: monitor 17:03Z; sweeps from 18:47Z; backlog discovery 22:48Z; 4 Dec 05:00Z package cut with #168; from 4 Dec 06:00Z the deferred live-page additions and L questions F335-F341, I03 (F334) at 15:30Z. Operator: URL Inspection of the four still-silent October guides (map I06a). Waiting on Joseph: whether guides may cite alz.org (ACQ-396) and consumerfinance.gov/hud.gov (ACQ-484).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
