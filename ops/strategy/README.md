@@ -169,3 +169,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F368 (3 Dec 2026): MrBeast production rules (title promise, first minute); watch (no page on page one with impressions and no clicks; far-down pages are a ranking problem, ACQ-502).
 - F369 (3 Dec 2026): Trader Joe's Fearless Flyer, a recurring printable; watch (no organization prints the who-to-call sheet yet; reopen on the first reply or placement).
 - F367 (3 Dec 2026): Chewy's personal follow-ups; act (thank-you pattern for the first organization that replies or shares, ops/proposals/thank-you-first-referrer.md).
+- F364 (3 Dec 2026): Vaynerchuk, give before asking; act (P-JAN-S09-L1 falls text now answers in the post).
