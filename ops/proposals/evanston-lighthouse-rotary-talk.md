@@ -13,6 +13,15 @@ Subject: Program idea: what families in Evanston should know before choosing sen
 
 "Hello, I would be glad to give a short program for the club: what assisted living, memory care and nursing homes each provide, what Medicare does and does not pay for in Illinois, and the free local offices families can call. It is practical and local, takes about 20 minutes with questions, and every attendee can take home a printed one-page tour checklist and a who-to-call sheet with official phone numbers. Disclosure: I work at Westminster Place in Evanston. The guide (evanstonseniorcareguide.com) is my own independent project; the talk promotes no community and I receive no referral fees. Joseph Gonzales"
 
+## Version B: with a "story of now" (F497, 3 Dec 2026; the text above is kept unchanged)
+Marshall Ganz's public-narrative worksheet (Harvard, 2009) asks a speaker to give three things in a few sentences: why me (story of self), why us, and why now ("what will happen if we don't act, what could happen if we do, and action each of us could commit to take ... right here, now, in this place"). The message above says what the talk covers but not why the speaker cares or why a January date matters. Version B adds one sentence of each, using only Joseph's own published words from the site's home page and the club's own speaker list; he should change anything that is not how he would say it.
+
+Subject: Program idea for January: what Evanston families should know before choosing senior care
+
+"Hello, I would be glad to give a short program for the club early in the new year. Working at a senior living community in Evanston, I kept watching families arrive at a decision this large already exhausted, holding words nobody had ever explained to them, so I wrote them down in plain language for this town. Many of your members will see a parent over the holidays, and some will come home with questions; a January program would give them answers before a fall or a hospital discharge forces the decision. In about 20 minutes with questions: what assisted living, memory care and nursing homes each provide, what Medicare does and does not pay for in Illinois, and the free local offices to call first. Everyone can take home a printed one-page tour checklist and a who-to-call sheet with official phone numbers. Disclosure: I work at Westminster Place in Evanston. The guide (evanstonseniorcareguide.com) is my own independent project; the talk promotes no community and I receive no referral fees. Joseph Gonzales"
+
+Checks (3 Dec 2026): "arrive at a decision this large already exhausted" and "plain language, for this town" paraphrase the live home page section "Who made this" (Joseph's own words); the club's speaker list (evlrc.org/Speakers, read for F138) runs from 8 Dec 2026 to 27 Apr 2027 with no program on aging. The holiday sentence makes no statistical claim. Disclosure unchanged.
+
 ## Same talk, other rooms
 The talk is the one prepared for the City's Aging Well Series (ops/proposals/evanston-aging-well-series-presenter.md, map item L22a); one preparation serves both.
 
