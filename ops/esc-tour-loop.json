@@ -14126,10 +14126,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-03T20:48Z",
-  "event": "Make controller: completion of cse_014eaiSdDjtvnBfn6i5iwhT6",
-  "picked": "ACQ-521 done; ACQ-523 done; ACQ-511 waiting_on_data (#170); ACQ-513/516/517/520 waiting_on_owner (citation host not allowed; joined to the ACQ-396/484 host decision); ACQ-518 waiting_on_data (4 Dec cut); ACQ-524 added (printables sentence-case headings, from 4 Dec after #170); ACQ-525 added (drafts gate lags main: FOR THE OPERATOR at 4 Dec cut); ACQ-526 added (checklist question, after ACQ-524)",
-  "why": "Worked: 2 tasks done, 4 tasks moved to the host decision, 3 fixes queued, 36 study/inspect answers; stopped early at 35 of 170 min (labelled time): remaining study would be filler; resume: 4 Dec 05:00Z package cut"
+  "utc": "2026-12-03T20:55Z",
+  "event": "Make controller: completion of cse_014eaiSdbX5hV6nhVdpEYTtT",
+  "picked": "ACQ-527 added (waiting_on_data until 31 Dec)",
+  "why": "Worked: 4 study questions answered (F526 drop, F528 drop, F529 act +ACQ-527, F530 drop), 10 new study questions added; stopped: time (early close by this session); resume: next session takes F527/F531-F535"
  },
  "last_verified_action": "ACQ-523 done 2026-12-03T20:17Z: Fit confirmed and item prepared. Read the ward's public Mailchimp archive (rendered newsletter page lists 20 issues, 8 Jul to 25 Nov 2026): the 25 Nov and 19 N…",
  "last_stop": {
@@ -15039,15 +15039,73 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbp7ok2f66vpxhXNvZ",
-   "utc": "2026-12-03T20:55Z",
-   "since_utc": "2026-12-03T20:49Z",
-   "productive_min": 5
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbp7ok2f66vpxhXNvZ",
+    "start_utc": "2026-12-03T20:49Z",
+    "end_utc": "2026-12-03T20:55Z",
+    "launch": "completion of cse_014eaiSdbX5hV6nhVdpEYTtT",
+    "outcome": "Worked: 4 study questions answered (F526 drop, F528 drop, F529 act +ACQ-527, F530 drop), 10 new study questions added; stopped: time (early close by this session); resume: next session takes F527/F531-F535",
+    "done": 0,
+    "changed": 6,
+    "tasks": "ACQ-527 added (waiting_on_data until 31 Dec)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T00:03Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 11.6,
+    "budget_used_hours_7d": 22.2,
+    "productive_min": 5,
+    "deliverables": [],
+    "stop_reason": "time",
+    "considered": "No ready task; package cut done today (next 4 Dec 05:00Z); monitor not due (next 04:44Z); sweep channel-yield cooling until 4 Dec 00:03Z; 6 tasks waiting on Joseph's host decisions (ACQ-396/484/513/516/517/520). Frontier list was empty: added F526-F535. Answered F526 (Evanston Lions/Kiwanis: no speaker route, drop), F529 (driving guide lacks rides link: act, ACQ-527 queued for after its 28-day window), F530 (Hormozi Money Models: monetization not reach, drop), F528 (synagogue caring committees: member help only, drop). This session closed early by its own choice, not at the session deadline; F527 and F531-F535 are open and due for the next session.",
+    "resume_when": "Next session at Make's next check: open study questions F527, F531-F535; then 4 Dec 00:03Z sweep channel-yield, 04:44Z monitor, 05:00Z package cut",
+    "sweep_due_left": [],
+    "sessions_24h": 28,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 4,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 1,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f528",
+      "frontier-f530",
+      "frontier-f529",
+      "frontier-f526"
+     ],
+     "open_left": 6
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "frontier questions: 6",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdbX5hV6nhVdpEYTtT",
     "start_utc": "2026-12-03T20:14Z",
@@ -20283,105 +20341,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScovS4XD9jwFboYvDL",
-    "start_utc": "2026-12-01T00:11Z",
-    "end_utc": "2026-12-01T00:35Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: monthly strategy review; 19 strategy-lab questions answered (1 act: ACQ-331); stopped: no-worthwhile-work; resume: monitor 04:13Z, package cut 05:00Z, ACQ-331 06:00Z",
-    "done": 1,
-    "changed": 31,
-    "tasks": "ACQ-330 done; ACQ-331 waiting_on_data (06:00Z)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-01T04:13Z",
-    "plan_due": false,
-    "saturated": [
-     "distribution",
-     "partnerships"
-    ],
-    "budget_used_hours_24h": 3.6,
-    "budget_used_hours_7d": 17.0,
-    "productive_min": 29,
-    "deliverables": [
-     "data:strategy/reviews/log 2026-11"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Monthly strategy review ACQ-330 done (baseline, Q1 statuses, P1-P9 next steps, log). Frontier: answered all 19 open S questions S01-S21 (S01-S16, S18-S21 watch; S17 act -> ACQ-331); added S16-S21 from the strategy README source list; list now empty. Gate refused two candidate tasks: frontier-S05-local-newsletters (partnerships 8 of 3 waiting on Joseph or the operator) and frontier-S09-level3-assessment-post (distribution 6 of 3). New owner map items W1 (warm outreach) and L1 (posting cap 5 -> 7 a week). Fallback avenues: frontier (S questions), search home-delivered-meals-eligibility-query (0: page answers it, national query), channels evanston-annual-senior-resource-guides (0: no listing r…",
-    "resume_when": "monitor due 04:13Z; daily package cut 05:00Z; ACQ-331 from 06:00Z; a new Search Console read (about 2 Dec); Joseph's answers on L1, W1, T1 and #104",
-    "sweep_due_left": [],
-    "sessions_24h": 24,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 23,
-     "avenue_classes": [
-      "channels",
-      "frontier",
-      "search"
-     ],
-     "tasks_added": 1,
-     "concluded": {
-      "utc": "2026-12-01T00:35Z",
-      "run": "cse_014eaiScovS4XD9jwFboYvDL",
-      "explorations": 23,
-      "avenue_classes": [
-       "channels",
-       "frontier",
-       "search"
-      ],
-      "tasks_added": 1,
-      "skipped": null,
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [
-      "frontier-s21",
-      "frontier-s20",
-      "frontier-s19",
-      "frontier-s18",
-      "frontier-s17",
-      "frontier-s16",
-      "frontier-s12",
-      "frontier-s08",
-      "frontier-s15",
-      "frontier-s14",
-      "frontier-s13",
-      "frontier-s10",
-      "frontier-s09",
-      "frontier-s07",
-      "frontier-s06",
-      "frontier-s04",
-      "frontier-s03",
-      "frontier-s11",
-      "frontier-s05",
-      "frontier-s02",
-      "frontier-s01"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-03T20:48Z",
+   "written_utc": "2026-12-03T20:55Z",
    "eligible_now": 2,
    "next_due": [
     {
@@ -34213,5 +34176,5 @@
    ]
   }
  },
- "next_discovery": "Next due: planner cooldown 18:44Z with sweeps publish-ready 18:47Z and asset-gaps 18:50Z; the daily package cut 4 Dec 05:00Z; ACQ-501 (discharge guide next steps) becomes ready 4 Dec 06:00Z. Waiting on Joseph: citation hosts for ACQ-396 (alz.org) and ACQ-484 (consumerfinance.gov, hud.gov)."
+ "next_discovery": "Open study questions F527 and F531-F535 come next; sweep channel-yield is due 4 Dec 00:03Z, monitor 04:44Z, package cut 05:00Z. Waiting on Joseph: citation-host decisions (ACQ-513/516/517/520), ACQ-396, ACQ-484."
 }
