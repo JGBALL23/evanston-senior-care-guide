@@ -12009,10 +12009,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-03T00:51Z",
-  "event": "Make controller: completion of cse_014eaiSdG4YwCJNGLfCF2J8k",
-  "picked": "ACQ-439 done; ACQ-438, ACQ-440 added (waiting to 5 Dec live-page slot); frontier F114 drop, F115 act, F116 drop, F117 act, F118 act, F119 act (PR #153), F120 watch (429); F121-F126 added",
-  "why": "Worked: outside links clean after #143 (239/239); fix PR #153 (Benefit Access apply link, reader-verified); 2 post texts sharpened (monthly cost figure; falls post on first winter advisory); ACQ-438/440 queued; 6 new learn questions open for the next session"
+  "utc": "2026-12-03T01:03Z",
+  "event": "Make controller: completion of cse_014eaiSdei4zfJPK3orpgSSv",
+  "picked": "none (no ready tasks; ACQ-396 waiting_on_owner)",
+  "why": "Worked 9 frontier questions (F121-F129: 3 act, 3 watch, 3 drop; 2 post texts reordered, 2 made plainer); continuing: F130-F135 open for the next session"
  },
  "last_verified_action": "ACQ-439 done 2026-12-03T00:49Z: Independent reader (agent in cse_014eaiSdei4zfJPK3orpgSSv) checked both sentences commit 6226e1f changed (PR #153): quotecheck 11/11 FOUND, 3/3 pages read; bot…",
  "last_stop": {
@@ -12862,15 +12862,77 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSezDr1PCJRFfwQey4m",
-   "utc": "2026-12-03T01:02Z",
-   "since_utc": "2026-12-03T00:52Z",
-   "productive_min": 10
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-02T17:13Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSezDr1PCJRFfwQey4m",
+    "start_utc": "2026-12-03T00:52Z",
+    "end_utc": "2026-12-03T01:03Z",
+    "launch": "completion of cse_014eaiSdei4zfJPK3orpgSSv",
+    "outcome": "Worked 9 frontier questions (F121-F129: 3 act, 3 watch, 3 drop; 2 post texts reordered, 2 made plainer); continuing: F130-F135 open for the next session",
+    "done": 0,
+    "changed": 11,
+    "tasks": "none (no ready tasks; ACQ-396 waiting_on_owner)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-03T02:10Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.3,
+    "budget_used_hours_7d": 15.1,
+    "productive_min": 10,
+    "deliverables": [],
+    "stop_reason": "continuing",
+    "considered": "Frontier F121-F129 answered with notes in ops/strategy; 9 new L questions added (F127-F135) per NEVER IDLE. No ready tasks; plan not due; no sweep angle due; monitor not due (last 17:13Z, next 05:13Z); package cut not due until 05:00Z; projects none due; project discovery not due. Fallback avenues beyond frontier not run this session: handed on with the open questions.",
+    "resume_when": "now: F130-F135 open; SC3 at 02:10Z; daily package cut 05:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 19,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 9,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f129",
+      "frontier-f128",
+      "frontier-f127",
+      "frontier-f126",
+      "frontier-f125",
+      "frontier-f124",
+      "frontier-f123",
+      "frontier-f122",
+      "frontier-f121"
+     ],
+     "open_left": 6
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdei4zfJPK3orpgSSv",
     "start_utc": "2026-12-03T00:33Z",
@@ -17550,70 +17612,19 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbwnAhTex9F4wbvQ1d",
-    "start_utc": "2026-11-30T00:27Z",
-    "end_utc": "2026-11-30T00:37Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: PJ08 who-to-call printable built and reader-verified (PR #112, includes #106); PJ09 calculator spec on drafts; stopped: no-worthwhile-work; resume: 06:00Z page slots",
-    "done": 2,
-    "changed": 6,
-    "tasks": "ACQ-293 done, ACQ-294 done; projects PJ08 step 1 (PR #112), PJ09 step 1 (drafts 8f8dac6)",
-    "next": "no",
-    "wake_minutes": 220,
-    "next_due_utc": "2026-11-30T04:47Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.0,
-    "budget_used_hours_7d": 13.9,
-    "productive_min": 3,
-    "deliverables": [
-     "project:PJ08 build",
-     "project:PJ09 build",
-     "verification:ops/reviews/evanston-who-to-call.md; PR #112 a668f23",
-     "verification:ops/reviews/evanston-who-to-call.md; PR #112 a668f23"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Projects PJ08 and PJ09 worked (each next step needs a new-page slot: Chicago 29 Nov already has 5 new pages, limit 2; set not_before 06:00Z). TOURS FIRST: (1) Facebook: operator already holds 4 ready post texts (P-1203-OEP, P-EV-WTC, P-RP-1130, P-EVSK-1202-HOL), a fifth would be filler; (2) referrers: 5 email drafts ready for the operator; follow-ups offering the sheet wait until #112 is live so the link resolves; (3) live-page improvements: 3 already on Chicago 29 Nov (#107, #108, #111), limit reached; (4) new pages: no slot. Frontier not due (20 explored, none open); backlog fallback resting until 07:18Z; no sweep, plan or package due; GSC read 25 Nov already recorded; monitor due 04:47Z.",
-    "resume_when": "2026-11-30T04:47Z monitor; 05:00Z package cut (PR #112 is ready to go in with #106); 06:00Z new Chicago day frees page slots for PJ08 step 2 and PJ09 build",
-    "sweep_due_left": [],
-    "sessions_24h": 17,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 2,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-03T00:51Z",
-   "eligible_now": 2,
+   "written_utc": "2026-12-03T01:03Z",
+   "eligible_now": 1,
    "next_due": [
     {
      "utc": "2026-12-03T02:10Z",
      "what": "SC3"
+    },
+    {
+     "utc": "2026-12-03T04:44Z",
+     "what": "frontier: next question"
     },
     {
      "utc": "2026-12-03T04:50Z",
@@ -17630,10 +17641,6 @@
     {
      "utc": "2026-12-03T05:37Z",
      "what": "sweep angle search-console"
-    },
-    {
-     "utc": "2026-12-03T05:38Z",
-     "what": "sweep angle asset-gaps"
     }
    ]
   },
@@ -23136,6 +23143,42 @@
      "status": "open",
      "added_utc": "2026-12-03T01:00Z",
      "added_by": "cse_014eaiSezDr1PCJRFfwQey4m"
+    },
+    {
+     "id": "F133",
+     "priority": 3,
+     "lever": "company: senior living sites' cost pages",
+     "question": "LEARN. COMPANY (field not yet read: how senior living operators explain costs before a visit). Read the pricing or cost FAQ pages of two North Shore senior living communities other than Westminster Place, as a family meets them from a search: do they publish a figure, a range or nothing, and what next step do they attach to cost? What does that teach the cost calculator's result screen about the step after a budget? No judgment of their prices; never name or rank them on our site.",
+     "evidence": "P-HP-1204 and P-NSH-1210 send families to the cost calculator (live 30 Nov); 'assisted living cost evanston il' had 14 impressions in the 2 Dec Search Console read; no note has read how operators frame cost.",
+     "output": "Note; one fix PR on the calculator's result (BUILD WHAT YOU FIND, outside the 28-day rule) or 'nothing to apply'.",
+     "why": "LEARN.md: companies that win this customer.",
+     "status": "open",
+     "added_utc": "2026-12-03T01:03Z",
+     "added_by": "cse_014eaiSezDr1PCJRFfwQey4m"
+    },
+    {
+     "id": "F134",
+     "priority": 3,
+     "lever": "teacher: Google Search Central on titles",
+     "question": "LEARN. TEACHER (field not yet read: Google's own guidance on influencing title links). Read Google Search Central's 'Influencing your title links in search results' page. Take the five live pages with the most impressions and fewest clicks in cloud.json scoreboard.search_console_pages (2 Dec read): which rule does each title break, and which title is outside the 28-day rule and can be fixed now?",
+     "evidence": "Make Search Console read of 2 Dec 2026: 2461 impressions, 8 clicks, average position 32.3; L06 read Google's title and snippet rules for one page only.",
+     "output": "Note; one title fix by review PR (outside the 28-day rule) or 'nothing to apply' with the rule that stops it.",
+     "why": "LEARN.md step 5 (TEACHER); search reach.",
+     "status": "open",
+     "added_utc": "2026-12-03T01:03Z",
+     "added_by": "cse_014eaiSezDr1PCJRFfwQey4m"
+    },
+    {
+     "id": "F135",
+     "priority": 3,
+     "lever": "company: Evanston houses of worship bul…",
+     "question": "LEARN. COMPANY (field not yet read: congregation newsletters' community-resource notices). Read the public newsletter or bulletin page of two Evanston congregations with an older membership: do they print community resource notices from outside groups, by what criteria and through what route? Could a free, sourced who-to-call printable be offered there without a pitch?",
+     "evidence": "L20 read faith communities' care ministries (their programmes), not their bulletins; the who-to-call printable exists; Evanston has many congregations within walking distance of older residents.",
+     "output": "A verdict (act with one prepared text for the operator, watch or drop).",
+     "why": "LEARN.md: reach every second cycle.",
+     "status": "open",
+     "added_utc": "2026-12-03T01:03Z",
+     "added_by": "cse_014eaiSezDr1PCJRFfwQey4m"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
@@ -24601,5 +24644,5 @@
    ]
   }
  },
- "next_discovery": "F121-F126 (learn questions) are open for the next session. PR #152 and the new fix PR #153 (Benefit Access apply link, reader-verified) go into the 3 Dec package cut at 05:00Z. ACQ-438 and ACQ-440 wait for the 5 Dec live-page slot. ACQ-396 still waits on the alz.org host decision. SC3 due 02:10Z."
+ "next_discovery": "F130-F135 (learn questions) are open for the next session. F125 leaves one line for the 3 Dec package cut (05:00Z): should the guides show a contact address for corrections, and which. PR #152 and #153 go into that cut; ACQ-438 and ACQ-440 wait for the 5 Dec live-page slot; ACQ-396 still waits on the allowed-host decision (F122 and F126 hit the same rule). SC3 due 02:10Z."
 }
