@@ -171,7 +171,6 @@
   ]
  },
  "log": [
-  "2026-11-22T00:07Z tour engine: no org replies (inbox: account notices, Nextdoor digests); 0 genuine visitors in latest metrics window; both post texts already ready (P-1120-01 still pending); township senior-services search (New Trier, Northfield) found no page with a general address; no action",
   "2026-11-22T12:08Z tour engine: no org replies (inbox: app notices, promos); 0 genuine visitors in latest metrics; both post texts already ready; referral sources already searched produced no fit; brief set; no action",
   "2026-11-22T18:10Z tour engine: no org replies (inbox: Nextdoor digests, app notices); 0 genuine visitors 16:25-17:25Z; P-1120-01 marked shipped, P-1122-01 already ready (now Mon 15:00Z); Morton Grove and Niles senior services already contacted; no action",
   "2026-11-23T00:26Z loop worker: Open Communities email draft (em-1122a) ready for operator, from ACQ-027 ACT; not sent",
@@ -210,7 +209,8 @@
   "2026-12-03T05:19Z worker F181: 5 banked January texts carry a timing preference for the first day of a week (fresh start effect)",
   "2026-12-03T05:30Z worker F197: P-EDG-1205-B gains one sourced MOON sentence (CMS fact sheet)",
   "2026-12-03T05:38Z worker F212: followup-north-shore-senior-center.md (em-1130x, unsent) now asks to be considered for NSSC's 'Helpful Websites for Family Members and Caregivers' list, which already lists outside sites",
-  "2026-12-03T05:48Z worker F223: P-JAN-MAOEP banked for January 2027 (Medicare Advantage Open Enrollment Period in Medicare's words)"
+  "2026-12-03T05:48Z worker F223: P-JAN-MAOEP banked for January 2027 (Medicare Advantage Open Enrollment Period in Medicare's words)",
+  "2026-12-03T05:48Z worker F224: email text ready for Evanston Latinos' community resources list (em-1203l)"
  ],
  "ready": [
   {
@@ -1042,6 +1042,17 @@
    "checks": "Read 3 Dec 2026 on medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan: 'Medicare Advantage Open Enrollment Period (only if you're already in a Medicare Advantage Plan) January 1-March 31'; 'Switch to another Medicare Advantage Plan with or without drug coverage.'; 'Drop your Medicare Advantage Plan and return to Original Medicare. You'll also be able to join a separate Medicare drug plan.'; 'First of the month after the plan gets your request to join.' The Medigap warning is quoted from the live does-medicare-pay-for-senior-care guide's Medicare.gov source (quotecheck FOUND, 3 Dec), scoped to a parent who dropped Medigap to join. The landing page's section 'Choosing or changing a Medicare plan when a move may be coming' covers the same window. No SHIP phone number given (none verified this session). Re-read the Medicare.gov page the week before posting.",
    "lane": "distribution",
    "created_utc": "2026-12-03T05:48Z"
+  },
+  {
+   "type": "email_draft",
+   "org": "Evanston Latinos (community resources list; published general address on its Resources page)",
+   "for": "operator",
+   "status": "ready",
+   "created_utc": "2026-12-03T05:48Z",
+   "tag": "em-1203l",
+   "domain_sha256": "591bfe88c880df96",
+   "file": "ops/proposals/evanston-latinos-resource-list.md",
+   "note": "F224 (3 Dec): the organization's Resources page invites additions by email; dup-checked 3 Dec (Gmail in:sent: none); English-only limit stated; send from Gmail's own window, never a connector draft; counts toward the 5-a-day email limit"
   }
  ]
 }

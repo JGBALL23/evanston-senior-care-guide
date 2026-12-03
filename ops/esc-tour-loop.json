@@ -13299,7 +13299,7 @@
    "holder": "cse_014eaiSen4rNcMdnXbztr96W",
    "utc": "2026-12-03T05:48Z",
    "since_utc": "2026-12-03T03:57Z",
-   "productive_min": 60,
+   "productive_min": 61,
    "deliverables": [
     "map_item:S2, R1, SC5",
     "verification:main b7e3a41",
@@ -18853,6 +18853,17 @@
     {
      "utc": "2026-12-03T05:48Z",
      "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "key": "frontier-f224",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "Read 3 Dec 2026: Evanston Latinos home and Resources page (a community list of health, food, housing and financial resources, including City services and the City's General and Emergency Assistance, that says 'If you know of any resources that should be added to this list, please email us ... so we can add and share t…",
+     "verdict": "act"
+    },
+    {
+     "utc": "2026-12-03T05:48Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
      "key": "frontier-f223",
      "avenue": "frontier",
      "lane": null,
@@ -20477,17 +20488,6 @@
      "candidates": 0,
      "added": 0,
      "result": "Read 2 Dec 2026: all 67 URLs of main 4983546's sitemap.xml fetched live (deployed 01:31Z per ops/live.json): 67 x 200; each page byte-compared with main's _dist: 66 identical and the home page identical once Netlify's pretty-URL rewrite of the privacy link (/privacy.html -> /privacy) is normalised; that rewrite is Net…"
-    },
-    {
-     "utc": "2026-12-02T06:39Z",
-     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
-     "key": "frontier-f85",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "2 Dec 2026: IDoA Benefit Access Program page read (two benefits; age, residence, disability rules; income 3,562 one person, 4,533 two). Live guide illinois-benefit-access-program (reviewed 25 Nov) matches the figures and framing. Nothing to apply. Note ops/strategy/F85-benefit-access-page.md.",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -25210,9 +25210,14 @@
      "evidence": "Evanston Latinos appears among ECF sponsorships (read 3 Dec, F180); the site is English-only; IDPH publishes Spanish advance directive forms (F203).",
      "output": "A verdict (act with one prepared text or one ONLY YOU line, watch or drop) and a note on which Spanish official materials exist for a later Spanish who-to-call sheet.",
      "why": "Spanish-speaking families are a share of Evanston that no English-only guide reaches.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T05:46Z",
-     "added_by": "cse_014eaiSen4rNcMdnXbztr96W"
+     "added_by": "cse_014eaiSen4rNcMdnXbztr96W",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T05:48Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "added": 0,
+     "result": "Read 3 Dec 2026: Evanston Latinos home and Resources page (a community list of health, food, housing and financial resources, including City services and the City's General and Emergency Assistance, that says 'If you know of any resources that should be added to this list, please email us ... so we can add and share them'); EvanstonCareNetwork.org, named on that list, renders by script and could not be read (watch). No older-adult section on the list. ACT: one prepared email text (ops/proposals/evanston-latinos-resource-list.md, growth.json ready, tag em-1203l) offering the free who-to-call s…"
     },
     {
      "id": "F225",
