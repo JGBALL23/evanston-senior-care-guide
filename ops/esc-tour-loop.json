@@ -15019,9 +15019,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdbX5hV6nhVdpEYTtT",
-   "utc": "2026-12-03T20:44Z",
+   "utc": "2026-12-03T20:45Z",
    "since_utc": "2026-12-03T20:14Z",
-   "productive_min": 36,
+   "productive_min": 37,
    "deliverables": [
     "post_text:ops/growth.json ready P-CHECKLIST-RESIDENTS",
     "post_text:ops/growth.json ready N-48W-1"
@@ -21063,6 +21063,17 @@
     {
      "utc": "2026-12-03T20:45Z",
      "run": "cse_014eaiSdbX5hV6nhVdpEYTtT",
+     "key": "frontier-f524",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "Inspected 3 Dec 2026 (curl): all 71 URLs in the live sitemap.xml answer 200 with no redirect; each HTML page's rel=canonical equals its sitemap URL; the /guides/ index and the sitemap list the same guide URLs. Clean; nothing to fix. inspect-log line added.",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-03T20:45Z",
+     "run": "cse_014eaiSdbX5hV6nhVdpEYTtT",
      "key": "frontier-f523",
      "avenue": "frontier",
      "lane": null,
@@ -22695,17 +22706,6 @@
      "added": 0,
      "result": "F379 drop, 3 Dec 2026. Read: gogograndparent.com home (site map), /location/chicago (service description for Chicago neighbourhoods, phone booking), /for-business/senior-living (sells a partner portal to communities; 'Schedule a Demo' form), /member-perks and /resources (navigation only), /partners 404. No page lists …",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T18:04Z",
-     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
-     "key": "frontier-f378",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "F378 watch, 3 Dec 2026. Tried: Macmillan's reprint of 'Clutter' (host does not resolve from this session's network), Emory excerpt PDF (empty response, 202), book under copyright; only search snippets read, which is not reading the source. Also: the longest ready post (P-LF-1207-B, 261 words) is now one side of the F3…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -32504,9 +32504,14 @@
      "evidence": "INSPECT.md rota row I06 was done 3 Dec against the Search Console list, not against every sitemap URL with its canonical (contents of inspect-log checked).",
      "output": "inspect-log line; a fix task or PR for a real defect.",
      "why": "SEARCH: a page Google cannot fetch or that points its canonical elsewhere cannot bring a visitor.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T20:43Z",
-     "added_by": "cse_014eaiSdbX5hV6nhVdpEYTtT"
+     "added_by": "cse_014eaiSdbX5hV6nhVdpEYTtT",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T20:45Z",
+     "run": "cse_014eaiSdbX5hV6nhVdpEYTtT",
+     "added": 0,
+     "result": "Inspected 3 Dec 2026 (curl): all 71 URLs in the live sitemap.xml answer 200 with no redirect; each HTML page's rel=canonical equals its sitemap URL; the /guides/ index and the sitemap list the same guide URLs. Clean; nothing to fix. inspect-log line added."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
