@@ -14175,16 +14175,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScRfyH4YksxzjLfbN7",
-   "utc": "2026-12-03T09:58Z",
+   "utc": "2026-12-03T09:59Z",
    "since_utc": "2026-12-03T09:45Z",
-   "productive_min": 2,
+   "productive_min": 3,
    "deliverables": [
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md"
-   ],
-   "current": {
-    "what": "ACQ-491",
-    "since_utc": "2026-12-03T09:58Z"
-   }
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
@@ -19939,6 +19935,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T09:59Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "key": "frontier-f282",
+     "avenue": "frontier",
+     "lane": "partnerships",
+     "candidates": 2,
+     "added": 0,
+     "result": "3 Dec 2026: read Eventbrite's Evanston searches (caregiver, dementia, alzheimers, senior-living, medicare, aging; ~120 events from page structured data) and Meetup's caregiver search near Evanston. Only two relevant events, both out of area (South Side Chicago symposium 19 Dec, Naperville support group); Meetup none. …",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T09:56Z",
      "run": "cse_014eaiScRfyH4YksxzjLfbN7",
      "key": "frontier-f281",
@@ -21566,17 +21573,6 @@
      "added": 0,
      "result": "Read 3 Dec 2026: Inform USA Standards for Professional Information and Referral, Version 10.0 (July 2024), Standard 7 'Inclusion Criteria' (each I&R service publishes its own criteria for 'government, nonprofit, and relevant for-profit organizations'; no fee for inclusion; a minimum time providing services before incl…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T02:42Z",
-     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
-     "key": "frontier-f142",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 3,
-     "added": 0,
-     "result": "Searched and read 3 Dec 2026: web search for 2026-2027 senior resource fairs and caregiver expos in Evanston, Skokie, Wilmette, Northbrook, New Trier and Niles Township; Skokie Park District events calendar (read to May 2027: no Live Well Age Well fair listed yet; its last listing found was 7 Nov 2025 at Oakton Commun…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -27289,9 +27285,14 @@
      "evidence": "Keyword search 3 Dec 2026: no question names Eventbrite or Meetup. Program P5 (listings) and S11 (reach) want more people who could send a family.",
      "output": "New hosts added to the referrer list with their public page and date, each judged ACT/WATCH/DROP, or a drop.",
      "why": "The people who run caregiver events meet families at the decision stage every month.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T09:47Z",
-     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T09:59Z",
+     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
+     "added": 0,
+     "result": "3 Dec 2026: read Eventbrite's Evanston searches (caregiver, dementia, alzheimers, senior-living, medicare, aging; ~120 events from page structured data) and Meetup's caregiver search near Evanston. Only two relevant events, both out of area (South Side Chicago symposium 19 Dec, Naperville support group); Meetup none. North Shore caregiver programs publish on their own calendars (already on the referrer lists, F51). Drop. Note ops/strategy/F282-event-platforms.md."
     },
     {
      "id": "F283",
