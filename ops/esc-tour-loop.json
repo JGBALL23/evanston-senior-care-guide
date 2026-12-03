@@ -14350,7 +14350,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScRfyH4YksxzjLfbN7",
-   "utc": "2026-12-03T10:32Z",
+   "utc": "2026-12-03T10:34Z",
    "since_utc": "2026-12-03T09:45Z",
    "productive_min": 43,
    "deliverables": [
@@ -28056,6 +28056,66 @@
      "run": "cse_014eaiScRfyH4YksxzjLfbN7",
      "added": 0,
      "result": "3 Dec 2026: searched Evanston home care agencies' family/resource pages: results were national directories, BBB, a franchise locator and the removed EPL directory; no agency resource list or listing route. Cold requests excluded by P5. Drop. Note ops/strategy/F317-home-care-agencies.md."
+    },
+    {
+     "id": "F318",
+     "priority": 2,
+     "lever": "teacher: medication help in Illinois as…",
+     "question": "LEARN. TEACHER (field partly read: the move-timing guide quotes the service plan's medication levels). Read 77 Ill. Adm. Code 295 on medications in assisted living (reminders, supervision of self-administration, administration by a licensed nurse) on ftp.ilga.gov, and decide whether assisted-living-quote-checklist-illinois, which never mentions medication, should ask which level a quote includes and what it costs.",
+     "evidence": "Text search of the live quote checklist 3 Dec 2026: no mention of medication; the move-timing guide quotes the service plan's medication levels. ilga.gov is an allowed host.",
+     "output": "A sourced checklist line as a review PR task, or 'nothing to apply'.",
+     "why": "Medication help is one of the largest line items in a quote and a common surprise after move-in.",
+     "status": "open",
+     "added_utc": "2026-12-03T10:34Z",
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+    },
+    {
+     "id": "F319",
+     "priority": 2,
+     "lever": "teacher: Medicare oxygen equipment",
+     "question": "LEARN. TEACHER (field not yet read: oxygen). Read Medicare.gov's oxygen equipment and accessories page: what Part B pays, the rental period, who owns the equipment, and what happens when a parent moves. The equipment guide never mentions oxygen. Is there a sourced passage it should carry?",
+     "evidence": "Text search 3 Dec 2026: 'oxygen' appears only in the Medicare guide; the equipment guide (25 impressions) has none. medicare.gov is an allowed host.",
+     "output": "A sourced passage as a review PR task, or 'nothing to apply'.",
+     "why": "A parent on home oxygen who moves to assisted living needs the equipment to follow; families ask who pays.",
+     "status": "open",
+     "added_utc": "2026-12-03T10:34Z",
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+    },
+    {
+     "id": "F320",
+     "priority": 2,
+     "lever": "teacher: insulin costs under Medicare",
+     "question": "LEARN. TEACHER (field not yet read: insulin). Read Medicare.gov's pages on insulin costs under Part D and Part B: what a parent pays per month and whether it depends on the plan. Does the Extra Help guide or the Medicare guide leave out a cost a diabetic parent's family will plan around?",
+     "evidence": "Text search 3 Dec 2026: 'insulin' appears only in the move-timing guide (assisted living rules). medicare.gov is an allowed host.",
+     "output": "A sourced line as a review PR task, or 'nothing to apply'.",
+     "why": "Monthly drug costs change what a family can afford after a move.",
+     "status": "open",
+     "added_utc": "2026-12-03T10:34Z",
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+    },
+    {
+     "id": "F321",
+     "priority": 2,
+     "lever": "teacher: Medicare and dialysis transport",
+     "question": "LEARN. TEACHER (field not yet read: dialysis). Read Medicare.gov's dialysis and ambulance pages: does Medicare pay for rides to dialysis, and what changes when a parent on dialysis moves to assisted living or a nursing home? Is it a question our guides should answer?",
+     "evidence": "Text search 3 Dec 2026: 'dialysis' appears only in the rehab guide. medicare.gov is an allowed host.",
+     "output": "A sourced line as a review PR task, or 'nothing to apply'.",
+     "why": "Dialysis three times a week decides which settings can work for a parent.",
+     "status": "open",
+     "added_utc": "2026-12-03T10:34Z",
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
+    },
+    {
+     "id": "F322",
+     "priority": 2,
+     "lever": "company: AARP Illinois local chapters n…",
+     "question": "LEARN. COMPANY (field not yet read: AARP local chapters). Read AARP Illinois's public pages for chapters and events in Evanston and the North Shore: is there a local chapter that meets, hosts speakers or publishes a newsletter, and how is a speaker or a resource proposed? Judge ACT, WATCH or DROP.",
+     "evidence": "Keyword search of planner/frontier 3 Dec 2026: 'aarp chapter' appears in no question; AARP was read for caregiving pages (F43) and driver courses (F247).",
+     "output": "A verdict with one prepared handoff (ONLY YOU line if it needs Joseph), or a drop.",
+     "why": "A chapter meeting is a room of older Evanston residents and their families.",
+     "status": "open",
+     "added_utc": "2026-12-03T10:34Z",
+     "added_by": "cse_014eaiScRfyH4YksxzjLfbN7"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
