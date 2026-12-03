@@ -13751,9 +13751,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf5rvWVFd6tEHYDWnu",
-   "utc": "2026-12-03T07:31Z",
+   "utc": "2026-12-03T07:33Z",
    "since_utc": "2026-12-03T07:27Z",
-   "productive_min": 4
+   "productive_min": 7
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
@@ -19425,6 +19425,39 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-03T07:33Z",
+     "run": "cse_014eaiSf5rvWVFd6tEHYDWnu",
+     "key": "frontier-f253",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: Ritz-Carlton Leadership Center 'Foundations of our brand' (Three Steps of Service; greeting, anticipation, fond farewell by name). Read the ends of 3 live guides on main b7e3a41: each ends with related guides naming the next question, then the assessment button; no dead end. Farewell by name does not …",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-03T07:32Z",
+     "run": "cse_014eaiSf5rvWVFd6tEHYDWnu",
+     "key": "frontier-f252",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: SEP 'Paternalism' (rev. 9 Sep 2020) definition, sections 2.1-2.5 and 5. Read on main b7e3a41: refuses-to-move guide short answer (adult parent decides; guardianship last resort), home first screen ('you or someone you love', tour 'only if you want'), 13 bridge lines in guides, first waiting post text.…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-03T07:31Z",
+     "run": "cse_014eaiSf5rvWVFd6tEHYDWnu",
+     "key": "frontier-f251",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: Humana 'Does Medicare pay for assisted living?' (updated 13 Nov 2026), UHC Medicare Made Clear 'Does Medicare cover assisted living?', and live does-medicare-pay-for-senior-care (main b7e3a41). Every payer and caveat they give (custodial vs skilled, medical care continues, Medicaid, VA, hospice, state…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T07:31Z",
      "run": "cse_014eaiSf5rvWVFd6tEHYDWnu",
      "key": "frontier-f250",
@@ -21032,39 +21065,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 3 Dec 2026: ops/state.json nextdoor (operator record of 18 Nov: personal-account promotion not allowed under Nextdoor's 19 Aug 2026 rule; a Business Page is reserved to the owner) and Nextdoor's public-agency pages via search (about.nextdoor.com/public-agency, business.nextdoor.com public-agency FAQ and training …",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T00:13Z",
-     "run": "cse_014eaiSdG4YwCJNGLfCF2J8k",
-     "key": "frontier-f112",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026 on pewresearch.org: 'More than half of Americans in their 40s are sandwiched...' (27 Aug 2026; survey 2-8 Sep 2025): 25% of US adults sandwiched, 54% of those in their 40s, 45% in their 50s; 'Family Caregiving in an Aging America' (26 Feb 2026): 10% of adults care for a parent 65+, 31% of those whose p…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T00:12Z",
-     "run": "cse_014eaiSdG4YwCJNGLfCF2J8k",
-     "key": "frontier-f111",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "3 Dec 2026: AHRQ Health Literacy Universal Precautions Toolkit Tool 11 and Tool 12 (ahrq.gov/health-literacy/improve/precautions/) refused this environment by curl, web fetch and a headless browser (CloudFront 403). Read the live who-to-call PDF (main _dist/downloads/evanston-who-to-call.pdf, text extracted) but did n…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T00:11Z",
-     "run": "cse_014eaiSdG4YwCJNGLfCF2J8k",
-     "key": "frontier-f110",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "Read 3 Dec 2026 (rendered in a browser; F65 could not read either site). Downtown Evanston (downtownevanston.org: home, Living Here, Get Healthy, New Event Submission, New Business Submission, December e-newsletter on mailchi.mp): the only free submission routes are events held downtown and new downtown businesses; th…",
      "verdict": "drop"
     }
    ],
@@ -26251,9 +26251,14 @@
      "evidence": "Make Search Console read of 2 Dec 2026: 'how much does medicare pay for assisted living' 74 impressions at 52.2; 'how to pay for assisted living with medicare' 35 at 39.8; 0 clicks.",
      "output": "One missing 'other ways to pay' item or link for does-medicare-pay-for-senior-care with an official source (task or review PR), or 'nothing to apply'.",
      "why": "Families asking how Medicare pays need the next payer named; insurers rank for it and show what readers expect.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T07:29Z",
-     "added_by": "cse_014eaiSf5rvWVFd6tEHYDWnu"
+     "added_by": "cse_014eaiSf5rvWVFd6tEHYDWnu",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T07:31Z",
+     "run": "cse_014eaiSf5rvWVFd6tEHYDWnu",
+     "added": 0,
+     "result": "Read 3 Dec 2026: Humana 'Does Medicare pay for assisted living?' (updated 13 Nov 2026), UHC Medicare Made Clear 'Does Medicare cover assisted living?', and live does-medicare-pay-for-senior-care (main b7e3a41). Every payer and caveat they give (custodial vs skilled, medical care continues, Medicaid, VA, hospice, state programs) is already on our page with official sources; their next step is plan shopping. Nothing to apply: the 0 clicks follow from position 32, not a missing answer. ops/strategy/F251-insurer-medicare-explainers.md"
     },
     {
      "id": "F252",
@@ -26263,9 +26268,14 @@
      "evidence": "LEARN.md: philosophy and ethics on hard family choices not yet read; the site's readers are adult children deciding with a parent.",
      "output": "One line changed in a post text or a small review PR, or 'nothing to apply' with the lines read.",
      "why": "A parent who feels decided-for refuses the visit; words that include the parent make the tour request easier to agree to.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T07:29Z",
-     "added_by": "cse_014eaiSf5rvWVFd6tEHYDWnu"
+     "added_by": "cse_014eaiSf5rvWVFd6tEHYDWnu",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T07:32Z",
+     "run": "cse_014eaiSf5rvWVFd6tEHYDWnu",
+     "added": 0,
+     "result": "Read 3 Dec 2026: SEP 'Paternalism' (rev. 9 Sep 2020) definition, sections 2.1-2.5 and 5. Read on main b7e3a41: refuses-to-move guide short answer (adult parent decides; guardianship last resort), home first screen ('you or someone you love', tour 'only if you want'), 13 bridge lines in guides, first waiting post text. No line speaks of deciding for, persuading or overriding a parent; the site already takes the soft-paternalist stance. Nothing to apply. ops/strategy/F252-paternalism.md"
     },
     {
      "id": "F253",
@@ -26275,9 +26285,14 @@
      "evidence": "LEARN.md lists hospitality; F24 read restaurants (no dead ends) but not a hotel's published service steps.",
      "output": "One change to a page ending in a small review PR (BUILD WHAT YOU FIND), or 'nothing to apply' with the pages read.",
      "why": "The end of a guide is where a reader decides whether to take the next step toward a visit.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T07:29Z",
-     "added_by": "cse_014eaiSf5rvWVFd6tEHYDWnu"
+     "added_by": "cse_014eaiSf5rvWVFd6tEHYDWnu",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T07:33Z",
+     "run": "cse_014eaiSf5rvWVFd6tEHYDWnu",
+     "added": 0,
+     "result": "Read 3 Dec 2026: Ritz-Carlton Leadership Center 'Foundations of our brand' (Three Steps of Service; greeting, anticipation, fond farewell by name). Read the ends of 3 live guides on main b7e3a41: each ends with related guides naming the next question, then the assessment button; no dead end. Farewell by name does not transfer (no names collected by design). Nothing to apply. ops/strategy/F253-hotel-steps-of-service.md"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
