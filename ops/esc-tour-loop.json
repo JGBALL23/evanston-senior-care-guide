@@ -13052,9 +13052,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd49BhSq5BA8C72iLR",
-   "utc": "2026-12-03T03:15Z",
+   "utc": "2026-12-03T03:17Z",
    "since_utc": "2026-12-03T02:27Z",
-   "productive_min": 50,
+   "productive_min": 53,
    "deliverables": [
     "publish_pr:#154",
     "research_report:ops/research/high-intent-referrers-2026-12-03.md",
@@ -17996,9 +17996,10 @@
     "plan_cooldown_hours": 48,
     "open_prs": [
      152,
-     156
+     156,
+     157
     ],
-    "owner_open": 2,
+    "owner_open": 3,
     "cooldown_until_utc": "2026-12-03T09:45Z",
     "last_planned_utc": "2026-12-01T09:45Z",
     "last_plan_result": "Search lane planned 1 Dec 2026. Read: a crawl of all 58 URLs in the live sitemap today (every page 200, self-canonical, one JSON-LD block, titles 69-99 and descriptions 133-167 characters; privacy.html has no description, by design not a search page); Make's Search Console read of 25 Nov in this st…"
@@ -18549,6 +18550,28 @@
    "exhausted_until_utc": "",
    "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-03T03:17Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "key": "frontier-f158",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: Google Search Central 'Article structured data': no required properties; recommended author (name, url), dateModified, datePublished, headline, image ('multiple high-resolution images', 'minimum of 50K pixels', aspect ratios 16x9, 4x3, 1x1). Script over main's _dist (with #154): 65 guide Article recor…",
+     "verdict": "act"
+    },
+    {
+     "utc": "2026-12-03T03:15Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "key": "frontier-f157",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: searched AARP Foundation Tax-Aide for Evanston and Skokie sites. Tax-Aide's own site (taxaide.aarpfoundation.org) says service is closed for the 2026 season; its site locator lists sites only during the season (about February to mid-April). The only library listing found (evpl.org, 'AARP tax professionals …",
+     "verdict": "watch"
+    },
     {
      "utc": "2026-12-03T03:15Z",
      "run": "cse_014eaiSd49BhSq5BA8C72iLR",
@@ -20162,28 +20185,6 @@
      "added": 0,
      "result": "Read 1 Dec 2026: The Trust Project 'Trust Indicators' (eight). Against main _dist (a guide and /sourcing/): best practices and methods (/sourcing/), expertise (byline), labels (educational, not advice), references (Sources), locally sourced present; diverse voices not applicable; actionable feedback absent (no correct…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-01T18:03Z",
-     "run": "cse_014eaiSaav2uWGhY6KsYcgRo",
-     "key": "frontier-l16",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "Read 1 Dec 2026: Endeavor Health 'Your hospital visit' (no discharge content; phones, patient services, records), Northwestern Medicine 'Post-Acute Care Preferred Provider Network' (choice respected, discharge planner as contact, links only Medicare.gov and its own provider list), web search for Endeavor Evanston disc…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-01T18:02Z",
-     "run": "cse_014eaiSaav2uWGhY6KsYcgRo",
-     "key": "frontier-l13",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 1 Dec 2026: Steve Krug's 'Usability test script - Web sites' (sensible.com, from Rocket Surgery Made Easy), home page tour question: whose site, what can you do, what is it for; his free downloads page (the trunk test's book is not free, not read). Walked the live home, /assisted-living-evanston/ and a guide at i…",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -23764,9 +23765,14 @@
      "evidence": "No note has read tax-preparation sites; older Evanston residents and the adult children who drive them meet volunteers there every February to April; who-to-call sheet live since 1 Dec.",
      "output": "A verdict (act with one prepared text, watch with the season date, or drop).",
      "why": "Reach: a seasonal, trusted place where older adults and their families sit with a volunteer.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T03:13Z",
-     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR"
+     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T03:15Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "added": 0,
+     "result": "3 Dec 2026: searched AARP Foundation Tax-Aide for Evanston and Skokie sites. Tax-Aide's own site (taxaide.aarpfoundation.org) says service is closed for the 2026 season; its site locator lists sites only during the season (about February to mid-April). The only library listing found (evpl.org, 'AARP tax professionals ... between February 3 and April 10') is Evansville, Indiana's library, not Evanston's: not evidence. AARP's 2 Feb 2026 release and AARP Illinois page describe free tax preparation by IRS-certified volunteers; nothing read says sites accept outside handouts. Findings: no Evanston…"
     },
     {
      "id": "F158",
@@ -23776,9 +23782,14 @@
      "evidence": "Guides carry Article JSON-LD (build-guides.py article_jsonld); share cards exist for most guides since 1-2 Dec; no note has checked the JSON-LD against Google's own list.",
      "output": "Note; one fix PR (BUILD WHAT YOU FIND) or 'nothing to apply' with the counts.",
      "why": "Correct structured data helps Google show the guide with its image and date, which lifts clicks at the same rank.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T03:13Z",
-     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR"
+     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T03:17Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "added": 0,
+     "result": "Read 3 Dec 2026: Google Search Central 'Article structured data': no required properties; recommended author (name, url), dateModified, datePublished, headline, image ('multiple high-resolution images', 'minimum of 50K pixels', aspect ratios 16x9, 4x3, 1x1). Script over main's _dist (with #154): 65 guide Article records, all missing image, datePublished and author.url, though 63 guides have their own 1200 px share card in og:image. Fixed now (BUILD WHAT YOU FIND): PR #157 (claude/article-image-20261203) adds image = the guide's own share card (equal to og:image on all 65, checked by script) a…"
     },
     {
      "id": "F159",
