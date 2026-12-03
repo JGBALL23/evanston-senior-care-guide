@@ -31,6 +31,7 @@ When the day's quotas are used, the work is not finished. Look at what already w
 | How Google prints our results | the ten pages with the most impressions: title and description as printed, next to the three results above ours | weekly, after the Search Console read |
 | Live pages Google does not show | live 14 days or more and absent from the Search Console pages list: indexed or not, linked or not, and why | weekly |
 | How a shared link looks | the card a pasted link produces (title, description, image) for the home page and the five most-shared pages | monthly |
+| Post visibility | each Facebook post's outcome in state.json (published, pending admin approval, declined) and its tagged beacons in cloud.json: a post still pending or with no outcome 48 hours after submission is not counted as shipped, and goes on the FOR THE OPERATOR line to be looked at in the group | each post, 48 hours after it is submitted |
 | The calendar reminder | the .ics and the Google Calendar link as a family's calendar shows them: date not past, link lands on the tour section with ref=cal-jan, checklist opens | monthly, and on the reminder date |
 
 ## Every session
@@ -40,3 +41,4 @@ At the start of every session read ops/strategy/inspect-log.md and open an I que
 ## Records
 
 One line per inspection in ops/strategy/inspect-log.md: date, what, how, result. Never an email address or a private person's name in this repository; name the organization only.
+- 2026-12-03 | Post visibility (new rota row, F392 premortem) | state.json facebook_post actions read against cloud.json daily rows since 25 Nov | Weaker: fb-rp-1130 (submitted 30 Nov, 'pending admin approval', no outcome recorded; only link-checker fetches), fb-evsk-1202 (2 Dec, no outcome recorded; 0 genuine visitors in 36 hours where fb-evsk-1125 drew visitors) and fb-nsh-1203 (3 Dec, pending approval) are marked completed with no evidence they became visible. Handed to the operator: confirm each is visible in its group, record the outcome.
