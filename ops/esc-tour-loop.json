@@ -559,25 +559,6 @@
    "found_utc": "2026-12-03T05:27Z",
    "not_before_utc": "2026-12-05T06:00Z",
    "note": "3 Dec 2026: held to keep within three live-page improvements per Chicago day (six already due 3-4 Dec)."
-  },
-  {
-   "id": "ACQ-453",
-   "task": "Resource-list sweep (from F212): for each organization on research/evanston-referrer-list.md and ops/research/high-intent-referrers-2026-12-03.md that has a published general route (AgeOptions, Family Service of Glencoe, Highland Park Senior Services, Morton Grove Family and Senior Services, Niles Family Services and Senior Center, Northfield and New Trier townships, Glenview East Wing, Skokie Park District Active Adults, Meals on Wheels NEI, Niles Township), look for a published list of outside websites for family caregivers; record per organization: list exists (URL, date), includes outside information sites (yes/no), route to suggest an addition. Where a list exists and accepts outside sites, add one sentence to that organization's prepared or unsent text asking to be considered (as done for NSSC), or prepare one new text if none exists (at most three).",
-   "workstream": "partnerships",
-   "lane": "partnerships",
-   "source": "plan",
-   "key": "partnerships:resource-list-sweep-202612",
-   "priority": 1,
-   "evidence": "F212 (3 Dec 2026): NSSC's 'Helpful Websites for Family Members and Caregivers' PDF lists outside sites, commercial ones included, contradicting the earlier assumption (R2, R7) that local lists hold no outside guides.",
-   "expected_tour_acquisition_value": "a listing on a local agency's caregiver list is a lasting referral link from a trusted source to families at the decision stage, and a link that helps the guide rank",
-   "impact": 4,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker (research and preparation only)",
-   "done_when": "a per-organization table in ops/research/resource-lists-2026-12-03.md with list, date, outside sites yes/no, route and verdict; prepared texts updated or added (at most three new)",
-   "score": 4.0,
-   "status": "ready",
-   "found_utc": "2026-12-03T05:40Z"
   }
  ],
  "completed": [
@@ -12318,6 +12299,42 @@
    },
    "done_utc": "2026-12-03T05:06Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-453",
+   "task": "Resource-list sweep (from F212): for each organization on research/evanston-referrer-list.md and ops/research/high-intent-referrers-2026-12-03.md that has a published general route (AgeOptions, Family Service of Glencoe, Highland Park Senior Services, Morton Grove Family and Senior Services, Niles Family Services and Senior Center, Northfield and New Trier townships, Glenview East Wing, Skokie Park District Active Adults, Meals on Wheels NEI, Niles Township), look for a published list of outside websites for family caregivers; record per organization: list exists (URL, date), includes outside information sites (yes/no), route to suggest an addition. Where a list exists and accepts outside sites, add one sentence to that organization's prepared or unsent text asking to be considered (as done for NSSC), or prepare one new text if none exists (at most three).",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "plan",
+   "key": "partnerships:resource-list-sweep-202612",
+   "priority": 1,
+   "evidence": "F212 (3 Dec 2026): NSSC's 'Helpful Websites for Family Members and Caregivers' PDF lists outside sites, commercial ones included, contradicting the earlier assumption (R2, R7) that local lists hold no outside guides.",
+   "expected_tour_acquisition_value": "a listing on a local agency's caregiver list is a lasting referral link from a trusted source to families at the decision stage, and a link that helps the guide rank",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "a per-organization table in ops/research/resource-lists-2026-12-03.md with list, date, outside sites yes/no, route and verdict; prepared texts updated or added (at most three new)",
+   "score": 4.0,
+   "status": "done",
+   "found_utc": "2026-12-03T05:40Z",
+   "result": "Resource-list sweep 3 Dec 2026 (ops/research/resource-lists-2026-12-03.md): 13 referrer organizations checked. NSSC publishes a caregiver websites list with outside sites (ACT: its unsent follow-up now asks to be considered). AgeOptions publishes an outside-links page on fraud and consumer protection (WATCH: topic mismatch). CJE, Morton Grove FSS, Glenview East Wing, Meals on Wheels NEI and Skokie Park District: no such list (DROP). Six not judged (Niles FSS, Niles Township, Northfield Township, Highland Park, New Trier 403, Family Service of Glencoe no answer): their current page addresses were not found from this session. No new prepared text (only NSSC qualified and it already has one).",
+   "verdicts": {
+    "NSSC": "act",
+    "AgeOptions": "watch",
+    "CJE": "drop",
+    "Morton Grove FSS": "drop",
+    "Glenview East Wing": "drop",
+    "MOW NEI": "drop",
+    "Skokie Park District": "drop"
+   },
+   "lesson": "Senior centers, unlike libraries, may publish caregiver website lists that include outside sites; look for the resources PDF before dropping a referrer.",
+   "deliverable": {
+    "type": "research_report",
+    "ref": "ops/research/resource-lists-2026-12-03.md"
+   },
+   "done_utc": "2026-12-03T05:41Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -12328,7 +12345,7 @@
   "picked": "none",
   "why": "Worked: checked due work; nothing due before 04:50Z. stopped: no-worthwhile-work; resume: 05:00Z package cut"
  },
- "last_verified_action": "ACQ-450 done 2026-12-03T05:06Z: Daily package 3 Dec cut at the start of the window: PR #159 (claude/package-20261203-2, head c534ccc, from main b7e3a41) contains #155, #156, #157, #158; nothi…",
+ "last_verified_action": "ACQ-453 done 2026-12-03T05:41Z: Resource-list sweep 3 Dec 2026 (ops/research/resource-lists-2026-12-03.md): 13 referrer organizations checked. NSSC publishes a caregiver websites list with ou…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -13205,14 +13222,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSen4rNcMdnXbztr96W",
-   "utc": "2026-12-03T05:40Z",
+   "utc": "2026-12-03T05:41Z",
    "since_utc": "2026-12-03T03:57Z",
-   "productive_min": 52,
+   "productive_min": 53,
    "deliverables": [
     "map_item:S2, R1, SC5",
     "verification:main b7e3a41",
     "publish_pr:#159",
-    "publish_pr:#159"
+    "publish_pr:#159",
+    "research_report:ops/research/resource-lists-2026-12-03.md"
    ]
   },
   "monitor": {
