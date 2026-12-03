@@ -190,3 +190,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F536 struggling moment (Moesta), 3 Dec 2026: act, ACQ-532 belongings guide
 - F537 library one-to-one sessions, 3 Dec 2026: watch (visit length is a fact only Joseph can state)
 - F538 Upstream (Heath), 3 Dec 2026: watch (R.U.O.K. check-ins found only in news; reopens on a City page)
+- F539 veterinary end-of-life pages, 3 Dec 2026: drop (the assessment-first mechanism is already ours)
