@@ -224,10 +224,10 @@
    "executor": "worker (research and preparation only)",
    "done_when": "review PR against main with the guide built to ROUTINE.md rules, every claim read from its official source, the five checks and quotecheck passing, and an independent reader's packet; or a verdict that the official sources do not support a useful page",
    "score": 4.0,
-   "status": "blocked",
+   "status": "ready",
    "found_utc": "2026-12-01T17:42Z",
    "not_before_utc": "2026-12-02T06:00Z",
-   "note": "2 Dec 2026 (cse_014eaiSbPiNUsSWJ2DuuJSq4): 77 IAC 295 still unreadable from the worker environment: curl to www.ilga.gov and ilga.gov sections pages gives no connection (code 000); web fetch of ilga.gov/commission/jcar/admincode/077/077002950B04000R.html returns HTTP 503. Per the earlier note, not built without the rule itself (physician-certification and pre-admission assessment claims need it). Reopen when ilga.gov answers from this environment or another official host carries the Part 295 text. Tried: curl (2 URLs), web fetch (1 URL); stopped by: host unreachable."
+   "note": "3 Dec 2026 (cse_014eaiSbmDfvsNvz8nFdjTGV): reopened. ilga.gov answers from this environment with ILGA's intermediate certificate (ops/certs): 77 IAC 295.4000 read (HTTP 200, ilga.gov/ftp/JCAR/AdminCode/077/077002950D40000R.html)."
   },
   {
    "id": "ACQ-394",
@@ -14023,7 +14023,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbmDfvsNvz8nFdjTGV",
-   "utc": "2026-12-03T09:23Z",
+   "utc": "2026-12-03T09:24Z",
    "since_utc": "2026-12-03T09:07Z",
    "productive_min": 6,
    "deliverables": [
@@ -19760,6 +19760,16 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T09:24Z",
+     "run": "cse_014eaiSbmDfvsNvz8nFdjTGV",
+     "key": "needs-moving-in-after-choosing",
+     "avenue": "needs",
+     "lane": null,
+     "candidates": 3,
+     "added": 0,
+     "result": "3 Dec 2026: Google suggestions for the move-in stage ('how to help parent adjust to assisted living' 2, 'what to bring to assisted living' 8+, dementia move-telling and downsizing 0); main and drafts guides and DEMAND.md searched (no move-in, adjustment or downsizing page). 'What to bring' and 'adjusting' fold into AC…"
+    },
+    {
      "utc": "2026-12-03T09:23Z",
      "run": "cse_014eaiSbmDfvsNvz8nFdjTGV",
      "key": "quality-audit-home-care-or-assisted-living",
@@ -21388,17 +21398,6 @@
      "added": 0,
      "result": "Read 3 Dec 2026: web.dev 'Web Vitals' (good = LCP 2.5 s or less, INP 200 ms or less, CLS 0.1 or less, at the 75th percentile). Measured 3 Dec with the session's Chromium (Playwright, Moto G4 profile, 4x CPU throttle, 1.6 Mbps / 150 ms network) the five live pages with most impressions in the 2 Dec Make read: does-medi…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T02:39Z",
-     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
-     "key": "frontier-f138",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "Read 3 Dec 2026: evlrc.org (Evanston Lighthouse Rotary Club) home and Speakers pages: weekly Tuesday programs; 11 listed for 8 Dec 2026 to 27 Apr 2027, mostly City of Evanston, city boards and local groups, none on aging, caregiving or senior services; membership open to 'service-oriented residents and workers of the …",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
