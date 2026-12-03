@@ -14893,9 +14893,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T20:02Z",
+   "utc": "2026-12-03T20:03Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 119,
+   "productive_min": 120,
    "deliverables": [
     "publish_pr:PR #169",
     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
@@ -20834,6 +20834,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T20:03Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f478",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: read GOV.UK Design System question pages ('allow users to answer I do not know or I'm not sure if they are valid'; back link at top), check answers, confirmation pages. Live as.js: 25 answer labels, none 'not sure', though adult children answer for parents; back-button gap already ACQ-522; result already l…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-03T20:02Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f477",
@@ -22466,17 +22477,6 @@
      "candidates": 1,
      "added": 0,
      "result": "3 Dec 2026: reviewed S12 (Berger's six principles; trigger post texts drafted), S13 (sibling share line under a 30-day test) and F66 (Pew); the levers word-of-mouth research names are applied or under test, and S12 found the group, not the wording, moved results. No new change without spoiling the tests. Drop. Note op…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T10:39Z",
-     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
-     "key": "frontier-f325",
-     "avenue": "frontier",
-     "lane": "search",
-     "candidates": 0,
-     "added": 0,
-     "result": "3 Dec 2026: read Search Console Help on impressions, clicks and position (impression counted when the link is on the loaded results page, scrolled or not; position = topmost per query, averaged). The scoreboard's impression-weighted average and PJ01's page-row position read the numbers as Google defines them. Clean; s…",
      "verdict": "drop"
     }
    ],
@@ -31494,9 +31494,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'one thing per page' and 'question pages' appear in no question and no note in ops/strategy (contents checked); F286 read GOV.UK content design (titles and summaries), not its form and question patterns.",
      "output": "A task for one fix outside the form, or 'not applied' with the reason.",
      "why": "The assessment is the last step before the result and the optional tour request; patterns tested on millions of users cut drop-off.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T19:58Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T20:03Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 0,
+     "result": "3 Dec 2026: read GOV.UK Design System question pages ('allow users to answer I do not know or I'm not sure if they are valid'; back link at top), check answers, confirmation pages. Live as.js: 25 answer labels, none 'not sure', though adult children answer for parents; back-button gap already ACQ-522; result already lists answers. A design-note-then-PR task for 'I'm not sure' was rejected by the gate (score 1.33 < 2.00), accepted. Reopen on measured drop-off at a question or a family saying they could not answer. Note ops/strategy/F478-govuk-question-pages.md."
     },
     {
      "id": "F479",
@@ -31556,6 +31561,18 @@
      "why": "A worried adult child arriving at the assessment is in a similar state of mind; how a calm-focused company lowers the first step may apply.",
      "status": "open",
      "added_utc": "2026-12-03T20:02Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F484",
+     "priority": 3,
+     "lever": "teacher: Mark Schaefer, Marketing Rebel…",
+     "question": "LEARN. TEACHER (Mark Schaefer's own blog posts at businessesgrow.com on 'Marketing Rebellion' and the 'most human company wins', in his words). He argues most buying decisions now start with word of mouth and that a business earns it by acting like a person, not an advertiser. Our outreach and posts are signed by Joseph. Is there one honest way, within our limits, for the guide to be more visibly human (for example a short, true line in a ready post about why he built it, already stated elsewhere) and which ready text would carry it without changing the disclosure?",
+     "evidence": "Keyword search 3 Dec 2026: 'schaefer' and 'marketing rebellion' appear in no question and no note in ops/strategy (contents checked).",
+     "output": "One ready post text edited (old text kept, disclosure unchanged), or 'not applied' with the reason.",
+     "why": "REACH: people pass on what a person they trust made; a guide that reads like an institution is passed on less.",
+     "status": "open",
+     "added_utc": "2026-12-03T20:03Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
     }
    ],
