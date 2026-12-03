@@ -144,3 +144,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F258 (3 Dec 2026): ILAO first screen ('What do I need first?'); act: task ACQ-475 for the advance directive guide.
 - F256 (3 Dec 2026): hearing care clinics and HLAA North Shore; watch (no resource list or suggestion route; HLAA meetings a later talk venue).
 - F259 (3 Dec 2026): Surgeon General isolation advisory; watch (hhs.gov 403 from this environment).
+- F255 (3 Dec 2026): Parkinson's Foundation on planning for more care; watch (no measured demand; groups have no published route).
