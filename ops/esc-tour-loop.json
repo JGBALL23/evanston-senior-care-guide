@@ -12004,6 +12004,57 @@
    },
    "done_utc": "2026-12-03T00:49Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-441",
+   "task": "Scout SC3 (Our own numbers): What do the site's own records point to that is not on the map? Evidence: cloud.json scoreboard (daily rows, per-tag), the Make Search Console read of 2 Dec 2026 (period 2-29 Nov), referring sites, replies and auto-replies.",
+   "workstream": "discovery",
+   "lane": "discovery",
+   "scout": "SC3",
+   "source": "followup",
+   "key": "scout:SC3:20261203",
+   "priority": 2,
+   "evidence": "SC3 next_due_utc 2026-12-03T02:10Z (within the 30-minute grace at 01:41Z); no open map items; ready queue empty (status 2026-12-03T01:41Z). New since its last run: Make Search Console read 2 Dec 20:11Z (2,461 impressions, 8 clicks).",
+   "expected_tour_acquisition_value": "Turns the site's own measured visitors, referrers and search queries into new map items that reach Evanston and North Shore families near a senior-living decision.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "Every candidate has a data row or source URL and a gate result; passing candidates are open map items; SC3 last_run_utc, next_due_utc, last_result and interval_days updated; one line in discovery.log.",
+   "status": "done",
+   "found_utc": "2026-12-03T01:42Z",
+   "result": "SC3 run 3 Dec 2026. Read cloud.json scoreboard daily rows 25 Nov-2 Dec (genuine visitors 0-10 a day, almost all from Facebook post tags; 0 tour requests), metrics.per_tag, outreach_watch (0 org replies in 13 threads; inspect-log 3 Dec clean), the Make Search Console read of 2 Dec (2,461 impressions, 8 clicks, avg position 32.3) and main titles of the guides it names. Candidates: (1) Medicare/assisted-living cluster on does-medicare-pay-for-senior-care (1,239 impr, 0 clicks): owned by PJ01, measuring #96. (2) Illinois advance directive/medical POA queries (about 60 impr, positions 23-95): title already rewritten (ACQ-320) and page audited (ACQ-113/115); measure first. (3) 'illinois assisted living ombudsman' (7 impr): answered by illinois-care-facility-complaint and the move-out guide. (4) 'assisted living cost evanston il' (14 impr, pos 74): PJ06 and I06a hold it. (5) 'what is a uai screening': Virginia instrument, dropped 2 Dec. (6) Referrers: Facebook tags and Google only, nothing new. 0 passed the gate (none new), 0 reopened. Two empty runs in a row: interval 7 -> 14 days.",
+   "verdicts": [
+    {
+     "target": "medicare-al-cluster",
+     "verdict": "DROP",
+     "why": "on map: PJ01 measuring #96"
+    },
+    {
+     "target": "advance-directive-queries",
+     "verdict": "DROP",
+     "why": "title changed by ACQ-320 within 28 days; measure first"
+    },
+    {
+     "target": "al-ombudsman-query",
+     "verdict": "DROP",
+     "why": "answered by live complaint and move-out guides"
+    },
+    {
+     "target": "evanston-cost-query",
+     "verdict": "DROP",
+     "why": "PJ06 and I06a"
+    },
+    {
+     "target": "new-referrers",
+     "verdict": "DROP",
+     "why": "none observed"
+    }
+   ],
+   "deliverable": {
+    "type": "verdict",
+    "ref": "opportunity_map/discovery/scouts[id=SC3]"
+   },
+   "lesson": "The 2 Dec read had already been mined by three explorations the same night; a scout due right after should start from their results.",
+   "done_utc": "2026-12-03T01:43Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -12014,7 +12065,7 @@
   "picked": "none worked; ACQ-396 still waiting_on_owner (alz.org host decision)",
   "why": "Worked: inspected Gmail (clean), explored quality and search avenues, nothing new qualified; stopped: no-worthwhile-work; resume: SC3 at 02:10Z, package cut 05:00Z, live-page window 06:00Z"
  },
- "last_verified_action": "ACQ-439 done 2026-12-03T00:49Z: Independent reader (agent in cse_014eaiSdei4zfJPK3orpgSSv) checked both sentences commit 6226e1f changed (PR #153): quotecheck 11/11 FOUND, 3/3 pages read; bot…",
+ "last_verified_action": "ACQ-441 done 2026-12-03T01:43Z: SC3 run 3 Dec 2026. Read cloud.json scoreboard daily rows 25 Nov-2 Dec (genuine visitors 0-10 a day, almost all from Facebook post tags; 0 tour requests), metr…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -12703,10 +12754,10 @@
      "name": "Our own numbers",
      "question": "What do the site's own records point to that is not on the map?",
      "evidence": "The scoreboard in ops/cloud.json, per-tag results, referring sites not seen before, the weekly Search Console read once the session operator records it, replies and auto-replies.",
-     "interval_days": 7,
-     "last_run_utc": "2026-11-26T01:55Z",
-     "next_due_utc": "2026-12-03T02:10Z",
-     "last_result": "ACQ-142 (26 Nov): 6 candidates from cloud.json scoreboard, per-tag results, Make Search Console read 25 Nov 20:35Z and outreach_watch; 0 passed the gate (all already on the map or national/low decision-stage), 0 reopened."
+     "interval_days": 14,
+     "last_run_utc": "2026-12-03T01:43Z",
+     "next_due_utc": "2026-12-17T01:43Z",
+     "last_result": "ACQ-441 (3 Dec): 5 candidates from scoreboard, per-tag, Make Search Console read 2 Dec 20:11Z and outreach_watch; 0 passed (all on the map or awaiting measurement), 0 reopened; second empty run, interval 14."
     },
     {
      "id": "SC4",
@@ -12793,7 +12844,8 @@
     "2026-11-22T21:40Z SC6 new kinds of channel (ACQ-034): 6 routes from comparable guides elsewhere, 1 passed the gate (D14 public-access cable, WATCH on D8), 0 reopened; interval 30->15, next due 2026-12-07.",
     "2026-11-26T01:55Z SC3 our own numbers (ACQ-142): 6 candidates (Medicare/assisted-living query cluster, VA caregiver queries, local 'assisted living cost evanston il', referrers, per-tag yield, replies); 0 passed the gate, 0 reopened; interval 7, next due 2026-12-03.",
     "2026-11-29T16:50Z SC5 Recheck (ACQ-261): reopened C1, C2; S5 done; S6, S2, R1 updated; interval 7 -> 3.5 days",
-    "2026-11-29T21:48Z SC4 calendar (ACQ-291): window to 28 Jan 2027; 5 candidates (EPL dementia caregiver group 15 Dec, Levy Lecture/Longevity winter series, Alzheimer's Assoc. Illinois community talks, evanstonmade.org and Patch event calendars), 0 passed the gate, 0 reopened; interval 7 (first empty run after an adding one), next due 2026-12-06T21:48Z."
+    "2026-11-29T21:48Z SC4 calendar (ACQ-291): window to 28 Jan 2027; 5 candidates (EPL dementia caregiver group 15 Dec, Levy Lecture/Longevity winter series, Alzheimer's Assoc. Illinois community talks, evanstonmade.org and Patch event calendars), 0 passed the gate, 0 reopened; interval 7 (first empty run after an adding one), next due 2026-12-06T21:48Z.",
+    "2026-12-03T01:43Z SC3 (ACQ-441): 5 candidates, 0 passed, 0 reopened; interval 7->14."
    ]
   }
  },
@@ -12863,8 +12915,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSce753Rmr1hbzy5jyE",
-   "utc": "2026-12-03T01:42Z",
-   "since_utc": "2026-12-03T01:42Z"
+   "utc": "2026-12-03T01:43Z",
+   "since_utc": "2026-12-03T01:42Z",
+   "productive_min": 0,
+   "deliverables": [
+    "verdict:opportunity_map/discovery/scouts[id=SC3]"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-02T17:13Z"
