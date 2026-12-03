@@ -12662,8 +12662,8 @@
     "lane": "build",
     "class": "North Shore town landing pages (Skokie, Lincolnwood, Wilmette, Winnetka, Glenview, Northbrook, Rogers Park, Edgewater)",
     "status": "watch",
-    "note": "27 Nov (frontier F06, worker cse_014eaiSbgkYkmzevMK2yQoyV): results for assisted living <town> and <town> cost are all referral directories; no independent official-source explainer. But a town page under PRIMARY_HOSTS could cite only IDPH and CareScout (a keyword variant of /assisted-living-evanston/), township and village sites are not allowed hosts, and Search Console shows no query naming these towns. Report: drafts e514821 research/north-shore-town-pages.md. Reopen when SC shows a query naming one of these towns, or the owner approves township/village hosts; then one North Shore page, Niles Township towns first.",
-    "checked_utc": "2026-11-27T18:36Z"
+    "note": "27 Nov (frontier F06, worker cse_014eaiSbgkYkmzevMK2yQoyV): results for assisted living <town> and <town> cost are all referral directories; no independent official-source explainer. But a town page under PRIMARY_HOSTS could cite only IDPH and CareScout (a keyword variant of /assisted-living-evanston/), township and village sites are not allowed hosts, and Search Console shows no query naming these towns. Report: drafts e514821 research/north-shore-town-pages.md. Reopen when SC shows a query naming one of these towns, or the owner approves township/village hosts; then one North Shore page, Niles Township towns first. | 2026-12-03 (F168, Google spam policies): when this reopens, a town page is built only with facts specific to that town from its own official sources (its senior services office, township programs, local numbers); never /assisted-living-evanston/ with the name changed, because Google's doorway policy names 'pages targeted at specific regions or cities that funnel users to one page'. ops/strategy/F168-google-spam-policies.md",
+    "checked_utc": "2026-12-03T05:08Z"
    },
    {
     "id": "R11",
@@ -13128,9 +13128,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSen4rNcMdnXbztr96W",
-   "utc": "2026-12-03T05:07Z",
+   "utc": "2026-12-03T05:08Z",
    "since_utc": "2026-12-03T03:57Z",
-   "productive_min": 7,
+   "productive_min": 9,
    "deliverables": [
     "map_item:S2, R1, SC5",
     "verification:main b7e3a41",
@@ -18680,6 +18680,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-03T05:08Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "key": "frontier-f168",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: Google's spam policies (scaled content abuse, scraping, doorway, thin affiliation), its guidance on generative AI content (updated 1 Dec 2026) and the 2023 AI-content FAQ. Byline (named author, AI disclosure, /sourcing/ link) matches the Who/How/Why guidance; the reader and duplicate rules are the val…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T05:07Z",
      "run": "cse_014eaiSen4rNcMdnXbztr96W",
      "key": "frontier-f167",
@@ -20302,17 +20313,6 @@
      "candidates": 2,
      "added": 1,
      "result": "Read 2 Dec 2026: Peck Ritchey (home, /elder-law/, /law-resource-center/), Jeffrey P. Story (/elder-law/, /resources/), Pestinger Law (/elder-law/), IL Dept on Aging Legal Assistance page. Firms explain little (no look-back figure, no Life Plan contracts) and ask for a consultation by phone/form; Story's /resources/ is…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-02T00:54Z",
-     "run": "cse_014eaiSeWykTqPsLkD6sXCTZ",
-     "key": "frontier-f35",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 2 Dec 2026: ALA RUSA \"Guidelines for Behavioral Performance of Reference and Information Service Providers 2023\" (PDF from ala.org), sections 1-6 and Appendix A. Applied to /guides/does-medicare-pay-for-senior-care/ (781 impressions, 0 clicks, GSC read 25 Nov): its likely real question (how the family pays) is th…",
      "verdict": "watch"
     }
    ],
@@ -24079,10 +24079,15 @@
      "evidence": "Byline live since 1 Dec on every guide; 66 guides built in about five weeks; no note has read Google's spam policies.",
      "output": "Note; one change by review PR if a real risk is found, or 'nothing to apply'.",
      "why": "A manual action or a site-wide demotion would erase all search reach.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T03:24Z",
      "added_by": "cse_014eaiSd49BhSq5BA8C72iLR",
-     "not_before_utc": "2026-12-03T05:00Z"
+     "not_before_utc": "2026-12-03T05:00Z",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T05:08Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "added": 0,
+     "result": "Read 3 Dec 2026: Google's spam policies (scaled content abuse, scraping, doorway, thin affiliation), its guidance on generative AI content (updated 1 Dec 2026) and the 2023 AI-content FAQ. Byline (named author, AI disclosure, /sourcing/ link) matches the Who/How/Why guidance; the reader and duplicate rules are the value-adding review the policy turns on. Script over main: every figure in title, meta description and og:description of all 65 guides is in the page body (0 issues). One risk found in a plan: North Shore town pages (T2) would fit the doorway pattern if copied; T2's note now require…"
     },
     {
      "id": "F169",
