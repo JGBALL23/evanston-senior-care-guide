@@ -13276,9 +13276,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSen4rNcMdnXbztr96W",
-   "utc": "2026-12-03T05:44Z",
+   "utc": "2026-12-03T05:45Z",
    "since_utc": "2026-12-03T03:57Z",
-   "productive_min": 56,
+   "productive_min": 57,
    "deliverables": [
     "map_item:S2, R1, SC5",
     "verification:main b7e3a41",
@@ -13288,8 +13288,8 @@
     "research_report:ops/research/resource-lists-2026-12-03.md"
    ],
    "current": {
-    "what": "explore:frontier:F219",
-    "since_utc": "2026-12-03T05:44Z"
+    "what": "explore:frontier:F220",
+    "since_utc": "2026-12-03T05:45Z"
    }
   },
   "monitor": {
@@ -18834,6 +18834,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T05:45Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "key": "frontier-f219",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: Lutheran Social Services of Illinois home and 'Home-Based Care for Seniors' pages (lssi.org/services/senior-services/): non-medical home care (personal care, housekeeping, meals, companionship, respite in some locations), sent to a separate home care site; no Evanston, Skokie or Cook County location n…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T05:44Z",
      "run": "cse_014eaiSen4rNcMdnXbztr96W",
      "key": "frontier-f218",
@@ -20459,17 +20470,6 @@
      "candidates": 1,
      "added": 1,
      "result": "2 Dec 2026: HFS Medicaid Customer Guide apply and manage pages read: 'There is no penalty for applying, even if you are not found eligible.'; ABE.Illinois.gov is the official application site. Live guide illinois-medicaid-long-term-care names neither. Queued ACQ-421 (from 4 Dec). Note ops/strategy/F81-hfs-medicaid-cus…",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-02T06:36Z",
-     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
-     "key": "frontier-f80",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 1,
-     "result": "2 Dec 2026: VA 'Making Decisions: Current Care Planning' read: Patient Priorities Care, a self-directed guide for veterans and caregivers to identify 'What Matters' and care preferences, one-page summary. VA guides on the site don't point to it. Queued ACQ-420 (priority 3, from 4 Dec). Note ops/strategy/F80-va-making-…",
      "verdict": "act"
     }
    ],
@@ -25108,9 +25108,14 @@
      "evidence": "Faith-based agencies read so far: CJE (drop), Catholic Charities (drop); LSSI not read.",
      "output": "A verdict (act with one prepared text, watch or drop).",
      "why": "Faith-based agencies' care coordinators meet families when a parent can no longer live alone.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T05:42Z",
-     "added_by": "cse_014eaiSen4rNcMdnXbztr96W"
+     "added_by": "cse_014eaiSen4rNcMdnXbztr96W",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T05:45Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "added": 0,
+     "result": "Read 3 Dec 2026: Lutheran Social Services of Illinois home and 'Home-Based Care for Seniors' pages (lssi.org/services/senior-services/): non-medical home care (personal care, housekeeping, meals, companionship, respite in some locations), sent to a separate home care site; no Evanston, Skokie or Cook County location named, no caregiver resource list, no route for outside resources. DROP: a home-care provider, the class R4/R5 dropped (providers, not referrers of information)."
     },
     {
      "id": "F220",
