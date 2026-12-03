@@ -481,6 +481,26 @@
    "note": "Held to a 5 Dec live-page slot (3 and 4 Dec slots already held by ACQ-417 to ACQ-424).",
    "score": 4.0,
    "found_utc": "2026-12-03T00:40Z"
+  },
+  {
+   "id": "ACQ-440",
+   "task": "Recommended addition to the live guide illinois-benefit-access-program (reader check of 3 Dec 2026, ops/reviews/live/illinois-benefit-access-program.md): in the help paragraph, add the Department's Benefit Access page lines under 'For Information or Help Applying' ('Visit a local office of the following: Senior Health Assistance Program or Area Agency on Aging' and 'Have your Social Security number ready when you call'), for a parent who cannot apply online. Branch from main after #153 merges (or on #153's branch while it is open, then one reader check of every sentence changed since the last verified text). Quotation checker FOUND; reader-checked.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "improve:bap-help-applying",
+   "priority": 2,
+   "evidence": "Reader check 3 Dec 2026 on PR #153; ilaging.illinois.gov/benefitsaccess.html read 3 Dec 2026",
+   "expected_tour_acquisition_value": "the page with the most search clicks gives a parent who cannot apply online a way to get help, so the family keeps using the guide",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "commit with the addition on a review PR, build and suites pass, quotation FOUND, reader check verified",
+   "status": "waiting_on_data",
+   "not_before_utc": "2026-12-05T06:00Z",
+   "note": "Held to a 5 Dec live-page slot.",
+   "found_utc": "2026-12-03T00:49Z"
   }
  ],
  "completed": [
@@ -11959,6 +11979,31 @@
    },
    "lesson": "When a citation host blocks a line (ACQ-396 alz.org), check whether an allowed host already in SRC covers the same family need.",
    "done_utc": "2026-12-03T00:31Z"
+  },
+  {
+   "id": "ACQ-439",
+   "task": "Verify the sentences commit 6226e1f on branch claude/bap-apply-link changed in the page illinois-benefit-access-program (PR #153) by an independent reader",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-benefit-access-program:6226e1f",
+   "priority": 1,
+   "evidence": "PR #153, commit 6226e1f (F119 fix)",
+   "expected_tour_acquisition_value": "quality gate before the fix enters the package",
+   "impact": 2,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-03T00:47Z",
+   "result": "Independent reader (agent in cse_014eaiSdei4zfJPK3orpgSSv) checked both sentences commit 6226e1f changed (PR #153): quotecheck 11/11 FOUND, 3/3 pages read; both sentences same scope as the Department's Benefit Access page (Income Requirements; Important Notes); link 200. Corrections verified. Recommended addition (help paragraph: local SHAP or Area Agency on Aging office; have the Social Security number ready) queued as ACQ-440 for a live-page slot. Note: the Department's Apply Now button redirects automated clients to its home page; the guide links the program page, which works.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-benefit-access-program.md; PR #153 6226e1f"
+   },
+   "done_utc": "2026-12-03T00:49Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -11969,7 +12014,7 @@
   "picked": "ACQ-436 done, ACQ-437 done",
   "why": "Worked: PR #152 (memory care guide: local dementia support, reader verified); 6 frontier answers (F110, F112, F113, F99 drop; F111, F97 watch, sites refuse this environment)"
  },
- "last_verified_action": "ACQ-436 done 2026-12-03T00:31Z: PR #152 against main (claude/memory-care-local-support, head 2a0fd3b): new section on illinois-memory-care-assisted-living pointing Evanston families to the Ci…",
+ "last_verified_action": "ACQ-439 done 2026-12-03T00:49Z: Independent reader (agent in cse_014eaiSdei4zfJPK3orpgSSv) checked both sentences commit 6226e1f changed (PR #153): quotecheck 11/11 FOUND, 3/3 pages read; bot…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -12818,9 +12863,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdei4zfJPK3orpgSSv",
-   "utc": "2026-12-03T00:40Z",
+   "utc": "2026-12-03T00:50Z",
    "since_utc": "2026-12-03T00:33Z",
-   "productive_min": 7
+   "productive_min": 10,
+   "deliverables": [
+    "verification:ops/reviews/live/illinois-benefit-access-program.md; PR #153 6226e1f"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-02T17:13Z"
@@ -17763,9 +17811,10 @@
     "plan_cooldown_hours": 72,
     "open_prs": [
      127,
-     151
+     151,
+     153
     ],
-    "owner_open": 2,
+    "owner_open": 3,
     "cooldown_until_utc": "2026-12-05T17:38Z",
     "last_planned_utc": "2026-12-02T17:38Z",
     "last_plan_result": "Crawled the live site 2 Dec: sitemap 200 with 68 URLs, every page 200, every internal link (15 outside the sitemap) 200; Netlify 404s in the window were scanners (wp-admin, xmlrpc) and one /contact/ and /llms.txt probe; repository suites all pass on main + #150; check-citations with #151: only trul…"
@@ -18295,6 +18344,17 @@
    "exhausted_until_utc": "",
    "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-03T00:50Z",
+     "run": "cse_014eaiSdei4zfJPK3orpgSSv",
+     "key": "frontier-f119",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 3,
+     "added": 1,
+     "result": "Read 3 Dec 2026: cxl.com heuristic-analysis article and CRO overview. Walked home, Benefit Access guide and Medicare guide on iPhone 13 (main 2b35400 served locally), scored per CXL. Severity 3: Benefit Access guide says online only but linked the Department only in sources: fixed in PR #153 (6226e1f), reader-verified…",
+     "verdict": "act"
+    },
     {
      "utc": "2026-12-03T00:40Z",
      "run": "cse_014eaiSdei4zfJPK3orpgSSv",
@@ -19913,16 +19973,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 1 Dec 2026: cloud.json Make Search Console read of 25 Nov (period 26 Oct-22 Nov, no newer read): /guides/does-medicare-pay-for-senior-care/ holds 781 of 1,242 impressions, 0 clicks, average position 32.5, across ~30 'does medicare pay/cover assisted living' variants. Live page fetched today: title 'Does Medicare …"
-    },
-    {
-     "utc": "2026-12-01T00:39Z",
-     "run": "cse_014eaiScuDv1EG1vhDfU1Vce",
-     "key": "needs-medicaid-renewal-parent-in-nursing-home-illinois",
-     "avenue": "needs",
-     "lane": null,
-     "candidates": 3,
-     "added": 0,
-     "result": "Needs avenue, 1 Dec 2026. Compared the h1 of every guide on main (54) and drafts, DEMAND.md Open (2) and Done, the open PRs (#106 who to call, #109 respite, #112 printable) and the queue (ACQ-118 rate increase, ACQ-212 tax deduction, ACQ-329 paying for memory care) against three candidate needs. (1) Hospice while livi…"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -22857,9 +22907,14 @@
      "evidence": "README lists 'Conversion research as CXL teaches it' as not yet a question; cloud.json metrics per_tag and scoreboard daily rows give the most visited pages.",
      "output": "Note; one fix review PR (BUILD WHAT YOU FIND, within the 6-a-day fix limit) or 'nothing to apply' with the rule that stops it.",
      "why": "LEARN.md step 5 (TEACHER); conversion is 15% of the time split.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T00:34Z",
-     "added_by": "cse_014eaiSdei4zfJPK3orpgSSv"
+     "added_by": "cse_014eaiSdei4zfJPK3orpgSSv",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T00:50Z",
+     "run": "cse_014eaiSdei4zfJPK3orpgSSv",
+     "added": 1,
+     "result": "Read 3 Dec 2026: cxl.com heuristic-analysis article and CRO overview. Walked home, Benefit Access guide and Medicare guide on iPhone 13 (main 2b35400 served locally), scored per CXL. Severity 3: Benefit Access guide says online only but linked the Department only in sources: fixed in PR #153 (6226e1f), reader-verified (ACQ-439); addition queued ACQ-440. Guides ending in the assessment is design, not fault; home/Medicare items already open (S07/S20). ops/strategy/F119-cxl-heuristic-analysis.md"
     },
     {
      "id": "F120",
