@@ -601,6 +601,25 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-03T06:42Z",
    "note": "3 Dec 2026: today's three live-page slots are used; takes a later slot (4 Dec has ACQ-464 and ACQ-465 first)."
+  },
+  {
+   "id": "ACQ-475",
+   "task": "Live guide illinois-advance-directive-power-of-attorney: add a short 'Before you fill in the form: what to have ready' list next to where the guide sends readers for the free state forms, built only from the Illinois statutory short form Power of Attorney for Health Care and the IDPH/IDoA advance directive pages (allowed *.illinois.gov hosts; fetch and read each), as a small tested review pull request against main from claude/advance-directive-what-to-have-ready. Do not change the title or description (changed by PR #118, under measurement).",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "improve:advance-directive-what-to-have-ready",
+   "evidence": "Make Search Console read 2 Dec 2026 (2-29 Nov): guide 94 impressions, 0 clicks, position 46.5; queries 'advance directive form illinois' 10 at 66.9, 'medical power of attorney illinois' 13 at 23.6, 'illinois advance directive' 10 at 92.0. F258 (3 Dec 2026): Illinois Legal Aid Online's Power of Attorney for Health Care page (reviewed 17 Nov 2025, revised 21 Sep 2026) puts 'What do I need first?' (agent and successor names and contact, when the agent starts, what the agent should do) and the documents produced on the first screen; our guide has no such list. ILAO itself is not an allowed citation host, so the list must come from the state's own form.",
+   "expected_tour_acquisition_value": "A searcher who wants the form gets the next step answered on our page, which raises clicks from a query family with impressions and no clicks and keeps families on the guide that bridges to the assessment and tour section.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main open with the list sourced to illinois.gov pages, quotecheck FOUND for every quotation, all suites pass, and an independent reader verified the changed sentences; or a verdict that the state's form does not support such a list.",
+   "score": 4.5,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-03T08:17Z"
   }
  ],
  "completed": [
@@ -13751,9 +13770,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScmiioyvGKQtcMtwcp",
-   "utc": "2026-12-03T08:16Z",
+   "utc": "2026-12-03T08:17Z",
    "since_utc": "2026-12-03T08:12Z",
-   "productive_min": 3
+   "productive_min": 5
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
@@ -19405,9 +19424,20 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 12,
    "exhausted_max_hours": 96,
-   "exhausted_until_utc": "2026-12-03T19:13Z",
-   "empty_streak": 1,
+   "exhausted_until_utc": "",
+   "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-03T08:17Z",
+     "run": "cse_014eaiScmiioyvGKQtcMtwcp",
+     "key": "frontier-f258",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 1,
+     "result": "3 Dec 2026: read ILAO Power of Attorney for Health Care (Easy Form page, reviewed 17 Nov 2025) and its How-To page; our live guide's built HTML on main b7e3a41. Mechanism: 'What do I need first?' list before the form. Passed: ACQ-475 (what-to-have-ready list from the state's statutory form, review PR against main; tit…",
+     "verdict": "act"
+    },
     {
      "utc": "2026-12-03T08:16Z",
      "run": "cse_014eaiScmiioyvGKQtcMtwcp",
@@ -21039,17 +21069,6 @@
      "candidates": 1,
      "added": 1,
      "result": "Read 3 Dec 2026: cityofevanston.org Dementia Friendly Evanston Resources (rendered in a browser; memory cafes, support groups, adult day); search results for Evanston dementia caregiver groups (library and Community Resource Finder listings, not allowed hosts); main _dist for both memory care guides (no support-group,…"
-    },
-    {
-     "utc": "2026-12-03T00:19Z",
-     "run": "cse_014eaiSdG4YwCJNGLfCF2J8k",
-     "key": "frontier-f97",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "Tried 3 Dec 2026: roycemoreschool.org (home renders no links to a headless browser; /admissions 404; sitemap empty), chiaravalle.org (/admissions 403), nscds.org (403); a web search found only directory listings, not the schools' own visit pages. No school's own visit page could be read, so no mechanism was studied. W…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -26344,9 +26363,14 @@
      "evidence": "Make Search Console read of 2 Dec 2026: /guides/illinois-advance-directive-power-of-attorney/ 94 impressions, 0 clicks, position 46.5 (illinois advance directive 10 at 92.0, medical power of attorney illinois 13 at 23.6, advance directive form illinois 10 at 66.9).",
      "output": "A note; a review pull request against main for the live guide within the day's live-page limit, or a sentence for its next review round, or 'nothing to apply'.",
      "why": "A query family with measured impressions and no clicks; the pages Google ranks above ours show what a searcher expects.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T08:13Z",
-     "added_by": "cse_014eaiScmiioyvGKQtcMtwcp"
+     "added_by": "cse_014eaiScmiioyvGKQtcMtwcp",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T08:17Z",
+     "run": "cse_014eaiScmiioyvGKQtcMtwcp",
+     "added": 1,
+     "result": "3 Dec 2026: read ILAO Power of Attorney for Health Care (Easy Form page, reviewed 17 Nov 2025) and its How-To page; our live guide's built HTML on main b7e3a41. Mechanism: 'What do I need first?' list before the form. Passed: ACQ-475 (what-to-have-ready list from the state's statutory form, review PR against main; title/description untouched, changed by #118). Not passed: citing ILAO (not an allowed host). Note ops/strategy/F258-ilao-first-screen.md."
     },
     {
      "id": "F259",
