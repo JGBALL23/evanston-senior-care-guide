@@ -460,6 +460,27 @@
    "note": "After the 2 Dec package; live-page slots for 2 Dec used.",
    "score": 8.0,
    "found_utc": "2026-12-02T07:15Z"
+  },
+  {
+   "id": "ACQ-438",
+   "task": "Add one sourced passage to the live guide dementia-evaluation-parent-illinois (after the diagnosis section that already names the Northwestern Mesulam Center): the Mesulam Institute's free monthly virtual support groups for family members and care partners of people with primary progressive aphasia, frontotemporal dementia and younger-onset dementia, quoting 'There is no fee to participate' and saying each is joined after a brief telephone screening with its social work staff (link brain.northwestern.edu/care-and-support/support-groups.html; no staff names on our page). Review PR against main in a live-page slot, quotation checker FOUND, reader-checked.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-f118-mesulam-support-groups",
+   "priority": 3,
+   "evidence": "F118, 3 Dec 2026: brain.northwestern.edu care-and-support and support-groups pages read (three monthly virtual groups, social-work facilitated, no fee, telephone screening); the live guide names the centre only for diagnosis (main 2b35400). ops/strategy/F118-mesulam-family-pages.md",
+   "expected_tour_acquisition_value": "the family that just got a dementia diagnosis, the step before a memory-care decision, gets a free local next step from the page, which keeps the guide in use until the move",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the passage, build and every suite pass, quotation FOUND, reader check verified, number in the lane's open_prs",
+   "status": "waiting_on_data",
+   "not_before_utc": "2026-12-05T06:00Z",
+   "note": "Held to a 5 Dec live-page slot (3 and 4 Dec slots already held by ACQ-417 to ACQ-424).",
+   "score": 4.0,
+   "found_utc": "2026-12-03T00:40Z"
   }
  ],
  "completed": [
@@ -12797,9 +12818,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdei4zfJPK3orpgSSv",
-   "utc": "2026-12-03T00:39Z",
+   "utc": "2026-12-03T00:40Z",
    "since_utc": "2026-12-03T00:33Z",
-   "productive_min": 6
+   "productive_min": 7
   },
   "monitor": {
    "last_utc": "2026-12-02T17:13Z"
@@ -18275,6 +18296,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T00:40Z",
+     "run": "cse_014eaiSdei4zfJPK3orpgSSv",
+     "key": "frontier-f118",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 1,
+     "result": "Read 3 Dec 2026: brain.northwestern.edu home, Get Care & Support, Support Groups, Community Partners. Free monthly virtual family groups (PPA, FTD, younger-onset; social-work facilitated; no fee; phone screening) not on any live page; the dementia-evaluation guide names the centre for diagnosis only. Added ACQ-438 (so…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T00:39Z",
      "run": "cse_014eaiSdei4zfJPK3orpgSSv",
      "key": "frontier-f117",
@@ -19891,16 +19923,6 @@
      "candidates": 3,
      "added": 0,
      "result": "Needs avenue, 1 Dec 2026. Compared the h1 of every guide on main (54) and drafts, DEMAND.md Open (2) and Done, the open PRs (#106 who to call, #109 respite, #112 printable) and the queue (ACQ-118 rate increase, ACQ-212 tax deduction, ACQ-329 paying for memory care) against three candidate needs. (1) Hospice while livi…"
-    },
-    {
-     "utc": "2026-12-01T00:38Z",
-     "run": "cse_014eaiScuDv1EG1vhDfU1Vce",
-     "key": "quality-audit-live-money-management-program",
-     "avenue": "quality",
-     "lane": null,
-     "candidates": 1,
-     "added": 1,
-     "result": "Accuracy audit of the live guide illinois-money-management-program (main 71be59e). Read 1 Dec 2026: IDoA Money Management page, IDoA IVMMP Agency List PDF (FY27, 22 October 2026, still the linked copy), IDoA residents' rights brochure ltc-resrights.pdf, IDoA home page. quotecheck 13/13 FOUND. Every program, eligibilit…"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -22818,9 +22840,14 @@
      "evidence": "PR #152 (memory care guide, local dementia support) is in the 3 Dec package; F77 read an academic medical centre's discharge pages, not its dementia center; ACQ-396 waits on an Alzheimer's Association host decision.",
      "output": "A verdict (act with one prepared handoff or a sourced line for a live page within the day's limits, watch or drop).",
      "why": "LEARN.md: reach every second cycle; memory care families are a decision-stage segment.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T00:34Z",
-     "added_by": "cse_014eaiSdei4zfJPK3orpgSSv"
+     "added_by": "cse_014eaiSdei4zfJPK3orpgSSv",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T00:40Z",
+     "run": "cse_014eaiSdei4zfJPK3orpgSSv",
+     "added": 1,
+     "result": "Read 3 Dec 2026: brain.northwestern.edu home, Get Care & Support, Support Groups, Community Partners. Free monthly virtual family groups (PPA, FTD, younger-onset; social-work facilitated; no fee; phone screening) not on any live page; the dementia-evaluation guide names the centre for diagnosis only. Added ACQ-438 (sourced passage, review PR in the 5 Dec live-page slot). Printable reach route: none published (partners are South Side and statewide; partnership via a staff coordinator). ops/strategy/F118-mesulam-family-pages.md"
     },
     {
      "id": "F119",

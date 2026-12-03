@@ -136,3 +136,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F115 Made to Stick on post texts (3 Dec 2026): act. Cost post for Highland Park now leads with one monthly figure, the survey's own unit; OEP text already sticky. ops/strategy/F115-made-to-stick.md
 - F116 Professional care managers (3 Dec 2026): drop. ALCA has no route for outside resources; local practices reachable only by a call. ops/strategy/F116-aging-life-care.md
 - F117 Newsjacking (3 Dec 2026): act. Winter weather was the one December moment with no text; the falls post now goes out on the first winter advisory. ops/strategy/F117-newsjacking.md
+- F118 Mesulam Institute family pages (3 Dec 2026): act. Free monthly family support groups for rarer dementias; ACQ-438 adds them to the live dementia guide (5 Dec slot). ops/strategy/F118-mesulam-family-pages.md
