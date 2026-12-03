@@ -14665,9 +14665,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T19:06Z",
+   "utc": "2026-12-03T19:07Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 56,
+   "productive_min": 57,
    "deliverables": [
     "publish_pr:PR #169",
     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
@@ -20606,6 +20606,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T19:07Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f422",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 3,
+     "added": 0,
+     "result": "3 Dec 2026: read nkfi.org Resource List, Find Support, Patients and Families, Healthcare Professionals, Insurance and Finance (curl): national, disease-specific links (kidney orgs, financial funds, transplant centers, advocacy); no local or aging resources, no invitation to suggest. Dialysis centers: DaVita clinics in…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T19:06Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f420",
@@ -22236,16 +22247,6 @@
      "added": 1,
      "result": "3 Dec 2026: read Google Search Central SEO Starter Guide ('Link to relevant resources', 'Write good link text'); main b7e3a41 _dist: the Medicare guide (1,239 of 2,461 impressions, 2 Dec Make read) links to the cost guide but not to /assisted-living-evanston/ (5 inbound pages, 10 impressions) or the nursing homes page…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T08:55Z",
-     "run": "cse_014eaiSbJiEERrLNmhbrTeCx",
-     "key": "needs-incontinence-supplies-who-pays",
-     "avenue": "needs",
-     "lane": null,
-     "candidates": 3,
-     "added": 1,
-     "result": "3 Dec 2026: Google suggestions read for 'does medicare cover incontinence' (10), 'medicaid incontinence supplies illinois' (6) and 'elderly parent incontinence' (8); grep of main and drafts: no guide mentions incontinence, medication management or sundowning. Official pages located: medicare.gov/coverage/incontinence-…"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -30310,9 +30311,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'kidney' appears in no question or note; 'dialysis' appears only in passing (one note), never as a studied source.",
      "output": "An organization added to the referral map, one email text for the operator, or 'not applied'.",
      "why": "REACH: older dialysis patients come three times a week, and their families meet a social worker as care needs grow.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T18:58Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T19:07Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 0,
+     "result": "3 Dec 2026: read nkfi.org Resource List, Find Support, Patients and Families, Healthcare Professionals, Insurance and Finance (curl): national, disease-specific links (kidney orgs, financial funds, transplant centers, advocacy); no local or aging resources, no invitation to suggest. Dialysis centers: DaVita clinics in Evanston seen only via state job postings; davita.com treatment page national, no local resource list; social workers are individual staff (no published route). Nothing applied. Reopen if NKFI or a dialysis provider publishes a local or caregiving resource list that invites sugg…"
     },
     {
      "id": "F423",
@@ -30372,6 +30378,18 @@
      "why": "REACH: an email that is not opened cannot be passed on; 0 replies so far.",
      "status": "open",
      "added_utc": "2026-12-03T19:06Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F428",
+     "priority": 3,
+     "lever": "company: Little Free Library, what stew…",
+     "question": "LEARN. COMPANY (Little Free Library, the nonprofit's own public pages: its FAQ, steward guidance and map/listing rules on littlefreelibrary.org, read as a neighbor). Evanston has many neighborhood book boxes. Do the organization's own pages say whether non-book items such as free flyers or printed community information may be left, who decides (the steward), and do they publish any guidance against advertising? Answer from its pages only; nothing is placed anywhere.",
+     "evidence": "Keyword search 3 Dec 2026: 'little free' appears in no question and no note in ops/strategy (contents checked); the who-to-call printable has been offered only to organizations by email.",
+     "output": "A dated rule line in ops/strategy/inspect-log.md or INSPECT.md (allowed or not, and on whose say), a task, or 'not applied' with the reason.",
+     "why": "REACH: a printed sheet in a neighborhood box is passed on by strangers without any account or post; it only makes sense if the organization's own rules allow it.",
+     "status": "open",
+     "added_utc": "2026-12-03T19:07Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
     }
    ],
