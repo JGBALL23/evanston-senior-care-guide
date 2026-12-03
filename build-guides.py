@@ -475,6 +475,17 @@ SRC = {
                   'https://www.irs.gov/taxtopics/tc502'),
     "irs_p501": ('IRS \u2014 Publication 501 (2025), Dependents, Standard Deduction, and Filing Information',
                  'https://www.irs.gov/publications/p501'),
+    "medicare_incontinence": ('Medicare.gov \u2014 Incontinence supplies & adult diapers',
+                              'https://www.medicare.gov/coverage/incontinence-supplies-adult-diapers'),
+    "medicare_prosthetics": ('Medicare.gov \u2014 Prosthetic devices',
+                             'https://www.medicare.gov/coverage/prosthetic-devices'),
+    "medicare_supplies": ('Medicare.gov \u2014 Supplies',
+                          'https://www.medicare.gov/coverage/supplies'),
+    "hfs_591": ('Illinois HFS \u2014 Healthcare and Family Services Medical Programs (HFS 591)',
+                'https://hfs.illinois.gov/info/brochures-and-forms/brochures/hfs591.html'),
+    "hfs_m200": ('Illinois HFS \u2014 Handbook for Providers of Medical Equipment and Supplies, '
+                 'Chapter M-200 (PDF)',
+                 'https://hfs.illinois.gov/content/dam/soi/en/web/hfs/medicalproviders/handbooks/m200.pdf'),
 }
 
 
@@ -9647,6 +9658,136 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "incontinence-supplies-medicare-medicaid-illinois",
+        "bridge": ("Finding out who pays for the supplies is a separate question "
+                   "from whether the help your parent has at home is still "
+                   "enough."),
+        "reviewed": "2026-12-03",
+        "title": "Does Medicare or Illinois Medicaid Pay for Incontinence Supplies?",
+        "h1": "Does Medicare or Illinois Medicaid pay for your parent&rsquo;s incontinence supplies?",
+        "desc": ("Original Medicare does not pay for adult briefs or pads. What "
+                 "Medicare Part B does cover, what Illinois Medicaid pays for, and "
+                 "the federal tax rule on the cost."),
+        "intent": "who pays for incontinence supplies for an elderly parent in Illinois",
+        "answer": ("<strong>Original Medicare does not pay for them.</strong> "
+                   "Medicare.gov says: &ldquo;You pay 100% for non-covered items and "
+                   "services, including incontinence supplies and adult "
+                   "diapers.&rdquo; Some Medicare Advantage Plans offer extra "
+                   "benefits Original Medicare does not, so a parent in one should "
+                   "ask the plan. Illinois Medicaid is different: the state&rsquo;s "
+                   "Medical Programs pay for &ldquo;Medical equipment &amp; "
+                   "supplies&rdquo;, and HFS&rsquo;s handbook for medical supply "
+                   "providers names incontinence supplies among the supplies they "
+                   "send each month. A practitioner&rsquo;s order is part of the "
+                   "record a supplier must keep."),
+        "sources": srcs("medicare_incontinence", "medicare_supplies",
+                        "medicare_prosthetics", "hfs_591", "hfs_m200", "irs_p502"),
+        "body": [
+            ("What Original Medicare pays, and what it does not", [
+                "<p>Medicare.gov&rsquo;s page on incontinence supplies and adult "
+                "diapers marks them &ldquo;Not Covered&rdquo; and says: "
+                "&ldquo;You pay 100% for non-covered items and services, including "
+                "incontinence supplies and adult diapers.&rdquo; Its page on "
+                "supplies says the same of everyday items: Part B &ldquo;usually "
+                "doesn&rsquo;t cover common medical supplies that you typically use "
+                "at home, like bandages and gauze&rdquo;.</p>",
+                "<p>One related item is covered. Medicare.gov&rsquo;s page on "
+                "prosthetic devices says Part B &ldquo;covers prosthetic devices when "
+                "a doctor or other health care provider orders them&rdquo;, and its "
+                "list of examples includes &ldquo;Urological supplies.&rdquo; After "
+                "the Part B deductible, you pay 20% of the Medicare-approved amount, "
+                "and Medicare will only pay for a prosthetic device from a supplier "
+                "that participates in Medicare. That page does not list which "
+                "urological supplies are included, so ask the doctor who orders "
+                "them and the supplier before you buy.</p>",
+                "<p>For equipment such as a walker or a hospital bed, see "
+                '<a href="/guides/medicare-durable-medical-equipment-coverage/">Does '
+                "Medicare pay for a wheelchair, walker or hospital bed at home?</a></p>",
+            ]),
+            ("If your parent has a Medicare Advantage Plan", [
+                "<p>The rule above is for Original Medicare. Medicare.gov&rsquo;s "
+                "incontinence page adds that some Medicare Advantage Plans (Part C) "
+                "&ldquo;offer extra benefits that Original Medicare doesn&rsquo;t "
+                "cover&rdquo;, and says to contact the plan for more information. "
+                "It does not say which plans include incontinence supplies, so "
+                "call the number on your parent&rsquo;s plan card and ask, before "
+                "you buy another month&rsquo;s supply. Free help "
+                "comparing plans is described in "
+                '<a href="/guides/illinois-senior-health-insurance-program/">who '
+                "can help your parent choose a Medicare plan for free</a>.</p>",
+            ]),
+            ("What Illinois Medicaid pays for", [
+                "<p>The Illinois Department of Healthcare and Family Services "
+                "(HFS) lists the services its Medical Programs pay for in its "
+                "brochure HFS 591. The list includes &ldquo;Medical equipment &amp; "
+                "supplies&rdquo;. HFS&rsquo;s handbook for providers of medical "
+                "equipment and supplies (Chapter M-200, issued September 2015) "
+                "says: &ldquo;Providers who dispense equipment or supplies, such as "
+                "incontinence supplies, on a monthly basis must confirm orders each "
+                "month prior to dispensing.&rdquo;</p>",
+                "<p>The same handbook sets the ground rules a supplier works to. "
+                "The record it must keep includes the &ldquo;Current "
+                "practitioner&rsquo;s order&rdquo;. On amounts, it says: "
+                "&ldquo;the quantity of medical supplies will be limited to the "
+                "amount indicated by the ordering practitioner or to a reasonable "
+                "quantity for a month, whichever is less.&rdquo; It adds that for "
+                "many items HFS has set maximum quantities, and that quantities "
+                "over those maximums need prior approval. It also says a supplier "
+                "may not dispense only the maximum and bill the patient for the "
+                "rest. The handbook does not name the products or the monthly "
+                "numbers for incontinence supplies, so this guide does not either; "
+                "a medical supplier enrolled with HFS can tell you.</p>",
+                "<p>If your parent&rsquo;s Illinois Medicaid is through a managed "
+                "care health plan, the handbook says the plan, not HFS, handles prior "
+                "approval and payment: &ldquo;If the participant transitions to an "
+                "MCO or MCCN, that contract entity is the source of submission of "
+                "any prior approval requests and/or reimbursement of the items or "
+                "service.&rdquo; In that case, call the plan&rsquo;s member "
+                "services number and ask which suppliers it uses. How Illinois "
+                "Medicaid eligibility works for an older parent is in "
+                '<a href="/guides/illinois-medicaid-long-term-care/">how Illinois '
+                "Medicaid pays for long-term care</a>.</p>",
+            ]),
+            ("If your parent lives in a nursing home or Supportive Living", [
+                "<p>For residents of long-term care facilities paid by Illinois "
+                "Medicaid, the handbook says: &ldquo;Long term care (LTC) facilities "
+                "have an HFS reimbursement process in place to cover routine medical "
+                "or personal care supplies&rdquo;, paid through the facility&rsquo;s "
+                "daily rate, and that HFS will consider prior approval only for "
+                "items that are not routine. It does not say which supplies count "
+                "as routine, so ask the facility how it supplies them and whether "
+                "anything is charged to the resident. The handbook also says: "
+                "&ldquo;These LTC limitations do not apply to residents of "
+                "Supportive Living (SLF) facilities.&rdquo; How the Supportive "
+                "Living Program works is in "
+                '<a href="/guides/illinois-supportive-living-program/">the '
+                "Supportive Living Program, explained</a>.</p>",
+            ]),
+            ("If you pay for them yourself: the federal tax rule", [
+                "<p>For 2025 federal returns, IRS Publication 502 says: &ldquo;You "
+                "can&rsquo;t include in medical expenses the amount you pay for "
+                "diapers or diaper services, unless they are needed to relieve the "
+                "effects of a particular disease.&rdquo; Whether the cost can be "
+                "counted, and who can claim a parent&rsquo;s medical expenses, are "
+                "explained in "
+                '<a href="/guides/assisted-living-tax-deduction-parent/">Can we '
+                "deduct our parent&rsquo;s assisted living or memory care "
+                "costs?</a> This is the published rule, not tax advice.</p>",
+            ]),
+            ("What this guide could not verify", [
+                "<p>The pages read for this guide do not list which incontinence "
+                "products Illinois Medicaid pays for, how many a month, or which "
+                "suppliers near Evanston are enrolled with HFS. HFS&rsquo;s "
+                "handbook is written for suppliers and dates from 2015, with some "
+                "sections revised since; the supplier or your parent&rsquo;s plan "
+                "has the current limits. Ask your parent&rsquo;s doctor whether "
+                "anything should be checked first: Medicare.gov&rsquo;s pages "
+                "read here say who pays, not what causes incontinence or how it "
+                "is treated.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -10306,7 +10447,12 @@ CARDS = {
         "Costs",
         "What happens when the money for assisted living runs out?",
         "Medicare will not pay; Illinois' Supportive Living Program, nursing "
-        "home Medicaid, the 30-day notice rule and what to ask before signing."),}
+        "home Medicaid, the 30-day notice rule and what to ask before signing."),
+    "incontinence-supplies-medicare-medicaid-illinois": (
+        "Medicare",
+        "Does Medicare or Medicaid pay for incontinence supplies?",
+        "Original Medicare does not; what Part B covers, what Illinois Medicaid "
+        "pays for, Medicare Advantage extras and the federal tax rule."),}
 
 
 def esc_attr(s):
