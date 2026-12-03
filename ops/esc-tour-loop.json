@@ -13753,7 +13753,11 @@
    "holder": "cse_014eaiSf5rvWVFd6tEHYDWnu",
    "utc": "2026-12-03T07:33Z",
    "since_utc": "2026-12-03T07:27Z",
-   "productive_min": 7
+   "productive_min": 7,
+   "current": {
+    "what": "plan:publish",
+    "since_utc": "2026-12-03T07:33Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
@@ -18840,9 +18844,9 @@
      159
     ],
     "owner_open": 1,
-    "cooldown_until_utc": "2026-12-03T07:57Z",
-    "last_planned_utc": "2026-12-02T19:57Z",
-    "last_plan_result": "Read 2 Dec 2026: package #143 and batch #148 merged 09:49Z and live 12:31Z (ops/live.json); no drafts page off main, so no page qualifies for a batch; #151 waits on decision A. Nothing to plan.",
+    "cooldown_until_utc": "2026-12-03T19:33Z",
+    "last_planned_utc": "2026-12-03T07:33Z",
+    "last_plan_result": "3 Dec 2026: drafts@e13ac4e has no guide slug that main b7e3a41 lacks; every reviewed page is live or inside package #159 (cut 07:10Z). No page qualifies for a new batch.",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request"
    },
@@ -19110,6 +19114,7 @@
    }
   ],
   "log": [
+   "2026-12-03T07:33Z publish +0: 3 Dec 2026: drafts@e13ac4e has no guide slug that main b7e3a41 lacks; every reviewed page is live or inside package #159 (cut 07:10Z). No page qualifies for a …",
    "2026-12-03T06:59Z conversion +0: Read 3 Dec 2026: outcomes --days 28 (44 genuine visitors: 29 Facebook, 3 search, 12 other; 2 checklist opens, 1 assessment start, 1 tour-form view, 0 inquiries…",
    "2026-12-03T06:44Z build +0: 3 Dec 2026: Search Console read of 2 Dec (period 2-29 Nov, 40 queries) against 65 slugs on main and 75 on drafts and DEMAND.md: every query with impressions ma…",
    "2026-12-03T06:44Z distribution +0: 3 Dec 2026: growth.json holds 19 post texts ready and 6 banked for the operator (posts are capped by group rules; operator last ran 03:50Z); channel_yield: D1 …",
@@ -19148,8 +19153,7 @@
    "2026-11-29T07:08Z build +0: Build lane, 29 Nov 2026. Evidence read in this session: Make's Search Console read of 25 Nov (period 26 Oct-22 Nov, already recorded; no newer read) - every qu…",
    "2026-11-29T06:57Z distribution +0: Distribution lane, 29 Nov 2026: read opportunity_map D1-D15 and channel_yield, ops/state.json (operator last run 29 Nov; actions list, posting_cap, next_action…",
    "2026-11-29T06:13Z partnerships +0: 29 Nov 2026: read the opportunity map for referral_partnerships items with an ACT verdict and channel_yield. The only unhandled ACT (R12, Edgewater Village Chi…",
-   "2026-11-29T05:26Z search +0: Second look, 29 Nov 2026, same Make Search Console read of 25 Nov, at the pages the first pass left: advance directive guide (26 impressions; 'illinois advance…",
-   "2026-11-29T05:19Z search +1: Search lane, 29 Nov 2026: crawl of the 49 live sitemap URLs (all 200, one h1 each, canonicals right, structured data on every guide) and the Make Search Consol…"
+   "2026-11-29T05:26Z search +0: Second look, 29 Nov 2026, same Make Search Console read of 25 Nov, at the pages the first pass left: advance directive guide (26 impressions; 'illinois advance…"
   ],
   "budget_hours_per_day": 20,
   "budget_hours_per_week": 0,
@@ -19194,9 +19198,9 @@
     "evidence": "git diff of main...drafts for new guide slugs; each draft's own cited sources, fetched and read now.",
     "output": "One review task per page (key review:<slug>), worked under the review rules of procedure step 7: quotation checker, wording, the scope rule, figures, links, advice; packet at ops/reviews/<slug>.md with its table, counts line and verdict. Never a page this session built. Deliverable type review_packet.",
     "why": "A draft only helps families once Joseph publishes it; a verified packet turns that into a few-minute decision.",
-    "last_checked_utc": "2026-12-02T19:57Z",
-    "next_check_utc": "2026-12-03T07:57Z",
-    "last_result": "Read 2 Dec 2026 drafts@e13ac4e vs main build-guides.py slugs: every drafts slug is on main (main has 6 more); no draft awaits a review packet. Nothing to add.",
+    "last_checked_utc": "2026-12-03T07:33Z",
+    "next_check_utc": "2026-12-03T19:33Z",
+    "last_result": "Read 3 Dec 2026 drafts@e13ac4e (58 guide slugs) vs main b7e3a41 (65): no guide on drafts is missing from main, so no draft needs a review packet.",
     "last_added": 0
    },
    {
@@ -19351,6 +19355,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-03T07:33Z draft-review +0: Read 3 Dec 2026 drafts@e13ac4e (58 guide slugs) vs main b7e3a41 (65): no guide on drafts is missing from main, so no draft needs a review packet.",
    "2026-12-03T06:50Z asset-gaps +1: Read 3 Dec 2026: Search Console read of 2 Dec (every query maps to a live guide or a measured change), main 65 and drafts 58 slugs, DEMAND.md Open (couples: no…",
    "2026-12-03T06:47Z search-console +0: Checked 3 Dec 2026: newest read is Make 2 Dec 20:11Z (period 2-29 Nov, 2461 impressions, 8 clicks); already worked in full by project discovery lens search-dem…",
    "2026-12-03T06:47Z publish-ready +0: Checked 3 Dec 2026: drafts e13ac4e has 58 guide slugs, main b7e3a41 has 65; no slug on drafts is missing from main, so no page to port. Package #159 (cut 06:41…",
@@ -19409,8 +19414,7 @@
    "2026-11-27T18:26Z draft-review +0: drafts 12e63bd vs main: 11 worker pages not on main, all 11 have packets in ops/reviews with the counts line; newest commit 12e63bd already reader-verified; th…",
    "2026-11-27T07:09Z live-accuracy +1: 27 Nov 07:10Z: 30/32 live guides have packets. quotecheck on main: assisted-living-cost-illinois 0 quotations, 10 cited pages, 4 unreadable (ilga.gov); check-i…",
    "2026-11-27T07:06Z demand-questions +0: Public questions read 27 Nov for holiday-visit warning signs (built) and adult day care in Evanston (covered); DEMAND.md Open at one worker topic waiting on il…",
-   "2026-11-27T07:06Z asset-gaps +0: Strongest current need without a page was the holiday-visit moment (F01), built this session; adult day services (needs avenue) and the Medicare plan-choice ga…",
-   "2026-11-27T06:58Z search-console +0: No Search Console read newer than 2026-11-25T20:35Z (the 27 Nov payload repeats it; already recorded 26 Nov). Its uncovered-query and low-CTR candidates were w…"
+   "2026-11-27T07:06Z asset-gaps +0: Strongest current need without a page was the holiday-visit moment (F01), built this session; adult day services (needs avenue) and the Medicare plan-choice ga…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
