@@ -1066,6 +1066,25 @@
    "status": "ready",
    "priority": 2,
    "found_utc": "2026-12-03T19:52Z"
+  },
+  {
+   "id": "ACQ-520",
+   "task": "Live-page improvement (review PR against main, under the live-page limits; first check that legalaidchicago.org passes the guide's allowed-host rule, otherwise drop): on illinois-advance-directive-power-of-attorney, in the passage on free legal help, add one sourced sentence naming the provider for Evanston: Legal Aid Chicago gives free civil legal help to residents of Chicago and suburban Cook County with limited income, with higher income limits for seniors; its listed areas include powers of attorney for financial and property matters and financial exploitation of older adults; apply online through Illinois Legal Aid Online or call 312-341-1070 (it does not take requests by email). Read its 'How We Help' and 'Am I Eligible' pages the same day and cite them; say only what they say.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-F467-poa-legal-aid-chicago",
+   "evidence": "Frontier F467, 3 Dec 2026 (curl, legalaidchicago.org): How We Help: 'free civil legal representation to residents of Chicago and Suburban Cook County ... who have limited income'; listed matters include 'Financial exploitation of older adults', 'Power of attorney for financial/property', orders of protection for 'elder abuse'; Am I Eligible: 150% of the federal poverty level, 'higher income limits for ... seniors'; 'Probate (wills/estates)' not handled 'but we do Powers of Attorney'; apply online or 312-341-1070; 'we do not accept requests for assistance by email'. The live POA guide (read 3 Dec 2026) sends families only to the Illinois Department on Aging's AAA map for legal aid; none of the 71 live pages names Legal Aid Chicago.",
+   "expected_tour_acquisition_value": "a family that needs a power of attorney before a move gets a named free provider and number; one more first question answered on a guide families are sent to; indirect",
+   "impact": 1,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "the sentence is in a review PR with both pages cited and read the same day, build and suites pass; or dropped under the allowed-host rule",
+   "score": 3.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-03T19:53Z"
   }
  ],
  "completed": [
@@ -14817,9 +14836,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T19:52Z",
+   "utc": "2026-12-03T19:54Z",
    "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 107,
+   "productive_min": 109,
    "deliverables": [
     "publish_pr:PR #169",
     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
@@ -20758,6 +20777,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T19:53Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f467",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 1,
+     "result": "3 Dec 2026: read legalaidchicago.org How We Help, Am I Eligible, Community Engagement (curl): free civil legal aid for Chicago and suburban Cook; financial/property POA, elder financial exploitation, elder-abuse orders; higher income limits for seniors; apply online or 312-341-1070, no email requests; no resource list…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T19:52Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f466",
@@ -22391,17 +22421,6 @@
      "added": 1,
      "result": "3 Dec 2026: the levels guide (main 8bf3790, reviewed 18 Oct) names assisted living, memory care, skilled nursing, rehab and (in its diagram) independent living, but never care at home or Supportive Living, though live guides exist on both. Queued ACQ-498: one sourced paragraph (IDoA CCP, HFS SLP) with links, no diagra…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T10:31Z",
-     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
-     "key": "frontier-f314",
-     "avenue": "frontier",
-     "lane": "distribution",
-     "candidates": 2,
-     "added": 0,
-     "result": "3 Dec 2026: searched Chicago/North Shore senior press: Sun-Times 'Your Time' is a sponsored (paid) section, excluded; no free local senior publication with a listing or contributor route found; national outlets (Next Avenue) do not reach Evanston families specifically. Drop. Note ops/strategy/F314-senior-press.md.",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -31231,9 +31250,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'legal aid chicago' appears in no question and no note in ops/strategy (contents checked); legal-help sources read so far are Illinois Legal Aid Online (F258), the Illinois Department on Aging's legal assistance page and elder-law firms (F-series, dropped as fee-based).",
      "output": "An organization added to the referral map with its route, a task for a sourced content line, or 'not applied' with the reason.",
      "why": "REACH: a free legal-aid program for older adults meets families at the POA, guardianship and nursing-home moments, and a guide that answers the non-legal questions is useful next to it.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T19:48Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T19:53Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 1,
+     "result": "3 Dec 2026: read legalaidchicago.org How We Help, Am I Eligible, Community Engagement (curl): free civil legal aid for Chicago and suburban Cook; financial/property POA, elder financial exploitation, elder-abuse orders; higher income limits for seniors; apply online or 312-341-1070, no email requests; no resource list or suggestion route. Live POA guide points only to IDoA's AAA map; no live page names it. Added ACQ-520: one cited sentence on the POA guide (allowed-host check first). Note ops/strategy/F467-legal-aid-chicago.md."
     },
     {
      "id": "F468",
@@ -31293,6 +31317,18 @@
      "why": "A parent or tired adult child who can follow the assessment to its result reaches the step before a tour request.",
      "status": "open",
      "added_utc": "2026-12-03T19:52Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F473",
+     "priority": 3,
+     "lever": "company: United Way / 211 Metro Chicago…",
+     "question": "LEARN. COMPANY (211 Metro Chicago, the United Way-backed helpline and resource database for Chicago and suburban Cook County, from its own public pages): who answers, how its resource database is built, what its inclusion criteria are for listing a program, who may submit one (for example a 'add or update a resource' route), and whether a free, non-commercial local guide or printable fits those criteria. Read the criteria only; nothing is submitted.",
+     "evidence": "Keyword search 3 Dec 2026: '211 metro' appears in task text and two notes only as a phone number families can call (Gilda's Club list F436, helpline mentions), never as a database with inclusion rules; 'unite us' nowhere; the Evanston Care Network directory (Aunt Bertha/findhelp) is parked (F224, F437).",
+     "output": "A dated rule line in ops/strategy/inspect-log.md (eligible or not, by what route), or 'not applied' with the reason.",
+     "why": "REACH: 211 call takers and its database are where families and professionals in Cook County are sent first; a listing there would be passed on by people whose job is referral.",
+     "status": "open",
+     "added_utc": "2026-12-03T19:54Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
     }
    ],
