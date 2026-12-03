@@ -14464,9 +14464,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdVmJKE6g4NmuriKa6",
-   "utc": "2026-12-03T18:01Z",
+   "utc": "2026-12-03T18:02Z",
    "since_utc": "2026-12-03T17:42Z",
-   "productive_min": 19
+   "productive_min": 20
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -20361,6 +20361,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T18:02Z",
+     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "key": "frontier-f370",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "F370 drop, 3 Dec 2026. Tried southwest.com/transfarency/ (HTTP 404: Southwest no longer publishes the page, consistent with its 2025 move to bag fees, so the model it stood for is gone). Our disclosure is the exact text procedure step 8c prescribes for referral emails ('...and I receive no referral fees.'), used uncha…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T18:01Z",
      "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
      "key": "frontier-f366",
@@ -21986,17 +21997,6 @@
      "added": 0,
      "result": "3 Dec 2026: District 65's own pages answer 403 to this session (F198), and a search found no D65 or PTA Council policy on community notices; neighbouring districts' board policies (8:25 family) show the usual pattern: outside organizations' flyers need district approval and a non-endorsement disclaimer, often through …",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T05:51Z",
-     "run": "cse_014eaiSen4rNcMdnXbztr96W",
-     "key": "frontier-f229",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: North Suburban Legal Aid Clinic home page (nslegalaid.org): practice areas are domestic violence, housing and immigration, with consultations, presentations and a legal library; general address and phone published; no elder-law, guardianship or long-term care service and no resource list for families …",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -29177,9 +29177,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'southwest' appears in no question or note; every prepared text ends with the same disclosure paragraph (growth.json ready, read 3 Dec).",
      "output": "One wording change to the shared post and email disclosure pattern, or 'not applied' with the reason.",
      "why": "A family deciding whether to click a stranger's link reads the disclosure as the trust signal; it should be as clear as the best fee promise in any industry.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T17:55Z",
-     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6"
+     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T18:02Z",
+     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "added": 0,
+     "result": "F370 drop, 3 Dec 2026. Tried southwest.com/transfarency/ (HTTP 404: Southwest no longer publishes the page, consistent with its 2025 move to bag fees, so the model it stood for is gone). Our disclosure is the exact text procedure step 8c prescribes for referral emails ('...and I receive no referral fees.'), used unchanged in every post text; it is not ours to reword. No change."
     },
     {
      "id": "F371",
@@ -29248,6 +29253,66 @@
      "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
      "added": 0,
      "result": "F374 watch, 3 Dec 2026. Read: annhandley.com home, Everybody Writes page (book description only) and articles index (newsletter posts, no writing rules). The book's rules are not in her free material, so no rule was read in depth; and the hub page's Short answer changed within 28 days (PJ01), so a candidate could not be applied before that window ends. Reopens when the PJ01 window ends and a free Handley lesson on openings is found (her newsletter archive)."
+    },
+    {
+     "id": "F375",
+     "priority": 3,
+     "lever": "teacher: Claude Hopkins, Scientific Adv…",
+     "question": "LEARN. TEACHER (well-known, public domain: Claude C. Hopkins, 'Scientific Advertising', 1923, full text on Project Gutenberg or a library site). Read the chapters on keyed advertising and test campaigns. Our ref tags are keys; which two prepared texts in growth.json could run as a fair head-to-head test (same group kind, same week, one difference), and what is the one difference worth testing first?",
+     "evidence": "Keyword search 3 Dec 2026: 'hopkins' and 'scientific advertising' appear in no question or note; cloud.json per_tag counts visitors by tag.",
+     "output": "One test written into growth.json notes for two ready texts (pairing and the single difference), or 'not applied' with the reason.",
+     "why": "With only a few dozen visitors a month, the only way to learn which wording works is to compare two texts that differ in one thing.",
+     "status": "open",
+     "added_utc": "2026-12-03T18:02Z",
+     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6"
+    },
+    {
+     "id": "F376",
+     "priority": 3,
+     "lever": "teacher: Gladwell, connectors and mavens",
+     "question": "LEARN. TEACHER (well-known author: Malcolm Gladwell, 'The Tipping Point', the Law of the Few, from his own site or a published excerpt). Who in Evanston is a maven for senior care (someone others ask because they know the options) and reachable through an organization's published general address, that F356 and F358 did not already cover?",
+     "evidence": "Keyword search 3 Dec 2026: 'gladwell', 'maven' appear in no question or note.",
+     "output": "A verdict per role found (act with one prepared handoff, watch or drop).",
+     "why": "One maven passes a good resource to many families; finding one is worth more than another general post.",
+     "status": "open",
+     "added_utc": "2026-12-03T18:02Z",
+     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6"
+    },
+    {
+     "id": "F377",
+     "priority": 3,
+     "lever": "company: Warby Parker home try-on",
+     "question": "LEARN. COMPANY (big company: Warby Parker's own pages on its free home try-on). How does it make the first step small, free and reversible, and which honest version of that fits a family's first step on our site (the checklist, the assessment, the who-to-call sheet), never the tour form?",
+     "evidence": "Keyword search 3 Dec 2026: 'warby' and 'home try-on' appear in no question or note.",
+     "output": "A candidate for PJ05 under the 30-visitor rule, or 'not applied' with the reason.",
+     "why": "A step that costs nothing and commits to nothing is the one a hesitant family takes first.",
+     "status": "open",
+     "added_utc": "2026-12-03T18:02Z",
+     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6"
+    },
+    {
+     "id": "F378",
+     "priority": 3,
+     "lever": "teacher: Zinsser, On Writing Well",
+     "question": "LEARN. TEACHER (well-known author: William Zinsser, 'On Writing Well', his clutter chapter as quoted in his own published essays, e.g. The American Scholar). Apply his clutter test to the first 60 words of the three ready post texts with the most words; cut what does no work without losing a sourced fact, and record the before and after word counts.",
+     "evidence": "Keyword search 3 Dec 2026: 'zinsser' appears in no question or note; several ready post texts in growth.json run past 150 words.",
+     "output": "Up to three shortened post texts in growth.json, or 'not applied' with the reason.",
+     "why": "In a group feed the first lines decide whether the rest is read.",
+     "status": "open",
+     "added_utc": "2026-12-03T18:02Z",
+     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6"
+    },
+    {
+     "id": "F379",
+     "priority": 3,
+     "lever": "company: GoGoGrandparent and ride servi…",
+     "question": "LEARN. COMPANY (GoGoGrandparent, a ride and delivery service for older adults that families sign up for; its own public pages). Does it publish a resource or partner page that lists local guides or senior services by city, with a general route, and would our who-to-call sheet fit there?",
+     "evidence": "Keyword search 3 Dec 2026: 'gogograndparent' appears in no question or note.",
+     "output": "A verdict (act with one prepared handoff, watch or drop).",
+     "why": "Families who set up rides for a parent are the adult children at the moment care needs grow.",
+     "status": "open",
+     "added_utc": "2026-12-03T18:02Z",
+     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",

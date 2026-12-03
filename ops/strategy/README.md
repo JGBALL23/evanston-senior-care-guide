@@ -175,3 +175,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F373 (3 Dec 2026): YouTube results for Illinois questions; watch (Benefit Access application and Illinois spend-down have almost no independent video; a video needs Joseph's voice, demand not yet shown).
 - F374 (3 Dec 2026): Ann Handley, Everybody Writes; watch (her free pages do not carry the writing rules; the hub page's short answer is under the 28-day rule, PJ01).
 - F366 (3 Dec 2026): Airbnb's host guidance on answering inquiries; drop (fast prepared first replies already exist: ops/proposals/first-reply-to-tour-request.md, L04; anything about timing on the site would promise for Westminster Place).
+- F370 (3 Dec 2026): Southwest's 'Transfarency' fee promise; drop (the page no longer exists, 404; our disclosure wording is fixed by procedure step 8c and already states the no-fee fact in one plain sentence).
