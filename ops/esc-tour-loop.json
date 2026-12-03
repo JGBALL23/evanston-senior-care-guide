@@ -15040,8 +15040,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSb72GzXhyLeuuoMkKW",
-   "utc": "2026-12-03T20:56Z",
-   "since_utc": "2026-12-03T20:56Z"
+   "utc": "2026-12-03T20:57Z",
+   "since_utc": "2026-12-03T20:56Z",
+   "productive_min": 2
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -21085,6 +21086,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T20:57Z",
+     "run": "cse_014eaiSb72GzXhyLeuuoMkKW",
+     "key": "frontier-f532",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: CMSS Senior Connections program page (Evanston in service area; program role address and referring-professional form; no resource list), SASI programs page (2018, older operator), Daily Northwestern 27 Oct 2026 (CMSS runs it; 128 participants 2025). ACT: one prepared handoff ops/proposals/cmss-senior-…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T20:54Z",
      "run": "cse_014eaiSbp7ok2f66vpxhXNvZ",
      "key": "frontier-f528",
@@ -22719,17 +22731,6 @@
      "added": 0,
      "result": "F380 act, 3 Dec 2026. Read: DuckDuckGo HTML results (Bing-backed): 0 results for site:evanstonseniorcareguide.com (and +medicare); brand name and domain find only directories; absent from top 10 for our two best Google queries (benefit access license plate, Medicaid estate recovery). bing.com unreadable to automation …",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T18:06Z",
-     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
-     "key": "frontier-f384",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "F384 drop, 3 Dec 2026. Read: epl.org/community-organizations-directory/ (404) and its submit view (404); epl.org/directory (library staff and branches, no community listings); epl.org/?p=675 'Evanston Care Network' (404); web results still index old directory category pages. No criteria and no listing route exist now;…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -32654,9 +32655,14 @@
      "evidence": "Senior Connections is named only inside a law firm's list in F36; no note or question has read its own pages (grep 3 Dec 2026). Its volunteers sit weekly with isolated older adults in Evanston, the people least likely to find the guide by search. Reach is the bottleneck (S11).",
      "output": "The note in ops/strategy/; a prepared handoff in ops/proposals/ when a published route exists, or 'nothing to apply' with why.",
      "why": "Owner, 1 Dec 2026: 'look at any other company's and find out how they do it'. LEARN.md step 5: six questions open.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T20:55Z",
-     "added_by": "cse_014eaiSbp7ok2f66vpxhXNvZ"
+     "added_by": "cse_014eaiSbp7ok2f66vpxhXNvZ",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T20:57Z",
+     "run": "cse_014eaiSb72GzXhyLeuuoMkKW",
+     "added": 0,
+     "result": "Read 3 Dec 2026: CMSS Senior Connections program page (Evanston in service area; program role address and referring-professional form; no resource list), SASI programs page (2018, older operator), Daily Northwestern 27 Oct 2026 (CMSS runs it; 128 participants 2025). ACT: one prepared handoff ops/proposals/cmss-senior-connections-who-to-call.md (em-1209s, not before 9 Dec) offering the who-to-call sheet for volunteer orientation; dup check clear. Note ops/strategy/F532-senior-connections.md."
     },
     {
      "id": "F533",
