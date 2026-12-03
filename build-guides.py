@@ -4570,11 +4570,13 @@ GUIDES = [
                 "planner, or other referring agency should honor your "
                 "choice.&rdquo; The booklet also says the choices may be limited "
                 "by which agencies are available or by insurance coverage.</p>",
-                "<p>The booklet also says that Medicare will only pay for care "
-                "from one home health agency at a time, and that you may end the "
-                "relationship with one agency and choose another at any time: "
-                "contact the doctor or allowed provider for a referral to the new "
-                "agency, and tell both agencies about the change.</p>",
+                "<p>The booklet also says that, in Original Medicare, Medicare "
+                "will only pay for care from one home health agency at a time, and "
+                "that you may end the relationship with one agency and choose "
+                "another at any time: contact the doctor or allowed provider for a "
+                "referral to the new agency, and tell both agencies about the "
+                "change. The booklet does not give a switching rule for a Medicare "
+                "Advantage Plan or other Medicare health plan; call the plan.</p>",
                 "<p>If your parent has a Medicare Advantage Plan or other Medicare "
                 "health plan, the booklet says the plan may require home health "
                 "services from agencies it contracts with, and to call the plan "
