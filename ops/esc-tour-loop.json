@@ -15400,7 +15400,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfEfm9MzbAfED8dBmW",
-   "utc": "2026-12-03T21:56Z",
+   "utc": "2026-12-03T21:57Z",
    "since_utc": "2026-12-03T21:03Z",
    "productive_min": 55,
    "deliverables": [
@@ -33330,6 +33330,78 @@
      "run": "cse_014eaiSfEfm9MzbAfED8dBmW",
      "added": 0,
      "result": "3 Dec 2026: Mayo Clinic Alzheimer's caregiver article answered 403 to the web fetch tool; no other route sought. Watch: reopen from a tool that can read mayoclinic.org. Note ops/strategy/F549-mayo-caregiver-pages.md."
+    },
+    {
+     "id": "F550",
+     "priority": 3,
+     "lever": "teacher: Hubbard, measure anything",
+     "question": "LEARN. TEACHER (not yet read: Douglas Hubbard, 'How to Measure Anything', read in the author's own published articles or the publisher's excerpt; say which part). He argues that a few observations can sharply reduce uncertainty when you start with very little. With 17 qualified visitors a week, which of the loop's watch lines (look again on a date, compare two tags) could be decided sooner, and what one change to how ops/cloud.json records a test would make the answer clearer?",
+     "evidence": "grep 'Hubbard' 0 in ops/strategy, ops/research and the loop file (3 Dec 2026). Several notes end 'look again on <date>' with one or two visitors per tag (ops/cloud.json per_tag).",
+     "output": "The note in ops/strategy/; one change to how a test is recorded (a field in a ready item or a cloud.json note), or 'nothing to apply' with why.",
+     "why": "LEARN.md step 5: six questions open; owner, 3 Dec 2026: study and apply the same session.",
+     "status": "open",
+     "added_utc": "2026-12-03T21:57Z",
+     "added_by": "cse_014eaiSfEfm9MzbAfED8dBmW"
+    },
+    {
+     "id": "F551",
+     "priority": 3,
+     "lever": "teacher: McKenzie, evergreen content",
+     "question": "LEARN. TEACHER (not yet read: Patrick McKenzie, his own essays on kalzumeus.com about content that keeps bringing search visitors to a small business; say which essay). What does he say makes a page keep earning visitors for years, and which of our live guides most lacks it (by the Search Console pages read of 2 Dec)? Change one title or first line on a review branch if the 28-day rule allows, or record 'nothing to apply' with why.",
+     "evidence": "grep 'Patrick McKenzie' 0 in ops/strategy, ops/research and the loop file (3 Dec 2026). Search Console 2 Dec read: 2461 impressions, 8 clicks.",
+     "output": "The note in ops/strategy/; one live-page change on a review branch, or 'nothing to apply' with why.",
+     "why": "LEARN.md step 5: six questions open; owner, 3 Dec 2026: study and apply the same session.",
+     "status": "open",
+     "added_utc": "2026-12-03T21:57Z",
+     "added_by": "cse_014eaiSfEfm9MzbAfED8dBmW"
+    },
+    {
+     "id": "F552",
+     "priority": 3,
+     "lever": "company: grocery pharmacy boards",
+     "question": "LEARN. COMPANY (where older adults go every week): read the public pages of the Jewel-Osco and the other grocery pharmacies in Evanston for any published community board, flyer policy, senior hour or in-store event where a free sourced sheet (the who-to-call printable) could be left without Joseph present. Only their own published pages; no one is contacted.",
+     "evidence": "grep 'Jewel' 0 in ops/strategy, ops/research and the loop file; 'Walgreens' 1 (3 Dec 2026). Reach is the bottleneck (S11).",
+     "output": "The note in ops/strategy/; one ONLY YOU line or prepared handoff for a store with a published route, or 'nothing to apply' with why.",
+     "why": "Reach is the bottleneck (S11). LEARN.md step 5.",
+     "status": "open",
+     "added_utc": "2026-12-03T21:57Z",
+     "added_by": "cse_014eaiSfEfm9MzbAfED8dBmW"
+    },
+    {
+     "id": "F553",
+     "priority": 3,
+     "lever": "company: Tax-Aide sites, Feb-Apr",
+     "question": "LEARN. COMPANY (a seasonal moment when older adults and their children sit down with paperwork): read AARP Foundation Tax-Aide's own public pages for its 2027 sites in and near Evanston (host, dates, how appointments are made, whether host sites keep resource tables). Is there a published route by which the who-to-call printable or the tax-deduction guide could be on a resource table, without Joseph present?",
+     "evidence": "Tax-Aide named once in ops/strategy notes (3 Dec 2026); the live guide assisted-living-tax-deduction-parent answers a question families meet at tax time.",
+     "output": "The note in ops/strategy/; a prepared handoff or ONLY YOU line dated for late January, or 'nothing to apply' with why.",
+     "why": "Reach is the bottleneck (S11); a dated moment for the calendar.",
+     "status": "open",
+     "added_utc": "2026-12-03T21:57Z",
+     "added_by": "cse_014eaiSfEfm9MzbAfED8dBmW"
+    },
+    {
+     "id": "F554",
+     "priority": 3,
+     "lever": "teacher: Handley, Everybody Writes",
+     "question": "LEARN. TEACHER (Ann Handley, 'Everybody Writes', the chapters on writing for the reader and the 'so what' test, read in the author's own published excerpt or articles on annhandley.com; say which part). Apply her test to the short answers of the three newest guides (wandering, belongings, calling Medicare): does each first sentence tell the reader what to do? Change one sentence on a review branch or on drafts under the review rules, or record 'nothing to apply' with why.",
+     "evidence": "Three new guides built 3 Dec 2026 (PRs #171, #172, publish batch #169); notes mention Handley only in passing (grep 3 Dec 2026).",
+     "output": "The note in ops/strategy/; one sentence changed (then verified by a reader), or 'nothing to apply' with why.",
+     "why": "LEARN.md step 5: six questions open; owner, 3 Dec 2026: study and apply the same session.",
+     "status": "open",
+     "added_utc": "2026-12-03T21:57Z",
+     "added_by": "cse_014eaiSfEfm9MzbAfED8dBmW"
+    },
+    {
+     "id": "F555",
+     "priority": 3,
+     "lever": "company: hospital volunteer guides",
+     "question": "LEARN. COMPANY: read the public volunteer and patient-family resource pages of the hospitals that serve Evanston for any published family resource rack, caregiver centre or patient-library route that accepts free sourced material from outside organisations, and what it requires. Only their own published pages; no one is contacted.",
+     "evidence": "Hospitals appear in many notes as discharge settings (grep 'Evanston Hospital' 6 files, 3 Dec 2026), but no note reads a hospital's volunteer or family-resource intake rules.",
+     "output": "The note in ops/strategy/; a prepared handoff or ONLY YOU line for one route with published rules, or 'nothing to apply' with why.",
+     "why": "Reach is the bottleneck (S11): the hospital is where many families first meet the decision.",
+     "status": "open",
+     "added_utc": "2026-12-03T21:57Z",
+     "added_by": "cse_014eaiSfEfm9MzbAfED8dBmW"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
