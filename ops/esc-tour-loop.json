@@ -13998,10 +13998,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-03T18:09Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-502 added (waiting_on_data to 4 Dec 06:00Z); ACQ-501 untouched (4 Dec 06:00Z)",
-  "why": "Worked: 31 study blocks (8 act); site absent from Bing/DuckDuckGo found (S10); ACQ-502 queued; stopped: time; resume: next session on F386-F391"
+  "utc": "2026-12-03T20:13Z",
+  "event": "Make controller: completion of cse_014eaiSdVmJKE6g4NmuriKa6",
+  "picked": "ACQ-503 waiting_on_data; ACQ-504 done; ACQ-505 done; ACQ-506 done; ACQ-507 done; ACQ-508 done; ACQ-509 done; ACQ-510 waiting_on_data; ACQ-511 ready; ACQ-512 done; ACQ-513 ready; ACQ-514 waiting_on_data; ACQ-515 waiting_on_data; ACQ-516 ready; ACQ-517 ready; ACQ-518 ready; ACQ-519 dropped (dup of #170); ACQ-520 ready; ACQ-521 ready; ACQ-522 waiting_on_data; ACQ-523 ready",
+  "why": "Worked: batch #169 now 2 guides, PR #170 (who-to-call sheet on first screen), house-sale draft reviewed+corrected+verified, ~90 frontier answers; stopped: time; resume: ready tasks ACQ-511/513/516-518/520-521/523"
  },
  "last_verified_action": "ACQ-512 done 2026-12-03T20:13Z: ops/proposals/first-reply-to-tour-request.md: optional fill-in line added after I read every inquiry myself in the email-only template, marked 3 Dec 2026 (F429…",
  "last_stop": {
@@ -14911,25 +14911,187 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T20:13Z",
-   "since_utc": "2026-12-03T18:09Z",
-   "productive_min": 132,
-   "deliverables": [
-    "publish_pr:PR #169",
-    "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
-    "pr:PR #170",
-    "correction:drafts 0da4815",
-    "verification:ops/reviews/selling-parents-house-illinois-medicaid.md",
-    "publish_pr:PR #169",
-    "none:PR #170",
-    "email_draft:ops/proposals/first-reply-to-tour-request.md"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+    "start_utc": "2026-12-03T18:09Z",
+    "end_utc": "2026-12-03T20:13Z",
+    "launch": "completion of cse_014eaiSdVmJKE6g4NmuriKa6",
+    "outcome": "Worked: batch #169 now 2 guides, PR #170 (who-to-call sheet on first screen), house-sale draft reviewed+corrected+verified, ~90 frontier answers; stopped: time; resume: ready tasks ACQ-511/513/516-518/520-521/523",
+    "done": 10,
+    "changed": 120,
+    "tasks": "ACQ-503 waiting_on_data; ACQ-504 done; ACQ-505 done; ACQ-506 done; ACQ-507 done; ACQ-508 done; ACQ-509 done; ACQ-510 waiting_on_data; ACQ-511 ready; ACQ-512 done; ACQ-513 ready; ACQ-514 waiting_on_data; ACQ-515 waiting_on_data; ACQ-516 ready; ACQ-517 ready; ACQ-518 ready; ACQ-519 dropped (dup of #170); ACQ-520 ready; ACQ-521 ready; ACQ-522 waiting_on_data; ACQ-523 ready",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T00:03Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 10.9,
+    "budget_used_hours_7d": 21.6,
+    "productive_min": 132,
+    "deliverables": [
+     "publish_pr:PR #169",
+     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
+     "pr:PR #170",
+     "correction:drafts 0da4815",
+     "verification:ops/reviews/selling-parents-house-illinois-medicaid.md",
+     "publish_pr:PR #169",
+     "none:PR #170",
+     "email_draft:ops/proposals/first-reply-to-tour-request.md"
+    ],
+    "stop_reason": "time",
+    "considered": "Frontier F386-F409 answered by me in depth (act: F387 ACQ-503, F390 em-1205c question test, F392 post-visibility inspection + operator check, F396 two post texts, F398 PR #170, F404 ACQ-510, F409 em-1208c). F410-F496 answered by delegated study-agents: 6 + 64 in ~85 min; the 64-question block was fast and 21 ended watch, mostly because sources refused (403/404); its 'act' changes were spot-checked (em-1203l, P-PROFILE-WARM, F425/F426 notes) but not all re-read. Cleanups: ACQ-519 dropped (duplicate of #170); ACQ-515/522 (assessment app.js) held to 10 Dec for the PJ05 30-visitor rule and 'Look at these'; ACQ-514 not before 4 Dec. Plan build +0 (all SC queries mapped; DEMAND open topics blocke…",
+    "resume_when": "now: ready tasks ACQ-511, 513, 516, 517, 518, 520, 521, 523 and the draft-review/publish angles; 4 Dec 05:00Z package cut (include #169 and #170); 5 Dec ACQ-510 after #170; operator outcome for fb-evsk-1202/fb-nsh-1203/fb-rp-1130",
+    "sweep_due_left": [
+     "draft-review"
+    ],
+    "sessions_24h": 26,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 106,
+     "avenue_classes": [
+      "frontier",
+      "quality"
+     ],
+     "tasks_added": 17,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f489",
+      "frontier-f488",
+      "frontier-f493",
+      "frontier-f487",
+      "frontier-f486",
+      "frontier-f485",
+      "frontier-f484",
+      "frontier-f483",
+      "frontier-f482",
+      "frontier-f481",
+      "frontier-f480",
+      "frontier-f479",
+      "frontier-f478",
+      "frontier-f477",
+      "frontier-f476",
+      "frontier-f475",
+      "frontier-f474",
+      "frontier-f473",
+      "frontier-f472",
+      "frontier-f471",
+      "frontier-f470",
+      "frontier-f469",
+      "frontier-f468",
+      "frontier-f467",
+      "frontier-f466",
+      "frontier-f465",
+      "frontier-f464",
+      "frontier-f463",
+      "frontier-f462",
+      "frontier-f461",
+      "frontier-f460",
+      "frontier-f459",
+      "frontier-f458",
+      "frontier-f457",
+      "frontier-f456",
+      "frontier-f455",
+      "frontier-f454",
+      "frontier-f453",
+      "frontier-f452",
+      "frontier-f451",
+      "frontier-f450",
+      "frontier-f449",
+      "frontier-f447",
+      "frontier-f446",
+      "frontier-f445",
+      "frontier-f444",
+      "frontier-f443",
+      "frontier-f448",
+      "frontier-f442",
+      "frontier-f441",
+      "frontier-f440",
+      "frontier-f439",
+      "frontier-f438",
+      "frontier-f437",
+      "frontier-f436",
+      "frontier-f435",
+      "frontier-f434",
+      "frontier-f433",
+      "frontier-f432",
+      "frontier-f431",
+      "frontier-f430",
+      "frontier-f429",
+      "frontier-f428",
+      "frontier-f427",
+      "frontier-f426",
+      "frontier-f425",
+      "frontier-f424",
+      "frontier-f423",
+      "frontier-f422",
+      "frontier-f420",
+      "frontier-f419",
+      "frontier-f418",
+      "frontier-f417",
+      "frontier-f416",
+      "frontier-f421",
+      "frontier-f415",
+      "frontier-f414",
+      "frontier-f413",
+      "frontier-f412",
+      "frontier-f411",
+      "frontier-f410",
+      "frontier-f409",
+      "frontier-f408",
+      "frontier-f407",
+      "frontier-f406",
+      "frontier-f405",
+      "frontier-f404",
+      "frontier-f403",
+      "frontier-f402",
+      "frontier-f401",
+      "frontier-f400",
+      "frontier-f399",
+      "frontier-f398",
+      "frontier-f397",
+      "frontier-f396",
+      "frontier-f395",
+      "frontier-f394",
+      "frontier-f393",
+      "frontier-f392",
+      "frontier-f391",
+      "frontier-f390",
+      "frontier-f389",
+      "frontier-f388",
+      "frontier-f387",
+      "frontier-f386"
+     ],
+     "open_left": 6
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "ready tasks: ACQ-511, ACQ-513, ACQ-516, ACQ-517, ACQ-518, ACQ-520",
+     "frontier questions: 6",
+     "sweep angles: draft-review"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
     "start_utc": "2026-12-03T17:42Z",
@@ -20043,97 +20205,12 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScawaCewYZKmGRCzaF",
-    "start_utc": "2026-11-30T19:27Z",
-    "end_utc": "2026-11-30T19:29Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: 3 discovery avenues (search UAI query, needs parent's house, channels Northwestern HR), none qualified; stopped: no-worthwhile-work; resume: 1 Dec queue (ACQ-118/238/243/322/325/329) and the 05:00Z package cut",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 80,
-    "next_due_utc": "2026-11-30T21:19Z",
-    "plan_due": false,
-    "saturated": [
-     "distribution",
-     "partnerships"
-    ],
-    "budget_used_hours_24h": 3.6,
-    "budget_used_hours_7d": 16.6,
-    "productive_min": 2,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "TOURS FIRST: (1) Facebook: 5 post texts already ready for 2-7 Dec slots, distribution saturated (owner_open 6); (2) referrers: partnerships saturated (owner_open 8), 2 Gmail drafts already made today (ACQ-301); (3) live pages: 3 improved today (#116, #117, #118), the Chicago-day cap; (4) new pages: 2 today (rehab guide, routine page), the cap; DEMAND.md has 2 open. Avenues: search:preadmission-screening-uai-query (UAI is Virginia's instrument, drop), needs:parent-house-when-moving-to-care-illinois (three live guides cover it), channels:northwestern-employee-caregiver-benefits (vendor-routed, lane saturated, watch). Frontier none open; sweep none due (draft-review 21:19Z); plan cooling until…",
-    "resume_when": "2026-12-01T05:00Z daily package cut and the six tasks due 1 Dec; or the planner cooldown and draft-review sweep at 2026-11-30T21:19Z; or a new Search Console read from Make",
-    "sweep_due_left": [],
-    "sessions_24h": 26,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 3,
-     "avenue_classes": [
-      "channels",
-      "needs",
-      "search"
-     ],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-11-30T19:29Z",
-      "run": "cse_014eaiScawaCewYZKmGRCzaF",
-      "explorations": 3,
-      "avenue_classes": [
-       "channels",
-       "needs",
-       "search"
-      ],
-      "tasks_added": 0,
-      "skipped": null,
-      "rest_hours": 24
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-03T18:09Z",
-   "eligible_now": 2,
+   "written_utc": "2026-12-03T20:13Z",
+   "eligible_now": 10,
    "next_due": [
-    {
-     "utc": "2026-12-03T18:44Z",
-     "what": "planner cooldown ends"
-    },
-    {
-     "utc": "2026-12-03T18:47Z",
-     "what": "sweep angle publish-ready"
-    },
-    {
-     "utc": "2026-12-03T18:50Z",
-     "what": "sweep angle asset-gaps"
-    },
-    {
-     "utc": "2026-12-03T19:33Z",
-     "what": "sweep angle draft-review"
-    },
     {
      "utc": "2026-12-04T00:03Z",
      "what": "sweep angle channel-yield"
@@ -20141,6 +20218,22 @@
     {
      "utc": "2026-12-04T03:00Z",
      "what": "ACQ-444"
+    },
+    {
+     "utc": "2026-12-04T04:44Z",
+     "what": "monitor"
+    },
+    {
+     "utc": "2026-12-04T05:00Z",
+     "what": "daily package cut"
+    },
+    {
+     "utc": "2026-12-04T06:00Z",
+     "what": "ACQ-420"
+    },
+    {
+     "utc": "2026-12-04T06:00Z",
+     "what": "ACQ-421"
     }
    ]
   },
@@ -20163,7 +20256,7 @@
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": []
   },
-  "next_discovery": "Next: 6 open study questions F386-F391 (Gawande, Berger, Duke, Sutherland, Schein, Christensen) for the next session; planner and sweeps from 18:44Z; 4 Dec 05:00Z package cut (#168 if unmerged; add the S10/S8 Bing decision: site absent from DuckDuckGo/Bing, F380); 4 Dec 06:00Z ACQ-501, ACQ-502 (Medicare hub backlinks) and L questions F335-F341. Operator: em-1208c (CAI Illinois) from 8 Dec; thank-you pattern ready for the first org reply. Waiting on Joseph: ACQ-396 (alz.org), ACQ-484 (consumerfinance.gov/hud.gov).",
+  "next_discovery": "Next: ready live-page PR tasks (ACQ-511/513/516/517/518/520/521/523), draft-review angle, 4 Dec 05:00Z package cut with #169 (2 guides) and #170. ACQ-510 from 5 Dec after #170; ACQ-515/522 assessment changes wait for PJ05 30 visitors. Nothing waits on Joseph beyond the package.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
