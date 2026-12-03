@@ -14466,7 +14466,7 @@
    "holder": "cse_014eaiSdVmJKE6g4NmuriKa6",
    "utc": "2026-12-03T18:06Z",
    "since_utc": "2026-12-03T17:42Z",
-   "productive_min": 26
+   "productive_min": 27
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -20363,6 +20363,28 @@
     {
      "utc": "2026-12-03T18:06Z",
      "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "key": "frontier-f384",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "F384 drop, 3 Dec 2026. Read: epl.org/community-organizations-directory/ (404) and its submit view (404); epl.org/directory (library staff and branches, no community listings); epl.org/?p=675 'Evanston Care Network' (404); web results still index old directory category pages. No criteria and no listing route exist now;…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-03T18:06Z",
+     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "key": "frontier-f383",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "F383 drop, 3 Dec 2026. Read (search results with Endeavor's own pages): endeavorhealth.org articles 'How to avoid caregiver burnout' and 'Balancing self care and caregiving' (point caregivers to the hospital social work team, respite, support groups), the hospice service page, northshore.org legacy articles. No public…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-03T18:06Z",
+     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
      "key": "frontier-f382",
      "avenue": "frontier",
      "lane": null,
@@ -21975,28 +21997,6 @@
      "added": 0,
      "result": "Read 3 Dec 2026: CDC STEADI 'Stay Independent' brochure (2023; fetched through the web fetch tool, cdc.gov refuses curl): 12-item checklist (fallen in past year 2 points, cane or walker advised 2, others 1; 4 or more means possible risk; discuss with your doctor) and four steps (speak up; keep moving with strength and…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T06:42Z",
-     "run": "cse_014eaiSduWK9vACKtGJNxG5o",
-     "key": "frontier-f238",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 1,
-     "result": "Read 3 Dec 2026: HFS 'Renewing My Medicaid' (HealthChoice Illinois members renew yearly; mailed letter; Manage My Case; no response ends coverage; 1-866-255-5437), HFS SNAP & Medicaid joint fact sheet (6-month renewals and work rules for ACA adults 19-64 without Medicare from 1 Jan 2027; update contact details at abe.…",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T06:35Z",
-     "run": "cse_014eaiSduWK9vACKtGJNxG5o",
-     "key": "frontier-f237",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 1,
-     "result": "Read 3 Dec 2026: IDPH Long-term Care Annual Report 2025, 'Division of Long-Term Care: Assisted Living' (p. 30): 516 licensed establishments; 2024: 670 complaints, 1,650 allegations (464 substantiated, 1,114 unsubstantiated, 72 pending); 21,418 reported incidents, 1,063 qualifying as complaints; fines collected 16,450.…",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -29393,9 +29393,14 @@
      "evidence": "Keyword search 3 Dec 2026: R3 dropped hospital social work routes on 22 Nov (no public resource list); F345 found only phone routes for case management; Endeavor's caregiver education pages themselves were not read.",
      "output": "A verdict (act with one prepared handoff, watch or drop); reopening R3 only with the new evidence named.",
      "why": "The hospital is where most families first meet the decision; any public resource page there is the highest-intent placement we could get.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T18:05Z",
-     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6"
+     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T18:06Z",
+     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "added": 0,
+     "result": "F383 drop, 3 Dec 2026. Read (search results with Endeavor's own pages): endeavorhealth.org articles 'How to avoid caregiver burnout' and 'Balancing self care and caregiving' (point caregivers to the hospital social work team, respite, support groups), the hospice service page, northshore.org legacy articles. No public outside-resource list and no route to suggest one; the case-management phone route is already in Joseph's call script (F345). R3 not reopened: no new evidence."
     },
     {
      "id": "F384",
@@ -29405,9 +29410,14 @@
      "evidence": "growth.json orgs lists Evanston Public Library (status open); L10 read library resource guides generally on 1 Dec; the EPL directory link was a 404 on 22 Nov (D10). The criteria page itself has not been read.",
      "output": "A verdict with the criteria quoted; one prepared handoff only if the criteria allow independent guides.",
      "why": "Librarians answer exactly the 'where do I start' question, and their lists are trusted.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T18:05Z",
-     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6"
+     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T18:06Z",
+     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "added": 0,
+     "result": "F384 drop, 3 Dec 2026. Read: epl.org/community-organizations-directory/ (404) and its submit view (404); epl.org/directory (library staff and branches, no community listings); epl.org/?p=675 'Evanston Care Network' (404); web results still index old directory category pages. No criteria and no listing route exist now; matches D10 (22 Nov). EPL stays in growth.json orgs through its program proposal (ops/proposals/epl-program-proposal.md)."
     },
     {
      "id": "F385",
