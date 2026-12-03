@@ -13194,11 +13194,7 @@
     "verification:main b7e3a41",
     "publish_pr:#159",
     "publish_pr:#159"
-   ],
-   "current": {
-    "what": "explore:frontier:F202",
-    "since_utc": "2026-12-03T05:32Z"
-   }
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
@@ -18744,6 +18740,17 @@
     {
      "utc": "2026-12-03T05:32Z",
      "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "key": "frontier-f202",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "3 Dec 2026: City of Evanston Levy Senior Center pages (search, cityofevanston.org): the center publishes a monthly eNewsletter 'to stay up to date on Levy's programs and events' with a sign-up, shared with Evanston Public Library on the Dementia Friendly page; no submission route for community notices or outside resou…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-03T05:32Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
      "key": "frontier-f201",
      "avenue": "frontier",
      "lane": null,
@@ -20365,17 +20372,6 @@
      "candidates": 1,
      "added": 0,
      "result": "2 Dec 2026: Pew 'Family Caregivers are Wired for Health' (20 Jun 2013) summary read: caregivers (40% of adults, mostly 30-64) more often seek others with the same concern and read others' personal experiences; 37% of phone owners searched health info by phone. Nothing to apply: peer-seeking is already the measured cha…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-02T06:21Z",
-     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
-     "key": "frontier-f65",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "2 Dec 2026: Main Street Evanston home page read: business directory, news/event listing submissions, paid banners, shopping newsletter; no resident/senior resources or outside guides. Downtown Evanston: no connection / 503; Evanston Chamber: host unresolvable from this environment; not read. Drop; reopens if Downtown …",
      "verdict": "drop"
     }
    ],
@@ -24725,9 +24721,14 @@
      "evidence": "The Levy Center's pages and Senior Services were read (who-to-call); its newsletter content and submission route have not been read.",
      "output": "A verdict (act with one prepared notice text, watch or drop).",
      "why": "The Levy newsletter reaches Evanston's older residents and the families who read it with them.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T05:29Z",
-     "added_by": "cse_014eaiSen4rNcMdnXbztr96W"
+     "added_by": "cse_014eaiSen4rNcMdnXbztr96W",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T05:32Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "added": 0,
+     "result": "3 Dec 2026: City of Evanston Levy Senior Center pages (search, cityofevanston.org): the center publishes a monthly eNewsletter 'to stay up to date on Levy's programs and events' with a sign-up, shared with Evanston Public Library on the Dementia Friendly page; no submission route for community notices or outside resources is published (contacts: Levy 847-448-8250, City 311). DROP: the newsletter carries the City's own programs; asking for a notice would be a cold phone call (owner time) with no published route. The City's Senior Services were already emailed (em-1128c follow-up, 3 Dec)."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
