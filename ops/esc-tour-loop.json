@@ -12946,15 +12946,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd49BhSq5BA8C72iLR",
-   "utc": "2026-12-03T02:39Z",
+   "utc": "2026-12-03T02:40Z",
    "since_utc": "2026-12-03T02:27Z",
-   "productive_min": 12,
+   "productive_min": 13,
    "deliverables": [
     "publish_pr:#154"
    ],
    "current": {
-    "what": "explore:frontier:F139",
-    "since_utc": "2026-12-03T02:39Z"
+    "what": "explore:frontier:F140",
+    "since_utc": "2026-12-03T02:40Z"
    }
   },
   "monitor": {
@@ -18441,6 +18441,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-03T02:40Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "key": "frontier-f139",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 5,
+     "added": 0,
+     "result": "Read 3 Dec 2026: web.dev 'Web Vitals' (good = LCP 2.5 s or less, INP 200 ms or less, CLS 0.1 or less, at the 75th percentile). Measured 3 Dec with the session's Chromium (Playwright, Moto G4 profile, 4x CPU throttle, 1.6 Mbps / 150 ms network) the five live pages with most impressions in the 2 Dec Make read: does-medi…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T02:39Z",
      "run": "cse_014eaiSd49BhSq5BA8C72iLR",
      "key": "frontier-f138",
@@ -20063,17 +20074,6 @@
      "added": 0,
      "result": "Read 1 Dec 2026: Danny Meyer's own words in NPR's 'Restaurateur Shares the Secret of His Success' (17 Oct 2006), full transcript. The one idea that bears on a tour request: hospitality is how the person feels at first contact; never leave them with only 'no'; a mistake is a chance for a good last chapter. Our first co…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-01T17:22Z",
-     "run": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
-     "key": "frontier-f23",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Walked 1 Dec 2026 on a phone, non-GET requests blocked, nothing submitted: journeycare.org home and its 'Request Care' page; visitingangels.com home form; a Home Instead location page returned a bot checkpoint (not read). JourneyCare's request page states what follows: 'We will get back to you as quickly as possible t…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -23348,9 +23348,14 @@
      "evidence": "No note has measured page speed; Google uses page experience signals; the five pages hold most of the 2461 impressions in the 2 Dec read.",
      "output": "Note; one fix PR (BUILD WHAT YOU FIND) for a real fault in our code, or 'nothing to apply' with the measured numbers.",
      "why": "A slow first screen on a phone loses the family before the guide answers; field untouched by every note.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T02:36Z",
-     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR"
+     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T02:40Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "added": 0,
+     "result": "Read 3 Dec 2026: web.dev 'Web Vitals' (good = LCP 2.5 s or less, INP 200 ms or less, CLS 0.1 or less, at the 75th percentile). Measured 3 Dec with the session's Chromium (Playwright, Moto G4 profile, 4x CPU throttle, 1.6 Mbps / 150 ms network) the five live pages with most impressions in the 2 Dec Make read: does-medicare-pay-for-senior-care LCP 1.62 s CLS 0; va-caregiver-support-program 0.91 s, 0.024; illinois-benefit-access-program 1.01 s, 0.024; illinois-nursing-home-preadmission-screening 0.92 s, 0; illinois-advance-directive-power-of-attorney 0.93 s, 0. LCP element is the first paragraph…"
     },
     {
      "id": "F140",
