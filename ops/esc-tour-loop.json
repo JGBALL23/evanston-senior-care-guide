@@ -13949,7 +13949,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbmDfvsNvz8nFdjTGV",
-   "utc": "2026-12-03T09:07Z",
+   "utc": "2026-12-03T09:10Z",
    "since_utc": "2026-12-03T09:07Z"
   },
   "monitor": {
@@ -26869,6 +26869,78 @@
      "run": "cse_014eaiSbJiEERrLNmhbrTeCx",
      "added": 0,
      "result": "3 Dec 2026: read chicagolighthouse.org/glenview/ (Huber Vision Rehabilitation Center, 222 Waukegan Rd, Glenview; low vision clinic with optometry, counseling and occupational therapy; appointment-based), /program/seniors-program/ (free weekly programming for adults 55+ facing vision loss) and /patients-clients/ and /about/faqs/; web results for the IDHS Older Blind program (CSFA 444-30-0189, adults 55+); medicare.gov coverage pages for macular degeneration and routine eye exams (both 200) and va.gov vision-care (links to blind and low vision Veteran services). Google suggestions 3 Dec: 'does …"
+    },
+    {
+     "id": "F273",
+     "priority": 3,
+     "lever": "teacher: HUD/CFPB reverse mortgages and…",
+     "question": "LEARN. TEACHER (field not yet read: reverse mortgages when a parent moves). Read HUD's own HECM pages and the CFPB's reverse mortgage pages. What happens to a reverse mortgage when the borrower moves to assisted living or a nursing home (the 12-month rule, a spouse who stays, repayment and the heirs' options), and does any page of ours answer a family asking whether a parent's reverse mortgage or home equity can pay for assisted living?",
+     "evidence": "A search of all 272 frontier questions on 3 Dec 2026 finds none on reverse mortgages; main's _dist (b7e3a41) has no page mentioning 'reverse mortgage'; DEMAND.md Open lists selling the house to pay for care, the closest neighbour.",
+     "output": "A build task for one sourced page or section if the gap holds and the evidence DEMAND.md accepts exists; otherwise 'nothing to apply' with the reason.",
+     "why": "Home equity is how most Evanston families pay for assisted living; a family weighing it is at the decision stage.",
+     "status": "open",
+     "added_utc": "2026-12-03T09:09Z",
+     "added_by": "cse_014eaiSbmDfvsNvz8nFdjTGV"
+    },
+    {
+     "id": "F274",
+     "priority": 3,
+     "lever": "teacher: Google SEO Starter Guide on li…",
+     "question": "LEARN. TEACHER (field not yet read: internal links and anchor text). Read Google Search Central's SEO Starter Guide sections on links and anchor text. Our guide with the most impressions (does-medicare-pay-for-senior-care, 1,239 impressions, 0 clicks, 28 days to 29 Nov) answers a national question: how, by Google's own guidance, should it lead the Illinois and Evanston reader on to the local pages (/assisted-living-evanston/, assisted-living-cost-illinois) where a tour decision happens, and does it today?",
+     "evidence": "Search Console read of 2 Dec 2026 (cloud.json): the Medicare guide holds about half of all impressions; /assisted-living-evanston/ has 10 impressions; no frontier question has read Google's guidance on links or anchor text (keyword search of 272 questions, 3 Dec).",
+     "output": "A small review PR against main adding or renaming internal links on the Medicare guide, or 'holds' with what was checked.",
+     "why": "Reach is the bottleneck (S11): the site's biggest audience should find the local next step.",
+     "status": "open",
+     "added_utc": "2026-12-03T09:09Z",
+     "added_by": "cse_014eaiSbmDfvsNvz8nFdjTGV"
+    },
+    {
+     "id": "F275",
+     "priority": 3,
+     "lever": "company: Evanston SRES real estate agen…",
+     "question": "LEARN. COMPANY (field not yet read: real estate agents who specialise in older sellers). Read NAR's own page on the Seniors Real Estate Specialist (SRES) designation and the public pages of Evanston and North Shore agents or brokerages that list it. Do they publish resource pages or guides for families selling a parent's home before a move, and would a neutral guide on paying for care fit as a resource there?",
+     "evidence": "F34 read real estate and downsizing in general; no question has read the SRES designation or agents who hold it (keyword search, 3 Dec 2026). DEMAND.md Open lists selling a parent's house to pay for care.",
+     "output": "Map items with ACT, WATCH or DROP; for ACT one prepared email text for the operator; or 'nothing to apply'.",
+     "why": "An agent selling a parent's house meets the family weeks before a move, which is the reach the site lacks.",
+     "status": "open",
+     "added_utc": "2026-12-03T09:09Z",
+     "added_by": "cse_014eaiSbmDfvsNvz8nFdjTGV"
+    },
+    {
+     "id": "F276",
+     "priority": 3,
+     "lever": "teacher: Cook County senior tax deferral",
+     "question": "LEARN. TEACHER (field not yet read: the Illinois Senior Citizens Real Estate Tax Deferral Program). Read the Cook County Treasurer's or Assessor's own page and the Illinois statute (320 ILCS 30) on the deferral program. Who qualifies, what does it cost, and what happens to the deferred tax when the owner moves to assisted living or sells? Does any page of ours tell a family keeping a parent's house during a move about it?",
+     "evidence": "F63 read county senior exemptions; no question has read the deferral program (keyword search 'deferral', 3 Dec 2026); main's _dist has no 'tax deferral'.",
+     "output": "A sourced addition (Improve PR) to a live guide where the gap is real, or 'nothing to apply'.",
+     "why": "A family deciding whether to keep or sell the house during a move needs the true carrying cost.",
+     "status": "open",
+     "added_utc": "2026-12-03T09:09Z",
+     "added_by": "cse_014eaiSbmDfvsNvz8nFdjTGV"
+    },
+    {
+     "id": "F277",
+     "priority": 3,
+     "lever": "company: Illinois home-sharing programs",
+     "question": "LEARN. COMPANY (field not yet read: home sharing for older adults). Read the public pages of any home-sharing or homesharing-matching program serving Evanston or the North Shore and the National Shared Housing Resource Center's own pages. What do they say about who it fits and what families ask, and does our levels-of-care or home-versus-move guide need a line on it?",
+     "evidence": "No frontier question has read home sharing (keyword search 'home shar', 3 Dec 2026).",
+     "output": "Map item with ACT, WATCH or DROP; an Improve task if a family need is uncovered; or 'nothing to apply'.",
+     "why": "Families weigh every alternative before touring; a guide that names them honestly earns trust.",
+     "status": "open",
+     "added_utc": "2026-12-03T09:09Z",
+     "added_by": "cse_014eaiSbmDfvsNvz8nFdjTGV"
+    },
+    {
+     "id": "F278",
+     "priority": 3,
+     "lever": "teacher: status quo bias in moving deci…",
+     "question": "LEARN. TEACHER (field not yet read: status quo bias and the endowment effect). Read the original paper by Samuelson and Zeckhauser (1988) or Kahneman, Knetsch and Thaler (1991) as published, or the authors' own summaries. What do they show about why people keep the current option even when a change is better, and what single honest change to our home-or-assisted-living guide would make the cost of staying put as visible as the cost of moving, without fear or pressure?",
+     "evidence": "S10 (four forces) and F141 (procrastination) read neighbouring ideas; no note has read status quo bias itself (keyword search, 3 Dec 2026).",
+     "output": "One change in a live guide as a review PR, or 'not applied' with the reason.",
+     "why": "Families delay a tour because the present feels free; making its costs visible is honest and moves the decision.",
+     "status": "open",
+     "added_utc": "2026-12-03T09:09Z",
+     "added_by": "cse_014eaiSbmDfvsNvz8nFdjTGV"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
