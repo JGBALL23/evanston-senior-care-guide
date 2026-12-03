@@ -15400,7 +15400,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfEfm9MzbAfED8dBmW",
-   "utc": "2026-12-03T22:00Z",
+   "utc": "2026-12-03T22:01Z",
    "since_utc": "2026-12-03T21:03Z",
    "productive_min": 60,
    "deliverables": [
@@ -33432,6 +33432,78 @@
      "run": "cse_014eaiSfEfm9MzbAfED8dBmW",
      "added": 0,
      "result": "Searched 3 Dec 2026 Endeavor Health pages for Evanston Hospital (location, patient experience, patient rights, phone directory): no family resource centre, caregiver library or route for outside material published; volunteer office and social services by phone only. Drop. Note ops/strategy/F555-hospital-family-resources.md."
+    },
+    {
+     "id": "F556",
+     "priority": 3,
+     "lever": "company: OLLI at Northwestern",
+     "question": "LEARN. COMPANY (a place where people in their 50s to 70s in Evanston gather to learn): read the Osher Lifelong Learning Institute at Northwestern's own public pages: who its members are, whether it publishes a members' newsletter, bulletin, study-group proposal route or community announcements policy, and what each requires. Is there a published route by which a sourced resource (the who-to-call printable or a talk) could reach its members without Joseph present?",
+     "evidence": "grep 'Osher' and 'Lifelong Learning' 0 in ops/strategy and ops/research (3 Dec 2026). Many members are of an age to be helping a parent.",
+     "output": "The note in ops/strategy/; a prepared handoff or ONLY YOU line for one published route, or 'nothing to apply' with why.",
+     "why": "Reach is the bottleneck (S11). LEARN.md step 5.",
+     "status": "open",
+     "added_utc": "2026-12-03T22:01Z",
+     "added_by": "cse_014eaiSfEfm9MzbAfED8dBmW"
+    },
+    {
+     "id": "F557",
+     "priority": 3,
+     "lever": "company: CPL senior pages",
+     "question": "LEARN. COMPANY: read the Chicago Public Library's public pages for older adults and caregivers, and those of its Rogers Park and Edgewater branches: which outside resources they list, whether a branch publishes a community board or resource-list route, and what it requires. Is there a published route for the who-to-call printable or a guide link?",
+     "evidence": "grep 'Chicago Public Library' 0 in ops/strategy and ops/research (3 Dec 2026). Rogers Park and Edgewater border Evanston; post texts already target their groups (P-RP-1214, P-EDG-1212).",
+     "output": "The note in ops/strategy/; a prepared handoff for a route with a published contact, or 'nothing to apply' with why.",
+     "why": "Reach is the bottleneck (S11). LEARN.md step 5.",
+     "status": "open",
+     "added_utc": "2026-12-03T22:01Z",
+     "added_by": "cse_014eaiSfEfm9MzbAfED8dBmW"
+    },
+    {
+     "id": "F558",
+     "priority": 3,
+     "lever": "teacher: Kahneman, peak-end rule",
+     "question": "LEARN. TEACHER (Daniel Kahneman, the peak-end rule, read in his own published lecture text or the original paper's abstract; say which). People judge an experience by its most intense moment and its end. What is the end of a family's visit to a guide today (the last screen before they leave), and what one honest change to how a guide ends would leave them better placed, within the two-routes rule for the assessment?",
+     "evidence": "grep 'peak-end' 0 in ops/strategy and the loop file (3 Dec 2026). Guides end with Related guides, the assessment block and the footer (main 8bf3790).",
+     "output": "The note in ops/strategy/; one change on a review branch, or 'nothing to apply' with why.",
+     "why": "LEARN.md step 5: six questions open; owner, 3 Dec 2026: study and apply the same session.",
+     "status": "open",
+     "added_utc": "2026-12-03T22:01Z",
+     "added_by": "cse_014eaiSfEfm9MzbAfED8dBmW"
+    },
+    {
+     "id": "F559",
+     "priority": 3,
+     "lever": "company: AmeriCorps Seniors RSVP",
+     "question": "LEARN. COMPANY: read the public pages of the AmeriCorps Seniors (RSVP) or other senior volunteer programmes that serve Evanston and the North Shore: what their volunteers do (friendly visiting, Medicare counselling, transport), whether they publish a resource list for volunteers, and how outside resources are added to it. Only their own published pages; no one is contacted.",
+     "evidence": "grep 'AmeriCorps' and 'RSVP' 0 in ops/strategy and ops/research (3 Dec 2026). Volunteer visitors see older adults at home every week.",
+     "output": "The note in ops/strategy/; a prepared handoff for one published route, or 'nothing to apply' with why.",
+     "why": "Reach is the bottleneck (S11). LEARN.md step 5.",
+     "status": "open",
+     "added_utc": "2026-12-03T22:01Z",
+     "added_by": "cse_014eaiSfEfm9MzbAfED8dBmW"
+    },
+    {
+     "id": "F560",
+     "priority": 3,
+     "lever": "company: IDoA Aging Matters",
+     "question": "LEARN. COMPANY: read the Illinois Department on Aging's 'Aging Matters' newsletter archive and sign-up page: what it publishes, whether it takes submissions or lists outside resources, and who it reaches. Is there a published route for a sourced, free resource like the who-to-call printable or a guide?",
+     "evidence": "Aging Matters is named once in ops/strategy notes (3 Dec 2026); its archive page was seen on ilaging.illinois.gov in this session's research.",
+     "output": "The note in ops/strategy/; a prepared handoff for a published route, or 'nothing to apply' with why.",
+     "why": "Reach is the bottleneck (S11). LEARN.md step 5.",
+     "status": "open",
+     "added_utc": "2026-12-03T22:01Z",
+     "added_by": "cse_014eaiSfEfm9MzbAfED8dBmW"
+    },
+    {
+     "id": "F561",
+     "priority": 3,
+     "lever": "company: retiree associations",
+     "question": "LEARN. COMPANY: read the public pages of retiree associations of the large employers in Evanston (Northwestern University, the City of Evanston, District 65 and ETHS): whether they publish a newsletter, a resource page or a talk series for members, and how outside material is accepted. Only their own published pages; no one is contacted.",
+     "evidence": "grep 'Retirees' 0 in ops/strategy, ops/research and the loop file (3 Dec 2026). Retirees and the employees who are their children are both readers the guide serves.",
+     "output": "The note in ops/strategy/; a prepared handoff or ONLY YOU line for one published route, or 'nothing to apply' with why.",
+     "why": "Reach is the bottleneck (S11). LEARN.md step 5.",
+     "status": "open",
+     "added_utc": "2026-12-03T22:01Z",
+     "added_by": "cse_014eaiSfEfm9MzbAfED8dBmW"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
