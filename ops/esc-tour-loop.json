@@ -14464,9 +14464,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdVmJKE6g4NmuriKa6",
-   "utc": "2026-12-03T18:00Z",
+   "utc": "2026-12-03T18:01Z",
    "since_utc": "2026-12-03T17:42Z",
-   "productive_min": 17
+   "productive_min": 18
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -20361,6 +20361,28 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T18:01Z",
+     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "key": "frontier-f373",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "F373 watch, 3 Dec 2026. Read YouTube results (first 8) for illinois benefit access program, va caregiver program pcafc, does medicare pay for assisted living, illinois medicaid nursing home spend down. Gaps: no walkthrough of the Benefit Access online application; spend-down nearly empty. VA and Medicare queries crowd…",
+     "verdict": "watch"
+    },
+    {
+     "utc": "2026-12-03T18:00Z",
+     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "key": "frontier-f372",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "F372 watch, 3 Dec 2026. Tried: yelp.com search for Evanston assisted living (HTTP 403 to this environment; not retried, no other route sought); web search for Yelp 'Ask the Community' questions on Evanston senior-care listings (no Yelp pages indexed; results were directories only). No public family question read, so n…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-03T18:00Z",
      "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
      "key": "frontier-f371",
@@ -21975,28 +21997,6 @@
      "added": 0,
      "result": "Read 3 Dec 2026: IDPH Long-term Care Annual Report 2025 (dated 1 July 2025, linked from IDPH's nursing homes page): licensed facilities 1,032 (2023) and 1,002 (2024) across all long-term care types; state licensure violations by level 2022-2024 (AA: 23, 16, 22; A: 445, 429, 400; totals 1,115, 1,313, 1,747; the narrati…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T05:49Z",
-     "run": "cse_014eaiSen4rNcMdnXbztr96W",
-     "key": "frontier-f226",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 1,
-     "result": "Read 3 Dec 2026: IDoA FY25 Annual Report (PDF): Senior HelpLine 135,995 calls; Benefit Access Program 43%, Elder Rights 17%, CCP 14%, Medicare and health coverage counseling 12%, OAS services 3%. Every top category already has a live guide (BAP, elder abuse/ombudsman, CCP, SHIP), and the BAP guide is the site's best p…",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T05:49Z",
-     "run": "cse_014eaiSen4rNcMdnXbztr96W",
-     "key": "frontier-f225",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "3 Dec 2026 (City pages and documents via search, cityofevanston.org): Fleetwood-Jourdain Community Center (1655 Foster St., (847) 448-8254) hosts a weekly senior congregate lunch (caterer contract 2023-24: up to 30 meals on Wednesdays, AgeOptions-funded), Access Evanston applications and wheel-tax discounts; the City …",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -29201,9 +29201,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'yelp' appears in no question or note; DEMAND.md accepts questions families asked in public.",
      "output": "Demand evidence recorded (type, venue kind, date, no names) or a DEMAND.md entry, or 'not applied' with the reason.",
      "why": "Families ask practical questions where they compare places; an unanswered one is a page that would meet them at the decision.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T17:59Z",
-     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6"
+     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T18:00Z",
+     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "added": 0,
+     "result": "F372 watch, 3 Dec 2026. Tried: yelp.com search for Evanston assisted living (HTTP 403 to this environment; not retried, no other route sought); web search for Yelp 'Ask the Community' questions on Evanston senior-care listings (no Yelp pages indexed; results were directories only). No public family question read, so no demand evidence. Reopens if Yelp pages become readable here or a Yelp question surfaces in search results."
     },
     {
      "id": "F373",
@@ -29213,9 +29218,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'youtube' appears in no question or note.",
      "output": "A verdict and, only if the evidence holds, one lettered decision line for the next package.",
      "why": "Families who will not read a long page will watch five minutes; if no one local answers there, the slot is open.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T17:59Z",
-     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6"
+     "added_by": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T18:01Z",
+     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
+     "added": 0,
+     "result": "F373 watch, 3 Dec 2026. Read YouTube results (first 8) for illinois benefit access program, va caregiver program pcafc, does medicare pay for assisted living, illinois medicaid nursing home spend down. Gaps: no walkthrough of the Benefit Access online application; spend-down nearly empty. VA and Medicare queries crowded. A video needs Joseph's voice (lettered decision); demand not shown (Benefit Access guide 3 clicks/month). Reopens at >=10 clicks for Benefit Access or Medicaid LTC guide in a Make read, or a public family question on applying. Note ops/strategy/F373-youtube-gap.md."
     },
     {
      "id": "F374",
