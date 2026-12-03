@@ -517,23 +517,6 @@
    "found_utc": "2026-12-03T02:42Z",
    "not_before_utc": "2026-12-04T03:00Z",
    "note": "3 Dec (cse_014eaiSd49BhSq5BA8C72iLR): research done (ops/research/local-intent-search-2026-12-03.md): local searches are won by directories; /assisted-living-evanston/ already answers the cost query on-page and lacks only the list. Nursing-home rows ready from CMS data (8 in Evanston). Blocked: IDPH's assisted living list (llcs.dph.illinois.gov facility-lookup) will not load from this session (scripts answer 400 / ERR_BLOCKED_BY_ORB; curl gets only the shell); the open-data copy is from 2019. Tried: curl, Chromium via Playwright, data.illinois.gov, IDPH data catalog. Needs: the supervising session's Chrome to save the Evanston assisted living / shared housing / dementia-program rows to ops/research/idph-evanston-al-2026-12.csv; then the build runs unchanged. Title and link changes wait for the directory (the page's on-page answer to the one local query is already there)."
-  },
-  {
-   "id": "ACQ-447",
-   "task": "Rebase #155 (named next step under the short answer on seven guides) onto main now that package #154 is merged, rebuild, run every suite, and open it as tomorrow's first package with whatever else is verified by then.",
-   "workstream": "publish",
-   "source": "supervisor",
-   "key": "rebase-155-after-154",
-   "priority": 1,
-   "evidence": "#154 merged 3 Dec; #155 was cut from main before it and carries its own rebuilt _dist.",
-   "expected_tour_acquisition_value": "The first-screen next step is the conversion fix from the path-to-tour walk; it should go live first thing.",
-   "executor": "worker (research and preparation only)",
-   "done_when": "#155's content is in a package PR based on current main that passes every suite.",
-   "lane": "publish",
-   "status": "ready",
-   "found_utc": "2026-12-03T03:08Z",
-   "not_before_utc": "2026-12-03T05:00Z",
-   "note": "3 Dec 05:05Z (cse_014eaiSen4rNcMdnXbztr96W): not_before passed; #155 open, mergeable clean, head 1e471bb already contains main with #154; worked with the package cut."
   }
  ],
  "completed": [
@@ -12228,6 +12211,52 @@
    },
    "done_utc": "2026-12-03T05:03Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-447",
+   "task": "Rebase #155 (named next step under the short answer on seven guides) onto main now that package #154 is merged, rebuild, run every suite, and open it as tomorrow's first package with whatever else is verified by then.",
+   "workstream": "publish",
+   "source": "supervisor",
+   "key": "rebase-155-after-154",
+   "priority": 1,
+   "evidence": "#154 merged 3 Dec; #155 was cut from main before it and carries its own rebuilt _dist.",
+   "expected_tour_acquisition_value": "The first-screen next step is the conversion fix from the path-to-tour walk; it should go live first thing.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "#155's content is in a package PR based on current main that passes every suite.",
+   "lane": "publish",
+   "status": "done",
+   "found_utc": "2026-12-03T03:08Z",
+   "not_before_utc": "2026-12-03T05:00Z",
+   "note": "3 Dec 05:05Z (cse_014eaiSen4rNcMdnXbztr96W): not_before passed; #155 open, mergeable clean, head 1e471bb already contains main with #154; worked with the package cut.",
+   "result": "#155 (head 1e471bb, already holding main with #154) merged without conflict into package branch claude/package-20261203-2 cut from current main b7e3a41, with #156, #157 and #158. Build leaves git status empty; every suite passes (test.js 768/768, check-guides 5080/5080, paying_nav 364/364, direct_inquiry 29/29, all tools/test_* suites); check-mobile-nav not run (websockets missing). Package PR #159 opened.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "#159"
+   },
+   "done_utc": "2026-12-03T05:06Z",
+   "minutes": 3
+  },
+  {
+   "id": "ACQ-450",
+   "task": "Cut the daily package",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "followup",
+   "key": "package:20261203",
+   "priority": 1,
+   "evidence": "daily package rule",
+   "expected_tour_acquisition_value": "one approval a day puts finished work in front of families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "controller/package and owner_review_needed rewritten; the pull request opened, updated or not needed",
+   "status": "done",
+   "found_utc": "2026-12-03T05:04Z",
+   "result": "Daily package 3 Dec cut at the start of the window: PR #159 (claude/package-20261203-2, head c534ccc, from main b7e3a41) contains #155, #156, #157, #158; nothing OUT; no Look-at-these change; tests changed: none; every suite passes except check-mobile-nav (not run: websockets). controller/package rewritten; publish lane open_prs [159]. owner_review_needed rewritten: package line, one lettered decision (A: the 570-3422 line, a fact only Joseph knows, from map I08a), ONLY YOU (with the two form submissions from L22a and F138a) and FOR THE OPERATOR kept.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "#159"
+   },
+   "done_utc": "2026-12-03T05:06Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -12238,7 +12267,7 @@
   "picked": "none",
   "why": "Worked: checked due work; nothing due before 04:50Z. stopped: no-worthwhile-work; resume: 05:00Z package cut"
  },
- "last_verified_action": "ACQ-449 done 2026-12-03T05:03Z: Package #154 (merged 3 Dec 03:08Z) checked 3 Dec 05:1xZ: #150, #152 and #153 all show merged and their head commits are ancestors of main b7e3a41; nothing left…",
+ "last_verified_action": "ACQ-450 done 2026-12-03T05:06Z: Daily package 3 Dec cut at the start of the window: PR #159 (claude/package-20261203-2, head c534ccc, from main b7e3a41) contains #155, #156, #157, #158; nothi…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -12273,7 +12302,9 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec); two optional calls to offices that publish no email address: New Trier Township social services 847-446-8202 and Village of Northbrook 847-272-5050 about its Senior Housing Resources directory.",
+  "PACKAGE 3 Dec (one merge, 3 minutes): merge #159. It brings a named next step under the short answer on seven high-impression guides (#155), large image previews in Google (#156), images in the guides' structured data (#157) and a screen-reader-tagged who-to-call PDF (#158); no form, consent, privacy, tracking or Westminster Place change. #154 (couples guide, memory care local support, Benefit Access link) was merged and is live since 03:30Z. After the merge the publish task puts it live by itself.",
+  "A. Is (847) 570-3422 still Westminster Place's general line? It is printed in the privacy notice and as the home page fallback, but no Westminster Place page lists it today (checked 1 Dec, ops/research/phone-numbers-2026-12-01.md). Yes = nothing changes; no = say which number, and a review PR follows. 1 minute. Tried: every Westminster Place page and the site's own files; stopped by: a fact only you know.",
+  "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec); two optional calls to offices that publish no email address: New Trier Township social services 847-446-8202 and Village of Northbrook 847-272-5050 about its Senior Housing Resources directory. Two web forms with texts ready: City of Evanston Aging Well Series presenter interest form (ops/proposals/evanston-aging-well-series-presenter.md, about 6 minutes) and Evanston Lighthouse Rotary's Contact Us form for a 20-minute talk (ops/proposals/evanston-lighthouse-rotary-talk.md, about 5 minutes).",
   "FOR THE OPERATOR (nothing for you to do): an indexing request in Search Console for /assisted-living-evanston/ (live with #91 since 28 Nov 21:30Z). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (tested 1 Dec, ACQ-379; all 13 emails sent 18-25 Nov went out that way, 9 from the second identity): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link from growth.json or ops/proposals, then open the sent copy and confirm no google.com/url. The six follow-ups in ops/proposals are rewritten as corrected first emails. Post texts for 2-10 Dec are ready in growth.json. ilga.gov: no browser check needed any more: the /legislation/ilcs/documents/ addresses redirect to /Documents/ for a browser and 404 only for a bare agent (I01, 1 Dec); the one dead statute link is fixed in #133."
  ],
  "hourly_backlog_policy": {
@@ -13097,12 +13128,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSen4rNcMdnXbztr96W",
-   "utc": "2026-12-03T05:03Z",
+   "utc": "2026-12-03T05:06Z",
    "since_utc": "2026-12-03T03:57Z",
-   "productive_min": 2,
+   "productive_min": 6,
    "deliverables": [
     "map_item:S2, R1, SC5",
-    "verification:main b7e3a41"
+    "verification:main b7e3a41",
+    "publish_pr:#159",
+    "publish_pr:#159"
    ]
   },
   "monitor": {
@@ -17951,14 +17984,15 @@
   },
   "procedure": "v4.3.3 with the daily package and the independent reader (25 Nov 2026 15:29Z: a reviewer agent inside the session checks what the session wrote, so a check no longer waits for another session; work that still needs another session is started by Make at once, except before the day's package cut and when the day's Make operations are used; Search Console data arrives from Make in the start message once Joseph has signed in)",
   "package": {
-   "pr": 154,
-   "branch": "claude/package-20261203",
-   "head": "c65b81b",
-   "cut_utc": "2026-12-03T02:30Z",
+   "pr": 159,
+   "branch": "claude/package-20261203-2",
+   "head": "c534ccc",
+   "cut_utc": "2026-12-03T05:06Z",
    "contains": [
-    150,
-    152,
-    153
+    155,
+    156,
+    157,
+    158
    ],
    "batch": null,
    "accuracy": null,
@@ -17968,10 +18002,7 @@
     90
    ],
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
-   "about": "The daily approval package (procedure step 7, DAILY PACKAGE). One pull request for Joseph to merge; the worker re-cuts it once a day. after_merge is changed only by a session that heard Joseph say how the site gets deployed.",
-   "owner_actions": [],
-   "note": "2026-12-03T02:30Z night cut of 3 Dec (UTC) by the ESCG worker (cse_014eaiSd49BhSq5BA8C72iLR, ACQ-442 from the supervisor): new package #154 from main 700bc22 merging #150, #152, #153 (clean) -> c65b81b; build clean (69 URLs), every suite passes (check-mobile-nav not run: websockets); quotecheck 10/10 memory care, 11/11 Benefit Access; couples guide's 7 ftp.ilga.gov pages unreadable here (TLS issuer), text identical to verified #150 head 4a140ca. | 2026-12-02T09:14Z fourth cut of 2 Dec by the ESCG worker (cse_014eaiSc1YtBBBrZB8G2Zyhs, after ACQ-425/426/427/428): #149 merged clean onto f409d42 -> 034532a; build clean (68 URLs), every suite passes (check-mobile-nav not run: websockets); quotecheck va-caregiver-support-program 36/36 FOUND. Earlier: 2026-12-02T05:34Z second cut of 2 Dec by the ESCG worker (cse_014eaiSf7sUzjxM5qn5CNqCg, after ACQ-408/409/410): #144 merged clean onto 3a60e07 -> 9ad93a1; build clean (67 URLs), every suite passes (check-mobile-nav not run: browser); quotecheck 8/8 on the move-out guide. | 2026-12-02T05:01Z morning cut of 2 Dec by the ESCG worker (cse_014eaiScFBSNN9PzNQxe9rrt, ACQ-407): new package #143 from main 4983546 merging #133, #138, #140 (clean), #141 (build-guides.py SRC union: #133's URL line and #141's added idoa_legal entry both kept), #142 (clean) -> 3a60e07; build clean (67 URLs), every suite passes (check-mobile-nav not run: browser); quotecheck 20/20 on the look-back guide; #127 OUT. | 2026-12-02T00:02Z evening cut of 1 Dec by the ESCG worker (cse_014eaiSdKB5Hd5Xjvw8HaKRZ, ACQ-401 from the supervisor): #129 branch at 414aa32 + #135, #130, #131 (build-guides.py SOURCES-LIST UNION, added/removed lines identical to each PR), #132, #134, #136, #139 (clean), #137 (union) -> 79c2970; #133 and #138 OUT (source-line collisions); build clean (67 URLs), every suite passes (check-mobile-nav not run: browser), quotecheck 94/94 FOUND on 7 pages. | 2026-12-01T10:22Z third cut of 1 Dec by the ESCG worker (cse_014eaiSeHp11XgMNnJ9in5uP, after ACQ-243/367/368): new package #129 from main a376f81 merging #128 (Life Plan contracts guide, e061818, Corrections verified); build clean, every suite passes (check-mobile-nav not run: browser), quotecheck 4/4; #127 left OUT as decision A. | 2026-12-01T10:06Z second cut of 1 Dec by the ESCG worker (cse_014eaiSeHp11XgMNnJ9in5uP, after ACQ-366): package #123 merged at 09:50Z, so the package is #127 alone (check-citations.sh supplies the verified ilga",
-   "merged_utc": "2026-12-03T03:08Z"
+   "owner_actions": []
   },
   "next_discovery": "Next: SC5 04:50Z, daily package cut 05:00Z (ACQ-447 with #155-#158), F167-F172 from 05:00Z, monitor 05:13Z, live-page tasks ACQ-417-424 from 06:00Z, VA rate recheck ACQ-076 15:00Z. Waiting on the supervising session: IDPH Evanston rows for ACQ-444.",
   "addenda": [
@@ -18060,8 +18091,10 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     159
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-03T07:57Z",
     "last_planned_utc": "2026-12-02T19:57Z",
     "last_plan_result": "Read 2 Dec 2026: package #143 and batch #148 merged 09:49Z and live 12:31Z (ops/live.json); no drafts page off main, so no page qualifies for a batch; #151 waits on decision A. Nothing to plan.",
