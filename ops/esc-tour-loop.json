@@ -932,11 +932,12 @@
    "executor": "worker (research and preparation only)",
    "done_when": "the sentence is in a review PR with ageoptions.org cited and read the same day, build and suites pass; or dropped if the page no longer offers the program",
    "score": 3.0,
-   "status": "waiting_on_data",
+   "status": "waiting_on_owner",
    "priority": 2,
    "found_utc": "2026-12-03T19:17Z",
-   "not_before_utc": "2026-12-04T06:00Z",
-   "note": "live-page limit reached for 3 Dec Chicago (review PRs #164, #165, #167 and #170 opened today); one per PR from current main from 4 Dec (cse_014eaiSdbX5hV6nhVdpEYTtT)"
+   "not_before_utc": null,
+   "note": "Blocked by the citation-host gate (checked 3 Dec 2026, cse_014eaiSdbX5hV6nhVdpEYTtT): ageoptions.org is not in check-guides.js PRIMARY_HOSTS (medicare.gov, cms.gov, illinois.gov, va.gov, assets.carescout.com, ilga.gov, cityofevanston.org, thehacc.org, irs.gov) nor in ROUTINE.md's list, so the sentence cannot be cited. Join the one host decision for the next package with ACQ-396 (alz.org) and ACQ-484 (HUD/CFPB): may live guides cite ageoptions.org for this one sentence? Yes = supervisor adds the host; then this task runs unchanged from current main.",
+   "waiting_for": "owner's yes or no on the citation host ageoptions.org"
   },
   {
    "id": "ACQ-514",
@@ -995,11 +996,12 @@
    "executor": "worker (research and preparation only)",
    "done_when": "the line is in a review PR on evanston-who-to-call with progresscil.org cited and read the same day, the printable updated only if its test requires, build and suites pass; or dropped if the pages change",
    "score": 3.0,
-   "status": "waiting_on_data",
+   "status": "waiting_on_owner",
    "priority": 2,
    "found_utc": "2026-12-03T19:27Z",
-   "not_before_utc": "2026-12-05T15:00Z",
-   "note": "waits for PR #170 (same page, evanston-who-to-call) to merge or close, then goes into one PR with ACQ-510; never stacked (3 Dec, cse_014eaiSdbX5hV6nhVdpEYTtT)"
+   "not_before_utc": null,
+   "note": "Blocked by the citation-host gate (checked 3 Dec 2026, cse_014eaiSdbX5hV6nhVdpEYTtT): progresscil.org is not in check-guides.js PRIMARY_HOSTS (medicare.gov, cms.gov, illinois.gov, va.gov, assets.carescout.com, ilga.gov, cityofevanston.org, thehacc.org, irs.gov) nor in ROUTINE.md's list, so the sentence cannot be cited. Join the one host decision for the next package with ACQ-396 (alz.org) and ACQ-484 (HUD/CFPB): may live guides cite progresscil.org for this one sentence? Yes = supervisor adds the host; then this task runs unchanged from current main.",
+   "waiting_for": "owner's yes or no on the citation host progresscil.org"
   },
   {
    "id": "ACQ-517",
@@ -1016,11 +1018,12 @@
    "executor": "worker (research and preparation only)",
    "done_when": "the sentence is in a review PR with both pages cited and read the same day, build and suites pass; or dropped under the allowed-host rule",
    "score": 2.0,
-   "status": "waiting_on_data",
+   "status": "waiting_on_owner",
    "priority": 2,
    "found_utc": "2026-12-03T19:34Z",
-   "not_before_utc": "2026-12-04T06:00Z",
-   "note": "live-page limit reached for 3 Dec Chicago (review PRs #164, #165, #167 and #170 opened today); one per PR from current main from 4 Dec (cse_014eaiSdbX5hV6nhVdpEYTtT)"
+   "not_before_utc": null,
+   "note": "Blocked by the citation-host gate (checked 3 Dec 2026, cse_014eaiSdbX5hV6nhVdpEYTtT): ilhousingsearch.org is not in check-guides.js PRIMARY_HOSTS (medicare.gov, cms.gov, illinois.gov, va.gov, assets.carescout.com, ilga.gov, cityofevanston.org, thehacc.org, irs.gov) nor in ROUTINE.md's list, so the sentence cannot be cited. Join the one host decision for the next package with ACQ-396 (alz.org) and ACQ-484 (HUD/CFPB): may live guides cite ilhousingsearch.org for this one sentence? Yes = supervisor adds the host; then this task runs unchanged from current main.",
+   "waiting_for": "owner's yes or no on the citation host ilhousingsearch.org"
   },
   {
    "id": "ACQ-518",
@@ -1058,11 +1061,12 @@
    "executor": "worker (research and preparation only)",
    "done_when": "the sentence is in a review PR with both pages cited and read the same day, build and suites pass; or dropped under the allowed-host rule",
    "score": 3.0,
-   "status": "waiting_on_data",
+   "status": "waiting_on_owner",
    "priority": 2,
    "found_utc": "2026-12-03T19:53Z",
-   "not_before_utc": "2026-12-04T06:00Z",
-   "note": "live-page limit reached for 3 Dec Chicago (review PRs #164, #165, #167 and #170 opened today); one per PR from current main from 4 Dec (cse_014eaiSdbX5hV6nhVdpEYTtT)"
+   "not_before_utc": null,
+   "note": "Blocked by the citation-host gate (checked 3 Dec 2026, cse_014eaiSdbX5hV6nhVdpEYTtT): legalaidchicago.org is not in check-guides.js PRIMARY_HOSTS (medicare.gov, cms.gov, illinois.gov, va.gov, assets.carescout.com, ilga.gov, cityofevanston.org, thehacc.org, irs.gov) nor in ROUTINE.md's list, so the sentence cannot be cited. Join the one host decision for the next package with ACQ-396 (alz.org) and ACQ-484 (HUD/CFPB): may live guides cite legalaidchicago.org for this one sentence? Yes = supervisor adds the host; then this task runs unchanged from current main.",
+   "waiting_for": "owner's yes or no on the citation host legalaidchicago.org"
   },
   {
    "id": "ACQ-522",
@@ -14953,7 +14957,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdbX5hV6nhVdpEYTtT",
-   "utc": "2026-12-03T20:32Z",
+   "utc": "2026-12-03T20:33Z",
    "since_utc": "2026-12-03T20:14Z",
    "productive_min": 20,
    "deliverables": [
