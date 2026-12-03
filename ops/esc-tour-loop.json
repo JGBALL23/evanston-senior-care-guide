@@ -517,21 +517,6 @@
    "found_utc": "2026-12-03T02:42Z",
    "not_before_utc": "2026-12-04T03:00Z",
    "note": "3 Dec (cse_014eaiSd49BhSq5BA8C72iLR): research done (ops/research/local-intent-search-2026-12-03.md): local searches are won by directories; /assisted-living-evanston/ already answers the cost query on-page and lacks only the list. Nursing-home rows ready from CMS data (8 in Evanston). Blocked: IDPH's assisted living list (llcs.dph.illinois.gov facility-lookup) will not load from this session (scripts answer 400 / ERR_BLOCKED_BY_ORB; curl gets only the shell); the open-data copy is from 2019. Tried: curl, Chromium via Playwright, data.illinois.gov, IDPH data catalog. Needs: the supervising session's Chrome to save the Evanston assisted living / shared housing / dementia-program rows to ops/research/idph-evanston-al-2026-12.csv; then the build runs unchanged. Title and link changes wait for the directory (the page's on-page answer to the one local query is already there)."
-  },
-  {
-   "id": "ACQ-445",
-   "task": "CONVERSION: walk the path from a Facebook or Google landing to the tour request as a hurried adult child on a phone, on the live site, for the five pages that get the most visitors. Count the taps from landing to the tour form and to the six-question assessment; note what a reader sees on the first screen and what the next step is. The scoreboard shows 25 visitors in 7 days, 1 assessment start, 2 checklist opens and 0 tour form views: either the next step is not visible or the beacons undercount; find out which (check one beacon end to end on the live site). Then propose and build the smallest change that puts one clear next step on the first screen of those pages (a short 'Not sure what to do next?' line pointing to the assessment or the checklist), without changing the tour form, its fields, consent or privacy text. Write ops/research/path-to-tour-2026-12-03.md with before and after.",
-   "workstream": "conversion",
-   "source": "supervisor",
-   "key": "project-path-to-tour",
-   "priority": 1,
-   "evidence": "cloud.json scoreboard 26 Nov-2 Dec: 25 genuine visitors, assessment starts 1, checklist opens 2, tour form views 0, tour requests 0.",
-   "expected_tour_acquisition_value": "Every visitor the other projects bring is wasted if the next step is hidden; a visible next step is the cheapest way to turn visitors into tour requests.",
-   "executor": "worker (research and preparation only)",
-   "done_when": "The research file shows the tap count and first screen for the five pages, the beacon check result, and a verified pull request with the first-screen next step.",
-   "lane": "conversion",
-   "status": "ready",
-   "found_utc": "2026-12-03T02:42Z"
   }
  ],
  "completed": [
@@ -12131,6 +12116,29 @@
    "lesson": "Hospital case management and hospices publish no email route; the closest high-intent emailable classes are home health (Endeavor's Residential Home Health), elder law, legal aid and move managers.",
    "done_utc": "2026-12-03T02:47Z",
    "minutes": 6
+  },
+  {
+   "id": "ACQ-445",
+   "task": "CONVERSION: walk the path from a Facebook or Google landing to the tour request as a hurried adult child on a phone, on the live site, for the five pages that get the most visitors. Count the taps from landing to the tour form and to the six-question assessment; note what a reader sees on the first screen and what the next step is. The scoreboard shows 25 visitors in 7 days, 1 assessment start, 2 checklist opens and 0 tour form views: either the next step is not visible or the beacons undercount; find out which (check one beacon end to end on the live site). Then propose and build the smallest change that puts one clear next step on the first screen of those pages (a short 'Not sure what to do next?' line pointing to the assessment or the checklist), without changing the tour form, its fields, consent or privacy text. Write ops/research/path-to-tour-2026-12-03.md with before and after.",
+   "workstream": "conversion",
+   "source": "supervisor",
+   "key": "project-path-to-tour",
+   "priority": 1,
+   "evidence": "cloud.json scoreboard 26 Nov-2 Dec: 25 genuine visitors, assessment starts 1, checklist opens 2, tour form views 0, tour requests 0.",
+   "expected_tour_acquisition_value": "Every visitor the other projects bring is wasted if the next step is hidden; a visible next step is the cheapest way to turn visitors into tour requests.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "The research file shows the tap count and first screen for the five pages, the beacon check result, and a verified pull request with the first-screen next step.",
+   "lane": "conversion",
+   "status": "done",
+   "found_utc": "2026-12-03T02:42Z",
+   "result": "ops/research/path-to-tour-2026-12-03.md: phone walk (iPhone 13, live, 3 Dec) of home, /assisted-living-evanston/ and the Medicare, cost and VA guides: first screen, length and taps to the tour form and the 6 questions. Guides show no next step on the first two screens; tour link 5.5-26 screens down, none in the VA guide body. Beacon check: home landed (200) and assessment answer (200) fire end to end; guides fire none by design, so guide arrivals are undercounted AND the next step is not visible. Built the smallest fix: PR #155 (claude/guide-next-step-20261203) puts the existing 1-Dec next-step line (6 questions, ref-tagged g-cost, g-va, g-bap, g-pas, g-estate, g-homehealth, g-poa) under the short answer of seven high-impression guides; lands at screen 2.4-2.9, the first thing after the answer (above the answer would push the answer off the first screen). Every suite passes; no new sentence, no form, consent or privacy change.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#155"
+   },
+   "lesson": "Guides are where search visitors land, and they carry neither a landing beacon nor a next step in the first two phone screens; the tag on the next-step link is the only way their clicks get counted.",
+   "done_utc": "2026-12-03T02:55Z",
+   "minutes": 5
   }
  ],
  "blocked": [],
@@ -12141,7 +12149,7 @@
   "picked": "ACQ-441 done",
   "why": "Worked: SC3 scout run on the 2 Dec Search Console read, 0 new candidates; stopped: no-worthwhile-work; resume: frontier question 04:44Z, package cut 05:00Z"
  },
- "last_verified_action": "ACQ-443 done 2026-12-03T02:47Z: ops/research/high-intent-referrers-2026-12-03.md lists 22 high-intent referrers near Evanston from their own pages (hospital case management, Medicare home hea…",
+ "last_verified_action": "ACQ-445 done 2026-12-03T02:55Z: ops/research/path-to-tour-2026-12-03.md: phone walk (iPhone 13, live, 3 Dec) of home, /assisted-living-evanston/ and the Medicare, cost and VA guides: first sc…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -12999,17 +13007,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd49BhSq5BA8C72iLR",
-   "utc": "2026-12-03T02:50Z",
+   "utc": "2026-12-03T02:55Z",
    "since_utc": "2026-12-03T02:27Z",
-   "productive_min": 22,
+   "productive_min": 27,
    "deliverables": [
     "publish_pr:#154",
-    "research_report:ops/research/high-intent-referrers-2026-12-03.md"
-   ],
-   "current": {
-    "what": "ACQ-444",
-    "since_utc": "2026-12-03T02:50Z"
-   }
+    "research_report:ops/research/high-intent-referrers-2026-12-03.md",
+    "pr:#155"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-02T17:13Z"
@@ -17978,8 +17983,10 @@
     "outcome": "tour-form views and tour requests",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     155
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-03T06:38Z",
     "last_planned_utc": "2026-11-30T06:38Z",
     "last_plan_result": "Read 30 Nov 2026: outcomes --days 28 (34 genuine visitors, 22 from Facebook; 2 checklist opens, 1 assessment start, 1 tour-form view, 0 inquiries) and the conversion queue (ACQ-262/263 measure the 28 Nov checklist tour line and arrival-tag fix from 12 Dec; ACQ-007 from 5 Dec; PJ05 measures landing …"
