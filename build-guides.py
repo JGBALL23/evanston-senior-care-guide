@@ -11977,11 +11977,17 @@ GUIDES = [
 # --------------------------------------------------------------------------
 # TEMPLATE
 # --------------------------------------------------------------------------
+# max-image-preview:large (ESCG worker, 3 Dec 2026, frontier F152): Google's
+# Discover documentation asks for images at least 1200 px wide AND the
+# max-image-preview:large setting; every guide already has a 1200 px share
+# card but no robots setting, so Google could show only a small preview.
+# It permits a larger preview and changes nothing else about indexing.
 HEAD = """<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
+<meta name="robots" content="max-image-preview:large" />
 <title>{title} | Evanston Senior Care Guide</title>
 <meta name="description" content="{desc}" />
 <meta name="theme-color" content="#001e44" />
