@@ -189,3 +189,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F385 (3 Dec 2026): Cialdini, unity; drop (influenceatwork.com lists unity without an account of it; the only honest shared identity, working in Evanston, is already in every disclosure; anything more needs a personal fact from Joseph that F358 judged not worth his minute).
 - F536 struggling moment (Moesta), 3 Dec 2026: act, ACQ-532 belongings guide
 - F537 library one-to-one sessions, 3 Dec 2026: watch (visit length is a fact only Joseph can state)
+- F538 Upstream (Heath), 3 Dec 2026: watch (R.U.O.K. check-ins found only in news; reopens on a City page)
