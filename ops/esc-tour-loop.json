@@ -18199,6 +18199,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T00:12Z",
+     "run": "cse_014eaiSdG4YwCJNGLfCF2J8k",
+     "key": "frontier-f111",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "3 Dec 2026: AHRQ Health Literacy Universal Precautions Toolkit Tool 11 and Tool 12 (ahrq.gov/health-literacy/improve/precautions/) refused this environment by curl, web fetch and a headless browser (CloudFront 403). Read the live who-to-call PDF (main _dist/downloads/evanston-who-to-call.pdf, text extracted) but did n…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-03T00:11Z",
      "run": "cse_014eaiSdG4YwCJNGLfCF2J8k",
      "key": "frontier-f110",
@@ -19812,17 +19823,6 @@
      "candidates": 3,
      "added": 0,
      "result": "Read 1 Dec 2026: jonahberger.com/books/contagious and /contagious-resources (six principles confirmed; framework behind an email sign-up, not used); ops/growth.json shipped post texts (P-1120-01, P-1122-01, P-RP-1130), state.json facebook_post actions (no reactions or comments recorded), scoreboard notes per tag. Scor…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-01T00:28Z",
-     "run": "cse_014eaiScovS4XD9jwFboYvDL",
-     "key": "frontier-s08",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 1 Dec 2026: influenceatwork.com 7 Principles of Persuasion (Cialdini's firm); live home page, assessment result and tour form, the Medicare guide and checklist link (from this session's S01, S03, S07 walks); scoreboard 22-30 Nov; map T1 and frontier F04. Mapped the seven levers: reciprocity, consistency, liking a…",
      "verdict": "watch"
     }
    ],
@@ -22613,9 +22613,14 @@
      "evidence": "PJ08's who-to-call PDF is the asset offered to referrers (live since 1 Dec 2026); F72 (teach-back) read AHRQ only on teach-back.",
      "output": "Note; one fix PR to the printable or 'nothing to apply'.",
      "why": "LEARN.md step 5 (TEACHER); the printable is what referrers would hand out.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T00:08Z",
-     "added_by": "cse_014eaiSefhcnKu5jfAwCB111"
+     "added_by": "cse_014eaiSefhcnKu5jfAwCB111",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T00:12Z",
+     "run": "cse_014eaiSdG4YwCJNGLfCF2J8k",
+     "added": 0,
+     "result": "3 Dec 2026: AHRQ Health Literacy Universal Precautions Toolkit Tool 11 and Tool 12 (ahrq.gov/health-literacy/improve/precautions/) refused this environment by curl, web fetch and a headless browser (CloudFront 403). Read the live who-to-call PDF (main _dist/downloads/evanston-who-to-call.pdf, text extracted) but did not judge it against AHRQ's rules without reading them. Watch; reopens when ahrq.gov can be read from a session (the supervising session's browser can read it) — then apply Tool 11 line by line to the PDF."
     },
     {
      "id": "F112",
