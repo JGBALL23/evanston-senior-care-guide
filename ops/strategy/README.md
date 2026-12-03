@@ -194,3 +194,5 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F540 weak ties (Granovetter), 3 Dec 2026: act, pass-on line added to P-WNK-1206
 - F541 Medicare.gov help path, 3 Dec 2026: act, ACQ-538 calling Medicare for a parent
 - F542 value ladder (Brunson), 3 Dec 2026: watch (author's transcripts answered 503)
+- F543 Wirecutter trust pages, 3 Dec 2026: watch (host not readable here)
+- F544 starving crowd (Halbert), 3 Dec 2026: drop (December posts already follow the searched questions)
