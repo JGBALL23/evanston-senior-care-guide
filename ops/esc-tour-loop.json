@@ -12749,9 +12749,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdG4YwCJNGLfCF2J8k",
-   "utc": "2026-12-03T00:18Z",
+   "utc": "2026-12-03T00:19Z",
    "since_utc": "2026-12-03T00:10Z",
-   "productive_min": 10
+   "productive_min": 12
   },
   "monitor": {
    "last_utc": "2026-12-02T17:13Z"
@@ -18199,6 +18199,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T00:19Z",
+     "run": "cse_014eaiSdG4YwCJNGLfCF2J8k",
+     "key": "frontier-f97",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "Tried 3 Dec 2026: roycemoreschool.org (home renders no links to a headless browser; /admissions 404; sitemap empty), chiaravalle.org (/admissions 403), nscds.org (403); a web search found only directory listings, not the schools' own visit pages. No school's own visit page could be read, so no mechanism was studied. W…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-03T00:18Z",
      "run": "cse_014eaiSdG4YwCJNGLfCF2J8k",
      "key": "frontier-f99",
@@ -19812,17 +19823,6 @@
      "candidates": 0,
      "added": 0,
      "result": "Read 1 Dec 2026: strategy/calendar (ten moments); main 71be59e guides (MA Open Enrollment section found in does-medicare-pay-for-senior-care); loopctl dupes (ACQ-043, 076, 201, 213 January figures waiting on data; ACQ-212 tax guide waiting on #104); fallback log (homestead exemption explored 29 Nov, 0 added). Mapped 2…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-01T00:32Z",
-     "run": "cse_014eaiScovS4XD9jwFboYvDL",
-     "key": "frontier-s18",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 1 Dec 2026: acquisition.com/training/leads (More Better New lesson title); state.json posting_cap, posts, venues and facebook_post actions; growth.json post texts (3 of 7 texts recorded); scoreboard notes per tag (7, 5, 4, 3, 1 declined, 0, 0). More: capped by the 5-in-7 rule with about nine groups available (L1,…",
      "verdict": "watch"
     }
    ],
@@ -22385,9 +22385,14 @@
      "evidence": "LEARN.md Companies list: businesses that live on a booked visit after a rare, high-stakes family decision; not read before (F25, F27 covered tours and other booked visits generally).",
      "output": "Note in ops/strategy/; one change or 'nothing to apply'.",
      "why": "LEARN.md step 5 (COMPANY after a TEACHER).",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T00:00Z",
-     "added_by": "cse_014eaiSefhcnKu5jfAwCB111"
+     "added_by": "cse_014eaiSefhcnKu5jfAwCB111",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T00:19Z",
+     "run": "cse_014eaiSdG4YwCJNGLfCF2J8k",
+     "added": 0,
+     "result": "Tried 3 Dec 2026: roycemoreschool.org (home renders no links to a headless browser; /admissions 404; sitemap empty), chiaravalle.org (/admissions 403), nscds.org (403); a web search found only directory listings, not the schools' own visit pages. No school's own visit page could be read, so no mechanism was studied. Watch; reopens when a session can read two schools' own admission visit pages (the supervising session's browser can)."
     },
     {
      "id": "F98",
