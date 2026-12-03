@@ -12938,7 +12938,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd49BhSq5BA8C72iLR",
-   "utc": "2026-12-03T02:35Z",
+   "utc": "2026-12-03T02:36Z",
    "since_utc": "2026-12-03T02:27Z",
    "productive_min": 10,
    "deliverables": [
@@ -23276,6 +23276,90 @@
      "run": "cse_014eaiSd49BhSq5BA8C72iLR",
      "added": 0,
      "result": "Read 3 Dec 2026: Beth Emet's public Congregational News (bethemet.org, 12 posts Dec 2025-Oct 2026): only its own clergy, members and building notices; no outside resource notice and no submission route; its EmetMail newsletter is members-only. Unitarian Church of Evanston (ucevanston.org): its flyer and brochure policy, as shown in search results 3 Dec, limits brochures to 'UCE and UU organizations' (the policy page itself returned 404 to a fetch); its weekly e-newsletter is for members. City of Evanston 'Faith Leaders City News' (GovDelivery bulletin of 9 Nov 2015) invites congregations' pub…"
+    },
+    {
+     "id": "F136",
+     "priority": 1,
+     "lever": "inspect: outreach emails sent 3 Dec",
+     "question": "INSPECT (rota row 'Every outreach email sent', each new send the same day). The supervising session recorded two outreach emails sent on 3 Dec 2026 (an Evanston RoundTable tip and a City Senior Services follow-up). Open each sent copy in Gmail as its recipient meets it: sender name and address (the guide's own identity), visible text, every link (plain site address, no google.com/url redirect, tag intact and landing on the page promised), disclosure line. Record broken, weaker or clean in ops/strategy/inspect-log.md.",
+     "evidence": "ops/operator-state commit 850cd25 (3 Dec 2026): 'two more outreach emails sent (RoundTable tip, City Senior Services follow-up), recorded'; INSPECT.md rota; 1 Dec inspection found redirect links and the wrong sender on 9 of 13 sends.",
+     "output": "One line in inspect-log.md; a defect goes to the FOR THE OPERATOR line and the package.",
+     "why": "INSPECT.md: what went out is checked the same day; the last defect went unseen for 13 days.",
+     "status": "open",
+     "added_utc": "2026-12-03T02:36Z",
+     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR"
+    },
+    {
+     "id": "F137",
+     "priority": 3,
+     "lever": "teacher: motivational interviewing",
+     "question": "LEARN. TEACHER (field not yet read: clinical counselling, motivational interviewing). Read the public-domain SAMHSA TIP 35 'Enhancing Motivation for Change' chapter on ambivalence and the stages of change. Families often stall because a parent refuses to consider a move. Which live guide addresses that moment, and does it give the family words that respect the parent's own reasons (MI's evoking, not persuading)? Check Search Console (cloud.json, 2 Dec read) and DEMAND.md for parent-refuses queries.",
+     "evidence": "No note has read counselling research; the 2 Dec Search Console read and DEMAND.md show no reading of 'parent refuses' demand; families who stall at refusal never reach a tour.",
+     "output": "Note; a demand topic or one live-page addition by review PR (outside the 28-day rule), or 'nothing to apply' with the reason.",
+     "why": "LEARN.md: any field where the note ends in something changed; refusal is a common stall before a visit.",
+     "status": "open",
+     "added_utc": "2026-12-03T02:36Z",
+     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR"
+    },
+    {
+     "id": "F138",
+     "priority": 3,
+     "lever": "company: service clubs' speaker programs",
+     "question": "LEARN. COMPANY (field not yet read: service clubs). Read the public pages of the Rotary Club of Evanston and one other Evanston service club (Kiwanis or Lions): who attends, how weekly programs choose speakers, whether they publish a route for community speakers, and whether members are at the age of deciding for a parent. Could a free, sourced talk on paying for senior care in Illinois be offered through that route without a pitch?",
+     "evidence": "No note has read service clubs; F53 read hospital community education and F132 found OLLI curates only notable speakers; service clubs run weekly programs with outside speakers.",
+     "output": "A verdict (act with one prepared text for the operator or an ONLY YOU line for an in-person talk, watch or drop).",
+     "why": "Reach: members are often adult children of the age that decides for a parent; LEARN.md asks every second cycle for reach.",
+     "status": "open",
+     "added_utc": "2026-12-03T02:36Z",
+     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR"
+    },
+    {
+     "id": "F139",
+     "priority": 3,
+     "lever": "teacher: web.dev Core Web Vitals",
+     "question": "LEARN. TEACHER (field not yet read: web performance). Read web.dev's pages on Core Web Vitals (LCP, INP, CLS) and their thresholds. Run Lighthouse (mobile) with the session's Chromium on the five live pages with the most impressions in cloud.json scoreboard.search_console_pages (2 Dec read). Does any page miss a 'good' threshold for a reason in our own code (an unsized image, a blocking script, a font)?",
+     "evidence": "No note has measured page speed; Google uses page experience signals; the five pages hold most of the 2461 impressions in the 2 Dec read.",
+     "output": "Note; one fix PR (BUILD WHAT YOU FIND) for a real fault in our code, or 'nothing to apply' with the measured numbers.",
+     "why": "A slow first screen on a phone loses the family before the guide answers; field untouched by every note.",
+     "status": "open",
+     "added_utc": "2026-12-03T02:36Z",
+     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR"
+    },
+    {
+     "id": "F140",
+     "priority": 3,
+     "lever": "company: senior transport programmes",
+     "question": "LEARN. COMPANY (field not yet read: senior transportation). Read the City of Evanston's senior taxi or transportation page and Pace's ADA paratransit and Ride DuPage-style pages for suburban Cook County: who qualifies, how a family arranges a ride, what it costs. Do families search for it (cloud.json Search Console 2 Dec read, DEMAND.md)? Does any live guide tell a family how a parent who no longer drives gets to appointments or to a visit?",
+     "evidence": "No note has read transport; giving up driving is a common trigger for a move; the who-to-call printable lists seven numbers, none for rides (I04, 1 Dec).",
+     "output": "Note; a demand topic or one sourced line on a live guide by review PR, or 'nothing to apply'.",
+     "why": "Families near a decision ask how a parent who stopped driving gets around; the answer can lead to the independent living guide and a visit.",
+     "status": "open",
+     "added_utc": "2026-12-03T02:36Z",
+     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR"
+    },
+    {
+     "id": "F141",
+     "priority": 3,
+     "lever": "teacher: procrastination research",
+     "question": "LEARN. TEACHER (field not yet read: procrastination research). Read Piers Steel's own summary of temporal motivation theory (his 2007 Psychological Bulletin meta-analysis abstract and his author page) and one implementation-intention study. Families delay the visit for months. What does the research say lowers delay, and does our calendar reminder offer (ref=cal-jan) or the tour checklist use it honestly, without invented urgency?",
+     "evidence": "No note has read procrastination research; L09 read if-then plans and L07 the permission reminder, but not why people delay; 0 tour requests in the scoreboard since 5 Nov.",
+     "output": "Note; one change to the reminder offer or a post text, or 'nothing to apply' with the rule that stops it (no invented urgency).",
+     "why": "Delay is the gap between reading a guide and asking for a visit.",
+     "status": "open",
+     "added_utc": "2026-12-03T02:36Z",
+     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR"
+    },
+    {
+     "id": "F142",
+     "priority": 3,
+     "lever": "company: senior resource fairs",
+     "question": "LEARN. COMPANY (field not yet read: resource fairs and caregiver expos). Find the public pages of senior resource fairs or caregiver expos held in Evanston or on the North Shore in 2026-2027 (city, township, library, hospital or state legislator events): who attends, whether they offer free literature tables to nonprofit or educational exhibitors and on what terms. Could the free printables be offered there without a sales booth?",
+     "evidence": "No note has read resource fairs; F55 read legislators' senior pages, F51 community calendars; the who-to-call and tour checklist printables are free and one page (I04).",
+     "output": "A verdict (act with one ONLY YOU line or a prepared text for the operator, watch with the event date, or drop).",
+     "why": "Reach: a fair puts printed help in the hands of families at a decision.",
+     "status": "open",
+     "added_utc": "2026-12-03T02:36Z",
+     "added_by": "cse_014eaiSd49BhSq5BA8C72iLR"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
