@@ -13188,7 +13188,7 @@
    "holder": "cse_014eaiSen4rNcMdnXbztr96W",
    "utc": "2026-12-03T05:31Z",
    "since_utc": "2026-12-03T03:57Z",
-   "productive_min": 41,
+   "productive_min": 42,
    "deliverables": [
     "map_item:S2, R1, SC5",
     "verification:main b7e3a41",
@@ -13196,7 +13196,7 @@
     "publish_pr:#159"
    ],
    "current": {
-    "what": "explore:frontier:F200",
+    "what": "explore:frontier:F201",
     "since_utc": "2026-12-03T05:31Z"
    }
   },
@@ -18744,6 +18744,17 @@
     {
      "utc": "2026-12-03T05:31Z",
      "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "key": "frontier-f200",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: Village of Wilmette Senior Services page (Police daily call-in program only) and Social Services page (the Police Counselor 'will respond to geriatric concerns by helping to link the elderly residents with the appropriate services'; resource list links only New Trier Township mental health partners; s…",
+     "verdict": "watch"
+    },
+    {
+     "utc": "2026-12-03T05:31Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
      "key": "frontier-f199",
      "avenue": "frontier",
      "lane": null,
@@ -20365,17 +20376,6 @@
      "candidates": 0,
      "added": 0,
      "result": "2 Dec 2026: Census sources unreadable from the worker environment: api.census.gov ACS subject tables for Evanston (place 24582) returned 302 without data; QuickFacts Evanston returned 403 to curl and web fetch. Nothing read, nothing applied. Watch; reopens when a session can read QuickFacts/ACS (data.census.gov downlo…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-02T06:20Z",
-     "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
-     "key": "frontier-f63",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "2 Dec 2026: Cook County Assessor Low-Income Senior Freeze page read (Senior Exemption URL 404): eligibility needs occupancy as principal residence on 1 Jan of both years; nothing on owners in assisted living or nursing homes. Real family question (do a parent's exemptions survive the move?) but the Assessor host is no…",
      "verdict": "watch"
     }
    ],
@@ -24691,9 +24691,14 @@
      "evidence": "Wilmette Public Library and Northfield/New Trier townships were read; the Village of Wilmette's own senior page has not been; Wilmette group posts are scheduled (P-WIL-1208).",
      "output": "A verdict (act with one prepared text, watch or drop).",
      "why": "Wilmette borders Evanston; its families post in the groups we serve.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T05:29Z",
-     "added_by": "cse_014eaiSen4rNcMdnXbztr96W"
+     "added_by": "cse_014eaiSen4rNcMdnXbztr96W",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T05:31Z",
+     "run": "cse_014eaiSen4rNcMdnXbztr96W",
+     "added": 0,
+     "result": "Read 3 Dec 2026: Village of Wilmette Senior Services page (Police daily call-in program only) and Social Services page (the Police Counselor 'will respond to geriatric concerns by helping to link the elderly residents with the appropriate services'; resource list links only New Trier Township mental health partners; staff contacts are individual work addresses, not a general one). No list of outside guides. The only route is a staff counselor's individual address, and our one printable is Evanston-specific (who-to-call), so there is nothing Wilmette-specific to offer. WATCH: reopens when the …"
     },
     {
      "id": "F201",
