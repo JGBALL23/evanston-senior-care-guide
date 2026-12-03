@@ -1084,25 +1084,6 @@
    "found_utc": "2026-12-03T19:58Z",
    "not_before_utc": "2026-12-10T15:00Z",
    "note": "Assessment (app.js) change = conversion step: held until PJ05 shows 30 genuine visitors at the assessment step; any change to the assessment is named under Look at these before merging."
-  },
-  {
-   "id": "ACQ-523",
-   "task": "Prepare (do not submit) one short item, under 100 words, for the operator to send through the Chicago 48th Ward newsletter's content-submission form: a free, sourced Illinois guide for Edgewater families helping an older parent (Medicare, costs, who to call), with the standard disclosure and a tagged link (ref=nl-48w-MMDD). First read two recent newsletter issues (from the ward's newsletter page or its public Mailchimp archive) to confirm the newsletter carries community resources from outside groups; if it carries only ward and City items, close the task as not a fit. Also note the date of the ward's next older adult resource fair if the calendar lists one.",
-   "workstream": "partnerships",
-   "lane": "partnerships",
-   "source": "plan",
-   "key": "frontier-F475-48th-ward-newsletter",
-   "evidence": "Frontier F475, 3 Dec 2026 (curl): the48thward.org/newsletter: 'Our office sends out a weekly newsletter ... To submit content for consideration for publication in the newsletter, please use this form'; Health & Safety: the office hosts 'Older adult resource fairs' among its wellness events; no senior resource list on the site; recent issues load by script (not read). Edgewater is a post venue (P-EDG-1205-B, P-EDG-1212) with no organizational route until now (49th and 46th wards dropped in ACQ-031).",
-   "expected_tour_acquisition_value": "a ward newsletter reaches Edgewater households beyond the Facebook group, including adult children of older residents; tagged visits measurable",
-   "impact": 2,
-   "confidence": 2,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "either a ready item for the operator exists in growth.json (status ready, <100 words, disclosure, tagged link, two issues read and cited) or the task is closed as not a fit with the reason",
-   "score": 4.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-03T20:01Z"
   }
  ],
  "completed": [
@@ -14017,6 +13998,42 @@
    },
    "done_utc": "2026-12-03T20:16Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-523",
+   "task": "Prepare (do not submit) one short item, under 100 words, for the operator to send through the Chicago 48th Ward newsletter's content-submission form: a free, sourced Illinois guide for Edgewater families helping an older parent (Medicare, costs, who to call), with the standard disclosure and a tagged link (ref=nl-48w-MMDD). First read two recent newsletter issues (from the ward's newsletter page or its public Mailchimp archive) to confirm the newsletter carries community resources from outside groups; if it carries only ward and City items, close the task as not a fit. Also note the date of the ward's next older adult resource fair if the calendar lists one.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "plan",
+   "key": "frontier-F475-48th-ward-newsletter",
+   "evidence": "Frontier F475, 3 Dec 2026 (curl): the48thward.org/newsletter: 'Our office sends out a weekly newsletter ... To submit content for consideration for publication in the newsletter, please use this form'; Health & Safety: the office hosts 'Older adult resource fairs' among its wellness events; no senior resource list on the site; recent issues load by script (not read). Edgewater is a post venue (P-EDG-1205-B, P-EDG-1212) with no organizational route until now (49th and 46th wards dropped in ACQ-031).",
+   "expected_tour_acquisition_value": "a ward newsletter reaches Edgewater households beyond the Facebook group, including adult children of older residents; tagged visits measurable",
+   "impact": 2,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "either a ready item for the operator exists in growth.json (status ready, <100 words, disclosure, tagged link, two issues read and cited) or the task is closed as not a fit with the reason",
+   "score": 4.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-03T20:01Z",
+   "result": "Fit confirmed and item prepared. Read the ward's public Mailchimp archive (rendered newsletter page lists 20 issues, 8 Jul to 25 Nov 2026): the 25 Nov and 19 Nov issues carry outside groups' items (JASC mobility-device repair day, Edgewater Mutual Aid Network coat drive, Care for Real clothing drive, new local businesses). Prepared N-48W-1 in growth.json ready for the operator: 91 words incl. the standard disclosure, home page link tagged nl-48w-<MMDD>, every claim checked on the live home page 3 Dec. The ward's calendar lists no older-adult resource fair as of 3 Dec (Health & Safety page says it hosts them). Submitting the form is the operator's step.",
+   "sources": [
+    "the48thward.org/newsletter (rendered with Playwright, 3 Dec 2026)",
+    "us17.campaign-archive.com 48th Ward News 25 Nov 2026 and 19 Nov 2026 (3 Dec 2026)",
+    "the48thward.org/health-safety (3 Dec 2026)",
+    "the48thward.org/calendar (rendered, 3 Dec 2026)",
+    "evanstonseniorcareguide.com home page (3 Dec 2026)"
+   ],
+   "verdicts": {
+    "48th-ward-newsletter": "ACT: one prepared item, ready for the operator"
+   },
+   "deliverable": {
+    "type": "post_text",
+    "ref": "ops/growth.json ready N-48W-1"
+   },
+   "done_utc": "2026-12-03T20:17Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -14027,7 +14044,7 @@
   "picked": "ACQ-503 waiting_on_data; ACQ-504 done; ACQ-505 done; ACQ-506 done; ACQ-507 done; ACQ-508 done; ACQ-509 done; ACQ-510 waiting_on_data; ACQ-511 ready; ACQ-512 done; ACQ-513 ready; ACQ-514 waiting_on_data; ACQ-515 waiting_on_data; ACQ-516 ready; ACQ-517 ready; ACQ-518 ready; ACQ-519 dropped (dup of #170); ACQ-520 ready; ACQ-521 ready; ACQ-522 waiting_on_data; ACQ-523 ready",
   "why": "Worked: batch #169 now 2 guides, PR #170 (who-to-call sheet on first screen), house-sale draft reviewed+corrected+verified, ~90 frontier answers; stopped: time; resume: ready tasks ACQ-511/513/516-518/520-521/523"
  },
- "last_verified_action": "ACQ-521 done 2026-12-03T20:16Z: Banked post text P-CHECKLIST-RESIDENTS in growth.json ready (status ready, not before 15 Dec, tag fb-<group>-<MMDD>): leads with the tour checklist's resident …",
+ "last_verified_action": "ACQ-523 done 2026-12-03T20:17Z: Fit confirmed and item prepared. Read the ward's public Mailchimp archive (rendered newsletter page lists 20 issues, 8 Jul to 25 Nov 2026): the 25 Nov and 19 N…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -14936,11 +14953,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdbX5hV6nhVdpEYTtT",
-   "utc": "2026-12-03T20:16Z",
+   "utc": "2026-12-03T20:17Z",
    "since_utc": "2026-12-03T20:14Z",
-   "productive_min": 1,
+   "productive_min": 3,
    "deliverables": [
-    "post_text:ops/growth.json ready P-CHECKLIST-RESIDENTS"
+    "post_text:ops/growth.json ready P-CHECKLIST-RESIDENTS",
+    "post_text:ops/growth.json ready N-48W-1"
    ]
   },
   "monitor": {
