@@ -501,21 +501,6 @@
    "not_before_utc": "2026-12-05T06:00Z",
    "note": "Held to a 5 Dec live-page slot.",
    "found_utc": "2026-12-03T00:49Z"
-  },
-  {
-   "id": "ACQ-442",
-   "task": "Cut the next package NOW (owner asked for catch-up work tonight), not at 05:00Z: from every open, verified pull request against main: #150 (couples guide), #152 (memory care: local dementia support), #153 (Benefit Access apply link), and any other verified one opened since. Same package rules as always (one branch from current main, each PR's commits merged in, build-guides.py conflicts resolved keeping every side, _dist and sitemaps from the build script only, every suite on the final tree, a reader check stays valid only where the merged text is identical). List every ilga.gov address in the description. Cut it before 21:00 Chicago so it can go live on the 23:27 publish run.",
-   "workstream": "publish",
-   "source": "supervisor",
-   "key": "package-cut-20261202-night",
-   "priority": 1,
-   "evidence": "2 Dec 20:23 Chicago: owner asked for catch-up work now. Three verified PRs are open (#150, #152, #153); the publish task's last run of the day is 23:27 Chicago.",
-   "expected_tour_acquisition_value": "Two new verified guides and a fixed apply link reach readers tonight instead of tomorrow afternoon.",
-   "executor": "worker (research and preparation only)",
-   "done_when": "A package PR against main is open, passes every suite, and controller/package records it.",
-   "lane": "publish",
-   "status": "ready",
-   "found_utc": "2026-12-03T02:23Z"
   }
  ],
  "completed": [
@@ -12070,6 +12055,29 @@
    "lesson": "The 2 Dec read had already been mined by three explorations the same night; a scout due right after should start from their results.",
    "done_utc": "2026-12-03T01:43Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-442",
+   "task": "Cut the next package NOW (owner asked for catch-up work tonight), not at 05:00Z: from every open, verified pull request against main: #150 (couples guide), #152 (memory care: local dementia support), #153 (Benefit Access apply link), and any other verified one opened since. Same package rules as always (one branch from current main, each PR's commits merged in, build-guides.py conflicts resolved keeping every side, _dist and sitemaps from the build script only, every suite on the final tree, a reader check stays valid only where the merged text is identical). List every ilga.gov address in the description. Cut it before 21:00 Chicago so it can go live on the 23:27 publish run.",
+   "workstream": "publish",
+   "source": "supervisor",
+   "key": "package-cut-20261202-night",
+   "priority": 1,
+   "evidence": "2 Dec 20:23 Chicago: owner asked for catch-up work now. Three verified PRs are open (#150, #152, #153); the publish task's last run of the day is 23:27 Chicago.",
+   "expected_tour_acquisition_value": "Two new verified guides and a fixed apply link reach readers tonight instead of tomorrow afternoon.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "A package PR against main is open, passes every suite, and controller/package records it.",
+   "lane": "publish",
+   "status": "done",
+   "found_utc": "2026-12-03T02:23Z",
+   "result": "Package #154 (claude/package-20261203, head c65b81b) cut from main 700bc22 at 2026-12-03T02:30Z: #150 couples guide, #152 memory care local dementia support, #153 Benefit Access apply link, merged with no conflicts. Build clean (69 URLs); every suite passes (test.js 768, check-guides 5080, paying_nav 364, direct_inquiry 29, all tools tests); check-mobile-nav not run (websockets missing). Reader checks stay valid: built pages identical to each PR head except the memory care page's related cards. Quotecheck 10/10 and 11/11; couples guide's ftp.ilga.gov pages unreadable from here (TLS issuer), text identical to verified head 4a140ca. All 7 ilga.gov addresses (all ftp.ilga.gov) listed in the PR body. controller/package and owner_review_needed rewritten; line A (#151) removed because #151 was merged 01:32Z.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "#154"
+   },
+   "lesson": "ftp.ilga.gov fails TLS verification through this session's proxy (unable to get local issuer certificate); quotecheck lists those pages unreadable, so readers must check them with a web fetch tool.",
+   "done_utc": "2026-12-03T02:30Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -12080,7 +12088,7 @@
   "picked": "ACQ-441 done",
   "why": "Worked: SC3 scout run on the 2 Dec Search Console read, 0 new candidates; stopped: no-worthwhile-work; resume: frontier question 04:44Z, package cut 05:00Z"
  },
- "last_verified_action": "ACQ-441 done 2026-12-03T01:43Z: SC3 run 3 Dec 2026. Read cloud.json scoreboard daily rows 25 Nov-2 Dec (genuine visitors 0-10 a day, almost all from Facebook post tags; 0 tour requests), metr…",
+ "last_verified_action": "ACQ-442 done 2026-12-03T02:30Z: Package #154 (claude/package-20261203, head c65b81b) cut from main 700bc22 at 2026-12-03T02:30Z: #150 couples guide, #152 memory care local dementia support, #…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -12115,7 +12123,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "A. #151 (check-citations.sh checks Illinois-law links through ILGA's file repository, never www.ilga.gov; replaces #127, which the supervising session declined): it changes a check, so it waits for your word. Yes = it joins the next package; 1 minute. #127 can then be closed as superseded (supervising session).",
+  "PACKAGE 3 Dec (one merge, 3 minutes): merge #154. It holds the new guide on couples where only one parent needs care (#150), a local dementia-support section on the memory care guide (#152) and the online-application link on the Benefit Access guide (#153); no form, consent, privacy or tracking change. It brings two verified guide changes and one new verified guide to families tonight; publishing then follows automatically.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec); two optional calls to offices that publish no email address: New Trier Township social services 847-446-8202 and Village of Northbrook 847-272-5050 about its Senior Housing Resources directory.",
   "FOR THE OPERATOR (nothing for you to do): an indexing request in Search Console for /assisted-living-evanston/ (live with #91 since 28 Nov 21:30Z). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (tested 1 Dec, ACQ-379; all 13 emails sent 18-25 Nov went out that way, 9 from the second identity): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link from growth.json or ops/proposals, then open the sent copy and confirm no google.com/url. The six follow-ups in ops/proposals are rewritten as corrected first emails. Post texts for 2-10 Dec are ready in growth.json. ilga.gov: no browser check needed any more: the /legislation/ilcs/documents/ addresses redirect to /Documents/ for a browser and 404 only for a bare agent (I01, 1 Dec); the one dead statute link is fixed in #133."
  ],
@@ -12930,8 +12938,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd49BhSq5BA8C72iLR",
-   "utc": "2026-12-03T02:27Z",
-   "since_utc": "2026-12-03T02:27Z"
+   "utc": "2026-12-03T02:30Z",
+   "since_utc": "2026-12-03T02:27Z",
+   "productive_min": 3,
+   "deliverables": [
+    "publish_pr:#154"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-02T17:13Z"
@@ -17719,35 +17731,18 @@
   },
   "procedure": "v4.3.3 with the daily package and the independent reader (25 Nov 2026 15:29Z: a reviewer agent inside the session checks what the session wrote, so a check no longer waits for another session; work that still needs another session is started by Make at once, except before the day's package cut and when the day's Make operations are used; Search Console data arrives from Make in the start message once Joseph has signed in)",
   "package": {
-   "pr": 143,
-   "branch": "claude/package-20261202",
-   "head": "034532a",
-   "cut_utc": "2026-12-02T09:14Z",
+   "pr": 154,
+   "branch": "claude/package-20261203",
+   "head": "c65b81b",
+   "cut_utc": "2026-12-03T02:30Z",
    "contains": [
-    133,
-    138,
-    140,
-    141,
-    142,
-    144,
-    148,
-    145,
-    146,
-    147,
-    149
+    150,
+    152,
+    153
    ],
-   "batch": 148,
+   "batch": null,
    "accuracy": null,
-   "out": [
-    {
-     "n": 127,
-     "why": "changes check-citations.sh; declined by the supervising session; replaced by an ftp.ilga.gov version (ACQ-402)"
-    },
-    {
-     "n": null,
-     "why": "re-cut 2026-12-02T06:39Z: claude/inspection-star-ratings (verified by ACQ-416) has no PR yet; it opens in the 3 Dec live-page slot (ACQ-417) and joins the next package"
-    }
-   ],
+   "out": [],
    "excluded": [],
    "superseded": [
     90
@@ -17755,8 +17750,7 @@
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "about": "The daily approval package (procedure step 7, DAILY PACKAGE). One pull request for Joseph to merge; the worker re-cuts it once a day. after_merge is changed only by a session that heard Joseph say how the site gets deployed.",
    "owner_actions": [],
-   "note": "2026-12-02T09:14Z fourth cut of 2 Dec by the ESCG worker (cse_014eaiSc1YtBBBrZB8G2Zyhs, after ACQ-425/426/427/428): #149 merged clean onto f409d42 -> 034532a; build clean (68 URLs), every suite passes (check-mobile-nav not run: websockets); quotecheck va-caregiver-support-program 36/36 FOUND. Earlier: 2026-12-02T05:34Z second cut of 2 Dec by the ESCG worker (cse_014eaiSf7sUzjxM5qn5CNqCg, after ACQ-408/409/410): #144 merged clean onto 3a60e07 -> 9ad93a1; build clean (67 URLs), every suite passes (check-mobile-nav not run: browser); quotecheck 8/8 on the move-out guide. | 2026-12-02T05:01Z morning cut of 2 Dec by the ESCG worker (cse_014eaiScFBSNN9PzNQxe9rrt, ACQ-407): new package #143 from main 4983546 merging #133, #138, #140 (clean), #141 (build-guides.py SRC union: #133's URL line and #141's added idoa_legal entry both kept), #142 (clean) -> 3a60e07; build clean (67 URLs), every suite passes (check-mobile-nav not run: browser); quotecheck 20/20 on the look-back guide; #127 OUT. | 2026-12-02T00:02Z evening cut of 1 Dec by the ESCG worker (cse_014eaiSdKB5Hd5Xjvw8HaKRZ, ACQ-401 from the supervisor): #129 branch at 414aa32 + #135, #130, #131 (build-guides.py SOURCES-LIST UNION, added/removed lines identical to each PR), #132, #134, #136, #139 (clean), #137 (union) -> 79c2970; #133 and #138 OUT (source-line collisions); build clean (67 URLs), every suite passes (check-mobile-nav not run: browser), quotecheck 94/94 FOUND on 7 pages. | 2026-12-01T10:22Z third cut of 1 Dec by the ESCG worker (cse_014eaiSeHp11XgMNnJ9in5uP, after ACQ-243/367/368): new package #129 from main a376f81 merging #128 (Life Plan contracts guide, e061818, Corrections verified); build clean, every suite passes (check-mobile-nav not run: browser), quotecheck 4/4; #127 left OUT as decision A. | 2026-12-01T10:06Z second cut of 1 Dec by the ESCG worker (cse_014eaiSeHp11XgMNnJ9in5uP, after ACQ-366): package #123 merged at 09:50Z, so the package is #127 alone (check-citations.sh supplies the verified ilga",
-   "merged_utc": "2026-12-02T09:49Z"
+   "note": "2026-12-03T02:30Z night cut of 3 Dec (UTC) by the ESCG worker (cse_014eaiSd49BhSq5BA8C72iLR, ACQ-442 from the supervisor): new package #154 from main 700bc22 merging #150, #152, #153 (clean) -> c65b81b; build clean (69 URLs), every suite passes (check-mobile-nav not run: websockets); quotecheck 10/10 memory care, 11/11 Benefit Access; couples guide's 7 ftp.ilga.gov pages unreadable here (TLS issuer), text identical to verified #150 head 4a140ca. | 2026-12-02T09:14Z fourth cut of 2 Dec by the ESCG worker (cse_014eaiSc1YtBBBrZB8G2Zyhs, after ACQ-425/426/427/428): #149 merged clean onto f409d42 -> 034532a; build clean (68 URLs), every suite passes (check-mobile-nav not run: websockets); quotecheck va-caregiver-support-program 36/36 FOUND. Earlier: 2026-12-02T05:34Z second cut of 2 Dec by the ESCG worker (cse_014eaiSf7sUzjxM5qn5CNqCg, after ACQ-408/409/410): #144 merged clean onto 3a60e07 -> 9ad93a1; build clean (67 URLs), every suite passes (check-mobile-nav not run: browser); quotecheck 8/8 on the move-out guide. | 2026-12-02T05:01Z morning cut of 2 Dec by the ESCG worker (cse_014eaiScFBSNN9PzNQxe9rrt, ACQ-407): new package #143 from main 4983546 merging #133, #138, #140 (clean), #141 (build-guides.py SRC union: #133's URL line and #141's added idoa_legal entry both kept), #142 (clean) -> 3a60e07; build clean (67 URLs), every suite passes (check-mobile-nav not run: browser); quotecheck 20/20 on the look-back guide; #127 OUT. | 2026-12-02T00:02Z evening cut of 1 Dec by the ESCG worker (cse_014eaiSdKB5Hd5Xjvw8HaKRZ, ACQ-401 from the supervisor): #129 branch at 414aa32 + #135, #130, #131 (build-guides.py SOURCES-LIST UNION, added/removed lines identical to each PR), #132, #134, #136, #139 (clean), #137 (union) -> 79c2970; #133 and #138 OUT (source-line collisions); build clean (67 URLs), every suite passes (check-mobile-nav not run: browser), quotecheck 94/94 FOUND on 7 pages. | 2026-12-01T10:22Z third cut of 1 Dec by the ESCG worker (cse_014eaiSeHp11XgMNnJ9in5uP, after ACQ-243/367/368): new package #129 from main a376f81 merging #128 (Life Plan contracts guide, e061818, Corrections verified); build clean, every suite passes (check-mobile-nav not run: browser), quotecheck 4/4; #127 left OUT as decision A. | 2026-12-01T10:06Z second cut of 1 Dec by the ESCG worker (cse_014eaiSeHp11XgMNnJ9in5uP, after ACQ-366): package #123 merged at 09:50Z, so the package is #127 alone (check-citations.sh supplies the verified ilga"
   },
   "next_discovery": "Next: scout SC3 at 02:10Z, the daily package cut from 05:00Z, then the queued live-page tasks (ACQ-417 to ACQ-424) from 06:00Z. Waiting on Joseph: ACQ-396 (may guides cite alz.org Helpline page) and #151.",
   "addenda": [
@@ -17847,7 +17841,9 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [],
+    "open_prs": [
+     154
+    ],
     "owner_open": 0,
     "cooldown_until_utc": "2026-12-03T07:57Z",
     "last_planned_utc": "2026-12-02T19:57Z",
