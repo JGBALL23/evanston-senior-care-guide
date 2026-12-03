@@ -17,7 +17,7 @@ Building staff and managers are often the first to notice that an older owner is
 
 https://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=em-1208c
 
-The printable is linked on that page. If it is useful to members who manage buildings on the North Shore, you're welcome to share it; nothing is asked in return.
+The printable is linked on that page and shows the date its numbers were last checked. If it is useful to members who manage buildings on the North Shore, you're welcome to share it; nothing is asked in return.
 
 Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
 
