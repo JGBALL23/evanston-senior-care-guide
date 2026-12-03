@@ -12938,9 +12938,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd49BhSq5BA8C72iLR",
-   "utc": "2026-12-03T02:30Z",
+   "utc": "2026-12-03T02:31Z",
    "since_utc": "2026-12-03T02:27Z",
-   "productive_min": 3,
+   "productive_min": 5,
    "deliverables": [
     "publish_pr:#154"
    ]
@@ -18429,6 +18429,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-03T02:31Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "key": "frontier-f130",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 3 Dec 2026: Amada Senior Care Evanston page (amadaseniorcare.com/north-shore-senior-care/evanston-home-care): first screen asks 'Would you or a loved one benefit from in-home senior care?', one named button 'FREE CARE NEEDS CONSULTATION', phone 'Phones Answered 24/7', no stated response time. TheKey Evanston (the…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-03T01:05Z",
      "run": "cse_014eaiSbTLtg9RBqM8rEXaPh",
      "key": "search-gsc-2dec-clusters-vs-live-pages",
@@ -20051,17 +20062,6 @@
      "added": 0,
      "result": "Walked 1 Dec 2026 on an iPhone-13 screen, nothing submitted: the landing pages of the 13 post texts waiting in growth.json (9 distinct addresses: SHIP, Evanston who-to-call, holiday-visit plan, cost calculator, nursing homes and rehab, Medicare coverage, power of attorney, VA caregiver program, the home page) and of t…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-01T16:50Z",
-     "run": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
-     "key": "frontier-l02",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 1 Dec 2026: web results for 'assisted living Evanston IL' (seniorliving.org first, then caring.com, aplaceformom.com, seniorly.com, care.com); seniorliving.org/assisted-living/illinois/evanston/ walked on an iPhone-13 screen with non-GET requests blocked, no form filled; our own main app.js thank-you text. Their …",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -23183,9 +23183,14 @@
      "evidence": "S10 and S16 studied the step from reading to asking; F74 read CMS on choosing home health (federal, not an agency's page); the assessment's home-care result has no named next step beyond the guides.",
      "output": "Note; one fix PR (BUILD WHAT YOU FIND) or 'nothing to apply' with the rule that stops it.",
      "why": "LEARN.md: companies that win this customer.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T01:00Z",
-     "added_by": "cse_014eaiSezDr1PCJRFfwQey4m"
+     "added_by": "cse_014eaiSezDr1PCJRFfwQey4m",
+     "verdict": "drop",
+     "explored_utc": "2026-12-03T02:31Z",
+     "run": "cse_014eaiSd49BhSq5BA8C72iLR",
+     "added": 0,
+     "result": "Read 3 Dec 2026: Amada Senior Care Evanston page (amadaseniorcare.com/north-shore-senior-care/evanston-home-care): first screen asks 'Would you or a loved one benefit from in-home senior care?', one named button 'FREE CARE NEEDS CONSULTATION', phone 'Phones Answered 24/7', no stated response time. TheKey Evanston (thekey.com/locations/evanston): 'Talk to Our Evanston Care Team' + 'Get Started', then a 3-step what-happens-next (conversation without pressure; assessment in your space; matched caregiver), no response time. Homewatch CareGivers Evanston contact page: 'Contact Us Regarding Home Ca…"
     },
     {
      "id": "F131",
