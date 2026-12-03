@@ -15021,7 +15021,7 @@
    "holder": "cse_014eaiSdbX5hV6nhVdpEYTtT",
    "utc": "2026-12-03T20:43Z",
    "since_utc": "2026-12-03T20:14Z",
-   "productive_min": 33,
+   "productive_min": 35,
    "deliverables": [
     "post_text:ops/growth.json ready P-CHECKLIST-RESIDENTS",
     "post_text:ops/growth.json ready N-48W-1"
@@ -21061,6 +21061,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T20:44Z",
+     "run": "cse_014eaiSdbX5hV6nhVdpEYTtT",
+     "key": "frontier-f522",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "Inspected 3 Dec 2026 (curl): all 16 tagged links in growth.json ready/banked post texts without a placeholder answer 200 with the ref tag kept; both #assessment anchors present. One weaker landing: P-1203-OEP (deadline 7 Dec) lands on the SHIP guide, which never mentions Open Enrollment; the Medicare and FIDE-SNP guid…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T20:43Z",
      "run": "cse_014eaiSdbX5hV6nhVdpEYTtT",
      "key": "frontier-f521",
@@ -22695,17 +22706,6 @@
      "added": 0,
      "result": "F376 drop, 3 Dec 2026. Read: the publisher's page for The Tipping Point (gladwellbooks.com; description only, the chapter is not free). The Law of the Few (connectors, mavens) restates Granovetter's weak ties and Rogers' opinion leaders, both read in full or near-full today (F356 act: building managers; F358 drop: eve…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T18:03Z",
-     "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
-     "key": "frontier-f375",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "F375 act, 3 Dec 2026. Read: Hopkins, Scientific Advertising ch. 15 'Test campaigns' (Drayton Bird PDF; Gutenberg down). Our tags are keys but consecutive posts vary hook, group and wording at once. Applied: growth.json test field on P-LF-1207-B (7 Dec, numbered) and P-EDG-1212 (12 Dec, prose), same hook and content, c…",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -32461,6 +32461,47 @@
      "run": "cse_014eaiSdbX5hV6nhVdpEYTtT",
      "added": 0,
      "result": "Read 3 Dec 2026: PubMed 12009041, Ariely and Wertenbroch, 'Procrastination, deadlines, and performance: self-control by precommitment', Psychol Sci 2002 (abstract: self-imposed deadlines help but less than external ones) is marked RETRACTED ARTICLE (retraction Psychol Sci 2026 Sep;37(9):665); search results also show a failed replication of its Study 2 and an NBER paper finding deadlines do not raise completion. Nothing applied: a retracted finding is never used in a post or guide. Keyword check: no ready text or guide cites Ariely. Lesson: check a study's retraction status (PubMed header) be…"
+    },
+    {
+     "id": "F522",
+     "priority": 3,
+     "lever": "inspect: every ready post link before h…",
+     "question": "INSPECT (rota row 'Post links: each post text before it is handed over'). Open the tagged link of every post_text in growth.json ready with status ready or banked whose link has no <tag> placeholder, as served today: does each answer 200, keep its ref tag through redirects, and land on the anchor or page its text promises? Record in inspect-log; fix a broken landing as a small review PR or correct the ready text (old kept).",
+     "evidence": "INSPECT.md rota row 'Post links'; growth.json ready holds about 30 post texts (3 Dec 2026), several written days ago against pages that have changed since (packages #159, #168 pending).",
+     "output": "inspect-log line; a broken landing fixed or a ready text corrected.",
+     "why": "REACH: a post whose link fails wastes the one channel that brings visitors.",
+     "status": "explored",
+     "added_utc": "2026-12-03T20:43Z",
+     "added_by": "cse_014eaiSdbX5hV6nhVdpEYTtT",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T20:44Z",
+     "run": "cse_014eaiSdbX5hV6nhVdpEYTtT",
+     "added": 0,
+     "result": "Inspected 3 Dec 2026 (curl): all 16 tagged links in growth.json ready/banked post texts without a placeholder answer 200 with the ref tag kept; both #assessment anchors present. One weaker landing: P-1203-OEP (deadline 7 Dec) lands on the SHIP guide, which never mentions Open Enrollment; the Medicare and FIDE-SNP guides quote the 7 December rule. Already submitted (state.json pending approval; logged there as 'template B costs', possibly a different text under the tag). Recorded in inspect-log with the lesson (deadline posts land on the page that states the deadline) and the operator discrepa…"
+    },
+    {
+     "id": "F523",
+     "priority": 3,
+     "lever": "inspect: links in ready email proposals",
+     "question": "INSPECT (rota row 'Every outreach email sent', applied before sending). Open every link in the ready email proposals in ops/proposals that growth.json lists as ready, as served today: does each answer 200 with its ref tag, and does each page still say what the email says it says? Record in inspect-log; correct a proposal (old text kept) where a link or claim no longer holds.",
+     "evidence": "INSPECT.md rota; growth.json ready lists email drafts dated 3-8 Dec that point to proposal files written 28 Nov-3 Dec; pages changed with packages #159 and #163.",
+     "output": "inspect-log line; a proposal corrected.",
+     "why": "REACH: a referrer who clicks a dead or changed link does not pass the guide on.",
+     "status": "open",
+     "added_utc": "2026-12-03T20:43Z",
+     "added_by": "cse_014eaiSdbX5hV6nhVdpEYTtT"
+    },
+    {
+     "id": "F524",
+     "priority": 3,
+     "lever": "inspect: every sitemap URL as served",
+     "question": "INSPECT (rota row 'Live pages Google does not show', variant: every page in the live sitemap). Fetch every URL in the live sitemap.xml as served today: any non-200, any redirect chain, any page whose canonical differs from its sitemap URL, any page missing from the guides index? Record in inspect-log; a real defect becomes a fix PR (BUILD WHAT YOU FIND).",
+     "evidence": "INSPECT.md rota row I06 was done 3 Dec against the Search Console list, not against every sitemap URL with its canonical (contents of inspect-log checked).",
+     "output": "inspect-log line; a fix task or PR for a real defect.",
+     "why": "SEARCH: a page Google cannot fetch or that points its canonical elsewhere cannot bring a visitor.",
+     "status": "open",
+     "added_utc": "2026-12-03T20:43Z",
+     "added_by": "cse_014eaiSdbX5hV6nhVdpEYTtT"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
