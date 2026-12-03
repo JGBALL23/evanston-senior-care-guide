@@ -13751,9 +13751,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScmiioyvGKQtcMtwcp",
-   "utc": "2026-12-03T08:15Z",
+   "utc": "2026-12-03T08:16Z",
    "since_utc": "2026-12-03T08:12Z",
-   "productive_min": 2
+   "productive_min": 3
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
@@ -19409,6 +19409,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-03T08:16Z",
+     "run": "cse_014eaiScmiioyvGKQtcMtwcp",
+     "key": "frontier-f257",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "3 Dec 2026: read DCEO Utility Bill Assistance and How To Apply pages (2027 program year: older adults 60+ from 1 Oct 2026, period to 13 Aug 2027 or until funds run out, helpillinoisfamilies.com, 1-833-711-0374, one-person 30-day limit $3,990 for ComEd/Nicor/North Shore/Peoples customers, renters with heat in rent may …",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T08:15Z",
      "run": "cse_014eaiScmiioyvGKQtcMtwcp",
      "key": "frontier-f254",
@@ -21039,17 +21050,6 @@
      "added": 0,
      "result": "Tried 3 Dec 2026: roycemoreschool.org (home renders no links to a headless browser; /admissions 404; sitemap empty), chiaravalle.org (/admissions 403), nscds.org (403); a web search found only directory listings, not the schools' own visit pages. No school's own visit page could be read, so no mechanism was studied. W…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T00:18Z",
-     "run": "cse_014eaiSdG4YwCJNGLfCF2J8k",
-     "key": "frontier-f99",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026 in a browser: Belmont Village Glenview's community page and schedule-a-tour page, Artis Senior Living of Wilmette's community page and tour form (public pages only; nothing filled); the guide's own tour path on main (index.html #tour, app.js plan-visit confirmation). Both ask name, phone, email, relati…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -26327,9 +26327,14 @@
      "evidence": "December calendar moment (winter heating); no question, map item or post text names LIHEAP; Benefit Access guide (145 impressions, 3 clicks in the 2 Dec read) shows families search for state help programs.",
      "output": "A post text in growth.json with only official facts, a demand topic with its evidence, or 'nothing to apply'.",
      "why": "A seasonal, time-bound help program is a reason for a family to look now, and a useful post earns the group's trust for later care posts.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T08:13Z",
-     "added_by": "cse_014eaiScmiioyvGKQtcMtwcp"
+     "added_by": "cse_014eaiScmiioyvGKQtcMtwcp",
+     "verdict": "act",
+     "explored_utc": "2026-12-03T08:16Z",
+     "run": "cse_014eaiScmiioyvGKQtcMtwcp",
+     "added": 0,
+     "result": "3 Dec 2026: read DCEO Utility Bill Assistance and How To Apply pages (2027 program year: older adults 60+ from 1 Oct 2026, period to 13 Aug 2027 or until funds run out, helpillinoisfamilies.com, 1-833-711-0374, one-person 30-day limit $3,990 for ComEd/Nicor/North Shore/Peoples customers, renters with heat in rent may qualify). Where to Apply 404, CEDA unreadable. No guide or post names LIHEAP. Act: post text P-LIHEAP-1 banked in growth.json linking the Benefit Access guide. Guide page: watch until a Search Console query or public question shows demand. Note ops/strategy/F257-liheap-winter.md."
     },
     {
      "id": "F258",
