@@ -601,6 +601,21 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-03T06:42Z",
    "note": "3 Dec 2026: today's three live-page slots are used; takes a later slot (4 Dec has ACQ-464 and ACQ-465 first)."
+  },
+  {
+   "id": "ACQ-470",
+   "task": "Review illinois-parent-unsafe-driving-family-report under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:illinois-parent-unsafe-driving-family-report",
+   "priority": 1,
+   "evidence": "build commit db1612a on claude/guide-parent-driving-illinois, PR #163",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/illinois-parent-unsafe-driving-family-report.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-03T06:58Z"
   }
  ],
  "completed": [
@@ -12719,6 +12734,43 @@
     "Corrections verified"
    ],
    "done_utc": "2026-12-03T06:37Z"
+  },
+  {
+   "id": "ACQ-469",
+   "task": "Build guide: worried about a parent's driving in Illinois: what changed on 1 July 2026 (renewal at 79/81/87, family Request for Driver Review, what happens after a report)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:illinois-parent-unsafe-driving-family-report",
+   "evidence": "3 Dec 2026: Public Act 104-0169 (HB1226, eff. 1 Jul 2026) read on ilga.gov: lets an immediate family member report a driver's medical condition to the Secretary of State (625 ILCS 5/6-911) and moves in-person renewal to 79 and the road test to 87 (6-109(c)); 92 Ill. Adm. Code 1030.15 and 1030.16 (amended eff. 1 Jul 2026) name the Request for Driver Review form and what follows. Search presence 3 Dec 2026 (web search for a family's report question): results are news items and law-firm pages; one legal-encyclopedia snippet still says family reports are not accepted. No guide on main (65 slugs) or drafts covers driving; DEMAND.md lists none.",
+   "expected_tour_acquisition_value": "Giving up the car is a moment when families start weighing where a parent lives; a current, sourced Illinois answer brings decision-stage families to the site and the assessment.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "guide on drafts built by build-guides.py, five checks pass, quotation checker FOUND for every quotation, DEMAND.md Done line, review task queued for an independent reader",
+   "score": 4.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-03T06:50Z",
+   "result": "Built guide illinois-parent-unsafe-driving-family-report (worried about a parent's driving in Illinois) as review PR #163 against main, branch claude/guide-parent-driving-illinois, commit db1612a (drafts' gate does not allow ilga.gov, as with the couples guide #150). Covers Public Act 104-0169 (eff. 1 Jul 2026): immediate family may report a driver's medical condition (Request for Driver Review, signed, not anonymous, confidential), what follows (re-test or 20-day medical report, panel review in 30 days), renewal at 79/81/87 with the clean-record scope of 6-109(c), the driver's 10-day duty, guardianship orders. Related cards: named from the guardianship and who-to-call guides. Review by an independent reader agent queued as ACQ-470.",
+   "verdicts": [],
+   "sources": [
+    "https://ftp.ilga.gov/Public%20Acts/104/104-0169.htm",
+    "https://ftp.ilga.gov/ILCS/Ch%200625/Act%200005/062500050K6-911.html",
+    "https://ftp.ilga.gov/ILCS/Ch%200625/Act%200005/062500050K6-109.html",
+    "https://ftp.ilga.gov/ILCS/Ch%200625/Act%200005/062500050K6-115.html",
+    "https://ftp.ilga.gov/ILCS/Ch%200625/Act%200005/062500050K6-116.5.html",
+    "https://ftp.ilga.gov/JCAR/AdminCode/092/092010300000150R.html",
+    "https://ftp.ilga.gov/JCAR/AdminCode/092/092010300000160R.html"
+   ],
+   "checks": "build 70 URLs; test.js 768/768; check-guides.js 5151/5151; every tools suite passes; check-citations 2 dead (truleeevanston.com 403, already on main; all 7 new ilga citations 200); check-mobile-nav skipped (websockets); quotecheck 15/15 FOUND with CURL_CA_BUNDLE holding ops/certs' Sectigo intermediate",
+   "lesson": "quotecheck reads ftp.ilga.gov when curl trusts the proxy bundle plus ops/certs/sectigo-public-server-authentication-ca-ov-r40.pem (CURL_CA_BUNDLE or ~/.curlrc cacert).",
+   "deliverable": {
+    "type": "guide",
+    "ref": "PR #163, commit db1612a"
+   },
+   "done_utc": "2026-12-03T06:59Z"
   }
  ],
  "blocked": [],
@@ -12729,7 +12781,7 @@
   "picked": "ACQ-418 done, ACQ-419 done, ACQ-459 done, ACQ-460 done, ACQ-461 done, ACQ-462 done, ACQ-463 done, ACQ-466 done, ACQ-467 done, ACQ-464 waiting (4 Dec slot), ACQ-465 waiting, ACQ-468 waiting",
   "why": "Worked: PR #161 (who-to-call caregiver, emergency-bill and Premise Alert lines) and #162 (home health agency choice) built, reader-verified after 3 scope fixes, added to package #159; frontier F235-F240 answered, 3 tasks queued for 4 Dec slots"
  },
- "last_verified_action": "ACQ-418 done 2026-12-03T06:37Z: PR #161 (claude/who-to-call-caregiver-help, head 61a2236): live guide evanston-who-to-call gains Help for you, the caregiver (IDoA Caregiver Resource Centers; …",
+ "last_verified_action": "ACQ-469 done 2026-12-03T06:59Z: Built guide illinois-parent-unsafe-driving-family-report (worried about a parent's driving in Illinois) as review PR #163 against main, branch claude/guide-par…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -13606,8 +13658,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSehRZVPBhsE8EPdaa6",
-   "utc": "2026-12-03T06:46Z",
-   "since_utc": "2026-12-03T06:46Z"
+   "utc": "2026-12-03T06:59Z",
+   "since_utc": "2026-12-03T06:46Z",
+   "productive_min": 0,
+   "current": {
+    "what": "ACQ-470",
+    "since_utc": "2026-12-03T06:58Z"
+   },
+   "deliverables": [
+    "guide:PR #163, commit db1612a"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-03T05:03Z"
@@ -18661,8 +18721,10 @@
     "outcome": "assets that, once Joseph publishes them, earn search visitors and tour-path clicks",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [],
-    "owner_open": 2,
+    "open_prs": [
+     163
+    ],
+    "owner_open": 3,
     "cooldown_until_utc": "2026-12-03T18:44Z",
     "last_planned_utc": "2026-12-03T06:44Z",
     "last_plan_result": "3 Dec 2026: Search Console read of 2 Dec (period 2-29 Nov, 40 queries) against 65 slugs on main and 75 on drafts and DEMAND.md: every query with impressions maps to a live guide (Medicare and assisted living -> does-medicare-pay-for-senior-care; VA caregiver -> va-caregiver-support-program; UAI scr…",
@@ -19006,10 +19068,10 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-12-02T17:38Z",
-    "next_check_utc": "2026-12-03T05:38Z",
-    "last_result": "Checked the 25 Nov Search Console queries (Make read, payload 2 Dec) against main's 61 guides: Medicare-and-assisted-living queries map to does-medicare-pay-for-senior-care (PJ01 owns it), VA caregiver queries to va-caregiver-support-program, advance directive and POA to illinois-advance-directive-…",
-    "last_added": 0
+    "last_checked_utc": "2026-12-03T06:50Z",
+    "next_check_utc": "2026-12-03T18:50Z",
+    "last_result": "Read 3 Dec 2026: Search Console read of 2 Dec (every query maps to a live guide or a measured change), main 65 and drafts 58 slugs, DEMAND.md Open (couples: now on main; selling the house: the 6 AM routine's until 30 hours pass). New: Public Act 104-0169 (eff. 1 Jul 2026, ilga.gov) lets immediate f…",
+    "last_added": 1
    },
    {
     "id": "publish-ready",
@@ -19021,9 +19083,9 @@
     "evidence": "ops/reviews/ packets; open pull requests; the asset on drafts and its absence from main.",
     "output": "One publish-batch task for this session (key publish-batch:<YYYYMMDD>-<n>) covering all of them: procedure step 7, Publish package.",
     "why": "Publishing is the step that turns drafts into visitors.",
-    "last_checked_utc": "2026-12-02T17:38Z",
-    "next_check_utc": "2026-12-03T05:38Z",
-    "last_result": "Compared drafts (e13ac4e) and main (2b35400) guide slugs: no page on drafts is missing from main, so nothing to port into a publish batch. The new couples guide is a review PR against main (#150, corrections verified) and enters tomorrow's package from the build lane's open_prs.",
+    "last_checked_utc": "2026-12-03T06:47Z",
+    "next_check_utc": "2026-12-03T18:47Z",
+    "last_result": "Checked 3 Dec 2026: drafts e13ac4e has 58 guide slugs, main b7e3a41 has 65; no slug on drafts is missing from main, so no page to port. Package #159 (cut 06:41Z) holds every open review PR. Nothing to batch.",
     "last_added": 0
    },
    {
@@ -19096,9 +19158,9 @@
     "evidence": "The operator's Search Console record in state.json and scoreboard.search_console.",
     "output": "Demand topics for queries with no page; a title or description fix task for a low click-through page (search lane capacity permitting). No new read is a one-line result.",
     "why": "Real queries are the strongest demand evidence the site can get.",
-    "last_checked_utc": "2026-12-02T05:37Z",
-    "next_check_utc": "2026-12-03T05:37Z",
-    "last_result": "Checked 2 Dec 2026: this start's launch payload carries no Search Console read; newest in cloud.json is 2026-11-25T20:35Z and state.json's is 18 Nov, both already used. No new read.",
+    "last_checked_utc": "2026-12-03T06:47Z",
+    "next_check_utc": "2026-12-04T06:47Z",
+    "last_result": "Checked 3 Dec 2026: newest read is Make 2 Dec 20:11Z (period 2-29 Nov, 2461 impressions, 8 clicks); already worked in full by project discovery lens search-demand (2 Dec 23:59Z) and I05 (3 Dec). Re-checked the queries against main b7e3a41: Medicare-assisted-living cluster owned by PJ01 (measuring #…",
     "last_added": 0
    },
    {
@@ -19193,6 +19255,9 @@
    }
   ],
   "sweep_log": [
+   "2026-12-03T06:50Z asset-gaps +1: Read 3 Dec 2026: Search Console read of 2 Dec (every query maps to a live guide or a measured change), main 65 and drafts 58 slugs, DEMAND.md Open (couples: no…",
+   "2026-12-03T06:47Z search-console +0: Checked 3 Dec 2026: newest read is Make 2 Dec 20:11Z (period 2-29 Nov, 2461 impressions, 8 clicks); already worked in full by project discovery lens search-dem…",
+   "2026-12-03T06:47Z publish-ready +0: Checked 3 Dec 2026: drafts e13ac4e has 58 guide slugs, main b7e3a41 has 65; no slug on drafts is missing from main, so no page to port. Package #159 (cut 06:41…",
    "2026-12-02T19:57Z draft-review +0: Read 2 Dec 2026 drafts@e13ac4e vs main build-guides.py slugs: every drafts slug is on main (main has 6 more); no draft awaits a review packet. Nothing to add.",
    "2026-12-02T17:38Z asset-gaps +0: Checked the 25 Nov Search Console queries (Make read, payload 2 Dec) against main's 61 guides: Medicare-and-assisted-living queries map to does-medicare-pay-fo…",
    "2026-12-02T17:38Z publish-ready +0: Compared drafts (e13ac4e) and main (2b35400) guide slugs: no page on drafts is missing from main, so nothing to port into a publish batch. The new couples guid…",
@@ -19249,10 +19314,7 @@
    "2026-11-27T07:09Z live-accuracy +1: 27 Nov 07:10Z: 30/32 live guides have packets. quotecheck on main: assisted-living-cost-illinois 0 quotations, 10 cited pages, 4 unreadable (ilga.gov); check-i…",
    "2026-11-27T07:06Z demand-questions +0: Public questions read 27 Nov for holiday-visit warning signs (built) and adult day care in Evanston (covered); DEMAND.md Open at one worker topic waiting on il…",
    "2026-11-27T07:06Z asset-gaps +0: Strongest current need without a page was the holiday-visit moment (F01), built this session; adult day services (needs avenue) and the Medicare plan-choice ga…",
-   "2026-11-27T06:58Z search-console +0: No Search Console read newer than 2026-11-25T20:35Z (the 27 Nov payload repeats it; already recorded 26 Nov). Its uncovered-query and low-CTR candidates were w…",
-   "2026-11-27T06:58Z page-ladder +0: First ladder pass on the 25 Nov Make read (25 pages): rung 5 (a click) home and estate recovery; rung 4 (position <=10) preadmission 8.5, SLP 8.0, Medicaid LTC…",
-   "2026-11-27T06:58Z seasonal +0: Calendar moments in the next 45 days (strategy/calendar, read 2026-11-27): holiday visits -> frontier F01 built noticed-changes-in-parent-holiday-visit (in #90…",
-   "2026-11-27T06:57Z publish-ready +1: Of 11 worker pages on drafts not on main, 10 were already in batch #90 at their verified text; the holiday-visit guide qualified after its corrections were ver…"
+   "2026-11-27T06:58Z search-console +0: No Search Console read newer than 2026-11-25T20:35Z (the 27 Nov payload repeats it; already recorded 26 Nov). Its uncovered-query and low-CTR candidates were w…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
