@@ -14779,7 +14779,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-   "utc": "2026-12-03T19:35Z",
+   "utc": "2026-12-03T19:36Z",
    "since_utc": "2026-12-03T18:09Z",
    "productive_min": 89,
    "deliverables": [
@@ -20720,6 +20720,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-03T19:36Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "key": "frontier-f446",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "3 Dec 2026: health.usnews.com (best-senior-living, methodology article, Evanston search) gave no response from here (curl 000 after 25 s and 40 s); not retried another way; nothing read or applied. Reopen when the Best Senior Living methodology page can be read. Note ops/strategy/F446-us-news-senior-living.md.",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-03T19:35Z",
      "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
      "key": "frontier-f445",
@@ -22351,17 +22362,6 @@
      "candidates": 0,
      "added": 0,
      "result": "3 Dec 2026: searched the live who-to-call sheet and money-runs-out guide (main 8bf3790); the sheet already names the City's Emergency Assistance with F221's rules read this morning; township wording only for the caregiver center's service area as IDoA words it; tax questions already held by F63/F276. Re-reading the Ci…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T10:14Z",
-     "run": "cse_014eaiScRfyH4YksxzjLfbN7",
-     "key": "frontier-f295",
-     "avenue": "frontier",
-     "lane": "search",
-     "candidates": 0,
-     "added": 0,
-     "result": "3 Dec 2026: read Google's 'Provide a site name to Google Search'; main 8bf3790 home page has WebSite structured data (name, url), og:site_name equal on home and guides, guide titles end with the name. Home title lacks it but is under measurement (PR #81, ACQ-012). alternateName optional. Clean. Note ops/strategy/F295-…",
      "verdict": "drop"
     }
    ],
@@ -30835,9 +30835,14 @@
      "evidence": "Keyword search 3 Dec 2026: 'u.s. news', 'usnews' and 'senioradvisor' appear in no question and no note in ops/strategy (contents checked); the national directories read so far are A Place for Mom, Caring.com and Seniorly.",
      "output": "A task or one ready post text changed about how the guide explains its sourcing, or 'not applied' with the reason.",
      "why": "A family comparing sources decides whom to trust before it decides whom to tour with; a big name sets what 'independent' looks like to them.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T19:30Z",
-     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "verdict": "watch",
+     "explored_utc": "2026-12-03T19:36Z",
+     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
+     "added": 0,
+     "result": "3 Dec 2026: health.usnews.com (best-senior-living, methodology article, Evanston search) gave no response from here (curl 000 after 25 s and 40 s); not retried another way; nothing read or applied. Reopen when the Best Senior Living methodology page can be read. Note ops/strategy/F446-us-news-senior-living.md."
     },
     {
      "id": "F447",
@@ -30914,6 +30919,18 @@
      "why": "REACH: 44 visitors in 28 days came almost entirely from posts and emails we send; a loop would let one visitor bring the next without another post.",
      "status": "open",
      "added_utc": "2026-12-03T19:35Z",
+     "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
+    },
+    {
+     "id": "F453",
+     "priority": 3,
+     "lever": "company: NAMI Cook County North Suburban",
+     "question": "LEARN. COMPANY (the public pages of NAMI Cook County North Suburban, the National Alliance on Mental Illness affiliate covering Evanston, read as the adult child of an older parent with depression or a serious mental illness): what does it offer families (classes, support groups, a helpline), does it publish a resource list that includes aging or housing and care options, who may suggest an addition, and is there a published general route?",
+     "evidence": "Keyword search 3 Dec 2026: 'NAMI' (upper case), 'mental health america' and 'family-to-family' appear in no question and no note in ops/strategy (contents checked).",
+     "output": "An organization added to the referral map with its route, one email text for the operator if a route is published, a task, or 'not applied' with the reason.",
+     "why": "REACH: families of older adults with mental illness face the care and housing decision with fewer guides, and NAMI affiliates meet them every week in family groups.",
+     "status": "open",
+     "added_utc": "2026-12-03T19:36Z",
      "added_by": "cse_014eaiSdDjtvnBfn6i5iwhT6"
     }
    ],
