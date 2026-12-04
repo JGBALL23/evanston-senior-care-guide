@@ -881,6 +881,13 @@ SRC = {
                         'https://www.ilga.gov/Documents/legislation/ilcs/documents/002026050K2605-485.htm'),
     "isp_emp_advisory": ('Illinois State Police \u2014 Endangered Missing Person Advisory: instructions and form',
                          'https://isp.illinois.gov/LawEnforcement/GetFile/9658e742-10f7-4b0f-9d86-0e1ce1641003'),
+    # Belongings guide, 2026-12-03 (ESCG worker ACQ-532). Read 3 December 2026.
+    "evanston_special_pickups": ('City of Evanston \u2014 Special Pick-Ups',
+                                 'https://cityofevanston.org/departments/public_works/services/waste_services/special_pick_ups.php'),
+    "evanston_special_collection": ('City of Evanston \u2014 Special Collection Services',
+                                    'https://cityofevanston.org/departments/public_works/services/waste_services/special_collection_services.php'),
+    "irs_p526": ('IRS \u2014 Publication 526 (2025), Charitable Contributions',
+                 'https://www.irs.gov/publications/p526'),
 }
 
 
@@ -13673,6 +13680,145 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "parent-belongings-moving-assisted-living-evanston",
+        "bridge": ("Sorting out what to do with the furniture is a separate "
+                   "question from whether the move is the right level of care for "
+                   "your parent."),
+        "reviewed": "2026-12-03",
+        "title": "Parent Moving to Assisted Living: What to Do With Their Belongings",
+        "h1": "Moving a parent into assisted living: what to do with the furniture and belongings that will not fit, in Evanston",
+        "desc": ("What the City of Evanston collects after a move-out, where medicines, "
+                 "sharps and electronics go, and the IRS rule on donated household "
+                 "goods."),
+        "intent": "what to do with parent's furniture and belongings when moving to assisted living Evanston",
+        "answer": ("<strong>Ask the community first what the apartment already has, "
+                   "measure it, and decide what goes with your parent. For what is "
+                   "left, the City of Evanston says special pick-ups &ldquo;are "
+                   "required after a move-out or move-in, a major clean-up effort, or "
+                   "if you have a large piece of furniture to be disposed of.&rdquo;"
+                   "</strong> For a home in the City&rsquo;s residential program (1 to "
+                   "5 units), a pick-up of up to 3 cubic yards is scheduled through "
+                   "311 at no extra charge under a pilot that started on 1 April 2026, "
+                   "up to 12 cubic yards in a calendar year. Medicines, sharps and "
+                   "electronics do not go in that pick-up; the City names drop-off "
+                   "points for medicines, sharps and some electronics such as phones, "
+                   "laptops and monitors, but says desktop computers are no longer "
+                   "accepted there."),
+        "sources": srcs("evanston_special_pickups", "evanston_special_collection", "irs_p526"),
+        "body": [
+            ("Before anything is given away", [
+                "<p>What the apartment already includes, and how much room there is, "
+                "decides what your parent can bring. Ask the community, and ask for "
+                "the floor plan with measurements, before you sort anything. "
+                '<a href="/guides/assisted-living-quote-checklist-illinois/">The '
+                "checklist for an assisted living quote</a> lists what else to ask "
+                "for in writing, and "
+                '<a href="/guides/how-long-to-move-into-assisted-living-illinois/">how '
+                "long a move into assisted living takes</a> sets out the steps that "
+                "come before the moving day.</p>",
+            ]),
+            ("What the City of Evanston collects after a move-out", [
+                "<p>The City&rsquo;s Special Pick-Ups page says special pick-ups "
+                "&ldquo;are required after a move-out or move-in, a major clean-up "
+                "effort, or if you have a large piece of furniture to be disposed "
+                "of.&rdquo; It says the City Council approved a multi-year pilot to "
+                "expand these pick-ups starting on 1 April 2026. Under it, residential "
+                "and condo customers of the City pay a flat $1 per unit per month on "
+                "the water bill and can schedule pick-ups at no additional cost within "
+                "the limits:</p>",
+                "<ul>"
+                "<li>1 to 5 units (the residential program): up to 3 cubic yards a "
+                "pick-up and 12 in a calendar year;</li>"
+                "<li>6 to 20 units (the condo program): up to 6 a pick-up and 30 a "
+                "year;</li>"
+                "<li>21 units or more (the condo program): up to 6 a pick-up and 75 a "
+                "year.</li>"
+                "</ul>",
+                "<p>The page gives a sense of size: about 1 cubic yard is a recliner "
+                "chair, 3 cubic yards a couch or twin mattress, and 6 cubic yards one "
+                "mattress and box spring or 25 medium garbage bags. A property outside "
+                "the City&rsquo;s residential or condo program is charged for each "
+                "special pick-up on its water bill: $100 for up to 3 cubic yards and "
+                "$25 for each further cubic yard. A property in the program that does "
+                "not schedule through 311, or puts out more than the limits at one "
+                "time or over a calendar year, may be charged those fees.</p>",
+                "<p>To book one, the page says to call or text the Public Works "
+                "Agency at 847-448-4311, or dial 311 in Evanston. Everything must be "
+                "out by 7 a.m. on the day, placed on the alley line or parkway, "
+                "because crews will not remove items from private property. The page "
+                "says no hazardous materials or construction material are collected, "
+                "and that &ldquo;It is illegal in Illinois to dispose of electronics in "
+                "the trash.&rdquo; Tires and appliances, such as a refrigerator or a "
+                "washer, do not count towards the limits: the page says to call 311 or "
+                "847-448-4311 to arrange their free removal, scheduled separately. It "
+                "also says there are limits to the number of special pick-ups that can "
+                "be scheduled each day, so book well before the move-out.</p>",
+                "<p>For oil-based or aerosol paint, cleaning products and other "
+                "household chemicals, the "
+                "City&rsquo;s Special Collection Services page says: &ldquo;The City of "
+                "Evanston does NOT collect hazardous waste materials.&rdquo; It points "
+                "residents to collection sites around Chicagoland provided by the "
+                "Illinois Environmental Protection Agency, and lists them with their "
+                "days and hours; check with the site before you go. Those sites do "
+                "not take latex paint: the page says the Illinois EPA recommends using "
+                "it up or drying it out by stirring in kitty litter, shredded paper or "
+                "sand, and that residents can then throw the dried paint out in the "
+                "trash.</p>",
+                "<p>These rules are the City of Evanston&rsquo;s. If your parent "
+                "lives in another town, ask that town or its waste hauler.</p>",
+            ]),
+            ("Medicines, sharps and electronics", [
+                "<p>The City&rsquo;s Special Collection Services page says residents "
+                "can leave unwanted or unused medications in the pill collection unit "
+                "in the front lobby of the Evanston Police Department, 1454 Elmwood "
+                "Ave., and that the building is open 24 hours a day for these "
+                "drop-offs. Accepted items include prescription medications, "
+                "over-the-counter and pet medications, samples, vitamins, and liquids "
+                "and creams. Needles and other sharps go instead to the Evanston Fire "
+                "Department, 909 Lake St., Monday to Friday from 8 a.m. to 4 p.m., in "
+                "a sealed sharps container.</p>",
+                "<p>The same page lists the Levy Senior Center, 300 Dodge Ave., and "
+                "the Evanston Ecology Center, 2024 McCormick Blvd., as places to drop "
+                "off cable receivers, mobile phones, computer monitors, laptops and "
+                "tablets, and MP3 players for recycling during their business hours. "
+                "It says desktop computers are no longer accepted at either. Small "
+                "household appliances such as toasters, microwaves, vacuum cleaners "
+                "and lamps can go in the garbage, it says, if they cannot be donated "
+                "for reuse or recycled elsewhere.</p>",
+                "<p>Mercury thermometers do not go in the pill collection unit: the "
+                "page says they can only be disposed of by contacting the Solid Waste "
+                "Agency of Northern Cook County (SWANCC) directly, at (847) "
+                "724-9205.</p>",
+            ]),
+            ("Giving furniture and household goods away: the federal tax rule", [
+                "<p>IRS Publication 526, for 2025 returns, says: &ldquo;You can&rsquo;t "
+                "take a deduction for clothing or household items you donate unless "
+                "the clothing or household items are in good used condition or "
+                "better.&rdquo; It counts furniture and furnishings, electronics, "
+                "appliances and linens as household items, and says the fair market "
+                "value of used household items &ldquo;is usually much lower than the "
+                "price paid when new.&rdquo; It also says that, generally, a "
+                "charitable contribution can only be deducted by itemizing deductions "
+                "on Schedule A, and it explains which organizations qualify to "
+                "receive deductible contributions. For an item that is not in good "
+                "used condition, it allows a deduction only if more than $500 is "
+                "deducted for it and a qualified appraisal and Form 8283, Section B "
+                "are included. That edition covers 2025 returns; a donation made in "
+                "2026 goes on the 2026 return, and this page does not have the 2026 "
+                "edition&rsquo;s rules, so check the current edition at IRS.gov/Pub526 "
+                "or ask a tax preparer. This page is not tax advice; for "
+                "your parent&rsquo;s own return, ask a tax preparer.</p>",
+            ]),
+            ("What to keep for the new apartment", [
+                "<p>Decide together with your parent what goes to the new "
+                "apartment: it is their home that is moving.</p>",
+                "<p>If you are not yet sure assisted living is the right level of "
+                'care, the <a href="/">six-question assessment</a> is a place to '
+                "start.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -13932,7 +14078,7 @@ RELATED = {
         "medicare-guide-model-dementia-care"],
     "evanston-who-to-call": [
         "illinois-parent-unsafe-driving-family-report",
-        "illinois-elder-abuse-reporting",
+        "parent-belongings-moving-assisted-living-evanston",
         "nursing-homes-evanston"],
     "nursing-homes-evanston": [
         "medicare-fast-appeal-hospital-rehab-discharge",
@@ -14212,7 +14358,7 @@ RELATED = {
     "how-long-to-move-into-assisted-living-illinois": [
         "assisted-living-quote-checklist-illinois",
         "illinois-supportive-living-program",
-        "check-illinois-inspection-records"],
+        "parent-belongings-moving-assisted-living-evanston"],
     "incontinence-supplies-medicare-medicaid-illinois": [
         "medicare-durable-medical-equipment-coverage",
         "illinois-medicaid-long-term-care",
@@ -14237,6 +14383,14 @@ RELATED = {
         "illinois-memory-care-assisted-living",
         "medicare-guide-model-dementia-care",
         "evanston-respite-care"],
+    # 2026-12-03 (ESCG worker ACQ-532): the belongings guide. Named from the
+    # move-timing guide (replacing the inspection records guide, which keeps 3
+    # inbound) and the who-to-call guide (replacing the elder abuse guide, which
+    # keeps 4).
+    "parent-belongings-moving-assisted-living-evanston": [
+        "how-long-to-move-into-assisted-living-illinois",
+        "assisted-living-quote-checklist-illinois",
+        "evanston-who-to-call"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -14944,6 +15098,11 @@ CARDS = {
         "A parent with dementia wandered off or got lost?",
         "Illinois police must take the report without a waiting period; Silver "
         "Search, what to keep ready, and help near Evanston."),
+    "parent-belongings-moving-assisted-living-evanston": (
+        "Getting oriented",
+        "What to do with a parent's belongings before a move",
+        "What the City of Evanston collects after a move-out, where medicines "
+        "and electronics go, and the IRS rule on donated goods."),
 }
 
 
