@@ -16647,8 +16647,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbgrjukaSffrFNQw38",
-   "utc": "2026-12-04T06:10Z",
-   "since_utc": "2026-12-04T06:10Z"
+   "utc": "2026-12-04T06:13Z",
+   "since_utc": "2026-12-04T06:10Z",
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
@@ -22892,6 +22893,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T06:13Z",
+     "run": "cse_014eaiSbgrjukaSffrFNQw38",
+     "key": "frontier-f665",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 4 Dec 2026: live /guides/illinois-senior-health-insurance-program/?ref=fb-nsh-1203 on iPhone 13 (200, tag kept, first screen = SHIP short answer with the number); cloud.json per_tag (no fb-nsh-1203 visitor) and daily 3 Dec (preview scanners only). Clean delivery, no reach yet: post still pending approval. Watch: …",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-04T06:09Z",
      "run": "cse_014eaiSfEGhhacnadEkMi9Aj",
      "key": "frontier-f664",
@@ -24518,17 +24530,6 @@
      "added": 0,
      "result": "Read 3 Dec 2026: RoundTable obituaries section (email submission, free for Evanston residents; no resources; guidelines page 429), Cook County grief page (Medical Examiner cases; nothing for a surviving spouse), searches for Evanston funeral-home aftercare (none beyond Chicago Jewish Funerals, already F300), Search Co…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T20:58Z",
-     "run": "cse_014eaiSb72GzXhyLeuuoMkKW",
-     "key": "frontier-f527",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: heathbrothers.com book page (four elements), the authors' free 'Power of Moments for Friends and Family' PDF (2017; 'Transitions are valuable opportunities'; no aging-parent examples), live discharge guide (first sentence is one clear action plus the fast-appeal deadline). DROP: the main transition pa…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -36741,6 +36742,83 @@
      "run": "cse_014eaiSfEGhhacnadEkMi9Aj",
      "added": 0,
      "result": "Read 4 Dec 2026: AARP Illinois page on the Illinois Caregiver Portal (law signed; 'essential elements ... up and running by next year', fully available by 1 July 2027; managed by IDoA); IDoA 2026 press-release page (navigation only, no portal release; its menu lists a 'Partner Portal' for providers, not a caregiver portal); 320 ILCS 70/25-10 in search listing. No public caregiver portal found on ilaging.illinois.gov, so nothing to link. Watch: reopens when IDoA announces the portal or by 1 July 2027 (statutory full launch)."
+    },
+    {
+     "id": "F665",
+     "priority": 2,
+     "lever": "inspect: fb-nsh-1203 post link, day aft…",
+     "question": "INSPECT (I03, post links the day after). The North Shore group post fb-nsh-1203 was submitted 3 Dec 15:13Z (pending admin approval). Open its tagged link as a phone visitor today: does the first screen deliver what the post text promised, is the tag intact, and do cloud.json beacons show any landed visitor with that tag?",
+     "evidence": "state.json action F-1203-01 (completed 3 Dec, pending approval); INSPECT.md rota row 'Post links ... each post the day after'; inspect-log.md has no day-after line for fb-nsh-1203.",
+     "output": "One inspect-log line: clean, weaker (a task) or broken (fix now / FOR THE OPERATOR).",
+     "why": "A post that lands on the wrong first screen wastes the only reach the site has this week.",
+     "status": "explored",
+     "added_utc": "2026-12-04T06:13Z",
+     "added_by": "cse_014eaiSbgrjukaSffrFNQw38",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T06:13Z",
+     "run": "cse_014eaiSbgrjukaSffrFNQw38",
+     "added": 0,
+     "result": "Read 4 Dec 2026: live /guides/illinois-senior-health-insurance-program/?ref=fb-nsh-1203 on iPhone 13 (200, tag kept, first screen = SHIP short answer with the number); cloud.json per_tag (no fb-nsh-1203 visitor) and daily 3 Dec (preview scanners only). Clean delivery, no reach yet: post still pending approval. Watch: the 48-hour post-visibility row (5 Dec 15:13Z) decides whether it counts as shipped. inspect-log line added."
+    },
+    {
+     "id": "F666",
+     "priority": 3,
+     "lever": "teacher: April Dunford, positioning",
+     "question": "LEARN. TEACHER (April Dunford, Obviously Awesome / Sales Pitch: positioning starts from the customer's competitive alternatives, then unique attributes, value, best-fit customers). For a hospital case manager or elder-law office, what is the alternative to our who-to-call sheet (what they hand out today), and what one change to the PJ08 referrer email template's first two sentences follows?",
+     "evidence": "keyword search of planner/frontier on 4 Dec 2026 finds 0 questions on this source. Addendum CLIENT ACQUISITION FIRST: 5 search clicks in 28 days, ~25 partner emails without a human reply, no tour request.",
+     "output": "Note in ops/strategy/; one change to the PJ08 template or a watch with the rule that stops it.",
+     "why": "~25 referrer emails got no human reply; the first two sentences decide whether a busy professional reads on.",
+     "status": "open",
+     "added_utc": "2026-12-04T06:13Z",
+     "added_by": "cse_014eaiSbgrjukaSffrFNQw38"
+    },
+    {
+     "id": "F667",
+     "priority": 3,
+     "lever": "referrer: Muslim community organizations",
+     "question": "LEARN. REFERRER (Muslim community organizations serving Skokie, Morton Grove, Evanston and the North Shore: mosques' social services, community centers, family service nonprofits). Do any publish senior or family support programs and a general contact route, and would a free who-to-call sheet for families of older adults help them?",
+     "evidence": "keyword search of planner/frontier on 4 Dec 2026 finds 0 questions on mosques or Muslim community organizations (0 mentions). Addendum CLIENT ACQUISITION FIRST: 5 search clicks in 28 days, ~25 partner emails without a human reply, no tour request.",
+     "output": "Verdicts in growth.json orgs; one prepared proposal or drop with why.",
+     "why": "Faith communities meet families at the decision; this one is untouched by ~700 earlier questions.",
+     "status": "open",
+     "added_utc": "2026-12-04T06:13Z",
+     "added_by": "cse_014eaiSbgrjukaSffrFNQw38"
+    },
+    {
+     "id": "F668",
+     "priority": 3,
+     "lever": "referrer: home-modification and stairli…",
+     "question": "LEARN. REFERRER (home-modification contractors, Certified Aging-in-Place Specialists and stairlift installers serving Evanston and the North Shore). Do their own pages show they meet families deciding whether a parent can stay home, and do any publish a resources page or general address where a free stay-or-move checklist would fit?",
+     "evidence": "keyword search of planner/frontier on 4 Dec 2026 finds 0 questions on stairlift, home-modification or aging-in-place contractors (0 mentions). Addendum CLIENT ACQUISITION FIRST: 5 search clicks in 28 days, ~25 partner emails without a human reply, no tour request.",
+     "output": "Verdicts in growth.json orgs; one prepared proposal or drop with why.",
+     "why": "The contractor quoting a stairlift sees the stay-or-move decision weeks before any search.",
+     "status": "open",
+     "added_utc": "2026-12-04T06:13Z",
+     "added_by": "cse_014eaiSbgrjukaSffrFNQw38"
+    },
+    {
+     "id": "F669",
+     "priority": 3,
+     "lever": "company: Ten Twenty Grove visit path",
+     "question": "LEARN. COMPANY (Ten Twenty Grove, an Evanston senior living community). Walk its own site from the search result to 'schedule a visit' as a daughter on a phone would: what the first screen promises, what it asks for, what it says happens after the request. What one change to how ESCG presents its next step follows (never the tour form's fields, consent or privacy text; no judgment of the community)?",
+     "evidence": "keyword search of planner/frontier on 4 Dec 2026 finds 0 questions on Ten Twenty Grove (0 mentions). Addendum CLIENT ACQUISITION FIRST: 5 search clicks in 28 days, ~25 partner emails without a human reply, no tour request.",
+     "output": "Note; one review PR, post text or proposal change, or watch with the rule that stops it.",
+     "why": "A local community that wins Evanston visits shows what an Evanston family expects at the next step.",
+     "status": "open",
+     "added_utc": "2026-12-04T06:13Z",
+     "added_by": "cse_014eaiSbgrjukaSffrFNQw38"
+    },
+    {
+     "id": "F670",
+     "priority": 3,
+     "lever": "teacher: Romaniuk, category entry points",
+     "question": "LEARN. TEACHER (Jenni Romaniuk, Ehrenberg-Bass Institute: category entry points, the situations in which buyers think of a category). List the situations in which an Evanston family first thinks 'we need to look at senior care' (a fall, a hospital discharge, a holiday visit, a diagnosis, a spouse's death, a lease end) and check which have a live page whose first screen names that situation. What one page or post follows for the biggest uncovered one?",
+     "evidence": "keyword search of planner/frontier on 4 Dec 2026 finds 0 questions on Romaniuk (0 mentions). Addendum CLIENT ACQUISITION FIRST: 5 search clicks in 28 days, ~25 partner emails without a human reply, no tour request.",
+     "output": "Note; one task (page or post) for the largest uncovered entry point, or watch with why.",
+     "why": "Reach grows when the site is present at more of the moments families start looking.",
+     "status": "open",
+     "added_utc": "2026-12-04T06:13Z",
+     "added_by": "cse_014eaiSbgrjukaSffrFNQw38"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
