@@ -1,0 +1,23 @@
+# Proposal: Chicago Lighthouse, Glenview (Resource Guide suggestion)
+
+Prepared by the ESCG worker, 4 Dec 2026 (cse_014eaiSaW2LqzV31H1P9GL7T), from study F630 (ops/strategy/F630-low-vision-services.md). For the outreach operator; not sent.
+
+- Pages read 4 Dec 2026: https://chicagolighthouse.org/glenview/ (serves the North Shore from Glenview), https://chicagolighthouse.org/program/seniors-program/ (free program for adults 55+ with vision loss), https://chicagolighthouse.org/resource-guide/ (outside organizations, with "Resources for Seniors" and "Housing" sections, and a "Would like to recommend a resource" invitation).
+- Route: the role (webmaster) address published on /resource-guide/ for recommending a resource; the general address in the /glenview/ footer is the fallback. Operator copies the address from the page.
+- Duplicate check 4 Dec 2026: Gmail in:sent for the domain: none; growth.json: none.
+- Class: low-vision services (new class). Proposals in this class before a response: this one only (Hadley is WATCH).
+- Tag: em-1207l. Send on or after 7 Dec 2026 within the operator's daily limit.
+
+Subject: Resource suggestion for your Resource Guide (seniors, Evanston area)
+
+Hello,
+
+Your Resource Guide invites suggestions, so here is one for its Resources for Seniors section. Evanston Senior Care Guide is a free, independent site for families near Evanston. Its one-page "who to call" sheet lists the public offices for each situation (City of Evanston Senior Services, the Illinois Senior HelpLine, Adult Protective Services, the long-term care ombudsman), each number checked against the office's own page, and it prints on one page:
+
+https://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=em-1207l
+
+If it fits your list, you're welcome to include it. Nothing is asked in return.
+
+Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+
+Joseph Gonzales
