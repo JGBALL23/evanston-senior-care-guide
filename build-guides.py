@@ -12090,6 +12090,17 @@ GUIDES = [
                 "<li>If IDPH&rsquo;s Director has reason to believe a community may "
                 "be unable to keep its contracts, a court action filed through the "
                 "Attorney General on behalf of the State and residents.</li></ul>",
+                "<p><strong>An illustration, not a real family.</strong> Say a "
+                "parent receives the financial disclosure statement on a Monday, "
+                "pays an application fee on the Wednesday and signs the contract "
+                "on the Friday. Signing is the last of the three events, so the 14 "
+                "days begin on the Saturday, the first full calendar day after it. "
+                "Counting that Saturday as the first of the 14 days, the last is "
+                "the Friday two weeks after signing. Until the 14 days end, your "
+                "parent can cancel without penalty and get back everything paid, "
+                "and no one can require them to move in. If the three events come "
+                "in a different order, the count starts after whichever comes last, "
+                "so write down the date of each one as it happens.</p>",
                 "<p><strong>The law leaves to your contract:</strong></p>"
                 '<ul class="res__list">'
                 "<li>How much of the entrance fee is refunded, and by when.</li>"
