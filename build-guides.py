@@ -11522,9 +11522,10 @@ GUIDES = [
     },
     {
         "slug": "illinois-life-plan-contracts",
+        "listed": "2026-12-01",
         "bridge": ("A contract tells you what happens if care is needed later. It "
                    "cannot tell you which level of living fits your parent now."),
-        "reviewed": "2026-12-01",
+        "reviewed": "2026-12-04",
         "title": "Illinois Life Plan Contracts and Entrance Fees, Explained",
         "h1": "Life Plan contracts and entrance fees in Illinois, explained",
         "desc": ("Is an entrance fee refundable? What Illinois&rsquo; life care law "
@@ -11544,7 +11545,7 @@ GUIDES = [
                    "amount and the date are whatever your contract says."),
         "sources": srcs("lcfa_2", "lcfa_5", "lcfa_5_1", "lcfa_5_2", "lcfa_6",
                         "lcfa_7", "lcfa_9", "lcfa_12", "iac_lc_396_50",
-                        "idph_lifecare"),
+                        "idph_lifecare", "irs_p502"),
         "body": [
             ("Is this community covered by Illinois&rsquo; life care law?", [
                 "<p>Not every independent-living community is. Illinois&rsquo; Life "
@@ -11581,7 +11582,29 @@ GUIDES = [
                 "state law. Two communities can use the same words for very "
                 "different promises, so read what the contract says happens to the "
                 "monthly fee if your parent later needs assisted living, memory care "
-                "or nursing care.</p>"
+                "or nursing care.</p>",
+                "<p><strong>Part of the fees may count as a medical expense.</strong> "
+                "IRS Publication 502 (2025), under &ldquo;Lifetime Care&mdash;Advance "
+                "Payments&rdquo;, covers a life-care fee or founder&rsquo;s fee paid "
+                "monthly or as a lump sum under an agreement with a retirement home: "
+                "&ldquo;You can include in medical expenses a part of a life-care "
+                "fee&rdquo;. That part is &ldquo;the amount properly allocable to "
+                "medical care&rdquo;, and the agreement &ldquo;must require that you "
+                "pay a specific fee as a condition for the home&rsquo;s promise to "
+                "provide lifetime care that includes medical care.&rdquo; A statement "
+                "from the retirement home can prove the amount, and it &ldquo;must be "
+                "based either on the home&rsquo;s prior experience or on information "
+                "from a comparable home.&rdquo; So ask each community whether it gives "
+                "residents that statement, for the entrance fee and for the monthly "
+                "fee.</p>",
+                "<p>The publication speaks to the person who pays the fee. Whether it "
+                "lowers anyone&rsquo;s federal income tax depends on itemising, a "
+                "floor based on income, and whose medical expenses a return can "
+                "include; "
+                '<a href="/guides/assisted-living-tax-deduction-parent/">who can '
+                "claim a parent&rsquo;s care costs</a> explains those rules. This is "
+                "not tax advice: confirm with a tax preparer before relying on "
+                "it.</p>"
             ]),
             ("Will you get the entrance fee back, and when?", [
                 "<p>That depends entirely on the contract. Find four answers in the "
