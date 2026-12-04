@@ -17334,7 +17334,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSegAf9EyefZ9M7HRWh",
-   "utc": "2026-12-04T18:32Z",
+   "utc": "2026-12-04T18:33Z",
    "since_utc": "2026-12-04T18:26Z",
    "productive_min": 5
   },
@@ -23516,6 +23516,28 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T18:33Z",
+     "run": "cse_014eaiSegAf9EyefZ9M7HRWh",
+     "key": "frontier-f885",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 4 Dec 2026: grep of ops/strategy, ops/research, ops/reviews finds cdc.gov as a blocker only in F880 (today); owner_review_needed carries no host decision for it; ROUTINE.md (drafts) allows medicare.gov, cms.gov, *.illinois.gov, *.va.gov, assets.carescout.com, irs.gov. The same session found allowed-host sources f…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-04T18:33Z",
+     "run": "cse_014eaiSegAf9EyefZ9M7HRWh",
+     "key": "frontier-f884",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 4 Dec 2026 on main 209f38e: the falls guide is named in RELATED by hospital-discharge-not-safe-to-go-home and noticed-changes-in-parent-holiday-visit plus the /guides/ index (meets RELATED_MIN_INBOUND 2); parent-living-alone-lonely-illinois and home-care-or-assisted-living-illinois do not mention falls and keep t…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-04T18:32Z",
      "run": "cse_014eaiSegAf9EyefZ9M7HRWh",
      "key": "frontier-f883",
@@ -25140,28 +25162,6 @@
      "added": 0,
      "result": "Read 4 Dec 2026: BoS transcript 'Building the Minimum Badass User' (2012) in full; O'Reilly chapters 403. Lesson: people recommend what makes them and their friend better at the compelling context, not the tool. Compared 4 ready PJ08 proposals (em-1205h, em-1208y, em-1209a, em-1211d): each already opens with the refer…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T08:48Z",
-     "run": "cse_014eaiSbcjSX3eRNbA8Dc6fv",
-     "key": "frontier-f742",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: ywca-ens.org home, /guide (Community Resources for Safety & Support), /aquatics, and the linked Community Resource Guide sheet (tab list; Senior & Disability Care tab in full). The list is crisis and safety support; its senior tab lists service providers with phones, not guides; no YWCA program serves…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T08:48Z",
-     "run": "cse_014eaiSbcjSX3eRNbA8Dc6fv",
-     "key": "frontier-f738",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: evanstonwomen.org 'Delta Sigma Theta' page; web search for the chapter's own site and contact (Shorefront history, Northwestern FSL undergrad chapter, other chapters only). Purpose is public service and scholarships; no own site, no aging/caregiving program, no general address found. Watch: reopens if…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -41109,6 +41109,40 @@
      "run": "cse_014eaiSegAf9EyefZ9M7HRWh",
      "added": 0,
      "result": "Read 4 Dec 2026: medicare.gov/coverage/foot-care (curl 200; /coverage/foot-exams-treatment answers 404): 'Part B covers podiatrist (foot doctor) foot exams or treatment if you need medically necessary treatment for foot injuries or diseases (like hammer toe, bunion deformities, and heel spurs)'; routine foot care such as nail trimming is usually not covered; 20% after the Part B deductible. Not cited anywhere in build-guides.py on main. Act: added to the scope of ACQ-615 (falls guide, from 5 Dec 06:00Z) instead of a new task. Falls classes: web results show A Matter of Balance on cms.illinois…"
+    },
+    {
+     "id": "F884",
+     "priority": 3,
+     "lever": "pages for families at a care decision",
+     "question": "Is the live falls guide reachable from the guides a family reads at the same moment (parent living alone, home care or assisted living, hospital discharge), and does it show in search?",
+     "evidence": "main's _dist pages and RELATED map in build-guides.py; cloud.json scoreboard.search_console_pages (Make read of 2 Dec).",
+     "output": "A related-guide change folded into ACQ-615, or drop with the reason.",
+     "why": "ACQ-615 improves the falls guide; an improvement no one reaches moves nothing.",
+     "status": "explored",
+     "added_utc": "2026-12-04T18:33Z",
+     "added_by": "cse_014eaiSegAf9EyefZ9M7HRWh",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T18:33Z",
+     "run": "cse_014eaiSegAf9EyefZ9M7HRWh",
+     "added": 0,
+     "result": "Read 4 Dec 2026 on main 209f38e: the falls guide is named in RELATED by hospital-discharge-not-safe-to-go-home and noticed-changes-in-parent-holiday-visit plus the /guides/ index (meets RELATED_MIN_INBOUND 2); parent-living-alone-lonely-illinois and home-care-or-assisted-living-illinois do not mention falls and keep their curated three. The 2 Dec Search Console read (period 2-29 Nov) has no row for the falls guide (0 impressions). Drop a RELATED change: swapping a curated pick moves a reader's next question for no measured gain; the guide's reach depends on search, which the 3 Dec I06 check c…"
+    },
+    {
+     "id": "F885",
+     "priority": 3,
+     "lever": "pages for families at a care decision",
+     "question": "Is cdc.gov a recurring citation-host blocker worth one lettered decision in the next package?",
+     "evidence": "grep of ops/strategy, ops/research and ops/reviews for cdc.gov; owner_review_needed; ROUTINE.md allowed hosts on drafts.",
+     "output": "One lettered decision at the next cut, or drop with the reason.",
+     "why": "F880 found the falls-and-feet advice first on cdc.gov; open host decisions (ACQ-513, 516, 517, 520) show host gaps do block guides.",
+     "status": "explored",
+     "added_utc": "2026-12-04T18:33Z",
+     "added_by": "cse_014eaiSegAf9EyefZ9M7HRWh",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T18:33Z",
+     "run": "cse_014eaiSegAf9EyefZ9M7HRWh",
+     "added": 0,
+     "result": "Read 4 Dec 2026: grep of ops/strategy, ops/research, ops/reviews finds cdc.gov as a blocker only in F880 (today); owner_review_needed carries no host decision for it; ROUTINE.md (drafts) allows medicare.gov, cms.gov, *.illinois.gov, *.va.gov, assets.carescout.com, irs.gov. The same session found allowed-host sources for the point (IDPH falls page, medicare.gov foot-care, F883). Drop: a decision must remove recurring work, and one instance already solved is not recurring. Reopen if a second guide needs a fact only cdc.gov states."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
