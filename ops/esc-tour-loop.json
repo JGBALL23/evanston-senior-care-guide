@@ -1130,6 +1130,25 @@
    "priority": 2,
    "found_utc": "2026-12-04T11:17Z",
    "note": "4 Dec 2026 (cse_014eaiScnpCojct6EnJRuXbJ): the 4 Dec Chicago-day live-page improvements are used (#180, #183, #186); work it from 5 Dec 06:00Z."
+  },
+  {
+   "id": "ACQ-610",
+   "task": "Build a guide on drafts from DEMAND.md Open (worker topic of 2026-12-03, open over 30 hours, not written by the 6 AM routine on 4 Dec): a parent losing their sight (macular degeneration, glaucoma, diabetic eye disease): what Original Medicare pays for (eye exams that Medicare covers, treatment, glasses after cataract surgery, low-vision aids and rehabilitation where a source says so), what the VA offers a veteran with low vision, and where an Illinois family near Evanston finds low-vision help (state vocational and older-blind services). Every claim from medicare.gov, cms.gov, va.gov or *.illinois.gov read today; no community named or ranked; standard bridge and tour shortcut; links only to live guides. The DEMAND.md line moves to Done in the build commit.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:parent-losing-sight-medicare-illinois",
+   "evidence": "DEMAND.md on drafts (read 4 Dec 2026): Open line added by the ESCG worker 2026-12-03 in da27aa3 (08:52Z), search autocomplete 2026-12-03 'does medicare cover low vision' (6 suggestions: devices, aids, glasses, rehabilitation, therapy, specialist); drafts and main build-guides.py read 4 Dec 2026: no guide mentions low vision; the 4 Dec 6 AM routine did not write it (drafts log), so Build (1)'s 30-hour exception applies.",
+   "expected_tour_acquisition_value": "Vision loss is a common reason a parent can no longer live alone safely; the guide reaches adult children at that decision with the home-care-or-assisted-living and independent living pages and the tour path one step away.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "Guide committed to drafts with ROUTINE.md Step 5's five checks passing and every quotation FOUND by the quotation checker; DEMAND.md Done line; review by an independent reader queued or done.",
+   "priority": 2,
+   "score": 3.0,
+   "status": "ready",
+   "found_utc": "2026-12-04T17:58Z"
   }
  ],
  "completed": [
@@ -17179,7 +17198,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeRAWa1xaXeybm4JHM",
-   "utc": "2026-12-04T17:57Z",
+   "utc": "2026-12-04T17:58Z",
    "since_utc": "2026-12-04T17:57Z"
   },
   "monitor": {
@@ -22808,9 +22827,9 @@
     "plan_cooldown_hours": 12,
     "open_prs": [],
     "owner_open": 4,
-    "cooldown_until_utc": "2026-12-04T18:04Z",
-    "last_planned_utc": "2026-12-04T06:04Z",
-    "last_plan_result": "4 Dec 2026, same evidence as this session's asset-gaps sweep minutes earlier: DEMAND.md Open (couples with different care needs: sources only on ilga.gov, which drafts' check-guides.js does not allow yet though main's does; low vision: the 6 AM routine's, under 30 h), Search Console read of 2 Dec a…",
+    "cooldown_until_utc": "",
+    "last_planned_utc": "2026-12-04T17:58Z",
+    "last_plan_result": "4 Dec 2026 18:0xZ: DEMAND.md Open on drafts re-read: the low-vision topic (added 3 Dec 08:52Z) is now over 30 hours open and the 4 Dec 6 AM routine did not write it, so it passed the gate as a worker build (ACQ-610). Stair-lift topic (added 4 Dec 06:16Z) is under 30 hours: the routine's. Couples to…",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count."
    },
    {
@@ -23114,6 +23133,7 @@
    }
   ],
   "log": [
+   "2026-12-04T17:58Z build +1: 4 Dec 2026 18:0xZ: DEMAND.md Open on drafts re-read: the low-vision topic (added 3 Dec 08:52Z) is now over 30 hours open and the 4 Dec 6 AM routine did not wri…",
    "2026-12-04T08:26Z demand +0: 4 Dec 2026 08:27Z: DEMAND.md on drafts read (clone of drafts): ## Open already lists three topics (couples in assisted living or memory care, vision loss, home…",
    "2026-12-04T08:00Z publish +0: 4 Dec 2026: compared every ops/reviews packet marked publish-ready with batch #169 (head fac1e7c) and package #168 branch claude/package-20261203-3: parent-liv…",
    "2026-12-04T07:50Z publish +1: 4 Dec 2026: drafts vs batch #169 (head 3e747bd): parent-living-alone-lonely-illinois is publish-ready after corrections with Corrections verified and not in th…",
@@ -23152,8 +23172,7 @@
    "2026-11-30T06:38Z conversion +0: Read 30 Nov 2026: outcomes --days 28 (34 genuine visitors, 22 from Facebook; 2 checklist opens, 1 assessment start, 1 tour-form view, 0 inquiries) and the conv…",
    "2026-11-30T06:16Z build +1: Read 30 Nov 2026: guide slugs on drafts (51) and main, DEMAND.md Open (1 worker topic, ACQ-118, blocked on ilga.gov) and Done; live titles and descriptions of …",
    "2026-11-29T21:48Z publish +0: Read 29 Nov 2026 after ACQ-290: all 4 drafts pages not on main are now in publish batch #110 (cead112); no other packet waits for porting. Nothing to add.",
-   "2026-11-29T21:42Z publish +1: Read 29 Nov 2026: drafts has 51 slugs, main 47; of the 4 not on main, 3 are already in open batch #110 and 1 (life-insurance-pay-for-assisted-living-illinois) …",
-   "2026-11-29T18:43Z build +0: Read 29 Nov 2026: Google autocomplete for 'reverse mortgage assisted living', 'when is it time for assisted living', 'moving parent to senior living', 'assiste…"
+   "2026-11-29T21:42Z publish +1: Read 29 Nov 2026: drafts has 51 slugs, main 47; of the 4 not on main, 3 are already in open batch #110 and 1 (life-insurance-pay-for-assisted-living-illinois) …"
   ],
   "budget_hours_per_day": 18,
   "budget_hours_per_week": 0,
