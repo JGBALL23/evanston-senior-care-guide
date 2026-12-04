@@ -15725,10 +15725,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T06:04Z",
-  "event": "Make controller: completion of cse_014eaiScaiSNPzQ66njVn8Fr",
-  "picked": "ACQ-421 done, ACQ-468 done, ACQ-588 done, ACQ-422 done, ACQ-589 done, ACQ-464/465/478/501 waiting_on_data to 5 Dec 06:00Z (4 Dec live-page slots used), ACQ-524 waiting_on_owner (#170 open)",
-  "why": "Worked: PRs #178 (Medicaid LTC guide: apply, house and savings, renewal) and #179 (discharge choice list, MOON) reader-verified and added to package #168 in a third cut; stopped: context-full; resume: next session for study questions"
+  "utc": "2026-12-04T06:09Z",
+  "event": "Make controller: completion of cse_014eaiSeWDNF54YnvzpCaLdm",
+  "picked": "-",
+  "why": "Worked: 6 frontier answers (F336 watch, F337 drop, F341 act: em-1128b tip gains a sourced limitation line, F340/F339 unreadable watch, F664 caregiver portal not live, watch); stopped: no-worthwhile-work; resume: F334/F548 due 12:00-15:30Z, sweeps from 06:47Z"
  },
  "last_verified_action": "ACQ-468 done 2026-12-04T06:00Z: Done inside ACQ-421 in the same commit round (ONE CHECK rule): renewal section in PR #178, scoped to HFS's HealthChoice Illinois page and saying plainly that t…",
  "last_stop": {
@@ -16646,15 +16646,74 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSfEGhhacnadEkMi9Aj",
-   "utc": "2026-12-04T06:09Z",
-   "since_utc": "2026-12-04T06:05Z",
-   "productive_min": 2
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSfEGhhacnadEkMi9Aj",
+    "start_utc": "2026-12-04T06:05Z",
+    "end_utc": "2026-12-04T06:09Z",
+    "launch": "completion of cse_014eaiSeWDNF54YnvzpCaLdm",
+    "outcome": "Worked: 6 frontier answers (F336 watch, F337 drop, F341 act: em-1128b tip gains a sourced limitation line, F340/F339 unreadable watch, F664 caregiver portal not live, watch); stopped: no-worthwhile-work; resume: F334/F548 due 12:00-15:30Z, sweeps from 06:47Z",
+    "done": 0,
+    "changed": 6,
+    "tasks": "-",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T06:47Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 13.2,
+    "budget_used_hours_7d": 23.4,
+    "productive_min": 2,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Ready: none. Event waits: ACQ-524 (#170 still open), ACQ-396, ACQ-484, ACQ-513/516/517/520 (citation hosts, owner) unchanged. Monitor not due (last 03:41Z). Package cut done today (#168, next window 5 Dec 05:00Z), no recut due. Plan not due (cooldown to 08:18Z); sweep.due empty (search-console 06:47Z, page-ladder and seasonal 06:58Z); fallback resting to 14:47Z; projects none due; project discovery not due. Frontier: F336 watch (Home Instead Northbrook path; mechanisms = tour-form field, L02a reply-time decision, Westminster presentation), F337 drop (IDoA State Plan FY2026-2028: every priority covered or queued), F341 act (SJN criteria; em-1128b limitation line, HelpLine hours re-read), F34…",
+    "resume_when": "sweep angle search-console at 06:47Z; page-ladder and seasonal at 06:58Z; F548 after 12:00Z and F334 after 15:30Z; L02a answer from Joseph; #170 merge for ACQ-524",
+    "sweep_due_left": [],
+    "sessions_24h": 41,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 6,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f664",
+      "frontier-f339",
+      "frontier-f340",
+      "frontier-f341",
+      "frontier-f337",
+      "frontier-f336"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeWDNF54YnvzpCaLdm",
     "start_utc": "2026-12-04T05:40Z",
@@ -22068,80 +22127,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeyeNiaEMHii2iQcoS",
-    "start_utc": "2026-12-01T12:27Z",
-    "end_utc": "2026-12-01T12:31Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: F21 voice-of-customer study (watch), search and needs avenues; queued ACQ-377 couple guide for 2 Dec; stopped: no-worthwhile-work; resume: 15:00Z project step",
-    "done": 0,
-    "changed": 3,
-    "tasks": "ACQ-377 waiting_on_data (added)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-01T15:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.3,
-    "budget_used_hours_7d": 14.6,
-    "productive_min": 2,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "No ready tasks; 9 queued all waiting_on_data (earliest ACQ-076 3 Dec). Monitor not due (03:59Z); GSC read of 25 Nov already recorded. Package cut done today (#129). Frontier: list empty, added and answered F21 (watch). Search avenue: page-one zero-click guides (2 candidates, no evidence at 9-12 impressions). Needs avenue: couple topic blocked by drafts citation allowlist, route found, ACQ-377. Channels: 3 distinct channel keys explored in last 24h with 0 added; not repeated. Day caps used: live pages 3/3 (#125 #126 #132), new pages 4/4, Gmail drafts 2/2. Projects: none due until 15:00Z. Planning and sweeps cooling (planner 18:10Z; angles 17:13Z+).",
-    "resume_when": "15:00Z project step; 15:59Z monitor; next weekly Make Search Console read; 2 Dec 05:00Z package cut; 2 Dec 15:45Z ACQ-377",
-    "sweep_due_left": [],
-    "sessions_24h": 31,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 3,
-     "avenue_classes": [
-      "frontier",
-      "needs",
-      "search"
-     ],
-     "tasks_added": 1,
-     "concluded": {
-      "utc": "2026-12-01T12:31Z",
-      "run": "cse_014eaiSeyeNiaEMHii2iQcoS",
-      "explorations": 3,
-      "avenue_classes": [
-       "frontier",
-       "needs",
-       "search"
-      ],
-      "tasks_added": 1,
-      "skipped": null,
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f21"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T06:04Z",
+   "written_utc": "2026-12-04T06:09Z",
    "eligible_now": 1,
    "next_due": [
     {
@@ -38253,5 +38242,5 @@
    ]
   }
  },
- "next_discovery": "Study questions F336 onward are due now; sweeps search-console, page-ladder, seasonal and draft-review fall due 06:47-08:18Z; ACQ-464/465/478/501 take the 5 Dec live-page slots from 06:00Z; ACQ-524 waits for #170. Drafts cannot cite ilga.gov, cityofevanston.org or thehacc.org until drafts takes main's check-guides.js host list (blocks the couples topic in DEMAND.md). Waiting on Joseph: package #168 (now with #178, #179)."
+ "next_discovery": "Next: sweep angles search-console (06:47Z), page-ladder and seasonal (06:58Z); planner cooldown ends 08:18Z; F548 (new-guide inspection) after 12:00Z and F334 (post link) after 15:30Z. Waiting on Joseph: L02a reply-time sentence, citation hosts (ACQ-513/516/517/520), package #168."
 }
