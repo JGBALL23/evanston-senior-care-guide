@@ -1171,6 +1171,25 @@
    "not_before": "28 days after the guide went live (3 Dec 2026)",
    "score": 8.0,
    "found_utc": "2026-12-03T20:52Z"
+  },
+  {
+   "id": "ACQ-583",
+   "task": "Live-page improvement (from F614): the live guide independent-living-evanston explains what independent living costs and what to ask for in writing, but never helps a family put that next to what staying in the current house costs, which is the first comparison an Evanston life plan community's own site offers prospects ('Is staying at home the way to save?', a cost-of-living calculator). Add one short sourced section, 'Set it beside what the house costs now': the line items a family lists for the current home (property tax, insurance, upkeep and repairs, utilities, help hired in, transport) and the official Cook County senior property-tax relief a homeowner may already get (Senior Exemption and the Senior Freeze, from the Cook County Assessor's own pages, read the day of the change, with their scope: Cook County homeowners, the stated age and income rules). No figures for any community, no ranking, no invented averages. A small review PR against main from current main; checks, quotation checker and an independent reader as for any live-page change.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-f614-il-stay-home-comparison",
+   "priority": 3,
+   "evidence": "Read 4 Dec 2026 (curl): threecrownspark.org home and its cost-of-senior-living-calculator page ('Is staying at home the way to save?') and its menu ('I'm looking for: Myself / A Parent or Loved One / My Patient'); main 8bf3790 _dist independent-living-evanston: sections 'What it costs, and the figure this guide will not give you' (fee schedule questions, no comparison with the current home) and no Cook County exemption link. Note ops/strategy/F614-three-crowns-path.md.",
+   "expected_tour_acquisition_value": "Independent-living and life plan decisions are the ones that end in tours (addendum of 4 Dec 2026, BUYER); a family that can lay the two costs side by side moves from 'we can't afford it' to a visit, and the page then competes with what communities' own sites offer.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main open with the section, every figure and rule quoted from the Cook County Assessor's pages read that day with scope stated, build and every suite pass, quotation checker FOUND, an independent reader's check recorded; lane open_prs updated",
+   "score": 4.5,
+   "status": "ready",
+   "found_utc": "2026-12-04T02:23Z"
   }
  ],
  "completed": [
@@ -16415,9 +16434,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeA2RgjKDakMkVF11M",
-   "utc": "2026-12-04T02:22Z",
+   "utc": "2026-12-04T02:24Z",
    "since_utc": "2026-12-04T02:15Z",
-   "productive_min": 3
+   "productive_min": 4
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -22546,9 +22565,31 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 12,
    "exhausted_max_hours": 96,
-   "exhausted_until_utc": "2026-12-04T13:55Z",
-   "empty_streak": 1,
+   "exhausted_until_utc": "",
+   "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-04T02:24Z",
+     "run": "cse_014eaiSeA2RgjKDakMkVF11M",
+     "key": "frontier-f614",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 1,
+     "result": "4 Dec 2026: threecrownspark.org home/menu, cost-of-living calculator page, Looking for a Parent page (curl; no prices recorded). Its first money message is 'Is staying at home the way to save?'; our independent-living-evanston page has no stay-at-home comparison and no Cook County senior tax relief link. Added ACQ-583…",
+     "verdict": "act"
+    },
+    {
+     "utc": "2026-12-04T02:23Z",
+     "run": "cse_014eaiSeA2RgjKDakMkVF11M",
+     "key": "frontier-f613",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "4 Dec 2026: API interview with the Inquirer's service features editor (curl); Northwestern LNI post did not connect. Actionable + accessible, news-pegged, evergreen and updated. PJ02 pitches already meet this (em-1128a sent 3 Dec, em-1128b from 6 Dec, The 602 waits on Joseph). Watch: reopens at a reply/tagged visit fr…",
+     "verdict": "watch"
+    },
     {
      "utc": "2026-12-04T02:22Z",
      "run": "cse_014eaiSeA2RgjKDakMkVF11M",
@@ -24165,28 +24206,6 @@
      "added": 1,
      "result": "3 Dec 2026: read 48thward.org (inactive, points to the48thward.org) and the48thward.org Newsletter (weekly; content-submission form), Health & Safety (older adult resource fairs; senior well-being checks via 311), City Resources, Services (curl); no senior resource list; recent issues load by script, not read. Applied…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T19:59Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f474",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "3 Dec 2026: read heathbrothers.com Making Numbers Count page (principles: simple perspective cues, vividness, convert to a process/time, emotional measuring sticks); book not read. P-HP-1204 already converts to a monthly figure. Applied: P-NSH-1210 (ready, unposted) now reads '4,628 (about 04 a day)' (= /365, same Car…",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T19:59Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f473",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "3 Dec 2026: read 211metrochicago.org About, For Service Providers and the Inclusion/Exclusion Criteria PDF (Apr 2026): providers apply by email or database form, no payment; web-only sites eligible only if giving 'unbiased professional advice' with a mandatory contact email; individual practitioners excluded unless fr…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -35496,9 +35515,14 @@
      "evidence": "LINKS from local sites is the third priority of the addendum of 4 Dec 2026; PJ02 'Local press as an acquisition channel' waits in execute; no question names service journalism (grep 4 Dec 2026).",
      "output": "The note in ops/strategy/; one change to a pitch in ops/proposals/ or a page fix within the day's slots, or 'nothing to apply' with why.",
      "why": "A link from a local outlet is both reach and a ranking signal, and service pieces are what outlets link.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T02:18Z",
-     "added_by": "cse_014eaiSeA2RgjKDakMkVF11M"
+     "added_by": "cse_014eaiSeA2RgjKDakMkVF11M",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T02:23Z",
+     "run": "cse_014eaiSeA2RgjKDakMkVF11M",
+     "added": 0,
+     "result": "4 Dec 2026: API interview with the Inquirer's service features editor (curl); Northwestern LNI post did not connect. Actionable + accessible, news-pegged, evergreen and updated. PJ02 pitches already meet this (em-1128a sent 3 Dec, em-1128b from 6 Dec, The 602 waits on Joseph). Watch: reopens at a reply/tagged visit from em-1128a/b or the next dated local peg a guide answers. Note F613."
     },
     {
      "id": "F614",
@@ -35508,9 +35532,14 @@
      "evidence": "BUYER, the second priority of the addendum of 4 Dec 2026: pages for independent living, life plan and downsizing decisions in Evanston; no question names Three Crowns (grep 4 Dec 2026).",
      "output": "The note in ops/strategy/; one Improve candidate for a live guide (a review pull request within the day's slots) or 'nothing to apply' with why.",
      "why": "Families choosing independent living or a life plan contract are the ones who tour; the guide should answer what they meet on a community's own site.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T02:18Z",
-     "added_by": "cse_014eaiSeA2RgjKDakMkVF11M"
+     "added_by": "cse_014eaiSeA2RgjKDakMkVF11M",
+     "verdict": "act",
+     "explored_utc": "2026-12-04T02:24Z",
+     "run": "cse_014eaiSeA2RgjKDakMkVF11M",
+     "added": 1,
+     "result": "4 Dec 2026: threecrownspark.org home/menu, cost-of-living calculator page, Looking for a Parent page (curl; no prices recorded). Its first money message is 'Is staying at home the way to save?'; our independent-living-evanston page has no stay-at-home comparison and no Cook County senior tax relief link. Added ACQ-583 (live-page section, review PR). Note F614."
     },
     {
      "id": "F615",
