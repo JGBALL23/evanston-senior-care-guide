@@ -15400,9 +15400,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScTZ5XXpMqkfkYmgyp",
-   "utc": "2026-12-03T23:59Z",
+   "utc": "2026-12-04T00:01Z",
    "since_utc": "2026-12-03T23:57Z",
-   "productive_min": 1
+   "productive_min": 3
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -21448,6 +21448,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-04T00:01Z",
+     "run": "cse_014eaiScTZ5XXpMqkfkYmgyp",
+     "key": "frontier-f568",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 4 Dec 2026: nwcg.gov WFLDP 'After Action Reviews' page in full (curl), Wharton Knowledge AAR article; Army TC 25-20 and TC 7-0.1 texts unreadable here (403/404/cert). AAR on cloud.json per_tag and state.json, 22 Nov-3 Dec: the 3 posts with a recorded published/approved outcome drew 4-7 genuine visitors each; the …",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-03T22:07Z",
      "run": "cse_014eaiSfEfm9MzbAfED8dBmW",
      "key": "frontier-f567",
@@ -23081,17 +23092,6 @@
      "added": 0,
      "result": "3 Dec 2026: read nkfi.org Resource List, Find Support, Patients and Families, Healthcare Professionals, Insurance and Finance (curl): national, disease-specific links (kidney orgs, financial funds, transplant centers, advocacy); no local or aging resources, no invitation to suggest. Dialysis centers: DaVita clinics in…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T19:06Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f420",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "3 Dec 2026: brenebrown.com (/resources/the-anatomy-of-trust/, /videos/anatomy-trust-video/, /art/braving/) answered 403 to curl; not retried another way. One web search found no transcript in her own words elsewhere (podcast listings without text, third-party summaries not used). Nothing assessed or applied. Reopen wh…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -33634,9 +33634,14 @@
      "evidence": "grep 'after-action' and 'after action' 0 in ops/strategy and ops/research (3 Dec 2026). cloud.json: fb-wnk-1201 7 genuine visitors, fb-lkf-1129 4; fb-evsk-1202, fb-nsh-1203, fb-rp-1130 0.",
      "output": "The note in ops/strategy/; one ready post text or plan slot changed in growth.json, or 'nothing to apply' with why.",
      "why": "LEARN.md step 5: six questions open (helper showed 0 open at 23:56Z, 3 Dec); owner, 3 Dec 2026: study and apply the same session.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T23:59Z",
-     "added_by": "cse_014eaiScTZ5XXpMqkfkYmgyp"
+     "added_by": "cse_014eaiScTZ5XXpMqkfkYmgyp",
+     "verdict": "act",
+     "explored_utc": "2026-12-04T00:01Z",
+     "run": "cse_014eaiScTZ5XXpMqkfkYmgyp",
+     "added": 0,
+     "result": "Read 4 Dec 2026: nwcg.gov WFLDP 'After Action Reviews' page in full (curl), Wharton Knowledge AAR article; Army TC 25-20 and TC 7-0.1 texts unreadable here (403/404/cert). AAR on cloud.json per_tag and state.json, 22 Nov-3 Dec: the 3 posts with a recorded published/approved outcome drew 4-7 genuine visitors each; the posts pending approval or without an outcome drew 0. Applied: growth.json precondition on P-NSH-1210, P-RP-1214, P-EVSK-1216-AS (check the previous post in that group is visible, else reassign the slot to a no-queue group). Note ops/strategy/F568-after-action-review.md; kill date…"
     },
     {
      "id": "F569",
