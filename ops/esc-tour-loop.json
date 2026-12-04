@@ -17366,7 +17366,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaeseoqYSfpwh4tS3G",
-   "utc": "2026-12-04T21:57Z",
+   "utc": "2026-12-04T21:58Z",
    "since_utc": "2026-12-04T21:57Z"
   },
   "monitor": {
@@ -41379,6 +41379,78 @@
      "run": "cse_014eaiSd1TDdDTmoGaxNTKFB",
      "added": 0,
      "result": "4 Dec 2026: zola.com venues hub, Evanston venues search and one venue storefront read as a visitor. Mechanisms: considerations bullets beside strengths (applied: PR #183 drawbacks section), one ask with one name (applied in 1-3 Dec fixes), lower steps beside the ask (applied: no-sign-up checklist and planner PDF); prices and response-time promises forbidden (no Westminster Place prices, no promises for Joseph or Westminster Place). Drop. ops/strategy/F905-zola-venue-path.md"
+    },
+    {
+     "id": "F906",
+     "priority": 3,
+     "lever": "reach: buyer pages for independent livi…",
+     "question": "COMPANY: Reddit's public caregiver communities (r/AgingParents, r/dementia, r/eldercare): in threads from the last year about choosing independent living, a life plan community or downsizing a parent's home, which concrete questions do families ask that no guide on main or drafts answers?",
+     "evidence": "reddit.com public search results and thread pages read today (old.reddit.com if the new site refuses); slugs and h1 in build-guides.py on main and drafts; DEMAND.md.",
+     "output": "Demand topics in DEMAND.md (evidence type 'public question', venue kind 'online forum', date; never a user name or link) or a build, or nothing with the reason.",
+     "why": "Reddit appears once in 957 questions and never as a demand source; the 3 Dec addendum names independent living, life plan and downsizing pages as the BUYER priority, and DEMAND.md accepts public questions as evidence.",
+     "status": "open",
+     "added_utc": "2026-12-04T21:58Z",
+     "added_by": "cse_014eaiSaeseoqYSfpwh4tS3G"
+    },
+    {
+     "id": "F907",
+     "priority": 3,
+     "lever": "reach: searchers' own words",
+     "question": "TEACHER: Joanna Wiebe / Copyhackers on voice-of-customer research and review mining: how do they mine customers' own words, and applied to public questions families ask about moving a parent, which words should replace ours in one live page title or the referrer email subject?",
+     "evidence": "copyhackers.com articles on review mining and voice of customer, read today; Search Console queries in cloud.json.",
+     "output": "A title/description fix review PR against main under BUILD WHAT YOU FIND, or a change to the referrer email template, or nothing with the reason.",
+     "why": "Review mining and voice of customer have 0 questions; our top page has 1239 impressions and 0 clicks (Make read 2 Dec 2026).",
+     "status": "open",
+     "added_utc": "2026-12-04T21:58Z",
+     "added_by": "cse_014eaiSaeseoqYSfpwh4tS3G"
+    },
+    {
+     "id": "F908",
+     "priority": 3,
+     "lever": "reach: downsizing families",
+     "question": "COMPANY: Resale and consignment shops on the North Shore that take furniture and household goods from downsizing seniors (Evanston, Wilmette, Winnetka, Skokie): do their own pages publish a downsizing or estate service, resource links or a community board that could carry the downsizing guide?",
+     "evidence": "Each shop's own site found by web search today; growth.json orgs for duplicates.",
+     "output": "A map item verdict per shop (act with a prepared handoff for the operator, watch, drop) or nothing with the reason.",
+     "why": "Consignment and resale shops have 0 questions; estate sale firms (F588) and move managers (F566) were studied, but the shops that receive a downsizing household were not.",
+     "status": "open",
+     "added_utc": "2026-12-04T21:58Z",
+     "added_by": "cse_014eaiSaeseoqYSfpwh4tS3G"
+    },
+    {
+     "id": "F909",
+     "priority": 3,
+     "lever": "conversion: the older person's own yes",
+     "question": "TEACHER: Laura Carstensen and the Stanford Center on Longevity on socioemotional selectivity (older adults attend more to positive and emotionally meaningful information): what does the research say about how to frame a move for the older person, and does any live page or printable frame it against that finding?",
+     "evidence": "longevity.stanford.edu pages and Carstensen's published papers or summaries on her own lab site, read today; live pages on main.",
+     "output": "A wording fix review PR against main under BUILD WHAT YOU FIND, or nothing with the reason.",
+     "why": "Gerontology research on how older adults process messages has 0 questions (carstensen 0); the parent's own agreement precedes any tour.",
+     "status": "open",
+     "added_utc": "2026-12-04T21:58Z",
+     "added_by": "cse_014eaiSaeseoqYSfpwh4tS3G"
+    },
+    {
+     "id": "F910",
+     "priority": 3,
+     "lever": "reach: downsizing families via sellers'…",
+     "question": "COMPANY: Home stagers and real estate stagers serving North Shore sellers: do their own pages describe work with older homeowners selling a long-held house, and do any publish resource lists or partner pages where a downsizing guide fits?",
+     "evidence": "Stagers' own sites found by web search today; growth.json orgs for duplicates.",
+     "output": "A map item verdict per firm or nothing with the reason.",
+     "why": "Stagers have 0 questions; realtors (F837, F585) and move managers were studied, but stagers meet the family at the listing decision.",
+     "status": "open",
+     "added_utc": "2026-12-04T21:58Z",
+     "added_by": "cse_014eaiSaeseoqYSfpwh4tS3G"
+    },
+    {
+     "id": "F911",
+     "priority": 3,
+     "lever": "reach: buyer pages for life plan decisi…",
+     "question": "COMPANY: Quora's public questions about independent living and continuing care retirement communities: which recurring questions about cost structure, entrance fees and when to move does Quora show, and does the site answer them?",
+     "evidence": "quora.com question pages reached by web search today; build-guides.py slugs and h1 on main and drafts.",
+     "output": "Demand topics in DEMAND.md or nothing with the reason (unreadable is watch).",
+     "why": "Quora has appeared once and never as a demand source; life plan entrance-fee questions are buyer questions in the 3 Dec addendum.",
+     "status": "open",
+     "added_utc": "2026-12-04T21:58Z",
+     "added_by": "cse_014eaiSaeseoqYSfpwh4tS3G"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
