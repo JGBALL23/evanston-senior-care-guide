@@ -248,3 +248,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F607 Fitzpatrick, The Mom Test: watch. The author's free pages do not state the method; not read from the source.
 - F608 Age-Friendly Evanston Action Plan (2016): act. Action Item 4.1 asks for "content on assisted living and housing for older adults"; cited in the Aging Well Series proposal.
 - F609 Catholic Charities senior care coordination: watch. Phone-only route; reopens on a care-coordination reply or an email route.
+- F616 (4 Dec 2026): Hormozi's own Warm Outreach Scripts PDF read whole; the warm one-to-one ask (P-WARM-DIRECT) already matches it but never reached Joseph's ONLY YOU line; flagged on map W1 for the 4 Dec package. Pressure scripts not applied.
