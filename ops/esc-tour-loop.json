@@ -17168,12 +17168,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScoimJbJCcLene6TNS",
-   "utc": "2026-12-04T11:40Z",
+   "utc": "2026-12-04T11:45Z",
    "since_utc": "2026-12-04T11:38Z",
-   "current": {
-    "what": "explore:brief-20261204",
-    "since_utc": "2026-12-04T11:40Z"
-   }
+   "productive_min": 3
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
@@ -23509,6 +23506,39 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T11:45Z",
+     "run": "cse_014eaiScoimJbJCcLene6TNS",
+     "key": "frontier-f833",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "Gmail read only 4 Dec 2026: in:sent after 2026/12/04 holds 1 thread, an internal message to the guide's own address; no outreach send since the 3 Dec batch, so nothing new to inspect. inspect-log line added.",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-04T11:45Z",
+     "run": "cse_014eaiScoimJbJCcLene6TNS",
+     "key": "frontier-f831",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 4,
+     "added": 0,
+     "result": "Read 4 Dec 2026: lbda.org/local-support-groups (Illinois, rendered with Playwright): 4 groups; Advocate Memory Center LBD Care Partner group (Northbrook, virtual, monthly, social-worker contact with work address) ACT: proposal em-1214a for the operator (ops/proposals/advocate-memory-center-lbd-group.md), Gmail sent an…",
+     "verdict": "act"
+    },
+    {
+     "utc": "2026-12-04T11:43Z",
+     "run": "cse_014eaiScoimJbJCcLene6TNS",
+     "key": "frontier-f830",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "Read 4 Dec 2026: state.json actions F-1130-01, F-1202-01, F-1203-01 and cloud.json per_tag. fb-rp-1130 pending admin approval since 30 Nov, fb-evsk-1202 no approval state, fb-nsh-1203 pending; 0 genuine visitors on all three, against 4 and 7 for the two visibly published posts. Applied: inspect-log line and a FOR THE …",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-04T11:37Z",
      "run": "cse_014eaiSb1nW7ED5z3UWGHj28",
      "key": "frontier-f829",
@@ -25119,39 +25149,6 @@
      "candidates": 13,
      "added": 0,
      "result": "ACT, 1 proposal. Read 4 Dec 2026: skokieparks.org Active Adults 60+ (weekly balance/Tai Chi classes, monthly Medicare 101, general address in footer) -> em-1209a. Hospital-run diabetes, cardiac and stroke groups publish no general inbox: saintfrancisevanston.org (Prime; no classes, named staff only), Endeavor stroke P…",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-04T07:01Z",
-     "run": "cse_014eaiScJBGZ5nqtEoFsLffB",
-     "key": "frontier-f687",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 6,
-     "added": 0,
-     "result": "Read 4 Dec 2026 on each paper's own pages: Daily Herald (contact-us, submit-article: usercontent inbox needs name, org, email, phone; letters 300 words; contributed content 18 Nov-2 Dec has no Evanston item), Chicago Tribune contact-us, contact-suburban-pubs (Evanston route only a named editor) and letters criteria (4…",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-04T06:59Z",
-     "run": "cse_014eaiScJBGZ5nqtEoFsLffB",
-     "key": "frontier-f684",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026 (curl, iPhone UA, no forms): Cleveland Clinic Alzheimer's Health Library article, Health Essentials holiday-depression article, Appointments page, Virtual Second Opinions page; our live Medicare guide; Make SC read 2 Dec. They write a step any reader can take into the article (see a provider, questions…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T06:59Z",
-     "run": "cse_014eaiScJBGZ5nqtEoFsLffB",
-     "key": "frontier-f686",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 5,
-     "added": 0,
-     "result": "Konrath's four SNAP tests (read 4 Dec: snap-selling page, free book preview PDF, SNAP study guide PDF, Email Message Evaluator, two blog articles). Score of 16 ready PJ08 emails, 0-2 per test: Simple 25/30, iNvaluable 22/30, Aligned 28/30, Priority 1/30. Priority is the one consistent fail: no email gives a reason the…",
      "verdict": "act"
     }
    ],
@@ -40171,6 +40168,93 @@
      "run": "cse_014eaiSb1nW7ED5z3UWGHj28",
      "added": 0,
      "result": "Not studied 4 Dec 2026: the first-screen check needs rendered pages in the session's browser, the same kind of run the permission check refused for F827 this session; not attempted by another route. WATCH: reopens when a rendered check of live pages can run."
+    },
+    {
+     "id": "F830",
+     "priority": 2,
+     "lever": "inspect: post visibility at 48 hours",
+     "question": "INSPECT (rota row 'Post visibility'). fb-evsk-1202 (submitted 2 Dec) and fb-rp-1130 (30 Nov) are now past 48 hours and fb-nsh-1203 nears it. In state.json and cloud.json today: does any of them have a recorded outcome (published, pending admin approval, declined) and a landed tagged beacon? A post still pending or without an outcome after 48 hours is not shipped and goes on the FOR THE OPERATOR line.",
+     "evidence": "INSPECT.md rota row 'Post visibility' (48-hour rule); state.json actions F-1130-01, F-1202-01, F-1203-01 show outcome null on 4 Dec 2026; cloud.json per_tag fb-rp-1130 and fb-evsk-1202 at 0 genuine visitors while fb-lkf-1129 (published at once) has 4 and fb-wnk-1201 has 7.",
+     "output": "inspect-log line; the FOR THE OPERATOR note in growth.json log.",
+     "why": "Posts that were never approved are counted as shipped and make the channel look weaker than it is; the two posts that reached visitors were the ones visibly published.",
+     "status": "explored",
+     "added_utc": "2026-12-04T11:43Z",
+     "added_by": "cse_014eaiScoimJbJCcLene6TNS",
+     "verdict": "act",
+     "explored_utc": "2026-12-04T11:43Z",
+     "run": "cse_014eaiScoimJbJCcLene6TNS",
+     "added": 0,
+     "result": "Read 4 Dec 2026: state.json actions F-1130-01, F-1202-01, F-1203-01 and cloud.json per_tag. fb-rp-1130 pending admin approval since 30 Nov, fb-evsk-1202 no approval state, fb-nsh-1203 pending; 0 genuine visitors on all three, against 4 and 7 for the two visibly published posts. Applied: inspect-log line and a FOR THE OPERATOR note in growth.json log asking for the outcome of each post. No task: the check is the operator's (Facebook in his browser)."
+    },
+    {
+     "id": "F831",
+     "priority": 2,
+     "lever": "company: Lewy Body Dementia Assoc groups",
+     "question": "LEARN. COMPANY (Lewy Body Dementia Association, lbda.org: its support group listings and caregiver resources; disease-specific family support, untouched by the notes). Do its own pages list a Lewy body caregiver support group in Evanston or the North Shore, who hosts it, and does the host publish a general email route through which a free, sourced Illinois guide (memory care, levels of care) could be offered to the families in it?",
+     "evidence": "keyword search of planner/frontier/questions and ops/growth.json on 4 Dec 2026: 'Lewy' and 'LBDA' appear nowhere; caregiver group hosts (L14) and Alzheimer's centres (F118, F126) are covered, but no disease-specific dementia family group other than Alzheimer's.",
+     "output": "verdict ACT (one proposal file for the operator), WATCH (the fact that reopens it) or DROP, recorded in ops/strategy and the growth.json log.",
+     "why": "Families of a parent with Lewy body dementia face memory-care decisions early (falls, hallucinations); a group host is a referrer at the decision.",
+     "status": "explored",
+     "added_utc": "2026-12-04T11:43Z",
+     "added_by": "cse_014eaiScoimJbJCcLene6TNS",
+     "verdict": "act",
+     "explored_utc": "2026-12-04T11:45Z",
+     "run": "cse_014eaiScoimJbJCcLene6TNS",
+     "added": 0,
+     "result": "Read 4 Dec 2026: lbda.org/local-support-groups (Illinois, rendered with Playwright): 4 groups; Advocate Memory Center LBD Care Partner group (Northbrook, virtual, monthly, social-worker contact with work address) ACT: proposal em-1214a for the operator (ops/proposals/advocate-memory-center-lbd-group.md), Gmail sent and repository duplicate checks clean. Rush and Shirley Ryan groups (Chicago) WATCH until a reply; Rush movement-disorder programs (Oak Park) DROP for distance."
+    },
+    {
+     "id": "F832",
+     "priority": 2,
+     "lever": "company: Parkinson's groups near Evanst…",
+     "question": "LEARN. COMPANY (Parkinson's support groups near Evanston as listed by the Parkinson's Foundation and the American Parkinson Disease Association Illinois chapter on their own pages). Is there a Parkinson's caregiver or care-partner group in Evanston or the North Shore, who hosts it, and does the host publish a general email route to which a free, sourced guide could be offered? Which guide fits a care partner facing a move?",
+     "evidence": "keyword search on 4 Dec 2026: 'Parkinson' appears once in planner/frontier/questions (F255, the Foundation's care transitions content as a teacher, not its local groups) and never in ops/growth.json.",
+     "output": "verdict ACT (one proposal file for the operator), WATCH or DROP, with the host's own page as evidence.",
+     "why": "Parkinson's care partners meet assisted living and memory care decisions as the disease advances; a local group host is a referrer the pool lacks.",
+     "status": "open",
+     "added_utc": "2026-12-04T11:43Z",
+     "added_by": "cse_014eaiScoimJbJCcLene6TNS"
+    },
+    {
+     "id": "F833",
+     "priority": 2,
+     "lever": "inspect: outreach sends since F790",
+     "question": "INSPECT (rota row 'Every outreach email sent', each new send the same day). Since the F790 check on 4 Dec 2026, has the operator sent any outreach email? For each new send, read the sent copy in Gmail: sender identity, visible text, links (no google.com/url redirect), tag. Record counts and results only.",
+     "evidence": "INSPECT.md rota; F790 (4 Dec) found no send after the 3 Dec 15:03-15:05Z batch; 32 email drafts are ready in growth.json, several with not_before dates of 4-5 Dec.",
+     "output": "inspect-log line; a defect goes on the FOR THE OPERATOR line.",
+     "why": "On 1 Dec, 9 of 13 sends had gone out under the wrong identity with redirect links for up to 13 days; checking each send the same day is the rule that caught it.",
+     "status": "explored",
+     "added_utc": "2026-12-04T11:43Z",
+     "added_by": "cse_014eaiScoimJbJCcLene6TNS",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T11:45Z",
+     "run": "cse_014eaiScoimJbJCcLene6TNS",
+     "added": 0,
+     "result": "Gmail read only 4 Dec 2026: in:sent after 2026/12/04 holds 1 thread, an internal message to the guide's own address; no outreach send since the 3 Dec batch, so nothing new to inspect. inspect-log line added."
+    },
+    {
+     "id": "F834",
+     "priority": 3,
+     "lever": "teacher: Challenger Sale, teaching",
+     "question": "LEARN. TEACHER (Matthew Dixon and Brent Adamson, The Challenger Sale, CEB 2011, and their HBR article 'The End of Solution Sales', 2012: lead with an insight the buyer does not have; field: B2B sales research, untouched by the notes). What insight about Illinois families' care decisions does a North Shore referrer (social worker, care manager, elder law office) not already have, that one of our sourced guides states? Apply it to the opening sentence of one ready referrer proposal, or record why it does not fit.",
+     "evidence": "keyword search on 4 Dec 2026: 'Challenger' appears nowhere in planner/frontier/questions; F797 read Dixon's customer-effort research only. 23 referrer emails sent 17 Nov-3 Dec drew no human reply (growth.json, state.json).",
+     "output": "one changed opening in one ops/proposals file with the earlier line kept, or 'nothing to apply' with the reason.",
+     "why": "Referrer emails offer a resource the referrer believes it already has; a specific fact they lack is the reason to open a link.",
+     "status": "open",
+     "added_utc": "2026-12-04T11:43Z",
+     "added_by": "cse_014eaiScoimJbJCcLene6TNS"
+    },
+    {
+     "id": "F835",
+     "priority": 3,
+     "lever": "company: Lewy/Parkinson hosts, guide fit",
+     "question": "LEARN. COMPANY (Northwestern Medicine's and Endeavor Health's own movement-disorder or neurology family education pages, read as a care partner would). Do they point families to outside reading on care levels or paying for care, and is there a public, non-form route (newsletter, resource list) where a sourced Illinois guide could be listed?",
+     "evidence": "keyword search on 4 Dec 2026: hospital discharge pages (L16), caregiver groups (F164) and community education (F53) were read for Endeavor in general; no note reads the neurology or movement-disorder family pages.",
+     "output": "verdict ACT with a prepared handoff, WATCH with the reopening fact, or DROP.",
+     "why": "Neurology clinics see families of people with Parkinson's and Lewy body dementia at the point when home care stops being enough.",
+     "status": "open",
+     "added_utc": "2026-12-04T11:43Z",
+     "added_by": "cse_014eaiScoimJbJCcLene6TNS"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
