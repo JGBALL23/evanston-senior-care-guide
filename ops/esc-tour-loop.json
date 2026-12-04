@@ -15458,10 +15458,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T01:09Z",
-  "event": "Make controller: completion of cse_014eaiScTZ5XXpMqkfkYmgyp",
-  "picked": "ACQ-554..563 done (MSP additions and reader checks); ACQ-564..566,569,570,572,573,575,580 done (planner review, corrections, verifies); ACQ-567,568,571,574,576..579 done (levels and cost guide corrections and verifies); audit:levels-of-senior-care-explained rejected by the gate (same key as ACQ-160), handled as ACQ-567",
-  "why": "Worked: PR #173 gained 5 verified commits on 3 guides (MSP apply routes, levels-of-care rehab setting, cost-guide Supportive Living scope); new planner printable PR #174 built, reviewed and verified; stopped: context-full; resume: next session at once (PJ08 offers, backlog discovery)"
+  "utc": "2026-12-04T01:26Z",
+  "event": "Make controller: completion of cse_014eaiSf9B7NQcPM8ttPchyx",
+  "picked": "ACQ-581 done; PJ08 step recorded; frontier F574-F579 answered (act)",
+  "why": "Worked: PJ08 planner offers (AUAF, 2 move managers, Dwelling route), 5 follow-ups, ALCA list, live audit holds, 6 study blocks; stopped: no-worthwhile-work; resume: ACQ-444 03:00Z, package 05:00Z"
  },
  "last_verified_action": "ACQ-581 done 2026-12-04T01:16Z: Audited the live guide illinois-medicaid-pending-nursing-home on 4 Dec 2026: quotation checker 21/21 FOUND; re-read the Auditor General's July 2025 PDF (45/60/…",
  "last_stop": {
@@ -16371,19 +16371,94 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScqYQfqtZNFzfK5ufy",
-   "utc": "2026-12-04T01:25Z",
-   "since_utc": "2026-12-04T01:10Z",
-   "productive_min": 10,
-   "deliverables": [
-    "project:PJ08 build",
-    "audit:ops/reviews/live/illinois-medicaid-pending-nursing-home.md"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScqYQfqtZNFzfK5ufy",
+    "start_utc": "2026-12-04T01:10Z",
+    "end_utc": "2026-12-04T01:26Z",
+    "launch": "completion of cse_014eaiSf9B7NQcPM8ttPchyx",
+    "outcome": "Worked: PJ08 planner offers (AUAF, 2 move managers, Dwelling route), 5 follow-ups, ALCA list, live audit holds, 6 study blocks; stopped: no-worthwhile-work; resume: ACQ-444 03:00Z, package 05:00Z",
+    "done": 1,
+    "changed": 12,
+    "tasks": "ACQ-581 done; PJ08 step recorded; frontier F574-F579 answered (act)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T03:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 12.0,
+    "budget_used_hours_7d": 22.9,
+    "productive_min": 10,
+    "deliverables": [
+     "project:PJ08 build",
+     "audit:ops/reviews/live/illinois-medicaid-pending-nursing-home.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "PJ08 (due): North Shore pool second pass, 9 targets, AUAF proposal em-1205h, 8 dropped with reasons. Avenues: channels (same research), search (2 Dec GSC read vs 72 guides and DEMAND.md: only local query already in ACQ-444; house-sale topic already in batch #169), quality (ACQ-581 audit of illinois-medicaid-pending-nursing-home: holds). Study blocks F574 Boomerang (question + short subject on 3 proposals, 2 control), F575 Hormozi follow-up (3 follow-ups), F576 NASMM directory (2 move-manager offers, Dwelling hold lifted), F577 Flesch-Kincaid (2 emails rewritten), F578 ALCA directory (care-manager list; class limit holds), F579 replies inspection (clean; 2 more follow-ups). Skipped: hospices…",
+    "resume_when": "ACQ-444 due 03:00Z; monitor 04:44Z; daily package cut 05:00Z; deferred study questions from 06:00Z; planner PDF live after the 4 Dec package merge",
+    "sweep_due_left": [],
+    "sessions_24h": 27,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 9,
+     "avenue_classes": [
+      "channels",
+      "frontier",
+      "quality",
+      "search"
+     ],
+     "tasks_added": 1,
+     "concluded": {
+      "utc": "2026-12-04T01:26Z",
+      "run": "cse_014eaiScqYQfqtZNFzfK5ufy",
+      "explorations": 9,
+      "avenue_classes": [
+       "channels",
+       "frontier",
+       "quality",
+       "search"
+      ],
+      "tasks_added": 1,
+      "skipped": null,
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f577",
+      "frontier-f579",
+      "frontier-f578",
+      "frontier-f576",
+      "frontier-f575",
+      "frontier-f574"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSf9B7NQcPM8ttPchyx",
     "start_utc": "2026-12-04T00:24Z",
@@ -21607,61 +21682,11 @@
      "ready tasks: ACQ-341"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSb3LWn39orSGHBEC6x",
-    "start_utc": "2026-12-01T01:42Z",
-    "end_utc": "2026-12-01T01:42Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: rechecked NEVER IDLE list, nothing open within today's caps; stopped: no-worthwhile-work; resume: monitor 04:13Z, package cut 05:00Z, caps reset 06:00Z",
-    "done": 0,
-    "changed": 0,
-    "tasks": "-",
-    "next": "no",
-    "wake_minutes": 121,
-    "next_due_utc": "2026-12-01T04:13Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.8,
-    "budget_used_hours_7d": 17.2,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Ready: none. ACQ-322 waits for the 05:00Z cut; ACQ-325/329/331/332/334 for the 06:00Z Chicago-day caps (live pages 3/3, new pages 2/2); ACQ-118/238/243 for ilga.gov (06:45Z/15:00Z); ACQ-212 on irs.gov reaching drafts (supervisor, #104). GSC payload read 2026-11-25T20:35Z already in the scoreboard, skipped. NEVER IDLE: (1) Facebook texts ready for every slot through 10 Dec (previous session 01:33Z); (2) referrer Gmail drafts: today's 2 already made; (3)/(4) daily caps reached; (5) strategy lab: 0 open S questions. Fallback resting until 12:42Z; frontier, projects, project discovery, plan and sweeps not due; monitor not due until 04:13Z.",
-    "resume_when": "2026-12-01T04:13Z monitor, then 05:00Z daily package cut (with PR #122), then 06:00Z when the daily caps reset",
-    "sweep_due_left": [],
-    "sessions_24h": 26,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T01:09Z",
-   "eligible_now": 3,
+   "written_utc": "2026-12-04T01:26Z",
+   "eligible_now": 2,
    "next_due": [
     {
      "utc": "2026-12-04T03:00Z",
@@ -24052,15 +24077,18 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after an empty conclusion discovery rests 12 hours, doubling to 96.",
    "last_conclusion": {
-    "utc": "2026-12-03T17:03Z",
-    "run": "cse_014eaiSaVizBaax8PrpdAzmH",
-    "explorations": 1,
+    "utc": "2026-12-04T01:26Z",
+    "run": "cse_014eaiScqYQfqtZNFzfK5ufy",
+    "explorations": 9,
     "avenue_classes": [
-     "quality"
+     "channels",
+     "frontier",
+     "quality",
+     "search"
     ],
-    "tasks_added": 0,
-    "skipped": "needs and search avenues were explored 8 minutes before this session started by the previous session (16:54Z, +0 each); channels explored three times today with +0 and the frontier list answered 139 …",
-    "rest_hours": 12
+    "tasks_added": 1,
+    "skipped": null,
+    "rest_hours": 0
    }
   },
   "package": {
