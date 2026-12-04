@@ -16946,9 +16946,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdGYKC7CGWaeozQRaX",
-   "utc": "2026-12-04T08:16Z",
+   "utc": "2026-12-04T08:17Z",
    "since_utc": "2026-12-04T08:09Z",
-   "productive_min": 7
+   "productive_min": 8
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
@@ -23283,6 +23283,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T08:17Z",
+     "run": "cse_014eaiSdGYKC7CGWaeozQRaX",
+     "key": "frontier-f718",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "4 Dec 2026: Senior Lifestyle's site walked with curl (home, Independent Living for Lisle Creek Estates, Complete Guide to Senior Housing, Lifestyle Quiz). The path is a zip finder, a level quiz, gated guide downloads (form with reCAPTCHA) and family-signed quotes. We have the quiz (assessment), free printables and L07…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-04T08:16Z",
      "run": "cse_014eaiSdGYKC7CGWaeozQRaX",
      "key": "frontier-f717",
@@ -24909,17 +24920,6 @@
      "candidates": 1,
      "added": 0,
      "result": "4 Dec 2026: read sres.realtor Find an SRES (curl for the form; Playwright for results, Illinois + Evanston). Results ignored the city (Chicago, Lincolnwood, Deer Park, Cary, Evanston among the first six), several lacked the SRES designation, and each is an individual agent reachable only by phone or a contact form, no…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T01:33Z",
-     "run": "cse_014eaiSbSnuSjGrwUATYFrYj",
-     "key": "frontier-f584",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "4 Dec 2026: read matherlifeways.com/programs and its llms.txt with curl; search found only 2017-2020 Telephone Topics listings. Drop: the PARTNER WITH US route brings Mather's programs to other organizations (not a route for an outside resource); Mather operates senior living in Evanston and Wilmette, the market of th…",
      "verdict": "drop"
     }
    ],
@@ -38043,9 +38043,14 @@
      "evidence": "keyword search of ops/strategy on 4 Dec 2026 finds 0 notes on this source. Addendum CLIENT ACQUISITION FIRST (3 Dec): ~25 partner emails without a human reply, no tour request; S11: the bottleneck is reach.",
      "output": "Note in ops/strategy/; one applied change or a verdict with the reason.",
      "why": "0 notes on this source; reach is the bottleneck and every block must apply to referrers, buyer pages or links.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T08:12Z",
-     "added_by": "cse_014eaiSdGYKC7CGWaeozQRaX"
+     "added_by": "cse_014eaiSdGYKC7CGWaeozQRaX",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T08:17Z",
+     "run": "cse_014eaiSdGYKC7CGWaeozQRaX",
+     "added": 0,
+     "result": "4 Dec 2026: Senior Lifestyle's site walked with curl (home, Independent Living for Lisle Creek Estates, Complete Guide to Senior Housing, Lifestyle Quiz). The path is a zip finder, a level quiz, gated guide downloads (form with reCAPTCHA) and family-signed quotes. We have the quiz (assessment), free printables and L07; gated capture and community testimonials are excluded by the privacy and Westminster rules (F619); the IL page waits on #175. Nothing to apply. Note ops/strategy/F718-senior-lifestyle-visit-path.md."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
