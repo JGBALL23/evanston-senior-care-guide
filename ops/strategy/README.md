@@ -226,3 +226,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F573 MSP search results (HFS 3757), 4 Dec 2026: act, estate-claim sentence on PR #173
 - F586 Erickson Senior Living visit path (4 Dec 2026): drop, the brochure-or-tour pair is already matched by the assessment, checklist and tour request on the independent living guide.
 - F587 Andy Crestodina on earning links (4 Dec 2026): act, ACQ-582 local data page feasibility (Evanston senior care by the numbers).
+- F588 Estate sale firms (4 Dec 2026): watch, map item D-estate-sales; form-only route, move-manager class at its limit.
