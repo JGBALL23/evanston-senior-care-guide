@@ -17322,7 +17322,11 @@
     "correction:drafts 26fbc10",
     "verification:ops/reviews/parent-losing-sight-medicare-va-illinois.md",
     "publish_pr:#187"
-   ]
+   ],
+   "current": {
+    "what": "plan:build",
+    "since_utc": "2026-12-04T18:17Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-04T15:00Z"
@@ -22950,9 +22954,9 @@
     "plan_cooldown_hours": 12,
     "open_prs": [],
     "owner_open": 1,
-    "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-04T17:58Z",
-    "last_plan_result": "4 Dec 2026 18:0xZ: DEMAND.md Open on drafts re-read: the low-vision topic (added 3 Dec 08:52Z) is now over 30 hours open and the 4 Dec 6 AM routine did not write it, so it passed the gate as a worker build (ACQ-610). Stair-lift topic (added 4 Dec 06:16Z) is under 30 hours: the routine's. Couples to…",
+    "cooldown_until_utc": "2026-12-05T06:17Z",
+    "last_planned_utc": "2026-12-04T18:17Z",
+    "last_plan_result": "4 Dec 2026 18:2xZ: same evidence as this session's 18:0x pass and asset-gaps sweep (DEMAND.md Open, Search Console read of 2 Dec, guide index on main and drafts); the one qualifying gap (low vision) was built, reviewed, corrected, verified and packaged as #187; no further candidate passes the gate.",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count."
    },
    {
@@ -23258,6 +23262,7 @@
    }
   ],
   "log": [
+   "2026-12-04T18:17Z build +0: 4 Dec 2026 18:2xZ: same evidence as this session's 18:0x pass and asset-gaps sweep (DEMAND.md Open, Search Console read of 2 Dec, guide index on main and draft…",
    "2026-12-04T17:58Z build +1: 4 Dec 2026 18:0xZ: DEMAND.md Open on drafts re-read: the low-vision topic (added 3 Dec 08:52Z) is now over 30 hours open and the 4 Dec 6 AM routine did not wri…",
    "2026-12-04T08:26Z demand +0: 4 Dec 2026 08:27Z: DEMAND.md on drafts read (clone of drafts): ## Open already lists three topics (couples in assisted living or memory care, vision loss, home…",
    "2026-12-04T08:00Z publish +0: 4 Dec 2026: compared every ops/reviews packet marked publish-ready with batch #169 (head fac1e7c) and package #168 branch claude/package-20261203-3: parent-liv…",
@@ -23296,8 +23301,7 @@
    "2026-11-30T06:38Z build +0: Second pass of 30 Nov 2026, same evidence as the 06:16Z pass (which added ACQ-302, now built, verified and in package #114). The Chicago day's new-page budget …",
    "2026-11-30T06:38Z conversion +0: Read 30 Nov 2026: outcomes --days 28 (34 genuine visitors, 22 from Facebook; 2 checklist opens, 1 assessment start, 1 tour-form view, 0 inquiries) and the conv…",
    "2026-11-30T06:16Z build +1: Read 30 Nov 2026: guide slugs on drafts (51) and main, DEMAND.md Open (1 worker topic, ACQ-118, blocked on ilga.gov) and Done; live titles and descriptions of …",
-   "2026-11-29T21:48Z publish +0: Read 29 Nov 2026 after ACQ-290: all 4 drafts pages not on main are now in publish batch #110 (cead112); no other packet waits for porting. Nothing to add.",
-   "2026-11-29T21:42Z publish +1: Read 29 Nov 2026: drafts has 51 slugs, main 47; of the 4 not on main, 3 are already in open batch #110 and 1 (life-insurance-pay-for-assisted-living-illinois) …"
+   "2026-11-29T21:48Z publish +0: Read 29 Nov 2026 after ACQ-290: all 4 drafts pages not on main are now in publish batch #110 (cead112); no other packet waits for porting. Nothing to add."
   ],
   "budget_hours_per_day": 18,
   "budget_hours_per_week": 0,
