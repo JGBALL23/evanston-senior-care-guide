@@ -15581,10 +15581,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T03:33Z",
-  "event": "Make controller: completion of cse_014eaiScywBQNEReDn1Prush",
-  "picked": "none (frontier F646 drop, F647 watch, F648 act, F649 watch, F650 drop, F651 drop)",
-  "why": "Worked: six studies F646-F651 (Maine Township ACT: proposal em-1209m; cold email benchmarks and Pulizzi watch; MyLifeSite, Morton Grove, Ferrazzi drop); stopped: no-worthwhile-work; resume: monitor 04:44Z, package cut 05:00Z"
+  "utc": "2026-12-04T05:05Z",
+  "event": "Make controller: completion of cse_014eaiSeQaYVFtHWGjDtQ45u",
+  "picked": "ACQ-518 done, ACQ-525 done, ACQ-585 done",
+  "why": "Worked: package 4 Dec cut on #168 (8 PRs: 5 new guides, 6 live-guide corrections, 2 printables), all suites pass; monitor: 1 probable search visitor, 0 tour requests; 6 studies F652-F657, none to apply; stopped: no-worthwhile-work; resume: live-page tasks 06:00Z"
  },
  "last_verified_action": "ACQ-585 done 2026-12-04T05:01Z: Package 4 Dec cut at 05:0xZ on the open package PR #168 (claude/package-20261203-3, head 79b7974, from main 8bf3790): it now contains #167, #169 (3 guides), #1…",
  "last_stop": {
@@ -16502,20 +16502,78 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbzNCU4h1EHNg7tydV",
-   "utc": "2026-12-04T05:05Z",
-   "since_utc": "2026-12-04T03:34Z",
-   "productive_min": 8,
-   "deliverables": [
-    "data:owner_review_needed FOR THE OPERATOR line, 4 Dec",
-    "data:owner_review_needed FOR THE OPERATOR line, 4 Dec",
-    "publish_pr:168"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbzNCU4h1EHNg7tydV",
+    "start_utc": "2026-12-04T03:34Z",
+    "end_utc": "2026-12-04T05:05Z",
+    "launch": "completion of cse_014eaiSeQaYVFtHWGjDtQ45u",
+    "outcome": "Worked: package 4 Dec cut on #168 (8 PRs: 5 new guides, 6 live-guide corrections, 2 printables), all suites pass; monitor: 1 probable search visitor, 0 tour requests; 6 studies F652-F657, none to apply; stopped: no-worthwhile-work; resume: live-page tasks 06:00Z",
+    "done": 3,
+    "changed": 6,
+    "tasks": "ACQ-518 done, ACQ-525 done, ACQ-585 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T06:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 13.3,
+    "budget_used_hours_7d": 23.4,
+    "productive_min": 8,
+    "deliverables": [
+     "data:owner_review_needed FOR THE OPERATOR line, 4 Dec",
+     "data:owner_review_needed FOR THE OPERATOR line, 4 Dec",
+     "publish_pr:168"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Package cut done (#168 updated in place, number kept); monitor done; ready queue empty after the cut; live-page tasks ACQ-420/421/422/464/465/468/478/501/502/524 not before 06:00Z (4 Dec Chicago slots), too close to this session's end to finish with a reader check; six studies F652-F657 answered (speed: watch, PSI quota and local Lighthouse refused; Caring.com: watch, 403; alt text: holds; social work CE: watch, rule text unreadable; home care pages: nothing new to apply; Endeavor events: no published route); backlog discovery resting until 14:47Z; PJ08 next step after the package merge; 25 email drafts and 20 post texts already wait for the operator; INSPECT rota inside interval",
+    "resume_when": "06:00Z live-page tasks (Chicago 4 Dec slots); the package #168 merge",
+    "sweep_due_left": [],
+    "sessions_24h": 37,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 6,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f657",
+      "frontier-f655",
+      "frontier-f656",
+      "frontier-f653",
+      "frontier-f654",
+      "frontier-f652"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeQaYVFtHWGjDtQ45u",
     "start_utc": "2026-12-04T03:27Z",
@@ -21909,92 +21967,12 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeHp11XgMNnJ9in5uP",
-    "start_utc": "2026-12-01T09:57Z",
-    "end_utc": "2026-12-01T10:35Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: ilga.gov readable (verified intermediate, ftp.ilga.gov); Life Plan guide #128 verified in package #129; new rate-increase guide #130 and move-out law update #131 verified; 2 audits hold; stopped: no-worthwhile-work; resume: 12:00Z ACQ-348",
-    "done": 12,
-    "changed": 16,
-    "tasks": "ACQ-366 done, ACQ-243 done, ACQ-367 done, ACQ-368 done, ACQ-349 done, ACQ-118 done, ACQ-369 done, ACQ-370 done, ACQ-350 done, ACQ-371 done, ACQ-372 done, ACQ-373 done, ACQ-238 done",
-    "next": "no",
-    "wake_minutes": 55,
-    "next_due_utc": "2026-12-01T12:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.0,
-    "budget_used_hours_7d": 15.4,
-    "productive_min": 20,
-    "deliverables": [
-     "pr:#127",
-     "audit:ops/reviews/live/assisted-living-act-2026.md",
-     "review_packet:ops/reviews/illinois-life-plan-contracts.md",
-     "verification:e061818",
-     "guide:#128",
-     "guide:#130",
-     "review_packet:ops/reviews/illinois-assisted-living-rate-increase.md",
-     "pr:#131",
-     "verification:984de88",
-     "review_packet:ops/reviews/live/illinois-assisted-living-involuntary-move-out.md",
-     "verification:374d3f0",
-     "verification:3ea8082",
-     "audit:ops/reviews/live/check-illinois-inspection-records.md"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready queue emptied (ACQ-366, 243, 118, 349, 350, 238 and their review/verify tasks); package recut twice (#127 then #129) inside the window; backlog discovery resting until 12:42Z; frontier not due (21 answered in 24h); no project or sweep due; plan not due; monitor not due until 15:59Z; ACQ-348 waits until 12:00Z for the checklist to be live",
-    "resume_when": "2026-12-01T12:00Z ACQ-348 due, then 12:42Z backlog discovery",
-    "sweep_due_left": [],
-    "sessions_24h": 28,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T03:33Z",
+   "written_utc": "2026-12-04T05:05Z",
    "eligible_now": 1,
    "next_due": [
-    {
-     "utc": "2026-12-04T04:44Z",
-     "what": "monitor"
-    },
-    {
-     "utc": "2026-12-04T05:00Z",
-     "what": "ACQ-518"
-    },
-    {
-     "utc": "2026-12-04T05:00Z",
-     "what": "ACQ-525"
-    },
-    {
-     "utc": "2026-12-04T05:00Z",
-     "what": "daily package cut"
-    },
     {
      "utc": "2026-12-04T06:00Z",
      "what": "ACQ-420"
@@ -22002,6 +21980,22 @@
     {
      "utc": "2026-12-04T06:00Z",
      "what": "ACQ-421"
+    },
+    {
+     "utc": "2026-12-04T06:00Z",
+     "what": "ACQ-422"
+    },
+    {
+     "utc": "2026-12-04T06:00Z",
+     "what": "ACQ-464"
+    },
+    {
+     "utc": "2026-12-04T06:00Z",
+     "what": "ACQ-465"
+    },
+    {
+     "utc": "2026-12-04T06:00Z",
+     "what": "ACQ-468"
     }
    ]
   },
@@ -22031,7 +22025,7 @@
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": []
   },
-  "next_discovery": "Monitor due 04:44Z and the daily package cut from 05:00Z; ACQ-518/525 at 05:00Z. Learning refill continues (six more L questions). Waiting on Joseph: decision A (phone line) and the ONLY YOU items.",
+  "next_discovery": "Next due: live-page review PRs from 06:00Z (ACQ-420, 421, 422, 464, 465, 468, 478, 501, 502, 524; three a Chicago day); monitor about 16:00Z; backlog discovery after 14:47Z. Waiting on Joseph's side: package #168 (merged by the supervising session) and decision A (Westminster Place phone line).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -37931,5 +37925,5 @@
    ]
   }
  },
- "next_discovery": "Monitor due 04:44Z and the daily package cut from 05:00Z (ACQ-518, ACQ-525; new ready offer em-1208x to AARP Illinois from 8 Dec). Frontier F335-F341 open from 06:00Z; F334 from 15:30Z; F548 after the next package merge. F638 names two follow-up texts to prepare (Northwestern HR, Open Communities)."
+ "next_discovery": "Next due: live-page review PRs from 06:00Z (ACQ-420, 421, 422, 464, 465, 468, 478, 501, 502, 524; three a Chicago day); monitor about 16:00Z; backlog discovery after 14:47Z. Waiting on Joseph's side: package #168 (merged by the supervising session) and decision A (Westminster Place phone line)."
 }
