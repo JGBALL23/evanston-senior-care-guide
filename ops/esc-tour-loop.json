@@ -17335,7 +17335,8 @@
   "lock": {
    "holder": "cse_014eaiScTLRi5nHMUKXiURaY",
    "utc": "2026-12-04T19:27Z",
-   "since_utc": "2026-12-04T19:27Z"
+   "since_utc": "2026-12-04T19:27Z",
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-04T15:00Z"
@@ -23209,9 +23210,9 @@
     "evidence": "git diff of main...drafts for new guide slugs; each draft's own cited sources, fetched and read now.",
     "output": "One review task per page (key review:<slug>), worked under the review rules of procedure step 7: quotation checker, wording, the scope rule, figures, links, advice; packet at ops/reviews/<slug>.md with its table, counts line and verdict. Never a page this session built. Deliverable type review_packet.",
     "why": "A draft only helps families once Joseph publishes it; a verified packet turns that into a few-minute decision.",
-    "last_checked_utc": "2026-12-04T07:50Z",
-    "next_check_utc": "2026-12-04T19:50Z",
-    "last_result": "4 Dec 2026: drafts@2242f37 vs main build-guides.py slugs: 4 drafts not on main, all with review packets in ops/reviews/ (3 in batch #169; parent-living-alone-lonely-illinois publish-ready after corrections, Corrections verified 4 Dec). No unreviewed draft.",
+    "last_checked_utc": "2026-12-04T19:27Z",
+    "next_check_utc": "2026-12-05T07:27Z",
+    "last_result": "4 Dec 2026: drafts@9888e8b vs main build-guides.py slugs: 1 draft not on main (parent-losing-sight-medicare-va-illinois), packet at ops/reviews/ with Corrections verified and ported in publish-batch ACQ-614. No unreviewed draft.",
     "last_added": 0
    },
    {
@@ -23366,6 +23367,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-04T19:27Z draft-review +0: 4 Dec 2026: drafts@9888e8b vs main build-guides.py slugs: 1 draft not on main (parent-losing-sight-medicare-va-illinois), packet at ops/reviews/ with Correctio…",
    "2026-12-04T18:10Z publish-ready +1: 4 Dec 2026 18:1xZ: ops/reviews packets vs main and open PRs: parent-losing-sight-medicare-va-illinois (built and reviewed this session) is publish-ready after …",
    "2026-12-04T18:05Z asset-gaps +0: 4 Dec 2026 18:1xZ: DEMAND.md Open on drafts after this session's build: two topics left, stair-lift/home-modification (worker, 4 Dec 06:16Z, under 30 h, the 6 …",
    "2026-12-04T08:10Z demand-questions +0: 4 Dec 2026: read drafts DEMAND.md (3 Open: couples in one assisted living, low vision, home safety/stair lift; Done list) and slugs on drafts (62). Open alread…",
@@ -23424,8 +23426,7 @@
    "2026-11-29T06:16Z search-console +0: 29 Nov: no Search Console read newer than 2026-11-25T20:35Z (this session's Make payload repeats it, already in scoreboard; state.json read 18 Nov). Its candid…",
    "2026-11-29T06:15Z site-health +0: 29 Nov: live sitemap 49 URLs all HTTP 200; home-page checklist PDF 200; on main (86b8b6a line): test.js 768/768, check-guides.js 3655/3655, test_paying_nav 344…",
    "2026-11-29T06:13Z publish-ready +0: 29 Nov: 14 review packets read; 13 slugs already on main, medicare-guide-model-dementia-care is in open batch #101 (clean, inside package #102 cut 05:25Z today…",
-   "2026-11-29T05:24Z search-presence +0: Checked 29 Nov 2026 in the research web-search index (not Google): \"assisted living cost evanston il\", \"respite care evanston il for elderly parent\", \"nursing …",
-   "2026-11-28T19:28Z asset-gaps +0: Same evidence as the build plan pass just made in this session. 28 Nov 2026 pass: evidence the lane names, read in this session. Search Console: the newest rea…"
+   "2026-11-29T05:24Z search-presence +0: Checked 29 Nov 2026 in the research web-search index (not Google): \"assisted living cost evanston il\", \"respite care evanston il for elderly parent\", \"nursing …"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
