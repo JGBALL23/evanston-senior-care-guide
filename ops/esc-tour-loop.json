@@ -1049,23 +1049,22 @@
    "note": "waits for #177 to merge (one change to an element at a time)"
   },
   {
-   "id": "ACQ-591",
-   "task": "Build a guide on drafts: a parent living alone and lonely after a spouse dies, in Illinois: what the state offers to keep them connected (Senior HelpLine, Illinois Care Connections technology for isolated adults 60+, Area Agency on Aging services such as group meals and adult day, home-delivered meals), what Medicare covers that bears on it (yearly wellness visit, depression screening), and the questions that tell a family whether staying home or a move (independent living) fits. Every claim from medicare.gov, cms.gov or *.illinois.gov read today; no community named or ranked; standard bridge and tour shortcut; links only to live guides (independent-living-evanston, home-care-or-assisted-living-illinois, illinois-home-delivered-meals).",
+   "id": "ACQ-592",
+   "task": "Review parent-living-alone-lonely-illinois under the review rules",
    "workstream": "build",
    "lane": "build",
-   "source": "plan",
-   "key": "frontier-f670-lonely-parent-living-alone",
-   "evidence": "Google autocomplete read 4 Dec 2026: 'my mom is lonely' (10: ... after dad died, ... and depressed, what can i do), 'mom alone after dad passed' ('mom is lonely after dad died', 'how do i help my mom after my dad died'), 'elderly parent lonely' ('how to help a lonely elderly parent', 'can my elderly parent live alone', 'what to do when your elderly parent can't live alone'). main 8bf3790 and drafts: no guide on loneliness or a widowed parent living alone (one passing mention). Romaniuk category entry points (marketingscience.info, read 4 Dec 2026): be behind as many buying-situation doors as possible; a spouse's death is a door with no page. DEMAND.md Open is at 3, so built under Build, not queued.",
-   "expected_tour_acquisition_value": "Reaches adult children at a classic first trigger of an independent living move (a widowed parent alone), with the independent living page and tour path one step away.",
-   "impact": 4,
-   "confidence": 3,
-   "effort": 3,
+   "source": "followup",
+   "key": "review:parent-living-alone-lonely-illinois",
+   "priority": 1,
+   "evidence": "build commit drafts 3fe18a6 (ACQ-591)",
+   "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "Guide committed to drafts with ROUTINE.md Step 5's five checks passing and every quotation FOUND by the quotation checker; DEMAND.md Done line; review task queued for an independent reader.",
-   "score": 4.0,
+   "done_when": "packet at ops/reviews/parent-living-alone-lonely-illinois.md with its counts and verdict",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 1,
    "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-04T06:18Z"
+   "found_utc": "2026-12-04T06:22Z"
   }
  ],
  "completed": [
@@ -15769,6 +15768,40 @@
    },
    "done_utc": "2026-12-04T06:16Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-591",
+   "task": "Build a guide on drafts: a parent living alone and lonely after a spouse dies, in Illinois: what the state offers to keep them connected (Senior HelpLine, Illinois Care Connections technology for isolated adults 60+, Area Agency on Aging services such as group meals and adult day, home-delivered meals), what Medicare covers that bears on it (yearly wellness visit, depression screening), and the questions that tell a family whether staying home or a move (independent living) fits. Every claim from medicare.gov, cms.gov or *.illinois.gov read today; no community named or ranked; standard bridge and tour shortcut; links only to live guides (independent-living-evanston, home-care-or-assisted-living-illinois, illinois-home-delivered-meals).",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "frontier-f670-lonely-parent-living-alone",
+   "evidence": "Google autocomplete read 4 Dec 2026: 'my mom is lonely' (10: ... after dad died, ... and depressed, what can i do), 'mom alone after dad passed' ('mom is lonely after dad died', 'how do i help my mom after my dad died'), 'elderly parent lonely' ('how to help a lonely elderly parent', 'can my elderly parent live alone', 'what to do when your elderly parent can't live alone'). main 8bf3790 and drafts: no guide on loneliness or a widowed parent living alone (one passing mention). Romaniuk category entry points (marketingscience.info, read 4 Dec 2026): be behind as many buying-situation doors as possible; a spouse's death is a door with no page. DEMAND.md Open is at 3, so built under Build, not queued.",
+   "expected_tour_acquisition_value": "Reaches adult children at a classic first trigger of an independent living move (a widowed parent alone), with the independent living page and tour path one step away.",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "Guide committed to drafts with ROUTINE.md Step 5's five checks passing and every quotation FOUND by the quotation checker; DEMAND.md Done line; review task queued for an independent reader.",
+   "score": 4.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-04T06:18Z",
+   "result": "Built guide parent-living-alone-lonely-illinois on drafts (commit 3fe18a6): a parent living alone and lonely (after a spouse dies) in Illinois: Senior HelpLine, AgeOptions and Chicago AAA numbers, Illinois Care Connections (devices for isolated adults 60+, no income or asset test, referral through AAA and listed providers), group (congregate) meals, links to home-delivered meals and adult day guides, Medicare depression screening and the yearly Wellness visit, and a neutral close linking independent living and home care or assisted living. Six sources, all ilaging.illinois.gov or medicare.gov, read 4 Dec 2026. Checks: build OK, test.js 669/669, check-guides.js 3904 passed 0 failed, citations 173 resolve, mobile-nav skipped (no websockets). quotecheck 11/11 FOUND. Refused: a sentence suggesting the Wellness visit as the moment to discuss grief (Medicare.gov says specific concerns need a separate appointment) and 'many people stay at home' (no source).",
+   "sources": [
+    "https://ilaging.illinois.gov/resources/helpline-main.html",
+    "https://ilaging.illinois.gov/forprofessionals/referrals-to-il-care-connections.html",
+    "https://ilaging.illinois.gov/programs/nutrition.html",
+    "https://ilaging.illinois.gov/forprofessionals/aaa-list.html",
+    "https://www.medicare.gov/coverage/depression-screening",
+    "https://www.medicare.gov/coverage/yearly-wellness-visits"
+   ],
+   "deliverable": {
+    "type": "guide",
+    "ref": "drafts 3fe18a6"
+   },
+   "done_utc": "2026-12-04T06:22Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -15779,7 +15812,7 @@
   "picked": "-",
   "why": "Worked: 6 frontier answers (F336 watch, F337 drop, F341 act: em-1128b tip gains a sourced limitation line, F340/F339 unreadable watch, F664 caregiver portal not live, watch); stopped: no-worthwhile-work; resume: F334/F548 due 12:00-15:30Z, sweeps from 06:47Z"
  },
- "last_verified_action": "ACQ-590 done 2026-12-04T06:16Z: Added one topic to DEMAND.md ## Open on drafts (commit 79e9cfe): paying for a stair lift, grab bars or a ramp so a parent can stay home, in Illinois. Evidence:…",
+ "last_verified_action": "ACQ-591 done 2026-12-04T06:22Z: Built guide parent-living-alone-lonely-illinois on drafts (commit 3fe18a6): a parent living alone and lonely (after a spouse dies) in Illinois: Senior HelpLine…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -16696,11 +16729,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbgrjukaSffrFNQw38",
-   "utc": "2026-12-04T06:18Z",
+   "utc": "2026-12-04T06:22Z",
    "since_utc": "2026-12-04T06:10Z",
-   "productive_min": 3,
+   "productive_min": 7,
    "deliverables": [
-    "demand_topic:drafts 79e9cfe"
+    "demand_topic:drafts 79e9cfe",
+    "guide:drafts 3fe18a6"
    ]
   },
   "monitor": {
@@ -22317,7 +22351,7 @@
      171,
      172
     ],
-    "owner_open": 5,
+    "owner_open": 4,
     "cooldown_until_utc": "2026-12-04T18:04Z",
     "last_planned_utc": "2026-12-04T06:04Z",
     "last_plan_result": "4 Dec 2026, same evidence as this session's asset-gaps sweep minutes earlier: DEMAND.md Open (couples with different care needs: sources only on ilga.gov, which drafts' check-guides.js does not allow yet though main's does; low vision: the 6 AM routine's, under 30 h), Search Console read of 2 Dec a…",
