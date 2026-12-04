@@ -1211,19 +1211,19 @@
    "found_utc": "2026-12-04T00:06Z"
   },
   {
-   "id": "ACQ-546",
-   "task": "Verify the corrections to illinois-nursing-home-preadmission-screening (commit 60c02b5 on claude/accuracy-20261204, every sentence changed since main) by an independent reader",
+   "id": "ACQ-547",
+   "task": "Verify the corrections to illinois-nursing-home-preadmission-screening (commit d7331b6 on claude/accuracy-20261204, every sentence changed since main) by an independent reader",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:illinois-nursing-home-preadmission-screening:60c02b5",
+   "key": "verify-live:illinois-nursing-home-preadmission-screening:d7331b6",
    "priority": 1,
-   "evidence": "ACQ-544 reopened 85fc315; fixes in 60c02b5",
+   "evidence": "reader of 60c02b5 found the edits unstaged; edits in d7331b6",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-04T00:09Z"
+   "found_utc": "2026-12-04T00:10Z"
   }
  ],
  "completed": [
@@ -14555,6 +14555,27 @@
     "ref": "ops/reviews/live/illinois-nursing-home-preadmission-screening.md"
    },
    "done_utc": "2026-12-04T00:09Z"
+  },
+  {
+   "id": "ACQ-546",
+   "task": "Verify the corrections to illinois-nursing-home-preadmission-screening (commit 60c02b5 on claude/accuracy-20261204, every sentence changed since main) by an independent reader",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-nursing-home-preadmission-screening:60c02b5",
+   "priority": 1,
+   "evidence": "ACQ-544 reopened 85fc315; fixes in 60c02b5",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-04T00:09Z",
+   "result": "Second independent reader (agent, fresh context) checked 60c02b5 and found it held only the deletion of .ilga-bundle.pem: the page edits had not been staged. All findings of the first check were still open. The edits were then committed as d7331b6 (quotecheck 10/10 FOUND, all suites pass); packet record corrected; a third check queued on d7331b6.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-nursing-home-preadmission-screening.md"
+   },
+   "done_utc": "2026-12-04T00:10Z"
   }
  ],
  "blocked": [],
@@ -14565,7 +14586,7 @@
   "picked": "none (no ready tasks)",
   "why": "Worked: 6 frontier questions answered from their own sources (F532 act: Senior Connections handoff em-1209s prepared; F527, F533 drop; F531, F534, F535 watch); stopped: time; resume: next session continues study questions"
  },
- "last_verified_action": "ACQ-544 done 2026-12-04T00:09Z: Independent reader (agent in this session, fresh context, brief verbatim) checked 85fc315: 9/9 quotations FOUND, 4 pages readable, no newer HFS notice found. R…",
+ "last_verified_action": "ACQ-546 done 2026-12-04T00:10Z: Second independent reader (agent, fresh context) checked 60c02b5 and found it held only the deletion of .ilga-bundle.pem: the page edits had not been staged. A…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -15474,14 +15495,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScTZ5XXpMqkfkYmgyp",
-   "utc": "2026-12-04T00:09Z",
+   "utc": "2026-12-04T00:10Z",
    "since_utc": "2026-12-03T23:57Z",
    "productive_min": 3,
    "current": {
-    "what": "explore:frontier:F570",
-    "since_utc": "2026-12-04T00:05Z"
+    "what": "ACQ-545",
+    "since_utc": "2026-12-04T00:10Z"
    },
    "deliverables": [
+    "verification:ops/reviews/live/illinois-nursing-home-preadmission-screening.md",
     "verification:ops/reviews/live/illinois-nursing-home-preadmission-screening.md"
    ]
   },
@@ -21529,6 +21551,28 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-04T00:09Z",
+     "run": "cse_014eaiScTZ5XXpMqkfkYmgyp",
+     "key": "frontier-f570",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "Read 4 Dec 2026: jimcollins.com flywheel concept page (Good to Great excerpt, doom loop) and Turning the Flywheel page. Our flywheel from records: Illinois official-rule guides near page one earn the only search clicks (2 Dec read: benefit access 3, estate recovery 1, preadmission 1, supportive living 1; Medicare hub …",
+     "verdict": "act"
+    },
+    {
+     "utc": "2026-12-04T00:09Z",
+     "run": "cse_014eaiScTZ5XXpMqkfkYmgyp",
+     "key": "frontier-f569",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "Read 4 Dec 2026: web results for 'illinois nursing home preadmission screening' (HFS notices and rules rank first); HFS notices prn250214b, prn220916a, prn080731a and prn170404a read in full; live guide on main. 'what is a uai screening' is Virginia's form (as ACQ-005 found). Gap: the guide cited only the 2017 notice …",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-04T00:01Z",
      "run": "cse_014eaiScTZ5XXpMqkfkYmgyp",
      "key": "frontier-f568",
@@ -23150,28 +23194,6 @@
      "candidates": 1,
      "added": 0,
      "result": "3 Dec 2026: read buynothingproject.org About, Facebook Groups, Quick Start, Terms of Service, and the Community Agreement (Google Doc export). Terms: personal non-commercial use only; no 'advertising or promotional material without our prior written consent ... or any other similar solicitation'. Agreement silent on p…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T19:08Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f423",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "3 Dec 2026: read talktriggers.com (home, Chatter Matters; bonus downloads are for buyers, not opened) and jaybaer.com/keynotes word-of-mouth keynote ('they need a compelling story to share'); book not read, jaybaer.com/talk-triggers 404, four Rs only in third-party summaries (not used). Applied: P-HP-1211 (ready, unpo…",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T19:07Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f422",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 3,
-     "added": 0,
-     "result": "3 Dec 2026: read nkfi.org Resource List, Find Support, Patients and Families, Healthcare Professionals, Insurance and Finance (curl): national, disease-specific links (kidney orgs, financial funds, transplant centers, advocacy); no local or aging resources, no invitation to suggest. Dialysis centers: DaVita clinics in…",
      "verdict": "drop"
     }
    ],
@@ -33732,9 +33754,14 @@
      "evidence": "Make Search Console read of 2 Dec 2026: the page 113 impressions, position 13.8; query 'what is a uai screening' 17 impressions, position 10.3, 0 clicks. No teardown of this query in ops/strategy (grep 'uai' finds only passing mentions).",
      "output": "The note in ops/strategy/; a review PR or 'nothing to apply' with the rule that stops it.",
      "why": "LEARN.md step 5: six questions open (helper showed 0 open at 23:56Z, 3 Dec); owner, 3 Dec 2026: study and apply the same session.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T23:59Z",
-     "added_by": "cse_014eaiScTZ5XXpMqkfkYmgyp"
+     "added_by": "cse_014eaiScTZ5XXpMqkfkYmgyp",
+     "verdict": "act",
+     "explored_utc": "2026-12-04T00:09Z",
+     "run": "cse_014eaiScTZ5XXpMqkfkYmgyp",
+     "added": 1,
+     "result": "Read 4 Dec 2026: web results for 'illinois nursing home preadmission screening' (HFS notices and rules rank first); HFS notices prn250214b, prn220916a, prn080731a and prn170404a read in full; live guide on main. 'what is a uai screening' is Virginia's form (as ACQ-005 found). Gap: the guide cited only the 2017 notice and said it could not state today's turnaround; the 14 Feb 2025 notice states it. Added and worked ACQ-543 (accuracy PR branch claude/accuracy-20261204, reader-checked). Title/description untouched (changed 28 Nov, under measurement). Note ops/strategy/F569-preadmission-results.m…"
     },
     {
      "id": "F570",
@@ -33744,9 +33771,14 @@
      "evidence": "grep 'flywheel' and 'Collins' 0 in ops/strategy and ops/research (3 Dec 2026).",
      "output": "The note in ops/strategy/; one prepared change (post text, proposal, PR or task), or 'nothing to apply' with why.",
      "why": "LEARN.md step 5: six questions open (helper showed 0 open at 23:56Z, 3 Dec); owner, 3 Dec 2026: study and apply the same session.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T23:59Z",
-     "added_by": "cse_014eaiScTZ5XXpMqkfkYmgyp"
+     "added_by": "cse_014eaiScTZ5XXpMqkfkYmgyp",
+     "verdict": "act",
+     "explored_utc": "2026-12-04T00:09Z",
+     "run": "cse_014eaiScTZ5XXpMqkfkYmgyp",
+     "added": 1,
+     "result": "Read 4 Dec 2026: jimcollins.com flywheel concept page (Good to Great excerpt, doom loop) and Turning the Flywheel page. Our flywheel from records: Illinois official-rule guides near page one earn the only search clicks (2 Dec read: benefit access 3, estate recovery 1, preadmission 1, supportive living 1; Medicare hub 1239 impressions 0 clicks); 611 frontier questions with near-zero tasks look like the doom loop. Applied: ACQ-545 newer-source check of the four other Illinois pages near page one. Note ops/strategy/F570-collins-flywheel.md."
     },
     {
      "id": "F571",
