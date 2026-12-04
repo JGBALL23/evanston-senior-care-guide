@@ -16415,7 +16415,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeA2RgjKDakMkVF11M",
-   "utc": "2026-12-04T02:15Z",
+   "utc": "2026-12-04T02:18Z",
    "since_utc": "2026-12-04T02:15Z"
   },
   "monitor": {
@@ -35435,6 +35435,78 @@
      "run": "cse_014eaiSc5qcdHE5QZDf6kc12",
      "added": 0,
      "result": "4 Dec 2026: catholiccharities.net care-coordination page (curl): coordinators visit 60+ in Cook or Lake living at home; phone-only route, no email; contacts list 404. Care-coordination class has offers waiting without reply. Reopens on a reply in that class or a published email. Note F609."
+    },
+    {
+     "id": "F610",
+     "priority": 3,
+     "lever": "company: Glencoe senior route",
+     "question": "LEARN. COMPANY (field not yet read: the Village of Glencoe and the Glencoe Public Library, a North Shore town with no question so far). Read their own public pages for older adults and caregivers: who in Glencoe meets a family at a care decision (village senior services, library programs, a senior center), what resource list or guide they publish, and whether a published general route exists for offering the guide's who-to-call sheet.",
+     "evidence": "PJ08 aims at 100 Evanston and North Shore referrers (addendum of 4 Dec 2026); no frontier question names Glencoe (grep of planner/frontier/questions, 4 Dec 2026).",
+     "output": "A referrer row with route and fit for growth.json and, where a route exists, one prepared email proposal under ops/proposals/, or a drop with why.",
+     "why": "Client acquisition first (owner, 3 Dec 2026): every North Shore office that can hand out the sheet is reach.",
+     "status": "open",
+     "added_utc": "2026-12-04T02:18Z",
+     "added_by": "cse_014eaiSeA2RgjKDakMkVF11M"
+    },
+    {
+     "id": "F611",
+     "priority": 3,
+     "lever": "teacher: Deiss value journey",
+     "question": "LEARN. TEACHER (Ryan Deiss and DigitalMarketer, the Customer Value Journey, from DigitalMarketer's own free written material). What are its first stages (aware, engage, subscribe) and what does it say makes a visitor who is not ready take a small first commitment? Apply it to ESCG: what is our 'subscribe' step for a family months away from a move, and is the calendar reminder or the checklist doing that job on the pages genuine visitors reach?",
+     "evidence": "PJ10 'Keep the visitors who are not ready yet' waits in investigate; measured 4 Nov-1 Dec: 41 genuine visitors, 1 assessment start, 2 checklist opens (L23 evidence). No question names Deiss or the value journey (grep 4 Dec 2026).",
+     "output": "The note in ops/strategy/; one concrete change (a review branch within the day's slots, a post text, or a step for PJ10), or 'nothing to apply' with why.",
+     "why": "Most visitors are months from a decision; keeping them is reach we already paid for.",
+     "status": "open",
+     "added_utc": "2026-12-04T02:18Z",
+     "added_by": "cse_014eaiSeA2RgjKDakMkVF11M"
+    },
+    {
+     "id": "F612",
+     "priority": 3,
+     "lever": "teacher: fundraising letters",
+     "question": "LEARN. TEACHER (field not yet read: nonprofit direct-response fundraising; Jeff Brooks, Future Fundraising Now, his own free blog posts on what makes an appeal letter get a response). What does he say about one clear ask, 'you' language, specificity and the reader's reason to act now? Read the ready referrer emails in growth.json against it: which single change would most raise the chance that an office replies or passes on the sheet?",
+     "evidence": "About 25 partner emails since 17 Nov with no human reply (addendum of 4 Dec 2026); 20 email drafts wait in growth.json ready (4 Dec 2026). No question names fundraising or Jeff Brooks (grep 4 Dec 2026).",
+     "output": "The note in ops/strategy/; the change applied to the ready email proposals that have not been sent (ops/proposals/ and growth.json), or 'nothing to apply' with why.",
+     "why": "Fundraisers live on unsolicited letters to people who owe them nothing, the exact position of our referrer emails.",
+     "status": "open",
+     "added_utc": "2026-12-04T02:18Z",
+     "added_by": "cse_014eaiSeA2RgjKDakMkVF11M"
+    },
+    {
+     "id": "F613",
+     "priority": 3,
+     "lever": "field: service journalism",
+     "question": "LEARN. TEACHER (field not yet read: service journalism, the newsroom practice of 'news you can use'; read a newsroom trade source's own guidance, e.g. Poynter, Nieman Lab or the American Press Institute). What makes a local outlet run or link a practical how-to for families, and what form (a dated checklist, a deadline, a local number list) do editors pick up? Apply it to the guide's assets: which page or printable is closest to what a North Shore outlet would link, and what would make it pickable?",
+     "evidence": "LINKS from local sites is the third priority of the addendum of 4 Dec 2026; PJ02 'Local press as an acquisition channel' waits in execute; no question names service journalism (grep 4 Dec 2026).",
+     "output": "The note in ops/strategy/; one change to a pitch in ops/proposals/ or a page fix within the day's slots, or 'nothing to apply' with why.",
+     "why": "A link from a local outlet is both reach and a ranking signal, and service pieces are what outlets link.",
+     "status": "open",
+     "added_utc": "2026-12-04T02:18Z",
+     "added_by": "cse_014eaiSeA2RgjKDakMkVF11M"
+    },
+    {
+     "id": "F614",
+     "priority": 3,
+     "lever": "company: Three Crowns path",
+     "question": "LEARN. COMPANY (field not yet read: Three Crowns Park, an Evanston life plan community; its own public pages as a family walks them on a phone, from the home page to a visit or an event). What does it offer families still weighing a life plan or independent-living move (events, seminars, guides), what does it ask for, and which question does it raise that the guide's illinois-life-plan-contracts or independent-living-evanston page leaves unanswered? Never its prices, never a ranking.",
+     "evidence": "BUYER, the second priority of the addendum of 4 Dec 2026: pages for independent living, life plan and downsizing decisions in Evanston; no question names Three Crowns (grep 4 Dec 2026).",
+     "output": "The note in ops/strategy/; one Improve candidate for a live guide (a review pull request within the day's slots) or 'nothing to apply' with why.",
+     "why": "Families choosing independent living or a life plan contract are the ones who tour; the guide should answer what they meet on a community's own site.",
+     "status": "open",
+     "added_utc": "2026-12-04T02:18Z",
+     "added_by": "cse_014eaiSeA2RgjKDakMkVF11M"
+    },
+    {
+     "id": "F615",
+     "priority": 3,
+     "lever": "field: decision aids",
+     "question": "LEARN. TEACHER (field not yet read: patient decision aids in medicine; the Ottawa Personal Decision Guide and the Ottawa Hospital Research Institute's own pages on decision aids). How does a decision aid help a family that is stuck (options, values, support, what is unclear), and would a one-page 'deciding about a move' sheet built that way be something a referrer hands to a family? Compare with the guide's existing printables.",
+     "evidence": "PJ08 tests whether offices pass on a printed sheet (kill rule 31 Dec 2026); only L15 touched shared decision-making and no question names decision aids or Ottawa (grep 4 Dec 2026).",
+     "output": "The note in ops/strategy/; a build task or proposal for one sheet if it passes the gate, or 'nothing to apply' with why.",
+     "why": "A tool that helps a stuck family decide is something professionals already hand out, and it ends at the step before a tour.",
+     "status": "open",
+     "added_utc": "2026-12-04T02:18Z",
+     "added_by": "cse_014eaiSeA2RgjKDakMkVF11M"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
