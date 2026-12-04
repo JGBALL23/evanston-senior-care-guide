@@ -320,3 +320,5 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F768 (4 Dec 2026): Interfaith Action of Evanston; drop (duplicate of F351).
 - F771 (4 Dec 2026): Morgan Housel, reasonable choices; act: post P-HOUSEL-1204 banked.
 - F772 (4 Dec 2026): Housing Authority of Cook County senior buildings; drop (as R13, F153/F188).
+- F769 (4 Dec 2026): Moz link building; watch: four roster entries (Northside Community Resources watch, three drops).
+- F770 (4 Dec 2026): orthodontic first visit (AAO); watch: one-name wording for the Westminster paragraph needs the supervising session.
