@@ -231,3 +231,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F590 LeadingAge Illinois (4 Dec 2026): drop, member-only listing and a form-only route.
 - F591 Hormozi offer naming (4 Dec 2026): watch, lesson pages are video-only; value equation already applied under F398.
 - F592 Ramit Sethi, emailing busy people: act. Disclosure restored in five follow-ups; 'no reply needed' split.
+- F593 BrightLocal local links: drop. Every free tactic is already running, prepared, or has nothing to act on yet.
