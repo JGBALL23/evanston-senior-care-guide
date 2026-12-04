@@ -16338,7 +16338,7 @@
    "holder": "cse_014eaiSf9B7NQcPM8ttPchyx",
    "utc": "2026-12-04T01:08Z",
    "since_utc": "2026-12-04T00:24Z",
-   "productive_min": 49,
+   "productive_min": 50,
    "deliverables": [
     "correction:710b5dd (PR #173)",
     "verification:ops/reviews/live/illinois-medicare-savings-program.md (710b5dd, PR #173)",
@@ -16367,12 +16367,9 @@
     "correction:1d5e099 (PR #174)",
     "correction:c7189bd (PR #173)",
     "verification:ops/reviews/live/assisted-living-cost-illinois.md (c7189bd, PR #173)",
-    "verification:ops/reviews/planner-sheet.md (1d5e099, PR #174)"
-   ],
-   "current": {
-    "what": "project:PJ08",
-    "since_utc": "2026-12-04T01:08Z"
-   }
+    "verification:ops/reviews/planner-sheet.md (1d5e099, PR #174)",
+    "project:PJ08 build"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -35024,7 +35021,7 @@
     "metric": "Replies and placements after an offer of the sheet; downloads of the sheet; genuine visitors and tour-form views with a referrer tag.",
     "why": "30 Nov 2026 (corrected 00:24Z; each item re-read in the records). By the scoreboard 11 referral emails sent since 18 Nov (the operator's action log holds 13 completed email actions, one of them to a local publication), 0 replies from an organization, 0 placements (ops/cloud.json scoreboard.totals and outside_links). By the records the emails asked organizations to list the guide and linked its home page (ops/state.json outreach.tags; ops/cloud.json outside_links.method); nothing in the records shows an offer of something an office can hand to a family. On 25 Nov the operator held the one allowed follow-up: \"no new content since 18 Nov that would add something useful (a bare reminder would be spam); revisit when a new verified resource ships\" (ops/state.json, P-OUT-FOLLOWUP). The who-to-call page (pull request #106, not yet live when this was written) is the content for such a sheet. The owner on 29 Nov: \"how about other stuff that focuses on getting us tours\". Supervisor's judgment, NOT evidence: an office passes on a printed sheet of local numbers more readily than it adds a link. The kill rule tests it.",
     "plan": "1. A one-page printable of the who-to-call page: the same numbers, each with its source and the date checked, and the standard disclosure line; offered the way the tour checklist is offered. 2. A short page for professionals: what the guide is, the two printables, the disclosure. 3. Follow-up drafts that offer the sheet, through the operator and within his limits. 4. Measure replies, downloads and tagged visitors.",
-    "next_step": "Reader verdict on the planner sheet (ops/reviews/planner-sheet.md); then email proposals to North Shore referrers with published general addresses offering the planner, after PR #174 is merged and the PDF is live",
+    "next_step": "Prepare planner offers now (email proposals for the operator, not_before set after the 4 Dec package merge) to North Shore referrers with published general addresses: care managers, elder law and estate attorneys, home care, hospice, clergy, move managers; duplicate check in Gmail in:sent and state.json first",
     "kill_when": "By 31 Dec 2026: 20 offers of the sheet made and no reply, no placement and no tagged visitor.",
     "id": "PJ08",
     "status": "active",
@@ -35085,9 +35082,15 @@
       "run": "cse_014eaiSf9B7NQcPM8ttPchyx",
       "result": "4 Dec 2026 (cse_014eaiSf9B7NQcPM8ttPchyx). Built the second offer the supervisor's 3 Dec next step names: a one-page printable \"Planning a move to senior living: a one-page planner\" (review PR #174, branch claude/senior-living-planner, commit 7442fb0; /downloads/senior-living-planner.pdf once merged). It is not tied to one town, so it can be offered to North Shore referrers for whom the Evanston-only who-to-call sheet does not fit. Five sections (which setting; what it costs with the CareScout 2025 Illinois medians and the four surprise costs; rent or entrance fee under the Life Care Facilities Act; what to get in writing; what sets the pace of an assisted living move), each repeating only what a live guide says and linking it with ?ref=sheet-plan; tour line and disclosure as on the who-to-call sheet. New test tools/test_planner_pdf.py checks every figure, day count and date against the linked built guide pages; all suites pass. Independent reader check queued (review:planner-sheet). Widening the pool, read today: Village of Skokie Senior and Disability Services page publishes a phone number and address but no email or department form (skokie.org/1544, read 4 Dec); New Trier Township's site refuses automated requests (HTTP 403), so its contact route is unread from here. No new email proposal prepared this step.",
       "stage": "build"
+     },
+     {
+      "utc": "2026-12-04T01:08Z",
+      "run": "cse_014eaiSf9B7NQcPM8ttPchyx",
+      "result": "4 Dec 2026 (cse_014eaiSf9B7NQcPM8ttPchyx), second step. The planner printable (PR #174) went through review and three correction rounds by fresh reader agents in this session: review of 7442fb0 (27 claims, 4 scope defects, publish-ready after corrections), then 7ff0bcf (one Supportive Living line reopened), a82a92c (share of cost reopened), 1f2e968 and 79cde5b/1d5e099 (Corrections verified). Packet ops/reviews/planner-sheet.md. Two defects the reader found on live guides were corrected on accuracy PR #173 and verified: levels-of-senior-care-explained (inpatient rehabilitation facilities) and assisted-living-cost-illinois (Supportive Living eligibility and share of cost). PR #174 is mergeable and verified, ready for the 4 Dec package cut. Next: after its merge and once /downloads/senior-living-planner.pdf answers 200 live, prepare planner offers to North Shore referrers (care managers, elder law and estate attorneys, home care, hospice, clergy, move managers) with published general addresses, per ops/research/pj08-north-shore-pool-2026-12-04.md.",
+      "stage": "build"
      }
     ],
-    "updated_utc": "2026-12-04T00:48Z",
+    "updated_utc": "2026-12-04T01:08Z",
     "not_before_utc": null,
     "priority": 1
    },
