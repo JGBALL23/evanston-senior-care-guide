@@ -44,29 +44,30 @@ export const SECTIONS = [
   ["1. Which kind of setting?", [
     ["Independent living", "Housing with services, not care. Our guide found no Illinois state care-licence category for it, so ask any community exactly what it is licensed as."],
     ["Assisted living", "Daily help with bathing, dressing and medication, in a resident’s own apartment. Licensed by the Illinois Department of Public Health."],
-    ["Memory care", "A secured setting with dementia-trained staff, where the question is safety rather than help."],
-    ["Skilled nursing", "Licensed nursing care around the clock. Short-term rehabilitation after a hospital stay is delivered in a skilled nursing setting, with going home as the goal."],
+    ["Memory care", "Usually a secured setting with dementia-trained staff, where the question is safety rather than help."],
+    ["Skilled nursing", "Licensed nursing care around the clock. Short-term rehabilitation after a hospital stay is often delivered in a skilled nursing setting, with going home as the goal."],
   ], [["levels-of-senior-care-explained", "Assisted living, memory care, skilled nursing and rehab"],
       ["independent-living-evanston", "Independent living, explained"]]],
   ["2. What does it cost?", [
-    ["Assisted living", "Illinois median $6,219 a month (CareScout 2025 Cost of Care Survey). A statewide figure, not an Evanston one, and not a quote. Medicare does not cover it."],
+    ["Assisted living", "Illinois median $6,219 a month for a private one-bedroom unit, private pay (CareScout 2025 Cost of Care Survey). A statewide figure, not an Evanston one, and not a quote. Medicare does not cover it."],
     ["Nursing home", "Illinois median $8,304 a month semi-private, $9,216 private (same survey)."],
-    ["No median", "CareScout publishes no Illinois median for memory care or independent living; ask for the figure in writing."],
+    ["No median", "The CareScout 2025 Cost of Care Survey gives no Illinois median for memory care or independent living; ask for the figure in writing."],
+    ["If paying privately is not realistic", "Illinois runs a Medicaid programme, the Supportive Living Program, that pays for care in approved assisted-living-style settings. It is not the same as private-pay assisted living, and not every community participates."],
     ["Four costs that surprise families", "A one-time community fee; care levels billed on top of the base rate; a second-occupant fee; the annual increase (ask what the rate rose by in each of the last three years)."],
   ], [["assisted-living-cost-illinois", "What assisted living actually costs"],
       ["levels-of-senior-care-explained", "Levels of care"]]],
   ["3. Monthly rent, or an entrance fee?", [
     ["Rental", "A rental community with no entrance fee falls outside Illinois’ Life Care Facilities Act."],
-    ["Life care contract", "An entrance fee paired with personal, nursing or medical care for life, or for more than a year. The community needs a permit from the Illinois Department of Public Health, must give you a statement of its finances before you pay, and must let you cancel within 14 days for a full refund."],
-    ["Refundable fee", "Since 1 January 2025 the community must first give you a paper notice showing how long its refunds have taken, which you sign before the contract. The law sets no deadline for paying a refund: the amount and the date are whatever your contract says."],
+    ["Life care contract", "An entrance fee paired with personal, nursing or medical care for life, or for more than a year. The community needs a permit from the Illinois Department of Public Health, must give you a statement of its finances before you pay, and must let you cancel within 14 days for a full refund. The 14 days begin on the first full calendar day after the last of: signing the contract, paying a first deposit or application fee, or receiving the financial disclosure."],
+    ["Refundable life care contract", "Since 1 January 2025, before you sign a refundable life care contract or pay anything, the community must give you a paper notice showing how long its refunds have taken, which you sign before the contract. The Life Care Facilities Act sets no deadline for paying a refund: the amount and the date are whatever your contract says."],
   ], [["illinois-life-plan-contracts", "Life Plan contracts and entrance fees"]]],
   ["4. Get these answers in writing", [
     ["The price", "The base rate and what it includes; the care level your parent was assessed at and what it adds each month; services charged separately; any move-in or community fee and whether part is refundable; what a second person pays."],
     ["The care and the bill", "When the written care plan is written, and whether its services match the quote; whether each statement will be itemised."],
-    ["Later", "How much notice before a rate goes up; who decides a move to a higher care level; what happens if your parent’s needs grow beyond what the community can provide."],
+    ["Later", "How much notice before a rate goes up (Illinois licensed assisted living must give at least 30 days’ written notice of a fee change, except an increase for a resident whose service needs change, as documented in the service plan); who decides a move to a higher care level; what happens if your parent’s needs grow beyond what the community can provide."],
   ], [["assisted-living-quote-checklist-illinois", "Is this assisted living quote complete?"]]],
   ["5. What sets the pace of an assisted living move", [
-    ["No set number of days", "Illinois rules set what must happen first: the community must be able to serve your parent; a comprehensive assessment, completed no more than 120 days before admission (the resident or their representative is responsible for having it done); a written service plan; a contract."],
+    ["No set number of days", "Illinois rules set what must happen first: the community must be able to serve your parent; a comprehensive assessment by a physician, a physician assistant or an advanced practice registered nurse, completed no more than 120 days before admission and reflecting your parent’s condition at the time of admission (the resident or their representative is responsible for having it done); a written service plan; a contract."],
   ], [["how-long-to-move-into-assisted-living-illinois", "How long does it take to move into assisted living?"]]],
 ];
 
@@ -84,7 +85,7 @@ export function html() {
 <style>
 @page { size: Letter; margin: 0.45in 0.5in; }
 * { box-sizing: border-box; }
-body { font-family: "Inter", sans-serif; color: #1d2a33; font-size: 9.7pt; line-height: 1.3; margin: 0; }
+body { font-family: "Inter", sans-serif; color: #1d2a33; font-size: 8.9pt; line-height: 1.26; margin: 0; }
 a { color: inherit; text-decoration: none; }
 h1 { font-family: "Fraunces", serif; font-weight: 600; font-size: 17pt; line-height: 1.15; margin: 0 0 3pt; color: #12324a; letter-spacing: -0.01em; }
 .lead { margin: 0 0 4pt; color: #3c4a55; }
@@ -93,9 +94,9 @@ section { break-inside: avoid; margin: 0 0 5pt; }
 h2 { font-weight: 600; font-size: 9pt; text-transform: uppercase; letter-spacing: .05em; color: #8a5a12; margin: 4pt 0 2pt; border-bottom: 1px solid #d9d2c3; padding-bottom: 2pt; }
 p { margin: 0 0 2.5pt; }
 b { font-weight: 600; color: #12324a; }
-.more { font-size: 8.4pt; color: #44525c; }
+.more { font-size: 7.9pt; color: #44525c; }
 .more a { text-decoration: underline; text-underline-offset: 2px; }
-.foot { margin-top: 8pt; border-top: 2px solid #12324a; padding-top: 6pt; font-size: 8.4pt; color: #44525c; display: flex; gap: 16pt; }
+.foot { margin-top: 8pt; border-top: 2px solid #12324a; padding-top: 5pt; font-size: 7.9pt; color: #44525c; display: flex; gap: 16pt; }
 .foot .l { flex: 1; } .foot .r { flex: 1; }
 .site { color: #12324a; font-size: 9pt; font-weight: 600; }
 .tour { text-decoration: underline; text-underline-offset: 2px; }
