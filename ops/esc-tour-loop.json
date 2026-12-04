@@ -16403,10 +16403,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T18:33Z",
-  "event": "Make controller: completion of cse_014eaiSeVafkbjtx1qi9Vfx3",
-  "picked": "ACQ-615 waiting_on_data (from 5 Dec 06:00Z)",
-  "why": "Worked: falls guide feet/footwear gap found (F880) and queued as ACQ-615 with IDPH + Medicare foot-care sources; 6 questions answered. stopped: no-worthwhile-work; resume: draft-review 19:50Z, planner 20:00Z"
+  "utc": "2026-12-04T18:41Z",
+  "event": "Make controller: completion of cse_014eaiSegAf9EyefZ9M7HRWh",
+  "picked": "none (no ready task; ACQ-615 waiting_on_data until 2026-12-05T06:00Z)",
+  "why": "Worked: inspection clean and six study questions answered (F886-F892), 0 tasks; stopped: no-worthwhile-work; resume: study-list refill or ACQ-615 at 06:00Z"
  },
  "last_verified_action": "ACQ-614 done 2026-12-04T18:17Z: Opened review PR #187 'Publish batch: 1 guides' from claude/publish-batch-20261204-1 (head afe0627, cut from main): ported parent-losing-sight-medicare-va-illi…",
  "last_stop": {
@@ -17333,15 +17333,75 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdJDmK2cHoiGqiaSvx",
-   "utc": "2026-12-04T18:40Z",
-   "since_utc": "2026-12-04T18:34Z",
-   "productive_min": 7
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-04T15:00Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdJDmK2cHoiGqiaSvx",
+    "start_utc": "2026-12-04T18:34Z",
+    "end_utc": "2026-12-04T18:41Z",
+    "launch": "completion of cse_014eaiSegAf9EyefZ9M7HRWh",
+    "outcome": "Worked: inspection clean and six study questions answered (F886-F892), 0 tasks; stopped: no-worthwhile-work; resume: study-list refill or ACQ-615 at 06:00Z",
+    "done": 0,
+    "changed": 3,
+    "tasks": "none (no ready task; ACQ-615 waiting_on_data until 2026-12-05T06:00Z)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T19:50Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 15.7,
+    "budget_used_hours_7d": 20.2,
+    "productive_min": 7,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready tasks: none; monitor: not due (15:00Z, next 03:00Z); package: cut today, next window 05:00Z; plan: cooling to 20:00Z; sweep: draft-review due 19:50Z; fallback: resting to 23:31Z; projects and project discovery: none due; frontier: opened F886 (inspection) and F887-F892 (studies), answered all seven: F886 clean, F887 watch (top Medicare page already leads with the category answer; 28-day rule after #167), F888 watch (kumon.com behind bot check), F889 watch (Gottman soft start-up; banked P-TALK-F747 unused), F890 watch (fitness free-visit; stronger move would promise for Westminster Place), F891 watch (Sutherland; PJ08 template unsent), F892 drop (PAWS quiz-first already applied). Did n…",
+    "resume_when": "sweep angle draft-review at 19:50Z, planner cooldown end at 20:00Z, the study-list refill, or ACQ-615 at 2026-12-05T06:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 67,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 7,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f892",
+      "frontier-f891",
+      "frontier-f890",
+      "frontier-f889",
+      "frontier-f888",
+      "frontier-f887",
+      "frontier-f886"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSegAf9EyefZ9M7HRWh",
     "start_utc": "2026-12-04T18:26Z",
@@ -22649,91 +22709,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSehRZVPBhsE8EPdaa6",
-    "start_utc": "2026-12-03T06:46Z",
-    "end_utc": "2026-12-03T07:13Z",
-    "launch": "completion of cse_014eaiSduWK9vACKtGJNxG5o",
-    "outcome": "Worked: new guide on a parent's driving (PA 104-0169) built, reader-verified and added to package #159; stopped: no-worthwhile-work; resume: #159 merge or next Search Console read",
-    "done": 6,
-    "changed": 14,
-    "tasks": "ACQ-469 done, ACQ-470 done, ACQ-471 done, ACQ-472 done (reopened), ACQ-473 done, ACQ-474 done",
-    "next": "no",
-    "wake_minutes": 30,
-    "next_due_utc": "2026-12-03T07:57Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 6.3,
-    "budget_used_hours_7d": 17.5,
-    "productive_min": 10,
-    "deliverables": [
-     "guide:PR #163, commit db1612a",
-     "review_packet:ops/reviews/illinois-parent-unsafe-driving-family-report.md",
-     "correction:PR #163 commit 6f7436c",
-     "verification:ops/reviews/illinois-parent-unsafe-driving-family-report.md",
-     "correction:PR #163 commit eb11243",
-     "verification:ops/reviews/illinois-parent-unsafe-driving-family-report.md"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Sweeps: publish-ready +0 (no drafts page missing from main), search-console +0 (2 Dec read already worked by the search-demand lens and I05), asset-gaps +1 (driving guide, built as ACQ-469, PR #163, reviewed and verified, in package #159 fourth cut). Plan: conversion +0 (no step with 30 genuine visitors; measurements due 5 and 12 Dec). Frontier: F241 I01 links after #154 clean; F242 ilsos.gov watch (unreadable from the cloud); F243 driver rehab programs drop; F244 Hartford/MIT AgeLab act (post text P-DRIVE-1 banked); F245 Brookdale watch (tour label is how Westminster Place is presented); F246 transport watch (reopens on #159 merge); F247 AARP drop. Fallback: channels older-driver-class-hosts +0; quality benefit-access-income-limits holds. Lanes cooling: build until 18:44Z, publish 07:57Z, demand 09:18Z, search 09:45Z, conversion 6 Dec. Projects: none due (next step 15:00Z).",
-    "resume_when": "Sweep angle draft-review at 07:57Z and demand-questions at 08:58Z; the merge of package #159 (then I01 links, F246 transport link, P-DRIVE-1 post usable); the next weekly Search Console read about 9 Dec.",
-    "sweep_due_left": [],
-    "sessions_24h": 21,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 9,
-     "avenue_classes": [
-      "channels",
-      "frontier",
-      "quality"
-     ],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-03T07:13Z",
-      "run": "cse_014eaiSehRZVPBhsE8EPdaa6",
-      "explorations": 9,
-      "avenue_classes": [
-       "channels",
-       "frontier",
-       "quality"
-      ],
-      "tasks_added": 0,
-      "skipped": null,
-      "rest_hours": 12
-     }
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f247",
-      "frontier-f246",
-      "frontier-f245",
-      "frontier-f244",
-      "frontier-f243",
-      "frontier-f242",
-      "frontier-f241"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T18:33Z",
+   "written_utc": "2026-12-04T18:41Z",
    "eligible_now": 1,
    "next_due": [
     {
@@ -22795,7 +22774,7 @@
    "merged_utc": "2026-12-04T09:47Z",
    "merge_sha": "209f38e60"
   },
-  "next_discovery": "Next: draft-review sweep 19:50Z, planner 20:00Z, backlog discovery 23:31Z, package cut 5 Dec 05:00Z; ACQ-615 (falls guide feet/shoes, IDPH + Medicare foot-care) from 5 Dec 06:00Z. Waiting on Joseph/supervisor: merges of #183 and #187, citation-host answers (ACQ-513/516/517/520), decision A (phone number).",
+  "next_discovery": "Next: the study-list refill (eligible now), sweep angle draft-review at 19:50Z, planner cooldown end 20:00Z, backlog discovery 23:31Z, ACQ-615 falls-guide footwear PR from 06:00Z 5 Dec, daily package cut 05:00Z. Waiting on owner: citation-host decisions (ACQ-513/516/517/520) and PR #183 for ACQ-598.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
