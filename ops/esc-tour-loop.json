@@ -1047,24 +1047,6 @@
    "found_utc": "2026-12-04T05:37Z",
    "not_before_utc": "2026-12-11T15:00Z",
    "note": "waits for #177 to merge (one change to an element at a time)"
-  },
-  {
-   "id": "ACQ-594",
-   "task": "Verify the corrections to parent-living-alone-lonely-illinois",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:parent-living-alone-lonely-illinois:2242f37",
-   "priority": 1,
-   "evidence": "correction commit drafts 2242f37 (ACQ-593)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "impact": 3,
-   "confidence": 5,
-   "effort": 1,
-   "status": "ready",
-   "found_utc": "2026-12-04T06:26Z"
   }
  ],
  "completed": [
@@ -15851,6 +15833,31 @@
    },
    "done_utc": "2026-12-04T06:26Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-594",
+   "task": "Verify the corrections to parent-living-alone-lonely-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:parent-living-alone-lonely-illinois:2242f37",
+   "priority": 1,
+   "evidence": "correction commit drafts 2242f37 (ACQ-593)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-04T06:26Z",
+   "result": "Reader agent with a fresh context checked the six changed sentences of drafts 2242f37: ICC need requirement, Original Medicare scope of the screening cost, Wellness visit timing and cost, 988/911 line, AAA list coverage all match their sources; quotecheck 11/11 FOUND, 6 pages read. Scope defects 0, corrections required 0. Packet line 'Corrections verified'. The page now qualifies for the publish batch (publish-ready after corrections, corrections verified).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/parent-living-alone-lonely-illinois.md"
+   },
+   "done_utc": "2026-12-04T06:27Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -15861,7 +15868,7 @@
   "picked": "-",
   "why": "Worked: 6 frontier answers (F336 watch, F337 drop, F341 act: em-1128b tip gains a sourced limitation line, F340/F339 unreadable watch, F664 caregiver portal not live, watch); stopped: no-worthwhile-work; resume: F334/F548 due 12:00-15:30Z, sweeps from 06:47Z"
  },
- "last_verified_action": "ACQ-593 done 2026-12-04T06:26Z: Applied both required corrections and all four recommended additions from the review packet in one commit, drafts 2242f37: ICC quotation now carries the need r…",
+ "last_verified_action": "ACQ-594 done 2026-12-04T06:27Z: Reader agent with a fresh context checked the six changed sentences of drafts 2242f37: ICC need requirement, Original Medicare scope of the screening cost, Wel…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -16778,14 +16785,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbgrjukaSffrFNQw38",
-   "utc": "2026-12-04T06:26Z",
+   "utc": "2026-12-04T06:27Z",
    "since_utc": "2026-12-04T06:10Z",
-   "productive_min": 9,
+   "productive_min": 11,
    "deliverables": [
     "demand_topic:drafts 79e9cfe",
     "guide:drafts 3fe18a6",
     "review_packet:ops/reviews/parent-living-alone-lonely-illinois.md",
-    "correction:drafts 2242f37"
+    "correction:drafts 2242f37",
+    "verification:ops/reviews/parent-living-alone-lonely-illinois.md"
    ]
   },
   "monitor": {
