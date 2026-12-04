@@ -16024,10 +16024,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T09:00Z",
-  "event": "Make controller: completion of cse_014eaiSbcjSX3eRNbA8Dc6fv",
-  "picked": "none (frontier F743 act, F744 drop, F745 watch, F746 watch, F747 act, F748 watch)",
-  "why": "Worked: six studies F743-F748 (2 act, 3 watch, 1 drop): P-JAN-S09-L4 rewritten for strangers, banked post P-TALK-F747. stopped: no-worthwhile-work; resume: next refill or 15:00Z tasks"
+  "utc": "2026-12-04T09:06Z",
+  "event": "Make controller: completion of cse_014eaiSb9iFa6i1aAfBepc8M",
+  "picked": "none",
+  "why": "Worked: inbox checked (0 tour requests, 0 human replies, no new sends); 6 hospice/home-care referrer checks F749-F754 (3 watch, 3 drop), 6 roster entries; stopped: no-worthwhile-work; resume: 15:00Z due tasks"
  },
  "last_verified_action": "ACQ-601 done 2026-12-04T07:58Z: Ported parent-living-alone-lonely-illinois (drafts 2242f37; packet publish-ready after corrections, Corrections verified 4 Dec) into publish batch #169 as fac1…",
  "last_stop": {
@@ -16945,15 +16945,74 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdn4qeNkLGg34qTqLA",
-   "utc": "2026-12-04T09:06Z",
-   "since_utc": "2026-12-04T09:01Z",
-   "productive_min": 0
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdn4qeNkLGg34qTqLA",
+    "start_utc": "2026-12-04T09:01Z",
+    "end_utc": "2026-12-04T09:06Z",
+    "launch": "completion of cse_014eaiSb9iFa6i1aAfBepc8M",
+    "outcome": "Worked: inbox checked (0 tour requests, 0 human replies, no new sends); 6 hospice/home-care referrer checks F749-F754 (3 watch, 3 drop), 6 roster entries; stopped: no-worthwhile-work; resume: 15:00Z due tasks",
+    "done": 0,
+    "changed": 2,
+    "tasks": "none",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T15:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 13.9,
+    "budget_used_hours_7d": 23.8,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Package: done today (next 05 Dec 05:00Z). Ready tasks: none. Monitor: not due (03:41Z). Plan, sweeps: nothing due (publish-ready/asset-gaps 18:02Z). Fallback: resting until 19:59Z. Projects: none due (next 15:00Z). Inspect rota: every row inside its interval (I07 done 4 Dec; Gmail rechecked here: no tour request, no human reply, no send after 3 Dec 15:05Z). Study/roster: F749-F754 hospice and home care, no published route; home care class at limit. Preparation exceeds dispatch: ~30 ready email drafts vs operator's 5/day.",
+    "resume_when": "2026-12-04T15:00Z: ACQ-076, ACQ-514 and a project step fall due; or a merge, reply or tour request",
+    "sweep_due_left": [],
+    "sessions_24h": 49,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 6,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f754",
+      "frontier-f753",
+      "frontier-f752",
+      "frontier-f751",
+      "frontier-f750",
+      "frontier-f749"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSb9iFa6i1aAfBepc8M",
     "start_utc": "2026-12-04T08:52Z",
@@ -22467,64 +22526,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": false
-   },
-   {
-    "run": "cse_014eaiSdQR5jcAJQ6aNEMQU2",
-    "start_utc": "2026-12-02T00:04Z",
-    "end_utc": "2026-12-02T00:07Z",
-    "launch": "completion of cse_014eaiSdKB5Hd5Xjvw8HaKRZ",
-    "outcome": "Worked: ACQ-402 held to its 16:00Z start (it was restarting sessions); L18 answered (drop, note written), F34/F35 added. stopped: no-worthwhile-work; resume: 02:35Z reserve room",
-    "done": 0,
-    "changed": 2,
-    "tasks": "ACQ-402 waiting_on_data until 2026-12-02T16:00Z",
-    "next": "no",
-    "wake_minutes": 151,
-    "next_due_utc": "2026-12-02T02:38Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 7.2,
-    "budget_used_hours_7d": 15.2,
-    "productive_min": 2,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ACQ-402: supervisor not_before 16:00Z, held as waiting_on_data (closing #127 is not a worker action; left for the supervisor). Frontier L18 answered drop (two Evanston trade sites read; every non-review trust element exists here or is Joseph's promise: L02, L17); frontier no longer due; F34, F35 added (six open). Discovery room false: usage reserve 7.1 of 8 h in 24h until 02:35Z. Monitor not due until 03:43Z; plan, sweeps, fallback, projects, project discovery not due; package window 05:00Z.",
-    "resume_when": "2026-12-02T02:35Z usage reserve room for discovery; 03:43Z monitor; 05:00Z package window; ACQ-402 at 16:00Z; or a merge of #129",
-    "sweep_due_left": [],
-    "sessions_24h": 38,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 1,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-l18"
-     ],
-     "open_left": 5
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": false
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T09:00Z",
+   "written_utc": "2026-12-04T09:06Z",
    "eligible_now": 1,
    "next_due": [
     {
@@ -22584,7 +22589,7 @@
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": []
   },
-  "next_discovery": "Next due: ACQ-076, ACQ-514 and a project step at 15:00Z, monitor at 15:41Z, sweeps publish-ready and asset-gaps at 18:02Z; frontier refill while the 16 learning hours have room. Next package cut (5 Dec 05:00Z) may carry F746 decision: may the Westminster Place tour line say what a visit includes (Joseph only).",
+  "next_discovery": "Next due 15:00Z: ACQ-076, ACQ-514 and a project step; package 5 Dec 05:00Z. Referrer roster preparation now outruns dispatch (about 30 ready drafts against 5 sends a day); the outreach operator is the constraint.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
