@@ -1171,6 +1171,59 @@
    "not_before": "28 days after the guide went live (3 Dec 2026)",
    "score": 8.0,
    "found_utc": "2026-12-03T20:52Z"
+  },
+  {
+   "id": "ACQ-543",
+   "task": "Bring the live guide illinois-nursing-home-preadmission-screening up to the current HFS provider notice of 14 Feb 2025 (turnaround times, family's part in the turnaround, DON score), replacing the paragraph that says it can only read a 2017 notice; one commit on the rolling accuracy review PR claude/accuracy-20261204, then an independent reader check (verify-live).",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "refresh:illinois-nursing-home-preadmission-screening:hfs-notice-2025",
+   "priority": 2,
+   "evidence": "F569 teardown, 4 Dec 2026: Google's first results for 'illinois nursing home preadmission screening' are HFS notices; hfs.illinois.gov notice.prn250214b.html (14 Feb 2025, read 4 Dec 2026) states current DON/Level I turnaround and family cooperation; live guide (main 8bf3790) says it reads only a 2017 notice and cannot state today's timeline. Make Search Console read 2 Dec 2026: page 113 impressions, position 13.8, 1 click.",
+   "expected_tour_acquisition_value": "A family at a hospital discharge gets the current rule and what they can do to keep the discharge on time; a fresher, more complete answer for the page's 113 monthly impressions near the first page.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the sourced paragraph, build and all suites pass, quotation checker FOUND on the slug, verify-live task finished by an independent reader",
+   "score": 6.0,
+   "status": "ready",
+   "found_utc": "2026-12-04T00:02Z"
+  },
+  {
+   "id": "ACQ-545",
+   "task": "Newer-source check of the live Illinois guides that rank near page one: for illinois-benefit-access-program, illinois-medicaid-estate-recovery, illinois-supportive-living-program and illinois-medicaid-long-term-care, search the issuing agency's own notices and pages (HFS provider notices, IDoA, ilga.gov) for a version newer than the one each guide cites; for each guide record 'current' or the newer source with the sentence it changes. A newer source that changes a rule, figure or timeline becomes one commit on the rolling accuracy PR with a reader check.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "newer-source:illinois-near-page-one",
+   "priority": 2,
+   "evidence": "F569/ACQ-543, 4 Dec 2026: the 25 Nov audit of the preadmission guide read only its cited 2017 HFS notice and said it could not state today's timeline; HFS's notice of 14 Feb 2025 states it. Make Search Console read 2 Dec 2026: benefit access 145 impressions pos 13.6 (3 clicks), estate recovery 86 pos 7.6, supportive living 22 pos 7.0, Medicaid LTC 13 pos 6.9: the Illinois pages that earn the site's search clicks. F570 (Collins flywheel): the turn that already moves is Illinois official-rule pages near page one.",
+   "expected_tour_acquisition_value": "Keeps the only pages that earn search clicks current, so families who find them act on today's rule and keep trusting the site that offers the tour.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each of the four guides has a dated verdict (current, or newer source with the changed sentence) in its ops/reviews/live packet; any correction committed to the accuracy PR with a verify-live task",
+   "score": 4.5,
+   "status": "ready",
+   "found_utc": "2026-12-04T00:06Z"
+  },
+  {
+   "id": "ACQ-546",
+   "task": "Verify the corrections to illinois-nursing-home-preadmission-screening (commit 60c02b5 on claude/accuracy-20261204, every sentence changed since main) by an independent reader",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-nursing-home-preadmission-screening:60c02b5",
+   "priority": 1,
+   "evidence": "ACQ-544 reopened 85fc315; fixes in 60c02b5",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-04T00:09Z"
   }
  ],
  "completed": [
@@ -14481,6 +14534,27 @@
    },
    "done_utc": "2026-12-03T21:51Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-544",
+   "task": "Verify the corrections to illinois-nursing-home-preadmission-screening (commit 85fc315 on claude/accuracy-20261204) by an independent reader",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-nursing-home-preadmission-screening:85fc315",
+   "priority": 1,
+   "evidence": "ACQ-543 commit 85fc315",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-04T00:05Z",
+   "result": "Independent reader (agent in this session, fresh context, brief verbatim) checked 85fc315: 9/9 quotations FOUND, 4 pages readable, no newer HFS notice found. Reopened: scope defect (2025 turnaround stated for 'anyone applying' but the notice covers in-state applicants), the 2017 one-day completion narrowed to hospital discharges, 'the notice' in the consequence paragraph read as the 2025 notice; recommended additions: Level II wait (typically under 72 hours) and DON exceptions (out of state, certain emergencies); stray .ilga-bundle.pem in the commit. All fixed in one commit 60c02b5; re-check queued as one verify task.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-nursing-home-preadmission-screening.md"
+   },
+   "done_utc": "2026-12-04T00:09Z"
   }
  ],
  "blocked": [],
@@ -14491,7 +14565,7 @@
   "picked": "none (no ready tasks)",
   "why": "Worked: 6 frontier questions answered from their own sources (F532 act: Senior Connections handoff em-1209s prepared; F527, F533 drop; F531, F534, F535 watch); stopped: time; resume: next session continues study questions"
  },
- "last_verified_action": "ACQ-542 done 2026-12-03T21:51Z: Ported call-medicare-for-parent-authorization from drafts be5ad4c into open publish batch #169 (claude/publish-batch-20261203-1) as 3e747bd: GUIDES dict, CARDS…",
+ "last_verified_action": "ACQ-544 done 2026-12-04T00:09Z: Independent reader (agent in this session, fresh context, brief verbatim) checked 85fc315: 9/9 quotations FOUND, 4 pages readable, no newer HFS notice found. R…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -15400,9 +15474,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScTZ5XXpMqkfkYmgyp",
-   "utc": "2026-12-04T00:01Z",
+   "utc": "2026-12-04T00:09Z",
    "since_utc": "2026-12-03T23:57Z",
-   "productive_min": 3
+   "productive_min": 3,
+   "current": {
+    "what": "explore:frontier:F570",
+    "since_utc": "2026-12-04T00:05Z"
+   },
+   "deliverables": [
+    "verification:ops/reviews/live/illinois-nursing-home-preadmission-screening.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
