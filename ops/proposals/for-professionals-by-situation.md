@@ -16,6 +16,13 @@ Free pages a family can read tonight, sorted by the question they bring you:
 - "The money will run out: how does Medicaid pay?" https://evanstonseniorcareguide.com/guides/illinois-medicaid-long-term-care/?ref=TAG
 - "I'm worried someone is being neglected." https://evanstonseniorcareguide.com/guides/illinois-elder-abuse-reporting/?ref=TAG
 
+## For a team meeting (added 4 Dec 2026, F782)
+Optional paragraph after the block, for case management, social work or intake teams only, and only where the email's own word limit allows (not in the SPIN template). Liaisons offer case managers short in-service sessions; the published norms ask for outcomes stated in advance, content inside the case manager's own work, no promotion, no expectation of referrals, and the whole team welcome (CCMC Guide for Pre-Approval 2026; CAHSAH "Ethical Marketing in Hospice" 2026; VITAS case management pages; all read 4 Dec 2026, ops/strategy/F782). The written version, with no presenter and no meal:
+
+> If it helps a team huddle: the list above takes about ten minutes to walk through. Afterwards anyone on the team should be able to (1) say which Illinois hotline takes a safety worry for a parent at home, in a nursing facility, or in Supportive Living; (2) explain why time under observation does not count toward Medicare's three inpatient days for a rehab stay; (3) tell a family what Medicare pays toward assisted living ($0) and where to ask about Medicaid instead. Each answer is on the page linked, with its source. No referral is expected, no community is named or ranked, and it carries no continuing education credit.
+
+Facts checked 4 Dec 2026: (1) live who-to-call PDF (APS 1-866-800-1409 community; IDPH 1-800-252-4343 nursing facility; HFS 1-844-528-8444 Supportive Living); (2) guides/hospital-discharge-not-safe-to-go-home and guides/nursing-homes-evanston (Medicare.gov SNF page); (3) guides/does-medicare-pay-for-senior-care ("Medicare pays $0 toward assisted living") and guides/illinois-medicaid-long-term-care.
+
 ## Why
 Professionals who refer for a living are offered tools sorted by the situation in front of them, not a home page. A case manager with a family in the room needs the one page for that question. Our earlier texts offered one sheet and up to three links. Search Console (Make read 2 Dec, 2-29 Nov) shows the Medicare page at 1239 impressions and no clicks: families meet it nationally, not through anyone local; this block puts it in the hands of the people who meet Evanston families.
 

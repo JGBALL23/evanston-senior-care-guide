@@ -9,6 +9,7 @@ Prepared by the ESCG worker on 4 Dec 2026 for frontier F637 (verdict ACT; see th
 - **Send to:** the general address. The events inbox is the alternative.
 - **Why them:** Careversations gathers family caregivers and promises local resources. The who-to-call sheet is exactly that for Evanston.
 - **Honest limit:** the sheet is Evanston-only, apart from the statewide HelpLine and the Adult Protective Services (APS) line. No 2027 session is posted yet.
+- Opening rewritten 4 Dec 2026 (F784, Chet Holmes stadium pitch): leads with a sourced fact about the reader's families before the offer; facts from the live who-to-call PDF, read 4 Dec 2026. Not part of the email.
 - **What is offered:** the PDF https://evanstonseniorcareguide.com/downloads/evanston-who-to-call.pdf. It answered HTTP 200 on 4 Dec 2026.
 - **Duplicate check on 4 Dec 2026:** the domain hash 042518e4dbf3281f appears in neither state.json nor growth.json. Gmail was not checked in this session, so the operator must check Gmail in:sent for aarp.org before sending.
 - **Tag and timing:** tag em-1208x, not before 8 Dec 2026. The operator may move the date.
@@ -17,7 +18,9 @@ Subject: Evanston resource sheet for caregivers
 
 Hello AARP Illinois team,
 
-Your Careversations workshops help caregivers find local resources, and you held events at Evanston Public Library this year. In case it helps at future North Shore or Evanston sessions, this free one-page sheet lists the public office to call for an Evanston parent: where to start, help to keep living at home, help for the caregiver, a care facility not treating a parent right, or someone unsafe or exploited. It includes the Illinois Senior HelpLine and the Adult Protective Services hotline:
+One fact most caregivers learn only when they need it: in Illinois, a worry that a parent is being neglected goes to a different hotline depending on where the parent lives. Adult Protective Services (1-866-800-1409) takes it for a parent 60 or older living in the community, the Department of Public Health (1-800-252-4343) for a parent in a nursing facility, and a third line for Supportive Living.
+
+Your Careversations workshops cover local caregiving resources. For future Evanston or North Shore sessions, this free one-page sheet sorts Evanston's public offices and those state lines by situation, each number read on the office's own page on 3 December 2026:
 
 https://evanstonseniorcareguide.com/downloads/evanston-who-to-call.pdf?ref=em-1208x
 

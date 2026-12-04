@@ -1131,6 +1131,48 @@
    "priority": 3,
    "score": 6.0,
    "found_utc": "2026-12-04T07:38Z"
+  },
+  {
+   "id": "ACQ-602",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "executor": "worker (research and preparation only)",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "priority": 2,
+   "task": "After package #168 (which adds selling-parents-house-illinois-medicaid) is live on main: add one paragraph to that guide's 'Where this fits' section linking independent-living-evanston for a parent who needs no care yet and just wants less house (text in ops/strategy/F780-opendoor-seller-first-step.md), as a small tested review PR against main from current main.",
+   "key": "search:link-selling-house-to-independent-living",
+   "evidence": "F780 (Opendoor's seller path, opendoor.com home, /how-it-works-sell, /home-value-estimator read 4 Dec 2026): the seller's first step is offered to people 'just exploring'; our two downsizing-side pages do not link to each other (build-guides.py on main, 4 Dec 2026).",
+   "expected_tour_acquisition_value": "Moves a family that starts from the house decision to the independent living page, the BUYER entry to the tour path.",
+   "done_when": "review PR against main with the paragraph, build and all suites pass; or dropped if the guide is not published",
+   "score": 6.0,
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-04T10:12Z",
+   "not_before_utc": "2026-12-06T15:00Z",
+   "not_before": "package #168 must be merged and live on main first"
+  },
+  {
+   "id": "ACQ-603",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "executor": "worker (research and preparation only)",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "priority": 2,
+   "task": "After package #168 (which carries #180 on illinois-life-plan-contracts) is live and outside the element's 28-day window or as the next PR on that page: in 'Ask them to send these first' item 2, add asking for the latest actuarial review (whether fees are set to cover what contracts promise over residents' lifetimes), citing NaCCRA's 12 May 2025 post 'Understand the Value Behind Your Life Plan Contract'. Verify both quotations against the raw page with quotecheck first (the 4 Dec read went through a summarizer); drop the quotes and the change if they are not FOUND.",
+   "key": "search:life-plan-actuarial-review-naccra",
+   "evidence": "F781 (NaCCRA home, Consumer Guides, Online Resources, news, 12 May 2025 post read 4 Dec 2026 via WebFetch; Consumer's Guide PDF 403).",
+   "expected_tour_acquisition_value": "Gives life plan buyers in Evanston and the North Shore the residents' own advocate's check, strengthening the BUYER guide that leads to tours.",
+   "done_when": "review PR against main with the sourced addition, quotecheck FOUND, build and all suites pass, verify-live reader task queued; or dropped if quotes cannot be verified",
+   "score": 6.0,
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-04T10:12Z",
+   "not_before_utc": "2026-12-06T15:00Z",
+   "not_before": "package #168 must be merged and live on main first"
   }
  ],
  "completed": [
@@ -16946,8 +16988,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeGXc5V9qpr9uQEtHK",
-   "utc": "2026-12-04T10:04Z",
-   "since_utc": "2026-12-04T10:01Z"
+   "utc": "2026-12-04T10:12Z",
+   "since_utc": "2026-12-04T10:01Z",
+   "productive_min": 6
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
@@ -23214,9 +23257,75 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 12,
    "exhausted_max_hours": 96,
-   "exhausted_until_utc": "2026-12-04T19:59Z",
-   "empty_streak": 1,
+   "exhausted_until_utc": "",
+   "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-04T10:12Z",
+     "run": "cse_014eaiSeGXc5V9qpr9uQEtHK",
+     "key": "frontier-f784",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "Read 4 Dec 2026 on chetholmes.com: home, why-elevator-pitch-fails, 97-percent-of-pitches-fail, dr-debra-stadium-pitch-contest, live-pitch-highlights (book not read). Lead with useful market data, then the offer. Applied: em-1208x (ops/proposals/aarp-illinois-who-to-call.md) opening now leads with the three Illinois ne…",
+     "verdict": "act"
+    },
+    {
+     "utc": "2026-12-04T10:12Z",
+     "run": "cse_014eaiSeGXc5V9qpr9uQEtHK",
+     "key": "frontier-f783",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 4 Dec 2026: Alignable Evanston page, directory, 29 Nov newsletter, forum; Skokie, Wilmette, Glenview, Winnetka, Highland Park, Northbrook pages; /features; two Alignable University pages. Only two senior-related firms visible without an account; no elder law, move manager, hospital or public senior office; search…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-04T10:12Z",
+     "run": "cse_014eaiSeGXc5V9qpr9uQEtHK",
+     "key": "frontier-f782",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "Read 4 Dec 2026: VITAS case manager page, free CE webinars, previous webinar materials; CCMC Guide for Pre-Approval Jan 2026 PDF; CAHSAH 2026 Ethical Marketing in Hospice deck (cmsa.org, Relias, AxisCare 403). Referrer teams accept education with stated outcomes, inside their own work, no promotion or referral expecta…",
+     "verdict": "act"
+    },
+    {
+     "utc": "2026-12-04T10:12Z",
+     "run": "cse_014eaiSeGXc5V9qpr9uQEtHK",
+     "key": "frontier-f781",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 1,
+     "result": "Read 4 Dec 2026 via WebFetch: NaCCRA home, Consumer Guides, Online Resources, news list, 12 May 2025 post on life plan contract value; Consumer's Guide PDF, Bill of Rights and handbook 403 (naccra.com firewall). Missing from illinois-life-plan-contracts: asking for the latest actuarial review; Form 990 pointer weaker.…",
+     "verdict": "act"
+    },
+    {
+     "utc": "2026-12-04T10:12Z",
+     "run": "cse_014eaiSeGXc5V9qpr9uQEtHK",
+     "key": "frontier-f780",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "Read 4 Dec 2026: opendoor.com home, /how-it-works-sell, /home-value-estimator, /sell/illinois_other. Low-commitment first step for 'just exploring' sellers; we already do most (two-minute first step, two ways to go). Gap: selling-parents-house-illinois-medicaid and independent-living-evanston do not link. Queued ACQ-6…",
+     "verdict": "act"
+    },
+    {
+     "utc": "2026-12-04T10:12Z",
+     "run": "cse_014eaiSeGXc5V9qpr9uQEtHK",
+     "key": "frontier-f779",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 4 Dec 2026: oakstreethealth.com home, /events, /book-appointment, /insurance-agents, /about-us (location pages script-only). Oak Street reaches older adults via open-to-all events at its centers and a booked first visit followed by a confirmation call. We already offer a not-sure-yet path and referrer handouts; g…",
+     "verdict": "watch"
+    },
     {
      "utc": "2026-12-04T09:59Z",
      "run": "cse_014eaiSeAyV41hgUC6gYHH14",
@@ -24795,72 +24904,6 @@
      "added": 0,
      "result": "4 Dec 2026: read Hunter State of Cold Email (avg 4.5%, 3 messages 6.8% vs 1 at 3.3%, 2 custom attributes +56%, 21-50 recipients 6.2%) and Belkins 2026 study (7.5M emails, 0.45%). Our drafts already match the shape (one org each, personalized, ~100-140 words, one follow-up). 0 of ~25 is within normal range (P about 32%…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T03:26Z",
-     "run": "cse_014eaiScywBQNEReDn1Prush",
-     "key": "frontier-f644",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "4 Dec 2026: one web search for the teacher's own text or a legitimate excerpt found none (only unrelated pages or unofficial PDF mirrors of unknown legitimacy, not opened). Unreadable is watch (addendum of 4 Dec); nothing written from summaries. Reopens when a publisher/author excerpt, a library e-book or a public-dom…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T03:26Z",
-     "run": "cse_014eaiScywBQNEReDn1Prush",
-     "key": "frontier-f642",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "4 Dec 2026: one web search for the teacher's own text or a legitimate excerpt found none (only unrelated pages or unofficial PDF mirrors of unknown legitimacy, not opened). Unreadable is watch (addendum of 4 Dec); nothing written from summaries. Reopens when a publisher/author excerpt, a library e-book or a public-dom…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T03:25Z",
-     "run": "cse_014eaiScywBQNEReDn1Prush",
-     "key": "frontier-f645",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "4 Dec 2026: web search for Evanston high-rise condominium association newsletters or resident pages; the one association site found is a resident login portal (Chicago building). Others were sales stories and listings. Associations publish only behind resident logins and boards are private people: no published general…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T03:25Z",
-     "run": "cse_014eaiScywBQNEReDn1Prush",
-     "key": "frontier-f643",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "4 Dec 2026: two web searches (Evanston/North Shore dental, optometry, ophthalmology patient-resource pages; in-home dental for older adults), Chicago Dental Society additional-resources page (now 'Page not found'). Results were directories, an NM ophthalmology location page and national chain blogs; no local practice …",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T03:24Z",
-     "run": "cse_014eaiScywBQNEReDn1Prush",
-     "key": "frontier-f641",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: Sunrise of Highland Park community page (first screen, form, after-send line, side helps); Sunrise tour-expectations host unresolvable here; old Wilmette/Northbrook pages 404. Only mechanism worth taking (preferred tour date and one-hour slot on the form) is already recorded in F99, L03, L04 and F622 …",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T03:23Z",
-     "run": "cse_014eaiScywBQNEReDn1Prush",
-     "key": "frontier-f640",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "Read 4 Dec 2026 (curl, every outside link): City of Evanston Senior Resources, Senior Services and Dementia Friendly Evanston Resources; Northbrook Senior Housing Resources and Disability Resources; Morton Grove Family and Senior Services; EPL directory and Glenview senior pages (404). ~170 links: 2 dead (EPL memory c…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -39020,9 +39063,14 @@
      "evidence": "keyword search of planner/frontier/questions and ops/**/*.md on 4 Dec 2026 finds 0 mentions of this source. Addendum of 4 Dec (CLIENT ACQUISITION FIRST): 5 search clicks in 28 days, ~25 partner emails with no human reply, no tour request.",
      "output": "note in ops/strategy; one applied change to a ready asset, a proposal or a queued task through the gate",
      "why": "Oak Street grew by local, in-person community reach to older adults, the same audience our referrer program (PJ08) targets.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T10:04Z",
-     "added_by": "cse_014eaiSeGXc5V9qpr9uQEtHK"
+     "added_by": "cse_014eaiSeGXc5V9qpr9uQEtHK",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T10:12Z",
+     "run": "cse_014eaiSeGXc5V9qpr9uQEtHK",
+     "added": 0,
+     "result": "Read 4 Dec 2026: oakstreethealth.com home, /events, /book-appointment, /insurance-agents, /about-us (location pages script-only). Oak Street reaches older adults via open-to-all events at its centers and a booked first visit followed by a confirmation call. We already offer a not-sure-yet path and referrer handouts; gaps are in-person presence and a stated reply time after the tour form, both Joseph's (form/WP wording). Reopens when Joseph gives a reply window or agrees to a free in-person talk. Note ops/strategy/F779."
     },
     {
      "id": "F780",
@@ -39032,9 +39080,14 @@
      "evidence": "keyword search of planner/frontier/questions and ops/**/*.md on 4 Dec 2026 finds 0 mentions of this source. Addendum of 4 Dec (CLIENT ACQUISITION FIRST): 5 search clicks in 28 days, ~25 partner emails with no human reply, no tour request.",
      "output": "note in ops/strategy; one applied change (a queued live-page task through the gate, or a post text change)",
      "why": "The addendum's BUYER program: downsizing decisions start as a house decision; Opendoor built a business on the first step of that decision.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T10:04Z",
-     "added_by": "cse_014eaiSeGXc5V9qpr9uQEtHK"
+     "added_by": "cse_014eaiSeGXc5V9qpr9uQEtHK",
+     "verdict": "act",
+     "explored_utc": "2026-12-04T10:12Z",
+     "run": "cse_014eaiSeGXc5V9qpr9uQEtHK",
+     "added": 1,
+     "result": "Read 4 Dec 2026: opendoor.com home, /how-it-works-sell, /home-value-estimator, /sell/illinois_other. Low-commitment first step for 'just exploring' sellers; we already do most (two-minute first step, two ways to go). Gap: selling-parents-house-illinois-medicaid and independent-living-evanston do not link. Queued ACQ-602 (waits for package #168 live). Note ops/strategy/F780."
     },
     {
      "id": "F781",
@@ -39044,9 +39097,14 @@
      "evidence": "keyword search of planner/frontier/questions and ops/**/*.md on 4 Dec 2026 finds 0 mentions of this source. Addendum of 4 Dec (CLIENT ACQUISITION FIRST): 5 search clicks in 28 days, ~25 partner emails with no human reply, no tour request.",
      "output": "note in ops/strategy; a gated live-page task or a watch with the reason",
      "why": "Life plan buyers in Evanston and the North Shore are the BUYER program's core; a residents' association is a trusted, non-sales voice they look for.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T10:04Z",
-     "added_by": "cse_014eaiSeGXc5V9qpr9uQEtHK"
+     "added_by": "cse_014eaiSeGXc5V9qpr9uQEtHK",
+     "verdict": "act",
+     "explored_utc": "2026-12-04T10:12Z",
+     "run": "cse_014eaiSeGXc5V9qpr9uQEtHK",
+     "added": 1,
+     "result": "Read 4 Dec 2026 via WebFetch: NaCCRA home, Consumer Guides, Online Resources, news list, 12 May 2025 post on life plan contract value; Consumer's Guide PDF, Bill of Rights and handbook 403 (naccra.com firewall). Missing from illinois-life-plan-contracts: asking for the latest actuarial review; Form 990 pointer weaker. Queued ACQ-603 with quotecheck on the raw page first (read went through a summarizer); waits for #168/#180. Note ops/strategy/F781."
     },
     {
      "id": "F782",
@@ -39056,9 +39114,14 @@
      "evidence": "keyword search of planner/frontier/questions and ops/**/*.md on 4 Dec 2026 finds 0 mentions of this source. Addendum of 4 Dec (CLIENT ACQUISITION FIRST): 5 search clicks in 28 days, ~25 partner emails with no human reply, no tour request.",
      "output": "note in ops/strategy; one change to a PJ08 proposal or a prepared offer file (no new email draft while the ready-stock hold lasts)",
      "why": "~25 cold referrer emails drew no human reply; the format referrers already accept from other providers is education, not a link request.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T10:04Z",
-     "added_by": "cse_014eaiSeGXc5V9qpr9uQEtHK"
+     "added_by": "cse_014eaiSeGXc5V9qpr9uQEtHK",
+     "verdict": "act",
+     "explored_utc": "2026-12-04T10:12Z",
+     "run": "cse_014eaiSeGXc5V9qpr9uQEtHK",
+     "added": 1,
+     "result": "Read 4 Dec 2026: VITAS case manager page, free CE webinars, previous webinar materials; CCMC Guide for Pre-Approval Jan 2026 PDF; CAHSAH 2026 Ethical Marketing in Hospice deck (cmsa.org, Relias, AxisCare 403). Referrer teams accept education with stated outcomes, inside their own work, no promotion or referral expectation. Applied: 'For a team meeting' paragraph (three can-do outcomes, no referral expected, no CE credit) added to ops/proposals/for-professionals-by-situation.md. Note ops/strategy/F782."
     },
     {
      "id": "F783",
@@ -39068,9 +39131,14 @@
      "evidence": "keyword search of planner/frontier/questions and ops/**/*.md on 4 Dec 2026 finds 0 mentions of this source. Addendum of 4 Dec (CLIENT ACQUISITION FIRST): 5 search clicks in 28 days, ~25 partner emails with no human reply, no tour request.",
      "output": "note in ops/strategy; a verdict for the channel (act with a prepared handoff, watch, or drop)",
      "why": "The addendum asks for 100 North Shore referrers; a network where local service businesses already exchange referrals could reach them.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T10:04Z",
-     "added_by": "cse_014eaiSeGXc5V9qpr9uQEtHK"
+     "added_by": "cse_014eaiSeGXc5V9qpr9uQEtHK",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T10:12Z",
+     "run": "cse_014eaiSeGXc5V9qpr9uQEtHK",
+     "added": 0,
+     "result": "Read 4 Dec 2026: Alignable Evanston page, directory, 29 Nov newsletter, forum; Skokie, Wilmette, Glenview, Winnetka, Highland Park, Northbrook pages; /features; two Alignable University pages. Only two senior-related firms visible without an account; no elder law, move manager, hospital or public senior office; search, messaging need an account, reach features paid; referrals are two-way exchanges the guide cannot honestly reciprocate. Drop. Note ops/strategy/F783."
     },
     {
      "id": "F784",
@@ -39080,9 +39148,14 @@
      "evidence": "keyword search of planner/frontier/questions and ops/**/*.md on 4 Dec 2026 finds 0 mentions of this source. Addendum of 4 Dec (CLIENT ACQUISITION FIRST): 5 search clicks in 28 days, ~25 partner emails with no human reply, no tour request.",
      "output": "note in ops/strategy; one applied change to a ready asset or proposal",
      "why": "Our referrer emails lead with the guide; Holmes argues buyers respond to useful market data first.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T10:04Z",
-     "added_by": "cse_014eaiSeGXc5V9qpr9uQEtHK"
+     "added_by": "cse_014eaiSeGXc5V9qpr9uQEtHK",
+     "verdict": "act",
+     "explored_utc": "2026-12-04T10:12Z",
+     "run": "cse_014eaiSeGXc5V9qpr9uQEtHK",
+     "added": 1,
+     "result": "Read 4 Dec 2026 on chetholmes.com: home, why-elevator-pitch-fails, 97-percent-of-pitches-fail, dr-debra-stadium-pitch-contest, live-pitch-highlights (book not read). Lead with useful market data, then the offer. Applied: em-1208x (ops/proposals/aarp-illinois-who-to-call.md) opening now leads with the three Illinois neglect hotlines by setting (APS 1-866-800-1409, IDPH 1-800-252-4343, Supportive Living line), facts from the live who-to-call PDF; test to 5 Jan 2027. Note ops/strategy/F784."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",

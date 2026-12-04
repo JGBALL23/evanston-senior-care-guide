@@ -322,3 +322,9 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F772 (4 Dec 2026): Housing Authority of Cook County senior buildings; drop (as R13, F153/F188).
 - F769 (4 Dec 2026): Moz link building; watch: four roster entries (Northside Community Resources watch, three drops).
 - F770 (4 Dec 2026): orthodontic first visit (AAO); watch: one-name wording for the Westminster paragraph needs the supervising session.
+- F779 (4 Dec 2026): Oak Street Health first visit; watch: reply window and in-person talk are Joseph's.
+- F780 (4 Dec 2026): Opendoor seller first step; act: ACQ-602 link from the house guide to independent living (after #168).
+- F781 (4 Dec 2026): NaCCRA before signing; act: ACQ-603 actuarial-review question on the life plan guide (after #168, quotecheck first).
+- F782 (4 Dec 2026): in-service education for case managers; act: team-meeting paragraph in for-professionals-by-situation.
+- F783 (4 Dec 2026): Alignable; drop (account-gated, paid reach, no honest reciprocal referral).
+- F784 (4 Dec 2026): Chet Holmes stadium pitch; act: em-1208x opening leads with the three-hotlines fact.
