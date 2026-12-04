@@ -335,3 +335,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F795 Baymard, unexplained personal-data requests (4 Dec 2026): drop; the tour form already explains and makes the phone optional.
 - F796 BNI networking chapters (4 Dec 2026): watch; directories returned a site error, route is paid membership in person.
 F797-customer-effort.md
+F798-one-medical-path.md

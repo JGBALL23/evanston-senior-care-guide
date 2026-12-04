@@ -17046,9 +17046,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdc1qQ4ypcwpT98tdh",
-   "utc": "2026-12-04T10:45Z",
+   "utc": "2026-12-04T10:46Z",
    "since_utc": "2026-12-04T10:41Z",
-   "productive_min": 1
+   "productive_min": 2
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
@@ -23342,6 +23342,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T10:46Z",
+     "run": "cse_014eaiSdc1qQ4ypcwpT98tdh",
+     "key": "frontier-f798",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 4 Dec 2026: onemedical.com home, /sixty-five-plus/ and /sixty-five-plus/medicare-agents/ (curl, WebFetch). Mechanisms: a separate referrer page with client and agent flyers, a direct line and timing to the agent's busy season. Each was already studied (F357 professionals block, F713, F715 brokers dropped, F779 Oa…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-04T10:45Z",
      "run": "cse_014eaiSdc1qQ4ypcwpT98tdh",
      "key": "frontier-f797",
@@ -24974,17 +24985,6 @@
      "added": 0,
      "result": "4 Dec 2026: read IBJI outpatient joint replacement page (same-day discharge, recovery at home with home health; no rehab/SNF discussion; no route for community resources) and a web search for IBJI patient guides. Not a senior-living decision point and no published door. Drop; reopens if an Evanston-area orthopedic pra…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T05:10Z",
-     "run": "cse_014eaiSeoL1KWjXJ3jFyACjq",
-     "key": "frontier-f659",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "4 Dec 2026: read Primrose Naperville Crossings school page and its schedule-a-tour page, Arlington page, schools sitemap (curl; form fields script-rendered, nothing submitted). Mechanisms: soft 'Learn More & Tour' label, hours/phone first, 360 virtual look inside, day-in-the-life timeline. Unapplied ones all describe …",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -39467,9 +39467,14 @@
      "evidence": "keyword search of planner/frontier/questions (848 questions) on 4 Dec 2026 finds 0 mentions of this source. Addendum of 4 Dec (CLIENT ACQUISITION FIRST): 5 search clicks in 28 days (Make read 2 Dec: 2461 impressions, 8 clicks), ~25 partner emails with no human reply, no tour request.",
      "output": "note in ops/strategy; one applied change (small review PR or post text) or watch with the rule that stops it",
      "why": "LEARN.md: businesses that win a first booked visit at scale; no tour request yet.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T10:44Z",
-     "added_by": "cse_014eaiSdc1qQ4ypcwpT98tdh"
+     "added_by": "cse_014eaiSdc1qQ4ypcwpT98tdh",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T10:46Z",
+     "run": "cse_014eaiSdc1qQ4ypcwpT98tdh",
+     "added": 0,
+     "result": "Read 4 Dec 2026: onemedical.com home, /sixty-five-plus/ and /sixty-five-plus/medicare-agents/ (curl, WebFetch). Mechanisms: a separate referrer page with client and agent flyers, a direct line and timing to the agent's busy season. Each was already studied (F357 professionals block, F713, F715 brokers dropped, F779 Oak Street first visit); the refer-a-client form would collect third-party data. Drop. Note ops/strategy/F798-one-medical-path.md."
     },
     {
      "id": "F799",
