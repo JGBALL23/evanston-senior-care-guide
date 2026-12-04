@@ -16946,9 +16946,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdEAgpvzvt7fkU2N7n",
-   "utc": "2026-12-04T09:11Z",
+   "utc": "2026-12-04T09:12Z",
    "since_utc": "2026-12-04T09:07Z",
-   "productive_min": 1
+   "productive_min": 3
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
@@ -23294,6 +23294,28 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T09:12Z",
+     "run": "cse_014eaiSdEAgpvzvt7fkU2N7n",
+     "key": "frontier-f756",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 4,
+     "added": 0,
+     "result": "HUD housing counselor search within 12 miles of Evanston (data.hud.gov, read 4 Dec 2026): 19 agencies, 4 with reverse mortgage counseling. Open Communities (Evanston) is already covered by a shipped draft; HODC Skokie drop (no web or email), NHS Chicago and credit.org drop (no North Shore reach), Center of Concern wat…",
+     "verdict": "watch"
+    },
+    {
+     "utc": "2026-12-04T09:12Z",
+     "run": "cse_014eaiSdEAgpvzvt7fkU2N7n",
+     "key": "frontier-f755",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "ABCD asset mapping (IMLS/ABCD Institute association tools and user guide, read 4 Dec 2026): word of mouth runs through resident associations, but the method starts with resident conversations (not ours) and the Evanston Public Library community organizations directory now returns 'no longer exists'. Watch: reopens wit…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-04T09:11Z",
      "run": "cse_014eaiSdEAgpvzvt7fkU2N7n",
      "key": "frontier-f757",
@@ -24916,28 +24938,6 @@
      "added": 0,
      "result": "4 Dec 2026: Levy Senior Center Fitness & Wellness page and the city's seasonal Fitness/SilverSneakers class PDFs (2024-25). Evanston's older-adult classes are run by Levy itself (route: its monthly eNewsletter, 847-448-8250), already a target and held with the municipal class (F601). No commercial gym route found. Dro…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T02:44Z",
-     "run": "cse_014eaiScnwPemb9dCnGwfVvv",
-     "key": "frontier-f617",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "4 Dec 2026: endeavorhealth.org cardiac rehabilitation page (2-3 days a week up to 12 weeks; seven locations not listed; 'call your preferred location'; no email, no family resource list) and northwesternmedicine.nm.org/cardpulmrehab (Grayslake only nearby, phone only; the one form is for vein care). No published non-p…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T02:44Z",
-     "run": "cse_014eaiScnwPemb9dCnGwfVvv",
-     "key": "frontier-f616",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "4 Dec 2026: acquisition.com/training/leads4 and its free download $100M-leads-warm-outreach-downloads.pdf (8 pages, read whole). Its short referral ask matches P-WARM-DIRECT (L01, 1 Dec), which has never been sent: no warm-* tag in cloud.json or state.json, and no package ONLY YOU line has carried it. Applied: map W1 …",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -38689,9 +38689,14 @@
      "evidence": "keyword search of planner/frontier/questions, ops/strategy, ops/proposals and ops/growth.json on 4 Dec 2026 finds 0 mentions of this source. Addendum CLIENT ACQUISITION FIRST (3 Dec): no tour request, ~25 partner emails without a human reply; 2 Dec Make read 2461 impressions, 8 clicks.",
      "output": "Note in ops/strategy/; growth.json roster entries for associations with a published general route, or a verdict with the reason.",
      "why": "The roster holds institutions; ABCD argues local associations carry word of mouth. 0 notes on it.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T09:10Z",
-     "added_by": "cse_014eaiSdEAgpvzvt7fkU2N7n"
+     "added_by": "cse_014eaiSdEAgpvzvt7fkU2N7n",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T09:12Z",
+     "run": "cse_014eaiSdEAgpvzvt7fkU2N7n",
+     "added": 0,
+     "result": "ABCD asset mapping (IMLS/ABCD Institute association tools and user guide, read 4 Dec 2026): word of mouth runs through resident associations, but the method starts with resident conversations (not ours) and the Evanston Public Library community organizations directory now returns 'no longer exists'. Watch: reopens with a public association directory or when the ready-stock hold lifts. Note ops/strategy/F755-abcd-associations.md."
     },
     {
      "id": "F756",
@@ -38701,9 +38706,14 @@
      "evidence": "keyword search of planner/frontier/questions, ops/strategy, ops/proposals and ops/growth.json on 4 Dec 2026 finds 0 mentions of this source. Addendum CLIENT ACQUISITION FIRST (3 Dec): no tour request, ~25 partner emails without a human reply; 2 Dec Make read 2461 impressions, 8 clicks.",
      "output": "growth.json orgs entry with verdict per agency; a proposal only where a published general route exists.",
      "why": "Older homeowners weighing a move or a reverse mortgage meet these counselors at the decision; downsizing is a BUYER segment named on 3 Dec.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T09:10Z",
-     "added_by": "cse_014eaiSdEAgpvzvt7fkU2N7n"
+     "added_by": "cse_014eaiSdEAgpvzvt7fkU2N7n",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T09:12Z",
+     "run": "cse_014eaiSdEAgpvzvt7fkU2N7n",
+     "added": 0,
+     "result": "HUD housing counselor search within 12 miles of Evanston (data.hud.gov, read 4 Dec 2026): 19 agencies, 4 with reverse mortgage counseling. Open Communities (Evanston) is already covered by a shipped draft; HODC Skokie drop (no web or email), NHS Chicago and credit.org drop (no North Shore reach), Center of Concern watch (unreadable). 3 roster entries. Note ops/strategy/F756-hud-housing-counselors.md."
     },
     {
      "id": "F757",
