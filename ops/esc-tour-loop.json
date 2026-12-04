@@ -1063,9 +1063,10 @@
    "done_when": "review PR against main open with the section, Pub 523 quoted from a same-day read with scope stated, build and every suite pass, quotation checker FOUND, an independent reader's check recorded; or waiting while PR #175 is open",
    "priority": 3,
    "score": 3.0,
-   "status": "ready",
+   "status": "waiting_on_owner",
    "found_utc": "2026-12-04T07:14Z",
-   "note": "4 Dec 2026 (cse_014eaiSf3MNK69n4zppznKL4): #175 open. 2026-12-04T10:14Z: PRs #170 and #175 merged with package #168 at 09:47Z (gh api), so the wait is over; start from current main."
+   "note": "4 Dec 2026 (cse_014eaiSf3MNK69n4zppznKL4): #175 open. 2026-12-04T10:14Z: PRs #170 and #175 merged with package #168 at 09:47Z (gh api), so the wait is over; start from current main.",
+   "waiting_for": "PR #183 (independent-living-evanston drawbacks section, ACQ-596) merged or closed; then start from current main, not stacked"
   },
   {
    "id": "ACQ-600",
@@ -17045,9 +17046,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdne45nSD6uQnwoEYS",
-   "utc": "2026-12-04T10:25Z",
+   "utc": "2026-12-04T10:30Z",
    "since_utc": "2026-12-04T10:13Z",
-   "productive_min": 8,
+   "productive_min": 14,
    "deliverables": [
     "verification:PR #168",
     "pr:PR #182",
@@ -22765,9 +22766,10 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
     "open_prs": [
-     182
+     182,
+     184
     ],
-    "owner_open": 3,
+    "owner_open": 4,
     "cooldown_until_utc": "2026-12-05T17:38Z",
     "last_planned_utc": "2026-12-02T17:38Z",
     "last_plan_result": "Crawled the live site 2 Dec: sitemap 200 with 68 URLs, every page 200, every internal link (15 outside the sitemap) 200; Netlify 404s in the window were scanners (wp-admin, xmlrpc) and one /contact/ and /llms.txt probe; repository suites all pass on main + #150; check-citations with #151: only trul…"
@@ -23315,6 +23317,50 @@
    "exhausted_until_utc": "",
    "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-04T10:30Z",
+     "run": "cse_014eaiSdne45nSD6uQnwoEYS",
+     "key": "frontier-f788",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 4 Dec 2026: og/twitter meta of all 75 guides on main 209f38e. 10 fell back to the generic og-card.png (six new of #168, four earlier). Fixed at once (BUILD WHAT YOU FIND): per-guide cards via tools/make_share_cards.mjs, review PR #184, every suite passes. No queued task needed.",
+     "verdict": "act"
+    },
+    {
+     "utc": "2026-12-04T10:28Z",
+     "run": "cse_014eaiSdne45nSD6uQnwoEYS",
+     "key": "frontier-f787",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "Read 4 Dec 2026: the 11 telephone numbers on the six new guides of #168 against the offices' own pages (ilaging aaa-list and helpline-main, cityofevanston special collection, special pick-ups and Dementia Friendly Evanston, medicare.gov talk-to-someone and depression-screening): all equal. No task.",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-04T10:28Z",
+     "run": "cse_014eaiSdne45nSD6uQnwoEYS",
+     "key": "frontier-f786",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "Read 4 Dec 2026: senior-living-planner.pdf on main 209f38e (pdfinfo, full text, 8 link annotations, 7 guide links curled live 200). One page; figures equal the guides' F values; nothing broken; capitals in headings already handled by PR #182. No task.",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-04T10:28Z",
+     "run": "cse_014eaiSdne45nSD6uQnwoEYS",
+     "key": "frontier-f785",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "Read 4 Dec 2026: 215 outside links on the 30 pages package #168 changed (main 209f38e), curl with a browser agent; all answer 200 (ilga.gov with the Sectigo intermediate from ops/certs). Nothing broken, no task. Recheck after the next package.",
+     "verdict": "drop"
+    },
     {
      "utc": "2026-12-04T10:12Z",
      "run": "cse_014eaiSeGXc5V9qpr9uQEtHK",
@@ -24915,50 +24961,6 @@
      "added": 0,
      "result": "4 Dec 2026: read the Knowledge at Wharton interview with Ferrazzi (transparency, research first, generosity as making others successful); book and own site not available (summaries only, not used). PJ08 drafts already open with the reader's work, offer free with nothing asked, and disclose; F364/F575/F636 covered the …",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T03:32Z",
-     "run": "cse_014eaiSeQaYVFtHWGjDtQ45u",
-     "key": "frontier-f650",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "4 Dec 2026: our own record (followup-morton-grove-family-senior-services.md, growth.json) shows Village Family and Senior Services already emailed 18 Nov with a corrected follow-up ready; web search of the Park District (Prairie View) finds seasonal activity guides and an e-newsletter of its own programs only, no outs…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T03:31Z",
-     "run": "cse_014eaiSeQaYVFtHWGjDtQ45u",
-     "key": "frontier-f648",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "4 Dec 2026: read Maine Township General Assistance (Senior and Disabled Services, BAP appointments, Medicaid advocacy), MaineStreamers and Contact Us (published general address) pages. ACT: one email proposal em-1209m offering the statewide home care or assisted living comparison (who-to-call sheet is Evanston-only); …",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-04T03:30Z",
-     "run": "cse_014eaiSeQaYVFtHWGjDtQ45u",
-     "key": "frontier-f646",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "4 Dec 2026: read mylifesite.net home and /ccrc-basics/ (web fetch; curl refused by firewall): education headline, five-question primer, glossary, main step is a national community directory, no email ask, no worksheet. Our illinois-life-plan-contracts page (main) already covers law, fees, refunds and ten tour question…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T03:29Z",
-     "run": "cse_014eaiSeQaYVFtHWGjDtQ45u",
-     "key": "frontier-f647",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "4 Dec 2026: read Hunter State of Cold Email (avg 4.5%, 3 messages 6.8% vs 1 at 3.3%, 2 custom attributes +56%, 21-50 recipients 6.2%) and Belkins 2026 study (7.5M emails, 0.45%). Our drafts already match the shape (one org each, personalized, ~100-140 words, one follow-up). 0 of ~25 is within normal range (P about 32%…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -39211,6 +39213,98 @@
      "run": "cse_014eaiSeGXc5V9qpr9uQEtHK",
      "added": 1,
      "result": "Read 4 Dec 2026 on chetholmes.com: home, why-elevator-pitch-fails, 97-percent-of-pitches-fail, dr-debra-stadium-pitch-contest, live-pitch-highlights (book not read). Lead with useful market data, then the offer. Applied: em-1208x (ops/proposals/aarp-illinois-who-to-call.md) opening now leads with the three Illinois neglect hotlines by setting (APS 1-866-800-1409, IDPH 1-800-252-4343, Supportive Living line), facts from the live who-to-call PDF; test to 5 Jan 2027. Note ops/strategy/F784."
+    },
+    {
+     "id": "F785",
+     "priority": 3,
+     "lever": "inspect: links that leave the site",
+     "question": "INSPECT I01 after package #168 (merged 4 Dec 09:47Z, main 209f38e): does every outside link on the pages #168 added or changed open the page it names?",
+     "evidence": "INSPECT.md rota row 'Links that leave the site': weekly and after every package; last after #159 on 3 Dec; #168 merged 4 Dec with 6 new guides and 10 changed",
+     "output": "inspect-log line; fix PR for any broken link",
+     "why": "A dead source link on a new page undermines the trust a family needs before asking for a tour.",
+     "status": "explored",
+     "added_utc": "2026-12-04T10:26Z",
+     "added_by": "cse_014eaiSdne45nSD6uQnwoEYS",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T10:28Z",
+     "run": "cse_014eaiSdne45nSD6uQnwoEYS",
+     "added": 0,
+     "result": "Read 4 Dec 2026: 215 outside links on the 30 pages package #168 changed (main 209f38e), curl with a browser agent; all answer 200 (ilga.gov with the Sectigo intermediate from ops/certs). Nothing broken, no task. Recheck after the next package."
+    },
+    {
+     "id": "F786",
+     "priority": 3,
+     "lever": "inspect: printables",
+     "question": "INSPECT I04 printables after #168: is the new referrer planner PDF (and the who-to-call PDF as merged) one page, legible, with numbers equal to the guide and the office pages?",
+     "evidence": "INSPECT.md rota row 'Printables': monthly and when its guide changes; last 1 Dec; #168 added senior-living-planner.pdf (#174), never inspected as merged",
+     "output": "inspect-log line; fix PR if broken",
+     "why": "The planner is what referrers are offered (PJ08).",
+     "status": "explored",
+     "added_utc": "2026-12-04T10:26Z",
+     "added_by": "cse_014eaiSdne45nSD6uQnwoEYS",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T10:28Z",
+     "run": "cse_014eaiSdne45nSD6uQnwoEYS",
+     "added": 0,
+     "result": "Read 4 Dec 2026: senior-living-planner.pdf on main 209f38e (pdfinfo, full text, 8 link annotations, 7 guide links curled live 200). One page; figures equal the guides' F values; nothing broken; capitals in headings already handled by PR #182. No task."
+    },
+    {
+     "id": "F787",
+     "priority": 3,
+     "lever": "inspect: numbers a family will dial",
+     "question": "INSPECT I08 numbers on the six new guides of #168: does every telephone number match the office's own page?",
+     "evidence": "INSPECT.md rota row 'Numbers a family will dial': monthly; last 1 Dec covered the 38 numbers then live; #168 adds six guides never checked",
+     "output": "inspect-log line; fix PR for any wrong number",
+     "why": "A wrong number in a crisis guide (a parent missing) is the worst defect the site can carry.",
+     "status": "explored",
+     "added_utc": "2026-12-04T10:26Z",
+     "added_by": "cse_014eaiSdne45nSD6uQnwoEYS",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T10:28Z",
+     "run": "cse_014eaiSdne45nSD6uQnwoEYS",
+     "added": 0,
+     "result": "Read 4 Dec 2026: the 11 telephone numbers on the six new guides of #168 against the offices' own pages (ilaging aaa-list and helpline-main, cityofevanston special collection, special pick-ups and Dementia Friendly Evanston, medicare.gov talk-to-someone and depression-screening): all equal. No task."
+    },
+    {
+     "id": "F788",
+     "priority": 3,
+     "lever": "inspect: how a shared link looks",
+     "question": "INSPECT I09 share cards of the six new guides of #168: do title, description and image render as a pasted link would show them?",
+     "evidence": "INSPECT.md rota row 'How a shared link looks'; last 1-2 Dec for the guides then live; six new guides never checked",
+     "output": "inspect-log line; fix PR if a card is missing or wrong",
+     "why": "Posts and emails carry these links; a bad card costs the click.",
+     "status": "explored",
+     "added_utc": "2026-12-04T10:26Z",
+     "added_by": "cse_014eaiSdne45nSD6uQnwoEYS",
+     "verdict": "act",
+     "explored_utc": "2026-12-04T10:30Z",
+     "run": "cse_014eaiSdne45nSD6uQnwoEYS",
+     "added": 0,
+     "result": "Read 4 Dec 2026: og/twitter meta of all 75 guides on main 209f38e. 10 fell back to the generic og-card.png (six new of #168, four earlier). Fixed at once (BUILD WHAT YOU FIND): per-guide cards via tools/make_share_cards.mjs, review PR #184, every suite passes. No queued task needed."
+    },
+    {
+     "id": "F789",
+     "priority": 3,
+     "lever": "inspect: replies",
+     "question": "INSPECT I07 replies, bounces and auto-replies since the 4 Dec morning check: anything unanswered or bounced?",
+     "evidence": "INSPECT.md rota row 'Replies, bounces, auto-replies': daily; last 4 Dec (F579)",
+     "output": "inspect-log line (counts and organizations only)",
+     "why": "A reply that sits unseen loses the only human response so far.",
+     "status": "open",
+     "added_utc": "2026-12-04T10:26Z",
+     "added_by": "cse_014eaiSdne45nSD6uQnwoEYS"
+    },
+    {
+     "id": "F790",
+     "priority": 3,
+     "lever": "inspect: every outreach email sent",
+     "question": "INSPECT 'Every outreach email sent': any send since 3 Dec 15:05Z, and does its sent copy show the right sender, plain links and tag?",
+     "evidence": "INSPECT.md rota row: each new send, the same day; last inspected sends 3 Dec 15:03-15:05Z (F343)",
+     "output": "inspect-log line; FOR THE OPERATOR line if defective",
+     "why": "On 1 Dec 9 of 13 sends had a wrong sender and redirect links.",
+     "status": "open",
+     "added_utc": "2026-12-04T10:26Z",
+     "added_by": "cse_014eaiSdne45nSD6uQnwoEYS"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
