@@ -1189,6 +1189,24 @@
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
    "found_utc": "2026-12-04T00:54Z"
+  },
+  {
+   "id": "ACQ-568",
+   "task": "Verify the rehab-setting correction to levels-of-senior-care-explained (commit 23b95e6 on claude/accuracy-20261204, PR #173)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:levels-of-senior-care-explained:23b95e6",
+   "priority": 1,
+   "evidence": "commit 23b95e6 on claude/accuracy-20261204 (ACQ-554)",
+   "expected_tour_acquisition_value": "quality gate before the correction reaches families",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-04T00:56Z"
   }
  ],
  "completed": [
@@ -15058,6 +15076,34 @@
    },
    "done_utc": "2026-12-04T00:54Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-567",
+   "task": "Correct levels-of-senior-care-explained (live): 'Short-term rehabilitation ... is delivered in a skilled nursing setting' leaves out inpatient rehabilitation facilities, which Medicare.gov's Inpatient rehabilitation care page covers; one commit on accuracy PR #173 citing Medicare.gov and linking the live rehab-setting guide, then one reader check",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "correct:levels-of-senior-care-explained:rehab-setting",
+   "priority": 1,
+   "evidence": "ops/reviews/planner-sheet.md row 5 (independent reader, 4 Dec 2026); https://www.medicare.gov/coverage/inpatient-rehabilitation-care read 4 Dec 2026",
+   "expected_tour_acquisition_value": "The levels guide is an entry page for families choosing a setting; a parent leaving hospital may go to an inpatient rehab facility, and the guide should say so.",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "commit on PR #173 with suites passing and quotecheck FOUND; reader check finished",
+   "status": "done",
+   "found_utc": "2026-12-04T00:55Z",
+   "result": "Commit 23b95e6 on claude/accuracy-20261204 (PR #173): levels-of-senior-care-explained now says rehab is often delivered in a skilled nursing setting and can also be given in an inpatient rehabilitation facility, quoting Medicare.gov's Inpatient rehabilitation care page, and links the live rehab-hospital-or-nursing-home-rehab-medicare guide; mirf added to Sources; reviewed date unchanged, library index unchanged. All suites pass; quotecheck 1/1 FOUND. Reader check ACQ-568.",
+   "sources": [
+    "https://www.medicare.gov/coverage/inpatient-rehabilitation-care"
+   ],
+   "deliverable": {
+    "type": "correction",
+    "ref": "23b95e6 (PR #173)"
+   },
+   "done_utc": "2026-12-04T00:56Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -15068,7 +15114,7 @@
   "picked": "ACQ-543 done, ACQ-544 done, ACQ-545 done, ACQ-546 done, ACQ-547 done, ACQ-548 done, ACQ-549 done, ACQ-550 done, ACQ-551 done, ACQ-552 done, ACQ-553 done, ACQ-554 ready",
   "why": "Worked: accuracy PR #173 (3 live Illinois guides brought to current HFS notices, all reader-verified); 6 study questions answered; stopped: context-full; resume: next session at once (ACQ-554 ready)"
  },
- "last_verified_action": "ACQ-565 done 2026-12-04T00:54Z: Commit 7ff0bcf on claude/senior-living-planner (PR #174): all four corrections as the packet words them, plus recommended additions 1 (when the 14 days begin),…",
+ "last_verified_action": "ACQ-567 done 2026-12-04T00:56Z: Commit 23b95e6 on claude/accuracy-20261204 (PR #173): levels-of-senior-care-explained now says rehab is often delivered in a skilled nursing setting and can al…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -15977,9 +16023,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf9B7NQcPM8ttPchyx",
-   "utc": "2026-12-04T00:54Z",
+   "utc": "2026-12-04T00:56Z",
    "since_utc": "2026-12-04T00:24Z",
-   "productive_min": 32,
+   "productive_min": 34,
    "deliverables": [
     "correction:710b5dd (PR #173)",
     "verification:ops/reviews/live/illinois-medicare-savings-program.md (710b5dd, PR #173)",
@@ -15993,7 +16039,8 @@
     "verification:ops/reviews/live/illinois-medicare-savings-program.md (120cbd1, PR #173)",
     "project:PJ08 build",
     "review_packet:ops/reviews/planner-sheet.md",
-    "correction:7ff0bcf (PR #174)"
+    "correction:7ff0bcf (PR #174)",
+    "correction:23b95e6 (PR #173)"
    ]
   },
   "monitor": {
