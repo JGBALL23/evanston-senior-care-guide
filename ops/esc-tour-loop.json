@@ -1040,7 +1040,7 @@
    "executor": "worker (research and preparation only)",
    "done_when": "the operator line is in the next package and, once counts arrive, post outcomes carry a member count and visitors per 1,000 members",
    "score": 4.0,
-   "status": "waiting_on_data",
+   "status": "ready",
    "priority": 2,
    "found_utc": "2026-12-03T19:37Z",
    "not_before_utc": "2026-12-04T05:00Z",
@@ -1125,7 +1125,7 @@
    "executor": "worker (research and preparation only)",
    "done_when": "the line is on the FOR THE OPERATOR line of the 4 Dec package, or dropped because the two files already match main",
    "priority": 2,
-   "status": "waiting_on_data",
+   "status": "ready",
    "found_utc": "2026-12-03T20:38Z",
    "not_before_utc": "2026-12-04T05:00Z",
    "note": "output is a FOR THE OPERATOR line, written at the 4 Dec cut (window 05:00-10:30 UTC)"
@@ -1171,6 +1171,21 @@
    "not_before": "28 days after the guide went live (3 Dec 2026)",
    "score": 8.0,
    "found_utc": "2026-12-03T20:52Z"
+  },
+  {
+   "id": "ACQ-585",
+   "task": "Cut the daily package",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "followup",
+   "key": "package:20261204",
+   "priority": 1,
+   "evidence": "daily package rule",
+   "expected_tour_acquisition_value": "one approval a day puts finished work in front of families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "controller/package and owner_review_needed rewritten; the pull request opened, updated or not needed",
+   "status": "ready",
+   "found_utc": "2026-12-04T05:00Z"
   }
  ],
  "completed": [
