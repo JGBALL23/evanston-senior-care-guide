@@ -16946,9 +16946,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSan4WE9RXMDciSXgqz",
-   "utc": "2026-12-04T09:35Z",
+   "utc": "2026-12-04T09:36Z",
    "since_utc": "2026-12-04T09:20Z",
-   "productive_min": 1
+   "productive_min": 2
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
@@ -23295,6 +23295,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T09:36Z",
+     "run": "cse_014eaiSan4WE9RXMDciSXgqz",
+     "key": "frontier-f766",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "skokie.org aging-parent FAQ and the Human Services senior pages found by search (reassurance calls, SHIP, Benefit Access, transport, archived NewSkokie ~2010) read 4 Dec 2026: case management by phone only, no published resource list taking outside guides. DROP; roster entry added. Note ops/strategy/F766-skokie-human-…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-04T09:35Z",
      "run": "cse_014eaiSan4WE9RXMDciSXgqz",
      "key": "frontier-f763",
@@ -24926,17 +24937,6 @@
      "candidates": 3,
      "added": 0,
      "result": "Read 4 Dec 2026 (13 pages): nm.org geriatrics and caregiver pages (internal content only, no Evanston/Skokie geriatrics site), mdvip.com North Shore listings (Wilmette and Glenview practices, membership form only; none in Winnetka), endeavorhealth.org geriatric, community-programs, memory-disorders and support-group p…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T02:55Z",
-     "run": "cse_014eaiSb9izFDjZfC258t3TN",
-     "key": "frontier-f627",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: ccrchicago.org home, mediation-services, programs-and-statistics (court, housing, youth, family/parenting; no elder or senior-housing program) -> DROP in growth.json orgs; mediationcouncilofillinois.org (no directory); mediate.com 403; one web search, no local elder mediator named. Private elder media…",
      "verdict": "watch"
     }
    ],
@@ -38867,6 +38867,23 @@
      "run": "cse_014eaiSan4WE9RXMDciSXgqz",
      "added": 0,
      "result": "Eli Schwartz's TechCrunch column, TechRadar feature, elischwartz.co blue-ocean SEO post and book page read 4 Dec 2026 via a summarizing fetch tool (SEL 403, productledseo.com paywalled). Medicare guide answers the yes/no at once but its first next step is the care-type quiz; cost and payment next steps sit ~70% down. Change blocked by the 28-day rule (#159 changed the next-step block 3 Dec) and PJ05 measurement from 5 Dec. WATCH, reopens 2 Jan 2027 or on PJ05's count. Note ops/strategy/F765-eli-schwartz-product-led-seo.md."
+    },
+    {
+     "id": "F766",
+     "priority": 2,
+     "lever": "company: Skokie Human Services",
+     "question": "LEARN. COMPANY (field not yet read in depth: Skokie's Human Services Department, the village office that serves residents 60 and over with case management). Walk its pages as an adult child in Skokie would: which publications, directories or bulletins does the department put in front of older residents, which outside organizations does it name, and does anything it publishes take outside resources?",
+     "evidence": "Skokie borders Evanston to the west; growth.json orgs has the Skokie Park District (Oakton Community Center) but not the village's Human Services Department (4 Dec 2026). Make read of 2 Dec 2026: 2461 impressions, 8 clicks. Addendum CLIENT ACQUISITION FIRST (3 Dec): no tour request.",
+     "output": "Verdict (act, watch, drop) with the roster entry; a proposal in ops/proposals only for an act (held by ready_stock_hold until it lifts).",
+     "why": "A village case-management office meets families at the moment care is being chosen; Skokie's is not on the roster.",
+     "status": "explored",
+     "added_utc": "2026-12-04T09:35Z",
+     "added_by": "cse_014eaiSan4WE9RXMDciSXgqz",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T09:36Z",
+     "run": "cse_014eaiSan4WE9RXMDciSXgqz",
+     "added": 0,
+     "result": "skokie.org aging-parent FAQ and the Human Services senior pages found by search (reassurance calls, SHIP, Benefit Access, transport, archived NewSkokie ~2010) read 4 Dec 2026: case management by phone only, no published resource list taking outside guides. DROP; roster entry added. Note ops/strategy/F766-skokie-human-services.md."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
@@ -40427,5 +40444,5 @@
    ]
   }
  },
- "next_discovery": "Next: a fresh session for study blocks (learning hours 13.9 of 16 used); 15:00Z ACQ-076, ACQ-514 and a project step; monitor 15:41Z; package cut 5 Dec 05:00Z. Waiting on Joseph: merge of #168 (holds #169-#180), citation hosts (ACQ-513/516/517/520), PRs #170/#175 for ACQ-524/596/598. Outreach drafts held (32 ready) until under 15 or 11 Dec."
+ "next_discovery": "Next: study blocks continue while learn hours have room (open new L questions; New Trier Township Agency Resource Directory is Cloudflare-blocked to worker sessions). 15:00Z ACQ-076, ACQ-514 and a project step; monitor 15:41Z; PJ01/PJ04 at the ~9 Dec Make read (then F761 review-date/citation fix). PR #181 (home link to nursing-homes-evanston) enters the 5 Dec package; #168 waits on Joseph."
 }
