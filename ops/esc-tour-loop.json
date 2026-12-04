@@ -16467,9 +16467,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScnwPemb9dCnGwfVvv",
-   "utc": "2026-12-04T02:44Z",
+   "utc": "2026-12-04T02:45Z",
    "since_utc": "2026-12-04T02:41Z",
-   "productive_min": 3
+   "productive_min": 4
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -22615,6 +22615,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-04T02:45Z",
+     "run": "cse_014eaiScnwPemb9dCnGwfVvv",
+     "key": "frontier-f618",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "4 Dec 2026: Levy Senior Center Fitness & Wellness page and the city's seasonal Fitness/SilverSneakers class PDFs (2024-25). Evanston's older-adult classes are run by Levy itself (route: its monthly eNewsletter, 847-448-8250), already a target and held with the municipal class (F601). No commercial gym route found. Dro…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-04T02:44Z",
      "run": "cse_014eaiScnwPemb9dCnGwfVvv",
      "key": "frontier-f617",
@@ -24239,17 +24250,6 @@
      "added": 0,
      "result": "3 Dec 2026: read nm.org Appointments page (curl; 'request an appointment' URLs 404): sorted by situation (new patient: schedule online without account or call a referral line; current patient: MyNM or call; immediate care; diagnostics by phone); no proxy-booking text; booking flow not opened. Our result step (app.js) …",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T20:05Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f480",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "3 Dec 2026: archive.pressthink.org essay (https and http) and pressthink.org gave no connection (curl 000); not retried another way; nothing read. The contribution idea is already map item L17a (owner), reinforced today by F464. Reopen when the essay can be read or with Joseph's answer on L17a. Note ops/strategy/F480-…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -35644,9 +35644,14 @@
      "evidence": "'silver' and 'gym' appear in no question (grep 4 Dec 2026); park-district senior pages were read for guides (F128), not for fitness classes as a referrer venue.",
      "output": "The note; venues with ACT, WATCH or DROP in growth.json orgs, or 'nothing to apply' with why.",
      "why": "Older adults who still exercise are the independent-living buyer the CLIENT ACQUISITION FIRST addendum names.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T02:42Z",
-     "added_by": "cse_014eaiScnwPemb9dCnGwfVvv"
+     "added_by": "cse_014eaiScnwPemb9dCnGwfVvv",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T02:45Z",
+     "run": "cse_014eaiScnwPemb9dCnGwfVvv",
+     "added": 0,
+     "result": "4 Dec 2026: Levy Senior Center Fitness & Wellness page and the city's seasonal Fitness/SilverSneakers class PDFs (2024-25). Evanston's older-adult classes are run by Levy itself (route: its monthly eNewsletter, 847-448-8250), already a target and held with the municipal class (F601). No commercial gym route found. Drop; reopens when the F601 hold lifts (then a Levy eNewsletter item). Note F618."
     },
     {
      "id": "F619",

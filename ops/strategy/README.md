@@ -250,3 +250,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F609 Catholic Charities senior care coordination: watch. Phone-only route; reopens on a care-coordination reply or an email route.
 - F616 (4 Dec 2026): Hormozi's own Warm Outreach Scripts PDF read whole; the warm one-to-one ask (P-WARM-DIRECT) already matches it but never reached Joseph's ONLY YOU line; flagged on map W1 for the 4 Dec package. Pressure scripts not applied.
 - F617 (4 Dec 2026): outpatient cardiac and pulmonary rehab (Endeavor, Northwestern): drop. Phone-only, no family resource list; hospital route already prepared as a call.
+- F618 (4 Dec 2026): older-adult fitness classes: drop. Evanston's are Levy Senior Center's own (existing target, class held under F601); no separate route.
