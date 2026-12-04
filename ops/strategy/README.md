@@ -266,3 +266,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F639 (4 Dec 2026): Evanston Community Media Center / public access TV: watch. The center no longer operates; the City's Channel 6 needs in-person resident membership and bars commercial web addresses; no bulletin or PSA route (Joseph-only steps in the note).
 - F635 (4 Dec 2026): Seniorly/CareScout independent living path: watch. Stage-based next steps spec; held by the 30-visitor conversion rule.
 - F638 (4 Dec 2026): moves management for referrers: act. Five-referrer cultivation plan in the note.
+- F640 link reclamation on local public senior pages: drop (2 dead links of ~170, neither replaceable by a guide). ops/strategy/F640-link-reclamation.md

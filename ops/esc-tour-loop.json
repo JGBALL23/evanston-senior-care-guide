@@ -16467,8 +16467,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScywBQNEReDn1Prush",
-   "utc": "2026-12-04T03:19Z",
-   "since_utc": "2026-12-04T03:17Z"
+   "utc": "2026-12-04T03:23Z",
+   "since_utc": "2026-12-04T03:17Z",
+   "productive_min": 5
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -22661,6 +22662,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T03:23Z",
+     "run": "cse_014eaiScywBQNEReDn1Prush",
+     "key": "frontier-f640",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "Read 4 Dec 2026 (curl, every outside link): City of Evanston Senior Resources, Senior Services and Dementia Friendly Evanston Resources; Northbrook Senior Housing Resources and Disability Resources; Morton Grove Family and Senior Services; EPL directory and Glenview senior pages (404). ~170 links: 2 dead (EPL memory c…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-04T03:15Z",
      "run": "cse_014eaiSavPJQcvTEEMvVtZL8",
      "key": "frontier-f638",
@@ -24285,17 +24297,6 @@
      "added": 0,
      "result": "3 Dec 2026: etsy.com/seller-handbook and its marketing category answered 403 to curl (browser agent) and to the web fetch tool; not retried another way. No article read, nothing applied. Watch: reopens when Etsy's Seller Handbook can be read from this environment (or the same advice is published by Etsy on another rea…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T20:28Z",
-     "run": "cse_014eaiSdbX5hV6nhVdpEYTtT",
-     "key": "frontier-f502",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "Read 3 Dec 2026 (curl): evanstonforever.org home and Grantees page; the 2026 Grant Slates PDF and 2025 ECF Grants PDF (pdftotext, all grantee names and descriptions). Grantees are youth, early childhood, housing/homelessness, reparations, arts, food (Evanston Community Fridges), Open Communities, Evanston Roundtable M…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -36062,9 +36063,14 @@
      "evidence": "grep of planner/frontier/questions on 4 Dec 2026 finds no question on this source. Addendum CLIENT ACQUISITION FIRST (4 Dec 2026): reach, referrers and links are the bottleneck (5 search clicks in 28 days, ~25 partner emails without a human reply, no tour request).",
      "output": "The note with the pages and links checked (curl status), and for each true case one prepared proposal for the operator in ops/proposals/ (at most three for this new class), or 'nothing to apply' with why.",
      "why": "A replacement for a dead link on a local public page is the one link request that does a webmaster a favour; local public links are what the guide lacks (LINKS, addendum of 4 Dec).",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T03:19Z",
-     "added_by": "cse_014eaiScywBQNEReDn1Prush"
+     "added_by": "cse_014eaiScywBQNEReDn1Prush",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T03:23Z",
+     "run": "cse_014eaiScywBQNEReDn1Prush",
+     "added": 0,
+     "result": "Read 4 Dec 2026 (curl, every outside link): City of Evanston Senior Resources, Senior Services and Dementia Friendly Evanston Resources; Northbrook Senior Housing Resources and Disability Resources; Morton Grove Family and Senior Services; EPL directory and Glenview senior pages (404). ~170 links: 2 dead (EPL memory cafe article on the City page; Glenkirk mission page on Northbrook's), both replaceable only by their own organizations' pages, not by a guide; 403/429 were bot blocks. No proposal. Note ops/strategy/F640-link-reclamation.md."
     },
     {
      "id": "F641",
