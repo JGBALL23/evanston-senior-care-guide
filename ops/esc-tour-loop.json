@@ -16946,9 +16946,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdWi7HHnNZwQi3Y3H2",
-   "utc": "2026-12-04T08:25Z",
+   "utc": "2026-12-04T08:26Z",
    "since_utc": "2026-12-04T08:18Z",
-   "productive_min": 7
+   "productive_min": 8,
+   "current": {
+    "what": "plan:demand",
+    "since_utc": "2026-12-04T08:26Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
@@ -22686,9 +22690,9 @@
     "plan_cooldown_hours": 24,
     "open_prs": [],
     "owner_open": 0,
-    "cooldown_until_utc": "2026-12-04T08:51Z",
-    "last_planned_utc": "2026-12-03T08:51Z",
-    "last_plan_result": "Demand plan 3 Dec 2026: read cloud.json Search Console queries (Make read 2 Dec, period 2-29 Nov, 40 queries): Medicare+assisted living cluster (covered by main's Medicare guide), VA caregiver queries (covered: PCAFC/PGCSS guides), advance directive/medical POA (covered), home-delivered meals (cove…"
+    "cooldown_until_utc": "2026-12-05T08:26Z",
+    "last_planned_utc": "2026-12-04T08:26Z",
+    "last_plan_result": "4 Dec 2026 08:27Z: DEMAND.md on drafts read (clone of drafts): ## Open already lists three topics (couples in assisted living or memory care, vision loss, home modifications), the cap, so no topic can be added. Build lane cooling until 18:04Z. Nothing passed."
    },
    {
     "id": "search",
@@ -22962,6 +22966,7 @@
    }
   ],
   "log": [
+   "2026-12-04T08:26Z demand +0: 4 Dec 2026 08:27Z: DEMAND.md on drafts read (clone of drafts): ## Open already lists three topics (couples in assisted living or memory care, vision loss, home…",
    "2026-12-04T08:00Z publish +0: 4 Dec 2026: compared every ops/reviews packet marked publish-ready with batch #169 (head fac1e7c) and package #168 branch claude/package-20261203-3: parent-liv…",
    "2026-12-04T07:50Z publish +1: 4 Dec 2026: drafts vs batch #169 (head 3e747bd): parent-living-alone-lonely-illinois is publish-ready after corrections with Corrections verified and not in th…",
    "2026-12-04T06:04Z build +0: 4 Dec 2026, same evidence as this session's asset-gaps sweep minutes earlier: DEMAND.md Open (couples with different care needs: sources only on ilga.gov, whic…",
@@ -23000,8 +23005,7 @@
    "2026-11-30T06:16Z build +1: Read 30 Nov 2026: guide slugs on drafts (51) and main, DEMAND.md Open (1 worker topic, ACQ-118, blocked on ilga.gov) and Done; live titles and descriptions of …",
    "2026-11-29T21:48Z publish +0: Read 29 Nov 2026 after ACQ-290: all 4 drafts pages not on main are now in publish batch #110 (cead112); no other packet waits for porting. Nothing to add.",
    "2026-11-29T21:42Z publish +1: Read 29 Nov 2026: drafts has 51 slugs, main 47; of the 4 not on main, 3 are already in open batch #110 and 1 (life-insurance-pay-for-assisted-living-illinois) …",
-   "2026-11-29T18:43Z build +0: Read 29 Nov 2026: Google autocomplete for 'reverse mortgage assisted living', 'when is it time for assisted living', 'moving parent to senior living', 'assiste…",
-   "2026-11-29T10:04Z demand +0: Planned 29 Nov 2026 from the demand-questions sweep run minutes earlier in this session (same evidence: public family questions and Make's 25 Nov Search Consol…"
+   "2026-11-29T18:43Z build +0: Read 29 Nov 2026: Google autocomplete for 'reverse mortgage assisted living', 'when is it time for assisted living', 'moving parent to senior living', 'assiste…"
   ],
   "budget_hours_per_day": 20,
   "budget_hours_per_week": 0,
@@ -23276,6 +23280,17 @@
    "exhausted_until_utc": "2026-12-04T19:59Z",
    "empty_streak": 1,
    "log": [
+    {
+     "utc": "2026-12-04T08:25Z",
+     "run": "cse_014eaiSdWi7HHnNZwQi3Y3H2",
+     "key": "frontier-f724",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "4 Dec 2026: Raskin's essay on Medium answered 403; the OpenView 'Great Pitches Start With Change' URL now lands on the firm's home page; one web search gave only secondary summaries. Primary source unread, so watch (LEARN rule). Idea noted: a dated-change opening (advance-directive registry 1 Jan 2027, 2027 Medicare f…",
+     "verdict": "watch"
+    },
     {
      "utc": "2026-12-04T08:25Z",
      "run": "cse_014eaiSdWi7HHnNZwQi3Y3H2",
@@ -24906,17 +24921,6 @@
      "added": 0,
      "result": "4 Dec 2026: read MIT AgeLab 'The Language of Caregiving' (Oct 2023, 363 CareHive panelists): just under a third reject the word caregiver; ask whether people 'help out' a parent. Checked 28 ready/banked post texts in growth.json: first sentences already address 'families helping a parent'; the two using 'caregiver' na…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T01:43Z",
-     "run": "cse_014eaiScjTXtCDZCKFBpGbaB",
-     "key": "frontier-f588",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "4 Dec 2026: read bluemoonestatesales.com Chicago North Shore page and its Senior Pro Partners page (seeks referral partnerships with senior professionals; route is a form and phone, no general address). Caring Transitions Chicago NWS (Evanston in area) is a move manager, class at its 3-proposal limit. Map item D-estat…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -38141,9 +38145,14 @@
      "evidence": "keyword search of ops/strategy and esc-tour-loop.json on 4 Dec 2026 finds 0 notes on this source. Addendum CLIENT ACQUISITION FIRST (3 Dec): ~25 partner emails without a human reply.",
      "output": "Note in ops/strategy/; one applied change or a verdict with the reason.",
      "why": "0 notes on this source; referrer emails get no human reply and every block must apply to referrers, buyer pages or links.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T08:21Z",
-     "added_by": "cse_014eaiSdWi7HHnNZwQi3Y3H2"
+     "added_by": "cse_014eaiSdWi7HHnNZwQi3Y3H2",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T08:25Z",
+     "run": "cse_014eaiSdWi7HHnNZwQi3Y3H2",
+     "added": 0,
+     "result": "4 Dec 2026: Raskin's essay on Medium answered 403; the OpenView 'Great Pitches Start With Change' URL now lands on the firm's home page; one web search gave only secondary summaries. Primary source unread, so watch (LEARN rule). Idea noted: a dated-change opening (advance-directive registry 1 Jan 2027, 2027 Medicare figures) would be a fourth PJ08 arm before any arm has eight sends. Reopen when the essay is readable and each arm has eight sends. Note ops/strategy/F724-raskin-strategic-narrative.md."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
