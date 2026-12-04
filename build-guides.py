@@ -10251,7 +10251,8 @@ GUIDES = [
                 "suburban Cook County, the Department&rsquo;s list names AgeOptions, "
                 "Inc., at 1-800-699-9043 (for the suburban Cook County area only) or "
                 "708-383-0258; for a parent in the City of Chicago, it names the "
-                "Chicago Department of Family and Support Services, 312-746-5682. If "
+                "Chicago Department of Family and Support Services, 312-746-5682. The "
+                "same list names the agency for every other part of Illinois. If "
                 "your parent lives in another state, the HelpLine page points to the "
                 "Eldercare Locator.</p>",
             ]),
@@ -10259,9 +10260,12 @@ GUIDES = [
                 "<p>Illinois Care Connections (ICC) &ldquo;provides technology and "
                 "assistive devices to older adults living in the community&rdquo;. "
                 "It is for people aged 60 or over who live in the community. The "
-                "Department says &ldquo;There are no income or asset "
-                "requirements&rdquo; and that &ldquo;Older adults who are socially "
-                "isolated are also eligible for ICC services.&rdquo; Among those it "
+                "Department says &ldquo;There are no income or asset requirements, "
+                "but the older adult must have a demonstrated cognitive, functional, "
+                "social, or psychological need that prevents them from functioning in "
+                "the home or completing tasks that they wish to accomplish.&rdquo; It "
+                "adds that &ldquo;Older adults who are socially isolated are also "
+                "eligible for ICC services.&rdquo; Among those it "
                 "says may benefit are people who &ldquo;Live alone and/or are "
                 "physically unable to leave the house for social activities.&rdquo;</p>",
                 "<p>The examples it lists include an iPad or Android tablet, a laptop, "
@@ -10298,8 +10302,10 @@ GUIDES = [
                 "pay towards them.</p>",
             ]),
             ("What Medicare covers that bears on it", [
-                "<p>Medicare Part B covers a depression screening once a year, and "
-                "your parent pays nothing if the provider accepts assignment. During "
+                "<p>Medicare Part B covers a depression screening once a year; in "
+                "Original Medicare, your parent pays nothing if the provider accepts "
+                "assignment. Medicare.gov&rsquo;s page does not say what a Medicare "
+                "Advantage plan charges, so a parent in one should ask the plan. During "
                 "it, Medicare.gov says, the doctor or other provider &ldquo;will ask "
                 "you questions to find out if you have depression.&rdquo; It must be "
                 "done in a primary care setting, such as a doctor&rsquo;s office, where "
@@ -10310,11 +10316,19 @@ GUIDES = [
                 "prevention plan, starting from a questionnaire called a &ldquo;Health "
                 "Risk Assessment.&rdquo; Medicare.gov says that specific health "
                 "concerns belong in a separate appointment, so that the visit stays "
-                "focused on prevention.</p>",
+                "focused on prevention. The first yearly visit cannot take place "
+                "within 12 months of enrolling in Part B or of the &ldquo;Welcome to "
+                "Medicare&rdquo; preventive visit. In Original Medicare your parent "
+                "pays nothing for it if the provider accepts assignment, and the Part "
+                "B deductible does not apply, though coinsurance or the deductible may "
+                "apply to extra tests or services done at the same visit that this "
+                "benefit does not cover; the page does not cover Medicare Advantage "
+                "plans.</p>",
                 "<p>Medicare.gov&rsquo;s depression screening page also says: "
                 "&ldquo;If you or someone you know is struggling or in crisis, call or "
                 "text 988, the free and confidential Suicide &amp; Crisis "
-                "Lifeline.&rdquo;</p>",
+                "Lifeline.&rdquo; The page says 988 answers 24 hours a day, 7 days a "
+                "week, and to call 911 in an immediate medical crisis.</p>",
             ]),
             ("Staying at home, or a move", [
                 "<p>None of the programmes above asks a parent to move. If the family is also wondering "
