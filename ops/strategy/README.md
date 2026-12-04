@@ -264,3 +264,5 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F636 (4 Dec 2026): physician liaison referral practice. act: five-step PJ08 follow-up plan in the note.
 - F637 (4 Dec 2026): AARP Illinois and North Shore chapters: act. No local chapter (F322 stands); AARP Illinois general address and Careversations caregiver workshops (Morton Grove, Nov 2026) fit; offer ops/proposals/aarp-illinois-who-to-call.md (em-1208x).
 - F639 (4 Dec 2026): Evanston Community Media Center / public access TV: watch. The center no longer operates; the City's Channel 6 needs in-person resident membership and bars commercial web addresses; no bulletin or PSA route (Joseph-only steps in the note).
+- F635 (4 Dec 2026): Seniorly/CareScout independent living path: watch. Stage-based next steps spec; held by the 30-visitor conversion rule.
+- F638 (4 Dec 2026): moves management for referrers: act. Five-referrer cultivation plan in the note.

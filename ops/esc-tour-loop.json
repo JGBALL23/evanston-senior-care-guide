@@ -16467,9 +16467,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSavPJQcvTEEMvVtZL8",
-   "utc": "2026-12-04T03:13Z",
+   "utc": "2026-12-04T03:15Z",
    "since_utc": "2026-12-04T03:05Z",
-   "productive_min": 4
+   "productive_min": 6
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -22651,6 +22651,28 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T03:15Z",
+     "run": "cse_014eaiSavPJQcvTEEMvVtZL8",
+     "key": "frontier-f638",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 5,
+     "added": 0,
+     "result": "Read 4 Dec 2026: AHP moves management definitions PDF, APRA Connections article, York College CUNY prospect-management page, University of Colorado slides, Academic Impressions slides (a SAGE chapter and a CASE page 403, not used). An email is an activity, not a move: PJ08 has ~25 activities and no move. Applied: a da…",
+     "verdict": "act"
+    },
+    {
+     "utc": "2026-12-04T03:15Z",
+     "run": "cse_014eaiSavPJQcvTEEMvVtZL8",
+     "key": "frontier-f635",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 4 Dec 2026 with curl, no form filled: seniorly.com (now redirects to CareScout), its how-it-works page, /independent-living/illinois/evanston, /advisors, /resources/what-is-independent-living. Mechanism: before asking for contact details, the path asks where the family is in its search and gives a different next …",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-04T03:13Z",
      "run": "cse_014eaiSavPJQcvTEEMvVtZL8",
      "key": "frontier-f639",
@@ -24263,28 +24285,6 @@
      "candidates": 0,
      "added": 0,
      "result": "Read 3 Dec 2026 (curl): evanstonforever.org home and Grantees page; the 2026 Grant Slates PDF and 2025 ECF Grants PDF (pdftotext, all grantee names and descriptions). Grantees are youth, early childhood, housing/homelessness, reparations, arts, food (Evanston Community Fridges), Open Communities, Evanston Roundtable M…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T20:27Z",
-     "run": "cse_014eaiSdbX5hV6nhVdpEYTtT",
-     "key": "frontier-f501",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "3 Dec 2026: heathbrothers.com/books/upstream/ read (publisher-style description only: 'problem blindness', the psychological forces that keep efforts downstream, one travel site preventing 20 million calls a year); the 1-page summary and resources sit behind heathbrothers.com member sign-in (/resources lists nothing f…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T20:27Z",
-     "run": "cse_014eaiSdbX5hV6nhVdpEYTtT",
-     "key": "frontier-f500",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026 (curl): thumbtack.com home and /how-it-works (help.thumbtack.com article served no text). Mechanisms: one box 'Describe your project or problem' in the customer's own words; directly under the button 'No calls or text until you message a pro' (control over contact); three steps Search, Chat, Hire. Comp…",
      "verdict": "drop"
     }
    ],
@@ -35967,9 +35967,14 @@
      "evidence": "grep of planner/frontier/questions on 4 Dec 2026 finds no question on this source. Addendum CLIENT ACQUISITION FIRST (4 Dec 2026): reach and referrers are the bottleneck (5 search clicks in 28 days, ~25 partner emails without a human reply, no tour request).",
      "output": "The note; one prepared change (a task, a post text or a fix PR within the day's limits), or 'nothing to apply' with why.",
      "why": "BUYER priority (independent living, life plan, downsizing): directories own the first results for these searches; only A Place for Mom (F599) has been walked.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T03:06Z",
-     "added_by": "cse_014eaiSavPJQcvTEEMvVtZL8"
+     "added_by": "cse_014eaiSavPJQcvTEEMvVtZL8",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T03:15Z",
+     "run": "cse_014eaiSavPJQcvTEEMvVtZL8",
+     "added": 0,
+     "result": "Read 4 Dec 2026 with curl, no form filled: seniorly.com (now redirects to CareScout), its how-it-works page, /independent-living/illinois/evanston, /advisors, /resources/what-is-independent-living. Mechanism: before asking for contact details, the path asks where the family is in its search and gives a different next step per stage; our independent-living guide offers only the tour request or the care-level quiz. Spec written (a 'where you are in this' section with three stage-based next steps; tour URL unchanged). WATCH: a conversion change, held by the rule that conversion changes wait for …"
     },
     {
      "id": "F636",
@@ -36013,9 +36018,14 @@
      "evidence": "grep of planner/frontier/questions on 4 Dec 2026 finds no question on this source. Addendum CLIENT ACQUISITION FIRST (4 Dec 2026): reach and referrers are the bottleneck (5 search clicks in 28 days, ~25 partner emails without a human reply, no tour request).",
      "output": "The note; one prepared sequence for the operator or a change to PJ08's next_step, or 'nothing to apply' with why.",
      "why": "PJ08 kill rule counts offers; ~25 one-off emails got no human reply.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T03:06Z",
-     "added_by": "cse_014eaiSavPJQcvTEEMvVtZL8"
+     "added_by": "cse_014eaiSavPJQcvTEEMvVtZL8",
+     "verdict": "act",
+     "explored_utc": "2026-12-04T03:15Z",
+     "run": "cse_014eaiSavPJQcvTEEMvVtZL8",
+     "added": 0,
+     "result": "Read 4 Dec 2026: AHP moves management definitions PDF, APRA Connections article, York College CUNY prospect-management page, University of Colorado slides, Academic Impressions slides (a SAGE chapter and a CASE page 403, not used). An email is an activity, not a move: PJ08 has ~25 activities and no move. Applied: a dated cultivation plan in the note for five referrers (Joy of Downsizing, Pestinger Law, Northwestern HR Senior & Adult Care, Open Communities, City of Evanston Senior Services), one follow-up each, City of Evanston's next step in person marked Joseph only. Next: follow-up texts fo…"
     },
     {
      "id": "F639",
