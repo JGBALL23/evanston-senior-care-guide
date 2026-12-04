@@ -1173,24 +1173,6 @@
    "found_utc": "2026-12-03T20:52Z"
   },
   {
-   "id": "ACQ-566",
-   "task": "Verify the corrections to the planner printable (commit 7ff0bcf on claude/senior-living-planner, PR #174)",
-   "workstream": "partnerships",
-   "lane": "partnerships",
-   "source": "followup",
-   "key": "verify:planner-sheet:7ff0bcf",
-   "priority": 1,
-   "evidence": "commit 7ff0bcf",
-   "expected_tour_acquisition_value": "quality gate before the planner is offered to referrers",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-04T00:54Z"
-  },
-  {
    "id": "ACQ-568",
    "task": "Verify the rehab-setting correction to levels-of-senior-care-explained (commit 23b95e6 on claude/accuracy-20261204, PR #173)",
    "workstream": "technical",
@@ -1207,6 +1189,42 @@
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
    "found_utc": "2026-12-04T00:56Z"
+  },
+  {
+   "id": "ACQ-570",
+   "task": "Verify the corrections to the planner printable (commit a82a92c on claude/senior-living-planner, PR #174)",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "followup",
+   "key": "verify:planner-sheet:a82a92c",
+   "priority": 1,
+   "evidence": "commit a82a92c",
+   "expected_tour_acquisition_value": "quality gate before the planner is offered to referrers",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-04T00:57Z"
+  },
+  {
+   "id": "ACQ-571",
+   "task": "Correct assisted-living-cost-illinois (live): its Supportive Living sentence offers the program to anyone for whom paying privately is not realistic and says it pays for care; HFS limits it to Medicaid-eligible people 65+ or 22-64 with a physical disability who would otherwise need nursing facility care, and the resident pays lodging and meals keeping $120 a month; one commit on accuracy PR #173 citing HFS, then one reader check",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "correct:assisted-living-cost-illinois:slp-scope",
+   "priority": 1,
+   "evidence": "ops/reviews/planner-sheet.md reader check of 7ff0bcf (4 Dec 2026), HFS Supportive Living Program page and Resident Fact Sheet",
+   "expected_tour_acquisition_value": "The cost guide is the site's top cost page; a family should not plan on a Medicaid route their parent does not qualify for.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "commit on PR #173 with suites passing and quotecheck FOUND; reader check finished",
+   "status": "ready",
+   "found_utc": "2026-12-04T00:57Z"
   }
  ],
  "completed": [
@@ -15104,6 +15122,55 @@
    },
    "done_utc": "2026-12-04T00:56Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-566",
+   "task": "Verify the corrections to the planner printable (commit 7ff0bcf on claude/senior-living-planner, PR #174)",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "followup",
+   "key": "verify:planner-sheet:7ff0bcf",
+   "priority": 1,
+   "evidence": "commit 7ff0bcf",
+   "expected_tour_acquisition_value": "quality gate before the planner is offered to referrers",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-04T00:54Z",
+   "result": "Reader agent (this session) checked 7ff0bcf: 8 of 9 changed sentences match their sources; reopened the new Supportive Living line (needs HFS eligibility: 65+, or 22-64 with a physical disability, who would otherwise need nursing facility care; resident pays lodging and meals keeping $120). Quotations checked: 0. Claims scope-checked: 9. Scope defects: 1. Corrections required: 1. Reopened. Side finding: assisted-living-cost-illinois carries the same unlimited Supportive Living sentence.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/planner-sheet.md (7ff0bcf)"
+   },
+   "done_utc": "2026-12-04T00:57Z"
+  },
+  {
+   "id": "ACQ-569",
+   "task": "Apply the reopened Supportive Living correction and the 14-day addition to the planner printable (PR #174) in one commit",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "followup",
+   "key": "correct:planner-sheet:slp-scope",
+   "priority": 1,
+   "evidence": "ops/reviews/planner-sheet.md",
+   "expected_tour_acquisition_value": "a planner referrers can hand out without a scope error",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit on PR #174, test and suites pass, one page",
+   "status": "done",
+   "found_utc": "2026-12-04T00:57Z",
+   "result": "Commit a82a92c on PR #174: the Supportive Living line now states HFS's eligibility and that the resident pays lodging and meals keeping $120 a month, as the move guide (now linked from section 2) prints; and 'No one can be required to move in before the 14 days end' as the life plan guide prints. One page; test_planner_pdf PASS; suites pass. Verify ACQ-570.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "a82a92c (PR #174)"
+   },
+   "done_utc": "2026-12-04T00:57Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -15114,7 +15181,7 @@
   "picked": "ACQ-543 done, ACQ-544 done, ACQ-545 done, ACQ-546 done, ACQ-547 done, ACQ-548 done, ACQ-549 done, ACQ-550 done, ACQ-551 done, ACQ-552 done, ACQ-553 done, ACQ-554 ready",
   "why": "Worked: accuracy PR #173 (3 live Illinois guides brought to current HFS notices, all reader-verified); 6 study questions answered; stopped: context-full; resume: next session at once (ACQ-554 ready)"
  },
- "last_verified_action": "ACQ-567 done 2026-12-04T00:56Z: Commit 23b95e6 on claude/accuracy-20261204 (PR #173): levels-of-senior-care-explained now says rehab is often delivered in a skilled nursing setting and can al…",
+ "last_verified_action": "ACQ-569 done 2026-12-04T00:57Z: Commit a82a92c on PR #174: the Supportive Living line now states HFS's eligibility and that the resident pays lodging and meals keeping $120 a month, as the mo…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -16023,9 +16090,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf9B7NQcPM8ttPchyx",
-   "utc": "2026-12-04T00:56Z",
+   "utc": "2026-12-04T00:57Z",
    "since_utc": "2026-12-04T00:24Z",
-   "productive_min": 34,
+   "productive_min": 35,
    "deliverables": [
     "correction:710b5dd (PR #173)",
     "verification:ops/reviews/live/illinois-medicare-savings-program.md (710b5dd, PR #173)",
@@ -16040,7 +16107,9 @@
     "project:PJ08 build",
     "review_packet:ops/reviews/planner-sheet.md",
     "correction:7ff0bcf (PR #174)",
-    "correction:23b95e6 (PR #173)"
+    "correction:23b95e6 (PR #173)",
+    "verification:ops/reviews/planner-sheet.md (7ff0bcf)",
+    "correction:a82a92c (PR #174)"
    ]
   },
   "monitor": {
