@@ -297,3 +297,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F694 (4 Dec 2026) teacher: Perry Marshall, 80/20 disqualify-first: act; PJ08 send order puts North Shore Village, Dwelling Spaces and Family Service of Glencoe ahead of state and chapter inboxes (ops/proposals/F694-80-20-send-order.md). ops/strategy/F694-marshall-80-20.md
 - F695 Rachitsky, first 1,000 users: drop. All seven routes are already in use or closed by rule; the source confirms S18 and F694 (focus on Facebook town groups).
 - F696 Caring Transitions (Evanston & Skokie, Northern Illinois): watch. Form and phone only, and the partner page asks for clients; both recorded in growth.json orgs as hold.
+- F697 Deerfield (Patty Turner Center, West Deerfield Township, Village): act. em-1211d prepared for the Patty Turner Center Social Services desk via the Park District's general inbox; the Township is on hold.
