@@ -17179,9 +17179,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeNTo7mbYE4rABvdnf",
-   "utc": "2026-12-04T17:01Z",
+   "utc": "2026-12-04T17:02Z",
    "since_utc": "2026-12-04T16:57Z",
-   "productive_min": 3
+   "productive_min": 4
   },
   "monitor": {
    "last_utc": "2026-12-04T15:00Z"
@@ -23477,6 +23477,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T17:02Z",
+     "run": "cse_014eaiSeNTo7mbYE4rABvdnf",
+     "key": "frontier-f865",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 3,
+     "added": 0,
+     "result": "Read 4 Dec 2026: skokielibrary.info home, /services/ and /community-resources with the Older Adults filter (curl): three local service providers with offices (Center of Concern, Meals on Wheels NEI, Skokie Park District), no online guides, no suggest-a-resource route; web search found only past Skokie library programs…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-04T17:01Z",
      "run": "cse_014eaiSeNTo7mbYE4rABvdnf",
      "key": "frontier-f862",
@@ -25112,17 +25123,6 @@
      "added": 0,
      "result": "4 Dec 2026: Senior Lifestyle's site walked with curl (home, Independent Living for Lisle Creek Estates, Complete Guide to Senior Housing, Lifestyle Quiz). The path is a zip finder, a level quiz, gated guide downloads (form with reCAPTCHA) and family-signed quotes. We have the quiz (assessment), free printables and L07…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T08:16Z",
-     "run": "cse_014eaiSdGYKC7CGWaeozQRaX",
-     "key": "frontier-f717",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "4 Dec 2026: web search found no Evanston, Skokie or Wilmette parish-nurse program; Advocate's Faith Community Nurse Ministry page read (free support network for metro Chicago faith community nurses that shares materials; role phone and a personal email). New since L20: one network route reaching many nurses. Not prepa…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -40746,9 +40746,14 @@
      "evidence": "Each library's own pages read this session; growth.json orgs (which libraries are already records).",
      "output": "growth.json orgs record with the route, or DROP with the reason.",
      "why": "Addendum CLIENT ACQUISITION FIRST (3) LINKS from local sites; a library resource page is a lasting, local, trusted link.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T16:59Z",
-     "added_by": "cse_014eaiSeNTo7mbYE4rABvdnf"
+     "added_by": "cse_014eaiSeNTo7mbYE4rABvdnf",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T17:02Z",
+     "run": "cse_014eaiSeNTo7mbYE4rABvdnf",
+     "added": 0,
+     "result": "Read 4 Dec 2026: skokielibrary.info home, /services/ and /community-resources with the Older Adults filter (curl): three local service providers with offices (Center of Concern, Meals on Wheels NEI, Skokie Park District), no online guides, no suggest-a-resource route; web search found only past Skokie library programs. Wilmette (F764) and Winnetka-Northfield (F769) libraries were already read and dropped on 4 Dec. Skokie added to growth.json orgs as DROP. No link route."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
