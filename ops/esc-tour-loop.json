@@ -17334,9 +17334,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSegAf9EyefZ9M7HRWh",
-   "utc": "2026-12-04T18:29Z",
+   "utc": "2026-12-04T18:31Z",
    "since_utc": "2026-12-04T18:26Z",
-   "productive_min": 2
+   "productive_min": 4
   },
   "monitor": {
    "last_utc": "2026-12-04T15:00Z"
@@ -23516,6 +23516,28 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T18:31Z",
+     "run": "cse_014eaiSegAf9EyefZ9M7HRWh",
+     "key": "frontier-f882",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 4 Dec 2026: PC(USA) Care Partner Toolkit (pcusa.org, June 2026 file, 44 pages, pdftotext). Its congregation quicksheet asks care teams to 'Place regular articles in your church newsletter about services/resources that can benefit persons who are caregiving' and to link families to the Area Agency on Aging; its su…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-04T18:31Z",
+     "run": "cse_014eaiSegAf9EyefZ9M7HRWh",
+     "key": "frontier-f881",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 3,
+     "added": 0,
+     "result": "Read 4 Dec 2026: kucchurch.org, kenilworthunion.org, winnetkacongregational.org and kenilworthil.gov give no connection from this environment (curl 000); one web search found no Kenilworth Union care page. villageofkenilworth.org answers 200 but is a generic informational WordPress site (home, park, history, beach pag…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-04T18:28Z",
      "run": "cse_014eaiSegAf9EyefZ9M7HRWh",
      "key": "frontier-f880",
@@ -25140,28 +25162,6 @@
      "added": 0,
      "result": "Read 4 Dec 2026: wintrust.com Plan for the future and its Jul 2023 attorneys-and-bankers estate article, wintrustwealth.com home, northerntrust.com Institute 'New Longevity and End-of-Life Care' (two other NT URLs 404). Both route every enquiry to contact forms or experts, publish no community-resource list or general…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T08:42Z",
-     "run": "cse_014eaiScp4Mw4gGRyzX58PRw",
-     "key": "frontier-f736",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "4 Dec 2026: theleanstartup.com/principles read. PJ08 already measures replies/placements/tagged visits with a 31 Dec pivot rule; gap is inventory (31 ready, 11 shipped, 0 human replies). Reading rule written into PJ08 log: ready drafts are not progress; at 20 shipped read before writing more of the same; pivot offer n…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T08:41Z",
-     "run": "cse_014eaiScp4Mw4gGRyzX58PRw",
-     "key": "frontier-f735",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "4 Dec 2026: stathanasius.org 403/429 to curl and web fetch (bot check); saintathanasius.org is an Arlington MA parish; one web search found only directory listings, no parish ministry page. Own pages unreadable, so watch; reopens when the site can be read or a clergy-class email gets a reply.",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -41058,6 +41058,40 @@
      "run": "cse_014eaiSegAf9EyefZ9M7HRWh",
      "added": 0,
      "result": "Read 4 Dec 2026: CDC STEADI feet and footwear fact sheet (full PDF), Evanston Foot & Ankle Clinic booking page, web results for podiatry in Evanston, Skokie, Wilmette, Glenview. Referrer class: drop (phone-only practices, no general address or resource list, as F844). Content: the falls guide lacks feet/footwear; source is cdc.gov, not an allowed host; watch until cdc.gov is allowed or a medicare.gov/illinois.gov page says the same. Note: ops/strategy/F880-podiatry-falls-route.md"
+    },
+    {
+     "id": "F881",
+     "priority": 3,
+     "lever": "links from local sites",
+     "question": "RECHECK F845 (watch): can Kenilworth Union Church's or Winnetka Congregational Church's care pages now be read, and does the Village of Kenilworth publish an older-adult resource page that could list the guide?",
+     "evidence": "kucchurch.org, winnetkacongregational.org, villageofkenilworth.org and kenilworthil.gov fetched today; one web search.",
+     "output": "Reopen F845 with an org record if a care page and route exist, otherwise keep watch.",
+     "why": "F845 left both churches watch until their sites can be read; Kenilworth is in the buyer segment named in the 4 Dec addendum.",
+     "status": "explored",
+     "added_utc": "2026-12-04T18:31Z",
+     "added_by": "cse_014eaiSegAf9EyefZ9M7HRWh",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T18:31Z",
+     "run": "cse_014eaiSegAf9EyefZ9M7HRWh",
+     "added": 0,
+     "result": "Read 4 Dec 2026: kucchurch.org, kenilworthunion.org, winnetkacongregational.org and kenilworthil.gov give no connection from this environment (curl 000); one web search found no Kenilworth Union care page. villageofkenilworth.org answers 200 but is a generic informational WordPress site (home, park, history, beach pages; no services, no contacts), not the village government: never cite or contact it. F845 stays watch until the church sites or kenilworthil.gov can be read."
+    },
+    {
+     "id": "F882",
+     "priority": 3,
+     "lever": "referrers (PJ08)",
+     "question": "TEACHER/PRACTICE: what does the PC(USA) Care Partner Toolkit (June 2026 edition) tell congregations to give caregiving families, and does our congregational outreach hand them what it asks for?",
+     "evidence": "pcusa.org Care Partner Toolkit PDF (44 pages), read today with pdftotext; growth.json ready and shipped congregational items.",
+     "output": "A change to the congregational proposal or bulletin item, or nothing to apply with the reason.",
+     "why": "Congregational care teams are a referrer kind the 4 Dec addendum names; two congregational emails shipped without reply, and no note has read a denomination's own guidance to its care teams.",
+     "status": "explored",
+     "added_utc": "2026-12-04T18:31Z",
+     "added_by": "cse_014eaiSegAf9EyefZ9M7HRWh",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T18:31Z",
+     "run": "cse_014eaiSegAf9EyefZ9M7HRWh",
+     "added": 0,
+     "result": "Read 4 Dec 2026: PC(USA) Care Partner Toolkit (pcusa.org, June 2026 file, 44 pages, pdftotext). Its congregation quicksheet asks care teams to 'Place regular articles in your church newsletter about services/resources that can benefit persons who are caregiving' and to link families to the Area Agency on Aging; its support-group topics start with 'When do you know when someone needs help/care?' and include 'Housing options'. Our outreach already hands a host exactly that: growth.json holds a ready bulletin/newsletter paragraph for any host, and two congregational emails shipped (no reply yet)…"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
