@@ -16372,9 +16372,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbSnuSjGrwUATYFrYj",
-   "utc": "2026-12-04T01:32Z",
+   "utc": "2026-12-04T01:34Z",
    "since_utc": "2026-12-04T01:27Z",
-   "productive_min": 2
+   "productive_min": 4
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -22433,6 +22433,39 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-04T01:34Z",
+     "run": "cse_014eaiSbSnuSjGrwUATYFrYj",
+     "key": "frontier-f585",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "4 Dec 2026: read sres.realtor Find an SRES (curl for the form; Playwright for results, Illinois + Evanston). Results ignored the city (Chicago, Lincolnwood, Deer Park, Cary, Evanston among the first six), several lacked the SRES designation, and each is an individual agent reachable only by phone or a contact form, no…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-04T01:33Z",
+     "run": "cse_014eaiSbSnuSjGrwUATYFrYj",
+     "key": "frontier-f584",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "4 Dec 2026: read matherlifeways.com/programs and its llms.txt with curl; search found only 2017-2020 Telephone Topics listings. Drop: the PARTNER WITH US route brings Mather's programs to other organizations (not a route for an outside resource); Mather operates senior living in Evanston and Wilmette, the market of th…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-04T01:33Z",
+     "run": "cse_014eaiSbSnuSjGrwUATYFrYj",
+     "key": "frontier-f583",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 12,
+     "added": 0,
+     "result": "4 Dec 2026: read Priestley and Carlson, Scorecard Marketing 2nd ed. (author's ScoreApp PDF), pp. 42-47: hook = a question about the reader's situation + number of questions + what they find out; the results page quantifies and gives a next step. Read the 12 ready or banked assessment post texts and the live assessment…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-04T01:32Z",
      "run": "cse_014eaiSbSnuSjGrwUATYFrYj",
      "key": "frontier-f582",
@@ -24040,39 +24073,6 @@
      "candidates": 1,
      "added": 0,
      "result": "3 Dec 2026: read lbfechicago.org home, Refer a Senior, Visiting Programs: serves people 70+ aging alone with limited family, in Chicago, Northwest Indiana, Kane and DuPage only; referral by phone/email/form (not used); no family resource list or suggestion route. Evanston is outside the area and its members are not ou…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T19:30Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f441",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "3 Dec 2026: read trustedadvisor.com Trust Equation page (Green's firm): credibility, reliability, intimacy over self-orientation, the strongest variable; people trust people, not institutions. Maister's own articles and the book not read. Checked ready post texts: each opens with the reader's situation and a checked f…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T19:30Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f440",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "3 Dec 2026: web search found no IRTA unit or NARFE chapter for Evanston or north Cook (other units: McHenry, DuPage; RTAC Chicago; a Skokie retired educators group only as a name). irtaonline.org (curl): related websites are government and pension sites only; no unit list, no aging resources, no suggestion route. narf…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T19:29Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f439",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "3 Dec 2026: read spreadablemedia.org and Jenkins's 2009 serialised white paper 'If It Doesn't Spread, It's Dead' (Parts One, Two, Six, Seven read; others skimmed): repurposing adds value; content spreads across communities when it serves a function in each; it must 'create worth' before someone gives it; aesthetic str…",
      "verdict": "drop"
     }
    ],
@@ -34874,9 +34874,14 @@
      "evidence": "The six-question assessment is the first screen of fb-wnk-1201 (inspect-log 3 Dec 2026); no note cites Priestley (grep 4 Dec 2026).",
      "output": "A note; one post text or email line changed, or 'nothing to apply' with the rule that stops it (the assessment itself is a site-wide file this worker may not edit).",
      "why": "The assessment is the site's quiz-style first step toward the tour form.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T01:30Z",
-     "added_by": "cse_014eaiSbSnuSjGrwUATYFrYj"
+     "added_by": "cse_014eaiSbSnuSjGrwUATYFrYj",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T01:33Z",
+     "run": "cse_014eaiSbSnuSjGrwUATYFrYj",
+     "added": 0,
+     "result": "4 Dec 2026: read Priestley and Carlson, Scorecard Marketing 2nd ed. (author's ScoreApp PDF), pp. 42-47: hook = a question about the reader's situation + number of questions + what they find out; the results page quantifies and gives a next step. Read the 12 ready or banked assessment post texts and the live assessment section: hooks already follow that shape. Not applied: a numeric score would overstate a care-level rule set and press families; the results page is a site-wide file. Nothing to apply; watch until a measured post shows tagged visitors not starting the assessment. Note ops/strate…"
     },
     {
      "id": "F584",
@@ -34886,9 +34891,14 @@
      "evidence": "Mather appears in our notes only as a community home page read under F49 and L03 (grep 4 Dec 2026); its program pages have not been read as a channel.",
      "output": "A verdict act (one prepared proposal in ops/proposals for the operator), watch or drop with why.",
      "why": "Addendum (1) PARTNERS: Evanston organizations that reach older adults and families.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T01:30Z",
-     "added_by": "cse_014eaiSbSnuSjGrwUATYFrYj"
+     "added_by": "cse_014eaiSbSnuSjGrwUATYFrYj",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T01:33Z",
+     "run": "cse_014eaiSbSnuSjGrwUATYFrYj",
+     "added": 0,
+     "result": "4 Dec 2026: read matherlifeways.com/programs and its llms.txt with curl; search found only 2017-2020 Telephone Topics listings. Drop: the PARTNER WITH US route brings Mather's programs to other organizations (not a route for an outside resource); Mather operates senior living in Evanston and Wilmette, the market of the author's employer, so an offer would read as a pitch; no current speaker route found. Note ops/strategy/F584-mather-programs.md."
     },
     {
      "id": "F585",
@@ -34898,9 +34908,14 @@
      "evidence": "F34 (real estate and downsizing) read agents' own pages and found no resource route; the SRES directory itself was not read (grep 4 Dec 2026).",
      "output": "A list (organizations only) or a drop with why.",
      "why": "Addendum (1) and (2): agents meet a family the month a parent's house is sold for a move.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T01:30Z",
-     "added_by": "cse_014eaiSbSnuSjGrwUATYFrYj"
+     "added_by": "cse_014eaiSbSnuSjGrwUATYFrYj",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T01:34Z",
+     "run": "cse_014eaiSbSnuSjGrwUATYFrYj",
+     "added": 0,
+     "result": "4 Dec 2026: read sres.realtor Find an SRES (curl for the form; Playwright for results, Illinois + Evanston). Results ignored the city (Chicago, Lincolnwood, Deer Park, Cary, Evanston among the first six), several lacked the SRES designation, and each is an individual agent reachable only by phone or a contact form, no published business email. Drop: no Evanston/North Shore list and no permitted route; individual agents' names stay out of the public repo. F34's reopen condition stands. Note ops/strategy/F585-sres-directory.md."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
