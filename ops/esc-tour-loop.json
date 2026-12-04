@@ -16237,10 +16237,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T11:31Z",
-  "event": "Make controller: completion of cse_014eaiScnpCojct6EnJRuXbJ",
-  "picked": "none",
-  "why": "Worked: six study blocks F821-F826 (2 watch, 4 drop), 2 roster records (69 orgs), audit of the tax-deduction guide (holds); stopped: no-worthwhile-work; resume: 15:00Z ACQ-076/ACQ-514, F334 15:30Z, F548 after #168 deploys"
+  "utc": "2026-12-04T11:37Z",
+  "event": "Make controller: completion of cse_014eaiSavXEnJE3RZwWoSGmq",
+  "picked": "none (frontier F827 watch, F828 drop, F829 watch)",
+  "why": "Worked: F827 watch (live axe scan refused by permission check), F828 drop (anchors clean), F829 watch; stopped: permission; resume: rendered live-page checks allowed, 13:15Z drafts window, 15:00Z ACQ-076/514 and project step"
  },
  "last_verified_action": "ACQ-608 done 2026-12-04T11:21Z: Two reader agents with fresh context checked PR #186: commit 977d73b (the illustration, six sentences: same scope as 210 ILCS 40/5(b) and 77 Ill. Adm. Code 396…",
  "last_stop": {
@@ -17167,15 +17167,71 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSb1nW7ED5z3UWGHj28",
-   "utc": "2026-12-04T11:37Z",
-   "since_utc": "2026-12-04T11:32Z",
-   "productive_min": 2
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSb1nW7ED5z3UWGHj28",
+    "start_utc": "2026-12-04T11:32Z",
+    "end_utc": "2026-12-04T11:37Z",
+    "launch": "completion of cse_014eaiSavXEnJE3RZwWoSGmq",
+    "outcome": "Worked: F827 watch (live axe scan refused by permission check), F828 drop (anchors clean), F829 watch; stopped: permission; resume: rendered live-page checks allowed, 13:15Z drafts window, 15:00Z ACQ-076/514 and project step",
+    "done": 0,
+    "changed": 2,
+    "tasks": "none (frontier F827 watch, F828 drop, F829 watch)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T15:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 14.6,
+    "budget_used_hours_7d": 22.5,
+    "productive_min": 2,
+    "deliverables": [],
+    "stop_reason": "permission",
+    "considered": "No ready task; plan, sweep, fallback (resting to 23:31Z), package (cut done, next 5 Dec 05:00Z) and projects not due; monitor not due (03:41Z). INSPECT rota: no row past its interval (I07, I01, I04, I08, I09 done 4 Dec; weekly rows 3 Dec). Live-page slots used for 4 Dec (#180, #183, #186); fix PRs 2 of 6 (#182, #185); new pages: drafts closed 10:45-13:15Z, DEMAND Open topics belong to the 6 AM routine (low-vision line 30 h old at 14:53Z); referrer drafts held by ready_stock_hold (32 ready). Frontier: 3 L questions added and answered; the rendered accessibility scan of every live page (axe-core in Playwright) was refused by the session's permission check, which also rules out F829's first-sc…",
+    "resume_when": "a session that can render live pages (F827, F829); 13:15Z drafts window for new pages; 2026-12-04T15:00Z ACQ-076/ACQ-514 recheck and project step; 15:41Z monitor",
+    "sweep_due_left": [],
+    "sessions_24h": 60,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 3,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f829",
+      "frontier-f828",
+      "frontier-f827"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSavXEnJE3RZwWoSGmq",
     "start_utc": "2026-12-04T11:23Z",
@@ -22690,64 +22746,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": false
-   },
-   {
-    "run": "cse_014eaiSauZSvzdRJBrQCwGVm",
-    "start_utc": "2026-12-02T19:12Z",
-    "end_utc": "2026-12-02T19:12Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: frontier F94 answered (drop: meals guide's first screen already answers eligibility in the state's terms); stopped: no-worthwhile-work within the near-full usage reserve; resume: 20:12Z planner/draft-review, 00:56Z discovery room",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none (frontier F94 drop)",
-    "next": "no",
-    "wake_minutes": 30,
-    "next_due_utc": "2026-12-02T20:12Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.9,
-    "budget_used_hours_7d": 14.6,
-    "productive_min": 1,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "frontier F94 answered (drop, note ops/strategy/F94); frontier list now empty; project PJ08 due but its step is measuring ref tags at a monitor (monitor not due, last 17:13Z) and an offer only after a reply: nothing new to measure; planner and sweep draft-review cooling until 20:12Z; fallback not due (no room); project discovery not due; package already cut today; usage 3.9 of 4.3 h in 24 h, discovery room returns 00:56Z; GSC payload read 25 Nov already recorded earlier",
-    "resume_when": "2026-12-02T20:12Z planner cooldown and draft-review sweep; 2026-12-03T00:56Z usage reserve room; 05:00Z package cut",
-    "sweep_due_left": [],
-    "sessions_24h": 19,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 1,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f94"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": false
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T11:31Z",
+   "written_utc": "2026-12-04T11:37Z",
    "eligible_now": 1,
    "next_due": [
     {
@@ -22809,7 +22811,7 @@
    "merged_utc": "2026-12-04T09:47Z",
    "merge_sha": "209f38e60"
   },
-  "next_discovery": "Next: 5 Dec 05:00Z package cut (PRs #185 home sources box and #186 life plan 14-day illustration, both reader-verified, plus #181-#184); 5 Dec 06:00Z ACQ-609; 15:00Z ACQ-076/ACQ-514 recheck and project step; 15:41Z monitor. Waiting on Joseph: decision A (Westminster Place phone number), L02a (reply time), citation hosts (alz.org, hud.gov/consumerfinance.gov, ageoptions.org, progresscil.org, ilhousingsearch.org, legalaidchicago.org).",
+  "next_discovery": "4 Dec 11:3xZ: this session's rendered accessibility scan of the live site (axe-core in Playwright) was refused by a permission check; F827/F829 wait for a session that can render live pages. Next: 5 Dec 05:00Z package cut (PRs #185 home sources box and #186 life plan 14-day illustration, both reader-verified, plus #181-#184); 5 Dec 06:00Z ACQ-609; 15:00Z ACQ-076/ACQ-514 recheck and project step; 15:41Z monitor. Waiting on Joseph: decision A (Westminster Place phone number), L02a (reply time), citation hosts (alz.org, hud.gov/consumerfinance.gov, ageoptions.org, progresscil.org, ilhousingsearch.org, legalaidchicago.org).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
