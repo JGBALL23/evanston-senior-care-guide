@@ -15493,10 +15493,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T02:05Z",
-  "event": "Make controller: completion of cse_014eaiSbXE3pjCqhHDVqXzMw",
-  "picked": "none (frontier F598 act, F599 watch, F600 watch, F601 watch, F602 drop, F603 watch)",
-  "why": "Worked: opened and answered six study questions F598-F603 (1 act: paste-ready bulletin line in em-1204e; 4 watch; 1 drop); stopped: no-worthwhile-work; resume: ACQ-444 03:00Z, package 05:00Z"
+  "utc": "2026-12-04T02:14Z",
+  "event": "Make controller: completion of cse_014eaiSemxuD9iWfmQrdHBya",
+  "picked": "ACQ-444 waiting_on_data",
+  "why": "Worked: ACQ-444 rechecked (IDPH list still unreadable, recheck 5 Dec); six studies F604-F609 (1 act: Age-Friendly Evanston plan line in Aging Well proposal); stopped: no-worthwhile-work; resume: monitor 04:44Z, package 05:00Z"
  },
  "last_verified_action": "ACQ-582 done 2026-12-04T01:42Z: Feasibility checked 4 Dec 2026, report on drafts 81c9613 (research/evanston-senior-care-by-the-numbers.md). CMS Provider Information (modified 1 Nov 2026) read…",
  "last_stop": {
@@ -16414,15 +16414,74 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSc5qcdHE5QZDf6kc12",
-   "utc": "2026-12-04T02:14Z",
-   "since_utc": "2026-12-04T02:06Z",
-   "productive_min": 6
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSc5qcdHE5QZDf6kc12",
+    "start_utc": "2026-12-04T02:06Z",
+    "end_utc": "2026-12-04T02:14Z",
+    "launch": "completion of cse_014eaiSemxuD9iWfmQrdHBya",
+    "outcome": "Worked: ACQ-444 rechecked (IDPH list still unreadable, recheck 5 Dec); six studies F604-F609 (1 act: Age-Friendly Evanston plan line in Aging Well proposal); stopped: no-worthwhile-work; resume: monitor 04:44Z, package 05:00Z",
+    "done": 0,
+    "changed": 3,
+    "tasks": "ACQ-444 waiting_on_data",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T04:44Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 12.7,
+    "budget_used_hours_7d": 23.2,
+    "productive_min": 6,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ACQ-444: IDPH lookup retried in Chromium (portal scripts 400, ERR_BLOCKED_BY_ORB), open data 2019, Chicago DFSS AL PDF is Chicago-only and answered 403 (header retry refused by permission check, not retried): needs supervisor Chrome. Ready queue empty; plan, sweeps, projects, project discovery not due; fallback resting until 13:55Z; package 05:00Z; monitor 04:44Z. Studies F604 findhelp drop, F605 DFSS drop, F606 Hopkins watch, F607 Mom Test watch (unreadable), F608 Age-Friendly Evanston act, F609 Catholic Charities watch. New sources checked and found already covered: Bing, IndexNow, journalist platforms, EPL directory (404, dropped 3 times). Outreach prep skipped: 20 email drafts and ~20 p…",
+    "resume_when": "monitor 04:44Z; daily package cut 05:00Z; ACQ-444 recheck 5 Dec 03:00Z or IDPH rows saved to ops/research/idph-evanston-al-2026-12.csv; a referrer reply or tagged visit",
+    "sweep_due_left": [],
+    "sessions_24h": 31,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 6,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f609",
+      "frontier-f608",
+      "frontier-f607",
+      "frontier-f606",
+      "frontier-f605",
+      "frontier-f604"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSemxuD9iWfmQrdHBya",
     "start_utc": "2026-12-04T01:56Z",
@@ -21740,68 +21799,12 @@
      "rechecks: ACQ-329"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSamNaDku8fucFuxeHP",
-    "start_utc": "2026-12-01T03:57Z",
-    "end_utc": "2026-12-01T04:06Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: monitor (0 genuine visitors counted, 0 tour requests, #104 merged) and ported the tax-deduction guide and quote checklist into publish batch #120 (now 3 guides); stopped: no-worthwhile-work; resume: package cut 05:00Z",
-    "done": 1,
-    "changed": 2,
-    "tasks": "ACQ-351 done",
-    "next": "no",
-    "wake_minutes": 30,
-    "next_due_utc": "2026-12-01T05:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.4,
-    "budget_used_hours_7d": 16.3,
-    "productive_min": 7,
-    "deliverables": [
-     "publish_pr:#120 4e7e675"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "monitor done; ready queue empty (ACQ-322 and the package cut not before 05:00Z; ACQ-325/329/331/332 at 06:00Z, ACQ-118/238/243/349/350 at 06:45Z); publish lane: ported the two verified drafts pages into #120 ahead of the publish-ready sweep (05:42Z); plan not due; sweeps cooling (publish-ready 05:42Z, asset-gaps 05:56Z); frontier: 0 open questions (21 answered 1 Dec 00:14-00:34Z); project discovery and projects not due; backlog discovery resting until 12:42Z; NEVER IDLE: live-page review PRs 3/3 for Chicago 30 Nov (#116, #117, #118), new pages 4/4 for Chicago 30 Nov, post texts planned to 10 Dec, 1 Dec referrer drafts already prepared",
-    "resume_when": "2026-12-01T05:00Z daily package cut (include #120 with 3 guides and #106/#109/#112 per ACQ-322); 06:00Z Chicago day resets the live-page and new-page caps",
-    "sweep_due_left": [],
-    "sessions_24h": 31,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T02:05Z",
+   "written_utc": "2026-12-04T02:14Z",
    "eligible_now": 1,
    "next_due": [
-    {
-     "utc": "2026-12-04T03:00Z",
-     "what": "ACQ-444"
-    },
     {
      "utc": "2026-12-04T04:44Z",
      "what": "monitor"
@@ -21821,6 +21824,10 @@
     {
      "utc": "2026-12-04T06:00Z",
      "what": "ACQ-420"
+    },
+    {
+     "utc": "2026-12-04T06:00Z",
+     "what": "ACQ-421"
     }
    ]
   },
@@ -36929,5 +36936,5 @@
    ]
   }
  },
- "next_discovery": "Next: ACQ-444 due 03:00Z, monitor 04:44Z, daily package cut from 05:00Z (this session opened no PR; em-1204e text changed in ops/proposals only). Waiting on the supervisor: citation-host decisions (ACQ-513/516/517/520). Planner PDF (PR #174) must be live before em-1205h, em-1207n/p/c/e/r and em-1208y are sent. Reopen F599 28 days after #167 is live; F600/F601 at the first referrer or municipal reply."
+ "next_discovery": "Next due: monitor 04:44Z and the daily package cut 05:00Z (PR #168 package; batch #169, accuracy #173, planner #174 among open PRs); ACQ-444 rechecks 5 Dec 03:00Z and still needs the IDPH assisted living rows from the supervising session's browser. Waiting on the operator: 20 email drafts and about 20 post texts are ready, including fb-nsh-1203 for the 7 Dec Medicare Open Enrollment deadline."
 }
