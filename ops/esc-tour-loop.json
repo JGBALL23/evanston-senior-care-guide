@@ -16372,7 +16372,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScqYQfqtZNFzfK5ufy",
-   "utc": "2026-12-04T01:24Z",
+   "utc": "2026-12-04T01:25Z",
    "since_utc": "2026-12-04T01:10Z",
    "productive_min": 9,
    "deliverables": [
@@ -22406,6 +22406,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-04T01:25Z",
+     "run": "cse_014eaiScqYQfqtZNFzfK5ufy",
+     "key": "frontier-f579",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "4 Dec 2026: Gmail read only: inbox/spam 1 day (6 threads, no human reply, no bounce), tour-inquiry 3 days (0), in:sent 2 days (12 threads, each one message; no new sends since 3 Dec 15:16Z). Applied: follow-ups em-1207e (ElderSmart) and em-1207r (Residential Home Health) for threads the F575 search missed. inspect-log…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-04T01:24Z",
      "run": "cse_014eaiScqYQfqtZNFzfK5ufy",
      "key": "frontier-f578",
@@ -24035,17 +24046,6 @@
      "candidates": 1,
      "added": 1,
      "result": "3 Dec 2026: read the abstract of Nunes and Dreze, 'The Endowed Progress Effect' (JCR 2006) on ideas.repec.org; full paper not read (USC copy: proxy tunnel closed twice; core.ac.uk 403). Live assessment (Playwright iPhone 13, ref=walk-1203f, nothing clicked) and app.js: question one shows '0% complete' right after the …",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T19:21Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f434",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 1,
-     "result": "3 Dec 2026: read nextstepincare.org (home with a 'caring for someone in a [setting] moving to ...' chooser; For Health Care Providers; What Do I Need: staff and family versions of one assessment; When Short Term Turns into Long Term). Our F357 block already sorts by family question; it lacks the rehab-to-long-stay tra…",
      "verdict": "act"
     }
    ],
@@ -34762,6 +34762,23 @@
      "run": "cse_014eaiScqYQfqtZNFzfK5ufy",
      "added": 0,
      "result": "4 Dec 2026: ALCA Find an Expert, 60201 within 10 miles (Playwright): 7 firms within 5 miles, 6 list Placement; 5 not in our records; Gmail and hash dup check clear. Applied: list ops/research/care-managers-alca-60201-2026-12-04.md (organizations only) with the order for proposals after a reply; FOR THE OPERATOR: Options for Aging hold (link defect) is cleared by the Gmail-window practice. No new text: class limit. Note ops/strategy/F578-aging-life-care-directory.md."
+    },
+    {
+     "id": "F579",
+     "priority": 3,
+     "lever": "inspect: replies and bounces, 4 Dec",
+     "question": "INSPECT (I07, replies, bounces, auto-replies; daily): the guide's inbox and spam for the last day, the tour-inquiry search for 3 days, and every outreach thread sent since 3 Dec: any human reply, bounce or new send? Apply what it finds the same session.",
+     "evidence": "INSPECT.md rota row 'Replies, bounces, auto-replies' (daily); last line in inspect-log 3 Dec 2026.",
+     "output": "inspect-log line; any reply recorded by hash, any broken route fixed in growth.json.",
+     "why": "A reply is the event the referrer channel is waiting for; missing one costs the relationship.",
+     "status": "explored",
+     "added_utc": "2026-12-04T01:25Z",
+     "added_by": "cse_014eaiScqYQfqtZNFzfK5ufy",
+     "verdict": "act",
+     "explored_utc": "2026-12-04T01:25Z",
+     "run": "cse_014eaiScqYQfqtZNFzfK5ufy",
+     "added": 0,
+     "result": "4 Dec 2026: Gmail read only: inbox/spam 1 day (6 threads, no human reply, no bounce), tour-inquiry 3 days (0), in:sent 2 days (12 threads, each one message; no new sends since 3 Dec 15:16Z). Applied: follow-ups em-1207e (ElderSmart) and em-1207r (Residential Home Health) for threads the F575 search missed. inspect-log line added."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",

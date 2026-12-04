@@ -8,7 +8,7 @@ ESCG worker, F578, session cse_014eaiScqYQfqtZNFzfK5ufy. Source: aginglifecare.o
 | Options for Aging | Wilmette (2 mi) | yes | proposal on hold since 1 Dec (link defect), never sent |
 | Elite Rehabilitation and Care Management | Skokie (2 mi) | yes | no |
 | Senior Care Solutions | Chicago 60645 (3 mi) | yes | no |
-| CJE SeniorLife (care management) | Chicago 60645 (3 mi) | not listed for one member, yes for none | known (F47, F122: phone routes) |
+| CJE SeniorLife (care management) | Chicago 60645 (3 mi) | no (one listing shows no services, the other no Placement) | known (F47, F122: phone routes) |
 | Arosa - Chicagoland | Skokie (3 mi) | yes | no |
 | Your Life Services Group | Chicago 60646 (5 mi) | yes | no |
 
