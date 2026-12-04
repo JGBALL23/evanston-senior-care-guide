@@ -16415,9 +16415,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSemxuD9iWfmQrdHBya",
-   "utc": "2026-12-04T02:03Z",
+   "utc": "2026-12-04T02:04Z",
    "since_utc": "2026-12-04T01:56Z",
-   "productive_min": 8
+   "productive_min": 10
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -22530,6 +22530,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T02:04Z",
+     "run": "cse_014eaiSemxuD9iWfmQrdHBya",
+     "key": "frontier-f603",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 4 Dec 2026 (curl, phone UA): viliving.com home, Vi at The Glen community home, how-pricing-works, events, contact. Path: small doors, contract type explained with refund options and a stay-at-home cost comparison, educational events before a visit, contact form with visit/brochure/question choice and a two-busine…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-04T02:03Z",
      "run": "cse_014eaiSemxuD9iWfmQrdHBya",
      "key": "frontier-f602",
@@ -24155,17 +24166,6 @@
      "candidates": 1,
      "added": 0,
      "result": "3 Dec 2026: read Stanford Guidelines for Web Credibility (Fogg 2002, ten guidelines). Live home and /sourcing/ meet 1, 3, 4, 7, 8, 9, 10; 2 partly (individual project); 5 fails most visibly: no email, mailto or contact page, only the tour form. Same gap as map item L17a (owner, Joseph). Also: home page says figures ve…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T19:49Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f463",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "3 Dec 2026: villageofwinnetka.org site map and search: no senior, aging, social-service or caregiver pages ('Resources' = two police policy PDFs); general 'Email the Village' only. winnetkacommunityhouse.org gave no connection (000; bare domain failed TLS, exit 60); not retried another way, not read. Nothing applied. …",
      "verdict": "watch"
     }
    ],
@@ -35306,9 +35306,14 @@
      "evidence": "The 4 Dec addendum names BUYER pages for independent living and life plan decisions on the North Shore; no note reads a North Shore life plan community's own visit path (grep 'Vi at' 4 Dec 2026: 0; Erickson F586 is national).",
      "output": "A note; one change for our independent-living or life plan pages' next step as a prepared item, or 'nothing to apply'.",
      "why": "Families weighing a life plan community on the North Shore are the ones who tour; the local norm for the first step is what they compare us with.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T01:57Z",
-     "added_by": "cse_014eaiSemxuD9iWfmQrdHBya"
+     "added_by": "cse_014eaiSemxuD9iWfmQrdHBya",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T02:04Z",
+     "run": "cse_014eaiSemxuD9iWfmQrdHBya",
+     "added": 0,
+     "result": "Read 4 Dec 2026 (curl, phone UA): viliving.com home, Vi at The Glen community home, how-pricing-works, events, contact. Path: small doors, contract type explained with refund options and a stay-at-home cost comparison, educational events before a visit, contact form with visit/brochure/question choice and a two-business-day reply. Ours: illinois-life-plan-contracts covers fees and refunds but not contract types; no GSC query on life plan, contract types or staying home (2 Dec read). Watch until DEMAND evidence; form changes excluded. Note ops/strategy/F603-vi-at-the-glen-visit-path.md."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
