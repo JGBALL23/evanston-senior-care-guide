@@ -1132,23 +1132,22 @@
    "note": "4 Dec 2026 (cse_014eaiScnpCojct6EnJRuXbJ): the 4 Dec Chicago-day live-page improvements are used (#180, #183, #186); work it from 5 Dec 06:00Z."
   },
   {
-   "id": "ACQ-610",
-   "task": "Build a guide on drafts from DEMAND.md Open (worker topic of 2026-12-03, open over 30 hours, not written by the 6 AM routine on 4 Dec): a parent losing their sight (macular degeneration, glaucoma, diabetic eye disease): what Original Medicare pays for (eye exams that Medicare covers, treatment, glasses after cataract surgery, low-vision aids and rehabilitation where a source says so), what the VA offers a veteran with low vision, and where an Illinois family near Evanston finds low-vision help (state vocational and older-blind services). Every claim from medicare.gov, cms.gov, va.gov or *.illinois.gov read today; no community named or ranked; standard bridge and tour shortcut; links only to live guides. The DEMAND.md line moves to Done in the build commit.",
+   "id": "ACQ-611",
+   "task": "Review parent-losing-sight-medicare-va-illinois under the review rules",
    "workstream": "build",
    "lane": "build",
-   "source": "plan",
-   "key": "build:parent-losing-sight-medicare-illinois",
-   "evidence": "DEMAND.md on drafts (read 4 Dec 2026): Open line added by the ESCG worker 2026-12-03 in da27aa3 (08:52Z), search autocomplete 2026-12-03 'does medicare cover low vision' (6 suggestions: devices, aids, glasses, rehabilitation, therapy, specialist); drafts and main build-guides.py read 4 Dec 2026: no guide mentions low vision; the 4 Dec 6 AM routine did not write it (drafts log), so Build (1)'s 30-hour exception applies.",
-   "expected_tour_acquisition_value": "Vision loss is a common reason a parent can no longer live alone safely; the guide reaches adult children at that decision with the home-care-or-assisted-living and independent living pages and the tour path one step away.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
+   "source": "followup",
+   "key": "review:parent-losing-sight-medicare-va-illinois",
+   "evidence": "build commit drafts 1f24ac2 (ACQ-610, cse_014eaiSeRAWa1xaXeybm4JHM)",
+   "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "Guide committed to drafts with ROUTINE.md Step 5's five checks passing and every quotation FOUND by the quotation checker; DEMAND.md Done line; review by an independent reader queued or done.",
-   "priority": 2,
-   "score": 3.0,
+   "done_when": "packet at ops/reviews/parent-losing-sight-medicare-va-illinois.md with its counts and verdict",
+   "priority": 1,
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
    "status": "ready",
-   "found_utc": "2026-12-04T17:58Z"
+   "found_utc": "2026-12-04T18:03Z"
   }
  ],
  "completed": [
@@ -16262,6 +16261,39 @@
    ],
    "done_utc": "2026-12-04T14:57Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-610",
+   "task": "Build a guide on drafts from DEMAND.md Open (worker topic of 2026-12-03, open over 30 hours, not written by the 6 AM routine on 4 Dec): a parent losing their sight (macular degeneration, glaucoma, diabetic eye disease): what Original Medicare pays for (eye exams that Medicare covers, treatment, glasses after cataract surgery, low-vision aids and rehabilitation where a source says so), what the VA offers a veteran with low vision, and where an Illinois family near Evanston finds low-vision help (state vocational and older-blind services). Every claim from medicare.gov, cms.gov, va.gov or *.illinois.gov read today; no community named or ranked; standard bridge and tour shortcut; links only to live guides. The DEMAND.md line moves to Done in the build commit.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:parent-losing-sight-medicare-illinois",
+   "evidence": "DEMAND.md on drafts (read 4 Dec 2026): Open line added by the ESCG worker 2026-12-03 in da27aa3 (08:52Z), search autocomplete 2026-12-03 'does medicare cover low vision' (6 suggestions: devices, aids, glasses, rehabilitation, therapy, specialist); drafts and main build-guides.py read 4 Dec 2026: no guide mentions low vision; the 4 Dec 6 AM routine did not write it (drafts log), so Build (1)'s 30-hour exception applies.",
+   "expected_tour_acquisition_value": "Vision loss is a common reason a parent can no longer live alone safely; the guide reaches adult children at that decision with the home-care-or-assisted-living and independent living pages and the tour path one step away.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "Guide committed to drafts with ROUTINE.md Step 5's five checks passing and every quotation FOUND by the quotation checker; DEMAND.md Done line; review by an independent reader queued or done.",
+   "priority": 2,
+   "score": 3.0,
+   "status": "done",
+   "found_utc": "2026-12-04T17:58Z",
+   "result": "Built guide parent-losing-sight-medicare-va-illinois on drafts (1f24ac2) from the DEMAND.md Open topic of 3 Dec (open over 30 h, not written by the 4 Dec routine): Original Medicare Part B coverage for diabetic retinopathy exams, glaucoma screenings, macular degeneration tests and treatment, cataract surgery and the one pair of glasses after it; what it does not cover (routine exams, most glasses; no Medicare.gov page read mentions low-vision aids, so no claim made); Medicare Advantage extras; VA eye care, eyeglass requirements, blind and low-vision rehabilitation and the Hines Blind Rehabilitation Center; Illinois IDHS/DRS Older Blind Program (55+). Links only to live guides. DEMAND.md line moved to Done in the same commit. Refused: a 'low-vision aids are not covered' claim (no Medicare.gov page states it), a 'nearest centre to Evanston' claim, and a staff contact named on the state grant listing.",
+   "sources": [
+    "medicare.gov/coverage: eye-exams-for-diabetes, glaucoma-screenings, macular-degeneration-tests-treatment, eye-exams-routine, eyeglasses-contact-lenses, cataract-surgery (read 4 Dec 2026)",
+    "va.gov vision-care, blind-low-vision-rehab-services, hines-va-blind-rehabilitation-center (read 4 Dec 2026)",
+    "omb.illinois.gov CSFA 444-30-0189 (read 4 Dec 2026)"
+   ],
+   "verdicts": "python build-guides.py ok (66 URLs); node test.js 669/669 passed; node check-guides.js 3962 passed, 0 failed; check-citations.sh all 183 citations resolve; check-mobile-nav.py SKIPPED (websockets missing); quotecheck 17/17 FOUND, 10 pages read",
+   "lesson": "IDHS family-facing pages sit on dhs.state.il.us, not an allowed host; the omb.illinois.gov GATA listing is the citable Illinois page for DRS programmes.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "drafts 1f24ac2"
+   },
+   "done_utc": "2026-12-04T18:03Z",
+   "minutes": 5
   }
  ],
  "blocked": [],
@@ -16272,7 +16304,7 @@
   "picked": "none",
   "why": "Worked: 2 study blocks (F866 Braun watch, F867 Kendal drop), 0 tasks; nothing else due. stopped: no-worthwhile-work; resume: 18:02Z sweeps publish-ready/asset-gaps"
  },
- "last_verified_action": "ACQ-514 done 2026-12-04T14:57Z: Added one bullet to the by-situation block in ops/proposals/for-professionals-by-situation.md for the rehab-to-long-stay transition: 'Rehab is ending and the f…",
+ "last_verified_action": "ACQ-610 done 2026-12-04T18:03Z: Built guide parent-losing-sight-medicare-va-illinois on drafts (1f24ac2) from the DEMAND.md Open topic of 3 Dec (open over 30 h, not written by the 4 Dec routi…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -17198,8 +17230,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeRAWa1xaXeybm4JHM",
-   "utc": "2026-12-04T17:58Z",
-   "since_utc": "2026-12-04T17:57Z"
+   "utc": "2026-12-04T18:03Z",
+   "since_utc": "2026-12-04T17:57Z",
+   "productive_min": 5,
+   "deliverables": [
+    "guide:drafts 1f24ac2"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-04T15:00Z"
@@ -22826,7 +22862,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [],
-    "owner_open": 4,
+    "owner_open": 1,
     "cooldown_until_utc": "",
     "last_planned_utc": "2026-12-04T17:58Z",
     "last_plan_result": "4 Dec 2026 18:0xZ: DEMAND.md Open on drafts re-read: the low-vision topic (added 3 Dec 08:52Z) is now over 30 hours open and the 4 Dec 6 AM routine did not write it, so it passed the gate as a worker build (ACQ-610). Stair-lift topic (added 4 Dec 06:16Z) is under 30 hours: the routine's. Couples to…",
