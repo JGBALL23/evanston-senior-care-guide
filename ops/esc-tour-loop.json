@@ -16024,10 +16024,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T09:50Z",
-  "event": "Make controller: completion of cse_014eaiSan4WE9RXMDciSXgqz",
-  "picked": "none ready; frontier F767 act, F768 drop, F769 watch, F770 watch, F771 act, F772 drop",
-  "why": "Worked: six studies F767-F772 (2 act, 2 watch, 2 drop): hospital call script opens with one question; IL buyer post P-HOUSEL-1204 banked; 6 roster entries; stopped: no-worthwhile-work; resume: next study block, 15:00Z ACQ-076/ACQ-514"
+  "utc": "2026-12-04T10:00Z",
+  "event": "Make controller: completion of cse_014eaiSdGyMbRTqvQ1uBEEmB",
+  "picked": "none ready; frontier F773 watch, F774 act, F775 drop, F776 watch, F777 watch, F778 drop",
+  "why": "Worked: six studies F773-F778 (1 act, 3 watch, 2 drop): 19 referrer email subjects cut to five words or fewer; stopped: no-worthwhile-work; resume: next study block, 15:00Z ACQ-076/ACQ-514"
  },
  "last_verified_action": "ACQ-601 done 2026-12-04T07:58Z: Ported parent-living-alone-lonely-illinois (drafts 2242f37; packet publish-ready after corrections, Corrections verified 4 Dec) into publish batch #169 as fac1…",
  "last_stop": {
@@ -16945,15 +16945,74 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeAyV41hgUC6gYHH14",
-   "utc": "2026-12-04T09:59Z",
-   "since_utc": "2026-12-04T09:51Z",
-   "productive_min": 9
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeAyV41hgUC6gYHH14",
+    "start_utc": "2026-12-04T09:51Z",
+    "end_utc": "2026-12-04T10:00Z",
+    "launch": "completion of cse_014eaiSdGyMbRTqvQ1uBEEmB",
+    "outcome": "Worked: six studies F773-F778 (1 act, 3 watch, 2 drop): 19 referrer email subjects cut to five words or fewer; stopped: no-worthwhile-work; resume: next study block, 15:00Z ACQ-076/ACQ-514",
+    "done": 0,
+    "changed": 8,
+    "tasks": "none ready; frontier F773 watch, F774 act, F775 drop, F776 watch, F777 watch, F778 drop",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T15:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 13.9,
+    "budget_used_hours_7d": 23.1,
+    "productive_min": 9,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "No ready tasks; no plan, sweep, monitor (15:41Z), package (cut done today, no recut due), project step (15:00Z) or project discovery due. Inspection rota: nothing past interval since the last session (post visibility fb-nsh-1203 due 5 Dec 15:13Z). Six L questions opened and answered: F773 Avidor Evanston (55+ line needs an allowed-host source: watch), F774 Dietrich PESO (act: 19 subjects shortened), F775 Covenant Northbrook (our buyer pages already do it: drop), F776 Drucker (own text unreadable: watch), F777 fertility first consult (evidence added to L02a reply-time decision: watch), F778 Dreeke (emails already lead with the recipient: drop).",
+    "resume_when": "next study block at once while learning hours have room; 15:00Z ACQ-076/ACQ-514 recheck and project step; 15:41Z monitor; 5 Dec 05:00Z package window",
+    "sweep_due_left": [],
+    "sessions_24h": 53,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 6,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f778",
+      "frontier-f777",
+      "frontier-f776",
+      "frontier-f775",
+      "frontier-f774",
+      "frontier-f773"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdGyMbRTqvQ1uBEEmB",
     "start_utc": "2026-12-04T09:37Z",
@@ -22389,118 +22448,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
-    "start_utc": "2026-12-02T05:41Z",
-    "end_utc": "2026-12-02T06:39Z",
-    "launch": "completion of cse_014eaiSf7sUzjxM5qn5CNqCg",
-    "outcome": "Worked: new guide (money runs out in Illinois assisted living) built, reader-reviewed, corrected, verified, ported as #148; package #143 now holds 10 PRs incl. #145-#148; 18 frontier answers; stopped: no-worthwhile-work; resume: 3 Dec 06:00Z live-page slots (ACQ-417/418/419)",
-    "done": 6,
-    "changed": 34,
-    "tasks": "ACQ-400 done (PR #145); ACQ-393 blocked (ilga.gov unreachable); ACQ-412 done (guide drafts 7e81a53); ACQ-413 done (review packet); ACQ-414 done (corrections 6babc78); ACQ-415 done (verified); ACQ-416 done (star-ratings branch verified); ACQ-417/418/419 waiting to 3 Dec; ACQ-420/421 waiting to 4 Dec",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-02T08:40Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 5.9,
-    "budget_used_hours_7d": 16.5,
-    "productive_min": 42,
-    "deliverables": [
-     "pr:#145",
-     "guide:drafts 7e81a53",
-     "project:PJ02 execute",
-     "review_packet:ops/reviews/assisted-living-money-runs-out-illinois.md",
-     "correction:drafts 6babc78",
-     "verification:ops/reviews/assisted-living-money-runs-out-illinois.md",
-     "verification:ops/reviews/live/check-illinois-inspection-records.md"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "plan build +1 (ACQ-412) and partnerships +0 at 05:44Z; site-health sweep clean (67 URLs 200, suites pass); project PJ02 step (em-1128a re-checked, plain text for operator, no connector draft per addendum); frontier F56-F85 answered (act: F56 PR #146, F62 PR #147, F68/F70/F74/F80/F81 queued live-page tasks, F69 EPL programme proposal prepared for Joseph; watch/drop the rest, many sources unreachable from here); fallback avenues: frontier, needs (SNAP in assisted living: sources not allowed/unreachable), channels (EPL calendar: no route); daily frontier cap 96 reached; 2 Dec live-page slots used (#145-#147) and 3 Dec slots filled; demand lane cooling until 09:45Z; draft-review and demand-ques…",
-    "resume_when": "2026-12-02T08:40Z draft-review sweep; 2026-12-03T06:00Z live-page slots for ACQ-417, ACQ-418, ACQ-419; Joseph's merge of #143",
-    "sweep_due_left": [],
-    "sessions_24h": 30,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 32,
-     "avenue_classes": [
-      "channels",
-      "frontier",
-      "needs"
-     ],
-     "tasks_added": 5,
-     "concluded": {
-      "utc": "2026-12-02T06:39Z",
-      "run": "cse_014eaiSbPiNUsSWJ2DuuJSq4",
-      "explorations": 32,
-      "avenue_classes": [
-       "channels",
-       "frontier",
-       "needs"
-      ],
-      "tasks_added": 5,
-      "skipped": null,
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f85",
-      "frontier-f84",
-      "frontier-f83",
-      "frontier-f82",
-      "frontier-f81",
-      "frontier-f80",
-      "frontier-f79",
-      "frontier-f77",
-      "frontier-f78",
-      "frontier-f76",
-      "frontier-f75",
-      "frontier-f74",
-      "frontier-f73",
-      "frontier-f72",
-      "frontier-f71",
-      "frontier-f70",
-      "frontier-f69",
-      "frontier-f68",
-      "frontier-f67",
-      "frontier-f66",
-      "frontier-f65",
-      "frontier-f64",
-      "frontier-f63",
-      "frontier-f62",
-      "frontier-f61",
-      "frontier-f60",
-      "frontier-f59",
-      "frontier-f58",
-      "frontier-f57",
-      "frontier-f56"
-     ],
-     "open_left": 6
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "next_work": [
-     "planning: build",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T09:50Z",
+   "written_utc": "2026-12-04T10:00Z",
    "eligible_now": 1,
    "next_due": [
     {
@@ -22562,7 +22513,7 @@
    "merged_utc": "2026-12-04T09:47Z",
    "merge_sha": "209f38e60"
   },
-  "next_discovery": "Next due 15:00Z: ACQ-076, ACQ-514 and a project step; package 5 Dec 05:00Z. Referrer roster preparation now outruns dispatch (about 30 ready drafts against 5 sends a day); the outreach operator is the constraint.",
+  "next_discovery": "Next: another study block (learning hours have room); 15:00Z ACQ-076/ACQ-514 recheck and project step; 15:41Z monitor. Waiting on Joseph: decision A (Westminster Place phone number) and L02a (reply time on the tour form).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
