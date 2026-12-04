@@ -4514,7 +4514,8 @@ GUIDES = [
                 "a decision. If your parent is turned down or disagrees with the "
                 "decision, the form says they have the right to a fair hearing, "
                 "which they can ask for by calling 1-800-435-0774 (TTY "
-                "1-877-734-7429) or by writing to that Chicago address.</p>",
+                "1-877-734-7429) or by writing to the department at 401 South "
+                "Clinton Street, 6th Floor, Chicago, IL 60607.</p>",
                 "<p>The Department on Aging's 2026 chart names a second route: it "
                 "tells applicants &ldquo;you can apply at: "
                 "https://abe.illinois.gov/,&rdquo; the state's online Application "
