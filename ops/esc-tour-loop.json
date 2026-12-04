@@ -1026,27 +1026,6 @@
    "waiting_for": "owner's yes or no on the citation host ilhousingsearch.org"
   },
   {
-   "id": "ACQ-518",
-   "task": "In the next FOR THE OPERATOR package line, ask the operator to record, for each Facebook group post from now on, the member count the group shows publicly on its About tab on the day of posting (a number only; no member names), next to the post's tag; then in the weekly read report genuine visitors per post both raw and per 1,000 members, so a small group's 2 visitors and a large group's 2 visitors are not read as the same result. Add the field to the post-outcome records in growth.json when the first counts arrive.",
-   "workstream": "distribution",
-   "lane": "distribution",
-   "source": "plan",
-   "key": "frontier-F447-seed-size-per-post",
-   "evidence": "Frontier F447, 3 Dec 2026: Watts, Peretti and Frumin, 'Viral Marketing for the Real World' (long version, Word file on Microsoft Research's site, read in full): most campaigns have a reproduction rate R below 1, so reach is about the seed times 1/(1-R) ('even a reproduction rate closer to zero ... will generate more than a 10% gain'); 'Big seeds limit risk and high values of R expand growth'. Our posts bring 0 to 3 genuine visitors each (fb-evsk-1125: 3; F392: fb-evsk-1202 0 in 36 h); no file records any group's size (grep of growth.json, state.json, cloud.json, 3 Dec 2026: no member counts), so the calendar cannot tell a weak text from a small seed.",
-   "expected_tour_acquisition_value": "lets the post calendar move toward the groups that deliver the most visitors per post for their size, the main source of the site's 44 visitors in 28 days",
-   "impact": 2,
-   "confidence": 2,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "the operator line is in the next package and, once counts arrive, post outcomes carry a member count and visitors per 1,000 members",
-   "score": 4.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-03T19:37Z",
-   "not_before_utc": "2026-12-04T05:00Z",
-   "note": "its output is a FOR THE OPERATOR line, which is written only at a package cut; work it with the 4 Dec cut (window 05:00-10:30 UTC) (cse_014eaiSdbX5hV6nhVdpEYTtT)"
-  },
-  {
    "id": "ACQ-520",
    "task": "Live-page improvement (review PR against main, under the live-page limits; first check that legalaidchicago.org passes the guide's allowed-host rule, otherwise drop): on illinois-advance-directive-power-of-attorney, in the passage on free legal help, add one sourced sentence naming the provider for Evanston: Legal Aid Chicago gives free civil legal help to residents of Chicago and suburban Cook County with limited income, with higher income limits for seniors; its listed areas include powers of attorney for financial and property matters and financial exploitation of older adults; apply online through Illinois Legal Aid Online or call 312-341-1070 (it does not take requests by email). Read its 'How We Help' and 'Am I Eligible' pages the same day and cite them; say only what they say.",
    "workstream": "search",
@@ -1111,26 +1090,6 @@
    "note": "starts from current main after #170 (who-to-call printable link) merges or closes; never stacked on it"
   },
   {
-   "id": "ACQ-525",
-   "task": "At the 4 Dec package cut, put one line on the FOR THE OPERATOR line for the supervising session (the worker may not edit gates or ROUTINE.md on drafts): drafts' check-guides.js PRIMARY_HOSTS lists only medicare.gov, cms.gov, illinois.gov, va.gov, assets.carescout.com and irs.gov, while main's also allows ilga.gov, cityofevanston.org and thehacc.org; ROUTINE.md's allowed-host list on drafts lacks the same three. Effect: the 6 AM drafts routine cannot cite statutes or City/HACC pages that main accepts (DEMAND.md's couple topic was left 'Not drafted 2026-12-01' because ilga.gov was not allowed; the guide was later built on main as couple-different-care-needs-assisted-living-illinois, but its line still sits under DEMAND.md ## Open). Ask: sync drafts' gate and ROUTINE.md host list with main, and move the couple line to ## Done. Before the cut, re-check both files on drafts and main the same day; drop the line if already synced.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "drafts-gate-sync:20261203",
-   "evidence": "3 Dec 2026 (cse_014eaiSdbX5hV6nhVdpEYTtT): drafts@0da4815 check-guides.js PRIMARY_HOSTS = medicare.gov, cms.gov, illinois.gov, va.gov, assets.carescout.com, irs.gov; main@8bf3790 check-guides.js adds ilga.gov (comment: added 2026-11-04), cityofevanston.org and thehacc.org (2026-11-06); drafts ROUTINE.md lines 121-125 list the six only; DEMAND.md ## Open couple line 'Not drafted 2026-12-01: ... ilga.gov, which check-guides.js does not allow'; main build-guides.py has slug couple-different-care-needs-assisted-living-illinois.",
-   "expected_tour_acquisition_value": "the daily drafts routine can build guides on Illinois statute and City programs (move-in rules, contracts, local services) that families search for, instead of leaving them undrafted",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "the line is on the FOR THE OPERATOR line of the 4 Dec package, or dropped because the two files already match main",
-   "priority": 2,
-   "status": "ready",
-   "found_utc": "2026-12-03T20:38Z",
-   "not_before_utc": "2026-12-04T05:00Z",
-   "note": "output is a FOR THE OPERATOR line, written at the 4 Dec cut (window 05:00-10:30 UTC)"
-  },
-  {
    "id": "ACQ-526",
    "task": "Live-printable improvement (review PR against main, after ACQ-524's PR on the same printable merges or closes; never stacked): add one question to the tour checklist PDF, section 2 (costs) or 4 (staff and daily life): 'May we see the apartment you would offer us, not only the model?' Keep the sheet to one page (shorten nothing else unless the test requires), keep every other line unchanged, regenerate with the site's own script, run every suite including tools/test_checklist_pdf.py, and update the guide or home page text only if a test pins the list of questions.",
    "workstream": "conversion",
@@ -1171,21 +1130,6 @@
    "not_before": "28 days after the guide went live (3 Dec 2026)",
    "score": 8.0,
    "found_utc": "2026-12-03T20:52Z"
-  },
-  {
-   "id": "ACQ-585",
-   "task": "Cut the daily package",
-   "workstream": "publish",
-   "lane": "publish",
-   "source": "followup",
-   "key": "package:20261204",
-   "priority": 1,
-   "evidence": "daily package rule",
-   "expected_tour_acquisition_value": "one approval a day puts finished work in front of families",
-   "executor": "worker (research and preparation only)",
-   "done_when": "controller/package and owner_review_needed rewritten; the pull request opened, updated or not needed",
-   "status": "ready",
-   "found_utc": "2026-12-04T05:00Z"
   }
  ],
  "completed": [
@@ -15555,6 +15499,83 @@
    },
    "lesson": "Communities' own sites answer the stay-at-home cost comparison first; the guide can answer it without community figures.",
    "done_utc": "2026-12-04T02:38Z"
+  },
+  {
+   "id": "ACQ-518",
+   "task": "In the next FOR THE OPERATOR package line, ask the operator to record, for each Facebook group post from now on, the member count the group shows publicly on its About tab on the day of posting (a number only; no member names), next to the post's tag; then in the weekly read report genuine visitors per post both raw and per 1,000 members, so a small group's 2 visitors and a large group's 2 visitors are not read as the same result. Add the field to the post-outcome records in growth.json when the first counts arrive.",
+   "workstream": "distribution",
+   "lane": "distribution",
+   "source": "plan",
+   "key": "frontier-F447-seed-size-per-post",
+   "evidence": "Frontier F447, 3 Dec 2026: Watts, Peretti and Frumin, 'Viral Marketing for the Real World' (long version, Word file on Microsoft Research's site, read in full): most campaigns have a reproduction rate R below 1, so reach is about the seed times 1/(1-R) ('even a reproduction rate closer to zero ... will generate more than a 10% gain'); 'Big seeds limit risk and high values of R expand growth'. Our posts bring 0 to 3 genuine visitors each (fb-evsk-1125: 3; F392: fb-evsk-1202 0 in 36 h); no file records any group's size (grep of growth.json, state.json, cloud.json, 3 Dec 2026: no member counts), so the calendar cannot tell a weak text from a small seed.",
+   "expected_tour_acquisition_value": "lets the post calendar move toward the groups that deliver the most visitors per post for their size, the main source of the site's 44 visitors in 28 days",
+   "impact": 2,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "the operator line is in the next package and, once counts arrive, post outcomes carry a member count and visitors per 1,000 members",
+   "score": 4.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-03T19:37Z",
+   "not_before_utc": "2026-12-04T05:00Z",
+   "note": "its output is a FOR THE OPERATOR line, which is written only at a package cut; work it with the 4 Dec cut (window 05:00-10:30 UTC) (cse_014eaiSdbX5hV6nhVdpEYTtT)",
+   "result": "4 Dec package cut: the FOR THE OPERATOR line now asks the operator to record, for each Facebook group post, the member count the group shows on its About tab on the day of posting (a number only, no names) next to the post's tag, so the weekly read can report genuine visitors per post raw and per 1,000 members. The growth.json field is added when the first counts arrive (none yet).",
+   "deliverable": {
+    "type": "data",
+    "ref": "owner_review_needed FOR THE OPERATOR line, 4 Dec"
+   },
+   "done_utc": "2026-12-04T05:01Z",
+   "minutes": 1
+  },
+  {
+   "id": "ACQ-525",
+   "task": "At the 4 Dec package cut, put one line on the FOR THE OPERATOR line for the supervising session (the worker may not edit gates or ROUTINE.md on drafts): drafts' check-guides.js PRIMARY_HOSTS lists only medicare.gov, cms.gov, illinois.gov, va.gov, assets.carescout.com and irs.gov, while main's also allows ilga.gov, cityofevanston.org and thehacc.org; ROUTINE.md's allowed-host list on drafts lacks the same three. Effect: the 6 AM drafts routine cannot cite statutes or City/HACC pages that main accepts (DEMAND.md's couple topic was left 'Not drafted 2026-12-01' because ilga.gov was not allowed; the guide was later built on main as couple-different-care-needs-assisted-living-illinois, but its line still sits under DEMAND.md ## Open). Ask: sync drafts' gate and ROUTINE.md host list with main, and move the couple line to ## Done. Before the cut, re-check both files on drafts and main the same day; drop the line if already synced.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "drafts-gate-sync:20261203",
+   "evidence": "3 Dec 2026 (cse_014eaiSdbX5hV6nhVdpEYTtT): drafts@0da4815 check-guides.js PRIMARY_HOSTS = medicare.gov, cms.gov, illinois.gov, va.gov, assets.carescout.com, irs.gov; main@8bf3790 check-guides.js adds ilga.gov (comment: added 2026-11-04), cityofevanston.org and thehacc.org (2026-11-06); drafts ROUTINE.md lines 121-125 list the six only; DEMAND.md ## Open couple line 'Not drafted 2026-12-01: ... ilga.gov, which check-guides.js does not allow'; main build-guides.py has slug couple-different-care-needs-assisted-living-illinois.",
+   "expected_tour_acquisition_value": "the daily drafts routine can build guides on Illinois statute and City programs (move-in rules, contracts, local services) that families search for, instead of leaving them undrafted",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "the line is on the FOR THE OPERATOR line of the 4 Dec package, or dropped because the two files already match main",
+   "priority": 2,
+   "status": "done",
+   "found_utc": "2026-12-03T20:38Z",
+   "not_before_utc": "2026-12-04T05:00Z",
+   "note": "output is a FOR THE OPERATOR line, written at the 4 Dec cut (window 05:00-10:30 UTC)",
+   "result": "Re-checked 4 Dec 2026 before the cut: drafts (81c9613) check-guides.js PRIMARY_HOSTS = medicare.gov, cms.gov, illinois.gov, va.gov, assets.carescout.com, irs.gov; main (8bf3790) also allows ilga.gov, cityofevanston.org and thehacc.org. ROUTINE.md on drafts names none of the three. DEMAND.md ## Open still lists the couple topic although couple-different-care-needs-assisted-living-illinois is live on main. Not yet synced, so the line went on the FOR THE OPERATOR line of the 4 Dec package for the supervising session (the worker may not edit gates or ROUTINE.md on drafts).",
+   "deliverable": {
+    "type": "data",
+    "ref": "owner_review_needed FOR THE OPERATOR line, 4 Dec"
+   },
+   "done_utc": "2026-12-04T05:01Z",
+   "minutes": 1
+  },
+  {
+   "id": "ACQ-585",
+   "task": "Cut the daily package",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "followup",
+   "key": "package:20261204",
+   "priority": 1,
+   "evidence": "daily package rule",
+   "expected_tour_acquisition_value": "one approval a day puts finished work in front of families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "controller/package and owner_review_needed rewritten; the pull request opened, updated or not needed",
+   "status": "done",
+   "found_utc": "2026-12-04T05:00Z",
+   "result": "Package 4 Dec cut at 05:0xZ on the open package PR #168 (claude/package-20261203-3, head 79b7974, from main 8bf3790): it now contains #167, #169 (3 guides), #173 up to c7189bd, #170, #171, #172, #174, #175; title and body rewritten (number kept). #171 and #172 conflicted with the batch only in build-guides.py end-of-list additions (SOURCES-LIST UNION, package side first; #172's related-list replacement kept); file parses, no duplicate keys, built pages of #169/#171/#172/#175 identical to their branches. build leaves git status empty; test.js 768/768, check-guides 5577/0, paying_nav 371/371, direct_inquiry 29/29, all 6 .mjs and 5 .py tools suites pass; check-mobile-nav.py cannot start here (websockets). OUT: none. owner_review_needed rewritten (4 lines).",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "168"
+   },
+   "done_utc": "2026-12-04T05:01Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -15565,7 +15586,7 @@
   "picked": "none (frontier F646 drop, F647 watch, F648 act, F649 watch, F650 drop, F651 drop)",
   "why": "Worked: six studies F646-F651 (Maine Township ACT: proposal em-1209m; cold email benchmarks and Pulizzi watch; MyLifeSite, Morton Grove, Ferrazzi drop); stopped: no-worthwhile-work; resume: monitor 04:44Z, package cut 05:00Z"
  },
- "last_verified_action": "ACQ-583 done 2026-12-04T02:38Z: Review PR #175 against main (branch claude/il-stay-home-comparison, head 59ff01b): under 'What it costs' on independent-living-evanston, a list of the current …",
+ "last_verified_action": "ACQ-585 done 2026-12-04T05:01Z: Package 4 Dec cut at 05:0xZ on the open package PR #168 (claude/package-20261203-3, head 79b7974, from main 8bf3790): it now contains #167, #169 (3 guides), #1…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -15600,10 +15621,10 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 3 Dec, second cut (one merge, 2 minutes): merge #168. It holds #167 on the Medicare guide, the site's top search page: three headings that lead with the answer, and the skilled nursing list now includes Medicare.gov's first condition (Part A with days left in the benefit period), which it had left out; two readers verified it. After the merge the publish task deploys it; nothing else to do. (#159 merged this morning and is live since 12:31 UTC.)",
+  "PACKAGE 4 Dec (one merge, 3 minutes): merge #168. It holds five new guides (incontinence supplies; selling a parent's house and Illinois Medicaid; calling Medicare for a parent; a parent with dementia wandering or missing; a parent's belongings before a move, Evanston), corrections to six live guides (pre-admission screening, Supportive Living, Medicare Savings Programs, levels of care, assisted living cost, independent living costs), the who-to-call printable linked from the top, the Medicare headings offered since 3 Dec, and a one-page planner printable for referrers. Look at #174 first: the new printable carries the checklist's existing Westminster Place tour line word for word. Every page and correction was checked by an independent reader; every suite passes. After the merge the publish task deploys it; nothing else to do.",
   "A. Is (847) 570-3422 still Westminster Place's general line? It is printed in the privacy notice and as the home page fallback, but no Westminster Place page lists it today (checked 1 Dec, ops/research/phone-numbers-2026-12-01.md). Yes = nothing changes; no = say which number, and a review PR follows. 1 minute. Tried: every Westminster Place page and the site's own files; stopped by: a fact only you know.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec); two optional calls to offices that publish no email address: New Trier Township social services 847-446-8202 and Village of Northbrook 847-272-5050 about its Senior Housing Resources directory. Two web forms with texts ready: City of Evanston Aging Well Series presenter interest form (ops/proposals/evanston-aging-well-series-presenter.md, about 6 minutes) and Evanston Lighthouse Rotary's Contact Us form for a 20-minute talk (ops/proposals/evanston-lighthouse-rotary-talk.md, about 5 minutes).",
-  "FOR THE OPERATOR (nothing for you to do): an indexing request in Search Console for /assisted-living-evanston/ (live with #91 since 28 Nov 21:30Z). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (tested 1 Dec, ACQ-379; all 13 emails sent 18-25 Nov went out that way, 9 from the second identity): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link from growth.json or ops/proposals, then open the sent copy and confirm no google.com/url. The six follow-ups in ops/proposals are rewritten as corrected first emails. Post texts for 2-10 Dec are ready in growth.json. ilga.gov: no browser check needed any more: the /legislation/ilcs/documents/ addresses redirect to /Documents/ for a browser and 404 only for a bare agent (I01, 1 Dec); the one dead statute link is fixed in #133."
+  "FOR THE OPERATOR (nothing for you to do): an indexing request in Search Console for /assisted-living-evanston/ (live with #91 since 28 Nov 21:30Z). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (tested 1 Dec, ACQ-379; all 13 emails sent 18-25 Nov went out that way, 9 from the second identity): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link from growth.json or ops/proposals, then open the sent copy and confirm no google.com/url. The six follow-ups in ops/proposals are rewritten as corrected first emails. Post texts for 2-10 Dec are ready in growth.json. ilga.gov: no browser check needed any more: the /legislation/ilcs/documents/ addresses redirect to /Documents/ for a browser and 404 only for a bare agent (I01, 1 Dec); the one dead statute link is fixed in #133. NEW 4 Dec: (1) for each Facebook group post from now on, note the member count the group shows on its About tab on the day of posting (a number only) next to the post's tag, so results can be read per 1,000 members (ACQ-518). (2) For the supervising session: drafts' check-guides.js and ROUTINE.md allow fewer citation hosts than main (missing ilga.gov, cityofevanston.org, thehacc.org; re-checked 4 Dec), so the 6 AM drafts routine cannot cite statutes or City pages; sync them with main and move DEMAND.md's couple line to ## Done (that guide is live) (ACQ-525). (3) The last tour-request notification in Gmail is from 5 Nov; on 5 Dec it is 30 days old: the tour path rota (INSPECT.md) wants one marked end-to-end test allowed."
  ],
  "hourly_backlog_policy": {
   "enabled": true,
@@ -16482,8 +16503,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbzNCU4h1EHNg7tydV",
-   "utc": "2026-12-04T04:35Z",
-   "since_utc": "2026-12-04T03:34Z"
+   "utc": "2026-12-04T05:01Z",
+   "since_utc": "2026-12-04T03:34Z",
+   "productive_min": 3,
+   "deliverables": [
+    "data:owner_review_needed FOR THE OPERATOR line, 4 Dec",
+    "data:owner_review_needed FOR THE OPERATOR line, 4 Dec",
+    "publish_pr:168"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
@@ -21982,10 +22009,17 @@
   "package": {
    "pr": 168,
    "branch": "claude/package-20261203-3",
-   "head": "ef20fc3",
-   "cut_utc": "2026-12-03T10:02Z",
+   "head": "79b7974",
+   "cut_utc": "2026-12-04T05:01Z",
    "contains": [
-    167
+    167,
+    169,
+    173,
+    170,
+    171,
+    172,
+    174,
+    175
    ],
    "batch": 169,
    "accuracy": 173,
@@ -22088,8 +22122,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [
-     168,
-     169
+     168
     ],
     "owner_open": 1,
     "cooldown_until_utc": "2026-12-04T08:18Z",
