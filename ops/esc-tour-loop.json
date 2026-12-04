@@ -17179,7 +17179,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf9FpfkjLajgk2jQZM",
-   "utc": "2026-12-04T15:15Z",
+   "utc": "2026-12-04T15:31Z",
    "since_utc": "2026-12-04T15:09Z",
    "productive_min": 3
   },
@@ -23482,6 +23482,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T15:31Z",
+     "run": "cse_014eaiSf9FpfkjLajgk2jQZM",
+     "key": "frontier-f334",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "Read 4 Dec 2026: the live tagged landing of fb-nsh-1203 on an iPhone 13 viewport (Playwright) and the page text (curl). Clean, as F665 found this morning: 200, tag kept, no errors, H1 and SHIP number on the first screen. The page does not repeat the 7 Dec deadline the post states; it delivers the SHIP help the post of…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-04T15:15Z",
      "run": "cse_014eaiSf9FpfkjLajgk2jQZM",
      "key": "frontier-f859",
@@ -25116,17 +25127,6 @@
      "candidates": 1,
      "added": 0,
      "result": "4 Dec 2026: two Jeb Blount articles read on salesgravy.com (Giving Up Too Soon; Stand Out in a Noisy World). About 8 touches, more than one channel, each touch adding something. Our follow-up already adds new value (F575) and F694 already returns sends to follow-ups if all tiers are at 0. A third touch needs the owner…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T08:13Z",
-     "run": "cse_014eaiSdGYKC7CGWaeozQRaX",
-     "key": "frontier-f713",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "4 Dec 2026: Brookdale Healthcare Professionals page and its 10-page clinician guide 'Beyond the Amenities' read on brookdale.com. Sorting by situation is already applied (F357). New: clinical tour questions (nurse on site, medication system, reassessment schedule, hospice partnership, psychotropic policy) that our one…",
      "verdict": "watch"
     }
    ],
@@ -31725,10 +31725,15 @@
      "evidence": "INSPECT.md rota row 'Post links: each post the day after'; growth.json P-1203-OEP ready from 3 Dec 15:08Z.",
      "output": "inspect-log line; a broken landing fixed as a small review PR.",
      "why": "A post whose landing does not deliver its promise wastes the one channel that brings visitors.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T10:42Z",
      "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
-     "not_before_utc": "2026-12-04T15:30Z"
+     "not_before_utc": "2026-12-04T15:30Z",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T15:31Z",
+     "run": "cse_014eaiSf9FpfkjLajgk2jQZM",
+     "added": 0,
+     "result": "Read 4 Dec 2026: the live tagged landing of fb-nsh-1203 on an iPhone 13 viewport (Playwright) and the page text (curl). Clean, as F665 found this morning: 200, tag kept, no errors, H1 and SHIP number on the first screen. The page does not repeat the 7 Dec deadline the post states; it delivers the SHIP help the post offers. inspect-log line added; post visibility check due 5 Dec 15:13Z."
     },
     {
      "id": "F335",
