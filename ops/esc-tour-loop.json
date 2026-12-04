@@ -16467,8 +16467,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaW2LqzV31H1P9GL7T",
-   "utc": "2026-12-04T02:56Z",
-   "since_utc": "2026-12-04T02:56Z"
+   "utc": "2026-12-04T03:02Z",
+   "since_utc": "2026-12-04T02:56Z",
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -22639,6 +22640,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T03:01Z",
+     "run": "cse_014eaiSaW2LqzV31H1P9GL7T",
+     "key": "frontier-f631",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 3,
+     "added": 0,
+     "result": "Read 4 Dec 2026 (13 pages): nm.org geriatrics and caregiver pages (internal content only, no Evanston/Skokie geriatrics site), mdvip.com North Shore listings (Wilmette and Glenview practices, membership form only; none in Winnetka), endeavorhealth.org geriatric, community-programs, memory-disorders and support-group p…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-04T02:55Z",
      "run": "cse_014eaiSb9izFDjZfC258t3TN",
      "key": "frontier-f627",
@@ -24263,17 +24275,6 @@
      "added": 0,
      "result": "Read 3 Dec 2026: Pew Local News Fact Sheet (14 Apr 2026; survey 8-14 Dec 2025) age table, and Pew 'Americans' Changing Relationship With Local News' (7 May 2024) overview and ch. 3. 65+: local TV 78%, radio 54%, local orgs 43%, daily papers 42%, newsletters 40%, FB groups/Nextdoor 40%, local govt 39%. 7 channels compa…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T20:11Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f489",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "3 Dec 2026: mayoclinic.org home and two caregiver articles (assisted living; caregiver stress) answered 403; not retried another way; nothing read or applied. Reopen when the articles can be read. Note ops/strategy/F489-mayo-caregiver-pages.md.",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -35872,9 +35873,14 @@
      "evidence": "grep of ops/strategy, ops/research and growth.json on 4 Dec 2026 finds no note on this source. Addendum CLIENT ACQUISITION FIRST (4 Dec 2026): reach and referrers are the bottleneck (5 search clicks in 28 days, ~25 partner emails without a human reply, no tour request).",
      "output": "The note; verdicts in growth.json orgs, or 'nothing to apply' with why.",
      "why": "A geriatrician is often the first to tell a family that living alone is no longer safe.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T02:58Z",
-     "added_by": "cse_014eaiSaW2LqzV31H1P9GL7T"
+     "added_by": "cse_014eaiSaW2LqzV31H1P9GL7T",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T03:01Z",
+     "run": "cse_014eaiSaW2LqzV31H1P9GL7T",
+     "added": 0,
+     "result": "Read 4 Dec 2026 (13 pages): nm.org geriatrics and caregiver pages (internal content only, no Evanston/Skokie geriatrics site), mdvip.com North Shore listings (Wilmette and Glenview practices, membership form only; none in Winnetka), endeavorhealth.org geriatric, community-programs, memory-disorders and support-group pages (outside links and a findhelp search, no general address). Endeavor WATCH in growth.json orgs; MDVIP and Northwestern DROP (no route). Note ops/strategy/F631-geriatric-primary-care.md"
     },
     {
      "id": "F632",
