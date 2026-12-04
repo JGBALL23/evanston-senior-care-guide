@@ -34,3 +34,4 @@ Lesson: "local lists hold no outside guides" was true of the libraries read on 2
 | Family Service of Glencoe | site did not answer again | - | - | not judged |
 
 Sweep result: of 19 organizations, one list fits and is now asked for (NSSC), two hold outside sites on narrower topics (AgeOptions fraud links, Highland Park dementia links: watch), two could not be read from this session.
+| Family Service of Glencoe (read 4 Dec 2026, F610) | no: Resources & Events holds its own blog, events and newsletters; Information and Referrals is a call-or-email referral service, not a list | no | referrals by phone or its general info address | DROP for lists; it stays a referrer (Senior Housing Program case management includes help moving to other housing; dementia caregiver group) |

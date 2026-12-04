@@ -16416,7 +16416,8 @@
   "lock": {
    "holder": "cse_014eaiSeA2RgjKDakMkVF11M",
    "utc": "2026-12-04T02:18Z",
-   "since_utc": "2026-12-04T02:15Z"
+   "since_utc": "2026-12-04T02:15Z",
+   "productive_min": 2
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -22549,6 +22550,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T02:19Z",
+     "run": "cse_014eaiSeA2RgjKDakMkVF11M",
+     "key": "frontier-f610",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 3,
+     "added": 0,
+     "result": "4 Dec 2026: familyserviceofglencoe.org senior-services, dementia, information-and-referrals, resources, contact (curl); village site 403, library unreachable. FSG is Glencoe's referrer (Senior Housing Program incl. help moving to other housing; dementia caregiver group); no outside-sites list. Found the corrected FSG …",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-04T02:14Z",
      "run": "cse_014eaiSc5qcdHE5QZDf6kc12",
      "key": "frontier-f609",
@@ -24175,17 +24187,6 @@
      "added": 0,
      "result": "3 Dec 2026: read epl.org library-cards FAQ and Books on Wheels page (curl): volunteers deliver books, movies or music to Evanston residents of any age with illness or disability; anyone may sign someone up by web form; staff reply within 5 business days; nothing on inserts, flyers or resource lists. F204's board rule …",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T19:56Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f470",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "3 Dec 2026: ahrq.gov PEMAT pages (pemat.html, pemat-p.html) answered 403; not retried another way; no scoring done. Reopen when the PEMAT-P item list can be read from AHRQ or an AHRQ-published PDF. Note ops/strategy/F470-ahrq-pemat.md.",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -35444,9 +35445,14 @@
      "evidence": "PJ08 aims at 100 Evanston and North Shore referrers (addendum of 4 Dec 2026); no frontier question names Glencoe (grep of planner/frontier/questions, 4 Dec 2026).",
      "output": "A referrer row with route and fit for growth.json and, where a route exists, one prepared email proposal under ops/proposals/, or a drop with why.",
      "why": "Client acquisition first (owner, 3 Dec 2026): every North Shore office that can hand out the sheet is reach.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T02:18Z",
-     "added_by": "cse_014eaiSeA2RgjKDakMkVF11M"
+     "added_by": "cse_014eaiSeA2RgjKDakMkVF11M",
+     "verdict": "act",
+     "explored_utc": "2026-12-04T02:19Z",
+     "run": "cse_014eaiSeA2RgjKDakMkVF11M",
+     "added": 0,
+     "result": "4 Dec 2026: familyserviceofglencoe.org senior-services, dementia, information-and-referrals, resources, contact (curl); village site 403, library unreachable. FSG is Glencoe's referrer (Senior Housing Program incl. help moving to other housing; dementia caregiver group); no outside-sites list. Found the corrected FSG re-send (em-1130y, proposal of 30 Nov/1 Dec) never entered growth.json ready; added it for the operator. Note F610."
     },
     {
      "id": "F611",
