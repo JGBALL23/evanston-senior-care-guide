@@ -47,3 +47,11 @@ Every number printed on main's _dist pages (38 distinct) was looked up on the of
 - 37 of 38 numbers are printed today on an official page that the same guide cites. Hours lines checked with them: Illinois Senior HelpLine 8:30 to 5 (helpline page), Levy Senior Center Mon-Fri 8:30 a.m. to 8 p.m. (Levy page).
 - 847-570-3422, Westminster Place 'General Inquiries' (privacy notice; home page fallback line in app.js; pinned in test.js): not found on presbyterianliving.org today. Its Westminster Place location and contact pages list 847-492-2800 (with the address), Independent Living Sales 847-570-3310, Assisted Living & Memory Care Sales 847-866-1615 and Skilled Nursing Admissions 847-492-7780; the last three equal the team lines in app.js. The general number is how Westminster Place is presented, sits in the privacy notice and is pinned by a test: not the worker's to change. One question for Joseph (map item I08a).
 
+
+## Addendum 4 Dec 2026 (F669, worker cse_014eaiSbgrjukaSffrFNQw38): whose number 847-570-3422 is
+
+- presbyterianliving.org/our-locations/ten-twenty-grove/ (title "Senior Living In Evanston, IL | Ten Twenty Grove Apartments", read 4 Dec 2026 with a web fetch; curl gets 403) prints "(847) 570-3422" after "Phone Directory" in its header and "847-570-3422" in its footer. Ten Twenty Grove is a different Presbyterian Living community (1020 Grove St, Evanston).
+- presbyterianliving.org/our-locations/westminster-place/contact/ (read 4 Dec 2026), the page app.js names as its source, lists four lines: Independent Living Concierge 847-492-2800, Independent Living Sales 847-570-3310, Assisted Living & Memory Care Sales 847-866-1615, Skilled Nursing Admissions 847-492-7780. "General Inquiries" and 847-570-3422 do not appear. The footer repeats 847-492-2800.
+- A third-party listing (local.dailyherald.com, read 4 Dec 2026) also files 847-570-3422 under "Presbyterian Homes - Ten Twenty Grove".
+- Where main 8bf3790 prints it: app.js WP_GENERAL (the fallback line shown when the assessment cannot route to a team), privacy.html line 242, and four assertions in test.js (998, 1006, 1196, 2041).
+- Not changed by the worker: the privacy notice, how Westminster Place is presented and the tests that pin them are the owner's (procedure ROLE AND LIMITS). Decision A in owner_review_needed now carries this evidence.
