@@ -16415,9 +16415,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbXE3pjCqhHDVqXzMw",
-   "utc": "2026-12-04T01:53Z",
+   "utc": "2026-12-04T01:54Z",
    "since_utc": "2026-12-04T01:46Z",
-   "productive_min": 8
+   "productive_min": 10
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -22505,6 +22505,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-04T01:54Z",
+     "run": "cse_014eaiSbXE3pjCqhHDVqXzMw",
+     "key": "frontier-f597",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "4 Dec 2026: atriaseniorliving.com/faq answered 403 to a web fetch; a headless-browser read was refused by a permission check (not retried). Only a search-result pointer seen, not used as a source. Watch: unreadable; reopen when a permitted route can read Atria's FAQ and financial planning pages. Note F597-atria-answer…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-04T01:53Z",
      "run": "cse_014eaiSbXE3pjCqhHDVqXzMw",
      "key": "frontier-f596",
@@ -24133,17 +24144,6 @@
      "added": 0,
      "result": "3 Dec 2026: heathbrothers.com Decisive page read (description only; the four steps are not described there). Its free resources ('Decisive: Chapter 1', 'Six Simple Questions That Yield Better Decisions') require registering a name and email; no account created, not read. Nothing assessed or applied. Reopen when an ung…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T19:42Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f455",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "3 Dec 2026: read raw text of Wikipedia:External links (avoid linking a site you own, maintain or represent; EL1 not unique, EL4 promotion; search engines ignore Wikipedia links) and Wikipedia:Conflict of interest (do not edit in your own interests; disclose; COI editors may only propose changes on talk pages with {{ed…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -35179,9 +35179,14 @@
      "evidence": "The top Search Console queries of the 2 Dec Make read are 'does medicare cover assisted living' variants (140, 78, 74 impressions, 0 clicks); no note reads Atria (grep 4 Dec 2026: 0).",
      "output": "A note; one prepared post text or proposal change, or 'nothing to apply' (page changes wait for the 28-day rule).",
      "why": "The page that answers our biggest query should lead readers to the next step as well as the big operators do.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T01:48Z",
-     "added_by": "cse_014eaiSbXE3pjCqhHDVqXzMw"
+     "added_by": "cse_014eaiSbXE3pjCqhHDVqXzMw",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T01:54Z",
+     "run": "cse_014eaiSbXE3pjCqhHDVqXzMw",
+     "added": 0,
+     "result": "4 Dec 2026: atriaseniorliving.com/faq answered 403 to a web fetch; a headless-browser read was refused by a permission check (not retried). Only a search-result pointer seen, not used as a source. Watch: unreadable; reopen when a permitted route can read Atria's FAQ and financial planning pages. Note F597-atria-answer-path.md."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
