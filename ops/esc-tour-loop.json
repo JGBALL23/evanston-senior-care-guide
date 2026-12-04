@@ -15641,10 +15641,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T05:12Z",
-  "event": "Make controller: completion of cse_014eaiSbzNCU4h1EHNg7tydV",
-  "picked": "none",
-  "why": "Worked: six new study questions F658-F663 answered (1 watch, 5 drop, 0 tasks); stopped: no-worthwhile-work; resume: live-page review PRs at 06:00Z"
+  "utc": "2026-12-04T05:39Z",
+  "event": "Make controller: completion of cse_014eaiSeoL1KWjXJ3jFyACjq",
+  "picked": "ACQ-502 done, ACQ-420 done, ACQ-586 done, ACQ-587 waiting_on_data; ACQ-420/421/422/464/465/468/478/501/502/524 rechecked to ready",
+  "why": "Worked: review PRs #176 (Medicare hub links) and #177 (VA priorities line, reader-verified) added to package #168 in a second cut; stopped: context-full; resume: next session takes 8 ready live-page tasks"
  },
  "last_verified_action": "ACQ-420 done 2026-12-04T05:37Z: Review PR #177 against main (claude/va-what-matters, d577b58): one paragraph in 'How to apply' of va-nursing-home-and-respite-care pointing families to VA's Pa…",
  "last_stop": {
@@ -16562,20 +16562,70 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScaiSNPzQ66njVn8Fr",
-   "utc": "2026-12-04T05:39Z",
-   "since_utc": "2026-12-04T05:13Z",
-   "productive_min": 3,
-   "deliverables": [
-    "pr:#176",
-    "verification:ops/reviews/live/va-nursing-home-and-respite-care.md",
-    "pr:#177"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScaiSNPzQ66njVn8Fr",
+    "start_utc": "2026-12-04T05:13Z",
+    "end_utc": "2026-12-04T05:39Z",
+    "launch": "completion of cse_014eaiSeoL1KWjXJ3jFyACjq",
+    "outcome": "Worked: review PRs #176 (Medicare hub links) and #177 (VA priorities line, reader-verified) added to package #168 in a second cut; stopped: context-full; resume: next session takes 8 ready live-page tasks",
+    "done": 3,
+    "changed": 7,
+    "tasks": "ACQ-502 done, ACQ-420 done, ACQ-586 done, ACQ-587 waiting_on_data; ACQ-420/421/422/464/465/468/478/501/502/524 rechecked to ready",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T06:17Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 13.3,
+    "budget_used_hours_7d": 23.2,
+    "productive_min": 3,
+    "deliverables": [
+     "pr:#176",
+     "verification:ops/reviews/live/va-nursing-home-and-respite-care.md",
+     "pr:#177"
+    ],
+    "stop_reason": "context-full",
+    "considered": "Ready: ACQ-502 done (#176), ACQ-420 done (#177, verified by reader agent ACQ-586). Package: cut done 05:01Z; second cut 05:32Z and again for #177 (head 834b558). Monitor not due (03:41Z). Plan, sweeps, fallback (resting to 14:47Z), project discovery: not due. Frontier: 0 open, refill only; 139 answered in 24h with 0 tasks added, so no new questions opened while 8 ready tasks wait. Partners: 25 ready emails already waiting for the operator, 16 prepared today (quota met). Skipped ACQ-421/468 (Medicaid house and asset section: large, high-stakes, needs a fresh context), ACQ-422/501, ACQ-464, ACQ-465, ACQ-478, ACQ-524 (waits on #170).",
+    "resume_when": "now: 8 ready live-page tasks (one live-page slot left for 4 Dec Chicago); ACQ-587 after #177 merges",
+    "sweep_due_left": [],
+    "sessions_24h": 39,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "ready tasks: ACQ-421, ACQ-422, ACQ-464, ACQ-478, ACQ-501, ACQ-465",
+     "learn: open questions until 6 are open (0 now), then study and apply"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeoL1KWjXJ3jFyACjq",
     "start_utc": "2026-12-04T05:06Z",
@@ -21995,85 +22045,35 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeMevtHSoAMUQYFmYb",
-    "start_utc": "2026-12-01T11:12Z",
-    "end_utc": "2026-12-01T11:13Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: Gmail draft em-1129c (ACE Senior Care Navigators, care managers) ready for the operator; stopped: no-worthwhile-work; resume: ACQ-348 at 12:00Z, backlog discovery 12:42Z",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none (step 8 operator prep only)",
-    "next": "no",
-    "wake_minutes": 30,
-    "next_due_utc": "2026-12-01T12:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.0,
-    "budget_used_hours_7d": 15.1,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "work_now false at 11:11Z; took lock under NEVER IDLE. GSC payload read 25 Nov already recorded. (1) Facebook: post texts ready for every slot 2-10 Dec plus banked January. (2) Referrers: ACE Senior Care Navigators proposal (due on or after 1 Dec) made into Gmail draft, Chicago 1 Dec drafts 2 of 2 now used; Northshore Eldercare and St. Philip due 2 Dec. (3) Live pages cap 3 used (#125, #126, #131). (4) New pages cap 4 used; drafts push window closed 10:45-13:15Z. (5) Strategy lab: S01-S21 answered, frontier 0 open. Monitor not due (15:59Z); plan not due; no sweep or project due; package cut done today; backlog discovery resting until 12:42Z.",
-    "resume_when": "12:00Z ACQ-348 due; 12:42Z backlog discovery; 15:33Z paid-family-caregiver DEMAND topic buildable if the 6 AM routine skipped it; a new Make Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 30,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T05:12Z",
-   "eligible_now": 1,
+   "written_utc": "2026-12-04T05:39Z",
+   "eligible_now": 9,
    "next_due": [
     {
-     "utc": "2026-12-04T06:00Z",
-     "what": "ACQ-420"
+     "utc": "2026-12-04T06:17Z",
+     "what": "sweep angle publish-ready"
     },
     {
-     "utc": "2026-12-04T06:00Z",
-     "what": "ACQ-421"
+     "utc": "2026-12-04T06:23Z",
+     "what": "sweep angle asset-gaps"
     },
     {
-     "utc": "2026-12-04T06:00Z",
-     "what": "ACQ-422"
+     "utc": "2026-12-04T06:47Z",
+     "what": "sweep angle search-console"
     },
     {
-     "utc": "2026-12-04T06:00Z",
-     "what": "ACQ-464"
+     "utc": "2026-12-04T06:58Z",
+     "what": "sweep angle page-ladder"
     },
     {
-     "utc": "2026-12-04T06:00Z",
-     "what": "ACQ-465"
+     "utc": "2026-12-04T06:58Z",
+     "what": "sweep angle seasonal"
     },
     {
-     "utc": "2026-12-04T06:00Z",
-     "what": "ACQ-468"
+     "utc": "2026-12-04T08:18Z",
+     "what": "sweep angle draft-review"
     }
    ]
   },
@@ -22105,7 +22105,7 @@
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": []
   },
-  "next_discovery": "Next due: live-page review PRs from 06:00Z (ACQ-420, 421, 422, then 464, 465, 468; three a Chicago day); monitor about 15:40Z; backlog discovery after 14:47Z. Frontier: 709 questions explored, 145 in 24 h with 0 tasks added; the last six (F658-F663) also added nothing. Waiting on Joseph: package #168 and decision A (Westminster Place phone line).",
+  "next_discovery": "Next: 8 ready live-page tasks (ACQ-421/468 Medicaid house and assets plus renewal, ACQ-422/501 discharge page, ACQ-464, ACQ-465, ACQ-478; ACQ-524 after #170), one live-page slot left for 4 Dec Chicago. Waiting on Joseph's merge of package #168 (now with #176 and #177).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
