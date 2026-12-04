@@ -124,3 +124,6 @@ Corrections verified
 Reader: agent in cse_014eaiSbYCr8LqoFfqd1ZK8B
 
 Corrections verified: 2026-11-30, agent in cse_014eaiSbYCr8LqoFfqd1ZK8B (commit 3da572e). Its recommended addition (the rest of the Short Guide sentence on estate-planning hardship) is left for a later Improve.
+
+## Newer-source check 2026-12-04 (ACQ-545, cse_014eaiScTZ5XXpMqkfkYmgyp)
+Current. HFS guide page read 4 Dec 2026: 'Estate recovery rules were recently modified', the first $25,000 protected for deaths on or after July 1, 2022, as the guide already states. No newer HFS notice on estate recovery found by web search (2026 notices found concern work requirements and third-party liability).

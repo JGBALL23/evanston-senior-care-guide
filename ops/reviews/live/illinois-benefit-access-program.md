@@ -50,3 +50,6 @@ Independent reader (did not write the text), commit 6226e1f on claude/bap-apply-
 
 Corrections verified
 Reader: agent in cse_014eaiSdei4zfJPK3orpgSSv
+
+## Newer-source check 2026-12-04 (ACQ-545, cse_014eaiScTZ5XXpMqkfkYmgyp)
+Current. Web search for newer HFS or IDoA material (4 Dec 2026): the IDoA eligibility page still states $33,562 / $44,533 / $55,500, matching the guide; SB1302 (104th GA), which would set the program in statute, last action 28 Jan 2025 (referred to Assignments), not law.

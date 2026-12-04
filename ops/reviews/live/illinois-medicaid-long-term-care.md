@@ -62,3 +62,6 @@ Corrections verified: 2026-11-25, cse_014eaiSbgoXSGhv7gxJtBvna (d4bed8b, 50fa120
 Corrections verified
 
 Reader: agent in cse_014eaiSauSkeGhjrd8SZfMJD
+
+## Newer-source check 2026-12-04 (ACQ-545, cse_014eaiScTZ5XXpMqkfkYmgyp)
+Current. No HFS notice newer than the cited 25 Jan 2024 notice changes the nursing facility personal needs allowance ($60; web search 4 Dec 2026; HB1460 and HB4188 would change it from 2027/2028; their status was not confirmed, so the guide is not changed on their account); the 22 Jan 2026 spousal impoverishment notice is the newest. Re-check in January 2027 for the 2027 spousal standards.
