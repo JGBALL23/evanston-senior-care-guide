@@ -16725,6 +16725,15 @@
     "status": "watch",
     "note": "2026-12-04T01:50Z (frontier F588): bluemoonestatesales.com Chicago North Shore page (Evanston in its service area) and its Senior Pro Partners page, read 4 Dec 2026: the firm seeks referral partnerships with senior community professionals and says it 'can refer families to you when they need help with next steps'. Route is a contact form and phone only, no published general address (form = not ours). Caring Transitions Chicago NWS (estatesales.org listing, Evanston in service area) is a move manager: that class is at its 3-proposal limit (em-1204d, em-1210j, em-1210i) until a reply. Reopen: a reply from the move-manager class, or an Evanston estate sale firm with a published general email.",
     "checked_utc": "2026-12-04T01:50Z"
+   },
+   {
+    "id": "D-medicare-home-health",
+    "lane": "partnerships",
+    "class": "Medicare-certified home health agencies in Evanston and the adjacent towns (nurses and therapists see homebound older adults at home, often just before a move decision)",
+    "status": "waiting",
+    "note": "2026-12-04T10:48Z (frontier F802): CMS Care Compare dataset 6jpm-sxkc (data.cms.gov provider-data API, state IL) read 4 Dec 2026 lists 69 certified agencies in Evanston (1), Skokie, Lincolnwood, Niles, Morton Grove, Northbrook, Northfield, Glenview and Wilmette. Shipped so far: 1 (Residential Home Health, 3 Dec, no reply). Waiting on growth.json limits.ready_stock_hold (lifts when ready drops below 15 or on 11 Dec 2026). Then: pull the list again, keep agencies with their own website and a published general address, Evanston first, and prepare at most 3 proposals (new-class rule) before any response. IDPH home health directory moved to data.illinois.gov and its dataset links answer 404; the IHHC member finder was not found. ops/strategy/F802-home-health-agency-roster.md",
+    "checked_utc": "2026-12-04T10:48Z",
+    "not_before_utc": "2026-12-11T00:00Z"
    }
   ],
   "channel_yield": [
@@ -17046,9 +17055,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdc1qQ4ypcwpT98tdh",
-   "utc": "2026-12-04T10:47Z",
+   "utc": "2026-12-04T10:49Z",
    "since_utc": "2026-12-04T10:41Z",
-   "productive_min": 5
+   "productive_min": 7
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
@@ -23342,6 +23351,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T10:49Z",
+     "run": "cse_014eaiSdc1qQ4ypcwpT98tdh",
+     "key": "frontier-f802",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 69,
+     "added": 0,
+     "result": "Read 4 Dec 2026: IHHC finder (not found; FCA listing only), IDPH home health directory page (data.illinois.gov links 404), CMS Care Compare home health dataset 6jpm-sxkc via the data.cms.gov API (531 IL agencies; 69 in Evanston and adjacent towns; class shipped 1, no reply). Held by growth.json ready_stock_hold (32 re…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-04T10:47Z",
      "run": "cse_014eaiSdc1qQ4ypcwpT98tdh",
      "key": "frontier-f801",
@@ -24974,17 +24994,6 @@
      "added": 0,
      "result": "Read 4 Dec 2026: CREST Research article by Cialdini and Martin on pre-suasion (the one-two strategy, principles used only when honestly available) and search summaries of Pre-Suasion. Candidate: one visit-stage sentence before the tour checklist link on guides (never TOUR_ASK, the form, consent or privacy text). Not a…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T05:12Z",
-     "run": "cse_014eaiSeoL1KWjXJ3jFyACjq",
-     "key": "frontier-f663",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "4 Dec 2026: read Apple Business location-eligibility page: 'a location record cannot be created for' an entity 'that operates exclusively through a website' or 'with no physical presence'. The guide is website-only, so no place card; Westminster Place's own listing is not the worker's. Drop; reopens only with a public…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -39535,9 +39544,14 @@
      "evidence": "keyword search of planner/frontier/questions (848 questions) on 4 Dec 2026 finds 0 mentions of this source. Addendum of 4 Dec (CLIENT ACQUISITION FIRST): 5 search clicks in 28 days (Make read 2 Dec: 2461 impressions, 8 clicks), ~25 partner emails with no human reply, no tour request.",
      "output": "note in ops/strategy; ACT/WATCH/DROP per route in growth.json orgs (no new email draft while ready_stock_hold stands)",
      "why": "PJ08 asks for 100 Evanston and North Shore referrers; 64 orgs in growth.json.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T10:44Z",
-     "added_by": "cse_014eaiSdc1qQ4ypcwpT98tdh"
+     "added_by": "cse_014eaiSdc1qQ4ypcwpT98tdh",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T10:49Z",
+     "run": "cse_014eaiSdc1qQ4ypcwpT98tdh",
+     "added": 0,
+     "result": "Read 4 Dec 2026: IHHC finder (not found; FCA listing only), IDPH home health directory page (data.illinois.gov links 404), CMS Care Compare home health dataset 6jpm-sxkc via the data.cms.gov API (531 IL agencies; 69 in Evanston and adjacent towns; class shipped 1, no reply). Held by growth.json ready_stock_hold (32 ready drafts): no roster proposal now. Applied: map item D-medicare-home-health (waiting to 11 Dec) with the source, the selection rule and the 3-proposal limit. Note ops/strategy/F802-home-health-agency-roster.md."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
