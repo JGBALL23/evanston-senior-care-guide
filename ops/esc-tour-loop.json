@@ -16946,8 +16946,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSan4WE9RXMDciSXgqz",
-   "utc": "2026-12-04T09:22Z",
-   "since_utc": "2026-12-04T09:20Z"
+   "utc": "2026-12-04T09:35Z",
+   "since_utc": "2026-12-04T09:20Z",
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
@@ -22722,9 +22723,10 @@
      177,
      178,
      179,
-     180
+     180,
+     181
     ],
-    "owner_open": 7,
+    "owner_open": 8,
     "cooldown_until_utc": "2026-12-05T09:18Z",
     "last_planned_utc": "2026-12-03T09:18Z",
     "last_plan_result": "3 Dec: read the 2 Dec Search Console rows (queries, pages), main and package #159 _dist titles, descriptions and inbound links to the local pages. Passed earlier this session: Medicare guide -> /assisted-living-evanston/ (ACQ-483, PR #165). Failed: a nursing-homes-evanston link from the Medicare gu…"
@@ -23292,6 +23294,61 @@
    "exhausted_until_utc": "2026-12-04T19:59Z",
    "empty_streak": 1,
    "log": [
+    {
+     "utc": "2026-12-04T09:35Z",
+     "run": "cse_014eaiSan4WE9RXMDciSXgqz",
+     "key": "frontier-f763",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "Sterling Sky articles read in full 4 Dec 2026 (Hawkins: internal links Sep 2025, title length Sep 2026; Rule: service area pages Jan 2024; Nielsen: address Aug 2024). Evanston pages have town+service titles and H1s, but the home page had no link to nursing-homes-evanston. Applied: review PR #181 (cb1ce57) adds that li…",
+     "verdict": "act"
+    },
+    {
+     "utc": "2026-12-04T09:33Z",
+     "run": "cse_014eaiSan4WE9RXMDciSXgqz",
+     "key": "frontier-f765",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Eli Schwartz's TechCrunch column, TechRadar feature, elischwartz.co blue-ocean SEO post and book page read 4 Dec 2026 via a summarizing fetch tool (SEL 403, productledseo.com paywalled). Medicare guide answers the yes/no at once but its first next step is the care-type quiz; cost and payment next steps sit ~70% down. …",
+     "verdict": "watch"
+    },
+    {
+     "utc": "2026-12-04T09:33Z",
+     "run": "cse_014eaiSan4WE9RXMDciSXgqz",
+     "key": "frontier-f764",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 3,
+     "added": 0,
+     "result": "wilmette.gov Community, Resident Resources, Social Services, Wellmette, Stay Connected, Village Newsletter and wilmettelibrary.info home, delivery, contact read 4 Dec 2026: no senior resource list linking outside guides, newsletters take no outside items, both point to New Trier Township. DROP village and library; New…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-04T09:33Z",
+     "run": "cse_014eaiSan4WE9RXMDciSXgqz",
+     "key": "frontier-f761",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 3,
+     "added": 0,
+     "result": "Lily Ray's own E-A-T slides (amsive.com PDF), lilyray.nyc E-A-T page and two of her SEJ articles read 4 Dec 2026 (her SEL article 403). Medicare guide has byline, sources, funding disclosure; lacks author bio, named reviewer, contact route, review date near top, citation markup. Not applied: author-role line is how Jo…",
+     "verdict": "watch"
+    },
+    {
+     "utc": "2026-12-04T09:24Z",
+     "run": "cse_014eaiSan4WE9RXMDciSXgqz",
+     "key": "frontier-f762",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Advocate Lutheran General Hospital's own pages read 4 Dec 2026 (senior services hub, system care-options glossary, community programs, patient FAQ, contact page): no published case management or discharge page, the only resource list names state agencies and national associations, resource suggestions only by a system…",
+     "verdict": "drop"
+    },
     {
      "utc": "2026-12-04T09:18Z",
      "run": "cse_014eaiScXtWm9rdvYkbnW8vG",
@@ -24880,61 +24937,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 4 Dec 2026: ccrchicago.org home, mediation-services, programs-and-statistics (court, housing, youth, family/parenting; no elder or senior-housing program) -> DROP in growth.json orgs; mediationcouncilofillinois.org (no directory); mediate.com 403; one web search, no local elder mediator named. Private elder media…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T02:54Z",
-     "run": "cse_014eaiSb9izFDjZfC258t3TN",
-     "key": "frontier-f626",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: blackswanltd.com 'Taking the Mystery Out of Calibrated Questions' (Flynn, 2 Dec 2024) and 'Using Calibrated Questions to Win More Deals' (Hein, 9 Jan 2023), whole. Applied: the unsent Joy of Downsizing proposal (em-1210j) now ends with one 'what' question asking their expertise instead of yes/no; test…",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-04T02:53Z",
-     "run": "cse_014eaiSb9izFDjZfC258t3TN",
-     "key": "frontier-f625",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "Read 4 Dec 2026: secure.aadmm.com/find-a-dmm (directory is a script-only widget, no listings readable); two web searches found one Skokie listing on an epl.org page that now 404s. No local practice read from its own page; nothing added. Reopens with a browser read of the directory for 60201. Note ops/strategy/F625-dai…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T02:52Z",
-     "run": "cse_014eaiSb9izFDjZfC258t3TN",
-     "key": "frontier-f624",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "Read 4 Dec 2026: support.google.com/maps/answer/6039495 (confirmation email; request not final until confirmed); OpenTable help shell only, Resy help unreachable, not used; our thank-you text in app.js on main. Ours already says it is not a booking and gives time plus reference; the 'when' gap is held under F622/L02 (…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T02:51Z",
-     "run": "cse_014eaiSb9izFDjZfC258t3TN",
-     "key": "frontier-f623",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: wilmette39.org Board Policy 8:25 (rev. 18 Sep 2023): outside advertisements must be student-oriented, commercial companies prohibited; community events page; skokie68.org home. D65, ETHS, New Trier, Glenview 34 returned 403, not used. School flyer/newsletter routes DROP for a family-caregiving guide; …",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T02:50Z",
-     "run": "cse_014eaiSb9izFDjZfC258t3TN",
-     "key": "frontier-f622",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: redfin.com/guides/live-video-chat-tours (request then 'a Redfin representative will be in touch shortly to confirm'); Redfin support and Zillow help 403, browser walk refused, not used. Same mechanism as L02: our thank-you text says who replies, never when. Not appliable without Joseph's own reply-tim…",
      "verdict": "watch"
     }
    ],
@@ -38789,9 +38791,14 @@
      "evidence": "keyword search of planner/frontier/questions, ops/strategy, ops/proposals, ops/research and ops/growth.json on 4 Dec 2026 finds 0 mentions of this source. Make read of 2 Dec 2026 (period 2-29 Nov): 2461 impressions, 8 clicks, average position 32.3; the Medicare guide alone 1239 impressions, 0 clicks, position 32.4. Addendum CLIENT ACQUISITION FIRST (3 Dec): no tour request.",
      "output": "Note in ops/strategy/ with the checklist and how the Medicare guide measures against it; a fix PR for one clear gap on a page visitors reach, or a verdict naming the rule that forbids it.",
      "why": "The site's biggest page sits at position 32 with 0 clicks on a YMYL query; 0 notes on E-E-A-T practitioners (only Google's own rater guidelines, F46).",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T09:22Z",
-     "added_by": "cse_014eaiSan4WE9RXMDciSXgqz"
+     "added_by": "cse_014eaiSan4WE9RXMDciSXgqz",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T09:33Z",
+     "run": "cse_014eaiSan4WE9RXMDciSXgqz",
+     "added": 0,
+     "result": "Lily Ray's own E-A-T slides (amsive.com PDF), lilyray.nyc E-A-T page and two of her SEJ articles read 4 Dec 2026 (her SEL article 403). Medicare guide has byline, sources, funding disclosure; lacks author bio, named reviewer, contact route, review date near top, citation markup. Not applied: author-role line is how Joseph and Westminster Place are presented (ROLE AND LIMITS); no real reviewer exists; template change waits for PJ01 read ~9 Dec under the 28-day rule (#159). WATCH, reopens at PJ01 read. Note ops/strategy/F761-lily-ray-eeat.md."
     },
     {
      "id": "F762",
@@ -38801,9 +38808,14 @@
      "evidence": "keyword search of planner/frontier/questions, ops/strategy, ops/proposals, ops/research and ops/growth.json on 4 Dec 2026 finds 0 mentions of this source. Make read of 2 Dec 2026 (period 2-29 Nov): 2461 impressions, 8 clicks, average position 32.3; the Medicare guide alone 1239 impressions, 0 clicks, position 32.4. Addendum CLIENT ACQUISITION FIRST (3 Dec): no tour request.",
      "output": "Verdict (act, watch, drop) with the roster entry in growth.json; a proposal in ops/proposals only for an act (held by ready_stock_hold until it lifts).",
      "why": "The largest hospital at the west edge of the North Shore; families from Park Ridge, Niles and Des Plaines choose care after a discharge there; 0 mentions of its case management in the notes.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T09:22Z",
-     "added_by": "cse_014eaiSan4WE9RXMDciSXgqz"
+     "added_by": "cse_014eaiSan4WE9RXMDciSXgqz",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T09:24Z",
+     "run": "cse_014eaiSan4WE9RXMDciSXgqz",
+     "added": 0,
+     "result": "Advocate Lutheran General Hospital's own pages read 4 Dec 2026 (senior services hub, system care-options glossary, community programs, patient FAQ, contact page): no published case management or discharge page, the only resource list names state agencies and national associations, resource suggestions only by a system phone line. DROP; roster entry added; reopens with a local resource directory or community-benefit contact (next CHNA). Note ops/strategy/F762-advocate-lutheran-general.md."
     },
     {
      "id": "F763",
@@ -38813,9 +38825,14 @@
      "evidence": "keyword search of planner/frontier/questions, ops/strategy, ops/proposals, ops/research and ops/growth.json on 4 Dec 2026 finds 0 mentions of this source. Make read of 2 Dec 2026 (period 2-29 Nov): 2461 impressions, 8 clicks, average position 32.3; the Medicare guide alone 1239 impressions, 0 clicks, position 32.4. Addendum CLIENT ACQUISITION FIRST (3 Dec): no tour request.",
      "output": "Note in ops/strategy/ with the factors that apply; one fix PR on an Evanston page or a task for a page, or a verdict naming the rule that forbids it.",
      "why": "Local queries outweigh national ones (step 5e); 'assisted living cost evanston il' shows at position 74; 0 notes on local-SEO practitioners beyond Whitespark's survey (F731).",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T09:22Z",
-     "added_by": "cse_014eaiSan4WE9RXMDciSXgqz"
+     "added_by": "cse_014eaiSan4WE9RXMDciSXgqz",
+     "verdict": "act",
+     "explored_utc": "2026-12-04T09:35Z",
+     "run": "cse_014eaiSan4WE9RXMDciSXgqz",
+     "added": 0,
+     "result": "Sterling Sky articles read in full 4 Dec 2026 (Hawkins: internal links Sep 2025, title length Sep 2026; Rule: service area pages Jan 2024; Nielsen: address Aug 2024). Evanston pages have town+service titles and H1s, but the home page had no link to nursing-homes-evanston. Applied: review PR #181 (cb1ce57) adds that link in the Skilled Nursing card; all suites pass, simple_first 365/369 with the same 4 failures on unmodified main. Cost-guide anchors (position 74 query) wait for #168's first read (28-day rule). Note ops/strategy/F763-sterling-sky-local-seo.md."
     },
     {
      "id": "F764",
@@ -38825,9 +38842,14 @@
      "evidence": "keyword search of planner/frontier/questions, ops/strategy, ops/proposals, ops/research and ops/growth.json on 4 Dec 2026 finds 0 mentions of this source. Make read of 2 Dec 2026 (period 2-29 Nov): 2461 impressions, 8 clicks, average position 32.3; the Medicare guide alone 1239 impressions, 0 clicks, position 32.4. Addendum CLIENT ACQUISITION FIRST (3 Dec): no tour request.",
      "output": "Verdict (act, watch, drop) with the roster entry; a proposal in ops/proposals only for an act (held by ready_stock_hold until it lifts).",
      "why": "Wilmette borders Evanston to the north; 0 roster entries for the village's own senior pages (only its fire department, F681).",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T09:22Z",
-     "added_by": "cse_014eaiSan4WE9RXMDciSXgqz"
+     "added_by": "cse_014eaiSan4WE9RXMDciSXgqz",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T09:33Z",
+     "run": "cse_014eaiSan4WE9RXMDciSXgqz",
+     "added": 0,
+     "result": "wilmette.gov Community, Resident Resources, Social Services, Wellmette, Stay Connected, Village Newsletter and wilmettelibrary.info home, delivery, contact read 4 Dec 2026: no senior resource list linking outside guides, newsletters take no outside items, both point to New Trier Township. DROP village and library; New Trier Township Agency Resource Directory blocked by Cloudflare to this session (WATCH until readable). Note ops/strategy/F764-village-of-wilmette.md."
     },
     {
      "id": "F765",
@@ -38837,9 +38859,14 @@
      "evidence": "keyword search of planner/frontier/questions, ops/strategy, ops/proposals, ops/research and ops/growth.json on 4 Dec 2026 finds 0 mentions of this source. Make read of 2 Dec 2026 (period 2-29 Nov): 2461 impressions, 8 clicks, average position 32.3; the Medicare guide alone 1239 impressions, 0 clicks, position 32.4. Addendum CLIENT ACQUISITION FIRST (3 Dec): no tour request.",
      "output": "Note in ops/strategy/; one fix PR or one page task, or nothing to apply with the reason.",
      "why": "1239 impressions and 0 clicks on the Medicare guide; 0 notes on product-led SEO; every second study block should be a well-known teacher.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T09:22Z",
-     "added_by": "cse_014eaiSan4WE9RXMDciSXgqz"
+     "added_by": "cse_014eaiSan4WE9RXMDciSXgqz",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T09:33Z",
+     "run": "cse_014eaiSan4WE9RXMDciSXgqz",
+     "added": 0,
+     "result": "Eli Schwartz's TechCrunch column, TechRadar feature, elischwartz.co blue-ocean SEO post and book page read 4 Dec 2026 via a summarizing fetch tool (SEL 403, productledseo.com paywalled). Medicare guide answers the yes/no at once but its first next step is the care-type quiz; cost and payment next steps sit ~70% down. Change blocked by the 28-day rule (#159 changed the next-step block 3 Dec) and PJ05 measurement from 5 Dec. WATCH, reopens 2 Jan 2027 or on PJ05's count. Note ops/strategy/F765-eli-schwartz-product-led-seo.md."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
