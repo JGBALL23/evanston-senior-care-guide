@@ -16403,10 +16403,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T19:45Z",
-  "event": "Make controller: completion of cse_014eaiSd1TDdDTmoGaxNTKFB",
-  "picked": "none",
-  "why": "Worked: tour-request and inbox check clean (0 tour requests, 0 org replies); no study opened (957 answered, 148 in 24h with 0 tasks); stopped: study-saturated; resume: backlog discovery 23:31Z, package cut 05:00Z"
+  "utc": "2026-12-04T22:08Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "picked": "none (frontier F906-F917 explored)",
+  "why": "Worked: 12 study questions answered (F906-F917: 2 act, 6 watch, 3 drop... ), banked post P-GAIN-F909, em-1214b sourcing line; stopped: context-full; resume: next session takes F918-F923"
  },
  "last_verified_action": "ACQ-614 done 2026-12-04T18:17Z: Opened review PR #187 'Publish batch: 1 guides' from claude/publish-batch-20261204-1 (head afe0627, cut from main): ported parent-losing-sight-medicare-va-illi…",
  "last_stop": {
@@ -17365,15 +17365,80 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSaeseoqYSfpwh4tS3G",
-   "utc": "2026-12-04T22:08Z",
-   "since_utc": "2026-12-04T21:57Z",
-   "productive_min": 13
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-04T15:00Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSaeseoqYSfpwh4tS3G",
+    "start_utc": "2026-12-04T21:57Z",
+    "end_utc": "2026-12-04T22:08Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: 12 study questions answered (F906-F917: 2 act, 7 watch, 3 drop), banked post P-GAIN-F909, em-1214b sourcing line; stopped: context-full; resume: next session takes F918-F923",
+    "done": 0,
+    "changed": 16,
+    "tasks": "none (frontier F906-F917 explored)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T23:31Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 13.9,
+    "budget_used_hours_7d": 18.7,
+    "productive_min": 13,
+    "deliverables": [],
+    "stop_reason": "context-full",
+    "considered": "Queue: no ready tasks; plan, sweeps, package (done today), monitor (next 03:00Z), projects and project discovery not due; fallback resting until 23:31Z. Search Console read of 2 Dec already recorded. Inspection rota current (last checks 3-4 Dec). Frontier list was empty: opened F906-F911 and F912-F917, answered all twelve (F909 act: banked post; F913 act: em-1214b; F906/F907/F911/F912/F914/F916/F917 watch: Reddit, Quora, plan sites, Tronto text unreadable or 28-day rule; F908/F910/F915 drop). Opened F918-F923 for the next session. Waiting on Joseph: ACQ-513/516/517/520 citation hosts, ACQ-598 on PR #183.",
+    "resume_when": "Now: six frontier questions F918-F923 are open; backlog discovery due 2026-12-04T23:31Z",
+    "sweep_due_left": [],
+    "sessions_24h": 68,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 12,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f917",
+      "frontier-f916",
+      "frontier-f915",
+      "frontier-f914",
+      "frontier-f913",
+      "frontier-f912",
+      "frontier-f911",
+      "frontier-f910",
+      "frontier-f908",
+      "frontier-f909",
+      "frontier-f907",
+      "frontier-f906"
+     ],
+     "open_left": 6
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "frontier questions: 6"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbPGKjgiVReYq2Vryy",
     "start_utc": "2026-12-04T19:43Z",
@@ -22530,133 +22595,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScRfyH4YksxzjLfbN7",
-    "start_utc": "2026-12-03T09:45Z",
-    "end_utc": "2026-12-03T10:43Z",
-    "launch": "completion of cse_014eaiSbmDfvsNvz8nFdjTGV",
-    "outcome": "Worked: PR #167 (Medicare guide headings, sixth SNF condition; two readers verified) cut into package #168; 53 frontier questions answered; 9 sourced live-page additions queued or widened; stopped: no-worthwhile-work; resume: 12:45Z #159 live check",
-    "done": 2,
-    "changed": 30,
-    "tasks": "ACQ-489 waiting_on_data (package #159 merged; live check 12:45Z), ACQ-490 done, ACQ-491 done, ACQ-492-500 waiting_on_data (new, for their 28-day or live-page windows), ACQ-043/421/451/455/464/478/494 widened",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-03T12:45Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 8.5,
-    "budget_used_hours_7d": 19.2,
-    "productive_min": 53,
-    "deliverables": [
-     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
-     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Package #159 merged 09:46Z: all 11 PRs merged, lanes cleared, live check queued (ACQ-489). Second cut: #168 holds #167. Frontier F279-F331 answered (act: F279 PR #167, F284 podcast pitch, F292 Levy SHIP, F294 HelpLine language, F297 Care Connections, F300 funeral-home note, F303 LTC Partnership, F305 rehab audit holds + 2027 IRF figures, F308/F321 medical rides, F309 Medicaid home and assets, F313 Evanston congregate meals closed, F315 levels page, F318 medication line, F319 oxygen; watch: F280, F283 (Trends blocked), F286, F293, F310, F311, F327; the rest drop with reasons). Quality: orphaned recommended additions (ACQ-495, ACQ-496). Sweeps: none due (page-ladder 4 Dec 06:58Z, publish-read…",
-    "resume_when": "12:45Z: package #159 live check (ACQ-489); 13:00Z: F332 outside-link inspection; 15:00Z: VA pension rates (ACQ-076); 17:03Z monitor; 4 Dec 05:00Z package cut and 06:00Z live-page slots",
-    "sweep_due_left": [],
-    "sessions_24h": 23,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 54,
-     "avenue_classes": [
-      "frontier",
-      "quality"
-     ],
-     "tasks_added": 11,
-     "concluded": {
-      "utc": "2026-12-03T10:43Z",
-      "run": "cse_014eaiScRfyH4YksxzjLfbN7",
-      "explorations": 54,
-      "avenue_classes": [
-       "frontier",
-       "quality"
-      ],
-      "tasks_added": 11,
-      "skipped": "This session recorded 53 frontier answers that were themselves channels, search and needs investigations (podcasts, funeral homes, Patch, event platforms, AARP, neighborhood associations, planners, t…",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f331",
-      "frontier-f330",
-      "frontier-f329",
-      "frontier-f328",
-      "frontier-f327",
-      "frontier-f326",
-      "frontier-f325",
-      "frontier-f324",
-      "frontier-f323",
-      "frontier-f322",
-      "frontier-f321",
-      "frontier-f320",
-      "frontier-f319",
-      "frontier-f318",
-      "frontier-f317",
-      "frontier-f316",
-      "frontier-f315",
-      "frontier-f314",
-      "frontier-f313",
-      "frontier-f312",
-      "frontier-f311",
-      "frontier-f310",
-      "frontier-f309",
-      "frontier-f308",
-      "frontier-f307",
-      "frontier-f306",
-      "frontier-f305",
-      "frontier-f304",
-      "frontier-f303",
-      "frontier-f302",
-      "frontier-f301",
-      "frontier-f300",
-      "frontier-f299",
-      "frontier-f298",
-      "frontier-f297",
-      "frontier-f296",
-      "frontier-f295",
-      "frontier-f294",
-      "frontier-f293",
-      "frontier-f292",
-      "frontier-f291",
-      "frontier-f290",
-      "frontier-f289",
-      "frontier-f288",
-      "frontier-f287",
-      "frontier-f286",
-      "frontier-f285",
-      "frontier-f284",
-      "frontier-f283",
-      "frontier-f282",
-      "frontier-f281",
-      "frontier-f280",
-      "frontier-f279"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T19:45Z",
+   "written_utc": "2026-12-04T22:08Z",
    "eligible_now": 1,
    "next_due": [
     {
