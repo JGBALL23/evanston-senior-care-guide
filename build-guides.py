@@ -562,6 +562,15 @@ SRC = {
                  'https://hfs.illinois.gov/info/brochures-and-forms/brochures/hfs3191.html'),
     "hfs_fed_medicaid_faq": ('Illinois HFS — How will Federal changes impact Medicaid?',
                              'https://hfs.illinois.gov/info/fedresctr/faqshowwillfedchimpactmedicaid.html'),
+    # Read 4 Dec 2026 (ESCG worker ACQ-422): CMS QSO-25-24-Hospitals (5 Sep 2025),
+    # State Operations Manual Appendix A, tags A-0812 to A-0814 (42 CFR 482.43(d));
+    # and CMS's fact sheet on the Medicare Outpatient Observation Notice.
+    "cms_qso_25_24": ('CMS QSO-25-24-Hospitals (5 September 2025) — revised hospital '
+                      'guidance, Appendix A: discharge planning, 42 CFR 482.43(d)',
+                      'https://www.cms.gov/files/document/'
+                      'qso-25-24-hospitals-original-release-date-2025-09-05.pdf'),
+    "cms_moon": ('CMS fact sheet — Medicare Outpatient Observation Notice (MOON)',
+                 'https://www.cms.gov/newsroom/fact-sheets/medicare-outpatient-observation-notice-moon'),
     "hfs_abe_ltc_faq": ('Illinois HFS — Frequently Asked Questions About Medicaid Eligibility '
                         'for Long Term Supports and Services',
                         'https://hfs.illinois.gov/content/dam/soi/en/web/hfs/sitecollectiondocuments/'
@@ -8121,7 +8130,7 @@ GUIDES = [
                    "that must be requested no later than the scheduled discharge "
                    "day."),
         "sources": srcs("medicare_discharge_checklist", "medicare_nh_choosing",
-                        "msnf", "medicare_fast_appeals"),
+                        "msnf", "medicare_fast_appeals", "cms_qso_25_24", "cms_moon"),
         "body": [
             ("You are part of the discharge planning team", [
                 "<p>Medicare&rsquo;s publication <em>Your discharge planning "
@@ -8168,6 +8177,39 @@ GUIDES = [
                 "stay as possible. The hospital&rsquo;s staff should be able to "
                 "help you find a nursing home that meets your needs and help with "
                 "your transfer when you&rsquo;re ready to be discharged.&rdquo;</p>",
+                "<p>When your parent is going on to a skilled nursing facility (the "
+                "Medicare rehab stay in a nursing home), an inpatient rehabilitation "
+                "facility or a long-term care hospital, or home with home health care, "
+                "the choice among Medicare-participating providers is your "
+                "parent&rsquo;s, and the hospital has to say so. That is "
+                "Medicare&rsquo;s rule for hospitals, 42 CFR 482.43(d), explained in "
+                "the guidance for surveyors that CMS sent to state survey agencies on "
+                "5 September 2025. It sets out the list and this freedom of choice "
+                "only for those moves. It does not set them out for a move to a "
+                "nursing home for long-term (custodial) care, to assisted living, or "
+                "home without home health care. For those patients CMS says "
+                "&ldquo;The hospital must include a list of Medicare-participating "
+                "HHAs, SNFs, IRFs, or LTCHs in the discharge plan&rdquo;; for a "
+                "skilled nursing facility, an inpatient rehabilitation facility or a "
+                "long-term care hospital the list covers &ldquo;the geographic area "
+                "requested by the patient&rdquo; (for home health, the area where your "
+                "parent lives). The hospital must record in your parent&rsquo;s "
+                "medical record that the list was shown, and if the hospital has a "
+                "financial interest in a home health agency or nursing facility on "
+                "the list, or the other way round, the list has to say so. The "
+                "hospital "
+                "&ldquo;must inform the patient or the patient&rsquo;s representative "
+                "of their freedom to choose among participating Medicare providers "
+                "and suppliers of the post-discharge services&rdquo; and &ldquo;must "
+                "not specify or otherwise limit the qualified providers or suppliers "
+                "that are available to the patients.&rdquo; If it cannot arrange the "
+                "place your parent prefers, for example because there is no bed, it "
+                "&ldquo;must document the reason the patient&rsquo;s preference could "
+                "not be fulfilled and must explain that reason to the patient.&rdquo; "
+                "If your parent is in a Medicare Advantage or other managed care "
+                "plan, the same rule has the hospital tell you to check with the "
+                "plan which providers are in its network, and if the hospital has "
+                "that information it must share it with you.</p>",
                 "<p>The same guide covers the case where the only nursing home "
                 "with a bed is one you do not want. The hospital discharge planner "
                 "or doctor &ldquo;may be able to help you find a more suitable "
@@ -8198,6 +8240,18 @@ GUIDES = [
                 "hospital. If the hospital has its own SNF, the page says: &ldquo;If "
                 "the hospital you&rsquo;re in has its own SNF, and a bed is "
                 "available, you may choose to stay there.&rdquo;</p>",
+                "<p>If your parent has Medicare and is being kept in the hospital "
+                "under observation as an outpatient, CMS says hospitals must give "
+                "the Medicare Outpatient Observation Notice (MOON) to people "
+                "&ldquo;receiving observation services as outpatients for more than "
+                "24 hours&rdquo;. &ldquo;The notice must be provided no later than 36 "
+                "hours after observation services are initiated or, if sooner, upon "
+                "release&rdquo;, and &ldquo;An oral explanation of the MOON must be "
+                "provided&rdquo;. The notice explains why your parent is an "
+                "outpatient and what that means for Medicare cost sharing and for "
+                "Medicare&rsquo;s cover of a nursing home stay afterwards, so ask for "
+                "it if it has not come. You can sign it on your parent&rsquo;s behalf "
+                "to acknowledge receiving it.</p>",
                 "<p>What Original Medicare&rsquo;s Part A charges for SNF care in "
                 "each benefit period in 2026, on the same page: days 1 to 20, &ldquo;You pay $0 each day "
                 "after you pay the $1,736&rdquo; deductible (none if it was already "
