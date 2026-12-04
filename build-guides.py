@@ -561,6 +561,8 @@ SRC = {
                          'https://ftp.ilga.gov/JCAR/AdminCode/089/089001200H03810R.html'),
     "il_89iac_120_382": ('89 Ill. Adm. Code 120.382 — Resource Disregard (HFS rule)',
                          'https://ftp.ilga.gov/JCAR/AdminCode/089/089001200H03820R.html'),
+    "il_89iac_120_384": ('89 Ill. Adm. Code 120.384 — Spenddown of Resources (HFS rule)',
+                         'https://ftp.ilga.gov/JCAR/AdminCode/089/089001200H03840R.html'),
     "il_89iac_120_385": ('89 Ill. Adm. Code 120.385 — Factors Affecting Eligibility for Long Term '
                          'Care Services (HFS rule)',
                          'https://ftp.ilga.gov/JCAR/AdminCode/089/089001200H03850R.html'),
@@ -2076,6 +2078,7 @@ GUIDES = [
                         "hfs_spousal2026", "hfs_pna2024", "hfs_elderly", "hfs_fed_medicaid_faq",
                         "hfs_mcg_apply", "hfs_mcg_manage", "abe_apply_form",
                         "il_89iac_120_381", "il_89iac_120_385", "il_89iac_120_382",
+                        "il_89iac_120_384",
                         "hfs_renewing"),
         "body": [
             ("What Illinois Medicaid actually pays for", [
@@ -2204,7 +2207,12 @@ GUIDES = [
                 "MANG), &ldquo;$17,500 for a single person or married couple, along "
                 "with any dependents.&rdquo; The same rule says eligibility "
                 "&ldquo;does not exist when nonexempt resources exceed allowable "
-                "disregards&rdquo;. The exempt-resources rule also leaves out, among "
+                "disregards&rdquo;; HFS&rsquo;s spenddown-of-resources rule (89 Ill. "
+                "Adm. Code 120.384) turns the excess into a spenddown amount, which is "
+                "met &ldquo;by presenting allowable medical bills or receipts to the "
+                "Department that equal the amount of the person's nonexempt excess "
+                "resources,&rdquo; so ask the DHS caseworker how this applies before "
+                "spending savings down. The exempt-resources rule also leaves out, among "
                 "other things, one car under the conditions it lists (a car that does "
                 "not meet them is still left out up to $4,500 of its equity value), "
                 "burial spaces, and all term life insurance; other life insurance is "
