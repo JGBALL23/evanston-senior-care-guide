@@ -16403,10 +16403,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T18:41Z",
-  "event": "Make controller: completion of cse_014eaiSegAf9EyefZ9M7HRWh",
-  "picked": "none (no ready task; ACQ-615 waiting_on_data until 2026-12-05T06:00Z)",
-  "why": "Worked: inspection clean and six study questions answered (F886-F892), 0 tasks; stopped: no-worthwhile-work; resume: study-list refill or ACQ-615 at 06:00Z"
+  "utc": "2026-12-04T18:45Z",
+  "event": "Make controller: completion of cse_014eaiSdJDmK2cHoiGqiaSvx",
+  "picked": "none",
+  "why": "Worked: 1 study (F893 Vaynerchuk jab/hook: all 21 ready post texts already value-first; bottleneck is shipping, 3 of 37 sent); stopped: study-saturated; resume: draft-review 19:50Z"
  },
  "last_verified_action": "ACQ-614 done 2026-12-04T18:17Z: Opened review PR #187 'Publish batch: 1 guides' from claude/publish-batch-20261204-1 (head afe0627, cut from main): ported parent-losing-sight-medicare-va-illi…",
  "last_stop": {
@@ -17333,14 +17333,69 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeC3Dm5p4QiSd6bnsY",
-   "utc": "2026-12-04T18:42Z",
-   "since_utc": "2026-12-04T18:42Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-04T15:00Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeC3Dm5p4QiSd6bnsY",
+    "start_utc": "2026-12-04T18:42Z",
+    "end_utc": "2026-12-04T18:45Z",
+    "launch": "completion of cse_014eaiSdJDmK2cHoiGqiaSvx",
+    "outcome": "Worked: 1 study (F893 Vaynerchuk jab/hook: all 21 ready post texts already value-first; bottleneck is shipping, 3 of 37 sent); stopped: study-saturated; resume: draft-review 19:50Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T19:50Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 15.7,
+    "budget_used_hours_7d": 19.8,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "study-saturated",
+    "considered": "ready: none; monitor not due (next 03:00Z); package cut done today (next 05:00Z); plan cooling to 20:00Z; sweep draft-review 19:50Z; fallback resting to 23:31Z; projects/project discovery none due; inspection rota all inside interval (last replies/sends check F886 18:34Z). Studied F893 in depth (watch). Did not open five more: 945 questions answered, 148 in the last 24h with 0 tasks added; candidate teachers checked for duplicates (Cialdini, Kahneman, Godin, Ogilvy, Voss, Sutherland, Fishkin, Abraham, Girard, Burg, Sethi, Jantsch, Sharp, Binet, Christensen, Krug and more) were already read; 21 email drafts and 21 post texts already wait on the operator, so more preparation does not move rea…",
+    "resume_when": "sweep angle draft-review 19:50Z; planner cooldown end 20:00Z; ACQ-615 06:00Z 5 Dec; package cut 05:00Z; operator ships waiting posts/emails",
+    "sweep_due_left": [],
+    "sessions_24h": 68,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 1,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f893"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdJDmK2cHoiGqiaSvx",
     "start_utc": "2026-12-04T18:34Z",
@@ -22651,69 +22706,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSf5rvWVFd6tEHYDWnu",
-    "start_utc": "2026-12-03T07:27Z",
-    "end_utc": "2026-12-03T07:33Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: opened and answered six L questions (F248-F253: 3 watch, 3 drop, nothing to change on live pages), draft-review sweep and publish plan found nothing; stopped: no-worthwhile-work; resume: demand-questions sweep 08:58Z",
-    "done": 0,
-    "changed": 4,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 55,
-    "next_due_utc": "2026-12-03T08:58Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 6.4,
-    "budget_used_hours_7d": 17.5,
-    "productive_min": 7,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Frontier: F248 watch (Google AI-features eligibility needs the Search Console setting, default on; visible only to the supervisor), F249 watch (medicareinteractive.org 403; headless read refused by permission, not retried), F250 watch (stipend dollar figure only on opm.gov, not an allowed host), F251 drop (insurer explainers add nothing our Medicare page lacks), F252 drop (no deciding-for-a-parent lines), F253 drop (page endings already carry the next step). Sweep draft-review +0 (drafts has no guide main lacks). Plan publish +0 (nothing to batch; #159 cut 07:10Z holds the rest). Lanes build/demand/search cooling until 09:18Z-18:44Z; backlog fallback resting until 19:13Z; package done today…",
-    "resume_when": "08:58Z demand-questions sweep; 09:18Z planner cooldown ends; a new Search Console read, a merge of #159, or a reply",
-    "sweep_due_left": [],
-    "sessions_24h": 21,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 6,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f253",
-      "frontier-f252",
-      "frontier-f251",
-      "frontier-f250",
-      "frontier-f249",
-      "frontier-f248"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T18:41Z",
+   "written_utc": "2026-12-04T18:45Z",
    "eligible_now": 1,
    "next_due": [
     {
@@ -22775,7 +22771,7 @@
    "merged_utc": "2026-12-04T09:47Z",
    "merge_sha": "209f38e60"
   },
-  "next_discovery": "Next: the study-list refill (eligible now), sweep angle draft-review at 19:50Z, planner cooldown end 20:00Z, backlog discovery 23:31Z, ACQ-615 falls-guide footwear PR from 06:00Z 5 Dec, daily package cut 05:00Z. Waiting on owner: citation-host decisions (ACQ-513/516/517/520) and PR #183 for ACQ-598.",
+  "next_discovery": "Next: sweep angle draft-review 19:50Z, planner cooldown end 20:00Z, backlog discovery 23:31Z, daily package cut 05:00Z, ACQ-615 falls-guide footwear PR from 06:00Z 5 Dec. Study list saturated (945 answered, 148 in 24h with 0 tasks; 68 sessions in 24h). Waiting on owner: citation hosts (ACQ-513/516/517/520), PR #183 for ACQ-598.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -23469,6 +23465,17 @@
    "exhausted_until_utc": "2026-12-04T23:31Z",
    "empty_streak": 1,
    "log": [
+    {
+     "utc": "2026-12-04T18:44Z",
+     "run": "cse_014eaiSeC3Dm5p4QiSd6bnsY",
+     "key": "frontier-f893",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 4 Dec 2026: garyvaynerchuk.com 'The one thing I didn't clarify enough in Jab, Jab, Jab, Right Hook' (jabs = the value given; the right hook = the ask; jabbing does not entitle you to land the hook; one hook in six to twelve months can be enough). Checked all 21 ready post_text items in ops/growth.json: every one …",
+     "verdict": "watch"
+    },
     {
      "utc": "2026-12-04T18:40Z",
      "run": "cse_014eaiSdJDmK2cHoiGqiaSvx",
@@ -25105,17 +25112,6 @@
      "added": 0,
      "result": "4 Dec 2026: web search found no Evanston/North Shore AAUW branch; AAUW Illinois (branch list) and Deerfield branch sites answer with a JavaScript/cookie challenge; headless-browser read refused by the permission check, not retried. Unreadable is watch; reopens when the branch list and Deerfield programs page can be re…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T09:00Z",
-     "run": "cse_014eaiSb9iFa6i1aAfBepc8M",
-     "key": "frontier-f747",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: Kerry Patterson, 'Preparing for a Crucial Conversation with an Aging Parent' (Crucial Skills blog, cruciallearning.com, 2013, updated 24 Dec 2025), whole; course pages hold no method text. Steps: enter to learn, invite and restate concerns, visit together and let the place sell itself. Live refuses-to…",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -41216,6 +41212,23 @@
      "run": "cse_014eaiSdJDmK2cHoiGqiaSvx",
      "added": 0,
      "result": "Read 4 Dec 2026 (headless Chromium, iPhone profile): pawschicago.org/adopt (redirects to Pets Available) and the site footer; the adoption-process page tried answered 404 and the footer sends families to \"SCHEDULE AN ADOPTION APPOINTMENT\" with the in-person process described elsewhere. Mechanisms seen: a short quiz first (\"Find your perfect pet! Take the ComPETibility Quiz\"), then filters, then a booked in-person appointment; animals also brought to where families already are (adoption events at a Rosemont shopping centre). Ours: the home page already leads with a 6-question \"Which kind of ca…"
+    },
+    {
+     "id": "F893",
+     "priority": 3,
+     "lever": "reach: posts that travel in local groups",
+     "question": "TEACHER: Gary Vaynerchuk, Jab, Jab, Jab, Right Hook, as he clarifies it on his own site: do our ready Facebook post texts give the value in the post itself (jabs) and keep the ask for the right moment, and what one change to the post plan follows?",
+     "evidence": "garyvaynerchuk.com post 'The one thing I didn't clarify enough in Jab, Jab, Jab, Right Hook'; ops/growth.json ready post_text items.",
+     "output": "One change to a ready post text or the post plan, or nothing with the reason.",
+     "why": "No note yet reads Vaynerchuk; 21 post texts are ready and only 3 shipped, so the ratio of value to ask is worth checking before more are written.",
+     "status": "explored",
+     "added_utc": "2026-12-04T18:44Z",
+     "added_by": "cse_014eaiSeC3Dm5p4QiSd6bnsY",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T18:44Z",
+     "run": "cse_014eaiSeC3Dm5p4QiSd6bnsY",
+     "added": 0,
+     "result": "Read 4 Dec 2026: garyvaynerchuk.com 'The one thing I didn't clarify enough in Jab, Jab, Jab, Right Hook' (jabs = the value given; the right hook = the ask; jabbing does not entitle you to land the hook; one hook in six to twelve months can be enough). Checked all 21 ready post_text items in ops/growth.json: every one delivers its answer in the post itself and the only mention of a tour is the required disclosure line, so the plan is already all jabs and no hook, which is what he prescribes. No change: a stronger ask in a post would speak for Westminster Place (forbidden), and the bottleneck i…"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
