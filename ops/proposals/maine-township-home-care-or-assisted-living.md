@@ -8,7 +8,9 @@ Prepared by the ESCG worker, 4 Dec 2026 (cse_014eaiSeQaYVFtHWGjDtQ45u, F648), pr
 - Duplicate check 4 Dec 2026: growth.json orgs, ready and proposals: no Maine Township entry; ops/strategy notes: none. The operator runs the Gmail in:sent check for the township's domain before sending (rule c).
 - Tag em-1209m (the operator may redate it). First contact; at most one follow-up, with something new.
 
-Subject: A free Illinois comparison for families weighing home care or assisted living
+- Subject shortened 4 Dec 2026 (ESCG worker, F774: Gini Dietrich, Spin Sucks, 16 Apr 2024: subject lines of one to five words, one call to action). Earlier subject, kept for the before/after count: "A free Illinois comparison for families weighing home care or assisted living". Not part of the email.
+
+Subject: Home care or assisted living?
 
 Hello Maine Township team,
 

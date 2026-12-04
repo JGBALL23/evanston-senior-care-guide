@@ -7,7 +7,9 @@ Prepared by the ESCG worker, 3 Dec 2026 (cse_014eaiScmiioyvGKQtcMtwcp, frontier 
 - Duplicate check 3 Dec 2026: Gmail in:sent for evanstonpost42, "Post 42", "VFW": none; domain hash 4020a8251c5b214a not in state.json or growth.json.
 - Claims: only what the two live pages say; nothing about the post's own programs beyond what its home page says; nothing promised for Westminster Place.
 
-Subject: For The Shrapnel or your Service Officer: two VA caregiver pages for families
+- Subject shortened 4 Dec 2026 (ESCG worker, F774: Gini Dietrich, Spin Sucks, 16 Apr 2024: subject lines of one to five words, one call to action). Earlier subject, kept for the before/after count: "For The Shrapnel or your Service Officer: two VA caregiver pages for families". Not part of the email.
+
+Subject: For The Shrapnel: VA caregiving
 
 Hello Post 42,
 

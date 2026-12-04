@@ -10,7 +10,9 @@ Prepared by the ESCG worker, 3 Dec 2026 (cse_014eaiSd49BhSq5BA8C72iLR, ACQ-443).
 - 3 Dec 2026, F416 (Kathy Sierra, BoS 2012 'Building the Minimum Badass User', 'design for our user's users'): the second sentence now says what the ministry can do for a family that asks (hand them one page with the right office), not what the sheet is. Previous sentence: "A free one-page sheet may be useful to keep on hand: the public offices in Evanston to call for each situation, ...". Same facts, same link, disclosure unchanged.
 - 4 Dec 2026, F598 (Hormozi, $100M Leads affiliate kit, acquisition.com 'Affiliate Black Book', read 4 Dec): a partner shares more when the share is ready-made and benefits its own people. Added one optional bulletin line the ministry can paste as is, with its own tag bu-1204e so a bulletin visit is told apart from an email click. Previous text ended at "nothing is asked in return." Disclosure unchanged.
 
-Subject: A free one-page "who to call" sheet for your Senior Adult Ministry
+- Subject shortened 4 Dec 2026 (ESCG worker, F774: Gini Dietrich, Spin Sucks, 16 Apr 2024: subject lines of one to five words, one call to action). Earlier subject, kept for the before/after count: "A free one-page 'who to call' sheet for your Senior Adult Ministry". Not part of the email.
+
+Subject: Who-to-call sheet for your ministry
 
 Hello Evanston Church of God,
 

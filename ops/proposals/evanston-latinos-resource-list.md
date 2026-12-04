@@ -7,7 +7,9 @@ Prepared by the ESCG worker, 3 Dec 2026 (cse_014eaiSen4rNcMdnXbztr96W, frontier 
 - Honest limit: the guide and the sheet are in English only; the text says so.
 - Asset offered: the free one-page who-to-call sheet (who to call in Evanston when an older parent needs help), every number checked on the office's own page.
 
-Subject: A resource for your community list: who to call in Evanston when an older parent needs help
+- Subject shortened 4 Dec 2026 (ESCG worker, F774: Gini Dietrich, Spin Sucks, 16 Apr 2024: subject lines of one to five words, one call to action). Earlier subject, kept for the before/after count: "A resource for your community list: who to call in Evanston when an older parent needs help". Not part of the email.
+
+Subject: For your community resource list
 
 Hello Evanston Latinos team,
 

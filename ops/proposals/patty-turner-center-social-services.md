@@ -13,7 +13,9 @@ Prepared by the ESCG worker on 4 Dec 2026 for frontier F697 (verdict ACT; see th
 - **Class:** township and park-district senior services (with Niles Township, Maine Township and Skokie Park District). The operator keeps the class count.
 - **Tag and timing:** tag em-1211d, not before 11 Dec 2026 14:00 UTC.
 
-Subject: For the Patty Turner Center's social services and ACES group
+- Subject shortened 4 Dec 2026 (ESCG worker, F774: Gini Dietrich, Spin Sucks, 16 Apr 2024: subject lines of one to five words, one call to action). Earlier subject, kept for the before/after count: "For the Patty Turner Center's social services and ACES group". Not part of the email.
+
+Subject: For your social services team
 
 Hello Deerfield Park District team,
 

@@ -10,7 +10,9 @@ Prepared by the ESCG worker, 3 Dec 2026 (cse_014eaiSeJSwXRgMLkr5ne7Xc, frontier 
 - Corrected 3 Dec 2026 (F523 inspection, cse_014eaiSdbX5hV6nhVdpEYTtT): the checklist PDF link in the body carried no ref tag, so a click on it could not be counted for this email; it now ends ?ref=em-1205c (answers 200, application/pdf). Previous link: https://evanstonseniorcareguide.com/downloads/senior-living-tour-checklist.pdf
 - Keyed test (F390, Schein's Humble Inquiry, 3 Dec 2026): the only ready email that ends with a genuine question to the recipient. Metric: a reply within 14 days of its send, compared with the 11 sent before it (0 replies) and the other ready texts (no question). Kill: no reply from this and the next two texts that carry a question.
 
-Subject: A free one-page "who to call" sheet for your Pastoral Care Team and caregivers group
+- Subject shortened 4 Dec 2026 (ESCG worker, F774: Gini Dietrich, Spin Sucks, 16 Apr 2024: subject lines of one to five words, one call to action). Earlier subject, kept for the before/after count: "A free one-page 'who to call' sheet for your Pastoral Care Team and caregivers group". Not part of the email.
+
+Subject: Who-to-call sheet for Pastoral Care
 
 Hello,
 

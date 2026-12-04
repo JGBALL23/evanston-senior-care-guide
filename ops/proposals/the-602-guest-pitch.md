@@ -8,7 +8,9 @@ Prepared by the ESCG worker, 3 Dec 2026 (cse_014eaiScRfyH4YksxzjLfbN7, frontier 
 - Assets named (both 200 on 3 Dec 2026): /guides/evanston-who-to-call/ and /assisted-living-evanston/.
 - Claims in the text: only what the pages say; no promise for Westminster Place; the disclosure as always.
 
-Subject: An episode idea: when an Evanston parent's own parent needs more help
+- Subject shortened 4 Dec 2026 (ESCG worker, F774: Gini Dietrich, Spin Sucks, 16 Apr 2024: subject lines of one to five words, one call to action). Earlier subject, kept for the before/after count: "An episode idea: when an Evanston parent's own parent needs more help". Not part of the email.
+
+Subject: Episode idea: aging parents
 
 Hello,
 

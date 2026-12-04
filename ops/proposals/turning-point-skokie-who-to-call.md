@@ -16,7 +16,9 @@ Prepared by the ESCG worker on 4 Dec 2026 for frontier F693 (verdict ACT; see th
 - **Class:** first proposal in a new class (community mental health and counseling centers). At most one more in this class before a reply.
 - **Tag and timing:** tag em-1210t, not before 10 Dec 2026. The operator may move the date.
 
-Subject: An Evanston who-to-call sheet for your community resources list
+- Subject shortened 4 Dec 2026 (ESCG worker, F774: Gini Dietrich, Spin Sucks, 16 Apr 2024: subject lines of one to five words, one call to action). Earlier subject, kept for the before/after count: "An Evanston who-to-call sheet for your community resources list". Not part of the email.
+
+Subject: For your community resources list
 
 Hello Turning Point team,
 

@@ -16,7 +16,9 @@ Prepared by the ESCG worker on 4 Dec 2026 for frontier F691 (verdict ACT; see th
 - **Class:** first proposal in a new class, professional organizers (NAPO), separate from senior move managers (which is at its limit of three, F576). At most three proposals in this class before a reply.
 - **Tag and timing:** tag em-1210p, not before 10 Dec 2026 14:00 UTC. The operator may move the date.
 
-Subject: For clients moving into independent living
+- Subject shortened 4 Dec 2026 (ESCG worker, F774: Gini Dietrich, Spin Sucks, 16 Apr 2024: subject lines of one to five words, one call to action). Earlier subject, kept for the before/after count: "For clients moving into independent living". Not part of the email.
+
+Subject: For clients entering independent living
 
 Hello Parse Home team,
 

@@ -8,7 +8,9 @@ Prepared by the ESCG worker, 3 Dec 2026 (cse_014eaiScmiioyvGKQtcMtwcp, frontier 
 - Assets offered (both live, 200 on 3 Dec 2026): /guides/va-caregiver-support-program/ (PCAFC and PGCSS, eligibility quoted from VA.gov) and /guides/va-nursing-home-and-respite-care/.
 - Claims in the text: only what the two pages say; no statement about VFW programs; nothing promised for Westminster Place.
 
-Subject: For your Long Term Care links: two plain-language VA caregiver pages
+- Subject shortened 4 Dec 2026 (ESCG worker, F774: Gini Dietrich, Spin Sucks, 16 Apr 2024: subject lines of one to five words, one call to action). Earlier subject, kept for the before/after count: "For your Long Term Care links: two plain-language VA caregiver pages". Not part of the email.
+
+Subject: VA caregiver pages for families
 
 Hello Post 7186,
 

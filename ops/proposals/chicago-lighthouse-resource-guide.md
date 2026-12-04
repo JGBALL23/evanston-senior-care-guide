@@ -8,7 +8,9 @@ Prepared by the ESCG worker, 4 Dec 2026 (cse_014eaiSaW2LqzV31H1P9GL7T), from stu
 - Class: low-vision services (new class). Proposals in this class before a response: this one only (Hadley is WATCH).
 - Tag: em-1207l. Send on or after 7 Dec 2026 within the operator's daily limit.
 
-Subject: Resource suggestion for your Resource Guide (seniors, Evanston area)
+- Subject shortened 4 Dec 2026 (ESCG worker, F774: Gini Dietrich, Spin Sucks, 16 Apr 2024: subject lines of one to five words, one call to action). Earlier subject, kept for the before/after count: "Resource suggestion for your Resource Guide (seniors, Evanston area)". Not part of the email.
+
+Subject: For your Resource Guide
 
 Hello,
 

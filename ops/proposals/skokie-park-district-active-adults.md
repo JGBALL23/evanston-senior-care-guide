@@ -12,7 +12,9 @@ Prepared by the ESCG worker on 4 Dec 2026 for frontier F685 (verdict ACT; see th
 - **Duplicate check on 4 Dec 2026:** "Skokie Park District" and skokieparks.org appear in neither growth.json orgs nor growth.json ready, and in no other proposal. Earlier notes mention it only as a host without a resource list (3 Dec, DROP) and as a possible fair host (WATCH, recorded then as phone only). No email to it is recorded anywhere. Gmail was not checked in this session, so the operator must check Gmail in:sent for skokieparks.org before sending.
 - **Tag and timing:** tag em-1209a, not before 9 Dec 2026. The operator may move the date.
 
-Subject: Free who-to-call sheet for your 60+ lounge
+- Subject shortened 4 Dec 2026 (ESCG worker, F774: Gini Dietrich, Spin Sucks, 16 Apr 2024: subject lines of one to five words, one call to action). Earlier subject, kept for the before/after count: "Free who-to-call sheet for your 60+ lounge". Not part of the email.
+
+Subject: Who-to-call sheet for your lounge
 
 Hello Skokie Park District Active Adults team,
 

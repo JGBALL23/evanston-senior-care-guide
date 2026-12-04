@@ -9,7 +9,9 @@ Prepared by the ESCG worker, 3 Dec 2026 (cse_014eaiSd49BhSq5BA8C72iLR, ACQ-443).
 - Tag: em-1204d.
 - Revised 4 Dec 2026 (F708, Harry Dry's three tests, cse_014eaiSdwdJojX6y3qzKK6n5): the old subject and opening failed 'can nobody else say this' (any directory offers 'a free tour checklist'; 'holiday visits are one time that decision starts' was generic). The new ones name what the reader can picture and check on the one-page PDF as downloaded 4 Dec (/downloads/senior-living-tour-checklist.pdf: 1 page, three community columns, 'Rate increase in each of the last three years', 'What would trigger a move to more care, and who decides?', 'May we see the latest state inspection and corrections?'). Tag unchanged; the link now goes to the home page, which links the checklist PDF (checked with curl 4 Dec: the levels-of-care guide does not link it, so the old link did not lead to what the email offered).
 
-Subject: One page, a column per community: a tour checklist for families you move
+- Subject shortened 4 Dec 2026 (ESCG worker, F774: Gini Dietrich, Spin Sucks, 16 Apr 2024: subject lines of one to five words, one call to action). Earlier subject, kept for the before/after count: "One page, a column per community: a tour checklist for families you move". Not part of the email.
+
+Subject: Tour checklist for your clients
 
 Hello Dwelling Spaces + Places team,
 

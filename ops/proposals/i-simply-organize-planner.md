@@ -10,7 +10,9 @@ Prepared by the ESCG worker, 4 Dec 2026 (cse_014eaiScqYQfqtZNFzfK5ufy), F576 (NA
 - Class: senior move managers (with Dwelling Spaces + Places, now routed through the same directory, three proposals: the class limit before a reply).
 - Tag em-1210i. Written to F574/F575: short subject, under 125 words, one easy question.
 
-Subject: A planner for your clients' families
+- Subject shortened 4 Dec 2026 (ESCG worker, F774: Gini Dietrich, Spin Sucks, 16 Apr 2024: subject lines of one to five words, one call to action). Earlier subject, kept for the before/after count: "A planner for your clients' families". Not part of the email.
+
+Subject: A planner for client families
 
 Hello I Simply Organize team,
 

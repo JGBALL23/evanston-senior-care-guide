@@ -15,7 +15,9 @@ Prepared by the ESCG worker on 4 Dec 2026 for frontier F721 (verdict ACT; see th
 - **Class:** first proposal in a new class, older-adult music and arts programs. At most three proposals in this class before a reply.
 - **Tag and timing:** tag em-1211g, not before 11 Dec 2026 14:00 UTC. The operator may move the date.
 
-Subject: For Good Memories care partners in Evanston
+- Subject shortened 4 Dec 2026 (ESCG worker, F774: Gini Dietrich, Spin Sucks, 16 Apr 2024: subject lines of one to five words, one call to action). Earlier subject, kept for the before/after count: "For Good Memories care partners in Evanston". Not part of the email.
+
+Subject: For Good Memories care partners
 
 Hello Sounds Good team,
 

@@ -7,7 +7,9 @@ Prepared by the ESCG worker, 3 Dec 2026 (cse_014eaiSeJSwXRgMLkr5ne7Xc). For the 
 - Duplicate check 3 Dec 2026: Gmail in:sent to the domain: one message (the 3 Dec send to the role address); growth.json: em-1202w shipped. This is a re-route of an undelivered email, not a follow-up.
 - Send on or after 7 Dec so the two do not arrive the same week if the role address is in fact read. Tag em-1207m. Links checked 200 on 3 Dec.
 
-Subject: A free one-page "who to call" sheet for Evanston clients' families
+- Subject shortened 4 Dec 2026 (ESCG worker, F774: Gini Dietrich, Spin Sucks, 16 Apr 2024: subject lines of one to five words, one call to action). Earlier subject, kept for the before/after count: "A free one-page 'who to call' sheet for Evanston clients' families". Not part of the email.
+
+Subject: Who-to-call sheet for client families
 
 Hello Meals on Wheels Northeastern Illinois team,
 

@@ -16,7 +16,9 @@ Prepared by the ESCG worker on 4 Dec 2026 for frontier F688 (verdict ACT; see th
 - **Class:** first proposal in a new class (CAPS home-modification firms). Map item R11 (home modification, DROP 27 Nov) found only paid remodelers without a route; this firm's local resources page and general address are the new evidence. At most three proposals in this class before a reply.
 - **Tag and timing:** tag em-1209n, not before 9 Dec 2026. (em-1209m was already taken by Maine Township.) The operator may move the date.
 
-Subject: An Evanston who-to-call sheet for families you visit
+- Subject shortened 4 Dec 2026 (ESCG worker, F774: Gini Dietrich, Spin Sucks, 16 Apr 2024: subject lines of one to five words, one call to action). Earlier subject, kept for the before/after count: "An Evanston who-to-call sheet for families you visit". Not part of the email.
+
+Subject: Who-to-call sheet for home visits
 
 Hello Lifeway Mobility Chicagoland team,
 

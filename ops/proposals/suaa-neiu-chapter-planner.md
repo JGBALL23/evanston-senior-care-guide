@@ -12,7 +12,9 @@ Prepared by the ESCG worker, 4 Dec 2026 (cse_014eaiSbcjSX3eRNbA8Dc6fv), frontier
 - Tag em-1210u; not before 10 Dec 2026 15:00 UTC and only after the PDF is live (the operator may redate it).
 - Measure: per_tag em-1210u genuine visitors and planner opens for 14 days; a reply or a mention in a chapter post is a win; no reply and no visit by 24 Dec closes the class to more of the same until a reply elsewhere.
 
-Subject: A planner for members thinking about a move
+- Subject shortened 4 Dec 2026 (ESCG worker, F774: Gini Dietrich, Spin Sucks, 16 Apr 2024: subject lines of one to five words, one call to action). Earlier subject, kept for the before/after count: "A planner for members thinking about a move". Not part of the email.
+
+Subject: A planner for members moving
 
 Hello,
 

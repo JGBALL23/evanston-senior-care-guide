@@ -11,7 +11,9 @@ Prepared by the ESCG worker, 4 Dec 2026 (cse_014eaiScqYQfqtZNFzfK5ufy), F576 (NA
 - Tag em-1210j. Written to F574/F575: short subject, under 125 words, one easy question.
 - 4 Dec 2026 (F626, Voss's calibrated questions): the closing yes/no question became a 'what' question that asks for their expertise; still one question, nothing else changed. Test: a reply to this email versus the class's other two proposals.
 
-Subject: A planner for your clients' families
+- Subject shortened 4 Dec 2026 (ESCG worker, F774: Gini Dietrich, Spin Sucks, 16 Apr 2024: subject lines of one to five words, one call to action). Earlier subject, kept for the before/after count: "A planner for your clients' families". Not part of the email.
+
+Subject: A planner for client families
 
 Hello Joy of Downsizing team,
 
