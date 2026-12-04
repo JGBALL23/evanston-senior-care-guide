@@ -16946,8 +16946,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeAyV41hgUC6gYHH14",
-   "utc": "2026-12-04T09:51Z",
-   "since_utc": "2026-12-04T09:51Z"
+   "utc": "2026-12-04T09:55Z",
+   "since_utc": "2026-12-04T09:51Z",
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
@@ -23265,6 +23266,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T09:55Z",
+     "run": "cse_014eaiSeAyV41hgUC6gYHH14",
+     "key": "frontier-f773",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Avidor Evanston home, FAQ and contact pages read 4 Dec 2026 (curl, nothing submitted): category named first, FAQ separates active adult (no meals, transport or care) from independent living and assisted living, tour as last step. Our independent-living-evanston never mentions 55+ rentals; the one-sentence fix needs an…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-04T09:50Z",
      "run": "cse_014eaiSdGyMbRTqvQ1uBEEmB",
      "key": "frontier-f770",
@@ -24896,17 +24908,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 4 Dec 2026: MGMA referral communication article, VGM physician liaison strategies, BD Emerson physician liaison programs, United Hospital Fund Next Step in Care provider guide (capc.org); McKnight's article 403 (not read). Liaisons earn referrals by repeated contact, fixing the office's own problem, and dropping …",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-04T03:11Z",
-     "run": "cse_014eaiSavPJQcvTEEMvVtZL8",
-     "key": "frontier-f634",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: five Huthwaite International pages (SPIN questions blog, applies-science blog, Why SPIN still works, Rackham hypothesis interview, Science behind SPIN Selling whitepaper; the firm's own research claims). Lesson: a busy professional acts on a need they voice, and benefits offered for an unvoiced need d…",
      "verdict": "act"
     }
    ],
@@ -38965,9 +38966,14 @@
      "evidence": "keyword search of planner/frontier/questions, ops/strategy, ops/proposals, ops/research, ops/growth.json and the opportunity map on 4 Dec 2026 finds 0 mentions of this source. Make read of 2 Dec 2026 (period 2-29 Nov): 2461 impressions, 8 clicks, average position 32.3. Addendum CLIENT ACQUISITION FIRST (3 Dec): ~25 partner emails with no human reply, no tour request.",
      "output": "Note in ops/strategy/; one concrete change prepared (a review PR within the day's limits, a page task, or an edit to an existing banked post) or nothing to apply with the reason.",
      "why": "Addendum CLIENT ACQUISITION FIRST (2) BUYER: independent living decisions in Evanston; Avidor is named by the directories on 'senior living Evanston IL' (1 Dec) but its own path was never walked.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T09:53Z",
-     "added_by": "cse_014eaiSeAyV41hgUC6gYHH14"
+     "added_by": "cse_014eaiSeAyV41hgUC6gYHH14",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T09:55Z",
+     "run": "cse_014eaiSeAyV41hgUC6gYHH14",
+     "added": 0,
+     "result": "Avidor Evanston home, FAQ and contact pages read 4 Dec 2026 (curl, nothing submitted): category named first, FAQ separates active adult (no meals, transport or care) from independent living and assisted living, tour as last step. Our independent-living-evanston never mentions 55+ rentals; the one-sentence fix needs an allowed-host source and the only one found (775 ILCS 5/3-106) is out of scope. Watch: reopens with an allowed-host description of 55+ housing or a 55+ query in Search Console. ops/strategy/F773-avidor-evanston-visit-path.md"
     },
     {
      "id": "F774",
