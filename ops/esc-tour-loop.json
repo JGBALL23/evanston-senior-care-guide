@@ -1133,12 +1133,12 @@
   },
   {
    "id": "ACQ-615",
-   "task": "Live-page improvement (review PR against main, from current main, within the next Chicago day's live-page limit): in parent-keeps-falling-at-home-illinois add one short passage on shoes and slippers, quoting IDPH's falls page exactly (\"Wear rubber-soled, supportive, low-heeled shoes, even at home, to avoid slipping. Do not walk in socks, stockings or backless slippers.\") with its scope stated (IDPH Disability and Health Program falls page, general falls-prevention advice), plus its SRC entry; set the reviewed date with the LIBRARY DATE rule.",
+   "task": "Live-page improvement (review PR against main, from current main, within the next Chicago day's live-page limit): in parent-keeps-falling-at-home-illinois add one short passage on feet and shoes: IDPH's falls page quoted exactly (\"Wear rubber-soled, supportive, low-heeled shoes, even at home, to avoid slipping. Do not walk in socks, stockings or backless slippers.\"), and Medicare.gov's foot-care page with its Part B scope (\"Part B covers podiatrist (foot doctor) foot exams or treatment if you need medically necessary treatment for foot injuries or diseases (like hammer toe, bunion deformities, and heel spurs)\"; routine care such as nail trimming usually not covered; 20% after the Part B deductible); SRC entries for both; reviewed date under the LIBRARY DATE rule.",
    "workstream": "search",
    "lane": "search",
    "source": "plan",
    "key": "search:falls-guide-footwear-idph",
-   "evidence": "F880 (4 Dec 2026, ops/strategy/F880-podiatry-falls-route.md): the live falls guide (main, read 4 Dec) has no word on feet or footwear; CDC STEADI names foot problems and unsafe shoes as fall-risk factors, but cdc.gov is not an allowed host; IDPH's page dph.illinois.gov/topics-services/life-stages-populations/disability-health-program/falls.html (read 4 Dec 2026, curl 200) lists 'Poorly fitting footwear' among fall risk factors and gives the shoe advice quoted in the task.",
+   "evidence": "F880 (4 Dec 2026): live falls guide has no word on feet or footwear; CDC STEADI (not an allowed host) names foot problems and unsafe shoes as fall-risk factors and advises seeing a podiatrist. Allowed-host sources read 4 Dec 2026 with curl 200: dph.illinois.gov .../disability-health-program/falls.html ('Poorly fitting footwear' among risk factors; the shoe advice quoted) and medicare.gov/coverage/foot-care (Part B podiatrist coverage for medically necessary treatment; routine foot care usually not covered). F883 found the coverage page uncited anywhere in build-guides.py.",
    "expected_tour_acquisition_value": "The falls guide answers a step a family can take this week, so families at the 'keeps falling' moment (one of the commonest triggers for an assisted living search) stay on the guide that offers the tour; measured as tour-form views from that guide.",
    "impact": 2,
    "confidence": 4,
@@ -17334,9 +17334,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSegAf9EyefZ9M7HRWh",
-   "utc": "2026-12-04T18:31Z",
+   "utc": "2026-12-04T18:32Z",
    "since_utc": "2026-12-04T18:26Z",
-   "productive_min": 4
+   "productive_min": 5
   },
   "monitor": {
    "last_utc": "2026-12-04T15:00Z"
@@ -23516,6 +23516,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T18:32Z",
+     "run": "cse_014eaiSegAf9EyefZ9M7HRWh",
+     "key": "frontier-f883",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "Read 4 Dec 2026: medicare.gov/coverage/foot-care (curl 200; /coverage/foot-exams-treatment answers 404): 'Part B covers podiatrist (foot doctor) foot exams or treatment if you need medically necessary treatment for foot injuries or diseases (like hammer toe, bunion deformities, and heel spurs)'; routine foot care such…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-04T18:31Z",
      "run": "cse_014eaiSegAf9EyefZ9M7HRWh",
      "key": "frontier-f882",
@@ -25151,17 +25162,6 @@
      "added": 0,
      "result": "Read 4 Dec 2026: evanstonwomen.org 'Delta Sigma Theta' page; web search for the chapter's own site and contact (Shorefront history, Northwestern FSL undergrad chapter, other chapters only). Purpose is public service and scholarships; no own site, no aging/caregiving program, no general address found. Watch: reopens if…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T08:47Z",
-     "run": "cse_014eaiSbcjSX3eRNbA8Dc6fv",
-     "key": "frontier-f737",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "Read 4 Dec 2026: wintrust.com Plan for the future and its Jul 2023 attorneys-and-bankers estate article, wintrustwealth.com home, northerntrust.com Institute 'New Longevity and End-of-Life Care' (two other NT URLs 404). Both route every enquiry to contact forms or experts, publish no community-resource list or general…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -41092,6 +41092,23 @@
      "run": "cse_014eaiSegAf9EyefZ9M7HRWh",
      "added": 0,
      "result": "Read 4 Dec 2026: PC(USA) Care Partner Toolkit (pcusa.org, June 2026 file, 44 pages, pdftotext). Its congregation quicksheet asks care teams to 'Place regular articles in your church newsletter about services/resources that can benefit persons who are caregiving' and to link families to the Area Agency on Aging; its support-group topics start with 'When do you know when someone needs help/care?' and include 'Housing options'. Our outreach already hands a host exactly that: growth.json holds a ready bulletin/newsletter paragraph for any host, and two congregational emails shipped (no reply yet)…"
+    },
+    {
+     "id": "F883",
+     "priority": 3,
+     "lever": "pages for families at a care decision",
+     "question": "Does an allowed-host page (medicare.gov or illinois.gov) say when Medicare pays for a podiatrist and list local evidence-based falls classes, so the falls guide can name the foot-doctor step and a class without a cdc.gov citation?",
+     "evidence": "medicare.gov coverage pages and illinois.gov falls-class pages, read today; build-guides.py on main for existing citations.",
+     "output": "Scope added to ACQ-615, or drop with the reason.",
+     "why": "F880 found the podiatrist step only on cdc.gov, which guides may not cite; the falls guide is the page for the 'keeps falling' trigger.",
+     "status": "explored",
+     "added_utc": "2026-12-04T18:32Z",
+     "added_by": "cse_014eaiSegAf9EyefZ9M7HRWh",
+     "verdict": "act",
+     "explored_utc": "2026-12-04T18:32Z",
+     "run": "cse_014eaiSegAf9EyefZ9M7HRWh",
+     "added": 0,
+     "result": "Read 4 Dec 2026: medicare.gov/coverage/foot-care (curl 200; /coverage/foot-exams-treatment answers 404): 'Part B covers podiatrist (foot doctor) foot exams or treatment if you need medically necessary treatment for foot injuries or diseases (like hammer toe, bunion deformities, and heel spurs)'; routine foot care such as nail trimming is usually not covered; 20% after the Part B deductible. Not cited anywhere in build-guides.py on main. Act: added to the scope of ACQ-615 (falls guide, from 5 Dec 06:00Z) instead of a new task. Falls classes: web results show A Matter of Balance on cms.illinois…"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
