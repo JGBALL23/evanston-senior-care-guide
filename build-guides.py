@@ -397,6 +397,9 @@ SRC = {
                                       'newsandpublications/publications/documents/ltc-resrights.pdf'),
     "hfs_ltc_brochure": ('Illinois HFS — Long Term Care Services brochure (HFS 3191)',
                          'https://hfs.illinois.gov/info/brochures-and-forms/brochures/hfs3191.html'),
+    "hfs_las_notice_2025": ('Illinois HFS Provider Notice, 14 February 2025 — '
+                            'Long Term Care Admission Screening and Assessment Requirements',
+                            'https://hfs.illinois.gov/medicalproviders/notices/notice.prn250214b.html'),
     "hfs_preadmission_notice": ('Illinois HFS Provider Notice, 4 April 2017 — '
                                 'Pre-admission screening (PASRR and Determination of Need)',
                                 'https://hfs.illinois.gov/medicalproviders/notices/notice.prn170404a.html'),
@@ -3718,7 +3721,7 @@ GUIDES = [
         "bridge": ("Knowing that a screening is required is a different "
                "question from knowing whether a nursing home is even the "
                "setting your parent actually needs."),
-        "reviewed": "2026-11-25",
+        "reviewed": "2026-12-04",
         # Joined the library on this date; re-read in full on the review date above
         # (accuracy audit, 25 Nov 2026). Keeps the library-level dates where they were.
         "listed": "2026-11-17",
@@ -3739,7 +3742,7 @@ GUIDES = [
                    "Level I screen</strong> for serious mental "
                    "illness or an intellectual/developmental disability. Both must be "
                    "completed before admission."),
-        "sources": srcs("hfs_preadmission_notice", "hfs_ltc_brochure", "idoa_ccp"),
+        "sources": srcs("hfs_las_notice_2025", "hfs_preadmission_notice", "hfs_ltc_brochure", "idoa_ccp"),
         "body": [
             ("Two different checks, not one", [
                 "<p>Families researching this usually find the word "
@@ -3805,15 +3808,26 @@ GUIDES = [
             ]),
             ("Timing, and what happens if it is skipped", [
                 "<p>Both screens have to happen <strong>before</strong> admission to the "
-                "nursing facility, not afterward as paperwork to catch up on. The HFS "
-                "notice sets out minimum timelines for the hospital-discharge case: "
-                "discharge planners must contact the CCU &ldquo;at least 24 hours in "
-                "advance of a pending discharge,&rdquo; and the notice states that, "
-                "since 1 January 2017, &ldquo;CCUs must complete the screening within "
-                "one day of the request.&rdquo; This guide is reading a 2017 notice to "
-                "providers, not a page that states today's timeline, so treat those two "
-                "figures as the rule as written then and confirm the current turnaround "
-                "with the CCU rather than assuming nothing has changed since.</p>",
+                "nursing facility, not afterward as paperwork to catch up on. A newer "
+                "HFS provider notice, dated 14 February 2025, sets out the current "
+                "turnaround for anyone applying to a Medicaid-certified nursing "
+                "facility: &ldquo;Hospitals are required to enter a request for a DON "
+                "in APRO at least 24-hours prior to discharge,&rdquo; and &ldquo;CCUs "
+                "are required to complete the DON/Screen within 24-hours of the "
+                "request&rdquo; (APRO is AssessmentPro, the state's online screening "
+                "system). The same notice says the PASRR Level I result is typically "
+                "available in under two hours, if not immediately, and that a DON "
+                "score of 29 or greater is needed for that admission. The 2017 notice "
+                "cited below had already set a 24-hour lead time and one-day "
+                "completion for the hospital-discharge case.</p>",
+                "<p>Families can speed this up. The 2025 notice says each screening "
+                "relies on information obtained directly from the person, a guardian, "
+                "or authorized representatives and caregivers, and that "
+                "&ldquo;Cooperation with interview scheduling and the provision of "
+                "supporting and required documentation is key to ensuring the "
+                "quickest turnaround&rdquo;. In practice: answer the screener's call "
+                "promptly and have ready whatever documents the screener asks "
+                "for.</p>",
                 "<p>The consequence of skipping it is stated plainly: the notice says "
                 "the state &ldquo;will continue to reject claims for reimbursement of "
                 "LTC services provided prior to the completion&rdquo; of the required "
