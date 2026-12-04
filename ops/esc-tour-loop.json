@@ -15545,10 +15545,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T03:26Z",
-  "event": "Make controller: completion of cse_014eaiSavPJQcvTEEMvVtZL8",
-  "picked": "none (frontier F640-F645 explored)",
-  "why": "Worked: opened and answered six studies F640-F645 (link reclamation, Sunrise path, dental/eye offices, condo newsletters: drop; Sugarman, Caples: watch, unreadable); nothing applied; stopped: no-worthwhile-work; resume: monitor 04:44Z, package cut 05:00Z"
+  "utc": "2026-12-04T03:33Z",
+  "event": "Make controller: completion of cse_014eaiScywBQNEReDn1Prush",
+  "picked": "none (frontier F646 drop, F647 watch, F648 act, F649 watch, F650 drop, F651 drop)",
+  "why": "Worked: six studies F646-F651 (Maine Township ACT: proposal em-1209m; cold email benchmarks and Pulizzi watch; MyLifeSite, Morton Grove, Ferrazzi drop); stopped: no-worthwhile-work; resume: monitor 04:44Z, package cut 05:00Z"
  },
  "last_verified_action": "ACQ-583 done 2026-12-04T02:38Z: Review PR #175 against main (branch claude/il-stay-home-comparison, head 59ff01b): under 'What it costs' on independent-living-evanston, a list of the current …",
  "last_stop": {
@@ -16466,15 +16466,74 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeQaYVFtHWGjDtQ45u",
-   "utc": "2026-12-04T03:33Z",
-   "since_utc": "2026-12-04T03:27Z",
-   "productive_min": 7
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeQaYVFtHWGjDtQ45u",
+    "start_utc": "2026-12-04T03:27Z",
+    "end_utc": "2026-12-04T03:33Z",
+    "launch": "completion of cse_014eaiScywBQNEReDn1Prush",
+    "outcome": "Worked: six studies F646-F651 (Maine Township ACT: proposal em-1209m; cold email benchmarks and Pulizzi watch; MyLifeSite, Morton Grove, Ferrazzi drop); stopped: no-worthwhile-work; resume: monitor 04:44Z, package cut 05:00Z",
+    "done": 0,
+    "changed": 3,
+    "tasks": "none (frontier F646 drop, F647 watch, F648 act, F649 watch, F650 drop, F651 drop)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T04:44Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 12.9,
+    "budget_used_hours_7d": 21.9,
+    "productive_min": 7,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready: none; plan: not due; sweep: none due; fallback: resting until 14:47Z; projects: none due; project discovery: not due; frontier: six opened and answered (F648 act with a PJ08 proposal; F647 shows 0 of ~25 replies is within benchmark range, judge at 60 clean sends); monitor not due until 04:44Z; package window opens 05:00Z",
+    "resume_when": "monitor due 04:44Z; daily package cut window 05:00Z; ACQ-518/525 at 05:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 36,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 6,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f649",
+      "frontier-f651",
+      "frontier-f650",
+      "frontier-f648",
+      "frontier-f646",
+      "frontier-f647"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScywBQNEReDn1Prush",
     "start_utc": "2026-12-04T03:17Z",
@@ -21871,62 +21930,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSemyuTywGjdpV4Mhgb",
-    "start_utc": "2026-12-01T09:42Z",
-    "end_utc": "2026-12-01T09:45Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: planned demand (+1 topic on drafts 0cedca0: couples where one needs more care) and search (+0); stopped: no-worthwhile-work; resume: 12:00Z ACQ-348 / 12:42Z backlog discovery",
-    "done": 1,
-    "changed": 4,
-    "tasks": "ACQ-365 done",
-    "next": "no",
-    "wake_minutes": 105,
-    "next_due_utc": "2026-12-01T12:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.4,
-    "budget_used_hours_7d": 15.5,
-    "productive_min": 1,
-    "deliverables": [
-     "demand_topic:drafts 0cedca0"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "demand: planned twice, +1 (ACQ-365, couples topic, 4 public forum questions) then Open full (3); search: sitemap crawl of 58 URLs all clean, every page with Search Console impressions changed or pending within 28 days, +0, cooling to 3 Dec 09:45Z; build/publish/technical/conversion/distribution/partnerships: cooling (build to 18:10Z, publish 20:57Z, technical 2 Dec 10:04Z, partnerships 2 Dec 06:13Z, conversion and distribution 3 Dec); sweeps: none due (publish-ready 17:13Z, asset-gaps 17:27Z); backlog discovery resting to 12:42Z; frontier: 0 open questions; projects: none due (15:00Z); package: cut today (#123), no recut due; NEVER IDLE: Facebook post texts ready for every slot 1-10 Dec plu…",
-    "resume_when": "12:00Z ACQ-348 due, 12:42Z backlog discovery, or a new Search Console read from Make, or the #123 merge",
-    "sweep_due_left": [],
-    "sessions_24h": 28,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T03:26Z",
+   "written_utc": "2026-12-04T03:33Z",
    "eligible_now": 1,
    "next_due": [
     {
@@ -21974,7 +21981,7 @@
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": []
   },
-  "next_discovery": "Next: monitor 04:44Z, package cut 05:00Z (include PR #175; FOR THE OPERATOR: em-1130y FSG and em-1130z NSV are ready corrected re-sends that never reached the list before 4 Dec; em-1130u Highland Park and em-1130v Lake Forest wait on the supervisor's reading of the municipal class limit). Open recommended addition on #175: name the freeze's yearly PTAX-340 filing for readers outside Cook County.",
+  "next_discovery": "Monitor due 04:44Z and the daily package cut from 05:00Z; ACQ-518/525 at 05:00Z. Learning refill continues (six more L questions). Waiting on Joseph: decision A (phone line) and the ONLY YOU items.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
