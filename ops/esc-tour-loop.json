@@ -17359,7 +17359,11 @@
   "lock": {
    "holder": "cse_014eaiSd1TDdDTmoGaxNTKFB",
    "utc": "2026-12-04T19:34Z",
-   "since_utc": "2026-12-04T19:34Z"
+   "since_utc": "2026-12-04T19:34Z",
+   "current": {
+    "what": "plan:publish",
+    "since_utc": "2026-12-04T19:34Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-04T15:00Z"
@@ -22844,9 +22848,9 @@
      187
     ],
     "owner_open": 1,
-    "cooldown_until_utc": "2026-12-04T20:00Z",
-    "last_planned_utc": "2026-12-04T08:00Z",
-    "last_plan_result": "4 Dec 2026: compared every ops/reviews packet marked publish-ready with batch #169 (head fac1e7c) and package #168 branch claude/package-20261203-3: parent-living-alone-lonely-illinois is in #169; parent-belongings-moving-assisted-living-evanston and parent-with-dementia-wandering-missing-illinois …",
+    "cooldown_until_utc": "2026-12-05T07:34Z",
+    "last_planned_utc": "2026-12-04T19:34Z",
+    "last_plan_result": "4 Dec 2026: compared all 43 ops/reviews packets marked publish-ready with main (build-guides.py at clone of 209f38e) and batch #187 (head afe0627, open, mergeable clean): 41 slugs already on main; parent-losing-sight-medicare-va-illinois is in #187; planner-sheet is the senior-living-planner PDF fr…",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request"
    },
@@ -23133,6 +23137,7 @@
    }
   ],
   "log": [
+   "2026-12-04T19:34Z publish +0: 4 Dec 2026: compared all 43 ops/reviews packets marked publish-ready with main (build-guides.py at clone of 209f38e) and batch #187 (head afe0627, open, mergea…",
    "2026-12-04T18:17Z build +0: 4 Dec 2026 18:2xZ: same evidence as this session's 18:0x pass and asset-gaps sweep (DEMAND.md Open, Search Console read of 2 Dec, guide index on main and draft…",
    "2026-12-04T17:58Z build +1: 4 Dec 2026 18:0xZ: DEMAND.md Open on drafts re-read: the low-vision topic (added 3 Dec 08:52Z) is now over 30 hours open and the 4 Dec 6 AM routine did not wri…",
    "2026-12-04T08:26Z demand +0: 4 Dec 2026 08:27Z: DEMAND.md on drafts read (clone of drafts): ## Open already lists three topics (couples in assisted living or memory care, vision loss, home…",
@@ -23171,8 +23176,7 @@
    "2026-11-30T09:19Z publish +0: Read 30 Nov 2026: drafts f8cab78 vs main; the 5 drafts-only guide pages (dementia-evaluation-parent-illinois, illinois-nursing-home-bed-hold-hospitalization, l…",
    "2026-11-30T06:38Z build +0: Second pass of 30 Nov 2026, same evidence as the 06:16Z pass (which added ACQ-302, now built, verified and in package #114). The Chicago day's new-page budget …",
    "2026-11-30T06:38Z conversion +0: Read 30 Nov 2026: outcomes --days 28 (34 genuine visitors, 22 from Facebook; 2 checklist opens, 1 assessment start, 1 tour-form view, 0 inquiries) and the conv…",
-   "2026-11-30T06:16Z build +1: Read 30 Nov 2026: guide slugs on drafts (51) and main, DEMAND.md Open (1 worker topic, ACQ-118, blocked on ilga.gov) and Done; live titles and descriptions of …",
-   "2026-11-29T21:48Z publish +0: Read 29 Nov 2026 after ACQ-290: all 4 drafts pages not on main are now in publish batch #110 (cead112); no other packet waits for porting. Nothing to add."
+   "2026-11-30T06:16Z build +1: Read 30 Nov 2026: guide slugs on drafts (51) and main, DEMAND.md Open (1 worker topic, ACQ-118, blocked on ilga.gov) and Done; live titles and descriptions of …"
   ],
   "budget_hours_per_day": 18,
   "budget_hours_per_week": 0,
