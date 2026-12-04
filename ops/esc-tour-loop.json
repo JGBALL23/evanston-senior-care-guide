@@ -16024,10 +16024,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T08:51Z",
-  "event": "Make controller: completion of cse_014eaiScp4Mw4gGRyzX58PRw",
-  "picked": "none (no ready tasks)",
-  "why": "Worked: six studies F737-F742 (1 act: SUAA NEIU planner offer em-1210u; 2 watch; 3 drop); stopped: no-worthwhile-work; resume: 15:00Z ACQ-076/ACQ-514 or package #168 merge"
+  "utc": "2026-12-04T09:00Z",
+  "event": "Make controller: completion of cse_014eaiSbcjSX3eRNbA8Dc6fv",
+  "picked": "none (frontier F743 act, F744 drop, F745 watch, F746 watch, F747 act, F748 watch)",
+  "why": "Worked: six studies F743-F748 (2 act, 3 watch, 1 drop): P-JAN-S09-L4 rewritten for strangers, banked post P-TALK-F747. stopped: no-worthwhile-work; resume: next refill or 15:00Z tasks"
  },
  "last_verified_action": "ACQ-601 done 2026-12-04T07:58Z: Ported parent-living-alone-lonely-illinois (drafts 2242f37; packet publish-ready after corrections, Corrections verified 4 Dec) into publish batch #169 as fac1…",
  "last_stop": {
@@ -16945,15 +16945,74 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSb9iFa6i1aAfBepc8M",
-   "utc": "2026-12-04T09:00Z",
-   "since_utc": "2026-12-04T08:52Z",
-   "productive_min": 5
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSb9iFa6i1aAfBepc8M",
+    "start_utc": "2026-12-04T08:52Z",
+    "end_utc": "2026-12-04T09:00Z",
+    "launch": "completion of cse_014eaiSbcjSX3eRNbA8Dc6fv",
+    "outcome": "Worked: six studies F743-F748 (2 act, 3 watch, 1 drop): P-JAN-S09-L4 rewritten for strangers, banked post P-TALK-F747. stopped: no-worthwhile-work; resume: next refill or 15:00Z tasks",
+    "done": 0,
+    "changed": 9,
+    "tasks": "none (frontier F743 act, F744 drop, F745 watch, F746 watch, F747 act, F748 watch)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T15:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 13.9,
+    "budget_used_hours_7d": 23.8,
+    "productive_min": 5,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready tasks: none; package: cut today, recut not due; monitor: not due (last 03:41Z); plan and sweeps: not due; fallback: resting until 19:59Z; projects: none due; project discovery: not due; inspect rota: no row past its interval (I07 and I03 done 4 Dec; weekly rows 3 Dec); frontier: six L questions opened and answered; F746 names a candidate lettered decision (WP tour line saying what a visit includes) for the next package cut; F748 browser read refused by permission check, not retried",
+    "resume_when": "2026-12-04T15:00Z (ACQ-076, ACQ-514, project step) or the next frontier refill while the learning hours have room",
+    "sweep_due_left": [],
+    "sessions_24h": 49,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 6,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f748",
+      "frontier-f747",
+      "frontier-f746",
+      "frontier-f745",
+      "frontier-f744",
+      "frontier-f743"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbcjSX3eRNbA8Dc6fv",
     "start_utc": "2026-12-04T08:43Z",
@@ -22460,68 +22519,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": false
-   },
-   {
-    "run": "cse_014eaiSdKB5Hd5Xjvw8HaKRZ",
-    "start_utc": "2026-12-01T23:57Z",
-    "end_utc": "2026-12-02T00:03Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: evening package #129 cut (9 PRs, #133/#138 out); F33 watch; channel-yield +0. stopped: no-worthwhile-work; resume: ACQ-402 after 16:00Z, package window 05:00Z",
-    "done": 1,
-    "changed": 4,
-    "tasks": "ACQ-401 done; ACQ-402 ready (not_before 2026-12-02T16:00Z, left for then)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-02T02:35Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 7.1,
-    "budget_used_hours_7d": 15.2,
-    "productive_min": 7,
-    "deliverables": [
-     "publish_pr:#129 @ 79c2970"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ACQ-401 done (package #129 at 79c2970). ACQ-402 left: supervisor set not_before 16:00Z. Frontier F33 answered watch (firm sites unreadable: directories only, Justia 403); frontier no longer due. Sweep channel-yield +0 (18 post texts already ready). Monitor not due until 03:43Z; plan not due; fallback not due; projects and project discovery not due; usage reserve at 421 of 480 minutes in 24h.",
-    "resume_when": "2026-12-02T02:29Z usage reserve room; 03:43Z monitor; 05:00Z daily package window; ACQ-402 at 16:00Z; or a merge of #129",
-    "sweep_due_left": [],
-    "sessions_24h": 37,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 1,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f33"
-     ],
-     "open_left": 4
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "ready tasks: ACQ-402"
-    ],
-    "discovery_room": false
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T08:51Z",
+   "written_utc": "2026-12-04T09:00Z",
    "eligible_now": 1,
    "next_due": [
     {
@@ -22581,7 +22582,7 @@
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": []
   },
-  "next_discovery": "15:00Z 4 Dec: ACQ-076, ACQ-514 and the PJ06 measurement (now with the F731 rule: dedicated Evanston memory-care page if the section earns no Evanston queries); monitor 15:41Z; sweeps 18:02Z. Waiting on Joseph: package #168 and decision A (Westminster Place phone line).",
+  "next_discovery": "Next due: ACQ-076, ACQ-514 and a project step at 15:00Z, monitor at 15:41Z, sweeps publish-ready and asset-gaps at 18:02Z; frontier refill while the 16 learning hours have room. Next package cut (5 Dec 05:00Z) may carry F746 decision: may the Westminster Place tour line say what a visit includes (Joseph only).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
