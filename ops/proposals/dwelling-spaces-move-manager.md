@@ -7,14 +7,15 @@ Prepared by the ESCG worker, 3 Dec 2026 (cse_014eaiSd49BhSq5BA8C72iLR, ACQ-443).
 - Duplicate check 3 Dec 2026: Gmail in:sent to the domain: none; state.json and growth.json: none.
 - Class: senior move managers (new class; 1 of at most 3 before a reply).
 - Tag: em-1204d.
+- Revised 4 Dec 2026 (F708, Harry Dry's three tests, cse_014eaiSdwdJojX6y3qzKK6n5): the old subject and opening failed 'can nobody else say this' (any directory offers 'a free tour checklist'; 'holiday visits are one time that decision starts' was generic). The new ones name what the reader can picture and check on the one-page PDF as downloaded 4 Dec (/downloads/senior-living-tour-checklist.pdf: 1 page, three community columns, 'Rate increase in each of the last three years', 'What would trigger a move to more care, and who decides?', 'May we see the latest state inspection and corrections?'). Tag unchanged; the link now goes to the home page, which links the checklist PDF (checked with curl 4 Dec: the levels-of-care guide does not link it, so the old link did not lead to what the email offered).
 
-Subject: A free tour checklist for families choosing where a parent moves
+Subject: One page, a column per community: a tour checklist for families you move
 
 Hello Dwelling Spaces + Places team,
 
-You meet families in the weeks a parent's move is decided, and holiday visits are one time that decision starts. Many of them are still comparing places: what assisted living, memory care and skilled nursing each provide, and what to ask on a visit. I wrote a free, sourced guide to the levels of care; the same site has a one-page tour checklist to print (licensing and the latest state inspection, every fee in writing, what happens when needs change):
+You meet families in the weeks a parent's move is decided, often while they are still touring two or three places. I made a free one-page tour checklist for that step: a column for each community, and the questions families most often forget to ask, such as the rate increase in each of the last three years, what would trigger a move to more care and who decides, and the latest state inspection. It is free to print from the home page of my sourced guide site:
 
-https://evanstonseniorcareguide.com/guides/levels-of-senior-care-explained/?ref=em-1204d
+https://evanstonseniorcareguide.com/?ref=em-1204d
 
 If it would help your clients, you are welcome to add it to your resources page or pass it on. No sign-up is needed to use it.
 
