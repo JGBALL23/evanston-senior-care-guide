@@ -17048,7 +17048,7 @@
    "holder": "cse_014eaiSdeccYrbwzQERki5ME",
    "utc": "2026-12-04T10:38Z",
    "since_utc": "2026-12-04T10:32Z",
-   "productive_min": 3
+   "productive_min": 4
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
@@ -23333,6 +23333,17 @@
     {
      "utc": "2026-12-04T10:38Z",
      "run": "cse_014eaiSdeccYrbwzQERki5ME",
+     "key": "frontier-f794",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "Read 4 Dec 2026: web search for Evanston CPAs/tax preparers serving older clients (directory and chain pages only) and Northwestern Financial Wellness taxes page (curl; government/nonprofit links for students). No local practice publishes a resources page or newsletter for older clients' families; Northwestern already…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-04T10:38Z",
+     "run": "cse_014eaiSdeccYrbwzQERki5ME",
      "key": "frontier-f793",
      "avenue": "frontier",
      "lane": null,
@@ -24963,17 +24974,6 @@
      "added": 0,
      "result": "4 Dec 2026: 68 IAC 1470.95 unreadable (ilga.gov 503, ftp no connection, Justia 403); IDFPR CE-SW fact sheet 404. Search summary not relied on. Becoming a CE sponsor is a state application (account, possible fee: Joseph's). Watch: reopens when 1470.95 is readable, to ask whether a single program or an existing sponsor …",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T05:04Z",
-     "run": "cse_014eaiSbzNCU4h1EHNg7tydV",
-     "key": "frontier-f656",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "4 Dec 2026: read Amada Senior Care Evanston, Visiting Angels Northbrook (Evanston page) and TheKey Evanston: each puts a local phone on the first screen and one named conversational first step. Ours (assisted-living-evanston, read today) already names one first step with the disclosure; a phone line would change how W…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -39388,9 +39388,14 @@
      "evidence": "keyword search of planner/frontier/questions (842 questions) on 4 Dec 2026 finds 0 mentions of this source. Addendum of 4 Dec (CLIENT ACQUISITION FIRST): 5 search clicks in 28 days, ~25 partner emails with no human reply, no tour request.",
      "output": "note in ops/strategy; ACT/WATCH/DROP per firm in growth.json orgs; at most one proposal",
      "why": "Tax season meets the adult child paying for a parent's care; referrer pool is at 63 of 100.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T10:35Z",
-     "added_by": "cse_014eaiSdeccYrbwzQERki5ME"
+     "added_by": "cse_014eaiSdeccYrbwzQERki5ME",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T10:38Z",
+     "run": "cse_014eaiSdeccYrbwzQERki5ME",
+     "added": 0,
+     "result": "Read 4 Dec 2026: web search for Evanston CPAs/tax preparers serving older clients (directory and chain pages only) and Northwestern Financial Wellness taxes page (curl; government/nonprofit links for students). No local practice publishes a resources page or newsletter for older clients' families; Northwestern already reached via HR Well-being. growth.json orgs +1 DROP. Note ops/strategy/F794-evanston-tax-preparers.md."
     },
     {
      "id": "F795",
