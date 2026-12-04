@@ -571,6 +571,27 @@ SRC = {
                       'qso-25-24-hospitals-original-release-date-2025-09-05.pdf'),
     "cms_moon": ('CMS fact sheet — Medicare Outpatient Observation Notice (MOON)',
                  'https://www.cms.gov/newsroom/fact-sheets/medicare-outpatient-observation-notice-moon'),
+    # Read 4 Dec 2026 (ESCG worker ACQ-421): HFS Medicaid Customer Guide pages,
+    # the ABE application page, HFS's renewal page, and three HFS rules on
+    # ILGA's public file repository (ftp.ilga.gov).
+    "hfs_mcg_apply": ('Illinois HFS — Medicaid Customer Guide: Apply',
+                      'https://hfs.illinois.gov/medicalclients/medicaidguide/apply.html'),
+    "hfs_mcg_manage": ('Illinois HFS — Medicaid Customer Guide: Manage My Illinois Medicaid',
+                       'https://hfs.illinois.gov/medicalclients/medicaidguide/manage.html'),
+    "abe_apply_form": ('ABE.Illinois.gov — Apply for benefits (application: Approved Representative '
+                       'and signature sections)',
+                       'https://abe.illinois.gov/access/jsp/access/ABApplyWithoutAccount.jsp'),
+    "hfs_renewing": ('Illinois HFS — Renewing My Medicaid',
+                     'https://hfs.illinois.gov/healthchoice/renewingmymedicaid.html'),
+    "il_89iac_120_381": ('89 Ill. Adm. Code 120.381 — Exempt Resources (HFS rule)',
+                         'https://ftp.ilga.gov/JCAR/AdminCode/089/089001200H03810R.html'),
+    "il_89iac_120_382": ('89 Ill. Adm. Code 120.382 — Resource Disregard (HFS rule)',
+                         'https://ftp.ilga.gov/JCAR/AdminCode/089/089001200H03820R.html'),
+    "il_89iac_120_384": ('89 Ill. Adm. Code 120.384 — Spenddown of Resources (HFS rule)',
+                         'https://ftp.ilga.gov/JCAR/AdminCode/089/089001200H03840R.html'),
+    "il_89iac_120_385": ('89 Ill. Adm. Code 120.385 — Factors Affecting Eligibility for Long Term '
+                         'Care Services (HFS rule)',
+                         'https://ftp.ilga.gov/JCAR/AdminCode/089/089001200H03850R.html'),
     "hfs_abe_ltc_faq": ('Illinois HFS — Frequently Asked Questions About Medicaid Eligibility '
                         'for Long Term Supports and Services',
                         'https://hfs.illinois.gov/content/dam/soi/en/web/hfs/sitecollectiondocuments/'
@@ -2137,6 +2158,10 @@ GUIDES = [
         # against its sources on 2026-11-25 (accuracy audit, packet
         # ops/reviews/live/illinois-medicaid-long-term-care.md on branch
         # ops/operator-state), when the personal needs allowance was added.
+        # 4 Dec 2026 (ESCG worker ACQ-421 with ACQ-468): added where to apply,
+        # applying for a parent, the house and savings, and the yearly renewal,
+        # each from its source read that day. The rest of the page was not
+        # re-read in full that day, so the reviewed date stays.
         "reviewed": "2026-11-25",
         # Joined the library on this date; re-read in full on the review date above
         # (accuracy audit, 25 Nov 2026). Keeps the library-level dates where they were.
@@ -2158,7 +2183,11 @@ GUIDES = [
                    "&ldquo;a little like an insurance deductible,&rdquo; where medical "
                    "bills above a set monthly amount count toward eligibility."),
         "sources": srcs("hfs_ltc_clients", "hfs_ltc_providers", "hfs_spenddown",
-                        "hfs_spousal2026", "hfs_pna2024", "hfs_elderly", "hfs_fed_medicaid_faq"),
+                        "hfs_spousal2026", "hfs_pna2024", "hfs_elderly", "hfs_fed_medicaid_faq",
+                        "hfs_mcg_apply", "hfs_mcg_manage", "abe_apply_form",
+                        "il_89iac_120_381", "il_89iac_120_385", "il_89iac_120_382",
+                        "il_89iac_120_384",
+                        "hfs_renewing"),
         "body": [
             ("What Illinois Medicaid actually pays for", [
                 "<p>Medicaid is not one single long-term-care benefit. The Illinois "
@@ -2187,6 +2216,31 @@ GUIDES = [
                 "financial side of eligibility; the other confirms the person actually "
                 "needs the level of care being paid for. HFS points applicants to its "
                 "HFS 3191 brochure for the detailed eligibility steps.</p>",
+                "<p>Where to apply: HFS says &ldquo;The Application for Benefits "
+                "Eligibility (ABE) at ABE.Illinois.gov is the State of Illinois&rsquo; "
+                "Official website for applying for and managing Medical, SNAP and Cash "
+                "benefits.&rdquo; If you are not sure your parent qualifies, HFS&rsquo;s "
+                "own advice is to apply: &ldquo;There is no penalty for applying, even "
+                "if you are not found eligible.&rdquo;</p>",
+                "<p>If you are applying on a parent&rsquo;s behalf, the ABE application "
+                "has an Approved Representative section. In the application&rsquo;s "
+                "words, &ldquo;An approved representative means you give permission for "
+                "this person (1) to sign your application for you, (2) to receive "
+                "official information about this application, and (3) to act for you on "
+                "all matters with this agency. It is not necessary to be an Approved "
+                "Representative to help someone complete this application to apply for "
+                "benefits.&rdquo; The application describes a representative your "
+                "parent chooses and signs for; it does not say what applies when a "
+                "parent cannot give that permission, so in that case ask the DHS "
+                "caseworker what they need from you.</p>",
+                "<p>Its signature terms add one condition for a parent who could apply "
+                "on their own: an applicant who is &ldquo;mentally and physically able "
+                "to apply&rdquo; and wants someone else to apply for them &ldquo;must "
+                "attach a written statement that gives the person permission,&rdquo; "
+                "and that statement gives the helper&rsquo;s name, address and phone "
+                "number. In the application&rsquo;s words, &ldquo;The statement must "
+                "say that I am still responsible for the information provided by the "
+                "person.&rdquo;</p>",
                 "<p>This is a state process run by caseworkers, not an online form you "
                 "fill in once and forget. Expect to provide income and asset "
                 "documentation, and expect a caseworker, not a website, to tell you "
@@ -2221,6 +2275,63 @@ GUIDES = [
                 "parent's own income apply to a nursing home stay is worked out by "
                 "the DHS caseworker; ask before assuming the facility's bill settles "
                 "it.</p>",
+            ]),
+            ("Does your parent&rsquo;s house or savings count?", [
+                "<p>Some of what a parent owns is not counted at all. HFS&rsquo;s rule "
+                "on exempt resources (89 Ill. Adm. Code 120.381) starts with the home, "
+                "which is exempt while it &ldquo;serves as the person's principal place "
+                "of residence.&rdquo; A move into care changes that, and the rule "
+                "treats two cases differently.</p>",
+                "<p><strong>If your parent moves out with no intent to return:</strong> "
+                "&ldquo;If a person (and spouse, if any) moves out of his or her home "
+                "without the intent to return, the home is no longer exempt because it "
+                "is no longer the person's principal place of residence.&rdquo; The "
+                "rule adds: &ldquo;The person's equity in the former home is treated as "
+                "an available resource effective with the first day of the month "
+                "following the month it is no longer his or her principal place of "
+                "residence.&rdquo; If your parent means to go home, say so to the DHS "
+                "caseworker: the rule&rsquo;s loss of the exemption is written for a "
+                "move without that intent.</p>",
+                "<p><strong>If a spouse or a dependent relative still lives in the "
+                "house:</strong> &ldquo;If a person leaves his or her home to live in a "
+                "long term care facility, the property is considered exempt, "
+                "irrespective of the person's intent to return, as long as a spouse or "
+                "dependent relative of the eligible person continues to live "
+                "there.&rdquo;</p>",
+                "<p>There is also a ceiling on home equity for long-term care. Under 89 "
+                "Ill. Adm. Code 120.385, a person is not eligible for long term care "
+                "services &ldquo;if the person's equity interest in his or her "
+                "homestead exceeds the minimum home equity allowed and increased "
+                "annually under federal law&rdquo;. The rule gives $525,000 as the "
+                "figure for 2012 and raises it each year by the Consumer Price Index; "
+                "this guide does not give the current year&rsquo;s figure, so ask the "
+                "caseworker. The ceiling does not affect eligibility while the "
+                "parent&rsquo;s spouse, a child under 21, or an adult child who is "
+                "blind or disabled is lawfully living in the home, and the rule allows "
+                "a hardship waiver to be requested.</p>",
+                "<p>For savings and other countable resources, HFS&rsquo;s resource "
+                "disregard rule (89 Ill. Adm. Code 120.382) leaves uncounted, in the "
+                "medical program for people who are aged, blind or disabled (AABD "
+                "MANG), &ldquo;$17,500 for a single person or married couple, along "
+                "with any dependents.&rdquo; The same rule says eligibility "
+                "&ldquo;does not exist when nonexempt resources exceed allowable "
+                "disregards&rdquo;; HFS&rsquo;s spenddown-of-resources rule (89 Ill. "
+                "Adm. Code 120.384) turns the excess into a spenddown amount, which is "
+                "met &ldquo;by presenting allowable medical bills or receipts to the "
+                "Department that equal the amount of the person's nonexempt excess "
+                "resources,&rdquo; so ask the DHS caseworker how this applies before "
+                "spending savings down. The exempt-resources rule also leaves out, among "
+                "other things, one car under the conditions it lists (a car that does "
+                "not meet them is still left out up to $4,500 of its equity value), "
+                "burial spaces, and all term life insurance; other life insurance is "
+                "left out only when the total face value of all policies is $1,500 or "
+                "less, and above that its cash surrender value counts. Where one spouse moves into a nursing "
+                "home and the other stays at home, the at-home spouse is also "
+                "protected by the allowances in the next section.</p>",
+                "<p>What can happen to the house after your parent dies is a separate "
+                "question, answered in "
+                '<a href="/guides/illinois-medicaid-estate-recovery/">Will Illinois '
+                "take my parent&rsquo;s house after Medicaid pays for care?</a></p>",
             ]),
             ("Protecting a spouse who stays at home", [
                 "<p>Federal and state rules exist specifically so that one spouse "
@@ -2271,6 +2382,23 @@ GUIDES = [
                 "determined to be eligible for Medical Assistance.&rdquo; Ask the "
                 "nursing facility's business office or the DHS caseworker whether a "
                 "later change applies before relying on that figure.</p>",
+            ]),
+            ("After approval: renewal", [
+                "<p>Approval is not the end of the paperwork. HFS&rsquo;s renewal page "
+                "is written for people who get their care through HealthChoice "
+                "Illinois, the state&rsquo;s Medicaid health plans: &ldquo;To keep "
+                "getting care through HealthChoice Illinois, you are asked to renew "
+                "your Medicaid coverage every year.&rdquo; That page says HFS sends a "
+                "letter by mail when it is time, and that a person signed up with "
+                "Manage My Case can renew automatically at that point. The page is blunt about the risk: "
+                "&ldquo;If you do not respond, your coverage will automatically "
+                "end.&rdquo; That page&rsquo;s number for renewal questions is "
+                "<strong>1-866-255-5437</strong> (TTY 1-877-204-1012).</p>",
+                "<p>HFS&rsquo;s renewal page does not say how renewal works for "
+                "someone who is not in a HealthChoice Illinois plan, so ask the DHS "
+                "caseworker how renewal works in your parent&rsquo;s case, and make "
+                "sure the state has an address where someone will actually read the "
+                "letter once your parent has moved.</p>",
             ]),
             ("Where to go from here", [
                 "<p>If the person you are helping is not yet in a facility and the "
