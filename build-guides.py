@@ -2118,12 +2118,18 @@ GUIDES = [
                 "official information about this application, and (3) to act for you on "
                 "all matters with this agency. It is not necessary to be an Approved "
                 "Representative to help someone complete this application to apply for "
-                "benefits.&rdquo; Its signature terms add one condition for a parent "
-                "who could apply on their own: an applicant who is &ldquo;mentally and "
-                "physically able to apply&rdquo; and wants someone else to apply for "
-                "them &ldquo;must attach a written statement that gives the person "
-                "permission,&rdquo; and that statement gives the helper&rsquo;s name, "
-                "address and phone number.</p>",
+                "benefits.&rdquo; The application describes a representative your "
+                "parent chooses and signs for; it does not say what applies when a "
+                "parent cannot give that permission, so in that case ask the DHS "
+                "caseworker what they need from you.</p>",
+                "<p>Its signature terms add one condition for a parent who could apply "
+                "on their own: an applicant who is &ldquo;mentally and physically able "
+                "to apply&rdquo; and wants someone else to apply for them &ldquo;must "
+                "attach a written statement that gives the person permission,&rdquo; "
+                "and that statement gives the helper&rsquo;s name, address and phone "
+                "number. In the application&rsquo;s words, &ldquo;The statement must "
+                "say that I am still responsible for the information provided by the "
+                "person.&rdquo;</p>",
                 "<p>This is a state process run by caseworkers, not an online form you "
                 "fill in once and forget. Expect to provide income and asset "
                 "documentation, and expect a caseworker, not a website, to tell you "
@@ -2196,10 +2202,14 @@ GUIDES = [
                 "disregard rule (89 Ill. Adm. Code 120.382) leaves uncounted, in the "
                 "medical program for people who are aged, blind or disabled (AABD "
                 "MANG), &ldquo;$17,500 for a single person or married couple, along "
-                "with any dependents.&rdquo; The exempt-resources rule also leaves out, "
-                "among other things, one car under the conditions it lists, burial "
-                "spaces, and all term life insurance (other life insurance only up to a "
-                "total face value of $1,500). Where one spouse moves into a nursing "
+                "with any dependents.&rdquo; The same rule says eligibility "
+                "&ldquo;does not exist when nonexempt resources exceed allowable "
+                "disregards&rdquo;. The exempt-resources rule also leaves out, among "
+                "other things, one car under the conditions it lists (a car that does "
+                "not meet them is still left out up to $4,500 of its equity value), "
+                "burial spaces, and all term life insurance; other life insurance is "
+                "left out only when the total face value of all policies is $1,500 or "
+                "less, and above that its cash surrender value counts. Where one spouse moves into a nursing "
                 "home and the other stays at home, the at-home spouse is also "
                 "protected by the allowances in the next section.</p>",
                 "<p>What can happen to the house after your parent dies is a separate "
@@ -2257,21 +2267,22 @@ GUIDES = [
                 "nursing facility's business office or the DHS caseworker whether a "
                 "later change applies before relying on that figure.</p>",
             ]),
-            ("After approval: the yearly renewal", [
+            ("After approval: renewal", [
                 "<p>Approval is not the end of the paperwork. HFS&rsquo;s renewal page "
                 "is written for people who get their care through HealthChoice "
                 "Illinois, the state&rsquo;s Medicaid health plans: &ldquo;To keep "
                 "getting care through HealthChoice Illinois, you are asked to renew "
-                "your Medicaid coverage every year.&rdquo; HFS sends a letter by mail "
-                "when it is time, and a person signed up with Manage My Case can renew "
-                "automatically at that point. The page is blunt about the risk: "
+                "your Medicaid coverage every year.&rdquo; That page says HFS sends a "
+                "letter by mail when it is time, and that a person signed up with "
+                "Manage My Case can renew automatically at that point. The page is blunt about the risk: "
                 "&ldquo;If you do not respond, your coverage will automatically "
-                "end.&rdquo; HFS&rsquo;s number for renewal questions is "
-                "<strong>1-866-255-5437</strong>.</p>",
-                "<p>Because the letter comes by mail, make sure the state has an "
-                "address where someone will actually read it once your parent has "
-                "moved, and ask the DHS caseworker how renewal works in your "
-                "parent&rsquo;s case.</p>",
+                "end.&rdquo; That page&rsquo;s number for renewal questions is "
+                "<strong>1-866-255-5437</strong> (TTY 1-877-204-1012).</p>",
+                "<p>HFS&rsquo;s renewal page does not say how renewal works for "
+                "someone who is not in a HealthChoice Illinois plan, so ask the DHS "
+                "caseworker how renewal works in your parent&rsquo;s case, and make "
+                "sure the state has an address where someone will actually read the "
+                "letter once your parent has moved.</p>",
             ]),
             ("Where to go from here", [
                 "<p>If the person you are helping is not yet in a facility and the "
