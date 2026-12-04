@@ -16237,10 +16237,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T12:42Z",
-  "event": "Make controller: completion of cse_014eaiSdPeSr7H47vbH1ftJW",
-  "picked": "none (frontier F843 act, F844 drop, F845 act, F846 watch, F847 act, F848 act)",
-  "why": "Worked: 6 study blocks F843-F848 (roster +5 records, 10 planner-gated proposals unblocked, Northbrook call dropped from Joseph's list); stopped: no-worthwhile-work; resume: 15:00Z"
+  "utc": "2026-12-04T12:45Z",
+  "event": "Make controller: completion of cse_014eaiSck3knFqV4gyiDQbFt",
+  "picked": "none",
+  "why": "Worked: checked queue, rota, frontier and roster; nothing new and due; stopped: usage-reserve (discovery share 933 of 960 min in 24h); resume: 15:00Z ACQ-076/ACQ-514 and project step, 15:13Z post visibility, 15:30Z F334"
  },
  "last_verified_action": "ACQ-608 done 2026-12-04T11:21Z: Two reader agents with fresh context checked PR #186: commit 977d73b (the illustration, six sentences: same scope as 210 ILCS 40/5(b) and 77 Ill. Adm. Code 396…",
  "last_stop": {
@@ -17167,14 +17167,65 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSaiB6XGjaeJ5R16net",
-   "utc": "2026-12-04T12:43Z",
-   "since_utc": "2026-12-04T12:43Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSaiB6XGjaeJ5R16net",
+    "start_utc": "2026-12-04T12:43Z",
+    "end_utc": "2026-12-04T12:45Z",
+    "launch": "completion of cse_014eaiSck3knFqV4gyiDQbFt",
+    "outcome": "Worked: checked queue, rota, frontier and roster; nothing new and due; stopped: usage-reserve (discovery share 933 of 960 min in 24h); resume: 15:00Z ACQ-076/ACQ-514 and project step, 15:13Z post visibility, 15:30Z F334",
+    "done": 0,
+    "changed": 0,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-04T15:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 15.6,
+    "budget_used_hours_7d": 23.0,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "usage-reserve",
+    "considered": "ready: none. package: cut today. monitor: not due until 15:41Z. sweep/plan: none due. projects: none due. project discovery: no lens due. fallback: resting until 23:31Z. frontier: 0 open due (F334 not before 15:30Z); 148 answered in the last 24 h. INSPECT rota: every row inside its interval (post visibility for fb-nsh-1203 is due 15:13Z; last-tour-notification test line already set for 5 Dec). Refill candidates checked against the 900 existing questions and found already covered: referral practice/CMSA (F725, F782), Cialdini, life plan and downsizing (38 independent-living, 31 downsizing questions), townships (New Trier, Niles, Northfield, Moraine), wedding venues, campus visits, funeral ho…",
+    "resume_when": "2026-12-04T15:00Z: ACQ-076, ACQ-514 and a project step fall due; 15:13Z post-visibility check for fb-nsh-1203; 15:30Z F334; 15:41Z monitor",
+    "sweep_due_left": [],
+    "sessions_24h": 65,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSck3knFqV4gyiDQbFt",
     "start_utc": "2026-12-04T12:33Z",
@@ -22660,75 +22711,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdei4zfJPK3orpgSSv",
-    "start_utc": "2026-12-03T00:33Z",
-    "end_utc": "2026-12-03T00:51Z",
-    "launch": "completion of cse_014eaiSdG4YwCJNGLfCF2J8k",
-    "outcome": "Worked: outside links clean after #143 (239/239); fix PR #153 (Benefit Access apply link, reader-verified); 2 post texts sharpened (monthly cost figure; falls post on first winter advisory); ACQ-438/440 queued; 6 new learn questions open for the next session",
-    "done": 1,
-    "changed": 12,
-    "tasks": "ACQ-439 done; ACQ-438, ACQ-440 added (waiting to 5 Dec live-page slot); frontier F114 drop, F115 act, F116 drop, F117 act, F118 act, F119 act (PR #153), F120 watch (429); F121-F126 added",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-03T02:10Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.2,
-    "budget_used_hours_7d": 15.0,
-    "productive_min": 11,
-    "deliverables": [
-     "verification:ops/reviews/live/illinois-benefit-access-program.md; PR #153 6226e1f"
-    ],
-    "stop_reason": "continuing",
-    "considered": "No ready task, no plan or sweep due, monitor not due until 05:13Z, package cut window opens 05:00Z (#152 ready; #153 joins once in the cut). Inspect rota: outside links due after #143 (done, clean); replies daily (last 2 Dec 04:43Z, due again after 04:43Z); others within interval. Frontier: 7 answered this session; F121-F126 open and due for the next session. Fallback avenues channels/search/needs not run separately: F116/F120 were channel checks, F119 a search/quality pass.",
-    "resume_when": "now: F121-F126 open (frontier due); 02:10Z SC3; 04:43Z replies inspection; 05:00Z daily package cut (include #152 and #153); 05:13Z monitor",
-    "sweep_due_left": [],
-    "sessions_24h": 19,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 7,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 2,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f120",
-      "frontier-f119",
-      "frontier-f118",
-      "frontier-f117",
-      "frontier-f116",
-      "frontier-f115",
-      "frontier-f114"
-     ],
-     "open_left": 6
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "frontier questions: 6",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T12:42Z",
+   "written_utc": "2026-12-04T12:45Z",
    "eligible_now": 1,
    "next_due": [
     {
@@ -22790,7 +22776,7 @@
    "merged_utc": "2026-12-04T09:47Z",
    "merge_sha": "209f38e60"
   },
-  "next_discovery": "15:00Z: ACQ-076 and ACQ-514 rechecks and the PJ08 project step fall due; 15:41Z monitor. Three new roster leads (HP library social services, Christ Church Winnetka) wait for the ready-stock hold to lift (below 15 drafts or 11 Dec); 10 planner-gated proposals are now sendable by date.",
+  "next_discovery": "Next due: 15:00Z ACQ-076, ACQ-514 and a project step; 15:13Z post visibility for fb-nsh-1203; 15:30Z F334; 15:41Z monitor. Frontier refill candidates checked this session were all already covered by the 900 existing questions.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
