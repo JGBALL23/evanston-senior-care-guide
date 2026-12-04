@@ -17366,9 +17366,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaeseoqYSfpwh4tS3G",
-   "utc": "2026-12-04T22:02Z",
+   "utc": "2026-12-04T22:04Z",
    "since_utc": "2026-12-04T21:57Z",
-   "productive_min": 4
+   "productive_min": 7
   },
   "monitor": {
    "last_utc": "2026-12-04T15:00Z"
@@ -23413,6 +23413,39 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T22:03Z",
+     "run": "cse_014eaiSaeseoqYSfpwh4tS3G",
+     "key": "frontier-f911",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 3,
+     "added": 0,
+     "result": "4 Dec 2026: quora.com 403 (watch until readable). Read Kiplinger, Morningstar, 247wallst (Sept/Oct 2026) and a HumbleDollar forum thread on entrance-fee refunds and running out of money; illinois-life-plan-contracts already answers refund timing (resale), the 2025 refund notice and money running out. 0 added. Note ops…",
+     "verdict": "watch"
+    },
+    {
+     "utc": "2026-12-04T22:03Z",
+     "run": "cse_014eaiSaeseoqYSfpwh4tS3G",
+     "key": "frontier-f910",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "4 Dec 2026: web search of North Shore stagers; one Winnetka-area firm (Houzz profile, no resource or partner page); Caring Transitions staging booklet and Redfin guide are national. Stagers are hired via the listing realtor, a route covered by F837/F585/F566. Drop. Note ops/strategy/F910-home-stagers.md.",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-04T22:02Z",
+     "run": "cse_014eaiSaeseoqYSfpwh4tS3G",
+     "key": "frontier-f908",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 6,
+     "added": 0,
+     "result": "4 Dec 2026: web search lists of North Shore resale/consignment shops (BBB category lists, YWCA Shop for Good, ORT, Goodwill Evanston, Un-New Resale article) and estate-sale firm profiles. No shop publishes a downsizing service, resource list or board; estate-sale route already covered by F588; Un-New has no readable s…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-04T22:02Z",
      "run": "cse_014eaiSaeseoqYSfpwh4tS3G",
      "key": "frontier-f909",
@@ -25027,39 +25060,6 @@
      "added": 0,
      "result": "Sterling Sky articles read in full 4 Dec 2026 (Hawkins: internal links Sep 2025, title length Sep 2026; Rule: service area pages Jan 2024; Nielsen: address Aug 2024). Evanston pages have town+service titles and H1s, but the home page had no link to nursing-homes-evanston. Applied: review PR #181 (cb1ce57) adds that li…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-04T09:33Z",
-     "run": "cse_014eaiSan4WE9RXMDciSXgqz",
-     "key": "frontier-f765",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Eli Schwartz's TechCrunch column, TechRadar feature, elischwartz.co blue-ocean SEO post and book page read 4 Dec 2026 via a summarizing fetch tool (SEL 403, productledseo.com paywalled). Medicare guide answers the yes/no at once but its first next step is the care-type quiz; cost and payment next steps sit ~70% down. …",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T09:33Z",
-     "run": "cse_014eaiSan4WE9RXMDciSXgqz",
-     "key": "frontier-f764",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 3,
-     "added": 0,
-     "result": "wilmette.gov Community, Resident Resources, Social Services, Wellmette, Stay Connected, Village Newsletter and wilmettelibrary.info home, delivery, contact read 4 Dec 2026: no senior resource list linking outside guides, newsletters take no outside items, both point to New Trier Township. DROP village and library; New…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T09:33Z",
-     "run": "cse_014eaiSan4WE9RXMDciSXgqz",
-     "key": "frontier-f761",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 3,
-     "added": 0,
-     "result": "Lily Ray's own E-A-T slides (amsive.com PDF), lilyray.nyc E-A-T page and two of her SEJ articles read 4 Dec 2026 (her SEL article 403). Medicare guide has byline, sources, funding disclosure; lacks author bio, named reviewer, contact route, review date near top, citation markup. Not applied: author-role line is how Jo…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -41424,9 +41424,14 @@
      "evidence": "Each shop's own site found by web search today; growth.json orgs for duplicates.",
      "output": "A map item verdict per shop (act with a prepared handoff for the operator, watch, drop) or nothing with the reason.",
      "why": "Consignment and resale shops have 0 questions; estate sale firms (F588) and move managers (F566) were studied, but the shops that receive a downsizing household were not.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T21:58Z",
-     "added_by": "cse_014eaiSaeseoqYSfpwh4tS3G"
+     "added_by": "cse_014eaiSaeseoqYSfpwh4tS3G",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T22:02Z",
+     "run": "cse_014eaiSaeseoqYSfpwh4tS3G",
+     "added": 0,
+     "result": "4 Dec 2026: web search lists of North Shore resale/consignment shops (BBB category lists, YWCA Shop for Good, ORT, Goodwill Evanston, Un-New Resale article) and estate-sale firm profiles. No shop publishes a downsizing service, resource list or board; estate-sale route already covered by F588; Un-New has no readable site. Drop. Note ops/strategy/F908-resale-consignment-shops.md."
     },
     {
      "id": "F909",
@@ -41453,9 +41458,14 @@
      "evidence": "Stagers' own sites found by web search today; growth.json orgs for duplicates.",
      "output": "A map item verdict per firm or nothing with the reason.",
      "why": "Stagers have 0 questions; realtors (F837, F585) and move managers were studied, but stagers meet the family at the listing decision.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T21:58Z",
-     "added_by": "cse_014eaiSaeseoqYSfpwh4tS3G"
+     "added_by": "cse_014eaiSaeseoqYSfpwh4tS3G",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T22:03Z",
+     "run": "cse_014eaiSaeseoqYSfpwh4tS3G",
+     "added": 0,
+     "result": "4 Dec 2026: web search of North Shore stagers; one Winnetka-area firm (Houzz profile, no resource or partner page); Caring Transitions staging booklet and Redfin guide are national. Stagers are hired via the listing realtor, a route covered by F837/F585/F566. Drop. Note ops/strategy/F910-home-stagers.md."
     },
     {
      "id": "F911",
@@ -41465,8 +41475,85 @@
      "evidence": "quora.com question pages reached by web search today; build-guides.py slugs and h1 on main and drafts.",
      "output": "Demand topics in DEMAND.md or nothing with the reason (unreadable is watch).",
      "why": "Quora has appeared once and never as a demand source; life plan entrance-fee questions are buyer questions in the 3 Dec addendum.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T21:58Z",
+     "added_by": "cse_014eaiSaeseoqYSfpwh4tS3G",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T22:03Z",
+     "run": "cse_014eaiSaeseoqYSfpwh4tS3G",
+     "added": 0,
+     "result": "4 Dec 2026: quora.com 403 (watch until readable). Read Kiplinger, Morningstar, 247wallst (Sept/Oct 2026) and a HumbleDollar forum thread on entrance-fee refunds and running out of money; illinois-life-plan-contracts already answers refund timing (resale), the 2025 refund notice and money running out. 0 added. Note ops/strategy/F911-quora-life-plan-questions.md."
+    },
+    {
+     "id": "F912",
+     "priority": 3,
+     "lever": "reach: Medicaid families through care c…",
+     "question": "COMPANY: Illinois Medicaid managed care plans (HealthChoice Illinois: CountyCare, Meridian, Aetna Better Health of Illinois, Blue Cross Community Health Plans, Molina): what do their own member pages say about long-term services, care coordinators and the Supportive Living Program, and do any publish a resource list or member newsletter route where the Supportive Living or Medicaid long-term care guide could be offered?",
+     "evidence": "Each plan's own Illinois member pages read today; hfs.illinois.gov HealthChoice Illinois plan list; growth.json orgs for duplicates.",
+     "output": "A map item verdict per plan (act with a prepared handoff, watch, drop) or nothing with the reason.",
+     "why": "0 of 963 questions name an Illinois Medicaid managed care plan, yet every Medicaid member choosing supportive living has a plan care coordinator; the SLP guide drew a click in the 2 Dec Search Console read.",
+     "status": "open",
+     "added_utc": "2026-12-04T22:04Z",
+     "added_by": "cse_014eaiSaeseoqYSfpwh4tS3G"
+    },
+    {
+     "id": "F913",
+     "priority": 3,
+     "lever": "reach: referrers' first reading",
+     "question": "TEACHER: Aristotle's Rhetoric (ethos, pathos, logos; read in a public-domain translation) applied to the first three sentences of the referrer email: which proof does a stranger at an Evanston agency need first, and is it there?",
+     "evidence": "A public-domain translation of the Rhetoric (Book I ch. 2 and Book II ch. 1) read today; the current referrer email template in growth.json.",
+     "output": "A change to the ready referrer email template, or nothing with the reason.",
+     "why": "Classical rhetoric has 0 questions (aristotle 0, rhetoric 0); ~25 partner emails drew 0 human replies.",
+     "status": "open",
+     "added_utc": "2026-12-04T22:04Z",
+     "added_by": "cse_014eaiSaeseoqYSfpwh4tS3G"
+    },
+    {
+     "id": "F914",
+     "priority": 3,
+     "lever": "reach: directories families keep",
+     "question": "COMPANY: Seniors Blue Book and similar printed and online senior resource directories for Chicago's north suburbs: what do they list, on what terms (free editorial listing or paid), and would a free listing of the guide reach families at a decision?",
+     "evidence": "seniorsbluebook.com pages for the Chicago-area edition and its listing terms, read today; any other north-suburban senior directory found by web search.",
+     "output": "A map item verdict (act with a free-listing handoff, Joseph's line if it costs money, drop) or nothing with the reason.",
+     "why": "Printed senior directories have 0 questions (blue book 0); hospitals and senior centers hand them to families at discharge.",
+     "status": "open",
+     "added_utc": "2026-12-04T22:04Z",
+     "added_by": "cse_014eaiSaeseoqYSfpwh4tS3G"
+    },
+    {
+     "id": "F915",
+     "priority": 3,
+     "lever": "reach: referrers' reply",
+     "question": "TEACHER: Dale Carnegie, How to Win Friends and Influence People, Part One and Two principles (public excerpts and the Dale Carnegie organisation's own free pages): which principle is absent from the referrer email and the follow-up, and is there one true change?",
+     "evidence": "dalecarnegie.com free pages on the principles, read today; growth.json referrer email and follow-up templates.",
+     "output": "A change to a ready template, or nothing with the reason.",
+     "why": "Carnegie appears only in passing; the follow-up email (PJ08, one after 4 days) is new and untested.",
+     "status": "open",
+     "added_utc": "2026-12-04T22:04Z",
+     "added_by": "cse_014eaiSaeseoqYSfpwh4tS3G"
+    },
+    {
+     "id": "F916",
+     "priority": 3,
+     "lever": "reach: dual-eligible families through p…",
+     "question": "COMPANY: Medicare Advantage dual-eligible special needs plans sold in Cook County (FIDE-SNP and D-SNP): do the plans' own pages describe care coordinators who help members with housing or long-term care choices, and is there a published route to offer them the FIDE-SNP guide?",
+     "evidence": "Plan pages for Cook County D-SNPs found through medicare.gov plan finder descriptions or the plans' own sites, read today; Search Console queries 'fide snp', 'fide-snp', 'illinois dsnp' (Make read 2 Dec 2026).",
+     "output": "A map item verdict per plan or nothing with the reason.",
+     "why": "Search Console shows FIDE-SNP queries (68 impressions to the FIDE-SNP guide) but 0 questions studied the plans as a referral route.",
+     "status": "open",
+     "added_utc": "2026-12-04T22:04Z",
+     "added_by": "cse_014eaiSaeseoqYSfpwh4tS3G"
+    },
+    {
+     "id": "F917",
+     "priority": 3,
+     "lever": "conversion: the path from worry to a vi…",
+     "question": "TEACHER: Joan Tronto's four phases of care (caring about, taking care of, care-giving, care-receiving) from her own published writing: does the guide's path from a family's worry to a tour skip a phase, and is there one true change on a live page?",
+     "evidence": "Tronto's own published essay or chapter that states the four phases, read today; the home page and three most-visited guides on main.",
+     "output": "A fix review PR against main under BUILD WHAT YOU FIND, or nothing with the reason.",
+     "why": "Ethics of care was touched only as a citation; LEARN.md names philosophy as a field, and no note maps the four phases onto the tour path.",
+     "status": "open",
+     "added_utc": "2026-12-04T22:04Z",
      "added_by": "cse_014eaiSaeseoqYSfpwh4tS3G"
     }
    ],
