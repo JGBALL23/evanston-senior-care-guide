@@ -120,3 +120,15 @@ Corrections verified
 
 Reader: agent in cse_014eaiSf9B7NQcPM8ttPchyx
 Corrections verified: 2026-12-04, independent reader agent (cse_014eaiSf9B7NQcPM8ttPchyx), commit 1f2e968; PR #174.
+
+## Reader check 2026-12-04 (commits 79cde5b, 1d5e099)
+
+Checked commits 79cde5b and 1d5e099 on claude/senior-living-planner (clone /tmp/reader-senior-living-planner-4; nothing in the repository changed). `quotecheck.py --slug senior-living-planner` printed `no built page ... SUMMARY: senior-living-planner ?/? found` (it cannot read the PDF), so the changed sentence was checked by hand against the HFS Supportive Living Program Resident Fact Sheet (hfs.illinois.gov/medicalprograms/slf/residentfactsheet.html, 200 today). Both commits change one sentence in section 2; the final wording (1d5e099) is checked. The rebuilt `_dist/downloads/senior-living-planner.pdf` is one US Letter page and its text matches `tools/planner_sheet.mjs`. No link changed; the row's link (illinois-supportive-living-program) is built on origin/main and prints the same point ("all excess resources will be counted towards the cost of care ... It does not say which savings count as excess, so ask HFS"). The sentence has no quotation marks.
+
+- "For a resident who qualifies for Medicaid it pays the rest of the cost of care after the resident's own share: most residents pay a state-set room and board charge and also a share of the cost of care calculated from their income (any excess savings count too), and keep $120 a month for personal needs." Source: HFS Resident Fact Sheet, "Resident's Cost of Care Liability": "An individual covered under Medicaid living in a Supportive Living Provider (SLP) will have a patient liability/group care credit (GCC). ... All countable income minus allowable deductions (medical expenses, health insurance premiums, personal needs allowance (PNA), and SLP room and board) will be used to calculate the patient liability/group care credit. Additionally, all excess resources will be counted towards the cost of care." Same scope (Medicaid-covered residents of an Illinois Supportive Living provider; the parenthesis sits inside the "qualifies for Medicaid" sentence; 1d5e099 dropped 79cde5b's "above the limit", which the source does not state). Note, not a defect: the source's word is "resources", of which savings are one kind; the linked guide words it the same way and tells the family to ask HFS which count.
+
+Quotations checked: 0. Claims scope-checked: 1. Scope defects: 0. Corrections required: 0.
+Corrections verified
+
+Reader: agent in cse_014eaiSf9B7NQcPM8ttPchyx
+Corrections verified: 2026-12-04, independent reader agent (cse_014eaiSf9B7NQcPM8ttPchyx), commits 79cde5b and 1d5e099; PR #174.

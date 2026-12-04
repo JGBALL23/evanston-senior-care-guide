@@ -1171,42 +1171,6 @@
    "not_before": "28 days after the guide went live (3 Dec 2026)",
    "score": 8.0,
    "found_utc": "2026-12-03T20:52Z"
-  },
-  {
-   "id": "ACQ-579",
-   "task": "Verify the SSI addition to assisted-living-cost-illinois (commit c7189bd on claude/accuracy-20261204, PR #173)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:assisted-living-cost-illinois:c7189bd",
-   "priority": 1,
-   "evidence": "commit c7189bd on claude/accuracy-20261204 (ACQ-554)",
-   "expected_tour_acquisition_value": "quality gate before the correction reaches families",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-04T01:06Z"
-  },
-  {
-   "id": "ACQ-580",
-   "task": "Verify the corrections to the planner printable (commit 79cde5b and 1d5e099 on claude/senior-living-planner, PR #174)",
-   "workstream": "partnerships",
-   "lane": "partnerships",
-   "source": "followup",
-   "key": "verify:planner-sheet:1d5e099",
-   "priority": 1,
-   "evidence": "commit 79cde5b and 1d5e099",
-   "expected_tour_acquisition_value": "quality gate before the planner is offered to referrers",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-04T01:06Z"
   }
  ],
  "completed": [
@@ -15403,6 +15367,56 @@
    },
    "done_utc": "2026-12-04T01:06Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-579",
+   "task": "Verify the SSI addition to assisted-living-cost-illinois (commit c7189bd on claude/accuracy-20261204, PR #173)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:assisted-living-cost-illinois:c7189bd",
+   "priority": 1,
+   "evidence": "commit c7189bd on claude/accuracy-20261204 (ACQ-554)",
+   "expected_tour_acquisition_value": "quality gate before the correction reaches families",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-04T01:06Z",
+   "result": "Reader agent (this session) checked c7189bd: 'Supplemental Security Income (SSI) amount' matches the HFS Resident Fact Sheet ('based on the annual Supplemental Security Income (SSI)'); scope same. Corrections verified; PR #173 verified through c7189bd.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/assisted-living-cost-illinois.md (c7189bd, PR #173)"
+   },
+   "done_utc": "2026-12-04T01:07Z",
+   "minutes": 1
+  },
+  {
+   "id": "ACQ-580",
+   "task": "Verify the corrections to the planner printable (commit 79cde5b and 1d5e099 on claude/senior-living-planner, PR #174)",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "followup",
+   "key": "verify:planner-sheet:1d5e099",
+   "priority": 1,
+   "evidence": "commit 79cde5b and 1d5e099",
+   "expected_tour_acquisition_value": "quality gate before the planner is offered to referrers",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-04T01:06Z",
+   "result": "Reader agent (this session) checked 79cde5b and 1d5e099: 'any excess savings count too' matches the HFS Resident Fact Sheet ('all excess resources will be counted towards the cost of care'), within the Medicaid-resident sentence; one page. Corrections verified; PR #174 verified through 1d5e099.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/planner-sheet.md (1d5e099, PR #174)"
+   },
+   "done_utc": "2026-12-04T01:08Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -15413,7 +15427,7 @@
   "picked": "ACQ-543 done, ACQ-544 done, ACQ-545 done, ACQ-546 done, ACQ-547 done, ACQ-548 done, ACQ-549 done, ACQ-550 done, ACQ-551 done, ACQ-552 done, ACQ-553 done, ACQ-554 ready",
   "why": "Worked: accuracy PR #173 (3 live Illinois guides brought to current HFS notices, all reader-verified); 6 study questions answered; stopped: context-full; resume: next session at once (ACQ-554 ready)"
  },
- "last_verified_action": "ACQ-578 done 2026-12-04T01:06Z: Commit c7189bd on PR #173: 'the current Supplemental Security Income (SSI) amount'. Suites pass. Verify ACQ-579.",
+ "last_verified_action": "ACQ-580 done 2026-12-04T01:08Z: Reader agent (this session) checked 79cde5b and 1d5e099: 'any excess savings count too' matches the HFS Resident Fact Sheet ('all excess resources will be coun…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -16322,9 +16336,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf9B7NQcPM8ttPchyx",
-   "utc": "2026-12-04T01:06Z",
+   "utc": "2026-12-04T01:08Z",
    "since_utc": "2026-12-04T00:24Z",
-   "productive_min": 47,
+   "productive_min": 49,
    "deliverables": [
     "correction:710b5dd (PR #173)",
     "verification:ops/reviews/live/illinois-medicare-savings-program.md (710b5dd, PR #173)",
@@ -16351,7 +16365,9 @@
     "correction:980eee4 (PR #173)",
     "verification:ops/reviews/live/assisted-living-cost-illinois.md (980eee4, PR #173)",
     "correction:1d5e099 (PR #174)",
-    "correction:c7189bd (PR #173)"
+    "correction:c7189bd (PR #173)",
+    "verification:ops/reviews/live/assisted-living-cost-illinois.md (c7189bd, PR #173)",
+    "verification:ops/reviews/planner-sheet.md (1d5e099, PR #174)"
    ]
   },
   "monitor": {

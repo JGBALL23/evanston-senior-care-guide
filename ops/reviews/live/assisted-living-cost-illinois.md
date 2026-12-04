@@ -85,3 +85,14 @@ Corrections verified
 
 Reader: agent in cse_014eaiSf9B7NQcPM8ttPchyx
 Corrections verified: 2026-12-04, independent reader agent (cse_014eaiSf9B7NQcPM8ttPchyx), commit 980eee4; PR #173.
+
+## Reader check 2026-12-04 (c7189bd)
+
+Independent reader, check of claude/accuracy-20261204 c7189bd (clone at /tmp/reader-assisted-living-cost-illinois-3). The commit changes one sentence, under "If paying privately is not realistic" (build-guides.py and its _dist page; no other page). Quotation checker on the branch: 0 quotations, 5 short terms (1 not found: "Evanston area", a listing site's own label, already explained in the audit and not in the changed sentence), 10 cited pages, 4 unreadable (the ilga.gov pages; the changed sentence cites none of them). The changed sentence cites the HFS Supportive Living Program Resident Fact Sheet (hfs.illinois.gov/medicalprograms/slf/residentfactsheet.html), read today with curl (HTTP 200). The page's links are identical to origin/main; the in-paragraph link /guides/illinois-supportive-living-program/ exists on main. No quotation marks in the changed sentence.
+
+- "HFS’s fact sheet says each Medicaid-eligible resident must have income equal to or greater than the current Supplemental Security Income (SSI) amount." Source, "Rates:": "Each Medicaid-eligible resident must have income equal to or greater than the current SSI and must contribute all but $120 (PNA) each month to the provider for lodging and meals."; "Resident’s Cost of Care Liability:": "All SLP residents will have a monthly room and board charge. This is based on the annual Supplemental Security Income (SSI). The minimum income that a SLP participant can have should be equal to the SSI amount." Same scope (Medicaid-eligible SLP residents, Illinois, current SSI amount); the expansion "Supplemental Security Income (SSI)" is the source's own, and "amount" is the source's word ("the SSI amount"). The 980eee4 reader check's recommended addition (spell out SSI) is applied.
+
+Corrections verified
+
+Reader: agent in cse_014eaiSf9B7NQcPM8ttPchyx
+Corrections verified: 2026-12-04, independent reader agent (cse_014eaiSf9B7NQcPM8ttPchyx), commit c7189bd; PR #173.
