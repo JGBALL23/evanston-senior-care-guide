@@ -16403,10 +16403,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T18:45Z",
-  "event": "Make controller: completion of cse_014eaiSdJDmK2cHoiGqiaSvx",
+  "utc": "2026-12-04T18:46Z",
+  "event": "Make controller: completion of cse_014eaiSeC3Dm5p4QiSd6bnsY",
   "picked": "none",
-  "why": "Worked: 1 study (F893 Vaynerchuk jab/hook: all 21 ready post texts already value-first; bottleneck is shipping, 3 of 37 sent); stopped: study-saturated; resume: draft-review 19:50Z"
+  "why": "Worked: nothing due; no study opened (945 answered, 148 in 24h with 0 tasks; 25 referrer emails already prepared today, 21 ready wait on the operator); stopped: study-saturated; resume: draft-review 19:50Z"
  },
  "last_verified_action": "ACQ-614 done 2026-12-04T18:17Z: Opened review PR #187 'Publish batch: 1 guides' from claude/publish-batch-20261204-1 (head afe0627, cut from main): ported parent-losing-sight-medicare-va-illi…",
  "last_stop": {
@@ -17333,14 +17333,65 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbmey3hF7sHAw6eDDj",
-   "utc": "2026-12-04T18:46Z",
-   "since_utc": "2026-12-04T18:46Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-04T15:00Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbmey3hF7sHAw6eDDj",
+    "start_utc": "2026-12-04T18:46Z",
+    "end_utc": "2026-12-04T18:46Z",
+    "launch": "completion of cse_014eaiSeC3Dm5p4QiSd6bnsY",
+    "outcome": "Worked: nothing due; no study opened (945 answered, 148 in 24h with 0 tasks; 25 referrer emails already prepared today, 21 ready wait on the operator); stopped: study-saturated; resume: draft-review 19:50Z",
+    "done": 0,
+    "changed": 0,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-04T19:50Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 15.7,
+    "budget_used_hours_7d": 19.7,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "study-saturated",
+    "considered": "ready: none; monitor not due (next 03:00Z 5 Dec); package cut done today (next 05:00Z); plan cooling to 20:00Z; sweep draft-review not due until 19:50Z; fallback resting to 23:31Z; projects and project discovery none due; frontier open 0. Partners: growth.json has 21 ready email drafts and 21 ready post texts, 25 email drafts created today (target 15/day), so more preparation does not reach families until the operator sends. Did not open new study questions: previous sessions' 148 answers in 24h added 0 tasks; repeating would be filler. Note for supervisor: frontier refill keeps eligible=1, so each close reports next yes and Make restarts empty sessions (69 in 24h).",
+    "resume_when": "sweep angle draft-review 19:50Z; planner cooldown end 20:00Z; backlog discovery 23:31Z; package cut 05:00Z 5 Dec; ACQ-615 06:00Z 5 Dec; operator ships waiting emails/posts",
+    "sweep_due_left": [],
+    "sessions_24h": 69,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeC3Dm5p4QiSd6bnsY",
     "start_utc": "2026-12-04T18:42Z",
@@ -22628,89 +22679,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScmiioyvGKQtcMtwcp",
-    "start_utc": "2026-12-03T08:12Z",
-    "end_utc": "2026-12-03T08:36Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: PR #164 (advance directive form help, reader-verified) added to package #159; 6 L questions answered (2 veterans-post emails, LIHEAP post banked); stopped: no-worthwhile-work; resume: planner cooldown 09:18Z",
-    "done": 3,
-    "changed": 12,
-    "tasks": "ACQ-475 done, ACQ-476 done, ACQ-477 done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-03T09:18Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 6.7,
-    "budget_used_hours_7d": 17.4,
-    "productive_min": 16,
-    "deliverables": [
-     "verification:ops/reviews/live/illinois-advance-directive-power-of-attorney.md",
-     "verification:ops/reviews/live/illinois-advance-directive-power-of-attorney.md",
-     "pr:#164"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Frontier F254 act (VFW 7186, Post 42 email texts), F257 act (LIHEAP post banked), F258 act (ACQ-475 -> PR #164), F255 watch (no Parkinson's demand), F256 watch (no clinic resource lists; HLAA talk venue later), F259 watch (hhs.gov 403). Package fifth cut done (#164 into #159, all suites pass). Sweep demand-questions +0 (Veterans Homes covered). Fallback: search assisted-living-cost-evanston +0 (no local figure on an allowed host), channels evanston-veteran-resource-lists +0. Monitor not due (next 17:03Z); planning cooling until 09:18Z; GSC read of 2 Dec already recorded.",
-    "resume_when": "planner cooldown ends 2026-12-03T09:18Z, or Joseph's merge of #159, or a new Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 21,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 8,
-     "avenue_classes": [
-      "channels",
-      "frontier",
-      "search"
-     ],
-     "tasks_added": 1,
-     "concluded": {
-      "utc": "2026-12-03T08:36Z",
-      "run": "cse_014eaiScmiioyvGKQtcMtwcp",
-      "explorations": 8,
-      "avenue_classes": [
-       "channels",
-       "frontier",
-       "search"
-      ],
-      "tasks_added": 1,
-      "skipped": null,
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f255",
-      "frontier-f259",
-      "frontier-f256",
-      "frontier-f258",
-      "frontier-f257",
-      "frontier-f254"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T18:45Z",
+   "written_utc": "2026-12-04T18:46Z",
    "eligible_now": 1,
    "next_due": [
     {
@@ -22772,7 +22744,7 @@
    "merged_utc": "2026-12-04T09:47Z",
    "merge_sha": "209f38e60"
   },
-  "next_discovery": "Next: sweep angle draft-review 19:50Z, planner cooldown end 20:00Z, backlog discovery 23:31Z, daily package cut 05:00Z, ACQ-615 falls-guide footwear PR from 06:00Z 5 Dec. Study list saturated (945 answered, 148 in 24h with 0 tasks; 68 sessions in 24h). Waiting on owner: citation hosts (ACQ-513/516/517/520), PR #183 for ACQ-598.",
+  "next_discovery": "Next: sweep angle draft-review 19:50Z, planner cooldown end 20:00Z, backlog discovery 23:31Z, package cut 05:00Z 5 Dec, ACQ-615 06:00Z 5 Dec. Study list saturated (945 answered, 148 in 24h with 0 tasks; 69 sessions in 24h). Waiting on owner: citation hosts (ACQ-513/516/517/520), PR #183 for ACQ-598.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
