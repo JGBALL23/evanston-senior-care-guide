@@ -1131,6 +1131,25 @@
    "priority": 3,
    "score": 6.0,
    "found_utc": "2026-12-04T07:38Z"
+  },
+  {
+   "id": "ACQ-601",
+   "task": "Port parent-living-alone-lonely-illinois into the open publish batch #169 (its packet: publish-ready after corrections, Corrections verified 4 Dec 2026), run the build, every check and the quotation checker, update the batch body, and re-cut the daily package #168 while the cut window is open",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "plan",
+   "key": "publish:parent-living-alone-lonely-illinois",
+   "evidence": "ops/reviews/parent-living-alone-lonely-illinois.md (counts line; Corrections verified 2026-12-04, agent in cse_014eaiSbgrjukaSffrFNQw38); drafts 2242f37; batch #169 head 3e747bd does not contain the slug (checked 4 Dec 2026)",
+   "expected_tour_acquisition_value": "a finished, twice-read guide for families of a parent living alone reaches the site with today's merge instead of tomorrow's; ACQ-595 (link from independent living) waits on it",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 3,
+   "priority": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "slug in batch #169 with build and all checks passing; batch body updated; package #168 re-cut containing the new batch head, or the reason it could not be",
+   "score": 4.0,
+   "status": "ready",
+   "found_utc": "2026-12-04T07:50Z"
   }
  ],
  "completed": [
@@ -16919,9 +16938,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbAoUicANuoSA3S5ib",
-   "utc": "2026-12-04T07:49Z",
+   "utc": "2026-12-04T07:50Z",
    "since_utc": "2026-12-04T07:42Z",
-   "productive_min": 2
+   "productive_min": 3,
+   "current": {
+    "what": "plan:publish",
+    "since_utc": "2026-12-04T07:50Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
@@ -22663,9 +22686,9 @@
      168
     ],
     "owner_open": 1,
-    "cooldown_until_utc": "2026-12-04T08:18Z",
-    "last_planned_utc": "2026-12-03T20:18Z",
-    "last_plan_result": "3 Dec 2026 20:20Z: drafts@0da4815 holds 2 slugs main lacks (incontinence-supplies-medicare-medicaid-illinois, selling-parents-house-illinois-medicaid); both have packets and are already in open publish batch #169 (ported after the last drafts correction 0da4815 by ACQ-509). No other page qualifies;…",
+    "cooldown_until_utc": "",
+    "last_planned_utc": "2026-12-04T07:50Z",
+    "last_plan_result": "4 Dec 2026: drafts vs batch #169 (head 3e747bd): parent-living-alone-lonely-illinois is publish-ready after corrections with Corrections verified and not in the batch; added ACQ-601. The other three drafts are already in #169.",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request"
    },
@@ -22957,6 +22980,7 @@
    }
   ],
   "log": [
+   "2026-12-04T07:50Z publish +1: 4 Dec 2026: drafts vs batch #169 (head 3e747bd): parent-living-alone-lonely-illinois is publish-ready after corrections with Corrections verified and not in th…",
    "2026-12-04T06:04Z build +0: 4 Dec 2026, same evidence as this session's asset-gaps sweep minutes earlier: DEMAND.md Open (couples with different care needs: sources only on ilga.gov, whic…",
    "2026-12-03T20:18Z publish +0: 3 Dec 2026 20:20Z: drafts@0da4815 holds 2 slugs main lacks (incontinence-supplies-medicare-medicaid-illinois, selling-parents-house-illinois-medicaid); both ha…",
    "2026-12-03T18:17Z build +0: 3 Dec 2026: read Make's Search Console read of 2 Dec (top 40 queries) against main build-guides.py, DEMAND.md Open/Done on drafts, and the build queue. Every M…",
@@ -22995,8 +23019,7 @@
    "2026-11-29T21:42Z publish +1: Read 29 Nov 2026: drafts has 51 slugs, main 47; of the 4 not on main, 3 are already in open batch #110 and 1 (life-insurance-pay-for-assisted-living-illinois) …",
    "2026-11-29T18:43Z build +0: Read 29 Nov 2026: Google autocomplete for 'reverse mortgage assisted living', 'when is it time for assisted living', 'moving parent to senior living', 'assiste…",
    "2026-11-29T10:04Z demand +0: Planned 29 Nov 2026 from the demand-questions sweep run minutes earlier in this session (same evidence: public family questions and Make's 25 Nov Search Consol…",
-   "2026-11-29T10:04Z technical +0: Checked 29 Nov 2026 on a clone of main f6ef68e (package #102, merged 09:44 UTC): node test.js 768/768 passed; node check-guides.js 3797 passed, 0 failed; check…",
-   "2026-11-29T09:58Z publish +0: Read 29 Nov 2026: slugs in build-guides.py on drafts (47) and on main (47) after package #102 merged: no page on drafts is missing from main, so no packet wait…"
+   "2026-11-29T10:04Z technical +0: Checked 29 Nov 2026 on a clone of main f6ef68e (package #102, merged 09:44 UTC): node test.js 768/768 passed; node check-guides.js 3797 passed, 0 failed; check…"
   ],
   "budget_hours_per_day": 20,
   "budget_hours_per_week": 0,
@@ -23041,9 +23064,9 @@
     "evidence": "git diff of main...drafts for new guide slugs; each draft's own cited sources, fetched and read now.",
     "output": "One review task per page (key review:<slug>), worked under the review rules of procedure step 7: quotation checker, wording, the scope rule, figures, links, advice; packet at ops/reviews/<slug>.md with its table, counts line and verdict. Never a page this session built. Deliverable type review_packet.",
     "why": "A draft only helps families once Joseph publishes it; a verified packet turns that into a few-minute decision.",
-    "last_checked_utc": "2026-12-03T20:18Z",
-    "next_check_utc": "2026-12-04T08:18Z",
-    "last_result": "3 Dec 2026: drafts@0da4815 vs main build-guides.py slugs: the only 2 drafts not on main both have review packets in ops/reviews/ and are in publish batch #169. No unreviewed draft.",
+    "last_checked_utc": "2026-12-04T07:50Z",
+    "next_check_utc": "2026-12-04T19:50Z",
+    "last_result": "4 Dec 2026: drafts@2242f37 vs main build-guides.py slugs: 4 drafts not on main, all with review packets in ops/reviews/ (3 in batch #169; parent-living-alone-lonely-illinois publish-ready after corrections, Corrections verified 4 Dec). No unreviewed draft.",
     "last_added": 0
    },
    {
@@ -23198,6 +23221,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-04T07:50Z draft-review +0: 4 Dec 2026: drafts@2242f37 vs main build-guides.py slugs: 4 drafts not on main, all with review packets in ops/reviews/ (3 in batch #169; parent-living-alone-l…",
    "2026-12-04T06:31Z page-ladder +0: Second ladder pass on Make's 2 Dec read (period 2-29 Nov, 2461 impressions, 8 clicks, 31 pages). Rungs recorded in strategy/ladder/pages: up to rung 5 (a click…",
    "2026-12-04T06:27Z seasonal +0: Checked 4 Dec 2026 against strategy/calendar/moments for 4 Dec-18 Jan: holiday visits (guide live, post P-1227-01 prepared); Medicare Open Enrollment to 7 Dec …",
    "2026-12-04T06:24Z search-console +0: Checked 4 Dec 2026: newest Search Console read is still Make 2 Dec 20:11Z (period 2-29 Nov, 2461 impressions, 8 clicks), already worked by lens search-demand (…",
@@ -23256,8 +23280,7 @@
    "2026-11-28T19:28Z asset-gaps +0: Same evidence as the build plan pass just made in this session. 28 Nov 2026 pass: evidence the lane names, read in this session. Search Console: the newest rea…",
    "2026-11-28T18:18Z publish-ready +0: 28 Nov 18:20Z: same evidence as plan:publish this session: every qualifying drafts page (13) is in open batch #90 (effa23b) and unchanged on drafts since port …",
    "2026-11-28T07:28Z live-accuracy +0: 28 Nov 07:3xZ: 31/32 live guides have packets. Only check-illinois-inspection-records remains; its 9 ilga.gov sources are still unreadable (curl: SSL 'unable t…",
-   "2026-11-28T07:28Z asset-gaps +0: 28 Nov 07:3xZ: same evidence as the build plan pass minutes earlier (GSC 25 Nov read unchanged, DEMAND.md Open/Done, 44 drafts slugs, 32 main slugs, research/n…",
-   "2026-11-28T06:46Z search-console +0: No Search Console read newer than 2026-11-25T20:35Z (this session's Make payload repeats it; recorded 26 Nov). Its candidates were worked earlier (#93/#96 Medi…"
+   "2026-11-28T07:28Z asset-gaps +0: 28 Nov 07:3xZ: same evidence as the build plan pass minutes earlier (GSC 25 Nov read unchanged, DEMAND.md Open/Done, 44 drafts slugs, 32 main slugs, research/n…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
