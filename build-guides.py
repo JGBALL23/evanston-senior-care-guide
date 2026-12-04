@@ -496,6 +496,8 @@ SRC = {
                         'https://www.va.gov/geriatrics/pages/VA_Long_Term_Care_Services.asp'),
     "va_respite": ('VA.gov — Respite Care',
                   'https://www.va.gov/geriatrics/pages/Respite_Care.asp'),
+    "va_making_decisions": ('VA.gov — Making Decisions: Current Care Planning',
+                            'https://www.va.gov/geriatrics/pages/Making_Decisions.asp'),
     "dph_hcwr": ('Illinois Department of Public Health — Health Care Worker Registry',
                 'https://dph.illinois.gov/topics-services/health-care-regulation/health-care-worker-registry.html'),
     "dph_home_services": ('Illinois Department of Public Health — Home Services Agencies',
@@ -5705,7 +5707,7 @@ GUIDES = [
                    "from knowing which kind of care your veteran parent needs "
                    "now: help at home, a respite stay, assisted living or a "
                    "nursing home."),
-        "reviewed": "2026-11-30",
+        "reviewed": "2026-12-04",
         # Search title (ESCG worker ACQ-284, 29 Nov 2026): the Search Console read
         # of 25 Nov shows this page for "does va pay for nursing home" and "does
         # the va help with nursing home costs" (20 impressions, position 45, 0
@@ -5730,7 +5732,7 @@ GUIDES = [
                    "families miss: VA says it does not pay room and board in "
                    "assisted living or adult family homes."),
         "sources": srcs("va_ltc_new", "va_clc", "va_respite", "va_ltc_overview",
-                        "idva_homes", "idva_homes_faq", "idva_chicago_home",
+                        "va_making_decisions", "idva_homes", "idva_homes_faq", "idva_chicago_home",
                         "idph_vet_homes"),
         "body": [
             ("Three nursing home settings VA describes", [
@@ -5873,6 +5875,20 @@ GUIDES = [
                 "be enrolled in VA health care, and VA&rsquo;s overview warns: "
                 "&ldquo;Receiving financial compensation for a VA disability "
                 "does NOT automatically enroll you in VA health care.&rdquo;</p>",
+                # ESCG worker ACQ-420, 4 Dec 2026: VA's own priorities tool
+                # (va.gov Making Decisions page, read 4 Dec 2026).
+                "<p>Before that conversation, it helps to know what your "
+                "parent wants from their care. VA&rsquo;s Geriatrics and "
+                "Extended Care page on making decisions describes Patient "
+                "Priorities Care, an approach &ldquo;meant to be a "
+                "collaboration between Veterans, their caregivers and their "
+                "VA clinicians,&rdquo; and links a &ldquo;Self-directed guide "
+                "for Veterans and caregivers to identify their health "
+                "priorities&rdquo;: an online process that covers &ldquo;What "
+                "Matters, health outcome goals and care preferences.&rdquo; "
+                "Going through it together first gives you something concrete "
+                "to bring to the social worker, and to any home or community "
+                "you visit.</p>",
             ]),
             ("Illinois runs five State Veterans Homes", [
                 "<p>The Illinois Department of Veterans&rsquo; Affairs lists "
