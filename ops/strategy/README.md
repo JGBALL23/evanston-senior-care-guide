@@ -242,3 +242,9 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F601 Lake Forest Dickinson Hall and Highland Park senior center: watch. Real routes (advocate, newsletters); municipal class closed until a reply.
 - F602 Jay Baer, Youtility: drop. Already the guide's model (free answers, printables, assessment, deadline posts); nothing new to apply.
 - F603 Vi at The Glen visit path: watch. Our life plan guide does not name contract types; add when a query or public question shows the need.
+- F604 findhelp.org: drop. Lists service programs that take referrals; the guide is not one, and a listing needs an account.
+- F605 Chicago DFSS assisted living page: drop. Explains types, then lists; links only public agencies, no route. Its lesson (the list first) is ACQ-444.
+- F606 Hopkins, Scientific Advertising (ch. 7, 15): watch. Specific figures and keyed tags already in place; Winnetka and Lake Forest second posts are the running test.
+- F607 Fitzpatrick, The Mom Test: watch. The author's free pages do not state the method; not read from the source.
+- F608 Age-Friendly Evanston Action Plan (2016): act. Action Item 4.1 asks for "content on assisted living and housing for older adults"; cited in the Aging Well Series proposal.
+- F609 Catholic Charities senior care coordination: watch. Phone-only route; reopens on a care-coordination reply or an email route.
