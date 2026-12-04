@@ -260,3 +260,5 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F631 (4 Dec 2026): geriatric and concierge primary care: watch. Endeavor watch (findhelp route); MDVIP and Northwestern no route.
 - F632 (4 Dec 2026): placement advisors (Oasis, Assisted Living Locators, CarePatrol): watch. 'What happens after you ask' text prepared for one package line (ops/proposals/f632-what-happens-after-you-ask.md).
 - F633 (4 Dec 2026): falls and self-management workshop hosts: watch. No North Shore series listed; AgeOptions watch until the spring 2027 list.
+- F634 (4 Dec 2026): Rackham/Huthwaite SPIN applied to the referrer offer email. act: template ops/proposals/pj08-offer-template-spin.md.
+- F636 (4 Dec 2026): physician liaison referral practice. act: five-step PJ08 follow-up plan in the note.
