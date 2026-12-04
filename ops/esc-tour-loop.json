@@ -16237,10 +16237,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T11:57Z",
-  "event": "Make controller: completion of cse_014eaiScoimJbJCcLene6TNS",
-  "picked": "none (frontier F836 act, F837 watch, F838 watch, F839 act, F840 watch, F841 watch)",
-  "why": "Worked: six study blocks F836-F841 (2 act: P-WARM-PRO relational note and a RoundTable letter for Joseph; 4 watch); stopped: no-worthwhile-work; resume: #168 deploy (F548), 15:00Z"
+  "utc": "2026-12-04T12:32Z",
+  "event": "Make controller: completion of cse_014eaiScyHFHVd5CZ77YZgaU",
+  "picked": "F842 clean (drop, no task), F548 clean (drop, no task); no ready tasks at start",
+  "why": "Worked: verified #168 live (32 files byte-checked) and 3 new guides on a phone, all clean; stopped: context-full; resume: 15:00Z ACQ-076/ACQ-514/PJ08 step"
  },
  "last_verified_action": "ACQ-608 done 2026-12-04T11:21Z: Two reader agents with fresh context checked PR #186: commit 977d73b (the illustration, six sentences: same scope as 210 ILCS 40/5(b) and 77 Ill. Adm. Code 396…",
  "last_stop": {
@@ -17167,15 +17167,70 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdPeSr7H47vbH1ftJW",
-   "utc": "2026-12-04T12:31Z",
-   "since_utc": "2026-12-04T11:59Z",
-   "productive_min": 1
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdPeSr7H47vbH1ftJW",
+    "start_utc": "2026-12-04T11:59Z",
+    "end_utc": "2026-12-04T12:32Z",
+    "launch": "completion of cse_014eaiScyHFHVd5CZ77YZgaU",
+    "outcome": "Worked: verified #168 live (32 files byte-checked) and 3 new guides on a phone, all clean; stopped: context-full; resume: 15:00Z ACQ-076/ACQ-514/PJ08 step",
+    "done": 0,
+    "changed": 2,
+    "tasks": "F842 clean (drop, no task), F548 clean (drop, no task); no ready tasks at start",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T15:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 15.4,
+    "budget_used_hours_7d": 23.4,
+    "productive_min": 1,
+    "deliverables": [],
+    "stop_reason": "context-full",
+    "considered": "Ready/plan/sweep/projects/package/fallback: none due (fallback resting to 23:31Z; package done 4 Dec; projects next due 15:00Z). INSPECT rota: no row past its interval. Answered F842 (#168 deploy) and F548 (new guides on a phone). Study candidates checked and not opened as questions: Bob Burg (burg.com blog is short generic posts, no Endless Referrals text; too thin for a block), sender authentication (domain has no MX/DMARC; already settled by F127), cold email/follow-up (F647, F677), search UX and AI answer engines (F42, F156, F248, F323), referrer classes pharmacy/funeral/bar association (F38, F300 and others): rewordings or thin. New email drafts and roster proposals held by growth.json…",
+    "resume_when": "2026-12-04T15:00Z: ACQ-076, ACQ-514 and the PJ08 project step fall due",
+    "sweep_due_left": [],
+    "sessions_24h": 63,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 2,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f548",
+      "frontier-f842"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScyHFHVd5CZ77YZgaU",
     "start_utc": "2026-12-04T11:49Z",
@@ -22684,94 +22739,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSefhcnKu5jfAwCB111",
-    "start_utc": "2026-12-02T23:56Z",
-    "end_utc": "2026-12-03T00:09Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: PJ08 Evanston referrer pool used up; search-demand lens no project; PJ01/PJ04 read cannot measure yet; 13 frontier questions answered (I05 clean; 0 tasks); stopped: frontier handoff; resume: open L questions",
-    "done": 0,
-    "changed": 16,
-    "tasks": "none (projects PJ08, PJ01, PJ04 steps; frontier F95-F109 answered: F95 watch, F96 drop, F98 drop, F100 watch, F101 watch, F102 watch, F103 watch, F104 drop, F105 watch, F106 drop, F107 drop, F108 drop, F109 drop)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-03T02:10Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.7,
-    "budget_used_hours_7d": 14.5,
-    "productive_min": 14,
-    "deliverables": [
-     "project:PJ08 build",
-     "discovery:search-demand no project",
-     "project:PJ01 measure",
-     "project:PJ04 measure"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "PJ08 (no Evanston-area office with a department address left uncontacted; Skokie library DROP); project discovery lens search-demand (5 clusters, none qualifies: national or owned by PJ01/PJ06, UAI query is Virginia's); PJ01/PJ04 (2 Dec read covers one post-deploy day); I05 inspection after the 2 Dec read (clean; SLP hotline confirmed); 13 frontier questions, all drop or watch, several blocked by unreadable sources (Census 403, venue sites, Facebook); no ready task, no sweep or plan due, package done today, monitor not due until 05:13Z.",
-    "resume_when": "Next session continues the six open L questions (F97, F110-F113 and later); daily package cut 05:00Z; next Make Search Console read ~9 Dec for PJ01/PJ04/PJ06; a reply or tagged visitor for PJ08.",
-    "sweep_due_left": [],
-    "sessions_24h": 17,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 13,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-03T00:09Z",
-      "run": "cse_014eaiSefhcnKu5jfAwCB111",
-      "covered_by": "project discovery",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f109",
-      "frontier-f108",
-      "frontier-f106",
-      "frontier-f107",
-      "frontier-f105",
-      "frontier-f104",
-      "frontier-f103",
-      "frontier-f102",
-      "frontier-f101",
-      "frontier-f98",
-      "frontier-f96",
-      "frontier-f100",
-      "frontier-f95"
-     ],
-     "open_left": 6
-    },
-    "project_discovery": {
-     "recorded": [
-      {
-       "lens": "search-demand",
-       "project": null
-      }
-     ],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 3,
-    "next_work": [
-     "frontier questions: 6",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T11:57Z",
+   "written_utc": "2026-12-04T12:32Z",
    "eligible_now": 1,
    "next_due": [
     {
@@ -41977,5 +41948,5 @@
    ]
   }
  },
- "next_discovery": "15:00Z: ACQ-076, ACQ-514 and the PJ08 project step fall due; F334 (fb-nsh-1203 day-after check) 15:30Z; 15:41Z monitor; F548 once #168 is deployed. After 13:15Z the drafts window reopens; the low-vision DEMAND topic becomes worker-buildable at 14:52Z if the 6 AM routine has not drafted it. Study-block sources near the referrer roster are thin: the helper refuses further library questions as too close to F821. Waiting on Joseph: decision A (Westminster Place phone number), the ONLY YOU items, L17a correction route, and the talk opt-in (New Trier Extension, Northbrook library)."
+ "next_discovery": "15:00Z: ACQ-076, ACQ-514 and the PJ08 project step fall due; F334 (fb-nsh-1203 day-after) 15:30Z; 15:41Z monitor; 5 Dec 05:00Z package cut. #168 is live since 4 Dec 12:30Z (checked). Waiting on Joseph: decision A (Westminster Place phone number) and the ONLY YOU items; outreach stock (34 email drafts, 21 post texts) waits on the operator's sends."
 }
