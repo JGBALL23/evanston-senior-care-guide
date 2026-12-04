@@ -17179,7 +17179,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeNTo7mbYE4rABvdnf",
-   "utc": "2026-12-04T16:57Z",
+   "utc": "2026-12-04T16:59Z",
    "since_utc": "2026-12-04T16:57Z"
   },
   "monitor": {
@@ -40661,6 +40661,78 @@
      "run": "cse_014eaiSf9FpfkjLajgk2jQZM",
      "added": 0,
      "result": "Read 4 Dec 2026: Gmail newer_than:1d outside sent (4 threads), spam (0), bounce and auto-reply search after 2026/12/04 (0). Clean: none of the 13 addresses sent at 14:33-14:41Z bounced or auto-replied; 0 human replies; 0 tour requests. inspect-log line added. Nothing to fix."
+    },
+    {
+     "id": "F860",
+     "priority": 2,
+     "lever": "referrers (PJ08): aphasia and stroke gr…",
+     "question": "PARTNERS (new referrer class: aphasia and stroke survivor groups). Is there an aphasia or stroke survivor group that meets in Evanston or the North Shore (a hospital, university clinic or community program) and publishes a meeting place, a resource list or a general route, so that it can be a roster record for PJ08? Families of stroke survivors often face a move decision after rehab.",
+     "evidence": "The group's own pages read this session; growth.json orgs (no aphasia or stroke group among 75 records); frontier list has no aphasia question.",
+     "output": "growth.json orgs record (ACT with a route, WATCH or DROP with the reason).",
+     "why": "Addendum CLIENT ACQUISITION FIRST asks for 100 Evanston and North Shore referrers; this class is absent from the roster.",
+     "status": "open",
+     "added_utc": "2026-12-04T16:59Z",
+     "added_by": "cse_014eaiSeNTo7mbYE4rABvdnf"
+    },
+    {
+     "id": "F861",
+     "priority": 3,
+     "lever": "study: wedding venue path to a visit",
+     "question": "STUDY (company, new field: wedding marketplaces). Walk one venue listing on The Knot as a couple would, from the listing to the step that asks for contact: what does the page show and promise before it asks, and what does it say happens next? Is there one mechanism (not words, not design) that our guides' next-step block lacks and could take without touching the tour form, consent or privacy text?",
+     "evidence": "theknot.com venue listing pages read this session, nothing filled in; one live ESCG guide's next-step block on main.",
+     "output": "ops/strategy note; one review PR against main if a clear fault is named, otherwise watch with the rule that stops it.",
+     "why": "LEARN.md lists wedding venues as a business living on a booked visit after a rare high-stakes decision; no frontier question has walked The Knot.",
+     "status": "open",
+     "added_utc": "2026-12-04T16:59Z",
+     "added_by": "cse_014eaiSeNTo7mbYE4rABvdnf"
+    },
+    {
+     "id": "F862",
+     "priority": 2,
+     "lever": "buyer: winter senior housing fairs",
+     "question": "BUYER and LINKS. Is a senior housing, downsizing or aging-well resource fair scheduled in Evanston or the North Shore between January and March 2027 (township, library, park district, senior center) that publishes a resource table, a handout list or a listing for free community resources, so the guide's printables could be offered there?",
+     "evidence": "Official event calendars of Evanston, the North Shore townships, libraries and senior centers read this session; growth.json orgs and channels.",
+     "output": "growth.json record or FOR THE OPERATOR line with the route; or watch with the date the calendar publishes.",
+     "why": "Addendum CLIENT ACQUISITION FIRST (2) BUYER: families deciding on independent living and downsizing attend such fairs; no frontier question has asked about 2027 fairs.",
+     "status": "open",
+     "added_utc": "2026-12-04T16:59Z",
+     "added_by": "cse_014eaiSeNTo7mbYE4rABvdnf"
+    },
+    {
+     "id": "F863",
+     "priority": 3,
+     "lever": "study: make the referrer look good",
+     "question": "STUDY (teacher, new field: product education: Kathy Sierra, 'Badass: Making Users Awesome', her own published talk or excerpt). Sierra says people recommend what makes THEM better at what they do, not what is good. Does our referrer planner (the printable handed to discharge planners and clergy) make the referrer better at their job in the first ten seconds, and is there one change to it or to its email line?",
+     "evidence": "Sierra's own published talk transcript or book excerpt, read this session; the live referrer planner PDF and the ready email_draft items in growth.json.",
+     "output": "ops/strategy note; one change to a proposal file or one review PR, or nothing to apply with the reason.",
+     "why": "~25 referrer emails without a human reply (addendum 4 Dec); the referrer's own gain is the untested lever.",
+     "status": "open",
+     "added_utc": "2026-12-04T16:59Z",
+     "added_by": "cse_014eaiSeNTo7mbYE4rABvdnf"
+    },
+    {
+     "id": "F864",
+     "priority": 2,
+     "lever": "search: exact words of the top query",
+     "question": "STUDY (teacher, customer research: Ramit Sethi on using customers' exact words, his own published post). Measured against the 2 Dec Search Console read (does-medicare-pay-for-senior-care: 1239 impressions, 0 clicks, position 32; 'does medicare cover assisted living' 140 impressions), does the page's printed title and description use the searchers' exact words, and is a title change allowed now (not changed in the last 28 days, not pending in the package)?",
+     "evidence": "Sethi's own post read this session; ops/cloud.json scoreboard.search_console_queries and _pages (read 2 Dec); the page's title and description on main and its git log.",
+     "output": "one review PR against main (title or description) with the before-number, or watch naming the 28-day rule or pending change.",
+     "why": "The 2 Dec Make read: the site's biggest page by impressions earned no click in 28 days.",
+     "status": "open",
+     "added_utc": "2026-12-04T16:59Z",
+     "added_by": "cse_014eaiSeNTo7mbYE4rABvdnf"
+    },
+    {
+     "id": "F865",
+     "priority": 3,
+     "lever": "links: library local resources list",
+     "question": "LINKS (new route check). Do the Skokie, Wilmette or Winnetka-Northfield public libraries publish a 'senior resources' or 'caregiver resources' web page that links to outside free guides, with a published route to suggest a link, so that one of our printables or guides could be listed?",
+     "evidence": "Each library's own pages read this session; growth.json orgs (which libraries are already records).",
+     "output": "growth.json orgs record with the route, or DROP with the reason.",
+     "why": "Addendum CLIENT ACQUISITION FIRST (3) LINKS from local sites; a library resource page is a lasting, local, trusted link.",
+     "status": "open",
+     "added_utc": "2026-12-04T16:59Z",
+     "added_by": "cse_014eaiSeNTo7mbYE4rABvdnf"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
