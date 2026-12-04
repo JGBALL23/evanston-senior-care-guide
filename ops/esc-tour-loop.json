@@ -17179,7 +17179,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf9FpfkjLajgk2jQZM",
-   "utc": "2026-12-04T15:10Z",
+   "utc": "2026-12-04T15:12Z",
    "since_utc": "2026-12-04T15:09Z",
    "productive_min": 0
   },
@@ -23482,6 +23482,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T15:12Z",
+     "run": "cse_014eaiSf9FpfkjLajgk2jQZM",
+     "key": "frontier-f856",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 4 Dec 2026: Black Swan Group 'Sales Email Magic' (6 May 2019) in full; F626; F592; F682 proposal. Watch: the give-up and walking-away subject lines rely on guilt over a commitment a cold recipient never made (LEARN.md Rules: not applied); the honest no-cost close is the lever F574, F592 and F682 already test on ~…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-04T15:10Z",
      "run": "cse_014eaiSf9FpfkjLajgk2jQZM",
      "key": "frontier-f855",
@@ -25117,17 +25128,6 @@
      "added": 0,
      "result": "4 Dec 2026: polish.org Homemaker Services read (IDoA-funded homemaker; offices only in Chicago, Cicero Ave and Archer Ave; no general email on the page); web search found no PAA office in Niles, Park Ridge or Des Plaines. Drop: Chicago provider with Polish-speaking clients, the English Evanston sheet does not fit (as …",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T08:06Z",
-     "run": "cse_014eaiSdwdJojX6y3qzKK6n5",
-     "key": "frontier-f709",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "4 Dec 2026: oats.org home (licensing program), seniorplanet.org/locations (list built in the browser, unreadable by curl), AARP Illinois 2026 tech-class page (sessions only in Pekin, Springfield and Alton). No North Shore site found; AARP Illinois is already a ready proposal. Watch: reopens when a North Shore library …",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -40594,6 +40594,23 @@
      "run": "cse_014eaiSf9FpfkjLajgk2jQZM",
      "added": 0,
      "result": "Read 4 Dec 2026: Gmail sent copies of the 13 partner emails of 14:33-14:41Z (full content), curl of their 10 unique links, live who-to-call page. Clean: right sender name and address, direct links all 200 with tags kept, disclosure and signature on all 13, quoted hotline numbers match the live page. Nothing to fix; inspect-log line added. Follow-up window for replies opens 8 Dec."
+    },
+    {
+     "id": "F856",
+     "priority": 2,
+     "lever": "study: no-oriented close for referrer f…",
+     "question": "STUDY (teacher, negotiation: Chris Voss / Black Swan Group, No-Oriented Questions in email). Their own article says a no-oriented subject line or close ('Are you walking away from x?') earns more replies than a yes-oriented one. Our 13 partner emails of 4 Dec all close on a yes-question ('Would it be useful...?') and ~25 referrer emails have no human reply. Does the mechanism apply honestly to the PJ08 follow-ups, and can it be tested without spoiling the closing-question tests already running (F574, F592, F682)?",
+     "evidence": "The Black Swan Group's own article 'Sales Email Magic: The Guaranteed Way to Get a Response' (6 May 2019) read in full; ops/strategy/F626-voss-calibrated-questions.md; ops/strategy/F592 and ops/proposals/F682-yes-or-no-close.md; growth.json ready items.",
+     "output": "a note in ops/strategy; one changed follow-up line, or 'nothing to apply' with the reason.",
+     "why": "Reach is the bottleneck (S11) and partner replies are its leading measure; 0 human replies in ~25 sends.",
+     "status": "explored",
+     "added_utc": "2026-12-04T15:11Z",
+     "added_by": "cse_014eaiSf9FpfkjLajgk2jQZM",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T15:12Z",
+     "run": "cse_014eaiSf9FpfkjLajgk2jQZM",
+     "added": 0,
+     "result": "Read 4 Dec 2026: Black Swan Group 'Sales Email Magic' (6 May 2019) in full; F626; F592; F682 proposal. Watch: the give-up and walking-away subject lines rely on guilt over a commitment a cold recipient never made (LEARN.md Rules: not applied); the honest no-cost close is the lever F574, F592 and F682 already test on ~25 sends, and a fourth arm would leave every arm unreadable at the 23-31 Dec reads. Reopens 31 Dec 2026 with a no-oriented close as an arm against the best of them. Note ops/strategy/F856-voss-no-oriented-email.md."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
