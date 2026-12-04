@@ -1173,22 +1173,22 @@
    "found_utc": "2026-12-03T20:52Z"
   },
   {
-   "id": "ACQ-554",
-   "task": "Apply the recommended addition to illinois-medicare-savings-program from the reader check of 07db196: HFS 3757 'How Do I Apply?' routes (request an application from DHS by phone, download one, 'A face to face interview is not required'), citing each TTY number to its own source or confirming which is current (HFS 3757: 1-800-447-6404; HFS 3352: 1-866-324-5553); one commit on accuracy PR #173 while it is open (else a new review PR), then one reader check",
+   "id": "ACQ-555",
+   "task": "Verify the recommended addition to illinois-medicare-savings-program (commit 710b5dd on claude/accuracy-20261204, PR #173)",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "addition:illinois-medicare-savings-program:apply-routes",
-   "priority": 2,
-   "evidence": "ops/reviews/live/illinois-medicare-savings-program.md, reader check 2026-12-04 of 07db196",
-   "expected_tour_acquisition_value": "A parent who cannot get to an office learns they can apply by phone or mail with no interview: fewer families stop at the application step.",
+   "key": "verify-live:illinois-medicare-savings-program:710b5dd",
+   "priority": 1,
+   "evidence": "commit 710b5dd on claude/accuracy-20261204 (ACQ-554)",
+   "expected_tour_acquisition_value": "quality gate before the correction reaches families",
    "impact": 2,
    "confidence": 4,
    "effort": 1,
    "executor": "worker (research and preparation only)",
-   "done_when": "commit on the review PR with suites passing and quotecheck FOUND; reader check finished",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-04T00:23Z"
+   "found_utc": "2026-12-04T00:30Z"
   }
  ],
  "completed": [
@@ -14745,6 +14745,37 @@
    },
    "done_utc": "2026-12-04T00:23Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-554",
+   "task": "Apply the recommended addition to illinois-medicare-savings-program from the reader check of 07db196: HFS 3757 'How Do I Apply?' routes (request an application from DHS by phone, download one, 'A face to face interview is not required'), citing each TTY number to its own source or confirming which is current (HFS 3757: 1-800-447-6404; HFS 3352: 1-866-324-5553); one commit on accuracy PR #173 while it is open (else a new review PR), then one reader check",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "addition:illinois-medicare-savings-program:apply-routes",
+   "priority": 2,
+   "evidence": "ops/reviews/live/illinois-medicare-savings-program.md, reader check 2026-12-04 of 07db196",
+   "expected_tour_acquisition_value": "A parent who cannot get to an office learns they can apply by phone or mail with no interview: fewer families stop at the application step.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "commit on the review PR with suites passing and quotecheck FOUND; reader check finished",
+   "status": "done",
+   "found_utc": "2026-12-04T00:23Z",
+   "result": "Added one paragraph to the 'How to apply' section of illinois-medicare-savings-program on claude/accuracy-20261204 (PR #173), commit 710b5dd: per HFS 3757 'How Do I Apply?', a parent can call DHS on 1-800-843-6154 to request an application or download one, and 'A face to face interview is not required.' TTY: HFS 3757 lists 1-800-447-6404, HFS 3352 lists 1-866-324-5553; the IDHS site footer and ABE apply page read today give 1-866-324-5553, so the guide keeps that one (already cited to HFS 3352) and does not repeat the older number. Build clean; test.js 768/768, check-guides.js 5222/0, test_paying_nav 366/366, direct_inquiry 29/29, all tools/test_* pass; quotecheck 11/11 FOUND, 4 pages readable. check-citations: 2 dead, both truleeevanston.com 403 on another page (pre-existing, not this guide). Reader check queued as ACQ-555, same session.",
+   "sources": [
+    "https://hfs.illinois.gov/info/brochures-and-forms/brochures/hfs3757.html",
+    "https://hfs.illinois.gov/info/brochures-and-forms/brochures/hfs3352.html",
+    "https://www.dhs.state.il.us/page.aspx?item=33698"
+   ],
+   "lesson": "Where two state brochures give different TTY numbers, the agency's own current site settles which is live.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "710b5dd (PR #173)"
+   },
+   "done_utc": "2026-12-04T00:30Z",
+   "minutes": 6
   }
  ],
  "blocked": [],
@@ -14755,7 +14786,7 @@
   "picked": "ACQ-543 done, ACQ-544 done, ACQ-545 done, ACQ-546 done, ACQ-547 done, ACQ-548 done, ACQ-549 done, ACQ-550 done, ACQ-551 done, ACQ-552 done, ACQ-553 done, ACQ-554 ready",
   "why": "Worked: accuracy PR #173 (3 live Illinois guides brought to current HFS notices, all reader-verified); 6 study questions answered; stopped: context-full; resume: next session at once (ACQ-554 ready)"
  },
- "last_verified_action": "ACQ-552 done 2026-12-04T00:23Z: Live guide illinois-medicare-savings-program gains HFS 3757's sentence that Illinois places no estate claim for Medicare cost-sharing it paid, scoped and linke…",
+ "last_verified_action": "ACQ-554 done 2026-12-04T00:30Z: Added one paragraph to the 'How to apply' section of illinois-medicare-savings-program on claude/accuracy-20261204 (PR #173), commit 710b5dd: per HFS 3757 'How…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -15664,8 +15695,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf9B7NQcPM8ttPchyx",
-   "utc": "2026-12-04T00:24Z",
-   "since_utc": "2026-12-04T00:24Z"
+   "utc": "2026-12-04T00:30Z",
+   "since_utc": "2026-12-04T00:24Z",
+   "productive_min": 6,
+   "deliverables": [
+    "correction:710b5dd (PR #173)"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
