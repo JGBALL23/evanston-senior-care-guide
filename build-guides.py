@@ -419,6 +419,8 @@ SRC = {
                      'https://hfs.illinois.gov/info/brochures-and-forms/brochures/hfs3757.html'),
     "hfs_medforms": ('Illinois HFS — Medical Programs Forms (HFS 2378M, Application for Payment of Medicare Premiums, Deductibles and Coinsurance)',
                      'https://hfs.illinois.gov/info/brochures-and-forms/medicalforms.html'),
+    "hfs_2378m": ('Illinois HFS — Application for Payment of Medicare Premiums, Deductibles and Coinsurance (HFS 2378M, form PDF)',
+                  'https://hfs.illinois.gov/content/dam/soi/en/web/hfs/sitecollectiondocuments/hfs2378m.pdf'),
     "hfs_qmb": ('Illinois HFS — Qualified Medicare Beneficiary (QMB) Program brochure (HFS 3352)',
                'https://hfs.illinois.gov/info/brochures-and-forms/brochures/hfs3352.html'),
     "ilaging_msp_chart": ('Illinois Department on Aging — 2026 Medicare Savings Programs chart (QMB, SLMB, QI-1)',
@@ -4404,7 +4406,7 @@ GUIDES = [
                    "of the three a person qualifies for, against income and asset "
                    "limits the state republishes every April. Medicare.gov's own "
                    "advice to anyone unsure: &ldquo;Even if you don&rsquo;t think you qualify, you should still apply.&rdquo;"),
-        "sources": srcs("mmsp", "ilaging_msp_chart", "hfs_qmb", "hfs_msp_3757", "hfs_medforms"),
+        "sources": srcs("mmsp", "ilaging_msp_chart", "hfs_qmb", "hfs_msp_3757", "hfs_medforms", "hfs_2378m"),
         "body": [
             ("Three programmes that pay Medicare costs through Medicaid", [
                 "<p>The Illinois Department on Aging's own chart describes the "
@@ -4504,7 +4506,11 @@ GUIDES = [
                 "and Coinsurance HFS 2378M&rdquo; (HFS 2378MS in Spanish), and that "
                 "&ldquo;A face "
                 "to face interview is not required.&rdquo; After you apply, DHS "
-                "sends a notice saying whether your parent can get the help.</p>",
+                "sends a notice saying whether your parent can get the help. The "
+                "form itself says to mail the completed application, with copies, "
+                "to your local FCRC &mdash; not to the department's Chicago office "
+                "at 401 South Clinton, which the form reserves for fair-hearing "
+                "requests &mdash; and to allow 45 days for a decision.</p>",
                 "<p>The Department on Aging's 2026 chart names a second route: it "
                 "tells applicants &ldquo;you can apply at: "
                 "https://abe.illinois.gov/,&rdquo; the state's online Application "
