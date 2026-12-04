@@ -172,6 +172,8 @@ SRC = {
                 'https://hfs.illinois.gov/medicalprograms/slf/residentfactsheet.html'),
     "hfs_hcbs": ('Illinois HFS — Home and Community Based Services waivers',
                  'https://hfs.illinois.gov/medicalclients/hcbs.html'),
+    "hfs_slp_admission_2026": ('Illinois HFS Provider Notice, 8 May 2026 — Supportive Living Program Medicaid Admission Requirements',
+                               'https://hfs.illinois.gov/medicalproviders/notices/notice.prn260508a.html'),
     "hfs_rb": ('Illinois HFS Provider Notice, 26 November 2025 — Supportive Living room and board',
                'https://hfs.illinois.gov/medicalproviders/notices/notice.prn251126a.html'),
     "hfs_slp_rates": ('Illinois HFS — Supportive Living reimbursement',
@@ -1527,7 +1529,7 @@ GUIDES = [
                    "<strong>group care credit</strong> calculated from their own income, "
                    "and keeps a personal needs allowance of <strong>" + F["pna"] +
                    " a month</strong>."),
-        "sources": srcs("hfs_slf", "hfs_rb", "hfs_hcbs", "hfs_slp_rates", "hfs_slp_cook", "hfs_slp_resident", "idph_dementia_2025"),
+        "sources": srcs("hfs_slf", "hfs_rb", "hfs_slp_admission_2026", "hfs_hcbs", "hfs_slp_rates", "hfs_slp_cook", "hfs_slp_resident", "idph_dementia_2025"),
         "body": [
             ("What it is, and what it is not", [
                 "<p>A Supportive Living facility is not the same thing as a private-pay "
@@ -1615,6 +1617,18 @@ GUIDES = [
                 "provides?</li>"
                 "<li>Who at the facility helps with the application, and what do we need "
                 "to gather first?</li></ul>",
+                "<p>One rule to know before you sign: in a provider notice of 8 May "
+                "2026, HFS told Supportive Living providers that &ldquo;any admission "
+                "criteria requiring potential residents to pay privately for a set "
+                "period prior to applying for Medicaid is not allowed&rdquo;. The same "
+                "notice says that if a person enters a Supportive Living facility as a "
+                "private-pay resident and is later found to have been "
+                "Medicaid-eligible at the time of admission, the facility has to "
+                "refund any payment above the amount the Department of Human Services "
+                "decides was the resident's share. If a Supportive Living facility "
+                "asks your parent to pay privately for a set time before applying for "
+                "Medicaid, ask it about that notice, or ask HFS's Supportive Living "
+                "Program at HFS.SLF@illinois.gov.</p>",
                 "<p>Eligibility rules, income tests and asset limits change, and they "
                 "are decided by the state rather than by any community. Confirm current "
                 "figures with Illinois HFS or a benefits counsellor before making any "
