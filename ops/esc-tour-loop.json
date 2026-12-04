@@ -16469,7 +16469,7 @@
    "holder": "cse_014eaiScnwPemb9dCnGwfVvv",
    "utc": "2026-12-04T02:44Z",
    "since_utc": "2026-12-04T02:41Z",
-   "productive_min": 2
+   "productive_min": 3
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -22617,6 +22617,17 @@
     {
      "utc": "2026-12-04T02:44Z",
      "run": "cse_014eaiScnwPemb9dCnGwfVvv",
+     "key": "frontier-f617",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "4 Dec 2026: endeavorhealth.org cardiac rehabilitation page (2-3 days a week up to 12 weeks; seven locations not listed; 'call your preferred location'; no email, no family resource list) and northwesternmedicine.nm.org/cardpulmrehab (Grayslake only nearby, phone only; the one form is for vein care). No published non-p…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-04T02:44Z",
+     "run": "cse_014eaiScnwPemb9dCnGwfVvv",
      "key": "frontier-f616",
      "avenue": "frontier",
      "lane": null,
@@ -24239,17 +24250,6 @@
      "added": 0,
      "result": "3 Dec 2026: archive.pressthink.org essay (https and http) and pressthink.org gave no connection (curl 000); not retried another way; nothing read. The contribution idea is already map item L17a (owner), reinforced today by F464. Reopen when the essay can be read or with Joseph's answer on L17a. Note ops/strategy/F480-…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T20:04Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f479",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "3 Dec 2026: read Medicare.gov PACE page (55+, service area, nursing-home level of care, safe at home; no premium with Medicaid) and HFS PACE and Designated PACE Organizations pages (regions: West Side Chicago, South Side Chicago, Southern Cook, Peoria, East St. Louis; served ZIP lists contain none of Evanston 60201-03…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -35627,9 +35627,14 @@
      "evidence": "'pulmonary' appears in no question and cardiac rehab in none (grep 4 Dec 2026); PJ08 needs referrer classes beyond the municipal senior-services class held at eight sends (F601).",
      "output": "The note in ops/strategy/; referrer entries in growth.json orgs with ACT, WATCH or DROP per target, or 'nothing to apply' with why.",
      "why": "A weekly program for older adults after a heart or lung event meets families at the moment a move gets discussed.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T02:42Z",
-     "added_by": "cse_014eaiScnwPemb9dCnGwfVvv"
+     "added_by": "cse_014eaiScnwPemb9dCnGwfVvv",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T02:44Z",
+     "run": "cse_014eaiScnwPemb9dCnGwfVvv",
+     "added": 0,
+     "result": "4 Dec 2026: endeavorhealth.org cardiac rehabilitation page (2-3 days a week up to 12 weeks; seven locations not listed; 'call your preferred location'; no email, no family resource list) and northwesternmedicine.nm.org/cardpulmrehab (Grayslake only nearby, phone only; the one form is for vein care). No published non-phone route and nothing for families to join; the hospital class already has ops/proposals/hospital-case-management-call.md. Drop; reopens if a program publishes a family resource page with a route. Note F617."
     },
     {
      "id": "F618",
