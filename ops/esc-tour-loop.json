@@ -1047,6 +1047,25 @@
    "found_utc": "2026-12-04T05:37Z",
    "not_before_utc": "2026-12-11T15:00Z",
    "note": "waits for #177 to merge (one change to an element at a time)"
+  },
+  {
+   "id": "ACQ-591",
+   "task": "Build a guide on drafts: a parent living alone and lonely after a spouse dies, in Illinois: what the state offers to keep them connected (Senior HelpLine, Illinois Care Connections technology for isolated adults 60+, Area Agency on Aging services such as group meals and adult day, home-delivered meals), what Medicare covers that bears on it (yearly wellness visit, depression screening), and the questions that tell a family whether staying home or a move (independent living) fits. Every claim from medicare.gov, cms.gov or *.illinois.gov read today; no community named or ranked; standard bridge and tour shortcut; links only to live guides (independent-living-evanston, home-care-or-assisted-living-illinois, illinois-home-delivered-meals).",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "frontier-f670-lonely-parent-living-alone",
+   "evidence": "Google autocomplete read 4 Dec 2026: 'my mom is lonely' (10: ... after dad died, ... and depressed, what can i do), 'mom alone after dad passed' ('mom is lonely after dad died', 'how do i help my mom after my dad died'), 'elderly parent lonely' ('how to help a lonely elderly parent', 'can my elderly parent live alone', 'what to do when your elderly parent can't live alone'). main 8bf3790 and drafts: no guide on loneliness or a widowed parent living alone (one passing mention). Romaniuk category entry points (marketingscience.info, read 4 Dec 2026): be behind as many buying-situation doors as possible; a spouse's death is a door with no page. DEMAND.md Open is at 3, so built under Build, not queued.",
+   "expected_tour_acquisition_value": "Reaches adult children at a classic first trigger of an independent living move (a widowed parent alone), with the independent living page and tour path one step away.",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "Guide committed to drafts with ROUTINE.md Step 5's five checks passing and every quotation FOUND by the quotation checker; DEMAND.md Done line; review task queued for an independent reader.",
+   "score": 4.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-04T06:18Z"
   }
  ],
  "completed": [
@@ -16677,9 +16696,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbgrjukaSffrFNQw38",
-   "utc": "2026-12-04T06:17Z",
+   "utc": "2026-12-04T06:18Z",
    "since_utc": "2026-12-04T06:10Z",
-   "productive_min": 2,
+   "productive_min": 3,
    "deliverables": [
     "demand_topic:drafts 79e9cfe"
    ]
@@ -22926,6 +22945,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-04T06:18Z",
+     "run": "cse_014eaiSbgrjukaSffrFNQw38",
+     "key": "frontier-f670",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 1,
+     "result": "Read 4 Dec 2026: marketingscience.info 'Category Entry Points Dissected' and the Romaniuk/Marketing Week summary. Mapped family entry situations against main 8bf3790 and drafts slugs: covered except a spouse's death leaving a parent alone (autocomplete: 'my mom is lonely after dad died', 'how to help a lonely elderly …",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-04T06:17Z",
      "run": "cse_014eaiSbgrjukaSffrFNQw38",
      "key": "frontier-f669",
@@ -24553,16 +24583,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 3 Dec 2026: City of Evanston Dementia Friendly Evanston Resources page (lists outside guides; maintained by city staff and the DFE subcommittee; has a Wandering link under Home safety) as a place for the new wandering guide (PR #171) once live; growth.json shows City of Evanston Senior Services already received f…"
-    },
-    {
-     "utc": "2026-12-03T21:17Z",
-     "run": "cse_014eaiSfEfm9MzbAfED8dBmW",
-     "key": "needs-dementia-wandering-illinois",
-     "avenue": "needs",
-     "lane": null,
-     "candidates": 1,
-     "added": 1,
-     "result": "Read 3 Dec 2026: national caregiver Q&A forum's dementia-wandering topic (10+ pages of family questions); main and drafts guides (no Silver Search or missing-parent coverage; memory care guide silent on wandering); 50 ILCS 722/5, 722/10, 20 ILCS 2605/2605-485 (ilga.gov), ISP Endangered Missing Person Advisory instruct…"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -36869,9 +36889,14 @@
      "evidence": "keyword search of planner/frontier on 4 Dec 2026 finds 0 questions on Romaniuk (0 mentions). Addendum CLIENT ACQUISITION FIRST: 5 search clicks in 28 days, ~25 partner emails without a human reply, no tour request.",
      "output": "Note; one task (page or post) for the largest uncovered entry point, or watch with why.",
      "why": "Reach grows when the site is present at more of the moments families start looking.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T06:13Z",
-     "added_by": "cse_014eaiSbgrjukaSffrFNQw38"
+     "added_by": "cse_014eaiSbgrjukaSffrFNQw38",
+     "verdict": "act",
+     "explored_utc": "2026-12-04T06:18Z",
+     "run": "cse_014eaiSbgrjukaSffrFNQw38",
+     "added": 1,
+     "result": "Read 4 Dec 2026: marketingscience.info 'Category Entry Points Dissected' and the Romaniuk/Marketing Week summary. Mapped family entry situations against main 8bf3790 and drafts slugs: covered except a spouse's death leaving a parent alone (autocomplete: 'my mom is lonely after dad died', 'how to help a lonely elderly parent', 'can my elderly parent live alone') and a caregiving spouse falling ill (no autocomplete demand: dropped). ACQ-591 added (build: lonely widowed parent living alone, Illinois). Note ops/strategy/F670-category-entry-points.md."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
