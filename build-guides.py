@@ -13060,7 +13060,7 @@ RELATED = {
         "illinois-elder-abuse-reporting",
         "nursing-homes-evanston"],
     "nursing-homes-evanston": [
-        "medicare-fast-appeal-hospital-rehab-discharge",
+        "does-medicare-pay-for-senior-care",
         "check-illinois-inspection-records",
         "illinois-nursing-home-resident-rights"],
     "illinois-power-of-attorney-for-property": [
@@ -13143,7 +13143,7 @@ RELATED = {
         "illinois-assisted-living-involuntary-move-out",
         "illinois-nursing-home-bed-hold-hospitalization"],
     "illinois-nursing-home-preadmission-screening": [
-        "hospital-discharge-not-safe-to-go-home",
+        "does-medicare-pay-for-senior-care",
         "illinois-pace-program",
         "nursing-homes-evanston"],
     "illinois-medicaid-look-back-period": [
@@ -13203,7 +13203,7 @@ RELATED = {
         "va-nursing-home-and-respite-care",
         "va-home-based-primary-care-and-aide"],
     "illinois-fide-snp-explained": [
-        "illinois-medicare-savings-program",
+        "does-medicare-pay-for-senior-care",
         "illinois-senior-health-insurance-program",
         "illinois-medicaid-long-term-care"],
     "illinois-assisted-living-involuntary-move-out": [
