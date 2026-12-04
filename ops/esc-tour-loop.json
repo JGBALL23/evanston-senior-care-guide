@@ -17046,7 +17046,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdne45nSD6uQnwoEYS",
-   "utc": "2026-12-04T10:30Z",
+   "utc": "2026-12-04T10:31Z",
    "since_utc": "2026-12-04T10:13Z",
    "productive_min": 14,
    "deliverables": [
@@ -23318,6 +23318,28 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-04T10:31Z",
+     "run": "cse_014eaiSdne45nSD6uQnwoEYS",
+     "key": "frontier-f790",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "Read 4 Dec 2026 (Gmail in:sent after 3 Dec): 13 threads, all from the 3 Dec 01:26Z and 15:03Z batches already inspected (F136, F343) plus internal self-addressed checks. No new send to inspect.",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-04T10:31Z",
+     "run": "cse_014eaiSdne45nSD6uQnwoEYS",
+     "key": "frontier-f789",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "Read 4 Dec 2026 (Gmail, read only): inbox newer_than:1d and the tour-inquiry search for 3 days. No tour request, no human reply, no bounce; one out-of-office already recorded on 3 Dec. Nothing to answer.",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-04T10:30Z",
      "run": "cse_014eaiSdne45nSD6uQnwoEYS",
      "key": "frontier-f788",
@@ -24939,28 +24961,6 @@
      "added": 0,
      "result": "4 Dec 2026: PageSpeed Insights API refused (429, keyless daily quota used); local Lighthouse refused by the environment, not retried. curl: the three top-impression pages are 17-38 KB HTML, TTFB 0.34-0.65 s, one CSS, one JS, one image, fonts display=swap. No fault found; Google's LCP/CLS unread. Watch: reopens when a …",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T03:33Z",
-     "run": "cse_014eaiSeQaYVFtHWGjDtQ45u",
-     "key": "frontier-f649",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "4 Dec 2026: read Pulizzi's CMI article (14 Jul 2015) on the six Content Inc. steps; subscriber list is his key metric. We already have sweet spot, tilt and a steady base; the subscriber step needs an email sign-up, which changes what the site collects (procedure forbids proposing it). Watch: reopens only if Joseph rai…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T03:32Z",
-     "run": "cse_014eaiSeQaYVFtHWGjDtQ45u",
-     "key": "frontier-f651",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "4 Dec 2026: read the Knowledge at Wharton interview with Ferrazzi (transparency, research first, generosity as making others successful); book and own site not available (summaries only, not used). PJ08 drafts already open with the reader's work, offer free with nothing asked, and disclose; F364/F575/F636 covered the …",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -39290,9 +39290,14 @@
      "evidence": "INSPECT.md rota row 'Replies, bounces, auto-replies': daily; last 4 Dec (F579)",
      "output": "inspect-log line (counts and organizations only)",
      "why": "A reply that sits unseen loses the only human response so far.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T10:26Z",
-     "added_by": "cse_014eaiSdne45nSD6uQnwoEYS"
+     "added_by": "cse_014eaiSdne45nSD6uQnwoEYS",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T10:31Z",
+     "run": "cse_014eaiSdne45nSD6uQnwoEYS",
+     "added": 0,
+     "result": "Read 4 Dec 2026 (Gmail, read only): inbox newer_than:1d and the tour-inquiry search for 3 days. No tour request, no human reply, no bounce; one out-of-office already recorded on 3 Dec. Nothing to answer."
     },
     {
      "id": "F790",
@@ -39302,9 +39307,14 @@
      "evidence": "INSPECT.md rota row: each new send, the same day; last inspected sends 3 Dec 15:03-15:05Z (F343)",
      "output": "inspect-log line; FOR THE OPERATOR line if defective",
      "why": "On 1 Dec 9 of 13 sends had a wrong sender and redirect links.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T10:26Z",
-     "added_by": "cse_014eaiSdne45nSD6uQnwoEYS"
+     "added_by": "cse_014eaiSdne45nSD6uQnwoEYS",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T10:31Z",
+     "run": "cse_014eaiSdne45nSD6uQnwoEYS",
+     "added": 0,
+     "result": "Read 4 Dec 2026 (Gmail in:sent after 3 Dec): 13 threads, all from the 3 Dec 01:26Z and 15:03Z batches already inspected (F136, F343) plus internal self-addressed checks. No new send to inspect."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
