@@ -17334,9 +17334,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdJDmK2cHoiGqiaSvx",
-   "utc": "2026-12-04T18:39Z",
+   "utc": "2026-12-04T18:40Z",
    "since_utc": "2026-12-04T18:34Z",
-   "productive_min": 5
+   "productive_min": 7
   },
   "monitor": {
    "last_utc": "2026-12-04T15:00Z"
@@ -23490,6 +23490,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T18:40Z",
+     "run": "cse_014eaiSdJDmK2cHoiGqiaSvx",
+     "key": "frontier-f892",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 4 Dec 2026 (headless Chromium, iPhone profile): pawschicago.org/adopt (redirects to Pets Available) and the site footer; the adoption-process page tried answered 404 and the footer sends families to \"SCHEDULE AN ADOPTION APPOINTMENT\" with the in-person process described elsewhere. Mechanisms seen: a short quiz fi…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-04T18:39Z",
      "run": "cse_014eaiSdJDmK2cHoiGqiaSvx",
      "key": "frontier-f891",
@@ -25125,17 +25136,6 @@
      "added": 0,
      "result": "Read 4 Dec 2026: Kerry Patterson, 'Preparing for a Crucial Conversation with an Aging Parent' (Crucial Skills blog, cruciallearning.com, 2013, updated 24 Dec 2025), whole; course pages hold no method text. Steps: enter to learn, invite and restate concerns, visit together and let the place sell itself. Live refuses-to…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-04T08:58Z",
-     "run": "cse_014eaiSb9iFa6i1aAfBepc8M",
-     "key": "frontier-f746",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: miracle-ear.com home, /hearing-test, 'What to expect at a free hearing test'. Path: visit named by what you get; free 3-minute online check as a 'starting point, not a diagnosis'; 'No referral, no insurance required'; five numbered steps of the visit; results explained. Guide already has the free step…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -41228,9 +41228,14 @@
      "evidence": "pawschicago.org public adoption pages, walked as a family would, nothing submitted.",
      "output": "One change to a guide's text about what a tour is like, or a post text, or nothing with the reason.",
      "why": "A field not yet in the notes: an emotional, whole-family decision that ends in a booked first visit.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T18:36Z",
-     "added_by": "cse_014eaiSdJDmK2cHoiGqiaSvx"
+     "added_by": "cse_014eaiSdJDmK2cHoiGqiaSvx",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T18:40Z",
+     "run": "cse_014eaiSdJDmK2cHoiGqiaSvx",
+     "added": 0,
+     "result": "Read 4 Dec 2026 (headless Chromium, iPhone profile): pawschicago.org/adopt (redirects to Pets Available) and the site footer; the adoption-process page tried answered 404 and the footer sends families to \"SCHEDULE AN ADOPTION APPOINTMENT\" with the in-person process described elsewhere. Mechanisms seen: a short quiz first (\"Find your perfect pet! Take the ComPETibility Quiz\"), then filters, then a booked in-person appointment; animals also brought to where families already are (adoption events at a Rosemont shopping centre). Ours: the home page already leads with a 6-question \"Which kind of ca…"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
