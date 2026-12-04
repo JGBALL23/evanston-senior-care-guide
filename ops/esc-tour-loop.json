@@ -16806,8 +16806,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSecNCawo7JZW1wzWAV",
-   "utc": "2026-12-04T06:29Z",
-   "since_utc": "2026-12-04T06:29Z"
+   "utc": "2026-12-04T06:31Z",
+   "since_utc": "2026-12-04T06:29Z",
+   "productive_min": 2
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
@@ -22976,10 +22977,10 @@
     "evidence": "ops/cloud.json scoreboard (search_console, search_console_pages, search_console_queries: Make's weekly read); the live page; today's results page for its top query (what the pages above it answer that ours does not); strategy/ladder/pages (each page's last recorded rung and change).",
     "output": "At most three tasks a pass (lane search): one change per page as a small tested review pull request against main whose body gives the rung before, the evidence and the rung expected after. Never an element that is pending in the open package or was changed in the last 28 days: record the rung again after two reads and measure first. Record each page's rung and change in strategy/ladder/pages. No new read since the last pass is a one-line result.",
     "why": "Compounding (Joseph, 26 Nov 2026: build upon previous work): the same pages improve read after read instead of new pages starting from zero.",
-    "next_check_utc": "2026-12-04T06:58Z",
-    "last_checked_utc": "2026-11-27T06:58Z",
+    "next_check_utc": "2026-12-11T06:31Z",
+    "last_checked_utc": "2026-12-04T06:31Z",
     "last_added": 0,
-    "last_result": "First ladder pass on the 25 Nov Make read (25 pages): rung 5 (a click) home and estate recovery; rung 4 (position <=10) preadmission 8.5, SLP 8.0, Medicaid LTC 4.4, CCP 7.0, /guides/ 3.2; rung 3 Benefit Access 13.8, complaint 16.3, look-back 18.0; the rest rung 2. The five closest to the next rung …"
+    "last_result": "Second ladder pass on Make's 2 Dec read (period 2-29 Nov, 2461 impressions, 8 clicks, 31 pages). Rungs recorded in strategy/ladder/pages: up to rung 5 (a click) Benefit Access 13.6, pre-admission 13.8, Supportive Living 7.0; look-back fell to rung 2 (18.0 -> 21.5); new pages: inspection records 3, …"
    },
    {
     "id": "seasonal",
@@ -22998,6 +22999,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-04T06:31Z page-ladder +0: Second ladder pass on Make's 2 Dec read (period 2-29 Nov, 2461 impressions, 8 clicks, 31 pages). Rungs recorded in strategy/ladder/pages: up to rung 5 (a click…",
    "2026-12-04T06:27Z seasonal +0: Checked 4 Dec 2026 against strategy/calendar/moments for 4 Dec-18 Jan: holiday visits (guide live, post P-1227-01 prepared); Medicare Open Enrollment to 7 Dec …",
    "2026-12-04T06:24Z search-console +0: Checked 4 Dec 2026: newest Search Console read is still Make 2 Dec 20:11Z (period 2-29 Nov, 2461 impressions, 8 clicks), already worked by lens search-demand (…",
    "2026-12-04T06:03Z asset-gaps +0: 4 Dec: DEMAND.md Open on drafts has 2 topics. (1) Couples with different care needs in Illinois assisted living (worker, 1 Dec, open over 30 h, so buildable he…",
@@ -23056,8 +23058,7 @@
    "2026-11-28T18:18Z publish-ready +0: 28 Nov 18:20Z: same evidence as plan:publish this session: every qualifying drafts page (13) is in open batch #90 (effa23b) and unchanged on drafts since port …",
    "2026-11-28T07:28Z live-accuracy +0: 28 Nov 07:3xZ: 31/32 live guides have packets. Only check-illinois-inspection-records remains; its 9 ilga.gov sources are still unreadable (curl: SSL 'unable t…",
    "2026-11-28T07:28Z asset-gaps +0: 28 Nov 07:3xZ: same evidence as the build plan pass minutes earlier (GSC 25 Nov read unchanged, DEMAND.md Open/Done, 44 drafts slugs, 32 main slugs, research/n…",
-   "2026-11-28T06:46Z search-console +0: No Search Console read newer than 2026-11-25T20:35Z (this session's Make payload repeats it; recorded 26 Nov). Its candidates were worked earlier (#93/#96 Medi…",
-   "2026-11-28T06:46Z publish-ready +0: 12 worker pages on drafts not on main; all 12 in open batch #90 (head 4815ca1). Field-by-field compare of GUIDES dicts (drafts vs batch): 8 identical; home-car…"
+   "2026-11-28T06:46Z search-console +0: No Search Console read newer than 2026-11-25T20:35Z (this session's Make payload repeats it; recorded 26 Nov). Its candidates were worked earlier (#93/#96 Medi…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
@@ -38239,57 +38240,57 @@
    "pages": {
     "home": {
      "rung": 5,
-     "position": 36.4,
-     "impressions": 11,
-     "read_utc": "2026-11-25T20:35Z",
+     "position": 35.3,
+     "impressions": 23,
+     "read_utc": "2026-12-02T20:11Z",
      "last_change_utc": null,
      "change": "pending: #81 title (package)"
     },
     "illinois-medicaid-estate-recovery": {
      "rung": 5,
-     "position": 7.2,
-     "impressions": 51,
-     "read_utc": "2026-11-25T20:35Z",
+     "position": 7.6,
+     "impressions": 86,
+     "read_utc": "2026-12-02T20:11Z",
      "last_change_utc": null,
      "change": "pending: #92 title/description and #89 (package)"
     },
     "guides": {
      "rung": 4,
-     "position": 3.2,
-     "impressions": 5,
-     "read_utc": "2026-11-25T20:35Z",
+     "position": 2.8,
+     "impressions": 9,
+     "read_utc": "2026-12-02T20:11Z",
      "last_change_utc": null,
      "change": null
     },
     "does-medicare-pay-for-senior-care": {
      "rung": 2,
-     "position": 32.5,
-     "impressions": 781,
-     "read_utc": "2026-11-25T20:35Z",
+     "position": 32.4,
+     "impressions": 1239,
+     "read_utc": "2026-12-02T20:11Z",
      "last_change_utc": null,
-     "change": "pending: #89 corrections and #93 new section (package)"
+     "change": "pending: #167 headings, #176 hub links; local AL link merged 3 Dec (measure after two reads)"
     },
     "illinois-advance-directive-power-of-attorney": {
      "rung": 2,
-     "position": 53.3,
-     "impressions": 26,
-     "read_utc": "2026-11-25T20:35Z",
+     "position": 46.5,
+     "impressions": 94,
+     "read_utc": "2026-12-02T20:11Z",
      "last_change_utc": null,
      "change": null
     },
     "illinois-benefit-access-program": {
-     "rung": 3,
-     "position": 13.8,
-     "impressions": 31,
-     "read_utc": "2026-11-25T20:35Z",
+     "rung": 5,
+     "position": 13.6,
+     "impressions": 145,
+     "read_utc": "2026-12-02T20:11Z",
      "last_change_utc": null,
      "change": "pending: #89 (package)"
     },
     "illinois-care-facility-complaint": {
      "rung": 3,
-     "position": 16.3,
-     "impressions": 17,
-     "read_utc": "2026-11-25T20:35Z",
+     "position": 13.7,
+     "impressions": 27,
+     "read_utc": "2026-12-02T20:11Z",
      "last_change_utc": null,
      "change": null
     },
@@ -38297,103 +38298,103 @@
      "rung": 4,
      "position": 7.0,
      "impressions": 2,
-     "read_utc": "2026-11-25T20:35Z",
+     "read_utc": "2026-12-02T20:11Z",
      "last_change_utc": null,
      "change": null
     },
     "illinois-elder-abuse-reporting": {
      "rung": 2,
-     "position": 41.1,
-     "impressions": 24,
-     "read_utc": "2026-11-25T20:35Z",
+     "position": 30.1,
+     "impressions": 69,
+     "read_utc": "2026-12-02T20:11Z",
      "last_change_utc": null,
      "change": null
     },
     "illinois-fide-snp-explained": {
      "rung": 2,
-     "position": 32.4,
-     "impressions": 8,
-     "read_utc": "2026-11-25T20:35Z",
+     "position": 22.0,
+     "impressions": 68,
+     "read_utc": "2026-12-02T20:11Z",
      "last_change_utc": null,
      "change": null
     },
     "illinois-home-care-ombudsman-program": {
      "rung": 2,
-     "position": 23.3,
-     "impressions": 4,
-     "read_utc": "2026-11-25T20:35Z",
+     "position": 25.2,
+     "impressions": 25,
+     "read_utc": "2026-12-02T20:11Z",
      "last_change_utc": null,
      "change": null
     },
     "illinois-home-caregiver-background-check": {
      "rung": 2,
-     "position": 97.7,
-     "impressions": 3,
-     "read_utc": "2026-11-25T20:35Z",
+     "position": 41.9,
+     "impressions": 13,
+     "read_utc": "2026-12-02T20:11Z",
      "last_change_utc": null,
      "change": null
     },
     "illinois-home-delivered-meals": {
      "rung": 2,
-     "position": 44.4,
-     "impressions": 8,
-     "read_utc": "2026-11-25T20:35Z",
+     "position": 42.4,
+     "impressions": 17,
+     "read_utc": "2026-12-02T20:11Z",
      "last_change_utc": null,
      "change": null
     },
     "illinois-medicaid-long-term-care": {
      "rung": 4,
-     "position": 4.4,
-     "impressions": 9,
-     "read_utc": "2026-11-25T20:35Z",
+     "position": 6.9,
+     "impressions": 13,
+     "read_utc": "2026-12-02T20:11Z",
      "last_change_utc": null,
      "change": "pending: #89 (package)"
     },
     "illinois-medicaid-look-back-period": {
-     "rung": 3,
-     "position": 18.0,
-     "impressions": 7,
-     "read_utc": "2026-11-25T20:35Z",
+     "rung": 2,
+     "position": 21.5,
+     "impressions": 28,
+     "read_utc": "2026-12-02T20:11Z",
      "last_change_utc": null,
-     "change": null
+     "change": "legal-help section 2 Dec (#141); position 18.0 -> 21.5 on the 2 Dec read; measure after two reads"
     },
     "illinois-medicare-savings-program": {
      "rung": 2,
-     "position": 49.7,
-     "impressions": 25,
-     "read_utc": "2026-11-25T20:35Z",
+     "position": 40.9,
+     "impressions": 47,
+     "read_utc": "2026-12-02T20:11Z",
      "last_change_utc": null,
      "change": null
     },
     "illinois-nursing-home-preadmission-screening": {
-     "rung": 4,
-     "position": 8.5,
-     "impressions": 42,
-     "read_utc": "2026-11-25T20:35Z",
+     "rung": 5,
+     "position": 13.8,
+     "impressions": 113,
+     "read_utc": "2026-12-02T20:11Z",
      "last_change_utc": null,
-     "change": "pending: #89; title task ACQ-102 waits on it"
+     "change": "title 28 Nov (ACQ-102); pending: #173 accuracy corrections; measure after two reads"
     },
     "illinois-nursing-home-resident-rights": {
      "rung": 2,
-     "position": 69.0,
-     "impressions": 1,
-     "read_utc": "2026-11-25T20:35Z",
+     "position": 26.8,
+     "impressions": 6,
+     "read_utc": "2026-12-02T20:11Z",
      "last_change_utc": null,
      "change": null
     },
     "illinois-pace-program": {
      "rung": 2,
-     "position": 30.2,
-     "impressions": 5,
-     "read_utc": "2026-11-25T20:35Z",
+     "position": 26.2,
+     "impressions": 6,
+     "read_utc": "2026-12-02T20:11Z",
      "last_change_utc": null,
      "change": null
     },
     "illinois-supportive-living-program": {
-     "rung": 4,
-     "position": 8.0,
-     "impressions": 12,
-     "read_utc": "2026-11-25T20:35Z",
+     "rung": 5,
+     "position": 7.0,
+     "impressions": 22,
+     "read_utc": "2026-12-02T20:11Z",
      "last_change_utc": null,
      "change": "pending: #89 (package)"
     },
@@ -38401,7 +38402,7 @@
      "rung": 2,
      "position": 40.5,
      "impressions": 25,
-     "read_utc": "2026-11-25T20:35Z",
+     "read_utc": "2026-12-02T20:11Z",
      "last_change_utc": null,
      "change": null
     },
@@ -38409,23 +38410,23 @@
      "rung": 2,
      "position": 64.5,
      "impressions": 2,
-     "read_utc": "2026-11-25T20:35Z",
+     "read_utc": "2026-12-02T20:11Z",
      "last_change_utc": null,
      "change": null
     },
     "medicare-home-health-care": {
      "rung": 2,
-     "position": 47.6,
-     "impressions": 44,
-     "read_utc": "2026-11-25T20:35Z",
+     "position": 47.9,
+     "impressions": 78,
+     "read_utc": "2026-12-02T20:11Z",
      "last_change_utc": null,
      "change": null
     },
     "va-caregiver-support-program": {
      "rung": 2,
-     "position": 51.3,
-     "impressions": 84,
-     "read_utc": "2026-11-25T20:35Z",
+     "position": 51.0,
+     "impressions": 290,
+     "read_utc": "2026-12-02T20:11Z",
      "last_change_utc": null,
      "change": null
     },
@@ -38433,9 +38434,57 @@
      "rung": 2,
      "position": 45.0,
      "impressions": 20,
-     "read_utc": "2026-11-25T20:35Z",
+     "read_utc": "2026-12-02T20:11Z",
      "last_change_utc": null,
      "change": null
+    },
+    "assisted-living-evanston": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 2,
+     "position": 51.0,
+     "impressions": 10,
+     "read_utc": "2026-12-02T20:11Z"
+    },
+    "assisted-living-cost-illinois": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 2,
+     "position": 54.0,
+     "impressions": 3,
+     "read_utc": "2026-12-02T20:11Z"
+    },
+    "check-illinois-inspection-records": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 3,
+     "position": 11.3,
+     "impressions": 3,
+     "read_utc": "2026-12-02T20:11Z"
+    },
+    "illinois-senior-health-insurance-program": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 4,
+     "position": 8.0,
+     "impressions": 1,
+     "read_utc": "2026-12-02T20:11Z"
+    },
+    "independent-living-evanston": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 4,
+     "position": 5.0,
+     "impressions": 1,
+     "read_utc": "2026-12-02T20:11Z"
+    },
+    "medicare-hospice-benefit-explained": {
+     "last_change_utc": null,
+     "change": null,
+     "rung": 4,
+     "position": 1.0,
+     "impressions": 1,
+     "read_utc": "2026-12-02T20:11Z"
     }
    }
   },
