@@ -1110,6 +1110,27 @@
    "found_utc": "2026-12-04T07:14Z",
    "waiting_for": "PR #175 (independent-living-evanston) merged or closed; then start from current main, not stacked with ACQ-596",
    "note": "4 Dec 2026 (cse_014eaiSf3MNK69n4zppznKL4): #175 open."
+  },
+  {
+   "id": "ACQ-600",
+   "task": "Live-page fix (from F699, NerdWallet's tool at the point of use): in the live guide home-care-or-assisted-living-illinois, section 'What the Illinois figures say', add one sentence linking the live senior-care-cost-calculator guide ('To see what either would cost over several years at these medians, use the cost calculator'), with no new figure or claim. Today the calculator is linked only from Related guides at the bottom of two pages. Small tested review PR against main from claude/calculator-at-point-of-use, built from current main, with the before-number (0 links to the calculator above Related guides on this page; 4 Dec main 8bf3790); the sentence checked by an independent reader in the same session.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "plan",
+   "key": "conversion:calculator-at-point-of-use-home-care",
+   "evidence": "F699, 4 Dec 2026: NerdWallet's 'How to budget' and 'Long-term care insurance' pages (Playwright, iPhone 13) put a free tool link where the reader meets the number (the 50/30/20 step links its budget calculator) and a 'free tools' link under the byline. Our main 8bf3790: senior-care-cost-calculator is linked only under Related guides on home-care-or-assisted-living-illinois (position 19087 of 20454) and assisted-living-cost-illinois (in package #173, so not touched); the home-care guide's cost section (WHAT THE ILLINOIS FIGURES SAY) offers only the six-question assessment. 4 Dec already has 8 review PRs opened, above the day's limits, so not before 5 Dec.",
+   "expected_tour_acquisition_value": "Keeps the not-ready reader of a cost page on the site with a tool that answers the next question (what years of care cost), which ends at the six-question assessment and the tour path; a fix of a tool hidden at the bottom, not an A/B choice.",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the one sentence and link, build and all suites pass, quotation checker clean on the slug, sentence verified by an independent reader; or dropped if the section is pending in a package",
+   "status": "waiting_on_data",
+   "not_before_utc": "2026-12-05T11:00Z",
+   "not_before": "the day's review-PR limits for 4 Dec are used (8 opened)",
+   "priority": 3,
+   "score": 6.0,
+   "found_utc": "2026-12-04T07:38Z"
   }
  ],
  "completed": [
@@ -16898,9 +16919,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaXTfvALtYqSt3JtfW",
-   "utc": "2026-12-04T07:36Z",
+   "utc": "2026-12-04T07:39Z",
    "since_utc": "2026-12-04T07:28Z",
-   "productive_min": 6
+   "productive_min": 9
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
@@ -23231,6 +23252,28 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-04T07:39Z",
+     "run": "cse_014eaiSaXTfvALtYqSt3JtfW",
+     "key": "frontier-f699",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 1,
+     "result": "Walked 4 Dec 2026 (Playwright, iPhone 13): nerdwallet.com how-to-budget and long-term-care-insurance (every next step with its height on the page), and its editorial guidelines page. Mechanism: authors, a fact-checked badge and a one-line disclosure under the H1; a free tool linked where the reader meets the number (5…",
+     "verdict": "act"
+    },
+    {
+     "utc": "2026-12-04T07:37Z",
+     "run": "cse_014eaiSaXTfvALtYqSt3JtfW",
+     "key": "frontier-f698",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 4 Dec 2026: Misner's VCP column (entrepreneur.com 62140), 'Don't Sell to Your Network: Educate Them' (entrepreneur.com 165868), and his 'VCP Process: V + C Does Not = P' (Goodreads repost, opening only). Diagnosis: all 24 PJ08 relationships are at visibility at best (one cold email, 0 human replies), and each ema…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-04T07:36Z",
      "run": "cse_014eaiSaXTfvALtYqSt3JtfW",
      "key": "frontier-f697",
@@ -24844,28 +24887,6 @@
      "added": 1,
      "result": "Read 4 Dec 2026: web results for 'illinois nursing home preadmission screening' (HFS notices and rules rank first); HFS notices prn250214b, prn220916a, prn080731a and prn170404a read in full; live guide on main. 'what is a uai screening' is Virginia's form (as ACQ-005 found). Gap: the guide cited only the 2017 notice …",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-04T00:01Z",
-     "run": "cse_014eaiScTZ5XXpMqkfkYmgyp",
-     "key": "frontier-f568",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: nwcg.gov WFLDP 'After Action Reviews' page in full (curl), Wharton Knowledge AAR article; Army TC 25-20 and TC 7-0.1 texts unreadable here (403/404/cert). AAR on cloud.json per_tag and state.json, 22 Nov-3 Dec: the 3 posts with a recorded published/approved outcome drew 4-7 genuine visitors each; the …",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T22:07Z",
-     "run": "cse_014eaiSfEfm9MzbAfED8dBmW",
-     "key": "frontier-f567",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: Gawande's PBS FRONTLINE interview (fears, goals, trade-offs); main index.html twelve tour questions (all about the community). Watch: the checklist is a conversion asset (30-visitor rule; 1 checklist open in 7 days); reopen then, or add one line to the next touring post text. Note ops/strategy/F567-ga…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -37650,9 +37671,14 @@
      "evidence": "keyword search of planner/frontier on 4 Dec 2026 finds 0 questions on this source. Addendum CLIENT ACQUISITION FIRST (3 Dec): 5 search clicks in 28 days, ~25 partner emails without a human reply, no tour request; S11: the bottleneck is reach.",
      "output": "Note in ops/strategy/; one applied change (a proposal or referrer-email change in ops/proposals/, a post text, a list of places that could send us a family, or a task through the gate), or watch with the rule that stops it.",
      "why": "0 questions name Misner or BNI; PJ08's first emails drew no reply, and the notes on referrals (Jantsch, Burg, Grant) do not test how far a referrer must know us before passing us on.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T07:30Z",
-     "added_by": "cse_014eaiSaXTfvALtYqSt3JtfW"
+     "added_by": "cse_014eaiSaXTfvALtYqSt3JtfW",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T07:37Z",
+     "run": "cse_014eaiSaXTfvALtYqSt3JtfW",
+     "added": 0,
+     "result": "Read 4 Dec 2026: Misner's VCP column (entrepreneur.com 62140), 'Don't Sell to Your Network: Educate Them' (entrepreneur.com 165868), and his 'VCP Process: V + C Does Not = P' (Goodreads repost, opening only). Diagnosis: all 24 PJ08 relationships are at visibility at best (one cold email, 0 human replies), and each email asks for the profitability stage. Remedies: educating partners with specific moments is already F671; credibility after a reply is already F367; more touches are stopped by the one-follow-up rule (F600); networking chapters need dues and Joseph in person. Nothing new to apply.…"
     },
     {
      "id": "F699",
@@ -37662,9 +37688,14 @@
      "evidence": "keyword search of planner/frontier on 4 Dec 2026 finds 0 questions on this source. Addendum CLIENT ACQUISITION FIRST (3 Dec): 5 search clicks in 28 days, ~25 partner emails without a human reply, no tour request; S11: the bottleneck is reach.",
      "output": "Note in ops/strategy/; one applied change (a proposal or referrer-email change in ops/proposals/, a post text, a list of places that could send us a family, or a task through the gate), or watch with the rule that stops it.",
      "why": "0 questions name NerdWallet; LEARN.md names 'keeping visitors who are not ready yet' as a client-acquisition target, and our pages offer few next steps short of the tour form.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T07:30Z",
-     "added_by": "cse_014eaiSaXTfvALtYqSt3JtfW"
+     "added_by": "cse_014eaiSaXTfvALtYqSt3JtfW",
+     "verdict": "act",
+     "explored_utc": "2026-12-04T07:39Z",
+     "run": "cse_014eaiSaXTfvALtYqSt3JtfW",
+     "added": 1,
+     "result": "Walked 4 Dec 2026 (Playwright, iPhone 13): nerdwallet.com how-to-budget and long-term-care-insurance (every next step with its height on the page), and its editorial guidelines page. Mechanism: authors, a fact-checked badge and a one-line disclosure under the H1; a free tool linked where the reader meets the number (50/30/20 links to the budget calculator) and a 'free tools' link at the top; the commercial step only later. Ours (live home-care-or-assisted-living-illinois, main 8bf3790): byline, sourcing and disclosure already on the first screen; the only next step is the assessment (3 times)…"
     },
     {
      "id": "F700",
