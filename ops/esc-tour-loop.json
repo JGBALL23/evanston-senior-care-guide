@@ -1173,24 +1173,6 @@
    "found_utc": "2026-12-03T20:52Z"
   },
   {
-   "id": "ACQ-573",
-   "task": "Verify the corrections to the planner printable (commit 1f2e968 on claude/senior-living-planner, PR #174)",
-   "workstream": "partnerships",
-   "lane": "partnerships",
-   "source": "followup",
-   "key": "verify:planner-sheet:1f2e968",
-   "priority": 1,
-   "evidence": "commit 1f2e968",
-   "expected_tour_acquisition_value": "quality gate before the planner is offered to referrers",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-04T01:01Z"
-  },
-  {
    "id": "ACQ-574",
    "task": "Verify the Supportive Living correction to assisted-living-cost-illinois (commit 1a03695 on claude/accuracy-20261204, PR #173)",
    "workstream": "technical",
@@ -1207,6 +1189,24 @@
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
    "found_utc": "2026-12-04T01:01Z"
+  },
+  {
+   "id": "ACQ-575",
+   "task": "Planner printable (PR #174): apply the reader's recommended addition from the check of 1f2e968 (the Supportive Living resident's share counts excess resources as well as income, HFS Resident Fact Sheet), only if the linked illinois-supportive-living-program guide prints it; then one reader check",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "followup",
+   "key": "addition:planner-sheet:slp-resources",
+   "priority": 3,
+   "evidence": "ops/reviews/planner-sheet.md reader check of 1f2e968",
+   "expected_tour_acquisition_value": "a complete cost line for families who will need Medicaid",
+   "impact": 1,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "commit on PR #174 or a verdict that the linked guide does not print it; reader check",
+   "status": "ready",
+   "found_utc": "2026-12-04T01:03Z"
   }
  ],
  "completed": [
@@ -15254,6 +15254,31 @@
    },
    "done_utc": "2026-12-04T01:01Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-573",
+   "task": "Verify the corrections to the planner printable (commit 1f2e968 on claude/senior-living-planner, PR #174)",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "followup",
+   "key": "verify:planner-sheet:1f2e968",
+   "priority": 1,
+   "evidence": "commit 1f2e968",
+   "expected_tour_acquisition_value": "quality gate before the planner is offered to referrers",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-04T01:01Z",
+   "result": "Reader agent (this session) checked 1f2e968: the Supportive Living cost sentence matches the HFS Resident Fact Sheet ('Most SLP residents will have both a room and board charge and a GCC/patient liability cost'; 'Medicaid will pay the remainder'; $120 PNA); new link to illinois-supportive-living-program live. Quotations checked: 0. Claims scope-checked: 3. Scope defects: 0. Corrections required: 0. Corrections verified. PR #174 is publish-ready after corrections with every correction verified. Recommended addition left for later: the share counts excess resources as well as income.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/planner-sheet.md (1f2e968, PR #174)"
+   },
+   "done_utc": "2026-12-04T01:03Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -15264,7 +15289,7 @@
   "picked": "ACQ-543 done, ACQ-544 done, ACQ-545 done, ACQ-546 done, ACQ-547 done, ACQ-548 done, ACQ-549 done, ACQ-550 done, ACQ-551 done, ACQ-552 done, ACQ-553 done, ACQ-554 ready",
   "why": "Worked: accuracy PR #173 (3 live Illinois guides brought to current HFS notices, all reader-verified); 6 study questions answered; stopped: context-full; resume: next session at once (ACQ-554 ready)"
  },
- "last_verified_action": "ACQ-572 done 2026-12-04T01:01Z: Commit 1f2e968 on PR #174: the Supportive Living cost sentence as the reader of a82a92c worded it; section 2 now links illinois-supportive-living-program. One …",
+ "last_verified_action": "ACQ-573 done 2026-12-04T01:03Z: Reader agent (this session) checked 1f2e968: the Supportive Living cost sentence matches the HFS Resident Fact Sheet ('Most SLP residents will have both a room…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -16173,9 +16198,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf9B7NQcPM8ttPchyx",
-   "utc": "2026-12-04T01:01Z",
+   "utc": "2026-12-04T01:03Z",
    "since_utc": "2026-12-04T00:24Z",
-   "productive_min": 40,
+   "productive_min": 42,
    "deliverables": [
     "correction:710b5dd (PR #173)",
     "verification:ops/reviews/live/illinois-medicare-savings-program.md (710b5dd, PR #173)",
@@ -16196,7 +16221,8 @@
     "verification:ops/reviews/live/levels-of-senior-care-explained.md (23b95e6, PR #173)",
     "verification:ops/reviews/planner-sheet.md (a82a92c)",
     "correction:1a03695 (PR #173)",
-    "correction:1f2e968 (PR #174)"
+    "correction:1f2e968 (PR #174)",
+    "verification:ops/reviews/planner-sheet.md (1f2e968, PR #174)"
    ]
   },
   "monitor": {
