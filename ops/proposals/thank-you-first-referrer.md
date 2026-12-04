@@ -12,6 +12,15 @@ Thank you for [the specific thing they did, in their words: printing the sheet f
 
 Joseph Gonzales
 
+## Note 1b, about two weeks after Note 1, only if they DID the first step (F582, 4 Dec 2026)
+Use only when the organization has done something, not merely agreed: printed the sheet, handed it out, or passed it to staff (their own words in the thread, or a genuine visitor on their tag). A reply that only says "thanks" or "we'll look" does not qualify. Same thread, under 70 words, one larger request with the reason that is true for them:
+Subject: Re: (same thread)
+Families who find your office online sometimes look for the same numbers before they call. If your website has a resources page for older adults or caregivers, would you consider adding the who-to-call page there?
+https://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=<the org's own tag>
+Either way, thank you for passing the sheet on.
+Joseph Gonzales
+Why: Freedman and Fraser (1966, JPSP 4(2), Experiment 1, Table 1, read 4 Dec 2026): 52.8% agreed to a large request after carrying out a small one, 33.3% after only agreeing to it, 22.2% with no first contact; their second experiment found the effect even when the two requests differed. The gap between "did" and "agreed" is why this note waits for a performed step. A link from a local organization's page is goal (3) LINKS of the 4 Dec addendum.
+
 ## Note 2, about four weeks later, only if the tagged link brought at least one genuine visitor
 
 Subject: Re: (same thread)
@@ -24,4 +33,4 @@ Joseph Gonzales
 - Counts only (genuine visitors by the organization's tag, from cloud.json metrics); never anything about who visited.
 - No offer of anything Joseph has not offered (no talks, no visits, no printing at our cost). An office asking to add its own line becomes a task: its number is checked on the office's own page before any change, under the live-page limits.
 - The standard disclosure was in the first email of the thread; repeat it only if the thread is forwarded to someone new.
-- One thank-you per organization per event; never a third note without a reply.
+- One thank-you per organization per event; Note 1b at most once per organization; never a third note without a reply.
