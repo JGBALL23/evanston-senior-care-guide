@@ -15493,10 +15493,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T01:36Z",
-  "event": "Make controller: completion of cse_014eaiScqYQfqtZNFzfK5ufy",
-  "picked": "none; frontier F580-F585 answered",
-  "why": "Worked: 6 study blocks (foot-in-the-door Note 1b added to first-referrer pattern; homestead rule still unreadable; Mather and SRES dropped); stopped: no-worthwhile-work; resume: ACQ-444 03:00Z, package 05:00Z"
+  "utc": "2026-12-04T01:45Z",
+  "event": "Make controller: completion of cse_014eaiSbSnuSjGrwUATYFrYj",
+  "picked": "ACQ-582 done",
+  "why": "Worked: 6 study blocks (F586-F591) and ACQ-582 local-data feasibility report on drafts (drop for now). stopped: no-worthwhile-work; resume: 03:00Z ACQ-444, 05:00Z package"
  },
  "last_verified_action": "ACQ-582 done 2026-12-04T01:42Z: Feasibility checked 4 Dec 2026, report on drafts 81c9613 (research/evanston-senior-care-by-the-numbers.md). CMS Provider Information (modified 1 Nov 2026) read…",
  "last_stop": {
@@ -16414,18 +16414,87 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScjTXtCDZCKFBpGbaB",
-   "utc": "2026-12-04T01:44Z",
-   "since_utc": "2026-12-04T01:37Z",
-   "productive_min": 6,
-   "deliverables": [
-    "research_report:drafts 81c9613"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScjTXtCDZCKFBpGbaB",
+    "start_utc": "2026-12-04T01:37Z",
+    "end_utc": "2026-12-04T01:45Z",
+    "launch": "completion of cse_014eaiSbSnuSjGrwUATYFrYj",
+    "outcome": "Worked: 6 study blocks (F586-F591) and ACQ-582 local-data feasibility report on drafts (drop for now). stopped: no-worthwhile-work; resume: 03:00Z ACQ-444, 05:00Z package",
+    "done": 1,
+    "changed": 9,
+    "tasks": "ACQ-582 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T03:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 12.3,
+    "budget_used_hours_7d": 23.0,
+    "productive_min": 6,
+    "deliverables": [
+     "research_report:drafts 81c9613"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "frontier: six new L questions added and answered (F586 drop, F587 act +1 ACQ-582, F588 watch map D-estate-sales, F589 drop, F590 drop, F591 watch); ACQ-582 done (Census API needs key, QuickFacts 403, browser read refused by permission, not retried; CMS read); fallback channels/search/needs: the previous session explored channels-north-shore-home-care-estate-sales-family-services, search-gsc-2dec-local-and-buyer-gaps, search-va-caregiver-queries-2dec and needs-age-friendly-evanston-survey 20-30 minutes earlier on the same evidence; senior-building service coordinators already dropped (R13); no ready tasks; plan and sweeps not due; package window 05:00Z; monitor 04:44Z",
+    "resume_when": "03:00Z ACQ-444; 04:44Z monitor; 05:00Z daily package cut; a new Search Console read or any reply reopens search and channels",
+    "sweep_due_left": [],
+    "sessions_24h": 28,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 6,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 1,
+     "concluded": {
+      "utc": "2026-12-04T01:45Z",
+      "run": "cse_014eaiScjTXtCDZCKFBpGbaB",
+      "explorations": 6,
+      "avenue_classes": [
+       "frontier"
+      ],
+      "tasks_added": 1,
+      "skipped": "real lack of applicable avenues: channels, search and needs were each explored by the previous session within the last 30 minutes on the same evidence (no new Search Console read, no reply, no new so…",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f591",
+      "frontier-f590",
+      "frontier-f589",
+      "frontier-f588",
+      "frontier-f587",
+      "frontier-f586"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbSnuSjGrwUATYFrYj",
     "start_utc": "2026-12-04T01:27Z",
@@ -21685,72 +21754,11 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbicAg83RR2t6AVdhd",
-    "start_utc": "2026-12-01T02:27Z",
-    "end_utc": "2026-12-01T02:42Z",
-    "launch": "completion of cse_014eaiSewpjkddgUCo3tu3hj",
-    "outcome": "Worked: built quote-checklist page on drafts (reader: publish-ready, additions verified), tax-page addition verified; ilga.gov tasks postponed (WebFetch 503). stopped: no-worthwhile-work; resume: 04:13Z monitor, 05:00Z package cut",
-    "done": 7,
-    "changed": 12,
-    "tasks": "ACQ-334 done, ACQ-341 done, ACQ-342 done, ACQ-343 done, ACQ-344 done, ACQ-345 done (reopened), ACQ-346 done, ACQ-347 done, ACQ-243/238/349/118/350 waiting_on_data, ACQ-348 not before 11:00Z and needs ACQ-334 live",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-01T04:13Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.2,
-    "budget_used_hours_7d": 16.9,
-    "productive_min": 8,
-    "deliverables": [
-     "correction:drafts 1dab5fb",
-     "verification:ops/reviews/assisted-living-tax-deduction-parent.md",
-     "review_packet:ops/reviews/assisted-living-quote-checklist-illinois.md",
-     "checklist:drafts 02fcc6e",
-     "correction:drafts f0683a5",
-     "verification:ops/reviews/assisted-living-quote-checklist-illinois.md",
-     "correction:drafts be896c9",
-     "verification:ops/reviews/assisted-living-quote-checklist-illinois.md"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready tasks all worked; ilga.gov-dependent tasks (ACQ-243 Life Plan guide, ACQ-238 audit, ACQ-349, ACQ-118, ACQ-350) blocked by WebFetch 503 on every ilga.gov address incl. the supervisor's route, recheck 06:45Z; ACQ-348 waits for the checklist on main; plan not due; no sweep angle due (next publish-ready 05:42Z, asset-gaps 05:56Z); backlog fallback resting until 12:42Z after 00:42Z exhaustion; frontier list answered (none due); no project step or discovery lens due; package cut window opens 05:00Z",
-    "resume_when": "04:13Z monitor; 05:00Z daily package cut (checklist page qualifies for the batch); 06:45Z ilga.gov recheck",
-    "sweep_due_left": [],
-    "sessions_24h": 28,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "ready tasks: ACQ-348"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T01:36Z",
-   "eligible_now": 1,
+   "written_utc": "2026-12-04T01:45Z",
+   "eligible_now": 2,
    "next_due": [
     {
      "utc": "2026-12-04T03:00Z",
@@ -24139,17 +24147,15 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after an empty conclusion discovery rests 12 hours, doubling to 96.",
    "last_conclusion": {
-    "utc": "2026-12-04T01:36Z",
-    "run": "cse_014eaiSbSnuSjGrwUATYFrYj",
-    "explorations": 8,
+    "utc": "2026-12-04T01:45Z",
+    "run": "cse_014eaiScjTXtCDZCKFBpGbaB",
+    "explorations": 6,
     "avenue_classes": [
-     "frontier",
-     "needs",
-     "search"
+     "frontier"
     ],
-    "tasks_added": 0,
-    "skipped": null,
-    "rest_hours": 12
+    "tasks_added": 1,
+    "skipped": "real lack of applicable avenues: channels, search and needs were each explored by the previous session within the last 30 minutes on the same evidence (no new Search Console read, no reply, no new so…",
+    "rest_hours": 0
    }
   },
   "package": {
@@ -36579,5 +36585,5 @@
    ]
   }
  },
- "next_discovery": "Next: ACQ-444 at 03:00Z, monitor 04:44Z, daily package cut 05:00Z (planner PR #174 and accuracy PR #173 ready for it); study questions F335-F341 open from 06:00Z. After the package merges and /downloads/senior-living-planner.pdf answers 200, 10 planner offers and follow-ups wait for the operator (em-1205h, em-1207n/p/c/e/r, em-1210j/i, em-1204d); measure replies per the F574 test and control groups. Waiting on Joseph: citation-host decisions (ACQ-513/516/517/520)."
+ "next_discovery": "Next: ACQ-444 at 03:00Z, monitor 04:44Z, daily package cut 05:00Z (planner PR #174 and accuracy PR #173 ready for it). Study list empty again (F586-F591 answered 4 Dec 01:45Z): the next session adds six. Waiting on Joseph: citation-host decisions (ACQ-513/516/517/520)."
 }
