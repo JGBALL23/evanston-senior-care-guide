@@ -105,3 +105,20 @@ Corrections verified
 
 Reader: agent in cse_014eaiSf9B7NQcPM8ttPchyx
 Corrections verified: 2026-12-04, independent reader agent (cse_014eaiSf9B7NQcPM8ttPchyx), commit c4ecb80; PR #173.
+
+## Reader check 2026-12-04 (commit b758bf9)
+
+Commit b758bf9 on claude/accuracy-20261204 (the two recommended additions from the reader check of c4ecb80, in the "How to apply" paragraph; no link added or changed; _dist matches build-guides.py). Quotation checker on the branch: 12 quotations, 12 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 6 cited pages, 0 unreadable. The changed sentences quote nothing. This reader fetched HFS 2378M (https://hfs.illinois.gov/content/dam/soi/en/web/hfs/sitecollectiondocuments/hfs2378m.pdf, HTTP 200 today) and read the checklist and "Next Steps" from its XFA streams.
+
+- "The form itself says to mail the completed application, with copies of the proofs it asks for, to your local FCRC — not to the department's Chicago office at 401 South Clinton, which the form reserves for fair-hearing requests — and to allow 45 days for a decision." Source, HFS 2378M, the checklist before "Next Steps": "Do you have copies of all the proofs we said you would need?" ... "Mail your application along with copies to your local Family Community Resource Center."; "Next Steps": "Please allow 45 days for us to make a decision." ... "Use this address only to ask for a fair hearing. DO NOT SEND APPLICATION TO 401 SOUTH CLINTON." Scope: Illinois, people applying on HFS 2378M for help with Medicare premiums, deductibles and coinsurance (the guide's parent/family). Same scope; "copies" now says what the copies are, as the form's checklist does.
+- "If your parent is turned down or disagrees with the decision, the form says they have the right to a fair hearing, which they can ask for by calling 1-800-435-0774 (TTY 1-877-734-7429) or by writing to that Chicago address." Source, HFS 2378M, "Next Steps": "If you are not satisfied with the actions taken on this application, you have the right to a fair hearing. You can ask for a fair hearing by calling 1-800-435-0774 (TTY: 1-877-734-7429) or by writing to the Department at 401 South Clinton Street, 6th Floor, Chicago, IL 60607. The call is free." Numbers match character for character; "turned down or disagrees" is within "not satisfied with the actions taken on this application"; person is the applicant (the parent), place Illinois, same form. Same scope.
+- Links: commit changes none; all page links are as verified against main in the check of c4ecb80.
+
+Recommended addition (not a defect; Improve, verify in a later session): "that Chicago address" gives only "401 South Clinton"; a family writing for a hearing needs the full address, and the building has other floors the same form uses for discrimination complaints. HFS 2378M, "Next Steps": "writing to the Department at 401 South Clinton Street, 6th Floor, Chicago, IL 60607." Scope: Illinois, applicants on this form asking for a fair hearing. Suggested: "by writing to the Department at 401 South Clinton Street, 6th Floor, Chicago, IL 60607."
+
+Quotations checked: 0 (the changed sentences quote nothing; all 12 page quotations re-run FOUND). Claims scope-checked: 5. Scope defects: 0. Corrections required: 0.
+
+Corrections verified
+
+Reader: agent in cse_014eaiSf9B7NQcPM8ttPchyx
+Corrections verified: 2026-12-04, independent reader agent (cse_014eaiSf9B7NQcPM8ttPchyx), commit b758bf9; PR #173.
