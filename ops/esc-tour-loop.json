@@ -17366,9 +17366,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaeLfBzgj9D873sP5x",
-   "utc": "2026-12-04T22:13Z",
+   "utc": "2026-12-04T22:14Z",
    "since_utc": "2026-12-04T22:09Z",
-   "productive_min": 3
+   "productive_min": 4
   },
   "monitor": {
    "last_utc": "2026-12-04T15:00Z"
@@ -23357,6 +23357,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T22:14Z",
+     "run": "cse_014eaiSaeLfBzgj9D873sP5x",
+     "key": "frontier-f921",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 3,
+     "added": 0,
+     "result": "F921 4 Dec 2026. Read today: benefitscheckup.org home (curl and WebFetch return only the title; the page is script-rendered, so what it asks and returns could not be read; no form submitted); main's build-guides.py (illinois-benefit-access-program, illinois-medicare-savings-program, medicare-extra-help-prescription-dr…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-04T22:13Z",
      "run": "cse_014eaiSaeLfBzgj9D873sP5x",
      "key": "frontier-f920",
@@ -24993,17 +25004,6 @@
      "added": 0,
      "result": "covliving.org home, CCRC FAQ with inquiry form and phone block, page sitemap and site search read 4 Dec 2026: Northbrook has no page of its own (old addresses 404). FAQ answers what, ready, afford (cost of staying in the house), where to start (events, residents, advisor), financial soundness; one form with a required…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T09:56Z",
-     "run": "cse_014eaiSeAyV41hgUC6gYHH14",
-     "key": "frontier-f774",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Three Spin Sucks posts by Gini Dietrich read 4 Dec 2026 with a web fetch tool (curl blocked): PESO model (2020), pitching journalists (2017), earned-media pitch design (2024): subject lines of one to five words, one call to action, no attachments, relationship before pitch, first-touch measurement. Applied: the 19 uns…",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -41589,9 +41589,14 @@
      "evidence": "benefitscheckup.org pages read today (no form submitted); the three guides on main; check-guides.js allowed hosts.",
      "output": "A live-page improvement review PR against main, or nothing with the reason.",
      "why": "BenefitsCheckUp has 0 questions; the Benefit Access guide drew 3 of the 8 clicks in the 2 Dec Search Console read.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T22:08Z",
-     "added_by": "cse_014eaiSaeseoqYSfpwh4tS3G"
+     "added_by": "cse_014eaiSaeseoqYSfpwh4tS3G",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T22:14Z",
+     "run": "cse_014eaiSaeLfBzgj9D873sP5x",
+     "added": 0,
+     "result": "F921 4 Dec 2026. Read today: benefitscheckup.org home (curl and WebFetch return only the title; the page is script-rendered, so what it asks and returns could not be read; no form submitted); main's build-guides.py (illinois-benefit-access-program, illinois-medicare-savings-program, medicare-extra-help-prescription-drug-costs: none links BenefitsCheckUp), check-guides.js PRIMARY_HOSTS and ROUTINE.md allowed citation hosts (medicare.gov, cms.gov, illinois.gov, va.gov, assets.carescout.com, ilga.gov, cityofevanston.org, thehacc.org, irs.gov; ncoa.org and benefitscheckup.org are not on it); a se…"
     },
     {
      "id": "F922",
