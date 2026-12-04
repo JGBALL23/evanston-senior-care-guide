@@ -240,3 +240,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F599 A Place for Mom Medicare answer path: watch. Our page already answers first; a 'How much does Medicare pay for assisted living?' heading waits until #167 has been live 28 days.
 - F600 Keller Williams database plan (KellerINK): watch. One-follow-up rule already covers 'is this goodbye?'; quarterly useful touches start at the first referrer reply.
 - F601 Lake Forest Dickinson Hall and Highland Park senior center: watch. Real routes (advocate, newsletters); municipal class closed until a reply.
+- F602 Jay Baer, Youtility: drop. Already the guide's model (free answers, printables, assessment, deadline posts); nothing new to apply.
