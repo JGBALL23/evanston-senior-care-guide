@@ -17179,7 +17179,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeNTo7mbYE4rABvdnf",
-   "utc": "2026-12-04T17:02Z",
+   "utc": "2026-12-04T17:03Z",
    "since_utc": "2026-12-04T16:57Z",
    "productive_min": 4
   },
@@ -23477,6 +23477,28 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T17:03Z",
+     "run": "cse_014eaiSeNTo7mbYE4rABvdnf",
+     "key": "frontier-f861",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "Tried 4 Dec 2026: theknot.com Evanston reception-venues listing answered 403 to a plain request; opening it in a headless browser was refused by this session's permission check (not retried, no other route sought). Nothing read, nothing applied. Watch: unreadable source; reopens if a session can read a venue listing a…",
+     "verdict": "watch"
+    },
+    {
+     "utc": "2026-12-04T17:03Z",
+     "run": "cse_014eaiSeNTo7mbYE4rABvdnf",
+     "key": "frontier-f863",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "Tried 4 Dec 2026: web search for Sierra's own text; oreilly.com Badass chapter-04 answered 403 (subscriber wall); stc.org notebook interview now a 'Coming Soon' maintenance page. No primary Sierra text readable this session; a search-result summary is not the source (LEARN.md), so nothing applied to the referrer plann…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-04T17:02Z",
      "run": "cse_014eaiSeNTo7mbYE4rABvdnf",
      "key": "frontier-f865",
@@ -25100,28 +25122,6 @@
      "candidates": 1,
      "added": 0,
      "result": "4 Dec 2026: Evanston Art Center home, Classes and Outreach pages read. Outreach serves schools, students, adults with disabilities and autism programs, with 45 partners; no older-adult program and no community bulletin for outside resources. The only 50+ mention is the partner CAVA. Drop. Note ops/strategy/F720-arts-c…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T08:22Z",
-     "run": "cse_014eaiSdWi7HHnNZwQi3Y3H2",
-     "key": "frontier-f719",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 3,
-     "added": 0,
-     "result": "4 Dec 2026: two web searches; the City's Levy Senior Center e-news (GovDelivery, 20 Apr 2026) read; listings for McGaw YMCA's 50+ pickleball league and IPRA Senior Games brochures. Older-adult pickleball and senior games in Evanston run through Levy, the City and YMCAs, already covered by L22, F57, F596 and F618. No i…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T08:17Z",
-     "run": "cse_014eaiSdGYKC7CGWaeozQRaX",
-     "key": "frontier-f718",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "4 Dec 2026: Senior Lifestyle's site walked with curl (home, Independent Living for Lisle Creek Estates, Complete Guide to Senior Housing, Lifestyle Quiz). The path is a zip finder, a level quiz, gated guide downloads (form with reCAPTCHA) and family-signed quotes. We have the quiz (assessment), free printables and L07…",
      "verdict": "drop"
     }
    ],
@@ -40688,9 +40688,14 @@
      "evidence": "theknot.com venue listing pages read this session, nothing filled in; one live ESCG guide's next-step block on main.",
      "output": "ops/strategy note; one review PR against main if a clear fault is named, otherwise watch with the rule that stops it.",
      "why": "LEARN.md lists wedding venues as a business living on a booked visit after a rare high-stakes decision; no frontier question has walked The Knot.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T16:59Z",
-     "added_by": "cse_014eaiSeNTo7mbYE4rABvdnf"
+     "added_by": "cse_014eaiSeNTo7mbYE4rABvdnf",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T17:03Z",
+     "run": "cse_014eaiSeNTo7mbYE4rABvdnf",
+     "added": 0,
+     "result": "Tried 4 Dec 2026: theknot.com Evanston reception-venues listing answered 403 to a plain request; opening it in a headless browser was refused by this session's permission check (not retried, no other route sought). Nothing read, nothing applied. Watch: unreadable source; reopens if a session can read a venue listing as a couple would, or take the same mechanism from another wedding marketplace page that answers."
     },
     {
      "id": "F862",
@@ -40717,9 +40722,14 @@
      "evidence": "Sierra's own published talk transcript or book excerpt, read this session; the live referrer planner PDF and the ready email_draft items in growth.json.",
      "output": "ops/strategy note; one change to a proposal file or one review PR, or nothing to apply with the reason.",
      "why": "~25 referrer emails without a human reply (addendum 4 Dec); the referrer's own gain is the untested lever.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T16:59Z",
-     "added_by": "cse_014eaiSeNTo7mbYE4rABvdnf"
+     "added_by": "cse_014eaiSeNTo7mbYE4rABvdnf",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T17:03Z",
+     "run": "cse_014eaiSeNTo7mbYE4rABvdnf",
+     "added": 0,
+     "result": "Tried 4 Dec 2026: web search for Sierra's own text; oreilly.com Badass chapter-04 answered 403 (subscriber wall); stc.org notebook interview now a 'Coming Soon' maintenance page. No primary Sierra text readable this session; a search-result summary is not the source (LEARN.md), so nothing applied to the referrer planner. Watch: unreadable source (addendum CLIENT ACQUISITION FIRST: unreadable is watch); reopens when a readable primary Sierra text is found (e.g. a talk transcript on her own site or a conference's official page)."
     },
     {
      "id": "F864",
