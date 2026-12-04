@@ -511,6 +511,27 @@ SRC = {
                  'https://ilaging.illinois.gov/forprofessionals/referrals-to-il-care-connections.html'),
     "medicare_depression": ('Medicare.gov — Depression screening',
                             'https://www.medicare.gov/coverage/depression-screening'),
+    # Parent losing their sight, 2026-12-04 (ESCG worker ACQ-610). Read 4 December 2026.
+    "medicare_eye_diabetes": ('Medicare.gov \u2014 Eye exams (for diabetes)',
+                              'https://www.medicare.gov/coverage/eye-exams-for-diabetes'),
+    "medicare_glaucoma": ('Medicare.gov \u2014 Glaucoma screenings',
+                          'https://www.medicare.gov/coverage/glaucoma-screenings'),
+    "medicare_amd": ('Medicare.gov \u2014 Macular degeneration tests & treatment',
+                     'https://www.medicare.gov/coverage/macular-degeneration-tests-treatment'),
+    "medicare_eye_routine": ('Medicare.gov \u2014 Eye exams (routine)',
+                             'https://www.medicare.gov/coverage/eye-exams-routine'),
+    "medicare_eyeglasses": ('Medicare.gov \u2014 Eyeglasses & contact lenses',
+                            'https://www.medicare.gov/coverage/eyeglasses-contact-lenses'),
+    "medicare_cataract": ('Medicare.gov \u2014 Cataract surgery',
+                          'https://www.medicare.gov/coverage/cataract-surgery'),
+    "va_vision_care": ('VA.gov \u2014 VA vision care',
+                       'https://www.va.gov/health-care/about-va-health-benefits/vision-care/'),
+    "va_low_vision": ('VA.gov \u2014 VA blind and low-vision rehabilitation services',
+                      'https://www.va.gov/health-care/about-va-health-benefits/vision-care/blind-low-vision-rehab-services/'),
+    "va_hines_brc": ('VA.gov \u2014 Hines VA Blind Rehabilitation Center',
+                     'https://www.va.gov/hines-health-care/programs/hines-va-blind-rehabilitation-center/'),
+    "il_oib": ('Illinois GATA (CSFA 444-30-0189) \u2014 DHS/DRS Independent Living Services for Older Individuals Who are Blind',
+               'https://omb.illinois.gov/public/gata/csfa/Program.aspx?csfa=189'),
 }
 
 
@@ -10344,6 +10365,176 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "parent-losing-sight-medicare-va-illinois",
+        "bridge": ("Knowing who pays for eye care is a different question from "
+                   "knowing whether your parent can still manage safely at home "
+                   "as their sight fails."),
+        "reviewed": "2026-12-04",
+        "title": "Parent Losing Their Sight: What Medicare, the VA and Illinois Cover",
+        "h1": "Our parent is losing their sight: what does Medicare pay for, and where is low-vision help near Evanston?",
+        "desc": ("Macular degeneration, glaucoma or diabetic eye disease: the eye "
+                 "exams and treatment Medicare Part B covers, what it does not, VA "
+                 "low-vision rehabilitation at Hines, and Illinois help for people 55+."),
+        "intent": "does medicare cover low vision aids rehabilitation macular degeneration parent losing sight Illinois",
+        "answer": ("<strong>Medicare Part B pays for the medical side, not for "
+                   "everyday glasses or routine eye tests.</strong> Medicare.gov says "
+                   "Part B covers a yearly eye exam for diabetic retinopathy for people "
+                   "with diabetes, a glaucoma screening every 12 months for people at "
+                   "high risk, and &ldquo;certain diagnostic tests and treatments "
+                   "(including treatment with certain injectable drugs) if you have "
+                   "age-related macular degeneration&rdquo;, usually at 20% of the "
+                   "Medicare-approved amount after the Part B deductible. "
+                   "&ldquo;Medicare doesn&rsquo;t cover routine eye exams&rdquo; for "
+                   "glasses, and Part B doesn&rsquo;t usually cover eyeglasses except "
+                   "one pair after each cataract surgery that implants a lens. A parent "
+                   "who is a veteran may qualify for VA blind and low-vision "
+                   "rehabilitation, including at the Hines VA Blind Rehabilitation "
+                   "Center in Hines, Illinois."),
+        "sources": srcs("medicare_eye_diabetes", "medicare_glaucoma", "medicare_amd",
+                        "medicare_eye_routine", "medicare_eyeglasses",
+                        "medicare_cataract", "va_vision_care", "va_low_vision",
+                        "va_hines_brc", "il_oib"),
+        "body": [
+            ("What Original Medicare pays for", [
+                "<p>Medicare.gov&rsquo;s coverage pages split eye care into medical "
+                "care, which Part B (Medical Insurance) can cover, and routine vision "
+                "care, which it does not. On the medical side:</p>",
+                "<ul class=\"res__list\">"
+                "<li><strong>Diabetic eye disease.</strong> Part B covers eye exams "
+                "for diabetic retinopathy. Who is eligible: &ldquo;You must have "
+                "diabetes.&rdquo; How often: &ldquo;Once a year.&rdquo; The exam "
+                "must come from an eye doctor who is legally allowed to do the test "
+                "in your state.</li>"
+                "<li><strong>Glaucoma.</strong> Part B covers a glaucoma screening "
+                "&ldquo;Once every 12 months&rdquo; for people at high risk, which "
+                "Medicare.gov defines as at least one of: &ldquo;You have "
+                "diabetes.&rdquo;, &ldquo;You have a family history of "
+                "glaucoma.&rdquo;, &ldquo;You&rsquo;re African American and 50 or "
+                "older.&rdquo; or &ldquo;You&rsquo;re Hispanic and 65 or "
+                "older.&rdquo;</li>"
+                "<li><strong>Age-related macular degeneration.</strong> &ldquo;Part B "
+                "may cover certain diagnostic tests and treatments (including "
+                "treatment with certain injectable drugs) if you have age-related "
+                "macular degeneration.&rdquo;</li>"
+                "<li><strong>Cataracts.</strong> Part B may cover cataract surgery "
+                "that implants conventional intraocular lenses, and it covers "
+                "&ldquo;one pair of eyeglasses with standard frames (or one set of "
+                "contact lenses) after each cataract surgery that implants an "
+                "intraocular lens.&rdquo;</li></ul>",
+                "<p>For each of these, after the Part B deductible your parent "
+                "usually pays 20% of the Medicare-approved amount. Medicare.gov adds "
+                "a facility copayment when the exam, screening or macular "
+                "degeneration treatment is given in a hospital outpatient setting; "
+                "for macular degeneration the 20% applies to the drug as well as the "
+                "doctor&rsquo;s services. For the glasses after cataract surgery, "
+                "&ldquo;You pay any additional costs for upgraded frames&rdquo;, and "
+                "Medicare pays only a supplier that participates in Medicare.</p>",
+            ]),
+            ("What Original Medicare does not pay for", [
+                "<p>&ldquo;Medicare doesn&rsquo;t cover routine eye exams&rdquo; "
+                "for eyeglasses or contact lenses, and Medicare.gov says Part B "
+                "doesn&rsquo;t usually cover eyeglasses or contact lenses either: "
+                "outside the pair after cataract surgery, your parent pays all "
+                "costs.</p>",
+                "<p>Families also ask about magnifiers, reading machines and other "
+                "low-vision aids. None of the Medicare.gov coverage pages read for this guide "
+                "mentions them, so this guide does not say Medicare pays for them. "
+                "Before buying one on the assumption that Medicare will pay, ask the "
+                "supplier and your parent&rsquo;s doctor to confirm in writing how "
+                "it will be billed. For equipment Medicare does cover at home, see "
+                '<a href="/guides/medicare-durable-medical-equipment-coverage/">Does '
+                "Medicare pay for a wheelchair, walker or hospital bed at "
+                "home?</a></p>",
+            ]),
+            ("If your parent has a Medicare Advantage Plan", [
+                "<p>The rules above are for Original Medicare. Medicare.gov&rsquo;s "
+                "pages on routine eye exams and on eyeglasses both say some Medicare "
+                "Advantage Plans (Part C) offer extra benefits Original Medicare does "
+                "not cover, &ldquo;like vision, hearing, or dental&rdquo;, and to "
+                "contact the plan for more information. Call the number on your "
+                "parent&rsquo;s plan card and ask what the plan pays for eye exams, "
+                "glasses and low-vision aids. Free, unbiased help comparing plans is "
+                "described in "
+                '<a href="/guides/illinois-senior-health-insurance-program/">who can '
+                "help your parent choose a Medicare plan for free</a>.</p>",
+            ]),
+            ("If your parent is a veteran", [
+                "<p><strong>Eye care.</strong> VA.gov says: &ldquo;If you have VA "
+                "health care benefits, we&rsquo;ll cover your routine eye exams and "
+                "preventive vision testing (like testing for glaucoma).&rdquo; VA "
+                "covers the cost of eyeglasses for a veteran who meets at least one "
+                "of its listed requirements. They include a compensable "
+                "service-connected disability, and an increased pension based on "
+                "being permanently housebound and in need of regular aid and "
+                "attendance (see "
+                '<a href="/guides/va-aid-and-attendance-benefit/">VA Aid and '
+                "Attendance</a>). They also include vision problems caused by an "
+                "illness or its treatment for which the veteran receives VA care, "
+                "with diabetes, stroke and &ldquo;Geriatric chronic illnesses&rdquo; "
+                "among VA.gov&rsquo;s examples. VA.gov says to "
+                "ask the prosthetic representative at the nearest VA medical center "
+                "or clinic.</p>",
+                "<p><strong>Low-vision rehabilitation.</strong> For a veteran who is "
+                "blind or has low vision, VA.gov lists services including "
+                "vision-enhancing devices and training in how to use them, training "
+                "in visual skills for everyday tasks such as reading, cooking and "
+                "managing medicines, orientation and mobility training, counseling, "
+                "and &ldquo;Family-centered care that helps your family learn how to "
+                "support you as you adjust to blindness&rdquo;. Care may be "
+                "outpatient or in an inpatient clinic for a short stay. To start, "
+                "VA.gov says to &ldquo;contact the Visual Impairment Services Team "
+                "(VIST) coordinator at your nearest VA medical center.&rdquo;</p>",
+                "<p><strong>The Hines Blind Rehabilitation Center.</strong> One "
+                "inpatient centre is in Illinois, on the Edward Hines, Jr. VA "
+                "Hospital campus in Hines, Illinois. Its page describes itself as the "
+                "&ldquo;first and largest Blind Rehabilitation Center within the "
+                "VA&rsquo;s nationwide healthcare system&rdquo; and says: &ldquo;All "
+                "honorably discharged Veterans with significant or severe vision loss "
+                "are eligible for blind rehabilitation services. The cause of vision "
+                "loss need not be related to a Veteran&rsquo;s active duty "
+                "service.&rdquo; Besides inpatient training it lists outpatient "
+                "training for local veterans who travel to the centre each day, "
+                "in-home training and remote training by telephone or video. To "
+                "apply, the page says to contact the veteran&rsquo;s VIST "
+                "coordinator.</p>",
+            ]),
+            ("Help in Illinois for people 55 and older", [
+                "<p>Illinois runs an Older Blind (OIB) Program through the Illinois "
+                "Department of Human Services, Division of Rehabilitation Services. "
+                "The state&rsquo;s grant listing for it says its purpose is &ldquo;to "
+                "provide services for individuals age 55 or older whose blindness or "
+                "low vision makes competitive employment difficult to obtain but for "
+                "whom independent living goals are feasible.&rdquo; The services it "
+                "lists include assistive technology devices and training, low vision "
+                "therapy related to optical aids, orientation and mobility training, "
+                "daily living skills training, and counseling and support groups.</p>",
+                "<p>That listing is written for the organisations the state funds to "
+                "deliver the programme, not for families: it does not say which "
+                "organisation serves Evanston or how a family applies. Ask the "
+                "Division of Rehabilitation Services which provider covers your "
+                "parent&rsquo;s area.</p>",
+            ]),
+            ("When failing sight changes where your parent can live", [
+                "<p>If failing sight is making it harder for your parent to manage "
+                "at home, "
+                '<a href="/guides/parent-keeps-falling-at-home-illinois/">what to do '
+                "when a parent keeps falling at home</a> and "
+                '<a href="/guides/home-care-or-assisted-living-illinois/">home care '
+                "or assisted living</a> set out the choices, and the "
+                '<a href="/">six-question assessment</a> can help you see which '
+                "level of care fits.</p>",
+            ]),
+            ("What this guide could not verify", [
+                "<p>The pages read for this guide do not say whether Original "
+                "Medicare pays for low-vision aids or low-vision rehabilitation, "
+                "which organisation delivers Illinois&rsquo;s Older Blind Program "
+                "near Evanston, or what a given Medicare Advantage plan covers. "
+                "They say who pays, not what causes vision loss or how it is "
+                "treated: ask your parent&rsquo;s eye doctor about that.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -11025,6 +11216,11 @@ CARDS = {
         "My parent lives alone and is lonely: what help is there?",
         "The Senior HelpLine, Illinois Care Connections devices for isolated "
         "adults 60+, group meals, and the Medicare depression screening."),
+    "parent-losing-sight-medicare-va-illinois": (
+        "Medicare",
+        "Our parent is losing their sight: what does Medicare pay for?",
+        "Eye exams and treatment Part B covers, glasses it does not, VA "
+        "low-vision rehabilitation at Hines, and Illinois help for 55+."),
 }
 
 
