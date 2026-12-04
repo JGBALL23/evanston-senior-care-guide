@@ -16403,10 +16403,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T19:33Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "utc": "2026-12-04T19:42Z",
+  "event": "Make controller: completion of cse_014eaiScTLRi5nHMUKXiURaY",
   "picked": "none",
-  "why": "Worked: draft-review sweep (none unreviewed), inbox check (0 tour requests, 0 replies), 6 study questions F894-F899 (4 watch, 2 drop, +0 tasks); stopped: no-worthwhile-work; resume: backlog discovery 23:31Z, package cut 05:00Z"
+  "why": "Worked: publish lane planned +0; 6 study questions F900-F905 (2 watch, 1 watch with new referrer class D-stephen-ministry, 3 drop, +0 tasks); stopped: no-worthwhile-work; resume: backlog discovery 23:31Z, package cut 05:00Z"
  },
  "last_verified_action": "ACQ-614 done 2026-12-04T18:17Z: Opened review PR #187 'Publish batch: 1 guides' from claude/publish-batch-20261204-1 (head afe0627, cut from main): ported parent-losing-sight-medicare-va-illi…",
  "last_stop": {
@@ -17365,15 +17365,74 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSd1TDdDTmoGaxNTKFB",
-   "utc": "2026-12-04T19:42Z",
-   "since_utc": "2026-12-04T19:34Z",
-   "productive_min": 9
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-04T15:00Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSd1TDdDTmoGaxNTKFB",
+    "start_utc": "2026-12-04T19:34Z",
+    "end_utc": "2026-12-04T19:42Z",
+    "launch": "completion of cse_014eaiScTLRi5nHMUKXiURaY",
+    "outcome": "Worked: publish lane planned +0; 6 study questions F900-F905 (2 watch, 1 watch with new referrer class D-stephen-ministry, 3 drop, +0 tasks); stopped: no-worthwhile-work; resume: backlog discovery 23:31Z, package cut 05:00Z",
+    "done": 0,
+    "changed": 3,
+    "tasks": "none",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T23:31Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 15.0,
+    "budget_used_hours_7d": 19.3,
+    "productive_min": 9,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "plan: publish +0 (43 publish-ready packets: 41 on main, low-vision guide in batch #187 open and clean, planner PDF live via #174); other lanes cooling (build 5 Dec 06:17Z, demand 08:26Z with 3 topics open, search 09:18Z, technical 17:38Z, conversion 6 Dec, distribution 06:44Z, partnerships 05:44Z); sweep none due; fallback resting to 23:31Z; projects and project discovery none due; inspection rota all inside interval (newest 4 Dec); monitor next 03:00Z; package cut done today. Studies: F900 HLAA North Shore drop (hearing-only lists, host NSSC on roster); F901 MS Society watch (script-rendered pages unreadable); F902 Stephen Ministry watch (training covers long-term care and community resour…",
+    "resume_when": "backlog discovery 2026-12-04T23:31Z; monitor 2026-12-05T03:00Z; package cut 2026-12-05T05:00Z; ready_stock_hold lift (below 15 ready or 11 Dec) reopens D-stephen-ministry; a reply, tour request, merge of #187 or new Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 71,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 6,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f905",
+      "frontier-f904",
+      "frontier-f903",
+      "frontier-f902",
+      "frontier-f901",
+      "frontier-f900"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScTLRi5nHMUKXiURaY",
     "start_utc": "2026-12-04T19:27Z",
@@ -22622,86 +22681,11 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbJiEERrLNmhbrTeCx",
-    "start_utc": "2026-12-03T08:49Z",
-    "end_utc": "2026-12-03T09:06Z",
-    "launch": "completion of cse_014eaiSdsgfaLtEsJvbRRLET",
-    "outcome": "Worked: built and reader-verified a new drafts guide on who pays for incontinence supplies (Medicare, Illinois Medicaid, tax); queued a low-vision demand topic; stopped: no-worthwhile-work; resume: publish-ready sweep 18:47Z",
-    "done": 4,
-    "changed": 9,
-    "tasks": "ACQ-479 done, ACQ-480 done, ACQ-481 done, ACQ-482 done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-03T09:45Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 7.1,
-    "budget_used_hours_7d": 17.9,
-    "productive_min": 15,
-    "deliverables": [
-     "guide:drafts 1e10bbd",
-     "review_packet:ops/reviews/incontinence-supplies-medicare-medicaid-illinois.md",
-     "correction:drafts 661db05",
-     "verification:ops/reviews/incontinence-supplies-medicare-medicaid-illinois.md"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "demand lane planned (+0: Search Console 2 Dec queries all covered; ilga.gov still TLS-blocked for F63); frontier F272 low vision (act: DEMAND topic da27aa3, Lighthouse dropped as channel); channels stroke support groups (drop, registry blocked 403); needs incontinence supplies (+1, built 1e10bbd, corrected 661db05, verified); INSPECT rota: no row past its interval (last entries 1-3 Dec); publish-ready port of the new page left to sweep angle publish-ready at 18:47Z because package #159 was cut and awaits merge; sweeps cooling (asset-gaps 18:50Z, draft-review 19:33Z); ACQ-478 waits for PR #161; ACQ-076 VA rates recheck 15:00Z",
-    "resume_when": "publish-ready sweep 18:47Z or ACQ-076 VA rate recheck 15:00Z, or merge of package #159",
-    "sweep_due_left": [],
-    "sessions_24h": 23,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 3,
-     "avenue_classes": [
-      "channels",
-      "frontier",
-      "needs"
-     ],
-     "tasks_added": 1,
-     "concluded": {
-      "utc": "2026-12-03T09:06Z",
-      "run": "cse_014eaiSbJiEERrLNmhbrTeCx",
-      "explorations": 3,
-      "avenue_classes": [
-       "channels",
-       "frontier",
-       "needs"
-      ],
-      "tasks_added": 1,
-      "skipped": null,
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f272"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T19:33Z",
-   "eligible_now": 2,
+   "written_utc": "2026-12-04T19:42Z",
+   "eligible_now": 1,
    "next_due": [
     {
      "utc": "2026-12-04T23:31Z",
@@ -22724,8 +22708,8 @@
      "what": "sweep angle search-presence"
     },
     {
-     "utc": "2026-12-05T06:00Z",
-     "what": "ACQ-423"
+     "utc": "2026-12-05T05:44Z",
+     "what": "planner cooldown ends"
     }
    ]
   },
@@ -22762,7 +22746,7 @@
    "merged_utc": "2026-12-04T09:47Z",
    "merge_sha": "209f38e60"
   },
-  "next_discovery": "Next: planning (publish lane) after the 20:00Z cooldown, backlog discovery 23:31Z, monitor 03:00Z, package cut 05:00Z 5 Dec, ACQ-615 06:00Z 5 Dec. Study list saturated: 951 answered, F894-F899 this session all watch or drop with 0 tasks; 70 sessions in 24h. Waiting on merges #183 and #187 (package) and citation-host decisions ACQ-513/516/517/520.",
+  "next_discovery": "Next: backlog discovery 23:31Z, monitor 03:00Z, package cut 05:00Z 5 Dec, planner cooldowns from 05:44Z. Waiting on the operator to send 21 ready emails and 21 post texts, and on the merge of batch #187. D-stephen-ministry reopens when ready_stock_hold lifts.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
