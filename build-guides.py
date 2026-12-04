@@ -2784,7 +2784,7 @@ GUIDES = [
                 # 2026-12-04, ESCG worker ACQ-583 (F614): families weigh the fee
                 # against what the house costs now; communities' own sites lead
                 # with that comparison. No figure is added here, so the page's
-                # dated footnote stays true; the two quotations are from the
+                # dated footnote stays true; the quotation is from the
                 # Illinois Department of Revenue page read 4 Dec 2026.
                 "<p><strong>Set it beside what the house costs now.</strong> A "
                 "monthly fee looks large next to a paid-off mortgage, and small "
@@ -2804,14 +2804,19 @@ GUIDES = [
                 "and the Low-income Senior Citizens Assessment Freeze Homestead "
                 "Exemption, which holds the home&rsquo;s assessed value at a base "
                 "year for owners within its household income limit. The age and "
-                "income rules are on that page. Neither is automatic in Cook "
-                "County: for the first, the Department says &ldquo;In Cook County, "
-                "an application must be filed annually with the Cook County "
-                "Assessor's Office&rdquo;, and the freeze is applied for "
-                "each year on its own form. The freeze is not a cap on the bill: "
+                "income rules are on that page. Neither is given without asking: "
+                "in Cook County each starts with an application to the Cook "
+                "County Assessor&rsquo;s Office, and the freeze must be applied "
+                "for every year, on its own form. The freeze is not a cap on the bill: "
                 "&ldquo;The tax bill may still increase if any tax rates are "
                 "increased or if improvements are added that increase the value "
-                "of the property.&rdquo;</p>"
+                "of the property.&rdquo;</p>",
+                "<p>The same page describes a Senior Citizens Real Estate Tax "
+                "Deferral Program for older owners who meet its income and other "
+                "qualifications. It is not a reduction: the Department says it is "
+                "similar to a loan, a lien is filed on the property, and the "
+                "State pays the tax and recovers it, with interest, when the "
+                "property is sold or transferred.</p>"
             ]),
             ("Two ways to go from here", [
                 "<p>Neither is required to finish reading. One asks for "
