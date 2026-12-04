@@ -17315,7 +17315,7 @@
    "holder": "cse_014eaiSeRAWa1xaXeybm4JHM",
    "utc": "2026-12-04T18:19Z",
    "since_utc": "2026-12-04T17:57Z",
-   "productive_min": 17,
+   "productive_min": 19,
    "deliverables": [
     "guide:drafts 1f24ac2",
     "review_packet:ops/reviews/parent-losing-sight-medicare-va-illinois.md",
@@ -23575,6 +23575,28 @@
     {
      "utc": "2026-12-04T18:19Z",
      "run": "cse_014eaiSeRAWa1xaXeybm4JHM",
+     "key": "frontier-f872",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "4 Dec 2026: main's check-guides.js line 1641 checks every description is 60-160 characters, and main's build refuses a guide with no RELATED entry or fewer than RELATED_MIN_INBOUND (2) inbound links; drafts has neither, so the low-vision page passed every drafts gate at 198 characters and failed on port (fixed in #187…",
+     "verdict": "watch"
+    },
+    {
+     "utc": "2026-12-04T18:19Z",
+     "run": "cse_014eaiSeRAWa1xaXeybm4JHM",
+     "key": "frontier-f871",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "4 Dec 2026: Playwright iPhone 13 on the #187 build (afe0627, _dist served locally): HTTP 200, scrollWidth 390 = clientWidth (no sideways scroll), no page errors, h1 and short answer on the first screen, 11 internal links all to pages on main (5 guides, home, /guides/, #paying-nav, #assessment, /sourcing/, privacy). Cl…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-04T18:19Z",
+     "run": "cse_014eaiSeRAWa1xaXeybm4JHM",
      "key": "frontier-f870",
      "avenue": "frontier",
      "lane": null,
@@ -25197,28 +25219,6 @@
      "added": 0,
      "result": "4 Dec 2026: before any new research, ops/strategy/F585-sres-directory.md (read today, same day) and F34-real-estate-downsizing.md were found: the SRES directory for Evanston was already read on 4 Dec and dropped, and North Shore agents' own pages were read on 2 Dec (watch: no readable resource route). A repeat questio…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T08:30Z",
-     "run": "cse_014eaiSaXRBdwHfzwqzFMN6j",
-     "key": "frontier-f725",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "4 Dec 2026: cmsa.org/sop read (2022 Standards downloadable only with a CMSA account); the 2016 copy on abqaurp.org answers 404; two web searches gave only contents pages and trade press. Primary text unread, so watch (LEARN rule); no account created. F86 already covers the binding federal discharge-planning rule. Reop…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T08:29Z",
-     "run": "cse_014eaiSaXRBdwHfzwqzFMN6j",
-     "key": "frontier-f726",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "4 Dec 2026: web search for villages in Evanston/Wilmette/Winnetka/Glenview/Skokie and nsvnetwork.org home and FAQ read (helpfulvillage member pages 403). The only village is North Shore Village Network, already referrer E-1118-05 with a corrected follow-up ready (ops/proposals/followup-north-shore-village.md); this wa…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -40945,6 +40945,40 @@
      "run": "cse_014eaiSeRAWa1xaXeybm4JHM",
      "added": 0,
      "result": "Gmail read only 4 Dec 2026 ~18:20Z: newer_than:1d outside sent, promotions and social: 3 threads, two form-service notifications addressed to another mailbox and one platform notice; 0 human replies, 0 bounces, 0 auto-replies. Tour Inquiry search newer_than:3d: 0. Clean; no ALERT."
+    },
+    {
+     "id": "F871",
+     "priority": 3,
+     "lever": "inspection of what goes out",
+     "question": "INSPECT (rota: new guides on a phone, before they are handed over): does parent-losing-sight-medicare-va-illinois, as built on publish batch #187, read cleanly on a phone-sized screen with working internal links and no script errors?",
+     "evidence": "Playwright iPhone 13 on the #187 build (_dist served locally); its internal links against main's guide list.",
+     "output": "Clean, or a fix on #187 before the 5 Dec package.",
+     "why": "A new guide enters the package tomorrow; earlier phone checks (F548) were made only after publishing.",
+     "status": "explored",
+     "added_utc": "2026-12-04T18:19Z",
+     "added_by": "cse_014eaiSeRAWa1xaXeybm4JHM",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T18:19Z",
+     "run": "cse_014eaiSeRAWa1xaXeybm4JHM",
+     "added": 0,
+     "result": "4 Dec 2026: Playwright iPhone 13 on the #187 build (afe0627, _dist served locally): HTTP 200, scrollWidth 390 = clientWidth (no sideways scroll), no page errors, h1 and short answer on the first screen, 11 internal links all to pages on main (5 guides, home, /guides/, #paying-nav, #assessment, /sourcing/, privacy). Clean; nothing to fix before the package."
+    },
+    {
+     "id": "F872",
+     "priority": 3,
+     "lever": "fewer failed ports, faster publishing",
+     "question": "QUALITY (found porting ACQ-614): drafts' check-guides.js lacks main's 'description fits a search result (<= 160 chars)' check and main's RELATED inbound rule, so a page that passes every drafts gate can fail main's on port. Does this affect any page on drafts now, and who can close the gap?",
+     "evidence": "check-guides.js on main (line 1641) and drafts (no such check); build-guides.py RELATED_MIN_INBOUND on main; this session's port of #187 (198-character description rejected).",
+     "output": "A fix for pages on drafts now, and one line for the supervising session (the worker never edits gates on drafts).",
+     "why": "Every worker or routine build is ported later; a gate only on main turns into rework at the package step.",
+     "status": "explored",
+     "added_utc": "2026-12-04T18:19Z",
+     "added_by": "cse_014eaiSeRAWa1xaXeybm4JHM",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T18:19Z",
+     "run": "cse_014eaiSeRAWa1xaXeybm4JHM",
+     "added": 0,
+     "result": "4 Dec 2026: main's check-guides.js line 1641 checks every description is 60-160 characters, and main's build refuses a guide with no RELATED entry or fewer than RELATED_MIN_INBOUND (2) inbound links; drafts has neither, so the low-vision page passed every drafts gate at 198 characters and failed on port (fixed in #187 and drafts 9888e8b). Every other drafts slug is on main, so no page is affected now. The worker may not edit drafts' gates; one line goes to the supervising session through the cloud.json log. Reopens when the 6 AM routine or a worker builds the next page: check description leng…"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
