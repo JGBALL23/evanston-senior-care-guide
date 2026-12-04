@@ -275,27 +275,6 @@
    "found_utc": "2026-12-02T05:35Z"
   },
   {
-   "id": "ACQ-420",
-   "task": "Add one sourced line to the VA guide families reach first (va-aid-and-attendance-benefit or va-nursing-home-and-respite-care) pointing to VA's Patient Priorities Care self-directed guide ('identify their health priorities', 'What Matters') before choosing a care setting; review PR in a free live-page slot, reader-checked",
-   "workstream": "conversion",
-   "lane": "search",
-   "source": "plan",
-   "key": "improve:va-what-matters-tool",
-   "priority": 3,
-   "evidence": "ops/strategy/F80-va-making-decisions.md: va.gov Making Decisions page read 2 Dec 2026",
-   "expected_tour_acquisition_value": "veterans' families arrive at visits with the veteran's priorities written down, as PR #145 does for the Evanston page",
-   "impact": 2,
-   "confidence": 3,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with the line, build and suites pass, quotation FOUND, reader check verified, number in the lane's open_prs",
-   "status": "ready",
-   "not_before_utc": "2026-12-04T06:00Z",
-   "note": "3 Dec live-page slots are taken by ACQ-417, ACQ-418, ACQ-419.",
-   "score": 6.0,
-   "found_utc": "2026-12-02T06:36Z"
-  },
-  {
    "id": "ACQ-421",
    "task": "Add two sourced sentences to the live guide illinois-medicaid-long-term-care: HFS's 'There is no penalty for applying, even if you are not found eligible.' and 'The Application for Benefits Eligibility (ABE) at ABE.Illinois.gov is the State of Illinois' Official website for applying for and managing Medical, SNAP and Cash benefits.'; review PR in a free live-page slot, reader-checked ALSO in the same commit (added 3 Dec 2026, F185; one round per page): in 'How to apply', one sourced passage for an adult child applying for a parent, from the ABE application page (abe.illinois.gov/access/jsp/access/ABApplyWithoutAccount.jsp, read 3 Dec 2026): 'An approved representative means you give permission for this person (1) to sign your application for you, (2) to receive official information about this application, and (3) to act for you on all matters with this agency. It is not necessary to be an Approved Representative to help someone complete this application to apply for benefits.' and, scoped as the page scopes it, that an applicant who is 'mentally and physically able to apply' and wants someone else to apply 'must attach a written statement that gives the person permission'. ALSO IN THE SAME COMMIT (from F309, 3 Dec 2026; and do ACQ-468 in this same commit too, ONE CHECK rule: one task, one commit, one reader check for every addition on this page): a short section answering 'Does my parent's house or savings count?', which the guide never answers. Source: HFS rule 89 Ill. Adm. Code 120.381 'Exempt Resources' (read 3 Dec 2026 on ftp.ilga.gov; Source: amended at 49 Ill. Reg. 3055, effective 26 Feb 2025): (a)(1)(A) homestead property is exempt while it is the principal place of residence; (a)(1)(B) 'If a person (and spouse, if any) moves out of his or her home without the intent to return, the home is no longer exempt'; 'If a person leaves his or her home to live in a long term care facility, the property is considered exempt, irrespective of the person's intent to return, as long as a spouse or dependent relative of the eligible person continues to live there'; equity in the former home counts 'effective with the first day of the month following the month it is no longer his or her principal place of residence'. And 89 Ill. Adm. Code 120.382(a)(1): '$17,500 for a single person or married couple' is disregarded (AABD MANG). Before writing, read 89 IAC 120.385 (equity value) and check whether Illinois applies a home equity limit for long-term care, quoting only what the rules say; scope every sentence (single parent vs spouse at home; nursing home vs Supportive Living) and link the estate recovery guide for what happens after death. Cite ftp.ilga.gov / ilga.gov only.",
    "workstream": "search",
@@ -1109,6 +1088,26 @@
    "not_before": "28 days after the guide went live (3 Dec 2026)",
    "score": 8.0,
    "found_utc": "2026-12-03T20:52Z"
+  },
+  {
+   "id": "ACQ-587",
+   "task": "Recommended additions from the reader check of 4 Dec 2026 (ops/reviews/live/va-nursing-home-and-respite-care.md) to the VA priorities paragraph of va-nursing-home-and-respite-care: VA's 'Veteran Decision Aid for Care at Home or in the Community' ('Helps veterans think about what matters most when considering long term care choices', Making Decisions page) and that the self-directed guide creates a summary 'that can be printed and shared with your care team'. One commit, one reader check; from current main after #177 merges, outside the 28-day rule only if that rule applies to additions.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "improve:va-what-matters-additions",
+   "priority": 3,
+   "evidence": "Reader check 4 Dec 2026 of commit d577b58 (PR #177); VA.gov Making Decisions page read 4 Dec 2026",
+   "expected_tour_acquisition_value": "veterans' families arrive at visits with a printed list of priorities and a long-term-care decision aid",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with both additions, suites pass, quotations FOUND, reader check verified; or a verdict that #177 is not merged yet",
+   "impact": 1,
+   "confidence": 3,
+   "effort": 1,
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-04T05:37Z",
+   "not_before_utc": "2026-12-11T15:00Z",
+   "note": "waits for #177 to merge (one change to an element at a time)"
   }
  ],
  "completed": [
@@ -15584,6 +15583,59 @@
    "lesson": "RELATED holds exactly three per page with an inbound minimum of 2: adding a link means choosing which one to replace, and checking the package head too.",
    "done_utc": "2026-12-04T05:30Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-586",
+   "task": "Verify the sentences commit d577b58 on claude/va-what-matters added to va-nursing-home-and-respite-care (ACQ-420)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:va-nursing-home-and-respite-care:d577b58",
+   "priority": 1,
+   "evidence": "commit d577b58 on claude/va-what-matters (ACQ-420), source va.gov Making Decisions page read 4 Dec 2026",
+   "expected_tour_acquisition_value": "no sentence reaches families before a second reader verified it",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added under 'Reader check' in ops/reviews/live/va-nursing-home-and-respite-care.md",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-04T05:35Z",
+   "result": "Reader agent (fresh context) checked commit d577b58 on claude/va-what-matters: 3 new quotations FOUND (44/44 on the page, 9 cited pages readable), scope same as the VA Making Decisions page, 0 corrections. 'Corrections verified' appended to ops/reviews/live/va-nursing-home-and-respite-care.md with 'Reader: agent in cse_014eaiScaiSNPzQ66njVn8Fr'. Two recommended additions (VA Veteran Decision Aid PDF; the printable summary) queued as a later round.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/va-nursing-home-and-respite-care.md"
+   },
+   "done_utc": "2026-12-04T05:37Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-420",
+   "task": "Add one sourced line to the VA guide families reach first (va-aid-and-attendance-benefit or va-nursing-home-and-respite-care) pointing to VA's Patient Priorities Care self-directed guide ('identify their health priorities', 'What Matters') before choosing a care setting; review PR in a free live-page slot, reader-checked",
+   "workstream": "conversion",
+   "lane": "search",
+   "source": "plan",
+   "key": "improve:va-what-matters-tool",
+   "priority": 3,
+   "evidence": "ops/strategy/F80-va-making-decisions.md: va.gov Making Decisions page read 2 Dec 2026",
+   "expected_tour_acquisition_value": "veterans' families arrive at visits with the veteran's priorities written down, as PR #145 does for the Evanston page",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the line, build and suites pass, quotation FOUND, reader check verified, number in the lane's open_prs",
+   "status": "done",
+   "not_before_utc": "2026-12-04T06:00Z",
+   "note": "3 Dec live-page slots are taken by ACQ-417, ACQ-418, ACQ-419.",
+   "score": 6.0,
+   "found_utc": "2026-12-02T06:36Z",
+   "result": "Review PR #177 against main (claude/va-what-matters, d577b58): one paragraph in 'How to apply' of va-nursing-home-and-respite-care pointing families to VA's Patient Priorities Care and its self-directed priorities guide (VA.gov Making Decisions page, read 4 Dec 2026; new SRC va_making_decisions); reviewed 2026-12-04, listed kept, /guides/ unchanged. Build clean; test.js 768/768, check-guides.js 5222/0, paying_nav 366/366, direct_inquiry 29/29, all tools/test_* pass; quotecheck 44/44 FOUND; check-mobile-nav.py not run here (websockets). Reader check (ACQ-586, agent in this session): Corrections verified.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#177"
+   },
+   "done_utc": "2026-12-04T05:37Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -15594,7 +15646,7 @@
   "picked": "none",
   "why": "Worked: six new study questions F658-F663 answered (1 watch, 5 drop, 0 tasks); stopped: no-worthwhile-work; resume: live-page review PRs at 06:00Z"
  },
- "last_verified_action": "ACQ-502 done 2026-12-04T05:30Z: Review PR #176 against main (claude/medicare-hub-backlinks, d8c4f2c, from main 8bf3790): the Medicare hub does-medicare-pay-for-senior-care now appears in Rela…",
+ "last_verified_action": "ACQ-420 done 2026-12-04T05:37Z: Review PR #177 against main (claude/va-what-matters, d577b58): one paragraph in 'How to apply' of va-nursing-home-and-respite-care pointing families to VA's Pa…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -16511,11 +16563,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScaiSNPzQ66njVn8Fr",
-   "utc": "2026-12-04T05:32Z",
+   "utc": "2026-12-04T05:37Z",
    "since_utc": "2026-12-04T05:13Z",
-   "productive_min": 1,
+   "productive_min": 3,
    "deliverables": [
-    "pr:#176"
+    "pr:#176",
+    "verification:ops/reviews/live/va-nursing-home-and-respite-care.md",
+    "pr:#177"
    ]
   },
   "monitor": {
@@ -22178,9 +22232,10 @@
     "open_prs": [
      167,
      175,
-     176
+     176,
+     177
     ],
-    "owner_open": 3,
+    "owner_open": 4,
     "cooldown_until_utc": "2026-12-05T09:18Z",
     "last_planned_utc": "2026-12-03T09:18Z",
     "last_plan_result": "3 Dec: read the 2 Dec Search Console rows (queries, pages), main and package #159 _dist titles, descriptions and inbound links to the local pages. Passed earlier this session: Medicare guide -> /assisted-living-evanston/ (ACQ-483, PR #165). Failed: a nursing-homes-evanston link from the Medicare gu…"
