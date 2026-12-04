@@ -252,3 +252,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F617 (4 Dec 2026): outpatient cardiac and pulmonary rehab (Endeavor, Northwestern): drop. Phone-only, no family resource list; hospital route already prepared as a call.
 - F618 (4 Dec 2026): older-adult fitness classes: drop. Evanston's are Levy Senior Center's own (existing target, class held under F601); no separate route.
 - F619 (4 Dec 2026): proof without testimonials (NN/g four credibility factors): watch. Gaps are L17a (error-report line, not in the 3 Dec package) and outside links (PJ08); flagged L17a for the 4 Dec cut.
+- F620 (4 Dec 2026): downsizing workshops: watch. Speakers are realtors and move managers already targeted; no 2027 sessions listed; reopens on a listed session.
