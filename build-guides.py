@@ -11594,9 +11594,12 @@ GUIDES = [
                 "provide lifetime care that includes medical care.&rdquo; A statement "
                 "from the retirement home can prove the amount, and it &ldquo;must be "
                 "based either on the home&rsquo;s prior experience or on information "
-                "from a comparable home.&rdquo; So ask each community whether it gives "
-                "residents that statement, for the entrance fee and for the monthly "
-                "fee.</p>",
+                "from a comparable home.&rdquo; So if your parent&rsquo;s contract "
+                "promises lifetime care that includes medical care, ask the community "
+                "whether it gives residents that statement, for the entrance fee and "
+                "for the monthly fee. Publication 502 does not say how a fee that may "
+                "later be refunded is treated, so ask a tax preparer about a "
+                "refundable entrance fee.</p>",
                 "<p>The publication speaks to the person who pays the fee. Whether it "
                 "lowers anyone&rsquo;s federal income tax depends on itemising, a "
                 "floor based on income, and whose medical expenses a return can "
