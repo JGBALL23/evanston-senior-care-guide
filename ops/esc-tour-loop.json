@@ -1131,25 +1131,6 @@
    "priority": 3,
    "score": 6.0,
    "found_utc": "2026-12-04T07:38Z"
-  },
-  {
-   "id": "ACQ-601",
-   "task": "Port parent-living-alone-lonely-illinois into the open publish batch #169 (its packet: publish-ready after corrections, Corrections verified 4 Dec 2026), run the build, every check and the quotation checker, update the batch body, and re-cut the daily package #168 while the cut window is open",
-   "workstream": "publish",
-   "lane": "publish",
-   "source": "plan",
-   "key": "publish:parent-living-alone-lonely-illinois",
-   "evidence": "ops/reviews/parent-living-alone-lonely-illinois.md (counts line; Corrections verified 2026-12-04, agent in cse_014eaiSbgrjukaSffrFNQw38); drafts 2242f37; batch #169 head 3e747bd does not contain the slug (checked 4 Dec 2026)",
-   "expected_tour_acquisition_value": "a finished, twice-read guide for families of a parent living alone reaches the site with today's merge instead of tomorrow's; ACQ-595 (link from independent living) waits on it",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 3,
-   "priority": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "slug in batch #169 with build and all checks passing; batch body updated; package #168 re-cut containing the new batch head, or the reason it could not be",
-   "score": 4.0,
-   "status": "ready",
-   "found_utc": "2026-12-04T07:50Z"
   }
  ],
  "completed": [
@@ -16011,6 +15992,33 @@
     "ref": "#180"
    },
    "done_utc": "2026-12-04T07:24Z"
+  },
+  {
+   "id": "ACQ-601",
+   "task": "Port parent-living-alone-lonely-illinois into the open publish batch #169 (its packet: publish-ready after corrections, Corrections verified 4 Dec 2026), run the build, every check and the quotation checker, update the batch body, and re-cut the daily package #168 while the cut window is open",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "plan",
+   "key": "publish:parent-living-alone-lonely-illinois",
+   "evidence": "ops/reviews/parent-living-alone-lonely-illinois.md (counts line; Corrections verified 2026-12-04, agent in cse_014eaiSbgrjukaSffrFNQw38); drafts 2242f37; batch #169 head 3e747bd does not contain the slug (checked 4 Dec 2026)",
+   "expected_tour_acquisition_value": "a finished, twice-read guide for families of a parent living alone reaches the site with today's merge instead of tomorrow's; ACQ-595 (link from independent living) waits on it",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 3,
+   "priority": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "slug in batch #169 with build and all checks passing; batch body updated; package #168 re-cut containing the new batch head, or the reason it could not be",
+   "score": 4.0,
+   "status": "done",
+   "found_utc": "2026-12-04T07:50Z",
+   "result": "Ported parent-living-alone-lonely-illinois (drafts 2242f37; packet publish-ready after corrections, Corrections verified 4 Dec) into publish batch #169 as fac1e7c: GUIDES dict, CARDS, SRC idoa_icc and medicare_depression, RELATED entry; named from the home-delivered meals and adult day guides. Build 75 URLs, test.js 768/768, check-guides.js 5506, all tools suites pass, citations 2 dead (truleeevanston.com 403, already on main), quotecheck 11/11 FOUND on this page and FOUND on the other three. #169 retitled 'Publish batch: 4 guides', body updated. Package #168 re-cut (fifth cut) at 2f47de6: SOURCES-LIST UNION in build-guides.py, every suite re-run, pages identical to #169; title and body updated; controller/package head and cut_utc and line 1 of owner_review_needed rewritten.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "#169 fac1e7c; #168 2f47de6"
+   },
+   "lesson": "A batch port must also add a RELATED entry with 3 picks and 2 inbound names, or main's build stops; the batch ended GUIDES with '},]', so insert before the closing bracket, not at the first ']' after GUIDES.",
+   "done_utc": "2026-12-04T07:58Z",
+   "minutes": 9
   }
  ],
  "blocked": [],
@@ -16021,7 +16029,7 @@
   "picked": "ACQ-600 added (waiting_on_data until 5 Dec 11:00Z)",
   "why": "Worked: 6 studies (F695-F700: 2 act, 3 watch, 1 drop; +em-1211d Patty Turner Center referrer email, +ACQ-600 calculator link, 4 orgs recorded); stopped: no-worthwhile-work; resume: next session, planner 08:18Z"
  },
- "last_verified_action": "ACQ-597 done 2026-12-04T07:24Z: Review PR #180 (claude/life-plan-fee-medical-share, head ebc6ee8) against main: two paragraphs under 'What the two fees pay for' on illinois-life-plan-contract…",
+ "last_verified_action": "ACQ-601 done 2026-12-04T07:58Z: Ported parent-living-alone-lonely-illinois (drafts 2242f37; packet publish-ready after corrections, Corrections verified 4 Dec) into publish batch #169 as fac1…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -16056,7 +16064,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 4 Dec (one merge, 3 minutes): merge #168. It holds five new guides (incontinence supplies; selling a parent's house and Illinois Medicaid; calling Medicare for a parent; a parent with dementia wandering or missing; a parent's belongings before a move, Evanston), corrections and additions to ten live guides (pre-admission screening, Supportive Living, Medicare Savings Programs, levels of care, assisted living cost, independent living costs, VA nursing home care #177, and, added in the third cut, Medicaid long-term care: where to apply, the house and savings, renewal #178, and hospital discharge: your parent's choice of rehab or nursing home and the observation notice #179, and, added in the fourth cut, the life plan contracts guide: IRS Publication 502 on the medical share of a life-care fee #180), the who-to-call printable linked from the top, the Medicare headings offered since 3 Dec, a one-page planner printable for referrers, and links to the Medicare hub page from three related guides (#176, added in the second cut). Look at #174 first: the new printable carries the checklist's existing Westminster Place tour line word for word. Every page and correction was checked by an independent reader; every suite passes. After the merge the publish task deploys it; nothing else to do.",
+  "PACKAGE 4 Dec (one merge, 3 minutes): merge #168. It holds six new guides (incontinence supplies; selling a parent's house and Illinois Medicaid; calling Medicare for a parent; a parent with dementia wandering or missing; a parent's belongings before a move, Evanston; and, added in the fifth cut, a parent living alone and lonely in Illinois), corrections and additions to ten live guides (pre-admission screening, Supportive Living, Medicare Savings Programs, levels of care, assisted living cost, independent living costs, VA nursing home care #177, and, added in the third cut, Medicaid long-term care: where to apply, the house and savings, renewal #178, and hospital discharge: your parent's choice of rehab or nursing home and the observation notice #179, and, added in the fourth cut, the life plan contracts guide: IRS Publication 502 on the medical share of a life-care fee #180), the who-to-call printable linked from the top, the Medicare headings offered since 3 Dec, a one-page planner printable for referrers, and links to the Medicare hub page from three related guides (#176, added in the second cut). Look at #174 first: the new printable carries the checklist's existing Westminster Place tour line word for word. Every page and correction was checked by an independent reader; every suite passes. After the merge the publish task deploys it; nothing else to do.",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec); two optional calls to offices that publish no email address: New Trier Township social services 847-446-8202 and Village of Northbrook 847-272-5050 about its Senior Housing Resources directory. Two web forms with texts ready: City of Evanston Aging Well Series presenter interest form (ops/proposals/evanston-aging-well-series-presenter.md, about 6 minutes) and Evanston Lighthouse Rotary's Contact Us form for a 20-minute talk (ops/proposals/evanston-lighthouse-rotary-talk.md, about 5 minutes).",
   "FOR THE OPERATOR (nothing for you to do): an indexing request in Search Console for /assisted-living-evanston/ (live with #91 since 28 Nov 21:30Z). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (tested 1 Dec, ACQ-379; all 13 emails sent 18-25 Nov went out that way, 9 from the second identity): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link from growth.json or ops/proposals, then open the sent copy and confirm no google.com/url. The six follow-ups in ops/proposals are rewritten as corrected first emails. Post texts for 2-10 Dec are ready in growth.json. ilga.gov: no browser check needed any more: the /legislation/ilcs/documents/ addresses redirect to /Documents/ for a browser and 404 only for a bare agent (I01, 1 Dec); the one dead statute link is fixed in #133. NEW 4 Dec: (1) for each Facebook group post from now on, note the member count the group shows on its About tab on the day of posting (a number only) next to the post's tag, so results can be read per 1,000 members (ACQ-518). (2) For the supervising session: drafts' check-guides.js and ROUTINE.md allow fewer citation hosts than main (missing ilga.gov, cityofevanston.org, thehacc.org; re-checked 4 Dec), so the 6 AM drafts routine cannot cite statutes or City pages; sync them with main and move DEMAND.md's couple line to ## Done (that guide is live) (ACQ-525). (3) The last tour-request notification in Gmail is from 5 Nov; on 5 Dec it is 30 days old: the tour path rota (INSPECT.md) wants one marked end-to-end test allowed."
@@ -16938,13 +16946,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbAoUicANuoSA3S5ib",
-   "utc": "2026-12-04T07:50Z",
+   "utc": "2026-12-04T07:58Z",
    "since_utc": "2026-12-04T07:42Z",
-   "productive_min": 3,
-   "current": {
-    "what": "plan:publish",
-    "since_utc": "2026-12-04T07:50Z"
-   }
+   "productive_min": 12,
+   "deliverables": [
+    "publish_pr:#169 fac1e7c; #168 2f47de6"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
@@ -22565,8 +22572,8 @@
   "package": {
    "pr": 168,
    "branch": "claude/package-20261203-3",
-   "head": "382d590",
-   "cut_utc": "2026-12-04T07:26Z",
+   "head": "2f47de6",
+   "cut_utc": "2026-12-04T07:58Z",
    "contains": [
     167,
     169,
