@@ -15545,10 +15545,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T03:04Z",
-  "event": "Make controller: completion of cse_014eaiSb9izFDjZfC258t3TN",
-  "picked": "none (frontier F628 act, F629 watch, F630 act, F631 watch, F632 watch, F633 watch)",
-  "why": "Worked: six studies F628-F633, two applied (host reader note nl-host; Chicago Lighthouse proposal em-1207l), two prepared for the package; stopped: no-worthwhile-work; resume: monitor 04:44Z, package cut 05:00Z"
+  "utc": "2026-12-04T03:16Z",
+  "event": "Make controller: completion of cse_014eaiSaW2LqzV31H1P9GL7T",
+  "picked": "none (frontier F634 act, F635 watch, F636 act, F637 act, F638 act, F639 watch)",
+  "why": "Worked: six studies F634-F639 (SPIN offer template, liaison follow-up plan, AARP Illinois offer em-1208x, five-referrer cultivation plan; Seniorly and public-access TV watch); stopped: no-worthwhile-work; resume: monitor 04:44Z, package cut 05:00Z"
  },
  "last_verified_action": "ACQ-583 done 2026-12-04T02:38Z: Review PR #175 against main (branch claude/il-stay-home-comparison, head 59ff01b): under 'What it costs' on independent-living-evanston, a list of the current …",
  "last_stop": {
@@ -16466,15 +16466,74 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSavPJQcvTEEMvVtZL8",
-   "utc": "2026-12-04T03:15Z",
-   "since_utc": "2026-12-04T03:05Z",
-   "productive_min": 6
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSavPJQcvTEEMvVtZL8",
+    "start_utc": "2026-12-04T03:05Z",
+    "end_utc": "2026-12-04T03:16Z",
+    "launch": "completion of cse_014eaiSaW2LqzV31H1P9GL7T",
+    "outcome": "Worked: six studies F634-F639 (SPIN offer template, liaison follow-up plan, AARP Illinois offer em-1208x, five-referrer cultivation plan; Seniorly and public-access TV watch); stopped: no-worthwhile-work; resume: monitor 04:44Z, package cut 05:00Z",
+    "done": 0,
+    "changed": 6,
+    "tasks": "none (frontier F634 act, F635 watch, F636 act, F637 act, F638 act, F639 watch)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T04:44Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 12.8,
+    "budget_used_hours_7d": 21.7,
+    "productive_min": 6,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready tasks: none; plan not due; sweep none due; fallback resting until 14:47Z; projects none due; project discovery not due; INSPECT rota: nothing past interval (I07 done 4 Dec, weekly rows 3 Dec, post visibility for fb-nsh-1203 due 5 Dec); referrer emails: day's quota met (14 created 4 Dec UTC); frontier: six L questions opened and answered",
+    "resume_when": "monitor due 04:44Z; daily package cut from 05:00Z with ACQ-518 and ACQ-525; F335-F341 open from 06:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 36,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 6,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f638",
+      "frontier-f635",
+      "frontier-f639",
+      "frontier-f637",
+      "frontier-f636",
+      "frontier-f634"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSaW2LqzV31H1P9GL7T",
     "start_utc": "2026-12-04T02:56Z",
@@ -21851,60 +21910,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSaqT9GuQeGCPHzokZ2",
-    "start_utc": "2026-12-01T08:12Z",
-    "end_utc": "2026-12-01T08:12Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: rechecked PRs and NEVER IDLE items; nothing new since 07:12Z. stopped: no-worthwhile-work; resume: 08:57Z planner and draft-review sweep",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 30,
-    "next_due_utc": "2026-12-01T08:57Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.6,
-    "budget_used_hours_7d": 16.3,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Search Console payload read 2026-11-25T20:35Z already recorded (no new read). PRs #120-#126 open, not merged, mergeable_state clean (gh api 08:12Z); #123 unmerged, so referrer follow-ups (NEVER IDLE 2) and live checks still wait. NEVER IDLE 1: post texts ready to 10 Dec. 3: live-page GSC candidates already weighed 06:42Z and 07:12Z with no new query evidence. 4: build lane cooling to 18:10Z, no new demand evidence. 5: frontier/strategy lab 0 open. Fallback resting to 12:42Z. ilga.gov tasks parked to 2 Dec 06:17Z. Planner and draft-review sweep not yet due (08:57Z).",
-    "resume_when": "08:57Z planner cooldown and draft-review sweep; #123 merge; new Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 28,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T03:04Z",
+   "written_utc": "2026-12-04T03:16Z",
    "eligible_now": 1,
    "next_due": [
     {
@@ -37545,5 +37554,5 @@
    ]
   }
  },
- "next_discovery": "Monitor due 04:44Z and the daily package cut from 05:00Z (consider the F629 and F632 prepared lines). Frontier F335-F341 open from 06:00Z; F334 post-link inspection from 15:30Z; F548 after the next package merge."
+ "next_discovery": "Monitor due 04:44Z and the daily package cut from 05:00Z (ACQ-518, ACQ-525; new ready offer em-1208x to AARP Illinois from 8 Dec). Frontier F335-F341 open from 06:00Z; F334 from 15:30Z; F548 after the next package merge. F638 names two follow-up texts to prepare (Northwestern HR, Open Communities)."
 }
