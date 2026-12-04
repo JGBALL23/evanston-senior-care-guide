@@ -1171,25 +1171,6 @@
    "not_before": "28 days after the guide went live (3 Dec 2026)",
    "score": 8.0,
    "found_utc": "2026-12-03T20:52Z"
-  },
-  {
-   "id": "ACQ-582",
-   "task": "Research report: can an 'Evanston senior care by the numbers' page be built from official public data alone (Census ACS 65+ counts for Evanston and North Shore towns, IDPH licensed assisted living and shared housing establishments by town, CMS Care Compare nursing home counts), as a linkable local data asset for RoundTable, city and library resource pages; counts only, no ranking of communities",
-   "workstream": "build",
-   "lane": "build",
-   "source": "plan",
-   "key": "build:evanston-senior-care-by-the-numbers-feasibility",
-   "evidence": "F587, 4 Dec 2026: Andy Crestodina, orbitmedia.com/blog/content-promotion-strategy (modified 8 Oct 2026): relevant original data makes your page 'the primary source that others cite'; orbitmedia.com/blog/how-to-earn-links-from-writers: writers link statistical data and well-sourced in-depth pages. cloud.json outside_links: no earned local link; build-guides.py on main (93 slugs, read 4 Dec 2026) holds no local data page.",
-   "expected_tour_acquisition_value": "links and referral visitors from Evanston and North Shore sites that cite local figures, plus search reach for Evanston queries",
-   "impact": 3,
-   "confidence": 2,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "research/evanston-senior-care-by-the-numbers.md on drafts lists each figure with its official source URL read that day and whether it can be published without ranking communities, ending build or drop",
-   "score": 3.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-04T01:40Z"
   }
  ],
  "completed": [
@@ -15472,6 +15453,41 @@
    },
    "done_utc": "2026-12-04T01:16Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-582",
+   "task": "Research report: can an 'Evanston senior care by the numbers' page be built from official public data alone (Census ACS 65+ counts for Evanston and North Shore towns, IDPH licensed assisted living and shared housing establishments by town, CMS Care Compare nursing home counts), as a linkable local data asset for RoundTable, city and library resource pages; counts only, no ranking of communities",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:evanston-senior-care-by-the-numbers-feasibility",
+   "evidence": "F587, 4 Dec 2026: Andy Crestodina, orbitmedia.com/blog/content-promotion-strategy (modified 8 Oct 2026): relevant original data makes your page 'the primary source that others cite'; orbitmedia.com/blog/how-to-earn-links-from-writers: writers link statistical data and well-sourced in-depth pages. cloud.json outside_links: no earned local link; build-guides.py on main (93 slugs, read 4 Dec 2026) holds no local data page.",
+   "expected_tour_acquisition_value": "links and referral visitors from Evanston and North Shore sites that cite local figures, plus search reach for Evanston queries",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "research/evanston-senior-care-by-the-numbers.md on drafts lists each figure with its official source URL read that day and whether it can be published without ranking communities, ending build or drop",
+   "score": 3.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-04T01:40Z",
+   "result": "Feasibility checked 4 Dec 2026, report on drafts 81c9613 (research/evanston-senior-care-by-the-numbers.md). CMS Provider Information (modified 1 Nov 2026) read: 8 certified nursing homes in Evanston, 711 certified beds, 3 flagged CCRC. Census ACS S0101 (65+ by town) not readable: api.census.gov requires a key (account, not allowed), QuickFacts 403, browser read refused by session permissions (not retried). IDPH assisted living page links no readable establishment list. One figure group alone duplicates nursing-homes-evanston and risks ranking; recommendation: drop for now, reopen when Census 65+ by town or an IDPH establishment list is readable.",
+   "verdicts": [
+    "drop for now"
+   ],
+   "sources": [
+    "https://data.cms.gov/provider-data/dataset/4pq5-n9py",
+    "https://api.census.gov/data/2024/acs/acs5/subject",
+    "https://dph.illinois.gov/topics-services/health-care-regulation/assisted-living.html"
+   ],
+   "lesson": "Census API needs a key since late 2026; census figures must come from another route.",
+   "deliverable": {
+    "type": "research_report",
+    "ref": "drafts 81c9613"
+   },
+   "done_utc": "2026-12-04T01:42Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -15482,7 +15498,7 @@
   "picked": "none; frontier F580-F585 answered",
   "why": "Worked: 6 study blocks (foot-in-the-door Note 1b added to first-referrer pattern; homestead rule still unreadable; Mather and SRES dropped); stopped: no-worthwhile-work; resume: ACQ-444 03:00Z, package 05:00Z"
  },
- "last_verified_action": "ACQ-581 done 2026-12-04T01:16Z: Audited the live guide illinois-medicaid-pending-nursing-home on 4 Dec 2026: quotation checker 21/21 FOUND; re-read the Auditor General's July 2025 PDF (45/60/…",
+ "last_verified_action": "ACQ-582 done 2026-12-04T01:42Z: Feasibility checked 4 Dec 2026, report on drafts 81c9613 (research/evanston-senior-care-by-the-numbers.md). CMS Provider Information (modified 1 Nov 2026) read…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -16391,9 +16407,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScjTXtCDZCKFBpGbaB",
-   "utc": "2026-12-04T01:40Z",
+   "utc": "2026-12-04T01:42Z",
    "since_utc": "2026-12-04T01:37Z",
-   "productive_min": 2
+   "productive_min": 3,
+   "deliverables": [
+    "research_report:drafts 81c9613"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
