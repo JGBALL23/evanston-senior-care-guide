@@ -17334,8 +17334,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdJDmK2cHoiGqiaSvx",
-   "utc": "2026-12-04T18:34Z",
-   "since_utc": "2026-12-04T18:34Z"
+   "utc": "2026-12-04T18:36Z",
+   "since_utc": "2026-12-04T18:34Z",
+   "productive_min": 0
   },
   "monitor": {
    "last_utc": "2026-12-04T15:00Z"
@@ -23489,6 +23490,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T18:36Z",
+     "run": "cse_014eaiSdJDmK2cHoiGqiaSvx",
+     "key": "frontier-f886",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "Read 4 Dec 2026 (Gmail, read only): in:sent after:2026/12/04 shows 14 threads, the same 13 partner emails of the 14:33-14:41Z batch (already inspected in full in F855) plus one internal message to the guide's own address; no send after that batch. newer_than:1d outside sent, promotions and social: 3 threads, two web3f…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-04T18:33Z",
      "run": "cse_014eaiSegAf9EyefZ9M7HRWh",
      "key": "frontier-f885",
@@ -25124,17 +25136,6 @@
      "added": 0,
      "result": "Read 4 Dec 2026: suaa.org home and Campus Communities; neiusuaa.wixsite.com/home (member posts: SUAA scam webinar 10 Dec, lecture 9 Nov, chapter meeting 1 Dec; general address); suaa.uic.edu. New class (F440/F561 covered IRTA, NARFE, NU emeriti). Act: planner offer em-1210u for the NEIU chapter prepared for the operat…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-04T08:49Z",
-     "run": "cse_014eaiSbcjSX3eRNbA8Dc6fv",
-     "key": "frontier-f741",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: BoS transcript 'Building the Minimum Badass User' (2012) in full; O'Reilly chapters 403. Lesson: people recommend what makes them and their friend better at the compelling context, not the tool. Compared 4 ready PJ08 proposals (em-1205h, em-1208y, em-1209a, em-1211d): each already opens with the refer…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -41116,6 +41117,95 @@
      "run": "cse_014eaiSegAf9EyefZ9M7HRWh",
      "added": 0,
      "result": "Read 4 Dec 2026: grep of ops/strategy, ops/research, ops/reviews finds cdc.gov as a blocker only in F880 (today); owner_review_needed carries no host decision for it; ROUTINE.md (drafts) allows medicare.gov, cms.gov, *.illinois.gov, *.va.gov, assets.carescout.com, irs.gov. The same session found allowed-host sources for the point (IDPH falls page, medicare.gov foot-care, F883). Drop: a decision must remove recurring work, and one instance already solved is not recurring. Reopen if a second guide needs a fact only cdc.gov states."
+    },
+    {
+     "id": "F886",
+     "priority": 2,
+     "lever": "inspect",
+     "question": "INSPECT (I07 and every-send rows, after F869/F870): since the 14:33-14:41Z batch of 4 Dec, has any outreach email gone out, and has any reply, bounce, auto-reply or tour request arrived?",
+     "evidence": "Gmail read only: in:sent after:2026/12/04; newer_than:1d outside sent, promotions and social; Tour Inquiry newer_than:3d.",
+     "output": "One inspect-log line: clean, or the defect handed to the operator.",
+     "why": "INSPECT.md rota: every send the same day, replies daily; last looked at in F869/F870 earlier on 4 Dec.",
+     "status": "explored",
+     "added_utc": "2026-12-04T18:36Z",
+     "added_by": "cse_014eaiSdJDmK2cHoiGqiaSvx",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T18:36Z",
+     "run": "cse_014eaiSdJDmK2cHoiGqiaSvx",
+     "added": 0,
+     "result": "Read 4 Dec 2026 (Gmail, read only): in:sent after:2026/12/04 shows 14 threads, the same 13 partner emails of the 14:33-14:41Z batch (already inspected in full in F855) plus one internal message to the guide's own address; no send after that batch. newer_than:1d outside sent, promotions and social: 3 threads, two web3forms notices addressed to another mailbox (already noted in the 15:00Z monitor) and one YouTube service notice; 0 human replies, 0 bounces, 0 automatic replies. Clean. Next looked at with the next send, and daily for replies."
+    },
+    {
+     "id": "F887",
+     "priority": 3,
+     "lever": "pages for families at a decision",
+     "question": "TEACHER: what does Google's own research 'Decoding Decisions: The messy middle of purchase behaviour' (Think with Google, 2020) say about how people loop between exploring and evaluating, and which of its six named biases does a live guide's path to the tour step use honestly or leave out?",
+     "evidence": "The report itself on thinkwithgoogle.com (or its PDF), read in full; two live guides with the most Search Console impressions (cloud.json scoreboard.search_console_pages).",
+     "output": "One change to a live page (review PR against main) or a post text, or nothing with the rule that forbids it.",
+     "why": "No note reads Google's own decision research; 2461 impressions and 8 clicks in the last read say evaluation is where families leave.",
+     "status": "open",
+     "added_utc": "2026-12-04T18:36Z",
+     "added_by": "cse_014eaiSdJDmK2cHoiGqiaSvx"
+    },
+    {
+     "id": "F888",
+     "priority": 3,
+     "lever": "pages for families at a decision",
+     "question": "COMPANY: how does Kumon walk a parent from a search result to the free placement test or orientation at a nearby center (Evanston or North Shore center pages): what the first screen asks, what it promises happens next, and how it lowers the cost of the first visit?",
+     "evidence": "kumon.com public pages and one Evanston-area center page, walked as a parent would, nothing submitted.",
+     "output": "One change to a guide's bridge text or a post text, or nothing with the reason.",
+     "why": "Child-education enrollment is a parent's high-stakes, booked-first-visit decision not yet studied; LEARN.md asks for companies outside senior living that live on a booked visit.",
+     "status": "open",
+     "added_utc": "2026-12-04T18:36Z",
+     "added_by": "cse_014eaiSdJDmK2cHoiGqiaSvx"
+    },
+    {
+     "id": "F889",
+     "priority": 3,
+     "lever": "pages for families at a decision",
+     "question": "TEACHER (relationship science, a field no note has touched): what do the Gottman Institute's own articles say about a 'softened start-up' and turning toward bids, and does our conversation guidance for an adult child raising a move with a parent follow it?",
+     "evidence": "gottman.com articles on softened start-up and bids, read in full; the live conversation-starter guide text (main build-guides.py).",
+     "output": "A sourced recommended addition for a live guide (review PR) or nothing with the reason.",
+     "why": "Notes F270 and F546 cover conversation starters from caregiving sources; none read the research on how a hard conversation opens without defensiveness.",
+     "status": "open",
+     "added_utc": "2026-12-04T18:36Z",
+     "added_by": "cse_014eaiSdJDmK2cHoiGqiaSvx"
+    },
+    {
+     "id": "F890",
+     "priority": 3,
+     "lever": "pages for families at a decision",
+     "question": "COMPANY: how do Life Time or Orangetheory turn a stranger into a booked free first visit (guest pass or first class): what is asked, what the page says happens on arrival, and what they say about follow-up?",
+     "evidence": "lifetime.life and orangetheory.com public pages for a Chicago-area or North Shore club, walked as a visitor, nothing submitted.",
+     "output": "One change to a guide's tour-step explanation text (not the form, consent or privacy text) or a post text, or nothing with the reason.",
+     "why": "Fitness clubs sell a low-commitment first visit at scale; no note has studied the free-trial visit as a first step.",
+     "status": "open",
+     "added_utc": "2026-12-04T18:36Z",
+     "added_by": "cse_014eaiSdJDmK2cHoiGqiaSvx"
+    },
+    {
+     "id": "F891",
+     "priority": 3,
+     "lever": "referrers (PJ08)",
+     "question": "TEACHER: what does Rory Sutherland say in his TED talks (official ted.com transcripts) about perceived value, reassurance and why small psychological changes beat big rational ones, and what one reassurance would make a referrer more willing to pass our link on?",
+     "evidence": "ted.com official transcripts of Sutherland's talks, read in full; growth.json ready referrer email texts.",
+     "output": "A change to the referrer proposal template or one ready email, or nothing with the reason.",
+     "why": "Only F389 touches Sutherland, on costly signals; ~25 partner emails drew no human reply.",
+     "status": "open",
+     "added_utc": "2026-12-04T18:36Z",
+     "added_by": "cse_014eaiSdJDmK2cHoiGqiaSvx"
+    },
+    {
+     "id": "F892",
+     "priority": 3,
+     "lever": "pages for families at a decision",
+     "question": "COMPANY: how does PAWS Chicago (or another Chicago-area animal shelter) walk a family from a search to a booked meet-and-greet appointment for an emotional household decision: what the first screen shows, what is asked, what it says happens at the visit?",
+     "evidence": "pawschicago.org public adoption pages, walked as a family would, nothing submitted.",
+     "output": "One change to a guide's text about what a tour is like, or a post text, or nothing with the reason.",
+     "why": "A field not yet in the notes: an emotional, whole-family decision that ends in a booked first visit.",
+     "status": "open",
+     "added_utc": "2026-12-04T18:36Z",
+     "added_by": "cse_014eaiSdJDmK2cHoiGqiaSvx"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
