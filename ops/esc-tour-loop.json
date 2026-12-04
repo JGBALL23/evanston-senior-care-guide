@@ -16647,7 +16647,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeWDNF54YnvzpCaLdm",
-   "utc": "2026-12-04T06:02Z",
+   "utc": "2026-12-04T06:04Z",
    "since_utc": "2026-12-04T05:40Z",
    "deliverables": [
     "verification:ops/reviews/live/hospital-discharge-not-safe-to-go-home.md (6ca0917, PR #179)",
@@ -16656,7 +16656,11 @@
     "pr:#178",
     "pr:#178"
    ],
-   "productive_min": 10
+   "productive_min": 13,
+   "current": {
+    "what": "plan:build",
+    "since_utc": "2026-12-04T06:04Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
@@ -22275,9 +22279,9 @@
      172
     ],
     "owner_open": 5,
-    "cooldown_until_utc": "2026-12-04T06:17Z",
-    "last_planned_utc": "2026-12-03T18:17Z",
-    "last_plan_result": "3 Dec 2026: read Make's Search Console read of 2 Dec (top 40 queries) against main build-guides.py, DEMAND.md Open/Done on drafts, and the build queue. Every Medicare/assisted living, VA caregiver, POA, advance directive, meals and nursing-home cost query maps to a live guide (cost guide already ti…",
+    "cooldown_until_utc": "2026-12-04T18:04Z",
+    "last_planned_utc": "2026-12-04T06:04Z",
+    "last_plan_result": "4 Dec 2026, same evidence as this session's asset-gaps sweep minutes earlier: DEMAND.md Open (couples with different care needs: sources only on ilga.gov, which drafts' check-guides.js does not allow yet though main's does; low vision: the 6 AM routine's, under 30 h), Search Console read of 2 Dec a…",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count."
    },
    {
@@ -22587,6 +22591,7 @@
    }
   ],
   "log": [
+   "2026-12-04T06:04Z build +0: 4 Dec 2026, same evidence as this session's asset-gaps sweep minutes earlier: DEMAND.md Open (couples with different care needs: sources only on ilga.gov, whic…",
    "2026-12-03T20:18Z publish +0: 3 Dec 2026 20:20Z: drafts@0da4815 holds 2 slugs main lacks (incontinence-supplies-medicare-medicaid-illinois, selling-parents-house-illinois-medicaid); both ha…",
    "2026-12-03T18:17Z build +0: 3 Dec 2026: read Make's Search Console read of 2 Dec (top 40 queries) against main build-guides.py, DEMAND.md Open/Done on drafts, and the build queue. Every M…",
    "2026-12-03T09:18Z search +0: 3 Dec: read the 2 Dec Search Console rows (queries, pages), main and package #159 _dist titles, descriptions and inbound links to the local pages. Passed earli…",
@@ -22625,8 +22630,7 @@
    "2026-11-29T18:43Z build +0: Read 29 Nov 2026: Google autocomplete for 'reverse mortgage assisted living', 'when is it time for assisted living', 'moving parent to senior living', 'assiste…",
    "2026-11-29T10:04Z demand +0: Planned 29 Nov 2026 from the demand-questions sweep run minutes earlier in this session (same evidence: public family questions and Make's 25 Nov Search Consol…",
    "2026-11-29T10:04Z technical +0: Checked 29 Nov 2026 on a clone of main f6ef68e (package #102, merged 09:44 UTC): node test.js 768/768 passed; node check-guides.js 3797 passed, 0 failed; check…",
-   "2026-11-29T09:58Z publish +0: Read 29 Nov 2026: slugs in build-guides.py on drafts (47) and on main (47) after package #102 merged: no page on drafts is missing from main, so no packet wait…",
-   "2026-11-29T09:58Z search +0: Read 29 Nov 2026: Make's Search Console read of 25 Nov (period to 22 Nov, already in scoreboard), main's build-guides.py and _dist titles, descriptions and h1 …"
+   "2026-11-29T09:58Z publish +0: Read 29 Nov 2026: slugs in build-guides.py on drafts (47) and on main (47) after package #102 merged: no page on drafts is missing from main, so no packet wait…"
   ],
   "budget_hours_per_day": 20,
   "budget_hours_per_week": 0,
@@ -22641,9 +22645,9 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-12-03T18:23Z",
-    "next_check_utc": "2026-12-04T06:23Z",
-    "last_result": "3 Dec 2026 evening: main 8bf3790 (67 guides + #169 incontinence batch), drafts e09c8d4, DEMAND.md Open (couples: blocked on citation hosts; low vision: the 6 AM routine's until 30 h pass) and Done; Search Console read of 2 Dec (every query maps to a live guide; checked again in plan:build this sess…",
+    "last_checked_utc": "2026-12-04T06:03Z",
+    "next_check_utc": "2026-12-04T18:03Z",
+    "last_result": "4 Dec: DEMAND.md Open on drafts has 2 topics. (1) Couples with different care needs in Illinois assisted living (worker, 1 Dec, open over 30 h, so buildable here): its only sources are the Assisted Living and Shared Housing Act and 77 IAC 295 on ilga.gov; main's check-guides.js allows ilga.gov but …",
     "last_added": 0
    },
    {
@@ -22656,10 +22660,10 @@
     "evidence": "ops/reviews/ packets; open pull requests; the asset on drafts and its absence from main.",
     "output": "One publish-batch task for this session (key publish-batch:<YYYYMMDD>-<n>) covering all of them: procedure step 7, Publish package.",
     "why": "Publishing is the step that turns drafts into visitors.",
-    "last_checked_utc": "2026-12-03T18:17Z",
-    "next_check_utc": "2026-12-04T06:17Z",
-    "last_result": "3 Dec 2026: drafts e09c8d4 has 60 slugs, main 8bf3790 67; two drafts slugs not on main. incontinence-supplies-medicare-medicaid-illinois: packet with counts, publish-ready after corrections, Corrections verified 3 Dec: qualifies, no open batch (#90 superseded) -> publish-batch:20261203-1. selling-p…",
-    "last_added": 1
+    "last_checked_utc": "2026-12-04T06:02Z",
+    "next_check_utc": "2026-12-04T18:02Z",
+    "last_result": "4 Dec: compared every slug in build-guides.py on drafts with the package branch claude/package-20261203-3 at 2f2fd90 (main plus #169 batch, #171, #172): 0 drafts pages outside main or the open package, so no publish-batch task.",
+    "last_added": 0
    },
    {
     "id": "draft-review",
@@ -22828,6 +22832,8 @@
    }
   ],
   "sweep_log": [
+   "2026-12-04T06:03Z asset-gaps +0: 4 Dec: DEMAND.md Open on drafts has 2 topics. (1) Couples with different care needs in Illinois assisted living (worker, 1 Dec, open over 30 h, so buildable he…",
+   "2026-12-04T06:02Z publish-ready +0: 4 Dec: compared every slug in build-guides.py on drafts with the package branch claude/package-20261203-3 at 2f2fd90 (main plus #169 batch, #171, #172): 0 draf…",
    "2026-12-03T23:57Z channel-yield +0: Read 3 Dec 2026: cloud.json scoreboard.daily 26 Nov-3 Dec and metrics.per_tag; state.json actions; growth.json ready. Facebook groups stay the only channel wit…",
    "2026-12-03T20:18Z draft-review +0: 3 Dec 2026: drafts@0da4815 vs main build-guides.py slugs: the only 2 drafts not on main both have review packets in ops/reviews/ and are in publish batch #169.…",
    "2026-12-03T18:23Z asset-gaps +0: 3 Dec 2026 evening: main 8bf3790 (67 guides + #169 incontinence batch), drafts e09c8d4, DEMAND.md Open (couples: blocked on citation hosts; low vision: the 6 A…",
@@ -22885,9 +22891,7 @@
    "2026-11-28T06:46Z search-console +0: No Search Console read newer than 2026-11-25T20:35Z (this session's Make payload repeats it; recorded 26 Nov). Its candidates were worked earlier (#93/#96 Medi…",
    "2026-11-28T06:46Z publish-ready +0: 12 worker pages on drafts not on main; all 12 in open batch #90 (head 4815ca1). Field-by-field compare of GUIDES dicts (drafts vs batch): 8 identical; home-car…",
    "2026-11-28T05:59Z draft-review +0: drafts c808dca vs main: 12 worker pages not on main, all 12 have packets in ops/reviews with counts line; guide commits since 12e63bd (home-care-or-assisted-li…",
-   "2026-11-28T00:20Z channel-yield +0: cloud.json daily 21-27 Nov: facebook 17 of 28 genuine visitors (fb-rp-1122 7, fb-nsh-1126 5, fb-evsk-1125 3, fb-glv-1124 1), search 3-4, email 0 (em-1125a/b be…",
-   "2026-11-27T19:21Z asset-gaps +0: Answered by this session's build plan pass minutes earlier on the same evidence (Search Console 25 Nov read, DEMAND.md, slugs on main and drafts, CareScout 202…",
-   "2026-11-27T19:21Z live-accuracy +0: 27 Nov 19:2xZ: 31/32 live guides have packets in ops/reviews/live/. The only one without, check-illinois-inspection-records, cites 9 ilga.gov pages: quotecheck…"
+   "2026-11-28T00:20Z channel-yield +0: cloud.json daily 21-27 Nov: facebook 17 of 28 genuine visitors (fb-rp-1122 7, fb-nsh-1126 5, fb-evsk-1125 3, fb-glv-1124 1), search 3-4, email 0 (em-1125a/b be…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
@@ -22901,6 +22905,17 @@
    "exhausted_until_utc": "2026-12-04T14:47Z",
    "empty_streak": 1,
    "log": [
+    {
+     "utc": "2026-12-04T06:03Z",
+     "run": "cse_014eaiSeWDNF54YnvzpCaLdm",
+     "key": "frontier-f335",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 4 Dec 2026: CREST Research article by Cialdini and Martin on pre-suasion (the one-two strategy, principles used only when honestly available) and search summaries of Pre-Suasion. Candidate: one visit-stage sentence before the tour checklist link on guides (never TOUR_ASK, the form, consent or privacy text). Not a…",
+     "verdict": "watch"
+    },
     {
      "utc": "2026-12-04T05:12Z",
      "run": "cse_014eaiSeoL1KWjXJ3jFyACjq",
@@ -24528,17 +24543,6 @@
      "added": 0,
      "result": "Inspected 3 Dec 2026: 14 quoted spans in ready/banked post texts against landing pages (curl) and named sources; VA.gov PCAFC quotations re-read today (present). One correction: P-EVSK-1209 lower-cased the first letter of a quotation from the AARP/NAC Caregiving in the US 2025 report; now bracketed '[t]he highest dema…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T20:45Z",
-     "run": "cse_014eaiSdbX5hV6nhVdpEYTtT",
-     "key": "frontier-f524",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "Inspected 3 Dec 2026 (curl): all 71 URLs in the live sitemap.xml answer 200 with no redirect; each HTML page's rel=canonical equals its sitemap URL; the /guides/ index and the sitemap list the same guide URLs. Clean; nothing to fix. inspect-log line added.",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -31148,10 +31152,15 @@
      "evidence": "Keyword search of planner/frontier 3 Dec 2026: 'pre-suasion' appears in no question; S08 read Cialdini's principles (honest persuasion), not Pre-Suasion.",
      "output": "One change as a review PR, or 'not applied' with the rule that stops it (30-visitor rule).",
      "why": "The words right before the ask decide whether a ready family takes it.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T10:42Z",
      "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
-     "not_before_utc": "2026-12-04T06:00Z"
+     "not_before_utc": "2026-12-04T06:00Z",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T06:03Z",
+     "run": "cse_014eaiSeWDNF54YnvzpCaLdm",
+     "added": 0,
+     "result": "Read 4 Dec 2026: CREST Research article by Cialdini and Martin on pre-suasion (the one-two strategy, principles used only when honestly available) and search summaries of Pre-Suasion. Candidate: one visit-stage sentence before the tour checklist link on guides (never TOUR_ASK, the form, consent or privacy text). Not applied: PJ05 30-visitor rule; scoreboard 27 Nov-3 Dec 18 genuine visitors, 1 checklist open; a wording test, not a fault. Watch: reopens when a guide's checklist step reaches 30 genuine visitors. ops/strategy/F335-pre-suasion.md."
     },
     {
      "id": "F336",
