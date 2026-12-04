@@ -1866,7 +1866,7 @@ GUIDES = [
                    "nursing</strong> is licensed nursing care around the clock. "
                    "<strong>Short-term rehabilitation</strong> is therapy after a hospital "
                    "stay, measured in weeks, with going home as the goal."),
-        "sources": srcs("carescout", "msnf", "idph"),
+        "sources": srcs("carescout", "msnf", "idph", "mirf"),
         "body": [
             ("Assisted living", [
                 "<p>Hands-on help with the things that happen every day — bathing, "
@@ -1900,8 +1900,13 @@ GUIDES = [
             ("Short-term rehabilitation", [
                 "<p>Physical, occupational and speech therapy after illness, surgery or "
                 "a hospital stay. A stay measured in weeks, with going home as the goal. "
-                "It is delivered in a skilled nursing setting, which is why the two get "
-                "confused.</p>",
+                "It is often delivered in a skilled nursing setting, which is why the "
+                "two get confused. It can also be given in an inpatient rehabilitation "
+                "facility: Medicare.gov says Medicare Part A &ldquo;covers medically "
+                "necessary care you get in an inpatient rehabilitation facility or "
+                "unit&rdquo;. "
+                '<a href="/guides/rehab-hospital-or-nursing-home-rehab-medicare/">Rehab '
+                "hospital or nursing home rehab?</a> explains the difference.</p>",
                 "<p>This is the one Medicare may cover, under conditions. The schedule "
                 "and the limits are set out in "
                 '<a href="/guides/does-medicare-pay-for-senior-care/">Does Medicare pay '
