@@ -26,3 +26,23 @@ Joseph Gonzales
 - Updated 1 Dec 2026 by the ESCG worker (cse_014eaiSdo9a9aAZ9LgFyzQoY, fallback channels avenue): one sentence added. Read 1 Dec 2026 on the Illinois Department on Aging's Family and Caregiver Resource Centers page: North Shore Senior Center - Niles is the center for Evanston and Niles Townships, and North Shore Senior Center (Northfield) for Maine, New Trier and Northfield Townships; the live guide /guides/evanston-respite-care/ names the Niles center as the first call. No new link: the email keeps one link.
 
 - Updated 3 Dec 2026 by the ESCG worker (cse_014eaiSen4rNcMdnXbztr96W, frontier F212): one sentence added asking to be considered for NSSC's own list. Read 3 Dec 2026: NSSC's Support & Resources page links 'a list of community resources' (the PDF 'Helpful Websites for Family Members and Caregivers', file dated 2023, uploaded April 2025), which lists outside sites by topic (caregiving, benefits, health, legal information, including commercial sites); NSSC's 'Community Partner Program/Event Promotion Guidelines' (Oct 2025) accept partner events from 'community partners and collaborators' only, submitted 2 weeks ahead, no paper flyers, nothing that competes with NSSC's services. The email still carries one link. Not sent; for the operator.
+
+## Revised 4 Dec 2026 (F673): send this version instead, to the intake-team role address on NSSC's own Support & Resources page
+
+Why: NSSC's Support & Resources page (read 4 Dec 2026) says its care coordinators run Choices for Care screening for people considering nursing facility admission and publishes an intake-team role address; the 18 Nov note reached only the general address. Still this organization's one follow-up. Give it a new tag letter in place of [tag]. 146 words. Compose in Gmail's own window from the guide's address and check the sent copy (outreach-email-audit-2026-12-01.md). Test: a human reply, or 1 or more genuine visitors on the new tag, within 14 days; kill date 31 Dec 2026.
+
+Subject: Home care or assisted living: a free Illinois explainer
+
+Hello North Shore Senior Center intake team,
+
+Your Support & Resources page says your care coordinators screen people considering nursing facility admission under Choices for Care and explain their options.
+
+I wrote a free, sourced explainer for families at that point: Illinois costs for in-home care, adult day and assisted living, what Medicare and Illinois programs (including the Community Care Program) pay for, and the questions that decide it. It names no community.
+
+https://evanstonseniorcareguide.com/guides/home-care-or-assisted-living-illinois/?ref=[tag]
+
+My 18 November note reached your general address from another of my addresses, with a broken link. What do you give a family now when they ask where to start? One line tells me whether this fills a gap.
+
+Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+
+Joseph Gonzales
