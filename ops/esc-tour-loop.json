@@ -17313,8 +17313,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSegAf9EyefZ9M7HRWh",
-   "utc": "2026-12-04T18:26Z",
-   "since_utc": "2026-12-04T18:26Z"
+   "utc": "2026-12-04T18:28Z",
+   "since_utc": "2026-12-04T18:26Z",
+   "productive_min": 2
   },
   "monitor": {
    "last_utc": "2026-12-04T15:00Z"
@@ -23494,6 +23495,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T18:28Z",
+     "run": "cse_014eaiSegAf9EyefZ9M7HRWh",
+     "key": "frontier-f880",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "Read 4 Dec 2026: CDC STEADI feet and footwear fact sheet (full PDF), Evanston Foot & Ankle Clinic booking page, web results for podiatry in Evanston, Skokie, Wilmette, Glenview. Referrer class: drop (phone-only practices, no general address or resource list, as F844). Content: the falls guide lacks feet/footwear; sour…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-04T18:24Z",
      "run": "cse_014eaiSeVafkbjtx1qi9Vfx3",
      "key": "frontier-f879",
@@ -25129,17 +25141,6 @@
      "added": 0,
      "result": "4 Dec 2026: stathanasius.org 403/429 to curl and web fetch (bot check); saintathanasius.org is an Arlington MA parish; one web search found only directory listings, no parish ministry page. Own pages unreadable, so watch; reopens when the site can be read or a clergy-class email gets a reply.",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T08:41Z",
-     "run": "cse_014eaiScp4Mw4gGRyzX58PRw",
-     "key": "frontier-f734",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "4 Dec 2026: maindempstermile.com home, /about, /community-calendar, /classes-and-workshops read. Special Service Area listing only district businesses, their events and classes; no route for an outside resource; guide is not a district business. Drop, recorded in growth.json orgs; reopens with a resident resources pag…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -41019,6 +41020,23 @@
      "run": "cse_014eaiSeVafkbjtx1qi9Vfx3",
      "added": 0,
      "result": "Read 4 Dec 2026 (curl, 200): lincolnwoodil.org/450/55-Adult-Activities lists drop-in fitness, chair yoga, bingo and puzzle events at the Lincolnwood Community Center; no mailto link, no resource list and no submission route. F457 stays watch with the same reopening condition (an email route or a Niles Township reply)."
+    },
+    {
+     "id": "F880",
+     "priority": 3,
+     "lever": "referrers (PJ08)",
+     "question": "Are podiatry practices a referrer route to Evanston families at a falls or care decision: does an official falls-prevention source name foot care as a fall-risk factor, and do Evanston or North Shore podiatry practices publish a general address or patient-resource page?",
+     "evidence": "CDC STEADI materials on foot problems and falls, read today; the websites of podiatry practices in Evanston and nearby, read today.",
+     "output": "Organization records in growth.json orgs with fit and contact route, or drop with the reason.",
+     "why": "Podiatry appears once in ops/ (grep 4 Dec 2026); older adults see podiatrists every few weeks, and the live guide parent-keeps-falling-at-home-illinois has no referrer class pointing to it.",
+     "status": "explored",
+     "added_utc": "2026-12-04T18:27Z",
+     "added_by": "cse_014eaiSegAf9EyefZ9M7HRWh",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T18:28Z",
+     "run": "cse_014eaiSegAf9EyefZ9M7HRWh",
+     "added": 0,
+     "result": "Read 4 Dec 2026: CDC STEADI feet and footwear fact sheet (full PDF), Evanston Foot & Ankle Clinic booking page, web results for podiatry in Evanston, Skokie, Wilmette, Glenview. Referrer class: drop (phone-only practices, no general address or resource list, as F844). Content: the falls guide lacks feet/footwear; source is cdc.gov, not an allowed host; watch until cdc.gov is allowed or a medicare.gov/illinois.gov page says the same. Note: ops/strategy/F880-podiatry-falls-route.md"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
