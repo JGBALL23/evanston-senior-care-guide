@@ -14750,10 +14750,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-03T21:01Z",
-  "event": "Make controller: completion of cse_014eaiSbp7ok2f66vpxhXNvZ",
-  "picked": "none (no ready tasks)",
-  "why": "Worked: 6 frontier questions answered from their own sources (F532 act: Senior Connections handoff em-1209s prepared; F527, F533 drop; F531, F534, F535 watch); stopped: time; resume: next session continues study questions"
+  "utc": "2026-12-04T00:23Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "picked": "ACQ-543 done, ACQ-544 done, ACQ-545 done, ACQ-546 done, ACQ-547 done, ACQ-548 done, ACQ-549 done, ACQ-550 done, ACQ-551 done, ACQ-552 done, ACQ-553 done, ACQ-554 ready",
+  "why": "Worked: accuracy PR #173 (3 live Illinois guides brought to current HFS notices, all reader-verified); 6 study questions answered; stopped: context-full; resume: next session at once (ACQ-554 ready)"
  },
  "last_verified_action": "ACQ-552 done 2026-12-04T00:23Z: Live guide illinois-medicare-savings-program gains HFS 3757's sentence that Illinois places no estate claim for Medicare cost-sharing it paid, scoped and linke…",
  "last_stop": {
@@ -15663,28 +15663,88 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScTZ5XXpMqkfkYmgyp",
-   "utc": "2026-12-04T00:23Z",
-   "since_utc": "2026-12-03T23:57Z",
-   "productive_min": 11,
-   "deliverables": [
-    "verification:ops/reviews/live/illinois-nursing-home-preadmission-screening.md",
-    "verification:ops/reviews/live/illinois-nursing-home-preadmission-screening.md",
-    "verification:ops/reviews/live/illinois-nursing-home-preadmission-screening.md",
-    "verification:ops/reviews/live/illinois-nursing-home-preadmission-screening.md",
-    "verification:ops/reviews/live/illinois-supportive-living-program.md",
-    "verification:ops/reviews/live/illinois-nursing-home-preadmission-screening.md",
-    "verification:ops/reviews/live/illinois-supportive-living-program.md",
-    "correction:#173",
-    "correction:#173",
-    "verification:ops/reviews/live/illinois-medicare-savings-program.md",
-    "correction:#173"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScTZ5XXpMqkfkYmgyp",
+    "start_utc": "2026-12-03T23:57Z",
+    "end_utc": "2026-12-04T00:23Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: accuracy PR #173 (3 live Illinois guides brought to current HFS notices, all reader-verified); 6 study questions answered; stopped: context-full; resume: next session at once (ACQ-554 ready)",
+    "done": 11,
+    "changed": 16,
+    "tasks": "ACQ-543 done, ACQ-544 done, ACQ-545 done, ACQ-546 done, ACQ-547 done, ACQ-548 done, ACQ-549 done, ACQ-550 done, ACQ-551 done, ACQ-552 done, ACQ-553 done, ACQ-554 ready",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T03:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 11.7,
+    "budget_used_hours_7d": 22.3,
+    "productive_min": 11,
+    "deliverables": [
+     "verification:ops/reviews/live/illinois-nursing-home-preadmission-screening.md",
+     "verification:ops/reviews/live/illinois-nursing-home-preadmission-screening.md",
+     "verification:ops/reviews/live/illinois-nursing-home-preadmission-screening.md",
+     "verification:ops/reviews/live/illinois-nursing-home-preadmission-screening.md",
+     "verification:ops/reviews/live/illinois-supportive-living-program.md",
+     "verification:ops/reviews/live/illinois-nursing-home-preadmission-screening.md",
+     "verification:ops/reviews/live/illinois-supportive-living-program.md",
+     "correction:#173",
+     "correction:#173",
+     "verification:ops/reviews/live/illinois-medicare-savings-program.md",
+     "correction:#173"
+    ],
+    "stop_reason": "context-full",
+    "considered": "sweep channel-yield done (+0: every PJ03 slot to 16 Dec already has a ready text); INSPECT rota: no row past its interval (no new sends since 15:05Z 3 Dec, 0 tour requests in 3 days); frontier F568 act (AAR: visibility precondition on 3 post texts), F569 act (ACQ-543), F570 act (ACQ-545), F571 act (P-WIL-1208 no-sign-up line), F572 watch (FTC disclosure placement handed to supervising session), F573 act (ACQ-552); wedding-venue and estate-recovery questions rejected by the helper as too close to F340/F569; monitor not due until 04:44Z; package window opens 05:00Z; plan not due",
+    "resume_when": "now: ACQ-554 is ready and learning hours have room; Make starts the next session",
+    "sweep_due_left": [],
+    "sessions_24h": 29,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 6,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 3,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f573",
+      "frontier-f572",
+      "frontier-f571",
+      "frontier-f570",
+      "frontier-f569",
+      "frontier-f568"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "ready tasks: ACQ-554",
+     "learn: open questions until 6 are open (0 now), then study and apply",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSfEfm9MzbAfED8dBmW",
     "start_utc": "2026-12-03T21:03Z",
@@ -20855,140 +20915,12 @@
     "projects_stepped": 1,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScsJKwHeeCxwYHZ93E",
-    "start_utc": "2026-12-01T01:12Z",
-    "end_utc": "2026-12-01T01:23Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: ACQ-333 done (PR #121 assessment name, next step and sibling line; 6 January post texts banked; ACQ-334 queued; S14 folded into ACQ-331); stopped: no-worthwhile-work; resume: monitor 04:13Z, package cut 05:00Z, new Chicago day 06:00Z",
-    "done": 1,
-    "changed": 4,
-    "tasks": "ACQ-333 done; ACQ-334 added waiting_on_data; ACQ-331 updated",
-    "next": "no",
-    "wake_minutes": 140,
-    "next_due_utc": "2026-12-01T04:13Z",
-    "plan_due": false,
-    "saturated": [
-     "distribution",
-     "partnerships"
-    ],
-    "budget_used_hours_24h": 3.7,
-    "budget_used_hours_7d": 17.3,
-    "productive_min": 11,
-    "deliverables": [
-     "pr:#121; growth.json P-JAN-*; ACQ-334; ACQ-331"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ACQ-333 (the only ready task) done. Plan not due (saturated: distribution, partnerships). No sweep angle due (channel-yield waiting on Joseph). Backlog discovery resting until 12:42Z after 1 Dec 00:42Z exhausted it. Frontier: 0 open, 21 answered in 24h. Projects and project discovery not due. NEVER IDLE for Chicago 30 Nov: facebook next slot text due 3 Dec 15:00Z (PJ03); referrer Gmail drafts 2/2 used (06:13Z), 7 ready drafts await the operator; live-page PRs 3/3 used (#116-118); new pages 2/2 used (ff1259b, dcf1f5a); strategy lab 0 open questions; BUILD WHAT YOU FIND fixes 1/6 (#121), no other named fault parked. Monitor next 04:13Z. GSC payload read 2026-11-25T20:35Z already recorded.",
-    "resume_when": "monitor due 04:13Z; daily package cut window 05:00Z (include #121); Chicago 1 Dec from 06:00Z: ACQ-329, ACQ-331 (+S14 description), ACQ-334 at 06:45Z, ACQ-118 at 06:45Z",
-    "sweep_due_left": [],
-    "sessions_24h": 25,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScjrcCTfjh3YMCjQ7W",
-    "start_utc": "2026-12-01T00:40Z",
-    "end_utc": "2026-12-01T00:42Z",
-    "launch": "completion of cse_014eaiScuDv1EG1vhDfU1Vce",
-    "outcome": "Worked: 3 fallback avenues explored (search, channels, needs), 0 qualified; stopped: no-worthwhile-work; resume: 04:13Z monitor, 05:00Z package cut",
-    "done": 0,
-    "changed": 3,
-    "tasks": "-",
-    "next": "no",
-    "wake_minutes": 181,
-    "next_due_utc": "2026-12-01T04:13Z",
-    "plan_due": false,
-    "saturated": [
-     "distribution",
-     "partnerships"
-    ],
-    "budget_used_hours_24h": 3.7,
-    "budget_used_hours_7d": 17.1,
-    "productive_min": 3,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready: none (ACQ-322 package 05:00Z; ACQ-325/329/331/332 wait for 06:00Z daily caps: live pages 3/3, new pages 2/2; ACQ-118/238/243 wait on ilga.gov readability 06:45Z/15:00Z; ACQ-212 waits on #104 merge); monitor not due until 04:13Z; plan not due (distribution, partnerships saturated); sweep none due (channel-yield waiting on owner); frontier open 0 (21 answered in 24h); projects none due; project discovery not due; package cut window opens 05:00Z; operator prep: growth.json holds 7 email drafts and 5 post texts through 7 Dec, Gmail draft cap reached; fallback: search medicare-AL page (changed 28 Nov, measure first), channels realtor/lifelong-learning/library venues (all mapped or already…",
-    "resume_when": "monitor 2026-12-01T04:13Z; daily package cut 05:00Z (ACQ-322); daily caps reset 06:00Z (ACQ-325, ACQ-329, ACQ-331, ACQ-332); or a new Make Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 24,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 3,
-     "avenue_classes": [
-      "channels",
-      "needs",
-      "search"
-     ],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-01T00:42Z",
-      "run": "cse_014eaiScjrcCTfjh3YMCjQ7W",
-      "explorations": 3,
-      "avenue_classes": [
-       "channels",
-       "needs",
-       "search"
-      ],
-      "tasks_added": 0,
-      "skipped": null,
-      "rest_hours": 12
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-03T21:01Z",
-   "eligible_now": 2,
+   "written_utc": "2026-12-04T00:23Z",
+   "eligible_now": 3,
    "next_due": [
-    {
-     "utc": "2026-12-04T00:03Z",
-     "what": "sweep angle channel-yield"
-    },
     {
      "utc": "2026-12-04T03:00Z",
      "what": "ACQ-444"
@@ -21008,6 +20940,10 @@
     {
      "utc": "2026-12-04T05:00Z",
      "what": "daily package cut"
+    },
+    {
+     "utc": "2026-12-04T06:00Z",
+     "what": "ACQ-420"
     }
    ]
   },
