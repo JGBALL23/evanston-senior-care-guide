@@ -16467,9 +16467,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSb9izFDjZfC258t3TN",
-   "utc": "2026-12-04T02:54Z",
+   "utc": "2026-12-04T02:55Z",
    "since_utc": "2026-12-04T02:48Z",
-   "productive_min": 5
+   "productive_min": 6
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -22629,6 +22629,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T02:55Z",
+     "run": "cse_014eaiSb9izFDjZfC258t3TN",
+     "key": "frontier-f627",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 4 Dec 2026: ccrchicago.org home, mediation-services, programs-and-statistics (court, housing, youth, family/parenting; no elder or senior-housing program) -> DROP in growth.json orgs; mediationcouncilofillinois.org (no directory); mediate.com 403; one web search, no local elder mediator named. Private elder media…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-04T02:54Z",
      "run": "cse_014eaiSb9izFDjZfC258t3TN",
      "key": "frontier-f626",
@@ -24252,17 +24263,6 @@
      "candidates": 0,
      "added": 0,
      "result": "3 Dec 2026: mayoclinic.org home and two caregiver articles (assisted living; caregiver stress) answered 403; not retried another way; nothing read or applied. Reopen when the articles can be read. Note ops/strategy/F489-mayo-caregiver-pages.md.",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T20:11Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f488",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "3 Dec 2026: one web search found no evaluation or guide of block-captain or neighborhood-ambassador programs (results were unrelated older-adult health program reports, not opened); no Evanston/North Shore program page found. Nothing read or applied. Reopen when a neighbor-messenger program guide or evaluation can be …",
      "verdict": "watch"
     }
    ],
@@ -35809,9 +35809,14 @@
      "evidence": "'elder mediation' appears in no note or growth.json entry (grep 4 Dec 2026).",
      "output": "The note; each service with ACT, WATCH or DROP in growth.json orgs, or 'nothing to apply' with why.",
      "why": "Families who disagree about a parent's move often meet a mediator before they tour.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T02:52Z",
-     "added_by": "cse_014eaiSb9izFDjZfC258t3TN"
+     "added_by": "cse_014eaiSb9izFDjZfC258t3TN",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T02:55Z",
+     "run": "cse_014eaiSb9izFDjZfC258t3TN",
+     "added": 0,
+     "result": "Read 4 Dec 2026: ccrchicago.org home, mediation-services, programs-and-statistics (court, housing, youth, family/parenting; no elder or senior-housing program) -> DROP in growth.json orgs; mediationcouncilofillinois.org (no directory); mediate.com 403; one web search, no local elder mediator named. Private elder mediators watch until a directory is readable. Note ops/strategy/F627-elder-mediators.md"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
