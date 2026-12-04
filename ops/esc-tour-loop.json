@@ -16946,8 +16946,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScp4Mw4gGRyzX58PRw",
-   "utc": "2026-12-04T08:35Z",
-   "since_utc": "2026-12-04T08:35Z"
+   "utc": "2026-12-04T08:39Z",
+   "since_utc": "2026-12-04T08:35Z",
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
@@ -23273,6 +23274,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T08:39Z",
+     "run": "cse_014eaiScp4Mw4gGRyzX58PRw",
+     "key": "frontier-f731",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "4 Dec 2026: whitespark.ca Local Search Ranking Factors (Shaw, 6 Nov 2025) read in full: organic list and AI list. Dedicated page per service ranks 1st for local organic; memory care in Evanston is only a section (PJ06, #97). Decision rule written into PJ06 log for its measurement step (due 4 Dec 15:00Z, read ~9 Dec). …",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-04T08:34Z",
      "run": "cse_014eaiSaXRBdwHfzwqzFMN6j",
      "key": "frontier-f730",
@@ -24902,17 +24914,6 @@
      "added": 0,
      "result": "4 Dec 2026: read nsymca.org /senior-resources, /community-resources, /active-older-adults, /contact-us and mcgawymca.org home (curl). NSYMCA's Senior Resources list carries outside information pages (incl. a law firm's article) and points to housing/AL options; general front-desk address. Prepared em-1208y (planner of…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-04T01:52Z",
-     "run": "cse_014eaiSbXE3pjCqhHDVqXzMw",
-     "key": "frontier-f595",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "4 Dec 2026: read F287 (planners, 3 Dec) and one web search for Evanston CPA firms on elder care and tax: no North Shore CPA or planner publishes elder-care content or a resource list; ranking pages are national firm blogs and journals. A cold request class is barred by P5. Drop; reopen if a local firm publishes such a…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -38256,9 +38257,14 @@
      "evidence": "keyword search of ops/strategy, ops/research, ops/proposals and growth.json on 4 Dec 2026 finds 0 notes on this source. Addendum CLIENT ACQUISITION FIRST (3 Dec): no tour request, ~25 partner emails without a human reply; 2 Dec Make read: 2461 impressions, 8 clicks in 28 days.",
      "output": "Note in ops/strategy/; one applied change or a verdict with the reason.",
      "why": "0 notes on local search ranking factors; addendum item (3) LINKS from local sites; 8 clicks in 28 days.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T08:37Z",
-     "added_by": "cse_014eaiScp4Mw4gGRyzX58PRw"
+     "added_by": "cse_014eaiScp4Mw4gGRyzX58PRw",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T08:39Z",
+     "run": "cse_014eaiScp4Mw4gGRyzX58PRw",
+     "added": 0,
+     "result": "4 Dec 2026: whitespark.ca Local Search Ranking Factors (Shaw, 6 Nov 2025) read in full: organic list and AI list. Dedicated page per service ranks 1st for local organic; memory care in Evanston is only a section (PJ06, #97). Decision rule written into PJ06 log for its measurement step (due 4 Dec 15:00Z, read ~9 Dec). Link factors already targeted by PJ08; GBP/review/best-of factors excluded (no account, no ranking, no spend). Watch: reopens at PJ06 measurement."
     },
     {
      "id": "F732",
@@ -38646,6 +38652,11 @@
       "run": "cse_014eaiScmZ3tFCUaHmUKKC9k",
       "result": "Step (2) 'senior housing and independent living in Evanston': checked overlap first. The live independent-living-evanston guide's 'Looking in Evanston' section already covers listing-site pitfalls, Access Evanston transport help and the HACC income-restricted Evanston building, so a separate page would be a near-duplicate and fails the gate. Instead, improved the one stale line (a 2021 waitlist window): HACC pages read 29 Nov 2026 show no available units at the Evanston building, waitlists open periodically, alert sign-up exists. Reader-verified (14ebbfc), review PR #108. Also this session: #105 (nursing homes and rehab in Evanston), #106 (who to call in Evanston, with an operator post text P-EV-WTC), #107 (fast-appeal observation section), referrer list on drafts (31 orgs) with the first professional-referrer email draft (em-1129b).",
       "stage": "build"
+     },
+     {
+      "utc": "2026-12-04T08:55Z",
+      "run": "cse_014eaiScp4Mw4gGRyzX58PRw",
+      "result": "F731 (Whitespark Local Search Ranking Factors 2026, read 4 Dec): dedicated page per service ranks first for local organic. Decision rule for the measurement step: if the read covering 14+ days after #97 shows no Evanston memory-care or dementia query for /assisted-living-evanston/, next step is a dedicated Evanston memory-care page as a review PR against main, not another section. ops/strategy/F731-whitespark-local-ranking-factors.md"
      }
     ],
     "lens": "objectives",
