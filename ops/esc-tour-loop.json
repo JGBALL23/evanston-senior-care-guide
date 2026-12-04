@@ -16372,17 +16372,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScqYQfqtZNFzfK5ufy",
-   "utc": "2026-12-04T01:22Z",
+   "utc": "2026-12-04T01:24Z",
    "since_utc": "2026-12-04T01:10Z",
-   "productive_min": 8,
+   "productive_min": 9,
    "deliverables": [
     "project:PJ08 build",
     "audit:ops/reviews/live/illinois-medicaid-pending-nursing-home.md"
-   ],
-   "current": {
-    "what": "explore:frontier:F577",
-    "since_utc": "2026-12-04T01:22Z"
-   }
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -22410,6 +22406,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-04T01:24Z",
+     "run": "cse_014eaiScqYQfqtZNFzfK5ufy",
+     "key": "frontier-f578",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 7,
+     "added": 0,
+     "result": "4 Dec 2026: ALCA Find an Expert, 60201 within 10 miles (Playwright): 7 firms within 5 miles, 6 list Placement; 5 not in our records; Gmail and hash dup check clear. Applied: list ops/research/care-managers-alca-60201-2026-12-04.md (organizations only) with the order for proposals after a reply; FOR THE OPERATOR: Optio…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-04T01:21Z",
      "run": "cse_014eaiScqYQfqtZNFzfK5ufy",
      "key": "frontier-f576",
@@ -24040,17 +24047,6 @@
      "added": 1,
      "result": "3 Dec 2026: read nextstepincare.org (home with a 'caring for someone in a [setting] moving to ...' chooser; For Health Care Providers; What Do I Need: staff and family versions of one assessment; When Short Term Turns into Long Term). Our F357 block already sorts by family question; it lacks the rehab-to-long-stay tra…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T19:21Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f433",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "3 Dec 2026: read the Steelcase Q&A with Oldenburg (his words) and the Project for Public Spaces page quoting his definition and characteristics; book chapter excerpt PDF (Macaulay CUNY) 403, not retried. Board rules for Evanston's shared places already answered: F204 (EPL boards for nonprofits only; no ads by individu…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -34749,6 +34745,23 @@
      "status": "open",
      "added_utc": "2026-12-04T01:22Z",
      "added_by": "cse_014eaiScqYQfqtZNFzfK5ufy"
+    },
+    {
+     "id": "F578",
+     "priority": 3,
+     "lever": "company: Aging Life Care Association di…",
+     "question": "LEARN. COMPANY (a professional association's public member directory as a referrer list, second case after NASMM): read the Aging Life Care Association's 'Find an Aging Life Care Expert' results within 10 miles of 60201. Which care-management firms near Evanston list 'Placement' among their services, and which are not yet in our records? Build the list for the care-manager class.",
+     "evidence": "F576 (4 Dec): NASMM's directory published routes the firms' own sites hid. Care-manager class: three proposals prepared (Northshore Eldercare em-1129d, Options for Aging, ACE), none sent (holds: link defect, site down), so no reply can have come. aginglifecare.org Find an Expert is a zip-code search (read 4 Dec 2026).",
+     "output": "A list of care-management firms in ops/research/ (organizations only, no personal names or addresses in the public repo), and what it changes for the class.",
+     "why": "Care managers who do placement advise families on where a parent moves: the highest-intent referrer there is.",
+     "status": "explored",
+     "added_utc": "2026-12-04T01:24Z",
+     "added_by": "cse_014eaiScqYQfqtZNFzfK5ufy",
+     "verdict": "act",
+     "explored_utc": "2026-12-04T01:24Z",
+     "run": "cse_014eaiScqYQfqtZNFzfK5ufy",
+     "added": 0,
+     "result": "4 Dec 2026: ALCA Find an Expert, 60201 within 10 miles (Playwright): 7 firms within 5 miles, 6 list Placement; 5 not in our records; Gmail and hash dup check clear. Applied: list ops/research/care-managers-alca-60201-2026-12-04.md (organizations only) with the order for proposals after a reply; FOR THE OPERATOR: Options for Aging hold (link defect) is cleared by the Gmail-window practice. No new text: class limit. Note ops/strategy/F578-aging-life-care-directory.md."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
