@@ -1130,25 +1130,6 @@
    "priority": 2,
    "found_utc": "2026-12-04T11:17Z",
    "note": "4 Dec 2026 (cse_014eaiScnpCojct6EnJRuXbJ): the 4 Dec Chicago-day live-page improvements are used (#180, #183, #186); work it from 5 Dec 06:00Z."
-  },
-  {
-   "id": "ACQ-614",
-   "task": "Publish batch: port parent-losing-sight-medicare-va-illinois (publish-ready after corrections, Corrections verified) from drafts to a new review pull request against main",
-   "workstream": "publish",
-   "lane": "publish",
-   "source": "plan",
-   "key": "publish-batch:20261204-1",
-   "evidence": "ops/reviews/parent-losing-sight-medicare-va-illinois.md (counts line, verdict publish-ready after corrections, Corrections verified 4 Dec 2026); no open publish batch (#169 merged in package #168 on 4 Dec; #90 superseded)",
-   "expected_tour_acquisition_value": "guides live on the site sooner; enters the 5 Dec package as one merge",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR 'Publish batch: 1 guides' open against main with the build, every suite and the quotation checker passing; controller/package/batch set",
-   "priority": 1,
-   "score": 6.0,
-   "status": "ready",
-   "found_utc": "2026-12-04T18:10Z"
   }
  ],
  "completed": [
@@ -16369,6 +16350,33 @@
    },
    "done_utc": "2026-12-04T18:10Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-614",
+   "task": "Publish batch: port parent-losing-sight-medicare-va-illinois (publish-ready after corrections, Corrections verified) from drafts to a new review pull request against main",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "plan",
+   "key": "publish-batch:20261204-1",
+   "evidence": "ops/reviews/parent-losing-sight-medicare-va-illinois.md (counts line, verdict publish-ready after corrections, Corrections verified 4 Dec 2026); no open publish batch (#169 merged in package #168 on 4 Dec; #90 superseded)",
+   "expected_tour_acquisition_value": "guides live on the site sooner; enters the 5 Dec package as one merge",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR 'Publish batch: 1 guides' open against main with the build, every suite and the quotation checker passing; controller/package/batch set",
+   "priority": 1,
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-12-04T18:10Z",
+   "result": "Opened review PR #187 'Publish batch: 1 guides' from claude/publish-batch-20261204-1 (head afe0627, cut from main): ported parent-losing-sight-medicare-va-illinois (GUIDES dict, CARDS, 11 SRC, RELATED entry; named from the equipment and falls guides, each replaced link keeps 5 inbound). Main's check-guides.js caps descriptions at 160 characters, so the description was shortened to 155 (text removed only) on the batch and on drafts (9888e8b). Build clean; test.js 768/768; check-guides.js 5719/0; test_paying_nav 373/373; every tools suite passes; direct_inquiry_consistency 29/29; citations: 2 dead already on main (truleeevanston.com 403), none from this page; mobile nav not run (websockets); quotecheck 20/20. controller/package/batch = 187; enters the 5 Dec package cut. Never merged.",
+   "lesson": "Drafts' check-guides.js lacks main's 160-character description gate and the RELATED inbound rule: check both before porting.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "#187"
+   },
+   "done_utc": "2026-12-04T18:17Z",
+   "minutes": 6
   }
  ],
  "blocked": [],
@@ -16379,7 +16387,7 @@
   "picked": "none",
   "why": "Worked: 2 study blocks (F866 Braun watch, F867 Kendal drop), 0 tasks; nothing else due. stopped: no-worthwhile-work; resume: 18:02Z sweeps publish-ready/asset-gaps"
  },
- "last_verified_action": "ACQ-613 done 2026-12-04T18:10Z: Independent reader (second agent in cse_014eaiSeRAWa1xaXeybm4JHM, fresh context) re-read every sentence changed by drafts 26fbc10 against its source: quotechec…",
+ "last_verified_action": "ACQ-614 done 2026-12-04T18:17Z: Opened review PR #187 'Publish batch: 1 guides' from claude/publish-batch-20261204-1 (head afe0627, cut from main): ported parent-losing-sight-medicare-va-illi…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -17305,14 +17313,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeRAWa1xaXeybm4JHM",
-   "utc": "2026-12-04T18:10Z",
+   "utc": "2026-12-04T18:17Z",
    "since_utc": "2026-12-04T17:57Z",
-   "productive_min": 11,
+   "productive_min": 17,
    "deliverables": [
     "guide:drafts 1f24ac2",
     "review_packet:ops/reviews/parent-losing-sight-medicare-va-illinois.md",
     "correction:drafts 26fbc10",
-    "verification:ops/reviews/parent-losing-sight-medicare-va-illinois.md"
+    "verification:ops/reviews/parent-losing-sight-medicare-va-illinois.md",
+    "publish_pr:#187"
    ]
   },
   "monitor": {
@@ -22857,7 +22866,7 @@
     179,
     180
    ],
-   "batch": 169,
+   "batch": 187,
    "accuracy": 173,
    "out": [],
    "excluded": [],
@@ -22956,7 +22965,9 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [],
+    "open_prs": [
+     187
+    ],
     "owner_open": 1,
     "cooldown_until_utc": "2026-12-04T20:00Z",
     "last_planned_utc": "2026-12-04T08:00Z",
