@@ -15417,6 +15417,42 @@
    },
    "done_utc": "2026-12-04T01:08Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-581",
+   "task": "Accuracy audit of live guide illinois-medicaid-pending-nursing-home under the review rules (scope rule included)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "audit:illinois-medicaid-pending-nursing-home",
+   "priority": 2,
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "evidence": "Never audited since publishing (no ops/reviews/live/illinois-medicaid-pending-nursing-home.md on 4 Dec 2026); the guide carries a dated rule change (January 2027 retroactive coverage) that families act on, and it is the landing page of the shipped elder-law emails (ElderSmart, 3 Dec).",
+   "expected_tour_acquisition_value": "a wrong deadline or eligibility rule on a page referrers were sent to would cost their trust; a holding page keeps the referral channel credible",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/live/illinois-medicaid-pending-nursing-home.md ending 'Verdict: holds' or listing each correction with its source sentence",
+   "score": 4.5,
+   "status": "done",
+   "found_utc": "2026-12-04T01:15Z",
+   "result": "Audited the live guide illinois-medicaid-pending-nursing-home on 4 Dec 2026: quotation checker 21/21 FOUND; re-read the Auditor General's July 2025 PDF (45/60/90-day deadlines, sample of 50 from 2023 applications, 11 = 22% late, 41-day average, second 30-day extension), the HFS 27 Nov 2023 notice (Provisional Eligibility since 2018), the HFS federal-changes FAQ (retroactive coverage 3 to 2 months from 1 Jan 2027, all Illinois Medicaid customers), the HFS LTC client page and the Department on Aging residents' rights brochure (discharge notice, 10-day appeal, 1-800-252-8966). 9 claims scope-checked, 0 scope defects, 0 corrections. Verdict: holds. Packet ops/reviews/live/illinois-medicaid-pending-nursing-home.md.",
+   "verdicts": [
+    "holds"
+   ],
+   "sources": [
+    "auditor.illinois.gov 25-Medicaid-LTC-Eligibility-Perf-Full.pdf",
+    "hfs.illinois.gov notice.prn231127a",
+    "hfs.illinois.gov faqshowwillfedchimpactmedicaid",
+    "hfs.illinois.gov medicalclients/ltc",
+    "ilaging.illinois.gov ltc-resrights.pdf"
+   ],
+   "deliverable": {
+    "type": "audit",
+    "ref": "ops/reviews/live/illinois-medicaid-pending-nursing-home.md"
+   },
+   "done_utc": "2026-12-04T01:16Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -15427,7 +15463,7 @@
   "picked": "ACQ-554..563 done (MSP additions and reader checks); ACQ-564..566,569,570,572,573,575,580 done (planner review, corrections, verifies); ACQ-567,568,571,574,576..579 done (levels and cost guide corrections and verifies); audit:levels-of-senior-care-explained rejected by the gate (same key as ACQ-160), handled as ACQ-567",
   "why": "Worked: PR #173 gained 5 verified commits on 3 guides (MSP apply routes, levels-of-care rehab setting, cost-guide Supportive Living scope); new planner printable PR #174 built, reviewed and verified; stopped: context-full; resume: next session at once (PJ08 offers, backlog discovery)"
  },
- "last_verified_action": "ACQ-580 done 2026-12-04T01:08Z: Reader agent (this session) checked 79cde5b and 1d5e099: 'any excess savings count too' matches the HFS Resident Fact Sheet ('all excess resources will be coun…",
+ "last_verified_action": "ACQ-581 done 2026-12-04T01:16Z: Audited the live guide illinois-medicaid-pending-nursing-home on 4 Dec 2026: quotation checker 21/21 FOUND; re-read the Auditor General's July 2025 PDF (45/60/…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -16336,11 +16372,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScqYQfqtZNFzfK5ufy",
-   "utc": "2026-12-04T01:14Z",
+   "utc": "2026-12-04T01:16Z",
    "since_utc": "2026-12-04T01:10Z",
-   "productive_min": 4,
+   "productive_min": 6,
    "deliverables": [
-    "project:PJ08 build"
+    "project:PJ08 build",
+    "audit:ops/reviews/live/illinois-medicaid-pending-nursing-home.md"
    ]
   },
   "monitor": {
@@ -22369,6 +22406,36 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-04T01:16Z",
+     "run": "cse_014eaiScqYQfqtZNFzfK5ufy",
+     "key": "quality-audit-illinois-medicaid-pending-nursing-home",
+     "avenue": "quality",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "4 Dec 2026: chose the never-audited live guide carrying a dated rule (1 Jan 2027 retroactive change) and linked from shipped elder-law emails; queued and worked ACQ-581: 21/21 quotations found, 9 claims scope-checked against the Auditor General PDF, HFS notice, HFS federal-changes FAQ, HFS LTC page and Department on A…"
+    },
+    {
+     "utc": "2026-12-04T01:14Z",
+     "run": "cse_014eaiScqYQfqtZNFzfK5ufy",
+     "key": "search-gsc-2dec-local-and-buyer-gaps",
+     "avenue": "search",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "4 Dec 2026: read cloud.json scoreboard.search_console_queries (Make read 2 Dec, period 2-29 Nov, top 40) and main's build-guides.py slugs (72 guides) and drafts DEMAND.md. Only local query with 3+ impressions: 'assisted living cost evanston il' (14 impr., pos. 74.2), already worked by ACQ-444 (ops/research/local-inten…"
+    },
+    {
+     "utc": "2026-12-04T01:14Z",
+     "run": "cse_014eaiScqYQfqtZNFzfK5ufy",
+     "key": "channels-north-shore-home-care-estate-sales-family-services",
+     "avenue": "channels",
+     "lane": null,
+     "candidates": 9,
+     "added": 0,
+     "result": "4 Dec 2026, read this session: homecare-aid.com (home, /service-areas/), organizingoptions.com (home, /contact/), sophiasestatesales.com (home, /contact), bluemoonestatesales.com/chicago-north-shore (home, /contact-us/), jcfs.org, familyservicecenter.org; Home Instead, Right at Home, Homewatch, SYNERGY, Visiting Angel…"
+    },
+    {
      "utc": "2026-12-04T00:22Z",
      "run": "cse_014eaiScTZ5XXpMqkfkYmgyp",
      "key": "frontier-f573",
@@ -23980,39 +24047,6 @@
      "added": 1,
      "result": "3 Dec 2026: read ageoptions.org/resources/trualta/ (curl: free sign-up at ageoptions-caregivers.com, 5-minute lessons, topics, Care Companions groups) and the public landing page of ageoptions-caregivers.com (Playwright, no account: free 'through local partnerships', AgeOptions as suburban Cook AAA; events, learning, …",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T19:16Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f429",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 1,
-     "result": "3 Dec 2026: read CNBC (22 Nov 2022) for Guidara's quoted TED-talk sentences (listen to the people around us; 'one size fits one'; the hot dog for one table); book and TED transcript not read. Thank-you pattern (F367) already starts from the specific thing a referrer did; first-reply-to-tour-request template answers on…",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T19:15Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f428",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "3 Dec 2026: read littlefreelibrary.org help pages (rules; inappropriate books; donating). A box is 'a free book-sharing box'; guidance: 'Instead of a messy collection of handouts and brochures promoting almost anything, try limiting pamphlets to recruitment for tutoring or reading programs'; stewards are private peopl…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T19:14Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f427",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "3 Dec 2026: danpink.com (home, /books/to-sell-is-human/) answered 403 to curl; not retried another way; his 2013 'Email Pitch' post not read. The Carnegie Mellon subject-line study found only in second-hand accounts that disagree; not used. Checked the 8 ready emails' subject lines: all name one concrete free item and…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
