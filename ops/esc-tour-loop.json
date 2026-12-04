@@ -16403,10 +16403,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T19:42Z",
-  "event": "Make controller: completion of cse_014eaiScTLRi5nHMUKXiURaY",
+  "utc": "2026-12-04T19:45Z",
+  "event": "Make controller: completion of cse_014eaiSd1TDdDTmoGaxNTKFB",
   "picked": "none",
-  "why": "Worked: publish lane planned +0; 6 study questions F900-F905 (2 watch, 1 watch with new referrer class D-stephen-ministry, 3 drop, +0 tasks); stopped: no-worthwhile-work; resume: backlog discovery 23:31Z, package cut 05:00Z"
+  "why": "Worked: tour-request and inbox check clean (0 tour requests, 0 org replies); no study opened (957 answered, 148 in 24h with 0 tasks); stopped: study-saturated; resume: backlog discovery 23:31Z, package cut 05:00Z"
  },
  "last_verified_action": "ACQ-614 done 2026-12-04T18:17Z: Opened review PR #187 'Publish batch: 1 guides' from claude/publish-batch-20261204-1 (head afe0627, cut from main): ported parent-losing-sight-medicare-va-illi…",
  "last_stop": {
@@ -17365,14 +17365,65 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbPGKjgiVReYq2Vryy",
-   "utc": "2026-12-04T19:43Z",
-   "since_utc": "2026-12-04T19:43Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-04T15:00Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbPGKjgiVReYq2Vryy",
+    "start_utc": "2026-12-04T19:43Z",
+    "end_utc": "2026-12-04T19:45Z",
+    "launch": "completion of cse_014eaiSd1TDdDTmoGaxNTKFB",
+    "outcome": "Worked: tour-request and inbox check clean (0 tour requests, 0 org replies); no study opened (957 answered, 148 in 24h with 0 tasks); stopped: study-saturated; resume: backlog discovery 23:31Z, package cut 05:00Z",
+    "done": 0,
+    "changed": 0,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-04T23:31Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 15.0,
+    "budget_used_hours_7d": 19.1,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "study-saturated",
+    "considered": "ready: none; monitor not due (03:00Z 5 Dec); package cut done today (next 05:00Z); plan not due; sweep.due empty; fallback resting to 23:31Z; projects and project discovery none due; frontier open 0. Inspection rota: no row past its interval (all checked 1-4 Dec). Partners: growth.json orgs 76 with 98 ready items waiting on the operator; elder law, move managers, home care, hospice, discharge, care managers, clergy and municipal routes already answered (F566-F844, pj08 research of 2-4 Dec). Did not open new study questions: 148 answers in 24h added 0 tasks; more would be padding, which the owner forbids. Note for supervisor: frontier refill keeps eligible=1, so sessions chain every few minu…",
+    "resume_when": "backlog discovery 23:31Z; monitor 03:00Z 5 Dec; package cut 05:00Z 5 Dec; ACQ-615 06:00Z; operator ships waiting emails/posts; a merge of PR #183",
+    "sweep_due_left": [],
+    "sessions_24h": 72,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSd1TDdDTmoGaxNTKFB",
     "start_utc": "2026-12-04T19:34Z",
@@ -22600,92 +22651,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbmDfvsNvz8nFdjTGV",
-    "start_utc": "2026-12-03T09:07Z",
-    "end_utc": "2026-12-03T09:44Z",
-    "launch": "completion of cse_014eaiSbJiEERrLNmhbrTeCx",
-    "outcome": "Worked: PR #165 Medicare guide local link, PR #166 move-in steps guide (reader-verified), live audit holds, package #159 recut twice",
-    "done": 7,
-    "changed": 14,
-    "tasks": "ACQ-483 done, ACQ-484 waiting_on_owner, ACQ-485 done, ACQ-393 done, ACQ-486 done, ACQ-487 done, ACQ-488 done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-03T15:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 7.5,
-    "budget_used_hours_7d": 18.3,
-    "productive_min": 12,
-    "deliverables": [
-     "pr:#165",
-     "audit:ops/reviews/live/home-care-or-assisted-living-illinois.md",
-     "review_packet:ops/reviews/how-long-to-move-into-assisted-living-illinois.md",
-     "verification:ops/reviews/how-long-to-move-into-assisted-living-illinois.md",
-     "verification:ops/reviews/how-long-to-move-into-assisted-living-illinois.md",
-     "guide:#166"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Inspection rota: no row past interval; no new sends since 3 Dec 02:26Z (Gmail in:sent). Frontier: opened F273-F278 and answered all six (F274 act -> ACQ-483 PR #165; F273 watch -> ACQ-484 waits on a citation-host decision for consumerfinance.gov/hud.gov; F275 watch, same as F34; F276 watch, note for the sell-the-house guide; F277 drop, no active North Shore home-sharing program; F278 drop, already applied). Plan: search +0 (cooling to 5 Dec 09:18Z); build, publish, demand, technical lanes cooling. Fallback: frontier, quality (audit of home-care-or-assisted-living-illinois holds, ACQ-485), needs (move-in stage; ilga.gov now readable, so ACQ-393 reopened and built as PR #166, three reader rounds, Corrections verified). Other ilga-blocked tasks: none left. Live-page slots for 3-4 Dec are full (ACQ-455). Package #159 recut twice (#165, #166) before 10:30Z. Not done: six new L questions were not opened before closing; the next session opens them first (NEVER IDLE).",
-    "resume_when": "At once (NEXT yes): open six L questions and answer them; 15:00Z ACQ-076 and a project step; 17:03Z monitor; 4 Dec 05:00Z package cut; Joseph's merge of package #159 (11 PRs); the supervisor's answer on the consumerfinance.gov/hud.gov host (ACQ-484) and alz.org (ACQ-396).",
-    "sweep_due_left": [],
-    "sessions_24h": 22,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 8,
-     "avenue_classes": [
-      "frontier",
-      "needs",
-      "quality"
-     ],
-     "tasks_added": 3,
-     "concluded": {
-      "utc": "2026-12-03T09:44Z",
-      "run": "cse_014eaiSbmDfvsNvz8nFdjTGV",
-      "explorations": 8,
-      "avenue_classes": [
-       "frontier",
-       "needs",
-       "quality"
-      ],
-      "tasks_added": 3,
-      "skipped": null,
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f278",
-      "frontier-f277",
-      "frontier-f276",
-      "frontier-f275",
-      "frontier-f273",
-      "frontier-f274"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T19:42Z",
+   "written_utc": "2026-12-04T19:45Z",
    "eligible_now": 1,
    "next_due": [
     {
@@ -22747,7 +22716,7 @@
    "merged_utc": "2026-12-04T09:47Z",
    "merge_sha": "209f38e60"
   },
-  "next_discovery": "Next: backlog discovery 23:31Z, monitor 03:00Z, package cut 05:00Z 5 Dec, planner cooldowns from 05:44Z. Waiting on the operator to send 21 ready emails and 21 post texts, and on the merge of batch #187. D-stephen-ministry reopens when ready_stock_hold lifts.",
+  "next_discovery": "Backlog discovery at 23:31Z, monitor 03:00Z and the package cut at 05:00Z 5 Dec come due next; ACQ-598 waits on PR #183, ACQ-513/516/517/520 on citation-host answers, 98 ready items on the operator.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
