@@ -12,7 +12,7 @@ Subject: A free Illinois comparison for families weighing home care or assisted 
 
 Hello Maine Township team,
 
-When a resident's family is deciding between more help at home and a move to assisted living, this may help: a free, sourced comparison for Illinois with median costs of in-home care, adult day and assisted living, what Medicare does and does not pay for, and the questions that usually decide it.
+Holiday visits are one time a family first sees that a parent needs more help. When a resident's family is then deciding between more help at home and a move to assisted living, this may help: a free, sourced comparison for Illinois with median costs of in-home care, adult day and assisted living, what Medicare does and does not pay for, and the questions that usually decide it.
 
 https://evanstonseniorcareguide.com/guides/home-care-or-assisted-living-illinois/?ref=em-1209m
 

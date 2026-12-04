@@ -12,7 +12,7 @@ Subject: A free tour checklist for families choosing where a parent moves
 
 Hello Dwelling Spaces + Places team,
 
-You meet families in the weeks a parent's move is decided. Many of them are still comparing places: what assisted living, memory care and skilled nursing each provide, and what to ask on a visit. I wrote a free, sourced guide to the levels of care; the same site has a one-page tour checklist to print (licensing and the latest state inspection, every fee in writing, what happens when needs change):
+You meet families in the weeks a parent's move is decided, and holiday visits are one time that decision starts. Many of them are still comparing places: what assisted living, memory care and skilled nursing each provide, and what to ask on a visit. I wrote a free, sourced guide to the levels of care; the same site has a one-page tour checklist to print (licensing and the latest state inspection, every fee in writing, what happens when needs change):
 
 https://evanstonseniorcareguide.com/guides/levels-of-senior-care-explained/?ref=em-1204d
 

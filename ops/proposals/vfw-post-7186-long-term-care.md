@@ -12,7 +12,7 @@ Subject: For your Long Term Care links: two plain-language VA caregiver pages
 
 Hello Post 7186,
 
-Your Benefits & Assistance page lists long-term care links for veterans' families. Two free pages may be useful next to them for families in Evanston and the North Shore:
+Your Benefits & Assistance page lists long-term care links for veterans' families. Holiday visits are one time families first see that an older veteran needs more help. For the weeks after, two free pages may be useful next to them for families in Evanston and the North Shore:
 
 - How VA's two family caregiver programs differ, and which one pays a monthly stipend, with VA's eligibility rules quoted from VA.gov: https://evanstonseniorcareguide.com/guides/va-caregiver-support-program/?ref=em-1203v
 - VA nursing home and respite care, explained for families: https://evanstonseniorcareguide.com/guides/va-nursing-home-and-respite-care/?ref=em-1203v

@@ -14,7 +14,7 @@ Subject: A free one-page "who to call" sheet for your Senior Adult Ministry
 
 Hello Evanston Church of God,
 
-Your Senior Adult Ministry is often where a family first says a parent needs more help. When someone asks you where to start, you can hand them one free page with the right public office for their situation, from City Senior Services and the Illinois Senior HelpLine to the Adult Protective Services hotline and the long-term care ombudsman, each number checked on the office's own page. Here is that page, ready to print:
+Your Senior Adult Ministry is often where a family first says a parent needs more help, and holiday visits are one time families first notice it. When someone asks you where to start, you can hand them one free page with the right public office for their situation, from City Senior Services and the Illinois Senior HelpLine to the Adult Protective Services hotline and the long-term care ombudsman, each number checked on the office's own page. Here is that page, ready to print:
 
 https://evanstonseniorcareguide.com/downloads/evanston-who-to-call.pdf?ref=em-1204e
 

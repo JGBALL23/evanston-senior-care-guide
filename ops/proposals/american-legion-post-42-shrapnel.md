@@ -11,7 +11,7 @@ Subject: For The Shrapnel or your Service Officer: two VA caregiver pages for fa
 
 Hello Post 42,
 
-I saw that you brought the Thanksgiving dinner back for the Lovell veterans this year. Families of older veterans in Evanston often ask how VA can help a family caregiver, or when VA nursing home and respite care apply. I keep two free, plain-language pages on exactly that, with every rule quoted from VA.gov:
+I saw that you brought the Thanksgiving dinner back for the Lovell veterans this year. Your January Shrapnel comes out just after holiday visits, which are one time families first see that an older veteran needs more help. Families of older veterans in Evanston often ask how VA can help a family caregiver, or when VA nursing home and respite care apply. I keep two free, plain-language pages on exactly that, with every rule quoted from VA.gov:
 
 - VA's two family caregiver programs, and which one pays a stipend: https://evanstonseniorcareguide.com/guides/va-caregiver-support-program/?ref=em-1203g
 - VA nursing home and respite care: https://evanstonseniorcareguide.com/guides/va-nursing-home-and-respite-care/?ref=em-1203g
