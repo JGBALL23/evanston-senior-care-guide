@@ -16336,8 +16336,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScqYQfqtZNFzfK5ufy",
-   "utc": "2026-12-04T01:10Z",
-   "since_utc": "2026-12-04T01:10Z"
+   "utc": "2026-12-04T01:14Z",
+   "since_utc": "2026-12-04T01:10Z",
+   "productive_min": 4,
+   "deliverables": [
+    "project:PJ08 build"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -35017,7 +35021,7 @@
     "metric": "Replies and placements after an offer of the sheet; downloads of the sheet; genuine visitors and tour-form views with a referrer tag.",
     "why": "30 Nov 2026 (corrected 00:24Z; each item re-read in the records). By the scoreboard 11 referral emails sent since 18 Nov (the operator's action log holds 13 completed email actions, one of them to a local publication), 0 replies from an organization, 0 placements (ops/cloud.json scoreboard.totals and outside_links). By the records the emails asked organizations to list the guide and linked its home page (ops/state.json outreach.tags; ops/cloud.json outside_links.method); nothing in the records shows an offer of something an office can hand to a family. On 25 Nov the operator held the one allowed follow-up: \"no new content since 18 Nov that would add something useful (a bare reminder would be spam); revisit when a new verified resource ships\" (ops/state.json, P-OUT-FOLLOWUP). The who-to-call page (pull request #106, not yet live when this was written) is the content for such a sheet. The owner on 29 Nov: \"how about other stuff that focuses on getting us tours\". Supervisor's judgment, NOT evidence: an office passes on a printed sheet of local numbers more readily than it adds a link. The kill rule tests it.",
     "plan": "1. A one-page printable of the who-to-call page: the same numbers, each with its source and the date checked, and the standard disclosure line; offered the way the tour checklist is offered. 2. A short page for professionals: what the guide is, the two printables, the disclosure. 3. Follow-up drafts that offer the sheet, through the operator and within his limits. 4. Measure replies, downloads and tagged visitors.",
-    "next_step": "Prepare planner offers now (email proposals for the operator, not_before set after the 4 Dec package merge) to North Shore referrers with published general addresses: care managers, elder law and estate attorneys, home care, hospice, clergy, move managers; duplicate check in Gmail in:sent and state.json first",
+    "next_step": "After the 4 Dec package merge and the planner PDF answering 200: watch em-1205h and the 11 earlier offers for replies or tagged visits; next offers only to a class under its limit or after a reply.",
     "kill_when": "By 31 Dec 2026: 20 offers of the sheet made and no reply, no placement and no tagged visitor.",
     "id": "PJ08",
     "status": "active",
@@ -35084,10 +35088,16 @@
       "run": "cse_014eaiSf9B7NQcPM8ttPchyx",
       "result": "4 Dec 2026 (cse_014eaiSf9B7NQcPM8ttPchyx), second step. The planner printable (PR #174) went through review and three correction rounds by fresh reader agents in this session: review of 7442fb0 (27 claims, 4 scope defects, publish-ready after corrections), then 7ff0bcf (one Supportive Living line reopened), a82a92c (share of cost reopened), 1f2e968 and 79cde5b/1d5e099 (Corrections verified). Packet ops/reviews/planner-sheet.md. Two defects the reader found on live guides were corrected on accuracy PR #173 and verified: levels-of-senior-care-explained (inpatient rehabilitation facilities) and assisted-living-cost-illinois (Supportive Living eligibility and share of cost). PR #174 is mergeable and verified, ready for the 4 Dec package cut. Next: after its merge and once /downloads/senior-living-planner.pdf answers 200 live, prepare planner offers to North Shore referrers (care managers, elder law and estate attorneys, home care, hospice, clergy, move managers) with published general addresses, per ops/research/pj08-north-shore-pool-2026-12-04.md.",
       "stage": "build"
+     },
+     {
+      "utc": "2026-12-04T01:14Z",
+      "run": "cse_014eaiScqYQfqtZNFzfK5ufy",
+      "result": "4 Dec 2026 (cse_014eaiScqYQfqtZNFzfK5ufy). Planner offers, first pass: prepared one email proposal offering the planner printable (PR #174) to Home Care Powered by AUAF, Lincolnwood (homecare-aid.com read 4 Dec: general address, serves Evanston, Skokie, Lincolnwood, Niles, Morton Grove; in-home care as an alternative to assisted living): ops/proposals/auaf-home-care-planner.md, growth.json item em-1205h, not before 5 Dec and only once /downloads/senior-living-planner.pdf answers 200 (404 on 4 Dec before the merge). Duplicate check clear (Gmail in:sent, state.json, growth.json). Checked and dropped with reasons: Organizing Options (Canadian, form only), Sophia's and Blue Moon estate sales (weak fit or no route), JCFS and Family Service Center Northfield (no older-adult service on their pages); five home care franchises refused automated reads or showed no address. ops/research/pj08-north-shore-pool-2026-12-04b.md. Class limits now at three for care managers, elder law and home care with no reply. Kill count 5 offers prepared, 0 replies.",
+      "stage": "build"
      }
     ],
-    "updated_utc": "2026-12-04T01:08Z",
-    "not_before_utc": null,
+    "updated_utc": "2026-12-04T01:14Z",
+    "not_before_utc": "2026-12-05T15:00Z",
     "priority": 1
    },
    {
