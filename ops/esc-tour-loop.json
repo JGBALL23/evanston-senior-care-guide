@@ -1211,19 +1211,34 @@
    "found_utc": "2026-12-04T00:06Z"
   },
   {
-   "id": "ACQ-547",
-   "task": "Verify the corrections to illinois-nursing-home-preadmission-screening (commit d7331b6 on claude/accuracy-20261204, every sentence changed since main) by an independent reader",
+   "id": "ACQ-548",
+   "task": "Verify the corrections to illinois-nursing-home-preadmission-screening (commit 4feb219 on claude/accuracy-20261204, every sentence changed since main) by an independent reader",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:illinois-nursing-home-preadmission-screening:d7331b6",
+   "key": "verify-live:illinois-nursing-home-preadmission-screening:4feb219",
    "priority": 1,
-   "evidence": "reader of 60c02b5 found the edits unstaged; edits in d7331b6",
+   "evidence": "reader of d7331b6 reopened one scope point; fix in 4feb219",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-04T00:10Z"
+   "found_utc": "2026-12-04T00:13Z"
+  },
+  {
+   "id": "ACQ-549",
+   "task": "Verify the addition to illinois-supportive-living-program (commit c943b35 on claude/accuracy-20261204) by an independent reader",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-supportive-living-program:c943b35",
+   "priority": 1,
+   "evidence": "ACQ-545 commit c943b35 (HFS notice prn260508a of 8 May 2026)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-04T00:13Z"
   }
  ],
  "completed": [
@@ -14576,6 +14591,28 @@
     "ref": "ops/reviews/live/illinois-nursing-home-preadmission-screening.md"
    },
    "done_utc": "2026-12-04T00:10Z"
+  },
+  {
+   "id": "ACQ-547",
+   "task": "Verify the corrections to illinois-nursing-home-preadmission-screening (commit d7331b6 on claude/accuracy-20261204, every sentence changed since main) by an independent reader",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-nursing-home-preadmission-screening:d7331b6",
+   "priority": 1,
+   "evidence": "reader of 60c02b5 found the edits unstaged; edits in d7331b6",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-04T00:10Z",
+   "result": "Third independent reader checked d7331b6: 10/10 quotations FOUND; every earlier correction and both additions verified; one new scope defect (the Level I 'no exceptions' rule narrowed to in-state applicants and out-of-state advice implying Level I might not apply). Fixed in 4feb219 with the reader's corrected sentences; final check queued.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-nursing-home-preadmission-screening.md"
+   },
+   "done_utc": "2026-12-04T00:13Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -14586,7 +14623,7 @@
   "picked": "none (no ready tasks)",
   "why": "Worked: 6 frontier questions answered from their own sources (F532 act: Senior Connections handoff em-1209s prepared; F527, F533 drop; F531, F534, F535 watch); stopped: time; resume: next session continues study questions"
  },
- "last_verified_action": "ACQ-546 done 2026-12-04T00:10Z: Second independent reader (agent, fresh context) checked 60c02b5 and found it held only the deletion of .ilga-bundle.pem: the page edits had not been staged. A…",
+ "last_verified_action": "ACQ-547 done 2026-12-04T00:13Z: Third independent reader checked d7331b6: 10/10 quotations FOUND; every earlier correction and both additions verified; one new scope defect (the Level I 'no e…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -15495,14 +15532,11 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScTZ5XXpMqkfkYmgyp",
-   "utc": "2026-12-04T00:10Z",
+   "utc": "2026-12-04T00:13Z",
    "since_utc": "2026-12-03T23:57Z",
-   "productive_min": 3,
-   "current": {
-    "what": "ACQ-545",
-    "since_utc": "2026-12-04T00:10Z"
-   },
+   "productive_min": 6,
    "deliverables": [
+    "verification:ops/reviews/live/illinois-nursing-home-preadmission-screening.md",
     "verification:ops/reviews/live/illinois-nursing-home-preadmission-screening.md",
     "verification:ops/reviews/live/illinois-nursing-home-preadmission-screening.md"
    ]
