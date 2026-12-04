@@ -614,7 +614,22 @@
    "created_utc": "2026-11-18T16:28Z"
   }
  ],
- "limits": [],
+ "limits": [
+  {
+   "id": "ready_stock_hold",
+   "added_utc": "2026-12-04T09:12Z",
+   "by": "ESCG worker F757",
+   "rule": "While 15 or more email drafts are ready, add no new email draft or roster proposal; inspect what went out (INSPECT.md I07, I03) and build pages instead. Lift when ready drops below 15 or on 11 Dec 2026, whichever is first, and record the days of stock then.",
+   "measured": {
+    "email_draft_ready": 32,
+    "post_text_ready": 20,
+    "post_text_banked": 12,
+    "emails_shipped_from_list": 11,
+    "oldest_ready": "2026-11-28"
+   },
+   "why": "ops/strategy/F757-meadows-leverage-points.md: the stock is about six days of sends; more drafts only age."
+  }
+ ],
  "brief": {
   "date_chicago": "2026-11-30",
   "ready": "7 email drafts for the operator (5 from 30 Nov: Morton Grove and North Shore Senior Center follow-ups, Evanston RoundTable, City of Evanston Senior Services, Edgewater Village; 2 from 1 Dec: Evanston RoundTable, Options for Aging); 5 post texts (P-EV-WTC 2 Dec, needs the who-to-call page live: #106 enters the 1 Dec package; P-EVSK-1202-HOL 2 Dec; P-1203-OEP 3 Dec; P-EDG-1205-B 5 Dec; P-LF-1207-B 7 Dec)",
