@@ -16403,10 +16403,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T18:25Z",
-  "event": "Make controller: completion of cse_014eaiSeRAWa1xaXeybm4JHM",
-  "picked": "none",
-  "why": "Worked: 6 local-channel checks (Ridgeville PD, Chandler-Newberger, Golf, Music Institute, Baha'i HoW drop; Lincolnwood 55+ stays watch). stopped: no-worthwhile-work; resume: draft-review 19:50Z, planner 20:00Z, or merge of #183/#187"
+  "utc": "2026-12-04T18:33Z",
+  "event": "Make controller: completion of cse_014eaiSeVafkbjtx1qi9Vfx3",
+  "picked": "ACQ-615 waiting_on_data (from 5 Dec 06:00Z)",
+  "why": "Worked: falls guide feet/footwear gap found (F880) and queued as ACQ-615 with IDPH + Medicare foot-care sources; 6 questions answered. stopped: no-worthwhile-work; resume: draft-review 19:50Z, planner 20:00Z"
  },
  "last_verified_action": "ACQ-614 done 2026-12-04T18:17Z: Opened review PR #187 'Publish batch: 1 guides' from claude/publish-batch-20261204-1 (head afe0627, cut from main): ported parent-losing-sight-medicare-va-illi…",
  "last_stop": {
@@ -17333,15 +17333,74 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSegAf9EyefZ9M7HRWh",
-   "utc": "2026-12-04T18:33Z",
-   "since_utc": "2026-12-04T18:26Z",
-   "productive_min": 5
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-04T15:00Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSegAf9EyefZ9M7HRWh",
+    "start_utc": "2026-12-04T18:26Z",
+    "end_utc": "2026-12-04T18:33Z",
+    "launch": "completion of cse_014eaiSeVafkbjtx1qi9Vfx3",
+    "outcome": "Worked: falls guide feet/footwear gap found (F880) and queued as ACQ-615 with IDPH + Medicare foot-care sources; 6 questions answered. stopped: no-worthwhile-work; resume: draft-review 19:50Z, planner 20:00Z",
+    "done": 0,
+    "changed": 6,
+    "tasks": "ACQ-615 waiting_on_data (from 5 Dec 06:00Z)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T19:50Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 15.7,
+    "budget_used_hours_7d": 20.6,
+    "productive_min": 5,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready 0; package cut done today (next 5 Dec 05:00Z); monitor not due (last 15:00Z); no sweep due (draft-review 19:50Z); planner cooling to 20:00Z; fallback resting to 23:31Z; projects none due; INSPECT rota all within interval (I07/I01/I04/I08/I09 done 4 Dec, tour path and Google rows 3 Dec, calendar 1 Dec); frontier: F880 podiatry referrer class drop, falls-guide feet line act via ACQ-615; F881 Kenilworth churches/village still unreadable, watch; F882 PCUSA care toolkit, nothing to apply (bulletin item exists, class waits for reply); F883 Medicare foot-care scope added to ACQ-615; F884 falls-guide inbound links meet rule, drop; F885 cdc.gov host decision not recurring, drop. Live-page limi…",
+    "resume_when": "draft-review angle 19:50Z, planner cooldown end 20:00Z, a merge of #183/#187, ACQ-615 from 5 Dec 06:00Z, package cut 5 Dec 05:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 66,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 6,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f885",
+      "frontier-f884",
+      "frontier-f883",
+      "frontier-f882",
+      "frontier-f881",
+      "frontier-f880"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeVafkbjtx1qi9Vfx3",
     "start_utc": "2026-12-04T18:21Z",
@@ -22669,97 +22728,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSduWK9vACKtGJNxG5o",
-    "start_utc": "2026-12-03T06:16Z",
-    "end_utc": "2026-12-03T06:45Z",
-    "launch": "completion of cse_014eaiSen4rNcMdnXbztr96W",
-    "outcome": "Worked: PR #161 (who-to-call caregiver, emergency-bill and Premise Alert lines) and #162 (home health agency choice) built, reader-verified after 3 scope fixes, added to package #159; frontier F235-F240 answered, 3 tasks queued for 4 Dec slots",
-    "done": 6,
-    "changed": 14,
-    "tasks": "ACQ-418 done, ACQ-419 done, ACQ-459 done, ACQ-460 done, ACQ-461 done, ACQ-462 done, ACQ-463 done, ACQ-466 done, ACQ-467 done, ACQ-464 waiting (4 Dec slot), ACQ-465 waiting, ACQ-468 waiting",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-03T07:57Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 5.9,
-    "budget_used_hours_7d": 17.1,
-    "productive_min": 11,
-    "deliverables": [
-     "verification:ops/reviews/live/evanston-who-to-call.md",
-     "verification:ops/reviews/live/medicare-home-health-care.md",
-     "verification:ops/reviews/live/evanston-who-to-call.md",
-     "verification:ops/reviews/live/medicare-home-health-care.md",
-     "verification:ops/reviews/live/evanston-who-to-call.md",
-     "verification:ops/reviews/live/medicare-home-health-care.md",
-     "pr:162",
-     "verification:ops/reviews/live/evanston-who-to-call.md",
-     "pr:161"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready tasks ACQ-418/419 done with 6 reader rounds; package third cut done (#159 head a7ac545); frontier F235 drop, F236 act, F237 act, F238 act, F239 watch, F240 act (list now empty); plan distribution 0 (19 post texts ready, 6 banked), plan build 0 (every Search Console query maps to a live guide); sweeps asset-gaps (same evidence as build plan), publish-ready (no drafts packet newly qualified; publish cooling to 07:57Z), search-console (no read newer than 2 Dec); fallback search and needs explored 03:02Z with 0 added on the same evidence; live-page slots for 3 Dec used (ACQ-417/418/419)",
-    "resume_when": "2026-12-04T06:00Z live-page slots for ACQ-464, ACQ-465, ACQ-468; earlier: sweep draft-review 07:57Z, demand-questions 08:58Z, or Joseph's merge of #159",
-    "sweep_due_left": [
-     "asset-gaps",
-     "publish-ready",
-     "search-console"
-    ],
-    "sessions_24h": 20,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 6,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 3,
-     "concluded": {
-      "utc": "2026-12-03T06:45Z",
-      "run": "cse_014eaiSduWK9vACKtGJNxG5o",
-      "explorations": 6,
-      "avenue_classes": [
-       "frontier"
-      ],
-      "tasks_added": 3,
-      "skipped": "search and needs avenues were explored at 03:02Z today with 0 added on the same Search Console read and public-question sources, no new evidence since; channels hold 19 ready post texts and 10 email …",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f240",
-      "frontier-f239",
-      "frontier-f238",
-      "frontier-f237",
-      "frontier-f236",
-      "frontier-f235"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "planning: conversion",
-     "sweep angles: asset-gaps, publish-ready, search-console",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T18:25Z",
+   "written_utc": "2026-12-04T18:33Z",
    "eligible_now": 1,
    "next_due": [
     {
@@ -22821,7 +22793,7 @@
    "merged_utc": "2026-12-04T09:47Z",
    "merge_sha": "209f38e60"
   },
-  "next_discovery": "Next: sweep angles publish-ready and asset-gaps at 18:02Z, planner cooldown ends 18:04Z, backlog discovery 23:31Z, ACQ-076 VA rate recheck 5 Dec 15:00Z, package cut 5 Dec 05:00Z; PJ06 measurement at the next Make Search Console read. Waiting on Joseph: decision A (fallback phone number) and the ONLY YOU items.",
+  "next_discovery": "Next: draft-review sweep 19:50Z, planner 20:00Z, backlog discovery 23:31Z, package cut 5 Dec 05:00Z; ACQ-615 (falls guide feet/shoes, IDPH + Medicare foot-care) from 5 Dec 06:00Z. Waiting on Joseph/supervisor: merges of #183 and #187, citation-host answers (ACQ-513/516/517/520), decision A (phone number).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
