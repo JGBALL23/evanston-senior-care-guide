@@ -17179,9 +17179,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdQ4zf1rnAzbkWzmUF",
-   "utc": "2026-12-04T17:06Z",
+   "utc": "2026-12-04T17:08Z",
    "since_utc": "2026-12-04T17:05Z",
-   "productive_min": 1
+   "productive_min": 2
   },
   "monitor": {
    "last_utc": "2026-12-04T15:00Z"
@@ -23486,6 +23486,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T17:08Z",
+     "run": "cse_014eaiSdQ4zf1rnAzbkWzmUF",
+     "key": "frontier-f867",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 4 Dec 2026: kendalathome.org home page and /in-home-consultation (curl; form fields load by script, not read; /resources/estate-planning gave no text). Path: seminar and video before asking, an advisor-facing line, what-to-expect before the form. Each already applied or noted (L02, S20, F357, F287, F633, F373). N…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-04T17:06Z",
      "run": "cse_014eaiSdQ4zf1rnAzbkWzmUF",
      "key": "frontier-f866",
@@ -25121,17 +25132,6 @@
      "added": 0,
      "result": "4 Dec 2026: delwebb.com Chicago 55+ page read (named consultants, talk-or-text hours, virtual or in-person appointment, 'Request an Appointment' plus 'Request Info' forms, blanket auto-dial consent) and compared with our live independent-living-evanston (assessment that collects nothing, direct tour request, 'How a re…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T08:23Z",
-     "run": "cse_014eaiSdWi7HHnNZwQi3Y3H2",
-     "key": "frontier-f721",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 3,
-     "added": 0,
-     "result": "4 Dec 2026: web search for 55+ choirs; soundsgoodchoir.org Good Memories, Locations, FAQs and Contact pages read. Sounds Good! runs a free dementia-friendly Good Memories choir in Evanston for people with memory concerns and their care partners, with a published general inbox. Applied: proposal em-1211g (dementia-eval…",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -40790,6 +40790,23 @@
      "run": "cse_014eaiSdQ4zf1rnAzbkWzmUF",
      "added": 0,
      "result": "Read 4 Dec 2026: joshbraun.com/principles (whole page) and episode pages /busy/, /thoughts-on-ghosting/ (summaries only, audio not played). Principle 08 (ask, don't convince) is already embodied in the F672 advice-ask arm of PJ08, mid-test until each arm has eight sends (judged 31 Dec 2026); a fourth arm would split unjudged arms. Note ops/strategy/F866-josh-braun-principles.md. Watch: reopen at the 31 Dec judgment."
+    },
+    {
+     "id": "F867",
+     "priority": 3,
+     "lever": "buyer: life plan decision path",
+     "question": "STUDY (company, new: Kendal at Home, a continuing-care-at-home program). Walk its own site from the home page to the request for a first conversation as a healthy older adult weighing a life plan would: what does it offer before asking, what does it promise about the first meeting, and does any step change how our tour request or our pages for the independent living and life plan decision read?",
+     "evidence": "kendalathome.org home page and /in-home-consultation, read this session; ops/strategy/L02-what-happens-next.md; the live tour section.",
+     "output": "One change to a page or post, or watch/drop with the rule or note that already covers it.",
+     "why": "Addendum CLIENT ACQUISITION FIRST (2) BUYER: life plan and independent living decisions; Kendal not yet read in ops/strategy.",
+     "status": "explored",
+     "added_utc": "2026-12-04T17:08Z",
+     "added_by": "cse_014eaiSdQ4zf1rnAzbkWzmUF",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T17:08Z",
+     "run": "cse_014eaiSdQ4zf1rnAzbkWzmUF",
+     "added": 0,
+     "result": "Read 4 Dec 2026: kendalathome.org home page and /in-home-consultation (curl; form fields load by script, not read; /resources/estate-planning gave no text). Path: seminar and video before asking, an advisor-facing line, what-to-expect before the form. Each already applied or noted (L02, S20, F357, F287, F633, F373). Nothing new to apply. Note ops/strategy/F867-kendal-at-home-path.md."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
