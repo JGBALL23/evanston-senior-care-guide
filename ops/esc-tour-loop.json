@@ -17046,9 +17046,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdeccYrbwzQERki5ME",
-   "utc": "2026-12-04T10:36Z",
+   "utc": "2026-12-04T10:37Z",
    "since_utc": "2026-12-04T10:32Z",
-   "productive_min": 1
+   "productive_min": 2
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
@@ -23331,6 +23331,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T10:37Z",
+     "run": "cse_014eaiSdeccYrbwzQERki5ME",
+     "key": "frontier-f792",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 4 Dec 2026: admissions.northwestern.edu /visit/, /visit/visit-campus/, /faqs/visiting-campus/. Mechanisms: several ways in (online, ambassadors), interest-shaped tours with stated length, full logistics FAQ. Not applied: the tour section's logistics are Westminster Place's (no promises for it); the generic remote…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-04T10:36Z",
      "run": "cse_014eaiSdeccYrbwzQERki5ME",
      "key": "frontier-f791",
@@ -24963,17 +24974,6 @@
      "added": 0,
      "result": "4 Dec 2026: caring.com Evanston independent living page refused automated reads (curl 403 CloudFront block; web fetch 403). Not read, nothing inferred. Watch: reopens when a browser read is possible. Note ops/strategy/F653-caring-com-evanston-il.md.",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T05:03Z",
-     "run": "cse_014eaiSbzNCU4h1EHNg7tydV",
-     "key": "frontier-f654",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "4 Dec 2026: read every built page on main (72, at 8bf3790): one image (header logo, alt empty beside the site name: decorative, correct), 15 inline SVGs all aria-hidden or role=img, 0 images without alt. Holds; nothing to fix. Note ops/strategy/F654-image-alt-text.md.",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -39354,9 +39354,14 @@
      "evidence": "keyword search of planner/frontier/questions (842 questions) on 4 Dec 2026 finds 0 mentions of this source. Addendum of 4 Dec (CLIENT ACQUISITION FIRST): 5 search clicks in 28 days, ~25 partner emails with no human reply, no tour request.",
      "output": "note in ops/strategy; one applied change (post text, proposal or small review PR) or watch with the rule that stops it",
      "why": "LEARN.md names campus visits as a model business; no tour request yet.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T10:35Z",
-     "added_by": "cse_014eaiSdeccYrbwzQERki5ME"
+     "added_by": "cse_014eaiSdeccYrbwzQERki5ME",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T10:37Z",
+     "run": "cse_014eaiSdeccYrbwzQERki5ME",
+     "added": 0,
+     "result": "Read 4 Dec 2026: admissions.northwestern.edu /visit/, /visit/visit-campus/, /faqs/visiting-campus/. Mechanisms: several ways in (online, ambassadors), interest-shaped tours with stated length, full logistics FAQ. Not applied: the tour section's logistics are Westminster Place's (no promises for it); the generic remote-visit tip fits moving-parent-to-illinois-from-another-state, which has no Search Console impressions. Reopens on impressions for that guide or an out-of-state family question. Note ops/strategy/F792-northwestern-visit-path.md."
     },
     {
      "id": "F793",

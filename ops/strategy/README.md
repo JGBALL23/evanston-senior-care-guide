@@ -329,3 +329,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F783 (4 Dec 2026): Alignable; drop (account-gated, paid reach, no honest reciprocal referral).
 - F784 (4 Dec 2026): Chet Holmes stadium pitch; act: em-1208x opening leads with the three-hotlines fact.
 - F791 Penelope Burk, donor-centered stewardship (4 Dec 2026): act; Note 1b of the referrer thank-you pattern now reports the count before the ask.
+- F792 Northwestern undergraduate visit path (4 Dec 2026): watch; mechanisms fit only the tour section (not ours) or a guide with no impressions.
