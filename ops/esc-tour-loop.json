@@ -1132,22 +1132,22 @@
    "note": "4 Dec 2026 (cse_014eaiScnpCojct6EnJRuXbJ): the 4 Dec Chicago-day live-page improvements are used (#180, #183, #186); work it from 5 Dec 06:00Z."
   },
   {
-   "id": "ACQ-611",
-   "task": "Review parent-losing-sight-medicare-va-illinois under the review rules",
+   "id": "ACQ-613",
+   "task": "Verify the corrections to parent-losing-sight-medicare-va-illinois",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:parent-losing-sight-medicare-va-illinois",
-   "evidence": "build commit drafts 1f24ac2 (ACQ-610, cse_014eaiSeRAWa1xaXeybm4JHM)",
+   "key": "verify:parent-losing-sight-medicare-va-illinois:26fbc10",
+   "evidence": "drafts 26fbc10 (ACQ-612)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/parent-losing-sight-medicare-va-illinois.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "priority": 1,
    "impact": 3,
    "confidence": 4,
-   "effort": 2,
+   "effort": 1,
    "status": "ready",
-   "found_utc": "2026-12-04T18:03Z"
+   "found_utc": "2026-12-04T18:09Z"
   }
  ],
  "completed": [
@@ -16294,6 +16294,55 @@
    },
    "done_utc": "2026-12-04T18:03Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-611",
+   "task": "Review parent-losing-sight-medicare-va-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:parent-losing-sight-medicare-va-illinois",
+   "evidence": "build commit drafts 1f24ac2 (ACQ-610, cse_014eaiSeRAWa1xaXeybm4JHM)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/parent-losing-sight-medicare-va-illinois.md with its counts and verdict",
+   "priority": 1,
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "status": "done",
+   "found_utc": "2026-12-04T18:03Z",
+   "result": "Independent reader (agent in cse_014eaiSeRAWa1xaXeybm4JHM) reviewed parent-losing-sight-medicare-va-illinois at drafts 1f24ac2: 21 quotations checked, 21 claims scope-checked, 2 scope defects (short-answer routine-exam sentence without Original Medicare/MA scope; cataract coverage missing 'depending on where you live'), 3 corrections required (plus 'may cover' for macular degeneration in the short answer), 4 recommended additions. Verdict: publish-ready after corrections.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/parent-losing-sight-medicare-va-illinois.md"
+   },
+   "done_utc": "2026-12-04T18:07Z"
+  },
+  {
+   "id": "ACQ-612",
+   "task": "Apply every correction and recommended addition in ops/reviews/parent-losing-sight-medicare-va-illinois.md to the drafts page in one commit",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:parent-losing-sight-medicare-va-illinois:1f24ac2",
+   "evidence": "review packet ops/reviews/parent-losing-sight-medicare-va-illinois.md (C1-C3, R1-R4), 4 Dec 2026",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one drafts commit applying C1-C3 and R1-R4 with the five checks passing and every quotation FOUND; 'Corrections applied' line in the packet; verify task queued",
+   "priority": 1,
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "status": "done",
+   "found_utc": "2026-12-04T18:07Z",
+   "result": "Applied C1-C3 and R1-R4 from the review packet to parent-losing-sight-medicare-va-illinois in one drafts commit 26fbc10: short answer scoped to Original Medicare with the Medicare Advantage route, 'may cover' for macular degeneration, cataract coverage 'depending on where you live', Medicare health plans as another way to get Part B (new source medicare.gov what-medicare-health-plans-cover, read 4 Dec 2026), VA eye care conditional on qualifying for VA health care, how to find the VIST coordinator, cataract cost split. Build, test.js 669/669, check-guides.js 3962/0, citations 184 resolve, mobile nav skipped (websockets), quotecheck 20/20 FOUND.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "drafts 26fbc10"
+   },
+   "done_utc": "2026-12-04T18:09Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -16304,7 +16353,7 @@
   "picked": "none",
   "why": "Worked: 2 study blocks (F866 Braun watch, F867 Kendal drop), 0 tasks; nothing else due. stopped: no-worthwhile-work; resume: 18:02Z sweeps publish-ready/asset-gaps"
  },
- "last_verified_action": "ACQ-610 done 2026-12-04T18:03Z: Built guide parent-losing-sight-medicare-va-illinois on drafts (1f24ac2) from the DEMAND.md Open topic of 3 Dec (open over 30 h, not written by the 4 Dec routi…",
+ "last_verified_action": "ACQ-612 done 2026-12-04T18:09Z: Applied C1-C3 and R1-R4 from the review packet to parent-losing-sight-medicare-va-illinois in one drafts commit 26fbc10: short answer scoped to Original Medica…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -17230,11 +17279,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeRAWa1xaXeybm4JHM",
-   "utc": "2026-12-04T18:05Z",
+   "utc": "2026-12-04T18:09Z",
    "since_utc": "2026-12-04T17:57Z",
-   "productive_min": 6,
+   "productive_min": 8,
    "deliverables": [
-    "guide:drafts 1f24ac2"
+    "guide:drafts 1f24ac2",
+    "review_packet:ops/reviews/parent-losing-sight-medicare-va-illinois.md",
+    "correction:drafts 26fbc10"
    ]
   },
   "monitor": {
