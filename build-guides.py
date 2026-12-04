@@ -191,6 +191,10 @@ SRC = {
     # income and HACC the rest). Its October 2021 waitlist for that building
     # was online only and open three days. HACC's November 2023 senior notice
     # was dropped after the fact-check: it covers no Evanston building.
+    "idor_tax_relief": ('Illinois Department of Revenue \u2014 Property Tax Relief: '
+                        'Homestead Exemptions, PTELL, and Senior Citizens Real Estate '
+                        'Tax Deferral Program',
+                        'https://tax.illinois.gov/localgovernments/property/taxrelief.html'),
     "nita_fares": ('Northern Illinois Transit Authority \u2014 free and reduced fare '
                    'programs',
                    'https://nita.illinois.gov/riders/free-and-reduced-fare-programs'),
@@ -2715,7 +2719,8 @@ GUIDES = [
         # 2026-11-06: "mcosts" replaced by Medicare's long-term care page,
         # which is the one that says Medicare does not pay for it.
         "sources": srcs("idph_al_div", "medicare_ltc", "carescout", "nita_fares",
-                        "evanston_access", "hacc_evanston", "hacc_waitlist_2021", "hacc_home"),
+                        "evanston_access", "hacc_evanston", "hacc_waitlist_2021", "hacc_home",
+                        "idor_tax_relief"),
         "body": [
             ("What you are actually buying", [
                 "<p>Three things, and it helps to price them separately.</p>"
@@ -2775,7 +2780,38 @@ GUIDES = [
                 "insurance; independent living is housing. Medicare does not pay "
                 "for assisted living either. The everyday personal help it provides "
                 "is long-term care, and Medicare doesn&rsquo;t pay for long-term "
-                "care.</p>"
+                "care.</p>",
+                # 2026-12-04, ESCG worker ACQ-583 (F614): families weigh the fee
+                # against what the house costs now; communities' own sites lead
+                # with that comparison. No figure is added here, so the page's
+                # dated footnote stays true; the two quotations are from the
+                # Illinois Department of Revenue page read 4 Dec 2026.
+                "<p><strong>Set it beside what the house costs now.</strong> A "
+                "monthly fee looks large next to a paid-off mortgage, and small "
+                "next to everything the house quietly costs. Before comparing, "
+                "write down a year of the current home&rsquo;s own bills:</p>"
+                '<ul class="res__list">'
+                "<li>Property tax and home insurance.</li>"
+                "<li>Repairs and upkeep: the roof, the furnace, the gutters, "
+                "the lawn and the snow.</li>"
+                "<li>Utilities, and any help already paid for: cleaning, a "
+                "handyman, rides.</li>"
+                "<li>What the car costs, if the move would let it go.</li></ul>",
+                "<p>Check the tax line before you count it. The Illinois "
+                "Department of Revenue describes two exemptions for older "
+                "homeowners that are easy to miss: the Senior Citizens Homestead "
+                "Exemption, a yearly reduction in a home&rsquo;s equalized assessed value, "
+                "and the Low-income Senior Citizens Assessment Freeze Homestead "
+                "Exemption, which holds the home&rsquo;s assessed value at a base "
+                "year for owners within its household income limit. The age and "
+                "income rules are on that page. Neither is automatic in Cook "
+                "County: for the first, the Department says &ldquo;In Cook County, "
+                "an application must be filed annually with the Cook County "
+                "Assessor's Office&rdquo;, and the freeze is applied for "
+                "each year on its own form. The freeze is not a cap on the bill: "
+                "&ldquo;The tax bill may still increase if any tax rates are "
+                "increased or if improvements are added that increase the value "
+                "of the property.&rdquo;</p>"
             ]),
             ("Two ways to go from here", [
                 "<p>Neither is required to finish reading. One asks for "
