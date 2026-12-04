@@ -1130,24 +1130,6 @@
    "priority": 2,
    "found_utc": "2026-12-04T11:17Z",
    "note": "4 Dec 2026 (cse_014eaiScnpCojct6EnJRuXbJ): the 4 Dec Chicago-day live-page improvements are used (#180, #183, #186); work it from 5 Dec 06:00Z."
-  },
-  {
-   "id": "ACQ-613",
-   "task": "Verify the corrections to parent-losing-sight-medicare-va-illinois",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:parent-losing-sight-medicare-va-illinois:26fbc10",
-   "evidence": "drafts 26fbc10 (ACQ-612)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "priority": 1,
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "status": "ready",
-   "found_utc": "2026-12-04T18:09Z"
   }
  ],
  "completed": [
@@ -16343,6 +16325,31 @@
    },
    "done_utc": "2026-12-04T18:09Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-613",
+   "task": "Verify the corrections to parent-losing-sight-medicare-va-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:parent-losing-sight-medicare-va-illinois:26fbc10",
+   "evidence": "drafts 26fbc10 (ACQ-612)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "priority": 1,
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-04T18:09Z",
+   "result": "Independent reader (second agent in cse_014eaiSeRAWa1xaXeybm4JHM, fresh context) re-read every sentence changed by drafts 26fbc10 against its source: quotecheck 20/20 FOUND, 11 pages readable, six pages fetched for scope, no scope defects; packet line 'Corrections verified' added. The page now qualifies for packaging (publish-ready after corrections, with Corrections verified).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/parent-losing-sight-medicare-va-illinois.md"
+   },
+   "done_utc": "2026-12-04T18:10Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -16353,7 +16360,7 @@
   "picked": "none",
   "why": "Worked: 2 study blocks (F866 Braun watch, F867 Kendal drop), 0 tasks; nothing else due. stopped: no-worthwhile-work; resume: 18:02Z sweeps publish-ready/asset-gaps"
  },
- "last_verified_action": "ACQ-612 done 2026-12-04T18:09Z: Applied C1-C3 and R1-R4 from the review packet to parent-losing-sight-medicare-va-illinois in one drafts commit 26fbc10: short answer scoped to Original Medica…",
+ "last_verified_action": "ACQ-613 done 2026-12-04T18:10Z: Independent reader (second agent in cse_014eaiSeRAWa1xaXeybm4JHM, fresh context) re-read every sentence changed by drafts 26fbc10 against its source: quotechec…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -17279,13 +17286,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeRAWa1xaXeybm4JHM",
-   "utc": "2026-12-04T18:09Z",
+   "utc": "2026-12-04T18:10Z",
    "since_utc": "2026-12-04T17:57Z",
-   "productive_min": 8,
+   "productive_min": 10,
    "deliverables": [
     "guide:drafts 1f24ac2",
     "review_packet:ops/reviews/parent-losing-sight-medicare-va-illinois.md",
-    "correction:drafts 26fbc10"
+    "correction:drafts 26fbc10",
+    "verification:ops/reviews/parent-losing-sight-medicare-va-illinois.md"
    ]
   },
   "monitor": {
