@@ -16124,10 +16124,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T10:40Z",
-  "event": "Make controller: completion of cse_014eaiSdne45nSD6uQnwoEYS",
-  "picked": "none ready; F791 act, F792 watch, F793 act, F794 drop, F795 drop, F796 watch",
-  "why": "Worked: six study blocks F791-F796 (2 act: referrer thank-you reports before asking, buyer post opening from AARP 2024; 2 watch; 2 drop); stopped: no-worthwhile-work; resume: next session at once"
+  "utc": "2026-12-04T10:49Z",
+  "event": "Make controller: completion of cse_014eaiSdeccYrbwzQERki5ME",
+  "picked": "none (no ready tasks); frontier F797 watch, F798 drop, F799 watch, F800 drop (duplicate of F29/F67), F801 drop, F802 watch",
+  "why": "Worked: six study blocks F797-F802 (3 watch, 3 drop), map item D-medicare-home-health (69 CMS-certified agencies, held to 11 Dec); stopped: no-worthwhile-work; resume: monitor 15:41Z, ACQ-076/ACQ-514 and a project step at 15:00Z"
  },
  "last_verified_action": "ACQ-596 done 2026-12-04T10:25Z: Review PR #183 (claude/independent-living-drawbacks, head 5240468, from main 209f38e which already holds #175): new section 'The drawbacks, stated plainly' on …",
  "last_stop": {
@@ -17054,15 +17054,74 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdc1qQ4ypcwpT98tdh",
-   "utc": "2026-12-04T10:49Z",
-   "since_utc": "2026-12-04T10:41Z",
-   "productive_min": 7
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdc1qQ4ypcwpT98tdh",
+    "start_utc": "2026-12-04T10:41Z",
+    "end_utc": "2026-12-04T10:49Z",
+    "launch": "completion of cse_014eaiSdeccYrbwzQERki5ME",
+    "outcome": "Worked: six study blocks F797-F802 (3 watch, 3 drop), map item D-medicare-home-health (69 CMS-certified agencies, held to 11 Dec); stopped: no-worthwhile-work; resume: monitor 15:41Z, ACQ-076/ACQ-514 and a project step at 15:00Z",
+    "done": 0,
+    "changed": 9,
+    "tasks": "none (no ready tasks); frontier F797 watch, F798 drop, F799 watch, F800 drop (duplicate of F29/F67), F801 drop, F802 watch",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T15:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 13.8,
+    "budget_used_hours_7d": 22.7,
+    "productive_min": 7,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready: none. package: cut done today (next window 5 Dec 05:00Z). monitor: done 03:41Z, next 15:41Z. plan and sweeps: none due (publish-ready and asset-gaps at 18:02Z). fallback: resting to 22:31Z. projects: none due until 15:00Z. INSPECT rota: every row inside its interval (post visibility for fb-evsk-1202 and fb-nsh-1203 falls due 5 Dec). Email or roster prep: held by growth.json ready_stock_hold (32 drafts ready). Drafts builds: DEMAND Open holds 3 (the routine's), and the 10:45-13:15Z drafts window is closed. Live-page changes: the top-impression guides were all changed 3-4 Dec (28-day rule). Six study blocks answered: two sources unreadable or already covered, one a duplicate the opener…",
+    "resume_when": "2026-12-04T15:00Z (ACQ-076, ACQ-514, a project step), monitor at 15:41Z, or the ready_stock_hold lifting (11 Dec or stock under 15)",
+    "sweep_due_left": [],
+    "sessions_24h": 55,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 6,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f802",
+      "frontier-f801",
+      "frontier-f800",
+      "frontier-f799",
+      "frontier-f798",
+      "frontier-f797"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdeccYrbwzQERki5ME",
     "start_utc": "2026-12-04T10:32Z",
@@ -22532,73 +22591,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": false
-   },
-   {
-    "run": "cse_014eaiSc1YtBBBrZB8G2Zyhs",
-    "start_utc": "2026-12-02T08:57Z",
-    "end_utc": "2026-12-02T09:15Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: PR #149 (VA caregiver guide names Illinois VA caregiver teams and Lovell's Evanston support group), two reader checks verified, added to package #143; stopped: no-worthwhile-work; resume: 12:00Z project step",
-    "done": 4,
-    "changed": 9,
-    "tasks": "ACQ-425 done, ACQ-426 done, ACQ-427 done, ACQ-428 done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-02T10:12Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 6.3,
-    "budget_used_hours_7d": 16.3,
-    "productive_min": 11,
-    "deliverables": [
-     "verification:ops/reviews/live/va-caregiver-support-program.md",
-     "correction:50779e7",
-     "verification:ops/reviews/live/va-caregiver-support-program.md",
-     "pr:149"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "sweep demand-questions: +0 (memory-care move conversation has no allowed-host source; house/Medicaid covered); frontier F89: act +1 (ACQ-425 -> PR #149, verified twice, fourth package cut 034532a); explore search:va-guides-local-facility-hooks +0 (no Lovell geriatrics page; foster home page 404); explore channels:va-lovell-caregiver-team-referrer +0 (partnerships lane 7, 19 operator items unsent); INSPECT rota: all rows inside their interval (last 1-2 Dec); frontier not due (96/day reached), 6 L/F questions open; plan cooling; projects none due; monitor not due until 15:28Z; Search Console payload of 25 Nov already recorded",
-    "resume_when": "12:00Z project step; 15:28Z monitor; 15:45Z ACQ-377 and 16:00Z ACQ-402; frontier next at 16:46Z; a new Make Search Console read; merge of package #143",
-    "sweep_due_left": [],
-    "sessions_24h": 30,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 3,
-     "avenue_classes": [
-      "channels",
-      "frontier",
-      "search"
-     ],
-     "tasks_added": 1,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f89"
-     ],
-     "open_left": 5
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "planning: demand"
-    ],
-    "discovery_room": false
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T10:40Z",
+   "written_utc": "2026-12-04T10:49Z",
    "eligible_now": 1,
    "next_due": [
     {
@@ -41112,5 +41108,5 @@
    ]
   }
  },
- "next_discovery": "15:00Z: rechecks ACQ-076 (VA pension rates from 1 Dec) and ACQ-514, and a project step; 15:41Z monitor; 18:02Z sweeps. Until then the next session opens six more study questions (F791-F796 answered 4 Dec 10:3x). Banked buyer post P-HOUSEL-1204 now carries the AARP 2024 sentence; the referrer thank-you Note 1b reports the count before asking."
+ "next_discovery": "Next due: ACQ-076, ACQ-514 and a project step at 15:00Z; monitor 15:41Z; sweeps publish-ready and asset-gaps at 18:02Z; package cut 5 Dec 05:00Z. Referrer prep waits on ready_stock_hold (11 Dec); D-medicare-home-health holds 69 CMS-listed agencies for then."
 }
