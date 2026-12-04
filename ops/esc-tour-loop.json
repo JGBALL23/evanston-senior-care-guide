@@ -834,27 +834,6 @@
    "note": "3 Dec 17:05Z (cse_014eaiSaVizBaax8PrpdAzmH): was status ready with a future not_before_utc, so status counted it as eligible and every close reported next yes for work no session may start before 4 Dec 06:00Z (the Chicago day's 3 live-page improvements were used). Held as waiting_on_data until then; recheck_due makes it ready."
   },
   {
-   "id": "ACQ-502",
-   "task": "Link the Medicare hub page from the three cluster guides that Search Console shows and that never link to it: add does-medicare-pay-for-senior-care to the related guides (RELATED in build-guides.py) of illinois-nursing-home-preadmission-screening, illinois-fide-snp-explained and nursing-homes-evanston, as one small review PR against main from current main (live-page change: counts toward the day's three).",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "search:medicare-hub-backlinks",
-   "evidence": "Make Search Console read 2 Dec 2026 (period 2-29 Nov): /guides/does-medicare-pay-for-senior-care/ 1239 impressions, 0 clicks, position 32.4; illinois-nursing-home-preadmission-screening 113 impressions, illinois-fide-snp-explained 68; 'does medicare pay for nursing home care' and similar queries recur. main 3 Dec: _dist shows none of the three pages links to the hub (18 other pages do). HubSpot 'Topic clusters' (updated 17 Jun 2026, read 3 Dec): every cluster page links to the pillar. Frontier F363.",
-   "expected_tour_acquisition_value": "a stronger hub page for the site's largest query family moves it toward page one, where Illinois families searching Medicare and nursing-home costs can find the guide and its tour path",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR open against main with the three RELATED entries, build clean and every suite passing, PR number in planner/lanes[id=search]/open_prs; or a verdict that RELATED rules (inbound minimum, three per page) make it impossible, with the reason",
-   "not_before_utc": "2026-12-04T06:00Z",
-   "score": 9.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-03T17:51Z",
-   "note": "3 Dec 17:56Z (cse_014eaiSdVmJKE6g4NmuriKa6): held to 4 Dec 06:00Z because the day's three live-page changes are used; waiting_on_data (as ACQ-501) so status does not count it as eligible today; the recheck turns it ready."
-  },
-  {
    "id": "ACQ-503",
    "task": "Live-page improvement (review PR against main) on illinois-parent-refuses-to-move-guardianship: in 'Before you file', after the calm-conversation sentence, add one clearly-advice line that offers the parent a short menu of concrete options, each linked to a live guide (a few hours of in-home help -> home-care-or-assisted-living-illinois; an adult day program -> adult-day-care-medicare-illinois-va; a short respite stay -> evanston-respite-care), and suggests asking which one the parent would try first. No new factual claim; build, every suite, reader verify-live.",
    "workstream": "conversion",
@@ -15576,6 +15555,35 @@
    },
    "done_utc": "2026-12-04T05:01Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-502",
+   "task": "Link the Medicare hub page from the three cluster guides that Search Console shows and that never link to it: add does-medicare-pay-for-senior-care to the related guides (RELATED in build-guides.py) of illinois-nursing-home-preadmission-screening, illinois-fide-snp-explained and nursing-homes-evanston, as one small review PR against main from current main (live-page change: counts toward the day's three).",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:medicare-hub-backlinks",
+   "evidence": "Make Search Console read 2 Dec 2026 (period 2-29 Nov): /guides/does-medicare-pay-for-senior-care/ 1239 impressions, 0 clicks, position 32.4; illinois-nursing-home-preadmission-screening 113 impressions, illinois-fide-snp-explained 68; 'does medicare pay for nursing home care' and similar queries recur. main 3 Dec: _dist shows none of the three pages links to the hub (18 other pages do). HubSpot 'Topic clusters' (updated 17 Jun 2026, read 3 Dec): every cluster page links to the pillar. Frontier F363.",
+   "expected_tour_acquisition_value": "a stronger hub page for the site's largest query family moves it toward page one, where Illinois families searching Medicare and nursing-home costs can find the guide and its tour path",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR open against main with the three RELATED entries, build clean and every suite passing, PR number in planner/lanes[id=search]/open_prs; or a verdict that RELATED rules (inbound minimum, three per page) make it impossible, with the reason",
+   "not_before_utc": "2026-12-04T06:00Z",
+   "score": 9.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-03T17:51Z",
+   "note": "3 Dec 17:56Z (cse_014eaiSdVmJKE6g4NmuriKa6): held to 4 Dec 06:00Z because the day's three live-page changes are used; waiting_on_data (as ACQ-501) so status does not count it as eligible today; the recheck turns it ready.",
+   "result": "Review PR #176 against main (claude/medicare-hub-backlinks, d8c4f2c, from main 8bf3790): the Medicare hub does-medicare-pay-for-senior-care now appears in Related guides of nursing-homes-evanston (replacing medicare-fast-appeal-hospital-rehab-discharge, which the hub itself links), illinois-nursing-home-preadmission-screening (replacing hospital-discharge-not-safe-to-go-home; PACE at the 2-inbound minimum stays) and illinois-fide-snp-explained (replacing illinois-medicare-savings-program). Hub inbound 3 to 6; every removed guide keeps >= 2 inbound also after a merge with package #168 (tested: build-guides.py merges clean; only a built-file conflict). Build clean; test.js 768/768, check-guides.js 5222/0, test_paying_nav 366/366, direct_inquiry 29/29, all tools/test_* pass; check-mobile-nav.py not run here (websockets missing). No sentence changed, so no reader check needed. Measure at the first Search Console read 28 days after it is live.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#176"
+   },
+   "lesson": "RELATED holds exactly three per page with an inbound minimum of 2: adding a link means choosing which one to replace, and checking the package head too.",
+   "done_utc": "2026-12-04T05:30Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -15586,7 +15594,7 @@
   "picked": "none",
   "why": "Worked: six new study questions F658-F663 answered (1 watch, 5 drop, 0 tasks); stopped: no-worthwhile-work; resume: live-page review PRs at 06:00Z"
  },
- "last_verified_action": "ACQ-585 done 2026-12-04T05:01Z: Package 4 Dec cut at 05:0xZ on the open package PR #168 (claude/package-20261203-3, head 79b7974, from main 8bf3790): it now contains #167, #169 (3 guides), #1…",
+ "last_verified_action": "ACQ-502 done 2026-12-04T05:30Z: Review PR #176 against main (claude/medicare-hub-backlinks, d8c4f2c, from main 8bf3790): the Medicare hub does-medicare-pay-for-senior-care now appears in Rela…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -16504,7 +16512,11 @@
   "lock": {
    "holder": "cse_014eaiScaiSNPzQ66njVn8Fr",
    "utc": "2026-12-04T05:30Z",
-   "since_utc": "2026-12-04T05:13Z"
+   "since_utc": "2026-12-04T05:13Z",
+   "productive_min": 1,
+   "deliverables": [
+    "pr:#176"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
@@ -22164,9 +22176,10 @@
     "plan_cooldown_hours": 48,
     "open_prs": [
      167,
-     175
+     175,
+     176
     ],
-    "owner_open": 2,
+    "owner_open": 3,
     "cooldown_until_utc": "2026-12-05T09:18Z",
     "last_planned_utc": "2026-12-03T09:18Z",
     "last_plan_result": "3 Dec: read the 2 Dec Search Console rows (queries, pages), main and package #159 _dist titles, descriptions and inbound links to the local pages. Passed earlier this session: Medicare guide -> /assisted-living-evanston/ (ACQ-483, PR #165). Failed: a nursing-homes-evanston link from the Medicare gu…"
