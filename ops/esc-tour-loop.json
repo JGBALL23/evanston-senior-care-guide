@@ -16469,7 +16469,7 @@
    "holder": "cse_014eaiSb9izFDjZfC258t3TN",
    "utc": "2026-12-04T02:53Z",
    "since_utc": "2026-12-04T02:48Z",
-   "productive_min": 3
+   "productive_min": 4
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -22629,6 +22629,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T02:53Z",
+     "run": "cse_014eaiSb9izFDjZfC258t3TN",
+     "key": "frontier-f625",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "Read 4 Dec 2026: secure.aadmm.com/find-a-dmm (directory is a script-only widget, no listings readable); two web searches found one Skokie listing on an epl.org page that now 404s. No local practice read from its own page; nothing added. Reopens with a browser read of the directory for 60201. Note ops/strategy/F625-dai…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-04T02:52Z",
      "run": "cse_014eaiSb9izFDjZfC258t3TN",
      "key": "frontier-f624",
@@ -24253,17 +24264,6 @@
      "added": 0,
      "result": "3 Dec 2026: duplicate of F107 (CareScout Cost of Care Survey 2025 methodology PDF already read 3 Dec 2026, drop) and of the 27 Nov audit of assisted-living-cost-illinois against that methodology; added in error, closed without a new read.",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T20:10Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f487",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "3 Dec 2026: support.khanacademy.org help articles answered 403 to curl; not retried; khanacademy.org/about has no next-step mechanics; site-limited search snippets ('Up Next' to the next suggested skill) not used as findings. Nothing applied (our 'Where this fits' sections and ACQ-501 stand). Reopen when the help arti…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -35775,9 +35775,14 @@
      "evidence": "'daily money manager' and 'AADMM' appear in no note or growth.json entry (grep 4 Dec 2026). PJ08 needs 100 local referrers (addendum 4 Dec 2026).",
      "output": "The note; each practice with ACT, WATCH or DROP in growth.json orgs, or 'nothing to apply' with why.",
      "why": "Daily money managers sit at the kitchen table when the bills an older person can no longer handle signal that a move is near.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T02:52Z",
-     "added_by": "cse_014eaiSb9izFDjZfC258t3TN"
+     "added_by": "cse_014eaiSb9izFDjZfC258t3TN",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T02:53Z",
+     "run": "cse_014eaiSb9izFDjZfC258t3TN",
+     "added": 0,
+     "result": "Read 4 Dec 2026: secure.aadmm.com/find-a-dmm (directory is a script-only widget, no listings readable); two web searches found one Skokie listing on an epl.org page that now 404s. No local practice read from its own page; nothing added. Reopens with a browser read of the directory for 60201. Note ops/strategy/F625-daily-money-managers.md"
     },
     {
      "id": "F626",
