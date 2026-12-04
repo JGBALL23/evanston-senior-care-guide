@@ -415,6 +415,8 @@ SRC = {
                                  'https://ilaging.illinois.gov/programs/legalassistance.html'),
     "idph_poa_form": ('Illinois Department of Public Health — Illinois Statutory Short Form Power of Attorney for Health Care (PDF)',
                       'https://dph.illinois.gov/content/dam/soi/en/web/idph/files/forms/powerofattorneyhealthcareform.pdf'),
+    "hfs_msp_3757": ('Illinois HFS — Medicare Savings for Qualified Beneficiaries brochure (HFS 3757)',
+                     'https://hfs.illinois.gov/info/brochures-and-forms/brochures/hfs3757.html'),
     "hfs_qmb": ('Illinois HFS — Qualified Medicare Beneficiary (QMB) Program brochure (HFS 3352)',
                'https://hfs.illinois.gov/info/brochures-and-forms/brochures/hfs3352.html'),
     "ilaging_msp_chart": ('Illinois Department on Aging — 2026 Medicare Savings Programs chart (QMB, SLMB, QI-1)',
@@ -4400,7 +4402,7 @@ GUIDES = [
                    "of the three a person qualifies for, against income and asset "
                    "limits the state republishes every April. Medicare.gov's own "
                    "advice to anyone unsure: &ldquo;Even if you don&rsquo;t think you qualify, you should still apply.&rdquo;"),
-        "sources": srcs("mmsp", "ilaging_msp_chart", "hfs_qmb"),
+        "sources": srcs("mmsp", "ilaging_msp_chart", "hfs_qmb", "hfs_msp_3757"),
         "body": [
             ("Three programmes that pay Medicare costs through Medicaid", [
                 "<p>The Illinois Department on Aging's own chart describes the "
@@ -4434,6 +4436,17 @@ GUIDES = [
                 "priority given to people who received it the previous year. SLMB "
                 "carries no such annual reapplication requirement on the Medicare.gov "
                 "page.</p>",
+                "<p>Families who know about Medicaid estate recovery often ask whether "
+                "this help is paid back after a parent dies. HFS's brochure on these "
+                "programmes (HFS 3757) answers it: &ldquo;The State of Illinois will "
+                "not place a claim on your estate for the amount of Medicare "
+                "cost-sharing expenses paid by the state.&rdquo; That covers the "
+                "Medicare costs these programmes pay; it does not cover other "
+                "Medicaid services, such as long-term care, which "
+                '<a href="/guides/illinois-medicaid-estate-recovery/">Illinois '
+                "Medicaid estate recovery</a> explains. The same brochure's income "
+                "figures are older than the 2026 chart, so use the chart for the "
+                "limits.</p>",
             ]),
             ("Illinois's income and asset limits for 2026", [
                 "<p>The Department on Aging's 2026 chart gives these monthly income "
