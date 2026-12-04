@@ -16204,7 +16204,7 @@
     "lane": "conversion",
     "class": "say when the family hears back: one sentence in Joseph's words on when and how he replies, above the tour button and in the thank-you text",
     "status": "owner",
-    "note": "2026-12-01T16:50Z (frontier L02): the top directory for 'assisted living Evanston IL' (seniorliving.org, walked 1 Dec on a phone) answers 'what happens next, and when' before and after its form; our thank-you says who reads the inquiry but never when. A reply-time sentence is a promise about Joseph's time, so for the next package cut: one lettered decision, 'May the tour form say you reply yourself within one working day?' (yes = review PR outside the form's fields, consent and privacy text). ops/strategy/L02-what-happens-next.md | 2026-12-01T17:22Z (F23): JourneyCare's hospice request page (walked 1 Dec) says the same thing in its own words: 'We will get back to you as quickly as possible to provide answers in writing or schedule a call', plus a number 'For immediate assistance'. Two of four businesses read today (directory, hospice) state the next step; none of three Evanston communities does. Supports the L02a decision; the reply templates in ops/proposals/first-reply-to-tour-request.md already offer writing or a call. | 2026-12-01T17:30Z (F31): AgeOptions' contact page (read 1 Dec): 'Our goal is to respond to all inquiries within 24 hours.' Third example of a stated reply time.",
+    "note": "2026-12-01T16:50Z (frontier L02): the top directory for 'assisted living Evanston IL' (seniorliving.org, walked 1 Dec on a phone) answers 'what happens next, and when' before and after its form; our thank-you says who reads the inquiry but never when. A reply-time sentence is a promise about Joseph's time, so for the next package cut: one lettered decision, 'May the tour form say you reply yourself within one working day?' (yes = review PR outside the form's fields, consent and privacy text). ops/strategy/L02-what-happens-next.md | 2026-12-01T17:22Z (F23): JourneyCare's hospice request page (walked 1 Dec) says the same thing in its own words: 'We will get back to you as quickly as possible to provide answers in writing or schedule a call', plus a number 'For immediate assistance'. Two of four businesses read today (directory, hospice) state the next step; none of three Evanston communities does. Supports the L02a decision; the reply templates in ops/proposals/first-reply-to-tour-request.md already offer writing or a call. | 2026-12-01T17:30Z (F31): AgeOptions' contact page (read 1 Dec): 'Our goal is to respond to all inquiries within 24 hours.' Third example of a stated reply time. | 2026-12-04T06:20Z (F336): Home Instead Northbrook IL (read 4 Dec) promises contact 'by phone or email soon' with a choice of call time and no stated hour; fourth business read that addresses 'when', third that leaves the hour unstated. Supports L02a; nothing new to apply. ops/strategy/F336-home-care-free-consultation.md",
     "checked_utc": "2026-12-01T17:22Z"
    },
    {
@@ -16647,8 +16647,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfEGhhacnadEkMi9Aj",
-   "utc": "2026-12-04T06:05Z",
-   "since_utc": "2026-12-04T06:05Z"
+   "utc": "2026-12-04T06:06Z",
+   "since_utc": "2026-12-04T06:05Z",
+   "productive_min": 0
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
@@ -22901,6 +22902,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T06:06Z",
+     "run": "cse_014eaiSfEGhhacnadEkMi9Aj",
+     "key": "frontier-f336",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 3,
+     "added": 0,
+     "result": "Read 4 Dec 2026: Home Instead Northbrook IL 'our process' page (public, no form sent); web results for home care free in-home consultation (Home Instead, Visiting Angels, The Key); homeinstead.com/get-started 429, rightathome.net 403, Homewatch page 404. Three mechanisms: choose-your-call-time (tour form field: not ou…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-04T06:03Z",
      "run": "cse_014eaiSeWDNF54YnvzpCaLdm",
      "key": "frontier-f335",
@@ -24527,17 +24539,6 @@
      "added": 0,
      "result": "Read 3 Dec 2026: Evanston Sunrise Lions Club e-Clubhouse (home, projects, calendar: monthly dinner meeting in Skokie, no speaker or program route, Contact page 404); Kiwanis Club of Evanston: no own site found (2 web searches), EPL directory entries 404, kiwanis.org speaker article 403. Neither publishes a route for a…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T20:47Z",
-     "run": "cse_014eaiSdbX5hV6nhVdpEYTtT",
-     "key": "frontier-f525",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Inspected 3 Dec 2026: 14 quoted spans in ready/banked post texts against landing pages (curl) and named sources; VA.gov PCAFC quotations re-read today (present). One correction: P-EVSK-1209 lower-cased the first letter of a quotation from the AARP/NAC Caregiving in the US 2025 report; now bracketed '[t]he highest dema…",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -31165,10 +31166,15 @@
      "evidence": "Keyword search 3 Dec 2026: 'free consultation' and 'care consultation' appear in no question; F245 walked a senior living operator's visit path, not home care's.",
      "output": "One change as a review PR, or 'not applied' with the reason.",
      "why": "Home care companies live on turning a worried call into a booked visit; their path is tested on our customer.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T10:42Z",
      "added_by": "cse_014eaiScRfyH4YksxzjLfbN7",
-     "not_before_utc": "2026-12-04T06:00Z"
+     "not_before_utc": "2026-12-04T06:00Z",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T06:06Z",
+     "run": "cse_014eaiSfEGhhacnadEkMi9Aj",
+     "added": 0,
+     "result": "Read 4 Dec 2026: Home Instead Northbrook IL 'our process' page (public, no form sent); web results for home care free in-home consultation (Home Instead, Visiting Angels, The Key); homeinstead.com/get-started 429, rightathome.net 403, Homewatch page 404. Three mechanisms: choose-your-call-time (tour form field: not ours), reply-time promise (same as L02, Joseph's decision), listing the steps of the visit (presents Westminster Place: not ours). Watch: reopens on Joseph's L02 answer or 30 tour-form views. ops/strategy/F336-home-care-free-consultation.md"
     },
     {
      "id": "F337",
