@@ -4,7 +4,7 @@ ESCG worker, 4 Dec 2026. Bottleneck (S11, CLIENT ACQUISITION FIRST): BUYER, inde
 
 ## Source
 
-4 Dec 2026: one web search for Evanston high-rise condominium associations with public newsletters or resident pages; the one association site found (a Chicago building on Sheridan Road, a resident-portal login on a building-management platform) opened with curl. The other results were sales stories, brokerage pages and listings.
+4 Dec 2026: one web search for Evanston high-rise condominium associations with public newsletters or resident pages; the one association site found (a Chicago building on Sheridan Road, listed in search as a building-management resident portal) answered 503 to curl today. The other results were sales stories, brokerage pages and listings.
 
 ## The idea
 

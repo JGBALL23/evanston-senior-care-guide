@@ -270,3 +270,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F641 Sunrise Senior Living family path: drop (repeats the preferred-day mechanism of F99/L03/L04/F622, Joseph's tour-form decision). ops/strategy/F641-sunrise-path.md
 - F643 dental and eye-care offices: drop (no local practice publishes an outside-resource page; CDS resource page gone). ops/strategy/F643-dental-eye-offices.md
 - F645 Evanston condo newsletters: drop (resident-only portals, no published route). ops/strategy/F645-condo-newsletters.md
+- F642 Sugarman and F644 Caples: watch, source not legitimately readable (ops/strategy/F642-F644-unreadable-copy-teachers.md)
