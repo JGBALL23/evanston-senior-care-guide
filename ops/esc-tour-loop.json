@@ -16237,10 +16237,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T11:22Z",
-  "event": "Make controller: completion of cse_014eaiSeM6wSwcGFRXEVuAwk",
-  "picked": "ACQ-606 done, ACQ-607 done, ACQ-608 done, ACQ-609 waiting_on_data until 5 Dec 06:00Z",
-  "why": "Worked: six study blocks F815-F820 (2 act, 1 watch, 3 drop); review PRs #185 (home sources box) and #186 (life plan 14-day illustration), each reader-verified; stopped: no-worthwhile-work; resume: 5 Dec package cut"
+  "utc": "2026-12-04T11:31Z",
+  "event": "Make controller: completion of cse_014eaiScnpCojct6EnJRuXbJ",
+  "picked": "none",
+  "why": "Worked: six study blocks F821-F826 (2 watch, 4 drop), 2 roster records (69 orgs), audit of the tax-deduction guide (holds); stopped: no-worthwhile-work; resume: 15:00Z ACQ-076/ACQ-514, F334 15:30Z, F548 after #168 deploys"
  },
  "last_verified_action": "ACQ-608 done 2026-12-04T11:21Z: Two reader agents with fresh context checked PR #186: commit 977d73b (the illustration, six sentences: same scope as 210 ILCS 40/5(b) and 77 Ill. Adm. Code 396…",
  "last_stop": {
@@ -17167,15 +17167,86 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSavXEnJE3RZwWoSGmq",
-   "utc": "2026-12-04T11:31Z",
-   "since_utc": "2026-12-04T11:23Z",
-   "productive_min": 8
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSavXEnJE3RZwWoSGmq",
+    "start_utc": "2026-12-04T11:23Z",
+    "end_utc": "2026-12-04T11:31Z",
+    "launch": "completion of cse_014eaiScnpCojct6EnJRuXbJ",
+    "outcome": "Worked: six study blocks F821-F826 (2 watch, 4 drop), 2 roster records (69 orgs), audit of the tax-deduction guide (holds); stopped: no-worthwhile-work; resume: 15:00Z ACQ-076/ACQ-514, F334 15:30Z, F548 after #168 deploys",
+    "done": 0,
+    "changed": 9,
+    "tasks": "none",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T15:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 14.5,
+    "budget_used_hours_7d": 22.5,
+    "productive_min": 8,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "package: cut today, no recut due; ready tasks: none; projects due: none; project discovery: not due; plan and sweeps: not due (next sweep 18:02Z); inspect rota: rows within interval (I07, I01, I04, I08, I09 done 4 Dec); F548 waits for #168 deploy, F334 not before 15:30Z; frontier: F821 Northbrook library watch, F822 Burt drop, F823 Katz drop, F824 Center for Independent Futures drop, F825 Lewin drop, F826 Working Backwards watch; Morton Grove and Highland Park library questions refused by the helper as too close to F821; quality: audit of assisted-living-tax-deduction-parent holds (17/17); email drafts held by ready_stock_hold (32 ready)",
+    "resume_when": "15:00Z ACQ-076 and ACQ-514 due; F334 at 15:30Z; F548 once the publish task deploys #168; monitor 15:41Z; a new Search Console read from Make",
+    "sweep_due_left": [],
+    "sessions_24h": 59,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 7,
+     "avenue_classes": [
+      "frontier",
+      "quality"
+     ],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-04T11:31Z",
+      "run": "cse_014eaiSavXEnJE3RZwWoSGmq",
+      "explorations": 7,
+      "avenue_classes": [
+       "frontier",
+       "quality"
+      ],
+      "tasks_added": 0,
+      "skipped": "frontier and quality recorded; search: the only Search Console read (2 Dec) was mined on 2 and 4 Dec (07:14Z) with no newer read; needs explored 09:18Z and channels 07:14Z today with 0 added; no dist…",
+      "rest_hours": 12
+     }
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f826",
+      "frontier-f825",
+      "frontier-f823",
+      "frontier-f822",
+      "frontier-f824",
+      "frontier-f821"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScnpCojct6EnJRuXbJ",
     "start_utc": "2026-12-04T11:04Z",
@@ -22671,68 +22742,11 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": false
-   },
-   {
-    "run": "cse_014eaiSetoAov4q6WhHq18Mc",
-    "start_utc": "2026-12-02T18:30Z",
-    "end_utc": "2026-12-02T18:33Z",
-    "launch": "completion of cse_014eaiSbZUysV62TazL365Ja",
-    "outcome": "Worked: PJ08 step (Northfield Twp and EPL Books on Wheels DROP), F92 watch, F93 drop (source added to ACQ-423), build plan +0; stopped: no-worthwhile-work; resume: next due item",
-    "done": 0,
-    "changed": 4,
-    "tasks": "none worked; ACQ-423 evidence updated",
-    "next": "no",
-    "wake_minutes": 69,
-    "next_due_utc": "2026-12-02T20:12Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.9,
-    "budget_used_hours_7d": 14.9,
-    "productive_min": 4,
-    "deliverables": [
-     "project:PJ08 build"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "PJ08 project step done (2 targets DROP); frontier F92 watch, F93 drop; build lane planned +0 (no new evidence); publish cooling until 20:12Z; demand, search, conversion, distribution cooling to 3 Dec; technical and partnerships cooling to 5 Dec; package cut done today; monitor not due (17:13Z); fallback not due; usage reserve 3.9 of 4.3 h",
-    "resume_when": "sweep angle draft-review at 20:12Z, or a new Search Console read, a reply to em-1202w/em-1203n/em-1204v, or the reserve resetting",
-    "sweep_due_left": [],
-    "sessions_24h": 18,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 2,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f93",
-      "frontier-f92"
-     ],
-     "open_left": 1
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "next_work": [],
-    "discovery_room": false
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T11:22Z",
-   "eligible_now": 2,
+   "written_utc": "2026-12-04T11:31Z",
+   "eligible_now": 1,
    "next_due": [
     {
      "utc": "2026-12-04T15:00Z",
@@ -23482,8 +23496,8 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 12,
    "exhausted_max_hours": 96,
-   "exhausted_until_utc": "",
-   "empty_streak": 0,
+   "exhausted_until_utc": "2026-12-04T23:31Z",
+   "empty_streak": 1,
    "log": [
     {
      "utc": "2026-12-04T11:31Z",
@@ -25135,15 +25149,16 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after an empty conclusion discovery rests 12 hours, doubling to 96.",
    "last_conclusion": {
-    "utc": "2026-12-04T11:22Z",
-    "run": "cse_014eaiScnpCojct6EnJRuXbJ",
-    "explorations": 6,
+    "utc": "2026-12-04T11:31Z",
+    "run": "cse_014eaiSavXEnJE3RZwWoSGmq",
+    "explorations": 7,
     "avenue_classes": [
-     "frontier"
+     "frontier",
+     "quality"
     ],
-    "tasks_added": 2,
-    "skipped": "No applicable avenue today: channels (referrer email and roster prep held by ready_stock_hold with 32 drafts ready; care-manager, elder-law and home-care classes at their no-reply limit), search (4 D…",
-    "rest_hours": 0
+    "tasks_added": 0,
+    "skipped": "frontier and quality recorded; search: the only Search Console read (2 Dec) was mined on 2 and 4 Dec (07:14Z) with no newer read; needs explored 09:18Z and channels 07:14Z today with 0 added; no dist…",
+    "rest_hours": 12
    }
   },
   "package": {
@@ -41656,5 +41671,5 @@
    ]
   }
  },
- "next_discovery": "15:00Z: ACQ-076, ACQ-514 and the PJ08 project step fall due; 15:41Z monitor. After 13:15Z the drafts window reopens; the low-vision DEMAND topic becomes worker-buildable at 14:52Z if the 6 AM routine has not drafted it. Waiting on Joseph: decision A (Westminster Place phone number) and the ONLY YOU items."
+ "next_discovery": "ACQ-076 and ACQ-514 fall due 15:00Z, F334 (fb-nsh-1203 day-after check) 15:30Z, monitor 15:41Z, F548 once #168 is deployed. Study-block sources near the referrer roster are thin: the helper now refuses new library questions as too close to F821; waiting on Joseph: L17a correction route, the talk opt-in (New Trier Extension, Northbrook library)."
 }
