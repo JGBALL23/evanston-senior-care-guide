@@ -17366,8 +17366,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaeseoqYSfpwh4tS3G",
-   "utc": "2026-12-04T21:58Z",
-   "since_utc": "2026-12-04T21:57Z"
+   "utc": "2026-12-04T22:00Z",
+   "since_utc": "2026-12-04T21:57Z",
+   "productive_min": 2
   },
   "monitor": {
    "last_utc": "2026-12-04T15:00Z"
@@ -23412,6 +23413,28 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T22:00Z",
+     "run": "cse_014eaiSaeseoqYSfpwh4tS3G",
+     "key": "frontier-f907",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "4 Dec 2026: copyhackers.com rapid-fire review mining (web fetch). Applied the method to Search Console queries (Make read 2 Dec): the two top pages already carry the searchers' words (Medicare guide PJ01 26-28 Nov; VA title ACQ-235 29 Nov). 28-day rule blocks a second change until 26/27 Dec; reopen with the first read…",
+     "verdict": "watch"
+    },
+    {
+     "utc": "2026-12-04T21:59Z",
+     "run": "cse_014eaiSaeseoqYSfpwh4tS3G",
+     "key": "frontier-f906",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 4,
+     "added": 0,
+     "result": "4 Dec 2026: reddit.com search 403 to this session, web search returned no Reddit threads (watch until a tool can read reddit.com). Read instead: Mayo Clinic Connect and AgingCare public threads on stay-or-move, moving near family, condo vs independent living, and Kiplinger/AARP on entrance fees. 4 candidate questions,…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-04T19:42Z",
      "run": "cse_014eaiSd1TDdDTmoGaxNTKFB",
      "key": "frontier-f905",
@@ -25037,27 +25060,6 @@
      "added": 0,
      "result": "Advocate Lutheran General Hospital's own pages read 4 Dec 2026 (senior services hub, system care-options glossary, community programs, patient FAQ, contact page): no published case management or discharge page, the only resource list names state agencies and national associations, resource suggestions only by a system…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T09:18Z",
-     "run": "cse_014eaiScXtWm9rdvYkbnW8vG",
-     "key": "needs-buyer-il-vs-55plus-and-talk-to-parent",
-     "avenue": "needs",
-     "lane": "build",
-     "candidates": 2,
-     "added": 0,
-     "result": "4 Dec 2026, BUYER pages (addendum 4 Dec). Google suggestions read this session: 'independent living vs' (incl. 55+ communities, active adult, apartment), 'how to talk to parents about moving to' (assisted living first), 'moving parent to independent living', 'downsizing parents home', 'life plan community vs' (ccrc). …"
-    },
-    {
-     "utc": "2026-12-04T09:14Z",
-     "run": "cse_014eaiSdEAgpvzvt7fkU2N7n",
-     "key": "frontier-f759",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "Shostack, Designing Services That Deliver (HBR 1984): HBR paywalled and the scispace copy downloaded empty on 4 Dec 2026; only summaries readable, which LEARN.md does not accept as the source. Tour path already walked screen by screen (I02 1 Dec, F349 3 Dec). Watch: reopens with an open copy of the article. Note ops/s…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -41388,9 +41390,14 @@
      "evidence": "reddit.com public search results and thread pages read today (old.reddit.com if the new site refuses); slugs and h1 in build-guides.py on main and drafts; DEMAND.md.",
      "output": "Demand topics in DEMAND.md (evidence type 'public question', venue kind 'online forum', date; never a user name or link) or a build, or nothing with the reason.",
      "why": "Reddit appears once in 957 questions and never as a demand source; the 3 Dec addendum names independent living, life plan and downsizing pages as the BUYER priority, and DEMAND.md accepts public questions as evidence.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T21:58Z",
-     "added_by": "cse_014eaiSaeseoqYSfpwh4tS3G"
+     "added_by": "cse_014eaiSaeseoqYSfpwh4tS3G",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T21:59Z",
+     "run": "cse_014eaiSaeseoqYSfpwh4tS3G",
+     "added": 0,
+     "result": "4 Dec 2026: reddit.com search 403 to this session, web search returned no Reddit threads (watch until a tool can read reddit.com). Read instead: Mayo Clinic Connect and AgingCare public threads on stay-or-move, moving near family, condo vs independent living, and Kiplinger/AARP on entrance fees. 4 candidate questions, each already answered by a live guide (independent-living-evanston, illinois-life-plan-contracts, sell-the-house guide, moving-from-another-state guide); 0 added. Note ops/strategy/F906-reddit-buyer-questions.md."
     },
     {
      "id": "F907",
@@ -41400,9 +41407,14 @@
      "evidence": "copyhackers.com articles on review mining and voice of customer, read today; Search Console queries in cloud.json.",
      "output": "A title/description fix review PR against main under BUILD WHAT YOU FIND, or a change to the referrer email template, or nothing with the reason.",
      "why": "Review mining and voice of customer have 0 questions; our top page has 1239 impressions and 0 clicks (Make read 2 Dec 2026).",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T21:58Z",
-     "added_by": "cse_014eaiSaeseoqYSfpwh4tS3G"
+     "added_by": "cse_014eaiSaeseoqYSfpwh4tS3G",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T22:00Z",
+     "run": "cse_014eaiSaeseoqYSfpwh4tS3G",
+     "added": 0,
+     "result": "4 Dec 2026: copyhackers.com rapid-fire review mining (web fetch). Applied the method to Search Console queries (Make read 2 Dec): the two top pages already carry the searchers' words (Medicare guide PJ01 26-28 Nov; VA title ACQ-235 29 Nov). 28-day rule blocks a second change until 26/27 Dec; reopen with the first read whose period starts after 30 Nov. Note ops/strategy/F907-voice-of-customer.md."
     },
     {
      "id": "F908",
