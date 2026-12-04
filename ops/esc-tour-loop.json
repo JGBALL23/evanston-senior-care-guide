@@ -1049,22 +1049,22 @@
    "note": "waits for #177 to merge (one change to an element at a time)"
   },
   {
-   "id": "ACQ-592",
-   "task": "Review parent-living-alone-lonely-illinois under the review rules",
+   "id": "ACQ-594",
+   "task": "Verify the corrections to parent-living-alone-lonely-illinois",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:parent-living-alone-lonely-illinois",
+   "key": "verify:parent-living-alone-lonely-illinois:2242f37",
    "priority": 1,
-   "evidence": "build commit drafts 3fe18a6 (ACQ-591)",
+   "evidence": "correction commit drafts 2242f37 (ACQ-593)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/parent-living-alone-lonely-illinois.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "impact": 3,
    "confidence": 5,
    "effort": 1,
    "status": "ready",
-   "found_utc": "2026-12-04T06:22Z"
+   "found_utc": "2026-12-04T06:26Z"
   }
  ],
  "completed": [
@@ -15802,6 +15802,55 @@
    },
    "done_utc": "2026-12-04T06:22Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-592",
+   "task": "Review parent-living-alone-lonely-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:parent-living-alone-lonely-illinois",
+   "priority": 1,
+   "evidence": "build commit drafts 3fe18a6 (ACQ-591)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/parent-living-alone-lonely-illinois.md with its counts and verdict",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-04T06:22Z",
+   "result": "Independent reader (agent with a fresh context in this session) reviewed parent-living-alone-lonely-illinois at drafts 3fe18a6: 11 quotations FOUND, 21 claims scope-checked, 2 scope defects (ICC eligibility quotation cut before the need requirement; depression-screening cost not marked as Original Medicare), 4 recommended additions. Verdict: publish-ready after corrections. Packet ops/reviews/parent-living-alone-lonely-illinois.md.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/parent-living-alone-lonely-illinois.md"
+   },
+   "done_utc": "2026-12-04T06:24Z"
+  },
+  {
+   "id": "ACQ-593",
+   "task": "Correct parent-living-alone-lonely-illinois on drafts per its review packet: both scope defects and all four recommended additions in one commit",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:parent-living-alone-lonely-illinois:3fe18a6",
+   "priority": 1,
+   "evidence": "ops/reviews/parent-living-alone-lonely-illinois.md (reader agent, 4 Dec 2026): 2 corrections required, 4 recommended additions",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one correction commit on drafts with the five checks passing and quotecheck all FOUND; 'Corrections applied' line in the packet; verify task queued",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-04T06:24Z",
+   "result": "Applied both required corrections and all four recommended additions from the review packet in one commit, drafts 2242f37: ICC quotation now carries the need requirement; depression-screening cost scoped to Original Medicare with the page's silence on Medicare Advantage stated; Wellness visit 12-month timing and cost (Original Medicare, assignment, deductible) added; 988 hours and the 911 line; the AAA list covers the rest of Illinois. Checks: build OK, test.js 669/669, check-guides.js 3904/0, 173 citations resolve, mobile-nav skipped; quotecheck 11/11 FOUND.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "drafts 2242f37"
+   },
+   "done_utc": "2026-12-04T06:26Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -15812,7 +15861,7 @@
   "picked": "-",
   "why": "Worked: 6 frontier answers (F336 watch, F337 drop, F341 act: em-1128b tip gains a sourced limitation line, F340/F339 unreadable watch, F664 caregiver portal not live, watch); stopped: no-worthwhile-work; resume: F334/F548 due 12:00-15:30Z, sweeps from 06:47Z"
  },
- "last_verified_action": "ACQ-591 done 2026-12-04T06:22Z: Built guide parent-living-alone-lonely-illinois on drafts (commit 3fe18a6): a parent living alone and lonely (after a spouse dies) in Illinois: Senior HelpLine…",
+ "last_verified_action": "ACQ-593 done 2026-12-04T06:26Z: Applied both required corrections and all four recommended additions from the review packet in one commit, drafts 2242f37: ICC quotation now carries the need r…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -16729,12 +16778,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbgrjukaSffrFNQw38",
-   "utc": "2026-12-04T06:22Z",
+   "utc": "2026-12-04T06:26Z",
    "since_utc": "2026-12-04T06:10Z",
-   "productive_min": 7,
+   "productive_min": 9,
    "deliverables": [
     "demand_topic:drafts 79e9cfe",
-    "guide:drafts 3fe18a6"
+    "guide:drafts 3fe18a6",
+    "review_packet:ops/reviews/parent-living-alone-lonely-illinois.md",
+    "correction:drafts 2242f37"
    ]
   },
   "monitor": {
@@ -22808,9 +22859,9 @@
     "evidence": "The operator's Search Console record in state.json and scoreboard.search_console.",
     "output": "Demand topics for queries with no page; a title or description fix task for a low click-through page (search lane capacity permitting). No new read is a one-line result.",
     "why": "Real queries are the strongest demand evidence the site can get.",
-    "last_checked_utc": "2026-12-03T06:47Z",
-    "next_check_utc": "2026-12-04T06:47Z",
-    "last_result": "Checked 3 Dec 2026: newest read is Make 2 Dec 20:11Z (period 2-29 Nov, 2461 impressions, 8 clicks); already worked in full by project discovery lens search-demand (2 Dec 23:59Z) and I05 (3 Dec). Re-checked the queries against main b7e3a41: Medicare-assisted-living cluster owned by PJ01 (measuring #…",
+    "last_checked_utc": "2026-12-04T06:24Z",
+    "next_check_utc": "2026-12-05T06:24Z",
+    "last_result": "Checked 4 Dec 2026: newest Search Console read is still Make 2 Dec 20:11Z (period 2-29 Nov, 2461 impressions, 8 clicks), already worked by lens search-demand (2 Dec) and I05 (3 Dec); this session's LAUNCH carried no ||gsc|| read. No new read: nothing to add.",
     "last_added": 0
    },
    {
@@ -22905,6 +22956,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-04T06:24Z search-console +0: Checked 4 Dec 2026: newest Search Console read is still Make 2 Dec 20:11Z (period 2-29 Nov, 2461 impressions, 8 clicks), already worked by lens search-demand (…",
    "2026-12-04T06:03Z asset-gaps +0: 4 Dec: DEMAND.md Open on drafts has 2 topics. (1) Couples with different care needs in Illinois assisted living (worker, 1 Dec, open over 30 h, so buildable he…",
    "2026-12-04T06:02Z publish-ready +0: 4 Dec: compared every slug in build-guides.py on drafts with the package branch claude/package-20261203-3 at 2f2fd90 (main plus #169 batch, #171, #172): 0 draf…",
    "2026-12-03T23:57Z channel-yield +0: Read 3 Dec 2026: cloud.json scoreboard.daily 26 Nov-3 Dec and metrics.per_tag; state.json actions; growth.json ready. Facebook groups stay the only channel wit…",
@@ -22963,8 +23015,7 @@
    "2026-11-28T07:28Z asset-gaps +0: 28 Nov 07:3xZ: same evidence as the build plan pass minutes earlier (GSC 25 Nov read unchanged, DEMAND.md Open/Done, 44 drafts slugs, 32 main slugs, research/n…",
    "2026-11-28T06:46Z search-console +0: No Search Console read newer than 2026-11-25T20:35Z (this session's Make payload repeats it; recorded 26 Nov). Its candidates were worked earlier (#93/#96 Medi…",
    "2026-11-28T06:46Z publish-ready +0: 12 worker pages on drafts not on main; all 12 in open batch #90 (head 4815ca1). Field-by-field compare of GUIDES dicts (drafts vs batch): 8 identical; home-car…",
-   "2026-11-28T05:59Z draft-review +0: drafts c808dca vs main: 12 worker pages not on main, all 12 have packets in ops/reviews with counts line; guide commits since 12e63bd (home-care-or-assisted-li…",
-   "2026-11-28T00:20Z channel-yield +0: cloud.json daily 21-27 Nov: facebook 17 of 28 genuine visitors (fb-rp-1122 7, fb-nsh-1126 5, fb-evsk-1125 3, fb-glv-1124 1), search 3-4, email 0 (em-1125a/b be…"
+   "2026-11-28T05:59Z draft-review +0: drafts c808dca vs main: 12 worker pages not on main, all 12 have packets in ops/reviews with counts line; guide commits since 12e63bd (home-care-or-assisted-li…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
