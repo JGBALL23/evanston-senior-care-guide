@@ -4494,6 +4494,12 @@ GUIDES = [
                 "on <strong>1-800-843-6154</strong> (TTY 1-866-324-5553, relay 11), "
                 "Monday&ndash;Friday 8:30 a.m. to 5:00 p.m., excluding state "
                 "holidays.</p>",
+                "<p>A parent who cannot get to an FCRC does not have to. HFS's "
+                "Medicare Savings brochure (HFS 3757) says you can call DHS on "
+                "1-800-843-6154 to &ldquo;request an application&rdquo; or download "
+                "one from HFS's Medical Programs Forms page, and that &ldquo;A face "
+                "to face interview is not required.&rdquo; After you apply, DHS "
+                "sends a notice saying whether your parent can get the help.</p>",
                 "<p>The Department on Aging's 2026 chart names a second route: it "
                 "tells applicants &ldquo;you can apply at: "
                 "https://abe.illinois.gov/,&rdquo; the state's online Application "
