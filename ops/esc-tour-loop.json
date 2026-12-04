@@ -1132,41 +1132,22 @@
    "not_before": "package #168 must be merged and live on main first"
   },
   {
-   "id": "ACQ-606",
-   "task": "Verify the home page sources-box sentence of PR #185 (commit 07a891f) against its sources",
-   "workstream": "technical",
-   "lane": "technical",
+   "id": "ACQ-608",
+   "task": "Verify the sentences commit 977d73b on claude/life-plan-14-day-illustration added to illinois-life-plan-contracts",
+   "workstream": "search",
+   "lane": "search",
    "source": "followup",
-   "key": "verify-live:home:07a891f",
+   "key": "verify-live:illinois-life-plan-contracts:977d73b",
    "priority": 1,
-   "evidence": "PR #185, commit 07a891f on claude/home-sources-checkable (F820)",
-   "expected_tour_acquisition_value": "quality gate before publication: no sentence ships before a second reader verified it",
+   "evidence": "commit 977d73b (ACQ-607)",
+   "expected_tour_acquisition_value": "quality gate before publication",
    "impact": 2,
    "confidence": 4,
    "effort": 1,
    "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added at ops/reviews/live/home.md",
+   "done_when": "each changed sentence re-read against its source; packet line added at ops/reviews/live/illinois-life-plan-contracts.md",
    "status": "ready",
-   "found_utc": "2026-12-04T11:13Z"
-  },
-  {
-   "id": "ACQ-607",
-   "task": "Live-page improvement (review PR against main from current main, within the day's live-page limit): add one labelled illustration under 'What Illinois law protects, and what it leaves to you' on illinois-life-plan-contracts, after the 'The law and IDPH's rules require' list, walking one illustrative family through the 14-day cancellation window (which three events start it, the first full calendar day after the last of them, day fourteen, cancel without penalty, no required move-in before it ends). Before writing, re-read 210 ILCS 40/5 and 77 Ill. Adm. Code 396.50 on ilga.gov and name the three events exactly as the statute does (the F818 draft text mixes 'application fee' and 'first deposit': do not use it unless the statute's events match). No prices, no averages, labelled 'An illustration, not a real family.' Quotation checker FOUND; all suites; independent reader verify-live task.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "frontier-F818-life-plan-14-day-illustration",
-   "evidence": "F818 study 4 Dec 2026 (ops/strategy/F818-sweller-worked-examples.md): Sweller, van Merrienboer and Paas 2019 (Educational Psychology Review, open access) and NSW CESE 2017: worked examples help novices with rules whose parts interact when placed next to the rule. illinois-life-plan-contracts is live, has no example, and its 14-day bullet (ops/reviews/illinois-life-plan-contracts.md row C15) is such a rule; ilga.gov returned 503 on 4 Dec, so the statute wording must be re-read.",
-   "expected_tour_acquisition_value": "Life plan buyers (a BUYER segment of the 3 Dec addendum) understand their cancellation window at the contract stage and keep the guide as the page they trust before touring; measured as tour-form views from that guide.",
-   "impact": 2,
-   "confidence": 3,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main open with the illustration, build and every suite pass, quotation checker FOUND, statute events named as ilga.gov states them, verify-live task finished by an independent reader, PR number in planner/lanes[id=search]/open_prs; or a verdict that the statute's three events cannot be illustrated without legal interpretation",
-   "score": 3.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-04T11:14Z"
+   "found_utc": "2026-12-04T11:17Z"
   }
  ],
  "completed": [
@@ -16156,6 +16137,66 @@
    },
    "lesson": "A bullet lead that restates a 'this guide found no' finding as a flat fact is a scope defect; keep the hedge in the bold lead too.",
    "done_utc": "2026-12-04T10:25Z"
+  },
+  {
+   "id": "ACQ-606",
+   "task": "Verify the home page sources-box sentence of PR #185 (commit 07a891f) against its sources",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:home:07a891f",
+   "priority": 1,
+   "evidence": "PR #185, commit 07a891f on claude/home-sources-checkable (F820)",
+   "expected_tour_acquisition_value": "quality gate before publication: no sentence ships before a second reader verified it",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added at ops/reviews/live/home.md",
+   "status": "done",
+   "found_utc": "2026-12-04T11:13Z",
+   "result": "Independent reader agent (fresh context) checked commit 07a891f on claude/home-sources-checkable (PR #185): CareScout 2025 survey PDF re-read (Illinois assisted living $6,219, nursing home semi-private $8,304, private $9,216, statewide 2025 medians), calculator page's 30 November 2026 read date, /sourcing/ sentence, both links exist on main. Quotations checked: 0. Claims scope-checked: 6. Scope defects: 0. Corrections required: 0. Verdict: publish-ready. quotecheck reads only guides, so the reader ran it on a scratch copy of _dist/index.html (0 quotations, 9 cited pages readable). Note: /assisted-living-evanston/ shows $6,219 without a read date (not a guide; a later improvement).",
+   "verdicts": [
+    "publish-ready"
+   ],
+   "sources": [
+    "ops/reviews/live/home.md"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/home.md"
+   },
+   "done_utc": "2026-12-04T11:16Z"
+  },
+  {
+   "id": "ACQ-607",
+   "task": "Live-page improvement (review PR against main from current main, within the day's live-page limit): add one labelled illustration under 'What Illinois law protects, and what it leaves to you' on illinois-life-plan-contracts, after the 'The law and IDPH's rules require' list, walking one illustrative family through the 14-day cancellation window (which three events start it, the first full calendar day after the last of them, day fourteen, cancel without penalty, no required move-in before it ends). Before writing, re-read 210 ILCS 40/5 and 77 Ill. Adm. Code 396.50 on ilga.gov and name the three events exactly as the statute does (the F818 draft text mixes 'application fee' and 'first deposit': do not use it unless the statute's events match). No prices, no averages, labelled 'An illustration, not a real family.' Quotation checker FOUND; all suites; independent reader verify-live task.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-F818-life-plan-14-day-illustration",
+   "evidence": "F818 study 4 Dec 2026 (ops/strategy/F818-sweller-worked-examples.md): Sweller, van Merrienboer and Paas 2019 (Educational Psychology Review, open access) and NSW CESE 2017: worked examples help novices with rules whose parts interact when placed next to the rule. illinois-life-plan-contracts is live, has no example, and its 14-day bullet (ops/reviews/illinois-life-plan-contracts.md row C15) is such a rule; ilga.gov returned 503 on 4 Dec, so the statute wording must be re-read.",
+   "expected_tour_acquisition_value": "Life plan buyers (a BUYER segment of the 3 Dec addendum) understand their cancellation window at the contract stage and keep the guide as the page they trust before touring; measured as tour-form views from that guide.",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main open with the illustration, build and every suite pass, quotation checker FOUND, statute events named as ilga.gov states them, verify-live task finished by an independent reader, PR number in planner/lanes[id=search]/open_prs; or a verdict that the statute's three events cannot be illustrated without legal interpretation",
+   "score": 3.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-04T11:14Z",
+   "result": "Review PR #186 (claude/life-plan-14-day-illustration, 977d73b) adds one labelled illustration of the 14-day cancellation count to illinois-life-plan-contracts. Statute re-read on ilga.gov 4 Dec 2026 (210 ILCS 40/5 and 77 Ill. Adm. Code 396.50, with the Sectigo intermediate from ops/certs): the three events are signing, payment of an initial sum as a deposit or application fee, and receipt of the disclosure statement. The F818 draft was corrected twice: its order (fee before disclosure) would contradict 40/5(a), and its 'later deposit' sentence misread the payment event. Build and every suite pass; no new quotation. Verify-live ACQ-608 by a reader agent.",
+   "sources": [
+    "https://ftp.ilga.gov/ILCS/Ch%200210/Act%200040/021000400K5.html",
+    "https://ftp.ilga.gov/JCAR/AdminCode/077/077003960A00500R.html"
+   ],
+   "lesson": "A worked example needs the same statute reading as the rule: two of the study's draft sentences would have misstated the order or the events.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "186"
+   },
+   "done_utc": "2026-12-04T11:17Z"
   }
  ],
  "blocked": [],
@@ -16166,7 +16207,7 @@
   "picked": "none",
   "why": "Worked: six study blocks F809-F814 (4 drop, 2 watch), 2 orgs recorded, no task passed. stopped: no-worthwhile-work; resume: 15:00Z ACQ-076, ACQ-514 and project step"
  },
- "last_verified_action": "ACQ-596 done 2026-12-04T10:25Z: Review PR #183 (claude/independent-living-drawbacks, head 5240468, from main 209f38e which already holds #175): new section 'The drawbacks, stated plainly' on …",
+ "last_verified_action": "ACQ-607 done 2026-12-04T11:17Z: Review PR #186 (claude/life-plan-14-day-illustration, 977d73b) adds one labelled illustration of the 14-day cancellation count to illinois-life-plan-contracts.…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -17092,12 +17133,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScnpCojct6EnJRuXbJ",
-   "utc": "2026-12-04T11:14Z",
+   "utc": "2026-12-04T11:17Z",
    "since_utc": "2026-12-04T11:04Z",
    "current": {
-    "what": "ACQ-606",
-    "since_utc": "2026-12-04T11:13Z"
-   }
+    "what": "ACQ-608",
+    "since_utc": "2026-12-04T11:17Z"
+   },
+   "deliverables": [
+    "verification:ops/reviews/live/home.md",
+    "pr:186"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
@@ -22824,9 +22869,10 @@
     "plan_cooldown_hours": 48,
     "open_prs": [
      181,
-     183
+     183,
+     186
     ],
-    "owner_open": 9,
+    "owner_open": 10,
     "cooldown_until_utc": "2026-12-05T09:18Z",
     "last_planned_utc": "2026-12-03T09:18Z",
     "last_plan_result": "3 Dec: read the 2 Dec Search Console rows (queries, pages), main and package #159 _dist titles, descriptions and inbound links to the local pages. Passed earlier this session: Medicare guide -> /assisted-living-evanston/ (ACQ-483, PR #165). Failed: a nursing-homes-evanston link from the Medicare gu…"
