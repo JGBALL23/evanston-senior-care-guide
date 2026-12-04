@@ -16372,9 +16372,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScqYQfqtZNFzfK5ufy",
-   "utc": "2026-12-04T01:17Z",
+   "utc": "2026-12-04T01:19Z",
    "since_utc": "2026-12-04T01:10Z",
-   "productive_min": 7,
+   "productive_min": 8,
    "deliverables": [
     "project:PJ08 build",
     "audit:ops/reviews/live/illinois-medicaid-pending-nursing-home.md"
@@ -22406,6 +22406,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-04T01:19Z",
+     "run": "cse_014eaiScqYQfqtZNFzfK5ufy",
+     "key": "frontier-f575",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 5,
+     "added": 0,
+     "result": "4 Dec 2026: read the Part 5 (Cold Outreach) transcript of $100M Leads (podscripts.co, curl): personalize, big fast value, follow up more times and more ways. Gmail 4 Dec: Niles Township, Pestinger, CDEL threads one message, no reply. Applied: three in-thread follow-up texts offering the planner (em-1207n, em-1207p, em…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-04T01:17Z",
      "run": "cse_014eaiScqYQfqtZNFzfK5ufy",
      "key": "frontier-f574",
@@ -24036,17 +24047,6 @@
      "added": 0,
      "result": "3 Dec 2026: web search found the ETHS Alumni Association page and its newsletter The KIT (Fall 2024, Spring 2025 PDFs) on il01903927.schoolwires.net; that host was unreachable through the agent proxy (502, twice), www.eths.k12.il.us no connection, www.eths202.org/alumni 403; not retried another way; a third-party mirr…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T19:19Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f431",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "3 Dec 2026: wearehearken.com redirects to an Indiegraf product page (Hearken method guides not found, so the method's advice on outside answers was not read). Read wbez.org/curious-city (Playwright): listener questions about Chicago and the region via a Hearken form or email; 17 stories 12 Aug-2 Dec 2026, none on agin…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -34699,6 +34699,23 @@
      "run": "cse_014eaiScqYQfqtZNFzfK5ufy",
      "added": 0,
      "result": "4 Dec 2026: read Boomerang's '7 tips for getting more responses to your emails (with data)' (12 Feb 2016, 40M emails, vendor data). Ready proposals: 114-157 words (in range), 10-16-word subjects, no question. Applied: 3-5-word subject and one easy question on em-1205h, em-1208c, em-1209s; control em-1205c, em-1207m unchanged. Note ops/strategy/F574-email-response-data.md. Measure replies per group 14 days after send."
+    },
+    {
+     "id": "F575",
+     "priority": 3,
+     "lever": "teacher: Hormozi cold outreach follow-up",
+     "question": "LEARN. TEACHER (Hormozi, $100M Leads Part 5, Cold Outreach, his own audio transcript): what does he say about following up with strangers who did not answer, and about giving big fast value? Apply to the referrer emails of 3 Dec that have no reply: prepare the one allowed follow-up with new value for each that fits.",
+     "evidence": "Owner addendum 4 Dec 00:40Z: 'one follow-up after 4 days'; 3 Dec sends (Niles Township 01:30Z; Pestinger, CDEL 15:16Z) one message each, no reply (Gmail 4 Dec); the planner (PR #174) is new value that did not exist when they were sent.",
+     "output": "The note in ops/strategy/; follow-up texts in growth.json for the operator, or 'nothing to apply' with why.",
+     "why": "LEARN.md study blocks; the referrer email step has no human reply; a follow-up with new value is the cheapest second touch.",
+     "status": "explored",
+     "added_utc": "2026-12-04T01:19Z",
+     "added_by": "cse_014eaiScqYQfqtZNFzfK5ufy",
+     "verdict": "act",
+     "explored_utc": "2026-12-04T01:19Z",
+     "run": "cse_014eaiScqYQfqtZNFzfK5ufy",
+     "added": 0,
+     "result": "4 Dec 2026: read the Part 5 (Cold Outreach) transcript of $100M Leads (podscripts.co, curl): personalize, big fast value, follow up more times and more ways. Gmail 4 Dec: Niles Township, Pestinger, CDEL threads one message, no reply. Applied: three in-thread follow-up texts offering the planner (em-1207n, em-1207p, em-1207c), not before 7 Dec, only after the PDF is live. ElderSmart and Residential Home Health threads not found under their domains: no text. Note ops/strategy/F575-follow-up-with-new-value.md."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",

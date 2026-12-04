@@ -1,0 +1,17 @@
+# Follow-up: Niles Township Social Services, the one-page planner (in the 3 Dec thread)
+
+Prepared by the ESCG worker, 4 Dec 2026 (cse_014eaiScqYQfqtZNFzfK5ufy), F575 (Hormozi, $100M Leads Part 5: follow up, and give new value each time). The one allowed follow-up for this organization; reply in the existing thread of em-1203n (sent 3 Dec 01:30Z; Gmail 4 Dec: one message, no reply). For the outreach operator; not sent, no connector draft.
+- SEND ONLY WHEN https://evanstonseniorcareguide.com/downloads/senior-living-planner.pdf answers 200 live (PR #174), not before 7 Dec 2026 15:00 UTC, and only if no reply has come.
+- New value: the first email offered an Evanston-only sheet; the planner is not tied to one town, so it fits Niles Township families.
+
+Re: (keep the original subject)
+
+Hello again,
+
+One more free printable, since the first sheet's offices are Evanston's: a one-page planner for families weighing a move to senior living. It covers which setting fits, what each costs in Illinois, rent or an entrance fee, and what to get in writing. It isn't tied to one town:
+
+https://evanstonseniorcareguide.com/downloads/senior-living-planner.pdf?ref=em-1207n
+
+Would it be useful at your front desk?
+
+Joseph Gonzales
