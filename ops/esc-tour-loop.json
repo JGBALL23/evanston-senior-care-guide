@@ -16467,8 +16467,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSb9izFDjZfC258t3TN",
-   "utc": "2026-12-04T02:48Z",
-   "since_utc": "2026-12-04T02:48Z"
+   "utc": "2026-12-04T02:50Z",
+   "since_utc": "2026-12-04T02:48Z",
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -22628,6 +22629,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T02:50Z",
+     "run": "cse_014eaiSb9izFDjZfC258t3TN",
+     "key": "frontier-f622",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 4 Dec 2026: redfin.com/guides/live-video-chat-tours (request then 'a Redfin representative will be in touch shortly to confirm'); Redfin support and Zillow help 403, browser walk refused, not used. Same mechanism as L02: our thank-you text says who replies, never when. Not appliable without Joseph's own reply-tim…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-04T02:47Z",
      "run": "cse_014eaiScnwPemb9dCnGwfVvv",
      "key": "frontier-f621",
@@ -24252,17 +24264,6 @@
      "added": 0,
      "result": "3 Dec 2026: turbotax.intuit.com/how-it-works/ timed out in the browser and is 'Page not found' to curl (only footer terms); the interview is behind an account (not created). Nothing read about progress or 'not sure' handling; nothing applied. Reopen if a public walkthrough can be read. Note ops/strategy/F485-turbotax-…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T20:07Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f484",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "3 Dec 2026: read Schaefer's 2019 blog post announcing Marketing Rebellion (businessesgrow.com): customers buy on personal values, trust in brands low, ads unseen; 'the most human company wins'; no method in the post; book not read. Our ready texts are first-person, signed by Joseph, open with the reader's situation an…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -35723,9 +35724,14 @@
      "evidence": "'redfin' and 'zillow' appear in no question (grep 4 Dec 2026); earlier booked-visit walks covered schools, child care, hospices and life-plan communities (F393, F395, F411, F586).",
      "output": "The note in ops/strategy/; one wording fix as a review PR outside the tour form, or 'nothing to apply' with why.",
      "why": "Home-tour booking is the most practiced consumer path from browsing to a scheduled in-person visit.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T02:45Z",
-     "added_by": "cse_014eaiScnwPemb9dCnGwfVvv"
+     "added_by": "cse_014eaiScnwPemb9dCnGwfVvv",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T02:50Z",
+     "run": "cse_014eaiSb9izFDjZfC258t3TN",
+     "added": 0,
+     "result": "Read 4 Dec 2026: redfin.com/guides/live-video-chat-tours (request then 'a Redfin representative will be in touch shortly to confirm'); Redfin support and Zillow help 403, browser walk refused, not used. Same mechanism as L02: our thank-you text says who replies, never when. Not appliable without Joseph's own reply-time promise; reopens when he states it. Note ops/strategy/F622-home-tour-booking.md"
     },
     {
      "id": "F623",
