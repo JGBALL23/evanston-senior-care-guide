@@ -1173,38 +1173,22 @@
    "found_utc": "2026-12-03T20:52Z"
   },
   {
-   "id": "ACQ-552",
-   "task": "Add to the live guide illinois-medicare-savings-program what HFS 3757 says about estate claims for Medicare cost-sharing (one commit on accuracy PR #173), then an independent reader check",
+   "id": "ACQ-554",
+   "task": "Apply the recommended addition to illinois-medicare-savings-program from the reader check of 07db196: HFS 3757 'How Do I Apply?' routes (request an application from DHS by phone, download one, 'A face to face interview is not required'), citing each TTY number to its own source or confirming which is current (HFS 3757: 1-800-447-6404; HFS 3352: 1-866-324-5553); one commit on accuracy PR #173 while it is open (else a new review PR), then one reader check",
    "workstream": "technical",
    "lane": "technical",
-   "source": "plan",
-   "key": "refresh:illinois-medicare-savings-program:estate-claim",
+   "source": "followup",
+   "key": "addition:illinois-medicare-savings-program:apply-routes",
    "priority": 2,
-   "evidence": "F573 teardown, 4 Dec 2026: HFS 3757 ranks first for 'medicare savings program illinois' and states 'The State of Illinois will not place a claim on your estate for the amount of Medicare cost-sharing expenses paid by the state.'; the live guide (main 8bf3790) says nothing about estate recovery. Make read 2 Dec 2026: guide 47 impressions at 40.9.",
-   "expected_tour_acquisition_value": "Removes a fear that stops eligible families from applying; a more complete Illinois answer for a page that ranks for its state query.",
+   "evidence": "ops/reviews/live/illinois-medicare-savings-program.md, reader check 2026-12-04 of 07db196",
+   "expected_tour_acquisition_value": "A parent who cannot get to an office learns they can apply by phone or mail with no interview: fewer families stop at the application step.",
    "impact": 2,
    "confidence": 4,
    "effort": 1,
    "executor": "worker (research and preparation only)",
-   "done_when": "commit on PR #173 with all suites passing and quotecheck FOUND; reader check finished",
-   "score": 8.0,
+   "done_when": "commit on the review PR with suites passing and quotecheck FOUND; reader check finished",
    "status": "ready",
-   "found_utc": "2026-12-04T00:22Z"
-  },
-  {
-   "id": "ACQ-553",
-   "task": "Verify the addition to illinois-medicare-savings-program (commit 07db196 on claude/accuracy-20261204) by an independent reader",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:illinois-medicare-savings-program:07db196",
-   "priority": 1,
-   "evidence": "ACQ-552 commit 07db196 (HFS 3757 estate claim)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-04T00:22Z"
+   "found_utc": "2026-12-04T00:23Z"
   }
  ],
  "completed": [
@@ -14714,6 +14698,53 @@
     "ref": "#173"
    },
    "done_utc": "2026-12-04T00:18Z"
+  },
+  {
+   "id": "ACQ-553",
+   "task": "Verify the addition to illinois-medicare-savings-program (commit 07db196 on claude/accuracy-20261204) by an independent reader",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-medicare-savings-program:07db196",
+   "priority": 1,
+   "evidence": "ACQ-552 commit 07db196 (HFS 3757 estate claim)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-04T00:22Z",
+   "result": "Independent reader checked 07db196: 10/10 quotations FOUND; the HFS 3757 estate-claim sentence matches in wording and scope (QMB, SLMB, QI; Medicare cost-sharing only; other Medicaid services linked to the estate recovery guide): Corrections verified. Recommended addition (phone or download application, no face-to-face interview, conflicting TTY numbers) queued.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-medicare-savings-program.md"
+   },
+   "done_utc": "2026-12-04T00:23Z"
+  },
+  {
+   "id": "ACQ-552",
+   "task": "Add to the live guide illinois-medicare-savings-program what HFS 3757 says about estate claims for Medicare cost-sharing (one commit on accuracy PR #173), then an independent reader check",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "refresh:illinois-medicare-savings-program:estate-claim",
+   "priority": 2,
+   "evidence": "F573 teardown, 4 Dec 2026: HFS 3757 ranks first for 'medicare savings program illinois' and states 'The State of Illinois will not place a claim on your estate for the amount of Medicare cost-sharing expenses paid by the state.'; the live guide (main 8bf3790) says nothing about estate recovery. Make read 2 Dec 2026: guide 47 impressions at 40.9.",
+   "expected_tour_acquisition_value": "Removes a fear that stops eligible families from applying; a more complete Illinois answer for a page that ranks for its state query.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "commit on PR #173 with all suites passing and quotecheck FOUND; reader check finished",
+   "score": 8.0,
+   "status": "done",
+   "found_utc": "2026-12-04T00:22Z",
+   "result": "Live guide illinois-medicare-savings-program gains HFS 3757's sentence that Illinois places no estate claim for Medicare cost-sharing it paid, scoped and linked to the estate recovery guide (commit 07db196 on review PR #173); quotecheck 10/10, all suites pass; reader verified (ACQ-553).",
+   "deliverable": {
+    "type": "correction",
+    "ref": "#173"
+   },
+   "done_utc": "2026-12-04T00:23Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -14724,7 +14755,7 @@
   "picked": "none (no ready tasks)",
   "why": "Worked: 6 frontier questions answered from their own sources (F532 act: Senior Connections handoff em-1209s prepared; F527, F533 drop; F531, F534, F535 watch); stopped: time; resume: next session continues study questions"
  },
- "last_verified_action": "ACQ-545 done 2026-12-04T00:18Z: Newer-source check of the four Illinois guides near page one, 4 Dec 2026: benefit access current (IDoA limits unchanged; SB1302 not law); estate recovery curre…",
+ "last_verified_action": "ACQ-552 done 2026-12-04T00:23Z: Live guide illinois-medicare-savings-program gains HFS 3757's sentence that Illinois places no estate claim for Medicare cost-sharing it paid, scoped and linke…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -15633,9 +15664,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScTZ5XXpMqkfkYmgyp",
-   "utc": "2026-12-04T00:22Z",
+   "utc": "2026-12-04T00:23Z",
    "since_utc": "2026-12-03T23:57Z",
-   "productive_min": 9,
+   "productive_min": 11,
    "deliverables": [
     "verification:ops/reviews/live/illinois-nursing-home-preadmission-screening.md",
     "verification:ops/reviews/live/illinois-nursing-home-preadmission-screening.md",
@@ -15645,12 +15676,10 @@
     "verification:ops/reviews/live/illinois-nursing-home-preadmission-screening.md",
     "verification:ops/reviews/live/illinois-supportive-living-program.md",
     "correction:#173",
+    "correction:#173",
+    "verification:ops/reviews/live/illinois-medicare-savings-program.md",
     "correction:#173"
-   ],
-   "current": {
-    "what": "ACQ-552",
-    "since_utc": "2026-12-04T00:22Z"
-   }
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -35460,5 +35489,5 @@
    ]
   }
  },
- "next_discovery": "Open study questions F527 and F531-F535 come next; sweep channel-yield is due 4 Dec 00:03Z, monitor 04:44Z, package cut 05:00Z. Waiting on Joseph: citation-host decisions (ACQ-513/516/517/520), ACQ-396, ACQ-484."
+ "next_discovery": "ACQ-554 (MSP apply routes, one commit on PR #173 and a reader check) is ready; study questions F335-F341 open from 06:00Z; monitor 04:44Z; package cut 05:00Z should carry accuracy PR #173 (every commit reader-verified) with #168/#169. Waiting on Joseph: citation-host decisions (ACQ-513/516/517/520), ACQ-396, ACQ-484. Supervising session: FTC disclosure placement (growth.json log, F572)."
 }

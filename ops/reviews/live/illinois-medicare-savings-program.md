@@ -31,3 +31,22 @@ None.
 Quotations checked: 9. Claims scope-checked: 12. Scope defects: 0. Corrections required: 0.
 
 Verdict: holds
+
+## Reader check 2026-12-04
+
+Commit 07db196 on claude/accuracy-20261204 (adds one paragraph under "What each programme actually pays for" and HFS 3757 to Sources). Quotation checker on the branch: 10 quotations, 10 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 4 cited pages, 0 unreadable. HFS 3757 page fetched and read in full by this reader (HFS 3757 (R-08-23), HTTP 200 today).
+
+- "Families who know about Medicaid estate recovery often ask whether this help is paid back after a parent dies." Framing sentence, no source claim; it introduces the beneficiary's (parent's) estate, which is whose estate the source sentence names ("your estate", addressed to the Medicare beneficiary). Same scope.
+- "HFS's brochure on these programmes (HFS 3757) answers it: “The State of Illinois will not place a claim on your estate for the amount of Medicare cost-sharing expenses paid by the state.”" Source, HFS 3757 "Medicare Savings for Qualified Beneficiaries", under "How Do I Know If I Qualify?": "The State of Illinois will not place a claim on your estate for the amount of Medicare cost-sharing expenses paid by the state." FOUND, character for character. The brochure's own table names its "Cost Sharing Program[s]" as QMB, SLIB/SLMB and QI-1, i.e. the three programmes this guide covers; payer Illinois Medicaid, place Illinois, person the beneficiary; the sentence is not tied to the brochure's 2023 figures. Same scope.
+- "That covers the Medicare costs these programmes pay; it does not cover other Medicaid services, such as long-term care, which Illinois Medicaid estate recovery explains." Source limits the promise to "the amount of Medicare cost-sharing expenses paid by the state"; the guide states that limit in the same sentence and, for the cases the brochure does not address, points to /guides/illinois-medicaid-estate-recovery/ (present on main; it cites HFS for recovery of long-term-care spending). Same scope. Link resolves on main.
+- "The same brochure's income figures are older than the 2026 chart, so use the chart for the limits." Source table footnote: "*2023 levels, these limits may increase slightly each year." True; the brochure's resource figures ($9,090.00 / $15,160.00) are also not current, and "use the chart for the limits" already sends the reader to the 2026 chart for both. Same scope.
+- Sources entry "Illinois HFS — Medicare Savings for Qualified Beneficiaries brochure (HFS 3757)" -> https://hfs.illinois.gov/info/brochures-and-forms/brochures/hfs3757.html: title matches the page heading "HFS 3757 Medicare Savings for Qualified Beneficiaries"; URL returns 200.
+
+Recommended addition (not a defect; Improve, verify in a later session): HFS 3757, under "How Do I Apply?", gives routes for a parent who cannot get to an FCRC, which the guide's "How to apply" section leaves out: "To learn more about Medicare Cost Sharing or to request an application call the Department of Human Services (DHS) at 1-800-843-6154 (TTY: 1-800-447-6404). The call is free. You may download an application from the Internet at Medical Programs Forms Web page. A face to face interview is not required." Scope: Illinois, QMB/SLMB/QI-1 applicants. Note the TTY there (1-800-447-6404) differs from HFS 3352's (1-866-324-5553); if added, quote each with its source or confirm which is current.
+
+Quotations checked: 1. Claims scope-checked: 5. Scope defects: 0. Corrections required: 0.
+
+Corrections verified
+
+Reader: agent in cse_014eaiScTZ5XXpMqkfkYmgyp
+Corrections verified: 2026-12-04, independent reader agent (cse_014eaiScTZ5XXpMqkfkYmgyp), commit 07db196; PR #173. Recommended addition (apply by phone or download; no face-to-face interview; TTY numbers differ between HFS 3757 and HFS 3352) queued for a later session.
