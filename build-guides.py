@@ -4507,10 +4507,14 @@ GUIDES = [
                 "&ldquo;A face "
                 "to face interview is not required.&rdquo; After you apply, DHS "
                 "sends a notice saying whether your parent can get the help. The "
-                "form itself says to mail the completed application, with copies, "
-                "to your local FCRC &mdash; not to the department's Chicago office "
-                "at 401 South Clinton, which the form reserves for fair-hearing "
-                "requests &mdash; and to allow 45 days for a decision.</p>",
+                "form itself says to mail the completed application, with copies of "
+                "the proofs it asks for, to your local FCRC &mdash; not to the "
+                "department's Chicago office at 401 South Clinton, which the form "
+                "reserves for fair-hearing requests &mdash; and to allow 45 days for "
+                "a decision. If your parent is turned down or disagrees with the "
+                "decision, the form says they have the right to a fair hearing, "
+                "which they can ask for by calling 1-800-435-0774 (TTY "
+                "1-877-734-7429) or by writing to that Chicago address.</p>",
                 "<p>The Department on Aging's 2026 chart names a second route: it "
                 "tells applicants &ldquo;you can apply at: "
                 "https://abe.illinois.gov/,&rdquo; the state's online Application "
