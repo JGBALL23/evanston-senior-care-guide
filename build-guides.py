@@ -507,6 +507,10 @@ SRC = {
                        'https://www.medicare.gov/publications/11441-talking-with-a-friends-or-family-members-doctor-during-an-appointment.pdf'),
     "medicare_talk": ('Medicare.gov \u2014 Talk to someone',
                       'https://www.medicare.gov/talk-to-someone'),
+    "idoa_icc": ('Illinois Department on Aging — Illinois Care Connections (ICC) Referrals',
+                 'https://ilaging.illinois.gov/forprofessionals/referrals-to-il-care-connections.html'),
+    "medicare_depression": ('Medicare.gov — Depression screening',
+                            'https://www.medicare.gov/coverage/depression-screening'),
 }
 
 
@@ -10206,6 +10210,126 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "parent-living-alone-lonely-illinois",
+        "bridge": ("Finding company and support for a parent who lives alone is a "
+                   "different question from knowing what kind of care, if any, they "
+                   "need now."),
+        "reviewed": "2026-12-04",
+        "title": "A Parent Living Alone and Lonely in Illinois: Who Helps, What It Costs",
+        "h1": "My parent lives alone and is lonely: what help is there in Illinois?",
+        "desc": ("After a spouse dies, a parent can be left alone. The Senior HelpLine, "
+                 "Illinois Care Connections, group meals and what Medicare covers."),
+        "intent": "my mom is lonely after dad died elderly parent living alone Illinois help",
+        "answer": ("<strong>Start with one call to the Senior HelpLine.</strong> The "
+                   "Illinois Department on Aging&rsquo;s HelpLine, 1-800-252-8966 (dial "
+                   "711 for Illinois Relay), links people 60 and older and their "
+                   "caregivers &ldquo;to local resources and support services in their "
+                   "communities.&rdquo; It is open Monday to Friday, 8:30 a.m. to 5:00 "
+                   "p.m. A parent of 60 or more who is isolated can also be referred to "
+                   "Illinois Care Connections, a state programme that provides "
+                   "technology and assistive devices, such as a tablet or a video "
+                   "doorbell, with no income or asset test. Group meals at senior "
+                   "centres and other sites are arranged through the local Area Agency "
+                   "on Aging, and Medicare Part B covers a yearly depression screening."),
+        "sources": srcs("idoa_helpline", "idoa_icc", "idoa_nutrition",
+                        "idoa_aaa_list", "medicare_depression", "medicare_awv"),
+        "body": [
+            ("Who to call first", [
+                "<p>The Department on Aging says its Senior HelpLine can help you "
+                "&ldquo;locate services in your community, evaluate your needs and "
+                "answer your questions, connect you with local care coordination "
+                "services, and provide helpful information, assistance, and "
+                "literature.&rdquo; You can call for your parent: the page says the "
+                "team can help whether you are looking for support for yourself or a "
+                "loved one. The number is 1-800-252-8966, Monday "
+                "to Friday, 8:30 a.m. to 5:00 p.m.; people who are deaf or have speech "
+                "impairments can dial 711 (Illinois Relay). The page suggests having "
+                "your parent&rsquo;s name, age, address, the services they already "
+                "receive and daytime telephone numbers to hand.</p>",
+                "<p>You can also go straight to the local Area Agency on Aging. For "
+                "suburban Cook County, the Department&rsquo;s list names AgeOptions, "
+                "Inc., at 1-800-699-9043 (for the suburban Cook County area only) or "
+                "708-383-0258; for a parent in the City of Chicago, it names the "
+                "Chicago Department of Family and Support Services, 312-746-5682. If "
+                "your parent lives in another state, the HelpLine page points to the "
+                "Eldercare Locator.</p>",
+            ]),
+            ("Tablets, video doorbells and other devices: Illinois Care Connections", [
+                "<p>Illinois Care Connections (ICC) &ldquo;provides technology and "
+                "assistive devices to older adults living in the community&rdquo;. "
+                "It is for people aged 60 or over who live in the community. The "
+                "Department says &ldquo;There are no income or asset "
+                "requirements&rdquo; and that &ldquo;Older adults who are socially "
+                "isolated are also eligible for ICC services.&rdquo; Among those it "
+                "says may benefit are people who &ldquo;Live alone and/or are "
+                "physically unable to leave the house for social activities.&rdquo;</p>",
+                "<p>The examples it lists include an iPad or Android tablet, a laptop, "
+                "headphones, a Wi-Fi router for internet access if needed, a video "
+                "doorbell, a keyless smart lock, a voice-activated home assistant, "
+                "smart light bulbs and robotic pets, as well as canes, walkers, shower "
+                "chairs and non-prescription vision and hearing devices. It does not "
+                "provide hearing aids, prescription items, installed grab bars or "
+                "shower benches, or electric scooters and wheelchairs.</p>",
+                "<p>A family cannot apply directly. The referral must come from an "
+                "Area Agency on Aging, a provider it funds, an adult day service, Adult "
+                "Protective Services, a Care Coordination Unit or the Home Care "
+                "Ombudsman; the page says &ldquo;All other provider types must refer "
+                "through one of the above provider types.&rdquo; Your parent does not "
+                "need to be enrolled in the Community Care Program or receiving Older "
+                "Americans Act services at the time of the referral. The referral form is "
+                "filled in with the older person and includes &ldquo;a three-question "
+                "assessment for loneliness.&rdquo; So the practical step is to ask the "
+                "Senior HelpLine or the Area Agency on Aging for an ICC referral.</p>",
+            ]),
+            ("Meals in company, and meals at home", [
+                "<p>The Department funds group (congregate) dining through the Area "
+                "Agencies on Aging. It says meals are served throughout the week at "
+                "&ldquo;approximately 400 sites across the State, including senior "
+                "centers, churches, senior housing buildings, community buildings, and "
+                "restaurants and food trucks in certain areas.&rdquo; To join, the "
+                "page says to contact your Area Agency on Aging or a nutrition provider "
+                "near you. A parent who cannot get out can ask about home-delivered "
+                "meals instead: see "
+                '<a href="/guides/illinois-home-delivered-meals/">Can my parent get '
+                "home-delivered meals in Illinois?</a> For company during the day, "
+                '<a href="/guides/adult-day-care-medicare-illinois-va/">adult day '
+                "programmes</a> are another option, with what Illinois and the VA "
+                "pay towards them.</p>",
+            ]),
+            ("What Medicare covers that bears on it", [
+                "<p>Medicare Part B covers a depression screening once a year, and "
+                "your parent pays nothing if the provider accepts assignment. During "
+                "it, Medicare.gov says, the doctor or other provider &ldquo;will ask "
+                "you questions to find out if you have depression.&rdquo; It must be "
+                "done in a primary care setting, such as a doctor&rsquo;s office, where "
+                "follow-up treatment or referrals are available; follow-up treatment "
+                "may carry a copayment or coinsurance.</p>",
+                "<p>The yearly &ldquo;Wellness&rdquo; visit, also under Part B and "
+                "once every 12 months, is a conversation with the doctor to build a "
+                "prevention plan, starting from a questionnaire called a &ldquo;Health "
+                "Risk Assessment.&rdquo; Medicare.gov says that specific health "
+                "concerns belong in a separate appointment, so that the visit stays "
+                "focused on prevention.</p>",
+                "<p>Medicare.gov&rsquo;s depression screening page also says: "
+                "&ldquo;If you or someone you know is struggling or in crisis, call or "
+                "text 988, the free and confidential Suicide &amp; Crisis "
+                "Lifeline.&rdquo;</p>",
+            ]),
+            ("Staying at home, or a move", [
+                "<p>None of the programmes above asks a parent to move. If the family is also wondering "
+                "whether living alone still works, two guides set out the choices "
+                "without pressure: "
+                '<a href="/guides/independent-living-evanston/">independent living '
+                "in Evanston and the North Shore</a>, for a parent who wants company "
+                "and less upkeep but needs little care, and "
+                '<a href="/guides/home-care-or-assisted-living-illinois/">home care '
+                "or assisted living</a>, for a parent who now needs help with daily "
+                "tasks. The <a href=\"/\">six-question assessment</a> can help you see "
+                "which of those questions you are really facing.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -10882,6 +11006,11 @@ CARDS = {
         "Can I call Medicare for my parent?",
         "1-800-MEDICARE needs your parent's verbal permission or the CMS-10106 "
         "form; online, you can call straight away."),
+    "parent-living-alone-lonely-illinois": (
+        "Staying at home",
+        "My parent lives alone and is lonely: what help is there?",
+        "The Senior HelpLine, Illinois Care Connections devices for isolated "
+        "adults 60+, group meals, and the Medicare depression screening."),
 }
 
 
