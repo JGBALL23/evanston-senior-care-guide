@@ -14,6 +14,8 @@ Once the regular work is done (package, ready tasks, projects due, inspections, 
 2. STUDY one source in depth: a whole lesson, chapter or case, or a company's whole path from the search result to the booked visit. At least every second block is a big company or a well-known entrepreneur: Alex Hormozi's free courses and books, lesson by lesson, and companies that win a first call or a booked visit at scale. A fact for a guide (one Medicare page, one rule) is content research: queue it as a task, it is not a study block.
 3. APPLY one thing in the same session (step 4 below) and record the question with what changed.
 
+Since 3 Dec 2026 (the owner: ChatGPT rated our client acquisition 2/10; he wants 10/10) every block applies to client acquisition: more referrers reached (PJ08), pages and posts aimed at the families who tour (independent living, life plan and downsizing decisions in Evanston and the North Shore), links from local sites, or keeping visitors who are not ready yet. A study whose lesson cannot reach one of these is the wrong study.
+
 The helper keeps six questions open while those hours have room. A close for "no worthwhile work" is accepted once the session has answered six, and the next session starts at once: the day's hours come from that chain of sessions, never from padding one session. Deep beats many: when the sources run thin, take a deeper one (a whole course module, a company's complete path) rather than a quicker question. A block that honestly changes nothing is still recorded, with the reason. Never stop without a close: if your working context is too large to go on well, close with --stop-reason context-full.
 
 ## The loop
