@@ -271,3 +271,5 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F643 dental and eye-care offices: drop (no local practice publishes an outside-resource page; CDS resource page gone). ops/strategy/F643-dental-eye-offices.md
 - F645 Evanston condo newsletters: drop (resident-only portals, no published route). ops/strategy/F645-condo-newsletters.md
 - F642 Sugarman and F644 Caples: watch, source not legitimately readable (ops/strategy/F642-F644-unreadable-copy-teachers.md)
+- F671 (4 Dec 2026): Mom's Meals' pages for case managers: act. Six hand-over moments mapped to the who-to-call sheet, and a 149-word email using four (ops/proposals/pj08-hand-over-moments.md); three-version rotation with F634 and F672; an "Is this sheet for you?" box on the page is proposed only.
+- F672 (4 Dec 2026): Adam Grant, Give and Take (TED transcript, ch. 1, discussion guide): act. Advice-ask first email (ops/proposals/pj08-advice-ask-grant.md), one five-minute question; group of local helpers on watch until three offices reply.

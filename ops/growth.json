@@ -279,7 +279,6 @@
   ]
  },
  "log": [
-  "2026-12-01T16:00Z worker cse_014eaiSbjA9abjeV32bFu4CT ACQ-379: audit of 13 sent outreach emails (all with google.com/url link text; 9 from the second identity); Gmail connector create_draft shown to rewrite every link (test draft, deleted); 6 follow-ups rewritten as corrected first emails; link_defect note on every ready email item",
   "2026-12-01T15:46Z worker cse_014eaiSbjA9abjeV32bFu4CT: 9 ready email items set to hold (link_defect) so no connector draft with redirect links is sent",
   "2026-12-01T16:46Z worker ACQ-383: Northwestern Well-being corrected first email ready (ops/proposals/northwestern-wellbeing-senior-adult-care.md, em-1201n)",
   "2026-12-01T16:48Z worker L01: P-WARM-DIRECT ready (one-to-one ask for Joseph to send himself, tag warm-<MMDD>d)",
@@ -318,7 +317,8 @@
   "2026-12-04 worker cse_014eaiSbXE3pjCqhHDVqXzMw, F596: North Suburban YMCA's Senior Resources page (Northbrook) lists outside resources for older adults including a commercial firm's article; proposal em-1208y (planner, from 8 Dec, only once the PDF is live) in ops/proposals/nsymca-senior-resources-planner.md. McGaw YMCA Evanston: its site shows no older-adult resource page or general address in the page source.",
   "2026-12-04 worker cse_014eaiSaW2LqzV31H1P9GL7T: F628 host reader note (nl-host) ready; F630 Chicago Lighthouse ACT em-1207l, Hadley WATCH; F631 Endeavor WATCH.",
   "2026-12-04 worker cse_014eaiSeQaYVFtHWGjDtQ45u: F647 cold email benchmarks (Hunter 4.5%, Belkins 0.45%): 0 human replies from ~25 sends (9 of the first 13 faulty) is within normal range; judge PJ08 replies at 60 clean sends, not before.",
-  "2026-12-04 worker (F341): em-1128b tip text gains one limitation sentence (HelpLine weekday hours, re-read on IDoA's page today)."
+  "2026-12-04 worker (F341): em-1128b tip text gains one limitation sentence (HelpLine weekday hours, re-read on IDoA's page today).",
+  "2026-12-04 worker: F671/F672 studies -> two PJ08 first-email versions (hand-over moments, advice ask) and a three-arm rotation rule for the operator"
  ],
  "ready": [
   {
@@ -1585,6 +1585,19 @@
    "not_before_utc": "2026-12-09T15:00Z",
    "file": "ops/proposals/maine-township-home-care-or-assisted-living.md",
    "note": "Statewide comparison offer to a township next to Niles Township; compose in Gmail's own window from the guide's address, never a connector draft; run the in:sent domain check first."
+  },
+  {
+   "type": "template",
+   "for": "operator",
+   "status": "ready",
+   "project": "PJ08",
+   "source": "F671+F672",
+   "created_utc": "2026-12-04T07:00Z",
+   "files": [
+    "ops/proposals/pj08-hand-over-moments.md",
+    "ops/proposals/pj08-advice-ask-grant.md"
+   ],
+   "note": "Two new first-email versions for PJ08. New first contacts rotate F634 template / F671 hand-over moments / F672 advice ask until each has eight sends; own tag letter per arm; judged on human replies and tagged visits by 31 Dec 2026. Each use still needs its own proposal file, duplicate check and class count."
   }
  ]
 }
