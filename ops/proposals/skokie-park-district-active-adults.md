@@ -16,7 +16,7 @@ Subject: Free who-to-call sheet for your 60+ lounge
 
 Hello Skokie Park District Active Adults team,
 
-Your 60+ program at Oakton Community Center meets people every week, and your monthly Medicare 101 drop-in draws people with care questions. Some of them may be worried about a parent, spouse or friend in Evanston. For them, this free one-page sheet lists the public office to call: where to start, help to stay at home, help for the caregiver, a care facility not treating someone right, or someone unsafe or exploited. Most numbers are Evanston offices; the Illinois Senior HelpLine and the Adult Protective Services hotline serve Skokie too:
+Your 60+ program at Oakton Community Center meets people every week, and your monthly Medicare 101 drop-in draws people with care questions. Some may worry about a parent or friend in Evanston. For them, this free one-page sheet lists the public office to call: where to start, help to stay at home, help for the caregiver, a care facility not treating someone right, or someone unsafe. Most numbers are Evanston offices; the Senior HelpLine and Adult Protective Services hotline serve Skokie too:
 
 https://evanstonseniorcareguide.com/downloads/evanston-who-to-call.pdf?ref=em-1209a
 

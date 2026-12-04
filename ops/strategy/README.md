@@ -287,3 +287,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F686 (4 Dec 2026) Jill Konrath, SNAP: act; a true holiday-visit opening sentence added to five ready PJ08 emails (Priority test). ops/strategy/F686-konrath-busy-buyers.md
 - F684 (4 Dec 2026) Cleveland Clinic article-to-appointment path: watch; out-of-state line for the Medicare guide worded and parked until the page's current test is judged. ops/strategy/F684-cleveland-clinic-article-path.md
 - F687 (4 Dec 2026) suburban newspapers' community routes: act; one prepared item np-1209a (Daily Northwestern City desk); Daily Herald and The Record watch, Tribune suburban, Journal & Topics and JWC drop. ops/strategy/F687-suburban-newspapers.md
+- F685 (4 Dec 2026) chronic-disease and 60+ class programs: act; Skokie Park District Active Adults offer prepared (em-1209a); hospital and other park programs dropped or watched (no general address). ops/strategy/F685-chronic-disease-programs.md
