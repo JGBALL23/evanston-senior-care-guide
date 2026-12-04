@@ -17179,7 +17179,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbXrm7R7kpp6GWz39p",
-   "utc": "2026-12-04T15:00Z",
+   "utc": "2026-12-04T15:03Z",
    "since_utc": "2026-12-04T14:57Z",
    "productive_min": 1,
    "deliverables": [
@@ -23486,6 +23486,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T15:03Z",
+     "run": "cse_014eaiSbXrm7R7kpp6GWz39p",
+     "key": "frontier-f849",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 4 Dec 2026: halab.northwestern.edu/hearing-loss-support (names HLAA North Shore and Lincoln Park chapters as active; Lincoln Park site hearinglosschicagolp.org answers 403); hlaa-cns.org home, additional-resources, contact-us, hospital-safety-1. HLAA Chicago North Shore meets monthly at North Shore Senior Center …",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-04T12:41Z",
      "run": "cse_014eaiSck3knFqV4gyiDQbFt",
      "key": "frontier-f848",
@@ -25120,17 +25131,6 @@
      "candidates": 1,
      "added": 0,
      "result": "4 Dec 2026: hanulusa.org home and About read, one web search; F269 (3 Dec) found none locally. Hanul: Chicago, Mount Prospect, Lincolnshire, itself a home care and adult day provider, no general email in text read; no Glenview/Northbrook/Skokie organization found; our material English only. Drop; recorded in growth.js…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T07:49Z",
-     "run": "cse_014eaiSbAoUicANuoSA3S5ib",
-     "key": "frontier-f702",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "4 Dec 2026: homelight.com/blog/how-to-sell-your-parents-house/ read (headings, all next steps: cash-offer box, agent quiz, net-proceeds and timing calculators). Copyable mechanism (tool at point of use) duplicates F699/ACQ-600; agent matching cannot be copied without recommending providers. Drop. Note ops/strategy/F70…",
      "verdict": "drop"
     }
    ],
@@ -40479,6 +40479,23 @@
      "run": "cse_014eaiSck3knFqV4gyiDQbFt",
      "added": 0,
      "result": "Read 4 Dec 2026: northbrook.il.us home, site search, page 440 Senior Housing Resources (now the business directory's Senior Housing category: 4 housing sites and programs). A guide website does not fit that directory; no general senior-services address published. Applied: the optional Northbrook call removed from the ONLY YOU line. Note ops/strategy/F848-northbrook-directory.md."
+    },
+    {
+     "id": "F849",
+     "priority": 3,
+     "lever": "referrers (PJ08): hearing-loss support …",
+     "question": "PARTNERS (new referrer class: hearing-loss groups). Does the Hearing Loss Association of America have an active chapter serving Evanston and the North Shore that publishes a meeting place, a newsletter or a resources list with a general route, so that it can be a roster record for PJ08?",
+     "evidence": "Chapter's own site and the page that points to it, read this session; growth.json orgs (no hearing-loss group among 73 records).",
+     "output": "growth.json orgs record (ACT held, WATCH or DROP).",
+     "why": "Hearing loss is common among the older adults whose families decide about care, and no hearing-loss group is on the roster; Northwestern's hearing lab names a North Shore chapter.",
+     "status": "explored",
+     "added_utc": "2026-12-04T15:03Z",
+     "added_by": "cse_014eaiSbXrm7R7kpp6GWz39p",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T15:03Z",
+     "run": "cse_014eaiSbXrm7R7kpp6GWz39p",
+     "added": 0,
+     "result": "Read 4 Dec 2026: halab.northwestern.edu/hearing-loss-support (names HLAA North Shore and Lincoln Park chapters as active; Lincoln Park site hearinglosschicagolp.org answers 403); hlaa-cns.org home, additional-resources, contact-us, hospital-safety-1. HLAA Chicago North Shore meets monthly at North Shore Senior Center (Northfield), free, with a newsletter; its resources list holds only national organizations; the only general route is a web form. Roster record added to growth.json orgs as WATCH: a form is Joseph's under Handoffs and ready_stock_hold is on; reopens if the guide gains a hearing-…"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
