@@ -3,6 +3,7 @@
 Prepared by the ESCG worker, 4 Dec 2026 (cse_014eaiScqYQfqtZNFzfK5ufy), F576 (NASMM's public member directory as a referrer list) for project PJ08. For the outreach operator; not sent, no Gmail draft (compose in Gmail's own window, then confirm the sent copy has no google.com/url link).
 
 - SEND ONLY WHEN https://evanstonseniorcareguide.com/downloads/senior-living-planner.pdf answers 200 live (PR #174). Not before 10 Dec 2026 15:00 UTC (the operator may redate it).
+- Planner condition met 4 Dec 2026 (F847): the PDF answers 200 live since #168 (main 209f38e) went live at 12:30Z. Any date or no-reply condition on the line above still applies.
 - Route: the business email published in its own listing in NASMM's member directory (nasmm.org/find-a-move-manager, search within 10 miles of 60201, read 4 Dec 2026); the address stays in the operator's records, not in this public file.
 - Page read: https://www.joyofdownsizing.com/ (WebFetch 4 Dec: based in Evanston; serves "Evanston, Chicago, and the North Shore"; senior relocations and downsizing for empty nesters or senior parents).
 - Why them: a senior move manager is hired in the weeks a move is decided; the planner covers the decisions just before (which setting, costs, rent or entrance fee, what to get in writing, the pace of a move).

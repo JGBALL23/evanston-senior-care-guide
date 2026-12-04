@@ -17168,9 +17168,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSck3knFqV4gyiDQbFt",
-   "utc": "2026-12-04T12:39Z",
+   "utc": "2026-12-04T12:41Z",
    "since_utc": "2026-12-04T12:33Z",
-   "productive_min": 4
+   "productive_min": 6
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
@@ -23499,6 +23499,28 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T12:41Z",
+     "run": "cse_014eaiSck3knFqV4gyiDQbFt",
+     "key": "frontier-f847",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 4 Dec 2026: 83 links in the 23 ready proposals created 4 Dec, curl live after #168 (main 209f38e). Clean: 80 at 200; 3 outside pages redirect or refuse a bare agent, 200 when followed. Applied: the planner-PDF gate in 10 proposals is met; a dated line added to each (date and no-reply conditions unchanged). inspec…",
+     "verdict": "act"
+    },
+    {
+     "utc": "2026-12-04T12:39Z",
+     "run": "cse_014eaiSck3knFqV4gyiDQbFt",
+     "key": "frontier-f846",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "Read 4 Dec 2026: one web search (no Wilmette or Glenview congregation with a care ministry page among results); St. Francis Xavier, Glenview Community Church, Wilmette Presbyterian, St. John's sites not reachable from this environment. Watch: reopens when a session can read those sites or a source names a care team th…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-04T12:39Z",
      "run": "cse_014eaiSck3knFqV4gyiDQbFt",
      "key": "frontier-f845",
@@ -25123,28 +25145,6 @@
      "added": 0,
      "result": "4 Dec 2026: Cambridge abstract of Sunstein 'Sludge Audits' (BPP 2022) and Duke Law Journal abstract of 'Sludge and Ordeals' read; full texts 403 (curl, WebFetch), browser fetch refused by session permissions; MIT Press page 403. Gap mostly closed already: 19 of 29 ready emails link the printable directly. Watch: reope…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T07:41Z",
-     "run": "cse_014eaiSaXTfvALtYqSt3JtfW",
-     "key": "frontier-f700",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: the New Trier Extension Winter-Spring 2026 catalog (heyzine PDF, pdftotext); the district NTX page (one browser read, then a Cloudflare bot check, as was /information); the NTX FAQ (registration only); a web search for an instructor-proposal route (none). Finding: outside professionals teach a practic…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T07:39Z",
-     "run": "cse_014eaiSaXTfvALtYqSt3JtfW",
-     "key": "frontier-f699",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 1,
-     "result": "Walked 4 Dec 2026 (Playwright, iPhone 13): nerdwallet.com how-to-budget and long-term-care-insurance (every next step with its height on the page), and its editorial guidelines page. Mechanism: authors, a fact-checked badge and a one-line disclosure under the H1; a free tool linked where the reader meets the number (5…",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -40441,6 +40441,40 @@
      "run": "cse_014eaiSck3knFqV4gyiDQbFt",
      "added": 0,
      "result": "Read 4 Dec 2026: web search; Christ Church Winnetka 'Caring for others' (rides, meals, lay ministers visiting the homebound; parish office general address): ACT roster record, email held by ready_stock_hold. Kenilworth Union Church and Winnetka Congregational Church sites unreachable from here: watch until readable. Note ops/strategy/F845-north-shore-congregational-care.md."
+    },
+    {
+     "id": "F846",
+     "priority": 3,
+     "lever": "referrers (PJ08): Wilmette and Glenview…",
+     "question": "PARTNERS (clergy). Do St. Francis Xavier (Wilmette), First Congregational Church of Wilmette and Glenview Community Church publish a pastoral care, Stephen Ministry or older-adult ministry with a general office route, so that each can be a roster record when the ready-stock hold lifts?",
+     "evidence": "Each congregation's own site, read this session; F845 covered Winnetka and Kenilworth.",
+     "output": "growth.json orgs records (ACT held, WATCH or DROP).",
+     "why": "Care teams see older members' needs change before a move; Wilmette and Glenview are next to Evanston and absent from the roster's faith entries.",
+     "status": "explored",
+     "added_utc": "2026-12-04T12:39Z",
+     "added_by": "cse_014eaiSck3knFqV4gyiDQbFt",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T12:39Z",
+     "run": "cse_014eaiSck3knFqV4gyiDQbFt",
+     "added": 0,
+     "result": "Read 4 Dec 2026: one web search (no Wilmette or Glenview congregation with a care ministry page among results); St. Francis Xavier, Glenview Community Church, Wilmette Presbyterian, St. John's sites not reachable from this environment. Watch: reopens when a session can read those sites or a source names a care team there. No roster change."
+    },
+    {
+     "id": "F847",
+     "priority": 3,
+     "lever": "inspect: links in ready email proposals…",
+     "question": "INSPECT (rota: Links that leave the site / ready proposals before sending). #168 went live 4 Dec 12:30Z and changed the referrer planner and evanston-who-to-call. Do all links in the 23 ready email proposals created 4 Dec answer 200 on the live site, with their ref tag intact and the anchor present on the page?",
+     "evidence": "ops/growth.json ready email_draft items created 4 Dec and their ops/proposals files; ops/live.json main 209f38e; F523 (3 Dec) checked the earlier set before #168.",
+     "output": "inspect-log line; a broken link is fixed in the proposal file now.",
+     "why": "Every outreach email the operator sends next carries these links; a broken one wastes a referrer's single look.",
+     "status": "explored",
+     "added_utc": "2026-12-04T12:40Z",
+     "added_by": "cse_014eaiSck3knFqV4gyiDQbFt",
+     "verdict": "act",
+     "explored_utc": "2026-12-04T12:41Z",
+     "run": "cse_014eaiSck3knFqV4gyiDQbFt",
+     "added": 0,
+     "result": "Read 4 Dec 2026: 83 links in the 23 ready proposals created 4 Dec, curl live after #168 (main 209f38e). Clean: 80 at 200; 3 outside pages redirect or refuse a bare agent, 200 when followed. Applied: the planner-PDF gate in 10 proposals is met; a dated line added to each (date and no-reply conditions unchanged). inspect-log line."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
