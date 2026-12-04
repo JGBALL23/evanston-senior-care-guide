@@ -10375,9 +10375,9 @@ GUIDES = [
         "reviewed": "2026-12-04",
         "title": "Parent Losing Their Sight: What Medicare, the VA and Illinois Cover",
         "h1": "Our parent is losing their sight: what does Medicare pay for, and where is low-vision help near Evanston?",
-        "desc": ("Macular degeneration, glaucoma or diabetic eye disease: the eye "
-                 "exams and treatment Medicare Part B covers, what it does not, VA "
-                 "low-vision rehabilitation at Hines, and Illinois help for people 55+."),
+        "desc": ("Macular degeneration, glaucoma or diabetic eye disease: what "
+                 "Medicare Part B covers and does not, VA low-vision rehabilitation "
+                 "at Hines, and Illinois help."),
         "intent": "does medicare cover low vision aids rehabilitation macular degeneration parent losing sight Illinois",
         "answer": ("<strong>Medicare Part B pays for the medical side, not for "
                    "everyday glasses or routine eye tests.</strong> Medicare.gov says "
