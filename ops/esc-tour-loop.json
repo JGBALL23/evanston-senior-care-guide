@@ -1047,6 +1047,27 @@
    "found_utc": "2026-12-04T05:37Z",
    "not_before_utc": "2026-12-11T15:00Z",
    "note": "waits for #177 to merge (one change to an element at a time)"
+  },
+  {
+   "id": "ACQ-595",
+   "task": "After parent-living-alone-lonely-illinois is live on main, add one link to it from the live guide independent-living-evanston (a sentence where that guide speaks of a parent who wants company), as a small tested review PR against main from claude/link-lonely-parent.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:link-lonely-parent-from-independent-living",
+   "evidence": "Web search 4 Dec 2026 for 'my mom is lonely after dad died what can I do': results are national advice pages (caregiver.org, hiahealth.org, aplaceformom.com, seniorly.com, legacy.com), none naming Illinois programs; the new guide (drafts 3fe18a6/2242f37, verified 4 Dec) is the only page that does, and a new page starts with no internal links from live pages.",
+   "expected_tour_acquisition_value": "Moves readers between the widowed-parent entry point and the independent living page that leads to the tour path, and helps the new page get found.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the link, build and all suites pass; or dropped if the guide is not published",
+   "status": "waiting_on_data",
+   "not_before_utc": "2026-12-06T15:00Z",
+   "not_before": "the guide must be live on main first (enters the 5 Dec package at the earliest)",
+   "score": 8.0,
+   "priority": 2,
+   "found_utc": "2026-12-04T06:28Z"
   }
  ],
  "completed": [
@@ -16785,9 +16806,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbgrjukaSffrFNQw38",
-   "utc": "2026-12-04T06:27Z",
+   "utc": "2026-12-04T06:28Z",
    "since_utc": "2026-12-04T06:10Z",
-   "productive_min": 11,
+   "productive_min": 13,
    "deliverables": [
     "demand_topic:drafts 79e9cfe",
     "guide:drafts 3fe18a6",
@@ -22957,13 +22978,14 @@
     "evidence": "strategy/calendar/moments; the official page for each date as it reads today; Search Console queries from the same weeks; public questions from that season in earlier years (kind of venue and date only); the calendar scout's findings (SC4).",
     "output": "Per moment at most one task: a page built on drafts (lane build) or a sourced addition to a live page (review pull request), and one post text or handoff prepared for the operator under step 8's rules. Add newly found dated moments to strategy/calendar/moments with their source. A moment with a page and a post ready is a one-line result.",
     "why": "Demand follows the calendar, and work prepared ahead is reused every year.",
-    "next_check_utc": "2026-12-04T06:58Z",
-    "last_checked_utc": "2026-11-27T06:58Z",
+    "next_check_utc": "2026-12-11T06:27Z",
+    "last_checked_utc": "2026-12-04T06:27Z",
     "last_added": 0,
-    "last_result": "Calendar moments in the next 45 days (strategy/calendar, read 2026-11-27): holiday visits -> frontier F01 built noticed-changes-in-parent-holiday-visit (in #90) and post P-1227-01 already prepared (ACQ-035); Medicare Open Enrollment to 7 Dec -> frontier F02 PR #93; 1 Dec VA pension rates -> ACQ-076…"
+    "last_result": "Checked 4 Dec 2026 against strategy/calendar/moments for 4 Dec-18 Jan: holiday visits (guide live, post P-1227-01 prepared); Medicare Open Enrollment to 7 Dec (SHIP guide live, fb-nsh-1203 post out, inspected F665); Medicare Advantage Open Enrollment from 1 Jan (live guide section, post P-JAN-MAOEP…"
    }
   ],
   "sweep_log": [
+   "2026-12-04T06:27Z seasonal +0: Checked 4 Dec 2026 against strategy/calendar/moments for 4 Dec-18 Jan: holiday visits (guide live, post P-1227-01 prepared); Medicare Open Enrollment to 7 Dec …",
    "2026-12-04T06:24Z search-console +0: Checked 4 Dec 2026: newest Search Console read is still Make 2 Dec 20:11Z (period 2-29 Nov, 2461 impressions, 8 clicks), already worked by lens search-demand (…",
    "2026-12-04T06:03Z asset-gaps +0: 4 Dec: DEMAND.md Open on drafts has 2 topics. (1) Couples with different care needs in Illinois assisted living (worker, 1 Dec, open over 30 h, so buildable he…",
    "2026-12-04T06:02Z publish-ready +0: 4 Dec: compared every slug in build-guides.py on drafts with the package branch claude/package-20261203-3 at 2f2fd90 (main plus #169 batch, #171, #172): 0 draf…",
@@ -23022,8 +23044,7 @@
    "2026-11-28T07:28Z live-accuracy +0: 28 Nov 07:3xZ: 31/32 live guides have packets. Only check-illinois-inspection-records remains; its 9 ilga.gov sources are still unreadable (curl: SSL 'unable t…",
    "2026-11-28T07:28Z asset-gaps +0: 28 Nov 07:3xZ: same evidence as the build plan pass minutes earlier (GSC 25 Nov read unchanged, DEMAND.md Open/Done, 44 drafts slugs, 32 main slugs, research/n…",
    "2026-11-28T06:46Z search-console +0: No Search Console read newer than 2026-11-25T20:35Z (this session's Make payload repeats it; recorded 26 Nov). Its candidates were worked earlier (#93/#96 Medi…",
-   "2026-11-28T06:46Z publish-ready +0: 12 worker pages on drafts not on main; all 12 in open batch #90 (head 4815ca1). Field-by-field compare of GUIDES dicts (drafts vs batch): 8 identical; home-car…",
-   "2026-11-28T05:59Z draft-review +0: drafts c808dca vs main: 12 worker pages not on main, all 12 have packets in ops/reviews with counts line; guide commits since 12e63bd (home-care-or-assisted-li…"
+   "2026-11-28T06:46Z publish-ready +0: 12 worker pages on drafts not on main; all 12 in open batch #90 (head 4815ca1). Field-by-field compare of GUIDES dicts (drafts vs batch): 8 identical; home-car…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
@@ -23037,6 +23058,26 @@
    "exhausted_until_utc": "",
    "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-04T06:28Z",
+     "run": "cse_014eaiSbgrjukaSffrFNQw38",
+     "key": "channels-bereavement-groups-evanston",
+     "avenue": "channels",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "Web search 4 Dec 2026 'Evanston grief support group widowed spouse bereavement program': GriefShare listings for a Calvary Evanston 'Loss of a Spouse' group (griefshare.org events 258883, group 182244), a north-suburban widows and widowers Meetup that says it is social, not a support group, a parish brochure, therapis…"
+    },
+    {
+     "utc": "2026-12-04T06:28Z",
+     "run": "cse_014eaiSbgrjukaSffrFNQw38",
+     "key": "search-lonely-parent-results",
+     "avenue": "search",
+     "lane": null,
+     "candidates": 2,
+     "added": 1,
+     "result": "Web search 4 Dec 2026 'my mom is lonely after dad died what can I do': top results are national advice pages (caregiver.org, hiahealth.org, aplaceformom.com, seniorly.com, legacy.com, thehartford.com), none naming Illinois programs or numbers; the new guide is distinctive on that. Candidates: (1) an internal link from…"
+    },
     {
      "utc": "2026-12-04T06:18Z",
      "run": "cse_014eaiSbgrjukaSffrFNQw38",
@@ -24655,27 +24696,6 @@
      "added": 0,
      "result": "Read 3 Dec 2026: epl.org home and Get Tech Help pages (personalized 45-minute sessions, topics listed, one phone route); main index.html tour section. Mechanism: name the visit's length and content before the ask. Not applied: the length and content of a Westminster Place visit are facts only Joseph can state, and the…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T21:25Z",
-     "run": "cse_014eaiSfEfm9MzbAfED8dBmW",
-     "key": "frontier-f536",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 1,
-     "result": "Read 3 Dec 2026: Moesta's Business of Software talk transcript (forces section), Commoncog case page quoting Demand-Side Sales 101 on downsizing condo buyers (belongings/dining table as the anxiety), Moesta's Intercom podcast interview; forum threads on furniture for an assisted living move; grep of main and drafts gu…",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T21:18Z",
-     "run": "cse_014eaiSfEfm9MzbAfED8dBmW",
-     "key": "channels-dementia-friendly-evanston-wandering-guide",
-     "avenue": "channels",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: City of Evanston Dementia Friendly Evanston Resources page (lists outside guides; maintained by city staff and the DFE subcommittee; has a Wandering link under Home safety) as a place for the new wandering guide (PR #171) once live; growth.json shows City of Evanston Senior Services already received f…"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
