@@ -254,3 +254,9 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F619 (4 Dec 2026): proof without testimonials (NN/g four credibility factors): watch. Gaps are L17a (error-report line, not in the 3 Dec package) and outside links (PJ08); flagged L17a for the 4 Dec cut.
 - F620 (4 Dec 2026): downsizing workshops: watch. Speakers are realtors and move managers already targeted; no 2027 sessions listed; reopens on a listed session.
 - F621 (4 Dec 2026): official CCRC consumer guides (California CDSS) vs our checklist and Illinois life-plan guide: drop, already covered.
+- F628 (4 Dec 2026): Jay Abraham, host-beneficiary: act. Paste-ready reader note for hosts (ops/proposals/host-reader-note.md, tag nl-host) for the next three host proposals.
+- F629 (4 Dec 2026): Jantsch, The Referral Engine: watch. Referrers are never told what happens to a family after the hand-over; text prepared (ops/proposals/f629-referrer-reassurance.md), privacy-adjacent, for the package.
+- F630 (4 Dec 2026): low-vision services: act. Chicago Lighthouse Glenview Resource Guide proposal em-1207l; Hadley watch.
+- F631 (4 Dec 2026): geriatric and concierge primary care: watch. Endeavor watch (findhelp route); MDVIP and Northwestern no route.
+- F632 (4 Dec 2026): placement advisors (Oasis, Assisted Living Locators, CarePatrol): watch. 'What happens after you ask' text prepared for one package line (ops/proposals/f632-what-happens-after-you-ask.md).
+- F633 (4 Dec 2026): falls and self-management workshop hosts: watch. No North Shore series listed; AgeOptions watch until the spring 2027 list.
