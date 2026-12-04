@@ -16806,9 +16806,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSasC51P6gzsUWTDysD",
-   "utc": "2026-12-04T06:49Z",
+   "utc": "2026-12-04T06:51Z",
    "since_utc": "2026-12-04T06:42Z",
-   "productive_min": 2
+   "productive_min": 4
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
@@ -23091,6 +23091,39 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T06:51Z",
+     "run": "cse_014eaiSasC51P6gzsUWTDysD",
+     "key": "frontier-f678",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 4 Dec 2026 (agent in this session, phone-sized browser, no form touched): mathnasium.com/, /how-it-works, /faq, /math-centers/glenview, /glenview/enrollment and the booking page its button opens (viewed only). The free first step carries the button's own name on every page and is always followed by the same three…",
+     "verdict": "act"
+    },
+    {
+     "utc": "2026-12-04T06:50Z",
+     "run": "cse_014eaiSasC51P6gzsUWTDysD",
+     "key": "frontier-f681",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 6,
+     "added": 0,
+     "result": "Read 4 Dec 2026 (agent in this session): cityofevanston.org fire File of L.I.F.E., community programs and FAQ pages; skokie.org/1432, /354; wilmette.gov/287, /284; northbrook.il.us/298, /859; cityhpil.com fire community programs; Winnetka, Glenview, Lake Forest fire pages; ageguide.org Illinois TRIAD list; PMC6041994;…",
+     "verdict": "act"
+    },
+    {
+     "utc": "2026-12-04T06:49Z",
+     "run": "cse_014eaiSasC51P6gzsUWTDysD",
+     "key": "frontier-f682",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 4 Dec 2026 (agent in this session): noahkagan.com/dollar-challenge/, /7-challenges-to-help-you-start-a-business/, /2000_dollars_by_asking/, /cold_email/, /5-reflections-from-million-dollar-weekend/. Kagan: end on one direct yes/no ask, count the nos, and ask every no for the next name. Eight ready first emails as…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-04T06:49Z",
      "run": "cse_014eaiSasC51P6gzsUWTDysD",
      "key": "frontier-f677",
@@ -24694,39 +24727,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 3 Dec 2026: hubbardresearch.com Applied Information Economics page (measure what matters; information value of each variable); rule of five only in third-party summaries (not used). Applied: P-WNK-1206 and P-HP-1211 in growth.json gain a test_decides field naming the decision, date and deciding result. Note ops/s…",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T21:56Z",
-     "run": "cse_014eaiSfEfm9MzbAfED8dBmW",
-     "key": "frontier-f549",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "3 Dec 2026: Mayo Clinic Alzheimer's caregiver article answered 403 to the web fetch tool; no other route sought. Watch: reopen from a tool that can read mayoclinic.org. Note ops/strategy/F549-mayo-caregiver-pages.md.",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T21:56Z",
-     "run": "cse_014eaiSfEfm9MzbAfED8dBmW",
-     "key": "frontier-f547",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: turbotax.intuit.com/personal-taxes/online/ (simple questions; a planner of documents needed after the questions; full cost shown before committing; no progress display described). Candidate: a 'what to gather next' line on the assessment result (e.g. the quote checklist). Watch: a conversion change wa…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T21:56Z",
-     "run": "cse_014eaiSfEfm9MzbAfED8dBmW",
-     "key": "frontier-f546",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: Conversation Project Get started page and Conversation Starter Guide PDF (Get Set: who/where; Go: opening lines; Tips: small first step, keep talking). Applied: P-HP-1211 gains one sentence in our own words on how to begin the power of attorney talk; P-RP-1214 unchanged for comparison; look again 18 D…",
      "verdict": "act"
     }
    ],
@@ -37170,9 +37170,14 @@
      "evidence": "keyword search of planner/frontier on 4 Dec 2026 finds 0 questions on this source. Addendum CLIENT ACQUISITION FIRST (3 Dec): 5 search clicks in 28 days, ~25 partner emails without a human reply, no tour request; S11: the bottleneck is reach.",
      "output": "Note in ops/strategy/; one applied change (a proposal or referrer-email change in ops/proposals/, a post text, a list of places that could send us a family, or a task through the gate), or watch with the rule that stops it.",
      "why": "A booked free assessment is the same shape of step as a tour request: small, free, in person, for a family member.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T06:45Z",
-     "added_by": "cse_014eaiSasC51P6gzsUWTDysD"
+     "added_by": "cse_014eaiSasC51P6gzsUWTDysD",
+     "verdict": "act",
+     "explored_utc": "2026-12-04T06:51Z",
+     "run": "cse_014eaiSasC51P6gzsUWTDysD",
+     "added": 0,
+     "result": "Read 4 Dec 2026 (agent in this session, phone-sized browser, no form touched): mathnasium.com/, /how-it-works, /faq, /math-centers/glenview, /glenview/enrollment and the booking page its button opens (viewed only). The free first step carries the button's own name on every page and is always followed by the same three numbered steps; follow-up stated as a reply within one business day. Our posts call our first step five different things, none matching the button 'Start the 6 questions'; fb-wnk-1201 drew 7 visitors and 0 starts. Applied: ops/proposals/F678-name-the-button.md rewrites P-LF-1215…"
     },
     {
      "id": "F679",
@@ -37216,9 +37221,14 @@
      "evidence": "keyword search of planner/frontier on 4 Dec 2026 finds 0 questions on this source. Addendum CLIENT ACQUISITION FIRST (3 Dec): 5 search clicks in 28 days, ~25 partner emails without a human reply, no tour request; S11: the bottleneck is reach.",
      "output": "Note in ops/strategy/; one applied change (a proposal or referrer-email change in ops/proposals/, a post text, a list of places that could send us a family, or a task through the gate), or watch with the rule that stops it.",
      "why": "Fire and police meet families at the fall that often starts a senior-living decision; 0 frontier questions name lift-assist, paramedicine or TRIAD (keyword search 4 Dec 2026).",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T06:45Z",
-     "added_by": "cse_014eaiSasC51P6gzsUWTDysD"
+     "added_by": "cse_014eaiSasC51P6gzsUWTDysD",
+     "verdict": "act",
+     "explored_utc": "2026-12-04T06:50Z",
+     "run": "cse_014eaiSasC51P6gzsUWTDysD",
+     "added": 0,
+     "result": "Read 4 Dec 2026 (agent in this session): cityofevanston.org fire File of L.I.F.E., community programs and FAQ pages; skokie.org/1432, /354; wilmette.gov/287, /284; northbrook.il.us/298, /859; cityhpil.com fire community programs; Winnetka, Glenview, Lake Forest fire pages; ageguide.org Illinois TRIAD list; PMC6041994; PMC10964786 (PubMed abstract of Cone et al. unreadable: browser check). No North Shore department publishes lift-assist follow-up, community paramedicine, a police senior liaison or TRIAD; they hand out medical-info pouches. Applied: ops/proposals/F681-public-safety-referrers.md…"
     },
     {
      "id": "F682",
@@ -37228,9 +37238,14 @@
      "evidence": "keyword search of planner/frontier on 4 Dec 2026 finds 0 questions on this source. Addendum CLIENT ACQUISITION FIRST (3 Dec): 5 search clicks in 28 days, ~25 partner emails without a human reply, no tour request; S11: the bottleneck is reach.",
      "output": "Note in ops/strategy/; one applied change (a proposal or referrer-email change in ops/proposals/, a post text, a list of places that could send us a family, or a task through the gate), or watch with the rule that stops it.",
      "why": "PJ08 aims at 100 referrers and 15 ready emails a day; the ask itself has drawn no human reply.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T06:45Z",
-     "added_by": "cse_014eaiSasC51P6gzsUWTDysD"
+     "added_by": "cse_014eaiSasC51P6gzsUWTDysD",
+     "verdict": "act",
+     "explored_utc": "2026-12-04T06:49Z",
+     "run": "cse_014eaiSasC51P6gzsUWTDysD",
+     "added": 0,
+     "result": "Read 4 Dec 2026 (agent in this session): noahkagan.com/dollar-challenge/, /7-challenges-to-help-you-start-a-business/, /2000_dollars_by_asking/, /cold_email/, /5-reflections-from-million-dollar-weekend/. Kagan: end on one direct yes/no ask, count the nos, and ask every no for the next name. Eight ready first emails ask nothing ('nothing is asked in return') and none turns a no into the next referrer. Applied: ops/proposals/F682-yes-or-no-close.md (one-word yes/no closing line; one reply to a no asking for one other office to offer the sheet to), noted on growth.json items em-1204d/e, em-1209m…"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
