@@ -417,6 +417,8 @@ SRC = {
                       'https://dph.illinois.gov/content/dam/soi/en/web/idph/files/forms/powerofattorneyhealthcareform.pdf'),
     "hfs_msp_3757": ('Illinois HFS — Medicare Savings for Qualified Beneficiaries brochure (HFS 3757)',
                      'https://hfs.illinois.gov/info/brochures-and-forms/brochures/hfs3757.html'),
+    "hfs_medforms": ('Illinois HFS — Medical Programs Forms (HFS 2378M, Application for Payment of Medicare Premiums, Deductibles and Coinsurance)',
+                     'https://hfs.illinois.gov/info/brochures-and-forms/medicalforms.html'),
     "hfs_qmb": ('Illinois HFS — Qualified Medicare Beneficiary (QMB) Program brochure (HFS 3352)',
                'https://hfs.illinois.gov/info/brochures-and-forms/brochures/hfs3352.html'),
     "ilaging_msp_chart": ('Illinois Department on Aging — 2026 Medicare Savings Programs chart (QMB, SLMB, QI-1)',
@@ -4402,7 +4404,7 @@ GUIDES = [
                    "of the three a person qualifies for, against income and asset "
                    "limits the state republishes every April. Medicare.gov's own "
                    "advice to anyone unsure: &ldquo;Even if you don&rsquo;t think you qualify, you should still apply.&rdquo;"),
-        "sources": srcs("mmsp", "ilaging_msp_chart", "hfs_qmb", "hfs_msp_3757"),
+        "sources": srcs("mmsp", "ilaging_msp_chart", "hfs_qmb", "hfs_msp_3757", "hfs_medforms"),
         "body": [
             ("Three programmes that pay Medicare costs through Medicaid", [
                 "<p>The Illinois Department on Aging's own chart describes the "
@@ -4497,7 +4499,10 @@ GUIDES = [
                 "<p>A parent who cannot get to an FCRC does not have to. HFS's "
                 "Medicare Savings brochure (HFS 3757) says you can call DHS on "
                 "1-800-843-6154 to &ldquo;request an application&rdquo; or download "
-                "one from HFS's Medical Programs Forms page, and that &ldquo;A face "
+                "one from HFS's Medical Programs Forms page, where it is listed as "
+                "&ldquo;Application for Payment of Medicare Premiums, Deductibles "
+                "and Coinsurance HFS 2378M&rdquo; (HFS 2378MS in Spanish), and that "
+                "&ldquo;A face "
                 "to face interview is not required.&rdquo; After you apply, DHS "
                 "sends a notice saying whether your parent can get the help.</p>",
                 "<p>The Department on Aging's 2026 chart names a second route: it "
