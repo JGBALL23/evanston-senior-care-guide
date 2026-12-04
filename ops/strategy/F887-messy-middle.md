@@ -1,0 +1,15 @@
+# F887: Google's "messy middle" research, applied to the top-impression guide
+
+*Source*: Alistair Rennie and Jonny Protheroe, "How people decide what to buy lies in the 'messy middle' of the purchase journey" (Think with Google, July 2020, read in full 4 Dec 2026), and the full report "Decoding Decisions: The Messy Middle of Purchase Behavior" (Google with The Behavioural Architects, 98-page PDF from storage.googleapis.com, read 4 Dec 2026: the six-bias definitions in chapter 3, the category-heuristics and power-of-now results in chapter 4, and the "Implications" chapter 5 on nudge versus sludge and closing the gap between trigger and purchase; the per-category experiment tables were not read).
+
+*The idea*: Between a trigger and a decision people loop through two modes, exploration (widening the options) and evaluation (narrowing them). Six biases decide who wins the evaluation: category heuristics (a short statement of the one specification people judge the category by), power of now, social proof, scarcity, authority, and the power of free. In the simulation category heuristics had the largest or second-largest effect in 14 of 31 categories and need neither reviews nor clever words. The report warns that scarcity and the power of now "can even edge over from nudge to sludge" and that lost trust is hard to regain. Its advice: be present while people explore, make the proposition clear while they evaluate, and close the gap between trigger and decision.
+
+*Us today*: the site's top page in Search Console is /guides/does-medicare-pay-for-senior-care/ (Make read of 2 Dec 2026: 1,239 impressions, 0 clicks, position 32.4; its queries are "does medicare cover assisted living" and close variants). As served on 4 Dec 2026 its title asks the family's question, its description opens "Medicare pays $0 toward assisted living", and its first block is a "Short answer" with the 2026 skilled-nursing figures. That is the category heuristic the report describes: the one number a family judges this question by, first. Authority is carried by official sources and the stated checking line; scarcity and urgency are not used and must not be (house rule and the report's own warning).
+
+*The gap*: not in the page's evaluation layer. The page's problem is exploration-mode presence: at position 32 it is not on the first pages where families compare answers. The report's remedy for that is presence, which here is ranking and links, not wording.
+
+*One test*: none new on this page. Its headings and local link changed in #167 (verified 3 Dec 2026), and step 6e forbids a second change to the same element before the first is measured.
+
+*Needs Joseph*: nothing.
+
+*Not applied, and why*: a new title or description for the Medicare guide. Rule: step 6e (no second change to an element changed in the last 28 days). Reopens with the first Search Console read after 31 Dec 2026: if position improves but clicks stay at 0, test the description's first words against the query; if position does not move, the lever is links from local sites (4 Dec addendum, item 3), not wording.
