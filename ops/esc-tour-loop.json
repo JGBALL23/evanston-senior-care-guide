@@ -16403,10 +16403,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T22:15Z",
-  "event": "Make controller: completion of cse_014eaiSeseoqYSfpwh4tS3G",
-  "picked": "none (no ready tasks; 6 frontier answers)",
-  "why": "Worked: answered frontier F918-F923 (1 act: banked talk post P-TALK-F747 now makes the visit a request; 3 watch, 2 drop); stopped: no-worthwhile-work; resume: backlog discovery 23:31Z"
+  "utc": "2026-12-04T22:18Z",
+  "event": "Make controller: completion of cse_014eaiSaeLfBzgj9D873sP5x",
+  "picked": "none",
+  "why": "Worked: tour-request check clean (0 in 3 days); no study opened (975 answered, 149 in 24h added 0 tasks); stopped: study-saturated; resume: backlog discovery 23:31Z"
  },
  "last_verified_action": "ACQ-614 done 2026-12-04T18:17Z: Opened review PR #187 'Publish batch: 1 guides' from claude/publish-batch-20261204-1 (head afe0627, cut from main): ported parent-losing-sight-medicare-va-illi…",
  "last_stop": {
@@ -17365,14 +17365,65 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSewGWFXpnGJAubAXRa",
-   "utc": "2026-12-04T22:17Z",
-   "since_utc": "2026-12-04T22:17Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-04T15:00Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSewGWFXpnGJAubAXRa",
+    "start_utc": "2026-12-04T22:17Z",
+    "end_utc": "2026-12-04T22:18Z",
+    "launch": "completion of cse_014eaiSaeLfBzgj9D873sP5x",
+    "outcome": "Worked: tour-request check clean (0 in 3 days); no study opened (975 answered, 149 in 24h added 0 tasks); stopped: study-saturated; resume: backlog discovery 23:31Z",
+    "done": 0,
+    "changed": 0,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-04T23:31Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 14.1,
+    "budget_used_hours_7d": 17.7,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "study-saturated",
+    "considered": "ready 0; monitor not due (03:00Z 5 Dec); package cut done 4 Dec (next 05:00Z 5 Dec); plan not due; sweep.due empty; projects and project discovery none due; fallback resting to 23:31Z; frontier open 0. INSPECT rota: no row past interval (tour path 3 Dec, Google print and Google-absent 3 Dec, links, printables, numbers, replies and sends 4 Dec). Gmail Tour Inquiry newer_than:3d: 0. Close as no-worthwhile-work refused (six-open rule). Did not open six new studies: 975 frontier questions answered, 149 in 24h with 0 tasks added; checked candidate referrer field (real estate/SRES) already answered 7 times (F34, F275, F585, F729, F837, F910, F620); growth.json holds 21 ready emails and 21 ready p…",
+    "resume_when": "backlog discovery 2026-12-04T23:31Z; monitor and ACQ-444 2026-12-05T03:00Z; package cut 2026-12-05T05:00Z; operator ships the waiting emails and posts; a merge of PR #183",
+    "sweep_due_left": [],
+    "sessions_24h": 70,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSaeLfBzgj9D873sP5x",
     "start_utc": "2026-12-04T22:09Z",
@@ -22538,63 +22589,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSe53nY4ekUsA2Bdx1g",
-    "start_utc": "2026-12-03T15:12Z",
-    "end_utc": "2026-12-03T15:14Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: #159 confirmed live (8bf3790), VA Dec 2026 pension rates not posted yet (ACQ-076 to 4 Dec), PJ02 tip B ready for operator from 6 Dec; stopped: no-worthwhile-work; resume: monitor 17:03Z, sweeps from 18:44Z, L questions from 4 Dec 06:00Z",
-    "done": 1,
-    "changed": 3,
-    "tasks": "ACQ-489 done; ACQ-076 waiting_on_data (to 2026-12-04T15:00Z); PJ02 project-step waiting (to 2026-12-06T15:00Z)",
-    "next": "no",
-    "wake_minutes": 79,
-    "next_due_utc": "2026-12-03T17:03Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 8.6,
-    "budget_used_hours_7d": 19.2,
-    "productive_min": 2,
-    "deliverables": [
-     "verification:8bf3790",
-     "project:PJ02 execute"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready: none after ACQ-489/ACQ-076; projects: PJ02 worked (tip A sent 3 Dec, tip B compose file + ready for 6 Dec); event_waits ACQ-396 and ACQ-484 wait on the citation-host decision in the package; plan: cooling until 18:44Z; sweeps publish-ready 18:47Z, asset-gaps 18:50Z, draft-review 19:33Z; backlog discovery resting until 22:48Z; frontier: 7 open questions held to 2026-12-04 (F334 15:30Z, F335-F341 06:00Z); INSPECT rota: nothing past interval (I01/I05/I07 done 3 Dec, I02/I06 due 8 Dec, monthly rows 1 Dec); package: cut done today, #168 and #167 clean; Search Console read of 2 Dec already recorded; monitor due 17:03Z",
-    "resume_when": "2026-12-03T17:03Z monitor; 18:44Z planner and sweeps; 2026-12-04T06:00Z frontier L questions; 2026-12-04T15:00Z VA rate recheck",
-    "sweep_due_left": [],
-    "sessions_24h": 25,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T22:15Z",
+   "written_utc": "2026-12-04T22:18Z",
    "eligible_now": 1,
    "next_due": [
     {
