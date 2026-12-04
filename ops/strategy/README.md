@@ -239,3 +239,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F598 Hormozi lead getters (Affiliate Black Book): act. Partners get ready-to-paste words; bulletin line with tag bu-1204e added to em-1204e.
 - F599 A Place for Mom Medicare answer path: watch. Our page already answers first; a 'How much does Medicare pay for assisted living?' heading waits until #167 has been live 28 days.
 - F600 Keller Williams database plan (KellerINK): watch. One-follow-up rule already covers 'is this goodbye?'; quarterly useful touches start at the first referrer reply.
+- F601 Lake Forest Dickinson Hall and Highland Park senior center: watch. Real routes (advocate, newsletters); municipal class closed until a reply.
