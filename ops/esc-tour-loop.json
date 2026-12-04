@@ -17013,6 +17013,30 @@
     "note": "2026-12-04T10:48Z (frontier F802): CMS Care Compare dataset 6jpm-sxkc (data.cms.gov provider-data API, state IL) read 4 Dec 2026 lists 69 certified agencies in Evanston (1), Skokie, Lincolnwood, Niles, Morton Grove, Northbrook, Northfield, Glenview and Wilmette. Shipped so far: 1 (Residential Home Health, 3 Dec, no reply). Waiting on growth.json limits.ready_stock_hold (lifts when ready drops below 15 or on 11 Dec 2026). Then: pull the list again, keep agencies with their own website and a published general address, Evanston first, and prepare at most 3 proposals (new-class rule) before any response. IDPH home health directory moved to data.illinois.gov and its dataset links answer 404; the IHHC member finder was not found. ops/strategy/F802-home-health-agency-roster.md",
     "checked_utc": "2026-12-04T10:48Z",
     "not_before_utc": "2026-12-11T00:00Z"
+   },
+   {
+    "id": "D-end-of-life-doulas",
+    "lane": "partnerships",
+    "class": "End-of-life doulas serving Evanston and the North Shore",
+    "status": "drop",
+    "note": "2026-12-04 (frontier F896): engaged near death, no role in choosing a care setting (NPR Illinois, 11 Oct 2026); practices are mostly sole practitioners. Reopen only if a doula organization publishes a resource list for families choosing care. ops/strategy/F896-end-of-life-doulas.md",
+    "checked_utc": "2026-12-04T19:45Z"
+   },
+   {
+    "id": "D-death-cafe-hosts",
+    "lane": "distribution",
+    "class": "Death Cafe gatherings near Evanston",
+    "status": "drop",
+    "note": "2026-12-04 (frontier F898): the Evanston Public Library listing discourages information materials and names no recurring series. ops/strategy/F898-death-cafe.md",
+    "checked_utc": "2026-12-04T19:45Z"
+   },
+   {
+    "id": "D-griefshare-hosts",
+    "lane": "partnerships",
+    "class": "GriefShare group hosts near Evanston (congregations)",
+    "status": "watch",
+    "note": "2026-12-04 (frontier F894): griefshare.org pages answer 403; no host page read. Reopens when readable or when a care-ministry congregation in growth.json publishes a series. ops/strategy/F894-griefshare-hosts.md",
+    "checked_utc": "2026-12-04T19:45Z"
    }
   ],
   "channel_yield": [
@@ -17334,7 +17358,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScTLRi5nHMUKXiURaY",
-   "utc": "2026-12-04T19:30Z",
+   "utc": "2026-12-04T19:33Z",
    "since_utc": "2026-12-04T19:27Z",
    "productive_min": 1
   },
@@ -23441,6 +23465,72 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T19:33Z",
+     "run": "cse_014eaiScTLRi5nHMUKXiURaY",
+     "key": "frontier-f899",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "4 Dec 2026: influenceatwork.com Pre-Suasion page read (influence in the moment before; T.I.M.E.). Top page does-medicare-pay-for-senior-care (1239 impressions, 0 clicks, Make read 2 Dec) already puts the no-sign-up checklist right before the disclosed tour line; no clear fault, and the 30-visitor rule applies. Watch u…",
+     "verdict": "watch"
+    },
+    {
+     "utc": "2026-12-04T19:33Z",
+     "run": "cse_014eaiScTLRi5nHMUKXiURaY",
+     "key": "frontier-f898",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "4 Dec 2026: Evanston Public Library Death Cafe listing read (Robert Crown, 20 Jul 2026, Chicago Death Doula Collective): held 'without an agenda', guest speakers and information materials discouraged, no recurring series named. Handing out a planner would break the format. Drop. ops/strategy/F898-death-cafe.md",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-04T19:33Z",
+     "run": "cse_014eaiScTLRi5nHMUKXiURaY",
+     "key": "frontier-f897",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "4 Dec 2026: blueoceanstrategy.com three tiers page read. Each tier already has a live page on main 209f38e (soon-to-be: home-care-or-assisted-living-illinois, illinois-home-delivered-meals; refusing: illinois-parent-refuses-to-move-guardianship; unexplored: independent-living-evanston, illinois-life-plan-contracts). C…",
+     "verdict": "watch"
+    },
+    {
+     "utc": "2026-12-04T19:33Z",
+     "run": "cse_014eaiScTLRi5nHMUKXiURaY",
+     "key": "frontier-f896",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "4 Dec 2026: NPR Illinois 11 Oct 2026 article read (Axios Chicago collective piece 403): doulas are nonmedical advocates for the dying, engaged near death, no role in choosing a care setting; practices found are sole practitioners (private persons, not for a public file). Drop as a class. ops/strategy/F896-end-of-life-…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-04T19:33Z",
+     "run": "cse_014eaiScTLRi5nHMUKXiURaY",
+     "key": "frontier-f895",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "4 Dec 2026: blueoceanstrategy.com ERRC grid page read. Grid already applied on main 209f38e: eliminated phone/email capture ('No email or sign-up' on home and /assisted-living-evanston/), raised sourced Illinois figures, created printables. Gap is reach (assisted-living-evanston position 51, 'assisted living cost evan…",
+     "verdict": "watch"
+    },
+    {
+     "utc": "2026-12-04T19:33Z",
+     "run": "cse_014eaiScTLRi5nHMUKXiURaY",
+     "key": "frontier-f894",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "4 Dec 2026: griefshare.org find-a-group and group pages answer 403 to curl and the fetch tool; search pointers name hosts in Glenview, Skokie and Wilmette, none in Evanston, but no host page could be read. Fit also doubtful (serves the grieving person, not children choosing care). Watch: reopens when griefshare.org pa…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-04T18:44Z",
      "run": "cse_014eaiSeC3Dm5p4QiSd6bnsY",
      "key": "frontier-f893",
@@ -25021,72 +25111,6 @@
      "added": 0,
      "result": "IL-HPCO: statewide, families section and locator links, mailing address only; no local reach. Read 4 Dec 2026 on each organization's own pages; see ops/strategy/F749-hospice-homecare-referrers.md and the growth.json orgs entry.",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T09:06Z",
-     "run": "cse_014eaiSdn4qeNkLGg34qTqLA",
-     "key": "frontier-f753",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Visiting Angels Northbrook: lead form only; its referral-source list names rehab/SNF social workers, hospice/home health and the area agency on aging. Read 4 Dec 2026 on each organization's own pages; see ops/strategy/F749-hospice-homecare-referrers.md and the growth.json orgs entry.",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T09:06Z",
-     "run": "cse_014eaiSdn4qeNkLGg34qTqLA",
-     "key": "frontier-f752",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Comfort Keepers: Skokie page redirects to Chicago office; Helpful Links lists national bodies only; no mailto; home care class at its 3-proposal limit. Read 4 Dec 2026 on each organization's own pages; see ops/strategy/F749-hospice-homecare-referrers.md and the growth.json orgs entry.",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T09:06Z",
-     "run": "cse_014eaiSdn4qeNkLGg34qTqLA",
-     "key": "frontier-f751",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "NorthShore Hospice Care partners with Residential Hospice; contact by phone and Residential's form; covered by em-1205a/em-1207r. Read 4 Dec 2026 on each organization's own pages; see ops/strategy/F749-hospice-homecare-referrers.md and the growth.json orgs entry.",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T09:06Z",
-     "run": "cse_014eaiSdn4qeNkLGg34qTqLA",
-     "key": "frontier-f750",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Rainbow Hospice: rainbowhospice.org served no readable text to curl or web fetch. Unreadable is watch. Read 4 Dec 2026 on each organization's own pages; see ops/strategy/F749-hospice-homecare-referrers.md and the growth.json orgs entry.",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T09:06Z",
-     "run": "cse_014eaiSdn4qeNkLGg34qTqLA",
-     "key": "frontier-f749",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "JourneyCare: 13 counties, Deerfield office; resources page national only; phone and form only, no general address. Reopens with an address or a local resource list. Read 4 Dec 2026 on each organization's own pages; see ops/strategy/F749-hospice-homecare-referrers.md and the growth.json orgs entry.",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T09:00Z",
-     "run": "cse_014eaiSb9iFa6i1aAfBepc8M",
-     "key": "frontier-f748",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "4 Dec 2026: web search found no Evanston/North Shore AAUW branch; AAUW Illinois (branch list) and Deerfield branch sites answer with a JavaScript/cookie challenge; headless-browser read refused by the permission check, not retried. Unreadable is watch; reopens when the branch list and Deerfield programs page can be re…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -41213,9 +41237,14 @@
      "evidence": "griefshare.org find-a-group results for Evanston IL and nearby ZIPs, each host's own page; ops/growth.json orgs for duplicates.",
      "output": "A verdict per host found (act, watch or drop) recorded on the opportunity map, or nothing with the reason. No email draft while ready_stock_hold stands.",
      "why": "No question yet reads GriefShare; the death of a spouse is a common trigger for a parent's move, and growth.json orgs hold no grief-group hosts.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T19:30Z",
-     "added_by": "cse_014eaiScTLRi5nHMUKXiURaY"
+     "added_by": "cse_014eaiScTLRi5nHMUKXiURaY",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T19:33Z",
+     "run": "cse_014eaiScTLRi5nHMUKXiURaY",
+     "added": 0,
+     "result": "4 Dec 2026: griefshare.org find-a-group and group pages answer 403 to curl and the fetch tool; search pointers name hosts in Glenview, Skokie and Wilmette, none in Evanston, but no host page could be read. Fit also doubtful (serves the grieving person, not children choosing care). Watch: reopens when griefshare.org pages can be read or a care-ministry congregation already in growth.json publishes a series. ops/strategy/F894-griefshare-hosts.md"
     },
     {
      "id": "F895",
@@ -41225,9 +41254,14 @@
      "evidence": "blueoceanstrategy.com tools page for the Four Actions Framework; live home page and /assisted-living-evanston/ on main; ops/research/serp-top10-2026-12-02.md.",
      "output": "One change to a ready post text, a proposal or a page (review PR), or nothing with the reason.",
      "why": "No note reads Blue Ocean Strategy; S14 and F799 positioning notes rank against competitors but do not ask what to eliminate.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T19:30Z",
-     "added_by": "cse_014eaiScTLRi5nHMUKXiURaY"
+     "added_by": "cse_014eaiScTLRi5nHMUKXiURaY",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T19:33Z",
+     "run": "cse_014eaiScTLRi5nHMUKXiURaY",
+     "added": 0,
+     "result": "4 Dec 2026: blueoceanstrategy.com ERRC grid page read. Grid already applied on main 209f38e: eliminated phone/email capture ('No email or sign-up' on home and /assisted-living-evanston/), raised sourced Illinois figures, created printables. Gap is reach (assisted-living-evanston position 51, 'assisted living cost evanston il' 74.2 in the 2 Dec Make read), not the offer. Nothing to apply. ops/strategy/F895-blue-ocean-four-actions.md"
     },
     {
      "id": "F896",
@@ -41237,9 +41271,14 @@
      "evidence": "nedalliance.org and inelda.org public directories or find-a-doula pages; each practice's own site; ops/growth.json orgs.",
      "output": "Verdicts on the opportunity map per practice, or a class verdict; no email draft while ready_stock_hold stands.",
      "why": "No question has read end-of-life doulas; hospice referrers were studied (F749) but doulas work privately with families earlier.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T19:30Z",
-     "added_by": "cse_014eaiScTLRi5nHMUKXiURaY"
+     "added_by": "cse_014eaiScTLRi5nHMUKXiURaY",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T19:33Z",
+     "run": "cse_014eaiScTLRi5nHMUKXiURaY",
+     "added": 0,
+     "result": "4 Dec 2026: NPR Illinois 11 Oct 2026 article read (Axios Chicago collective piece 403): doulas are nonmedical advocates for the dying, engaged near death, no role in choosing a care setting; practices found are sole practitioners (private persons, not for a public file). Drop as a class. ops/strategy/F896-end-of-life-doulas.md"
     },
     {
      "id": "F897",
@@ -41249,9 +41288,14 @@
      "evidence": "blueoceanstrategy.com page on the three tiers of noncustomers; ops/cloud.json scoreboard and search_console_queries; ops/growth.json ready post_text.",
      "output": "One change to a ready post text or the post plan, a task through the gate, or nothing with the reason.",
      "why": "No note uses the noncustomer tiers; Search Console shows national Medicare queries (noncustomers far from Evanston) dominate impressions.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T19:30Z",
-     "added_by": "cse_014eaiScTLRi5nHMUKXiURaY"
+     "added_by": "cse_014eaiScTLRi5nHMUKXiURaY",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T19:33Z",
+     "run": "cse_014eaiScTLRi5nHMUKXiURaY",
+     "added": 0,
+     "result": "4 Dec 2026: blueoceanstrategy.com three tiers page read. Each tier already has a live page on main 209f38e (soon-to-be: home-care-or-assisted-living-illinois, illinois-home-delivered-meals; refusing: illinois-parent-refuses-to-move-guardianship; unexplored: independent-living-evanston, illinois-life-plan-contracts). Constraint is local ranking; search lane has #181 #183 #186 open. Nothing new to apply. ops/strategy/F897-noncustomer-tiers.md"
     },
     {
      "id": "F898",
@@ -41261,9 +41305,14 @@
      "evidence": "deathcafe.com events search near Evanston IL; each host's own event page; ops/growth.json orgs.",
      "output": "Verdicts on the opportunity map per recurring host, or a class verdict.",
      "why": "No question has read Death Cafe listings; they gather adults who talk about end-of-life planning, sometimes for a parent.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T19:30Z",
-     "added_by": "cse_014eaiScTLRi5nHMUKXiURaY"
+     "added_by": "cse_014eaiScTLRi5nHMUKXiURaY",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T19:33Z",
+     "run": "cse_014eaiScTLRi5nHMUKXiURaY",
+     "added": 0,
+     "result": "4 Dec 2026: Evanston Public Library Death Cafe listing read (Robert Crown, 20 Jul 2026, Chicago Death Doula Collective): held 'without an agenda', guest speakers and information materials discouraged, no recurring series named. Handing out a planner would break the format. Drop. ops/strategy/F898-death-cafe.md"
     },
     {
      "id": "F899",
@@ -41273,9 +41322,14 @@
      "evidence": "influenceatwork.com pages on Pre-Suasion; the built guide template on main (_dist of the three pages with most impressions).",
      "output": "A fix review PR (BUILD WHAT YOU FIND rules) or nothing with the reason.",
      "why": "Cialdini's Influence principles were studied; Pre-Suasion's privileged moment was not, and the three most seen pages have 0 clicks to the tour path.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T19:30Z",
-     "added_by": "cse_014eaiScTLRi5nHMUKXiURaY"
+     "added_by": "cse_014eaiScTLRi5nHMUKXiURaY",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T19:33Z",
+     "run": "cse_014eaiScTLRi5nHMUKXiURaY",
+     "added": 0,
+     "result": "4 Dec 2026: influenceatwork.com Pre-Suasion page read (influence in the moment before; T.I.M.E.). Top page does-medicare-pay-for-senior-care (1239 impressions, 0 clicks, Make read 2 Dec) already puts the no-sign-up checklist right before the disclosed tour line; no clear fault, and the 30-visitor rule applies. Watch until 30 genuine visitors reach the checklist step. ops/strategy/F899-pre-suasion.md"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
