@@ -50,3 +50,21 @@ Corrections verified
 
 Reader: agent in cse_014eaiScTZ5XXpMqkfkYmgyp
 Corrections verified: 2026-12-04, independent reader agent (cse_014eaiScTZ5XXpMqkfkYmgyp), commit 07db196; PR #173. Recommended addition (apply by phone or download; no face-to-face interview; TTY numbers differ between HFS 3757 and HFS 3352) queued for a later session.
+
+## Reader check 2026-12-04 (commit 710b5dd)
+
+Commit 710b5dd on claude/accuracy-20261204 (adds one paragraph under "How to apply", the recommended addition from the reader check of 07db196). Quotation checker on the branch: 11 quotations, 11 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 3 short terms, 0 not found; 4 cited pages, 0 unreadable. HFS 3757 (HTTP 200 today) and HFS's Medical Programs Forms page (https://hfs.illinois.gov/info/brochures-and-forms/medicalforms.html, HTTP 200 today) fetched and read by this reader.
+
+- "A parent who cannot get to an FCRC does not have to." Lead-in; rests on HFS 3757, "How Do I Apply?": "To learn more about Medicare Cost Sharing or to request an application call the Department of Human Services (DHS) at 1-800-843-6154 (TTY: 1-800-447-6404). The call is free. You may download an application from the Internet at Medical Programs Forms Web page. A face to face interview is not required." Phone request, download and no interview together support it; scope Illinois, Medicare cost-sharing (QMB/SLIB/QI-1) applicants, the same programmes and place as the guide. Same scope.
+- "HFS's Medicare Savings brochure (HFS 3757) says you can call DHS on 1-800-843-6154 to “request an application” or download one from HFS's Medical Programs Forms page, and that “A face to face interview is not required.”" Source: the same HFS 3757 "How Do I Apply?" sentences above. Both quotations FOUND character for character; number matches the source and the guide's DHS Helpline line; the Medical Programs Forms page today lists "Application for Payment of Medicare Premiums, Deductibles and Coinsurance HFS 2378M (pdf)", so the download route is current. TTY: the sentence gives none; the preceding paragraph's TTY 1-866-324-5553 is HFS 3352's (verified on HFS 3352 today, "Persons using a teletypewriter (TTY) can call 1-866-324-5553, relay 11"), so nothing is misattributed. Same scope.
+- "After you apply, DHS sends a notice saying whether your parent can get the help." Source, HFS 3757 "How Do I Apply?": "After you apply, DHS will send you a notice to tell you if you can get help with your Medicare cost sharing expenses." Paraphrase is faithful; "the help" refers back to these programmes' Medicare cost-sharing help; person is the beneficiary (the parent). Same scope.
+- Links: the paragraph adds no link; the HFS 3757 Sources link (already present) returns 200. No link changed against main.
+
+Recommended addition (not a defect; Improve, verify in a later session): name the form so a family downloading it picks the right one among the many on that page. HFS Medical Programs Forms page (https://hfs.illinois.gov/info/brochures-and-forms/medicalforms.html), forms list: "Application for Payment of Medicare Premiums, Deductibles and Coinsurance HFS 2378M (pdf)" (Spanish: HFS 2378MS). Scope: Illinois, Medicare cost-sharing applicants. If added, link the forms page rather than the PDF.
+
+Quotations checked: 2. Claims scope-checked: 4. Scope defects: 0. Corrections required: 0.
+
+Corrections verified
+
+Reader: agent in cse_014eaiSf9B7NQcPM8ttPchyx
+Corrections verified: 2026-12-04, independent reader agent (cse_014eaiSf9B7NQcPM8ttPchyx), commit 710b5dd; PR #173.
