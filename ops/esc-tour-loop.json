@@ -16024,10 +16024,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T09:36Z",
-  "event": "Make controller: completion of cse_014eaiScXtWm9rdvYkbnW8vG",
-  "picked": "none; frontier F761-F766 answered",
-  "why": "Worked: six studies F761-F766 (1 act, 2 watch, 3 drop); fix PR #181 links home page to the Evanston nursing homes guide; stopped: no-worthwhile-work; resume: next session for study blocks, 15:00Z ACQ-076/ACQ-514"
+  "utc": "2026-12-04T09:50Z",
+  "event": "Make controller: completion of cse_014eaiSan4WE9RXMDciSXgqz",
+  "picked": "none ready; frontier F767 act, F768 drop, F769 watch, F770 watch, F771 act, F772 drop",
+  "why": "Worked: six studies F767-F772 (2 act, 2 watch, 2 drop): hospital call script opens with one question; IL buyer post P-HOUSEL-1204 banked; 6 roster entries; stopped: no-worthwhile-work; resume: next study block, 15:00Z ACQ-076/ACQ-514"
  },
  "last_verified_action": "ACQ-601 done 2026-12-04T07:58Z: Ported parent-living-alone-lonely-illinois (drafts 2242f37; packet publish-ready after corrections, Corrections verified 4 Dec) into publish batch #169 as fac1…",
  "last_stop": {
@@ -16945,15 +16945,74 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdGyMbRTqvQ1uBEEmB",
-   "utc": "2026-12-04T09:50Z",
-   "since_utc": "2026-12-04T09:37Z",
-   "productive_min": 8
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdGyMbRTqvQ1uBEEmB",
+    "start_utc": "2026-12-04T09:37Z",
+    "end_utc": "2026-12-04T09:50Z",
+    "launch": "completion of cse_014eaiSan4WE9RXMDciSXgqz",
+    "outcome": "Worked: six studies F767-F772 (2 act, 2 watch, 2 drop): hospital call script opens with one question; IL buyer post P-HOUSEL-1204 banked; 6 roster entries; stopped: no-worthwhile-work; resume: next study block, 15:00Z ACQ-076/ACQ-514",
+    "done": 0,
+    "changed": 8,
+    "tasks": "none ready; frontier F767 act, F768 drop, F769 watch, F770 watch, F771 act, F772 drop",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T15:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 13.9,
+    "budget_used_hours_7d": 23.3,
+    "productive_min": 8,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "No ready tasks, no plan, sweep, monitor, package or project due (package cut done today; monitor 15:41Z; sweeps 18:02Z). Inspection rota: nothing past interval (post visibility for fb-nsh-1203 due 5 Dec 15:13Z). Six L questions opened and answered with reader agents. F768 and F772 repeated earlier drops (F351, R13/F153/F188): this session's source check did not search esc-tour-loop.json; lesson recorded in F768. F770 wording fix sits in the Westminster Place paragraph: not the worker's to change, candidate for the next package cut.",
+    "resume_when": "next study block at once (learning hours have room); 15:00Z ACQ-076/ACQ-514 recheck and project step; 11 Dec ready_stock_hold lifts (Northside Community Resources note)",
+    "sweep_due_left": [],
+    "sessions_24h": 52,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 6,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f770",
+      "frontier-f769",
+      "frontier-f772",
+      "frontier-f771",
+      "frontier-f768",
+      "frontier-f767"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSan4WE9RXMDciSXgqz",
     "start_utc": "2026-12-04T09:20Z",
@@ -22436,80 +22495,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSf7sUzjxM5qn5CNqCg",
-    "start_utc": "2026-12-02T05:16Z",
-    "end_utc": "2026-12-02T05:40Z",
-    "launch": "completion of cse_014eaiScFBSNN9PzNQxe9rrt",
-    "outcome": "Worked: 8 frontier answers (F48-F55: 2 act, 3 watch, 3 drop), review PR #144 (move-out appeal deadline on first screen, reader-verified twice) added to package #143 by a second cut, ACQ-411 queued for 29 Dec; stopped: time; resume: next session takes F56-F61",
-    "done": 3,
-    "changed": 14,
-    "tasks": "ACQ-408 done, ACQ-409 done, ACQ-410 done, ACQ-411 waiting_on_data",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-02T06:00Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 5.7,
-    "budget_used_hours_7d": 15.8,
-    "productive_min": 18,
-    "deliverables": [
-     "verification:ops/reviews/live/illinois-assisted-living-involuntary-move-out.md",
-     "verification:ops/reviews/live/illinois-assisted-living-involuntary-move-out.md",
-     "pr:#144"
-    ],
-    "stop_reason": "time",
-    "considered": "frontier F48 watch, F49 watch, F50 act (ACQ-408 -> PR #144), F51 drop, F52 act (ACQ-411), F53 drop, F54 drop, F55 watch; sweep search-console +0 (no new read); package second cut done (#144 into #143); monitor not due (last 03:28Z); plan not due; project discovery not due; fallback: frontier class answered 8 times this session; F56-F61 left open for the next session (worker ended the session early to keep it bounded, not at SESSION_MINUTES)",
-    "resume_when": "now: six frontier questions open (F56-F61); package cut 3 Dec 05:00Z; ACQ-411 on 29 Dec",
-    "sweep_due_left": [],
-    "sessions_24h": 31,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 8,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 2,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f55",
-      "frontier-f54",
-      "frontier-f53",
-      "frontier-f52",
-      "frontier-f51",
-      "frontier-f50",
-      "frontier-f49",
-      "frontier-f48"
-     ],
-     "open_left": 6
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "rechecks: ACQ-393, ACQ-400",
-     "frontier questions: 6",
-     "planning: build",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T09:36Z",
+   "written_utc": "2026-12-04T09:50Z",
    "eligible_now": 1,
    "next_due": [
     {
