@@ -1625,7 +1625,11 @@ GUIDES = [
                 "private-pay resident and is later found to have been "
                 "Medicaid-eligible at the time of admission, the facility has to "
                 "refund any payment above the amount the Department of Human Services "
-                "decides was the resident's share. If a Supportive Living facility "
+                "decides was the resident's share. It adds that a provider that "
+                "limits services to privately paying residents, even for a set "
+                "period, &ldquo;cannot be a Medicaid provider&rdquo;, and that this "
+                "would lead to its Supportive Living certification being withdrawn. "
+                "If a Supportive Living facility "
                 "asks your parent to pay privately for a set time before applying for "
                 "Medicaid, ask it about that notice, or ask HFS's Supportive Living "
                 "Program at HFS.SLF@illinois.gov.</p>",
