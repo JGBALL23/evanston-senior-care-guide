@@ -836,27 +836,6 @@
    "waiting_for": "owner's yes or no on the citation host ageoptions.org"
   },
   {
-   "id": "ACQ-514",
-   "task": "Not before 4 Dec 2026 (em-1208c's block was already changed today): in ops/proposals/for-professionals-by-situation.md add one bullet for the transition a rehab social worker meets: \"Rehab is ending and the facility says Mom can't go home: how is a long stay paid?\" linking /guides/nursing-homes-evanston/?ref=TAG (it says Medicare Part A doesn't cover long-term or custodial care) and, on the same line, /guides/illinois-medicaid-long-term-care/?ref=TAG. Open both links the same day (HTTP 200) and check the sentence against the live pages; no other change to the block; mark it with the date and F434.",
-   "workstream": "partnerships",
-   "lane": "partnerships",
-   "source": "plan",
-   "key": "frontier-F434-rehab-to-long-term-bullet",
-   "evidence": "Frontier F434, 3 Dec 2026: United Hospital Fund's Next Step in Care (nextstepincare.org, read with curl) sorts its family guides by the move between settings ('I'm caring for someone in a [Home / Hospital / Subacute Rehab] moving to ...') and has a guide for exactly this moment, 'When Short-Term Rehab Turns into a Long-Term Stay'; its provider pages pair a staff version and a family version of each tool. Our by-situation block (F357) has 'Will Medicare pay for rehab, and for how long?' but no line for rehab ending in a long stay, the transition where a rehab social worker most needs a page to hand over.",
-   "expected_tour_acquisition_value": "a professional at the rehab-to-long-term moment can hand a family the right page; that family is deciding on longer-term care, the step before tours",
-   "impact": 2,
-   "confidence": 2,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "the bullet is in the block with both links opened the same day and the date and F434 noted; nothing else changed",
-   "score": 4.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-03T19:21Z",
-   "not_before_utc": "2026-12-04T15:00Z",
-   "note": "4 Dec 2026: not-before date reached; ready"
-  },
-  {
    "id": "ACQ-515",
    "task": "Assessment progress cue (review PR against main, app.js only, under the home page's 28-day and 30-visitor rules; record the before-numbers first): today, after the visitor answers 'Who are we thinking about?', question one shows 'Question 1 of 6' and '0% complete' with an empty bar. Make the bar count that answered step honestly, e.g. the bar and percentage over 7 steps with 1 done ('Question 1 of 6' text unchanged, '14% complete'), so the visitor sees the assessment as begun, not as not-yet-started. No change to the questions, the result, the tour form, its consent or privacy text, or what is measured. Metric: the existing funnel beacons (assessment started vs result shown) for 28 days before vs 28 days after.",
    "workstream": "conversion",
@@ -16232,6 +16211,38 @@
    },
    "done_utc": "2026-12-04T11:21Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-514",
+   "task": "Not before 4 Dec 2026 (em-1208c's block was already changed today): in ops/proposals/for-professionals-by-situation.md add one bullet for the transition a rehab social worker meets: \"Rehab is ending and the facility says Mom can't go home: how is a long stay paid?\" linking /guides/nursing-homes-evanston/?ref=TAG (it says Medicare Part A doesn't cover long-term or custodial care) and, on the same line, /guides/illinois-medicaid-long-term-care/?ref=TAG. Open both links the same day (HTTP 200) and check the sentence against the live pages; no other change to the block; mark it with the date and F434.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "plan",
+   "key": "frontier-F434-rehab-to-long-term-bullet",
+   "evidence": "Frontier F434, 3 Dec 2026: United Hospital Fund's Next Step in Care (nextstepincare.org, read with curl) sorts its family guides by the move between settings ('I'm caring for someone in a [Home / Hospital / Subacute Rehab] moving to ...') and has a guide for exactly this moment, 'When Short-Term Rehab Turns into a Long-Term Stay'; its provider pages pair a staff version and a family version of each tool. Our by-situation block (F357) has 'Will Medicare pay for rehab, and for how long?' but no line for rehab ending in a long stay, the transition where a rehab social worker most needs a page to hand over.",
+   "expected_tour_acquisition_value": "a professional at the rehab-to-long-term moment can hand a family the right page; that family is deciding on longer-term care, the step before tours",
+   "impact": 2,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "the bullet is in the block with both links opened the same day and the date and F434 noted; nothing else changed",
+   "score": 4.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-03T19:21Z",
+   "not_before_utc": "2026-12-04T15:00Z",
+   "note": "4 Dec 2026: not-before date reached; ready",
+   "result": "Added one bullet to the by-situation block in ops/proposals/for-professionals-by-situation.md for the rehab-to-long-stay transition: 'Rehab is ending and the facility says Mom can't go home: how is a long stay paid?' linking /guides/nursing-homes-evanston/?ref=TAG and /guides/illinois-medicaid-long-term-care/?ref=TAG. Both opened with HTTP 200 on 4 Dec 2026; the parenthesis 'Medicare Part A doesn't cover long-term or custodial care' matches the live nursing-homes-evanston page. Dated note with F434 added; no other line of the block changed.",
+   "deliverable": {
+    "type": "resource",
+    "ref": "ops/proposals/for-professionals-by-situation.md"
+   },
+   "sources": [
+    "https://evanstonseniorcareguide.com/guides/nursing-homes-evanston/ (4 Dec 2026)",
+    "https://evanstonseniorcareguide.com/guides/illinois-medicaid-long-term-care/ (4 Dec 2026)"
+   ],
+   "done_utc": "2026-12-04T14:57Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -16242,7 +16253,7 @@
   "picked": "none",
   "why": "Worked: checked queue, rota, frontier and roster; nothing new and due; stopped: usage-reserve (discovery share 933 of 960 min in 24h); resume: 15:00Z ACQ-076/ACQ-514 and project step, 15:13Z post visibility, 15:30Z F334"
  },
- "last_verified_action": "ACQ-608 done 2026-12-04T11:21Z: Two reader agents with fresh context checked PR #186: commit 977d73b (the illustration, six sentences: same scope as 210 ILCS 40/5(b) and 77 Ill. Adm. Code 396…",
+ "last_verified_action": "ACQ-514 done 2026-12-04T14:57Z: Added one bullet to the by-situation block in ops/proposals/for-professionals-by-situation.md for the rehab-to-long-stay transition: 'Rehab is ending and the f…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -17169,7 +17180,11 @@
   "lock": {
    "holder": "cse_014eaiSbXrm7R7kpp6GWz39p",
    "utc": "2026-12-04T14:57Z",
-   "since_utc": "2026-12-04T14:57Z"
+   "since_utc": "2026-12-04T14:57Z",
+   "productive_min": 1,
+   "deliverables": [
+    "resource:ops/proposals/for-professionals-by-situation.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"

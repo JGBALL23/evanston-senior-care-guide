@@ -9,12 +9,15 @@ Free pages a family can read tonight, sorted by the question they bring you:
 - "Who do we call first?" A one-page sheet of Evanston's public offices and the statewide hotlines: https://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=TAG
 - "The hospital says Mom can go home, and we don't think she's safe." https://evanstonseniorcareguide.com/guides/hospital-discharge-not-safe-to-go-home/?ref=TAG
 - "Will Medicare pay for rehab, and for how long?" https://evanstonseniorcareguide.com/guides/nursing-homes-evanston/?ref=TAG
+- "Rehab is ending and the facility says Mom can't go home: how is a long stay paid?" https://evanstonseniorcareguide.com/guides/nursing-homes-evanston/?ref=TAG (Medicare Part A doesn't cover long-term or custodial care) and https://evanstonseniorcareguide.com/guides/illinois-medicaid-long-term-care/?ref=TAG
 - "Does Medicare pay for assisted living or a nursing home?" https://evanstonseniorcareguide.com/guides/does-medicare-pay-for-senior-care/?ref=TAG
 - "Will Medicare send a nurse or aide home?" https://evanstonseniorcareguide.com/guides/medicare-home-health-care/?ref=TAG
 - "What does hospice at home cover?" https://evanstonseniorcareguide.com/guides/medicare-hospice-benefit-explained/?ref=TAG
 - "Dad has dementia: what must a memory care unit provide?" https://evanstonseniorcareguide.com/guides/illinois-memory-care-assisted-living/?ref=TAG
 - "The money will run out: how does Medicaid pay?" https://evanstonseniorcareguide.com/guides/illinois-medicaid-long-term-care/?ref=TAG
 - "I'm worried someone is being neglected." https://evanstonseniorcareguide.com/guides/illinois-elder-abuse-reporting/?ref=TAG
+
+Bullet "Rehab is ending..." added 4 Dec 2026 (F434; United Hospital Fund Next Step in Care sorts family guides by the move between settings, incl. "When Short-Term Rehab Turns into a Long-Term Stay"); both links opened with HTTP 200 on 4 Dec 2026 and the parenthesis checked against the live nursing-homes-evanston page ("Medicare Part A doesn’t cover long-term or custodial care in a nursing home").
 
 ## For a team meeting (added 4 Dec 2026, F782)
 Optional paragraph after the block, for case management, social work or intake teams only, and only where the email's own word limit allows (not in the SPIN template). Liaisons offer case managers short in-service sessions; the published norms ask for outcomes stated in advance, content inside the case manager's own work, no promotion, no expectation of referrals, and the whole team welcome (CCMC Guide for Pre-Approval 2026; CAHSAH "Ethical Marketing in Hospice" 2026; VITAS case management pages; all read 4 Dec 2026, ops/strategy/F782). The written version, with no presenter and no meal:
