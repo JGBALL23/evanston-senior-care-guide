@@ -16372,8 +16372,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbSnuSjGrwUATYFrYj",
-   "utc": "2026-12-04T01:27Z",
-   "since_utc": "2026-12-04T01:27Z"
+   "utc": "2026-12-04T01:31Z",
+   "since_utc": "2026-12-04T01:27Z",
+   "productive_min": 2
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -22432,6 +22433,28 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-04T01:31Z",
+     "run": "cse_014eaiSbSnuSjGrwUATYFrYj",
+     "key": "frontier-f581",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 19,
+     "added": 0,
+     "result": "4 Dec 2026: read Langer, Blank and Chanowitz 1978 (JPSP 36(6), PDF hosted at jamesclear.com), Experiment 1, Table 1: small favor 60, 93 and 94 percent (no, empty, real reason); big favor 24, 24 and 42 percent (only a real reason helps a big ask); a later replication (Folkes 1984, seen in search only) did not reproduce…",
+     "verdict": "watch"
+    },
+    {
+     "utc": "2026-12-04T01:30Z",
+     "run": "cse_014eaiSbSnuSjGrwUATYFrYj",
+     "key": "frontier-f580",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "4 Dec 2026: ilga.gov 35 ILCS 200/15-170 unreadable (curl 000, WebFetch 503); IDOR Property Tax Relief page (PIO-74 R-07/25) read: states the senior homestead exemption, freeze and deferral but no rule for an owner living in a care facility. The facility clause is seen only in a search snippet, which is not a source. W…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-04T01:25Z",
      "run": "cse_014eaiScqYQfqtZNFzfK5ufy",
      "key": "frontier-f577",
@@ -24051,28 +24074,6 @@
      "added": 1,
      "result": "3 Dec 2026: read progresscil.org home, Services and advocacy, FAQ (suburban Cook CIL; free; any disability, all ages; I&R, personal-assistant referrals, benefits, housing, SHIP, community reintegration) and iltech.org home only. No resource list or suggestion route; mission (community living) does not fit passing on a…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T19:26Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f437",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "3 Dec 2026: read backlinko.com/skyscraper-technique (find link-worthy content, make it better, contact sites already linking similar content via a backlink export). Searched for pages naming evanstoncarenetwork.org/'Evanston Care Network' (City and EPL pages in results); City Dementia Friendly Evanston Resources page …",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T19:25Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f436",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "3 Dec 2026: read cancerwellness.org (Our Services, FAQs, For Professionals, Become a Referral Partner: free services for patients, loved ones and bereaved; partner network for 'trusted community providers'; route a contact form; no public outside-resource list) and gildasclubchicago.org Additional Resources (national …",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -34813,6 +34814,88 @@
      "run": "cse_014eaiScqYQfqtZNFzfK5ufy",
      "added": 0,
      "result": "4 Dec 2026: Gmail read only: inbox/spam 1 day (6 threads, no human reply, no bounce), tour-inquiry 3 days (0), in:sent 2 days (12 threads, each one message; no new sends since 3 Dec 15:16Z). Applied: follow-ups em-1207e (ElderSmart) and em-1207r (Residential Home Health) for threads the F575 search missed. inspect-log line added."
+    },
+    {
+     "id": "F580",
+     "priority": 3,
+     "lever": "inspect: F63 reopen condition (homestea…",
+     "question": "INSPECT (F63's reopen condition, BUYER/downsizing): is the Illinois rule on whether a parent's senior homestead exemptions on the house continue after a move to assisted living or a nursing home now readable from here on an allowed host (ilga.gov 35 ILCS 200/15-170, or an illinois.gov page such as IDOR's property tax relief page)?",
+     "evidence": "F63 (2 Dec 2026): verdict watch; reopens when ilga.gov is readable or an illinois.gov page states the rule. A web search on 4 Dec 2026 shows the statute text on ilga.gov carries a facility-resident clause.",
+     "output": "If readable: a demand-backed build task for the sell-the-house/downsizing need; else watch with the date checked.",
+     "why": "Addendum CLIENT ACQUISITION FIRST (2): downsizing decisions in Evanston; a family selling or keeping the house asks this the month of the move.",
+     "status": "explored",
+     "added_utc": "2026-12-04T01:30Z",
+     "added_by": "cse_014eaiSbSnuSjGrwUATYFrYj",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T01:30Z",
+     "run": "cse_014eaiSbSnuSjGrwUATYFrYj",
+     "added": 0,
+     "result": "4 Dec 2026: ilga.gov 35 ILCS 200/15-170 unreadable (curl 000, WebFetch 503); IDOR Property Tax Relief page (PIO-74 R-07/25) read: states the senior homestead exemption, freeze and deferral but no rule for an owner living in a care facility. The facility clause is seen only in a search snippet, which is not a source. Watch: reopens when ilga.gov answers from here. Line added to ops/strategy/F63-county-senior-exemptions.md."
+    },
+    {
+     "id": "F581",
+     "priority": 3,
+     "lever": "teacher: Langer, Blank and Chanowitz 19…",
+     "question": "LEARN. TEACHER (psychology of compliance: Langer, Blank and Chanowitz 1978, 'The Mindlessness of Ostensibly Thoughtful Action', the 'because' photocopier study). Read the paper or a primary-source account; then check whether each ready referrer email's request gives the recipient a real reason in the same sentence, and add one where it is missing, without changing a claim.",
+     "evidence": "growth.json holds 19 ready email drafts (4 Dec 2026) and ~25 sends drew no human reply (addendum of 4 Dec). No note in ops/strategy cites Langer (grep 4 Dec 2026).",
+     "output": "A note; reasons added to the asks that lack one, or 'nothing to apply'.",
+     "why": "Referrer emails are the PJ08 reach channel and have no reply yet.",
+     "status": "explored",
+     "added_utc": "2026-12-04T01:30Z",
+     "added_by": "cse_014eaiSbSnuSjGrwUATYFrYj",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T01:31Z",
+     "run": "cse_014eaiSbSnuSjGrwUATYFrYj",
+     "added": 0,
+     "result": "4 Dec 2026: read Langer, Blank and Chanowitz 1978 (JPSP 36(6), PDF hosted at jamesclear.com), Experiment 1, Table 1: small favor 60, 93 and 94 percent (no, empty, real reason); big favor 24, 24 and 42 percent (only a real reason helps a big ask); a later replication (Folkes 1984, seen in search only) did not reproduce it. Read the 19 ready email drafts' proposal files: every ask already states a recipient-specific reason; the biggest (CAI newsletter note) offers a smaller alternative. Nothing to apply. Note ops/strategy/F581-langer-because.md."
+    },
+    {
+     "id": "F582",
+     "priority": 3,
+     "lever": "teacher: Freedman and Fraser 1966",
+     "question": "LEARN. TEACHER (Freedman and Fraser 1966, 'Compliance without pressure: the foot-in-the-door technique'). Read the study; then check whether each ready referrer email asks for the smallest possible first step (a yes the office can give in one minute) rather than a listing or a partnership, and shrink the asks that are bigger than needed.",
+     "evidence": "PJ08 log: earlier emails asked organizations to list the guide (30 Nov record); no reply to ~25 sends. No note cites Freedman or foot-in-the-door (grep 4 Dec 2026).",
+     "output": "A note; asks shrunk in the proposal files, or 'nothing to apply'.",
+     "why": "A first small yes from a referrer is the step before any family is sent.",
+     "status": "open",
+     "added_utc": "2026-12-04T01:30Z",
+     "added_by": "cse_014eaiSbSnuSjGrwUATYFrYj"
+    },
+    {
+     "id": "F583",
+     "priority": 3,
+     "lever": "teacher: Daniel Priestley (scorecards)",
+     "question": "LEARN. TEACHER (Daniel Priestley: his published writing on scorecard or quiz marketing, read in his own words). What does he say makes a scorecard bring people to a conversation, and does the guide's six-question assessment invitation in post texts and emails follow it?",
+     "evidence": "The six-question assessment is the first screen of fb-wnk-1201 (inspect-log 3 Dec 2026); no note cites Priestley (grep 4 Dec 2026).",
+     "output": "A note; one post text or email line changed, or 'nothing to apply' with the rule that stops it (the assessment itself is a site-wide file this worker may not edit).",
+     "why": "The assessment is the site's quiz-style first step toward the tour form.",
+     "status": "open",
+     "added_utc": "2026-12-04T01:30Z",
+     "added_by": "cse_014eaiSbSnuSjGrwUATYFrYj"
+    },
+    {
+     "id": "F584",
+     "priority": 3,
+     "lever": "company: Mather Telephone Topics",
+     "question": "LEARN. COMPANY (Mather, the Evanston-based nonprofit: its free phone and online programs for older adults). Read its own pages: is there a route for an outside free resource to be offered to its participants or listed (a speaker or topic suggestion route, a resource page), and is it an organization's published general route?",
+     "evidence": "Mather appears in our notes only as a community home page read under F49 and L03 (grep 4 Dec 2026); its program pages have not been read as a channel.",
+     "output": "A verdict act (one prepared proposal in ops/proposals for the operator), watch or drop with why.",
+     "why": "Addendum (1) PARTNERS: Evanston organizations that reach older adults and families.",
+     "status": "open",
+     "added_utc": "2026-12-04T01:30Z",
+     "added_by": "cse_014eaiSbSnuSjGrwUATYFrYj"
+    },
+    {
+     "id": "F585",
+     "priority": 3,
+     "lever": "company: NAR SRES designee directory",
+     "question": "LEARN. COMPANY (the National Association of REALTORS' Seniors Real Estate Specialist designation and its public find-a-designee route). Can it be read from here, and does it list Evanston or North Shore agents with a published business route who sell homes for older owners moving to senior living?",
+     "evidence": "F34 (real estate and downsizing) read agents' own pages and found no resource route; the SRES directory itself was not read (grep 4 Dec 2026).",
+     "output": "A list (organizations only) or a drop with why.",
+     "why": "Addendum (1) and (2): agents meet a family the month a parent's house is sold for a move.",
+     "status": "open",
+     "added_utc": "2026-12-04T01:30Z",
+     "added_by": "cse_014eaiSbSnuSjGrwUATYFrYj"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",

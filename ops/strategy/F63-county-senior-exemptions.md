@@ -9,3 +9,7 @@ A family moving a parent out of the house asks whether the parent's senior exemp
 ## Verdict: watch
 
 Two rules block a page. cookcountyassessoril.gov is not an allowed citation host (check-guides.js PRIMARY_HOSTS). ilga.gov, which is allowed, does not answer from the worker environment (2 Dec 2026, the same failure as ACQ-393). Reopens when ilga.gov is readable from here, or when an illinois.gov page states the rule for a homeowner living in a care facility. Then: a demand-backed build task, with the evidence being the occupancy line above plus a search-suggestion read.
+
+## Recheck 4 Dec 2026 (F580, session cse_014eaiSbSnuSjGrwUATYFrYj)
+
+ilga.gov 35 ILCS 200/15-170: curl from here returns no connection (000) on both the www and bare hosts; WebFetch returns HTTP 503. A web search shows the statute carries a clause for a qualifying person who "subsequently becomes a resident of a facility licensed under the Assisted Living and Shared Housing Act, the Nursing Home Care Act" (search snippet only; the current text was not read, so nothing is cited from it). IDOR's "Property Tax Relief" page (tax.illinois.gov/localgovernments/property/taxrelief.html, PIO-74 R-07/25, read with curl) states the Senior Citizens Homestead Exemption ($8,000 EAV reduction in Cook County), the Senior Freeze and the tax deferral, but nothing about an owner who has moved to a care facility. Verdict stays watch: same reopen condition.
