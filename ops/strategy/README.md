@@ -236,3 +236,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F595 local CPAs and planners: drop (extends F287; no local firm publishes elder-care content or a resource list).
 - F596 North Shore YMCAs: act. NSYMCA Senior Resources list; proposal em-1208y (planner).
 - F597 Atria answer path: watch. Atria's pages refused (403; browser route refused by a permission check).
+- F598 Hormozi lead getters (Affiliate Black Book): act. Partners get ready-to-paste words; bulletin line with tag bu-1204e added to em-1204e.

@@ -8,6 +8,7 @@ Prepared by the ESCG worker, 3 Dec 2026 (cse_014eaiSd49BhSq5BA8C72iLR, ACQ-443).
 - Class: congregations (St. Philip Lutheran was the first proposal; this is the second before a reply).
 - Tag: em-1204e.
 - 3 Dec 2026, F416 (Kathy Sierra, BoS 2012 'Building the Minimum Badass User', 'design for our user's users'): the second sentence now says what the ministry can do for a family that asks (hand them one page with the right office), not what the sheet is. Previous sentence: "A free one-page sheet may be useful to keep on hand: the public offices in Evanston to call for each situation, ...". Same facts, same link, disclosure unchanged.
+- 4 Dec 2026, F598 (Hormozi, $100M Leads affiliate kit, acquisition.com 'Affiliate Black Book', read 4 Dec): a partner shares more when the share is ready-made and benefits its own people. Added one optional bulletin line the ministry can paste as is, with its own tag bu-1204e so a bulletin visit is told apart from an email click. Previous text ended at "nothing is asked in return." Disclosure unchanged.
 
 Subject: A free one-page "who to call" sheet for your Senior Adult Ministry
 
@@ -17,7 +18,7 @@ Your Senior Adult Ministry is often where a family first says a parent needs mor
 
 https://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=em-1204e
 
-The printable is linked on that page. You are welcome to print it or pass it on; nothing is asked in return.
+The printable is linked on that page. You are welcome to print it or pass it on; nothing is asked in return. A bulletin line, if useful: "Unsure whom to call about an older relative? A free one-page list of Evanston's public offices: evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=bu-1204e"
 
 Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
 
