@@ -9,7 +9,9 @@ Prepared by the ESCG worker, 3 Dec 2026 (cse_014eaiSb72GzXhyLeuuoMkKW), frontier
 - Class: friendly-visiting / befriending programs. First email in this class.
 - Tag em-1209s; not before 9 Dec 2026 (the operator may redate it). At most 2 first contacts a Chicago day.
 
-Subject: A free one-page "who to call" sheet for your Evanston volunteers
+- Changed 4 Dec 2026 (F574, Boomerang email-response data): subject cut to 3-5 words and one easy question added before the disclosure; test group with em-1205h, em-1208c and em-1209s, control em-1205c and em-1207m unchanged.
+
+Subject: Who-to-call sheet for volunteers
 
 Hello Senior Connections team,
 
@@ -17,7 +19,7 @@ Your volunteers are often the first to hear an older adult say "I don't know who
 
 https://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=em-1209s
 
-The printable is linked on that page. You're welcome to print it or hand it out; nothing is asked in return. Its local offices are Evanston's, so it suits the participants who live there.
+The printable is linked on that page. You're welcome to print it or hand it out; nothing is asked in return. Its local offices are Evanston's, so it suits the participants who live there. Would it be useful at your next volunteer orientation?
 
 Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
 

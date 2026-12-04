@@ -9,7 +9,9 @@ Prepared by the ESCG worker, 3 Dec 2026 (cse_014eaiSdVmJKE6g4NmuriKa6), frontier
 - Class: building and community-association managers. First email in this class.
 - Tag em-1208c (the operator may redate it). At most 2 a Chicago day with any other first contacts.
 
-Subject: A free one-page sheet for front desks: who to call when an older resident needs help
+- Changed 4 Dec 2026 (F574, Boomerang email-response data): subject cut to 3-5 words and one easy question added before the disclosure; test group with em-1205h, em-1208c and em-1209s, control em-1205c and em-1207m unchanged.
+
+Subject: Who-to-call sheet for front desks
 
 Hello CAI Illinois,
 
@@ -17,7 +19,7 @@ Building staff and managers are often the first to notice that an older owner is
 
 https://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=em-1208c
 
-The printable is linked on that page and shows the date its numbers were last checked. If it is useful to members who manage buildings on the North Shore, you're welcome to share it; nothing is asked in return.
+The printable is linked on that page and shows the date its numbers were last checked. If it is useful to members who manage buildings on the North Shore, you're welcome to share it; nothing is asked in return. Would a short note in your member newsletter be the right place for it, or is there a better way to reach managers?
 
 Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
 

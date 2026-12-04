@@ -16372,9 +16372,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScqYQfqtZNFzfK5ufy",
-   "utc": "2026-12-04T01:16Z",
+   "utc": "2026-12-04T01:17Z",
    "since_utc": "2026-12-04T01:10Z",
-   "productive_min": 6,
+   "productive_min": 7,
    "deliverables": [
     "project:PJ08 build",
     "audit:ops/reviews/live/illinois-medicaid-pending-nursing-home.md"
@@ -22406,6 +22406,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-04T01:17Z",
+     "run": "cse_014eaiScqYQfqtZNFzfK5ufy",
+     "key": "frontier-f574",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "4 Dec 2026: read Boomerang's '7 tips for getting more responses to your emails (with data)' (12 Feb 2016, 40M emails, vendor data). Ready proposals: 114-157 words (in range), 10-16-word subjects, no question. Applied: 3-5-word subject and one easy question on em-1205h, em-1208c, em-1209s; control em-1205c, em-1207m un…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-04T01:16Z",
      "run": "cse_014eaiScqYQfqtZNFzfK5ufy",
      "key": "quality-audit-illinois-medicaid-pending-nursing-home",
@@ -24036,17 +24047,6 @@
      "added": 0,
      "result": "3 Dec 2026: wearehearken.com redirects to an Indiegraf product page (Hearken method guides not found, so the method's advice on outside answers was not read). Read wbez.org/curious-city (Playwright): listener questions about Chicago and the region via a Hearken form or email; 17 stories 12 Aug-2 Dec 2026, none on agin…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T19:18Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f430",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 1,
-     "result": "3 Dec 2026: read ageoptions.org/resources/trualta/ (curl: free sign-up at ageoptions-caregivers.com, 5-minute lessons, topics, Care Companions groups) and the public landing page of ageoptions-caregivers.com (Playwright, no account: free 'through local partnerships', AgeOptions as suburban Cook AAA; events, learning, …",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -34682,6 +34682,23 @@
      "run": "cse_014eaiScTZ5XXpMqkfkYmgyp",
      "added": 1,
      "result": "Read 4 Dec 2026: web results for 'medicare savings program illinois' (HFS 3757, IDoA 2026 chart, ILAO); HFS 3757 in full; live guide. Guide's 2026 figures match the IDoA chart; HFS 3757 figures are older. Gap: HFS 3757 says Illinois places no estate claim for Medicare cost-sharing it paid; the guide said nothing on estate recovery. Added ACQ-552: commit 07db196 on PR #173, reader check ACQ-553. Note ops/strategy/F573-msp-results.md."
+    },
+    {
+     "id": "F574",
+     "priority": 3,
+     "lever": "teacher: Boomerang email-response data",
+     "question": "LEARN. TEACHER (field not yet read: email response data). Read Boomerang's own post '7 tips for getting more responses to your emails (with data)' (12 Feb 2016, 40 million emails). Compare its findings on length, questions, reading level and subject-line length with the ready referrer email proposals; apply one change to the unsent proposals the same session, keeping a control group.",
+     "evidence": "About 25 partner emails sent since 18 Nov with no human reply (addendum of 4 Dec 00:40Z); ready proposals ask no question and carry 10-16-word subject lines (ops/proposals, read 4 Dec 2026); grep 'Boomerang' 0 in ops/strategy.",
+     "output": "The note in ops/strategy/; a change to unsent proposals with a control group, or 'nothing to apply' with why.",
+     "why": "LEARN.md study blocks; owner 3 Dec 2026 (client acquisition first): the reply rate of referrer emails is the step that is failing.",
+     "status": "explored",
+     "added_utc": "2026-12-04T01:17Z",
+     "added_by": "cse_014eaiScqYQfqtZNFzfK5ufy",
+     "verdict": "act",
+     "explored_utc": "2026-12-04T01:17Z",
+     "run": "cse_014eaiScqYQfqtZNFzfK5ufy",
+     "added": 0,
+     "result": "4 Dec 2026: read Boomerang's '7 tips for getting more responses to your emails (with data)' (12 Feb 2016, 40M emails, vendor data). Ready proposals: 114-157 words (in range), 10-16-word subjects, no question. Applied: 3-5-word subject and one easy question on em-1205h, em-1208c, em-1209s; control em-1205c, em-1207m unchanged. Note ops/strategy/F574-email-response-data.md. Measure replies per group 14 days after send."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",

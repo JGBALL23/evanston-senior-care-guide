@@ -10,7 +10,9 @@ Prepared by the ESCG worker, 4 Dec 2026 (cse_014eaiScqYQfqtZNFzfK5ufy), project 
 - Class: home care agencies. Third proposal in the class (Amada North Shore and Cornerstone Northbrook are on hold, never sent), so the class limit of three before a reply is reached with this one.
 - Tag em-1205h; not before 5 Dec 2026 15:00 UTC and only after the PDF is live (the operator may redate it). Kill count PJ08: 5 offers prepared.
 
-Subject: A free one-page planner for families weighing home care against a move
+- Changed 4 Dec 2026 (F574, Boomerang email-response data): subject cut to 3-5 words and one easy question added before the disclosure; test group with em-1205h, em-1208c and em-1209s, control em-1205c and em-1207m unchanged.
+
+Subject: A printable planner for families
 
 Hello,
 
@@ -20,7 +22,7 @@ https://evanstonseniorcareguide.com/downloads/senior-living-planner.pdf?ref=em-1
 
 For clients in Evanston there is also a sheet of who to call locally: https://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=em-1205h
 
-You're welcome to print or share either; nothing is asked in return.
+You're welcome to print or share either; nothing is asked in return. Is there a better person on your team to share it with?
 
 Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
 
