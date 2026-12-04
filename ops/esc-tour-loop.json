@@ -15720,6 +15720,36 @@
     "ref": "#178"
    },
    "done_utc": "2026-12-04T06:00Z"
+  },
+  {
+   "id": "ACQ-590",
+   "task": "Add one demand topic to DEMAND.md ## Open on drafts: does Medicare pay for a stair lift, grab bars or a ramp for a parent, and who else helps pay for home changes in Illinois (stay-or-move decision).",
+   "workstream": "demand",
+   "lane": "demand",
+   "source": "plan",
+   "key": "frontier-f668-stairlift-home-modification-pay",
+   "evidence": "Google autocomplete read 4 Dec 2026 for 'does medicare cover stair lift': 10 suggestions (stair lifts for seniors, chair lifts in home, lift chair recliners, rental). main 8bf3790 and drafts build-guides.py: no guide mentions stair lifts, grab bars or a home modification program (medicare-durable-medical-equipment-coverage covers equipment only). SRALab LIFE Center listing (reviewed 1 Jul 2026, read 4 Dec 2026) names the state-funded INCIL Home Modification Program. DEMAND.md Open holds 2 topics.",
+   "expected_tour_acquisition_value": "Reaches families at the stay-or-move decision with an honest answer on what keeping a parent at home costs; the guide's standard tour shortcut offers the other path.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "DEMAND.md on drafts lists the topic under ## Open with its evidence and closest existing slug, pushed; no other line or file changed.",
+   "score": 9.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-04T06:15Z",
+   "result": "Added one topic to DEMAND.md ## Open on drafts (commit 79e9cfe): paying for a stair lift, grab bars or a ramp so a parent can stay home, in Illinois. Evidence: Google autocomplete 4 Dec 2026 for 'does medicare cover stair lift' (10 suggestions). No guide on main 8bf3790 or drafts mentions stair lifts, grab bars or a home modification program. Open now holds 3 topics (the cap); the 6 AM routine drafts it, or the worker may build it after 30 hours open.",
+   "sources": [
+    "https://suggestqueries.google.com (autocomplete, read 4 Dec 2026)",
+    "https://www.sralab.org/lifecenter/resources/listing-home-modification-contractors-vendors-and-funding (reviewed 1 Jul 2026, read 4 Dec 2026)"
+   ],
+   "deliverable": {
+    "type": "demand_topic",
+    "ref": "drafts 79e9cfe"
+   },
+   "done_utc": "2026-12-04T06:16Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -15730,7 +15760,7 @@
   "picked": "-",
   "why": "Worked: 6 frontier answers (F336 watch, F337 drop, F341 act: em-1128b tip gains a sourced limitation line, F340/F339 unreadable watch, F664 caregiver portal not live, watch); stopped: no-worthwhile-work; resume: F334/F548 due 12:00-15:30Z, sweeps from 06:47Z"
  },
- "last_verified_action": "ACQ-468 done 2026-12-04T06:00Z: Done inside ACQ-421 in the same commit round (ONE CHECK rule): renewal section in PR #178, scoped to HFS's HealthChoice Illinois page and saying plainly that t…",
+ "last_verified_action": "ACQ-590 done 2026-12-04T06:16Z: Added one topic to DEMAND.md ## Open on drafts (commit 79e9cfe): paying for a stair lift, grab bars or a ramp so a parent can stay home, in Illinois. Evidence:…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -16647,9 +16677,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbgrjukaSffrFNQw38",
-   "utc": "2026-12-04T06:13Z",
+   "utc": "2026-12-04T06:16Z",
    "since_utc": "2026-12-04T06:10Z",
-   "productive_min": 1
+   "productive_min": 2,
+   "deliverables": [
+    "demand_topic:drafts 79e9cfe"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
@@ -22889,9 +22922,42 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 12,
    "exhausted_max_hours": 96,
-   "exhausted_until_utc": "2026-12-04T14:47Z",
-   "empty_streak": 1,
+   "exhausted_until_utc": "",
+   "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-04T06:16Z",
+     "run": "cse_014eaiSbgrjukaSffrFNQw38",
+     "key": "frontier-f668",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 1,
+     "result": "Read 4 Dec 2026: web search for stairlift and home-modification firms serving Evanston; lifewaymobility.com Evanston page (vendor page, showroom phone, no resources route or general address); SRALab LIFE Center home-modification list (providers only, names INCIL's state Home Modification Program). Referrer class is ma…",
+     "verdict": "act"
+    },
+    {
+     "utc": "2026-12-04T06:14Z",
+     "run": "cse_014eaiSbgrjukaSffrFNQw38",
+     "key": "frontier-f667",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 4 Dec 2026: web searches 'Muslim family services seniors caregiver program Skokie Morton Grove Evanston' and 'Muslim Community Center Morton Grove seniors program social services' (no published senior or caregiver program found; a named 'Elderly Muslim Care Action Network' did not verify); mccchicago.org unreadab…",
+     "verdict": "watch"
+    },
+    {
+     "utc": "2026-12-04T06:14Z",
+     "run": "cse_014eaiSbgrjukaSffrFNQw38",
+     "key": "frontier-f666",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 4 Dec 2026: aprildunford.com 'A Quickstart Guide to Positioning' (in full) and /books. Her order (alternatives first, status quo counts; no phantom competitors; existing category) checked against ops/proposals/pj08-offer-template-spin.md (rewritten 4 Dec under F634): it already positions against the status quo (a…",
+     "verdict": "watch"
+    },
     {
      "utc": "2026-12-04T06:13Z",
      "run": "cse_014eaiSbgrjukaSffrFNQw38",
@@ -24496,39 +24562,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 3 Dec 2026: search for 2027 senior/health fairs (Evanston, Skokie, Wilmette), event listing for Evanston/Skokie Senior Expo (8 Oct 2026; no terms), RoundTable Aging Well Expo article (429; snippet: $250 vendor table), own notes S05/L22 (2027 Aging Well Expo 7 May, vendor form; L22a already owner). WATCH: no free …",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T21:00Z",
-     "run": "cse_014eaiSb72GzXhyLeuuoMkKW",
-     "key": "frontier-f533",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "Read 3 Dec 2026: 3 searches for Evanston/Skokie medical equipment stores (directory listings only: BBB, MapQuest, NPI), Erie Family Health medical-supply list (2023; suppliers, no route). DROP: no store website, resources page, newsletter or published address; a counter visit is not worth Joseph's minutes; ACQ-464 cov…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T20:59Z",
-     "run": "cse_014eaiSb72GzXhyLeuuoMkKW",
-     "key": "frontier-f534",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "Read 3 Dec 2026: search for Ogilvy's headline chapter (secondary quotes only: oreilly preview, Copyblogger, Social Media Today; the author's own text not readable here), cloud.json Search Console pages (2 Dec read: top-impression zero-click pages at positions 32-51; page-one pages click at expected rate). WATCH: autho…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T20:59Z",
-     "run": "cse_014eaiSb72GzXhyLeuuoMkKW",
-     "key": "frontier-f531",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "Read 3 Dec 2026: RoundTable obituaries section (email submission, free for Evanston residents; no resources; guidelines page 429), Cook County grief page (Medical Examiner cases; nothing for a surviving spouse), searches for Evanston funeral-home aftercare (none beyond Chicago Jewish Funerals, already F300), Search Co…",
      "verdict": "watch"
     }
    ],
@@ -36768,9 +36801,14 @@
      "evidence": "keyword search of planner/frontier on 4 Dec 2026 finds 0 questions on this source. Addendum CLIENT ACQUISITION FIRST: 5 search clicks in 28 days, ~25 partner emails without a human reply, no tour request.",
      "output": "Note in ops/strategy/; one change to the PJ08 template or a watch with the rule that stops it.",
      "why": "~25 referrer emails got no human reply; the first two sentences decide whether a busy professional reads on.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T06:13Z",
-     "added_by": "cse_014eaiSbgrjukaSffrFNQw38"
+     "added_by": "cse_014eaiSbgrjukaSffrFNQw38",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T06:14Z",
+     "run": "cse_014eaiSbgrjukaSffrFNQw38",
+     "added": 0,
+     "result": "Read 4 Dec 2026: aprildunford.com 'A Quickstart Guide to Positioning' (in full) and /books. Her order (alternatives first, status quo counts; no phantom competitors; existing category) checked against ops/proposals/pj08-offer-template-spin.md (rewritten 4 Dec under F634): it already positions against the status quo (an out-of-date desk list) with the attributes it lacks. No change: step 6e forbids a second change before the first is measured. Watch: 15 sends with the template or 31 Dec 2026. Note ops/strategy/F666-dunford-positioning-referrer.md."
     },
     {
      "id": "F667",
@@ -36780,9 +36818,14 @@
      "evidence": "keyword search of planner/frontier on 4 Dec 2026 finds 0 questions on mosques or Muslim community organizations (0 mentions). Addendum CLIENT ACQUISITION FIRST: 5 search clicks in 28 days, ~25 partner emails without a human reply, no tour request.",
      "output": "Verdicts in growth.json orgs; one prepared proposal or drop with why.",
      "why": "Faith communities meet families at the decision; this one is untouched by ~700 earlier questions.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T06:13Z",
-     "added_by": "cse_014eaiSbgrjukaSffrFNQw38"
+     "added_by": "cse_014eaiSbgrjukaSffrFNQw38",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T06:14Z",
+     "run": "cse_014eaiSbgrjukaSffrFNQw38",
+     "added": 0,
+     "result": "Read 4 Dec 2026: web searches 'Muslim family services seniors caregiver program Skokie Morton Grove Evanston' and 'Muslim Community Center Morton Grove seniors program social services' (no published senior or caregiver program found; a named 'Elderly Muslim Care Action Network' did not verify); mccchicago.org unreadable (curl connection failure, WebFetch 503); epl.org Islamic directory category 404. Unreadable is watch: growth.json orgs entry added; reopens when mccchicago.org reads and shows a family or senior program with a general address."
     },
     {
      "id": "F668",
@@ -36792,9 +36835,14 @@
      "evidence": "keyword search of planner/frontier on 4 Dec 2026 finds 0 questions on stairlift, home-modification or aging-in-place contractors (0 mentions). Addendum CLIENT ACQUISITION FIRST: 5 search clicks in 28 days, ~25 partner emails without a human reply, no tour request.",
      "output": "Verdicts in growth.json orgs; one prepared proposal or drop with why.",
      "why": "The contractor quoting a stairlift sees the stay-or-move decision weeks before any search.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T06:13Z",
-     "added_by": "cse_014eaiSbgrjukaSffrFNQw38"
+     "added_by": "cse_014eaiSbgrjukaSffrFNQw38",
+     "verdict": "act",
+     "explored_utc": "2026-12-04T06:16Z",
+     "run": "cse_014eaiSbgrjukaSffrFNQw38",
+     "added": 1,
+     "result": "Read 4 Dec 2026: web search for stairlift and home-modification firms serving Evanston; lifewaymobility.com Evanston page (vendor page, showroom phone, no resources route or general address); SRALab LIFE Center home-modification list (providers only, names INCIL's state Home Modification Program). Referrer class is map item R11 DROP (27 Nov), no new evidence, so no proposal. Content gap instead: autocomplete 'does medicare cover stair lift' (10 suggestions) and no live or draft guide on it: ACQ-590 added and done, DEMAND topic on drafts 79e9cfe."
     },
     {
      "id": "F669",
