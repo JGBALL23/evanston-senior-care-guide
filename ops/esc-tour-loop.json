@@ -1089,6 +1089,46 @@
    "found_utc": "2026-12-04T07:11Z",
    "waiting_for": "PR #175 (independent-living-evanston, ACQ-583) merged or closed; then start from current main",
    "note": "4 Dec 2026 (cse_014eaiSf3MNK69n4zppznKL4): #175 open, never stacked on it."
+  },
+  {
+   "id": "ACQ-597",
+   "task": "Live-page improvement (small review PR against main from current main, under the live-page limits) on illinois-life-plan-contracts: add one short sourced passage, in 'What the two fees pay for' or as an eleventh item in 'Ten questions to ask before you tour', on the tax side of a life-care fee. Quote IRS Publication 502 (2025), section 'Lifetime Care - Advance Payments', read the day of the change: a part of a life-care fee or 'founder's fee', paid monthly or as a lump sum under an agreement with a retirement home, can be included in medical expenses; only the amount properly allocable to medical care; the agreement must require the fee as a condition of the home's promise of lifetime care that includes medical care; a statement from the home can prove the share, based on its prior experience or a comparable home. State the 7.5%-of-AGI floor and the itemising condition only by linking to /guides/assisted-living-tax-deduction-parent/ (which already quotes them). The family's question for the tour: 'Will you give us your annual statement of the medical share of the entrance and monthly fees?' No percentage, no figure for any community, no ranking, no tax advice beyond what the publication says (say to confirm with a tax preparer). Run build, every suite, the quotation checker and an independent reader check.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:life-plan-fee-medical-share-pub502",
+   "evidence": "Web search 4 Dec 2026 'is a life plan community entrance fee tax deductible medical expense': results are national tax articles and forums only (TurboTax community threads, elderlawanswers.com, kao.kendal.org, financial-planning.com, 247wallst.com 5 Sep 2026 on the entrance-fee medical share), none Illinois or North Shore. Web search 4 Dec 2026 'life plan community North Shore Illinois entrance fee': community pages (Sedgebrook, Vi at The Glen, Lake Forest Place), HumanGood and mylifesite, no independent local explainer. irs.gov/publications/p502 read 4 Dec 2026 (curl): 'Lifetime Care-Advance Payments' text as above. Live pages read 4 Dec 2026 (curl): /guides/illinois-life-plan-contracts/ and /guides/independent-living-evanston/ contain no tax, deduction or founder's-fee text; /guides/assisted-living-tax-deduction-parent/ quotes Pub 502 for assisted living but never the lifetime-care rule; main and drafts build-guides.py (curl 4 Dec 2026): 0 matches for 'lifetime care', 'life-care fee', 'founder'. irs.gov is in check-guides.js PRIMARY_HOSTS (owner yes 28 Nov, ACQ-212). Search Console 2 Dec read: illinois-life-plan-contracts has no impressions.",
+   "expected_tour_acquisition_value": "Life plan buyers (BUYER priority, addendum 3 Dec) weigh a large entrance fee; the medical-share rule is a question every national tax page answers and no local page does, and the tour question gives a family a concrete reason to ask a community for its statement, moving them toward a visit.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main open with the passage, Pub 502 quoted from a same-day read, the link to the tax-deduction guide, build and every suite pass, quotation checker FOUND, an independent reader's check recorded; lane open_prs updated",
+   "priority": 2,
+   "score": 6.0,
+   "status": "ready",
+   "found_utc": "2026-12-04T07:14Z"
+  },
+  {
+   "id": "ACQ-598",
+   "task": "Live-page improvement (review PR against main, only after PR #175 on independent-living-evanston merges or closes and never stacked with ACQ-517/ACQ-595, under the live-page limits): add one short sourced section 'If the house will pay for the move' to independent-living-evanston (or, if that page's limits block it, to illinois-life-plan-contracts under 'What the two fees pay for'). Quote IRS Publication 523 (2025), Selling Your Home, read the day of the change: the exclusion of the first $250,000 of gain ($500,000 married filing jointly) when the Eligibility Test is met, that a partial exclusion exists for listed situations, and the publication's own wording on an owner who becomes physically or mentally unable to care for themselves and on surviving spouses, stating scope exactly as the publication does. Add the timing questions a family asks a community in writing (does the move-in date wait for the house sale, is there a deposit to hold a residence and is it refundable) without any community's terms or figures. Link selling-parents-house-illinois-medicaid only if it is live on main. No figures for any community, no ranking, no invented averages, no tax advice beyond the publication.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:downsizing-house-sale-pub523",
+   "evidence": "Web search 4 Dec 2026 'downsizing seniors Evanston selling house moving to retirement community': national pages only (redfin.com, caring.com, retirementliving.com, kiplinger.com, axios.com Chicago 31 Aug 2024, dailyherald.com 24 May 2023), no Evanston or North Shore page on selling the house to move. Web search 4 Dec 2026 'independent living Evanston IL': page one is referral directories (care.com, aplaceformom, caring.com, seniorly, seniorhousingnet, seniors.fyi) plus a removed epl.org directory URL. irs.gov/publications/p523 read 4 Dec 2026 (curl): $250,000/$500,000 exclusion, Eligibility Test, partial exclusion, 'If you become physically or mentally unable to care for yourself', surviving spouses. Live independent-living-evanston and illinois-life-plan-contracts read 4 Dec 2026: no text on selling the home, home-sale tax or move timing; main and drafts build-guides.py: no 'Publication 523' or 'downsiz' text. irs.gov is an allowed host.",
+   "expected_tour_acquisition_value": "Downsizing households (BUYER priority) usually fund independent living or an entrance fee from the house; a sourced answer on the tax and timing questions removes a stated blocker before a visit and gives the buyer pages a reason to rank for downsizing searches no local page answers.",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main open with the section, Pub 523 quoted from a same-day read with scope stated, build and every suite pass, quotation checker FOUND, an independent reader's check recorded; or waiting while PR #175 is open",
+   "priority": 3,
+   "score": 3.0,
+   "status": "waiting_on_owner",
+   "found_utc": "2026-12-04T07:14Z",
+   "waiting_for": "PR #175 (independent-living-evanston) merged or closed; then start from current main, not stacked with ACQ-596",
+   "note": "4 Dec 2026 (cse_014eaiSf3MNK69n4zppznKL4): #175 open."
   }
  ],
  "completed": [
@@ -16827,9 +16867,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf3MNK69n4zppznKL4",
-   "utc": "2026-12-04T07:11Z",
+   "utc": "2026-12-04T07:14Z",
    "since_utc": "2026-12-04T07:04Z",
-   "productive_min": 5
+   "productive_min": 5,
+   "current": {
+    "what": "explore:channels-buyer",
+    "since_utc": "2026-12-04T07:12Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
@@ -23134,6 +23178,16 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-04T07:14Z",
+     "run": "cse_014eaiSf3MNK69n4zppznKL4",
+     "key": "search-buyer-serp-life-plan-tax-and-house-sale",
+     "avenue": "search",
+     "lane": null,
+     "candidates": 2,
+     "added": 2,
+     "result": "4 Dec 2026 (agent in this session): web searches 'independent living Evanston IL', 'life plan community North Shore Illinois entrance fee', 'downsizing seniors Evanston selling house moving to retirement community', 'is a life plan community entrance fee tax deductible medical expense'; curl reads of IRS Pub 502 and P…"
+    },
+    {
      "utc": "2026-12-04T07:11Z",
      "run": "cse_014eaiSf3MNK69n4zppznKL4",
      "key": "frontier-f694",
@@ -24760,17 +24814,6 @@
      "added": 0,
      "result": "Read 3 Dec 2026: Harvard PON 'Getting to Yes' tag page (separate people from problem; interests; options for mutual gain; independent standards). Applied: banked P-JAN-S12-CALL sibling share line now points the family call at the parent's wishes. Note ops/strategy/F563-getting-to-yes-siblings.md.",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T22:05Z",
-     "run": "cse_014eaiSfEfm9MzbAfED8dBmW",
-     "key": "frontier-f562",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "3 Dec 2026: NCBI Bookshelf MI chapter returned a browser-verification page; NSW ACI and Tasmanian Health MI pages 403. Snippets not used. Watch: reopen from a tool that can read ncbi.nlm.nih.gov. Note ops/strategy/F562-motivational-interviewing.md.",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
