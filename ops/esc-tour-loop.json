@@ -17179,8 +17179,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeNTo7mbYE4rABvdnf",
-   "utc": "2026-12-04T16:59Z",
-   "since_utc": "2026-12-04T16:57Z"
+   "utc": "2026-12-04T17:00Z",
+   "since_utc": "2026-12-04T16:57Z",
+   "productive_min": 2
   },
   "monitor": {
    "last_utc": "2026-12-04T15:00Z"
@@ -23476,6 +23477,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T17:00Z",
+     "run": "cse_014eaiSeNTo7mbYE4rABvdnf",
+     "key": "frontier-f864",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 4 Dec 2026: Sethi, iwillteachyoutoberich.com/how-to-write-copy (Steps 1 and 3; launch post 404, not read); cloud.json Search Console queries/pages from the Make read of 2 Dec (page 1239 impressions, 0 clicks, pos 32.4; 'cover' queries ~330 impressions vs 'pay' ~260); build-guides.py on main 209f38e and its log (t…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-04T15:31Z",
      "run": "cse_014eaiSf9FpfkjLajgk2jQZM",
      "key": "frontier-f334",
@@ -25111,17 +25123,6 @@
      "added": 0,
      "result": "4 Dec 2026: web search for Evanston Medicare agents (directory and lead-generation listings) and Advocate Health Care's Medicare broker page (Chapter partner; 'Sales agents may be compensated based on a consumer's enrollment'). Drop: they meet families at plan enrollment, not at the care decision; commissions conflict…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T08:14Z",
-     "run": "cse_014eaiSdGYKC7CGWaeozQRaX",
-     "key": "frontier-f714",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "4 Dec 2026: two Jeb Blount articles read on salesgravy.com (Giving Up Too Soon; Stand Out in a Noisy World). About 8 touches, more than one channel, each touch adding something. Our follow-up already adds new value (F575) and F694 already returns sends to follow-ups if all tiers are at 0. A third touch needs the owner…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -40718,9 +40719,14 @@
      "evidence": "Sethi's own post read this session; ops/cloud.json scoreboard.search_console_queries and _pages (read 2 Dec); the page's title and description on main and its git log.",
      "output": "one review PR against main (title or description) with the before-number, or watch naming the 28-day rule or pending change.",
      "why": "The 2 Dec Make read: the site's biggest page by impressions earned no click in 28 days.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T16:59Z",
-     "added_by": "cse_014eaiSeNTo7mbYE4rABvdnf"
+     "added_by": "cse_014eaiSeNTo7mbYE4rABvdnf",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T17:00Z",
+     "run": "cse_014eaiSeNTo7mbYE4rABvdnf",
+     "added": 0,
+     "result": "Read 4 Dec 2026: Sethi, iwillteachyoutoberich.com/how-to-write-copy (Steps 1 and 3; launch post 404, not read); cloud.json Search Console queries/pages from the Make read of 2 Dec (page 1239 impressions, 0 clicks, pos 32.4; 'cover' queries ~330 impressions vs 'pay' ~260); build-guides.py on main 209f38e and its log (title unchanged since 16 Nov; description changed 28 Nov PJ01, headings 3 Dec). Candidate: title to 'Does Medicare Cover Assisted Living or Nursing Home Care?'. Not added: at position 32 rank, not wording, limits clicks, and PJ01's 28 Nov change is unmeasured until the ~9 Dec read…"
     },
     {
      "id": "F865",
