@@ -3,7 +3,7 @@
 Prepared by the ESCG worker, 3 Dec 2026 (cse_014eaiSd49BhSq5BA8C72iLR, ACQ-443). For the operator; not sent.
 
 - Pages read 3 Dec 2026: https://www.dwelling-sp.com/about-2/ (senior move management, downsizing, aging-in-place design; serves Skokie, Evanston, Wilmette, Winnetka, Niles and other North Shore towns); https://www.dwelling-sp.com/resources/ (a resources page).
-- Route: the general address on https://www.dwelling-sp.com/contact/ (operator's records).
+- Route (corrected 4 Dec 2026, F576): its contact page shows a form only; the business email is published in its NASMM member-directory listing (nasmm.org/find-a-move-manager, within 10 miles of 60201). The address stays in the operator's records.
 - Duplicate check 3 Dec 2026: Gmail in:sent to the domain: none; state.json and growth.json: none.
 - Class: senior move managers (new class; 1 of at most 3 before a reply).
 - Tag: em-1204d.
