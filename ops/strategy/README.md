@@ -300,3 +300,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F697 Deerfield (Patty Turner Center, West Deerfield Township, Village): act. em-1211d prepared for the Patty Turner Center Social Services desk via the Park District's general inbox; the Township is on hold.
 - F698 Misner VCP: watch. PJ08 relationships are at visibility, and every email asks for the referral stage; the remedies are covered (F671, F672, F367) or blocked (one-follow-up rule; dues for networking groups).
 - F699 NerdWallet (the not-ready reader): act. The cost calculator is linked only at the bottom of two pages; ACQ-600 (5 Dec) links it at the point of use in the home-care guide.
+- F700 New Trier Extension: watch. Its catalog has a downsizing, estate and retirement shelf taught by outside professionals, but no proposal route could be read; recorded in growth.json orgs (retry by 1 Apr 2027).
