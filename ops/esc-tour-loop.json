@@ -15545,10 +15545,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T02:14Z",
-  "event": "Make controller: completion of cse_014eaiSemxuD9iWfmQrdHBya",
-  "picked": "ACQ-444 waiting_on_data",
-  "why": "Worked: ACQ-444 rechecked (IDPH list still unreadable, recheck 5 Dec); six studies F604-F609 (1 act: Age-Friendly Evanston plan line in Aging Well proposal); stopped: no-worthwhile-work; resume: monitor 04:44Z, package 05:00Z"
+  "utc": "2026-12-04T02:40Z",
+  "event": "Make controller: completion of cse_014eaiSc5qcdHE5QZDf6kc12",
+  "picked": "ACQ-583 done (PR #175), ACQ-584 done (verified after three reader rounds)",
+  "why": "Worked: six studies F610-F615 (3 act, 3 watch); 4 orphaned corrected re-sends queued for the operator; PR #175 independent-living stay-home comparison, reader-verified; stopped: no-worthwhile-work; resume: next session at once"
  },
  "last_verified_action": "ACQ-583 done 2026-12-04T02:38Z: Review PR #175 against main (branch claude/il-stay-home-comparison, head 59ff01b): under 'What it costs' on independent-living-evanston, a list of the current …",
  "last_stop": {
@@ -16466,19 +16466,92 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeA2RgjKDakMkVF11M",
-   "utc": "2026-12-04T02:40Z",
-   "since_utc": "2026-12-04T02:15Z",
-   "productive_min": 14,
-   "deliverables": [
-    "verification:ops/reviews/live/independent-living-evanston.md; PR #175 at 59ff01b",
-    "pr:#175"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeA2RgjKDakMkVF11M",
+    "start_utc": "2026-12-04T02:15Z",
+    "end_utc": "2026-12-04T02:40Z",
+    "launch": "completion of cse_014eaiSc5qcdHE5QZDf6kc12",
+    "outcome": "Worked: six studies F610-F615 (3 act, 3 watch); 4 orphaned corrected re-sends queued for the operator; PR #175 independent-living stay-home comparison, reader-verified; stopped: no-worthwhile-work; resume: next session at once",
+    "done": 2,
+    "changed": 9,
+    "tasks": "ACQ-583 done (PR #175), ACQ-584 done (verified after three reader rounds)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T04:44Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 12.9,
+    "budget_used_hours_7d": 23.4,
+    "productive_min": 14,
+    "deliverables": [
+     "verification:ops/reviews/live/independent-living-evanston.md; PR #175 at 59ff01b",
+     "pr:#175"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Frontier F610-F615 answered (F610 act: four corrected re-sends em-1130u/v/y/z never entered growth.json, FSG and NSV ready, HP and LF hold pending the supervisor on the municipal class limit; F611 watch; F612 act: re-send openings reworded; F613 watch; F614 act +1 -> ACQ-583 PR #175; F615 watch). Search avenue: SC pages, 3 candidates, none passes (measured, 28-day rule, already queued). Needs avenue: house carrying costs after a move, not added (source scope, citation host, verified draft). Channels and quality avenues not run: three classes recorded. Ready queue empty; plan, sweeps, projects not due; package cut 05:00Z; monitor 04:44Z.",
+    "resume_when": "at once (learning room 12.5 of 16 h); monitor 04:44Z; package cut 05:00Z, which should carry PR #175 and the FOR THE OPERATOR note on em-1130u/v (hold) and em-1130y/z (ready)",
+    "sweep_due_left": [],
+    "sessions_24h": 32,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 8,
+     "avenue_classes": [
+      "frontier",
+      "needs",
+      "search"
+     ],
+     "tasks_added": 1,
+     "concluded": {
+      "utc": "2026-12-04T02:40Z",
+      "run": "cse_014eaiSeA2RgjKDakMkVF11M",
+      "explorations": 8,
+      "avenue_classes": [
+       "frontier",
+       "needs",
+       "search"
+      ],
+      "tasks_added": 1,
+      "skipped": null,
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f615",
+      "frontier-f614",
+      "frontier-f613",
+      "frontier-f612",
+      "frontier-f611",
+      "frontier-f610"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSc5qcdHE5QZDf6kc12",
     "start_utc": "2026-12-04T02:06Z",
@@ -21790,78 +21863,11 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSd6ZHoFSF4wtVLQd2v",
-    "start_utc": "2026-12-01T04:12Z",
-    "end_utc": "2026-12-01T06:10Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: cut package #123 (5 guides, printable, byline, assessment name) and re-cut it with #124, #125, #126 verified; stopped: time; resume: ACQ-353 build and ilga retries 06:45Z",
-    "done": 12,
-    "changed": 14,
-    "tasks": "ACQ-352 done, ACQ-322 done, ACQ-332 done, ACQ-331 done, ACQ-325 done, ACQ-354 done, ACQ-355 done, ACQ-356 done, ACQ-357 done, ACQ-358 done, ACQ-359 done, ACQ-360 done, ACQ-353 ready",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-01T06:45Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.4,
-    "budget_used_hours_7d": 17.4,
-    "productive_min": 15,
-    "deliverables": [
-     "publish_pr:PR #123",
-     "publish_pr:PR #123",
-     "verification:ops/reviews/live/illinois-money-management-program.md",
-     "verification:ops/reviews/live/medicare-home-health-care.md",
-     "verification:ops/reviews/live/medicare-home-health-care.md",
-     "verification:ops/reviews/live/medicare-home-health-care.md",
-     "correction:PR #124",
-     "pr:PR #125",
-     "pr:PR #126",
-     "verification:ops/reviews/live/medicare-home-health-care.md",
-     "verification:ops/reviews/live/medicare-home-health-care.md",
-     "correction:PR #126 5fea763",
-     "project:PJ08 build"
-    ],
-    "stop_reason": "time",
-    "considered": "package cut (done, two re-cuts); sweeps publish-ready +0, asset-gaps +1 (ACQ-353), search-console +0; plan build +0 (lane holds 6 builds, over the daily page limit); PJ08 waiting for #106/#112 live; ACQ-353 is a build and BUILD_MINUTES had passed; ilga tasks wait for 06:45Z (lrb.ilga.gov WebFetch 503 at 04:1xZ); frontier, project discovery and fallback not due (fallback rests until 12:42Z); Facebook and referrer slots already filled to 10 Dec",
-    "resume_when": "now: ACQ-353 is ready; 06:45Z ilga retries; after Joseph merges #123 (PJ08)",
-    "sweep_due_left": [],
-    "sessions_24h": 30,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "next_work": [
-     "ready tasks: ACQ-353",
-     "rechecks: ACQ-329"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T02:14Z",
-   "eligible_now": 1,
+   "written_utc": "2026-12-04T02:40Z",
+   "eligible_now": 2,
    "next_due": [
     {
      "utc": "2026-12-04T04:44Z",
@@ -21908,7 +21914,7 @@
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": []
   },
-  "next_discovery": "ACQ-444 comes due 03:00Z, the monitor at 04:44Z and the daily package cut at 05:00Z. F63/F580 (homestead exemptions after a move) waits on ilga.gov answering from the worker environment; Note 1b in the first-referrer pattern waits on an organization that prints or shares the sheet.",
+  "next_discovery": "Next: monitor 04:44Z, package cut 05:00Z (include PR #175; FOR THE OPERATOR: em-1130y FSG and em-1130z NSV are ready corrected re-sends that never reached the list before 4 Dec; em-1130u Highland Park and em-1130v Lake Forest wait on the supervisor's reading of the municipal class limit). Open recommended addition on #175: name the freeze's yearly PTAX-340 filing for readers outside Cook County.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -24247,17 +24253,17 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after an empty conclusion discovery rests 12 hours, doubling to 96.",
    "last_conclusion": {
-    "utc": "2026-12-04T01:55Z",
-    "run": "cse_014eaiSbXE3pjCqhHDVqXzMw",
+    "utc": "2026-12-04T02:40Z",
+    "run": "cse_014eaiSeA2RgjKDakMkVF11M",
     "explorations": 8,
     "avenue_classes": [
-     "channels",
      "frontier",
+     "needs",
      "search"
     ],
-    "tasks_added": 0,
+    "tasks_added": 1,
     "skipped": null,
-    "rest_hours": 12
+    "rest_hours": 0
    }
   },
   "package": {
