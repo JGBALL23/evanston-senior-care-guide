@@ -228,3 +228,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F587 Andy Crestodina on earning links (4 Dec 2026): act, ACQ-582 local data page feasibility (Evanston senior care by the numbers).
 - F588 Estate sale firms (4 Dec 2026): watch, map item D-estate-sales; form-only route, move-manager class at its limit.
 - F589 MIT AgeLab, language of caregiving (4 Dec 2026): drop, post texts already address families by what they do.
+- F590 LeadingAge Illinois (4 Dec 2026): drop, member-only listing and a form-only route.
