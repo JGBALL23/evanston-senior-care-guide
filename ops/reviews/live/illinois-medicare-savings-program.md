@@ -85,3 +85,23 @@ Corrections verified
 
 Reader: agent in cse_014eaiSf9B7NQcPM8ttPchyx
 Corrections verified: 2026-12-04, independent reader agent (cse_014eaiSf9B7NQcPM8ttPchyx), commit 4159467; PR #173.
+
+## Reader check 2026-12-04 (commit c4ecb80)
+
+Commit c4ecb80 on claude/accuracy-20261204 (adds one sentence to the "How to apply" paragraph and adds the HFS 2378M form PDF to Sources; the recommended addition from the reader check of 4159467). Quotation checker on the branch: 12 quotations, 12 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 3 short terms, 0 not found; 6 cited pages, 0 unreadable. The new sentence quotes nothing. This reader fetched the form (https://hfs.illinois.gov/content/dam/soi/en/web/hfs/sitecollectiondocuments/hfs2378m.pdf, HTTP 200 today, an XFA form whose heading is "Mail-In Application For Payment of Medicare Premiums, Deductibles and Coinsurance"), pulled its text from the XFA streams and read the checklist and "Next Steps".
+
+- "The form itself says to mail the completed application, with copies, to your local FCRC" -- Source, HFS 2378M, the checklist just before "Next Steps": "Do you have copies of all the proofs we said you would need?" ... "Mail your application along with copies to your local Family Community Resource Center. You may call 1-800-843-6154 (TTY 1-800-447-6404) to find the office near you." Faithful. Scope: Illinois; people applying on this form for help with Medicare premiums, deductibles and coinsurance (QMB/SLMB/QI), which is the guide's reader (a parent with Medicare, or the family helping). Same scope.
+- "-- not to the department's Chicago office at 401 South Clinton, which the form reserves for fair-hearing requests --" -- Source, HFS 2378M, "Next Steps": "...you have the right to a fair hearing. You can ask for a fair hearing by calling 1-800-435-0774 (TTY: 1-877-734-7429) or by writing to the Department at 401 South Clinton Street, 6th Floor, Chicago, IL 60607. ... Use this address only to ask for a fair hearing. DO NOT SEND APPLICATION TO 401 SOUTH CLINTON." Faithful (the form's other 401 South Clinton addresses are for discrimination complaints, separate offices on the 4th and 7th floors; the guide's clause is about where applications go, which is right). Same scope.
+- "and to allow 45 days for a decision." -- Source, HFS 2378M, "Next Steps": "Please allow 45 days for us to make a decision." Figure matches. Scope is the same form and applicants. Same scope.
+- Sources entry "Illinois HFS -- Application for Payment of Medicare Premiums, Deductibles and Coinsurance (HFS 2378M, form PDF)" -> https://hfs.illinois.gov/content/dam/soi/en/web/hfs/sitecollectiondocuments/hfs2378m.pdf: HTTP 200; it is the form the sentence describes. Every other link on the page is the same as on main (the Medical Forms page and HFS 3757 return 200 today); the internal links /guides/illinois-medicaid-estate-recovery/ and /sourcing/ exist on main. _dist matches build-guides.py.
+
+Recommended additions (not defects; Improve, verify in a later session):
+1. Say what the copies are. "with copies" follows the form's own words, but a family could read it as copies of the application. HFS 2378M checklist: "Do you have copies of all the proofs we said you would need?" then "Mail your application along with copies to your local Family Community Resource Center." Suggested wording: "with copies of the proofs it asks for". Scope: Illinois, applicants on HFS 2378M.
+2. A family whose parent is turned down needs the appeal route. HFS 2378M, "Next Steps": "If you are not satisfied with the actions taken on this application, you have the right to a fair hearing. You can ask for a fair hearing by calling 1-800-435-0774 (TTY: 1-877-734-7429) or by writing to the Department at 401 South Clinton Street, 6th Floor, Chicago, IL 60607. The call is free." Scope: Illinois, applicants on this form who disagree with the decision. The guide already names the address but not the phone number or that a hearing can be requested.
+
+Quotations checked: 0 (the changed sentence quotes nothing; all 12 page quotations re-run FOUND). Claims scope-checked: 4. Scope defects: 0. Corrections required: 0.
+
+Corrections verified
+
+Reader: agent in cse_014eaiSf9B7NQcPM8ttPchyx
+Corrections verified: 2026-12-04, independent reader agent (cse_014eaiSf9B7NQcPM8ttPchyx), commit c4ecb80; PR #173.
