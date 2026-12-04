@@ -1068,6 +1068,27 @@
    "score": 8.0,
    "priority": 2,
    "found_utc": "2026-12-04T06:28Z"
+  },
+  {
+   "id": "ACQ-596",
+   "task": "Live-page improvement (review PR against main from current main, after #175 merges or closes, together with ACQ-517 if it is ready, never stacked): add a short 'Drawbacks to weigh' section to /guides/independent-living-evanston/ that gathers the page's own already-sourced downsides of independent living (what it does not include, what changes if care needs grow) into one place, repeating only claims the page already cites; no new figure without an official source; no section-id jump link (F35). Run the quotation checker and every suite; record before and after in the PR body.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:independent-living-drawbacks-section",
+   "evidence": "F689, 4 Dec 2026: Marcus Sheridan's Big 5 (impactplus.com articles under his byline, read 4 Dec 2026): buyers search problems and drawbacks before they ask for a visit. Live independent-living-evanston and life plan pages read 4 Dec 2026: no 'drawback', 'downside' or 'pros and cons' section; downsides scattered. Proposal: ops/proposals/F689-independent-living-drawbacks-section.md.",
+   "expected_tour_acquisition_value": "buyer readers (independent living decision, Evanston) find the honest downsides answered on the page that offers the tour step; may earn impressions for 'pros and cons' and 'disadvantages' queries",
+   "impact": 2,
+   "confidence": 2,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the section, only already-cited claims, all suites and the quotation checker pass, before/after in the body; or dropped if #175 already covers it",
+   "priority": 3,
+   "score": 2.0,
+   "status": "waiting_on_owner",
+   "found_utc": "2026-12-04T07:11Z",
+   "waiting_for": "PR #175 (independent-living-evanston, ACQ-583) merged or closed; then start from current main",
+   "note": "4 Dec 2026 (cse_014eaiSf3MNK69n4zppznKL4): #175 open, never stacked on it."
   }
  ],
  "completed": [
@@ -16806,12 +16827,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf3MNK69n4zppznKL4",
-   "utc": "2026-12-04T07:10Z",
+   "utc": "2026-12-04T07:11Z",
    "since_utc": "2026-12-04T07:04Z",
-   "current": {
-    "what": "explore:frontier:F689",
-    "since_utc": "2026-12-04T07:06Z"
-   }
+   "productive_min": 5
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
@@ -23112,9 +23130,42 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 12,
    "exhausted_max_hours": 96,
-   "exhausted_until_utc": "2026-12-04T18:41Z",
-   "empty_streak": 1,
+   "exhausted_until_utc": "",
+   "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-04T07:11Z",
+     "run": "cse_014eaiSf3MNK69n4zppznKL4",
+     "key": "frontier-f694",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 18,
+     "added": 0,
+     "result": "Read 4 Dec 2026 on perrymarshall.com: /80-20/ (book excerpt), /43637/, /43646/, /44067/ Five Power Disqualifiers, /43988/, /49690/ (video intro only). Records: 24 referrer emails 18 Nov-3 Dec, 0 human replies and 0 em- visitors, so no referrer class can be ranked by result. Facebook gave 29 of 45 genuine visitors; the…",
+     "verdict": "act"
+    },
+    {
+     "utc": "2026-12-04T07:11Z",
+     "run": "cse_014eaiSf3MNK69n4zppznKL4",
+     "key": "frontier-f691",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 5,
+     "added": 0,
+     "result": "Read 4 Dec 2026: NAPO directory and Chicago chapter (napo.net, napochicago.org) returned 403 behind a browser check, so membership is unconfirmed. Own sites read: parsehome.com /about, /services, /packing-services, /contact; simplyorganizedco.com; resourcefulorganization.com; simplify-clean-organize.com. Qualified: Pa…",
+     "verdict": "act"
+    },
+    {
+     "utc": "2026-12-04T07:11Z",
+     "run": "cse_014eaiSf3MNK69n4zppznKL4",
+     "key": "frontier-f689",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 1,
+     "result": "Read 4 Dec 2026: three impactplus.com pages under Sheridan's byline (the Big 5 article, the problems article, the cost article) and River Pools' Richmond best-of page; marcussheridan.com returned 404. For independent living and life plan the live pages answer cost, problems, comparisons and reviews, and best-of exists…",
+     "verdict": "act"
+    },
     {
      "utc": "2026-12-04T07:10Z",
      "run": "cse_014eaiSf3MNK69n4zppznKL4",
@@ -24720,39 +24771,6 @@
      "added": 0,
      "result": "3 Dec 2026: NCBI Bookshelf MI chapter returned a browser-verification page; NSW ACI and Tasmanian Health MI pages 403. Snippets not used. Watch: reopen from a tool that can read ncbi.nlm.nih.gov. Note ops/strategy/F562-motivational-interviewing.md.",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T22:03Z",
-     "run": "cse_014eaiSfEfm9MzbAfED8dBmW",
-     "key": "frontier-f561",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Searched 3 Dec 2026: Northwestern Emeriti Organization additional-resources page (4 outside resources, none on caregiving; no add route) and Provost retirement page; nothing published for City of Evanston or District 65 retirees. NEO already dropped by an earlier study. Drop. Note ops/strategy/F561-retiree-association…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T22:03Z",
-     "run": "cse_014eaiSfEfm9MzbAfED8dBmW",
-     "key": "frontier-f560",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: ilaging.illinois.gov Aging Matters newsletter archives page (general public, monthly; sign-up only; no submissions, outside-resource list or newsletter contact). Drop. Note ops/strategy/F560-aging-matters.md.",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T22:03Z",
-     "run": "cse_014eaiSfEfm9MzbAfED8dBmW",
-     "key": "frontier-f559",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Searched 3 Dec 2026: HandsOn Suburban Chicago RSVP pages (northern Cook/DuPage, volunteers 55+; no resource list or outside-material route), Senior Connections listings (handoff prepared in F532), EPL community organisations directory (covered by F51 and others). Drop. Note ops/strategy/F559-americorps-seniors.md.",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -37382,9 +37400,14 @@
      "evidence": "keyword search of planner/frontier on 4 Dec 2026 finds 0 questions on this source. Addendum CLIENT ACQUISITION FIRST (3 Dec): 5 search clicks in 28 days, ~25 partner emails without a human reply, no tour request; S11: the bottleneck is reach.",
      "output": "Note in ops/strategy/; one applied change (a proposal or referrer-email change in ops/proposals/, a post text, a list of places that could send us a family, or a task through the gate), or watch with the rule that stops it.",
      "why": "Buyer pages (independent living, life plan, downsizing) are the addendum's second priority; Sheridan's five topics are the questions buyers search before they ask for a visit.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T07:06Z",
-     "added_by": "cse_014eaiSf3MNK69n4zppznKL4"
+     "added_by": "cse_014eaiSf3MNK69n4zppznKL4",
+     "verdict": "act",
+     "explored_utc": "2026-12-04T07:11Z",
+     "run": "cse_014eaiSf3MNK69n4zppznKL4",
+     "added": 1,
+     "result": "Read 4 Dec 2026: three impactplus.com pages under Sheridan's byline (the Big 5 article, the problems article, the cost article) and River Pools' Richmond best-of page; marcussheridan.com returned 404. For independent living and life plan the live pages answer cost, problems, comparisons and reviews, and best-of exists in its allowed form. Gaps: independent living drawbacks are scattered while 'disadvantages of' and 'pros and cons' are searched; 'independent living vs 55+ / active adult' has no page. Applied: task ACQ-596 (drawbacks section from already-cited claims, review PR after #175, wait…"
     },
     {
      "id": "F690",
@@ -37411,9 +37434,14 @@
      "evidence": "keyword search of planner/frontier on 4 Dec 2026 finds 0 questions on this source. Addendum CLIENT ACQUISITION FIRST (3 Dec): 5 search clicks in 28 days, ~25 partner emails without a human reply, no tour request; S11: the bottleneck is reach.",
      "output": "Note in ops/strategy/; one applied change (a proposal or referrer-email change in ops/proposals/, a post text, a list of places that could send us a family, or a task through the gate), or watch with the rule that stops it.",
      "why": "0 frontier questions name professional organizers or NAPO (keyword search 4 Dec 2026); senior move managers were read, organizers were not, and they meet the downsizing buyer the addendum names.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T07:06Z",
-     "added_by": "cse_014eaiSf3MNK69n4zppznKL4"
+     "added_by": "cse_014eaiSf3MNK69n4zppznKL4",
+     "verdict": "act",
+     "explored_utc": "2026-12-04T07:11Z",
+     "run": "cse_014eaiSf3MNK69n4zppznKL4",
+     "added": 0,
+     "result": "Read 4 Dec 2026: NAPO directory and Chicago chapter (napo.net, napochicago.org) returned 403 behind a browser check, so membership is unconfirmed. Own sites read: parsehome.com /about, /services, /packing-services, /contact; simplyorganizedco.com; resourcefulorganization.com; simplify-clean-organize.com. Qualified: Parse Home (Evanston, North Shore), which names moves into independent living and out of the family home and publishes a general inbox. Not qualified: one firm publishes only personal addresses, one a form only, one is out of area, four had no readable site. Applied: one proposal e…"
     },
     {
      "id": "F692",
@@ -37457,9 +37485,14 @@
      "evidence": "keyword search of planner/frontier on 4 Dec 2026 finds 0 questions on this source. Addendum CLIENT ACQUISITION FIRST (3 Dec): 5 search clicks in 28 days, ~25 partner emails without a human reply, no tour request; S11: the bottleneck is reach.",
      "output": "Note in ops/strategy/; one applied change (a proposal or referrer-email change in ops/proposals/, a post text, a list of places that could send us a family, or a task through the gate), or watch with the rule that stops it.",
      "why": "PJ08 aims at 100 referrers across many classes with no human reply yet; Marshall's rule says find where the first results came from and pour the next effort there.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T07:06Z",
-     "added_by": "cse_014eaiSf3MNK69n4zppznKL4"
+     "added_by": "cse_014eaiSf3MNK69n4zppznKL4",
+     "verdict": "act",
+     "explored_utc": "2026-12-04T07:11Z",
+     "run": "cse_014eaiSf3MNK69n4zppznKL4",
+     "added": 0,
+     "result": "Read 4 Dec 2026 on perrymarshall.com: /80-20/ (book excerpt), /43637/, /43646/, /44067/ Five Power Disqualifiers, /43988/, /49690/ (video intro only). Records: 24 referrer emails 18 Nov-3 Dec, 0 human replies and 0 em- visitors, so no referrer class can be ranked by result. Facebook gave 29 of 45 genuine visitors; the top 3 posts gave 19 and the north-suburb groups 17. Applied: scored 18 ready PJ08 drafts on decision moment, a route that can say yes, and readers' area, and wrote a send order (North Shore Village, Dwelling Spaces and Family Service of Glencoe before state and chapter inboxes).…"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
