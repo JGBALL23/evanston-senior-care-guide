@@ -307,3 +307,9 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F704 Duolingo reminders: drop. Fresh templates and eligibility rules are already how posts and follow-ups rotate (checked per group in growth.json).
 - F705 Jay Abraham, host-beneficiary: watch. Paste-ready host material exists (F628, F676); the missing piece is proof from a first host. Reopens with the first confirmed share.
 - F706 Reichheld, Net Promoter: drop. There are no customers to ask, and a survey would change what the site collects.
+- F731 Whitespark Local Search Ranking Factors: watch. A dedicated page per service ranks first for local organic; memory care in Evanston is only a section. Rule written into PJ06 for its measurement.
+- F732 Lincolnwood Public Library: drop. Its list holds local service providers only; forms, no email; no Lincolnwood demand.
+- F733 Nonprofit Marketing Guide (Leroux Miller): drop. Its lessons (share where to get help, no fear copy, per-message metrics) are already applied.
+- F734 Main-Dempster Mile: drop. Lists district businesses only; the guide is not one.
+- F735 St. Athanasius Parish, Evanston: watch. Its site refuses automated reads; no own page read.
+- F736 Eric Ries, Lean Startup: watch. Ready drafts are inventory, not progress; PJ08 reading rule added.
