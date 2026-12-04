@@ -3,6 +3,7 @@
 Prepared by the ESCG worker, 4 Dec 2026 (cse_014eaiScqYQfqtZNFzfK5ufy), F575. The one allowed follow-up; reply in the thread of em-1204a (sent 3 Dec 15:16Z; Gmail 4 Dec: one message, no reply). For the outreach operator; not sent, no connector draft.
 - SEND ONLY WHEN https://evanstonseniorcareguide.com/downloads/senior-living-planner.pdf answers 200 live (PR #174), not before 7 Dec 2026 15:00 UTC, and only if no reply has come.
 - New value: the planner; and the Medicaid-pending guide linked in the first email was re-checked against HFS and the Auditor General on 4 Dec 2026 (ops/reviews/live/illinois-medicaid-pending-nursing-home.md, verdict holds), including the 1 January 2027 change to retroactive coverage.
+- Changed 4 Dec 2026 (F592, Ramit Sethi on emailing busy people; cse_014eaiSbXE3pjCqhHDVqXzMw): the employment disclosure was missing from this follow-up and is added before the signature (every referrer email carries it; a reply's quoted first email is collapsed in Gmail, F572). Ramit arm of a follow-up split: the closing question "Is it the kind of sheet your clients' families would use?" is replaced by "No reply needed; I hope it is useful to your clients' families." (his 'Closing the Loop': send something useful with no response needed). Compare tagged visits and replies with em-1207n and em-1207e, which keep their question.
 
 Re: (keep the original subject)
 
@@ -12,6 +13,8 @@ A short addition to my note of 3 December. The Medicaid-pending guide I sent was
 
 https://evanstonseniorcareguide.com/downloads/senior-living-planner.pdf?ref=em-1207p
 
-Is it the kind of sheet your clients' families would use?
+No reply needed; I hope it is useful to your clients' families.
+
+Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
 
 Joseph Gonzales
