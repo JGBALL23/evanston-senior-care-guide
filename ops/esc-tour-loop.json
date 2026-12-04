@@ -1048,26 +1048,6 @@
    "found_utc": "2026-12-04T06:28Z"
   },
   {
-   "id": "ACQ-596",
-   "task": "Live-page improvement (review PR against main from current main, after #175 merges or closes, together with ACQ-517 if it is ready, never stacked): add a short 'Drawbacks to weigh' section to /guides/independent-living-evanston/ that gathers the page's own already-sourced downsides of independent living (what it does not include, what changes if care needs grow) into one place, repeating only claims the page already cites; no new figure without an official source; no section-id jump link (F35). Run the quotation checker and every suite; record before and after in the PR body.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "search:independent-living-drawbacks-section",
-   "evidence": "F689, 4 Dec 2026: Marcus Sheridan's Big 5 (impactplus.com articles under his byline, read 4 Dec 2026): buyers search problems and drawbacks before they ask for a visit. Live independent-living-evanston and life plan pages read 4 Dec 2026: no 'drawback', 'downside' or 'pros and cons' section; downsides scattered. Proposal: ops/proposals/F689-independent-living-drawbacks-section.md.",
-   "expected_tour_acquisition_value": "buyer readers (independent living decision, Evanston) find the honest downsides answered on the page that offers the tour step; may earn impressions for 'pros and cons' and 'disadvantages' queries",
-   "impact": 2,
-   "confidence": 2,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with the section, only already-cited claims, all suites and the quotation checker pass, before/after in the body; or dropped if #175 already covers it",
-   "priority": 3,
-   "score": 2.0,
-   "status": "ready",
-   "found_utc": "2026-12-04T07:11Z",
-   "note": "4 Dec 2026 (cse_014eaiSf3MNK69n4zppznKL4): #175 open, never stacked on it. 2026-12-04T10:14Z: PRs #170 and #175 merged with package #168 at 09:47Z (gh api), so the wait is over; start from current main."
-  },
-  {
    "id": "ACQ-598",
    "task": "Live-page improvement (review PR against main, only after PR #175 on independent-living-evanston merges or closes and never stacked with ACQ-517/ACQ-595, under the live-page limits): add one short sourced section 'If the house will pay for the move' to independent-living-evanston (or, if that page's limits block it, to illinois-life-plan-contracts under 'What the two fees pay for'). Quote IRS Publication 523 (2025), Selling Your Home, read the day of the change: the exclusion of the first $250,000 of gain ($500,000 married filing jointly) when the Eligibility Test is met, that a partial exclusion exists for listed situations, and the publication's own wording on an owner who becomes physically or mentally unable to care for themselves and on surviving spouses, stating scope exactly as the publication does. Add the timing questions a family asks a community in writing (does the move-in date wait for the house sale, is there a deposit to hold a residence and is it refundable) without any community's terms or figures. Link selling-parents-house-illinois-medicaid only if it is live on main. No figures for any community, no ranking, no invented averages, no tax advice beyond the publication.",
    "workstream": "search",
@@ -16089,6 +16069,55 @@
    "lesson": "The tour checklist PDF cannot be restyled from the repo; any future change to its headings needs the original source document.",
    "done_utc": "2026-12-04T10:17Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-605",
+   "task": "Verify the new section on independent-living-evanston (commit d4bbc0b on claude/independent-living-drawbacks)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:independent-living-evanston:d4bbc0b",
+   "priority": 1,
+   "evidence": "commit d4bbc0b, PR for ACQ-596",
+   "expected_tour_acquisition_value": "quality gate before the change reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-04T10:19Z",
+   "result": "Two independent reader agents in this session. Check 1 of d4bbc0b: 7 sentences scope-checked, 1 scope defect (bullet lead 'There is no state inspection record to look up' overstated the page's 'found no' sourcing), Reopened; recommended addition: IDPH Life Care Program permit check. Fixed both in one commit 5240468 (addition via the linked live Life Plan guide, which already sources it; no new source here). Check 2 of 5240468: 3 sentences scope-checked, 0 defects, Corrections verified (ilga.gov 503 that day; 'not a rating' checked against the linked guide's verified quotation of 210 ILCS 40/6). Packet: ops/reviews/live/independent-living-evanston.md.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR #183 @5240468"
+   },
+   "done_utc": "2026-12-04T10:25Z",
+   "minutes": 6
+  },
+  {
+   "id": "ACQ-596",
+   "task": "Live-page improvement (review PR against main from current main, after #175 merges or closes, together with ACQ-517 if it is ready, never stacked): add a short 'Drawbacks to weigh' section to /guides/independent-living-evanston/ that gathers the page's own already-sourced downsides of independent living (what it does not include, what changes if care needs grow) into one place, repeating only claims the page already cites; no new figure without an official source; no section-id jump link (F35). Run the quotation checker and every suite; record before and after in the PR body.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:independent-living-drawbacks-section",
+   "evidence": "F689, 4 Dec 2026: Marcus Sheridan's Big 5 (impactplus.com articles under his byline, read 4 Dec 2026): buyers search problems and drawbacks before they ask for a visit. Live independent-living-evanston and life plan pages read 4 Dec 2026: no 'drawback', 'downside' or 'pros and cons' section; downsides scattered. Proposal: ops/proposals/F689-independent-living-drawbacks-section.md.",
+   "expected_tour_acquisition_value": "buyer readers (independent living decision, Evanston) find the honest downsides answered on the page that offers the tour step; may earn impressions for 'pros and cons' and 'disadvantages' queries",
+   "impact": 2,
+   "confidence": 2,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the section, only already-cited claims, all suites and the quotation checker pass, before/after in the body; or dropped if #175 already covers it",
+   "priority": 3,
+   "score": 2.0,
+   "status": "done",
+   "found_utc": "2026-12-04T07:11Z",
+   "note": "4 Dec 2026 (cse_014eaiSf3MNK69n4zppznKL4): #175 open, never stacked on it. 2026-12-04T10:14Z: PRs #170 and #175 merged with package #168 at 09:47Z (gh api), so the wait is over; start from current main.",
+   "result": "Review PR #183 (claude/independent-living-drawbacks, head 5240468, from main 209f38e which already holds #175): new section 'The drawbacks, stated plainly' on independent-living-evanston after 'Who it tends to suit': six bullets (not care; no state care inspection record for the independent living itself; no Illinois median; fee not the whole bill; Medicare pays none; entrance fee refunds, with link to the Life Plan guide and its IDPH permit check) plus one closing line. Only claims the page or the linked live guide already sources; no figure, community, price or ranking; title, description, reviewed date, tour form and Westminster Place wording unchanged; no jump link. Build changes only this page; every suite passes; quotecheck 2/2 FOUND. Reader verified (ACQ-605). Before: no drawbacks/pros-and-cons section; after: one.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #183"
+   },
+   "lesson": "A bullet lead that restates a 'this guide found no' finding as a flat fact is a scope defect; keep the hedge in the bold lead too.",
+   "done_utc": "2026-12-04T10:25Z"
   }
  ],
  "blocked": [],
@@ -16099,7 +16128,7 @@
   "picked": "ACQ-602 waiting_on_data (new), ACQ-603 waiting_on_data (new)",
   "why": "Worked: six study blocks F779-F784 (Oak Street, Opendoor, NaCCRA, case-manager in-service, Alignable, Chet Holmes); 2 proposals edited, ACQ-602/603 queued; stopped: no-worthwhile-work; resume: 15:00Z ACQ-076/514 and project step"
  },
- "last_verified_action": "ACQ-524 done 2026-12-04T10:17Z: Review PR #182 (branch claude/printables-sentence-case, c22f223) from current main 209f38e: removed text-transform: uppercase from the h2 rule of tools/who_to_…",
+ "last_verified_action": "ACQ-596 done 2026-12-04T10:25Z: Review PR #183 (claude/independent-living-drawbacks, head 5240468, from main 209f38e which already holds #175): new section 'The drawbacks, stated plainly' on …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -17016,12 +17045,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdne45nSD6uQnwoEYS",
-   "utc": "2026-12-04T10:17Z",
+   "utc": "2026-12-04T10:25Z",
    "since_utc": "2026-12-04T10:13Z",
-   "productive_min": 2,
+   "productive_min": 8,
    "deliverables": [
     "verification:PR #168",
-    "pr:PR #182"
+    "pr:PR #182",
+    "verification:PR #183 @5240468",
+    "pr:PR #183"
    ]
   },
   "monitor": {
@@ -22716,9 +22747,10 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
     "open_prs": [
-     181
+     181,
+     183
     ],
-    "owner_open": 8,
+    "owner_open": 9,
     "cooldown_until_utc": "2026-12-05T09:18Z",
     "last_planned_utc": "2026-12-03T09:18Z",
     "last_plan_result": "3 Dec: read the 2 Dec Search Console rows (queries, pages), main and package #159 _dist titles, descriptions and inbound links to the local pages. Passed earlier this session: Medicare guide -> /assisted-living-evanston/ (ACQ-483, PR #165). Failed: a nursing-homes-evanston link from the Medicare gu…"
