@@ -224,3 +224,5 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F571 social marketing price (KU Community Tool Box; CDC unreadable), 4 Dec 2026: act, no-sign-up line in P-WIL-1208
 - F572 FTC endorsement FAQ, disclosure placement, 4 Dec 2026: watch (placement of the owner's disclosure is his; handed to the supervising session)
 - F573 MSP search results (HFS 3757), 4 Dec 2026: act, estate-claim sentence on PR #173
+- F586 Erickson Senior Living visit path (4 Dec 2026): drop, the brochure-or-tour pair is already matched by the assessment, checklist and tour request on the independent living guide.
+- F587 Andy Crestodina on earning links (4 Dec 2026): act, ACQ-582 local data page feasibility (Evanston senior care by the numbers).

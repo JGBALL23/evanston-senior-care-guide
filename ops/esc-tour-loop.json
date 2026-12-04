@@ -1171,6 +1171,25 @@
    "not_before": "28 days after the guide went live (3 Dec 2026)",
    "score": 8.0,
    "found_utc": "2026-12-03T20:52Z"
+  },
+  {
+   "id": "ACQ-582",
+   "task": "Research report: can an 'Evanston senior care by the numbers' page be built from official public data alone (Census ACS 65+ counts for Evanston and North Shore towns, IDPH licensed assisted living and shared housing establishments by town, CMS Care Compare nursing home counts), as a linkable local data asset for RoundTable, city and library resource pages; counts only, no ranking of communities",
+   "workstream": "build",
+   "lane": "build",
+   "source": "plan",
+   "key": "build:evanston-senior-care-by-the-numbers-feasibility",
+   "evidence": "F587, 4 Dec 2026: Andy Crestodina, orbitmedia.com/blog/content-promotion-strategy (modified 8 Oct 2026): relevant original data makes your page 'the primary source that others cite'; orbitmedia.com/blog/how-to-earn-links-from-writers: writers link statistical data and well-sourced in-depth pages. cloud.json outside_links: no earned local link; build-guides.py on main (93 slugs, read 4 Dec 2026) holds no local data page.",
+   "expected_tour_acquisition_value": "links and referral visitors from Evanston and North Shore sites that cite local figures, plus search reach for Evanston queries",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "research/evanston-senior-care-by-the-numbers.md on drafts lists each figure with its official source URL read that day and whether it can be published without ranking communities, ending build or drop",
+   "score": 3.0,
+   "status": "ready",
+   "priority": 2,
+   "found_utc": "2026-12-04T01:40Z"
   }
  ],
  "completed": [
@@ -16372,8 +16391,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScjTXtCDZCKFBpGbaB",
-   "utc": "2026-12-04T01:38Z",
-   "since_utc": "2026-12-04T01:37Z"
+   "utc": "2026-12-04T01:40Z",
+   "since_utc": "2026-12-04T01:37Z",
+   "productive_min": 2
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -22444,9 +22464,31 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 12,
    "exhausted_max_hours": 96,
-   "exhausted_until_utc": "2026-12-04T13:36Z",
-   "empty_streak": 1,
+   "exhausted_until_utc": "",
+   "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-04T01:40Z",
+     "run": "cse_014eaiScjTXtCDZCKFBpGbaB",
+     "key": "frontier-f587",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "4 Dec 2026: read Crestodina, orbitmedia.com/blog/content-promotion-strategy (modified 8 Oct 2026): original data makes a page the primary source others cite; collaborators promote what they helped make. Guest posts on his blog (how-to-earn-links-from-writers, how-to-create-original-research) read as context. Gap: no p…",
+     "verdict": "act"
+    },
+    {
+     "utc": "2026-12-04T01:39Z",
+     "run": "cse_014eaiScjTXtCDZCKFBpGbaB",
+     "key": "frontier-f586",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "4 Dec 2026: read ericksonseniorliving.com home and /request-senior-living-information in a browser (/request-form and /resources blocked by Cloudflare 403). First step there is a brochure request next to a tour, with 'Don't wait' urgency and nothing on what happens after a request. Our independent-living-evanston guid…",
+     "verdict": "drop"
+    },
     {
      "utc": "2026-12-04T01:35Z",
      "run": "cse_014eaiSbSnuSjGrwUATYFrYj",
@@ -24065,28 +24107,6 @@
      "added": 0,
      "result": "3 Dec 2026: read redish.net and the free sample chapter 7 of 'Letting Go of the Words' (scan first; seven guidelines; 'Start with your key message', inverted pyramid; bite, snack, meal). Measured live evanston-who-to-call on iPhone 13 (Playwright, 664 px): byline at 301 px, Short answer at 486 px, first number at the …",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T19:34Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f444",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 1,
-     "result": "3 Dec 2026: read ilhousingsearch.org home, About, Resources (curl): free state-sponsored rental locator (IHDA, HFS, DHS, IDoA; Emphasys), call center 1-877-428-8844 weekdays 8-7 Central; resources list statewide/national only (Alzheimer's Association finder, AAAs, SLP), no suggestion route. No route for our guide. Non…",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T19:33Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f443",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "3 Dec 2026: read Gawande, 'The Checklist' (New Yorker, 10 Dec 2007): checklists aid memory for mundane, easily overlooked steps and make minimum steps explicit. WHO Surgical Safety Checklist manual: publication page overview read (local champions, ongoing feedback, local adaptation); the PDF came back as HTML, not rea…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -34937,9 +34957,14 @@
      "evidence": "No note reads Erickson or any national life plan operator's visit path (grep 4 Dec 2026); the 4 Dec addendum names BUYER pages for independent living and life plan decisions.",
      "output": "A note; one buyer-page or post-text change prepared, or 'nothing to apply' with the reason.",
      "why": "Families choosing independent living or a life plan community are the ones who tour; the companies that win their first visit at scale show which first step works.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T01:38Z",
-     "added_by": "cse_014eaiScjTXtCDZCKFBpGbaB"
+     "added_by": "cse_014eaiScjTXtCDZCKFBpGbaB",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T01:39Z",
+     "run": "cse_014eaiScjTXtCDZCKFBpGbaB",
+     "added": 0,
+     "result": "4 Dec 2026: read ericksonseniorliving.com home and /request-senior-living-information in a browser (/request-form and /resources blocked by Cloudflare 403). First step there is a brochure request next to a tour, with 'Don't wait' urgency and nothing on what happens after a request. Our independent-living-evanston guide (main) already offers contact-free smaller steps (assessment, tour checklist PDF) beside the tour request and explains how a request is handled. Nothing to apply; urgency excluded. Note ops/strategy/F586-erickson-visit-path.md."
     },
     {
      "id": "F587",
@@ -34949,9 +34974,14 @@
      "evidence": "Goal (3) of the 4 Dec addendum is links from local sites; cloud.json outside_links shows no earned local link; no note cites Crestodina or Orbit Media (grep 4 Dec 2026).",
      "output": "A note; a list of local link targets with the asset to offer each, or one proposal line changed.",
      "why": "Links from local sites bring both referral visitors and search reach for Evanston queries.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T01:38Z",
-     "added_by": "cse_014eaiScjTXtCDZCKFBpGbaB"
+     "added_by": "cse_014eaiScjTXtCDZCKFBpGbaB",
+     "verdict": "act",
+     "explored_utc": "2026-12-04T01:40Z",
+     "run": "cse_014eaiScjTXtCDZCKFBpGbaB",
+     "added": 1,
+     "result": "4 Dec 2026: read Crestodina, orbitmedia.com/blog/content-promotion-strategy (modified 8 Oct 2026): original data makes a page the primary source others cite; collaborators promote what they helped make. Guest posts on his blog (how-to-earn-links-from-writers, how-to-create-original-research) read as context. Gap: no page is the primary source for Evanston's own senior care figures; no earned local link. Added ACQ-582 (lane build): feasibility report for an 'Evanston senior care by the numbers' page from official data, counts only. Note F587-crestodina-local-links.md."
     },
     {
      "id": "F588",
