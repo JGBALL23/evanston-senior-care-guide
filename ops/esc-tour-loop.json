@@ -16374,7 +16374,7 @@
    "holder": "cse_014eaiScqYQfqtZNFzfK5ufy",
    "utc": "2026-12-04T01:25Z",
    "since_utc": "2026-12-04T01:10Z",
-   "productive_min": 9,
+   "productive_min": 10,
    "deliverables": [
     "project:PJ08 build",
     "audit:ops/reviews/live/illinois-medicaid-pending-nursing-home.md"
@@ -22408,6 +22408,17 @@
     {
      "utc": "2026-12-04T01:25Z",
      "run": "cse_014eaiScqYQfqtZNFzfK5ufy",
+     "key": "frontier-f577",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 13,
+     "added": 0,
+     "result": "4 Dec 2026: read the Kincaid et al. 1975 Navy report (UCF STARS copy hosted as an edX course file; DTIC and STARS refused): grade = .39 x words per sentence + 11.8 x syllables per word - 15.59. Scored 13 ready referrer emails (grade 4.8 to 11.5). Applied: rewrote the two hardest (em-1208c 11.5 to 5.9, em-1209s 11.4 to…",
+     "verdict": "act"
+    },
+    {
+     "utc": "2026-12-04T01:25Z",
+     "run": "cse_014eaiScqYQfqtZNFzfK5ufy",
      "key": "frontier-f579",
      "avenue": "frontier",
      "lane": null,
@@ -24036,17 +24047,6 @@
      "added": 0,
      "result": "3 Dec 2026: read cancerwellness.org (Our Services, FAQs, For Professionals, Become a Referral Partner: free services for patients, loved ones and bereaved; partner network for 'trusted community providers'; route a contact form; no public outside-resource list) and gildasclubchicago.org Additional Resources (national …",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T19:24Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f435",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 1,
-     "result": "3 Dec 2026: read the abstract of Nunes and Dreze, 'The Endowed Progress Effect' (JCR 2006) on ideas.repec.org; full paper not read (USC copy: proxy tunnel closed twice; core.ac.uk 403). Live assessment (Playwright iPhone 13, ref=walk-1203f, nothing clicked) and app.js: question one shows '0% complete' right after the …",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -34742,9 +34742,14 @@
      "evidence": "Boomerang (read 4 Dec, F574): 3rd-grade emails got a 36% lift over college level; Hormozi Part 5 transcript (read 4 Dec, F575): 'Make your messages easier to understand and more people respond.' No grade score of our emails in ops/strategy (grep 'Kincaid' 0, 4 Dec 2026).",
      "output": "Scores for every ready email; the hardest rewritten, or 'nothing to apply'.",
      "why": "LEARN.md study blocks; referrer email step has no human reply.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T01:22Z",
-     "added_by": "cse_014eaiScqYQfqtZNFzfK5ufy"
+     "added_by": "cse_014eaiScqYQfqtZNFzfK5ufy",
+     "verdict": "act",
+     "explored_utc": "2026-12-04T01:25Z",
+     "run": "cse_014eaiScqYQfqtZNFzfK5ufy",
+     "added": 0,
+     "result": "4 Dec 2026: read the Kincaid et al. 1975 Navy report (UCF STARS copy hosted as an edX course file; DTIC and STARS refused): grade = .39 x words per sentence + 11.8 x syllables per word - 15.59. Scored 13 ready referrer emails (grade 4.8 to 11.5). Applied: rewrote the two hardest (em-1208c 11.5 to 5.9, em-1209s 11.4 to 6.4), claims unchanged. Note ops/strategy/F577-readability-of-referrer-emails.md."
     },
     {
      "id": "F578",
@@ -36281,5 +36286,5 @@
    ]
   }
  },
- "next_discovery": "ACQ-554 (MSP apply routes, one commit on PR #173 and a reader check) is ready; study questions F335-F341 open from 06:00Z; monitor 04:44Z; package cut 05:00Z should carry accuracy PR #173 (every commit reader-verified) with #168/#169. Waiting on Joseph: citation-host decisions (ACQ-513/516/517/520), ACQ-396, ACQ-484. Supervising session: FTC disclosure placement (growth.json log, F572)."
+ "next_discovery": "Next: ACQ-444 at 03:00Z, monitor 04:44Z, daily package cut 05:00Z (planner PR #174 and accuracy PR #173 ready for it); study questions F335-F341 open from 06:00Z. After the package merges and /downloads/senior-living-planner.pdf answers 200, 10 planner offers and follow-ups wait for the operator (em-1205h, em-1207n/p/c/e/r, em-1210j/i, em-1204d); measure replies per the F574 test and control groups. Waiting on Joseph: citation-host decisions (ACQ-513/516/517/520)."
 }
