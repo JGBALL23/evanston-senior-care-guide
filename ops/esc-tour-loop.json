@@ -16248,10 +16248,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T12:45Z",
-  "event": "Make controller: completion of cse_014eaiSck3knFqV4gyiDQbFt",
-  "picked": "none",
-  "why": "Worked: checked queue, rota, frontier and roster; nothing new and due; stopped: usage-reserve (discovery share 933 of 960 min in 24h); resume: 15:00Z ACQ-076/ACQ-514 and project step, 15:13Z post visibility, 15:30Z F334"
+  "utc": "2026-12-04T15:08Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "picked": "ACQ-514 done; ACQ-076 waiting_on_data (VA 1 Dec 2026 table not posted; recheck 5 Dec 15:00Z); PJ06 step measure; F849 watch, F850-F854 drop/clean",
+  "why": "Worked: ACQ-514 done, PJ06 baseline, monitor clean, 6 frontier answers (F849-F854); stopped: no-worthwhile-work; resume: sweeps 18:02Z"
  },
  "last_verified_action": "ACQ-514 done 2026-12-04T14:57Z: Added one bullet to the by-situation block in ops/proposals/for-professionals-by-situation.md for the rehab-to-long-stay transition: 'Rehab is ending and the f…",
  "last_stop": {
@@ -17178,19 +17178,77 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbXrm7R7kpp6GWz39p",
-   "utc": "2026-12-04T15:07Z",
-   "since_utc": "2026-12-04T14:57Z",
-   "productive_min": 6,
-   "deliverables": [
-    "resource:ops/proposals/for-professionals-by-situation.md",
-    "project:PJ06 measure"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-04T15:00Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbXrm7R7kpp6GWz39p",
+    "start_utc": "2026-12-04T14:57Z",
+    "end_utc": "2026-12-04T15:08Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: ACQ-514 done, PJ06 baseline, monitor clean, 6 frontier answers (F849-F854); stopped: no-worthwhile-work; resume: sweeps 18:02Z",
+    "done": 1,
+    "changed": 9,
+    "tasks": "ACQ-514 done; ACQ-076 waiting_on_data (VA 1 Dec 2026 table not posted; recheck 5 Dec 15:00Z); PJ06 step measure; F849 watch, F850-F854 drop/clean",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T18:02Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 15.8,
+    "budget_used_hours_7d": 22.9,
+    "productive_min": 6,
+    "deliverables": [
+     "resource:ops/proposals/for-professionals-by-situation.md",
+     "project:PJ06 measure"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "rechecks ACQ-076 (VA.gov still Dec 2025 table, postponement 2) and ACQ-514 (done); project PJ06 (latest Search Console read ends 29 Nov, before #105/#106 live; baseline recorded, resume after next read); monitor clean (0 genuine visitors, 0 tour requests, PRs #181-#186 clean); frontier F849 HLAA North Shore (watch, roster record), F850 Evanston Chamber (drop: paid membership), F851 NUCASLL audiology (drop), F852 Ariely social norms (drop: emails already social-framed), F853 and F854 inspections (clean; own monitor note corrected); inspection rota otherwise within interval; fallback resting until 23:31Z; no sweep or plan due before 18:02Z; day's live-page and outreach quotas used; ready_stoc…",
+    "resume_when": "sweep angles publish-ready and asset-gaps at 18:02Z; planner cooldown 18:04Z; ACQ-076 recheck 5 Dec 15:00Z; package cut 5 Dec 05:00Z; next Make Search Console read (about 9 Dec)",
+    "sweep_due_left": [],
+    "sessions_24h": 66,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 6,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f854",
+      "frontier-f853",
+      "frontier-f852",
+      "frontier-f851",
+      "frontier-f850",
+      "frontier-f849"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSaiB6XGjaeJ5R16net",
     "start_utc": "2026-12-04T12:43Z",
@@ -22664,92 +22722,12 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSezDr1PCJRFfwQey4m",
-    "start_utc": "2026-12-03T00:52Z",
-    "end_utc": "2026-12-03T01:03Z",
-    "launch": "completion of cse_014eaiSdei4zfJPK3orpgSSv",
-    "outcome": "Worked 9 frontier questions (F121-F129: 3 act, 3 watch, 3 drop; 2 post texts reordered, 2 made plainer); continuing: F130-F135 open for the next session",
-    "done": 0,
-    "changed": 11,
-    "tasks": "none (no ready tasks; ACQ-396 waiting_on_owner)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-03T02:10Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.3,
-    "budget_used_hours_7d": 15.1,
-    "productive_min": 10,
-    "deliverables": [],
-    "stop_reason": "continuing",
-    "considered": "Frontier F121-F129 answered with notes in ops/strategy; 9 new L questions added (F127-F135) per NEVER IDLE. No ready tasks; plan not due; no sweep angle due; monitor not due (last 17:13Z, next 05:13Z); package cut not due until 05:00Z; projects none due; project discovery not due. Fallback avenues beyond frontier not run this session: handed on with the open questions.",
-    "resume_when": "now: F130-F135 open; SC3 at 02:10Z; daily package cut 05:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 19,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 9,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f129",
-      "frontier-f128",
-      "frontier-f127",
-      "frontier-f126",
-      "frontier-f125",
-      "frontier-f124",
-      "frontier-f123",
-      "frontier-f122",
-      "frontier-f121"
-     ],
-     "open_left": 6
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T12:45Z",
+   "written_utc": "2026-12-04T15:08Z",
    "eligible_now": 1,
    "next_due": [
-    {
-     "utc": "2026-12-04T15:00Z",
-     "what": "ACQ-076"
-    },
-    {
-     "utc": "2026-12-04T15:00Z",
-     "what": "ACQ-514"
-    },
-    {
-     "utc": "2026-12-04T15:00Z",
-     "what": "project step"
-    },
-    {
-     "utc": "2026-12-04T15:41Z",
-     "what": "monitor"
-    },
     {
      "utc": "2026-12-04T18:02Z",
      "what": "sweep angle publish-ready"
@@ -22757,6 +22735,22 @@
     {
      "utc": "2026-12-04T18:03Z",
      "what": "sweep angle asset-gaps"
+    },
+    {
+     "utc": "2026-12-04T18:04Z",
+     "what": "planner cooldown ends"
+    },
+    {
+     "utc": "2026-12-04T19:50Z",
+     "what": "sweep angle draft-review"
+    },
+    {
+     "utc": "2026-12-04T23:31Z",
+     "what": "backlog discovery"
+    },
+    {
+     "utc": "2026-12-05T03:00Z",
+     "what": "ACQ-444"
     }
    ]
   },
@@ -22793,7 +22787,7 @@
    "merged_utc": "2026-12-04T09:47Z",
    "merge_sha": "209f38e60"
   },
-  "next_discovery": "Next due: 15:00Z ACQ-076, ACQ-514 and a project step; 15:13Z post visibility for fb-nsh-1203; 15:30Z F334; 15:41Z monitor. Frontier refill candidates checked this session were all already covered by the 900 existing questions.",
+  "next_discovery": "Next: sweep angles publish-ready and asset-gaps at 18:02Z, planner cooldown ends 18:04Z, backlog discovery 23:31Z, ACQ-076 VA rate recheck 5 Dec 15:00Z, package cut 5 Dec 05:00Z; PJ06 measurement at the next Make Search Console read. Waiting on Joseph: decision A (fallback phone number) and the ONLY YOU items.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
