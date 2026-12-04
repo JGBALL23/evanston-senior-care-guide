@@ -1132,21 +1132,23 @@
    "not_before": "package #168 must be merged and live on main first"
   },
   {
-   "id": "ACQ-608",
-   "task": "Verify the sentences commit 977d73b on claude/life-plan-14-day-illustration added to illinois-life-plan-contracts",
+   "id": "ACQ-609",
+   "task": "Live-page improvement (review PR against main, from current main, within the next Chicago day's live-page limit): on /assisted-living-evanston/ add the date the CareScout 2025 median ($6,219) was read, next to the figure or in its source line, matching the senior care cost calculator's read of 30 November 2026 or a new read of the survey PDF that day.",
    "workstream": "search",
    "lane": "search",
-   "source": "followup",
-   "key": "verify-live:illinois-life-plan-contracts:977d73b",
-   "priority": 1,
-   "evidence": "commit 977d73b (ACQ-607)",
-   "expected_tour_acquisition_value": "quality gate before publication",
+   "source": "plan",
+   "key": "search:al-evanston-median-read-date",
+   "evidence": "Independent reader of PR #185, 4 Dec 2026 (ops/reviews/live/home.md): /assisted-living-evanston/ shows the $6,219 Illinois assisted living median with no read or review date, unlike every /guides/ page; F820 (O'Neill, trust follows claims a reader can check). Search Console 2 Dec read: /assisted-living-evanston/ 10 impressions, position 51.",
+   "expected_tour_acquisition_value": "The site's Evanston tour landing page states how fresh its cost figure is, so a family at the decision stage can check it before asking for a tour; measured as tour-form views from that page.",
    "impact": 2,
    "confidence": 4,
    "effort": 1,
    "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added at ops/reviews/live/illinois-life-plan-contracts.md",
+   "done_when": "review PR against main with the read date, build and every suite pass, verify-live by an independent reader, PR number in planner/lanes[id=search]/open_prs",
+   "not_before_utc": "2026-12-05T06:00Z",
+   "score": 8.0,
    "status": "ready",
+   "priority": 2,
    "found_utc": "2026-12-04T11:17Z"
   }
  ],
@@ -16197,6 +16199,38 @@
     "ref": "186"
    },
    "done_utc": "2026-12-04T11:17Z"
+  },
+  {
+   "id": "ACQ-608",
+   "task": "Verify the sentences commit 977d73b on claude/life-plan-14-day-illustration added to illinois-life-plan-contracts",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-life-plan-contracts:977d73b",
+   "priority": 1,
+   "evidence": "commit 977d73b (ACQ-607)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added at ops/reviews/live/illinois-life-plan-contracts.md",
+   "status": "done",
+   "found_utc": "2026-12-04T11:17Z",
+   "result": "Two reader agents with fresh context checked PR #186: commit 977d73b (the illustration, six sentences: same scope as 210 ILCS 40/5(b) and 77 Ill. Adm. Code 396.50(b), count and order checked, Corrections verified; one recommended addition: the contract itself must give the right) and commit 3ddd2df (that addition applied, same scope, Corrections verified). The 4 earlier NOT FOUND quotations are found word for word on ilga.gov pages the checker cannot read here (Sectigo intermediate). Packet lines in ops/reviews/live/illinois-life-plan-contracts.md.",
+   "verdicts": [
+    "Corrections verified",
+    "Corrections verified"
+   ],
+   "sources": [
+    "ops/reviews/live/illinois-life-plan-contracts.md"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-life-plan-contracts.md"
+   },
+   "done_utc": "2026-12-04T11:21Z",
+   "minutes": 5
   }
  ],
  "blocked": [],
@@ -16207,7 +16241,7 @@
   "picked": "none",
   "why": "Worked: six study blocks F809-F814 (4 drop, 2 watch), 2 orgs recorded, no task passed. stopped: no-worthwhile-work; resume: 15:00Z ACQ-076, ACQ-514 and project step"
  },
- "last_verified_action": "ACQ-607 done 2026-12-04T11:17Z: Review PR #186 (claude/life-plan-14-day-illustration, 977d73b) adds one labelled illustration of the 14-day cancellation count to illinois-life-plan-contracts.…",
+ "last_verified_action": "ACQ-608 done 2026-12-04T11:21Z: Two reader agents with fresh context checked PR #186: commit 977d73b (the illustration, six sentences: same scope as 210 ILCS 40/5(b) and 77 Ill. Adm. Code 396…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -17133,16 +17167,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScnpCojct6EnJRuXbJ",
-   "utc": "2026-12-04T11:17Z",
+   "utc": "2026-12-04T11:21Z",
    "since_utc": "2026-12-04T11:04Z",
-   "current": {
-    "what": "ACQ-608",
-    "since_utc": "2026-12-04T11:17Z"
-   },
    "deliverables": [
     "verification:ops/reviews/live/home.md",
-    "pr:186"
-   ]
+    "pr:186",
+    "verification:ops/reviews/live/illinois-life-plan-contracts.md"
+   ],
+   "productive_min": 5
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
