@@ -16467,8 +16467,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeQaYVFtHWGjDtQ45u",
-   "utc": "2026-12-04T03:29Z",
-   "since_utc": "2026-12-04T03:27Z"
+   "utc": "2026-12-04T03:31Z",
+   "since_utc": "2026-12-04T03:27Z",
+   "productive_min": 4
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -22672,6 +22673,39 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T03:31Z",
+     "run": "cse_014eaiSeQaYVFtHWGjDtQ45u",
+     "key": "frontier-f648",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "4 Dec 2026: read Maine Township General Assistance (Senior and Disabled Services, BAP appointments, Medicaid advocacy), MaineStreamers and Contact Us (published general address) pages. ACT: one email proposal em-1209m offering the statewide home care or assisted living comparison (who-to-call sheet is Evanston-only); …",
+     "verdict": "act"
+    },
+    {
+     "utc": "2026-12-04T03:30Z",
+     "run": "cse_014eaiSeQaYVFtHWGjDtQ45u",
+     "key": "frontier-f646",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "4 Dec 2026: read mylifesite.net home and /ccrc-basics/ (web fetch; curl refused by firewall): education headline, five-question primer, glossary, main step is a national community directory, no email ask, no worksheet. Our illinois-life-plan-contracts page (main) already covers law, fees, refunds and ten tour question…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-04T03:29Z",
+     "run": "cse_014eaiSeQaYVFtHWGjDtQ45u",
+     "key": "frontier-f647",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "4 Dec 2026: read Hunter State of Cold Email (avg 4.5%, 3 messages 6.8% vs 1 at 3.3%, 2 custom attributes +56%, 21-50 recipients 6.2%) and Belkins 2026 study (7.5M emails, 0.45%). Our drafts already match the shape (one org each, personalized, ~100-140 words, one follow-up). 0 of ~25 is within normal range (P about 32%…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-04T03:26Z",
      "run": "cse_014eaiScywBQNEReDn1Prush",
      "key": "frontier-f644",
@@ -24275,39 +24309,6 @@
      "added": 0,
      "result": "Read 3 Dec 2026 (curl): eriefamilyhealth.org Adult and Senior Health (primary care services, no social-services or caregiver route), Patient Resources, Connect to Community Resources (an embedded findhelp.com search by zip code plus a one-page 'SDOH General Resources' PDF, Feb 2026: statewide and regional agencies suc…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T20:32Z",
-     "run": "cse_014eaiSdbX5hV6nhVdpEYTtT",
-     "key": "frontier-f509",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "3 Dec 2026: web search for Chip Conley's own writing on midlife adults caring for parents found only general Modern Elder pieces (MPR 2018 interview, Next Avenue profile, AAM Q&A 2025, his Substack) and a one-line meawisdom.com snippet of unclear authorship; no essay in his words on adult children deciding for a paren…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T20:32Z",
-     "run": "cse_014eaiSdbX5hV6nhVdpEYTtT",
-     "key": "frontier-f508",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026 (curl): zappos.com Shipping and Returns (banner on every page: 'free shipping, free returns, and 24/7 customer service'; returns within 60 days) and About ('free shipping & returns on every order, every time'). Mechanism: the risk of the first purchase removed and repeated at the top of every page. Com…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T20:31Z",
-     "run": "cse_014eaiSdbX5hV6nhVdpEYTtT",
-     "key": "frontier-f507",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: storycorps.org/participate/great-questions/ (full list: for anyone, parents, growing up, serious illness, family heritage, military...). Mechanism: open, story-inviting questions about a life ('What are the most important lessons you've learned in life?', 'What does your future hold?') rather than que…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -36176,9 +36177,14 @@
      "evidence": "grep of planner/frontier/questions on 4 Dec 2026 finds no question on this source. Addendum CLIENT ACQUISITION FIRST: reach, referrers and links are the bottleneck (5 search clicks in 28 days, about 25 partner emails without a human reply, no tour request).",
      "output": "The note; a page improvement task or 'nothing to apply' with why.",
      "why": "BUYER: life plan and independent living decisions are the addendum's named tour buyers.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T03:28Z",
-     "added_by": "cse_014eaiSeQaYVFtHWGjDtQ45u"
+     "added_by": "cse_014eaiSeQaYVFtHWGjDtQ45u",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T03:30Z",
+     "run": "cse_014eaiSeQaYVFtHWGjDtQ45u",
+     "added": 0,
+     "result": "4 Dec 2026: read mylifesite.net home and /ccrc-basics/ (web fetch; curl refused by firewall): education headline, five-question primer, glossary, main step is a national community directory, no email ask, no worksheet. Our illinois-life-plan-contracts page (main) already covers law, fees, refunds and ten tour questions with assessment links. Only remaining mechanism is a directory of communities, which the rules forbid. Nothing to apply. Note ops/strategy/F646-mylifesite.md."
     },
     {
      "id": "F647",
@@ -36188,9 +36194,14 @@
      "evidence": "grep of planner/frontier/questions on 4 Dec 2026 finds no question on this source. Addendum CLIENT ACQUISITION FIRST: reach, referrers and links are the bottleneck (5 search clicks in 28 days, about 25 partner emails without a human reply, no tour request).",
      "output": "The note; a change to the ready email drafts or the follow-up rule, or 'nothing to apply' with why.",
      "why": "PARTNERS (PJ08): about 25 sends, 0 human replies; we need to know whether that is noise or a fixable fault.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T03:28Z",
-     "added_by": "cse_014eaiSeQaYVFtHWGjDtQ45u"
+     "added_by": "cse_014eaiSeQaYVFtHWGjDtQ45u",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T03:29Z",
+     "run": "cse_014eaiSeQaYVFtHWGjDtQ45u",
+     "added": 0,
+     "result": "4 Dec 2026: read Hunter State of Cold Email (avg 4.5%, 3 messages 6.8% vs 1 at 3.3%, 2 custom attributes +56%, 21-50 recipients 6.2%) and Belkins 2026 study (7.5M emails, 0.45%). Our drafts already match the shape (one org each, personalized, ~100-140 words, one follow-up). 0 of ~25 is within normal range (P about 32% at 4.5%), 9 of the first 13 faulty. Watch: judge at 60 clean sends since 1 Dec. A second follow-up is outside the owner's one-follow-up rule. Note ops/strategy/F647-cold-email-benchmarks.md; growth.json log line."
     },
     {
      "id": "F648",
@@ -36200,9 +36211,14 @@
      "evidence": "grep of planner/frontier/questions on 4 Dec 2026 finds no question on this source. Addendum CLIENT ACQUISITION FIRST: reach, referrers and links are the bottleneck (5 search clicks in 28 days, about 25 partner emails without a human reply, no tour request).",
      "output": "Verdicts in growth.json orgs; one email draft file for an ACT, or 'nothing to apply' with why.",
      "why": "PARTNERS (PJ08) asks for 100 North Shore referrers; Park Ridge and Maine Township border Niles and Skokie and have not been read.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T03:28Z",
-     "added_by": "cse_014eaiSeQaYVFtHWGjDtQ45u"
+     "added_by": "cse_014eaiSeQaYVFtHWGjDtQ45u",
+     "verdict": "act",
+     "explored_utc": "2026-12-04T03:31Z",
+     "run": "cse_014eaiSeQaYVFtHWGjDtQ45u",
+     "added": 0,
+     "result": "4 Dec 2026: read Maine Township General Assistance (Senior and Disabled Services, BAP appointments, Medicaid advocacy), MaineStreamers and Contact Us (published general address) pages. ACT: one email proposal em-1209m offering the statewide home care or assisted living comparison (who-to-call sheet is Evanston-only); growth.json ready and orgs entry. Note ops/strategy/F648-park-ridge-maine-township.md."
     },
     {
      "id": "F649",
