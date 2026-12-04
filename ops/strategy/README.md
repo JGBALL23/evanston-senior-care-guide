@@ -223,3 +223,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F570 Collins flywheel, 4 Dec 2026: act, ACQ-545 newer-source check of the Illinois pages near page one
 - F571 social marketing price (KU Community Tool Box; CDC unreadable), 4 Dec 2026: act, no-sign-up line in P-WIL-1208
 - F572 FTC endorsement FAQ, disclosure placement, 4 Dec 2026: watch (placement of the owner's disclosure is his; handed to the supervising session)
+- F573 MSP search results (HFS 3757), 4 Dec 2026: act, estate-claim sentence on PR #173

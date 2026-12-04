@@ -1171,6 +1171,40 @@
    "not_before": "28 days after the guide went live (3 Dec 2026)",
    "score": 8.0,
    "found_utc": "2026-12-03T20:52Z"
+  },
+  {
+   "id": "ACQ-552",
+   "task": "Add to the live guide illinois-medicare-savings-program what HFS 3757 says about estate claims for Medicare cost-sharing (one commit on accuracy PR #173), then an independent reader check",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "refresh:illinois-medicare-savings-program:estate-claim",
+   "priority": 2,
+   "evidence": "F573 teardown, 4 Dec 2026: HFS 3757 ranks first for 'medicare savings program illinois' and states 'The State of Illinois will not place a claim on your estate for the amount of Medicare cost-sharing expenses paid by the state.'; the live guide (main 8bf3790) says nothing about estate recovery. Make read 2 Dec 2026: guide 47 impressions at 40.9.",
+   "expected_tour_acquisition_value": "Removes a fear that stops eligible families from applying; a more complete Illinois answer for a page that ranks for its state query.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "commit on PR #173 with all suites passing and quotecheck FOUND; reader check finished",
+   "score": 8.0,
+   "status": "ready",
+   "found_utc": "2026-12-04T00:22Z"
+  },
+  {
+   "id": "ACQ-553",
+   "task": "Verify the addition to illinois-medicare-savings-program (commit 07db196 on claude/accuracy-20261204) by an independent reader",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-medicare-savings-program:07db196",
+   "priority": 1,
+   "evidence": "ACQ-552 commit 07db196 (HFS 3757 estate claim)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-04T00:22Z"
   }
  ],
  "completed": [
@@ -15599,7 +15633,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScTZ5XXpMqkfkYmgyp",
-   "utc": "2026-12-04T00:19Z",
+   "utc": "2026-12-04T00:22Z",
    "since_utc": "2026-12-03T23:57Z",
    "productive_min": 9,
    "deliverables": [
@@ -15612,7 +15646,11 @@
     "verification:ops/reviews/live/illinois-supportive-living-program.md",
     "correction:#173",
     "correction:#173"
-   ]
+   ],
+   "current": {
+    "what": "ACQ-552",
+    "since_utc": "2026-12-04T00:22Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -21659,6 +21697,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-04T00:22Z",
+     "run": "cse_014eaiScTZ5XXpMqkfkYmgyp",
+     "key": "frontier-f573",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 1,
+     "result": "Read 4 Dec 2026: web results for 'medicare savings program illinois' (HFS 3757, IDoA 2026 chart, ILAO); HFS 3757 in full; live guide. Guide's 2026 figures match the IDoA chart; HFS 3757 figures are older. Gap: HFS 3757 says Illinois places no estate claim for Medicare cost-sharing it paid; the guide said nothing on es…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-04T00:19Z",
      "run": "cse_014eaiScTZ5XXpMqkfkYmgyp",
      "key": "frontier-f572",
@@ -23292,17 +23341,6 @@
      "added": 0,
      "result": "3 Dec 2026: danpink.com (home, /books/to-sell-is-human/) answered 403 to curl; not retried another way; his 2013 'Email Pitch' post not read. The Carnegie Mellon subject-line study found only in second-hand accounts that disagree; not used. Checked the 8 ready emails' subject lines: all name one concrete free item and…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T19:13Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f426",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "3 Dec 2026: read caringbridge.org home and /partnerships with Playwright (no account): one place to 'communicate to everyone all at once ... relieving the burden of individually updating people'; 77% of pages created on a patient's behalf; partners share via link and description, brochures in packets, helping families…",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -33930,9 +33968,14 @@
      "evidence": "Make Search Console read of 2 Dec 2026: the guide 47 impressions at 40.9; 'medicare savings program illinois' position 20.6, 'qmb medicaid' 76.0. No teardown of these results in ops/strategy (grep 4 Dec 2026).",
      "output": "The note in ops/strategy/; a correction commit on the accuracy PR, or 'nothing to apply'.",
      "why": "LEARN.md step 5: six questions answered before a no-work close; owner, 3 Dec 2026: study and apply the same session.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T00:18Z",
-     "added_by": "cse_014eaiScTZ5XXpMqkfkYmgyp"
+     "added_by": "cse_014eaiScTZ5XXpMqkfkYmgyp",
+     "verdict": "act",
+     "explored_utc": "2026-12-04T00:22Z",
+     "run": "cse_014eaiScTZ5XXpMqkfkYmgyp",
+     "added": 1,
+     "result": "Read 4 Dec 2026: web results for 'medicare savings program illinois' (HFS 3757, IDoA 2026 chart, ILAO); HFS 3757 in full; live guide. Guide's 2026 figures match the IDoA chart; HFS 3757 figures are older. Gap: HFS 3757 says Illinois places no estate claim for Medicare cost-sharing it paid; the guide said nothing on estate recovery. Added ACQ-552: commit 07db196 on PR #173, reader check ACQ-553. Note ops/strategy/F573-msp-results.md."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
