@@ -1129,10 +1129,15 @@ GUIDES = [
                 "record</a> explains how to look up each one&rsquo;s record.</p>",
             ]),
             ("If paying privately is not realistic", [
-                "<p>Illinois runs a Medicaid programme that pays for care in approved "
-                "assisted-living-style settings, called the Supportive Living Program. "
-                "It is not the same as private-pay assisted living and not every "
-                "community participates. It is explained in detail in "
+                "<p>Illinois runs a Medicaid programme called the Supportive Living "
+                "Program, which HFS describes as an affordable assisted living model "
+                "for people 65 or older, or 22 to 64 with physical disabilities, who "
+                "would otherwise need nursing facility care. HFS&rsquo;s fact sheet "
+                "says most residents pay a room and board charge and also a share of "
+                "the cost of care calculated from their income, keeping $120 a month "
+                "for personal needs; Medicaid pays the remainder. It is not the same as private-pay "
+                "assisted living and not every community participates. It is "
+                "explained in detail in "
                 '<a href="/guides/illinois-supportive-living-program/">Illinois '
                 "Supportive Living Program, explained</a>.</p>",
                 "<p>Medicare does not pay for assisted living. That surprises most "
