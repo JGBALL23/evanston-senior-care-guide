@@ -313,3 +313,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F734 Main-Dempster Mile: drop. Lists district businesses only; the guide is not one.
 - F735 St. Athanasius Parish, Evanston: watch. Its site refuses automated reads; no own page read.
 - F736 Eric Ries, Lean Startup: watch. Ready drafts are inventory, not progress; PJ08 reading rule added.
+- F737 Bank trust and wealth departments (drop: no community route), F738 Delta Sigma Theta Evanston-North Shore Alumnae (watch: no own site or route), F739 McGovern Top Tasks (watch: needs a task vote; first screen already serves the cost task), F740 SUAA NEIU chapter (act: planner offer em-1210u), F741 Sierra, Badass (drop: offers already speak to the referrer's work), F742 YWCA Evanston/North Shore (drop: crisis resource list, service providers only). 4 Dec 2026, cse_014eaiSbcjSX3eRNbA8Dc6fv.

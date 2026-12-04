@@ -16024,10 +16024,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T08:42Z",
-  "event": "Make controller: completion of cse_014eaiSaXRBdwHfzwqzFMN6j",
-  "picked": "none (frontier F731-F736)",
-  "why": "Worked: six studies F731-F736 (3 watch, 3 drop); decision rules added to PJ06 (dedicated memory-care page if the section earns no Evanston queries) and PJ08 (ready drafts are inventory). stopped: no-worthwhile-work; resume: 15:00Z PJ06/ACQ-076/ACQ-514"
+  "utc": "2026-12-04T08:51Z",
+  "event": "Make controller: completion of cse_014eaiScp4Mw4gGRyzX58PRw",
+  "picked": "none (no ready tasks)",
+  "why": "Worked: six studies F737-F742 (1 act: SUAA NEIU planner offer em-1210u; 2 watch; 3 drop); stopped: no-worthwhile-work; resume: 15:00Z ACQ-076/ACQ-514 or package #168 merge"
  },
  "last_verified_action": "ACQ-601 done 2026-12-04T07:58Z: Ported parent-living-alone-lonely-illinois (drafts 2242f37; packet publish-ready after corrections, Corrections verified 4 Dec) into publish batch #169 as fac1…",
  "last_stop": {
@@ -16945,15 +16945,74 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbcjSX3eRNbA8Dc6fv",
-   "utc": "2026-12-04T08:51Z",
-   "since_utc": "2026-12-04T08:43Z",
-   "productive_min": 4
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbcjSX3eRNbA8Dc6fv",
+    "start_utc": "2026-12-04T08:43Z",
+    "end_utc": "2026-12-04T08:51Z",
+    "launch": "completion of cse_014eaiScp4Mw4gGRyzX58PRw",
+    "outcome": "Worked: six studies F737-F742 (1 act: SUAA NEIU planner offer em-1210u; 2 watch; 3 drop); stopped: no-worthwhile-work; resume: 15:00Z ACQ-076/ACQ-514 or package #168 merge",
+    "done": 0,
+    "changed": 3,
+    "tasks": "none (no ready tasks)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T15:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 14.0,
+    "budget_used_hours_7d": 23.7,
+    "productive_min": 5,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Ready tasks: none. Package: cut today, #168 and #170/#174-#180 open and clean, none merged (5d checked via gh api). Event waits: all wait on merges or Joseph (ACQ-396, 484, 513, 516, 517, 520, 524, 596, 598). Plan, sweeps, projects, project discovery: not due; backlog fallback resting until 19:59Z. Gmail read only: no replies, no new sends since 3 Dec inspection, no tour request. Build: low-vision DEMAND topic not yet 30 h open (14:52Z) and the 6 AM routine runs 10:45-13:15Z; build lane holds 4 unmerged pages. Frontier refilled with 6 new-field questions and answered: F737 bank trust departments drop, F738 Delta Sigma Theta ENS alumnae watch, F739 McGovern top tasks watch, F740 SUAA NEIU ac…",
+    "resume_when": "15:00Z (ACQ-076, ACQ-514, project step), the merge of package #168, or the 14:52Z build window for the low-vision topic",
+    "sweep_due_left": [],
+    "sessions_24h": 48,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 6,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f739",
+      "frontier-f740",
+      "frontier-f741",
+      "frontier-f742",
+      "frontier-f738",
+      "frontier-f737"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScp4Mw4gGRyzX58PRw",
     "start_utc": "2026-12-04T08:35Z",
@@ -22457,64 +22516,10 @@
      "ready tasks: ACQ-402"
     ],
     "discovery_room": false
-   },
-   {
-    "run": "cse_014eaiSbFXVtg7VXSNa8GuMX",
-    "start_utc": "2026-12-01T22:27Z",
-    "end_utc": "2026-12-01T22:31Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: L15 answered (act) with a tested branch for the assisted living page, F33 added; stopped: no-worthwhile-work; resume: 00:13Z sweep channel-yield",
-    "done": 0,
-    "changed": 3,
-    "tasks": "ACQ-400 waiting_on_data until 2026-12-02T06:00Z",
-    "next": "no",
-    "wake_minutes": 72,
-    "next_due_utc": "2026-12-02T00:13Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 7.0,
-    "budget_used_hours_7d": 15.1,
-    "productive_min": 4,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "GSC read of 25 Nov already recorded (skipped). Inspect rota: every row inspected 1 Dec, none past interval. Learn list at 5 open: added F33. Frontier L15 answered act (branch claude/al-evanston-what-matters, ACQ-400 for the next live-page slot). Frontier no longer due after L15; fallback not due; no sweep due (channel-yield 00:13Z); package cut done today (next 05:00Z); monitor not due (03:43Z); usage 7.0 of 8 worker hours in 24h, discovery reserve room again 02:24Z.",
-    "resume_when": "2026-12-02T00:13Z sweep channel-yield; 02:24Z usage reserve room for discovery; 05:00Z package cut; 06:00Z ACQ-400",
-    "sweep_due_left": [],
-    "sessions_24h": 36,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 1,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 1,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-l15"
-     ],
-     "open_left": 5
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": false
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T08:42Z",
+   "written_utc": "2026-12-04T08:51Z",
    "eligible_now": 1,
    "next_due": [
     {
@@ -23276,6 +23281,17 @@
    "exhausted_until_utc": "2026-12-04T19:59Z",
    "empty_streak": 1,
    "log": [
+    {
+     "utc": "2026-12-04T08:51Z",
+     "run": "cse_014eaiSbcjSX3eRNbA8Dc6fv",
+     "key": "frontier-f739",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 4 Dec 2026: gerrymcgovern.com Top Tasks how-to guide page and first chapter, 'Patterns evident in Top Tasks research' (2019), 'Top tasks are the invisible gorilla' (2019); live home page; 2 Dec Search Console queries. The method needs a task vote of ~400 visitors and a site survey (changes collection: Joseph's); …",
+     "verdict": "watch"
+    },
     {
      "utc": "2026-12-04T08:50Z",
      "run": "cse_014eaiSbcjSX3eRNbA8Dc6fv",
@@ -24907,17 +24923,6 @@
      "candidates": 1,
      "added": 0,
      "result": "4 Dec 2026: chicago.gov DFSS Assisted Living Information page (curl). Types explained, then listings (Chicago-only AL PDF, SLF list, regional nursing home lists), public agencies only, no route to suggest a resource. AL PDF 403 to curl; header retry refused by permission check, not tried again. Lesson = ACQ-444. Note …",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T02:14Z",
-     "run": "cse_014eaiSc5qcdHE5QZDf6kc12",
-     "key": "frontier-f604",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "4 Dec 2026: company.findhelp.com (web fetch; findhelp.org 403 here) and findhelp claim pages in web results. findhelp lists service programs that take referrals; claiming or suggesting needs an account; the guide is not a program. Offices listed there are already PJ08 targets. Note ops/strategy/F604-findhelp.md.",
      "verdict": "drop"
     }
    ],
@@ -38398,9 +38403,14 @@
      "evidence": "keyword search of planner/frontier/questions on 4 Dec 2026 finds 0 questions on this source. Addendum CLIENT ACQUISITION FIRST (PJ08 partners, links, buyer).",
      "output": "a fix PR or a verdict in a note under ops/strategy.",
      "why": "Partner emails and posts send strangers to the home page; if its first screen serves our tasks, not theirs, reach is wasted.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T08:46Z",
-     "added_by": "cse_014eaiSbcjSX3eRNbA8Dc6fv"
+     "added_by": "cse_014eaiSbcjSX3eRNbA8Dc6fv",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T08:51Z",
+     "run": "cse_014eaiSbcjSX3eRNbA8Dc6fv",
+     "added": 0,
+     "result": "Read 4 Dec 2026: gerrymcgovern.com Top Tasks how-to guide page and first chapter, 'Patterns evident in Top Tasks research' (2019), 'Top tasks are the invisible gorilla' (2019); live home page; 2 Dec Search Console queries. The method needs a task vote of ~400 visitors and a site survey (changes collection: Joseph's); by the query proxy the first screen already gives the cost and payment task its own links beside the assessment, no clutter. Watch: reopens at 30+ visitors on a landing step (PJ05) or if Joseph allows a task question. Note ops/strategy/F739-mcgovern-top-tasks.md."
     },
     {
      "id": "F740",
@@ -40012,5 +40022,5 @@
    ]
   }
  },
- "next_discovery": "Next: planner cooldown ends 08:51Z (planning pass); 15:00Z ACQ-076, ACQ-514 and a project step; monitor 15:41Z; sweep publish-ready 18:02Z; package cut 5 Dec 05:00Z. Waiting on Joseph/supervisor: package #168 merge, decision A (phone number), citation hosts for ACQ-513/516/517/520. Studies F714, F716 reopen at the 31 Dec F694 read."
+ "next_discovery": "Next: 15:00Z ACQ-076, ACQ-514 and a project step; monitor 15:41Z; sweep publish-ready 18:02Z; package cut 5 Dec 05:00Z; low-vision DEMAND topic buildable by the worker after 14:52Z if the 6 AM routine has not written it. Waiting on Joseph/supervisor: package #168 merge (then planner offers em-1205h and em-1210u become sendable), decision A (phone number), citation hosts for ACQ-513/516/517/520."
 }
