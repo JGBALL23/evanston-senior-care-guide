@@ -11,6 +11,7 @@ Prepared by the ESCG worker on 4 Dec 2026 for frontier F832 (verdict ACT). For t
 - **What is offered:** two statewide pages (the chapter serves all of Illinois): https://evanstonseniorcareguide.com/guides/home-care-or-assisted-living-illinois/ and https://evanstonseniorcareguide.com/guides/levels-of-senior-care-explained/. Both answered HTTP 200 with the tag on 4 Dec 2026. Neither is about Parkinson's disease, and the email does not say that it is.
 - **Duplicate check on 4 Dec 2026:** Gmail in:sent for apdaparkinson.org, parkinson.org and "parkinson": no thread. "apdaparkinson", "Parkinson" and the domain hash b2e3c560b25310ac appear in neither growth.json nor state.json. The Northfield group meets at North Shore Senior Center, which has its own thread (18 Nov) and a held follow-up; this email goes to the chapter, not to NSSC.
 - **Class:** disease-specific care partner groups (with em-1214a, Lewy body). The operator keeps the class count.
+- **Changed 4 Dec 2026 (F913, ESCG worker cse_014eaiSaeseoqYSfpwh4tS3G):** added one sentence showing how the pages are sourced (Aristotle's good sense shown by what is said, not claimed). Checked true on main _dist 4 Dec: both pages list Medicare.gov and Illinois state sources and say every figure was read on the review date (27 Nov and 18 Oct 2026).
 - **Tag and timing:** tag em-1214b, not before 14 Dec 2026 14:00 UTC.
 
 Subject: Two pages for care partners
@@ -24,6 +25,8 @@ https://evanstonseniorcareguide.com/guides/home-care-or-assisted-living-illinois
 
 The levels of senior care explained (assisted living, memory care, skilled nursing, rehab):
 https://evanstonseniorcareguide.com/guides/levels-of-senior-care-explained/?ref=em-1214b
+
+Each page lists the Medicare.gov and Illinois state pages its figures come from, and the date they were last read.
 
 You're welcome to share either; nothing is asked in return.
 
