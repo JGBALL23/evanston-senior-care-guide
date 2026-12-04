@@ -1147,9 +1147,10 @@
    "done_when": "review PR against main with the read date, build and every suite pass, verify-live by an independent reader, PR number in planner/lanes[id=search]/open_prs",
    "not_before_utc": "2026-12-05T06:00Z",
    "score": 8.0,
-   "status": "ready",
+   "status": "waiting_on_data",
    "priority": 2,
-   "found_utc": "2026-12-04T11:17Z"
+   "found_utc": "2026-12-04T11:17Z",
+   "note": "4 Dec 2026 (cse_014eaiScnpCojct6EnJRuXbJ): the 4 Dec Chicago-day live-page improvements are used (#180, #183, #186); work it from 5 Dec 06:00Z."
   }
  ],
  "completed": [
@@ -16236,10 +16237,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T11:03Z",
-  "event": "Make controller: completion of cse_014eaiSajSVHPuaCVr78LWmq",
-  "picked": "none",
-  "why": "Worked: six study blocks F809-F814 (4 drop, 2 watch), 2 orgs recorded, no task passed. stopped: no-worthwhile-work; resume: 15:00Z ACQ-076, ACQ-514 and project step"
+  "utc": "2026-12-04T11:22Z",
+  "event": "Make controller: completion of cse_014eaiSeM6wSwcGFRXEVuAwk",
+  "picked": "ACQ-606 done, ACQ-607 done, ACQ-608 done, ACQ-609 waiting_on_data until 5 Dec 06:00Z",
+  "why": "Worked: six study blocks F815-F820 (2 act, 1 watch, 3 drop); review PRs #185 (home sources box) and #186 (life plan 14-day illustration), each reader-verified; stopped: no-worthwhile-work; resume: 5 Dec package cut"
  },
  "last_verified_action": "ACQ-608 done 2026-12-04T11:21Z: Two reader agents with fresh context checked PR #186: commit 977d73b (the illustration, six sentences: same scope as 210 ILCS 40/5(b) and 77 Ill. Adm. Code 396…",
  "last_stop": {
@@ -17166,20 +17167,89 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScnpCojct6EnJRuXbJ",
-   "utc": "2026-12-04T11:21Z",
-   "since_utc": "2026-12-04T11:04Z",
-   "deliverables": [
-    "verification:ops/reviews/live/home.md",
-    "pr:186",
-    "verification:ops/reviews/live/illinois-life-plan-contracts.md"
-   ],
-   "productive_min": 5
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScnpCojct6EnJRuXbJ",
+    "start_utc": "2026-12-04T11:04Z",
+    "end_utc": "2026-12-04T11:22Z",
+    "launch": "completion of cse_014eaiSeM6wSwcGFRXEVuAwk",
+    "outcome": "Worked: six study blocks F815-F820 (2 act, 1 watch, 3 drop); review PRs #185 (home sources box) and #186 (life plan 14-day illustration), each reader-verified; stopped: no-worthwhile-work; resume: 5 Dec package cut",
+    "done": 3,
+    "changed": 6,
+    "tasks": "ACQ-606 done, ACQ-607 done, ACQ-608 done, ACQ-609 waiting_on_data until 5 Dec 06:00Z",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T15:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 14.3,
+    "budget_used_hours_7d": 22.4,
+    "productive_min": 5,
+    "deliverables": [
+     "verification:ops/reviews/live/home.md",
+     "pr:186",
+     "verification:ops/reviews/live/illinois-life-plan-contracts.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Event waits: PR #183 still open (ACQ-598 waits); host decisions unanswered (ACQ-396/484/513/516/517/520). Monitor not due (03:41Z). Package cut done 07:58Z, merged 09:47Z, not yet deployed (publish window opens 12:27Z); planner PDF 404 until then. Plan and sweeps cooling. Projects: PJ08 not before 5 Dec 15:00Z (ready_stock_hold, three referrer classes at no-reply limit); PJ01 waits 9 Dec Search Console read; PJ06 15:00Z. INSPECT: no row past interval (tour path due 8 Dec). DEMAND.md Open full (3; couples topic already built as PR #150). Frontier: F815 Glenview East Wing watch, F816 SBAR drop, F817 Lincolnwood Place path drop, F818 Sweller act (ACQ-607 -> PR #186), F819 Botanic Garden drop, …",
+    "resume_when": "5 Dec 05:00Z package cut, 5 Dec 06:00Z ACQ-609, 15:00Z rechecks and project step, a merge, a reply, or the next Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 58,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 6,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 2,
+     "concluded": {
+      "utc": "2026-12-04T11:22Z",
+      "run": "cse_014eaiScnpCojct6EnJRuXbJ",
+      "explorations": 6,
+      "avenue_classes": [
+       "frontier"
+      ],
+      "tasks_added": 2,
+      "skipped": "No applicable avenue today: channels (referrer email and roster prep held by ready_stock_hold with 32 drafts ready; care-manager, elder-law and home-care classes at their no-reply limit), search (4 D…",
+      "rest_hours": 0
+     }
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f820",
+      "frontier-f818",
+      "frontier-f817",
+      "frontier-f815",
+      "frontier-f816",
+      "frontier-f819"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeM6wSwcGFRXEVuAwk",
     "start_utc": "2026-12-04T10:58Z",
@@ -22656,69 +22726,11 @@
     "projects_stepped": 1,
     "next_work": [],
     "discovery_room": false
-   },
-   {
-    "run": "cse_014eaiSbZUysV62TazL365Ja",
-    "start_utc": "2026-12-02T18:27Z",
-    "end_utc": "2026-12-02T18:28Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: PJ08 follow-up text for Niles Senior Center (em-1204v) and frontier F91 (drop); stopped: usage-reserve; resume: reserve room (03 Dec 00:52Z) or sweep draft-review 20:12Z",
-    "done": 0,
-    "changed": 2,
-    "tasks": "project:PJ08 step; explore frontier:F91 drop",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-02T20:12Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 3.9,
-    "budget_used_hours_7d": 15.4,
-    "productive_min": 2,
-    "deliverables": [
-     "project:PJ08 build"
-    ],
-    "stop_reason": "usage-reserve",
-    "considered": "PJ08 (due): step done, Northfield Township site refuses curl (403), left for the next session. Frontier F91: drop, nothing to apply. Plan build lane due: not started, a build needs 75 minutes and the 24-hour usage stood at 3.9 of 4.3 hours. Monitor not due (last 17:13Z); GSC read 25 Nov already recorded; package cut done today (next 03 Dec 05:00Z); sweep draft-review due 20:12Z.",
-    "resume_when": "sweep draft-review at 20:12Z, or the usage reserve gaining room (03 Dec 00:52Z), then the build-lane planning pass",
-    "sweep_due_left": [],
-    "sessions_24h": 17,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 1,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f91"
-     ],
-     "open_left": 3
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "next_work": [
-     "planning: build"
-    ],
-    "discovery_room": false
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T11:03Z",
-   "eligible_now": 1,
+   "written_utc": "2026-12-04T11:22Z",
+   "eligible_now": 2,
    "next_due": [
     {
      "utc": "2026-12-04T15:00Z",
@@ -22779,7 +22791,7 @@
    "merged_utc": "2026-12-04T09:47Z",
    "merge_sha": "209f38e60"
   },
-  "next_discovery": "Next: another study block (learning hours have room); 15:00Z ACQ-076/ACQ-514 recheck and project step; 15:41Z monitor. Waiting on Joseph: decision A (Westminster Place phone number) and L02a (reply time on the tour form).",
+  "next_discovery": "Next: 5 Dec 05:00Z package cut (PRs #185 home sources box and #186 life plan 14-day illustration, both reader-verified, plus #181-#184); 5 Dec 06:00Z ACQ-609; 15:00Z ACQ-076/ACQ-514 recheck and project step; 15:41Z monitor. Waiting on Joseph: decision A (Westminster Place phone number), L02a (reply time), citation hosts (alz.org, hud.gov/consumerfinance.gov, ageoptions.org, progresscil.org, ilhousingsearch.org, legalaidchicago.org).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -25122,15 +25134,15 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after an empty conclusion discovery rests 12 hours, doubling to 96.",
    "last_conclusion": {
-    "utc": "2026-12-04T10:31Z",
-    "run": "cse_014eaiSdne45nSD6uQnwoEYS",
+    "utc": "2026-12-04T11:22Z",
+    "run": "cse_014eaiScnpCojct6EnJRuXbJ",
     "explorations": 6,
     "avenue_classes": [
      "frontier"
     ],
-    "tasks_added": 0,
-    "skipped": "budget and exhausted avenues: about 14 of 18 worker hours used in 24h, and the last 24h already recorded 145+ frontier answers plus needs, channels and search avenues with almost no tasks added; two …",
-    "rest_hours": 12
+    "tasks_added": 2,
+    "skipped": "No applicable avenue today: channels (referrer email and roster prep held by ready_stock_hold with 32 drafts ready; care-manager, elder-law and home-care classes at their no-reply limit), search (4 D…",
+    "rest_hours": 0
    }
   },
   "package": {
