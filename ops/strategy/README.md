@@ -233,3 +233,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F592 Ramit Sethi, emailing busy people: act. Disclosure restored in five follow-ups; 'no reply needed' split.
 - F593 BrightLocal local links: drop. Every free tactic is already running, prepared, or has nothing to act on yet.
 - F594 Ahrefs search traffic: watch. Every click so far is from narrow Illinois program pages on page one; national contested pages sit at 32-51 with 0 clicks. Build ranking change handed to the strategy review.
+- F595 local CPAs and planners: drop (extends F287; no local firm publishes elder-care content or a resource list).

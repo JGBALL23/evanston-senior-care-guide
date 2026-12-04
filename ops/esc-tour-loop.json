@@ -16417,7 +16417,7 @@
    "holder": "cse_014eaiSbXE3pjCqhHDVqXzMw",
    "utc": "2026-12-04T01:52Z",
    "since_utc": "2026-12-04T01:46Z",
-   "productive_min": 5
+   "productive_min": 6
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -22507,6 +22507,17 @@
     {
      "utc": "2026-12-04T01:52Z",
      "run": "cse_014eaiSbXE3pjCqhHDVqXzMw",
+     "key": "frontier-f595",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "4 Dec 2026: read F287 (planners, 3 Dec) and one web search for Evanston CPA firms on elder care and tax: no North Shore CPA or planner publishes elder-care content or a resource list; ranking pages are national firm blogs and journals. A cold request class is barred by P5. Drop; reopen if a local firm publishes such a…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-04T01:52Z",
+     "run": "cse_014eaiSbXE3pjCqhHDVqXzMw",
      "key": "frontier-f594",
      "avenue": "frontier",
      "lane": null,
@@ -24132,17 +24143,6 @@
      "candidates": 0,
      "added": 0,
      "result": "3 Dec 2026: no readable primary source: Leventhal, Singer and Jones (1965, JPSP 2(1):20-29) has no free abstract or copy (Scilit: no abstract); Ross and Nisbett's 'The Person and the Situation' only as paid e-book or library records (TOC lists 'Channel Factors'). Second-hand summaries not used. Plain check: all ready …",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T19:41Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f453",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "3 Dec 2026: read namiccns.org home, Communities We Serve (Skokie HQ; serves Evanston and 18 other towns; partnering via a named program director, not recorded) and Housing Resources (curl). Its 'Senior Counseling & Support Services' local list returned an empty page to curl and a bot-verification page to the browser; …",
      "verdict": "watch"
     }
    ],
@@ -35145,9 +35145,14 @@
      "evidence": "PJ08 class limits stand at three for care managers, elder law and home care (ops/research/pj08-north-shore-pool-2026-12-04b.md); financial planners and CPAs appear in no proposal (grep 'CPA' 4 Dec 2026: 0).",
      "output": "A list of organizations with a published general route and fit, or a drop with the reason.",
      "why": "PJ08 needs 100 referrers; families paying for care often consult a planner or accountant first.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T01:48Z",
-     "added_by": "cse_014eaiSbXE3pjCqhHDVqXzMw"
+     "added_by": "cse_014eaiSbXE3pjCqhHDVqXzMw",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T01:52Z",
+     "run": "cse_014eaiSbXE3pjCqhHDVqXzMw",
+     "added": 0,
+     "result": "4 Dec 2026: read F287 (planners, 3 Dec) and one web search for Evanston CPA firms on elder care and tax: no North Shore CPA or planner publishes elder-care content or a resource list; ranking pages are national firm blogs and journals. A cold request class is barred by P5. Drop; reopen if a local firm publishes such a page. Note F595-local-cpas-planners.md."
     },
     {
      "id": "F596",
