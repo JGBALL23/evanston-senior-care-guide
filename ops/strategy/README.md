@@ -237,3 +237,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F596 North Shore YMCAs: act. NSYMCA Senior Resources list; proposal em-1208y (planner).
 - F597 Atria answer path: watch. Atria's pages refused (403; browser route refused by a permission check).
 - F598 Hormozi lead getters (Affiliate Black Book): act. Partners get ready-to-paste words; bulletin line with tag bu-1204e added to em-1204e.
+- F599 A Place for Mom Medicare answer path: watch. Our page already answers first; a 'How much does Medicare pay for assisted living?' heading waits until #167 has been live 28 days.
