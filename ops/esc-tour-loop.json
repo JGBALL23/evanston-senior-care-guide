@@ -16248,10 +16248,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T15:31Z",
-  "event": "Make controller: completion of cse_014eaiSbXrm7R7kpp6GWz39p",
-  "picked": "none; frontier F855 drop, F856 watch, F857 watch, F858 watch, F859 drop, F334 drop",
-  "why": "Worked: 13 partner sends of 4 Dec inspected as sent, no bounce or reply (F855, F859); 3 studies applied or parked to keep close tests readable (F856-F858); F334 clean; stopped: no-worthwhile-work; resume: sweeps 18:02Z"
+  "utc": "2026-12-04T17:03Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "picked": "none (frontier F860-F865)",
+  "why": "Worked: refilled six frontier questions and answered all six (F864 watch: title change held for PJ01's ~9 Dec read; F860, F862, F865 drop; F861, F863 watch, sources unreadable); stopped: no-worthwhile-work; resume: sweeps 18:02Z"
  },
  "last_verified_action": "ACQ-514 done 2026-12-04T14:57Z: Added one bullet to the by-situation block in ops/proposals/for-professionals-by-situation.md for the rehab-to-long-stay transition: 'Rehab is ending and the f…",
  "last_stop": {
@@ -17178,15 +17178,74 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeNTo7mbYE4rABvdnf",
-   "utc": "2026-12-04T17:03Z",
-   "since_utc": "2026-12-04T16:57Z",
-   "productive_min": 4
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-04T15:00Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeNTo7mbYE4rABvdnf",
+    "start_utc": "2026-12-04T16:57Z",
+    "end_utc": "2026-12-04T17:03Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: refilled six frontier questions and answered all six (F864 watch: title change held for PJ01's ~9 Dec read; F860, F862, F865 drop; F861, F863 watch, sources unreadable); stopped: no-worthwhile-work; resume: sweeps 18:02Z",
+    "done": 0,
+    "changed": 7,
+    "tasks": "none (frontier F860-F865)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T18:02Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 15.8,
+    "budget_used_hours_7d": 23.1,
+    "productive_min": 4,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Ready tasks: none. Monitor not due (15:00Z); Make Search Console read of 2 Dec already recorded. Plan not due (cooldown to 18:04Z); no sweep angle due (publish-ready 18:02Z, asset-gaps 18:03Z, draft-review 19:50Z). Backlog fallback resting until 23:31Z. Projects: none due (PJ01 waits for ~9 Dec read). Package: cut done today, next 5 Dec 05:00Z. Inspection rota current (inspect-log 4 Dec). Frontier: refilled F860-F865 and answered all six; The Knot browser fetch refused by a permission check (not retried). Event waits ACQ-396/484/513/516/517/520/598 unchanged, no new owner_decisions.",
+    "resume_when": "sweep angles publish-ready 18:02Z and asset-gaps 18:03Z; planner cooldown ends 18:04Z",
+    "sweep_due_left": [],
+    "sessions_24h": 63,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 6,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f861",
+      "frontier-f863",
+      "frontier-f865",
+      "frontier-f862",
+      "frontier-f860",
+      "frontier-f864"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSf9FpfkjLajgk2jQZM",
     "start_utc": "2026-12-04T15:09Z",
@@ -22667,68 +22726,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSce753Rmr1hbzy5jyE",
-    "start_utc": "2026-12-03T01:42Z",
-    "end_utc": "2026-12-03T01:43Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: SC3 scout run on the 2 Dec Search Console read, 0 new candidates; stopped: no-worthwhile-work; resume: frontier question 04:44Z, package cut 05:00Z",
-    "done": 1,
-    "changed": 1,
-    "tasks": "ACQ-441 done",
-    "next": "no",
-    "wake_minutes": 157,
-    "next_due_utc": "2026-12-03T04:44Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.4,
-    "budget_used_hours_7d": 15.0,
-    "productive_min": 0,
-    "deliverables": [
-     "verdict:opportunity_map/discovery/scouts[id=SC3]"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "SC3 scout due: worked (ACQ-441, 0 passed). ACQ-396 waiting on Joseph (alz.org host), no answer in owner_decisions. Monitor not due (last 17:13Z); Search Console read 2 Dec already recorded. Plan not due, no sweep angle due. Frontier: day's count reached (97 of 96 in 24h), next F130 at 04:44Z. Backlog fallback resting until 13:06Z after 3 Dec 01:05Z explorations. Projects: none due; project discovery not due. Inspection rota current (inspect-log 3 Dec). Package cut window opens 05:00Z.",
-    "resume_when": "frontier question F130 due 04:44Z; SC5 04:50Z; daily package cut 05:00Z; monitor 05:13Z",
-    "sweep_due_left": [],
-    "sessions_24h": 21,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 6
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T15:31Z",
-   "eligible_now": 0,
+   "written_utc": "2026-12-04T17:03Z",
+   "eligible_now": 1,
    "next_due": [
-    {
-     "utc": "2026-12-04T16:46Z",
-     "what": "usage reserve has room for discovery again"
-    },
     {
      "utc": "2026-12-04T18:02Z",
      "what": "sweep angle publish-ready"
@@ -22748,6 +22751,10 @@
     {
      "utc": "2026-12-04T23:31Z",
      "what": "backlog discovery"
+    },
+    {
+     "utc": "2026-12-05T03:00Z",
+     "what": "ACQ-444"
     }
    ]
   },
@@ -42330,5 +42337,5 @@
    ]
   }
  },
- "next_discovery": "Next: sweep angles publish-ready and asset-gaps at 18:02Z, planner cooldown ends 18:04Z, draft-review 19:50Z, backlog discovery 23:31Z, package cut 5 Dec 05:00Z, fb-nsh-1203 visibility check 5 Dec 15:13Z; replies to the 13 sends of 4 Dec counted from 8 Dec. Learning room for 4 Dec used (16.1 of 16 h). Waiting on Joseph: decision A (Westminster Place phone number) and the ONLY YOU items."
+ "next_discovery": "Next: sweep angles publish-ready and asset-gaps at 18:02Z, planner cooldown ends 18:04Z, draft-review 19:50Z, backlog discovery 23:31Z, package cut 5 Dec 05:00Z; PJ01's Medicare page waits for the ~9 Dec Search Console read (F864 holds a 'cover' title candidate for it). Learning room for 4 Dec nearly used (15.7 of 16 h). Waiting on Joseph: decision A (Westminster Place phone number) and the ONLY YOU items."
 }
