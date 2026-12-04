@@ -296,27 +296,6 @@
    "found_utc": "2026-12-02T06:37Z"
   },
   {
-   "id": "ACQ-422",
-   "task": "Add one sourced paragraph to the live guide hospital-discharge-not-safe-to-go-home, section 'If the next step is a nursing home or rehab': per CMS QSO-25-24-Hospitals (5 Sep 2025), Appendix A A-0813/A-0814, §482.43(d)(1)-(2): the hospital must include in the discharge plan a list of Medicare-participating HHAs, SNFs, IRFs or LTCHs (for a SNF in the area the patient requests), must inform the patient or representative of their freedom to choose and must not limit the qualified providers; if the preference cannot be arranged it must explain why; plan members are told to verify the network. Quote the regulation text exactly, keep its scope (hospital, Medicare-participating providers, managed care line for plan members); new SRC entry for the cms.gov memo; review PR against main in a live-page slot, reader-checked ALSO in the same commit (added 3 Dec 2026, F197; one round per page): where the guide mentions observation status, one sourced sentence from the CMS MOON fact sheet (cms.gov/newsroom/fact-sheets/medicare-outpatient-observation-notice-moon, read 3 Dec 2026): hospitals must give the Medicare Outpatient Observation Notice to people 'receiving observation services as outpatients for more than 24 hours', 'no later than 36 hours after observation services are initiated or, if sooner, upon release', with an oral explanation.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "improve:discharge-list-and-choice",
-   "priority": 2,
-   "evidence": "ops/strategy/F86-cms-discharge-list-and-choice.md: https://www.cms.gov/files/document/qso-25-24-hospitals-original-release-date-2025-09-05.pdf read 2 Dec 2026 (A-0813, A-0814); live guide has no list/choice line (F77 watch). Search Console 25 Nov read: discharge-stage and nursing-home Medicare queries dominate impressions (does-medicare-pay-for-senior-care 781 impressions).; CMS MOON fact sheet read 3 Dec 2026 (F197)",
-   "expected_tour_acquisition_value": "families at hospital discharge learn they may choose the place and the area, which is the moment a nearby community is named; keeps the decision-stage reader on the guide that leads to the tour path",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with the paragraph and the SRC entry, build and every suite pass, quotations FOUND, reader check verified, number in the lane's open_prs; reviewed date set per LIBRARY DATE",
-   "status": "ready",
-   "not_before_utc": "2026-12-04T06:00Z",
-   "note": "3 Dec 2026: moved to keep three live-page improvements per Chicago day (3 Dec: ACQ-417, 418, 419; 4 Dec also holds 420, 421).",
-   "score": 4.0,
-   "found_utc": "2026-12-02T07:13Z"
-  },
-  {
    "id": "ACQ-423",
    "task": "Add one sourced paragraph to the live guide does-medicare-pay-for-senior-care (section 'What Medicare still pays for if your parent lives in assisted living' or beside it): Medicare & You 2027 (CMS 10050) p. 37 'Caregiver training services' (Part B covers training for a family or unpaid caregiver when the provider finds it appropriate for the treatment plan; sessions without the patient present, in person or telehealth; 20% of the Medicare-approved amount, Part B deductible applies) and p. 39 GUIDE dementia model line (participating providers only). Quote exactly, keep scope; new SRC entry for the handbook; review PR against main in a live-page slot, reader-checked",
    "workstream": "search",
@@ -514,11 +493,11 @@
    "effort": 1,
    "executor": "worker (research and preparation only)",
    "done_when": "review PR against main with the line, build and every suite pass, quotation checker FOUND, reader check verified, number in the lane's open_prs",
-   "not_before_utc": "2026-12-04T06:00Z",
+   "not_before_utc": "2026-12-05T06:00Z",
    "score": 8.0,
-   "status": "ready",
+   "status": "waiting_on_data",
    "found_utc": "2026-12-03T06:34Z",
-   "note": "3 Dec 2026: today's three live-page slots are used (ACQ-417, ACQ-418, ACQ-419); this takes a 4 Dec slot."
+   "note": "4 Dec 2026 (cse_014eaiSeWDNF54YnvzpCaLdm): the Chicago day 4 Dec live-page slots are used (ACQ-420 #177, ACQ-421 #178, ACQ-422 #179); this takes a 5 Dec slot."
   },
   {
    "id": "ACQ-465",
@@ -535,11 +514,11 @@
    "effort": 1,
    "executor": "worker (research and preparation only)",
    "done_when": "review PR against main with the sentence, build and every suite pass, quotation checker FOUND, reader check verified, number in the lane's open_prs",
-   "not_before_utc": "2026-12-04T06:00Z",
+   "not_before_utc": "2026-12-05T06:00Z",
    "score": 4.0,
-   "status": "ready",
+   "status": "waiting_on_data",
    "found_utc": "2026-12-03T06:35Z",
-   "note": "3 Dec 2026: today's three live-page slots are used (ACQ-417, ACQ-418, ACQ-419); this takes a 4 Dec slot."
+   "note": "4 Dec 2026 (cse_014eaiSeWDNF54YnvzpCaLdm): the Chicago day 4 Dec live-page slots are used (ACQ-420 #177, ACQ-421 #178, ACQ-422 #179); this takes a 5 Dec slot."
   },
   {
    "id": "ACQ-468",
@@ -577,11 +556,12 @@
    "priority": 2,
    "executor": "worker (research and preparation only)",
    "done_when": "a review PR against main with the paragraph, build and every suite passing, quotation checker FOUND on evanston-who-to-call, and 'Corrections verified' from an independent reader in ops/reviews/live/evanston-who-to-call.md; or a verdict with the reason (for example the City pages changed)",
-   "not_before_utc": "2026-12-04T06:00Z",
-   "status": "ready",
+   "not_before_utc": "2026-12-05T06:00Z",
+   "status": "waiting_on_data",
    "not_before": "the next Chicago day (3 Dec's three live-page changes are used: #160, #161, #162, #164) and after PR #161, which edits the same page, has merged or closed",
    "score": 6.0,
-   "found_utc": "2026-12-03T08:43Z"
+   "found_utc": "2026-12-03T08:43Z",
+   "note": "4 Dec 2026 (cse_014eaiSeWDNF54YnvzpCaLdm): the Chicago day 4 Dec live-page slots are used (ACQ-420 #177, ACQ-421 #178, ACQ-422 #179); this takes a 5 Dec slot."
   },
   {
    "id": "ACQ-484",
@@ -806,11 +786,11 @@
    "priority": 2,
    "executor": "worker (research and preparation only)",
    "done_when": "review PR against main open with the checklist block and the who-to-call sentence on that guide only, build and every suite pass, quotation checker clean on the slug, the added sentence verified by an independent reader, PR number in planner/lanes[id=conversion]/open_prs",
-   "not_before_utc": "2026-12-04T06:00Z",
+   "not_before_utc": "2026-12-05T06:00Z",
    "score": 12.0,
-   "status": "ready",
+   "status": "waiting_on_data",
    "found_utc": "2026-12-03T16:51Z",
-   "note": "3 Dec 17:05Z (cse_014eaiSaVizBaax8PrpdAzmH): was status ready with a future not_before_utc, so status counted it as eligible and every close reported next yes for work no session may start before 4 Dec 06:00Z (the Chicago day's 3 live-page improvements were used). Held as waiting_on_data until then; recheck_due makes it ready."
+   "note": "4 Dec 2026 (cse_014eaiSeWDNF54YnvzpCaLdm): the Chicago day 4 Dec live-page slots are used (ACQ-420 #177, ACQ-421 #178, ACQ-422 #179); this takes a 5 Dec slot."
   },
   {
    "id": "ACQ-503",
@@ -1043,9 +1023,10 @@
    "priority": 3,
    "not_before_utc": "2026-12-04T06:00Z",
    "score": 3.0,
-   "status": "ready",
+   "status": "waiting_on_owner",
    "found_utc": "2026-12-03T20:36Z",
-   "note": "starts from current main after #170 (who-to-call printable link) merges or closes; never stacked on it"
+   "note": "4 Dec 2026 (cse_014eaiSeWDNF54YnvzpCaLdm): #170 still open, so not started (never stacked on it).",
+   "waiting_for": "PR #170 (who-to-call printable link) merged or closed; then start from current main"
   },
   {
    "id": "ACQ-526",
@@ -1108,6 +1089,24 @@
    "found_utc": "2026-12-04T05:37Z",
    "not_before_utc": "2026-12-11T15:00Z",
    "note": "waits for #177 to merge (one change to an element at a time)"
+  },
+  {
+   "id": "ACQ-588",
+   "task": "Verify the sentences commit c29d703 on claude/medicaid-ltc-apply-house-renewal added to the live guide illinois-medicaid-long-term-care (ACQ-421 with ACQ-468)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-medicaid-long-term-care:c29d703",
+   "priority": 1,
+   "evidence": "commit c29d703 on claude/medicaid-ltc-apply-house-renewal (ACQ-421, cse_014eaiSeWDNF54YnvzpCaLdm)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-04T05:48Z"
   }
  ],
  "completed": [
@@ -15636,6 +15635,64 @@
    },
    "done_utc": "2026-12-04T05:37Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-589",
+   "task": "Verify the sentences commit 2de33e0 on claude/discharge-choice-list-moon added to the live guide hospital-discharge-not-safe-to-go-home (ACQ-422)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:hospital-discharge-not-safe-to-go-home:2de33e0",
+   "priority": 1,
+   "evidence": "commit 2de33e0 on claude/discharge-choice-list-moon (ACQ-422, cse_014eaiSeWDNF54YnvzpCaLdm)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-04T05:51Z",
+   "result": "Independent reader agents checked 2de33e0 (reopened: 2 scope defects, 1 fact) and then 6ca0917 (Corrections verified). Lines and 'Reader: agent in cse_014eaiSeWDNF54YnvzpCaLdm' in ops/reviews/live/hospital-discharge-not-safe-to-go-home.md.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/hospital-discharge-not-safe-to-go-home.md (6ca0917, PR #179)"
+   },
+   "done_utc": "2026-12-04T05:59Z"
+  },
+  {
+   "id": "ACQ-422",
+   "task": "Add one sourced paragraph to the live guide hospital-discharge-not-safe-to-go-home, section 'If the next step is a nursing home or rehab': per CMS QSO-25-24-Hospitals (5 Sep 2025), Appendix A A-0813/A-0814, §482.43(d)(1)-(2): the hospital must include in the discharge plan a list of Medicare-participating HHAs, SNFs, IRFs or LTCHs (for a SNF in the area the patient requests), must inform the patient or representative of their freedom to choose and must not limit the qualified providers; if the preference cannot be arranged it must explain why; plan members are told to verify the network. Quote the regulation text exactly, keep its scope (hospital, Medicare-participating providers, managed care line for plan members); new SRC entry for the cms.gov memo; review PR against main in a live-page slot, reader-checked ALSO in the same commit (added 3 Dec 2026, F197; one round per page): where the guide mentions observation status, one sourced sentence from the CMS MOON fact sheet (cms.gov/newsroom/fact-sheets/medicare-outpatient-observation-notice-moon, read 3 Dec 2026): hospitals must give the Medicare Outpatient Observation Notice to people 'receiving observation services as outpatients for more than 24 hours', 'no later than 36 hours after observation services are initiated or, if sooner, upon release', with an oral explanation.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "improve:discharge-list-and-choice",
+   "priority": 2,
+   "evidence": "ops/strategy/F86-cms-discharge-list-and-choice.md: https://www.cms.gov/files/document/qso-25-24-hospitals-original-release-date-2025-09-05.pdf read 2 Dec 2026 (A-0813, A-0814); live guide has no list/choice line (F77 watch). Search Console 25 Nov read: discharge-stage and nursing-home Medicare queries dominate impressions (does-medicare-pay-for-senior-care 781 impressions).; CMS MOON fact sheet read 3 Dec 2026 (F197)",
+   "expected_tour_acquisition_value": "families at hospital discharge learn they may choose the place and the area, which is the moment a nearby community is named; keeps the decision-stage reader on the guide that leads to the tour path",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the paragraph and the SRC entry, build and every suite pass, quotations FOUND, reader check verified, number in the lane's open_prs; reviewed date set per LIBRARY DATE",
+   "status": "done",
+   "not_before_utc": "2026-12-04T06:00Z",
+   "note": "3 Dec 2026: moved to keep three live-page improvements per Chicago day (3 Dec: ACQ-417, 418, 419; 4 Dec also holds 420, 421).",
+   "score": 4.0,
+   "found_utc": "2026-12-02T07:13Z",
+   "result": "Live guide hospital-discharge-not-safe-to-go-home: added the 42 CFR 482.43(d) list and freedom-of-choice paragraph (CMS QSO-25-24-Hospitals, 5 Sep 2025, A-0812 to A-0815), scoped to the four moves it covers and saying plainly it does not cover custodial nursing home care, assisted living or home without home health; and the MOON observation notice (CMS fact sheet). Reader round 1 found 2 scope defects and 1 fact (memo went to state survey agencies); all fixed with 5 recommended additions in 6ca0917; round 2: Corrections verified. Review PR #179 against main; reviewed date unchanged (2026-11-26).",
+   "verdicts": "Corrections verified 2026-12-04, agent in cse_014eaiSeWDNF54YnvzpCaLdm",
+   "sources": [
+    "https://www.cms.gov/files/document/qso-25-24-hospitals-original-release-date-2025-09-05.pdf",
+    "https://www.cms.gov/newsroom/fact-sheets/medicare-outpatient-observation-notice-moon"
+   ],
+   "lesson": "A hospital rule that sounds universal (freedom of choice) is limited by its own trigger paragraph (482.43(d) moves only); say what it does not cover.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#179"
+   },
+   "done_utc": "2026-12-04T05:59Z",
+   "minutes": 10
   }
  ],
  "blocked": [],
@@ -15646,7 +15703,7 @@
   "picked": "ACQ-502 done, ACQ-420 done, ACQ-586 done, ACQ-587 waiting_on_data; ACQ-420/421/422/464/465/468/478/501/502/524 rechecked to ready",
   "why": "Worked: review PRs #176 (Medicare hub links) and #177 (VA priorities line, reader-verified) added to package #168 in a second cut; stopped: context-full; resume: next session takes 8 ready live-page tasks"
  },
- "last_verified_action": "ACQ-420 done 2026-12-04T05:37Z: Review PR #177 against main (claude/va-what-matters, d577b58): one paragraph in 'How to apply' of va-nursing-home-and-respite-care pointing families to VA's Pa…",
+ "last_verified_action": "ACQ-422 done 2026-12-04T05:59Z: Live guide hospital-discharge-not-safe-to-go-home: added the 42 CFR 482.43(d) list and freedom-of-choice paragraph (CMS QSO-25-24-Hospitals, 5 Sep 2025, A-0812…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -16563,8 +16620,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeWDNF54YnvzpCaLdm",
-   "utc": "2026-12-04T05:40Z",
-   "since_utc": "2026-12-04T05:40Z"
+   "utc": "2026-12-04T05:59Z",
+   "since_utc": "2026-12-04T05:40Z",
+   "deliverables": [
+    "verification:ops/reviews/live/hospital-discharge-not-safe-to-go-home.md (6ca0917, PR #179)",
+    "pr:#179"
+   ],
+   "productive_min": 10
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
@@ -22235,9 +22297,11 @@
      167,
      175,
      176,
-     177
+     177,
+     178,
+     179
     ],
-    "owner_open": 4,
+    "owner_open": 6,
     "cooldown_until_utc": "2026-12-05T09:18Z",
     "last_planned_utc": "2026-12-03T09:18Z",
     "last_plan_result": "3 Dec: read the 2 Dec Search Console rows (queries, pages), main and package #159 _dist titles, descriptions and inbound links to the local pages. Passed earlier this session: Medicare guide -> /assisted-living-evanston/ (ACQ-483, PR #165). Failed: a nursing-homes-evanston link from the Medicare gu…"
