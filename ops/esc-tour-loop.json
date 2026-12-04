@@ -16124,10 +16124,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T10:49Z",
-  "event": "Make controller: completion of cse_014eaiSdeccYrbwzQERki5ME",
-  "picked": "none (no ready tasks); frontier F797 watch, F798 drop, F799 watch, F800 drop (duplicate of F29/F67), F801 drop, F802 watch",
-  "why": "Worked: six study blocks F797-F802 (3 watch, 3 drop), map item D-medicare-home-health (69 CMS-certified agencies, held to 11 Dec); stopped: no-worthwhile-work; resume: monitor 15:41Z, ACQ-076/ACQ-514 and a project step at 15:00Z"
+  "utc": "2026-12-04T10:57Z",
+  "event": "Make controller: completion of cse_014eaiSdc1qQ4ypcwpT98tdh",
+  "picked": "none",
+  "why": "Worked: six study blocks F803-F808 (5 drop, 1 watch), no task passed; stopped: no-worthwhile-work; resume: F334/F548 inspections due 12:00Z and 15:30Z"
  },
  "last_verified_action": "ACQ-596 done 2026-12-04T10:25Z: Review PR #183 (claude/independent-living-drawbacks, head 5240468, from main 209f38e which already holds #175): new section 'The drawbacks, stated plainly' on …",
  "last_stop": {
@@ -17054,15 +17054,74 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSajSVHPuaCVr78LWmq",
-   "utc": "2026-12-04T10:57Z",
-   "since_utc": "2026-12-04T10:50Z",
-   "productive_min": 6
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSajSVHPuaCVr78LWmq",
+    "start_utc": "2026-12-04T10:50Z",
+    "end_utc": "2026-12-04T10:57Z",
+    "launch": "completion of cse_014eaiSdc1qQ4ypcwpT98tdh",
+    "outcome": "Worked: six study blocks F803-F808 (5 drop, 1 watch), no task passed; stopped: no-worthwhile-work; resume: F334/F548 inspections due 12:00Z and 15:30Z",
+    "done": 0,
+    "changed": 7,
+    "tasks": "none",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T15:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 14.0,
+    "budget_used_hours_7d": 22.5,
+    "productive_min": 6,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Ready tasks: none. Package: cut today, done. Projects: none due (PJ06 15:00Z, PJ08 5 Dec). Plan, sweep, fallback: not due (fallback rests to 22:31Z; sweeps 18:02Z). Frontier refill: opened and answered F803 Probus (none near, drop), F804 Girard (already applied as F367/F575, drop), F805 bridge clubs (no route, drop), F806 fraternal lodges (temples sold, drop), F807 Solis local SEO (403, watch), F808 senior rental buildings (covered by F772/F773/F122, drop). Email and roster work held by growth.json ready_stock_hold (32 ready drafts unsent). Drafts pushes barred 10:45-13:15Z.",
+    "resume_when": "F548 inspection of new guides after publish (12:00Z), F334 post links (15:30Z), ACQ-076/ACQ-514 and PJ06 at 15:00Z, monitor 15:41Z",
+    "sweep_due_left": [],
+    "sessions_24h": 56,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 6,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f808",
+      "frontier-f807",
+      "frontier-f806",
+      "frontier-f805",
+      "frontier-f804",
+      "frontier-f803"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdc1qQ4ypcwpT98tdh",
     "start_utc": "2026-12-04T10:41Z",
@@ -22541,62 +22600,10 @@
     "projects_stepped": 3,
     "next_work": [],
     "discovery_room": false
-   },
-   {
-    "run": "cse_014eaiSaeEiF4fh8Ew5M5mDn",
-    "start_utc": "2026-12-02T09:16Z",
-    "end_utc": "2026-12-02T09:19Z",
-    "launch": "completion of cse_014eaiSc1YtBBBrZB8G2Zyhs",
-    "outcome": "Worked: demand lane planned, 1 topic added to DEMAND.md Open on drafts (selling a parent's house to pay for care, e13ac4e); stopped: usage-reserve; resume: 10:12Z when the reserve has room for discovery",
-    "done": 1,
-    "changed": 3,
-    "tasks": "ACQ-429 done",
-    "next": "no",
-    "wake_minutes": 30,
-    "next_due_utc": "2026-12-02T10:04Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 6.3,
-    "budget_used_hours_7d": 16.4,
-    "productive_min": 0,
-    "deliverables": [
-     "demand_topic:drafts e13ac4e"
-    ],
-    "stop_reason": "usage-reserve",
-    "considered": "demand: planned twice (+1, then +0, cooling until 2026-12-03T09:18Z); frontier F90-F94 and backlog fallback: no room under the usage reserve (100 frontier answers in 24h, 6.3 of 8 worker hours) until 10:12Z; package: cut today, next 2026-12-03T05:00Z; monitor: next 15:28Z; inspect rota: no row past its interval (weekly and monthly rows checked 1 Dec, replies 2 Dec); projects: none due until 12:00Z; ACQ-396 waits on owner",
-    "resume_when": "2026-12-02T10:12Z usage reserve room for discovery (frontier F90 next); 12:00Z project step; 15:28Z monitor",
-    "sweep_due_left": [],
-    "sessions_24h": 31,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 5
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": false
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T10:49Z",
+   "written_utc": "2026-12-04T10:57Z",
    "eligible_now": 1,
    "next_due": [
     {
@@ -41212,5 +41219,5 @@
    ]
   }
  },
- "next_discovery": "Next due: ACQ-076, ACQ-514 and a project step at 15:00Z; monitor 15:41Z; sweeps publish-ready and asset-gaps at 18:02Z; package cut 5 Dec 05:00Z. Referrer prep waits on ready_stock_hold (11 Dec); D-medicare-home-health holds 69 CMS-listed agencies for then."
+ "next_discovery": "Next due: F548 new-guide inspection 12:00Z, ACQ-076, ACQ-514 and project PJ06 at 15:00Z, F334 post links 15:30Z, monitor 15:41Z, sweeps 18:02Z, package cut 5 Dec 05:00Z. Referrer email prep waits on ready_stock_hold (32 drafts unsent by the operator; lifts below 15 or 11 Dec); decision A (Westminster Place phone number) waits on Joseph."
 }

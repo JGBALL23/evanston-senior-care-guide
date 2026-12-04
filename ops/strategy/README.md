@@ -339,3 +339,9 @@ F798-one-medical-path.md
 F799-ries-positioning.md
 F801-nut-graf.md
 F802-home-health-agency-roster.md
+F803-probus-clubs.md
+F804-girard-law-of-250.md
+F805-bridge-clubs.md
+F806-fraternal-lodges.md
+F807-solis-local-seo.md
+F808-senior-rental-buildings.md
