@@ -17037,6 +17037,14 @@
     "status": "watch",
     "note": "2026-12-04 (frontier F894): griefshare.org pages answer 403; no host page read. Reopens when readable or when a care-ministry congregation in growth.json publishes a series. ops/strategy/F894-griefshare-hosts.md",
     "checked_utc": "2026-12-04T19:45Z"
+   },
+   {
+    "id": "D-stephen-ministry",
+    "lane": "partnerships",
+    "class": "Stephen Ministry congregations in Evanston and the North Shore (lay care ministers trained for long-term care and community resources)",
+    "status": "watch",
+    "note": "2026-12-04 (frontier F902): stephenministries.org training list includes long-term care, aging and community-resources modules; one Evanston congregation lists Stephen Ministry (Episcopal asset map). Blocked by growth.json ready_stock_hold; reopens when ready drafts fall below 15 or on 11 Dec 2026: one proposal through the operator. ops/strategy/F902-stephen-ministry.md",
+    "checked_utc": "2026-12-04T20:05Z"
    }
   ],
   "channel_yield": [
@@ -17358,12 +17366,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd1TDdDTmoGaxNTKFB",
-   "utc": "2026-12-04T19:34Z",
+   "utc": "2026-12-04T19:39Z",
    "since_utc": "2026-12-04T19:34Z",
-   "current": {
-    "what": "plan:publish",
-    "since_utc": "2026-12-04T19:34Z"
-   }
+   "productive_min": 4
   },
   "monitor": {
    "last_utc": "2026-12-04T15:00Z"
@@ -23452,6 +23457,39 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T19:39Z",
+     "run": "cse_014eaiSd1TDdDTmoGaxNTKFB",
+     "key": "frontier-f902",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "4 Dec 2026: stephenministries.org What Is a Stephen Minister and Stephen Minister Training (modules on long-term care, aging and community resources); episcopalassetmap.org St. Matthew's Evanston lists Stephen Ministry. New referrer class recorded as map item D-stephen-ministry (watch). No proposal: growth.json ready_…",
+     "verdict": "watch"
+    },
+    {
+     "utc": "2026-12-04T19:38Z",
+     "run": "cse_014eaiSd1TDdDTmoGaxNTKFB",
+     "key": "frontier-f901",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "4 Dec 2026: nationalmssociety.org MS Navigator and home-care-housing-guide pages return 200 but render by script (no text via curl or web fetch); old housing and chapter paths 404. Housing help appears to run through navigators, not a public link list. Watch: reopens when the housing guide is readable or an MS and sen…",
+     "verdict": "watch"
+    },
+    {
+     "utc": "2026-12-04T19:38Z",
+     "run": "cse_014eaiSd1TDdDTmoGaxNTKFB",
+     "key": "frontier-f900",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "4 Dec 2026: read hearingloss.org chapter finder, halab.northwestern.edu hearing-loss-support, hlaa-cns.org home, Additional Resources, Local Support, Past Programs. Chapter lists only hearing organizations and runs hearing programs; it meets at North Shore Senior Center, already on growth.json. Drop; reopen if a heari…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-04T19:33Z",
      "run": "cse_014eaiScTLRi5nHMUKXiURaY",
      "key": "frontier-f899",
@@ -25065,39 +25103,6 @@
      "added": 0,
      "result": "HUD housing counselor search within 12 miles of Evanston (data.hud.gov, read 4 Dec 2026): 19 agencies, 4 with reverse mortgage counseling. Open Communities (Evanston) is already covered by a shipped draft; HODC Skokie drop (no web or email), NHS Chicago and credit.org drop (no North Shore reach), Center of Concern wat…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T09:12Z",
-     "run": "cse_014eaiSdEAgpvzvt7fkU2N7n",
-     "key": "frontier-f755",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "ABCD asset mapping (IMLS/ABCD Institute association tools and user guide, read 4 Dec 2026): word of mouth runs through resident associations, but the method starts with resident conversations (not ours) and the Evanston Public Library community organizations directory now returns 'no longer exists'. Watch: reopens wit…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T09:11Z",
-     "run": "cse_014eaiSdEAgpvzvt7fkU2N7n",
-     "key": "frontier-f757",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Meadows, Leverage Points (donellameadows.org, read 4 Dec 2026). Ready stock 32 email drafts and 20 post texts vs about 5 sends a day; more drafts push #11 the wrong way. Applied: growth.json limits ready_stock_hold (no new drafts while ready >= 15, to 11 Dec) and a log line for the supervising session. Note ops/strate…",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-04T09:06Z",
-     "run": "cse_014eaiSdn4qeNkLGg34qTqLA",
-     "key": "frontier-f754",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "IL-HPCO: statewide, families section and locator links, mailing address only; no local reach. Read 4 Dec 2026 on each organization's own pages; see ops/strategy/F749-hospice-homecare-referrers.md and the growth.json orgs entry.",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -41317,6 +41322,93 @@
      "run": "cse_014eaiScTLRi5nHMUKXiURaY",
      "added": 0,
      "result": "4 Dec 2026: influenceatwork.com Pre-Suasion page read (influence in the moment before; T.I.M.E.). Top page does-medicare-pay-for-senior-care (1239 impressions, 0 clicks, Make read 2 Dec) already puts the no-sign-up checklist right before the disclosed tour line; no clear fault, and the 30-visitor rule applies. Watch until 30 genuine visitors reach the checklist step. ops/strategy/F899-pre-suasion.md"
+    },
+    {
+     "id": "F900",
+     "priority": 3,
+     "lever": "reach: referrers in hearing-loss groups",
+     "question": "COMPANY: Hearing Loss Association of America (HLAA) chapters serving Chicago, Evanston and the North Shore: what do their own pages publish (meetings, resource lists, contact route), and is there one that lists outside resources for families an older member's care decision would touch?",
+     "evidence": "hearingloss.org chapter finder and the chapter pages it lists for Illinois; each chapter's own resource page.",
+     "output": "A map item verdict (act with a prepared handoff, watch with the rule, drop) or nothing with the reason.",
+     "why": "No note or question in 951 has studied hearing-loss support groups (audiology 0 notes, HLAA 0 questions), and hearing loss is common among people choosing senior living.",
+     "status": "explored",
+     "added_utc": "2026-12-04T19:37Z",
+     "added_by": "cse_014eaiSd1TDdDTmoGaxNTKFB",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T19:38Z",
+     "run": "cse_014eaiSd1TDdDTmoGaxNTKFB",
+     "added": 0,
+     "result": "4 Dec 2026: read hearingloss.org chapter finder, halab.northwestern.edu hearing-loss-support, hlaa-cns.org home, Additional Resources, Local Support, Past Programs. Chapter lists only hearing organizations and runs hearing programs; it meets at North Shore Senior Center, already on growth.json. Drop; reopen if a hearing-loss and senior-living page exists. ops/strategy/F900-hlaa-north-shore.md"
+    },
+    {
+     "id": "F901",
+     "priority": 3,
+     "lever": "reach: referrers in MS care partners",
+     "question": "COMPANY: National MS Society, Greater Illinois: what do its own pages offer care partners about long-term care and housing decisions, and does it publish a local resource route that could point an Evanston family to a guide?",
+     "evidence": "nationalmssociety.org pages on long-term care, care partners and the Illinois chapter.",
+     "output": "A map item verdict or nothing with the reason.",
+     "why": "MS Society and arthritis groups have 0 questions; long-term care decisions are a stated topic for MS care partners.",
+     "status": "explored",
+     "added_utc": "2026-12-04T19:37Z",
+     "added_by": "cse_014eaiSd1TDdDTmoGaxNTKFB",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T19:38Z",
+     "run": "cse_014eaiSd1TDdDTmoGaxNTKFB",
+     "added": 0,
+     "result": "4 Dec 2026: nationalmssociety.org MS Navigator and home-care-housing-guide pages return 200 but render by script (no text via curl or web fetch); old housing and chapter paths 404. Housing help appears to run through navigators, not a public link list. Watch: reopens when the housing guide is readable or an MS and senior living page exists. ops/strategy/F901-ms-society-housing.md"
+    },
+    {
+     "id": "F902",
+     "priority": 3,
+     "lever": "reach: congregational care ministers",
+     "question": "COMPANY: Stephen Ministries congregations in Evanston and the North Shore: what does stephenministries.org publish about finding a congregation's care ministers and what they are trained to refer, and is there a published route to offer them the who-to-call page?",
+     "evidence": "stephenministries.org pages on what Stephen Ministers do and on referral to other resources; congregation finder.",
+     "output": "A map item verdict or nothing with the reason.",
+     "why": "Clergy are on the PJ08 referrer list, but no question studied lay care ministers, who meet families at the decision moment.",
+     "status": "explored",
+     "added_utc": "2026-12-04T19:37Z",
+     "added_by": "cse_014eaiSd1TDdDTmoGaxNTKFB",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T19:39Z",
+     "run": "cse_014eaiSd1TDdDTmoGaxNTKFB",
+     "added": 0,
+     "result": "4 Dec 2026: stephenministries.org What Is a Stephen Minister and Stephen Minister Training (modules on long-term care, aging and community resources); episcopalassetmap.org St. Matthew's Evanston lists Stephen Ministry. New referrer class recorded as map item D-stephen-ministry (watch). No proposal: growth.json ready_stock_hold (21 drafts ready) forbids new roster proposals until below 15 or 11 Dec. ops/strategy/F902-stephen-ministry.md"
+    },
+    {
+     "id": "F903",
+     "priority": 3,
+     "lever": "reach: people who pass the link on",
+     "question": "TEACHER: Guy Kawasaki's writing on evangelism (guykawasaki.com, The Art of Evangelism and related posts): what makes someone pass a free resource on unasked, and what does it say about the referrer email or the who-to-call page?",
+     "evidence": "guykawasaki.com posts on evangelism, read today.",
+     "output": "A change to a ready template or proposal, or nothing with the reason.",
+     "why": "Kawasaki has 0 questions; the bottleneck note S11 is reach, and 0 of ~25 partner emails drew a human reply.",
+     "status": "open",
+     "added_utc": "2026-12-04T19:37Z",
+     "added_by": "cse_014eaiSd1TDdDTmoGaxNTKFB"
+    },
+    {
+     "id": "F904",
+     "priority": 3,
+     "lever": "reach: trust with strangers",
+     "question": "TEACHER: Stephen M.R. Covey's Speed of Trust (his own site's free material on the 13 behaviors): which behavior is missing from what a referrer sees first from us (email, who-to-call page), and is there one true change?",
+     "evidence": "speedoftrust.com / franklincovey.com pages on the 13 behaviors.",
+     "output": "A change to a ready template or proposal, or nothing with the reason.",
+     "why": "Covey has 0 questions; strangers' trust is the first step to a referrer passing the link.",
+     "status": "open",
+     "added_utc": "2026-12-04T19:37Z",
+     "added_by": "cse_014eaiSd1TDdDTmoGaxNTKFB"
+    },
+    {
+     "id": "F905",
+     "priority": 3,
+     "lever": "conversion: booked visit after a rare d…",
+     "question": "COMPANY: Zola's wedding venue pages: what a couple sees from a venue listing to a requested tour (what is asked, what they say happens next), and is there a mechanism the guide's tour path lacks?",
+     "evidence": "zola.com venue pages and its help pages on requesting a venue tour, as a visitor walks them; no form filled.",
+     "output": "A fix review PR under BUILD WHAT YOU FIND, or watch with the rule.",
+     "why": "Zola has 0 questions; wedding venues were named in LEARN.md as businesses living on a booked visit after a rare, high-stakes decision.",
+     "status": "open",
+     "added_utc": "2026-12-04T19:37Z",
+     "added_by": "cse_014eaiSd1TDdDTmoGaxNTKFB"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
