@@ -1171,6 +1171,24 @@
    "not_before": "28 days after the guide went live (3 Dec 2026)",
    "score": 8.0,
    "found_utc": "2026-12-03T20:52Z"
+  },
+  {
+   "id": "ACQ-564",
+   "task": "Independent reader check of the one-page planner printable (PR #174, commit 7442fb0): every line against the linked live guide and that guide's sources",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "followup",
+   "key": "review:planner-sheet",
+   "priority": 1,
+   "evidence": "PR #174, commit 7442fb0 on claude/senior-living-planner",
+   "expected_tour_acquisition_value": "quality gate before the planner is offered to referrers",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/planner-sheet.md with its counts and verdict",
+   "status": "ready",
+   "found_utc": "2026-12-04T00:48Z"
   }
  ],
  "completed": [
@@ -15909,9 +15927,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf9B7NQcPM8ttPchyx",
-   "utc": "2026-12-04T00:44Z",
+   "utc": "2026-12-04T00:48Z",
    "since_utc": "2026-12-04T00:24Z",
-   "productive_min": 23,
+   "productive_min": 24,
    "deliverables": [
     "correction:710b5dd (PR #173)",
     "verification:ops/reviews/live/illinois-medicare-savings-program.md (710b5dd, PR #173)",
@@ -15922,7 +15940,8 @@
     "correction:b758bf9 (PR #173)",
     "verification:ops/reviews/live/illinois-medicare-savings-program.md (b758bf9, PR #173)",
     "correction:120cbd1 (PR #173)",
-    "verification:ops/reviews/live/illinois-medicare-savings-program.md (120cbd1, PR #173)"
+    "verification:ops/reviews/live/illinois-medicare-savings-program.md (120cbd1, PR #173)",
+    "project:PJ08 build"
    ]
   },
   "monitor": {
@@ -21416,8 +21435,10 @@
     "outcome": "organization replies, placements live, referral visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [],
-    "owner_open": 7,
+    "open_prs": [
+     174
+    ],
+    "owner_open": 8,
     "cooldown_until_utc": "2026-12-05T05:44Z",
     "last_planned_utc": "2026-12-02T05:44Z",
     "last_plan_result": "Read 2 Dec 2026: opportunity_map items with status act (W1 warm outreach and L1 posting cap: owner and distribution, not referral targets); channel_yield (R1 closed, other referral emails 0 responses); growth.json (1 email_draft ready, 9 held). No referral target with verdict ACT lacks a prepared d…"
@@ -34573,7 +34594,7 @@
     "metric": "Replies and placements after an offer of the sheet; downloads of the sheet; genuine visitors and tour-form views with a referrer tag.",
     "why": "30 Nov 2026 (corrected 00:24Z; each item re-read in the records). By the scoreboard 11 referral emails sent since 18 Nov (the operator's action log holds 13 completed email actions, one of them to a local publication), 0 replies from an organization, 0 placements (ops/cloud.json scoreboard.totals and outside_links). By the records the emails asked organizations to list the guide and linked its home page (ops/state.json outreach.tags; ops/cloud.json outside_links.method); nothing in the records shows an offer of something an office can hand to a family. On 25 Nov the operator held the one allowed follow-up: \"no new content since 18 Nov that would add something useful (a bare reminder would be spam); revisit when a new verified resource ships\" (ops/state.json, P-OUT-FOLLOWUP). The who-to-call page (pull request #106, not yet live when this was written) is the content for such a sheet. The owner on 29 Nov: \"how about other stuff that focuses on getting us tours\". Supervisor's judgment, NOT evidence: an office passes on a printed sheet of local numbers more readily than it adds a link. The kill rule tests it.",
     "plan": "1. A one-page printable of the who-to-call page: the same numbers, each with its source and the date checked, and the standard disclosure line; offered the way the tour checklist is offered. 2. A short page for professionals: what the guide is, the two printables, the disclosure. 3. Follow-up drafts that offer the sheet, through the operator and within his limits. 4. Measure replies, downloads and tagged visitors.",
-    "next_step": "SUPERVISOR 3 Dec 2026 (owner: ChatGPT rated our client acquisition 2/10; he wants 10/10). 'Pool used up' was the narrow pool, not the market. Widen it now: Evanston plus Skokie, Lincolnwood, Wilmette, Kenilworth, Winnetka, Glenview, Northbrook, Highland Park, Rogers Park and Edgewater; categories: hospital case management and social work, discharge planners, rehab and nursing-home social workers, elder law and estate attorneys, aging life care managers, home care and home health agencies, hospice, geriatric practices, clergy and senior ministries, senior centers and township senior services, libraries, Alzheimer's and caregiver support groups, senior move managers. A named professional contact that the organisation itself publishes for contact is fine, but the repository never holds a person's name or address: growth.json names the organisation, the page that publishes the contact and the role; the supervising session reads the contact on that page when it sends. Target: 100 organisations listed, 15 ready email items a day (status ready, the who-to-call sheet or the planner as the offer, disclosure line), one follow-up after 4 business days. Second offer to build now: an 'Evanston Senior Living Planner' PDF (costs by care type, contract types, the questions to ask on a tour, a move timeline), nothing collected. A reply goes to the supervisor at once.",
+    "next_step": "Reader verdict on the planner sheet (ops/reviews/planner-sheet.md); then email proposals to North Shore referrers with published general addresses offering the planner, after PR #174 is merged and the PDF is live",
     "kill_when": "By 31 Dec 2026: 20 offers of the sheet made and no reply, no placement and no tagged visitor.",
     "id": "PJ08",
     "status": "active",
@@ -34628,9 +34649,15 @@
       "run": "cse_014eaiSefhcnKu5jfAwCB111",
       "result": "Checked the whole Evanston-area referrer pool (2 Dec 2026): every row of research/evanston-referrer-list.md with a published email already has a prepared proposal, a contact, or a DROP; Skokie Public Library publishes only a general and a bookmobile-pickup address (no older-adult department): DROP. Remaining libraries and Glenview elder law are outside an Evanston sheet's scope. No offer prepared; ops/research/pj08-referrer-pool-2026-12-02b.md. Kill count 4 prepared, 0 replies.",
       "stage": "build"
+     },
+     {
+      "utc": "2026-12-04T00:48Z",
+      "run": "cse_014eaiSf9B7NQcPM8ttPchyx",
+      "result": "4 Dec 2026 (cse_014eaiSf9B7NQcPM8ttPchyx). Built the second offer the supervisor's 3 Dec next step names: a one-page printable \"Planning a move to senior living: a one-page planner\" (review PR #174, branch claude/senior-living-planner, commit 7442fb0; /downloads/senior-living-planner.pdf once merged). It is not tied to one town, so it can be offered to North Shore referrers for whom the Evanston-only who-to-call sheet does not fit. Five sections (which setting; what it costs with the CareScout 2025 Illinois medians and the four surprise costs; rent or entrance fee under the Life Care Facilities Act; what to get in writing; what sets the pace of an assisted living move), each repeating only what a live guide says and linking it with ?ref=sheet-plan; tour line and disclosure as on the who-to-call sheet. New test tools/test_planner_pdf.py checks every figure, day count and date against the linked built guide pages; all suites pass. Independent reader check queued (review:planner-sheet). Widening the pool, read today: Village of Skokie Senior and Disability Services page publishes a phone number and address but no email or department form (skokie.org/1544, read 4 Dec); New Trier Township's site refuses automated requests (HTTP 403), so its contact route is unread from here. No new email proposal prepared this step.",
+      "stage": "build"
      }
     ],
-    "updated_utc": "2026-12-04T00:40Z",
+    "updated_utc": "2026-12-04T00:48Z",
     "not_before_utc": null,
     "priority": 1
    },
