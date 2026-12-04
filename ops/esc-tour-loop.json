@@ -16946,8 +16946,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdWi7HHnNZwQi3Y3H2",
-   "utc": "2026-12-04T08:18Z",
-   "since_utc": "2026-12-04T08:18Z"
+   "utc": "2026-12-04T08:23Z",
+   "since_utc": "2026-12-04T08:18Z",
+   "productive_min": 4
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
@@ -23276,6 +23277,39 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T08:23Z",
+     "run": "cse_014eaiSdWi7HHnNZwQi3Y3H2",
+     "key": "frontier-f721",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 3,
+     "added": 0,
+     "result": "4 Dec 2026: web search for 55+ choirs; soundsgoodchoir.org Good Memories, Locations, FAQs and Contact pages read. Sounds Good! runs a free dementia-friendly Good Memories choir in Evanston for people with memory concerns and their care partners, with a published general inbox. Applied: proposal em-1211g (dementia-eval…",
+     "verdict": "act"
+    },
+    {
+     "utc": "2026-12-04T08:22Z",
+     "run": "cse_014eaiSdWi7HHnNZwQi3Y3H2",
+     "key": "frontier-f720",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "4 Dec 2026: Evanston Art Center home, Classes and Outreach pages read. Outreach serves schools, students, adults with disabilities and autism programs, with 45 partners; no older-adult program and no community bulletin for outside resources. The only 50+ mention is the partner CAVA. Drop. Note ops/strategy/F720-arts-c…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-04T08:22Z",
+     "run": "cse_014eaiSdWi7HHnNZwQi3Y3H2",
+     "key": "frontier-f719",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 3,
+     "added": 0,
+     "result": "4 Dec 2026: two web searches; the City's Levy Senior Center e-news (GovDelivery, 20 Apr 2026) read; listings for McGaw YMCA's 50+ pickleball league and IPRA Senior Games brochures. Older-adult pickleball and senior games in Evanston run through Levy, the City and YMCAs, already covered by L22, F57, F596 and F618. No i…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-04T08:17Z",
      "run": "cse_014eaiSdGYKC7CGWaeozQRaX",
      "key": "frontier-f718",
@@ -24882,37 +24916,6 @@
      "candidates": 1,
      "added": 0,
      "result": "4 Dec 2026: read ericksonseniorliving.com home and /request-senior-living-information in a browser (/request-form and /resources blocked by Cloudflare 403). First step there is a brochure request next to a tour, with 'Don't wait' urgency and nothing on what happens after a request. Our independent-living-evanston guid…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T01:35Z",
-     "run": "cse_014eaiSbSnuSjGrwUATYFrYj",
-     "key": "needs-age-friendly-evanston-survey",
-     "avenue": "needs",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "4 Dec 2026: read the Age-Friendly Evanston Action Plan's Appendix 2, Survey Results (PDF on the WHO Age-Friendly network site; the City's 2013 Senior Services Feedback Week survey, 325 returns, average age 75 on paper and 65 online; it says itself it is \"not rigorous research\"). Housing was rated the most critical are…"
-    },
-    {
-     "utc": "2026-12-04T01:35Z",
-     "run": "cse_014eaiSbSnuSjGrwUATYFrYj",
-     "key": "search-va-caregiver-queries-2dec",
-     "avenue": "search",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "4 Dec 2026: the second-largest page in the 2 Dec Make read (va-caregiver-support-program, 290 impressions, 0 clicks, position 51; queries 'va comprehensive assistance for family caregivers' 22 at 44.2, 'va caregiver program' 15 at 70.5, 'va home caregiver' 15 at 31.6, 'va family caregiver' 12 at 53.3). Live page read …"
-    },
-    {
-     "utc": "2026-12-04T01:34Z",
-     "run": "cse_014eaiSbSnuSjGrwUATYFrYj",
-     "key": "frontier-f585",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "4 Dec 2026: read sres.realtor Find an SRES (curl for the form; Playwright for results, Illinois + Evanston). Results ignored the city (Chicago, Lincolnwood, Deer Park, Cary, Evanston among the first six), several lacked the SRES designation, and each is an individual agent reachable only by phone or a contact form, no…",
      "verdict": "drop"
     }
    ],
@@ -38053,9 +38056,14 @@
      "evidence": "keyword search of ops/strategy, esc-tour-loop.json and growth.json on 4 Dec 2026 finds 0 notes on this source. Addendum CLIENT ACQUISITION FIRST (3 Dec): no tour request, ~25 partner emails without a human reply; BUYER: independent living, life plan and downsizing decisions in Evanston and the North Shore.",
      "output": "Note in ops/strategy/; one applied change or a verdict with the reason.",
      "why": "0 notes on this source; reach is the bottleneck and every block must apply to referrers, buyer pages or links.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T08:21Z",
-     "added_by": "cse_014eaiSdWi7HHnNZwQi3Y3H2"
+     "added_by": "cse_014eaiSdWi7HHnNZwQi3Y3H2",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T08:22Z",
+     "run": "cse_014eaiSdWi7HHnNZwQi3Y3H2",
+     "added": 0,
+     "result": "4 Dec 2026: two web searches; the City's Levy Senior Center e-news (GovDelivery, 20 Apr 2026) read; listings for McGaw YMCA's 50+ pickleball league and IPRA Senior Games brochures. Older-adult pickleball and senior games in Evanston run through Levy, the City and YMCAs, already covered by L22, F57, F596 and F618. No independent club with a newsletter or resource route. Note ops/strategy/F719-senior-games-pickleball.md."
     },
     {
      "id": "F720",
@@ -38065,9 +38073,14 @@
      "evidence": "keyword search of ops/strategy, esc-tour-loop.json and growth.json on 4 Dec 2026 finds 0 notes on this source. Addendum CLIENT ACQUISITION FIRST (3 Dec): no tour request, ~25 partner emails without a human reply; BUYER: independent living, life plan and downsizing decisions in Evanston and the North Shore.",
      "output": "Note in ops/strategy/; one applied change or a verdict with the reason.",
      "why": "0 notes on this source; reach is the bottleneck and every block must apply to referrers, buyer pages or links.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T08:21Z",
-     "added_by": "cse_014eaiSdWi7HHnNZwQi3Y3H2"
+     "added_by": "cse_014eaiSdWi7HHnNZwQi3Y3H2",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T08:22Z",
+     "run": "cse_014eaiSdWi7HHnNZwQi3Y3H2",
+     "added": 0,
+     "result": "4 Dec 2026: Evanston Art Center home, Classes and Outreach pages read. Outreach serves schools, students, adults with disabilities and autism programs, with 45 partners; no older-adult program and no community bulletin for outside resources. The only 50+ mention is the partner CAVA. Drop. Note ops/strategy/F720-arts-centers.md."
     },
     {
      "id": "F721",
@@ -38077,9 +38090,14 @@
      "evidence": "keyword search of ops/strategy, esc-tour-loop.json and growth.json on 4 Dec 2026 finds 0 notes on this source. Addendum CLIENT ACQUISITION FIRST (3 Dec): no tour request, ~25 partner emails without a human reply; BUYER: independent living, life plan and downsizing decisions in Evanston and the North Shore.",
      "output": "Note in ops/strategy/; one applied change or a verdict with the reason.",
      "why": "0 notes on this source; reach is the bottleneck and every block must apply to referrers, buyer pages or links.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T08:21Z",
-     "added_by": "cse_014eaiSdWi7HHnNZwQi3Y3H2"
+     "added_by": "cse_014eaiSdWi7HHnNZwQi3Y3H2",
+     "verdict": "act",
+     "explored_utc": "2026-12-04T08:23Z",
+     "run": "cse_014eaiSdWi7HHnNZwQi3Y3H2",
+     "added": 0,
+     "result": "4 Dec 2026: web search for 55+ choirs; soundsgoodchoir.org Good Memories, Locations, FAQs and Contact pages read. Sounds Good! runs a free dementia-friendly Good Memories choir in Evanston for people with memory concerns and their care partners, with a published general inbox. Applied: proposal em-1211g (dementia-evaluation and memory care guides; both 200) ready for the operator in growth.json; Gmail in:sent clear. Evanston Encore Chorale (no contact) and North Shore Harmonizers (not age-specific) not pursued. Note ops/strategy/F721-older-adult-choirs.md."
     },
     {
      "id": "F722",
