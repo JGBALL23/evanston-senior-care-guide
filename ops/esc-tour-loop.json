@@ -16024,10 +16024,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T08:34Z",
-  "event": "Make controller: completion of cse_014eaiSdWi7HHnNZwQi3Y3H2",
-  "picked": "none ready; F725 watch, F726 watch, F727 drop, F728 watch, F729 drop, F730 drop",
-  "why": "Worked: six studies F725-F730 (3 watch, 3 drop; 2 were repeats of worked channels); no new send or tour request. stopped: no-worthwhile-work; resume: ACQ-076/514 recheck 15:00Z"
+  "utc": "2026-12-04T08:42Z",
+  "event": "Make controller: completion of cse_014eaiSaXRBdwHfzwqzFMN6j",
+  "picked": "none (frontier F731-F736)",
+  "why": "Worked: six studies F731-F736 (3 watch, 3 drop); decision rules added to PJ06 (dedicated memory-care page if the section earns no Evanston queries) and PJ08 (ready drafts are inventory). stopped: no-worthwhile-work; resume: 15:00Z PJ06/ACQ-076/ACQ-514"
  },
  "last_verified_action": "ACQ-601 done 2026-12-04T07:58Z: Ported parent-living-alone-lonely-illinois (drafts 2242f37; packet publish-ready after corrections, Corrections verified 4 Dec) into publish batch #169 as fac1…",
  "last_stop": {
@@ -16945,15 +16945,74 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScp4Mw4gGRyzX58PRw",
-   "utc": "2026-12-04T08:42Z",
-   "since_utc": "2026-12-04T08:35Z",
-   "productive_min": 7
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScp4Mw4gGRyzX58PRw",
+    "start_utc": "2026-12-04T08:35Z",
+    "end_utc": "2026-12-04T08:42Z",
+    "launch": "completion of cse_014eaiSaXRBdwHfzwqzFMN6j",
+    "outcome": "Worked: six studies F731-F736 (3 watch, 3 drop); decision rules added to PJ06 (dedicated memory-care page if the section earns no Evanston queries) and PJ08 (ready drafts are inventory). stopped: no-worthwhile-work; resume: 15:00Z PJ06/ACQ-076/ACQ-514",
+    "done": 0,
+    "changed": 9,
+    "tasks": "none (frontier F731-F736)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T15:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 14.0,
+    "budget_used_hours_7d": 23.8,
+    "productive_min": 7,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready tasks: none; package: cut today, next 5 Dec 05:00Z; plan and sweeps: none due (publish-ready, asset-gaps 18:02Z); projects: none due until 15:00Z; monitor: last 03:41Z, due 15:41Z; fallback: resting until 19:59Z; INSPECT rota: no row past its interval (all checked 1-4 Dec); frontier: six L questions opened and answered (Whitespark, Lincolnwood library, Nonprofit Marketing Guide, Main-Dempster Mile, St. Athanasius, Lean Startup)",
+    "resume_when": "2026-12-04T15:00Z: ACQ-076, ACQ-514 and PJ06 measurement step; or a reply, merge or new Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 48,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 6,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f736",
+      "frontier-f735",
+      "frontier-f734",
+      "frontier-f733",
+      "frontier-f732",
+      "frontier-f731"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 2,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSaXRBdwHfzwqzFMN6j",
     "start_utc": "2026-12-04T08:27Z",
@@ -22450,68 +22509,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": false
-   },
-   {
-    "run": "cse_014eaiSbtQWtXMAsU2MrdJCP",
-    "start_utc": "2026-12-01T20:27Z",
-    "end_utc": "2026-12-01T20:40Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: F32 answered (act); PR #139 adds Evanston memory cafes to the dementia evaluation guide, both commits reader-verified. stopped: no-worthwhile-work; resume: 00:13Z sweep, 01:32Z discovery room",
-    "done": 3,
-    "changed": 7,
-    "tasks": "ACQ-397 done, ACQ-398 done, ACQ-399 done",
-    "next": "no",
-    "wake_minutes": 183,
-    "next_due_utc": "2026-12-02T00:13Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 7.0,
-    "budget_used_hours_7d": 15.1,
-    "productive_min": 11,
-    "deliverables": [
-     "verification:ops/reviews/live/dementia-evaluation-parent-illinois.md",
-     "verification:ops/reviews/live/dementia-evaluation-parent-illinois.md",
-     "pr:139"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "frontier F32 answered (act, +1); sweep draft-review +0 (only drafts page already in batch #135); plan publish +0; build, demand, search, technical, conversion, distribution, partnerships cooling or not plannable; fallback and frontier not due: usage reserve has no room for discovery until 01:32Z; package cut done today; GSC read 25 Nov already recorded",
-    "resume_when": "2026-12-02T00:13Z sweep channel-yield; 01:32Z discovery room; 05:00Z package cut",
-    "sweep_due_left": [],
-    "sessions_24h": 36,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 1,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 1,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f32"
-     ],
-     "open_left": 5
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": false
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T08:34Z",
+   "written_utc": "2026-12-04T08:42Z",
    "eligible_now": 1,
    "next_due": [
     {
@@ -22571,7 +22572,7 @@
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": []
   },
-  "next_discovery": "Next: ACQ-076 and ACQ-514 recheck at 15:00Z; monitor 15:41Z; sweeps publish-ready and asset-gaps 18:02Z; backlog discovery rests until 19:59Z. Study pool is thinning: 2 of the 6 questions opened by cse_014eaiSaXRBdwHfzwqzFMN6j were repeats of worked channels (F726 = E-1118-05, F729 = F585); search growth.json, esc-tour-loop.json and ops/proposals as well as ops/strategy before opening one. Waiting on Joseph: package #168, decision A (phone number), citation hosts (ACQ-513, 516, 517, 520).",
+  "next_discovery": "15:00Z 4 Dec: ACQ-076, ACQ-514 and the PJ06 measurement (now with the F731 rule: dedicated Evanston memory-care page if the section earns no Evanston queries); monitor 15:41Z; sweeps 18:02Z. Waiting on Joseph: package #168 and decision A (Westminster Place phone line).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
