@@ -333,3 +333,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F793 AARP 2024 Home and Community Preferences (4 Dec 2026): act; P-HOUSEL-1204 now says staying is the norm and cost the usual reason to move.
 - F794 Evanston tax preparers and enrolled agents (4 Dec 2026): drop; no resources page or newsletter found, Northwestern Financial Wellness links government sources only.
 - F795 Baymard, unexplained personal-data requests (4 Dec 2026): drop; the tour form already explains and makes the phone optional.
+- F796 BNI networking chapters (4 Dec 2026): watch; directories returned a site error, route is paid membership in person.
