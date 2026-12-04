@@ -172,6 +172,8 @@ SRC = {
                 'https://hfs.illinois.gov/medicalprograms/slf/residentfactsheet.html'),
     "hfs_hcbs": ('Illinois HFS — Home and Community Based Services waivers',
                  'https://hfs.illinois.gov/medicalclients/hcbs.html'),
+    "hfs_slp_admission_2026": ('Illinois HFS Provider Notice, 8 May 2026 — Supportive Living Program Medicaid Admission Requirements',
+                               'https://hfs.illinois.gov/medicalproviders/notices/notice.prn260508a.html'),
     "hfs_rb": ('Illinois HFS Provider Notice, 26 November 2025 — Supportive Living room and board',
                'https://hfs.illinois.gov/medicalproviders/notices/notice.prn251126a.html'),
     "hfs_slp_rates": ('Illinois HFS — Supportive Living reimbursement',
@@ -397,6 +399,9 @@ SRC = {
                                       'newsandpublications/publications/documents/ltc-resrights.pdf'),
     "hfs_ltc_brochure": ('Illinois HFS — Long Term Care Services brochure (HFS 3191)',
                          'https://hfs.illinois.gov/info/brochures-and-forms/brochures/hfs3191.html'),
+    "hfs_las_notice_2025": ('Illinois HFS Provider Notice, 14 February 2025 — '
+                            'Long Term Care Admission Screening and Assessment Requirements',
+                            'https://hfs.illinois.gov/medicalproviders/notices/notice.prn250214b.html'),
     "hfs_preadmission_notice": ('Illinois HFS Provider Notice, 4 April 2017 — '
                                 'Pre-admission screening (PASRR and Determination of Need)',
                                 'https://hfs.illinois.gov/medicalproviders/notices/notice.prn170404a.html'),
@@ -410,6 +415,12 @@ SRC = {
                                  'https://ilaging.illinois.gov/programs/legalassistance.html'),
     "idph_poa_form": ('Illinois Department of Public Health — Illinois Statutory Short Form Power of Attorney for Health Care (PDF)',
                       'https://dph.illinois.gov/content/dam/soi/en/web/idph/files/forms/powerofattorneyhealthcareform.pdf'),
+    "hfs_msp_3757": ('Illinois HFS — Medicare Savings for Qualified Beneficiaries brochure (HFS 3757)',
+                     'https://hfs.illinois.gov/info/brochures-and-forms/brochures/hfs3757.html'),
+    "hfs_medforms": ('Illinois HFS — Medical Programs Forms (HFS 2378M, Application for Payment of Medicare Premiums, Deductibles and Coinsurance)',
+                     'https://hfs.illinois.gov/info/brochures-and-forms/medicalforms.html'),
+    "hfs_2378m": ('Illinois HFS — Application for Payment of Medicare Premiums, Deductibles and Coinsurance (HFS 2378M, form PDF)',
+                  'https://hfs.illinois.gov/content/dam/soi/en/web/hfs/sitecollectiondocuments/hfs2378m.pdf'),
     "hfs_qmb": ('Illinois HFS — Qualified Medicare Beneficiary (QMB) Program brochure (HFS 3352)',
                'https://hfs.illinois.gov/info/brochures-and-forms/brochures/hfs3352.html'),
     "ilaging_msp_chart": ('Illinois Department on Aging — 2026 Medicare Savings Programs chart (QMB, SLMB, QI-1)',
@@ -1150,10 +1161,21 @@ GUIDES = [
                 "record</a> explains how to look up each one&rsquo;s record.</p>",
             ]),
             ("If paying privately is not realistic", [
-                "<p>Illinois runs a Medicaid programme that pays for care in approved "
-                "assisted-living-style settings, called the Supportive Living Program. "
-                "It is not the same as private-pay assisted living and not every "
-                "community participates. It is explained in detail in "
+                "<p>Illinois runs a Medicaid programme called the Supportive Living "
+                "Program, which the Illinois Department of Healthcare and Family "
+                "Services (HFS) describes as an affordable assisted living model "
+                "for people 65 or older, or 22 to 64 with physical disabilities, who "
+                "would otherwise need nursing facility care. HFS&rsquo;s fact sheet "
+                "says each Medicaid-eligible resident must have income equal to or "
+                "greater than the current Supplemental Security Income (SSI) amount. "
+                "Most residents whose care Medicaid "
+                "covers pay a room and board charge and also a share of the cost of "
+                "care, calculated from their income, with any excess savings also "
+                "counted toward it; they keep $120 a month for personal needs and "
+                "Medicaid pays the remainder. A participating community can charge "
+                "private-pay residents a different rate. It is not the same as private-pay "
+                "assisted living and not every community participates. It is "
+                "explained in detail in "
                 '<a href="/guides/illinois-supportive-living-program/">Illinois '
                 "Supportive Living Program, explained</a>.</p>",
                 "<p>Medicare does not pay for assisted living. That surprises most "
@@ -1557,7 +1579,7 @@ GUIDES = [
                    "<strong>group care credit</strong> calculated from their own income, "
                    "and keeps a personal needs allowance of <strong>" + F["pna"] +
                    " a month</strong>."),
-        "sources": srcs("hfs_slf", "hfs_rb", "hfs_hcbs", "hfs_slp_rates", "hfs_slp_cook", "hfs_slp_resident", "idph_dementia_2025"),
+        "sources": srcs("hfs_slf", "hfs_rb", "hfs_slp_admission_2026", "hfs_hcbs", "hfs_slp_rates", "hfs_slp_cook", "hfs_slp_resident", "idph_dementia_2025"),
         "body": [
             ("What it is, and what it is not", [
                 "<p>A Supportive Living facility is not the same thing as a private-pay "
@@ -1645,6 +1667,22 @@ GUIDES = [
                 "provides?</li>"
                 "<li>Who at the facility helps with the application, and what do we need "
                 "to gather first?</li></ul>",
+                "<p>One rule to know before you sign: in a provider notice of 8 May "
+                "2026, HFS told Supportive Living providers that &ldquo;any admission "
+                "criteria requiring potential residents to pay privately for a set "
+                "period prior to applying for Medicaid is not allowed&rdquo;. The same "
+                "notice says that if a person enters a Supportive Living facility as a "
+                "private-pay resident and is later found to have been "
+                "Medicaid-eligible at the time of admission, the facility has to "
+                "refund any payment above the amount the Department of Human Services "
+                "decides was the resident's share. It adds that a provider that "
+                "limits services to privately paying residents, even for a set "
+                "period, &ldquo;cannot be a Medicaid provider&rdquo;, and that this "
+                "would lead to its Supportive Living certification being withdrawn. "
+                "If a Supportive Living facility "
+                "asks your parent to pay privately for a set time before applying for "
+                "Medicaid, ask it about that notice, or ask HFS's Supportive Living "
+                "Program at HFS.SLF@illinois.gov.</p>",
                 "<p>Eligibility rules, income tests and asset limits change, and they "
                 "are decided by the state rather than by any community. Confirm current "
                 "figures with Illinois HFS or a benefits counsellor before making any "
@@ -1872,7 +1910,7 @@ GUIDES = [
                    "nursing</strong> is licensed nursing care around the clock. "
                    "<strong>Short-term rehabilitation</strong> is therapy after a hospital "
                    "stay, measured in weeks, with going home as the goal."),
-        "sources": srcs("carescout", "msnf", "idph"),
+        "sources": srcs("carescout", "msnf", "idph", "mirf"),
         "body": [
             ("Assisted living", [
                 "<p>Hands-on help with the things that happen every day — bathing, "
@@ -1906,8 +1944,13 @@ GUIDES = [
             ("Short-term rehabilitation", [
                 "<p>Physical, occupational and speech therapy after illness, surgery or "
                 "a hospital stay. A stay measured in weeks, with going home as the goal. "
-                "It is delivered in a skilled nursing setting, which is why the two get "
-                "confused.</p>",
+                "It is often delivered in a skilled nursing setting, which is why the "
+                "two get confused. It can also be given in an inpatient rehabilitation "
+                "facility: Medicare.gov says Medicare Part A &ldquo;covers medically "
+                "necessary care you get in an inpatient rehabilitation facility or "
+                "unit&rdquo;. "
+                '<a href="/guides/rehab-hospital-or-nursing-home-rehab-medicare/">Rehab '
+                "hospital or nursing home rehab?</a> explains the difference.</p>",
                 "<p>This is the one Medicare may cover, under conditions. The schedule "
                 "and the limits are set out in "
                 '<a href="/guides/does-medicare-pay-for-senior-care/">Does Medicare pay '
@@ -3751,7 +3794,7 @@ GUIDES = [
         "bridge": ("Knowing that a screening is required is a different "
                "question from knowing whether a nursing home is even the "
                "setting your parent actually needs."),
-        "reviewed": "2026-11-25",
+        "reviewed": "2026-12-04",
         # Joined the library on this date; re-read in full on the review date above
         # (accuracy audit, 25 Nov 2026). Keeps the library-level dates where they were.
         "listed": "2026-11-17",
@@ -3772,7 +3815,7 @@ GUIDES = [
                    "Level I screen</strong> for serious mental "
                    "illness or an intellectual/developmental disability. Both must be "
                    "completed before admission."),
-        "sources": srcs("hfs_preadmission_notice", "hfs_ltc_brochure", "idoa_ccp"),
+        "sources": srcs("hfs_las_notice_2025", "hfs_preadmission_notice", "hfs_ltc_brochure", "idoa_ccp"),
         "body": [
             ("Two different checks, not one", [
                 "<p>Families researching this usually find the word "
@@ -3838,17 +3881,39 @@ GUIDES = [
             ]),
             ("Timing, and what happens if it is skipped", [
                 "<p>Both screens have to happen <strong>before</strong> admission to the "
-                "nursing facility, not afterward as paperwork to catch up on. The HFS "
-                "notice sets out minimum timelines for the hospital-discharge case: "
-                "discharge planners must contact the CCU &ldquo;at least 24 hours in "
-                "advance of a pending discharge,&rdquo; and the notice states that, "
-                "since 1 January 2017, &ldquo;CCUs must complete the screening within "
-                "one day of the request.&rdquo; This guide is reading a 2017 notice to "
-                "providers, not a page that states today's timeline, so treat those two "
-                "figures as the rule as written then and confirm the current turnaround "
-                "with the CCU rather than assuming nothing has changed since.</p>",
-                "<p>The consequence of skipping it is stated plainly: the notice says "
-                "the state &ldquo;will continue to reject claims for reimbursement of "
+                "nursing facility, not afterward as paperwork to catch up on. A newer "
+                "HFS provider notice, dated 14 February 2025, sets out the current "
+                "turnaround for in-state applicants to a Medicaid-certified nursing "
+                "facility in Illinois: &ldquo;Hospitals are required to enter a request for a DON "
+                "in APRO at least 24-hours prior to discharge,&rdquo; and &ldquo;CCUs "
+                "are required to complete the DON/Screen within 24-hours of the "
+                "request&rdquo; (APRO is AssessmentPro, the state's online screening "
+                "system). The same notice says the PASRR Level I result is typically "
+                "available in under two hours, if not immediately; that if the screen "
+                "shows a Level II PASRR assessment is needed, the admission waits for "
+                "that result, typically under 72 hours; and that a DON score of 29 "
+                "or greater is needed for that admission. It also says &ldquo;There "
+                "are no exceptions to the Level I PASRR&rdquo; preadmission screening "
+                "for applicants to a Medicaid-certified nursing facility, and that "
+                "exceptions to the DON are "
+                "limited to people seeking admission from out of state and certain "
+                "emergency situations. If your parent is moving from another state "
+                "into an Illinois nursing home that is Medicaid-certified, the Level I "
+                "PASRR screen still has "
+                "to be done before admission; ask the admitting facility whether the "
+                "DON applies. The 2017 "
+                "notice cited below had already set a 24-hour lead time for hospital "
+                "discharges and one-day completion of CCU screenings.</p>",
+                "<p>Families can speed this up. The 2025 notice says each screening "
+                "relies on information obtained directly from the person, a guardian, "
+                "or authorized representatives and caregivers, and that "
+                "&ldquo;Cooperation with interview scheduling and the provision of "
+                "supporting and required documentation is key to ensuring the "
+                "quickest turnaround&rdquo;. In practice: answer the screener's call "
+                "promptly and have ready whatever documents the screener asks "
+                "for.</p>",
+                "<p>The consequence of skipping it is stated plainly: the 2017 notice "
+                "says the state &ldquo;will continue to reject claims for reimbursement of "
                 "LTC services provided prior to the completion&rdquo; of the required "
                 "screenings, and that Medicaid payment authorization is not allowable "
                 "until pre-admission screening is complete. For a family counting on "
@@ -4390,7 +4455,7 @@ GUIDES = [
                    "of the three a person qualifies for, against income and asset "
                    "limits the state republishes every April. Medicare.gov's own "
                    "advice to anyone unsure: &ldquo;Even if you don&rsquo;t think you qualify, you should still apply.&rdquo;"),
-        "sources": srcs("mmsp", "ilaging_msp_chart", "hfs_qmb"),
+        "sources": srcs("mmsp", "ilaging_msp_chart", "hfs_qmb", "hfs_msp_3757", "hfs_medforms", "hfs_2378m"),
         "body": [
             ("Three programmes that pay Medicare costs through Medicaid", [
                 "<p>The Illinois Department on Aging's own chart describes the "
@@ -4424,6 +4489,17 @@ GUIDES = [
                 "priority given to people who received it the previous year. SLMB "
                 "carries no such annual reapplication requirement on the Medicare.gov "
                 "page.</p>",
+                "<p>Families who know about Medicaid estate recovery often ask whether "
+                "this help is paid back after a parent dies. HFS's brochure on these "
+                "programmes (HFS 3757) answers it: &ldquo;The State of Illinois will "
+                "not place a claim on your estate for the amount of Medicare "
+                "cost-sharing expenses paid by the state.&rdquo; That covers the "
+                "Medicare costs these programmes pay; it does not cover other "
+                "Medicaid services, such as long-term care, which "
+                '<a href="/guides/illinois-medicaid-estate-recovery/">Illinois '
+                "Medicaid estate recovery</a> explains. The same brochure's income "
+                "figures are older than the 2026 chart, so use the chart for the "
+                "limits.</p>",
             ]),
             ("Illinois's income and asset limits for 2026", [
                 "<p>The Department on Aging's 2026 chart gives these monthly income "
@@ -4471,6 +4547,24 @@ GUIDES = [
                 "on <strong>1-800-843-6154</strong> (TTY 1-866-324-5553, relay 11), "
                 "Monday&ndash;Friday 8:30 a.m. to 5:00 p.m., excluding state "
                 "holidays.</p>",
+                "<p>A parent who cannot get to an FCRC does not have to. HFS's "
+                "Medicare Savings brochure (HFS 3757) says you can call DHS on "
+                "1-800-843-6154 to &ldquo;request an application&rdquo; or download "
+                "one from HFS's Medical Programs Forms page, where it is listed as "
+                "&ldquo;Application for Payment of Medicare Premiums, Deductibles "
+                "and Coinsurance HFS 2378M&rdquo; (HFS 2378MS in Spanish), and that "
+                "&ldquo;A face "
+                "to face interview is not required.&rdquo; After you apply, DHS "
+                "sends a notice saying whether your parent can get the help. The "
+                "form itself says to mail the completed application, with copies of "
+                "the proofs it asks for, to your local FCRC &mdash; not to the "
+                "department's Chicago office at 401 South Clinton, which the form "
+                "reserves for fair-hearing requests &mdash; and to allow 45 days for "
+                "a decision. If your parent is turned down or disagrees with the "
+                "decision, the form says they have the right to a fair hearing, "
+                "which they can ask for by calling 1-800-435-0774 (TTY "
+                "1-877-734-7429) or by writing to the department at 401 South "
+                "Clinton Street, 6th Floor, Chicago, IL 60607.</p>",
                 "<p>The Department on Aging's 2026 chart names a second route: it "
                 "tells applicants &ldquo;you can apply at: "
                 "https://abe.illinois.gov/,&rdquo; the state's online Application "
