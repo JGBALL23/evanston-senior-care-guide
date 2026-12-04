@@ -15581,10 +15581,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T05:05Z",
-  "event": "Make controller: completion of cse_014eaiSeQaYVFtHWGjDtQ45u",
-  "picked": "ACQ-518 done, ACQ-525 done, ACQ-585 done",
-  "why": "Worked: package 4 Dec cut on #168 (8 PRs: 5 new guides, 6 live-guide corrections, 2 printables), all suites pass; monitor: 1 probable search visitor, 0 tour requests; 6 studies F652-F657, none to apply; stopped: no-worthwhile-work; resume: live-page tasks 06:00Z"
+  "utc": "2026-12-04T05:12Z",
+  "event": "Make controller: completion of cse_014eaiSbzNCU4h1EHNg7tydV",
+  "picked": "none",
+  "why": "Worked: six new study questions F658-F663 answered (1 watch, 5 drop, 0 tasks); stopped: no-worthwhile-work; resume: live-page review PRs at 06:00Z"
  },
  "last_verified_action": "ACQ-585 done 2026-12-04T05:01Z: Package 4 Dec cut at 05:0xZ on the open package PR #168 (claude/package-20261203-3, head 79b7974, from main 8bf3790): it now contains #167, #169 (3 guides), #1…",
  "last_stop": {
@@ -16502,15 +16502,74 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeoL1KWjXJ3jFyACjq",
-   "utc": "2026-12-04T05:12Z",
-   "since_utc": "2026-12-04T05:06Z",
-   "productive_min": 6
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeoL1KWjXJ3jFyACjq",
+    "start_utc": "2026-12-04T05:06Z",
+    "end_utc": "2026-12-04T05:12Z",
+    "launch": "completion of cse_014eaiSbzNCU4h1EHNg7tydV",
+    "outcome": "Worked: six new study questions F658-F663 answered (1 watch, 5 drop, 0 tasks); stopped: no-worthwhile-work; resume: live-page review PRs at 06:00Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T06:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 13.3,
+    "budget_used_hours_7d": 22.8,
+    "productive_min": 6,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready: none; plan: not due; sweep: none due; package 4 Dec already cut on #168; monitor last 03:41Z (not due); inspections: every INSPECT.md row checked within its interval (latest 2-3 Dec); fallback resting until 14:47Z; frontier: added and answered F658 Go-Giver (drop, template F634 already applies it), F659 Primrose tour path (watch: touches how Westminster Place is presented), F660 orthopedics (drop), F661 house calls and mobile dentistry (drop), F662 Garden Club of Evanston (drop), F663 Apple Business place card (drop, website-only excluded by Apple's rule); live-page review PRs ACQ-420/421/422 held for the Chicago day from 06:00Z; outreach prep: 25 emails and 20 posts already ready an…",
+    "resume_when": "2026-12-04T06:00Z live-page review PRs (ACQ-420, 421, 422) become due",
+    "sweep_due_left": [],
+    "sessions_24h": 38,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 6,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f663",
+      "frontier-f662",
+      "frontier-f661",
+      "frontier-f660",
+      "frontier-f659",
+      "frontier-f658"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbzNCU4h1EHNg7tydV",
     "start_utc": "2026-12-04T03:34Z",
@@ -21919,60 +21978,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSefBd1gR51j5Q7a8Do",
-    "start_utc": "2026-12-01T10:42Z",
-    "end_utc": "2026-12-01T10:44Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: Gmail draft em-1201c (Cornerstone Caregiving Northbrook, home care class, first) ready for the operator; stopped: no-worthwhile-work; resume: ACQ-348 at 12:00Z, backlog discovery 12:42Z",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none (step 8 operator prep only)",
-    "next": "no",
-    "wake_minutes": 46,
-    "next_due_utc": "2026-12-01T12:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.0,
-    "budget_used_hours_7d": 15.3,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "work_now false at 10:42Z; took lock under NEVER IDLE. (1) Facebook: post texts ready for every slot 2-10 Dec plus 6 banked for January. (2) Referrers: Cornerstone Northbrook proposal turned into Gmail draft (Chicago 1 Dec drafts 1 of 2); 7 other drafts already wait for the operator. (3) Live pages: Chicago 1 Dec cap of 3 used (#125, #126, #131). (4) New pages: cap of 4 used (pay-for-memory-care, #128, #130, 6 AM page); drafts push window closed 10:45-13:15Z; DEMAND topic paid-family-caregiver reaches 30 hours at 15:33Z if the 6 AM routine skips it. (5) Strategy lab: S01-S21 all answered; named fixes (header Start label, assessment name, byline, sourcing link) already merged in #121, #122, #…",
-    "resume_when": "12:00Z ACQ-348 due; 12:42Z backlog discovery; 15:33Z the paid-family-caregiver DEMAND topic becomes buildable by the worker if the 6 AM routine has not written it; a new Make Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 29,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T05:05Z",
+   "written_utc": "2026-12-04T05:12Z",
    "eligible_now": 1,
    "next_due": [
     {
@@ -22027,7 +22036,7 @@
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": []
   },
-  "next_discovery": "Next due: live-page review PRs from 06:00Z (ACQ-420, 421, 422, 464, 465, 468, 478, 501, 502, 524; three a Chicago day); monitor about 16:00Z; backlog discovery after 14:47Z. Waiting on Joseph's side: package #168 (merged by the supervising session) and decision A (Westminster Place phone line).",
+  "next_discovery": "Next due: live-page review PRs from 06:00Z (ACQ-420, 421, 422, then 464, 465, 468; three a Chicago day); monitor about 15:40Z; backlog discovery after 14:47Z. Frontier: 709 questions explored, 145 in 24 h with 0 tasks added; the last six (F658-F663) also added nothing. Waiting on Joseph: package #168 and decision A (Westminster Place phone line).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
