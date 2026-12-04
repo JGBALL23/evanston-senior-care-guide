@@ -351,3 +351,6 @@ F823-katz-two-step-flow.md
 F824-center-for-independent-futures.md
 F825-lewin-channels-gatekeepers.md
 F826-amazon-working-backwards.md
+- F827 WebAIM Million (2026): watch, the rendered accessibility scan of the live site was refused by the session's permission check (4 Dec 2026).
+- F828 Google link best practices: drop (clean), 0 empty and 0 generic internal anchors on main 209f38e (4 Dec 2026).
+- F829 Luke Wroblewski, first phone screen: watch, not started because its rendered check is the same kind of run that was refused (4 Dec 2026).

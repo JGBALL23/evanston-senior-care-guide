@@ -17168,8 +17168,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSb1nW7ED5z3UWGHj28",
-   "utc": "2026-12-04T11:32Z",
-   "since_utc": "2026-12-04T11:32Z"
+   "utc": "2026-12-04T11:37Z",
+   "since_utc": "2026-12-04T11:32Z",
+   "productive_min": 2
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
@@ -23501,6 +23502,39 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T11:37Z",
+     "run": "cse_014eaiSb1nW7ED5z3UWGHj28",
+     "key": "frontier-f829",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "Not studied 4 Dec 2026: the first-screen check needs rendered pages in the session's browser, the same kind of run the permission check refused for F827 this session; not attempted by another route. WATCH: reopens when a rendered check of live pages can run.",
+     "verdict": "watch"
+    },
+    {
+     "utc": "2026-12-04T11:37Z",
+     "run": "cse_014eaiSb1nW7ED5z3UWGHj28",
+     "key": "frontier-f828",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 4 Dec 2026: Google Search Central 'Link best practices for Google' (anchor text sections). Static read of main 209f38e _dist (78 HTML files): 0 empty and 0 generic internal anchors; Medicare hub 27 inbound (18 with its question as anchor); /assisted-living-evanston/ 7 inbound with descriptive text. One candidate …",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-04T11:37Z",
+     "run": "cse_014eaiSb1nW7ED5z3UWGHj28",
+     "key": "frontier-f827",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "Read 4 Dec 2026: WebAIM Million 2026 report (webaim.org/projects/million/): six failures cover 96% of detected errors. Planned axe-core 4.10.2 scan of every sitemap URL (Playwright, iPhone 13) was refused by the session's permission check; not retried, no other route. Static read of main 209f38e: 0 empty internal link…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-04T11:31Z",
      "run": "cse_014eaiSavXEnJE3RZwWoSGmq",
      "key": "quality-audit-assisted-living-tax-deduction-parent",
@@ -25111,39 +25145,6 @@
      "candidates": 5,
      "added": 0,
      "result": "Konrath's four SNAP tests (read 4 Dec: snap-selling page, free book preview PDF, SNAP study guide PDF, Email Message Evaluator, two blog articles). Score of 16 ready PJ08 emails, 0-2 per test: Simple 25/30, iNvaluable 22/30, Aligned 28/30, Priority 1/30. Priority is the one consistent fail: no email gives a reason the…",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-04T06:58Z",
-     "run": "cse_014eaiScJBGZ5nqtEoFsLffB",
-     "key": "frontier-f683",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: Kennedy's No B.S. Direct Marketing excerpt on Entrepreneur ('The 3 Ms', 17 Jul 2018); magneticmarketing.com 'The Message Mistake Costing You Sales' (13 Aug 2026) and 'direct-marketing-strategies-for-small-businesses'. Finding: openings (F634) and closes (F677/F682) already speak to one referrer class.…",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-04T06:51Z",
-     "run": "cse_014eaiSasC51P6gzsUWTDysD",
-     "key": "frontier-f678",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026 (agent in this session, phone-sized browser, no form touched): mathnasium.com/, /how-it-works, /faq, /math-centers/glenview, /glenview/enrollment and the booking page its button opens (viewed only). The free first step carries the button's own name on every page and is always followed by the same three…",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-04T06:50Z",
-     "run": "cse_014eaiSasC51P6gzsUWTDysD",
-     "key": "frontier-f681",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 6,
-     "added": 0,
-     "result": "Read 4 Dec 2026 (agent in this session): cityofevanston.org fire File of L.I.F.E., community programs and FAQ pages; skokie.org/1432, /354; wilmette.gov/287, /284; northbrook.il.us/298, /859; cityhpil.com fire community programs; Winnetka, Glenview, Lake Forest fire pages; ageguide.org Illinois TRIAD list; PMC6041994;…",
      "verdict": "act"
     }
    ],
@@ -40112,6 +40113,57 @@
      "run": "cse_014eaiSavXEnJE3RZwWoSGmq",
      "added": 0,
      "result": "Read 4 Dec 2026: Vogels, 'Working Backwards' (allthingsdistributed.com, 2006, whole post). Wrote the referrer offer's press release and 5-question FAQ against main 209f38e (who-to-call PDF text, template pj08-offer-template-spin.md). Untrue answers are already tracked: planner PDF not yet deployed (#168), no correction route (L17a, Joseph). A 're-checked monthly' line on the sheet was not added: a public cadence promise with no referrer asking. WATCH: reopens on a referrer question or when the planner is live. Note ops/strategy/F826-amazon-working-backwards.md."
+    },
+    {
+     "id": "F827",
+     "priority": 2,
+     "lever": "teacher: WebAIM Million 2025",
+     "question": "LEARN. TEACHER (WebAIM, 'The WebAIM Million', its yearly accessibility analysis of the top 1,000,000 home pages, read on webaim.org; field: measured web accessibility failures, untouched by the notes). WebAIM names the six most common detectable failures (low contrast text, missing image alternative text, empty links, missing form input labels, empty buttons, missing document language). Measured on every live page in the sitemap, which of the six does the guide still have, on which pages, and can the cause be fixed now in one small review PR?",
+     "evidence": "Keyword search of planner/frontier/questions on 4 Dec 2026: 0 mentions of 'WebAIM Million' or 'empty link'. F37 (contrast) and F154 (axe on 4 pages) measured a few pages, not the whole sitemap of 75+ pages after package #168.",
+     "output": "note; a fix review PR against main (BUILD WHAT YOU FIND; 2 of 6 fix PRs used on 4 Dec) or 'clean' with the counts",
+     "why": "Older readers and adult children on phones are the guide's readers; an empty link or unlabeled control on a page families reach is a broken next step on the way to the tour request.",
+     "status": "explored",
+     "added_utc": "2026-12-04T11:36Z",
+     "added_by": "cse_014eaiSb1nW7ED5z3UWGHj28",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T11:37Z",
+     "run": "cse_014eaiSb1nW7ED5z3UWGHj28",
+     "added": 0,
+     "result": "Read 4 Dec 2026: WebAIM Million 2026 report (webaim.org/projects/million/): six failures cover 96% of detected errors. Planned axe-core 4.10.2 scan of every sitemap URL (Playwright, iPhone 13) was refused by the session's permission check; not retried, no other route. Static read of main 209f38e: 0 empty internal links. WATCH: reopens when a rendered check of live pages can run. Note ops/strategy/F827-webaim-million.md."
+    },
+    {
+     "id": "F828",
+     "priority": 2,
+     "lever": "teacher: Google link best practices",
+     "question": "LEARN. TEACHER (Google Search Central, 'Link best practices for Google': crawlable links and anchor text, read on developers.google.com; field: search engine documentation on internal linking, untouched by the notes). Google says anchor text should be descriptive and tell people and Google something about the page linked to. Counted across every live page, how many internal links to guides use generic anchors ('here', 'this guide', 'read more', 'learn more', a bare URL), which guides receive them, and is there one template-level or page-level fix that gives the weakest-ranked buyer and Medicare pages descriptive anchors?",
+     "evidence": "Keyword search of planner/frontier/questions on 4 Dec 2026: 0 mentions of 'link best practices'; 'anchor text' appears 3 times, never as an audit of the whole site. Search Console 2-29 Nov: does-medicare-pay-for-senior-care 1239 impressions at position 32.4, 0 clicks; independent-living-evanston 1 impression.",
+     "output": "note; a fix review PR against main or a task for the 5 Dec live-page slots, or 'clean' with the counts",
+     "why": "Search reach is the bottleneck (8 clicks in 28 days); internal anchor text is a ranking signal the worker controls without anyone's approval.",
+     "status": "explored",
+     "added_utc": "2026-12-04T11:36Z",
+     "added_by": "cse_014eaiSb1nW7ED5z3UWGHj28",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T11:37Z",
+     "run": "cse_014eaiSb1nW7ED5z3UWGHj28",
+     "added": 0,
+     "result": "Read 4 Dec 2026: Google Search Central 'Link best practices for Google' (anchor text sections). Static read of main 209f38e _dist (78 HTML files): 0 empty and 0 generic internal anchors; Medicare hub 27 inbound (18 with its question as anchor); /assisted-living-evanston/ 7 inbound with descriptive text. One candidate (more links to /assisted-living-evanston/) already decided under ACQ-483 / PR #165, measure first. DROP (clean). Note ops/strategy/F828-google-link-best-practices.md."
+    },
+    {
+     "id": "F829",
+     "priority": 2,
+     "lever": "teacher: Luke Wroblewski, mobile",
+     "question": "LEARN. TEACHER (Luke Wroblewski, product designer, his own essays on lukew.com about mobile design and primary actions; field: mobile interaction design, untouched by the notes). On a phone, what does the first screen of the four guides with the most Search Console impressions (does-medicare-pay-for-senior-care, va-caregiver-support-program, illinois-benefit-access-program, illinois-nursing-home-preadmission-screening) show: does the reader see the answer to the query and one clear local next step, and is anything taking first-screen space that a mobile-first rule would cut?",
+     "evidence": "Keyword search of planner/frontier/questions on 4 Dec 2026: 0 mentions of Wroblewski, lukew or 'primary action'. Search Console 2-29 Nov: these four pages hold 1787 of 2461 impressions (73%).",
+     "output": "note; a fix review PR against main (guide template) or a task for the 5 Dec live-page slots, or 'nothing to apply' with the reason",
+     "why": "The pages that already get impressions are where a visitor first meets the guide; their first phone screen decides whether a visitor goes on toward the tour request.",
+     "status": "explored",
+     "added_utc": "2026-12-04T11:36Z",
+     "added_by": "cse_014eaiSb1nW7ED5z3UWGHj28",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T11:37Z",
+     "run": "cse_014eaiSb1nW7ED5z3UWGHj28",
+     "added": 0,
+     "result": "Not studied 4 Dec 2026: the first-screen check needs rendered pages in the session's browser, the same kind of run the permission check refused for F827 this session; not attempted by another route. WATCH: reopens when a rendered check of live pages can run."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
