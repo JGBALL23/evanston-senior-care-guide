@@ -362,3 +362,9 @@ F826-amazon-working-backwards.md
 | F848 | Village of Northbrook Senior Housing Resources directory | act: listings are housing sites and programs only; optional call removed from Joseph's list |
 - F852 Ariely, social vs market norms (4 Dec 2026): drop. Referrer emails already offer one free sheet, ask nothing in return and carry no trade wording; the disclosure stays. ops/strategy/F852-ariely-social-norms.md
 - F864 (4 Dec 2026): Sethi, customers' exact words -> watch; 'cover' title held for PJ01's ~9 Dec read.
+- F900 HLAA Chicago North Shore chapter: drop (hearing-only resource lists; host already on roster).
+- F901 National MS Society housing pages: watch (pages render by script, unreadable).
+- F902 Stephen Ministry congregations: watch (new referrer class D-stephen-ministry; ready_stock_hold until 11 Dec).
+- F903 Guy Kawasaki evangelism: watch (method pages behind bot checks).
+- F904 Covey, Speed of Trust: drop (already applied).
+- F905 Zola venue path: drop (applied or forbidden).
