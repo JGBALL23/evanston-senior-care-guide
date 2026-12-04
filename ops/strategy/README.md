@@ -356,3 +356,4 @@ F826-amazon-working-backwards.md
 - F829 Luke Wroblewski, first phone screen: watch, not started because its rendered check is the same kind of run that was refused (4 Dec 2026).
 - F836 relational organizing (act: P-WARM-PRO), F837 realtor geographic farming (watch), F838 Moore beachhead (watch, unreadable), F839 RoundTable letter (act: ops/proposals/letter-roundtable-holiday-visit.md), F840 Falk facilitators (watch), F841 Godin remarkable (watch). 4 Dec 2026, cse_014eaiScyHFHVd5CZ77YZgaU.
 | F843 | five library sites (Glenview, Highland Park, Morton Grove, Deerfield, Park Ridge) | act: HP library social services added to the referrer roster (held by stock rule); Glenview drop (non-profit scope); three unread, watch |
+| F844 | Peck Ritchey and Charous sites | drop: form-only intake routes, no general address; two roster records |

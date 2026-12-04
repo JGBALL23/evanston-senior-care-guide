@@ -17168,9 +17168,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSck3knFqV4gyiDQbFt",
-   "utc": "2026-12-04T12:36Z",
+   "utc": "2026-12-04T12:37Z",
    "since_utc": "2026-12-04T12:33Z",
-   "productive_min": 2
+   "productive_min": 3
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
@@ -23499,6 +23499,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T12:37Z",
+     "run": "cse_014eaiSck3knFqV4gyiDQbFt",
+     "key": "frontier-f844",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "Read 4 Dec 2026: web search (directories as pointers), peckritchey.com and charouslaw.com home/contact (web reader; curl 403). Both publish only a consultation form, no general address; Peck Ritchey's resource center has no suggestion route (F36). Two DROP roster records. Note ops/strategy/F844-north-shore-elder-law-r…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-04T12:36Z",
      "run": "cse_014eaiSck3knFqV4gyiDQbFt",
      "key": "frontier-f843",
@@ -25134,17 +25145,6 @@
      "added": 0,
      "result": "Read 4 Dec 2026: Misner's VCP column (entrepreneur.com 62140), 'Don't Sell to Your Network: Educate Them' (entrepreneur.com 165868), and his 'VCP Process: V + C Does Not = P' (Goodreads repost, opening only). Diagnosis: all 24 PJ08 relationships are at visibility at best (one cold email, 0 human replies), and each ema…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T07:36Z",
-     "run": "cse_014eaiSaXTfvALtYqSt3JtfW",
-     "key": "frontier-f697",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 3,
-     "added": 0,
-     "result": "Read 4 Dec 2026 (curl): westdeerfieldtownship.org senior-health-services and home (contact 522; COVID notice still up, newest newsletter Spring 2024); deerfieldparks.org Patty Turner Center, Social Services and Contact Us; deerfield.il.us home (no senior department). Qualified: Patty Turner Center Social Services, fre…",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -40407,6 +40407,23 @@
      "run": "cse_014eaiSck3knFqV4gyiDQbFt",
      "added": 0,
      "result": "Read 4 Dec 2026: Glenview PL /community-resources/ (non-profit-only scope: drop) and its suggestion form; Highland Park PL /online-resources (databases only) and Social Services page (coordinator who gives one-on-one referrals: new PJ08 roster record, email held by ready_stock_hold); Morton Grove PL home (defers to Village page, 403); Deerfield PL 403; Park Ridge PL unreachable via proxy: watch until readable. Note ops/strategy/F843-north-shore-library-pages.md."
+    },
+    {
+     "id": "F844",
+     "priority": 3,
+     "lever": "referrers (PJ08): North Shore elder law…",
+     "question": "PARTNERS (addendum CLIENT ACQUISITION FIRST, item 1: elder law). Beyond Pestinger, Heartland/ElderSmart and CDEL, which elder law firms with a North Shore office (Peck Ritchey, Northbrook; Charous, Northbrook) publish family-facing resource pages and a general contact route, so that each can be a roster record for referrer email when the ready-stock hold lifts?",
+     "evidence": "Each firm's own site, read this session; web search 4 Dec 2026 (directory listings as pointers only).",
+     "output": "growth.json orgs records (ACT held, WATCH or DROP) with evidence; no draft while ready_stock_hold holds.",
+     "why": "Elder law attorneys meet families at the Medicaid and placement decision; only three are on the roster.",
+     "status": "explored",
+     "added_utc": "2026-12-04T12:37Z",
+     "added_by": "cse_014eaiSck3knFqV4gyiDQbFt",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T12:37Z",
+     "run": "cse_014eaiSck3knFqV4gyiDQbFt",
+     "added": 0,
+     "result": "Read 4 Dec 2026: web search (directories as pointers), peckritchey.com and charouslaw.com home/contact (web reader; curl 403). Both publish only a consultation form, no general address; Peck Ritchey's resource center has no suggestion route (F36). Two DROP roster records. Note ops/strategy/F844-north-shore-elder-law-routes.md."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
