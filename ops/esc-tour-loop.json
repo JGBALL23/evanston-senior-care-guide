@@ -17168,8 +17168,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSavXEnJE3RZwWoSGmq",
-   "utc": "2026-12-04T11:25Z",
-   "since_utc": "2026-12-04T11:23Z"
+   "utc": "2026-12-04T11:26Z",
+   "since_utc": "2026-12-04T11:23Z",
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
@@ -23485,6 +23486,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-04T11:26Z",
+     "run": "cse_014eaiSavXEnJE3RZwWoSGmq",
+     "key": "frontier-f821",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 4 Dec 2026: northbrook.info home navigation, /adults/, /resource/ (A-Z databases only), /home-delivery-service/, /contact-us/, /program-application/. No older-adult page, no community-resource list, no rack or listing route; the only route is a talk proposal (two references, no-solicitation pledge). WATCH in grow…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-04T11:14Z",
      "run": "cse_014eaiScnpCojct6EnJRuXbJ",
      "key": "frontier-f820",
@@ -25118,17 +25130,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Read 4 Dec 2026: lifeline.com /business/, /business/customers/referrers/, /business/refer/, /business/customers/partners/, /buyers-guide/caregivers-guide/, /sitemap/ (/campaign/senior-living/ came back empty); then Illinois Department on Aging Community Care Program and maps pages, CCU map PDFs, North Shore Senior Cen…",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-04T06:40Z",
-     "run": "cse_014eaiSecNCawo7JZW1wzWAV",
-     "key": "frontier-f676",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: acquisition.com/training/leads outline; /training/leads14 is video only with no caption track; The Game podcast's official RSS feed item 'Part 10: Affiliates and Partners | $100M Leads Book' with its published VTT transcript, read whole (~8,100 words), and Part 9's employees chapter (nothing applies).…",
      "verdict": "act"
     }
    ],
@@ -40003,9 +40004,14 @@
      "evidence": "keyword search of planner/frontier/questions and ops/growth.json on 4 Dec 2026 finds at most one passing mention of this source and no question about it. Addendum CLIENT ACQUISITION FIRST (4 Dec): reach is the bottleneck (cloud.json scoreboard: 0 tour requests; Make Search Console read 2 Dec: 2461 impressions, 8 clicks in 28 days); growth.json holds 67 referrer orgs of the 100 PJ08 wants.",
      "output": "note; ACT/WATCH/DROP in growth.json orgs (roster only while ready_stock_hold holds)",
      "why": "Northbrook is a North Shore town within touring distance; its library is where older adults and adult children look for local help before a care decision.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T11:24Z",
-     "added_by": "cse_014eaiSavXEnJE3RZwWoSGmq"
+     "added_by": "cse_014eaiSavXEnJE3RZwWoSGmq",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T11:26Z",
+     "run": "cse_014eaiSavXEnJE3RZwWoSGmq",
+     "added": 0,
+     "result": "Read 4 Dec 2026: northbrook.info home navigation, /adults/, /resource/ (A-Z databases only), /home-delivery-service/, /contact-us/, /program-application/. No older-adult page, no community-resource list, no rack or listing route; the only route is a talk proposal (two references, no-solicitation pledge). WATCH in growth.json orgs: reopens if Joseph opts in to teaching the talk (paired with New Trier Extension). Note ops/strategy/F821-northbrook-public-library.md."
     },
     {
      "id": "F822",
