@@ -15545,10 +15545,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T03:16Z",
-  "event": "Make controller: completion of cse_014eaiSaW2LqzV31H1P9GL7T",
-  "picked": "none (frontier F634 act, F635 watch, F636 act, F637 act, F638 act, F639 watch)",
-  "why": "Worked: six studies F634-F639 (SPIN offer template, liaison follow-up plan, AARP Illinois offer em-1208x, five-referrer cultivation plan; Seniorly and public-access TV watch); stopped: no-worthwhile-work; resume: monitor 04:44Z, package cut 05:00Z"
+  "utc": "2026-12-04T03:26Z",
+  "event": "Make controller: completion of cse_014eaiSavPJQcvTEEMvVtZL8",
+  "picked": "none (frontier F640-F645 explored)",
+  "why": "Worked: opened and answered six studies F640-F645 (link reclamation, Sunrise path, dental/eye offices, condo newsletters: drop; Sugarman, Caples: watch, unreadable); nothing applied; stopped: no-worthwhile-work; resume: monitor 04:44Z, package cut 05:00Z"
  },
  "last_verified_action": "ACQ-583 done 2026-12-04T02:38Z: Review PR #175 against main (branch claude/il-stay-home-comparison, head 59ff01b): under 'What it costs' on independent-living-evanston, a list of the current …",
  "last_stop": {
@@ -16466,15 +16466,74 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScywBQNEReDn1Prush",
-   "utc": "2026-12-04T03:26Z",
-   "since_utc": "2026-12-04T03:17Z",
-   "productive_min": 8
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScywBQNEReDn1Prush",
+    "start_utc": "2026-12-04T03:17Z",
+    "end_utc": "2026-12-04T03:26Z",
+    "launch": "completion of cse_014eaiSavPJQcvTEEMvVtZL8",
+    "outcome": "Worked: opened and answered six studies F640-F645 (link reclamation, Sunrise path, dental/eye offices, condo newsletters: drop; Sugarman, Caples: watch, unreadable); nothing applied; stopped: no-worthwhile-work; resume: monitor 04:44Z, package cut 05:00Z",
+    "done": 0,
+    "changed": 7,
+    "tasks": "none (frontier F640-F645 explored)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T04:44Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 12.8,
+    "budget_used_hours_7d": 21.8,
+    "productive_min": 8,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready: none; plan: not due; sweep: none due; fallback: resting until 14:47Z; projects: none due; project discovery: not due; frontier: six opened and answered this session (F640 drop, F641 drop, F643 drop, F645 drop, F642 watch, F644 watch); monitor not due until 04:44Z; package window opens 05:00Z; INSPECT rota: I07 done 4 Dec (F579), post visibility handed to the operator 3 Dec and state.json still shows no outcome for fb-rp-1130, fb-evsk-1202, fb-nsh-1203 (no new evidence to add)",
+    "resume_when": "monitor due 04:44Z; daily package cut window 05:00Z; ACQ-518/525 at 05:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 36,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 6,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f644",
+      "frontier-f642",
+      "frontier-f645",
+      "frontier-f643",
+      "frontier-f641",
+      "frontier-f640"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSavPJQcvTEEMvVtZL8",
     "start_utc": "2026-12-04T03:05Z",
@@ -21862,60 +21921,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSfEZZBkScvYsHQUWfE",
-    "start_utc": "2026-12-01T08:57Z",
-    "end_utc": "2026-12-01T09:00Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: publish plan +0, draft-review +0, demand-questions +0 (driving-review topic: no allowed source host); stopped: no-worthwhile-work; resume: 09:35Z demand planner",
-    "done": 0,
-    "changed": 3,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 30,
-    "next_due_utc": "2026-12-01T09:35Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.7,
-    "budget_used_hours_7d": 15.9,
-    "productive_min": 2,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Make GSC read 2026-11-25T20:35Z already recorded. plan publish +0 (all 28 packets on main, in batch #120 or the Evanston stack in #123; batch pages match drafts apart from deliberate desc ports; #120 and #123 open, clean). sweep draft-review +0 (no unreviewed drafts page). sweep demand-questions +0, recorded at 08:59Z, 34 min before its 09:33Z due time (my mistake: the session clock read earlier than I assumed): unsafe-driver family review topic fails, because the only sources are ilsos.gov and ilga.gov (not allowed hosts; ilga 503); watch. NEVER IDLE 1-5 as at 08:12Z: post texts ready to 10 Dec; referrer follow-ups wait on #123; live-page GSC candidates all changed within 28 days or too th…",
-    "resume_when": "09:35Z demand planner cooldown end; 09:58Z search lane; 12:00Z ACQ-348 and 6 AM drafts page; 12:42Z backlog discovery; a merge of #123; a new Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 29,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T03:16Z",
+   "written_utc": "2026-12-04T03:26Z",
    "eligible_now": 1,
    "next_due": [
     {
