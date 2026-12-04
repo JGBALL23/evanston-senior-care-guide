@@ -16403,10 +16403,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T22:08Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none (frontier F906-F917 explored)",
-  "why": "Worked: 12 study questions answered (F906-F917: 2 act, 6 watch, 3 drop... ), banked post P-GAIN-F909, em-1214b sourcing line; stopped: context-full; resume: next session takes F918-F923"
+  "utc": "2026-12-04T22:15Z",
+  "event": "Make controller: completion of cse_014eaiSeseoqYSfpwh4tS3G",
+  "picked": "none (no ready tasks; 6 frontier answers)",
+  "why": "Worked: answered frontier F918-F923 (1 act: banked talk post P-TALK-F747 now makes the visit a request; 3 watch, 2 drop); stopped: no-worthwhile-work; resume: backlog discovery 23:31Z"
  },
  "last_verified_action": "ACQ-614 done 2026-12-04T18:17Z: Opened review PR #187 'Publish batch: 1 guides' from claude/publish-batch-20261204-1 (head afe0627, cut from main): ported parent-losing-sight-medicare-va-illi…",
  "last_stop": {
@@ -17365,15 +17365,74 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSaeLfBzgj9D873sP5x",
-   "utc": "2026-12-04T22:15Z",
-   "since_utc": "2026-12-04T22:09Z",
-   "productive_min": 6
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-04T15:00Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSaeLfBzgj9D873sP5x",
+    "start_utc": "2026-12-04T22:09Z",
+    "end_utc": "2026-12-04T22:15Z",
+    "launch": "completion of cse_014eaiSeseoqYSfpwh4tS3G",
+    "outcome": "Worked: answered frontier F918-F923 (1 act: banked talk post P-TALK-F747 now makes the visit a request; 3 watch, 2 drop); stopped: no-worthwhile-work; resume: backlog discovery 23:31Z",
+    "done": 0,
+    "changed": 7,
+    "tasks": "none (no ready tasks; 6 frontier answers)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T23:31Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 14.0,
+    "budget_used_hours_7d": 17.8,
+    "productive_min": 6,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready queue empty; monitor not due (last 15:00Z, next 03:00Z); package done today (next window 05:00Z); plan not due (no plannable lanes; cooldown ends 05:44Z); sweep: none due (search-presence 05:09Z); backlog discovery resting until 23:31Z; project steps none due; project discovery not due; frontier F918 act, F919 watch (no North Shore Better Breathers club readable), F920 drop (calculator and planner state no risks), F921 watch (benefitscheckup.org not an allowed host, page unreadable), F922 watch, F923 drop; frontier list now empty; 7 waiting_on_owner tasks untouched",
+    "resume_when": "backlog discovery due 23:31Z; ACQ-444 and monitor 03:00Z; daily package cut 05:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 69,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 6,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f923",
+      "frontier-f922",
+      "frontier-f921",
+      "frontier-f920",
+      "frontier-f919",
+      "frontier-f918"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSaeseoqYSfpwh4tS3G",
     "start_utc": "2026-12-04T21:57Z",
@@ -22531,76 +22590,10 @@
     "projects_stepped": 1,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbk8T598h6PsG8ALxi",
-    "start_utc": "2026-12-03T10:44Z",
-    "end_utc": "2026-12-03T10:48Z",
-    "launch": "completion of cse_014eaiScRfyH4YksxzjLfbN7",
-    "outcome": "Worked: I01 links after #159 (14 of 14 clean, before deploy) and I07 Gmail (clean); 3 LEARN questions added; stopped: no-worthwhile-work; resume: ACQ-489 at 12:45Z, daily caps reset 4 Dec 06:00Z",
-    "done": 0,
-    "changed": 6,
-    "tasks": "none worked; frontier F332 drop, F333 drop, F338 drop (duplicate of F332); added F339, F340, F341",
-    "next": "no",
-    "wake_minutes": 87,
-    "next_due_utc": "2026-12-03T12:45Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 8.5,
-    "budget_used_hours_7d": 19.1,
-    "productive_min": 1,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Event waits ACQ-396, ACQ-484: still blocked by the citation-host gate (alz.org, consumerfinance.gov, hud.gov not in main's check-guides.js or ROUTINE.md). Monitor not due (last 05:03Z). Package cut done today, no recut due. Frontier: F332/F338 I01 after #159 answered (clean), F333 I07 answered (clean); F334-F337 deferred to 4 Dec by the previous session (post not yet a day old; live-page cap used). Search avenue: 2 Dec Search Console read already mined today (F95, search-assisted-living-cost-evanston-query); top queries are Medicare and assisted living, served by #167 in package #168. Queue: 35 tasks waiting on data or dates, 20+ of them live-page additions deferred by the 3-a-day cap to 4-…",
-    "resume_when": "ACQ-489 after-merge check of #159 at 12:45Z (publish task from 12:27Z); ACQ-076 and project step at 15:00Z; daily caps and F334-F341 from 4 Dec 06:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 24,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 3,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-03T10:48Z",
-      "run": "cse_014eaiSbk8T598h6PsG8ALxi",
-      "explorations": 3,
-      "avenue_classes": [
-       "frontier"
-      ],
-      "tasks_added": 0,
-      "skipped": "Previous session (ended 10:43Z, one minute before this one) recorded 54 explorations across frontier, quality, needs, search and channels and queued 11 tasks, all now deferred by daily caps; a new ne…",
-      "rest_hours": 12
-     }
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f333",
-      "frontier-f332",
-      "frontier-f338"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T22:08Z",
+   "written_utc": "2026-12-04T22:15Z",
    "eligible_now": 1,
    "next_due": [
     {
@@ -22662,7 +22655,7 @@
    "merged_utc": "2026-12-04T09:47Z",
    "merge_sha": "209f38e60"
   },
-  "next_discovery": "Backlog discovery at 23:31Z, monitor 03:00Z and the package cut at 05:00Z 5 Dec come due next; ACQ-598 waits on PR #183, ACQ-513/516/517/520 on citation-host answers, 98 ready items on the operator.",
+  "next_discovery": "Frontier list is empty after F918-F923 (one act, P-TALK-F747); the next session opens six new questions and studies. Backlog discovery due 23:31Z, monitor 03:00Z, package cut 05:00Z. Waiting on Joseph: citation hosts ACQ-513/516/517/520, PR-dependent ACQ-396/484/598.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
