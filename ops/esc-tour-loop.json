@@ -16124,10 +16124,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T10:57Z",
-  "event": "Make controller: completion of cse_014eaiSdc1qQ4ypcwpT98tdh",
+  "utc": "2026-12-04T11:03Z",
+  "event": "Make controller: completion of cse_014eaiSajSVHPuaCVr78LWmq",
   "picked": "none",
-  "why": "Worked: six study blocks F803-F808 (5 drop, 1 watch), no task passed; stopped: no-worthwhile-work; resume: F334/F548 inspections due 12:00Z and 15:30Z"
+  "why": "Worked: six study blocks F809-F814 (4 drop, 2 watch), 2 orgs recorded, no task passed. stopped: no-worthwhile-work; resume: 15:00Z ACQ-076, ACQ-514 and project step"
  },
  "last_verified_action": "ACQ-596 done 2026-12-04T10:25Z: Review PR #183 (claude/independent-living-drawbacks, head 5240468, from main 209f38e which already holds #175): new section 'The drawbacks, stated plainly' on …",
  "last_stop": {
@@ -17054,15 +17054,74 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeM6wSwcGFRXEVuAwk",
-   "utc": "2026-12-04T11:02Z",
-   "since_utc": "2026-12-04T10:58Z",
-   "productive_min": 6
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeM6wSwcGFRXEVuAwk",
+    "start_utc": "2026-12-04T10:58Z",
+    "end_utc": "2026-12-04T11:03Z",
+    "launch": "completion of cse_014eaiSajSVHPuaCVr78LWmq",
+    "outcome": "Worked: six study blocks F809-F814 (4 drop, 2 watch), 2 orgs recorded, no task passed. stopped: no-worthwhile-work; resume: 15:00Z ACQ-076, ACQ-514 and project step",
+    "done": 0,
+    "changed": 3,
+    "tasks": "none",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T15:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 14.0,
+    "budget_used_hours_7d": 22.6,
+    "productive_min": 6,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "No ready task; package 4 Dec done (#168 merged); monitor not due (next 15:41Z); no sweep, plan or project due; backlog fallback resting to 22:31Z; INSPECT rota current (calendar 1 Dec, Google results 3 Dec, links/printables/numbers/share cards 4 Dec); drafts push window closed 10:45-13:15Z and DEMAND Open topics belong to the 6 AM routine (low-vision eligible for worker build only after 14:52Z); referrer email drafts held by ready_stock_hold (32 ready unsent). Six study blocks answered with sources read. Note for the supervisor: the last ~30 frontier answers across three sessions added 0 tasks; the constraint is sending the 32 ready emails, not finding more.",
+    "resume_when": "2026-12-04T15:00Z: ACQ-076, ACQ-514 and the project step fall due; or a reply, merge or new Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 57,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 6,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f814",
+      "frontier-f813",
+      "frontier-f812",
+      "frontier-f811",
+      "frontier-f810",
+      "frontier-f809"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSajSVHPuaCVr78LWmq",
     "start_utc": "2026-12-04T10:50Z",
@@ -22536,76 +22595,10 @@
      "planning: build"
     ],
     "discovery_room": false
-   },
-   {
-    "run": "cse_014eaiSdtAwUEtdmRfmjCJAv",
-    "start_utc": "2026-12-02T17:12Z",
-    "end_utc": "2026-12-02T17:40Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: package #143 confirmed merged and live; new couples guide built, reviewed and corrected (PR #150, verified); ilga citation check via ILGA repository (PR #151); F90 answered; PJ08 email text; stopped: no-worthwhile-work; resume: 20:12Z sweep / 20:35Z reserve",
-    "done": 9,
-    "changed": 16,
-    "tasks": "ACQ-430 done, ACQ-377 done, ACQ-431 done, ACQ-432 done, ACQ-433 done (reopened A-4), ACQ-434 done, ACQ-435 done, ACQ-402 done",
-    "next": "no",
-    "wake_minutes": 32,
-    "next_due_utc": "2026-12-02T18:42Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.3,
-    "budget_used_hours_7d": 15.5,
-    "productive_min": 18,
-    "deliverables": [
-     "verification:2b35400",
-     "review_packet:ops/reviews/couple-different-care-needs-assisted-living-illinois.md",
-     "guide:PR #150 (47b12cf)",
-     "correction:d41cc81",
-     "verification:ops/reviews/couple-different-care-needs-assisted-living-illinois.md",
-     "correction:4a140ca",
-     "pr:151",
-     "verification:ops/reviews/couple-different-care-needs-assisted-living-illinois.md",
-     "project:PJ08 build",
-     "project:PJ01 measure",
-     "project:PJ04 measure"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "monitor: done (site OK, 0 tour requests, 0 org replies, package #143 merged 09:49Z live 12:31Z); recheck ACQ-377/402: ready and worked; ACQ-396 waiting on Joseph (alz.org host); plan technical: crawl clean +0; sweeps publish-ready +0 (no drafts-only pages) and asset-gaps +0 (GSC queries all covered); frontier F90 drop; F91-F93 not due (usage reserve room for discovery returns 20:35Z); fallback not due (room false); projects PJ01/PJ04 waiting on a Make Search Console read after 28 Nov, PJ08 step done (Niles Township text); package window closed (next cut 3 Dec 05:00Z)",
-    "resume_when": "2026-12-02T20:12Z sweep draft-review; 20:35Z usage reserve room for frontier F91-F93; a new Make Search Console read; 3 Dec 05:00Z package cut",
-    "sweep_due_left": [],
-    "sessions_24h": 18,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 1,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f90"
-     ],
-     "open_left": 4
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 3,
-    "next_work": [],
-    "discovery_room": false
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T10:57Z",
+   "written_utc": "2026-12-04T11:03Z",
    "eligible_now": 1,
    "next_due": [
     {
@@ -41323,5 +41316,5 @@
    ]
   }
  },
- "next_discovery": "Next due: F548 new-guide inspection 12:00Z, ACQ-076, ACQ-514 and project PJ06 at 15:00Z, F334 post links 15:30Z, monitor 15:41Z, sweeps 18:02Z, package cut 5 Dec 05:00Z. Referrer email prep waits on ready_stock_hold (32 drafts unsent by the operator; lifts below 15 or 11 Dec); decision A (Westminster Place phone number) waits on Joseph."
+ "next_discovery": "15:00Z: ACQ-076, ACQ-514 and the PJ08 project step fall due; 15:41Z monitor. After 13:15Z the drafts window reopens; the low-vision DEMAND topic becomes worker-buildable at 14:52Z if the 6 AM routine has not drafted it. Waiting on Joseph: decision A (Westminster Place phone number) and the ONLY YOU items."
 }
