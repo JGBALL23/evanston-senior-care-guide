@@ -1130,6 +1130,25 @@
    "priority": 2,
    "found_utc": "2026-12-04T11:17Z",
    "note": "4 Dec 2026 (cse_014eaiScnpCojct6EnJRuXbJ): the 4 Dec Chicago-day live-page improvements are used (#180, #183, #186); work it from 5 Dec 06:00Z."
+  },
+  {
+   "id": "ACQ-614",
+   "task": "Publish batch: port parent-losing-sight-medicare-va-illinois (publish-ready after corrections, Corrections verified) from drafts to a new review pull request against main",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "plan",
+   "key": "publish-batch:20261204-1",
+   "evidence": "ops/reviews/parent-losing-sight-medicare-va-illinois.md (counts line, verdict publish-ready after corrections, Corrections verified 4 Dec 2026); no open publish batch (#169 merged in package #168 on 4 Dec; #90 superseded)",
+   "expected_tour_acquisition_value": "guides live on the site sooner; enters the 5 Dec package as one merge",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR 'Publish batch: 1 guides' open against main with the build, every suite and the quotation checker passing; controller/package/batch set",
+   "priority": 1,
+   "score": 6.0,
+   "status": "ready",
+   "found_utc": "2026-12-04T18:10Z"
   }
  ],
  "completed": [
@@ -17288,7 +17307,7 @@
    "holder": "cse_014eaiSeRAWa1xaXeybm4JHM",
    "utc": "2026-12-04T18:10Z",
    "since_utc": "2026-12-04T17:57Z",
-   "productive_min": 10,
+   "productive_min": 11,
    "deliverables": [
     "guide:drafts 1f24ac2",
     "review_packet:ops/reviews/parent-losing-sight-medicare-va-illinois.md",
@@ -23297,10 +23316,10 @@
     "evidence": "ops/reviews/ packets; open pull requests; the asset on drafts and its absence from main.",
     "output": "One publish-batch task for this session (key publish-batch:<YYYYMMDD>-<n>) covering all of them: procedure step 7, Publish package.",
     "why": "Publishing is the step that turns drafts into visitors.",
-    "last_checked_utc": "2026-12-04T06:02Z",
-    "next_check_utc": "2026-12-04T18:02Z",
-    "last_result": "4 Dec: compared every slug in build-guides.py on drafts with the package branch claude/package-20261203-3 at 2f2fd90 (main plus #169 batch, #171, #172): 0 drafts pages outside main or the open package, so no publish-batch task.",
-    "last_added": 0
+    "last_checked_utc": "2026-12-04T18:10Z",
+    "next_check_utc": "2026-12-05T06:10Z",
+    "last_result": "4 Dec 2026 18:1xZ: ops/reviews packets vs main and open PRs: parent-losing-sight-medicare-va-illinois (built and reviewed this session) is publish-ready after corrections with Corrections verified and not on main or in any open PR; every other drafts slug is on main. No publish batch open (#169 mer…",
+    "last_added": 1
    },
    {
     "id": "draft-review",
@@ -23469,6 +23488,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-04T18:10Z publish-ready +1: 4 Dec 2026 18:1xZ: ops/reviews packets vs main and open PRs: parent-losing-sight-medicare-va-illinois (built and reviewed this session) is publish-ready after …",
    "2026-12-04T18:05Z asset-gaps +0: 4 Dec 2026 18:1xZ: DEMAND.md Open on drafts after this session's build: two topics left, stair-lift/home-modification (worker, 4 Dec 06:16Z, under 30 h, the 6 …",
    "2026-12-04T08:10Z demand-questions +0: 4 Dec 2026: read drafts DEMAND.md (3 Open: couples in one assisted living, low vision, home safety/stair lift; Done list) and slugs on drafts (62). Open alread…",
    "2026-12-04T07:50Z draft-review +0: 4 Dec 2026: drafts@2242f37 vs main build-guides.py slugs: 4 drafts not on main, all with review packets in ops/reviews/ (3 in batch #169; parent-living-alone-l…",
@@ -23527,8 +23547,7 @@
    "2026-11-29T06:15Z site-health +0: 29 Nov: live sitemap 49 URLs all HTTP 200; home-page checklist PDF 200; on main (86b8b6a line): test.js 768/768, check-guides.js 3655/3655, test_paying_nav 344…",
    "2026-11-29T06:13Z publish-ready +0: 29 Nov: 14 review packets read; 13 slugs already on main, medicare-guide-model-dementia-care is in open batch #101 (clean, inside package #102 cut 05:25Z today…",
    "2026-11-29T05:24Z search-presence +0: Checked 29 Nov 2026 in the research web-search index (not Google): \"assisted living cost evanston il\", \"respite care evanston il for elderly parent\", \"nursing …",
-   "2026-11-28T19:28Z asset-gaps +0: Same evidence as the build plan pass just made in this session. 28 Nov 2026 pass: evidence the lane names, read in this session. Search Console: the newest rea…",
-   "2026-11-28T18:18Z publish-ready +0: 28 Nov 18:20Z: same evidence as plan:publish this session: every qualifying drafts page (13) is in open batch #90 (effa23b) and unchanged on drafts since port …"
+   "2026-11-28T19:28Z asset-gaps +0: Same evidence as the build plan pass just made in this session. 28 Nov 2026 pass: evidence the lane names, read in this session. Search Console: the newest rea…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
