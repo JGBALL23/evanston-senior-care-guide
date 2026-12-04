@@ -359,3 +359,4 @@ F826-amazon-working-backwards.md
 | F844 | Peck Ritchey and Charous sites | drop: form-only intake routes, no general address; two roster records |
 | F845 | Christ Church Winnetka care page; Kenilworth Union and Winnetka Congregational unread | act: one roster record held by the stock rule; two watch |
 | F846 | Wilmette and Glenview congregations | watch: web search named none in either town; guessed sites unreachable from here |
+| F848 | Village of Northbrook Senior Housing Resources directory | act: listings are housing sites and programs only; optional call removed from Joseph's list |
