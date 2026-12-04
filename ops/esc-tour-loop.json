@@ -17313,7 +17313,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeRAWa1xaXeybm4JHM",
-   "utc": "2026-12-04T18:17Z",
+   "utc": "2026-12-04T18:18Z",
    "since_utc": "2026-12-04T17:57Z",
    "productive_min": 17,
    "deliverables": [
@@ -17322,11 +17322,7 @@
     "correction:drafts 26fbc10",
     "verification:ops/reviews/parent-losing-sight-medicare-va-illinois.md",
     "publish_pr:#187"
-   ],
-   "current": {
-    "what": "plan:build",
-    "since_utc": "2026-12-04T18:17Z"
-   }
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-04T15:00Z"
@@ -23577,6 +23573,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T18:18Z",
+     "run": "cse_014eaiSeRAWa1xaXeybm4JHM",
+     "key": "frontier-f868",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 4 Dec 2026: ops/strategy/F630-low-vision-services.md (Chicago Lighthouse Glenview ACT: serves North Shore older adults with vision loss, Resource Guide invites suggestions), ops/proposals/chicago-lighthouse-resource-guide.md (ready, tag em-1207l, links the who-to-call sheet) and the new page parent-losing-sight-m…",
+     "verdict": "act"
+    },
+    {
      "utc": "2026-12-04T17:08Z",
      "run": "cse_014eaiSdQ4zf1rnAzbkWzmUF",
      "key": "frontier-f867",
@@ -25212,17 +25219,6 @@
      "added": 0,
      "result": "4 Dec 2026: carescout.com/cost-of-care rendered and read (location calculator, compare, future years, Print to PDF, Embed, care-plan upsell, method caveat). Our main already has 'What Assisted Living Actually Costs in Evanston and Illinois' (cites CareScout 2025) and a cost calculator, so the query (14 impressions, po…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T08:24Z",
-     "run": "cse_014eaiSdWi7HHnNZwQi3Y3H2",
-     "key": "frontier-f722",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 3,
-     "added": 0,
-     "result": "4 Dec 2026: delwebb.com Chicago 55+ page read (named consultants, talk-or-text hours, virtual or in-person appointment, 'Request an Appointment' plus 'Request Info' forms, blanket auto-dial consent) and compared with our live independent-living-evanston (assessment that collects nothing, direct tour request, 'How a re…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -40898,6 +40894,23 @@
      "run": "cse_014eaiSdQ4zf1rnAzbkWzmUF",
      "added": 0,
      "result": "Read 4 Dec 2026: kendalathome.org home page and /in-home-consultation (curl; form fields load by script, not read; /resources/estate-planning gave no text). Path: seminar and video before asking, an advisor-facing line, what-to-expect before the form. Each already applied or noted (L02, S20, F357, F287, F633, F373). Nothing new to apply. Note ops/strategy/F867-kendal-at-home-path.md."
+    },
+    {
+     "id": "F868",
+     "priority": 3,
+     "lever": "links from local sites (addendum CLIENT…",
+     "question": "APPLY (study F630, low-vision services; new asset this session): now that a page on a parent's vision loss exists (publish batch #187), does the prepared Chicago Lighthouse (Glenview) Resource Guide email point to the page its readers most need, and should the handoff change?",
+     "evidence": "ops/strategy/F630-low-vision-services.md; ops/proposals/chicago-lighthouse-resource-guide.md; growth.json ready item for Chicago Lighthouse; the built page parent-losing-sight-medicare-va-illinois on drafts 9888e8b and PR #187.",
+     "output": "One change to the prepared handoff, or watch/drop with the reason.",
+     "why": "F630 gave the Lighthouse ACT for its senior and low-vision audience; the handoff was written before a low-vision page existed.",
+     "status": "explored",
+     "added_utc": "2026-12-04T18:18Z",
+     "added_by": "cse_014eaiSeRAWa1xaXeybm4JHM",
+     "verdict": "act",
+     "explored_utc": "2026-12-04T18:18Z",
+     "run": "cse_014eaiSeRAWa1xaXeybm4JHM",
+     "added": 0,
+     "result": "Read 4 Dec 2026: ops/strategy/F630-low-vision-services.md (Chicago Lighthouse Glenview ACT: serves North Shore older adults with vision loss, Resource Guide invites suggestions), ops/proposals/chicago-lighthouse-resource-guide.md (ready, tag em-1207l, links the who-to-call sheet) and the new page parent-losing-sight-medicare-va-illinois (drafts 9888e8b, PR #187). Applied the same session: an alternative body that links the low-vision page, to be used only if it answers 200 on the send day; growth.json ready item noted. No new task: the change is the handoff itself."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
