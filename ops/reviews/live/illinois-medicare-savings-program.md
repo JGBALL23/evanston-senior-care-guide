@@ -122,3 +122,17 @@ Corrections verified
 
 Reader: agent in cse_014eaiSf9B7NQcPM8ttPchyx
 Corrections verified: 2026-12-04, independent reader agent (cse_014eaiSf9B7NQcPM8ttPchyx), commit b758bf9; PR #173.
+
+## Reader check 2026-12-04 (commit 120cbd1)
+
+Commit 120cbd1 on claude/accuracy-20261204 (the recommended addition from the reader check of b758bf9: the full fair-hearing address in the "How to apply" paragraph; build-guides.py and _dist changed identically; no link added or changed). Quotation checker on the branch: 12 quotations, 12 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 3 short terms, 0 not found; 6 cited pages, 0 unreadable. The changed sentence quotes nothing. This reader fetched HFS 2378M (https://hfs.illinois.gov/content/dam/soi/en/web/hfs/sitecollectiondocuments/hfs2378m.pdf, HTTP 200 today) and read "Next Steps" from its XFA streams.
+
+- "If your parent is turned down or disagrees with the decision, the form says they have the right to a fair hearing, which they can ask for by calling 1-800-435-0774 (TTY 1-877-734-7429) or by writing to the department at 401 South Clinton Street, 6th Floor, Chicago, IL 60607." Source, HFS 2378M, "Next Steps": "If you are not satisfied with the actions taken on this application, you have the right to a fair hearing. You can ask for a fair hearing by calling 1-800-435-0774 (TTY: 1-877-734-7429) or by writing to the Department at 401 South Clinton Street, 6th Floor, Chicago, IL 60607. The call is free. Use this address only to ask for a fair hearing. DO NOT SEND APPLICATION TO 401 SOUTH CLINTON." Street, floor (6th, the fair-hearing floor, not the 4th/7th-floor discrimination-complaint offices), city, ZIP and both phone numbers match the form; the address is not inside quotation marks, so "department" in lower case is not a wording issue. Scope: Illinois, applicants on HFS 2378M (the parent) who are not satisfied with the decision, asking for a fair hearing. Same scope. The preceding sentence still tells families not to mail the application to 401 South Clinton, matching the form.
+- Links: commit changes none; page links against origin/main unchanged from the check of b758bf9 (internal /guides/illinois-medicaid-estate-recovery/ and /sourcing/ exist on main).
+
+Quotations checked: 0 (the changed sentence quotes nothing; all 12 page quotations re-run FOUND). Claims scope-checked: 2. Scope defects: 0. Corrections required: 0.
+
+Corrections verified
+
+Reader: agent in cse_014eaiSf9B7NQcPM8ttPchyx
+Corrections verified: 2026-12-04, independent reader agent (cse_014eaiSf9B7NQcPM8ttPchyx), commit 120cbd1; PR #173.

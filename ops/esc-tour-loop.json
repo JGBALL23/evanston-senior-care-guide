@@ -1171,24 +1171,6 @@
    "not_before": "28 days after the guide went live (3 Dec 2026)",
    "score": 8.0,
    "found_utc": "2026-12-03T20:52Z"
-  },
-  {
-   "id": "ACQ-563",
-   "task": "Verify the hearing-address addition to illinois-medicare-savings-program (commit 120cbd1 on claude/accuracy-20261204, PR #173)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:illinois-medicare-savings-program:120cbd1",
-   "priority": 1,
-   "evidence": "commit 120cbd1 on claude/accuracy-20261204 (ACQ-554)",
-   "expected_tour_acquisition_value": "quality gate before the correction reaches families",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-04T00:43Z"
   }
  ],
  "completed": [
@@ -14983,6 +14965,31 @@
    },
    "done_utc": "2026-12-04T00:43Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-563",
+   "task": "Verify the hearing-address addition to illinois-medicare-savings-program (commit 120cbd1 on claude/accuracy-20261204, PR #173)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-medicare-savings-program:120cbd1",
+   "priority": 1,
+   "evidence": "commit 120cbd1 on claude/accuracy-20261204 (ACQ-554)",
+   "expected_tour_acquisition_value": "quality gate before the correction reaches families",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-04T00:43Z",
+   "result": "Independent reader agent (this session) checked 120cbd1 against HFS 2378M 'Next Steps': address, floor, ZIP and both phone numbers match; scope same. quotecheck 12/12 FOUND. Quotations checked: 0. Claims scope-checked: 2. Scope defects: 0. Corrections required: 0. Corrections verified; no further additions. PR #173 now verified through 120cbd1.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-medicare-savings-program.md (120cbd1, PR #173)"
+   },
+   "done_utc": "2026-12-04T00:44Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -14993,7 +15000,7 @@
   "picked": "ACQ-543 done, ACQ-544 done, ACQ-545 done, ACQ-546 done, ACQ-547 done, ACQ-548 done, ACQ-549 done, ACQ-550 done, ACQ-551 done, ACQ-552 done, ACQ-553 done, ACQ-554 ready",
   "why": "Worked: accuracy PR #173 (3 live Illinois guides brought to current HFS notices, all reader-verified); 6 study questions answered; stopped: context-full; resume: next session at once (ACQ-554 ready)"
  },
- "last_verified_action": "ACQ-562 done 2026-12-04T00:43Z: Commit 120cbd1 on PR #173: the fair-hearing sentence now gives HFS 2378M's full address (401 South Clinton Street, 6th Floor, Chicago, IL 60607). All suites pa…",
+ "last_verified_action": "ACQ-563 done 2026-12-04T00:44Z: Independent reader agent (this session) checked 120cbd1 against HFS 2378M 'Next Steps': address, floor, ZIP and both phone numbers match; scope same. quotechec…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -15902,9 +15909,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf9B7NQcPM8ttPchyx",
-   "utc": "2026-12-04T00:43Z",
+   "utc": "2026-12-04T00:44Z",
    "since_utc": "2026-12-04T00:24Z",
-   "productive_min": 21,
+   "productive_min": 23,
    "deliverables": [
     "correction:710b5dd (PR #173)",
     "verification:ops/reviews/live/illinois-medicare-savings-program.md (710b5dd, PR #173)",
@@ -15914,7 +15921,8 @@
     "verification:ops/reviews/live/illinois-medicare-savings-program.md (c4ecb80, PR #173)",
     "correction:b758bf9 (PR #173)",
     "verification:ops/reviews/live/illinois-medicare-savings-program.md (b758bf9, PR #173)",
-    "correction:120cbd1 (PR #173)"
+    "correction:120cbd1 (PR #173)",
+    "verification:ops/reviews/live/illinois-medicare-savings-program.md (120cbd1, PR #173)"
    ]
   },
   "monitor": {
