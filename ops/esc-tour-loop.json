@@ -15545,10 +15545,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T02:40Z",
-  "event": "Make controller: completion of cse_014eaiSc5qcdHE5QZDf6kc12",
-  "picked": "ACQ-583 done (PR #175), ACQ-584 done (verified after three reader rounds)",
-  "why": "Worked: six studies F610-F615 (3 act, 3 watch); 4 orphaned corrected re-sends queued for the operator; PR #175 independent-living stay-home comparison, reader-verified; stopped: no-worthwhile-work; resume: next session at once"
+  "utc": "2026-12-04T02:47Z",
+  "event": "Make controller: completion of cse_014eaiSeA2RgjKDakMkVF11M",
+  "picked": "none; frontier F616 act, F617 drop, F618 drop, F619 watch, F620 watch, F621 drop; F616-F624 added",
+  "why": "Worked: six studies F616-F621 (1 act: warm one-to-one ask and L17a never reached the package, flagged for the 4 Dec cut; 2 watch, 3 drop); stopped: no-worthwhile-work; resume: F622-F624, package 05:00Z"
  },
  "last_verified_action": "ACQ-583 done 2026-12-04T02:38Z: Review PR #175 against main (branch claude/il-stay-home-comparison, head 59ff01b): under 'What it costs' on independent-living-evanston, a list of the current …",
  "last_stop": {
@@ -16466,15 +16466,84 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScnwPemb9dCnGwfVvv",
-   "utc": "2026-12-04T02:47Z",
-   "since_utc": "2026-12-04T02:41Z",
-   "productive_min": 7
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScnwPemb9dCnGwfVvv",
+    "start_utc": "2026-12-04T02:41Z",
+    "end_utc": "2026-12-04T02:47Z",
+    "launch": "completion of cse_014eaiSeA2RgjKDakMkVF11M",
+    "outcome": "Worked: six studies F616-F621 (1 act: warm one-to-one ask and L17a never reached the package, flagged for the 4 Dec cut; 2 watch, 3 drop); stopped: no-worthwhile-work; resume: F622-F624, package 05:00Z",
+    "done": 0,
+    "changed": 8,
+    "tasks": "none; frontier F616 act, F617 drop, F618 drop, F619 watch, F620 watch, F621 drop; F616-F624 added",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T04:44Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 12.9,
+    "budget_used_hours_7d": 21.6,
+    "productive_min": 7,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready: none; plan: not due; sweep: none due; projects: none due; package: due 05:00Z (outside window now); monitor: due 04:44Z; frontier: refilled F616-F624, answered six; F622-F624 open; fallback: needs and search explored by the previous session at 02:39-02:40Z; this session's F617, F618 and F620 were channel investigations (rehab programs, fitness classes, downsizing workshops), recorded as frontier",
+    "resume_when": "monitor 04:44Z, daily package cut 05:00Z (carry W1 warm ask on ONLY YOU and L17a as a lettered decision); open study questions F622-F624",
+    "sweep_due_left": [],
+    "sessions_24h": 33,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 6,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-04T02:47Z",
+      "run": "cse_014eaiScnwPemb9dCnGwfVvv",
+      "explorations": 6,
+      "avenue_classes": [
+       "frontier"
+      ],
+      "tasks_added": 0,
+      "skipped": "needs and search avenues were explored by cse_014eaiSeA2RgjKDakMkVF11M at 02:39-02:40Z, minutes before this session started, with no new evidence since; the channels avenue was covered in substance b…",
+      "rest_hours": 12
+     }
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f621",
+      "frontier-f620",
+      "frontier-f619",
+      "frontier-f618",
+      "frontier-f617",
+      "frontier-f616"
+     ],
+     "open_left": 3
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "frontier questions: 3"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeA2RgjKDakMkVF11M",
     "start_utc": "2026-12-04T02:15Z",
@@ -21808,68 +21877,11 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbL37PCNmHXHrQzW92",
-    "start_utc": "2026-12-01T06:11Z",
-    "end_utc": "2026-12-01T06:29Z",
-    "launch": "completion of cse_014eaiSd6ZHoFSF4wtVLQd2v",
-    "outcome": "Worked: memory care payment guide built, reviewed, corrected, verified and added to package #123 (4th cut); move-in checklist dropped (no allowed source); stopped: no-worthwhile-work; resume: 08:57Z sweeps",
-    "done": 6,
-    "changed": 14,
-    "tasks": "ACQ-329 done, ACQ-361 done, ACQ-362 done, ACQ-363 done, ACQ-364 done, ACQ-353 dropped, ACQ-118/238/243/349/350 postponed 24h (ilga.gov 503)",
-    "next": "no",
-    "wake_minutes": 118,
-    "next_due_utc": "2026-12-01T08:57Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.4,
-    "budget_used_hours_7d": 16.9,
-    "productive_min": 12,
-    "deliverables": [
-     "guide:drafts f5e45ed",
-     "verdict:ACQ-353",
-     "review_packet:ops/reviews/pay-for-memory-care-illinois.md",
-     "correction:drafts 162cf86",
-     "verification:drafts 162cf86",
-     "publish_pr:#120 9336734; #123 4887497"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "build: ACQ-329 built and published into batch; ACQ-353 dropped (allowed hosts do not carry move-in steps); rechecks: 5 ilga-dependent tasks postponed (WebFetch 503 on lrb.ilga.gov and ilga.gov JCAR); plan: distribution +0 (all slots to 10 Dec prepared, page not live); build cooling until 18:10Z, publish until 08:57Z, demand 09:35Z, search 09:58Z; fallback resting until 12:42Z after 00:42Z exhaustion; frontier none open; projects none due; package cut and recut done",
-    "resume_when": "08:57Z planner cooldown and draft-review sweep; 09:33Z demand-questions sweep; a merge of #123; ilga.gov readable (retry 2 Dec 06:2xZ)",
-    "sweep_due_left": [],
-    "sessions_24h": 31,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T02:40Z",
-   "eligible_now": 2,
+   "written_utc": "2026-12-04T02:47Z",
+   "eligible_now": 1,
    "next_due": [
     {
      "utc": "2026-12-04T04:44Z",
@@ -22611,8 +22623,8 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 12,
    "exhausted_max_hours": 96,
-   "exhausted_until_utc": "",
-   "empty_streak": 0,
+   "exhausted_until_utc": "2026-12-04T14:47Z",
+   "empty_streak": 1,
    "log": [
     {
      "utc": "2026-12-04T02:47Z",
@@ -24255,17 +24267,15 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after an empty conclusion discovery rests 12 hours, doubling to 96.",
    "last_conclusion": {
-    "utc": "2026-12-04T02:40Z",
-    "run": "cse_014eaiSeA2RgjKDakMkVF11M",
-    "explorations": 8,
+    "utc": "2026-12-04T02:47Z",
+    "run": "cse_014eaiScnwPemb9dCnGwfVvv",
+    "explorations": 6,
     "avenue_classes": [
-     "frontier",
-     "needs",
-     "search"
+     "frontier"
     ],
-    "tasks_added": 1,
-    "skipped": null,
-    "rest_hours": 0
+    "tasks_added": 0,
+    "skipped": "needs and search avenues were explored by cse_014eaiSeA2RgjKDakMkVF11M at 02:39-02:40Z, minutes before this session started, with no new evidence since; the channels avenue was covered in substance b…",
+    "rest_hours": 12
    }
   },
   "package": {
@@ -37241,5 +37251,5 @@
    ]
   }
  },
- "next_discovery": "Next due: monitor 04:44Z and the daily package cut 05:00Z (PR #168 package; batch #169, accuracy #173, planner #174 among open PRs); ACQ-444 rechecks 5 Dec 03:00Z and still needs the IDPH assisted living rows from the supervising session's browser. Waiting on the operator: 20 email drafts and about 20 post texts are ready, including fb-nsh-1203 for the 7 Dec Medicare Open Enrollment deadline."
+ "next_discovery": "Next: monitor 04:44Z, then the daily package cut at 05:00Z: carry the warm one-to-one ask P-WARM-DIRECT on the ONLY YOU line (map W1, F616) and L17a (error-report line) as one lettered decision (F619). Open study questions F622-F624."
 }
