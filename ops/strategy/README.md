@@ -357,3 +357,4 @@ F826-amazon-working-backwards.md
 - F836 relational organizing (act: P-WARM-PRO), F837 realtor geographic farming (watch), F838 Moore beachhead (watch, unreadable), F839 RoundTable letter (act: ops/proposals/letter-roundtable-holiday-visit.md), F840 Falk facilitators (watch), F841 Godin remarkable (watch). 4 Dec 2026, cse_014eaiScyHFHVd5CZ77YZgaU.
 | F843 | five library sites (Glenview, Highland Park, Morton Grove, Deerfield, Park Ridge) | act: HP library social services added to the referrer roster (held by stock rule); Glenview drop (non-profit scope); three unread, watch |
 | F844 | Peck Ritchey and Charous sites | drop: form-only intake routes, no general address; two roster records |
+| F845 | Christ Church Winnetka care page; Kenilworth Union and Winnetka Congregational unread | act: one roster record held by the stock rule; two watch |
