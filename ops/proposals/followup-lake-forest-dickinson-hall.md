@@ -8,15 +8,17 @@ Prepared by the ESCG worker, 30 Nov 2026 (cse_014eaiSfB6D77P4U5AcVa1tP, ACQ-295)
 - Rule: P-OUT-FOLLOWUP, one follow-up per organization after 7+ days, only with something new. Gmail draft on a Chicago day with room under the 2-a-day limit.
 - Rewritten 1 Dec 2026 by the ESCG worker (ACQ-379, cse_014eaiSbjA9abjeV32bFu4CT) as a corrected first email: the 18 Nov email showed a google.com/url redirect as its link text and came from the second identity (ops/research/outreach-email-audit-2026-12-01.md). Send from the guide's own address, composed in Gmail's own window from this text; never a draft made through the Gmail connector (it rewrites every link).
 
+- Reworded 4 Dec 2026 by the ESCG worker (F612, cse_014eaiSeA2RgjKDakMkVF11M): the first sentence was our own mistake; it now opens with the reader's families, and the correction moved to the closing line (Jeff Brooks: the sender's own occasion is not the reader's reason). Facts, link and disclosure unchanged.
+
 Subject: Re: A free tour checklist for families comparing senior living
 
 Hello,
 
-A short follow-up to my note of 18 November, which reached you from another of my addresses and with a broken link; the guide's address is https://evanstonseniorcareguide.com/ . Since your team helps older adults stay in their own homes, this may be useful when a family starts weighing paid help at home against a move. It is a free, sourced comparison for Illinois: median costs of in-home care, adult day and assisted living, what Medicare does not pay for at home, and the state programs for each.
+Since your team helps older adults stay in their own homes, this may be useful when a family starts weighing paid help at home against a move. It is a free, sourced comparison for Illinois: median costs of in-home care, adult day and assisted living, what Medicare does not pay for at home, and the state programs for each.
 
 https://evanstonseniorcareguide.com/guides/home-care-or-assisted-living-illinois/?ref=em-1130v
 
-You are welcome to share it with families who ask. This is my only follow-up.
+You are welcome to share it with families who ask. My note of 18 November reached you from another of my addresses with a broken link; this is the corrected one, and my only follow-up.
 
 Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
 
