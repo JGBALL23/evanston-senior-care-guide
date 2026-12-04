@@ -17313,7 +17313,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeRAWa1xaXeybm4JHM",
-   "utc": "2026-12-04T18:19Z",
+   "utc": "2026-12-04T18:20Z",
    "since_utc": "2026-12-04T17:57Z",
    "productive_min": 19,
    "deliverables": [
@@ -23573,6 +23573,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T18:20Z",
+     "run": "cse_014eaiSeRAWa1xaXeybm4JHM",
+     "key": "frontier-f873",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "Read 4 Dec 2026 (curl, 200): chicagolighthouse.org/resource-guide/ still carries 'Would like to recommend a resource.' with published addresses, a 'Resources for Seniors' section, a 'Low Vision Services' section and Evanston entries. Clean: the proposal (both bodies) matches the page as it reads today; the operator co…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-04T18:19Z",
      "run": "cse_014eaiSeRAWa1xaXeybm4JHM",
      "key": "frontier-f872",
@@ -25207,17 +25218,6 @@
      "candidates": 2,
      "added": 0,
      "result": "4 Dec 2026: thumbtack.com how-it-works and three Evanston service pages read on a phone screen. Its first step (zip plus tap answers, nothing personal), 'Free to use', cost before booking and related-cost links are already on our site as the six-question assessment and the cost calculator. Candidates rejected: calcula…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T08:30Z",
-     "run": "cse_014eaiSaXRBdwHfzwqzFMN6j",
-     "key": "frontier-f729",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "4 Dec 2026: before any new research, ops/strategy/F585-sres-directory.md (read today, same day) and F34-real-estate-downsizing.md were found: the SRES directory for Evanston was already read on 4 Dec and dropped, and North Shore agents' own pages were read on 2 Dec (watch: no readable resource route). A repeat questio…",
      "verdict": "drop"
     }
    ],
@@ -40979,6 +40979,23 @@
      "run": "cse_014eaiSeRAWa1xaXeybm4JHM",
      "added": 0,
      "result": "4 Dec 2026: main's check-guides.js line 1641 checks every description is 60-160 characters, and main's build refuses a guide with no RELATED entry or fewer than RELATED_MIN_INBOUND (2) inbound links; drafts has neither, so the low-vision page passed every drafts gate at 198 characters and failed on port (fixed in #187 and drafts 9888e8b). Every other drafts slug is on main, so no page is affected now. The worker may not edit drafts' gates; one line goes to the supervising session through the cloud.json log. Reopens when the 6 AM routine or a worker builds the next page: check description leng…"
+    },
+    {
+     "id": "F873",
+     "priority": 3,
+     "lever": "links from local sites",
+     "question": "INSPECT (handoff changed this session, send on or after 7 Dec): does the Chicago Lighthouse Resource Guide page still invite resource recommendations and keep the sections the prepared email names, so the operator's send lands where the proposal says?",
+     "evidence": "https://chicagolighthouse.org/resource-guide/ read today; ops/proposals/chicago-lighthouse-resource-guide.md.",
+     "output": "Clean, or a change to the proposal before the send date.",
+     "why": "A handoff should match the page as it reads on the day it is checked, not as it read in F630.",
+     "status": "explored",
+     "added_utc": "2026-12-04T18:20Z",
+     "added_by": "cse_014eaiSeRAWa1xaXeybm4JHM",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T18:20Z",
+     "run": "cse_014eaiSeRAWa1xaXeybm4JHM",
+     "added": 0,
+     "result": "Read 4 Dec 2026 (curl, 200): chicagolighthouse.org/resource-guide/ still carries 'Would like to recommend a resource.' with published addresses, a 'Resources for Seniors' section, a 'Low Vision Services' section and Evanston entries. Clean: the proposal (both bodies) matches the page as it reads today; the operator copies the address from the page on the send day."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
