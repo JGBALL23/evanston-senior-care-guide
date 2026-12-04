@@ -360,3 +360,4 @@ F826-amazon-working-backwards.md
 | F845 | Christ Church Winnetka care page; Kenilworth Union and Winnetka Congregational unread | act: one roster record held by the stock rule; two watch |
 | F846 | Wilmette and Glenview congregations | watch: web search named none in either town; guessed sites unreachable from here |
 | F848 | Village of Northbrook Senior Housing Resources directory | act: listings are housing sites and programs only; optional call removed from Joseph's list |
+- F852 Ariely, social vs market norms (4 Dec 2026): drop. Referrer emails already offer one free sheet, ask nothing in return and carry no trade wording; the disclosure stays. ops/strategy/F852-ariely-social-norms.md
