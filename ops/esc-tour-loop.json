@@ -16467,9 +16467,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSb9izFDjZfC258t3TN",
-   "utc": "2026-12-04T02:51Z",
+   "utc": "2026-12-04T02:52Z",
    "since_utc": "2026-12-04T02:48Z",
-   "productive_min": 2
+   "productive_min": 3
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -22629,6 +22629,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T02:52Z",
+     "run": "cse_014eaiSb9izFDjZfC258t3TN",
+     "key": "frontier-f624",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "Read 4 Dec 2026: support.google.com/maps/answer/6039495 (confirmation email; request not final until confirmed); OpenTable help shell only, Resy help unreachable, not used; our thank-you text in app.js on main. Ours already says it is not a booking and gives time plus reference; the 'when' gap is held under F622/L02 (…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-04T02:51Z",
      "run": "cse_014eaiSb9izFDjZfC258t3TN",
      "key": "frontier-f623",
@@ -24252,17 +24263,6 @@
      "candidates": 0,
      "added": 0,
      "result": "3 Dec 2026: support.khanacademy.org help articles answered 403 to curl; not retried; khanacademy.org/about has no next-step mechanics; site-limited search snippets ('Up Next' to the next suggested skill) not used as findings. Nothing applied (our 'Where this fits' sections and ACQ-501 stand). Reopen when the help arti…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T20:09Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f486",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "3 Dec 2026: read metamorph.org Theory page (USC Annenberg Metamorphosis Project): storytelling network = residents, community organizations, geo-ethnic media, within a communication action context; findings PDFs listed, not opened. Our reach uses residents (Facebook groups, warm texts), organizations (emails) and loca…",
      "verdict": "watch"
     }
    ],
@@ -35758,9 +35758,14 @@
      "evidence": "'opentable' and 'resy' appear in no question (grep 4 Dec 2026); L02 ('what happens next') read other sources.",
      "output": "The note; one wording fix outside the tour form's fields, consent and privacy text as a review PR, or 'nothing to apply' with why.",
      "why": "Reservation services have made 'what happens after you book' a habit for millions of people; the same clarity lowers the doubt before a tour request.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T02:45Z",
-     "added_by": "cse_014eaiScnwPemb9dCnGwfVvv"
+     "added_by": "cse_014eaiScnwPemb9dCnGwfVvv",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T02:52Z",
+     "run": "cse_014eaiSb9izFDjZfC258t3TN",
+     "added": 0,
+     "result": "Read 4 Dec 2026: support.google.com/maps/answer/6039495 (confirmation email; request not final until confirmed); OpenTable help shell only, Resy help unreachable, not used; our thank-you text in app.js on main. Ours already says it is not a booking and gives time plus reference; the 'when' gap is held under F622/L02 (Joseph's reply-time fact); an email receipt would change form behaviour, not proposed. Note ops/strategy/F624-reservation-confirmations.md"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
