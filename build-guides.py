@@ -12100,7 +12100,9 @@ GUIDES = [
                 "parent can cancel without penalty and get back everything paid, "
                 "and no one can require them to move in. If the three events come "
                 "in a different order, the count starts after whichever comes last, "
-                "so write down the date of each one as it happens.</p>",
+                "so write down the date of each one as it happens. The law requires "
+                "the contract itself to give this right, so find that clause in the "
+                "contract before your parent signs.</p>",
                 "<p><strong>The law leaves to your contract:</strong></p>"
                 '<ul class="res__list">'
                 "<li>How much of the entrance fee is refunded, and by when.</li>"
