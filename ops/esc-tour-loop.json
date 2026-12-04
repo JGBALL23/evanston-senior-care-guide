@@ -17179,9 +17179,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf9FpfkjLajgk2jQZM",
-   "utc": "2026-12-04T15:14Z",
+   "utc": "2026-12-04T15:15Z",
    "since_utc": "2026-12-04T15:09Z",
-   "productive_min": 2
+   "productive_min": 3
   },
   "monitor": {
    "last_utc": "2026-12-04T15:00Z"
@@ -23482,6 +23482,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T15:15Z",
+     "run": "cse_014eaiSf9FpfkjLajgk2jQZM",
+     "key": "frontier-f859",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "Read 4 Dec 2026: Gmail newer_than:1d outside sent (4 threads), spam (0), bounce and auto-reply search after 2026/12/04 (0). Clean: none of the 13 addresses sent at 14:33-14:41Z bounced or auto-replied; 0 human replies; 0 tour requests. inspect-log line added. Nothing to fix.",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-04T15:14Z",
      "run": "cse_014eaiSf9FpfkjLajgk2jQZM",
      "key": "frontier-f858",
@@ -25116,17 +25127,6 @@
      "candidates": 1,
      "added": 0,
      "result": "4 Dec 2026: Brookdale Healthcare Professionals page and its 10-page clinician guide 'Beyond the Amenities' read on brookdale.com. Sorting by situation is already applied (F357). New: clinical tour questions (nurse on site, medication system, reassessment schedule, hospice partnership, psychotropic policy) that our one…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T08:08Z",
-     "run": "cse_014eaiSdwdJojX6y3qzKK6n5",
-     "key": "frontier-f712",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "4 Dec 2026: web search for Greek-American senior services in Niles and Glenview found only Hellenic Foundation (directory listings: licensed home services agency, 6251 W Touhy, Chicago); its own sites could not be opened (connection closed). Watch: reopens when its own pages can be read; a referral service with a gene…",
      "verdict": "watch"
     }
    ],
@@ -40645,6 +40645,23 @@
      "run": "cse_014eaiSf9FpfkjLajgk2jQZM",
      "added": 0,
      "result": "Read 4 Dec 2026: jamesclear.com/environment-design; the 21 ready email drafts and their proposal files; the 13 sends of 4 Dec. Newer who-to-call drafts already link the PDF directly (one step). Only em-1208c and em-1207m still send readers to the page to find the printable; both are F574 test arms (test and control), left unchanged so the five-email test stays readable. Watch until the F574 read on 31 Dec 2026: then every who-to-call offer links the PDF first. Note ops/strategy/F858-clear-fewer-steps.md."
+    },
+    {
+     "id": "F859",
+     "priority": 2,
+     "lever": "inspect: bounces and replies to the 4 D…",
+     "question": "INSPECT (Replies, bounces, auto-replies, I07), after the 13 partner sends of 14:33-14:41Z. The day's I07 check (F789) ran before those sends. Did any of the 13 addresses bounce, send an automatic reply, or answer, and did a tour request arrive?",
+     "evidence": "Gmail read only: newer_than:1d outside sent (inbox and all tabs), in:spam newer_than:1d, the bounce and auto-reply terms search after 2026/12/04.",
+     "output": "inspect-log line; a bounced address goes on the FOR THE OPERATOR line and its growth.json item is marked.",
+     "why": "A dead address wastes a referrer slot for weeks unless someone sees the bounce the same day.",
+     "status": "explored",
+     "added_utc": "2026-12-04T15:15Z",
+     "added_by": "cse_014eaiSf9FpfkjLajgk2jQZM",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T15:15Z",
+     "run": "cse_014eaiSf9FpfkjLajgk2jQZM",
+     "added": 0,
+     "result": "Read 4 Dec 2026: Gmail newer_than:1d outside sent (4 threads), spam (0), bounce and auto-reply search after 2026/12/04 (0). Clean: none of the 13 addresses sent at 14:33-14:41Z bounced or auto-replied; 0 human replies; 0 tour requests. inspect-log line added. Nothing to fix."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
