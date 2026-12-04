@@ -275,27 +275,6 @@
    "found_utc": "2026-12-02T05:35Z"
   },
   {
-   "id": "ACQ-421",
-   "task": "Add two sourced sentences to the live guide illinois-medicaid-long-term-care: HFS's 'There is no penalty for applying, even if you are not found eligible.' and 'The Application for Benefits Eligibility (ABE) at ABE.Illinois.gov is the State of Illinois' Official website for applying for and managing Medical, SNAP and Cash benefits.'; review PR in a free live-page slot, reader-checked ALSO in the same commit (added 3 Dec 2026, F185; one round per page): in 'How to apply', one sourced passage for an adult child applying for a parent, from the ABE application page (abe.illinois.gov/access/jsp/access/ABApplyWithoutAccount.jsp, read 3 Dec 2026): 'An approved representative means you give permission for this person (1) to sign your application for you, (2) to receive official information about this application, and (3) to act for you on all matters with this agency. It is not necessary to be an Approved Representative to help someone complete this application to apply for benefits.' and, scoped as the page scopes it, that an applicant who is 'mentally and physically able to apply' and wants someone else to apply 'must attach a written statement that gives the person permission'. ALSO IN THE SAME COMMIT (from F309, 3 Dec 2026; and do ACQ-468 in this same commit too, ONE CHECK rule: one task, one commit, one reader check for every addition on this page): a short section answering 'Does my parent's house or savings count?', which the guide never answers. Source: HFS rule 89 Ill. Adm. Code 120.381 'Exempt Resources' (read 3 Dec 2026 on ftp.ilga.gov; Source: amended at 49 Ill. Reg. 3055, effective 26 Feb 2025): (a)(1)(A) homestead property is exempt while it is the principal place of residence; (a)(1)(B) 'If a person (and spouse, if any) moves out of his or her home without the intent to return, the home is no longer exempt'; 'If a person leaves his or her home to live in a long term care facility, the property is considered exempt, irrespective of the person's intent to return, as long as a spouse or dependent relative of the eligible person continues to live there'; equity in the former home counts 'effective with the first day of the month following the month it is no longer his or her principal place of residence'. And 89 Ill. Adm. Code 120.382(a)(1): '$17,500 for a single person or married couple' is disregarded (AABD MANG). Before writing, read 89 IAC 120.385 (equity value) and check whether Illinois applies a home equity limit for long-term care, quoting only what the rules say; scope every sentence (single parent vs spouse at home; nursing home vs Supportive Living) and link the estate recovery guide for what happens after death. Cite ftp.ilga.gov / ilga.gov only.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "improve:medicaid-ltc-apply-no-penalty",
-   "priority": 2,
-   "evidence": "ops/strategy/F81-hfs-medicaid-customer-guide.md: HFS Medicaid Customer Guide apply and manage pages read 2 Dec 2026; ABE application page (abe.illinois.gov), Approved Representative section and signature terms, read 3 Dec 2026 (F185) | F309 3 Dec 2026: 89 IAC 120.381 and 120.382 read on ftp.ilga.gov; the live guide (reviewed 25 Nov) has no asset or home section (headings checked).",
-   "expected_tour_acquisition_value": "families unsure whether a parent qualifies are told by the state to apply and where; keeps the Medicaid path open for families choosing care",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with both sentences, build and suites pass, quotations FOUND, reader check verified, number in the lane's open_prs",
-   "status": "ready",
-   "not_before_utc": "2026-12-04T06:00Z",
-   "note": "3 Dec live-page slots taken (ACQ-417, ACQ-418, ACQ-419).",
-   "score": 12.0,
-   "found_utc": "2026-12-02T06:37Z"
-  },
-  {
    "id": "ACQ-423",
    "task": "Add one sourced paragraph to the live guide does-medicare-pay-for-senior-care (section 'What Medicare still pays for if your parent lives in assisted living' or beside it): Medicare & You 2027 (CMS 10050) p. 37 'Caregiver training services' (Part B covers training for a family or unpaid caregiver when the provider finds it appropriate for the treatment plan; sessions without the patient present, in person or telehealth; 20% of the Medicare-approved amount, Part B deductible applies) and p. 39 GUIDE dementia model line (participating providers only). Quote exactly, keep scope; new SRC entry for the handbook; review PR against main in a live-page slot, reader-checked",
    "workstream": "search",
@@ -519,27 +498,6 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-03T06:35Z",
    "note": "4 Dec 2026 (cse_014eaiSeWDNF54YnvzpCaLdm): the Chicago day 4 Dec live-page slots are used (ACQ-420 #177, ACQ-421 #178, ACQ-422 #179); this takes a 5 Dec slot."
-  },
-  {
-   "id": "ACQ-468",
-   "task": "Add a short 'After approval: the yearly renewal' passage to the live guide illinois-medicaid-long-term-care, scoped exactly as the sources scope it: HFS 'Renewing My Medicaid' (hfs.illinois.gov/healthchoice/renewingmymedicaid.html, read 3 Dec 2026) says people getting care through HealthChoice Illinois are asked to renew every year, a letter comes by mail, Manage My Case can renew automatically, and 'If you do not respond, your coverage will automatically end'; questions 1-866-255-5437. Plus HFS's SNAP & Medicaid fact sheet (read 3 Dec 2026): update contact details at abe.illinois.gov (Manage My Case) and respond to state mail at once; its 6-month renewals and work rules apply to ACA adults 19-64 without Medicare, not to a parent on Medicare, and the passage says so only if it mentions them. Review PR against main in a live-page slot, reader-checked; one round per page.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "frontier-F238-medicaid-renewal",
-   "priority": 3,
-   "evidence": "F238, 3 Dec 2026: HFS 'Renewing My Medicaid' page and HFS SNAP & Medicaid joint fact sheet read; IDHS MR #13.09 (2013, Form 1229A mailed to nursing home and SLF customers) and DD.19.012 read as background only (internal manuals, not cited). grep of main: illinois-medicaid-long-term-care, illinois-supportive-living-program and illinois-medicaid-pending-nursing-home say nothing about renewal.",
-   "expected_tour_acquisition_value": "keeps the Medicaid guide the complete answer for families paying for care with Medicaid; small direct tour effect, mainly trust and return visits",
-   "impact": 1,
-   "confidence": 3,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with the passage, build and every suite pass, quotation checker FOUND, reader check verified, number in the lane's open_prs",
-   "not_before_utc": "2026-12-04T06:00Z",
-   "score": 3.0,
-   "status": "ready",
-   "found_utc": "2026-12-03T06:42Z",
-   "note": "3 Dec 2026: today's three live-page slots are used; takes a later slot (4 Dec has ACQ-464 and ACQ-465 first)."
   },
   {
    "id": "ACQ-478",
@@ -1089,24 +1047,6 @@
    "found_utc": "2026-12-04T05:37Z",
    "not_before_utc": "2026-12-11T15:00Z",
    "note": "waits for #177 to merge (one change to an element at a time)"
-  },
-  {
-   "id": "ACQ-588",
-   "task": "Verify the sentences commit c29d703 on claude/medicaid-ltc-apply-house-renewal added to the live guide illinois-medicaid-long-term-care (ACQ-421 with ACQ-468)",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "verify-live:illinois-medicaid-long-term-care:c29d703",
-   "priority": 1,
-   "evidence": "commit c29d703 on claude/medicaid-ltc-apply-house-renewal (ACQ-421, cse_014eaiSeWDNF54YnvzpCaLdm)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-04T05:48Z"
   }
  ],
  "completed": [
@@ -15693,6 +15633,93 @@
    },
    "done_utc": "2026-12-04T05:59Z",
    "minutes": 10
+  },
+  {
+   "id": "ACQ-588",
+   "task": "Verify the sentences commit c29d703 on claude/medicaid-ltc-apply-house-renewal added to the live guide illinois-medicaid-long-term-care (ACQ-421 with ACQ-468)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-medicaid-long-term-care:c29d703",
+   "priority": 1,
+   "evidence": "commit c29d703 on claude/medicaid-ltc-apply-house-renewal (ACQ-421, cse_014eaiSeWDNF54YnvzpCaLdm)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-04T05:48Z",
+   "result": "Three independent reader rounds on PR #178: c29d703 reopened (S1, S2, C1), debe524 reopened (A3), be0727d Corrections verified. Lines in ops/reviews/live/illinois-medicaid-long-term-care.md.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-medicaid-long-term-care.md (be0727d, PR #178)"
+   },
+   "done_utc": "2026-12-04T06:00Z"
+  },
+  {
+   "id": "ACQ-421",
+   "task": "Add two sourced sentences to the live guide illinois-medicaid-long-term-care: HFS's 'There is no penalty for applying, even if you are not found eligible.' and 'The Application for Benefits Eligibility (ABE) at ABE.Illinois.gov is the State of Illinois' Official website for applying for and managing Medical, SNAP and Cash benefits.'; review PR in a free live-page slot, reader-checked ALSO in the same commit (added 3 Dec 2026, F185; one round per page): in 'How to apply', one sourced passage for an adult child applying for a parent, from the ABE application page (abe.illinois.gov/access/jsp/access/ABApplyWithoutAccount.jsp, read 3 Dec 2026): 'An approved representative means you give permission for this person (1) to sign your application for you, (2) to receive official information about this application, and (3) to act for you on all matters with this agency. It is not necessary to be an Approved Representative to help someone complete this application to apply for benefits.' and, scoped as the page scopes it, that an applicant who is 'mentally and physically able to apply' and wants someone else to apply 'must attach a written statement that gives the person permission'. ALSO IN THE SAME COMMIT (from F309, 3 Dec 2026; and do ACQ-468 in this same commit too, ONE CHECK rule: one task, one commit, one reader check for every addition on this page): a short section answering 'Does my parent's house or savings count?', which the guide never answers. Source: HFS rule 89 Ill. Adm. Code 120.381 'Exempt Resources' (read 3 Dec 2026 on ftp.ilga.gov; Source: amended at 49 Ill. Reg. 3055, effective 26 Feb 2025): (a)(1)(A) homestead property is exempt while it is the principal place of residence; (a)(1)(B) 'If a person (and spouse, if any) moves out of his or her home without the intent to return, the home is no longer exempt'; 'If a person leaves his or her home to live in a long term care facility, the property is considered exempt, irrespective of the person's intent to return, as long as a spouse or dependent relative of the eligible person continues to live there'; equity in the former home counts 'effective with the first day of the month following the month it is no longer his or her principal place of residence'. And 89 Ill. Adm. Code 120.382(a)(1): '$17,500 for a single person or married couple' is disregarded (AABD MANG). Before writing, read 89 IAC 120.385 (equity value) and check whether Illinois applies a home equity limit for long-term care, quoting only what the rules say; scope every sentence (single parent vs spouse at home; nursing home vs Supportive Living) and link the estate recovery guide for what happens after death. Cite ftp.ilga.gov / ilga.gov only.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "improve:medicaid-ltc-apply-no-penalty",
+   "priority": 2,
+   "evidence": "ops/strategy/F81-hfs-medicaid-customer-guide.md: HFS Medicaid Customer Guide apply and manage pages read 2 Dec 2026; ABE application page (abe.illinois.gov), Approved Representative section and signature terms, read 3 Dec 2026 (F185) | F309 3 Dec 2026: 89 IAC 120.381 and 120.382 read on ftp.ilga.gov; the live guide (reviewed 25 Nov) has no asset or home section (headings checked).",
+   "expected_tour_acquisition_value": "families unsure whether a parent qualifies are told by the state to apply and where; keeps the Medicaid path open for families choosing care",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with both sentences, build and suites pass, quotations FOUND, reader check verified, number in the lane's open_prs",
+   "status": "done",
+   "not_before_utc": "2026-12-04T06:00Z",
+   "note": "3 Dec live-page slots taken (ACQ-417, ACQ-418, ACQ-419).",
+   "score": 12.0,
+   "found_utc": "2026-12-02T06:37Z",
+   "result": "Live guide illinois-medicaid-long-term-care, PR #178: where to apply (HFS: ABE.Illinois.gov official site; 'no penalty for applying'); applying for a parent (ABE Approved Representative text, scoped to a parent who can give permission; signature-terms condition and responsibility line); new section on the house and savings (89 IAC 120.381 home exemption and its two cases, car up to $4,500, life insurance rule; 120.385 home equity ceiling with exceptions and waiver, no current figure; 120.382 $17,500 disregard; 120.384 resource spenddown; estate recovery link); renewal section scoped to HFS's HealthChoice Illinois page. Three reader rounds: S1, S2, C1 and A3 fixed, A1-A2 added; Corrections verified. Includes ACQ-468. Reviewed date unchanged (2026-11-25).",
+   "verdicts": "Corrections verified 2026-12-04, agent in cse_014eaiSeWDNF54YnvzpCaLdm",
+   "sources": [
+    "hfs.illinois.gov/medicalclients/medicaidguide/apply.html",
+    "hfs.illinois.gov/medicalclients/medicaidguide/manage.html",
+    "abe.illinois.gov/access/jsp/access/ABApplyWithoutAccount.jsp",
+    "hfs.illinois.gov/healthchoice/renewingmymedicaid.html",
+    "ftp.ilga.gov 89 IAC 120.381, 120.382, 120.384, 120.385"
+   ],
+   "lesson": "A rule that ends eligibility above a limit usually has a sibling rule (spenddown) that softens it; quote both or neither. HFS's renewal page covers HealthChoice Illinois only.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#178"
+   },
+   "done_utc": "2026-12-04T06:00Z"
+  },
+  {
+   "id": "ACQ-468",
+   "task": "Add a short 'After approval: the yearly renewal' passage to the live guide illinois-medicaid-long-term-care, scoped exactly as the sources scope it: HFS 'Renewing My Medicaid' (hfs.illinois.gov/healthchoice/renewingmymedicaid.html, read 3 Dec 2026) says people getting care through HealthChoice Illinois are asked to renew every year, a letter comes by mail, Manage My Case can renew automatically, and 'If you do not respond, your coverage will automatically end'; questions 1-866-255-5437. Plus HFS's SNAP & Medicaid fact sheet (read 3 Dec 2026): update contact details at abe.illinois.gov (Manage My Case) and respond to state mail at once; its 6-month renewals and work rules apply to ACA adults 19-64 without Medicare, not to a parent on Medicare, and the passage says so only if it mentions them. Review PR against main in a live-page slot, reader-checked; one round per page.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-F238-medicaid-renewal",
+   "priority": 3,
+   "evidence": "F238, 3 Dec 2026: HFS 'Renewing My Medicaid' page and HFS SNAP & Medicaid joint fact sheet read; IDHS MR #13.09 (2013, Form 1229A mailed to nursing home and SLF customers) and DD.19.012 read as background only (internal manuals, not cited). grep of main: illinois-medicaid-long-term-care, illinois-supportive-living-program and illinois-medicaid-pending-nursing-home say nothing about renewal.",
+   "expected_tour_acquisition_value": "keeps the Medicaid guide the complete answer for families paying for care with Medicaid; small direct tour effect, mainly trust and return visits",
+   "impact": 1,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the passage, build and every suite pass, quotation checker FOUND, reader check verified, number in the lane's open_prs",
+   "not_before_utc": "2026-12-04T06:00Z",
+   "score": 3.0,
+   "status": "done",
+   "found_utc": "2026-12-03T06:42Z",
+   "note": "3 Dec 2026: today's three live-page slots are used; takes a later slot (4 Dec has ACQ-464 and ACQ-465 first).",
+   "result": "Done inside ACQ-421 in the same commit round (ONE CHECK rule): renewal section in PR #178, scoped to HFS's HealthChoice Illinois page and saying plainly that the page does not cover other cases; reader verified.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#178"
+   },
+   "done_utc": "2026-12-04T06:00Z"
   }
  ],
  "blocked": [],
@@ -15703,7 +15730,7 @@
   "picked": "ACQ-502 done, ACQ-420 done, ACQ-586 done, ACQ-587 waiting_on_data; ACQ-420/421/422/464/465/468/478/501/502/524 rechecked to ready",
   "why": "Worked: review PRs #176 (Medicare hub links) and #177 (VA priorities line, reader-verified) added to package #168 in a second cut; stopped: context-full; resume: next session takes 8 ready live-page tasks"
  },
- "last_verified_action": "ACQ-422 done 2026-12-04T05:59Z: Live guide hospital-discharge-not-safe-to-go-home: added the 42 CFR 482.43(d) list and freedom-of-choice paragraph (CMS QSO-25-24-Hospitals, 5 Sep 2025, A-0812…",
+ "last_verified_action": "ACQ-468 done 2026-12-04T06:00Z: Done inside ACQ-421 in the same commit round (ONE CHECK rule): renewal section in PR #178, scoped to HFS's HealthChoice Illinois page and saying plainly that t…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -16620,11 +16647,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeWDNF54YnvzpCaLdm",
-   "utc": "2026-12-04T05:59Z",
+   "utc": "2026-12-04T06:00Z",
    "since_utc": "2026-12-04T05:40Z",
    "deliverables": [
     "verification:ops/reviews/live/hospital-discharge-not-safe-to-go-home.md (6ca0917, PR #179)",
-    "pr:#179"
+    "pr:#179",
+    "verification:ops/reviews/live/illinois-medicaid-long-term-care.md (be0727d, PR #178)",
+    "pr:#178",
+    "pr:#178"
    ],
    "productive_min": 10
   },
