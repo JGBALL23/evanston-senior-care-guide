@@ -301,3 +301,9 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F698 Misner VCP: watch. PJ08 relationships are at visibility, and every email asks for the referral stage; the remedies are covered (F671, F672, F367) or blocked (one-follow-up rule; dues for networking groups).
 - F699 NerdWallet (the not-ready reader): act. The cost calculator is linked only at the bottom of two pages; ACQ-600 (5 Dec) links it at the point of use in the home-care guide.
 - F700 New Trier Extension: watch. Its catalog has a downsizing, estate and retirement shelf taught by outside professionals, but no proposal route could be read; recorded in growth.json orgs (retry by 1 Apr 2027).
+- F701 Sunstein, sludge: watch. Only the abstracts could be read (the full texts answered 403); 19 of 29 ready emails already link the printable directly.
+- F702 HomeLight (selling a parent's house): drop. The tool-at-the-point-of-use mechanism is already queued from F699 (ACQ-600); its other next steps are agent matching, which a guide cannot copy honestly.
+- F703 Korean American senior services: drop. No North Shore-based organization was found; Hanul (Mount Prospect, Lincolnshire) is itself a provider and publishes no general email; recorded in growth.json orgs.
+- F704 Duolingo reminders: drop. Fresh templates and eligibility rules are already how posts and follow-ups rotate (checked per group in growth.json).
+- F705 Jay Abraham, host-beneficiary: watch. Paste-ready host material exists (F628, F676); the missing piece is proof from a first host. Reopens with the first confirmed share.
+- F706 Reichheld, Net Promoter: drop. There are no customers to ask, and a survey would change what the site collects.
