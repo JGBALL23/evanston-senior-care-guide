@@ -16248,10 +16248,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T15:08Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-514 done; ACQ-076 waiting_on_data (VA 1 Dec 2026 table not posted; recheck 5 Dec 15:00Z); PJ06 step measure; F849 watch, F850-F854 drop/clean",
-  "why": "Worked: ACQ-514 done, PJ06 baseline, monitor clean, 6 frontier answers (F849-F854); stopped: no-worthwhile-work; resume: sweeps 18:02Z"
+  "utc": "2026-12-04T15:31Z",
+  "event": "Make controller: completion of cse_014eaiSbXrm7R7kpp6GWz39p",
+  "picked": "none; frontier F855 drop, F856 watch, F857 watch, F858 watch, F859 drop, F334 drop",
+  "why": "Worked: 13 partner sends of 4 Dec inspected as sent, no bounce or reply (F855, F859); 3 studies applied or parked to keep close tests readable (F856-F858); F334 clean; stopped: no-worthwhile-work; resume: sweeps 18:02Z"
  },
  "last_verified_action": "ACQ-514 done 2026-12-04T14:57Z: Added one bullet to the by-situation block in ops/proposals/for-professionals-by-situation.md for the rehab-to-long-stay transition: 'Rehab is ending and the f…",
  "last_stop": {
@@ -17178,15 +17178,72 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSf9FpfkjLajgk2jQZM",
-   "utc": "2026-12-04T15:31Z",
-   "since_utc": "2026-12-04T15:09Z",
-   "productive_min": 3
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-04T15:00Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSf9FpfkjLajgk2jQZM",
+    "start_utc": "2026-12-04T15:09Z",
+    "end_utc": "2026-12-04T15:31Z",
+    "launch": "completion of cse_014eaiSbXrm7R7kpp6GWz39p",
+    "outcome": "Worked: 13 partner sends of 4 Dec inspected as sent, no bounce or reply (F855, F859); 3 studies applied or parked to keep close tests readable (F856-F858); F334 clean; stopped: no-worthwhile-work; resume: sweeps 18:02Z",
+    "done": 0,
+    "changed": 6,
+    "tasks": "none; frontier F855 drop, F856 watch, F857 watch, F858 watch, F859 drop, F334 drop",
+    "next": "no",
+    "wake_minutes": 75,
+    "next_due_utc": "2026-12-04T16:46Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 16.1,
+    "budget_used_hours_7d": 23.0,
+    "productive_min": 3,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready: none; event_waits ACQ-396/484/513/516/517/520/598 unchanged (no new owner_decisions); monitor done 15:00Z; plan cooling to 18:04Z; sweeps publish-ready/asset-gaps 18:02Z, draft-review 19:50Z; backlog discovery resting to 23:31Z; package cut done today, next 5 Dec 05:00Z; projects none due; inspect rota: today's 13 sends (F855 clean) and their bounces (F859 clean), F334 post link clean; studies: Voss no-oriented close (F856, watch: guilt framing barred, close lever already under 3 tests), Godin smallest viable audience (F857, watch: >99% of impressions non-local, PJ06 already acts), Clear fewer steps (F858, watch: 2 F574 drafts keep a two-step path, left to keep the test readable); Ho…",
+    "resume_when": "sweep angles publish-ready and asset-gaps at 18:02Z; planner 18:04Z; post visibility of fb-nsh-1203 at 5 Dec 15:13Z; replies to the 4 Dec sends from 8 Dec",
+    "sweep_due_left": [],
+    "sessions_24h": 65,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 6,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f334",
+      "frontier-f859",
+      "frontier-f858",
+      "frontier-f857",
+      "frontier-f856",
+      "frontier-f855"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": false
+   },
    {
     "run": "cse_014eaiSbXrm7R7kpp6GWz39p",
     "start_utc": "2026-12-04T14:57Z",
@@ -22660,76 +22717,16 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbTLtg9RBqM8rEXaPh",
-    "start_utc": "2026-12-03T01:04Z",
-    "end_utc": "2026-12-03T01:06Z",
-    "launch": "completion of cse_014eaiSezDr1PCJRFfwQey4m",
-    "outcome": "Worked: inspected Gmail (clean), explored quality and search avenues, nothing new qualified; stopped: no-worthwhile-work; resume: SC3 at 02:10Z, package cut 05:00Z, live-page window 06:00Z",
-    "done": 0,
-    "changed": 2,
-    "tasks": "none worked; ACQ-396 still waiting_on_owner (alz.org host decision)",
-    "next": "no",
-    "wake_minutes": 34,
-    "next_due_utc": "2026-12-03T02:10Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.3,
-    "budget_used_hours_7d": 14.9,
-    "productive_min": 2,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready: none; event_waits ACQ-396 unchanged (no owner_decisions entry for it); monitor not due (7.8h); plan not due; sweep none due; frontier not due (96 answered in 24h, per_day reached); project_discovery not due; package window opens 05:00Z; quality avenue: 9 top-impression guides all audited 17 Nov-3 Dec, corrections queued; search avenue: 2 Dec SC clusters covered by #96/PJ01, #118, indexing request; channels: every class on file (libraries, park districts, faith, hospitals, townships, elder law, banks, pharmacies, real estate, VA, caregiver centers) explored 1-3 Dec; inspect I07 clean",
-    "resume_when": "SC3 due 02:10Z; frontier allowance frees from 04:44Z; package cut 05:00Z; queued live-page tasks ACQ-417..424 from 06:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 20,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 2,
-     "avenue_classes": [
-      "quality",
-      "search"
-     ],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-03T01:06Z",
-      "run": "cse_014eaiSbTLtg9RBqM8rEXaPh",
-      "explorations": 2,
-      "avenue_classes": [
-       "quality",
-       "search"
-      ],
-      "tasks_added": 0,
-      "skipped": "documented lack of applicable avenues: channels classes all explored 1-3 Dec with no new evidence; needs avenue's time-critical items (2027 Medicare, VA, HFS figures; 7 Dec enrollment section) alread…",
-      "rest_hours": 12
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 6
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T15:08Z",
-   "eligible_now": 1,
+   "written_utc": "2026-12-04T15:31Z",
+   "eligible_now": 0,
    "next_due": [
+    {
+     "utc": "2026-12-04T16:46Z",
+     "what": "usage reserve has room for discovery again"
+    },
     {
      "utc": "2026-12-04T18:02Z",
      "what": "sweep angle publish-ready"
@@ -22749,10 +22746,6 @@
     {
      "utc": "2026-12-04T23:31Z",
      "what": "backlog discovery"
-    },
-    {
-     "utc": "2026-12-05T03:00Z",
-     "what": "ACQ-444"
     }
    ]
   },
@@ -42233,5 +42226,5 @@
    ]
   }
  },
- "next_discovery": "Next: sweep angles publish-ready and asset-gaps at 18:02Z, planner cooldown ends 18:04Z, backlog discovery 23:31Z, ACQ-076 VA rate recheck 5 Dec 15:00Z, package cut 5 Dec 05:00Z; PJ06 measurement at the next Make Search Console read. Waiting on Joseph: decision A (Westminster Place phone number) and the ONLY YOU items; outreach stock waits on the operator sends."
+ "next_discovery": "Next: sweep angles publish-ready and asset-gaps at 18:02Z, planner cooldown ends 18:04Z, draft-review 19:50Z, backlog discovery 23:31Z, package cut 5 Dec 05:00Z, fb-nsh-1203 visibility check 5 Dec 15:13Z; replies to the 13 sends of 4 Dec counted from 8 Dec. Learning room for 4 Dec used (16.1 of 16 h). Waiting on Joseph: decision A (Westminster Place phone number) and the ONLY YOU items."
 }
