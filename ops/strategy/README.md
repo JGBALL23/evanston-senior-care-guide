@@ -222,3 +222,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F569 pre-admission screening results (HFS notices), 4 Dec 2026: act, ACQ-543 current HFS turnaround on the accuracy PR
 - F570 Collins flywheel, 4 Dec 2026: act, ACQ-545 newer-source check of the Illinois pages near page one
 - F571 social marketing price (KU Community Tool Box; CDC unreadable), 4 Dec 2026: act, no-sign-up line in P-WIL-1208
+- F572 FTC endorsement FAQ, disclosure placement, 4 Dec 2026: watch (placement of the owner's disclosure is his; handed to the supervising session)

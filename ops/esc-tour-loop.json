@@ -15599,9 +15599,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScTZ5XXpMqkfkYmgyp",
-   "utc": "2026-12-04T00:18Z",
+   "utc": "2026-12-04T00:19Z",
    "since_utc": "2026-12-03T23:57Z",
-   "productive_min": 7,
+   "productive_min": 9,
    "deliverables": [
     "verification:ops/reviews/live/illinois-nursing-home-preadmission-screening.md",
     "verification:ops/reviews/live/illinois-nursing-home-preadmission-screening.md",
@@ -21659,6 +21659,17 @@
    "empty_streak": 0,
    "log": [
     {
+     "utc": "2026-12-04T00:19Z",
+     "run": "cse_014eaiScTZ5XXpMqkfkYmgyp",
+     "key": "frontier-f572",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 4 Dec 2026: FTC Endorsement Guides FAQ on ftc.gov (web fetch, first 100k of 108k chars; curl and the .com Disclosures page answered 404 here): required disclosures visible without clicking 'more'; one at the end of a post is easier to miss. Measured: in 29 ready/banked post texts the disclosure starts at char 750…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-04T00:17Z",
      "run": "cse_014eaiScTZ5XXpMqkfkYmgyp",
      "key": "frontier-f571",
@@ -23291,17 +23302,6 @@
      "candidates": 2,
      "added": 0,
      "result": "3 Dec 2026: read caringbridge.org home and /partnerships with Playwright (no account): one place to 'communicate to everyone all at once ... relieving the burden of individually updating people'; 77% of pages created on a patient's behalf; partners share via link and description, brochures in packets, helping families…",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T19:11Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f425",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "3 Dec 2026: read Centola, 'Complex contagions' (Research Handbook on Analytical Sociology chapter, PDF on ndg.asc.upenn.edu, full text): credibility-bound behaviour needs reinforcement from several similar peers through wide bridges, not single weak ties or top influencers. Book 'Change' not read. Applied: the two Eva…",
      "verdict": "act"
     }
    ],
@@ -33904,6 +33904,35 @@
      "run": "cse_014eaiScTZ5XXpMqkfkYmgyp",
      "added": 0,
      "result": "Read 4 Dec 2026: KU Community Tool Box 'Social Marketing: Overview' (4 Ps, price as money, time, effort, uncertainty, privacy; exchange; competition); CDC pages 403 from here. Applied: P-WIL-1208 (8 Dec Wilmette text) gains 'Reading it needs no sign-up: no name, email or phone number.' after checking the live guide has no form; old text kept. Metric fb-wil-1208 genuine visitors vs fb-wil-1118 (0); kill date 22 Dec. Note ops/strategy/F571-social-marketing-price.md."
+    },
+    {
+     "id": "F572",
+     "priority": 3,
+     "lever": "teacher: FTC .com Disclosures",
+     "question": "LEARN. TEACHER (field not yet read: consumer-protection law on disclosures). Read the FTC's own '.com Disclosures: How to Make Effective Disclosures in Digital Advertising' and its Endorsement Guides FAQ on ftc.gov; say which parts. Does the employment disclosure in our ready Facebook post texts meet what the FTC says about proximity and placement (for example, before a 'see more' cut), and what one change, if any, should every ready text get?",
+     "evidence": "grep 'endorsement' 0 and '.com Disclosures' 0 in ops/strategy and ops/research (4 Dec 2026). growth.json ready post texts put the disclosure after a long body, just before the link.",
+     "output": "The note in ops/strategy/; the change applied to the ready post texts, or 'nothing to apply' with why.",
+     "why": "LEARN.md step 5: six questions answered before a no-work close; owner, 3 Dec 2026: study and apply the same session.",
+     "status": "explored",
+     "added_utc": "2026-12-04T00:18Z",
+     "added_by": "cse_014eaiScTZ5XXpMqkfkYmgyp",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T00:19Z",
+     "run": "cse_014eaiScTZ5XXpMqkfkYmgyp",
+     "added": 0,
+     "result": "Read 4 Dec 2026: FTC Endorsement Guides FAQ on ftc.gov (web fetch, first 100k of 108k chars; curl and the .com Disclosures page answered 404 here): required disclosures visible without clicking 'more'; one at the end of a post is easier to miss. Measured: in 29 ready/banked post texts the disclosure starts at char 750 (median), up to 1643. Not applied: the presentation of the owner's Westminster Place relationship is his; handed to the supervising session via the growth.json log. Reopens when the supervising session decides. Note ops/strategy/F572-ftc-disclosure-placement.md."
+    },
+    {
+     "id": "F573",
+     "priority": 3,
+     "lever": "company: results for 'medicare savings …",
+     "question": "LEARN. COMPANY (search teardown). Read the pages that rank for 'medicare savings program illinois' and 'qmb medicaid illinois' (web search, then each page): what do they show first, and is our live guide /guides/illinois-medicare-savings-program/ (47 impressions, position 40.9 in the 2 Dec read) behind the agencies' newest figures or rules? One sourced correction on the accuracy PR, or 'nothing to apply' with why.",
+     "evidence": "Make Search Console read of 2 Dec 2026: the guide 47 impressions at 40.9; 'medicare savings program illinois' position 20.6, 'qmb medicaid' 76.0. No teardown of these results in ops/strategy (grep 4 Dec 2026).",
+     "output": "The note in ops/strategy/; a correction commit on the accuracy PR, or 'nothing to apply'.",
+     "why": "LEARN.md step 5: six questions answered before a no-work close; owner, 3 Dec 2026: study and apply the same session.",
+     "status": "open",
+     "added_utc": "2026-12-04T00:18Z",
+     "added_by": "cse_014eaiScTZ5XXpMqkfkYmgyp"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
