@@ -18,3 +18,6 @@ Nothing built: the content change needs a citation host the rules do not allow, 
 Nothing new. If the supervising session ever opens cdc.gov as a host (several falls and caregiving pages would benefit), this addition is one sentence and one source.
 
 The one thing most likely to bring a tour request sooner: not this class; the ready partner emails and posts reaching their recipients.
+
+## Reopened the same session
+Read 4 Dec 2026 (curl 200): IDPH's falls page (dph.illinois.gov, Disability and Health Program, an allowed host) lists "Poorly fitting footwear" among fall risk factors and says "Wear rubber-soled, supportive, low-heeled shoes, even at home, to avoid slipping. Do not walk in socks, stockings or backless slippers." That meets the watch condition. Applied: task ACQ-615 (key search:falls-guide-footwear-idph), a review PR to the live falls guide from 5 Dec 06:00Z, when the next Chicago day's live-page limit opens.
