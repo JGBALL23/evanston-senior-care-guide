@@ -17055,8 +17055,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSajSVHPuaCVr78LWmq",
-   "utc": "2026-12-04T10:53Z",
-   "since_utc": "2026-12-04T10:50Z"
+   "utc": "2026-12-04T10:55Z",
+   "since_utc": "2026-12-04T10:50Z",
+   "productive_min": 3
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
@@ -23348,6 +23349,39 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T10:55Z",
+     "run": "cse_014eaiSajSVHPuaCVr78LWmq",
+     "key": "frontier-f805",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "Read 4 Dec 2026: acbl.org Club Corner and Find a Club (finder not readable); bridgewebs.com/chicagodbc home, calendar and March 2026 newsletter (member news only; Chicago venue; mentions Evanston Bridge Club Sunday games at 1870 Sheridan); two web searches: no own site or contact for the Evanston Bridge Club; older-ad…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-04T10:54Z",
+     "run": "cse_014eaiSajSVHPuaCVr78LWmq",
+     "key": "frontier-f804",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 4 Dec 2026 on joegirard.com: 'Anybody Can Do What I Have Done' (2019), 'Repeat Business and Referrals' (2022), 'Tell Customers You Appreciate Their Business' (2022); Guinness record page 404. Candidate (a thank-you and second touch after a first yes) is already prepared as ops/proposals/thank-you-first-referrer.m…",
+     "verdict": "drop"
+    },
+    {
+     "utc": "2026-12-04T10:53Z",
+     "run": "cse_014eaiSajSVHPuaCVr78LWmq",
+     "key": "frontier-f803",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "Read 4 Dec 2026: probuscanada.ca (via probus.org) club pages; probusclubs.org and probususa.org did not answer; one web search for Probus clubs in Evanston, Wilmette, Glenview, Skokie, Northbrook found none (only Canada/UK/Australia/South Africa); epl.org clubs directory 404. Drop: no club in reach; the sponsoring Rot…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-04T10:49Z",
      "run": "cse_014eaiSdc1qQ4ypcwpT98tdh",
      "key": "frontier-f802",
@@ -24958,39 +24992,6 @@
      "added": 0,
      "result": "Read 4 Dec 2026: SJN Learning Lab 'How do I know it's Solutions Journalism?' (four qualities quoted); SJN about page 404; IDoA helpline-main page re-read for the hours. Applied: growth.json em-1128b (RoundTable holiday-visit tip, ready, not before 6 Dec) gains one limitation sentence on the HelpLine's weekday hours; e…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-04T06:07Z",
-     "run": "cse_014eaiSfEGhhacnadEkMi9Aj",
-     "key": "frontier-f337",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 4,
-     "added": 0,
-     "result": "Read 4 Dec 2026: IDoA State Plan on Aging page and the FY2026-2028 plan PDF (priorities; Goals 1-3 objectives). Candidates: ombudsman awareness for assisted living residents (covered on main: IDoA LTC ombudsman, HCOP, Evanston ombudsman unit), Trualta and caregiver portal (F430, ACQ-513 waits on host ageoptions.org), …",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T06:06Z",
-     "run": "cse_014eaiSfEGhhacnadEkMi9Aj",
-     "key": "frontier-f336",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 3,
-     "added": 0,
-     "result": "Read 4 Dec 2026: Home Instead Northbrook IL 'our process' page (public, no form sent); web results for home care free in-home consultation (Home Instead, Visiting Angels, The Key); homeinstead.com/get-started 429, rightathome.net 403, Homewatch page 404. Three mechanisms: choose-your-call-time (tour form field: not ou…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T06:03Z",
-     "run": "cse_014eaiSeWDNF54YnvzpCaLdm",
-     "key": "frontier-f335",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: CREST Research article by Cialdini and Martin on pre-suasion (the one-two strategy, principles used only when honestly available) and search summaries of Pre-Suasion. Candidate: one visit-stage sentence before the tour checklist link on guides (never TOUR_ASK, the form, consent or privacy text). Not a…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -39558,9 +39559,14 @@
      "evidence": "keyword search of planner/frontier/questions (854 questions) on 4 Dec 2026 finds 0 mentions of this source. Addendum of 4 Dec (CLIENT ACQUISITION FIRST): 5 search clicks in 28 days (Make read 2 Dec), ~25 partner emails with no human reply, no tour request; growth.json ready_stock_hold (32 ready email drafts) holds new email drafts.",
      "output": "note in ops/strategy; ACT/WATCH/DROP per club in growth.json orgs; a talk proposal goes to ops/proposals and the ONLY YOU line (no email draft while ready_stock_hold stands)",
      "why": "PJ08 asks for 100 Evanston and North Shore referrers; clubs of retirees reach both buyers and their friends.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T10:53Z",
-     "added_by": "cse_014eaiSajSVHPuaCVr78LWmq"
+     "added_by": "cse_014eaiSajSVHPuaCVr78LWmq",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T10:53Z",
+     "run": "cse_014eaiSajSVHPuaCVr78LWmq",
+     "added": 0,
+     "result": "Read 4 Dec 2026: probuscanada.ca (via probus.org) club pages; probusclubs.org and probususa.org did not answer; one web search for Probus clubs in Evanston, Wilmette, Glenview, Skokie, Northbrook found none (only Canada/UK/Australia/South Africa); epl.org clubs directory 404. Drop: no club in reach; the sponsoring Rotary clubs are already covered (F138, F167, F195, F206). Note ops/strategy/F803-probus-clubs.md."
     },
     {
      "id": "F804",
@@ -39570,9 +39576,14 @@
      "evidence": "keyword search of planner/frontier/questions (854 questions) on 4 Dec 2026 finds 0 mentions of this source. Addendum of 4 Dec (CLIENT ACQUISITION FIRST): 5 search clicks in 28 days (Make read 2 Dec), ~25 partner emails with no human reply, no tour request; growth.json ready_stock_hold (32 ready email drafts) holds new email drafts.",
      "output": "note in ops/strategy; one change to a prepared item, a printable or a proposal",
      "why": "Every referrer reached so far was reached once; no second touch with new value exists for most.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T10:53Z",
-     "added_by": "cse_014eaiSajSVHPuaCVr78LWmq"
+     "added_by": "cse_014eaiSajSVHPuaCVr78LWmq",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T10:54Z",
+     "run": "cse_014eaiSajSVHPuaCVr78LWmq",
+     "added": 0,
+     "result": "Read 4 Dec 2026 on joegirard.com: 'Anybody Can Do What I Have Done' (2019), 'Repeat Business and Referrals' (2022), 'Tell Customers You Appreciate Their Business' (2022); Guinness record page 404. Candidate (a thank-you and second touch after a first yes) is already prepared as ops/proposals/thank-you-first-referrer.md (F367) and F575; no yes exists yet (0 human replies, 0 tour requests since 5 Nov). Drop. Note ops/strategy/F804-girard-law-of-250.md."
     },
     {
      "id": "F805",
@@ -39582,9 +39593,14 @@
      "evidence": "keyword search of planner/frontier/questions (854 questions) on 4 Dec 2026 finds 0 mentions of this source. Addendum of 4 Dec (CLIENT ACQUISITION FIRST): 5 search clicks in 28 days (Make read 2 Dec), ~25 partner emails with no human reply, no tour request; growth.json ready_stock_hold (32 ready email drafts) holds new email drafts.",
      "output": "note in ops/strategy; ACT/WATCH/DROP per club in growth.json orgs; prepared handoff for the operator or the ONLY YOU line",
      "why": "Players are mostly 70+, the age at which independent living and life plan decisions are made.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T10:53Z",
-     "added_by": "cse_014eaiSajSVHPuaCVr78LWmq"
+     "added_by": "cse_014eaiSajSVHPuaCVr78LWmq",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T10:55Z",
+     "run": "cse_014eaiSajSVHPuaCVr78LWmq",
+     "added": 0,
+     "result": "Read 4 Dec 2026: acbl.org Club Corner and Find a Club (finder not readable); bridgewebs.com/chicagodbc home, calendar and March 2026 newsletter (member news only; Chicago venue; mentions Evanston Bridge Club Sunday games at 1870 Sheridan); two web searches: no own site or contact for the Evanston Bridge Club; older-adult bridge sits in the McGaw YMCA (F596) and senior centers already on the map. Drop. Note ops/strategy/F805-bridge-clubs.md."
     },
     {
      "id": "F806",
