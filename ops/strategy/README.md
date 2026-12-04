@@ -336,3 +336,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F796 BNI networking chapters (4 Dec 2026): watch; directories returned a site error, route is paid membership in person.
 F797-customer-effort.md
 F798-one-medical-path.md
+F799-ries-positioning.md
