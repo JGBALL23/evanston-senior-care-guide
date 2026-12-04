@@ -16382,10 +16382,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T17:17Z",
-  "event": "Make controller: completion of cse_014eaiSeNTo7mbYE4rABvdnf",
-  "picked": "none",
-  "why": "Worked: 2 study blocks (F866 Braun watch, F867 Kendal drop), 0 tasks; nothing else due. stopped: no-worthwhile-work; resume: 18:02Z sweeps publish-ready/asset-gaps"
+  "utc": "2026-12-04T18:20Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "picked": "ACQ-610 done, ACQ-611 done, ACQ-612 done, ACQ-613 done, ACQ-614 done",
+  "why": "Worked: built, reviewed, corrected, verified and packaged the low-vision guide (publish batch #187); 6 questions answered; stopped: no-worthwhile-work; resume: draft-review 19:50Z, discovery 23:31Z, package 5 Dec 05:00Z"
  },
  "last_verified_action": "ACQ-614 done 2026-12-04T18:17Z: Opened review PR #187 'Publish batch: 1 guides' from claude/publish-batch-20261204-1 (head afe0627, cut from main): ported parent-losing-sight-medicare-va-illi…",
  "last_stop": {
@@ -17312,22 +17312,80 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeRAWa1xaXeybm4JHM",
-   "utc": "2026-12-04T18:20Z",
-   "since_utc": "2026-12-04T17:57Z",
-   "productive_min": 19,
-   "deliverables": [
-    "guide:drafts 1f24ac2",
-    "review_packet:ops/reviews/parent-losing-sight-medicare-va-illinois.md",
-    "correction:drafts 26fbc10",
-    "verification:ops/reviews/parent-losing-sight-medicare-va-illinois.md",
-    "publish_pr:#187"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-04T15:00Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeRAWa1xaXeybm4JHM",
+    "start_utc": "2026-12-04T17:57Z",
+    "end_utc": "2026-12-04T18:20Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: built, reviewed, corrected, verified and packaged the low-vision guide (publish batch #187); 6 questions answered; stopped: no-worthwhile-work; resume: draft-review 19:50Z, discovery 23:31Z, package 5 Dec 05:00Z",
+    "done": 5,
+    "changed": 13,
+    "tasks": "ACQ-610 done, ACQ-611 done, ACQ-612 done, ACQ-613 done, ACQ-614 done",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T19:50Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 15.8,
+    "budget_used_hours_7d": 22.7,
+    "productive_min": 19,
+    "deliverables": [
+     "guide:drafts 1f24ac2",
+     "review_packet:ops/reviews/parent-losing-sight-medicare-va-illinois.md",
+     "correction:drafts 26fbc10",
+     "verification:ops/reviews/parent-losing-sight-medicare-va-illinois.md",
+     "publish_pr:#187"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "build: planned twice (+1 low-vision guide, then +0 on the same evidence); asset-gaps sweep +0; publish-ready sweep +1 (batch #187); frontier F868 act (Lighthouse handoff), F869/F870/F871/F873 inspections clean, F872 watch (drafts gates behind main, line for supervisor); monitor not due (last 15:00Z; Make GSC read of 2 Dec already recorded); event waits unchanged (PR #183 open; citation-host answers pending); backlog discovery resting until 23:31Z; other lanes cooling; package cut done today, next 5 Dec 05:00Z",
+    "resume_when": "sweep angle draft-review at 19:50Z; backlog discovery at 23:31Z; daily package cut 5 Dec 05:00Z (includes #187)",
+    "sweep_due_left": [],
+    "sessions_24h": 64,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 6,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f873",
+      "frontier-f872",
+      "frontier-f871",
+      "frontier-f870",
+      "frontier-f869",
+      "frontier-f868"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdQ4zf1rnAzbkWzmUF",
     "start_utc": "2026-12-04T17:05Z",
@@ -22755,93 +22813,35 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScrsmu6Sz22iQfY26d",
-    "start_utc": "2026-12-03T03:25Z",
-    "end_utc": "2026-12-03T03:27Z",
-    "launch": "completion of cse_014eaiSd49BhSq5BA8C72iLR",
-    "outcome": "Worked: checked due work; nothing due before 04:50Z. stopped: no-worthwhile-work; resume: 05:00Z package cut",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 53,
-    "next_due_utc": "2026-12-03T04:50Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.3,
-    "budget_used_hours_7d": 15.1,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Ready: none. Plan, sweeps, monitor, projects, project discovery, frontier: not due (F167-F172 open from 05:00Z; sweeps from 05:37Z; monitor 05:13Z). INSPECT rota: no row past its interval (I07 and I01 done 3 Dec, I02/I03 weekly from 1 Dec). Quality: ACQ-076 data check, va.gov veterans and survivors pension rate pages read 3 Dec: still the table effective 1 Dec 2025 with net worth limit for 1 Dec 2025 to 30 Nov 2026, no new table; recheck stays 15:00Z. Live accuracy audits: every live guide has a draft or live packet verified 25 Nov-1 Dec; none stale. Fallback avenues frontier, needs and search were explored by cse_014eaiSd49BhSq5BA8C72iLR minutes earlier (39 explorations, concluded 03:24Z).",
-    "resume_when": "2026-12-03T04:50Z SC5, 05:00Z daily package cut (ACQ-447) and F167-F172, 05:13Z monitor, 06:00Z live-page tasks ACQ-417-424",
-    "sweep_due_left": [],
-    "sessions_24h": 23,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-03T03:27Z",
-      "run": "cse_014eaiScrsmu6Sz22iQfY26d",
-      "explorations": 0,
-      "avenue_classes": [],
-      "tasks_added": 0,
-      "skipped": "previous session concluded backlog discovery at 03:24Z after 39 explorations across frontier, needs and search; no distinct unexamined avenue with fresh evidence one minute later; the VA rate recheck…",
-      "rest_hours": 12
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T17:17Z",
-   "eligible_now": 0,
+   "written_utc": "2026-12-04T18:20Z",
+   "eligible_now": 1,
    "next_due": [
-    {
-     "utc": "2026-12-04T17:45Z",
-     "what": "usage reserve has room for discovery again"
-    },
-    {
-     "utc": "2026-12-04T18:02Z",
-     "what": "sweep angle publish-ready"
-    },
-    {
-     "utc": "2026-12-04T18:03Z",
-     "what": "sweep angle asset-gaps"
-    },
-    {
-     "utc": "2026-12-04T18:04Z",
-     "what": "planner cooldown ends"
-    },
     {
      "utc": "2026-12-04T19:50Z",
      "what": "sweep angle draft-review"
     },
     {
+     "utc": "2026-12-04T20:00Z",
+     "what": "planner cooldown ends"
+    },
+    {
      "utc": "2026-12-04T23:31Z",
      "what": "backlog discovery"
+    },
+    {
+     "utc": "2026-12-05T03:00Z",
+     "what": "ACQ-444"
+    },
+    {
+     "utc": "2026-12-05T03:00Z",
+     "what": "monitor"
+    },
+    {
+     "utc": "2026-12-05T05:00Z",
+     "what": "daily package cut"
     }
    ]
   },
@@ -42562,5 +42562,5 @@
    ]
   }
  },
- "next_discovery": "Next: sweep angles publish-ready and asset-gaps at 18:02Z, planner cooldown ends 18:04Z, draft-review 19:50Z, backlog discovery 23:31Z, package cut 5 Dec 05:00Z. PRs #182, #183, #184 open and clean; ACQ-598 waits on #183. Learning room for 4 Dec used. Frontier refills of 4 Dec added 0 tasks in 150 answers: low yield, worth the supervisor`s review."
+ "next_discovery": "Next: sweep angle draft-review at 19:50Z, backlog discovery at 23:31Z, the 5 Dec package cut at 05:00Z (it should take publish batch #187, the low-vision guide). Waiting on Joseph: citation-host answers (ACQ-513/516/517/520) and the phone-number decision A."
 }
