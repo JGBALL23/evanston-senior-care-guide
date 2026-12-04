@@ -1171,25 +1171,6 @@
    "not_before": "28 days after the guide went live (3 Dec 2026)",
    "score": 8.0,
    "found_utc": "2026-12-03T20:52Z"
-  },
-  {
-   "id": "ACQ-583",
-   "task": "Live-page improvement (from F614): the live guide independent-living-evanston explains what independent living costs and what to ask for in writing, but never helps a family put that next to what staying in the current house costs, which is the first comparison an Evanston life plan community's own site offers prospects ('Is staying at home the way to save?', a cost-of-living calculator). Add one short sourced section, 'Set it beside what the house costs now': the line items a family lists for the current home (property tax, insurance, upkeep and repairs, utilities, help hired in, transport) and the official Cook County senior property-tax relief a homeowner may already get (Senior Exemption and the Senior Freeze, from the Cook County Assessor's own pages, read the day of the change, with their scope: Cook County homeowners, the stated age and income rules). No figures for any community, no ranking, no invented averages. A small review PR against main from current main; checks, quotation checker and an independent reader as for any live-page change.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "frontier-f614-il-stay-home-comparison",
-   "priority": 3,
-   "evidence": "Read 4 Dec 2026 (curl): threecrownspark.org home and its cost-of-senior-living-calculator page ('Is staying at home the way to save?') and its menu ('I'm looking for: Myself / A Parent or Loved One / My Patient'); main 8bf3790 _dist independent-living-evanston: sections 'What it costs, and the figure this guide will not give you' (fee schedule questions, no comparison with the current home) and no Cook County exemption link. Note ops/strategy/F614-three-crowns-path.md.",
-   "expected_tour_acquisition_value": "Independent-living and life plan decisions are the ones that end in tours (addendum of 4 Dec 2026, BUYER); a family that can lay the two costs side by side moves from 'we can't afford it' to a visit, and the page then competes with what communities' own sites offer.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main open with the section, every figure and rule quoted from the Cook County Assessor's pages read that day with scope stated, build and every suite pass, quotation checker FOUND, an independent reader's check recorded; lane open_prs updated",
-   "score": 4.5,
-   "status": "ready",
-   "found_utc": "2026-12-04T02:23Z"
   }
  ],
  "completed": [
@@ -15507,6 +15488,58 @@
    },
    "done_utc": "2026-12-04T01:42Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-584",
+   "task": "Verify the improvement to independent-living-evanston (0bdba71 on claude/il-stay-home-comparison): re-read each changed sentence against its source",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:independent-living-evanston:0bdba71",
+   "priority": 1,
+   "evidence": "ACQ-583 commit 0bdba71 on claude/il-stay-home-comparison (4 Dec 2026)",
+   "expected_tour_acquisition_value": "quality gate before a live-page change reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-04T02:29Z",
+   "result": "Three reader checks by fresh-context agents in this session on claude/il-stay-home-comparison. Check 1 (0bdba71) reopened the Cook County filing sentence (IDOR's 'filed annually' vs the Assessor's automatic renewal); fixed in c5c938f without the Assessor (not an allowed host), deferral addition applied. Check 2 reopened two scope points (filing rule stated for every county; deferral scope/repayment); fixed in 59ff01b with county-treasurer route. Check 3: Quotations checked 2, claims scope-checked 11, scope defects 0, corrections required 0: Corrections verified. Open recommended addition: name the freeze's yearly PTAX-340 filing for readers outside Cook County.",
+   "verdicts": [
+    "verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/independent-living-evanston.md; PR #175 at 59ff01b"
+   },
+   "lesson": "An agency's general sentence ('filed annually') can contradict the operating county office; with that office not an allowed host, state only what both support.",
+   "done_utc": "2026-12-04T02:38Z",
+   "minutes": 9
+  },
+  {
+   "id": "ACQ-583",
+   "task": "Live-page improvement (from F614): the live guide independent-living-evanston explains what independent living costs and what to ask for in writing, but never helps a family put that next to what staying in the current house costs, which is the first comparison an Evanston life plan community's own site offers prospects ('Is staying at home the way to save?', a cost-of-living calculator). Add one short sourced section, 'Set it beside what the house costs now': the line items a family lists for the current home (property tax, insurance, upkeep and repairs, utilities, help hired in, transport) and the official Cook County senior property-tax relief a homeowner may already get (Senior Exemption and the Senior Freeze, from the Cook County Assessor's own pages, read the day of the change, with their scope: Cook County homeowners, the stated age and income rules). No figures for any community, no ranking, no invented averages. A small review PR against main from current main; checks, quotation checker and an independent reader as for any live-page change.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-f614-il-stay-home-comparison",
+   "priority": 3,
+   "evidence": "Read 4 Dec 2026 (curl): threecrownspark.org home and its cost-of-senior-living-calculator page ('Is staying at home the way to save?') and its menu ('I'm looking for: Myself / A Parent or Loved One / My Patient'); main 8bf3790 _dist independent-living-evanston: sections 'What it costs, and the figure this guide will not give you' (fee schedule questions, no comparison with the current home) and no Cook County exemption link. Note ops/strategy/F614-three-crowns-path.md.",
+   "expected_tour_acquisition_value": "Independent-living and life plan decisions are the ones that end in tours (addendum of 4 Dec 2026, BUYER); a family that can lay the two costs side by side moves from 'we can't afford it' to a visit, and the page then competes with what communities' own sites offer.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main open with the section, every figure and rule quoted from the Cook County Assessor's pages read that day with scope stated, build and every suite pass, quotation checker FOUND, an independent reader's check recorded; lane open_prs updated",
+   "score": 4.5,
+   "status": "done",
+   "found_utc": "2026-12-04T02:23Z",
+   "result": "Review PR #175 against main (branch claude/il-stay-home-comparison, head 59ff01b): under 'What it costs' on independent-living-evanston, a list of the current home's bills to set beside a monthly fee; IDOR's Senior Citizens Homestead Exemption and Low-income Senior Citizens Assessment Freeze with the Cook County application rule and the freeze's not-a-cap sentence; the tax deferral stated as a loan with a lien. Source tax.illinois.gov taxrelief.html read 4 Dec 2026. No figure added (footnote and reviewed date stay true), no test changed. Build and every portable suite pass; quotecheck 2/2 FOUND; verified by ACQ-584 (three reader rounds).",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#175"
+   },
+   "lesson": "Communities' own sites answer the stay-at-home cost comparison first; the guide can answer it without community figures.",
+   "done_utc": "2026-12-04T02:38Z"
   }
  ],
  "blocked": [],
@@ -15517,7 +15550,7 @@
   "picked": "ACQ-444 waiting_on_data",
   "why": "Worked: ACQ-444 rechecked (IDPH list still unreadable, recheck 5 Dec); six studies F604-F609 (1 act: Age-Friendly Evanston plan line in Aging Well proposal); stopped: no-worthwhile-work; resume: monitor 04:44Z, package 05:00Z"
  },
- "last_verified_action": "ACQ-582 done 2026-12-04T01:42Z: Feasibility checked 4 Dec 2026, report on drafts 81c9613 (research/evanston-senior-care-by-the-numbers.md). CMS Provider Information (modified 1 Nov 2026) read…",
+ "last_verified_action": "ACQ-583 done 2026-12-04T02:38Z: Review PR #175 against main (branch claude/il-stay-home-comparison, head 59ff01b): under 'What it costs' on independent-living-evanston, a list of the current …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -16434,9 +16467,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeA2RgjKDakMkVF11M",
-   "utc": "2026-12-04T02:24Z",
+   "utc": "2026-12-04T02:38Z",
    "since_utc": "2026-12-04T02:15Z",
-   "productive_min": 4
+   "productive_min": 13,
+   "deliverables": [
+    "verification:ops/reviews/live/independent-living-evanston.md; PR #175 at 59ff01b",
+    "pr:#175"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -21998,9 +22035,10 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
     "open_prs": [
-     167
+     167,
+     175
     ],
-    "owner_open": 1,
+    "owner_open": 2,
     "cooldown_until_utc": "2026-12-05T09:18Z",
     "last_planned_utc": "2026-12-03T09:18Z",
     "last_plan_result": "3 Dec: read the 2 Dec Search Console rows (queries, pages), main and package #159 _dist titles, descriptions and inbound links to the local pages. Passed earlier this session: Medicare guide -> /assisted-living-evanston/ (ACQ-483, PR #165). Failed: a nursing-homes-evanston link from the Medicare gu…"
