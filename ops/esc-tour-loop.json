@@ -15493,10 +15493,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T01:45Z",
-  "event": "Make controller: completion of cse_014eaiSbSnuSjGrwUATYFrYj",
-  "picked": "ACQ-582 done",
-  "why": "Worked: 6 study blocks (F586-F591) and ACQ-582 local-data feasibility report on drafts (drop for now). stopped: no-worthwhile-work; resume: 03:00Z ACQ-444, 05:00Z package"
+  "utc": "2026-12-04T01:55Z",
+  "event": "Make controller: completion of cse_014eaiScjTXtCDZCKFBpGbaB",
+  "picked": "none (frontier F592 act, F593 drop, F594 watch, F595 drop, F596 act, F597 watch; explore search:page-two-illinois-program-pages 0, channels:northbrook-park-district-senior-center 0)",
+  "why": "Worked: 6 study blocks (F592-F597) + search and channels avenues; disclosure restored in 5 ready follow-ups; NSYMCA proposal em-1208y. stopped: no-worthwhile-work; resume: package cut 05:00Z"
  },
  "last_verified_action": "ACQ-582 done 2026-12-04T01:42Z: Feasibility checked 4 Dec 2026, report on drafts 81c9613 (research/evanston-senior-care-by-the-numbers.md). CMS Provider Information (modified 1 Nov 2026) read…",
  "last_stop": {
@@ -16414,15 +16414,88 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbXE3pjCqhHDVqXzMw",
-   "utc": "2026-12-04T01:54Z",
-   "since_utc": "2026-12-04T01:46Z",
-   "productive_min": 10
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbXE3pjCqhHDVqXzMw",
+    "start_utc": "2026-12-04T01:46Z",
+    "end_utc": "2026-12-04T01:55Z",
+    "launch": "completion of cse_014eaiScjTXtCDZCKFBpGbaB",
+    "outcome": "Worked: 6 study blocks (F592-F597) + search and channels avenues; disclosure restored in 5 ready follow-ups; NSYMCA proposal em-1208y. stopped: no-worthwhile-work; resume: package cut 05:00Z",
+    "done": 0,
+    "changed": 3,
+    "tasks": "none (frontier F592 act, F593 drop, F594 watch, F595 drop, F596 act, F597 watch; explore search:page-two-illinois-program-pages 0, channels:northbrook-park-district-senior-center 0)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T03:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 12.4,
+    "budget_used_hours_7d": 22.9,
+    "productive_min": 11,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Queue: 0 ready; 6 waiting_on_owner (citation hosts ACQ-513/516/517/520, ACQ-396, ACQ-484) left for the supervisor. Monitor not due (04:44Z). Package not due (window 05:00Z). Projects: none due (PJ05/PJ08/PJ09 5 Dec). Inspect rota: every row inside its interval. Frontier: opened and answered F592-F597. Search: page-two Illinois pages all inside the 28-day element rule. Channels: Northbrook village/park district phone-only, already on ONLY YOU. Atria pages unreadable (403; browser route refused by a permission check, not retried).",
+    "resume_when": "2026-12-04T03:00Z ACQ-444 due; 04:44Z monitor; 05:00Z daily package cut",
+    "sweep_due_left": [],
+    "sessions_24h": 29,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 8,
+     "avenue_classes": [
+      "channels",
+      "frontier",
+      "search"
+     ],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-04T01:55Z",
+      "run": "cse_014eaiSbXE3pjCqhHDVqXzMw",
+      "explorations": 8,
+      "avenue_classes": [
+       "channels",
+       "frontier",
+       "search"
+      ],
+      "tasks_added": 0,
+      "skipped": null,
+      "rest_hours": 12
+     }
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f597",
+      "frontier-f596",
+      "frontier-f595",
+      "frontier-f594",
+      "frontier-f593",
+      "frontier-f592"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScjTXtCDZCKFBpGbaB",
     "start_utc": "2026-12-04T01:37Z",
@@ -21706,61 +21779,11 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbfojctuvGiy8ugnLM",
-    "start_utc": "2026-12-01T02:43Z",
-    "end_utc": "2026-12-01T02:43Z",
-    "launch": "completion of cse_014eaiSbicAg83RR2t6AVdhd",
-    "outcome": "Worked: ACQ-348 postponed (quote checklist not on main yet); stopped: no-worthwhile-work; resume: 04:13Z monitor, 05:00Z package cut",
-    "done": 0,
-    "changed": 1,
-    "tasks": "ACQ-348 waiting_on_data (12:00Z)",
-    "next": "no",
-    "wake_minutes": 60,
-    "next_due_utc": "2026-12-01T04:13Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.2,
-    "budget_used_hours_7d": 16.7,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Ready: ACQ-348 only, precondition unmet (slug not in main build-guides.py, live 404). Plan not due (no plannable lanes); sweep.due empty; frontier.next empty (21 answered in 24h); project discovery and projects not due; fallback resting until 12:42Z after previous session's three avenues; package cut window opens 05:00Z; NEVER IDLE: Chicago 30 Nov caps used (live pages 3/3, new pages 4/4), FB slot texts prepared by cse_014eaiSdcjVgT8nvMW8HQggU; monitor due 04:13Z.",
-    "resume_when": "04:13Z monitor; 05:00Z daily package cut; 06:00Z Chicago-day caps reset; ACQ-348 when the quote checklist reaches main",
-    "sweep_due_left": [],
-    "sessions_24h": 29,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T01:45Z",
-   "eligible_now": 2,
+   "written_utc": "2026-12-04T01:55Z",
+   "eligible_now": 1,
    "next_due": [
     {
      "utc": "2026-12-04T03:00Z",
@@ -22501,9 +22524,29 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 12,
    "exhausted_max_hours": 96,
-   "exhausted_until_utc": "",
-   "empty_streak": 0,
+   "exhausted_until_utc": "2026-12-04T13:55Z",
+   "empty_streak": 1,
    "log": [
+    {
+     "utc": "2026-12-04T01:55Z",
+     "run": "cse_014eaiSbXE3pjCqhHDVqXzMw",
+     "key": "channels-northbrook-park-district-senior-center",
+     "avenue": "channels",
+     "lane": null,
+     "candidates": 2,
+     "added": 0,
+     "result": "4 Dec 2026, from F596's list: nbparks.org senior center page did not answer (connection failed); the Village of Northbrook Senior Resource Guide PDF (4 pages, read with pdftotext) is a village brochure (Senior Services Commission, Crestwood Place, housing options), route by phone 847-664-4032 only; the Village is alre…"
+    },
+    {
+     "utc": "2026-12-04T01:55Z",
+     "run": "cse_014eaiSbXE3pjCqhHDVqXzMw",
+     "key": "search-page-two-illinois-program-pages",
+     "avenue": "search",
+     "lane": null,
+     "candidates": 4,
+     "added": 0,
+     "result": "4 Dec 2026, applying F594: Illinois program pages just off page one in the 2 Dec read (Benefit Access 13.6, pre-admission 13.8, care facility complaint 13.7, Medicaid LTC 6.9). main git log since 6 Nov: Benefit Access changed 3 Dec (#154 link), pre-admission title 28 Nov, estate recovery title 28 Nov: all inside the 2…"
+    },
     {
      "utc": "2026-12-04T01:54Z",
      "run": "cse_014eaiSbXE3pjCqhHDVqXzMw",
@@ -24122,42 +24165,22 @@
      "added": 0,
      "result": "3 Dec 2026: read Schwartz's TED talk transcript on ted.com: many options cause paralysis and lower satisfaction (regret, opportunity cost, escalating expectations); some limits help. 'Satisficing' not in the talk; book not read. Our guide already narrows twice (assessment returns one care level, never a community; che…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-03T19:45Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f457",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "3 Dec 2026: read lincolnwoodil.org Social Services (police and community: a licensed clinical social worker links seniors to services, by phone appointment; Premise Alert; Rescue Rangers), Social Service Resources (Seniors Matter free Lyft rides 65+; curated list incl. Elderwerks, CJE, NSSC, IDoA and other nonprofits)…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T19:43Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f456",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "3 Dec 2026: heathbrothers.com Decisive page read (description only; the four steps are not described there). Its free resources ('Decisive: Chapter 1', 'Six Simple Questions That Yield Better Decisions') require registering a name and email; no account created, not read. Nothing assessed or applied. Reopen when an ung…",
-     "verdict": "watch"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after an empty conclusion discovery rests 12 hours, doubling to 96.",
    "last_conclusion": {
-    "utc": "2026-12-04T01:45Z",
-    "run": "cse_014eaiScjTXtCDZCKFBpGbaB",
-    "explorations": 6,
+    "utc": "2026-12-04T01:55Z",
+    "run": "cse_014eaiSbXE3pjCqhHDVqXzMw",
+    "explorations": 8,
     "avenue_classes": [
-     "frontier"
+     "channels",
+     "frontier",
+     "search"
     ],
-    "tasks_added": 1,
-    "skipped": "real lack of applicable avenues: channels, search and needs were each explored by the previous session within the last 30 minutes on the same evidence (no new Search Console read, no reply, no new so…",
-    "rest_hours": 0
+    "tasks_added": 0,
+    "skipped": null,
+    "rest_hours": 12
    }
   },
   "package": {
@@ -36689,5 +36712,5 @@
    ]
   }
  },
- "next_discovery": "Next: ACQ-444 at 03:00Z, monitor 04:44Z, daily package cut 05:00Z (planner PR #174 and accuracy PR #173 ready for it). Study list empty again (F586-F591 answered 4 Dec 01:45Z): the next session adds six. Waiting on Joseph: citation-host decisions (ACQ-513/516/517/520)."
+ "next_discovery": "Next: ACQ-444 due 03:00Z, monitor 04:44Z, daily package cut from 05:00Z (include nothing new from this session: no PR opened). Waiting on the supervisor: citation-host decisions (ACQ-513/516/517/520). Planner PDF (PR #174) must be live before em-1205h, em-1207n/p/c/e/r and em-1208y can be sent."
 }
