@@ -17179,9 +17179,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbXrm7R7kpp6GWz39p",
-   "utc": "2026-12-04T15:03Z",
+   "utc": "2026-12-04T15:04Z",
    "since_utc": "2026-12-04T14:57Z",
-   "productive_min": 1,
+   "productive_min": 2,
    "deliverables": [
     "resource:ops/proposals/for-professionals-by-situation.md",
     "project:PJ06 measure"
@@ -23486,6 +23486,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T15:04Z",
+     "run": "cse_014eaiSbXrm7R7kpp6GWz39p",
+     "key": "frontier-f850",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 4 Dec 2026 (Playwright; the site renders only with JavaScript): evchamber.com home, /membership, /resources (/membership/9 is 404); one web search (third-party profiles: 501(c)(6), dues assessed by organization size, 300+ dues-paying members). The Business Directory lists dues-paying members; the Resources page h…",
+     "verdict": "drop"
+    },
+    {
      "utc": "2026-12-04T15:03Z",
      "run": "cse_014eaiSbXrm7R7kpp6GWz39p",
      "key": "frontier-f849",
@@ -25120,17 +25131,6 @@
      "candidates": 1,
      "added": 0,
      "result": "4 Dec 2026: Duolingo blog 'Hi, it's Duo' (Sep 2020) and Yancey and Settles KDD 2020 paper (introduction) read: fresh templates beat repeats; per-template eligibility. Checked growth.json post texts per group: no group gets a repeated hook; follow-ups carry a new printable. Already done; push reminders would need new d…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T07:49Z",
-     "run": "cse_014eaiSbAoUicANuoSA3S5ib",
-     "key": "frontier-f703",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "4 Dec 2026: hanulusa.org home and About read, one web search; F269 (3 Dec) found none locally. Hanul: Chicago, Mount Prospect, Lincolnshire, itself a home care and adult day provider, no general email in text read; no Glenview/Northbrook/Skokie organization found; our material English only. Drop; recorded in growth.js…",
      "verdict": "drop"
     }
    ],
@@ -40496,6 +40496,23 @@
      "run": "cse_014eaiSbXrm7R7kpp6GWz39p",
      "added": 0,
      "result": "Read 4 Dec 2026: halab.northwestern.edu/hearing-loss-support (names HLAA North Shore and Lincoln Park chapters as active; Lincoln Park site hearinglosschicagolp.org answers 403); hlaa-cns.org home, additional-resources, contact-us, hospital-safety-1. HLAA Chicago North Shore meets monthly at North Shore Senior Center (Northfield), free, with a newsletter; its resources list holds only national organizations; the only general route is a web form. Roster record added to growth.json orgs as WATCH: a form is Joseph's under Handoffs and ready_stock_hold is on; reopens if the guide gains a hearing-…"
+    },
+    {
+     "id": "F850",
+     "priority": 3,
+     "lever": "links from local sites (addendum CLIENT…",
+     "question": "LINKS (new route: local business association). Does the Evanston Chamber of Commerce publish a member directory or community-resources page that lists outside resources, and what does a listing require (membership fee, nonprofit status), so that the guide can or cannot be listed there?",
+     "evidence": "The Chamber's own pages read this session; growth.json orgs and frontier questions (2 mentions of 'chamber of commerce', none for Evanston's chamber as a link route).",
+     "output": "growth.json orgs record or a drop with the requirement that stops it.",
+     "why": "A local link from an Evanston institution helps local search for the Evanston pages (PJ06) and is a route families and referrers use.",
+     "status": "explored",
+     "added_utc": "2026-12-04T15:03Z",
+     "added_by": "cse_014eaiSbXrm7R7kpp6GWz39p",
+     "verdict": "drop",
+     "explored_utc": "2026-12-04T15:04Z",
+     "run": "cse_014eaiSbXrm7R7kpp6GWz39p",
+     "added": 0,
+     "result": "Read 4 Dec 2026 (Playwright; the site renders only with JavaScript): evchamber.com home, /membership, /resources (/membership/9 is 404); one web search (third-party profiles: 501(c)(6), dues assessed by organization size, 300+ dues-paying members). The Business Directory lists dues-paying members; the Resources page holds only small-business help (Cook County Small Business Source, Oakton SBDC, SBA, City business licence); no list of community or family resources open to non-members. A listing would need paid membership: money, which is Joseph's alone and not worth one link on a business dire…"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
