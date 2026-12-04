@@ -74,3 +74,16 @@ Corrections verified
 
 Reader: agent in cse_014eaiScTZ5XXpMqkfkYmgyp
 Recommended addition applied: claude/accuracy-20261204 b07e6f5, 2026-12-04, cse_014eaiScTZ5XXpMqkfkYmgyp (cannot be a Medicaid provider; certification withdrawn). Footer date (18 Oct 2026, the library default) left unchanged: only the new paragraph was sourced today.
+
+## Reader check 2026-12-04
+
+Independent reader, clone of claude/accuracy-20261204 at b07e6f5 (commit changes only this page: one sentence added to the paragraph under "Questions worth asking before you apply", in build-guides.py and _dist). quotecheck: 8 quotations, 8 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 7 cited pages, 0 unreadable. HFS Provider Notice of 8 May 2026 (https://hfs.illinois.gov/medicalproviders/notices/notice.prn260508a.html) fetched today (200) and read in full. The changed sentence contains no links.
+
+- "It adds that a provider that limits services to privately paying residents, even for a set period, "cannot be a Medicaid provider", and that this would lead to its Supportive Living certification being withdrawn." Source, "Provider Notice issued 05/08/2026", "Supportive Living Program Medicaid Admission Requirements" (To: Supportive Living Program (SLP); Date: May 8, 2026): "CMS further states that SLP providers who choose to limit services to privately paying residents, even for a set period, cannot be a Medicaid provider. Since SLP is a Medicaid Program, this would result in the provider's SLP certification being withdrawn." Quotation word for word (comma outside the quotation marks). Same scope: Illinois SLP providers, the private-pay-only/set-period case, in force today; "would lead to" fairly paraphrases "would result in" outside quotation marks. "It adds" is accurate in that the notice states it, though the notice credits the first half to CMS; not a scope defect (a later session may write "citing CMS" if wanted). The instruction that follows (ask the facility about the notice or email HFS.SLF@illinois.gov) is unchanged and still fits.
+
+Quotations checked: 1. Claims scope-checked: 1. Scope defects: 0. Corrections required: 0.
+Reader: independent agent, 2026-12-04
+Corrections verified
+
+Reader: agent in cse_014eaiScTZ5XXpMqkfkYmgyp
+Corrections verified: 2026-12-04, independent reader agent (cse_014eaiScTZ5XXpMqkfkYmgyp), commits c943b35 and b07e6f5; PR #173.

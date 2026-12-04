@@ -107,3 +107,15 @@ Reopened: SCOPE DEFECT (setting). The changed sentences apply the Level I "no ex
 
 Reader: agent in cse_014eaiScTZ5XXpMqkfkYmgyp
 Corrections applied: claude/accuracy-20261204 6c53eca, 2026-12-04, cse_014eaiScTZ5XXpMqkfkYmgyp (Medicaid-certified scope in both sentences, the reader's wording)
+
+## Reader check 2026-12-04
+
+Independent reader, commit 6c53eca on claude/accuracy-20261204 (fresh clone /tmp/reader-illinois-nursing-home-preadmission-screening). The commit changes one passage in build-guides.py and the page's _dist/guides/.../index.html. The two match. It changes no link. quotecheck: 10 quotations, 10 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 4 cited pages, 0 unreadable. I re-read prn250214b myself on 4 Dec 2026 (HTTP 200).
+
+- "It also says "There are no exceptions to the Level I PASRR" preadmission screening for applicants to a Medicaid-certified nursing facility, and that exceptions to the DON are limited to people seeking admission from out of state and certain emergency situations." | Source (prn250214b, "Preadmission Screening and Evaluation Purposes", PASRR / DON): "There are no exceptions to the Level I PASRR preadmission screening for NF applicants." / "Exceptions to this process are limited to individuals who are seeking admission from out of state or certain emergency situations as described in Title 89 IL Adm Code 140.642(c)." The notice covers "Nursing Facilities (NF) certified by Medicaid" (purpose list under "Re: Long Term Care Admission Screening and Assessment Requirements"). | Same scope. The quotation is word-perfect. Level I is limited to Medicaid-certified NFs with no in-state narrowing. The out-of-state and emergency exceptions are tied to the DON only, as in the source.
+- "If your parent is moving from another state into an Illinois nursing home that is Medicaid-certified, the Level I PASRR screen still has to be done before admission; ask the admitting facility whether the DON applies." | Same sentences from prn250214b, plus prn170404a, "PASRR Process": "The PASRR process requires that all applicants to Medicaid-certified nursing facilities be given a preliminary assessment". | Same scope (setting: Medicaid-certified NF; person: an out-of-state applicant). Level I still applies. Whether the DON applies is left to the facility, which matches the source's limited DON exception. Neither source covers a home that is not Medicaid-certified, and the sentence makes no claim about one.
+
+Corrections verified
+
+Reader: agent in cse_014eaiScTZ5XXpMqkfkYmgyp
+Corrections verified: 2026-12-04, independent reader agent (cse_014eaiScTZ5XXpMqkfkYmgyp), commit 6c53eca; PR #173.

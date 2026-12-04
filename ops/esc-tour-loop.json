@@ -1171,74 +1171,6 @@
    "not_before": "28 days after the guide went live (3 Dec 2026)",
    "score": 8.0,
    "found_utc": "2026-12-03T20:52Z"
-  },
-  {
-   "id": "ACQ-543",
-   "task": "Bring the live guide illinois-nursing-home-preadmission-screening up to the current HFS provider notice of 14 Feb 2025 (turnaround times, family's part in the turnaround, DON score), replacing the paragraph that says it can only read a 2017 notice; one commit on the rolling accuracy review PR claude/accuracy-20261204, then an independent reader check (verify-live).",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "plan",
-   "key": "refresh:illinois-nursing-home-preadmission-screening:hfs-notice-2025",
-   "priority": 2,
-   "evidence": "F569 teardown, 4 Dec 2026: Google's first results for 'illinois nursing home preadmission screening' are HFS notices; hfs.illinois.gov notice.prn250214b.html (14 Feb 2025, read 4 Dec 2026) states current DON/Level I turnaround and family cooperation; live guide (main 8bf3790) says it reads only a 2017 notice and cannot state today's timeline. Make Search Console read 2 Dec 2026: page 113 impressions, position 13.8, 1 click.",
-   "expected_tour_acquisition_value": "A family at a hospital discharge gets the current rule and what they can do to keep the discharge on time; a fresher, more complete answer for the page's 113 monthly impressions near the first page.",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with the sourced paragraph, build and all suites pass, quotation checker FOUND on the slug, verify-live task finished by an independent reader",
-   "score": 6.0,
-   "status": "ready",
-   "found_utc": "2026-12-04T00:02Z"
-  },
-  {
-   "id": "ACQ-545",
-   "task": "Newer-source check of the live Illinois guides that rank near page one: for illinois-benefit-access-program, illinois-medicaid-estate-recovery, illinois-supportive-living-program and illinois-medicaid-long-term-care, search the issuing agency's own notices and pages (HFS provider notices, IDoA, ilga.gov) for a version newer than the one each guide cites; for each guide record 'current' or the newer source with the sentence it changes. A newer source that changes a rule, figure or timeline becomes one commit on the rolling accuracy PR with a reader check.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "plan",
-   "key": "newer-source:illinois-near-page-one",
-   "priority": 2,
-   "evidence": "F569/ACQ-543, 4 Dec 2026: the 25 Nov audit of the preadmission guide read only its cited 2017 HFS notice and said it could not state today's timeline; HFS's notice of 14 Feb 2025 states it. Make Search Console read 2 Dec 2026: benefit access 145 impressions pos 13.6 (3 clicks), estate recovery 86 pos 7.6, supportive living 22 pos 7.0, Medicaid LTC 13 pos 6.9: the Illinois pages that earn the site's search clicks. F570 (Collins flywheel): the turn that already moves is Illinois official-rule pages near page one.",
-   "expected_tour_acquisition_value": "Keeps the only pages that earn search clicks current, so families who find them act on today's rule and keep trusting the site that offers the tour.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "each of the four guides has a dated verdict (current, or newer source with the changed sentence) in its ops/reviews/live packet; any correction committed to the accuracy PR with a verify-live task",
-   "score": 4.5,
-   "status": "ready",
-   "found_utc": "2026-12-04T00:06Z"
-  },
-  {
-   "id": "ACQ-550",
-   "task": "Verify the corrections to illinois-nursing-home-preadmission-screening (commit 6c53eca on claude/accuracy-20261204, every sentence changed since main) by an independent reader",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:illinois-nursing-home-preadmission-screening:6c53eca",
-   "priority": 1,
-   "evidence": "reader of 4feb219 reopened the Medicaid-certified scope; fix in 6c53eca",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-04T00:16Z"
-  },
-  {
-   "id": "ACQ-551",
-   "task": "Verify the recommended addition to illinois-supportive-living-program (commit b07e6f5 on claude/accuracy-20261204) by an independent reader",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:illinois-supportive-living-program:b07e6f5",
-   "priority": 1,
-   "evidence": "ACQ-545 commit b07e6f5 (HFS notice prn260508a of 8 May 2026)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-04T00:16Z"
   }
  ],
  "completed": [
@@ -14655,6 +14587,99 @@
     "ref": "ops/reviews/live/illinois-supportive-living-program.md"
    },
    "done_utc": "2026-12-04T00:16Z"
+  },
+  {
+   "id": "ACQ-550",
+   "task": "Verify the corrections to illinois-nursing-home-preadmission-screening (commit 6c53eca on claude/accuracy-20261204, every sentence changed since main) by an independent reader",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-nursing-home-preadmission-screening:6c53eca",
+   "priority": 1,
+   "evidence": "reader of 4feb219 reopened the Medicaid-certified scope; fix in 6c53eca",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-04T00:16Z",
+   "result": "Independent reader checked 6c53eca: 10/10 quotations FOUND; both sentences now scoped to Medicaid-certified nursing facilities as both HFS notices say: Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-nursing-home-preadmission-screening.md"
+   },
+   "done_utc": "2026-12-04T00:18Z",
+   "minutes": 1
+  },
+  {
+   "id": "ACQ-551",
+   "task": "Verify the recommended addition to illinois-supportive-living-program (commit b07e6f5 on claude/accuracy-20261204) by an independent reader",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-supportive-living-program:b07e6f5",
+   "priority": 1,
+   "evidence": "ACQ-545 commit b07e6f5 (HFS notice prn260508a of 8 May 2026)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-04T00:16Z",
+   "result": "Independent reader checked b07e6f5: 8/8 quotations FOUND; the certification sentence matches the HFS notice of 8 May 2026 in wording and scope: Corrections verified (minor note: the source attributes it to CMS).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-supportive-living-program.md"
+   },
+   "done_utc": "2026-12-04T00:18Z"
+  },
+  {
+   "id": "ACQ-543",
+   "task": "Bring the live guide illinois-nursing-home-preadmission-screening up to the current HFS provider notice of 14 Feb 2025 (turnaround times, family's part in the turnaround, DON score), replacing the paragraph that says it can only read a 2017 notice; one commit on the rolling accuracy review PR claude/accuracy-20261204, then an independent reader check (verify-live).",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "refresh:illinois-nursing-home-preadmission-screening:hfs-notice-2025",
+   "priority": 2,
+   "evidence": "F569 teardown, 4 Dec 2026: Google's first results for 'illinois nursing home preadmission screening' are HFS notices; hfs.illinois.gov notice.prn250214b.html (14 Feb 2025, read 4 Dec 2026) states current DON/Level I turnaround and family cooperation; live guide (main 8bf3790) says it reads only a 2017 notice and cannot state today's timeline. Make Search Console read 2 Dec 2026: page 113 impressions, position 13.8, 1 click.",
+   "expected_tour_acquisition_value": "A family at a hospital discharge gets the current rule and what they can do to keep the discharge on time; a fresher, more complete answer for the page's 113 monthly impressions near the first page.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the sourced paragraph, build and all suites pass, quotation checker FOUND on the slug, verify-live task finished by an independent reader",
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-12-04T00:02Z",
+   "result": "Live guide illinois-nursing-home-preadmission-screening brought up to the HFS provider notice of 14 Feb 2025 (current DON/Level I/Level II turnaround, DON score 29, no Level I exceptions, DON exceptions, what families can do), replacing a paragraph that said only a 2017 notice could be read. Five independent reader rounds; each reopening fixed (in-state and Medicaid-certified scope, 2017 rule, notice attribution, unstaged edits); final check Corrections verified on 6c53eca. Review PR #173 (claude/accuracy-20261204); all suites pass, quotecheck 10/10. Lesson: stage with git add -A before every commit; a reader caught 60c02b5 holding only a file deletion.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "#173"
+   },
+   "done_utc": "2026-12-04T00:18Z"
+  },
+  {
+   "id": "ACQ-545",
+   "task": "Newer-source check of the live Illinois guides that rank near page one: for illinois-benefit-access-program, illinois-medicaid-estate-recovery, illinois-supportive-living-program and illinois-medicaid-long-term-care, search the issuing agency's own notices and pages (HFS provider notices, IDoA, ilga.gov) for a version newer than the one each guide cites; for each guide record 'current' or the newer source with the sentence it changes. A newer source that changes a rule, figure or timeline becomes one commit on the rolling accuracy PR with a reader check.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "newer-source:illinois-near-page-one",
+   "priority": 2,
+   "evidence": "F569/ACQ-543, 4 Dec 2026: the 25 Nov audit of the preadmission guide read only its cited 2017 HFS notice and said it could not state today's timeline; HFS's notice of 14 Feb 2025 states it. Make Search Console read 2 Dec 2026: benefit access 145 impressions pos 13.6 (3 clicks), estate recovery 86 pos 7.6, supportive living 22 pos 7.0, Medicaid LTC 13 pos 6.9: the Illinois pages that earn the site's search clicks. F570 (Collins flywheel): the turn that already moves is Illinois official-rule pages near page one.",
+   "expected_tour_acquisition_value": "Keeps the only pages that earn search clicks current, so families who find them act on today's rule and keep trusting the site that offers the tour.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each of the four guides has a dated verdict (current, or newer source with the changed sentence) in its ops/reviews/live packet; any correction committed to the accuracy PR with a verify-live task",
+   "score": 4.5,
+   "status": "done",
+   "found_utc": "2026-12-04T00:06Z",
+   "result": "Newer-source check of the four Illinois guides near page one, 4 Dec 2026: benefit access current (IDoA limits unchanged; SB1302 not law); estate recovery current ($25,000 protection already stated); Medicaid LTC current (PNA notice of 2024 newest; spousal 2026 newest; re-check Jan 2027); supportive living: HFS notice of 8 May 2026 (no required private-pay period before Medicaid, refund, certification) was missing, added in c943b35/b07e6f5 on PR #173, reader-verified. Verdicts written to each ops/reviews/live packet.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "#173"
+   },
+   "done_utc": "2026-12-04T00:18Z"
   }
  ],
  "blocked": [],
@@ -14665,7 +14690,7 @@
   "picked": "none (no ready tasks)",
   "why": "Worked: 6 frontier questions answered from their own sources (F532 act: Senior Connections handoff em-1209s prepared; F527, F533 drop; F531, F534, F535 watch); stopped: time; resume: next session continues study questions"
  },
- "last_verified_action": "ACQ-549 done 2026-12-04T00:16Z: Independent reader checked c943b35 (SLP: HFS notice of 8 May 2026): 7/7 quotations FOUND, 4 claims scope-checked, 0 scope defects, 0 corrections: Corrections v…",
+ "last_verified_action": "ACQ-545 done 2026-12-04T00:18Z: Newer-source check of the four Illinois guides near page one, 4 Dec 2026: benefit access current (IDoA limits unchanged; SB1302 not law); estate recovery curre…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -15574,20 +15599,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScTZ5XXpMqkfkYmgyp",
-   "utc": "2026-12-04T00:16Z",
+   "utc": "2026-12-04T00:18Z",
    "since_utc": "2026-12-03T23:57Z",
-   "productive_min": 6,
+   "productive_min": 7,
    "deliverables": [
     "verification:ops/reviews/live/illinois-nursing-home-preadmission-screening.md",
     "verification:ops/reviews/live/illinois-nursing-home-preadmission-screening.md",
     "verification:ops/reviews/live/illinois-nursing-home-preadmission-screening.md",
     "verification:ops/reviews/live/illinois-nursing-home-preadmission-screening.md",
-    "verification:ops/reviews/live/illinois-supportive-living-program.md"
-   ],
-   "current": {
-    "what": "explore:frontier:F571",
-    "since_utc": "2026-12-04T00:14Z"
-   }
+    "verification:ops/reviews/live/illinois-supportive-living-program.md",
+    "verification:ops/reviews/live/illinois-nursing-home-preadmission-screening.md",
+    "verification:ops/reviews/live/illinois-supportive-living-program.md",
+    "correction:#173",
+    "correction:#173"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -20929,7 +20954,7 @@
     167
    ],
    "batch": 169,
-   "accuracy": null,
+   "accuracy": 173,
    "out": [],
    "excluded": [],
    "superseded": [
@@ -21082,9 +21107,10 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
     "open_prs": [
-     170
+     170,
+     173
     ],
-    "owner_open": 1,
+    "owner_open": 2,
     "cooldown_until_utc": "2026-12-05T17:38Z",
     "last_planned_utc": "2026-12-02T17:38Z",
     "last_plan_result": "Crawled the live site 2 Dec: sitemap 200 with 68 URLs, every page 200, every internal link (15 outside the sitemap) 200; Netlify 404s in the window were scanners (wp-admin, xmlrpc) and one /contact/ and /llms.txt probe; repository suites all pass on main + #150; check-citations with #151: only trul…"
@@ -21632,6 +21658,17 @@
    "exhausted_until_utc": "",
    "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-04T00:17Z",
+     "run": "cse_014eaiScTZ5XXpMqkfkYmgyp",
+     "key": "frontier-f571",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Read 4 Dec 2026: KU Community Tool Box 'Social Marketing: Overview' (4 Ps, price as money, time, effort, uncertainty, privacy; exchange; competition); CDC pages 403 from here. Applied: P-WIL-1208 (8 Dec Wilmette text) gains 'Reading it needs no sign-up: no name, email or phone number.' after checking the live guide ha…",
+     "verdict": "act"
+    },
     {
      "utc": "2026-12-04T00:09Z",
      "run": "cse_014eaiScTZ5XXpMqkfkYmgyp",
@@ -23266,17 +23303,6 @@
      "added": 0,
      "result": "3 Dec 2026: read Centola, 'Complex contagions' (Research Handbook on Analytical Sociology chapter, PDF on ndg.asc.upenn.edu, full text): credibility-bound behaviour needs reinforcement from several similar peers through wide bridges, not single weak ties or top influencers. Book 'Change' not read. Applied: the two Eva…",
      "verdict": "act"
-    },
-    {
-     "utc": "2026-12-03T19:09Z",
-     "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-     "key": "frontier-f424",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "3 Dec 2026: read buynothingproject.org About, Facebook Groups, Quick Start, Terms of Service, and the Community Agreement (Google Doc export). Terms: personal non-commercial use only; no 'advertising or promotional material without our prior written consent ... or any other similar solicitation'. Agreement silent on p…",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -33870,9 +33896,14 @@
      "evidence": "grep 'social marketing' and 'Kotler' 0 in ops/strategy and ops/research (3 Dec 2026).",
      "output": "The note in ops/strategy/; one ready text changed, or 'nothing to apply' with why.",
      "why": "LEARN.md step 5: six questions open (helper showed 0 open at 23:56Z, 3 Dec); owner, 3 Dec 2026: study and apply the same session.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-03T23:59Z",
-     "added_by": "cse_014eaiScTZ5XXpMqkfkYmgyp"
+     "added_by": "cse_014eaiScTZ5XXpMqkfkYmgyp",
+     "verdict": "act",
+     "explored_utc": "2026-12-04T00:17Z",
+     "run": "cse_014eaiScTZ5XXpMqkfkYmgyp",
+     "added": 0,
+     "result": "Read 4 Dec 2026: KU Community Tool Box 'Social Marketing: Overview' (4 Ps, price as money, time, effort, uncertainty, privacy; exchange; competition); CDC pages 403 from here. Applied: P-WIL-1208 (8 Dec Wilmette text) gains 'Reading it needs no sign-up: no name, email or phone number.' after checking the live guide has no form; old text kept. Metric fb-wil-1208 genuine visitors vs fb-wil-1118 (0); kill date 22 Dec. Note ops/strategy/F571-social-marketing-price.md."
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
