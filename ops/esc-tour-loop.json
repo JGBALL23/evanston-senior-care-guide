@@ -16024,10 +16024,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T07:59Z",
-  "event": "Make controller: completion of cse_014eaiSaXTfvALtYqSt3JtfW",
-  "picked": "ACQ-601 done",
-  "why": "Worked: lonely-parent guide ported into batch #169 and package #168 re-cut (6 new guides); 6 studies F701-F706 (2 watch, 4 drop); stopped: no-worthwhile-work; resume: next study refill, demand-questions 08:35Z"
+  "utc": "2026-12-04T08:08Z",
+  "event": "Make controller: completion of cse_014eaiSbAoUicANuoSA3S5ib",
+  "picked": "none (no ready tasks)",
+  "why": "Worked: publish plan +0 (all publish-ready pages already in package #168); 6 study questions opened and answered (F708 act: move-manager email rewritten and its broken offer link fixed; F709, F711, F712 watch; F707, F710 drop); stopped: no-worthwhile-work; resume: next session (sweep demand-questions 08:35Z)"
  },
  "last_verified_action": "ACQ-601 done 2026-12-04T07:58Z: Ported parent-living-alone-lonely-illinois (drafts 2242f37; packet publish-ready after corrections, Corrections verified 4 Dec) into publish batch #169 as fac1…",
  "last_stop": {
@@ -16945,15 +16945,77 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdwdJojX6y3qzKK6n5",
-   "utc": "2026-12-04T08:08Z",
-   "since_utc": "2026-12-04T07:59Z",
-   "productive_min": 7
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdwdJojX6y3qzKK6n5",
+    "start_utc": "2026-12-04T07:59Z",
+    "end_utc": "2026-12-04T08:08Z",
+    "launch": "completion of cse_014eaiSbAoUicANuoSA3S5ib",
+    "outcome": "Worked: publish plan +0 (all publish-ready pages already in package #168); 6 study questions opened and answered (F708 act: move-manager email rewritten and its broken offer link fixed; F709, F711, F712 watch; F707, F710 drop); stopped: no-worthwhile-work; resume: next session (sweep demand-questions 08:35Z)",
+    "done": 0,
+    "changed": 9,
+    "tasks": "none (no ready tasks)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T08:51Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 14.0,
+    "budget_used_hours_7d": 25.0,
+    "productive_min": 7,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "plan: publish lane (+0, every publish-ready packet already in #169/#168); build cooling to 18:04Z, demand to 08:51Z, search to 5 Dec 09:18Z, technical to 5 Dec 17:38Z; sweep: none due (demand-questions 08:35Z); fallback resting until 19:59Z; projects: none due until 15:00Z; package cut done today; monitor not due (last 03:41Z); inspections current (5 sends of 3 Dec already inspected); event waits: PRs #170, #175 still open; frontier: F707-F712 opened and answered",
+    "resume_when": "sweep angle demand-questions due 08:35Z; planner cooldown for demand ends 08:51Z; ACQ-076/ACQ-514/project step 15:00Z; merge of #168",
+    "sweep_due_left": [
+     "demand-questions"
+    ],
+    "sessions_24h": 45,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 6,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f712",
+      "frontier-f711",
+      "frontier-f710",
+      "frontier-f709",
+      "frontier-f708",
+      "frontier-f707"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply",
+     "sweep angles: demand-questions"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbAoUicANuoSA3S5ib",
     "start_utc": "2026-12-04T07:42Z",
@@ -22453,119 +22515,15 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
-    "start_utc": "2026-12-01T16:27Z",
-    "end_utc": "2026-12-01T17:32Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: 3 PRs (#133 outside links, #134 VA respite, #135 publish batch), 18 frontier answers, 2 posts, reply templates; stopped: no-worthwhile-work; resume: planner 18:10Z",
-    "done": 12,
-    "changed": 30,
-    "tasks": "ACQ-380 done, ACQ-381 done, ACQ-382 done, ACQ-383 done, ACQ-384 done, ACQ-385 done, ACQ-386 done, ACQ-387 done, ACQ-388 done, ACQ-389 done, ACQ-390 done, ACQ-391 dropped-verdict done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-01T18:10Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 6.5,
-    "budget_used_hours_7d": 14.5,
-    "productive_min": 50,
-    "deliverables": [
-     "verification:PR #133 @ 186a009",
-     "email_draft:ops/proposals/northwestern-wellbeing-senior-adult-care.md",
-     "verification:PR #133 @ 27a591a",
-     "verification:PR #133 @ 27a591a",
-     "review_packet:ops/reviews/illinois-hire-family-member-caregiver.md",
-     "verification:PR #134 @ 56ce0b5",
-     "pr:PR #134",
-     "correction:drafts da0b1e8",
-     "verification:drafts da0b1e8",
-     "verification:drafts 9d91d05",
-     "publish_pr:PR #135",
-     "verdict:ACQ-391"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Frontier: I01 act (PR #133), I02 watch, I07 act (ACQ-383), L01 act, L02 watch, I03 act, I04 watch, I05 watch, I06 watch, I08 watch, L03 watch, L04 act, F22 act, F23 watch, F24 act, F25 drop, F26 act, F27 drop, F28 watch, F29 watch, F30 watch, F31 act (ACQ-391 drop); sweeps asset-gaps +0 (drafts gate behind main, G1) and publish-ready +0 then review, corrections and publish batch #135; fallback avenues channels (NSSC caregiver resource center, email text updated) and search (local-intent coverage: indexing, I06a); monitor not due (last 15:43Z); package window closed (next 2 Dec 05:00Z); planner cooling until 18:10Z",
-    "resume_when": "planner cooldown ends 18:10Z; draft-review sweep 20:57Z; package cut 2 Dec 05:00Z; or a merge of #133/#134/#135, a Search Console inspection result (I06a), or Joseph's answer on L02a/L03a/I08a/F28a",
-    "sweep_due_left": [],
-    "sessions_24h": 35,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 24,
-     "avenue_classes": [
-      "channels",
-      "frontier",
-      "search"
-     ],
-     "tasks_added": 3,
-     "concluded": {
-      "utc": "2026-12-01T17:32Z",
-      "run": "cse_014eaiSdo9a9aAZ9LgFyzQoY",
-      "explorations": 24,
-      "avenue_classes": [
-       "channels",
-       "frontier",
-       "search"
-      ],
-      "tasks_added": 3,
-      "skipped": null,
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f31",
-      "frontier-f30",
-      "frontier-f29",
-      "frontier-f28",
-      "frontier-f27",
-      "frontier-f26",
-      "frontier-f25",
-      "frontier-f24",
-      "frontier-f23",
-      "frontier-f22",
-      "frontier-l04",
-      "frontier-l03",
-      "frontier-i08",
-      "frontier-i06",
-      "frontier-i05",
-      "frontier-i04",
-      "frontier-i03",
-      "frontier-l02",
-      "frontier-l01",
-      "frontier-i07",
-      "frontier-i02",
-      "frontier-i01"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T07:59Z",
+   "written_utc": "2026-12-04T08:08Z",
    "eligible_now": 2,
    "next_due": [
     {
-     "utc": "2026-12-04T08:35Z",
-     "what": "sweep angle demand-questions"
+     "utc": "2026-12-04T08:51Z",
+     "what": "planner cooldown ends"
     },
     {
      "utc": "2026-12-04T15:00Z",
@@ -39539,5 +39497,5 @@
    ]
   }
  },
- "next_discovery": "Planner and the draft-review sweep come due at 08:18Z, demand-questions at 08:35Z, the next project step at 15:00Z; the study list needs refilling to six. Prepared this session for the operator: em-1209a (Skokie Park District), em-1209n (Lifeway Mobility), np-1209a (Daily Northwestern City desk), all not before 9 Dec."
+ "next_discovery": "Next: sweep angle demand-questions (08:35Z), demand lane cooldown ends 08:51Z; ACQ-076, ACQ-514 and a project step due 15:00Z; monitor 15:41Z; package cut 5 Dec 05:00Z. Waiting on Joseph: package #168 (merge) and decision A (Westminster Place phone line)."
 }
