@@ -316,3 +316,7 @@ Sources not yet turned into questions (strike one out when it becomes a question
 - F737 Bank trust and wealth departments (drop: no community route), F738 Delta Sigma Theta Evanston-North Shore Alumnae (watch: no own site or route), F739 McGovern Top Tasks (watch: needs a task vote; first screen already serves the cost task), F740 SUAA NEIU chapter (act: planner offer em-1210u), F741 Sierra, Badass (drop: offers already speak to the referrer's work), F742 YWCA Evanston/North Shore (drop: crisis resource list, service providers only). 4 Dec 2026, cse_014eaiSbcjSX3eRNbA8Dc6fv.
 - F749-F754 (4 Dec 2026): hospice and home care offices as PJ08 referrers: 3 watch, 3 drop, 6 roster entries, no published route. ops/strategy/F749-hospice-homecare-referrers.md
 - F755 ABCD associations (watch), F756 HUD housing counselors (watch), F757 Meadows leverage points (act: growth.json ready_stock_hold), F758 Kellogg Cancer Center binder (watch), F759 Shostack blueprint (watch, unreadable), F760 Endeavor memory program pilot (watch, strong fit). 4 Dec 2026.
+- F767 (4 Dec 2026): academic detailing (NaRCAD); act: hospital call script opens with one question and one request.
+- F768 (4 Dec 2026): Interfaith Action of Evanston; drop (duplicate of F351).
+- F771 (4 Dec 2026): Morgan Housel, reasonable choices; act: post P-HOUSEL-1204 banked.
+- F772 (4 Dec 2026): Housing Authority of Cook County senior buildings; drop (as R13, F153/F188).
