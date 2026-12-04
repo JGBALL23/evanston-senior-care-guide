@@ -14,11 +14,11 @@ Subject: A free one-page "who to call" sheet for your Senior Adult Ministry
 
 Hello Evanston Church of God,
 
-Your Senior Adult Ministry is often where a family first says a parent needs more help. When someone asks you where to start, you can hand them one free page with the right public office for their situation, from City Senior Services and the Illinois Senior HelpLine to the Adult Protective Services hotline and the long-term care ombudsman, each number checked on the office's own page:
+Your Senior Adult Ministry is often where a family first says a parent needs more help. When someone asks you where to start, you can hand them one free page with the right public office for their situation, from City Senior Services and the Illinois Senior HelpLine to the Adult Protective Services hotline and the long-term care ombudsman, each number checked on the office's own page. Here is that page, ready to print:
 
-https://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=em-1204e
+https://evanstonseniorcareguide.com/downloads/evanston-who-to-call.pdf?ref=em-1204e
 
-The printable is linked on that page. You are welcome to print it or pass it on; nothing is asked in return. A bulletin line, if useful: "Unsure whom to call about an older relative? A free one-page list of Evanston's public offices: evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=bu-1204e"
+The same list with its sources is on the web here: https://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=em-1204e You are welcome to print it or pass it on; nothing is asked in return. A bulletin line, if useful: "Unsure whom to call about an older relative? A free one-page list of Evanston's public offices: evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=bu-1204e"
 
 Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
 

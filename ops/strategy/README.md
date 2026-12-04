@@ -283,3 +283,4 @@ Sources not yet turned into questions (strike one out when it becomes a question
 | F680 | 2026-12-04 | theadmiral.org visit path | our life plan guide asks nothing but has never been posted | banked post P-LIFEPLAN-PAPERS; kill at 0 visitors in 14 days | act |
 | F681 | 2026-12-04 | North Shore fire and police senior program pages; PMC lift-assist papers | no department publishes lift-assist follow-up or TRIAD; only Evanston Fire fits the sheet | one 311 request or letter by Joseph (ONLY YOU) | act |
 | F682 | 2026-12-04 | noahkagan.com (five posts) | eight ready first emails ask nothing; no draft turns a no into the next name | yes/no close and ask-a-no for one office; to 15 Jan 2027 | act |
+- F683 (4 Dec 2026) Dan Kennedy, message-market-media: act; em-1204e now links the printable PDF directly. ops/strategy/F683-kennedy-message-market-media.md
