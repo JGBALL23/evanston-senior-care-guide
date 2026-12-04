@@ -15545,10 +15545,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T02:47Z",
-  "event": "Make controller: completion of cse_014eaiSeA2RgjKDakMkVF11M",
-  "picked": "none; frontier F616 act, F617 drop, F618 drop, F619 watch, F620 watch, F621 drop; F616-F624 added",
-  "why": "Worked: six studies F616-F621 (1 act: warm one-to-one ask and L17a never reached the package, flagged for the 4 Dec cut; 2 watch, 3 drop); stopped: no-worthwhile-work; resume: F622-F624, package 05:00Z"
+  "utc": "2026-12-04T02:55Z",
+  "event": "Make controller: completion of cse_014eaiScnwPemb9dCnGwfVvv",
+  "picked": "none",
+  "why": "Worked: six studies F622-F627 (1 act: Voss what-question in em-1210j; 2 drops added to growth.json orgs); stopped: no-worthwhile-work; resume: monitor 04:44Z, package cut 05:00Z"
  },
  "last_verified_action": "ACQ-583 done 2026-12-04T02:38Z: Review PR #175 against main (branch claude/il-stay-home-comparison, head 59ff01b): under 'What it costs' on independent-living-evanston, a list of the current …",
  "last_stop": {
@@ -16466,15 +16466,74 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSb9izFDjZfC258t3TN",
-   "utc": "2026-12-04T02:55Z",
-   "since_utc": "2026-12-04T02:48Z",
-   "productive_min": 6
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSb9izFDjZfC258t3TN",
+    "start_utc": "2026-12-04T02:48Z",
+    "end_utc": "2026-12-04T02:55Z",
+    "launch": "completion of cse_014eaiScnwPemb9dCnGwfVvv",
+    "outcome": "Worked: six studies F622-F627 (1 act: Voss what-question in em-1210j; 2 drops added to growth.json orgs); stopped: no-worthwhile-work; resume: monitor 04:44Z, package cut 05:00Z",
+    "done": 0,
+    "changed": 8,
+    "tasks": "none",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T04:44Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 12.9,
+    "budget_used_hours_7d": 21.4,
+    "productive_min": 6,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "frontier F622 watch, F623 drop, F624 drop, F625 watch, F626 act, F627 watch (F625-F627 opened this session); ready queue empty; plan, sweep not due; fallback resting until 14:47Z; projects and project discovery not due; inspections: rota rows looked at 3-4 Dec; referrer emails: 13 made today UTC and 22 ready unsent; package cut not due until 05:00Z; a browser walk of Redfin help was refused by permissions and not retried",
+    "resume_when": "monitor due 04:44Z; daily package cut and ACQ-518/ACQ-525 at 05:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 34,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 6,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f627",
+      "frontier-f626",
+      "frontier-f625",
+      "frontier-f624",
+      "frontier-f623",
+      "frontier-f622"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScnwPemb9dCnGwfVvv",
     "start_utc": "2026-12-04T02:41Z",
@@ -21829,60 +21888,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSd3xXmZxbvSe2YBBqW",
-    "start_utc": "2026-12-01T06:42Z",
-    "end_utc": "2026-12-01T06:43Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: checked NEVER IDLE items and ilga.gov; nothing new worth doing. stopped: no-worthwhile-work; resume: planner and draft-review sweep 08:57Z, 6 AM drafts page, #123 merge",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 104,
-    "next_due_utc": "2026-12-01T08:57Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.3,
-    "budget_used_hours_7d": 16.6,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Search Console payload: read 2026-11-25T20:35Z already recorded (no new read). Medicare page CTR: explored 00:41Z, title already matches queries; position 32.5 is the limit, not the title. Other GSC pages: preadmission, VA caregiver, VA nursing home, advance directive titles done; supportive living (12 impr) and LTC Medicaid (9 impr) too thin for a title change. ilga.gov: curl TLS unknown CA, WebFetch 503 at 06:4xZ, so ACQ-118/238/243/349/350 stay parked to 12-02 06:17Z. NEVER IDLE: (1) Facebook post texts ready for every slot to 10 Dec plus January bank; (2) referrer follow-ups need a page published since, which waits on #123; (3) live pages: #125 and #126 opened 06:00Z today, the remainin…",
-    "resume_when": "08:57Z planner cooldown and draft-review sweep; 12:00Z ACQ-348 and the 6 AM drafts page; 12:42Z backlog discovery; the merge of #123 (referrer follow-ups, live checks); ilga.gov answering",
-    "sweep_due_left": [],
-    "sessions_24h": 31,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T02:47Z",
+   "written_utc": "2026-12-04T02:55Z",
    "eligible_now": 1,
    "next_due": [
     {
@@ -37319,5 +37328,5 @@
    ]
   }
  },
- "next_discovery": "Next: monitor 04:44Z, then the daily package cut at 05:00Z: carry the warm one-to-one ask P-WARM-DIRECT on the ONLY YOU line (map W1, F616) and L17a (error-report line) as one lettered decision (F619). Open study questions F622-F624."
+ "next_discovery": "Next: monitor 04:44Z, then the daily package cut at 05:00Z: carry P-WARM-DIRECT on the ONLY YOU line (W1, F616), L17a as one lettered decision (F619), and for the operator: read the AADMM directory and mediate.com eldercare listing for 60201 (F625, F627). The reply-time sentence (L02, F622) still waits on Joseph stating how fast he replies. Frontier list is empty: open six new questions first."
 }
