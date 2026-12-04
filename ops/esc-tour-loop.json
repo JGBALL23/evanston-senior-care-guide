@@ -17366,9 +17366,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaeLfBzgj9D873sP5x",
-   "utc": "2026-12-04T22:11Z",
+   "utc": "2026-12-04T22:12Z",
    "since_utc": "2026-12-04T22:09Z",
-   "productive_min": 1
+   "productive_min": 2
   },
   "monitor": {
    "last_utc": "2026-12-04T15:00Z"
@@ -23357,6 +23357,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T22:12Z",
+     "run": "cse_014eaiSaeLfBzgj9D873sP5x",
+     "key": "frontier-f919",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 3,
+     "added": 0,
+     "result": "F919 4 Dec 2026. Read today: lung.org/support-community/better-breathers-club (clubs for people with chronic lung disease and family, led by trained facilitators, guest speakers; no published route for outside resources); the meetings locator lung.org/help-support/better-breathers-club/better-breathers-club-meetings i…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-04T22:11Z",
      "run": "cse_014eaiSaeLfBzgj9D873sP5x",
      "key": "frontier-f918",
@@ -24992,17 +25003,6 @@
      "candidates": 1,
      "added": 0,
      "result": "Avidor Evanston home, FAQ and contact pages read 4 Dec 2026 (curl, nothing submitted): category named first, FAQ separates active adult (no meals, transport or care) from independent living and assisted living, tour as last step. Our independent-living-evanston never mentions 55+ rentals; the one-sentence fix needs an…",
-     "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T09:50Z",
-     "run": "cse_014eaiSdGyMbRTqvQ1uBEEmB",
-     "key": "frontier-f770",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "aaoinfo.org first-visit, age-7 and observation pages and one Illinois practice's consultation path read 4 Dec 2026 (no form filled). One name for the first step and a stated 'what it is and is not'. Our assisted-living page names the tour step three ways; the fix wording sits in the paragraph presenting Westminster Pl…",
      "verdict": "watch"
     }
    ],
@@ -41555,9 +41555,14 @@
      "evidence": "lung.org Better Breathers Club locator and the club pages it lists for Cook and Lake counties, read today; growth.json orgs for duplicates.",
      "output": "A map item verdict (act with a prepared handoff, watch, drop) or nothing with the reason.",
      "why": "COPD and lung-disease groups have 0 questions (copd 0, better breathers 0), and chronic lung disease is common among people moving to assisted living.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T22:08Z",
-     "added_by": "cse_014eaiSaeseoqYSfpwh4tS3G"
+     "added_by": "cse_014eaiSaeseoqYSfpwh4tS3G",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T22:12Z",
+     "run": "cse_014eaiSaeLfBzgj9D873sP5x",
+     "added": 0,
+     "result": "F919 4 Dec 2026. Read today: lung.org/support-community/better-breathers-club (clubs for people with chronic lung disease and family, led by trained facilitators, guest speakers; no published route for outside resources); the meetings locator lung.org/help-support/better-breathers-club/better-breathers-club-meetings is script-rendered and gave no Illinois listings to curl; the nearest club pages a search returned (Park Ridge/Niles 26678, Elk Grove 26151) return 404 today, matching growth.json's earlier DROP of the Niles site; no club found in Evanston, Skokie, Glenview, Wilmette, Northbrook o…"
     },
     {
      "id": "F920",
