@@ -15422,10 +15422,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T00:23Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-543 done, ACQ-544 done, ACQ-545 done, ACQ-546 done, ACQ-547 done, ACQ-548 done, ACQ-549 done, ACQ-550 done, ACQ-551 done, ACQ-552 done, ACQ-553 done, ACQ-554 ready",
-  "why": "Worked: accuracy PR #173 (3 live Illinois guides brought to current HFS notices, all reader-verified); 6 study questions answered; stopped: context-full; resume: next session at once (ACQ-554 ready)"
+  "utc": "2026-12-04T01:09Z",
+  "event": "Make controller: completion of cse_014eaiScTZ5XXpMqkfkYmgyp",
+  "picked": "ACQ-554..563 done (MSP additions and reader checks); ACQ-564..566,569,570,572,573,575,580 done (planner review, corrections, verifies); ACQ-567,568,571,574,576..579 done (levels and cost guide corrections and verifies); audit:levels-of-senior-care-explained rejected by the gate (same key as ACQ-160), handled as ACQ-567",
+  "why": "Worked: PR #173 gained 5 verified commits on 3 guides (MSP apply routes, levels-of-care rehab setting, cost-guide Supportive Living scope); new planner printable PR #174 built, reviewed and verified; stopped: context-full; resume: next session at once (PJ08 offers, backlog discovery)"
  },
  "last_verified_action": "ACQ-580 done 2026-12-04T01:08Z: Reader agent (this session) checked 79cde5b and 1d5e099: 'any excess savings count too' matches the HFS Resident Fact Sheet ('all excess resources will be coun…",
  "last_stop": {
@@ -16335,46 +16335,93 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSf9B7NQcPM8ttPchyx",
-   "utc": "2026-12-04T01:08Z",
-   "since_utc": "2026-12-04T00:24Z",
-   "productive_min": 50,
-   "deliverables": [
-    "correction:710b5dd (PR #173)",
-    "verification:ops/reviews/live/illinois-medicare-savings-program.md (710b5dd, PR #173)",
-    "correction:4159467 (PR #173)",
-    "verification:ops/reviews/live/illinois-medicare-savings-program.md (4159467, PR #173)",
-    "correction:c4ecb80 (PR #173)",
-    "verification:ops/reviews/live/illinois-medicare-savings-program.md (c4ecb80, PR #173)",
-    "correction:b758bf9 (PR #173)",
-    "verification:ops/reviews/live/illinois-medicare-savings-program.md (b758bf9, PR #173)",
-    "correction:120cbd1 (PR #173)",
-    "verification:ops/reviews/live/illinois-medicare-savings-program.md (120cbd1, PR #173)",
-    "project:PJ08 build",
-    "review_packet:ops/reviews/planner-sheet.md",
-    "correction:7ff0bcf (PR #174)",
-    "correction:23b95e6 (PR #173)",
-    "verification:ops/reviews/planner-sheet.md (7ff0bcf)",
-    "correction:a82a92c (PR #174)",
-    "verification:ops/reviews/live/levels-of-senior-care-explained.md (23b95e6, PR #173)",
-    "verification:ops/reviews/planner-sheet.md (a82a92c)",
-    "correction:1a03695 (PR #173)",
-    "correction:1f2e968 (PR #174)",
-    "verification:ops/reviews/planner-sheet.md (1f2e968, PR #174)",
-    "verification:ops/reviews/live/assisted-living-cost-illinois.md (1a03695)",
-    "correction:980eee4 (PR #173)",
-    "verification:ops/reviews/live/assisted-living-cost-illinois.md (980eee4, PR #173)",
-    "correction:1d5e099 (PR #174)",
-    "correction:c7189bd (PR #173)",
-    "verification:ops/reviews/live/assisted-living-cost-illinois.md (c7189bd, PR #173)",
-    "verification:ops/reviews/planner-sheet.md (1d5e099, PR #174)",
-    "project:PJ08 build"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSf9B7NQcPM8ttPchyx",
+    "start_utc": "2026-12-04T00:24Z",
+    "end_utc": "2026-12-04T01:09Z",
+    "launch": "completion of cse_014eaiScTZ5XXpMqkfkYmgyp",
+    "outcome": "Worked: PR #173 gained 5 verified commits on 3 guides (MSP apply routes, levels-of-care rehab setting, cost-guide Supportive Living scope); new planner printable PR #174 built, reviewed and verified; stopped: context-full; resume: next session at once (PJ08 offers, backlog discovery)",
+    "done": 19,
+    "changed": 26,
+    "tasks": "ACQ-554..563 done (MSP additions and reader checks); ACQ-564..566,569,570,572,573,575,580 done (planner review, corrections, verifies); ACQ-567,568,571,574,576..579 done (levels and cost guide corrections and verifies); audit:levels-of-senior-care-explained rejected by the gate (same key as ACQ-160), handled as ACQ-567",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T03:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 11.7,
+    "budget_used_hours_7d": 22.8,
+    "productive_min": 50,
+    "deliverables": [
+     "correction:710b5dd (PR #173)",
+     "verification:ops/reviews/live/illinois-medicare-savings-program.md (710b5dd, PR #173)",
+     "correction:4159467 (PR #173)",
+     "verification:ops/reviews/live/illinois-medicare-savings-program.md (4159467, PR #173)",
+     "correction:c4ecb80 (PR #173)",
+     "verification:ops/reviews/live/illinois-medicare-savings-program.md (c4ecb80, PR #173)",
+     "correction:b758bf9 (PR #173)",
+     "verification:ops/reviews/live/illinois-medicare-savings-program.md (b758bf9, PR #173)",
+     "correction:120cbd1 (PR #173)",
+     "verification:ops/reviews/live/illinois-medicare-savings-program.md (120cbd1, PR #173)",
+     "project:PJ08 build",
+     "review_packet:ops/reviews/planner-sheet.md",
+     "correction:7ff0bcf (PR #174)",
+     "correction:23b95e6 (PR #173)",
+     "verification:ops/reviews/planner-sheet.md (7ff0bcf)",
+     "correction:a82a92c (PR #174)",
+     "verification:ops/reviews/live/levels-of-senior-care-explained.md (23b95e6, PR #173)",
+     "verification:ops/reviews/planner-sheet.md (a82a92c)",
+     "correction:1a03695 (PR #173)",
+     "correction:1f2e968 (PR #174)",
+     "verification:ops/reviews/planner-sheet.md (1f2e968, PR #174)",
+     "verification:ops/reviews/live/assisted-living-cost-illinois.md (1a03695)",
+     "correction:980eee4 (PR #173)",
+     "verification:ops/reviews/live/assisted-living-cost-illinois.md (980eee4, PR #173)",
+     "correction:1d5e099 (PR #174)"
+    ],
+    "stop_reason": "context-full",
+    "considered": "ready tasks: all worked; PJ08 (project due): planner built and verified, North Shore pool researched (Skokie phone only, New Trier 403, Glenview via North Shore Senior Center); frontier: none due; planning and sweeps: none due; package: outside the 05:00-10:30Z window, PRs #173 and #174 ready for the 4 Dec cut; backlog discovery: due, not run (context)",
+    "resume_when": "now: the next session takes PJ08 planner offers and backlog discovery; 05:00Z the package cut takes PRs #173 and #174",
+    "sweep_due_left": [],
+    "sessions_24h": 26,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 2,
+    "next_work": [
+     "project steps: PJ08",
+     "learn: open questions until 6 are open (0 now), then study and apply",
+     "backlog discovery"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScTZ5XXpMqkfkYmgyp",
     "start_utc": "2026-12-03T23:57Z",
@@ -21568,62 +21615,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdcjVgT8nvMW8HQggU",
-    "start_utc": "2026-12-01T01:26Z",
-    "end_utc": "2026-12-01T01:33Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: ACQ-335 done (byline PR #122, profile post and 4 slot texts for the 7-a-week calendar, T1/W1/L1 updated); ACQ-212 waits on irs.gov reaching drafts and ROUTINE.md; stopped: no-worthwhile-work; resume: package cut 05:00Z",
-    "done": 1,
-    "changed": 7,
-    "tasks": "ACQ-335 done; ACQ-212 waiting_on_owner (supervisor: irs.gov on drafts gate and ROUTINE.md)",
-    "next": "no",
-    "wake_minutes": 130,
-    "next_due_utc": "2026-12-01T04:13Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.8,
-    "budget_used_hours_7d": 17.4,
-    "productive_min": 4,
-    "deliverables": [
-     "pr:#122; growth.json P-PROFILE-WARM, P-HP-1204, P-WNK-1206"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ACQ-335 worked to done. ACQ-212 checked: drafts check-guides.js and ROUTINE.md hosts lack irs.gov, so no honest build; set waiting for the supervisor. NEVER IDLE (1) Facebook: texts now ready for every slot through Thu 10 Dec (P-WIL-1208, P-NSH-1210 added); later slots are prepared 48 h out. Fallback resting until 12:42Z (avenues exhausted at 00:42Z); frontier: 0 open; projects: none due; project discovery not due; plan and sweeps: nothing due; package cut window opens 05:00Z (PR #122 goes in).",
-    "resume_when": "2026-12-01T04:13Z monitor, then the 05:00Z daily package cut (include PR #122); ACQ-212 when drafts allows irs.gov",
-    "sweep_due_left": [],
-    "sessions_24h": 25,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T00:23Z",
+   "written_utc": "2026-12-04T01:09Z",
    "eligible_now": 3,
    "next_due": [
     {
