@@ -965,27 +965,6 @@
    "note": "Assessment (app.js) change = conversion step: held until PJ05 shows 30 genuine visitors at the assessment step; any change to the assessment is named under Look at these before merging."
   },
   {
-   "id": "ACQ-524",
-   "task": "Fix (BUILD WHAT YOU FIND, review PR against main from current main, after #170 merges or closes since it touches the who-to-call printable's page): set the section headings of the two printables in sentence case instead of ALL CAPS, per AHRQ's Health Literacy Universal Precautions Toolkit (3rd ed., Tool #11: 'Design for readability ... avoiding all caps and italics'). Who-to-call PDF: 'NOT SURE WHERE TO START', 'SOMEONE MAY BE UNSAFE, ABUSED, NEGLECTED OR EXPLOITED', 'A CARE FACILITY IS NOT TREATING YOUR PARENT RIGHT', 'YOUR PARENT NEEDS HELP TO KEEP LIVING AT HOME', 'HELP FOR YOU, THE CAREGIVER'; tour checklist PDF: '4 · STAFF AND DAILY LIFE', '5 · PAYING AND YOUR VIEW' and the other capitalised headings. Change only letter case (or the CSS/text-transform that produces it); no word, number or layout change; regenerate the PDFs with the site's own script, keep each to one page, run every suite, record before and after (all-caps line count) in the PR body.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "plan",
-   "key": "fix:printables-all-caps-headings",
-   "evidence": "F513, 3 Dec 2026: AHRQ Health Literacy Universal Precautions Toolkit, 3rd edition PDF (ahrq.gov), Tool #11 read in full: 'Design for readability. Check that your materials follow guidelines to make materials easy to read, such as left justifying text, leaving white space, and avoiding all caps and italics.' Live PDFs read 3 Dec 2026 (pdftotext): /downloads/evanston-who-to-call.pdf has 5 all-caps section headings; /downloads/senior-living-tour-checklist.pdf has 6 all-caps lines; no italic fonts in either (pdffonts).",
-   "expected_tour_acquisition_value": "the two sheets referrers hand to families and families print are easier for older readers to scan; more likely kept and passed on (indirect)",
-   "impact": 2,
-   "confidence": 3,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with both printables in sentence-case headings, one page each, all suites pass, before/after counts in the body; or dropped if the headings are produced by a rule a test pins for a reason recorded there",
-   "priority": 3,
-   "not_before_utc": "2026-12-04T06:00Z",
-   "score": 3.0,
-   "status": "ready",
-   "found_utc": "2026-12-03T20:36Z",
-   "note": "4 Dec 2026 (cse_014eaiSeWDNF54YnvzpCaLdm): #170 still open, so not started (never stacked on it). 2026-12-04T10:14Z: PRs #170 and #175 merged with package #168 at 09:47Z (gh api), so the wait is over; start from current main."
-  },
-  {
    "id": "ACQ-526",
    "task": "Live-printable improvement (review PR against main, after ACQ-524's PR on the same printable merges or closes; never stacked): add one question to the tour checklist PDF, section 2 (costs) or 4 (staff and daily life): 'May we see the apartment you would offer us, not only the model?' Keep the sheet to one page (shorten nothing else unless the test requires), keep every other line unchanged, regenerate with the site's own script, run every suite including tools/test_checklist_pdf.py, and update the guide or home page text only if a test pins the list of questions.",
    "workstream": "conversion",
@@ -16081,6 +16060,35 @@
    "lesson": "A package merged between monitors leaves owner_review_needed and the lanes' open_prs false until the next monitor; any session that sees merged_utc set should do 5d's package steps.",
    "done_utc": "2026-12-04T10:15Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-524",
+   "task": "Fix (BUILD WHAT YOU FIND, review PR against main from current main, after #170 merges or closes since it touches the who-to-call printable's page): set the section headings of the two printables in sentence case instead of ALL CAPS, per AHRQ's Health Literacy Universal Precautions Toolkit (3rd ed., Tool #11: 'Design for readability ... avoiding all caps and italics'). Who-to-call PDF: 'NOT SURE WHERE TO START', 'SOMEONE MAY BE UNSAFE, ABUSED, NEGLECTED OR EXPLOITED', 'A CARE FACILITY IS NOT TREATING YOUR PARENT RIGHT', 'YOUR PARENT NEEDS HELP TO KEEP LIVING AT HOME', 'HELP FOR YOU, THE CAREGIVER'; tour checklist PDF: '4 · STAFF AND DAILY LIFE', '5 · PAYING AND YOUR VIEW' and the other capitalised headings. Change only letter case (or the CSS/text-transform that produces it); no word, number or layout change; regenerate the PDFs with the site's own script, keep each to one page, run every suite, record before and after (all-caps line count) in the PR body.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "fix:printables-all-caps-headings",
+   "evidence": "F513, 3 Dec 2026: AHRQ Health Literacy Universal Precautions Toolkit, 3rd edition PDF (ahrq.gov), Tool #11 read in full: 'Design for readability. Check that your materials follow guidelines to make materials easy to read, such as left justifying text, leaving white space, and avoiding all caps and italics.' Live PDFs read 3 Dec 2026 (pdftotext): /downloads/evanston-who-to-call.pdf has 5 all-caps section headings; /downloads/senior-living-tour-checklist.pdf has 6 all-caps lines; no italic fonts in either (pdffonts).",
+   "expected_tour_acquisition_value": "the two sheets referrers hand to families and families print are easier for older readers to scan; more likely kept and passed on (indirect)",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with both printables in sentence-case headings, one page each, all suites pass, before/after counts in the body; or dropped if the headings are produced by a rule a test pins for a reason recorded there",
+   "priority": 3,
+   "not_before_utc": "2026-12-04T06:00Z",
+   "score": 3.0,
+   "status": "done",
+   "found_utc": "2026-12-03T20:36Z",
+   "note": "4 Dec 2026 (cse_014eaiSeWDNF54YnvzpCaLdm): #170 still open, so not started (never stacked on it). 2026-12-04T10:14Z: PRs #170 and #175 merged with package #168 at 09:47Z (gh api), so the wait is over; start from current main.",
+   "result": "Review PR #182 (branch claude/printables-sentence-case, c22f223) from current main 209f38e: removed text-transform: uppercase from the h2 rule of tools/who_to_call_sheet.mjs and tools/planner_sheet.mjs (source text was already sentence case) and regenerated both PDFs. pdftotext all-caps heading lines: who-to-call 5 -> 0, planner 2 -> 0; both still 1 page. No word, number, link, tour line or disclosure change. Every suite passes (test.js 768/768, check-guides.js 5648/0, test_paying_nav 372/372, direct_inquiry 29/29, all tools/test_*.mjs and *.py). Tour checklist PDF left out and said so in the PR: it has no generator in the repo (edited in place with an embedded font subset), so a case change needs its source file.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #182"
+   },
+   "lesson": "The tour checklist PDF cannot be restyled from the repo; any future change to its headings needs the original source document.",
+   "done_utc": "2026-12-04T10:17Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -16091,7 +16099,7 @@
   "picked": "ACQ-602 waiting_on_data (new), ACQ-603 waiting_on_data (new)",
   "why": "Worked: six study blocks F779-F784 (Oak Street, Opendoor, NaCCRA, case-manager in-service, Alignable, Chet Holmes); 2 proposals edited, ACQ-602/603 queued; stopped: no-worthwhile-work; resume: 15:00Z ACQ-076/514 and project step"
  },
- "last_verified_action": "ACQ-604 done 2026-12-04T10:15Z: Package #168 merged by Joseph 2026-12-04T09:47Z. Checked with gh api: #167, #169-#180 all closed and merged (they rode in the package); none still open, so not…",
+ "last_verified_action": "ACQ-524 done 2026-12-04T10:17Z: Review PR #182 (branch claude/printables-sentence-case, c22f223) from current main 209f38e: removed text-transform: uppercase from the h2 rule of tools/who_to_…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -17008,11 +17016,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdne45nSD6uQnwoEYS",
-   "utc": "2026-12-04T10:15Z",
+   "utc": "2026-12-04T10:17Z",
    "since_utc": "2026-12-04T10:13Z",
-   "productive_min": 0,
+   "productive_min": 2,
    "deliverables": [
-    "verification:PR #168"
+    "verification:PR #168",
+    "pr:PR #182"
    ]
   },
   "monitor": {
@@ -22723,8 +22732,10 @@
     "outcome": "pages that load, get crawled and keep visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [],
-    "owner_open": 2,
+    "open_prs": [
+     182
+    ],
+    "owner_open": 3,
     "cooldown_until_utc": "2026-12-05T17:38Z",
     "last_planned_utc": "2026-12-02T17:38Z",
     "last_plan_result": "Crawled the live site 2 Dec: sitemap 200 with 68 URLs, every page 200, every internal link (15 outside the sitemap) 200; Netlify 404s in the window were scanners (wp-admin, xmlrpc) and one /contact/ and /llms.txt probe; repository suites all pass on main + #150; check-citations with #151: only trul…"
