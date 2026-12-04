@@ -530,6 +530,8 @@ SRC = {
                       'https://www.va.gov/health-care/about-va-health-benefits/vision-care/blind-low-vision-rehab-services/'),
     "va_hines_brc": ('VA.gov \u2014 Hines VA Blind Rehabilitation Center',
                      'https://www.va.gov/hines-health-care/programs/hines-va-blind-rehabilitation-center/'),
+    "medicare_health_plans": ('Medicare.gov \u2014 What Medicare health plans cover',
+                             'https://www.medicare.gov/what-medicare-covers/what-medicare-health-plans-cover'),
     "il_oib": ('Illinois GATA (CSFA 444-30-0189) \u2014 DHS/DRS Independent Living Services for Older Individuals Who are Blind',
                'https://omb.illinois.gov/public/gata/csfa/Program.aspx?csfa=189'),
 }
@@ -10380,21 +10382,24 @@ GUIDES = [
         "answer": ("<strong>Medicare Part B pays for the medical side, not for "
                    "everyday glasses or routine eye tests.</strong> Medicare.gov says "
                    "Part B covers a yearly eye exam for diabetic retinopathy for people "
-                   "with diabetes, a glaucoma screening every 12 months for people at "
-                   "high risk, and &ldquo;certain diagnostic tests and treatments "
+                   "with diabetes and a glaucoma screening every 12 months for people "
+                   "at high risk, and may cover &ldquo;certain diagnostic tests and treatments "
                    "(including treatment with certain injectable drugs) if you have "
                    "age-related macular degeneration&rdquo;, usually at 20% of the "
                    "Medicare-approved amount after the Part B deductible. "
-                   "&ldquo;Medicare doesn&rsquo;t cover routine eye exams&rdquo; for "
-                   "glasses, and Part B doesn&rsquo;t usually cover eyeglasses except "
-                   "one pair after each cataract surgery that implants a lens. A parent "
+                   "Original Medicare does not pay for routine eye exams for glasses "
+                   "(&ldquo;Medicare doesn&rsquo;t cover routine eye exams&rdquo;, "
+                   "Medicare.gov says) and Part B doesn&rsquo;t usually cover "
+                   "eyeglasses, except one pair after each cataract surgery that "
+                   "implants a lens; some Medicare Advantage Plans offer extra vision "
+                   "benefits, so a parent in one should ask the plan. A parent "
                    "who is a veteran may qualify for VA blind and low-vision "
                    "rehabilitation, including at the Hines VA Blind Rehabilitation "
                    "Center in Hines, Illinois."),
         "sources": srcs("medicare_eye_diabetes", "medicare_glaucoma", "medicare_amd",
                         "medicare_eye_routine", "medicare_eyeglasses",
                         "medicare_cataract", "va_vision_care", "va_low_vision",
-                        "va_hines_brc", "il_oib"),
+                        "va_hines_brc", "il_oib", "medicare_health_plans"),
         "body": [
             ("What Original Medicare pays for", [
                 "<p>Medicare.gov&rsquo;s coverage pages split eye care into medical "
@@ -10417,8 +10422,11 @@ GUIDES = [
                 "may cover certain diagnostic tests and treatments (including "
                 "treatment with certain injectable drugs) if you have age-related "
                 "macular degeneration.&rdquo;</li>"
-                "<li><strong>Cataracts.</strong> Part B may cover cataract surgery "
-                "that implants conventional intraocular lenses, and it covers "
+                "<li><strong>Cataracts.</strong> Medicare.gov says Part B may cover "
+                "cataract surgery that implants conventional intraocular lenses "
+                "&ldquo;depending on where you live&rdquo;, without saying where; "
+                "ask the surgeon&rsquo;s office to confirm coverage before surgery. "
+                "Part B covers "
                 "&ldquo;one pair of eyeglasses with standard frames (or one set of "
                 "contact lenses) after each cataract surgery that implants an "
                 "intraocular lens.&rdquo;</li></ul>",
@@ -10427,7 +10435,13 @@ GUIDES = [
                 "a facility copayment when the exam, screening or macular "
                 "degeneration treatment is given in a hospital outpatient setting; "
                 "for macular degeneration the 20% applies to the drug as well as the "
-                "doctor&rsquo;s services. For the glasses after cataract surgery, "
+                "doctor&rsquo;s services. For covered cataract surgery in a hospital "
+                "outpatient setting or ambulatory surgical center, your parent pays "
+                "20% of the Medicare-approved amount to both the facility and the "
+                "surgeon; in a doctor&rsquo;s office, 20% of the Medicare-approved "
+                "amount for both the intraocular lens and the surgery to implant it, "
+                "in each case after the Part B deductible. For the glasses after "
+                "cataract surgery, "
                 "&ldquo;You pay any additional costs for upgraded frames&rdquo;, and "
                 "Medicare pays only a supplier that participates in Medicare.</p>",
             ]),
@@ -10448,7 +10462,12 @@ GUIDES = [
                 "home?</a></p>",
             ]),
             ("If your parent has a Medicare Advantage Plan", [
-                "<p>The rules above are for Original Medicare. Medicare.gov&rsquo;s "
+                "<p>The rules above are for Original Medicare. Medicare.gov says "
+                "&ldquo;Medicare health plans are another way to get your Part A "
+                "(Hospital Insurance) and Part B (Medical Insurance) benefits instead "
+                "of Original Medicare&rdquo;, so a parent in a Medicare Advantage "
+                "Plan gets Part B&rsquo;s medical eye care through the plan, at the "
+                "plan&rsquo;s own costs and rules; ask the plan. Medicare.gov&rsquo;s "
                 "pages on routine eye exams and on eyeglasses both say some Medicare "
                 "Advantage Plans (Part C) offer extra benefits Original Medicare does "
                 "not cover, &ldquo;like vision, hearing, or dental&rdquo;, and to "
@@ -10462,7 +10481,12 @@ GUIDES = [
             ("If your parent is a veteran", [
                 "<p><strong>Eye care.</strong> VA.gov says: &ldquo;If you have VA "
                 "health care benefits, we&rsquo;ll cover your routine eye exams and "
-                "preventive vision testing (like testing for glaucoma).&rdquo; VA "
+                "preventive vision testing (like testing for glaucoma).&rdquo; That "
+                "depends on your parent qualifying for VA health care: the same page "
+                "says &ldquo;If you qualify for VA health care benefits, you may be "
+                "able to get some or all of your vision care through VA&rdquo;, and "
+                "points a veteran who is not sure to VA&rsquo;s check of whether they "
+                "can get VA health care benefits. VA "
                 "covers the cost of eyeglasses for a veteran who meets at least one "
                 "of its listed requirements. They include a compensable "
                 "service-connected disability, and an increased pension based on "
@@ -10497,7 +10521,8 @@ GUIDES = [
                 "training for local veterans who travel to the centre each day, "
                 "in-home training and remote training by telephone or video. To "
                 "apply, the page says to contact the veteran&rsquo;s VIST "
-                "coordinator.</p>",
+                "coordinator; to find out who that is, it says to contact the local "
+                "VA hospital or the centre itself.</p>",
             ]),
             ("Help in Illinois for people 55 and older", [
                 "<p>Illinois runs an Older Blind (OIB) Program through the Illinois "
