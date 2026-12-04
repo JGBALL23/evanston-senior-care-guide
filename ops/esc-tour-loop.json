@@ -1091,25 +1091,6 @@
    "note": "4 Dec 2026 (cse_014eaiSf3MNK69n4zppznKL4): #175 open, never stacked on it."
   },
   {
-   "id": "ACQ-597",
-   "task": "Live-page improvement (small review PR against main from current main, under the live-page limits) on illinois-life-plan-contracts: add one short sourced passage, in 'What the two fees pay for' or as an eleventh item in 'Ten questions to ask before you tour', on the tax side of a life-care fee. Quote IRS Publication 502 (2025), section 'Lifetime Care - Advance Payments', read the day of the change: a part of a life-care fee or 'founder's fee', paid monthly or as a lump sum under an agreement with a retirement home, can be included in medical expenses; only the amount properly allocable to medical care; the agreement must require the fee as a condition of the home's promise of lifetime care that includes medical care; a statement from the home can prove the share, based on its prior experience or a comparable home. State the 7.5%-of-AGI floor and the itemising condition only by linking to /guides/assisted-living-tax-deduction-parent/ (which already quotes them). The family's question for the tour: 'Will you give us your annual statement of the medical share of the entrance and monthly fees?' No percentage, no figure for any community, no ranking, no tax advice beyond what the publication says (say to confirm with a tax preparer). Run build, every suite, the quotation checker and an independent reader check.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "search:life-plan-fee-medical-share-pub502",
-   "evidence": "Web search 4 Dec 2026 'is a life plan community entrance fee tax deductible medical expense': results are national tax articles and forums only (TurboTax community threads, elderlawanswers.com, kao.kendal.org, financial-planning.com, 247wallst.com 5 Sep 2026 on the entrance-fee medical share), none Illinois or North Shore. Web search 4 Dec 2026 'life plan community North Shore Illinois entrance fee': community pages (Sedgebrook, Vi at The Glen, Lake Forest Place), HumanGood and mylifesite, no independent local explainer. irs.gov/publications/p502 read 4 Dec 2026 (curl): 'Lifetime Care-Advance Payments' text as above. Live pages read 4 Dec 2026 (curl): /guides/illinois-life-plan-contracts/ and /guides/independent-living-evanston/ contain no tax, deduction or founder's-fee text; /guides/assisted-living-tax-deduction-parent/ quotes Pub 502 for assisted living but never the lifetime-care rule; main and drafts build-guides.py (curl 4 Dec 2026): 0 matches for 'lifetime care', 'life-care fee', 'founder'. irs.gov is in check-guides.js PRIMARY_HOSTS (owner yes 28 Nov, ACQ-212). Search Console 2 Dec read: illinois-life-plan-contracts has no impressions.",
-   "expected_tour_acquisition_value": "Life plan buyers (BUYER priority, addendum 3 Dec) weigh a large entrance fee; the medical-share rule is a question every national tax page answers and no local page does, and the tour question gives a family a concrete reason to ask a community for its statement, moving them toward a visit.",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main open with the passage, Pub 502 quoted from a same-day read, the link to the tax-deduction guide, build and every suite pass, quotation checker FOUND, an independent reader's check recorded; lane open_prs updated",
-   "priority": 2,
-   "score": 6.0,
-   "status": "ready",
-   "found_utc": "2026-12-04T07:14Z"
-  },
-  {
    "id": "ACQ-598",
    "task": "Live-page improvement (review PR against main, only after PR #175 on independent-living-evanston merges or closes and never stacked with ACQ-517/ACQ-595, under the live-page limits): add one short sourced section 'If the house will pay for the move' to independent-living-evanston (or, if that page's limits block it, to illinois-life-plan-contracts under 'What the two fees pay for'). Quote IRS Publication 523 (2025), Selling Your Home, read the day of the change: the exclusion of the first $250,000 of gain ($500,000 married filing jointly) when the Eligibility Test is met, that a partial exclusion exists for listed situations, and the publication's own wording on an owner who becomes physically or mentally unable to care for themselves and on surviving spouses, stating scope exactly as the publication does. Add the timing questions a family asks a community in writing (does the move-in date wait for the house sale, is there a deposit to hold a residence and is it refundable) without any community's terms or figures. Link selling-parents-house-illinois-medicaid only if it is live on main. No figures for any community, no ranking, no invented averages, no tax advice beyond the publication.",
    "workstream": "search",
@@ -15940,6 +15921,56 @@
    },
    "done_utc": "2026-12-04T06:27Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-599",
+   "task": "Verify the change to illinois-life-plan-contracts (commit e014a60 on claude/life-plan-fee-medical-share) by an independent reader",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-life-plan-contracts:e014a60",
+   "evidence": "ACQ-597 commit e014a60 (IRS Pub 502 lifetime-care passage)",
+   "expected_tour_acquisition_value": "quality gate before the change enters the package",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "priority": 1,
+   "status": "done",
+   "found_utc": "2026-12-04T07:20Z",
+   "result": "Reader agent (fresh context) checked e014a60: 7 of 8 changed sentences same scope, 1 scope defect (the statement question applied to every community and to refundable entrance fees, which Pub 502 does not cover). Fixed in ebc6ee8 (limited to contracts promising lifetime care that includes medical care; Pub 502's silence on refundable fees stated). Second reader agent checked ebc6ee8 against Pub 502 (2025) read 4 Dec 2026: both changed sentences same scope; 'Corrections verified'. Packet ops/reviews/live/illinois-life-plan-contracts.md.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-life-plan-contracts.md"
+   },
+   "done_utc": "2026-12-04T07:24Z",
+   "minutes": 5
+  },
+  {
+   "id": "ACQ-597",
+   "task": "Live-page improvement (small review PR against main from current main, under the live-page limits) on illinois-life-plan-contracts: add one short sourced passage, in 'What the two fees pay for' or as an eleventh item in 'Ten questions to ask before you tour', on the tax side of a life-care fee. Quote IRS Publication 502 (2025), section 'Lifetime Care - Advance Payments', read the day of the change: a part of a life-care fee or 'founder's fee', paid monthly or as a lump sum under an agreement with a retirement home, can be included in medical expenses; only the amount properly allocable to medical care; the agreement must require the fee as a condition of the home's promise of lifetime care that includes medical care; a statement from the home can prove the share, based on its prior experience or a comparable home. State the 7.5%-of-AGI floor and the itemising condition only by linking to /guides/assisted-living-tax-deduction-parent/ (which already quotes them). The family's question for the tour: 'Will you give us your annual statement of the medical share of the entrance and monthly fees?' No percentage, no figure for any community, no ranking, no tax advice beyond what the publication says (say to confirm with a tax preparer). Run build, every suite, the quotation checker and an independent reader check.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:life-plan-fee-medical-share-pub502",
+   "evidence": "Web search 4 Dec 2026 'is a life plan community entrance fee tax deductible medical expense': results are national tax articles and forums only (TurboTax community threads, elderlawanswers.com, kao.kendal.org, financial-planning.com, 247wallst.com 5 Sep 2026 on the entrance-fee medical share), none Illinois or North Shore. Web search 4 Dec 2026 'life plan community North Shore Illinois entrance fee': community pages (Sedgebrook, Vi at The Glen, Lake Forest Place), HumanGood and mylifesite, no independent local explainer. irs.gov/publications/p502 read 4 Dec 2026 (curl): 'Lifetime Care-Advance Payments' text as above. Live pages read 4 Dec 2026 (curl): /guides/illinois-life-plan-contracts/ and /guides/independent-living-evanston/ contain no tax, deduction or founder's-fee text; /guides/assisted-living-tax-deduction-parent/ quotes Pub 502 for assisted living but never the lifetime-care rule; main and drafts build-guides.py (curl 4 Dec 2026): 0 matches for 'lifetime care', 'life-care fee', 'founder'. irs.gov is in check-guides.js PRIMARY_HOSTS (owner yes 28 Nov, ACQ-212). Search Console 2 Dec read: illinois-life-plan-contracts has no impressions.",
+   "expected_tour_acquisition_value": "Life plan buyers (BUYER priority, addendum 3 Dec) weigh a large entrance fee; the medical-share rule is a question every national tax page answers and no local page does, and the tour question gives a family a concrete reason to ask a community for its statement, moving them toward a visit.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main open with the passage, Pub 502 quoted from a same-day read, the link to the tax-deduction guide, build and every suite pass, quotation checker FOUND, an independent reader's check recorded; lane open_prs updated",
+   "priority": 2,
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-12-04T07:14Z",
+   "result": "Review PR #180 (claude/life-plan-fee-medical-share, head ebc6ee8) against main: two paragraphs under 'What the two fees pay for' on illinois-life-plan-contracts quoting IRS Pub 502 (2025) 'Lifetime Care—Advance Payments' (read 4 Dec 2026): part of a life-care fee can be a medical expense, only the part allocable to medical care, the agreement condition, the home's statement; ask for the statement where the contract promises lifetime care with medical care; Pub 502 silent on refundable fees; link to the tax-deduction guide; not tax advice. reviewed 2026-12-04, listed 2026-12-01 (guides index unchanged). test.js 768/768, check-guides.js 5222/0, every tools suite passes; check-citations 2 dead on another guide (truleeevanston 403 here); mobile-nav not run here (websockets). Quotations 4/4 FOUND. Reader verified after one scope fix (ACQ-599).",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#180"
+   },
+   "done_utc": "2026-12-04T07:24Z"
   }
  ],
  "blocked": [],
@@ -15950,7 +15981,7 @@
   "picked": "none (frontier F683 act, F684 watch, F685 act, F686 act, F687 act, F688 act)",
   "why": "Worked: 6 studies (F683-F688) answered and applied: 3 new PJ08/press offers prepared, 6 ready emails sharpened; stopped: no-worthwhile-work; resume: planner and sweeps at 08:18Z"
  },
- "last_verified_action": "ACQ-594 done 2026-12-04T06:27Z: Reader agent with a fresh context checked the six changed sentences of drafts 2242f37: ICC need requirement, Original Medicare scope of the screening cost, Wel…",
+ "last_verified_action": "ACQ-597 done 2026-12-04T07:24Z: Review PR #180 (claude/life-plan-fee-medical-share, head ebc6ee8) against main: two paragraphs under 'What the two fees pay for' on illinois-life-plan-contract…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -16867,13 +16898,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf3MNK69n4zppznKL4",
-   "utc": "2026-12-04T07:14Z",
+   "utc": "2026-12-04T07:24Z",
    "since_utc": "2026-12-04T07:04Z",
-   "productive_min": 5,
-   "current": {
-    "what": "explore:channels-buyer",
-    "since_utc": "2026-12-04T07:12Z"
-   }
+   "productive_min": 10,
+   "deliverables": [
+    "verification:ops/reviews/live/illinois-life-plan-contracts.md",
+    "pr:#180"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
@@ -22607,9 +22638,10 @@
      176,
      177,
      178,
-     179
+     179,
+     180
     ],
-    "owner_open": 6,
+    "owner_open": 7,
     "cooldown_until_utc": "2026-12-05T09:18Z",
     "last_planned_utc": "2026-12-03T09:18Z",
     "last_plan_result": "3 Dec: read the 2 Dec Search Console rows (queries, pages), main and package #159 _dist titles, descriptions and inbound links to the local pages. Passed earlier this session: Medicare guide -> /assisted-living-evanston/ (ACQ-483, PR #165). Failed: a nursing-homes-evanston link from the Medicare gu…"
@@ -23177,6 +23209,16 @@
    "exhausted_until_utc": "",
    "empty_streak": 0,
    "log": [
+    {
+     "utc": "2026-12-04T07:14Z",
+     "run": "cse_014eaiSf3MNK69n4zppznKL4",
+     "key": "channels-illinois-extension-housing-programs",
+     "avenue": "channels",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "4 Dec 2026 (agent in this session): could University of Illinois Extension (housing-as-we-age teaching, Cook County older-adult unit) carry a live buyer page? Read by curl: 'Plan Well, Retire Well' blog index and its CCRC-shopping post (23 May 2024), extension.illinois.edu/cook/older-adults; web searches found no Exte…"
+    },
     {
      "utc": "2026-12-04T07:14Z",
      "run": "cse_014eaiSf3MNK69n4zppznKL4",
@@ -24803,17 +24845,6 @@
      "added": 0,
      "result": "Read 3 Dec 2026: The Local interview with Magnusson (her own quoted rules; sorting as memory). Applied nothing yet: the belongings guide (PR #172) is not live, and a post text must link a live page. Watch: on #172's merge, prepare a post text that puts the parent in charge of sorting. Note ops/strategy/F564-death-clea…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-03T22:05Z",
-     "run": "cse_014eaiSfEfm9MzbAfED8dBmW",
-     "key": "frontier-f563",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 3 Dec 2026: Harvard PON 'Getting to Yes' tag page (separate people from problem; interests; options for mutual gain; independent standards). Applied: banked P-JAN-S12-CALL sibling share line now points the family call at the parent's wishes. Note ops/strategy/F563-getting-to-yes-siblings.md.",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
