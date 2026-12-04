@@ -16024,10 +16024,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T08:08Z",
-  "event": "Make controller: completion of cse_014eaiSbAoUicANuoSA3S5ib",
-  "picked": "none (no ready tasks)",
-  "why": "Worked: publish plan +0 (all publish-ready pages already in package #168); 6 study questions opened and answered (F708 act: move-manager email rewritten and its broken offer link fixed; F709, F711, F712 watch; F707, F710 drop); stopped: no-worthwhile-work; resume: next session (sweep demand-questions 08:35Z)"
+  "utc": "2026-12-04T08:17Z",
+  "event": "Make controller: completion of cse_014eaiSdwdJojX6y3qzKK6n5",
+  "picked": "none (angle demand-questions; frontier F713 watch, F714 watch, F715 drop, F716 watch, F717 watch, F718 drop)",
+  "why": "Worked: demand sweep +0 (Open at cap), six studies F713-F718 (4 watch, 2 drop); stopped: no-worthwhile-work; resume: planning pass 08:51Z"
  },
  "last_verified_action": "ACQ-601 done 2026-12-04T07:58Z: Ported parent-living-alone-lonely-illinois (drafts 2242f37; packet publish-ready after corrections, Corrections verified 4 Dec) into publish batch #169 as fac1…",
  "last_stop": {
@@ -16945,15 +16945,74 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdGYKC7CGWaeozQRaX",
-   "utc": "2026-12-04T08:17Z",
-   "since_utc": "2026-12-04T08:09Z",
-   "productive_min": 8
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-04T03:41Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdGYKC7CGWaeozQRaX",
+    "start_utc": "2026-12-04T08:09Z",
+    "end_utc": "2026-12-04T08:17Z",
+    "launch": "completion of cse_014eaiSdwdJojX6y3qzKK6n5",
+    "outcome": "Worked: demand sweep +0 (Open at cap), six studies F713-F718 (4 watch, 2 drop); stopped: no-worthwhile-work; resume: planning pass 08:51Z",
+    "done": 0,
+    "changed": 8,
+    "tasks": "none (angle demand-questions; frontier F713 watch, F714 watch, F715 drop, F716 watch, F717 watch, F718 drop)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-04T08:51Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 14.0,
+    "budget_used_hours_7d": 24.0,
+    "productive_min": 8,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "sweep demand-questions: +0 (DEMAND Open holds 3, the cap). Studies F713 Brookdale clinician guide (watch: checklist PDF has no generator and its test pins the text), F714 Blount (watch: third touch needs the owner's one-follow-up rule changed; 31 Dec), F715 Medicare brokers (drop: commissions, wrong moment), F716 Aaron Ross (watch: would be a fourth arm before 8 sends each), F717 faith community nurses (watch: Advocate network is not Evanston's system; 30 PJ08 emails already ready), F718 Senior Lifestyle IL path (drop: only gap is a gated form, excluded by privacy). No ready tasks; projects not due until 15:00Z; project discovery not due; backlog discovery resting until 19:59Z; package cut …",
+    "resume_when": "2026-12-04T08:51Z planner cooldown ends; package #168 merged; 15:00Z ACQ-076/ACQ-514 and project step",
+    "sweep_due_left": [],
+    "sessions_24h": 46,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 6,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f718",
+      "frontier-f717",
+      "frontier-f716",
+      "frontier-f715",
+      "frontier-f714",
+      "frontier-f713"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdwdJojX6y3qzKK6n5",
     "start_utc": "2026-12-04T07:59Z",
@@ -22450,78 +22509,11 @@
     "projects_stepped": 1,
     "next_work": [],
     "discovery_room": false
-   },
-   {
-    "run": "cse_014eaiSfCPqTWuMQu7bVC3ZD",
-    "start_utc": "2026-12-01T17:33Z",
-    "end_utc": "2026-12-01T17:43Z",
-    "launch": "completion of cse_014eaiSdo9a9aAZ9LgFyzQoY",
-    "outcome": "Worked: share-card fix PR #136 and per-guide share cards PR #137 (ACQ-392); build planned +1 (ACQ-393, 2 Dec)",
-    "done": 1,
-    "changed": 4,
-    "tasks": "ACQ-392 done (PR #137); ACQ-393 waiting_on_data until 2026-12-02T06:00Z",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-01T20:57Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 6.6,
-    "budget_used_hours_7d": 14.6,
-    "productive_min": 7,
-    "deliverables": [
-     "pr:PR #137"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "INSPECT rota: I09 shared-link cards done (only rota item not yet inspected today; I01-I08 done earlier today). LEARN: no open L question; L01-L04 answered today; candidate new sources (caregiver research, local news, realtors, hospitals, hospice, campus, apartments, schools) already covered by F23-F29, S12, F26 or today's channel explorations, so none added. Plan: build lane planned (+1). Publish lane cooling until 20:57Z. Sweep: none due (draft-review 20:57Z). Frontier: list empty. Package: cut done today; next window 2 Dec 05:00Z. Daily caps: 4 new pages built on 1 Dec.",
-    "resume_when": "2026-12-01T20:57Z sweep angle draft-review and publish lane; 2026-12-02T05:00Z package cut; ACQ-393 from 2026-12-02T06:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 36,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 1,
-     "avenue_classes": [
-      "quality"
-     ],
-     "tasks_added": 1,
-     "concluded": {
-      "utc": "2026-12-01T17:43Z",
-      "run": "cse_014eaiSfCPqTWuMQu7bVC3ZD",
-      "explorations": 1,
-      "avenue_classes": [
-       "quality"
-      ],
-      "tasks_added": 1,
-      "skipped": "quality avenue done this session (I09); needs, search, channels and frontier avenues were explored 22 times between 16:36Z and 17:32Z today by the previous session (fallback.recent), and the 10 fresh…",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "planning: build",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T08:08Z",
-   "eligible_now": 2,
+   "written_utc": "2026-12-04T08:17Z",
+   "eligible_now": 1,
    "next_due": [
     {
      "utc": "2026-12-04T08:51Z",
@@ -39601,5 +39593,5 @@
    ]
   }
  },
- "next_discovery": "Next: sweep angle demand-questions (08:35Z), demand lane cooldown ends 08:51Z; ACQ-076, ACQ-514 and a project step due 15:00Z; monitor 15:41Z; package cut 5 Dec 05:00Z. Waiting on Joseph: package #168 (merge) and decision A (Westminster Place phone line)."
+ "next_discovery": "Next: planner cooldown ends 08:51Z (planning pass); 15:00Z ACQ-076, ACQ-514 and a project step; monitor 15:41Z; sweep publish-ready 18:02Z; package cut 5 Dec 05:00Z. Waiting on Joseph/supervisor: package #168 merge, decision A (phone number), citation hosts for ACQ-513/516/517/520. Studies F714, F716 reopen at the 31 Dec F694 read."
 }
