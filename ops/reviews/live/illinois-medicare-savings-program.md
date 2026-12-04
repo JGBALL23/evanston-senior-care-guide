@@ -68,3 +68,20 @@ Corrections verified
 
 Reader: agent in cse_014eaiSf9B7NQcPM8ttPchyx
 Corrections verified: 2026-12-04, independent reader agent (cse_014eaiSf9B7NQcPM8ttPchyx), commit 710b5dd; PR #173.
+
+## Reader check 2026-12-04 (commit 4159467)
+
+Commit 4159467 on claude/accuracy-20261204 (names the application form in the "How to apply" paragraph and adds HFS's Medical Programs Forms page to Sources; the recommended addition from the reader check of 710b5dd). Quotation checker on the branch: 12 quotations, 12 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 3 short terms, 0 not found; 5 cited pages, 0 unreadable. This reader fetched the Medical Programs Forms page (HTTP 200 today, page title "Medical Forms | HFS") and the form itself (https://hfs.illinois.gov/content/dam/soi/en/web/hfs/sitecollectiondocuments/hfs2378m.pdf, HTTP 200, HFS 2378M (R-11-10)) and read both.
+
+- "...or download one from HFS's Medical Programs Forms page, where it is listed as “Application for Payment of Medicare Premiums, Deductibles and Coinsurance HFS 2378M” (HFS 2378MS in Spanish), ..." Source, HFS Medical Forms page, list under the heading "Providers": "Application for Payment of Medicare Premiums, Deductibles and Coinsurance HFS 2378M (pdf)" and "Application for Payment of Medicare Premiums, Deductibles and Coinsurance Spanish HFS 2378MS (pdf)". Quotation FOUND character for character; Spanish form number correct. Scope: the form's own heading reads "Mail-In Application For Payment of Medicare Premiums, Deductibles and Coinsurance", it is HFS/DHS's (Illinois), for a Medicare beneficiary (asks "Do you have Medicare Part A?/Part B?"), and states "This is NOT an application for medical assistance, cash assistance, or food stamps" and "A face to face interview is not required for these programs", so it is the cost-sharing (QMB/SLMB/QI) application HFS 3757 points to; the "Providers" heading on the page is a listing location, not a limit on who uses the form. Same scope.
+- Unchanged surrounding words in the same sentence ("call DHS on 1-800-843-6154 to “request an application”", "“A face to face interview is not required.”") re-checked: FOUND on HFS 3757 under "How Do I Apply?"; the form repeats both the number and the no-interview rule. Same scope.
+- Sources entry "Illinois HFS — Medical Programs Forms (HFS 2378M, Application for Payment of Medicare Premiums, Deductibles and Coinsurance)" -> https://hfs.illinois.gov/info/brochures-and-forms/medicalforms.html: HTTP 200; the page's own heading is "Medical Forms" and HFS 3757 calls it the "Medical Programs Forms Web page", so the label is HFS's own name for it; links to the forms page, not the PDF, as recommended. Other links on the page unchanged against main; internal links /guides/illinois-medicaid-estate-recovery/ and /sourcing/ exist on main.
+
+Recommended addition (not a defect; Improve, verify in a later session): a family that downloads the form needs to know where it goes and how long it takes. HFS 2378M (R-11-10), checklist and "Next Steps": "Mail your application along with copies to your local Family Community Resource Center." "...1-800-843-6154 (TTY 1-800-447-6404) to find the office near you." "Please allow 45 days for us to make a decision." "DO NOT SEND APPLICATION TO 401 SOUTH CLINTON." Scope: Illinois, applicants for Medicare premium/deductible/coinsurance help (the guide's reader). Also useful: on the Medical Forms page the form is listed under "Providers", not under "Applications" (which lists HFS 2378ABE, 2378H etc.), so a family scanning "Applications" will not find it. If added, cite the form PDF for the mailing sentences.
+
+Quotations checked: 1. Claims scope-checked: 3. Scope defects: 0. Corrections required: 0.
+
+Corrections verified
+
+Reader: agent in cse_014eaiSf9B7NQcPM8ttPchyx
+Corrections verified: 2026-12-04, independent reader agent (cse_014eaiSf9B7NQcPM8ttPchyx), commit 4159467; PR #173.

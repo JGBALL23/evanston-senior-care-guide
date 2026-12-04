@@ -1173,22 +1173,22 @@
    "found_utc": "2026-12-03T20:52Z"
   },
   {
-   "id": "ACQ-557",
-   "task": "Verify the form-name addition to illinois-medicare-savings-program (commit 4159467 on claude/accuracy-20261204, PR #173)",
+   "id": "ACQ-558",
+   "task": "Apply the recommended addition to illinois-medicare-savings-program from the reader check of 4159467: what HFS 2378M tells applicants to do with the filled form (mail it with copies to the local FCRC; allow 45 days for a decision; not to 401 South Clinton); one commit on accuracy PR #173 while it is open (else a new review PR), then one reader check",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:illinois-medicare-savings-program:4159467",
-   "priority": 1,
-   "evidence": "commit 4159467 on claude/accuracy-20261204 (ACQ-554)",
-   "expected_tour_acquisition_value": "quality gate before the correction reaches families",
+   "key": "addition:illinois-medicare-savings-program:mail-and-45-days",
+   "priority": 2,
+   "evidence": "ops/reviews/live/illinois-medicare-savings-program.md, reader check 2026-12-04 of 4159467 (HFS 2378M R-11-10)",
+   "expected_tour_acquisition_value": "Families know where to send the form and how long to wait, so fewer applications stall.",
    "impact": 2,
    "confidence": 4,
    "effort": 1,
    "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
+   "done_when": "commit on the review PR with suites passing and quotecheck FOUND; reader check finished",
    "status": "ready",
-   "found_utc": "2026-12-04T00:34Z"
+   "found_utc": "2026-12-04T00:36Z"
   }
  ],
  "completed": [
@@ -14829,6 +14829,31 @@
    },
    "done_utc": "2026-12-04T00:34Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-557",
+   "task": "Verify the form-name addition to illinois-medicare-savings-program (commit 4159467 on claude/accuracy-20261204, PR #173)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-medicare-savings-program:4159467",
+   "priority": 1,
+   "evidence": "commit 4159467 on claude/accuracy-20261204 (ACQ-554)",
+   "expected_tour_acquisition_value": "quality gate before the correction reaches families",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-04T00:34Z",
+   "result": "Independent reader agent (fresh context, this session) checked commit 4159467: quotecheck 12/12 FOUND, 5 pages readable; the form name quoted matches HFS's forms page; HFS 2378M (R-11-10) fetched: Illinois mail-in application for Medicare cost-sharing, 'A face to face interview is not required for these programs'; scope same; links 200. Quotations checked: 1. Claims scope-checked: 3. Scope defects: 0. Corrections required: 0. Corrections verified; packet and PR #173 body updated. Recommended addition: what to do with the filled form (mail with copies to the local FCRC; allow 45 days; not to 401 South Clinton).",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-medicare-savings-program.md (4159467, PR #173)"
+   },
+   "done_utc": "2026-12-04T00:36Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -14839,7 +14864,7 @@
   "picked": "ACQ-543 done, ACQ-544 done, ACQ-545 done, ACQ-546 done, ACQ-547 done, ACQ-548 done, ACQ-549 done, ACQ-550 done, ACQ-551 done, ACQ-552 done, ACQ-553 done, ACQ-554 ready",
   "why": "Worked: accuracy PR #173 (3 live Illinois guides brought to current HFS notices, all reader-verified); 6 study questions answered; stopped: context-full; resume: next session at once (ACQ-554 ready)"
  },
- "last_verified_action": "ACQ-556 done 2026-12-04T00:34Z: Commit 4159467 on claude/accuracy-20261204 (PR #173): the 'How to apply' sentence now names the form as HFS's Medical Programs Forms page lists it, \"Applicatio…",
+ "last_verified_action": "ACQ-557 done 2026-12-04T00:36Z: Independent reader agent (fresh context, this session) checked commit 4159467: quotecheck 12/12 FOUND, 5 pages readable; the form name quoted matches HFS's for…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -15748,13 +15773,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf9B7NQcPM8ttPchyx",
-   "utc": "2026-12-04T00:34Z",
+   "utc": "2026-12-04T00:36Z",
    "since_utc": "2026-12-04T00:24Z",
-   "productive_min": 10,
+   "productive_min": 12,
    "deliverables": [
     "correction:710b5dd (PR #173)",
     "verification:ops/reviews/live/illinois-medicare-savings-program.md (710b5dd, PR #173)",
-    "correction:4159467 (PR #173)"
+    "correction:4159467 (PR #173)",
+    "verification:ops/reviews/live/illinois-medicare-savings-program.md (4159467, PR #173)"
    ]
   },
   "monitor": {
