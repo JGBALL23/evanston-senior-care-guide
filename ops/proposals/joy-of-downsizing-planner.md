@@ -9,6 +9,7 @@ Prepared by the ESCG worker, 4 Dec 2026 (cse_014eaiScqYQfqtZNFzfK5ufy), F576 (NA
 - Duplicate check 4 Dec 2026: Gmail (all mail) for the domain: none; domain hash be0f7b8397271264 in state.json and growth.json: none.
 - Class: senior move managers (with Dwelling Spaces + Places, now routed through the same directory, three proposals: the class limit before a reply).
 - Tag em-1210j. Written to F574/F575: short subject, under 125 words, one easy question.
+- 4 Dec 2026 (F626, Voss's calibrated questions): the closing yes/no question became a 'what' question that asks for their expertise; still one question, nothing else changed. Test: a reply to this email versus the class's other two proposals.
 
 Subject: A planner for your clients' families
 
@@ -18,7 +19,7 @@ You meet families just after a parent's move is decided, and often they are stil
 
 https://evanstonseniorcareguide.com/downloads/senior-living-planner.pdf?ref=em-1210j
 
-You're welcome to hand it out or add it to your materials; nothing is asked in return. Would it be useful at a first meeting with a family?
+You're welcome to hand it out or add it to your materials; nothing is asked in return. What would make it more useful at a first meeting with a family?
 
 Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
 
