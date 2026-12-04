@@ -17179,11 +17179,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbXrm7R7kpp6GWz39p",
-   "utc": "2026-12-04T14:57Z",
+   "utc": "2026-12-04T14:58Z",
    "since_utc": "2026-12-04T14:57Z",
    "productive_min": 1,
    "deliverables": [
-    "resource:ops/proposals/for-professionals-by-situation.md"
+    "resource:ops/proposals/for-professionals-by-situation.md",
+    "project:PJ06 measure"
    ]
   },
   "monitor": {
@@ -40774,9 +40775,9 @@
     "metric": "Search Console (weekly Make read): impressions, clicks and position for queries naming Evanston plus memory care, dementia or the care type; genuine visitors landing on the page (landed beacons); tour-path steps from it; outside pages that list it (scoreboard placements_live).",
     "why": "Read 28 Nov 2026: (1) Make's Search Console read of 25 Nov (period 26 Oct-22 Nov): one Evanston query (assisted living cost evanston il, 5 impressions, position 78.2), and /assisted-living-evanston/ has no row in the pages list, so local intent, objective Q1-2 (300 local-intent impressions a week by February), has no project and no measured movement. (2) Google autocomplete 28 Nov for Evanston stems returns 'memory care evanston il', 'memory care facilities evanston', 'dementia care evanston' -> memory care, 'nursing home evanston il', 'skilled nursing facility evanston il', 'senior housing evanston il'. (3) The results for 'memory care Evanston IL' (28 Nov) are referral directories (A Place for Mom, Seniorly, Caring, seniors.fyi, memorycarefind, alzheimers.net) whose counts (3 to 148 communities) and prices disagree, plus one official page: the City of Evanston's Dementia Friendly Evanston Resources, which lists memory cafes, adult day services, support groups and outside long-term-care links (level of care, facility-visit checklist, comparing options, paying), so an official-source local explainer can rank and the city's page is a natural listing for one. (4) Coverage: main has /assisted-living-evanston/ and independent-living-evanston; drafts/batch #90 has illinois-memory-care-assisted-living (state rules, verified 26 Nov, no Evanston content); nothing local on memory care. cityofevanston.org and illinois.gov are allowed citation hosts. F06 (27 Nov) closed per-town copies for other towns; this is Evanston itself by care type, not a town clone.",
     "plan": "1 Build: one page on drafts, 'Memory care in Evanston' (how to check whether an Evanston community is licensed for dementia care with IDPH, what Illinois requires, the City's local dementia supports, paying), under ROUTINE.md, quotation checker, independent reader. 2 Publish: into the publish batch when its packet is verified; a review PR linking /assisted-living-evanston/ and the page to each other. 3 Listing: once live, one prepared, asset-led suggestion for the operator to the City's Dementia Friendly Evanston resources page (step 8c only after an ACT verdict on that target). 4 Measure: weekly Make reads for Evanston memory-care queries; 5 next care type (nursing homes and short-term rehab in Evanston) only if the first page gains impressions or a Search Console query names it.",
-    "next_step": "Both care-type pages the supervisor ordered are built or merged into the live guide (#105, #106, #108). Next: measure. At the first Search Console read after the package with #105/#106 goes live, read impressions for Evanston nursing-home, skilled-nursing, memory-care and senior-housing queries and for the new pages; also the memory-care section measurement due after 3 Dec. When #106 is live, the operator posts P-EV-WTC. Build another Evanston care-type page only if a query or autocomplete names a need no live page answers.",
+    "next_step": "the first Make Search Console read whose period ends on or after 13 Dec 2026 (Make reads weekly; next about 9 Dec, the one after about 16 Dec)",
     "kill_when": "Eight weeks after the page is live with fewer than 20 impressions a week for Evanston memory-care or dementia queries and no outside listing: record why and stop adding Evanston care-type pages.",
-    "stage": "build",
+    "stage": "measure",
     "id": "PJ06",
     "status": "active",
     "added_utc": "2026-11-28T17:45Z",
@@ -40810,11 +40811,17 @@
       "utc": "2026-12-04T08:55Z",
       "run": "cse_014eaiScp4Mw4gGRyzX58PRw",
       "result": "F731 (Whitespark Local Search Ranking Factors 2026, read 4 Dec): dedicated page per service ranks first for local organic. Decision rule for the measurement step: if the read covering 14+ days after #97 shows no Evanston memory-care or dementia query for /assisted-living-evanston/, next step is a dedicated Evanston memory-care page as a review PR against main, not another section. ops/strategy/F731-whitespark-local-ranking-factors.md"
+     },
+     {
+      "utc": "2026-12-04T14:58Z",
+      "run": "cse_014eaiSbXrm7R7kpp6GWz39p",
+      "result": "Measure step, 4 Dec 2026. Newest Search Console read (Make, read 2 Dec, period 2-29 Nov) ends before #105 (merged 30 Nov) and #106 (merged 1 Dec) went live, and covers only the first day after #97 (merged 29 Nov 09:44Z), so it cannot measure them. Baseline recorded from it: /assisted-living-evanston/ 10 impressions, 0 clicks, position 51.0; independent-living-evanston 1 impression; nursing-homes-evanston and evanston-who-to-call have no row; Evanston queries: only 'assisted living cost evanston il' (14 impressions, position 74.2); no memory-care, dementia, nursing-home-Evanston or senior-housing-Evanston query with 3+ impressions. Checked live 4 Dec: all four Evanston pages answer 200 and the memory-care section is on /assisted-living-evanston/. Decision for the next step: at the first Make read whose period ends on or after 13 Dec (14 days after #97), compare these rows; if no Evanston memory-care or dementia query appears, apply F731's rule (a dedicated Evanston memory-care page as a review PR against main). Until then nothing to build: a page now would be built without the measurement the plan asks for.",
+      "stage": "measure"
      }
     ],
     "lens": "objectives",
-    "not_before_utc": "2026-12-04T15:00Z",
-    "updated_utc": "2026-11-29T16:17Z"
+    "not_before_utc": "2026-12-09T21:00Z",
+    "updated_utc": "2026-12-04T14:58Z"
    },
    {
     "priority": 3,
