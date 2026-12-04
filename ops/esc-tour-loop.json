@@ -16372,13 +16372,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScqYQfqtZNFzfK5ufy",
-   "utc": "2026-12-04T01:21Z",
+   "utc": "2026-12-04T01:22Z",
    "since_utc": "2026-12-04T01:10Z",
    "productive_min": 8,
    "deliverables": [
     "project:PJ08 build",
     "audit:ops/reviews/live/illinois-medicaid-pending-nursing-home.md"
-   ]
+   ],
+   "current": {
+    "what": "explore:frontier:F577",
+    "since_utc": "2026-12-04T01:22Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-03T16:44Z"
@@ -34733,6 +34737,18 @@
      "run": "cse_014eaiScqYQfqtZNFzfK5ufy",
      "added": 0,
      "result": "4 Dec 2026: NASMM find-a-move-manager results within 10 miles of 60201 (curl): 6 members with published business emails; own sites of Joy of Downsizing and I Simply Organize read (WebFetch). Dup check clear (Gmail all mail, state.json, growth.json). Applied: em-1204d Dwelling Spaces hold lifted (NASMM route), new planner offers em-1210j and em-1210i (not before 10 Dec, PDF live first); class at 3. Note ops/strategy/F576-nasmm-directory.md."
+    },
+    {
+     "id": "F577",
+     "priority": 3,
+     "lever": "teacher: Flesch-Kincaid readability",
+     "question": "LEARN. TEACHER (readability research: Kincaid et al. 1975, the Flesch-Kincaid grade formula, as used by the Boomerang data and Hormozi's advice to run messages through a reading-level check). Score every ready referrer email body with the formula and rewrite the hardest ones to a lower grade without changing a claim.",
+     "evidence": "Boomerang (read 4 Dec, F574): 3rd-grade emails got a 36% lift over college level; Hormozi Part 5 transcript (read 4 Dec, F575): 'Make your messages easier to understand and more people respond.' No grade score of our emails in ops/strategy (grep 'Kincaid' 0, 4 Dec 2026).",
+     "output": "Scores for every ready email; the hardest rewritten, or 'nothing to apply'.",
+     "why": "LEARN.md study blocks; referrer email step has no human reply.",
+     "status": "open",
+     "added_utc": "2026-12-04T01:22Z",
+     "added_by": "cse_014eaiScqYQfqtZNFzfK5ufy"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",

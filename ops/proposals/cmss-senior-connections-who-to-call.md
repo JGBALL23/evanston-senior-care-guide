@@ -15,7 +15,7 @@ Subject: Who-to-call sheet for volunteers
 
 Hello Senior Connections team,
 
-Your volunteers are often the first to hear an older adult say "I don't know who to call about this." In case it helps at orientation, here is a free one-page sheet of the public offices for each situation in Evanston (help to keep living at home, a bill that cannot be paid, a hospital discharge, a worry about memory, suspected abuse or neglect), with the Illinois Senior HelpLine and the Adult Protective Services hotline, each number checked on the office's own page:
+Your volunteers are often the first to hear an older adult say "I don't know who to call about this." This free one-page sheet may help. It lists the public office to call in Evanston for each case: help to stay at home, a bill that can't be paid, a hospital discharge, a worry about memory, or abuse or neglect. It also has the Illinois Senior HelpLine and the Adult Protective Services hotline. Each number was checked on the office's own page:
 
 https://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=em-1209s
 

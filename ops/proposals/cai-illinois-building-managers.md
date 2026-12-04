@@ -15,7 +15,7 @@ Subject: Who-to-call sheet for front desks
 
 Hello CAI Illinois,
 
-Building staff and managers are often the first to notice that an older owner is struggling, and the question that follows is usually "who do we call?" This free one-page sheet lists the public offices that handle each situation, including the Illinois Senior HelpLine and the Adult Protective Services hotline, each number checked on the office's own page. Its local offices are Evanston's, so it suits buildings in Evanston and nearby:
+Building staff are often the first to see that an older owner is struggling. Then comes the question: "Who do we call?" This free one-page sheet lists the public office for each case. It includes the Illinois Senior HelpLine and the Adult Protective Services hotline. Each number was checked on the office's own page. Its local offices are in Evanston, so it suits buildings in and near Evanston:
 
 https://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=em-1208c
 
