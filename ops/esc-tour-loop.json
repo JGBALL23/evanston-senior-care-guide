@@ -17366,9 +17366,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaeseoqYSfpwh4tS3G",
-   "utc": "2026-12-04T22:04Z",
+   "utc": "2026-12-04T22:05Z",
    "since_utc": "2026-12-04T21:57Z",
-   "productive_min": 7
+   "productive_min": 8
   },
   "monitor": {
    "last_utc": "2026-12-04T15:00Z"
@@ -23413,6 +23413,17 @@
    "empty_streak": 1,
    "log": [
     {
+     "utc": "2026-12-04T22:05Z",
+     "run": "cse_014eaiSaeseoqYSfpwh4tS3G",
+     "key": "frontier-f912",
+     "avenue": "frontier",
+     "lane": null,
+     "candidates": 5,
+     "added": 0,
+     "result": "4 Dec 2026: HFS HealthChoice plan list (search results); bcbsil.com BCCHP care-coordination page (coordinators help with supportive living and refer to community programs) and community-support page (own programs only). countycare.com, mhplan.com 403. No plan publishes a route for outside resources to reach coordinato…",
+     "verdict": "watch"
+    },
+    {
      "utc": "2026-12-04T22:03Z",
      "run": "cse_014eaiSaeseoqYSfpwh4tS3G",
      "key": "frontier-f911",
@@ -25049,17 +25060,6 @@
      "added": 0,
      "result": "skokie.org aging-parent FAQ and the Human Services senior pages found by search (reassurance calls, SHIP, Benefit Access, transport, archived NewSkokie ~2010) read 4 Dec 2026: case management by phone only, no published resource list taking outside guides. DROP; roster entry added. Note ops/strategy/F766-skokie-human-…",
      "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T09:35Z",
-     "run": "cse_014eaiSan4WE9RXMDciSXgqz",
-     "key": "frontier-f763",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "Sterling Sky articles read in full 4 Dec 2026 (Hawkins: internal links Sep 2025, title length Sep 2026; Rule: service area pages Jan 2024; Nielsen: address Aug 2024). Evanston pages have town+service titles and H1s, but the home page had no link to nursing-homes-evanston. Applied: review PR #181 (cb1ce57) adds that li…",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
@@ -41492,9 +41492,14 @@
      "evidence": "Each plan's own Illinois member pages read today; hfs.illinois.gov HealthChoice Illinois plan list; growth.json orgs for duplicates.",
      "output": "A map item verdict per plan (act with a prepared handoff, watch, drop) or nothing with the reason.",
      "why": "0 of 963 questions name an Illinois Medicaid managed care plan, yet every Medicaid member choosing supportive living has a plan care coordinator; the SLP guide drew a click in the 2 Dec Search Console read.",
-     "status": "open",
+     "status": "explored",
      "added_utc": "2026-12-04T22:04Z",
-     "added_by": "cse_014eaiSaeseoqYSfpwh4tS3G"
+     "added_by": "cse_014eaiSaeseoqYSfpwh4tS3G",
+     "verdict": "watch",
+     "explored_utc": "2026-12-04T22:05Z",
+     "run": "cse_014eaiSaeseoqYSfpwh4tS3G",
+     "added": 0,
+     "result": "4 Dec 2026: HFS HealthChoice plan list (search results); bcbsil.com BCCHP care-coordination page (coordinators help with supportive living and refer to community programs) and community-support page (own programs only). countycare.com, mhplan.com 403. No plan publishes a route for outside resources to reach coordinators: watch until one does or the blocked sites are readable. Note ops/strategy/F912-medicaid-plan-care-coordinators.md."
     },
     {
      "id": "F913",
