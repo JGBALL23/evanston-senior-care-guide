@@ -16403,10 +16403,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-05T00:37Z",
-  "event": "Make controller: completion of cse_014eaiSbEXiH89oYhHDTjUPj",
-  "picked": "none",
-  "why": "Worked: no study opened (981 answered, 149 in 24h added 0 tasks; 21 emails and 21 posts already wait on the operator); stopped: study-saturated; resume: 03:00Z monitor and ACQ-444, 05:00Z package"
+  "utc": "2026-12-05T02:52Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "picked": "ACQ-444 waiting_on_data (postponed to 6 Dec 03:00Z, third postponement, for the package)",
+  "why": "Worked: monitor (0 genuine visitors, 0 tour requests), ACQ-444 recheck postponed, 6 studies F930-F935 (Northbrook Senior Expo 16 Mar 2027 found); stopped: no-worthwhile-work; resume: 05:00Z package cut"
  },
  "last_verified_action": "ACQ-614 done 2026-12-04T18:17Z: Opened review PR #187 'Publish batch: 1 guides' from claude/publish-batch-20261204-1 (head afe0627, cut from main): ported parent-losing-sight-medicare-va-illi…",
  "last_stop": {
@@ -17365,15 +17365,74 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeX8SbjCjtcFjsC4kX",
-   "utc": "2026-12-05T02:52Z",
-   "since_utc": "2026-12-05T02:42Z",
-   "productive_min": 7
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-05T02:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeX8SbjCjtcFjsC4kX",
+    "start_utc": "2026-12-05T02:42Z",
+    "end_utc": "2026-12-05T02:52Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: monitor (0 genuine visitors, 0 tour requests), ACQ-444 recheck postponed, 6 studies F930-F935 (Northbrook Senior Expo 16 Mar 2027 found); stopped: no-worthwhile-work; resume: 05:00Z package cut",
+    "done": 0,
+    "changed": 3,
+    "tasks": "ACQ-444 waiting_on_data (postponed to 6 Dec 03:00Z, third postponement, for the package)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-05T05:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 11.6,
+    "budget_used_hours_7d": 18.0,
+    "productive_min": 7,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "monitor: done (Search Console read of 2 Dec already recorded; MOW NEI auto-reply of 3 Dec already counted; PRs #181-#187 open and clean). ACQ-444: IDPH data-asset page checked (no public file); a direct probe of the IDPH portal's data endpoint was refused by this session's permission check, not retried; postponed. Studies F930-F935 answered: F930 watch to 26 Dec, F931 drop, F932 watch (source unreadable), F933 drop, F934 nothing to apply (tour links land on the form), F935 watch (Northbrook Senior Expo 16 Mar 2027; organizer inquiry held by ready_stock_hold). ready: none. plan: cooling to 05:44Z. sweep: search-presence 05:09Z. fallback: resting to 6 Dec 00:35Z. projects and discovery: none …",
+    "resume_when": "2026-12-05T05:00Z daily package cut (PRs #181-#187 ready for one merge)",
+    "sweep_due_left": [],
+    "sessions_24h": 63,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 6,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f935",
+      "frontier-f934",
+      "frontier-f933",
+      "frontier-f932",
+      "frontier-f931",
+      "frontier-f930"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScaub5SMjX8bkxjFEM",
     "start_utc": "2026-12-05T00:37Z",
@@ -22524,102 +22583,12 @@
     ],
     "discovery_room": true,
     "note_after_close": "close printed next yes only because ACQ-501 was status ready with not_before 4 Dec 06:00Z; set to waiting_on_data, status then shows work_now false, wake 70; reported next no, wake 70."
-   },
-   {
-    "run": "cse_014eaiSeJSwXRgMLkr5ne7Xc",
-    "start_utc": "2026-12-03T16:42Z",
-    "end_utc": "2026-12-03T17:00Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: monitor (0 genuine visitors, 0 tour requests); 12 frontier questions answered (3 act: ACQ-501 for 4 Dec, hospital call script, MOW re-route em-1207m; congregation text em-1205c); stopped: no-worthwhile-work; resume: sweeps 18:44Z",
-    "done": 0,
-    "changed": 5,
-    "tasks": "ACQ-501 ready (not before 4 Dec 06:00Z)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-03T18:44Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 8.9,
-    "budget_used_hours_7d": 19.3,
-    "productive_min": 18,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "monitor done (site 4/4, 0 genuine, 0 tour requests, 0 replies, #159 live, #168 clean); event waits ACQ-396 and ACQ-484 still on the host decision; frontier F344 watch, F345 watch (call script), F346 watch (em-1205c), F347 watch (AL page window to 29 Dec), F348 act (+ACQ-501), F349 watch (tour path works), F350 act (em-1207m), F351 drop, F352 watch (NorthShore PDFs unreadable here), F353 act (memory loss group call), F354 drop, F355 watch (village hosts not allowed); search and needs avenues +0; live-page quota for 3 Dec used; planner cooling until 18:44Z; sweeps publish-ready 18:47Z, asset-gaps 18:50Z, draft-review 19:33Z; package cut done today; F334-F341 deferred to 4 Dec 06:00Z; every IN…",
-    "resume_when": "2026-12-03T18:44Z planner cooldown and sweep angles; ACQ-501 and F334-F341 from 2026-12-04T06:00Z; a merge of #168; a reply or tour request",
-    "sweep_due_left": [],
-    "sessions_24h": 28,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 14,
-     "avenue_classes": [
-      "frontier",
-      "needs",
-      "search"
-     ],
-     "tasks_added": 1,
-     "concluded": {
-      "utc": "2026-12-03T17:00Z",
-      "run": "cse_014eaiSeJSwXRgMLkr5ne7Xc",
-      "explorations": 14,
-      "avenue_classes": [
-       "frontier",
-       "needs",
-       "search"
-      ],
-      "tasks_added": 1,
-      "skipped": "a real lack of applicable avenues: this session answered 12 frontier questions, 6 of them added from its own fresh evidence; every INSPECT.md rota row is within its interval (inspect-log 1-3 Dec); th…",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f355",
-      "frontier-f354",
-      "frontier-f353",
-      "frontier-f352",
-      "frontier-f351",
-      "frontier-f350",
-      "frontier-f349",
-      "frontier-f348",
-      "frontier-f347",
-      "frontier-f346",
-      "frontier-f345",
-      "frontier-f344"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "ready tasks: ACQ-501",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-05T00:37Z",
+   "written_utc": "2026-12-05T02:52Z",
    "eligible_now": 1,
    "next_due": [
-    {
-     "utc": "2026-12-05T03:00Z",
-     "what": "ACQ-444"
-    },
-    {
-     "utc": "2026-12-05T03:00Z",
-     "what": "monitor"
-    },
     {
      "utc": "2026-12-05T05:00Z",
      "what": "daily package cut"
@@ -22635,6 +22604,14 @@
     {
      "utc": "2026-12-05T06:00Z",
      "what": "ACQ-423"
+    },
+    {
+     "utc": "2026-12-05T06:00Z",
+     "what": "ACQ-438"
+    },
+    {
+     "utc": "2026-12-05T06:00Z",
+     "what": "ACQ-440"
     }
    ]
   },
@@ -43409,5 +43386,5 @@
    ]
   }
  },
- "next_discovery": "Next: 03:00Z monitor and ACQ-444, 05:00Z daily package cut, 05:09Z search-presence sweep. Paid channels studied 5 Dec (F924-F929, watch): a capped $150 Google search test is ready to raise as one decision once the ~21 ready emails are sent and measured."
+ "next_discovery": "Next: 05:00Z daily package cut (PRs #181-#187 for one merge; ACQ-444 third postponement needs one line: IDPH assisted-living rows from the supervising session's Chrome), 05:09Z search-presence sweep, 05:44Z planner. Watch dates: F935 organizer inquiry for the Northbrook Senior Expo (16 Mar 2027) when ready_stock_hold lifts; F930 local cost-page link on 26 Dec."
 }
