@@ -17060,10 +17060,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-05T11:42Z",
+  "utc": "2026-12-05T12:12Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
   "picked": "none",
-  "why": "Worked: rechecked spare-hours routes 25 min after the last session, none had work; stopped: no-worthwhile-work; resume: monitor 14:43Z, rechecks 15:00Z"
+  "why": "Worked: rechecked spare-hours routes 30 min after the last session, none had work; stopped: no-worthwhile-work; resume: monitor 14:43Z, rechecks 15:00Z"
  },
  "last_verified_action": "ACQ-598 done 2026-12-05T11:25Z: PR #194 (claude/il-house-sale-pub523, head ca9aa12) adds 'If the house will pay for the move' to independent-living-evanston: IRS Publication 523 (2025) read 5…",
  "last_stop": {
@@ -18037,14 +18037,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSc5p8FNE13xPzEmcLd",
-   "utc": "2026-12-05T12:12Z",
-   "since_utc": "2026-12-05T12:12Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-05T02:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSc5p8FNE13xPzEmcLd",
+    "start_utc": "2026-12-05T12:12Z",
+    "end_utc": "2026-12-05T12:12Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: rechecked spare-hours routes 30 min after the last session, none had work; stopped: no-worthwhile-work; resume: monitor 14:43Z, rechecks 15:00Z",
+    "done": 0,
+    "changed": 0,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 121,
+    "next_due_utc": "2026-12-05T14:43Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.0,
+    "budget_used_hours_7d": 14.5,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "No ready task, project step, plan, sweep, frontier question, project-discovery lens, monitor (14:43Z) or package cut (5 Dec cut done) due. GSC read of 2 Dec 20:11Z in the payload already recorded (no commit). Partners: 30 unsent ready emails in growth.json (target met). Listings: 2-1-1 form waits on PR #192 being live. Local pages: drafts push window closed 10:45-13:15 UTC and no evidenced local topic newly due. Backlog discovery resting until 6 Dec 00:35Z. Event waits ACQ-396/484/513/516/517/520/622 unchanged.",
+    "resume_when": "monitor at 14:43Z; rechecks ACQ-007/076/510/511/526 at 15:00Z; package cut 6 Dec 05:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 36,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbAnjU8FAgwi9hYDeL",
     "start_utc": "2026-12-05T11:42Z",
@@ -22874,71 +22923,10 @@
      "learn: open questions until 6 are open (0 now), then study and apply"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSemxuD9iWfmQrdHBya",
-    "start_utc": "2026-12-04T01:56Z",
-    "end_utc": "2026-12-04T02:05Z",
-    "launch": "completion of cse_014eaiSbXE3pjCqhHDVqXzMw",
-    "outcome": "Worked: opened and answered six study questions F598-F603 (1 act: paste-ready bulletin line in em-1204e; 4 watch; 1 drop); stopped: no-worthwhile-work; resume: ACQ-444 03:00Z, package 05:00Z",
-    "done": 0,
-    "changed": 8,
-    "tasks": "none (frontier F598 act, F599 watch, F600 watch, F601 watch, F602 drop, F603 watch)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-04T03:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 12.6,
-    "budget_used_hours_7d": 23.0,
-    "productive_min": 10,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "No ready task, no plan or sweep due, no project due, monitor not due (04:44Z), package not due (05:00Z), backlog fallback resting until 13:55Z after the previous session's three avenues; inspection rota checked against inspect-log (weekly rows done 3 Dec, monthly 1 Dec, replies 4 Dec: none past interval). Frontier refill: opened F598-F603 and answered all six with sources read today: Hormozi affiliate kit (act), A Place for Mom Medicare page (watch, #167 pending on the same page), KellerINK database posts (watch, follow-ups complete), Dickinson Hall and Highland Park senior pages (watch, municipal class closed at ~8 sends), Baer Youtility (drop, already our model), Vi at The Glen (watch, no…",
-    "resume_when": "ACQ-444 at 03:00Z; monitor 04:44Z; daily package cut 05:00Z; first human reply from a referrer or municipal office; #167 live for 28 days",
-    "sweep_due_left": [],
-    "sessions_24h": 30,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 6,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f603",
-      "frontier-f602",
-      "frontier-f601",
-      "frontier-f600",
-      "frontier-f599",
-      "frontier-f598"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "learn: open questions until 6 are open (0 now), then study and apply"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-05T11:42Z",
+   "written_utc": "2026-12-05T12:12Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -22997,7 +22985,7 @@
    "merged_utc": "2026-12-05T09:47Z",
    "merge_sha": "396d0e0c3"
   },
-  "next_discovery": "Next: monitor at 14:43Z (checks #188 live) and rechecks of ACQ-007/076/510/511/526 at 15:00Z; backlog discovery rest ends 6 Dec 00:35Z; the 6 Dec package cut (05:00Z) takes PRs #192, #193, #194. Waiting on Joseph: decision A (Westminster Place phone number) and the host decisions for ACQ-513/516/517/520.",
+  "next_discovery": "Next: monitor at 14:43Z and rechecks of ACQ-007/076/510/511/526 at 15:00Z; the 6 Dec package cut (05:00Z) takes PR #192, #193 and #194. 2-1-1 listing waits on #192 being live.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
