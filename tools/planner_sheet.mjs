@@ -92,7 +92,7 @@ h1 { font-family: "Fraunces", serif; font-weight: 600; font-size: 17pt; line-hei
 .lead { margin: 0 0 4pt; color: #3c4a55; }
 .cols { column-count: 2; column-gap: 18pt; }
 section { break-inside: avoid; margin: 0 0 5pt; }
-h2 { font-weight: 600; font-size: 9pt; text-transform: uppercase; letter-spacing: .05em; color: #8a5a12; margin: 4pt 0 2pt; border-bottom: 1px solid #d9d2c3; padding-bottom: 2pt; }
+h2 { font-weight: 600; font-size: 9pt; letter-spacing: .05em; color: #8a5a12; margin: 4pt 0 2pt; border-bottom: 1px solid #d9d2c3; padding-bottom: 2pt; }
 p { margin: 0 0 2.5pt; }
 b { font-weight: 600; color: #12324a; }
 .more { font-size: 7.9pt; color: #44525c; }
