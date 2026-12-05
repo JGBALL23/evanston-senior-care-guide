@@ -368,3 +368,9 @@ F826-amazon-working-backwards.md
 - F903 Guy Kawasaki evangelism: watch (method pages behind bot checks).
 - F904 Covey, Speed of Trust: drop (already applied).
 - F905 Zola venue path: drop (applied or forbidden).
+- F930 Thaler mental accounting (5 Dec 2026): the local page shows the fee alone; link the existing side-by-side of home-running costs. Watch until 26 Dec (28-day rule).
+- F931 craigslist community section (5 Dec 2026): no older-parent or caregiving posts on the North Shore pages. Drop.
+- F932 Gladwell connectors and mavens (5 Dec 2026): the author's own text unreadable here. Watch.
+- F933 Costco member services (5 Dec 2026): only a national magazine route, no local one. Drop.
+- F934 GOV.UK start page applied to the tour path (5 Dec 2026): every tour link lands on the form; intro meets the pattern where the rules allow. Nothing to apply.
+- F935 Eventbrite senior events (5 Dec 2026): Senior Expo USA's Northbrook expo, 16 Mar 2027, new to our records; terms unpublished. Watch until the email hold lifts.
