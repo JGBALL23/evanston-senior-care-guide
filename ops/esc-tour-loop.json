@@ -1153,21 +1153,6 @@
    "found_utc": "2026-12-04T18:29Z"
   },
   {
-   "id": "ACQ-619",
-   "task": "Verify the additions to illinois-senior-health-insurance-program (Medigap Birthday Law, Levy SHIP line) on claude/ship-birthday-law-levy",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "verify-live:illinois-senior-health-insurance-program:90c98cc",
-   "priority": 1,
-   "evidence": "commit 90c98cc on claude/ship-birthday-law-levy (ACQ-455)",
-   "expected_tour_acquisition_value": "no sentence ships before a second reader verified it",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-05T05:11Z"
-  },
-  {
    "id": "ACQ-620",
    "task": "Recommended additions from the reader check of 5 Dec 2026 (ops/reviews/live/does-medicare-pay-for-senior-care.md, check of 879d1b2) to the live guide does-medicare-pay-for-senior-care, GUIDE sentence: CMS GUIDE FAQ 'however, caregivers are still eligible for GUIDE Caregiver Education and Support' (after the respite exclusion) and the eligibility line 'Has not elected the Medicare hospice benefit'. One commit, one reader check; review PR from current main after the caregiver-training PR merges and outside the element's 28-day window",
    "workstream": "search",
@@ -1185,6 +1170,25 @@
    "status": "waiting_on_data",
    "not_before_utc": "2027-01-02T15:00Z",
    "found_utc": "2026-12-05T05:12Z"
+  },
+  {
+   "id": "ACQ-621",
+   "task": "Recommended addition from the reader check of 5 Dec 2026 (ops/reviews/live/illinois-senior-health-insurance-program.md) to the live guide illinois-senior-health-insurance-program: for a parent over 75, without a Medigap policy or past the 45-day birthday window, the IDoA Medicare Choices Guide 2026 p. 12 'Guaranteed Issue Policies from a Guaranteed Issue Company' (the 2026 guaranteed-issue company and its note that some of its plans have underwriting), quoted exactly with its year. One commit, one reader check; review PR from current main after the Birthday Law PR merges and outside the element's 28-day window",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "improve:ship-guaranteed-issue-company-2026",
+   "priority": 2,
+   "evidence": "reader check 5 Dec 2026 of 90c98cc; https://ilaging.illinois.gov/content/dam/soi/en/web/aging/ship/documents/medicare-choices.pdf p. 12 read 5 Dec 2026",
+   "expected_tour_acquisition_value": "a family whose parent missed the window still gets a route, so the guide stays the place they come back to",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "commit with the addition on a review PR, build and suites pass, quotations FOUND, reader check verified",
+   "status": "waiting_on_data",
+   "not_before_utc": "2027-01-02T15:00Z",
+   "found_utc": "2026-12-05T05:13Z"
   }
  ],
  "completed": [
@@ -16496,6 +16500,27 @@
     "ref": "ops/reviews/live/illinois-benefit-access-program.md"
    },
    "done_utc": "2026-12-05T05:12Z"
+  },
+  {
+   "id": "ACQ-619",
+   "task": "Verify the additions to illinois-senior-health-insurance-program (Medigap Birthday Law, Levy SHIP line) on claude/ship-birthday-law-levy",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-senior-health-insurance-program:90c98cc",
+   "priority": 1,
+   "evidence": "commit 90c98cc on claude/ship-birthday-law-levy (ACQ-455)",
+   "expected_tour_acquisition_value": "no sentence ships before a second reader verified it",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-05T05:11Z",
+   "result": "Reader agent with fresh context in cse_014eaiSanxa89bTCZgzyYeRG checked 90c98cc on claude/ship-birthday-law-levy: 15/15 quotations FOUND, 5 cited pages readable; read the IDoA Medicare Choices Guide 2026 pp. 10-12 and the Levy Senior Center page itself. Birthday Law paragraph: wording exact, scope same (Illinois, 65-75, existing Medigap holders, 45 days from birthday, equal or lesser benefits, same issuer or affiliate); Levy SHIP line word for word, 'no hours or wait' holds. 215 ILCS 5/363 not opened (ilga.gov certificate error); stated as the 2026 booklet does. Corrections verified. Recommended addition (guaranteed-issue Medigap company for 2026, booklet p. 12) queued as a follow-up.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-senior-health-insurance-program.md"
+   },
+   "done_utc": "2026-12-05T05:13Z"
   }
  ],
  "blocked": [],
@@ -16506,7 +16531,7 @@
   "picked": "none",
   "why": "Worked: Gmail tour check clean (0); no study opened (987 answered, 149 in 24h added 0 tasks); stopped: study-saturated; resume: 05:00Z package cut"
  },
- "last_verified_action": "ACQ-618 done 2026-12-05T05:12Z: Reader agent with fresh context in cse_014eaiSanxa89bTCZgzyYeRG checked 8152616 on claude/bap-help-applying: 14/14 quotations FOUND, 3 cited pages readable; th…",
+ "last_verified_action": "ACQ-619 done 2026-12-05T05:13Z: Reader agent with fresh context in cse_014eaiSanxa89bTCZgzyYeRG checked 90c98cc on claude/ship-birthday-law-levy: 15/15 quotations FOUND, 5 cited pages readabl…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -17485,7 +17510,8 @@
    "deliverables": [
     "publish_pr:188",
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
-    "verification:ops/reviews/live/illinois-benefit-access-program.md"
+    "verification:ops/reviews/live/illinois-benefit-access-program.md",
+    "verification:ops/reviews/live/illinois-senior-health-insurance-program.md"
    ],
    "current": {
     "what": "ACQ-444",
