@@ -33,27 +33,6 @@
  },
  "queue": [
   {
-   "id": "ACQ-007",
-   "priority": 2,
-   "status": "ready",
-   "workstream": "conversion",
-   "task": "Give families who open the free tour checklist PDF a disclosed route to the Westminster Place tour request; today the PDF is a dead end for the tour step.",
-   "evidence": "Operator metrics 16-17 Nov: 3 of 4 genuine Facebook-origin visitors opened the checklist PDF; 0 started the assessment or reached the tour form. The PDF (main, _dist/downloads/senior-living-tour-checklist.pdf, checked 2026-11-20) has exactly 3 link annotations: the homepage, Medicare Care Compare and IDPH assisted living. None goes to /?tour=form#plan-visit, and nothing printed mentions a tour request, while every guide and the homepage put a disclosed 'Ask about a tour here' line beside the same download. On a phone the PDF opens full-screen, so the most engaged visitors end on a page with no tour step. Sample is tiny; this is a structural gap, not a measured effect.",
-   "why_blocked": "The PDF is owner-approved (check-guides.js 'owner-approved PDF, 2026-11-11') and tools/test_checklist_pdf.py enforces exactly three links with no query string or fragment. There is no HTML source in the repo (Chromium/Skia output), so a visible line means regenerating or editing the page content. Changing an owner-locked asset needs Joseph's yes.",
-   "proposal_for_owner": "Approve one added printed line under the footer disclosure, e.g. 'Touring Westminster Place in Evanston, where the author works? Ask at evanstonseniorcareguide.com', linked to https://evanstonseniorcareguide.com/?tour=form#plan-visit, and relax the test to allow that one link. Then this loop opens a tested review PR (one page, < 200 KB, other links unchanged).",
-   "expected_tour_acquisition_value": "Medium: the checklist is the most-used action by genuine visitors so far and is the asset referral partners (Skokie, Niles proposals) are offered; it is also printed and carried on tours.",
-   "executor": "this loop",
-   "done_when": "PR #86 merged and deployed; then compare tour-form views before and after",
-   "found_utc": "2026-11-20T02:45Z",
-   "owner_answer": {
-    "utc": "2026-11-22T21:24Z",
-    "text": "Joseph approved a review-only change on 22 Nov; his chat session opened review PR #86 (branch claude/checklist-pdf-tour-line), tested, not merged. Never open another PR for it and never queue it for the loop."
-   },
-   "not_before_utc": "2026-12-05T15:00Z",
-   "waiting_for": "a week of tour-form views after the deploy of 28 Nov 21:30Z",
-   "note": "5 Dec 2026: a week of scoreboard rows since the 28 Nov 21:30Z deploy exists; ready for the before/after comparison (cse_014eaiSepAd2utNdhF7wqbY3)"
-  },
-  {
    "id": "ACQ-012",
    "priority": 2,
    "status": "waiting_on_data",
@@ -17186,6 +17165,46 @@
     "ref": "#195"
    },
    "done_utc": "2026-12-05T13:26Z"
+  },
+  {
+   "id": "ACQ-007",
+   "priority": 2,
+   "status": "done",
+   "workstream": "conversion",
+   "task": "Give families who open the free tour checklist PDF a disclosed route to the Westminster Place tour request; today the PDF is a dead end for the tour step.",
+   "evidence": "Operator metrics 16-17 Nov: 3 of 4 genuine Facebook-origin visitors opened the checklist PDF; 0 started the assessment or reached the tour form. The PDF (main, _dist/downloads/senior-living-tour-checklist.pdf, checked 2026-11-20) has exactly 3 link annotations: the homepage, Medicare Care Compare and IDPH assisted living. None goes to /?tour=form#plan-visit, and nothing printed mentions a tour request, while every guide and the homepage put a disclosed 'Ask about a tour here' line beside the same download. On a phone the PDF opens full-screen, so the most engaged visitors end on a page with no tour step. Sample is tiny; this is a structural gap, not a measured effect.",
+   "why_blocked": "The PDF is owner-approved (check-guides.js 'owner-approved PDF, 2026-11-11') and tools/test_checklist_pdf.py enforces exactly three links with no query string or fragment. There is no HTML source in the repo (Chromium/Skia output), so a visible line means regenerating or editing the page content. Changing an owner-locked asset needs Joseph's yes.",
+   "proposal_for_owner": "Approve one added printed line under the footer disclosure, e.g. 'Touring Westminster Place in Evanston, where the author works? Ask at evanstonseniorcareguide.com', linked to https://evanstonseniorcareguide.com/?tour=form#plan-visit, and relax the test to allow that one link. Then this loop opens a tested review PR (one page, < 200 KB, other links unchanged).",
+   "expected_tour_acquisition_value": "Medium: the checklist is the most-used action by genuine visitors so far and is the asset referral partners (Skokie, Niles proposals) are offered; it is also printed and carried on tours.",
+   "executor": "this loop",
+   "done_when": "PR #86 merged and deployed; then compare tour-form views before and after",
+   "found_utc": "2026-11-20T02:45Z",
+   "owner_answer": {
+    "utc": "2026-11-22T21:24Z",
+    "text": "Joseph approved a review-only change on 22 Nov; his chat session opened review PR #86 (branch claude/checklist-pdf-tour-line), tested, not merged. Never open another PR for it and never queue it for the loop."
+   },
+   "not_before_utc": "2026-12-05T15:00Z",
+   "waiting_for": "a week of tour-form views after the deploy of 28 Nov 21:30Z",
+   "note": "5 Dec 2026: a week of scoreboard rows since the 28 Nov 21:30Z deploy exists; ready for the before/after comparison (cse_014eaiSepAd2utNdhF7wqbY3)",
+   "result": "Compared the scoreboard rows before and after the 28 Nov 21:30Z deploy of the checklist PDF tour line (#86 via #91). Measured before (26-28 Nov): 10 genuine visitors, 1 checklist open, 1 tour-form view, 0 tour requests. After (29 Nov-5 Dec 09:00 Chicago): 16 genuine visitors, 1 checklist open, 0 tour-form views, 0 tour requests. Verdict: no measurable effect either way; one checklist open after the deploy is too few to read. Confirmed live today: the PDF carries the printed line 'Want a tour of Westminster Place, where the author works? Ask online.' and the link https://evanstonseniorcareguide.com/?tour=form#plan-visit (4 link annotations). Nothing further to build; the comparison is re-read by the monthly strategy review once checklist opens reach double digits.",
+   "verdicts": [
+    {
+     "target": "checklist PDF tour line",
+     "verdict": "watch",
+     "reopen": "10 or more genuine checklist opens after 28 Nov"
+    }
+   ],
+   "sources": [
+    "ops/cloud.json scoreboard.daily 22 Nov-5 Dec",
+    "https://evanstonseniorcareguide.com/downloads/senior-living-tour-checklist.pdf (read 5 Dec 2026)"
+   ],
+   "lesson": "A single-asset conversion change cannot be read at 1 checklist open a week; measure it only once traffic exists.",
+   "deliverable": {
+    "type": "verdict",
+    "ref": "ops/cloud.json scoreboard.daily"
+   },
+   "done_utc": "2026-12-05T14:59Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -17196,7 +17215,7 @@
   "picked": "none",
   "why": "Worked: rechecked spare-hours routes 30 min after the last session, none had work; stopped: no-worthwhile-work; resume: monitor 14:43Z, rechecks 15:00Z"
  },
- "last_verified_action": "ACQ-645 done 2026-12-05T13:26Z: Opened publish batch PR #195 (claude/publish-batch-20261205-1 from main 396d0e0, head 56e34b0) with home-modifications-stair-lift-ramp-illinois ported from dra…",
+ "last_verified_action": "ACQ-007 done 2026-12-05T14:59Z: Compared the scoreboard rows before and after the 28 Nov 21:30Z deploy of the checklist PDF tour line (#86 via #91). Measured before (26-28 Nov): 10 genuine vi…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -18170,7 +18189,11 @@
   "lock": {
    "holder": "cse_014eaiSepAd2utNdhF7wqbY3",
    "utc": "2026-12-05T14:59Z",
-   "since_utc": "2026-12-05T14:57Z"
+   "since_utc": "2026-12-05T14:57Z",
+   "productive_min": 0,
+   "deliverables": [
+    "verdict:ops/cloud.json scoreboard.daily"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-05T14:58Z"
