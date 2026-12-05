@@ -17538,7 +17538,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSanxa89bTCZgzyYeRG",
-   "utc": "2026-12-05T06:03Z",
+   "utc": "2026-12-05T06:04Z",
    "since_utc": "2026-12-05T04:57Z",
    "productive_min": 1,
    "deliverables": [
@@ -17548,7 +17548,8 @@
     "verification:ops/reviews/live/illinois-senior-health-insurance-program.md",
     "pr:189",
     "pr:190",
-    "pr:191"
+    "pr:191",
+    "project:PJ05 measure"
    ]
   },
   "monitor": {
@@ -42259,7 +42260,7 @@
     "metric": "Checklist opens, assessment starts, tour-form views and tour requests per genuine visitor (scoreboard, recorded since F03).",
     "why": "North star = tour requests; 0 so far. Counts became readable on 27 Nov (F03 act). The conversion rule needs 30 genuine visitors at a step before a change.",
     "plan": "1 Measure: daily funnel per landing page as traffic grows. 2 When a step has 30 visitors: one written hypothesis with evidence. 3 One small review pull request (never the form, consent text or privacy notice). 4 Measure again.",
-    "next_step": "Measure: on or after 5 Dec, sum genuine arrivals by landing page since 26 Nov (beacon era) and the tour-questions/checklist/assessment/tour-form counts; if a landing step has 30+ visitors, write one hypothesis with evidence for the biggest drop; otherwise move not_before by a week.",
+    "next_step": "Next measure on or after 12 Dec: the same sums from 26 Nov; act only when a step has 30 genuine visitors.",
     "kill_when": "Never killed; parked while traffic is too low to measure.",
     "stage": "measure",
     "status": "waiting",
@@ -42271,10 +42272,16 @@
       "run": "cse_014eaiSeLUyuyJkYCTLw4xJi",
       "result": "Funnel 21-27 Nov 2026 (cloud.json scoreboard.daily; 22 Nov row empty, 23-25 Nov tour-path steps null = not separable before F03): 28 genuine visitors (facebook 17, search 3-4, direct/other 8); tour-questions views 6 (23 Nov 3, 24 Nov 2, 26 Nov 1); checklist opens 1 (26 Nov, a Facebook-linked PDF fetch); assessment starts 0; tour-form views 0; tour requests 0. No step but arrival is near 30 visitors: arrivals run ~4/day, so landing-to-tour-section reaches 30 measured (beacon-era, from 26 Nov) around 5 Dec; checklist and later steps will not reach 30 for weeks. Measurement gap found: metrics.per_tag is not written back (all tags 0 while daily notes credit fb posts), so per-landing funnels must come from notes; noted in PJ03's file. No hypothesis or change yet (conversion rule: 30 genuine visitors at the step).",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-05T06:04Z",
+      "run": "cse_014eaiSanxa89bTCZgzyYeRG",
+      "result": "Funnel 26 Nov-4 Dec 2026 (cloud.json scoreboard.daily, Chicago dates; 5 Dec not yet recorded): 26 genuine visitors (facebook 18, search 2, other 6; 26 Nov 8, 1 Dec 10, five days with 0-1); checklist opens 2; assessment starts 1; tour-form views 1 (28 Nov); tour requests 0. No step, arrival included, has reached 30 genuine visitors in the beacon era, so no hypothesis or change under the 30-visitor rule. Note for the measurement: 0 genuine visitors on 2 and 4 Dec although Search Console shows clicks on most days of late Nov; whether search arrivals are being under-counted is for the next monitor to check against Netlify, not a funnel finding.",
+      "stage": "measure"
      }
     ],
-    "not_before_utc": "2026-12-05T06:30Z",
-    "updated_utc": "2026-11-28T00:20Z"
+    "not_before_utc": "2026-12-12T06:30Z",
+    "updated_utc": "2026-12-05T06:04Z"
    },
    {
     "priority": 2,
