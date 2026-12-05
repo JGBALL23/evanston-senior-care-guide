@@ -849,7 +849,7 @@
    "action": "email prepared 5 Dec 2026 (em-1215a, ops/proposals/hppl-social-services.md)",
    "verdict": "ACT",
    "note": "Referrer route (PJ08), not a link list. Lake County: lead with North Shore pages, not only the Evanston who-to-call page. Hold: no draft while 15+ email drafts are ready.",
-   "checked_utc": "2026-12-05T06:30Z"
+   "checked_utc": "2026-12-05T06:07Z"
   },
   {
    "org": "Peck Ritchey, LLC (elder law and guardianship; Northbrook and Lake Forest offices)",
@@ -886,7 +886,7 @@
    "action": "email prepared 5 Dec 2026 (em-1215b, ops/proposals/christ-church-winnetka-care.md)",
    "verdict": "ACT",
    "note": "Clergy/care-team referrer in the Winnetka-Kenilworth buyer segment. Kenilworth Union Church and Winnetka Congregational Church: sites unreachable 4 Dec, watch.",
-   "checked_utc": "2026-12-05T06:30Z"
+   "checked_utc": "2026-12-05T06:07Z"
   },
   {
    "org": "Hearing Loss Association of America, Chicago North Shore Chapter (HLAA-CNS)",
@@ -928,6 +928,20 @@
    "action": "none",
    "verdict": "DROP",
    "note": "Same pattern as Lincolnwood (F732): a directory of local agencies, no listing route for online guides. Wilmette (F764) and Winnetka-Northfield (F769) already dropped."
+  },
+  {
+   "org": "Kenilworth Union Church, Congregational Care (Stephen Ministry, caring conversation partners, Exploring Grief Group)",
+   "fit": "medium",
+   "evidence": "Read 5 Dec 2026 (ACQ-625, curl): kuc.org/get-involved/congregational-care/ and kuc.org/contact/ (general address). Unreachable on 4 Dec (F845 note), answers now.",
+   "urls": [
+    "https://kuc.org/get-involved/congregational-care/",
+    "https://kuc.org/contact/"
+   ],
+   "general_contact": "general info address on the contact page",
+   "action": "email prepared 5 Dec 2026 (em-1215c, ops/proposals/kenilworth-union-care.md)",
+   "verdict": "ACT",
+   "checked_utc": "2026-12-05T06:08Z",
+   "note": "Congregation care-team class, Kenilworth/Winnetka buyer segment. Winnetka Congregational Church: domain still does not resolve 5 Dec, watch."
   }
  ],
  "search": {
@@ -980,7 +994,6 @@
   ]
  },
  "log": [
-  "2026-12-03T05:30Z worker F197: P-EDG-1205-B gains one sourced MOON sentence (CMS fact sheet)",
   "2026-12-03T05:38Z worker F212: followup-north-shore-senior-center.md (em-1130x, unsent) now asks to be considered for NSSC's 'Helpful Websites for Family Members and Caregivers' list, which already lists outside sites",
   "2026-12-03T05:48Z worker F223: P-JAN-MAOEP banked for January 2027 (Medicare Advantage Open Enrollment Period in Medicare's words)",
   "2026-12-03T05:48Z worker F224: email text ready for Evanston Latinos' community resources list (em-1203l)",
@@ -1019,7 +1032,8 @@
   "2026-12-04T11:55Z worker (F830): FOR THE OPERATOR: fb-rp-1130, fb-evsk-1202 and fb-nsh-1203 have no visible-outcome record after 24-96 h and 0 genuine visitors; check each group and record published/pending/declined in state.json (a pending post is not shipped)",
   "2026-12-04T12:05Z worker (F831): new class, Lewy body care partner group (Advocate Memory Center, Northbrook) proposal em-1214a ready for the operator, ops/proposals/advocate-memory-center-lbd-group.md",
   "2026-12-04T12:15Z worker (F832): APDA Illinois Chapter proposal em-1214b ready for the operator (care partner groups in Glenview, Northbrook, Northfield), ops/proposals/apda-illinois-chapter-care-partners.md",
-  "2026-12-05T06:30Z ESCG worker ACQ-623/624: 2 referrer emails prepared for ACT targets (em-1215a library social services, em-1215b congregation care team); ready_stock_hold superseded by the supervisor addendum of 5 Dec (keep 30 unsent ready)."
+  "2026-12-05T06:07Z ESCG worker ACQ-623/624: 2 referrer emails prepared for ACT targets (em-1215a library social services, em-1215b congregation care team); ready_stock_hold superseded by the supervisor addendum of 5 Dec (keep 30 unsent ready).",
+  "2026-12-05T06:08Z ESCG worker ACQ-625: Kenilworth Union Church care team email prepared (em-1215c); 30 unsent ready emails, the supervisor's stock."
  ],
  "ready": [
   {
@@ -2625,7 +2639,7 @@
    "domain_sha256": "c8b7b2df63e2e28a",
    "file": "ops/proposals/hppl-social-services.md",
    "note": "Duplicate check 5 Dec 2026: Gmail in:sent hplibrary.org / 'Highland Park Public Library' none; hash absent from state.json and growth.json. City of Highland Park Senior Services has its own 18 Nov thread (held re-send). Compose in Gmail's own window, never a connector draft.",
-   "created_utc": "2026-12-05T06:30Z"
+   "created_utc": "2026-12-05T06:07Z"
   },
   {
    "type": "email_draft",
@@ -2639,7 +2653,21 @@
    "domain_sha256": "4ef0b0050868921b",
    "file": "ops/proposals/christ-church-winnetka-care.md",
    "note": "Duplicate check 5 Dec 2026: Gmail in:sent christchurchwinnetka / 'Christ Church' none; hash absent from state.json and growth.json. Compose in Gmail's own window, never a connector draft.",
-   "created_utc": "2026-12-05T06:30Z"
+   "created_utc": "2026-12-05T06:07Z"
+  },
+  {
+   "type": "email_draft",
+   "for": "operator",
+   "project": "PJ08",
+   "source": "ACQ-625",
+   "org": "Kenilworth Union Church, Congregational Care (general address on its contact page)",
+   "status": "ready",
+   "tag": "em-1215c",
+   "not_before_utc": "2026-12-16T14:00Z",
+   "domain_sha256": "d5b626fb791e78e9",
+   "file": "ops/proposals/kenilworth-union-care.md",
+   "note": "Duplicate check 5 Dec 2026: Gmail in:sent kuc.org / Kenilworth none; hash absent from state.json and growth.json. Space from em-1215b (co-hosted grief group). Compose in Gmail's own window, never a connector draft.",
+   "created_utc": "2026-12-05T06:08Z"
   }
  ]
 }

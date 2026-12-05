@@ -16616,6 +16616,36 @@
    ],
    "done_utc": "2026-12-05T06:07Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-625",
+   "task": "Prepare one referrer email (proposal file and growth.json email_draft, status ready) for Kenilworth Union Church congregational care (Stephen Ministry, caring conversation partners, Exploring Grief group), whose site was unreachable on 4 Dec and answers again; general address on its contact page.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "plan",
+   "key": "partnerships:kenilworth-union-care-offer",
+   "evidence": "kuc.org/get-involved/congregational-care/ and kuc.org/contact/ read 5 Dec 2026 (HTTP 200): care for members and community grieving or facing a major life event, weekly caring conversation partners, Stephen Ministry; general info address on the contact page. growth.json orgs note (Christ Church, F845): Kenilworth Union Church site unreachable 4 Dec, watch. Gmail in:sent kuc.org/Kenilworth: none. Supervisor addendum 5 Dec: keep 30 unsent ready emails (29 ready).",
+   "expected_tour_acquisition_value": "A Kenilworth care team meets North Shore families at grief and life-transition moments, including a parent's move; measured by replies and em- tagged visits.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "ops/proposals/kenilworth-union-care.md with pages read, duplicate check, tag and text; growth.json email_draft ready and an orgs entry with verdict ACT.",
+   "score": 9.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-05T06:08Z",
+   "result": "Prepared em-1215c for Kenilworth Union Church Congregational Care (site unreachable 4 Dec, answers 5 Dec): care page and contact page read (caring conversation partners, Stephen Ministry, grief group; general info address). Offers home-care-or-assisted-living-illinois and the senior-living planner PDF (both 200 with tag). Gmail in:sent and file duplicate checks clear. 122-word email with disclosure in ops/proposals/kenilworth-union-care.md; growth.json email_draft ready (not before 16 Dec 14:00Z) and orgs entry ACT. Ready unsent email stock now 30, the supervisor's target.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/kenilworth-union-care.md"
+   },
+   "sources": [
+    "https://kuc.org/get-involved/congregational-care/",
+    "https://kuc.org/contact/"
+   ],
+   "done_utc": "2026-12-05T06:08Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -16626,7 +16656,7 @@
   "picked": "ACQ-616 done, ACQ-423 done (#189), ACQ-440 done (#190), ACQ-455 done (#191), ACQ-617 done, ACQ-618 done, ACQ-619 done, ACQ-444 blocked, ACQ-622 blocked, ACQ-620 queued, ACQ-621 queued",
   "why": "Worked: package 5 Dec #188 cut and re-cut (10 PRs); 3 reader-verified live-guide PRs #189-191; ACQ-444 and listings blocked for supervisor. stopped: no-worthwhile-work; resume: 06:57Z draft-review sweep"
  },
- "last_verified_action": "ACQ-624 done 2026-12-05T06:07Z: Prepared em-1215b for Christ Church Winnetka's pastoral care and caring ministries (ACT, F845): page re-read 5 Dec 2026 (meals, rides, lay ministers visiting t…",
+ "last_verified_action": "ACQ-625 done 2026-12-05T06:08Z: Prepared em-1215c for Kenilworth Union Church Congregational Care (site unreachable 4 Dec, answers 5 Dec): care page and contact page read (caring conversation…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -17599,12 +17629,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbqSvMA4o1XzET1Mby",
-   "utc": "2026-12-05T06:07Z",
+   "utc": "2026-12-05T06:08Z",
    "since_utc": "2026-12-05T06:05Z",
-   "productive_min": 3,
+   "productive_min": 4,
    "deliverables": [
     "email_draft:ops/proposals/hppl-social-services.md",
-    "email_draft:ops/proposals/christ-church-winnetka-care.md"
+    "email_draft:ops/proposals/christ-church-winnetka-care.md",
+    "email_draft:ops/proposals/kenilworth-union-care.md"
    ]
   },
   "monitor": {
@@ -23040,8 +23071,8 @@
     "open_prs": [],
     "owner_open": 8,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-05T06:06Z",
-    "last_plan_result": "5 Dec 2026: read growth.json orgs (3 ACT: SUAA shipped; Highland Park Public Library Social Services and Christ Church Winnetka care ministries ACT with no draft, held only by ready_stock_hold) and the supervisor addendum of 5 Dec (keep 30 unsent ready emails; 27 ready). Both ACT targets passed; no…"
+    "last_planned_utc": "2026-12-05T06:08Z",
+    "last_plan_result": "5 Dec 2026 second pass: Kenilworth Union Church (watch on 4 Dec, site unreachable) answers again; congregational care and contact pages read, general address published; passed. Winnetka Congregational Church domain still does not resolve (watch kept)."
    }
   ],
   "outcomes": [
@@ -23227,6 +23258,7 @@
    }
   ],
   "log": [
+   "2026-12-05T06:08Z partnerships +1: 5 Dec 2026 second pass: Kenilworth Union Church (watch on 4 Dec, site unreachable) answers again; congregational care and contact pages read, general address p…",
    "2026-12-05T06:06Z partnerships +2: 5 Dec 2026: read growth.json orgs (3 ACT: SUAA shipped; Highland Park Public Library Social Services and Christ Church Winnetka care ministries ACT with no dra…",
    "2026-12-05T06:06Z build +0: 5 Dec 2026 06:1xZ: evidence unchanged since the 4 Dec 18:17Z pass: newest Search Console read still 2 Dec (Make), DEMAND.md Open holds two topics (couples, ilg…",
    "2026-12-04T19:34Z publish +0: 4 Dec 2026: compared all 43 ops/reviews packets marked publish-ready with main (build-guides.py at clone of 209f38e) and batch #187 (head afe0627, open, mergea…",
@@ -23265,8 +23297,7 @@
    "2026-11-30T20:57Z publish +0: Read 30 Nov 2026: open PRs via gh api. Every publish-ready page is in open batch #120 (adult-day-care, mergeable clean); the five pages of #110 are on main (me…",
    "2026-11-30T18:12Z build +0: Build lane planned 30 Nov 2026 (third pass of the Chicago day). Evidence read this session: the Make Search Console read of 25 Nov (period 26 Oct to 22 Nov; al…",
    "2026-11-30T09:35Z demand +0: Demand lane planned 30 Nov 2026: DEMAND.md Open on drafts now holds 3 topics (rate increase after a care-level reassessment, adult day services, paid family ca…",
-   "2026-11-30T09:19Z publish +0: Read 30 Nov 2026: drafts f8cab78 vs main; the 5 drafts-only guide pages (dementia-evaluation-parent-illinois, illinois-nursing-home-bed-hold-hospitalization, l…",
-   "2026-11-30T06:38Z build +0: Second pass of 30 Nov 2026, same evidence as the 06:16Z pass (which added ACQ-302, now built, verified and in package #114). The Chicago day's new-page budget …"
+   "2026-11-30T09:19Z publish +0: Read 30 Nov 2026: drafts f8cab78 vs main; the 5 drafts-only guide pages (dementia-evaluation-parent-illinois, illinois-nursing-home-bed-hold-hospitalization, l…"
   ],
   "budget_hours_per_day": 18,
   "budget_hours_per_week": 0,
