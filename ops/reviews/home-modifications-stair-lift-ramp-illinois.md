@@ -39,3 +39,5 @@ None.
 
 Quotations checked: 14. Claims scope-checked: 20. Scope defects: 2. Corrections required: 3.
 Verdict: publish-ready after corrections
+
+Corrections applied: drafts b812ad1, 2026-12-05, cse_014eaiSeWL4uzTSv9cZ2dZbm
