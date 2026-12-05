@@ -178,6 +178,8 @@ SRC = {
                'https://hfs.illinois.gov/medicalproviders/notices/notice.prn251126a.html'),
     "hfs_slp_rates": ('Illinois HFS — Supportive Living reimbursement',
                       'https://hfs.illinois.gov/medicalproviders/medicaidreimbursement/supportivelivinging.html'),
+    "idph_llcs_lookup": ('Illinois Department of Public Health \u2014 Facility Lookup (Assisted Living/Shared Housing Establishment), read 5 Dec 2026',
+                         'https://llcs.dph.illinois.gov/s/facility-lookup'),
     "idph_al_div": ('Illinois Department of Public Health \u2014 Assisted Living',
                     'https://dph.illinois.gov/topics-services/health-care-regulation/assisted-living.html'),
     # 2026-11-06, the independent-living guide's Evanston section. Each page
@@ -15135,6 +15137,89 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "licensed-assisted-living-evanston-idph-list",
+        "reviewed": "2026-12-05",
+        "bridge": ("A license tells you a community may operate. It cannot tell you "
+                   "whether its level of care is the one your parent needs."),
+        "title": "Licensed Assisted Living in Evanston, IL: The State's List",
+        "h1": "Which assisted living establishments does Illinois license in Evanston?",
+        "desc": ("The four assisted living and shared housing establishments "
+                 "IDPH's licensing lookup lists in Evanston, read 5 Dec 2026, with "
+                 "the same official facts for each."),
+        "intent": "assisted living evanston il list / licensed assisted living evanston",
+        "answer": ("<strong>Four.</strong> On 5 December 2026 the Illinois Department "
+                   "of Public Health&rsquo;s licensing lookup listed four Assisted "
+                   "Living/Shared Housing Establishments with an Evanston address: "
+                   "Highlands at Westminster Place, Mather Evanston (The), Three Crowns "
+                   "Park and Trulee Evanston. They are listed below in alphabetical "
+                   "order with the same facts from the state&rsquo;s record for each. "
+                   "This page does not rank, rate or recommend any of them, and the "
+                   "lookup itself is always the current record."),
+        "sources": srcs("idph_al_div", "idph_llcs_lookup", "idph_alz_plan", "hfs_slf"),
+        "body": [
+            ("The four establishments on the state&rsquo;s record", [
+                "<p>Read from IDPH&rsquo;s Facility Lookup, facility type Assisted "
+                "Living/Shared Housing Establishment, on 5 December 2026. Alphabetical "
+                "by the name on the record. Each row gives the same fields.</p>",
+                "<ul class=\"res__list\">"
+                + '<li><strong>Highlands at Westminster Place</strong> (the author of this guide works at Westminster Place; see the note below the list)<br>3131 Simpson Street, Evanston, IL 60201<br>Licensee on the record: Presbyterian Homes<br>License expires: April 9, 2027<br>Units on the record: 85 permanent<br>Alzheimer&rsquo;s Special Care Program on the record: No<br>Most recent annual licensure survey: June 5, 2025</li><li><strong>Mather Evanston (The)</strong><br>425 Davis St, Evanston, IL 60201<br>Licensee on the record: The Mather Evanston<br>License expires: July 21, 2027<br>Units on the record: 10 permanent; 12 Alzheimer&rsquo;s<br>Alzheimer&rsquo;s Special Care Program on the record: Yes<br>Most recent annual licensure survey: July 28, 2026</li><li><strong>Three Crowns Park</strong><br>2323 McDaniel, Evanston, IL 60201<br>Licensee on the record: Three Crowns Park<br>License expires: March 10, 2027<br>Units on the record: 18 Alzheimer&rsquo;s<br>Alzheimer&rsquo;s Special Care Program on the record: Yes<br>Most recent annual licensure survey: April 7, 2026</li><li><strong>Trulee Evanston</strong><br>1815 Norwood Court, Evanston, IL 60201<br>Licensee on the record: Evanston Opco 1 LLC<br>License expires: February 28, 2027<br>Units on the record: 0 permanent; 127 floating; 33 Alzheimer&rsquo;s; 0 independent<br>Alzheimer&rsquo;s Special Care Program on the record: Yes<br>Most recent annual licensure survey: February 4, 2026</li>' +
+                "</ul>",
+                "<p><strong>A note on Westminster Place.</strong> This guide is "
+                "independently developed by an employee of Westminster Place. It is "
+                "not an official Westminster Place website, and I receive no "
+                "referral fees from Westminster Place. Highlands at Westminster Place "
+                "is listed here like the others: the state&rsquo;s record, nothing "
+                "more.</p>",
+            ]),
+            ("What the record shows, and what it does not", [
+                "<p>The units line uses the field names on IDPH&rsquo;s record "
+                "(permanent, floating, Alzheimer&rsquo;s and independent units) and "
+                "the numbers as the record gives them; where the record leaves a "
+                "field empty, it is left out here. This guide could not find an "
+                "explanation of those field names on IDPH&rsquo;s pages, so it does "
+                "not interpret them: ask the community what its units mean for your "
+                "parent.</p>",
+                "<p>The lookup has one facility type for assisted living and shared "
+                "housing, and these records do not say which of the two an "
+                "establishment is. Memory care is not a separate license: the record "
+                "says whether an establishment has an Alzheimer&rsquo;s Special Care "
+                "Program. For what Illinois requires of dementia care in assisted "
+                "living, see "
+                '<a href="/guides/illinois-memory-care-assisted-living/">memory care '
+                "in Illinois assisted living</a>.</p>",
+                "<p>Who pays: IDPH&rsquo;s Alzheimer&rsquo;s plan says of this "
+                "licensing program: &ldquo;This is a state licensure program with no "
+                "federal oversight, as the residents in both assisted living and memory "
+                "care areas are private pay through an establishment contract.&rdquo; "
+                "Illinois Medicaid&rsquo;s route to assisted-living-style care is a "
+                "separate program, the "
+                '<a href="/guides/illinois-supportive-living-program/">Supportive '
+                "Living Program</a>.</p>",
+                "<p>IDPH says it began licensing these establishments in July 2002 and "
+                "that all establishments are required to submit an annual renewal "
+                "application. A license date can change after this page was read, "
+                "so check the lookup before you rely on one.</p>",
+            ]),
+            ("How to read each record yourself", [
+                "<p>Open IDPH&rsquo;s "
+                '<a href="https://llcs.dph.illinois.gov/s/facility-lookup">Facility '
+                "Lookup</a>, choose the facility type Assisted Living/Shared Housing "
+                "Establishment, and open the establishment&rsquo;s record: it has tabs "
+                "for the facility, its license and its surveys, where the survey "
+                "reports are. For how to read what the state found, see "
+                '<a href="/guides/check-illinois-inspection-records/">how to check an '
+                "Illinois care community&rsquo;s inspection record</a>, and if "
+                "something goes wrong after a move, "
+                '<a href="/guides/illinois-care-facility-complaint/">how to report a '
+                "problem at an Illinois care facility</a>.</p>",
+                "<p>Prices are not on the state&rsquo;s record and are not on this "
+                "page. For what assisted living costs in this area, see "
+                '<a href="/guides/assisted-living-cost-illinois/">what assisted '
+                "living costs in Evanston and Illinois</a>.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -15406,10 +15491,13 @@ RELATED = {
         "illinois-nursing-home-responsible-party"],
     # 2026-11-30: the care cost calculator replaces the Medicare guide here
     # (the Medicare guide is still named from other guides).
+    # 5 Dec 2026 (ESCG worker ACQ-444): the state's list of licensed
+    # Evanston establishments replaces the quote checklist here (the
+    # checklist keeps 5 inbound).
     "assisted-living-cost-illinois": [
         "senior-care-cost-calculator",
         "independent-living-evanston",
-        "assisted-living-quote-checklist-illinois"],
+        "licensed-assisted-living-evanston-idph-list"],
     # 5 Dec 2026 (ESCG worker ACQ-636): the dental guide, named from this
     # guide (replacing medicare-guide-model-dementia-care, which keeps 4
     # inbound) and from the Extra Help guide (replacing
@@ -15427,7 +15515,10 @@ RELATED = {
         "illinois-assisted-living-involuntary-move-out",
         # 2026-12-03 (ESCG worker, ACQ-393): the move-in steps guide replaces
         # the memory care guide here (memory care keeps 5 inbound).
-        "how-long-to-move-into-assisted-living-illinois"],
+        # 5 Dec 2026 (ESCG worker ACQ-444): the state's list of licensed
+        # Evanston establishments replaces the move-in steps guide here (that
+        # guide keeps 2 inbound).
+        "licensed-assisted-living-evanston-idph-list"],
     "levels-of-senior-care-explained": [
         "independent-living-evanston",
         # 2026-12-03 (ESCG worker, ACQ-393): the move-in steps guide replaces
@@ -15747,6 +15838,10 @@ RELATED = {
         "medicare-durable-medical-equipment-coverage",
         "parent-keeps-falling-at-home-illinois",
         "illinois-community-care-program"],
+    "licensed-assisted-living-evanston-idph-list": [
+        "check-illinois-inspection-records",
+        "illinois-memory-care-assisted-living",
+        "assisted-living-cost-illinois"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -16485,6 +16580,11 @@ CARDS = {
         "Medicare's own rules say no to grab bars and stair lifts. What a Medicare Advantage "
         "plan may cover, what the VA's HISA grant pays, and where to ask in "
         "Illinois."),
+    "licensed-assisted-living-evanston-idph-list": (
+        "Checking a community",
+        "Which assisted living is licensed in Evanston?",
+        "The four establishments IDPH's licensing lookup lists in Evanston, "
+        "alphabetical, with the same official facts for each."),
 }
 
 
