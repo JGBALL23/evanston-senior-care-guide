@@ -18234,13 +18234,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScVC3zwSuzFoaQdL9p",
-   "utc": "2026-12-05T19:00Z",
+   "utc": "2026-12-05T19:01Z",
    "since_utc": "2026-12-05T18:57Z",
-   "productive_min": 3,
-   "current": {
-    "what": "plan:build",
-    "since_utc": "2026-12-05T19:00Z"
-   }
+   "productive_min": 4,
+   "deliverables": [
+    "discovery:objectives no project"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-05T14:58Z"
@@ -42876,10 +42875,10 @@
    "about": "PROJECT DISCOVERY since 2026-11-28T16:30Z, on Joseph's words of 28 Nov 2026: \"When all frontier questions are exhausted and existing projects are waiting, there is no guaranteed independent project-discovery assignment. Implement a bounded, evidence-based discovery assignment that remains eligible independently of existing project and lane cooldowns, within our usage reserve.\" The helper holds the lenses (PD_LENSES in ops/loopctl.py: objectives, intermediaries, search-demand, local-intent, visitors, calendar, assets, benchmarks) and the method (status prints both under project_discovery when the assignment is due). Eligible when a lens is due, no project step is due, no frontier question is open and the usage reserve has room; it looks at no lane, cooldown or owner limit. Bounds: one lens per cadence (7, 14 or 28 days: how often that evidence changes; the search lens also as soon as a newer Search Console read is recorded), one assignment per session, and a failed project reopens one lens for its replacement. state and log are written by project-discover only. SINCE 2026-11-30 the lenses are listed in planner/project_discovery/lenses: the eight of the helper, word for word, plus a ninth, 'channels' (ways of reaching families that are not a Facebook group post, a referral email or a guide page), on Joseph's words of 29 Nov 2026: \"there are still ways and you have the power to look up any strategy\". A list here replaces the helper's own list, so a new helper release that changes its lenses must be copied into this list.",
    "state": {
     "objectives": {
-     "last_utc": "2026-11-28T17:45Z",
-     "run": "cse_014eaiSciSmPDNJW5sH6Zuua",
-     "project": "PJ06",
-     "result": "Read 28 Nov 2026: strategy Q1 objectives vs planner/projects PJ01-PJ05 (Q1-1 PJ05, Q1-3 PJ01 + ladder angle, Q1-4 PJ02/PJ03, Q1-6 #94, Q1-7 all); Q1-2 local intent and Q1-5 listings have no project. Make SC read 25 Nov: 1 Evanston query (5 impr, pos 78), /assisted-living-evanston/ absent from pages. Autocomplete 28 Nov: memory care / nursing home / senior housing + evanston il. SERP 'memory care Evanston IL': directories only plus cityofevanston.org Dementia Friendly Evanston Resources (allowed host; lists outside LTC links). Candidates: (A) Evanston memory-care page, then listing on the City…",
+     "last_utc": "2026-12-05T19:01Z",
+     "run": "cse_014eaiScVC3zwSuzFoaQdL9p",
+     "project": null,
+     "result": "Lens objectives, 5 Dec 2026. No new project today. Read this session: strategy quarters Q1 objectives Q1-1 to Q1-7 with their 1 Dec statuses; planner/projects PJ01-PJ11 with next steps; project_discovery.recent (search-demand 2 Dec, channels 30 Nov, benchmarks 28 Nov) and the 28 Nov objectives result (which created PJ06); ops/cloud.json scoreboard daily rows 26 Nov-5 Dec (genuine visitors 8,1,1,5,0,10,0,1,0,0; tour requests 0) and totals (11 referral emails, 0 org replies, 0 placements); Make Search Console read of 2 Dec (period 2-29 Nov: 2461 impressions, 8 clicks; only local query with 3+ i…",
      "marker": null
     },
     "intermediaries": {
@@ -42940,6 +42939,14 @@
     }
    },
    "log": [
+    {
+     "utc": "2026-12-05T19:01Z",
+     "run": "cse_014eaiScVC3zwSuzFoaQdL9p",
+     "lens": "objectives",
+     "added": 0,
+     "project": null,
+     "result": "Lens objectives, 5 Dec 2026. No new project today. Read this session: strategy quarters Q1 objectives Q1-1 to Q1-7 with their 1 Dec statuses; planner/projects PJ01-PJ11 with next steps; project_discovery.recent (search-demand 2 Dec, channels 30 Nov, benchmarks 28 Nov) and the 28 Nov objectives result (which created PJ06); ops/cloud.json scoreboard daily rows 26 Nov-5 Dec (genuine visitors 8,1,1,5,0,10,0,1,0,0; tour requests 0) and totals (11 referral emails, 0 org replies, 0 placements); Make Search Console read of 2 Dec (period 2-29 Nov: 2461 impressions, 8 clicks; only local query with 3+ impressions 'assisted living cost evanston il' 14 at 74.2); ops/research/local-intent-search-2026-12-03.md and page-one-local-searches-2026-12-03.md; main@396d0e0 guide pages (author line 'Written by Joseph Gonzales...', 'reviewed 5 December 2026', link to /sourcing/ on every guide; PR #94 merged 28 Nov). Objective to project map: Q1-1 PJ05; Q1-2 PJ06 (+P2); Q1-3 PJ01 + page-ladder angle; Q1-4 PJ02, PJ03, PJ11, PJ09; Q1-5 PJ07, PJ08, ACQ-622 listings; Q1-6 #94 live (sourcing page, author and reviewed lines); Q1-7 all. Every objective has a live project or live elements. Candidates: (1) Q1-6 trust: its 1 Dec status 'no trust elements recorded as live' is stale: the sourcing page, author line and reviewed date are live on every guide; what remains is a status update for the monthly review, not a project. (2) Q1-2 towns: the town research report is still unwritten, but the 2 Dec read shows no Skokie, Wilmette or North Shore query with 3+ impressions and the 3 Dec page-one research found only directories; a town page project now would rest on no measured demand; PJ06's measurement read (period ending on or after 13 Dec) is the evidence that decides the next local page. (3) Q1-4 reach: visitors fell to 0-1 a day since 2 Dec, but every channel with evidence is already a project (PJ03/PJ11 Facebook, PJ02 press, PJ08 referrers) and the channels lens of 30 Nov found no further one; a new project would repeat them. Why none: no objective lacks a project; the weak results are measurement waits (Make read ~9 Dec, PJ08 after 7 Dec, PJ05 12 Dec), not missing projects."
+    },
     {
      "utc": "2026-12-02T23:59Z",
      "run": "cse_014eaiSefhcnKu5jfAwCB111",
