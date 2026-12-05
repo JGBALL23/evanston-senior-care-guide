@@ -80,3 +80,5 @@ Commit 3620ceb (branch drafts), read 5 December 2026 at /tmp/reader-parent-heari
 Reopened: the January 1, 2025 coverage-mandate sentence states the law as covering "all individuals, regardless of age" without the source's asterisked limit (only individual or group accident and health policies or managed care plans; some plans exempt; the page is silent on Medicare, Medicare Advantage and Medigap). Use the corrected sentence above.
 
 Reader: agent in cse_014eaiSbxiynXPEXXNuFJKd7
+
+Corrections applied: drafts 28f5bd0, 2026-12-05, cse_014eaiSbxiynXPEXXNuFJKd7 (reopened 2025 mandate sentence; 10-10EZ enrolment routes)
