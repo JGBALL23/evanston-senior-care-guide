@@ -9935,7 +9935,11 @@ GUIDES = [
                 "schedules the work directly. In the City&rsquo;s words, "
                 "&ldquo;This is a free service and there should be no exchange "
                 "of money and/or goods.&rdquo; The City&rsquo;s page asks for "
-                "volunteers for the winter 2025-26 season.</p>"
+                "volunteers for the winter 2025-26 season. If your parent "
+                "rents, the same page notes that &ldquo;landlords may not use "
+                "the snow shoveling program as a way of circumventing City "
+                "requirements regarding snow removal on rental "
+                "properties.&rdquo;</p>"
             ]),
             ("Help for you, the caregiver", [
                 "<p>The Illinois Department on Aging says there is a Caregiver "
