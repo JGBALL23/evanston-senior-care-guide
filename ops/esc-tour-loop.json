@@ -16651,10 +16651,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-05T06:12Z",
+  "utc": "2026-12-05T06:42Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none (no ready tasks)",
-  "why": "Nothing new since the 06:09Z close: Gmail tour check 0; stopped: no-worthwhile-work; resume: planner 06:44Z, draft-review sweep 07:27Z"
+  "picked": "none",
+  "why": "Worked: distribution planned +0 (post stock full through 16 Dec); stopped: no-worthwhile-work; resume: draft-review sweep 07:27Z"
  },
  "last_verified_action": "ACQ-625 done 2026-12-05T06:08Z: Prepared em-1215c for Kenilworth Union Church Congregational Care (site unreachable 4 Dec, answers 5 Dec): care page and contact page read (caring conversation…",
  "last_stop": {
@@ -17628,18 +17628,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdDXW2rVKgRmt7jP2X",
-   "utc": "2026-12-05T06:42Z",
-   "since_utc": "2026-12-05T06:42Z",
-   "current": {
-    "what": "plan:distribution",
-    "since_utc": "2026-12-05T06:42Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-05T02:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdDXW2rVKgRmt7jP2X",
+    "start_utc": "2026-12-05T06:42Z",
+    "end_utc": "2026-12-05T06:42Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: distribution planned +0 (post stock full through 16 Dec); stopped: no-worthwhile-work; resume: draft-review sweep 07:27Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 30,
+    "next_due_utc": "2026-12-05T07:27Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 9.2,
+    "budget_used_hours_7d": 15.8,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "distribution planned +0 (21 post texts ready, 14 banked, cap 7/7d); build, publish, demand, search, technical, conversion, partnerships cooling (publish to 07:34Z, demand to 08:26Z, search to 09:18Z, technical 17:38Z, build 18:06Z, conversion 6 Dec 06:59Z, partnerships 8 Dec); sweep none due (draft-review 07:27Z, demand-questions 08:10Z); frontier not due (149 answered in 24h, none open); projects none due; project discovery not due; fallback resting until 6 Dec 00:35Z; package cut done today; monitor next 14:43Z; Search Console read of 2 Dec already recorded; event waits checked (PR #183 still open; host questions with owner); partner email stock at 30 (ready_stock_hold)",
+    "resume_when": "sweep angle draft-review at 2026-12-05T07:27Z, then demand-questions 08:10Z, ACQ-600 11:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 56,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdKxCbnr2kdEoE2e5m",
     "start_utc": "2026-12-05T06:12Z",
@@ -22587,79 +22632,19 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbp7ok2f66vpxhXNvZ",
-    "start_utc": "2026-12-03T20:49Z",
-    "end_utc": "2026-12-03T20:55Z",
-    "launch": "completion of cse_014eaiSdbX5hV6nhVdpEYTtT",
-    "outcome": "Worked: 4 study questions answered (F526 drop, F528 drop, F529 act +ACQ-527, F530 drop), 10 new study questions added; stopped: time (early close by this session); resume: next session takes F527/F531-F535",
-    "done": 0,
-    "changed": 6,
-    "tasks": "ACQ-527 added (waiting_on_data until 31 Dec)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-04T00:03Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 11.6,
-    "budget_used_hours_7d": 22.2,
-    "productive_min": 5,
-    "deliverables": [],
-    "stop_reason": "time",
-    "considered": "No ready task; package cut done today (next 4 Dec 05:00Z); monitor not due (next 04:44Z); sweep channel-yield cooling until 4 Dec 00:03Z; 6 tasks waiting on Joseph's host decisions (ACQ-396/484/513/516/517/520). Frontier list was empty: added F526-F535. Answered F526 (Evanston Lions/Kiwanis: no speaker route, drop), F529 (driving guide lacks rides link: act, ACQ-527 queued for after its 28-day window), F530 (Hormozi Money Models: monetization not reach, drop), F528 (synagogue caring committees: member help only, drop). This session closed early by its own choice, not at the session deadline; F527 and F531-F535 are open and due for the next session.",
-    "resume_when": "Next session at Make's next check: open study questions F527, F531-F535; then 4 Dec 00:03Z sweep channel-yield, 04:44Z monitor, 05:00Z package cut",
-    "sweep_due_left": [],
-    "sessions_24h": 28,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 4,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 1,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f528",
-      "frontier-f530",
-      "frontier-f529",
-      "frontier-f526"
-     ],
-     "open_left": 6
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "frontier questions: 6",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-05T06:12Z",
+   "written_utc": "2026-12-05T06:42Z",
    "eligible_now": 0,
    "next_due": [
     {
-     "utc": "2026-12-05T06:44Z",
-     "what": "planner cooldown ends"
-    },
-    {
      "utc": "2026-12-05T07:27Z",
      "what": "sweep angle draft-review"
+    },
+    {
+     "utc": "2026-12-05T07:34Z",
+     "what": "planner cooldown ends"
     },
     {
      "utc": "2026-12-05T08:10Z",
@@ -43454,5 +43439,5 @@
    ]
   }
  },
- "next_discovery": "Next due: distribution lane plannable 06:44Z, sweep draft-review 07:27Z, demand-questions 08:10Z, ACQ-600 at 11:00Z. Partner email stock at 30 ready (em-1215a-c added 5 Dec). Waiting on Joseph/supervisor: citation-host decisions (ACQ-513/516/517/520), PR #183 (ACQ-598), a public contact address for listings (ACQ-622)."
+ "next_discovery": "Next: sweep draft-review 07:27Z, demand-questions 08:10Z, ACQ-600 11:00Z, monitor 14:43Z; backlog discovery rests until 6 Dec 00:35Z. Waiting on Joseph: package #188 and decision A (fallback phone number), host questions ACQ-396/513/516/517/520."
 }
