@@ -1310,9 +1310,9 @@ GUIDES = [
                "care; it does not decide it."),
         "title": "Does Medicare Pay for Assisted Living or a Nursing Home in Illinois?",
         "h1": "Does Medicare pay for assisted living or nursing home care in Illinois?",
-        "desc": ("Medicare pays $0 toward assisted living in Illinois. On Medicaid, "
-                 "the state's Supportive Living Program can pay for care, not room and "
-                 "board. Nursing homes too."),
+        "desc": ("Medicare pays $0 for assisted living in Illinois. On Medicaid, "
+                 "Supportive Living can pay for care, not room and board; Medicaid may "
+                 "also pay a nursing home."),
         "intent": "coverage question",
         "answer": ("<strong>Medicare pays $0 toward assisted living</strong>, and it "
                    "does not pay for <strong>long-term custodial</strong> nursing home "
