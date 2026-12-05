@@ -17191,10 +17191,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-05T13:26Z",
+  "utc": "2026-12-05T13:42Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-642 done (review packet), ACQ-643 done (drafts b812ad1), ACQ-644 done (verified), ACQ-645 done (PR #195), ACQ-646 done (verified 1cccaae)",
-  "why": "Worked: reviewed, corrected and reader-verified the new home-modifications guide (2 scope defects fixed), opened publish batch PR #195; stopped: no-worthwhile-work; resume: monitor 14:43Z"
+  "picked": "none",
+  "why": "Worked: rechecked spare-hours routes 15 min after the last session, none had work; stopped: no-worthwhile-work; resume: monitor 14:43Z, rechecks 15:00Z"
  },
  "last_verified_action": "ACQ-645 done 2026-12-05T13:26Z: Opened publish batch PR #195 (claude/publish-batch-20261205-1 from main 396d0e0, head 56e34b0) with home-modifications-stair-lift-ramp-illinois ported from dra…",
  "last_stop": {
@@ -18168,14 +18168,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdbSNMzFGnc2zJqRc1",
-   "utc": "2026-12-05T13:42Z",
-   "since_utc": "2026-12-05T13:42Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-05T02:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdbSNMzFGnc2zJqRc1",
+    "start_utc": "2026-12-05T13:42Z",
+    "end_utc": "2026-12-05T13:42Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: rechecked spare-hours routes 15 min after the last session, none had work; stopped: no-worthwhile-work; resume: monitor 14:43Z, rechecks 15:00Z",
+    "done": 0,
+    "changed": 0,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 31,
+    "next_due_utc": "2026-12-05T14:43Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.8,
+    "budget_used_hours_7d": 14.5,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "No ready task, project step, plan, sweep, frontier question, project-discovery lens, monitor (14:43Z) or package cut (5 Dec cut done) due. GSC read of 2 Dec 20:11Z in the payload already recorded (no commit). Partners: 30 unsent ready emails in growth.json (target met). Listings: 2-1-1 form waits on PR #192 being live (#192-#195 open, clean, for the 6 Dec package). Local pages: drafts unchanged since the previous session reviewed the 5 Dec guide; no evidenced local topic newly due. Backlog discovery resting until 6 Dec 00:35Z. Event waits ACQ-396/484/513/516/517/520/622 unchanged.",
+    "resume_when": "monitor at 14:43Z; rechecks ACQ-007/076/510/511/526 at 15:00Z; package cut 6 Dec 05:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 35,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeWL4uzTSv9cZ2dZbm",
     "start_utc": "2026-12-05T13:12Z",
@@ -22971,89 +23020,10 @@
      "frontier questions: 3"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeA2RgjKDakMkVF11M",
-    "start_utc": "2026-12-04T02:15Z",
-    "end_utc": "2026-12-04T02:40Z",
-    "launch": "completion of cse_014eaiSc5qcdHE5QZDf6kc12",
-    "outcome": "Worked: six studies F610-F615 (3 act, 3 watch); 4 orphaned corrected re-sends queued for the operator; PR #175 independent-living stay-home comparison, reader-verified; stopped: no-worthwhile-work; resume: next session at once",
-    "done": 2,
-    "changed": 9,
-    "tasks": "ACQ-583 done (PR #175), ACQ-584 done (verified after three reader rounds)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-04T04:44Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 12.9,
-    "budget_used_hours_7d": 23.4,
-    "productive_min": 14,
-    "deliverables": [
-     "verification:ops/reviews/live/independent-living-evanston.md; PR #175 at 59ff01b",
-     "pr:#175"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Frontier F610-F615 answered (F610 act: four corrected re-sends em-1130u/v/y/z never entered growth.json, FSG and NSV ready, HP and LF hold pending the supervisor on the municipal class limit; F611 watch; F612 act: re-send openings reworded; F613 watch; F614 act +1 -> ACQ-583 PR #175; F615 watch). Search avenue: SC pages, 3 candidates, none passes (measured, 28-day rule, already queued). Needs avenue: house carrying costs after a move, not added (source scope, citation host, verified draft). Channels and quality avenues not run: three classes recorded. Ready queue empty; plan, sweeps, projects not due; package cut 05:00Z; monitor 04:44Z.",
-    "resume_when": "at once (learning room 12.5 of 16 h); monitor 04:44Z; package cut 05:00Z, which should carry PR #175 and the FOR THE OPERATOR note on em-1130u/v (hold) and em-1130y/z (ready)",
-    "sweep_due_left": [],
-    "sessions_24h": 32,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 8,
-     "avenue_classes": [
-      "frontier",
-      "needs",
-      "search"
-     ],
-     "tasks_added": 1,
-     "concluded": {
-      "utc": "2026-12-04T02:40Z",
-      "run": "cse_014eaiSeA2RgjKDakMkVF11M",
-      "explorations": 8,
-      "avenue_classes": [
-       "frontier",
-       "needs",
-       "search"
-      ],
-      "tasks_added": 1,
-      "skipped": null,
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f615",
-      "frontier-f614",
-      "frontier-f613",
-      "frontier-f612",
-      "frontier-f611",
-      "frontier-f610"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "learn: open questions until 6 are open (0 now), then study and apply",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-05T13:26Z",
+   "written_utc": "2026-12-05T13:42Z",
    "eligible_now": 0,
    "next_due": [
     {
