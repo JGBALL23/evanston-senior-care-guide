@@ -53,3 +53,13 @@ Reader: agent in cse_014eaiSdei4zfJPK3orpgSSv
 
 ## Newer-source check 2026-12-04 (ACQ-545, cse_014eaiScTZ5XXpMqkfkYmgyp)
 Current. Web search for newer HFS or IDoA material (4 Dec 2026): the IDoA eligibility page still states $33,562 / $44,533 / $55,500, matching the guide; SB1302 (104th GA), which would set the program in statute, last action 28 Jan 2025 (referred to Assignments), not law.
+
+## Reader check 2026-12-05
+
+Independent reader (did not write the text), commit 8152616 on claude/bap-help-applying, clone at /tmp/reader-illinois-benefit-access-program. quotecheck: 14 quotations, 14 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 3 cited pages, 0 unreadable. The commit changes one paragraph (build-guides.py and the built page agree); it adds no link, so no link changed against main; the source page was fetched again by this reader on 5 Dec 2026 and reads as quoted.
+
+- Sentence: "For a parent who cannot apply online alone, the Benefit Access page, under "For Information or Help Applying", also says: "Visit a local office of the following: Senior Health Assistance Program or Area Agency on Aging"." Source: ilaging.illinois.gov/benefitsaccess.html, under "For Information or Help Applying": "Visit a local office of the following: Senior Health Assistance Program or Area Agency on Aging". Same scope: the source offers local-office help to any Illinois Benefit Access applicant; the guide applies it to a subset of those (a parent who cannot apply online alone) and does not claim the office takes paper applications, so the "online only" rule beside it still stands. Heading quoted exactly.
+- Sentence: "It adds: "Have your Social Security number ready when you call."" Source: same page and heading, after "Call toll-free: 1-800-252-8966. For deaf and speech-impaired communication over the telephone, dial Illinois Relay at 711.": "Note: Have your Social Security number ready when you call." Same scope: the quoted words keep "when you call", and the paragraph opens with the same HelpLine number (1-800-252-8966, 711), so the note reads as tied to calling, as in the source.
+- The earlier recommended addition (2026-12-03: local SHAP / Area Agency on Aging office and the Social Security number note) is now applied as recommended.
+
+Corrections verified

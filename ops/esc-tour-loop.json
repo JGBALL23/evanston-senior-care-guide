@@ -1151,6 +1151,40 @@
    "note": "4 Dec 2026 (cse_014eaiSegAf9EyefZ9M7HRWh): the 4 Dec Chicago-day live-page improvements are used (#180, #183, #186); work it from 5 Dec 06:00Z. Not on drafts' copy (drafts is behind main).",
    "score": 8.0,
    "found_utc": "2026-12-04T18:29Z"
+  },
+  {
+   "id": "ACQ-619",
+   "task": "Verify the additions to illinois-senior-health-insurance-program (Medigap Birthday Law, Levy SHIP line) on claude/ship-birthday-law-levy",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-senior-health-insurance-program:90c98cc",
+   "priority": 1,
+   "evidence": "commit 90c98cc on claude/ship-birthday-law-levy (ACQ-455)",
+   "expected_tour_acquisition_value": "no sentence ships before a second reader verified it",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-05T05:11Z"
+  },
+  {
+   "id": "ACQ-620",
+   "task": "Recommended additions from the reader check of 5 Dec 2026 (ops/reviews/live/does-medicare-pay-for-senior-care.md, check of 879d1b2) to the live guide does-medicare-pay-for-senior-care, GUIDE sentence: CMS GUIDE FAQ 'however, caregivers are still eligible for GUIDE Caregiver Education and Support' (after the respite exclusion) and the eligibility line 'Has not elected the Medicare hospice benefit'. One commit, one reader check; review PR from current main after the caregiver-training PR merges and outside the element's 28-day window",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "improve:medicare-guide-caregiver-support-hospice",
+   "priority": 2,
+   "evidence": "reader check 5 Dec 2026 of 879d1b2; https://www.cms.gov/priorities/innovation/guide/faqs read 5 Dec 2026",
+   "expected_tour_acquisition_value": "the site's largest search page gives the family caregiver the support they still qualify for, so the family keeps trusting the guide",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "commit with both additions on a review PR, build and suites pass, quotations FOUND, reader check verified",
+   "status": "waiting_on_data",
+   "not_before_utc": "2027-01-02T15:00Z",
+   "found_utc": "2026-12-05T05:12Z"
   }
  ],
  "completed": [
@@ -16420,6 +16454,48 @@
    },
    "done_utc": "2026-12-05T05:00Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-617",
+   "task": "Verify the addition to does-medicare-pay-for-senior-care (Part B caregiver training) on claude/medicare-caregiver-training",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:does-medicare-pay-for-senior-care:a540945",
+   "priority": 1,
+   "evidence": "commit a540945 on claude/medicare-caregiver-training (ACQ-423)",
+   "expected_tour_acquisition_value": "no sentence ships to the site's largest search page before a second reader verified it",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-05T05:05Z",
+   "result": "Two reader agents with fresh context in cse_014eaiSanxa89bTCZgzyYeRG. Check 1 of a540945 (caregiver-training paragraph): 26/26 quotations FOUND; 1 scope defect (GUIDE Model sentence offered to any parent; handbook Section 2 is Original Medicare and CMS's GUIDE FAQ excludes Medicare Advantage, SNPs, PACE): Reopened. ACQ-423 applied the correction and the recommended assisted-living limits (partner community, no GUIDE respite, not memory care units) in 879d1b2. Check 2 of 879d1b2: 30/30 FOUND, 4 CMS FAQ quotes word for word, scope same; Corrections verified. Two new recommended additions (caregivers still get GUIDE caregiver education and support; hospice election excludes GUIDE) queued as a follow-up for after this PR merges.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/does-medicare-pay-for-senior-care.md"
+   },
+   "done_utc": "2026-12-05T05:12Z"
+  },
+  {
+   "id": "ACQ-618",
+   "task": "Verify the addition to illinois-benefit-access-program (help applying) on claude/bap-help-applying",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-benefit-access-program:8152616",
+   "priority": 1,
+   "evidence": "commit 8152616 on claude/bap-help-applying (ACQ-440)",
+   "expected_tour_acquisition_value": "no sentence ships before a second reader verified it",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-05T05:07Z",
+   "result": "Reader agent with fresh context in cse_014eaiSanxa89bTCZgzyYeRG checked 8152616 on claude/bap-help-applying: 14/14 quotations FOUND, 3 cited pages readable; the two added sentences (local SHAP / Area Agency on Aging office; Social Security number note) match ilaging.illinois.gov/benefitsaccess.html 'For Information or Help Applying' word for word with the same scope (any applicant; the guide addresses a parent who cannot apply online alone); no links changed. Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-benefit-access-program.md"
+   },
+   "done_utc": "2026-12-05T05:12Z"
   }
  ],
  "blocked": [],
@@ -16430,7 +16506,7 @@
   "picked": "none",
   "why": "Worked: Gmail tour check clean (0); no study opened (987 answered, 149 in 24h added 0 tasks); stopped: study-saturated; resume: 05:00Z package cut"
  },
- "last_verified_action": "ACQ-616 done 2026-12-05T05:00Z: Package 5 Dec cut at 05:01Z as new PR #188 (claude/package-20261205, head 99e638e, from main 209f38e; #168 was merged 4 Dec). Contains #187 (publish batch: par…",
+ "last_verified_action": "ACQ-618 done 2026-12-05T05:12Z: Reader agent with fresh context in cse_014eaiSanxa89bTCZgzyYeRG checked 8152616 on claude/bap-help-applying: 14/14 quotations FOUND, 3 cited pages readable; th…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -17403,12 +17479,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSanxa89bTCZgzyYeRG",
-   "utc": "2026-12-05T05:00Z",
+   "utc": "2026-12-05T05:12Z",
    "since_utc": "2026-12-05T04:57Z",
    "productive_min": 1,
    "deliverables": [
-    "publish_pr:188"
-   ]
+    "publish_pr:188",
+    "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
+    "verification:ops/reviews/live/illinois-benefit-access-program.md"
+   ],
+   "current": {
+    "what": "ACQ-455",
+    "since_utc": "2026-12-05T05:11Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-05T02:43Z"
