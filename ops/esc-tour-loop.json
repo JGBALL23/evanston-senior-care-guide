@@ -17191,10 +17191,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-05T12:12Z",
+  "utc": "2026-12-05T13:26Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: rechecked spare-hours routes 30 min after the last session, none had work; stopped: no-worthwhile-work; resume: monitor 14:43Z, rechecks 15:00Z"
+  "picked": "ACQ-642 done (review packet), ACQ-643 done (drafts b812ad1), ACQ-644 done (verified), ACQ-645 done (PR #195), ACQ-646 done (verified 1cccaae)",
+  "why": "Worked: reviewed, corrected and reader-verified the new home-modifications guide (2 scope defects fixed), opened publish batch PR #195; stopped: no-worthwhile-work; resume: monitor 14:43Z"
  },
  "last_verified_action": "ACQ-645 done 2026-12-05T13:26Z: Opened publish batch PR #195 (claude/publish-batch-20261205-1 from main 396d0e0, head 56e34b0) with home-modifications-stair-lift-ramp-illinois ported from dra…",
  "last_stop": {
@@ -18168,22 +18168,69 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeWL4uzTSv9cZ2dZbm",
-   "utc": "2026-12-05T13:26Z",
-   "since_utc": "2026-12-05T13:12Z",
-   "productive_min": 8,
-   "deliverables": [
-    "review_packet:ops/reviews/home-modifications-stair-lift-ramp-illinois.md",
-    "correction:drafts b812ad1",
-    "verification:ops/reviews/home-modifications-stair-lift-ramp-illinois.md",
-    "verification:ops/reviews/home-modifications-stair-lift-ramp-illinois.md",
-    "publish_pr:#195"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-05T02:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeWL4uzTSv9cZ2dZbm",
+    "start_utc": "2026-12-05T13:12Z",
+    "end_utc": "2026-12-05T13:26Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: reviewed, corrected and reader-verified the new home-modifications guide (2 scope defects fixed), opened publish batch PR #195; stopped: no-worthwhile-work; resume: monitor 14:43Z",
+    "done": 5,
+    "changed": 6,
+    "tasks": "ACQ-642 done (review packet), ACQ-643 done (drafts b812ad1), ACQ-644 done (verified), ACQ-645 done (PR #195), ACQ-646 done (verified 1cccaae)",
+    "next": "no",
+    "wake_minutes": 47,
+    "next_due_utc": "2026-12-05T14:43Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.8,
+    "budget_used_hours_7d": 14.6,
+    "productive_min": 8,
+    "deliverables": [
+     "review_packet:ops/reviews/home-modifications-stair-lift-ramp-illinois.md",
+     "correction:drafts b812ad1",
+     "verification:ops/reviews/home-modifications-stair-lift-ramp-illinois.md",
+     "verification:ops/reviews/home-modifications-stair-lift-ramp-illinois.md",
+     "publish_pr:#195"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Found the drafts routine's 5 Dec guide home-modifications-stair-lift-ramp-illinois with no review packet: reviewed (14/14 quotations, 20 claims, 2 scope defects on the ramp claim, 1 spacing), corrected on drafts, reader-verified, title/description shortened for main's gates and reader-verified, ported into publish batch PR #195. Then: no ready task, plan/sweep/frontier/project/package not due; backlog discovery resting until 6 Dec 00:35Z; partners 30 ready emails (target met); listings unchanged (2-1-1 waits on #192 live); GSC read of 2 Dec already recorded; DEMAND Open holds 1 topic blocked on citation host.",
+    "resume_when": "monitor 14:43Z; rechecks ACQ-007/076/510/511/526 15:00Z; package cut 6 Dec 05:00Z takes #192, #193, #194, #195",
+    "sweep_due_left": [],
+    "sessions_24h": 34,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSc5p8FNE13xPzEmcLd",
     "start_utc": "2026-12-05T12:12Z",
@@ -23002,71 +23049,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSc5qcdHE5QZDf6kc12",
-    "start_utc": "2026-12-04T02:06Z",
-    "end_utc": "2026-12-04T02:14Z",
-    "launch": "completion of cse_014eaiSemxuD9iWfmQrdHBya",
-    "outcome": "Worked: ACQ-444 rechecked (IDPH list still unreadable, recheck 5 Dec); six studies F604-F609 (1 act: Age-Friendly Evanston plan line in Aging Well proposal); stopped: no-worthwhile-work; resume: monitor 04:44Z, package 05:00Z",
-    "done": 0,
-    "changed": 3,
-    "tasks": "ACQ-444 waiting_on_data",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-04T04:44Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 12.7,
-    "budget_used_hours_7d": 23.2,
-    "productive_min": 6,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ACQ-444: IDPH lookup retried in Chromium (portal scripts 400, ERR_BLOCKED_BY_ORB), open data 2019, Chicago DFSS AL PDF is Chicago-only and answered 403 (header retry refused by permission check, not retried): needs supervisor Chrome. Ready queue empty; plan, sweeps, projects, project discovery not due; fallback resting until 13:55Z; package 05:00Z; monitor 04:44Z. Studies F604 findhelp drop, F605 DFSS drop, F606 Hopkins watch, F607 Mom Test watch (unreadable), F608 Age-Friendly Evanston act, F609 Catholic Charities watch. New sources checked and found already covered: Bing, IndexNow, journalist platforms, EPL directory (404, dropped 3 times). Outreach prep skipped: 20 email drafts and ~20 p…",
-    "resume_when": "monitor 04:44Z; daily package cut 05:00Z; ACQ-444 recheck 5 Dec 03:00Z or IDPH rows saved to ops/research/idph-evanston-al-2026-12.csv; a referrer reply or tagged visit",
-    "sweep_due_left": [],
-    "sessions_24h": 31,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 6,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f609",
-      "frontier-f608",
-      "frontier-f607",
-      "frontier-f606",
-      "frontier-f605",
-      "frontier-f604"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "learn: open questions until 6 are open (0 now), then study and apply"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-05T12:12Z",
+   "written_utc": "2026-12-05T13:26Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -23125,7 +23111,7 @@
    "merged_utc": "2026-12-05T09:47Z",
    "merge_sha": "396d0e0c3"
   },
-  "next_discovery": "Next: monitor at 14:43Z and rechecks of ACQ-007/076/510/511/526 at 15:00Z; the 6 Dec package cut (05:00Z) takes PR #192, #193 and #194. 2-1-1 listing waits on #192 being live.",
+  "next_discovery": "Next: monitor at 14:43Z and rechecks of ACQ-007/076/510/511/526 at 15:00Z; the 6 Dec package cut (05:00Z) takes PR #192 (contact line), #193 (calculator link), #194 (house-sale section) and publish batch #195 (home modifications guide).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
