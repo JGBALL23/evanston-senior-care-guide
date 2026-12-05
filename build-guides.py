@@ -546,6 +546,18 @@ SRC = {
                      'https://www.rehab.va.gov/audiology/'),
     "va_psas_hearing_aids": ('VA Prosthetic & Sensory Aids Service \u2014 Hearing Aids',
                              'https://www.prosthetics.va.gov/psas/hearing_aids.asp'),
+    "medicare_dental": ('Medicare.gov \u2014 Dental services',
+                        'https://www.medicare.gov/coverage/dental-services'),
+    "hfs_dental": ('Illinois HFS \u2014 Dental Program',
+                   'https://hfs.illinois.gov/medicalclients/dental.html'),
+    "hfs_adult_dental": ('Illinois HFS \u2014 Adult Dental',
+                         'https://hfs.illinois.gov/medicalclients/dental/adultdental.html'),
+    "hfs_dental_chart": ('Illinois HFS \u2014 Covered Services Comparison for Children and Adults (dental)',
+                         'https://hfs.illinois.gov/content/dam/soi/en/web/hfs/sitecollectiondocuments/covereddentalservices.pdf'),
+    "hfs_dental_faqs": ('Illinois HFS \u2014 Dental Frequently Asked Questions',
+                        'https://hfs.illinois.gov/medicalclients/dental/faqs.html'),
+    "va_dental": ('VA.gov \u2014 VA dental care',
+                  'https://www.va.gov/health-care/about-va-health-benefits/dental-care/'),
 }
 
 
@@ -10752,6 +10764,150 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "parent-dental-dentures-medicare-medicaid-illinois",
+        "bridge": ("Knowing who pays for your parent&rsquo;s teeth is a different "
+                   "question from knowing how much everyday help they now need."),
+        "reviewed": "2026-12-05",
+        "title": "Dental Care and Dentures for a Parent: Medicare, Illinois Medicaid, VA",
+        "h1": "Does Medicare or Illinois Medicaid pay for our parent's dental care and dentures?",
+        "desc": ("Original Medicare pays for dental care only in narrow medical cases. "
+                 "What Illinois Medicaid covers for adults, dentures included, and "
+                 "what the VA may pay."),
+        "intent": "does medicare cover dental dentures seniors does medicaid cover dentures illinois adults VA dental parent",
+        "answer": ("<strong>Original Medicare almost never pays for dental "
+                   "care.</strong> Medicare.gov says that in most cases Medicare "
+                   "doesn&rsquo;t cover dental services like routine cleanings, "
+                   "fillings, tooth extractions, or items like dentures and implants; "
+                   "it may cover some dental services tied to a hospital stay or to "
+                   "certain covered medical treatments. Some Medicare Advantage Plans "
+                   "offer dental benefits, so a parent in one should ask the plan. "
+                   "Illinois Medicaid does cover dental care for adults: the "
+                   "Department of Healthcare and Family Services&rsquo; chart lists "
+                   "a yearly oral exam and cleaning, X-rays, fillings, extractions and "
+                   "complete dentures (dentures need prior approval). A veteran may "
+                   "get some or all dental care through VA, depending on the benefits "
+                   "class VA places them in."),
+        "sources": srcs("medicare_dental", "medicare_hearing_aids",
+                        "hfs_dental", "hfs_adult_dental", "hfs_dental_chart",
+                        "hfs_dental_faqs", "va_dental"),
+        "body": [
+            ("What Original Medicare pays for, and what it does not", [
+                "<p>Medicare.gov&rsquo;s dental services page starts from the "
+                "rule: in most cases Medicare doesn&rsquo;t cover dental services "
+                "&ldquo;like routine cleanings, fillings, tooth extractions "
+                "(removals), or items like dentures and implants.&rdquo; A parent with "
+                "Original Medicare pays all costs for services Medicare does not cover, "
+                "&ldquo;including most dental services.&rdquo;</p>",
+                "<p>The page lists the narrow cases where Medicare may cover dental "
+                "care:</p>",
+                "<ul class=\"res__list\">"
+                "<li>&ldquo;Some dental services you get when you&rsquo;re admitted as "
+                "a hospital inpatient for your dental procedure, either because of "
+                "your underlying medical condition or the severity of the "
+                "procedure.&rdquo;</li>"
+                "<li>Specific inpatient or outpatient dental services directly related "
+                "to certain covered medical treatments, where the dental service is "
+                "linked to the success of the medical treatment. Its examples include "
+                "an oral exam and dental treatment before a heart valve replacement or "
+                "a bone marrow, organ or kidney transplant; a procedure such as a "
+                "tooth extraction to treat a mouth infection before cancer treatment "
+                "such as chemotherapy; treatment for a complication of head and neck "
+                "cancer treatment; and dental or oral exams and the removal of an "
+                "oral or dental infection before and while getting Medicare-covered "
+                "dialysis for End-Stage Renal Disease.</li></ul>",
+                "<p>For Part B-covered dental services, your parent pays 20% of the "
+                "Medicare-approved amount after the Part B deductible, plus a "
+                "copayment to the facility in an outpatient hospital or other facility "
+                "setting. For a Part A-covered inpatient hospital stay, Medicare.gov "
+                "gives the 2026 Part A deductible as $1,736 for each benefit "
+                "period.</p>",
+            ]),
+            ("If your parent has a Medicare Advantage Plan", [
+                "<p>Medicare.gov says: &ldquo;Some Medicare Advantage Plans (Part C) "
+                "offer extra benefits that Original Medicare doesn&rsquo;t cover - "
+                "like vision, hearing, or dental. Contact the plan for more "
+                "information.&rdquo; Call the number on your parent&rsquo;s plan card "
+                "and ask what the plan pays for exams, cleanings, extractions and "
+                "dentures, and which dentists it uses. If your parent is choosing a "
+                "plan, free and unbiased help comparing plans is described in "
+                '<a href="/guides/illinois-senior-health-insurance-program/">who can '
+                "help your parent choose a Medicare plan for free</a>.</p>",
+            ]),
+            ("If your parent has Illinois Medicaid (a medical card)", [
+                "<p>The Department of Healthcare and Family Services (HFS) says "
+                "&ldquo;On July 1, 2014, adult dental services were restored&rdquo;. "
+                "Its chart of covered dental services marks these for adults (over "
+                "age 20):</p>",
+                "<ul class=\"res__list\">"
+                "<li>An oral exam, limited to one every 12 months, and X-rays.</li>"
+                "<li>A cleaning once every 12 months.</li>"
+                "<li>Fillings (amalgams and resins), crowns and root canals; crowns "
+                "need prior approval.</li>"
+                "<li>Extractions; surgical extractions need prior approval.</li>"
+                "<li>Complete dentures (upper and lower) and denture relines, both "
+                "with prior approval. The chart marks partial dentures and bridges "
+                "for children, not for adults.</li></ul>",
+                "<p>Prior approval means the dentist asks HFS (or your "
+                "parent&rsquo;s plan) before the work is done, so ask the dentist to "
+                "request it before your parent is fitted for dentures.</p>",
+                "<p><strong>Finding a dentist who takes the card.</strong> HFS says "
+                "managed care members &ldquo;will need to contact the phone number on "
+                "the back on the membership card to receive help with finding a "
+                "dentist enrolled in their Managed Care Plan.&rdquo; Adults enrolled in "
+                "Medicaid but not in a managed care plan should visit DentaQuest or "
+                "call 1-888-286-2447. HFS&rsquo;s dental questions page also lists, "
+                "under helpful web sites, local health departments and federally "
+                "qualified health centers.</p>",
+                "<p>If your parent may qualify for Medicaid, "
+                '<a href="/guides/illinois-medicaid-long-term-care/">how Illinois '
+                "Medicaid pays for long-term care</a> explains the application.</p>",
+            ]),
+            ("If your parent is a veteran", [
+                "<p>VA.gov says: &ldquo;If you qualify for VA dental care benefits, "
+                "you may be able to get some or all of your dental care through "
+                "VA.&rdquo; Which care depends on factors such as military service "
+                "history and current health and living situation; VA places each "
+                "veteran in a benefits class. Among them:</p>",
+                "<ul class=\"res__list\">"
+                "<li>A service-connected dental disability or condition for which the "
+                "veteran receives compensation, being a former prisoner of war, or "
+                "service-connected disabilities rated 100% disabling (not on a "
+                "temporary rating): VA lists &ldquo;Any needed dental care&rdquo;.</li>"
+                "<li>A veteran who gets VA care or is scheduled for inpatient care and "
+                "needs dental care for a dental issue making that health condition "
+                "harder to treat: care for that dental issue.</li>"
+                "<li>A veteran who currently gets inpatient care &ldquo;in a hospital, "
+                "nursing home, or other supervised homelike care setting (called "
+                "domiciliary care)&rdquo;: dental services a VA dental care provider, "
+                "working with the primary care provider, concludes are needed to "
+                "manage a health condition a doctor is currently treating.</li></ul>",
+                "<p>To use any of them, your parent must apply for VA health care "
+                "first. A veteran who does not qualify may be able to buy dental "
+                "insurance at a reduced cost through the VA Dental Insurance Program "
+                "(VADIP) if signed up for VA health care or for CHAMPVA. If your "
+                "parent is a veteran, "
+                '<a href="/guides/va-aid-and-attendance-benefit/">VA Aid and '
+                "Attendance</a> explains another VA benefit that can help pay for "
+                "care.</p>",
+            ]),
+            ("When dental problems are a sign of a bigger change", [
+                "<p>If your parent is no longer managing everyday care at home, "
+                '<a href="/guides/home-care-or-assisted-living-illinois/">home care or '
+                "assisted living</a> sets out the choices, and the "
+                '<a href="/">six-question assessment</a> can help you see which level '
+                "of care fits.</p>",
+            ]),
+            ("What this guide could not verify", [
+                "<p>The pages read for this guide do not say what a given Medicare "
+                "Advantage plan pays for dental care, what Illinois Medicaid pays a "
+                "dentist for any service, or how dental care is arranged for a "
+                "resident of an Illinois nursing home or assisted living. The HFS "
+                "chart of covered services carries no date; confirm coverage with "
+                "the dentist or your parent&rsquo;s plan before treatment.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -11443,6 +11599,11 @@ CARDS = {
         "Our parent is losing their hearing: who pays for hearing aids?",
         "Hearing tests Part B covers, hearing aids it does not, Illinois "
         "Medicaid and VA hearing aids, and Illinois's 30-business-day trial."),
+    "parent-dental-dentures-medicare-medicaid-illinois": (
+        "Medicare",
+        "Does Medicare or Illinois Medicaid pay for dental care and dentures?",
+        "What Original Medicare covers (very little), Illinois Medicaid's adult "
+        "dental services, dentures included, and VA dental classes."),
 }
 
 
