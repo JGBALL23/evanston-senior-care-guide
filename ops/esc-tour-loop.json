@@ -17060,10 +17060,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-05T10:42Z",
+  "utc": "2026-12-05T11:25Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: rechecked every spare-hours route, none had work; stopped: no-worthwhile-work; resume: monitor 14:43Z, rechecks ACQ-007/076/510/511/526 15:00Z"
+  "picked": "ACQ-639 done, ACQ-598 done (PR #194), ACQ-640 done, ACQ-641 done",
+  "why": "Worked: package #188 merge sorted out (ACQ-639); PR #194 house-sale section on the independent living guide (IRS Pub 523), two reader checks passed; stopped: no-worthwhile-work; resume: monitor 14:43Z"
  },
  "last_verified_action": "ACQ-598 done 2026-12-05T11:25Z: PR #194 (claude/il-house-sale-pub523, head ca9aa12) adds 'If the house will pay for the move' to independent-living-evanston: IRS Publication 523 (2025) read 5…",
  "last_stop": {
@@ -18037,21 +18037,68 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSe5sejLarbpSkUfxiS",
-   "utc": "2026-12-05T11:25Z",
-   "since_utc": "2026-12-05T11:12Z",
-   "productive_min": 8,
-   "deliverables": [
-    "verification:PR #188",
-    "verification:PR #194",
-    "verification:PR #194",
-    "pr:PR #194"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-05T02:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSe5sejLarbpSkUfxiS",
+    "start_utc": "2026-12-05T11:12Z",
+    "end_utc": "2026-12-05T11:25Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: package #188 merge sorted out (ACQ-639); PR #194 house-sale section on the independent living guide (IRS Pub 523), two reader checks passed; stopped: no-worthwhile-work; resume: monitor 14:43Z",
+    "done": 4,
+    "changed": 6,
+    "tasks": "ACQ-639 done, ACQ-598 done (PR #194), ACQ-640 done, ACQ-641 done",
+    "next": "no",
+    "wake_minutes": 168,
+    "next_due_utc": "2026-12-05T14:43Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.7,
+    "budget_used_hours_7d": 14.8,
+    "productive_min": 8,
+    "deliverables": [
+     "verification:PR #188",
+     "verification:PR #194",
+     "verification:PR #194",
+     "pr:PR #194"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Found package #188 and #183 merged 09:47Z with no after-merge task: added and worked ACQ-639 (lanes cleaned, line 1 corrected; not live yet, publish task runs from 12:27Z). ACQ-598 event true (#183 merged): built PR #194, verified by two reader agents (ACQ-640, ACQ-641). Then: no ready task, plan/sweep/frontier/project/package not due; backlog discovery resting until 6 Dec 00:35Z; partners 30 ready emails (target met); listings unchanged since 10:27Z session (2-1-1 waits on #192 live); drafts pushes blocked 10:45-13:15Z by the drafts routine; inspect rota within interval; GSC read of 2 Dec already recorded.",
+    "resume_when": "monitor 14:43Z (checks #188 live); rechecks ACQ-007/076/510/511/526 15:00Z; package cut 6 Dec 05:00Z takes #192, #193, #194",
+    "sweep_due_left": [],
+    "sessions_24h": 38,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSaTcFDPQKA3m2s3ZRQ",
     "start_utc": "2026-12-05T10:42Z",
@@ -22912,84 +22959,10 @@
      "learn: open questions until 6 are open (0 now), then study and apply"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScjTXtCDZCKFBpGbaB",
-    "start_utc": "2026-12-04T01:37Z",
-    "end_utc": "2026-12-04T01:45Z",
-    "launch": "completion of cse_014eaiSbSnuSjGrwUATYFrYj",
-    "outcome": "Worked: 6 study blocks (F586-F591) and ACQ-582 local-data feasibility report on drafts (drop for now). stopped: no-worthwhile-work; resume: 03:00Z ACQ-444, 05:00Z package",
-    "done": 1,
-    "changed": 9,
-    "tasks": "ACQ-582 done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-04T03:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 12.3,
-    "budget_used_hours_7d": 23.0,
-    "productive_min": 6,
-    "deliverables": [
-     "research_report:drafts 81c9613"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "frontier: six new L questions added and answered (F586 drop, F587 act +1 ACQ-582, F588 watch map D-estate-sales, F589 drop, F590 drop, F591 watch); ACQ-582 done (Census API needs key, QuickFacts 403, browser read refused by permission, not retried; CMS read); fallback channels/search/needs: the previous session explored channels-north-shore-home-care-estate-sales-family-services, search-gsc-2dec-local-and-buyer-gaps, search-va-caregiver-queries-2dec and needs-age-friendly-evanston-survey 20-30 minutes earlier on the same evidence; senior-building service coordinators already dropped (R13); no ready tasks; plan and sweeps not due; package window 05:00Z; monitor 04:44Z",
-    "resume_when": "03:00Z ACQ-444; 04:44Z monitor; 05:00Z daily package cut; a new Search Console read or any reply reopens search and channels",
-    "sweep_due_left": [],
-    "sessions_24h": 28,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 6,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 1,
-     "concluded": {
-      "utc": "2026-12-04T01:45Z",
-      "run": "cse_014eaiScjTXtCDZCKFBpGbaB",
-      "explorations": 6,
-      "avenue_classes": [
-       "frontier"
-      ],
-      "tasks_added": 1,
-      "skipped": "real lack of applicable avenues: channels, search and needs were each explored by the previous session within the last 30 minutes on the same evidence (no new Search Console read, no reply, no new so…",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f591",
-      "frontier-f590",
-      "frontier-f589",
-      "frontier-f588",
-      "frontier-f587",
-      "frontier-f586"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "learn: open questions until 6 are open (0 now), then study and apply",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-05T10:42Z",
+   "written_utc": "2026-12-05T11:25Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -43788,5 +43761,5 @@
    ]
   }
  },
- "next_discovery": "Next: monitor at 14:43Z and rechecks of ACQ-007/076/510/511 at 15:00Z; the 6 Dec package cut (05:00Z) takes PR #192 (contact line) and PR #193 (calculator link). 2-1-1 listing waits on #192 being live and on the phone-number fact."
+ "next_discovery": "Next: monitor at 14:43Z (checks package #188 live) and rechecks of ACQ-007/076/510/511/526 at 15:00Z; the 6 Dec package cut (05:00Z) takes PR #192 (contact line), #193 (calculator link) and #194 (house-sale section, Pub 523). 2-1-1 listing waits on #192 being live."
 }
