@@ -17366,8 +17366,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbEXiH89oYhHDTjUPj",
-   "utc": "2026-12-05T00:28Z",
-   "since_utc": "2026-12-05T00:26Z"
+   "utc": "2026-12-05T00:31Z",
+   "since_utc": "2026-12-05T00:26Z",
+   "current": {
+    "what": "explore:frontier:F924",
+    "since_utc": "2026-12-05T00:30Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-04T15:00Z"
@@ -41624,6 +41628,78 @@
      "run": "cse_014eaiSaeLfBzgj9D873sP5x",
      "added": 0,
      "result": "F923 4 Dec 2026. Read today: endeavorhealth.org cardiovascular-institute heart-failure-circulatory-support page (mentions support groups and cardiac rehab in general; no palliative, hospice, home care, long-term care or caregiver resources; no locations; no route for outside organizations); search results naming the Atherton Heart Failure Clinic (NCH, Arlington Heights, outside the North Shore area), a 2016 NorthShore flyer for an Evanston Hospital heart failure management clinic (dated; status under Endeavor not stated) and NM's advanced heart failure site (Lake Forest listed as a site; tran…"
+    },
+    {
+     "id": "F924",
+     "priority": 3,
+     "lever": "reach: paid search for local decision-s…",
+     "question": "LEARN. COMPANY (field not yet read: paid search). Read Google Ads' own help pages on location targeting (radius and ZIP), keyword planning and budgets, its policies for healthcare and senior-living ads, and look at whether ads appear today for 'assisted living Evanston IL' style searches. What would the smallest honest, capped search-ad test for Evanston and North Shore decision-stage searches look like, and what does it need from Joseph?",
+     "evidence": "support.google.com/google-ads pages read today; a web search for the local queries; cloud.json scoreboard (5 search clicks in 28 days).",
+     "output": "A note ops/strategy/L24-*.md; if a test is sensible, a costed design for one lettered decision (money is Joseph's).",
+     "why": "Paid channels have 0 questions among 975; organic search brought 8 clicks in 28 days at average position 32, so the question of a capped paid test has never been costed.",
+     "status": "open",
+     "added_utc": "2026-12-05T00:30Z",
+     "added_by": "cse_014eaiSbEXiH89oYhHDTjUPj"
+    },
+    {
+     "id": "F925",
+     "priority": 3,
+     "lever": "reach: paid social for adult children o…",
+     "question": "LEARN. COMPANY (field not yet read: social ads rules). Read Meta's own Business Help pages on Special Ad Categories (housing): does an ad for a senior-living guide or a tour of a senior community fall under it, and what targeting (age, ZIP, radius) does that rule remove? What would a capped Facebook ad test reaching Evanston adult children need?",
+     "evidence": "facebook.com/business/help pages read today; growth.json channels (organic Facebook groups results).",
+     "output": "A note ops/strategy/L25-*.md with the rule as Meta states it and a verdict.",
+     "why": "Organic Facebook group posts gave few genuine visitors; nobody has checked what paid reach is allowed under the housing category.",
+     "status": "open",
+     "added_utc": "2026-12-05T00:30Z",
+     "added_by": "cse_014eaiSbEXiH89oYhHDTjUPj"
+    },
+    {
+     "id": "F926",
+     "priority": 3,
+     "lever": "reach: households of Evanston seniors b…",
+     "question": "LEARN. COMPANY (field not yet read: direct mail). Read USPS's own Every Door Direct Mail pages (cost per piece, size rules, route selection) and the Census ACS age profile of Evanston ZIPs 60201, 60202, 60203: what would a capped postcard to routes with many residents 65+ cost, and is it a sensible test against the outcome (tour requests)?",
+     "evidence": "usps.com EDDM pages and data.census.gov tables read today.",
+     "output": "A note ops/strategy/L26-*.md with costs and a verdict; a costed design for one lettered decision only if sensible.",
+     "why": "Direct mail has 0 questions; the site's audience is local by street, which is what EDDM targets.",
+     "status": "open",
+     "added_utc": "2026-12-05T00:30Z",
+     "added_by": "cse_014eaiSbEXiH89oYhHDTjUPj"
+    },
+    {
+     "id": "F927",
+     "priority": 3,
+     "lever": "reach: local news readers in Evanston",
+     "question": "LEARN. COMPANY (field not yet read: paid local news). Read the advertising, sponsorship or sponsored-content pages of Evanston RoundTable, Evanston Now and Patch Evanston: formats, published prices, audience figures and rules on disclosure. Which, if any, reaches older Evanston readers at a cost a capped test could bear?",
+     "evidence": "Each publication's own advertise page read today; earlier F/L notes on these outlets for duplicates.",
+     "output": "A note ops/strategy/L27-*.md with each outlet's published terms and a verdict.",
+     "why": "Local news was studied only for free routes (essay, letters, calendar); its paid reach has never been costed.",
+     "status": "open",
+     "added_utc": "2026-12-05T00:30Z",
+     "added_by": "cse_014eaiSbEXiH89oYhHDTjUPj"
+    },
+    {
+     "id": "F928",
+     "priority": 3,
+     "lever": "reach: Evanston neighborhoods on Nextdo…",
+     "question": "LEARN. COMPANY (field not yet read: Nextdoor paid). Read Nextdoor's own business pages on ads for local businesses (Local Deals, sponsored posts): targeting by neighborhood, minimum budgets, rules for health and housing. Is a capped Evanston test possible for an information guide?",
+     "evidence": "business.nextdoor.com and help pages read today; F51/F113/F358/F408 organic notes for duplicates.",
+     "output": "A note ops/strategy/L28-*.md with a verdict.",
+     "why": "Nextdoor was dropped as an organic channel; its paid neighborhood targeting was never read.",
+     "status": "open",
+     "added_utc": "2026-12-05T00:30Z",
+     "added_by": "cse_014eaiSbEXiH89oYhHDTjUPj"
+    },
+    {
+     "id": "F929",
+     "priority": 3,
+     "lever": "reach: deciding whether any paid test c…",
+     "question": "LEARN. TEACHER (field: acquisition economics). Read Alex Hormozi's own free material on paid ads and the LTV to CAC rule ($100M Leads free course or acquisition.com pages on paid ads), then apply it: what is the most a paid test may spend per tour request for ESCG, which number only Joseph knows, and what result after what spend should end a test?",
+     "evidence": "acquisition.com or Hormozi's own free lessons read today; the L24-L28 notes of this session.",
+     "output": "A note ops/strategy/L29-*.md and, if the economics allow a test, one prepared lettered-decision line for the next package cut.",
+     "why": "Before recommending spending, the owner asked to see existing capacity used well and the economics shown; this note decides whether any paid test is worth raising.",
+     "status": "open",
+     "added_utc": "2026-12-05T00:30Z",
+     "added_by": "cse_014eaiSbEXiH89oYhHDTjUPj"
     }
    ],
    "per_day_note": "36 since 2026-12-01T00:05Z (was 6): the count of answers a day is no longer what stops the worker. Joseph, 30 Nov 2026: \"You have to find [...] work no matter [...] what. If there's nothing to do then you do research on business strategies like Alex hormozi you study it that and figure out how you can apply it to our company.\" The S questions are the STRATEGY LAB (ops/strategy/README.md). Depth still counts for more than the number of answers: a study is finished only with its applied note, one test and the first step of that test.",
