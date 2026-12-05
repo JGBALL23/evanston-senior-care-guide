@@ -16651,10 +16651,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-05T06:04Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-616 done, ACQ-423 done (#189), ACQ-440 done (#190), ACQ-455 done (#191), ACQ-617 done, ACQ-618 done, ACQ-619 done, ACQ-444 blocked, ACQ-622 blocked, ACQ-620 queued, ACQ-621 queued",
-  "why": "Worked: package 5 Dec #188 cut and re-cut (10 PRs); 3 reader-verified live-guide PRs #189-191; ACQ-444 and listings blocked for supervisor. stopped: no-worthwhile-work; resume: 06:57Z draft-review sweep"
+  "utc": "2026-12-05T06:09Z",
+  "event": "Make controller: completion of cse_014eaiSanxa89bTCZgzyYeRG",
+  "picked": "ACQ-623 done, ACQ-624 done, ACQ-625 done",
+  "why": "Worked: 3 referrer emails prepared for ACT/North Shore care teams and a library desk (stock 30); stopped: no-worthwhile-work; resume: sweep draft-review 07:27Z"
  },
  "last_verified_action": "ACQ-625 done 2026-12-05T06:08Z: Prepared em-1215c for Kenilworth Union Church Congregational Care (site unreachable 4 Dec, answers 5 Dec): care page and contact page read (caring conversation…",
  "last_stop": {
@@ -17628,20 +17628,67 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbqSvMA4o1XzET1Mby",
-   "utc": "2026-12-05T06:08Z",
-   "since_utc": "2026-12-05T06:05Z",
-   "productive_min": 4,
-   "deliverables": [
-    "email_draft:ops/proposals/hppl-social-services.md",
-    "email_draft:ops/proposals/christ-church-winnetka-care.md",
-    "email_draft:ops/proposals/kenilworth-union-care.md"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-05T02:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbqSvMA4o1XzET1Mby",
+    "start_utc": "2026-12-05T06:05Z",
+    "end_utc": "2026-12-05T06:09Z",
+    "launch": "completion of cse_014eaiSanxa89bTCZgzyYeRG",
+    "outcome": "Worked: 3 referrer emails prepared for ACT/North Shore care teams and a library desk (stock 30); stopped: no-worthwhile-work; resume: sweep draft-review 07:27Z",
+    "done": 3,
+    "changed": 6,
+    "tasks": "ACQ-623 done, ACQ-624 done, ACQ-625 done",
+    "next": "no",
+    "wake_minutes": 30,
+    "next_due_utc": "2026-12-05T06:44Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 9.7,
+    "budget_used_hours_7d": 18.4,
+    "productive_min": 4,
+    "deliverables": [
+     "email_draft:ops/proposals/hppl-social-services.md",
+     "email_draft:ops/proposals/christ-church-winnetka-care.md",
+     "email_draft:ops/proposals/kenilworth-union-care.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "build: planned, +0 (evidence unchanged since 4 Dec 18:17Z; DEMAND Open topics belong to the 6 AM routine or lack an allowed host), cooling to 18:06Z; partnerships: planned three times, +3 (two held ACT targets, Kenilworth Union reachable again), then +0 at the 30-ready stock; publish cooling to 07:34Z; demand to 08:26Z; search to 09:18Z; technical to 17:38Z; conversion to 6 Dec 06:59Z; distribution to 06:44Z (ACQ-622 listings blocked on a public contact address); sweep: none due (draft-review 07:27Z, demand-questions 08:10Z); backlog fallback resting to 6 Dec 00:35Z; frontier not due; projects none due; package cut done today; monitor next 14:43Z",
+    "resume_when": "sweep angle draft-review at 07:27Z, then demand-questions 08:10Z and ACQ-600 at 11:00Z; or a reply to an organization email",
+    "sweep_due_left": [],
+    "sessions_24h": 56,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSanxa89bTCZgzyYeRG",
     "start_utc": "2026-12-05T04:57Z",
@@ -22641,186 +22688,16 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdDjtvnBfn6i5iwhT6",
-    "start_utc": "2026-12-03T18:09Z",
-    "end_utc": "2026-12-03T20:13Z",
-    "launch": "completion of cse_014eaiSdVmJKE6g4NmuriKa6",
-    "outcome": "Worked: batch #169 now 2 guides, PR #170 (who-to-call sheet on first screen), house-sale draft reviewed+corrected+verified, ~90 frontier answers; stopped: time; resume: ready tasks ACQ-511/513/516-518/520-521/523",
-    "done": 10,
-    "changed": 120,
-    "tasks": "ACQ-503 waiting_on_data; ACQ-504 done; ACQ-505 done; ACQ-506 done; ACQ-507 done; ACQ-508 done; ACQ-509 done; ACQ-510 waiting_on_data; ACQ-511 ready; ACQ-512 done; ACQ-513 ready; ACQ-514 waiting_on_data; ACQ-515 waiting_on_data; ACQ-516 ready; ACQ-517 ready; ACQ-518 ready; ACQ-519 dropped (dup of #170); ACQ-520 ready; ACQ-521 ready; ACQ-522 waiting_on_data; ACQ-523 ready",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-04T00:03Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 10.9,
-    "budget_used_hours_7d": 21.6,
-    "productive_min": 132,
-    "deliverables": [
-     "publish_pr:PR #169",
-     "review_packet:ops/reviews/selling-parents-house-illinois-medicaid.md",
-     "pr:PR #170",
-     "correction:drafts 0da4815",
-     "verification:ops/reviews/selling-parents-house-illinois-medicaid.md",
-     "publish_pr:PR #169",
-     "none:PR #170",
-     "email_draft:ops/proposals/first-reply-to-tour-request.md"
-    ],
-    "stop_reason": "time",
-    "considered": "Frontier F386-F409 answered by me in depth (act: F387 ACQ-503, F390 em-1205c question test, F392 post-visibility inspection + operator check, F396 two post texts, F398 PR #170, F404 ACQ-510, F409 em-1208c). F410-F496 answered by delegated study-agents: 6 + 64 in ~85 min; the 64-question block was fast and 21 ended watch, mostly because sources refused (403/404); its 'act' changes were spot-checked (em-1203l, P-PROFILE-WARM, F425/F426 notes) but not all re-read. Cleanups: ACQ-519 dropped (duplicate of #170); ACQ-515/522 (assessment app.js) held to 10 Dec for the PJ05 30-visitor rule and 'Look at these'; ACQ-514 not before 4 Dec. Plan build +0 (all SC queries mapped; DEMAND open topics blocke…",
-    "resume_when": "now: ready tasks ACQ-511, 513, 516, 517, 518, 520, 521, 523 and the draft-review/publish angles; 4 Dec 05:00Z package cut (include #169 and #170); 5 Dec ACQ-510 after #170; operator outcome for fb-evsk-1202/fb-nsh-1203/fb-rp-1130",
-    "sweep_due_left": [
-     "draft-review"
-    ],
-    "sessions_24h": 26,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 106,
-     "avenue_classes": [
-      "frontier",
-      "quality"
-     ],
-     "tasks_added": 17,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f489",
-      "frontier-f488",
-      "frontier-f493",
-      "frontier-f487",
-      "frontier-f486",
-      "frontier-f485",
-      "frontier-f484",
-      "frontier-f483",
-      "frontier-f482",
-      "frontier-f481",
-      "frontier-f480",
-      "frontier-f479",
-      "frontier-f478",
-      "frontier-f477",
-      "frontier-f476",
-      "frontier-f475",
-      "frontier-f474",
-      "frontier-f473",
-      "frontier-f472",
-      "frontier-f471",
-      "frontier-f470",
-      "frontier-f469",
-      "frontier-f468",
-      "frontier-f467",
-      "frontier-f466",
-      "frontier-f465",
-      "frontier-f464",
-      "frontier-f463",
-      "frontier-f462",
-      "frontier-f461",
-      "frontier-f460",
-      "frontier-f459",
-      "frontier-f458",
-      "frontier-f457",
-      "frontier-f456",
-      "frontier-f455",
-      "frontier-f454",
-      "frontier-f453",
-      "frontier-f452",
-      "frontier-f451",
-      "frontier-f450",
-      "frontier-f449",
-      "frontier-f447",
-      "frontier-f446",
-      "frontier-f445",
-      "frontier-f444",
-      "frontier-f443",
-      "frontier-f448",
-      "frontier-f442",
-      "frontier-f441",
-      "frontier-f440",
-      "frontier-f439",
-      "frontier-f438",
-      "frontier-f437",
-      "frontier-f436",
-      "frontier-f435",
-      "frontier-f434",
-      "frontier-f433",
-      "frontier-f432",
-      "frontier-f431",
-      "frontier-f430",
-      "frontier-f429",
-      "frontier-f428",
-      "frontier-f427",
-      "frontier-f426",
-      "frontier-f425",
-      "frontier-f424",
-      "frontier-f423",
-      "frontier-f422",
-      "frontier-f420",
-      "frontier-f419",
-      "frontier-f418",
-      "frontier-f417",
-      "frontier-f416",
-      "frontier-f421",
-      "frontier-f415",
-      "frontier-f414",
-      "frontier-f413",
-      "frontier-f412",
-      "frontier-f411",
-      "frontier-f410",
-      "frontier-f409",
-      "frontier-f408",
-      "frontier-f407",
-      "frontier-f406",
-      "frontier-f405",
-      "frontier-f404",
-      "frontier-f403",
-      "frontier-f402",
-      "frontier-f401",
-      "frontier-f400",
-      "frontier-f399",
-      "frontier-f398",
-      "frontier-f397",
-      "frontier-f396",
-      "frontier-f395",
-      "frontier-f394",
-      "frontier-f393",
-      "frontier-f392",
-      "frontier-f391",
-      "frontier-f390",
-      "frontier-f389",
-      "frontier-f388",
-      "frontier-f387",
-      "frontier-f386"
-     ],
-     "open_left": 6
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "ready tasks: ACQ-511, ACQ-513, ACQ-516, ACQ-517, ACQ-518, ACQ-520",
-     "frontier questions: 6",
-     "sweep angles: draft-review"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-05T06:04Z",
-   "eligible_now": 1,
+   "written_utc": "2026-12-05T06:09Z",
+   "eligible_now": 0,
    "next_due": [
+    {
+     "utc": "2026-12-05T06:44Z",
+     "what": "planner cooldown ends"
+    },
     {
      "utc": "2026-12-05T07:27Z",
      "what": "sweep angle draft-review"
@@ -22840,10 +22717,6 @@
     {
      "utc": "2026-12-05T15:00Z",
      "what": "ACQ-007"
-    },
-    {
-     "utc": "2026-12-05T15:00Z",
-     "what": "ACQ-076"
     }
    ]
   },
@@ -23070,9 +22943,9 @@
     "plan_cooldown_hours": 72,
     "open_prs": [],
     "owner_open": 8,
-    "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-05T06:08Z",
-    "last_plan_result": "5 Dec 2026 second pass: Kenilworth Union Church (watch on 4 Dec, site unreachable) answers again; congregational care and contact pages read, general address published; passed. Winnetka Congregational Church domain still does not resolve (watch kept)."
+    "cooldown_until_utc": "2026-12-08T06:09Z",
+    "last_planned_utc": "2026-12-05T06:09Z",
+    "last_plan_result": "5 Dec 2026 third look: unsent ready email stock is at the supervisor's 30; no ACT target lacks a draft; further drafts would only age (PJ08 next step: next offers after a reply or under a class limit). Nothing added."
    }
   ],
   "outcomes": [
@@ -23258,6 +23131,7 @@
    }
   ],
   "log": [
+   "2026-12-05T06:09Z partnerships +0: 5 Dec 2026 third look: unsent ready email stock is at the supervisor's 30; no ACT target lacks a draft; further drafts would only age (PJ08 next step: next off…",
    "2026-12-05T06:08Z partnerships +1: 5 Dec 2026 second pass: Kenilworth Union Church (watch on 4 Dec, site unreachable) answers again; congregational care and contact pages read, general address p…",
    "2026-12-05T06:06Z partnerships +2: 5 Dec 2026: read growth.json orgs (3 ACT: SUAA shipped; Highland Park Public Library Social Services and Christ Church Winnetka care ministries ACT with no dra…",
    "2026-12-05T06:06Z build +0: 5 Dec 2026 06:1xZ: evidence unchanged since the 4 Dec 18:17Z pass: newest Search Console read still 2 Dec (Make), DEMAND.md Open holds two topics (couples, ilg…",
@@ -23296,8 +23170,7 @@
    "2026-12-01T06:10Z build +0: Planned build on 1 Dec 2026 with the evidence of the asset-gaps sweep of this session (Search Console read of 25 Nov in this start's payload; Google autocomple…",
    "2026-11-30T20:57Z publish +0: Read 30 Nov 2026: open PRs via gh api. Every publish-ready page is in open batch #120 (adult-day-care, mergeable clean); the five pages of #110 are on main (me…",
    "2026-11-30T18:12Z build +0: Build lane planned 30 Nov 2026 (third pass of the Chicago day). Evidence read this session: the Make Search Console read of 25 Nov (period 26 Oct to 22 Nov; al…",
-   "2026-11-30T09:35Z demand +0: Demand lane planned 30 Nov 2026: DEMAND.md Open on drafts now holds 3 topics (rate increase after a care-level reassessment, adult day services, paid family ca…",
-   "2026-11-30T09:19Z publish +0: Read 30 Nov 2026: drafts f8cab78 vs main; the 5 drafts-only guide pages (dementia-evaluation-parent-illinois, illinois-nursing-home-bed-hold-hospitalization, l…"
+   "2026-11-30T09:35Z demand +0: Demand lane planned 30 Nov 2026: DEMAND.md Open on drafts now holds 3 topics (rate increase after a care-level reassessment, adult day services, paid family ca…"
   ],
   "budget_hours_per_day": 18,
   "budget_hours_per_week": 0,
@@ -43622,5 +43495,5 @@
    ]
   }
  },
- "next_discovery": "Next: draft-review sweep at 07:27Z, demand-questions sweep at 08:10Z, planning for build and partnerships; live-page tasks resume in the 6-9 Dec Chicago-day slots. Waiting on Joseph: merge of package #188 (10 PRs) and decision A; waiting on the supervising session: ACQ-444 directory (ROUTINE.md bars naming communities) and ACQ-622 listings (public contact email for 211; browser for New Trier Township)."
+ "next_discovery": "Next due: distribution lane plannable 06:44Z, sweep draft-review 07:27Z, demand-questions 08:10Z, ACQ-600 at 11:00Z. Partner email stock at 30 ready (em-1215a-c added 5 Dec). Waiting on Joseph/supervisor: citation-host decisions (ACQ-513/516/517/520), PR #183 (ACQ-598), a public contact address for listings (ACQ-622)."
 }
