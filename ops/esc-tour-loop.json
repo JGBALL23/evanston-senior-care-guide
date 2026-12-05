@@ -16651,10 +16651,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-05T06:42Z",
+  "utc": "2026-12-05T07:28Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
   "picked": "none",
-  "why": "Worked: distribution planned +0 (post stock full through 16 Dec); stopped: no-worthwhile-work; resume: draft-review sweep 07:27Z"
+  "why": "Worked: draft-review sweep +0 and publish plan +0 (only draft already in batch #187 inside package #188); stopped: no-worthwhile-work; resume: demand-questions sweep 08:10Z"
  },
  "last_verified_action": "ACQ-625 done 2026-12-05T06:08Z: Prepared em-1215c for Kenilworth Union Church Congregational Care (site unreachable 4 Dec, answers 5 Dec): care page and contact page read (caring conversation…",
  "last_stop": {
@@ -17628,19 +17628,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbHx6N57mzhUHSzjzk",
-   "utc": "2026-12-05T07:27Z",
-   "since_utc": "2026-12-05T07:27Z",
-   "productive_min": 1,
-   "current": {
-    "what": "plan:publish",
-    "since_utc": "2026-12-05T07:27Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-05T02:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbHx6N57mzhUHSzjzk",
+    "start_utc": "2026-12-05T07:27Z",
+    "end_utc": "2026-12-05T07:28Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: draft-review sweep +0 and publish plan +0 (only draft already in batch #187 inside package #188); stopped: no-worthwhile-work; resume: demand-questions sweep 08:10Z",
+    "done": 0,
+    "changed": 2,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 30,
+    "next_due_utc": "2026-12-05T08:10Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 8.5,
+    "budget_used_hours_7d": 15.7,
+    "productive_min": 1,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "draft-review sweep: +0 (parent-losing-sight is the only drafts page not on main, packet verified, ported in #187). publish plan: +0 (nothing new to package; package #188 cut 06:05Z holds #187 and 9 PRs). Event waits: ACQ-598 waits on #183 (open, clean, in package #188); ACQ-396/484/513/516/517/520 wait on owner host decisions; none changed. owner_decisions: 4 unapplied entries of 1 Dec are supervisor notes (effect field, no for), left alone. Monitor not due (last 02:43Z); Make GSC read 2 Dec already recorded. Partners: growth.json holds 30 ready emails (target 30). INSPECT rota: every row inside its interval (emails/replies 5 Dec, links/printables/numbers/share cards 4 Dec, Google results a…",
+    "resume_when": "2026-12-05T08:10Z demand-questions sweep; 08:26Z demand planner cooldown ends; merge of package #188; 15:13Z post visibility check",
+    "sweep_due_left": [],
+    "sessions_24h": 54,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdDXW2rVKgRmt7jP2X",
     "start_utc": "2026-12-05T06:42Z",
@@ -22576,85 +22620,19 @@
     "start_utc": "2026-12-03T21:03Z",
     "end_utc": null,
     "outcome": "abandoned: no close recorded; lock taken over by cse_014eaiScTZ5XXpMqkfkYmgyp"
-   },
-   {
-    "run": "cse_014eaiSb72GzXhyLeuuoMkKW",
-    "start_utc": "2026-12-03T20:56Z",
-    "end_utc": "2026-12-03T21:01Z",
-    "launch": "completion of cse_014eaiSbp7ok2f66vpxhXNvZ",
-    "outcome": "Worked: 6 frontier questions answered from their own sources (F532 act: Senior Connections handoff em-1209s prepared; F527, F533 drop; F531, F534, F535 watch); stopped: time; resume: next session continues study questions",
-    "done": 0,
-    "changed": 6,
-    "tasks": "none (no ready tasks)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-04T00:03Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 11.7,
-    "budget_used_hours_7d": 21.9,
-    "productive_min": 7,
-    "deliverables": [],
-    "stop_reason": "time",
-    "considered": "Ended by the worker after six questions answered in full (wall clock 20:56-21:01Z by date; 'time' is the label the helper accepts, since it refuses no-worthwhile-work until 6 questions are open and the worker would not invent questions to fill the count). Frontier: F532 act (+1 prepared handoff, not sent), F527 drop, F531 watch, F533 drop, F534 watch (author's text unreadable), F535 watch (Expo already L22a). Observation for the supervisor: 147 frontier answers in 24h, almost all drop/watch, from questions sessions add for themselves; yield per answer is low. No ready tasks; plan not due; no sweep due (channel-yield 2026-12-04T00:03Z); package already cut today (next 05:00Z); monitor next 0…",
-    "resume_when": "next session (Make chain) for study questions; sweep channel-yield 2026-12-04T00:03Z; monitor 04:44Z; package cut 05:00Z; a new Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 29,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 6,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f535",
-      "frontier-f533",
-      "frontier-f534",
-      "frontier-f531",
-      "frontier-f527",
-      "frontier-f532"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "learn: open questions until 6 are open (0 now), then study and apply",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-05T06:42Z",
+   "written_utc": "2026-12-05T07:28Z",
    "eligible_now": 0,
    "next_due": [
     {
-     "utc": "2026-12-05T07:27Z",
-     "what": "sweep angle draft-review"
-    },
-    {
-     "utc": "2026-12-05T07:34Z",
-     "what": "planner cooldown ends"
-    },
-    {
      "utc": "2026-12-05T08:10Z",
      "what": "sweep angle demand-questions"
+    },
+    {
+     "utc": "2026-12-05T08:26Z",
+     "what": "planner cooldown ends"
     },
     {
      "utc": "2026-12-05T11:00Z",
@@ -22667,6 +22645,10 @@
     {
      "utc": "2026-12-05T15:00Z",
      "what": "ACQ-007"
+    },
+    {
+     "utc": "2026-12-05T15:00Z",
+     "what": "ACQ-076"
     }
    ]
   },
@@ -22698,7 +22680,7 @@
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": []
   },
-  "next_discovery": "06:44Z planner cooldown ends, 07:27Z draft-review sweep, 08:10Z demand-questions, 11:00Z ACQ-600. Waiting on Joseph/supervisor: merge of package #188 and PR #183; ACQ-444 and ACQ-622 handoffs; citation-host decisions (ACQ-396/484/513/516/517/520).",
+  "next_discovery": "Next: demand-questions sweep at 08:10Z, demand planner cooldown ends 08:26Z, search 09:18Z, build 18:06Z; fb-nsh-1203 post visibility check 15:13Z. Waiting on Joseph: package #188 merge and decision A (phone number); citation-host decisions for ACQ-396/513/516/517/520.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
