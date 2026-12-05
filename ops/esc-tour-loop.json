@@ -16929,10 +16929,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-05T08:41Z",
+  "utc": "2026-12-05T08:58Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-626 done, ACQ-627 done, ACQ-628 done, ACQ-629 done, ACQ-630 done, ACQ-631 done (reopened), ACQ-632 done, ACQ-633 done, ACQ-634 done, ACQ-635 done, ACQ-636 done",
-  "why": "Worked: built, reviewed, corrected and verified 2 Illinois guides (hearing aids; dental and dentures), ported to batch #187 and recut package #188; stopped: no-worthwhile-work; resume: search lane 09:18Z"
+  "picked": "none",
+  "why": "Worked: search lane planned +0 (2 Dec Search Console read already mined 3 Dec); stopped: no-worthwhile-work; resume: ACQ-600 due 11:00Z or next Make Search Console read"
  },
  "last_verified_action": "ACQ-636 done 2026-12-05T08:40Z: Ported the two verified worker guides into publish batch #187 (claude/publish-batch-20261204-1: 93957e0 dental, ea3d03c hearing; RELATED entries so each is nam…",
  "last_stop": {
@@ -17906,18 +17906,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScjuq7VuqRKyAjsvAR",
-   "utc": "2026-12-05T08:58Z",
-   "since_utc": "2026-12-05T08:57Z",
-   "current": {
-    "what": "plan:search",
-    "since_utc": "2026-12-05T08:58Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-05T02:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScjuq7VuqRKyAjsvAR",
+    "start_utc": "2026-12-05T08:57Z",
+    "end_utc": "2026-12-05T08:58Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: search lane planned +0 (2 Dec Search Console read already mined 3 Dec); stopped: no-worthwhile-work; resume: ACQ-600 due 11:00Z or next Make Search Console read",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 92,
+    "next_due_utc": "2026-12-05T11:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 7.6,
+    "budget_used_hours_7d": 16.1,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "search lane planned: 0 passed (Medicare guide pending in #188, VA title re-measure ACQ-492 from 28 Dec, estate recovery no query evidence, AL Evanston cost already answered, elder abuse below min score); sweep none due; fallback resting until 6 Dec 00:35Z; frontier not due; projects none due; project discovery not due; package cut done today (#188); monitor next 14:43Z; inspect rota all within interval (I05/I06 3 Dec, I07 5 Dec); partners 30 ready emails (target met); event waits ACQ-396/484/513/516/517/520 on host decisions, ACQ-598 on PR #183 still open",
+    "resume_when": "ACQ-600 due 2026-12-05T11:00Z; monitor 14:43Z; a new Make Search Console read; PR #183 or package #188 merged",
+    "sweep_due_left": [],
+    "sessions_24h": 48,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbxiynXPEXXNuFJKd7",
     "start_utc": "2026-12-05T08:12Z",
@@ -22884,91 +22929,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScTZ5XXpMqkfkYmgyp",
-    "start_utc": "2026-12-03T23:57Z",
-    "end_utc": "2026-12-04T00:23Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: accuracy PR #173 (3 live Illinois guides brought to current HFS notices, all reader-verified); 6 study questions answered; stopped: context-full; resume: next session at once (ACQ-554 ready)",
-    "done": 11,
-    "changed": 16,
-    "tasks": "ACQ-543 done, ACQ-544 done, ACQ-545 done, ACQ-546 done, ACQ-547 done, ACQ-548 done, ACQ-549 done, ACQ-550 done, ACQ-551 done, ACQ-552 done, ACQ-553 done, ACQ-554 ready",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-04T03:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 11.7,
-    "budget_used_hours_7d": 22.3,
-    "productive_min": 11,
-    "deliverables": [
-     "verification:ops/reviews/live/illinois-nursing-home-preadmission-screening.md",
-     "verification:ops/reviews/live/illinois-nursing-home-preadmission-screening.md",
-     "verification:ops/reviews/live/illinois-nursing-home-preadmission-screening.md",
-     "verification:ops/reviews/live/illinois-nursing-home-preadmission-screening.md",
-     "verification:ops/reviews/live/illinois-supportive-living-program.md",
-     "verification:ops/reviews/live/illinois-nursing-home-preadmission-screening.md",
-     "verification:ops/reviews/live/illinois-supportive-living-program.md",
-     "correction:#173",
-     "correction:#173",
-     "verification:ops/reviews/live/illinois-medicare-savings-program.md",
-     "correction:#173"
-    ],
-    "stop_reason": "context-full",
-    "considered": "sweep channel-yield done (+0: every PJ03 slot to 16 Dec already has a ready text); INSPECT rota: no row past its interval (no new sends since 15:05Z 3 Dec, 0 tour requests in 3 days); frontier F568 act (AAR: visibility precondition on 3 post texts), F569 act (ACQ-543), F570 act (ACQ-545), F571 act (P-WIL-1208 no-sign-up line), F572 watch (FTC disclosure placement handed to supervising session), F573 act (ACQ-552); wedding-venue and estate-recovery questions rejected by the helper as too close to F340/F569; monitor not due until 04:44Z; package window opens 05:00Z; plan not due",
-    "resume_when": "now: ACQ-554 is ready and learning hours have room; Make starts the next session",
-    "sweep_due_left": [],
-    "sessions_24h": 29,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 6,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 3,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f573",
-      "frontier-f572",
-      "frontier-f571",
-      "frontier-f570",
-      "frontier-f569",
-      "frontier-f568"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "ready tasks: ACQ-554",
-     "learn: open questions until 6 are open (0 now), then study and apply",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-05T08:41Z",
+   "written_utc": "2026-12-05T08:58Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-05T09:18Z",
-     "what": "planner cooldown ends"
-    },
     {
      "utc": "2026-12-05T11:00Z",
      "what": "ACQ-600"
@@ -22988,6 +22954,10 @@
     {
      "utc": "2026-12-05T15:00Z",
      "what": "ACQ-510"
+    },
+    {
+     "utc": "2026-12-05T15:00Z",
+     "what": "ACQ-511"
     }
    ]
   },
@@ -43766,5 +43736,5 @@
    ]
   }
  },
- "next_discovery": "Next: sweep draft-review 07:27Z, demand-questions 08:10Z, ACQ-600 11:00Z, monitor 14:43Z; backlog discovery rests until 6 Dec 00:35Z. Waiting on Joseph: package #188 and decision A (fallback phone number), host questions ACQ-396/513/516/517/520."
+ "next_discovery": "ACQ-600 falls due 5 Dec 11:00Z and the monitor at 14:43Z; the search lane cools until 7 Dec 08:58Z and replans on the next Make Search Console read. Waiting on Joseph: citation hosts (ACQ-396/484/513/516/517/520) and package #188."
 }
