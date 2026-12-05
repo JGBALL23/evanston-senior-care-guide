@@ -17630,7 +17630,12 @@
   "lock": {
    "holder": "cse_014eaiSbHx6N57mzhUHSzjzk",
    "utc": "2026-12-05T07:27Z",
-   "since_utc": "2026-12-05T07:27Z"
+   "since_utc": "2026-12-05T07:27Z",
+   "productive_min": 1,
+   "current": {
+    "what": "plan:publish",
+    "since_utc": "2026-12-05T07:27Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-05T02:43Z"
@@ -22784,9 +22789,9 @@
      188
     ],
     "owner_open": 1,
-    "cooldown_until_utc": "2026-12-05T07:34Z",
-    "last_planned_utc": "2026-12-04T19:34Z",
-    "last_plan_result": "4 Dec 2026: compared all 43 ops/reviews packets marked publish-ready with main (build-guides.py at clone of 209f38e) and batch #187 (head afe0627, open, mergeable clean): 41 slugs already on main; parent-losing-sight-medicare-va-illinois is in #187; planner-sheet is the senior-living-planner PDF fr…",
+    "cooldown_until_utc": "2026-12-05T19:27Z",
+    "last_planned_utc": "2026-12-05T07:27Z",
+    "last_plan_result": "5 Dec 2026: only drafts page not on main (parent-losing-sight-medicare-va-illinois) is already ported in batch #187 (in package #188, cut 06:05Z); drafts head 9888e8b unchanged since the port; no other publish-ready packet missing from main. Nothing to package.",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request"
    },
@@ -23076,6 +23081,7 @@
    }
   ],
   "log": [
+   "2026-12-05T07:27Z publish +0: 5 Dec 2026: only drafts page not on main (parent-losing-sight-medicare-va-illinois) is already ported in batch #187 (in package #188, cut 06:05Z); drafts head …",
    "2026-12-05T06:42Z distribution +0: 5 Dec 2026: read growth.json ready (21 post texts ready, dated slots 4-16 Dec in 9 groups plus warm/profile items; 14 banked incl. 26 Dec and January), state.j…",
    "2026-12-05T06:09Z partnerships +0: 5 Dec 2026 third look: unsent ready email stock is at the supervisor's 30; no ACT target lacks a draft; further drafts would only age (PJ08 next step: next off…",
    "2026-12-05T06:08Z partnerships +1: 5 Dec 2026 second pass: Kenilworth Union Church (watch on 4 Dec, site unreachable) answers again; congregational care and contact pages read, general address p…",
@@ -23114,8 +23120,7 @@
    "2026-12-01T08:57Z publish +0: Read 1 Dec 2026: ops/reviews packets (28) against main, drafts and batch #120 build-guides.py; PRs #120 and #123 via gh api (both open, mergeable clean). Every…",
    "2026-12-01T06:28Z distribution +0: Distribution lane, 1 Dec 2026: read planner lane state, growth.json ready (27 items: post texts ready for every operator slot 2, 3, 4, 5, 6, 7, 8 and 10 Dec, t…",
    "2026-12-01T06:10Z build +0: Planned build on 1 Dec 2026 with the evidence of the asset-gaps sweep of this session (Search Console read of 25 Nov in this start's payload; Google autocomple…",
-   "2026-11-30T20:57Z publish +0: Read 30 Nov 2026: open PRs via gh api. Every publish-ready page is in open batch #120 (adult-day-care, mergeable clean); the five pages of #110 are on main (me…",
-   "2026-11-30T18:12Z build +0: Build lane planned 30 Nov 2026 (third pass of the Chicago day). Evidence read this session: the Make Search Console read of 25 Nov (period 26 Oct to 22 Nov; al…"
+   "2026-11-30T20:57Z publish +0: Read 30 Nov 2026: open PRs via gh api. Every publish-ready page is in open batch #120 (adult-day-care, mergeable clean); the five pages of #110 are on main (me…"
   ],
   "budget_hours_per_day": 18,
   "budget_hours_per_week": 0,
@@ -23160,9 +23165,9 @@
     "evidence": "git diff of main...drafts for new guide slugs; each draft's own cited sources, fetched and read now.",
     "output": "One review task per page (key review:<slug>), worked under the review rules of procedure step 7: quotation checker, wording, the scope rule, figures, links, advice; packet at ops/reviews/<slug>.md with its table, counts line and verdict. Never a page this session built. Deliverable type review_packet.",
     "why": "A draft only helps families once Joseph publishes it; a verified packet turns that into a few-minute decision.",
-    "last_checked_utc": "2026-12-04T19:27Z",
-    "next_check_utc": "2026-12-05T07:27Z",
-    "last_result": "4 Dec 2026: drafts@9888e8b vs main build-guides.py slugs: 1 draft not on main (parent-losing-sight-medicare-va-illinois), packet at ops/reviews/ with Corrections verified and ported in publish-batch ACQ-614. No unreviewed draft.",
+    "last_checked_utc": "2026-12-05T07:27Z",
+    "next_check_utc": "2026-12-05T19:27Z",
+    "last_result": "5 Dec 2026: drafts@9888e8b vs main@209f38e build-guides.py slugs: 1 draft not on main (parent-losing-sight-medicare-va-illinois); its packet ops/reviews/parent-losing-sight-medicare-va-illinois.md exists with Corrections verified and the page is in publish batch #187 inside package #188. No unrevie…",
     "last_added": 0
    },
    {
@@ -23317,6 +23322,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-05T07:27Z draft-review +0: 5 Dec 2026: drafts@9888e8b vs main@209f38e build-guides.py slugs: 1 draft not on main (parent-losing-sight-medicare-va-illinois); its packet ops/reviews/parent…",
    "2026-12-05T06:03Z asset-gaps +0: Checked 5 Dec 2026: DEMAND.md Open on drafts 9888e8b holds the stair-lift/home-modification topic (worker, 4 Dec 06:16Z: the 6 AM routine's until 12:16Z 5 Dec,…",
    "2026-12-05T06:03Z site-health +0: Checked 5 Dec 2026: live sitemap 77 URLs, all HTTP 200; checklist PDF and January .ics 200. Package branch c411e17 (main 209f38e plus #181-#191): build clean, …",
    "2026-12-05T06:03Z publish-ready +0: Checked 5 Dec 2026: drafts head 9888e8b (no drafts commit since 4 Dec 18:xx); its only page not on main, parent-losing-sight-medicare-va-illinois, is in publis…",
@@ -23375,8 +23381,7 @@
    "2026-11-29T21:48Z draft-review +0: drafts f252d9e vs main f6ef68e (29 Nov 2026): 51 vs 47 guide slugs; the 4 drafts-only pages (dementia-evaluation-parent-illinois, illinois-nursing-home-bed-hol…",
    "2026-11-29T18:43Z asset-gaps +0: Same evidence and the same session as the build plan pass of 29 Nov 2026 (see plan-done build): one asset built and ported (dementia-evaluation-parent-illinois…",
    "2026-11-29T18:03Z publish-ready +2: Checked 29 Nov: worker-built drafts pages not on main per DEMAND.md Done (2) against ops/reviews packets and open PRs (no open publish batch; #101 merged via #…",
-   "2026-11-29T10:02Z demand-questions +1: Checked 29 Nov 2026 against the 47 slugs on main and drafts and DEMAND.md Open/Done, with a grep of main's _dist for each candidate. PASSED: nursing home bed h…",
-   "2026-11-29T09:58Z draft-review +0: drafts 01e1c97 vs main f6ef68e (29 Nov 2026): the 47 guide slugs in build-guides.py are the same on both branches after package #102 merged; no draft is missin…"
+   "2026-11-29T10:02Z demand-questions +1: Checked 29 Nov 2026 against the 47 slugs on main and drafts and DEMAND.md Open/Done, with a grep of main's _dist for each candidate. PASSED: nursing home bed h…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
