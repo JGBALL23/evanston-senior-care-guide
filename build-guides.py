@@ -1308,11 +1308,11 @@ GUIDES = [
         "bridge": ("Knowing what Medicare covers is a different question from knowing "
                "what kind of care your parent actually needs. Coverage follows the "
                "care; it does not decide it."),
-        "title": "Does Medicare Pay for Assisted Living or Nursing Home Care?",
-        "h1": "Does Medicare pay for assisted living or nursing home care?",
-        "desc": ("Medicare pays $0 toward assisted living but helps with medical care "
-                 "there. In 2026, Original Medicare charges " + F["snf_coins"] + " a day "
-                 "for skilled nursing days 21-100."),
+        "title": "Does Medicare Pay for Assisted Living or a Nursing Home in Illinois?",
+        "h1": "Does Medicare pay for assisted living or nursing home care in Illinois?",
+        "desc": ("Medicare pays $0 toward assisted living in Illinois, but Illinois "
+                 "Medicaid's Supportive Living Program can pay for care. Nursing "
+                 "home costs, 2026."),
         "intent": "coverage question",
         "answer": ("<strong>Medicare pays $0 toward assisted living</strong>, and it "
                    "does not pay for <strong>long-term custodial</strong> nursing home "
@@ -1324,7 +1324,12 @@ GUIDES = [
                    "unless already paid in the same benefit period), days 21&ndash;100 "
                    "cost <strong>" + F["snf_coins"] + " each day</strong> in 2026, and "
                    "from day 101 you pay everything. A Medicare Advantage plan may charge "
-                   "a copayment during the first 20 days, so check with the plan."),
+                   "a copayment during the first 20 days, so check with the plan. "
+                   "<strong>In Illinois</strong>, when Medicare does not pay, Illinois "
+                   "Medicaid&rsquo;s <a href=\"/guides/illinois-supportive-living-program/\">"
+                   "Supportive Living Program</a> does pay for care in approved "
+                   "settings, and <a href=\"/guides/illinois-medicaid-long-term-care/\">"
+                   "Illinois Medicaid</a> can pay for long-term nursing home care."),
         "sources": srcs("mcosts", "msnf", "jimmo", "mltc", "mstatus", "mstatusfast",
                         "mjoin", "msep", "mpartb", "mparta", "mpartd", "medigap_how", "mhha",
                         "mhospice", "mcaregiver_training", "m_and_you_2027", "cms_guide_faq", "medicare_cog", "mcompare_ma", "mpace", "hfs_slf",
@@ -1710,7 +1715,7 @@ GUIDES = [
         "bridge": ("Supportive Living is one setting among several, and it only helps "
                "if it is the setting your parent needs. The programme cannot tell "
                "you whether it is."),
-        "title": "Illinois Supportive Living Program Explained",
+        "title": "Illinois Supportive Living: Medicaid for Assisted-Living-Style Care",
         "h1": "Illinois Supportive Living Program, explained",
         "desc": ("Illinois Medicaid pays for care, not room and board, in approved "
                  "Supportive Living facilities. Expect two charges, and a " + F["pna"] +
@@ -2257,7 +2262,7 @@ GUIDES = [
         # Joined the library on this date; re-read in full on the review date above
         # (accuracy audit, 25 Nov 2026). Keeps the library-level dates where they were.
         "listed": "2026-10-23",
-        "title": "How Illinois Medicaid Pays for Long-Term Care and Spend-Down",
+        "title": "Illinois Medicaid Nursing Home Coverage: Applying and Spend-Down",
         "h1": "How Illinois Medicaid pays for long-term care, and what spend-down means",
         "desc": ("Illinois Medicaid can pay for nursing home and other long-term care. "
                  "What it covers, how to apply, and what &ldquo;spend-down&rdquo; means "
@@ -2518,11 +2523,11 @@ GUIDES = [
                "Those two look alike from the outside."),
         "reviewed": "2026-11-25",
         "listed": "2026-10-23",
-        "title": "How to Report a Problem at an Illinois Nursing Home or Assisted Living",
+        "title": "Report an Illinois Nursing Home or Assisted Living: Ombudsman or IDPH",
         "h1": "How to report a problem at an Illinois care facility",
-        "desc": ("A concern about an Illinois nursing home or assisted living has two "
-                 "channels: an advocate who works it with you, a regulator who "
-                 "investigates. Which to call."),
+        "desc": ("A problem at an Illinois nursing home or assisted living? The "
+                 "Ombudsman advocates for the resident; IDPH's "
+                 "complaint line investigates. Which to call."),
         "intent": "how-to / advocacy",
         "answer": ("Two different state contacts, for two different jobs. The "
                    "<strong>Long-Term Care Ombudsman Program</strong>, run by the Illinois "
@@ -4341,11 +4346,11 @@ GUIDES = [
                "or skilled nursing is the right fit for them now."),
         "reviewed": "2026-12-02",
         "listed": "2026-11-17",
-        "title": "Illinois Medicaid's Five-Year Look-Back and Transfer Penalties",
+        "title": "Illinois Medicaid 5-Year Look-Back and Penalty Period, Explained",
         "h1": "Will giving money away affect my parent&rsquo;s Illinois Medicaid eligibility?",
-        "desc": ("Illinois Medicaid looks back five years for gifts and below-value "
-                 "sales before paying for care. What triggers a penalty, "
-                 "what does not, and when it starts."),
+        "desc": ("Illinois Medicaid reviews five years of gifts and below-value sales "
+                 "before paying for care. What starts a penalty period, what does "
+                 "not, and when it begins."),
         "intent": "worry / paying for care",
         "answer": ("<strong>It can.</strong> Illinois HFS reviews the "
                    "<strong>60 months (five years)</strong> before your parent "
@@ -5701,11 +5706,11 @@ GUIDES = [
         # Joined the library on this date; re-read in full on the review date above
         # (accuracy audit, 25 Nov 2026). Keeps the library-level dates where they were.
         "listed": "2026-11-17",
-        "title": "Illinois Benefit Access: Free Transit and a Cheaper License Plate",
+        "title": "Illinois Benefit Access Program: License Plate Discount, Free Rides",
         "h1": "Illinois Benefit Access Program: free transit and a cheaper license plate",
-        "desc": ("Illinois seniors and people with disabilities under an income limit "
-                 "can ride transit free and get a cheaper license plate. Who "
-                 "qualifies and how to apply."),
+        "desc": ("Illinois Benefit Access: a license plate sticker discount and free "
+                 "transit rides for qualifying seniors and people with disabilities. "
+                 "Who qualifies."),
         "intent": "benefits assistance",
         "answer": ("<strong>Yes &mdash; the Illinois Department on Aging runs "
                    "the Benefit Access Program</strong>, which gives "
@@ -6673,11 +6678,11 @@ GUIDES = [
                    "help."),
         "reviewed": "2026-11-27",
         "listed": "2026-11-17",
-        "title": "Illinois FIDE SNP: What Replaced MMAI for Dual-Eligible Seniors",
+        "title": "Illinois FIDE SNP (D-SNP): What Replaced MMAI for Dual Eligibles",
         "h1": "What happened to my parent&rsquo;s MMAI plan, and what is a FIDE SNP?",
-        "desc": ("Illinois ended MMAI on 31 December 2025. What a FIDE SNP is, "
-                 "who can join one, what happened to MMAI members, and when a "
-                 "parent can switch plans."),
+        "desc": ("Illinois ended MMAI on 31 December 2025. What a FIDE SNP (Fully "
+                 "Integrated Dual Eligible Special Needs Plan) is, who can join, and "
+                 "when to switch."),
         "intent": "benefits question / policy change",
         "answer": ("If your parent has both Medicare and full Illinois Medicaid "
                    "(&ldquo;dually eligible&rdquo;), the combined plan Illinois "
@@ -15027,7 +15032,26 @@ def article_jsonld(g, canon):
             '  "publishingPrinciples": %s\n'
             '}\n</script>') % (
         js(unescape(g["title"])), js(unescape(strip_tags(g["desc"]))), js(canon), reviewed_iso(g),
-        js(article_image(g)), js(SOURCING_URL), js(SOURCING_URL))
+        js(article_image(g)), js(SOURCING_URL), js(SOURCING_URL)) + "\n" + breadcrumb_jsonld(g, canon)
+
+
+# BREADCRUMB STRUCTURED DATA (ESCG worker, 5 Dec 2026, ACQ-648): the 5 Dec
+# Search Console read showed no enhancements at all for the site. Google's
+# breadcrumb structured data page describes a BreadcrumbList of ListItem
+# entries with position, name and item. Each guide already shows the path
+# Home > Care Guides in its eyebrow; this states the same path, ending at the
+# guide (the last item may omit "item", per Google's example).
+def breadcrumb_jsonld(g, canon):
+    return ('<script type="application/ld+json">\n{\n'
+            '  "@context": "https://schema.org",\n'
+            '  "@type": "BreadcrumbList",\n'
+            '  "itemListElement": [\n'
+            '    { "@type": "ListItem", "position": 1, "name": "Home", "item": %s },\n'
+            '    { "@type": "ListItem", "position": 2, "name": "Care Guides", "item": %s },\n'
+            '    { "@type": "ListItem", "position": 3, "name": %s, "item": %s }\n'
+            '  ]\n'
+            '}\n</script>') % (js(SITE + "/"), js(SITE + "/guides/"),
+                                js(unescape(strip_tags(g["h1"]))), js(canon))
 
 
 # ARTICLE IMAGE AND AUTHOR URL (ESCG worker, 3 Dec 2026, frontier F158):
