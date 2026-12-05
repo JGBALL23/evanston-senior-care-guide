@@ -17483,10 +17483,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-05T22:22Z",
+  "utc": "2026-12-05T22:27Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-444 done, ACQ-656 done",
-  "why": "Worked: Evanston licensed-AL list + first-screen link added to publish batch #195, reader-verified; stopped: no-worthwhile-work; resume: sweep channel-yield 23:57Z"
+  "picked": "-",
+  "why": "Nothing new since the previous session closed at 22:22Z; stopped: no-worthwhile-work; resume: sweep channel-yield 23:57Z"
  },
  "last_verified_action": "ACQ-444 done 2026-12-05T22:22Z: Number to move: search clicks and tour requests from local searches (today: /assisted-living-evanston/ 10 impressions, 0 clicks, position 51; 'assisted living …",
  "last_stop": {
@@ -18460,14 +18460,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbN39eptDAoeUv8sac",
-   "utc": "2026-12-05T22:27Z",
-   "since_utc": "2026-12-05T22:27Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-05T14:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbN39eptDAoeUv8sac",
+    "start_utc": "2026-12-05T22:27Z",
+    "end_utc": "2026-12-05T22:27Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Nothing new since the previous session closed at 22:22Z; stopped: no-worthwhile-work; resume: sweep channel-yield 23:57Z",
+    "done": 0,
+    "changed": 0,
+    "tasks": "-",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-05T23:57Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.5,
+    "budget_used_hours_7d": 12.1,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Started 4 min after cse_014eaiSfG4MUfbqz4PKGgjWa closed no-worthwhile-work; nothing changed since. Search Console read 2 Dec 20:11Z in the launch is already recorded. Gmail Tour Inquiry 3d: 0. SPARE HOURS: ready 0, projects none due, project discovery not due; partner email stock 43 ready (target 30); listings ACQ-622 with the supervisor; local pages: ACQ-444 just went into batch #195; event waits ACQ-396/484/513/516/517/520/622 unchanged. Plan not due; sweep.due empty (channel-yield 23:57Z); fallback resting to 6 Dec 00:35Z; frontier not due; package done today; monitor next 02:58Z.",
+    "resume_when": "sweep channel-yield at 23:57Z; backlog discovery 6 Dec 00:35Z; monitor 02:58Z; package cut 05:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 29,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSfG4MUfbqz4PKGgjWa",
     "start_utc": "2026-12-05T22:12Z",
@@ -23178,72 +23227,10 @@
      "learn: open questions until 6 are open (0 now), then study and apply"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeWDNF54YnvzpCaLdm",
-    "start_utc": "2026-12-04T05:40Z",
-    "end_utc": "2026-12-04T06:04Z",
-    "launch": "completion of cse_014eaiScaiSNPzQ66njVn8Fr",
-    "outcome": "Worked: PRs #178 (Medicaid LTC guide: apply, house and savings, renewal) and #179 (discharge choice list, MOON) reader-verified and added to package #168 in a third cut; stopped: context-full; resume: next session for study questions",
-    "done": 6,
-    "changed": 9,
-    "tasks": "ACQ-421 done, ACQ-468 done, ACQ-588 done, ACQ-422 done, ACQ-589 done, ACQ-464/465/478/501 waiting_on_data to 5 Dec 06:00Z (4 Dec live-page slots used), ACQ-524 waiting_on_owner (#170 open)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-04T06:47Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 13.2,
-    "budget_used_hours_7d": 23.6,
-    "productive_min": 13,
-    "deliverables": [
-     "verification:ops/reviews/live/hospital-discharge-not-safe-to-go-home.md (6ca0917, PR #179)",
-     "pr:#179",
-     "verification:ops/reviews/live/illinois-medicaid-long-term-care.md (be0727d, PR #178)",
-     "pr:#178",
-     "pr:#178"
-    ],
-    "stop_reason": "context-full",
-    "considered": "ready tasks: 421+468 and 422 worked (PRs #178, #179; reader rounds 3 and 2, every reopening fixed); 464, 465, 478, 501 moved to 5 Dec live-page slots (3 a day used: #177, #178, #179); 524 waits for #170; package: third cut added #178, #179 to #168 (SOURCES-LIST UNION in SRC, every suite passes); sweep publish-ready +0; sweep asset-gaps +0 and plan build +0 (couples topic blocked: drafts' check-guides.js lacks ilga.gov, cityofevanston.org and thehacc.org that main allows; low-vision topic is the routine's); frontier F335 watch (30-visitor rule); 5 open study questions (F336, F337, F339 ...) left for a fresh session because this session's context is large after three reader rounds and the cut",
-    "resume_when": "now: study questions F336 onward and sweeps due from 06:47Z; 5 Dec 06:00Z live-page slots for ACQ-464/465/478/501; #170 merged or closed for ACQ-524; drafts taking main's citation host list unblocks the couples topic",
-    "sweep_due_left": [],
-    "sessions_24h": 40,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 1,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f335"
-     ],
-     "open_left": 5
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "frontier questions: 5"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-05T22:22Z",
+   "written_utc": "2026-12-05T22:27Z",
    "eligible_now": 0,
    "next_due": [
     {
