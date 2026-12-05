@@ -17483,10 +17483,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-05T22:57Z",
+  "utc": "2026-12-05T23:58Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "-",
-  "why": "Nothing new since the session that closed at 22:27Z; stopped: no-worthwhile-work; resume: sweep channel-yield 23:57Z"
+  "picked": "none",
+  "why": "Worked: sweep channel-yield +0 (Facebook stocked through 16 Dec; 2 shipped post texts corrected); stopped: no-worthwhile-work; resume: backlog discovery 00:35Z"
  },
  "last_verified_action": "ACQ-444 done 2026-12-05T22:22Z: Number to move: search clicks and tour requests from local searches (today: /assisted-living-evanston/ 10 impressions, 0 clicks, position 51; 'assisted living …",
  "last_stop": {
@@ -18460,15 +18460,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSfD61StVmuzvgmEiS3",
-   "utc": "2026-12-05T23:57Z",
-   "since_utc": "2026-12-05T23:57Z",
-   "productive_min": 1
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-05T14:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSfD61StVmuzvgmEiS3",
+    "start_utc": "2026-12-05T23:57Z",
+    "end_utc": "2026-12-05T23:58Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: sweep channel-yield +0 (Facebook stocked through 16 Dec; 2 shipped post texts corrected); stopped: no-worthwhile-work; resume: backlog discovery 00:35Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-06T00:35Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.5,
+    "budget_used_hours_7d": 11.6,
+    "productive_min": 1,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "sweep channel-yield done (+0, verdict: channel stocked, operator posting stalled 4-5 Dec, already flagged F830); no ready tasks; no project steps due; frontier next empty (987 explored, 12 in 24h); project discovery not due (3 lenses 5 Dec); backlog discovery resting until 00:35Z; GSC read 2 Dec already recorded; monitor next 02:58Z; package cut done today, next 05:00Z; partner stock 43 ready emails (target 30); listings ACQ-622 waiting on data; 40+ queued tasks waiting on dates from 6 Dec 06:00Z",
+    "resume_when": "backlog discovery due 2026-12-06T00:35Z; monitor 02:58Z; package cut 05:00Z; ACQ-424/494/498 at 06:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 31,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdS4ZbpVaSYMdzsHE8",
     "start_utc": "2026-12-05T22:57Z",
@@ -23133,101 +23181,12 @@
      "learn: open questions until 6 are open (0 now), then study and apply"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbgrjukaSffrFNQw38",
-    "start_utc": "2026-12-04T06:10Z",
-    "end_utc": "2026-12-04T06:28Z",
-    "launch": "completion of cse_014eaiSfEGhhacnadEkMi9Aj",
-    "outcome": "Worked: new guide on drafts for a lonely parent living alone (built, reader-reviewed, corrected, verified); stair-lift demand topic; site's 847-570-3422 fallback is Ten Twenty Grove's number (decision A updated); stopped: no-worthwhile-work; resume: next study round",
-    "done": 5,
-    "changed": 15,
-    "tasks": "ACQ-590 done, ACQ-591 done, ACQ-592 done, ACQ-593 done, ACQ-594 done, ACQ-595 waiting_on_data",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-04T08:18Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 13.2,
-    "budget_used_hours_7d": 23.7,
-    "productive_min": 13,
-    "deliverables": [
-     "demand_topic:drafts 79e9cfe",
-     "guide:drafts 3fe18a6",
-     "review_packet:ops/reviews/parent-living-alone-lonely-illinois.md",
-     "correction:drafts 2242f37",
-     "verification:ops/reviews/parent-living-alone-lonely-illinois.md"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Ready: none at start. Frontier F665-F670 opened and answered (F665 fb-nsh-1203 link clean, watch 48h visibility; F666 Dunford watch, template changed today; F667 Muslim community orgs watch, site unreadable; F668 act, stair-lift DEMAND topic drafts 79e9cfe; F669 act, 847-570-3422 printed by presbyterianliving.org Ten Twenty Grove page, Westminster contact page lists 847-492-2800 plus three sales lines: decision A rewritten; F670 act, guide parent-living-alone-lonely-illinois drafts 3fe18a6, reader review, corrections 2242f37, verified). Fallback: search lonely-parent results +1 (ACQ-595 waits for publish); channels bereavement groups drop (would play on grief). Sweeps: search-console +0 (no…",
-    "resume_when": "now: next study round while learning hours have room; plan 08:18Z; publish-ready sweep takes parent-living-alone-lonely-illinois into the 5 Dec batch; Joseph's answer to decision A",
-    "sweep_due_left": [
-     "page-ladder"
-    ],
-    "sessions_24h": 41,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 8,
-     "avenue_classes": [
-      "channels",
-      "frontier",
-      "search"
-     ],
-     "tasks_added": 3,
-     "concluded": {
-      "utc": "2026-12-04T06:28Z",
-      "run": "cse_014eaiSbgrjukaSffrFNQw38",
-      "explorations": 8,
-      "avenue_classes": [
-       "channels",
-       "frontier",
-       "search"
-      ],
-      "tasks_added": 3,
-      "skipped": null,
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f670",
-      "frontier-f669",
-      "frontier-f668",
-      "frontier-f667",
-      "frontier-f666",
-      "frontier-f665"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "learn: open questions until 6 are open (0 now), then study and apply",
-     "sweep angles: page-ladder",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-05T22:57Z",
+   "written_utc": "2026-12-05T23:58Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-05T23:57Z",
-     "what": "sweep angle channel-yield"
-    },
     {
      "utc": "2026-12-06T00:35Z",
      "what": "backlog discovery"
@@ -23247,6 +23206,10 @@
     {
      "utc": "2026-12-06T06:00Z",
      "what": "ACQ-494"
+    },
+    {
+     "utc": "2026-12-06T06:00Z",
+     "what": "ACQ-498"
     }
    ]
   },
@@ -44084,5 +44047,5 @@
    ]
   }
  },
- "next_discovery": "Next: sweep channel-yield 23:57Z, backlog discovery 00:35Z, monitor 02:58Z, package cut 05:00Z 6 Dec (PR #198 is ready for it). Waiting on the supervising session: a browser re-read of the four IDPH Evanston records for licensed-assisted-living-evanston-idph-list (ACQ-444); 19 new partner emails em-1207a..z ready from 7 Dec 14:00Z. Waiting on Joseph: decision A (Westminster Place phone number)."
+ "next_discovery": "Backlog discovery comes due 6 Dec 00:35Z, monitor 02:58Z, the daily package cut 05:00Z, then ACQ-424/494/498 at 06:00Z. Facebook texts are ready through 16 Dec; no group post was recorded 4-5 Dec (operator). Waiting on Joseph: ACQ-396, 484, 513, 516, 517, 520."
 }
