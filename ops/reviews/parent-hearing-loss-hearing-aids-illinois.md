@@ -61,3 +61,5 @@ Quotations checked: 16. Claims scope-checked: 34. Scope defects: 2. Corrections 
 Verdict: publish-ready after corrections. Two sentences apply Original Medicare's rule that "your parent pays all costs" to every parent with Medicare. They must say "a parent with Original Medicare". All quotations are word-perfect, and every other figure, phone number, date and link holds today.
 
 Reader: agent in cse_014eaiSbxiynXPEXXNuFJKd7
+
+Corrections applied: drafts 3620ceb, 2026-12-05, cse_014eaiSbxiynXPEXXNuFJKd7 (both scope defects and all five recommended additions)

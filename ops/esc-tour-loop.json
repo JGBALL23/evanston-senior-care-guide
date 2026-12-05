@@ -1160,19 +1160,19 @@
    "found_utc": "2026-12-05T08:23Z"
   },
   {
-   "id": "ACQ-630",
-   "task": "Apply the corrections and recommended additions of ops/reviews/parent-hearing-loss-hearing-aids-illinois.md to the drafts page (one commit)",
+   "id": "ACQ-631",
+   "task": "Verify the corrections to parent-hearing-loss-hearing-aids-illinois",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "correct:parent-hearing-loss-hearing-aids-illinois:737b198",
+   "key": "verify:parent-hearing-loss-hearing-aids-illinois:3620ceb",
    "priority": 1,
-   "evidence": "review packet ACQ-627, verdict publish-ready after corrections (2 scope defects, 5 recommended additions)",
+   "evidence": "correction commit 3620ceb on drafts (ACQ-630)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "one correction commit on drafts with the five checks passing and quotecheck all FOUND; 'Corrections applied' line in the packet; verify task queued",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-05T08:23Z"
+   "found_utc": "2026-12-05T08:25Z"
   }
  ],
  "completed": [
@@ -16770,6 +16770,28 @@
    ],
    "done_utc": "2026-12-05T08:23Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-630",
+   "task": "Apply the corrections and recommended additions of ops/reviews/parent-hearing-loss-hearing-aids-illinois.md to the drafts page (one commit)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:parent-hearing-loss-hearing-aids-illinois:737b198",
+   "priority": 1,
+   "evidence": "review packet ACQ-627, verdict publish-ready after corrections (2 scope defects, 5 recommended additions)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one correction commit on drafts with the five checks passing and quotecheck all FOUND; 'Corrections applied' line in the packet; verify task queued",
+   "status": "done",
+   "found_utc": "2026-12-05T08:23Z",
+   "result": "Applied in one drafts commit 3620ceb: the two scope defects (a parent with Original Medicare pays all costs) and all five recommended additions (other insurance changes what is owed; Medicaid choice of any enrolled provider; VA registration documents and A&A reworded as separate; IDHHC table: 30-business-day return privilege since 1 Jan 2024; coverage mandate for all ages since 1 Jan 2025, paraphrased without quotation marks because the table loads from a JSON file). Checks: build ok, test.js 669/669, check-guides 4078/0, citations 196, mobile-nav skipped, quotecheck 16/16.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "drafts 3620ceb"
+   },
+   "done_utc": "2026-12-05T08:25Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -16780,7 +16802,7 @@
   "picked": "none",
   "why": "Worked: draft-review sweep +0 and publish plan +0 (only draft already in batch #187 inside package #188); stopped: no-worthwhile-work; resume: demand-questions sweep 08:10Z"
  },
- "last_verified_action": "ACQ-628 done 2026-12-05T08:23Z: Built parent-dental-dentures-medicare-medicaid-illinois on drafts (fc7a3b7): Original Medicare's dental rule and its narrow covered cases with costs (2026 Part…",
+ "last_verified_action": "ACQ-630 done 2026-12-05T08:25Z: Applied in one drafts commit 3620ceb: the two scope defects (a parent with Original Medicare pays all costs) and all five recommended additions (other insuranc…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -17753,13 +17775,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbxiynXPEXXNuFJKd7",
-   "utc": "2026-12-05T08:23Z",
+   "utc": "2026-12-05T08:25Z",
    "since_utc": "2026-12-05T08:12Z",
-   "productive_min": 3,
+   "productive_min": 5,
    "deliverables": [
     "guide:drafts 737b198",
     "review_packet:ops/reviews/parent-hearing-loss-hearing-aids-illinois.md",
-    "guide:drafts fc7a3b7"
+    "guide:drafts fc7a3b7",
+    "correction:drafts 3620ceb"
    ]
   },
   "monitor": {
