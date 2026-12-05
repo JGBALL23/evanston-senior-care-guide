@@ -1145,21 +1145,6 @@
    "note": " | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG): 0 of 10 ready; routes checked today in ops/research/listings-2026-12-05.md. 211 Metro Chicago's free Resource Listing Application is the strongest form but its inclusion policy needs a public contact email on the site (none on main today); New Trier Township's Agency Resource Directory is 403 here (rules unreadable); EPL directory and the City's community-resources page are 404; Alzheimer's/AARP finder and BBB list providers or businesses only. Unblocks with a public contact address on the site (supervising session or Joseph) and the supervising session's browser for New Trier Township."
   },
   {
-   "id": "ACQ-627",
-   "task": "Review parent-hearing-loss-hearing-aids-illinois under the review rules",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "review:parent-hearing-loss-hearing-aids-illinois",
-   "priority": 1,
-   "evidence": "build commit 737b198 on drafts (ACQ-626)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/parent-hearing-loss-hearing-aids-illinois.md with its counts and verdict",
-   "status": "ready",
-   "found_utc": "2026-12-05T08:18Z"
-  },
-  {
    "id": "ACQ-628",
    "task": "Build a guide on drafts: does Medicare or Illinois Medicaid pay for our parent's dental care and dentures, what the VA covers, and what changes in a nursing home",
    "workstream": "build",
@@ -16715,6 +16700,30 @@
    "lesson": "Illinois-specific autocomplete still surfaces uncovered benefit questions next to the vision guide pattern.",
    "done_utc": "2026-12-05T08:18Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-627",
+   "task": "Review parent-hearing-loss-hearing-aids-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:parent-hearing-loss-hearing-aids-illinois",
+   "priority": 1,
+   "evidence": "build commit 737b198 on drafts (ACQ-626)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/parent-hearing-loss-hearing-aids-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-05T08:18Z",
+   "result": "Independent reader (agent in this session, fresh context, fixed brief) reviewed parent-hearing-loss-hearing-aids-illinois at drafts 737b198: 16/16 quotations FOUND, 34 claims scope-checked, 2 scope defects (two sentences applied Original Medicare's 'pays all costs' to every parent with Medicare), 5 recommended additions. Verdict: publish-ready after corrections.",
+   "verdicts": [
+    "publish-ready after corrections"
+   ],
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/parent-hearing-loss-hearing-aids-illinois.md"
+   },
+   "done_utc": "2026-12-05T08:22Z"
   }
  ],
  "blocked": [],
@@ -16725,7 +16734,7 @@
   "picked": "none",
   "why": "Worked: draft-review sweep +0 and publish plan +0 (only draft already in batch #187 inside package #188); stopped: no-worthwhile-work; resume: demand-questions sweep 08:10Z"
  },
- "last_verified_action": "ACQ-626 done 2026-12-05T08:18Z: Built parent-hearing-loss-hearing-aids-illinois on drafts (737b198): what Original Medicare pays (diagnostic hearing/balance exams, audiologist once in 12 mont…",
+ "last_verified_action": "ACQ-627 done 2026-12-05T08:22Z: Independent reader (agent in this session, fresh context, fixed brief) reviewed parent-hearing-loss-hearing-aids-illinois at drafts 737b198: 16/16 quotations F…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -17698,14 +17707,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbxiynXPEXXNuFJKd7",
-   "utc": "2026-12-05T08:21Z",
+   "utc": "2026-12-05T08:22Z",
    "since_utc": "2026-12-05T08:12Z",
    "productive_min": 0,
    "deliverables": [
-    "guide:drafts 737b198"
+    "guide:drafts 737b198",
+    "review_packet:ops/reviews/parent-hearing-loss-hearing-aids-illinois.md"
    ],
    "current": {
-    "what": "plan:demand",
+    "what": "ACQ-628",
     "since_utc": "2026-12-05T08:21Z"
    }
   },
