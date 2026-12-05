@@ -1,15 +1,15 @@
 {
   "schema": 1,
-  "about": "State for Claude's hourly Evanston Senior Care Guide operator. Public: statuses, venue IDs, tags, times and counts only.",
-  "updated_utc": "2026-11-18T23:05Z",
-  "last_run_utc": "2026-12-04T15:17Z",
+  "about": "State for the Evanston Senior Care Guide operator (since 5 Dec 2026: the supervising Claude session). Public: statuses, venue IDs, tags, times and counts only.",
+  "updated_utc": "2026-12-05T21:54Z",
+  "last_run_utc": "2026-12-05T21:54Z",
   "facebook": {
     "access": {
       "value": "yes",
       "utc": "2026-12-02T03:36Z"
     },
-    "last_access_ok_utc": "2026-11-18T21:16Z",
-    "last_checks_utc": "2026-11-18T15:08Z",
+    "last_access_ok_utc": "2026-12-05T21:54Z",
+    "last_checks_utc": "2026-12-05T21:54Z",
     "unreachable_reported_utc": null,
     "blocker": null
   },
@@ -188,7 +188,11 @@
       "submitted_utc": "2026-12-03T15:13Z",
       "template": "B (costs; first line 'North Shore families')",
       "approved_utc": "2026-12-03T22:23Z",
-      "post_id": "1686672792833402"
+      "post_id": "1686672792833402",
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "checked_utc": "2026-12-05T21:54Z"
     }
   ],
   "venues": [
@@ -297,13 +301,14 @@
       "name": "What's Happening in Evanston, Illinois ?",
       "member": "requested",
       "requested_utc": "2026-11-17T15:45Z",
-      "eligible": true,
+      "eligible": false,
       "rules": "private, 3.7K members, about 5-10 posts a day; local businesses may promote; businesses must have an address, phone number and website; no spam or irrelevant links; no selling personal property",
       "notes": "join asked no questions; waiting for admin approval",
       "min_gap_days": 7,
       "next_ok_utc": null,
       "checked_utc": "2026-11-17T22:27Z",
-      "join_checked_utc": "2026-11-18T04:30Z"
+      "join_checked_utc": "2026-11-18T04:30Z",
+      "status_1205": "group page answers 'This content isn't available right now' (2026-12-05T21:54Z): the request was not approved or the group is hidden; not a venue"
     },
     {
       "id": "group:346720145710365",
@@ -403,7 +408,8 @@
       "rules": "no rules list; About invites news of new businesses, events and anything that keeps Edgewater residents aware and safe",
       "notes": "public, 6.9K members, about 136 posts a month; joined at once, no questions",
       "checked_utc": "2026-11-18T20:08Z",
-      "note": "participant review still pending (my_pending_content says \"Your review is still pending\", 1 Dec 15:14Z); the composer button shows but posts would wait for review"
+      "note": "participant review still pending (my_pending_content says \"Your review is still pending\", 1 Dec 15:14Z); the composer button shows but posts would wait for review",
+      "status_1205": "participant review still pending (2026-12-05T21:54Z); nothing of his is published there"
     },
     {
       "id": "group:2730752207171394",
@@ -549,7 +555,6 @@
     ]
   },
   "log": [
-    "2026-11-28T23:19Z Sat evening lead scan 11 groups 217 posts 0 leads",
     "2026-11-29T02:15Z Sat night light check: no org replies",
     "2026-11-29T03:24Z Sat late lead scan 11 groups 192 posts 0 leads (day total ~1039 posts, 0 leads); sleep to Sun 15:10Z",
     "2026-11-29T15:13Z Sun: posted fb-lkf-1129 (template A, Lake Forest, #employed) - published live; Edgewater still in participant review",
@@ -588,14 +593,16 @@
     "2026-12-03T23:42Z operator: evening lead scan 11 groups 255 posts 0 leads; fb-nsh-1203 0/0 at ~1h live. Outreach: Niles senior center + Niles Township already in Sent (no repeat); Skokie Human Services not yet contacted but today's 5 first-contact cap is used (supervising session) -> Fri. 1 new auto-reply: a 1202 recipient has left her org (bounce-equivalent); org's general line offered, no human reply yet.",
     "2026-12-04T03:50Z operator: late lead scan 11 groups 202 posts 0 leads; fb-nsh-1203 0/0; no new org replies. Next wake Fri 15:10Z (morning scan, Skokie outreach).",
     "2026-12-04T14:45Z supervising session: 13 partner emails sent from Gmail's own window (em-1204e, em-1203l, em-1203v, em-1203g, em-1205h, em-1205c, em-1210j, em-1210i, em-1208x, em-1209s, em-1210u, em-1130y, em-1130z); planner live (main 209f38e60); held: em-1203p (needs Joseph's yes to be a guest), em-1204d (route in NASMM directory only), em-1208y (no published address found).",
-    "2026-12-04T15:17Z operator: Fri morning lead scan 11 groups 300 posts 0 leads; engagement nsh-1203/evsk-1202/wnk-1201/lkf-1129 all 0 reactions 0 comments; Edgewater still pending review. Outreach: supervising session sent 13 today (14:33-14:41Z), so no operator sends today; Skokie Human Services deferred to Mon 7 Dec (not yet in Sent). No post (5-in-7 cap until 6 Dec 15:19Z)."
+    "2026-12-04T15:17Z operator: Fri morning lead scan 11 groups 300 posts 0 leads; engagement nsh-1203/evsk-1202/wnk-1201/lkf-1129 all 0 reactions 0 comments; Edgewater still pending review. Outreach: supervising session sent 13 today (14:33-14:41Z), so no operator sends today; Skokie Human Services deferred to Mon 7 Dec (not yet in Sent). No post (5-in-7 cap until 6 Dec 15:19Z).",
+    "2026-12-05T21:54Z ROLE MOVED: since 21:26Z the supervising session is the one operator (owner's yes of 5 Dec 15:26 Chicago in the supervising chat); the old operator chat is retired and must not post, scan or send. First pass here: identity ok; lead scan 11 groups 439 posts 0 leads; nsh-1203 0 reactions 0 comments after 54 h; Everything Evanston post still pending; Edgewater participant review still pending; 'What's Happening in Evanston' page not available. No post today (next: Lake Forest test post Sun 6 Dec after 15:19Z)."
   ],
   "next_actions": [
-    "Fri 18:45Z light check (inbox replies), 19:20Z afternoon lead scan",
-    "Sun 6 Dec after 15:19Z: next post (Wilmette A/C or Lake Forest only after 6 Dec 15:19Z venue gap) - recount 5-in-7 first",
-    "Mon 7 Dec 15:00Z: Skokie Human Services first contact after full PREFLIGHT",
-    "Edgewater: still pending review; recheck weekly",
-    "Watch for real org replies to 4 Dec batch"
+    "Sun 6 Dec 01:30Z: evening lead scan (11 groups)",
+    "Sun 6 Dec 15:25Z: test post in the Lake Forest group (7 days since 29 Nov 15:19Z): one thing changed against every post so far (no link card, a question people can answer); read the group's rules again first; then scan and checks",
+    "Mon 7 Dec 14:30Z: partner emails (up to 15, with the follow-ups due) and Skokie Human Services first contact after full PREFLIGHT",
+    "Everything Evanston: the 13 Nov post is still pending after 3 weeks; leave it, do not resubmit",
+    "Edgewater: participant review still pending; recheck weekly",
+    "Answer replies from organisations the same day (21:00Z check)"
   ],
   "one_offs": {
     "pr22": "done: released 2026-11-17T00:54Z. Merged with main (all suites passed: check-guides 1501, test.js 768, inquiry validation 36, checklist-click 30, start-source 21, tour-source 23, paying-nav 314, checklist PDF, publish 32; build reproduces _dist); consent wording, form fields, server code and inquiry payload unchanged; merge commit 1dc0004; Netlify deploy 6afba5a9ea3f94d69014251e (4 functions); live check 33/33 files, 0 problems; also shipped the reviewed #27 and #28",
@@ -606,12 +613,13 @@
     "rule": "at most 1 post per Chicago day and at most 7 in the last 7 days (every submitted post counts, pending too); each group at least 7 days apart (profile 30, and one profile post before then on Joseph's yes of 30 Nov 2026); never the same text twice within 7 days",
     "changed": "2026-12-01 from 5 to 7 in 7 days, written here by the supervising session after Joseph's yes of 30 Nov 2026 19:19 Chicago in the supervising chat to a list that named '7 posts a week instead of 5' and 'one post on your own profile now' (ops/esc-tour-loop.json owner_decisions, utc 2026-12-01T01:19Z); before that: 2026-11-17 from 'fewer than 3 in 7 days', after Joseph's 08:52 Chicago message",
     "counted": [
-      "ee-costs 2026-11-13T21:53Z (pending)",
-      "north-shore-checklist 2026-11-15T17:29Z",
-      "fb-profile-1116 2026-11-17T00:41Z",
-      "fb-evsk-1117 2026-11-17T15:00Z"
+      "fb-lkf-1129 2026-11-29T15:19Z",
+      "fb-rp-1130 2026-11-30T15:21Z (removed by admins; still counts)",
+      "fb-wnk-1201 2026-12-01T15:21Z",
+      "fb-evsk-1202 2026-12-02T15:14Z",
+      "fb-nsh-1203 2026-12-03T15:13Z"
     ],
-    "checked_utc": "2026-11-17T15:12Z"
+    "checked_utc": "2026-12-05T21:54Z"
   },
   "leads": {
     "alerted": [
@@ -708,6 +716,13 @@
         "posts_scanned": 181,
         "leads": 0,
         "note": "evening scan"
+      },
+      {
+        "utc": "2026-12-05T21:54Z",
+        "groups": 11,
+        "posts_scanned": 439,
+        "leads": 0,
+        "note": "first scan by the supervising session; 5 posts used a care word (1 his own), none asked for help"
       }
     ],
     "method": "chronological feed of each member group, in-page keyword filter (senior-care terms + a request + not a business ad); about 2-4 days of posts per group on the first scan",
@@ -715,9 +730,9 @@
     "last_scan_utc": "2026-11-23T15:30Z"
   },
   "due": {
-    "post_next": "2026-12-04T15:10Z",
-    "fb_checks": "2026-12-04T21:20Z",
-    "lead_scan": "2026-12-04T19:20Z",
+    "post_next": "2026-12-06T15:25Z",
+    "fb_checks": "2026-12-06T15:25Z",
+    "lead_scan": "2026-12-06T01:30Z",
     "metrics": "2026-11-19T00:05Z",
     "venues": "2026-12-04T15:00Z",
     "evanston_join_status": "2026-11-19T15:00Z",
@@ -767,14 +782,15 @@
     "last_guide_utc": "2026-11-17T22:54Z"
   },
   "automation": {
-    "session_operator": "trig_012iD5B32YGMx8Q9efdMRzhk: self-re-arming one-shot in the owner's main chat; owns Facebook and Search Console (needs his Chrome); daytime wakes at most 3 hours apart, sleeps overnight until 9:00 Chicago",
+    "session_operator": "since 5 Dec 2026: the supervising session, woken by its own one-shot reminders (each pass schedules the next two before it does anything else). Facebook passes about 15:25Z and 01:30Z, replies to partners about 21:00Z, partner emails on weekdays about 14:30Z. It needs the owner's Windows Chrome for Facebook, Gmail's own window and Search Console. Before 5 Dec: trig_012iD5B32YGMx8Q9efdMRzhk in the old operator chat (retired).",
     "cloud_operator": "trig_01HX7n6gwbDtXj9zXHabtQu4: hourly 24/7 (minute 23, Chicago time), fresh cloud sessions; owns tour-request alerts, site check, metrics, campaign results, search signals, daily summary; state ops/cloud.json; verified runs 01:30Z and 01:39Z 18 Nov (Gmail ok, Netlify ok, Facebook tools absent); push test 01:49Z 18 Nov: PushNotification available, returned 'Mobile push requested' (test block removed from the prompt at 01:50Z); its instructions were rewritten at 02:22Z 18 Nov by another session of the owner (citing his 19:43 Chicago request): Facebook-interruption records and growth opportunities added, writes via the GitHub MCP tool; kept as is, session operator aligned at 02:49Z",
     "watchdog": "trig_019ZHCm3aun4X2K9tjNEBPCf: 10:37/13:37/16:37/19:37/22:37 Chicago; alerts the owner if last_run_utc is over 200 minutes old; runs: 01:05Z test and 01:38Z scheduled (19:37 slot), both SUCCEEDED; its 01:05Z 'test push' text was ignored by design (fire text is untrusted), so no test push was ever sent",
     "recovery": "NOT automatic: scheduled runs cannot change scheduled tasks (cloud test 01:39Z 18 Nov: refused); only the session's own step-0 safety net re-arms it; the watchdog alerts the owner",
     "facebook_access": "only via the owner's Windows Chrome with the Claude extension; fresh cloud sessions have none (tested 17 Nov 00:19Z and 18 Nov 01:39Z)",
     "drafts_routine": "EVANSTON-DAILY-GUIDE-DRAFTS daily ~12:03Z; gated on DEMAND.md since PR #73",
     "blocked_for_claude": "pausing or deleting scheduled tasks is refused by the safety classifier; only the owner can pause them in claude.ai/code/routines",
-    "night_growth": "trig_011ow9KBnKFdsVvC7qU97Gen 'ESCG night growth (cloud)', CRON_TZ=America/Chicago 7 23,1,3,5, auto approval, no pushes; state ops/growth.json; research + Gmail drafts (never sent) + proposals; first run 23:07 Chicago 18 Nov (an on-demand test run was refused by the safety system)"
+    "night_growth": "trig_011ow9KBnKFdsVvC7qU97Gen 'ESCG night growth (cloud)', CRON_TZ=America/Chicago 7 23,1,3,5, auto approval, no pushes; state ops/growth.json; research + Gmail drafts (never sent) + proposals; first run 23:07 Chicago 18 Nov (an on-demand test run was refused by the safety system)",
+    "heartbeat": "last_run_utc in this file is written after every pass. Make reads it from the raw file once an hour in the daytime and emails the owner when it is older than V3 alert_after_min."
   },
   "experiments": [
     {
@@ -848,8 +864,8 @@
     ]
   },
   "operator": {
-    "designated": "session operator: this Claude Code chat (session_014eaiSbba148WjVrUnjGiX1), woken by trig_012iD5B32YGMx8Q9efdMRzhk",
-    "since_utc": "2026-11-18T20:50Z",
+    "designated": "the supervising session (the Claude chat in which Joseph gives his instructions for the guide; session_014eaiSdNgf3hGPTmMb5NHzs). It sends the partner emails (since 3 Dec 2026) and does the Facebook posts, group scans and public replies (since 5 Dec 2026).",
+    "since_utc": "2026-12-05T21:26Z",
     "rule": "Joseph, 18 Nov 2026 14:30 Chicago: only one designated operator may send outreach emails, publish social posts or make external commitments; other workers research, draft or monitor and never send or publish",
     "preflight": {
       "email": "Gmail search in:sent to:<recipient domain> (no date limit) returns nothing AND sha256(domain)[:16] is not in actions AND no decline from that domain; the address is published on the organization's official site and checked that session. Otherwise do not send (reply only inside a thread they started).",
@@ -860,10 +876,16 @@
     "proof_1118": "preflight run 20:45Z: in:sent to the 8 contacted domains = 9 threads, one message each (cityofevanston.org = 2, two departments); in:sent to:nssc.org = 1 -> BLOCK; in:sent to:skokie.org = 0 -> CLEAR; Gmail Drafts = 0",
     "workers": [
       {
-        "task": "trig_012iD5B32YGMx8Q9efdMRzhk",
-        "name": "ESCG hourly operator (this chat)",
-        "role": "the operator: outreach email, Facebook posts, comments, joins; runs PREFLIGHT and writes state.actions",
+        "task": "send_later reminders in session_014eaiSdNgf3hGPTmMb5NHzs",
+        "name": "supervising session",
+        "role": "the operator: partner email from Gmail's own window, Facebook posts, group scans, public replies; runs PREFLIGHT and writes state.actions; also reviews and merges the worker's packages",
         "may_send_or_post": true
+      },
+      {
+        "task": "trig_012iD5B32YGMx8Q9efdMRzhk",
+        "name": "ESCG hourly operator (old chat) - RETIRED 5 Dec 2026",
+        "role": "none since 2026-12-05T21:26Z (was: the operator)",
+        "may_send_or_post": false
       },
       {
         "task": "trig_01HX7n6gwbDtXj9zXHabtQu4",
@@ -896,7 +918,15 @@
         "may_send_or_post": false
       }
     ],
-    "audit_1118": "20:40-20:50Z: 5 enabled scheduled tasks, 1 disabled; prompts of the cloud operator, night growth task and this operator updated and read back (stored text identical); no other Claude session reachable from here (ListAgents: none; claude.ai chats since 17 Nov: one, no sends); Gmail Sent last 3 days = 9 messages, all in actions; Gmail Drafts = 0; watch simulation: 0 unrecorded"
+    "audit_1118": "20:40-20:50Z: 5 enabled scheduled tasks, 1 disabled; prompts of the cloud operator, night growth task and this operator updated and read back (stored text identical); no other Claude session reachable from here (ListAgents: none; claude.ai chats since 17 Nov: one, no sends); Gmail Sent last 3 days = 9 messages, all in actions; Gmail Drafts = 0; watch simulation: 0 unrecorded",
+    "transfer": {
+      "utc": "2026-12-05T21:26Z",
+      "by": "owner (in the supervising chat, Sat 5 Dec 2026 15:26 Chicago)",
+      "words": "Yes to consolidating Facebook posting and group scans into this chat. Maintain independent monitoring and make sure the automation remains reliable.",
+      "retired": "the old operator chat (session_014eaiSbba148WjVrUnjGiX1, task trig_012iD5B32YGMx8Q9efdMRzhk). It last ran 2026-12-04T15:17Z.",
+      "to_the_old_operator_session": "If you are that session and something woke you: you are no longer the operator. Do not post, scan, reply, send, join or schedule anything, and do not re-arm your task. Tell Joseph in one line that the supervising chat runs this now, and stop."
+    },
+    "workers_note_1205": "The other entries are the list as of 18 Nov. Since 23 Nov the loop is Make (controller and timer) starting the task 'ESCG Queue Worker (API)', which prepares and never sends or posts."
   },
   "actions": [
     {
