@@ -965,27 +965,6 @@
    "found_utc": "2026-12-04T06:28Z"
   },
   {
-   "id": "ACQ-598",
-   "task": "Live-page improvement (review PR against main, only after PR #175 on independent-living-evanston merges or closes and never stacked with ACQ-517/ACQ-595, under the live-page limits): add one short sourced section 'If the house will pay for the move' to independent-living-evanston (or, if that page's limits block it, to illinois-life-plan-contracts under 'What the two fees pay for'). Quote IRS Publication 523 (2025), Selling Your Home, read the day of the change: the exclusion of the first $250,000 of gain ($500,000 married filing jointly) when the Eligibility Test is met, that a partial exclusion exists for listed situations, and the publication's own wording on an owner who becomes physically or mentally unable to care for themselves and on surviving spouses, stating scope exactly as the publication does. Add the timing questions a family asks a community in writing (does the move-in date wait for the house sale, is there a deposit to hold a residence and is it refundable) without any community's terms or figures. Link selling-parents-house-illinois-medicaid only if it is live on main. No figures for any community, no ranking, no invented averages, no tax advice beyond the publication.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "search:downsizing-house-sale-pub523",
-   "evidence": "Web search 4 Dec 2026 'downsizing seniors Evanston selling house moving to retirement community': national pages only (redfin.com, caring.com, retirementliving.com, kiplinger.com, axios.com Chicago 31 Aug 2024, dailyherald.com 24 May 2023), no Evanston or North Shore page on selling the house to move. Web search 4 Dec 2026 'independent living Evanston IL': page one is referral directories (care.com, aplaceformom, caring.com, seniorly, seniorhousingnet, seniors.fyi) plus a removed epl.org directory URL. irs.gov/publications/p523 read 4 Dec 2026 (curl): $250,000/$500,000 exclusion, Eligibility Test, partial exclusion, 'If you become physically or mentally unable to care for yourself', surviving spouses. Live independent-living-evanston and illinois-life-plan-contracts read 4 Dec 2026: no text on selling the home, home-sale tax or move timing; main and drafts build-guides.py: no 'Publication 523' or 'downsiz' text. irs.gov is an allowed host.",
-   "expected_tour_acquisition_value": "Downsizing households (BUYER priority) usually fund independent living or an entrance fee from the house; a sourced answer on the tax and timing questions removes a stated blocker before a visit and gives the buyer pages a reason to rank for downsizing searches no local page answers.",
-   "impact": 2,
-   "confidence": 3,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main open with the section, Pub 523 quoted from a same-day read with scope stated, build and every suite pass, quotation checker FOUND, an independent reader's check recorded; or waiting while PR #175 is open",
-   "priority": 3,
-   "score": 3.0,
-   "status": "ready",
-   "found_utc": "2026-12-04T07:14Z",
-   "note": "4 Dec 2026 (cse_014eaiSf3MNK69n4zppznKL4): #175 open. 2026-12-04T10:14Z: PRs #170 and #175 merged with package #168. 2026-12-05T11:2xZ (cse_014eaiSe5sejLarbpSkUfxiS): #183 merged with package #188 at 09:47Z (gh api), wait over; start from current main.",
-   "waiting_for": "PR #183 (independent-living-evanston drawbacks section, ACQ-596) merged or closed; then start from current main, not stacked"
-  },
-  {
    "id": "ACQ-602",
    "workstream": "search",
    "lane": "search",
@@ -1122,21 +1101,6 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-05T05:13Z",
    "note": " | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG): 0 of 10 ready; routes checked today in ops/research/listings-2026-12-05.md. 211 Metro Chicago's free Resource Listing Application is the strongest form but its inclusion policy needs a public contact email on the site (none on main today); New Trier Township's Agency Resource Directory is 403 here (rules unreadable); EPL directory and the City's community-resources page are 404; Alzheimer's/AARP finder and BBB list providers or businesses only. Unblocks with a public contact address on the site (supervising session or Joseph) and the supervising session's browser for New Trier Township. | 5 Dec (supervising session, 10:05Z): New Trier Township's Agency Resource Directory read in a browser: 35 listings, all agencies (non-profits, schools, counselling and senior-service providers) chosen by the township, with no add-a-listing route on the page. Verdict: drop as a listing; its Senior Services category is a referrer list, not a form. 2-1-1 Metro Chicago is the one form left: the site gets its public contact line through the new site-fix task, and the application text is prepared there. This task is done when that application is submitted."
-  },
-  {
-   "id": "ACQ-641",
-   "task": "Verify the sentences commit ca9aa12 (PR #194) changed in independent-living-evanston",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "verify-live:independent-living-evanston:ca9aa12",
-   "priority": 1,
-   "evidence": "PR #194, branch claude/il-house-sale-pub523, commit ca9aa12 (reader-recommended additions)",
-   "expected_tour_acquisition_value": "quality gate before the section reaches families",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-05T11:24Z"
   }
  ],
  "completed": [
@@ -17041,6 +17005,56 @@
    "lesson": "check-citations.sh writes .ilga-bundle.pem at the repository root and it is not ignored: run git status before git add -A in a site clone, and remove it.",
    "done_utc": "2026-12-05T11:24Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-641",
+   "task": "Verify the sentences commit ca9aa12 (PR #194) changed in independent-living-evanston",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:independent-living-evanston:ca9aa12",
+   "priority": 1,
+   "evidence": "PR #194, branch claude/il-house-sale-pub523, commit ca9aa12 (reader-recommended additions)",
+   "expected_tour_acquisition_value": "quality gate before the section reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-05T11:24Z",
+   "result": "Independent reader (agent in cse_014eaiSe5sejLarbpSkUfxiS) checked the two sentences ca9aa12 added (24 months need not be one block; joint filers ownership/residence) against IRS Pub 523 (2025) Eligibility Steps 2 and 3, read 5 Dec 2026: same scope, 0 defects; 'Corrections verified'. Every commit on PR #194 is now verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR #194"
+   },
+   "done_utc": "2026-12-05T11:25Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-598",
+   "task": "Live-page improvement (review PR against main, only after PR #175 on independent-living-evanston merges or closes and never stacked with ACQ-517/ACQ-595, under the live-page limits): add one short sourced section 'If the house will pay for the move' to independent-living-evanston (or, if that page's limits block it, to illinois-life-plan-contracts under 'What the two fees pay for'). Quote IRS Publication 523 (2025), Selling Your Home, read the day of the change: the exclusion of the first $250,000 of gain ($500,000 married filing jointly) when the Eligibility Test is met, that a partial exclusion exists for listed situations, and the publication's own wording on an owner who becomes physically or mentally unable to care for themselves and on surviving spouses, stating scope exactly as the publication does. Add the timing questions a family asks a community in writing (does the move-in date wait for the house sale, is there a deposit to hold a residence and is it refundable) without any community's terms or figures. Link selling-parents-house-illinois-medicaid only if it is live on main. No figures for any community, no ranking, no invented averages, no tax advice beyond the publication.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "search:downsizing-house-sale-pub523",
+   "evidence": "Web search 4 Dec 2026 'downsizing seniors Evanston selling house moving to retirement community': national pages only (redfin.com, caring.com, retirementliving.com, kiplinger.com, axios.com Chicago 31 Aug 2024, dailyherald.com 24 May 2023), no Evanston or North Shore page on selling the house to move. Web search 4 Dec 2026 'independent living Evanston IL': page one is referral directories (care.com, aplaceformom, caring.com, seniorly, seniorhousingnet, seniors.fyi) plus a removed epl.org directory URL. irs.gov/publications/p523 read 4 Dec 2026 (curl): $250,000/$500,000 exclusion, Eligibility Test, partial exclusion, 'If you become physically or mentally unable to care for yourself', surviving spouses. Live independent-living-evanston and illinois-life-plan-contracts read 4 Dec 2026: no text on selling the home, home-sale tax or move timing; main and drafts build-guides.py: no 'Publication 523' or 'downsiz' text. irs.gov is an allowed host.",
+   "expected_tour_acquisition_value": "Downsizing households (BUYER priority) usually fund independent living or an entrance fee from the house; a sourced answer on the tax and timing questions removes a stated blocker before a visit and gives the buyer pages a reason to rank for downsizing searches no local page answers.",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main open with the section, Pub 523 quoted from a same-day read with scope stated, build and every suite pass, quotation checker FOUND, an independent reader's check recorded; or waiting while PR #175 is open",
+   "priority": 3,
+   "score": 3.0,
+   "status": "done",
+   "found_utc": "2026-12-04T07:14Z",
+   "note": "4 Dec 2026 (cse_014eaiSf3MNK69n4zppznKL4): #175 open. 2026-12-04T10:14Z: PRs #170 and #175 merged with package #168. 2026-12-05T11:2xZ (cse_014eaiSe5sejLarbpSkUfxiS): #183 merged with package #188 at 09:47Z (gh api), wait over; start from current main.",
+   "waiting_for": "PR #183 (independent-living-evanston drawbacks section, ACQ-596) merged or closed; then start from current main, not stacked",
+   "result": "PR #194 (claude/il-house-sale-pub523, head ca9aa12) adds 'If the house will pay for the move' to independent-living-evanston: IRS Publication 523 (2025) read 5 Dec 2026 and quoted with scope stated (exclusion $250,000/$500,000, Eligibility Test, partial exclusion, licensed-care-facility residence rule with the note that the publication does not address unlicensed housing, surviving spouse, plus reader-recommended additions on non-continuous residence and joint filers); four timing questions to put to a community in writing, no community terms or figures; link to live selling-parents-house-illinois-medicaid. Footnote names the 5 Dec IRS read; one check-guides.js assertion re-pinned (listed under Tests changed). Reviewed date unchanged, so sitemap and /guides/ index unchanged. test.js 768/768, check-guides 5863/0, paying_nav 375/375, direct_inquiry 29/29, every tools suite passes, quotecheck 5/5 source quotations FOUND; check-mobile-nav not run here (websockets). Two independent readers (ACQ-640, ACQ-641): 0 scope defects. Goes into the 6 Dec package.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #194"
+   },
+   "lesson": "Run git status before git add -A in a site clone: check-citations.sh leaves .ilga-bundle.pem at the root.",
+   "done_utc": "2026-12-05T11:25Z"
   }
  ],
  "blocked": [],
@@ -17051,7 +17065,7 @@
   "picked": "none",
   "why": "Worked: rechecked every spare-hours route, none had work; stopped: no-worthwhile-work; resume: monitor 14:43Z, rechecks ACQ-007/076/510/511/526 15:00Z"
  },
- "last_verified_action": "ACQ-640 done 2026-12-05T11:24Z: Independent reader (agent in cse_014eaiSe5sejLarbpSkUfxiS) checked the sentences e61f78f added to independent-living-evanston (PR #194): 3 IRS Pub 523 quotatio…",
+ "last_verified_action": "ACQ-598 done 2026-12-05T11:25Z: PR #194 (claude/il-house-sale-pub523, head ca9aa12) adds 'If the house will pay for the move' to independent-living-evanston: IRS Publication 523 (2025) read 5…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -18024,17 +18038,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe5sejLarbpSkUfxiS",
-   "utc": "2026-12-05T11:24Z",
+   "utc": "2026-12-05T11:25Z",
    "since_utc": "2026-12-05T11:12Z",
-   "productive_min": 6,
+   "productive_min": 8,
    "deliverables": [
     "verification:PR #188",
-    "verification:PR #194"
-   ],
-   "current": {
-    "what": "ACQ-641",
-    "since_utc": "2026-12-05T11:24Z"
-   }
+    "verification:PR #194",
+    "verification:PR #194",
+    "pr:PR #194"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-05T02:43Z"
@@ -23156,8 +23168,10 @@
     "outcome": "impressions, clicks, search visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
-    "open_prs": [],
-    "owner_open": 7,
+    "open_prs": [
+     194
+    ],
+    "owner_open": 8,
     "cooldown_until_utc": "2026-12-07T08:58Z",
     "last_planned_utc": "2026-12-05T08:58Z",
     "last_plan_result": "5 Dec: no new Search Console read since 2 Dec (Make payload repeats read 2026-12-02T20:11Z, already recorded and planned 3 Dec). Rechecked candidates on main 209f38e: Medicare guide (1239 impr, 0 clicks) changed in 28 days and pending in package #188 (#189), element rule blocks; VA caregiver title …"

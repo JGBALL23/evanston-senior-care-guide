@@ -192,3 +192,16 @@ Corrections verified
 
 Reader: agent in cse_014eaiSe5sejLarbpSkUfxiS
 Recommended additions 1 and 2 applied: claude/il-house-sale-pub523 ca9aa12, 2026-12-05, cse_014eaiSe5sejLarbpSkUfxiS. Stray .ilga-bundle.pem removed in 325cb94.
+
+## Reader check 2026-12-05
+
+Independent reader, branch claude/il-house-sale-pub523 at commit ca9aa12 (two sentences added under "If the house will pay for the move", in build-guides.py and the built page identically), cloned to /tmp/reader-independent-living-evanston (no file changed). quotecheck: 6 quotations, 5 FOUND, 0 NEAR MATCH, 1 NOT FOUND; 10 cited pages, 0 unreadable. The NOT FOUND ("If the house will pay for the move") and the 4 short terms ("why now", "10 best", "average", "Looking in Evanston") are the page's own headings or phrases, none in the changed sentences, which hold no quotation marks. Fetched and read myself 2026-12-05: https://www.irs.gov/publications/p523 (200; "Publication 523 (2025), Selling Your Home / For use in preparing 2025 Returns"; "Page Last Reviewed or Updated: 30-Apr-2026"). No link, figure or source line added or removed by this commit; .ilga-bundle.pem is no longer tracked on the branch (removed in 325cb94).
+
+- "The 24 months of residence do not have to be one block of time: the publication says they can fall anywhere within the 5 years, which matters for a parent who moves first and sells later." Source, Pub 523 (2025), "Eligibility Step 3—Residence": "The 24 months of residence can fall anywhere within the 5-year period, and it doesn't have to be a single block of time. All that is required is a total of 24 months (730 days) of residence during the 5-year period." Same scope (anyone selling a main home, the 2025 edition the section names; the 5 years are those before the sale, as the preceding sentence says, so the remark about moving first and selling later does not overstate it).
+- "For a married couple filing jointly, only one spouse has to meet the ownership requirement, but each spouse must meet the residence requirement individually for the full exclusion." Source, Pub 523 (2025), "Eligibility Step 2—Ownership": "For a married couple filing jointly, only one spouse has to meet the ownership requirement."; "Eligibility Step 3—Residence": "Unlike the ownership requirement, each spouse must meet the residence requirement individually for a married couple filing jointly to get the full exclusion." Same scope (married couples filing jointly; "full exclusion" is the $500,000 figure quoted earlier in the section; the sentence does not claim these are the only conditions).
+
+Reader: agent in cse_014eaiSe5sejLarbpSkUfxiS
+
+Quotations checked: 0. Claims scope-checked: 2. Scope defects: 0. Corrections required: 0.
+Corrections verified
+Reader: agent in cse_014eaiSe5sejLarbpSkUfxiS
