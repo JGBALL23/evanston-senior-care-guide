@@ -805,6 +805,8 @@ SRC = {
                   'https://www.irs.gov/taxtopics/tc502'),
     "irs_p501": ('IRS \u2014 Publication 501 (2025), Dependents, Standard Deduction, and Filing Information',
                  'https://www.irs.gov/publications/p501'),
+    "irs_p523": ('IRS \u2014 Publication 523 (2025), Selling Your Home',
+                 'https://www.irs.gov/publications/p523'),
     "idoa_state_federal_book": ('Illinois Department on Aging — State & Federal Programs for '
                                 'Older Adults (booklet, Rev. 07/26)',
                                 'https://ilaging.illinois.gov/content/dam/soi/en/web/aging/resources/'
@@ -3024,9 +3026,13 @@ GUIDES = [
         # those websites, which this guide deliberately does not link to, so
         # the sources footnote says so rather than claim every figure came
         # from the list above.
+        # 2026-12-05 (ACQ-598): the IRS figures in "If the house will pay
+        # for the move" were read on 5 December 2026, after the review date.
         "figures_except": ("the listing-website figures under &ldquo;Looking in "
                            "Evanston&rdquo;, which were read from those websites "
-                           "the same day"),
+                           "the same day, and the IRS figures under &ldquo;If the "
+                           "house will pay for the move&rdquo;, read from IRS "
+                           "Publication 523 on 5 December 2026"),
         # The tour line's "how a request is handled" link lands here.
         "section_ids": {"Two ways to go from here": "two-ways"},
         "after_section": {"Visiting, and what a brochure cannot tell you": TOUR_CHECKLIST},
@@ -3043,7 +3049,7 @@ GUIDES = [
         # which is the one that says Medicare does not pay for it.
         "sources": srcs("idph_al_div", "medicare_ltc", "carescout", "nita_fares",
                         "evanston_access", "hacc_evanston", "hacc_waitlist_2021", "hacc_home",
-                        "idor_tax_relief"),
+                        "idor_tax_relief", "irs_p523"),
         "body": [
             ("What you are actually buying", [
                 "<p>Three things, and it helps to price them separately.</p>"
@@ -3227,6 +3233,72 @@ GUIDES = [
                 "</li></ul>",
                 "<p>None of these is a reason not to choose it. They are what to "
                 "have answered in writing before you do.</p>"
+            ]),
+            # 2026-12-05, ESCG worker ACQ-598: downsizing households usually pay
+            # for the move from the house, and no Evanston or North Shore page
+            # answers the tax and timing questions (web search 4 Dec 2026).
+            # Quotations are from IRS Publication 523 (2025), read 5 Dec 2026;
+            # its scope (the 2025 edition, a licensed care facility, a surviving
+            # spouse who has not remarried) is stated in the same sentences. No
+            # community's terms or figures.
+            ("If the house will pay for the move", [
+                "<p>For many households the move is paid for by selling the "
+                "house. Two questions come up before a visit: the tax on the "
+                "sale, and the timing.</p>",
+                "<p><strong>The tax on the sale.</strong> IRS Publication 523, "
+                "Selling Your Home, in its edition for 2025 tax returns, says: "
+                "&ldquo;If you meet certain conditions, you may exclude the first "
+                "$250,000 of gain from the sale of your home from your income and "
+                "avoid paying taxes on it. The exclusion is increased to $500,000 "
+                "for a married couple filing jointly.&rdquo; The conditions are "
+                "its Eligibility Test. Among them: owning the home for at least 24 "
+                "months of the 5 years before the sale, using it as the residence "
+                "for at least 24 months of those 5 years, and not having taken the "
+                "exclusion on another home sold in the 2 years before. Someone who "
+                "does not meet the test may still qualify for a partial exclusion, "
+                "which the publication allows when the main reason for the sale "
+                "was &ldquo;a change in workplace location, a health issue, or an "
+                "unforeseeable event&rdquo;.</p>",
+                "<p><strong>If a parent has already moved into care.</strong> The "
+                "publication says that if you become physically or mentally unable "
+                "to care for yourself, &ldquo;and you used the residence as your "
+                "main home for at least 12 months in the 5 years preceding the sale "
+                "or exchange, any time you spent living in a care facility (such as "
+                "a nursing home) counts toward your 2-year residence requirement, "
+                "so long as the facility has a license from a state or other "
+                "political entity to care for people with your condition.&rdquo; "
+                "That sentence names a licensed care facility. It does not say how "
+                "time in housing without a care licence, such as independent "
+                "living, is treated, so ask a tax professional before timing a sale "
+                "around it.</p>",
+                "<p><strong>If a parent is widowed.</strong> For a surviving spouse "
+                "who does not meet the 2-year ownership and residence requirements "
+                "alone and has not remarried at the time of the sale, the "
+                "publication lets the time the late spouse owned and lived in the "
+                "home count. It also says a surviving spouse may be able to take "
+                "the $500,000 exclusion instead of $250,000 when all of its "
+                "conditions are met, among them that the home is sold within 2 "
+                "years of the spouse&rsquo;s death.</p>",
+                "<p>That is the publication&rsquo;s summary for the year it covers, "
+                "not tax advice. The gain on one house, and any part of it used for "
+                "business or rental, change the answer; a tax professional can "
+                "work out the figures. If a parent may need Medicaid for care "
+                "later, the sale also changes what counts as an asset: "
+                '<a href="/guides/selling-parents-house-illinois-medicaid/">selling '
+                "a parent&rsquo;s house to pay for care in Illinois</a> covers how "
+                "Illinois Medicaid treats the home before and after it is sold.</p>",
+                "<p><strong>The timing.</strong> A house rarely sells on the day a "
+                "residence comes free. Ask each community, and get the answers in "
+                "writing:</p>"
+                '<ul class="res__list">'
+                "<li>Will the move-in date wait for the house to sell, and for how "
+                "long?</li>"
+                "<li>Is there a deposit to hold a residence? How much, and is it "
+                "refundable, in full or in part, if the house does not sell or the "
+                "plan changes?</li>"
+                "<li>If there is an entrance fee, is it due at signing, at move-in "
+                "or after the sale?</li>"
+                "<li>Does the monthly fee start at signing or at move-in?</li></ul>"
             ]),
             ("Looking in Evanston: what the lists leave out", [
                 "<p>Search for independent living in Evanston and listing websites "
