@@ -104,6 +104,14 @@ WORKSTREAM_LANE = {"build": "build", "assets": "build", "content": "build", "pub
                    "demand": "demand", "technical": "technical", "measurement": "measurement",
                    "discovery": "discovery", "system_test": "system"}
 WAKE_MIN, WAKE_MAX, WAKE_DEFAULT, WAKE_RETRY = 30, 2880, 720, 120
+# IDLE_WAKE_FLOOR (supervising session, 5 Dec 2026): after a session that ends with next "no", the next start is
+# at least this many minutes away, unless the daily package window or the monitoring pass is due sooner. Why:
+# on 4 and 5 Dec small items coming due one at a time (a lane's cooldown, one sweep angle, one recheck) each
+# started a session of a minute or less, 43 sessions in a day with more than half under eight minutes. Every
+# session reads the Procedure from Airtable, and on 5 Dec that workspace went to Airtable's Free plan: 1,000
+# API calls a month, about 32 sessions a day. Small items now ride along with the next session that has a
+# reason to start. Chained sessions (next "yes") are not touched: real work still continues at once.
+IDLE_WAKE_FLOOR = 120
 DUE_GRACE_MIN = 30
 FB_AVENUES = ("needs", "search", "channels", "quality", "frontier")
 FR_MIN_SESSION, FR_PER_DAY, FR_MAX_OPEN = 1, 4, 60
@@ -2009,6 +2017,15 @@ def main():
         if ops_why and bud["over"] and st["eligible"] > 0:
             # never earlier than the usage reserve allows: a start before that would only spend operations
             wake = max(int(wake or 0), wake_minutes(bud["resume_utc"], now))
+        if nxt == "no" and isinstance(wake, int):
+            # idle floor (see IDLE_WAKE_FLOOR): never later than the package window or the monitoring pass
+            hard = []
+            if pkw.get("enabled") and pkw.get("next_due_utc"):
+                hard.append(wake_minutes(pkw["next_due_utc"], now))
+            mon_last = parse_ts((c.get("monitor") or {}).get("last_utc"))
+            if mon_last:
+                hard.append(wake_minutes(fmt(mon_last + dt.timedelta(hours=a.monitor_hours) - grace(d)), now))
+            wake = max(wake, min([IDLE_WAKE_FLOOR] + hard))
         c["sessions"].insert(0, {"run": run, "start_utc": start, "end_utc": fmt(now), "launch": a.launch,
                                  "outcome": a.outcome, "done": a.done, "changed": a.changed, "tasks": a.tasks,
                                  "next": nxt, "wake_minutes": wake, "next_due_utc": st["next_due_utc"],
