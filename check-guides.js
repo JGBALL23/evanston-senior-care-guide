@@ -1148,8 +1148,12 @@ check("its JSON-LD dateModified agrees with its printed date",
    date; its "listed" date stays 2026-10-18. The other two keep 2026-10-18. */
 const ORIGINAL_UNCHANGED = [
   "illinois-supportive-living-program", "levels-of-senior-care-explained"];
+/* 2026-12-05: re-pinned from 26 November 2026 to 5 December 2026. The guide was
+   extended that day with Part B caregiver training (Medicare.gov coverage page and
+   Medicare & You 2027, pp. 37 and 39, read 5 Dec 2026), so its reviewed date moved;
+   its "listed" date stays 2026-10-18. ESCG worker ACQ-423. */
 check("the Medicare guide is dated the day it was re-verified",
-  dates[SLUGS.indexOf("does-medicare-pay-for-senior-care")] === "26 November 2026",
+  dates[SLUGS.indexOf("does-medicare-pay-for-senior-care")] === "5 December 2026",
   String(dates[SLUGS.indexOf("does-medicare-pay-for-senior-care")]));
 check("the original five that were not re-verified keep their 2026-10-18 date",
   ORIGINAL_UNCHANGED.every((s) => dates[SLUGS.indexOf(s)] === "18 October 2026"),
