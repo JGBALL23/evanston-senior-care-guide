@@ -980,9 +980,9 @@
    "done_when": "review PR against main open with the section, Pub 523 quoted from a same-day read with scope stated, build and every suite pass, quotation checker FOUND, an independent reader's check recorded; or waiting while PR #175 is open",
    "priority": 3,
    "score": 3.0,
-   "status": "waiting_on_owner",
+   "status": "ready",
    "found_utc": "2026-12-04T07:14Z",
-   "note": "4 Dec 2026 (cse_014eaiSf3MNK69n4zppznKL4): #175 open. 2026-12-04T10:14Z: PRs #170 and #175 merged with package #168 at 09:47Z (gh api), so the wait is over; start from current main.",
+   "note": "4 Dec 2026 (cse_014eaiSf3MNK69n4zppznKL4): #175 open. 2026-12-04T10:14Z: PRs #170 and #175 merged with package #168. 2026-12-05T11:2xZ (cse_014eaiSe5sejLarbpSkUfxiS): #183 merged with package #188 at 09:47Z (gh api), wait over; start from current main.",
    "waiting_for": "PR #183 (independent-living-evanston drawbacks section, ACQ-596) merged or closed; then start from current main, not stacked"
   },
   {
@@ -16981,6 +16981,28 @@
     "ref": "#193"
    },
    "done_utc": "2026-12-05T10:34Z"
+  },
+  {
+   "id": "ACQ-639",
+   "task": "Sort out what package #188 contained after Joseph's merge",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "after-merge:188",
+   "priority": 1,
+   "evidence": "gh api pulls/188: merged 2026-12-05T09:47:25Z (controller/package/merged_utc set by the supervisor, a022c9b); no after-merge task was queued",
+   "expected_tour_acquisition_value": "keeps the work list true so the next package and the lanes' limits reflect what is merged",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each contained PR checked merged/closed, lanes' open_prs cleaned, owner_review_needed line 1 corrected, live state checked against live.json",
+   "status": "done",
+   "found_utc": "2026-12-05T11:12Z",
+   "result": "Package #188 merged 2026-12-05T09:47Z (merge 396d0e0). gh api: #181-#187 and #189-#191 all closed and merged with it; none still open, so nothing superseded and nothing to re-merge. Removed the merged numbers from the lanes' open_prs (publish now empty; technical keeps #192, conversion #193). owner_review_needed line 1 rewritten from 'merge #188' to 'merged'. ACQ-598, waiting on #183, set ready. Live check 11:2xZ: /guides/parent-hearing-loss-hearing-aids-illinois/ still 404 and ops/live.json main is the 4 Dec commit 209f38e; the publish-after-merge task runs hourly from 06:27 Chicago (12:27Z), so not live yet is expected, not a held deploy. The monitor at 14:43Z rechecks.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR #188"
+   },
+   "done_utc": "2026-12-05T11:13Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -16991,7 +17013,7 @@
   "picked": "none",
   "why": "Worked: rechecked every spare-hours route, none had work; stopped: no-worthwhile-work; resume: monitor 14:43Z, rechecks ACQ-007/076/510/511/526 15:00Z"
  },
- "last_verified_action": "ACQ-600 done 2026-12-05T10:34Z: PR #193 (claude/calculator-at-point-of-use from main 396d0e0, commit 79338d5): one sentence at the end of 'What the Illinois figures say' in home-care-or-assis…",
+ "last_verified_action": "ACQ-639 done 2026-12-05T11:13Z: Package #188 merged 2026-12-05T09:47Z (merge 396d0e0). gh api: #181-#187 and #189-#191 all closed and merged with it; none still open, so nothing superseded an…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -17026,7 +17048,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 5 Dec (one merge, 4 minutes): merge #188. It holds three new guides (#187: a parent losing their sight; dental care and dentures; hearing aids, the last two added at 08:39Z on 5 Dec), five checked additions to live guides (independent living drawbacks #183, life plan 14-day illustration #186, Medicare caregiver training on the largest search page #189 with one date test re-pinned, Benefit Access help applying #190, Medigap Birthday Law and the Levy SHIP line #191) and four site fixes (#181, #182, #184, #185); no change to the tour form, consent, privacy or how Westminster Place appears. Every suite passes. After the merge nothing else is needed: the publish task puts it live within the hour.",
+  "PACKAGE 5 Dec: merged #188 on 5 Dec 09:47Z (three new guides, five additions to live guides, four site fixes); the publish task puts it live from 12:27Z. Nothing needs your merge until the 6 Dec package.",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec); one optional call to an office that publishes no email address: New Trier Township social services 847-446-8202 (the Northbrook call is dropped: its Senior Housing Resources page is now a directory of Northbrook housing sites and programs only, read 4 Dec, F848). Two web forms with texts ready: City of Evanston Aging Well Series presenter interest form (ops/proposals/evanston-aging-well-series-presenter.md, about 6 minutes) and Evanston Lighthouse Rotary's Contact Us form for a 20-minute talk (ops/proposals/evanston-lighthouse-rotary-talk.md, about 5 minutes).",
   "FOR THE OPERATOR (nothing for you to do): an indexing request in Search Console for /assisted-living-evanston/ (live with #91 since 28 Nov 21:30Z). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (tested 1 Dec, ACQ-379; all 13 emails sent 18-25 Nov went out that way, 9 from the second identity): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link from growth.json or ops/proposals, then open the sent copy and confirm no google.com/url. The six follow-ups in ops/proposals are rewritten as corrected first emails. Post texts for 2-10 Dec are ready in growth.json. ilga.gov: no browser check needed any more: the /legislation/ilcs/documents/ addresses redirect to /Documents/ for a browser and 404 only for a bare agent (I01, 1 Dec); the one dead statute link is fixed in #133. NEW 4 Dec: (1) for each Facebook group post from now on, note the member count the group shows on its About tab on the day of posting (a number only) next to the post's tag, so results can be read per 1,000 members (ACQ-518). (2) For the supervising session: drafts' check-guides.js and ROUTINE.md allow fewer citation hosts than main (missing ilga.gov, cityofevanston.org, thehacc.org; re-checked 4 Dec), so the 6 AM drafts routine cannot cite statutes or City pages; sync them with main and move DEMAND.md's couple line to ## Done (that guide is live) (ACQ-525). (3) The last tour-request notification in Gmail is from 5 Nov; on 5 Dec it is 30 days old: the tour path rota (INSPECT.md) wants one marked end-to-end test allowed. (4) For the supervising session, 5 Dec: ACQ-444 (the neutral Evanston directory) has its data but was not built: drafts ROUTINE.md forbids naming individual communities and claims about Westminster Place, and the worker's limits forbid changing how Westminster Place is presented; a ROUTINE.md exception plus an addendum, or a build by the supervising session, unblocks it. (5) For the supervising session, 5 Dec: LISTINGS (ACQ-622) 0 of 10 ready (ops/research/listings-2026-12-05.md): 211 Metro Chicago's free listing form needs a public contact email on the site first; New Trier Township's directory needs a browser to read its rules."
@@ -17964,8 +17986,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSe5sejLarbpSkUfxiS",
-   "utc": "2026-12-05T11:12Z",
-   "since_utc": "2026-12-05T11:12Z"
+   "utc": "2026-12-05T11:13Z",
+   "since_utc": "2026-12-05T11:12Z",
+   "productive_min": 1,
+   "deliverables": [
+    "verification:PR #188"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-05T02:43Z"
@@ -23054,10 +23080,8 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [
-     188
-    ],
-    "owner_open": 1,
+    "open_prs": [],
+    "owner_open": 0,
     "cooldown_until_utc": "2026-12-05T19:27Z",
     "last_planned_utc": "2026-12-05T07:27Z",
     "last_plan_result": "5 Dec 2026: only drafts page not on main (parent-losing-sight-medicare-va-illinois) is already ported in batch #187 (in package #188, cut 06:05Z); drafts head 9888e8b unchanged since the port; no other publish-ready packet missing from main. Nothing to package.",
@@ -23089,15 +23113,8 @@
     "outcome": "impressions, clicks, search visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
-    "open_prs": [
-     181,
-     183,
-     186,
-     189,
-     190,
-     191
-    ],
-    "owner_open": 13,
+    "open_prs": [],
+    "owner_open": 7,
     "cooldown_until_utc": "2026-12-07T08:58Z",
     "last_planned_utc": "2026-12-05T08:58Z",
     "last_plan_result": "5 Dec: no new Search Console read since 2 Dec (Make payload repeats read 2026-12-02T20:11Z, already recorded and planned 3 Dec). Rechecked candidates on main 209f38e: Medicare guide (1239 impr, 0 clicks) changed in 28 days and pending in package #188 (#189), element rule blocks; VA caregiver title …"
@@ -23112,12 +23129,9 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
     "open_prs": [
-     182,
-     184,
-     185,
      192
     ],
-    "owner_open": 6,
+    "owner_open": 3,
     "cooldown_until_utc": "2026-12-05T17:38Z",
     "last_planned_utc": "2026-12-02T17:38Z",
     "last_plan_result": "Crawled the live site 2 Dec: sitemap 200 with 68 URLs, every page 200, every internal link (15 outside the sitemap) 200; Netlify 404s in the window were scanners (wp-admin, xmlrpc) and one /contact/ and /llms.txt probe; repository suites all pass on main + #150; check-citations with #151: only trul…"
