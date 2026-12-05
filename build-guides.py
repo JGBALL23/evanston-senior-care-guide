@@ -10972,13 +10972,12 @@ GUIDES = [
                    "knowing whether your parent can safely go on living at home at "
                    "all."),
         "reviewed": "2026-12-05",
-        "title": "Stair Lifts, Grab Bars and Ramps: Paying for Home Modifications in Illinois",
+        "title": "Stair Lifts, Grab Bars and Ramps: Home Modifications in Illinois",
         "h1": ("Does Medicare pay for a stair lift, grab bars or a ramp, and who "
                "else helps pay for home changes in Illinois?"),
         "desc": ("Medicare&rsquo;s own rules on grab bars and stairway lifts, when a "
-                 "Medicare Advantage plan may cover a home modification, what the "
-                 "VA&rsquo;s HISA grant pays a veteran, and where Illinois families "
-                 "can ask about help."),
+                 "Medicare Advantage plan may cover a home modification, and what "
+                 "the VA&rsquo;s HISA grant pays a veteran."),
         "intent": "does medicare cover a stair lift / grab bars / ramp — home modifications Illinois",
         "answer": ("<strong>Original Medicare&rsquo;s national equipment list denies "
                    "grab bars and a stairway lift, and this guide found no Medicare "
