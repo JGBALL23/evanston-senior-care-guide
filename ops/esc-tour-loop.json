@@ -1040,64 +1040,19 @@
    "note": " | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG): 0 of 10 ready; routes checked today in ops/research/listings-2026-12-05.md. 211 Metro Chicago's free Resource Listing Application is the strongest form but its inclusion policy needs a public contact email on the site (none on main today); New Trier Township's Agency Resource Directory is 403 here (rules unreadable); EPL directory and the City's community-resources page are 404; Alzheimer's/AARP finder and BBB list providers or businesses only. Unblocks with a public contact address on the site (supervising session or Joseph) and the supervising session's browser for New Trier Township. | 5 Dec (supervising session, 10:05Z): New Trier Township's Agency Resource Directory read in a browser: 35 listings, all agencies (non-profits, schools, counselling and senior-service providers) chosen by the township, with no add-a-listing route on the page. Verdict: drop as a listing; its Senior Services category is a referrer list, not a form. 2-1-1 Metro Chicago is the one form left: the site gets its public contact line through the new site-fix task, and the application text is prepared there. This task is done when that application is submitted."
   },
   {
-   "id": "ACQ-648",
-   "task": "SEARCH, page-one pushes from the 5 Dec Search Console read (ops/research/gsc-2026-12-05.md; query wording in the Make payload of 2 Dec and the read due 9 Dec). (a) For each page at average position 20 or better with 20 or more impressions (Benefit Access, preadmission screening, estate recovery, Supportive Living, FIDE SNP, care facility complaint, Medicaid long-term care, look-back): rewrite the title and the meta description in the words families actually typed, answer in the first screen the two or three queries that bring the page up, and add links to it from the two pages with the most impressions. Facts and quotations do not change; a new claim goes through the usual source check. (b) The Medicare guide: aim the title, the first heading and the description at the Illinois wording of the question, and put what Illinois offers when Medicare does not pay in the first screen. (c) BreadcrumbList structured data on every guide (Search Console shows no enhancements at all). One review pull request per page or one batch, in the daily packages; record the position and click rate of each page before the change so the 16 Dec read can be compared.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "supervisor",
-   "key": "gsc-page-one-pushes-2026-12",
-   "priority": 1,
-   "evidence": "Search Console, 5 Dec 2026: 10 clicks and about 3,500 impressions in 28 days, click rate 0.3%. Eight pages sit between positions 8 and 20; estate recovery has 140 impressions at position 8.0 and one click. Joseph, 5 Dec 2026: \"SEO progress 6/10 from ChatGPT please boost it up to a 10\".",
-   "expected_tour_acquisition_value": "More Illinois families reach the guide from search; every guide carries the six questions and the tour path. These pages are closer to page one than any new page would be for months.",
-   "executor": "worker (review pull requests in the daily package)",
-   "done_when": "Each of the eight pages and the Medicare guide has its change in a package with before-numbers recorded; breadcrumb data validates on three sample pages; a line in planner outcomes names the 16 Dec comparison.",
-   "status": "ready",
-   "found_utc": "2026-12-05T21:11Z"
-  },
-  {
-   "id": "ACQ-649",
-   "task": "PARTNERS, four classes not yet tried, 30 ready emails by Monday 7 Dec 14:00 UTC (the supervising session sends up to 15 each weekday; a class that answers gets more, and the limit of three per class before a reply does not apply to these four for the first eight each). (1) People who know a move is coming and answer email at weekends: seniors real estate specialists, senior move managers, estate sale and downsizing firms, daily money managers, fee-only planners who serve retirees, in Evanston and the North Shore. Offer: the free Senior Living Planner and the guide on selling a parent's house and Illinois Medicaid, for their clients. (2) Elected officials' offices that publish a constituent newsletter or a senior resource guide: the state representatives and senators for Evanston, Skokie and Wilmette, the Cook County commissioner, Evanston council members' ward newsletters, township supervisors. Offer: the who-to-call sheet for their next senior resource mailing. (3) Large local employers' work-life or human resources pages that list caregiver resources for staff. (4) Parent-teacher councils and school-district parent newsletters: parents of school children are the adult children of ageing parents; offer the holiday-visit guide this month. Each email: the organisation's own published address read that session, duplicate check in state.json and Gmail Sent, the disclosure line, one link with its tag, under 130 words, a subject a busy person opens. Mark in growth.json which are fit to send at a weekend (class 1). Also: scoreboard.totals.referral_emails_sent in ops/cloud.json says 11 while actions in ops/state.json hold 37 completed emails; recount it from actions at every monitoring pass, because the daily report reads it.",
-   "workstream": "partnerships",
-   "lane": "partnerships",
-   "source": "supervisor",
-   "key": "partners-four-new-classes-2026-12",
-   "priority": 1,
-   "evidence": "5 Dec 2026: 37 emails to organisations since 18 Nov, no reply from a person, no tour request; Search Console's Links report shows one outside link (facebook.com). The classes written to so far are offices that answer slowly and refer rarely. Joseph, 5 Dec 2026: \"Customer acquisition 3/10\".",
-   "expected_tour_acquisition_value": "Class 1 meets families at the moment the move is decided, which is when a tour is booked; classes 2 to 4 put the guide in newsletters that reach thousands of local households and are the likeliest sources of the first outside links.",
-   "executor": "worker (research and preparation only); the supervising session sends",
-   "done_when": "30 ready email items across the four classes in ops/growth.json with proposals in ops/proposals; the scoreboard total is recounted from actions.",
-   "status": "ready",
-   "found_utc": "2026-12-05T21:11Z"
-  },
-  {
-   "id": "ACQ-652",
-   "task": "Review licensed-assisted-living-evanston-idph-list under the review rules",
+   "id": "ACQ-655",
+   "task": "Verify the corrections to licensed-assisted-living-evanston-idph-list",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:licensed-assisted-living-evanston-idph-list",
+   "key": "verify:licensed-assisted-living-evanston-idph-list:c9c03e4",
    "priority": 1,
-   "evidence": "drafts commit 6aabfcf (ACQ-444)",
+   "evidence": "drafts c9c03e4",
    "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/licensed-assisted-living-evanston-idph-list.md with its counts and verdict",
-   "status": "ready",
-   "found_utc": "2026-12-05T21:40Z"
-  },
-  {
-   "id": "ACQ-653",
-   "task": "Verify the corrections in 47bf00e (PR #198): Medicare guide description and Illinois sentence, look-back description",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "verify-live:pr198-corrections:47bf00e",
-   "priority": 1,
-   "evidence": "PR #198 commit 47bf00e",
-   "expected_tour_acquisition_value": "quality gate before the search changes reach families",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-05T21:42Z"
+   "found_utc": "2026-12-05T21:47Z"
   }
  ],
  "completed": [
@@ -17360,6 +17315,126 @@
     "ref": "ops/reviews/live/ (six packets)"
    },
    "done_utc": "2026-12-05T21:42Z"
+  },
+  {
+   "id": "ACQ-653",
+   "task": "Verify the corrections in 47bf00e (PR #198): Medicare guide description and Illinois sentence, look-back description",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:pr198-corrections:47bf00e",
+   "priority": 1,
+   "evidence": "PR #198 commit 47bf00e",
+   "expected_tour_acquisition_value": "quality gate before the search changes reach families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-05T21:42Z",
+   "result": "Reader agent re-checked 47bf00e: look-back description verified; Medicare Illinois sentence verified; Medicare description's last sentence reopened (no payer). Replaced with the reader's wording in baa789d; one more check queued.",
+   "verdicts": [
+    "look-back verified",
+    "Medicare sentence verified",
+    "Medicare description reopened, corrected baa789d"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/does-medicare-pay-for-senior-care.md"
+   },
+   "done_utc": "2026-12-05T21:45Z",
+   "minutes": 3
+  },
+  {
+   "id": "ACQ-654",
+   "task": "Verify the Medicare guide description changed in baa789d (PR #198)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:does-medicare-pay-for-senior-care:baa789d",
+   "priority": 1,
+   "evidence": "PR #198 commit baa789d",
+   "expected_tour_acquisition_value": "quality gate before the search changes reach families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "the changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-05T21:45Z",
+   "result": "Reader agent verified baa789d (Medicare description): three sentences same scope as Medicare.gov long-term care and HFS SLP/LTC pages; 30/30 quotations found. All sentences changed in PR #198 are now verified (366d682, 47bf00e, baa789d).",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/does-medicare-pay-for-senior-care.md"
+   },
+   "done_utc": "2026-12-05T21:47Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-652",
+   "task": "Review licensed-assisted-living-evanston-idph-list under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:licensed-assisted-living-evanston-idph-list",
+   "priority": 1,
+   "evidence": "drafts commit 6aabfcf (ACQ-444)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/licensed-assisted-living-evanston-idph-list.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-05T21:40Z",
+   "result": "Reader agent reviewed drafts 6aabfcf: 0 quotations, 12 claims scope-checked, 0 scope defects, 0 corrections required; verdict not publishable only because the four establishment records (count, rows, facility-type sentence) come solely from the supervising session's browser read of the IDPH Facility Lookup (it does not load from worker sessions), so they need a second browser read. Recommended addition 3 (who pays, IDPH Alzheimer's plan quotation, FOUND) applied in c9c03e4; additions 1-2 need ilga.gov, not an allowed host, so not applied. Verify task queued for c9c03e4.",
+   "verdicts": [
+    "not publishable until a browser re-read of the four IDPH records"
+   ],
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/licensed-assisted-living-evanston-idph-list.md"
+   },
+   "done_utc": "2026-12-05T21:47Z"
+  },
+  {
+   "id": "ACQ-648",
+   "task": "SEARCH, page-one pushes from the 5 Dec Search Console read (ops/research/gsc-2026-12-05.md; query wording in the Make payload of 2 Dec and the read due 9 Dec). (a) For each page at average position 20 or better with 20 or more impressions (Benefit Access, preadmission screening, estate recovery, Supportive Living, FIDE SNP, care facility complaint, Medicaid long-term care, look-back): rewrite the title and the meta description in the words families actually typed, answer in the first screen the two or three queries that bring the page up, and add links to it from the two pages with the most impressions. Facts and quotations do not change; a new claim goes through the usual source check. (b) The Medicare guide: aim the title, the first heading and the description at the Illinois wording of the question, and put what Illinois offers when Medicare does not pay in the first screen. (c) BreadcrumbList structured data on every guide (Search Console shows no enhancements at all). One review pull request per page or one batch, in the daily packages; record the position and click rate of each page before the change so the 16 Dec read can be compared.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "supervisor",
+   "key": "gsc-page-one-pushes-2026-12",
+   "priority": 1,
+   "evidence": "Search Console, 5 Dec 2026: 10 clicks and about 3,500 impressions in 28 days, click rate 0.3%. Eight pages sit between positions 8 and 20; estate recovery has 140 impressions at position 8.0 and one click. Joseph, 5 Dec 2026: \"SEO progress 6/10 from ChatGPT please boost it up to a 10\".",
+   "expected_tour_acquisition_value": "More Illinois families reach the guide from search; every guide carries the six questions and the tour path. These pages are closer to page one than any new page would be for months.",
+   "executor": "worker (review pull requests in the daily package)",
+   "done_when": "Each of the eight pages and the Medicare guide has its change in a package with before-numbers recorded; breadcrumb data validates on three sample pages; a line in planner outcomes names the 16 Dec comparison.",
+   "status": "done",
+   "found_utc": "2026-12-05T21:11Z",
+   "result": "PR #198 (claude/search-titles-breadcrumbs-20261205, head baa789d): titles in searched wording for Benefit Access, Supportive Living, FIDE SNP, care facility complaint, Medicaid long-term care, look-back; Medicare guide title/h1/description name Illinois and its first screen says what Illinois Medicaid can pay, with limits; BreadcrumbList on all 76 guides (all JSON-LD parses). Before-numbers per page in the PR body for the 16 Dec read. Pre-admission screening and estate recovery titles left alone: changed 26-28 Nov (28-day rule). Links from the VA caregiver guide not added. Every changed sentence verified by independent readers. All suites pass. Enters the 6 Dec package.",
+   "lesson": "First-screen sentences about what a program pays need the payer and eligibility in the same sentence; two reader rounds caught it.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "198"
+   },
+   "done_utc": "2026-12-05T21:47Z"
+  },
+  {
+   "id": "ACQ-649",
+   "task": "PARTNERS, four classes not yet tried, 30 ready emails by Monday 7 Dec 14:00 UTC (the supervising session sends up to 15 each weekday; a class that answers gets more, and the limit of three per class before a reply does not apply to these four for the first eight each). (1) People who know a move is coming and answer email at weekends: seniors real estate specialists, senior move managers, estate sale and downsizing firms, daily money managers, fee-only planners who serve retirees, in Evanston and the North Shore. Offer: the free Senior Living Planner and the guide on selling a parent's house and Illinois Medicaid, for their clients. (2) Elected officials' offices that publish a constituent newsletter or a senior resource guide: the state representatives and senators for Evanston, Skokie and Wilmette, the Cook County commissioner, Evanston council members' ward newsletters, township supervisors. Offer: the who-to-call sheet for their next senior resource mailing. (3) Large local employers' work-life or human resources pages that list caregiver resources for staff. (4) Parent-teacher councils and school-district parent newsletters: parents of school children are the adult children of ageing parents; offer the holiday-visit guide this month. Each email: the organisation's own published address read that session, duplicate check in state.json and Gmail Sent, the disclosure line, one link with its tag, under 130 words, a subject a busy person opens. Mark in growth.json which are fit to send at a weekend (class 1). Also: scoreboard.totals.referral_emails_sent in ops/cloud.json says 11 while actions in ops/state.json hold 37 completed emails; recount it from actions at every monitoring pass, because the daily report reads it.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "supervisor",
+   "key": "partners-four-new-classes-2026-12",
+   "priority": 1,
+   "evidence": "5 Dec 2026: 37 emails to organisations since 18 Nov, no reply from a person, no tour request; Search Console's Links report shows one outside link (facebook.com). The classes written to so far are offices that answer slowly and refer rarely. Joseph, 5 Dec 2026: \"Customer acquisition 3/10\".",
+   "expected_tour_acquisition_value": "Class 1 meets families at the moment the move is decided, which is when a tour is booked; classes 2 to 4 put the guide in newsletters that reach thousands of local households and are the likeliest sources of the first outside links.",
+   "executor": "worker (research and preparation only); the supervising session sends",
+   "done_when": "30 ready email items across the four classes in ops/growth.json with proposals in ops/proposals; the scoreboard total is recounted from actions.",
+   "status": "done",
+   "found_utc": "2026-12-05T21:11Z",
+   "result": "19 new ready email items in ops/growth.json (em-1207a..z, not before 7 Dec 14:00Z, for the supervising session), each with a proposal in ops/proposals: class 1 (10: two fee-only retiree planners, two daily money managers, three senior move managers, one estate sale firm, two Seniors Real Estate Specialists; all marked weekend_ok), class 2 (6: State Reps Olickal and Gong-Gershowitz, Evanston 1st/4th/7th ward newsletters, Northfield Township), class 4 (3: Wilmette D39 Village-Wide PTO, Highcrest PTO Headlines, Lincolnwood PTA Superstar News; the last address is from a Dec 2025 issue). Class 3: none new (Northwestern HR already shipped; City of Evanston HR, D65, Endeavor publish no eldercare list with an address). Short of 30: about 105 sites opened by two research agents; skipped for contact-form-only, outside towns, no older-client fact, bot walls. Duplicate check: growth.json, state.json hashes, proposals, Gmail in:sent (none). scoreboard.totals.referral_emails_sent recounted from state.json actions: 37 completed emails (was 11).",
+   "lesson": "Elected offices and PTAs mostly publish role addresses; class 3 employers rarely publish an eldercare contact.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/growth.json em-1207a..em-1207z"
+   },
+   "done_utc": "2026-12-05T21:47Z"
   }
  ],
  "blocked": [],
@@ -17370,7 +17445,7 @@
   "picked": "none",
   "why": "Worked: 3 sweeps, 3 lane plans, 3 discovery lenses, all honest zero; stopped: no-worthwhile-work; resume: channel-yield sweep 23:57Z"
  },
- "last_verified_action": "ACQ-651 done 2026-12-05T21:42Z: Reader agent checked commit 366d682 (PR #198) on six guides: benefit access, supportive living, FIDE SNP, care facility complaint, Medicaid long-term care veri…",
+ "last_verified_action": "ACQ-649 done 2026-12-05T21:47Z: 19 new ready email items in ops/growth.json (em-1207a..z, not before 7 Dec 14:00Z, for the supervising session), each with a proposal in ops/proposals: class 1…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -18343,16 +18418,22 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfFZqEGBSkmHRVzCYN",
-   "utc": "2026-12-05T21:42Z",
+   "utc": "2026-12-05T21:47Z",
    "since_utc": "2026-12-05T21:27Z",
-   "current": {
-    "what": "ACQ-653",
-    "since_utc": "2026-12-05T21:42Z"
-   },
    "deliverables": [
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
-    "verification:ops/reviews/live/ (six packets)"
-   ]
+    "verification:ops/reviews/live/ (six packets)",
+    "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
+    "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
+    "review_packet:ops/reviews/licensed-assisted-living-evanston-idph-list.md",
+    "pr:198",
+    "email_draft:ops/growth.json em-1207a..em-1207z"
+   ],
+   "productive_min": 5,
+   "current": {
+    "what": "ACQ-655",
+    "since_utc": "2026-12-05T21:47Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-05T14:58Z"

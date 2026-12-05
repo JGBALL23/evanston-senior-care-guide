@@ -135,3 +135,13 @@ Reopened: the description says Illinois Medicaid reviews five years of transfers
 
 Reader: agent in cse_014eaiSfFZqEGBSkmHRVzCYN
 Corrections applied: claude/search-titles-breadcrumbs-20261205 47bf00e, 2026-12-05, cse_014eaiSfFZqEGBSkmHRVzCYN
+
+## Reader check 2026-12-05 (47bf00e)
+
+Independent reader, commit 47bf00e on claude/search-titles-breadcrumbs-20261205, fresh clone at /tmp/reader-pr198-check; no repository file changed. quotecheck: 20 quotations, 20 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 4 cited pages, 0 unreadable; whole output read (short term "spend-down" is a related guide's title, not a quotation). The commit changes only this page's description (meta, og, JSON-LD; build-guides.py and _dist agree; 159 characters, within the 160 limit); no link added. HFS 3191 (hfs.illinois.gov/info/brochures-and-forms/brochures/hfs3191.html) fetched today, HTTP 200.
+
+- Description: "Illinois Medicaid reviews 5 years of gifts and below-value sales before paying for nursing home, Supportive Living or in-home waiver care. What sets a penalty." Source, HFS 3191, "Transfer of Resources to Qualify for Medical Benefits": "transfers that may affect your eligibility for long term care services are those made within 60 months (5 years) of the date you apply for medical coverage and are living in a nursing home, SLF or you apply for or receive in-home care services through DoA." and "The penalty period is the length of time the state will not pay for your long term care services in a nursing home, SLF or home and community-based services. You will still be entitled to other medical services during the penalty period". Same scope: payer Illinois Medicaid, settings nursing home, SLF and DoA in-home (waiver) services named in the same sentence; 5 years matches; the reader's corrected sentence is applied word for word, closing the setting defect.
+
+Corrections verified
+
+Reader: agent in cse_014eaiSfFZqEGBSkmHRVzCYN
