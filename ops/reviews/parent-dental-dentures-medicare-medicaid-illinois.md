@@ -65,3 +65,5 @@ Quotations checked: 9. Claims scope-checked: 28. Scope defects: 3. Corrections r
 Verdict: publish-ready after corrections
 
 Reader: agent in cse_014eaiSbxiynXPEXXNuFJKd7
+
+Corrections applied: drafts 5d6634f, 2026-12-05, cse_014eaiSbxiynXPEXXNuFJKd7 (all five corrections and all four recommended additions)

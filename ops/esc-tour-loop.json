@@ -1145,34 +1145,34 @@
    "note": " | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG): 0 of 10 ready; routes checked today in ops/research/listings-2026-12-05.md. 211 Metro Chicago's free Resource Listing Application is the strongest form but its inclusion policy needs a public contact email on the site (none on main today); New Trier Township's Agency Resource Directory is 403 here (rules unreadable); EPL directory and the City's community-resources page are 404; Alzheimer's/AARP finder and BBB list providers or businesses only. Unblocks with a public contact address on the site (supervising session or Joseph) and the supervising session's browser for New Trier Township."
   },
   {
-   "id": "ACQ-631",
-   "task": "Verify the corrections to parent-hearing-loss-hearing-aids-illinois",
+   "id": "ACQ-633",
+   "task": "Verify the corrections to parent-dental-dentures-medicare-medicaid-illinois",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify:parent-hearing-loss-hearing-aids-illinois:3620ceb",
+   "key": "verify:parent-dental-dentures-medicare-medicaid-illinois:5d6634f",
    "priority": 1,
-   "evidence": "correction commit 3620ceb on drafts (ACQ-630)",
+   "evidence": "correction commit 5d6634f on drafts (ACQ-632)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-05T08:25Z"
+   "found_utc": "2026-12-05T08:28Z"
   },
   {
-   "id": "ACQ-632",
-   "task": "Apply the corrections and recommended additions of ops/reviews/parent-dental-dentures-medicare-medicaid-illinois.md to the drafts page (one commit)",
+   "id": "ACQ-634",
+   "task": "Fix the reopened 2025 coverage-mandate sentence (and the optional 10-10EZ addition) in parent-hearing-loss-hearing-aids-illinois per the Reader check of 3620ceb",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "correct:parent-dental-dentures-medicare-medicaid-illinois:fc7a3b7",
+   "key": "correct:parent-hearing-loss-hearing-aids-illinois:3620ceb-reopen",
    "priority": 1,
-   "evidence": "review packet ACQ-629, verdict publish-ready after corrections (3 scope defects, 5 corrections, 4 recommended additions)",
+   "evidence": "Reader check 2026-12-05 in ops/reviews/parent-hearing-loss-hearing-aids-illinois.md: Reopened",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "one correction commit on drafts with the five checks passing and quotecheck all FOUND; 'Corrections applied' line in the packet; verify task queued",
+   "done_when": "one drafts commit with checks passing; verify task queued",
    "status": "ready",
-   "found_utc": "2026-12-05T08:26Z"
+   "found_utc": "2026-12-05T08:28Z"
   }
  ],
  "completed": [
@@ -16816,6 +16816,52 @@
     "ref": "ops/reviews/parent-dental-dentures-medicare-medicaid-illinois.md"
    },
    "done_utc": "2026-12-05T08:26Z"
+  },
+  {
+   "id": "ACQ-632",
+   "task": "Apply the corrections and recommended additions of ops/reviews/parent-dental-dentures-medicare-medicaid-illinois.md to the drafts page (one commit)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:parent-dental-dentures-medicare-medicaid-illinois:fc7a3b7",
+   "priority": 1,
+   "evidence": "review packet ACQ-629, verdict publish-ready after corrections (3 scope defects, 5 corrections, 4 recommended additions)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one correction commit on drafts with the five checks passing and quotecheck all FOUND; 'Corrections applied' line in the packet; verify task queued",
+   "status": "done",
+   "found_utc": "2026-12-05T08:26Z",
+   "result": "Applied in one drafts commit 5d6634f: the 5 required corrections (3 scope defects: inpatient-for-the-dental-procedure scope, VA enrolment vs reapply, CHAMPVA for dependents; prior approval wording without naming who grants it; Class VI condition) and 4 recommended additions (2027 Part A deductible, other insurance, Class IV unemployable veterans, deep cleaning and sedation for adults). Checks: build ok, test.js 669/669, check-guides 4078/0, citations 196, mobile-nav skipped, quotecheck 9/9.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "drafts 5d6634f"
+   },
+   "done_utc": "2026-12-05T08:28Z",
+   "minutes": 1
+  },
+  {
+   "id": "ACQ-631",
+   "task": "Verify the corrections to parent-hearing-loss-hearing-aids-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:parent-hearing-loss-hearing-aids-illinois:3620ceb",
+   "priority": 1,
+   "evidence": "correction commit 3620ceb on drafts (ACQ-630)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-05T08:25Z",
+   "result": "Reader check (agent in this session) of drafts 3620ceb: both scope corrections and four additions verified; reopened the 1 Jan 2025 coverage-mandate sentence (states 'all individuals, regardless of age' without the source's footnoted limit in the same sentence and is silent on Medicare). Fix and re-verify queued.",
+   "verdicts": [
+    "reopened"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/parent-hearing-loss-hearing-aids-illinois.md"
+   },
+   "done_utc": "2026-12-05T08:28Z"
   }
  ],
  "blocked": [],
@@ -16826,7 +16872,7 @@
   "picked": "none",
   "why": "Worked: draft-review sweep +0 and publish plan +0 (only draft already in batch #187 inside package #188); stopped: no-worthwhile-work; resume: demand-questions sweep 08:10Z"
  },
- "last_verified_action": "ACQ-629 done 2026-12-05T08:26Z: Independent reader (agent in this session) reviewed parent-dental-dentures-medicare-medicaid-illinois at drafts fc7a3b7: 9/9 quotations FOUND, 28 claims scope-…",
+ "last_verified_action": "ACQ-631 done 2026-12-05T08:28Z: Reader check (agent in this session) of drafts 3620ceb: both scope corrections and four additions verified; reopened the 1 Jan 2025 coverage-mandate sentence (…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -17799,20 +17845,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbxiynXPEXXNuFJKd7",
-   "utc": "2026-12-05T08:26Z",
+   "utc": "2026-12-05T08:28Z",
    "since_utc": "2026-12-05T08:12Z",
-   "productive_min": 5,
+   "productive_min": 6,
    "deliverables": [
     "guide:drafts 737b198",
     "review_packet:ops/reviews/parent-hearing-loss-hearing-aids-illinois.md",
     "guide:drafts fc7a3b7",
     "correction:drafts 3620ceb",
-    "review_packet:ops/reviews/parent-dental-dentures-medicare-medicaid-illinois.md"
-   ],
-   "current": {
-    "what": "ACQ-631",
-    "since_utc": "2026-12-05T08:25Z"
-   }
+    "review_packet:ops/reviews/parent-dental-dentures-medicare-medicaid-illinois.md",
+    "correction:drafts 5d6634f",
+    "verification:ops/reviews/parent-hearing-loss-hearing-aids-illinois.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-05T02:43Z"
