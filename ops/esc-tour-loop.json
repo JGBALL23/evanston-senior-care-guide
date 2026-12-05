@@ -275,27 +275,6 @@
    "found_utc": "2026-12-02T05:35Z"
   },
   {
-   "id": "ACQ-423",
-   "task": "Add one sourced paragraph to the live guide does-medicare-pay-for-senior-care (section 'What Medicare still pays for if your parent lives in assisted living' or beside it): Medicare & You 2027 (CMS 10050) p. 37 'Caregiver training services' (Part B covers training for a family or unpaid caregiver when the provider finds it appropriate for the treatment plan; sessions without the patient present, in person or telehealth; 20% of the Medicare-approved amount, Part B deductible applies) and p. 39 GUIDE dementia model line (participating providers only). Quote exactly, keep scope; new SRC entry for the handbook; review PR against main in a live-page slot, reader-checked",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "improve:medicare-caregiver-training",
-   "priority": 2,
-   "evidence": "ops/strategy/F87-medicare-and-you-2027.md: https://www.medicare.gov/publications/10050-medicare-and-you.pdf read 2 Dec 2026 (p. 37, 39, 59-60). Search Console read 25 Nov 2026: /guides/does-medicare-pay-for-senior-care/ 781 impressions, 0 clicks, position 32.5 (largest page). No live guide mentions the Part B caregiver training benefit. Also (F93, 2 Dec 2026): https://www.medicare.gov/coverage/caregiver-training-services, headings 'Who's eligible' and 'Costs': \"Medicare Part B (Medical Insurance) covers caregiver training services if certain conditions apply.\"; training must help \"the patient meet the health and treatment goals\" set with their provider; \"After the Part B deductible, you pay 20% of the Medicare-approved amount.\" (quote check against the page at build time).",
-   "expected_tour_acquisition_value": "the site's largest search page answers the one Medicare benefit aimed at the family caregiver, which makes it more useful to the adult children who search it and who later choose a community",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with the paragraph and the SRC entry, build and every suite pass, quotations FOUND, reader check verified, number in the lane's open_prs; reviewed date set per LIBRARY DATE",
-   "status": "waiting_on_data",
-   "not_before_utc": "2026-12-05T06:00Z",
-   "note": "3 Dec 2026: moved to keep three live-page improvements per Chicago day (3 Dec: ACQ-417, 418, 419; 4 Dec also holds 420, 421).",
-   "score": 4.0,
-   "found_utc": "2026-12-02T07:14Z"
-  },
-  {
    "id": "ACQ-424",
    "task": "Recommended addition to assisted-living-money-runs-out-illinois: beside 'Is this building certified for the Supportive Living Program?', one sourced sentence that HFS lists certified settings by county (hfs.illinois.gov/medicalprograms/slf/cook.html, read on the day of the change) and that the Cook County list shows none in Evanston, Skokie, Wilmette, Niles, Morton Grove, Lincolnwood, Glenview or Park Ridge (re-check that day), with a link to illinois-supportive-living-program. No ranking, no community named. If publish batch #148 has merged, as a live-page review PR against main in a live-page slot (LIBRARY DATE); otherwise on drafts with the packet updated, then re-port. Reader-checked either way",
    "workstream": "search",
@@ -338,26 +317,6 @@
    "found_utc": "2026-12-03T00:40Z"
   },
   {
-   "id": "ACQ-440",
-   "task": "Recommended addition to the live guide illinois-benefit-access-program (reader check of 3 Dec 2026, ops/reviews/live/illinois-benefit-access-program.md): in the help paragraph, add the Department's Benefit Access page lines under 'For Information or Help Applying' ('Visit a local office of the following: Senior Health Assistance Program or Area Agency on Aging' and 'Have your Social Security number ready when you call'), for a parent who cannot apply online. Branch from main after #153 merges (or on #153's branch while it is open, then one reader check of every sentence changed since the last verified text). Quotation checker FOUND; reader-checked.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "improve:bap-help-applying",
-   "priority": 2,
-   "evidence": "Reader check 3 Dec 2026 on PR #153; ilaging.illinois.gov/benefitsaccess.html read 3 Dec 2026",
-   "expected_tour_acquisition_value": "the page with the most search clicks gives a parent who cannot apply online a way to get help, so the family keeps using the guide",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "commit with the addition on a review PR, build and suites pass, quotation FOUND, reader check verified",
-   "status": "waiting_on_data",
-   "not_before_utc": "2026-12-05T06:00Z",
-   "note": "Held to a 5 Dec live-page slot.",
-   "found_utc": "2026-12-03T00:49Z"
-  },
-  {
    "id": "ACQ-444",
    "task": "PROJECT: local search, not national. Search Console 2 Dec: 2461 impressions, 8 clicks; almost all impressions are national Medicare questions (does Medicare cover assisted living) that bring readers from anywhere, while the local searches that become tours rank badly ('assisted living cost evanston il' position 74, /assisted-living-evanston/ position 51). Read the top local-intent searches a family near Evanston makes the week they choose (assisted living / memory care / nursing home / senior living + Evanston, Skokie, Wilmette, North Shore, near me), see who ranks on page one and why, and build what would earn page one: start with a neutral directory page of every licensed assisted living, memory care and nursing home setting in Evanston from IDPH's own lookup (alphabetical, license type, latest inspection date with the official link, published prices only from the community's own site; never a ranking or recommendation; Westminster Place listed like every other with the employment disclosure). Then fix titles, internal links and the first screen of /assisted-living-evanston/ and /guides/independent-living-evanston/ toward those searches. Report each change with the search it targets.",
    "workstream": "search",
@@ -393,27 +352,6 @@
    "found_utc": "2026-12-03T05:21Z",
    "not_before_utc": "2026-12-23T15:00Z",
    "note": "3 Dec 2026 (cse_014eaiSen4rNcMdnXbztr96W): held by the 28-day rule (the guide and this section went live with reviewed date 25 Nov 2026); due 23 Dec."
-  },
-  {
-   "id": "ACQ-455",
-   "task": "Live-page addition (from F216): in illinois-senior-health-insurance-program (reviewed 29 Oct, outside the 28-day rule), section 'What a SHIP counsellor actually does' or beside the Medigap tool line, add the Illinois Medigap 'Birthday Law' in the state's words: a person 65 to 75 with an existing Medicare supplement policy has a 45-day annual open enrollment period starting on their birthday to buy any Medicare supplement policy from the same company or an affiliate authorized in Illinois with benefits equal to or lesser than the current one, without being denied or priced on health; revised by Public Act 103-0747 from 1 January 2026. Source: Illinois Department on Aging SHIP booklet 'Medicare Choices' (ilaging.illinois.gov, 2026 edition), section 'The IL Medigap Birthday Law'; check 215 ILCS 5/363 on ilga.gov the same day if reachable. Scope: existing Medigap holders only, not Medicare Advantage members. Small review PR against main from claude/<name>, reader-verified. ALSO IN THE SAME COMMIT (from F292, 3 Dec 2026): the guide's 'What this guide could not pin down' says no Department on Aging page names local counsellors; the City of Evanston's Levy Senior Center page (cityofevanston.org/departments/prcs/facilities/levy_senior_center/senior_social_services.php, read 3 Dec 2026, allowed host) says under 'Senior Health Insurance Counseling (SHIP)': 'To make an appointment with a SHIP volunteer, please call 847-866-2919.' Add one sourced sentence for Evanston families (scope: the Levy Senior Center's SHIP volunteers; the page states no hours or wait) and narrow the 'could not pin down' sentence so it stays true. One task, one commit, one reader check for both additions (ONE CHECK rule).",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "frontier-f216-il-medigap-birthday-law",
-   "priority": 2,
-   "evidence": "IDoA SHIP 'Medicare Choices' PDF (created 19 Feb 2026), read 3 Dec 2026: 'If an individual is at least 65 years of age, but no more than 75 years of age, and has an existing Medicare supplement policy the individual is entitled to a New Medicare Supplement Annual Open enrollment period ... begins on the individuals birthdate each year and lasts for 45 days ... with the same company/issuer or with any affiliate ... that offers benefits equal to or lesser than those provided by the previous coverage' and 'Public Act 103-0747 revised with new updates starting 1/1/2026.' No live guide mentions it (grep 'birthday', 3 Dec). | F292 3 Dec 2026: City of Evanston Senior Social Services page, SHIP appointments 847-866-2919; Commission on Aging and Disabilities minutes 8 Oct 2026 (Medicare Open Enrollment, SHIP counseling at the Levy Center).",
-   "expected_tour_acquisition_value": "a family paying for assisted living can lower a parent's Medigap premium every year without underwriting; a concrete Illinois-only answer the national directories do not give",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "passage added with its source and scope; build and all suites pass; review PR open; reader verification finished",
-   "score": 6.0,
-   "status": "waiting_on_data",
-   "found_utc": "2026-12-03T05:43Z",
-   "not_before_utc": "2026-12-05T06:00Z",
-   "note": "3 Dec 2026: held for a free live-page slot (three a Chicago day; 3-4 Dec already full)."
   },
   {
    "id": "ACQ-456",
@@ -16537,6 +16475,86 @@
     "ref": "ops/reviews/live/illinois-senior-health-insurance-program.md"
    },
    "done_utc": "2026-12-05T05:13Z"
+  },
+  {
+   "id": "ACQ-423",
+   "task": "Add one sourced paragraph to the live guide does-medicare-pay-for-senior-care (section 'What Medicare still pays for if your parent lives in assisted living' or beside it): Medicare & You 2027 (CMS 10050) p. 37 'Caregiver training services' (Part B covers training for a family or unpaid caregiver when the provider finds it appropriate for the treatment plan; sessions without the patient present, in person or telehealth; 20% of the Medicare-approved amount, Part B deductible applies) and p. 39 GUIDE dementia model line (participating providers only). Quote exactly, keep scope; new SRC entry for the handbook; review PR against main in a live-page slot, reader-checked",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "improve:medicare-caregiver-training",
+   "priority": 2,
+   "evidence": "ops/strategy/F87-medicare-and-you-2027.md: https://www.medicare.gov/publications/10050-medicare-and-you.pdf read 2 Dec 2026 (p. 37, 39, 59-60). Search Console read 25 Nov 2026: /guides/does-medicare-pay-for-senior-care/ 781 impressions, 0 clicks, position 32.5 (largest page). No live guide mentions the Part B caregiver training benefit. Also (F93, 2 Dec 2026): https://www.medicare.gov/coverage/caregiver-training-services, headings 'Who's eligible' and 'Costs': \"Medicare Part B (Medical Insurance) covers caregiver training services if certain conditions apply.\"; training must help \"the patient meet the health and treatment goals\" set with their provider; \"After the Part B deductible, you pay 20% of the Medicare-approved amount.\" (quote check against the page at build time).",
+   "expected_tour_acquisition_value": "the site's largest search page answers the one Medicare benefit aimed at the family caregiver, which makes it more useful to the adult children who search it and who later choose a community",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the paragraph and the SRC entry, build and every suite pass, quotations FOUND, reader check verified, number in the lane's open_prs; reviewed date set per LIBRARY DATE",
+   "status": "done",
+   "not_before_utc": "2026-12-05T06:00Z",
+   "note": "3 Dec 2026: moved to keep three live-page improvements per Chicago day (3 Dec: ACQ-417, 418, 419; 4 Dec also holds 420, 421).",
+   "score": 4.0,
+   "found_utc": "2026-12-02T07:14Z",
+   "result": "Review PR #189 (claude/medicare-caregiver-training, head 879d1b2, from main 209f38e): live guide does-medicare-pay-for-senior-care gains a paragraph on Part B caregiver training (medicare.gov coverage page and Medicare & You 2027 pp. 37, 39, read 5 Dec) and the GUIDE dementia model scoped to Original Medicare with CMS's exclusions and assisted-living limits. First reader reopened the GUIDE sentence (scope); fixed; second reader: Corrections verified. Reviewed date 5 Dec, listed kept; one date assertion re-pinned (Tests changed). Build clean, test.js 768/768, check-guides 5648/0, all tools suites, quotecheck 30/30.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "189"
+   },
+   "done_utc": "2026-12-05T06:00Z"
+  },
+  {
+   "id": "ACQ-440",
+   "task": "Recommended addition to the live guide illinois-benefit-access-program (reader check of 3 Dec 2026, ops/reviews/live/illinois-benefit-access-program.md): in the help paragraph, add the Department's Benefit Access page lines under 'For Information or Help Applying' ('Visit a local office of the following: Senior Health Assistance Program or Area Agency on Aging' and 'Have your Social Security number ready when you call'), for a parent who cannot apply online. Branch from main after #153 merges (or on #153's branch while it is open, then one reader check of every sentence changed since the last verified text). Quotation checker FOUND; reader-checked.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "improve:bap-help-applying",
+   "priority": 2,
+   "evidence": "Reader check 3 Dec 2026 on PR #153; ilaging.illinois.gov/benefitsaccess.html read 3 Dec 2026",
+   "expected_tour_acquisition_value": "the page with the most search clicks gives a parent who cannot apply online a way to get help, so the family keeps using the guide",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "commit with the addition on a review PR, build and suites pass, quotation FOUND, reader check verified",
+   "status": "done",
+   "not_before_utc": "2026-12-05T06:00Z",
+   "note": "Held to a 5 Dec live-page slot.",
+   "found_utc": "2026-12-03T00:49Z",
+   "result": "Review PR #190 (claude/bap-help-applying, 8152616, from main 209f38e): illinois-benefit-access-program help paragraph gains the Department's local-office help line and the Social Security number note (benefitsaccess.html read 5 Dec). Reader: Corrections verified. Build clean, test.js 768/768, check-guides 5648/0, all tools suites, quotecheck 14/14.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "190"
+   },
+   "done_utc": "2026-12-05T06:00Z"
+  },
+  {
+   "id": "ACQ-455",
+   "task": "Live-page addition (from F216): in illinois-senior-health-insurance-program (reviewed 29 Oct, outside the 28-day rule), section 'What a SHIP counsellor actually does' or beside the Medigap tool line, add the Illinois Medigap 'Birthday Law' in the state's words: a person 65 to 75 with an existing Medicare supplement policy has a 45-day annual open enrollment period starting on their birthday to buy any Medicare supplement policy from the same company or an affiliate authorized in Illinois with benefits equal to or lesser than the current one, without being denied or priced on health; revised by Public Act 103-0747 from 1 January 2026. Source: Illinois Department on Aging SHIP booklet 'Medicare Choices' (ilaging.illinois.gov, 2026 edition), section 'The IL Medigap Birthday Law'; check 215 ILCS 5/363 on ilga.gov the same day if reachable. Scope: existing Medigap holders only, not Medicare Advantage members. Small review PR against main from claude/<name>, reader-verified. ALSO IN THE SAME COMMIT (from F292, 3 Dec 2026): the guide's 'What this guide could not pin down' says no Department on Aging page names local counsellors; the City of Evanston's Levy Senior Center page (cityofevanston.org/departments/prcs/facilities/levy_senior_center/senior_social_services.php, read 3 Dec 2026, allowed host) says under 'Senior Health Insurance Counseling (SHIP)': 'To make an appointment with a SHIP volunteer, please call 847-866-2919.' Add one sourced sentence for Evanston families (scope: the Levy Senior Center's SHIP volunteers; the page states no hours or wait) and narrow the 'could not pin down' sentence so it stays true. One task, one commit, one reader check for both additions (ONE CHECK rule).",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-f216-il-medigap-birthday-law",
+   "priority": 2,
+   "evidence": "IDoA SHIP 'Medicare Choices' PDF (created 19 Feb 2026), read 3 Dec 2026: 'If an individual is at least 65 years of age, but no more than 75 years of age, and has an existing Medicare supplement policy the individual is entitled to a New Medicare Supplement Annual Open enrollment period ... begins on the individuals birthdate each year and lasts for 45 days ... with the same company/issuer or with any affiliate ... that offers benefits equal to or lesser than those provided by the previous coverage' and 'Public Act 103-0747 revised with new updates starting 1/1/2026.' No live guide mentions it (grep 'birthday', 3 Dec). | F292 3 Dec 2026: City of Evanston Senior Social Services page, SHIP appointments 847-866-2919; Commission on Aging and Disabilities minutes 8 Oct 2026 (Medicare Open Enrollment, SHIP counseling at the Levy Center).",
+   "expected_tour_acquisition_value": "a family paying for assisted living can lower a parent's Medigap premium every year without underwriting; a concrete Illinois-only answer the national directories do not give",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "passage added with its source and scope; build and all suites pass; review PR open; reader verification finished",
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-12-03T05:43Z",
+   "not_before_utc": "2026-12-05T06:00Z",
+   "note": "3 Dec 2026: held for a free live-page slot (three a Chicago day; 3-4 Dec already full).",
+   "result": "Review PR #191 (claude/ship-birthday-law-levy, 90c98cc, from main 209f38e): illinois-senior-health-insurance-program gains the Illinois Medigap Birthday Law in the IDoA Medicare Choices Guide 2026's words (scoped to existing Medigap holders 65-75) and the Levy Senior Center SHIP appointment line; 'could not pin down' narrowed. Reader: Corrections verified; one recommended addition queued (ACQ-621). Build clean, test.js 768/768, check-guides 5648/0, all tools suites, quotecheck 15/15.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "191"
+   },
+   "done_utc": "2026-12-05T06:00Z"
   }
  ],
  "blocked": [],
@@ -16547,7 +16565,7 @@
   "picked": "none",
   "why": "Worked: Gmail tour check clean (0); no study opened (987 answered, 149 in 24h added 0 tasks); stopped: study-saturated; resume: 05:00Z package cut"
  },
- "last_verified_action": "ACQ-619 done 2026-12-05T05:13Z: Reader agent with fresh context in cse_014eaiSanxa89bTCZgzyYeRG checked 90c98cc on claude/ship-birthday-law-levy: 15/15 quotations FOUND, 5 cited pages readabl…",
+ "last_verified_action": "ACQ-455 done 2026-12-05T06:00Z: Review PR #191 (claude/ship-birthday-law-levy, 90c98cc, from main 209f38e): illinois-senior-health-insurance-program gains the Illinois Medigap Birthday Law in…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -17520,14 +17538,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSanxa89bTCZgzyYeRG",
-   "utc": "2026-12-05T05:39Z",
+   "utc": "2026-12-05T06:00Z",
    "since_utc": "2026-12-05T04:57Z",
    "productive_min": 1,
    "deliverables": [
     "publish_pr:188",
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
     "verification:ops/reviews/live/illinois-benefit-access-program.md",
-    "verification:ops/reviews/live/illinois-senior-health-insurance-program.md"
+    "verification:ops/reviews/live/illinois-senior-health-insurance-program.md",
+    "pr:189",
+    "pr:190",
+    "pr:191"
    ],
    "current": {
     "what": "ACQ-622",
@@ -22918,9 +22939,12 @@
     "open_prs": [
      181,
      183,
-     186
+     186,
+     189,
+     190,
+     191
     ],
-    "owner_open": 10,
+    "owner_open": 13,
     "cooldown_until_utc": "2026-12-05T09:18Z",
     "last_planned_utc": "2026-12-03T09:18Z",
     "last_plan_result": "3 Dec: read the 2 Dec Search Console rows (queries, pages), main and package #159 _dist titles, descriptions and inbound links to the local pages. Passed earlier this session: Medicare guide -> /assisted-living-evanston/ (ACQ-483, PR #165). Failed: a nursing-homes-evanston link from the Medicare gu…"
