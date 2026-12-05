@@ -986,27 +986,6 @@
    "waiting_for": "PR #183 (independent-living-evanston drawbacks section, ACQ-596) merged or closed; then start from current main, not stacked"
   },
   {
-   "id": "ACQ-600",
-   "task": "Live-page fix (from F699, NerdWallet's tool at the point of use): in the live guide home-care-or-assisted-living-illinois, section 'What the Illinois figures say', add one sentence linking the live senior-care-cost-calculator guide ('To see what either would cost over several years at these medians, use the cost calculator'), with no new figure or claim. Today the calculator is linked only from Related guides at the bottom of two pages. Small tested review PR against main from claude/calculator-at-point-of-use, built from current main, with the before-number (0 links to the calculator above Related guides on this page; 4 Dec main 8bf3790); the sentence checked by an independent reader in the same session.",
-   "workstream": "conversion",
-   "lane": "conversion",
-   "source": "plan",
-   "key": "conversion:calculator-at-point-of-use-home-care",
-   "evidence": "F699, 4 Dec 2026: NerdWallet's 'How to budget' and 'Long-term care insurance' pages (Playwright, iPhone 13) put a free tool link where the reader meets the number (the 50/30/20 step links its budget calculator) and a 'free tools' link under the byline. Our main 8bf3790: senior-care-cost-calculator is linked only under Related guides on home-care-or-assisted-living-illinois (position 19087 of 20454) and assisted-living-cost-illinois (in package #173, so not touched); the home-care guide's cost section (WHAT THE ILLINOIS FIGURES SAY) offers only the six-question assessment. 4 Dec already has 8 review PRs opened, above the day's limits, so not before 5 Dec.",
-   "expected_tour_acquisition_value": "Keeps the not-ready reader of a cost page on the site with a tool that answers the next question (what years of care cost), which ends at the six-question assessment and the tour path; a fix of a tool hidden at the bottom, not an A/B choice.",
-   "impact": 2,
-   "confidence": 3,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with the one sentence and link, build and all suites pass, quotation checker clean on the slug, sentence verified by an independent reader; or dropped if the section is pending in a package",
-   "status": "waiting_on_data",
-   "not_before_utc": "2026-12-05T11:00Z",
-   "not_before": "the day's review-PR limits for 4 Dec are used (8 opened)",
-   "priority": 3,
-   "score": 6.0,
-   "found_utc": "2026-12-04T07:38Z"
-  },
-  {
    "id": "ACQ-602",
    "workstream": "search",
    "lane": "search",
@@ -16952,6 +16931,56 @@
    "lesson": "A home-page mailto is banned by test.js under the tour-form gate; site-wide contact lines fit the guide FOOT template instead.",
    "done_utc": "2026-12-05T10:30Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-638",
+   "task": "Verify the sentence ACQ-600 added to home-care-or-assisted-living-illinois (commit 79338d5, branch claude/calculator-at-point-of-use)",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "followup",
+   "key": "verify-live:home-care-or-assisted-living-illinois:79338d5",
+   "priority": 1,
+   "evidence": "commit 79338d5 on claude/calculator-at-point-of-use",
+   "expected_tour_acquisition_value": "quality gate before the change enters the package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added to ops/reviews/live/home-care-or-assisted-living-illinois.md",
+   "status": "done",
+   "found_utc": "2026-12-05T10:32Z",
+   "result": "Independent reader agent (fresh context, procedure brief) checked the one sentence commit 79338d5 adds to home-care-or-assisted-living-illinois: quotecheck 12/12 FOUND; link live on main; calculator uses the same CareScout 2025 Illinois medians and the hours/days options the sentence names; no scope change. 'Corrections verified' written under 'Reader check 2026-12-05' in ops/reviews/live/home-care-or-assisted-living-illinois.md. Reader: agent in cse_014eaiScfXtqwcpwF49Fazrt. Side note from the reader: the calculator's adult day yearly $23,725 differs from 91x5x52=$23,660 (equals 91 x 5 x 365/7, a 365-day year); on the calculator page, not this sentence.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/home-care-or-assisted-living-illinois.md"
+   },
+   "done_utc": "2026-12-05T10:34Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-600",
+   "task": "Live-page fix (from F699, NerdWallet's tool at the point of use): in the live guide home-care-or-assisted-living-illinois, section 'What the Illinois figures say', add one sentence linking the live senior-care-cost-calculator guide ('To see what either would cost over several years at these medians, use the cost calculator'), with no new figure or claim. Today the calculator is linked only from Related guides at the bottom of two pages. Small tested review PR against main from claude/calculator-at-point-of-use, built from current main, with the before-number (0 links to the calculator above Related guides on this page; 4 Dec main 8bf3790); the sentence checked by an independent reader in the same session.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "plan",
+   "key": "conversion:calculator-at-point-of-use-home-care",
+   "evidence": "F699, 4 Dec 2026: NerdWallet's 'How to budget' and 'Long-term care insurance' pages (Playwright, iPhone 13) put a free tool link where the reader meets the number (the 50/30/20 step links its budget calculator) and a 'free tools' link under the byline. Our main 8bf3790: senior-care-cost-calculator is linked only under Related guides on home-care-or-assisted-living-illinois (position 19087 of 20454) and assisted-living-cost-illinois (in package #173, so not touched); the home-care guide's cost section (WHAT THE ILLINOIS FIGURES SAY) offers only the six-question assessment. 4 Dec already has 8 review PRs opened, above the day's limits, so not before 5 Dec.",
+   "expected_tour_acquisition_value": "Keeps the not-ready reader of a cost page on the site with a tool that answers the next question (what years of care cost), which ends at the six-question assessment and the tour path; a fix of a tool hidden at the bottom, not an A/B choice.",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the one sentence and link, build and all suites pass, quotation checker clean on the slug, sentence verified by an independent reader; or dropped if the section is pending in a package",
+   "status": "done",
+   "not_before_utc": "2026-12-05T11:00Z",
+   "not_before": "the day's review-PR limits for 4 Dec are used (8 opened)",
+   "priority": 3,
+   "score": 6.0,
+   "found_utc": "2026-12-04T07:38Z",
+   "note": " | 5 Dec (cse_014eaiScfXtqwcpwF49Fazrt): day limits allow it (1 review PR opened on 5 Dec before this); section unchanged on main since publish; ready.",
+   "result": "PR #193 (claude/calculator-at-point-of-use from main 396d0e0, commit 79338d5): one sentence at the end of 'What the Illinois figures say' in home-care-or-assisted-living-illinois links the live senior-care-cost-calculator guide; no new figure or claim. Before-number: 0 calculator links above Related guides on the page. Build reproduces _dist (only the page and build-guides.py change; sitemap unchanged); test.js 768/768, check-guides 5863/0, paying_nav 375/375, direct_inquiry 29/29, all tools/test_* pass; quotecheck 12/12 FOUND. Verified by an independent reader agent (ACQ-638). Enters the 6 Dec package.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#193"
+   },
+   "done_utc": "2026-12-05T10:34Z"
   }
  ],
  "blocked": [],
@@ -16962,7 +16991,7 @@
   "picked": "none",
   "why": "Worked: checked every spare-hours route, none had work; stopped: no-worthwhile-work; resume: ACQ-600 11:00Z, monitor 14:43Z"
  },
- "last_verified_action": "ACQ-637 done 2026-12-05T10:30Z: PR #192 (claude/site-contact-line, from main 396d0e0) adds 'Questions or a correction? Write to evanstonseniorcareguide@gmail.com' as a mailto link to the shar…",
+ "last_verified_action": "ACQ-600 done 2026-12-05T10:34Z: PR #193 (claude/calculator-at-point-of-use from main 396d0e0, commit 79338d5): one sentence at the end of 'What the Illinois figures say' in home-care-or-assis…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -17935,11 +17964,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScfXtqwcpwF49Fazrt",
-   "utc": "2026-12-05T10:30Z",
+   "utc": "2026-12-05T10:34Z",
    "since_utc": "2026-12-05T10:27Z",
-   "productive_min": 4,
+   "productive_min": 6,
    "deliverables": [
-    "pr:#192"
+    "pr:#192",
+    "verification:ops/reviews/live/home-care-or-assisted-living-illinois.md",
+    "pr:#193"
    ]
   },
   "monitor": {
@@ -23158,8 +23189,10 @@
     "outcome": "tour-form views and tour requests",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     193
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-06T06:59Z",
     "last_planned_utc": "2026-12-03T06:59Z",
     "last_plan_result": "Read 3 Dec 2026: outcomes --days 28 (44 genuine visitors: 29 Facebook, 3 search, 12 other; 2 checklist opens, 1 assessment start, 1 tour-form view, 0 inquiries; 3 days unreadable) and the conversion queue: ACQ-007 (5 Dec), ACQ-262/263 (measure 28 Nov changes from 12 Dec), ACQ-394 (Jan reminder), AC…"

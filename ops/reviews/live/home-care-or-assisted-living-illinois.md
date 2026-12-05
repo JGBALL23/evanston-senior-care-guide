@@ -23,3 +23,12 @@ Advice a family would act on: compare hours and nights, list the home's running 
 
 Quotations checked: 12. Claims scope-checked: 12. Scope defects: 0. Corrections required: 0.
 Verdict: holds
+
+## Reader check 2026-12-05
+
+Commit 79338d5 (branch claude/calculator-at-point-of-use) adds one sentence; no quotation, figure or rule changed. Quotation checker on the branch: 12/12 FOUND, 0 NEAR MATCH, 0 NOT FOUND, every cited page read.
+
+- "To see what any of these would cost over several years at the same Illinois medians, with the hours or days a week your parent would need, use the senior care cost calculator." Source: the live guide /guides/senior-care-cost-calculator/ on main (present in _dist and sitemap, canonical, not noindex), opening section: "At the Illinois medians in CareScout's 2025 Cost of Care Survey, a year of assisted living costs $74,628 ... a non-medical caregiver at home for 44 hours a week $82,368 and adult day health care five days a week $23,725"; "Choose the kind of care, the number of years ... For care at home you can change the hours a week, and for adult day care the days a week"; description "over 1 to 10 years, from Illinois 2025 survey medians". Same scope: the three options the paragraph lists (in-home caregiver, adult day, assisted living) are all in the calculator at the same CareScout 2025 Illinois statewide rows ($36 x 44 x 52 = $82,368; $6,219 x 12 = $74,628; adult day at $91 a day as reported); hours apply to care at home and days to adult day, as the sentence says; the paragraph before already says these are statewide medians, not Evanston prices; no payer, setting or year is widened. Link resolves on main.
+
+Corrections verified
+Reader: agent in cse_014eaiScfXtqwcpwF49Fazrt
