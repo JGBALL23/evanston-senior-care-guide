@@ -17451,10 +17451,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-05T19:02Z",
+  "utc": "2026-12-05T21:48Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: 3 sweeps, 3 lane plans, 3 discovery lenses, all honest zero; stopped: no-worthwhile-work; resume: channel-yield sweep 23:57Z"
+  "picked": "ACQ-648 done, ACQ-649 done, ACQ-650 done, ACQ-651 done, ACQ-652 done, ACQ-653 done, ACQ-654 done, ACQ-655 done, ACQ-444 waiting_on_data",
+  "why": "Worked: PR #198 (search titles, Illinois Medicare answer, breadcrumbs; all sentences reader-verified), Evanston licensed AL list built on drafts, 19 partner emails ready; stopped: no-worthwhile-work; resume: sweep 23:57Z"
  },
  "last_verified_action": "ACQ-655 done 2026-12-05T21:48Z: Reader agent verified c9c03e4 (who pays paragraph): quotation FOUND on p.30 of the IDPH Alzheimer plan, same scope; SLP sentence same scope (HFS fact sheet). T…",
  "last_stop": {
@@ -18428,25 +18428,72 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSfFZqEGBSkmHRVzCYN",
-   "utc": "2026-12-05T21:48Z",
-   "since_utc": "2026-12-05T21:27Z",
-   "deliverables": [
-    "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
-    "verification:ops/reviews/live/ (six packets)",
-    "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
-    "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
-    "review_packet:ops/reviews/licensed-assisted-living-evanston-idph-list.md",
-    "pr:198",
-    "email_draft:ops/growth.json em-1207a..em-1207z",
-    "verification:ops/reviews/licensed-assisted-living-evanston-idph-list.md"
-   ],
-   "productive_min": 6
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-05T14:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSfFZqEGBSkmHRVzCYN",
+    "start_utc": "2026-12-05T21:27Z",
+    "end_utc": "2026-12-05T21:48Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: PR #198 (search titles, Illinois Medicare answer, breadcrumbs; all sentences reader-verified), Evanston licensed AL list built on drafts, 19 partner emails ready; stopped: no-worthwhile-work; resume: sweep 23:57Z",
+    "done": 8,
+    "changed": 10,
+    "tasks": "ACQ-648 done, ACQ-649 done, ACQ-650 done, ACQ-651 done, ACQ-652 done, ACQ-653 done, ACQ-654 done, ACQ-655 done, ACQ-444 waiting_on_data",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-05T23:57Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.6,
+    "budget_used_hours_7d": 14.0,
+    "productive_min": 6,
+    "deliverables": [
+     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
+     "verification:ops/reviews/live/ (six packets)",
+     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
+     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
+     "review_packet:ops/reviews/licensed-assisted-living-evanston-idph-list.md",
+     "pr:198",
+     "email_draft:ops/growth.json em-1207a..em-1207z",
+     "verification:ops/reviews/licensed-assisted-living-evanston-idph-list.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready tasks: all worked; plan not due; sweep.due empty (channel-yield due 23:57Z); fallback resting until 00:35Z; frontier not due; projects and project discovery not due; package cut done today, next 05:00Z; partners: 49 unsent ready emails (floor 30); listings ACQ-622 waiting on data; local pages: Evanston list waits on a browser re-read; pre-admission and estate recovery titles left (changed within 28 days)",
+    "resume_when": "sweep channel-yield at 23:57Z, backlog discovery at 00:35Z, or the supervising session's IDPH re-read for ACQ-444",
+    "sweep_due_left": [],
+    "sessions_24h": 29,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScVC3zwSuzFoaQdL9p",
     "start_utc": "2026-12-05T18:57Z",
@@ -23175,75 +23222,10 @@
      "learn: open questions until 6 are open (0 now), then study and apply"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbzNCU4h1EHNg7tydV",
-    "start_utc": "2026-12-04T03:34Z",
-    "end_utc": "2026-12-04T05:05Z",
-    "launch": "completion of cse_014eaiSeQaYVFtHWGjDtQ45u",
-    "outcome": "Worked: package 4 Dec cut on #168 (8 PRs: 5 new guides, 6 live-guide corrections, 2 printables), all suites pass; monitor: 1 probable search visitor, 0 tour requests; 6 studies F652-F657, none to apply; stopped: no-worthwhile-work; resume: live-page tasks 06:00Z",
-    "done": 3,
-    "changed": 6,
-    "tasks": "ACQ-518 done, ACQ-525 done, ACQ-585 done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-04T06:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 13.3,
-    "budget_used_hours_7d": 23.4,
-    "productive_min": 8,
-    "deliverables": [
-     "data:owner_review_needed FOR THE OPERATOR line, 4 Dec",
-     "data:owner_review_needed FOR THE OPERATOR line, 4 Dec",
-     "publish_pr:168"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Package cut done (#168 updated in place, number kept); monitor done; ready queue empty after the cut; live-page tasks ACQ-420/421/422/464/465/468/478/501/502/524 not before 06:00Z (4 Dec Chicago slots), too close to this session's end to finish with a reader check; six studies F652-F657 answered (speed: watch, PSI quota and local Lighthouse refused; Caring.com: watch, 403; alt text: holds; social work CE: watch, rule text unreadable; home care pages: nothing new to apply; Endeavor events: no published route); backlog discovery resting until 14:47Z; PJ08 next step after the package merge; 25 email drafts and 20 post texts already wait for the operator; INSPECT rota inside interval",
-    "resume_when": "06:00Z live-page tasks (Chicago 4 Dec slots); the package #168 merge",
-    "sweep_due_left": [],
-    "sessions_24h": 37,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 6,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f657",
-      "frontier-f655",
-      "frontier-f656",
-      "frontier-f653",
-      "frontier-f654",
-      "frontier-f652"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "learn: open questions until 6 are open (0 now), then study and apply"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-05T19:02Z",
+   "written_utc": "2026-12-05T21:48Z",
    "eligible_now": 0,
    "next_due": [
     {
