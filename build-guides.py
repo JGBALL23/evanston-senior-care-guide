@@ -5765,7 +5765,12 @@ GUIDES = [
                 "consistent with the Ride Free page&rsquo;s instruction to "
                 "submit a new application &ldquo;every other year.&rdquo;</p>",
                 "<p>For help with the application, the Department&rsquo;s pages list the Senior HelpLine at "
-                "<strong>" + F["ccp_line"] + "</strong> (711 TRS for deaf and speech-impaired callers).</p>",
+                "<strong>" + F["ccp_line"] + "</strong> (711 TRS for deaf and speech-impaired callers). "
+                "For a parent who cannot apply online alone, the Benefit Access page, under "
+                "&ldquo;For Information or Help Applying&rdquo;, also says: &ldquo;Visit a local "
+                "office of the following: Senior Health Assistance Program or Area Agency on "
+                "Aging&rdquo;. It adds: &ldquo;Have your Social Security number ready when you "
+                "call.&rdquo;</p>",
             ]),
             ("What this guide did not find", [
                 "<p>None of the three Department pages this guide read "
