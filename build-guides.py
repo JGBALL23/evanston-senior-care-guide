@@ -391,6 +391,11 @@ SRC = {
                 'https://ilaging.illinois.gov/programs/caregiver/crc.html'),
     "idoa_caregiver_links": ('Illinois Department on Aging — Family and Caregiver Services',
                              'https://ilaging.illinois.gov/programs/caregiver/caregiver-links.html'),
+    # 2026-12-05 (ESCG worker ACQ-455): both read 5 Dec 2026.
+    "idoa_medicare_choices_2026": ('Illinois Department on Aging — Medicare Choices Guide for 2026 (SHIP)',
+                'https://ilaging.illinois.gov/content/dam/soi/en/web/aging/ship/documents/medicare-choices.pdf'),
+    "evanston_levy_ship": ('City of Evanston — Levy Senior Center, Senior Social Services (SHIP appointments)',
+                'https://www.cityofevanston.org/departments/prcs/facilities/levy_senior_center/senior_social_services.php'),
     "idoa_ship": ('Illinois Department on Aging — Senior Health Insurance Program (SHIP)',
                  'https://ilaging.illinois.gov/ship.html'),
     "idoa_ship_about": ('Illinois Department on Aging — About SHIP',
@@ -3725,7 +3730,7 @@ GUIDES = [
                    "and its counsellors do not sell or solicit insurance of "
                    "any kind &mdash; the advice is not trying to sell your "
                    "parent anything."),
-        "sources": srcs("idoa_ship", "idoa_ship_about", "mtools"),
+        "sources": srcs("idoa_ship", "idoa_ship_about", "mtools", "idoa_medicare_choices_2026", "evanston_levy_ship"),
         "body": [
             ("A free, unbiased place to start", [
                 "<p>The Illinois Department on Aging describes the Senior "
@@ -3779,6 +3784,23 @@ GUIDES = [
                 "medicare.gov/medigap-supplemental-insurance-plans finds "
                 "Medicare Supplement (Medigap) policies and premiums by ZIP "
                 "code.</p>",
+                "<p><strong>If your parent already has a Medigap policy and is 65 to "
+                "75.</strong> The Department on Aging&rsquo;s Medicare Choices Guide for "
+                "2026, under its heading on the Illinois Medigap Birthday Law, says that "
+                "someone &ldquo;at least 65 years of age, but no more than 75 years of "
+                "age&rdquo; who has &ldquo;an existing Medicare supplement policy&rdquo; "
+                "gets a yearly window: &ldquo;This New Medicare Supplement Annual Open "
+                "Enrollment period begins on the individuals birthdate each year and "
+                "lasts for 45 days.&rdquo; In it your parent may buy any Medicare "
+                "Supplement policy with the same company or an affiliate authorized in "
+                "Illinois &ldquo;that offers benefits equal to or lesser than those "
+                "provided by the previous coverage&rdquo;, and the booklet says the "
+                "policy cannot be denied, made conditional or priced differently because "
+                "of health status, claims experience or a medical condition. The booklet "
+                "describes this only for people who already hold a Medicare supplement "
+                "policy, and notes: &ldquo;Public Act 103-0747 revised with new updates "
+                "starting 1/1/2026.&rdquo; A SHIP counsellor can go through the plans "
+                "with your parent before the 45 days run out.</p>",
                 "<p>The same Medicare.gov page names SHIP directly as the "
                 "free, no-strings-attached help for using those tools: "
                 "&ldquo;Get free personalized health insurance counseling. "
@@ -3800,7 +3822,9 @@ GUIDES = [
                 "address. The Department instead points callers to a "
                 "&ldquo;Volunteers in Your Area by County&rdquo; listing and "
                 "a service locator rather than publishing that detail on the "
-                "page itself.</p>",
+                "page itself. For Evanston, the one local appointment line this "
+                "guide found is the Levy Senior Center&rsquo;s, under How to reach "
+                "a counsellor below.</p>",
                 "<p>This guide also will not quote a dollar figure for the "
                 "Medicare Savings Programs or Extra Help, since doing so "
                 "would mean reading it off a chart this guide did not open. "
@@ -3816,6 +3840,11 @@ GUIDES = [
                 "aging programmes, so one call can also raise anything else "
                 "covered on this site, from home care to caregiver "
                 "support.</p>",
+                "<p><strong>In Evanston.</strong> The City of Evanston&rsquo;s Levy "
+                "Senior Center page, under &ldquo;Senior Health Insurance Counseling "
+                "(SHIP)&rdquo;, says: &ldquo;To make an appointment with a SHIP "
+                "volunteer, please call 847-866-2919.&rdquo; The page does not state "
+                "hours or a typical wait.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>A SHIP counsellor can help your parent pick the right "
