@@ -11198,7 +11198,7 @@ GUIDES = [
                    "order with the same facts from the state&rsquo;s record for each. "
                    "This page does not rank, rate or recommend any of them, and the "
                    "lookup itself is always the current record."),
-        "sources": srcs("idph_al_div", "idph_llcs_lookup"),
+        "sources": srcs("idph_al_div", "idph_llcs_lookup", "idph_alz_plan", "hfs_slf"),
         "body": [
             ("The four establishments on the state&rsquo;s record", [
                 "<p>Read from IDPH&rsquo;s Facility Lookup, facility type Assisted "
@@ -11230,6 +11230,14 @@ GUIDES = [
                 "living, see "
                 '<a href="/guides/illinois-memory-care-assisted-living/">memory care '
                 "in Illinois assisted living</a>.</p>",
+                "<p>Who pays: IDPH&rsquo;s Alzheimer&rsquo;s plan says of this "
+                "licensing program: &ldquo;This is a state licensure program with no "
+                "federal oversight, as the residents in both assisted living and memory "
+                "care areas are private pay through an establishment contract.&rdquo; "
+                "Illinois Medicaid&rsquo;s route to assisted-living-style care is a "
+                "separate program, the "
+                '<a href="/guides/illinois-supportive-living-program/">Supportive '
+                "Living Program</a>.</p>",
                 "<p>IDPH says it began licensing these establishments in July 2002 and "
                 "that all establishments are required to submit an annual renewal "
                 "application. A license date can change after this page was read, "
