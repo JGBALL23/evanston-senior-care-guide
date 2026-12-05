@@ -16398,6 +16398,28 @@
    },
    "done_utc": "2026-12-04T18:17Z",
    "minutes": 6
+  },
+  {
+   "id": "ACQ-616",
+   "task": "Cut the daily package",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "followup",
+   "key": "package:20261205",
+   "priority": 1,
+   "evidence": "daily package rule",
+   "expected_tour_acquisition_value": "one approval a day puts finished work in front of families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "controller/package and owner_review_needed rewritten; the pull request opened, updated or not needed",
+   "status": "done",
+   "found_utc": "2026-12-05T05:00Z",
+   "result": "Package 5 Dec cut at 05:01Z as new PR #188 (claude/package-20261205, head 99e638e, from main 209f38e; #168 was merged 4 Dec). Contains #187 (publish batch: parent-losing-sight-medicare-va-illinois, packet corrections verified), #181, #182, #183, #184, #185, #186, merged --no-ff in that order with no conflicts. Build leaves git status empty (78 sitemap URLs); test.js 768/768, check-guides 5721/0, paying_nav 373/373, direct_inquiry 29/29, all 6 .mjs and 5 .py tools suites pass; check-mobile-nav.py not run here (websockets missing). OUT: none. No Look-at-these change. controller/package and owner_review_needed line 1 rewritten; decision A kept (unanswered).",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "188"
+   },
+   "done_utc": "2026-12-05T05:00Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -16408,7 +16430,7 @@
   "picked": "none",
   "why": "Worked: Gmail tour check clean (0); no study opened (987 answered, 149 in 24h added 0 tasks); stopped: study-saturated; resume: 05:00Z package cut"
  },
- "last_verified_action": "ACQ-614 done 2026-12-04T18:17Z: Opened review PR #187 'Publish batch: 1 guides' from claude/publish-batch-20261204-1 (head afe0627, cut from main): ported parent-losing-sight-medicare-va-illi…",
+ "last_verified_action": "ACQ-616 done 2026-12-05T05:00Z: Package 5 Dec cut at 05:01Z as new PR #188 (claude/package-20261205, head 99e638e, from main 209f38e; #168 was merged 4 Dec). Contains #187 (publish batch: par…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -16443,7 +16465,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 4 Dec: merged by you at 09:47Z (#168, with #167 and #169-#180); live since 4 Dec 12:30Z (checked: every changed page and the planner PDF as served). Nothing needs your merge until the 5 Dec cut.",
+  "PACKAGE 5 Dec (one merge, 3 minutes): merge #188. It holds one new guide (Parent losing their sight: what Medicare, the VA and Illinois cover, #187), two checked additions to live guides (independent living drawbacks #183, life plan 14-day illustration #186) and four site fixes (home page nursing-homes link #181, sentence-case printables #182, share cards for 10 guides #184, home page sources box #185); no change to the tour form, consent, privacy or how Westminster Place appears. Every suite passes. After the merge nothing else is needed: the publish task puts it live within the hour.",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec); one optional call to an office that publishes no email address: New Trier Township social services 847-446-8202 (the Northbrook call is dropped: its Senior Housing Resources page is now a directory of Northbrook housing sites and programs only, read 4 Dec, F848). Two web forms with texts ready: City of Evanston Aging Well Series presenter interest form (ops/proposals/evanston-aging-well-series-presenter.md, about 6 minutes) and Evanston Lighthouse Rotary's Contact Us form for a 20-minute talk (ops/proposals/evanston-lighthouse-rotary-talk.md, about 5 minutes).",
   "FOR THE OPERATOR (nothing for you to do): an indexing request in Search Console for /assisted-living-evanston/ (live with #91 since 28 Nov 21:30Z). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (tested 1 Dec, ACQ-379; all 13 emails sent 18-25 Nov went out that way, 9 from the second identity): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link from growth.json or ops/proposals, then open the sent copy and confirm no google.com/url. The six follow-ups in ops/proposals are rewritten as corrected first emails. Post texts for 2-10 Dec are ready in growth.json. ilga.gov: no browser check needed any more: the /legislation/ilcs/documents/ addresses redirect to /Documents/ for a browser and 404 only for a bare agent (I01, 1 Dec); the one dead statute link is fixed in #133. NEW 4 Dec: (1) for each Facebook group post from now on, note the member count the group shows on its About tab on the day of posting (a number only) next to the post's tag, so results can be read per 1,000 members (ACQ-518). (2) For the supervising session: drafts' check-guides.js and ROUTINE.md allow fewer citation hosts than main (missing ilga.gov, cityofevanston.org, thehacc.org; re-checked 4 Dec), so the 6 AM drafts routine cannot cite statutes or City pages; sync them with main and move DEMAND.md's couple line to ## Done (that guide is live) (ACQ-525). (3) The last tour-request notification in Gmail is from 5 Nov; on 5 Dec it is 30 days old: the tour path rota (INSPECT.md) wants one marked end-to-end test allowed."
@@ -17366,8 +17388,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSanxa89bTCZgzyYeRG",
-   "utc": "2026-12-05T04:57Z",
-   "since_utc": "2026-12-05T04:57Z"
+   "utc": "2026-12-05T05:00Z",
+   "since_utc": "2026-12-05T04:57Z",
+   "productive_min": 0,
+   "deliverables": [
+    "publish_pr:188"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-05T02:43Z"
@@ -22605,36 +22631,28 @@
   },
   "procedure": "v4.3.3 with the daily package and the independent reader (25 Nov 2026 15:29Z: a reviewer agent inside the session checks what the session wrote, so a check no longer waits for another session; work that still needs another session is started by Make at once, except before the day's package cut and when the day's Make operations are used; Search Console data arrives from Make in the start message once Joseph has signed in)",
   "package": {
-   "pr": 168,
-   "branch": "claude/package-20261203-3",
-   "head": "2f47de6",
-   "cut_utc": "2026-12-04T07:58Z",
+   "pr": 188,
+   "branch": "claude/package-20261205",
+   "head": "99e638e",
+   "cut_utc": "2026-12-05T05:01Z",
    "contains": [
-    167,
-    169,
-    173,
-    170,
-    171,
-    172,
-    174,
-    175,
-    176,
-    177,
-    178,
-    179,
-    180
+    187,
+    181,
+    182,
+    183,
+    184,
+    185,
+    186
    ],
    "batch": 187,
-   "accuracy": 173,
+   "accuracy": null,
    "out": [],
    "excluded": [],
    "superseded": [
     90
    ],
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
-   "owner_actions": [],
-   "merged_utc": "2026-12-04T09:47Z",
-   "merge_sha": "209f38e60"
+   "owner_actions": []
   },
   "next_discovery": "03:00Z monitor and ACQ-444; 05:00Z daily package cut; sweep search-presence 05:09Z. Studies are saturated (149 in 24h, 0 tasks); the bottleneck is the 21 ready emails and 21 ready posts waiting on the operator, and PR #183.",
   "addenda": [
@@ -22724,7 +22742,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [
-     187
+     188
     ],
     "owner_open": 1,
     "cooldown_until_utc": "2026-12-05T07:34Z",
