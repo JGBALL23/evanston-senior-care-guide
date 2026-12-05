@@ -17140,6 +17140,52 @@
    },
    "done_utc": "2026-12-05T13:18Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-646",
+   "task": "Verify the title and description change to home-modifications-stair-lift-ramp-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:home-modifications-stair-lift-ramp-illinois:1cccaae",
+   "priority": 1,
+   "evidence": "drafts commit 1cccaae (ACQ-645)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-05T13:25Z",
+   "result": "Independent reader agent re-read the title and description changed in drafts 1cccaae (title 75->64 chars, description 204->160 chars, text removed only) against NCD 280.1, the CMS 2019 SSBCI memo and the VA HISA directive; quotecheck 14/14. Corrections verified.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/home-modifications-stair-lift-ramp-illinois.md"
+   },
+   "done_utc": "2026-12-05T13:26Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-645",
+   "task": "Publish batch: port home-modifications-stair-lift-ramp-illinois (packet publish-ready after corrections, Corrections verified 5 Dec) into a new review pull request against main",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "followup",
+   "key": "publish:home-modifications-stair-lift-ramp-illinois:b812ad1",
+   "priority": 1,
+   "evidence": "ops/reviews/home-modifications-stair-lift-ramp-illinois.md (counts line, Corrections verified 2026-12-05); no open publish batch (#187 merged 5 Dec)",
+   "expected_tour_acquisition_value": "puts a verified answer for 'does medicare cover stair lift' searches in front of families, with the assessment path",
+   "executor": "worker (research and preparation only)",
+   "done_when": "branch claude/publish-batch-20261205-1 pushed with the page ported, all suites and quotecheck passing, review PR opened; controller/package/batch set",
+   "status": "done",
+   "found_utc": "2026-12-05T13:18Z",
+   "result": "Opened publish batch PR #195 (claude/publish-batch-20261205-1 from main 396d0e0, head 56e34b0) with home-modifications-stair-lift-ramp-illinois ported from drafts 1cccaae; RELATED cards from the falls and home-care-or-assisted-living guides (inbound gate met). Title and description shortened on drafts first for main's search-result gates, reader-verified (ACQ-646). test.js 768/768, check-guides 5934/0, all tools suites pass, citations 2 dead pre-existing truleeevanston 403s, mobile-nav skipped, quotecheck 14/14. Goes into the 6 Dec package cut.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "#195"
+   },
+   "done_utc": "2026-12-05T13:26Z"
   }
  ],
  "blocked": [],
@@ -17150,7 +17196,7 @@
   "picked": "none",
   "why": "Worked: rechecked spare-hours routes 30 min after the last session, none had work; stopped: no-worthwhile-work; resume: monitor 14:43Z, rechecks 15:00Z"
  },
- "last_verified_action": "ACQ-644 done 2026-12-05T13:18Z: Independent reader agent (fresh context) re-read the 3 sentences changed in drafts b812ad1 against NCD 280.1 and VHA Directive 1173.14(2) 7.b(10); quotecheck 1…",
+ "last_verified_action": "ACQ-645 done 2026-12-05T13:26Z: Opened publish batch PR #195 (claude/publish-batch-20261205-1 from main 396d0e0, head 56e34b0) with home-modifications-stair-lift-ramp-illinois ported from dra…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -18123,13 +18169,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeWL4uzTSv9cZ2dZbm",
-   "utc": "2026-12-05T13:18Z",
+   "utc": "2026-12-05T13:26Z",
    "since_utc": "2026-12-05T13:12Z",
-   "productive_min": 6,
+   "productive_min": 8,
    "deliverables": [
     "review_packet:ops/reviews/home-modifications-stair-lift-ramp-illinois.md",
     "correction:drafts b812ad1",
-    "verification:ops/reviews/home-modifications-stair-lift-ramp-illinois.md"
+    "verification:ops/reviews/home-modifications-stair-lift-ramp-illinois.md",
+    "verification:ops/reviews/home-modifications-stair-lift-ramp-illinois.md",
+    "publish_pr:#195"
    ]
   },
   "monitor": {
@@ -23065,7 +23113,7 @@
     190,
     191
    ],
-   "batch": 187,
+   "batch": 195,
    "accuracy": null,
    "out": [],
    "excluded": [],
@@ -23164,8 +23212,10 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     195
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-05T19:27Z",
     "last_planned_utc": "2026-12-05T07:27Z",
     "last_plan_result": "5 Dec 2026: only drafts page not on main (parent-losing-sight-medicare-va-illinois) is already ported in batch #187 (in package #188, cut 06:05Z); drafts head 9888e8b unchanged since the port; no other publish-ready packet missing from main. Nothing to package.",

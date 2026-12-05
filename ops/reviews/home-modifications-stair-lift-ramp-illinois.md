@@ -53,3 +53,14 @@ Independent reader, clone of drafts at b812ad1 in /tmp/reader-home-modifications
 Corrections verified
 Reader: agent in cse_014eaiSeWL4uzTSv9cZ2dZbm
 Corrections verified: 2026-12-05, agent in cse_014eaiSeWL4uzTSv9cZ2dZbm
+
+## Reader check 2026-12-05
+
+Independent reader, clone of drafts at 1cccaae in /tmp/reader-home-modifications-stair-lift-ramp-illinois. Commit 1cccaae changes only the title (title, og:title, JSON-LD headline) and the description (meta description, og:description, JSON-LD description; build-guides.py "title" and "desc"); body text, quotations and links unchanged. quotecheck: 14/14 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 10 cited pages, 0 unreadable. Old title and old description wording appear nowhere on drafts.
+
+- Title / og:title / headline: "Stair Lifts, Grab Bars and Ramps: Home Modifications in Illinois". A topic label with no rule, figure or payer claim; the page's body still covers who pays (Original Medicare via CMS NCD 280.1 "Description Information"; Medicare Advantage via the CMS 24 Apr 2019 SSBCI memo; VA HISA via VHA Directive 1173.14(2); Illinois via the IDoA State & Federal Programs booklet, "Home Modification and Repair"). Same scope.
+- Description (meta, og, JSON-LD): "Medicare's own rules on grab bars and stairway lifts, when a Medicare Advantage plan may cover a home modification, and what the VA's HISA grant pays a veteran." Sources: NCD 280.1, Description Information: "Grab Bars Deny - self-help device; not primarily medical in nature (§1861(n) of the Act)." and "Stairway Elevators Deny - (See Elevators.)" (grab bars and stairway lifts only, no ramp claim: matches correction 1 above); CMS SSBCI memo, "Structural Home Modifications": "Structural modifications to the home ... are permitted if those items and services have a reasonable expectation of improving or maintaining the health or overall function of the chronically ill enrollee" ("when ... may cover" keeps it conditional, MA plans only); Fayetteville Coastal VA HISA page, "HISA Benefit Amounts" ($6,800 / $2,000 lifetime) and Directive 6.a-b (veterans and medically discharged servicemembers: "a veteran" is narrower than the source, not wrong). Same scope. Dropping "where Illinois families can ask about help" removes no claim; the "Where to ask in Illinois" section is unchanged on the page.
+
+Corrections verified
+Reader: agent in cse_014eaiSeWL4uzTSv9cZ2dZbm
+Corrections verified: 2026-12-05 (title and description, drafts 1cccaae), agent in cse_014eaiSeWL4uzTSv9cZ2dZbm
