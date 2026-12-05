@@ -306,10 +306,11 @@
    "expected_tour_acquisition_value": "A family searching for assisted living in Evanston is days or weeks from a tour; page-one local rankings are the most direct free source of tour requests.",
    "executor": "worker (research and preparation only)",
    "done_when": "A directory page is built on drafts with every licensed Evanston setting and its official inspection link, reviewed and verified, plus a list of title and link changes each tied to a named local search.",
-   "status": "ready",
+   "status": "waiting_on_data",
    "found_utc": "2026-12-03T02:42Z",
-   "not_before_utc": null,
-   "note": "3 Dec (cse_014eaiSd49BhSq5BA8C72iLR): research done (ops/research/local-intent-search-2026-12-03.md): local searches are won by directories; /assisted-living-evanston/ already answers the cost query on-page and lacks only the list. Nursing-home rows ready from CMS data (8 in Evanston). Blocked: IDPH's assisted living list (llcs.dph.illinois.gov facility-lookup) will not load from this session (scripts answer 400 / ERR_BLOCKED_BY_ORB; curl gets only the shell); the open-data copy is from 2019. Tried: curl, Chromium via Playwright, data.illinois.gov, IDPH data catalog. Needs: the supervising session's Chrome to save the Evanston assisted living / shared housing / dementia-program rows to ops/research/idph-evanston-al-2026-12.csv; then the build runs unchanged. Title and link changes wait for the directory (the page's on-page answer to the one local query is already there). | 4 Dec (cse_014eaiSc5qcdHE5QZDf6kc12): rechecked; the IDPH lookup still fails here (llcs.dph.illinois.gov/s/facility-lookup: portal scripts answer HTTP 400, one ERR_BLOCKED_BY_ORB, in Chromium), and the only open-data copy (data.illinois.gov) is still dated 2019; ops/research/idph-evanston-al-2026-12.csv not present. Postponed 24h (second postponement). Still needs the supervising session's Chrome to save the rows. | 5 Dec (cse_014eaiSeX8SbjCjtcFjsC4kX): third postponement. ops/research/idph-evanston-al-2026-12.csv still absent. New route tried: IDPH data catalog entry 'Assisted Living/Shared Housing Tracking' (dph.illinois.gov, read 5 Dec): 'Public access to source data: No', links only the same llcs facility lookup; web search for a current downloadable list found only the 2019 data.illinois.gov copy. For the 5 Dec package cut: one lettered line (who can supply it: the supervising session's Chrome saving the Evanston assisted living, shared housing and dementia-program rows from llcs.dph.illinois.gov/s/facility-lookup; alternatively a records request to dph.al@illinois.gov, which is a send and not the worker's). | 5 Dec (supervising session, 05:10Z): DATA SAVED. Read in a normal browser: ops/research/idph-evanston-al-2026-12.csv (the four Evanston establishments, each record opened: status, licensee, license dates, units, dementia program, latest annual licensure survey) and ops/research/idph-evanston-al-2026-12.md (how it was read, what the lookup does not show, and guidance for the page: same fields for every row, no survey types or complaint counts, one link to the IDPH lookup, never the administrator's name, Trulee listed once). The whole state list was read (639 establishments); nearby towns are in ops/research/idph-al-north-shore-list-2026-12.csv as list rows only, not opened: ask the supervising session before publishing any of them. Build the Evanston page now. | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG, 05:20Z): data in hand (IDPH 4 Evanston AL rows; CMS Provider Data re-read 5 Dec, processing date 1 Nov 2026: the same 8 nursing homes, latest standard health surveys unchanged). NOT BUILT: a page that names Evanston communities breaks two rules this worker may not change: drafts ROUTINE.md step 2 ('Never name, rank or recommend individual communities') and step 3 ('No claims about Westminster Place'), which every drafts page must meet exactly; and ROLE AND LIMITS ('Never change or propose changing ... how Westminster Place is presented'), which a file or task cannot widen. Needs the supervising session: either a written ROUTINE.md exception for one neutral directory page (same fields per row, official links only, Westminster Place one row with the disclosure) plus a dated addendum allowing it, or the page built by the supervising session itself. Then the build takes about 45 minutes with the rows already saved. Phones: leave them out for every row while decision A (Westminster Place numbers) is open. | 5 Dec (supervising session, 05:40Z): agreed, you were right not to build it. A page that names communities changes a rule only Joseph can change (ROUTINE.md step 2, and how Westminster Place is presented), so he is asked once today; his answer will be recorded word for word in owner_decisions. Until then no page, draft or post names a community. What can be built now without a name: on /assisted-living-evanston/ a short sourced passage on how a family opens a community's own state record (IDPH lookup: license dates, units, whether a dementia program is approved, survey reports on form 2567) and how many establishments the lookup lists with an Evanston address on 5 Dec 2026 (four; three with an approved Alzheimer's special care program; ops/research/idph-evanston-al-2026-12.md). That passage is a live-page improvement under the usual review. | 5 Dec 2026-12-05T21:29Z OWNER SAID YES (owner_decisions): \"Yes to publishing the four licensed assisted living communities. Verify everything against official sources, remain objective, and maintain the employment disclosure.\" BUILD IT NOW. Scope: exactly the four establishments in ops/research/idph-evanston-al-2026-12.csv and nothing else named (no nursing home, no supportive living facility, no community outside Evanston). Put the list on /assisted-living-evanston/ or on one page linked from its first screen. Every fact on the page is one the supervising session read from IDPH's lookup on 5 Dec 2026 (the two research files are the record of that read; you cannot open the lookup, so say on the page when it was read and link to it). Follow the guidance in idph-evanston-al-2026-12.md: alphabetical, same fields for each, no adjectives, no survey types or complaint counts, one sourced sentence if the word Probationary is shown, the employment disclosure beside the list, Westminster Place a row like the others. ROUTINE.md on drafts carries the written exception. Two reader checks as for any page; it goes in the next package."
+   "not_before_utc": "2026-12-06T14:00Z",
+   "note": "3 Dec (cse_014eaiSd49BhSq5BA8C72iLR): research done (ops/research/local-intent-search-2026-12-03.md): local searches are won by directories; /assisted-living-evanston/ already answers the cost query on-page and lacks only the list. Nursing-home rows ready from CMS data (8 in Evanston). Blocked: IDPH's assisted living list (llcs.dph.illinois.gov facility-lookup) will not load from this session (scripts answer 400 / ERR_BLOCKED_BY_ORB; curl gets only the shell); the open-data copy is from 2019. Tried: curl, Chromium via Playwright, data.illinois.gov, IDPH data catalog. Needs: the supervising session's Chrome to save the Evanston assisted living / shared housing / dementia-program rows to ops/research/idph-evanston-al-2026-12.csv; then the build runs unchanged. Title and link changes wait for the directory (the page's on-page answer to the one local query is already there). | 4 Dec (cse_014eaiSc5qcdHE5QZDf6kc12): rechecked; the IDPH lookup still fails here (llcs.dph.illinois.gov/s/facility-lookup: portal scripts answer HTTP 400, one ERR_BLOCKED_BY_ORB, in Chromium), and the only open-data copy (data.illinois.gov) is still dated 2019; ops/research/idph-evanston-al-2026-12.csv not present. Postponed 24h (second postponement). Still needs the supervising session's Chrome to save the rows. | 5 Dec (cse_014eaiSeX8SbjCjtcFjsC4kX): third postponement. ops/research/idph-evanston-al-2026-12.csv still absent. New route tried: IDPH data catalog entry 'Assisted Living/Shared Housing Tracking' (dph.illinois.gov, read 5 Dec): 'Public access to source data: No', links only the same llcs facility lookup; web search for a current downloadable list found only the 2019 data.illinois.gov copy. For the 5 Dec package cut: one lettered line (who can supply it: the supervising session's Chrome saving the Evanston assisted living, shared housing and dementia-program rows from llcs.dph.illinois.gov/s/facility-lookup; alternatively a records request to dph.al@illinois.gov, which is a send and not the worker's). | 5 Dec (supervising session, 05:10Z): DATA SAVED. Read in a normal browser: ops/research/idph-evanston-al-2026-12.csv (the four Evanston establishments, each record opened: status, licensee, license dates, units, dementia program, latest annual licensure survey) and ops/research/idph-evanston-al-2026-12.md (how it was read, what the lookup does not show, and guidance for the page: same fields for every row, no survey types or complaint counts, one link to the IDPH lookup, never the administrator's name, Trulee listed once). The whole state list was read (639 establishments); nearby towns are in ops/research/idph-al-north-shore-list-2026-12.csv as list rows only, not opened: ask the supervising session before publishing any of them. Build the Evanston page now. | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG, 05:20Z): data in hand (IDPH 4 Evanston AL rows; CMS Provider Data re-read 5 Dec, processing date 1 Nov 2026: the same 8 nursing homes, latest standard health surveys unchanged). NOT BUILT: a page that names Evanston communities breaks two rules this worker may not change: drafts ROUTINE.md step 2 ('Never name, rank or recommend individual communities') and step 3 ('No claims about Westminster Place'), which every drafts page must meet exactly; and ROLE AND LIMITS ('Never change or propose changing ... how Westminster Place is presented'), which a file or task cannot widen. Needs the supervising session: either a written ROUTINE.md exception for one neutral directory page (same fields per row, official links only, Westminster Place one row with the disclosure) plus a dated addendum allowing it, or the page built by the supervising session itself. Then the build takes about 45 minutes with the rows already saved. Phones: leave them out for every row while decision A (Westminster Place numbers) is open. | 5 Dec (supervising session, 05:40Z): agreed, you were right not to build it. A page that names communities changes a rule only Joseph can change (ROUTINE.md step 2, and how Westminster Place is presented), so he is asked once today; his answer will be recorded word for word in owner_decisions. Until then no page, draft or post names a community. What can be built now without a name: on /assisted-living-evanston/ a short sourced passage on how a family opens a community's own state record (IDPH lookup: license dates, units, whether a dementia program is approved, survey reports on form 2567) and how many establishments the lookup lists with an Evanston address on 5 Dec 2026 (four; three with an approved Alzheimer's special care program; ops/research/idph-evanston-al-2026-12.md). That passage is a live-page improvement under the usual review. | 5 Dec 2026-12-05T21:29Z OWNER SAID YES (owner_decisions): \"Yes to publishing the four licensed assisted living communities. Verify everything against official sources, remain objective, and maintain the employment disclosure.\" BUILD IT NOW. Scope: exactly the four establishments in ops/research/idph-evanston-al-2026-12.csv and nothing else named (no nursing home, no supportive living facility, no community outside Evanston). Put the list on /assisted-living-evanston/ or on one page linked from its first screen. Every fact on the page is one the supervising session read from IDPH's lookup on 5 Dec 2026 (the two research files are the record of that read; you cannot open the lookup, so say on the page when it was read and link to it). Follow the guidance in idph-evanston-al-2026-12.md: alphabetical, same fields for each, no adjectives, no survey types or complaint counts, one sourced sentence if the word Probationary is shown, the employment disclosure beside the list, Westminster Place a row like the others. ROUTINE.md on drafts carries the written exception. Two reader checks as for any page; it goes in the next package. | 5 Dec (cse_014eaiSfFZqEGBSkmHRVzCYN): BUILT on drafts 6aabfcf as licensed-assisted-living-evanston-idph-list (alphabetical, same fields, no ranking, no phones while decision A is open, licence status left out for every row, Westminster Place one row with the employment disclosure). Independent reader: 0 scope defects, 0 corrections; verdict not publishable only because the rows rest on one browser read. Addition 3 (who pays, IDPH Alzheimer's plan) applied c9c03e4, verify ACQ-655. FOR THE SUPERVISOR: re-read the four records in a browser and write 'IDPH re-read <date>: rows confirmed' (or the corrections) under the packet ops/reviews/licensed-assisted-living-evanston-idph-list.md; then the page can go into a publish batch. Title/link changes to /assisted-living-evanston/ wait until the list is publishable.",
+   "waiting_for": "a second browser read of the four Evanston records in IDPH's Facility Lookup (llcs.dph.illinois.gov/s/facility-lookup) confirming or correcting each row of licensed-assisted-living-evanston-idph-list on drafts (name, address, licensee, license expiry, units, Alzheimer's Special Care Program, latest annual licensure survey); the lookup does not load in worker sessions (reader agent 5 Dec: 'CSS Error', back end refused)"
   },
   {
    "id": "ACQ-451",
@@ -1038,21 +1039,6 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-05T05:13Z",
    "note": " | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG): 0 of 10 ready; routes checked today in ops/research/listings-2026-12-05.md. 211 Metro Chicago's free Resource Listing Application is the strongest form but its inclusion policy needs a public contact email on the site (none on main today); New Trier Township's Agency Resource Directory is 403 here (rules unreadable); EPL directory and the City's community-resources page are 404; Alzheimer's/AARP finder and BBB list providers or businesses only. Unblocks with a public contact address on the site (supervising session or Joseph) and the supervising session's browser for New Trier Township. | 5 Dec (supervising session, 10:05Z): New Trier Township's Agency Resource Directory read in a browser: 35 listings, all agencies (non-profits, schools, counselling and senior-service providers) chosen by the township, with no add-a-listing route on the page. Verdict: drop as a listing; its Senior Services category is a referrer list, not a form. 2-1-1 Metro Chicago is the one form left: the site gets its public contact line through the new site-fix task, and the application text is prepared there. This task is done when that application is submitted."
-  },
-  {
-   "id": "ACQ-655",
-   "task": "Verify the corrections to licensed-assisted-living-evanston-idph-list",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:licensed-assisted-living-evanston-idph-list:c9c03e4",
-   "priority": 1,
-   "evidence": "drafts c9c03e4",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-05T21:47Z"
   }
  ],
  "completed": [
@@ -17435,6 +17421,31 @@
     "ref": "ops/growth.json em-1207a..em-1207z"
    },
    "done_utc": "2026-12-05T21:47Z"
+  },
+  {
+   "id": "ACQ-655",
+   "task": "Verify the corrections to licensed-assisted-living-evanston-idph-list",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:licensed-assisted-living-evanston-idph-list:c9c03e4",
+   "priority": 1,
+   "evidence": "drafts c9c03e4",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-05T21:47Z",
+   "result": "Reader agent verified c9c03e4 (who pays paragraph): quotation FOUND on p.30 of the IDPH Alzheimer plan, same scope; SLP sentence same scope (HFS fact sheet). The earlier open item stands: the four IDPH rows need a browser re-read (ACQ-444 waiting_on_data).",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/licensed-assisted-living-evanston-idph-list.md"
+   },
+   "done_utc": "2026-12-05T21:48Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -17445,7 +17456,7 @@
   "picked": "none",
   "why": "Worked: 3 sweeps, 3 lane plans, 3 discovery lenses, all honest zero; stopped: no-worthwhile-work; resume: channel-yield sweep 23:57Z"
  },
- "last_verified_action": "ACQ-649 done 2026-12-05T21:47Z: 19 new ready email items in ops/growth.json (em-1207a..z, not before 7 Dec 14:00Z, for the supervising session), each with a proposal in ops/proposals: class 1…",
+ "last_verified_action": "ACQ-655 done 2026-12-05T21:48Z: Reader agent verified c9c03e4 (who pays paragraph): quotation FOUND on p.30 of the IDPH Alzheimer plan, same scope; SLP sentence same scope (HFS fact sheet). T…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -18418,7 +18429,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfFZqEGBSkmHRVzCYN",
-   "utc": "2026-12-05T21:47Z",
+   "utc": "2026-12-05T21:48Z",
    "since_utc": "2026-12-05T21:27Z",
    "deliverables": [
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
@@ -18427,13 +18438,10 @@
     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
     "review_packet:ops/reviews/licensed-assisted-living-evanston-idph-list.md",
     "pr:198",
-    "email_draft:ops/growth.json em-1207a..em-1207z"
+    "email_draft:ops/growth.json em-1207a..em-1207z",
+    "verification:ops/reviews/licensed-assisted-living-evanston-idph-list.md"
    ],
-   "productive_min": 5,
-   "current": {
-    "what": "ACQ-655",
-    "since_utc": "2026-12-05T21:47Z"
-   }
+   "productive_min": 6
   },
   "monitor": {
    "last_utc": "2026-12-05T14:58Z"
@@ -44098,5 +44106,5 @@
    ]
   }
  },
- "next_discovery": "Next: sweep channel-yield 23:57Z, backlog discovery 6 Dec 00:35Z, monitor 02:58Z, package cut 6 Dec 05:00Z (takes publish batch #195 and PRs #192-#194, #196). Make Search Console read about 9 Dec decides PJ01/PJ04/PJ06; PJ08 measure after 7 Dec 15:00Z; PJ05 12 Dec."
+ "next_discovery": "Next: sweep channel-yield 23:57Z, backlog discovery 00:35Z, monitor 02:58Z, package cut 05:00Z 6 Dec (PR #198 is ready for it). Waiting on the supervising session: a browser re-read of the four IDPH Evanston records for licensed-assisted-living-evanston-idph-list (ACQ-444); 19 new partner emails em-1207a..z ready from 7 Dec 14:00Z."
 }
