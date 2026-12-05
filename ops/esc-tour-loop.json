@@ -1068,6 +1068,36 @@
    "done_when": "30 ready email items across the four classes in ops/growth.json with proposals in ops/proposals; the scoreboard total is recounted from actions.",
    "status": "ready",
    "found_utc": "2026-12-05T21:11Z"
+  },
+  {
+   "id": "ACQ-650",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "priority": 1,
+   "evidence": "PR #198, commit 366d682 on claude/search-titles-breadcrumbs-20261205 (ACQ-648)",
+   "expected_tour_acquisition_value": "quality gate before the search changes reach families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "task": "Verify the changed sentences of does-medicare-pay-for-senior-care in PR #198",
+   "key": "verify-live:does-medicare-pay-for-senior-care:366d682",
+   "status": "ready",
+   "found_utc": "2026-12-05T21:36Z"
+  },
+  {
+   "id": "ACQ-651",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "priority": 1,
+   "evidence": "PR #198, commit 366d682 on claude/search-titles-breadcrumbs-20261205 (ACQ-648)",
+   "expected_tour_acquisition_value": "quality gate before the search changes reach families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "task": "Verify the changed titles and descriptions of six guides in PR #198 (benefit access, supportive living, FIDE SNP, care facility complaint, Medicaid long-term care, look-back)",
+   "key": "verify-live:six-search-titles:366d682",
+   "status": "ready",
+   "found_utc": "2026-12-05T21:36Z"
   }
  ],
  "completed": [
@@ -18264,8 +18294,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfFZqEGBSkmHRVzCYN",
-   "utc": "2026-12-05T21:27Z",
-   "since_utc": "2026-12-05T21:27Z"
+   "utc": "2026-12-05T21:36Z",
+   "since_utc": "2026-12-05T21:27Z",
+   "current": {
+    "what": "ACQ-650",
+    "since_utc": "2026-12-05T21:36Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-05T14:58Z"
@@ -23250,7 +23284,8 @@
     "plan_cooldown_hours": 48,
     "open_prs": [
      194,
-     196
+     196,
+     198
     ],
     "owner_open": 9,
     "cooldown_until_utc": "2026-12-07T08:58Z",
