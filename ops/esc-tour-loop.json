@@ -18234,14 +18234,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSepAd2utNdhF7wqbY3",
-   "utc": "2026-12-05T15:10Z",
+   "utc": "2026-12-05T15:12Z",
    "since_utc": "2026-12-05T14:57Z",
-   "productive_min": 6,
+   "productive_min": 8,
    "deliverables": [
     "verdict:ops/cloud.json scoreboard.daily",
     "pr:PR #196",
     "pr:PR #196",
-    "verification:ops/reviews/live/evanston-who-to-call.md"
+    "verification:ops/reviews/live/evanston-who-to-call.md",
+    "project:PJ08 build",
+    "project:PJ09 build"
    ]
   },
   "monitor": {
@@ -42713,10 +42715,10 @@
     "metric": "Replies and placements after an offer of the sheet; downloads of the sheet; genuine visitors and tour-form views with a referrer tag.",
     "why": "30 Nov 2026 (corrected 00:24Z; each item re-read in the records). By the scoreboard 11 referral emails sent since 18 Nov (the operator's action log holds 13 completed email actions, one of them to a local publication), 0 replies from an organization, 0 placements (ops/cloud.json scoreboard.totals and outside_links). By the records the emails asked organizations to list the guide and linked its home page (ops/state.json outreach.tags; ops/cloud.json outside_links.method); nothing in the records shows an offer of something an office can hand to a family. On 25 Nov the operator held the one allowed follow-up: \"no new content since 18 Nov that would add something useful (a bare reminder would be spam); revisit when a new verified resource ships\" (ops/state.json, P-OUT-FOLLOWUP). The who-to-call page (pull request #106, not yet live when this was written) is the content for such a sheet. The owner on 29 Nov: \"how about other stuff that focuses on getting us tours\". Supervisor's judgment, NOT evidence: an office passes on a printed sheet of local numbers more readily than it adds a link. The kill rule tests it.",
     "plan": "1. A one-page printable of the who-to-call page: the same numbers, each with its source and the date checked, and the standard disclosure line; offered the way the tour checklist is offered. 2. A short page for professionals: what the guide is, the two printables, the disclosure. 3. Follow-up drafts that offer the sheet, through the operator and within his limits. 4. Measure replies, downloads and tagged visitors.",
-    "next_step": "After the 4 Dec package merge and the planner PDF answering 200: watch em-1205h and the 11 earlier offers for replies or tagged visits; next offers only to a class under its limit or after a reply.",
+    "next_step": "After 7 Dec 15:00Z: read Netlify ?ref=em- requests (PDFs included, user agents checked) for the planner offers shipped 4 Dec, and Gmail for replies; a reply or a second tagged open from the same class decides the next offers to that class (senior move managers first).",
     "kill_when": "By 31 Dec 2026: 20 offers of the sheet made and no reply, no placement and no tagged visitor.",
     "id": "PJ08",
-    "status": "active",
+    "status": "waiting",
     "stage": "build",
     "added_utc": "2026-11-30T00:18Z",
     "added_by": "supervisor",
@@ -42791,10 +42793,16 @@
       "utc": "2026-12-04T09:20Z",
       "run": "cse_014eaiScp4Mw4gGRyzX58PRw",
       "result": "F736 (Lean Startup principles, read 4 Dec): reading rule. Progress = replies, placements and referrer-tagged visitors per shipped offer, by class; the 31 ready drafts are inventory, not progress. At 20 shipped offers read the result before writing more of the same offer; if zero, pivot the offer (what or to whom), not the volume. ops/strategy/F736-lean-startup-validated-learning.md"
+     },
+     {
+      "utc": "2026-12-05T15:11Z",
+      "run": "cse_014eaiSepAd2utNdhF7wqbY3",
+      "result": "5 Dec 2026 (cse_014eaiSepAd2utNdhF7wqbY3). Read Netlify request logs 4 Dec 15:00Z-5 Dec 15:00Z for every ?ref=em- address. One probable genuine referrer-tagged open: /downloads/senior-living-planner.pdf?ref=em-1210i (the planner offer to a senior move manager, shipped 4 Dec 14:38Z), 5 Dec 01:01Z (4 Dec 19:01 Chicago), iPhone Safari on a US mobile network located in Chicago, no referrer (an email app): the first referrer-tagged PDF open from any offer. Not proof of a family or a placement (it could be the recipient previewing, or the sender checking the link), and no landing beacon fires on a PDF, so the monitor's per_tag counts missed it. em-1215a/b/c hits at 06:06-06:08Z were curl (our own link checks), not visitors. em-1205h (home care offer, shipped 4 Dec 14:36Z): no tagged request yet. Gmail in:inbox newer_than:2d: no organization reply (only automated notices). Kill count: offers shipped and read, 0 replies, 0 placements, 1 probable tagged open.",
+      "stage": "build"
      }
     ],
-    "updated_utc": "2026-12-04T01:14Z",
-    "not_before_utc": "2026-12-05T15:00Z",
+    "updated_utc": "2026-12-05T15:11Z",
+    "not_before_utc": "2026-12-07T15:00Z",
     "priority": 1
    },
    {
@@ -42803,7 +42811,7 @@
     "metric": "Genuine visitors, checklist opens and tour-form views from posts that use the calculator as their hook; outside pages that link to it.",
     "why": "30 Nov 2026 (corrected 00:24Z; each item re-read in the records). Facebook groups are the only channel with visitors: 21 of 33 genuine visitors in the 7 Chicago days 23-29 Nov (ops/cloud.json scoreboard.daily). The operator may not post the same text twice within 7 days, so every week needs a new hook. Whether a cost hook pulls is NOT known: experiment E1 (cost-guide hook, Wilmette, 18 Nov) has no recorded result; its link tag was malformed on 7 of 9 landings (ops/cloud.json opportunities, OP1-wil-link-tag) and the operator was stopped from 19 Nov 16:22Z to 21 Nov 02:25Z, across both measuring times. The only query in the 25 Nov Search Console read that names a town is 'assisted living cost evanston il' (5 impressions, position 78). The owner on 29 Nov: \"how about other stuff that focuses on getting us tours\". Supervisor's judgment, NOT evidence: a tool that gives a family its own number is a stronger offer in a post than an article. The kill rule tests it; the first post with it must carry a clean tag so that it can be measured.",
     "plan": "1. One page with a calculator: kind of care, number of years, yearly increase; the result from the survey medians for the Chicago area that the cost guide already cites, with source and date. It says plainly that it is an estimate and shows no community's own prices. Nothing the visitor enters is stored or sent. 2. One Facebook post text that uses it as the hook, for the operator. 3. Measure by tag.",
-    "next_step": "Measure fb-hp-1204 at +24h/+48h from its post time (not before 5 Dec 15:00Z) and fb-nsh-1210 (not before 11 Dec 15:08Z): genuine visitors, checklist opens and tour-form views from each tag, from the monitor's per_tag; if both bring under 3 genuine visitors, record that cost hooks underperform in those groups and stop adding calculator posts; if one brings 5+, prepare one more calculator text for the next group without a cost hook.",
+    "next_step": "fb-hp-1204 posted (growth.json status shipped with a time) or 11 Dec 15:08Z for fb-nsh-1210; then measure each tag at +24h and +48h from its post time.",
     "kill_when": "By 15 Jan 2027: three posts with the calculator as hook and fewer than 10 genuine visitors from them in total.",
     "id": "PJ09",
     "status": "waiting",
@@ -42828,10 +42836,16 @@
       "run": "cse_014eaiSdksQNGx7TMD4ZGP2L",
       "result": "Step 3 (distribution) already covered, checked 1 Dec 2026: the calculator is live (/guides/senior-care-cost-calculator/ returns 200), and two checked post texts that use it as their hook wait in growth.json ready for the operator: P-HP-1204 (fb-hp-1204, Fri 4 Dec, Highland Park, a group that has seen no cost hook) and P-NSH-1210 (fb-nsh-1210, Thu 10 Dec, North Shore, its earlier posts were assessment and OEP). Their tags follow the calendar's fb-<group>-<MMDD> form rather than the -calc suffix; each is unique to the calculator post, so no new text is written (a third would repeat a hook inside the 7-a-week cap). Nothing sent by the worker.",
       "stage": "build"
+     },
+     {
+      "utc": "2026-12-05T15:11Z",
+      "run": "cse_014eaiSepAd2utNdhF7wqbY3",
+      "result": "5 Dec 2026 (cse_014eaiSepAd2utNdhF7wqbY3). Nothing to measure: fb-hp-1204 (P-HP-1204, calculator hook, Highland Park group) is still status ready in ops/growth.json, never posted; the outreach operator's last run is 4 Dec 15:17Z (ops/state.json). Netlify 4 Dec 15:00Z-5 Dec 15:00Z shows no ?ref=fb-hp-1204 request; the calculator page had 4 requests, none tagged. The +24h/+48h measurement starts from the post time once the operator posts it; fb-nsh-1210 is due 11 Dec.",
+      "stage": "build"
      }
     ],
-    "updated_utc": "2026-12-01T15:01Z",
-    "not_before_utc": "2026-12-05T15:00Z",
+    "updated_utc": "2026-12-05T15:11Z",
+    "not_before_utc": "2026-12-07T15:00Z",
     "priority": 3
    },
    {
