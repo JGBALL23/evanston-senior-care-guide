@@ -10980,8 +10980,9 @@ GUIDES = [
                  "VA&rsquo;s HISA grant pays a veteran, and where Illinois families "
                  "can ask about help."),
         "intent": "does medicare cover a stair lift / grab bars / ramp — home modifications Illinois",
-        "answer": ("<strong>Original Medicare will not pay for a stair lift, grab "
-                   "bars or a ramp.</strong> CMS&rsquo;s national coverage list for "
+        "answer": ("<strong>Original Medicare&rsquo;s national equipment list denies "
+                   "grab bars and a stairway lift, and this guide found no Medicare "
+                   "coverage decision for a ramp.</strong> CMS&rsquo;s national coverage list for "
                    "durable medical equipment gives grab bars this decision: "
                    "&ldquo;Deny - self-help device; not primarily medical in nature "
                    "(§1861(n) of the Act).&rdquo; A stairway lift gets the same "
@@ -11091,7 +11092,7 @@ GUIDES = [
                 "home use, including &ldquo;powered mobile floor based lifts, "
                 "overhead ceiling lift that does not require structural "
                 "alterations, stair glides, and room air conditioning&hellip; "
-                "porch lifts and modular/portable ramps&rdquo; is excluded from "
+                "porch lifts and modular / portable ramps&rdquo; is excluded from "
                 "HISA and &ldquo;should be purchased using the Prosthetic "
                 "Service&rsquo;s specific purpose funds and not HISA.&rdquo; In "
                 "plain terms: a stair lift is not a HISA home modification &mdash; "
@@ -11876,7 +11877,7 @@ CARDS = {
     "home-modifications-stair-lift-ramp-illinois": (
         "Staying at home",
         "Who pays for a stair lift, grab bars or a ramp?",
-        "Medicare's own rules say no to all three. What a Medicare Advantage "
+        "Medicare's own rules say no to grab bars and stair lifts. What a Medicare Advantage "
         "plan may cover, what the VA's HISA grant pays, and where to ask in "
         "Illinois."),
 }
