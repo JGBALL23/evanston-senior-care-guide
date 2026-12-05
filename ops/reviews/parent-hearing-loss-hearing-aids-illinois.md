@@ -82,3 +82,16 @@ Reopened: the January 1, 2025 coverage-mandate sentence states the law as coveri
 Reader: agent in cse_014eaiSbxiynXPEXXNuFJKd7
 
 Corrections applied: drafts 28f5bd0, 2026-12-05, cse_014eaiSbxiynXPEXXNuFJKd7 (reopened 2025 mandate sentence; 10-10EZ enrolment routes)
+
+## Reader check 2026-12-05
+
+Commit 28f5bd0 (branch drafts), read 5 December 2026 at /tmp/reader-parent-hearing-loss-hearing-aids-illinois (_dist page and build-guides.py agree). quotecheck.py: 16 quotations, 16 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 6 cited pages, 0 unreadable. The reader fetched VA PSAS "Hearing Aids", the IDHHC page and its law table (datatablejson.json) today. The commit adds no new link. /guides/va-aid-and-attendance-benefit/ exists on origin/main.
+
+- Veteran: "If your parent is not yet enrolled, VA's hearing aids page says a veteran can enrol online or by mail with Form 10-10EZ as well as in person, and that the documents usually needed at registration are a copy of the veteran's DD214, a driver's license and health insurance information, if available." Source: VA PSAS, "Hearing Aids": "The following documents are usually needed at the time of registration: a copy of the Veteran's DD214, driver's license and health insurance (if available). There are several ways to enroll: In person at any VA Medical Center or Clinic / Online by filling out the Form 10-10EZ / By mailing completed Form 10-10EZ to the Medical Center of your choice (please be sure to sign your application or it cannot be processed for enrollment)". The scope matches: a veteran enrolling in VA health care, federal. Addition verified.
+- Buying in Illinois: "The same table says that since January 1, 2025 Illinois law requires coverage of medically necessary hearing instruments and related services for all individuals, regardless of age, but the Commission notes that this law "only applies to individual or group policies of accident and health insurance or managed care plans", and that some plans may be exempt; the page does not say that it applies to Medicare, a Medicare Advantage plan or a Medigap policy." Source: IDHHC "Illinois Hearing Aid Laws" table, Universal Coverage Mandate, January 1, 2025, Public Act 103-0530: "*This law expands required insurance coverage for medically necessary hearing instruments and related services to all individuals, regardless of age." Footnote: "*This law only applies to individual or group policies of accident and health insurance or managed care plans." "How to Verify Your Coverage": "Be aware that some plans may be exempt from state mandates." The scope matches: the limit is now in the same sentence. Neither the page nor the table data mentions Medicare (0 occurrences today), so the silence statement is accurate. The quotation is word-perfect (FOUND). Reopened item verified.
+- The unchanged follow-on sentence "If your parent still has such a policy (for example through a job), check with the insurer; ..." now follows a sentence that names the policy types, so "such a policy" refers to individual or group accident and health insurance or a managed care plan. The scope matches.
+
+Corrections verified
+
+Corrections verified: 2026-12-05, agent in cse_014eaiSbxiynXPEXXNuFJKd7
+Reader: agent in cse_014eaiSbxiynXPEXXNuFJKd7
