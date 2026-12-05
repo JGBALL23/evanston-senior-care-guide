@@ -1158,6 +1158,25 @@
    "done_when": "packet at ops/reviews/parent-hearing-loss-hearing-aids-illinois.md with its counts and verdict",
    "status": "ready",
    "found_utc": "2026-12-05T08:18Z"
+  },
+  {
+   "id": "ACQ-628",
+   "task": "Build a guide on drafts: does Medicare or Illinois Medicaid pay for our parent's dental care and dentures, what the VA covers, and what changes in a nursing home",
+   "workstream": "build",
+   "lane": "demand",
+   "source": "plan",
+   "key": "demand:parent-dental-dentures-medicare-medicaid-illinois",
+   "evidence": "Google suggestions read 5 Dec 2026: 'does medicaid cover dentures in illinois', 'does medicaid cover dental for adults in illinois', 'does medicaid cover dental in illinois', 'free dental for seniors near illinois'. No guide on main or drafts is about dental care (grep of main _dist 5 Dec: dental only in passing in 5 guides); DEMAND.md Open and Done do not list it.",
+   "expected_tour_acquisition_value": "Brings Illinois adult children with a recurring benefits question to the site (sister to the vision and hearing guides), where related links and the assessment lead those near a care decision toward the tour request.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "guide committed on drafts with ROUTINE.md's five checks passing, quotation checker all FOUND, DEMAND.md Done line added, independent review task queued",
+   "score": 3.0,
+   "status": "ready",
+   "found_utc": "2026-12-05T08:21Z"
   }
  ],
  "completed": [
@@ -17679,12 +17698,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbxiynXPEXXNuFJKd7",
-   "utc": "2026-12-05T08:18Z",
+   "utc": "2026-12-05T08:21Z",
    "since_utc": "2026-12-05T08:12Z",
    "productive_min": 0,
    "deliverables": [
     "guide:drafts 737b198"
-   ]
+   ],
+   "current": {
+    "what": "plan:demand",
+    "since_utc": "2026-12-05T08:21Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-05T02:43Z"
@@ -22845,8 +22868,8 @@
     "open_prs": [],
     "owner_open": 0,
     "cooldown_until_utc": "",
-    "last_planned_utc": "2026-12-05T08:13Z",
-    "last_plan_result": "5 Dec 2026: drafts DEMAND.md Open now 2 (couples, home safety; vision built). Google suggestions read 5 Dec for independent living, CCRC, VA assisted living, nursing home vs assisted living, respite, dementia refusal: all covered by live guides (independent-living-evanston, illinois-life-plan-contr…"
+    "last_planned_utc": "2026-12-05T08:21Z",
+    "last_plan_result": "5 Dec 2026 second pass: Google suggestions read 5 Dec for dental, dentures, transportation, hospice in assisted living, nursing home dental. Passed: Illinois Medicaid/Medicare dental and dentures (Illinois-specific suggestions, no page covers it) -> build task. Others returned no suggestions."
    },
    {
     "id": "search",
@@ -23118,6 +23141,7 @@
    }
   ],
   "log": [
+   "2026-12-05T08:21Z demand +1: 5 Dec 2026 second pass: Google suggestions read 5 Dec for dental, dentures, transportation, hospice in assisted living, nursing home dental. Passed: Illinois M…",
    "2026-12-05T08:13Z demand +1: 5 Dec 2026: drafts DEMAND.md Open now 2 (couples, home safety; vision built). Google suggestions read 5 Dec for independent living, CCRC, VA assisted living, n…",
    "2026-12-05T07:27Z publish +0: 5 Dec 2026: only drafts page not on main (parent-losing-sight-medicare-va-illinois) is already ported in batch #187 (in package #188, cut 06:05Z); drafts head …",
    "2026-12-05T06:42Z distribution +0: 5 Dec 2026: read growth.json ready (21 post texts ready, dated slots 4-16 Dec in 9 groups plus warm/profile items; 14 banked incl. 26 Dec and January), state.j…",
@@ -23156,8 +23180,7 @@
    "2026-12-01T09:45Z search +0: Search lane planned 1 Dec 2026. Read: a crawl of all 58 URLs in the live sitemap today (every page 200, self-canonical, one JSON-LD block, titles 69-99 and des…",
    "2026-12-01T09:44Z demand +1: Demand lane planned 1 Dec 2026: DEMAND.md Open on drafts holds 2 topics (one slot). Checked main (54) and drafts (56) slugs, DEMAND.md Open and Done, Make Sear…",
    "2026-12-01T08:57Z publish +0: Read 1 Dec 2026: ops/reviews packets (28) against main, drafts and batch #120 build-guides.py; PRs #120 and #123 via gh api (both open, mergeable clean). Every…",
-   "2026-12-01T06:28Z distribution +0: Distribution lane, 1 Dec 2026: read planner lane state, growth.json ready (27 items: post texts ready for every operator slot 2, 3, 4, 5, 6, 7, 8 and 10 Dec, t…",
-   "2026-12-01T06:10Z build +0: Planned build on 1 Dec 2026 with the evidence of the asset-gaps sweep of this session (Search Console read of 25 Nov in this start's payload; Google autocomple…"
+   "2026-12-01T06:28Z distribution +0: Distribution lane, 1 Dec 2026: read planner lane state, growth.json ready (27 items: post texts ready for every operator slot 2, 3, 4, 5, 6, 7, 8 and 10 Dec, t…"
   ],
   "budget_hours_per_day": 18,
   "budget_hours_per_week": 0,
