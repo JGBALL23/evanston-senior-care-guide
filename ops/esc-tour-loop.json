@@ -17451,10 +17451,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-05T21:48Z",
+  "utc": "2026-12-05T21:57Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-648 done, ACQ-649 done, ACQ-650 done, ACQ-651 done, ACQ-652 done, ACQ-653 done, ACQ-654 done, ACQ-655 done, ACQ-444 waiting_on_data",
-  "why": "Worked: PR #198 (search titles, Illinois Medicare answer, breadcrumbs; all sentences reader-verified), Evanston licensed AL list built on drafts, 19 partner emails ready; stopped: no-worthwhile-work; resume: sweep 23:57Z"
+  "picked": "none",
+  "why": "Worked: rechecked all due work 8 min after the previous close, nothing changed; stopped: no-worthwhile-work; resume: sweep channel-yield 23:57Z"
  },
  "last_verified_action": "ACQ-655 done 2026-12-05T21:48Z: Reader agent verified c9c03e4 (who pays paragraph): quotation FOUND on p.30 of the IDPH Alzheimer plan, same scope; SLP sentence same scope (HFS fact sheet). T…",
  "last_stop": {
@@ -18428,14 +18428,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdM4gHk6oFvC4DVLse",
-   "utc": "2026-12-05T21:57Z",
-   "since_utc": "2026-12-05T21:57Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-05T14:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdM4gHk6oFvC4DVLse",
+    "start_utc": "2026-12-05T21:57Z",
+    "end_utc": "2026-12-05T21:57Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: rechecked all due work 8 min after the previous close, nothing changed; stopped: no-worthwhile-work; resume: sweep channel-yield 23:57Z",
+    "done": 0,
+    "changed": 0,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-05T23:57Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.6,
+    "budget_used_hours_7d": 12.5,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready 0; monitor not due (last 14:58Z); Search Console read 2 Dec 20:11Z already recorded (payload repeats it); Gmail Tour Inquiry 3d: 0; plan not due; sweep.due empty (channel-yield 23:57Z); fallback resting to 6 Dec 00:35Z; frontier not due (0 open); projects and project discovery none due; package cut done today, next 05:00Z; SPARE HOURS: partner emails 49 unsent ready (floor 30), listings ACQ-622 waiting on data, local pages: Evanston list (ACQ-444) waits on a browser re-read, INSPECT rota rows all within interval (weekly rows 3 Dec, daily I07 5 Dec, no new sends since 4 Dec per state.json); supervisor commit 2395cc9 (operator role moved, 0 leads) changes nothing for the worker",
+    "resume_when": "sweep channel-yield at 23:57Z, backlog discovery at 00:35Z, monitor 02:58Z, package cut 6 Dec 05:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 30,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSfFZqEGBSkmHRVzCYN",
     "start_utc": "2026-12-05T21:27Z",
@@ -23162,71 +23211,10 @@
      "learn: open questions until 6 are open (0 now), then study and apply"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeoL1KWjXJ3jFyACjq",
-    "start_utc": "2026-12-04T05:06Z",
-    "end_utc": "2026-12-04T05:12Z",
-    "launch": "completion of cse_014eaiSbzNCU4h1EHNg7tydV",
-    "outcome": "Worked: six new study questions F658-F663 answered (1 watch, 5 drop, 0 tasks); stopped: no-worthwhile-work; resume: live-page review PRs at 06:00Z",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-04T06:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 13.3,
-    "budget_used_hours_7d": 22.8,
-    "productive_min": 6,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready: none; plan: not due; sweep: none due; package 4 Dec already cut on #168; monitor last 03:41Z (not due); inspections: every INSPECT.md row checked within its interval (latest 2-3 Dec); fallback resting until 14:47Z; frontier: added and answered F658 Go-Giver (drop, template F634 already applies it), F659 Primrose tour path (watch: touches how Westminster Place is presented), F660 orthopedics (drop), F661 house calls and mobile dentistry (drop), F662 Garden Club of Evanston (drop), F663 Apple Business place card (drop, website-only excluded by Apple's rule); live-page review PRs ACQ-420/421/422 held for the Chicago day from 06:00Z; outreach prep: 25 emails and 20 posts already ready an…",
-    "resume_when": "2026-12-04T06:00Z live-page review PRs (ACQ-420, 421, 422) become due",
-    "sweep_due_left": [],
-    "sessions_24h": 38,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 6,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f663",
-      "frontier-f662",
-      "frontier-f661",
-      "frontier-f660",
-      "frontier-f659",
-      "frontier-f658"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "learn: open questions until 6 are open (0 now), then study and apply"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-05T21:48Z",
+   "written_utc": "2026-12-05T21:57Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -44089,5 +44077,5 @@
    ]
   }
  },
- "next_discovery": "Next: sweep channel-yield 23:57Z, backlog discovery 00:35Z, monitor 02:58Z, package cut 05:00Z 6 Dec (PR #198 is ready for it). Waiting on the supervising session: a browser re-read of the four IDPH Evanston records for licensed-assisted-living-evanston-idph-list (ACQ-444); 19 new partner emails em-1207a..z ready from 7 Dec 14:00Z."
+ "next_discovery": "Next due: sweep channel-yield 23:57Z, backlog discovery 00:35Z, monitor 02:58Z, daily package cut 6 Dec 05:00Z. Waiting on Joseph: decision A (Westminster Place phone number); ACQ-444 waits on the supervisor's IDPH re-read."
 }
