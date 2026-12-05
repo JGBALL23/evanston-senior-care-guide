@@ -1143,21 +1143,6 @@
    "status": "blocked",
    "found_utc": "2026-12-05T05:13Z",
    "note": " | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG): 0 of 10 ready; routes checked today in ops/research/listings-2026-12-05.md. 211 Metro Chicago's free Resource Listing Application is the strongest form but its inclusion policy needs a public contact email on the site (none on main today); New Trier Township's Agency Resource Directory is 403 here (rules unreadable); EPL directory and the City's community-resources page are 404; Alzheimer's/AARP finder and BBB list providers or businesses only. Unblocks with a public contact address on the site (supervising session or Joseph) and the supervising session's browser for New Trier Township."
-  },
-  {
-   "id": "ACQ-636",
-   "task": "Port the verified worker guides (parent-dental-dentures-medicare-medicaid-illinois, and parent-hearing-loss-hearing-aids-illinois once its corrections are verified) into the open publish batch #187 and recut package #188",
-   "workstream": "publish",
-   "lane": "publish",
-   "source": "followup",
-   "key": "publish:batch187-dental-hearing-20261205",
-   "priority": 1,
-   "evidence": "packets: dental publish-ready after corrections + Corrections verified (ACQ-633); hearing pending ACQ-635",
-   "expected_tour_acquisition_value": "puts finished, verified family guides in front of Joseph's one daily merge",
-   "executor": "worker (research and preparation only)",
-   "done_when": "batch branch carries one Publish guide commit per qualifying page, build and every suite pass, #187 title/body rewritten; package recut",
-   "status": "ready",
-   "found_utc": "2026-12-05T08:30Z"
   }
  ],
  "completed": [
@@ -16917,6 +16902,28 @@
     "ref": "ops/reviews/parent-hearing-loss-hearing-aids-illinois.md"
    },
    "done_utc": "2026-12-05T08:33Z"
+  },
+  {
+   "id": "ACQ-636",
+   "task": "Port the verified worker guides (parent-dental-dentures-medicare-medicaid-illinois, and parent-hearing-loss-hearing-aids-illinois once its corrections are verified) into the open publish batch #187 and recut package #188",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "followup",
+   "key": "publish:batch187-dental-hearing-20261205",
+   "priority": 1,
+   "evidence": "packets: dental publish-ready after corrections + Corrections verified (ACQ-633); hearing pending ACQ-635",
+   "expected_tour_acquisition_value": "puts finished, verified family guides in front of Joseph's one daily merge",
+   "executor": "worker (research and preparation only)",
+   "done_when": "batch branch carries one Publish guide commit per qualifying page, build and every suite pass, #187 title/body rewritten; package recut",
+   "status": "done",
+   "found_utc": "2026-12-05T08:30Z",
+   "result": "Ported the two verified worker guides into publish batch #187 (claude/publish-batch-20261204-1: 93957e0 dental, ea3d03c hearing; RELATED entries so each is named by 2 live guides), every suite passes, #187 retitled Publish batch: 3 guides. Second cut of package #188 the same morning: merged #187 head into claude/package-20261205 (8472343; main 209f38e already contained), build clean, test.js 768/768, check-guides 5863/0, paying_nav 375/375, all tools suites, direct_inquiry 29/29, quotecheck 9/9 and 16/16; #188 title and body rewritten; controller/package head and cut_utc and owner_review_needed line 1 updated.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "#187 via #188"
+   },
+   "done_utc": "2026-12-05T08:40Z",
+   "minutes": 7
   }
  ],
  "blocked": [],
@@ -16927,7 +16934,7 @@
   "picked": "none",
   "why": "Worked: draft-review sweep +0 and publish plan +0 (only draft already in batch #187 inside package #188); stopped: no-worthwhile-work; resume: demand-questions sweep 08:10Z"
  },
- "last_verified_action": "ACQ-635 done 2026-12-05T08:33Z: Reader check (agent in this session) of drafts 28f5bd0: the 2025 mandate sentence now carries its scope limit and the Medicare silence; VA enrolment routes mat…",
+ "last_verified_action": "ACQ-636 done 2026-12-05T08:40Z: Ported the two verified worker guides into publish batch #187 (claude/publish-batch-20261204-1: 93957e0 dental, ea3d03c hearing; RELATED entries so each is nam…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -16962,7 +16969,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 5 Dec (one merge, 4 minutes): merge #188. It holds one new guide (Parent losing their sight: what Medicare, the VA and Illinois cover, #187), five checked additions to live guides (independent living drawbacks #183, life plan 14-day illustration #186, Medicare caregiver training on the largest search page #189 with one date test re-pinned, Benefit Access help applying #190, Medigap Birthday Law and the Levy SHIP line #191) and four site fixes (#181, #182, #184, #185); no change to the tour form, consent, privacy or how Westminster Place appears. Every suite passes. After the merge nothing else is needed: the publish task puts it live within the hour.",
+  "PACKAGE 5 Dec (one merge, 4 minutes): merge #188. It holds three new guides (#187: a parent losing their sight; dental care and dentures; hearing aids, the last two added at 08:39Z on 5 Dec), five checked additions to live guides (independent living drawbacks #183, life plan 14-day illustration #186, Medicare caregiver training on the largest search page #189 with one date test re-pinned, Benefit Access help applying #190, Medigap Birthday Law and the Levy SHIP line #191) and four site fixes (#181, #182, #184, #185); no change to the tour form, consent, privacy or how Westminster Place appears. Every suite passes. After the merge nothing else is needed: the publish task puts it live within the hour.",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec); one optional call to an office that publishes no email address: New Trier Township social services 847-446-8202 (the Northbrook call is dropped: its Senior Housing Resources page is now a directory of Northbrook housing sites and programs only, read 4 Dec, F848). Two web forms with texts ready: City of Evanston Aging Well Series presenter interest form (ops/proposals/evanston-aging-well-series-presenter.md, about 6 minutes) and Evanston Lighthouse Rotary's Contact Us form for a 20-minute talk (ops/proposals/evanston-lighthouse-rotary-talk.md, about 5 minutes).",
   "FOR THE OPERATOR (nothing for you to do): an indexing request in Search Console for /assisted-living-evanston/ (live with #91 since 28 Nov 21:30Z). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (tested 1 Dec, ACQ-379; all 13 emails sent 18-25 Nov went out that way, 9 from the second identity): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link from growth.json or ops/proposals, then open the sent copy and confirm no google.com/url. The six follow-ups in ops/proposals are rewritten as corrected first emails. Post texts for 2-10 Dec are ready in growth.json. ilga.gov: no browser check needed any more: the /legislation/ilcs/documents/ addresses redirect to /Documents/ for a browser and 404 only for a bare agent (I01, 1 Dec); the one dead statute link is fixed in #133. NEW 4 Dec: (1) for each Facebook group post from now on, note the member count the group shows on its About tab on the day of posting (a number only) next to the post's tag, so results can be read per 1,000 members (ACQ-518). (2) For the supervising session: drafts' check-guides.js and ROUTINE.md allow fewer citation hosts than main (missing ilga.gov, cityofevanston.org, thehacc.org; re-checked 4 Dec), so the 6 AM drafts routine cannot cite statutes or City pages; sync them with main and move DEMAND.md's couple line to ## Done (that guide is live) (ACQ-525). (3) The last tour-request notification in Gmail is from 5 Nov; on 5 Dec it is 30 days old: the tour path rota (INSPECT.md) wants one marked end-to-end test allowed. (4) For the supervising session, 5 Dec: ACQ-444 (the neutral Evanston directory) has its data but was not built: drafts ROUTINE.md forbids naming individual communities and claims about Westminster Place, and the worker's limits forbid changing how Westminster Place is presented; a ROUTINE.md exception plus an addendum, or a build by the supervising session, unblocks it. (5) For the supervising session, 5 Dec: LISTINGS (ACQ-622) 0 of 10 ready (ops/research/listings-2026-12-05.md): 211 Metro Chicago's free listing form needs a public contact email on the site first; New Trier Township's directory needs a browser to read its rules."
@@ -17900,9 +17907,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbxiynXPEXXNuFJKd7",
-   "utc": "2026-12-05T08:33Z",
+   "utc": "2026-12-05T08:40Z",
    "since_utc": "2026-12-05T08:12Z",
-   "productive_min": 8,
+   "productive_min": 15,
    "deliverables": [
     "guide:drafts 737b198",
     "review_packet:ops/reviews/parent-hearing-loss-hearing-aids-illinois.md",
@@ -17913,12 +17920,9 @@
     "verification:ops/reviews/parent-hearing-loss-hearing-aids-illinois.md",
     "verification:ops/reviews/parent-dental-dentures-medicare-medicaid-illinois.md",
     "correction:drafts 28f5bd0",
-    "verification:ops/reviews/parent-hearing-loss-hearing-aids-illinois.md"
-   ],
-   "current": {
-    "what": "ACQ-636",
-    "since_utc": "2026-12-05T08:33Z"
-   }
+    "verification:ops/reviews/parent-hearing-loss-hearing-aids-illinois.md",
+    "publish_pr:#187 via #188"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-05T02:43Z"
@@ -22945,8 +22949,8 @@
   "package": {
    "pr": 188,
    "branch": "claude/package-20261205",
-   "head": "c411e17",
-   "cut_utc": "2026-12-05T06:05Z",
+   "head": "8472343",
+   "cut_utc": "2026-12-05T08:39Z",
    "contains": [
     187,
     181,
