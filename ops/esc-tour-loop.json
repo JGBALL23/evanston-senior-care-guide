@@ -1070,34 +1070,34 @@
    "found_utc": "2026-12-05T21:11Z"
   },
   {
-   "id": "ACQ-650",
-   "workstream": "search",
-   "lane": "search",
+   "id": "ACQ-652",
+   "task": "Review licensed-assisted-living-evanston-idph-list under the review rules",
+   "workstream": "build",
+   "lane": "build",
    "source": "followup",
+   "key": "review:licensed-assisted-living-evanston-idph-list",
    "priority": 1,
-   "evidence": "PR #198, commit 366d682 on claude/search-titles-breadcrumbs-20261205 (ACQ-648)",
-   "expected_tour_acquisition_value": "quality gate before the search changes reach families",
+   "evidence": "drafts commit 6aabfcf (ACQ-444)",
+   "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "task": "Verify the changed sentences of does-medicare-pay-for-senior-care in PR #198",
-   "key": "verify-live:does-medicare-pay-for-senior-care:366d682",
+   "done_when": "packet at ops/reviews/licensed-assisted-living-evanston-idph-list.md with its counts and verdict",
    "status": "ready",
-   "found_utc": "2026-12-05T21:36Z"
+   "found_utc": "2026-12-05T21:40Z"
   },
   {
-   "id": "ACQ-651",
+   "id": "ACQ-653",
+   "task": "Verify the corrections in 47bf00e (PR #198): Medicare guide description and Illinois sentence, look-back description",
    "workstream": "search",
    "lane": "search",
    "source": "followup",
+   "key": "verify-live:pr198-corrections:47bf00e",
    "priority": 1,
-   "evidence": "PR #198, commit 366d682 on claude/search-titles-breadcrumbs-20261205 (ACQ-648)",
+   "evidence": "PR #198 commit 47bf00e",
    "expected_tour_acquisition_value": "quality gate before the search changes reach families",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
-   "task": "Verify the changed titles and descriptions of six guides in PR #198 (benefit access, supportive living, FIDE SNP, care facility complaint, Medicaid long-term care, look-back)",
-   "key": "verify-live:six-search-titles:366d682",
    "status": "ready",
-   "found_utc": "2026-12-05T21:36Z"
+   "found_utc": "2026-12-05T21:42Z"
   }
  ],
  "completed": [
@@ -17311,6 +17311,55 @@
    },
    "done_utc": "2026-12-05T15:10Z",
    "minutes": 6
+  },
+  {
+   "id": "ACQ-650",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "priority": 1,
+   "evidence": "PR #198, commit 366d682 on claude/search-titles-breadcrumbs-20261205 (ACQ-648)",
+   "expected_tour_acquisition_value": "quality gate before the search changes reach families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "task": "Verify the changed sentences of does-medicare-pay-for-senior-care in PR #198",
+   "key": "verify-live:does-medicare-pay-for-senior-care:366d682",
+   "status": "done",
+   "found_utc": "2026-12-05T21:36Z",
+   "result": "Reader agent checked commit 366d682 (PR #198) on does-medicare-pay-for-senior-care: 30/30 quotations found; 2 scope defects (description and new Illinois sentence stated SLP/Medicaid pays without HFS limits). Both corrected in 47bf00e per the packet (eligibility, room and board, DHS application and screening; hfs_ltc_clients added to Sources). One re-check queued.",
+   "verdicts": [
+    "Reopened: 2 scope defects, corrected in 47bf00e"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/does-medicare-pay-for-senior-care.md"
+   },
+   "done_utc": "2026-12-05T21:42Z"
+  },
+  {
+   "id": "ACQ-651",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "priority": 1,
+   "evidence": "PR #198, commit 366d682 on claude/search-titles-breadcrumbs-20261205 (ACQ-648)",
+   "expected_tour_acquisition_value": "quality gate before the search changes reach families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "task": "Verify the changed titles and descriptions of six guides in PR #198 (benefit access, supportive living, FIDE SNP, care facility complaint, Medicaid long-term care, look-back)",
+   "key": "verify-live:six-search-titles:366d682",
+   "status": "done",
+   "found_utc": "2026-12-05T21:36Z",
+   "result": "Reader agent checked commit 366d682 (PR #198) on six guides: benefit access, supportive living, FIDE SNP, care facility complaint, Medicaid long-term care verified; look-back description reopened (look-back applies to nursing home, SLF or waiver care per HFS 3191). Corrected in 47bf00e with the reader's wording. One re-check queued.",
+   "verdicts": [
+    "5 verified",
+    "look-back reopened, corrected"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/ (six packets)"
+   },
+   "done_utc": "2026-12-05T21:42Z"
   }
  ],
  "blocked": [],
@@ -17321,7 +17370,7 @@
   "picked": "none",
   "why": "Worked: 3 sweeps, 3 lane plans, 3 discovery lenses, all honest zero; stopped: no-worthwhile-work; resume: channel-yield sweep 23:57Z"
  },
- "last_verified_action": "ACQ-647 done 2026-12-05T15:10Z: Two reader agents with fresh context checked every sentence changed on evanston-who-to-call: 9d896a4 (8 claims, 2 quotations, 0 scope defects, Corrections veri…",
+ "last_verified_action": "ACQ-651 done 2026-12-05T21:42Z: Reader agent checked commit 366d682 (PR #198) on six guides: benefit access, supportive living, FIDE SNP, care facility complaint, Medicaid long-term care veri…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -18294,12 +18343,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSfFZqEGBSkmHRVzCYN",
-   "utc": "2026-12-05T21:36Z",
+   "utc": "2026-12-05T21:42Z",
    "since_utc": "2026-12-05T21:27Z",
    "current": {
-    "what": "ACQ-650",
-    "since_utc": "2026-12-05T21:36Z"
-   }
+    "what": "ACQ-653",
+    "since_utc": "2026-12-05T21:42Z"
+   },
+   "deliverables": [
+    "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
+    "verification:ops/reviews/live/ (six packets)"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-05T14:58Z"

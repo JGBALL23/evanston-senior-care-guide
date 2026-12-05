@@ -87,3 +87,13 @@ Corrections verified
 
 Reader: agent in cse_014eaiScTZ5XXpMqkfkYmgyp
 Corrections verified: 2026-12-04, independent reader agent (cse_014eaiScTZ5XXpMqkfkYmgyp), commits c943b35 and b07e6f5; PR #173.
+
+## Reader check 2026-12-05 (366d682)
+
+Independent reader (did not write the text), commit 366d682 on claude/search-titles-breadcrumbs-20261205, fresh clone at /tmp/reader-six-titles; no repository file changed. The commit changes only this page's title (title, og:title, headline; build-guides.py and _dist agree; description unchanged) and adds BreadcrumbList JSON-LD (Home and Care Guides, both on main and 200 today; last item the unchanged h1 and the page's own canonical URL). quotecheck: 8 quotations, 8 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 7 cited pages, 0 unreadable; whole output read. Body text unchanged.
+
+- Title: "Illinois Supportive Living: Medicaid for Assisted-Living-Style Care". Sources: HFS Resident Fact Sheet (hfs.illinois.gov/medicalprograms/slf/residentfactsheet.html), under "Resident Fact Sheet": "What: Affordable assisted living model administered by the Department of Healthcare and Family Services (HFS) that offers older persons (65 +) or persons with physical disabilities (ages 22-64) services to remain in a community setting."; HFS Provider Notice issued 05/08/2026 (cited): "Since SLP is a Medicaid Program". Same scope: Illinois, Medicaid, the SLF setting ("assisted living model" = "Assisted-Living-Style"); "Medicaid for ... Care" matches the unchanged description "Illinois Medicaid pays for care, not room and board", and the person limits (65+, or 22-64 with a physical disability, who would otherwise need nursing facility care) are in the body as before. A title names the program; it states no eligibility rule beyond the source.
+
+Corrections verified
+
+Reader: agent in cse_014eaiSfFZqEGBSkmHRVzCYN

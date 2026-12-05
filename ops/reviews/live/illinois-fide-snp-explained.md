@@ -90,3 +90,14 @@ Corrections verified
 
 Reader: agent in cse_014eaiSeGWreJzfEyfVMTtWN
 Corrections verified: 2026-11-27, agent in cse_014eaiSeGWreJzfEyfVMTtWN (3d922fa + faf855a)
+
+## Reader check 2026-12-05 (366d682)
+
+Independent reader (did not write the text), commit 366d682 on claude/search-titles-breadcrumbs-20261205, fresh clone at /tmp/reader-six-titles; no repository file changed. The commit changes only this page's title and description (title, og:title, headline; meta/og/JSON-LD description; build-guides.py and _dist agree) and adds BreadcrumbList JSON-LD (Home and Care Guides, both on main and 200 today; last item the unchanged h1 and the page's own canonical URL). quotecheck: 22 quotations, 22 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 5 cited pages, 0 unreadable; whole output read (the one short term not found, "no longer improving", is the blurb of a related guide, not a quotation from a source; unchanged). HFS MMAI and FIDE SNP pages fetched again 5 Dec 2026.
+
+- Title: "Illinois FIDE SNP (D-SNP): What Replaced MMAI for Dual Eligibles". Source: HFS Medicare-Medicaid Alignment Initiative page (hfs.illinois.gov/medicalproviders/cc/mmai.html): "HFS is offering D-SNPs because the Centers for Medicare & Medicaid Services (CMS) is requiring states with a MMAI program to convert to the D-SNP model. There are different types of D-SNPs. The D-SNP model available in Illinois is called the fully integrated dual eligible special needs plan (FIDE SNP). FIDE SNPs will be the only type of D-SNP model available in Illinois"; HFS "Fully Integrated Dual Eligible Special Needs Plans in Illinois", under "What is a FIDE SNP?": "Illinois FIDE SNPs are designed for Illinoisans who receive both Medicaid and Medicare benefits (dually eligible members)." Same scope: Illinois; "(D-SNP)" holds because in Illinois the FIDE SNP is the only D-SNP model; "for Dual Eligibles" is HFS's own population, and the join conditions (full Illinois Medicaid in AABD or FamilyCare, 21+, Parts A and B, service area, status) stay in the body.
+- Description: "Illinois ended MMAI on 31 December 2025. What a FIDE SNP (Fully Integrated Dual Eligible Special Needs Plan) is, who can join, and when to switch." Sources: first sentence unchanged (HFS: "The Illinois Medicare-Medicaid Alignment Initiative (MMAI) program will end December 31, 2025.", FOUND); the expansion matches HFS's page title "Fully Integrated Dual Eligible Special Needs Plans in Illinois" and "A FIDE SNP is a fully integrated dual eligible special needs plan". Same scope; "who can join" and "when to switch" point to the body's eligibility list and enrollment periods, and the description itself states no rule. Note only: "when to switch" reads slightly more like advice than the old "when a parent can switch plans"; the body gives timing, not a recommendation to switch.
+
+Corrections verified
+
+Reader: agent in cse_014eaiSfFZqEGBSkmHRVzCYN

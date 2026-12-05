@@ -36,3 +36,14 @@ A1. Supportive living facilities (found 25 Nov in a search-results check: other 
 Verdict: corrections required (2 scope defects; C1 and C2 applied in PR #89, awaiting verification)
 
 Corrections verified: 2026-11-25, main chat as second reader (commits 1cc1b98 and 5bf3b46 in PR #89): each changed sentence read against IDPH's complaints page, IDPH's Health Care Facility Complaint Form and the HFS Supportive Living Program resident fact sheet as they read today; quotation checker 5/5 found; scopes unchanged from the sources.
+
+## Reader check 2026-12-05 (366d682)
+
+Independent reader (did not write the text), commit 366d682 on claude/search-titles-breadcrumbs-20261205, fresh clone at /tmp/reader-six-titles; no repository file changed. The commit changes only this page's title and description (title, og:title, headline; meta/og/JSON-LD description; build-guides.py and _dist agree) and adds BreadcrumbList JSON-LD (Home and Care Guides, both on main and 200 today; last item the unchanged h1 and the page's own canonical URL). quotecheck: 5 quotations, 5 FOUND, 0 NEAR MATCH, 0 NOT FOUND; whole output read. IDPH complaints page and IDoA Long-Term Care Ombudsman page fetched again 5 Dec 2026.
+
+- Title: "Report an Illinois Nursing Home or Assisted Living: Ombudsman or IDPH". Sources: IDPH Health Care Facility Complaint Form: "Complaints submitted on this form are limited to occurrences in hospitals, ... nursing homes, skilled nursing homes, licensed facilities for individuals with intellectual disability, and assisted living facilities."; IDoA LTC Ombudsman page: "a resident-directed advocacy program that protects and improves the quality of life for residents in a variety of long-term care settings". Same scope: Illinois, nursing homes and (IDPH-licensed) assisted living; Supportive Living facilities keep their own HFS hotline section in the body, unchanged. Note only: "Ombudsman or IDPH" with "Which to call" frames a choice; the unchanged short answer says "You do not have to choose just one", so the page itself does not mislead.
+- Description: "A problem at an Illinois nursing home or assisted living? The Ombudsman advocates for the resident; IDPH's complaint line investigates. Which to call." Sources: IDoA, "Long-Term Care Ombudsman Program": "the Illinois Long-Term Care Ombudsman Program (LTCOP) is a resident-directed advocacy program"; IDPH "File a Health Care Complaint": "The Department investigates quality of care issues, such as allegations of actual or potential harm to patients, patient rights, infection control, and medication errors." and "Complaints are investigated on a priority basis." Same scope (Illinois; the resident is the Ombudsman's client, which the description states; IDPH investigation for the facilities its form covers).
+
+Corrections verified
+
+Reader: agent in cse_014eaiSfFZqEGBSkmHRVzCYN

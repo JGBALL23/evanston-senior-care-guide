@@ -63,3 +63,15 @@ Independent reader (did not write the text), commit 8152616 on claude/bap-help-a
 - The earlier recommended addition (2026-12-03: local SHAP / Area Agency on Aging office and the Social Security number note) is now applied as recommended.
 
 Corrections verified
+
+## Reader check 2026-12-05 (366d682)
+
+Independent reader (did not write the text), commit 366d682 on claude/search-titles-breadcrumbs-20261205, fresh clone at /tmp/reader-six-titles; no repository file changed. The commit changes only this page's title and description (title, og:title, headline; meta/og/JSON-LD description; build-guides.py and _dist agree) and adds BreadcrumbList JSON-LD (Home https://evanstonseniorcareguide.com/ and Care Guides /guides/, both on main and 200 today; last item the unchanged h1 and the page's own canonical URL). quotecheck: 14 quotations, 14 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 3 cited pages, 0 unreadable; whole output read. Body text unchanged. IDoA Benefit Access, License Plate Discount and Ride Free Transit pages fetched again 5 Dec 2026.
+
+- Title: "Illinois Benefit Access Program: License Plate Discount, Free Rides". Source: ilaging.illinois.gov/benefitsaccess.html, under "Benefit Access Program": "The Benefit Access Program offers two benefits for seniors and persons with disabilities." with the items "Seniors Ride Free", "Persons with Disabilities Ride Free" (under "Transit Benefit") and "Secretary of State License Plate Discount". Same scope (Illinois program, the two benefits it names; "Free Rides" is the program's "Ride Free" transit benefit, stated as transit in the description and the body).
+- Description: "Illinois Benefit Access: a license plate sticker discount and free transit rides for qualifying seniors and people with disabilities. Who qualifies." Sources: same page and heading as above; License Plate Discount page, under "Do I qualify for Benefit Access Benefits?": "If your Benefit Access Application is approved, the Illinois Secretary of State's office will allow you a license plate fee discount for one vehicle."; Ride Free Transit Benefit page: "Seniors and persons with disabilities who wish to qualify for the ride free transit benefit must apply using the Benefit Access Application and meet the eligibility requirements for benefits." Same scope: Illinois, approved applicants ("qualifying") who are seniors or people with disabilities; "sticker" repeats the unchanged short answer's "discounted license plate sticker" for the Department's "license plate fee discount" (registration renewal), no new rule; the one-vehicle limit and local transit requirements stay in the body.
+- Not a defect: dropping "under an income limit" and "how to apply" narrows nothing the source limits; "qualifying" keeps the eligibility condition, and the body gives the age, residency and income tests as before.
+
+Corrections verified
+
+Reader: agent in cse_014eaiSfFZqEGBSkmHRVzCYN

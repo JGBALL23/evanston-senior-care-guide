@@ -127,3 +127,13 @@ Reader: agent in cse_014eaiSeWDNF54YnvzpCaLdm
 Corrections verified
 Reader: agent in cse_014eaiSeWDNF54YnvzpCaLdm
 Corrections verified: 2026-12-04, agent in cse_014eaiSeWDNF54YnvzpCaLdm (c29d703, debe524, be0727d; PR #178). Two optional additions from the last check (120.384(b) and (c)) are left for a later round.
+
+## Reader check 2026-12-05 (366d682)
+
+Independent reader (did not write the text), commit 366d682 on claude/search-titles-breadcrumbs-20261205, fresh clone at /tmp/reader-six-titles; no repository file changed. The commit changes only this page's title (title, og:title, headline; build-guides.py and _dist agree; description unchanged) and adds BreadcrumbList JSON-LD (Home and Care Guides, both on main and 200 today; last item the unchanged h1 and the page's own canonical URL). quotecheck: 22 quotations, 14 FOUND, 0 NEAR MATCH, 8 NOT FOUND, 15 cited pages, 4 unreadable (ftp.ilga.gov 89 Ill. Adm. Code 120.381, 120.382, 120.384, 120.385: HTTP 000, a missing intermediate certificate). This reader fetched all four on 5 Dec 2026 (200, using the CA bundle plus the Sectigo intermediate in /tmp/loop/ops/certs) and found all 8 word for word: 120.381(a)(1)(A)-(B) (4 quotations), 120.385(c)(1), 120.382(a)(1) and (b), 120.384(b). The 120.384(b) quotation ends with a comma inside the closing mark where the rule has a period (punctuation only, unchanged sentence; as with the checker's own final-punctuation note, it counts as FOUND). So 22/22 found; body text unchanged.
+
+- Title: "Illinois Medicaid Nursing Home Coverage: Applying and Spend-Down". Sources: HFS Long Term Care (hfs.illinois.gov/medicalclients/ltc): "payment for long-term nursing home services may be available from the state of Illinois." (FOUND); HFS 591SP spenddown brochure (cited; earlier verified: "Nursing home services" among bills that count toward spenddown) and 89 Ill. Adm. Code 120.384 "Spenddown of Resources". Same scope: Illinois Medicaid, nursing home setting, the application and spenddown the body covers. The title is narrower than the body (which also covers other long-term care); the unchanged description still says "nursing home and other long-term care", so no reader is told the guide is only about nursing homes.
+
+Corrections verified
+
+Reader: agent in cse_014eaiSfFZqEGBSkmHRVzCYN

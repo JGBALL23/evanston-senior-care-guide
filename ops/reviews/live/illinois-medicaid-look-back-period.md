@@ -122,3 +122,16 @@ Corrections verified
 
 Corrections verified: 2026-12-02, agent in cse_014eaiSe6jVTmMVFrb8oJbMf (75a43b3 and f67816f together)
 Reader: agent in cse_014eaiSe6jVTmMVFrb8oJbMf
+
+## Reader check 2026-12-05 (366d682)
+
+Independent reader (did not write the text), commit 366d682 on claude/search-titles-breadcrumbs-20261205, fresh clone at /tmp/reader-six-titles; no repository file changed. The commit changes only this page's title and description (title, og:title, headline; meta/og/JSON-LD description; build-guides.py and _dist agree) and adds BreadcrumbList JSON-LD (Home and Care Guides, both on main and 200 today; last item the unchanged h1 and the page's own canonical URL). quotecheck: 20 quotations, 20 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 0 unreadable; whole output read (the short term "spend-down" is a related guide's title, not a quotation). Body text unchanged.
+
+- Title: "Illinois Medicaid 5-Year Look-Back and Penalty Period, Explained". Source: HFS 3191 "Long Term Services & Information for Couples": transfers "within 60 months (5 years) of the date you apply for medical coverage" and the penalty period is "the length of time the state will not pay for your long term care services in a nursing home, SLF or home and community-based services." Same scope: the title names the rule and the penalty period without stating to whom it applies; the body's first sentence limits it to nursing home, Supportive Living and Department on Aging in-home waiver services.
+- Description: "Illinois Medicaid reviews five years of gifts and below-value sales before paying for care. What starts a penalty period, what does not, and when it begins." Source: same HFS 3191 sentences and heading as above. SCOPE DEFECT (setting): the description states the five-year review as a condition of Medicaid "paying for care" in general; HFS limits the look-back and penalty to "long term care services in a nursing home, SLF or home and community-based services". A family applying only for ordinary Illinois Medicaid medical coverage would read the search snippet as applying to them. The sentence was reworded in this commit (old: "looks back five years ... before paying for care") with the same gap. Corrected sentence (159 characters, within check-guides.js's 160 limit): "Illinois Medicaid reviews 5 years of gifts and below-value sales before paying for nursing home, Supportive Living or in-home waiver care. What sets a penalty." (Any wording is fine that names those three kinds of care, or "long-term care", in the same sentence and stays within 60-160 characters.)
+
+Quotations checked: 2. Claims scope-checked: 2. Scope defects: 1. Corrections required: 1.
+Reopened: the description says Illinois Medicaid reviews five years of transfers "before paying for care" in general; HFS 3191 limits the look-back and penalty to long-term care in a nursing home, SLF or home and community-based (waiver) services; name that care in the same sentence, e.g. "Illinois Medicaid reviews 5 years of gifts and below-value sales before paying for nursing home, Supportive Living or in-home waiver care. What sets a penalty."
+
+Reader: agent in cse_014eaiSfFZqEGBSkmHRVzCYN
+Corrections applied: claude/search-titles-breadcrumbs-20261205 47bf00e, 2026-12-05, cse_014eaiSfFZqEGBSkmHRVzCYN
