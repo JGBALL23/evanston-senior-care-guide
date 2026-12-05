@@ -17483,10 +17483,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-05T21:57Z",
+  "utc": "2026-12-05T22:22Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: rechecked all due work 8 min after the previous close, nothing changed; stopped: no-worthwhile-work; resume: sweep channel-yield 23:57Z"
+  "picked": "ACQ-444 done, ACQ-656 done",
+  "why": "Worked: Evanston licensed-AL list + first-screen link added to publish batch #195, reader-verified; stopped: no-worthwhile-work; resume: sweep channel-yield 23:57Z"
  },
  "last_verified_action": "ACQ-444 done 2026-12-05T22:22Z: Number to move: search clicks and tour requests from local searches (today: /assisted-living-evanston/ 10 impressions, 0 clicks, position 51; 'assisted living …",
  "last_stop": {
@@ -18460,19 +18460,66 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSfG4MUfbqz4PKGgjWa",
-   "utc": "2026-12-05T22:22Z",
-   "since_utc": "2026-12-05T22:12Z",
-   "productive_min": 2,
-   "deliverables": [
-    "verification:ops/reviews/licensed-assisted-living-evanston-idph-list.md",
-    "publish_pr:PR #195 (b7d4b19, f0ffbd7)"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-05T14:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSfG4MUfbqz4PKGgjWa",
+    "start_utc": "2026-12-05T22:12Z",
+    "end_utc": "2026-12-05T22:22Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: Evanston licensed-AL list + first-screen link added to publish batch #195, reader-verified; stopped: no-worthwhile-work; resume: sweep channel-yield 23:57Z",
+    "done": 2,
+    "changed": 3,
+    "tasks": "ACQ-444 done, ACQ-656 done",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-05T23:57Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.5,
+    "budget_used_hours_7d": 12.5,
+    "productive_min": 2,
+    "deliverables": [
+     "verification:ops/reviews/licensed-assisted-living-evanston-idph-list.md",
+     "publish_pr:PR #195 (b7d4b19, f0ffbd7)"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ACQ-444 worked (ported to #195, link on /assisted-living-evanston/; title held: set 21 Nov, 28-day window). Partners: 43 ready email drafts >= 30 target. Listings ACQ-622 waiting_on_data. Sweeps: none due (channel-yield 23:57Z). Backlog discovery resting until 00:35Z. Frontier not due (0 open). Project discovery and project steps not due. Package cut done today; window closed (next 05:00Z). Monitor due 02:58Z; GSC read 2 Dec already recorded.",
+    "resume_when": "sweep angle channel-yield at 2026-12-05T23:57Z; backlog discovery 00:35Z; package cut 05:00Z with #195 inside",
+    "sweep_due_left": [],
+    "sessions_24h": 28,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdM4gHk6oFvC4DVLse",
     "start_utc": "2026-12-05T21:57Z",
@@ -23192,67 +23239,10 @@
      "frontier questions: 5"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScaiSNPzQ66njVn8Fr",
-    "start_utc": "2026-12-04T05:13Z",
-    "end_utc": "2026-12-04T05:39Z",
-    "launch": "completion of cse_014eaiSeoL1KWjXJ3jFyACjq",
-    "outcome": "Worked: review PRs #176 (Medicare hub links) and #177 (VA priorities line, reader-verified) added to package #168 in a second cut; stopped: context-full; resume: next session takes 8 ready live-page tasks",
-    "done": 3,
-    "changed": 7,
-    "tasks": "ACQ-502 done, ACQ-420 done, ACQ-586 done, ACQ-587 waiting_on_data; ACQ-420/421/422/464/465/468/478/501/502/524 rechecked to ready",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-04T06:17Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 13.3,
-    "budget_used_hours_7d": 23.2,
-    "productive_min": 3,
-    "deliverables": [
-     "pr:#176",
-     "verification:ops/reviews/live/va-nursing-home-and-respite-care.md",
-     "pr:#177"
-    ],
-    "stop_reason": "context-full",
-    "considered": "Ready: ACQ-502 done (#176), ACQ-420 done (#177, verified by reader agent ACQ-586). Package: cut done 05:01Z; second cut 05:32Z and again for #177 (head 834b558). Monitor not due (03:41Z). Plan, sweeps, fallback (resting to 14:47Z), project discovery: not due. Frontier: 0 open, refill only; 139 answered in 24h with 0 tasks added, so no new questions opened while 8 ready tasks wait. Partners: 25 ready emails already waiting for the operator, 16 prepared today (quota met). Skipped ACQ-421/468 (Medicaid house and asset section: large, high-stakes, needs a fresh context), ACQ-422/501, ACQ-464, ACQ-465, ACQ-478, ACQ-524 (waits on #170).",
-    "resume_when": "now: 8 ready live-page tasks (one live-page slot left for 4 Dec Chicago); ACQ-587 after #177 merges",
-    "sweep_due_left": [],
-    "sessions_24h": 39,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "ready tasks: ACQ-421, ACQ-422, ACQ-464, ACQ-478, ACQ-501, ACQ-465",
-     "learn: open questions until 6 are open (0 now), then study and apply"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-05T21:57Z",
+   "written_utc": "2026-12-05T22:22Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -23311,7 +23301,7 @@
    "merged_utc": "2026-12-05T09:47Z",
    "merge_sha": "396d0e0c3"
   },
-  "next_discovery": "Next: planner cooldown ends 17:38Z, project discovery lenses from 17:45Z, sweeps asset-gaps and publish-ready 18:03Z; the 6 Dec package cut (05:00Z) takes PRs #192-#196. 2-1-1 listing waits on #192 being live.",
+  "next_discovery": "Next: sweep channel-yield 23:57Z, backlog discovery 00:35Z, monitor 02:58Z, then the 6 Dec package cut at 05:00Z, which should carry publish batch #195 (stair lifts guide + the Evanston licensed list and its first-screen link). Nothing waits on Joseph for these.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
