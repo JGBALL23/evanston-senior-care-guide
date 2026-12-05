@@ -18462,7 +18462,8 @@
   "lock": {
    "holder": "cse_014eaiSfD61StVmuzvgmEiS3",
    "utc": "2026-12-05T23:57Z",
-   "since_utc": "2026-12-05T23:57Z"
+   "since_utc": "2026-12-05T23:57Z",
+   "productive_min": 1
   },
   "monitor": {
    "last_utc": "2026-12-05T14:58Z"
@@ -23806,9 +23807,9 @@
     "evidence": "cloud.json metrics (per_tag) and scoreboard; state.json actions (the operator's posting plan and cap); opportunity_map channel_yield.",
     "output": "The final post text for the operator's next slot in that channel (step 8b), a similar venue added to the map with its own evidence, or the verdict that the channel is at its cap. Deliverable type post_text or map_item.",
     "why": "Local posts are the only channel with measured visitors so far.",
-    "last_checked_utc": "2026-12-03T23:57Z",
-    "next_check_utc": "2026-12-05T23:57Z",
-    "last_result": "Read 3 Dec 2026: cloud.json scoreboard.daily 26 Nov-3 Dec and metrics.per_tag; state.json actions; growth.json ready. Facebook groups stay the only channel with genuine visitors in 7 days (fb-wnk-1201 7 landed, 1 costs view; fb-lkf-1129 4 with 3 tour-question views and 1 checklist open); 2 and 3 De…",
+    "last_checked_utc": "2026-12-05T23:57Z",
+    "next_check_utc": "2026-12-07T23:57Z",
+    "last_result": "Read 5-6 Dec 2026: cloud.json scoreboard.daily 29 Nov-5 Dec and metrics.per_tag; state.json actions; growth.json ready. 7-day genuine visitors: Facebook 12 (fb-wnk-1201 7, fb-lkf-1129 5), other 3, search 1; 0 inquiries. Posts of 2 and 3 Dec (fb-evsk-1202, fb-nsh-1203) brought 0; no group post recor…",
     "last_added": 0
    },
    {
@@ -23918,6 +23919,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-05T23:57Z channel-yield +0: Read 5-6 Dec 2026: cloud.json scoreboard.daily 29 Nov-5 Dec and metrics.per_tag; state.json actions; growth.json ready. 7-day genuine visitors: Facebook 12 (fb…",
    "2026-12-05T18:58Z asset-gaps +0: 5 Dec 2026: Make GSC read of 2 Dec (period 2-29 Nov, payload of this start) mapped query by query to main@396d0e0 slugs: every query with 3+ impressions is ans…",
    "2026-12-05T18:57Z publish-ready +0: 5 Dec 2026: package #188 merged 09:47Z. Drafts head 1cccaae; its only page not on main (home-modifications-stair-lift-ramp-illinois) is in open publish batch #…",
    "2026-12-05T18:57Z draft-review +0: 5 Dec 2026: drafts@1cccaae vs main@396d0e0 build-guides.py slugs: 1 draft not on main (home-modifications-stair-lift-ramp-illinois); its packet ops/reviews/hom…",
@@ -23976,8 +23978,7 @@
    "2026-11-30T07:00Z live-accuracy +0: Ran ops/quotecheck.py --all on a clone of main (f6ef68e) on 30 Nov 2026: 47 live guides; every quotation FOUND (0 NEAR MATCH, 0 NOT FOUND among quotations; the…",
    "2026-11-30T06:16Z asset-gaps +0: Same evidence and session as the build plan pass of 30 Nov 2026 (see plan-done build): it added ACQ-302 (rehab hospital or nursing-home rehab comparison); no o…",
    "2026-11-30T06:03Z search-console +0: 30 Nov: no Search Console read newer than 2026-11-25T20:35Z (this session's Make payload repeats it, already in scoreboard; state.json read unchanged). Its can…",
-   "2026-11-30T05:42Z publish-ready +0: Checked 30 Nov: DEMAND.md Done worker-built pages not on main (4: life-insurance-pay-for-assisted-living-illinois, dementia-evaluation-parent-illinois, parent-…",
-   "2026-11-30T00:13Z channel-yield +0: Read 30 Nov 2026: cloud.json scoreboard.daily 22-29 Nov and state.json posts/actions/due/next_actions/posting_cap. Facebook remains the only producing channel:…"
+   "2026-11-30T05:42Z publish-ready +0: Checked 30 Nov: DEMAND.md Done worker-built pages not on main (4: life-insurance-pay-for-assisted-living-illinois, dementia-evaluation-parent-illinois, parent-…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,

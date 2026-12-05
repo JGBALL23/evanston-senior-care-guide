@@ -994,7 +994,6 @@
   ]
  },
  "log": [
-  "2026-12-03T05:38Z worker F212: followup-north-shore-senior-center.md (em-1130x, unsent) now asks to be considered for NSSC's 'Helpful Websites for Family Members and Caregivers' list, which already lists outside sites",
   "2026-12-03T05:48Z worker F223: P-JAN-MAOEP banked for January 2027 (Medicare Advantage Open Enrollment Period in Medicare's words)",
   "2026-12-03T05:48Z worker F224: email text ready for Evanston Latinos' community resources list (em-1203l)",
   "2026-12-03 worker F244: banked post text P-DRIVE-1 for the driving guide (#163), usable once it is live",
@@ -1033,7 +1032,8 @@
   "2026-12-04T12:05Z worker (F831): new class, Lewy body care partner group (Advocate Memory Center, Northbrook) proposal em-1214a ready for the operator, ops/proposals/advocate-memory-center-lbd-group.md",
   "2026-12-04T12:15Z worker (F832): APDA Illinois Chapter proposal em-1214b ready for the operator (care partner groups in Glenview, Northbrook, Northfield), ops/proposals/apda-illinois-chapter-care-partners.md",
   "2026-12-05T06:07Z ESCG worker ACQ-623/624: 2 referrer emails prepared for ACT targets (em-1215a library social services, em-1215b congregation care team); ready_stock_hold superseded by the supervisor addendum of 5 Dec (keep 30 unsent ready).",
-  "2026-12-05T06:08Z ESCG worker ACQ-625: Kenilworth Union Church care team email prepared (em-1215c); 30 unsent ready emails, the supervisor's stock."
+  "2026-12-05T06:08Z ESCG worker ACQ-625: Kenilworth Union Church care team email prepared (em-1215c); 30 unsent ready emails, the supervisor's stock.",
+  "2026-12-06T00:00Z ESCG worker sweep channel-yield: P-1203-OEP and P-EVSK-1202-HOL set shipped (state.json F-1203-01, F-1202-01 carry their tags); no group post recorded 4-5 Dec while P-HP-1204 and P-EDG-1205-B are ready; next slots P-WNK-1206 (6 Dec), P-LF-1207-B (7 Dec)"
  ],
  "ready": [
   {
@@ -1149,7 +1149,7 @@
    "type": "post_text",
    "action_id": "P-1203-OEP",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "venue": "group:311248470375848 Chicago North Shore What's Happening! (PJ03 calendar slot Thu 3 Dec, topic changed from 1 Medicare to the Open Enrollment deadline; no extra post)",
    "not_before_utc": "2026-12-03T15:08Z",
    "not_after_utc": "2026-12-07T23:00Z",
@@ -1160,7 +1160,8 @@
    "checks": "Read 28 Nov 2026: medicare.gov joining-a-plan lists 'Open Enrollment Period October 15-December 7'; 7 Dec 2026 is a Monday; ilaging.illinois.gov/ship/aboutship.html: 'SHIP is not affiliated with any insurance company. SHIP counselors do not sell or solicit any type of insurance.'; ilaging.illinois.gov/ship.html: 1-800-252-8966, 711 TRS; landing URL with tag returns 200 and the live guide describes SHIP and medicare.gov/plan-compare. North Shore named in the first two sentences; disclosure before the link; link last with nothing after it (OP1). Caps: replaces the topic of an existing slot, so posts per day and per 7 days are unchanged; the group's next allowed time (3 Dec 15:08Z) is kept. If the slot moves, any group whose 7-day gap allows a post before 7 Dec; after 7 Dec do not use (the deadline has passed). Re-read the group's rules on the day.",
    "text_before_sources_move": "Medicare Open Enrollment ends Monday, December 7. If you are helping a parent on the North Shore compare Medicare Advantage or drug plans before then, Illinois has free, unbiased one-on-one help: the Senior Health Insurance Program (SHIP) at the Illinois Department on Aging, 1-800-252-8966 (711 TRS). SHIP is not affiliated with any insurance company, and its counselors do not sell or solicit any type of insurance. I wrote a short guide on what a SHIP counselor can do and how to use Medicare's own plan-comparison tool alongside it.\n\nSources: Medicare.gov, joining a plan (Open Enrollment October 15 to December 7): https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan\nIllinois Department on Aging, About SHIP: https://ilaging.illinois.gov/ship/aboutship.html\n\nDisclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.\n\nhttps://evanstonseniorcareguide.com/guides/illinois-senior-health-insurance-program/?ref=fb-nsh-1203",
    "first_comment": "Sources: Medicare.gov, joining a plan (Open Enrollment October 15 to December 7): https://www.medicare.gov/basics/get-started-with-medicare/get-more-coverage/joining-a-plan\nIllinois Department on Aging, About SHIP: https://ilaging.illinois.gov/ship/aboutship.html",
-   "sources_move": "2026-12-01T17:14Z (worker, frontier F22 / I03): Facebook builds the preview card from the first link in a post; the source links came first, so the card would have been the source's and a tap would leave the site. The Sources block moves to the operator's first comment (as in the Form B texts), so the guide link is the only link in the body and the card is the guide's. Wording otherwise unchanged; text_before_sources_move keeps the old text. If a group's rules require sources in the post body itself, post the old text and in the composer make sure the card is the site's."
+   "sources_move": "2026-12-01T17:14Z (worker, frontier F22 / I03): Facebook builds the preview card from the first link in a post; the source links came first, so the card would have been the source's and a tap would leave the site. The Sources block moves to the operator's first comment (as in the Form B texts), so the guide link is the only link in the body and the card is the guide's. Wording otherwise unchanged; text_before_sources_move keeps the old text. If a group's rules require sources in the post body itself, post the old text and in the composer make sure the card is the site's.",
+   "shipped_ref": "state.json F-1203-01 2026-12-03T15:13Z (same tag)"
   },
   {
    "type": "email_draft",
@@ -1234,7 +1235,7 @@
    "type": "post_text",
    "action_id": "P-EVSK-1202-HOL",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "venue": "group:280339146984145 (Evanston/Skokie group, last post fb-evsk-1125 on 25 Nov 15:05Z); PJ03 calendar slot Wed 2 Dec, topic 2 (holiday)",
    "not_before_utc": "2026-12-02T15:05Z",
    "not_after_utc": "2026-12-13T23:00Z",
@@ -1244,7 +1245,8 @@
    "source": "PJ03 calendar (research/facebook-four-week-calendar.md on drafts); ESCG worker cse_014eaiSegxHdk2mmAwtCTgLN, 30 Nov 2026",
    "text": "For Evanston and Skokie families who noticed changes in a parent over Thanksgiving, a short first-week plan. Write down what you saw and when. Book an appointment with your parent's doctor about it: Medicare Part B covers a yearly Wellness visit, and in it the provider will perform a cognitive assessment to look for signs of dementia. And make one call to the Illinois Department on Aging's Senior HelpLine, 1-800-252-8966 (weekdays 8:30 to 5), whose staff can evaluate your needs and connect you with local care coordination services. I put the plan on one free page; it names no community and asks for nothing.\n\nDisclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.\n\nhttps://evanstonseniorcareguide.com/guides/noticed-changes-in-parent-holiday-visit/?ref=fb-evsk-1202",
    "checks": "Read 30 Nov 2026: medicare.gov/coverage/yearly-wellness-visits ('Medicare Part B (Medical Insurance) covers a yearly \"Wellness\" visit if you're eligible'; 'Your provider will also: Perform a cognitive assessment to look for signs of dementia, including Alzheimer's disease'); ilaging.illinois.gov/resources/helpline-main.html ('evaluate your needs and answer your questions, connect you with local care coordination services'; '1-800-252-8966, Monday through Friday, from 8:30 a.m. to 5:00 p.m.'). Both are cited on the live guide, which returned 200 on 30 Nov 2026 and opens with the same three steps. Evanston and Skokie in the first sentence; disclosure before the link; link last (OP1). Caps for 2 Dec 15:05Z: trailing 7 days would hold 26 Nov, 29 Nov and 30 Nov if fb-rp-1130 is posted (4 of 5 with this one); group gap 7 days from 25 Nov 15:05Z.",
-   "lane": "distribution"
+   "lane": "distribution",
+   "shipped_ref": "state.json F-1202-01 2026-12-02T15:14Z (same tag)"
   },
   {
    "type": "post_text",
