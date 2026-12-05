@@ -689,48 +689,6 @@
    "note": "28-day rule: illinois-parent-refuses-to-move-guardianship published 25 Nov 2026; element eligible 23 Dec 2026."
   },
   {
-   "id": "ACQ-510",
-   "task": "Live-page improvement (review PR against main, from current main after #170 is merged or closed): on evanston-who-to-call add one short section for the two needs Evanston's 311 knowledge base answers and the guide does not: meals (the senior congregate lunch program and a link to the live illinois-home-delivered-meals guide) and senior affordable housing (the City office 311 refers seniors to). Every number and route read on the City's or the State's own page and cited; the printable PDF and its test updated only if the numbers change.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "frontier-F404-who-to-call-meals-housing",
-   "evidence": "Frontier F404, 3 Dec 2026: City of Evanston 311 knowledge base, category Health & Human Services (evanstonil.qscend.com/311/knowledgebase/category/411) holds 'Senior Affordable Housing' (updated 3 May 2026) and 'Senior congregate lunch program through a grant administered by AgeOptions'; main's evanston-who-to-call has 0 mentions of meals, lunch or affordable housing.",
-   "expected_tour_acquisition_value": "the page Evanston outreach sends people to answers two more first questions families take to the City, so referrers have more reason to keep and pass it on",
-   "impact": 2,
-   "confidence": 3,
-   "effort": 2,
-   "priority": 3,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with the section, sources read the same day, build and all suites pass, verify-live by an independent reader; or dropped if no official page states the route",
-   "score": 3.0,
-   "status": "ready",
-   "found_utc": "2026-12-03T18:43Z",
-   "not_before_utc": "2026-12-05T15:00Z",
-   "note": "5 Dec 2026 15:0xZ: #170 merged 4 Dec 09:47Z (live with #188 deploy chain); ready from current main (cse_014eaiSepAd2utNdhF7wqbY3)"
-  },
-  {
-   "id": "ACQ-511",
-   "task": "Live-page improvement (review PR against main, in the same PR as ACQ-510 or right after it, never stacked): on evanston-who-to-call add one line for winter: the City of Evanston's free Snow Shoveling Program for seniors and residents with disabilities (register online or by calling 3-1-1; the City gives the resident a list of volunteers nearby and the resident contacts them; no money changes hands). Every fact read on the City's own program page the same day and cited; if the 2026-27 season page is not published, say only what the page states or drop the line.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "frontier-F413-who-to-call-snow-shoveling",
-   "evidence": "Frontier F413, 3 Dec 2026: cityofevanston.org/business_detail_T7_R481.php (read by web fetch; curl gets 403) describes the Snow Shoveling Program under Health & Human Services, 'in its tenth year', registration by online form or 3-1-1, a list of volunteers given on request, free; its forms are labelled 2025-2026. Main's evanston-who-to-call (live, 3 Dec 2026) has 0 mentions of snow or shoveling.",
-   "expected_tour_acquisition_value": "a December reason for families and referrers to open and pass on the who-to-call sheet: one more first question answered on the page outreach already points to",
-   "impact": 1,
-   "confidence": 3,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "the line is in the ACQ-510 review PR (or the next PR on that page) with the City's page cited and read the same day, build and all suites pass; or dropped if the City's page no longer describes the program",
-   "score": 3.0,
-   "status": "ready",
-   "priority": 2,
-   "found_utc": "2026-12-03T18:54Z",
-   "not_before_utc": "2026-12-05T15:00Z",
-   "note": "5 Dec 2026 15:0xZ: #170 merged 4 Dec 09:47Z (live with #188 deploy chain); ready from current main (cse_014eaiSepAd2utNdhF7wqbY3)"
-  },
-  {
    "id": "ACQ-513",
    "task": "Live-page improvement (review PR against main, one PR, under the live-page limits): on illinois-family-caregiver-support-program, in the part on caregiver training, add one sourced sentence: AgeOptions, the Area Agency on Aging for suburban Cook County, offers a free online caregiver-training platform (Trualta: short lessons on bathing and dressing, falls, hospital-to-home, dementia care; weekly live caregiver groups; sign-up at ageoptions-caregivers.com). Read ageoptions.org/resources/trualta/ the same day and cite it; say only what that page says; no claim about quality; if the page is gone, drop the task.",
    "workstream": "search",
@@ -876,10 +834,10 @@
    "done_when": "review PR against main with the question on the one-page checklist, all suites pass; or dropped if the one-page limit cannot hold it",
    "priority": 3,
    "score": 6.0,
-   "status": "ready",
+   "status": "blocked",
    "found_utc": "2026-12-03T20:41Z",
    "not_before_utc": "2026-12-05T15:00Z",
-   "note": "5 Dec 2026: ACQ-524 PR #182 merged 5 Dec 09:47Z with package #188; ready from current main (cse_014eaiSepAd2utNdhF7wqbY3)"
+   "note": "5 Dec 2026 (cse_014eaiSepAd2utNdhF7wqbY3): blocked. The tour checklist PDF on main has no source in the repository (no HTML, no generator; it is Chromium/Skia output, and tools/link_checklist_pdf.py and tools/tour_line_checklist_pdf.py only add link annotations and one footer line to the original content stream, which tools/test_checklist_pdf.py requires to stay byte for byte). 'Regenerate with the site's own script' is therefore impossible: adding a question row inside section 2 or 4 means re-laying out every row below it in a hand-edited content stream of an owner-approved asset, which the test forbids. Reopens when a source file or generator for the checklist exists (supervising session: rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs), then add the question in one review PR."
   },
   {
    "id": "ACQ-527",
@@ -17205,6 +17163,94 @@
    },
    "done_utc": "2026-12-05T14:59Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-510",
+   "task": "Live-page improvement (review PR against main, from current main after #170 is merged or closed): on evanston-who-to-call add one short section for the two needs Evanston's 311 knowledge base answers and the guide does not: meals (the senior congregate lunch program and a link to the live illinois-home-delivered-meals guide) and senior affordable housing (the City office 311 refers seniors to). Every number and route read on the City's or the State's own page and cited; the printable PDF and its test updated only if the numbers change.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-F404-who-to-call-meals-housing",
+   "evidence": "Frontier F404, 3 Dec 2026: City of Evanston 311 knowledge base, category Health & Human Services (evanstonil.qscend.com/311/knowledgebase/category/411) holds 'Senior Affordable Housing' (updated 3 May 2026) and 'Senior congregate lunch program through a grant administered by AgeOptions'; main's evanston-who-to-call has 0 mentions of meals, lunch or affordable housing.",
+   "expected_tour_acquisition_value": "the page Evanston outreach sends people to answers two more first questions families take to the City, so referrers have more reason to keep and pass it on",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 2,
+   "priority": 3,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the section, sources read the same day, build and all suites pass, verify-live by an independent reader; or dropped if no official page states the route",
+   "score": 3.0,
+   "status": "done",
+   "found_utc": "2026-12-03T18:43Z",
+   "not_before_utc": "2026-12-05T15:00Z",
+   "note": "5 Dec 2026 15:0xZ: #170 merged 4 Dec 09:47Z (live with #188 deploy chain); ready from current main (cse_014eaiSepAd2utNdhF7wqbY3)",
+   "result": "PR #196 (claude/who-to-call-meals-snow, 9d896a4 + be34c17) adds 'Meals, and snow on the sidewalk' to evanston-who-to-call: the City's Senior Social Services page says the Senior Congregate Meal Program closed as of August 2026 (quoted), other meal programs listed, the City's senior resources list for home-delivered meals, link to the live home-delivered meals guide. Senior affordable housing dropped: only the 311 knowledge base (evanstonil.qscend.com, not an allowed host) states the route; no cityofevanston.org page does. Both City pages read 5 Dec 2026. All suites pass; quotecheck 4/4 FOUND. Verified by two reader agents (packet ops/reviews/live/evanston-who-to-call.md).",
+   "sources": [
+    "https://cityofevanston.org/departments/prcs/facilities/levy_senior_center/senior_social_services.php (5 Dec 2026)",
+    "https://www.cityofevanston.org/departments/prcs/facilities/levy_senior_center/senior_resources.php (5 Dec 2026)",
+    "https://www.cityofevanston.org/departments/community_development/housing_grants/affordable_housing/index.php (5 Dec 2026)"
+   ],
+   "lesson": "The City closed the Levy congregate lunch in Aug 2026; any page or outreach text that mentions it must say so.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #196"
+   },
+   "done_utc": "2026-12-05T15:10Z"
+  },
+  {
+   "id": "ACQ-511",
+   "task": "Live-page improvement (review PR against main, in the same PR as ACQ-510 or right after it, never stacked): on evanston-who-to-call add one line for winter: the City of Evanston's free Snow Shoveling Program for seniors and residents with disabilities (register online or by calling 3-1-1; the City gives the resident a list of volunteers nearby and the resident contacts them; no money changes hands). Every fact read on the City's own program page the same day and cited; if the 2026-27 season page is not published, say only what the page states or drop the line.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-F413-who-to-call-snow-shoveling",
+   "evidence": "Frontier F413, 3 Dec 2026: cityofevanston.org/business_detail_T7_R481.php (read by web fetch; curl gets 403) describes the Snow Shoveling Program under Health & Human Services, 'in its tenth year', registration by online form or 3-1-1, a list of volunteers given on request, free; its forms are labelled 2025-2026. Main's evanston-who-to-call (live, 3 Dec 2026) has 0 mentions of snow or shoveling.",
+   "expected_tour_acquisition_value": "a December reason for families and referrers to open and pass on the who-to-call sheet: one more first question answered on the page outreach already points to",
+   "impact": 1,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "the line is in the ACQ-510 review PR (or the next PR on that page) with the City's page cited and read the same day, build and all suites pass; or dropped if the City's page no longer describes the program",
+   "score": 3.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-03T18:54Z",
+   "not_before_utc": "2026-12-05T15:00Z",
+   "note": "5 Dec 2026 15:0xZ: #170 merged 4 Dec 09:47Z (live with #188 deploy chain); ready from current main (cse_014eaiSepAd2utNdhF7wqbY3)",
+   "result": "Snow Shoveling Program line is in PR #196 with the ACQ-510 section (one PR, not stacked): register online or by 3-1-1, list of volunteers on request, resident schedules directly, quoted 'This is a free service and there should be no exchange of money and/or goods.', winter 2025-26 season as the page states, and the renter note quoted from the same page. City page read 5 Dec 2026 (curl with a browser agent and web fetch). Verified by two reader agents.",
+   "sources": [
+    "https://www.cityofevanston.org/business_detail_T7_R481.php (5 Dec 2026)"
+   ],
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #196"
+   },
+   "done_utc": "2026-12-05T15:10Z"
+  },
+  {
+   "id": "ACQ-647",
+   "task": "Verify the additions to evanston-who-to-call (meals and snow shoveling, commit 9d896a4 on claude/who-to-call-meals-snow)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:evanston-who-to-call:9d896a4",
+   "priority": 1,
+   "evidence": "commit 9d896a4 on claude/who-to-call-meals-snow (ACQ-510, ACQ-511)",
+   "expected_tour_acquisition_value": "quality gate before the review PR enters the package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-05T15:05Z",
+   "result": "Two reader agents with fresh context checked every sentence changed on evanston-who-to-call: 9d896a4 (8 claims, 2 quotations, 0 scope defects, Corrections verified; one recommended addition for renters, applied in be34c17) and be34c17 (1 claim, 1 quotation, 0 defects, Corrections verified). Packet lines and 'Reader: agent in cse_014eaiSepAd2utNdhF7wqbY3' in ops/reviews/live/evanston-who-to-call.md.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/evanston-who-to-call.md"
+   },
+   "done_utc": "2026-12-05T15:10Z",
+   "minutes": 6
   }
  ],
  "blocked": [],
@@ -17215,7 +17261,7 @@
   "picked": "none",
   "why": "Worked: rechecked spare-hours routes 30 min after the last session, none had work; stopped: no-worthwhile-work; resume: monitor 14:43Z, rechecks 15:00Z"
  },
- "last_verified_action": "ACQ-007 done 2026-12-05T14:59Z: Compared the scoreboard rows before and after the 28 Nov 21:30Z deploy of the checklist PDF tour line (#86 via #91). Measured before (26-28 Nov): 10 genuine vi…",
+ "last_verified_action": "ACQ-647 done 2026-12-05T15:10Z: Two reader agents with fresh context checked every sentence changed on evanston-who-to-call: 9d896a4 (8 claims, 2 quotations, 0 scope defects, Corrections veri…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -18188,11 +18234,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSepAd2utNdhF7wqbY3",
-   "utc": "2026-12-05T14:59Z",
+   "utc": "2026-12-05T15:10Z",
    "since_utc": "2026-12-05T14:57Z",
-   "productive_min": 0,
+   "productive_min": 6,
    "deliverables": [
-    "verdict:ops/cloud.json scoreboard.daily"
+    "verdict:ops/cloud.json scoreboard.daily",
+    "pr:PR #196",
+    "pr:PR #196",
+    "verification:ops/reviews/live/evanston-who-to-call.md"
    ]
   },
   "monitor": {
@@ -23208,9 +23257,10 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
     "open_prs": [
-     194
+     194,
+     196
     ],
-    "owner_open": 8,
+    "owner_open": 9,
     "cooldown_until_utc": "2026-12-07T08:58Z",
     "last_planned_utc": "2026-12-05T08:58Z",
     "last_plan_result": "5 Dec: no new Search Console read since 2 Dec (Make payload repeats read 2026-12-02T20:11Z, already recorded and planned 3 Dec). Rechecked candidates on main 209f38e: Medicare guide (1239 impr, 0 clicks) changed in 28 days and pending in package #188 (#189), element rule blocks; VA caregiver title …"
