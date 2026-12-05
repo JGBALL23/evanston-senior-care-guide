@@ -1145,21 +1145,6 @@
    "note": " | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG): 0 of 10 ready; routes checked today in ops/research/listings-2026-12-05.md. 211 Metro Chicago's free Resource Listing Application is the strongest form but its inclusion policy needs a public contact email on the site (none on main today); New Trier Township's Agency Resource Directory is 403 here (rules unreadable); EPL directory and the City's community-resources page are 404; Alzheimer's/AARP finder and BBB list providers or businesses only. Unblocks with a public contact address on the site (supervising session or Joseph) and the supervising session's browser for New Trier Township."
   },
   {
-   "id": "ACQ-629",
-   "task": "Review parent-dental-dentures-medicare-medicaid-illinois under the review rules",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "review:parent-dental-dentures-medicare-medicaid-illinois",
-   "priority": 1,
-   "evidence": "build commit fc7a3b7 on drafts (ACQ-628)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/parent-dental-dentures-medicare-medicaid-illinois.md with its counts and verdict",
-   "status": "ready",
-   "found_utc": "2026-12-05T08:23Z"
-  },
-  {
    "id": "ACQ-631",
    "task": "Verify the corrections to parent-hearing-loss-hearing-aids-illinois",
    "workstream": "build",
@@ -1173,6 +1158,21 @@
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
    "found_utc": "2026-12-05T08:25Z"
+  },
+  {
+   "id": "ACQ-632",
+   "task": "Apply the corrections and recommended additions of ops/reviews/parent-dental-dentures-medicare-medicaid-illinois.md to the drafts page (one commit)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:parent-dental-dentures-medicare-medicaid-illinois:fc7a3b7",
+   "priority": 1,
+   "evidence": "review packet ACQ-629, verdict publish-ready after corrections (3 scope defects, 5 corrections, 4 recommended additions)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one correction commit on drafts with the five checks passing and quotecheck all FOUND; 'Corrections applied' line in the packet; verify task queued",
+   "status": "ready",
+   "found_utc": "2026-12-05T08:26Z"
   }
  ],
  "completed": [
@@ -16792,6 +16792,30 @@
    },
    "done_utc": "2026-12-05T08:25Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-629",
+   "task": "Review parent-dental-dentures-medicare-medicaid-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:parent-dental-dentures-medicare-medicaid-illinois",
+   "priority": 1,
+   "evidence": "build commit fc7a3b7 on drafts (ACQ-628)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/parent-dental-dentures-medicare-medicaid-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-05T08:23Z",
+   "result": "Independent reader (agent in this session) reviewed parent-dental-dentures-medicare-medicaid-illinois at drafts fc7a3b7: 9/9 quotations FOUND, 28 claims scope-checked, 3 scope defects (inpatient dental scope, VA reapply for enrolled veterans, CHAMPVA is for dependents), 5 corrections required, 4 recommended additions. Verdict: publish-ready after corrections.",
+   "verdicts": [
+    "publish-ready after corrections"
+   ],
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/parent-dental-dentures-medicare-medicaid-illinois.md"
+   },
+   "done_utc": "2026-12-05T08:26Z"
   }
  ],
  "blocked": [],
@@ -16802,7 +16826,7 @@
   "picked": "none",
   "why": "Worked: draft-review sweep +0 and publish plan +0 (only draft already in batch #187 inside package #188); stopped: no-worthwhile-work; resume: demand-questions sweep 08:10Z"
  },
- "last_verified_action": "ACQ-630 done 2026-12-05T08:25Z: Applied in one drafts commit 3620ceb: the two scope defects (a parent with Original Medicare pays all costs) and all five recommended additions (other insuranc…",
+ "last_verified_action": "ACQ-629 done 2026-12-05T08:26Z: Independent reader (agent in this session) reviewed parent-dental-dentures-medicare-medicaid-illinois at drafts fc7a3b7: 9/9 quotations FOUND, 28 claims scope-…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -17775,15 +17799,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbxiynXPEXXNuFJKd7",
-   "utc": "2026-12-05T08:25Z",
+   "utc": "2026-12-05T08:26Z",
    "since_utc": "2026-12-05T08:12Z",
    "productive_min": 5,
    "deliverables": [
     "guide:drafts 737b198",
     "review_packet:ops/reviews/parent-hearing-loss-hearing-aids-illinois.md",
     "guide:drafts fc7a3b7",
-    "correction:drafts 3620ceb"
-   ]
+    "correction:drafts 3620ceb",
+    "review_packet:ops/reviews/parent-dental-dentures-medicare-medicaid-illinois.md"
+   ],
+   "current": {
+    "what": "ACQ-631",
+    "since_utc": "2026-12-05T08:25Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-05T02:43Z"
