@@ -790,7 +790,7 @@
     "drafts_routine": "EVANSTON-DAILY-GUIDE-DRAFTS daily ~12:03Z; gated on DEMAND.md since PR #73",
     "blocked_for_claude": "pausing or deleting scheduled tasks is refused by the safety classifier; only the owner can pause them in claude.ai/code/routines",
     "night_growth": "trig_011ow9KBnKFdsVvC7qU97Gen 'ESCG night growth (cloud)', CRON_TZ=America/Chicago 7 23,1,3,5, auto approval, no pushes; state ops/growth.json; research + Gmail drafts (never sent) + proposals; first run 23:07 Chicago 18 Nov (an on-demand test run was refused by the safety system)",
-    "heartbeat": "last_run_utc in this file is written after every pass. Make reads it from the raw file once an hour in the daytime and emails the owner when it is older than V3 alert_after_min."
+    "heartbeat": "last_run_utc in this file is written after each Facebook pass (about 15:10Z and 01:30Z). Make's scenario 'ESCG Operator Watch' (7322284) reads it from the raw file once an hour between 10:00 and 22:59 Chicago and emails the owner when it is older than V3 alert_after_min (660 minutes), once per stall plus one late-morning reminder a day; the same scenario emails him when the worker was due more than 180 minutes ago and has not been started. Tested 2026-12-05T22:04Z. The older check inside the timer scenario is off (V3 watch_enabled false)."
   },
   "experiments": [
     {
@@ -806,6 +806,16 @@
       "posted_utc": "2026-11-18T15:06Z",
       "status": "posted 15:06Z, approved by admin 17:44Z; measure at 2026-11-19T17:44Z (+24h) and 2026-11-20T17:44Z (+48h)",
       "visible_utc": "2026-11-18T17:44Z"
+    },
+    {
+      "id": "E2",
+      "planned_utc": "2026-12-06T15:30Z",
+      "venue": "group:1032686255213309 What's Happening in Lake Forest illinois",
+      "changed": "no link and no link card; a question members can answer from experience (what they wish they had asked on the first tour); disclosure and #employed kept",
+      "baseline": "every post so far (text + link card + disclosure): 0 reactions, 0 comments on each live post; about 4 genuine visits from Facebook in the first ten days; 0 tour-form views",
+      "measure": "+24h and +48h: comments by members, reactions, whether admins kept it",
+      "decision": "a comment from a member = same form in the next two venues and the answers go into the tour checklist; nothing = one more test of a different form (E3, the checklist as a picture); nothing twice = stop posting in town groups, keep one scan a day",
+      "status": "planned"
     }
   ],
   "opportunities_done": [
