@@ -1145,23 +1145,19 @@
    "note": " | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG): 0 of 10 ready; routes checked today in ops/research/listings-2026-12-05.md. 211 Metro Chicago's free Resource Listing Application is the strongest form but its inclusion policy needs a public contact email on the site (none on main today); New Trier Township's Agency Resource Directory is 403 here (rules unreadable); EPL directory and the City's community-resources page are 404; Alzheimer's/AARP finder and BBB list providers or businesses only. Unblocks with a public contact address on the site (supervising session or Joseph) and the supervising session's browser for New Trier Township."
   },
   {
-   "id": "ACQ-626",
-   "task": "Build a guide on drafts: our parent is losing their hearing: what Medicare (Original and Advantage), Illinois Medicaid and the VA pay for hearing exams and hearing aids, the over-the-counter option, and where Illinois families get free or low-cost help",
+   "id": "ACQ-627",
+   "task": "Review parent-hearing-loss-hearing-aids-illinois under the review rules",
    "workstream": "build",
-   "lane": "demand",
-   "source": "plan",
-   "key": "demand:parent-hearing-loss-hearing-aids-illinois",
-   "evidence": "Google suggestions read 5 Dec 2026: 'free hearing aids for seniors in illinois', 'does medicaid cover hearing aids for seniors in illinois', 'does medicare cover hearing aids in illinois', 'does medicare cover hearing aids for seniors' (10 suggestions incl. 2026, Advantage, Part B, Medicaid). No guide on main or drafts is about hearing loss (grep of main _dist 5 Dec: 'hearing aid' only in passing in parent-living-alone-lonely-illinois and va-nursing-home-and-respite-care); DEMAND.md Open and Done do not list it.",
-   "expected_tour_acquisition_value": "Brings Illinois adult children searching a common, recurring benefits question to the site (the sister vision-loss guide pattern), where the guide's related links and assessment lead those near a care decision toward the tour request.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "priority": 2,
+   "lane": "build",
+   "source": "followup",
+   "key": "review:parent-hearing-loss-hearing-aids-illinois",
+   "priority": 1,
+   "evidence": "build commit 737b198 on drafts (ACQ-626)",
+   "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "guide committed on drafts with ROUTINE.md's five checks passing, quotation checker all FOUND, DEMAND.md Done line added, independent review task queued",
-   "score": 3.0,
+   "done_when": "packet at ops/reviews/parent-hearing-loss-hearing-aids-illinois.md with its counts and verdict",
    "status": "ready",
-   "found_utc": "2026-12-05T08:13Z"
+   "found_utc": "2026-12-05T08:18Z"
   }
  ],
  "completed": [
@@ -16665,6 +16661,41 @@
    ],
    "done_utc": "2026-12-05T06:08Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-626",
+   "task": "Build a guide on drafts: our parent is losing their hearing: what Medicare (Original and Advantage), Illinois Medicaid and the VA pay for hearing exams and hearing aids, the over-the-counter option, and where Illinois families get free or low-cost help",
+   "workstream": "build",
+   "lane": "demand",
+   "source": "plan",
+   "key": "demand:parent-hearing-loss-hearing-aids-illinois",
+   "evidence": "Google suggestions read 5 Dec 2026: 'free hearing aids for seniors in illinois', 'does medicaid cover hearing aids for seniors in illinois', 'does medicare cover hearing aids in illinois', 'does medicare cover hearing aids for seniors' (10 suggestions incl. 2026, Advantage, Part B, Medicaid). No guide on main or drafts is about hearing loss (grep of main _dist 5 Dec: 'hearing aid' only in passing in parent-living-alone-lonely-illinois and va-nursing-home-and-respite-care); DEMAND.md Open and Done do not list it.",
+   "expected_tour_acquisition_value": "Brings Illinois adult children searching a common, recurring benefits question to the site (the sister vision-loss guide pattern), where the guide's related links and assessment lead those near a care decision toward the tour request.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "guide committed on drafts with ROUTINE.md's five checks passing, quotation checker all FOUND, DEMAND.md Done line added, independent review task queued",
+   "score": 3.0,
+   "status": "done",
+   "found_utc": "2026-12-05T08:13Z",
+   "result": "Built parent-hearing-loss-hearing-aids-illinois on drafts (737b198): what Original Medicare pays (diagnostic hearing/balance exams, audiologist once in 12 months without order) and not (hearing aids, fitting exams), Medicare Advantage extra benefits, Illinois Medicaid (IDHHC medical-card line; HFS audiology handbook 2019: coverage, referral, thresholds, warranty, 3-year replacement prior approval, LTC batteries), VA audiology (enrolled veterans, no-charge aids/repairs/batteries), Illinois 30-business-day trial and IDPH complaint line, IDOI hotline. Checks: build ok, test.js 669/669, check-guides 4020/0, citations 190 resolve, mobile-nav skipped (websockets), quotecheck 16/16 FOUND. DEMAND.md Done line added. Refused: anything about OTC hearing aids (no allowed citation host states it).",
+   "deliverable": {
+    "type": "guide",
+    "ref": "drafts 737b198"
+   },
+   "sources": [
+    "https://www.medicare.gov/coverage/hearing-aids",
+    "https://www.medicare.gov/coverage/hearing-balance-exams",
+    "https://idhhc.illinois.gov/resources/hearing-aids-resources.html",
+    "https://hfs.illinois.gov/content/dam/soi/en/web/hfs/sitecollectiondocuments/e200.pdf",
+    "https://www.rehab.va.gov/audiology/",
+    "https://www.prosthetics.va.gov/psas/hearing_aids.asp"
+   ],
+   "lesson": "Illinois-specific autocomplete still surfaces uncovered benefit questions next to the vision guide pattern.",
+   "done_utc": "2026-12-05T08:18Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -16675,7 +16706,7 @@
   "picked": "none",
   "why": "Worked: draft-review sweep +0 and publish plan +0 (only draft already in batch #187 inside package #188); stopped: no-worthwhile-work; resume: demand-questions sweep 08:10Z"
  },
- "last_verified_action": "ACQ-625 done 2026-12-05T06:08Z: Prepared em-1215c for Kenilworth Union Church Congregational Care (site unreachable 4 Dec, answers 5 Dec): care page and contact page read (caring conversation…",
+ "last_verified_action": "ACQ-626 done 2026-12-05T08:18Z: Built parent-hearing-loss-hearing-aids-illinois on drafts (737b198): what Original Medicare pays (diagnostic hearing/balance exams, audiologist once in 12 mont…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -17648,12 +17679,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbxiynXPEXXNuFJKd7",
-   "utc": "2026-12-05T08:13Z",
+   "utc": "2026-12-05T08:18Z",
    "since_utc": "2026-12-05T08:12Z",
-   "current": {
-    "what": "plan:demand",
-    "since_utc": "2026-12-05T08:13Z"
-   }
+   "productive_min": 0,
+   "deliverables": [
+    "guide:drafts 737b198"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-05T02:43Z"
@@ -22775,7 +22806,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [],
-    "owner_open": 1,
+    "owner_open": 2,
     "cooldown_until_utc": "2026-12-05T18:06Z",
     "last_planned_utc": "2026-12-05T06:06Z",
     "last_plan_result": "5 Dec 2026 06:1xZ: evidence unchanged since the 4 Dec 18:17Z pass: newest Search Console read still 2 Dec (Make), DEMAND.md Open holds two topics (couples, ilga.gov host gap; home modifications added 4 Dec, under 30 hours, belongs to the 6 AM routine), guide index on main (73) and drafts (63) re-re…",
