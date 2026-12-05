@@ -16403,10 +16403,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-04T22:18Z",
-  "event": "Make controller: completion of cse_014eaiSaeLfBzgj9D873sP5x",
-  "picked": "none",
-  "why": "Worked: tour-request check clean (0 in 3 days); no study opened (975 answered, 149 in 24h added 0 tasks); stopped: study-saturated; resume: backlog discovery 23:31Z"
+  "utc": "2026-12-05T00:35Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "picked": "none (frontier F924-F929 explored, watch)",
+  "why": "Worked: Gmail check clean; 6 study questions on paid channels (F924-F929), all watch; capped Google search test designed for later; stopped: no-worthwhile-work; resume: 03:00Z monitor, 05:00Z package"
  },
  "last_verified_action": "ACQ-614 done 2026-12-04T18:17Z: Opened review PR #187 'Publish batch: 1 guides' from claude/publish-batch-20261204-1 (head afe0627, cut from main): ported parent-losing-sight-medicare-va-illi…",
  "last_stop": {
@@ -17365,15 +17365,84 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbEXiH89oYhHDTjUPj",
-   "utc": "2026-12-05T00:35Z",
-   "since_utc": "2026-12-05T00:26Z",
-   "productive_min": 1
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-04T15:00Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbEXiH89oYhHDTjUPj",
+    "start_utc": "2026-12-05T00:26Z",
+    "end_utc": "2026-12-05T00:35Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: Gmail check clean; 6 study questions on paid channels (F924-F929), all watch; capped Google search test designed for later; stopped: no-worthwhile-work; resume: 03:00Z monitor, 05:00Z package",
+    "done": 0,
+    "changed": 3,
+    "tasks": "none (frontier F924-F929 explored, watch)",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-05T03:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 13.6,
+    "budget_used_hours_7d": 17.9,
+    "productive_min": 1,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready 0; plan cooling to 05:44Z; sweep search-presence due 05:09Z; projects none due; project discovery not due; package window opens 05:00Z; monitor due 03:00Z; the GSC payload is the 2 Dec read already recorded; I07 Gmail: 0 tour requests, 0 replies; frontier: 6 new paid-channel questions answered with reader agents (Google Ads, Meta Housing, EDDM, local news, Nextdoor, economics), all watch because ~21 free emails are unsent and there are 0 tour requests; channels/search/needs/quality: each mined in the last 24h with no new evidence",
+    "resume_when": "03:00Z monitor and ACQ-444; 05:00Z daily package cut; a new Search Console read; the operator sending the ready emails (reopens F924/F929 for a costed yes/no)",
+    "sweep_due_left": [],
+    "sessions_24h": 70,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 6,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-05T00:35Z",
+      "run": "cse_014eaiSbEXiH89oYhHDTjUPj",
+      "explorations": 6,
+      "avenue_classes": [
+       "frontier"
+      ],
+      "tasks_added": 0,
+      "skipped": "documented lack of applicable avenues: channels (PJ08 76 orgs, research of 3-4 Dec covers every referrer class), search (no read newer than 2 Dec, mined 2 and 4 Dec), needs and quality explored 4 Dec…",
+      "rest_hours": 24
+     }
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f929",
+      "frontier-f927",
+      "frontier-f925",
+      "frontier-f928",
+      "frontier-f924",
+      "frontier-f926"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSewGWFXpnGJAubAXRa",
     "start_utc": "2026-12-04T22:17Z",
@@ -22537,70 +22606,12 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeTFXZvSG2KH5RYFq5",
-    "start_utc": "2026-12-03T15:27Z",
-    "end_utc": "2026-12-03T15:30Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: I06 inspection after the 2 Dec Search Console read (4 October guides still unseen by Google, all indexable; operator item narrowed from 9 to 4) and restored 11 missing page rows in the stored read; stopped: no-worthwhile-work; resume: monitor 17:03Z",
-    "done": 0,
-    "changed": 2,
-    "tasks": "none (frontier F342 watch)",
-    "next": "no",
-    "wake_minutes": 63,
-    "next_due_utc": "2026-12-03T17:03Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 8.6,
-    "budget_used_hours_7d": 19.2,
-    "productive_min": 2,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "NEVER IDLE: inspect rota read; only I06 (live pages Google does not show) was past its interval after the 2 Dec read: opened and answered as F342 (watch, +0, no page fault). Other rows within interval (I01 and I07 done 3 Dec, I03 F334 timed 4 Dec 15:30Z, tour path, printables, numbers, shared link, calendar 1-2 Dec). Six L questions open, timed from 4 Dec 06:00Z by the previous session. Facebook post texts ready through 16 Dec; referrer email texts 5 ready today (F224, F254, F284, ACQ-443); live-page improvements 3 and new pages 4 already made this Chicago day. Title or description changes for the 11 restored pages (elder abuse 69 impressions at 30.1, FIDE-SNP 68 at 22.0, MSP 47 at 40.9): n…",
-    "resume_when": "monitor 17:03Z; planner cooldown 18:44Z; sweep angles from 18:47Z; backlog discovery 22:48Z; L questions and live-page additions from 4 Dec 06:00Z; next Make Search Console read reopens I06",
-    "sweep_due_left": [],
-    "sessions_24h": 26,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 1,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f342"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-04T22:18Z",
+   "written_utc": "2026-12-05T00:35Z",
    "eligible_now": 1,
    "next_due": [
-    {
-     "utc": "2026-12-04T23:31Z",
-     "what": "backlog discovery"
-    },
     {
      "utc": "2026-12-05T03:00Z",
      "what": "ACQ-444"
@@ -22620,6 +22631,10 @@
     {
      "utc": "2026-12-05T05:44Z",
      "what": "planner cooldown ends"
+    },
+    {
+     "utc": "2026-12-05T06:00Z",
+     "what": "ACQ-423"
     }
    ]
   },
@@ -23347,8 +23362,8 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 12,
    "exhausted_max_hours": 96,
-   "exhausted_until_utc": "2026-12-04T23:31Z",
-   "empty_streak": 1,
+   "exhausted_until_utc": "2026-12-06T00:35Z",
+   "empty_streak": 2,
    "log": [
     {
      "utc": "2026-12-05T00:35Z",
@@ -25003,16 +25018,15 @@
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after an empty conclusion discovery rests 12 hours, doubling to 96.",
    "last_conclusion": {
-    "utc": "2026-12-04T11:31Z",
-    "run": "cse_014eaiSavXEnJE3RZwWoSGmq",
-    "explorations": 7,
+    "utc": "2026-12-05T00:35Z",
+    "run": "cse_014eaiSbEXiH89oYhHDTjUPj",
+    "explorations": 6,
     "avenue_classes": [
-     "frontier",
-     "quality"
+     "frontier"
     ],
     "tasks_added": 0,
-    "skipped": "frontier and quality recorded; search: the only Search Console read (2 Dec) was mined on 2 and 4 Dec (07:14Z) with no newer read; needs explored 09:18Z and channels 07:14Z today with 0 added; no dist…",
-    "rest_hours": 12
+    "skipped": "documented lack of applicable avenues: channels (PJ08 76 orgs, research of 3-4 Dec covers every referrer class), search (no read newer than 2 Dec, mined 2 and 4 Dec), needs and quality explored 4 Dec…",
+    "rest_hours": 24
    }
   },
   "package": {
@@ -43293,5 +43307,5 @@
    ]
   }
  },
- "next_discovery": "Six study questions F918-F923 are open for the next session (NVC on talk posts, Better Breathers clubs, Gigerenzer on the calculator, BenefitsCheckUp, fracture liaison and heart failure programs). Backlog discovery due 23:31Z; monitor and ACQ-444 at 03:00Z; daily package cut 05:00Z. Waiting on Joseph: citation-host answers (ACQ-513/516/517/520) and PR #183 (ACQ-598)."
+ "next_discovery": "Next: 03:00Z monitor and ACQ-444, 05:00Z daily package cut, 05:09Z search-presence sweep. Paid channels studied 5 Dec (F924-F929, watch): a capped $150 Google search test is ready to raise as one decision once the ~21 ready emails are sent and measured."
 }
