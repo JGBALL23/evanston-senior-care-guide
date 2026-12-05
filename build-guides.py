@@ -363,6 +363,11 @@ SRC = {
         'https://hfs.illinois.gov/content/dam/soi/en/web/hfs/medicalclients/medicaidestaterecovery/estaterecoveryhardshipwaiverguideenglish.pdf'),
     "hfs_estate_liens": ('Illinois HFS — Liens and Estate Recovery',
                         'https://hfs.illinois.gov/medicalclients/medicaidestaterecovery/liensandestaterecovery.html'),
+    # 2026-12-05 (ESCG worker ACQ-423): read 5 Dec 2026.
+    "mcaregiver_training": ('Medicare.gov — Caregiver training services',
+                'https://www.medicare.gov/coverage/caregiver-training-services'),
+    "m_and_you_2027": ('Medicare.gov — Medicare & You 2027 (CMS publication 10050), pages 37 and 39',
+                'https://www.medicare.gov/publications/10050-medicare-and-you.pdf'),
     "mhospice": ('Medicare.gov — Hospice care',
                 'https://www.medicare.gov/coverage/hospice-care'),
     "va_elig": ('VA.gov — Veterans Pension eligibility',
@@ -1268,7 +1273,7 @@ GUIDES = [
 
     {
         "slug": "does-medicare-pay-for-senior-care",
-        "reviewed": "2026-11-26",
+        "reviewed": "2026-12-05",
         "listed": "2026-10-18",
         "after_section": {"Who pays for assisted living instead of Medicare?": TOUR_CHECKLIST + TOUR_ASK},
         "bridge": ("Knowing what Medicare covers is a different question from knowing "
@@ -1293,7 +1298,7 @@ GUIDES = [
                    "a copayment during the first 20 days, so check with the plan."),
         "sources": srcs("mcosts", "msnf", "jimmo", "mltc", "mstatus", "mstatusfast",
                         "mjoin", "msep", "mpartb", "mparta", "mpartd", "medigap_how", "mhha",
-                        "mhospice", "medicare_cog", "mcompare_ma", "mpace", "hfs_slf",
+                        "mhospice", "mcaregiver_training", "m_and_you_2027", "cms_guide_faq", "medicare_cog", "mcompare_ma", "mpace", "hfs_slf",
                         "cms_bp7_hh", "hfs_pace_zip"),
         "body": [
             ("Skilled care or custodial care: the line that decides whether Medicare pays", [
@@ -1374,6 +1379,36 @@ GUIDES = [
                 "inpatient care you get in hospitals, critical access hospitals, and "
                 "skilled nursing facilities.&rdquo; Whether a nursing stay after the "
                 "hospital is covered depends on the six conditions below.</li></ul>",
+                "<p><strong>Training for you, the family caregiver (Part B).</strong> "
+                "Medicare.gov says Medicare Part B &ldquo;covers caregiver training "
+                "services if certain conditions apply&rdquo;. If your parent&rsquo;s "
+                "health care provider determines that caregiver training is appropriate "
+                "for your parent&rsquo;s treatment plan, you can get individual or group "
+                "training sessions from the provider without your parent present, and "
+                "the <em>Medicare &amp; You 2027</em> handbook says &ldquo;These services "
+                "are available in person and through telehealth.&rdquo; Medicare.gov "
+                "says both of these conditions must apply: the training focuses on "
+                "helping your parent meet the health and treatment goals they set with "
+                "their doctor or other health care provider, and your parent needs a "
+                "caregiver&rsquo;s help for their treatment to succeed. The training "
+                "is a service to your parent under their Part B: in Original Medicare, "
+                "the handbook says &ldquo;You pay 20% of the Medicare-approved "
+                "amount. The Part B deductible applies.&rdquo; Ask your parent&rsquo;s "
+                "doctor, nurse practitioner or therapist whether it fits their plan. "
+                "For a parent with Original Medicare who is living with dementia, the "
+                "handbook also says some people living with dementia and their unpaid "
+                "caregivers may be able to get additional support through the "
+                "&ldquo;Guiding an Improved Dementia Experience Model&rdquo; without "
+                "paying coinsurance, from providers who take part. CMS says the model is "
+                "only for people with Parts A and B who are &ldquo;not enrolled in "
+                "Medicare Advantage, including Special Needs Plans, or PACE "
+                "programs&rdquo;. For a parent in assisted living, CMS says the community "
+                "must be one &ldquo;that has agreed to partner with a GUIDE "
+                "Participant&rdquo;, that such residents &ldquo;are not eligible for GUIDE "
+                "Respite Services&rdquo;, and that &ldquo;As of July 2026, patients "
+                "living in a memory care unit are not eligible for GUIDE.&rdquo; See "
+                '<a href="/guides/medicare-guide-model-dementia-care/">Does Medicare '
+                "help with dementia care and respite for a parent at home?</a></p>",
                 "<p>If your parent is in a Medicare Advantage Plan or another Medicare "
                 "health plan, Medicare.gov says on its Part B page that the plan "
                 "&ldquo;may have different rules. But your plan must give you at least "
