@@ -16929,10 +16929,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-05T07:28Z",
+  "utc": "2026-12-05T08:41Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: draft-review sweep +0 and publish plan +0 (only draft already in batch #187 inside package #188); stopped: no-worthwhile-work; resume: demand-questions sweep 08:10Z"
+  "picked": "ACQ-626 done, ACQ-627 done, ACQ-628 done, ACQ-629 done, ACQ-630 done, ACQ-631 done (reopened), ACQ-632 done, ACQ-633 done, ACQ-634 done, ACQ-635 done, ACQ-636 done",
+  "why": "Worked: built, reviewed, corrected and verified 2 Illinois guides (hearing aids; dental and dentures), ported to batch #187 and recut package #188; stopped: no-worthwhile-work; resume: search lane 09:18Z"
  },
  "last_verified_action": "ACQ-636 done 2026-12-05T08:40Z: Ported the two verified worker guides into publish batch #187 (claude/publish-batch-20261204-1: 93957e0 dental, ea3d03c hearing; RELATED entries so each is nam…",
  "last_stop": {
@@ -17906,32 +17906,75 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbxiynXPEXXNuFJKd7",
-   "utc": "2026-12-05T08:40Z",
-   "since_utc": "2026-12-05T08:12Z",
-   "productive_min": 15,
-   "deliverables": [
-    "guide:drafts 737b198",
-    "review_packet:ops/reviews/parent-hearing-loss-hearing-aids-illinois.md",
-    "guide:drafts fc7a3b7",
-    "correction:drafts 3620ceb",
-    "review_packet:ops/reviews/parent-dental-dentures-medicare-medicaid-illinois.md",
-    "correction:drafts 5d6634f",
-    "verification:ops/reviews/parent-hearing-loss-hearing-aids-illinois.md",
-    "verification:ops/reviews/parent-dental-dentures-medicare-medicaid-illinois.md",
-    "correction:drafts 28f5bd0",
-    "verification:ops/reviews/parent-hearing-loss-hearing-aids-illinois.md",
-    "publish_pr:#187 via #188"
-   ],
-   "current": {
-    "what": "plan:demand",
-    "since_utc": "2026-12-05T08:40Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-05T02:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbxiynXPEXXNuFJKd7",
+    "start_utc": "2026-12-05T08:12Z",
+    "end_utc": "2026-12-05T08:41Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: built, reviewed, corrected and verified 2 Illinois guides (hearing aids; dental and dentures), ported to batch #187 and recut package #188; stopped: no-worthwhile-work; resume: search lane 09:18Z",
+    "done": 11,
+    "changed": 16,
+    "tasks": "ACQ-626 done, ACQ-627 done, ACQ-628 done, ACQ-629 done, ACQ-630 done, ACQ-631 done (reopened), ACQ-632 done, ACQ-633 done, ACQ-634 done, ACQ-635 done, ACQ-636 done",
+    "next": "no",
+    "wake_minutes": 30,
+    "next_due_utc": "2026-12-05T09:18Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 7.8,
+    "budget_used_hours_7d": 16.1,
+    "productive_min": 15,
+    "deliverables": [
+     "guide:drafts 737b198",
+     "review_packet:ops/reviews/parent-hearing-loss-hearing-aids-illinois.md",
+     "guide:drafts fc7a3b7",
+     "correction:drafts 3620ceb",
+     "review_packet:ops/reviews/parent-dental-dentures-medicare-medicaid-illinois.md",
+     "correction:drafts 5d6634f",
+     "verification:ops/reviews/parent-hearing-loss-hearing-aids-illinois.md",
+     "verification:ops/reviews/parent-dental-dentures-medicare-medicaid-illinois.md",
+     "correction:drafts 28f5bd0",
+     "verification:ops/reviews/parent-hearing-loss-hearing-aids-illinois.md",
+     "publish_pr:#187 via #188"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "demand: planned 3 times (+1 hearing, +1 dental, +0 local housing: needs thehacc.org/ilhousingsearch.org hosts drafts lacks); sweep demand-questions done within the plan pass; build cooling until 18:06Z; publish cooling until 19:27Z (batch updated anyway under the second-cut rule); search cooling until 09:18Z; technical until 17:38Z; conversion until 6 Dec 06:59Z; distribution until 7 Dec 06:42Z; partnerships until 8 Dec 06:09Z (ready email stock at 30); fallback resting until 6 Dec 00:35Z; frontier not due; no project steps or project discovery due; monitor not due (last 02:43Z); Search Console read of 2 Dec already recorded",
+    "resume_when": "2026-12-05T09:18Z search lane planning (Improve candidates from the 2 Dec Search Console read), or ACQ-600 at 11:00Z, or a merge of package #188",
+    "sweep_due_left": [],
+    "sessions_24h": 49,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbHx6N57mzhUHSzjzk",
     "start_utc": "2026-12-05T07:27Z",
@@ -22911,24 +22954,14 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSfEfm9MzbAfED8dBmW",
-    "start_utc": "2026-12-03T21:03Z",
-    "end_utc": null,
-    "outcome": "abandoned: no close recorded; lock taken over by cse_014eaiScTZ5XXpMqkfkYmgyp"
    }
   ],
   "next": {
-   "written_utc": "2026-12-05T07:28Z",
+   "written_utc": "2026-12-05T08:41Z",
    "eligible_now": 0,
    "next_due": [
     {
-     "utc": "2026-12-05T08:10Z",
-     "what": "sweep angle demand-questions"
-    },
-    {
-     "utc": "2026-12-05T08:26Z",
+     "utc": "2026-12-05T09:18Z",
      "what": "planner cooldown ends"
     },
     {
@@ -22946,6 +22979,10 @@
     {
      "utc": "2026-12-05T15:00Z",
      "what": "ACQ-076"
+    },
+    {
+     "utc": "2026-12-05T15:00Z",
+     "what": "ACQ-510"
     }
    ]
   },
@@ -22977,7 +23014,7 @@
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": []
   },
-  "next_discovery": "Next: demand-questions sweep at 08:10Z, demand planner cooldown ends 08:26Z, search 09:18Z, build 18:06Z; fb-nsh-1203 post visibility check 15:13Z. Waiting on Joseph: package #188 merge and decision A (phone number); citation-host decisions for ACQ-396/513/516/517/520.",
+  "next_discovery": "Search lane planning reopens 09:18Z 5 Dec (Search Console read of 2 Dec: va-caregiver-support-program 290 impressions, 0 clicks is the top Improve candidate); ACQ-600 due 11:00Z; monitor 14:43Z; package #188 (3 new guides incl. dental and hearing added 08:39Z) waits on Joseph or the supervising session to merge.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
