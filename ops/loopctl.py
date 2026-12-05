@@ -317,7 +317,15 @@ FR_ROOM_SHARE = 0.75
 # not above budget_hours_per_day, is how much worker time in a rolling 24 hours the learning loop (L, S and I
 # questions, discovery) may fill; without it FR_ROOM_SHARE of the day's limit applies. While that room lasts,
 # LEARN_MIN_OPEN questions are kept open (frontier refill), and the refill itself is work that starts sessions.
-LEARN_MIN_OPEN = 6
+# REFILL OFF (supervising session, 5 Dec 2026): two days of the forced refill gave about 190 LEARN answers a day,
+# most opened and answered within three or four minutes, and almost no task that ships; from 4 Dec the worker
+# closed sessions with its own reason 'study-saturated' rather than open more. Joseph's rule of 24 and 26 Nov
+# still stands ("Do not manufacture meaningless work to consume usage"), and his words of 3 Dec ask for study
+# that is applied, not for a count. So nothing forces questions open any more (0): study is a rule in
+# controller/addenda and ops/strategy/LEARN.md (two deep blocks a day, each ending in a change that ships), and
+# the spare hours go to work that ships. A close for no-worthwhile-work still needs one answer this session
+# while a frontier question is open and due.
+LEARN_MIN_OPEN = 0
 
 
 def learn_hours(pl):
@@ -1811,7 +1819,7 @@ def main():
         # no-worthwhile-work is accepted; while the learning room lasts the refill keeps eligible work, so that close
         # prints NEXT yes and Make starts a fresh session at once. The hours come from the chain of sessions, never
         # from one session filling its time with answers it judges shallow.
-        fr_round = int(st["frontier"].get("this_session") or 0) >= LEARN_MIN_OPEN
+        fr_round = int(st["frontier"].get("this_session") or 0) >= max(1, LEARN_MIN_OPEN)
         if a.stop_reason in NO_WORK_REASONS and st["frontier"].get("refill") and not fr_round:
             out({"refused": True, "wrote": "nothing",
                  "reason": "fewer than %d questions are open (%s) while today's learning hours have room (%s of %s h used "
@@ -1844,7 +1852,7 @@ def main():
                            "error or a refused permission stops it, --stop-reason usage-limit, store-error or "
                            "permission-refused, saying what happened in --considered (while today's learning hours have "
                            "room, --fallback-skipped does not pass this). Never stop without a close."
-                           % (a.stop_reason, LEARN_MIN_OPEN, st["frontier"].get("this_session")),
+                           % (a.stop_reason, max(1, LEARN_MIN_OPEN), st["frontier"].get("this_session")),
                  "next": st["frontier"]["next"]}, 6)
         if a.stop_reason in NO_WORK_REASONS and st["project_discovery"]["due"] and not a.fallback_skipped.strip():
             out({"refused": True, "wrote": "nothing",
