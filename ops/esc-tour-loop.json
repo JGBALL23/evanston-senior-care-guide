@@ -17264,7 +17264,7 @@
    "gate": "A candidate becomes a map item only if all five hold. 1 New: it is not on the map and is not a variation of a dropped class (the same audience by the same route). 2 Observed: a source URL or a row in the site's own data shows it exists; no source, no candidate; never add something because it sounds plausible. 3 A path to families: it names how Evanston or North Shore families at or near a senior-living decision would come to see the guide. 4 Legitimate and free: inside the platform's or organization's own rules, disclosed, $0, no unsolicited private messages, nothing in bulk. 5 A first step exists: for the loop (research and preparation), for the designated operator (inside its existing authority) or for Joseph (an owner item with the minutes it takes). A run that finds nothing passes nothing: record the run and its next due date and stop; that record is its result.",
    "cadence": "Effort follows yield. When a scout run adds or reopens at least one item, halve that scout's interval_days, not below 3. After two runs in a row that add and reopen nothing, double it, not above 60. Set next_due_utc to the run time plus interval_days.",
    "search_presence": {
-    "as_of_utc": "2026-11-22T21:30Z",
+    "as_of_utc": "2026-12-05T05:10Z",
     "queries_checked": 18,
     "guide_appears_for": 0,
     "index": "research web-search index (not Google); Google data comes from Search Console (S2)",
@@ -17306,6 +17306,21 @@
       "respite care evanston": "guides/evanston-respite-care (live)"
      },
      "note": "the domain query returns no page of the site in this index; Google indexing is tracked by I06 and the operator URL Inspection line"
+    },
+    "web_2026_12_05": {
+     "source": "research web-search index, read 5 Dec 2026 (not Google)",
+     "checked": [
+      "independent living evanston il",
+      "nursing homes evanston illinois how to choose",
+      "does medicare pay for assisted living in illinois"
+     ],
+     "guide_appears_for": 0,
+     "owners": "directories (Care.com, A Place for Mom, Caring, Seniorly, seniorliving.org, seniorhousingnet, Assisted Living Magazine, checkbook); official IDPH How to Select a Nursing Home and IDoA ombudsman choosing page; national insurer and consumer sites (Humana, Healthline, AARP, Nolo, illinoislegalaid) for the Medicare query",
+     "fitting_pages": {
+      "independent living evanston il": "/guides/independent-living-evanston/ (drawbacks section pending in package #188 via #183; no second change)",
+      "nursing homes evanston how to choose": "nursing-homes-evanston guide (home page link pending in #188 via #181) and check-illinois-inspection-records",
+      "does medicare pay for assisted living in illinois": "guides/does-medicare-pay-for-senior-care (1239 GSC impressions, 0 clicks, pos 32.4; title rule ACQ-492 waits to 28 Dec, addition ACQ-423 queued)"
+     }
     }
    },
    "log": [
@@ -17390,7 +17405,7 @@
    "holder": "cse_014eaiSanxa89bTCZgzyYeRG",
    "utc": "2026-12-05T05:00Z",
    "since_utc": "2026-12-05T04:57Z",
-   "productive_min": 0,
+   "productive_min": 1,
    "deliverables": [
     "publish_pr:188"
    ]
@@ -23193,9 +23208,9 @@
     "evidence": "Live web search results for each tracked search, recorded with the date.",
     "output": "Updated search_presence; for a search where a fitting page exists but does not appear, one concrete on-page or internal-link task; for a search with no fitting page, a demand topic.",
     "why": "Search is how families at the decision stage find local help.",
-    "last_checked_utc": "2026-12-02T05:09Z",
-    "next_check_utc": "2026-12-05T05:09Z",
-    "last_result": "Checked 2 Dec 2026 in the research web-search index (not Google): 'assisted living cost evanston il', 'respite care evanston il elderly parent' and the domain. The guide appears for none; directories and home-care agencies own them; epl.org directory category URLs still indexed but 404 (opened). Fi…",
+    "last_checked_utc": "2026-12-05T05:00Z",
+    "next_check_utc": "2026-12-08T05:00Z",
+    "last_result": "Checked 5 Dec 2026 in the research web-search index (not Google): 'independent living evanston il', 'nursing homes evanston illinois how to choose', 'does medicare pay for assisted living in illinois'. The guide appears for none; directories own the local ones, IDPH/IDoA the choosing one, insurers …",
     "last_added": 0
    },
    {
@@ -23275,6 +23290,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-05T05:00Z search-presence +0: Checked 5 Dec 2026 in the research web-search index (not Google): 'independent living evanston il', 'nursing homes evanston illinois how to choose', 'does medi…",
    "2026-12-04T19:27Z draft-review +0: 4 Dec 2026: drafts@9888e8b vs main build-guides.py slugs: 1 draft not on main (parent-losing-sight-medicare-va-illinois), packet at ops/reviews/ with Correctio…",
    "2026-12-04T18:10Z publish-ready +1: 4 Dec 2026 18:1xZ: ops/reviews packets vs main and open PRs: parent-losing-sight-medicare-va-illinois (built and reviewed this session) is publish-ready after …",
    "2026-12-04T18:05Z asset-gaps +0: 4 Dec 2026 18:1xZ: DEMAND.md Open on drafts after this session's build: two topics left, stair-lift/home-modification (worker, 4 Dec 06:16Z, under 30 h, the 6 …",
@@ -23333,8 +23349,7 @@
    "2026-11-29T07:08Z asset-gaps +0: Same evidence as this session's build plan pass (29 Nov 2026): Search Console read of 25 Nov already recorded, every query with 3 or more impressions maps to a…",
    "2026-11-29T06:16Z search-console +0: 29 Nov: no Search Console read newer than 2026-11-25T20:35Z (this session's Make payload repeats it, already in scoreboard; state.json read 18 Nov). Its candid…",
    "2026-11-29T06:15Z site-health +0: 29 Nov: live sitemap 49 URLs all HTTP 200; home-page checklist PDF 200; on main (86b8b6a line): test.js 768/768, check-guides.js 3655/3655, test_paying_nav 344…",
-   "2026-11-29T06:13Z publish-ready +0: 29 Nov: 14 review packets read; 13 slugs already on main, medicare-guide-model-dementia-care is in open batch #101 (clean, inside package #102 cut 05:25Z today…",
-   "2026-11-29T05:24Z search-presence +0: Checked 29 Nov 2026 in the research web-search index (not Google): \"assisted living cost evanston il\", \"respite care evanston il for elderly parent\", \"nursing …"
+   "2026-11-29T06:13Z publish-ready +0: 29 Nov: 14 review packets read; 13 slugs already on main, medicare-guide-model-dementia-care is in open batch #101 (clean, inside package #102 cut 05:25Z today…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
