@@ -534,6 +534,18 @@ SRC = {
                              'https://www.medicare.gov/what-medicare-covers/what-medicare-health-plans-cover'),
     "il_oib": ('Illinois GATA (CSFA 444-30-0189) \u2014 DHS/DRS Independent Living Services for Older Individuals Who are Blind',
                'https://omb.illinois.gov/public/gata/csfa/Program.aspx?csfa=189'),
+    "medicare_hearing_aids": ('Medicare.gov \u2014 Hearing aids',
+                              'https://www.medicare.gov/coverage/hearing-aids'),
+    "medicare_hearing_exams": ('Medicare.gov \u2014 Hearing & balance exams',
+                               'https://www.medicare.gov/coverage/hearing-balance-exams'),
+    "idhhc_hearing_aids": ('Illinois Deaf and Hard of Hearing Commission \u2014 Hearing Aids Resources & Assistance Information',
+                           'https://idhhc.illinois.gov/resources/hearing-aids-resources.html'),
+    "hfs_audiology_handbook": ('Illinois HFS \u2014 Handbook for Providers of Audiology Services (issued January 11, 2019)',
+                               'https://hfs.illinois.gov/content/dam/soi/en/web/hfs/sitecollectiondocuments/e200.pdf'),
+    "va_audiology": ('VA Rehabilitation and Prosthetic Services \u2014 VHA Audiology Services',
+                     'https://www.rehab.va.gov/audiology/'),
+    "va_psas_hearing_aids": ('VA Prosthetic & Sensory Aids Service \u2014 Hearing Aids',
+                             'https://www.prosthetics.va.gov/psas/hearing_aids.asp'),
 }
 
 
@@ -10560,6 +10572,186 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "parent-hearing-loss-hearing-aids-illinois",
+        "bridge": ("Knowing who pays for hearing aids is a different question from "
+                   "knowing how much help your parent now needs to manage day to "
+                   "day."),
+        "reviewed": "2026-12-05",
+        "title": "Parent Losing Their Hearing: Who Pays for Hearing Aids in Illinois",
+        "h1": "Our parent is losing their hearing: does Medicare pay for hearing aids, and what help is there in Illinois?",
+        "desc": ("Medicare Part B covers some hearing tests but not hearing aids. "
+                 "What Medicare Advantage, Illinois Medicaid and the VA may pay, "
+                 "and Illinois protections."),
+        "intent": "does medicare cover hearing aids free hearing aids for seniors illinois medicaid VA parent hearing loss",
+        "answer": ("<strong>Original Medicare pays for some hearing tests, not for "
+                   "hearing aids.</strong> Medicare.gov says &ldquo;Medicare "
+                   "doesn&rsquo;t cover hearing aids or exams for fitting hearing "
+                   "aids&rdquo;, so your parent pays all costs for them, while Part B "
+                   "covers diagnostic hearing and balance exams when a doctor or "
+                   "other health care provider orders them to find out whether your "
+                   "parent needs medical treatment, usually at 20% of the "
+                   "Medicare-approved amount after the Part B deductible. Some "
+                   "Medicare Advantage Plans offer hearing benefits, so a parent in "
+                   "one should ask the plan. A parent with an Illinois medical card "
+                   "may be able to get hearing aids on a doctor&rsquo;s referral, and "
+                   "a veteran enrolled in VA health care can get hearing aids from VA "
+                   "at no charge when a VA audiologist recommends them."),
+        "sources": srcs("medicare_hearing_aids", "medicare_hearing_exams",
+                        "idhhc_hearing_aids", "hfs_audiology_handbook",
+                        "va_audiology", "va_psas_hearing_aids"),
+        "body": [
+            ("What Original Medicare pays for", [
+                "<p>Medicare.gov&rsquo;s page on hearing and balance exams says "
+                "Part B (Medical Insurance) &ldquo;covers diagnostic hearing and "
+                "balance (fall risk) exams if your doctor or other health care "
+                "provider orders them to find out if you need medical "
+                "treatment.&rdquo; After your parent meets the Part B deductible, "
+                "they pay 20% of the Medicare-approved amount, and in a hospital "
+                "outpatient setting they also pay the hospital a copayment.</p>",
+                "<p>Your parent does not always need an order first. The same page "
+                "says: &ldquo;You can visit an audiologist once every 12 months "
+                "without an order from your health care provider&rdquo;, but only "
+                "for &ldquo;Non-acute hearing conditions (like hearing loss that "
+                "happens over many years)&rdquo; and for diagnostic services related "
+                "to hearing loss treated with surgically implanted hearing "
+                "devices.</p>",
+            ]),
+            ("What Original Medicare does not pay for", [
+                "<p>Medicare.gov is plain about this: &ldquo;Medicare doesn&rsquo;t "
+                "cover hearing aids or exams for fitting hearing aids&rdquo;, and "
+                "your parent pays all costs for services Medicare does not cover, "
+                "&ldquo;including hearing aids and exams.&rdquo; Even after a "
+                "hearing test Medicare covers, Original Medicare does not pay for "
+                "the hearing aids or for the exam to fit them.</p>",
+            ]),
+            ("If your parent has a Medicare Advantage Plan", [
+                "<p>Medicare.gov&rsquo;s hearing aids page says: &ldquo;Some "
+                "Medicare Advantage Plans (Part C) offer extra benefits that "
+                "Original Medicare doesn&rsquo;t cover - like vision, hearing, or "
+                "dental. Contact the plan for more information.&rdquo; Call the "
+                "number on your parent&rsquo;s plan card and ask whether the plan "
+                "pays toward hearing aids, which hearing aid providers it uses and "
+                "what your parent would pay. If your parent is choosing a plan, free "
+                "and unbiased help comparing plans is described in "
+                '<a href="/guides/illinois-senior-health-insurance-program/">who can '
+                "help your parent choose a Medicare plan for free</a>.</p>",
+            ]),
+            ("If your parent has Illinois Medicaid (a medical card)", [
+                "<p>The Illinois Deaf and Hard of Hearing Commission&rsquo;s hearing "
+                "aid page lists the Department of Human Services&rsquo; Application "
+                "for Benefits Eligibility (ABE), used to apply for SNAP, cash or "
+                "medical assistance based on income, and says: &ldquo;If approved in "
+                "qualifying for services/medical card, you may be eligible to "
+                "receive hearing aids upon referral from a Doctor.&rdquo; If your "
+                "parent may qualify for Medicaid, "
+                '<a href="/guides/illinois-medicaid-long-term-care/">how Illinois '
+                "Medicaid pays for long-term care</a> explains the application.</p>",
+                "<p>Illinois Medicaid&rsquo;s own rules for hearing aid providers are "
+                "in the Department of Healthcare and Family Services&rsquo; Handbook "
+                "for Providers of Audiology Services, issued January 11, 2019. It is "
+                "written for providers, not families, but it shows what to ask "
+                "for:</p>",
+                "<ul class=\"res__list\">"
+                "<li><strong>What is covered.</strong> Audiologists are authorized to "
+                "provide hearing tests, hearing aid related testing and evaluation, "
+                "counseling, fitting and the sale of the hearing aid itself, and the "
+                "handbook says &ldquo;Coverage also includes provision of hearing aid "
+                "accessories, replacement of parts, and repairs.&rdquo;</li>"
+                "<li><strong>A referral first.</strong> An audiologist who bills the "
+                "Department must have a referral in the patient&rsquo;s file from a "
+                "practitioner such as an otologist, otolaryngologist, primary care "
+                "physician, advanced practice nurse or physician assistant.</li>"
+                "<li><strong>A minimum hearing loss.</strong> The handbook sets "
+                "hearing-test thresholds that must be met before the Department pays "
+                "for a hearing aid; the audiologist will know them.</li>"
+                "<li><strong>A warranty.</strong> A hearing aid provided this way "
+                "&ldquo;must include a minimum one-year warranty at no expense to the "
+                "Department.&rdquo;</li>"
+                "<li><strong>Replacements.</strong> Replacing hearing aids within three "
+                "years of the initial or previous purchase needs the Department&rsquo;s "
+                "prior approval.</li>"
+                "<li><strong>Batteries in a nursing home.</strong> &ldquo;HFS covers "
+                "hearing aid batteries&rdquo;, but not for a person living in a "
+                "long-term care facility: &ldquo;It is the responsibility of the LTC "
+                "facility to provide its residents with batteries&rdquo;, because "
+                "their cost is included in what the Department pays the "
+                "facility.</li></ul>",
+                "<p>If your parent is in a HealthChoice Illinois managed care plan, "
+                "the handbook says charges are billed to that plan, so ask the plan "
+                "which hearing aid providers it uses. The handbook is dated 2019; "
+                "before relying on any of these rules, confirm them with the provider "
+                "or the plan.</p>",
+            ]),
+            ("If your parent is a veteran", [
+                "<p>VA&rsquo;s audiology service says it provides &ldquo;comprehensive "
+                "hearing healthcare, including hearing aids, to all Veterans who are "
+                "enrolled and eligible for VA care without administrative "
+                "barriers.&rdquo; Audiology &ldquo;is one of the few services that can "
+                "be scheduled directly without needing a referral from a primary care "
+                "provider or any other healthcare professional.&rdquo;</p>",
+                "<p>The steps VA gives: first register for VA health care at the "
+                "health administration or enrollment section of a VA medical center "
+                "and complete enrollment; once enrolled, schedule a hearing "
+                "evaluation at a VA Audiology and Speech Pathology Clinic by phoning "
+                "the local VA facility, through VA&rsquo;s online scheduling tool or "
+                "by secure message. The audiologist decides whether hearing aids are "
+                "needed, and VA&rsquo;s Prosthetic &amp; Sensory Aids Service says: "
+                "&ldquo;If hearing aids are recommended and fit, the hearing aids, "
+                "repairs, and future batteries will all be at no charge to you, as "
+                "long as you maintain VA eligibility for care.&rdquo; If your parent "
+                "is not yet enrolled, "
+                '<a href="/guides/va-aid-and-attendance-benefit/">VA Aid and '
+                "Attendance</a> explains another VA benefit that can help pay for "
+                "care.</p>",
+            ]),
+            ("Buying hearing aids in Illinois", [
+                "<p>The Illinois Deaf and Hard of Hearing Commission says: "
+                "&ldquo;Under the Illinois Hearing Instrument Consumer Protection Act, "
+                "hearing aid dispensers are required to be licensed and must provide "
+                "consumers with a 30-business-day trial period for hearing "
+                "aids.&rdquo; Ask for the trial terms in writing before your parent "
+                "pays. For more information or to file a complaint, the Commission "
+                "points to the Illinois Department of Public Health at 217-524-2396 "
+                "or 800-547-0466 (TTY).</p>",
+                "<p>Illinois also has a law on hearing aid coverage in private "
+                "insurance, but the Commission notes that it &ldquo;only applies to "
+                "individual or group policies of accident and health insurance or "
+                "managed care plans&rdquo;, and that some plans may be exempt. If your "
+                "parent still has such a policy (for example through a job), check "
+                "with the insurer; for questions about whether a plan must follow the "
+                "Illinois mandate, or if you believe coverage is being wrongly denied, "
+                "the Commission lists the Illinois Department of Insurance&rsquo;s "
+                "Consumer Assistance Hotline at 1-866-445-5364.</p>",
+                "<p>For financial help or donated hearing aids, the Commission&rsquo;s "
+                "page names the Chicago Hearing Society, which relies on donations to "
+                "provide hearing aids, and two national organisations that list "
+                "possible financial assistance programmes; its page gives the "
+                "details.</p>",
+            ]),
+            ("When hearing loss changes how your parent manages", [
+                "<p>If hearing loss is making it harder for your parent to "
+                "manage at home, "
+                '<a href="/guides/parent-living-alone-lonely-illinois/">My parent '
+                "lives alone and is lonely</a> lists Illinois help for isolated older "
+                "adults, and "
+                '<a href="/guides/home-care-or-assisted-living-illinois/">home care or '
+                "assisted living</a> sets out the choices when managing alone is no "
+                "longer working. The "
+                '<a href="/">six-question assessment</a> can help you see which level '
+                "of care fits.</p>",
+            ]),
+            ("What this guide could not verify", [
+                "<p>The pages read for this guide do not say what a given Medicare "
+                "Advantage plan pays for hearing aids, what Illinois Medicaid pays "
+                "for a hearing aid today, or anything about over-the-counter hearing "
+                "aids, so this guide says nothing about them. The Illinois Medicaid "
+                "handbook it cites was issued in 2019. The pages say who pays, not "
+                "what causes hearing loss or how it is treated: ask your "
+                "parent&rsquo;s doctor or audiologist about that.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -11246,6 +11438,11 @@ CARDS = {
         "Our parent is losing their sight: what does Medicare pay for?",
         "Eye exams and treatment Part B covers, glasses it does not, VA "
         "low-vision rehabilitation at Hines, and Illinois help for 55+."),
+    "parent-hearing-loss-hearing-aids-illinois": (
+        "Medicare",
+        "Our parent is losing their hearing: who pays for hearing aids?",
+        "Hearing tests Part B covers, hearing aids it does not, Illinois "
+        "Medicaid and VA hearing aids, and Illinois's 30-business-day trial."),
 }
 
 
