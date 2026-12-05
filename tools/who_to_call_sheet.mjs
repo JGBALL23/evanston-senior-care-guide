@@ -118,7 +118,7 @@ body { font-family: "Inter", sans-serif; color: #1d2a33; font-size: 9.6pt; line-
 a { color: inherit; text-decoration: none; }
 h1 { font-family: "Fraunces", serif; font-weight: 600; font-size: 18pt; line-height: 1.15; margin: 0 0 3pt; color: #12324a; letter-spacing: -0.01em; }
 .lead { margin: 0 0 4pt; color: #3c4a55; }
-h2 { font-weight: 600; font-size: 9.5pt; text-transform: uppercase; letter-spacing: .06em; color: #8a5a12; margin: 7pt 0 2pt; border-bottom: 1px solid #d9d2c3; padding-bottom: 2pt; }
+h2 { font-weight: 600; font-size: 9.5pt; letter-spacing: .06em; color: #8a5a12; margin: 7pt 0 2pt; border-bottom: 1px solid #d9d2c3; padding-bottom: 2pt; }
 .row { display: flex; justify-content: space-between; gap: 14pt; padding: 2pt 0; border-bottom: 1px dotted #e2ddd2; break-inside: avoid; }
 .row:last-child { border-bottom: 0; }
 .who { flex: 1; } .who b, .site { font-weight: 600; }
