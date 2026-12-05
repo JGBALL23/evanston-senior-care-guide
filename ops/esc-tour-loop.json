@@ -1143,6 +1143,25 @@
    "status": "blocked",
    "found_utc": "2026-12-05T05:13Z",
    "note": " | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG): 0 of 10 ready; routes checked today in ops/research/listings-2026-12-05.md. 211 Metro Chicago's free Resource Listing Application is the strongest form but its inclusion policy needs a public contact email on the site (none on main today); New Trier Township's Agency Resource Directory is 403 here (rules unreadable); EPL directory and the City's community-resources page are 404; Alzheimer's/AARP finder and BBB list providers or businesses only. Unblocks with a public contact address on the site (supervising session or Joseph) and the supervising session's browser for New Trier Township."
+  },
+  {
+   "id": "ACQ-626",
+   "task": "Build a guide on drafts: our parent is losing their hearing: what Medicare (Original and Advantage), Illinois Medicaid and the VA pay for hearing exams and hearing aids, the over-the-counter option, and where Illinois families get free or low-cost help",
+   "workstream": "build",
+   "lane": "demand",
+   "source": "plan",
+   "key": "demand:parent-hearing-loss-hearing-aids-illinois",
+   "evidence": "Google suggestions read 5 Dec 2026: 'free hearing aids for seniors in illinois', 'does medicaid cover hearing aids for seniors in illinois', 'does medicare cover hearing aids in illinois', 'does medicare cover hearing aids for seniors' (10 suggestions incl. 2026, Advantage, Part B, Medicaid). No guide on main or drafts is about hearing loss (grep of main _dist 5 Dec: 'hearing aid' only in passing in parent-living-alone-lonely-illinois and va-nursing-home-and-respite-care); DEMAND.md Open and Done do not list it.",
+   "expected_tour_acquisition_value": "Brings Illinois adult children searching a common, recurring benefits question to the site (the sister vision-loss guide pattern), where the guide's related links and assessment lead those near a care decision toward the tour request.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "guide committed on drafts with ROUTINE.md's five checks passing, quotation checker all FOUND, DEMAND.md Done line added, independent review task queued",
+   "score": 3.0,
+   "status": "ready",
+   "found_utc": "2026-12-05T08:13Z"
   }
  ],
  "completed": [
@@ -17629,8 +17648,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbxiynXPEXXNuFJKd7",
-   "utc": "2026-12-05T08:12Z",
-   "since_utc": "2026-12-05T08:12Z"
+   "utc": "2026-12-05T08:13Z",
+   "since_utc": "2026-12-05T08:12Z",
+   "current": {
+    "what": "plan:demand",
+    "since_utc": "2026-12-05T08:13Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-05T02:43Z"
@@ -22790,9 +22813,9 @@
     "plan_cooldown_hours": 24,
     "open_prs": [],
     "owner_open": 0,
-    "cooldown_until_utc": "2026-12-05T08:26Z",
-    "last_planned_utc": "2026-12-04T08:26Z",
-    "last_plan_result": "4 Dec 2026 08:27Z: DEMAND.md on drafts read (clone of drafts): ## Open already lists three topics (couples in assisted living or memory care, vision loss, home modifications), the cap, so no topic can be added. Build lane cooling until 18:04Z. Nothing passed."
+    "cooldown_until_utc": "",
+    "last_planned_utc": "2026-12-05T08:13Z",
+    "last_plan_result": "5 Dec 2026: drafts DEMAND.md Open now 2 (couples, home safety; vision built). Google suggestions read 5 Dec for independent living, CCRC, VA assisted living, nursing home vs assisted living, respite, dementia refusal: all covered by live guides (independent-living-evanston, illinois-life-plan-contr…"
    },
    {
     "id": "search",
@@ -23064,6 +23087,7 @@
    }
   ],
   "log": [
+   "2026-12-05T08:13Z demand +1: 5 Dec 2026: drafts DEMAND.md Open now 2 (couples, home safety; vision built). Google suggestions read 5 Dec for independent living, CCRC, VA assisted living, n…",
    "2026-12-05T07:27Z publish +0: 5 Dec 2026: only drafts page not on main (parent-losing-sight-medicare-va-illinois) is already ported in batch #187 (in package #188, cut 06:05Z); drafts head …",
    "2026-12-05T06:42Z distribution +0: 5 Dec 2026: read growth.json ready (21 post texts ready, dated slots 4-16 Dec in 9 groups plus warm/profile items; 14 banked incl. 26 Dec and January), state.j…",
    "2026-12-05T06:09Z partnerships +0: 5 Dec 2026 third look: unsent ready email stock is at the supervisor's 30; no ACT target lacks a draft; further drafts would only age (PJ08 next step: next off…",
@@ -23102,8 +23126,7 @@
    "2026-12-01T09:44Z demand +1: Demand lane planned 1 Dec 2026: DEMAND.md Open on drafts holds 2 topics (one slot). Checked main (54) and drafts (56) slugs, DEMAND.md Open and Done, Make Sear…",
    "2026-12-01T08:57Z publish +0: Read 1 Dec 2026: ops/reviews packets (28) against main, drafts and batch #120 build-guides.py; PRs #120 and #123 via gh api (both open, mergeable clean). Every…",
    "2026-12-01T06:28Z distribution +0: Distribution lane, 1 Dec 2026: read planner lane state, growth.json ready (27 items: post texts ready for every operator slot 2, 3, 4, 5, 6, 7, 8 and 10 Dec, t…",
-   "2026-12-01T06:10Z build +0: Planned build on 1 Dec 2026 with the evidence of the asset-gaps sweep of this session (Search Console read of 25 Nov in this start's payload; Google autocomple…",
-   "2026-11-30T20:57Z publish +0: Read 30 Nov 2026: open PRs via gh api. Every publish-ready page is in open batch #120 (adult-day-care, mergeable clean); the five pages of #110 are on main (me…"
+   "2026-12-01T06:10Z build +0: Planned build on 1 Dec 2026 with the evidence of the asset-gaps sweep of this session (Search Console read of 25 Nov in this start's payload; Google autocomple…"
   ],
   "budget_hours_per_day": 18,
   "budget_hours_per_week": 0,
@@ -23178,9 +23201,9 @@
     "evidence": "The demand lane's evidence: public Q&A sites, forums, community boards and news comment sections (type, venue kind and date only); Search Console queries when available.",
     "output": "Topics committed to DEMAND.md's Open list on drafts, at most three open at once (step 7). Deliverable type demand_topic.",
     "why": "Each topic becomes a guide draft at 6 AM the next morning.",
-    "last_checked_utc": "2026-12-04T08:10Z",
-    "next_check_utc": "2026-12-05T08:10Z",
-    "last_result": "4 Dec 2026: read drafts DEMAND.md (3 Open: couples in one assisted living, low vision, home safety/stair lift; Done list) and slugs on drafts (62). Open already holds three topics, the cap in step 7 Demand topics, and the two newer ones are the 6 AM routine's for this morning; the couples topic is …",
+    "last_checked_utc": "2026-12-05T08:13Z",
+    "next_check_utc": "2026-12-06T08:13Z",
+    "last_result": "5 Dec 2026: answered within the demand plan pass of the same session (same evidence: Google suggestions read 5 Dec); its one survivor is ACQ-626.",
     "last_added": 0
    },
    {
@@ -23305,6 +23328,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-05T08:13Z demand-questions +0: 5 Dec 2026: answered within the demand plan pass of the same session (same evidence: Google suggestions read 5 Dec); its one survivor is ACQ-626.",
    "2026-12-05T07:27Z draft-review +0: 5 Dec 2026: drafts@9888e8b vs main@209f38e build-guides.py slugs: 1 draft not on main (parent-losing-sight-medicare-va-illinois); its packet ops/reviews/parent…",
    "2026-12-05T06:03Z asset-gaps +0: Checked 5 Dec 2026: DEMAND.md Open on drafts 9888e8b holds the stair-lift/home-modification topic (worker, 4 Dec 06:16Z: the 6 AM routine's until 12:16Z 5 Dec,…",
    "2026-12-05T06:03Z site-health +0: Checked 5 Dec 2026: live sitemap 77 URLs, all HTTP 200; checklist PDF and January .ics 200. Package branch c411e17 (main 209f38e plus #181-#191): build clean, …",
@@ -23363,8 +23387,7 @@
    "2026-11-30T00:13Z channel-yield +0: Read 30 Nov 2026: cloud.json scoreboard.daily 22-29 Nov and state.json posts/actions/due/next_actions/posting_cap. Facebook remains the only producing channel:…",
    "2026-11-29T21:48Z draft-review +0: drafts f252d9e vs main f6ef68e (29 Nov 2026): 51 vs 47 guide slugs; the 4 drafts-only pages (dementia-evaluation-parent-illinois, illinois-nursing-home-bed-hol…",
    "2026-11-29T18:43Z asset-gaps +0: Same evidence and the same session as the build plan pass of 29 Nov 2026 (see plan-done build): one asset built and ported (dementia-evaluation-parent-illinois…",
-   "2026-11-29T18:03Z publish-ready +2: Checked 29 Nov: worker-built drafts pages not on main per DEMAND.md Done (2) against ops/reviews packets and open PRs (no open publish batch; #101 merged via #…",
-   "2026-11-29T10:02Z demand-questions +1: Checked 29 Nov 2026 against the 47 slugs on main and drafts and DEMAND.md Open/Done, with a grep of main's _dist for each candidate. PASSED: nursing home bed h…"
+   "2026-11-29T18:03Z publish-ready +2: Checked 29 Nov: worker-built drafts pages not on main per DEMAND.md Done (2) against ops/reviews packets and open PRs (no open publish batch; #101 merged via #…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
