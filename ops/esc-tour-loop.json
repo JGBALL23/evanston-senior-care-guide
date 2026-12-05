@@ -1143,21 +1143,6 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-05T05:13Z",
    "note": " | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG): 0 of 10 ready; routes checked today in ops/research/listings-2026-12-05.md. 211 Metro Chicago's free Resource Listing Application is the strongest form but its inclusion policy needs a public contact email on the site (none on main today); New Trier Township's Agency Resource Directory is 403 here (rules unreadable); EPL directory and the City's community-resources page are 404; Alzheimer's/AARP finder and BBB list providers or businesses only. Unblocks with a public contact address on the site (supervising session or Joseph) and the supervising session's browser for New Trier Township. | 5 Dec (supervising session, 10:05Z): New Trier Township's Agency Resource Directory read in a browser: 35 listings, all agencies (non-profits, schools, counselling and senior-service providers) chosen by the township, with no add-a-listing route on the page. Verdict: drop as a listing; its Senior Services category is a referrer list, not a form. 2-1-1 Metro Chicago is the one form left: the site gets its public contact line through the new site-fix task, and the application text is prepared there. This task is done when that application is submitted."
-  },
-  {
-   "id": "ACQ-637",
-   "task": "Site fix (review pull request against main, in the next package): give the site a public contact address. Add one plain line, 'Questions or a correction? Write to evanstonseniorcareguide@gmail.com', as a mailto link, to the footer of the home page and of every guide, and to the page 'How these guides are sourced and checked'. Nothing else changes: not the tour form, not the consent text, not the privacy notice (if the privacy notice says something this line would make untrue, stop and say which sentence, do not edit it). Then prepare the 2-1-1 Metro Chicago Resource Listing Application text (ACQ-622) so the supervising session can submit it the day the line is live.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "supervisor",
-   "key": "site-contact-address-2026-12",
-   "priority": 1,
-   "evidence": "ops/research/listings-2026-12-05.md: 2-1-1 Metro Chicago's inclusion policy requires a contact email on the site, and main publishes none (no mailto on any page of 209f38e). Readers who find an error and partners who want to check who is behind the guide have no way to write. The supervising session authorises this address on the site and in the repository: it is the guide's own business address, the one every partner email is sent from. The rule that no person's name or address goes into the repository is unchanged.",
-   "expected_tour_acquisition_value": "Opens the one listing form that qualifies (a regional database that families and case managers search) and gives referrers a way to reply outside an email thread.",
-   "executor": "worker (review pull request); the supervising session merges with the package",
-   "done_when": "The line is in the footer template, the home page and the sourcing page; every suite passes and the build reproduces _dist; the pull request is in the next package; the 2-1-1 application text is in ops/proposals with a growth.json item (type form_listing, status ready).",
-   "status": "ready",
-   "found_utc": "2026-12-05T09:50Z"
   }
  ],
  "completed": [
@@ -16939,6 +16924,34 @@
    },
    "done_utc": "2026-12-05T08:40Z",
    "minutes": 7
+  },
+  {
+   "id": "ACQ-637",
+   "task": "Site fix (review pull request against main, in the next package): give the site a public contact address. Add one plain line, 'Questions or a correction? Write to evanstonseniorcareguide@gmail.com', as a mailto link, to the footer of the home page and of every guide, and to the page 'How these guides are sourced and checked'. Nothing else changes: not the tour form, not the consent text, not the privacy notice (if the privacy notice says something this line would make untrue, stop and say which sentence, do not edit it). Then prepare the 2-1-1 Metro Chicago Resource Listing Application text (ACQ-622) so the supervising session can submit it the day the line is live.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "supervisor",
+   "key": "site-contact-address-2026-12",
+   "priority": 1,
+   "evidence": "ops/research/listings-2026-12-05.md: 2-1-1 Metro Chicago's inclusion policy requires a contact email on the site, and main publishes none (no mailto on any page of 209f38e). Readers who find an error and partners who want to check who is behind the guide have no way to write. The supervising session authorises this address on the site and in the repository: it is the guide's own business address, the one every partner email is sent from. The rule that no person's name or address goes into the repository is unchanged.",
+   "expected_tour_acquisition_value": "Opens the one listing form that qualifies (a regional database that families and case managers search) and gives referrers a way to reply outside an email thread.",
+   "executor": "worker (review pull request); the supervising session merges with the package",
+   "done_when": "The line is in the footer template, the home page and the sourcing page; every suite passes and the build reproduces _dist; the pull request is in the next package; the 2-1-1 application text is in ops/proposals with a growth.json item (type form_listing, status ready).",
+   "status": "done",
+   "found_utc": "2026-12-05T09:50Z",
+   "result": "PR #192 (claude/site-contact-line, from main 396d0e0) adds 'Questions or a correction? Write to evanstonseniorcareguide@gmail.com' as a mailto link to the shared guide footer (FOOT), so every guide, /guides/ and /sourcing/ carry it. Home page left out: test.js:116 asserts 'no mailto anywhere on the page' inside the tour-form proof gate, which the worker may not touch (one decision for the package). Privacy notice: no sentence becomes untrue (it names its own deletion address). Build reproduces _dist, sitemap unchanged; test.js 768/768, check-guides 5863/0, paying_nav 375/375, direct_inquiry 29/29, all tools/test_* pass; check-mobile-nav not run (websockets missing). 2-1-1 application text in ops/proposals/listing-211-metro-chicago.md (form fields read 5 Dec; phone field required and the guide publishes none: owner's fact); growth.json item form_listing ready. PR enters the 6 Dec package (5 Dec window had closed).",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#192"
+   },
+   "sources": [
+    "https://211metrochicago.org/for-service-providers/",
+    "https://211metrochicago.org/database-application/",
+    "https://211metrochicago.org/wp-content/uploads/2026/04/211_InclusionPolicy.pdf"
+   ],
+   "lesson": "A home-page mailto is banned by test.js under the tour-form gate; site-wide contact lines fit the guide FOOT template instead.",
+   "done_utc": "2026-12-05T10:30Z",
+   "minutes": 4
   }
  ],
  "blocked": [],
@@ -16949,7 +16962,7 @@
   "picked": "none",
   "why": "Worked: checked every spare-hours route, none had work; stopped: no-worthwhile-work; resume: ACQ-600 11:00Z, monitor 14:43Z"
  },
- "last_verified_action": "ACQ-636 done 2026-12-05T08:40Z: Ported the two verified worker guides into publish batch #187 (claude/publish-batch-20261204-1: 93957e0 dental, ea3d03c hearing; RELATED entries so each is nam…",
+ "last_verified_action": "ACQ-637 done 2026-12-05T10:30Z: PR #192 (claude/site-contact-line, from main 396d0e0) adds 'Questions or a correction? Write to evanstonseniorcareguide@gmail.com' as a mailto link to the shar…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -17922,8 +17935,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScfXtqwcpwF49Fazrt",
-   "utc": "2026-12-05T10:27Z",
-   "since_utc": "2026-12-05T10:27Z"
+   "utc": "2026-12-05T10:30Z",
+   "since_utc": "2026-12-05T10:27Z",
+   "productive_min": 4,
+   "deliverables": [
+    "pr:#192"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-05T02:43Z"
@@ -23124,9 +23141,10 @@
     "open_prs": [
      182,
      184,
-     185
+     185,
+     192
     ],
-    "owner_open": 5,
+    "owner_open": 6,
     "cooldown_until_utc": "2026-12-05T17:38Z",
     "last_planned_utc": "2026-12-02T17:38Z",
     "last_plan_result": "Crawled the live site 2 Dec: sitemap 200 with 68 URLs, every page 200, every internal link (15 outside the sitemap) 200; Netlify 404s in the window were scanners (wp-admin, xmlrpc) and one /contact/ and /llms.txt probe; repository suites all pass on main + #150; check-citations with #151: only trul…"
