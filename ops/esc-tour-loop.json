@@ -16403,10 +16403,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-05T00:35Z",
-  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none (frontier F924-F929 explored, watch)",
-  "why": "Worked: Gmail check clean; 6 study questions on paid channels (F924-F929), all watch; capped Google search test designed for later; stopped: no-worthwhile-work; resume: 03:00Z monitor, 05:00Z package"
+  "utc": "2026-12-05T00:37Z",
+  "event": "Make controller: completion of cse_014eaiSbEXiH89oYhHDTjUPj",
+  "picked": "none",
+  "why": "Worked: no study opened (981 answered, 149 in 24h added 0 tasks; 21 emails and 21 posts already wait on the operator); stopped: study-saturated; resume: 03:00Z monitor and ACQ-444, 05:00Z package"
  },
  "last_verified_action": "ACQ-614 done 2026-12-04T18:17Z: Opened review PR #187 'Publish batch: 1 guides' from claude/publish-batch-20261204-1 (head afe0627, cut from main): ported parent-losing-sight-medicare-va-illi…",
  "last_stop": {
@@ -17365,14 +17365,65 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScaub5SMjX8bkxjFEM",
-   "utc": "2026-12-05T00:37Z",
-   "since_utc": "2026-12-05T00:37Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-04T15:00Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScaub5SMjX8bkxjFEM",
+    "start_utc": "2026-12-05T00:37Z",
+    "end_utc": "2026-12-05T00:37Z",
+    "launch": "completion of cse_014eaiSbEXiH89oYhHDTjUPj",
+    "outcome": "Worked: no study opened (981 answered, 149 in 24h added 0 tasks; 21 emails and 21 posts already wait on the operator); stopped: study-saturated; resume: 03:00Z monitor and ACQ-444, 05:00Z package",
+    "done": 0,
+    "changed": 0,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-05T03:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 13.6,
+    "budget_used_hours_7d": 17.8,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "study-saturated",
+    "considered": "ready 0; monitor not due (03:00Z); package window opens 05:00Z; plan cooling to 05:44Z; sweep.due empty (search-presence 05:09Z); projects and project discovery none due; fallback resting to 2026-12-06T00:35Z; frontier open 0. Gmail tour check done by the previous session 10 minutes earlier (0). Did not open six more studies: 981 frontier questions answered, 149 in 24h with 0 tasks added, 70 sessions in 24h, 0 qualified visitors on 4 Dec. More email or post drafts would add nothing: 21 ready emails and 21 ready posts wait on the operator. Owner rules: no filler work, never pad a session.",
+    "resume_when": "03:00Z monitor and ACQ-444; 05:00Z daily package cut; a new Search Console read; the operator sending the ready emails and posts; a merge of PR #183",
+    "sweep_due_left": [],
+    "sessions_24h": 71,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "learn: open questions until 6 are open (0 now), then study and apply"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbEXiH89oYhHDTjUPj",
     "start_utc": "2026-12-05T00:26Z",
@@ -22553,64 +22604,10 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSegzmGNKNarroVthLb",
-    "start_utc": "2026-12-03T16:12Z",
-    "end_utc": "2026-12-03T16:13Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: inspected the 5 outreach sends of 3 Dec 15:03-15:05Z in full (F343: clean, 7/7 tagged links land, claims on the pages, disclosure present); stopped: no-worthwhile-work; resume: monitor 17:03Z",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none (frontier F343 drop)",
-    "next": "no",
-    "wake_minutes": 30,
-    "next_due_utc": "2026-12-03T17:03Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 8.6,
-    "budget_used_hours_7d": 19.2,
-    "productive_min": 1,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "NEVER IDLE: inspect rota read; 'every outreach email sent' was past interval (5 new sends at 15:03-15:05Z after the F136 ones): opened and answered as F343, clean. Other rows within interval (I01/I05/I06/I07 3 Dec; I03 F334 timed 4 Dec 15:30Z; I02 8 Dec; monthly rows 1-2 Dec). Seven questions open (six L), timed from 4 Dec 06:00Z. Daily limits on new pages (4) and live-page improvements (3) used this Chicago day; post texts ready through 16 Dec; referrer email texts 5 ready. Search Console read of 2 Dec already recorded (skipped). Plan cooling until 18:44Z; sweeps from 18:47Z; backlog discovery resting until 22:48Z; package cut done today; ACQ-396/ACQ-484 wait on citation-host decision in t…",
-    "resume_when": "monitor 17:03Z; planner and sweeps from 18:44Z; backlog discovery 22:48Z; package cut 4 Dec 05:00Z; L questions 4 Dec 06:00Z; any new outreach send (inspect same day)",
-    "sweep_due_left": [],
-    "sessions_24h": 27,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 1,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f343"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-05T00:35Z",
+   "written_utc": "2026-12-05T00:37Z",
    "eligible_now": 1,
    "next_due": [
     {
@@ -22672,7 +22669,7 @@
    "merged_utc": "2026-12-04T09:47Z",
    "merge_sha": "209f38e60"
   },
-  "next_discovery": "Frontier list is empty after F918-F923 (one act, P-TALK-F747); the next session opens six new questions and studies. Backlog discovery due 23:31Z, monitor 03:00Z, package cut 05:00Z. Waiting on Joseph: citation hosts ACQ-513/516/517/520, PR-dependent ACQ-396/484/598.",
+  "next_discovery": "03:00Z monitor and ACQ-444; 05:00Z daily package cut; sweep search-presence 05:09Z. Studies are saturated (149 in 24h, 0 tasks); the bottleneck is the 21 ready emails and 21 ready posts waiting on the operator, and PR #183.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
