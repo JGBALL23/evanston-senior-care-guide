@@ -110,6 +110,21 @@ move-in assessment works, what happens when care needs change. A benefits
 programme that rarely leads to a move ranks below these. Never name, rank or
 recommend individual communities.
 
+**One exception to "never name" (owner, 5 Dec 2026).** Joseph's words: "Yes to
+publishing the four licensed assisted living communities. Verify everything
+against official sources, remain objective, and maintain the employment
+disclosure." So one list may name the four assisted living and shared housing
+establishments that the Illinois Department of Public Health's licensing lookup
+shows with an Evanston address (the record of that read, of 5 Dec 2026, is
+`ops/research/idph-evanston-al-2026-12.csv` on branch `ops/operator-state`).
+The list is alphabetical, gives the same official facts for each, says when
+they were read and links to the lookup. No ranking, no recommendation, no
+adjectives, no survey types or complaint counts. The employment disclosure
+stands beside the list, and Westminster Place is one row like the others: the
+state's record, nothing more. Nothing else changes: no other page names a
+community, and no nursing home, supportive living facility or community
+outside this list is named.
+
 ## Step 3 — rules of evidence
 
 This is the whole job. The library's value is that every number on it was
