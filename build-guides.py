@@ -957,6 +957,30 @@ SRC = {
                              'https://www.medicare.gov/what-medicare-covers/what-medicare-health-plans-cover'),
     "il_oib": ('Illinois GATA (CSFA 444-30-0189) \u2014 DHS/DRS Independent Living Services for Older Individuals Who are Blind',
                'https://omb.illinois.gov/public/gata/csfa/Program.aspx?csfa=189'),
+    "medicare_dental": ('Medicare.gov \u2014 Dental services',
+                        'https://www.medicare.gov/coverage/dental-services'),
+    "medicare_hearing_aids": ('Medicare.gov \u2014 Hearing aids',
+                              'https://www.medicare.gov/coverage/hearing-aids'),
+    "hfs_dental": ('Illinois HFS \u2014 Dental Program',
+                   'https://hfs.illinois.gov/medicalclients/dental.html'),
+    "hfs_adult_dental": ('Illinois HFS \u2014 Adult Dental',
+                         'https://hfs.illinois.gov/medicalclients/dental/adultdental.html'),
+    "hfs_dental_chart": ('Illinois HFS \u2014 Covered Services Comparison for Children and Adults (dental)',
+                         'https://hfs.illinois.gov/content/dam/soi/en/web/hfs/sitecollectiondocuments/covereddentalservices.pdf'),
+    "hfs_dental_faqs": ('Illinois HFS \u2014 Dental Frequently Asked Questions',
+                        'https://hfs.illinois.gov/medicalclients/dental/faqs.html'),
+    "va_dental": ('VA.gov \u2014 VA dental care',
+                  'https://www.va.gov/health-care/about-va-health-benefits/dental-care/'),
+    "medicare_hearing_exams": ('Medicare.gov \u2014 Hearing & balance exams',
+                               'https://www.medicare.gov/coverage/hearing-balance-exams'),
+    "idhhc_hearing_aids": ('Illinois Deaf and Hard of Hearing Commission \u2014 Hearing Aids Resources & Assistance Information',
+                           'https://idhhc.illinois.gov/resources/hearing-aids-resources.html'),
+    "hfs_audiology_handbook": ('Illinois HFS \u2014 Handbook for Providers of Audiology Services (issued January 11, 2019)',
+                               'https://hfs.illinois.gov/content/dam/soi/en/web/hfs/sitecollectiondocuments/e200.pdf'),
+    "va_audiology": ('VA Rehabilitation and Prosthetic Services \u2014 VHA Audiology Services',
+                     'https://www.rehab.va.gov/audiology/'),
+    "va_psas_hearing_aids": ('VA Prosthetic & Sensory Aids Service \u2014 Hearing Aids',
+                             'https://www.prosthetics.va.gov/psas/hearing_aids.asp'),
 }
 
 
@@ -14518,6 +14542,363 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "parent-dental-dentures-medicare-medicaid-illinois",
+        "bridge": ("Knowing who pays for your parent&rsquo;s teeth is a different "
+                   "question from knowing how much everyday help they now need."),
+        "reviewed": "2026-12-05",
+        "title": "Dental Care and Dentures for a Parent: Medicare, Illinois Medicaid, VA",
+        "h1": "Does Medicare or Illinois Medicaid pay for our parent's dental care and dentures?",
+        "desc": ("Original Medicare pays for dental care only in narrow medical cases. "
+                 "What Illinois Medicaid covers for adults, dentures included, and "
+                 "what the VA may pay."),
+        "intent": "does medicare cover dental dentures seniors does medicaid cover dentures illinois adults VA dental parent",
+        "answer": ("<strong>Original Medicare almost never pays for dental "
+                   "care.</strong> Medicare.gov says that in most cases Medicare "
+                   "doesn&rsquo;t cover dental services like routine cleanings, "
+                   "fillings, tooth extractions, or items like dentures and implants; "
+                   "it may cover some dental services when your parent is admitted "
+                   "as a hospital inpatient for the dental procedure itself, because "
+                   "of an underlying medical condition or the severity of the "
+                   "procedure, and certain dental services linked to the success of "
+                   "specific covered medical treatments. Some Medicare Advantage Plans "
+                   "offer dental benefits, so a parent in one should ask the plan. "
+                   "Illinois Medicaid does cover dental care for adults: the "
+                   "Department of Healthcare and Family Services&rsquo; chart lists "
+                   "a yearly oral exam and cleaning, X-rays, fillings, extractions and "
+                   "complete dentures (dentures need prior approval). A veteran may "
+                   "get some or all dental care through VA, depending on the benefits "
+                   "class VA places them in."),
+        "sources": srcs("medicare_dental", "medicare_hearing_aids",
+                        "hfs_dental", "hfs_adult_dental", "hfs_dental_chart",
+                        "hfs_dental_faqs", "va_dental"),
+        "body": [
+            ("What Original Medicare pays for, and what it does not", [
+                "<p>Medicare.gov&rsquo;s dental services page starts from the "
+                "rule: in most cases Medicare doesn&rsquo;t cover dental services "
+                "&ldquo;like routine cleanings, fillings, tooth extractions "
+                "(removals), or items like dentures and implants.&rdquo; A parent with "
+                "Original Medicare pays all costs for services Medicare does not cover, "
+                "&ldquo;including most dental services.&rdquo;</p>",
+                "<p>The page lists the narrow cases where Medicare may cover dental "
+                "care:</p>",
+                "<ul class=\"res__list\">"
+                "<li>&ldquo;Some dental services you get when you&rsquo;re admitted as "
+                "a hospital inpatient for your dental procedure, either because of "
+                "your underlying medical condition or the severity of the "
+                "procedure.&rdquo;</li>"
+                "<li>Specific inpatient or outpatient dental services directly related "
+                "to certain covered medical treatments, where the dental service is "
+                "linked to the success of the medical treatment. Its examples include "
+                "an oral exam and dental treatment before a heart valve replacement or "
+                "a bone marrow, organ or kidney transplant; a procedure such as a "
+                "tooth extraction to treat a mouth infection before cancer treatment "
+                "such as chemotherapy; treatment for a complication of head and neck "
+                "cancer treatment; and dental or oral exams and the removal of an "
+                "oral or dental infection before and while getting Medicare-covered "
+                "dialysis for End-Stage Renal Disease.</li></ul>",
+                "<p>For Part B-covered dental services, your parent pays 20% of the "
+                "Medicare-approved amount after the Part B deductible, plus a "
+                "copayment to the facility in an outpatient hospital or other facility "
+                "setting. For a Part A-covered inpatient hospital stay, Medicare.gov "
+                "gives the Part A deductible for each benefit period as $1,736 in "
+                "2026 and $1,776 in 2027. Medicare.gov adds that what your parent "
+                "owes depends on things such as other insurance they may have.</p>",
+            ]),
+            ("If your parent has a Medicare Advantage Plan", [
+                "<p>Medicare.gov says: &ldquo;Some Medicare Advantage Plans (Part C) "
+                "offer extra benefits that Original Medicare doesn&rsquo;t cover - "
+                "like vision, hearing, or dental. Contact the plan for more "
+                "information.&rdquo; Call the number on your parent&rsquo;s plan card "
+                "and ask what the plan pays for exams, cleanings, extractions and "
+                "dentures, and which dentists it uses. If your parent is choosing a "
+                "plan, free and unbiased help comparing plans is described in "
+                '<a href="/guides/illinois-senior-health-insurance-program/">who can '
+                "help your parent choose a Medicare plan for free</a>.</p>",
+            ]),
+            ("If your parent has Illinois Medicaid (a medical card)", [
+                "<p>The Department of Healthcare and Family Services (HFS) says "
+                "&ldquo;On July 1, 2014, adult dental services were restored&rdquo;. "
+                "Its chart of covered dental services marks these for adults (over "
+                "age 20):</p>",
+                "<ul class=\"res__list\">"
+                "<li>An oral exam, limited to one every 12 months, and X-rays.</li>"
+                "<li>A cleaning once every 12 months.</li>"
+                "<li>Fillings (amalgams and resins), crowns and root canals; crowns "
+                "need prior approval.</li>"
+                "<li>Extractions; surgical extractions need prior approval.</li>"
+                "<li>Deep cleaning (scaling and root planing), with prior approval, "
+                "and sedation: nitrous oxide, and general anesthesia or IV sedation "
+                "with prior approval.</li>"
+                "<li>Complete dentures (upper and lower) and denture relines, both "
+                "with prior approval. The chart marks partial dentures and bridges "
+                "for children, not for adults.</li></ul>",
+                "<p>Prior approval means the work must be approved before it is "
+                "done, so ask the dentist to get approval before your parent is "
+                "fitted for dentures.</p>",
+                "<p><strong>Finding a dentist who takes the card.</strong> HFS says "
+                "managed care members &ldquo;will need to contact the phone number on "
+                "the back on the membership card to receive help with finding a "
+                "dentist enrolled in their Managed Care Plan.&rdquo; Adults enrolled in "
+                "Medicaid but not in a managed care plan should visit DentaQuest or "
+                "call 1-888-286-2447. HFS&rsquo;s dental questions page also lists, "
+                "under helpful web sites, local health departments and federally "
+                "qualified health centers.</p>",
+                "<p>If your parent may qualify for Medicaid, "
+                '<a href="/guides/illinois-medicaid-long-term-care/">how Illinois '
+                "Medicaid pays for long-term care</a> explains the application.</p>",
+            ]),
+            ("If your parent is a veteran", [
+                "<p>VA.gov says: &ldquo;If you qualify for VA dental care benefits, "
+                "you may be able to get some or all of your dental care through "
+                "VA.&rdquo; Which care depends on factors such as military service "
+                "history and current health and living situation; VA places each "
+                "veteran in a benefits class. Among them:</p>",
+                "<ul class=\"res__list\">"
+                "<li>A service-connected dental disability or condition for which the "
+                "veteran receives compensation, being a former prisoner of war, or "
+                "service-connected disabilities rated 100% disabling, or disability "
+                "compensation at the 100% disabling rate for being unable to work "
+                "because of service-connected conditions (in both cases not on a "
+                "temporary rating): VA lists &ldquo;Any needed dental care&rdquo;.</li>"
+                "<li>A veteran who gets VA care or is scheduled for inpatient care for "
+                "a health condition, and has a dental issue that a VA dental care "
+                "provider finds is making that condition harder to treat: care for "
+                "that dental issue.</li>"
+                "<li>A veteran who currently gets inpatient care &ldquo;in a hospital, "
+                "nursing home, or other supervised homelike care setting (called "
+                "domiciliary care)&rdquo;: dental services a VA dental care provider, "
+                "working with the primary care provider, concludes are needed to "
+                "manage a health condition a doctor is currently treating.</li></ul>",
+                "<p>To use any of them, your parent must be enrolled in VA health "
+                "care: a veteran who is not yet enrolled applies first (VA&rsquo;s "
+                "online form is the 10-10EZ health care application), and one who is "
+                "already enrolled does not need to reapply. A veteran who does not "
+                "qualify may be able to buy dental insurance at a reduced cost "
+                "through the VA Dental Insurance Program (VADIP) if signed up for VA "
+                "health care. A parent who is a veteran&rsquo;s dependent and signed "
+                "up for CHAMPVA, VA&rsquo;s health insurance program for dependents "
+                "of veterans, may be able to buy it too. If your "
+                "parent is a veteran, "
+                '<a href="/guides/va-aid-and-attendance-benefit/">VA Aid and '
+                "Attendance</a> explains another VA benefit that can help pay for "
+                "care.</p>",
+            ]),
+            ("When dental problems are a sign of a bigger change", [
+                "<p>If your parent is no longer managing everyday care at home, "
+                '<a href="/guides/home-care-or-assisted-living-illinois/">home care or '
+                "assisted living</a> sets out the choices, and the "
+                '<a href="/">six-question assessment</a> can help you see which level '
+                "of care fits.</p>",
+            ]),
+            ("What this guide could not verify", [
+                "<p>The pages read for this guide do not say what a given Medicare "
+                "Advantage plan pays for dental care, what Illinois Medicaid pays a "
+                "dentist for any service, or how dental care is arranged for a "
+                "resident of an Illinois nursing home or assisted living. The HFS "
+                "chart of covered services carries no date; confirm coverage with "
+                "the dentist or your parent&rsquo;s plan before treatment.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "parent-hearing-loss-hearing-aids-illinois",
+        "bridge": ("Knowing who pays for hearing aids is a different question from "
+                   "knowing how much help your parent now needs to manage day to "
+                   "day."),
+        "reviewed": "2026-12-05",
+        "title": "Parent Losing Their Hearing: Who Pays for Hearing Aids in Illinois",
+        "h1": "Our parent is losing their hearing: does Medicare pay for hearing aids, and what help is there in Illinois?",
+        "desc": ("Medicare Part B covers some hearing tests but not hearing aids. "
+                 "What Medicare Advantage, Illinois Medicaid and the VA may pay, "
+                 "and Illinois protections."),
+        "intent": "does medicare cover hearing aids free hearing aids for seniors illinois medicaid VA parent hearing loss",
+        "answer": ("<strong>Original Medicare pays for some hearing tests, not for "
+                   "hearing aids.</strong> Medicare.gov says &ldquo;Medicare "
+                   "doesn&rsquo;t cover hearing aids or exams for fitting hearing "
+                   "aids&rdquo;, so a parent with Original Medicare pays all costs for them, while Part B "
+                   "covers diagnostic hearing and balance exams when a doctor or "
+                   "other health care provider orders them to find out whether your "
+                   "parent needs medical treatment, usually at 20% of the "
+                   "Medicare-approved amount after the Part B deductible. Some "
+                   "Medicare Advantage Plans offer hearing benefits, so a parent in "
+                   "one should ask the plan. A parent with an Illinois medical card "
+                   "may be able to get hearing aids on a doctor&rsquo;s referral, and "
+                   "a veteran enrolled in VA health care can get hearing aids from VA "
+                   "at no charge when a VA audiologist recommends them."),
+        "sources": srcs("medicare_hearing_aids", "medicare_hearing_exams",
+                        "idhhc_hearing_aids", "hfs_audiology_handbook",
+                        "va_audiology", "va_psas_hearing_aids"),
+        "body": [
+            ("What Original Medicare pays for", [
+                "<p>Medicare.gov&rsquo;s page on hearing and balance exams says "
+                "Part B (Medical Insurance) &ldquo;covers diagnostic hearing and "
+                "balance (fall risk) exams if your doctor or other health care "
+                "provider orders them to find out if you need medical "
+                "treatment.&rdquo; After your parent meets the Part B deductible, "
+                "they pay 20% of the Medicare-approved amount, and in a hospital "
+                "outpatient setting they also pay the hospital a copayment. "
+                "Medicare.gov adds that what your parent owes depends on things "
+                "such as other insurance they may have, how much the doctor charges "
+                "and whether the doctor accepts assignment.</p>",
+                "<p>Your parent does not always need an order first. The same page "
+                "says: &ldquo;You can visit an audiologist once every 12 months "
+                "without an order from your health care provider&rdquo;, but only "
+                "for &ldquo;Non-acute hearing conditions (like hearing loss that "
+                "happens over many years)&rdquo; and for diagnostic services related "
+                "to hearing loss treated with surgically implanted hearing "
+                "devices.</p>",
+            ]),
+            ("What Original Medicare does not pay for", [
+                "<p>Medicare.gov is plain about this: &ldquo;Medicare doesn&rsquo;t "
+                "cover hearing aids or exams for fitting hearing aids&rdquo;, and "
+                "a parent with Original Medicare pays all costs for services Medicare does not cover, "
+                "&ldquo;including hearing aids and exams.&rdquo; Even after a "
+                "hearing test Medicare covers, Original Medicare does not pay for "
+                "the hearing aids or for the exam to fit them.</p>",
+            ]),
+            ("If your parent has a Medicare Advantage Plan", [
+                "<p>Medicare.gov&rsquo;s hearing aids page says: &ldquo;Some "
+                "Medicare Advantage Plans (Part C) offer extra benefits that "
+                "Original Medicare doesn&rsquo;t cover - like vision, hearing, or "
+                "dental. Contact the plan for more information.&rdquo; Call the "
+                "number on your parent&rsquo;s plan card and ask whether the plan "
+                "pays toward hearing aids, which hearing aid providers it uses and "
+                "what your parent would pay. If your parent is choosing a plan, free "
+                "and unbiased help comparing plans is described in "
+                '<a href="/guides/illinois-senior-health-insurance-program/">who can '
+                "help your parent choose a Medicare plan for free</a>.</p>",
+            ]),
+            ("If your parent has Illinois Medicaid (a medical card)", [
+                "<p>The Illinois Deaf and Hard of Hearing Commission&rsquo;s hearing "
+                "aid page lists the Department of Human Services&rsquo; Application "
+                "for Benefits Eligibility (ABE), used to apply for SNAP, cash or "
+                "medical assistance based on income, and says: &ldquo;If approved in "
+                "qualifying for services/medical card, you may be eligible to "
+                "receive hearing aids upon referral from a Doctor.&rdquo; If your "
+                "parent may qualify for Medicaid, "
+                '<a href="/guides/illinois-medicaid-long-term-care/">how Illinois '
+                "Medicaid pays for long-term care</a> explains the application.</p>",
+                "<p>Illinois Medicaid&rsquo;s own rules for hearing aid providers are "
+                "in the Department of Healthcare and Family Services&rsquo; Handbook "
+                "for Providers of Audiology Services, issued January 11, 2019. It is "
+                "written for providers, not families, but it shows what to ask "
+                "for:</p>",
+                "<ul class=\"res__list\">"
+                "<li><strong>What is covered.</strong> Audiologists are authorized to "
+                "provide hearing tests, hearing aid related testing and evaluation, "
+                "counseling, fitting and the sale of the hearing aid itself, and the "
+                "handbook says &ldquo;Coverage also includes provision of hearing aid "
+                "accessories, replacement of parts, and repairs.&rdquo;</li>"
+                "<li><strong>A referral first.</strong> An audiologist who bills the "
+                "Department must have a referral in the patient&rsquo;s file from a "
+                "practitioner such as an otologist, otolaryngologist, primary care "
+                "physician, advanced practice nurse or physician assistant.</li>"
+                "<li><strong>A minimum hearing loss.</strong> The handbook sets "
+                "hearing-test thresholds that must be met before the Department pays "
+                "for a hearing aid; the audiologist will know them.</li>"
+                "<li><strong>A warranty.</strong> A hearing aid provided this way "
+                "&ldquo;must include a minimum one-year warranty at no expense to the "
+                "Department.&rdquo;</li>"
+                "<li><strong>Replacements.</strong> Replacing hearing aids within three "
+                "years of the initial or previous purchase needs the Department&rsquo;s "
+                "prior approval.</li>"
+                "<li><strong>Choice of provider.</strong> An audiologist who sells "
+                "hearing aids must tell the patient that they may obtain a hearing aid "
+                "from any enrolled provider who can supply the appropriate aid.</li>"
+                "<li><strong>Batteries in a nursing home.</strong> &ldquo;HFS covers "
+                "hearing aid batteries&rdquo;, but not for a person living in a "
+                "long-term care facility: &ldquo;It is the responsibility of the LTC "
+                "facility to provide its residents with batteries&rdquo;, because "
+                "their cost is included in what the Department pays the "
+                "facility.</li></ul>",
+                "<p>If your parent is in a HealthChoice Illinois managed care plan, "
+                "the handbook says charges are billed to that plan, so ask the plan "
+                "which hearing aid providers it uses. The handbook is dated 2019; "
+                "before relying on any of these rules, confirm them with the provider "
+                "or the plan.</p>",
+            ]),
+            ("If your parent is a veteran", [
+                "<p>VA&rsquo;s audiology service says it provides &ldquo;comprehensive "
+                "hearing healthcare, including hearing aids, to all Veterans who are "
+                "enrolled and eligible for VA care without administrative "
+                "barriers.&rdquo; Audiology &ldquo;is one of the few services that can "
+                "be scheduled directly without needing a referral from a primary care "
+                "provider or any other healthcare professional.&rdquo;</p>",
+                "<p>The steps VA gives: first register for VA health care at the "
+                "health administration or enrollment section of a VA medical center "
+                "and complete enrollment; once enrolled, schedule a hearing "
+                "evaluation at a VA Audiology and Speech Pathology Clinic by phoning "
+                "the local VA facility, through VA&rsquo;s online scheduling tool or "
+                "by secure message. The audiologist decides whether hearing aids are "
+                "needed, and VA&rsquo;s Prosthetic &amp; Sensory Aids Service says: "
+                "&ldquo;If hearing aids are recommended and fit, the hearing aids, "
+                "repairs, and future batteries will all be at no charge to you, as "
+                "long as you maintain VA eligibility for care.&rdquo; If your parent "
+                "is not yet enrolled, VA&rsquo;s hearing aids page says a veteran can "
+                "enrol online or by mail with Form 10-10EZ as well as in person, and "
+                "that the documents "
+                "usually needed at registration are a copy of the veteran&rsquo;s "
+                "DD214, a driver&rsquo;s license and health insurance information, if "
+                "available. Separately from hearing care, "
+                '<a href="/guides/va-aid-and-attendance-benefit/">VA Aid and '
+                "Attendance</a> explains another VA benefit that can help pay for "
+                "care.</p>",
+            ]),
+            ("Buying hearing aids in Illinois", [
+                "<p>The Illinois Deaf and Hard of Hearing Commission says: "
+                "&ldquo;Under the Illinois Hearing Instrument Consumer Protection Act, "
+                "hearing aid dispensers are required to be licensed and must provide "
+                "consumers with a 30-business-day trial period for hearing "
+                "aids.&rdquo; Ask for the trial terms in writing before your parent "
+                "pays. The Commission&rsquo;s table of Illinois hearing aid laws also "
+                "lists a law, in effect since January 1, 2024, that requires a "
+                "30-business-day return privilege for all hearing instruments sold "
+                "in Illinois. For more information or to file a complaint, the Commission "
+                "points to the Illinois Department of Public Health at 217-524-2396 "
+                "or 800-547-0466 (TTY).</p>",
+                "<p>The same table says that since January 1, 2025 Illinois law "
+                "requires coverage of medically necessary hearing instruments and "
+                "related services for all individuals, regardless of age, but the "
+                "Commission notes that this law &ldquo;only applies to individual or "
+                "group policies of accident and health insurance or managed care "
+                "plans&rdquo;, and that some plans may be exempt; the page does not "
+                "say that it applies to Medicare, a Medicare Advantage plan or a "
+                "Medigap policy. If your "
+                "parent still has such a policy (for example through a job), check "
+                "with the insurer; for questions about whether a plan must follow the "
+                "Illinois mandate, or if you believe coverage is being wrongly denied, "
+                "the Commission lists the Illinois Department of Insurance&rsquo;s "
+                "Consumer Assistance Hotline at 1-866-445-5364.</p>",
+                "<p>For financial help or donated hearing aids, the Commission&rsquo;s "
+                "page names the Chicago Hearing Society, which relies on donations to "
+                "provide hearing aids, and two national organisations that list "
+                "possible financial assistance programmes; its page gives the "
+                "details.</p>",
+            ]),
+            ("When hearing loss changes how your parent manages", [
+                "<p>If hearing loss is making it harder for your parent to "
+                "manage at home, "
+                '<a href="/guides/parent-living-alone-lonely-illinois/">My parent '
+                "lives alone and is lonely</a> lists Illinois help for isolated older "
+                "adults, and "
+                '<a href="/guides/home-care-or-assisted-living-illinois/">home care or '
+                "assisted living</a> sets out the choices when managing alone is no "
+                "longer working. The "
+                '<a href="/">six-question assessment</a> can help you see which level '
+                "of care fits.</p>",
+            ]),
+            ("What this guide could not verify", [
+                "<p>The pages read for this guide do not say what a given Medicare "
+                "Advantage plan pays for hearing aids, what Illinois Medicaid pays "
+                "for a hearing aid today, or anything about over-the-counter hearing "
+                "aids, so this guide says nothing about them. The Illinois Medicaid "
+                "handbook it cites was issued in 2019. The pages say who pays, not "
+                "what causes hearing loss or how it is treated: ask your "
+                "parent&rsquo;s doctor or audiologist about that.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -14793,8 +15174,12 @@ RELATED = {
         "senior-care-cost-calculator",
         "independent-living-evanston",
         "assisted-living-quote-checklist-illinois"],
+    # 5 Dec 2026 (ESCG worker ACQ-636): the dental guide, named from this
+    # guide (replacing medicare-guide-model-dementia-care, which keeps 4
+    # inbound) and from the Extra Help guide (replacing
+    # illinois-senior-health-insurance-program, which keeps 5).
     "does-medicare-pay-for-senior-care": [
-        "medicare-guide-model-dementia-care",
+        "parent-dental-dentures-medicare-medicaid-illinois",
         "medicare-durable-medical-equipment-coverage",
         "medicare-fast-appeal-hospital-rehab-discharge"],
     "illinois-supportive-living-program": [
@@ -14892,7 +15277,7 @@ RELATED = {
         "illinois-home-caregiver-background-check"],
     "medicare-extra-help-prescription-drug-costs": [
         "illinois-medicare-savings-program",
-        "illinois-senior-health-insurance-program",
+        "parent-dental-dentures-medicare-medicaid-illinois",
         "illinois-benefit-access-program"],
     "illinois-home-delivered-meals": [
         "illinois-benefit-access-program",
@@ -14908,7 +15293,7 @@ RELATED = {
         "illinois-home-delivered-meals"],
     "medicare-durable-medical-equipment-coverage": [
         "parent-losing-sight-medicare-va-illinois",
-        "medicare-home-health-care",
+        "parent-hearing-loss-hearing-aids-illinois",
         "incontinence-supplies-medicare-medicaid-illinois"],
     "va-nursing-home-and-respite-care": [
         "va-aid-and-attendance-benefit",
@@ -15094,10 +15479,14 @@ RELATED = {
     # the home-delivered meals guide (replacing the caregiver support
     # program guide, which keeps 3 inbound) and the adult day guide
     # (replacing the Community Care Program guide, which keeps 5).
+    # 5 Dec 2026 (ESCG worker ACQ-636): the hearing guide, named from this
+    # guide (replacing independent-living-evanston, which keeps 3 inbound)
+    # and from the equipment guide (replacing medicare-home-health-care,
+    # which keeps 3).
     "parent-living-alone-lonely-illinois": [
         "illinois-home-delivered-meals",
         "adult-day-care-medicare-illinois-va",
-        "independent-living-evanston"],
+        "parent-hearing-loss-hearing-aids-illinois"],
     # 4 Dec 2026 (ESCG worker ACQ-614): the parent-losing-sight guide, named
     # from the equipment guide (replacing does-medicare-pay-for-senior-care,
     # which keeps 5 inbound) and the falls guide (replacing
@@ -15106,6 +15495,14 @@ RELATED = {
         "medicare-durable-medical-equipment-coverage",
         "va-aid-and-attendance-benefit",
         "parent-keeps-falling-at-home-illinois"],
+    "parent-dental-dentures-medicare-medicaid-illinois": [
+        "illinois-senior-health-insurance-program",
+        "illinois-medicaid-long-term-care",
+        "va-aid-and-attendance-benefit"],
+    "parent-hearing-loss-hearing-aids-illinois": [
+        "illinois-senior-health-insurance-program",
+        "parent-living-alone-lonely-illinois",
+        "va-aid-and-attendance-benefit"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -15828,6 +16225,16 @@ CARDS = {
         "Our parent is losing their sight: what does Medicare pay for?",
         "Eye exams and treatment Part B covers, glasses it does not, VA "
         "low-vision rehabilitation at Hines, and Illinois help for 55+."),
+    "parent-dental-dentures-medicare-medicaid-illinois": (
+        "Medicare",
+        "Does Medicare or Illinois Medicaid pay for dental care and dentures?",
+        "What Original Medicare covers (very little), Illinois Medicaid's adult "
+        "dental services, dentures included, and VA dental classes."),
+    "parent-hearing-loss-hearing-aids-illinois": (
+        "Medicare",
+        "Our parent is losing their hearing: who pays for hearing aids?",
+        "Hearing tests Part B covers, hearing aids it does not, Illinois "
+        "Medicaid and VA hearing aids, and Illinois's 30-business-day trial."),
 }
 
 
