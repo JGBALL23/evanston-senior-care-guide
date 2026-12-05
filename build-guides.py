@@ -178,6 +178,8 @@ SRC = {
                'https://hfs.illinois.gov/medicalproviders/notices/notice.prn251126a.html'),
     "hfs_slp_rates": ('Illinois HFS — Supportive Living reimbursement',
                       'https://hfs.illinois.gov/medicalproviders/medicaidreimbursement/supportivelivinging.html'),
+    "idph_llcs_lookup": ('Illinois Department of Public Health \u2014 Facility Lookup (Assisted Living/Shared Housing Establishment), read 5 Dec 2026',
+                         'https://llcs.dph.illinois.gov/s/facility-lookup'),
     "idph_al_div": ('Illinois Department of Public Health \u2014 Assisted Living',
                     'https://dph.illinois.gov/topics-services/health-care-regulation/assisted-living.html'),
     # 2026-11-06, the independent-living guide's Evanston section. Each page
@@ -981,6 +983,31 @@ SRC = {
                      'https://www.rehab.va.gov/audiology/'),
     "va_psas_hearing_aids": ('VA Prosthetic & Sensory Aids Service \u2014 Hearing Aids',
                              'https://www.prosthetics.va.gov/psas/hearing_aids.asp'),
+    "cms_dme_ncd": ('CMS — National Coverage Determination: Durable Medical '
+                    'Equipment Reference List (NCD 280.1)',
+                    'https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?'
+                    'ncdid=190&ncdver=2&keyword=DME&keywordType=all&areaId=all&'
+                    'docType=NCD&contractOption=all&sortBy=relevance&bc=1'),
+    "mln_not_covered": ('Medicare Learning Network (CMS) — Items & Services Not '
+                        'Covered Under Medicare (MLN906765, September 2025)',
+                        'https://www.cms.gov/files/document/mln906765-items-services-not-covered-under-medicare.pdf'),
+    "cms_ssbci_2019": ('CMS — Implementing Supplemental Benefits for Chronically '
+                       'Ill Enrollees (memo, 24 April 2019)',
+                       'https://www.cms.gov/medicare/health-plans/healthplansgeninfo/'
+                       'downloads/supplemental_benefits_chronically_ill_hpms_042419.pdf'),
+    "cms_ma_cy2025_fs": ('CMS — Contract Year 2025 Medicare Advantage and Part D '
+                         'Final Rule (fact sheet)',
+                         'https://www.cms.gov/newsroom/fact-sheets/contract-year-2025-medicare-advantage-part-d-final-rule-cms-4205-f'),
+    "va_hisa_directive": ('VA — VHA Directive 1173.14(2): Home Improvements and '
+                          'Structural Alterations (HISA) Program (26 December 2017, '
+                          'amended 16 November 2025)',
+                          'https://www.va.gov/vhapublications/ViewPublication.asp?pub_ID=5739'),
+    "va_hisa_fayetteville": ('VA Fayetteville Coastal Health Care — Home '
+                             'Improvements/Structural Alterations (HISA)',
+                             'https://www.va.gov/fayetteville-coastal-health-care/programs/home-improvementsstructural-alterations-hisa/'),
+    "va_form_10_0103": ('VA — About VA Form 10-0103 (Application for Assistance in '
+                        'Acquiring Home Improvements and Structural Alterations)',
+                        'https://www.va.gov/find-forms/about-form-10-0103/'),
 }
 
 
@@ -14899,6 +14926,300 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "home-modifications-stair-lift-ramp-illinois",
+        "bridge": ("Paying for a ramp or a grab bar is a different question from "
+                   "knowing whether your parent can safely go on living at home at "
+                   "all."),
+        "reviewed": "2026-12-05",
+        "title": "Stair Lifts, Grab Bars and Ramps: Home Modifications in Illinois",
+        "h1": ("Does Medicare pay for a stair lift, grab bars or a ramp, and who "
+               "else helps pay for home changes in Illinois?"),
+        "desc": ("Medicare&rsquo;s own rules on grab bars and stairway lifts, when a "
+                 "Medicare Advantage plan may cover a home modification, and what "
+                 "the VA&rsquo;s HISA grant pays a veteran."),
+        "intent": "does medicare cover a stair lift / grab bars / ramp — home modifications Illinois",
+        "answer": ("<strong>Original Medicare&rsquo;s national equipment list denies "
+                   "grab bars and a stairway lift, and this guide found no Medicare "
+                   "coverage decision for a ramp.</strong> CMS&rsquo;s national coverage list for "
+                   "durable medical equipment gives grab bars this decision: "
+                   "&ldquo;Deny - self-help device; not primarily medical in nature "
+                   "(§1861(n) of the Act).&rdquo; A stairway lift gets the same "
+                   "decision CMS gives a home elevator: &ldquo;Deny - convenience "
+                   "item; not primarily medical in nature (§1861(n) of the "
+                   "Act).&rdquo; Some Medicare Advantage plans may cover a permanent "
+                   "ramp or a widened doorway as an extra benefit for an enrollee "
+                   "with a serious chronic condition, but it is the plan&rsquo;s "
+                   "choice, not a guarantee. A veteran may be able to use the "
+                   "VA&rsquo;s HISA grant for a ramp, though VA funds a stair lift a "
+                   "different way. In Illinois, the Department on Aging directs "
+                   "families asking about home modifications to their local Area "
+                   "Agency on Aging and the Senior HelpLine at 1-800-252-8966."),
+        "sources": srcs("cms_dme_ncd", "mln_not_covered", "cms_ssbci_2019",
+                        "cms_ma_cy2025_fs", "va_hisa_directive",
+                        "va_hisa_fayetteville", "va_form_10_0103",
+                        "idoa_state_federal_book", "idoa_ccp", "idoa_inhome"),
+        "body": [
+            ("What Medicare&rsquo;s own rules say about grab bars, stair lifts and ramps", [
+                "<p>Medicare&rsquo;s general rule for durable medical equipment "
+                "(DME) is about treatment, not convenience. CMS&rsquo;s own "
+                "booklet on what Medicare does not cover explains: &ldquo;We "
+                "don't cover personal comfort items because these items don't "
+                "meaningfully contribute to treating a patient's illness, injury, "
+                "or the functioning of a malformed body member.&rdquo;</p>",
+                "<p>Applying that standard, CMS&rsquo;s national Durable Medical "
+                "Equipment Reference List gives two specific decisions that cover "
+                "two of the three things families ask about. For grab bars: "
+                "&ldquo;Deny - self-help device; not primarily medical in nature "
+                "(§1861(n) of the Act).&rdquo; For a stairway elevator, the "
+                "list points to its entry for Elevators and gives it the same "
+                "decision: &ldquo;Deny - convenience item; not primarily medical "
+                "in nature (§1861(n) of the Act).&rdquo;</p>",
+                "<p>The same reference list has no separate entry for a ramp. This "
+                "guide could not find a national Medicare coverage decision that "
+                "names a ramp specifically, so we are not publishing one. A "
+                "ramp is a structural change to the house rather than equipment "
+                "that itself treats an illness, which is the same reasoning "
+                "behind the grab-bar and elevator denials above &mdash; but if a "
+                "DME supplier tells your parent a ramp is covered, ask for that "
+                "in writing before you rely on it. See our "
+                '<a href="/guides/medicare-durable-medical-equipment-coverage/">'
+                "guide to what Medicare does pay for at home</a> for the "
+                "equipment it does cover, such as a wheelchair, walker or "
+                "hospital bed.</p>",
+            ]),
+            ("A Medicare Advantage plan may cover a home modification, but only for some enrollees", [
+                "<p>Since the Bipartisan Budget Act of 2018, CMS has let Medicare "
+                "Advantage (MA) plans offer what it calls Special Supplemental "
+                "Benefits for the Chronically Ill (SSBCI). CMS&rsquo;s 2019 memo to "
+                "MA plans lists &ldquo;Structural Home Modifications&rdquo; among "
+                "the examples: &ldquo;Structural modifications to the home that "
+                "may assist in the chronically ill enrollee&rsquo;s overall "
+                "function, health, or mobility are permitted if those items and "
+                "services have a reasonable expectation of improving or "
+                "maintaining the health or overall function of the chronically "
+                "ill enrollee (e.g., widening of hallways or doorways, permanent "
+                "mobility ramps, easy use doorknobs and faucets).&rdquo;</p>",
+                "<p>Two things narrow this. First, it is only for an enrollee who "
+                "meets CMS&rsquo;s three-part definition of &ldquo;chronically "
+                "ill&rdquo;: one or more comorbid, medically complex chronic "
+                "conditions that are life-threatening or significantly limit "
+                "health or function; a high risk of hospitalization or other "
+                "adverse health outcomes; and a need for intensive care "
+                "coordination. Second, SSBCI is optional for a plan to offer at "
+                "all, and CMS&rsquo;s 2025 Medicare Advantage final rule added a "
+                "requirement that plans back these benefits with supporting "
+                "research before offering them, and tightened the marketing "
+                "rules so a plan cannot make SSBCI sound available to every "
+                "member.</p>",
+                "<p>There is no public list of which Illinois plans offer this "
+                "benefit, and this guide did not find one. The only way to know "
+                "is to ask your parent&rsquo;s own Medicare Advantage plan, or "
+                "check its Evidence of Coverage, whether it offers a home "
+                "modification benefit and what counts as chronically ill for its "
+                "purposes.</p>",
+            ]),
+            ("If your parent is a veteran: the VA&rsquo;s HISA grant pays for some changes, but not a stair lift", [
+                "<p>VA&rsquo;s Home Improvements and Structural Alterations (HISA) "
+                "program is a lifetime grant for medically necessary changes to a "
+                "veteran&rsquo;s primary home. The national VHA directive governing "
+                "it describes the benefit, in a numbered list, as being for "
+                "improvements or alterations to the primary residence that: "
+                "&ldquo;Are necessary for the continuation of the provision of "
+                "home health treatment of the beneficiary&rsquo;s disability; "
+                "and/or&rdquo; &ldquo;Provide the beneficiary with access to the "
+                "home or to an essential lavatory and sanitary facility.&rdquo; "
+                "Elsewhere the directive says the home improvement or structural "
+                "alterations project must &ldquo;originate from a medical "
+                "prescription.&rdquo; A veteran "
+                "eligible for VA medical services, or a servicemember being "
+                "medically discharged for a permanent service-connected "
+                "disability, can qualify.</p>",
+                "<p>A VA medical center&rsquo;s page on the benefit gives the "
+                "current lifetime amounts: up to $6,800 for a service-connected "
+                "disability, or for a non-service-connected disability if the "
+                "veteran has a service-connected rating of at least 50 percent "
+                "(&ldquo;no combining or combination of disability percentages is "
+                "allowed&rdquo;), and up to $2,000 for a disability that does not "
+                "meet that standard.</p>",
+                "<p>The national directive&rsquo;s own examples of what HISA covers "
+                "include permanent ramps to enter or exit the residence, widening "
+                "doorways for wheelchair access, roll-in or barrier-free showers, "
+                "lowering kitchen or bathroom counters, and handrails. Its list of "
+                "what HISA does <em>not</em> cover is just as specific, and it "
+                "answers the stair-lift question directly: medical equipment for "
+                "home use, including &ldquo;powered mobile floor based lifts, "
+                "overhead ceiling lift that does not require structural "
+                "alterations, stair glides, and room air conditioning&hellip; "
+                "porch lifts and modular / portable ramps&rdquo; is excluded from "
+                "HISA and &ldquo;should be purchased using the Prosthetic "
+                "Service&rsquo;s specific purpose funds and not HISA.&rdquo; In "
+                "plain terms: a stair lift is not a HISA home modification &mdash; "
+                "it is equipment, and a veteran asks the VA Prosthetic and Sensory "
+                "Aids Service about funding it that way instead. The directive "
+                "also excludes elevators, spa and hot-tub installations, exterior "
+                "decking, new construction, home security systems, and routine "
+                "maintenance such as replacing a roof or furnace.</p>",
+                "<p>To start, ask your parent&rsquo;s VA primary care provider for "
+                "the prescription a HISA request needs, and contact the local "
+                "Prosthetic and Sensory Aids Service, which handles VA Form "
+                "10-0103 (&ldquo;Veterans Application for Assistance in Acquiring "
+                "Home Improvements and Structural Alterations&rdquo;) and can say "
+                "how much of the lifetime benefit is left. The directive notes "
+                "that HISA is complementary to larger, separate VA housing grants "
+                "&mdash; Specially Adapted Housing, Special Housing Adaptation and "
+                "Temporary Residence Adaptation &mdash; for veterans with more "
+                "serious service-connected disabilities; this guide did not "
+                "research those grants&rsquo; current amounts, so ask the VA "
+                "directly if your parent&rsquo;s disability may qualify. See our "
+                '<a href="/guides/va-aid-and-attendance-benefit/">guide to VA Aid '
+                "and Attendance</a> for a different VA benefit that can help pay "
+                "for care rather than home changes.</p>",
+            ]),
+            ("Where to ask in Illinois", [
+                "<p>The Illinois Department on Aging&rsquo;s own guide to state and "
+                "federal programs for older adults names &ldquo;Home Modification "
+                "and Repair&rdquo; as its own category of help for a family trying "
+                "to stay at home, separate from paid in-home care: &ldquo;Home "
+                "modifications may include structural changes, such as adding a "
+                "wheelchair ramp, widening doors or reinforcing a bathroom wall to "
+                "safely install grab bars by a bathtub or commode.&rdquo; For "
+                "programs that may be available in your area, the same page "
+                "says: &ldquo;contact your Area Agency on Aging&hellip; You may "
+                "also contact the Illinois Department on Aging Senior HelpLine at "
+                "1-800-252-8966; 711 (TRS), e-mail: aging.ilsenior@illinois.gov.&rdquo; "
+                "It does not name one statewide program or a dollar limit, so this "
+                "guide is not publishing either &mdash; your Area Agency on Aging "
+                "can say what is actually available near Evanston.</p>",
+                "<p>One thing worth knowing before you call: this is a separate "
+                "track from the Community Care Program (CCP), the "
+                "Department on Aging&rsquo;s main paid in-home-services program "
+                "for people 60 and older. Illinois Department on Aging pages "
+                "describing CCP and its in-home services do not list a home or "
+                "environmental modification among them; the department&rsquo;s "
+                "page on in-home care lists &ldquo;environmental modification&rdquo; "
+                "only as a service for people under 60 with a severe disability, "
+                "not as part of CCP. So if your parent is 60 or older and already "
+                "working with a CCP case coordinator, a ramp or grab bars still "
+                "goes through the Area Agency on Aging&rsquo;s Home Modification "
+                "and Repair contact, not through the CCP care plan. See our "
+                '<a href="/guides/illinois-community-care-program/">guide to the '
+                "Community Care Program</a> for what CCP does cover.</p>",
+            ]),
+            ("When a modification is not enough", [
+                "<p>A ramp or a grab bar can keep a parent safely at home through "
+                "one kind of risk. If falls, confusion or care needs keep growing "
+                "despite the changes, "
+                '<a href="/guides/parent-keeps-falling-at-home-illinois/">what to '
+                "do when a parent keeps falling</a> and "
+                '<a href="/guides/home-care-or-assisted-living-illinois/">home '
+                "care or assisted living</a> cover the next decisions.</p>",
+                "<p>If you are not sure whether home is still the right fit, the "
+                'free <a href="/">six-question assessment</a> on this site asks '
+                "no name, no email and no phone number, and your answers never "
+                "leave your device.</p>",
+            ]),
+            ("What this guide could not verify", [
+                "<p>No source we read states a national Medicare decision on "
+                "ramps specifically, so this guide does not publish one either "
+                "way. The VA medical center page that gives the current $6,800 "
+                "and $2,000 HISA limits carries no effective date, and the "
+                "national VHA directive sets the limit by regulation rather than "
+                "stating a figure itself; confirm the current amount with the "
+                "local Prosthetic and Sensory Aids Service before relying on it. "
+                "We also could not find a single statewide Illinois grant program "
+                "with a published dollar limit for home modifications &mdash; "
+                "Department on Aging materials point families to their Area "
+                "Agency on Aging rather than naming one, and whether a given "
+                "Medicare Advantage plan sold in Cook County offers a structural "
+                "home-modification benefit is something only that plan&rsquo;s own "
+                "documents can answer.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "licensed-assisted-living-evanston-idph-list",
+        "reviewed": "2026-12-05",
+        "bridge": ("A license tells you a community may operate. It cannot tell you "
+                   "whether its level of care is the one your parent needs."),
+        "title": "Licensed Assisted Living in Evanston, IL: The State's List",
+        "h1": "Which assisted living establishments does Illinois license in Evanston?",
+        "desc": ("The four assisted living and shared housing establishments "
+                 "IDPH's licensing lookup lists in Evanston, read 5 Dec 2026, with "
+                 "the same official facts for each."),
+        "intent": "assisted living evanston il list / licensed assisted living evanston",
+        "answer": ("<strong>Four.</strong> On 5 December 2026 the Illinois Department "
+                   "of Public Health&rsquo;s licensing lookup listed four Assisted "
+                   "Living/Shared Housing Establishments with an Evanston address: "
+                   "Highlands at Westminster Place, Mather Evanston (The), Three Crowns "
+                   "Park and Trulee Evanston. They are listed below in alphabetical "
+                   "order with the same facts from the state&rsquo;s record for each. "
+                   "This page does not rank, rate or recommend any of them, and the "
+                   "lookup itself is always the current record."),
+        "sources": srcs("idph_al_div", "idph_llcs_lookup", "idph_alz_plan", "hfs_slf"),
+        "body": [
+            ("The four establishments on the state&rsquo;s record", [
+                "<p>Read from IDPH&rsquo;s Facility Lookup, facility type Assisted "
+                "Living/Shared Housing Establishment, on 5 December 2026. Alphabetical "
+                "by the name on the record. Each row gives the same fields.</p>",
+                "<ul class=\"res__list\">"
+                + '<li><strong>Highlands at Westminster Place</strong> (the author of this guide works at Westminster Place; see the note below the list)<br>3131 Simpson Street, Evanston, IL 60201<br>Licensee on the record: Presbyterian Homes<br>License expires: April 9, 2027<br>Units on the record: 85 permanent<br>Alzheimer&rsquo;s Special Care Program on the record: No<br>Most recent annual licensure survey: June 5, 2025</li><li><strong>Mather Evanston (The)</strong><br>425 Davis St, Evanston, IL 60201<br>Licensee on the record: The Mather Evanston<br>License expires: July 21, 2027<br>Units on the record: 10 permanent; 12 Alzheimer&rsquo;s<br>Alzheimer&rsquo;s Special Care Program on the record: Yes<br>Most recent annual licensure survey: July 28, 2026</li><li><strong>Three Crowns Park</strong><br>2323 McDaniel, Evanston, IL 60201<br>Licensee on the record: Three Crowns Park<br>License expires: March 10, 2027<br>Units on the record: 18 Alzheimer&rsquo;s<br>Alzheimer&rsquo;s Special Care Program on the record: Yes<br>Most recent annual licensure survey: April 7, 2026</li><li><strong>Trulee Evanston</strong><br>1815 Norwood Court, Evanston, IL 60201<br>Licensee on the record: Evanston Opco 1 LLC<br>License expires: February 28, 2027<br>Units on the record: 0 permanent; 127 floating; 33 Alzheimer&rsquo;s; 0 independent<br>Alzheimer&rsquo;s Special Care Program on the record: Yes<br>Most recent annual licensure survey: February 4, 2026</li>' +
+                "</ul>",
+                "<p><strong>A note on Westminster Place.</strong> This guide is "
+                "independently developed by an employee of Westminster Place. It is "
+                "not an official Westminster Place website, and I receive no "
+                "referral fees from Westminster Place. Highlands at Westminster Place "
+                "is listed here like the others: the state&rsquo;s record, nothing "
+                "more.</p>",
+            ]),
+            ("What the record shows, and what it does not", [
+                "<p>The units line uses the field names on IDPH&rsquo;s record "
+                "(permanent, floating, Alzheimer&rsquo;s and independent units) and "
+                "the numbers as the record gives them; where the record leaves a "
+                "field empty, it is left out here. This guide could not find an "
+                "explanation of those field names on IDPH&rsquo;s pages, so it does "
+                "not interpret them: ask the community what its units mean for your "
+                "parent.</p>",
+                "<p>The lookup has one facility type for assisted living and shared "
+                "housing, and these records do not say which of the two an "
+                "establishment is. Memory care is not a separate license: the record "
+                "says whether an establishment has an Alzheimer&rsquo;s Special Care "
+                "Program. For what Illinois requires of dementia care in assisted "
+                "living, see "
+                '<a href="/guides/illinois-memory-care-assisted-living/">memory care '
+                "in Illinois assisted living</a>.</p>",
+                "<p>Who pays: IDPH&rsquo;s Alzheimer&rsquo;s plan says of this "
+                "licensing program: &ldquo;This is a state licensure program with no "
+                "federal oversight, as the residents in both assisted living and memory "
+                "care areas are private pay through an establishment contract.&rdquo; "
+                "Illinois Medicaid&rsquo;s route to assisted-living-style care is a "
+                "separate program, the "
+                '<a href="/guides/illinois-supportive-living-program/">Supportive '
+                "Living Program</a>.</p>",
+                "<p>IDPH says it began licensing these establishments in July 2002 and "
+                "that all establishments are required to submit an annual renewal "
+                "application. A license date can change after this page was read, "
+                "so check the lookup before you rely on one.</p>",
+            ]),
+            ("How to read each record yourself", [
+                "<p>Open IDPH&rsquo;s "
+                '<a href="https://llcs.dph.illinois.gov/s/facility-lookup">Facility '
+                "Lookup</a>, choose the facility type Assisted Living/Shared Housing "
+                "Establishment, and open the establishment&rsquo;s record: it has tabs "
+                "for the facility, its license and its surveys, where the survey "
+                "reports are. For how to read what the state found, see "
+                '<a href="/guides/check-illinois-inspection-records/">how to check an '
+                "Illinois care community&rsquo;s inspection record</a>, and if "
+                "something goes wrong after a move, "
+                '<a href="/guides/illinois-care-facility-complaint/">how to report a '
+                "problem at an Illinois care facility</a>.</p>",
+                "<p>Prices are not on the state&rsquo;s record and are not on this "
+                "page. For what assisted living costs in this area, see "
+                '<a href="/guides/assisted-living-cost-illinois/">what assisted '
+                "living costs in Evanston and Illinois</a>.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -15170,10 +15491,13 @@ RELATED = {
         "illinois-nursing-home-responsible-party"],
     # 2026-11-30: the care cost calculator replaces the Medicare guide here
     # (the Medicare guide is still named from other guides).
+    # 5 Dec 2026 (ESCG worker ACQ-444): the state's list of licensed
+    # Evanston establishments replaces the quote checklist here (the
+    # checklist keeps 5 inbound).
     "assisted-living-cost-illinois": [
         "senior-care-cost-calculator",
         "independent-living-evanston",
-        "assisted-living-quote-checklist-illinois"],
+        "licensed-assisted-living-evanston-idph-list"],
     # 5 Dec 2026 (ESCG worker ACQ-636): the dental guide, named from this
     # guide (replacing medicare-guide-model-dementia-care, which keeps 4
     # inbound) and from the Extra Help guide (replacing
@@ -15191,7 +15515,10 @@ RELATED = {
         "illinois-assisted-living-involuntary-move-out",
         # 2026-12-03 (ESCG worker, ACQ-393): the move-in steps guide replaces
         # the memory care guide here (memory care keeps 5 inbound).
-        "how-long-to-move-into-assisted-living-illinois"],
+        # 5 Dec 2026 (ESCG worker ACQ-444): the state's list of licensed
+        # Evanston establishments replaces the move-in steps guide here (that
+        # guide keeps 2 inbound).
+        "licensed-assisted-living-evanston-idph-list"],
     "levels-of-senior-care-explained": [
         "independent-living-evanston",
         # 2026-12-03 (ESCG worker, ACQ-393): the move-in steps guide replaces
@@ -15359,7 +15686,7 @@ RELATED = {
     # guide here (still named from other guides).
     "home-care-or-assisted-living-illinois": [
         "adult-day-care-medicare-illinois-va",
-        "illinois-community-care-program",
+        "home-modifications-stair-lift-ramp-illinois",
         "senior-care-cost-calculator"],
     "moving-parent-to-illinois-from-another-state": [
         "illinois-medicaid-long-term-care",
@@ -15369,8 +15696,12 @@ RELATED = {
         "parent-with-dementia-wandering-missing-illinois",
         "illinois-memory-care-assisted-living",
         "medicare-hospice-benefit-explained"],
+    # 5 Dec 2026 (ESCG worker ACQ-645): the home-modifications guide, named
+    # from this guide (replacing medicare-home-health-care, which keeps 2
+    # inbound) and from home-care-or-assisted-living-illinois (replacing
+    # illinois-community-care-program, which keeps 4).
     "parent-keeps-falling-at-home-illinois": [
-        "medicare-home-health-care",
+        "home-modifications-stair-lift-ramp-illinois",
         "parent-losing-sight-medicare-va-illinois",
         "rehab-hospital-or-nursing-home-rehab-medicare"],
     "illinois-nursing-home-bed-hold-hospitalization": [
@@ -15503,6 +15834,14 @@ RELATED = {
         "illinois-senior-health-insurance-program",
         "parent-living-alone-lonely-illinois",
         "va-aid-and-attendance-benefit"],
+    "home-modifications-stair-lift-ramp-illinois": [
+        "medicare-durable-medical-equipment-coverage",
+        "parent-keeps-falling-at-home-illinois",
+        "illinois-community-care-program"],
+    "licensed-assisted-living-evanston-idph-list": [
+        "check-illinois-inspection-records",
+        "illinois-memory-care-assisted-living",
+        "assisted-living-cost-illinois"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -16235,6 +16574,17 @@ CARDS = {
         "Our parent is losing their hearing: who pays for hearing aids?",
         "Hearing tests Part B covers, hearing aids it does not, Illinois "
         "Medicaid and VA hearing aids, and Illinois's 30-business-day trial."),
+    "home-modifications-stair-lift-ramp-illinois": (
+        "Staying at home",
+        "Who pays for a stair lift, grab bars or a ramp?",
+        "Medicare's own rules say no to grab bars and stair lifts. What a Medicare Advantage "
+        "plan may cover, what the VA's HISA grant pays, and where to ask in "
+        "Illinois."),
+    "licensed-assisted-living-evanston-idph-list": (
+        "Checking a community",
+        "Which assisted living is licensed in Evanston?",
+        "The four establishments IDPH's licensing lookup lists in Evanston, "
+        "alphabetical, with the same official facts for each."),
 }
 
 
