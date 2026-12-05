@@ -1310,9 +1310,9 @@ GUIDES = [
                "care; it does not decide it."),
         "title": "Does Medicare Pay for Assisted Living or a Nursing Home in Illinois?",
         "h1": "Does Medicare pay for assisted living or nursing home care in Illinois?",
-        "desc": ("Medicare pays $0 toward assisted living in Illinois, but Illinois "
-                 "Medicaid's Supportive Living Program can pay for care. Nursing "
-                 "home costs, 2026."),
+        "desc": ("Medicare pays $0 toward assisted living in Illinois. On Medicaid, "
+                 "the state's Supportive Living Program can pay for care, not room and "
+                 "board. Nursing homes too."),
         "intent": "coverage question",
         "answer": ("<strong>Medicare pays $0 toward assisted living</strong>, and it "
                    "does not pay for <strong>long-term custodial</strong> nursing home "
@@ -1325,15 +1325,21 @@ GUIDES = [
                    "cost <strong>" + F["snf_coins"] + " each day</strong> in 2026, and "
                    "from day 101 you pay everything. A Medicare Advantage plan may charge "
                    "a copayment during the first 20 days, so check with the plan. "
-                   "<strong>In Illinois</strong>, when Medicare does not pay, Illinois "
-                   "Medicaid&rsquo;s <a href=\"/guides/illinois-supportive-living-program/\">"
-                   "Supportive Living Program</a> does pay for care in approved "
-                   "settings, and <a href=\"/guides/illinois-medicaid-long-term-care/\">"
-                   "Illinois Medicaid</a> can pay for long-term nursing home care."),
+                   "<strong>In Illinois</strong>, for a parent who qualifies for Illinois "
+                   "Medicaid, the <a href=\"/guides/illinois-supportive-living-program/\">"
+                   "Supportive Living Program</a> can pay for care in a certified "
+                   "supportive living facility for someone 65 or older (or 22 to 64 with "
+                   "a physical disability) who would otherwise need nursing facility care, "
+                   "though the resident still pays a monthly room and board charge and "
+                   "usually a share of the cost of care from their income; and "
+                   "<a href=\"/guides/illinois-medicaid-long-term-care/\">Illinois "
+                   "Medicaid</a> may pay for long-term nursing home care for a parent who "
+                   "applies through the Department of Human Services, gets a needs "
+                   "screening and meets its eligibility rules."),
         "sources": srcs("mcosts", "msnf", "jimmo", "mltc", "mstatus", "mstatusfast",
                         "mjoin", "msep", "mpartb", "mparta", "mpartd", "medigap_how", "mhha",
                         "mhospice", "mcaregiver_training", "m_and_you_2027", "cms_guide_faq", "medicare_cog", "mcompare_ma", "mpace", "hfs_slf",
-                        "cms_bp7_hh", "hfs_pace_zip"),
+                        "cms_bp7_hh", "hfs_pace_zip", "hfs_ltc_clients"),
         "body": [
             ("Skilled care or custodial care: the line that decides whether Medicare pays", [
                 "<p>Medicare divides care into <em>skilled</em> and <em>custodial</em>, "
@@ -4348,9 +4354,9 @@ GUIDES = [
         "listed": "2026-11-17",
         "title": "Illinois Medicaid 5-Year Look-Back and Penalty Period, Explained",
         "h1": "Will giving money away affect my parent&rsquo;s Illinois Medicaid eligibility?",
-        "desc": ("Illinois Medicaid reviews five years of gifts and below-value sales "
-                 "before paying for care. What starts a penalty period, what does "
-                 "not, and when it begins."),
+        "desc": ("Illinois Medicaid reviews 5 years of gifts and below-value sales "
+                 "before paying for nursing home, Supportive Living or in-home waiver "
+                 "care. What sets a penalty."),
         "intent": "worry / paying for care",
         "answer": ("<strong>It can.</strong> Illinois HFS reviews the "
                    "<strong>60 months (five years)</strong> before your parent "
