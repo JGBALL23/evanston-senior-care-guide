@@ -71,3 +71,22 @@ Corrections verified
 
 Reader: agent in cse_014eaiSfFZqEGBSkmHRVzCYN
 Corrections verified: 2026-12-05, agent in cse_014eaiSfFZqEGBSkmHRVzCYN
+
+## IDPH re-read 2026-12-05: rows confirmed
+
+Second browser read by the supervising session, 5 Dec 2026 about 21:56-22:00 UTC, IDPH Facility Lookup (llcs.dph.illinois.gov/s/facility-lookup) in the owner's Chrome. Each record was opened from the name box and read tab by tab (Facility Information, Surveys, License Information), independently of the first read of the same day. No corrections.
+
+- Highlands at Westminster Place: status Active; type Assisted Living/Shared Housing Establishment; 3131 Simpson Street, Evanston, Illinois 60201; licensee PRESBYTERIAN HOMES; license 04/10/2026 to 04/09/2027; permanent units 85, the other three unit fields empty; Alzheimer's Special Care Program No; newest survey of type Annual Licensure Only: 06/05/2025. Page row: confirmed.
+- Mather Evanston (The): Active; same type; 425 Davis St, Evanston, Illinois 60201; licensee THE MATHER EVANSTON; license 07/22/2026 to 07/21/2027; permanent units 10, Alzheimer's units 12, floating and independent empty; program Yes; newest Annual Licensure Only survey 07/28/2026. Page row: confirmed. (The name box also offers "MATHER EVANSTON,THE", a different record; the page uses the right one.)
+- Three Crowns Park: Active; same type; 2323 McDaniel, Evanston, Illinois 60201; licensee THREE CROWNS PARK; license 03/11/2026 to 03/10/2027; Alzheimer's units 18, the other three unit fields empty; program Yes; newest Annual Licensure Only survey 04/07/2026. Page row: confirmed.
+- Trulee Evanston: the Active record; same type; 1815 Norwood Court, Evanston, Illinois 60201; licensee Evanston Opco 1 LLC; license 11/01/2026 to 02/28/2027; units 0 permanent, 127 floating, 33 Alzheimer's, 0 independent; program Yes. The survey with exit date 02/04/2026 carries three types on the record, one of them "Annual Lic. Only  Annual Licensure Only Survey", and no later survey has that type: the page's date stands. A second record with the same name and facility ID has status "Inactive - CHOW" (the former licensee): rightly not listed. Page row: confirmed.
+
+Two judgments, recorded so a later reader can disagree:
+1. License status is left out for every row. On the record three are "Active" and Trulee's is "Probationary" (a new licensee after a change of ownership). Showing that one word without the law behind it would mark one establishment out on a page that promises the same plain fields for each; leaving status out for all four and giving the expiry date keeps the rows equal. Accepted. If status is ever shown, it is shown for all four with one sourced sentence on what a probationary license is.
+2. The row of the author's employer shows the oldest annual survey date of the four (06/05/2025) exactly as the record gives it. Nothing softens it. That is what "remain objective" asks.
+
+Owner's conditions (5 Dec 2026): "Verify everything against official sources, remain objective, and maintain the employment disclosure." Verified twice against IDPH's own record; the same fields in the same order for each, alphabetical, no adjectives, no ranking; the disclosure stands beside the employer's row and under the list.
+
+The page may go into a publish batch.
+
+Re-read by: supervising session, 2026-12-05T22:00Z
