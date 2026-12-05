@@ -1101,21 +1101,6 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-05T05:13Z",
    "note": " | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG): 0 of 10 ready; routes checked today in ops/research/listings-2026-12-05.md. 211 Metro Chicago's free Resource Listing Application is the strongest form but its inclusion policy needs a public contact email on the site (none on main today); New Trier Township's Agency Resource Directory is 403 here (rules unreadable); EPL directory and the City's community-resources page are 404; Alzheimer's/AARP finder and BBB list providers or businesses only. Unblocks with a public contact address on the site (supervising session or Joseph) and the supervising session's browser for New Trier Township. | 5 Dec (supervising session, 10:05Z): New Trier Township's Agency Resource Directory read in a browser: 35 listings, all agencies (non-profits, schools, counselling and senior-service providers) chosen by the township, with no add-a-listing route on the page. Verdict: drop as a listing; its Senior Services category is a referrer list, not a form. 2-1-1 Metro Chicago is the one form left: the site gets its public contact line through the new site-fix task, and the application text is prepared there. This task is done when that application is submitted."
-  },
-  {
-   "id": "ACQ-644",
-   "task": "Verify the corrections to home-modifications-stair-lift-ramp-illinois",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:home-modifications-stair-lift-ramp-illinois:b812ad1",
-   "priority": 1,
-   "evidence": "drafts commit b812ad1 (ACQ-643)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-05T13:17Z"
   }
  ],
  "completed": [
@@ -17130,6 +17115,31 @@
    },
    "done_utc": "2026-12-05T13:17Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-644",
+   "task": "Verify the corrections to home-modifications-stair-lift-ramp-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:home-modifications-stair-lift-ramp-illinois:b812ad1",
+   "priority": 1,
+   "evidence": "drafts commit b812ad1 (ACQ-643)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-05T13:17Z",
+   "result": "Independent reader agent (fresh context) re-read the 3 sentences changed in drafts b812ad1 against NCD 280.1 and VHA Directive 1173.14(2) 7.b(10); quotecheck 14/14 FOUND, 10 pages read; old ramp wording gone from page, meta and structured data. Corrections verified; packet now publish-ready after corrections with Corrections verified, so the page qualifies for the next publish batch.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/home-modifications-stair-lift-ramp-illinois.md"
+   },
+   "done_utc": "2026-12-05T13:18Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -17140,7 +17150,7 @@
   "picked": "none",
   "why": "Worked: rechecked spare-hours routes 30 min after the last session, none had work; stopped: no-worthwhile-work; resume: monitor 14:43Z, rechecks 15:00Z"
  },
- "last_verified_action": "ACQ-643 done 2026-12-05T13:17Z: Applied all 3 packet corrections to home-modifications-stair-lift-ramp-illinois in one drafts commit b812ad1: short answer now says the national equipment list…",
+ "last_verified_action": "ACQ-644 done 2026-12-05T13:18Z: Independent reader agent (fresh context) re-read the 3 sentences changed in drafts b812ad1 against NCD 280.1 and VHA Directive 1173.14(2) 7.b(10); quotecheck 1…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -18113,12 +18123,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeWL4uzTSv9cZ2dZbm",
-   "utc": "2026-12-05T13:17Z",
+   "utc": "2026-12-05T13:18Z",
    "since_utc": "2026-12-05T13:12Z",
-   "productive_min": 5,
+   "productive_min": 6,
    "deliverables": [
     "review_packet:ops/reviews/home-modifications-stair-lift-ramp-illinois.md",
-    "correction:drafts b812ad1"
+    "correction:drafts b812ad1",
+    "verification:ops/reviews/home-modifications-stair-lift-ramp-illinois.md"
    ]
   },
   "monitor": {

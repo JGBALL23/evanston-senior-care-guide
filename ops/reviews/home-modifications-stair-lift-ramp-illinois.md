@@ -41,3 +41,15 @@ Quotations checked: 14. Claims scope-checked: 20. Scope defects: 2. Corrections 
 Verdict: publish-ready after corrections
 
 Corrections applied: drafts b812ad1, 2026-12-05, cse_014eaiSeWL4uzTSv9cZ2dZbm
+
+## Reader check 2026-12-05
+
+Independent reader, clone of drafts at b812ad1 in /tmp/reader-home-modifications-stair-lift-ramp-illinois. quotecheck: 14/14 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 10 cited pages, 0 unreadable. NCD 280.1 refetched today: entries "Grab Bars" and "Stairway Elevators" present, no entry for a ramp.
+
+- Short answer (build-guides.py answer; built page): "Original Medicare's national equipment list denies grab bars and a stairway lift, and this guide found no Medicare coverage decision for a ramp." Source: CMS NCD 280.1 DME Reference List, heading "Description Information": "Grab Bars Deny - self-help device; not primarily medical in nature (§1861(n) of the Act)."; "Stairway Elevators Deny - (See Elevators.)"; "Elevators Deny - convenience item; not primarily medical in nature (§1861(n) of the Act)."; no ramp entry on the list. Same scope (Original Medicare, national DME list; ramp stated as not found, matching the body and "What this guide could not verify"); old wording no longer appears anywhere on the page or in meta/JSON-LD descriptions.
+- Guides-index card (CARDS; _dist/guides/index.html): "Medicare's own rules say no to grab bars and stair lifts. What a Medicare Advantage plan may cover, ..." Source: as above, NCD 280.1 Description Information. Same scope (no ramp claim; the card itself goes on to the Medicare Advantage exception).
+- HISA exclusion quotation: "... stair glides, and room air conditioning... porch lifts and modular / portable ramps" is excluded from HISA. Source: VHA Directive 1173.14(2), 7.b(10): "Medical equipment for home use (e.g., hospital beds, powered mobile floor based lifts, overhead ceiling lift that does not require structural alterations, stair glides, and room air conditioning only for the primary living quarters, porch lifts and modular / portable ramps) should be purchased using the Prosthetic Service's specific purpose funds and not HISA." Characters now match the source (FOUND); same scope (VA HISA beneficiaries, primary residence).
+
+Corrections verified
+Reader: agent in cse_014eaiSeWL4uzTSv9cZ2dZbm
+Corrections verified: 2026-12-05, agent in cse_014eaiSeWL4uzTSv9cZ2dZbm
