@@ -1275,7 +1275,7 @@ GUIDES = [
                    "a copayment during the first 20 days, so check with the plan."),
         "sources": srcs("mcosts", "msnf", "jimmo", "mltc", "mstatus", "mstatusfast",
                         "mjoin", "msep", "mpartb", "mparta", "mpartd", "medigap_how", "mhha",
-                        "mhospice", "mcaregiver_training", "m_and_you_2027", "medicare_cog", "mcompare_ma", "mpace", "hfs_slf",
+                        "mhospice", "mcaregiver_training", "m_and_you_2027", "cms_guide_faq", "medicare_cog", "mcompare_ma", "mpace", "hfs_slf",
                         "cms_bp7_hh", "hfs_pace_zip"),
         "body": [
             ("Skilled care or custodial care: the line that decides whether Medicare pays", [
@@ -1372,11 +1372,18 @@ GUIDES = [
                 "the handbook says &ldquo;You pay 20% of the Medicare-approved "
                 "amount. The Part B deductible applies.&rdquo; Ask your parent&rsquo;s "
                 "doctor, nurse practitioner or therapist whether it fits their plan. "
-                "For a parent living with dementia, the handbook also says some people "
-                "living with dementia and their unpaid caregivers may be able to get "
-                "additional support through the &ldquo;Guiding an Improved Dementia "
-                "Experience Model&rdquo; without paying coinsurance, from providers who "
-                "take part: see "
+                "For a parent with Original Medicare who is living with dementia, the "
+                "handbook also says some people living with dementia and their unpaid "
+                "caregivers may be able to get additional support through the "
+                "&ldquo;Guiding an Improved Dementia Experience Model&rdquo; without "
+                "paying coinsurance, from providers who take part. CMS says the model is "
+                "only for people with Parts A and B who are &ldquo;not enrolled in "
+                "Medicare Advantage, including Special Needs Plans, or PACE "
+                "programs&rdquo;. For a parent in assisted living, CMS says the community "
+                "must be one &ldquo;that has agreed to partner with a GUIDE "
+                "Participant&rdquo;, that such residents &ldquo;are not eligible for GUIDE "
+                "Respite Services&rdquo;, and that &ldquo;As of July 2026, patients "
+                "living in a memory care unit are not eligible for GUIDE.&rdquo; See "
                 '<a href="/guides/medicare-guide-model-dementia-care/">Does Medicare '
                 "help with dementia care and respite for a parent at home?</a></p>",
                 "<p>If your parent is in a Medicare Advantage Plan or another Medicare "
