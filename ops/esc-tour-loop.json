@@ -35,7 +35,7 @@
   {
    "id": "ACQ-007",
    "priority": 2,
-   "status": "waiting_on_data",
+   "status": "ready",
    "workstream": "conversion",
    "task": "Give families who open the free tour checklist PDF a disclosed route to the Westminster Place tour request; today the PDF is a dead end for the tour step.",
    "evidence": "Operator metrics 16-17 Nov: 3 of 4 genuine Facebook-origin visitors opened the checklist PDF; 0 started the assessment or reached the tour form. The PDF (main, _dist/downloads/senior-living-tour-checklist.pdf, checked 2026-11-20) has exactly 3 link annotations: the homepage, Medicare Care Compare and IDPH assisted living. None goes to /?tour=form#plan-visit, and nothing printed mentions a tour request, while every guide and the homepage put a disclosed 'Ask about a tour here' line beside the same download. On a phone the PDF opens full-screen, so the most engaged visitors end on a page with no tour step. Sample is tiny; this is a structural gap, not a measured effect.",
@@ -51,7 +51,7 @@
    },
    "not_before_utc": "2026-12-05T15:00Z",
    "waiting_for": "a week of tour-form views after the deploy of 28 Nov 21:30Z",
-   "note": "2026-11-28T21:55Z supervisor: #86 is merged and deployed (package #91, live 28 Nov 21:30Z). What is left is the comparison of tour-form views before and after."
+   "note": "5 Dec 2026: a week of scoreboard rows since the 28 Nov 21:30Z deploy exists; ready for the before/after comparison (cse_014eaiSepAd2utNdhF7wqbY3)"
   },
   {
    "id": "ACQ-012",
@@ -119,12 +119,12 @@
    "executor": "worker (research and preparation only)",
    "done_when": "a tested review PR against main with the new figures and their VA.gov sentences, or a verdict that VA.gov has not posted the new table yet (postpone)",
    "status": "waiting_on_data",
-   "not_before_utc": "2026-12-05T15:00Z",
+   "not_before_utc": "2026-12-12T15:00Z",
    "not_before": "VA.gov rate pages show the table effective 1 December 2026",
    "priority": 2,
    "found_utc": "2026-11-25T01:14Z",
-   "postponements": 2,
-   "note": "4 Dec 2026 14:59Z, postponement 2: va.gov/pension/veterans-pension-rates/ (last updated 18 Dec 2025) and /survivors-pension-rates/ (last updated 17 Aug 2026), both 200, still show 'Date of cost-of-living increase: December 1, 2025', factor 2.8%, net worth limit $163,699 'From December 1, 2025, to November 30, 2026'; no 1 Dec 2026 table yet (last year VA posted on 18 Dec). Recheck in 24 hours."
+   "postponements": 3,
+   "note": "5 Dec 2026 15:0xZ, postponement 3: va.gov/pension/veterans-pension-rates/ and /survivors-pension-rates/ still show 'Date of cost-of-living increase: December 1, 2025'; no 1 Dec 2026 table (last year VA posted on 18 Dec). Only VA can supply it; nothing for Joseph to decide, so no lettered decision (OWNER'S WORD addendum: only money, his hands or a fact only he knows). Recheck 12 Dec."
   },
   {
    "id": "ACQ-201",
@@ -725,10 +725,10 @@
    "executor": "worker (research and preparation only)",
    "done_when": "review PR against main with the section, sources read the same day, build and all suites pass, verify-live by an independent reader; or dropped if no official page states the route",
    "score": 3.0,
-   "status": "waiting_on_data",
+   "status": "ready",
    "found_utc": "2026-12-03T18:43Z",
    "not_before_utc": "2026-12-05T15:00Z",
-   "note": "waits for PR #170 (same page) to merge or close, so the change starts from current main and is not stacked"
+   "note": "5 Dec 2026 15:0xZ: #170 merged 4 Dec 09:47Z (live with #188 deploy chain); ready from current main (cse_014eaiSepAd2utNdhF7wqbY3)"
   },
   {
    "id": "ACQ-511",
@@ -745,11 +745,11 @@
    "executor": "worker (research and preparation only)",
    "done_when": "the line is in the ACQ-510 review PR (or the next PR on that page) with the City's page cited and read the same day, build and all suites pass; or dropped if the City's page no longer describes the program",
    "score": 3.0,
-   "status": "waiting_on_data",
+   "status": "ready",
    "priority": 2,
    "found_utc": "2026-12-03T18:54Z",
    "not_before_utc": "2026-12-05T15:00Z",
-   "note": "waits for PR #170 (same page, evanston-who-to-call) to merge or close, then goes into one PR with ACQ-510; never stacked (3 Dec, cse_014eaiSdbX5hV6nhVdpEYTtT)"
+   "note": "5 Dec 2026 15:0xZ: #170 merged 4 Dec 09:47Z (live with #188 deploy chain); ready from current main (cse_014eaiSepAd2utNdhF7wqbY3)"
   },
   {
    "id": "ACQ-513",
@@ -897,10 +897,10 @@
    "done_when": "review PR against main with the question on the one-page checklist, all suites pass; or dropped if the one-page limit cannot hold it",
    "priority": 3,
    "score": 6.0,
-   "status": "waiting_on_data",
+   "status": "ready",
    "found_utc": "2026-12-03T20:41Z",
    "not_before_utc": "2026-12-05T15:00Z",
-   "note": "waits for ACQ-524 (same printable) to be in a merged or closed PR; one change to the checklist at a time"
+   "note": "5 Dec 2026: ACQ-524 PR #182 merged 5 Dec 09:47Z with package #188; ready from current main (cse_014eaiSepAd2utNdhF7wqbY3)"
   },
   {
    "id": "ACQ-527",
@@ -18169,7 +18169,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSepAd2utNdhF7wqbY3",
-   "utc": "2026-12-05T14:58Z",
+   "utc": "2026-12-05T14:59Z",
    "since_utc": "2026-12-05T14:57Z"
   },
   "monitor": {
