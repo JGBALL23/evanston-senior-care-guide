@@ -17256,10 +17256,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-05T16:57Z",
+  "utc": "2026-12-05T19:02Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
   "picked": "none",
-  "why": "Worked: rechecked spare-hours routes 1 h after the last session, none had work; stopped: no-worthwhile-work; resume: planner 17:38Z"
+  "why": "Worked: 3 sweeps, 3 lane plans, 3 discovery lenses, all honest zero; stopped: no-worthwhile-work; resume: channel-yield sweep 23:57Z"
  },
  "last_verified_action": "ACQ-647 done 2026-12-05T15:10Z: Two reader agents with fresh context checked every sentence changed on evanston-who-to-call: 9d896a4 (8 claims, 2 quotations, 0 scope defects, Corrections veri…",
  "last_stop": {
@@ -18233,20 +18233,80 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScVC3zwSuzFoaQdL9p",
-   "utc": "2026-12-05T19:02Z",
-   "since_utc": "2026-12-05T18:57Z",
-   "productive_min": 7,
-   "deliverables": [
-    "discovery:objectives no project",
-    "discovery:intermediaries no project",
-    "discovery:visitors no project"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-05T14:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScVC3zwSuzFoaQdL9p",
+    "start_utc": "2026-12-05T18:57Z",
+    "end_utc": "2026-12-05T19:02Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: 3 sweeps, 3 lane plans, 3 discovery lenses, all honest zero; stopped: no-worthwhile-work; resume: channel-yield sweep 23:57Z",
+    "done": 0,
+    "changed": 8,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 265,
+    "next_due_utc": "2026-12-05T23:57Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.5,
+    "budget_used_hours_7d": 13.7,
+    "productive_min": 7,
+    "deliverables": [
+     "discovery:objectives no project",
+     "discovery:intermediaries no project",
+     "discovery:visitors no project"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "sweeps draft-review/publish-ready (home-modifications page reviewed, in batch #195), asset-gaps (GSC 2 Dec read fully mapped to live pages; memory care Evanston is PJ06's; housing/downsizing explored); plan technical (main suites pass, 2 known bot-403 citations, internal crawl clean; live curl crawl refused by permission check, not retried), build, publish +0; discovery lenses objectives, intermediaries, visitors: no project (every objective has a project; intermediary classes in PJ07/PJ08 with 30 ready emails; no source near 30 visitors, SHIP guide hits were one automated client); fallback resting to 00:35Z, frontier not due, GSC read of 2 Dec already recorded",
+    "resume_when": "sweep channel-yield 2026-12-05T23:57Z; backlog discovery 2026-12-06T00:35Z; package cut 2026-12-06T05:00Z; next Make Search Console read about 9 Dec",
+    "sweep_due_left": [],
+    "sessions_24h": 31,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "visitors",
+       "project": null
+      },
+      {
+       "lens": "intermediaries",
+       "project": null
+      },
+      {
+       "lens": "objectives",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeKqnT8of5oZLUSN5j",
     "start_utc": "2026-12-05T16:57Z",
@@ -22973,96 +23033,35 @@
      "learn: open questions until 6 are open (0 now), then study and apply"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeQaYVFtHWGjDtQ45u",
-    "start_utc": "2026-12-04T03:27Z",
-    "end_utc": "2026-12-04T03:33Z",
-    "launch": "completion of cse_014eaiScywBQNEReDn1Prush",
-    "outcome": "Worked: six studies F646-F651 (Maine Township ACT: proposal em-1209m; cold email benchmarks and Pulizzi watch; MyLifeSite, Morton Grove, Ferrazzi drop); stopped: no-worthwhile-work; resume: monitor 04:44Z, package cut 05:00Z",
-    "done": 0,
-    "changed": 3,
-    "tasks": "none (frontier F646 drop, F647 watch, F648 act, F649 watch, F650 drop, F651 drop)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-04T04:44Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 12.9,
-    "budget_used_hours_7d": 21.9,
-    "productive_min": 7,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready: none; plan: not due; sweep: none due; fallback: resting until 14:47Z; projects: none due; project discovery: not due; frontier: six opened and answered (F648 act with a PJ08 proposal; F647 shows 0 of ~25 replies is within benchmark range, judge at 60 clean sends); monitor not due until 04:44Z; package window opens 05:00Z",
-    "resume_when": "monitor due 04:44Z; daily package cut window 05:00Z; ACQ-518/525 at 05:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 36,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 6,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f649",
-      "frontier-f651",
-      "frontier-f650",
-      "frontier-f648",
-      "frontier-f646",
-      "frontier-f647"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "learn: open questions until 6 are open (0 now), then study and apply"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-05T16:57Z",
+   "written_utc": "2026-12-05T19:02Z",
    "eligible_now": 0,
    "next_due": [
     {
-     "utc": "2026-12-05T17:38Z",
-     "what": "planner cooldown ends"
+     "utc": "2026-12-05T23:57Z",
+     "what": "sweep angle channel-yield"
     },
     {
-     "utc": "2026-12-05T17:45Z",
-     "what": "project discovery: lens objectives"
+     "utc": "2026-12-06T00:35Z",
+     "what": "backlog discovery"
     },
     {
-     "utc": "2026-12-05T18:02Z",
-     "what": "project discovery: lens intermediaries"
+     "utc": "2026-12-06T02:58Z",
+     "what": "monitor"
     },
     {
-     "utc": "2026-12-05T18:03Z",
-     "what": "sweep angle asset-gaps"
+     "utc": "2026-12-06T05:00Z",
+     "what": "daily package cut"
     },
     {
-     "utc": "2026-12-05T18:03Z",
-     "what": "sweep angle publish-ready"
+     "utc": "2026-12-06T06:00Z",
+     "what": "ACQ-424"
     },
     {
-     "utc": "2026-12-05T18:09Z",
-     "what": "project discovery: lens visitors"
+     "utc": "2026-12-06T06:00Z",
+     "what": "ACQ-494"
     }
    ]
   },
@@ -23187,9 +23186,9 @@
      195
     ],
     "owner_open": 1,
-    "cooldown_until_utc": "2026-12-05T19:27Z",
-    "last_planned_utc": "2026-12-05T07:27Z",
-    "last_plan_result": "5 Dec 2026: only drafts page not on main (parent-losing-sight-medicare-va-illinois) is already ported in batch #187 (in package #188, cut 06:05Z); drafts head 9888e8b unchanged since the port; no other publish-ready packet missing from main. Nothing to package.",
+    "cooldown_until_utc": "2026-12-06T07:02Z",
+    "last_planned_utc": "2026-12-05T19:02Z",
+    "last_plan_result": "5 Dec 2026: package #188 merged 09:47Z; the only page on drafts not on main (home-modifications-stair-lift-ramp-illinois) is in open publish batch #195 (clean, unchanged on drafts since the port); package cut done today, next window 6 Dec 05:00Z. Nothing to package.",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request"
    },
@@ -23493,6 +23492,7 @@
    }
   ],
   "log": [
+   "2026-12-05T19:02Z publish +0: 5 Dec 2026: package #188 merged 09:47Z; the only page on drafts not on main (home-modifications-stair-lift-ramp-illinois) is in open publish batch #195 (clean,…",
    "2026-12-05T19:00Z build +0: 5 Dec 2026: same evidence as this session's asset-gaps sweep (Make GSC read of 2 Dec mapped to main slugs: every query with 3+ impressions has a live page; DEM…",
    "2026-12-05T19:00Z technical +0: 5 Dec 2026, clone of main@396d0e0: build leaves git clean (80 URLs); node test.js 768/768; check-guides.js 5863 passed 0 failed; check-citations.sh 316 citatio…",
    "2026-12-05T08:58Z search +0: 5 Dec: no new Search Console read since 2 Dec (Make payload repeats read 2026-12-02T20:11Z, already recorded and planned 3 Dec). Rechecked candidates on main 2…",
@@ -23531,8 +23531,7 @@
    "2026-12-02T05:44Z build +1: Read 2 Dec 2026: Google autocomplete for 12 new stems (respite care evanston, assisted living waiting list, trial stay, tour what to bring, vs staying home, st…",
    "2026-12-01T20:40Z publish +0: Read 1 Dec 2026: drafts vs main (one page not on main, illinois-hire-family-member-caregiver, already ported in open publish batch #135 with verified packet); …",
    "2026-12-01T18:05Z build +0: Not re-scanned: the previous session planned build at 17:42Z from Google suggestions read 1 Dec (+1, ACQ-393 move-in timeline, held to 2 Dec 06:00Z); ACQ-377 (…",
-   "2026-12-01T17:42Z build +1: Planned build on 1 Dec 2026 from fresh evidence: Google autocomplete read 1 Dec for 10 stems (move-in timeline, reverse mortgage, telling a parent with dementi…",
-   "2026-12-01T09:45Z demand +0: Second demand pass 1 Dec 2026: DEMAND.md Open on drafts now holds 3 topics (rate increase after reassessment, paid family caregiver, couples moving together ad…"
+   "2026-12-01T17:42Z build +1: Planned build on 1 Dec 2026 from fresh evidence: Google autocomplete read 1 Dec for 10 stems (move-in timeline, reverse mortgage, telling a parent with dementi…"
   ],
   "budget_hours_per_day": 18,
   "budget_hours_per_week": 0,
@@ -43893,5 +43892,5 @@
    ]
   }
  },
- "next_discovery": "Next: monitor at 14:43Z (checks package #188 live) and rechecks of ACQ-007/076/510/511/526 at 15:00Z; the 6 Dec package cut (05:00Z) takes PR #192 (contact line), #193 (calculator link) and #194 (house-sale section, Pub 523). 2-1-1 listing waits on #192 being live."
+ "next_discovery": "Next: sweep channel-yield 23:57Z, backlog discovery 6 Dec 00:35Z, monitor 02:58Z, package cut 6 Dec 05:00Z (takes publish batch #195 and PRs #192-#194, #196). Make Search Console read about 9 Dec decides PJ01/PJ04/PJ06; PJ08 measure after 7 Dec 15:00Z; PJ05 12 Dec."
 }
