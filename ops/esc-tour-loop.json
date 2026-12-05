@@ -16560,10 +16560,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-05T02:54Z",
-  "event": "Make controller: completion of cse_014eaiSeX8SbjCjtcFjsC4kX",
-  "picked": "none",
-  "why": "Worked: Gmail tour check clean (0); no study opened (987 answered, 149 in 24h added 0 tasks); stopped: study-saturated; resume: 05:00Z package cut"
+  "utc": "2026-12-05T06:04Z",
+  "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
+  "picked": "ACQ-616 done, ACQ-423 done (#189), ACQ-440 done (#190), ACQ-455 done (#191), ACQ-617 done, ACQ-618 done, ACQ-619 done, ACQ-444 blocked, ACQ-622 blocked, ACQ-620 queued, ACQ-621 queued",
+  "why": "Worked: package 5 Dec #188 cut and re-cut (10 PRs); 3 reader-verified live-guide PRs #189-191; ACQ-444 and listings blocked for supervisor. stopped: no-worthwhile-work; resume: 06:57Z draft-review sweep"
  },
  "last_verified_action": "ACQ-455 done 2026-12-05T06:00Z: Review PR #191 (claude/ship-birthday-law-levy, 90c98cc, from main 209f38e): illinois-senior-health-insurance-program gains the Illinois Medigap Birthday Law in…",
  "last_stop": {
@@ -17537,25 +17537,74 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSanxa89bTCZgzyYeRG",
-   "utc": "2026-12-05T06:04Z",
-   "since_utc": "2026-12-05T04:57Z",
-   "productive_min": 1,
-   "deliverables": [
-    "publish_pr:188",
-    "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
-    "verification:ops/reviews/live/illinois-benefit-access-program.md",
-    "verification:ops/reviews/live/illinois-senior-health-insurance-program.md",
-    "pr:189",
-    "pr:190",
-    "pr:191",
-    "project:PJ05 measure"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-05T02:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSanxa89bTCZgzyYeRG",
+    "start_utc": "2026-12-05T04:57Z",
+    "end_utc": "2026-12-05T06:04Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: package 5 Dec #188 cut and re-cut (10 PRs); 3 reader-verified live-guide PRs #189-191; ACQ-444 and listings blocked for supervisor. stopped: no-worthwhile-work; resume: 06:57Z draft-review sweep",
+    "done": 8,
+    "changed": 14,
+    "tasks": "ACQ-616 done, ACQ-423 done (#189), ACQ-440 done (#190), ACQ-455 done (#191), ACQ-617 done, ACQ-618 done, ACQ-619 done, ACQ-444 blocked, ACQ-622 blocked, ACQ-620 queued, ACQ-621 queued",
+    "next": "yes",
+    "wake_minutes": null,
+    "next_due_utc": "2026-12-05T07:27Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 9.7,
+    "budget_used_hours_7d": 18.8,
+    "productive_min": 1,
+    "deliverables": [
+     "publish_pr:188",
+     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
+     "verification:ops/reviews/live/illinois-benefit-access-program.md",
+     "verification:ops/reviews/live/illinois-senior-health-insurance-program.md",
+     "pr:189",
+     "pr:190",
+     "pr:191",
+     "project:PJ05 measure"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "package cut 05:00Z (#188) and second cut 06:0xZ adding #189-#191; ready tasks ACQ-423/440/455 built, reader-checked (one reopen fixed) and opened; ACQ-444 not built: ROUTINE.md forbids naming communities and the worker may not change how Westminster Place appears (handed to supervising session); ACQ-622 listings: 0 of 10 ready, 211 needs a public contact email, New Trier Township unreadable (handed over); sweeps search-presence, search-console, publish-ready, site-health, asset-gaps all +0 with reasons; PJ05 measured (no step at 30 visitors), next 12 Dec; seven further live-page tasks moved to 7-9 Dec slots because 5 Dec's three are used and 6 Dec holds three; plan not due; fallback resting…",
+    "resume_when": "2026-12-05T06:57Z draft-review sweep (due 07:27Z less grace); 08:10Z demand-questions sweep; Joseph's merge of #188; supervising session's answer on ACQ-444 and ACQ-622",
+    "sweep_due_left": [],
+    "sessions_24h": 56,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "next_work": [
+     "planning: build, partnerships"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSaiHo2a57CqGeyMajp",
     "start_utc": "2026-12-05T02:53Z",
@@ -22668,121 +22717,35 @@
      "sweep angles: draft-review"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdVmJKE6g4NmuriKa6",
-    "start_utc": "2026-12-03T17:42Z",
-    "end_utc": "2026-12-03T18:09Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: 31 study blocks (8 act); site absent from Bing/DuckDuckGo found (S10); ACQ-502 queued; stopped: time; resume: next session on F386-F391",
-    "done": 0,
-    "changed": 14,
-    "tasks": "ACQ-502 added (waiting_on_data to 4 Dec 06:00Z); ACQ-501 untouched (4 Dec 06:00Z)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-03T18:44Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 8.9,
-    "budget_used_hours_7d": 19.5,
-    "productive_min": 30,
-    "deliverables": [],
-    "stop_reason": "time",
-    "considered": "Closed by the worker at about 26 of 170 minutes, not at the deadline: after 31 study blocks (F356-F385) this session's working context was large and the last 15 answers gave 2 acts (most were duplicates of earlier notes or unreadable sources), so a fresh session continues at once with 6 open questions (F386-F391); 'time' is the only reason the helper accepts while questions are open. Acts: F356 building managers class + em-1208c CAI Illinois; F357 by-situation block for professionals; F363 ACQ-502; F364 falls post answers in-post; F367 thank-you pattern; F371 MOW email opening; F375 keyed post pair; F380 Bing/DuckDuckGo absence evidence on S10. Watch: F368, F369, F372 (yelp 403), F373, F374…",
-    "resume_when": "now: 6 open frontier questions F386-F391 (fresh session); 18:44Z planner and sweeps; 4 Dec 05:00Z package cut; 4 Dec 06:00Z ACQ-501 and ACQ-502",
-    "sweep_due_left": [],
-    "sessions_24h": 29,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 30,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 1,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f385",
-      "frontier-f380",
-      "frontier-f384",
-      "frontier-f383",
-      "frontier-f382",
-      "frontier-f381",
-      "frontier-f377",
-      "frontier-f379",
-      "frontier-f378",
-      "frontier-f376",
-      "frontier-f375",
-      "frontier-f370",
-      "frontier-f366",
-      "frontier-f374",
-      "frontier-f373",
-      "frontier-f372",
-      "frontier-f371",
-      "frontier-f364",
-      "frontier-f367",
-      "frontier-f369",
-      "frontier-f368",
-      "frontier-f360",
-      "frontier-f365",
-      "frontier-f362",
-      "frontier-f361",
-      "frontier-f363",
-      "frontier-f359",
-      "frontier-f358",
-      "frontier-f357",
-      "frontier-f356"
-     ],
-     "open_left": 6
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "frontier questions: 6",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-05T02:54Z",
+   "written_utc": "2026-12-05T06:04Z",
    "eligible_now": 1,
    "next_due": [
     {
-     "utc": "2026-12-05T05:00Z",
-     "what": "daily package cut"
+     "utc": "2026-12-05T07:27Z",
+     "what": "sweep angle draft-review"
     },
     {
-     "utc": "2026-12-05T05:09Z",
-     "what": "sweep angle search-presence"
+     "utc": "2026-12-05T08:10Z",
+     "what": "sweep angle demand-questions"
     },
     {
-     "utc": "2026-12-05T05:44Z",
-     "what": "planner cooldown ends"
+     "utc": "2026-12-05T11:00Z",
+     "what": "ACQ-600"
     },
     {
-     "utc": "2026-12-05T06:00Z",
-     "what": "ACQ-423"
+     "utc": "2026-12-05T14:43Z",
+     "what": "monitor"
     },
     {
-     "utc": "2026-12-05T06:00Z",
-     "what": "ACQ-438"
+     "utc": "2026-12-05T15:00Z",
+     "what": "ACQ-007"
     },
     {
-     "utc": "2026-12-05T06:00Z",
-     "what": "ACQ-440"
+     "utc": "2026-12-05T15:00Z",
+     "what": "ACQ-076"
     }
    ]
   },
@@ -43561,5 +43524,5 @@
    ]
   }
  },
- "next_discovery": "Next: 05:00Z daily package cut (PRs #181-#187 for one merge; ACQ-444 third postponement needs one line: IDPH assisted-living rows from the supervising session's Chrome), 05:09Z search-presence sweep, 05:44Z planner. Watch dates: F935 organizer inquiry for the Northbrook Senior Expo (16 Mar 2027) when ready_stock_hold lifts; F930 local cost-page link on 26 Dec."
+ "next_discovery": "Next: draft-review sweep at 07:27Z, demand-questions sweep at 08:10Z, planning for build and partnerships; live-page tasks resume in the 6-9 Dec Chicago-day slots. Waiting on Joseph: merge of package #188 (10 PRs) and decision A; waiting on the supervising session: ACQ-444 directory (ROUTINE.md bars naming communities) and ACQ-622 listings (public contact email for 211; browser for New Trier Township)."
 }
