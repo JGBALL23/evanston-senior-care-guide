@@ -1024,19 +1024,22 @@
    "note": " | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG): 0 of 10 ready; routes checked today in ops/research/listings-2026-12-05.md. 211 Metro Chicago's free Resource Listing Application is the strongest form but its inclusion policy needs a public contact email on the site (none on main today); New Trier Township's Agency Resource Directory is 403 here (rules unreadable); EPL directory and the City's community-resources page are 404; Alzheimer's/AARP finder and BBB list providers or businesses only. Unblocks with a public contact address on the site (supervising session or Joseph) and the supervising session's browser for New Trier Township. | 5 Dec (supervising session, 10:05Z): New Trier Township's Agency Resource Directory read in a browser: 35 listings, all agencies (non-profits, schools, counselling and senior-service providers) chosen by the township, with no add-a-listing route on the page. Verdict: drop as a listing; its Senior Services category is a referrer list, not a form. 2-1-1 Metro Chicago is the one form left: the site gets its public contact line through the new site-fix task, and the application text is prepared there. This task is done when that application is submitted."
   },
   {
-   "id": "ACQ-658",
-   "task": "THE WHOLE POOL. Joseph, 5 Dec 2026: \"I did 200 outreaches a day\"; ours were under 3 a day. List every organisation within reach of Evanston (Evanston, Skokie, Wilmette, Kenilworth, Winnetka, Glencoe, Glenview, Northbrook, Lincolnwood, Morton Grove, Niles, Highland Park, Lake Forest, and Chicago's Rogers Park, Edgewater and West Ridge) that meets a family at the moment a parent needs more help, class by class: elder law and estate attorneys; geriatric care managers; home care and home health agencies; hospital and rehabilitation social work and discharge planning departments; physician practices for older adults, memory clinics, therapy clinics; pharmacies that deliver; daily money managers, fee-only planners, tax preparers for seniors; seniors real estate specialists, move managers, estate sale firms, organizers; congregations and their care ministries; senior centers, park districts, libraries, townships and village social services; employers' work-life offices; condominium and co-op associations with many older residents; funeral homes' aftercare programs; veterans posts; alumni and retiree associations; neighbourhood and parent newsletters. One row each in ops/research/pool-2026-12.csv: organisation, class, town, website, how it publishes a contact (role address, general address, form, phone only), written to before or not (domain hash in ops/state.json), and one fact from its own site that an email to it could start from. Role and general addresses and forms only; a personal mailbox is described, never written in this public repository. At the top of ops/research/pool-2026-12.md give the count per class and the order of attack (who sees the decision closest, first). Then write from it under the daily floor: up to 50 emails a day, each with two sentences only that organisation could receive, in test cells of 10 per message variant so that by Friday 11 Dec the reply rate of each variant can be read.",
+   "id": "ACQ-659",
+   "task": "THE WHOLE POOL, second pass: extend ops/research/pool-2026-12.csv with the classes the first pass left thin (congregations and their care ministries across the 13 towns and three Chicago neighbourhoods, park districts and libraries outside Evanston, township and village senior services, North Shore community newsletters and neighbourhood associations, veterans posts and retiree associations), retrying the sites the first pass could not read with a web fetch tool, under the same columns and privacy rule; then write the next emails from it (two sentences only that organisation could receive, opt-out P.S., test cells of 10 per variant A/B/C as in ops/proposals/pool-batch1-2026-12.md) until 150 pool emails are ready in total.",
    "workstream": "partnerships",
    "lane": "partnerships",
-   "source": "supervisor",
-   "key": "whole-pool-roster-2026-12",
-   "priority": 1,
-   "evidence": "6 Dec 2026: 48 emails in 18 days, no reply from a person. The owner's own benchmark is 200 outreaches a day. Nobody has counted how many organisations near Evanston there are to write to; the supervising session's guess is one to two thousand. Without the count, volume and the order of classes are guesses.",
-   "expected_tour_acquisition_value": "Reach: the number of people who meet families at the decision moment and know the guide exists goes from under fifty to the whole local pool within about six weeks, and each variant's reply rate becomes a measured number.",
+   "source": "followup",
+   "key": "whole-pool-pass2-2026-12",
+   "priority": 2,
+   "evidence": "ACQ-658, 6 Dec 2026: 114 organisations counted, 43 email-reachable, 34 written; congregations (15 found, many parish domains unresolved) and civic bodies are the largest unread classes; floor rule asks 150 ready.",
+   "expected_tour_acquisition_value": "Replies from a person and tagged visits: more decision-stage organisations near Evanston that know the guide exists.",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 3,
    "executor": "worker (research and preparation only); the supervising session sends",
-   "done_when": "The csv holds every organisation found with its class and contact route, the md gives the count per class and the order, and the first 50 emails written from it are ready in ops/growth.json.",
+   "done_when": "pool-2026-12.csv extended with the second pass, pool-2026-12.md counts updated, and pool emails ready in growth.json reach 150 in total or the csv shows the reachable pool is exhausted.",
    "status": "ready",
-   "found_utc": "2026-12-06T01:28Z"
+   "found_utc": "2026-12-06T01:43Z"
   }
  ],
  "completed": [
@@ -17527,6 +17530,34 @@
    "lesson": "Most state programs publish a program inbox; the City and federal lines mostly do not, so the verification route reaches state offices more than local ones.",
    "done_utc": "2026-12-06T01:31Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-658",
+   "task": "THE WHOLE POOL. Joseph, 5 Dec 2026: \"I did 200 outreaches a day\"; ours were under 3 a day. List every organisation within reach of Evanston (Evanston, Skokie, Wilmette, Kenilworth, Winnetka, Glencoe, Glenview, Northbrook, Lincolnwood, Morton Grove, Niles, Highland Park, Lake Forest, and Chicago's Rogers Park, Edgewater and West Ridge) that meets a family at the moment a parent needs more help, class by class: elder law and estate attorneys; geriatric care managers; home care and home health agencies; hospital and rehabilitation social work and discharge planning departments; physician practices for older adults, memory clinics, therapy clinics; pharmacies that deliver; daily money managers, fee-only planners, tax preparers for seniors; seniors real estate specialists, move managers, estate sale firms, organizers; congregations and their care ministries; senior centers, park districts, libraries, townships and village social services; employers' work-life offices; condominium and co-op associations with many older residents; funeral homes' aftercare programs; veterans posts; alumni and retiree associations; neighbourhood and parent newsletters. One row each in ops/research/pool-2026-12.csv: organisation, class, town, website, how it publishes a contact (role address, general address, form, phone only), written to before or not (domain hash in ops/state.json), and one fact from its own site that an email to it could start from. Role and general addresses and forms only; a personal mailbox is described, never written in this public repository. At the top of ops/research/pool-2026-12.md give the count per class and the order of attack (who sees the decision closest, first). Then write from it under the daily floor: up to 50 emails a day, each with two sentences only that organisation could receive, in test cells of 10 per message variant so that by Friday 11 Dec the reply rate of each variant can be read.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "supervisor",
+   "key": "whole-pool-roster-2026-12",
+   "priority": 1,
+   "evidence": "6 Dec 2026: 48 emails in 18 days, no reply from a person. The owner's own benchmark is 200 outreaches a day. Nobody has counted how many organisations near Evanston there are to write to; the supervising session's guess is one to two thousand. Without the count, volume and the order of classes are guesses.",
+   "expected_tour_acquisition_value": "Reach: the number of people who meet families at the decision moment and know the guide exists goes from under fifty to the whole local pool within about six weeks, and each variant's reply rate becomes a measured number.",
+   "executor": "worker (research and preparation only); the supervising session sends",
+   "done_when": "The csv holds every organisation found with its class and contact route, the md gives the count per class and the order, and the first 50 emails written from it are ready in ops/growth.json.",
+   "status": "done",
+   "found_utc": "2026-12-06T01:28Z",
+   "result": "First count of the local pool: ops/research/pool-2026-12.csv holds 114 organisations in 18 classes (class, town, website, contact route, written before, one fact from its own site with the URL, read 6 Dec 2026 by four research agents of this session); ops/research/pool-2026-12.md gives the count per class and the order of attack. Only 43 publish a role or general address not already written to; 41 are form-only and many sites block automated reading. 34 emails are ready in ops/proposals/pool-batch1-2026-12.md and growth.json (em-1208p01..p34, three variants of 11-12 each, not before Tue 8 Dec 14:00 UTC, opt-out P.S.); 9 are held for thin fit. done_when asked for 50: not reached because only 43 qualified in this pass; follow-up task ACQ-659 continues the count (congregations, park districts, libraries, newsletters, blocked sites). Number it should move: replies from a person (0 so far); per-variant reply rate readable Fri 11 Dec.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/pool-batch1-2026-12.md"
+   },
+   "sources": [
+    "organisations' own websites, read 6 Dec 2026 (fact_url column)",
+    "ops/growth.json and ops/state.json domain hashes",
+    "Gmail in:sent"
+   ],
+   "lesson": "The email-reachable pool near Evanston is in the low hundreds, not thousands: hospitals, memory clinics, franchises and school districts publish no address or block reading, so volume must come from congregations, civic bodies and newsletters.",
+   "done_utc": "2026-12-06T01:43Z",
+   "minutes": 11
   }
  ],
  "blocked": [],
@@ -17537,7 +17568,7 @@
   "picked": "none",
   "why": "Worked: sweep channel-yield +0 (Facebook stocked through 16 Dec; 2 shipped post texts corrected); stopped: no-worthwhile-work; resume: backlog discovery 00:35Z"
  },
- "last_verified_action": "ACQ-657 done 2026-12-06T01:31Z: Roster of every organisation a live page names with a phone number or address (46 printed numbers on main, 6 Dec 2026) in ops/research/named-organisations-2026…",
+ "last_verified_action": "ACQ-658 done 2026-12-06T01:43Z: First count of the local pool: ops/research/pool-2026-12.csv holds 114 organisations in 18 classes (class, town, website, contact route, written before, one fa…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -18510,11 +18541,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSasnXyPbDVvesHxTFK",
-   "utc": "2026-12-06T01:31Z",
+   "utc": "2026-12-06T01:43Z",
    "since_utc": "2026-12-06T01:27Z",
-   "productive_min": 1,
+   "productive_min": 12,
    "deliverables": [
-    "email_draft:ops/proposals/verify-named-orgs-2026-12.md"
+    "email_draft:ops/proposals/verify-named-orgs-2026-12.md",
+    "email_draft:ops/proposals/pool-batch1-2026-12.md"
    ]
   },
   "monitor": {
