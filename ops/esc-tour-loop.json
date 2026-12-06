@@ -17720,6 +17720,28 @@
     "ref": "ops/reviews/assisted-living-money-runs-out-illinois.md"
    },
    "done_utc": "2026-12-06T05:49Z"
+  },
+  {
+   "id": "ACQ-667",
+   "task": "Verify the sentences 7f325a8 changed in assisted-living-money-runs-out-illinois (claude/money-runs-out-slp-list)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:assisted-living-money-runs-out-illinois:7f325a8",
+   "priority": 1,
+   "evidence": "recommended addition R6 (ACQ-424)",
+   "expected_tour_acquisition_value": "quality gate before the addition reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-06T05:51Z",
+   "result": "Agent reader (cse_014eaiSd29tRrEZAdBSZuA2E) checked 7f325a8: 24 quotations FOUND, both new notes exact on the HFS Cook list read 6 Dec, scope same; Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/assisted-living-money-runs-out-illinois.md"
+   },
+   "done_utc": "2026-12-06T05:52Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -17730,7 +17752,7 @@
   "picked": "ACQ-660 done",
   "why": "Worked: cut the 6 Dec package #199 (6 PRs, every suite passes); stopped: no-worthwhile-work; resume: ACQ-424/494/498 due 06:00Z"
  },
- "last_verified_action": "ACQ-666 done 2026-12-06T05:49Z: Agent reader (cse_014eaiSd29tRrEZAdBSZuA2E) checked 2e377ad: 22 quotations FOUND, 10 cited pages readable; Cook list (45 operational sites) re-read 6 Dec: none…",
+ "last_verified_action": "ACQ-667 done 2026-12-06T05:52Z: Agent reader (cse_014eaiSd29tRrEZAdBSZuA2E) checked 7f325a8: 24 quotations FOUND, both new notes exact on the HFS Cook list read 6 Dec, scope same; Corrections…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -18703,21 +18725,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd29tRrEZAdBSZuA2E",
-   "utc": "2026-12-06T05:49Z",
+   "utc": "2026-12-06T05:54Z",
    "since_utc": "2026-12-06T05:27Z",
-   "productive_min": 13,
+   "productive_min": 15,
    "deliverables": [
     "verification:ops/reviews/live/levels-of-senior-care-explained.md",
     "verification:ops/reviews/live/",
     "verification:ops/reviews/live/",
     "verification:ops/reviews/live/levels-of-senior-care-explained.md",
     "verification:ops/reviews/live/illinois-supportive-living-program.md",
+    "verification:ops/reviews/assisted-living-money-runs-out-illinois.md",
     "verification:ops/reviews/assisted-living-money-runs-out-illinois.md"
-   ],
-   "current": {
-    "what": "ACQ-424",
-    "since_utc": "2026-12-06T05:47Z"
-   }
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-06T02:30Z"
