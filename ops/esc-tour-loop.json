@@ -17575,10 +17575,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-06T01:52Z",
+  "utc": "2026-12-06T01:58Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-657 done, ACQ-658 done, ACQ-659 done",
-  "why": "Worked: 14 verification emails and 42 pool emails ready, pool of 150 counted; stopped: no-worthwhile-work; resume: monitor 02:58Z, package cut 05:00Z"
+  "picked": "none",
+  "why": "Worked: inspected the 6 partner emails sent 5 Dec and replies, all clean; stopped: no-worthwhile-work; resume: monitor 02:58Z, package cut 05:00Z"
  },
  "last_verified_action": "ACQ-659 done 2026-12-06T01:51Z: Second pass of the pool: pool-2026-12.csv now holds 150 organisations (36 added: 11 congregations, 25 civic, newsletter, veterans and retiree bodies), read on …",
  "last_stop": {
@@ -18552,14 +18552,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdbpvp1Jdga3wUmxJ5",
-   "utc": "2026-12-06T01:57Z",
-   "since_utc": "2026-12-06T01:57Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-05T14:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdbpvp1Jdga3wUmxJ5",
+    "start_utc": "2026-12-06T01:57Z",
+    "end_utc": "2026-12-06T01:58Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: inspected the 6 partner emails sent 5 Dec and replies, all clean; stopped: no-worthwhile-work; resume: monitor 02:58Z, package cut 05:00Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 30,
+    "next_due_utc": "2026-12-06T02:58Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.8,
+    "budget_used_hours_7d": 11.6,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Queue: 0 ready (rest waiting on owner or data). Monitor not due (last 14:58Z, due 02:58Z). Make GSC read of 2 Dec already recorded. Plan and sweeps not due; frontier not due (0 open); no project or project-discovery lens due; fallback resting until 8 Dec 01:52Z after the session that closed at 01:52Z explored search, needs and channels on the same evidence; package window opens 05:00Z. NEVER IDLE inspect rota: only the 5 Dec sends were past interval; inspected, clean. Floor: (2) email-reachable pool exhausted per the 01:52Z session; (3) local-search improvement blocked by the 28-day rule (titles pending in #198); (4) study running via verification cells.",
+    "resume_when": "Monitor due 02:58Z; package cut 05:00Z; a reply from a person or a new Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 31,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSasnXyPbDVvesHxTFK",
     "start_utc": "2026-12-06T01:27Z",
@@ -23212,71 +23261,10 @@
      "learn: open questions until 6 are open (0 now), then study and apply"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSasC51P6gzsUWTDysD",
-    "start_utc": "2026-12-04T06:42Z",
-    "end_utc": "2026-12-04T06:51Z",
-    "launch": "completion of cse_014eaiSecNCawo7JZW1wzWAV",
-    "outcome": "Worked: 6 study blocks (5 act, 1 watch): follow-up close, yes/no ask, post first-step naming, life plan post banked, Evanston Fire referrer. stopped: no-worthwhile-work; resume: 08:18Z planner",
-    "done": 0,
-    "changed": 9,
-    "tasks": "none (frontier F677-F682 answered)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-04T08:18Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 13.2,
-    "budget_used_hours_7d": 23.9,
-    "productive_min": 4,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "queue: 0 ready (7 waiting on owner, 43 waiting on data); package: cut today, recut not due; monitor: done 03:41Z; plan and sweeps cooling until 08:18Z (draft-review) and 08:35Z (demand-questions); fallback resting until 18:41Z; PJ08: 16 email drafts ready dated 4 Dec; inspect rota rows inside interval (fb-nsh-1203 visibility due 5 Dec); frontier: F677-F682 added and answered by reader agents in this session, applied to growth.json items em-1130y/z, eight first-contact emails, P-LF-1215-AS and a new banked post P-LIFEPLAN-PAPERS",
-    "resume_when": "2026-12-04T08:18Z planner cooldown and draft-review angle; 08:35Z demand-questions; 15:00Z ACQ-076/ACQ-514 and project step",
-    "sweep_due_left": [],
-    "sessions_24h": 42,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 6,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f678",
-      "frontier-f681",
-      "frontier-f682",
-      "frontier-f677",
-      "frontier-f680",
-      "frontier-f679"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "learn: open questions until 6 are open (0 now), then study and apply"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-06T01:52Z",
+   "written_utc": "2026-12-06T01:58Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -23335,7 +23323,7 @@
    "merged_utc": "2026-12-05T09:47Z",
    "merge_sha": "396d0e0c3"
   },
-  "next_discovery": "Next: sweep channel-yield 23:57Z, backlog discovery 00:35Z, monitor 02:58Z, then the 6 Dec package cut at 05:00Z, which should carry publish batch #195 (stair lifts guide + the Evanston licensed list and its first-screen link). Nothing waits on Joseph for these.",
+  "next_discovery": "Next: monitor 02:58Z, then the 6 Dec package cut at 05:00Z (publish batch #195), ACQ-424/494/498 at 06:00Z. Nothing waits on Joseph for these.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
