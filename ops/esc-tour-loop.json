@@ -18171,10 +18171,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-06T14:59Z",
+  "utc": "2026-12-06T15:12Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-679 done, ACQ-595 done (PR #211), ACQ-602 done (PR #212), ACQ-680 done, ACQ-681 done, ACQ-030 done, ACQ-603 waiting_on_data (naccra.com not an allowed host; ilga.gov unreachable), PJ02 and PJ11 waiting",
-  "why": "Worked: 15 near-same partner emails rewritten and 4 doubles marked; PRs #211 and #212 (internal links, reader-verified); ACQ-030 S3 watch; study F990 made 10 unsent emails no-link (variant D); stopped: no-worthwhile-work; resume: 7 Dec 05:00Z package cut or 7 Dec 15:00Z project steps"
+  "picked": "none ready",
+  "why": "Worked: idle start 12 min after the last close; Gmail 0 tour requests in 24h; stopped: no-worthwhile-work; resume: SC5 16:22Z, sweeps and planner 18:43Z"
  },
  "last_verified_action": "ACQ-602 done 2026-12-06T14:56Z: Review PR #212 (claude/link-selling-house-independent-living, commit f109b07): one paragraph in selling-parents-house-illinois-medicaid 'Where this fits' for a…",
  "last_stop": {
@@ -19148,14 +19148,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeBYiYc5Q3fGJBbYXz",
-   "utc": "2026-12-06T15:12Z",
-   "since_utc": "2026-12-06T15:12Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-06T14:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeBYiYc5Q3fGJBbYXz",
+    "start_utc": "2026-12-06T15:12Z",
+    "end_utc": "2026-12-06T15:12Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: idle start 12 min after the last close; Gmail 0 tour requests in 24h; stopped: no-worthwhile-work; resume: SC5 16:22Z, sweeps and planner 18:43Z",
+    "done": 0,
+    "changed": 0,
+    "tasks": "none ready",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-06T16:22Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.0,
+    "budget_used_hours_7d": 10.5,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Ready 0; rechecks, sweeps (next 18:43Z), plan (cooldown to 18:44Z), projects, project discovery, frontier (0 open): not due. Monitor done 14:43Z (next 02:43Z). Make GSC read 2 Dec 20:11Z already recorded. Package 6 Dec done; next cut 7 Dec 05:00Z (#210-#212). Backlog discovery resting until 8 Dec 01:52Z. Daily floor met per earlier sessions today. Event wait ACQ-622 unchanged. Gmail tour requests: 0.",
+    "resume_when": "SC5 16:22Z; sweep angles and planner 18:43Z; a reply or tour request; next Make Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 30,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSf6abX4gLVhiGjwCBg",
     "start_utc": "2026-12-06T14:41Z",
@@ -23602,82 +23651,10 @@
      "learn: open questions until 6 are open (0 now), then study and apply"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeGXc5V9qpr9uQEtHK",
-    "start_utc": "2026-12-04T10:01Z",
-    "end_utc": "2026-12-04T10:12Z",
-    "launch": "completion of cse_014eaiSeAyV41hgUC6gYHH14",
-    "outcome": "Worked: six study blocks F779-F784 (Oak Street, Opendoor, NaCCRA, case-manager in-service, Alignable, Chet Holmes); 2 proposals edited, ACQ-602/603 queued; stopped: no-worthwhile-work; resume: 15:00Z ACQ-076/514 and project step",
-    "done": 0,
-    "changed": 4,
-    "tasks": "ACQ-602 waiting_on_data (new), ACQ-603 waiting_on_data (new)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-04T15:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 13.8,
-    "budget_used_hours_7d": 22.3,
-    "productive_min": 6,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready queue empty (all tasks waiting on dates, package #168 merge or Joseph); package cut done today; monitor not due until 15:41Z; plan and sweeps not due (publish-ready/asset-gaps 18:02Z); email drafts held by ready_stock_hold (32 ready); INSPECT rota: no row past its interval (F334 15:30Z, F548 after merge); answered six new study questions F779-F784",
-    "resume_when": "15:00Z ACQ-076, ACQ-514 and a project step; monitor 15:41Z; F334 at 15:30Z; package #168 merge (ACQ-602/603, F548)",
-    "sweep_due_left": [],
-    "sessions_24h": 54,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 6,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 4,
-     "concluded": {
-      "utc": "2026-12-04T10:12Z",
-      "run": "cse_014eaiSeGXc5V9qpr9uQEtHK",
-      "explorations": 6,
-      "avenue_classes": [
-       "frontier"
-      ],
-      "tasks_added": 4,
-      "skipped": "the previous session concluded the needs/search/channels/quality avenues exhausted at about 09:59Z (rest until 19:59Z); discovery reopened only because this session's frontier answers added two tasks…",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f784",
-      "frontier-f783",
-      "frontier-f782",
-      "frontier-f781",
-      "frontier-f780",
-      "frontier-f779"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "learn: open questions until 6 are open (0 now), then study and apply",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-06T14:59Z",
+   "written_utc": "2026-12-06T15:12Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -23734,7 +23711,7 @@
    "merged_utc": "2026-12-06T13:09Z",
    "merge_sha": "593fb3c9908eeb0106954c7bfd0fade0d5aa1df7"
   },
-  "next_discovery": "Next: 7 Dec 05:00Z package cut (#210, #211, #212 are ready, readers verified); ACQ-603 rechecks 7 Dec 15:00Z (needs ilga.gov 210 ILCS 40/5 or drops); PJ02/PJ11 after the operator ships em-1128b and the first form-B post; variant D cell em-1210r01-r10 goes 10 Dec, measure replies at +4 business days. Nothing waits on Joseph.",
+  "next_discovery": "Next: SC5 16:22Z; sweep angles draft-review, publish-ready, asset-gaps and the planner 18:43Z; 7 Dec 05:00Z package cut (#210, #211, #212); ACQ-603 rechecks 7 Dec 15:00Z. Nothing waits on Joseph.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
