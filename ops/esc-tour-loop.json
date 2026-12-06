@@ -875,21 +875,6 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-05T05:13Z",
    "note": " | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG): 0 of 10 ready; routes checked today in ops/research/listings-2026-12-05.md. 211 Metro Chicago's free Resource Listing Application is the strongest form but its inclusion policy needs a public contact email on the site (none on main today); New Trier Township's Agency Resource Directory is 403 here (rules unreadable); EPL directory and the City's community-resources page are 404; Alzheimer's/AARP finder and BBB list providers or businesses only. Unblocks with a public contact address on the site (supervising session or Joseph) and the supervising session's browser for New Trier Township. | 5 Dec (supervising session, 10:05Z): New Trier Township's Agency Resource Directory read in a browser: 35 listings, all agencies (non-profits, schools, counselling and senior-service providers) chosen by the township, with no add-a-listing route on the page. Verdict: drop as a listing; its Senior Services category is a referrer list, not a form. 2-1-1 Metro Chicago is the one form left: the site gets its public contact line through the new site-fix task, and the application text is prepared there. This task is done when that application is submitted."
-  },
-  {
-   "id": "ACQ-675",
-   "task": "Verify the corrections to reverse-mortgage-parent-assisted-living-nursing-home (commit 6078b0b, PR #206)",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:reverse-mortgage-parent-assisted-living-nursing-home:6078b0b",
-   "priority": 1,
-   "evidence": "PR #206, branch claude/reverse-mortgage-care-move, commit 6078b0b",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-06T10:49Z"
   }
  ],
  "completed": [
@@ -17980,17 +17965,41 @@
     "ref": "#208 7d46444"
    },
    "done_utc": "2026-12-06T10:51Z"
+  },
+  {
+   "id": "ACQ-675",
+   "task": "Verify the corrections to reverse-mortgage-parent-assisted-living-nursing-home (commit 6078b0b, PR #206)",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:reverse-mortgage-parent-assisted-living-nursing-home:6078b0b",
+   "priority": 1,
+   "evidence": "PR #206, branch claude/reverse-mortgage-care-move, commit 6078b0b",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-06T10:49Z",
+   "result": "Reader agent checked 6078b0b on reverse-mortgage-parent-assisted-living-nursing-home (PR #206). 15/15 quotations FOUND. Corrections 1-4 are in place and both scope defects are closed (move-out and repayment sentences now limited to more than 12 consecutive months in a facility with no co-borrower at home). Additions B-E have the same scope; dates and figures were re-read on en-235 and en-2096. Corrections verified. Packet verdict was 'publish-ready after corrections', now carrying Corrections verified. Optional nuance left (pre-2015 loans: unless a set-aside was arranged at closing); the preceding sentence already covers checking for a set-aside.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "#206 6078b0b"
+   },
+   "done_utc": "2026-12-06T10:52Z"
   }
  ],
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-06T08:29Z",
+  "utc": "2026-12-06T10:52Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none (plan:demand +0, angle:demand-questions +0)",
-  "why": "Worked: demand plan pass and demand-questions sweep (+0; tour-checklist topic held for a GSC query or dated family question). stopped: no-worthwhile-work; resume: 14:30Z monitor, 15:00Z ACQ-030/595/602/603 and project step"
+  "picked": "ACQ-669 done, ACQ-670 done, ACQ-396 done, ACQ-671 done, ACQ-484 done, ACQ-672 done, ACQ-513 done, ACQ-516 done, ACQ-673 done, ACQ-674 done, ACQ-675 done, ACQ-517 waiting_on_data, ACQ-520 waiting_on_data",
+  "why": "Worked: 51 form-only orgs handled (23 messages), registry pass +65 orgs (28 emails, 6 forms), PRs #204 #206 #207 #208 all reader-verified, second package #205; stopped: no-worthwhile-work; resume: 7 Dec package cut"
  },
- "last_verified_action": "ACQ-674 done 2026-12-06T10:51Z: Reader agents checked PR #208. The check of 1d6647d found 4 quotations FOUND and the same scope (disability at any age; Suburban Cook includes Evanston); the r…",
+ "last_verified_action": "ACQ-675 done 2026-12-06T10:52Z: Reader agent checked 6078b0b on reverse-mortgage-parent-assisted-living-nursing-home (PR #206). 15/15 quotations FOUND. Corrections 1-4 are in place and both s…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -18962,27 +18971,75 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeCnNP3fRrQMf9NbQ5",
-   "utc": "2026-12-06T10:51Z",
-   "since_utc": "2026-12-06T10:12Z",
-   "productive_min": 17,
-   "deliverables": [
-    "email_draft:ops/proposals/pool-forms-2026-12.md",
-    "pr:#204",
-    "verification:#204 e42c3fe",
-    "email_draft:ops/proposals/pool-batch2-registries-2026-12.md",
-    "guide:#206",
-    "pr:#207",
-    "pr:#208",
-    "review_packet:ops/reviews/reverse-mortgage-parent-assisted-living-nursing-home.md",
-    "verification:#207 dbcebdc",
-    "verification:#208 7d46444"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-06T02:30Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeCnNP3fRrQMf9NbQ5",
+    "start_utc": "2026-12-06T10:12Z",
+    "end_utc": "2026-12-06T10:52Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: 51 form-only orgs handled (23 messages), registry pass +65 orgs (28 emails, 6 forms), PRs #204 #206 #207 #208 all reader-verified, second package #205; stopped: no-worthwhile-work; resume: 7 Dec package cut",
+    "done": 10,
+    "changed": 16,
+    "tasks": "ACQ-669 done, ACQ-670 done, ACQ-396 done, ACQ-671 done, ACQ-484 done, ACQ-672 done, ACQ-513 done, ACQ-516 done, ACQ-673 done, ACQ-674 done, ACQ-675 done, ACQ-517 waiting_on_data, ACQ-520 waiting_on_data",
+    "next": "no",
+    "wake_minutes": 188,
+    "next_due_utc": "2026-12-06T14:30Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.2,
+    "budget_used_hours_7d": 11.1,
+    "productive_min": 17,
+    "deliverables": [
+     "email_draft:ops/proposals/pool-forms-2026-12.md",
+     "pr:#204",
+     "verification:#204 e42c3fe",
+     "email_draft:ops/proposals/pool-batch2-registries-2026-12.md",
+     "guide:#206",
+     "pr:#207",
+     "pr:#208",
+     "review_packet:ops/reviews/reverse-mortgage-parent-assisted-living-nursing-home.md",
+     "verification:#207 dbcebdc",
+     "verification:#208 7d46444",
+     "verification:#206 6078b0b"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Ready tasks: all 11 done. ACQ-517 and ACQ-520 held to 7 Dec 06:00Z because the day's 3 live-page improvements are used (#204, #207, #208). Package: first cut #199 merged 09:47Z; second cut #205 (#204) at 10:31Z; window closed, so #206-#208 go into the 7 Dec package. Plan, sweep and projects: not due. Backlog discovery: resting until 8 Dec 01:52Z. Frontier: none open. Monitor: next 14:30Z. GSC read 2026-12-02T20:11Z was already recorded (no new read). Daily floor: partners 57 new first contacts written today (28 emails + 29 form messages), local-search improvement done (#204/#207/#208); study block not run.",
+    "resume_when": "Monitor at 2026-12-06T14:30Z; ACQ-517/520 at 2026-12-07T06:00Z; package cut 2026-12-07T05:00Z with #206 #207 #208",
+    "sweep_due_left": [],
+    "sessions_24h": 29,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbPCrKCeT912vmsVg7",
     "start_utc": "2026-12-06T08:27Z",
@@ -23495,71 +23552,10 @@
      "learn: open questions until 6 are open (0 now), then study and apply"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbcjSX3eRNbA8Dc6fv",
-    "start_utc": "2026-12-04T08:43Z",
-    "end_utc": "2026-12-04T08:51Z",
-    "launch": "completion of cse_014eaiScp4Mw4gGRyzX58PRw",
-    "outcome": "Worked: six studies F737-F742 (1 act: SUAA NEIU planner offer em-1210u; 2 watch; 3 drop); stopped: no-worthwhile-work; resume: 15:00Z ACQ-076/ACQ-514 or package #168 merge",
-    "done": 0,
-    "changed": 3,
-    "tasks": "none (no ready tasks)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-04T15:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 14.0,
-    "budget_used_hours_7d": 23.7,
-    "productive_min": 5,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Ready tasks: none. Package: cut today, #168 and #170/#174-#180 open and clean, none merged (5d checked via gh api). Event waits: all wait on merges or Joseph (ACQ-396, 484, 513, 516, 517, 520, 524, 596, 598). Plan, sweeps, projects, project discovery: not due; backlog fallback resting until 19:59Z. Gmail read only: no replies, no new sends since 3 Dec inspection, no tour request. Build: low-vision DEMAND topic not yet 30 h open (14:52Z) and the 6 AM routine runs 10:45-13:15Z; build lane holds 4 unmerged pages. Frontier refilled with 6 new-field questions and answered: F737 bank trust departments drop, F738 Delta Sigma Theta ENS alumnae watch, F739 McGovern top tasks watch, F740 SUAA NEIU ac…",
-    "resume_when": "15:00Z (ACQ-076, ACQ-514, project step), the merge of package #168, or the 14:52Z build window for the low-vision topic",
-    "sweep_due_left": [],
-    "sessions_24h": 48,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 6,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f739",
-      "frontier-f740",
-      "frontier-f741",
-      "frontier-f742",
-      "frontier-f738",
-      "frontier-f737"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "learn: open questions until 6 are open (0 now), then study and apply"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-06T08:29Z",
+   "written_utc": "2026-12-06T10:52Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -23612,7 +23608,7 @@
     "merge_sha": "168cba389"
    }
   },
-  "next_discovery": "Due next: monitor 14:30Z; ACQ-030, ACQ-595, ACQ-602, ACQ-603 and a project step 15:00Z; demand plan and sweep 7 Dec 08:29Z; package window 7 Dec 05:00Z. Waiting on Joseph: package #199 merge and decision A (fallback phone number).",
+  "next_discovery": "Next: monitor at 14:30Z today; the 7 Dec package cut (05:00-10:30Z) takes verified PRs #206 (new reverse mortgage guide), #207 and #208, plus #205 if not merged; ACQ-517 and ACQ-520 become ready at 06:00Z. Nothing waits on Joseph except merging #205.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
