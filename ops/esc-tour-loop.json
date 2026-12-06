@@ -17799,10 +17799,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-06T07:27Z",
+  "utc": "2026-12-06T08:29Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: start check only (0 ready, no plan, sweep or frontier due, GSC read of 2 Dec already recorded, 0 tour requests in 3 days); stopped: no-worthwhile-work; resume: demand-questions sweep 08:13Z"
+  "picked": "none (plan:demand +0, angle:demand-questions +0)",
+  "why": "Worked: demand plan pass and demand-questions sweep (+0; tour-checklist topic held for a GSC query or dated family question). stopped: no-worthwhile-work; resume: 14:30Z monitor, 15:00Z ACQ-030/595/602/603 and project step"
  },
  "last_verified_action": "ACQ-668 done 2026-12-06T06:45Z: Both ACQ-659 holds released as ready email drafts for the supervising session (not sent). Wilmette Park District, Mallinckrodt Center: own membership page read…",
  "last_stop": {
@@ -18776,15 +18776,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbPCrKCeT912vmsVg7",
-   "utc": "2026-12-06T08:29Z",
-   "since_utc": "2026-12-06T08:27Z",
-   "productive_min": 0
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-06T02:30Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbPCrKCeT912vmsVg7",
+    "start_utc": "2026-12-06T08:27Z",
+    "end_utc": "2026-12-06T08:29Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: demand plan pass and demand-questions sweep (+0; tour-checklist topic held for a GSC query or dated family question). stopped: no-worthwhile-work; resume: 14:30Z monitor, 15:00Z ACQ-030/595/602/603 and project step",
+    "done": 0,
+    "changed": 2,
+    "tasks": "none (plan:demand +0, angle:demand-questions +0)",
+    "next": "no",
+    "wake_minutes": 331,
+    "next_due_utc": "2026-12-06T14:30Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.9,
+    "budget_used_hours_7d": 10.6,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Ready tasks: none. Event waits ACQ-396/484/513/516/517/520 (owner) and ACQ-622 (data) unchanged. Plan: demand lane planned, 0 passed (reverse mortgage: citation hosts not allowed; observation status, hospice in assisted living, Social Security in nursing homes, Medicaid assisted living, memory care timing: already on main; tour checklist: autocomplete only, forum page refused by permission check, not retried). Sweep demand-questions: same evidence, +0. Frontier 0 open, not due. Backlog fallback resting until 8 Dec 01:52Z. Projects and project discovery none due. Package 6 Dec cut (#199), next window 7 Dec 05:00Z. Monitor not due (02:30Z; next 14:30Z); Make GSC read of 2 Dec already recorded…",
+    "resume_when": "2026-12-06T14:30Z monitor and 15:00Z ACQ-030/ACQ-595/ACQ-602/ACQ-603 and project step; or a merge of #199, a new Search Console read, a reply or a tour request",
+    "sweep_due_left": [],
+    "sessions_24h": 33,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSf9kLunbfZESotka3i",
     "start_utc": "2026-12-06T07:27Z",
@@ -23308,81 +23356,12 @@
      "learn: open questions until 6 are open (0 now), then study and apply"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScp4Mw4gGRyzX58PRw",
-    "start_utc": "2026-12-04T08:35Z",
-    "end_utc": "2026-12-04T08:42Z",
-    "launch": "completion of cse_014eaiSaXRBdwHfzwqzFMN6j",
-    "outcome": "Worked: six studies F731-F736 (3 watch, 3 drop); decision rules added to PJ06 (dedicated memory-care page if the section earns no Evanston queries) and PJ08 (ready drafts are inventory). stopped: no-worthwhile-work; resume: 15:00Z PJ06/ACQ-076/ACQ-514",
-    "done": 0,
-    "changed": 9,
-    "tasks": "none (frontier F731-F736)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-04T15:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 14.0,
-    "budget_used_hours_7d": 23.8,
-    "productive_min": 7,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready tasks: none; package: cut today, next 5 Dec 05:00Z; plan and sweeps: none due (publish-ready, asset-gaps 18:02Z); projects: none due until 15:00Z; monitor: last 03:41Z, due 15:41Z; fallback: resting until 19:59Z; INSPECT rota: no row past its interval (all checked 1-4 Dec); frontier: six L questions opened and answered (Whitespark, Lincolnwood library, Nonprofit Marketing Guide, Main-Dempster Mile, St. Athanasius, Lean Startup)",
-    "resume_when": "2026-12-04T15:00Z: ACQ-076, ACQ-514 and PJ06 measurement step; or a reply, merge or new Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 48,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 6,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f736",
-      "frontier-f735",
-      "frontier-f734",
-      "frontier-f733",
-      "frontier-f732",
-      "frontier-f731"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 2,
-    "next_work": [
-     "learn: open questions until 6 are open (0 now), then study and apply"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-06T07:27Z",
+   "written_utc": "2026-12-06T08:29Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-06T08:13Z",
-     "what": "sweep angle demand-questions"
-    },
-    {
-     "utc": "2026-12-06T08:40Z",
-     "what": "planner cooldown ends"
-    },
     {
      "utc": "2026-12-06T14:30Z",
      "what": "monitor"
@@ -23398,6 +23377,14 @@
     {
      "utc": "2026-12-06T15:00Z",
      "what": "ACQ-602"
+    },
+    {
+     "utc": "2026-12-06T15:00Z",
+     "what": "ACQ-603"
+    },
+    {
+     "utc": "2026-12-06T15:00Z",
+     "what": "project step"
     }
    ]
   },
@@ -23428,7 +23415,7 @@
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": []
   },
-  "next_discovery": "Next: demand-questions sweep 08:13Z, planner cooldown ends 08:40Z, monitor 14:30Z, ACQ-030/595/602 due 15:00Z; 7 Dec package window opens 05:00Z. Waiting on Joseph: citation-host decisions (ACQ-513/516/517/520) and package #199.",
+  "next_discovery": "Due next: monitor 14:30Z; ACQ-030, ACQ-595, ACQ-602, ACQ-603 and a project step 15:00Z; demand plan and sweep 7 Dec 08:29Z; package window 7 Dec 05:00Z. Waiting on Joseph: package #199 merge and decision A (fallback phone number).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
