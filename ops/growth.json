@@ -994,6 +994,7 @@
   ]
  },
  "log": [
+  "2026-12-06T15:20Z worker ACQ-679: 15 held emails rewritten (em-1210r09 r11 r13 r14 r16 r19 r22 r24; em-1208p17 p20 p29 p35 p36 p39 p42); 4 doubles marked 'duplicate, not sent' (ACE em-1129c, Options for Aging untagged 29 Nov item, Dwelling em-1204d, Northfield Township em-1207w)",
   "2026-12-03T05:48Z worker F224: email text ready for Evanston Latinos' community resources list (em-1203l)",
   "2026-12-03 worker F244: banked post text P-DRIVE-1 for the driving guide (#163), usable once it is live",
   "2026-12-03T17:59Z worker F367: thank-you pattern for the first organization that replies or shares (ops/proposals/thank-you-first-referrer.md); used by the operator on the first reply, not before",
@@ -1032,8 +1033,7 @@
   "2026-12-04T12:15Z worker (F832): APDA Illinois Chapter proposal em-1214b ready for the operator (care partner groups in Glenview, Northbrook, Northfield), ops/proposals/apda-illinois-chapter-care-partners.md",
   "2026-12-05T06:07Z ESCG worker ACQ-623/624: 2 referrer emails prepared for ACT targets (em-1215a library social services, em-1215b congregation care team); ready_stock_hold superseded by the supervisor addendum of 5 Dec (keep 30 unsent ready).",
   "2026-12-05T06:08Z ESCG worker ACQ-625: Kenilworth Union Church care team email prepared (em-1215c); 30 unsent ready emails, the supervisor's stock.",
-  "2026-12-06T00:00Z ESCG worker sweep channel-yield: P-1203-OEP and P-EVSK-1202-HOL set shipped (state.json F-1203-01, F-1202-01 carry their tags); no group post recorded 4-5 Dec while P-HP-1204 and P-EDG-1205-B are ready; next slots P-WNK-1206 (6 Dec), P-LF-1207-B (7 Dec)",
-  "2026-12-06 worker ACQ-668: 2 held pool emails released after reading own pages (em-1209p43, em-1209p44)"
+  "2026-12-06T00:00Z ESCG worker sweep channel-yield: P-1203-OEP and P-EVSK-1202-HOL set shipped (state.json F-1203-01, F-1202-01 carry their tags); no group post recorded 4-5 Dec while P-HP-1204 and P-EDG-1205-B are ready; next slots P-WNK-1206 (6 Dec), P-LF-1207-B (7 Dec)"
  ],
  "ready": [
   {
@@ -1201,7 +1201,7 @@
    "type": "email_draft",
    "org": "Options for Aging (geriatric care management, Wilmette; keeps a public senior care resources page)",
    "for": "operator",
-   "status": "ready",
+   "status": "duplicate, not sent",
    "source": "ACQ-248 referrer list (research/evanston-referrer-list.md on drafts c6f0c93), 29 Nov 2026",
    "ref": "em-1129b",
    "created_utc": "2026-11-29T16:12Z",
@@ -1213,7 +1213,9 @@
    "link_defect": "1 Dec 2026 (ACQ-379): any Gmail draft made for this item through the Gmail connector stores every link as a google.com/url redirect. Do not send that draft. Compose in Gmail's own window from the guide's address with the plain link from this item's text or its ops/proposals file, then open the sent copy and check for google.com/url.",
    "hold_reason": "link_defect (ACQ-379, 1 Dec 2026): set back to ready only when it will be composed in Gmail's own window, not sent from a connector draft",
    "released_utc": "2026-12-05T05:16Z",
-   "release_note": "5 Dec 2026 (supervising session): the hold was for the Gmail connector's link defect; every email is now composed in Gmail's own window, so this goes with the next weekday batch. The Gmail draft, if one exists, is not used."
+   "release_note": "5 Dec 2026 (supervising session): the hold was for the Gmail connector's link defect; every email is now composed in Gmail's own window, so this goes with the next weekday batch. The Gmail draft, if one exists, is not used.",
+   "duplicate_of": "em-1210r02",
+   "duplicate_note": "6 Dec 2026 (ACQ-679): a second ready email to the same organisation; kept em-1210r02 (newer batch text read on its site 6 Dec, ends with the opt-out P.S. the first-contact rule requires); this one is not to be sent."
   },
   {
    "type": "post_text",
@@ -1580,7 +1582,7 @@
    "type": "email_draft",
    "org": "ACE Senior Care Navigators (geriatric care management, Glenview; published general address on its site)",
    "for": "operator",
-   "status": "ready",
+   "status": "duplicate, not sent",
    "created_utc": "2026-12-01T11:13Z",
    "not_before_utc": "2026-12-01T15:00Z",
    "ref_tag": "em-1129c",
@@ -1590,7 +1592,9 @@
    "link_defect": "1 Dec 2026 (ACQ-379): any Gmail draft made for this item through the Gmail connector stores every link as a google.com/url redirect. Do not send that draft. Compose in Gmail's own window from the guide's address with the plain link from this item's text or its ops/proposals file, then open the sent copy and check for google.com/url.",
    "hold_reason": "link_defect (ACQ-379, 1 Dec 2026): set back to ready only when it will be composed in Gmail's own window, not sent from a connector draft",
    "released_utc": "2026-12-05T05:16Z",
-   "release_note": "5 Dec 2026 (supervising session): the hold was for the Gmail connector's link defect; every email is now composed in Gmail's own window, so this goes with the next weekday batch. The Gmail draft, if one exists, is not used."
+   "release_note": "5 Dec 2026 (supervising session): the hold was for the Gmail connector's link defect; every email is now composed in Gmail's own window, so this goes with the next weekday batch. The Gmail draft, if one exists, is not used.",
+   "duplicate_of": "em-1210r01",
+   "duplicate_note": "6 Dec 2026 (ACQ-679): a second ready email to the same organisation; kept em-1210r01 (newer batch text read on its site 6 Dec, ends with the opt-out P.S. the first-contact rule requires); this one is not to be sent."
   },
   {
    "type": "post_text",
@@ -1838,7 +1842,7 @@
    "type": "email_draft",
    "org": "Dwelling Spaces + Places (senior move management, North Shore; published general address)",
    "for": "operator",
-   "status": "ready",
+   "status": "duplicate, not sent",
    "created_utc": "2026-12-03T02:47Z",
    "tag": "em-1204d",
    "domain_sha256": "c93f551773769fd7",
@@ -1846,7 +1850,9 @@
    "note": "ACQ-443 high-intent referrers (ops/research/high-intent-referrers-2026-12-03.md); send from Gmail's own window, never a connector draft; dup-checked 3 Dec (Gmail in:sent, state.json, growth.json) 4 Dec 2026 (F682, Kagan asking study): use the yes-or-no closing line and the reply-to-a-no in ops/proposals/F682-yes-or-no-close.md before sending.",
    "route_found": "4 Dec 2026 (F576): the business email is published in its NASMM member-directory listing (nasmm.org/find-a-move-manager, within 10 miles of 60201); use that address. Hold lifted.",
    "revised_utc": "2026-12-04T08:40Z",
-   "revised_note": "F708: subject and opening rewritten (Harry Dry tests); link now the home page, which carries the tour checklist (the levels guide does not link it)."
+   "revised_note": "F708: subject and opening rewritten (Harry Dry tests); link now the home page, which carries the tour checklist (the levels guide does not link it).",
+   "duplicate_of": "em-1210r25",
+   "duplicate_note": "6 Dec 2026 (ACQ-679): a second ready email to the same organisation; kept em-1210r25 (newer batch text read on its site 6 Dec, ends with the opt-out P.S. the first-contact rule requires); this one is not to be sent."
   },
   {
    "type": "email_draft",
@@ -2957,14 +2963,16 @@
    "source": "ACQ-649",
    "class": 2,
    "org": "Northfield Township, Glenview (general office address on its contact page)",
-   "status": "ready",
+   "status": "duplicate, not sent",
    "tag": "em-1207w",
    "not_before_utc": "2026-12-07T14:00Z",
    "weekend_ok": false,
    "domain_sha256": "a1cd1d22d6117314",
    "file": "ops/proposals/northfield-township-newsletter.md",
    "note": "Duplicate check 5 Dec 2026: absent from growth.json, state.json and Gmail Sent. Compose in Gmail's own window, never a connector draft.",
-   "created_utc": "2026-12-05T21:44Z"
+   "created_utc": "2026-12-05T21:44Z",
+   "duplicate_of": "em-1210r28",
+   "duplicate_note": "6 Dec 2026 (ACQ-679): a second ready email to the same organisation; kept em-1210r28 (newer batch text read on its site 6 Dec, ends with the opt-out P.S. the first-contact rule requires); this one is not to be sent."
   },
   {
    "type": "email_draft",
@@ -3582,8 +3590,9 @@
    "domain_sha256": "bd895b4d9253b791",
    "page": "/guides/hospital-discharge-not-safe-to-go-home/",
    "file": "ops/proposals/pool-batch1-2026-12.md",
-   "note": "Duplicate check 6 Dec 2026: domain hash absent from growth.json and state.json. Ends with the opt-out P.S.",
-   "created_utc": "2026-12-06T02:00Z"
+   "note": "Duplicate check 6 Dec 2026: domain hash absent from growth.json and state.json. Ends with the opt-out P.S. Rewritten 6 Dec 2026 (ACQ-679): held by the supervisor's similarity check; organisation page re-read 6 Dec; new text in the file, at most 0.42 against every other email.",
+   "created_utc": "2026-12-06T02:00Z",
+   "rewritten_utc": "2026-12-06T15:20Z"
   },
   {
    "type": "email_draft",
@@ -3633,8 +3642,9 @@
    "domain_sha256": "9d3784ca869c0cbc",
    "page": "/guides/hospital-discharge-not-safe-to-go-home/",
    "file": "ops/proposals/pool-batch1-2026-12.md",
-   "note": "Duplicate check 6 Dec 2026: domain hash absent from growth.json and state.json. Ends with the opt-out P.S.",
-   "created_utc": "2026-12-06T02:00Z"
+   "note": "Duplicate check 6 Dec 2026: domain hash absent from growth.json and state.json. Ends with the opt-out P.S. Rewritten 6 Dec 2026 (ACQ-679): held by the supervisor's similarity check; organisation page re-read 6 Dec; new text in the file, at most 0.42 against every other email.",
+   "created_utc": "2026-12-06T02:00Z",
+   "rewritten_utc": "2026-12-06T15:20Z"
   },
   {
    "type": "email_draft",
@@ -3786,8 +3796,9 @@
    "domain_sha256": "e2b16f3fb3e18e42",
    "page": "/guides/parent-living-alone-lonely-illinois/",
    "file": "ops/proposals/pool-batch1-2026-12.md",
-   "note": "Duplicate check 6 Dec 2026: domain hash absent from growth.json and state.json. Ends with the opt-out P.S.",
-   "created_utc": "2026-12-06T02:00Z"
+   "note": "Duplicate check 6 Dec 2026: domain hash absent from growth.json and state.json. Ends with the opt-out P.S. Rewritten 6 Dec 2026 (ACQ-679): held by the supervisor's similarity check; organisation page re-read 6 Dec; new text in the file, at most 0.42 against every other email.",
+   "created_utc": "2026-12-06T02:00Z",
+   "rewritten_utc": "2026-12-06T15:20Z"
   },
   {
    "type": "email_draft",
@@ -3996,8 +4007,9 @@
    "domain_sha256": "955145727b0423c0",
    "page": "/guides/noticed-changes-in-parent-holiday-visit/",
    "file": "ops/proposals/pool-batch1-2026-12.md",
-   "note": "Duplicate check 6 Dec 2026: domain hash absent from growth.json and state.json. Ends with the opt-out P.S.",
-   "created_utc": "2026-12-06T02:20Z"
+   "note": "Duplicate check 6 Dec 2026: domain hash absent from growth.json and state.json. Ends with the opt-out P.S. Rewritten 6 Dec 2026 (ACQ-679): held by the supervisor's similarity check; organisation page re-read 6 Dec; new text in the file, at most 0.42 against every other email.",
+   "created_utc": "2026-12-06T02:20Z",
+   "rewritten_utc": "2026-12-06T15:20Z"
   },
   {
    "type": "email_draft",
@@ -4013,8 +4025,9 @@
    "domain_sha256": "4fd6a79626f619fd",
    "page": "/guides/hospital-discharge-not-safe-to-go-home/",
    "file": "ops/proposals/pool-batch1-2026-12.md",
-   "note": "Duplicate check 6 Dec 2026: domain hash absent from growth.json and state.json. Ends with the opt-out P.S.",
-   "created_utc": "2026-12-06T02:20Z"
+   "note": "Duplicate check 6 Dec 2026: domain hash absent from growth.json and state.json. Ends with the opt-out P.S. Rewritten 6 Dec 2026 (ACQ-679): held by the supervisor's similarity check; organisation page re-read 6 Dec; new text in the file, at most 0.42 against every other email.",
+   "created_utc": "2026-12-06T02:20Z",
+   "rewritten_utc": "2026-12-06T15:20Z"
   },
   {
    "type": "email_draft",
@@ -4064,8 +4077,9 @@
    "domain_sha256": "783ade1fd17541bd",
    "page": "/guides/levels-of-senior-care-explained/",
    "file": "ops/proposals/pool-batch1-2026-12.md",
-   "note": "Duplicate check 6 Dec 2026: domain hash absent from growth.json and state.json. Ends with the opt-out P.S.",
-   "created_utc": "2026-12-06T02:20Z"
+   "note": "Duplicate check 6 Dec 2026: domain hash absent from growth.json and state.json. Ends with the opt-out P.S. Rewritten 6 Dec 2026 (ACQ-679): held by the supervisor's similarity check; organisation page re-read 6 Dec; new text in the file, at most 0.42 against every other email.",
+   "created_utc": "2026-12-06T02:20Z",
+   "rewritten_utc": "2026-12-06T15:20Z"
   },
   {
    "type": "email_draft",
@@ -4115,8 +4129,9 @@
    "domain_sha256": "50ee58f82ea1f0db",
    "page": "/guides/noticed-changes-in-parent-holiday-visit/",
    "file": "ops/proposals/pool-batch1-2026-12.md",
-   "note": "Duplicate check 6 Dec 2026: domain hash absent from growth.json and state.json. Ends with the opt-out P.S.",
-   "created_utc": "2026-12-06T02:20Z"
+   "note": "Duplicate check 6 Dec 2026: domain hash absent from growth.json and state.json. Ends with the opt-out P.S. Rewritten 6 Dec 2026 (ACQ-679): held by the supervisor's similarity check; organisation page re-read 6 Dec; new text in the file, at most 0.42 against every other email.",
+   "created_utc": "2026-12-06T02:20Z",
+   "rewritten_utc": "2026-12-06T15:20Z"
   },
   {
    "type": "email_draft",
@@ -4639,7 +4654,7 @@
    "source": "ACQ-670",
    "class": "home care",
    "variant": "C",
-   "org": "Epitome of Care & Quality, Skokie",
+   "org": "Epitome of Care & Quality, Chicago (W. Peterson Ave.)",
    "status": "ready",
    "tag": "em-1210r09",
    "not_before_utc": "2026-12-10T14:00Z",
@@ -4647,8 +4662,9 @@
    "domain_sha256": "ebff835abc559d49",
    "page": "/guides/medicare-home-health-care/",
    "file": "ops/proposals/pool-batch2-registries-2026-12.md",
-   "note": "Registry pass 6 Dec 2026; fact read on the organisation's own site today; duplicate check clean. Ends with the opt-out P.S.",
-   "created_utc": "2026-12-06T10:32Z"
+   "note": "Registry pass 6 Dec 2026; fact read on the organisation's own site today; duplicate check clean. Ends with the opt-out P.S. Rewritten 6 Dec 2026 (ACQ-679): held by the supervisor's similarity check; organisation page re-read 6 Dec; new text in the file, at most 0.42 against every other email.",
+   "created_utc": "2026-12-06T10:32Z",
+   "rewritten_utc": "2026-12-06T15:20Z"
   },
   {
    "type": "email_draft",
@@ -4681,8 +4697,9 @@
    "domain_sha256": "ce11ef657f651e75",
    "page": "/guides/medicare-home-health-care/",
    "file": "ops/proposals/pool-batch2-registries-2026-12.md",
-   "note": "Registry pass 6 Dec 2026; fact read on the organisation's own site today; duplicate check clean. Ends with the opt-out P.S.",
-   "created_utc": "2026-12-06T10:32Z"
+   "note": "Registry pass 6 Dec 2026; fact read on the organisation's own site today; duplicate check clean. Ends with the opt-out P.S. Rewritten 6 Dec 2026 (ACQ-679): held by the supervisor's similarity check; organisation page re-read 6 Dec; new text in the file, at most 0.42 against every other email.",
+   "created_utc": "2026-12-06T10:32Z",
+   "rewritten_utc": "2026-12-06T15:20Z"
   },
   {
    "type": "email_draft",
@@ -4715,8 +4732,9 @@
    "domain_sha256": "47fd8e37da56b1c0",
    "page": "/guides/illinois-community-care-program/",
    "file": "ops/proposals/pool-batch2-registries-2026-12.md",
-   "note": "Registry pass 6 Dec 2026; fact read on the organisation's own site today; duplicate check clean. Ends with the opt-out P.S.",
-   "created_utc": "2026-12-06T10:32Z"
+   "note": "Registry pass 6 Dec 2026; fact read on the organisation's own site today; duplicate check clean. Ends with the opt-out P.S. Rewritten 6 Dec 2026 (ACQ-679): held by the supervisor's similarity check; organisation page re-read 6 Dec; new text in the file, at most 0.42 against every other email.",
+   "created_utc": "2026-12-06T10:32Z",
+   "rewritten_utc": "2026-12-06T15:20Z"
   },
   {
    "type": "email_draft",
@@ -4732,8 +4750,9 @@
    "domain_sha256": "01e1bf5c2ebca539",
    "page": "/guides/home-care-or-assisted-living-illinois/",
    "file": "ops/proposals/pool-batch2-registries-2026-12.md",
-   "note": "Registry pass 6 Dec 2026; fact read on the organisation's own site today; duplicate check clean. Ends with the opt-out P.S.",
-   "created_utc": "2026-12-06T10:32Z"
+   "note": "Registry pass 6 Dec 2026; fact read on the organisation's own site today; duplicate check clean. Ends with the opt-out P.S. Rewritten 6 Dec 2026 (ACQ-679): held by the supervisor's similarity check; organisation page re-read 6 Dec; new text in the file, at most 0.42 against every other email.",
+   "created_utc": "2026-12-06T10:32Z",
+   "rewritten_utc": "2026-12-06T15:20Z"
   },
   {
    "type": "email_draft",
@@ -4766,8 +4785,9 @@
    "domain_sha256": "75dc66ffef342151",
    "page": "/guides/home-care-or-assisted-living-illinois/",
    "file": "ops/proposals/pool-batch2-registries-2026-12.md",
-   "note": "Registry pass 6 Dec 2026; fact read on the organisation's own site today; duplicate check clean. Ends with the opt-out P.S.",
-   "created_utc": "2026-12-06T10:32Z"
+   "note": "Registry pass 6 Dec 2026; fact read on the organisation's own site today; duplicate check clean. Ends with the opt-out P.S. Rewritten 6 Dec 2026 (ACQ-679): held by the supervisor's similarity check; organisation page re-read 6 Dec; new text in the file, at most 0.42 against every other email.",
+   "created_utc": "2026-12-06T10:32Z",
+   "rewritten_utc": "2026-12-06T15:20Z"
   },
   {
    "type": "email_draft",
@@ -4817,8 +4837,9 @@
    "domain_sha256": "abbf696fcd09f3a2",
    "page": "/guides/home-care-or-assisted-living-illinois/",
    "file": "ops/proposals/pool-batch2-registries-2026-12.md",
-   "note": "Registry pass 6 Dec 2026; fact read on the organisation's own site today; duplicate check clean. Ends with the opt-out P.S.",
-   "created_utc": "2026-12-06T10:32Z"
+   "note": "Registry pass 6 Dec 2026; fact read on the organisation's own site today; duplicate check clean. Ends with the opt-out P.S. Rewritten 6 Dec 2026 (ACQ-679): held by the supervisor's similarity check; organisation page re-read 6 Dec; new text in the file, at most 0.42 against every other email.",
+   "created_utc": "2026-12-06T10:32Z",
+   "rewritten_utc": "2026-12-06T15:20Z"
   },
   {
    "type": "email_draft",
@@ -4868,8 +4889,9 @@
    "domain_sha256": "b2bdf0e2069f1fea",
    "page": "/guides/home-care-or-assisted-living-illinois/",
    "file": "ops/proposals/pool-batch2-registries-2026-12.md",
-   "note": "Registry pass 6 Dec 2026; fact read on the organisation's own site today; duplicate check clean. Ends with the opt-out P.S.",
-   "created_utc": "2026-12-06T10:32Z"
+   "note": "Registry pass 6 Dec 2026; fact read on the organisation's own site today; duplicate check clean. Ends with the opt-out P.S. Rewritten 6 Dec 2026 (ACQ-679): held by the supervisor's similarity check; organisation page re-read 6 Dec; new text in the file, at most 0.42 against every other email.",
+   "created_utc": "2026-12-06T10:32Z",
+   "rewritten_utc": "2026-12-06T15:20Z"
   },
   {
    "type": "email_draft",
@@ -4902,8 +4924,9 @@
    "domain_sha256": "fc32bc929ad8da6f",
    "page": "/guides/home-care-or-assisted-living-illinois/",
    "file": "ops/proposals/pool-batch2-registries-2026-12.md",
-   "note": "Registry pass 6 Dec 2026; fact read on the organisation's own site today; duplicate check clean. Ends with the opt-out P.S.",
-   "created_utc": "2026-12-06T10:32Z"
+   "note": "Registry pass 6 Dec 2026; fact read on the organisation's own site today; duplicate check clean. Ends with the opt-out P.S. Rewritten 6 Dec 2026 (ACQ-679): held by the supervisor's similarity check; organisation page re-read 6 Dec; new text in the file, at most 0.42 against every other email.",
+   "created_utc": "2026-12-06T10:32Z",
+   "rewritten_utc": "2026-12-06T15:20Z"
   },
   {
    "type": "email_draft",

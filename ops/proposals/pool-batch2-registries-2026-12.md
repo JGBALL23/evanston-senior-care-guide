@@ -172,14 +172,17 @@ P.S. If you would rather I not write again, reply no.
 
 ## 9. Epitome of Care & Quality (home care, variant C)
 
+(Office on W. Peterson Ave., Chicago, per its own site 6 Dec 2026; the earlier text called it a Skokie agency.)
+
 - Send to: info@epitomeofcareandquality.com (general address on https://www.epitomeofcareandquality.com/, read 6 Dec 2026)
 - Tag: em-1210r09; not before 2026-12-10T14:00Z
+- Rewritten 6 Dec 2026 (ESCG worker ACQ-679): held by the similarity check; organisation page re-read 6 Dec 2026; now at most 0.42 against every other email in both batches (word-sequence ratio after link removal).
 
 Subject: A free page you are welcome to share
 
 Hello,
 
-Your Skokie agency provides home health and nursing services across Cook, DuPage and two other counties. Our page on what Medicare covers for home health care, and who qualifies, is for the families who ask you that first:
+Your team on Peterson Avenue offers skilled nursing at home (wound care, chronic disease monitoring, post-hospital transitional care) as well as non-medical help such as respite and meal preparation, across Cook, DuPage, Lake and Will counties. Families who call after a hospital stay often ask which of those Medicare pays for. Our page sets out the skilled-need and homebound test and what home health has never covered:
 
 https://evanstonseniorcareguide.com/guides/medicare-home-health-care/?ref=em-1210r09
 
@@ -216,12 +219,13 @@ P.S. If you would rather I not write again, reply no.
 
 - Send to: info@safaricareinc.com (general address on https://www.safaricareinc.com/, read 6 Dec 2026)
 - Tag: em-1210r11; not before 2026-12-10T14:00Z
+- Rewritten 6 Dec 2026 (ESCG worker ACQ-679): held by the similarity check; organisation page re-read 6 Dec 2026; now at most 0.42 against every other email in both batches (word-sequence ratio after link removal).
 
 Subject: One question about a page for families
 
 Hello,
 
-Your agency provides home health care and lets families set appointments online. Our page on what Medicare covers for home health care, and who qualifies, is for the families who ask you that first:
+Safari Care lists certified nursing assistants, skilled nursing, home health aides, caregivers and transportation from its Peterson Avenue office, and accepts insurance. When a physician has prescribed care at home, families ask whether Medicare will pay for an aide as well; our page answers that, including how often visits come and what to do when an agency says they are ending:
 
 https://evanstonseniorcareguide.com/guides/medicare-home-health-care/?ref=em-1210r11
 
@@ -258,12 +262,13 @@ P.S. If you would rather I not write again, reply no.
 
 - Send to: admin@aicareinc.com (role address on https://www.aicareinc.com/, read 6 Dec 2026)
 - Tag: em-1210r13; not before 2026-12-10T14:00Z
+- Rewritten 6 Dec 2026 (ESCG worker ACQ-679): held by the similarity check; organisation page re-read 6 Dec 2026; now at most 0.42 against every other email in both batches (word-sequence ratio after link removal).
 
 Subject: A free page for the families you see
 
 Hello,
 
-Your agency provides homemaker and daily living help at home. Our page on the Illinois Community Care Program, the state's in-home services for people 60 and older, is for families who ask how homemaker help gets paid for:
+AICARE's list of daily living help (bathing, meal preparation, money management, laundry, telephoning, help outside the home) is the kind of in-home help families ask the state to pay for. Our page on the Illinois Community Care Program explains who qualifies at 60 and older, why two agencies are involved, and how a family starts:
 
 https://evanstonseniorcareguide.com/guides/illinois-community-care-program/?ref=em-1210r13
 
@@ -279,12 +284,13 @@ P.S. If you would rather I not write again, reply no.
 
 - Send to: info@bestinhomeservice.com (general address on https://bestinhomeservice.com/, read 6 Dec 2026)
 - Tag: em-1210r14; not before 2026-12-10T14:00Z
+- Rewritten 6 Dec 2026 (ESCG worker ACQ-679): held by the similarity check; organisation page re-read 6 Dec 2026; now at most 0.42 against every other email in both batches (word-sequence ratio after link removal).
 
 Subject: One question about a page for families
 
 Hello,
 
-Your Northbrook agency serves the North Shore and more than 30 communities, with care available around the clock. Our page comparing home care with assisted living in Illinois, cost and safety side by side, is for the families weighing the two:
+Your home page names the moments when families call you: missed medications, a fall or hospital stay, signs of memory loss, an exhausted family caregiver. At that point many also ask whether a move would be safer. Our page puts Illinois figures for paid help at home next to assisted living, with what Medicare, the Community Care Program and Supportive Living each pay for:
 
 https://evanstonseniorcareguide.com/guides/home-care-or-assisted-living-illinois/?ref=em-1210r14
 
@@ -321,12 +327,13 @@ P.S. If you would rather I not write again, reply no.
 
 - Send to: info@carelinkplus.org (general address on https://www.carelinkplus.org/, read 6 Dec 2026)
 - Tag: em-1210r16; not before 2026-12-10T14:00Z
+- Rewritten 6 Dec 2026 (ESCG worker ACQ-679): held by the similarity check; organisation page re-read 6 Dec 2026; now at most 0.42 against every other email in both batches (word-sequence ratio after link removal).
 
 Subject: A free page for the families you see
 
 Hello,
 
-Your agency works from its office on Milwaukee Avenue in Glenview. Our page comparing home care with assisted living in Illinois, cost and safety side by side, is for the families weighing the two:
+Carelink Plus offers live-in and hourly care from Glenview, and one family on your site describes round-the-clock care for a mother with end-stage dementia. Families deciding between live-in help and a move often want the costs in one place; our Illinois page sets them out, with what Medicare and the state's programs pay at home and in Supportive Living:
 
 https://evanstonseniorcareguide.com/guides/home-care-or-assisted-living-illinois/?ref=em-1210r16
 
@@ -384,12 +391,13 @@ P.S. If you would rather I not write again, reply no.
 
 - Send to: inquiry@genesiscaregiving.com (role address on https://www.genesiscaregiving.com/, read 6 Dec 2026)
 - Tag: em-1210r19; not before 2026-12-10T14:00Z
+- Rewritten 6 Dec 2026 (ESCG worker ACQ-679): held by the similarity check; organisation page re-read 6 Dec 2026; now at most 0.42 against every other email in both batches (word-sequence ratio after link removal).
 
 Subject: A free page for the families you see
 
 Hello,
 
-Your Glenview agency provides personal care at home and takes quote requests online. Our page comparing home care with assisted living in Illinois, cost and safety side by side, is for the families weighing the two:
+Genesis Caregiving offers 24-hour, live-in and respite care in Glenview, and its mission speaks of care that stays affordable. Respite is often when a family first asks how long help at home can last and what it would cost against a move. Our page answers with Illinois figures and the questions that decide it:
 
 https://evanstonseniorcareguide.com/guides/home-care-or-assisted-living-illinois/?ref=em-1210r19
 
@@ -447,12 +455,13 @@ P.S. If you would rather I not write again, reply no.
 
 - Send to: info@pavelyhomecare.com (general address on https://pavelyhomecare.com/, read 6 Dec 2026)
 - Tag: em-1210r22; not before 2026-12-10T14:00Z
+- Rewritten 6 Dec 2026 (ESCG worker ACQ-679): held by the similarity check; organisation page re-read 6 Dec 2026; now at most 0.42 against every other email in both batches (word-sequence ratio after link removal).
 
 Subject: A free page for the families you see
 
 Hello,
 
-Your Lincolnwood agency serves Chicago and nearby suburbs including Skokie. Our page comparing home care with assisted living in Illinois, cost and safety side by side, is for the families weighing the two:
+Pavely Home Care, from Lincolnwood, matches clients with caregivers who speak Spanish or Assyrian where it can, and your home page frames care at home as the alternative to assisted living or a nursing home. For a family weighing exactly that, our page lists what each costs in Illinois and which public programs pay at home:
 
 https://evanstonseniorcareguide.com/guides/home-care-or-assisted-living-illinois/?ref=em-1210r22
 
@@ -489,12 +498,13 @@ P.S. If you would rather I not write again, reply no.
 
 - Send to: info@toptierhcs.com (general address on https://toptierhomecareservices.com/, read 6 Dec 2026)
 - Tag: em-1210r24; not before 2026-12-10T14:00Z
+- Rewritten 6 Dec 2026 (ESCG worker ACQ-679): held by the similarity check; organisation page re-read 6 Dec 2026; now at most 0.42 against every other email in both batches (word-sequence ratio after link removal).
 
 Subject: A free page you are welcome to share
 
 Hello,
 
-Your site presents in-home care as an alternative to assisted living or a nursing home. Our page comparing home care with assisted living in Illinois, cost and safety side by side, is for families deciding between exactly those:
+Top Tier lists errands, bathing, dressing, laundry and medication reminders among its non-medical services, and says plainly that care at home is an alternative to an assisted living facility. Our page gives a family the Illinois numbers for both, plus the questions that settle which one fits a parent:
 
 https://evanstonseniorcareguide.com/guides/home-care-or-assisted-living-illinois/?ref=em-1210r24
 

@@ -342,12 +342,13 @@ P.S. If you would rather I not write again, reply no.
 
 - Send to: info@firstchurchevanston.org (general address on https://www.firstchurchevanston.org/ministries, read 6 Dec 2026)
 - Tag: em-1208p17; not before 2026-12-08T14:00Z
+- Rewritten 6 Dec 2026 (ESCG worker ACQ-679): held by the similarity check; organisation page re-read 6 Dec 2026; now at most 0.42 against every other email in both batches (word-sequence ratio after link removal).
 
 Subject: One question about a page for families
 
 Hello,
 
-Your deacons make hospital calls and bring meals after surgery. Our page on what to do when the hospital says a parent is ready to leave but cannot safely go home is written for the families they visit:
+First Congregational's deacons make hospital calls and bring meals after surgery. Sometimes the hard moment comes at discharge, when a parent is cleared to leave but home is not safe. Our page tells the family they are part of the discharge planning team, what to tell staff, and how to question a discharge that seems too soon:
 
 https://evanstonseniorcareguide.com/guides/hospital-discharge-not-safe-to-go-home/?ref=em-1208p17
 
@@ -405,12 +406,13 @@ P.S. If you would rather I not write again, reply no.
 
 - Send to: info@jrctogether.org (general address on https://jrctogether.org/about-us/faq/, read 6 Dec 2026)
 - Tag: em-1208p20; not before 2026-12-08T14:00Z
+- Rewritten 6 Dec 2026 (ESCG worker ACQ-679): held by the similarity check; organisation page re-read 6 Dec 2026; now at most 0.42 against every other email in both batches (word-sequence ratio after link removal).
 
 Subject: One question about a page for families
 
 Hello,
 
-JRC's clergy visit members in hospital and keep an after-hours pastoral line. Our page on what to do when the hospital says a parent is ready to leave but cannot safely go home is written for the families they sit with:
+JRC's rabbi and cantor visit members in hospital and keep an after-hours pastoral line. When a member's parent is told they are ready to leave hospital but cannot manage at home, our page covers what to say to the discharge planner, rehab in a nursing home, and whether Original Medicare pays for it:
 
 https://evanstonseniorcareguide.com/guides/hospital-discharge-not-safe-to-go-home/?ref=em-1208p20
 
@@ -594,12 +596,13 @@ P.S. If you would rather I not write again, reply no.
 
 - Send to: info@rtfunerals.com (general address on https://www.rtfunerals.com/, read 6 Dec 2026)
 - Tag: em-1208p29; not before 2026-12-08T14:00Z
+- Rewritten 6 Dec 2026 (ESCG worker ACQ-679): held by the similarity check; organisation page re-read 6 Dec 2026; now at most 0.42 against every other email in both batches (word-sequence ratio after link removal).
 
 Subject: One question about a page for families
 
 Hello,
 
-Your home page sends families to grief support alongside pre-planning. Our page on what help there is in Illinois for a surviving parent who now lives alone is written for their children:
+Reuland & Turnbough on North Western Avenue in Lake Forest offers grief support alongside pre-planning. After a funeral, the children often go home worried about the parent left alone in the house. Our page for them covers who to call first, Illinois Care Connections devices, meals in company, and staying at home or moving:
 
 https://evanstonseniorcareguide.com/guides/parent-living-alone-lonely-illinois/?ref=em-1208p29
 
@@ -722,12 +725,13 @@ P.S. If you would rather I not write again, reply no.
 
 - Send to: communications@firstpresevanston.org (role address on https://firstpresevanston.org/care-and-support/pastoral-care/, read 6 Dec 2026)
 - Tag: em-1208p35; not before 2026-12-08T14:00Z
+- Rewritten 6 Dec 2026 (ESCG worker ACQ-679): held by the similarity check; organisation page re-read 6 Dec 2026; now at most 0.42 against every other email in both batches (word-sequence ratio after link removal).
 
 Subject: One question about a page for families
 
 Hello,
 
-Your Care and Support page offers trained members after every Sunday service to pray with anyone who asks. Many of those conversations follow a holiday visit, and our page on what to do after noticing changes in a parent is written for that week:
+First Pres has Sunday prayer companions, Zoom prayer gatherings and a faith community nurse who links members to resources in the community and health care systems. After the holidays, members may bring that nurse what they noticed in a parent. Our page suggests writing it down, booking the yearly Wellness visit with its memory check, and one call to the Senior HelpLine:
 
 https://evanstonseniorcareguide.com/guides/noticed-changes-in-parent-holiday-visit/?ref=em-1208p35
 
@@ -743,12 +747,13 @@ P.S. If you would rather I not write again, reply no.
 
 - Send to: office@steglencoe.org (general address on https://www.steglencoe.org/pastoral-care, read 6 Dec 2026)
 - Tag: em-1208p36; not before 2026-12-08T14:00Z
+- Rewritten 6 Dec 2026 (ESCG worker ACQ-679): held by the similarity check; organisation page re-read 6 Dec 2026; now at most 0.42 against every other email in both batches (word-sequence ratio after link removal).
 
 Subject: A free page you are welcome to share
 
 Hello,
 
-Your priests and lay ministers visit people at home and in hospital in Glencoe. Our page on what to do when the hospital says a parent is ready to leave but cannot safely go home is written for the families they visit:
+At St. Elisabeth's in Glencoe a priest or trained lay minister visits at home or in hospital, sometimes bringing Eucharist from the reserved sacrament. If a parishioner's parent is being discharged before home is ready, our page explains the family's place on the discharge planning team and when a rehab stay is covered:
 
 https://evanstonseniorcareguide.com/guides/hospital-discharge-not-safe-to-go-home/?ref=em-1208p36
 
@@ -806,12 +811,13 @@ P.S. If you would rather I not write again, reply no.
 
 - Send to: info@bhbe.org (general address on https://www.bhbe.org/jewish-life/lifecycles/, read 6 Dec 2026)
 - Tag: em-1208p39; not before 2026-12-08T14:00Z
+- Rewritten 6 Dec 2026 (ESCG worker ACQ-679): held by the similarity check; organisation page re-read 6 Dec 2026; now at most 0.42 against every other email in both batches (word-sequence ratio after link removal).
 
 Subject: A free page you are welcome to share
 
 Hello,
 
-Your Lifecycles page promises comfort and support to members in troubled times. For members caring for an ageing parent, our page on the difference between assisted living, memory care, skilled nursing and rehab answers the first questions:
+BHBE's clergy practise bikur cholim, visiting members hospitalized or recovering across the metropolitan area, and ask families to call the office because hospitals cannot notify the synagogue. Recovery is often when a family first hears the words skilled nursing, rehab or memory care. Our page sets out how assisted living and those three differ, and how to tell which applies:
 
 https://evanstonseniorcareguide.com/guides/levels-of-senior-care-explained/?ref=em-1208p39
 
@@ -869,12 +875,13 @@ P.S. If you would rather I not write again, reply no.
 
 - Send to: editorial@makeitbetter.com (role address on https://better.net/contact-us/, read 6 Dec 2026)
 - Tag: em-1208p42; not before 2026-12-08T14:00Z
+- Rewritten 6 Dec 2026 (ESCG worker ACQ-679): held by the similarity check; organisation page re-read 6 Dec 2026; now at most 0.42 against every other email in both batches (word-sequence ratio after link removal).
 
 Subject: A free page you are welcome to share
 
 Hello,
 
-Make It Better invites North Shore content and sends the Better Letter. Our page on what to do after noticing changes in a parent during a holiday visit is free and local, and may suit a January item:
+Make It Better is based in Wilmette, invites readers to send content, and its Better Letter shares tips and resources for living with greater purpose and joy. Our page for adult children who saw a parent struggling over the holidays (what to write down, the Medicare yearly Wellness visit and its memory check, one call to the Senior HelpLine) could fit a January wellness item:
 
 https://evanstonseniorcareguide.com/guides/noticed-changes-in-parent-holiday-visit/?ref=em-1208p42
 

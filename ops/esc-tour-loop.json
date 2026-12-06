@@ -875,21 +875,6 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-05T05:13Z",
    "note": " | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG): 0 of 10 ready; routes checked today in ops/research/listings-2026-12-05.md. 211 Metro Chicago's free Resource Listing Application is the strongest form but its inclusion policy needs a public contact email on the site (none on main today); New Trier Township's Agency Resource Directory is 403 here (rules unreadable); EPL directory and the City's community-resources page are 404; Alzheimer's/AARP finder and BBB list providers or businesses only. Unblocks with a public contact address on the site (supervising session or Joseph) and the supervising session's browser for New Trier Township. | 5 Dec (supervising session, 10:05Z): New Trier Township's Agency Resource Directory read in a browser: 35 listings, all agencies (non-profits, schools, counselling and senior-service providers) chosen by the township, with no add-a-listing route on the page. Verdict: drop as a listing; its Senior Services category is a referrer list, not a form. 2-1-1 Metro Chicago is the one form left: the site gets its public contact line through the new site-fix task, and the application text is prepared there. This task is done when that application is submitted."
-  },
-  {
-   "id": "ACQ-679",
-   "task": "REWRITE 15 NEAR-SAME EMAILS AND REMOVE ONE DOUBLE, before Monday 7 Dec 17:00 UTC. The supervising session's similarity check (6 Dec, threshold 0.72 after the greeting, link, disclosure, signature and P.S. are stripped) holds these because their text is too close to another email in the same batch: em-1210r09 (like r06), r11 (like r05), r13 (like r10), r14 (like r08), r16, r19 and r22 (all like r01), r24 (like r12); em-1208p17 and p20 (like p05), p29 (like p11), p35 (like p14), p36 (like p15), p39 (like p18), p42 (like p33). For each, open the organisation's own page again and rewrite so that at least half of the words before the disclosure could only be written to that organisation (what it does, whom it serves, a named program or town, read that day); keep the variant's question, the one tagged link, the disclosure and the P.S. Do not pad. Update the proposal files and the growth.json items. ALSO: ACE Senior Care Navigators has two ready emails (an older draft of 1 Dec with no tag, and em-1210r01); keep the better one and mark the other 'duplicate, not sent'. Then check every ready email item in growth.json for a second ready item to the same organisation or the same small domain, and mark doubles the same way; say how many were found.",
-   "workstream": "partnerships",
-   "lane": "partnerships",
-   "source": "supervisor",
-   "key": "rewrite-near-same-emails-2026-12-06",
-   "priority": 1,
-   "evidence": "6 Dec 2026, /home/claude/mig/similarity_guard.py over the 70 emails of pool-batch1 and pool-batch2: 55 pass, 15 held at 0.72 to 0.82. growth.json: two ready items for ACE Senior Care Navigators. The owner asked on 6 Dec why prepared emails are not sent; from Monday the supervising session sends about 60 a day in rounds instead of 20, so held emails now cost sends.",
-   "expected_tour_acquisition_value": "15 more first contacts go out this week instead of waiting, each one written for its reader; no organisation gets two emails.",
-   "executor": "worker (research and preparation only); the supervising session sends",
-   "done_when": "All 15 are rewritten in the proposal files and growth.json, the double is marked, and the result says how many other doubles were found.",
-   "status": "ready",
-   "found_utc": "2026-12-06T14:32Z"
   }
  ],
  "completed": [
@@ -18080,6 +18065,31 @@
    },
    "done_utc": "2026-12-06T13:15Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-679",
+   "task": "REWRITE 15 NEAR-SAME EMAILS AND REMOVE ONE DOUBLE, before Monday 7 Dec 17:00 UTC. The supervising session's similarity check (6 Dec, threshold 0.72 after the greeting, link, disclosure, signature and P.S. are stripped) holds these because their text is too close to another email in the same batch: em-1210r09 (like r06), r11 (like r05), r13 (like r10), r14 (like r08), r16, r19 and r22 (all like r01), r24 (like r12); em-1208p17 and p20 (like p05), p29 (like p11), p35 (like p14), p36 (like p15), p39 (like p18), p42 (like p33). For each, open the organisation's own page again and rewrite so that at least half of the words before the disclosure could only be written to that organisation (what it does, whom it serves, a named program or town, read that day); keep the variant's question, the one tagged link, the disclosure and the P.S. Do not pad. Update the proposal files and the growth.json items. ALSO: ACE Senior Care Navigators has two ready emails (an older draft of 1 Dec with no tag, and em-1210r01); keep the better one and mark the other 'duplicate, not sent'. Then check every ready email item in growth.json for a second ready item to the same organisation or the same small domain, and mark doubles the same way; say how many were found.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "supervisor",
+   "key": "rewrite-near-same-emails-2026-12-06",
+   "priority": 1,
+   "evidence": "6 Dec 2026, /home/claude/mig/similarity_guard.py over the 70 emails of pool-batch1 and pool-batch2: 55 pass, 15 held at 0.72 to 0.82. growth.json: two ready items for ACE Senior Care Navigators. The owner asked on 6 Dec why prepared emails are not sent; from Monday the supervising session sends about 60 a day in rounds instead of 20, so held emails now cost sends.",
+   "expected_tour_acquisition_value": "15 more first contacts go out this week instead of waiting, each one written for its reader; no organisation gets two emails.",
+   "executor": "worker (research and preparation only); the supervising session sends",
+   "done_when": "All 15 are rewritten in the proposal files and growth.json, the double is marked, and the result says how many other doubles were found.",
+   "status": "done",
+   "found_utc": "2026-12-06T14:32Z",
+   "result": "All 15 held emails rewritten in ops/proposals/pool-batch1-2026-12.md and pool-batch2-registries-2026-12.md after re-reading each organisation's own page on 6 Dec 2026 (em-1210r09 r11 r13 r14 r16 r19 r22 r24; em-1208p17 p20 p29 p35 p36 p39 p42). Each keeps its variant question, its one tagged link, the disclosure and the P.S.; most words before the disclosure now name what only that organisation does (e.g. Epitome's four counties and skilled services, Pavely's Spanish and Assyrian caregivers, First Pres's faith community nurse, BHBE's bikur cholim and HIPAA note). Correction found while re-reading: em-1210r09 called Epitome a Skokie agency; its site gives a W. Peterson Ave., Chicago office, so the text and growth.json org were fixed. Doubles: 4 organisations had two ready emails (ACE Senior Care Navigators em-1129c, Options for Aging untagged 29 Nov item, Dwelling Spaces + Places em-1204d, Northfield Township em-1207w); each older one marked 'duplicate, not sent' in growth.json, keeping the batch version with the opt-out P.S. None of the four domains appears in Gmail Sent. Same-domain public bodies (City of Evanston offices, Illinois agencies) are distinct offices, not doubles.",
+   "verdicts": "Highest similarity of a rewritten email against all 72 in both batches: 0.42 (word-sequence ratio, link stripped; the held pairs scored 0.72-0.81 by the same measure, matching the supervisor's list). Highest remaining pair in the batches: 0.69 (p38/p41, below the 0.72 threshold).",
+   "sources": "Organisation pages fetched 6 Dec 2026: epitomeofcareandquality.com, safaricareinc.com, aicareinc.com, bestinhomeservice.com, carelinkplus.org, genesiscaregiving.com, pavelyhomecare.com, toptierhomecareservices.com, firstchurchevanston.org/ministries, jrctogether.org/about-us/faq/, rtfunerals.com, firstpresevanston.org/care-and-support/pastoral-care/, steglencoe.org/pastoral-care, bhbe.org lifecycles and illness-recovery, better.net contact and about.",
+   "lesson": "Registry-pass emails that share one guide link drift into the same sentence describing the guide; describing the guide through the organisation's own services keeps them apart.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/pool-batch1-2026-12.md, ops/proposals/pool-batch2-registries-2026-12.md, ops/growth.json"
+   },
+   "done_utc": "2026-12-06T14:47Z",
+   "minutes": 5
   }
  ],
  "blocked": [],
@@ -18090,7 +18100,7 @@
   "picked": "none ready; I01 inspection after #209 recorded in ops/strategy/inspect-log.md",
   "why": "Worked: I01 outside-link inspection after #209 went live (12 of 12 clean, sitemap matches main); stopped: no-worthwhile-work; resume: monitor 14:30Z, ACQ-030/595/602/603 15:00Z"
  },
- "last_verified_action": "ACQ-677 done 2026-12-06T13:15Z: Review PR #210 (claude/reverse-mortgage-same-sex-spouse, commit dc7e0d4, from main 593fb3c) adds one sentence to 'If a spouse is still living at home': the CFP…",
+ "last_verified_action": "ACQ-679 done 2026-12-06T14:47Z: All 15 held emails rewritten in ops/proposals/pool-batch1-2026-12.md and pool-batch2-registries-2026-12.md after re-reading each organisation's own page on 6 D…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -19063,8 +19073,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf6abX4gLVhiGjwCBg",
-   "utc": "2026-12-06T14:43Z",
-   "since_utc": "2026-12-06T14:41Z"
+   "utc": "2026-12-06T14:47Z",
+   "since_utc": "2026-12-06T14:41Z",
+   "productive_min": 5,
+   "deliverables": [
+    "email_draft:ops/proposals/pool-batch1-2026-12.md, ops/proposals/pool-batch2-registries-2026-12.md, ops/growth.json"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-06T14:43Z"
@@ -23722,7 +23736,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [],
-    "owner_open": 0,
+    "owner_open": 3,
     "cooldown_until_utc": "2026-12-06T18:44Z",
     "last_planned_utc": "2026-12-06T06:44Z",
     "last_plan_result": "6 Dec 2026: evidence = asset-gaps sweep of this session (no GSC read newer than 2 Dec; every query with 3+ impressions has a live page; DEMAND Open emptied, its topic already live). Build owner_open 2 drafts pages, both in batch #195. Nothing passes the gate on new evidence.",

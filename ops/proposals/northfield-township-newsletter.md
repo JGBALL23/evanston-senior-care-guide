@@ -1,5 +1,7 @@
 # Proposal: Northfield Township, Glenview (general office address on its contact page)
 
+**6 Dec 2026 (ESCG worker ACQ-679): DUPLICATE, NOT TO BE SENT.** A newer ready email to the same organisation is in ops/proposals/pool-batch2-registries-2026-12.md (it ends with the opt-out P.S. the first-contact rule requires); growth.json marks this item "duplicate, not sent".
+
 Prepared by the ESCG worker on 5 Dec 2026 for ACQ-649 (class 2). For the supervising session, which sends. Not sent; no Gmail draft. Compose in Gmail's own window from the guide's address with the plain link below, then check the sent copy has no google.com/url link.
 
 - **Page read on 5 Dec 2026:** https://northfieldtownship.com/contact/. Its home page links the 2026 township newsletter and an email update list.

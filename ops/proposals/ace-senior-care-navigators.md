@@ -1,5 +1,7 @@
 # Proposal: ACE Senior Care Navigators (geriatric care management, Glenview)
 
+**6 Dec 2026 (ESCG worker ACQ-679): DUPLICATE, NOT TO BE SENT.** A newer ready email to the same organisation is in ops/proposals/pool-batch2-registries-2026-12.md (it ends with the opt-out P.S. the first-contact rule requires); growth.json marks this item "duplicate, not sent".
+
 Prepared by the ESCG worker, 29 Nov 2026 (cse_014eaiSe18du6eWQ2mfTS4Az), from research/evanston-referrer-list.md on drafts. For the outreach operator; not sent.
 
 - Page read 29 Nov 2026: https://www.aceseniorcare.com/about/ (founded 2020 by an occupational therapist and dementia care specialist; helps families who know a senior needs "something different" but not where to start).

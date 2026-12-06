@@ -1,5 +1,7 @@
 # Proposal: Dwelling Spaces + Places (senior move management, North Shore)
 
+**6 Dec 2026 (ESCG worker ACQ-679): DUPLICATE, NOT TO BE SENT.** A newer ready email to the same organisation is in ops/proposals/pool-batch2-registries-2026-12.md (it ends with the opt-out P.S. the first-contact rule requires); growth.json marks this item "duplicate, not sent".
+
 Prepared by the ESCG worker, 3 Dec 2026 (cse_014eaiSd49BhSq5BA8C72iLR, ACQ-443). For the operator; not sent.
 
 - Pages read 3 Dec 2026: https://www.dwelling-sp.com/about-2/ (senior move management, downsizing, aging-in-place design; serves Skokie, Evanston, Wilmette, Winnetka, Niles and other North Shore towns); https://www.dwelling-sp.com/resources/ (a resources page).
