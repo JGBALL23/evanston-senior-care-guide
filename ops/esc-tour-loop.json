@@ -18171,10 +18171,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-06T13:58Z",
+  "utc": "2026-12-06T14:59Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none ready; I01 inspection after #209 recorded in ops/strategy/inspect-log.md",
-  "why": "Worked: I01 outside-link inspection after #209 went live (12 of 12 clean, sitemap matches main); stopped: no-worthwhile-work; resume: monitor 14:30Z, ACQ-030/595/602/603 15:00Z"
+  "picked": "ACQ-679 done, ACQ-595 done (PR #211), ACQ-602 done (PR #212), ACQ-680 done, ACQ-681 done, ACQ-030 done, ACQ-603 waiting_on_data (naccra.com not an allowed host; ilga.gov unreachable), PJ02 and PJ11 waiting",
+  "why": "Worked: 15 near-same partner emails rewritten and 4 doubles marked; PRs #211 and #212 (internal links, reader-verified); ACQ-030 S3 watch; study F990 made 10 unsent emails no-link (variant D); stopped: no-worthwhile-work; resume: 7 Dec 05:00Z package cut or 7 Dec 15:00Z project steps"
  },
  "last_verified_action": "ACQ-602 done 2026-12-06T14:56Z: Review PR #212 (claude/link-selling-house-independent-living, commit f109b07): one paragraph in selling-parents-house-illinois-medicaid 'Where this fits' for a…",
  "last_stop": {
@@ -19148,25 +19148,72 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSf6abX4gLVhiGjwCBg",
-   "utc": "2026-12-06T14:57Z",
-   "since_utc": "2026-12-06T14:41Z",
-   "productive_min": 5,
-   "deliverables": [
-    "email_draft:ops/proposals/pool-batch1-2026-12.md, ops/proposals/pool-batch2-registries-2026-12.md, ops/growth.json",
-    "verdict:S3",
-    "verification:ops/reviews/live/independent-living-evanston.md",
-    "verification:ops/reviews/live/selling-parents-house-illinois-medicaid.md",
-    "pr:211",
-    "pr:212",
-    "project:PJ11 investigate",
-    "project:PJ02 execute"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-06T14:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSf6abX4gLVhiGjwCBg",
+    "start_utc": "2026-12-06T14:41Z",
+    "end_utc": "2026-12-06T14:59Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: 15 near-same partner emails rewritten and 4 doubles marked; PRs #211 and #212 (internal links, reader-verified); ACQ-030 S3 watch; study F990 made 10 unsent emails no-link (variant D); stopped: no-worthwhile-work; resume: 7 Dec 05:00Z package cut or 7 Dec 15:00Z project steps",
+    "done": 8,
+    "changed": 9,
+    "tasks": "ACQ-679 done, ACQ-595 done (PR #211), ACQ-602 done (PR #212), ACQ-680 done, ACQ-681 done, ACQ-030 done, ACQ-603 waiting_on_data (naccra.com not an allowed host; ilga.gov unreachable), PJ02 and PJ11 waiting",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-06T16:22Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.2,
+    "budget_used_hours_7d": 10.6,
+    "productive_min": 5,
+    "deliverables": [
+     "email_draft:ops/proposals/pool-batch1-2026-12.md, ops/proposals/pool-batch2-registries-2026-12.md, ops/growth.json",
+     "verdict:S3",
+     "verification:ops/reviews/live/independent-living-evanston.md",
+     "verification:ops/reviews/live/selling-parents-house-illinois-medicaid.md",
+     "pr:211",
+     "pr:212",
+     "project:PJ11 investigate",
+     "project:PJ02 execute"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Monitor done (0 genuine visitors, 1 probable tagged PDF open, 0 tour requests). Ready and recheck tasks all worked. Projects: PJ02 and PJ11 due 15:00Z but their items are unshipped (recorded waiting to 8 Dec); others not before 7-12 Dec. Plan, sweeps, frontier not due (sweeps 18:43Z). Backlog discovery resting to 8 Dec 01:52Z after three avenues found nothing at 01:52Z. Package cut done today; none of today's PRs is due before tomorrow's cut. Daily floor: partners 152 ready (at or above 150), local-search improvement (#211, #212), study block F990 applied, inspect done 12:55Z by another session.",
+    "resume_when": "7 Dec 05:00Z package cut (#210, #211, #212 ready to include), or sweep angles at 18:43Z today, or ACQ-603 recheck 7 Dec 15:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 30,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 2,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbaWzZ84p5XmqURq67",
     "start_utc": "2026-12-06T13:57Z",
@@ -23626,96 +23673,35 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeAyV41hgUC6gYHH14",
-    "start_utc": "2026-12-04T09:51Z",
-    "end_utc": "2026-12-04T10:00Z",
-    "launch": "completion of cse_014eaiSdGyMbRTqvQ1uBEEmB",
-    "outcome": "Worked: six studies F773-F778 (1 act, 3 watch, 2 drop): 19 referrer email subjects cut to five words or fewer; stopped: no-worthwhile-work; resume: next study block, 15:00Z ACQ-076/ACQ-514",
-    "done": 0,
-    "changed": 8,
-    "tasks": "none ready; frontier F773 watch, F774 act, F775 drop, F776 watch, F777 watch, F778 drop",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-04T15:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 13.9,
-    "budget_used_hours_7d": 23.1,
-    "productive_min": 9,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "No ready tasks; no plan, sweep, monitor (15:41Z), package (cut done today, no recut due), project step (15:00Z) or project discovery due. Inspection rota: nothing past interval since the last session (post visibility fb-nsh-1203 due 5 Dec 15:13Z). Six L questions opened and answered: F773 Avidor Evanston (55+ line needs an allowed-host source: watch), F774 Dietrich PESO (act: 19 subjects shortened), F775 Covenant Northbrook (our buyer pages already do it: drop), F776 Drucker (own text unreadable: watch), F777 fertility first consult (evidence added to L02a reply-time decision: watch), F778 Dreeke (emails already lead with the recipient: drop).",
-    "resume_when": "next study block at once while learning hours have room; 15:00Z ACQ-076/ACQ-514 recheck and project step; 15:41Z monitor; 5 Dec 05:00Z package window",
-    "sweep_due_left": [],
-    "sessions_24h": 53,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 6,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f778",
-      "frontier-f777",
-      "frontier-f776",
-      "frontier-f775",
-      "frontier-f774",
-      "frontier-f773"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "learn: open questions until 6 are open (0 now), then study and apply"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-06T13:58Z",
+   "written_utc": "2026-12-06T14:59Z",
    "eligible_now": 0,
    "next_due": [
     {
-     "utc": "2026-12-06T14:30Z",
-     "what": "monitor"
+     "utc": "2026-12-06T16:22Z",
+     "what": "SC5"
     },
     {
-     "utc": "2026-12-06T15:00Z",
-     "what": "ACQ-030"
+     "utc": "2026-12-06T18:43Z",
+     "what": "sweep angle draft-review"
     },
     {
-     "utc": "2026-12-06T15:00Z",
-     "what": "ACQ-595"
+     "utc": "2026-12-06T18:43Z",
+     "what": "sweep angle publish-ready"
     },
     {
-     "utc": "2026-12-06T15:00Z",
-     "what": "ACQ-602"
+     "utc": "2026-12-06T18:44Z",
+     "what": "planner cooldown ends"
     },
     {
-     "utc": "2026-12-06T15:00Z",
-     "what": "ACQ-603"
+     "utc": "2026-12-06T18:44Z",
+     "what": "sweep angle asset-gaps"
     },
     {
-     "utc": "2026-12-06T15:00Z",
-     "what": "project step"
+     "utc": "2026-12-06T21:30Z",
+     "what": "SC2"
     }
    ]
   },
@@ -23747,7 +23733,7 @@
    "merged_utc": "2026-12-06T13:09Z",
    "merge_sha": "593fb3c9908eeb0106954c7bfd0fade0d5aa1df7"
   },
-  "next_discovery": "Due next: monitor 14:30Z; ACQ-030, ACQ-595, ACQ-602, ACQ-603 and a project step at 15:00Z; package cut 7 Dec 05:00Z (#210). Waiting on the supervising session: decision A (fallback phone number).",
+  "next_discovery": "Next: 7 Dec 05:00Z package cut (#210, #211, #212 are ready, readers verified); ACQ-603 rechecks 7 Dec 15:00Z (needs ilga.gov 210 ILCS 40/5 or drops); PJ02/PJ11 after the operator ships em-1128b and the first form-B post; variant D cell em-1210r01-r10 goes 10 Dec, measure replies at +4 business days. Nothing waits on Joseph.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
