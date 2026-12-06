@@ -953,21 +953,6 @@
    "done_when": "Each of the six registries is either read, with its rows added and first contacts written, or named as blocked with the reason; pool-2026-12.md states the new count per class and how many first contacts are ready.",
    "status": "ready",
    "found_utc": "2026-12-06T10:02Z"
-  },
-  {
-   "id": "ACQ-671",
-   "task": "Verify the Helpline line added to illinois-memory-care-assisted-living and pay-for-memory-care-illinois by commit d398bf6 (PR #204)",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "verify-live:memory-care-helpline:d398bf6",
-   "priority": 1,
-   "evidence": "PR #204, branch claude/memory-care-helpline, commit d398bf6",
-   "expected_tour_acquisition_value": "quality gate before the line reaches families",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added in ops/reviews/live/<slug>.md for both slugs",
-   "status": "ready",
-   "found_utc": "2026-12-06T10:24Z"
   }
  ],
  "completed": [
@@ -17853,6 +17838,31 @@
     "ref": "#204"
    },
    "done_utc": "2026-12-06T10:24Z"
+  },
+  {
+   "id": "ACQ-671",
+   "task": "Verify the Helpline line added to illinois-memory-care-assisted-living and pay-for-memory-care-illinois by commit d398bf6 (PR #204)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:memory-care-helpline:d398bf6",
+   "priority": 1,
+   "evidence": "PR #204, branch claude/memory-care-helpline, commit d398bf6",
+   "expected_tour_acquisition_value": "quality gate before the line reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added in ops/reviews/live/<slug>.md for both slugs",
+   "status": "done",
+   "found_utc": "2026-12-06T10:24Z",
+   "result": "Independent reader agents checked PR #204. First check, of d398bf6: wording and scope were the same on both guides, but both readers reopened the page because the read-date line (3 Dec and 1 Dec) was false for the Helpline text read 6 Dec. Fix e42c3fe sets reviewed 2026-12-06 on both, adds listed 2026-12-01 to pay-for-memory-care (the library index doesn't move), and applies the recommended addition (two Helpline topic quotations) on the pay guide. All suites pass; quotecheck 12/12 and 20/20 FOUND. Second check, of e42c3fe, by fresh agents: 'Corrections verified' on both. One part of a recommendation is left (the Helpline's free care consultation, on the pay guide). It is not a defect. pay-for-memory-care-illinois has no full packet with a counts line on file.",
+   "verdicts": [
+    "illinois-memory-care-assisted-living: Corrections verified",
+    "pay-for-memory-care-illinois: Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "#204 e42c3fe"
+   },
+   "done_utc": "2026-12-06T10:29Z"
   }
  ],
  "blocked": [],
@@ -17863,7 +17873,7 @@
   "picked": "none (plan:demand +0, angle:demand-questions +0)",
   "why": "Worked: demand plan pass and demand-questions sweep (+0; tour-checklist topic held for a GSC query or dated family question). stopped: no-worthwhile-work; resume: 14:30Z monitor, 15:00Z ACQ-030/595/602/603 and project step"
  },
- "last_verified_action": "ACQ-396 done 2026-12-06T10:24Z: Review PR #204 (branch claude/memory-care-helpline, commit d398bf6) adds one paragraph to the live guides illinois-memory-care-assisted-living and pay-for-memo…",
+ "last_verified_action": "ACQ-671 done 2026-12-06T10:29Z: Independent reader agents checked PR #204. First check, of d398bf6: wording and scope were the same on both guides, but both readers reopened the page because …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -18836,16 +18846,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeCnNP3fRrQMf9NbQ5",
-   "utc": "2026-12-06T10:24Z",
+   "utc": "2026-12-06T10:29Z",
    "since_utc": "2026-12-06T10:12Z",
    "productive_min": 5,
    "deliverables": [
     "email_draft:ops/proposals/pool-forms-2026-12.md",
-    "pr:#204"
+    "pr:#204",
+    "verification:#204 e42c3fe"
    ],
    "current": {
-    "what": "ACQ-671",
-    "since_utc": "2026-12-06T10:24Z"
+    "what": "ACQ-484",
+    "since_utc": "2026-12-06T10:25Z"
    }
   },
   "monitor": {
