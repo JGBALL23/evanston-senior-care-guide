@@ -745,6 +745,21 @@ SRC = {
     # Alzheimer's Association 24/7 Helpline (help-support page only; ACQ-396), read 2026-12-06.
     "alz_helpline": ("Alzheimer's Association — 24/7 Helpline",
                      'https://www.alz.org/help-support/resources/helpline'),
+    # Reverse mortgages and a move into care (ACQ-484), all read 2026-12-06.
+    "cfpb_rm_resp": ('CFPB — What are my responsibilities as a reverse mortgage loan borrower?',
+                     'https://www.consumerfinance.gov/ask-cfpb/what-are-my-responsibilities-as-a-reverse-mortgage-loan-borrower-en-235/'),
+    "cfpb_rm_move": ('CFPB — What happens if I have a reverse mortgage and I have to move out of my home?',
+                     'https://www.consumerfinance.gov/ask-cfpb/what-happens-if-i-have-to-move-out-of-my-home-into-a-nursing-home-or-assisted-living-and-i-have-a-reverse-mortgage-en-243/'),
+    "cfpb_rm_die": ('CFPB — What happens to my reverse mortgage when I die?',
+                    'https://www.consumerfinance.gov/ask-cfpb/what-happens-my-reverse-mortgage-when-i-die-en-2096/'),
+    "cfpb_rm_heirs": ('CFPB — With a reverse mortgage loan, can my heirs keep or sell my home after I die?',
+                      'https://www.consumerfinance.gov/ask-cfpb/with-a-reverse-mortgage-loan-can-my-heirs-keep-or-sell-my-home-after-i-die-en-242/'),
+    "cfpb_rm_repay": ('CFPB — When do I have to pay back a reverse mortgage loan?',
+                      'https://www.consumerfinance.gov/ask-cfpb/when-do-i-have-to-pay-back-a-reverse-mortgage-loan-en-236/'),
+    "cfpb_counselor": ('CFPB — Find a housing counselor',
+                       'https://www.consumerfinance.gov/find-a-housing-counselor/'),
+    "hud_hecm": ('HUD — FHA Reverse Mortgage for Seniors (HECM)',
+                 'https://www.hud.gov/hud-partners/single-family-hecmhome'),
     "evanston_dementia": ('City of Evanston — Dementia Friendly Evanston Resources',
                           'https://cityofevanston.org/departments/prcs/facilities/levy_senior_center/senior_services/dementia_friendly_evanston_resources.php'),
     # Respite care in Evanston, 2026-11-29.
@@ -15444,6 +15459,176 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "reverse-mortgage-parent-assisted-living-nursing-home",
+        "bridge": ("Knowing when a reverse mortgage comes due is a different question "
+                   "from knowing what level of care your parent needs now."),
+        "reviewed": "2026-12-06",
+        "title": "Reverse Mortgage and a Move to Assisted Living or a Nursing Home",
+        "h1": ("What happens to a parent&rsquo;s reverse mortgage when they move "
+               "into assisted living or a nursing home?"),
+        "desc": ("The federal 12-month rule for a Home Equity Conversion Mortgage, "
+                 "what a spouse at home can do, what heirs face, and where to get "
+                 "HUD-approved counselling."),
+        "intent": "reverse mortgage move to assisted living / nursing home — when is it due",
+        "answer": ("<strong>For a Home Equity Conversion Mortgage (HECM), the most "
+                   "common reverse mortgage, a stay of more than 12 consecutive months "
+                   "in a care facility usually makes the loan come due, unless a "
+                   "co-borrower still lives in the home.</strong> The Consumer "
+                   "Financial Protection Bureau (CFPB) says: &ldquo;If you are away for "
+                   "more than 12 consecutive months in a healthcare facility such as a "
+                   "hospital, rehabilitation center, nursing home, or assisted living "
+                   "facility and there is no co-borrower living in the home, your home "
+                   "is no longer your principal residence and your loan must be paid "
+                   "back or satisfied through selling the property or deed-in-lieu of "
+                   "foreclosure.&rdquo; A spouse who is not on the loan may be able to "
+                   "stay only by paying off the loan or by qualifying as an Eligible "
+                   "Non-Borrowing Spouse under HUD&rsquo;s rules. The CFPB notes "
+                   "that its information &ldquo;only applies to Home Equity Conversion "
+                   "Mortgages (HECMs), which are the most common type of reverse "
+                   "mortgage loan&rdquo;; for any other kind of reverse mortgage, read "
+                   "the loan documents or ask the servicer. This guide is general "
+                   "information, not financial or legal advice."),
+        "sources": srcs("cfpb_rm_resp", "cfpb_rm_move", "cfpb_rm_die",
+                        "cfpb_rm_heirs", "cfpb_rm_repay", "cfpb_counselor",
+                        "hud_hecm"),
+        "body": [
+            ("The 12-month rule, in the CFPB&rsquo;s words", [
+                "<p>The CFPB&rsquo;s starting point is that reverse mortgage loans "
+                "&ldquo;typically must be repaid either when you move out of the home "
+                "or when you die.&rdquo; A HECM borrower&rsquo;s home must stay their "
+                "principal residence, and the CFPB gives three time limits for a "
+                "borrower who is away with no co-borrower living in the home:</p>",
+                "<ul><li><strong>Away more than two months but less than six:</strong> "
+                "the CFPB says to notify the lender or servicer, so it knows the "
+                "home is still the borrower&rsquo;s principal residence.</li>"
+                "<li><strong>Away more than six months for non-medical reasons:</strong> "
+                "the home is no longer the principal residence and the loan must be "
+                "repaid or satisfied.</li>"
+                "<li><strong>Away more than 12 consecutive months in a healthcare "
+                "facility</strong>, which the CFPB says includes a hospital, "
+                "rehabilitation center, nursing home or assisted living facility: "
+                "the same result, after 12 consecutive months rather than six.</li></ul>",
+                "<p>So a move into assisted living or a nursing home does not make a "
+                "HECM due on the day of the move. The clock the CFPB describes is "
+                "12 consecutive months in the facility. If your parent&rsquo;s stay "
+                "may be long, that is the time to plan what happens to the house.</p>",
+            ]),
+            ("Keep the loan in good standing while your parent is away", [
+                "<p>The CFPB lists three main responsibilities for a HECM borrower: "
+                "paying property charges such as property taxes and homeowners "
+                "insurance on time, keeping the home in good repair, and keeping it "
+                "as the principal residence. Its page on repayment says the loan may "
+                "need to be paid back sooner if the borrower fails to pay property "
+                "taxes or homeowners insurance or does not keep the home in good "
+                "repair. While your parent is in a facility, someone still has to "
+                "pay those bills and look after the empty house.</p>",
+                "<p>To see whether loan money was set aside for taxes and insurance, "
+                "the CFPB says: &ldquo;check your monthly account statement or contact "
+                "your lender or servicer.&rdquo; It adds that lenders did not do a "
+                "financial assessment for loans made before April 27, 2015, so "
+                "borrowers with those older loans generally need to budget for taxes "
+                "and insurance each year. If the servicer asks for repairs, the CFPB "
+                "says there are generally 60 days to start them, and that a family "
+                "who cannot afford required repairs can ask the local Area Agency on "
+                "Aging about help, at (800) 677-1116 or eldercare.acl.gov.</p>",
+            ]),
+            ("If a spouse is still living at home", [
+                "<p><strong>If the spouse is a co-borrower</strong>, the CFPB says "
+                "that when the borrower moves out for any reason, the co-borrower "
+                "&ldquo;can stay in the home and continue to receive loan "
+                "disbursements as long as they fulfill the ongoing obligations of the "
+                "reverse mortgage.&rdquo; The CFPB suggests checking with the servicer "
+                "that both spouses are actually listed on the loan: &ldquo;Call your "
+                "servicer to find out what names are listed on your loan.&rdquo;</p>",
+                "<p><strong>If the spouse is not on the loan</strong>, the rule is "
+                "stricter. Once the borrower has been in a healthcare facility for "
+                "more than 12 consecutive months with no co-borrower living in the "
+                "home, the CFPB says: &ldquo;Anyone living with you will have to "
+                "move out unless they are able to pay back the loan or qualify as an "
+                "Eligible Non-Borrowing Spouse.&rdquo; For HECMs with FHA case "
+                "numbers assigned on or after August 4, 2014, the CFPB lists what "
+                "HUD&rsquo;s rules require of that spouse:</p>",
+                "<ul><li>married to the borrower when the loan documents were signed, "
+                "and still married;</li>"
+                "<li>named in the loan documents as a non-borrowing spouse;</li>"
+                "<li>living in the home at closing, and still living there as their "
+                "principal residence after the borrower dies or moves into a "
+                "healthcare facility for more than 12 consecutive months;</li>"
+                "<li>still meeting the loan requirements.</li></ul>",
+                "<p>For older HECMs, with case numbers assigned before August 4, 2014, "
+                "the CFPB says the lender or servicer can choose either a process "
+                "that lets an eligible non-borrowing spouse stay or foreclosure. Its "
+                "list for those older loans is different: the spouse must also give "
+                "a Social Security or Tax Identification Number and agree to receive "
+                "no more payments from the loan, and being named in the loan "
+                "documents is not on that list. For those older loans, a spouse who "
+                "is &ldquo;actively trying to sell the property or satisfy the debt "
+                "in some other way&rdquo; may ask for a delay of the foreclosure of up "
+                "to 180 days. "
+                "Either way, the CFPB warns that &ldquo;An Eligible Non-Borrowing "
+                "Spouse will not get any money from the reverse mortgage&rdquo; and "
+                "that &ldquo;The process of qualifying to be an Eligible Non-Borrowing "
+                "Spouse may be difficult.&rdquo; It suggests the spouse consider "
+                "&ldquo;contacting an attorney or HUD-approved housing counseling "
+                "agency&rdquo;.</p>",
+            ]),
+            ("What the family can do when the loan comes due", [
+                "<p>For a parent who has been in a care facility for more than 12 "
+                "consecutive months with no co-borrower living in the home, the "
+                "CFPB&rsquo;s answer is that the loan &ldquo;must be paid back or "
+                "satisfied through selling "
+                "the property or deed-in-lieu of foreclosure.&rdquo; In practice that "
+                "means paying off the balance, selling the home, or handing it to "
+                "the lender.</p>",
+                "<p>The CFPB states more specific terms for <strong>heirs after the "
+                "last borrower dies</strong>, when there is no co-borrower or eligible "
+                "non-borrowing spouse: &ldquo;Once your heirs receive a due and payable "
+                "notice from the lender, they have 30 days to buy, sell, or turn the "
+                "home over to the lender to satisfy the debt.&rdquo; It adds that the "
+                "timeline might be extended up to six months, and that heirs who sell "
+                "&ldquo;must repay the full loan balance, or at least 95 percent of its "
+                "appraised value if the loan balance owed is more than the home "
+                "value.&rdquo; Those terms are written for heirs after a death. The "
+                "CFPB pages we read do not say whether the same 30-day and 95 percent "
+                "terms apply when the loan comes due because a living parent has "
+                "moved into care, so ask the servicer and a HUD-approved counsellor "
+                "before you plan on them.</p>",
+                "<p>If the house is also how your parent will pay for care, "
+                '<a href="/guides/assisted-living-money-runs-out-illinois/">what '
+                "happens when money for assisted living runs out</a> and "
+                '<a href="/guides/selling-parents-house-illinois-medicaid/">selling '
+                "a parent&rsquo;s house and Illinois Medicaid</a> cover the next "
+                "questions.</p>",
+            ]),
+            ("Who counsels for free or at low cost", [
+                "<p>HUD&rsquo;s reverse mortgage page tells families to find a "
+                "reverse mortgage counsellor through its HECM Counselor Roster or by "
+                "calling (800) 569-4287. The CFPB says HUD-approved counselling "
+                "agencies can give independent advice, &ldquo;often at little or no "
+                "cost to you&rdquo;, and its counsellor search takes a ZIP code. Have "
+                "the loan statement in hand: the servicer&rsquo;s name and phone "
+                "number are on it. Know whether the spouse is a co-borrower and when "
+                "the loan was taken out, because the CFPB says what happens depends "
+                "on both.</p>",
+                "<p>This guide names no lender, product or counsellor. It is general "
+                "information from the federal pages listed below, not financial or "
+                "legal advice.</p>",
+            ]),
+            ("What this guide could not verify", [
+                "<p>We did not research how a reverse mortgage, or the money from "
+                "selling a home that had one, affects Illinois Medicaid eligibility. "
+                "Ask the Illinois Department of Healthcare and Family Services or an "
+                "elder law attorney. We also found no Illinois state page that states "
+                "the 12-month rule; the rule here is federal and comes from the CFPB "
+                "and HUD.</p>",
+                "<p>If you are still working out which level of care your parent "
+                'needs, the free <a href="/">six-question assessment</a> on this site '
+                "asks for no name, no email and no phone number, and your answers "
+                "never leave your device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -15960,7 +16145,7 @@ RELATED = {
     "life-insurance-pay-for-assisted-living-illinois": [
         "long-term-care-insurance-assisted-living-illinois",
         "assisted-living-cost-illinois",
-        "illinois-medicaid-long-term-care"],
+        "reverse-mortgage-parent-assisted-living-nursing-home"],
     "senior-care-cost-calculator": [
         "assisted-living-cost-illinois",
         "home-care-or-assisted-living-illinois",
@@ -16000,7 +16185,7 @@ RELATED = {
         "assisted-living-cost-illinois",
         "illinois-care-facility-complaint"],
     "assisted-living-money-runs-out-illinois": [
-        "illinois-supportive-living-program",
+        "reverse-mortgage-parent-assisted-living-nursing-home",
         "illinois-assisted-living-involuntary-move-out",
         "illinois-medicaid-look-back-period"],
     "couple-different-care-needs-assisted-living-illinois": [
@@ -16087,6 +16272,13 @@ RELATED = {
         "check-illinois-inspection-records",
         "illinois-memory-care-assisted-living",
         "assisted-living-cost-illinois"],
+    # 6 Dec 2026 (ESCG worker ACQ-484): named from the money-runs-out guide
+    # (replacing the Supportive Living guide, which keeps 4 inbound) and the
+    # life insurance guide (replacing Medicaid long-term care, which keeps 7).
+    "reverse-mortgage-parent-assisted-living-nursing-home": [
+        "assisted-living-money-runs-out-illinois",
+        "selling-parents-house-illinois-medicaid",
+        "life-insurance-pay-for-assisted-living-illinois"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -16830,6 +17022,11 @@ CARDS = {
         "Which assisted living is licensed in Evanston?",
         "The four establishments IDPH's licensing lookup lists in Evanston, "
         "alphabetical, with the same official facts for each."),
+    "reverse-mortgage-parent-assisted-living-nursing-home": (
+        "Costs",
+        "Our parent has a reverse mortgage and needs care: when is it due?",
+        "The federal 12-month rule for a HECM, what a spouse at home can do, "
+        "what heirs face, and where to find HUD-approved counselling."),
 }
 
 
