@@ -15461,7 +15461,8 @@ GUIDES = [
                    "is no longer your principal residence and your loan must be paid "
                    "back or satisfied through selling the property or deed-in-lieu of "
                    "foreclosure.&rdquo; A spouse who is not on the loan may be able to "
-                   "stay only if they qualify under HUD&rsquo;s rules. The CFPB notes "
+                   "stay only by paying off the loan or by qualifying as an Eligible "
+                   "Non-Borrowing Spouse under HUD&rsquo;s rules. The CFPB notes "
                    "that its information &ldquo;only applies to Home Equity Conversion "
                    "Mortgages (HECMs), which are the most common type of reverse "
                    "mortgage loan&rdquo;; for any other kind of reverse mortgage, read "
@@ -15501,15 +15502,28 @@ GUIDES = [
                 "taxes or homeowners insurance or does not keep the home in good "
                 "repair. While your parent is in a facility, someone still has to "
                 "pay those bills and look after the empty house.</p>",
+                "<p>To see whether loan money was set aside for taxes and insurance, "
+                "the CFPB says: &ldquo;check your monthly account statement or contact "
+                "your lender or servicer.&rdquo; It adds that lenders did not do a "
+                "financial assessment for loans made before April 27, 2015, so "
+                "borrowers with those older loans generally need to budget for taxes "
+                "and insurance each year. If the servicer asks for repairs, the CFPB "
+                "says there are generally 60 days to start them, and that a family "
+                "who cannot afford required repairs can ask the local Area Agency on "
+                "Aging about help, at (800) 677-1116 or eldercare.acl.gov.</p>",
             ]),
             ("If a spouse is still living at home", [
                 "<p><strong>If the spouse is a co-borrower</strong>, the CFPB says "
                 "that when the borrower moves out for any reason, the co-borrower "
                 "&ldquo;can stay in the home and continue to receive loan "
                 "disbursements as long as they fulfill the ongoing obligations of the "
-                "reverse mortgage.&rdquo;</p>",
+                "reverse mortgage.&rdquo; The CFPB suggests checking with the servicer "
+                "that both spouses are actually listed on the loan: &ldquo;Call your "
+                "servicer to find out what names are listed on your loan.&rdquo;</p>",
                 "<p><strong>If the spouse is not on the loan</strong>, the rule is "
-                "stricter. The CFPB says: &ldquo;Anyone living with you will have to "
+                "stricter. Once the borrower has been in a healthcare facility for "
+                "more than 12 consecutive months with no co-borrower living in the "
+                "home, the CFPB says: &ldquo;Anyone living with you will have to "
                 "move out unless they are able to pay back the loan or qualify as an "
                 "Eligible Non-Borrowing Spouse.&rdquo; For HECMs with FHA case "
                 "numbers assigned on or after August 4, 2014, the CFPB lists what "
@@ -15523,7 +15537,14 @@ GUIDES = [
                 "<li>still meeting the loan requirements.</li></ul>",
                 "<p>For older HECMs, with case numbers assigned before August 4, 2014, "
                 "the CFPB says the lender or servicer can choose either a process "
-                "that lets an eligible non-borrowing spouse stay or foreclosure. "
+                "that lets an eligible non-borrowing spouse stay or foreclosure. Its "
+                "list for those older loans is different: the spouse must also give "
+                "a Social Security or Tax Identification Number and agree to receive "
+                "no more payments from the loan, and being named in the loan "
+                "documents is not on that list. For those older loans, a spouse who "
+                "is &ldquo;actively trying to sell the property or satisfy the debt "
+                "in some other way&rdquo; may ask for a delay of the foreclosure of up "
+                "to 180 days. "
                 "Either way, the CFPB warns that &ldquo;An Eligible Non-Borrowing "
                 "Spouse will not get any money from the reverse mortgage&rdquo; and "
                 "that &ldquo;The process of qualifying to be an Eligible Non-Borrowing "
@@ -15532,8 +15553,10 @@ GUIDES = [
                 "agency&rdquo;.</p>",
             ]),
             ("What the family can do when the loan comes due", [
-                "<p>For a parent who has moved into care, the CFPB&rsquo;s answer is "
-                "that the loan &ldquo;must be paid back or satisfied through selling "
+                "<p>For a parent who has been in a care facility for more than 12 "
+                "consecutive months with no co-borrower living in the home, the "
+                "CFPB&rsquo;s answer is that the loan &ldquo;must be paid back or "
+                "satisfied through selling "
                 "the property or deed-in-lieu of foreclosure.&rdquo; In practice that "
                 "means paying off the balance, selling the home, or handing it to "
                 "the lender.</p>",
@@ -15564,8 +15587,9 @@ GUIDES = [
                 "agencies can give independent advice, &ldquo;often at little or no "
                 "cost to you&rdquo;, and its counsellor search takes a ZIP code. Have "
                 "the loan statement in hand: the servicer&rsquo;s name and phone "
-                "number are on it, and the counsellor will ask whether the spouse is "
-                "a co-borrower and when the loan was taken out.</p>",
+                "number are on it. Know whether the spouse is a co-borrower and when "
+                "the loan was taken out, because the CFPB says what happens depends "
+                "on both.</p>",
                 "<p>This guide names no lender, product or counsellor. It is general "
                 "information from the federal pages listed below, not financial or "
                 "legal advice.</p>",
