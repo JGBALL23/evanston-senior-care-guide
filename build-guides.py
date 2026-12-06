@@ -2099,7 +2099,7 @@ GUIDES = [
                    "nursing</strong> is licensed nursing care around the clock. "
                    "<strong>Short-term rehabilitation</strong> is therapy after a hospital "
                    "stay, measured in weeks, with going home as the goal."),
-        "sources": srcs("carescout", "msnf", "idph", "mirf"),
+        "sources": srcs("carescout", "msnf", "idph", "mirf", "idoa_ccp", "hfs_slp"),
         "body": [
             ("Assisted living", [
                 "<p>Hands-on help with the things that happen every day — bathing, "
@@ -2144,6 +2144,33 @@ GUIDES = [
                 "and the limits are set out in "
                 '<a href="/guides/does-medicare-pay-for-senior-care/">Does Medicare pay '
                 "for assisted living or nursing home care?</a></p>",
+            ]),
+            ("Two options beside these four", [
+                "<p>Two Illinois programmes sit beside these four levels. One is "
+                "paid help at home: the Illinois Department on "
+                "Aging&rsquo;s Community Care Program &ldquo;helps older adults who "
+                "might otherwise need nursing home care to remain in their homes by "
+                "providing in-home and community-based services.&rdquo; Its page sets "
+                "an age, an asset test and an assessed need for long-term care, and "
+                "says the services &ldquo;are coordinated on a community level by "
+                "local organizations called Care Coordination Units (CCUs)&rdquo;, "
+                "which is where a family starts. "
+                '<a href="/guides/illinois-community-care-program/">Can my parent get '
+                "paid help at home in Illinois?</a> gives the eligibility rules, and "
+                '<a href="/guides/home-care-or-assisted-living-illinois/">Home care or '
+                "assisted living in Illinois?</a> compares the two. The other is "
+                "Supportive Living: the Illinois Department of Healthcare and Family "
+                "Services (HFS) says Illinois developed it &ldquo;as an alternative to "
+                "nursing home care for low-income older persons and persons with "
+                "physical disabilities under Medicaid.&rdquo; HFS says its waiver "
+                "pays for services Medicaid does not routinely cover, which it lists "
+                "as &ldquo;personal care, homemaking, laundry, medication assistance, "
+                "social and health activities, recreation, and 24-hour staff to meet "
+                "residents' scheduled and unscheduled needs.&rdquo; It adds: &ldquo;The "
+                "resident is responsible for paying the cost of room and board at the "
+                "facility.&rdquo; "
+                '<a href="/guides/illinois-supportive-living-program/">The Supportive '
+                "Living Program guide</a> explains it.</p>",
             ]),
             ("How to tell which one applies", [
                 "<p>The honest answer is that it depends on specifics — what someone can "
