@@ -170,6 +170,8 @@ SRC = {
                  'https://www.medicare.gov/care-compare/'),
     "hfs_slf": ('Illinois HFS — Supportive Living Program Resident Fact Sheet',
                 'https://hfs.illinois.gov/medicalprograms/slf/residentfactsheet.html'),
+    "hfs_nemt": ('Illinois HFS — Medical Transportation (Non-Emergency)',
+                 'https://hfs.illinois.gov/medicalclients/medicaltransportationnonemergency.html'),
     "hfs_hcbs": ('Illinois HFS — Home and Community Based Services waivers',
                  'https://hfs.illinois.gov/medicalclients/hcbs.html'),
     "hfs_slp_admission_2026": ('Illinois HFS Provider Notice, 8 May 2026 — Supportive Living Program Medicaid Admission Requirements',
@@ -1723,7 +1725,7 @@ GUIDES = [
                    "<strong>group care credit</strong> calculated from their own income, "
                    "and keeps a personal needs allowance of <strong>" + F["pna"] +
                    " a month</strong>."),
-        "sources": srcs("hfs_slf", "hfs_rb", "hfs_slp_admission_2026", "hfs_hcbs", "hfs_slp_rates", "hfs_slp_cook", "hfs_slp_resident", "idph_dementia_2025"),
+        "sources": srcs("hfs_slf", "hfs_rb", "hfs_slp_admission_2026", "hfs_hcbs", "hfs_slp_rates", "hfs_slp_cook", "hfs_slp_resident", "idph_dementia_2025", "hfs_nemt", "mambulance"),
         "body": [
             ("What it is, and what it is not", [
                 "<p>A Supportive Living facility is not the same thing as a private-pay "
@@ -1740,6 +1742,27 @@ GUIDES = [
                 "community can be excellent and still not be a Supportive Living "
                 "facility. Ask directly, early, because it decides whether a place is "
                 "financially possible at all.</p>",
+                "<p>Rides to medical appointments are a separate question. For a "
+                "resident covered by Illinois Medicaid, HFS&rsquo;s page on "
+                "non-emergency medical transportation says &ldquo;Managed Care "
+                "customers should contact the phone number on the back of their "
+                "membership card to schedule transportation.&rdquo; Medicaid "
+                "customers who are not enrolled in a managed care plan "
+                "(Fee-for-Service customers) &ldquo;should visit www.netspap.com or "
+                "call Transdev at 877-725-0569&rdquo;, and HFS adds that "
+                "&ldquo;Transdev does not schedule transportation but can provide a "
+                "list of providers to contact.&rdquo; If you do not know which "
+                "managed care plan your parent is in, HFS gives an automated line, "
+                "1-855-828-4995, where you key in the Medicaid Recipient "
+                "Identification Number (RIN). Medicare is narrower. Medicare.gov "
+                "says that in some cases Medicare may pay &ldquo;for medically necessary, "
+                "non-emergency ambulance transportation if you have a written order "
+                "from your doctor or other health care provider that says the "
+                "ambulance transportation is medically necessary&rdquo;; its example "
+                "is someone with End-Stage Renal Disease (ESRD) travelling to and "
+                "from a dialysis facility. That page does not describe ordinary rides "
+                "to appointments as covered. Ask the facility what, if anything, it "
+                "arranges itself.</p>",
             ]),
             ("How the money actually works", [
                 "<p><strong>Expect two charges, not one.</strong> The first is room "
