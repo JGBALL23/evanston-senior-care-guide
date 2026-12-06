@@ -18195,10 +18195,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-06T17:12Z",
+  "utc": "2026-12-06T18:14Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
   "picked": "none",
-  "why": "Worked: idle start 29 min after the last close; Gmail 0 tour requests in 3 days, 0 human replies in 1 day; stopped: no-worthwhile-work; resume: 18:43Z sweeps and planner"
+  "why": "Worked: sweeps draft-review, publish-ready, asset-gaps and plan build/publish all +0 (no drafts-only page; GSC 2 Dec read fully covered); Gmail 0 tour requests in 3 days; stopped: no-worthwhile-work; resume: 21:30Z SC2"
  },
  "last_verified_action": "ACQ-682 done 2026-12-06T16:29Z: SC5 Recheck 6 Dec 2026 against cloud.json (0 org replies, 1 tour-form view since 22 Nov, 0 genuine visitors 4-6 Dec), state.json and growth.json (em-1129a stil…",
  "last_stop": {
@@ -19173,15 +19173,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeRVc3FaTahVQDpCjs",
-   "utc": "2026-12-06T18:14Z",
-   "since_utc": "2026-12-06T18:13Z",
-   "productive_min": 3
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-06T14:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeRVc3FaTahVQDpCjs",
+    "start_utc": "2026-12-06T18:13Z",
+    "end_utc": "2026-12-06T18:14Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: sweeps draft-review, publish-ready, asset-gaps and plan build/publish all +0 (no drafts-only page; GSC 2 Dec read fully covered); Gmail 0 tour requests in 3 days; stopped: no-worthwhile-work; resume: 21:30Z SC2",
+    "done": 0,
+    "changed": 3,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 166,
+    "next_due_utc": "2026-12-06T21:30Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.0,
+    "budget_used_hours_7d": 9.8,
+    "productive_min": 3,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Ready 0; recheck_due 0; event wait ACQ-622 unchanged. Monitor not due (14:43Z). Make GSC read 2 Dec 20:11Z already recorded, skipped. Sweeps draft-review +0 and publish-ready +0 (drafts@1d2b4c9 has no page missing from main@593fb3c; #195, #199, #209 merged; #210-#212 open clean for 7 Dec cut). Plan build +0, publish +0, asset-gaps +0 (payload queries re-mapped; all 3+ impression queries have live pages; no new family question since 08:29Z demand pass). Demand cooling to 7 Dec 08:29Z, search 7 Dec 08:58Z, technical 8 Dec 19:00Z, conversion 9 Dec 06:44Z, distribution 7 Dec 06:42Z, partnerships 8 Dec 06:09Z. Projects none due; project discovery next 7 Dec 01:24Z; frontier 0 open, not due. Back…",
+    "resume_when": "2026-12-06T21:30Z SC2 scout; or a tour request, partner reply, merge or new Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 31,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScUpU5WB9LMmnwH438",
     "start_utc": "2026-12-06T17:12Z",
@@ -23571,89 +23619,12 @@
      "learn: open questions until 6 are open (0 now), then study and apply"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSajSVHPuaCVr78LWmq",
-    "start_utc": "2026-12-04T10:50Z",
-    "end_utc": "2026-12-04T10:57Z",
-    "launch": "completion of cse_014eaiSdc1qQ4ypcwpT98tdh",
-    "outcome": "Worked: six study blocks F803-F808 (5 drop, 1 watch), no task passed; stopped: no-worthwhile-work; resume: F334/F548 inspections due 12:00Z and 15:30Z",
-    "done": 0,
-    "changed": 7,
-    "tasks": "none",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-04T15:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 14.0,
-    "budget_used_hours_7d": 22.5,
-    "productive_min": 6,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Ready tasks: none. Package: cut today, done. Projects: none due (PJ06 15:00Z, PJ08 5 Dec). Plan, sweep, fallback: not due (fallback rests to 22:31Z; sweeps 18:02Z). Frontier refill: opened and answered F803 Probus (none near, drop), F804 Girard (already applied as F367/F575, drop), F805 bridge clubs (no route, drop), F806 fraternal lodges (temples sold, drop), F807 Solis local SEO (403, watch), F808 senior rental buildings (covered by F772/F773/F122, drop). Email and roster work held by growth.json ready_stock_hold (32 ready drafts unsent). Drafts pushes barred 10:45-13:15Z.",
-    "resume_when": "F548 inspection of new guides after publish (12:00Z), F334 post links (15:30Z), ACQ-076/ACQ-514 and PJ06 at 15:00Z, monitor 15:41Z",
-    "sweep_due_left": [],
-    "sessions_24h": 56,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 6,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f808",
-      "frontier-f807",
-      "frontier-f806",
-      "frontier-f805",
-      "frontier-f804",
-      "frontier-f803"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "learn: open questions until 6 are open (0 now), then study and apply"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-06T17:12Z",
+   "written_utc": "2026-12-06T18:14Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-06T18:43Z",
-     "what": "sweep angle draft-review"
-    },
-    {
-     "utc": "2026-12-06T18:43Z",
-     "what": "sweep angle publish-ready"
-    },
-    {
-     "utc": "2026-12-06T18:44Z",
-     "what": "planner cooldown ends"
-    },
-    {
-     "utc": "2026-12-06T18:44Z",
-     "what": "sweep angle asset-gaps"
-    },
     {
      "utc": "2026-12-06T21:30Z",
      "what": "SC2"
@@ -23661,6 +23632,22 @@
     {
      "utc": "2026-12-06T21:48Z",
      "what": "SC4"
+    },
+    {
+     "utc": "2026-12-07T01:24Z",
+     "what": "project discovery: lens channels"
+    },
+    {
+     "utc": "2026-12-07T02:43Z",
+     "what": "monitor"
+    },
+    {
+     "utc": "2026-12-07T05:00Z",
+     "what": "daily package cut"
+    },
+    {
+     "utc": "2026-12-07T06:00Z",
+     "what": "ACQ-438"
     }
    ]
   },
@@ -23692,7 +23679,7 @@
    "merged_utc": "2026-12-06T13:09Z",
    "merge_sha": "593fb3c9908eeb0106954c7bfd0fade0d5aa1df7"
   },
-  "next_discovery": "Next: sweep angles draft-review, publish-ready, asset-gaps and the planner 18:43Z; SC2 21:30Z, SC4 21:48Z; 7 Dec 05:00Z package cut (#210, #211, #212); ACQ-603 rechecks 7 Dec 15:00Z. Nothing waits on Joseph.",
+  "next_discovery": "Next: SC2 21:30Z, SC4 21:48Z; project discovery lens channels 7 Dec 01:24Z; monitor 02:43Z; 7 Dec 05:00Z package cut (#210, #211, #212); ACQ-438/464/465/517/520 recheck 7 Dec 06:00Z. Nothing waits on Joseph.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
