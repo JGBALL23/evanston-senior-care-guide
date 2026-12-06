@@ -6,8 +6,8 @@
   "note": "tour-request alerts: sha256(message id) and time only"
  },
  "metrics": {
-  "last_utc": "2026-12-05T14:58Z",
-  "window_utc": "2026-12-05T02:43Z/2026-12-05T14:58Z",
+  "last_utc": "2026-12-06T02:30Z",
+  "window_utc": "2026-12-05T14:58Z/2026-12-06T02:30Z",
   "note": "incremental since previous window; Netlify topk urls_with_query + user_agents + request logs",
   "per_tag": {
    "fb-wil-1118": {
@@ -142,7 +142,7 @@
   "assessment_completions": 0,
   "tour_form_views": 0,
   "tour_requests": 0,
-  "genuine_detail": "5 Dec 02:43Z-14:58Z: 1 landed beacon, none genuine: 04:48Z the Sao Paulo cloud bot (56.125.x, Mac Chrome 121, s=direct). No checklist-click, assessment, tour-questions, form-view or inquiry beacons. Other traffic: link-preview fetches (og-card), crawlers, wp-admin scanner probes. 0 tour requests (Gmail: no Tour Inquiry in 3 days).",
+  "genuine_detail": "5 Dec 14:58Z-6 Dec 02:30Z: 0 genuine visitors. 1 landed beacon (19:12Z, s=direct, Toronto datacenter, Mac Chrome 121: the same cloud-bot signature as the Sao Paulo one). 181 requests to the VA caregiver and SHIP guides from one Mac Chrome 142 user agent on rotating addresses, one request each, few assets: a distributed scraper, not counted. senior-living-planner.pdf ?ref=em-1207g twice: 22:10Z MSIE 8 user agent (mail link scanner) and 01:57Z the previous worker session's own check; 2 untagged PDF fetches. No checklist-click, assessment, tour-questions, form-view or inquiry beacons. Other traffic: og-card link previews, crawlers, backup-file and wp-admin scanner probes. 0 tour requests (Gmail: no Tour Inquiry in 3 days).",
   "tour_path_read": "TOUR-PATH READ (worker, 27 Nov 2026, frontier F03): the site records each tour-path step as a GET of a beacon file /t/<event>.txt?s=<arrival tag> (app.js, assessment.js, paying-nav.js on main). Read them with the Netlify observability tool: get-topk, query_name urls_with_query, one URL filter per event (filters on the same field are ORed), e.g. https://evanstonseniorcareguide.com/t/checklist-click.txt, /t/assessment-started.txt, /t/assessment-completed.txt, /t/direct-inquiry-form-view.txt, /t/plan-visit-form-view.txt, /t/inquiry-submitted.txt, /t/landed.txt, /t/viewed-tour-questions.txt. The key's ?s= value is the arrival channel. An event absent from the result had 0 requests in the window: record 0, not null. Map: checklist_opens = checklist-click beacons (plus browser fetches of the PDF from an outside link such as fbclid, named in the note); assessment_starts = assessment-started; tour_form_views = direct-inquiry-form-view + plan-visit-form-view; tour_requests = inquiry-submitted (Gmail stays the check). Netlify keeps 24 hours, so a window older than that stays null.",
   "guide_landing_read": "GUIDE LANDINGS (worker, frontier I03, 2026-12-01T16:52Z): guide pages fire no beacon (nav.js on main; the privacy notice lists landing on the home page only, so no beacon is added). 12 of 13 waiting post texts link to a guide. Count a tagged guide landing from Netlify's request log instead: get-topk query_name user_agents with a URL filter on the tagged guide address (or urls_with_query on the guide path), then keep only browser user agents and drop every Meta crawler and preview agent ('facebookexternalhit', 'Facebot', 'meta-webindexer', 'HatchFeed ... link preview', 'meta-externalagent'), bots, curl/python/ESCG-publish-check and the worker's own phone walks (Playwright 'iPhone OS 15_0 ... Version/26.6 Mobile/15E148 Safari/604.1'). A Facebook in-app browser carries 'FBAN' or 'FBAV' or '[FB_IAB' in its agent: count those first. Record the guide landings per tag in per_tag.genuine_visitors with the note 'from the request log (guide landing)'. Tested 2026-12-01T16:52Z on /guides/does-medicare-pay-for-senior-care/: the 24-hour top agents separate cleanly (curl 5, worker iPhone walk 5, meta-webindexer 8, HatchFeed preview 1, ExaSearchBot 2, publish check 2, one desktop Chrome).",
   "pdf_tag_read": "5 Dec 2026 (worker): tagged PDF opens (?ref=em-... on /downloads/*.pdf) fire no beacon; read them with get-topk urls_with_query (page 2 holds the count-1 rows) and get-request-detail for the user agent. curl user agents are our own link checks."
@@ -154,8 +154,8 @@
  "site": {
   "fail_count": 0,
   "down_since_utc": null,
-  "last_check_utc": "2026-12-05T14:58Z",
-  "last_check_method": "curl (loop worker cse_014eaiSepAd2utNdhF7wqbY3): home 200, ?tour=form 200, /assisted-living-evanston/ 200, checklist PDF 200 application/pdf"
+  "last_check_utc": "2026-12-06T02:30Z",
+  "last_check_method": "curl (loop worker cse_014eaiSdvHw744VrD5KF8j6d): home 200, ?tour=form 200, /assisted-living-evanston/ 200, checklist PDF 200 application/pdf"
  },
  "recovery": {
   "last_attempt_utc": "2026-11-18T01:39Z",
@@ -251,6 +251,7 @@
  },
  "demand_candidates": [],
  "log": [
+  "2026-12-06T02:30Z worker monitor: site 4/4 200; 0 genuine visitors 14:58Z-02:30Z (1 beacon, Toronto cloud bot; em-1207g PDF fetched by mail scanner and own check); 0 tour requests; 0 new org replies (inbox 1d: automated notices only); #192-#196 and #198 open and clean, none merged since; Search Console read of 2 Dec already recorded; outreach operator last run 6 Dec 01:41Z",
   "2026-12-05T14:58Z worker monitor: site 4/4 200; 0 genuine visitors 02:43Z-15:00Z (1 beacon, Sao Paulo cloud bot); 0 tour requests; 0 new org replies (inbox 2d: automated notices, web3forms notices addressed elsewhere, MOW NEI auto-reply already counted); #188 merged 09:47Z and live 12:30Z (live.json), #181-#191 merged; #192-#195 open and clean; Search Console read of 2 Dec already recorded; outreach operator last run 4 Dec 15:17Z (24 h), 57 ready items",
   "2026-12-05T02:43Z worker monitor: site 4/4 200; 0 genuine visitors 15:00Z-02:43Z (2 beacons, both datacenter bots); 0 tour requests; 0 new org replies (MOW NEI departure auto-reply of 3 Dec already counted); PRs #181-#187 open and clean; #167-#180 merged 4 Dec; Search Console read of 2 Dec already recorded",
   "2026-12-04T18:3xZ worker cse_014eaiSeRAWa1xaXeybm4JHM: FOR THE SUPERVISING SESSION (F872): drafts' check-guides.js lacks main's 60-160 character description check and drafts' build lacks main's RELATED inbound rule, so drafts-built pages pass every drafts gate and fail on port (low-vision guide, 198 characters, fixed in #187). Syncing those two gates onto drafts is a gate change the worker may not make.",
@@ -309,8 +310,7 @@
   "2026-11-22T09:24Z run: 0 tour requests; site OK (deploy 6b0238b3); metrics 08:24Z-09:24Z 0 genuine (crawler/probe only); no org replies; no PR merges; no new loop task",
   "2026-11-22T15:27Z run: 0 tour requests; site OK (deploy 6b0238b3); metrics 14:25Z-15:25Z 0 genuine (Winnetka post went live 15:02Z: previews + one scanner landing only); Wilmette post fb-wil-1118 gone per session operator; no org replies; no PR merges; no new loop task (fb-wnk-1120 +24h review due 2026-11-23T15:02Z, will reactivate the loop with data)",
   "2026-11-22T16:25Z run: site OK; 0 genuine tagged visitors, 0 tour requests; Winnetka post +1h20m: link previews only; no org replies; no PR merged; no new evidence, no loop task",
-  "2026-11-22T17:25Z Opportunity-map section added to this hourly task on 22 Nov 2026 at Joseph's request (opportunity_map in ops/esc-tour-loop.json; scoreboard here).",
-  "2026-11-29T06:16Z worker cse_014eaiScmMPc2UEoDUfoat8T: ACQ-118 blocked 4th time: ilga.gov unreadable from worker sessions (curl TLS exit 60, WebFetch 503). For the supervising session or operator: fetch 210 ILCS 9/90 and 77 Ill. Adm. Code 295 (rate-change notice rules) into research/ on drafts or the task note."
+  "2026-11-22T17:25Z Opportunity-map section added to this hourly task on 22 Nov 2026 at Joseph's request (opportunity_map in ops/esc-tour-loop.json; scoreboard here)."
  ],
  "facebook_interruptions_past": [
   {
@@ -573,7 +573,7 @@
     "assessment_starts": 0,
     "tour_form_views": 0,
     "tour_requests": 0,
-    "note": "00:00-09:00 Chicago (worker 15:00Z): 0 genuine visitors (1 landed beacon: Sao Paulo cloud bot); 0 tour requests"
+    "note": "00:00-09:00 Chicago (worker 15:00Z): 0 genuine visitors (1 landed beacon: Sao Paulo cloud bot); 0 tour requests; 09:00-20:30 Chicago (worker 6 Dec 02:30Z): 0 genuine visitors (1 landed beacon: Toronto cloud bot; tagged em-1207g PDF fetched by a mail scanner and an own check; distributed scraper on 2 guides); 0 tour requests"
    }
   ],
   "totals": {
