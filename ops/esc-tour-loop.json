@@ -18070,10 +18070,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-06T13:16Z",
+  "utc": "2026-12-06T13:27Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-677 done, ACQ-678 done",
-  "why": "Worked: ACQ-677 PR #210 adds CFPB same-sex spouse condition to the reverse mortgage guide, reader-verified (ACQ-678); stopped: no-worthwhile-work; resume: monitor 14:30Z, ACQ-030/595/602/603 15:00Z"
+  "picked": "none",
+  "why": "Worked: idle start 11 min after the last close; Gmail 0 tour requests; I01 for #209 waits for its deploy; stopped: no-worthwhile-work; resume: monitor 14:30Z, ACQ-030/595/602/603 15:00Z"
  },
  "last_verified_action": "ACQ-677 done 2026-12-06T13:15Z: Review PR #210 (claude/reverse-mortgage-same-sex-spouse, commit dc7e0d4, from main 593fb3c) adds one sentence to 'If a spouse is still living at home': the CFP…",
  "last_stop": {
@@ -19047,14 +19047,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdzd8rpJg8B1gud7Yw",
-   "utc": "2026-12-06T13:27Z",
-   "since_utc": "2026-12-06T13:27Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-06T02:30Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdzd8rpJg8B1gud7Yw",
+    "start_utc": "2026-12-06T13:27Z",
+    "end_utc": "2026-12-06T13:27Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: idle start 11 min after the last close; Gmail 0 tour requests; I01 for #209 waits for its deploy; stopped: no-worthwhile-work; resume: monitor 14:30Z, ACQ-030/595/602/603 15:00Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 33,
+    "next_due_utc": "2026-12-06T14:30Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.9,
+    "budget_used_hours_7d": 10.8,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Ready 0; rechecks, sweeps, plan, projects, project discovery, frontier (0 open): not due. Make GSC read 2 Dec 20:11Z already recorded. Package 6 Dec done (#209 merged 13:09Z, not yet live: live.json main e76c4b0); #210 goes in the 7 Dec cut. Backlog discovery resting until 8 Dec 01:52Z. Daily floor met per earlier sessions today (partner pool 127 email + 29 form; 3 live-page changes used). INSPECT rota: I07 Gmail clean (0 tour requests); I01 after #209 waits until #209 is live. Event wait ACQ-622 unchanged.",
+    "resume_when": "monitor 14:30Z; ACQ-030/595/602/603 and a project step 15:00Z; #209 live (then I01 links check); next Make Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 30,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdEkujE3LgQgjb9eeu",
     "start_utc": "2026-12-06T13:12Z",
@@ -23536,71 +23585,10 @@
      "learn: open questions until 6 are open (0 now), then study and apply"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSan4WE9RXMDciSXgqz",
-    "start_utc": "2026-12-04T09:20Z",
-    "end_utc": "2026-12-04T09:36Z",
-    "launch": "completion of cse_014eaiScXtWm9rdvYkbnW8vG",
-    "outcome": "Worked: six studies F761-F766 (1 act, 2 watch, 3 drop); fix PR #181 links home page to the Evanston nursing homes guide; stopped: no-worthwhile-work; resume: next session for study blocks, 15:00Z ACQ-076/ACQ-514",
-    "done": 0,
-    "changed": 4,
-    "tasks": "none; frontier F761-F766 answered",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-04T15:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 13.9,
-    "budget_used_hours_7d": 23.7,
-    "productive_min": 2,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Package: cut today (#168 open), recut not due. Ready tasks, rechecks, sweeps, planning, projects: none due. Event waits ACQ-396/484/513/516/517/520/524/596/598 unchanged (PRs open). Monitor not due (03:41Z, next 15:41Z). Backlog discovery resting until 19:59Z. INSPECT F334 (15:30Z) and F548 (12:00Z) not yet due. Drafts build: DEMAND Open topics belong to the 6 AM routine (low-vision open 24.5h < 30h; stair lift added today; couples topic blocked by ilga.gov host). Outreach held by ready_stock_hold (32 drafts). Live-page changes today 4 (limit 3). Studies: F761 Lily Ray E-E-A-T watch (presentation rule, no real reviewer, 28-day rule); F762 Advocate Lutheran General drop; F763 Sterling Sky ac…",
-    "resume_when": "a fresh session at once for study blocks while learning hours have room; 15:00Z ACQ-076, ACQ-514 and a project step; monitor 15:41Z; Joseph merges #168; Make read ~9 Dec",
-    "sweep_due_left": [],
-    "sessions_24h": 52,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 6,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f766",
-      "frontier-f763",
-      "frontier-f765",
-      "frontier-f764",
-      "frontier-f761",
-      "frontier-f762"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "learn: open questions until 6 are open (0 now), then study and apply"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-06T13:16Z",
+   "written_utc": "2026-12-06T13:27Z",
    "eligible_now": 0,
    "next_due": [
     {
