@@ -247,8 +247,14 @@ check("Evanston section: the example sits right after the starting-price paragra
   check("cost guide cites the example's own page " + u,
     (costPage.match(/<h2 class="res__h">Sources<\/h2>[\s\S]*?<\/ul>/) || [""])[0].indexOf('href="' + u + '"') !== -1);
 });
-check("only the cost guide names Trulee Evanston",
-  SLUGS.filter((s) => /trulee/i.test(page[s])).join(",") === "assisted-living-cost-illinois" &&
+/* 5 Dec 2026 (ESCG worker ACQ-444): the owner said yes on 5 Dec 2026 to
+   publishing the four licensed Evanston assisted living establishments from
+   IDPH's lookup, so the state's list page names Trulee Evanston as one row
+   of four. Still exactly these two guides, and never the guides index or
+   the home page. */
+check("only the cost guide and the state's licensed list name Trulee Evanston",
+  SLUGS.filter((s) => /trulee/i.test(page[s])).sort().join(",") ===
+    "assisted-living-cost-illinois,licensed-assisted-living-evanston-idph-list" &&
   !/trulee/i.test(indexPage) && !/trulee/i.test(read(path.join(DIST, "index.html"))));
 check("Evanston section: says no Evanston median is published",
   evLc.indexOf("no survey we know of publishes an assisted living median for evanston") !== -1);
@@ -401,8 +407,12 @@ check("IL guide: most of a list may not be in Evanston (22 claimed, 2 of 20 show
 check("IL guide: a shared phone number is flagged as not the community's, on one site only",
   ilEvLc.indexOf("on one site, every community showed the same phone number, so it cannot be each community&rsquo;s own line") !== -1 &&
   ilEvLc.indexOf("the other two gave no number for any community") !== -1);
+/* Re-pinned 2026-12-05 (ESCG worker ACQ-598): the section "If the house will
+   pay for the move" quotes IRS Publication 523 (2025) figures read on
+   5 December 2026, after the 6 November review date, so the footnote names
+   that exception too. The listing-website exception is unchanged. */
 check("IL guide: the sources footnote says the listing-website figures did not come from the listed sources",
-  /Every figure on this page was read from the source listed above on 6 November 2026, except the listing-website figures under &ldquo;Looking in Evanston&rdquo;, which were read from those websites the same day\./.test(ilFlat));
+  /Every figure on this page was read from the source listed above on 6 November 2026, except the listing-website figures under &ldquo;Looking in Evanston&rdquo;, which were read from those websites the same day, and the IRS figures under &ldquo;If the house will pay for the move&rdquo;, read from IRS Publication 523 on 5 December 2026\./.test(ilFlat));
 /* Re-pinned 2026-11-27 (accuracy audit ops/reviews/live/assisted-living-cost-illinois.md C1):
    the cost guide's Trulee Evanston prices were read on 12 Nov 2026, not on its
    4 Nov review date, so its footnote now names that exception too. Still exact:

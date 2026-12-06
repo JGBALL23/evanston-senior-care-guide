@@ -170,6 +170,8 @@ SRC = {
                  'https://www.medicare.gov/care-compare/'),
     "hfs_slf": ('Illinois HFS — Supportive Living Program Resident Fact Sheet',
                 'https://hfs.illinois.gov/medicalprograms/slf/residentfactsheet.html'),
+    "hfs_nemt": ('Illinois HFS — Medical Transportation (Non-Emergency)',
+                 'https://hfs.illinois.gov/medicalclients/medicaltransportationnonemergency.html'),
     "hfs_hcbs": ('Illinois HFS — Home and Community Based Services waivers',
                  'https://hfs.illinois.gov/medicalclients/hcbs.html'),
     "hfs_slp_admission_2026": ('Illinois HFS Provider Notice, 8 May 2026 — Supportive Living Program Medicaid Admission Requirements',
@@ -178,6 +180,8 @@ SRC = {
                'https://hfs.illinois.gov/medicalproviders/notices/notice.prn251126a.html'),
     "hfs_slp_rates": ('Illinois HFS — Supportive Living reimbursement',
                       'https://hfs.illinois.gov/medicalproviders/medicaidreimbursement/supportivelivinging.html'),
+    "idph_llcs_lookup": ('Illinois Department of Public Health \u2014 Facility Lookup (Assisted Living/Shared Housing Establishment), read 5 Dec 2026',
+                         'https://llcs.dph.illinois.gov/s/facility-lookup'),
     "idph_al_div": ('Illinois Department of Public Health \u2014 Assisted Living',
                     'https://dph.illinois.gov/topics-services/health-care-regulation/assisted-living.html'),
     # 2026-11-06, the independent-living guide's Evanston section. Each page
@@ -540,6 +544,8 @@ SRC = {
                                  'https://hfs.illinois.gov/info/fedresctr/faqshowwillfedchimpactmedicaid.html'),
     "hfs_mmai_end": ('Illinois HFS — Medicare Medicaid Alignment Initiative (MMAI) End Date',
                      'https://hfs.illinois.gov/medicalproviders/cc/mmai.html'),
+    "hfs_slp_locate": ('Illinois HFS — Supportive Living Program locations by county',
+                       'https://hfs.illinois.gov/medicalprograms/slf/locate.html'),
     "hfs_slp_cook": ('Illinois HFS — Cook County Supportive Living Program sites',
                      'https://hfs.illinois.gov/medicalprograms/slf/cook.html'),
     "hfs_slp_resident": ('Illinois HFS — Supportive Living Program resident fact sheet',
@@ -746,6 +752,11 @@ SRC = {
                                       'https://www.cityofevanston.org/departments/health_human_services/human_services/emergency_assistance.php'),
     "evanston_premise_alert": ('City of Evanston — Premise Alert Program (Evanston Police Department)',
                                'https://www.cityofevanston.org/departments/police/premise_alert_program.php'),
+    # Who to call in Evanston, additions of 2026-12-05 (ESCG worker, ACQ-510 and ACQ-511).
+    "evanston_senior_social_services": ('City of Evanston — Levy Senior Center, Senior Social Services',
+                                        'https://cityofevanston.org/departments/prcs/facilities/levy_senior_center/senior_social_services.php'),
+    "evanston_snow_shoveling": ('City of Evanston — Snow Shoveling Program',
+                                'https://www.cityofevanston.org/business_detail_T7_R481.php'),
     "mambulance": ('Medicare.gov — Ambulance services',
                    'https://www.medicare.gov/coverage/ambulance-services'),
     "mpt": ('Medicare.gov — Physical therapy services',
@@ -805,6 +816,8 @@ SRC = {
                   'https://www.irs.gov/taxtopics/tc502'),
     "irs_p501": ('IRS \u2014 Publication 501 (2025), Dependents, Standard Deduction, and Filing Information',
                  'https://www.irs.gov/publications/p501'),
+    "irs_p523": ('IRS \u2014 Publication 523 (2025), Selling Your Home',
+                 'https://www.irs.gov/publications/p523'),
     "idoa_state_federal_book": ('Illinois Department on Aging — State & Federal Programs for '
                                 'Older Adults (booklet, Rev. 07/26)',
                                 'https://ilaging.illinois.gov/content/dam/soi/en/web/aging/resources/'
@@ -981,6 +994,31 @@ SRC = {
                      'https://www.rehab.va.gov/audiology/'),
     "va_psas_hearing_aids": ('VA Prosthetic & Sensory Aids Service \u2014 Hearing Aids',
                              'https://www.prosthetics.va.gov/psas/hearing_aids.asp'),
+    "cms_dme_ncd": ('CMS — National Coverage Determination: Durable Medical '
+                    'Equipment Reference List (NCD 280.1)',
+                    'https://www.cms.gov/medicare-coverage-database/view/ncd.aspx?'
+                    'ncdid=190&ncdver=2&keyword=DME&keywordType=all&areaId=all&'
+                    'docType=NCD&contractOption=all&sortBy=relevance&bc=1'),
+    "mln_not_covered": ('Medicare Learning Network (CMS) — Items & Services Not '
+                        'Covered Under Medicare (MLN906765, September 2025)',
+                        'https://www.cms.gov/files/document/mln906765-items-services-not-covered-under-medicare.pdf'),
+    "cms_ssbci_2019": ('CMS — Implementing Supplemental Benefits for Chronically '
+                       'Ill Enrollees (memo, 24 April 2019)',
+                       'https://www.cms.gov/medicare/health-plans/healthplansgeninfo/'
+                       'downloads/supplemental_benefits_chronically_ill_hpms_042419.pdf'),
+    "cms_ma_cy2025_fs": ('CMS — Contract Year 2025 Medicare Advantage and Part D '
+                         'Final Rule (fact sheet)',
+                         'https://www.cms.gov/newsroom/fact-sheets/contract-year-2025-medicare-advantage-part-d-final-rule-cms-4205-f'),
+    "va_hisa_directive": ('VA — VHA Directive 1173.14(2): Home Improvements and '
+                          'Structural Alterations (HISA) Program (26 December 2017, '
+                          'amended 16 November 2025)',
+                          'https://www.va.gov/vhapublications/ViewPublication.asp?pub_ID=5739'),
+    "va_hisa_fayetteville": ('VA Fayetteville Coastal Health Care — Home '
+                             'Improvements/Structural Alterations (HISA)',
+                             'https://www.va.gov/fayetteville-coastal-health-care/programs/home-improvementsstructural-alterations-hisa/'),
+    "va_form_10_0103": ('VA — About VA Form 10-0103 (Application for Assistance in '
+                        'Acquiring Home Improvements and Structural Alterations)',
+                        'https://www.va.gov/find-forms/about-form-10-0103/'),
 }
 
 
@@ -1308,11 +1346,11 @@ GUIDES = [
         "bridge": ("Knowing what Medicare covers is a different question from knowing "
                "what kind of care your parent actually needs. Coverage follows the "
                "care; it does not decide it."),
-        "title": "Does Medicare Pay for Assisted Living or Nursing Home Care?",
-        "h1": "Does Medicare pay for assisted living or nursing home care?",
-        "desc": ("Medicare pays $0 toward assisted living but helps with medical care "
-                 "there. In 2026, Original Medicare charges " + F["snf_coins"] + " a day "
-                 "for skilled nursing days 21-100."),
+        "title": "Does Medicare Pay for Assisted Living or a Nursing Home in Illinois?",
+        "h1": "Does Medicare pay for assisted living or nursing home care in Illinois?",
+        "desc": ("Medicare pays $0 for assisted living in Illinois. On Medicaid, "
+                 "Supportive Living can pay for care, not room and board; Medicaid may "
+                 "also pay a nursing home."),
         "intent": "coverage question",
         "answer": ("<strong>Medicare pays $0 toward assisted living</strong>, and it "
                    "does not pay for <strong>long-term custodial</strong> nursing home "
@@ -1324,11 +1362,22 @@ GUIDES = [
                    "unless already paid in the same benefit period), days 21&ndash;100 "
                    "cost <strong>" + F["snf_coins"] + " each day</strong> in 2026, and "
                    "from day 101 you pay everything. A Medicare Advantage plan may charge "
-                   "a copayment during the first 20 days, so check with the plan."),
+                   "a copayment during the first 20 days, so check with the plan. "
+                   "<strong>In Illinois</strong>, for a parent who qualifies for Illinois "
+                   "Medicaid, the <a href=\"/guides/illinois-supportive-living-program/\">"
+                   "Supportive Living Program</a> can pay for care in a certified "
+                   "supportive living facility for someone 65 or older (or 22 to 64 with "
+                   "a physical disability) who would otherwise need nursing facility care, "
+                   "though the resident still pays a monthly room and board charge and "
+                   "usually a share of the cost of care from their income; and "
+                   "<a href=\"/guides/illinois-medicaid-long-term-care/\">Illinois "
+                   "Medicaid</a> may pay for long-term nursing home care for a parent who "
+                   "applies through the Department of Human Services, gets a needs "
+                   "screening and meets its eligibility rules."),
         "sources": srcs("mcosts", "msnf", "jimmo", "mltc", "mstatus", "mstatusfast",
                         "mjoin", "msep", "mpartb", "mparta", "mpartd", "medigap_how", "mhha",
                         "mhospice", "mcaregiver_training", "m_and_you_2027", "cms_guide_faq", "medicare_cog", "mcompare_ma", "mpace", "hfs_slf",
-                        "cms_bp7_hh", "hfs_pace_zip"),
+                        "cms_bp7_hh", "hfs_pace_zip", "hfs_ltc_clients"),
         "body": [
             ("Skilled care or custodial care: the line that decides whether Medicare pays", [
                 "<p>Medicare divides care into <em>skilled</em> and <em>custodial</em>, "
@@ -1710,7 +1759,7 @@ GUIDES = [
         "bridge": ("Supportive Living is one setting among several, and it only helps "
                "if it is the setting your parent needs. The programme cannot tell "
                "you whether it is."),
-        "title": "Illinois Supportive Living Program Explained",
+        "title": "Illinois Supportive Living: Medicaid for Assisted-Living-Style Care",
         "h1": "Illinois Supportive Living Program, explained",
         "desc": ("Illinois Medicaid pays for care, not room and board, in approved "
                  "Supportive Living facilities. Expect two charges, and a " + F["pna"] +
@@ -1723,7 +1772,7 @@ GUIDES = [
                    "<strong>group care credit</strong> calculated from their own income, "
                    "and keeps a personal needs allowance of <strong>" + F["pna"] +
                    " a month</strong>."),
-        "sources": srcs("hfs_slf", "hfs_rb", "hfs_slp_admission_2026", "hfs_hcbs", "hfs_slp_rates", "hfs_slp_cook", "hfs_slp_resident", "idph_dementia_2025"),
+        "sources": srcs("hfs_slf", "hfs_rb", "hfs_slp_admission_2026", "hfs_hcbs", "hfs_slp_rates", "hfs_slp_cook", "hfs_slp_resident", "idph_dementia_2025", "hfs_nemt", "mambulance", "mcompare_ma"),
         "body": [
             ("What it is, and what it is not", [
                 "<p>A Supportive Living facility is not the same thing as a private-pay "
@@ -1740,6 +1789,38 @@ GUIDES = [
                 "community can be excellent and still not be a Supportive Living "
                 "facility. Ask directly, early, because it decides whether a place is "
                 "financially possible at all.</p>",
+                "<p>Rides to medical appointments are a separate question. For a "
+                "resident covered by Illinois Medicaid, HFS&rsquo;s page on "
+                "non-emergency medical transportation says &ldquo;Managed Care "
+                "customers should contact the phone number on the back of their "
+                "membership card to schedule transportation.&rdquo; HFS says "
+                "&ldquo;Most Medicaid customers are required to enroll in a Managed "
+                "Care Organization (MCO).&rdquo; Medicaid "
+                "customers who are not enrolled in a managed care plan "
+                "(Fee-for-Service customers) &ldquo;should visit www.netspap.com or "
+                "call Transdev at 877-725-0569&rdquo;, and HFS adds that "
+                "&ldquo;Transdev does not schedule transportation but can provide a "
+                "list of providers to contact.&rdquo; If you do not know which "
+                "managed care plan your parent is in, HFS gives an automated line, "
+                "1-855-828-4995, where you key in the Medicaid Recipient "
+                "Identification Number (RIN) or ask to be transferred to a live "
+                "agent; for other help it gives the email address "
+                "HFS.Transportation@illinois.gov. Original Medicare is narrower. "
+                "Medicare.gov&rsquo;s page on ambulance services under Part B "
+                "says that in some cases Medicare may pay &ldquo;for medically necessary, "
+                "non-emergency ambulance transportation if you have a written order "
+                "from your doctor or other health care provider that says the "
+                "ambulance transportation is medically necessary&rdquo;; its example "
+                "is someone with End-Stage Renal Disease (ESRD) travelling to and "
+                "from a dialysis facility. That page does not describe ordinary rides "
+                "to appointments as covered, and it does not say what Medicare "
+                "Advantage plans cover. Medicare.gov&rsquo;s comparison page says "
+                "&ldquo;Plans must cover all medically necessary services that "
+                "Original Medicare covers&rdquo; and &ldquo;Plans may also offer extra "
+                "benefits that Original Medicare doesn't cover&rdquo;, so if your "
+                "parent is in a Medicare Advantage plan, ask the plan whether it "
+                "covers rides to appointments. Ask the facility, too, what, if "
+                "anything, it arranges itself.</p>",
             ]),
             ("How the money actually works", [
                 "<p><strong>Expect two charges, not one.</strong> The first is room "
@@ -2054,7 +2135,7 @@ GUIDES = [
                    "nursing</strong> is licensed nursing care around the clock. "
                    "<strong>Short-term rehabilitation</strong> is therapy after a hospital "
                    "stay, measured in weeks, with going home as the goal."),
-        "sources": srcs("carescout", "msnf", "idph", "mirf"),
+        "sources": srcs("carescout", "msnf", "idph", "mirf", "idoa_ccp", "hfs_slp"),
         "body": [
             ("Assisted living", [
                 "<p>Hands-on help with the things that happen every day — bathing, "
@@ -2099,6 +2180,33 @@ GUIDES = [
                 "and the limits are set out in "
                 '<a href="/guides/does-medicare-pay-for-senior-care/">Does Medicare pay '
                 "for assisted living or nursing home care?</a></p>",
+            ]),
+            ("Two options beside these four", [
+                "<p>Two Illinois programmes sit beside these four levels. One is "
+                "paid help at home: the Illinois Department on "
+                "Aging&rsquo;s Community Care Program &ldquo;helps older adults who "
+                "might otherwise need nursing home care to remain in their homes by "
+                "providing in-home and community-based services.&rdquo; Its page sets "
+                "an age, an asset test and an assessed need for long-term care, and "
+                "says the services &ldquo;are coordinated on a community level by "
+                "local organizations called Care Coordination Units (CCUs)&rdquo;, "
+                "which is where a family starts. "
+                '<a href="/guides/illinois-community-care-program/">Can my parent get '
+                "paid help at home in Illinois?</a> gives the eligibility rules, and "
+                '<a href="/guides/home-care-or-assisted-living-illinois/">Home care or '
+                "assisted living in Illinois?</a> compares the two. The other is "
+                "Supportive Living: the Illinois Department of Healthcare and Family "
+                "Services (HFS) says Illinois developed it &ldquo;as an alternative to "
+                "nursing home care for low-income older persons and persons with "
+                "physical disabilities under Medicaid.&rdquo; HFS says its waiver "
+                "pays for services Medicaid does not routinely cover, which it lists "
+                "as &ldquo;personal care, homemaking, laundry, medication assistance, "
+                "social and health activities, recreation, and 24-hour staff to meet "
+                "residents' scheduled and unscheduled needs.&rdquo; It adds: &ldquo;The "
+                "resident is responsible for paying the cost of room and board at the "
+                "facility.&rdquo; "
+                '<a href="/guides/illinois-supportive-living-program/">The Supportive '
+                "Living Program guide</a> explains it.</p>",
             ]),
             ("How to tell which one applies", [
                 "<p>The honest answer is that it depends on specifics — what someone can "
@@ -2257,7 +2365,7 @@ GUIDES = [
         # Joined the library on this date; re-read in full on the review date above
         # (accuracy audit, 25 Nov 2026). Keeps the library-level dates where they were.
         "listed": "2026-10-23",
-        "title": "How Illinois Medicaid Pays for Long-Term Care and Spend-Down",
+        "title": "Illinois Medicaid Nursing Home Coverage: Applying and Spend-Down",
         "h1": "How Illinois Medicaid pays for long-term care, and what spend-down means",
         "desc": ("Illinois Medicaid can pay for nursing home and other long-term care. "
                  "What it covers, how to apply, and what &ldquo;spend-down&rdquo; means "
@@ -2518,11 +2626,11 @@ GUIDES = [
                "Those two look alike from the outside."),
         "reviewed": "2026-11-25",
         "listed": "2026-10-23",
-        "title": "How to Report a Problem at an Illinois Nursing Home or Assisted Living",
+        "title": "Report an Illinois Nursing Home or Assisted Living: Ombudsman or IDPH",
         "h1": "How to report a problem at an Illinois care facility",
-        "desc": ("A concern about an Illinois nursing home or assisted living has two "
-                 "channels: an advocate who works it with you, a regulator who "
-                 "investigates. Which to call."),
+        "desc": ("A problem at an Illinois nursing home or assisted living? The "
+                 "Ombudsman advocates for the resident; IDPH's "
+                 "complaint line investigates. Which to call."),
         "intent": "how-to / advocacy",
         "answer": ("Two different state contacts, for two different jobs. The "
                    "<strong>Long-Term Care Ombudsman Program</strong>, run by the Illinois "
@@ -3024,9 +3132,13 @@ GUIDES = [
         # those websites, which this guide deliberately does not link to, so
         # the sources footnote says so rather than claim every figure came
         # from the list above.
+        # 2026-12-05 (ACQ-598): the IRS figures in "If the house will pay
+        # for the move" were read on 5 December 2026, after the review date.
         "figures_except": ("the listing-website figures under &ldquo;Looking in "
                            "Evanston&rdquo;, which were read from those websites "
-                           "the same day"),
+                           "the same day, and the IRS figures under &ldquo;If the "
+                           "house will pay for the move&rdquo;, read from IRS "
+                           "Publication 523 on 5 December 2026"),
         # The tour line's "how a request is handled" link lands here.
         "section_ids": {"Two ways to go from here": "two-ways"},
         "after_section": {"Visiting, and what a brochure cannot tell you": TOUR_CHECKLIST},
@@ -3043,7 +3155,7 @@ GUIDES = [
         # which is the one that says Medicare does not pay for it.
         "sources": srcs("idph_al_div", "medicare_ltc", "carescout", "nita_fares",
                         "evanston_access", "hacc_evanston", "hacc_waitlist_2021", "hacc_home",
-                        "idor_tax_relief"),
+                        "idor_tax_relief", "irs_p523"),
         "body": [
             ("What you are actually buying", [
                 "<p>Three things, and it helps to price them separately.</p>"
@@ -3227,6 +3339,78 @@ GUIDES = [
                 "</li></ul>",
                 "<p>None of these is a reason not to choose it. They are what to "
                 "have answered in writing before you do.</p>"
+            ]),
+            # 2026-12-05, ESCG worker ACQ-598: downsizing households usually pay
+            # for the move from the house, and no Evanston or North Shore page
+            # answers the tax and timing questions (web search 4 Dec 2026).
+            # Quotations are from IRS Publication 523 (2025), read 5 Dec 2026;
+            # its scope (the 2025 edition, a licensed care facility, a surviving
+            # spouse who has not remarried) is stated in the same sentences. No
+            # community's terms or figures.
+            ("If the house will pay for the move", [
+                "<p>For many households the move is paid for by selling the "
+                "house. Two questions come up before a visit: the tax on the "
+                "sale, and the timing.</p>",
+                "<p><strong>The tax on the sale.</strong> IRS Publication 523, "
+                "Selling Your Home, in its edition for 2025 tax returns, says: "
+                "&ldquo;If you meet certain conditions, you may exclude the first "
+                "$250,000 of gain from the sale of your home from your income and "
+                "avoid paying taxes on it. The exclusion is increased to $500,000 "
+                "for a married couple filing jointly.&rdquo; The conditions are "
+                "its Eligibility Test. Among them: owning the home for at least 24 "
+                "months of the 5 years before the sale, using it as the residence "
+                "for at least 24 months of those 5 years, and not having taken the "
+                "exclusion on another home sold in the 2 years before. The 24 months "
+                "of residence do not have to be one block of time: the publication "
+                "says they can fall anywhere within the 5 years, which matters for "
+                "a parent who moves first and sells later. For a married couple "
+                "filing jointly, only one spouse has to meet the ownership "
+                "requirement, but each spouse must meet the residence requirement "
+                "individually for the full exclusion. Someone who "
+                "does not meet the test may still qualify for a partial exclusion, "
+                "which the publication allows when the main reason for the sale "
+                "was &ldquo;a change in workplace location, a health issue, or an "
+                "unforeseeable event&rdquo;.</p>",
+                "<p><strong>If a parent has already moved into care.</strong> The "
+                "publication says that if you become physically or mentally unable "
+                "to care for yourself, &ldquo;and you used the residence as your "
+                "main home for at least 12 months in the 5 years preceding the sale "
+                "or exchange, any time you spent living in a care facility (such as "
+                "a nursing home) counts toward your 2-year residence requirement, "
+                "so long as the facility has a license from a state or other "
+                "political entity to care for people with your condition.&rdquo; "
+                "That sentence names a licensed care facility. It does not say how "
+                "time in housing without a care licence, such as independent "
+                "living, is treated, so ask a tax professional before timing a sale "
+                "around it.</p>",
+                "<p><strong>If a parent is widowed.</strong> For a surviving spouse "
+                "who does not meet the 2-year ownership and residence requirements "
+                "alone and has not remarried at the time of the sale, the "
+                "publication lets the time the late spouse owned and lived in the "
+                "home count. It also says a surviving spouse may be able to take "
+                "the $500,000 exclusion instead of $250,000 when all of its "
+                "conditions are met, among them that the home is sold within 2 "
+                "years of the spouse&rsquo;s death.</p>",
+                "<p>That is the publication&rsquo;s summary for the year it covers, "
+                "not tax advice. The gain on one house, and any part of it used for "
+                "business or rental, change the answer; a tax professional can "
+                "work out the figures. If a parent may need Medicaid for care "
+                "later, the sale also changes what counts as an asset: "
+                '<a href="/guides/selling-parents-house-illinois-medicaid/">selling '
+                "a parent&rsquo;s house to pay for care in Illinois</a> covers how "
+                "Illinois Medicaid treats the home before and after it is sold.</p>",
+                "<p><strong>The timing.</strong> A house rarely sells on the day a "
+                "residence comes free. Ask each community, and get the answers in "
+                "writing:</p>"
+                '<ul class="res__list">'
+                "<li>Will the move-in date wait for the house to sell, and for how "
+                "long?</li>"
+                "<li>Is there a deposit to hold a residence? How much, and is it "
+                "refundable, in full or in part, if the house does not sell or the "
+                "plan changes?</li>"
+                "<li>If there is an entrance fee, is it due at signing, at move-in "
+                "or after the sale?</li>"
+                "<li>Does the monthly fee start at signing or at move-in?</li></ul>"
             ]),
             ("Looking in Evanston: what the lists leave out", [
                 "<p>Search for independent living in Evanston and listing websites "
@@ -4341,11 +4525,11 @@ GUIDES = [
                "or skilled nursing is the right fit for them now."),
         "reviewed": "2026-12-02",
         "listed": "2026-11-17",
-        "title": "Illinois Medicaid's Five-Year Look-Back and Transfer Penalties",
+        "title": "Illinois Medicaid 5-Year Look-Back and Penalty Period, Explained",
         "h1": "Will giving money away affect my parent&rsquo;s Illinois Medicaid eligibility?",
-        "desc": ("Illinois Medicaid looks back five years for gifts and below-value "
-                 "sales before paying for care. What triggers a penalty, "
-                 "what does not, and when it starts."),
+        "desc": ("Illinois Medicaid reviews 5 years of gifts and below-value sales "
+                 "before paying for nursing home, Supportive Living or in-home waiver "
+                 "care. What sets a penalty."),
         "intent": "worry / paying for care",
         "answer": ("<strong>It can.</strong> Illinois HFS reviews the "
                    "<strong>60 months (five years)</strong> before your parent "
@@ -5701,11 +5885,11 @@ GUIDES = [
         # Joined the library on this date; re-read in full on the review date above
         # (accuracy audit, 25 Nov 2026). Keeps the library-level dates where they were.
         "listed": "2026-11-17",
-        "title": "Illinois Benefit Access: Free Transit and a Cheaper License Plate",
+        "title": "Illinois Benefit Access Program: License Plate Discount, Free Rides",
         "h1": "Illinois Benefit Access Program: free transit and a cheaper license plate",
-        "desc": ("Illinois seniors and people with disabilities under an income limit "
-                 "can ride transit free and get a cheaper license plate. Who "
-                 "qualifies and how to apply."),
+        "desc": ("Illinois Benefit Access: a license plate sticker discount and free "
+                 "transit rides for qualifying seniors and people with disabilities. "
+                 "Who qualifies."),
         "intent": "benefits assistance",
         "answer": ("<strong>Yes &mdash; the Illinois Department on Aging runs "
                    "the Benefit Access Program</strong>, which gives "
@@ -6673,11 +6857,11 @@ GUIDES = [
                    "help."),
         "reviewed": "2026-11-27",
         "listed": "2026-11-17",
-        "title": "Illinois FIDE SNP: What Replaced MMAI for Dual-Eligible Seniors",
+        "title": "Illinois FIDE SNP (D-SNP): What Replaced MMAI for Dual Eligibles",
         "h1": "What happened to my parent&rsquo;s MMAI plan, and what is a FIDE SNP?",
-        "desc": ("Illinois ended MMAI on 31 December 2025. What a FIDE SNP is, "
-                 "who can join one, what happened to MMAI members, and when a "
-                 "parent can switch plans."),
+        "desc": ("Illinois ended MMAI on 31 December 2025. What a FIDE SNP (Fully "
+                 "Integrated Dual Eligible Special Needs Plan) is, who can join, and "
+                 "when to switch."),
         "intent": "benefits question / policy change",
         "answer": ("If your parent has both Medicare and full Illinois Medicaid "
                    "(&ldquo;dually eligible&rdquo;), the combined plan Illinois "
@@ -8873,6 +9057,10 @@ GUIDES = [
                 "price for a caregiver&rsquo;s hours. Then ask each assisted living "
                 "community for its written fee schedule, so you can see what its "
                 "monthly rate covers.</p>",
+                "<p>To see what any of these would cost over several years at the "
+                "same Illinois medians, with the hours or days a week your parent "
+                "would need, use the <a href=\"/guides/senior-care-cost-calculator/\">"
+                "senior care cost calculator</a>.</p>",
             ]),
             ("What Medicare pays for at home, and what it does not", [
                 "<p>Medicare.gov says Original Medicare (Part A and Part B) covers "
@@ -9805,7 +9993,7 @@ GUIDES = [
         "slug": "evanston-who-to-call",
         "bridge": ("Knowing whom to call is not the same as knowing what kind "
                    "of help your parent needs."),
-        "reviewed": "2026-12-03",
+        "reviewed": "2026-12-05",
         "listed": "2026-11-29",
         "title": "Who to Call in Evanston When a Parent Needs Help",
         "h1": "Who to call in Evanston when an older parent needs help",
@@ -9836,7 +10024,9 @@ GUIDES = [
                         "evanston_ombudsman", "evanston_dementia",
                         "idoa_crc", "idoa_crc2",
                         "evanston_emergency_assistance",
-                        "evanston_premise_alert"),
+                        "evanston_premise_alert",
+                        "evanston_senior_social_services",
+                        "evanston_snow_shoveling"),
         "body": [
             ("Not sure where to start", [
                 "<p><strong>City of Evanston Senior Services.</strong> The "
@@ -9907,6 +10097,32 @@ GUIDES = [
                 "long-term care, and apply for Medicaid and enroll if eligible. "
                 '<a href="/guides/illinois-community-care-program/">The Community '
                 "Care Program guide</a> covers the rest.</p>"
+            ]),
+            ("Meals, and snow on the sidewalk", [
+                "<p>The City&rsquo;s Senior Social Services page says: "
+                "&ldquo;The Senior Congregate Meal Program has closed as of "
+                "August 2026.&rdquo; The same page lists other meal programs "
+                "with their addresses and numbers, among them senior centers in "
+                "Niles and Arlington Heights. If your parent needs meals brought to the door, the City&rsquo;s "
+                "senior resources list includes home-delivered meal programs "
+                "with their numbers, and "
+                '<a href="/guides/illinois-home-delivered-meals/">home-delivered '
+                "meals in Illinois</a> explains what the "
+                "state-funded program provides.</p>",
+                "<p>For winter, the City&rsquo;s Snow Shoveling Program "
+                "connects residents who are unable to shovel their own sidewalk "
+                "with volunteers. Seniors or individuals with disabilities can "
+                "register through the City&rsquo;s online request form or by "
+                "calling 3-1-1; on request, the City gives a list of available "
+                "volunteers in the area, and your parent contacts them and "
+                "schedules the work directly. In the City&rsquo;s words, "
+                "&ldquo;This is a free service and there should be no exchange "
+                "of money and/or goods.&rdquo; The City&rsquo;s page asks for "
+                "volunteers for the winter 2025-26 season. If your parent "
+                "rents, the same page notes that &ldquo;landlords may not use "
+                "the snow shoveling program as a way of circumventing City "
+                "requirements regarding snow removal on rental "
+                "properties.&rdquo;</p>"
             ]),
             ("Help for you, the caregiver", [
                 "<p>The Illinois Department on Aging says there is a Caregiver "
@@ -9993,7 +10209,7 @@ GUIDES = [
                 "through. It asks for no name, no email and no phone number, and "
                 "your answers never leave your device.</p>",
                 "<p>Numbers and hours are as printed on each office&rsquo;s own "
-                "page on 3 December 2026; offices can change them, so the "
+                "page on 3 or 5 December 2026; offices can change them, so the "
                 "sources below link to each page.</p>"
             ]),
         ],
@@ -12651,7 +12867,7 @@ GUIDES = [
                    "settings are exempt from the law behind that process."),
         "sources": srcs("medicare_ltc_cov", "hfs_slp", "hfs_slf", "hfs_ltc_clients",
                         "idoa_state_federal_book", "idph_al_itr_form", "hfs_slp_complaint",
-                        "idoa_ombudsman"),
+                        "idoa_ombudsman", "hfs_slp_locate", "hfs_slp_cook"),
         "body": [
             ("Medicare and most health insurance will not step in", [
                 "<p>Families often hope that when savings run low, Medicare will "
@@ -12776,6 +12992,20 @@ GUIDES = [
                 "<li>How much notice do you give before a rate or care-level charge "
                 "goes up?</li>"
                 "</ul>",
+                "<p>You can check certification yourself. HFS lists Supportive "
+                "Living sites by county; its locations page says &ldquo;Select the "
+                "county below to view SLP Provider information&rdquo;. Its Cook "
+                "County list, read on 6 December 2026, shows no Supportive Living "
+                "site in Evanston, Skokie, Wilmette, Niles, Morton Grove, "
+                "Lincolnwood, Glenview or Park Ridge, so a family here looking for "
+                "one will be looking further afield. The list also marks sites that "
+                "serve only some residents, with notes such as &ldquo;Serves "
+                "individuals with physical disabilities ages 22-64&rdquo; and "
+                "&ldquo;Dementia care setting that serves residents age 65+&rdquo;, so "
+                "read the note beside a site before you call it. "
+                '<a href="/guides/illinois-supportive-living-program/">The '
+                "Supportive Living Program guide</a> explains how the programme "
+                "works.</p>",
                 "<p>For the full list of what a quote and contract should state, see "
                 '<a href="/guides/assisted-living-quote-checklist-illinois/">Is this '
                 "assisted living quote complete?</a></p>",
@@ -14899,6 +15129,300 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "home-modifications-stair-lift-ramp-illinois",
+        "bridge": ("Paying for a ramp or a grab bar is a different question from "
+                   "knowing whether your parent can safely go on living at home at "
+                   "all."),
+        "reviewed": "2026-12-05",
+        "title": "Stair Lifts, Grab Bars and Ramps: Home Modifications in Illinois",
+        "h1": ("Does Medicare pay for a stair lift, grab bars or a ramp, and who "
+               "else helps pay for home changes in Illinois?"),
+        "desc": ("Medicare&rsquo;s own rules on grab bars and stairway lifts, when a "
+                 "Medicare Advantage plan may cover a home modification, and what "
+                 "the VA&rsquo;s HISA grant pays a veteran."),
+        "intent": "does medicare cover a stair lift / grab bars / ramp — home modifications Illinois",
+        "answer": ("<strong>Original Medicare&rsquo;s national equipment list denies "
+                   "grab bars and a stairway lift, and this guide found no Medicare "
+                   "coverage decision for a ramp.</strong> CMS&rsquo;s national coverage list for "
+                   "durable medical equipment gives grab bars this decision: "
+                   "&ldquo;Deny - self-help device; not primarily medical in nature "
+                   "(§1861(n) of the Act).&rdquo; A stairway lift gets the same "
+                   "decision CMS gives a home elevator: &ldquo;Deny - convenience "
+                   "item; not primarily medical in nature (§1861(n) of the "
+                   "Act).&rdquo; Some Medicare Advantage plans may cover a permanent "
+                   "ramp or a widened doorway as an extra benefit for an enrollee "
+                   "with a serious chronic condition, but it is the plan&rsquo;s "
+                   "choice, not a guarantee. A veteran may be able to use the "
+                   "VA&rsquo;s HISA grant for a ramp, though VA funds a stair lift a "
+                   "different way. In Illinois, the Department on Aging directs "
+                   "families asking about home modifications to their local Area "
+                   "Agency on Aging and the Senior HelpLine at 1-800-252-8966."),
+        "sources": srcs("cms_dme_ncd", "mln_not_covered", "cms_ssbci_2019",
+                        "cms_ma_cy2025_fs", "va_hisa_directive",
+                        "va_hisa_fayetteville", "va_form_10_0103",
+                        "idoa_state_federal_book", "idoa_ccp", "idoa_inhome"),
+        "body": [
+            ("What Medicare&rsquo;s own rules say about grab bars, stair lifts and ramps", [
+                "<p>Medicare&rsquo;s general rule for durable medical equipment "
+                "(DME) is about treatment, not convenience. CMS&rsquo;s own "
+                "booklet on what Medicare does not cover explains: &ldquo;We "
+                "don't cover personal comfort items because these items don't "
+                "meaningfully contribute to treating a patient's illness, injury, "
+                "or the functioning of a malformed body member.&rdquo;</p>",
+                "<p>Applying that standard, CMS&rsquo;s national Durable Medical "
+                "Equipment Reference List gives two specific decisions that cover "
+                "two of the three things families ask about. For grab bars: "
+                "&ldquo;Deny - self-help device; not primarily medical in nature "
+                "(§1861(n) of the Act).&rdquo; For a stairway elevator, the "
+                "list points to its entry for Elevators and gives it the same "
+                "decision: &ldquo;Deny - convenience item; not primarily medical "
+                "in nature (§1861(n) of the Act).&rdquo;</p>",
+                "<p>The same reference list has no separate entry for a ramp. This "
+                "guide could not find a national Medicare coverage decision that "
+                "names a ramp specifically, so we are not publishing one. A "
+                "ramp is a structural change to the house rather than equipment "
+                "that itself treats an illness, which is the same reasoning "
+                "behind the grab-bar and elevator denials above &mdash; but if a "
+                "DME supplier tells your parent a ramp is covered, ask for that "
+                "in writing before you rely on it. See our "
+                '<a href="/guides/medicare-durable-medical-equipment-coverage/">'
+                "guide to what Medicare does pay for at home</a> for the "
+                "equipment it does cover, such as a wheelchair, walker or "
+                "hospital bed.</p>",
+            ]),
+            ("A Medicare Advantage plan may cover a home modification, but only for some enrollees", [
+                "<p>Since the Bipartisan Budget Act of 2018, CMS has let Medicare "
+                "Advantage (MA) plans offer what it calls Special Supplemental "
+                "Benefits for the Chronically Ill (SSBCI). CMS&rsquo;s 2019 memo to "
+                "MA plans lists &ldquo;Structural Home Modifications&rdquo; among "
+                "the examples: &ldquo;Structural modifications to the home that "
+                "may assist in the chronically ill enrollee&rsquo;s overall "
+                "function, health, or mobility are permitted if those items and "
+                "services have a reasonable expectation of improving or "
+                "maintaining the health or overall function of the chronically "
+                "ill enrollee (e.g., widening of hallways or doorways, permanent "
+                "mobility ramps, easy use doorknobs and faucets).&rdquo;</p>",
+                "<p>Two things narrow this. First, it is only for an enrollee who "
+                "meets CMS&rsquo;s three-part definition of &ldquo;chronically "
+                "ill&rdquo;: one or more comorbid, medically complex chronic "
+                "conditions that are life-threatening or significantly limit "
+                "health or function; a high risk of hospitalization or other "
+                "adverse health outcomes; and a need for intensive care "
+                "coordination. Second, SSBCI is optional for a plan to offer at "
+                "all, and CMS&rsquo;s 2025 Medicare Advantage final rule added a "
+                "requirement that plans back these benefits with supporting "
+                "research before offering them, and tightened the marketing "
+                "rules so a plan cannot make SSBCI sound available to every "
+                "member.</p>",
+                "<p>There is no public list of which Illinois plans offer this "
+                "benefit, and this guide did not find one. The only way to know "
+                "is to ask your parent&rsquo;s own Medicare Advantage plan, or "
+                "check its Evidence of Coverage, whether it offers a home "
+                "modification benefit and what counts as chronically ill for its "
+                "purposes.</p>",
+            ]),
+            ("If your parent is a veteran: the VA&rsquo;s HISA grant pays for some changes, but not a stair lift", [
+                "<p>VA&rsquo;s Home Improvements and Structural Alterations (HISA) "
+                "program is a lifetime grant for medically necessary changes to a "
+                "veteran&rsquo;s primary home. The national VHA directive governing "
+                "it describes the benefit, in a numbered list, as being for "
+                "improvements or alterations to the primary residence that: "
+                "&ldquo;Are necessary for the continuation of the provision of "
+                "home health treatment of the beneficiary&rsquo;s disability; "
+                "and/or&rdquo; &ldquo;Provide the beneficiary with access to the "
+                "home or to an essential lavatory and sanitary facility.&rdquo; "
+                "Elsewhere the directive says the home improvement or structural "
+                "alterations project must &ldquo;originate from a medical "
+                "prescription.&rdquo; A veteran "
+                "eligible for VA medical services, or a servicemember being "
+                "medically discharged for a permanent service-connected "
+                "disability, can qualify.</p>",
+                "<p>A VA medical center&rsquo;s page on the benefit gives the "
+                "current lifetime amounts: up to $6,800 for a service-connected "
+                "disability, or for a non-service-connected disability if the "
+                "veteran has a service-connected rating of at least 50 percent "
+                "(&ldquo;no combining or combination of disability percentages is "
+                "allowed&rdquo;), and up to $2,000 for a disability that does not "
+                "meet that standard.</p>",
+                "<p>The national directive&rsquo;s own examples of what HISA covers "
+                "include permanent ramps to enter or exit the residence, widening "
+                "doorways for wheelchair access, roll-in or barrier-free showers, "
+                "lowering kitchen or bathroom counters, and handrails. Its list of "
+                "what HISA does <em>not</em> cover is just as specific, and it "
+                "answers the stair-lift question directly: medical equipment for "
+                "home use, including &ldquo;powered mobile floor based lifts, "
+                "overhead ceiling lift that does not require structural "
+                "alterations, stair glides, and room air conditioning&hellip; "
+                "porch lifts and modular / portable ramps&rdquo; is excluded from "
+                "HISA and &ldquo;should be purchased using the Prosthetic "
+                "Service&rsquo;s specific purpose funds and not HISA.&rdquo; In "
+                "plain terms: a stair lift is not a HISA home modification &mdash; "
+                "it is equipment, and a veteran asks the VA Prosthetic and Sensory "
+                "Aids Service about funding it that way instead. The directive "
+                "also excludes elevators, spa and hot-tub installations, exterior "
+                "decking, new construction, home security systems, and routine "
+                "maintenance such as replacing a roof or furnace.</p>",
+                "<p>To start, ask your parent&rsquo;s VA primary care provider for "
+                "the prescription a HISA request needs, and contact the local "
+                "Prosthetic and Sensory Aids Service, which handles VA Form "
+                "10-0103 (&ldquo;Veterans Application for Assistance in Acquiring "
+                "Home Improvements and Structural Alterations&rdquo;) and can say "
+                "how much of the lifetime benefit is left. The directive notes "
+                "that HISA is complementary to larger, separate VA housing grants "
+                "&mdash; Specially Adapted Housing, Special Housing Adaptation and "
+                "Temporary Residence Adaptation &mdash; for veterans with more "
+                "serious service-connected disabilities; this guide did not "
+                "research those grants&rsquo; current amounts, so ask the VA "
+                "directly if your parent&rsquo;s disability may qualify. See our "
+                '<a href="/guides/va-aid-and-attendance-benefit/">guide to VA Aid '
+                "and Attendance</a> for a different VA benefit that can help pay "
+                "for care rather than home changes.</p>",
+            ]),
+            ("Where to ask in Illinois", [
+                "<p>The Illinois Department on Aging&rsquo;s own guide to state and "
+                "federal programs for older adults names &ldquo;Home Modification "
+                "and Repair&rdquo; as its own category of help for a family trying "
+                "to stay at home, separate from paid in-home care: &ldquo;Home "
+                "modifications may include structural changes, such as adding a "
+                "wheelchair ramp, widening doors or reinforcing a bathroom wall to "
+                "safely install grab bars by a bathtub or commode.&rdquo; For "
+                "programs that may be available in your area, the same page "
+                "says: &ldquo;contact your Area Agency on Aging&hellip; You may "
+                "also contact the Illinois Department on Aging Senior HelpLine at "
+                "1-800-252-8966; 711 (TRS), e-mail: aging.ilsenior@illinois.gov.&rdquo; "
+                "It does not name one statewide program or a dollar limit, so this "
+                "guide is not publishing either &mdash; your Area Agency on Aging "
+                "can say what is actually available near Evanston.</p>",
+                "<p>One thing worth knowing before you call: this is a separate "
+                "track from the Community Care Program (CCP), the "
+                "Department on Aging&rsquo;s main paid in-home-services program "
+                "for people 60 and older. Illinois Department on Aging pages "
+                "describing CCP and its in-home services do not list a home or "
+                "environmental modification among them; the department&rsquo;s "
+                "page on in-home care lists &ldquo;environmental modification&rdquo; "
+                "only as a service for people under 60 with a severe disability, "
+                "not as part of CCP. So if your parent is 60 or older and already "
+                "working with a CCP case coordinator, a ramp or grab bars still "
+                "goes through the Area Agency on Aging&rsquo;s Home Modification "
+                "and Repair contact, not through the CCP care plan. See our "
+                '<a href="/guides/illinois-community-care-program/">guide to the '
+                "Community Care Program</a> for what CCP does cover.</p>",
+            ]),
+            ("When a modification is not enough", [
+                "<p>A ramp or a grab bar can keep a parent safely at home through "
+                "one kind of risk. If falls, confusion or care needs keep growing "
+                "despite the changes, "
+                '<a href="/guides/parent-keeps-falling-at-home-illinois/">what to '
+                "do when a parent keeps falling</a> and "
+                '<a href="/guides/home-care-or-assisted-living-illinois/">home '
+                "care or assisted living</a> cover the next decisions.</p>",
+                "<p>If you are not sure whether home is still the right fit, the "
+                'free <a href="/">six-question assessment</a> on this site asks '
+                "no name, no email and no phone number, and your answers never "
+                "leave your device.</p>",
+            ]),
+            ("What this guide could not verify", [
+                "<p>No source we read states a national Medicare decision on "
+                "ramps specifically, so this guide does not publish one either "
+                "way. The VA medical center page that gives the current $6,800 "
+                "and $2,000 HISA limits carries no effective date, and the "
+                "national VHA directive sets the limit by regulation rather than "
+                "stating a figure itself; confirm the current amount with the "
+                "local Prosthetic and Sensory Aids Service before relying on it. "
+                "We also could not find a single statewide Illinois grant program "
+                "with a published dollar limit for home modifications &mdash; "
+                "Department on Aging materials point families to their Area "
+                "Agency on Aging rather than naming one, and whether a given "
+                "Medicare Advantage plan sold in Cook County offers a structural "
+                "home-modification benefit is something only that plan&rsquo;s own "
+                "documents can answer.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "licensed-assisted-living-evanston-idph-list",
+        "reviewed": "2026-12-05",
+        "bridge": ("A license tells you a community may operate. It cannot tell you "
+                   "whether its level of care is the one your parent needs."),
+        "title": "Licensed Assisted Living in Evanston, IL: The State's List",
+        "h1": "Which assisted living establishments does Illinois license in Evanston?",
+        "desc": ("The four assisted living and shared housing establishments "
+                 "IDPH's licensing lookup lists in Evanston, read 5 Dec 2026, with "
+                 "the same official facts for each."),
+        "intent": "assisted living evanston il list / licensed assisted living evanston",
+        "answer": ("<strong>Four.</strong> On 5 December 2026 the Illinois Department "
+                   "of Public Health&rsquo;s licensing lookup listed four Assisted "
+                   "Living/Shared Housing Establishments with an Evanston address: "
+                   "Highlands at Westminster Place, Mather Evanston (The), Three Crowns "
+                   "Park and Trulee Evanston. They are listed below in alphabetical "
+                   "order with the same facts from the state&rsquo;s record for each. "
+                   "This page does not rank, rate or recommend any of them, and the "
+                   "lookup itself is always the current record."),
+        "sources": srcs("idph_al_div", "idph_llcs_lookup", "idph_alz_plan", "hfs_slf"),
+        "body": [
+            ("The four establishments on the state&rsquo;s record", [
+                "<p>Read from IDPH&rsquo;s Facility Lookup, facility type Assisted "
+                "Living/Shared Housing Establishment, on 5 December 2026. Alphabetical "
+                "by the name on the record. Each row gives the same fields.</p>",
+                "<ul class=\"res__list\">"
+                + '<li><strong>Highlands at Westminster Place</strong> (the author of this guide works at Westminster Place; see the note below the list)<br>3131 Simpson Street, Evanston, IL 60201<br>Licensee on the record: Presbyterian Homes<br>License expires: April 9, 2027<br>Units on the record: 85 permanent<br>Alzheimer&rsquo;s Special Care Program on the record: No<br>Most recent annual licensure survey: June 5, 2025</li><li><strong>Mather Evanston (The)</strong><br>425 Davis St, Evanston, IL 60201<br>Licensee on the record: The Mather Evanston<br>License expires: July 21, 2027<br>Units on the record: 10 permanent; 12 Alzheimer&rsquo;s<br>Alzheimer&rsquo;s Special Care Program on the record: Yes<br>Most recent annual licensure survey: July 28, 2026</li><li><strong>Three Crowns Park</strong><br>2323 McDaniel, Evanston, IL 60201<br>Licensee on the record: Three Crowns Park<br>License expires: March 10, 2027<br>Units on the record: 18 Alzheimer&rsquo;s<br>Alzheimer&rsquo;s Special Care Program on the record: Yes<br>Most recent annual licensure survey: April 7, 2026</li><li><strong>Trulee Evanston</strong><br>1815 Norwood Court, Evanston, IL 60201<br>Licensee on the record: Evanston Opco 1 LLC<br>License expires: February 28, 2027<br>Units on the record: 0 permanent; 127 floating; 33 Alzheimer&rsquo;s; 0 independent<br>Alzheimer&rsquo;s Special Care Program on the record: Yes<br>Most recent annual licensure survey: February 4, 2026</li>' +
+                "</ul>",
+                "<p><strong>A note on Westminster Place.</strong> This guide is "
+                "independently developed by an employee of Westminster Place. It is "
+                "not an official Westminster Place website, and I receive no "
+                "referral fees from Westminster Place. Highlands at Westminster Place "
+                "is listed here like the others: the state&rsquo;s record, nothing "
+                "more.</p>",
+            ]),
+            ("What the record shows, and what it does not", [
+                "<p>The units line uses the field names on IDPH&rsquo;s record "
+                "(permanent, floating, Alzheimer&rsquo;s and independent units) and "
+                "the numbers as the record gives them; where the record leaves a "
+                "field empty, it is left out here. This guide could not find an "
+                "explanation of those field names on IDPH&rsquo;s pages, so it does "
+                "not interpret them: ask the community what its units mean for your "
+                "parent.</p>",
+                "<p>The lookup has one facility type for assisted living and shared "
+                "housing, and these records do not say which of the two an "
+                "establishment is. Memory care is not a separate license: the record "
+                "says whether an establishment has an Alzheimer&rsquo;s Special Care "
+                "Program. For what Illinois requires of dementia care in assisted "
+                "living, see "
+                '<a href="/guides/illinois-memory-care-assisted-living/">memory care '
+                "in Illinois assisted living</a>.</p>",
+                "<p>Who pays: IDPH&rsquo;s Alzheimer&rsquo;s plan says of this "
+                "licensing program: &ldquo;This is a state licensure program with no "
+                "federal oversight, as the residents in both assisted living and memory "
+                "care areas are private pay through an establishment contract.&rdquo; "
+                "Illinois Medicaid&rsquo;s route to assisted-living-style care is a "
+                "separate program, the "
+                '<a href="/guides/illinois-supportive-living-program/">Supportive '
+                "Living Program</a>.</p>",
+                "<p>IDPH says it began licensing these establishments in July 2002 and "
+                "that all establishments are required to submit an annual renewal "
+                "application. A license date can change after this page was read, "
+                "so check the lookup before you rely on one.</p>",
+            ]),
+            ("How to read each record yourself", [
+                "<p>Open IDPH&rsquo;s "
+                '<a href="https://llcs.dph.illinois.gov/s/facility-lookup">Facility '
+                "Lookup</a>, choose the facility type Assisted Living/Shared Housing "
+                "Establishment, and open the establishment&rsquo;s record: it has tabs "
+                "for the facility, its license and its surveys, where the survey "
+                "reports are. For how to read what the state found, see "
+                '<a href="/guides/check-illinois-inspection-records/">how to check an '
+                "Illinois care community&rsquo;s inspection record</a>, and if "
+                "something goes wrong after a move, "
+                '<a href="/guides/illinois-care-facility-complaint/">how to report a '
+                "problem at an Illinois care facility</a>.</p>",
+                "<p>Prices are not on the state&rsquo;s record and are not on this "
+                "page. For what assisted living costs in this area, see "
+                '<a href="/guides/assisted-living-cost-illinois/">what assisted '
+                "living costs in Evanston and Illinois</a>.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -14990,6 +15514,8 @@ FOOT = """  </div>
       an official Westminster Place website. I receive no referral fees from
       Westminster Place. Nothing is passed to them unless you tick the
       permission box on the tour form.</p>
+    <p class="foot__fine">Questions or a correction? Write to
+      <a class="foot__link" href="mailto:evanstonseniorcareguide@gmail.com">evanstonseniorcareguide@gmail.com</a></p>
     <p class="foot__fine">These guides are educational and are not medical,
       legal or financial advice. Confirm anything that matters with the agency,
       plan or provider directly. <a class="foot__link" href="/privacy.html">Privacy
@@ -15027,7 +15553,26 @@ def article_jsonld(g, canon):
             '  "publishingPrinciples": %s\n'
             '}\n</script>') % (
         js(unescape(g["title"])), js(unescape(strip_tags(g["desc"]))), js(canon), reviewed_iso(g),
-        js(article_image(g)), js(SOURCING_URL), js(SOURCING_URL))
+        js(article_image(g)), js(SOURCING_URL), js(SOURCING_URL)) + "\n" + breadcrumb_jsonld(g, canon)
+
+
+# BREADCRUMB STRUCTURED DATA (ESCG worker, 5 Dec 2026, ACQ-648): the 5 Dec
+# Search Console read showed no enhancements at all for the site. Google's
+# breadcrumb structured data page describes a BreadcrumbList of ListItem
+# entries with position, name and item. Each guide already shows the path
+# Home > Care Guides in its eyebrow; this states the same path, ending at the
+# guide (the last item may omit "item", per Google's example).
+def breadcrumb_jsonld(g, canon):
+    return ('<script type="application/ld+json">\n{\n'
+            '  "@context": "https://schema.org",\n'
+            '  "@type": "BreadcrumbList",\n'
+            '  "itemListElement": [\n'
+            '    { "@type": "ListItem", "position": 1, "name": "Home", "item": %s },\n'
+            '    { "@type": "ListItem", "position": 2, "name": "Care Guides", "item": %s },\n'
+            '    { "@type": "ListItem", "position": 3, "name": %s, "item": %s }\n'
+            '  ]\n'
+            '}\n</script>') % (js(SITE + "/"), js(SITE + "/guides/"),
+                                js(unescape(strip_tags(g["h1"]))), js(canon))
 
 
 # ARTICLE IMAGE AND AUTHOR URL (ESCG worker, 3 Dec 2026, frontier F158):
@@ -15170,10 +15715,13 @@ RELATED = {
         "illinois-nursing-home-responsible-party"],
     # 2026-11-30: the care cost calculator replaces the Medicare guide here
     # (the Medicare guide is still named from other guides).
+    # 5 Dec 2026 (ESCG worker ACQ-444): the state's list of licensed
+    # Evanston establishments replaces the quote checklist here (the
+    # checklist keeps 5 inbound).
     "assisted-living-cost-illinois": [
         "senior-care-cost-calculator",
         "independent-living-evanston",
-        "assisted-living-quote-checklist-illinois"],
+        "licensed-assisted-living-evanston-idph-list"],
     # 5 Dec 2026 (ESCG worker ACQ-636): the dental guide, named from this
     # guide (replacing medicare-guide-model-dementia-care, which keeps 4
     # inbound) and from the Extra Help guide (replacing
@@ -15191,7 +15739,10 @@ RELATED = {
         "illinois-assisted-living-involuntary-move-out",
         # 2026-12-03 (ESCG worker, ACQ-393): the move-in steps guide replaces
         # the memory care guide here (memory care keeps 5 inbound).
-        "how-long-to-move-into-assisted-living-illinois"],
+        # 5 Dec 2026 (ESCG worker ACQ-444): the state's list of licensed
+        # Evanston establishments replaces the move-in steps guide here (that
+        # guide keeps 2 inbound).
+        "licensed-assisted-living-evanston-idph-list"],
     "levels-of-senior-care-explained": [
         "independent-living-evanston",
         # 2026-12-03 (ESCG worker, ACQ-393): the move-in steps guide replaces
@@ -15359,7 +15910,7 @@ RELATED = {
     # guide here (still named from other guides).
     "home-care-or-assisted-living-illinois": [
         "adult-day-care-medicare-illinois-va",
-        "illinois-community-care-program",
+        "home-modifications-stair-lift-ramp-illinois",
         "senior-care-cost-calculator"],
     "moving-parent-to-illinois-from-another-state": [
         "illinois-medicaid-long-term-care",
@@ -15369,8 +15920,12 @@ RELATED = {
         "parent-with-dementia-wandering-missing-illinois",
         "illinois-memory-care-assisted-living",
         "medicare-hospice-benefit-explained"],
+    # 5 Dec 2026 (ESCG worker ACQ-645): the home-modifications guide, named
+    # from this guide (replacing medicare-home-health-care, which keeps 2
+    # inbound) and from home-care-or-assisted-living-illinois (replacing
+    # illinois-community-care-program, which keeps 4).
     "parent-keeps-falling-at-home-illinois": [
-        "medicare-home-health-care",
+        "home-modifications-stair-lift-ramp-illinois",
         "parent-losing-sight-medicare-va-illinois",
         "rehab-hospital-or-nursing-home-rehab-medicare"],
     "illinois-nursing-home-bed-hold-hospitalization": [
@@ -15503,6 +16058,14 @@ RELATED = {
         "illinois-senior-health-insurance-program",
         "parent-living-alone-lonely-illinois",
         "va-aid-and-attendance-benefit"],
+    "home-modifications-stair-lift-ramp-illinois": [
+        "medicare-durable-medical-equipment-coverage",
+        "parent-keeps-falling-at-home-illinois",
+        "illinois-community-care-program"],
+    "licensed-assisted-living-evanston-idph-list": [
+        "check-illinois-inspection-records",
+        "illinois-memory-care-assisted-living",
+        "assisted-living-cost-illinois"],
 }
 
 RELATED_MIN_INBOUND = 2
@@ -16235,6 +16798,17 @@ CARDS = {
         "Our parent is losing their hearing: who pays for hearing aids?",
         "Hearing tests Part B covers, hearing aids it does not, Illinois "
         "Medicaid and VA hearing aids, and Illinois's 30-business-day trial."),
+    "home-modifications-stair-lift-ramp-illinois": (
+        "Staying at home",
+        "Who pays for a stair lift, grab bars or a ramp?",
+        "Medicare's own rules say no to grab bars and stair lifts. What a Medicare Advantage "
+        "plan may cover, what the VA's HISA grant pays, and where to ask in "
+        "Illinois."),
+    "licensed-assisted-living-evanston-idph-list": (
+        "Checking a community",
+        "Which assisted living is licensed in Evanston?",
+        "The four establishments IDPH's licensing lookup lists in Evanston, "
+        "alphabetical, with the same official facts for each."),
 }
 
 
