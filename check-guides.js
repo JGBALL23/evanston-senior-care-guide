@@ -407,8 +407,12 @@ check("IL guide: most of a list may not be in Evanston (22 claimed, 2 of 20 show
 check("IL guide: a shared phone number is flagged as not the community's, on one site only",
   ilEvLc.indexOf("on one site, every community showed the same phone number, so it cannot be each community&rsquo;s own line") !== -1 &&
   ilEvLc.indexOf("the other two gave no number for any community") !== -1);
+/* Re-pinned 2026-12-05 (ESCG worker ACQ-598): the section "If the house will
+   pay for the move" quotes IRS Publication 523 (2025) figures read on
+   5 December 2026, after the 6 November review date, so the footnote names
+   that exception too. The listing-website exception is unchanged. */
 check("IL guide: the sources footnote says the listing-website figures did not come from the listed sources",
-  /Every figure on this page was read from the source listed above on 6 November 2026, except the listing-website figures under &ldquo;Looking in Evanston&rdquo;, which were read from those websites the same day\./.test(ilFlat));
+  /Every figure on this page was read from the source listed above on 6 November 2026, except the listing-website figures under &ldquo;Looking in Evanston&rdquo;, which were read from those websites the same day, and the IRS figures under &ldquo;If the house will pay for the move&rdquo;, read from IRS Publication 523 on 5 December 2026\./.test(ilFlat));
 /* Re-pinned 2026-11-27 (accuracy audit ops/reviews/live/assisted-living-cost-illinois.md C1):
    the cost guide's Trulee Evanston prices were read on 12 Nov 2026, not on its
    4 Nov review date, so its footnote now names that exception too. Still exact:
