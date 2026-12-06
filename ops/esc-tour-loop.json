@@ -875,6 +875,20 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-05T05:13Z",
    "note": " | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG): 0 of 10 ready; routes checked today in ops/research/listings-2026-12-05.md. 211 Metro Chicago's free Resource Listing Application is the strongest form but its inclusion policy needs a public contact email on the site (none on main today); New Trier Township's Agency Resource Directory is 403 here (rules unreadable); EPL directory and the City's community-resources page are 404; Alzheimer's/AARP finder and BBB list providers or businesses only. Unblocks with a public contact address on the site (supervising session or Joseph) and the supervising session's browser for New Trier Township. | 5 Dec (supervising session, 10:05Z): New Trier Township's Agency Resource Directory read in a browser: 35 listings, all agencies (non-profits, schools, counselling and senior-service providers) chosen by the township, with no add-a-listing route on the page. Verdict: drop as a listing; its Senior Services category is a referrer list, not a form. 2-1-1 Metro Chicago is the one form left: the site gets its public contact line through the new site-fix task, and the application text is prepared there. This task is done when that application is submitted."
+  },
+  {
+   "id": "ACQ-677",
+   "task": "Live-page improvement (review pull request against main, under the live-page limits): on reverse-mortgage-parent-assisted-living-nursing-home, section 'If a spouse is still living at home', the list of what HUD's rules require of a non-borrowing spouse compresses the CFPB's first condition to 'married to the borrower when the loan documents were signed, and still married' and leaves out the CFPB's next sentence, which applies to both the newer and the older loans: a couple who were a same-sex couple and could not legally marry when the loan was made must show they were legally married to each other at the time of the borrower's death. Add that condition in the CFPB's own words (a quotation from ask-cfpb en-2096, read the same day), once, where it covers both lists. Change nothing else.",
+   "workstream": "search",
+   "source": "supervisor",
+   "key": "reverse-mortgage-same-sex-spouse-sentence",
+   "priority": 3,
+   "evidence": "6 Dec 2026, supervising session's review of package #209: consumerfinance.gov/ask-cfpb/what-happens-my-reverse-mortgage-when-i-die-en-2096/ (curl, 200) states the same-sex couple condition under both the 'on or after August 4, 2014' and the 'before August 4, 2014' lists; the guide's two lists omit it.",
+   "expected_tour_acquisition_value": "Accuracy for the readers it affects on a new guide aimed at families paying for a move with home equity; a complete answer is the reason to trust the page (indirect).",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review pull request against main with the sentence added as a found quotation, all suites pass; verified by an independent reader.",
+   "status": "ready",
+   "found_utc": "2026-12-06T13:09Z"
   }
  ],
  "completed": [
@@ -18057,7 +18071,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 6 Dec, third cut (one merge, 2 minutes): merge #209. It holds the reverse mortgage guide (#206: what happens to a parent's reverse mortgage on a move into assisted living or a nursing home, for searches Google suggests about paying for care with home equity), AgeOptions' free caregiver training line (#207) and the Progress Center line on the who-to-call guide (#208); all verified by independent readers, all 15 suites pass on main e76c4b0. No Look-at-these change. #199, #203 and #205 were merged earlier today. After the merge nothing else is needed: the publish task puts it live.",
+  "PACKAGES 6 Dec: all merged by the supervising session after its own review (comments on the pull requests): #199 at 09:47Z, #203 at 09:58Z (the source gate only), #205 at 12:20Z and #209 at 13:09Z (main 593fb3c: the reverse mortgage guide, AgeOptions' caregiver training line, the Progress Center line). #199, #203 and #205 went live at 12:30Z; the publish task puts #209 live at its next run. Nothing for you to do.",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec).",
   "FOR THE OPERATOR (nothing for you to do): an indexing request in Search Console for /assisted-living-evanston/ (live with #91 since 28 Nov 21:30Z). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (tested 1 Dec, ACQ-379; all 13 emails sent 18-25 Nov went out that way, 9 from the second identity): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link from growth.json or ops/proposals, then open the sent copy and confirm no google.com/url. The six follow-ups in ops/proposals are rewritten as corrected first emails. Post texts for 2-10 Dec are ready in growth.json. ilga.gov: no browser check needed any more: the /legislation/ilcs/documents/ addresses redirect to /Documents/ for a browser and 404 only for a bare agent (I01, 1 Dec); the one dead statute link is fixed in #133. NEW 4 Dec: (1) for each Facebook group post from now on, note the member count the group shows on its About tab on the day of posting (a number only) next to the post's tag, so results can be read per 1,000 members (ACQ-518). (2) For the supervising session: drafts' check-guides.js and ROUTINE.md allow fewer citation hosts than main (missing ilga.gov, cityofevanston.org, thehacc.org; re-checked 4 Dec), so the 6 AM drafts routine cannot cite statutes or City pages; sync them with main and move DEMAND.md's couple line to ## Done (that guide is live) (ACQ-525). (3) The last tour-request notification in Gmail is from 5 Nov; on 5 Dec it is 30 days old: the tour path rota (INSPECT.md) wants one marked end-to-end test allowed. (4) For the supervising session, 5 Dec: ACQ-444 (the neutral Evanston directory) has its data but was not built: drafts ROUTINE.md forbids naming individual communities and claims about Westminster Place, and the worker's limits forbid changing how Westminster Place is presented; a ROUTINE.md exception plus an addendum, or a build by the supervising session, unblocks it. (5) For the supervising session, 5 Dec: LISTINGS (ACQ-622) 0 of 10 ready (ops/research/listings-2026-12-05.md): 211 Metro Chicago's free listing form needs a public contact email on the site first; New Trier Township's directory needs a browser to read its rules."
@@ -23600,7 +23614,9 @@
     "pr": 205,
     "merged_utc": "2026-12-06T12:20Z",
     "merge_sha": "e76c4b072"
-   }
+   },
+   "merged_utc": "2026-12-06T13:09Z",
+   "merge_sha": "593fb3c9908eeb0106954c7bfd0fade0d5aa1df7"
   },
   "next_discovery": "Due next: monitor 14:30Z; ACQ-030, ACQ-595, ACQ-602, ACQ-603 and a project step at 15:00Z; package cut 7 Dec 05:00Z. Waiting on the supervising session: merge of package #209 (#206, #207, #208) and decision A (fallback phone number).",
   "addenda": [
