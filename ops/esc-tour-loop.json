@@ -961,21 +961,6 @@
    "note": " | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG): 0 of 10 ready; routes checked today in ops/research/listings-2026-12-05.md. 211 Metro Chicago's free Resource Listing Application is the strongest form but its inclusion policy needs a public contact email on the site (none on main today); New Trier Township's Agency Resource Directory is 403 here (rules unreadable); EPL directory and the City's community-resources page are 404; Alzheimer's/AARP finder and BBB list providers or businesses only. Unblocks with a public contact address on the site (supervising session or Joseph) and the supervising session's browser for New Trier Township. | 5 Dec (supervising session, 10:05Z): New Trier Township's Agency Resource Directory read in a browser: 35 listings, all agencies (non-profits, schools, counselling and senior-service providers) chosen by the township, with no add-a-listing route on the page. Verdict: drop as a listing; its Senior Services category is a referrer list, not a form. 2-1-1 Metro Chicago is the one form left: the site gets its public contact line through the new site-fix task, and the application text is prepared there. This task is done when that application is submitted."
   },
   {
-   "id": "ACQ-669",
-   "task": "FORM MESSAGES. The pool count (ACQ-658, ACQ-659) found 51 organisations reachable only by a contact form. Write one message for each into ops/proposals/pool-forms-2026-12.md: tag fm-1208-NN, organisation, class, form_url, the fields the form requires (name, email, phone required or optional, subject, any drop-down choice to pick), whether a CAPTCHA or bot check shows (mark 'skip: captcha'), and the text: plain, under 900 characters, two sentences only that organisation could receive (a fact read on its own page that day), one link carrying ?ref=<tag>, the employment disclosure in one sentence, and the last line 'P.S. If you would rather I not write again, reply no.' A form that requires a phone number: mark 'skip: phone required' (the owner's number is never entered). Order: the classes closest to a family's decision first (elder law, care manager, home care, home health, senior move, financial), then the rest in the pool's order. Record them beside the email drafts in ops/growth.json with the route marked form if that file's checks allow it; otherwise the proposals file alone. The supervising session submits from the owner's Chrome, signed with the owner's name and the guide's address, inside the day's first-contact ceiling.",
-   "workstream": "partnerships",
-   "lane": "partnerships",
-   "source": "supervisor",
-   "key": "pool-form-messages-2026-12",
-   "priority": 1,
-   "evidence": "6 Dec 2026, ops/research/pool-2026-12.md: 150 organisations, 51 form only; by email about 50 new ones are reachable and 42 are written. The classes closest to the decision are mostly form only (elder law 5 of 8, home care 11 of 13, financial 9 of 14), so the email batches lean to congregations, funeral homes and newsletters, the classes furthest from a family's decision. 48 emails sent since 17 Nov, no reply from a person.",
-   "expected_tour_acquisition_value": "The people who meet families at the decision (elder law, home care, home health, senior move) are reached at all: about 50 more first contacts in the classes most likely to pass the guide to a family choosing assisted living.",
-   "executor": "worker (research and preparation only); the supervising session submits",
-   "done_when": "Every form-only organisation has either a ready message with its form_url and required fields, or a named skip reason; the file says how many are ready.",
-   "status": "ready",
-   "found_utc": "2026-12-06T10:02Z"
-  },
-  {
    "id": "ACQ-670",
    "task": "POOL THIRD PASS, FROM REGISTRIES, CLOSEST TO THE DECISION FIRST. The first two passes found 1 care manager, 8 elder law offices, 13 home care agencies and 2 home health agencies; the registries hold more. Read in this order and add one row per organisation to ops/research/pool-2026-12.csv, naming the registry in the row: (1) the Aging Life Care Association's directory, for care managers serving the area below; (2) elder law: NAELA's and the Illinois State Bar Association's public listings for the towns below; (3) IDPH's licensed Home Services, Home Nursing, Home Health and Hospice agencies with an address in the area (the State's facility lookup or its published lists), then each agency's own site for a role or general address or a form; (4) NASMM's senior move manager directory; (5) adult day services on the Illinois Department on Aging's list; (6) township senior services (Evanston, Niles, New Trier, Northfield) and village-model or aging-in-place groups. Area: Evanston, Skokie, Wilmette, Kenilworth, Winnetka, Glencoe, Glenview, Northfield, Northbrook, Lincolnwood, Morton Grove, Niles, and Chicago's Rogers Park, Edgewater and West Ridge. Then write first contacts under the daily floor's rules (an email to a role or general address; a form message where there is only a form, in the format of the FORM MESSAGES task). Never copy a person's name from a registry, and never write to a named person's mailbox: describe it. Where curl is refused, use the browser-like fetch; where that is refused too, mark the row 'operator: browser' so the supervising session reads it. Leave a registry after two reads in a row add nothing reachable, and say so. Congregations, newsletters and civic bodies wait until these six are read.",
    "workstream": "partnerships",
@@ -17824,6 +17809,29 @@
    },
    "done_utc": "2026-12-06T06:45Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-669",
+   "task": "FORM MESSAGES. The pool count (ACQ-658, ACQ-659) found 51 organisations reachable only by a contact form. Write one message for each into ops/proposals/pool-forms-2026-12.md: tag fm-1208-NN, organisation, class, form_url, the fields the form requires (name, email, phone required or optional, subject, any drop-down choice to pick), whether a CAPTCHA or bot check shows (mark 'skip: captcha'), and the text: plain, under 900 characters, two sentences only that organisation could receive (a fact read on its own page that day), one link carrying ?ref=<tag>, the employment disclosure in one sentence, and the last line 'P.S. If you would rather I not write again, reply no.' A form that requires a phone number: mark 'skip: phone required' (the owner's number is never entered). Order: the classes closest to a family's decision first (elder law, care manager, home care, home health, senior move, financial), then the rest in the pool's order. Record them beside the email drafts in ops/growth.json with the route marked form if that file's checks allow it; otherwise the proposals file alone. The supervising session submits from the owner's Chrome, signed with the owner's name and the guide's address, inside the day's first-contact ceiling.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "supervisor",
+   "key": "pool-form-messages-2026-12",
+   "priority": 1,
+   "evidence": "6 Dec 2026, ops/research/pool-2026-12.md: 150 organisations, 51 form only; by email about 50 new ones are reachable and 42 are written. The classes closest to the decision are mostly form only (elder law 5 of 8, home care 11 of 13, financial 9 of 14), so the email batches lean to congregations, funeral homes and newsletters, the classes furthest from a family's decision. 48 emails sent since 17 Nov, no reply from a person.",
+   "expected_tour_acquisition_value": "The people who meet families at the decision (elder law, home care, home health, senior move) are reached at all: about 50 more first contacts in the classes most likely to pass the guide to a family choosing assisted living.",
+   "executor": "worker (research and preparation only); the supervising session submits",
+   "done_when": "Every form-only organisation has either a ready message with its form_url and required fields, or a named skip reason; the file says how many are ready.",
+   "status": "done",
+   "found_utc": "2026-12-06T10:02Z",
+   "result": "All 51 form-only organisations in the pool handled in ops/proposals/pool-forms-2026-12.md. Each form page was opened in a headless browser on 6 Dec 2026 to read its fields and whether a CAPTCHA shows. 23 messages written (tags fm-1208-01..23; 21 with fields read, 2 where the form did not render: check at submit), each under 900 characters with two organisation-specific sentences from the pool's 6 Dec facts, one tagged link to a live guide (all 14 linked guides return 200), the one-sentence disclosure and the opt-out P.S. 28 skipped with a named reason: phone required 15, CAPTCHA or bot check 8, no usable form or unreachable 8 (some have two). Decision-closest classes first: elder law 2 ready of 5, home care 5 of 11, home health 0 of 1, senior move 2 of 4, financial 7 of 9. Duplicate check clean (Gmail in:sent, state.json hashes, growth.json). 23 items added to growth.json ready with route form for the supervising session.",
+   "lesson": "Required phone fields, not CAPTCHAs, are the main barrier on form-only organisations: 15 of 51, concentrated in home care and elder law intake forms.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/pool-forms-2026-12.md"
+   },
+   "done_utc": "2026-12-06T10:17Z",
+   "minutes": 5
   }
  ],
  "blocked": [],
@@ -17834,7 +17842,7 @@
   "picked": "none (plan:demand +0, angle:demand-questions +0)",
   "why": "Worked: demand plan pass and demand-questions sweep (+0; tour-checklist topic held for a GSC query or dated family question). stopped: no-worthwhile-work; resume: 14:30Z monitor, 15:00Z ACQ-030/595/602/603 and project step"
  },
- "last_verified_action": "ACQ-668 done 2026-12-06T06:45Z: Both ACQ-659 holds released as ready email drafts for the supervising session (not sent). Wilmette Park District, Mallinckrodt Center: own membership page read…",
+ "last_verified_action": "ACQ-669 done 2026-12-06T10:17Z: All 51 form-only organisations in the pool handled in ops/proposals/pool-forms-2026-12.md. Each form page was opened in a headless browser on 6 Dec 2026 to rea…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -18807,8 +18815,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeCnNP3fRrQMf9NbQ5",
-   "utc": "2026-12-06T10:12Z",
-   "since_utc": "2026-12-06T10:12Z"
+   "utc": "2026-12-06T10:17Z",
+   "since_utc": "2026-12-06T10:12Z",
+   "productive_min": 5,
+   "deliverables": [
+    "email_draft:ops/proposals/pool-forms-2026-12.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-06T02:30Z"
