@@ -6,16 +6,15 @@ Prepared by the ESCG worker on 6 Dec 2026 (session cse_014eaiSeCnNP3fRrQMf9NbQ5)
 
 - Send to: info@aceseniorcare.com (role address on https://www.aceseniorcare.com/, read 6 Dec 2026)
 - Tag: em-1210r01; not before 2026-12-10T14:00Z
+- VARIANT D, NO LINK (6 Dec 2026, ESCG worker, study note ops/strategy/F990-bohns-ask-by-email.md): this first email carries no link; its question replaces the earlier variant question ("Would it be useful to the people you see?"). On a yes, reply with the link https://evanstonseniorcareguide.com/guides/home-care-or-assisted-living-illinois/?ref=em-1210r01 and nothing else asked. Measure: replies from a person in this cell of ten against the linked cells.
 
 Subject: A free page for the families you see
 
 Hello,
 
-Your Glenview practice guides families from Lake Forest down to Chicago's north neighborhoods. Our page comparing home care with assisted living in Illinois, cost and safety side by side, is for the families weighing the two:
+Your Glenview practice guides families from Lake Forest down to Chicago's north neighborhoods. Our page comparing home care with assisted living in Illinois, cost and safety side by side, is for the families weighing the two.
 
-https://evanstonseniorcareguide.com/guides/home-care-or-assisted-living-illinois/?ref=em-1210r01
-
-Would it be useful to the people you see?
+May I send you the link? A one-word yes is enough.
 
 Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
 
@@ -27,16 +26,15 @@ P.S. If you would rather I not write again, reply no.
 
 - Send to: info@options4aging.com (role address on https://www.options4aging.com/, read 6 Dec 2026)
 - Tag: em-1210r02; not before 2026-12-10T14:00Z
+- VARIANT D, NO LINK (6 Dec 2026, ESCG worker, study note ops/strategy/F990-bohns-ask-by-email.md): this first email carries no link; its question replaces the earlier variant question ("Is there a question families bring you that it does not answer yet?"). On a yes, reply with the link https://evanstonseniorcareguide.com/guides/hospital-discharge-not-safe-to-go-home/?ref=em-1210r02 and nothing else asked. Measure: replies from a person in this cell of ten against the linked cells.
 
 Subject: One question about a page for families
 
 Hello,
 
-Your Wilmette practice supports the move from hospital to home and acts as liaison for families who live at a distance. Our page on what to do when a hospital says a parent is ready for discharge but home no longer seems safe is written for those families:
+Your Wilmette practice supports the move from hospital to home and acts as liaison for families who live at a distance. Our page on what to do when a hospital says a parent is ready for discharge but home no longer seems safe is written for those families.
 
-https://evanstonseniorcareguide.com/guides/hospital-discharge-not-safe-to-go-home/?ref=em-1210r02
-
-Is there a question families bring you that it does not answer yet?
+May I send you the link? A one-word yes is enough.
 
 Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
 
@@ -48,16 +46,15 @@ P.S. If you would rather I not write again, reply no.
 
 - Send to: Inquiries@PoulosLaw.com (general address on https://pouloslaw.com/, read 6 Dec 2026)
 - Tag: em-1210r03; not before 2026-12-10T14:00Z
+- VARIANT D, NO LINK (6 Dec 2026, ESCG worker, study note ops/strategy/F990-bohns-ask-by-email.md): this first email carries no link; its question replaces the earlier variant question ("If it helps, you are welcome to share it; nothing is asked in return."). On a yes, reply with the link https://evanstonseniorcareguide.com/guides/illinois-power-of-attorney-for-property/?ref=em-1210r03 and nothing else asked. Measure: replies from a person in this cell of ten against the linked cells.
 
 Subject: A free page you are welcome to share
 
 Hello,
 
-Your firm on Sherman Avenue handles everything from home closings to estate planning, with evening and weekend appointments. Our page on the Illinois power of attorney for property, and what it lets a family do when a parent needs care, is for clients planning ahead:
+Your firm on Sherman Avenue handles everything from home closings to estate planning, with evening and weekend appointments. Our page on the Illinois power of attorney for property, and what it lets a family do when a parent needs care, is for clients planning ahead.
 
-https://evanstonseniorcareguide.com/guides/illinois-power-of-attorney-for-property/?ref=em-1210r03
-
-If it helps, you are welcome to share it; nothing is asked in return.
+May I send you the link? A one-word yes is enough.
 
 Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
 
@@ -69,16 +66,15 @@ P.S. If you would rather I not write again, reply no.
 
 - Send to: info@suncrestcare.com (general address on https://www.suncrestcare.com/, read 6 Dec 2026)
 - Tag: em-1210r04; not before 2026-12-10T14:00Z
+- VARIANT D, NO LINK (6 Dec 2026, ESCG worker, study note ops/strategy/F990-bohns-ask-by-email.md): this first email carries no link; its question replaces the earlier variant question ("Would it be useful to the people you see?"). On a yes, reply with the link https://evanstonseniorcareguide.com/guides/medicare-hospice-benefit-explained/?ref=em-1210r04 and nothing else asked. Measure: replies from a person in this cell of ten against the linked cells.
 
 Subject: A free page for the families you see
 
 Hello,
 
-Suncrest lists Northbrook among its locations and says its care is available around the clock, every day of the year. Our page explaining what Medicare's hospice benefit covers, and what it does not, is for the families who call you first:
+Suncrest lists Northbrook among its locations and says its care is available around the clock, every day of the year. Our page explaining what Medicare's hospice benefit covers, and what it does not, is for the families who call you first.
 
-https://evanstonseniorcareguide.com/guides/medicare-hospice-benefit-explained/?ref=em-1210r04
-
-Would it be useful to the people you see?
+May I send you the link? A one-word yes is enough.
 
 Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
 
@@ -90,16 +86,15 @@ P.S. If you would rather I not write again, reply no.
 
 - Send to: contactus@assurecarehealth.com (general address on https://www.assurecarehomehealth.com/, read 6 Dec 2026)
 - Tag: em-1210r05; not before 2026-12-10T14:00Z
+- VARIANT D, NO LINK (6 Dec 2026, ESCG worker, study note ops/strategy/F990-bohns-ask-by-email.md): this first email carries no link; its question replaces the earlier variant question ("Is there a question families bring you that it does not answer yet?"). On a yes, reply with the link https://evanstonseniorcareguide.com/guides/medicare-home-health-care/?ref=em-1210r05 and nothing else asked. Measure: replies from a person in this cell of ten against the linked cells.
 
 Subject: One question about a page for families
 
 Hello,
 
-Your Lincolnwood agency is Medicare certified and CHAP accredited and works with Athletico on therapy at home. Our page on what Medicare covers for home health care, and who qualifies, is for the families you see after a hospital stay:
+Your Lincolnwood agency is Medicare certified and CHAP accredited and works with Athletico on therapy at home. Our page on what Medicare covers for home health care, and who qualifies, is for the families you see after a hospital stay.
 
-https://evanstonseniorcareguide.com/guides/medicare-home-health-care/?ref=em-1210r05
-
-Is there a question families bring you that it does not answer yet?
+May I send you the link? A one-word yes is enough.
 
 Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
 
@@ -111,16 +106,15 @@ P.S. If you would rather I not write again, reply no.
 
 - Send to: info@ehsashomehealth.com (general address on https://ehsashomehealth.com/, read 6 Dec 2026)
 - Tag: em-1210r06; not before 2026-12-10T14:00Z
+- VARIANT D, NO LINK (6 Dec 2026, ESCG worker, study note ops/strategy/F990-bohns-ask-by-email.md): this first email carries no link; its question replaces the earlier variant question ("If it helps, you are welcome to share it; nothing is asked in return."). On a yes, reply with the link https://evanstonseniorcareguide.com/guides/medicare-home-health-care/?ref=em-1210r06 and nothing else asked. Measure: replies from a person in this cell of ten against the linked cells.
 
 Subject: A free page you are welcome to share
 
 Hello,
 
-Your Lincolnwood agency offers multilingual staff, nurses on call around the clock and a free first assessment. Our page on what Medicare covers for home health care, and who qualifies, is for the families who ask you that first:
+Your Lincolnwood agency offers multilingual staff, nurses on call around the clock and a free first assessment. Our page on what Medicare covers for home health care, and who qualifies, is for the families who ask you that first.
 
-https://evanstonseniorcareguide.com/guides/medicare-home-health-care/?ref=em-1210r06
-
-If it helps, you are welcome to share it; nothing is asked in return.
+May I send you the link? A one-word yes is enough.
 
 Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
 
@@ -132,16 +126,15 @@ P.S. If you would rather I not write again, reply no.
 
 - Send to: info@esquarehomehealth.com (general address on https://www.esquarehomehealth.com/, read 6 Dec 2026)
 - Tag: em-1210r07; not before 2026-12-10T14:00Z
+- VARIANT D, NO LINK (6 Dec 2026, ESCG worker, study note ops/strategy/F990-bohns-ask-by-email.md): this first email carries no link; its question replaces the earlier variant question ("Would it be useful to the people you see?"). On a yes, reply with the link https://evanstonseniorcareguide.com/guides/evanston-respite-care/?ref=em-1210r07 and nothing else asked. Measure: replies from a person in this cell of ten against the linked cells.
 
 Subject: A free page for the families you see
 
 Hello,
 
-Your agency offers in-home support from homemaker help and companionship to rehabilitation and respite. Our page on respite care in Evanston, where a family caregiver can get a break and what pays for it, is for the families you serve:
+Your agency offers in-home support from homemaker help and companionship to rehabilitation and respite. Our page on respite care in Evanston, where a family caregiver can get a break and what pays for it, is for the families you serve.
 
-https://evanstonseniorcareguide.com/guides/evanston-respite-care/?ref=em-1210r07
-
-Would it be useful to the people you see?
+May I send you the link? A one-word yes is enough.
 
 Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
 
@@ -153,16 +146,15 @@ P.S. If you would rather I not write again, reply no.
 
 - Send to: chcadmin@customhomecare.net (role address on https://www.customhomecare.net/, read 6 Dec 2026)
 - Tag: em-1210r08; not before 2026-12-10T14:00Z
+- VARIANT D, NO LINK (6 Dec 2026, ESCG worker, study note ops/strategy/F990-bohns-ask-by-email.md): this first email carries no link; its question replaces the earlier variant question ("Is there a question families bring you that it does not answer yet?"). On a yes, reply with the link https://evanstonseniorcareguide.com/guides/home-care-or-assisted-living-illinois/?ref=em-1210r08 and nothing else asked. Measure: replies from a person in this cell of ten against the linked cells.
 
 Subject: One question about a page for families
 
 Hello,
 
-Custom Home Care has been locally owned for more than 30 years, with over 300 caregivers and nursing supervision. Our page comparing home care with assisted living in Illinois, cost and safety side by side, is for the families weighing the two:
+Custom Home Care has been locally owned for more than 30 years, with over 300 caregivers and nursing supervision. For a family deciding whether more hours of help at home or a move is the safer next step, our Illinois page sets the two side by side, with what Medicare and the state's programs pay for each.
 
-https://evanstonseniorcareguide.com/guides/home-care-or-assisted-living-illinois/?ref=em-1210r08
-
-Is there a question families bring you that it does not answer yet?
+May I send you the link? A one-word yes is enough.
 
 Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
 
@@ -176,17 +168,16 @@ P.S. If you would rather I not write again, reply no.
 
 - Send to: info@epitomeofcareandquality.com (general address on https://www.epitomeofcareandquality.com/, read 6 Dec 2026)
 - Tag: em-1210r09; not before 2026-12-10T14:00Z
+- VARIANT D, NO LINK (6 Dec 2026, ESCG worker, study note ops/strategy/F990-bohns-ask-by-email.md): this first email carries no link; its question replaces the earlier variant question ("If it helps, you are welcome to share it; nothing is asked in return."). On a yes, reply with the link https://evanstonseniorcareguide.com/guides/medicare-home-health-care/?ref=em-1210r09 and nothing else asked. Measure: replies from a person in this cell of ten against the linked cells.
 - Rewritten 6 Dec 2026 (ESCG worker ACQ-679): held by the similarity check; organisation page re-read 6 Dec 2026; now at most 0.42 against every other email in both batches (word-sequence ratio after link removal).
 
 Subject: A free page you are welcome to share
 
 Hello,
 
-Your team on Peterson Avenue offers skilled nursing at home (wound care, chronic disease monitoring, post-hospital transitional care) as well as non-medical help such as respite and meal preparation, across Cook, DuPage, Lake and Will counties. Families who call after a hospital stay often ask which of those Medicare pays for. Our page sets out the skilled-need and homebound test and what home health has never covered:
+Your team on Peterson Avenue offers skilled nursing at home (wound care, chronic disease monitoring, post-hospital transitional care) as well as non-medical help such as respite and meal preparation, across Cook, DuPage, Lake and Will counties. Families who call after a hospital stay often ask which of those Medicare pays for. Our page sets out the skilled-need and homebound test and what home health has never covered.
 
-https://evanstonseniorcareguide.com/guides/medicare-home-health-care/?ref=em-1210r09
-
-If it helps, you are welcome to share it; nothing is asked in return.
+May I send you the link? A one-word yes is enough.
 
 Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
 
@@ -198,16 +189,15 @@ P.S. If you would rather I not write again, reply no.
 
 - Send to: info@kaffhomecare.com (general address on https://kaffhomecare.com/, read 6 Dec 2026)
 - Tag: em-1210r10; not before 2026-12-10T14:00Z
+- VARIANT D, NO LINK (6 Dec 2026, ESCG worker, study note ops/strategy/F990-bohns-ask-by-email.md): this first email carries no link; its question replaces the earlier variant question ("Would it be useful to the people you see?"). On a yes, reply with the link https://evanstonseniorcareguide.com/guides/illinois-community-care-program/?ref=em-1210r10 and nothing else asked. Measure: replies from a person in this cell of ten against the linked cells.
 
 Subject: A free page for the families you see
 
 Hello,
 
-Your site says most of the care you provide is covered through managed care plans. Our page on the Illinois Community Care Program, the state's in-home services for people 60 and older, is for families who ask how care at home gets paid for:
+Your site says most of the care you provide is covered through managed care plans. Our page on the Illinois Community Care Program, the state's in-home services for people 60 and older, is for families who ask how care at home gets paid for.
 
-https://evanstonseniorcareguide.com/guides/illinois-community-care-program/?ref=em-1210r10
-
-Would it be useful to the people you see?
+May I send you the link? A one-word yes is enough.
 
 Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
 

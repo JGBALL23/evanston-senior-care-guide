@@ -19149,7 +19149,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf6abX4gLVhiGjwCBg",
-   "utc": "2026-12-06T14:56Z",
+   "utc": "2026-12-06T14:57Z",
    "since_utc": "2026-12-06T14:41Z",
    "productive_min": 5,
    "deliverables": [
@@ -19158,7 +19158,9 @@
     "verification:ops/reviews/live/independent-living-evanston.md",
     "verification:ops/reviews/live/selling-parents-house-illinois-medicaid.md",
     "pr:211",
-    "pr:212"
+    "pr:212",
+    "project:PJ11 investigate",
+    "project:PJ02 execute"
    ]
   },
   "monitor": {
@@ -43016,7 +43018,7 @@
     "metric": "Mentions or links in local outlets (search and referral visitors with those referrers); replies to pitches.",
     "why": "Frontier F12 (27 Nov 2026): about 190 items in the last 12 months on senior-care terms in the two outlets' archives; recurring story types include state enforcement at a local long-term-care facility (7 stories Jan-Nov 2026) and benefit changes. The 2027 change to retroactive Medicaid found the same day is a fresh, checkable story.",
     "plan": "1 Investigate: which reporters cover these beats, how each outlet takes tips and community contributions (published routes only), what explainer readers lacked in the last stories. 2 Strategy: two or three story angles with the guide's sourced page behind each. 3 Build: the explainer pages (drafts, reader-reviewed) and short pitch drafts for the outreach operator to the outlets' published tip or newsroom addresses, with the standard disclosure. 4 Execute through the operator; follow up once; measure.",
-    "next_step": "Operator sends em-1128b from Gmail's own window from 6 Dec (ops/proposals/em-1128b-roundtable-tip.md); measure per_tag em-1128a/em-1128b, RoundTable referrers and any reply at monitors; a reply or use is a win, three pitches without one by mid-January is the kill condition.",
+    "next_step": "After em-1128b ships (weekday from 7 Dec): per_tag em-1128a/em-1128b and RoundTable referrers at monitors; reply check in Gmail.",
     "kill_when": "Three well-founded pitches with no reply or use within 6 weeks.",
     "stage": "execute",
     "status": "waiting",
@@ -43070,10 +43072,16 @@
       "run": "cse_014eaiSe53nY4ekUsA2Bdx1g",
       "result": "Execute, 3 Dec 2026. Tip A (em-1128a) was sent by the supervising session on 3 Dec 2026 02:25Z from Gmail's own window (state.json E-em-1128a); Gmail in:sent to the RoundTable domain read 3 Dec shows it as a one-message thread, no reply yet. Tip B (em-1128b): live guide noticed-changes-in-parent-holiday-visit re-read (200) and its three facts re-read on their sources today (ilaging.illinois.gov helpline-main and adult-protective-services pages; medicare.gov yearly-wellness-visits): all hold. Wrote ops/proposals/em-1128b-roundtable-tip.md for composing in Gmail's own window (no connector draft, ACQ-379) and set growth.json em-1128b ready with not_before 6 Dec 2026, a few days after tip A. Measurement: per_tag em-1128a and RoundTable referrers at monitors; kill_when clock runs from 3 Dec.",
       "stage": "execute"
+     },
+     {
+      "utc": "2026-12-06T14:57Z",
+      "run": "cse_014eaiSf6abX4gLVhiGjwCBg",
+      "result": "6 Dec 2026 (Sunday): em-1128b is ready since 6 Dec 15:00Z and not yet sent (growth.json, no shipped time; the operator sends on weekdays). Gmail inbox 2 days: no reply from the RoundTable to em-1128a (only automated notices). Netlify 6 Dec 02:30Z-14:45Z: no em-1128a or em-1128b requests.",
+      "stage": "execute"
      }
     ],
-    "not_before_utc": "2026-12-06T15:00Z",
-    "updated_utc": "2026-12-03T15:13Z",
+    "not_before_utc": "2026-12-08T15:00Z",
+    "updated_utc": "2026-12-06T14:57Z",
     "email_results_note": "Not a measurement of the channel (ESCG worker ACQ-379, 1 Dec 2026, ops/research/outreach-email-audit-2026-12-01.md): all 13 outreach emails sent 18-25 Nov showed a google.com/url redirect address as their visible link text, 9 of them came from a second Gmail identity with an unrelated display name, and the essay had an empty phone line. 0 replies and 0 visitors from emails that looked like spam say nothing about whether this channel works. For PJ02: the 18 Nov guest essay to the RoundTable letters desk had the defect and an empty phone line."
    },
    {
@@ -43508,7 +43516,7 @@
     "metric": "Genuine visitors per post by ref tag; reactions and comments at the operator's checks; posts removed or declined.",
     "why": "30 Nov 2026, each item read in the records or at its source that day. Facebook group posts are the only channel with visitors: 21 of 33 genuine visitors, 23-29 Nov (ops/cloud.json scoreboard.daily). A post brings 3 to 7 (fb-rp-1122: 7, fb-nsh-1126: 5, fb-lkf-1129: 4, fb-evsk-1125: 3; scoreboard notes). The operator's log of 29 Nov: fb-lkf-1129 '0 reactions, no comments' two hours after posting; fb-lkf-1129, fb-nsh-1126 and fb-evsk-1125 'no reactions/comments' at 23:36Z. Every post text so far ends with its link in the post body: 6 of 6 in ops/growth.json ready; the operator's rule OP1 puts the link last. Outside evidence: Meta's own report says the most common thing people see in Feed is posts without links (https://transparency.meta.com/reports/widely-viewed-content-report/); a 2026 trade report says Meta is testing a limit of two link posts a month in the post body for professional-mode profiles and Pages and that links in comments are not limited; it does not say whether group posts from a personal profile are affected (https://www.socialmediaexaminer.com/what-facebooks-new-link-rules-mean-for-your-2026-strategy/). NOT known: whether Joseph's profile is in professional mode, and whether the composer shows a notice about links. Joseph, 29 Nov 18:29 Chicago: \"you can do whatever it takes to get more eyes\". Supervisor's judgment, NOT evidence: the form of the post, not the number of posts, is what limits reach in these groups. The kill rule tests it.",
     "plan": "1. In the note of the next post text handed to the operator, ask it to record two facts: is the profile in professional mode; does the composer show a notice that a post may reach more people without a link. 2. Write new posts in two forms for comparable groups and slots. Form A is today's: a short text and the link last in the body. Form B carries the useful content itself (for example the five questions to ask on a tour), the disclosure, and one real question to the group; its link goes in the first comment, posted by the operator, where the group's rules allow links in comments; where they do not, or the operator does not post first comments, form B keeps the link last in the body and only the content differs. The disclosure stays in the post body in both forms. 3. Each form has its own clean ref tag. Compare visitors per post and reactions over at least 4 posts of each form. 4. Keep the better form as the standard and write the result into PJ03. The operator's limits (one post a Chicago day, 5 in 7 days, 7 days per group, no text twice in 7 days) and each group's rules are unchanged.",
-    "next_step": "Measure fb-edg-1205b at +24h/+48h from 6 Dec 15:00Z and record the operator's two PJ11 facts; then prepare the third form-B text for a later slot whose group allows it (Wed 9 Dec Rogers Park needs sources in the body; Tue 8 Dec Winnetka is the same network as 7 Dec Lake Forest, so prefer a later slot)",
+    "next_step": "Measure after the first form-B post ships: fb-lf-1207b (slot 7 Dec 15:20Z) or fb-edg-1205b, +24h and +48h from its shipped time; prepare the third form-B text only after one has been measured.",
     "kill_when": "After 4 posts of each form: form B brings fewer than 1.5 times the genuine visitors per post of form A. Then drop form B and close.",
     "id": "PJ11",
     "status": "waiting",
@@ -43527,10 +43535,16 @@
       "run": "cse_014eaiSc5ZjdT36u7JJpZwyx",
       "result": "Second form-B post text prepared for the operator: growth.json ready P-LF-1207-B (Lake Forest group, PJ03 calendar slot Mon 7 Dec, not before 7 Dec 15:20Z, tag fb-lf-1207b). Topic 2 (changes noticed during the Thanksgiving visit) as a four-step first week in the post body, a real question to the group, #employed and the disclosure in the body, the link to the live guide /guides/noticed-changes-in-parent-holiday-visit/ in the first comment (text_if_no_first_comment keeps the link last in the body). Its form-A counterpart on the same topic and page is P-EVSK-1202-HOL (fb-evsk-1202, 2 Dec). Sources read 30 Nov 2026 and every quotation copied exactly: medicare.gov/coverage/yearly-wellness-visits, medicare.gov/coverage/cognitive-assessment-care-plan-services, ilaging.illinois.gov/resources/helpline-main.html; the live guide with the tag returned 200. Scope: Part B named for both visits, Medicare Advantage told to check with the plan, HelpLine stated as Illinois. Operator's two PJ11 facts (professional mode, composer notice) are not recorded yet in state.json; the note asks for them once. Caps checked: 4 of 5 in the trailing 7 days if the 2, 3 and 5 Dec texts post on their slots; group gap from 29 Nov 15:19Z. Form-B count after this: 2 prepared (fb-edg-1205b, fb-lf-1207b), 0 posted.",
       "stage": "investigate"
+     },
+     {
+      "utc": "2026-12-06T14:57Z",
+      "run": "cse_014eaiSf6abX4gLVhiGjwCBg",
+      "result": "6 Dec 2026: nothing to measure yet. growth.json shows fb-edg-1205b (Edgewater, slot Sat 5 Dec) and fb-lf-1207b (Lake Forest, slot Mon 7 Dec) both still status ready with no shipped time, so form B has 0 posts; the Netlify log 6 Dec 02:30Z-14:45Z has no fb-edg-1205b request. A third form-B text before either of the first two is posted would only add to the operator's queue, so none was prepared.",
+      "stage": "investigate"
      }
     ],
-    "not_before_utc": "2026-12-06T15:00Z",
-    "updated_utc": "2026-11-30T06:44Z"
+    "not_before_utc": "2026-12-08T15:30Z",
+    "updated_utc": "2026-12-06T14:57Z"
    }
   ],
   "projects_about": "Since 2026-11-28T00:07Z, on Joseph's words of 27 Nov 2026 18:05 Chicago: \"Treat growth opportunities as projects worth developing, not checkboxes to complete.\" \"Stop optimizing for finishing the queue and start optimizing for growing the business.\" Projects are the main work; frontier questions feed new projects.",
