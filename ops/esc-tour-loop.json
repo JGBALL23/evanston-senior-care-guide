@@ -18166,6 +18166,30 @@
     "ref": "212"
    },
    "done_utc": "2026-12-06T14:56Z"
+  },
+  {
+   "id": "ACQ-682",
+   "task": "Scout SC5 Recheck: test the reopen condition written in each watch, waiting, owner or drop map item and reopen or update those whose condition came true.",
+   "workstream": "technical",
+   "lane": "technical",
+   "scout": "SC5",
+   "source": "followup",
+   "key": "scout:SC5:20261206",
+   "priority": 2,
+   "evidence": "opportunity_map/discovery/scouts SC5 due 2026-12-06T16:22Z (last run 3 Dec)",
+   "expected_tour_acquisition_value": "releases prepared handoffs and measurements whose blocking event has happened (number moved: replies from a person, search clicks; today 0 org replies, 8 clicks in the 2 Dec read)",
+   "executor": "worker (research and preparation only)",
+   "done_when": "every watch/waiting/owner/drop item's condition tested; changed items updated with note and checked_utc; scout last_run, next_due, interval and discovery log updated",
+   "status": "done",
+   "found_utc": "2026-12-06T16:27Z",
+   "result": "SC5 Recheck 6 Dec 2026 against cloud.json (0 org replies, 1 tour-form view since 22 Nov, 0 genuine visitors 4-6 Dec), state.json and growth.json (em-1129a still ready; 123 email drafts ready), owner_decisions (5 and 6 Dec), the Make start's Search Console read (same 2 Dec read, no newer), inspect-log.md rota, griefshare.org (403) and mindhaven.org (no answer). 0 reopened. D8 and F171a moved owner -> watch under the owner's 6 Dec standing rule (no appearances; such venues watch). S2 and S4 notes updated. Every other watch, waiting, owner and drop item unchanged with its reason in SC5 last_result. No inspection rota row past its interval. Scout interval 3.5 -> 7 days (two empty runs in a row), next due 13 Dec.",
+   "deliverable": {
+    "type": "map_item",
+    "ref": "D8, F171a, S2, S4, SC5"
+   },
+   "lesson": "A repeated Make start carries the same Search Console read for a week; the read time, not the start, decides whether anything is new.",
+   "done_utc": "2026-12-06T16:29Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -18176,7 +18200,7 @@
   "picked": "none ready",
   "why": "Worked: idle start 12 min after the last close; Gmail 0 tour requests in 24h; stopped: no-worthwhile-work; resume: SC5 16:22Z, sweeps and planner 18:43Z"
  },
- "last_verified_action": "ACQ-602 done 2026-12-06T14:56Z: Review PR #212 (claude/link-selling-house-independent-living, commit f109b07): one paragraph in selling-parents-house-illinois-medicaid 'Where this fits' for a…",
+ "last_verified_action": "ACQ-682 done 2026-12-06T16:29Z: SC5 Recheck 6 Dec 2026 against cloud.json (0 org replies, 1 tour-form view since 22 Nov, 0 genuine visitors 4-6 Dec), state.json and growth.json (em-1129a stil…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -18327,9 +18351,9 @@
     "id": "D8",
     "lane": "distribution",
     "class": "library and senior-center programs and notice boards (Evanston Public Library, Levy Senior Center, North Shore Senior Center)",
-    "status": "owner",
-    "note": "a talk or printed checklists need Joseph's time; the library's contact route is a form (growth.json local_library_caregiver_events WATCH); ACQ-028 (22 Nov): Wilmette (Senior Services librarian, caregiver talk series), Niles-Maine (NSSC/AgeOptions programs) and Morton Grove (has run a senior-living-options program) are further talk venues | 3 Dec 2026 F494: Oakton College Emeritus Program (55+; Skokie campus Room A120, Des Plaines, virtual; noncredit, fee-based) has a published route for guest speakers and instructors (contedcourseproposal@oakton.edu, per its Fall 2025 noncredit schedule); the Fall 2025 Emeritus catalog has no course on care planning, caregiving, Medicare or housing (only Brain Fitness, Tai Chi, technology). A one-session talk would need Joseph's time; queue a proposal only after he says yes to the talks already on his ONLY YOU line.",
-    "checked_utc": "2026-11-22T17:40Z"
+    "status": "watch",
+    "note": "a talk or printed checklists need Joseph's time; the library's contact route is a form (growth.json local_library_caregiver_events WATCH); ACQ-028 (22 Nov): Wilmette (Senior Services librarian, caregiver talk series), Niles-Maine (NSSC/AgeOptions programs) and Morton Grove (has run a senior-living-options program) are further talk venues | 3 Dec 2026 F494: Oakton College Emeritus Program (55+; Skokie campus Room A120, Des Plaines, virtual; noncredit, fee-based) has a published route for guest speakers and instructors (contedcourseproposal@oakton.edu, per its Fall 2025 noncredit schedule); the Fall 2025 Emeritus catalog has no course on care planning, caregiving, Medicare or housing (only Brain Fitness, Tai Chi, technology). A one-session talk would need Joseph's time; queue a proposal only after he says yes to the talks already on his ONLY YOU line. | 6 Dec 2026 (SC5, ACQ-682): owner_decisions 6 Dec 00:42Z standing rule (nothing in this system asks Joseph to appear, speak, present or attend; such venues: map status watch, controller addendum OWNER'S WORD) answers this item: owner -> watch. Nobody reopens it and it goes on no ONLY YOU line; he will say when.",
+    "checked_utc": "2026-12-06T16:28Z"
    },
    {
     "id": "D9",
@@ -18376,8 +18400,8 @@
     "lane": "local_seo",
     "class": "weekly Search Console read",
     "status": "waiting",
-    "note": "next 25 Nov (ACQ-005, ACQ-012, ACQ-017) | 29 Nov 2026 (SC5, ACQ-261): Make read Search Console on 25 Nov (period 26 Oct-22 Nov, 1,242 impressions, 2 clicks); next weekly read expected about 2 Dec. | 3 Dec 2026 (SC5, ACQ-448): Make read Search Console on 2 Dec 20:11Z (period 2-29 Nov: 2,461 impressions, 8 clicks, average position 32.3; recorded in cloud.json); next weekly read expected about 9 Dec.",
-    "checked_utc": "2026-12-03T04:22Z"
+    "note": "next 25 Nov (ACQ-005, ACQ-012, ACQ-017) | 29 Nov 2026 (SC5, ACQ-261): Make read Search Console on 25 Nov (period 26 Oct-22 Nov, 1,242 impressions, 2 clicks); next weekly read expected about 2 Dec. | 3 Dec 2026 (SC5, ACQ-448): Make read Search Console on 2 Dec 20:11Z (period 2-29 Nov: 2,461 impressions, 8 clicks, average position 32.3; recorded in cloud.json); next weekly read expected about 9 Dec. | 6 Dec 2026 (SC5, ACQ-682): the 6 Dec Make start repeats the 2 Dec 20:11Z read (already in cloud.json); no newer read; next weekly read expected about 9 Dec.",
+    "checked_utc": "2026-12-06T16:28Z"
    },
    {
     "id": "S3",
@@ -18393,8 +18417,8 @@
     "lane": "local_seo",
     "class": "community-name searches (cost, inspection record, type of care, for each licensed Evanston community): what the site already answers and what it lacks",
     "status": "drop",
-    "note": "research only; official sources only; never rank or recommend communities; no unverified Westminster Place prices; new content is Joseph's decision; queued as ACQ-023 (22 Nov)",
-    "checked_utc": "2026-11-22T17:39Z",
+    "note": "research only; official sources only; never rank or recommend communities; no unverified Westminster Place prices; new content is Joseph's decision; queued as ACQ-023 (22 Nov) | 6 Dec 2026 (SC5, ACQ-682): the owner's 5 Dec yes covers only the four-establishment IDPH list (ACQ-444), not community-name pages; the 2 Dec Search Console read has no community-name query. Still DROP.",
+    "checked_utc": "2026-12-06T16:28Z",
     "verdict": "drop 22 Nov (ACQ-023): directories + CMS scrapers own every community-name result; site absent; conflict of interest for community pages; reopen only on Search Console evidence"
    },
    {
@@ -18721,9 +18745,9 @@
     "id": "F171a",
     "lane": "partnerships",
     "class": "City of Evanston Long-Term Care Ombudsman's monthly community meeting on long-term care (in person, Evanston Public Library)",
-    "status": "owner",
-    "note": "2026-12-03T05:11Z (frontier F171): the City's Long-Term Care Ombudsman page (read 3 Dec 2026) says 'Our Ombudsman hosts monthly meetings to offer the community resources and insight into a multitude of issues that are faced in long-term care. The meeting is at 10 a.m. on the first Thursday of every month' at the Evanston Public Library, and lists 'Individuals and families who are considering nursing home placement' among those who may contact the ombudsman. Attendance is a room of Evanston people dealing with long-term care. Only Joseph can attend in person. For the next package cut, ONLY YOU: 'City ombudsman's long-term care community meeting, first Thursday 10 a.m., Evanston Public Library (next: Thu 7 Jan 2027): attend once, listen, and leave the free who-to-call sheet if the host agrees; disclose your Westminster Place job; about 75 minutes.' Tried: the City page (read), our live pages (already describe the ombudsman correctly); stopped by: an in-person meeting. Measure: who-to-call PDF downloads and direct landings in the following week.",
-    "checked_utc": "2026-12-03T05:11Z"
+    "status": "watch",
+    "note": "2026-12-03T05:11Z (frontier F171): the City's Long-Term Care Ombudsman page (read 3 Dec 2026) says 'Our Ombudsman hosts monthly meetings to offer the community resources and insight into a multitude of issues that are faced in long-term care. The meeting is at 10 a.m. on the first Thursday of every month' at the Evanston Public Library, and lists 'Individuals and families who are considering nursing home placement' among those who may contact the ombudsman. Attendance is a room of Evanston people dealing with long-term care. Only Joseph can attend in person. For the next package cut, ONLY YOU: 'City ombudsman's long-term care community meeting, first Thursday 10 a.m., Evanston Public Library (next: Thu 7 Jan 2027): attend once, listen, and leave the free who-to-call sheet if the host agrees; disclose your Westminster Place job; about 75 minutes.' Tried: the City page (read), our live pages (already describe the ombudsman correctly); stopped by: an in-person meeting. Measure: who-to-call PDF downloads and direct landings in the following week. | 6 Dec 2026 (SC5, ACQ-682): owner_decisions 6 Dec 00:42Z standing rule (nothing in this system asks Joseph to appear, speak, present or attend; such venues: map status watch, controller addendum OWNER'S WORD) answers this item: owner -> watch. Nobody reopens it and it goes on no ONLY YOU line; he will say when.",
+    "checked_utc": "2026-12-06T16:28Z"
    },
    {
     "id": "F191a",
@@ -18991,10 +19015,10 @@
      "name": "Recheck",
      "question": "Has the reopen condition of any watch, waiting, owner or drop item come true?",
      "evidence": "Test only the condition written in each item's note (a date passed, a page now exists, a rule changed, a reply came, Joseph decided, a pull request merged). Do not redo the research; reopen the item and let its own task do that.",
-     "interval_days": 3.5,
-     "last_run_utc": "2026-12-03T04:22Z",
-     "next_due_utc": "2026-12-06T16:22Z",
-     "last_result": "3 Dec: 0 reopened, 2 notes updated: S2 (Make Search Console read 2 Dec arrived), R1 (em-1128c shipped 3 Dec 02:26Z, inspected clean). Unchanged: T2 (2 Dec read names no North Shore town besides Evanston), R12 (em-1129a still on hold, not shipped), R8 and D-items (0 org replies, 1 automatic reply only), D11 (15 Feb 2027 not reached), F28a (28-day rule to 29 Dec), I02a (rota due 5 Dec), owner items (no new owner_decisions entry for them)."
+     "interval_days": 7,
+     "last_run_utc": "2026-12-06T16:28Z",
+     "next_due_utc": "2026-12-13T16:28Z",
+     "last_result": "6 Dec: 0 reopened; D8 and F171a owner -> watch (owner's 6 Dec no-appearances rule); S2, S4 notes updated. Unchanged: R1, R8, R12, D-estate-sales (0 org replies; em-1129a still ready, not shipped), D-medicare-home-health and D-stephen-ministry (123 email drafts ready >= 15, 11 Dec not reached), D-griefshare-hosts (griefshare.org 403), F191a (mindhaven.org no answer; 1 Jun 2027), C3 (1 tour-form view since 22 Nov), S3/T2 (no memory-care or other North Shore town query), F28a (29 Dec), D11 (15 Feb 2027), parked talk items, other owner items (no answer recorded); inspection rota: no row past interval."
     },
     {
      "id": "SC6",
@@ -19070,6 +19094,7 @@
     }
    },
    "log": [
+    "2026-12-06T16:28Z SC5 (ACQ-682): 0 reopened; D8, F171a owner -> watch (6 Dec no-appearances rule); S2, S4 notes updated; interval 3.5 -> 7 days (two empty runs in a row).",
     "2026-12-03T03:03Z needs avenue (cse_014eaiSd49BhSq5BA8C72iLR): IDoA Resident and Family Support Council (virtual, 2nd/4th Tue 3 PM, no registration) is named on no live guide; for the resident-rights guide's next review after 30 Dec (28-day rule; low tour value; page schedule stale).",
     "2026-11-22T21:28Z SC1 peer listings (ACQ-031): 5 targets checked, 0 passed the gate, 0 reopened; next due 2026-12-22T21:28Z.",
     "2026-11-22T21:30Z SC2 what families find (ACQ-032): 18 queries, guide in 0 results, 6 candidate groups checked, 0 passed the gate, 0 reopened; next due 2026-12-06.",
@@ -19149,8 +19174,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaibQ2d5uXMwGc5pLR",
-   "utc": "2026-12-06T16:27Z",
-   "since_utc": "2026-12-06T16:27Z"
+   "utc": "2026-12-06T16:29Z",
+   "since_utc": "2026-12-06T16:27Z",
+   "productive_min": 2,
+   "deliverables": [
+    "map_item:D8, F171a, S2, S4, SC5"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-06T14:43Z"
