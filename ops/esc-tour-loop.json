@@ -938,21 +938,6 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-05T05:13Z",
    "note": " | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG): 0 of 10 ready; routes checked today in ops/research/listings-2026-12-05.md. 211 Metro Chicago's free Resource Listing Application is the strongest form but its inclusion policy needs a public contact email on the site (none on main today); New Trier Township's Agency Resource Directory is 403 here (rules unreadable); EPL directory and the City's community-resources page are 404; Alzheimer's/AARP finder and BBB list providers or businesses only. Unblocks with a public contact address on the site (supervising session or Joseph) and the supervising session's browser for New Trier Township. | 5 Dec (supervising session, 10:05Z): New Trier Township's Agency Resource Directory read in a browser: 35 listings, all agencies (non-profits, schools, counselling and senior-service providers) chosen by the township, with no add-a-listing route on the page. Verdict: drop as a listing; its Senior Services category is a referrer list, not a form. 2-1-1 Metro Chicago is the one form left: the site gets its public contact line through the new site-fix task, and the application text is prepared there. This task is done when that application is submitted."
-  },
-  {
-   "id": "ACQ-670",
-   "task": "POOL THIRD PASS, FROM REGISTRIES, CLOSEST TO THE DECISION FIRST. The first two passes found 1 care manager, 8 elder law offices, 13 home care agencies and 2 home health agencies; the registries hold more. Read in this order and add one row per organisation to ops/research/pool-2026-12.csv, naming the registry in the row: (1) the Aging Life Care Association's directory, for care managers serving the area below; (2) elder law: NAELA's and the Illinois State Bar Association's public listings for the towns below; (3) IDPH's licensed Home Services, Home Nursing, Home Health and Hospice agencies with an address in the area (the State's facility lookup or its published lists), then each agency's own site for a role or general address or a form; (4) NASMM's senior move manager directory; (5) adult day services on the Illinois Department on Aging's list; (6) township senior services (Evanston, Niles, New Trier, Northfield) and village-model or aging-in-place groups. Area: Evanston, Skokie, Wilmette, Kenilworth, Winnetka, Glencoe, Glenview, Northfield, Northbrook, Lincolnwood, Morton Grove, Niles, and Chicago's Rogers Park, Edgewater and West Ridge. Then write first contacts under the daily floor's rules (an email to a role or general address; a form message where there is only a form, in the format of the FORM MESSAGES task). Never copy a person's name from a registry, and never write to a named person's mailbox: describe it. Where curl is refused, use the browser-like fetch; where that is refused too, mark the row 'operator: browser' so the supervising session reads it. Leave a registry after two reads in a row add nothing reachable, and say so. Congregations, newsletters and civic bodies wait until these six are read.",
-   "workstream": "partnerships",
-   "lane": "partnerships",
-   "source": "supervisor",
-   "key": "pool-third-pass-registries-2026-12",
-   "priority": 1,
-   "evidence": "6 Dec 2026, ops/research/pool-2026-12.md: found per class: care manager 1, elder law 8, home health 2, home care 13, senior move 9. ACQ-658's lesson pointed the next pass at congregations, civic bodies and newsletters, the classes furthest from a family's decision; the 42 new pool emails are mostly to congregations, funeral homes and newsletters. 48 emails sent since 17 Nov, no reply from a person.",
-   "expected_tour_acquisition_value": "First contacts reach the professionals a family asks where a parent should go (care managers, elder law, home care, hospice, move managers): the classes where one reply can become repeated referrals to the tour form.",
-   "executor": "worker (research and preparation only); the supervising session sends and submits",
-   "done_when": "Each of the six registries is either read, with its rows added and first contacts written, or named as blocked with the reason; pool-2026-12.md states the new count per class and how many first contacts are ready.",
-   "status": "ready",
-   "found_utc": "2026-12-06T10:02Z"
   }
  ],
  "completed": [
@@ -17863,6 +17848,28 @@
     "ref": "#204 e42c3fe"
    },
    "done_utc": "2026-12-06T10:29Z"
+  },
+  {
+   "id": "ACQ-670",
+   "task": "POOL THIRD PASS, FROM REGISTRIES, CLOSEST TO THE DECISION FIRST. The first two passes found 1 care manager, 8 elder law offices, 13 home care agencies and 2 home health agencies; the registries hold more. Read in this order and add one row per organisation to ops/research/pool-2026-12.csv, naming the registry in the row: (1) the Aging Life Care Association's directory, for care managers serving the area below; (2) elder law: NAELA's and the Illinois State Bar Association's public listings for the towns below; (3) IDPH's licensed Home Services, Home Nursing, Home Health and Hospice agencies with an address in the area (the State's facility lookup or its published lists), then each agency's own site for a role or general address or a form; (4) NASMM's senior move manager directory; (5) adult day services on the Illinois Department on Aging's list; (6) township senior services (Evanston, Niles, New Trier, Northfield) and village-model or aging-in-place groups. Area: Evanston, Skokie, Wilmette, Kenilworth, Winnetka, Glencoe, Glenview, Northfield, Northbrook, Lincolnwood, Morton Grove, Niles, and Chicago's Rogers Park, Edgewater and West Ridge. Then write first contacts under the daily floor's rules (an email to a role or general address; a form message where there is only a form, in the format of the FORM MESSAGES task). Never copy a person's name from a registry, and never write to a named person's mailbox: describe it. Where curl is refused, use the browser-like fetch; where that is refused too, mark the row 'operator: browser' so the supervising session reads it. Leave a registry after two reads in a row add nothing reachable, and say so. Congregations, newsletters and civic bodies wait until these six are read.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "supervisor",
+   "key": "pool-third-pass-registries-2026-12",
+   "priority": 1,
+   "evidence": "6 Dec 2026, ops/research/pool-2026-12.md: found per class: care manager 1, elder law 8, home health 2, home care 13, senior move 9. ACQ-658's lesson pointed the next pass at congregations, civic bodies and newsletters, the classes furthest from a family's decision; the 42 new pool emails are mostly to congregations, funeral homes and newsletters. 48 emails sent since 17 Nov, no reply from a person.",
+   "expected_tour_acquisition_value": "First contacts reach the professionals a family asks where a parent should go (care managers, elder law, home care, hospice, move managers): the classes where one reply can become repeated referrals to the tour form.",
+   "executor": "worker (research and preparation only); the supervising session sends and submits",
+   "done_when": "Each of the six registries is either read, with its rows added and first contacts written, or named as blocked with the reason; pool-2026-12.md states the new count per class and how many first contacts are ready.",
+   "status": "done",
+   "found_utc": "2026-12-06T10:02Z",
+   "result": "All six registries read or named as blocked. ALCA was not read: its terms forbid data mining and commercial solicitation, so 3 care managers were found by search and confirmed on their own sites. NAELA, NAELA-IL and ISBA were read (8 firms). IDPH data.illinois.gov CSVs were read (328 licences in the area; 41 agencies with sites added, about 210 not yet checked). Care Compare refused (403). NASMM was read (4). IDoA adult day was read (5). Townships and villages: 4. 65 new rows in pool-2026-12.csv (215 total). Written: 28 emails (em-1210r01..28, variants A/B/C, not before 10 Dec 14:00Z) and 6 form messages (fm-1210-01..06) in ops/proposals/pool-batch2-registries-2026-12.md, all in growth.json ready. 31 not written, with reasons: 12 already written or queued, 6 free-mail addresses treated as personal, phone required, sites down, out of area. Duplicate check clean (Gmail in:sent, state.json, growth.json, batch 1). pool-2026-12.md states the new counts.",
+   "lesson": "IDPH licence data is the deepest decision-close pool (328 licences), but most small agencies have no findable website. ALCA's directory may not be used for solicitation.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/pool-batch2-registries-2026-12.md"
+   },
+   "done_utc": "2026-12-06T10:33Z"
   }
  ],
  "blocked": [],
@@ -17873,7 +17880,7 @@
   "picked": "none (plan:demand +0, angle:demand-questions +0)",
   "why": "Worked: demand plan pass and demand-questions sweep (+0; tour-checklist topic held for a GSC query or dated family question). stopped: no-worthwhile-work; resume: 14:30Z monitor, 15:00Z ACQ-030/595/602/603 and project step"
  },
- "last_verified_action": "ACQ-671 done 2026-12-06T10:29Z: Independent reader agents checked PR #204. First check, of d398bf6: wording and scope were the same on both guides, but both readers reopened the page because …",
+ "last_verified_action": "ACQ-670 done 2026-12-06T10:33Z: All six registries read or named as blocked. ALCA was not read: its terms forbid data mining and commercial solicitation, so 3 care managers were found by sear…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -18846,13 +18853,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeCnNP3fRrQMf9NbQ5",
-   "utc": "2026-12-06T10:31Z",
+   "utc": "2026-12-06T10:33Z",
    "since_utc": "2026-12-06T10:12Z",
    "productive_min": 5,
    "deliverables": [
     "email_draft:ops/proposals/pool-forms-2026-12.md",
     "pr:#204",
-    "verification:#204 e42c3fe"
+    "verification:#204 e42c3fe",
+    "email_draft:ops/proposals/pool-batch2-registries-2026-12.md"
    ],
    "current": {
     "what": "ACQ-484",
