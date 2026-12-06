@@ -17768,10 +17768,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-06T05:15Z",
+  "utc": "2026-12-06T06:01Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-660 done",
-  "why": "Worked: cut the 6 Dec package #199 (6 PRs, every suite passes); stopped: no-worthwhile-work; resume: ACQ-424/494/498 due 06:00Z"
+  "picked": "ACQ-498 done (#200), ACQ-494 done (#201), ACQ-424 done (#202), ACQ-661..667 done (reader checks)",
+  "why": "Worked: 3 live-guide additions opened as review PRs #200-#202 (6 Dec slots), 7 reader checks, package #199 second cut; stopped: no-worthwhile-work; resume: sweeps due 06:57Z"
  },
  "last_verified_action": "ACQ-424 done 2026-12-06T06:00Z: Review PR #202 against main. assisted-living-money-runs-out-illinois: where HFS lists SLP sites by county; Cook list read 6 Dec shows none in the eight North S…",
  "last_stop": {
@@ -18745,27 +18745,74 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSd29tRrEZAdBSZuA2E",
-   "utc": "2026-12-06T06:00Z",
-   "since_utc": "2026-12-06T05:27Z",
-   "productive_min": 15,
-   "deliverables": [
-    "verification:ops/reviews/live/levels-of-senior-care-explained.md",
-    "verification:ops/reviews/live/",
-    "verification:ops/reviews/live/",
-    "verification:ops/reviews/live/levels-of-senior-care-explained.md",
-    "verification:ops/reviews/live/illinois-supportive-living-program.md",
-    "verification:ops/reviews/assisted-living-money-runs-out-illinois.md",
-    "verification:ops/reviews/assisted-living-money-runs-out-illinois.md",
-    "pr:PR #200",
-    "pr:PR #201",
-    "pr:PR #202"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-06T02:30Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSd29tRrEZAdBSZuA2E",
+    "start_utc": "2026-12-06T05:27Z",
+    "end_utc": "2026-12-06T06:01Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: 3 live-guide additions opened as review PRs #200-#202 (6 Dec slots), 7 reader checks, package #199 second cut; stopped: no-worthwhile-work; resume: sweeps due 06:57Z",
+    "done": 10,
+    "changed": 6,
+    "tasks": "ACQ-498 done (#200), ACQ-494 done (#201), ACQ-424 done (#202), ACQ-661..667 done (reader checks)",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-06T06:57Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.1,
+    "budget_used_hours_7d": 11.3,
+    "productive_min": 16,
+    "deliverables": [
+     "verification:ops/reviews/live/levels-of-senior-care-explained.md",
+     "verification:ops/reviews/live/",
+     "verification:ops/reviews/live/",
+     "verification:ops/reviews/live/levels-of-senior-care-explained.md",
+     "verification:ops/reviews/live/illinois-supportive-living-program.md",
+     "verification:ops/reviews/assisted-living-money-runs-out-illinois.md",
+     "verification:ops/reviews/assisted-living-money-runs-out-illinois.md",
+     "pr:PR #200",
+     "pr:PR #201",
+     "pr:PR #202"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Ready tasks ACQ-424/494/498 (held for the 6 Dec Chicago live-page slots) worked and opened at 06:00Z as #200-#202; all three slots for 6 Dec now used. Package: second cut done 06:01Z (#199 now 9 PRs, head f108b7d, every suite passes). Sweep search-console: no Search Console read newer than 2 Dec (0 added). Sweeps draft-review, publish-ready, asset-gaps not due until 06:57Z; planner cooldown ends 06:59Z. Frontier 0 open, not due. Backlog discovery resting until 8 Dec 01:52Z (three avenues found nothing at 01:52Z). Projects and project discovery none due. Monitor done 02:30Z (next 14:30Z). Daily floor: (1) ready tasks done; (2) partner emails: the email-reachable pool was found exhausted by t…",
+    "resume_when": "2026-12-06T06:57Z: sweeps draft-review, publish-ready and asset-gaps due; planner cooldown ends 06:59Z; or Joseph's merge of #199",
+    "sweep_due_left": [],
+    "sessions_24h": 33,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdC8QtfBjaVbZuMRZJ",
     "start_utc": "2026-12-06T05:12Z",
@@ -23334,102 +23381,12 @@
      "sweep angles: demand-questions"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbAoUicANuoSA3S5ib",
-    "start_utc": "2026-12-04T07:42Z",
-    "end_utc": "2026-12-04T07:59Z",
-    "launch": "completion of cse_014eaiSaXTfvALtYqSt3JtfW",
-    "outcome": "Worked: lonely-parent guide ported into batch #169 and package #168 re-cut (6 new guides); 6 studies F701-F706 (2 watch, 4 drop); stopped: no-worthwhile-work; resume: next study refill, demand-questions 08:35Z",
-    "done": 1,
-    "changed": 5,
-    "tasks": "ACQ-601 done",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-04T08:35Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 13.8,
-    "budget_used_hours_7d": 24.8,
-    "productive_min": 12,
-    "deliverables": [
-     "publish_pr:#169 fac1e7c; #168 2f47de6"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Package: fifth cut of 4 Dec at 2f47de6 adds the lonely-parent guide (#169 head fac1e7c); next cut 5 Dec 05:00Z. Ready tasks: none left. Planner publish lane: +1 (ACQ-601, done). Sweep draft-review: 0 (all 4 drafts not on main have packets). demand-questions cooling until 08:35Z. Projects and project discovery: none due. Frontier: added and answered F701-F706 (Sunstein watch, full text unreadable; HomeLight drop, duplicate of ACQ-600; Korean American services drop, Hanul recorded; Duolingo drop, already rotating; Abraham watch until a first host shares; Reichheld drop). Inspection rota: Gmail in:sent 1d shows only the five 3 Dec sends already inspected; no tour request in 3 days.",
-    "resume_when": "at once: next session refills study questions; demand-questions 08:35Z; ACQ-600 5 Dec 11:00Z; package cut 5 Dec 05:00Z; ACQ-595 after #168 merges and the lonely-parent guide is live",
-    "sweep_due_left": [],
-    "sessions_24h": 44,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 6,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-04T07:59Z",
-      "run": "cse_014eaiSbAoUicANuoSA3S5ib",
-      "explorations": 6,
-      "avenue_classes": [
-       "frontier"
-      ],
-      "tasks_added": 0,
-      "skipped": "frontier answered six this session; search and needs have no evidence newer than the 2 Dec Search Console read already worked on 2-4 Dec; no new send, reply or merge since the previous session's conc…",
-      "rest_hours": 12
-     }
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f706",
-      "frontier-f705",
-      "frontier-f704",
-      "frontier-f703",
-      "frontier-f702",
-      "frontier-f701"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "learn: open questions until 6 are open (0 now), then study and apply",
-     "planning: publish"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-06T05:15Z",
+   "written_utc": "2026-12-06T06:01Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-06T06:00Z",
-     "what": "ACQ-424"
-    },
-    {
-     "utc": "2026-12-06T06:00Z",
-     "what": "ACQ-494"
-    },
-    {
-     "utc": "2026-12-06T06:00Z",
-     "what": "ACQ-498"
-    },
-    {
-     "utc": "2026-12-06T06:03Z",
-     "what": "sweep angle search-console"
-    },
     {
      "utc": "2026-12-06T06:57Z",
      "what": "sweep angle draft-review"
@@ -23437,6 +23394,22 @@
     {
      "utc": "2026-12-06T06:57Z",
      "what": "sweep angle publish-ready"
+    },
+    {
+     "utc": "2026-12-06T06:58Z",
+     "what": "sweep angle asset-gaps"
+    },
+    {
+     "utc": "2026-12-06T06:59Z",
+     "what": "planner cooldown ends"
+    },
+    {
+     "utc": "2026-12-06T08:13Z",
+     "what": "sweep angle demand-questions"
+    },
+    {
+     "utc": "2026-12-06T14:30Z",
+     "what": "monitor"
     }
    ]
   },
@@ -23467,7 +23440,7 @@
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": []
   },
-  "next_discovery": "Next: the 6 Dec package cut at 05:00Z (publish batch #195), ACQ-424/494/498 at 06:00Z, search-console sweep 06:03Z. Nothing waits on Joseph for these.",
+  "next_discovery": "Sweeps draft-review, publish-ready and asset-gaps fall due 06:57Z and the planner cooldown ends 06:59Z; the 6 Dec live-page slots are used (#200-#202). Waiting on Joseph: package #199 (9 PRs) and decision A (Westminster Place phone number).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -24013,9 +23986,9 @@
     "evidence": "The operator's Search Console record in state.json and scoreboard.search_console.",
     "output": "Demand topics for queries with no page; a title or description fix task for a low click-through page (search lane capacity permitting). No new read is a one-line result.",
     "why": "Real queries are the strongest demand evidence the site can get.",
-    "last_checked_utc": "2026-12-05T06:03Z",
-    "next_check_utc": "2026-12-06T06:03Z",
-    "last_result": "Checked 5 Dec 2026: newest Search Console read is still Make 2 Dec 20:11Z (period 2-29 Nov), already recorded in cloud.json and worked; this session's LAUNCH carried the same read. No new read: nothing to add.",
+    "last_checked_utc": "2026-12-06T06:00Z",
+    "next_check_utc": "2026-12-07T06:00Z",
+    "last_result": "Checked 6 Dec 2026: newest Search Console read is still Make 2 Dec 20:11Z (period 2-29 Nov), recorded in cloud.json; this session's LAUNCH carried the same read; operator state.json holds nothing newer. No new read: nothing to add.",
     "last_added": 0
    },
    {
@@ -24110,6 +24083,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-06T06:00Z search-console +0: Checked 6 Dec 2026: newest Search Console read is still Make 2 Dec 20:11Z (period 2-29 Nov), recorded in cloud.json; this session's LAUNCH carried the same rea…",
    "2026-12-05T23:57Z channel-yield +0: Read 5-6 Dec 2026: cloud.json scoreboard.daily 29 Nov-5 Dec and metrics.per_tag; state.json actions; growth.json ready. 7-day genuine visitors: Facebook 12 (fb…",
    "2026-12-05T18:58Z asset-gaps +0: 5 Dec 2026: Make GSC read of 2 Dec (period 2-29 Nov, payload of this start) mapped query by query to main@396d0e0 slugs: every query with 3+ impressions is ans…",
    "2026-12-05T18:57Z publish-ready +0: 5 Dec 2026: package #188 merged 09:47Z. Drafts head 1cccaae; its only page not on main (home-modifications-stair-lift-ramp-illinois) is in open publish batch #…",
@@ -24168,8 +24142,7 @@
    "2026-11-30T09:19Z draft-review +0: drafts f8cab78 vs main (30 Nov 2026): 5 drafts-only guide slugs, each with a packet in ops/reviews/ carrying its counts line, all ported to batch #110; no draf…",
    "2026-11-30T07:00Z live-accuracy +0: Ran ops/quotecheck.py --all on a clone of main (f6ef68e) on 30 Nov 2026: 47 live guides; every quotation FOUND (0 NEAR MATCH, 0 NOT FOUND among quotations; the…",
    "2026-11-30T06:16Z asset-gaps +0: Same evidence and session as the build plan pass of 30 Nov 2026 (see plan-done build): it added ACQ-302 (rehab hospital or nursing-home rehab comparison); no o…",
-   "2026-11-30T06:03Z search-console +0: 30 Nov: no Search Console read newer than 2026-11-25T20:35Z (this session's Make payload repeats it, already in scoreboard; state.json read unchanged). Its can…",
-   "2026-11-30T05:42Z publish-ready +0: Checked 30 Nov: DEMAND.md Done worker-built pages not on main (4: life-insurance-pay-for-assisted-living-illinois, dementia-evaluation-parent-illinois, parent-…"
+   "2026-11-30T06:03Z search-console +0: 30 Nov: no Search Console read newer than 2026-11-25T20:35Z (this session's Make payload repeats it, already in scoreboard; state.json read unchanged). Its can…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
