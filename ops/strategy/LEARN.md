@@ -12,6 +12,8 @@ What changed, and why (supervising session, 5 Dec 2026). From 3 to 5 Dec the res
 
 So: at most two study blocks a day, each a real one, and the spare hours go to work that ships, in the order of the SPARE HOURS rule in controller/addenda (ready tasks and project steps, partner emails kept ready, listings forms, local pages and fixes, inspections). When none of those has work, a close for no worthwhile work that names what would reopen it is an honest stop.
 
+Since 6 Dec 2026 one block a day is part of the daily floor (controller addendum 6). The owner, 5 Dec 2026, evening: "if you can't think about anything to do you research from the best of the best businessmen and look to see if you can apply it". That block is aimed at the week's weakest number (the week of 7 Dec: replies from a person; 48 emails, none), it reads someone who is the best at exactly that (first replies from strangers, referral partners won from nothing), and it ends in a changed email, offer or page that ships in the next batch and is counted there. A second block the same day is allowed; a note with nothing changed does not count as either.
+
 A block is one cycle of the loop below, done in depth:
 
 1. PLAN, one line at the top of the note: today's bottleneck from the newest scoreboard (by S11 it is reach; no tour request yet) and what this block should move.
