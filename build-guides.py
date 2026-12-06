@@ -760,6 +760,9 @@ SRC = {
                        'https://www.consumerfinance.gov/find-a-housing-counselor/'),
     "hud_hecm": ('HUD — FHA Reverse Mortgage for Seniors (HECM)',
                  'https://www.hud.gov/hud-partners/single-family-hecmhome'),
+    # AgeOptions' own caregiver-training page (ACQ-513), read 2026-12-06.
+    "ageoptions_trualta": ('AgeOptions — Trualta',
+                           'https://www.ageoptions.org/resources/trualta/'),
     "evanston_dementia": ('City of Evanston — Dementia Friendly Evanston Resources',
                           'https://cityofevanston.org/departments/prcs/facilities/levy_senior_center/senior_services/dementia_friendly_evanston_resources.php'),
     # Respite care in Evanston, 2026-11-29.
@@ -3898,7 +3901,7 @@ GUIDES = [
         "bridge": ("Finding help for yourself as the caregiver is a different "
                "question from knowing whether your parent's needs have moved "
                "past what any amount of help at home can cover."),
-        "reviewed": "2026-11-26",
+        "reviewed": "2026-12-06",
         "listed": "2026-10-29",
         "title": "Illinois Family Caregiver Support Program, Explained",
         "h1": "Is there help for the caregiver, not just the parent, in Illinois?",
@@ -3919,7 +3922,8 @@ GUIDES = [
                    "Centers and the 13 Area Agencies on Aging, not a single "
                    "statewide office &mdash; so the way in is the Senior "
                    "HelpLine, not a form."),
-        "sources": srcs("idoa_caregiver", "idoa_crc", "idoa_caregiver_links"),
+        "sources": srcs("idoa_caregiver", "idoa_crc", "idoa_caregiver_links",
+                        "ageoptions_trualta"),
         "body": [
             ("What the programme actually is", [
                 "<p>The Illinois Department on Aging says this programme grew "
@@ -3960,6 +3964,13 @@ GUIDES = [
                 "information, caregiver training, case management assistance "
                 "and employment programmes &mdash; on top of the counselling "
                 "and respite already named.</p>",
+                "<p>For training you can do at home, AgeOptions offers Trualta, "
+                "which its page describes as &ldquo;an interactive eLearning "
+                "platform to help manage care for aging adults at home.&rdquo; The "
+                "same page says the lessons are short, about five minutes each; "
+                "lists topics such as help with bathing, toileting and dressing, "
+                "the transition from hospital to home and preventing falls; and "
+                "says to &ldquo;Sign up for free at ageoptions-caregivers.com.&rdquo;</p>",
             ]),
             ("Respite, in the Department's own words", [
                 "<p>Respite is the service most caregivers are actually "
