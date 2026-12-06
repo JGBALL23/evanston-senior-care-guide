@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "about": "State for the Evanston Senior Care Guide operator (since 5 Dec 2026: the supervising Claude session). Public: statuses, venue IDs, tags, times and counts only.",
-  "updated_utc": "2026-12-06T01:41Z",
-  "last_run_utc": "2026-12-06T01:41Z",
+  "updated_utc": "2026-12-06T15:41Z",
+  "last_run_utc": "2026-12-06T15:41Z",
   "facebook": {
     "access": {
       "value": "yes",
@@ -176,10 +176,11 @@
     {
       "tag": "fb-evsk-1202",
       "venue": "group:280339146984145",
-      "status": "live",
+      "status": "pending admin approval",
       "utc": "2026-12-02T15:14Z",
       "template": "B (costs; first line 'Evanston and Skokie families')",
-      "checked_utc": "2026-12-02T15:14Z"
+      "checked_utc": "2026-12-06T15:41Z",
+      "note": "CORRECTION 6 Dec 2026: recorded as live on 2 Dec, but the group's pending list still shows it on 6 Dec 15:35Z (two posts are published there: 17 Nov and 25 Nov). It has never been visible to members, so it has no reactions or comments to read. Leave it; never resubmit."
     },
     {
       "tag": "fb-nsh-1203",
@@ -193,6 +194,21 @@
       "comments": 0,
       "shares": 0,
       "checked_utc": "2026-12-05T21:54Z"
+    },
+    {
+      "tag": "fb-lkf-1206",
+      "venue": "group:1032686255213309",
+      "status": "live",
+      "submitted_utc": "2026-12-06T15:28Z",
+      "visible_utc": "2026-12-06T15:28Z",
+      "template": "test E2: a question members can answer (what they wish they had asked on the first tour); no link, no link card; disclosure; #employed",
+      "experiment": "E2",
+      "members_on_post_day": 1532,
+      "reactions": 0,
+      "comments": 0,
+      "shares": 0,
+      "checked_utc": "2026-12-06T15:41Z",
+      "note": "published at once, no admin review; group activity that day: 171 posts in the last month"
     }
   ],
   "venues": [
@@ -326,12 +342,12 @@
       "member": true,
       "joined_utc": "2026-11-18T16:40Z",
       "eligible": true,
-      "rules": "same network rules as Wilmette and Winnetka: licensed businesses only, disclose employment (#employed), advertising at most 2-3 times a week",
-      "notes": "public, 1.4K members, about 7 posts a day; joined with no questions",
+      "rules": "read again 6 Dec 2026: licensed businesses only for offers of services; employment and business relationships disclosed (#affiliated, #employed, #sponsored); advertising at most 2-3 times a week; no bumping; no content from competitors of the group's publisher; admins may remove at their discretion",
+      "notes": "public, 1,532 members on 6 Dec 2026 (+55 in the last week), 171 posts in the last month; joined with no questions",
       "min_gap_days": 7,
-      "next_ok_utc": "2026-12-06T15:19Z",
-      "checked_utc": "2026-11-18T16:40Z",
-      "last_post_utc": "2026-11-29T15:19Z"
+      "next_ok_utc": "2026-12-13T15:28Z",
+      "checked_utc": "2026-12-06T15:41Z",
+      "last_post_utc": "2026-12-06T15:28Z"
     },
     {
       "id": "group:glenviewil",
@@ -555,7 +571,6 @@
     ]
   },
   "log": [
-    "2026-11-29T15:13Z Sun: posted fb-lkf-1129 (template A, Lake Forest, #employed) - published live; Edgewater still in participant review",
     "2026-11-29T15:23Z Sun morning lead scan 10 groups 342 posts 0 leads (Lake Forest feed timed out, skipped); no org replies",
     "2026-11-29T17:21Z fb-lkf-1129 2h check: live, 0 reactions, no comments",
     "2026-11-29T19:35Z Sun afternoon lead scan 11 groups 238 posts 0 leads",
@@ -594,12 +609,14 @@
     "2026-12-04T15:17Z operator: Fri morning lead scan 11 groups 300 posts 0 leads; engagement nsh-1203/evsk-1202/wnk-1201/lkf-1129 all 0 reactions 0 comments; Edgewater still pending review. Outreach: supervising session sent 13 today (14:33-14:41Z), so no operator sends today; Skokie Human Services deferred to Mon 7 Dec (not yet in Sent). No post (5-in-7 cap until 6 Dec 15:19Z).",
     "2026-12-05T21:54Z ROLE MOVED: since 21:26Z the supervising session is the one operator (owner's yes of 5 Dec 15:26 Chicago in the supervising chat); the old operator chat is retired and must not post, scan or send. First pass here: identity ok; lead scan 11 groups 439 posts 0 leads; nsh-1203 0 reactions 0 comments after 54 h; Everything Evanston post still pending; Edgewater participant review still pending; 'What's Happening in Evanston' page not available. No post today (next: Lake Forest test post Sun 6 Dec after 15:19Z).",
     "2026-12-05T22:13Z supervising session: 6 partner emails sent 22:10-22:11Z (new class: people who see a move coming - 3 senior move and relocation firms, 1 estate sale firm, 2 seniors real estate specialists); addresses read on each organisation's own page first; Gmail sent search for all six domains empty before; sent copies plain. Emails on record: 48, replies from a person: 0.",
-    "2026-12-06T01:41Z supervising session: Sat evening lead scan 11 groups 478 posts 0 leads (identity ok; care words only in advertisements and in his own post). No checks due, no post."
+    "2026-12-06T01:41Z supervising session: Sat evening lead scan 11 groups 478 posts 0 leads (identity ok; care words only in advertisements and in his own post). No checks due, no post.",
+    "2026-12-06T15:41Z supervising session: Sun morning pass. Identity ok. Test E2 posted in the Lake Forest group at 15:28Z (a question, no link; live at once; 1,532 members). Lead scan 11 groups, 457 posts, 0 leads. Checks: no comment, reaction or reply notification on any post; Everything Evanston still pending; Edgewater participant review still pending; CORRECTION: fb-evsk-1202 is still pending in the Evanston/Skokie group, not live."
   ],
   "next_actions": [
-    "Sun 6 Dec 15:25Z: test post E2 in the Lake Forest group (no link card, a question people can answer); read the group's rules again first; then scan and checks",
-    "Mon 7 Dec 14:30Z: partner emails: 20 first contacts (verification emails first) and the follow-ups due; Skokie Human Services first contact after full PREFLIGHT; the ceiling rises to 50 a weekday by Thu 10 Dec",
-    "Everything Evanston: the 13 Nov post is still pending after 3 weeks; leave it, do not resubmit",
+    "Mon 7 Dec 15:28Z and Tue 8 Dec 15:28Z: read test E2 (Lake Forest): comments by members, reactions, whether admins kept it; a real answer goes to the worker as a task for the tour checklist page (no names); a question under the post gets a public reply the same pass",
+    "Wed 10 Dec 15:10Z: test E3 (the checklist as a picture, North Shore group) ONLY if E2 has nothing at +48h; two tests with nothing = stop posting in town groups and say so",
+    "Mon 7 Dec: partner emails, about 60 first contacts in three rounds (14:30Z verification emails and the 7 overdue drafts; 17:15Z registry batch; 18:45Z the rest dated 7 Dec) plus the follow-ups due; contact forms, up to 12, at 16:15Z",
+    "Pending posts, leave them and never resubmit: Everything Evanston (13 Nov), Evanston/Skokie fb-evsk-1202 (2 Dec)",
     "Edgewater: participant review still pending; recheck weekly",
     "Answer replies from organisations the same day (21:00Z check)"
   ],
@@ -616,9 +633,10 @@
       "fb-rp-1130 2026-11-30T15:21Z (removed by admins; still counts)",
       "fb-wnk-1201 2026-12-01T15:21Z",
       "fb-evsk-1202 2026-12-02T15:14Z",
-      "fb-nsh-1203 2026-12-03T15:13Z"
+      "fb-nsh-1203 2026-12-03T15:13Z",
+      "fb-lkf-1206 2026-12-06T15:28Z (test E2)"
     ],
-    "checked_utc": "2026-12-05T21:54Z"
+    "checked_utc": "2026-12-06T15:41Z"
   },
   "leads": {
     "alerted": [
@@ -729,23 +747,30 @@
         "posts_scanned": 478,
         "leads": 0,
         "note": "evening scan; 7 posts used a care word: 1 his own, the rest business advertisements or no request"
+      },
+      {
+        "utc": "2026-12-06T15:36Z",
+        "groups": 11,
+        "posts_scanned": 457,
+        "leads": 0,
+        "note": "morning scan; 6 posts used a care word: 2 his own, the rest no request for help"
       }
     ],
     "method": "chronological feed of each member group, in-page keyword filter (senior-care terms + a request + not a business ad); about 2-4 days of posts per group on the first scan",
     "replied": [],
-    "last_scan_utc": "2026-12-06T01:41Z"
+    "last_scan_utc": "2026-12-06T15:36Z"
   },
   "due": {
-    "post_next": "2026-12-06T15:25Z",
-    "fb_checks": "2026-12-06T15:25Z",
-    "lead_scan": "2026-12-06T15:25Z",
+    "post_next": "2026-12-10T15:10Z (E3, only if E2 has nothing at +48h)",
+    "fb_checks": "2026-12-07T15:10Z",
+    "lead_scan": "2026-12-07T01:30Z",
     "metrics": "2026-11-19T00:05Z",
     "venues": "2026-12-04T15:00Z",
     "evanston_join_status": "2026-11-19T15:00Z",
     "rollup": "2026-11-19T01:00Z",
     "guides": "no drafts left worth publishing today (two deferred with reasons); next drafts run 18 Nov ~12:02Z",
     "search_console": "2026-11-25T15:00Z",
-    "outreach_next": "2026-12-07T15:00Z"
+    "outreach_next": "2026-12-07T14:30Z"
   },
   "site": {
     "guides_published_1117": 17,
@@ -821,7 +846,19 @@
       "baseline": "every post so far (text + link card + disclosure): 0 reactions, 0 comments on each live post; about 4 genuine visits from Facebook in the first ten days; 0 tour-form views",
       "measure": "+24h and +48h: comments by members, reactions, whether admins kept it",
       "decision": "a comment from a member = same form in the next two venues and the answers go into the tour checklist; nothing = one more test of a different form (E3, the checklist as a picture); nothing twice = stop posting in town groups, keep one scan a day",
-      "status": "planned"
+      "status": "posted 15:28Z, live at once; read at 2026-12-07T15:28Z (+24h) and 2026-12-08T15:28Z (+48h)",
+      "posted_utc": "2026-12-06T15:28Z",
+      "tag": "fb-lkf-1206",
+      "members_on_post_day": 1532,
+      "readings": [
+        {
+          "utc": "2026-12-06T15:41Z",
+          "at": "+13 min",
+          "reactions": 0,
+          "comments": 0,
+          "kept": true
+        }
+      ]
     }
   ],
   "opportunities_done": [
@@ -1691,6 +1728,16 @@
       "msg_sha256": "fa1b737be9a7b669",
       "kind": "listing application, 2-1-1 Metro Chicago resource database (free; web-only resource; no phone given: the phone field states contact by email)",
       "by": "supervising session on Joseph's standing yes, from his Chrome; the form asked for no payment, account, password or terms; the page then showed: Thanks for contacting us! We will get in touch with you shortly."
+    },
+    {
+      "id": "F-1206-01",
+      "type": "facebook_post",
+      "status": "completed",
+      "utc": "2026-12-06T15:28Z",
+      "venue": "group:1032686255213309",
+      "tag": "fb-lkf-1206",
+      "kind": "group post, test E2: a question members can answer, no link (live at once)",
+      "by": "supervising session"
     }
   ],
   "measurement_notes": [
