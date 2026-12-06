@@ -17799,10 +17799,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-06T06:13Z",
+  "utc": "2026-12-06T06:46Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none (0 ready)",
-  "why": "Worked: pre-checked drafts c9c03e4 vs main 396d0e0 (2 draft pages, both in batch #195 inside package #199, packets verified), no new GSC read; stopped: no-worthwhile-work; resume: sweeps 06:57Z"
+  "picked": "ACQ-668 done",
+  "why": "Worked: 2 held partner emails released (em-1209p43, em-1209p44), DEMAND Open cleared of a topic already live, sweeps and 3 lane plans +0; stopped: no-worthwhile-work; resume: demand-questions sweep 08:13Z"
  },
  "last_verified_action": "ACQ-668 done 2026-12-06T06:45Z: Both ACQ-659 holds released as ready email drafts for the supervising session (not sent). Wilmette Park District, Mallinckrodt Center: own membership page read…",
  "last_stop": {
@@ -18776,18 +18776,65 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSamK6wFivh3GRAFJow",
-   "utc": "2026-12-06T06:45Z",
-   "since_utc": "2026-12-06T06:42Z",
-   "productive_min": 3,
-   "deliverables": [
-    "email_draft:ops/proposals/pool-batch1-2026-12.md #43-#44"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-06T02:30Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSamK6wFivh3GRAFJow",
+    "start_utc": "2026-12-06T06:42Z",
+    "end_utc": "2026-12-06T06:46Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: 2 held partner emails released (em-1209p43, em-1209p44), DEMAND Open cleared of a topic already live, sweeps and 3 lane plans +0; stopped: no-worthwhile-work; resume: demand-questions sweep 08:13Z",
+    "done": 1,
+    "changed": 4,
+    "tasks": "ACQ-668 done",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-06T08:13Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.1,
+    "budget_used_hours_7d": 10.9,
+    "productive_min": 3,
+    "deliverables": [
+     "email_draft:ops/proposals/pool-batch1-2026-12.md #43-#44"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Sweeps: draft-review +0 and publish-ready +0 (both drafts-only pages have verified packets and sit in batch #195 inside package #199, no drafts change since the port); asset-gaps +0 (no Search Console read newer than 2 Dec, already mapped 5 Dec; DEMAND Open topic already live on main, moved to Done on drafts 1d2b4c9). Planning: build +0, publish +0, conversion +0 (17 genuine visitors in 8 days, no step near 30). Demand lane cooling until 08:40Z, search until 7 Dec 08:58Z, technical until 8 Dec, distribution until 7 Dec, partnerships until 8 Dec. Frontier 0 open; backlog discovery resting until 8 Dec 01:52Z; projects none due; package cut today, no recut due; monitor next 14:30Z (GSC read 2 …",
+    "resume_when": "2026-12-06T08:13Z sweep demand-questions; 08:40Z planner cooldown ends; monitor 14:30Z; ACQ-030/595/602/603 at 15:00Z; or Joseph's merge of #199",
+    "sweep_due_left": [],
+    "sessions_24h": 31,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScrQzLFw1Qc5zxag9L",
     "start_utc": "2026-12-06T06:12Z",
@@ -23342,96 +23389,35 @@
      "learn: open questions until 6 are open (0 now), then study and apply"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdGYKC7CGWaeozQRaX",
-    "start_utc": "2026-12-04T08:09Z",
-    "end_utc": "2026-12-04T08:17Z",
-    "launch": "completion of cse_014eaiSdwdJojX6y3qzKK6n5",
-    "outcome": "Worked: demand sweep +0 (Open at cap), six studies F713-F718 (4 watch, 2 drop); stopped: no-worthwhile-work; resume: planning pass 08:51Z",
-    "done": 0,
-    "changed": 8,
-    "tasks": "none (angle demand-questions; frontier F713 watch, F714 watch, F715 drop, F716 watch, F717 watch, F718 drop)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-04T08:51Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 14.0,
-    "budget_used_hours_7d": 24.0,
-    "productive_min": 8,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "sweep demand-questions: +0 (DEMAND Open holds 3, the cap). Studies F713 Brookdale clinician guide (watch: checklist PDF has no generator and its test pins the text), F714 Blount (watch: third touch needs the owner's one-follow-up rule changed; 31 Dec), F715 Medicare brokers (drop: commissions, wrong moment), F716 Aaron Ross (watch: would be a fourth arm before 8 sends each), F717 faith community nurses (watch: Advocate network is not Evanston's system; 30 PJ08 emails already ready), F718 Senior Lifestyle IL path (drop: only gap is a gated form, excluded by privacy). No ready tasks; projects not due until 15:00Z; project discovery not due; backlog discovery resting until 19:59Z; package cut …",
-    "resume_when": "2026-12-04T08:51Z planner cooldown ends; package #168 merged; 15:00Z ACQ-076/ACQ-514 and project step",
-    "sweep_due_left": [],
-    "sessions_24h": 46,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 6,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f718",
-      "frontier-f717",
-      "frontier-f716",
-      "frontier-f715",
-      "frontier-f714",
-      "frontier-f713"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "learn: open questions until 6 are open (0 now), then study and apply"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-06T06:13Z",
+   "written_utc": "2026-12-06T06:46Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-06T06:57Z",
-     "what": "sweep angle draft-review"
-    },
-    {
-     "utc": "2026-12-06T06:57Z",
-     "what": "sweep angle publish-ready"
-    },
-    {
-     "utc": "2026-12-06T06:58Z",
-     "what": "sweep angle asset-gaps"
-    },
-    {
-     "utc": "2026-12-06T06:59Z",
-     "what": "planner cooldown ends"
-    },
     {
      "utc": "2026-12-06T08:13Z",
      "what": "sweep angle demand-questions"
     },
     {
+     "utc": "2026-12-06T08:40Z",
+     "what": "planner cooldown ends"
+    },
+    {
      "utc": "2026-12-06T14:30Z",
      "what": "monitor"
+    },
+    {
+     "utc": "2026-12-06T15:00Z",
+     "what": "ACQ-030"
+    },
+    {
+     "utc": "2026-12-06T15:00Z",
+     "what": "ACQ-595"
+    },
+    {
+     "utc": "2026-12-06T15:00Z",
+     "what": "ACQ-602"
     }
    ]
   },
@@ -23462,7 +23448,7 @@
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "owner_actions": []
   },
-  "next_discovery": "Sweeps draft-review, publish-ready and asset-gaps fall due 06:57Z and the planner cooldown ends 06:59Z (drafts unchanged since c9c03e4; both draft pages already in batch #195). Waiting on Joseph: package #199 (9 PRs) and decision A (Westminster Place phone number).",
+  "next_discovery": "Sweep demand-questions falls due 08:13Z and the planner cooldown ends 08:40Z; monitor 14:30Z; ACQ-030/595/602/603 recheck 15:00Z. Waiting on Joseph: package #199 (9 PRs) and decision A (Westminster Place phone number).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
