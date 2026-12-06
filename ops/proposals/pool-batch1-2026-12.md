@@ -886,3 +886,45 @@ Joseph Gonzales
 
 P.S. If you would rather I not write again, reply no.
 
+
+## 43. Wilmette Park District, Mallinckrodt Center (variant A)
+
+- Send to: connect@wilpark.org (general address on https://wilmettepark.org/mallinckrodt-center/mallinckrodt-membership/, read 6 Dec 2026; ACQ-668 released this hold after reading the page)
+- Tag: em-1209p43; not before 2026-12-09T14:00Z
+
+Subject: A free page for the families you see
+
+Hello,
+
+Mallinckrodt Center offers a membership for Wilmette residents 50 and up, with program discounts and free use of its library and fitness room. When members start weighing help at home against a move, our plain-language page on the levels of senior care in Illinois sets out what each one is and who pays:
+
+https://evanstonseniorcareguide.com/guides/levels-of-senior-care-explained/?ref=em-1209p43
+
+Would it be useful to the people you see?
+
+Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+
+Joseph Gonzales
+
+P.S. If you would rather I not write again, reply no.
+
+## 44. Episcopal Church of the Atonement (variant B)
+
+- Send to: office@atonementchicago.org (general address on https://www.atonementchicago.org/about-us, read 6 Dec 2026; ACQ-668 released this hold after reading the page)
+- Tag: em-1209p44; not before 2026-12-09T14:00Z
+
+Subject: One question about a page for families
+
+Hello,
+
+Atonement names pastoral care among its ministries and keeps a line for pastoral emergencies. Many of those calls come when a parent is in hospital and the family is told discharge is close; our page on what to do when a parent is not safe to go home is written for that moment:
+
+https://evanstonseniorcareguide.com/guides/hospital-discharge-not-safe-to-go-home/?ref=em-1209p44
+
+Is there a question families bring you that it does not answer yet?
+
+Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+
+Joseph Gonzales
+
+P.S. If you would rather I not write again, reply no.

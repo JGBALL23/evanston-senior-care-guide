@@ -994,7 +994,6 @@
   ]
  },
  "log": [
-  "2026-12-03T05:48Z worker F223: P-JAN-MAOEP banked for January 2027 (Medicare Advantage Open Enrollment Period in Medicare's words)",
   "2026-12-03T05:48Z worker F224: email text ready for Evanston Latinos' community resources list (em-1203l)",
   "2026-12-03 worker F244: banked post text P-DRIVE-1 for the driving guide (#163), usable once it is live",
   "2026-12-03T17:59Z worker F367: thank-you pattern for the first organization that replies or shares (ops/proposals/thank-you-first-referrer.md); used by the operator on the first reply, not before",
@@ -1033,7 +1032,8 @@
   "2026-12-04T12:15Z worker (F832): APDA Illinois Chapter proposal em-1214b ready for the operator (care partner groups in Glenview, Northbrook, Northfield), ops/proposals/apda-illinois-chapter-care-partners.md",
   "2026-12-05T06:07Z ESCG worker ACQ-623/624: 2 referrer emails prepared for ACT targets (em-1215a library social services, em-1215b congregation care team); ready_stock_hold superseded by the supervisor addendum of 5 Dec (keep 30 unsent ready).",
   "2026-12-05T06:08Z ESCG worker ACQ-625: Kenilworth Union Church care team email prepared (em-1215c); 30 unsent ready emails, the supervisor's stock.",
-  "2026-12-06T00:00Z ESCG worker sweep channel-yield: P-1203-OEP and P-EVSK-1202-HOL set shipped (state.json F-1203-01, F-1202-01 carry their tags); no group post recorded 4-5 Dec while P-HP-1204 and P-EDG-1205-B are ready; next slots P-WNK-1206 (6 Dec), P-LF-1207-B (7 Dec)"
+  "2026-12-06T00:00Z ESCG worker sweep channel-yield: P-1203-OEP and P-EVSK-1202-HOL set shipped (state.json F-1203-01, F-1202-01 carry their tags); no group post recorded 4-5 Dec while P-HP-1204 and P-EDG-1205-B are ready; next slots P-WNK-1206 (6 Dec), P-LF-1207-B (7 Dec)",
+  "2026-12-06 worker ACQ-668: 2 held pool emails released after reading own pages (em-1209p43, em-1209p44)"
  ],
  "ready": [
   {
@@ -4121,11 +4121,16 @@
    "source": "ACQ-659",
    "class": "congregation",
    "org": "Episcopal Church of the Atonement, Chicago (Edgewater)",
-   "status": "hold",
+   "status": "ready",
    "domain_sha256": "ae445801757dc410",
-   "file": "ops/research/pool-2026-12.csv",
-   "note": "Not written: fact read only in search results; read its own page first.",
-   "created_utc": "2026-12-06T02:20Z"
+   "file": "ops/proposals/pool-batch1-2026-12.md",
+   "note": "ACQ-668, 6 Dec 2026: fact read on the organisation's own page today; duplicate check clean (Gmail in:sent to the domain: none; domain hash absent from state.json). Ends with the opt-out P.S.",
+   "created_utc": "2026-12-06T02:20Z",
+   "tag": "em-1209p44",
+   "variant": "B",
+   "not_before_utc": "2026-12-09T14:00Z",
+   "weekend_ok": false,
+   "page": "/guides/hospital-discharge-not-safe-to-go-home/"
   },
   {
    "type": "email_draft",
@@ -4133,11 +4138,16 @@
    "source": "ACQ-659",
    "class": "civic",
    "org": "Wilmette Park District, Mallinckrodt Center, Wilmette",
-   "status": "hold",
+   "status": "ready",
    "domain_sha256": "296e4da03b61e1a3",
-   "file": "ops/research/pool-2026-12.csv",
-   "note": "Not written: fact read only in a search snippet; read its own page first.",
-   "created_utc": "2026-12-06T02:20Z"
+   "file": "ops/proposals/pool-batch1-2026-12.md",
+   "note": "ACQ-668, 6 Dec 2026: fact read on the organisation's own page today; duplicate check clean (Gmail in:sent to the domain: none; domain hash absent from state.json). Ends with the opt-out P.S.",
+   "created_utc": "2026-12-06T02:20Z",
+   "tag": "em-1209p43",
+   "variant": "A",
+   "not_before_utc": "2026-12-09T14:00Z",
+   "weekend_ok": false,
+   "page": "/guides/levels-of-senior-care-explained/"
   }
  ]
 }

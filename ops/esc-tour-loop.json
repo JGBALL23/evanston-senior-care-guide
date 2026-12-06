@@ -17763,6 +17763,37 @@
    },
    "lesson": null,
    "done_utc": "2026-12-06T06:00Z"
+  },
+  {
+   "id": "ACQ-668",
+   "task": "Partner floor: read the own pages of the two ACQ-659 holds (Wilmette Park District Mallinckrodt Center; Episcopal Church of the Atonement, Edgewater) and write each email only if its fact holds on the organisation's own page",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "plan",
+   "key": "partners:acq659-holds-own-page",
+   "evidence": "ops/growth.json: two ACQ-659 email_draft items on hold 6 Dec 2026 02:20Z with note 'fact read only in a search snippet; read its own page first'; ops/research/pool-2026-12.csv rows 126 and 129 (fact_url on each org's own site). Daily floor addendum: partner emails up to 50 a day until 150 ready (97 ready now).",
+   "expected_tour_acquisition_value": "Number moved: replies from a person and visits from a tagged em- link (value today 0 replies this week). Wilmette's 50+ membership centre sits next to Evanston; each sent email is one more local referrer who can pass the guide to a family near a decision.",
+   "impact": 2,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each of the two holds is either a ready email_draft (own page read today, Gmail in:sent duplicate check clean, text in ops/proposals with tag and opt-out P.S.) or a recorded drop with the reason",
+   "score": 6.0,
+   "status": "done",
+   "priority": 2,
+   "found_utc": "2026-12-06T06:44Z",
+   "result": "Both ACQ-659 holds released as ready email drafts for the supervising session (not sent). Wilmette Park District, Mallinckrodt Center: own membership page read 6 Dec confirms the 50-and-up membership with program discounts and free library and fitness room access; general address connect@wilpark.org printed there; tag em-1209p43, landing levels-of-senior-care-explained. Episcopal Church of the Atonement (Edgewater): curl got 403, WebFetch read the About Us page 6 Dec: pastoral care listed among its ministries, pastoral emergencies line x1003, general address office@atonementchicago.org; tag em-1209p44, landing hospital-discharge-not-safe-to-go-home. Duplicate check: Gmail in:sent to either domain returns nothing; domain hashes absent from state.json. Texts are #43 and #44 in ops/proposals/pool-batch1-2026-12.md with the disclosure and opt-out P.S.; not_before 9 Dec 14:00Z so they queue behind the 78 drafts due 7-8 Dec.",
+   "sources": [
+    "https://wilmettepark.org/mallinckrodt-center/mallinckrodt-membership/ (read 2026-12-06)",
+    "https://www.atonementchicago.org/about-us (read 2026-12-06)"
+   ],
+   "lesson": "atonementchicago.org refuses curl (403) but opens with WebFetch.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/pool-batch1-2026-12.md #43-#44"
+   },
+   "done_utc": "2026-12-06T06:45Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -17773,7 +17804,7 @@
   "picked": "none (0 ready)",
   "why": "Worked: pre-checked drafts c9c03e4 vs main 396d0e0 (2 draft pages, both in batch #195 inside package #199, packets verified), no new GSC read; stopped: no-worthwhile-work; resume: sweeps 06:57Z"
  },
- "last_verified_action": "ACQ-424 done 2026-12-06T06:00Z: Review PR #202 against main. assisted-living-money-runs-out-illinois: where HFS lists SLP sites by county; Cook list read 6 Dec shows none in the eight North S…",
+ "last_verified_action": "ACQ-668 done 2026-12-06T06:45Z: Both ACQ-659 holds released as ready email drafts for the supervising session (not sent). Wilmette Park District, Mallinckrodt Center: own membership page read…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -18746,8 +18777,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSamK6wFivh3GRAFJow",
-   "utc": "2026-12-06T06:42Z",
-   "since_utc": "2026-12-06T06:42Z"
+   "utc": "2026-12-06T06:45Z",
+   "since_utc": "2026-12-06T06:42Z",
+   "productive_min": 3,
+   "deliverables": [
+    "email_draft:ops/proposals/pool-batch1-2026-12.md #43-#44"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-06T02:30Z"
@@ -23500,9 +23535,9 @@
     "plan_cooldown_hours": 12,
     "open_prs": [],
     "owner_open": 3,
-    "cooldown_until_utc": "2026-12-06T07:00Z",
-    "last_planned_utc": "2026-12-05T19:00Z",
-    "last_plan_result": "5 Dec 2026: same evidence as this session's asset-gaps sweep (Make GSC read of 2 Dec mapped to main slugs: every query with 3+ impressions has a live page; DEMAND.md Open only the couples topic, already live; memory care Evanston page belongs to PJ06 measurement ~9 Dec; affordable senior housing ex…",
+    "cooldown_until_utc": "2026-12-06T18:44Z",
+    "last_planned_utc": "2026-12-06T06:44Z",
+    "last_plan_result": "6 Dec 2026: evidence = asset-gaps sweep of this session (no GSC read newer than 2 Dec; every query with 3+ impressions has a live page; DEMAND Open emptied, its topic already live). Build owner_open 2 drafts pages, both in batch #195. Nothing passes the gate on new evidence.",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count."
    },
    {
@@ -23519,9 +23554,9 @@
      199
     ],
     "owner_open": 1,
-    "cooldown_until_utc": "2026-12-06T07:02Z",
-    "last_planned_utc": "2026-12-05T19:02Z",
-    "last_plan_result": "5 Dec 2026: package #188 merged 09:47Z; the only page on drafts not on main (home-modifications-stair-lift-ramp-illinois) is in open publish batch #195 (clean, unchanged on drafts since the port); package cut done today, next window 6 Dec 05:00Z. Nothing to package.",
+    "cooldown_until_utc": "2026-12-06T18:44Z",
+    "last_planned_utc": "2026-12-06T06:44Z",
+    "last_plan_result": "6 Dec 2026: both drafts-only pages in open batch #195 (no drafts change since port), batch inside package #199 (open, clean). Nothing to package until Joseph merges #199 or a new page is reviewed.",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request"
    },
@@ -23593,9 +23628,9 @@
      193
     ],
     "owner_open": 1,
-    "cooldown_until_utc": "2026-12-06T06:59Z",
-    "last_planned_utc": "2026-12-03T06:59Z",
-    "last_plan_result": "Read 3 Dec 2026: outcomes --days 28 (44 genuine visitors: 29 Facebook, 3 search, 12 other; 2 checklist opens, 1 assessment start, 1 tour-form view, 0 inquiries; 3 days unreadable) and the conversion queue: ACQ-007 (5 Dec), ACQ-262/263 (measure 28 Nov changes from 12 Dec), ACQ-394 (Jan reminder), AC…"
+    "cooldown_until_utc": "2026-12-09T06:44Z",
+    "last_planned_utc": "2026-12-06T06:44Z",
+    "last_plan_result": "6 Dec 2026: cloud.json scoreboard 28 Nov-5 Dec: 17 genuine visitors in 8 days (Facebook 12, other 4, search 1); tour-path steps: 1 checklist open, 1 assessment start, 1 tour-form view, 0 tour requests. No step is near the 30-visitor threshold for a conversion change; no tracking defect found in the…"
    },
    {
     "id": "distribution",
@@ -23829,6 +23864,9 @@
    }
   ],
   "log": [
+   "2026-12-06T06:44Z conversion +0: 6 Dec 2026: cloud.json scoreboard 28 Nov-5 Dec: 17 genuine visitors in 8 days (Facebook 12, other 4, search 1); tour-path steps: 1 checklist open, 1 assessment…",
+   "2026-12-06T06:44Z publish +0: 6 Dec 2026: both drafts-only pages in open batch #195 (no drafts change since port), batch inside package #199 (open, clean). Nothing to package until Joseph m…",
+   "2026-12-06T06:44Z build +0: 6 Dec 2026: evidence = asset-gaps sweep of this session (no GSC read newer than 2 Dec; every query with 3+ impressions has a live page; DEMAND Open emptied, it…",
    "2026-12-05T19:02Z publish +0: 5 Dec 2026: package #188 merged 09:47Z; the only page on drafts not on main (home-modifications-stair-lift-ramp-illinois) is in open publish batch #195 (clean,…",
    "2026-12-05T19:00Z build +0: 5 Dec 2026: same evidence as this session's asset-gaps sweep (Make GSC read of 2 Dec mapped to main slugs: every query with 3+ impressions has a live page; DEM…",
    "2026-12-05T19:00Z technical +0: 5 Dec 2026, clone of main@396d0e0: build leaves git clean (80 URLs); node test.js 768/768; check-guides.js 5863 passed 0 failed; check-citations.sh 316 citatio…",
@@ -23865,10 +23903,7 @@
    "2026-12-02T08:12Z publish +0: Read 2 Dec 2026: drafts vs main build-guides.py slugs (one page not on main: assisted-living-money-runs-out-illinois); its packet carries counts, verdict and '…",
    "2026-12-02T06:42Z build +0: 2 Dec 06:5xZ: no new evidence since the 05:44Z pass (autocomplete for 12 stems, built assisted-living-money-runs-out-illinois). Search Console read still 25 No…",
    "2026-12-02T05:44Z partnerships +0: Read 2 Dec 2026: opportunity_map items with status act (W1 warm outreach and L1 posting cap: owner and distribution, not referral targets); channel_yield (R1 c…",
-   "2026-12-02T05:44Z build +1: Read 2 Dec 2026: Google autocomplete for 12 new stems (respite care evanston, assisted living waiting list, trial stay, tour what to bring, vs staying home, st…",
-   "2026-12-01T20:40Z publish +0: Read 1 Dec 2026: drafts vs main (one page not on main, illinois-hire-family-member-caregiver, already ported in open publish batch #135 with verified packet); …",
-   "2026-12-01T18:05Z build +0: Not re-scanned: the previous session planned build at 17:42Z from Google suggestions read 1 Dec (+1, ACQ-393 move-in timeline, held to 2 Dec 06:00Z); ACQ-377 (…",
-   "2026-12-01T17:42Z build +1: Planned build on 1 Dec 2026 from fresh evidence: Google autocomplete read 1 Dec for 10 stems (move-in timeline, reverse mortgage, telling a parent with dementi…"
+   "2026-12-02T05:44Z build +1: Read 2 Dec 2026: Google autocomplete for 12 new stems (respite care evanston, assisted living waiting list, trial stay, tour what to bring, vs staying home, st…"
   ],
   "budget_hours_per_day": 18,
   "budget_hours_per_week": 0,
@@ -23883,9 +23918,9 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-12-05T18:58Z",
-    "next_check_utc": "2026-12-06T06:58Z",
-    "last_result": "5 Dec 2026: Make GSC read of 2 Dec (period 2-29 Nov, payload of this start) mapped query by query to main@396d0e0 slugs: every query with 3+ impressions is answered by a live page (Medicare/assisted living cluster -> does-medicare-pay-for-senior-care; VA caregiver -> va-caregiver-support-program; U…",
+    "last_checked_utc": "2026-12-06T06:44Z",
+    "next_check_utc": "2026-12-06T18:44Z",
+    "last_result": "6 Dec 2026: no Search Console read newer than Make's 2 Dec read (period 2-29 Nov, repeated in this start's payload); its queries were mapped query by query to live slugs on 5 Dec and every one with 3+ impressions has a live page. DEMAND.md Open's only topic (couples with different care needs) is li…",
     "last_added": 0
    },
    {
@@ -23898,9 +23933,9 @@
     "evidence": "ops/reviews/ packets; open pull requests; the asset on drafts and its absence from main.",
     "output": "One publish-batch task for this session (key publish-batch:<YYYYMMDD>-<n>) covering all of them: procedure step 7, Publish package.",
     "why": "Publishing is the step that turns drafts into visitors.",
-    "last_checked_utc": "2026-12-05T18:57Z",
-    "next_check_utc": "2026-12-06T06:57Z",
-    "last_result": "5 Dec 2026: package #188 merged 09:47Z. Drafts head 1cccaae; its only page not on main (home-modifications-stair-lift-ramp-illinois) is in open publish batch #195 (created 13:26Z, after 1cccaae 13:25Z, mergeable clean); no drafts change since the port. Nothing else qualifies.",
+    "last_checked_utc": "2026-12-06T06:43Z",
+    "next_check_utc": "2026-12-06T18:43Z",
+    "last_result": "6 Dec 2026: both qualifying drafts pages are in open publish batch #195 (56e34b0 home-modifications 5 Dec 13:26Z; b7d4b19 + f0ffbd7 licensed list 5 Dec 22:18-22:20Z, after drafts head c9c03e4 21:47Z, so no drafts change since the port); #195 open, mergeable clean, inside package #199. Nothing else …",
     "last_added": 0
    },
    {
@@ -23913,9 +23948,9 @@
     "evidence": "git diff of main...drafts for new guide slugs; each draft's own cited sources, fetched and read now.",
     "output": "One review task per page (key review:<slug>), worked under the review rules of procedure step 7: quotation checker, wording, the scope rule, figures, links, advice; packet at ops/reviews/<slug>.md with its table, counts line and verdict. Never a page this session built. Deliverable type review_packet.",
     "why": "A draft only helps families once Joseph publishes it; a verified packet turns that into a few-minute decision.",
-    "last_checked_utc": "2026-12-05T18:57Z",
-    "next_check_utc": "2026-12-06T06:57Z",
-    "last_result": "5 Dec 2026: drafts@1cccaae vs main@396d0e0 build-guides.py slugs: 1 draft not on main (home-modifications-stair-lift-ramp-illinois); its packet ops/reviews/home-modifications-stair-lift-ramp-illinois.md exists with counts, corrections verified (agent reader) and the page is in open publish batch #1…",
+    "last_checked_utc": "2026-12-06T06:43Z",
+    "next_check_utc": "2026-12-06T18:43Z",
+    "last_result": "6 Dec 2026: drafts@c9c03e4 vs main@396d0e0 build-guides.py slugs: 2 drafts-only pages (home-modifications-stair-lift-ramp-illinois, licensed-assisted-living-evanston-idph-list); both packets in ops/reviews carry counts and 'Corrections verified' (agent readers 5 Dec). No draft without a packet.",
     "last_added": 0
    },
    {
@@ -24070,6 +24105,9 @@
    }
   ],
   "sweep_log": [
+   "2026-12-06T06:44Z asset-gaps +0: 6 Dec 2026: no Search Console read newer than Make's 2 Dec read (period 2-29 Nov, repeated in this start's payload); its queries were mapped query by query to …",
+   "2026-12-06T06:43Z publish-ready +0: 6 Dec 2026: both qualifying drafts pages are in open publish batch #195 (56e34b0 home-modifications 5 Dec 13:26Z; b7d4b19 + f0ffbd7 licensed list 5 Dec 22:18-2…",
+   "2026-12-06T06:43Z draft-review +0: 6 Dec 2026: drafts@c9c03e4 vs main@396d0e0 build-guides.py slugs: 2 drafts-only pages (home-modifications-stair-lift-ramp-illinois, licensed-assisted-living-ev…",
    "2026-12-06T06:00Z search-console +0: Checked 6 Dec 2026: newest Search Console read is still Make 2 Dec 20:11Z (period 2-29 Nov), recorded in cloud.json; this session's LAUNCH carried the same rea…",
    "2026-12-05T23:57Z channel-yield +0: Read 5-6 Dec 2026: cloud.json scoreboard.daily 29 Nov-5 Dec and metrics.per_tag; state.json actions; growth.json ready. 7-day genuine visitors: Facebook 12 (fb…",
    "2026-12-05T18:58Z asset-gaps +0: 5 Dec 2026: Make GSC read of 2 Dec (period 2-29 Nov, payload of this start) mapped query by query to main@396d0e0 slugs: every query with 3+ impressions is ans…",
@@ -24126,10 +24164,7 @@
    "2026-11-30T17:44Z competitor-gaps +1: Read 30 Nov 2026: Search Console read of 25 Nov (Make) per page; web results for 'does medicare pay for home health aides' (Healthline, AARP, NerdWallet, Fortu…",
    "2026-11-30T17:42Z publish-ready +1: Checked 30 Nov 2026: drafts vs main build-guides.py slugs; one drafts page not on main: adult-day-care-medicare-illinois-va (6 AM routine, drafts dcf1f5a, 30 N…",
    "2026-11-30T09:33Z demand-questions +1: Read 30 Nov 2026: slugs and h1 of build-guides.py on drafts (52 guides), DEMAND.md Open (2 topics) and Done, the loop file's records (the selling-the-house top…",
-   "2026-11-30T09:19Z draft-review +0: drafts f8cab78 vs main (30 Nov 2026): 5 drafts-only guide slugs, each with a packet in ops/reviews/ carrying its counts line, all ported to batch #110; no draf…",
-   "2026-11-30T07:00Z live-accuracy +0: Ran ops/quotecheck.py --all on a clone of main (f6ef68e) on 30 Nov 2026: 47 live guides; every quotation FOUND (0 NEAR MATCH, 0 NOT FOUND among quotations; the…",
-   "2026-11-30T06:16Z asset-gaps +0: Same evidence and session as the build plan pass of 30 Nov 2026 (see plan-done build): it added ACQ-302 (rehab hospital or nursing-home rehab comparison); no o…",
-   "2026-11-30T06:03Z search-console +0: 30 Nov: no Search Console read newer than 2026-11-25T20:35Z (this session's Make payload repeats it, already in scoreboard; state.json read unchanged). Its can…"
+   "2026-11-30T09:19Z draft-review +0: drafts f8cab78 vs main (30 Nov 2026): 5 drafts-only guide slugs, each with a packet in ops/reviews/ carrying its counts line, all ported to batch #110; no draf…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
