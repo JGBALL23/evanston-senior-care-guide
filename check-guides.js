@@ -73,6 +73,17 @@ const PRIMARY_HOSTS = [
   // written only by the IRS. The bar is the same as for every other host:
   // the page is fetched and read, and the claim comes off the page.
   "irs.gov",            // IRS publications and topic pages, federal tax rules
+  // consumerfinance.gov and hud.gov added 2026-12-06 by the supervising
+  // session under the owner's standing yes of 2 Dec 2026 to no-cost work for
+  // the business (owner_decisions), answering the worker's host question on
+  // ACQ-484: for federal housing-loan rules only. When a reverse mortgage
+  // comes due after a move to a care facility is written by HUD and explained
+  // by the CFPB, and no illinois.gov page states it. Both are federal
+  // government hosts, the same class as medicare.gov and irs.gov, and the bar
+  // is the same: the page is fetched and read, and the claim comes off the
+  // page.
+  "consumerfinance.gov", // CFPB, federal housing-loan rules only
+  "hud.gov",             // HUD, federal housing-loan rules only
 ];
 /* A community's own website is the primary source for its own advertised
    prices, and for nothing else, so no community host joins PRIMARY_HOSTS.
@@ -89,6 +100,47 @@ function isPrimarySource(href) {
   if (!m) return false;
   const host = m[1].toLowerCase().replace(/:\d+$/, "");
   return PRIMARY_HOSTS.some((d) => host === d || host.endsWith("." + d));
+}
+/* An organisation's own website is the primary source for its own service
+   (what it offers, who it serves, what it costs to use, how to reach it) and
+   for nothing else: never for a rule, a statistic, a price elsewhere or a
+   statement of law. So no such host joins PRIMARY_HOSTS. Each is opened for
+   the one guide named here, by host and path prefix, in the same way as the
+   community price pages above. Added 2026-12-06 by the supervising session
+   under the owner's standing yes of 2 Dec 2026 to no-cost work for the
+   business (owner_decisions), answering the worker's host questions on
+   ACQ-396, ACQ-513, ACQ-516, ACQ-517 and ACQ-520. Whoever merges reads every
+   sentence that cites one of these and holds it to that scope, and a guide
+   that uses one must still carry at least two primary sources of its own. */
+const OWN_SERVICE_SOURCES = {
+  // Alzheimer's Association: the 24/7 Helpline and its support groups only
+  // (its help-support pages), never its statistics or research pages.
+  "illinois-memory-care-assisted-living": ["alz.org/help-support/"],
+  "pay-for-memory-care-illinois": ["alz.org/help-support/"],
+  // AgeOptions, the Area Agency on Aging for suburban Cook County: its own
+  // caregiver programs.
+  "illinois-family-caregiver-support-program": ["ageoptions.org/"],
+  // Progress Center for Independent Living, the Center for Independent Living
+  // for suburban Cook County: its own services.
+  "evanston-who-to-call": ["progresscil.org/"],
+  // ILHousingSearch.org, the State's housing locator: what the locator is and
+  // how to reach its call center.
+  "independent-living-evanston": ["ilhousingsearch.org/"],
+  // Legal Aid Chicago: whom it serves and what it handles, never a statement
+  // of law.
+  "illinois-advance-directive-power-of-attorney": ["legalaidchicago.org/"],
+};
+function isOwnServiceSource(slug, href) {
+  const m = /^https?:\/\/([^/"?#]+)(\/[^"?#]*)?/.exec(String(href).replace(/^href="/, ""));
+  if (!m) return false;
+  const host = m[1].toLowerCase().replace(/:\d+$/, "").replace(/^www\./, "");
+  const path = m[2] || "/";
+  const list = Object.prototype.hasOwnProperty.call(OWN_SERVICE_SOURCES, slug)
+    ? OWN_SERVICE_SOURCES[slug] : [];
+  return list.some((p) => {
+    const i = p.indexOf("/");
+    return host === p.slice(0, i) && path.indexOf(p.slice(i)) === 0;
+  });
 }
 
 let pass = 0, fail = 0;
@@ -695,10 +747,43 @@ SLUGS.forEach((s) => {
     ((m ? m[1] : "").match(/rel="noopener" target="_blank"/g) || []).length === hrefs.length);
   check("every citation is a primary source: " + s,
     hrefs.every((h) => isPrimarySource(h) ||
-      (COMMUNITY_PRICE_PAGES[s] || []).indexOf(h.slice(6, -1)) !== -1), hrefs.join(" "));
+      (COMMUNITY_PRICE_PAGES[s] || []).indexOf(h.slice(6, -1)) !== -1 ||
+      isOwnServiceSource(s, h)), hrefs.join(" "));
+  if (hrefs.some((h) => isOwnServiceSource(s, h))) {
+    check("an own-service page never replaces the primary sources: " + s,
+      hrefs.filter((h) => isPrimarySource(h)).length >= 2,
+      String(hrefs.filter((h) => isPrimarySource(h)).length));
+  }
   check("no lead-generation citation: " + s,
     !/(caring\.com|aplaceformom|seniorly|seniorliving\.org|brevy|realcostreport)/i.test(page[s]));
 });
+/* The gate's own behaviour, 2026-12-06: the two federal housing-loan hosts are
+   primary; an own-service page passes only on the guide it was opened for and
+   only under its path; a look-alike host or a host named in a query string
+   never passes. */
+check("gate: federal housing-loan hosts are primary sources",
+  isPrimarySource('href="https://www.consumerfinance.gov/ask-cfpb/"') &&
+  isPrimarySource("https://www.hud.gov/") && isPrimarySource("https://hud.gov/x") &&
+  !isPrimarySource("https://hud.gov.example.com/") &&
+  !isPrimarySource("https://example.com/?ref=consumerfinance.gov"));
+check("gate: an own-service page passes on its own guide and path only",
+  isOwnServiceSource("pay-for-memory-care-illinois", 'href="https://www.alz.org/help-support/resources/helpline"') &&
+  isOwnServiceSource("illinois-memory-care-assisted-living", "https://alz.org/help-support/resources/helpline") &&
+  isOwnServiceSource("illinois-family-caregiver-support-program", "https://www.ageoptions.org/resources/trualta/") &&
+  isOwnServiceSource("evanston-who-to-call", "https://progresscil.org/") &&
+  !isOwnServiceSource("assisted-living-cost-illinois", "https://www.alz.org/help-support/resources/helpline") &&
+  !isOwnServiceSource("pay-for-memory-care-illinois", "https://www.alz.org/alzheimers-dementia/facts-figures") &&
+  !isOwnServiceSource("pay-for-memory-care-illinois", "https://www.alz.org/") &&
+  !isOwnServiceSource("pay-for-memory-care-illinois", "https://alz.org.example.com/help-support/x") &&
+  !isOwnServiceSource("pay-for-memory-care-illinois", "https://example.com/?u=alz.org/help-support/") &&
+  !isOwnServiceSource("pay-for-memory-care-illinois", "https://example.com/help-support/alz.org/") &&
+  !isOwnServiceSource("evanston-who-to-call", "https://www.ageoptions.org/") &&
+  !isOwnServiceSource("constructor", "https://www.alz.org/help-support/x") &&
+  !isPrimarySource("https://www.alz.org/help-support/resources/helpline") &&
+  !isPrimarySource("https://www.ageoptions.org/") && !isPrimarySource("https://legalaidchicago.org/"));
+check("gate: every own-service entry names a guide that exists",
+  Object.keys(OWN_SERVICE_SOURCES).every((k) => SLUGS.indexOf(k) !== -1),
+  Object.keys(OWN_SERVICE_SOURCES).filter((k) => SLUGS.indexOf(k) === -1).join(" "));
 check("the dead CareScout host is not cited",
   all.indexOf("www.carescout.com/x/") === -1);
 check("the live CareScout host is cited",
