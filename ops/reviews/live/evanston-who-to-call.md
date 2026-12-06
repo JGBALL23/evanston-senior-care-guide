@@ -112,3 +112,14 @@ Recommended addition (not a defect; apply as Improve, verify in a later session)
 
 Quotations checked: 4. Claims scope-checked: 6. Scope defects: 0. Corrections required: 0.
 Corrections verified
+
+## Reader check 2026-12-06
+
+Commit 7d46444 on claude/who-to-call-progress-center (build-guides.py and rebuilt _dist page: one clause added to the Progress Center paragraph under "Your parent needs help to keep living at home"; the _dist sentence matches build-guides.py). Independent reader, fresh clone at /tmp/reader-evanston-who-to-call-v. quotecheck: 8 quotations, 8 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 18 cited pages, 0 unreadable. The reader fetched progresscil.org (home) on 6 Dec 2026; the commit adds no link and no source (the home page is already in the source list).
+
+- "Its FAQ lists how to reach it, and its home page says "Progress Center recommends you call or email ahead of time to set up an appointment."" | Source (progresscil.org home, Proudly Serving Suburban Cook County): "Progress Center recommends you call or email ahead of time to set up an appointment." | FOUND, word for word; same scope (anyone seeking Progress Center services; the sentence sits in the paragraph that opens "If your parent has a disability", and attributes the words to the home page as the source does). The recommended addition of the earlier check is applied as recommended.
+
+Quotations checked: 1. Claims scope-checked: 1. Scope defects: 0. Corrections required: 0.
+Corrections verified
+
+Reader: agent in cse_014eaiSeCnNP3fRrQMf9NbQ5 (checks of 1d6647d and 7d46444: Corrections verified)

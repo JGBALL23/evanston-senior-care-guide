@@ -603,12 +603,13 @@
    "executor": "worker (research and preparation only)",
    "done_when": "the sentence is in a review PR with both pages cited and read the same day, build and suites pass; or dropped under the allowed-host rule",
    "score": 2.0,
-   "status": "ready",
+   "status": "waiting_on_data",
    "priority": 3,
    "found_utc": "2026-12-03T19:34Z",
-   "not_before_utc": null,
+   "not_before_utc": "2026-12-07T06:00Z",
    "note": "YES, 6 Dec 2026, decided by the supervising session (not a question for the owner: it costs nothing; addendum 5). Gate changed by pull request #203, main 271f890: on independent-living-evanston only, a Sources block may cite pages on ilhousingsearch.org (OWN_SERVICE_SOURCES), for what the locator is, who sponsors it as its About page states, and how to reach its call center. No listing, rent or vacancy from it. Read the page the same day; the quotation checker must find every quotation. The supervising session reads the sentence at merge and holds it to that scope.",
-   "waiting_for": null
+   "waiting_for": null,
+   "note_add": "6 Dec 2026 (cse_014eaiSeCnNP3fRrQMf9NbQ5): held to 7 Dec because the day's three live-page improvements are used (#204, #207, #208)."
   },
   {
    "id": "ACQ-520",
@@ -625,12 +626,13 @@
    "executor": "worker (research and preparation only)",
    "done_when": "the sentence is in a review PR with both pages cited and read the same day, build and suites pass; or dropped under the allowed-host rule",
    "score": 3.0,
-   "status": "ready",
+   "status": "waiting_on_data",
    "priority": 3,
    "found_utc": "2026-12-03T19:53Z",
-   "not_before_utc": null,
+   "not_before_utc": "2026-12-07T06:00Z",
    "note": "YES, 6 Dec 2026, decided by the supervising session (not a question for the owner: it costs nothing; addendum 5). Gate changed by pull request #203, main 271f890: on illinois-advance-directive-power-of-attorney only, a Sources block may cite pages on legalaidchicago.org (OWN_SERVICE_SOURCES), for whom Legal Aid Chicago serves and what it handles, as its own pages state: never a statement of law, never that a reader qualifies; an income limit only as the page gives it, with the date read. Read the page the same day; the quotation checker must find every quotation. The supervising session reads the sentence at merge and holds it to that scope. After the merge: if this organisation has not been written to, add it to ops/research/named-organisations-2026-12.md and write its verification email (ACQ-657 pattern: the line as printed, is it right?); one email per organisation.",
-   "waiting_for": null
+   "waiting_for": null,
+   "note_add": "6 Dec 2026 (cse_014eaiSeCnNP3fRrQMf9NbQ5): held to 7 Dec because the day's three live-page improvements are used (#204, #207, #208)."
   },
   {
    "id": "ACQ-522",
@@ -873,21 +875,6 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-05T05:13Z",
    "note": " | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG): 0 of 10 ready; routes checked today in ops/research/listings-2026-12-05.md. 211 Metro Chicago's free Resource Listing Application is the strongest form but its inclusion policy needs a public contact email on the site (none on main today); New Trier Township's Agency Resource Directory is 403 here (rules unreadable); EPL directory and the City's community-resources page are 404; Alzheimer's/AARP finder and BBB list providers or businesses only. Unblocks with a public contact address on the site (supervising session or Joseph) and the supervising session's browser for New Trier Township. | 5 Dec (supervising session, 10:05Z): New Trier Township's Agency Resource Directory read in a browser: 35 listings, all agencies (non-profits, schools, counselling and senior-service providers) chosen by the township, with no add-a-listing route on the page. Verdict: drop as a listing; its Senior Services category is a referrer list, not a form. 2-1-1 Metro Chicago is the one form left: the site gets its public contact line through the new site-fix task, and the application text is prepared there. This task is done when that application is submitted."
-  },
-  {
-   "id": "ACQ-674",
-   "task": "Verify the sentences commit 1d6647d (PR #208) changed in evanston-who-to-call",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "verify-live:evanston-who-to-call:1d6647d",
-   "priority": 1,
-   "evidence": "PR #208, branch claude/who-to-call-progress-center, commit 1d6647d",
-   "expected_tour_acquisition_value": "quality gate before the line reaches families",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added in ops/reviews/live/evanston-who-to-call.md",
-   "status": "ready",
-   "found_utc": "2026-12-06T10:46Z"
   },
   {
    "id": "ACQ-675",
@@ -17969,6 +17956,30 @@
    },
    "done_utc": "2026-12-06T10:49Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-674",
+   "task": "Verify the sentences commit 1d6647d (PR #208) changed in evanston-who-to-call",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:evanston-who-to-call:1d6647d",
+   "priority": 1,
+   "evidence": "PR #208, branch claude/who-to-call-progress-center, commit 1d6647d",
+   "expected_tour_acquisition_value": "quality gate before the line reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added in ops/reviews/live/evanston-who-to-call.md",
+   "status": "done",
+   "found_utc": "2026-12-06T10:46Z",
+   "result": "Reader agents checked PR #208. The check of 1d6647d found 4 quotations FOUND and the same scope (disability at any age; Suburban Cook includes Evanston); the reviewed date was supported by re-reading 18 pages. Its one recommended addition (call or email ahead, from the Progress Center home page) was applied in 7d46444, and a second reader verified it: 8/8 quotations FOUND, same scope. Corrections verified. Head to merge: 7d46444.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "#208 7d46444"
+   },
+   "done_utc": "2026-12-06T10:51Z"
   }
  ],
  "blocked": [],
@@ -17979,7 +17990,7 @@
   "picked": "none (plan:demand +0, angle:demand-questions +0)",
   "why": "Worked: demand plan pass and demand-questions sweep (+0; tour-checklist topic held for a GSC query or dated family question). stopped: no-worthwhile-work; resume: 14:30Z monitor, 15:00Z ACQ-030/595/602/603 and project step"
  },
- "last_verified_action": "ACQ-673 done 2026-12-06T10:49Z: Reader agent checked dbcebdc on illinois-family-caregiver-support-program (PR #207). Both quotations FOUND under 'Trualta'. The five-minute lessons, the topic …",
+ "last_verified_action": "ACQ-674 done 2026-12-06T10:51Z: Reader agents checked PR #208. The check of 1d6647d found 4 quotations FOUND and the same scope (disability at any age; Suburban Cook includes Evanston); the r…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -18952,7 +18963,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeCnNP3fRrQMf9NbQ5",
-   "utc": "2026-12-06T10:49Z",
+   "utc": "2026-12-06T10:51Z",
    "since_utc": "2026-12-06T10:12Z",
    "productive_min": 17,
    "deliverables": [
@@ -18964,7 +18975,8 @@
     "pr:#207",
     "pr:#208",
     "review_packet:ops/reviews/reverse-mortgage-parent-assisted-living-nursing-home.md",
-    "verification:#207 dbcebdc"
+    "verification:#207 dbcebdc",
+    "verification:#208 7d46444"
    ]
   },
   "monitor": {
