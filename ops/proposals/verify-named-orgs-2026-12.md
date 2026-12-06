@@ -26,6 +26,8 @@ Disclosure: I work at Westminster Place in Evanston. The guide is my own indepen
 
 Joseph Gonzales
 
+P.S. If you would rather I not write again, reply no.
+
 ## 2. North Shore Senior Center, Caregiver Resource Center (Niles) (follow-up in the 18 Nov thread)
 
 - Send to: info@nssc.org (general address on nssc.org contact page, read 6 Dec 2026); reply in the 18 Nov thread
@@ -49,6 +51,8 @@ If anything has changed, reply with the fix and I will change it the same day.
 Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
 
 Joseph Gonzales
+
+P.S. If you would rather I not write again, reply no.
 
 ## 3. Illinois Department on Aging, Senior HelpLine
 
@@ -74,6 +78,8 @@ Disclosure: I work at Westminster Place in Evanston. The guide is my own indepen
 
 Joseph Gonzales
 
+P.S. If you would rather I not write again, reply no.
+
 ## 4. AgeOptions (Area Agency on Aging, suburban Cook County)
 
 - Send to: info@ageoptions.org (general address on ageoptions.org, read 6 Dec 2026)
@@ -97,6 +103,8 @@ If anything has changed, reply with the fix and I will change it the same day.
 Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
 
 Joseph Gonzales
+
+P.S. If you would rather I not write again, reply no.
 
 ## 5. City of Evanston 311 Center (for the General Assistance Office line)
 
@@ -122,6 +130,8 @@ Disclosure: I work at Westminster Place in Evanston. The guide is my own indepen
 
 Joseph Gonzales
 
+P.S. If you would rather I not write again, reply no.
+
 ## 6. Illinois Department on Aging, Senior Health Insurance Program (SHIP)
 
 - Send to: aging.ship@illinois.gov (on ilaging.illinois.gov/ship.html, read 6 Dec 2026)
@@ -145,6 +155,8 @@ If anything has changed, reply with the fix and I will change it the same day.
 Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
 
 Joseph Gonzales
+
+P.S. If you would rather I not write again, reply no.
 
 ## 7. Illinois Department on Aging, Office of the State Long-Term Care Ombudsman
 
@@ -170,6 +182,8 @@ Disclosure: I work at Westminster Place in Evanston. The guide is my own indepen
 
 Joseph Gonzales
 
+P.S. If you would rather I not write again, reply no.
+
 ## 8. Legal Aid Chicago, Regional Long-Term Care Ombudsman (suburban Cook except Evanston)
 
 - Send to: ombudsman@legalaidchicago.org (role address on the Department on Aging's regional ombudsman list, read 6 Dec 2026)
@@ -193,6 +207,8 @@ If anything has changed, reply with the fix and I will change it the same day.
 Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
 
 Joseph Gonzales
+
+P.S. If you would rather I not write again, reply no.
 
 ## 9. Illinois Department on Aging, Home Care Ombudsman Program
 
@@ -218,6 +234,8 @@ Disclosure: I work at Westminster Place in Evanston. The guide is my own indepen
 
 Joseph Gonzales
 
+P.S. If you would rather I not write again, reply no.
+
 ## 10. Illinois HFS, Supportive Living Program
 
 - Send to: hfs.slf@illinois.gov (on hfs.illinois.gov/medicalprograms/slf.html, read 6 Dec 2026)
@@ -241,6 +259,8 @@ If anything has changed, reply with the fix and I will change it the same day.
 Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
 
 Joseph Gonzales
+
+P.S. If you would rather I not write again, reply no.
 
 ## 11. Illinois Department of Public Health (Nursing Home Complaint Hotline)
 
@@ -266,6 +286,8 @@ Disclosure: I work at Westminster Place in Evanston. The guide is my own indepen
 
 Joseph Gonzales
 
+P.S. If you would rather I not write again, reply no.
+
 ## 12. Solid Waste Agency of Northern Cook County (SWANCC)
 
 - Send to: info@swancc.org (general address on swancc.org, read 6 Dec 2026)
@@ -289,6 +311,8 @@ If anything has changed, reply with the fix and I will change it the same day.
 Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
 
 Joseph Gonzales
+
+P.S. If you would rather I not write again, reply no.
 
 ## 13. Illinois Department of Public Health, Life Care Program
 
@@ -314,6 +338,8 @@ Disclosure: I work at Westminster Place in Evanston. The guide is my own indepen
 
 Joseph Gonzales
 
+P.S. If you would rather I not write again, reply no.
+
 ## 14. Chicago Department of Family and Support Services, Senior Services
 
 - Send to: aging@cityofchicago.org (listed on the Department on Aging's Caregiver Resource Center page, read 6 Dec 2026)
@@ -337,3 +363,5 @@ If anything has changed, reply with the fix and I will change it the same day.
 Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
 
 Joseph Gonzales
+
+P.S. If you would rather I not write again, reply no.
