@@ -17994,10 +17994,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-06T10:52Z",
+  "utc": "2026-12-06T10:58Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-669 done, ACQ-670 done, ACQ-396 done, ACQ-671 done, ACQ-484 done, ACQ-672 done, ACQ-513 done, ACQ-516 done, ACQ-673 done, ACQ-674 done, ACQ-675 done, ACQ-517 waiting_on_data, ACQ-520 waiting_on_data",
-  "why": "Worked: 51 form-only orgs handled (23 messages), registry pass +65 orgs (28 emails, 6 forms), PRs #204 #206 #207 #208 all reader-verified, second package #205; stopped: no-worthwhile-work; resume: 7 Dec package cut"
+  "picked": "none",
+  "why": "Worked: daily floor checked; study block held (email arms mid-test, 29 of 60 clean sends per F647); stopped: no-worthwhile-work; resume: 14:30Z monitor"
  },
  "last_verified_action": "ACQ-675 done 2026-12-06T10:52Z: Reader agent checked 6078b0b on reverse-mortgage-parent-assisted-living-nursing-home (PR #206). 15/15 quotations FOUND. Corrections 1-4 are in place and both s…",
  "last_stop": {
@@ -18971,14 +18971,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeyNWMCcGCcXKnGj9D",
-   "utc": "2026-12-06T10:57Z",
-   "since_utc": "2026-12-06T10:57Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-06T02:30Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeyNWMCcGCcXKnGj9D",
+    "start_utc": "2026-12-06T10:57Z",
+    "end_utc": "2026-12-06T10:58Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: daily floor checked; study block held (email arms mid-test, 29 of 60 clean sends per F647); stopped: no-worthwhile-work; resume: 14:30Z monitor",
+    "done": 0,
+    "changed": 0,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 182,
+    "next_due_utc": "2026-12-06T14:30Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.2,
+    "budget_used_hours_7d": 11.0,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Ready tasks: none. Event wait ACQ-622 unchanged. Monitor not due (02:30Z; next 14:30Z); Make GSC read 2026-12-02T20:11Z already recorded. Package: cut and second cut done 6 Dec (#205), window closed. Plan, sweeps, projects, project discovery, frontier: not due (frontier 0 open). Backlog fallback resting until 8 Dec 01:52Z. Daily floor: (1) ready tasks none; (2) partners met by cse_014eaiSeCnNP3fRrQMf9NbQ5 (57 first contacts, 127 email drafts ready); (3) local-search improvement done (#204/#207/#208, 3 live-page changes used); (4) study block on replies held: emails run in A/B/C arms to 8 sends each, judged 31 Dec, and F647 sets 60 clean sends before reworking the offer; clean sends since 3 …",
+    "resume_when": "2026-12-06T14:30Z monitor; 15:00Z ACQ-030/ACQ-595/ACQ-602/ACQ-603 and project step; or a human reply, a merge of #205, or a tour request",
+    "sweep_due_left": [],
+    "sessions_24h": 30,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeCnNP3fRrQMf9NbQ5",
     "start_utc": "2026-12-06T10:12Z",
@@ -23492,71 +23541,10 @@
      "learn: open questions until 6 are open (0 now), then study and apply"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSb9iFa6i1aAfBepc8M",
-    "start_utc": "2026-12-04T08:52Z",
-    "end_utc": "2026-12-04T09:00Z",
-    "launch": "completion of cse_014eaiSbcjSX3eRNbA8Dc6fv",
-    "outcome": "Worked: six studies F743-F748 (2 act, 3 watch, 1 drop): P-JAN-S09-L4 rewritten for strangers, banked post P-TALK-F747. stopped: no-worthwhile-work; resume: next refill or 15:00Z tasks",
-    "done": 0,
-    "changed": 9,
-    "tasks": "none (frontier F743 act, F744 drop, F745 watch, F746 watch, F747 act, F748 watch)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-04T15:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 13.9,
-    "budget_used_hours_7d": 23.8,
-    "productive_min": 5,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready tasks: none; package: cut today, recut not due; monitor: not due (last 03:41Z); plan and sweeps: not due; fallback: resting until 19:59Z; projects: none due; project discovery: not due; inspect rota: no row past its interval (I07 and I03 done 4 Dec; weekly rows 3 Dec); frontier: six L questions opened and answered; F746 names a candidate lettered decision (WP tour line saying what a visit includes) for the next package cut; F748 browser read refused by permission check, not retried",
-    "resume_when": "2026-12-04T15:00Z (ACQ-076, ACQ-514, project step) or the next frontier refill while the learning hours have room",
-    "sweep_due_left": [],
-    "sessions_24h": 49,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 6,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f748",
-      "frontier-f747",
-      "frontier-f746",
-      "frontier-f745",
-      "frontier-f744",
-      "frontier-f743"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "learn: open questions until 6 are open (0 now), then study and apply"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-06T10:52Z",
+   "written_utc": "2026-12-06T10:58Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -23609,7 +23597,7 @@
     "merge_sha": "168cba389"
    }
   },
-  "next_discovery": "Next: monitor at 14:30Z today; the 7 Dec package cut (05:00-10:30Z) takes verified PRs #206 (new reverse mortgage guide), #207 and #208, plus #205 if not merged; ACQ-517 and ACQ-520 become ready at 06:00Z. Nothing waits on Joseph except merging #205.",
+  "next_discovery": "Next: monitor at 14:30Z today, then ACQ-030/595/602/603 and a project step at 15:00Z; the 7 Dec package cut (05:00-10:30Z) takes #206-#208 (and #205 if not merged). Study block on replies waits for 60 clean sends (29 now). Nothing waits on Joseph except merging #205.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
