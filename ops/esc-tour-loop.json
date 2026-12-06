@@ -18264,10 +18264,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-06T20:12Z",
+  "utc": "2026-12-06T22:30Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: idle start, nothing due; Gmail 0 tour requests in 3 days, 0 human replies in 1 day; stopped: no-worthwhile-work; resume: 21:30Z SC2 recheck"
+  "picked": "ACQ-683 done, ACQ-684 done",
+  "why": "Worked: scouts SC2 (guide in 0 of 20 searches, 0 passed) and SC4 (0 dated openings passed), intervals doubled; stopped: no-worthwhile-work; resume: 7 Dec 01:24Z project discovery"
  },
  "last_verified_action": "ACQ-683 done 2026-12-06T22:29Z: 6 Dec 2026, 20 decision-stage searches (assisted living, memory care, independent living, cost, how to choose, tour questions and checklist, Medicare, supporti…",
  "last_stop": {
@@ -19245,19 +19245,66 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdAnYijYbeDx5VwN7t",
-   "utc": "2026-12-06T22:29Z",
-   "since_utc": "2026-12-06T22:27Z",
-   "productive_min": 2,
-   "deliverables": [
-    "verdict:opportunity_map/discovery/scouts SC4",
-    "verdict:opportunity_map/discovery/scouts SC2"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-06T14:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdAnYijYbeDx5VwN7t",
+    "start_utc": "2026-12-06T22:27Z",
+    "end_utc": "2026-12-06T22:30Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: scouts SC2 (guide in 0 of 20 searches, 0 passed) and SC4 (0 dated openings passed), intervals doubled; stopped: no-worthwhile-work; resume: 7 Dec 01:24Z project discovery",
+    "done": 2,
+    "changed": 4,
+    "tasks": "ACQ-683 done, ACQ-684 done",
+    "next": "no",
+    "wake_minutes": 174,
+    "next_due_utc": "2026-12-07T01:24Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.5,
+    "budget_used_hours_7d": 9.6,
+    "productive_min": 2,
+    "deliverables": [
+     "verdict:opportunity_map/discovery/scouts SC4",
+     "verdict:opportunity_map/discovery/scouts SC2"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "SC2 and SC4 scouts worked (0 passed the gate); ACQ-622 event wait not met (1 of 10 listings); plan, sweeps, frontier, projects not due; backlog discovery resting until 8 Dec 01:52Z; package cut done today (next 7 Dec 05:00Z); monitor next 02:43Z; Search Console read of 2 Dec already recorded; daily floor met earlier today (152 partner first contacts ready, PRs #211/#212, study F990, inspections I01/I07)",
+    "resume_when": "7 Dec 01:24Z project discovery lens channels, then monitor 02:43Z and package cut 05:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 28,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbXQiU6c3LAPYD32D9",
     "start_utc": "2026-12-06T20:12Z",
@@ -23610,96 +23657,12 @@
      "learn: open questions until 6 are open (0 now), then study and apply"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScnpCojct6EnJRuXbJ",
-    "start_utc": "2026-12-04T11:04Z",
-    "end_utc": "2026-12-04T11:22Z",
-    "launch": "completion of cse_014eaiSeM6wSwcGFRXEVuAwk",
-    "outcome": "Worked: six study blocks F815-F820 (2 act, 1 watch, 3 drop); review PRs #185 (home sources box) and #186 (life plan 14-day illustration), each reader-verified; stopped: no-worthwhile-work; resume: 5 Dec package cut",
-    "done": 3,
-    "changed": 6,
-    "tasks": "ACQ-606 done, ACQ-607 done, ACQ-608 done, ACQ-609 waiting_on_data until 5 Dec 06:00Z",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-04T15:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 14.3,
-    "budget_used_hours_7d": 22.4,
-    "productive_min": 5,
-    "deliverables": [
-     "verification:ops/reviews/live/home.md",
-     "pr:186",
-     "verification:ops/reviews/live/illinois-life-plan-contracts.md"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Event waits: PR #183 still open (ACQ-598 waits); host decisions unanswered (ACQ-396/484/513/516/517/520). Monitor not due (03:41Z). Package cut done 07:58Z, merged 09:47Z, not yet deployed (publish window opens 12:27Z); planner PDF 404 until then. Plan and sweeps cooling. Projects: PJ08 not before 5 Dec 15:00Z (ready_stock_hold, three referrer classes at no-reply limit); PJ01 waits 9 Dec Search Console read; PJ06 15:00Z. INSPECT: no row past interval (tour path due 8 Dec). DEMAND.md Open full (3; couples topic already built as PR #150). Frontier: F815 Glenview East Wing watch, F816 SBAR drop, F817 Lincolnwood Place path drop, F818 Sweller act (ACQ-607 -> PR #186), F819 Botanic Garden drop, …",
-    "resume_when": "5 Dec 05:00Z package cut, 5 Dec 06:00Z ACQ-609, 15:00Z rechecks and project step, a merge, a reply, or the next Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 58,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 6,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 2,
-     "concluded": {
-      "utc": "2026-12-04T11:22Z",
-      "run": "cse_014eaiScnpCojct6EnJRuXbJ",
-      "explorations": 6,
-      "avenue_classes": [
-       "frontier"
-      ],
-      "tasks_added": 2,
-      "skipped": "No applicable avenue today: channels (referrer email and roster prep held by ready_stock_hold with 32 drafts ready; care-manager, elder-law and home-care classes at their no-reply limit), search (4 D…",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f820",
-      "frontier-f818",
-      "frontier-f817",
-      "frontier-f815",
-      "frontier-f816",
-      "frontier-f819"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "learn: open questions until 6 are open (0 now), then study and apply",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-06T20:12Z",
+   "written_utc": "2026-12-06T22:30Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-06T21:30Z",
-     "what": "SC2"
-    },
-    {
-     "utc": "2026-12-06T21:48Z",
-     "what": "SC4"
-    },
     {
      "utc": "2026-12-07T01:24Z",
      "what": "project discovery: lens channels"
@@ -23715,6 +23678,14 @@
     {
      "utc": "2026-12-07T06:00Z",
      "what": "ACQ-438"
+    },
+    {
+     "utc": "2026-12-07T06:00Z",
+     "what": "ACQ-464"
+    },
+    {
+     "utc": "2026-12-07T06:00Z",
+     "what": "ACQ-465"
     }
    ]
   },
@@ -23746,7 +23717,7 @@
    "merged_utc": "2026-12-06T13:09Z",
    "merge_sha": "593fb3c9908eeb0106954c7bfd0fade0d5aa1df7"
   },
-  "next_discovery": "Next: SC2 21:30Z, SC4 21:48Z; project discovery lens channels 7 Dec 01:24Z; monitor 02:43Z; 7 Dec 05:00Z package cut (#210, #211, #212); ACQ-438/464/465/517/520 recheck 7 Dec 06:00Z. Nothing waits on Joseph.",
+  "next_discovery": "Next: project discovery lens channels 7 Dec 01:24Z; monitor 02:43Z; package cut 7 Dec 05:00Z (#210-#212); ACQ-438/464/465 06:00Z; scouts SC4 20 Dec, SC2 3 Jan; Make Search Console read about 9 Dec. Waiting on Joseph: phone-number decision A; Evanston Now essay (ONLY YOU).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
