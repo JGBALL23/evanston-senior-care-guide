@@ -748,6 +748,11 @@ SRC = {
                                       'https://www.cityofevanston.org/departments/health_human_services/human_services/emergency_assistance.php'),
     "evanston_premise_alert": ('City of Evanston — Premise Alert Program (Evanston Police Department)',
                                'https://www.cityofevanston.org/departments/police/premise_alert_program.php'),
+    # Who to call in Evanston, additions of 2026-12-05 (ESCG worker, ACQ-510 and ACQ-511).
+    "evanston_senior_social_services": ('City of Evanston — Levy Senior Center, Senior Social Services',
+                                        'https://cityofevanston.org/departments/prcs/facilities/levy_senior_center/senior_social_services.php'),
+    "evanston_snow_shoveling": ('City of Evanston — Snow Shoveling Program',
+                                'https://www.cityofevanston.org/business_detail_T7_R481.php'),
     "mambulance": ('Medicare.gov — Ambulance services',
                    'https://www.medicare.gov/coverage/ambulance-services'),
     "mpt": ('Medicare.gov — Physical therapy services',
@@ -9914,7 +9919,7 @@ GUIDES = [
         "slug": "evanston-who-to-call",
         "bridge": ("Knowing whom to call is not the same as knowing what kind "
                    "of help your parent needs."),
-        "reviewed": "2026-12-03",
+        "reviewed": "2026-12-05",
         "listed": "2026-11-29",
         "title": "Who to Call in Evanston When a Parent Needs Help",
         "h1": "Who to call in Evanston when an older parent needs help",
@@ -9945,7 +9950,9 @@ GUIDES = [
                         "evanston_ombudsman", "evanston_dementia",
                         "idoa_crc", "idoa_crc2",
                         "evanston_emergency_assistance",
-                        "evanston_premise_alert"),
+                        "evanston_premise_alert",
+                        "evanston_senior_social_services",
+                        "evanston_snow_shoveling"),
         "body": [
             ("Not sure where to start", [
                 "<p><strong>City of Evanston Senior Services.</strong> The "
@@ -10016,6 +10023,32 @@ GUIDES = [
                 "long-term care, and apply for Medicaid and enroll if eligible. "
                 '<a href="/guides/illinois-community-care-program/">The Community '
                 "Care Program guide</a> covers the rest.</p>"
+            ]),
+            ("Meals, and snow on the sidewalk", [
+                "<p>The City&rsquo;s Senior Social Services page says: "
+                "&ldquo;The Senior Congregate Meal Program has closed as of "
+                "August 2026.&rdquo; The same page lists other meal programs "
+                "with their addresses and numbers, among them senior centers in "
+                "Niles and Arlington Heights. If your parent needs meals brought to the door, the City&rsquo;s "
+                "senior resources list includes home-delivered meal programs "
+                "with their numbers, and "
+                '<a href="/guides/illinois-home-delivered-meals/">home-delivered '
+                "meals in Illinois</a> explains what the "
+                "state-funded program provides.</p>",
+                "<p>For winter, the City&rsquo;s Snow Shoveling Program "
+                "connects residents who are unable to shovel their own sidewalk "
+                "with volunteers. Seniors or individuals with disabilities can "
+                "register through the City&rsquo;s online request form or by "
+                "calling 3-1-1; on request, the City gives a list of available "
+                "volunteers in the area, and your parent contacts them and "
+                "schedules the work directly. In the City&rsquo;s words, "
+                "&ldquo;This is a free service and there should be no exchange "
+                "of money and/or goods.&rdquo; The City&rsquo;s page asks for "
+                "volunteers for the winter 2025-26 season. If your parent "
+                "rents, the same page notes that &ldquo;landlords may not use "
+                "the snow shoveling program as a way of circumventing City "
+                "requirements regarding snow removal on rental "
+                "properties.&rdquo;</p>"
             ]),
             ("Help for you, the caregiver", [
                 "<p>The Illinois Department on Aging says there is a Caregiver "
@@ -10102,7 +10135,7 @@ GUIDES = [
                 "through. It asks for no name, no email and no phone number, and "
                 "your answers never leave your device.</p>",
                 "<p>Numbers and hours are as printed on each office&rsquo;s own "
-                "page on 3 December 2026; offices can change them, so the "
+                "page on 3 or 5 December 2026; offices can change them, so the "
                 "sources below link to each page.</p>"
             ]),
         ],
