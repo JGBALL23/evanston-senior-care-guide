@@ -17597,10 +17597,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-06T03:27Z",
+  "utc": "2026-12-06T05:15Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: never-idle check (no tour request, inbox automated only, #192-#196 and #198 open and clean, no merge); stopped: no-worthwhile-work; resume: package cut 05:00Z"
+  "picked": "ACQ-660 done",
+  "why": "Worked: cut the 6 Dec package #199 (6 PRs, every suite passes); stopped: no-worthwhile-work; resume: ACQ-424/494/498 due 06:00Z"
  },
  "last_verified_action": "ACQ-660 done 2026-12-06T05:14Z: Cut the 6 Dec package: PR #199 (claude/package-20261206 from main 396d0e0, head 75cbe06) merges #195 (publish batch: home modifications + Evanston licensed lis…",
  "last_stop": {
@@ -18574,18 +18574,65 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdC8QtfBjaVbZuMRZJ",
-   "utc": "2026-12-06T05:14Z",
-   "since_utc": "2026-12-06T05:12Z",
-   "productive_min": 1,
-   "deliverables": [
-    "publish_pr:PR #199"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-06T02:30Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdC8QtfBjaVbZuMRZJ",
+    "start_utc": "2026-12-06T05:12Z",
+    "end_utc": "2026-12-06T05:15Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: cut the 6 Dec package #199 (6 PRs, every suite passes); stopped: no-worthwhile-work; resume: ACQ-424/494/498 due 06:00Z",
+    "done": 1,
+    "changed": 2,
+    "tasks": "ACQ-660 done",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-06T06:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.4,
+    "budget_used_hours_7d": 10.9,
+    "productive_min": 1,
+    "deliverables": [
+     "publish_pr:PR #199"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Package cut done (#199). No ready tasks; plan not due, no sweep angle due (search-console 06:03Z, draft-review/publish-ready 06:57Z); frontier not due (0 open questions); backlog discovery resting until 2026-12-08T01:52Z after three avenues at 01:52Z found nothing; projects none due; project discovery not due; monitor done 02:30Z (next 14:30Z); GSC read of 2 Dec already recorded (monitor not due). Daily floor: (1) ready tasks: none until 06:00Z; (2) partner emails and (4) study block left to the sessions from 06:00Z which hold due tasks; (3) local-search improvement is in #199 (Evanston list linked from /assisted-living-evanston/).",
+    "resume_when": "2026-12-06T06:00Z: ACQ-424, ACQ-494, ACQ-498 become ready; or Joseph merges #199",
+    "sweep_due_left": [],
+    "sessions_24h": 32,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScUJDqkgK4kqRcZTM4",
     "start_utc": "2026-12-06T03:27Z",
@@ -23176,88 +23223,12 @@
      "planning: publish"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSaXTfvALtYqSt3JtfW",
-    "start_utc": "2026-12-04T07:28Z",
-    "end_utc": "2026-12-04T07:41Z",
-    "launch": "completion of cse_014eaiSf3MNK69n4zppznKL4",
-    "outcome": "Worked: 6 studies (F695-F700: 2 act, 3 watch, 1 drop; +em-1211d Patty Turner Center referrer email, +ACQ-600 calculator link, 4 orgs recorded); stopped: no-worthwhile-work; resume: next session, planner 08:18Z",
-    "done": 0,
-    "changed": 9,
-    "tasks": "ACQ-600 added (waiting_on_data until 5 Dec 11:00Z)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-04T08:18Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 13.5,
-    "budget_used_hours_7d": 24.6,
-    "productive_min": 11,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Package: cut today (#168), next 5 Dec 05:00Z. Ready tasks: none. Planner and draft-review sweep cooling until 08:18Z, demand-questions 08:35Z. Projects and project discovery: none due. Frontier: refilled F695-F700 and answered all six (Rachitsky drop; Caring Transitions watch; Deerfield act; Misner watch; NerdWallet act; New Trier Extension watch). Inspection rota: Gmail has no tour request in 3 days and no new outreach send since the 3 Dec 15:05Z sends already inspected (F343). Search avenue: the only data is the 2 Dec Search Console read, whose queries and local query ('assisted living cost evanston il') were worked on 2-4 Dec (PJ06, I06a, search-buyer-serp 07:14Z). Channels: North Shore …",
-    "resume_when": "at once: next session refills six study questions; planner and draft-review 08:18Z; ACQ-600 5 Dec 11:00Z; package cut 5 Dec 05:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 43,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 6,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 1,
-     "concluded": {
-      "utc": "2026-12-04T07:41Z",
-      "run": "cse_014eaiSaXTfvALtYqSt3JtfW",
-      "explorations": 6,
-      "avenue_classes": [
-       "frontier"
-      ],
-      "tasks_added": 1,
-      "skipped": "documented lack of new applicable avenues: search and needs have no evidence newer than the 2 Dec Search Console read already worked on 2-4 Dec; the channels class this session produced (park-distric…",
-      "rest_hours": 0
-     }
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f700",
-      "frontier-f699",
-      "frontier-f698",
-      "frontier-f697",
-      "frontier-f696",
-      "frontier-f695"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "learn: open questions until 6 are open (0 now), then study and apply",
-     "backlog discovery"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-06T03:27Z",
+   "written_utc": "2026-12-06T05:15Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-06T05:00Z",
-     "what": "daily package cut"
-    },
     {
      "utc": "2026-12-06T06:00Z",
      "what": "ACQ-424"
@@ -23277,6 +23248,10 @@
     {
      "utc": "2026-12-06T06:57Z",
      "what": "sweep angle draft-review"
+    },
+    {
+     "utc": "2026-12-06T06:57Z",
+     "what": "sweep angle publish-ready"
     }
    ]
   },
@@ -44114,5 +44089,5 @@
    ]
   }
  },
- "next_discovery": "Package cut due 05:00Z; ACQ-424, ACQ-494, ACQ-498 due 06:00Z; sweeps search-console 06:03Z and draft-review 06:57Z. Waiting on the supervising session: package merge of #192-#196, #198 and the 4 citation-host decisions (ACQ-513/516/517/520)."
+ "next_discovery": "Due next: ACQ-424, ACQ-494, ACQ-498 (live-page additions) from 06:00Z, sweep angles search-console 06:03Z, draft-review and publish-ready 06:57Z. Waiting on Joseph: package #199 merge and decision A (fallback phone number)."
 }
