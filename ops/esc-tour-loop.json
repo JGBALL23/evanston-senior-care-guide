@@ -212,27 +212,6 @@
    "note": "F48 (2 Dec 2026, NPR Training and Lenfest newsletter guides): article pages carry most traffic (Lenfest); our guide pages hold almost all Search Console impressions but none offers the reminder except the holiday-visit guide. When rolling the date, weigh offering the next reminder on guide pages too, decided by the cal-jan count; ops/strategy/F48-newsletter-practitioners.md."
   },
   {
-   "id": "ACQ-396",
-   "task": "Add one sourced line pointing to the Alzheimer's Association 24/7 Helpline and its free caregiver support groups to the live guides illinois-memory-care-assisted-living and pay-for-memory-care-illinois, as a small review pull request against main from claude/memory-care-helpline, per ops/proposals/L14-memory-care-helpline-line.md",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "frontier-L14-memory-care-helpline-line",
-   "priority": 2,
-   "evidence": "L14 read 1 Dec 2026: alz.org/help-support/resources/helpline (quotation checked by curl), alz.org/illinois, communityresourcefinder.org; main's memory care guides lack the Helpline and any support-group route (grep of _dist, 1 Dec 2026). Search Console read 25 Nov: memory-care adjacent pages get impressions; families at a dementia decision are the tour audience.",
-   "expected_tour_acquisition_value": "Gives families on the memory care guides a free next step tonight, keeping the guide the useful one they return to and trust before asking for a tour; measured as tour-form views from those two guides.",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main open with the line on both guides, build and all suites pass, quotation checker FOUND on both slugs, verify-live task queued or finished by an independent reader, PR number in planner/lanes[id=search]/open_prs",
-   "score": 6.0,
-   "status": "ready",
-   "found_utc": "2026-12-01T19:43Z",
-   "note": "YES, 6 Dec 2026, decided by the supervising session (not a question for the owner: it costs nothing; addendum 5). Gate changed by pull request #203, main 271f890: on illinois-memory-care-assisted-living and pay-for-memory-care-illinois only, a Sources block may cite pages under alz.org/help-support/ (check-guides.js OWN_SERVICE_SOURCES), for the 24/7 Helpline and its support groups only: never a statistic, a research claim or a statement about dementia from alz.org. Run the task as written in ops/proposals/L14-memory-care-helpline-line.md. Read the page the same day; the quotation checker must find every quotation. The supervising session reads the sentence at merge and holds it to that scope.",
-   "owner_question": null
-  },
-  {
    "id": "ACQ-411",
    "task": "Live-page link fix (from F52): the guide illinois-hire-family-member-caregiver (a relative doing the caregiving) links neither /guides/evanston-respite-care/ nor /guides/illinois-family-caregiver-support-program/. After its 28-day window, read its arrivals and next clicks, then a small review PR against main adding one of them to its RELATED entry (or a sentence with a sourced line from the support-program guide), tests re-pinned only if one pins the list.",
    "workstream": "search",
@@ -974,6 +953,21 @@
    "done_when": "Each of the six registries is either read, with its rows added and first contacts written, or named as blocked with the reason; pool-2026-12.md states the new count per class and how many first contacts are ready.",
    "status": "ready",
    "found_utc": "2026-12-06T10:02Z"
+  },
+  {
+   "id": "ACQ-671",
+   "task": "Verify the Helpline line added to illinois-memory-care-assisted-living and pay-for-memory-care-illinois by commit d398bf6 (PR #204)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:memory-care-helpline:d398bf6",
+   "priority": 1,
+   "evidence": "PR #204, branch claude/memory-care-helpline, commit d398bf6",
+   "expected_tour_acquisition_value": "quality gate before the line reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added in ops/reviews/live/<slug>.md for both slugs",
+   "status": "ready",
+   "found_utc": "2026-12-06T10:24Z"
   }
  ],
  "completed": [
@@ -17832,6 +17826,33 @@
    },
    "done_utc": "2026-12-06T10:17Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-396",
+   "task": "Add one sourced line pointing to the Alzheimer's Association 24/7 Helpline and its free caregiver support groups to the live guides illinois-memory-care-assisted-living and pay-for-memory-care-illinois, as a small review pull request against main from claude/memory-care-helpline, per ops/proposals/L14-memory-care-helpline-line.md",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-L14-memory-care-helpline-line",
+   "priority": 2,
+   "evidence": "L14 read 1 Dec 2026: alz.org/help-support/resources/helpline (quotation checked by curl), alz.org/illinois, communityresourcefinder.org; main's memory care guides lack the Helpline and any support-group route (grep of _dist, 1 Dec 2026). Search Console read 25 Nov: memory-care adjacent pages get impressions; families at a dementia decision are the tour audience.",
+   "expected_tour_acquisition_value": "Gives families on the memory care guides a free next step tonight, keeping the guide the useful one they return to and trust before asking for a tour; measured as tour-form views from those two guides.",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main open with the line on both guides, build and all suites pass, quotation checker FOUND on both slugs, verify-live task queued or finished by an independent reader, PR number in planner/lanes[id=search]/open_prs",
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-12-01T19:43Z",
+   "note": "YES, 6 Dec 2026, decided by the supervising session (not a question for the owner: it costs nothing; addendum 5). Gate changed by pull request #203, main 271f890: on illinois-memory-care-assisted-living and pay-for-memory-care-illinois only, a Sources block may cite pages under alz.org/help-support/ (check-guides.js OWN_SERVICE_SOURCES), for the 24/7 Helpline and its support groups only: never a statistic, a research claim or a statement about dementia from alz.org. Run the task as written in ops/proposals/L14-memory-care-helpline-line.md. Read the page the same day; the quotation checker must find every quotation. The supervising session reads the sentence at merge and holds it to that scope.",
+   "owner_question": null,
+   "result": "Review PR #204 (branch claude/memory-care-helpline, commit d398bf6) adds one paragraph to the live guides illinois-memory-care-assisted-living and pay-for-memory-care-illinois. It points families to the Alzheimer's Association 24/7 Helpline (800.272.3900) and its free caregiver support groups, with two quotations from alz.org/help-support/resources/helpline, read 6 Dec 2026 (scope: national, everyone). Checks: test.js 768/768, check-guides.js 6010/0, test_paying_nav 377/377, every tools suite passed; check-mobile-nav not run here (no websockets module); quotecheck 12/12 and 18/18 FOUND; check-citations has 2 pre-existing truleeevanston.com 403s on another page. Reviewed dates unchanged, so the index and sitemap don't move. Verify-live task ACQ-671 was started with independent reader agents in this session.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#204"
+   },
+   "done_utc": "2026-12-06T10:24Z"
   }
  ],
  "blocked": [],
@@ -17842,7 +17863,7 @@
   "picked": "none (plan:demand +0, angle:demand-questions +0)",
   "why": "Worked: demand plan pass and demand-questions sweep (+0; tour-checklist topic held for a GSC query or dated family question). stopped: no-worthwhile-work; resume: 14:30Z monitor, 15:00Z ACQ-030/595/602/603 and project step"
  },
- "last_verified_action": "ACQ-669 done 2026-12-06T10:17Z: All 51 form-only organisations in the pool handled in ops/proposals/pool-forms-2026-12.md. Each form page was opened in a headless browser on 6 Dec 2026 to rea…",
+ "last_verified_action": "ACQ-396 done 2026-12-06T10:24Z: Review PR #204 (branch claude/memory-care-helpline, commit d398bf6) adds one paragraph to the live guides illinois-memory-care-assisted-living and pay-for-memo…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -18815,12 +18836,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeCnNP3fRrQMf9NbQ5",
-   "utc": "2026-12-06T10:17Z",
+   "utc": "2026-12-06T10:24Z",
    "since_utc": "2026-12-06T10:12Z",
    "productive_min": 5,
    "deliverables": [
-    "email_draft:ops/proposals/pool-forms-2026-12.md"
-   ]
+    "email_draft:ops/proposals/pool-forms-2026-12.md",
+    "pr:#204"
+   ],
+   "current": {
+    "what": "ACQ-671",
+    "since_utc": "2026-12-06T10:24Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-06T02:30Z"
@@ -23589,9 +23615,10 @@
      198,
      200,
      201,
-     202
+     202,
+     204
     ],
-    "owner_open": 12,
+    "owner_open": 13,
     "cooldown_until_utc": "2026-12-07T08:58Z",
     "last_planned_utc": "2026-12-05T08:58Z",
     "last_plan_result": "5 Dec: no new Search Console read since 2 Dec (Make payload repeats read 2026-12-02T20:11Z, already recorded and planned 3 Dec). Rechecked candidates on main 209f38e: Medicare guide (1239 impr, 0 clicks) changed in 28 days and pending in package #188 (#189), element rule blocks; VA caregiver title …"
