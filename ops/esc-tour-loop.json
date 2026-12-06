@@ -18195,10 +18195,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-06T15:12Z",
+  "utc": "2026-12-06T16:30Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none ready",
-  "why": "Worked: idle start 12 min after the last close; Gmail 0 tour requests in 24h; stopped: no-worthwhile-work; resume: SC5 16:22Z, sweeps and planner 18:43Z"
+  "picked": "ACQ-682 done",
+  "why": "Worked: SC5 recheck, 0 reopened, D8/F171a to watch (no-appearances rule); stopped: no-worthwhile-work; resume: 18:43Z sweeps and planner"
  },
  "last_verified_action": "ACQ-682 done 2026-12-06T16:29Z: SC5 Recheck 6 Dec 2026 against cloud.json (0 org replies, 1 tour-form view since 22 Nov, 0 genuine visitors 4-6 Dec), state.json and growth.json (em-1129a stil…",
  "last_stop": {
@@ -19173,18 +19173,65 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSaibQ2d5uXMwGc5pLR",
-   "utc": "2026-12-06T16:29Z",
-   "since_utc": "2026-12-06T16:27Z",
-   "productive_min": 2,
-   "deliverables": [
-    "map_item:D8, F171a, S2, S4, SC5"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-06T14:43Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSaibQ2d5uXMwGc5pLR",
+    "start_utc": "2026-12-06T16:27Z",
+    "end_utc": "2026-12-06T16:30Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: SC5 recheck, 0 reopened, D8/F171a to watch (no-appearances rule); stopped: no-worthwhile-work; resume: 18:43Z sweeps and planner",
+    "done": 1,
+    "changed": 2,
+    "tasks": "ACQ-682 done",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-06T18:43Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.0,
+    "budget_used_hours_7d": 10.3,
+    "productive_min": 2,
+    "deliverables": [
+     "map_item:D8, F171a, S2, S4, SC5"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "SC5 Recheck worked (ACQ-682). Search Console from Make: same 2 Dec 20:11Z read, already recorded, skipped. Monitor not due (14:43Z). Package: cut today, recut not due. Plan: cooling to 18:44Z; sweeps draft-review, publish-ready, asset-gaps due 18:43Z; SC2 21:30Z, SC4 21:48Z. Projects: none due. Project discovery: not due. Frontier: 0 open, refill false. Backlog fallback: resting until 8 Dec 01:52Z after 6 Dec empty conclusion. Daily floor: (1) no ready tasks; (2) partners: 123 email drafts + 29 form messages ready (>=150), ready_stock_hold until 11 Dec; (3) local-search improvements done today (ACQ-494, ACQ-498, ACQ-595, ACQ-602 and others); (4) study block not done: no open study question,…",
+    "resume_when": "2026-12-06T18:43Z sweep angles draft-review, publish-ready and asset-gaps and the planner cooldown end; a reply to any partner email; the next Make Search Console read (about 9 Dec)",
+    "sweep_due_left": [],
+    "sessions_24h": 29,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeBYiYc5Q3fGJBbYXz",
     "start_utc": "2026-12-06T15:12Z",
@@ -23605,92 +23652,12 @@
      "learn: open questions until 6 are open (0 now), then study and apply"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdne45nSD6uQnwoEYS",
-    "start_utc": "2026-12-04T10:13Z",
-    "end_utc": "2026-12-04T10:31Z",
-    "launch": "completion of cse_014eaiSeGXc5V9qpr9uQEtHK",
-    "outcome": "Worked: #168 merge recorded; PRs #182 printables, #183 IL drawbacks (reader-verified), #184 share cards; 6 inspections; stopped: no-worthwhile-work; resume: 15:00Z rechecks",
-    "done": 10,
-    "changed": 12,
-    "tasks": "ACQ-604 done, ACQ-524 done (#182), ACQ-596 done (#183), ACQ-605 done, ACQ-598 waiting_on_owner (#183); F785-F790 answered",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-04T15:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 13.8,
-    "budget_used_hours_7d": 22.5,
-    "productive_min": 14,
-    "deliverables": [
-     "verification:PR #168",
-     "pr:PR #182",
-     "verification:PR #183 @5240468",
-     "pr:PR #183"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "event_waits: ACQ-524/596/598 freed by #168 merge (524, 596 done; 598 waits on #183, same page); others unchanged; recheck_due none until 15:00Z; sweep.due empty; plan not due; project_discovery not due; frontier: six I questions answered (F785 links clean, F786 planner clean, F787 numbers clean, F788 share cards fixed in #184, F789 inbox clean, F790 sent clean); F548 not before 12:00Z and needs the deploy",
-    "resume_when": "2026-12-04T15:00Z rechecks (ACQ-076, ACQ-514, project step); #168 live (then F548); PRs #182/#183/#184 merged",
-    "sweep_due_left": [],
-    "sessions_24h": 55,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": "today's package #168 was merged at 09:47Z and the cut window closed at 10:30Z; #182, #183 and #184 go into the 5 Dec cut",
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 6,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-04T10:31Z",
-      "run": "cse_014eaiSdne45nSD6uQnwoEYS",
-      "explorations": 6,
-      "avenue_classes": [
-       "frontier"
-      ],
-      "tasks_added": 0,
-      "skipped": "budget and exhausted avenues: about 14 of 18 worker hours used in 24h, and the last 24h already recorded 145+ frontier answers plus needs, channels and search avenues with almost no tasks added; two …",
-      "rest_hours": 12
-     }
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f790",
-      "frontier-f789",
-      "frontier-f788",
-      "frontier-f787",
-      "frontier-f786",
-      "frontier-f785"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "learn: open questions until 6 are open (0 now), then study and apply"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-06T15:12Z",
+   "written_utc": "2026-12-06T16:30Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-06T16:22Z",
-     "what": "SC5"
-    },
     {
      "utc": "2026-12-06T18:43Z",
      "what": "sweep angle draft-review"
@@ -23710,6 +23677,10 @@
     {
      "utc": "2026-12-06T21:30Z",
      "what": "SC2"
+    },
+    {
+     "utc": "2026-12-06T21:48Z",
+     "what": "SC4"
     }
    ]
   },
@@ -44575,5 +44546,5 @@
    ]
   }
  },
- "next_discovery": "Due next: monitor 14:30Z; ACQ-030, ACQ-595, ACQ-602, ACQ-603 and a project step 15:00Z; package cut 7 Dec 05:00Z picks up PR #210 (verified). Waiting on Joseph: nothing new beyond the package."
+ "next_discovery": "Next: sweep angles draft-review, publish-ready and asset-gaps and the planner cooldown end at 18:43Z; SC2 21:30Z, SC4 21:48Z; package cut 7 Dec 05:00Z; Make Search Console read about 9 Dec. Waiting on Joseph: phone-number decision A; Evanston Now essay (ONLY YOU)."
 }
