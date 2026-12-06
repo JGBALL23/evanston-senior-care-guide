@@ -837,22 +837,6 @@
    "done_when": "every candidate put through the discovery gate, survivors added as open map items with their source, search_presence count recorded, scout updated (last_run_utc, next_due_utc, interval by cadence) and one discovery log line",
    "status": "ready",
    "found_utc": "2026-12-06T22:27Z"
-  },
-  {
-   "id": "ACQ-684",
-   "task": "Scout SC4 Calendar: which dated openings for older adults and caregivers fall in the next 60 days (to 4 Feb 2027) at the Evanston library, senior centers, the city, hospitals' community classes and local groups, with a free listing, a question session or a timely hook for a post?",
-   "workstream": "distribution",
-   "lane": "distribution",
-   "scout": "SC4",
-   "source": "scout",
-   "key": "scout:SC4:20261206",
-   "priority": 2,
-   "evidence": "opportunity_map/discovery/scouts SC4 next_due_utc 2026-12-06T21:48Z; ACQ-291 (29 Nov): Levy winter 2027 programs and library winter programs not yet published (WATCH, recheck 6 Dec).",
-   "expected_tour_acquisition_value": "Number it should move: visits from a tagged link (post or listing) by Evanston families near a decision; today 0 dated local openings on the map beyond D13. A dated local opening gives the operator a timely, disclosed way to put the guide in front of them.",
-   "executor": "worker (research and preparation only)",
-   "done_when": "every candidate put through the discovery gate, survivors added as open map items with their source, scout updated (last_run_utc, next_due_utc, interval by cadence) and one discovery log line",
-   "status": "ready",
-   "found_utc": "2026-12-06T22:27Z"
   }
  ],
  "completed": [
@@ -18222,6 +18206,41 @@
    "lesson": "A repeated Make start carries the same Search Console read for a week; the read time, not the start, decides whether anything is new.",
    "done_utc": "2026-12-06T16:29Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-684",
+   "task": "Scout SC4 Calendar: which dated openings for older adults and caregivers fall in the next 60 days (to 4 Feb 2027) at the Evanston library, senior centers, the city, hospitals' community classes and local groups, with a free listing, a question session or a timely hook for a post?",
+   "workstream": "distribution",
+   "lane": "distribution",
+   "scout": "SC4",
+   "source": "scout",
+   "key": "scout:SC4:20261206",
+   "priority": 2,
+   "evidence": "opportunity_map/discovery/scouts SC4 next_due_utc 2026-12-06T21:48Z; ACQ-291 (29 Nov): Levy winter 2027 programs and library winter programs not yet published (WATCH, recheck 6 Dec).",
+   "expected_tour_acquisition_value": "Number it should move: visits from a tagged link (post or listing) by Evanston families near a decision; today 0 dated local openings on the map beyond D13. A dated local opening gives the operator a timely, disclosed way to put the guide in front of them.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "every candidate put through the discovery gate, survivors added as open map items with their source, scout updated (last_run_utc, next_due_utc, interval by cadence) and one discovery log line",
+   "status": "done",
+   "found_utc": "2026-12-06T22:27Z",
+   "result": "Read 6 Dec 2026: Levy Senior Center Events & Trips page (Lecture Series, Longevity Series, Aging Well Expo listed without dates; no call for exhibitors); City of Evanston bulletin of 4 Dec 2026 (Winter Program Guide available at cityofevanston.org/program-guide, which answers 403 to this environment; Golden Groove class 7 Jan-25 Feb; paid vendor calls only); web search of January 2027 Evanston caregiver programs (CJE Care Collective at the Main Library 26 Jan 2027; a monthly dementia care workshop at the library; caregiver groups hosted by senior living communities in Feb 2027). 5 candidate groups, 0 passed the gate: library caregiver groups and talks are dropped classes (D8, R2); community-hosted groups are never named or recommended; city vendor calls charge fees and are unrelated; Levy lectures still unlisted (WATCH). Number it would move: tagged visits; unchanged today. Scout SC4 interval 7->14 days, next due 20 Dec.",
+   "verdicts": [
+    "CJE Care Collective, Main Library, 26 Jan 2027: DROP (library support-group class, dropped 22 Nov)",
+    "Library dementia care workshop series: DROP (D8 talk class)",
+    "Caregiver groups hosted by senior living communities, Feb 2027: DROP (never name or recommend communities)",
+    "City bulletin vendor calls (Kwanzaa $25, film submissions $5): DROP (fees, unrelated)",
+    "Levy Lecture and Longevity winter 2027 dates: WATCH (not listed on Levy pages; program guide 403 here; recheck 20 Dec)"
+   ],
+   "sources": [
+    "https://cityofevanston.org/departments/prcs/facilities/levy_senior_center/events_trips.php",
+    "https://content.govdelivery.com/accounts/ILEVANSTON/bulletins/43475f1"
+   ],
+   "lesson": "Two empty SC4 runs in a row: Evanston's dated openings for this audience are library and community-hosted groups, both closed classes; the interval doubles.",
+   "deliverable": {
+    "type": "verdict",
+    "ref": "opportunity_map/discovery/scouts SC4"
+   },
+   "done_utc": "2026-12-06T22:28Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -18232,7 +18251,7 @@
   "picked": "none",
   "why": "Worked: idle start, nothing due; Gmail 0 tour requests in 3 days, 0 human replies in 1 day; stopped: no-worthwhile-work; resume: 21:30Z SC2 recheck"
  },
- "last_verified_action": "ACQ-682 done 2026-12-06T16:29Z: SC5 Recheck 6 Dec 2026 against cloud.json (0 org replies, 1 tour-form view since 22 Nov, 0 genuine visitors 4-6 Dec), state.json and growth.json (em-1129a stil…",
+ "last_verified_action": "ACQ-684 done 2026-12-06T22:28Z: Read 6 Dec 2026: Levy Senior Center Events & Trips page (Lecture Series, Longevity Series, Aging Well Expo listed without dates; no call for exhibitors); City …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -19037,10 +19056,10 @@
      "name": "Calendar",
      "question": "Which dated openings fall in the next 60 days?",
      "evidence": "Published programs and events for older adults and caregivers at the library, senior centers, the city, hospitals' community classes and local groups; awareness weeks; anything with a free listing, a question session, or a timely hook for a post or for Joseph's essay.",
-     "interval_days": 7,
-     "last_run_utc": "2026-11-29T21:48Z",
-     "next_due_utc": "2026-12-06T21:48Z",
-     "last_result": "ACQ-291 (29 Nov): 0 added, 0 reopened; winter 2027 Levy and library programs still unpublished; library caregiver support group and Alzheimer Assoc. request-only talks are dropped classes; event calendars need an event"
+     "interval_days": 14,
+     "last_run_utc": "2026-12-06T22:28Z",
+     "next_due_utc": "2026-12-20T22:28Z",
+     "last_result": "ACQ-684 (6 Dec): 0 added, 0 reopened; Winter Program Guide published (city bulletin 4 Dec) but not readable here (403); Levy lecture and longevity dates still unlisted on Levy pages; January items found are library caregiver groups and talks (dropped classes) and community-hosted groups (never named)"
     },
     {
      "id": "SC5",
@@ -19126,6 +19145,7 @@
     }
    },
    "log": [
+    "2026-12-06T22:28Z SC4 calendar (ACQ-684): window to 4 Feb 2027; 5 candidate groups, 0 passed the gate, 0 reopened; interval 7->14 days (two empty runs in a row), next due 2026-12-20.",
     "2026-12-06T16:28Z SC5 (ACQ-682): 0 reopened; D8, F171a owner -> watch (6 Dec no-appearances rule); S2, S4 notes updated; interval 3.5 -> 7 days (two empty runs in a row).",
     "2026-12-03T03:03Z needs avenue (cse_014eaiSd49BhSq5BA8C72iLR): IDoA Resident and Family Support Council (virtual, 2nd/4th Tue 3 PM, no registration) is named on no live guide; for the resident-rights guide's next review after 30 Dec (28-day rule; low tour value; page schedule stale).",
     "2026-11-22T21:28Z SC1 peer listings (ACQ-031): 5 targets checked, 0 passed the gate, 0 reopened; next due 2026-12-22T21:28Z.",
@@ -19206,8 +19226,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdAnYijYbeDx5VwN7t",
-   "utc": "2026-12-06T22:27Z",
-   "since_utc": "2026-12-06T22:27Z"
+   "utc": "2026-12-06T22:28Z",
+   "since_utc": "2026-12-06T22:27Z",
+   "productive_min": 1,
+   "deliverables": [
+    "verdict:opportunity_map/discovery/scouts SC4"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-06T14:43Z"
