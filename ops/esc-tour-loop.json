@@ -19175,7 +19175,8 @@
   "lock": {
    "holder": "cse_014eaiSeRVc3FaTahVQDpCjs",
    "utc": "2026-12-06T18:13Z",
-   "since_utc": "2026-12-06T18:13Z"
+   "since_utc": "2026-12-06T18:13Z",
+   "productive_min": 2
   },
   "monitor": {
    "last_utc": "2026-12-06T14:43Z"
@@ -24171,9 +24172,9 @@
     "evidence": "ops/reviews/ packets; open pull requests; the asset on drafts and its absence from main.",
     "output": "One publish-batch task for this session (key publish-batch:<YYYYMMDD>-<n>) covering all of them: procedure step 7, Publish package.",
     "why": "Publishing is the step that turns drafts into visitors.",
-    "last_checked_utc": "2026-12-06T06:43Z",
-    "next_check_utc": "2026-12-06T18:43Z",
-    "last_result": "6 Dec 2026: both qualifying drafts pages are in open publish batch #195 (56e34b0 home-modifications 5 Dec 13:26Z; b7d4b19 + f0ffbd7 licensed list 5 Dec 22:18-22:20Z, after drafts head c9c03e4 21:47Z, so no drafts change since the port); #195 open, mergeable clean, inside package #199. Nothing else …",
+    "last_checked_utc": "2026-12-06T18:13Z",
+    "next_check_utc": "2026-12-07T06:13Z",
+    "last_result": "6 Dec 2026 18:13Z: no page on drafts that is not on main (drafts@1d2b4c9, main@593fb3c); batch #195 merged, no open publish batch; open review PRs #210-#212 (mergeable clean) await the 7 Dec 05:00Z cut. Nothing to package.",
     "last_added": 0
    },
    {
@@ -24186,9 +24187,9 @@
     "evidence": "git diff of main...drafts for new guide slugs; each draft's own cited sources, fetched and read now.",
     "output": "One review task per page (key review:<slug>), worked under the review rules of procedure step 7: quotation checker, wording, the scope rule, figures, links, advice; packet at ops/reviews/<slug>.md with its table, counts line and verdict. Never a page this session built. Deliverable type review_packet.",
     "why": "A draft only helps families once Joseph publishes it; a verified packet turns that into a few-minute decision.",
-    "last_checked_utc": "2026-12-06T06:43Z",
-    "next_check_utc": "2026-12-06T18:43Z",
-    "last_result": "6 Dec 2026: drafts@c9c03e4 vs main@396d0e0 build-guides.py slugs: 2 drafts-only pages (home-modifications-stair-lift-ramp-illinois, licensed-assisted-living-evanston-idph-list); both packets in ops/reviews carry counts and 'Corrections verified' (agent readers 5 Dec). No draft without a packet.",
+    "last_checked_utc": "2026-12-06T18:13Z",
+    "next_check_utc": "2026-12-07T06:13Z",
+    "last_result": "6 Dec 2026 18:13Z: drafts@1d2b4c9 vs main@593fb3c build-guides.py slugs: no drafts-only page (home-modifications and licensed-list now on main via #195/#199, merged). No draft lacks a packet.",
     "last_added": 0
    },
    {
@@ -24343,6 +24344,8 @@
    }
   ],
   "sweep_log": [
+   "2026-12-06T18:13Z publish-ready +0: 6 Dec 2026 18:13Z: no page on drafts that is not on main (drafts@1d2b4c9, main@593fb3c); batch #195 merged, no open publish batch; open review PRs #210-#212 (m…",
+   "2026-12-06T18:13Z draft-review +0: 6 Dec 2026 18:13Z: drafts@1d2b4c9 vs main@593fb3c build-guides.py slugs: no drafts-only page (home-modifications and licensed-list now on main via #195/#199, m…",
    "2026-12-06T08:29Z demand-questions +0: 6 Dec 2026: answered inside the demand plan pass of this session (same evidence); 0 passed the gate. Tour-checklist candidate waits for a GSC query or a dated …",
    "2026-12-06T06:44Z asset-gaps +0: 6 Dec 2026: no Search Console read newer than Make's 2 Dec read (period 2-29 Nov, repeated in this start's payload); its queries were mapped query by query to …",
    "2026-12-06T06:43Z publish-ready +0: 6 Dec 2026: both qualifying drafts pages are in open publish batch #195 (56e34b0 home-modifications 5 Dec 13:26Z; b7d4b19 + f0ffbd7 licensed list 5 Dec 22:18-2…",
@@ -24400,9 +24403,7 @@
    "2026-11-30T20:57Z draft-review +0: drafts 19be138 vs main read 30 Nov 2026: one drafts-only guide slug (adult-day-care-medicare-illinois-va); its packet carries counts, verdict and 'Corrections …",
    "2026-11-30T17:56Z asset-gaps +1: Read 30 Nov 2026: Google autocomplete for 'assisted living vs nursing home', 'memory care vs assisted living', 'when is it time for assisted living', 'how to p…",
    "2026-11-30T17:45Z freshness +0: Read 30 Nov 2026: every dollar figure in main's _dist/guides (grep), mapped to the queued refreshes ACQ-043 (Medicare 2027, 8 Dec), ACQ-076 (VA pension 1 Dec r…",
-   "2026-11-30T17:44Z competitor-gaps +1: Read 30 Nov 2026: Search Console read of 25 Nov (Make) per page; web results for 'does medicare pay for home health aides' (Healthline, AARP, NerdWallet, Fortu…",
-   "2026-11-30T17:42Z publish-ready +1: Checked 30 Nov 2026: drafts vs main build-guides.py slugs; one drafts page not on main: adult-day-care-medicare-illinois-va (6 AM routine, drafts dcf1f5a, 30 N…",
-   "2026-11-30T09:33Z demand-questions +1: Read 30 Nov 2026: slugs and h1 of build-guides.py on drafts (52 guides), DEMAND.md Open (2 topics) and Done, the loop file's records (the selling-the-house top…"
+   "2026-11-30T17:44Z competitor-gaps +1: Read 30 Nov 2026: Search Console read of 25 Nov (Make) per page; web results for 'does medicare pay for home health aides' (Healthline, AARP, NerdWallet, Fortu…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
