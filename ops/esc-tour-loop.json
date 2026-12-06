@@ -875,20 +875,6 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-05T05:13Z",
    "note": " | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG): 0 of 10 ready; routes checked today in ops/research/listings-2026-12-05.md. 211 Metro Chicago's free Resource Listing Application is the strongest form but its inclusion policy needs a public contact email on the site (none on main today); New Trier Township's Agency Resource Directory is 403 here (rules unreadable); EPL directory and the City's community-resources page are 404; Alzheimer's/AARP finder and BBB list providers or businesses only. Unblocks with a public contact address on the site (supervising session or Joseph) and the supervising session's browser for New Trier Township. | 5 Dec (supervising session, 10:05Z): New Trier Township's Agency Resource Directory read in a browser: 35 listings, all agencies (non-profits, schools, counselling and senior-service providers) chosen by the township, with no add-a-listing route on the page. Verdict: drop as a listing; its Senior Services category is a referrer list, not a form. 2-1-1 Metro Chicago is the one form left: the site gets its public contact line through the new site-fix task, and the application text is prepared there. This task is done when that application is submitted."
-  },
-  {
-   "id": "ACQ-677",
-   "task": "Live-page improvement (review pull request against main, under the live-page limits): on reverse-mortgage-parent-assisted-living-nursing-home, section 'If a spouse is still living at home', the list of what HUD's rules require of a non-borrowing spouse compresses the CFPB's first condition to 'married to the borrower when the loan documents were signed, and still married' and leaves out the CFPB's next sentence, which applies to both the newer and the older loans: a couple who were a same-sex couple and could not legally marry when the loan was made must show they were legally married to each other at the time of the borrower's death. Add that condition in the CFPB's own words (a quotation from ask-cfpb en-2096, read the same day), once, where it covers both lists. Change nothing else.",
-   "workstream": "search",
-   "source": "supervisor",
-   "key": "reverse-mortgage-same-sex-spouse-sentence",
-   "priority": 3,
-   "evidence": "6 Dec 2026, supervising session's review of package #209: consumerfinance.gov/ask-cfpb/what-happens-my-reverse-mortgage-when-i-die-en-2096/ (curl, 200) states the same-sex couple condition under both the 'on or after August 4, 2014' and the 'before August 4, 2014' lists; the guide's two lists omit it.",
-   "expected_tour_acquisition_value": "Accuracy for the readers it affects on a new guide aimed at families paying for a move with home equity; a complete answer is the reason to trust the page (indirect).",
-   "executor": "worker (research and preparation only)",
-   "done_when": "review pull request against main with the sentence added as a found quotation, all suites pass; verified by an independent reader.",
-   "status": "ready",
-   "found_utc": "2026-12-06T13:09Z"
   }
  ],
  "completed": [
@@ -18026,6 +18012,59 @@
    "lesson": "Three same-day review PRs that each add SRC entries after the same line will always conflict pairwise; the union rule resolves them mechanically.",
    "done_utc": "2026-12-06T12:30Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-678",
+   "task": "Verify the correction to reverse-mortgage-parent-assisted-living-nursing-home (PR #210, commit dc7e0d4)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:reverse-mortgage-parent-assisted-living-nursing-home:dc7e0d4",
+   "priority": 1,
+   "evidence": "commit dc7e0d4 on claude/reverse-mortgage-same-sex-spouse (PR #210), ACQ-677",
+   "expected_tour_acquisition_value": "quality gate before the correction reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-06T13:14Z",
+   "result": "Independent reader agent (fresh context) checked the one sentence commit dc7e0d4 (PR #210) added: quotecheck 16/16 FOUND, 7 cited pages readable; source en-2096 re-fetched; the same-sex spouse sentence matches word for word and appears under both the on-or-after and before 4 Aug 2014 lists, so 'Under both lists' holds. No figure, date or link added. Corrections verified.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "sources": [
+    "consumerfinance.gov/ask-cfpb/what-happens-my-reverse-mortgage-when-i-die-en-2096/ (6 Dec 2026)"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/reverse-mortgage-parent-assisted-living-nursing-home.md"
+   },
+   "done_utc": "2026-12-06T13:15Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-677",
+   "task": "Live-page improvement (review pull request against main, under the live-page limits): on reverse-mortgage-parent-assisted-living-nursing-home, section 'If a spouse is still living at home', the list of what HUD's rules require of a non-borrowing spouse compresses the CFPB's first condition to 'married to the borrower when the loan documents were signed, and still married' and leaves out the CFPB's next sentence, which applies to both the newer and the older loans: a couple who were a same-sex couple and could not legally marry when the loan was made must show they were legally married to each other at the time of the borrower's death. Add that condition in the CFPB's own words (a quotation from ask-cfpb en-2096, read the same day), once, where it covers both lists. Change nothing else.",
+   "workstream": "search",
+   "source": "supervisor",
+   "key": "reverse-mortgage-same-sex-spouse-sentence",
+   "priority": 3,
+   "evidence": "6 Dec 2026, supervising session's review of package #209: consumerfinance.gov/ask-cfpb/what-happens-my-reverse-mortgage-when-i-die-en-2096/ (curl, 200) states the same-sex couple condition under both the 'on or after August 4, 2014' and the 'before August 4, 2014' lists; the guide's two lists omit it.",
+   "expected_tour_acquisition_value": "Accuracy for the readers it affects on a new guide aimed at families paying for a move with home equity; a complete answer is the reason to trust the page (indirect).",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review pull request against main with the sentence added as a found quotation, all suites pass; verified by an independent reader.",
+   "status": "done",
+   "found_utc": "2026-12-06T13:09Z",
+   "result": "Review PR #210 (claude/reverse-mortgage-same-sex-spouse, commit dc7e0d4, from main 593fb3c) adds one sentence to 'If a spouse is still living at home': the CFPB's same-sex couple condition, quoted from ask-cfpb en-2096 (read 6 Dec 2026), placed once after the older-loan list with 'Under both lists'. Nothing else changed; reviewed date was already 2026-12-06 so library date and sitemap unchanged. Checks: test.js 768/768; check-guides.js 6083/0; test_paying_nav 378/378; direct_inquiry_consistency 29/29; all tools/test_* pass; quotecheck 16/16 FOUND; check-mobile-nav not run here (needs browser). Independent reader (ACQ-678) verified. Enters the next daily package.",
+   "sources": [
+    "consumerfinance.gov/ask-cfpb/what-happens-my-reverse-mortgage-when-i-die-en-2096/ (6 Dec 2026)"
+   ],
+   "lesson": "When compressing an official list into bullets, carry every conditional sentence attached to an item.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "PR #210"
+   },
+   "done_utc": "2026-12-06T13:15Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -18036,7 +18075,7 @@
   "picked": "none; inspections I01, I07",
   "why": "Worked: inspections I01 (links after #199/#203/#205, clean) and I07 (Gmail clean, 0 tour requests); stopped: no-worthwhile-work; resume: monitor 14:30Z, ACQ-030/595/602/603 15:00Z"
  },
- "last_verified_action": "ACQ-676 done 2026-12-06T12:30Z: Package #209 opened (branch claude/package-20261206-c, head a79bb5cf, from main e76c4b0) holding #206, #207 and #208 at their verified heads. build-guides.py c…",
+ "last_verified_action": "ACQ-677 done 2026-12-06T13:15Z: Review PR #210 (claude/reverse-mortgage-same-sex-spouse, commit dc7e0d4, from main 593fb3c) adds one sentence to 'If a spouse is still living at home': the CFP…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -19009,8 +19048,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdEkujE3LgQgjb9eeu",
-   "utc": "2026-12-06T13:12Z",
-   "since_utc": "2026-12-06T13:12Z"
+   "utc": "2026-12-06T13:15Z",
+   "since_utc": "2026-12-06T13:12Z",
+   "productive_min": 3,
+   "deliverables": [
+    "verification:ops/reviews/live/reverse-mortgage-parent-assisted-living-nursing-home.md",
+    "pr:PR #210"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-06T02:30Z"
@@ -23746,9 +23790,10 @@
     "plan_cooldown_hours": 48,
     "open_prs": [
      207,
-     208
+     208,
+     210
     ],
-    "owner_open": 3,
+    "owner_open": 4,
     "cooldown_until_utc": "2026-12-07T08:58Z",
     "last_planned_utc": "2026-12-05T08:58Z",
     "last_plan_result": "5 Dec: no new Search Console read since 2 Dec (Make payload repeats read 2026-12-02T20:11Z, already recorded and planned 3 Dec). Rechecked candidates on main 209f38e: Medicare guide (1239 impr, 0 clicks) changed in 28 days and pending in package #188 (#189), element rule blocks; VA caregiver title …"
