@@ -8439,7 +8439,7 @@ GUIDES = [
         "slug": "illinois-memory-care-assisted-living",
         "bridge": ("Knowing what Illinois requires of a memory care setting is a "
                    "different question from knowing whether your parent needs one yet."),
-        "reviewed": "2026-12-03",
+        "reviewed": "2026-12-06",
         "listed": "2026-11-26",
         "title": "Memory Care in Illinois Assisted Living: What the State Requires",
         "h1": "What does Illinois require of memory care in an assisted living community?",
@@ -12136,7 +12136,9 @@ GUIDES = [
         "bridge": ("Working out who pays for memory care is a separate question from "
                    "whether your parent needs memory care, assisted living or "
                    "something else right now."),
-        "reviewed": "2026-12-01",
+        "reviewed": "2026-12-06",
+        # "listed" keeps the library date (owner rule of 4 Nov 2026).
+        "listed": "2026-12-01",
         "title": "How Do Families Pay for Memory Care in Illinois?",
         "h1": "How do families pay for memory care in Illinois?",
         "desc": ("What Medicare does not pay, where Illinois Medicaid can help "
@@ -12297,7 +12299,10 @@ GUIDES = [
                 "for people living with dementia, caregivers, families and the "
                 "public&rdquo;. Its Helpline page adds that the agents &ldquo;can also "
                 "help you register for free in-person and virtual Caregiver Support "
-                "Groups and Education Programs&rdquo;.</p>",
+                "Groups and Education Programs&rdquo;. Among the common topics the "
+                "page lists for callers are &ldquo;Housing options and moving loved "
+                "ones into residential care.&rdquo; and &ldquo;Respite care and "
+                "funding options.&rdquo;</p>",
                 "<p>If you are not sure memory care is the right level of care, the "
                 '<a href="/">free six-question assessment</a> on this site can help '
                 "you think it through. It asks for no name, no email and no phone "
