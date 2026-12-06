@@ -12784,7 +12784,11 @@ GUIDES = [
                 "County list, read on 6 December 2026, shows no Supportive Living "
                 "site in Evanston, Skokie, Wilmette, Niles, Morton Grove, "
                 "Lincolnwood, Glenview or Park Ridge, so a family here looking for "
-                "one will be looking further afield. "
+                "one will be looking further afield. The list also marks sites that "
+                "serve only some residents, with notes such as &ldquo;Serves "
+                "individuals with physical disabilities ages 22-64&rdquo; and "
+                "&ldquo;Dementia care setting that serves residents age 65+&rdquo;, so "
+                "read the note beside a site before you call it. "
                 '<a href="/guides/illinois-supportive-living-program/">The '
                 "Supportive Living Program guide</a> explains how the programme "
                 "works.</p>",
