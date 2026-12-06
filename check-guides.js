@@ -247,8 +247,14 @@ check("Evanston section: the example sits right after the starting-price paragra
   check("cost guide cites the example's own page " + u,
     (costPage.match(/<h2 class="res__h">Sources<\/h2>[\s\S]*?<\/ul>/) || [""])[0].indexOf('href="' + u + '"') !== -1);
 });
-check("only the cost guide names Trulee Evanston",
-  SLUGS.filter((s) => /trulee/i.test(page[s])).join(",") === "assisted-living-cost-illinois" &&
+/* 5 Dec 2026 (ESCG worker ACQ-444): the owner said yes on 5 Dec 2026 to
+   publishing the four licensed Evanston assisted living establishments from
+   IDPH's lookup, so the state's list page names Trulee Evanston as one row
+   of four. Still exactly these two guides, and never the guides index or
+   the home page. */
+check("only the cost guide and the state's licensed list name Trulee Evanston",
+  SLUGS.filter((s) => /trulee/i.test(page[s])).sort().join(",") ===
+    "assisted-living-cost-illinois,licensed-assisted-living-evanston-idph-list" &&
   !/trulee/i.test(indexPage) && !/trulee/i.test(read(path.join(DIST, "index.html"))));
 check("Evanston section: says no Evanston median is published",
   evLc.indexOf("no survey we know of publishes an assisted living median for evanston") !== -1);
