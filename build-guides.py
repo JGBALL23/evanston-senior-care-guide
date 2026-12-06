@@ -763,6 +763,13 @@ SRC = {
     # AgeOptions' own caregiver-training page (ACQ-513), read 2026-12-06.
     "ageoptions_trualta": ('AgeOptions — Trualta',
                            'https://www.ageoptions.org/resources/trualta/'),
+    # Progress Center for Independent Living, its own services (ACQ-516), read 2026-12-06.
+    "progresscil_home": ('Progress Center for Independent Living — home page',
+                         'https://progresscil.org/'),
+    "progresscil_services": ('Progress Center for Independent Living — Services and advocacy',
+                             'https://progresscil.org/services-and-advocacy/'),
+    "progresscil_faq": ('Progress Center for Independent Living — FAQ',
+                        'https://progresscil.org/faq/'),
     "evanston_dementia": ('City of Evanston — Dementia Friendly Evanston Resources',
                           'https://cityofevanston.org/departments/prcs/facilities/levy_senior_center/senior_services/dementia_friendly_evanston_resources.php'),
     # Respite care in Evanston, 2026-11-29.
@@ -10029,7 +10036,7 @@ GUIDES = [
         "slug": "evanston-who-to-call",
         "bridge": ("Knowing whom to call is not the same as knowing what kind "
                    "of help your parent needs."),
-        "reviewed": "2026-12-05",
+        "reviewed": "2026-12-06",
         "listed": "2026-11-29",
         "title": "Who to Call in Evanston When a Parent Needs Help",
         "h1": "Who to call in Evanston when an older parent needs help",
@@ -10054,7 +10061,8 @@ GUIDES = [
                    "and the others below are on a "
                    "<a href=\"/downloads/evanston-who-to-call.pdf\">one-page "
                    "printable sheet</a>."),
-        "sources": srcs("evanston_senior_services", "evanston_senior_resources",
+        "sources": srcs("progresscil_home", "progresscil_services", "progresscil_faq",
+                        "evanston_senior_services", "evanston_senior_resources",
                         "levy_center", "idoa_helpline", "idoa_ccp",
                         "idoa_aps_program", "idoa_abuse_reporting",
                         "evanston_ombudsman", "evanston_dementia",
@@ -10132,7 +10140,19 @@ GUIDES = [
                 "personal furnishings are exempt), have an assessed need for "
                 "long-term care, and apply for Medicaid and enroll if eligible. "
                 '<a href="/guides/illinois-community-care-program/">The Community '
-                "Care Program guide</a> covers the rest.</p>"
+                "Care Program guide</a> covers the rest.</p>",
+                "<p>If your parent has a disability and wants to stay at home, at "
+                "any age, Progress Center for Independent Living says it &ldquo;is the "
+                "Center for Independent Living that serves Suburban Cook "
+                "County&rdquo;. Its FAQ says independent living centers are &ldquo;run "
+                "by people with disabilities&rdquo; and that &ldquo;All Progress Center "
+                "services are free of charge.&rdquo; Its services include information "
+                "and referral, personal assistant referrals, help working out and "
+                "applying for benefits, help with housing, and Medicare counselling "
+                "through the Senior Health Insurance Program (SHIP). Its "
+                '<a href="https://progresscil.org/faq/">FAQ</a> lists how to '
+                "reach it, and its home page says &ldquo;Progress Center recommends "
+                "you call or email ahead of time to set up an appointment.&rdquo;</p>",
             ]),
             ("Meals, and snow on the sidewalk", [
                 "<p>The City&rsquo;s Senior Social Services page says: "
