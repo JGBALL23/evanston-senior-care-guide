@@ -8900,6 +8900,10 @@ GUIDES = [
                 "price for a caregiver&rsquo;s hours. Then ask each assisted living "
                 "community for its written fee schedule, so you can see what its "
                 "monthly rate covers.</p>",
+                "<p>To see what any of these would cost over several years at the "
+                "same Illinois medians, with the hours or days a week your parent "
+                "would need, use the <a href=\"/guides/senior-care-cost-calculator/\">"
+                "senior care cost calculator</a>.</p>",
             ]),
             ("What Medicare pays for at home, and what it does not", [
                 "<p>Medicare.gov says Original Medicare (Part A and Part B) covers "
