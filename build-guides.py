@@ -2054,7 +2054,7 @@ GUIDES = [
                    "nursing</strong> is licensed nursing care around the clock. "
                    "<strong>Short-term rehabilitation</strong> is therapy after a hospital "
                    "stay, measured in weeks, with going home as the goal."),
-        "sources": srcs("carescout", "msnf", "idph", "mirf"),
+        "sources": srcs("carescout", "msnf", "idph", "mirf", "idoa_ccp", "hfs_slp"),
         "body": [
             ("Assisted living", [
                 "<p>Hands-on help with the things that happen every day — bathing, "
@@ -2099,6 +2099,23 @@ GUIDES = [
                 "and the limits are set out in "
                 '<a href="/guides/does-medicare-pay-for-senior-care/">Does Medicare pay '
                 "for assisted living or nursing home care?</a></p>",
+            ]),
+            ("Two options beside these four", [
+                "<p>Two Illinois programmes sit beside these four levels. One is "
+                "paid help at home: the Illinois Department on "
+                "Aging&rsquo;s Community Care Program &ldquo;helps older adults who "
+                "might otherwise need nursing home care to remain in their homes by "
+                "providing in-home and community-based services.&rdquo; "
+                '<a href="/guides/illinois-community-care-program/">Can my parent get '
+                "paid help at home in Illinois?</a> explains who qualifies, and "
+                '<a href="/guides/home-care-or-assisted-living-illinois/">Home care or '
+                "assisted living in Illinois?</a> compares the two. The other is "
+                "Supportive Living: the Illinois Department of Healthcare and Family "
+                "Services (HFS) says Illinois developed it &ldquo;as an alternative to "
+                "nursing home care for low-income older persons and persons with "
+                "physical disabilities under Medicaid.&rdquo; "
+                '<a href="/guides/illinois-supportive-living-program/">The Supportive '
+                "Living Program guide</a> explains it.</p>",
             ]),
             ("How to tell which one applies", [
                 "<p>The honest answer is that it depends on specifics — what someone can "
