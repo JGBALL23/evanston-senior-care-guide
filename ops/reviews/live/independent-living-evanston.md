@@ -205,3 +205,13 @@ Reader: agent in cse_014eaiSe5sejLarbpSkUfxiS
 Quotations checked: 0. Claims scope-checked: 2. Scope defects: 0. Corrections required: 0.
 Corrections verified
 Reader: agent in cse_014eaiSe5sejLarbpSkUfxiS
+
+## Reader check 6 Dec 2026
+
+Independent reader, branch claude/link-lonely-parent at commit 3d2747b (one sentence added under "Who it tends to suit", identical in build-guides.py and _dist/guides/independent-living-evanston/index.html), cloned to /tmp/reader-independent-living-evanston (no file changed). quotecheck: 6 quotations, 5 FOUND, 0 NEAR MATCH, 1 NOT FOUND; 4 short terms not found; 10 cited pages, 0 unreadable. The NOT FOUND ("If the house will pay for the move") and the short terms ("why now", "10 best", "average", "Looking in Evanston") are the page's own headings or phrases, unchanged by this commit and cleared in earlier checks; the changed sentence holds no quotation, figure, deadline or eligibility rule, and adds no source line.
+
+- "If the honest answer is loneliness rather than the house, a move is one answer but not the only one: My parent lives alone and is lonely lists the Illinois help that can reach a parent at home first, from who to call to meals in company." Behind it: the linked guide on main, _dist/guides/parent-living-alone-lonely-illinois/index.html (live; H1 "My parent lives alone and is lonely: what help is there in Illinois?"), sections "Who to call first" (Senior HelpLine 1-800-252-8966; the local Area Agency on Aging, AgeOptions for suburban Cook County), "Tablets, video doorbells and other devices: Illinois Care Connections", "Meals in company, and meals at home" (congregate dining at "approximately 400 sites across the State") and "Staying at home, or a move" ("None of the programmes above asks a parent to move."). Same scope: Illinois, a parent still living at home, as the sentence says; the sentence states no age or eligibility rule, and the linked guide gives its own (60 and older for the HelpLine and Illinois Care Connections). Link text matches the target's title; link resolves on main. Right for the reader the section addresses.
+
+Quotations checked: 0. Claims scope-checked: 1. Scope defects: 0. Corrections required: 0.
+Reader: independent reader agent (cse_014eaiSf6abX4gLVhiGjwCBg)
+Corrections verified

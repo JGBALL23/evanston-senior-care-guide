@@ -50,19 +50,6 @@
    "note": "2026-11-28 ACQ-017: second baseline marker: the four guide links to /assisted-living-evanston/ went live 2026-11-28T21:30Z (main 86b8b6a). Make Search Console read of 25 Nov (period to 22 Nov) has no row for /assisted-living-evanston/ (0 impressions recorded)."
   },
   {
-   "id": "ACQ-030",
-   "priority": 2,
-   "status": "waiting_on_data",
-   "workstream": "search_acquisition",
-   "map_item": "S3",
-   "task": "Decide whether to propose a memory-care local page (or a memory-care cost section in guides/assisted-living-cost-illinois) to Joseph, using the per-page Search Console read of /assisted-living-evanston/.",
-   "evidence": "ACQ-019: autocomplete demand for 'memory care evanston il' and four North Shore towns; site has no memory-care page; directories own the results.",
-   "expected_tour_acquisition_value": "Medium if the local-page model indexes: memory-care searchers are at the move decision, and memory care is a tour-heavy decision.",
-   "executor": "this loop (proposal); Joseph (decision to build)",
-   "done_when": "If /assisted-living-evanston/ shows >=1 impression for a local query by its ~14-day mark, hand Joseph one yes/no proposal with the autocomplete evidence; if 0 impressions, record that indexing/authority is the bottleneck and keep S3 at watch.",
-   "not_before_utc": "2026-12-06T15:00Z"
-  },
-  {
    "id": "ACQ-043",
    "task": "Prepare a review pull request against main (claude/medicare-2027-figures) that moves the live Medicare figures to 2027 for 1 January 2027: Part A deductible $1,736 -> $1,776, SNF days 21-100 $217 -> $222 a day (80-day total recomputed from the source figure), Part B deductible $283 -> $292, with the year words changed. Touches the F block in build-guides.py, diagrams.py, index.html and assessment.js notes; run main's build and all checks; re-read medicare.gov costs and SNF pages first. ALSO in the same commit (added 3 Dec 2026, F189 quotation check): in does-medicare-pay-for-senior-care, the cost list line 'Days 1-20: $0 coinsurance each day ... “$0 coinsurance” is not “free”' puts quotation marks around '$0 coinsurance', which no cited page says (quotecheck 3 Dec: short term, only '0% coinsurance' on another page; medicare.gov SNF page reads 'Days 1–20: You pay $0 each day after you pay the $1,736 deductible'). Rewrite that line from the SNF page's own words, with quotation marks only around copied words. ALSO (added 3 Dec 2026, F305): rehab-hospital-or-nursing-home-rehab-medicare lists the 2026 inpatient rehabilitation facility amounts (days 61-90 $434 a day; days 91-150 $868 a day; deductible $1,736); Medicare.gov 'Inpatient rehabilitation care' (read 3 Dec 2026) already prints the 2027 amounts beside them: '$1,776 in 2027', '$444 in 2027', '$888 in 2027'. Move that guide's year and three figures in the same commit; grep main for 434 and 868 in other guides too.",
    "workstream": "technical",
@@ -731,12 +718,13 @@
    "effort": 1,
    "executor": "worker (research and preparation only)",
    "done_when": "review PR against main with the link, build and all suites pass; or dropped if the guide is not published",
-   "status": "waiting_on_data",
+   "status": "ready",
    "not_before_utc": "2026-12-06T15:00Z",
    "not_before": "the guide must be live on main first (enters the 5 Dec package at the earliest)",
    "score": 8.0,
    "priority": 2,
-   "found_utc": "2026-12-04T06:28Z"
+   "found_utc": "2026-12-04T06:28Z",
+   "recheck_note": "6 Dec 2026 14:50Z: condition met (pages live on main, HTTP 200; #168 and #180 merged 4 Dec; Search Console page read of 2 Dec holds /assisted-living-evanston/ and local queries)"
   },
   {
    "id": "ACQ-602",
@@ -754,10 +742,11 @@
    "expected_tour_acquisition_value": "Moves a family that starts from the house decision to the independent living page, the BUYER entry to the tour path.",
    "done_when": "review PR against main with the paragraph, build and all suites pass; or dropped if the guide is not published",
    "score": 6.0,
-   "status": "waiting_on_data",
+   "status": "ready",
    "found_utc": "2026-12-04T10:12Z",
    "not_before_utc": "2026-12-06T15:00Z",
-   "not_before": "package #168 must be merged and live on main first"
+   "not_before": "package #168 must be merged and live on main first",
+   "recheck_note": "6 Dec 2026 14:50Z: condition met (pages live on main, HTTP 200; #168 and #180 merged 4 Dec; Search Console page read of 2 Dec holds /assisted-living-evanston/ and local queries)"
   },
   {
    "id": "ACQ-603",
@@ -777,8 +766,9 @@
    "score": 6.0,
    "status": "waiting_on_data",
    "found_utc": "2026-12-04T10:12Z",
-   "not_before_utc": "2026-12-06T15:00Z",
-   "not_before": "package #168 must be merged and live on main first"
+   "not_before_utc": "2026-12-07T15:00Z",
+   "not_before": "package #168 must be merged and live on main first",
+   "recheck_note": "6 Dec 2026 (cse_014eaiSf6abX4gLVhiGjwCBg): NaCCRA post of 12 May 2025 now reads in raw HTML (curl 200): both sentences FOUND word for word ('What is the lifetime value of the contract?'; 'It’s not enough to have healthy-looking bank accounts.'), scope = a consulting actuary's advice to residents and those considering a life plan community, summarized by the residents' association. Stopped by the gate: naccra.com is in neither PRIMARY_HOSTS nor OWN_SERVICE_SOURCES of check-guides.js, and a worker may not widen that list; a residents' association summary is also not a primary source for a rule. Next try: an official Illinois basis for asking about actuarial soundness (210 ILCS 40/5 disclosure contents, or IDPH Life Care Program rules, 77 Ill. Adm. Code 395 or 396); ilga.gov answered 503 and ftp.ilga.gov did not connect on 6 Dec. If neither says anything on it, drop the change (done_when allows)."
   },
   {
    "id": "ACQ-609",
@@ -875,6 +865,36 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-05T05:13Z",
    "note": " | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG): 0 of 10 ready; routes checked today in ops/research/listings-2026-12-05.md. 211 Metro Chicago's free Resource Listing Application is the strongest form but its inclusion policy needs a public contact email on the site (none on main today); New Trier Township's Agency Resource Directory is 403 here (rules unreadable); EPL directory and the City's community-resources page are 404; Alzheimer's/AARP finder and BBB list providers or businesses only. Unblocks with a public contact address on the site (supervising session or Joseph) and the supervising session's browser for New Trier Township. | 5 Dec (supervising session, 10:05Z): New Trier Township's Agency Resource Directory read in a browser: 35 listings, all agencies (non-profits, schools, counselling and senior-service providers) chosen by the township, with no add-a-listing route on the page. Verdict: drop as a listing; its Senior Services category is a referrer list, not a form. 2-1-1 Metro Chicago is the one form left: the site gets its public contact line through the new site-fix task, and the application text is prepared there. This task is done when that application is submitted."
+  },
+  {
+   "id": "ACQ-680",
+   "task": "Verify the link sentence added to independent-living-evanston at 3d2747b on claude/link-lonely-parent",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:independent-living-evanston:3d2747b",
+   "priority": 1,
+   "evidence": "commit 3d2747b on claude/link-lonely-parent (ACQ-595)",
+   "expected_tour_acquisition_value": "quality gate before the link sentence reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-06T14:55Z"
+  },
+  {
+   "id": "ACQ-681",
+   "task": "Verify the link sentence added to selling-parents-house-illinois-medicaid at f109b07 on claude/link-selling-house-independent-living",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:selling-parents-house-illinois-medicaid:f109b07",
+   "priority": 1,
+   "evidence": "commit f109b07 on claude/link-selling-house-independent-living (ACQ-602)",
+   "expected_tour_acquisition_value": "quality gate before the link sentence reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-06T14:55Z"
   }
  ],
  "completed": [
@@ -18090,6 +18110,30 @@
    },
    "done_utc": "2026-12-06T14:47Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-030",
+   "priority": 2,
+   "status": "done",
+   "workstream": "search_acquisition",
+   "map_item": "S3",
+   "task": "Decide whether to propose a memory-care local page (or a memory-care cost section in guides/assisted-living-cost-illinois) to Joseph, using the per-page Search Console read of /assisted-living-evanston/.",
+   "evidence": "ACQ-019: autocomplete demand for 'memory care evanston il' and four North Shore towns; site has no memory-care page; directories own the results.",
+   "expected_tour_acquisition_value": "Medium if the local-page model indexes: memory-care searchers are at the move decision, and memory care is a tour-heavy decision.",
+   "executor": "this loop (proposal); Joseph (decision to build)",
+   "done_when": "If /assisted-living-evanston/ shows >=1 impression for a local query by its ~14-day mark, hand Joseph one yes/no proposal with the autocomplete evidence; if 0 impressions, record that indexing/authority is the bottleneck and keep S3 at watch.",
+   "not_before_utc": "2026-12-06T15:00Z",
+   "recheck_note": "6 Dec 2026 14:50Z: condition met (pages live on main, HTTP 200; #168 and #180 merged 4 Dec; Search Console page read of 2 Dec holds /assisted-living-evanston/ and local queries)",
+   "result": "Verdict: no proposal; S3 stays watch. Search Console read of 2 Dec 2026 (period 2-29 Nov, from Make, in cloud.json): /assisted-living-evanston/ has 10 impressions, 0 clicks, average position 51.0, so the local-page model does index; the one local query with impressions is 'assisted living cost evanston il' (14, position 74.2). No query containing 'memory care' (local or national) appears among the queries with 3 or more impressions, and the site already has two state-level memory-care guides live (illinois-memory-care-assisted-living, pay-for-memory-care-illinois). The only memory-care demand evidence is ACQ-019's autocomplete read, older than 14 days. Under the owner's RESULTS FIRST rule (5 Dec: a new guide needs a query with impressions or a question a family or partner asked) a local memory-care page does not qualify yet. Reopen when a Search Console read shows a memory-care query naming Evanston or a North Shore town, or a family or partner asks.",
+   "verdicts": "S3: WATCH (reopens on a memory-care query with impressions naming Evanston or a North Shore town).",
+   "sources": "ops/cloud.json scoreboard.search_console_pages and search_console_queries, read_utc 2026-12-02T20:11Z (Make, period 2026-11-02..2026-11-29); live site 6 Dec 2026: /guides/illinois-memory-care-assisted-living/ requested in Netlify log, 200.",
+   "lesson": "The local page indexes (position ~51) but local memory-care demand has not shown in Search Console; wait for the query, not autocomplete.",
+   "deliverable": {
+    "type": "verdict",
+    "ref": "S3"
+   },
+   "done_utc": "2026-12-06T14:56Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -18100,7 +18144,7 @@
   "picked": "none ready; I01 inspection after #209 recorded in ops/strategy/inspect-log.md",
   "why": "Worked: I01 outside-link inspection after #209 went live (12 of 12 clean, sitemap matches main); stopped: no-worthwhile-work; resume: monitor 14:30Z, ACQ-030/595/602/603 15:00Z"
  },
- "last_verified_action": "ACQ-679 done 2026-12-06T14:47Z: All 15 held emails rewritten in ops/proposals/pool-batch1-2026-12.md and pool-batch2-registries-2026-12.md after re-reading each organisation's own page on 6 D…",
+ "last_verified_action": "ACQ-030 done 2026-12-06T14:56Z: Verdict: no proposal; S3 stays watch. Search Console read of 2 Dec 2026 (period 2-29 Nov, from Make, in cloud.json): /assisted-living-evanston/ has 10 impressi…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -18308,8 +18352,8 @@
     "lane": "local_seo",
     "class": "demand evidence for local-intent searches the site has no page for (memory care, nursing or rehab, independent living, life plan or continuing care, senior living cost, each with Evanston or a North Shore town)",
     "status": "watch",
-    "note": "research only; building any new page is Joseph's decision (no new pages without demonstrated demand), so present the evidence as a proposal",
-    "checked_utc": "2026-11-22T17:48Z",
+    "note": "research only; building any new page is Joseph's decision (no new pages without demonstrated demand), so present the evidence as a proposal | 6 Dec 2026 (ACQ-030): /assisted-living-evanston/ 10 impressions pos 51 (GSC read 2 Dec); no memory-care query with impressions; reopen on a memory-care query naming Evanston or a North Shore town.",
+    "checked_utc": "2026-12-06T15:30Z",
     "verdict": "watch 22 Nov (ACQ-019): memory care demand confirmed (Evanston + Wilmette/Skokie/Glenview/Northbrook); nursing/rehab = facility navigation DROP; IL already covered; CCRC/cost no local demand; directory-owned results; ACQ-030 gated on ACQ-012/017 read"
    },
    {
@@ -19073,11 +19117,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf6abX4gLVhiGjwCBg",
-   "utc": "2026-12-06T14:47Z",
+   "utc": "2026-12-06T14:56Z",
    "since_utc": "2026-12-06T14:41Z",
    "productive_min": 5,
    "deliverables": [
-    "email_draft:ops/proposals/pool-batch1-2026-12.md, ops/proposals/pool-batch2-registries-2026-12.md, ops/growth.json"
+    "email_draft:ops/proposals/pool-batch1-2026-12.md, ops/proposals/pool-batch2-registries-2026-12.md, ops/growth.json",
+    "verdict:S3"
    ]
   },
   "monitor": {
@@ -23786,9 +23831,11 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
     "open_prs": [
-     210
+     210,
+     211,
+     212
     ],
-    "owner_open": 1,
+    "owner_open": 3,
     "cooldown_until_utc": "2026-12-07T08:58Z",
     "last_planned_utc": "2026-12-05T08:58Z",
     "last_plan_result": "5 Dec: no new Search Console read since 2 Dec (Make payload repeats read 2026-12-02T20:11Z, already recorded and planned 3 Dec). Rechecked candidates on main 209f38e: Medicare guide (1239 impr, 0 clicks) changed in 28 days and pending in package #188 (#189), element rule blocks; VA caregiver title …"
