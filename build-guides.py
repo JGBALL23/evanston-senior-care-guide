@@ -10115,7 +10115,8 @@ GUIDES = [
                 "applying for benefits, help with housing, and Medicare counselling "
                 "through the Senior Health Insurance Program (SHIP). Its "
                 '<a href="https://progresscil.org/faq/">FAQ</a> lists how to '
-                "reach it.</p>",
+                "reach it, and its home page says &ldquo;Progress Center recommends "
+                "you call or email ahead of time to set up an appointment.&rdquo;</p>",
             ]),
             ("Meals, and snow on the sidewalk", [
                 "<p>The City&rsquo;s Senior Social Services page says: "
