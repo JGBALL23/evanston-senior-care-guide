@@ -742,6 +742,9 @@ SRC = {
                                   'https://www.cityofevanston.org/departments/prcs/facilities/levy_senior_center/senior_resources.php'),
     "levy_center": ('City of Evanston — Levy Senior Center',
                     'https://www.cityofevanston.org/departments/prcs/facilities/levy_senior_center/index.php'),
+    # Alzheimer's Association 24/7 Helpline (help-support page only; ACQ-396), read 2026-12-06.
+    "alz_helpline": ("Alzheimer's Association — 24/7 Helpline",
+                     'https://www.alz.org/help-support/resources/helpline'),
     "evanston_dementia": ('City of Evanston — Dementia Friendly Evanston Resources',
                           'https://cityofevanston.org/departments/prcs/facilities/levy_senior_center/senior_services/dementia_friendly_evanston_resources.php'),
     # Respite care in Evanston, 2026-11-29.
@@ -8456,7 +8459,8 @@ GUIDES = [
                    "offering specialised dementia care must disclose information "
                    "about their program to the agency that licenses them. Those are "
                    "the facts you can check before a tour."),
-        "sources": srcs("idph_alz_plan", "idph_al_div", "evanston_dementia"),
+        "sources": srcs("idph_alz_plan", "idph_al_div", "evanston_dementia",
+                        "alz_helpline"),
         "body": [
             ("Who licenses memory care in Illinois assisted living", [
                 "<p>IDPH&rsquo;s Division of Assisted Living is "
@@ -8560,6 +8564,12 @@ GUIDES = [
                 "need a break while you look, "
                 '<a href="/guides/evanston-respite-care/">respite care in Evanston</a> '
                 "explains where to start, including adult day services.</p>",
+                "<p>For free help any time, the Alzheimer&rsquo;s Association says its "
+                "24/7 Helpline, 800.272.3900, &ldquo;is a free service offering support "
+                "for people living with dementia, caregivers, families and the "
+                "public&rdquo;. Its Helpline page adds that the agents &ldquo;can also "
+                "help you register for free in-person and virtual Caregiver Support "
+                "Groups and Education Programs&rdquo;.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>For how memory care differs from assisted living and skilled "
@@ -12147,7 +12157,7 @@ GUIDES = [
                    "a life insurance policy with long-term care or accelerated "
                    "benefits that can help."),
         "sources": srcs("medicare_ltc_cov", "idph_alz_plan", "hfs_slf",
-                        "hfs_ltc_clients", "va_aa", "idoi_ltc", "mhospice"),
+                        "hfs_ltc_clients", "va_aa", "idoi_ltc", "mhospice", "alz_helpline"),
         "body": [
             ("What Medicare does and does not pay", [
                 "<p>Medicare.gov describes long-term care, also called custodial "
@@ -12282,6 +12292,12 @@ GUIDES = [
                 '<a href="/guides/illinois-senior-health-insurance-program/">the guide '
                 "to Illinois&rsquo; Senior Health Insurance Program</a> explains how "
                 "to reach a counsellor.</p>",
+                "<p>For free help any time, the Alzheimer&rsquo;s Association says its "
+                "24/7 Helpline, 800.272.3900, &ldquo;is a free service offering support "
+                "for people living with dementia, caregivers, families and the "
+                "public&rdquo;. Its Helpline page adds that the agents &ldquo;can also "
+                "help you register for free in-person and virtual Caregiver Support "
+                "Groups and Education Programs&rdquo;.</p>",
                 "<p>If you are not sure memory care is the right level of care, the "
                 '<a href="/">free six-question assessment</a> on this site can help '
                 "you think it through. It asks for no name, no email and no phone "
