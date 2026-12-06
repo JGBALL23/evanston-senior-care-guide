@@ -227,10 +227,10 @@
    "executor": "worker (research and preparation only)",
    "done_when": "review PR against main open with the line on both guides, build and all suites pass, quotation checker FOUND on both slugs, verify-live task queued or finished by an independent reader, PR number in planner/lanes[id=search]/open_prs",
    "score": 6.0,
-   "status": "waiting_on_owner",
+   "status": "ready",
    "found_utc": "2026-12-01T19:43Z",
-   "note": "Blocked by the citation-host gate: alz.org is not an allowed host (check-guides.js PRIMARY_HOSTS; ROUTINE.md). Tried: illinois.gov sources for the Helpline (none found by search), City of Evanston Dementia Friendly page (allowed host; curl 403, fetch text has no Helpline sentence). Decision for the next package: may guides cite alz.org's Helpline page for the Helpline only (as irs.gov was opened for tax rules)? Yes = supervisor adds the host; then this task runs unchanged. Details: ops/proposals/L14-memory-care-helpline-line.md.",
-   "owner_question": "May guides cite alz.org's 24/7 Helpline page, for the Helpline only? Yes adds one allowed host and lets two memory care guides point families to the free Helpline and support groups; 1 minute."
+   "note": "YES, 6 Dec 2026, decided by the supervising session (not a question for the owner: it costs nothing; addendum 5). Gate changed by pull request #203, main 271f890: on illinois-memory-care-assisted-living and pay-for-memory-care-illinois only, a Sources block may cite pages under alz.org/help-support/ (check-guides.js OWN_SERVICE_SOURCES), for the 24/7 Helpline and its support groups only: never a statistic, a research claim or a statement about dementia from alz.org. Run the task as written in ops/proposals/L14-memory-care-helpline-line.md. Read the page the same day; the quotation checker must find every quotation. The supervising session reads the sentence at merge and holds it to that scope.",
+   "owner_question": null
   },
   {
    "id": "ACQ-411",
@@ -403,7 +403,7 @@
   },
   {
    "id": "ACQ-484",
-   "task": "Build a guide on drafts: our parent has a reverse mortgage and needs assisted living or a nursing home in Illinois: when the loan comes due (more than 12 consecutive months away in a care facility with no co-borrower at home), what a spouse who stays can do, the heirs' options, and who counsels for free; once guides may cite the federal pages that state the rule",
+   "task": "Build a guide as a review pull request against main (as the home-modifications guide was in #199; NOT on drafts, whose gate does not carry these hosts): our parent has a reverse mortgage and needs assisted living or a nursing home in Illinois: when the loan comes due (more than 12 consecutive months away in a care facility with no co-borrower at home), what a spouse who stays can do, the heirs' options, and who counsels for free. Cite the CFPB and HUD pages that state each rule, read the same day. Name no lender, product or counsellor other than the federal counselling route the pages give; say plainly it is not financial advice; link it from the paying guides where a family would look.",
    "workstream": "build",
    "lane": "build",
    "source": "plan",
@@ -415,12 +415,12 @@
    "confidence": 3,
    "effort": 3,
    "executor": "worker (research and preparation only)",
-   "done_when": "guide on drafts with every check passing, reviewed by an independent reader; or dropped if the host stays closed",
+   "done_when": "review pull request against main with the guide, build and all suites pass, the quotation checker finds every quotation, reviewed by an independent reader; or dropped if the federal pages do not state the rule",
    "score": 3.0,
-   "status": "waiting_on_owner",
+   "status": "ready",
    "found_utc": "2026-12-03T09:19Z",
-   "note": "Blocked by the citation-host gate: the reverse mortgage rule for a move to a care facility (12 consecutive months, eligible non-borrowing spouse, heirs) is written by HUD and the CFPB, neither an allowed host. Tried 3 Dec 2026: illinois.gov (IDFPR, no page states it), ilga.gov 765 ILCS 945 (disclosures and cooling-off only), Illinois Attorney General PDF (illinoisattorneygeneral.gov, not an allowed host either). Decision for the next package, can be joined with ACQ-396's alz.org question as one host decision.",
-   "owner_question": "May guides cite consumerfinance.gov and hud.gov for federal housing-loan rules only (as irs.gov for tax)? Yes lets the worker build a reverse-mortgage-and-a-move guide (Google suggests 4 such searches); 1 minute."
+   "note": "YES, 6 Dec 2026, decided by the supervising session (not a question for the owner: it costs nothing; addendum 5). Gate changed by pull request #203, main 271f890: consumerfinance.gov and hud.gov are primary sources on main (check-guides.js PRIMARY_HOSTS), for federal housing-loan rules only. Not opened on drafts, so build against main. illinoisattorneygeneral.gov stays closed. No figure without its page and the date read.",
+   "owner_question": null
   },
   {
    "id": "ACQ-492",
@@ -624,12 +624,12 @@
    "executor": "worker (research and preparation only)",
    "done_when": "the sentence is in a review PR with ageoptions.org cited and read the same day, build and suites pass; or dropped if the page no longer offers the program",
    "score": 3.0,
-   "status": "waiting_on_owner",
-   "priority": 2,
+   "status": "ready",
+   "priority": 3,
    "found_utc": "2026-12-03T19:17Z",
    "not_before_utc": null,
-   "note": "Blocked by the citation-host gate (checked 3 Dec 2026, cse_014eaiSdbX5hV6nhVdpEYTtT): ageoptions.org is not in check-guides.js PRIMARY_HOSTS (medicare.gov, cms.gov, illinois.gov, va.gov, assets.carescout.com, ilga.gov, cityofevanston.org, thehacc.org, irs.gov) nor in ROUTINE.md's list, so the sentence cannot be cited. Join the one host decision for the next package with ACQ-396 (alz.org) and ACQ-484 (HUD/CFPB): may live guides cite ageoptions.org for this one sentence? Yes = supervisor adds the host; then this task runs unchanged from current main.",
-   "waiting_for": "owner's yes or no on the citation host ageoptions.org"
+   "note": "YES, 6 Dec 2026, decided by the supervising session (not a question for the owner: it costs nothing; addendum 5). Gate changed by pull request #203, main 271f890: on illinois-family-caregiver-support-program only, a Sources block may cite pages on ageoptions.org (OWN_SERVICE_SOURCES), for AgeOptions' own programs only. ageoptions-caregivers.com is NOT opened as a source: give the sign-up address in the sentence only if the cited ageoptions.org page states it. Read the page the same day; the quotation checker must find every quotation. The supervising session reads the sentence at merge and holds it to that scope. After the merge: if this organisation has not been written to, add it to ops/research/named-organisations-2026-12.md and write its verification email (ACQ-657 pattern: the line as printed, is it right?); one email per organisation.",
+   "waiting_for": null
   },
   {
    "id": "ACQ-515",
@@ -667,12 +667,12 @@
    "executor": "worker (research and preparation only)",
    "done_when": "the line is in a review PR on evanston-who-to-call with progresscil.org cited and read the same day, the printable updated only if its test requires, build and suites pass; or dropped if the pages change",
    "score": 3.0,
-   "status": "waiting_on_owner",
-   "priority": 2,
+   "status": "ready",
+   "priority": 3,
    "found_utc": "2026-12-03T19:27Z",
    "not_before_utc": null,
-   "note": "Blocked by the citation-host gate (checked 3 Dec 2026, cse_014eaiSdbX5hV6nhVdpEYTtT): progresscil.org is not in check-guides.js PRIMARY_HOSTS (medicare.gov, cms.gov, illinois.gov, va.gov, assets.carescout.com, ilga.gov, cityofevanston.org, thehacc.org, irs.gov) nor in ROUTINE.md's list, so the sentence cannot be cited. Join the one host decision for the next package with ACQ-396 (alz.org) and ACQ-484 (HUD/CFPB): may live guides cite progresscil.org for this one sentence? Yes = supervisor adds the host; then this task runs unchanged from current main.",
-   "waiting_for": "owner's yes or no on the citation host progresscil.org"
+   "note": "YES, 6 Dec 2026, decided by the supervising session (not a question for the owner: it costs nothing; addendum 5). Gate changed by pull request #203, main 271f890: on evanston-who-to-call only, a Sources block may cite pages on progresscil.org (OWN_SERVICE_SOURCES), for Progress Center's own services only (what it offers, whom it serves, that it is free, how to reach it). Read the page the same day; the quotation checker must find every quotation. The supervising session reads the sentence at merge and holds it to that scope. After the merge: if this organisation has not been written to, add it to ops/research/named-organisations-2026-12.md and write its verification email (ACQ-657 pattern: the line as printed, is it right?); one email per organisation.",
+   "waiting_for": null
   },
   {
    "id": "ACQ-517",
@@ -689,12 +689,12 @@
    "executor": "worker (research and preparation only)",
    "done_when": "the sentence is in a review PR with both pages cited and read the same day, build and suites pass; or dropped under the allowed-host rule",
    "score": 2.0,
-   "status": "waiting_on_owner",
-   "priority": 2,
+   "status": "ready",
+   "priority": 3,
    "found_utc": "2026-12-03T19:34Z",
    "not_before_utc": null,
-   "note": "Blocked by the citation-host gate (checked 3 Dec 2026, cse_014eaiSdbX5hV6nhVdpEYTtT): ilhousingsearch.org is not in check-guides.js PRIMARY_HOSTS (medicare.gov, cms.gov, illinois.gov, va.gov, assets.carescout.com, ilga.gov, cityofevanston.org, thehacc.org, irs.gov) nor in ROUTINE.md's list, so the sentence cannot be cited. Join the one host decision for the next package with ACQ-396 (alz.org) and ACQ-484 (HUD/CFPB): may live guides cite ilhousingsearch.org for this one sentence? Yes = supervisor adds the host; then this task runs unchanged from current main.",
-   "waiting_for": "owner's yes or no on the citation host ilhousingsearch.org"
+   "note": "YES, 6 Dec 2026, decided by the supervising session (not a question for the owner: it costs nothing; addendum 5). Gate changed by pull request #203, main 271f890: on independent-living-evanston only, a Sources block may cite pages on ilhousingsearch.org (OWN_SERVICE_SOURCES), for what the locator is, who sponsors it as its About page states, and how to reach its call center. No listing, rent or vacancy from it. Read the page the same day; the quotation checker must find every quotation. The supervising session reads the sentence at merge and holds it to that scope.",
+   "waiting_for": null
   },
   {
    "id": "ACQ-520",
@@ -711,12 +711,12 @@
    "executor": "worker (research and preparation only)",
    "done_when": "the sentence is in a review PR with both pages cited and read the same day, build and suites pass; or dropped under the allowed-host rule",
    "score": 3.0,
-   "status": "waiting_on_owner",
-   "priority": 2,
+   "status": "ready",
+   "priority": 3,
    "found_utc": "2026-12-03T19:53Z",
    "not_before_utc": null,
-   "note": "Blocked by the citation-host gate (checked 3 Dec 2026, cse_014eaiSdbX5hV6nhVdpEYTtT): legalaidchicago.org is not in check-guides.js PRIMARY_HOSTS (medicare.gov, cms.gov, illinois.gov, va.gov, assets.carescout.com, ilga.gov, cityofevanston.org, thehacc.org, irs.gov) nor in ROUTINE.md's list, so the sentence cannot be cited. Join the one host decision for the next package with ACQ-396 (alz.org) and ACQ-484 (HUD/CFPB): may live guides cite legalaidchicago.org for this one sentence? Yes = supervisor adds the host; then this task runs unchanged from current main.",
-   "waiting_for": "owner's yes or no on the citation host legalaidchicago.org"
+   "note": "YES, 6 Dec 2026, decided by the supervising session (not a question for the owner: it costs nothing; addendum 5). Gate changed by pull request #203, main 271f890: on illinois-advance-directive-power-of-attorney only, a Sources block may cite pages on legalaidchicago.org (OWN_SERVICE_SOURCES), for whom Legal Aid Chicago serves and what it handles, as its own pages state: never a statement of law, never that a reader qualifies; an income limit only as the page gives it, with the date read. Read the page the same day; the quotation checker must find every quotation. The supervising session reads the sentence at merge and holds it to that scope. After the merge: if this organisation has not been written to, add it to ops/research/named-organisations-2026-12.md and write its verification email (ACQ-657 pattern: the line as printed, is it right?); one email per organisation.",
+   "waiting_for": null
   },
   {
    "id": "ACQ-522",
@@ -959,6 +959,36 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-05T05:13Z",
    "note": " | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG): 0 of 10 ready; routes checked today in ops/research/listings-2026-12-05.md. 211 Metro Chicago's free Resource Listing Application is the strongest form but its inclusion policy needs a public contact email on the site (none on main today); New Trier Township's Agency Resource Directory is 403 here (rules unreadable); EPL directory and the City's community-resources page are 404; Alzheimer's/AARP finder and BBB list providers or businesses only. Unblocks with a public contact address on the site (supervising session or Joseph) and the supervising session's browser for New Trier Township. | 5 Dec (supervising session, 10:05Z): New Trier Township's Agency Resource Directory read in a browser: 35 listings, all agencies (non-profits, schools, counselling and senior-service providers) chosen by the township, with no add-a-listing route on the page. Verdict: drop as a listing; its Senior Services category is a referrer list, not a form. 2-1-1 Metro Chicago is the one form left: the site gets its public contact line through the new site-fix task, and the application text is prepared there. This task is done when that application is submitted."
+  },
+  {
+   "id": "ACQ-669",
+   "task": "FORM MESSAGES. The pool count (ACQ-658, ACQ-659) found 51 organisations reachable only by a contact form. Write one message for each into ops/proposals/pool-forms-2026-12.md: tag fm-1208-NN, organisation, class, form_url, the fields the form requires (name, email, phone required or optional, subject, any drop-down choice to pick), whether a CAPTCHA or bot check shows (mark 'skip: captcha'), and the text: plain, under 900 characters, two sentences only that organisation could receive (a fact read on its own page that day), one link carrying ?ref=<tag>, the employment disclosure in one sentence, and the last line 'P.S. If you would rather I not write again, reply no.' A form that requires a phone number: mark 'skip: phone required' (the owner's number is never entered). Order: the classes closest to a family's decision first (elder law, care manager, home care, home health, senior move, financial), then the rest in the pool's order. Record them beside the email drafts in ops/growth.json with the route marked form if that file's checks allow it; otherwise the proposals file alone. The supervising session submits from the owner's Chrome, signed with the owner's name and the guide's address, inside the day's first-contact ceiling.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "supervisor",
+   "key": "pool-form-messages-2026-12",
+   "priority": 1,
+   "evidence": "6 Dec 2026, ops/research/pool-2026-12.md: 150 organisations, 51 form only; by email about 50 new ones are reachable and 42 are written. The classes closest to the decision are mostly form only (elder law 5 of 8, home care 11 of 13, financial 9 of 14), so the email batches lean to congregations, funeral homes and newsletters, the classes furthest from a family's decision. 48 emails sent since 17 Nov, no reply from a person.",
+   "expected_tour_acquisition_value": "The people who meet families at the decision (elder law, home care, home health, senior move) are reached at all: about 50 more first contacts in the classes most likely to pass the guide to a family choosing assisted living.",
+   "executor": "worker (research and preparation only); the supervising session submits",
+   "done_when": "Every form-only organisation has either a ready message with its form_url and required fields, or a named skip reason; the file says how many are ready.",
+   "status": "ready",
+   "found_utc": "2026-12-06T10:02Z"
+  },
+  {
+   "id": "ACQ-670",
+   "task": "POOL THIRD PASS, FROM REGISTRIES, CLOSEST TO THE DECISION FIRST. The first two passes found 1 care manager, 8 elder law offices, 13 home care agencies and 2 home health agencies; the registries hold more. Read in this order and add one row per organisation to ops/research/pool-2026-12.csv, naming the registry in the row: (1) the Aging Life Care Association's directory, for care managers serving the area below; (2) elder law: NAELA's and the Illinois State Bar Association's public listings for the towns below; (3) IDPH's licensed Home Services, Home Nursing, Home Health and Hospice agencies with an address in the area (the State's facility lookup or its published lists), then each agency's own site for a role or general address or a form; (4) NASMM's senior move manager directory; (5) adult day services on the Illinois Department on Aging's list; (6) township senior services (Evanston, Niles, New Trier, Northfield) and village-model or aging-in-place groups. Area: Evanston, Skokie, Wilmette, Kenilworth, Winnetka, Glencoe, Glenview, Northfield, Northbrook, Lincolnwood, Morton Grove, Niles, and Chicago's Rogers Park, Edgewater and West Ridge. Then write first contacts under the daily floor's rules (an email to a role or general address; a form message where there is only a form, in the format of the FORM MESSAGES task). Never copy a person's name from a registry, and never write to a named person's mailbox: describe it. Where curl is refused, use the browser-like fetch; where that is refused too, mark the row 'operator: browser' so the supervising session reads it. Leave a registry after two reads in a row add nothing reachable, and say so. Congregations, newsletters and civic bodies wait until these six are read.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "supervisor",
+   "key": "pool-third-pass-registries-2026-12",
+   "priority": 1,
+   "evidence": "6 Dec 2026, ops/research/pool-2026-12.md: found per class: care manager 1, elder law 8, home health 2, home care 13, senior move 9. ACQ-658's lesson pointed the next pass at congregations, civic bodies and newsletters, the classes furthest from a family's decision; the 42 new pool emails are mostly to congregations, funeral homes and newsletters. 48 emails sent since 17 Nov, no reply from a person.",
+   "expected_tour_acquisition_value": "First contacts reach the professionals a family asks where a parent should go (care managers, elder law, home care, hospice, move managers): the classes where one reply can become repeated referrals to the tour form.",
+   "executor": "worker (research and preparation only); the supervising session sends and submits",
+   "done_when": "Each of the six registries is either read, with its rows added and first contacts written, or named as blocked with the reason; pool-2026-12.md states the new count per class and how many first contacts are ready.",
+   "status": "ready",
+   "found_utc": "2026-12-06T10:02Z"
   }
  ],
  "completed": [
@@ -17839,7 +17869,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 6 Dec: merged by the supervising session at 2026-12-06T09:47Z (#199, main 168cba3) after its own review (comment on the pull request); the publish task puts it live at its next run. Nothing for you to do.",
+  "PACKAGE 6 Dec: merged by the supervising session at 2026-12-06T09:47Z (#199, main 168cba3) after its own review (comment on the pull request); the publish task puts it live at its next run. Also merged at 09:58Z: #203 (the source gate only, no page change; main 271f890), which answers the six citation-host questions; none of them was yours to answer. Nothing for you to do.",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec).",
   "FOR THE OPERATOR (nothing for you to do): an indexing request in Search Console for /assisted-living-evanston/ (live with #91 since 28 Nov 21:30Z). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (tested 1 Dec, ACQ-379; all 13 emails sent 18-25 Nov went out that way, 9 from the second identity): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link from growth.json or ops/proposals, then open the sent copy and confirm no google.com/url. The six follow-ups in ops/proposals are rewritten as corrected first emails. Post texts for 2-10 Dec are ready in growth.json. ilga.gov: no browser check needed any more: the /legislation/ilcs/documents/ addresses redirect to /Documents/ for a browser and 404 only for a bare agent (I01, 1 Dec); the one dead statute link is fixed in #133. NEW 4 Dec: (1) for each Facebook group post from now on, note the member count the group shows on its About tab on the day of posting (a number only) next to the post's tag, so results can be read per 1,000 members (ACQ-518). (2) For the supervising session: drafts' check-guides.js and ROUTINE.md allow fewer citation hosts than main (missing ilga.gov, cityofevanston.org, thehacc.org; re-checked 4 Dec), so the 6 AM drafts routine cannot cite statutes or City pages; sync them with main and move DEMAND.md's couple line to ## Done (that guide is live) (ACQ-525). (3) The last tour-request notification in Gmail is from 5 Nov; on 5 Dec it is 30 days old: the tour path rota (INSPECT.md) wants one marked end-to-end test allowed. (4) For the supervising session, 5 Dec: ACQ-444 (the neutral Evanston directory) has its data but was not built: drafts ROUTINE.md forbids naming individual communities and claims about Westminster Place, and the worker's limits forbid changing how Westminster Place is presented; a ROUTINE.md exception plus an addendum, or a build by the supervising session, unblocks it. (5) For the supervising session, 5 Dec: LISTINGS (ACQ-622) 0 of 10 ready (ops/research/listings-2026-12-05.md): 211 Metro Chicago's free listing form needs a public contact email on the site first; New Trier Township's directory needs a browser to read its rules."
@@ -23457,7 +23487,7 @@
    {
     "utc": "2026-12-03T23:55Z",
     "by": "supervisor",
-    "rule": "CUSTOMERS FIRST: THE DAILY FLOOR (owner, 5 Dec 2026: \"the top priority is to get customers, make actual movement\"; \"I did 200 outreaches a day\"; study rule in LEARN.md). Close no-worthwhile-work only when today's floor is met, or name what blocks each part: (1) ready tasks. (2) PARTNERS: write up to 50 new emails a day until 150 are ready. Each needs two sentences only that organisation could receive (no mail-merge: near-same emails are held, not sent) and ends \"P.S. If you would rather I not write again, reply no.\" VERIFY emails first. The supervising session sends 20 a weekday rising to 50, plus due follow-ups. Test cells of 10 per variant. (3) One local-search improvement. (4) One deep study block on the week's weakest number (now: replies from a person), ending in a changed email, offer or page that ships next batch. (5) INSPECT. Only the ACQ-444 list names communities. Gates stay.",
+    "rule": "CUSTOMERS FIRST: THE DAILY FLOOR (owner, 5 Dec 2026: \"the top priority is to get customers, make actual movement\"; \"I did 200 outreaches a day\"). Close no-worthwhile-work only when today's floor is met, or name what blocks each part: (1) ready tasks. (2) PARTNERS: write up to 50 new first contacts a day until 150 are ready: a role-address email, or a form message where there is only a form (supervisor submits). Each needs two sentences only that organisation could receive (no mail-merge) and ends \"P.S. If you would rather I not write again, reply no.\" Decision-closest classes first; grow the pool from registries. VERIFY first. Sends: 20 a weekday rising to 50; cells of 10. (3) One local-search improvement. (4) One study block (LEARN.md) on the week's weakest number (now: replies from a person), ending in a shipped change. (5) INSPECT. Only the ACQ-444 list names communities. Gates stay.",
     "revised_utc": "2026-12-06T01:28Z"
    },
    {
