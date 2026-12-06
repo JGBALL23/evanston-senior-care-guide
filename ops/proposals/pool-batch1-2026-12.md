@@ -715,3 +715,174 @@ Disclosure: I work at Westminster Place in Evanston. The guide is my own indepen
 Joseph Gonzales
 
 P.S. If you would rather I not write again, reply no.
+
+# Second pass (ACQ-659), same rules
+
+## 35. First Presbyterian Church of Evanston, Care and Support (variant B)
+
+- Send to: communications@firstpresevanston.org (role address on https://firstpresevanston.org/care-and-support/pastoral-care/, read 6 Dec 2026)
+- Tag: em-1208p35; not before 2026-12-08T14:00Z
+
+Subject: One question about a page for families
+
+Hello,
+
+Your Care and Support page offers trained members after every Sunday service to pray with anyone who asks. Many of those conversations follow a holiday visit, and our page on what to do after noticing changes in a parent is written for that week:
+
+https://evanstonseniorcareguide.com/guides/noticed-changes-in-parent-holiday-visit/?ref=em-1208p35
+
+Is there a question families bring you that it does not answer yet?
+
+Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+
+Joseph Gonzales
+
+P.S. If you would rather I not write again, reply no.
+
+## 36. St. Elisabeth's Episcopal Church, Pastoral Care (variant C)
+
+- Send to: office@steglencoe.org (general address on https://www.steglencoe.org/pastoral-care, read 6 Dec 2026)
+- Tag: em-1208p36; not before 2026-12-08T14:00Z
+
+Subject: A free page you are welcome to share
+
+Hello,
+
+Your priests and lay ministers visit people at home and in hospital in Glencoe. Our page on what to do when the hospital says a parent is ready to leave but cannot safely go home is written for the families they visit:
+
+https://evanstonseniorcareguide.com/guides/hospital-discharge-not-safe-to-go-home/?ref=em-1208p36
+
+If it helps, you are welcome to share it; nothing is asked in return.
+
+Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+
+Joseph Gonzales
+
+P.S. If you would rather I not write again, reply no.
+
+## 37. Church of St. Mary, Ministers of Care (variant A)
+
+- Send to: receptionist@churchofstmary.org (role address on https://www.churchofstmary.org/ministers-of-care, read 6 Dec 2026)
+- Tag: em-1208p37; not before 2026-12-08T14:00Z
+
+Subject: A free page for the families you see
+
+Hello,
+
+Your Ministers of Care take Communion to the sick and homebound in Lake Forest. Our page on what help there is in Illinois for a parent who lives alone is written for the families of the people they visit:
+
+https://evanstonseniorcareguide.com/guides/parent-living-alone-lonely-illinois/?ref=em-1208p37
+
+Would it be useful to the people you see?
+
+Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+
+Joseph Gonzales
+
+P.S. If you would rather I not write again, reply no.
+
+## 38. St. Luke's Episcopal Church (variant B)
+
+- Send to: office@stlukesevanston.org (general address on https://www.stlukesevanston.org/serve, read 6 Dec 2026)
+- Tag: em-1208p38; not before 2026-12-08T14:00Z
+
+Subject: One question about a page for families
+
+Hello,
+
+St. Luke's keeps a dedicated pastoral care line for parishioners in Evanston. Our page on whom to call in Evanston when an older parent needs help is a local list those callers' families can use:
+
+https://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=em-1208p38
+
+Is there a question families bring you that it does not answer yet?
+
+Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+
+Joseph Gonzales
+
+P.S. If you would rather I not write again, reply no.
+
+## 39. Beth Hillel Bnai Emunah (variant C)
+
+- Send to: info@bhbe.org (general address on https://www.bhbe.org/jewish-life/lifecycles/, read 6 Dec 2026)
+- Tag: em-1208p39; not before 2026-12-08T14:00Z
+
+Subject: A free page you are welcome to share
+
+Hello,
+
+Your Lifecycles page promises comfort and support to members in troubled times. For members caring for an ageing parent, our page on the difference between assisted living, memory care, skilled nursing and rehab answers the first questions:
+
+https://evanstonseniorcareguide.com/guides/levels-of-senior-care-explained/?ref=em-1208p39
+
+If it helps, you are welcome to share it; nothing is asked in return.
+
+Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+
+Joseph Gonzales
+
+P.S. If you would rather I not write again, reply no.
+
+## 40. Village of Winnetka (variant A)
+
+- Send to: contactus@winnetka.org (general address on https://www.villageofwinnetka.org/423/Blood-Pressure-Check, read 6 Dec 2026)
+- Tag: em-1208p40; not before 2026-12-08T14:00Z
+
+Subject: A free page for the families you see
+
+Hello,
+
+Winnetka's Fire Department runs a walk-in blood pressure check, and the Village sends an email newsletter. Our page on what Medicare pays for after a fall, and where to get help in Illinois, may suit a winter safety item:
+
+https://evanstonseniorcareguide.com/guides/parent-keeps-falling-at-home-illinois/?ref=em-1208p40
+
+Would it be useful to the people you see?
+
+Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+
+Joseph Gonzales
+
+P.S. If you would rather I not write again, reply no.
+
+## 41. Southeast Evanston Association (variant B)
+
+- Send to: info@southeastevanston.org (general address on https://www.southeastevanston.org/, read 6 Dec 2026)
+- Tag: em-1208p41; not before 2026-12-08T14:00Z
+
+Subject: One question about a page for families
+
+Hello,
+
+The Southeast Evanston Association aims to be a clearinghouse for information on community affairs. Our page on whom to call in Evanston when an older parent needs help is a free local list your members could use:
+
+https://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=em-1208p41
+
+Is there a question families bring you that it does not answer yet?
+
+Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+
+Joseph Gonzales
+
+P.S. If you would rather I not write again, reply no.
+
+## 42. Make It Better (Better Magazine and Make It Better Foundation) (variant C)
+
+- Send to: editorial@makeitbetter.com (role address on https://better.net/contact-us/, read 6 Dec 2026)
+- Tag: em-1208p42; not before 2026-12-08T14:00Z
+
+Subject: A free page you are welcome to share
+
+Hello,
+
+Make It Better invites North Shore content and sends the Better Letter. Our page on what to do after noticing changes in a parent during a holiday visit is free and local, and may suit a January item:
+
+https://evanstonseniorcareguide.com/guides/noticed-changes-in-parent-holiday-visit/?ref=em-1208p42
+
+If it helps, you are welcome to share it; nothing is asked in return.
+
+Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+
+Joseph Gonzales
+
+P.S. If you would rather I not write again, reply no.
+
