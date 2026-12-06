@@ -544,6 +544,8 @@ SRC = {
                                  'https://hfs.illinois.gov/info/fedresctr/faqshowwillfedchimpactmedicaid.html'),
     "hfs_mmai_end": ('Illinois HFS — Medicare Medicaid Alignment Initiative (MMAI) End Date',
                      'https://hfs.illinois.gov/medicalproviders/cc/mmai.html'),
+    "hfs_slp_locate": ('Illinois HFS — Supportive Living Program locations by county',
+                       'https://hfs.illinois.gov/medicalprograms/slf/locate.html'),
     "hfs_slp_cook": ('Illinois HFS — Cook County Supportive Living Program sites',
                      'https://hfs.illinois.gov/medicalprograms/slf/cook.html'),
     "hfs_slp_resident": ('Illinois HFS — Supportive Living Program resident fact sheet',
@@ -12865,7 +12867,7 @@ GUIDES = [
                    "settings are exempt from the law behind that process."),
         "sources": srcs("medicare_ltc_cov", "hfs_slp", "hfs_slf", "hfs_ltc_clients",
                         "idoa_state_federal_book", "idph_al_itr_form", "hfs_slp_complaint",
-                        "idoa_ombudsman"),
+                        "idoa_ombudsman", "hfs_slp_locate", "hfs_slp_cook"),
         "body": [
             ("Medicare and most health insurance will not step in", [
                 "<p>Families often hope that when savings run low, Medicare will "
@@ -12990,6 +12992,20 @@ GUIDES = [
                 "<li>How much notice do you give before a rate or care-level charge "
                 "goes up?</li>"
                 "</ul>",
+                "<p>You can check certification yourself. HFS lists Supportive "
+                "Living sites by county; its locations page says &ldquo;Select the "
+                "county below to view SLP Provider information&rdquo;. Its Cook "
+                "County list, read on 6 December 2026, shows no Supportive Living "
+                "site in Evanston, Skokie, Wilmette, Niles, Morton Grove, "
+                "Lincolnwood, Glenview or Park Ridge, so a family here looking for "
+                "one will be looking further afield. The list also marks sites that "
+                "serve only some residents, with notes such as &ldquo;Serves "
+                "individuals with physical disabilities ages 22-64&rdquo; and "
+                "&ldquo;Dementia care setting that serves residents age 65+&rdquo;, so "
+                "read the note beside a site before you call it. "
+                '<a href="/guides/illinois-supportive-living-program/">The '
+                "Supportive Living Program guide</a> explains how the programme "
+                "works.</p>",
                 "<p>For the full list of what a quote and contract should state, see "
                 '<a href="/guides/assisted-living-quote-checklist-illinois/">Is this '
                 "assisted living quote complete?</a></p>",
