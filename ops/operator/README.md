@@ -1,0 +1,36 @@
+# Operator kit (public-safe copy)
+
+What this is: the helper scripts and the recipes the operator passes of the Evanston Senior Care Guide automation need, copied here on 6 Dec 2026 so that a wiped workspace or a new supervising chat can pick the work up in minutes. The private notes (the owner's own words, the check log) are not here; they stay in the supervising chat.
+
+Who the operator is: one Claude chat (the supervising session named in ops/state.json, operator.designated). Only that one chat sends partner emails, submits contact forms, posts on Facebook, answers replies and merges packages. The worker (started by Make) prepares; it never sends.
+
+## The passes (Chicago time)
+
+| Pass | When | Recipe |
+|---|---|---|
+| Daily supervising check (digest, usage meter, review and merge of a cut package) | 3:40 AM daily | the scheduled task's own text |
+| Backup: did the daily check run? | 6:15 AM daily | the scheduled task's own text |
+| Post-publish pass (live check, package review if one is cut, Search Console indexing, listings) | 7:05 AM daily | the scheduled task's own text |
+| Partner email send, round 1 (rounds 2 and 3 on heavy days) | 8:30 AM weekdays | send-pass.txt |
+| Facebook morning pass (test post when one is due, scan of 11 groups, checks) | 9:10 AM daily | facebook-operator.md |
+| Contact-form pass | 10:15 AM weekdays | form-pass.txt |
+| Reply check (answer a person the same day) | 3:00 PM daily | the scheduled task's own text |
+| Facebook evening pass (scan, replies) | 7:30 PM daily | facebook-operator.md |
+
+Every pass writes the heartbeat at its end: ops/state.json last_run_utc. Make's scenario "ESCG Operator Watch" reads it every hour and emails the owner when it goes quiet in the daytime.
+
+## Files
+
+- fb_scan.js: the collector for the Facebook group scan (paste into the page, then run twice).
+- similarity_guard.py: holds emails in a batch that read too much alike (no mail-merge).
+- send-pass.txt: the weekday email send (order, rounds, one email per organisation, stop rules, the Gmail send recipe).
+- form-pass.txt: contact-form messages (what is filled, when a form is skipped).
+- tour-path-test.txt: the marked end-to-end test of the tour request path (due when the last test is older than 30 days).
+- facebook-operator.md: the Facebook rules (what is never done), the pass, the groups, the post templates, the test plan.
+
+## To restart after a loss
+
+1. Read ops/state.json (operator, next_actions, posts, actions, experiments) and ops/esc-tour-loop.json (owner_review_needed, controller/package, owner_decisions).
+2. Copy these files into the workspace.
+3. List the account's scheduled tasks: each pass's full text is stored there. A pass with no next run is scheduled again from its text.
+4. Rules that never bend: money is the only thing asked of the owner; nothing is sent through the Gmail connector (it rewrites links); one email per organisation, ever, plus one follow-up; no private messages on Facebook; no person's name or personal mailbox in this repository; the owner's phone number is never entered anywhere.
