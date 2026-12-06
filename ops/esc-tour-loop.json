@@ -17575,10 +17575,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-05T23:58Z",
+  "utc": "2026-12-06T01:52Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: sweep channel-yield +0 (Facebook stocked through 16 Dec; 2 shipped post texts corrected); stopped: no-worthwhile-work; resume: backlog discovery 00:35Z"
+  "picked": "ACQ-657 done, ACQ-658 done, ACQ-659 done",
+  "why": "Worked: 14 verification emails and 42 pool emails ready, pool of 150 counted; stopped: no-worthwhile-work; resume: monitor 02:58Z, package cut 05:00Z"
  },
  "last_verified_action": "ACQ-659 done 2026-12-06T01:51Z: Second pass of the pool: pool-2026-12.csv now holds 150 organisations (36 added: 11 congregations, 25 civic, newsletter, veterans and retiree bodies), read on …",
  "last_stop": {
@@ -18552,20 +18552,83 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSasnXyPbDVvesHxTFK",
-   "utc": "2026-12-06T01:51Z",
-   "since_utc": "2026-12-06T01:27Z",
-   "productive_min": 21,
-   "deliverables": [
-    "email_draft:ops/proposals/verify-named-orgs-2026-12.md",
-    "email_draft:ops/proposals/pool-batch1-2026-12.md",
-    "email_draft:ops/proposals/pool-batch1-2026-12.md"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-05T14:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSasnXyPbDVvesHxTFK",
+    "start_utc": "2026-12-06T01:27Z",
+    "end_utc": "2026-12-06T01:52Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: 14 verification emails and 42 pool emails ready, pool of 150 counted; stopped: no-worthwhile-work; resume: monitor 02:58Z, package cut 05:00Z",
+    "done": 3,
+    "changed": 6,
+    "tasks": "ACQ-657 done, ACQ-658 done, ACQ-659 done",
+    "next": "no",
+    "wake_minutes": 36,
+    "next_due_utc": "2026-12-06T02:58Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.7,
+    "budget_used_hours_7d": 11.8,
+    "productive_min": 24,
+    "deliverables": [
+     "email_draft:ops/proposals/verify-named-orgs-2026-12.md",
+     "email_draft:ops/proposals/pool-batch1-2026-12.md",
+     "email_draft:ops/proposals/pool-batch1-2026-12.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Ready tasks ACQ-657/658/659 done. Fallback: search (Make GSC read 2 Dec vs PR #198: 4 candidates, none passes), needs (query coverage: none uncovered), channels (form-only pool route: not worker work). Frontier not due; no project or project-discovery due; plan and sweeps not due; package window opens 05:00Z. Floor: (1) done; (2) 56 emails written, email-reachable pool exhausted; (3) local-search improvement blocked: local landing page changed 28 Nov and titles pending in #198 (28-day rule); (4) study: verification emails and three variant cells test the reply rate; (5) inspect is the supervising session's.",
+    "resume_when": "Monitor due 02:58Z; package cut 05:00Z; a reply from a person or a new Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 30,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 3,
+     "avenue_classes": [
+      "channels",
+      "needs",
+      "search"
+     ],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-06T01:52Z",
+      "run": "cse_014eaiSasnXyPbDVvesHxTFK",
+      "explorations": 3,
+      "avenue_classes": [
+       "channels",
+       "needs",
+       "search"
+      ],
+      "tasks_added": 0,
+      "skipped": null,
+      "rest_hours": 48
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSfD61StVmuzvgmEiS3",
     "start_utc": "2026-12-05T23:57Z",
@@ -23209,87 +23272,12 @@
      "learn: open questions until 6 are open (0 now), then study and apply"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSecNCawo7JZW1wzWAV",
-    "start_utc": "2026-12-04T06:29Z",
-    "end_utc": "2026-12-04T06:41Z",
-    "launch": "completion of cse_014eaiSbgrjukaSffrFNQw38",
-    "outcome": "Worked: page-ladder rungs from the 2 Dec read; six studies (Mom's Meals, Grant, Lifeline, Blank, Papa, Hormozi affiliates) gave 3 PJ08 email versions, an NSSC intake route, a CCU referrer class; stopped: no-worthwhile-work; resume: 08:18Z",
-    "done": 0,
-    "changed": 6,
-    "tasks": "none (sweep page-ladder +0; frontier F671-F676: 5 act, 1 watch)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-04T08:18Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 13.2,
-    "budget_used_hours_7d": 23.8,
-    "productive_min": 8,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "page-ladder sweep +0 (closest pages changed in 28 days or pending in #167/#168/#173/#176; FIDE, elder abuse, VA first screens already answer the query). Six study blocks F671-F676 answered by reader agents and recorded. INSPECT rota current. Projects, project discovery: not due until 15:00Z. 2027 figure refresh already queued (ACQ-043, ACQ-213). Planner lanes cooling until 08:18Z; sweeps draft-review 08:18Z, demand-questions 08:35Z.",
-    "resume_when": "2026-12-04T08:18Z planner cooldown and draft-review; 08:35Z demand-questions; 15:00Z ACQ-076, ACQ-514, project step; a merge of package #168; a reply or tour request",
-    "sweep_due_left": [],
-    "sessions_24h": 42,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 6,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-04T06:41Z",
-      "run": "cse_014eaiSecNCawo7JZW1wzWAV",
-      "explorations": 6,
-      "avenue_classes": [
-       "frontier"
-      ],
-      "tasks_added": 0,
-      "skipped": "previous session (06:28Z) ran needs, search, channels and frontier avenues; this session answered six frontier study questions",
-      "rest_hours": 12
-     }
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f674",
-      "frontier-f673",
-      "frontier-f676",
-      "frontier-f675",
-      "frontier-f672",
-      "frontier-f671"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "learn: open questions until 6 are open (0 now), then study and apply"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-05T23:58Z",
+   "written_utc": "2026-12-06T01:52Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-06T00:35Z",
-     "what": "backlog discovery"
-    },
     {
      "utc": "2026-12-06T02:58Z",
      "what": "monitor"
@@ -23309,6 +23297,10 @@
     {
      "utc": "2026-12-06T06:00Z",
      "what": "ACQ-498"
+    },
+    {
+     "utc": "2026-12-06T06:03Z",
+     "what": "sweep angle search-console"
     }
    ]
   },
@@ -24052,9 +24044,39 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 12,
    "exhausted_max_hours": 96,
-   "exhausted_until_utc": "2026-12-06T00:35Z",
-   "empty_streak": 2,
+   "exhausted_until_utc": "2026-12-08T01:52Z",
+   "empty_streak": 3,
    "log": [
+    {
+     "utc": "2026-12-06T01:52Z",
+     "run": "cse_014eaiSasnXyPbDVvesHxTFK",
+     "key": "channels-form-only-pool-route",
+     "avenue": "channels",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "After ACQ-658/659 (pool-2026-12.csv, 150 organisations read 6 Dec 2026): 41 decision-stage organisations near Evanston publish only a contact form (home care franchises, elder law and CPA firms, estate sale firms, libraries, a Stephen Ministry). Candidate: prepare form texts for them. Not added: the worker never submi…"
+    },
+    {
+     "utc": "2026-12-06T01:52Z",
+     "run": "cse_014eaiSasnXyPbDVvesHxTFK",
+     "key": "needs-gsc-1202-query-coverage",
+     "avenue": "needs",
+     "lane": null,
+     "candidates": 5,
+     "added": 0,
+     "result": "Every query with 3+ impressions in Make's 2 Dec read checked for a page that answers it (slugs and h1 on main 6 Dec 2026). Uncovered-looking ones: 'what is a uai screening' (17, position 10) is Virginia's Uniform Assessment Instrument, not an Illinois need (the preadmission-screening guide already ranks); 'eps reporti…"
+    },
+    {
+     "utc": "2026-12-06T01:52Z",
+     "run": "cse_014eaiSasnXyPbDVvesHxTFK",
+     "key": "search-gsc-1202-unaddressed-queries",
+     "avenue": "search",
+     "lane": null,
+     "candidates": 4,
+     "added": 0,
+     "result": "Make's Search Console read of 2 Dec (period 2 Nov-29 Nov, in the fire payload) against open PR #198 (titles of seven guides, Medicare guide title and first answer) and main's titles 6 Dec 2026. Candidates: (1) local query 'assisted living cost evanston il' (14 impressions, position 74; /assisted-living-evanston/ 10 at…"
+    },
     {
      "utc": "2026-12-05T02:52Z",
      "run": "cse_014eaiSeX8SbjCjtcFjsC4kX",
@@ -25670,53 +25692,22 @@
      "added": 0,
      "result": "Read 4 Dec 2026: admissions.northwestern.edu /visit/, /visit/visit-campus/, /faqs/visiting-campus/. Mechanisms: several ways in (online, ambassadors), interest-shaped tours with stated length, full logistics FAQ. Not applied: the tour section's logistics are Westminster Place's (no promises for it); the generic remote…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T10:36Z",
-     "run": "cse_014eaiSdeccYrbwzQERki5ME",
-     "key": "frontier-f791",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: cygresearch.com donor-centered philosophy page (three donor requirements), book page, two Burk's Blog donor-story posts. Gap: our Note 1b asked a referrer for more before reporting what its first help did. Applied: Note 1b in ops/proposals/thank-you-first-referrer.md now opens with the tag's count whe…",
-     "verdict": "act"
-    },
-    {
-     "utc": "2026-12-04T10:31Z",
-     "run": "cse_014eaiSdne45nSD6uQnwoEYS",
-     "key": "frontier-f790",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "Read 4 Dec 2026 (Gmail in:sent after 3 Dec): 13 threads, all from the 3 Dec 01:26Z and 15:03Z batches already inspected (F136, F343) plus internal self-addressed checks. No new send to inspect.",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T10:31Z",
-     "run": "cse_014eaiSdne45nSD6uQnwoEYS",
-     "key": "frontier-f789",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 0,
-     "added": 0,
-     "result": "Read 4 Dec 2026 (Gmail, read only): inbox newer_than:1d and the tour-inquiry search for 3 days. No tour request, no human reply, no bounce; one out-of-office already recorded on 3 Dec. Nothing to answer.",
-     "verdict": "drop"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after an empty conclusion discovery rests 12 hours, doubling to 96.",
    "last_conclusion": {
-    "utc": "2026-12-05T00:35Z",
-    "run": "cse_014eaiSbEXiH89oYhHDTjUPj",
-    "explorations": 6,
+    "utc": "2026-12-06T01:52Z",
+    "run": "cse_014eaiSasnXyPbDVvesHxTFK",
+    "explorations": 3,
     "avenue_classes": [
-     "frontier"
+     "channels",
+     "needs",
+     "search"
     ],
     "tasks_added": 0,
-    "skipped": "documented lack of applicable avenues: channels (PJ08 76 orgs, research of 3-4 Dec covers every referrer class), search (no read newer than 2 Dec, mined 2 and 4 Dec), needs and quality explored 4 Dec…",
-    "rest_hours": 24
+    "skipped": null,
+    "rest_hours": 48
    }
   },
   "package": {
@@ -44153,5 +44144,5 @@
    ]
   }
  },
- "next_discovery": "Backlog discovery comes due 6 Dec 00:35Z, monitor 02:58Z, the daily package cut 05:00Z, then ACQ-424/494/498 at 06:00Z. Facebook texts are ready through 16 Dec; no group post was recorded 4-5 Dec (operator). Waiting on Joseph: ACQ-396, 484, 513, 516, 517, 520."
+ "next_discovery": "Next due: monitor 02:58Z, daily package cut 05:00Z (contains nothing new from this session: no PRs opened), ACQ-424/494/498 at 06:00Z, search-console sweep 06:03Z. Ready for the supervising session: 14 verification emails (em-1207va..vn, send first Mon 7 Dec 14:30Z) and 42 pool emails (em-1208p01..p42, from Tue 8 Dec 14:00Z, variants A/B/C). For the operator: 41 form-only organisations in ops/research/pool-2026-12.csv if forms are to be worked."
 }
