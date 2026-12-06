@@ -1725,7 +1725,7 @@ GUIDES = [
                    "<strong>group care credit</strong> calculated from their own income, "
                    "and keeps a personal needs allowance of <strong>" + F["pna"] +
                    " a month</strong>."),
-        "sources": srcs("hfs_slf", "hfs_rb", "hfs_slp_admission_2026", "hfs_hcbs", "hfs_slp_rates", "hfs_slp_cook", "hfs_slp_resident", "idph_dementia_2025", "hfs_nemt", "mambulance"),
+        "sources": srcs("hfs_slf", "hfs_rb", "hfs_slp_admission_2026", "hfs_hcbs", "hfs_slp_rates", "hfs_slp_cook", "hfs_slp_resident", "idph_dementia_2025", "hfs_nemt", "mambulance", "mcompare_ma"),
         "body": [
             ("What it is, and what it is not", [
                 "<p>A Supportive Living facility is not the same thing as a private-pay "
@@ -1746,7 +1746,9 @@ GUIDES = [
                 "resident covered by Illinois Medicaid, HFS&rsquo;s page on "
                 "non-emergency medical transportation says &ldquo;Managed Care "
                 "customers should contact the phone number on the back of their "
-                "membership card to schedule transportation.&rdquo; Medicaid "
+                "membership card to schedule transportation.&rdquo; HFS says "
+                "&ldquo;Most Medicaid customers are required to enroll in a Managed "
+                "Care Organization (MCO).&rdquo; Medicaid "
                 "customers who are not enrolled in a managed care plan "
                 "(Fee-for-Service customers) &ldquo;should visit www.netspap.com or "
                 "call Transdev at 877-725-0569&rdquo;, and HFS adds that "
@@ -1754,15 +1756,24 @@ GUIDES = [
                 "list of providers to contact.&rdquo; If you do not know which "
                 "managed care plan your parent is in, HFS gives an automated line, "
                 "1-855-828-4995, where you key in the Medicaid Recipient "
-                "Identification Number (RIN). Medicare is narrower. Medicare.gov "
+                "Identification Number (RIN) or ask to be transferred to a live "
+                "agent; for other help it gives the email address "
+                "HFS.Transportation@illinois.gov. Original Medicare is narrower. "
+                "Medicare.gov&rsquo;s page on ambulance services under Part B "
                 "says that in some cases Medicare may pay &ldquo;for medically necessary, "
                 "non-emergency ambulance transportation if you have a written order "
                 "from your doctor or other health care provider that says the "
                 "ambulance transportation is medically necessary&rdquo;; its example "
                 "is someone with End-Stage Renal Disease (ESRD) travelling to and "
                 "from a dialysis facility. That page does not describe ordinary rides "
-                "to appointments as covered. Ask the facility what, if anything, it "
-                "arranges itself.</p>",
+                "to appointments as covered, and it does not say what Medicare "
+                "Advantage plans cover. Medicare.gov&rsquo;s comparison page says "
+                "&ldquo;Plans must cover all medically necessary services that "
+                "Original Medicare covers&rdquo; and &ldquo;Plans may also offer extra "
+                "benefits that Original Medicare doesn't cover&rdquo;, so if your "
+                "parent is in a Medicare Advantage plan, ask the plan whether it "
+                "covers rides to appointments. Ask the facility, too, what, if "
+                "anything, it arranges itself.</p>",
             ]),
             ("How the money actually works", [
                 "<p><strong>Expect two charges, not one.</strong> The first is room "
