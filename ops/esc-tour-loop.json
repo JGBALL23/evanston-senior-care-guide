@@ -568,28 +568,6 @@
    "note": "28-day rule: illinois-parent-refuses-to-move-guardianship published 25 Nov 2026; element eligible 23 Dec 2026."
   },
   {
-   "id": "ACQ-513",
-   "task": "Live-page improvement (review PR against main, one PR, under the live-page limits): on illinois-family-caregiver-support-program, in the part on caregiver training, add one sourced sentence: AgeOptions, the Area Agency on Aging for suburban Cook County, offers a free online caregiver-training platform (Trualta: short lessons on bathing and dressing, falls, hospital-to-home, dementia care; weekly live caregiver groups; sign-up at ageoptions-caregivers.com). Read ageoptions.org/resources/trualta/ the same day and cite it; say only what that page says; no claim about quality; if the page is gone, drop the task.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "frontier-F430-caregiver-training-portal",
-   "evidence": "Frontier F430, 3 Dec 2026: ageoptions.org/resources/trualta/ (curl, 200) says Trualta is free ('Sign up for free at ageoptions-caregivers.com'), lessons 'about 5 minutes', topics listed (bathing, toileting, dressing; hospital to home; falls; power of attorney; dementia types and behaviour changes), drop-in Care Companions groups; ageoptions-caregivers.com (Playwright, 200): 'Offered at no cost through local partnerships', 'AgeOptions is the Area Agency on Aging of suburban Cook County'. Live site (all 71 sitemap pages fetched 3 Dec 2026): 'caregiver training' appears only as a generic service of Caregiver Resource Centers; no page names a free online option a family can start tonight.",
-   "expected_tour_acquisition_value": "one concrete free thing a caregiver can start tonight on the guide most sent to caregivers' helpers; a reason to keep and pass on the page; indirect",
-   "impact": 1,
-   "confidence": 3,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "the sentence is in a review PR with ageoptions.org cited and read the same day, build and suites pass; or dropped if the page no longer offers the program",
-   "score": 3.0,
-   "status": "ready",
-   "priority": 3,
-   "found_utc": "2026-12-03T19:17Z",
-   "not_before_utc": null,
-   "note": "YES, 6 Dec 2026, decided by the supervising session (not a question for the owner: it costs nothing; addendum 5). Gate changed by pull request #203, main 271f890: on illinois-family-caregiver-support-program only, a Sources block may cite pages on ageoptions.org (OWN_SERVICE_SOURCES), for AgeOptions' own programs only. ageoptions-caregivers.com is NOT opened as a source: give the sign-up address in the sentence only if the cited ageoptions.org page states it. Read the page the same day; the quotation checker must find every quotation. The supervising session reads the sentence at merge and holds it to that scope. After the merge: if this organisation has not been written to, add it to ops/research/named-organisations-2026-12.md and write its verification email (ACQ-657 pattern: the line as printed, is it right?); one email per organisation.",
-   "waiting_for": null
-  },
-  {
    "id": "ACQ-515",
    "task": "Assessment progress cue (review PR against main, app.js only, under the home page's 28-day and 30-visitor rules; record the before-numbers first): today, after the visitor answers 'Who are we thinking about?', question one shows 'Question 1 of 6' and '0% complete' with an empty bar. Make the bar count that answered step honestly, e.g. the bar and percentage over 7 steps with 1 done ('Question 1 of 6' text unchanged, '14% complete'), so the visitor sees the assessment as begun, not as not-yet-started. No change to the questions, the result, the tour form, its consent or privacy text, or what is measured. Metric: the existing funnel beacons (assessment started vs result shown) for 28 days before vs 28 days after.",
    "workstream": "conversion",
@@ -609,28 +587,6 @@
    "found_utc": "2026-12-03T19:24Z",
    "not_before_utc": "2026-12-10T15:00Z",
    "note": "Assessment (app.js) change = conversion step: held until PJ05 shows 30 genuine visitors at the assessment step; any change to the assessment is named under Look at these before merging."
-  },
-  {
-   "id": "ACQ-516",
-   "task": "Live-page improvement (review PR against main, in the same PR as ACQ-510/511 or the next PR on that page, never stacked): on evanston-who-to-call, section 'Your parent needs help to keep living at home', add one line for a parent with a disability who wants to stay home: Progress Center for Independent Living, the Center for Independent Living for suburban Cook County, free, run by people with disabilities; information and referral, personal-assistant referrals, help applying for benefits, housing help, Medicare counseling (SHIP); 708-209-1500. Every fact read on progresscil.org (Services and advocacy, FAQ) the same day and cited; say only what those pages say.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "frontier-F438-who-to-call-progress-center",
-   "evidence": "Frontier F438, 3 Dec 2026: progresscil.org (curl): 'Progress Center is the Center for Independent Living that serves Suburban Cook County', 'one of 22 centers serving Illinois'; FAQ: 'open to people with any type of disability, and people with disabilities of all ages', 'All Progress Center services are free of charge', contact 708-209-1500; Services: Information and Referral, Personal Assistance referral, SHIP, Housing, Community Reintegration ('helps people leave institutions to live in the community of their choice'). None of the 71 live pages (sitemap fetched 3 Dec 2026) names Progress Center or any Center for Independent Living.",
-   "expected_tour_acquisition_value": "one more first question answered on the sheet outreach already sends, for families whose parent's new disability raises the stay-home question; a reason to keep and pass the sheet on",
-   "impact": 1,
-   "confidence": 3,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "the line is in a review PR on evanston-who-to-call with progresscil.org cited and read the same day, the printable updated only if its test requires, build and suites pass; or dropped if the pages change",
-   "score": 3.0,
-   "status": "ready",
-   "priority": 3,
-   "found_utc": "2026-12-03T19:27Z",
-   "not_before_utc": null,
-   "note": "YES, 6 Dec 2026, decided by the supervising session (not a question for the owner: it costs nothing; addendum 5). Gate changed by pull request #203, main 271f890: on evanston-who-to-call only, a Sources block may cite pages on progresscil.org (OWN_SERVICE_SOURCES), for Progress Center's own services only (what it offers, whom it serves, that it is free, how to reach it). Read the page the same day; the quotation checker must find every quotation. The supervising session reads the sentence at merge and holds it to that scope. After the merge: if this organisation has not been written to, add it to ops/research/named-organisations-2026-12.md and write its verification email (ACQ-657 pattern: the line as printed, is it right?); one email per organisation.",
-   "waiting_for": null
   },
   {
    "id": "ACQ-517",
@@ -919,19 +875,34 @@
    "note": " | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG): 0 of 10 ready; routes checked today in ops/research/listings-2026-12-05.md. 211 Metro Chicago's free Resource Listing Application is the strongest form but its inclusion policy needs a public contact email on the site (none on main today); New Trier Township's Agency Resource Directory is 403 here (rules unreadable); EPL directory and the City's community-resources page are 404; Alzheimer's/AARP finder and BBB list providers or businesses only. Unblocks with a public contact address on the site (supervising session or Joseph) and the supervising session's browser for New Trier Township. | 5 Dec (supervising session, 10:05Z): New Trier Township's Agency Resource Directory read in a browser: 35 listings, all agencies (non-profits, schools, counselling and senior-service providers) chosen by the township, with no add-a-listing route on the page. Verdict: drop as a listing; its Senior Services category is a referrer list, not a form. 2-1-1 Metro Chicago is the one form left: the site gets its public contact line through the new site-fix task, and the application text is prepared there. This task is done when that application is submitted."
   },
   {
-   "id": "ACQ-672",
-   "task": "Review reverse-mortgage-parent-assisted-living-nursing-home under the review rules",
+   "id": "ACQ-674",
+   "task": "Verify the sentences commit 1d6647d (PR #208) changed in evanston-who-to-call",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:evanston-who-to-call:1d6647d",
+   "priority": 1,
+   "evidence": "PR #208, branch claude/who-to-call-progress-center, commit 1d6647d",
+   "expected_tour_acquisition_value": "quality gate before the line reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added in ops/reviews/live/evanston-who-to-call.md",
+   "status": "ready",
+   "found_utc": "2026-12-06T10:46Z"
+  },
+  {
+   "id": "ACQ-675",
+   "task": "Verify the corrections to reverse-mortgage-parent-assisted-living-nursing-home (commit 6078b0b, PR #206)",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:reverse-mortgage-parent-assisted-living-nursing-home",
+   "key": "verify:reverse-mortgage-parent-assisted-living-nursing-home:6078b0b",
    "priority": 1,
-   "evidence": "PR #206, branch claude/reverse-mortgage-care-move, build commit 1c0d731",
+   "evidence": "PR #206, branch claude/reverse-mortgage-care-move, commit 6078b0b",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/reverse-mortgage-parent-assisted-living-nursing-home.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-06T10:36Z"
+   "found_utc": "2026-12-06T10:49Z"
   }
  ],
  "completed": [
@@ -17891,6 +17862,113 @@
     "ref": "#206"
    },
    "done_utc": "2026-12-06T10:36Z"
+  },
+  {
+   "id": "ACQ-513",
+   "task": "Live-page improvement (review PR against main, one PR, under the live-page limits): on illinois-family-caregiver-support-program, in the part on caregiver training, add one sourced sentence: AgeOptions, the Area Agency on Aging for suburban Cook County, offers a free online caregiver-training platform (Trualta: short lessons on bathing and dressing, falls, hospital-to-home, dementia care; weekly live caregiver groups; sign-up at ageoptions-caregivers.com). Read ageoptions.org/resources/trualta/ the same day and cite it; say only what that page says; no claim about quality; if the page is gone, drop the task.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-F430-caregiver-training-portal",
+   "evidence": "Frontier F430, 3 Dec 2026: ageoptions.org/resources/trualta/ (curl, 200) says Trualta is free ('Sign up for free at ageoptions-caregivers.com'), lessons 'about 5 minutes', topics listed (bathing, toileting, dressing; hospital to home; falls; power of attorney; dementia types and behaviour changes), drop-in Care Companions groups; ageoptions-caregivers.com (Playwright, 200): 'Offered at no cost through local partnerships', 'AgeOptions is the Area Agency on Aging of suburban Cook County'. Live site (all 71 sitemap pages fetched 3 Dec 2026): 'caregiver training' appears only as a generic service of Caregiver Resource Centers; no page names a free online option a family can start tonight.",
+   "expected_tour_acquisition_value": "one concrete free thing a caregiver can start tonight on the guide most sent to caregivers' helpers; a reason to keep and pass on the page; indirect",
+   "impact": 1,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "the sentence is in a review PR with ageoptions.org cited and read the same day, build and suites pass; or dropped if the page no longer offers the program",
+   "score": 3.0,
+   "status": "done",
+   "priority": 3,
+   "found_utc": "2026-12-03T19:17Z",
+   "not_before_utc": null,
+   "note": "YES, 6 Dec 2026, decided by the supervising session (not a question for the owner: it costs nothing; addendum 5). Gate changed by pull request #203, main 271f890: on illinois-family-caregiver-support-program only, a Sources block may cite pages on ageoptions.org (OWN_SERVICE_SOURCES), for AgeOptions' own programs only. ageoptions-caregivers.com is NOT opened as a source: give the sign-up address in the sentence only if the cited ageoptions.org page states it. Read the page the same day; the quotation checker must find every quotation. The supervising session reads the sentence at merge and holds it to that scope. After the merge: if this organisation has not been written to, add it to ops/research/named-organisations-2026-12.md and write its verification email (ACQ-657 pattern: the line as printed, is it right?); one email per organisation.",
+   "waiting_for": null,
+   "result": "Review PR #207 (claude/caregiver-training-trualta, dbcebdc): one paragraph on illinois-family-caregiver-support-program about AgeOptions' free Trualta caregiver training (short lessons; topics such as bathing, toileting and dressing, hospital to home, preventing falls; sign-up address), only what ageoptions.org/resources/trualta/ says (read 6 Dec 2026). The task's 'weekly live caregiver groups' is not on the page and was left out. reviewed 2026-12-06 (quotecheck 9/9 FOUND); listed kept. All suites pass. Verify task queued.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#207"
+   },
+   "done_utc": "2026-12-06T10:46Z"
+  },
+  {
+   "id": "ACQ-516",
+   "task": "Live-page improvement (review PR against main, in the same PR as ACQ-510/511 or the next PR on that page, never stacked): on evanston-who-to-call, section 'Your parent needs help to keep living at home', add one line for a parent with a disability who wants to stay home: Progress Center for Independent Living, the Center for Independent Living for suburban Cook County, free, run by people with disabilities; information and referral, personal-assistant referrals, help applying for benefits, housing help, Medicare counseling (SHIP); 708-209-1500. Every fact read on progresscil.org (Services and advocacy, FAQ) the same day and cited; say only what those pages say.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-F438-who-to-call-progress-center",
+   "evidence": "Frontier F438, 3 Dec 2026: progresscil.org (curl): 'Progress Center is the Center for Independent Living that serves Suburban Cook County', 'one of 22 centers serving Illinois'; FAQ: 'open to people with any type of disability, and people with disabilities of all ages', 'All Progress Center services are free of charge', contact 708-209-1500; Services: Information and Referral, Personal Assistance referral, SHIP, Housing, Community Reintegration ('helps people leave institutions to live in the community of their choice'). None of the 71 live pages (sitemap fetched 3 Dec 2026) names Progress Center or any Center for Independent Living.",
+   "expected_tour_acquisition_value": "one more first question answered on the sheet outreach already sends, for families whose parent's new disability raises the stay-home question; a reason to keep and pass the sheet on",
+   "impact": 1,
+   "confidence": 3,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "the line is in a review PR on evanston-who-to-call with progresscil.org cited and read the same day, the printable updated only if its test requires, build and suites pass; or dropped if the pages change",
+   "score": 3.0,
+   "status": "done",
+   "priority": 3,
+   "found_utc": "2026-12-03T19:27Z",
+   "not_before_utc": null,
+   "note": "YES, 6 Dec 2026, decided by the supervising session (not a question for the owner: it costs nothing; addendum 5). Gate changed by pull request #203, main 271f890: on evanston-who-to-call only, a Sources block may cite pages on progresscil.org (OWN_SERVICE_SOURCES), for Progress Center's own services only (what it offers, whom it serves, that it is free, how to reach it). Read the page the same day; the quotation checker must find every quotation. The supervising session reads the sentence at merge and holds it to that scope. After the merge: if this organisation has not been written to, add it to ops/research/named-organisations-2026-12.md and write its verification email (ACQ-657 pattern: the line as printed, is it right?); one email per organisation.",
+   "waiting_for": null,
+   "result": "Review PR #208 (claude/who-to-call-progress-center, 1d6647d): one paragraph on evanston-who-to-call for a parent with a disability, about Progress Center for Independent Living (CIL for suburban Cook County, run by people with disabilities, free; information and referral, personal assistants, benefits, housing, SHIP), sourced from progresscil.org home, services and FAQ, read 6 Dec 2026. The phone number is left out: test_who_to_call_pdf requires every page number on the one-page sheet, and an extra row ran to two pages (tried, reverted). reviewed 2026-12-06 (quotecheck 7/7 FOUND, 18 pages); all suites pass. Verify task queued.",
+   "lesson": "evanston-who-to-call is bound to its one-page PDF: a new phone number needs room on the sheet first.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#208"
+   },
+   "done_utc": "2026-12-06T10:46Z",
+   "minutes": 9
+  },
+  {
+   "id": "ACQ-672",
+   "task": "Review reverse-mortgage-parent-assisted-living-nursing-home under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:reverse-mortgage-parent-assisted-living-nursing-home",
+   "priority": 1,
+   "evidence": "PR #206, branch claude/reverse-mortgage-care-move, build commit 1c0d731",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/reverse-mortgage-parent-assisted-living-nursing-home.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-06T10:36Z",
+   "result": "Independent reader agent reviewed #206 at 1c0d731. 12 quotations, 30 claims scope-checked, 2 scope defects, 4 corrections required. Verdict: publish-ready after corrections. Packet at ops/reviews/reverse-mortgage-parent-assisted-living-nursing-home.md. All corrections and recommended additions B-E were applied in one commit on the PR branch. Addition A (24 CFR 206.125) was not applied because ecfr.gov is not an allowed host. Verify task queued.",
+   "verdicts": [
+    "publish-ready after corrections"
+   ],
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/reverse-mortgage-parent-assisted-living-nursing-home.md"
+   },
+   "done_utc": "2026-12-06T10:49Z"
+  },
+  {
+   "id": "ACQ-673",
+   "task": "Verify the sentences commit dbcebdc (PR #207) changed in illinois-family-caregiver-support-program",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-family-caregiver-support-program:dbcebdc",
+   "priority": 1,
+   "evidence": "PR #207, branch claude/caregiver-training-trualta, commit dbcebdc",
+   "expected_tour_acquisition_value": "quality gate before the line reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added in ops/reviews/live/illinois-family-caregiver-support-program.md",
+   "status": "done",
+   "found_utc": "2026-12-06T10:46Z",
+   "result": "Reader agent checked dbcebdc on illinois-family-caregiver-support-program (PR #207). Both quotations FOUND under 'Trualta'. The five-minute lessons, the topic list (from 'All Caregivers') and 'free' (from the sign-up site) all have the same scope. The reviewed date is supported: 9/9 quotations, plus $4.7 million, the 13 AAAs and the HelpLine number re-read today. Links OK. Corrections verified. Optional note (not a defect, not applied: the cited page doesn't state it): AgeOptions serves suburban Cook County.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "#207 dbcebdc"
+   },
+   "done_utc": "2026-12-06T10:49Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -17901,7 +17979,7 @@
   "picked": "none (plan:demand +0, angle:demand-questions +0)",
   "why": "Worked: demand plan pass and demand-questions sweep (+0; tour-checklist topic held for a GSC query or dated family question). stopped: no-worthwhile-work; resume: 14:30Z monitor, 15:00Z ACQ-030/595/602/603 and project step"
  },
- "last_verified_action": "ACQ-484 done 2026-12-06T10:36Z: Guide built as review PR #206 against main (branch claude/reverse-mortgage-care-move, commit 1c0d731): reverse-mortgage-parent-assisted-living-nursing-home. It…",
+ "last_verified_action": "ACQ-673 done 2026-12-06T10:49Z: Reader agent checked dbcebdc on illinois-family-caregiver-support-program (PR #207). Both quotations FOUND under 'Trualta'. The five-minute lessons, the topic …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -18874,20 +18952,20 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeCnNP3fRrQMf9NbQ5",
-   "utc": "2026-12-06T10:36Z",
+   "utc": "2026-12-06T10:49Z",
    "since_utc": "2026-12-06T10:12Z",
-   "productive_min": 5,
+   "productive_min": 17,
    "deliverables": [
     "email_draft:ops/proposals/pool-forms-2026-12.md",
     "pr:#204",
     "verification:#204 e42c3fe",
     "email_draft:ops/proposals/pool-batch2-registries-2026-12.md",
-    "guide:#206"
-   ],
-   "current": {
-    "what": "ACQ-672",
-    "since_utc": "2026-12-06T10:36Z"
-   }
+    "guide:#206",
+    "pr:#207",
+    "pr:#208",
+    "review_packet:ops/reviews/reverse-mortgage-parent-assisted-living-nursing-home.md",
+    "verification:#207 dbcebdc"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-06T02:30Z"
@@ -23648,9 +23726,11 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
     "open_prs": [
-     204
+     204,
+     207,
+     208
     ],
-    "owner_open": 1,
+    "owner_open": 3,
     "cooldown_until_utc": "2026-12-07T08:58Z",
     "last_planned_utc": "2026-12-05T08:58Z",
     "last_plan_result": "5 Dec: no new Search Console read since 2 Dec (Make payload repeats read 2026-12-02T20:11Z, already recorded and planned 3 Dec). Rechecked candidates on main 209f38e: Medicare guide (1239 impr, 0 clicks) changed in 28 days and pending in package #188 (#189), element rule blocks; VA caregiver title …"

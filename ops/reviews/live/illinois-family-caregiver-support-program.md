@@ -38,3 +38,18 @@ Corrections verified
 
 Reader: agent in cse_014eaiSan3kSKEb4rtUHknYk
 Corrections verified: 2026-11-26, agent in cse_014eaiSan3kSKEb4rtUHknYk (#89 e9d405f)
+
+## Reader check 2026-12-06
+
+Independent reader, branch claude/caregiver-training-trualta at dbcebdc (commit for ACQ-513). quotecheck: 9/9 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 4 cited pages, 0 unreadable. https://www.ageoptions.org/resources/trualta/, https://ageoptions-caregivers.com/ and the three ilaging.illinois.gov pages also fetched and read directly 2026-12-06. Links: the new source link resolves (200); every internal link on the page (/guides/, /guides/evanston-respite-care/, /guides/illinois-community-care-program/, /guides/illinois-hire-family-member-caregiver/, /guides/medicare-guide-model-dementia-care/, /sourcing/, /privacy.html, /) exists on main.
+
+- "For training you can do at home, AgeOptions offers Trualta, which its page describes as "an interactive eLearning platform to help manage care for aging adults at home."" Source: ageoptions.org/resources/trualta/, heading "Trualta": "Trualta is an interactive eLearning platform to help manage care for aging adults at home." Quotation exact. Person (family/informal caregiver), setting (care at home) match: "Trualta helps families and informal caregivers managing care at home". Same scope.
+- "The same page says the lessons are short, about five minutes each;" Source, heading "Trualta": "Even better, lessons are short (about 5 minutes), making it easy to fit them into a busy schedule." Same scope.
+- "lists topics such as help with bathing, toileting and dressing, the transition from hospital to home and preventing falls;" Source, heading "Trualta tailors benefits to caregiver needs: All Caregivers": "How to help with bathing, toileting, and dressing", "Strategies for the transition from hospital to home", "Safety measures for preventing falls". Listed for all caregivers, not a sub-group. Same scope.
+- "and says to "Sign up for free at ageoptions-caregivers.com."" Source, heading "Trualta": "Sign up for free at ageoptions-caregivers.com." Quotation exact; the signup site says "Offered at no cost through local partnerships". Cost (free) matches. Neither page states a residency or service-area limit, and the guide states none, so the claim is not widened. Same scope. (Note, not a defect: AgeOptions is the Area Agency on Aging for suburban Cook County, which takes in Evanston; on this Illinois-wide page a reader elsewhere in the state is not told that. The cited page does not say who may sign up, so the guide could add one plain sentence saying so. Optional, no bar.)
+- Sources list adds "AgeOptions — Trualta" (https://www.ageoptions.org/resources/trualta/). Resolves 200, the page quoted. Same.
+- "Every figure on this page was read from the source listed above on 6 December 2026." / "Last reviewed 6 December 2026." / dateModified 2026-12-06. All four cited pages read today: $4.7 million (program.html, "What is this program?"), "The 13 Area Agencies on Aging" (caregiver-links.html, "Area Agencies on Aging"), Senior HelpLine 1-800-252-8966 (711 TRS) (page header) still read as the guide gives them. Same.
+
+Corrections verified
+
+Reader: agent in cse_014eaiSeCnNP3fRrQMf9NbQ5
