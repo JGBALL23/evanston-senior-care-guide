@@ -17575,10 +17575,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-06T01:58Z",
+  "utc": "2026-12-06T02:30Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
   "picked": "none",
-  "why": "Worked: inspected the 6 partner emails sent 5 Dec and replies, all clean; stopped: no-worthwhile-work; resume: monitor 02:58Z, package cut 05:00Z"
+  "why": "Worked: monitor (site 4/4, 0 genuine visitors, 0 tour requests, 0 replies, no merges); stopped: no-worthwhile-work; resume: package cut 05:00Z"
  },
  "last_verified_action": "ACQ-659 done 2026-12-06T01:51Z: Second pass of the pool: pool-2026-12.csv now holds 150 organisations (36 added: 11 congregations, 25 civic, newsletter, veterans and retiree bodies), read on …",
  "last_stop": {
@@ -18552,14 +18552,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdvHw744VrD5KF8j6d",
-   "utc": "2026-12-06T02:30Z",
-   "since_utc": "2026-12-06T02:28Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-06T02:30Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdvHw744VrD5KF8j6d",
+    "start_utc": "2026-12-06T02:28Z",
+    "end_utc": "2026-12-06T02:30Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: monitor (site 4/4, 0 genuine visitors, 0 tour requests, 0 replies, no merges); stopped: no-worthwhile-work; resume: package cut 05:00Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 150,
+    "next_due_utc": "2026-12-06T05:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.8,
+    "budget_used_hours_7d": 11.5,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Monitor due within grace: done (site 4/4 200; Netlify 14:58Z-02:30Z: 0 genuine, 1 Toronto cloud-bot beacon, distributed scraper on VA caregiver and SHIP guides, em-1207g PDF fetched by mail scanner and own check; Gmail Tour Inquiry 3d 0, inbox automated only; #192-#196, #198 open and clean; GSC read of 2 Dec already recorded; operator last run 01:41Z). Queue 0 ready (rest waiting on owner or data, ACQ-424/494/498 at 06:00Z). Plan and sweeps not due (search-console 06:03Z, draft-review 06:57Z); frontier 0 open, not due; projects and project discovery none due; fallback resting to 8 Dec 01:52Z; package window opens 05:00Z. Owner decisions without applied text all carry the supervisor's effect…",
+    "resume_when": "Package cut 05:00Z; ACQ-424/494/498 at 06:00Z; a merge, a reply from a person, a tour request or a new Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 32,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdbpvp1Jdga3wUmxJ5",
     "start_utc": "2026-12-06T01:57Z",
@@ -23201,77 +23250,12 @@
      "backlog discovery"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScJBGZ5nqtEoFsLffB",
-    "start_utc": "2026-12-04T06:52Z",
-    "end_utc": "2026-12-04T07:03Z",
-    "launch": "completion of cse_014eaiSasC51P6gzsUWTDysD",
-    "outcome": "Worked: 6 studies (F683-F688) answered and applied: 3 new PJ08/press offers prepared, 6 ready emails sharpened; stopped: no-worthwhile-work; resume: planner and sweeps at 08:18Z",
-    "done": 0,
-    "changed": 8,
-    "tasks": "none (frontier F683 act, F684 watch, F685 act, F686 act, F687 act, F688 act)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-04T08:18Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 13.2,
-    "budget_used_hours_7d": 24.1,
-    "productive_min": 6,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Ready tasks: none. Package: cut today, no recut due. Monitor: last 03:41Z, not due. Plan and sweeps: cooling until 08:18Z (draft-review) and 08:35Z (demand-questions). Backlog fallback: resting until 18:41Z. Projects: none due (next step 15:00Z). Inspect rota: Gmail in:sent shows no send since the 3 Dec 15:05Z batch already inspected; no tour request in 3 days; replies inspected today (F579). Frontier: list refilled with F683-F688 and all six answered.",
-    "resume_when": "2026-12-04T08:18Z planner cooldown and draft-review sweep; also any new send, reply or Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 43,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 6,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f688",
-      "frontier-f685",
-      "frontier-f687",
-      "frontier-f684",
-      "frontier-f686",
-      "frontier-f683"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "learn: open questions until 6 are open (0 now), then study and apply"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-06T01:58Z",
+   "written_utc": "2026-12-06T02:30Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-06T02:58Z",
-     "what": "monitor"
-    },
     {
      "utc": "2026-12-06T05:00Z",
      "what": "daily package cut"
@@ -23291,6 +23275,10 @@
     {
      "utc": "2026-12-06T06:03Z",
      "what": "sweep angle search-console"
+    },
+    {
+     "utc": "2026-12-06T06:57Z",
+     "what": "sweep angle draft-review"
     }
    ]
   },
@@ -44134,5 +44122,5 @@
    ]
   }
  },
- "next_discovery": "Next due: monitor 02:58Z, daily package cut 05:00Z (contains nothing new from this session: no PRs opened), ACQ-424/494/498 at 06:00Z, search-console sweep 06:03Z. Ready for the supervising session: 14 verification emails (em-1207va..vn, send first Mon 7 Dec 14:30Z) and 42 pool emails (em-1208p01..p42, from Tue 8 Dec 14:00Z, variants A/B/C). For the operator: 41 form-only organisations in ops/research/pool-2026-12.csv if forms are to be worked."
+ "next_discovery": "Package cut due 05:00Z; ACQ-424, ACQ-494, ACQ-498 due 06:00Z; sweeps search-console 06:03Z and draft-review 06:57Z. Waiting on the supervising session: package merge of #192-#196, #198 and the 4 citation-host decisions (ACQ-513/516/517/520)."
 }
