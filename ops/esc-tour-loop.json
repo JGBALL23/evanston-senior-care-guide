@@ -268,7 +268,7 @@
    "effort": 1,
    "executor": "worker (research and preparation only)",
    "done_when": "the sentence is on the page (drafts commit re-ported, or review PR against main), build and every suite pass, quotations FOUND, reader check verified, recorded in ops/reviews/assisted-living-money-runs-out-illinois.md",
-   "status": "waiting_on_data",
+   "status": "ready",
    "not_before_utc": "2026-12-06T06:00Z",
    "note": "3 Dec 2026: moved to keep three live-page improvements per Chicago day (3 Dec: ACQ-417, 418, 419; 4 Dec also holds 420, 421).",
    "score": 8.0,
@@ -500,7 +500,7 @@
    "executor": "worker (research and preparation only)",
    "done_when": "review PR against main with the passage, build and all suites pass, quotation checker FOUND, reader verified, PR number in planner/lanes[id=search]/open_prs",
    "score": 8.0,
-   "status": "waiting_on_data",
+   "status": "ready",
    "priority": 2,
    "found_utc": "2026-12-03T10:24Z",
    "not_before_utc": "2026-12-06T06:00Z",
@@ -582,7 +582,7 @@
    "executor": "worker (research and preparation only)",
    "done_when": "review PR against main with the paragraph, build and suites pass, quotation checker FOUND, reader verified",
    "score": 8.0,
-   "status": "waiting_on_data",
+   "status": "ready",
    "priority": 2,
    "found_utc": "2026-12-03T10:32Z",
    "not_before_utc": "2026-12-06T06:00Z",
@@ -17592,6 +17592,134 @@
    },
    "done_utc": "2026-12-06T05:14Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-661",
+   "task": "Verify the addition to levels-of-senior-care-explained (claude/levels-home-and-slp d4c915c)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:levels-of-senior-care-explained:d4c915c",
+   "priority": 1,
+   "evidence": "commit d4c915c on claude/levels-home-and-slp (ACQ-498)",
+   "expected_tour_acquisition_value": "quality gate before the addition reaches families on the decision page",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-06T05:34Z",
+   "result": "Independent reader (agent in cse_014eaiSd29tRrEZAdBSZuA2E) checked d4c915c on claude/levels-home-and-slp: 3 quotations FOUND, 7 claims scope-checked, 0 scope defects, 0 corrections; 'Corrections verified'. It recommended two additions (CCP eligibility; SLP room and board), applied in 69586ba and sent to a second reader check.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/levels-of-senior-care-explained.md"
+   },
+   "done_utc": "2026-12-06T05:39Z",
+   "minutes": 6
+  },
+  {
+   "id": "ACQ-662",
+   "task": "Verify the sentences 69586ba changed in levels-of-senior-care-explained (claude/levels-home-and-slp)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:levels-of-senior-care-explained:69586ba",
+   "priority": 1,
+   "evidence": "commit 69586ba on claude/levels-home-and-slp (ACQ-498)",
+   "expected_tour_acquisition_value": "quality gate before the addition reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-06T05:39Z",
+   "result": "Reopened by the agent reader: asset limit wording and the 18 October figures footer; required corrections and two recommended additions applied together in 0d03b42, sent to one more reader check",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/"
+   },
+   "done_utc": "2026-12-06T05:47Z"
+  },
+  {
+   "id": "ACQ-663",
+   "task": "Verify the sentences 2ec24dc changed in illinois-supportive-living-program (claude/slp-medical-rides)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-supportive-living-program:2ec24dc",
+   "priority": 1,
+   "evidence": "commit 2ec24dc on claude/slp-medical-rides (ACQ-494)",
+   "expected_tour_acquisition_value": "quality gate before the addition reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-06T05:39Z",
+   "result": "Reopened by the agent reader: one scope defect (Medicare ambulance rule is Original Medicare Part B; Medicare Advantage not addressed). Correction and recommended additions 1-2 applied in 134be9b; additions 3-4 (Part B cost share, prior-authorization demonstration) not applied: figures and an ambulance-billing rule beyond what a family needs on this page. Sent to one more reader check",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/"
+   },
+   "done_utc": "2026-12-06T05:47Z",
+   "minutes": 7
+  },
+  {
+   "id": "ACQ-664",
+   "task": "Verify the sentences 0d03b42 changed in levels-of-senior-care-explained (claude/levels-home-and-slp)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:levels-of-senior-care-explained:0d03b42",
+   "priority": 1,
+   "evidence": "commit 0d03b42 on claude/levels-home-and-slp (ACQ-498)",
+   "expected_tour_acquisition_value": "quality gate before the addition reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-06T05:47Z",
+   "result": "Agent reader (cse_014eaiSd29tRrEZAdBSZuA2E) checked 0d03b42: 6 quotations FOUND, 5 claims scope-checked, 0 scope defects, 0 corrections; Corrections verified.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/levels-of-senior-care-explained.md"
+   },
+   "done_utc": "2026-12-06T05:49Z"
+  },
+  {
+   "id": "ACQ-665",
+   "task": "Verify the sentences 134be9b changed in illinois-supportive-living-program (claude/slp-medical-rides)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-supportive-living-program:134be9b",
+   "priority": 1,
+   "evidence": "commit 134be9b on claude/slp-medical-rides (ACQ-494)",
+   "expected_tour_acquisition_value": "quality gate before the addition reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-06T05:47Z",
+   "result": "Agent reader (cse_014eaiSd29tRrEZAdBSZuA2E) checked 134be9b: 15 quotations FOUND on the page, 7 claims scope-checked, 0 scope defects, 0 corrections; Corrections verified. Two recommendations (Part B 20% cost share, ambulance prior-authorization billing) left as recommendations: off this page's topic.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-supportive-living-program.md"
+   },
+   "done_utc": "2026-12-06T05:49Z"
+  },
+  {
+   "id": "ACQ-666",
+   "task": "Verify the sentences 2e377ad changed in assisted-living-money-runs-out-illinois (claude/money-runs-out-slp-list)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:assisted-living-money-runs-out-illinois:2e377ad",
+   "priority": 1,
+   "evidence": "commit 2e377ad on claude/money-runs-out-slp-list (ACQ-424)",
+   "expected_tour_acquisition_value": "quality gate before the addition reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-06T05:47Z",
+   "result": "Agent reader (cse_014eaiSd29tRrEZAdBSZuA2E) checked 2e377ad: 22 quotations FOUND, 10 cited pages readable; Cook list (45 operational sites) re-read 6 Dec: none in the eight towns; Corrections verified. Recommended addition R6 (the Cook list marks some sites as serving only 22-64 with physical disabilities, visual impairments, or dementia 65+) left as a recommendation for a later round.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/assisted-living-money-runs-out-illinois.md"
+   },
+   "done_utc": "2026-12-06T05:49Z"
   }
  ],
  "blocked": [],
@@ -17602,7 +17730,7 @@
   "picked": "ACQ-660 done",
   "why": "Worked: cut the 6 Dec package #199 (6 PRs, every suite passes); stopped: no-worthwhile-work; resume: ACQ-424/494/498 due 06:00Z"
  },
- "last_verified_action": "ACQ-660 done 2026-12-06T05:14Z: Cut the 6 Dec package: PR #199 (claude/package-20261206 from main 396d0e0, head 75cbe06) merges #195 (publish batch: home modifications + Evanston licensed lis…",
+ "last_verified_action": "ACQ-666 done 2026-12-06T05:49Z: Agent reader (cse_014eaiSd29tRrEZAdBSZuA2E) checked 2e377ad: 22 quotations FOUND, 10 cited pages readable; Cook list (45 operational sites) re-read 6 Dec: none…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -18575,8 +18703,21 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd29tRrEZAdBSZuA2E",
-   "utc": "2026-12-06T05:27Z",
-   "since_utc": "2026-12-06T05:27Z"
+   "utc": "2026-12-06T05:49Z",
+   "since_utc": "2026-12-06T05:27Z",
+   "productive_min": 13,
+   "deliverables": [
+    "verification:ops/reviews/live/levels-of-senior-care-explained.md",
+    "verification:ops/reviews/live/",
+    "verification:ops/reviews/live/",
+    "verification:ops/reviews/live/levels-of-senior-care-explained.md",
+    "verification:ops/reviews/live/illinois-supportive-living-program.md",
+    "verification:ops/reviews/assisted-living-money-runs-out-illinois.md"
+   ],
+   "current": {
+    "what": "ACQ-424",
+    "since_utc": "2026-12-06T05:47Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-06T02:30Z"
