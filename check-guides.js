@@ -566,8 +566,10 @@ check("IL guide: the visiting tour line carries the disclosure",
   /If one of those visits is to Westminster Place, where the person who runs this guide works/.test(ilFlat));
 /* Re-pinned 2026-12-07 (ESCG worker ACQ-705): D-009 kept Evanston in the
    title until queries were examined. The 2 Dec Search Console read showed the
-   page at position 5.0 for the local query, so the title now uses the searched
-   wording and still names Evanston. */
+   page once, at position 5.0, and no local query with 3 or more impressions,
+   so the new title is a 28-day test in the searched wording; it still names
+   Evanston. If impressions for the local query do not rise, the old title
+   and this pin come back. */
 check("IL guide: title names Evanston, IL in the searched wording (D-009, revisited 7 Dec 2026)",
   /<title>Independent Living in Evanston, IL: What It Is and What to Ask/.test(ilPage));
 ["nita.illinois.gov/riders/free-and-reduced-fare-programs",

@@ -3177,12 +3177,15 @@ GUIDES = [
         # two plain tour links, one under the short answer and one after the
         # visiting advice; the fork keeps the full explanation. No community
         # is named or ranked. Title and H1 unchanged (D-009).
-        # 2026-12-07 (ESCG worker ACQ-705, D-009 revisited on the 2 Dec Search
-        # Console read, where the page showed at position 5.0 for the local
-        # query): title, H1 and description in the searched wording
-        # (Evanston, IL), and the short answer says how it differs from
-        # assisted living and that the guide lists no communities (D-011),
-        # using only facts the page already sources. Tour links unchanged.
+        # 2026-12-07 (ESCG worker ACQ-705, D-009 revisited). The 2 Dec Search
+        # Console read (2 to 29 Nov) showed this page once, at position 5.0,
+        # and no local query with 3 or more impressions: thin evidence, so
+        # the change is a 28-day test (the old title returns if impressions
+        # for the local query do not rise). Title, H1 and description in the
+        # searched wording (Evanston, IL); the short answer says how it
+        # differs from assisted living and that the guide lists no
+        # communities (D-011), using only facts the page already sources.
+        # Tour links unchanged.
         "reviewed": "2026-11-06",
         "listed": "2026-10-26",
         "title": "Independent Living in Evanston, IL: What It Is and What to Ask",
@@ -3531,7 +3534,7 @@ GUIDES = [
                 "<li><strong>No list can be complete.</strong> This guide found no "
                 "state licence for independent living as such, so no state register "
                 "lists every community.</li></ul>",
-                "<p>Two kinds of local help are worth knowing about before a "
+                "<p>Three kinds of help are worth knowing about before a "
                 "move.</p>"
                 '<ul class="res__list">'
                 "<li><strong>Getting around without the car.</strong> Riders 65 or "
