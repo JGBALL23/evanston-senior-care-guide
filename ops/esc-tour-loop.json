@@ -19572,10 +19572,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-07T16:58Z",
+  "utc": "2026-12-07T18:13Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: I01 link inspection after deploy 3870a9f clean (8/8), tour check 0; stopped: no-worthwhile-work; resume: sweeps due 17:44Z"
+  "picked": "ACQ-721 done, ACQ-722 done, ACQ-723 done, ACQ-724 done (reopened, fixed), ACQ-725 done, ACQ-726 done, ACQ-731 done (was ACQ-727, renumbered), ACQ-727 done (supervisor), ACQ-729 done (supervisor), ACQ-732 done, ACQ-730 waiting_on_data",
+  "why": "Worked: palliative guide reviewed, corrected, verified, packaged (#227); house-sale CSRA fix verified and merged (#226); batch-1 verify alternates (7) and verify batch 2 (17 emails) prepared; stopped: no-worthwhile-work; resume: live-accuracy 18:47Z"
  },
  "last_verified_action": "ACQ-732 done 2026-12-07T18:13Z: Verdict: holds. The guide's sentence matches its cited source, HFS FAQ 'How will federal changes impact Medicaid' (hfs.illinois.gov/info/fedresctr/faqshowwillf…",
  "last_stop": {
@@ -20553,27 +20553,74 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeArnAeCVEWeXJdTm8",
-   "utc": "2026-12-07T18:13Z",
-   "since_utc": "2026-12-07T17:27Z",
-   "productive_min": 35,
-   "deliverables": [
-    "review_packet:ops/reviews/does-medicare-pay-for-palliative-care.md",
-    "pr:#226",
-    "verification:ops/reviews/live/selling-parents-house-illinois-medicaid.md",
-    "correction:drafts 783b83b",
-    "verification:ops/reviews/live/selling-parents-house-illinois-medicaid.md",
-    "verification:ops/reviews/does-medicare-pay-for-palliative-care.md",
-    "publish_pr:#227",
-    "email_draft:ops/proposals/pool-batch1-verify-frame-2026-12.md",
-    "email_draft:ops/proposals/verify-named-orgs-batch2-2026-12.md",
-    "verdict:illinois-fide-snp-explained"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-07T13:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeArnAeCVEWeXJdTm8",
+    "start_utc": "2026-12-07T17:27Z",
+    "end_utc": "2026-12-07T18:13Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: palliative guide reviewed, corrected, verified, packaged (#227); house-sale CSRA fix verified and merged (#226); batch-1 verify alternates (7) and verify batch 2 (17 emails) prepared; stopped: no-worthwhile-work; resume: live-accuracy 18:47Z",
+    "done": 10,
+    "changed": 20,
+    "tasks": "ACQ-721 done, ACQ-722 done, ACQ-723 done, ACQ-724 done (reopened, fixed), ACQ-725 done, ACQ-726 done, ACQ-731 done (was ACQ-727, renumbered), ACQ-727 done (supervisor), ACQ-729 done (supervisor), ACQ-732 done, ACQ-730 waiting_on_data",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-07T18:47Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.7,
+    "budget_used_hours_7d": 8.1,
+    "productive_min": 35,
+    "deliverables": [
+     "review_packet:ops/reviews/does-medicare-pay-for-palliative-care.md",
+     "pr:#226",
+     "verification:ops/reviews/live/selling-parents-house-illinois-medicaid.md",
+     "correction:drafts 783b83b",
+     "verification:ops/reviews/live/selling-parents-house-illinois-medicaid.md",
+     "verification:ops/reviews/does-medicare-pay-for-palliative-care.md",
+     "publish_pr:#227",
+     "email_draft:ops/proposals/pool-batch1-verify-frame-2026-12.md",
+     "email_draft:ops/proposals/verify-named-orgs-batch2-2026-12.md",
+     "verdict:illinois-fide-snp-explained"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "plan build +0 and publish +0 (then publish-ready +1); sweeps draft-review +1, freshness +1, asset-gaps +0, competitor-gaps +0 (top pages changed 28 Nov-7 Dec, unmeasured); two supervisor tasks (ACQ-727 batch-1 alternates and US spelling, ACQ-729 verify batch 2) worked in full; monitor not due (01:58Z); package cut done today (next 8 Dec 05:00Z); fallback resting until 8 Dec 01:52Z; frontier 0 open; no project due; partner pool over 150 ready; no study block this session (LEARN.md caps blocks at two a day; none found dated today, not checked further)",
+    "resume_when": "sweep angle live-accuracy due 2026-12-07T18:47Z; or the 8 Dec package cut at 05:00Z; or a reply to a verify email",
+    "sweep_due_left": [],
+    "sessions_24h": 34,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSb9ijp3FrZpnSbiv2z",
     "start_utc": "2026-12-07T16:57Z",
@@ -24719,85 +24766,35 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdDXW2rVKgRmt7jP2X",
-    "start_utc": "2026-12-05T06:42Z",
-    "end_utc": "2026-12-05T06:42Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: distribution planned +0 (post stock full through 16 Dec); stopped: no-worthwhile-work; resume: draft-review sweep 07:27Z",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 30,
-    "next_due_utc": "2026-12-05T07:27Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 9.2,
-    "budget_used_hours_7d": 15.8,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "distribution planned +0 (21 post texts ready, 14 banked, cap 7/7d); build, publish, demand, search, technical, conversion, partnerships cooling (publish to 07:34Z, demand to 08:26Z, search to 09:18Z, technical 17:38Z, build 18:06Z, conversion 6 Dec 06:59Z, partnerships 8 Dec); sweep none due (draft-review 07:27Z, demand-questions 08:10Z); frontier not due (149 answered in 24h, none open); projects none due; project discovery not due; fallback resting until 6 Dec 00:35Z; package cut done today; monitor next 14:43Z; Search Console read of 2 Dec already recorded; event waits checked (PR #183 still open; host questions with owner); partner email stock at 30 (ready_stock_hold)",
-    "resume_when": "sweep angle draft-review at 2026-12-05T07:27Z, then demand-questions 08:10Z, ACQ-600 11:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 56,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-07T16:58Z",
+   "written_utc": "2026-12-07T18:13Z",
    "eligible_now": 0,
    "next_due": [
     {
-     "utc": "2026-12-07T17:44Z",
-     "what": "sweep angle competitor-gaps"
+     "utc": "2026-12-07T18:47Z",
+     "what": "sweep angle live-accuracy"
     },
     {
-     "utc": "2026-12-07T17:45Z",
-     "what": "sweep angle freshness"
+     "utc": "2026-12-07T21:40Z",
+     "what": "SC6"
     },
     {
-     "utc": "2026-12-07T17:55Z",
-     "what": "planner cooldown ends"
+     "utc": "2026-12-07T23:57Z",
+     "what": "sweep angle channel-yield"
     },
     {
-     "utc": "2026-12-07T17:56Z",
-     "what": "sweep angle asset-gaps"
+     "utc": "2026-12-08T01:52Z",
+     "what": "backlog discovery"
     },
     {
-     "utc": "2026-12-07T17:56Z",
-     "what": "sweep angle draft-review"
+     "utc": "2026-12-08T01:58Z",
+     "what": "monitor"
     },
     {
-     "utc": "2026-12-07T17:56Z",
-     "what": "sweep angle publish-ready"
+     "utc": "2026-12-08T05:00Z",
+     "what": "sweep angle search-presence"
     }
    ]
   },
@@ -24834,7 +24831,7 @@
    "merged_utc": "2026-12-07T09:49Z",
    "merge_sha": "fb3fd3be0678dcfe2927fcfe07b9a963cd4b7dce"
   },
-  "next_discovery": "Sweep angles competitor-gaps and freshness come due 17:44Z, the planner cooldown ends 17:55Z, and asset-gaps, draft-review and publish-ready follow at 17:56Z; backlog fallback rests until 8 Dec 01:52Z; next daily package cut 8 Dec 05:00Z. Nothing waits on Joseph from this session.",
+  "next_discovery": "Sweep angle live-accuracy comes due 18:47Z, SC6 21:40Z, channel-yield 23:57Z; backlog fallback rests until 8 Dec 01:52Z; the 8 Dec package cut (05:00Z) takes #227 (palliative care publish batch); #226 is merged. The supervising session holds 7 batch-1 alternates (em-1209w01-w07) and 17 verify batch 2 emails (em-1209vaa-vaq) to send; em-1208p18 held (Dallas namesake).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -45717,5 +45714,5 @@
    ]
   }
  },
- "next_discovery": "Sweep angles (competitor-gaps, freshness, asset-gaps, draft-review, publish-ready) due from 17:44Z; planner cooldown ends 17:55Z. PR #225 (mercury correction, verified) waits for the supervising session merge and its reply to the agency."
+ "next_discovery": "Sweep angle live-accuracy comes due 18:47Z, SC6 21:40Z, channel-yield 23:57Z; backlog fallback rests until 8 Dec 01:52Z; the 8 Dec package cut (05:00Z) takes #227 (palliative care publish batch); #226 is merged. The supervising session holds 7 batch-1 alternates (em-1209w01-w07) and 17 verify batch 2 emails (em-1209vaa-vaq) to send; em-1208p18 held (Dallas namesake)."
 }
