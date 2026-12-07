@@ -19572,10 +19572,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-07T19:13Z",
+  "utc": "2026-12-07T20:13Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
   "picked": "none",
-  "why": "Worked: I01 link inspection after deploys 43bb9c5 and 3f9b145 clean (26/26), tour requests 0; stopped: no-worthwhile-work; resume: SC6 21:40Z"
+  "why": "Worked: inspected the 59 partner emails sent 7 Dec (0 redirect links, sender right), tour requests 0; MOW NEI re-route hit the same departed-staff mailbox; stopped: no-worthwhile-work; resume: SC6 21:40Z"
  },
  "last_verified_action": "ACQ-732 done 2026-12-07T18:13Z: Verdict: holds. The guide's sentence matches its cited source, HFS FAQ 'How will federal changes impact Medicaid' (hfs.illinois.gov/info/fedresctr/faqshowwillf…",
  "last_stop": {
@@ -20553,14 +20553,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdmpCQeeA9Hfzp3kTU",
-   "utc": "2026-12-07T20:13Z",
-   "since_utc": "2026-12-07T20:12Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-07T13:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdmpCQeeA9Hfzp3kTU",
+    "start_utc": "2026-12-07T20:12Z",
+    "end_utc": "2026-12-07T20:13Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: inspected the 59 partner emails sent 7 Dec (0 redirect links, sender right), tour requests 0; MOW NEI re-route hit the same departed-staff mailbox; stopped: no-worthwhile-work; resume: SC6 21:40Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-07T21:40Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.8,
+    "budget_used_hours_7d": 7.7,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready 0; monitor not due (last 13:58Z); payload Search Console read 2026-12-02T20:11Z already recorded; plan not due; sweeps none due (channel-yield 23:57Z, search-presence 8 Dec 05:00Z); backlog fallback resting to 8 Dec 01:52Z; frontier 0 open, not due; projects none due; project discovery not due; package cut done today (next 8 Dec 05:00Z); INSPECT rota: same-day sent-email inspection of today's 59 sends done (clean; MOW NEI weaker, recorded); I07 replies and tour requests 0 new; I01 already done after 3f9b145; other rows within interval",
+    "resume_when": "SC6 recheck 2026-12-07T21:40Z; channel-yield sweep 23:57Z; backlog discovery 8 Dec 01:52Z; package cut 8 Dec 05:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 35,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSf8WBAvYocTuKxnJPo",
     "start_utc": "2026-12-07T19:12Z",
@@ -24705,60 +24754,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScjuq7VuqRKyAjsvAR",
-    "start_utc": "2026-12-05T08:57Z",
-    "end_utc": "2026-12-05T08:58Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: search lane planned +0 (2 Dec Search Console read already mined 3 Dec); stopped: no-worthwhile-work; resume: ACQ-600 due 11:00Z or next Make Search Console read",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 92,
-    "next_due_utc": "2026-12-05T11:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 7.6,
-    "budget_used_hours_7d": 16.1,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "search lane planned: 0 passed (Medicare guide pending in #188, VA title re-measure ACQ-492 from 28 Dec, estate recovery no query evidence, AL Evanston cost already answered, elder abuse below min score); sweep none due; fallback resting until 6 Dec 00:35Z; frontier not due; projects none due; project discovery not due; package cut done today (#188); monitor next 14:43Z; inspect rota all within interval (I05/I06 3 Dec, I07 5 Dec); partners 30 ready emails (target met); event waits ACQ-396/484/513/516/517/520 on host decisions, ACQ-598 on PR #183 still open",
-    "resume_when": "ACQ-600 due 2026-12-05T11:00Z; monitor 14:43Z; a new Make Search Console read; PR #183 or package #188 merged",
-    "sweep_due_left": [],
-    "sessions_24h": 48,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-07T19:13Z",
+   "written_utc": "2026-12-07T20:13Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -24820,7 +24819,7 @@
    "merged_utc": "2026-12-07T09:49Z",
    "merge_sha": "fb3fd3be0678dcfe2927fcfe07b9a963cd4b7dce"
   },
-  "next_discovery": "SC6 comes due 21:40Z and the channel-yield sweep 23:57Z; backlog discovery rests until 8 Dec 01:52Z; the 8 Dec package cut (05:00Z) takes #227 (palliative care publish batch). Email-copy changes wait for the per-version reply read of Wed 9 Dec (ACQ-728).",
+  "next_discovery": "SC6 comes due 21:40Z and the channel-yield sweep 23:57Z; backlog discovery rests until 8 Dec 01:52Z; the 8 Dec package cut (05:00Z) takes #227 (palliative care publish batch) and the FOR THE OPERATOR note on the MOW NEI mailbox. Email-copy changes wait for the per-version reply read of Wed 9 Dec (ACQ-728).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
