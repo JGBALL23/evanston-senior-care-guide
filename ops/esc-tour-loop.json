@@ -115,7 +115,7 @@
   },
   {
    "id": "ACQ-213",
-   "task": "January 2027 figure refresh not covered by ACQ-043/076/201: (1) Supportive Living Program room and board, $874 single / $625.50 double 'effective 1 January 2026' (HFS provider notice prn251126a), stated on the live guide illinois-supportive-living-program, the home page and the hfs_room_board entry of build-guides.py; (2) the Extra Help cap 'no more than $12.65 for each covered drug' labelled 2026 on the live guide illinois-medicare-savings-program (medicare.gov/medicare-savings-programs). When HFS posts its 2027 SLP room-and-board notice and Medicare.gov shows the 2027 cap, prepare one small tested review pull request against main (claude/jan-2027-slp-msp-figures), or fold the changes into ACQ-043's PR if that one is still unopened; each figure with its source sentence in the PR body; keep library dates (listed).",
+   "task": "January 2027 figure refresh not covered by ACQ-043/076/201: (1) Supportive Living Program room and board, $874 single / $625.50 double 'effective 1 January 2026' (HFS provider notice prn251126a), stated on the live guide illinois-supportive-living-program, the home page and the hfs_room_board entry of build-guides.py; (2) the Extra Help cap 'no more than $12.65 for each covered drug' labelled 2026 on the live guide illinois-medicare-savings-program (medicare.gov/medicare-savings-programs). When HFS posts its 2027 SLP room-and-board notice and Medicare.gov shows the 2027 cap, prepare one small tested review pull request against main (claude/jan-2027-slp-msp-figures), or fold the changes into ACQ-043's PR if that one is still unopened; each figure with its source sentence in the PR body; keep library dates (listed). ALSO (added 7 Dec 2026, freshness sweep): selling-parents-house-illinois-medicaid states the 2026 Home Equity Limit of $752,000 from the Department on Aging's 2026 standards sheet (ilaging.illinois.gov medicaidincomeassetlimits.pdf); move it to the 2027 figure when that sheet (or an HFS notice) shows it, with its source sentence.",
    "workstream": "technical",
    "lane": "technical",
    "source": "plan",
@@ -696,42 +696,6 @@
    "status": "waiting_on_data",
    "not_before_utc": "2027-01-02T15:00Z",
    "found_utc": "2026-12-05T05:13Z"
-  },
-  {
-   "id": "ACQ-725",
-   "task": "Verify (round 2) the corrections to selling-parents-house-illinois-medicaid at 913f3b8 on claude/accuracy-20261207 (PR #226)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:selling-parents-house-illinois-medicaid:913f3b8",
-   "priority": 1,
-   "evidence": "commit 913f3b8 on claude/accuracy-20261207 (ACQ-722)",
-   "expected_tour_acquisition_value": "quality gate before the correction reaches families",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "impact": 3,
-   "confidence": 5,
-   "effort": 1,
-   "status": "ready",
-   "found_utc": "2026-12-07T17:40Z"
-  },
-  {
-   "id": "ACQ-726",
-   "task": "Verify the corrections to does-medicare-pay-for-palliative-care",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:does-medicare-pay-for-palliative-care:783b83b",
-   "priority": 1,
-   "evidence": "drafts 783b83b applies the packet's corrections and additions (ACQ-723).",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "status": "ready",
-   "found_utc": "2026-12-07T17:40Z"
   }
  ],
  "completed": [
@@ -19399,6 +19363,60 @@
     "ref": "drafts 783b83b"
    },
    "done_utc": "2026-12-07T17:40Z"
+  },
+  {
+   "id": "ACQ-725",
+   "task": "Verify (round 2) the corrections to selling-parents-house-illinois-medicaid at 913f3b8 on claude/accuracy-20261207 (PR #226)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:selling-parents-house-illinois-medicaid:913f3b8",
+   "priority": 1,
+   "evidence": "commit 913f3b8 on claude/accuracy-20261207 (ACQ-722)",
+   "expected_tour_acquisition_value": "quality gate before the correction reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-07T17:40Z",
+   "result": "Independent reader agent checked 913f3b8 on claude/accuracy-20261207 (PR #226): 31/31 quotations found; facility scope now matches HFS notice prn260122a; in-home silence and 'CSRA determination only occurs once' accurate. Corrections verified. PR #226 is ready for the next daily package.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/selling-parents-house-illinois-medicaid.md"
+   },
+   "done_utc": "2026-12-07T17:42Z"
+  },
+  {
+   "id": "ACQ-726",
+   "task": "Verify the corrections to does-medicare-pay-for-palliative-care",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:does-medicare-pay-for-palliative-care:783b83b",
+   "priority": 1,
+   "evidence": "drafts 783b83b applies the packet's corrections and additions (ACQ-723).",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-07T17:40Z",
+   "result": "Independent reader agent checked drafts 783b83b: C1-C9 and R1-R5 hold; the 3 quotations the checker could not decode were found word for word in Medicare.gov's collapsed sections; no open scope defect; all 6 sources HTTP 200. Corrections verified. Open recommended additions (non-blocking): R1 second sentence (Part B 20% for equipment), CCM eligibility (2+ chronic conditions).",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/does-medicare-pay-for-palliative-care.md"
+   },
+   "done_utc": "2026-12-07T17:43Z"
   }
  ],
  "blocked": [],
@@ -19409,7 +19427,7 @@
   "picked": "none",
   "why": "Worked: I01 link inspection after deploy 3870a9f clean (8/8), tour check 0; stopped: no-worthwhile-work; resume: sweeps due 17:44Z"
  },
- "last_verified_action": "ACQ-723 done 2026-12-07T17:40Z: Applied all 9 required corrections (C1-C9) and 5 recommended additions (R1-R5) from the reader packet in one drafts commit 783b83b; description scoped ('may co…",
+ "last_verified_action": "ACQ-726 done 2026-12-07T17:43Z: Independent reader agent checked drafts 783b83b: C1-C9 and R1-R5 hold; the 3 quotations the checker could not decode were found word for word in Medicare.gov's…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -20386,14 +20404,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeArnAeCVEWeXJdTm8",
-   "utc": "2026-12-07T17:40Z",
+   "utc": "2026-12-07T17:43Z",
    "since_utc": "2026-12-07T17:27Z",
-   "productive_min": 13,
+   "productive_min": 14,
    "deliverables": [
     "review_packet:ops/reviews/does-medicare-pay-for-palliative-care.md",
     "pr:#226",
     "verification:ops/reviews/live/selling-parents-house-illinois-medicaid.md",
-    "correction:drafts 783b83b"
+    "correction:drafts 783b83b",
+    "verification:ops/reviews/live/selling-parents-house-illinois-medicaid.md",
+    "verification:ops/reviews/does-medicare-pay-for-palliative-care.md"
    ]
   },
   "monitor": {
@@ -25149,9 +25169,9 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-12-07T05:56Z",
-    "next_check_utc": "2026-12-07T17:56Z",
-    "last_result": "7 Dec 2026: read the 2 Dec Make Search Console read (2-29 Nov), main and drafts slugs, DEMAND.md. Every query with impressions maps to a live guide; local queries (assisted living cost evanston il, 14 impressions) map to /assisted-living-evanston/ and assisted-living-cost-illinois; no uncovered dec…",
+    "last_checked_utc": "2026-12-07T17:41Z",
+    "next_check_utc": "2026-12-08T05:41Z",
+    "last_result": "7 Dec 2026 (second pass): no Search Console read newer than Make's of 2 Dec; main 80 slugs, drafts adds only does-medicare-pay-for-palliative-care (under correction and verification this session); DEMAND.md Open empty; the demand lane read fresh Google suggestions twice today (08:28Z, 08:48Z: memor…",
     "last_added": 0
    },
    {
@@ -25270,10 +25290,10 @@
     "evidence": "The ranking pages themselves, read in full; our pages on main.",
     "output": "Specific missing answers as one PR task per page, or demand topics; never copying anyone's text.",
     "why": "Closing real answer gaps is what lets a page outrank directories.",
-    "last_checked_utc": "2026-11-30T17:44Z",
-    "next_check_utc": "2026-12-07T17:44Z",
-    "last_result": "Read 30 Nov 2026: Search Console read of 25 Nov (Make) per page; web results for 'does medicare pay for home health aides' (Healthline, AARP, NerdWallet, Fortune, Center for Medicare Advocacy issue brief); Medicare.gov home health services and Fast appeals pages; our live medicare-home-health-care …",
-    "last_added": 1
+    "last_checked_utc": "2026-12-07T17:41Z",
+    "next_check_utc": "2026-12-14T17:41Z",
+    "last_result": "7 Dec 2026: candidates were the pages with the most Search Console impressions in Make's 2 Dec read (does-medicare-pay-for-senior-care 1239, va-caregiver-support-program 290, illinois-benefit-access-program 145, preadmission-screening 113, advance-directive 94) and /assisted-living-evanston/. git l…",
+    "last_added": 0
    },
    {
     "id": "freshness",
@@ -25337,6 +25357,8 @@
    }
   ],
   "sweep_log": [
+   "2026-12-07T17:41Z competitor-gaps +0: 7 Dec 2026: candidates were the pages with the most Search Console impressions in Make's 2 Dec read (does-medicare-pay-for-senior-care 1239, va-caregiver-suppo…",
+   "2026-12-07T17:41Z asset-gaps +0: 7 Dec 2026 (second pass): no Search Console read newer than Make's of 2 Dec; main 80 slugs, drafts adds only does-medicare-pay-for-palliative-care (under corre…",
    "2026-12-07T17:32Z freshness +1: 7 Dec 2026: dollar figures in the 16 guides published since the 30 Nov pass (main _dist), mapped to queued refreshes ACQ-043/076/201/213. New: selling-parents-…",
    "2026-12-07T17:28Z draft-review +1: 7 Dec 2026: drafts 3f6dfa7 holds one guide not on main, does-medicare-pay-for-palliative-care (6 AM routine, 12:15Z), with no packet in ops/reviews/; review ta…",
    "2026-12-07T08:28Z demand-questions +0: 7 Dec 2026: answered inside the demand plan pass of this session (same evidence); its two survivors are counted there (ACQ-695, ACQ-696).",
@@ -25394,9 +25416,7 @@
    "2026-12-02T05:00Z asset-gaps +0: Checked 2 Dec 2026: the Search Console read of 25 Nov (still the newest; every query with 3+ impressions maps to a live guide: Medicare/assisted living -> does…",
    "2026-12-02T05:00Z publish-ready +0: Read every packet in ops/reviews/ on 2 Dec 2026 against main's build-guides.py: every reviewed page is on main already (#135 merged with #129); nothing on draf…",
    "2026-12-02T00:03Z channel-yield +0: Read 2 Dec 2026: cloud.json scoreboard.daily 25 Nov-1 Dec and metrics.per_tag; growth.json ready. Facebook remains the only channel producing genuine visitors …",
-   "2026-12-01T20:40Z draft-review +0: Read 1 Dec 2026: drafts build-guides.py vs main: one drafts page not on main (illinois-hire-family-member-caregiver); its packet ops/reviews/illinois-hire-fami…",
-   "2026-12-01T17:03Z publish-ready +0: Checked 1 Dec 2026: slugs in build-guides.py on drafts (0b45fec, 57) against main (a376f81, 60), ops/reviews/ packets, and the 17 open pull requests. One draft…",
-   "2026-12-01T17:03Z asset-gaps +0: Checked 1 Dec 2026: the Search Console read of 25 Nov (every query with 3+ impressions already has a live guide, as the last sweep found; no newer read), slugs…"
+   "2026-12-01T20:40Z draft-review +0: Read 1 Dec 2026: drafts build-guides.py vs main: one drafts page not on main (illinois-hire-family-member-caregiver); its packet ops/reviews/illinois-hire-fami…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
