@@ -9,3 +9,13 @@ Corrections verified
 Reader: agent in cse_014eaiSf6abX4gLVhiGjwCBg
 Corrections verified: 2026-12-06, agent in cse_014eaiSf6abX4gLVhiGjwCBg
 Full packet with counts line and verdict for this page: ops/reviews/selling-parents-house-illinois-medicaid.md (drafts review, corrections verified 2026-12-03); this file holds live-page reader checks only.
+
+## Freshness check 2026-12-07 (cse_014eaiSeArnAeCVEWeXJdTm8, freshness sweep)
+
+| Guide's claim | Guide's scope | Source's scope (heading) | Result |
+|---|---|---|---|
+| "The Department on Aging's 2026 standards sheet lists the Spousal Impoverishment Resource Allowance for 2026 as $162,660" | Illinois, 2026, community spouse of a long-term care applicant | IDoA "2026 Illinois Medicaid Income Standards & Resource Limits" (Protection Against Spousal Impoverishment): $162,660.00. HFS Provider Notice 01/22/2026 (prn260122a): "The CSRA standard will change from $135,648.00 to $143,172.00." | CONFLICT: the Illinois Medicaid agency's own standard is $143,172, and the site's long-term care guide uses it |
+
+Required correction 1: give HFS's standard (F["csra_2026"], $143,172) with the HFS notice sentence, and name the Aging sheet's higher figure as such. Source sentence: "The CSRA standard will change from $135,648.00 to $143,172.00. This is the maximum amount of resources a resident may transfer to a community spouse or to another for the sole benefit of a community spouse."
+
+Corrections applied: claude/accuracy-20261207 7569f63, 2026-12-07, cse_014eaiSeArnAeCVEWeXJdTm8 (PR #226).
