@@ -737,6 +737,24 @@
    "done_when": "The baseline sentence stands beside PR #198's before-numbers; the demand sweep's record states the topic rule and its end condition; three local searches are named with today's first-page results and one live-page task is queued behind each.",
    "status": "ready",
    "found_utc": "2026-12-07T13:29Z"
+  },
+  {
+   "id": "ACQ-704",
+   "task": "REWRITE TWO FOLLOW-UPS THE SIMILARITY GUARD HELD (7 Dec, round 1): em-1207e (The Heartland Law Firm / ElderSmart, ops/proposals/followup-eldersmart-planner.md) reads 0.81 like em-1207p (Pestinger Law), and em-1207r (Residential Home Health, ops/proposals/followup-residential-home-health-planner.md) reads 0.74 like em-1207c (Center for Disability & Elder Law). em-1207p and em-1207c went out today; these two wait. Give each two sentences only that organisation could receive, from its own page read this session (what it offers, whom it serves, a page of theirs the planner fits), keep the planner link with its own ref tag, the question or 'No reply needed' arm it had (e keeps its question, r keeps 'No reply needed'), the disclosure, the name and the P.S. opt-out line. Run ops/operator/similarity_guard.py over the four together until it passes, and leave both ready for Tue 8 Dec 14:30 UTC. Each stays that organisation's one follow-up, a reply in its 3 Dec thread.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "supervisor",
+   "key": "rewrite-held-followups-2026-12-07",
+   "priority": 1,
+   "evidence": "7 Dec 2026 13:58 UTC: similarity_guard.py over round 1 held em-1207e (like em-1207p, ratio 0.81) and em-1207r (like em-1207c, ratio 0.74); threshold 0.72. Rule: every outreach email is written for one organisation; a near-same email is not sent.",
+   "expected_tour_acquisition_value": "Two referrers (an elder law firm and a home health agency) get their one follow-up as an email written for them, a day later, instead of a near-copy.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (text only); the supervising session sends",
+   "done_when": "Both proposal files hold the rewritten text, the guard passes the four follow-ups together, and both growth.json items are ready with not_before 2026-12-08T14:30Z.",
+   "status": "ready",
+   "found_utc": "2026-12-07T13:37Z"
   }
  ],
  "completed": [
