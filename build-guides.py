@@ -593,6 +593,11 @@ SRC = {
                          'https://ilaging.illinois.gov/protectionadvocacy/what-is-abuse-neglect-or-financial-exploitation.html'),
     "medicare_report_fraud": ('Medicare.gov — Reporting Medicare fraud & abuse',
                               'https://www.medicare.gov/basics/reporting-medicare-fraud-and-abuse'),
+    # Palliative care vs. hospice under Medicare, 2026-12-07 (ESCG worker, DEMAND.md Open item). Read 7 December 2026.
+    "cms_palliative_synthesis": ('CMS Innovation Center — Palliative Care: Synthesizing Evidence and Experience, 2012–2021',
+                                 'https://www.cms.gov/priorities/innovation/data-and-reports/2022/palliative-care-synthesis-2012-2021'),
+    "va_palliative": ('VA.gov — Palliative Care',
+                      'https://www.va.gov/geriatrics/pages/Palliative_Care.asp'),
 }
 
 
@@ -11436,6 +11441,133 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "does-medicare-pay-for-palliative-care",
+        "bridge": ("Palliative care answers how your parent is cared for through a "
+                   "serious illness right now, not whether where they live still "
+                   "fits that illness."),
+        "reviewed": "2026-12-07",
+        "title": "Does Medicare Pay for Palliative Care?",
+        "h1": "Does Medicare pay for palliative care?",
+        "desc": ("Medicare pays for palliative care through ordinary billing, not a "
+                 "separate benefit. How it differs from hospice, and what the VA "
+                 "offers a veteran."),
+        "intent": "coverage question",
+        "answer": ("<strong>Yes &mdash; through ordinary Medicare billing, not a "
+                   "separate programme to apply for.</strong> Medicare.gov names "
+                   "&ldquo;Medically necessary comfort care (palliative care) to "
+                   "help manage symptoms and improve your quality of life, even if "
+                   "you aren&rsquo;t terminally ill or your condition isn&rsquo;t "
+                   "expected to improve&rdquo; as a covered home health service, "
+                   "under Parts A and B. Outside home health, CMS states plainly: "
+                   "&ldquo;Currently, CMS covers palliative care by paying "
+                   "physicians and licensed practitioners on a fee-for-service "
+                   "basis&rdquo; &mdash; the same Part B visit and "
+                   "care-coordination billing "
+                   "that pays for any other doctor&rsquo;s appointment. A Medicare "
+                   "Advantage plan may add more as an optional supplemental "
+                   "benefit, but CMS says &ldquo;not all providers offer these "
+                   "programs&rdquo;, so ask the plan directly. None of this "
+                   "requires the six-month prognosis, or the giving up of "
+                   "curative treatment, that hospice requires."),
+        "sources": srcs("mhha", "cms_palliative_synthesis", "mhospice", "va_palliative"),
+        "body": [
+            ("What Medicare means by &ldquo;palliative care&rdquo;", [
+                "<p>There is no Medicare.gov page titled &ldquo;palliative care&rdquo; "
+                "the way there is for hospice. The clearest official description of "
+                "what it actually is comes from the CMS Innovation Center&rsquo;s own "
+                "review of its palliative care demonstration projects: &ldquo;Palliative "
+                "care focuses on the reduction of distressing symptoms such as pain and "
+                "dyspnea to improve the quality of life of persons with serious illness "
+                "and their unpaid caregivers.&rdquo; The same page adds that &ldquo;It "
+                "involves symptom management and care coordination whether or not the "
+                "beneficiary is receiving curative treatment or hospice care.&rdquo;</p>",
+                "<p>That last point is the one families most often get backwards. "
+                "Palliative care is not a waiting room before hospice, and it is not "
+                "only for a terminal diagnosis. It can start at diagnosis of a serious "
+                "illness and run alongside treatment meant to cure or control it.</p>",
+            ]),
+            ("How it differs from hospice", [
+                "<p>CMS draws the line directly: &ldquo;the Medicare hospice benefit "
+                "requires enrollees to waive payment for treatment of their terminal "
+                "condition&rdquo; &mdash; palliative care never requires that trade-off. "
+                "Hospice is a formal election, certified by a hospice doctor and your "
+                "parent&rsquo;s own doctor, that a life expectancy of six months or less "
+                "is expected if the illness runs its normal course. Palliative care "
+                "carries no such certification and no such prognosis requirement.</p>",
+                "<p>CMS also describes how the two usually relate in practice: because "
+                "palliative care &ldquo;includes advance care planning and support for "
+                "the patient&rsquo;s goals of care&rdquo;, it &ldquo;often serves as a "
+                "bridge between curative treatment and hospice care&rdquo;. Our guide to "
+                "<a href=\"/guides/medicare-hospice-benefit-explained/\">the hospice "
+                "benefit</a> covers what changes once that later election is made, and "
+                "what it costs.</p>",
+            ]),
+            ("Who actually pays, and how", [
+                "<p>Medicare.gov lists home health services as covered by Part A and "
+                "Part B, and names palliative care directly among what is covered: "
+                "&ldquo;Medically necessary comfort care (palliative care) to help "
+                "manage symptoms and improve your quality of life, even if you "
+                "aren&rsquo;t terminally ill or your condition isn&rsquo;t expected to "
+                "improve&rdquo;. Like every home health service, it still has to meet "
+                "home health&rsquo;s own rules: a doctor must certify your parent needs "
+                "part-time or intermittent skilled care and is homebound.</p>",
+                "<p>Away from home health, there is no separate sign-up. CMS&rsquo;s own "
+                "account of how it pays for most palliative care is plain: "
+                "&ldquo;Currently, CMS covers palliative care by paying physicians and "
+                "licensed practitioners on a fee-for-service basis&rdquo;, using the "
+                "ordinary billing codes for office visits, chronic care management, "
+                "transitional care management and advance care planning &mdash; the same "
+                "Part B codes that pay for any other visit to your parent&rsquo;s "
+                "doctor.</p>",
+                "<p>A Medicare Advantage plan can offer more than that. CMS says it "
+                "&ldquo;also covers palliative care optionally through Medicare "
+                "Advantage supplemental benefits, but not all providers offer these "
+                "programs&rdquo;. Whether a specific Illinois plan offers it, and what "
+                "it includes, is not something this guide can verify from a federal "
+                "page &mdash; ask the plan directly, or check its Summary of "
+                "Benefits, before counting on it.</p>",
+            ]),
+            ("What the VA offers a veteran", [
+                "<p>VA.gov describes its own palliative care the same way: &ldquo;"
+                "Palliative Care uses comfort care with a focus on relieving suffering "
+                "and controlling symptoms&rdquo;, and &ldquo;Palliative Care can be "
+                "combined with treatment that is aimed at curing or controlling your "
+                "illness.&rdquo; It is delivered by an interdisciplinary team that "
+                "VA.gov says includes a medical provider, social worker, nurse, "
+                "chaplain and mental health provider.</p>",
+                "<p>On who qualifies, VA.gov says: &ldquo;Since Palliative Care is part "
+                "of the VHA Standard Medical Benefits Package, all enrolled Veterans "
+                "are eligible IF they meet the clinical need for the service.&rdquo; "
+                "The page does not state what, if anything, a veteran pays for it, so "
+                "ask the VA about cost rather than assume.</p>",
+            ]),
+            ("How to actually ask for it", [
+                "<p>For a family on Original Medicare or a Medicare Advantage plan, "
+                "there is nothing to apply for separately &mdash; raise it with your "
+                "parent&rsquo;s own doctor at a regular visit, since a billed visit is "
+                "literally how Medicare pays for it. If your parent is in a Medicare "
+                "Advantage plan, ask the plan by name whether it offers palliative care "
+                "as a supplemental benefit.</p>",
+                "<p>For a veteran, VA.gov gives a direct starting point: &ldquo;If "
+                "Palliative Care seems right for you, talk with your primary care "
+                "provider.&rdquo; It adds: &ldquo;You can also talk with your VA social "
+                "worker about Palliative Care.&rdquo;</p>",
+            ]),
+            ("Where this fits with the rest of this site", [
+                "<p>Palliative care is about symptom relief and support through a "
+                "serious illness. On its own it says nothing about whether your "
+                "parent&rsquo;s current home still works, or whether hospice has become "
+                "the better fit &mdash; see "
+                "<a href=\"/guides/medicare-hospice-benefit-explained/\">our guide to "
+                "the hospice benefit</a> for that later stage. If the open question in "
+                "your family is which level of care your parent needs day to day, the "
+                "<a href=\"/\">free six-question assessment</a> on this site looks at "
+                "that separately. It asks for no name, no email and no phone number, "
+                "and your answers never leave your device.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -12148,6 +12280,11 @@ CARDS = {
         "Our parent keeps getting scammed: what do we do?",
         "Where Illinois says to report a scam by a stranger, Medicare fraud and "
         "money taken by someone your parent knows."),
+    "does-medicare-pay-for-palliative-care": (
+        "Medicare",
+        "Does Medicare pay for palliative care?",
+        "Palliative care is paid through ordinary Part A and B billing, not a "
+        "separate benefit. How it differs from hospice, and what the VA offers."),
 }
 
 
