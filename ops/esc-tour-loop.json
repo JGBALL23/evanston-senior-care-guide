@@ -19983,10 +19983,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-07T21:58Z",
+  "utc": "2026-12-07T22:33Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: inspected the operator's 21:03Z reply (em-1207q) clean and the office's 21:12Z thank-you (not a new reply); tour requests 0; stopped: no-worthwhile-work; resume: channel-yield sweep 23:57Z"
+  "picked": "ACQ-743 done, ACQ-744 done (PR #228), ACQ-745 done, ACQ-746 done, ACQ-747 blocked",
+  "why": "Worked: owner's 7 Dec disclosure rule applied to 211 unsent texts and opened as site PR #228 (reader: publish-ready after corrections); checklist footer blocked by its own tests; stopped: no-worthwhile-work; resume: channel-yield sweep 23:57Z"
  },
  "last_verified_action": "ACQ-746 done 2026-12-07T22:28Z: Done 7 Dec 2026. (1) Opt-out line 'P.S. If you would rather I not write again, reply no.' added last, after the two-line signature, in all 19 named texts (em-1…",
  "last_stop": {
@@ -20973,21 +20973,72 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbQbSd5WiF9yfb5rs2",
-   "utc": "2026-12-07T22:33Z",
-   "since_utc": "2026-12-07T22:12Z",
-   "productive_min": 13,
-   "deliverables": [
-    "email_draft:ops/proposals (39 files), ops/growth.json, ops/operator/facebook-operator.md",
-    "verification:ops/reviews/disclosure-brand-20261207.md",
-    "pr:228",
-    "email_draft:ops/proposals (20 files), ops/growth.json"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-07T13:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbQbSd5WiF9yfb5rs2",
+    "start_utc": "2026-12-07T22:12Z",
+    "end_utc": "2026-12-07T22:33Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: owner's 7 Dec disclosure rule applied to 211 unsent texts and opened as site PR #228 (reader: publish-ready after corrections); checklist footer blocked by its own tests; stopped: no-worthwhile-work; resume: channel-yield sweep 23:57Z",
+    "done": 5,
+    "changed": 9,
+    "tasks": "ACQ-743 done, ACQ-744 done (PR #228), ACQ-745 done, ACQ-746 done, ACQ-747 blocked",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-07T23:57Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.8,
+    "budget_used_hours_7d": 8.5,
+    "productive_min": 13,
+    "deliverables": [
+     "email_draft:ops/proposals (39 files), ops/growth.json, ops/operator/facebook-operator.md",
+     "verification:ops/reviews/disclosure-brand-20261207.md",
+     "pr:228",
+     "email_draft:ops/proposals (20 files), ops/growth.json"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Ready tasks: all five worked. Sweep: none due (channel-yield due 23:57Z). Planning: not due (cooldown to 05:27Z). Backlog fallback: resting until 01:52Z after the 6 Dec exhausted conclusion. Frontier: list empty; one study block answered (F936, drop: batch already meets the measured rules). Projects and project discovery: none due. Daily floor: ready tasks done; partner pool 154 ready (>=150); local-search improvement done today (ACQ-705/706/707); study block F936 done but ends in nothing to apply (reason recorded); inspections done today by other sessions. Package: cut and merged today; next cut 05:00Z. Monitor: last 13:58Z, next due 01:58Z; the GSC read in the launch (2 Dec) is older than…",
+    "resume_when": "2026-12-07T23:57Z sweep angle channel-yield; then 01:52Z backlog discovery and monitor; 05:00Z package cut",
+    "sweep_due_left": [],
+    "sessions_24h": 37,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 1,
+     "avenue_classes": [
+      "frontier"
+     ],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [
+      "frontier-f936"
+     ],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSc955K2XBrNKbFSowE",
     "start_utc": "2026-12-07T21:57Z",
@@ -25139,60 +25190,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSaTcFDPQKA3m2s3ZRQ",
-    "start_utc": "2026-12-05T10:42Z",
-    "end_utc": "2026-12-05T10:42Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: rechecked every spare-hours route, none had work; stopped: no-worthwhile-work; resume: monitor 14:43Z, rechecks ACQ-007/076/510/511/526 15:00Z",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 211,
-    "next_due_utc": "2026-12-05T14:43Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 6.2,
-    "budget_used_hours_7d": 14.8,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "No ready task, project step, plan, sweep, frontier question, project-discovery lens, monitor (next 14:43Z) or package cut (5 Dec cut done, #188) due. Search Console read of 2 Dec 20:11Z in the fire payload already recorded (no commit). Backlog discovery resting until 6 Dec 00:35Z. SPARE HOURS: (1) ready tasks/projects none; (2) partners 30 unsent ready emails, target met; (3) listings: ACQ-622 waiting, 2-1-1 text prepared by previous session; (4) local pages/fixes: next live-page items not before 15:00Z, drafts pushes blocked 10:45-13:15Z by the drafts routine; (5) inspect rota within interval (checked by session ending 10:34Z, nothing changed since).",
-    "resume_when": "monitor 14:43Z; ACQ-007/076/510/511/526 recheck 15:00Z; fallback rest ends 6 Dec 00:35Z; package cut 6 Dec 05:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 41,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-07T21:58Z",
+   "written_utc": "2026-12-07T22:33Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -46172,5 +46173,5 @@
    ]
   }
  },
- "next_discovery": "Next: sweep angle channel-yield 23:57Z, backlog discovery 01:52Z, monitor 01:58Z, package cut 05:00Z 8 Dec. illinois-who-to-call (drafts 3173bcd) is publish-ready with corrections verified and enters the next publish batch (add the link to /guides/evanston-who-to-call/ when porting). Eight resource-page emails em-1210p01-08 wait for the supervising session from 8 Dec 14:30Z; three of them replace unsent queued items (em-1208p30, em-1208p32/em-1209w04, em-1209m)."
+ "next_discovery": "Next: sweep angle channel-yield at 23:57Z, backlog discovery and monitor from 01:52Z, the daily package cut from 05:00Z (it should carry #228, the disclosure change, as a Look-at-these item). Waiting on the supervising session: ACQ-747 (tour checklist footer: the PDF tests forbid an added font and an incremental update; options written in the task)."
 }
