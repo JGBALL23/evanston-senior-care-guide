@@ -11294,7 +11294,11 @@ GUIDES = [
                    "Medicare fraud goes to 1-800-MEDICARE (1-800-633-4227). For money "
                    "taken by a relative, a caregiver or someone else your parent knows, "
                    "which APS can investigate in certain situations, call the APS "
-                   "hotline, 1-866-800-1409, 24 hours a day."),
+                   "hotline, 1-866-800-1409, 24 hours a day, if your parent lives in the "
+                   "community; for a parent in a nursing home the Department gives the "
+                   "Illinois Department of Public Health&rsquo;s Nursing Home Complaint "
+                   "Hotline, 1-800-252-4343, and for a Supportive Living Program setting "
+                   "the SLP Complaint Hotline, 1-844-528-8444."),
         "sources": srcs("idoa_fraud_scams", "idoa_aps_program", "idoa_aps_reporting",
                         "idoa_aps_what_is", "medicare_report_fraud"),
         "body": [
@@ -11371,16 +11375,20 @@ GUIDES = [
                 "behalf, see <a href=\"/guides/call-medicare-for-parent-"
                 "authorization/\">our guide on calling Medicare for a "
                 "parent</a>.</p>",
-                "<p>If a Medicaid provider (the Department&rsquo;s examples include "
-                "a Community Care Program provider, a home care aide or a nursing "
-                "home) bills for services it did not provide, the Department says to "
+                "<p>If you suspect a Medicaid provider (the Department&rsquo;s "
+                "examples include a Community Care Program provider, a home care "
+                "aide or a nursing home) of fraud, the Department says to "
                 "report it to the Illinois Department of Healthcare and Family "
                 "Services Office of the Inspector General or to the Attorney "
-                "General&rsquo;s Medicaid Fraud Control Unit.</p>",
+                "General&rsquo;s Medicaid Fraud Control Unit. Its examples of "
+                "provider fraud include billing for services not provided and "
+                "&ldquo;clocking in but not working the shift/assigned "
+                "hours&rdquo;.</p>",
             ]),
             ("Money taken by someone your parent knows: Adult Protective Services", [
                 "<p>When the person taking money is a relative, a caregiver or "
-                "someone else your parent knows, call the statewide 24-hour Adult "
+                "someone else your parent knows and your parent lives in the "
+                "community, call the statewide 24-hour Adult "
                 "Protective Services hotline, <strong>1-866-800-1409</strong> (711 "
                 "for Illinois Relay). APS investigates reports about adults aged 60 "
                 "or older, and adults aged 18 to 59 with disabilities, who live in "
@@ -11401,7 +11409,10 @@ GUIDES = [
                 "danger.</p>",
                 "<p>Our guide to <a href=\"/guides/illinois-elder-abuse-reporting/\">"
                 "suspected elder abuse or neglect at home in Illinois</a> explains "
-                "what happens after an APS report.</p>",
+                "what happens after an APS report. For a parent who lives in an "
+                "assisted living or another care facility, see "
+                "<a href=\"/guides/illinois-care-facility-complaint/\">how to report "
+                "a problem at an Illinois care facility</a>.</p>",
             ]),
             ("When it keeps happening", [
                 "<p>The Department notes that a person being exploited may be "
