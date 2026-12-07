@@ -758,6 +758,21 @@
    "status": "ready",
    "found_utc": "2026-12-07T09:59Z",
    "source": "supervisor"
+  },
+  {
+   "id": "ACQ-702",
+   "task": "Verify the recommended additions to dementia-evaluation-parent-illinois (PR #220, commit 5a7ee23)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:dementia-evaluation-parent-illinois:5a7ee23",
+   "priority": 1,
+   "evidence": "PR #220, branch claude/mesulam-family-groups, commit 5a7ee23 (ACQ-438)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source by an independent reader; packet line added in ops/reviews/live/dementia-evaluation-parent-illinois.md",
+   "status": "ready",
+   "found_utc": "2026-12-07T10:25Z"
   }
  ],
  "completed": [
@@ -18659,6 +18674,29 @@
    },
    "done_utc": "2026-12-07T08:47Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-701",
+   "task": "Verify the passage added to dementia-evaluation-parent-illinois (PR #220, commit b4b8896)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:dementia-evaluation-parent-illinois:b4b8896",
+   "priority": 1,
+   "evidence": "PR #220, branch claude/mesulam-family-groups, commit b4b8896 (ACQ-438)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source by an independent reader; packet line added in ops/reviews/live/dementia-evaluation-parent-illinois.md",
+   "status": "done",
+   "found_utc": "2026-12-07T10:20Z",
+   "result": "Independent reader (agent in this session) checked commit b4b8896 of PR #220: 3 new quotations FOUND, 12 claims scope-checked, 0 scope defects, 0 corrections; verdict publish-ready; two recommended additions (65+ onset not covered; always welcome, Monday 4:30-6 p.m. CT) applied in 5a7ee23 and sent to a second reader (verify-live:...:5a7ee23).",
+   "verdicts": "publish-ready",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/dementia-evaluation-parent-illinois.md"
+   },
+   "done_utc": "2026-12-07T10:25Z",
+   "minutes": 6
   }
  ],
  "blocked": [],
@@ -18669,7 +18707,7 @@
   "picked": "none",
   "why": "Worked: idle start 30 min after the last session, nothing due; Make GSC read of 2 Dec already recorded; stopped: no-worthwhile-work; resume: monitor 14:17Z, ACQ-603 and project step 15:00Z"
  },
- "last_verified_action": "ACQ-699 done 2026-12-07T08:47Z: Publish batch #218 (claude/publish-batch-20261207-1, d41f237 from main 593fb3c): ported elderly-parent-scammed-illinois (GUIDES dict, CARDS, 4 SRC entries; REL…",
+ "last_verified_action": "ACQ-701 done 2026-12-07T10:25Z: Independent reader (agent in this session) checked commit b4b8896 of PR #220: 3 new quotations FOUND, 12 claims scope-checked, 0 scope defects, 0 corrections; …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -19646,8 +19684,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeCT2QUPEHEaMVttga",
-   "utc": "2026-12-07T10:12Z",
-   "since_utc": "2026-12-07T10:12Z"
+   "utc": "2026-12-07T10:25Z",
+   "since_utc": "2026-12-07T10:12Z",
+   "productive_min": 6,
+   "deliverables": [
+    "verification:ops/reviews/live/dementia-evaluation-parent-illinois.md"
+   ],
+   "current": {
+    "what": "ACQ-702",
+    "since_utc": "2026-12-07T10:25Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-07T02:17Z"
@@ -24111,11 +24157,9 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
     "open_prs": [
-     210,
-     211,
-     212
+     220
     ],
-    "owner_open": 3,
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-09T08:36Z",
     "last_planned_utc": "2026-12-07T08:36Z",
     "last_plan_result": "7 Dec 2026: crawl of the live sitemap (83 URLs): every page 200, canonical self, one h1, description and structured data present, none noindex; all 79 main guides in the sitemap; only /privacy.html lacks a description and JSON-LD (no search demand, not a gap worth a PR). No new Search Console read …"

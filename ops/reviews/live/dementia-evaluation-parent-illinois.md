@@ -43,3 +43,39 @@ Recommended additions 1, 2 and 4 applied: claude/dementia-eval-memory-cafes 65dc
 Corrections verified
 Reader: agent in cse_014eaiSbtQWtXMAsU2MrdJCP
 Corrections verified: 2026-12-01, agent in cse_014eaiSbtQWtXMAsU2MrdJCP (commit 65dc07b).
+
+# Reader review: dementia-evaluation-parent-illinois (commit b4b8896, branch claude/mesulam-family-groups)
+
+Reader: independent reader, 7 December 2026. Clone: /tmp/reader-dementia-evaluation-parent-illinois (no file changed, nothing committed or pushed).
+Checker: `quotecheck.py --slug dementia-evaluation-parent-illinois`: 37 quotations, 37 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 2 short terms, 0 not found; 8 cited pages, 0 unreadable. Whole output read.
+Changed text: one new paragraph under "What a diagnosis changes for the family" (Mesulam Institute family support groups), two new sources (Mesulam "Get Care & Support" and "Support Groups"), the sources line "read ... on 7 December 2026", and "Last reviewed 7 December 2026".
+I fetched both Mesulam pages myself (HTTP 200 each) and read the text. For the 7 December figures line I also re-read today: the IDoA page (Senior HelpLine "1-800-252-8966 (711 TRS)"), the IDPH plan PDF ("serves the remaining 93 counties") and the City of Evanston page (WebFetch; curl got 403): café times, 847-448-8630, 847-866-2919 and aging@cityofevanston.org all as the guide says.
+
+| # | Guide's claim | Guide's scope | Source's scope (heading) | Result |
+|---|---|---|---|---|
+| 1 | Mesulam Institute offers "monthly virtual support groups for family members and care partners of people living with dementia." | the institute's groups, for families/care partners; restricted in the paragraph heading ("rarer dementia") and the next sentence to the three groups | Get Care & Support > "Support Groups": same sentence, followed at once by "we offer three support groups based on diagnosis or age of onset" | same (wording exact; the source's own sentence is unrestricted and its restriction follows in the next sentence, as in the guide; see Recommended addition 1) |
+| 2 | Support groups page lists three: PPA, FTD, younger-onset | the three groups | Support Groups: "three support groups based on diagnosis or age of onset: Primary Progressive Aphasia (PPA), Frontotemporal Dementia (FTD), and Younger-Onset Dementia" | same |
+| 3 | Younger-onset = dementia starting under age 65 | younger-onset group | "For Care Partners of Individuals Living with Younger-Onset Dementia": "younger-onset (under age 65) dementia" | same |
+| 4 | Groups are facilitated by the institute's social work staff | all three groups | Support Groups: "The support groups are facilitated by Mesulam Center social work staff." | same |
+| 5 | "There is no fee to participate." | all three groups | Support Groups intro: "New care partners are always welcome to join the group. There is no fee to participate." | same (wording exact) |
+| 6 | A family member who has not been before contacts the staff member listed for that group "for a brief telephone screening." | new members, each group | each group entry: "If you have not been to the group before and would like to join, please contact [named social worker, email, phone], for a brief telephone screening." | same (wording exact; guide omits staff names/contacts, which the page carries) |
+| 7 | The page gives each group's monthly day and time | the three groups | PPA first Monday, FTD third Monday, younger-onset second Monday, each 4:30 to 6 p.m. CT | same |
+| 8 | "It does not say whether your parent has to be a patient there." | eligibility of the person with dementia | neither page mentions patients or patient status; the groups are for "family members and care partners" | same (could-not-find sentence holds today) |
+| 9 | Institute is at the Feinberg School of Medicine in Chicago | place | page title "Mesulam Institute ... : Feinberg School of Medicine"; footer "Chicago, IL 60611" | same |
+| 10 | Two new sources, titles and links | the two pages | brain.northwestern.edu/care-and-support/index.html ("Get Care & Support") and /support-groups.html ("Support Groups"), both HTTP 200 | same |
+| 11 | "Every figure on this page was read from the source listed above on 7 December 2026." | all figures on the page | quotecheck read all 8 cited pages today, 37/37 FOUND; unquoted figures (HelpLine, 93 counties, City phones/email/times) re-read today as above | same |
+| 12 | Last reviewed 7 December 2026 | page | matches build-guides.py "reviewed": "2026-12-07", JSON-LD dateModified and sitemap lastmod | same |
+
+Links (against main): the two new external links return 200. All 15 internal links on the page exist on origin/main; the new paragraph adds no internal links.
+Advice (e): whom to call (the listed social worker, for a telephone screening), cost (no fee) and format (monthly, virtual) are right for a family member of a parent with PPA, FTD or dementia that began before 65, and the guide presents the groups as for that case. No payer, deadline or state claim.
+
+## Required corrections
+None.
+
+## Recommended additions (Improve; not defects)
+1. Say plainly who is not covered. Most readers' parents have dementia that began at 65 or later and is not PPA or FTD; none of the three groups fits them, and the heading "a rarer dementia" does not quite cover younger-onset Alzheimer's. Source (Get Care & Support > Support Groups): "we offer three support groups based on diagnosis or age of onset: Primary Progressive Aphasia (PPA), Frontotemporal Dementia (FTD), and Younger-Onset Dementia." Scope: these three groups only. Suggested: heading "Free groups for families facing a rarer or younger-onset dementia", and add "A parent whose dementia is of another kind and began at 65 or later fits none of the three; the caregiver support groups below are open more widely."
+2. New members welcome at any time, and the times. Source (Support Groups intro): "New care partners are always welcome to join the group." and each entry: "held on the [first/third/second] Monday of each month from 4:30 to 6 p.m. CT". Scope: all three groups. Suggested: "All three meet on a Monday afternoon, 4:30 to 6 p.m. Central time, and the page says new care partners are always welcome."
+
+Quotations checked: 3. Claims scope-checked: 12. Scope defects: 0. Corrections required: 0.
+Verdict: publish-ready
+Reader: agent in cse_014eaiSeCT2QUPEHEaMVttga
