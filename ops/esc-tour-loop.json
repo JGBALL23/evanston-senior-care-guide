@@ -736,24 +736,6 @@
    "found_utc": "2026-12-07T17:58Z",
    "not_before_utc": "2026-12-08T15:00Z",
    "not_before": "PR #227 merged and live"
-  },
-  {
-   "id": "ACQ-732",
-   "task": "Check one phone number on the live guide illinois-fide-snp-explained: it says 'HFS lists its Health Benefits Hotline, 1-877-805-5312 (TTY 1-877-204-1012)'. HFS's phone directory (hfs.illinois.gov/about/phonedirectory.html, read 7 Dec 2026 by a research agent) lists the Health Benefits Hotline as 1-800-226-0768 and 1-877-805-5312 as the All Kids Switchboard. Read the HFS page the guide cites and the directory yourself; if the guide's label or number does not match its own source, a sourced correction as a small review PR against main (reader-verified); otherwise verdict 'holds' with the source sentence.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "audit:fide-snp-hfs-hotline-number",
-   "priority": 1,
-   "evidence": "ACQ-729 address research, 7 Dec 2026: HFS phone directory labels differ from the guide's line.",
-   "expected_tour_acquisition_value": "A family calling about a parent's Medicaid status reaches the right line; a wrong number on a live page costs trust.",
-   "executor": "worker (research and preparation only)",
-   "done_when": "verdict holds with the source sentence, or a tested review PR with the corrected number and a verify-live task",
-   "impact": 3,
-   "confidence": 2,
-   "effort": 1,
-   "status": "ready",
-   "found_utc": "2026-12-07T18:13Z"
   }
  ],
  "completed": [
@@ -19553,6 +19535,38 @@
    },
    "done_utc": "2026-12-07T18:13Z",
    "minutes": 15
+  },
+  {
+   "id": "ACQ-732",
+   "task": "Check one phone number on the live guide illinois-fide-snp-explained: it says 'HFS lists its Health Benefits Hotline, 1-877-805-5312 (TTY 1-877-204-1012)'. HFS's phone directory (hfs.illinois.gov/about/phonedirectory.html, read 7 Dec 2026 by a research agent) lists the Health Benefits Hotline as 1-800-226-0768 and 1-877-805-5312 as the All Kids Switchboard. Read the HFS page the guide cites and the directory yourself; if the guide's label or number does not match its own source, a sourced correction as a small review PR against main (reader-verified); otherwise verdict 'holds' with the source sentence.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "audit:fide-snp-hfs-hotline-number",
+   "priority": 1,
+   "evidence": "ACQ-729 address research, 7 Dec 2026: HFS phone directory labels differ from the guide's line.",
+   "expected_tour_acquisition_value": "A family calling about a parent's Medicaid status reaches the right line; a wrong number on a live page costs trust.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "verdict holds with the source sentence, or a tested review PR with the corrected number and a verify-live task",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-07T18:13Z",
+   "result": "Verdict: holds. The guide's sentence matches its cited source, HFS FAQ 'How will federal changes impact Medicaid' (hfs.illinois.gov/info/fedresctr/faqshowwillfedchimpactmedicaid.html, read 7 Dec 2026): under 'What should you do if you are unsure about your status or eligibility?' it lists 'HFS Health Benefits Hotline: 1-877-805-5312 (TTY: 1-877-204-1012)' and 'IDHS Customer Help Line: 1-800-843-6154 (TTY: 1-877-734-7429)'. Same scope (a person unsure of status). HFS's phone directory labels 1-877-805-5312 'All Kids Switchboard' and gives 1-800-226-0768 for the Health Benefits Hotline; the guide quotes what the FAQ lists, so no correction. Watch: if the FAQ changes the number, correct then.",
+   "verdicts": [
+    "holds"
+   ],
+   "sources": [
+    "https://hfs.illinois.gov/info/fedresctr/faqshowwillfedchimpactmedicaid.html (7 Dec 2026)",
+    "https://hfs.illinois.gov/about/phonedirectory.html (7 Dec 2026)"
+   ],
+   "deliverable": {
+    "type": "verdict",
+    "ref": "illinois-fide-snp-explained"
+   },
+   "done_utc": "2026-12-07T18:13Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -19563,7 +19577,7 @@
   "picked": "none",
   "why": "Worked: I01 link inspection after deploy 3870a9f clean (8/8), tour check 0; stopped: no-worthwhile-work; resume: sweeps due 17:44Z"
  },
- "last_verified_action": "ACQ-729 done 2026-12-07T18:13Z: Verify batch 2: ops/proposals/verify-named-orgs-batch2-2026-12.md. 106 organizations/offices named on live pages and printables extracted (batch 1's 14 exclude…",
+ "last_verified_action": "ACQ-732 done 2026-12-07T18:13Z: Verdict: holds. The guide's sentence matches its cited source, HFS FAQ 'How will federal changes impact Medicaid' (hfs.illinois.gov/info/fedresctr/faqshowwillf…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -20542,7 +20556,7 @@
    "holder": "cse_014eaiSeArnAeCVEWeXJdTm8",
    "utc": "2026-12-07T18:13Z",
    "since_utc": "2026-12-07T17:27Z",
-   "productive_min": 34,
+   "productive_min": 35,
    "deliverables": [
     "review_packet:ops/reviews/does-medicare-pay-for-palliative-care.md",
     "pr:#226",
@@ -20552,7 +20566,8 @@
     "verification:ops/reviews/does-medicare-pay-for-palliative-care.md",
     "publish_pr:#227",
     "email_draft:ops/proposals/pool-batch1-verify-frame-2026-12.md",
-    "email_draft:ops/proposals/verify-named-orgs-batch2-2026-12.md"
+    "email_draft:ops/proposals/verify-named-orgs-batch2-2026-12.md",
+    "verdict:illinois-fide-snp-explained"
    ]
   },
   "monitor": {
