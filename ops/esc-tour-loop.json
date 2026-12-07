@@ -740,6 +740,24 @@
    "found_utc": "2026-12-07T13:45Z",
    "note": "7 Dec 2026 (cse_014eaiSf3TZi5X7iD5bX4LuT): blocked by owner decision D-009 (6 Nov: title and H1 of independent-living-evanston unchanged), pinned by check-guides.js 'IL guide: title unchanged (D-009)'. Re-pinning a test is allowed only for a sourced correction or figure refresh, so the title change needs a yes. Decision for the next package: 'Retitle the independent living guide to Independent Living in Evanston, IL (it already sits at position 5.0 for that search)? A yes lifts D-009 and re-pins that one test.' A description-only change would not raise impressions, so nothing was built. Tried: git log and check-guides.js on main 7 Dec; stopped by: D-009 pin.",
    "waiting_for": "a yes or no on lifting D-009 for the independent living guide title (supervising session answers per OWNER'S WORD addendum)"
+  },
+  {
+   "id": "ACQ-713",
+   "task": "REWRITE SEVEN EMAILS THE SIMILARITY GUARD HELD (round 3 of Mon 7 Dec, sending 18:45 UTC). Run over the round's fourteen, ops/operator/similarity_guard.py holds: em-1207b (Cove Financial Planning) like em-1207a 0.75; em-1207f (Cummings Daily Finance) like em-1207d 0.94; em-1207t, em-1207u, em-1207v (Evanston 1st, 4th, 7th Ward offices) like em-1207q 0.76 to 0.77, and t and v are the same text but for the ward number; em-1207y (Highcrest PTO Headlines) like em-1207x 0.82; em-1207z (Lincolnwood PTA Superstar News) like em-1207x 0.78. For each of the seven: read that organisation's own page this session and give the email two sentences only that organisation could receive (for a ward office, what that ward's page or newsletter itself says it sends residents; for a PTO or PTA, what that newsletter is and who reads it; for the planner and the money manager, who its own site says it works with). A fact from the page, no praise, no adjective about them. Keep the link with its tag, the disclosure, the name. Give the seven different subjects from the ones they copy where a subject is shared (a and b share one, d and f share one, t u v share one). Then run the guard over all fourteen together (the seven that pass are em-1207a, d, q, s, x, m and em-1207l with its alternative sight-guide body and the F682 close) until none is held, and write the result line into each proposal file. The supervising session sends: whatever is rewritten and passes by 18:30 UTC goes out today, the rest Tue 8 Dec 14:30 UTC. Addresses stay out of the repo as now.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "supervisor",
+   "key": "rewrite-held-round3-2026-12-07",
+   "priority": 1,
+   "evidence": "7 Dec 2026 14:40Z: similarity_guard.py (threshold 0.72) over the fourteen first contacts dated 7 Dec in growth.json held seven: b 0.75, f 0.94, t 0.76, u 0.76, v 0.77, y 0.82, z 0.78. The other seven pass, also against today's rounds 1 and 2 (46 bodies checked together).",
+   "expected_tour_acquisition_value": "Seven more organisations (a planner, a money manager, three ward newsletters, two school newsletters that reach adult children of ageing parents) get an email written for them instead of a near-copy; a near-copy is not sent at all, so without the rewrite these seven routes stay unused.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (text only); the supervising session checks each fact on the page and sends",
+   "done_when": "The seven proposal files hold the rewritten texts, the guard passes the fourteen together, and each growth.json item stays ready (not_before today 18:30Z if done by then, else 2026-12-08T14:30Z).",
+   "status": "ready",
+   "found_utc": "2026-12-07T14:36Z"
   }
  ],
  "completed": [
