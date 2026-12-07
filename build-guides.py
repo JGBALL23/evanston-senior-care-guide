@@ -986,6 +986,14 @@ SRC = {
                                  'https://cityofevanston.org/departments/public_works/services/waste_services/special_pick_ups.php'),
     "evanston_special_collection": ('City of Evanston \u2014 Special Collection Services',
                                     'https://cityofevanston.org/departments/public_works/services/waste_services/special_collection_services.php'),
+    "iepa_hhw_mercury": ('Illinois EPA \u2014 Handling Options for Mercury-Containing Products in the Home, read 7 Dec 2026',
+                         'https://epa.illinois.gov/topics/waste-management/waste-disposal/household-hazardous-waste/mercury.html'),
+    "iepa_hhw_acceptable": ('Illinois EPA \u2014 Household Hazardous Waste: Acceptable Wastes, read 7 Dec 2026',
+                            'https://epa.illinois.gov/topics/waste-management/waste-disposal/household-hazardous-waste/acceptable-wastes.html'),
+    "iepa_hhw": ('Illinois EPA \u2014 Household Hazardous Wastes, read 7 Dec 2026',
+                 'https://epa.illinois.gov/topics/waste-management/waste-disposal/household-hazardous-waste.html'),
+    "iepa_hhw_collections": ('Illinois EPA \u2014 Household Hazardous Waste Collections (long-term collection locations), read 7 Dec 2026',
+                             'https://epa.illinois.gov/topics/waste-management/waste-disposal/household-hazardous-waste/collections.html'),
     "irs_p526": ('IRS \u2014 Publication 526 (2025), Charitable Contributions',
                  'https://www.irs.gov/publications/p526'),
     "idoa_icc": ('Illinois Department on Aging — Illinois Care Connections (ICC) Referrals',
@@ -14549,7 +14557,8 @@ GUIDES = [
         "bridge": ("Sorting out what to do with the furniture is a separate "
                    "question from whether the move is the right level of care for "
                    "your parent."),
-        "reviewed": "2026-12-03",
+        "reviewed": "2026-12-07",
+        "listed": "2026-12-03",
         "title": "Parent Moving to Assisted Living: What to Do With Their Belongings",
         "h1": "Moving a parent into assisted living: what to do with the furniture and belongings that will not fit, in Evanston",
         "desc": ("What the City of Evanston collects after a move-out, where medicines, "
@@ -14569,7 +14578,8 @@ GUIDES = [
                    "points for medicines, sharps and some electronics such as phones, "
                    "laptops and monitors, but says desktop computers are no longer "
                    "accepted there."),
-        "sources": srcs("evanston_special_pickups", "evanston_special_collection", "irs_p526"),
+        "sources": srcs("evanston_special_pickups", "evanston_special_collection", "irs_p526",
+                        "iepa_hhw_mercury", "iepa_hhw_acceptable", "iepa_hhw", "iepa_hhw_collections"),
         "body": [
             ("Before anything is given away", [
                 "<p>What the apartment already includes, and how much room there is, "
@@ -14650,10 +14660,22 @@ GUIDES = [
                 "household appliances such as toasters, microwaves, vacuum cleaners "
                 "and lamps can go in the garbage, it says, if they cannot be donated "
                 "for reuse or recycled elsewhere.</p>",
-                "<p>Mercury thermometers do not go in the pill collection unit: the "
-                "page says they can only be disposed of by contacting the Solid Waste "
-                "Agency of Northern Cook County (SWANCC) directly, at (847) "
-                "724-9205.</p>",
+                "<p>Mercury thermometers do not go in the pill collection unit. The "
+                "Illinois EPA&rsquo;s page on mercury in the home says that "
+                "mercury-containing products &ldquo;have no alternative disposal "
+                "options and must be saved for a household hazardous waste "
+                "collection,&rdquo; and that until then they should be kept "
+                "&ldquo;in an airtight, leak-proof container&rdquo; out of reach of "
+                "children. &ldquo;Mercury&rdquo; is on its list of what the one-day "
+                "collections in spring and fall accept, and it says household "
+                "hazardous waste collections funded by Illinois EPA &ldquo;are free "
+                "to the public.&rdquo; Its list of long-term collection sites, open "
+                "all year, includes the City of Chicago&rsquo;s at Goose Island, 1150 "
+                "North Branch (312-744-3060), and the Solid Waste Agency of Lake "
+                "County&rsquo;s in Gurnee (847-336-9340). The State&rsquo;s page asks "
+                "you to contact the site to see what materials it is accepting, so "
+                "call before you go and ask whether it takes residents of "
+                "Evanston.</p>",
             ]),
             ("Giving furniture and household goods away: the federal tax rule", [
                 "<p>IRS Publication 526, for 2025 returns, says: &ldquo;You can&rsquo;t "
