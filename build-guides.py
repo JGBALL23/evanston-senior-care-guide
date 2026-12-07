@@ -585,6 +585,14 @@ SRC = {
     "va_form_10_0103": ('VA — About VA Form 10-0103 (Application for Assistance in '
                         'Acquiring Home Improvements and Structural Alterations)',
                         'https://www.va.gov/find-forms/about-form-10-0103/'),
+    "idoa_fraud_scams": ('Illinois Department on Aging — Reporting Fraud & Scams',
+                         'https://ilaging.illinois.gov/protectionadvocacy/fraud.html'),
+    "idoa_aps_reporting": ('Illinois Department on Aging — Reporting Abuse (Adult Protective Services)',
+                           'https://ilaging.illinois.gov/protectionadvocacy/abuse-reporting.html'),
+    "idoa_aps_what_is": ('Illinois Department on Aging — What is Abuse, Neglect or Financial Exploitation',
+                         'https://ilaging.illinois.gov/protectionadvocacy/what-is-abuse-neglect-or-financial-exploitation.html'),
+    "medicare_report_fraud": ('Medicare.gov — Reporting Medicare fraud & abuse',
+                              'https://www.medicare.gov/basics/reporting-medicare-fraud-and-abuse'),
 }
 
 
@@ -11262,6 +11270,161 @@ GUIDES = [
             ]),
         ],
     },
+    {
+        "slug": "elderly-parent-scammed-illinois",
+        "bridge": ("Reporting a scam is a different question from knowing whether your "
+                   "parent can still manage money and daily life safely on their own."),
+        "reviewed": "2026-12-07",
+        "title": "Elderly Parent Keeps Getting Scammed? What to Do in Illinois",
+        "h1": "Our elderly parent keeps getting scammed: what do we do in Illinois?",
+        "desc": ("Where to report a scam against a parent in Illinois: police, the "
+                 "Attorney General, the FTC, Medicare. When Adult Protective Services "
+                 "can step in, and when it cannot."),
+        "intent": "elderly parent keeps getting scammed what to do Illinois report scam",
+        "answer": ("<strong>Who you report to depends on who took the money.</strong> "
+                   "The Illinois Department on Aging says its Adult Protective "
+                   "Services (APS) programme investigates financial exploitation by "
+                   "someone the older person knows, but &ldquo;does not have the "
+                   "authority to investigate fraud or scams (perpetrated by a "
+                   "stranger).&rdquo; For a scam by a stranger, the Department says to "
+                   "report it to your local police, file a consumer complaint with the "
+                   "Illinois Attorney General (or call its Consumer Fraud Hotline, "
+                   "1-800-386-5438 in Chicago), and report it to the Federal Trade "
+                   "Commission and the FBI&rsquo;s Internet Crime Complaint Center. "
+                   "Medicare fraud goes to 1-800-MEDICARE (1-800-633-4227). For money "
+                   "taken by a relative, a caregiver or someone else your parent knows, "
+                   "which APS can investigate in certain situations, call the APS "
+                   "hotline, 1-866-800-1409, 24 hours a day."),
+        "sources": srcs("idoa_fraud_scams", "idoa_aps_program", "idoa_aps_reporting",
+                        "idoa_aps_what_is", "medicare_report_fraud"),
+        "body": [
+            ("First: a stranger, or someone your parent knows?", [
+                "<p>The Department on Aging separates two cases. Its "
+                "Adult Protective Services programme has authority to investigate "
+                "financial exploitation perpetrated by someone known to the victim, "
+                "in certain situations, but it &ldquo;does not have the authority to "
+                "investigate fraud or scams (perpetrated by a stranger).&rdquo; So "
+                "the first question for a family is who is behind it: a caller, a "
+                "website or an online contact your parent has never met, or a "
+                "relative, a friend, a paid helper or anyone else your parent "
+                "knows.</p>",
+                "<p>The Department defines financial exploitation as &ldquo;the "
+                "misuse or withholding of a person&rsquo;s resources to the "
+                "disadvantage of the person and/or the profit or advantage of "
+                "another person.&rdquo; It also says that during Fiscal Year 2024, "
+                "&ldquo;financial exploitation was reported more frequently than any "
+                "other type of maltreatment&rdquo;.</p>",
+            ]),
+            ("A scam by a stranger: where to report it", [
+                "<p>For a financial scam by a stranger, the Department&rsquo;s "
+                "<em>Reporting Fraud &amp; Scams</em> page lists these places to "
+                "report it:</p>"
+                "<ul><li>your <strong>local law enforcement agency</strong> (the "
+                "police where your parent lives);</li>"
+                "<li>the <strong>Illinois Attorney General</strong>: an online "
+                "consumer complaint, or one of its Consumer Fraud Hotlines: "
+                "1-800-386-5438 (Chicago), 1-800-243-0618 (Springfield), "
+                "1-800-243-0607 (Carbondale) or 1-866-310-8398 (Spanish-language "
+                "hotline);</li>"
+                "<li>the <strong>Federal Trade Commission</strong>, with a "
+                "report;</li>"
+                "<li>the <strong>FBI&rsquo;s Internet Crime Complaint "
+                "Center</strong>, with an online complaint.</li></ul>",
+                "<p>The same page gives examples of financial scams: romance scams, "
+                "grandparent or family scams, calls that pretend to come from Social "
+                "Security, the IRS or another government agency, utility scams, tech "
+                "support and &ldquo;phantom hacker&rdquo; scams, and fake customer "
+                "service. A few of its warnings are worth reading to a parent word "
+                "for word:</p>"
+                "<ul><li>&ldquo;An online love interest who asks for money, including "
+                "gift cards or cryptocurrency, is almost certainly a scam "
+                "artist.&rdquo;</li>"
+                "<li>Scammers can use artificial intelligence to copy a family "
+                "member&rsquo;s voice and ask for bail money or hospital bills; the "
+                "Department says not to send anything before talking to a trusted "
+                "family member or friend, and to &ldquo;consider having a family "
+                "codeword to use for real emergencies.&rdquo;</li>"
+                "<li>For a call that seems to come from a government agency: "
+                "&ldquo;Confirm you are talking to a real government agency by "
+                "calling the phone number listed on the agency&rsquo;s official "
+                "website or in the phone book.&rdquo;</li>"
+                "<li>&ldquo;Honest tech companies will not contact you unsolicited, "
+                "by phone, email or text message, to notify you of a "
+                "problem.&rdquo;</li></ul>",
+            ]),
+            ("Medicare and Medicaid fraud", [
+                "<p>If someone has used your parent&rsquo;s Medicare number, or "
+                "Medicare statements show care your parent never had, Medicare.gov "
+                "says: &ldquo;If you suspect fraud call 1-800-MEDICARE "
+                "(1-800-633-4227) or Report Medicare Fraud online.&rdquo; A parent "
+                "in a Medicare Advantage Plan or a Medicare drug plan can also call "
+                "the Investigations Medicare Drug Integrity Contractor (I-MEDIC) at "
+                "1-877-7SAFERX (1-877-772-3379).</p>",
+                "<p>Medicare.gov adds that &ldquo;Medicare will never call you to "
+                "sell you anything or visit you at your home.&rdquo; The Department "
+                "on Aging warns: &ldquo;Never give your Medicare number to someone "
+                "who contacts you out of the blue.&rdquo; It suggests checking "
+                "Medicare Summary Notices and Explanations of Benefits every month "
+                "for anything your parent did not request or receive, and it names "
+                "AgeOptions as the administrator of the statewide Senior Medicare "
+                "Patrol (SMP) programme. For calling Medicare on your parent&rsquo;s "
+                "behalf, see <a href=\"/guides/call-medicare-for-parent-"
+                "authorization/\">our guide on calling Medicare for a "
+                "parent</a>.</p>",
+                "<p>If a Medicaid provider (the Department&rsquo;s examples include "
+                "a Community Care Program provider, a home care aide or a nursing "
+                "home) bills for services it did not provide, the Department says to "
+                "report it to the Illinois Department of Healthcare and Family "
+                "Services Office of the Inspector General or to the Attorney "
+                "General&rsquo;s Medicaid Fraud Control Unit.</p>",
+            ]),
+            ("Money taken by someone your parent knows: Adult Protective Services", [
+                "<p>When the person taking money is a relative, a caregiver or "
+                "someone else your parent knows, call the statewide 24-hour Adult "
+                "Protective Services hotline, <strong>1-866-800-1409</strong> (711 "
+                "for Illinois Relay). APS investigates reports about adults aged 60 "
+                "or older, and adults aged 18 to 59 with disabilities, who live in "
+                "the community. For a parent who lives in a nursing home, the "
+                "Department gives a different number: the Illinois Department of "
+                "Public Health&rsquo;s Nursing Home Complaint Hotline, "
+                "1-800-252-4343. For a Supportive Living Program setting it is the "
+                "SLP Complaint Hotline, 1-844-528-8444.</p>",
+                "<p>&ldquo;Anyone can report a case of abuse.&rdquo; The Department "
+                "says people who report in good faith are immune from criminal or "
+                "civil liability, that the reporter&rsquo;s identity is not "
+                "disclosed without their written permission or a court order, and "
+                "that &ldquo;Anonymous reports are accepted.&rdquo; Before you call, "
+                "it asks you to be ready with your parent&rsquo;s name, address, "
+                "telephone number and general condition; who you believe is taking "
+                "the money and their relationship to your parent; what makes you "
+                "believe it is happening; and whether your parent is in immediate "
+                "danger.</p>",
+                "<p>Our guide to <a href=\"/guides/illinois-elder-abuse-reporting/\">"
+                "suspected elder abuse or neglect at home in Illinois</a> explains "
+                "what happens after an APS report.</p>",
+            ]),
+            ("When it keeps happening", [
+                "<p>The Department notes that a person being exploited may be "
+                "&ldquo;fearful of reporting abuse, neglect, or financial "
+                "exploitation, thinking it could lead to further harm, long-term "
+                "care facility placement, or total abandonment&rdquo;, and that "
+                "victims &ldquo;may suffer from some form of dementia or physical "
+                "impairment&rdquo;.</p>",
+                "<p>If repeated scams are part of a wider change in how your parent "
+                "is managing, three of our guides cover the next steps: "
+                "<a href=\"/guides/dementia-evaluation-parent-illinois/\">how to get "
+                "a parent evaluated for memory problems</a>, "
+                "<a href=\"/guides/illinois-power-of-attorney-for-property/\">the "
+                "Illinois Power of Attorney for Property</a>, which lets your parent "
+                "name someone to handle money matters, and "
+                "<a href=\"/guides/illinois-money-management-program/\">the Illinois "
+                "programme that helps older people pay their bills</a>. Whether a "
+                "parent needs more help at home or a different place to live is a "
+                "separate question; the <a href=\"/\">six-question assessment</a> is "
+                "a place to start.</p>",
+            ]),
+        ],
+    },
 ]
 
 
@@ -11969,6 +12132,11 @@ CARDS = {
         "Which assisted living is licensed in Evanston?",
         "The four establishments IDPH's licensing lookup lists in Evanston, "
         "alphabetical, with the same official facts for each."),
+    "elderly-parent-scammed-illinois": (
+        "Staying at home",
+        "Our parent keeps getting scammed: what do we do?",
+        "Where Illinois says to report a scam by a stranger, Medicare fraud and "
+        "money taken by someone your parent knows."),
 }
 
 
