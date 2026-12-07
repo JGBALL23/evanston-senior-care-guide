@@ -20554,8 +20554,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdSY6BXfNGjchN9qbU",
-   "utc": "2026-12-07T18:27Z",
-   "since_utc": "2026-12-07T18:27Z"
+   "utc": "2026-12-07T18:32Z",
+   "since_utc": "2026-12-07T18:27Z",
+   "productive_min": 4
   },
   "monitor": {
    "last_utc": "2026-12-07T13:58Z"
@@ -25358,9 +25359,9 @@
     "evidence": "python3 ops/quotecheck.py --site <clone of main> --all: every guide with a NOT FOUND or NEAR MATCH quotation; then, among guides without a packet in ops/reviews/live/, those with deadlines, dollar figures or eligibility rules. State on 25 Nov 2026 after two sessions: 32 live guides; 8 audited (packets in ops/reviews/live/: 4 hold, 4 corrected in pull request #89); the checker (corrected the same day: a link or a PDF line break inside a source sentence no longer reads as NOT FOUND) reports 249 of 252 quotations FOUND, 1 NOT FOUND (illinois-pace-program, corrected in #89) and 2 NEAR MATCH (illinois-nursing-home-preadmission-screening, corrected in #89; va-veteran-directed-care-program, a dropped hyphen inside quotation marks, audit queued). assisted-living-cost-illinois and check-illinois-inspection-records cite ilga.gov pages that neither the worker's environment nor the main chat's could read: audit them with a web fetch tool for those pages.",
     "output": "One audit task per live guide with a NOT FOUND quotation (all of them, key audit:<slug>), plus at most two more guides per check chosen by risk; each audit under procedure step 7 Improve, ACCURACY AUDIT. Corrections go into one rolling review pull request. When every live guide has a packet, record that and pass --recheck-hours 720.",
     "why": "Joseph, 24 Nov 2026: \"Correct the known content accuracy problems and strengthen the review process.\" Families act on these deadlines and figures.",
-    "last_checked_utc": "2026-12-07T06:47Z",
-    "next_check_utc": "2026-12-07T18:47Z",
-    "last_result": "7 Dec 2026: quotecheck --all on main 593fb3c: 79 live guides, 1,183 quotations. First pass 1,114 FOUND; every miss sat on ilga.gov pages, unreadable here (TLS: missing Sectigo intermediate). Re-run on the 11 affected guides with SSL_CERT_FILE = /root/.ccr/ca-bundle.crt + ops/certs/sectigo-public-se…",
+    "last_checked_utc": "2026-12-07T18:31Z",
+    "next_check_utc": "2026-12-08T06:31Z",
+    "last_result": "7 Dec 2026 18:30Z: quotecheck --all on main 3f9b145: 80 live guides, 1,231 quotations. First pass 1,162 FOUND, 69 NOT FOUND all on ilga.gov pages (curl needs CURL_CA_BUNDLE with ops/certs Sectigo CA; SSL_CERT_FILE alone is not enough). Re-run of the 11 affected guides with CURL_CA_BUNDLE: every quo…",
     "last_added": 0
    },
    {
@@ -25501,6 +25502,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-07T18:31Z live-accuracy +0: 7 Dec 2026 18:30Z: quotecheck --all on main 3f9b145: 80 live guides, 1,231 quotations. First pass 1,162 FOUND, 69 NOT FOUND all on ilga.gov pages (curl needs C…",
    "2026-12-07T17:43Z publish-ready +1: 7 Dec 2026: does-medicare-pay-for-palliative-care qualifies (packet counts line, publish-ready after corrections, Corrections verified 7 Dec by reader agent); …",
    "2026-12-07T17:41Z competitor-gaps +0: 7 Dec 2026: candidates were the pages with the most Search Console impressions in Make's 2 Dec read (does-medicare-pay-for-senior-care 1239, va-caregiver-suppo…",
    "2026-12-07T17:41Z asset-gaps +0: 7 Dec 2026 (second pass): no Search Console read newer than Make's of 2 Dec; main 80 slugs, drafts adds only does-medicare-pay-for-palliative-care (under corre…",
@@ -25559,8 +25561,7 @@
    "2026-12-02T05:37Z search-console +0: Checked 2 Dec 2026: this start's launch payload carries no Search Console read; newest in cloud.json is 2026-11-25T20:35Z and state.json's is 18 Nov, both alre…",
    "2026-12-02T05:09Z search-presence +0: Checked 2 Dec 2026 in the research web-search index (not Google): 'assisted living cost evanston il', 'respite care evanston il elderly parent' and the domain.…",
    "2026-12-02T05:00Z asset-gaps +0: Checked 2 Dec 2026: the Search Console read of 25 Nov (still the newest; every query with 3+ impressions maps to a live guide: Medicare/assisted living -> does…",
-   "2026-12-02T05:00Z publish-ready +0: Read every packet in ops/reviews/ on 2 Dec 2026 against main's build-guides.py: every reviewed page is on main already (#135 merged with #129); nothing on draf…",
-   "2026-12-02T00:03Z channel-yield +0: Read 2 Dec 2026: cloud.json scoreboard.daily 25 Nov-1 Dec and metrics.per_tag; growth.json ready. Facebook remains the only channel producing genuine visitors …"
+   "2026-12-02T05:00Z publish-ready +0: Read every packet in ops/reviews/ on 2 Dec 2026 against main's build-guides.py: every reviewed page is on main already (#135 merged with #129); nothing on draf…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
