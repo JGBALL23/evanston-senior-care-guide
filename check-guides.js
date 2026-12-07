@@ -820,11 +820,23 @@ SLUGS.forEach((s) => {
   /* 7 Dec 2026 (owner's disclosure rule, ops/operator/disclosure-policy.md on
      the loop branch): the footer's first sentences became the guide's own
      default line plus "It is not a Westminster Place website and does not
-     speak for Westminster Place."; the employment sentence now stands in the
-     tour ask ("where I work"), in the licensed-list note, or in the footer
-     itself on a page that has neither. Both checks pin the new words. */
-  check("employment disclosure: " + s,
-    /(i work at westminster place|westminster place in evanston, where i work|author of this guide works at westminster place)/i.test(flat(page[s])));
+     speak for Westminster Place." The footer no longer states the author's
+     employment. That sentence stands where a page offers or describes
+     Westminster Place, and only there:
+     - a guide that names Westminster Place anywhere outside the footer (the
+       tour ask, the list note, a passage) must say "where I work", "I work at
+       Westminster Place" or "works at Westminster Place" on that page;
+     - a guide that does not name it outside the footer carries no employment
+       sentence at all (a general page: the default line is its disclosure). */
+  const outsideFooter = flat(page[s].replace(/<footer class="foot">[\s\S]*?<\/footer>/, ""));
+  const employmentWords = /where i work|i work at westminster place|works at westminster place/i;
+  if (/westminster/i.test(outsideFooter)) {
+    check("employment stated where Westminster Place is named: " + s,
+      employmentWords.test(outsideFooter));
+  } else {
+    check("no employment sentence on a page that does not name Westminster Place: " + s,
+      !employmentWords.test(flat(page[s])));
+  }
   check("not-official disclosure: " + s,
     flat(lc(page[s])).indexOf("it is not a westminster place website and does not speak for westminster place") !== -1);
   check("no-referral-fees disclosure: " + s,
@@ -836,13 +848,27 @@ SLUGS.forEach((s) => {
    employment sentence stays wherever a Westminster Place tour is offered.
    Every built page with a link to the tour request (the homepage form,
    ?tour=form or #plan-visit) must say "where I work" or "I work at
-   Westminster Place" on the same page; the licensed-list page may say it in
-   its note ("the author of this guide works at Westminster Place"). */
+   Westminster Place" on the same page; the licensed-list page says it in
+   its note ("the author of this guide works at Westminster Place") and the
+   independent living guide at each of its tour buttons ("The person who runs
+   this guide works at Westminster Place."). The footer does not count: it no
+   longer carries the sentence. */
+(function namedPagesCounted() {
+  /* Guard for the two checks above: both kinds of page exist. On 7 Dec 2026
+     11 guides named Westminster Place outside the footer and 71 did not. */
+  const named = SLUGS.filter((s) =>
+    /westminster/i.test(page[s].replace(/<footer class="foot">[\s\S]*?<\/footer>/, "")));
+  check("guides that name Westminster Place outside the footer were found", named.length >= 8, String(named.length));
+  check("general guides (no Westminster Place outside the footer) were found", SLUGS.length - named.length >= 40,
+    String(SLUGS.length - named.length));
+  check("the footer links to who made the guide, on every guide",
+    SLUGS.every((s) => page[s].indexOf('href="/#about">Who made this guide</a>') !== -1));
+})();
 (function tourPagesCarryEmployment() {
   const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) =>
     e.isDirectory() ? walk(path.join(d, e.name)) : (e.name.endsWith(".html") ? [path.join(d, e.name)] : []));
   const tourLink = /href="[^"]*(tour=form|#plan-visit)/;
-  const said = /where I work|I work at Westminster Place|author of this guide works at Westminster Place/;
+  const said = /where I work|I work at Westminster Place|works at Westminster Place|where the person who runs this guide works/;
   const pages = walk(DIST).filter((f) => tourLink.test(read(f)));
   check("tour-link pages found to check", pages.length >= 3, String(pages.length));
   pages.forEach((f) => {

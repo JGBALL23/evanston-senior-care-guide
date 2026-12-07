@@ -16181,7 +16181,8 @@ FOOT = """  </div>
       Nothing is passed to them unless you tick the
       permission box on the tour form.</p>
     <p class="foot__fine">Questions or a correction? Write to
-      <a class="foot__link" href="mailto:evanstonseniorcareguide@gmail.com">evanstonseniorcareguide@gmail.com</a></p>
+      <a class="foot__link" href="mailto:evanstonseniorcareguide@gmail.com">evanstonseniorcareguide@gmail.com</a>
+      &middot; <a class="foot__link" href="/#about">Who made this guide</a></p>
     <p class="foot__fine">These guides are educational and are not medical,
       legal or financial advice. Confirm anything that matters with the agency,
       plan or provider directly. <a class="foot__link" href="/privacy.html">Privacy
@@ -16196,31 +16197,24 @@ FOOT = """  </div>
 
 
 # Owner's disclosure rule of 7 Dec 2026 (ops/operator/disclosure-policy.md on
-# the loop branch): the footer carries the guide's own default line. Every
-# footer still names Westminster Place ("It is not a Westminster Place
-# website ..."), and a text that names Westminster Place keeps the
-# employment sentence. Pages that already carry it (the tour ask "where I
-# work", the note on the licensed-list page) keep the short footer; on every
-# other page the footer itself carries the policy's employment sentence.
-EMPLOYMENT_ON_PAGE = re.compile(r"where I work|I work at Westminster Place|"
-                                r"author of this guide works at Westminster Place")
-FOOT_SHORT = ("Evanston Senior Care Guide is an independent educational resource\n"
-              "      and currently receives no referral fees or commissions. It is not a\n"
-              "      Westminster Place website and does not speak for Westminster Place.\n")
-FOOT_WITH_EMPLOYMENT = ("Evanston Senior Care Guide is an independent educational resource\n"
-                        "      and currently receives no referral fees or commissions. I work at\n"
-                        "      Westminster Place in Evanston. The guide is my own independent\n"
-                        "      project; it is not a Westminster Place website and does not speak\n"
-                        "      for Westminster Place.\n")
-
-
+# the loop branch). The footer is the same on every page: the guide's own
+# default line, then the sentence that this is not a Westminster Place
+# website (it also gives "them" in the consent sentence its meaning). The
+# footer does not state the author's employment: a page that offers or
+# describes Westminster Place says it there (the tour ask "where I work",
+# the note on the licensed-list page, the passages in the guides that name
+# it), and check-guides.js holds every such page to that. "Who made this
+# guide" in the footer leads to the section of the home page that says who
+# is behind the guide.
 def foot_disclosure(html):
-    """Keep the employment sentence on a page that would otherwise name
-    Westminster Place (in the footer) without it."""
-    assert html.count(FOOT_SHORT) == 1, "footer disclosure not found"
-    if EMPLOYMENT_ON_PAGE.search(html):
-        return html
-    return html.replace(FOOT_SHORT, FOOT_WITH_EMPLOYMENT)
+    """The footer disclosure stands once on every built page, unchanged."""
+    assert html.count(FOOT_DISCLOSURE) == 1, "footer disclosure not found"
+    return html
+
+
+FOOT_DISCLOSURE = ("Evanston Senior Care Guide is an independent educational resource\n"
+                   "      and currently receives no referral fees or commissions. It is not a\n"
+                   "      Westminster Place website and does not speak for Westminster Place.\n")
 
 
 def article_jsonld(g, canon):
