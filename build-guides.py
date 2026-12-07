@@ -429,6 +429,11 @@ SRC = {
                             'https://dph.illinois.gov/topics-services/health-care-regulation/nursing-homes/advance-directives.html'),
     "ilaging_adv_directives": ('Illinois Department on Aging — Advance Directives',
                                'https://ilaging.illinois.gov/aboutus/legal-adv-directives.html'),
+    # Legal Aid Chicago, its own service pages (ACQ-520, gate: OWN_SERVICE_SOURCES, #203), read 2026-12-07.
+    "lac_how_we_help": ('Legal Aid Chicago — How We Help?',
+                        'https://legalaidchicago.org/get-help/how-can-we-help/'),
+    "lac_eligible": ('Legal Aid Chicago — Am I Eligible For Legal Aid?',
+                     'https://legalaidchicago.org/get-help/am-i-eligible-for-legal-aid/'),
     "ilaging_legal_assistance": ('Illinois Department on Aging — Legal Assistance',
                                  'https://ilaging.illinois.gov/programs/legalassistance.html'),
     "idph_poa_form": ('Illinois Department of Public Health — Illinois Statutory Short Form Power of Attorney for Health Care (PDF)',
@@ -4840,7 +4845,8 @@ GUIDES = [
         "bridge": ("Naming who decides your parent&rsquo;s medical care is a "
                "different question from knowing what kind of care they "
                "actually need right now."),
-        "reviewed": "2026-11-17",
+        "reviewed": "2026-12-07",
+        "listed": "2026-11-17",
         "title": "Illinois Advance Directive Forms and Health Care Power of Attorney",
         "h1": "Does my parent need a power of attorney for health care in Illinois?",
         "desc": ("Illinois&rsquo;s four advance directives, where to get the free "
@@ -4856,7 +4862,8 @@ GUIDES = [
                    "close friend. A Power of Attorney for Health Care lets your "
                    "parent name that person themselves, while they still can."),
         "sources": srcs("idph_adv_directives", "ilaging_adv_directives",
-                        "ilaging_legal_assistance", "idph_poa_form"),
+                        "ilaging_legal_assistance", "idph_poa_form",
+                        "lac_how_we_help", "lac_eligible"),
         "body": [
             ("The four advance directives Illinois recognises", [
                 "<p>The Illinois Department of Public Health describes four "
@@ -5013,6 +5020,28 @@ GUIDES = [
                 "provider Service Locator, or call the Senior HelpLine on "
                 "<strong>" + F["ccp_line"] + "</strong> (711 TRS) to ask where to "
                 "start.</p>",
+                "<p>For a parent who lives in Evanston, in suburban Cook County, "
+                "one free legal aid provider is Legal Aid Chicago, which serves "
+                "Chicago and suburban Cook County. It says it provides &ldquo;free civil legal representation to "
+                "residents of Chicago and Suburban Cook County&rdquo; who have "
+                "limited income or special legal needs, and the matters it lists "
+                "include &ldquo;Healthcare Power of Attorney and Living "
+                "Wills&rdquo;, &ldquo;Power of attorney for "
+                "financial/property&rdquo; and &ldquo;Financial exploitation of "
+                "older adults&rdquo;. Its eligibility page (read 7 December 2026) "
+                "says people with limited assets and income at or below 150 "
+                "percent of the federal poverty level are financially eligible, "
+                "with higher income limits for seniors, among others; whether "
+                "your parent qualifies is for Legal Aid Chicago to decide. The "
+                "same page says that because it is funded by the Legal Services "
+                "Corporation, its clients must also fit one of the categories it "
+                "lists, such as a U.S. citizen or a Lawful Permanent Resident. It "
+                "does not handle probate (wills and estates). To ask for help, "
+                "apply online through the link on its "
+                '<a href="https://legalaidchicago.org/get-help/how-can-we-help/">How '
+                "We Help page</a>, which goes to Illinois Legal Aid Online, or "
+                "call <strong>312-341-1070</strong>; it says &ldquo;we do not "
+                "accept requests for assistance by email&rdquo;.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>None of this decides what kind of care is right for your "
