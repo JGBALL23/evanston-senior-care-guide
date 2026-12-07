@@ -719,24 +719,6 @@
    "status": "waiting_on_data",
    "not_before_utc": "2027-01-02T15:00Z",
    "found_utc": "2026-12-05T05:13Z"
-  },
-  {
-   "id": "ACQ-700",
-   "task": "POOL FOURTH PASS: THE POOL IS SPENT THIS WEEK. The operator sends about 72 of the 152 ready first contacts today (7 Dec: about 60 emails in three rounds and up to 12 forms) and the rest by Wednesday, so all 215 organisations of pool-2026-12.csv are written to by Thursday and the partner channel stops unless the pool grows. Add at least 80 new organisations before Thursday 10 Dec, closest to a family's decision first: (1) the about 210 IDPH licences ACQ-670 left unchecked (home services, home nursing, home health, hospice): find each agency's own site; no findable site = one line in the file and move on; (2) hospital and health-system pages for case management, social work, geriatrics and senior services that publish a department address or form (Endeavor/NorthShore Evanston, Glenbrook, Skokie and Highland Park; Ascension Saint Francis; Swedish; Northwestern Lake Forest; Advocate Lutheran General); (3) the same six registries for the towns the first passes left out: Highland Park, Deerfield, Glencoe, Lake Forest, Lake Bluff, Park Ridge, Des Plaines, and Chicago's Uptown, Lincoln Square and Andersonville; (4) senior centers, park district senior programs, township senior services, public libraries' older-adult services and faith community nurse programs in every town of both lists that the pool does not hold yet. One row per organisation in pool-2026-12.csv naming the source, the route (role or general address, or form) and one fact from its own page read this session. Never a person's name or a personal mailbox; no ALCA (its terms forbid it); skip any directory whose terms forbid solicitation and say so. Then write the first contacts under the daily floor (up to 50 a day while fewer than 150 are ready), in equal cells of ten across the versions now under test (A, B, C and the no-link D of F990), each with two sentences only that organisation could receive and the P.S. opt-out line; form messages where there is only a form. Run ops/operator/similarity_guard.py over each cell and rewrite what it holds before marking it ready.",
-   "workstream": "partnerships",
-   "lane": "partnerships",
-   "key": "pool-fourth-pass-2026-12",
-   "priority": 1,
-   "evidence": "7 Dec 2026: ops/growth.json holds 123 ready emails and 29 ready form messages; ops/state.json actions: 43 partner emails sent, 1 listing form; ops/operator/send-pass.txt sends about 60 on Mon 7 Dec and the rest by Wed 9 Dec. Pool 215 = 43 written + 152 ready + 16 on hold + 4 duplicates. ACQ-670's result: 328 IDPH licences in the area, about 210 not yet checked. The owner, 5 Dec 2026: \"the top priority is to get customers, make actual movement\".",
-   "expected_tour_acquisition_value": "Each referral partner who shares the sheet puts the guide in front of a family at the moment it chooses care; without new organisations the partner sends stop on Thursday, before the versions under test can be read on enough sends.",
-   "impact": 4,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker (research and preparation only); the supervising session sends and submits",
-   "done_when": "pool-2026-12.csv holds at least 80 new rows with their source and route (or each source is named as exhausted or blocked with the reason), pool-2026-12.md states the new count per class, and the first contacts written from them are in growth.json ready in equal cells per version.",
-   "status": "ready",
-   "found_utc": "2026-12-07T09:59Z",
-   "source": "supervisor"
   }
  ],
  "completed": [
@@ -18715,6 +18697,37 @@
     "ref": "220"
    },
    "done_utc": "2026-12-07T10:27Z"
+  },
+  {
+   "id": "ACQ-700",
+   "task": "POOL FOURTH PASS: THE POOL IS SPENT THIS WEEK. The operator sends about 72 of the 152 ready first contacts today (7 Dec: about 60 emails in three rounds and up to 12 forms) and the rest by Wednesday, so all 215 organisations of pool-2026-12.csv are written to by Thursday and the partner channel stops unless the pool grows. Add at least 80 new organisations before Thursday 10 Dec, closest to a family's decision first: (1) the about 210 IDPH licences ACQ-670 left unchecked (home services, home nursing, home health, hospice): find each agency's own site; no findable site = one line in the file and move on; (2) hospital and health-system pages for case management, social work, geriatrics and senior services that publish a department address or form (Endeavor/NorthShore Evanston, Glenbrook, Skokie and Highland Park; Ascension Saint Francis; Swedish; Northwestern Lake Forest; Advocate Lutheran General); (3) the same six registries for the towns the first passes left out: Highland Park, Deerfield, Glencoe, Lake Forest, Lake Bluff, Park Ridge, Des Plaines, and Chicago's Uptown, Lincoln Square and Andersonville; (4) senior centers, park district senior programs, township senior services, public libraries' older-adult services and faith community nurse programs in every town of both lists that the pool does not hold yet. One row per organisation in pool-2026-12.csv naming the source, the route (role or general address, or form) and one fact from its own page read this session. Never a person's name or a personal mailbox; no ALCA (its terms forbid it); skip any directory whose terms forbid solicitation and say so. Then write the first contacts under the daily floor (up to 50 a day while fewer than 150 are ready), in equal cells of ten across the versions now under test (A, B, C and the no-link D of F990), each with two sentences only that organisation could receive and the P.S. opt-out line; form messages where there is only a form. Run ops/operator/similarity_guard.py over each cell and rewrite what it holds before marking it ready.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "key": "pool-fourth-pass-2026-12",
+   "priority": 1,
+   "evidence": "7 Dec 2026: ops/growth.json holds 123 ready emails and 29 ready form messages; ops/state.json actions: 43 partner emails sent, 1 listing form; ops/operator/send-pass.txt sends about 60 on Mon 7 Dec and the rest by Wed 9 Dec. Pool 215 = 43 written + 152 ready + 16 on hold + 4 duplicates. ACQ-670's result: 328 IDPH licences in the area, about 210 not yet checked. The owner, 5 Dec 2026: \"the top priority is to get customers, make actual movement\".",
+   "expected_tour_acquisition_value": "Each referral partner who shares the sheet puts the guide in front of a family at the moment it chooses care; without new organisations the partner sends stop on Thursday, before the versions under test can be read on enough sends.",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only); the supervising session sends and submits",
+   "done_when": "pool-2026-12.csv holds at least 80 new rows with their source and route (or each source is named as exhausted or blocked with the reason), pool-2026-12.md states the new count per class, and the first contacts written from them are in growth.json ready in equal cells per version.",
+   "status": "done",
+   "found_utc": "2026-12-07T09:59Z",
+   "source": "supervisor",
+   "result": "Fourth pool pass, 7 Dec 2026, four research agents. 109 new rows in ops/research/pool-2026-12.csv (324 in all), each with registry, route and a fact read today: IDPH home health/nursing/hospice 42, IDPH home services 40, hospitals 10 (all phone only), list-2 towns elder law/care managers/adult day 10, senior centers/libraries/faith nurse 7. First contacts in ops/proposals/pool-batch3-fourth-pass-2026-12.md and growth.json ready: 32 emails em-1210s01..s32 in cells of 8 per version A, B, C, D, and 6 form messages fm-1210-s01..s06, not before Thu 10 Dec 14:00 UTC. Duplicate check clean (Gmail in:sent by domain, state/growth hashes, names). Similarity guard 38/38 ok after one rewrite. Skipped 13 forms (11 phone required) and held 3 thin facts. Short of the hoped 80 contacts: remaining sources are mostly no-site or phone-only; NASMM reCAPTCHA, IDoA locator 500, several park districts 403. Number to move: replies from a person per version.",
+   "verdicts": "pool +109 rows, +38 first contacts",
+   "sources": [
+    "data.illinois.gov IDPH directories p7mg-cnpx, bcew-kt67, havn-xxw6, 9miz-pbzm",
+    "NAELA and ISBA public listings",
+    "organisations' own sites read 7 Dec 2026"
+   ],
+   "lesson": "Phone-required contact forms are the main loss on home care franchises (11 of 19 forms); the email-reachable pool from registries is about one in three licences with a site.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/pool-batch3-fourth-pass-2026-12.md"
+   },
+   "done_utc": "2026-12-07T10:32Z"
   }
  ],
  "blocked": [],
@@ -18725,7 +18738,7 @@
   "picked": "none",
   "why": "Worked: idle start 30 min after the last session, nothing due; Make GSC read of 2 Dec already recorded; stopped: no-worthwhile-work; resume: monitor 14:17Z, ACQ-603 and project step 15:00Z"
  },
- "last_verified_action": "ACQ-438 done 2026-12-07T10:27Z: Review PR #220 against main (branch claude/mesulam-family-groups, b4b8896 + 5a7ee23): one sourced paragraph in dementia-evaluation-parent-illinois on the Mesul…",
+ "last_verified_action": "ACQ-700 done 2026-12-07T10:32Z: Fourth pool pass, 7 Dec 2026, four research agents. 109 new rows in ops/research/pool-2026-12.csv (324 in all), each with registry, route and a fact read today…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -19702,13 +19715,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeCT2QUPEHEaMVttga",
-   "utc": "2026-12-07T10:27Z",
+   "utc": "2026-12-07T10:32Z",
    "since_utc": "2026-12-07T10:12Z",
    "productive_min": 8,
    "deliverables": [
     "verification:ops/reviews/live/dementia-evaluation-parent-illinois.md",
     "verification:ops/reviews/live/dementia-evaluation-parent-illinois.md",
-    "pr:220"
+    "pr:220",
+    "email_draft:ops/proposals/pool-batch3-fourth-pass-2026-12.md"
    ]
   },
   "monitor": {
