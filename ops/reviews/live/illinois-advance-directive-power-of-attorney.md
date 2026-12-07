@@ -91,3 +91,13 @@ Independent reader (agent in cse_014eaiScytTJqHdjp1BBxvFg), branch claude/poa-le
 
 Reopened: "the legal aid provider for Chicago and suburban Cook County" is not in either Legal Aid Chicago page (they say only that it serves Chicago and suburban Cook County); correct to "one free legal aid provider is Legal Aid Chicago, which serves Chicago and suburban Cook County" (correction above; one recommended addition, the LSC citizenship/immigration requirement)
 Reader: agent in cse_014eaiScytTJqHdjp1BBxvFg
+
+## Reader check 2026-12-07
+
+Independent reader, branch claude/poa-legal-aid-chicago-20261207 at b894183 (built page _dist/guides/illinois-advance-directive-power-of-attorney/index.html carries both changed sentences as in build-guides.py). quotecheck: 12 quotations, 12 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 6 cited pages, 0 unreadable (the one short term not found, "responsible party", is a Related guides title, not a quotation). Both Legal Aid Chicago pages fetched and read today (200). The commit changes no link; the How We Help link is live.
+
+- "For a parent who lives in Evanston, in suburban Cook County, one free legal aid provider is Legal Aid Chicago, which serves Chicago and suburban Cook County." Source (Legal Aid Chicago, How We Help?): "Legal Aid Chicago provides free civil legal representation to residents of Chicago and Suburban Cook County (statewide for migrant and human trafficking) who have limited income or special legal needs in the following areas:"; (Am I Eligible For Legal Aid?, Service Area:): "Chicago and Suburban Cook County"; (footer, About Legal Aid Chicago): "Legal Aid Chicago provides free legal assistance in civil cases to people living in Chicago and suburban Cook County." Same scope (place right; "one ... provider" no longer claims it is the only one; the reopened error is gone).
+- "The same page says that because it is funded by the Legal Services Corporation, its clients must also fit one of the categories it lists, such as a U.S. citizen or a Lawful Permanent Resident." Source (Am I Eligible For Legal Aid?, Other Eligibility:): "Because we are funded by the Legal Services Corporation, our clients must also fit one of the following categories: U.S. citizen Lawful Permanent Resident A victim of human trafficking, domestic violence, sexual assault, or other crimes which are included in the U visa laws Asylee or refugee ..." Same scope (every Legal Aid Chicago client; attributed to the eligibility page; the two named categories are on the list, "such as" leaves the rest to the page).
+
+Corrections verified
+Reader: agent in cse_014eaiScytTJqHdjp1BBxvFg

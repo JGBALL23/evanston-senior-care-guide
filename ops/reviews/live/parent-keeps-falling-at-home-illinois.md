@@ -28,3 +28,16 @@ Note: no earlier review packet existed in this directory for this slug, so this 
 Quotations checked (changed sentences): 10 (plus 1 short term). Claims scope-checked: 12. Scope defects: 0. Corrections required: 0. Recommended additions: 4.
 Corrections verified
 Reader: agent in cse_014eaiScytTJqHdjp1BBxvFg
+
+## Reader check 2026-12-07 (commit 3faff7a)
+
+Commit 3faff7a on claude/falls-local-help-20261207 (applies Recommended additions 1-4 above). Clone: /tmp/reader-parent-keeps-falling-at-home-illinois-2 (branch is based on current main). quotecheck: 33 quotations, 33 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 4 short terms, 0 not found; 17 cited pages, 0 unreadable. The reader also fetched the ICC, File of L.I.F.E. and Levy Fitness & Wellness pages on 7 Dec 2026 (all HTTP 200). build-guides.py and _dist carry the same text. No link was added or changed; the File of L.I.F.E. link still resolves (HTTP 200).
+
+- "IDoA also says ICC does not provide "installed grab bars or shower benches/seats, or electric scooters/wheelchairs."" -- Source (ICC page, list ending under "Smart Home Technology", before "Program Costs"): "ICC does not provide hearing aids (but does offer other hearing assistance items), prescription items, installed grab bars or shower benches/seats, or electric scooters/wheelchairs." -- FOUND word for word; same scope (ICC, Illinois, 60+); a partial list, accurate as far as it goes.
+- "To find a provider that can refer your parent, use the Department's service locator; for the status of a referral already sent, IDoA lists the Illinois Assistive Technology Program (IATP) at 217-522-7985." -- Source (ICC page, "Contact"): "If you feel you would benefit from the ICC program, please use the service locator tool to find a provider that can submit a referral on your behalf." and (heading "Illinois Care Connections (ICC)"): "If you have questions about the status of a referral that was submitted on your behalf, please contact IATP ( iatp.care@iltech.org or 217-522-7985 ) with any questions." -- Same scope (ICC applicants; IATP number limited to the status of a referral already submitted, as the source limits it); phone number matches today. (Optional, not a defect: the locator could be linked, https://webapps.illinois.gov/AGE/ProviderProfileSearch, as the ICC page links it.)
+- "The City adds that a power of attorney, a living will or Do Not Resuscitate (DNR) papers may also go in the pouch." -- Source (cityofevanston.org, heading "File of L.I.F.E"): "Other important information may be placed in the pouch: power of attorney, living will, Do Not Resuscitate (DNR) documentation, etc." -- Same scope (Evanston residents; the paragraph opens "If your parent lives in Evanston"); "may" kept.
+- "The fitness room is free for Levy members; for non-members the City lists $26 a month for residents and $32 a month for non-residents." -- Source (Levy Fitness & Wellness page, heading "Levy Fitness Center Fees"): "Levy Members Free for Levy members Non-Members: Residents: $26 a month Non-Residents: $32 a month" -- Same scope (Levy Fitness Room, Evanston; resident/non-resident split kept); figures match the page today.
+
+Quotations checked (changed sentences): 1. Claims scope-checked: 4. Scope defects: 0. Corrections required: 0.
+Corrections verified
+Reader: agent in cse_014eaiScytTJqHdjp1BBxvFg
