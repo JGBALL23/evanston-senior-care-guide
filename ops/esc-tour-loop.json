@@ -19417,6 +19417,32 @@
     "ref": "ops/reviews/does-medicare-pay-for-palliative-care.md"
    },
    "done_utc": "2026-12-07T17:43Z"
+  },
+  {
+   "id": "ACQ-727",
+   "task": "Publish batch: port does-medicare-pay-for-palliative-care (drafts 783b83b) into a new batch branch claude/publish-batch-20261207-2 from main (no publish batch open): GUIDES dict, CARDS entry, SRC entries (mccm, macp), a related link only where the packet suggests one; build, the five checks, every suite, quotation checker; open one review PR 'Publish batch: 1 guides'.",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "plan",
+   "key": "publish-batch:20261207-2",
+   "priority": 1,
+   "evidence": "ops/reviews/does-medicare-pay-for-palliative-care.md: counts line, 'Verdict: publish-ready after corrections', 'Corrections verified: 2026-12-07'.",
+   "expected_tour_acquisition_value": "Puts a guide for families searching 'palliative care medicare' (10 suggestions, 7 Dec) one merge from live; it ends on the site's assessment and tour path.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the page ported, every suite passing, controller/package/batch set",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "score": 6.0,
+   "status": "done",
+   "found_utc": "2026-12-07T17:43Z",
+   "result": "Publish batch PR #227 (claude/publish-batch-20261207-2 from main, 122b929): ported does-medicare-pay-for-palliative-care (drafts 783b83b) with GUIDES dict, CARDS (blurb from the verified description), SRC cms_palliative_synthesis/va_palliative/mccm/macp, RELATED plus inbound from hospice and home health guides. test.js 768/768, check-guides 6227/0, all tools suites pass; citations: 2 pre-existing truleeevanston.com 403s; mobile-nav not run (browser). For the next daily package.",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "#227"
+   },
+   "done_utc": "2026-12-07T17:48Z",
+   "minutes": 5
   }
  ],
  "blocked": [],
@@ -19427,7 +19453,7 @@
   "picked": "none",
   "why": "Worked: I01 link inspection after deploy 3870a9f clean (8/8), tour check 0; stopped: no-worthwhile-work; resume: sweeps due 17:44Z"
  },
- "last_verified_action": "ACQ-726 done 2026-12-07T17:43Z: Independent reader agent checked drafts 783b83b: C1-C9 and R1-R5 hold; the 3 quotations the checker could not decode were found word for word in Medicare.gov's…",
+ "last_verified_action": "ACQ-727 done 2026-12-07T17:48Z: Publish batch PR #227 (claude/publish-batch-20261207-2 from main, 122b929): ported does-medicare-pay-for-palliative-care (drafts 783b83b) with GUIDES dict, CAR…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -20404,16 +20430,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeArnAeCVEWeXJdTm8",
-   "utc": "2026-12-07T17:43Z",
+   "utc": "2026-12-07T17:48Z",
    "since_utc": "2026-12-07T17:27Z",
-   "productive_min": 14,
+   "productive_min": 19,
    "deliverables": [
     "review_packet:ops/reviews/does-medicare-pay-for-palliative-care.md",
     "pr:#226",
     "verification:ops/reviews/live/selling-parents-house-illinois-medicaid.md",
     "correction:drafts 783b83b",
     "verification:ops/reviews/live/selling-parents-house-illinois-medicaid.md",
-    "verification:ops/reviews/does-medicare-pay-for-palliative-care.md"
+    "verification:ops/reviews/does-medicare-pay-for-palliative-care.md",
+    "publish_pr:#227"
    ]
   },
   "monitor": {
@@ -24663,7 +24690,7 @@
     216,
     217
    ],
-   "batch": 218,
+   "batch": 227,
    "accuracy": 226,
    "out": [],
    "excluded": [],
@@ -24768,8 +24795,10 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     227
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-08T05:27Z",
     "last_planned_utc": "2026-12-07T17:27Z",
     "last_plan_result": "7 Dec 2026 17:3xZ: one page on drafts not on main (does-medicare-pay-for-palliative-care, 3f6dfa7) and it has no review packet yet, so nothing qualifies for packaging; its review is queued by the draft-review sweep this session.",
@@ -25184,10 +25213,10 @@
     "evidence": "ops/reviews/ packets; open pull requests; the asset on drafts and its absence from main.",
     "output": "One publish-batch task for this session (key publish-batch:<YYYYMMDD>-<n>) covering all of them: procedure step 7, Publish package.",
     "why": "Publishing is the step that turns drafts into visitors.",
-    "last_checked_utc": "2026-12-07T05:56Z",
-    "next_check_utc": "2026-12-07T17:56Z",
-    "last_result": "7 Dec 2026: no page on drafts that is not on main; nothing qualifies for packaging. Package #214 (second cut 05:55Z) already carries every verified review PR.",
-    "last_added": 0
+    "last_checked_utc": "2026-12-07T17:43Z",
+    "next_check_utc": "2026-12-08T05:43Z",
+    "last_result": "7 Dec 2026: does-medicare-pay-for-palliative-care qualifies (packet counts line, publish-ready after corrections, Corrections verified 7 Dec by reader agent); no publish batch open (#90 superseded). Batch task added.",
+    "last_added": 1
    },
    {
     "id": "draft-review",
@@ -25357,6 +25386,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-07T17:43Z publish-ready +1: 7 Dec 2026: does-medicare-pay-for-palliative-care qualifies (packet counts line, publish-ready after corrections, Corrections verified 7 Dec by reader agent); …",
    "2026-12-07T17:41Z competitor-gaps +0: 7 Dec 2026: candidates were the pages with the most Search Console impressions in Make's 2 Dec read (does-medicare-pay-for-senior-care 1239, va-caregiver-suppo…",
    "2026-12-07T17:41Z asset-gaps +0: 7 Dec 2026 (second pass): no Search Console read newer than Make's of 2 Dec; main 80 slugs, drafts adds only does-medicare-pay-for-palliative-care (under corre…",
    "2026-12-07T17:32Z freshness +1: 7 Dec 2026: dollar figures in the 16 guides published since the 30 Nov pass (main _dist), mapped to queued refreshes ACQ-043/076/201/213. New: selling-parents-…",
@@ -25415,8 +25445,7 @@
    "2026-12-02T05:09Z search-presence +0: Checked 2 Dec 2026 in the research web-search index (not Google): 'assisted living cost evanston il', 'respite care evanston il elderly parent' and the domain.…",
    "2026-12-02T05:00Z asset-gaps +0: Checked 2 Dec 2026: the Search Console read of 25 Nov (still the newest; every query with 3+ impressions maps to a live guide: Medicare/assisted living -> does…",
    "2026-12-02T05:00Z publish-ready +0: Read every packet in ops/reviews/ on 2 Dec 2026 against main's build-guides.py: every reviewed page is on main already (#135 merged with #129); nothing on draf…",
-   "2026-12-02T00:03Z channel-yield +0: Read 2 Dec 2026: cloud.json scoreboard.daily 25 Nov-1 Dec and metrics.per_tag; growth.json ready. Facebook remains the only channel producing genuine visitors …",
-   "2026-12-01T20:40Z draft-review +0: Read 1 Dec 2026: drafts build-guides.py vs main: one drafts page not on main (illinois-hire-family-member-caregiver); its packet ops/reviews/illinois-hire-fami…"
+   "2026-12-02T00:03Z channel-yield +0: Read 2 Dec 2026: cloud.json scoreboard.daily 25 Nov-1 Dec and metrics.per_tag; growth.json ready. Facebook remains the only channel producing genuine visitors …"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
