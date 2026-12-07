@@ -10,7 +10,7 @@ When a draft is written for a topic, move it to **Done** with the date.
 
 ## Open
 
-(none yet; the ESCG worker adds topics with public evidence here)
+- Our parent is seriously ill: does Medicare pay for palliative care (what Part A and Part B cover, how it differs from hospice, what a Medicare Advantage plan may add), and how does a family near Evanston ask for it? Evidence: search autocomplete, search engine, 2026-12-07 ('palliative care medicare' with 10 suggestions, incl. 'palliative care medicare coverage', 'palliative care medicare part b', 'palliative care medicare advantage'). Not covered by: medicare-hospice-benefit-explained (hospice only; mentions palliative care once). Added by the ESCG worker 2026-12-07.
 
 ## Done
 - Our parents want to move together, but only one of them needs assisted living or memory care: can a couple live together in an Illinois assisted living or memory care, how is a second person priced, and what happens when one of them needs more care than the other? Evidence: question families asked in public, national caregiver Q&A forum, 2022-07; question families asked in public, national caregiver Q&A forum, 2022-06; question families asked in public, national caregiver Q&A forum, 2021-02; question families asked in public, national caregiver Q&A forum, 2018-03. Covered on main as couple-different-care-needs-assisted-living-illinois (published with the 4 Dec 2026 package; live, HTTP 200 on 2026-12-06); moved from Open by the ESCG worker 2026-12-06 (cse_014eaiSamK6wFivh3GRAFJow).
