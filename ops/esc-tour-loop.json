@@ -736,46 +736,10 @@
    "executor": "worker (research and preparation only)",
    "done_when": "Review PR against main open with before-numbers, checks passing and every changed sentence verified by an independent reader; PR number in planner/lanes[id=search]/open_prs.",
    "score": 3.0,
-   "status": "ready",
-   "found_utc": "2026-12-07T13:45Z"
-  },
-  {
-   "id": "ACQ-706",
-   "task": "LOCAL SEARCH 2 of 3 (ACQ-703): 'assisted living cost evanston il' (the only local query with impressions: 14 at position 74.2 in Make's 2 Dec read). Live guide assisted-living-cost-illinois (title 'What Assisted Living Actually Costs in Evanston and Illinois', last title change before 7 Nov; the 27 Nov commit changed a footnote only: confirm the 28-day rule for title and description in git log first). Review PR against main from current main: title and description in the searched wording (assisted living cost, Evanston IL), first screen stating what the guide can and cannot say about an Evanston price from its own sourced figures; no community prices beyond what the page already sources. Before-numbers in the PR body; independent reader.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "local:assisted-living-cost-evanston-title",
-   "priority": 1,
-   "evidence": "Web search 7 Dec 2026 'assisted living Evanston IL': page one all directories (seniorliving.org x5, caring.com, aplaceformom, seniorly, care.com) quoting Evanston averages from $3,930 to $5,917. Make GSC read 2 Dec: query 'assisted living cost evanston il' 14 impressions, 0 clicks, position 74.2; assisted-living-cost-illinois 3 impressions, position 54.0.",
-   "expected_tour_acquisition_value": "Number: impressions and position for 'assisted living cost evanston il' (today 14 a month at 74.2). Cost is the decision-stage question an Evanston family asks just before touring.",
-   "impact": 3,
-   "confidence": 2,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "Review PR against main open with before-numbers, checks passing and every changed sentence verified by an independent reader, or a recorded verdict that the 28-day rule blocks it with the date it opens.",
-   "score": 3.0,
-   "status": "ready",
-   "found_utc": "2026-12-07T13:45Z"
-  },
-  {
-   "id": "ACQ-707",
-   "task": "LOCAL SEARCH 3 of 3 (ACQ-703): 'nursing home Evanston IL' / 'nursing home evanston il inspection'. Page one is ProPublica, readyrule, elderguide, nursinghomedata and directories; our live nursing-homes-evanston (added 29 Nov) has no Search Console row yet and its own title is inside its 28-day window. The live-page change: one contextual link to /guides/nursing-homes-evanston/ inside the body of check-illinois-inspection-records (4 impressions in the week to 4 Dec, the inspection guide families reach) where it explains Care Compare inspection reports, as a review PR against main from current main; confirm in git log that the sentence or section touched has not changed in 28 days. Independent reader on the changed sentence.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "local:nursing-homes-evanston-inbound-link",
-   "priority": 1,
-   "evidence": "Web search 7 Dec 2026 'nursing home Evanston IL inspection': page one = projects.propublica.org (7 Evanston homes), readyrule.com, elderguide.com, nursinghomedata.org: inspection-record pages, the kind of answer nursing-homes-evanston gives from Care Compare. GSC week 28 Nov-4 Dec: check-illinois-inspection-records 4 impressions; nursing-homes-evanston none.",
-   "expected_tour_acquisition_value": "Number: impressions for nursing-homes-evanston (today 0). The Evanston nursing-home page is the local answer to an inspection search; a link from the inspection guide gives Google a path to it.",
-   "impact": 2,
-   "confidence": 2,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "Review PR against main open with the link, checks passing and the changed sentence verified by an independent reader; PR number in planner/lanes[id=search]/open_prs.",
-   "score": 4.0,
-   "status": "ready",
-   "found_utc": "2026-12-07T13:45Z"
+   "status": "waiting_on_owner",
+   "found_utc": "2026-12-07T13:45Z",
+   "note": "7 Dec 2026 (cse_014eaiSf3TZi5X7iD5bX4LuT): blocked by owner decision D-009 (6 Nov: title and H1 of independent-living-evanston unchanged), pinned by check-guides.js 'IL guide: title unchanged (D-009)'. Re-pinning a test is allowed only for a sourced correction or figure refresh, so the title change needs a yes. Decision for the next package: 'Retitle the independent living guide to Independent Living in Evanston, IL (it already sits at position 5.0 for that search)? A yes lifts D-009 and re-pins that one test.' A description-only change would not raise impressions, so nothing was built. Tried: git log and check-guides.js on main 7 Dec; stopped by: D-009 pin.",
+   "waiting_for": "a yes or no on lifting D-009 for the independent living guide title (supervising session answers per OWNER'S WORD addendum)"
   }
  ],
  "completed": [
@@ -18844,6 +18808,105 @@
    },
    "done_utc": "2026-12-07T13:45Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-708",
+   "task": "Verify the title and description changed in assisted-living-cost-illinois by commit 9e8a2a1 (branch claude/local-cost-evanston-title-20261207)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:assisted-living-cost-illinois:9e8a2a1",
+   "priority": 1,
+   "evidence": "commit 9e8a2a1 on claude/local-cost-evanston-title-20261207 (ACQ-706)",
+   "expected_tour_acquisition_value": "quality gate before the search change reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-07T13:50Z",
+   "result": "Reader agent (fresh context, this session) checked commit 9e8a2a1 (title and description of assisted-living-cost-illinois) against CareScout 2025 survey table and methodology read 7 Dec 2026: $6,219 a month Illinois median same scope; no Evanston median published (regions by MSA) holds; 0 quotations, 0 scope defects, 0 corrections. Corrections verified. Reader: agent in cse_014eaiSf3TZi5X7iD5bX4LuT.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/assisted-living-cost-illinois.md"
+   },
+   "done_utc": "2026-12-07T13:55Z"
+  },
+  {
+   "id": "ACQ-706",
+   "task": "LOCAL SEARCH 2 of 3 (ACQ-703): 'assisted living cost evanston il' (the only local query with impressions: 14 at position 74.2 in Make's 2 Dec read). Live guide assisted-living-cost-illinois (title 'What Assisted Living Actually Costs in Evanston and Illinois', last title change before 7 Nov; the 27 Nov commit changed a footnote only: confirm the 28-day rule for title and description in git log first). Review PR against main from current main: title and description in the searched wording (assisted living cost, Evanston IL), first screen stating what the guide can and cannot say about an Evanston price from its own sourced figures; no community prices beyond what the page already sources. Before-numbers in the PR body; independent reader.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "local:assisted-living-cost-evanston-title",
+   "priority": 1,
+   "evidence": "Web search 7 Dec 2026 'assisted living Evanston IL': page one all directories (seniorliving.org x5, caring.com, aplaceformom, seniorly, care.com) quoting Evanston averages from $3,930 to $5,917. Make GSC read 2 Dec: query 'assisted living cost evanston il' 14 impressions, 0 clicks, position 74.2; assisted-living-cost-illinois 3 impressions, position 54.0.",
+   "expected_tour_acquisition_value": "Number: impressions and position for 'assisted living cost evanston il' (today 14 a month at 74.2). Cost is the decision-stage question an Evanston family asks just before touring.",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "Review PR against main open with before-numbers, checks passing and every changed sentence verified by an independent reader, or a recorded verdict that the 28-day rule blocks it with the date it opens.",
+   "score": 3.0,
+   "status": "done",
+   "found_utc": "2026-12-07T13:45Z",
+   "result": "PR #221 (claude/local-cost-evanston-title-20261207, head 9e8a2a1): assisted-living-cost-illinois title \"Assisted Living Cost in Evanston, IL and Across Illinois\" and description in the words of \"assisted living cost evanston il\" (Make 2 Dec: 14 impressions, position 74.2); H1, body, dates unchanged; title unchanged since before 7 Nov (28-day rule holds). Before-numbers in the PR body (page 0/3/54.0; query 0/14/74.2). Reader verified (ACQ-708). All suites pass; check-citations 2 dead = truleeevanston 403 to scripts, untouched. Number to move: impressions and position for the query, re-read 28 days after live.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "221"
+   },
+   "done_utc": "2026-12-07T13:55Z"
+  },
+  {
+   "id": "ACQ-709",
+   "task": "Verify the sentence commit 9c8a74f (branch claude/local-nursing-homes-evanston-link-20261207) added to check-illinois-inspection-records",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:check-illinois-inspection-records:9c8a74f",
+   "priority": 1,
+   "evidence": "commit 9c8a74f (ACQ-707)",
+   "expected_tour_acquisition_value": "quality gate before the link reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-07T13:52Z",
+   "result": "Reader agent (fresh context, this session) checked commit 9c8a74f: the one added sentence in check-illinois-inspection-records matches the linked nursing-homes-evanston sections (Medicare rehab after a hospital stay, split Original Medicare/Advantage) and the IDoA regional ombudsman list (City of Evanston office); page quotations 5/5 FOUND; 9 ilga.gov pages read by hand, unchanged sentences hold. No corrections. Corrections verified. Reader: agent in cse_014eaiSf3TZi5X7iD5bX4LuT.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/check-illinois-inspection-records.md"
+   },
+   "done_utc": "2026-12-07T13:55Z"
+  },
+  {
+   "id": "ACQ-707",
+   "task": "LOCAL SEARCH 3 of 3 (ACQ-703): 'nursing home Evanston IL' / 'nursing home evanston il inspection'. Page one is ProPublica, readyrule, elderguide, nursinghomedata and directories; our live nursing-homes-evanston (added 29 Nov) has no Search Console row yet and its own title is inside its 28-day window. The live-page change: one contextual link to /guides/nursing-homes-evanston/ inside the body of check-illinois-inspection-records (4 impressions in the week to 4 Dec, the inspection guide families reach) where it explains Care Compare inspection reports, as a review PR against main from current main; confirm in git log that the sentence or section touched has not changed in 28 days. Independent reader on the changed sentence.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "local:nursing-homes-evanston-inbound-link",
+   "priority": 1,
+   "evidence": "Web search 7 Dec 2026 'nursing home Evanston IL inspection': page one = projects.propublica.org (7 Evanston homes), readyrule.com, elderguide.com, nursinghomedata.org: inspection-record pages, the kind of answer nursing-homes-evanston gives from Care Compare. GSC week 28 Nov-4 Dec: check-illinois-inspection-records 4 impressions; nursing-homes-evanston none.",
+   "expected_tour_acquisition_value": "Number: impressions for nursing-homes-evanston (today 0). The Evanston nursing-home page is the local answer to an inspection search; a link from the inspection guide gives Google a path to it.",
+   "impact": 2,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "Review PR against main open with the link, checks passing and the changed sentence verified by an independent reader; PR number in planner/lanes[id=search]/open_prs.",
+   "score": 4.0,
+   "status": "done",
+   "found_utc": "2026-12-07T13:45Z",
+   "result": "PR #222 (claude/local-nursing-homes-evanston-link-20261207, head 9c8a74f): one sentence linking /guides/nursing-homes-evanston/ in check-illinois-inspection-records, section \"How to check an Evanston community's record\" (unchanged since before 9 Nov; the Care Compare section changed 2 Dec so left alone). Before-numbers: inspection guide 0/3/11.3, nursing-homes-evanston no Search Console row. Reader verified (ACQ-709). All suites pass. Number to move: impressions for nursing-homes-evanston (today 0).",
+   "deliverable": {
+    "type": "pr",
+    "ref": "222"
+   },
+   "done_utc": "2026-12-07T13:55Z",
+   "minutes": 5
   }
  ],
  "blocked": [],
@@ -18854,7 +18917,7 @@
   "picked": "none",
   "why": "Worked: idle start, nothing due; tour-request check clean (0 in 3 days); stopped: no-worthwhile-work; resume: monitor 14:17Z"
  },
- "last_verified_action": "ACQ-703 done 2026-12-07T13:45Z: (1) Baseline written beside PR #198's before-numbers in ops/research/pr198-before-numbers.md (PR merged 6 Dec 09:47Z, so its body is copied there rather than e…",
+ "last_verified_action": "ACQ-707 done 2026-12-07T13:55Z: PR #222 (claude/local-nursing-homes-evanston-link-20261207, head 9c8a74f): one sentence linking /guides/nursing-homes-evanston/ in check-illinois-inspection-re…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -19831,12 +19894,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf3TZi5X7iD5bX4LuT",
-   "utc": "2026-12-07T13:45Z",
+   "utc": "2026-12-07T13:55Z",
    "since_utc": "2026-12-07T13:42Z",
-   "productive_min": 4,
+   "productive_min": 9,
    "deliverables": [
     "email_draft:ops/proposals/followup-eldersmart-planner.md, ops/proposals/followup-residential-home-health-planner.md",
-    "data:ops/research/pr198-before-numbers.md; ACQ-705, ACQ-706, ACQ-707"
+    "data:ops/research/pr198-before-numbers.md; ACQ-705, ACQ-706, ACQ-707",
+    "verification:ops/reviews/live/assisted-living-cost-illinois.md",
+    "pr:221",
+    "verification:ops/reviews/live/check-illinois-inspection-records.md",
+    "pr:222"
    ]
   },
   "monitor": {
@@ -24279,9 +24346,11 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
     "open_prs": [
-     220
+     220,
+     221,
+     222
     ],
-    "owner_open": 1,
+    "owner_open": 3,
     "cooldown_until_utc": "2026-12-09T08:36Z",
     "last_planned_utc": "2026-12-07T08:36Z",
     "last_plan_result": "7 Dec 2026: crawl of the live sitemap (83 URLs): every page 200, canonical self, one h1, description and structured data present, none noindex; all 79 main guides in the sitemap; only /privacy.html lacks a description and JSON-LD (no search demand, not a gap worth a PR). No new Search Console read …"
