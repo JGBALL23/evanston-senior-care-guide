@@ -18733,10 +18733,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-07T09:27Z",
+  "utc": "2026-12-07T10:33Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: idle start 30 min after the last session, nothing due; Make GSC read of 2 Dec already recorded; stopped: no-worthwhile-work; resume: monitor 14:17Z, ACQ-603 and project step 15:00Z"
+  "picked": "ACQ-438 done, ACQ-701 done, ACQ-702 done, ACQ-700 done",
+  "why": "Worked: PR #220 (Mesulam family support groups, two readers verified) and pool fourth pass (+109 rows, 32 emails and 6 forms ready from 10 Dec); stopped: no-worthwhile-work; resume: monitor 14:17Z"
  },
  "last_verified_action": "ACQ-700 done 2026-12-07T10:32Z: Fourth pool pass, 7 Dec 2026, four research agents. 109 new rows in ops/research/pool-2026-12.csv (324 in all), each with registry, route and a fact read today…",
  "last_stop": {
@@ -19714,21 +19714,68 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeCT2QUPEHEaMVttga",
-   "utc": "2026-12-07T10:32Z",
-   "since_utc": "2026-12-07T10:12Z",
-   "productive_min": 8,
-   "deliverables": [
-    "verification:ops/reviews/live/dementia-evaluation-parent-illinois.md",
-    "verification:ops/reviews/live/dementia-evaluation-parent-illinois.md",
-    "pr:220",
-    "email_draft:ops/proposals/pool-batch3-fourth-pass-2026-12.md"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-07T02:17Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeCT2QUPEHEaMVttga",
+    "start_utc": "2026-12-07T10:12Z",
+    "end_utc": "2026-12-07T10:33Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: PR #220 (Mesulam family support groups, two readers verified) and pool fourth pass (+109 rows, 32 emails and 6 forms ready from 10 Dec); stopped: no-worthwhile-work; resume: monitor 14:17Z",
+    "done": 4,
+    "changed": 8,
+    "tasks": "ACQ-438 done, ACQ-701 done, ACQ-702 done, ACQ-700 done",
+    "next": "no",
+    "wake_minutes": 194,
+    "next_due_utc": "2026-12-07T14:17Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.6,
+    "budget_used_hours_7d": 8.2,
+    "productive_min": 8,
+    "deliverables": [
+     "verification:ops/reviews/live/dementia-evaluation-parent-illinois.md",
+     "verification:ops/reviews/live/dementia-evaluation-parent-illinois.md",
+     "pr:220",
+     "email_draft:ops/proposals/pool-batch3-fourth-pass-2026-12.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Ready tasks: all 4 done. Package: cut and #214 merged 09:49Z; second cut for #220 not possible (window closed 10:30Z, #214 already merged): #220 enters the 8 Dec package. Plan: not due (cooldown ends 17:55Z). Sweeps: none due (competitor-gaps, freshness 17:44Z). Backlog discovery: resting until 8 Dec 01:52Z. Frontier: none open. Projects: none due (next step 15:00Z). Daily floor: (1) done; (2) partners: 38 first contacts written today, more blocked because remaining registry rows are no-site or phone-only and 11 of 19 forms require a phone; (3) local-search improvement: PR #220; (4) study block: the weakest number (replies from a person) is read per version on Wed 9 Dec, and the 6 Dec study…",
+    "resume_when": "monitor due 14:17Z; ACQ-603 and project step 15:00Z; sweeps 17:44Z; planner 17:55Z",
+    "sweep_due_left": [],
+    "sessions_24h": 32,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": "second cut: window closed at 10:30Z before #220 was verified; today's package #214 was already merged at 09:49Z",
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScXXSsXy1QfRR2ry3h",
     "start_utc": "2026-12-07T09:27Z",
@@ -23946,62 +23993,10 @@
      "planning: publish"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbmey3hF7sHAw6eDDj",
-    "start_utc": "2026-12-04T18:46Z",
-    "end_utc": "2026-12-04T18:46Z",
-    "launch": "completion of cse_014eaiSeC3Dm5p4QiSd6bnsY",
-    "outcome": "Worked: nothing due; no study opened (945 answered, 148 in 24h with 0 tasks; 25 referrer emails already prepared today, 21 ready wait on the operator); stopped: study-saturated; resume: draft-review 19:50Z",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-04T19:50Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 15.7,
-    "budget_used_hours_7d": 19.7,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "study-saturated",
-    "considered": "ready: none; monitor not due (next 03:00Z 5 Dec); package cut done today (next 05:00Z); plan cooling to 20:00Z; sweep draft-review not due until 19:50Z; fallback resting to 23:31Z; projects and project discovery none due; frontier open 0. Partners: growth.json has 21 ready email drafts and 21 ready post texts, 25 email drafts created today (target 15/day), so more preparation does not reach families until the operator sends. Did not open new study questions: previous sessions' 148 answers in 24h added 0 tasks; repeating would be filler. Note for supervisor: frontier refill keeps eligible=1, so each close reports next yes and Make restarts empty sessions (69 in 24h).",
-    "resume_when": "sweep angle draft-review 19:50Z; planner cooldown end 20:00Z; backlog discovery 23:31Z; package cut 05:00Z 5 Dec; ACQ-615 06:00Z 5 Dec; operator ships waiting emails/posts",
-    "sweep_due_left": [],
-    "sessions_24h": 69,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "learn: open questions until 6 are open (0 now), then study and apply"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-07T09:27Z",
+   "written_utc": "2026-12-07T10:33Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -44913,5 +44908,5 @@
    ]
   }
  },
- "next_discovery": "Next: monitor 14:17Z, ACQ-603 and a project step 15:00Z, sweep angles competitor-gaps and freshness ~17:45Z; backlog discovery rests until 8 Dec 01:52Z. Nothing new waits on Joseph beyond the 7 Dec package."
+ "next_discovery": "Next: monitor 14:17Z, ACQ-603 and a project step 15:00Z, sweeps competitor-gaps and freshness 17:44Z, planner cooldown ends 17:55Z, backlog discovery rests until 8 Dec 01:52Z. PR #220 (Mesulam family groups, reader-verified) goes into the 8 Dec package; 38 new partner first contacts wait from Thu 10 Dec."
 }
