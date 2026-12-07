@@ -797,6 +797,13 @@ SRC = {
                              'https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/original-medicare/appeal-part-a-hospital-status-change'),
     "mappeal_status_past": ('Medicare.gov — Appeal a denial of Part A coverage after a past hospital status change',
                            'https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/original-medicare/denial-part-a-hospital-status'),
+    # Falls guide, local and state additions (ESCG worker ACQ-464), read 2026-12-07.
+    "evanston_file_of_life": ('City of Evanston — File of L.I.F.E',
+                              'https://cityofevanston.org/departments/fire/community_programs_and_opportunities/file_of_l_i_f_e.php'),
+    "evanston_levy_fitness": ('City of Evanston — Levy Senior Center Fitness & Wellness',
+                              'https://cityofevanston.org/departments/prcs/facilities/levy_senior_center/fitness_wellness.php'),
+    "idoa_icc_program": ('Illinois Department on Aging — Illinois Care Connections (ICC)',
+                         'https://ilaging.illinois.gov/programs/illinois-care-connections.html'),
     "idoa_falls_2022": ('Illinois Department on Aging — press release, 19 September 2022: Illinois Department on Aging Marks Falls Prevention Awareness Week',
                         'https://ilaging.illinois.gov/press-release.25442.html'),
     "idoa_ehrs_2023": ('Illinois Department on Aging — press release, 18 September 2023: Department on Aging Announces Enhancements to Emergency Home Response Service',
@@ -10415,7 +10422,8 @@ GUIDES = [
         "bridge": ("Knowing what Medicare pays for after a fall is a different "
                    "question from knowing whether your parent can still live "
                    "safely with the help they have now."),
-        "reviewed": "2026-11-29",
+        "reviewed": "2026-12-07",
+        "listed": "2026-11-29",
         "title": "My Parent Keeps Falling at Home: Next Steps in Illinois",
         "h1": "My parent keeps falling at home. What does Medicare pay for after a fall, and where do we get help in Illinois?",
         "desc": ("After a parent&rsquo;s fall: what Medicare covers (ambulance, rehab, "
@@ -10444,7 +10452,8 @@ GUIDES = [
                         "mappeal_status_past", "mirf", "mpt", "mhha",
                         "mdme_walkers", "mdme_canes", "medicare_awv",
                         "cms_awv_hcp", "idoa_falls_2022", "idoa_ccp",
-                        "idoa_ehrs_2023"),
+                        "idoa_ehrs_2023", "idoa_icc_program", "evanston_file_of_life",
+                        "evanston_levy_fitness"),
         "body": [
             ("Right after a fall: the ambulance and the hospital", [
                 "<p>Medicare.gov says &ldquo;Part B covers ground ambulance "
@@ -10636,6 +10645,59 @@ GUIDES = [
                 "See our "
                 '<a href="/guides/illinois-community-care-program/">guide to the '
                 "Illinois Community Care Program</a> for how to apply.</p>",
+                "<p><strong>A cane, walker or shower chair through Illinois Care "
+                "Connections.</strong> IDoA says its Illinois Care Connections "
+                "(ICC) program &ldquo;provides technology and assistive devices to "
+                "older adults living in the community.&rdquo; Older adults age 60 "
+                "and over are eligible if they have &ldquo;a physical, functional, "
+                "cognitive, or psychological need that prevents them from "
+                "completing a task in their home or community or causes them to "
+                "be socially isolated,&rdquo; and &ldquo;ICC does not have income "
+                "or asset requirements&rdquo;, though the need must fit ICC&rsquo;s definition. The examples IDoA lists include a "
+                "cane, a walker, a wheelchair and a shower chair, and it says "
+                "&ldquo;Devices and usage instructions are provided at no cost to "
+                "older adult recipients&rdquo;, on long-term loan. Your parent cannot apply alone: "
+                "&ldquo;Older adults may not submit an ICC referral "
+                "directly.&rdquo; The referral comes from an Area Agency on Aging, "
+                "a provider it funds, an Adult Day Service, Adult Protective "
+                "Services, a Care Coordination Unit or the Home Care Ombudsman, so "
+                "ask the Area Agency on Aging or the Senior HelpLine above. IDoA "
+                "also says ICC does not provide &ldquo;installed grab bars or "
+                "shower benches/seats, or electric scooters/wheelchairs.&rdquo; "
+                "To find a provider that can refer your parent, use the "
+                "Department&rsquo;s service locator; for the status of a referral "
+                "already sent, IDoA lists the Illinois Assistive Technology "
+                "Program (IATP) at 217-522-7985.</p>",
+                "<p><strong>In Evanston: the File of L.I.F.E.</strong> If your "
+                "parent lives in Evanston, the City&rsquo;s File of L.I.F.E. "
+                "(Lifesaving Information for Emergencies) is a plastic pouch with "
+                "an information sheet for &ldquo;medical history, prescriptions, "
+                "allergies, and emergency contacts.&rdquo; The City says it "
+                "&ldquo;is placed inside the individual&rsquo;s freezer, where "
+                "emergency response personnel have been trained to look when "
+                "responding to medical emergencies.&rdquo; The City adds that a "
+                "power of attorney, a living will or Do Not Resuscitate (DNR) "
+                "papers may also go in the pouch. Free pouches can be "
+                "picked up at the Levy Senior Center, 300 Dodge Ave., or at any "
+                "of Evanston&rsquo;s five fire stations, or you can print the "
+                "form from the City&rsquo;s "
+                '<a href="https://cityofevanston.org/departments/fire/community_programs_and_opportunities/file_of_l_i_f_e.php">File '
+                "of L.I.F.E. page</a> and keep it in a sealable plastic bag in "
+                "the freezer. For more information the City lists 847-448-4311 "
+                "(call or text).</p>",
+                "<p><strong>In Evanston: balance classes at the Levy "
+                "Center.</strong> The Levy Senior Center&rsquo;s fitness classes "
+                "include &ldquo;Stability &amp; Balance&rdquo; and &ldquo;Tai "
+                "Chi, Qi Gong&rdquo;; the City points to its Parks and "
+                "Recreation Guide for the current programs. The fitness room is "
+                "free for Levy members; for non-members the City lists $26 a "
+                "month for residents and $32 a month for non-residents. The City also says that if your parent "
+                "has a Medicare Advantage or Medigap plan, &ldquo;your health "
+                "insurance may include a benefit that will pay for certain "
+                "fitness classes for adults 65+,&rdquo; and that the Levy Center "
+                "offers classes that qualify for the SilverSneakers, Renew "
+                "Active or Silver Fit programs; check with the plan first. "
+                "Original Medicare on its own is not named there.</p>",
             ]),
             ("When the falls mean it is time to compare more support", [
                 "<p>The gap families meet after the second or third fall is "
