@@ -698,32 +698,14 @@
    "found_utc": "2026-12-05T05:13Z"
   },
   {
-   "id": "ACQ-723",
-   "task": "Correct does-medicare-pay-for-palliative-care on drafts: apply every required correction (9) and recommended addition (4) in ops/reviews/does-medicare-pay-for-palliative-care.md in one commit under Build's checks; then one verify task by an independent reader.",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "correct:does-medicare-pay-for-palliative-care:r1",
-   "priority": 1,
-   "evidence": "ops/reviews/does-medicare-pay-for-palliative-care.md (reader agent, 7 Dec 2026): Verdict publish-ready after corrections; 9 scope defects",
-   "expected_tour_acquisition_value": "Gets a decision-stage Medicare guide (palliative care search demand, 7 Dec) to publish-ready so it can enter the next package.",
-   "executor": "worker (research and preparation only)",
-   "done_when": "drafts commit applying every correction and addition, 'Corrections applied' line in the packet, verify task added",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 2,
-   "status": "ready",
-   "found_utc": "2026-12-07T17:32Z"
-  },
-  {
-   "id": "ACQ-724",
-   "task": "Verify the corrections to selling-parents-house-illinois-medicaid at 7569f63 on claude/accuracy-20261207 (PR #226)",
+   "id": "ACQ-725",
+   "task": "Verify (round 2) the corrections to selling-parents-house-illinois-medicaid at 913f3b8 on claude/accuracy-20261207 (PR #226)",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:selling-parents-house-illinois-medicaid:7569f63",
+   "key": "verify-live:selling-parents-house-illinois-medicaid:913f3b8",
    "priority": 1,
-   "evidence": "commit 7569f63 on claude/accuracy-20261207 (ACQ-722)",
+   "evidence": "commit 913f3b8 on claude/accuracy-20261207 (ACQ-722)",
    "expected_tour_acquisition_value": "quality gate before the correction reaches families",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
@@ -731,7 +713,25 @@
    "confidence": 5,
    "effort": 1,
    "status": "ready",
-   "found_utc": "2026-12-07T17:35Z"
+   "found_utc": "2026-12-07T17:40Z"
+  },
+  {
+   "id": "ACQ-726",
+   "task": "Verify the corrections to does-medicare-pay-for-palliative-care",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:does-medicare-pay-for-palliative-care:783b83b",
+   "priority": 1,
+   "evidence": "drafts 783b83b applies the packet's corrections and additions (ACQ-723).",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "status": "ready",
+   "found_utc": "2026-12-07T17:40Z"
   }
  ],
  "completed": [
@@ -19347,6 +19347,58 @@
    "lesson": "Guides citing the IDoA standards sheet can disagree with HFS's own notices; use the shared F figures from HFS.",
    "done_utc": "2026-12-07T17:35Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-724",
+   "task": "Verify the corrections to selling-parents-house-illinois-medicaid at 7569f63 on claude/accuracy-20261207 (PR #226)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:selling-parents-house-illinois-medicaid:7569f63",
+   "priority": 1,
+   "evidence": "commit 7569f63 on claude/accuracy-20261207 (ACQ-722)",
+   "expected_tour_acquisition_value": "quality gate before the correction reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-07T17:35Z",
+   "result": "Independent reader agent checked 7569f63: wording and figure hold (30/30 quotations found; $143,172 matches HFS prn260122a), but one scope defect: the notice is addressed to long-term care facilities (NF, SLP), so the figure cannot be applied to every parent applying for long-term care incl. in-home services. Reopened. Fixed with the recommended addition ('The CSRA determination only occurs once') in 913f3b8; verify round 2 queued.",
+   "verdicts": [
+    "Reopened"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/selling-parents-house-illinois-medicaid.md"
+   },
+   "done_utc": "2026-12-07T17:40Z",
+   "minutes": 6
+  },
+  {
+   "id": "ACQ-723",
+   "task": "Correct does-medicare-pay-for-palliative-care on drafts: apply every required correction (9) and recommended addition (4) in ops/reviews/does-medicare-pay-for-palliative-care.md in one commit under Build's checks; then one verify task by an independent reader.",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "correct:does-medicare-pay-for-palliative-care:r1",
+   "priority": 1,
+   "evidence": "ops/reviews/does-medicare-pay-for-palliative-care.md (reader agent, 7 Dec 2026): Verdict publish-ready after corrections; 9 scope defects",
+   "expected_tour_acquisition_value": "Gets a decision-stage Medicare guide (palliative care search demand, 7 Dec) to publish-ready so it can enter the next package.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "drafts commit applying every correction and addition, 'Corrections applied' line in the packet, verify task added",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "status": "done",
+   "found_utc": "2026-12-07T17:32Z",
+   "result": "Applied all 9 required corrections (C1-C9) and 5 recommended additions (R1-R5) from the reader packet in one drafts commit 783b83b; description scoped ('may cover'); sources Medicare.gov chronic care management and advance care planning added. build ok, test.js 669/669, check-guides 4310/0, citations all 212 resolve, mobile-nav skipped (browser). quotecheck 18/21 found; the 3 others are in Medicare.gov collapsed drawers and were read on the pages via curl 7 Dec. Verify task added.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "drafts 783b83b"
+   },
+   "done_utc": "2026-12-07T17:40Z"
   }
  ],
  "blocked": [],
@@ -19357,7 +19409,7 @@
   "picked": "none",
   "why": "Worked: I01 link inspection after deploy 3870a9f clean (8/8), tour check 0; stopped: no-worthwhile-work; resume: sweeps due 17:44Z"
  },
- "last_verified_action": "ACQ-722 done 2026-12-07T17:35Z: Review PR #226 (claude/accuracy-20261207, 7569f63): selling-parents-house-illinois-medicaid now gives HFS's 2026 CSRA standard $143,172 via F['csra_2026'] with…",
+ "last_verified_action": "ACQ-723 done 2026-12-07T17:40Z: Applied all 9 required corrections (C1-C9) and 5 recommended additions (R1-R5) from the reader packet in one drafts commit 783b83b; description scoped ('may co…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -20334,12 +20386,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeArnAeCVEWeXJdTm8",
-   "utc": "2026-12-07T17:35Z",
+   "utc": "2026-12-07T17:40Z",
    "since_utc": "2026-12-07T17:27Z",
-   "productive_min": 7,
+   "productive_min": 13,
    "deliverables": [
     "review_packet:ops/reviews/does-medicare-pay-for-palliative-care.md",
-    "pr:#226"
+    "pr:#226",
+    "verification:ops/reviews/live/selling-parents-house-illinois-medicaid.md",
+    "correction:drafts 783b83b"
    ]
   },
   "monitor": {
