@@ -736,6 +736,42 @@
    "found_utc": "2026-12-07T17:58Z",
    "not_before_utc": "2026-12-08T15:00Z",
    "not_before": "PR #227 merged and live"
+  },
+  {
+   "id": "ACQ-743",
+   "task": "NEW DISCLOSURE LINE IN EVERY UNSENT TEXT, BEFORE TUESDAY'S SEND (owner's rule of 7 Dec 2026; read ops/operator/disclosure-policy.md first and follow it to the letter). Every email, form message and post text that has not been sent or posted (growth.json items with status ready, hold or draft and the proposal files they point to: batch 1 and its seven verify-frame alternates, the registry texts em-1210r17 onward, the Tuesday and Wednesday singles, verify batch 2 em-1209vaa onward, the form messages still on the form route, the resource-page emails of ACQ-733 as you write them, the Facebook texts in ops/operator/facebook-operator.md) still ends with the old line ('Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.' or its short form). REPLACE it in each with the default line, exactly: 'Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.' (no 'Disclosure:' label), sign emails 'Joseph Gonzales' with 'Evanston Senior Care Guide' on the next line, and keep the P.S. opt-out line last. KEEP the employment sentence of the policy (section 2: 'I work at Westminster Place in Evanston. The guide is my own independent project; it is not a Westminster Place website and does not speak for Westminster Place.', with the tour clause where a tour link is given) next to the default line ONLY in a text that names Westminster Place or tours, or whose link goes to the home page tour form, /assisted-living-evanston/, the tour-day checklist or its printable, or the licensed-list page: list those tags with the reason. Nothing else in a text changes. Recompute character counts; texts already shipped are not touched; proposal files keep one dated note at the foot saying the line was changed under the 7 Dec rule. Run the similarity check again over each day's set, because the shared closing line is now shorter (rewrite any pair above 0.72). Result: how many texts changed, which keep the employment sentence and why, and any text where you were unsure (say what the doubt was).",
+   "workstream": "outreach",
+   "lane": "outreach",
+   "source": "supervisor",
+   "key": "disclosure-policy-unsent-texts-2026-12-07",
+   "priority": 1,
+   "evidence": "Owner's instruction in the supervising chat, 7 Dec 2026 22:00 UTC, written out in ops/operator/disclosure-policy.md and in controller/addenda (DISCLOSURE AND BRAND). 102 partner emails and the Facebook posts up to that hour carried the old line and stay as sent.",
+   "expected_tour_acquisition_value": "The guide is to stand as its own brand: a partner who lists it should be listing Evanston Senior Care Guide, as the first office to credit it did ('an independently developed resource'). The employment sentence stays exactly where a reader is being pointed toward Westminster Place, so the brand grows without anyone being misled.",
+   "impact": 4,
+   "confidence": 5,
+   "effort": 2,
+   "executor": "worker; the supervising session checks each text again at send time and changes the line itself in any text this task has not reached",
+   "done_when": "No unsent text carries the old line, the tags that keep the employment sentence are listed with reasons, counts are recomputed, the similarity check passes, and this is done before 2026-12-08T13:30Z.",
+   "status": "ready",
+   "found_utc": "2026-12-07T22:07Z"
+  },
+  {
+   "id": "ACQ-744",
+   "task": "SITE AND PRINTABLES: THE DEFAULT DISCLOSURE IN THE SHARED PARTS, THE EMPLOYMENT SENTENCE AT EVERY POINT WHERE WESTMINSTER PLACE IS PROMOTED (owner's rule of 7 Dec 2026; read ops/operator/disclosure-policy.md, section 5 is the before-and-after table). ONE review pull request against main, from current main, never merged by you. CHANGE: (1) the footer on every page (build-guides.py template, index.html, assisted-living-evanston/index.html and any other page with that footer): the first three sentences ('Independently developed by an employee of Westminster Place. This is not an official Westminster Place website. I receive no referral fees from Westminster Place.') become 'Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions. It is not a Westminster Place website and does not speak for Westminster Place.'; THE NEXT SENTENCE, 'Nothing is passed to them unless you tick the ...', STAYS WORD FOR WORD (it is consent wording); (2) the author description in the page data (JSON-LD) on every page: 'Creator of Evanston Senior Care Guide, an independent educational resource for families near Evanston, Illinois.'; (3) the footer of the printables (who-to-call sheet, planner, tour checklist): 'Evanston Senior Care Guide is an independent educational resource; it currently receives no referral fees or commissions. Not a Westminster Place publication.' followed by what already stands after it ('It ranks no community. Educational only ...'); regenerate the PDFs. DO NOT CHANGE, and prove it in the PR body with a list of every remaining sentence that names Westminster Place and where it stands: the tour ask on every guide ('... Westminster Place in Evanston, where I work? ...'), the home page tour section and form, every tour button and note, the tour lines on the printables ('... where the author works ...'), the disclosure and the section on /assisted-living-evanston/, the note on Westminster Place on the licensed-list page, the inspection-records passage that tells readers to look Westminster Place up too, the privacy notice, the consent wording, the tour form's fields, everything under staged/. If a page would be left naming or linking Westminster Place WITHOUT an employment sentence on that same page, stop and say which page: that is a defect to fix in this PR by keeping the sentence there, not by removing the mention. Update the checks that pin the old sentences (test.js, check-guides.js, browser-test.mjs, the tools tests, direct_inquiry_consistency) to pin the new ones and ADD one check: every built page that contains a Westminster Place tour link also contains 'where I work' or 'I work at Westminster Place' (the list page: its note). Name every changed and added check in the PR body, with the before-and-after table. Independent reader over every changed sentence. If ROUTINE.md or the drafts gate requires the old footer sentence in new guides, do not edit them: say so in the result so the supervising session can put it to the owner.",
+   "workstream": "site",
+   "lane": "site",
+   "source": "supervisor",
+   "key": "disclosure-policy-site-and-printables-2026-12-07",
+   "priority": 1,
+   "evidence": "Owner's instruction of 7 Dec 2026 22:00 UTC (ops/operator/disclosure-policy.md). On main 3f9b145 the footer of every page and both printables open with the employment sentence, the JSON-LD author description says 'Employed at Westminster Place', and each guide also carries the tour ask with 'where I work'.",
+   "expected_tour_acquisition_value": "The site is what a partner or a family sees when they follow a link; its shared parts should present the guide as its own brand, and the employment sentence should sit exactly where a visitor is offered a Westminster Place tour, which is where it helps them judge the offer.",
+   "impact": 4,
+   "confidence": 4,
+   "effort": 3,
+   "executor": "worker (one review PR); the supervising session reviews it by the merge rule and checks every Westminster Place mention itself before merging",
+   "done_when": "The PR is open from current main with the before-and-after table, the list of every remaining Westminster Place sentence and its place, the changed and added checks named, all suites passing, and the reader's verdict.",
+   "status": "ready",
+   "found_utc": "2026-12-07T22:07Z"
   }
  ],
  "completed": [
@@ -25118,13 +25154,19 @@
    {
     "utc": "2026-11-28T00:07Z",
     "by": "supervisor",
-    "rule": "THE PROJECTS (Joseph, 27 Nov 2026: \"Treat growth opportunities as projects worth developing, not checkboxes to complete.\"). STATUS.projects.due lists growth projects (planner/projects) whose next step is due: they come before frontier questions, sweeps and planning, right after the package and ready tasks. Work the first one deeply for most of the session: investigate with sources, write the strategy, build the asset, prepare the execution. Every step ends in an artifact (research file, branch, pull request, prepared handoff), recorded with project-step ID --run RUN --result TEXT --new-evidence NEXT [--resume-when UTC] [--lane STAGE] [--verdict waiting|won|failed|parked]. A failed project needs its evidence; then add a better one with project-add. A frontier act becomes a project, not one task."
+    "rule": "THE PROJECTS (Joseph, 27 Nov 2026: \"Treat growth opportunities as projects worth developing, not checkboxes to complete.\"). STATUS.projects.due lists growth projects (planner/projects) whose next step is due: they come before frontier questions, sweeps and planning, right after the package and ready tasks. Work the first one deeply for most of the session: investigate with sources, write the strategy, build the asset, prepare the execution. Every step ends in an artifact (research file, branch, pull request, prepared handoff), recorded with project-step ID --run RUN --result TEXT --new-evidence NEXT [--resume-when UTC] [--lane STAGE] [--verdict waiting|won|failed|parked]. A failed project needs its evidence; then add a better one with project-add. A frontier act becomes a project, not one task.",
+    "retired": true,
+    "retired_utc": "2026-12-07T22:07Z",
+    "retired_note": "merged into THE PROJECTS and PROJECT DISCOVERY of 7 Dec 2026"
    },
    {
     "utc": "2026-11-28T16:30Z",
     "by": "supervisor",
     "rule": "PROJECT DISCOVERY (Joseph, 28 Nov 2026: \"a bounded, evidence-based discovery assignment that remains eligible independently of existing project and lane cooldowns, within our usage reserve\"). When STATUS.project_discovery.due is true, do what project_discovery.how says for the lens in project_discovery.lens, worked deeply, and record it with project-discover. It takes the place of the three fallback avenues in that session. If the lens holds no project and project_discovery.may_continue is true, take the next due lens in the same session while time remains (one lens per session spent six starts on minutes of work). If you find a project, develop it in the same session (start project:<id>, then project-step) and leave the other lenses to the next session. While lenses or steps remain the helper answers NEXT yes. Backlog discovery that added tasks no longer rests.",
-    "revised_utc": "2026-11-28T19:03Z"
+    "revised_utc": "2026-11-28T19:03Z",
+    "retired": true,
+    "retired_utc": "2026-12-07T22:07Z",
+    "retired_note": "merged into THE PROJECTS and PROJECT DISCOVERY of 7 Dec 2026"
    },
    {
     "utc": "2026-11-28T18:55Z",
@@ -25148,6 +25190,16 @@
     "utc": "2026-12-01T01:08Z",
     "by": "supervisor",
     "rule": "BUILD WHAT YOU FIND (supervisor, 1 Dec 2026; the owner: \"figure out how you can apply it to our company\"). On 1 Dec, 20 of 21 strategy studies ended in watch, several with a named fix parked. A FIX IS NOT A TEST. When a study, an audit or a usability rule names a clear fault on a page visitors reach (a next step with no name, one action under several names, a missing source line), fix it now: a small review PR against main (nav.js, index.html and the guide template included) with the before-number recorded. The 30-visitor wait applies only to choosing between two versions by measurement. Never touch the tour form's fields, consent or privacy text; never promise anything for Joseph or Westminster Place. Such PRs do not count toward the 3 live-page improvements a day: at most 6 a day, each from current main, none stacked. Verdict watch only with the rule that forbids the fix."
+   },
+   {
+    "utc": "2026-12-07T22:07Z",
+    "by": "supervisor",
+    "rule": "THE PROJECTS and PROJECT DISCOVERY (Joseph, 27-28 Nov 2026). STATUS.projects.due lists growth projects with a due step: right after the package and ready tasks, before frontier, sweeps and planning. Work the first one deeply; every step ends in an artifact (research file, branch, pull request, prepared handoff), recorded with project-step ID --run RUN --result TEXT --new-evidence NEXT [--resume-when UTC] [--lane STAGE] [--verdict waiting|won|failed|parked]. A failed project needs its evidence; then project-add a better one. When STATUS.project_discovery.due is true, do project_discovery.how for its lens, deeply, record it with project-discover (it replaces the three fallback avenues that session); no project and may_continue true: next due lens; a project found: develop it now (start project:<id>, then project-step). While lenses or steps remain NEXT is yes."
+   },
+   {
+    "utc": "2026-12-07T22:07Z",
+    "by": "supervisor",
+    "rule": "DISCLOSURE AND BRAND (owner, 7 Dec 2026; full text: ops/operator/disclosure-policy.md). The guide is its own independent brand. DEFAULT LINE under every email, form message, reply, post and printable: \"Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.\" No mention of the author's employment in general communications. KEEP the employment sentence only where material: a text that names Westminster Place, offers or links a tour request, or links the tour form, /assisted-living-evanston/, the tour checklist's tour section or the licensed-list page; every tour link and tour line on site and printables (unchanged); when asked who runs the guide or which community to choose; where a law or a group's rules require it. Never suggest Westminster Place runs, sponsors or endorses the guide. Consent and privacy text unchanged."
    }
   ]
  },
