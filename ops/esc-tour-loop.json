@@ -740,6 +740,24 @@
    "status": "waiting_on_data",
    "not_before_utc": "2027-01-02T15:00Z",
    "found_utc": "2026-12-05T05:13Z"
+  },
+  {
+   "id": "ACQ-700",
+   "task": "POOL FOURTH PASS: THE POOL IS SPENT THIS WEEK. The operator sends about 72 of the 152 ready first contacts today (7 Dec: about 60 emails in three rounds and up to 12 forms) and the rest by Wednesday, so all 215 organisations of pool-2026-12.csv are written to by Thursday and the partner channel stops unless the pool grows. Add at least 80 new organisations before Thursday 10 Dec, closest to a family's decision first: (1) the about 210 IDPH licences ACQ-670 left unchecked (home services, home nursing, home health, hospice): find each agency's own site; no findable site = one line in the file and move on; (2) hospital and health-system pages for case management, social work, geriatrics and senior services that publish a department address or form (Endeavor/NorthShore Evanston, Glenbrook, Skokie and Highland Park; Ascension Saint Francis; Swedish; Northwestern Lake Forest; Advocate Lutheran General); (3) the same six registries for the towns the first passes left out: Highland Park, Deerfield, Glencoe, Lake Forest, Lake Bluff, Park Ridge, Des Plaines, and Chicago's Uptown, Lincoln Square and Andersonville; (4) senior centers, park district senior programs, township senior services, public libraries' older-adult services and faith community nurse programs in every town of both lists that the pool does not hold yet. One row per organisation in pool-2026-12.csv naming the source, the route (role or general address, or form) and one fact from its own page read this session. Never a person's name or a personal mailbox; no ALCA (its terms forbid it); skip any directory whose terms forbid solicitation and say so. Then write the first contacts under the daily floor (up to 50 a day while fewer than 150 are ready), in equal cells of ten across the versions now under test (A, B, C and the no-link D of F990), each with two sentences only that organisation could receive and the P.S. opt-out line; form messages where there is only a form. Run ops/operator/similarity_guard.py over each cell and rewrite what it holds before marking it ready.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "key": "pool-fourth-pass-2026-12",
+   "priority": 1,
+   "evidence": "7 Dec 2026: ops/growth.json holds 123 ready emails and 29 ready form messages; ops/state.json actions: 43 partner emails sent, 1 listing form; ops/operator/send-pass.txt sends about 60 on Mon 7 Dec and the rest by Wed 9 Dec. Pool 215 = 43 written + 152 ready + 16 on hold + 4 duplicates. ACQ-670's result: 328 IDPH licences in the area, about 210 not yet checked. The owner, 5 Dec 2026: \"the top priority is to get customers, make actual movement\".",
+   "expected_tour_acquisition_value": "Each referral partner who shares the sheet puts the guide in front of a family at the moment it chooses care; without new organisations the partner sends stop on Thursday, before the versions under test can be read on enough sends.",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (research and preparation only); the supervising session sends and submits",
+   "done_when": "pool-2026-12.csv holds at least 80 new rows with their source and route (or each source is named as exhausted or blocked with the reason), pool-2026-12.md states the new count per class, and the first contacts written from them are in growth.json ready in equal cells per version.",
+   "status": "ready",
+   "found_utc": "2026-12-07T09:59Z",
+   "source": "supervisor"
   }
  ],
  "completed": [
