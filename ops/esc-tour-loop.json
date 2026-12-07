@@ -513,29 +513,6 @@
    "note": "Assessment (app.js) change = conversion step: held until PJ05 shows 30 genuine visitors at the assessment step; any change to the assessment is named under Look at these before merging."
   },
   {
-   "id": "ACQ-517",
-   "task": "Live-page improvement (review PR against main, in the next PR on independent-living-evanston, under the live-page limits): after the guide's HACC waitlist passage, add one sourced sentence: to search listed affordable and accessible rentals beyond one building's waitlist, the State's housing locator ILHousingSearch.org (sponsored by the Illinois Housing Development Authority, HFS, DHS and the Illinois Department on Aging) is free, with a toll-free call center, 1-877-428-8844, weekdays 8 a.m. to 7 p.m. Central. Read ilhousingsearch.org/About.html and the home page the same day and cite them; say only what they say; check the guide's allowed-host rule first and drop the task if ilhousingsearch.org is not an allowed host.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "frontier-F444-ilhousingsearch-line",
-   "evidence": "Frontier F444, 3 Dec 2026 (curl): ilhousingsearch.org home: 'a free, online resource for renters and property providers in Illinois', 'affordable, accessible, and market-rate housing', call 1.877.428.8844 Monday-Friday 8am-7pm Central, TTY 7-1-1; About: 'sponsored by the Illinois Housing Development Authority, Illinois Department of Healthcare and Family Services, Illinois Department of Human Services, and Illinois Department on Aging'; Resources page lists only statewide public and national resources (no suggestion route). None of the 71 live pages (3 Dec 2026) names it; independent-living-evanston covers only HACC's waitlist (F331).",
-   "expected_tour_acquisition_value": "a family pricing independent living sees the public alternative searched in one place; trust in the guide's completeness; small",
-   "impact": 1,
-   "confidence": 2,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "the sentence is in a review PR with both pages cited and read the same day, build and suites pass; or dropped under the allowed-host rule",
-   "score": 2.0,
-   "status": "waiting_on_data",
-   "priority": 3,
-   "found_utc": "2026-12-03T19:34Z",
-   "not_before_utc": "2026-12-08T06:00Z",
-   "note": "YES, 6 Dec 2026, decided by the supervising session (not a question for the owner: it costs nothing; addendum 5). Gate changed by pull request #203, main 271f890: on independent-living-evanston only, a Sources block may cite pages on ilhousingsearch.org (OWN_SERVICE_SOURCES), for what the locator is, who sponsors it as its About page states, and how to reach its call center. No listing, rent or vacancy from it. Read the page the same day; the quotation checker must find every quotation. The supervising session reads the sentence at merge and holds it to that scope. | 7 Dec (cse_014eaiScytTJqHdjp1BBxvFg): the 7 Dec Chicago day's three live-page slots go to ACQ-520, ACQ-464, ACQ-465; moved to 8 Dec.",
-   "waiting_for": null,
-   "note_add": "6 Dec 2026 (cse_014eaiSeCnNP3fRrQMf9NbQ5): held to 7 Dec because the day's three live-page improvements are used (#204, #207, #208)."
-  },
-  {
    "id": "ACQ-522",
    "task": "Assessment back-button fix (review PR against main, app.js only, under the home page's 28-day and 30-visitor rules; can share a PR with ACQ-515 if both are due): make the browser/phone Back button step back one question inside the six-question assessment instead of leaving the site, e.g. history.pushState with the step number on each answer and a popstate handler that re-renders the previous step with earlier answers kept; no answers stored beyond the page's memory (privacy text unchanged), no change to questions, result, tour form, consent or privacy text. Test on a phone viewport: start, answer two questions, press Back: question 1 shows with its answer kept.",
    "workstream": "conversion",
@@ -719,27 +696,6 @@
    "status": "waiting_on_data",
    "not_before_utc": "2027-01-02T15:00Z",
    "found_utc": "2026-12-05T05:13Z"
-  },
-  {
-   "id": "ACQ-705",
-   "task": "LOCAL SEARCH 1 of 3 (ACQ-703): 'independent living evanston il'. Live guide independent-living-evanston (title unchanged since 6 Nov; Search Console 2 Dec read: 1 impression at position 5.0, the only local page already near the top). Review PR against main from current main: title and meta description in the searched wording (Evanston, IL), first screen answering what independent living in Evanston is and how it differs from assisted living, using only the guide's own sourced facts; carry ACQ-517's sourced line in the same PR. Before-numbers in the PR body; independent reader on every changed sentence.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "local:independent-living-evanston-title",
-   "priority": 2,
-   "evidence": "Web search 7 Dec 2026 'independent living Evanston IL': page one = care.com, aplaceformom, caring.com (2), seniorliving.org, epl.org housing directory, seniorly, seniorhousingnet, assistedlivingmagazine, seniors.fyi; one non-directory slot (Evanston Public Library). Make GSC read 2 Dec: independent-living-evanston 1 impression, position 5.0. ops/research/page-one-local-searches-2026-12-03.md. Decision ledger text of D-009 and D-011 (31 Oct and 1 Nov 2026) read by the supervising session on 7 Dec.",
-   "expected_tour_acquisition_value": "Number: search impressions and clicks for Evanston independent-living queries (today 1 impression, 0 clicks a month). A family searching independent living in Evanston is at the move decision and near enough to tour.",
-   "impact": 3,
-   "confidence": 2,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "Review PR against main open with before-numbers, checks passing and every changed sentence verified by an independent reader; PR number in planner/lanes[id=search]/open_prs.",
-   "score": 3.0,
-   "status": "ready",
-   "found_utc": "2026-12-07T13:45Z",
-   "note": "ANSWER FROM THE SUPERVISING SESSION, 7 Dec 2026 15:49Z: YES, build it. Basis: the owner's standing word of 30 Nov and 2 Dec (everything that serves the business is a yes; only money is asked), and D-009 itself, which I read in its ledger text of 31 Oct: 'Evanston stays in the independent-living guide's title. Decided: no title change until queries are examined. Why: a title decision should follow actual queries. Revisit: at the 8-week read.' The queries have now been examined (the local query with the page at position 5.0), the new title keeps Evanston, and it follows the query, so the change carries out D-009 rather than overturning it; the revisit simply comes three weeks early because the data it waited for exists. CONDITIONS: (1) title 'Independent Living in Evanston, IL' plus a few plain words after it that say what the page gives (for example ': What It Is, What It Costs'); the H1 may follow; re-pin the one check to the new title and say so in the PR body under a heading that names the check. (2) D-011 stays in force: the page is NOT aimed at list searches, names and ranks no community, and its first screen says in one sentence that it does not list communities and what it gives instead (the only page that names communities is the licensed list of ACQ-444, which this guide may link to in one neutral sentence). (3) Tour links, their disclosure and the consent path are untouched. (4) Before-numbers in the PR body; read again 28 days after it goes live; if impressions for the local query do not rise, the old title comes back.",
-   "waiting_for": "a yes or no on lifting D-009 for the independent living guide title (supervising session answers per OWNER'S WORD addendum)"
   }
  ],
  "completed": [
@@ -19108,6 +19064,87 @@
    },
    "done_utc": "2026-12-07T15:47Z",
    "minutes": 6
+  },
+  {
+   "id": "ACQ-716",
+   "task": "Verify the changed sentences of independent-living-evanston at claude/il-evanston-local-title a645919 (title, H1, description, short answer, ILHousingSearch.org line, footnote)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:independent-living-evanston:a645919",
+   "priority": 1,
+   "evidence": "commit a645919 on claude/il-evanston-local-title (ACQ-705, ACQ-517)",
+   "expected_tour_acquisition_value": "quality gate before the local-title change reaches the package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-07T16:03Z",
+   "result": "Two independent reader agents read the changes. On a645919 the reader reopened one sentence: 'names and ranks no community' sat right above the Westminster Place tour button. f754374 fixed it to 'does not list or rank communities', added the bilingual call center from the About page, and dropped a stray CA bundle. A second reader returned Corrections verified (0 defects). The email address it recommended adding was left out.",
+   "verdicts": "Corrections verified",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/independent-living-evanston.md; PR #224 f754374"
+   },
+   "done_utc": "2026-12-07T16:08Z",
+   "minutes": 5
+  },
+  {
+   "id": "ACQ-705",
+   "task": "LOCAL SEARCH 1 of 3 (ACQ-703): 'independent living evanston il'. Live guide independent-living-evanston (title unchanged since 6 Nov; Search Console 2 Dec read: 1 impression at position 5.0, the only local page already near the top). Review PR against main from current main: title and meta description in the searched wording (Evanston, IL), first screen answering what independent living in Evanston is and how it differs from assisted living, using only the guide's own sourced facts; carry ACQ-517's sourced line in the same PR. Before-numbers in the PR body; independent reader on every changed sentence.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "local:independent-living-evanston-title",
+   "priority": 2,
+   "evidence": "Web search 7 Dec 2026 'independent living Evanston IL': page one = care.com, aplaceformom, caring.com (2), seniorliving.org, epl.org housing directory, seniorly, seniorhousingnet, assistedlivingmagazine, seniors.fyi; one non-directory slot (Evanston Public Library). Make GSC read 2 Dec: independent-living-evanston 1 impression, position 5.0. ops/research/page-one-local-searches-2026-12-03.md. Decision ledger text of D-009 and D-011 (31 Oct and 1 Nov 2026) read by the supervising session on 7 Dec.",
+   "expected_tour_acquisition_value": "Number: search impressions and clicks for Evanston independent-living queries (today 1 impression, 0 clicks a month). A family searching independent living in Evanston is at the move decision and near enough to tour.",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "Review PR against main open with before-numbers, checks passing and every changed sentence verified by an independent reader; PR number in planner/lanes[id=search]/open_prs.",
+   "score": 3.0,
+   "status": "done",
+   "found_utc": "2026-12-07T13:45Z",
+   "note": "ANSWER FROM THE SUPERVISING SESSION, 7 Dec 2026 15:49Z: YES, build it. Basis: the owner's standing word of 30 Nov and 2 Dec (everything that serves the business is a yes; only money is asked), and D-009 itself, which I read in its ledger text of 31 Oct: 'Evanston stays in the independent-living guide's title. Decided: no title change until queries are examined. Why: a title decision should follow actual queries. Revisit: at the 8-week read.' The queries have now been examined (the local query with the page at position 5.0), the new title keeps Evanston, and it follows the query, so the change carries out D-009 rather than overturning it; the revisit simply comes three weeks early because the data it waited for exists. CONDITIONS: (1) title 'Independent Living in Evanston, IL' plus a few plain words after it that say what the page gives (for example ': What It Is, What It Costs'); the H1 may follow; re-pin the one check to the new title and say so in the PR body under a heading that names the check. (2) D-011 stays in force: the page is NOT aimed at list searches, names and ranks no community, and its first screen says in one sentence that it does not list communities and what it gives instead (the only page that names communities is the licensed list of ACQ-444, which this guide may link to in one neutral sentence). (3) Tour links, their disclosure and the consent path are untouched. (4) Before-numbers in the PR body; read again 28 days after it goes live; if impressions for the local query do not rise, the old title comes back.",
+   "waiting_for": "a yes or no on lifting D-009 for the independent living guide title (supervising session answers per OWNER'S WORD addendum)",
+   "result": "Review PR #224 against main (claude/il-evanston-local-title, head f754374) carries out the supervisor's conditions. Title: 'Independent Living in Evanston, IL: What It Is and What to Ask'; the H1 and description use the searched wording. The short answer now says how independent living differs from assisted living (licensed vs no state care licence found) and that the guide does not list or rank communities, linking the IDPH list page (D-011). Tour links and consent are untouched. The title assertion is re-pinned and listed under Tests changed. Before-numbers: GSC 2 Dec read, 1 impression, 0 clicks, position 5.0. Re-read 28 days after it goes live; revert if local impressions do not rise. All suites pass; every changed sentence was verified by an independent reader (ACQ-716).",
+   "sources": "Make GSC read 2026-12-02; ilhousingsearch.org home and About read 2026-12-07",
+   "lesson": "A first-screen 'names no community' claim conflicts with the Westminster tour button; say 'does not list or rank'.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#224"
+   },
+   "done_utc": "2026-12-07T16:08Z"
+  },
+  {
+   "id": "ACQ-517",
+   "task": "Live-page improvement (review PR against main, in the next PR on independent-living-evanston, under the live-page limits): after the guide's HACC waitlist passage, add one sourced sentence: to search listed affordable and accessible rentals beyond one building's waitlist, the State's housing locator ILHousingSearch.org (sponsored by the Illinois Housing Development Authority, HFS, DHS and the Illinois Department on Aging) is free, with a toll-free call center, 1-877-428-8844, weekdays 8 a.m. to 7 p.m. Central. Read ilhousingsearch.org/About.html and the home page the same day and cite them; say only what they say; check the guide's allowed-host rule first and drop the task if ilhousingsearch.org is not an allowed host.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-F444-ilhousingsearch-line",
+   "evidence": "Frontier F444, 3 Dec 2026 (curl): ilhousingsearch.org home: 'a free, online resource for renters and property providers in Illinois', 'affordable, accessible, and market-rate housing', call 1.877.428.8844 Monday-Friday 8am-7pm Central, TTY 7-1-1; About: 'sponsored by the Illinois Housing Development Authority, Illinois Department of Healthcare and Family Services, Illinois Department of Human Services, and Illinois Department on Aging'; Resources page lists only statewide public and national resources (no suggestion route). None of the 71 live pages (3 Dec 2026) names it; independent-living-evanston covers only HACC's waitlist (F331).",
+   "expected_tour_acquisition_value": "a family pricing independent living sees the public alternative searched in one place; trust in the guide's completeness; small",
+   "impact": 1,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "the sentence is in a review PR with both pages cited and read the same day, build and suites pass; or dropped under the allowed-host rule",
+   "score": 2.0,
+   "status": "done",
+   "priority": 3,
+   "found_utc": "2026-12-03T19:34Z",
+   "not_before_utc": "2026-12-08T06:00Z",
+   "note": "YES, 6 Dec 2026, decided by the supervising session (not a question for the owner: it costs nothing; addendum 5). Gate changed by pull request #203, main 271f890: on independent-living-evanston only, a Sources block may cite pages on ilhousingsearch.org (OWN_SERVICE_SOURCES), for what the locator is, who sponsors it as its About page states, and how to reach its call center. No listing, rent or vacancy from it. Read the page the same day; the quotation checker must find every quotation. The supervising session reads the sentence at merge and holds it to that scope. | 7 Dec (cse_014eaiScytTJqHdjp1BBxvFg): the 7 Dec Chicago day's three live-page slots go to ACQ-520, ACQ-464, ACQ-465; moved to 8 Dec.",
+   "waiting_for": null,
+   "note_add": "6 Dec 2026 (cse_014eaiSeCnNP3fRrQMf9NbQ5): held to 7 Dec because the day's three live-page improvements are used (#204, #207, #208).",
+   "result": "Carried in PR #224 at ACQ-705's instruction. The line under the HACC waitlist bullet describes ILHousingSearch.org, quoting its home page and About page (both read 7 Dec 2026, quotecheck FOUND): what it is, its four state sponsors, and its bilingual toll-free call center 1-877-428-8844, M-F 8 a.m.-7 p.m. Central, TTY 7-1-1. It cites only what OWN_SERVICE_SOURCES (#203) allows, with no listings or rents. The footnote names the 7 Dec read as an exception and its assertion is re-pinned. Verified by an independent reader (ACQ-716).",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#224"
+   },
+   "done_utc": "2026-12-07T16:08Z"
   }
  ],
  "blocked": [],
@@ -19118,7 +19155,7 @@
   "picked": "ACQ-715 done",
   "why": "Worked: ACQ-715 form routes re-sorted (12 fm-1210 items: 4 email, 3 form, 5 no route) and two texts rewritten; stopped: no-worthwhile-work; resume: sweeps due 17:44Z"
  },
- "last_verified_action": "ACQ-715 done 2026-12-07T15:47Z: Done 7 Dec 2026. (1) fm-1208-17 rewritten from the Pre-Need page (https://www.mitzvahfunerals.com/pre-need, read 7 Dec); route email to the address on its cont…",
+ "last_verified_action": "ACQ-517 done 2026-12-07T16:08Z: Carried in PR #224 at ACQ-705's instruction. The line under the HACC waitlist bullet describes ILHousingSearch.org, quoting its home page and About page (both …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -20095,8 +20132,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScnrveu55obGiT1uaw",
-   "utc": "2026-12-07T15:57Z",
-   "since_utc": "2026-12-07T15:57Z"
+   "utc": "2026-12-07T16:08Z",
+   "since_utc": "2026-12-07T15:57Z",
+   "productive_min": 5,
+   "deliverables": [
+    "verification:ops/reviews/live/independent-living-evanston.md; PR #224 f754374",
+    "pr:#224",
+    "pr:#224"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-07T13:58Z"
@@ -24494,9 +24537,10 @@
     "open_prs": [
      220,
      221,
-     222
+     222,
+     224
     ],
-    "owner_open": 3,
+    "owner_open": 4,
     "cooldown_until_utc": "2026-12-09T08:36Z",
     "last_planned_utc": "2026-12-07T08:36Z",
     "last_plan_result": "7 Dec 2026: crawl of the live sitemap (83 URLs): every page 200, canonical self, one h1, description and structured data present, none noindex; all 79 main guides in the sitemap; only /privacy.html lacks a description and JSON-LD (no search demand, not a gap worth a PR). No new Search Console read …"
