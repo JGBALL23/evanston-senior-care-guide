@@ -3230,7 +3230,7 @@ GUIDES = [
                    "the point: most people who do it are well, and they do it while "
                    "they still get to choose. Unlike assisted living, which Illinois "
                    "licenses, it has no state care licence that this guide could find. "
-                   "This guide names and ranks no community: it sets out what to ask "
+                   "This guide does not list or rank communities: it sets out what to ask "
                    "and the local help worth knowing, and the state&rsquo;s list of "
                    "licensed assisted living in Evanston has "
                    '<a href="/guides/licensed-assisted-living-evanston-idph-list/">its '
@@ -3572,8 +3572,9 @@ GUIDES = [
                 "by the Illinois Housing Development Authority, the Illinois "
                 "Department of Healthcare and Family Services, the Illinois "
                 "Department of Human Services and the Illinois Department on "
-                "Aging. Its toll-free call center is 1-877-428-8844, Monday to "
-                "Friday, 8 a.m. to 7 p.m. Central; dial 7-1-1 for TTY.</li></ul>",
+                "Aging. Its toll-free call center, which the About page describes "
+                "as bilingual, is 1-877-428-8844, Monday to Friday, 8 a.m. to "
+                "7 p.m. Central; dial 7-1-1 for TTY.</li></ul>",
             ]),
             ("Visiting, and what a brochure cannot tell you", [
                 "<p>Go at a mealtime rather than a scheduled tour slot. The dining "
