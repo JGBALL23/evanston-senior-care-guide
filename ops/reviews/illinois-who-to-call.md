@@ -76,3 +76,5 @@ Reader: agent in cse_014eaiSeTe6QMY5Ng3HsNVEf
 
 Verdict: publish-ready
 Reader: agent in cse_014eaiSeTe6QMY5Ng3HsNVEf
+
+Corrections applied: drafts 6d68915, 2026-12-07, cse_014eaiSeTe6QMY5Ng3HsNVEf (recommended additions R1-R9 and R11; R10 left for the publish port)
