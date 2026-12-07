@@ -734,6 +734,26 @@
    "done_when": "The file lists every remaining named organisation with its sentence, address or form route and email text, growth.json holds the ready items, and the result gives the count.",
    "status": "ready",
    "found_utc": "2026-12-07T17:50Z"
+  },
+  {
+   "id": "ACQ-730",
+   "task": "Live-page improvement after PR #227 merges (review PR against main, one round, reader-verified): in does-medicare-pay-for-palliative-care add the reader's two open recommended additions from ops/reviews/does-medicare-pay-for-palliative-care.md (Reader check 2026-12-07): R1's second sentence (Original Medicare home health: 'After you meet the Part B deductible, you pay 20% of the Medicare-approved amount for Medicare-covered medical equipment.') and chronic care management eligibility (2 or more serious chronic conditions expected to last at least a year, medicare.gov/coverage/chronic-care-management-services), each with its source sentence read that day.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "improve:palliative-open-additions",
+   "priority": 2,
+   "evidence": "Reader check 2026-12-07 of drafts 783b83b (agent in cse_014eaiSeArnAeCVEWeXJdTm8): two recommended additions open, non-blocking.",
+   "expected_tour_acquisition_value": "Completes the cost and eligibility answer a family acts on; number it should move: clicks to the assessment from the guide once live.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with both additions and their source sentences, and a verify-live task",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "status": "waiting_on_data",
+   "found_utc": "2026-12-07T17:58Z",
+   "not_before_utc": "2026-12-08T15:00Z",
+   "not_before": "PR #227 merged and live"
   }
  ],
  "completed": [
@@ -20494,7 +20514,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeArnAeCVEWeXJdTm8",
-   "utc": "2026-12-07T17:55Z",
+   "utc": "2026-12-07T17:58Z",
    "since_utc": "2026-12-07T17:27Z",
    "productive_min": 19,
    "deliverables": [
@@ -24756,7 +24776,7 @@
     217
    ],
    "batch": 227,
-   "accuracy": 226,
+   "accuracy": null,
    "out": [],
    "excluded": [],
    "superseded": [
@@ -24895,12 +24915,7 @@
     "outcome": "impressions, clicks, search visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 48,
-    "open_prs": [
-     220,
-     221,
-     222,
-     224
-    ],
+    "open_prs": [],
     "owner_open": 4,
     "cooldown_until_utc": "2026-12-09T08:36Z",
     "last_planned_utc": "2026-12-07T08:36Z",
@@ -24915,10 +24930,7 @@
     "outcome": "pages that load, get crawled and keep visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [
-     225,
-     226
-    ],
+    "open_prs": [],
     "owner_open": 2,
     "cooldown_until_utc": "2026-12-08T19:00Z",
     "last_planned_utc": "2026-12-05T19:00Z",
@@ -24933,9 +24945,7 @@
     "outcome": "tour-form views and tour requests",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [
-     223
-    ],
+    "open_prs": [],
     "owner_open": 1,
     "cooldown_until_utc": "2026-12-09T06:44Z",
     "last_planned_utc": "2026-12-06T06:44Z",
