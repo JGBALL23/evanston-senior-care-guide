@@ -27,9 +27,9 @@ Emails are signed with his name and, on the next line, Evanston Senior Care Guid
 
 The employment sentence is kept, next to the default line, wherever it bears on how a reader weighs what they are being told:
 
-1. Any text that names Westminster Place, offers a tour or links a tour request.
+1. Any text that names Westminster Place in order to describe it, offer a tour there or point a reader to it, and any text that links a tour request. (The site's footer names Westminster Place only to say that the guide is not its website, which also gives "them" in the consent sentence its meaning. That standing sentence is not such a text: the footer carries no employment sentence.)
 2. Any link whose next step is the Westminster Place tour request: the home page (its six-question check ends at Westminster Place's information and the optional tour form), /assisted-living-evanston/, the tour checklist printable, the licensed-list page (Westminster Place is one of the four on it). A link to any other guide or printable is a general communication: those pages say "where I work" at their own tour line, and nothing in the message points a reader toward Westminster Place.
-3. On the site and the printables: at every Westminster Place tour link, button, form and tour line (these already say "where I work" or "where the author works", and they stay word for word).
+3. On the site and the printables: at every Westminster Place tour link, button, form and tour line (these already say "where I work" or "where the author works", and they stay word for word), and on every page that names Westminster Place outside the footer. A page that does not name it outside the footer is a general page and carries no employment sentence; its footer links to "Who made this guide", the section of the home page that says who is behind the guide. `check-guides.js` holds every built guide to both halves.
 4. In a conversation where someone asks which community to choose, asks about Westminster Place, or asks who is behind the guide. Asked directly, it is said plainly and at once.
 5. Where a group's rules require a member to state a business tie (read the group's rules again before every post and use the wording and the tag the rule prescribes, for example #employed; a tag a rule requires is never dropped to make a post look more independent).
 6. Where a law or a platform rule requires it. The Federal Trade Commission's Endorsement Guides (16 CFR 255.5) call for a clear and conspicuous disclosure when someone who promotes a product or service has a connection to the seller, such as employment, that the audience would not expect and that could affect how much weight they give the promotion.
@@ -62,6 +62,8 @@ with ", and it includes an optional way to request a tour there" added where a t
 | Author description in the page data (JSON-LD) | Independent developer of the Evanston Senior Care Guide. Employed at Westminster Place; ... | Creator of Evanston Senior Care Guide, an independent educational resource for families near Evanston, Illinois. |
 | Footer of the printables | Independently developed by an employee of Westminster Place in Evanston; not a Westminster Place publication; no referral fees. | Evanston Senior Care Guide is an independent educational resource; it currently receives no referral fees or commissions. Not a Westminster Place publication. |
 | Tour line on pages and printables | ... Westminster Place ..., where I work / where the author works ... | unchanged |
+| Footer of every guide, the line with the contact address | Questions or a correction? Write to (address) | the same, followed by a link "Who made this guide" to the home page's section on who is behind the guide |
+| Tour checklist printable | footer "Independently developed by an employee of Westminster Place in Evanston; ..." beside its tour line | unchanged until the file is rebuilt from a source (it has no generator); it is a tour printable, so the employment words belong on it either way |
 
 ## 6. The check
 
