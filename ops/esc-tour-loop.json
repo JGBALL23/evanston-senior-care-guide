@@ -737,24 +737,6 @@
    "done_when": "The baseline sentence stands beside PR #198's before-numbers; the demand sweep's record states the topic rule and its end condition; three local searches are named with today's first-page results and one live-page task is queued behind each.",
    "status": "ready",
    "found_utc": "2026-12-07T13:29Z"
-  },
-  {
-   "id": "ACQ-704",
-   "task": "REWRITE TWO FOLLOW-UPS THE SIMILARITY GUARD HELD (7 Dec, round 1): em-1207e (The Heartland Law Firm / ElderSmart, ops/proposals/followup-eldersmart-planner.md) reads 0.81 like em-1207p (Pestinger Law), and em-1207r (Residential Home Health, ops/proposals/followup-residential-home-health-planner.md) reads 0.74 like em-1207c (Center for Disability & Elder Law). em-1207p and em-1207c went out today; these two wait. Give each two sentences only that organisation could receive, from its own page read this session (what it offers, whom it serves, a page of theirs the planner fits), keep the planner link with its own ref tag, the question or 'No reply needed' arm it had (e keeps its question, r keeps 'No reply needed'), the disclosure, the name and the P.S. opt-out line. Run ops/operator/similarity_guard.py over the four together until it passes, and leave both ready for Tue 8 Dec 14:30 UTC. Each stays that organisation's one follow-up, a reply in its 3 Dec thread.",
-   "workstream": "partnerships",
-   "lane": "partnerships",
-   "source": "supervisor",
-   "key": "rewrite-held-followups-2026-12-07",
-   "priority": 1,
-   "evidence": "7 Dec 2026 13:58 UTC: similarity_guard.py over round 1 held em-1207e (like em-1207p, ratio 0.81) and em-1207r (like em-1207c, ratio 0.74); threshold 0.72. Rule: every outreach email is written for one organisation; a near-same email is not sent.",
-   "expected_tour_acquisition_value": "Two referrers (an elder law firm and a home health agency) get their one follow-up as an email written for them, a day later, instead of a near-copy.",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (text only); the supervising session sends",
-   "done_when": "Both proposal files hold the rewritten text, the guard passes the four follow-ups together, and both growth.json items are ready with not_before 2026-12-08T14:30Z.",
-   "status": "ready",
-   "found_utc": "2026-12-07T13:37Z"
   }
  ],
  "completed": [
@@ -18764,6 +18746,35 @@
     "ref": "ops/proposals/pool-batch3-fourth-pass-2026-12.md"
    },
    "done_utc": "2026-12-07T10:32Z"
+  },
+  {
+   "id": "ACQ-704",
+   "task": "REWRITE TWO FOLLOW-UPS THE SIMILARITY GUARD HELD (7 Dec, round 1): em-1207e (The Heartland Law Firm / ElderSmart, ops/proposals/followup-eldersmart-planner.md) reads 0.81 like em-1207p (Pestinger Law), and em-1207r (Residential Home Health, ops/proposals/followup-residential-home-health-planner.md) reads 0.74 like em-1207c (Center for Disability & Elder Law). em-1207p and em-1207c went out today; these two wait. Give each two sentences only that organisation could receive, from its own page read this session (what it offers, whom it serves, a page of theirs the planner fits), keep the planner link with its own ref tag, the question or 'No reply needed' arm it had (e keeps its question, r keeps 'No reply needed'), the disclosure, the name and the P.S. opt-out line. Run ops/operator/similarity_guard.py over the four together until it passes, and leave both ready for Tue 8 Dec 14:30 UTC. Each stays that organisation's one follow-up, a reply in its 3 Dec thread.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "supervisor",
+   "key": "rewrite-held-followups-2026-12-07",
+   "priority": 1,
+   "evidence": "7 Dec 2026 13:58 UTC: similarity_guard.py over round 1 held em-1207e (like em-1207p, ratio 0.81) and em-1207r (like em-1207c, ratio 0.74); threshold 0.72. Rule: every outreach email is written for one organisation; a near-same email is not sent.",
+   "expected_tour_acquisition_value": "Two referrers (an elder law firm and a home health agency) get their one follow-up as an email written for them, a day later, instead of a near-copy.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (text only); the supervising session sends",
+   "done_when": "Both proposal files hold the rewritten text, the guard passes the four follow-ups together, and both growth.json items are ready with not_before 2026-12-08T14:30Z.",
+   "status": "done",
+   "found_utc": "2026-12-07T13:37Z",
+   "result": "Both held follow-ups rewritten. em-1207e (ElderSmart, question arm kept) now opens with two sentences from eldersmart.net/medicaid-planning-attorney-illinois read 7 Dec 2026 (plan before money is moved; families who arrive when a parent or spouse already needs nursing home care) and asks whether the planner helps families who come in a crisis. em-1207r (Residential Home Health, 'No reply needed' arm kept) opens with two sentences from endeavorhealth.org/services/home-health read 7 Dec 2026 (care starts 24-48 h after discharge; Medicare does not pay for 24-hour care or homemaker services unless medically necessary). Ref tags, disclosure and name kept; P.S. opt-out line added to both (it was absent; CUSTOMERS FIRST addendum). Planner PDF answers 200 on 7 Dec. similarity_guard.py over em-1207p/c/e/r: all ok, held none, max pair ratio 0.55 (threshold 0.72). growth.json items stay ready with not_before_utc 2026-12-08T14:30Z. Number it should move: replies from a person (today 0 from these two threads) and visits tagged em-1207e/em-1207r (today 0).",
+   "sources": [
+    "https://www.eldersmart.net/medicaid-planning-attorney-illinois/ (read 7 Dec 2026)",
+    "https://www.endeavorhealth.org/services/home-health (read 7 Dec 2026)"
+   ],
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/followup-eldersmart-planner.md, ops/proposals/followup-residential-home-health-planner.md"
+   },
+   "done_utc": "2026-12-07T13:43Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -18774,7 +18785,7 @@
   "picked": "none",
   "why": "Worked: idle start, nothing due; tour-request check clean (0 in 3 days); stopped: no-worthwhile-work; resume: monitor 14:17Z"
  },
- "last_verified_action": "ACQ-700 done 2026-12-07T10:32Z: Fourth pool pass, 7 Dec 2026, four research agents. 109 new rows in ops/research/pool-2026-12.csv (324 in all), each with registry, route and a fact read today…",
+ "last_verified_action": "ACQ-704 done 2026-12-07T13:43Z: Both held follow-ups rewritten. em-1207e (ElderSmart, question arm kept) now opens with two sentences from eldersmart.net/medicaid-planning-attorney-illinois r…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -19751,8 +19762,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf3TZi5X7iD5bX4LuT",
-   "utc": "2026-12-07T13:42Z",
-   "since_utc": "2026-12-07T13:42Z"
+   "utc": "2026-12-07T13:43Z",
+   "since_utc": "2026-12-07T13:42Z",
+   "productive_min": 1,
+   "deliverables": [
+    "email_draft:ops/proposals/followup-eldersmart-planner.md, ops/proposals/followup-residential-home-health-planner.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-07T02:17Z"
