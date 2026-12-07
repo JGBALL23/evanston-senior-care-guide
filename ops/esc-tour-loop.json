@@ -698,22 +698,41 @@
    "found_utc": "2026-12-05T05:13Z"
   },
   {
-   "id": "ACQ-721",
-   "task": "Review does-medicare-pay-for-palliative-care under the review rules",
+   "id": "ACQ-722",
+   "task": "Accuracy correction (review PR against main, rolling branch claude/accuracy-20261207): in selling-parents-house-illinois-medicaid, the spouse paragraph gives the 2026 'Spousal Impoverishment Resource Allowance' as $162,660 from the Department on Aging's standards sheet, while HFS's provider notice of 22 Jan 2026 (prn260122a), already cited by the live guide illinois-medicaid-long-term-care, sets the Illinois Community Spouse Resource Allowance standard at $143,172. Two live pages give a family two different 2026 figures for the same allowance. Replace the figure with HFS's standard via F['csra_2026'] (so ACQ-201's January refresh covers it), quote the HFS notice, keep the 'not the amount a particular spouse keeps' sentence, add the HFS notice to the guide's sources, keep the library date; build, every suite, quotation checker; then one verify-live task by an independent reader.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "plan",
+   "key": "fix:selling-house-csra-2026",
+   "evidence": "freshness sweep 7 Dec 2026: HFS notice prn260122a fetched 7 Dec ('The CSRA standard will change from $135,648.00 to $143,172.00. This is the maximum amount of resources a resident may transfer to a community spouse...'); IDoA PDF medicaidincomeassetlimits.pdf fetched 7 Dec (Spousal Impoverishment Resource Allowance $162,660.00); main build-guides.py csra_2026 = $143,172 used by illinois-medicaid-long-term-care; selling-parents-house-illinois-medicaid live since 5 Dec with $162,660.",
+   "expected_tour_acquisition_value": "A family planning a parent's Medicaid move with a spouse at home sees one correct Illinois figure; conflicting numbers on two pages cost trust on the decision-stage path to a tour. Number it should move: none directly today (trust); keeps a decision-stage guide correct.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "commit on claude/accuracy-20261207 with build and every suite passing, review PR opened against main, packet ops/reviews/live/selling-parents-house-illinois-medicaid.md with the correction and its source sentence, verify-live task added",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 2,
+   "priority": 1,
+   "score": 7.5,
+   "status": "ready",
+   "found_utc": "2026-12-07T17:32Z"
+  },
+  {
+   "id": "ACQ-723",
+   "task": "Correct does-medicare-pay-for-palliative-care on drafts: apply every required correction (9) and recommended addition (4) in ops/reviews/does-medicare-pay-for-palliative-care.md in one commit under Build's checks; then one verify task by an independent reader.",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:does-medicare-pay-for-palliative-care",
+   "key": "correct:does-medicare-pay-for-palliative-care:r1",
    "priority": 1,
-   "evidence": "drafts commit 3f6dfa7 (7 Dec 2026, 6 AM drafts routine): guide not on main and no packet in ops/reviews/",
-   "expected_tour_acquisition_value": "quality gate before publication",
+   "evidence": "ops/reviews/does-medicare-pay-for-palliative-care.md (reader agent, 7 Dec 2026): Verdict publish-ready after corrections; 9 scope defects",
+   "expected_tour_acquisition_value": "Gets a decision-stage Medicare guide (palliative care search demand, 7 Dec) to publish-ready so it can enter the next package.",
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/does-medicare-pay-for-palliative-care.md with its counts and verdict",
+   "done_when": "drafts commit applying every correction and addition, 'Corrections applied' line in the packet, verify task added",
    "impact": 3,
    "confidence": 4,
    "effort": 2,
    "status": "ready",
-   "found_utc": "2026-12-07T17:27Z"
+   "found_utc": "2026-12-07T17:32Z"
   }
  ],
  "completed": [
@@ -19270,6 +19289,34 @@
    },
    "done_utc": "2026-12-07T16:43Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-721",
+   "task": "Review does-medicare-pay-for-palliative-care under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:does-medicare-pay-for-palliative-care",
+   "priority": 1,
+   "evidence": "drafts commit 3f6dfa7 (7 Dec 2026, 6 AM drafts routine): guide not on main and no packet in ops/reviews/",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/does-medicare-pay-for-palliative-care.md with its counts and verdict",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 2,
+   "status": "done",
+   "found_utc": "2026-12-07T17:27Z",
+   "result": "Independent reader agent reviewed does-medicare-pay-for-palliative-care at drafts 3f6dfa7: 14 quotations, 14 FOUND; 24 claims scope-checked; 9 scope defects / required corrections (home health coverage scoped to Original Medicare homebound, conditional 'may cover', CMS 2022 'Currently' fee-for-service sentence applied to Medicare Advantage, hospice certification '(if you have one)', VA page does say copays may be charged); 4 recommended additions. Verdict: publish-ready after corrections. Packet at ops/reviews/does-medicare-pay-for-palliative-care.md.",
+   "verdicts": [
+    "publish-ready after corrections"
+   ],
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/does-medicare-pay-for-palliative-care.md"
+   },
+   "lesson": "Routine drafts quoting Medicare.gov home health pages still need the payer/eligibility scope check.",
+   "done_utc": "2026-12-07T17:32Z"
   }
  ],
  "blocked": [],
@@ -19280,7 +19327,7 @@
   "picked": "none",
   "why": "Worked: I01 link inspection after deploy 3870a9f clean (8/8), tour check 0; stopped: no-worthwhile-work; resume: sweeps due 17:44Z"
  },
- "last_verified_action": "ACQ-720 done 2026-12-07T16:43Z: Second fresh-context reader checked commit 26d790c on PR #225: quotecheck 10/10 FOUND, 7 pages readable; C1, C2, A1-A3 each match source and scope; no links ad…",
+ "last_verified_action": "ACQ-721 done 2026-12-07T17:32Z: Independent reader agent reviewed does-medicare-pay-for-palliative-care at drafts 3f6dfa7: 14 quotations, 14 FOUND; 24 claims scope-checked; 9 scope defects / …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -20257,9 +20304,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeArnAeCVEWeXJdTm8",
-   "utc": "2026-12-07T17:28Z",
+   "utc": "2026-12-07T17:32Z",
    "since_utc": "2026-12-07T17:27Z",
-   "productive_min": 1
+   "productive_min": 3,
+   "deliverables": [
+    "review_packet:ops/reviews/does-medicare-pay-for-palliative-care.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-07T13:58Z"
@@ -25149,10 +25199,10 @@
     "evidence": "The official source each guide cites (HFS, SSA, CMS, IDoA, IDPH and the like), fetched now. python3 ops/quotecheck.py on a clone of main shows quotations whose source wording changed.",
     "output": "A correction PR citing the official source for each changed figure, or the verdict 'current' per guide checked. Deliverable type pr or verdict.",
     "why": "A wrong figure on a published guide misleads families and costs trust.",
-    "last_checked_utc": "2026-11-30T17:45Z",
-    "next_check_utc": "2026-12-07T17:45Z",
-    "last_result": "Read 30 Nov 2026: every dollar figure in main's _dist/guides (grep), mapped to the queued refreshes ACQ-043 (Medicare 2027, 8 Dec), ACQ-076 (VA pension 1 Dec rates, 3 Dec), ACQ-201 (HFS spousal 2027), ACQ-213 (SLP room and board, Extra Help cap). Fetched now: Medicare.gov Medicare Savings Programs …",
-    "last_added": 0
+    "last_checked_utc": "2026-12-07T17:32Z",
+    "next_check_utc": "2026-12-14T17:32Z",
+    "last_result": "7 Dec 2026: dollar figures in the 16 guides published since the 30 Nov pass (main _dist), mapped to queued refreshes ACQ-043/076/201/213. New: selling-parents-house-illinois-medicaid gives the 2026 spousal resource allowance as $162,660 (IDoA standards PDF, fetched 7 Dec) while HFS notice prn260122…",
+    "last_added": 1
    },
    {
     "id": "site-health",
@@ -25201,6 +25251,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-07T17:32Z freshness +1: 7 Dec 2026: dollar figures in the 16 guides published since the 30 Nov pass (main _dist), mapped to queued refreshes ACQ-043/076/201/213. New: selling-parents-…",
    "2026-12-07T17:28Z draft-review +1: 7 Dec 2026: drafts 3f6dfa7 holds one guide not on main, does-medicare-pay-for-palliative-care (6 AM routine, 12:15Z), with no packet in ops/reviews/; review ta…",
    "2026-12-07T08:28Z demand-questions +0: 7 Dec 2026: answered inside the demand plan pass of this session (same evidence); its two survivors are counted there (ACQ-695, ACQ-696).",
    "2026-12-07T06:47Z live-accuracy +0: 7 Dec 2026: quotecheck --all on main 593fb3c: 79 live guides, 1,183 quotations. First pass 1,114 FOUND; every miss sat on ilga.gov pages, unreadable here (TLS:…",
@@ -25259,8 +25310,7 @@
    "2026-12-02T00:03Z channel-yield +0: Read 2 Dec 2026: cloud.json scoreboard.daily 25 Nov-1 Dec and metrics.per_tag; growth.json ready. Facebook remains the only channel producing genuine visitors …",
    "2026-12-01T20:40Z draft-review +0: Read 1 Dec 2026: drafts build-guides.py vs main: one drafts page not on main (illinois-hire-family-member-caregiver); its packet ops/reviews/illinois-hire-fami…",
    "2026-12-01T17:03Z publish-ready +0: Checked 1 Dec 2026: slugs in build-guides.py on drafts (0b45fec, 57) against main (a376f81, 60), ops/reviews/ packets, and the 17 open pull requests. One draft…",
-   "2026-12-01T17:03Z asset-gaps +0: Checked 1 Dec 2026: the Search Console read of 25 Nov (every query with 3+ impressions already has a live guide, as the last sweep found; no newer read), slugs…",
-   "2026-12-01T08:59Z demand-questions +0: Read 1 Dec 2026: drafts build-guides.py (56 slugs) and DEMAND.md (2 Open: rate increase after reassessment; paid family caregiver via CCP; 22 Done); the Make S…"
+   "2026-12-01T17:03Z asset-gaps +0: Checked 1 Dec 2026: the Search Console read of 25 Nov (every query with 3+ impressions already has a live guide, as the last sweep found; no newer read), slugs…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
