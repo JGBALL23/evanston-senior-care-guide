@@ -19150,10 +19150,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-07T15:47Z",
+  "utc": "2026-12-07T16:08Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-715 done",
-  "why": "Worked: ACQ-715 form routes re-sorted (12 fm-1210 items: 4 email, 3 form, 5 no route) and two texts rewritten; stopped: no-worthwhile-work; resume: sweeps due 17:44Z"
+  "picked": "ACQ-705 done, ACQ-517 done, ACQ-716 done",
+  "why": "Worked: PR #224 independent-living guide in the local search's wording plus ILHousingSearch line, reader-verified; stopped: no-worthwhile-work; resume: sweep angles from 17:44Z"
  },
  "last_verified_action": "ACQ-517 done 2026-12-07T16:08Z: Carried in PR #224 at ACQ-705's instruction. The line under the HACC waitlist bullet describes ILHousingSearch.org, quoting its home page and About page (both …",
  "last_stop": {
@@ -20131,20 +20131,67 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScnrveu55obGiT1uaw",
-   "utc": "2026-12-07T16:08Z",
-   "since_utc": "2026-12-07T15:57Z",
-   "productive_min": 5,
-   "deliverables": [
-    "verification:ops/reviews/live/independent-living-evanston.md; PR #224 f754374",
-    "pr:#224",
-    "pr:#224"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-07T13:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScnrveu55obGiT1uaw",
+    "start_utc": "2026-12-07T15:57Z",
+    "end_utc": "2026-12-07T16:08Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: PR #224 independent-living guide in the local search's wording plus ILHousingSearch line, reader-verified; stopped: no-worthwhile-work; resume: sweep angles from 17:44Z",
+    "done": 3,
+    "changed": 5,
+    "tasks": "ACQ-705 done, ACQ-517 done, ACQ-716 done",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-07T17:44Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.7,
+    "budget_used_hours_7d": 8.2,
+    "productive_min": 5,
+    "deliverables": [
+     "verification:ops/reviews/live/independent-living-evanston.md; PR #224 f754374",
+     "pr:#224",
+     "pr:#224"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready: ACQ-705 (worked, carried ACQ-517); monitor not due (last 13:58Z); GSC payload read 2026-12-02T20:11Z already recorded; plan not due (cooldown to 17:55Z); sweep.due empty (competitor-gaps 17:44Z, freshness 17:45Z, asset-gaps/draft-review/publish-ready 17:56Z); backlog fallback resting until 2026-12-08T01:52Z after the 6 Dec exhausted conclusion; frontier not due (0 open); projects and project discovery not due; package cut done today, next window 2026-12-08T05:00Z; daily floor: local-search improvement done (#224), partner drafting not this worker's queue today",
+    "resume_when": "2026-12-07T17:44Z sweep angle competitor-gaps; planner cooldown ends 17:55Z",
+    "sweep_due_left": [],
+    "sessions_24h": 33,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSb871Fj2rGAW4RbdYq",
     "start_utc": "2026-12-07T15:42Z",
@@ -24296,62 +24343,10 @@
      "planning: build, partnerships"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSaiHo2a57CqGeyMajp",
-    "start_utc": "2026-12-05T02:53Z",
-    "end_utc": "2026-12-05T02:54Z",
-    "launch": "completion of cse_014eaiSeX8SbjCjtcFjsC4kX",
-    "outcome": "Worked: Gmail tour check clean (0); no study opened (987 answered, 149 in 24h added 0 tasks); stopped: study-saturated; resume: 05:00Z package cut",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-05T05:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 11.6,
-    "budget_used_hours_7d": 17.7,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "study-saturated",
-    "considered": "ready 0; monitor done 02:43Z by the previous session (not due); Gmail Tour Inquiry 3d: 0; inspect-log rota current (latest I07 05 Dec); package window opens 05:00Z; plan cooling to 05:44Z; sweep search-presence 05:09Z; projects and project discovery none due; fallback resting to 6 Dec 00:35Z; frontier open 0. close with no-worthwhile-work was refused (NEVER IDLE refill wants 6 new questions). Did not open six more: the previous session answered F930-F935 ten minutes earlier with 0 added, 149 answered in 24h added 0 tasks, 0 genuine visitors on 4 Dec, and 21 emails and 21 posts already wait on the operator; six more would be padding, which the owner forbids (same judgment as cse_014eaiScaub5…",
-    "resume_when": "05:00Z daily package cut; 05:09Z search-presence sweep; 05:44Z planner; a merge of PR #183; a new Search Console read; the operator sending the ready emails and posts",
-    "sweep_due_left": [],
-    "sessions_24h": 64,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "learn: open questions until 6 are open (0 now), then study and apply"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-07T15:47Z",
+   "written_utc": "2026-12-07T16:08Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -45301,5 +45296,5 @@
    ]
   }
  },
- "next_discovery": "Next: project steps PJ07-PJ09 at 15:00 UTC (tagged-link reads, replies); sweeps competitor-gaps, freshness, asset-gaps and planner from about 17:45 UTC; package cut 8 Dec 05:00 UTC. Nothing waits on Joseph from this session; em-1210s19 vs em-1210r17 similarity (0.75) noted for the supervising session."
+ "next_discovery": "Sweep angles competitor-gaps, freshness, asset-gaps, draft-review and publish-ready fall due from 17:44Z on 7 Dec; planner cooldown ends 17:55Z. PR #224 (independent-living local title) waits for the 8 Dec package; ACQ-703's local searches 2 and 3 follow on their days."
 }
