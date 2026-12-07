@@ -12,7 +12,9 @@ Command line:
 
 The rule in one paragraph: every text ends with the default line. The employment sentence stands next to it
 only where the text itself names Westminster Place or links a page whose next step is the Westminster Place
-tour request; nowhere else. The old closing line is never sent again.
+tour request; nowhere else. A general text does not name Westminster Place at all: the sentence that the guide
+is "not a Westminster Place website" belongs to the employment sentence and never stands alone (owner's
+adjustment of 7 Dec 2026). The old closing line is never sent again.
 """
 import json
 import re
@@ -55,6 +57,10 @@ IMPLIES = re.compile(
     r"(?:official(?:ly)?|endors\w+|sponsor\w+|partner\w*|approved|on behalf of|represent\w*|affiliat\w+)"
     r"[^.\n]{0,60}Westminster Place|Westminster Place[^.\n]{0,60}"
     r"(?:endors\w+|sponsor\w+|partner\w*|approves|recommends|backs)", re.I)
+# the non-representation words on their own (outside the employment sentence): not wanted in a general text
+LONE_NOT_WP = re.compile(r"(?:It|The guide|Evanston Senior Care Guide) is not (?:a|an official) Westminster Place "
+                         r"(?:website|publication)(?: and does not speak for Westminster Place)?\.?[ \t]*|"
+                         r"Not a Westminster Place publication\.[ \t]*")
 ALLOWED_NEGATIONS = ("not a Westminster Place website", "does not speak for Westminster Place",
                      "Not a Westminster Place publication", "not an official Westminster Place")
 
@@ -68,7 +74,12 @@ def _strip_disclosures(text):
     t = _WORK_LINE.sub("", text)
     for s in (DEFAULT, DEFAULT_FB):
         t = t.replace(s, "")
-    return t
+    return LONE_NOT_WP.sub("", t)
+
+
+def lone_not_wp(text):
+    """the non-representation sentences that stand outside an employment sentence"""
+    return [m.group(0).strip() for m in LONE_NOT_WP.finditer(_WORK_LINE.sub("", _norm(text)))]
 
 
 def needs_employment(text):
@@ -103,6 +114,9 @@ def check(text, kind="email"):
         problems.append("employment sentence present without a reason under the rule (general communication)")
     if has and "does not speak for Westminster Place" not in t:
         problems.append("employment sentence is not the policy's sentence")
+    if lone_not_wp(t) and not need:
+        problems.append("names Westminster Place only to say the guide is not its website: remove that sentence "
+                        "(a general text does not name Westminster Place)")
     probe = t
     for ok in ALLOWED_NEGATIONS:
         probe = probe.replace(ok, "")
@@ -160,6 +174,16 @@ def fix(text, kind="email"):
             keep = line.replace(EMPLOY_TOUR, "").replace(EMPLOY, "").strip()
             t = t[:m.start()] + keep + t[m.end():]
         changed.append("employment sentence removed (general communication)")
+    if not need and lone_not_wp(t):
+        keep_lines = []
+        for line in t.split("\n"):
+            if "I work at Westminster Place" in line:
+                keep_lines.append(line)
+            else:
+                new_line = LONE_NOT_WP.sub("", line)
+                keep_lines.append(new_line.rstrip() if new_line != line else line)
+        t = "\n".join(keep_lines)
+        changed.append("lone not-a-Westminster-Place sentence removed (general communication)")
     t = re.sub(r"\n{3,}", "\n\n", t)
     if kind == "fb" and TAG_LINE.search(t):
         changed.append("tag #employed present: confirm it against the group's rule before posting")

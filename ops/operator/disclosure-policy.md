@@ -7,6 +7,15 @@ The owner's words, 7 Dec 2026, 22:00 UTC:
 - "Do not unnecessarily mention my employment at Westminster Place in general communications. Retain employment disclosures when materially relevant, including when promoting Westminster Place or directing families there, and when required by applicable laws or group rules."
 - "Never imply that we officially represent Westminster Place or have its endorsement."
 
+The owner's adjustment the same day, 22:47 UTC, after the first site change:
+
+- "Remove the sentence about not representing Westminster Place from the general footer on pages where Westminster Place is not mentioned or promoted and that do not direct families there."
+- "Keep our default disclosure: 'Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.'"
+- "Retain clear employment and non-endorsement disclosures wherever materially relevant, especially around Westminster Place recommendations and tour requests."
+- "I want Evanston Senior Care Guide to build its own reputation and brand identity without unnecessarily associating Westminster Place with our marketing activities."
+
+In one sentence: a general text or page does not name Westminster Place at all; a text or page that names it, recommends it or leads to a tour request says both things plainly, the employment and that the guide is not Westminster Place's.
+
 This replaces the line that stood under every email, form message and post until then ("Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees."). What was sent or posted before 7 Dec 22:00 UTC stays as it is.
 
 ## 1. The default line
@@ -27,9 +36,9 @@ Emails are signed with his name and, on the next line, Evanston Senior Care Guid
 
 The employment sentence is kept, next to the default line, wherever it bears on how a reader weighs what they are being told:
 
-1. Any text that names Westminster Place in order to describe it, offer a tour there or point a reader to it, and any text that links a tour request. (The site's footer names Westminster Place only to say that the guide is not its website, which also gives "them" in the consent sentence its meaning. That standing sentence is not such a text: the footer carries no employment sentence.)
+1. Any text that names Westminster Place in order to describe it, offer a tour there or point a reader to it, and any text that links a tour request. (A general text or page does not name Westminster Place at all, not even to say that the guide is not its website: those words belong with the employment sentence and never stand alone.)
 2. Any link whose next step is the Westminster Place tour request: the home page (its six-question check ends at Westminster Place's information and the optional tour form), /assisted-living-evanston/, the tour checklist printable, the licensed-list page (Westminster Place is one of the four on it). A link to any other guide or printable is a general communication: those pages say "where I work" at their own tour line, and nothing in the message points a reader toward Westminster Place.
-3. On the site and the printables: at every Westminster Place tour link, button, form and tour line (these already say "where I work" or "where the author works", and they stay word for word), and on every page that names Westminster Place outside the footer. A page that does not name it outside the footer is a general page and carries no employment sentence; its footer links to "Who made this guide", the section of the home page that says who is behind the guide. `check-guides.js` holds every built guide to both halves.
+3. On the site and the printables: at every Westminster Place tour link, button, form and tour line (these already say "where I work" or "where the author works", and they stay word for word), and on every page that names Westminster Place outside the footer. Such a page (13 on 7 Dec 2026: the home page, /assisted-living-evanston/ and 11 guides) states the employment where it names Westminster Place and keeps the full footer: the default line, "It is not a Westminster Place website and does not speak for Westminster Place.", and the opt-in line. Every other page is a general page (71: 69 guides, the guide index, the sourcing page): Westminster Place is not mentioned anywhere on it, its footer is the default line alone, and the footer links to "Who made this guide", the section of the home page that says who is behind the guide. `check-guides.js` and `test.js` hold every built page to this.
 4. In a conversation where someone asks which community to choose, asks about Westminster Place, or asks who is behind the guide. Asked directly, it is said plainly and at once.
 5. Where a group's rules require a member to state a business tie (read the group's rules again before every post and use the wording and the tag the rule prescribes, for example #employed; a tag a rule requires is never dropped to make a post look more independent).
 6. Where a law or a platform rule requires it. The Federal Trade Commission's Endorsement Guides (16 CFR 255.5) call for a clear and conspicuous disclosure when someone who promotes a product or service has a connection to the seller, such as employment, that the audience would not expect and that could affect how much weight they give the promotion.
@@ -48,7 +57,8 @@ with ", and it includes an optional way to request a tour there" added where a t
 
 ## 4. What does not change
 
-- The tour form's fields, the consent wording and the privacy notice. The footer's consent sentence ("Nothing is passed to them unless you tick the ...") stays word for word.
+- The tour form's fields, the form's consent sentence, the stored consent statement and its version, and the privacy notice.
+- The footer's opt-in line ("Nothing is passed to them unless you tick the permission box on the tour form.") word for word on every page that keeps the full footer. On general pages it left together with the sentence it refers to ("them" is Westminster Place); those pages have no tour form and link none.
 - The note on Westminster Place on the licensed-list page, the disclosure on /assisted-living-evanston/, the passage in the inspection-records guide that tells readers to look Westminster Place up too, and every "where I work" at a tour link.
 - The home page's "Who made this" section ("I work at Westminster Place in Evanston. This guide is my own project, and nobody pays for a result."), the sentences beside the assessment result and the tour form, and the comparison note that the cost figures are not Westminster Place's rates. They answer who is behind the guide at the place where a visitor is shown Westminster Place's information, so they stay word for word.
 - No ranking or recommending of communities; the named-list rule.
@@ -57,8 +67,8 @@ with ", and it includes an optional way to request a tour there" added where a t
 
 | Place | Until 7 Dec | From the change |
 | --- | --- | --- |
-| Footer of every page, the sentences before the consent sentence (the home page joins the last two with "and") | Independently developed by an employee of Westminster Place. This is not an official Westminster Place website. I receive no referral fees from Westminster Place. | Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions. It is not a Westminster Place website and does not speak for Westminster Place. |
-| Footer, consent sentence | Nothing is passed to them unless you tick the ... | unchanged, word for word |
+| Footer of a page that names Westminster Place outside the footer or links the tour request (13 pages) | Independently developed by an employee of Westminster Place. This is not an official Westminster Place website. I receive no referral fees from Westminster Place. Nothing is passed to them unless you tick the permission box on the tour form. | Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions. It is not a Westminster Place website and does not speak for Westminster Place. Nothing is passed to them unless you tick the permission box on the tour form. |
+| Footer of a general page (71 pages) | the same four sentences | Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions. |
 | Author description in the page data (JSON-LD) | Independent developer of the Evanston Senior Care Guide. Employed at Westminster Place; ... | Creator of Evanston Senior Care Guide, an independent educational resource for families near Evanston, Illinois. |
 | Footer of the printables | Independently developed by an employee of Westminster Place in Evanston; not a Westminster Place publication; no referral fees. | Evanston Senior Care Guide is an independent educational resource; it currently receives no referral fees or commissions. Not a Westminster Place publication. |
 | Tour line on pages and printables | ... Westminster Place ..., where I work / where the author works ... | unchanged |

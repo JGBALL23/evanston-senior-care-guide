@@ -68,5 +68,12 @@ alt = email(G, closing=D.DEFAULT.replace('currently receives', 'receives'), sign
 expect('altered default flagged', any('default line missing' in p for p in D.check(alt)))
 old = email(G); expect('old text fails the check', len(D.check(old)) >= 3)
 two = email(G, closing=OLD + "\n\n" + OLD); t, ch = D.fix(two); expect('two old lines: by hand', 'by hand' in ch[0] and t == two)
+# 11 owner's adjustment of 7 Dec 2026: a general text does not name Westminster Place, not even to disclaim it
+lone = email(G, closing=D.DEFAULT + " It is not a Westminster Place website and does not speak for Westminster Place.", sign="Joseph Gonzales\nEvanston Senior Care Guide")
+expect('lone not-a-WP sentence flagged in a general text', any('only to say' in p for p in D.check(lone)))
+t, ch = D.fix(lone); expect('lone not-a-WP sentence removed', 'Westminster' not in t and D.check(t) == [] and D.DEFAULT + "\n\nJoseph Gonzales" in t)
+withtour = email("https://evanstonseniorcareguide.com/?ref=a#tour", closing=D.DEFAULT + "\n\n" + D.EMPLOY_TOUR, sign="Joseph Gonzales\nEvanston Senior Care Guide")
+expect('employment sentence with its not-a-WP words still passes at a tour link', D.check(withtour) == [])
+t, ch = D.fix(withtour); expect('and is left alone by fix', t == withtour)
 print('FAILS:', fails)
 sys.exit(1 if fails else 0)
