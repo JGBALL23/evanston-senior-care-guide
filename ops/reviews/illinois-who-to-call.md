@@ -104,3 +104,22 @@ Reopened: R6b presents the Home Care Ombudsman as available for any parent's hom
 Reader: agent in cse_014eaiSeTe6QMY5Ng3HsNVEf
 
 Corrections applied: drafts 2a91cf3, 2026-12-07, cse_014eaiSeTe6QMY5Ng3HsNVEf (R6b Home Care Ombudsman scope and contact; R6c order)
+
+## Reader check 2026-12-07
+
+Commit 2a91cf3, branch drafts, read in /tmp/reader-illinois-who-to-call (nothing changed, committed or pushed). quotecheck: 7 quotations, 7 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 1 short term ("other services"), found; 14 cited pages, 0 unreadable. I fetched the new source idoa_hco myself on 7 Dec 2026 (https://ilaging.illinois.gov/programs/ltcombudsman/the-home-care-ombudsman-program.html, 200; the URL the earlier check used redirects there) and the LTC Ombudsman page (200). Internal link /guides/illinois-care-facility-complaint/ resolves on origin/main (_dist).
+
+- "The Department lists involuntary transfers or discharges among the reasons to contact an ombudsman." / IDoA LTC Ombudsman, "When you should contact an Ombudsman": "Involuntary transfers or discharges." / same scope (long-term care facility residents); the home care item is no longer attached to this sentence.
+- "To reach one, call the Senior HelpLine, e-mail Aging.SLTCOProgram@illinois.gov, or find the regional program for your area." / LTC Ombudsman, "How to contact an Ombudsman": "Call the Illinois Department on Aging Senior Helpline ; Email us at Aging.SLTCOProgram@illinois.gov ; or Find the Regional Long-Term Care Ombudsman Program in your area." / same scope; now follows the LTC sentence, as required.
+- "For a parent living at home, the Department's Home Care Ombudsman Program serves older people and adults with disabilities who are enrolled in a Dual Eligible Special Needs Plan and receive services from a managed care organization, or who receive services from a Home and Community Based Services waiver program; its page does not offer it for home care paid privately." / IDoA Home Care Ombudsman Program, "How the Home Care Ombudsman Program Works": "...work to protect the rights of older persons and adults with disabilities living in the community who: Are enrolled in the Dual Eligible Special Needs Plans (D-SNPs) and receive services from a managed care organization (MCO) Receive services from one of the following Home and Community Based Services (HCBS) Waiver Programs: Persons who are Elderly Persons with Disabilities Persons with Brain Injury Person with HIV or AIDS" / SCOPE DEFECT (payer, narrower than fixed): the D-SNP limb and the private-pay statement are right, but the source limits the waiver limb to "one of the following" four waivers, and the guide says any HCBS waiver program (Illinois runs others, e.g. the adult developmental disabilities waiver). Corrected sentence: "...or who receive services from one of the four Home and Community Based Services waiver programs its page names (for Persons who are Elderly, Persons with Disabilities, Persons with Brain Injury, and Persons with HIV or AIDS); its page does not offer it for home care paid privately."
+- "Reach it through the Senior HelpLine (press 4, "other services") or Aging.HCOProgram@illinois.gov." / Home Care Ombudsman Program, "Contacting a Home Care Ombudsman": "call the Illinois Department on Aging Senior Helpline at 1-800-252-8966 or 711 (TRS). Please press 4, "other services", and ask for a Home Care Ombudsman or email us at Aging.HCOProgram@illinois.gov." / same scope; quoted words exact.
+- Sources list: idoa_hco added, "Illinois Department on Aging — The Home Care Ombudsman Program", URL 200, supports both Home Care Ombudsman sentences. / same.
+
+Quotations checked: 1. Claims scope-checked: 5. Scope defects: 1. Corrections required: 1.
+
+Reader: agent in cse_014eaiSeTe6QMY5Ng3HsNVEf
+
+Reopened: the Home Care Ombudsman sentence says "a Home and Community Based Services waiver program", but its page limits the program to "one of the following" four HCBS waivers (Persons who are Elderly, Persons with Disabilities, Persons with Brain Injury, Person with HIV or AIDS); name those four (corrected sentence above).
+Reader: agent in cse_014eaiSeTe6QMY5Ng3HsNVEf
+
+Corrections applied: drafts 3173bcd, 2026-12-07, cse_014eaiSeTe6QMY5Ng3HsNVEf (four HCBS waivers named)
