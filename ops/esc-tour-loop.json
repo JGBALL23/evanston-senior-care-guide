@@ -18331,10 +18331,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-07T03:57Z",
+  "utc": "2026-12-07T05:14Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: idle start, nothing due; Gmail 0 tour requests in 3 days, 0 organization replies in 1 day; stopped: no-worthwhile-work; resume: 05:00Z package cut"
+  "picked": "ACQ-687 done",
+  "why": "Worked: cut the 7 Dec package #214 (#210-#213, all reader-verified, all suites pass); stopped: no-worthwhile-work; resume: 05:30Z when ACQ-438/464/465/517/520 and the search-console sweep fall due"
  },
  "last_verified_action": "ACQ-687 done 2026-12-07T05:14Z: Cut the 7 Dec package as PR #214 (claude/package-20261207 from main 593fb3c, head dca4fbce): merged #210, #211, #212, #213 (all mergeable clean, all reader-ver…",
  "last_stop": {
@@ -19312,18 +19312,65 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSegqb6TWGuUgAhkZhA",
-   "utc": "2026-12-07T05:14Z",
-   "since_utc": "2026-12-07T05:12Z",
-   "productive_min": 3,
-   "deliverables": [
-    "publish_pr:#214"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-07T02:17Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSegqb6TWGuUgAhkZhA",
+    "start_utc": "2026-12-07T05:12Z",
+    "end_utc": "2026-12-07T05:14Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: cut the 7 Dec package #214 (#210-#213, all reader-verified, all suites pass); stopped: no-worthwhile-work; resume: 05:30Z when ACQ-438/464/465/517/520 and the search-console sweep fall due",
+    "done": 1,
+    "changed": 2,
+    "tasks": "ACQ-687 done",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-07T06:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.3,
+    "budget_used_hours_7d": 8.5,
+    "productive_min": 3,
+    "deliverables": [
+     "publish_pr:#214"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "package due: cut as #214. Ready tasks: none. ACQ-438, 464, 465, 517, 520 (live-page slots) and sweep search-console not before 06:00Z (due 05:30Z with grace). Plan not due, no plannable lane. Fallback resting until 2026-12-08T01:52Z. Frontier not due (0 open). Project discovery and projects not due. Monitor not due (last 02:17Z). GSC read 2026-12-02T20:11Z already recorded. Event wait ACQ-622 unchanged.",
+    "resume_when": "2026-12-07T05:30Z: five live-page tasks and the search-console sweep fall due; or the merge of #214",
+    "sweep_due_left": [],
+    "sessions_24h": 30,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdowT7cxXATM1jjznR",
     "start_utc": "2026-12-07T03:57Z",
@@ -23601,80 +23648,12 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": false
-   },
-   {
-    "run": "cse_014eaiSbXrm7R7kpp6GWz39p",
-    "start_utc": "2026-12-04T14:57Z",
-    "end_utc": "2026-12-04T15:08Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: ACQ-514 done, PJ06 baseline, monitor clean, 6 frontier answers (F849-F854); stopped: no-worthwhile-work; resume: sweeps 18:02Z",
-    "done": 1,
-    "changed": 9,
-    "tasks": "ACQ-514 done; ACQ-076 waiting_on_data (VA 1 Dec 2026 table not posted; recheck 5 Dec 15:00Z); PJ06 step measure; F849 watch, F850-F854 drop/clean",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-04T18:02Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 15.8,
-    "budget_used_hours_7d": 22.9,
-    "productive_min": 6,
-    "deliverables": [
-     "resource:ops/proposals/for-professionals-by-situation.md",
-     "project:PJ06 measure"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "rechecks ACQ-076 (VA.gov still Dec 2025 table, postponement 2) and ACQ-514 (done); project PJ06 (latest Search Console read ends 29 Nov, before #105/#106 live; baseline recorded, resume after next read); monitor clean (0 genuine visitors, 0 tour requests, PRs #181-#186 clean); frontier F849 HLAA North Shore (watch, roster record), F850 Evanston Chamber (drop: paid membership), F851 NUCASLL audiology (drop), F852 Ariely social norms (drop: emails already social-framed), F853 and F854 inspections (clean; own monitor note corrected); inspection rota otherwise within interval; fallback resting until 23:31Z; no sweep or plan due before 18:02Z; day's live-page and outreach quotas used; ready_stoc…",
-    "resume_when": "sweep angles publish-ready and asset-gaps at 18:02Z; planner cooldown 18:04Z; ACQ-076 recheck 5 Dec 15:00Z; package cut 5 Dec 05:00Z; next Make Search Console read (about 9 Dec)",
-    "sweep_due_left": [],
-    "sessions_24h": 66,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 6,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f854",
-      "frontier-f853",
-      "frontier-f852",
-      "frontier-f851",
-      "frontier-f850",
-      "frontier-f849"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "next_work": [
-     "learn: open questions until 6 are open (0 now), then study and apply"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-07T03:57Z",
+   "written_utc": "2026-12-07T05:14Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-07T05:00Z",
-     "what": "daily package cut"
-    },
     {
      "utc": "2026-12-07T06:00Z",
      "what": "ACQ-438"
@@ -23694,6 +23673,10 @@
     {
      "utc": "2026-12-07T06:00Z",
      "what": "ACQ-520"
+    },
+    {
+     "utc": "2026-12-07T06:00Z",
+     "what": "sweep angle search-console"
     }
    ]
   },
@@ -44570,5 +44553,5 @@
    ]
   }
  },
- "next_discovery": "Next: 05:00Z daily package cut (PR #213 tour questions, #210-#212 search changes), then 06:00Z live-page tasks ACQ-438/464/465/517/520. ACQ-622 listings wait on a public contact address; measurements wait on the ~9 Dec Search Console read."
+ "next_discovery": "From 05:30Z on 7 Dec: live-page tasks ACQ-438, 464, 465, 517, 520 and the search-console sweep fall due. Package #214 (#210-#213) waits for the merge; line A (the phone number) still waits on Joseph."
 }
