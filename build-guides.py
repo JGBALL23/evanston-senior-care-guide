@@ -2080,7 +2080,13 @@ GUIDES = [
                 "each violation and any fine. On your visit, ask to see the inspection "
                 "reports. Illinois requires a nursing home to keep every state "
                 "inspection report and every state or court order from the past five "
-                "years for public inspection.</li>"
+                "years for public inspection. For a nursing home or rehab in "
+                "Evanston, <a href=\"/guides/nursing-homes-evanston/\">the Evanston "
+                "nursing home guide</a> adds what Medicare pays after a hospital stay "
+                "and the City&rsquo;s own long-term care ombudsman.</li>"
+                # 2026-12-07 (ESCG worker ACQ-707, from ACQ-703): a link to the
+                # Evanston nursing home guide, the local answer to "nursing home
+                # Evanston IL" searches; this section unchanged since before 9 Nov.
                 "<li><strong>Assisted living.</strong> The Illinois Department of "
                 "Public Health licenses it, and the law calls for an unannounced state "
                 "visit to each establishment every year. Check that the community "
