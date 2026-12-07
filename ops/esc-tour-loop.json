@@ -18991,10 +18991,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-07T13:58Z",
+  "utc": "2026-12-07T14:26Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-704 done, ACQ-703 done, ACQ-705 waiting_on_owner (D-009 title pin), ACQ-706 done (PR #221), ACQ-707 done (PR #222), ACQ-708 done, ACQ-709 done, ACQ-710 done",
-  "why": "Worked: follow-ups em-1207e/r rewritten (guard passes); PR #198 baseline and topic rule; PRs #221 and #222 for local search, reader-verified; monitor; stopped: no-worthwhile-work; resume: ACQ-603 and project step 15:00Z"
+  "picked": "ACQ-711 done, ACQ-712 done, ACQ-603 waiting_on_data (ilga.gov 503, next 8 Dec 15:00Z)",
+  "why": "Worked: rewrote held email em-1210r06 and added 5 home health first contacts from CMS Care Compare (141 ready); stopped: no-worthwhile-work; resume: project steps PJ07-PJ09 at 15:00 UTC"
  },
  "last_verified_action": "ACQ-712 done 2026-12-07T14:25Z: CMS Care Compare home health registry (data.cms.gov 6jpm-sxkc, read 7 Dec 2026): 110 Medicare home health agencies in Evanston and nearby towns; 77 not yet in …",
  "last_stop": {
@@ -19972,19 +19972,66 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSd6XoPtRVbEkeucEna",
-   "utc": "2026-12-07T14:25Z",
-   "since_utc": "2026-12-07T14:12Z",
-   "productive_min": 13,
-   "deliverables": [
-    "email_draft:ops/proposals/pool-batch2-registries-2026-12.md#6",
-    "email_draft:ops/proposals/pool-batch4-cms-home-health-2026-12.md"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-07T13:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSd6XoPtRVbEkeucEna",
+    "start_utc": "2026-12-07T14:12Z",
+    "end_utc": "2026-12-07T14:26Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: rewrote held email em-1210r06 and added 5 home health first contacts from CMS Care Compare (141 ready); stopped: no-worthwhile-work; resume: project steps PJ07-PJ09 at 15:00 UTC",
+    "done": 2,
+    "changed": 4,
+    "tasks": "ACQ-711 done, ACQ-712 done, ACQ-603 waiting_on_data (ilga.gov 503, next 8 Dec 15:00Z)",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-07T15:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.6,
+    "budget_used_hours_7d": 8.2,
+    "productive_min": 13,
+    "deliverables": [
+     "email_draft:ops/proposals/pool-batch2-registries-2026-12.md#6",
+     "email_draft:ops/proposals/pool-batch4-cms-home-health-2026-12.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready: ACQ-711 done; ACQ-603 tried early (package #168 merged; ilga.gov 503/TLS fail; recheck 8 Dec); daily floor partners: pool CSV had 1 unwritten role address (out of area), ran CMS Care Compare home health pass, 46 checked, 5 written, 141 of 150 ready, home health class near Evanston exhausted; local search improvements done today (ACQ-706/707); plan not due (cooldown to 17:55Z); sweeps competitor-gaps/freshness/asset-gaps due 17:44-17:56Z; backlog fallback resting until 8 Dec 01:52Z; frontier not due (0 open); projects PJ07-PJ09 steps not before 15:00Z, PJ06 9 Dec; package cut done today, next 8 Dec 05:00Z; monitor done 13:58Z",
+    "resume_when": "15:00 UTC: project steps PJ07, PJ08, PJ09 (tagged-link reads and replies)",
+    "sweep_due_left": [],
+    "sessions_24h": 30,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSf3TZi5X7iD5bX4LuT",
     "start_utc": "2026-12-07T13:42Z",
@@ -24162,77 +24209,12 @@
      "learn: open questions until 6 are open (0 now), then study and apply"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSaeLfBzgj9D873sP5x",
-    "start_utc": "2026-12-04T22:09Z",
-    "end_utc": "2026-12-04T22:15Z",
-    "launch": "completion of cse_014eaiSeseoqYSfpwh4tS3G",
-    "outcome": "Worked: answered frontier F918-F923 (1 act: banked talk post P-TALK-F747 now makes the visit a request; 3 watch, 2 drop); stopped: no-worthwhile-work; resume: backlog discovery 23:31Z",
-    "done": 0,
-    "changed": 7,
-    "tasks": "none (no ready tasks; 6 frontier answers)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-04T23:31Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 14.0,
-    "budget_used_hours_7d": 17.8,
-    "productive_min": 6,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready queue empty; monitor not due (last 15:00Z, next 03:00Z); package done today (next window 05:00Z); plan not due (no plannable lanes; cooldown ends 05:44Z); sweep: none due (search-presence 05:09Z); backlog discovery resting until 23:31Z; project steps none due; project discovery not due; frontier F918 act, F919 watch (no North Shore Better Breathers club readable), F920 drop (calculator and planner state no risks), F921 watch (benefitscheckup.org not an allowed host, page unreadable), F922 watch, F923 drop; frontier list now empty; 7 waiting_on_owner tasks untouched",
-    "resume_when": "backlog discovery due 23:31Z; ACQ-444 and monitor 03:00Z; daily package cut 05:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 69,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 6,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f923",
-      "frontier-f922",
-      "frontier-f921",
-      "frontier-f920",
-      "frontier-f919",
-      "frontier-f918"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "learn: open questions until 6 are open (0 now), then study and apply"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-07T13:58Z",
+   "written_utc": "2026-12-07T14:26Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-07T15:00Z",
-     "what": "ACQ-603"
-    },
     {
      "utc": "2026-12-07T15:00Z",
      "what": "project step"
@@ -24252,6 +24234,10 @@
     {
      "utc": "2026-12-07T17:56Z",
      "what": "sweep angle asset-gaps"
+    },
+    {
+     "utc": "2026-12-07T17:56Z",
+     "what": "sweep angle draft-review"
     }
    ]
   },
@@ -45155,5 +45141,5 @@
    ]
   }
  },
- "next_discovery": "Next: monitor 14:17Z, ACQ-603 and a project step 15:00Z, sweep angles competitor-gaps and freshness 17:44Z, planner 17:55Z. Package #214 merged 09:49Z, live after the 12:27Z publish run; #220 goes into the 8 Dec package."
+ "next_discovery": "Next: project steps PJ07-PJ09 at 15:00 UTC (tagged-link reads, replies); sweeps competitor-gaps, freshness, asset-gaps and planner from about 17:45 UTC; package cut 8 Dec 05:00 UTC. Nothing waits on Joseph from this session; em-1210s19 vs em-1210r17 similarity (0.75) noted for the supervising session."
 }
