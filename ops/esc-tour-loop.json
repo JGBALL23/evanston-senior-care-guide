@@ -756,21 +756,6 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-05T05:13Z",
    "note": " | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG): 0 of 10 ready; routes checked today in ops/research/listings-2026-12-05.md. 211 Metro Chicago's free Resource Listing Application is the strongest form but its inclusion policy needs a public contact email on the site (none on main today); New Trier Township's Agency Resource Directory is 403 here (rules unreadable); EPL directory and the City's community-resources page are 404; Alzheimer's/AARP finder and BBB list providers or businesses only. Unblocks with a public contact address on the site (supervising session or Joseph) and the supervising session's browser for New Trier Township. | 5 Dec (supervising session, 10:05Z): New Trier Township's Agency Resource Directory read in a browser: 35 listings, all agencies (non-profits, schools, counselling and senior-service providers) chosen by the township, with no add-a-listing route on the page. Verdict: drop as a listing; its Senior Services category is a referrer list, not a form. 2-1-1 Metro Chicago is the one form left: the site gets its public contact line through the new site-fix task, and the application text is prepared there. This task is done when that application is submitted."
-  },
-  {
-   "id": "ACQ-694",
-   "task": "Verify the corrections to illinois-memory-care-assisted-living (commit 57434bc)",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "verify-live:illinois-memory-care-assisted-living:57434bc",
-   "priority": 1,
-   "evidence": "commit 57434bc (ACQ-465 recommended addition)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-07T05:53Z"
   }
  ],
  "completed": [
@@ -18489,6 +18474,28 @@
    },
    "done_utc": "2026-12-07T05:53Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-694",
+   "task": "Verify the corrections to illinois-memory-care-assisted-living (commit 57434bc)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:illinois-memory-care-assisted-living:57434bc",
+   "priority": 1,
+   "evidence": "commit 57434bc (ACQ-465 recommended addition)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-07T05:53Z",
+   "result": "Independent reader agent: the sentences commit 57434bc added to illinois-memory-care-assisted-living hold (21,418 facility-reported incidents, 1,063 qualified as complaints with 1,069 allegations, 585/417/67; statewide 2024 scope). quotecheck 15/15 FOUND. Corrections verified in ops/reviews/live/illinois-memory-care-assisted-living.md.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-memory-care-assisted-living.md"
+   },
+   "done_utc": "2026-12-07T05:55Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -18499,7 +18506,7 @@
   "picked": "ACQ-687 done",
   "why": "Worked: cut the 7 Dec package #214 (#210-#213, all reader-verified, all suites pass); stopped: no-worthwhile-work; resume: 05:30Z when ACQ-438/464/465/517/520 and the search-console sweep fall due"
  },
- "last_verified_action": "ACQ-465 done 2026-12-07T05:53Z: PR #217 (claude/memory-care-complaint-context-20261207, head 57434bc) adds to illinois-memory-care-assisted-living, 'Check the licence and the record before yo…",
+ "last_verified_action": "ACQ-694 done 2026-12-07T05:55Z: Independent reader agent: the sentences commit 57434bc added to illinois-memory-care-assisted-living hold (21,418 facility-reported incidents, 1,063 qualified …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -18534,7 +18541,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 7 Dec (one merge, 3 minutes): merge #214. It holds #210 (the reverse mortgage guide's same-sex spouse condition from the CFPB), #211 and #212 (two links that send a parent who needs no care yet between the independent-living, lonely-parent and selling-the-house guides) and #213 (five tour questions families suggested on 6 Dec, as a collapsed row in the home page's tour section; the tour form, consent and privacy text are unchanged). Every commit was read by an independent reader and every portable suite passes. After the merge nothing else is needed: the publish task publishes it.",
+  "PACKAGE 7 Dec (one merge, 4 minutes): merge #214. It holds #210 (the reverse mortgage guide's same-sex spouse condition from the CFPB), #211 and #212 (two links between the independent-living, lonely-parent and selling-the-house guides), #213 (five tour questions families suggested, as a collapsed row in the home page's tour section; the tour form, consent and privacy text are unchanged), and since the second cut #215 (falls guide: Illinois Care Connections devices, Evanston's File of L.I.F.E., Levy Center balance classes), #216 (advance directive guide: Legal Aid Chicago) and #217 (memory care guide: how common assisted living complaints are, IDPH 2024). Every commit was read by an independent reader and every portable suite passes. After the merge nothing else is needed: the publish task publishes it.",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec).",
   "FOR THE OPERATOR (nothing for you to do). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (ACQ-379): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link, then open the sent copy and confirm no google.com/url. FACEBOOK: for each group post, note the member count the group shows on its About tab that day (a number only) next to the post's tag (ACQ-518). DONE 6 Dec by the supervising session: Search Console indexing requested for the Evanston list page, the stair-lift guide and /assisted-living-evanston/ (the day's quota then ran out; the reverse mortgage guide and the retitled guides follow from 7 Dec); sitemap resubmitted (83 pages read); 2-1-1 Metro Chicago listing application submitted (ls-1205a; they review it); ACQ-444 built and live (#199). LISTINGS: New Trier Township's Resource Directory read in a browser on 6 Dec: it lists the Township's funded nonprofit agency partners and has no add-a-listing form: not applicable. DRAFTS GATE (ACQ-525): not synced, decided 6 Dec: the daily drafts routine stays as the owner left it; guides that cite statutes, City pages or an organisation's own page are built as review pull requests against main, where the gate has those hosts. TOUR PATH: the marked end-to-end test announced for 6 Dec 21:10Z was NOT run. The test plan (INQUIRY-E2E-TEST-PLAN.md) and the inspection rota both say each test needs the owner's own yes; he was asked once in the supervising chat on 6 Dec and is not asked again. Until he says yes, the weekly inspection keeps checking everything short of a submission. If a test is run later, its notification (name TEST DO-NOT-CONTACT) is a test, NOT a tour request: do not count it in I07, the monitor or the proof numbers."
@@ -19476,9 +19483,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScytTJqHdjp1BBxvFg",
-   "utc": "2026-12-07T05:53Z",
+   "utc": "2026-12-07T05:55Z",
    "since_utc": "2026-12-07T05:27Z",
-   "productive_min": 14,
+   "productive_min": 16,
    "deliverables": [
     "pr:#215",
     "verification:ops/reviews/live/parent-keeps-falling-at-home-illinois.md",
@@ -19488,12 +19495,9 @@
     "correction:3faff7a",
     "pr:#216",
     "verification:ops/reviews/live/illinois-memory-care-assisted-living.md",
-    "pr:#217"
-   ],
-   "current": {
-    "what": "ACQ-694",
-    "since_utc": "2026-12-07T05:53Z"
-   }
+    "pr:#217",
+    "verification:ops/reviews/live/illinois-memory-care-assisted-living.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-07T02:17Z"
@@ -23864,13 +23868,16 @@
   "package": {
    "pr": 214,
    "branch": "claude/package-20261207",
-   "head": "dca4fbce",
-   "cut_utc": "2026-12-07T05:14Z",
+   "head": "461714bd",
+   "cut_utc": "2026-12-07T05:55Z",
    "contains": [
     210,
     211,
     212,
-    213
+    213,
+    215,
+    216,
+    217
    ],
    "batch": null,
    "accuracy": null,
@@ -24013,12 +24020,9 @@
     "open_prs": [
      210,
      211,
-     212,
-     215,
-     216,
-     217
+     212
     ],
-    "owner_open": 6,
+    "owner_open": 3,
     "cooldown_until_utc": "2026-12-07T08:58Z",
     "last_planned_utc": "2026-12-05T08:58Z",
     "last_plan_result": "5 Dec: no new Search Console read since 2 Dec (Make payload repeats read 2026-12-02T20:11Z, already recorded and planned 3 Dec). Rechecked candidates on main 209f38e: Medicare guide (1239 impr, 0 clicks) changed in 28 days and pending in package #188 (#189), element rule blocks; VA caregiver title …"
