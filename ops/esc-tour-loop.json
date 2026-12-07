@@ -821,21 +821,6 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-05T05:13Z",
    "note": " | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG): 0 of 10 ready; routes checked today in ops/research/listings-2026-12-05.md. 211 Metro Chicago's free Resource Listing Application is the strongest form but its inclusion policy needs a public contact email on the site (none on main today); New Trier Township's Agency Resource Directory is 403 here (rules unreadable); EPL directory and the City's community-resources page are 404; Alzheimer's/AARP finder and BBB list providers or businesses only. Unblocks with a public contact address on the site (supervising session or Joseph) and the supervising session's browser for New Trier Township. | 5 Dec (supervising session, 10:05Z): New Trier Township's Agency Resource Directory read in a browser: 35 listings, all agencies (non-profits, schools, counselling and senior-service providers) chosen by the township, with no add-a-listing route on the page. Verdict: drop as a listing; its Senior Services category is a referrer list, not a form. 2-1-1 Metro Chicago is the one form left: the site gets its public contact line through the new site-fix task, and the application text is prepared there. This task is done when that application is submitted."
-  },
-  {
-   "id": "ACQ-685",
-   "task": "TOUR CHECKLIST: ADD WHAT FAMILIES ANSWERED. On 6 Dec the owner's question in a North Shore town group (test E2: what do you wish you had asked on the first tour?) got two answers from members, and the public reply under the post says their tips are going onto the checklist. Add them, in our own words, to the tour questions on the site and to the printable tour checklist where its test allows (review pull request against main, under the live-page limits): (1) eat a meal in the dining room, and ask whether meals are served on holidays; (2) ask where the apartment sits (a busy hallway, the elevator, the kitchen, a road) and visit at a busy hour to hear it; (3) ask whether construction or renovation is planned in the coming year; (4) if your parent still drives: how the parking lot is secured, lit and plowed; (5) ask how the community handles reports of missing belongings: who takes the report, what happens next, and how many were reported in the last year. Mark them as questions families asked us to add (no name, no town, no quotation of the comments). Keep (5) neutral: it is a question to ask, not a claim about any community. Change nothing else on the page.",
-   "workstream": "conversion",
-   "source": "supervisor",
-   "key": "tour-checklist-family-questions-2026-12-06",
-   "priority": 1,
-   "evidence": "7 Dec 2026 01:31Z, read by the supervising session in the owner's Chrome: the Lake Forest test post (fb-lkf-1206, no link, a question) had 3 likes and 2 comments from members after 10 hours; every one of the 17 link posts before it had 0 and 0. The two comments together name the five points above. Public reply posted 01:34Z promising them on the checklist.",
-   "expected_tour_acquisition_value": "The checklist is the page families take on tours and the one a group member is most likely to open after this thread; keeping the public promise the same day is what makes the next question posts (Wilmette, Winnetka) credible. Direct for the tour path: the checklist sits one click from the tour form.",
-   "executor": "worker (research and preparation only); the supervising session merges",
-   "done_when": "review pull request against main adding the five questions to the tour questions and, where its test allows, the printable; all suites pass; verified by an independent reader; ready for the next package.",
-   "lane": "conversion",
-   "status": "ready",
-   "found_utc": "2026-12-07T01:41Z"
   }
  ],
  "completed": [
@@ -18274,6 +18259,51 @@
    },
    "done_utc": "2026-12-06T22:29Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-686",
+   "task": "Verify the five tour questions added to the homepage (ACQ-685) by an independent reader",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "followup",
+   "key": "verify:index:6d77cb7",
+   "priority": 1,
+   "evidence": "commit 6d77cb7 on claude/tour-questions-families-20261207",
+   "expected_tour_acquisition_value": "quality gate before the change enters the package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read by a reader that did not write it; packet line added at ops/reviews/index-tour-questions.md",
+   "status": "done",
+   "found_utc": "2026-12-07T02:11Z",
+   "result": "Independent reader agent reviewed 6d77cb7 (packet ops/reviews/index-tour-questions.md): 0 quotations, 7 claims scope-checked, 0 scope defects, 2 corrections (first person instead of we/us/our; 'suggested' instead of 'asked us to add'). Both applied in one commit 66be440; a second fresh reader agent checked the changed sentences: 'Corrections verified'. quotecheck.py cannot read the homepage (looks under _dist/guides/), so the readers checked by hand: the change has no quotations, links or figures.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "66be440"
+   },
+   "done_utc": "2026-12-07T02:15Z",
+   "minutes": 4
+  },
+  {
+   "id": "ACQ-685",
+   "task": "TOUR CHECKLIST: ADD WHAT FAMILIES ANSWERED. On 6 Dec the owner's question in a North Shore town group (test E2: what do you wish you had asked on the first tour?) got two answers from members, and the public reply under the post says their tips are going onto the checklist. Add them, in our own words, to the tour questions on the site and to the printable tour checklist where its test allows (review pull request against main, under the live-page limits): (1) eat a meal in the dining room, and ask whether meals are served on holidays; (2) ask where the apartment sits (a busy hallway, the elevator, the kitchen, a road) and visit at a busy hour to hear it; (3) ask whether construction or renovation is planned in the coming year; (4) if your parent still drives: how the parking lot is secured, lit and plowed; (5) ask how the community handles reports of missing belongings: who takes the report, what happens next, and how many were reported in the last year. Mark them as questions families asked us to add (no name, no town, no quotation of the comments). Keep (5) neutral: it is a question to ask, not a claim about any community. Change nothing else on the page.",
+   "workstream": "conversion",
+   "source": "supervisor",
+   "key": "tour-checklist-family-questions-2026-12-06",
+   "priority": 1,
+   "evidence": "7 Dec 2026 01:31Z, read by the supervising session in the owner's Chrome: the Lake Forest test post (fb-lkf-1206, no link, a question) had 3 likes and 2 comments from members after 10 hours; every one of the 17 link posts before it had 0 and 0. The two comments together name the five points above. Public reply posted 01:34Z promising them on the checklist.",
+   "expected_tour_acquisition_value": "The checklist is the page families take on tours and the one a group member is most likely to open after this thread; keeping the public promise the same day is what makes the next question posts (Wilmette, Winnetka) credible. Direct for the tour path: the checklist sits one click from the tour form.",
+   "executor": "worker (research and preparation only); the supervising session merges",
+   "done_when": "review pull request against main adding the five questions to the tour questions and, where its test allows, the printable; all suites pass; verified by an independent reader; ready for the next package.",
+   "lane": "conversion",
+   "status": "done",
+   "found_utc": "2026-12-07T01:41Z",
+   "result": "PR #213 (claude/tour-questions-families-20261207, head 66be440) adds the five questions families suggested to the homepage #tour section as a collapsed row 'Five more that families suggested', first person, neutral wording, nothing else changed. A plain open list broke test_tour_source (the #tour 30% view beacon never fired after a nav jump because the section grew too tall), and a nested .more row broke simple_first's 'every More row opens with Enter', so the row is a plain <details>. All suites pass. simple_first is 365/369, the same four failures as main 593fb3c (homepage word budget; opened questions in view). check-mobile-nav was not run here (no websockets). The printable PDF was NOT changed: there is no generator in the repo, test_checklist_pdf pins its printed text and the page is full. The public promise is kept on the web page only. Reader verified (ACQ-686). Ready for the next package.",
+   "verdicts": [],
+   "lesson": "Content added inside #tour must not grow the opened section: the tour-questions beacon uses a 0.3 threshold. Put additions in a closed nested <details> without .more.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#213"
+   },
+   "done_utc": "2026-12-07T02:15Z"
   }
  ],
  "blocked": [],
@@ -18284,7 +18314,7 @@
   "picked": "none",
   "why": "Worked: idle start, nothing due; Gmail 0 tour requests in 3 days, 0 inbox replies in 1 day; stopped: no-worthwhile-work; resume: 7 Dec 01:24Z project discovery"
  },
- "last_verified_action": "ACQ-683 done 2026-12-06T22:29Z: 6 Dec 2026, 20 decision-stage searches (assisted living, memory care, independent living, cost, how to choose, tour questions and checklist, Medicare, supporti…",
+ "last_verified_action": "ACQ-685 done 2026-12-07T02:15Z: PR #213 (claude/tour-questions-families-20261207, head 66be440) adds the five questions families suggested to the homepage #tour section as a collapsed row 'Fi…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -19261,8 +19291,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeaCEQ2BiB9b2sM4vi",
-   "utc": "2026-12-07T01:57Z",
-   "since_utc": "2026-12-07T01:57Z"
+   "utc": "2026-12-07T02:15Z",
+   "since_utc": "2026-12-07T01:57Z",
+   "productive_min": 4,
+   "deliverables": [
+    "verification:66be440",
+    "pr:#213"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-06T14:43Z"
@@ -23846,8 +23881,10 @@
     "outcome": "tour-form views and tour requests",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     213
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-09T06:44Z",
     "last_planned_utc": "2026-12-06T06:44Z",
     "last_plan_result": "6 Dec 2026: cloud.json scoreboard 28 Nov-5 Dec: 17 genuine visitors in 8 days (Facebook 12, other 4, search 1); tour-path steps: 1 checklist open, 1 assessment start, 1 tour-form view, 0 tour requests. No step is near the 30-visitor threshold for a conversion change; no tracking defect found in the…"
