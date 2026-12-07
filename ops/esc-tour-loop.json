@@ -742,22 +742,22 @@
    "found_utc": "2026-12-05T05:13Z"
   },
   {
-   "id": "ACQ-697",
-   "task": "Review elderly-parent-scammed-illinois under the review rules",
+   "id": "ACQ-698",
+   "task": "Verify the corrections to elderly-parent-scammed-illinois",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "review:elderly-parent-scammed-illinois",
+   "key": "verify:elderly-parent-scammed-illinois:436f72b",
    "priority": 1,
-   "evidence": "build commit drafts b265e9c (ACQ-695, cse_014eaiSdr7um6kVjPKiAtE3A)",
+   "evidence": "correction commit drafts 436f72b per ops/reviews/elderly-parent-scammed-illinois.md",
    "expected_tour_acquisition_value": "quality gate before publication",
    "impact": 3,
    "confidence": 4,
    "effort": 1,
    "executor": "worker (research and preparation only)",
-   "done_when": "packet at ops/reviews/elderly-parent-scammed-illinois.md with its counts and verdict",
+   "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-07T08:33Z"
+   "found_utc": "2026-12-07T08:38Z"
   }
  ],
  "completed": [
@@ -18584,6 +18584,31 @@
    "lesson": "The IDoA fraud page names non-allowed-host destinations (AG, FTC, IC3) itself, so a guide can tell families where to report without citing those hosts.",
    "done_utc": "2026-12-07T08:33Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-697",
+   "task": "Review elderly-parent-scammed-illinois under the review rules",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:elderly-parent-scammed-illinois",
+   "priority": 1,
+   "evidence": "build commit drafts b265e9c (ACQ-695, cse_014eaiSdr7um6kVjPKiAtE3A)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "packet at ops/reviews/elderly-parent-scammed-illinois.md with its counts and verdict",
+   "status": "done",
+   "found_utc": "2026-12-07T08:33Z",
+   "result": "Independent reader (agent in cse_014eaiSdr7um6kVjPKiAtE3A) reviewed elderly-parent-scammed-illinois at drafts b265e9c: 14 quotations FOUND, 30 claims scope-checked, 2 scope defects (APS hotline given without its 'living in the community' limit in the short answer and the APS section's first sentence), 2 recommended additions (Medicaid provider fraud beyond billing; assisted living reporting route). Verdict: publish-ready after corrections. All four applied in one commit, drafts 436f72b (A2 as a link to the live care-facility complaint guide); checks pass, quotation checker 15/15 FOUND. Verify task queued.",
+   "deliverable": {
+    "type": "review_packet",
+    "ref": "ops/reviews/elderly-parent-scammed-illinois.md"
+   },
+   "done_utc": "2026-12-07T08:38Z",
+   "minutes": 5
   }
  ],
  "blocked": [],
@@ -18594,7 +18619,7 @@
   "picked": "none",
   "why": "Worked: idle start 31 min after the last idle close, nothing due; inspection rota current (tour requests and replies checked 06:12Z), Make GSC read of 2 Dec already recorded; stopped: no-worthwhile-work; resume: 08:29Z demand-questions sweep"
  },
- "last_verified_action": "ACQ-695 done 2026-12-07T08:33Z: Built elderly-parent-scammed-illinois on drafts (b265e9c, pushed 7 Dec 2026 08:32 UTC, before the routine window): who to report to depends on who took the mon…",
+ "last_verified_action": "ACQ-697 done 2026-12-07T08:38Z: Independent reader (agent in cse_014eaiSdr7um6kVjPKiAtE3A) reviewed elderly-parent-scammed-illinois at drafts b265e9c: 14 quotations FOUND, 30 claims scope-che…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -19571,17 +19596,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdr7um6kVjPKiAtE3A",
-   "utc": "2026-12-07T08:36Z",
+   "utc": "2026-12-07T08:38Z",
    "since_utc": "2026-12-07T08:27Z",
-   "productive_min": 6,
+   "productive_min": 11,
    "deliverables": [
     "demand_topic:drafts 0b8671b",
-    "guide:drafts b265e9c"
-   ],
-   "current": {
-    "what": "ACQ-697",
-    "since_utc": "2026-12-07T08:33Z"
-   }
+    "guide:drafts b265e9c",
+    "review_packet:ops/reviews/elderly-parent-scammed-illinois.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-07T02:17Z"
