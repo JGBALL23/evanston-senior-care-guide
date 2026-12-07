@@ -19483,7 +19483,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScytTJqHdjp1BBxvFg",
-   "utc": "2026-12-07T05:55Z",
+   "utc": "2026-12-07T05:56Z",
    "since_utc": "2026-12-07T05:27Z",
    "productive_min": 16,
    "deliverables": [
@@ -23967,9 +23967,9 @@
     "plan_cooldown_hours": 12,
     "open_prs": [],
     "owner_open": 3,
-    "cooldown_until_utc": "2026-12-07T06:14Z",
-    "last_planned_utc": "2026-12-06T18:14Z",
-    "last_plan_result": "6 Dec 2026 18:15Z: evidence = Make GSC read 2 Dec 20:11Z (period 2-29 Nov, repeated in this start's payload; no newer read) re-mapped query by query this session to main@593fb3c slugs: every query with 3+ impressions has a live page (Medicare/AL -> does-medicare-pay-for-senior-care; VA caregiver ->…",
+    "cooldown_until_utc": "2026-12-07T17:55Z",
+    "last_planned_utc": "2026-12-07T05:55Z",
+    "last_plan_result": "7 Dec 2026: evidence read: Make Search Console read of 2 Dec (period 2-29 Nov, 136 queries with 3+ impressions, 31 pages), slugs on main (79) and drafts, DEMAND.md (Open empty). Every query with impressions maps to a live guide (Medicare/assisted living -> does-medicare-pay-for-senior-care; VA care…",
     "wip_note": "owner_open counts worker-built assets on drafts that are not on main yet. Limit 30 since 27 Nov 2026 (was 10): the assets wait inside the daily package, which is one decision for Joseph, and a pending approval does not stop evidence-backed building (his words of 24 and 26 Nov). The evidence rules decide what is built, not the count."
    },
    {
@@ -23986,9 +23986,9 @@
      214
     ],
     "owner_open": 1,
-    "cooldown_until_utc": "2026-12-07T06:14Z",
-    "last_planned_utc": "2026-12-06T18:14Z",
-    "last_plan_result": "6 Dec 2026 18:15Z: package #209 and batch #195 merged; no page on drafts that is not on main; no packet awaiting packaging. Open review PRs #210-#212 (clean) go into the 7 Dec 05:00Z cut. 0 candidates.",
+    "cooldown_until_utc": "2026-12-07T17:55Z",
+    "last_planned_utc": "2026-12-07T05:55Z",
+    "last_plan_result": "7 Dec 2026 06:0xZ: drafts (1d2b4c9) has no page that is not on main (79 slugs on main, 67 on drafts, none missing from main); DEMAND.md Open is empty; package #214 recut at 05:55Z holds every verified open review PR (#210-213, #215-217). Nothing to package.",
     "wip_note": "Limit 3 open publish pull requests since 24 Nov 2026 (was 2): batches are stacked, so the newest one publishes all of them with a single merge.",
     "note_open_prs": "#90 contains #87 and #88 (one decision for Joseph); when a batch is open, changed pages are added to its branch, not to a new pull request"
    },
@@ -24309,6 +24309,8 @@
    }
   ],
   "log": [
+   "2026-12-07T05:55Z build +0: 7 Dec 2026: evidence read: Make Search Console read of 2 Dec (period 2-29 Nov, 136 queries with 3+ impressions, 31 pages), slugs on main (79) and drafts, DEMAN…",
+   "2026-12-07T05:55Z publish +0: 7 Dec 2026 06:0xZ: drafts (1d2b4c9) has no page that is not on main (79 slugs on main, 67 on drafts, none missing from main); DEMAND.md Open is empty; package …",
    "2026-12-06T18:14Z publish +0: 6 Dec 2026 18:15Z: package #209 and batch #195 merged; no page on drafts that is not on main; no packet awaiting packaging. Open review PRs #210-#212 (clean) g…",
    "2026-12-06T18:14Z build +0: 6 Dec 2026 18:15Z: evidence = Make GSC read 2 Dec 20:11Z (period 2-29 Nov, repeated in this start's payload; no newer read) re-mapped query by query this sessi…",
    "2026-12-06T08:29Z demand +0: Demand plan pass 6 Dec 2026. Read: Google suggestions 6 Dec for reverse mortgage + assisted living (4 phrasings), Medicare observation status (3), hospice in a…",
@@ -24346,9 +24348,7 @@
    "2026-12-02T19:57Z publish +0: Read 2 Dec 2026: package #143 and batch #148 merged 09:49Z and live 12:31Z (ops/live.json); no drafts page off main, so no page qualifies for a batch; #151 wai…",
    "2026-12-02T18:32Z build +0: 2 Dec 18:3xZ: no new evidence since the 06:42Z pass: Search Console read still 25 Nov (top queries all Medicare/assisted-living, answered by live does-medicare…",
    "2026-12-02T17:38Z technical +0: Crawled the live site 2 Dec: sitemap 200 with 68 URLs, every page 200, every internal link (15 outside the sitemap) 200; Netlify 404s in the window were scanne…",
-   "2026-12-02T09:18Z demand +0: Second demand look 2 Dec 2026: checked personal needs allowance, hospice in assisted living, representative payee (all covered in existing guides) and 'parent …",
-   "2026-12-02T09:18Z demand +1: Demand pass 2 Dec 2026: GSC 25 Nov read rechecked (Medicare/assisted living queries all covered by existing guides; 'what is a uai screening' is a Virginia ins…",
-   "2026-12-02T08:12Z publish +0: Read 2 Dec 2026: drafts vs main build-guides.py slugs (one page not on main: assisted-living-money-runs-out-illinois); its packet carries counts, verdict and '…"
+   "2026-12-02T09:18Z demand +0: Second demand look 2 Dec 2026: checked personal needs allowance, hospice in assisted living, representative payee (all covered in existing guides) and 'parent …"
   ],
   "budget_hours_per_day": 18,
   "budget_hours_per_week": 0,
@@ -24363,9 +24363,9 @@
     "evidence": "Public family questions, Search Console queries, search presence and competitor gaps already recorded in the sweep log, plus fresh searches; the guide index on main and drafts; DEMAND.md open and done.",
     "output": "Up to three BUILD tasks (lane build), each one asset with its evidence, never a topic in DEMAND.md's Open list. Deliverable of each task: guide, faq, checklist, resource or research_report on drafts.",
     "why": "Joseph wants assets built, not only opportunities reported.",
-    "last_checked_utc": "2026-12-06T18:14Z",
-    "next_check_utc": "2026-12-07T06:14Z",
-    "last_result": "6 Dec 2026 18:15Z: same evidence as this session's build plan pass: GSC 2 Dec read (no newer) fully covered by live slugs; no new dated family or partner question recorded since 06:44Z (demand pass 08:29Z +0); DEMAND Open holds no worker topic. RESULTS FIRST requires a query with impressions or a f…",
+    "last_checked_utc": "2026-12-07T05:56Z",
+    "next_check_utc": "2026-12-07T17:56Z",
+    "last_result": "7 Dec 2026: read the 2 Dec Make Search Console read (2-29 Nov), main and drafts slugs, DEMAND.md. Every query with impressions maps to a live guide; local queries (assisted living cost evanston il, 14 impressions) map to /assisted-living-evanston/ and assisted-living-cost-illinois; no uncovered dec…",
     "last_added": 0
    },
    {
@@ -24378,9 +24378,9 @@
     "evidence": "ops/reviews/ packets; open pull requests; the asset on drafts and its absence from main.",
     "output": "One publish-batch task for this session (key publish-batch:<YYYYMMDD>-<n>) covering all of them: procedure step 7, Publish package.",
     "why": "Publishing is the step that turns drafts into visitors.",
-    "last_checked_utc": "2026-12-06T18:13Z",
-    "next_check_utc": "2026-12-07T06:13Z",
-    "last_result": "6 Dec 2026 18:13Z: no page on drafts that is not on main (drafts@1d2b4c9, main@593fb3c); batch #195 merged, no open publish batch; open review PRs #210-#212 (mergeable clean) await the 7 Dec 05:00Z cut. Nothing to package.",
+    "last_checked_utc": "2026-12-07T05:56Z",
+    "next_check_utc": "2026-12-07T17:56Z",
+    "last_result": "7 Dec 2026: no page on drafts that is not on main; nothing qualifies for packaging. Package #214 (second cut 05:55Z) already carries every verified review PR.",
     "last_added": 0
    },
    {
@@ -24393,9 +24393,9 @@
     "evidence": "git diff of main...drafts for new guide slugs; each draft's own cited sources, fetched and read now.",
     "output": "One review task per page (key review:<slug>), worked under the review rules of procedure step 7: quotation checker, wording, the scope rule, figures, links, advice; packet at ops/reviews/<slug>.md with its table, counts line and verdict. Never a page this session built. Deliverable type review_packet.",
     "why": "A draft only helps families once Joseph publishes it; a verified packet turns that into a few-minute decision.",
-    "last_checked_utc": "2026-12-06T18:13Z",
-    "next_check_utc": "2026-12-07T06:13Z",
-    "last_result": "6 Dec 2026 18:13Z: drafts@1d2b4c9 vs main@593fb3c build-guides.py slugs: no drafts-only page (home-modifications and licensed-list now on main via #195/#199, merged). No draft lacks a packet.",
+    "last_checked_utc": "2026-12-07T05:56Z",
+    "next_check_utc": "2026-12-07T17:56Z",
+    "last_result": "7 Dec 2026: drafts 1d2b4c9 holds no guide that is not on main, so no draft lacks a packet in ops/reviews/.",
     "last_added": 0
    },
    {
@@ -24550,6 +24550,9 @@
    }
   ],
   "sweep_log": [
+   "2026-12-07T05:56Z asset-gaps +0: 7 Dec 2026: read the 2 Dec Make Search Console read (2-29 Nov), main and drafts slugs, DEMAND.md. Every query with impressions maps to a live guide; local quer…",
+   "2026-12-07T05:56Z publish-ready +0: 7 Dec 2026: no page on drafts that is not on main; nothing qualifies for packaging. Package #214 (second cut 05:55Z) already carries every verified review PR.",
+   "2026-12-07T05:56Z draft-review +0: 7 Dec 2026: drafts 1d2b4c9 holds no guide that is not on main, so no draft lacks a packet in ops/reviews/.",
    "2026-12-07T05:50Z search-console +0: Checked 7 Dec 2026: newest Search Console read is still Make 2 Dec 20:11Z (period 2-29 Nov), already in cloud.json; this session's LAUNCH carried the same read…",
    "2026-12-06T18:14Z asset-gaps +0: 6 Dec 2026 18:15Z: same evidence as this session's build plan pass: GSC 2 Dec read (no newer) fully covered by live slugs; no new dated family or partner quest…",
    "2026-12-06T18:13Z publish-ready +0: 6 Dec 2026 18:13Z: no page on drafts that is not on main (drafts@1d2b4c9, main@593fb3c); batch #195 merged, no open publish batch; open review PRs #210-#212 (m…",
@@ -24606,10 +24609,7 @@
    "2026-12-01T08:59Z demand-questions +0: Read 1 Dec 2026: drafts build-guides.py (56 slugs) and DEMAND.md (2 Open: rate increase after reassessment; paid family caregiver via CCP; 22 Done); the Make S…",
    "2026-12-01T08:57Z draft-review +0: Read 1 Dec 2026: drafts build-guides.py (56 slugs) vs main (54) and batch #120 (58): no drafts page is outside main or the batch, and every one of the 4 batch …",
    "2026-12-01T06:02Z search-console +0: Checked 1 Dec 2026: this start's Make Search Console payload carries read=2026-11-25T20:35Z, the same read already in cloud.json scoreboard.search_console and …",
-   "2026-12-01T05:27Z asset-gaps +1: Read 1 Dec 2026: Search Console read of 25 Nov in this start's payload (73 queries with 3+ impressions; every one has a live guide: Medicare and assisted livin…",
-   "2026-12-01T05:13Z publish-ready +0: Checked 1 Dec 2026: slugs in build-guides.py on drafts (head be896c9) against main (12499a5) and package #123 (6367391). Three drafts pages are not on main: ad…",
-   "2026-11-30T20:57Z draft-review +0: drafts 19be138 vs main read 30 Nov 2026: one drafts-only guide slug (adult-day-care-medicare-illinois-va); its packet carries counts, verdict and 'Corrections …",
-   "2026-11-30T17:56Z asset-gaps +1: Read 30 Nov 2026: Google autocomplete for 'assisted living vs nursing home', 'memory care vs assisted living', 'when is it time for assisted living', 'how to p…"
+   "2026-12-01T05:27Z asset-gaps +1: Read 1 Dec 2026: Search Console read of 25 Nov in this start's payload (73 queries with 3+ impressions; every one has a live guide: Medicare and assisted livin…"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
