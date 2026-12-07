@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "about": "State for the Evanston Senior Care Guide operator (since 5 Dec 2026: the supervising Claude session). Public: statuses, venue IDs, tags, times and counts only.",
-  "updated_utc": "2026-12-07T17:36Z",
-  "last_run_utc": "2026-12-07T17:36Z",
+  "updated_utc": "2026-12-07T17:38Z",
+  "last_run_utc": "2026-12-07T17:38Z",
   "facebook": {
     "access": {
       "value": "yes",
@@ -589,7 +589,6 @@
     ]
   },
   "log": [
-    "2026-12-01T03:34Z Mon late lead scan 11 groups 140 posts 0 leads (Glenview-Northbrook feed did not load)",
     "2026-12-01T15:22Z Tue: posted fb-wnk-1201 (template C, Winnetka, #employed) - published live; Edgewater review still pending; lkf/nsh/evsk 0/0; morning lead scan 11 groups 303 posts 0 leads; inbox no org replies",
     "2026-12-01T17:26Z fb-wnk-1201 2h check: live, 0 reactions, 0 comments",
     "2026-12-01T19:31Z Tue afternoon lead scan 11 groups 213 posts 0 leads",
@@ -628,7 +627,8 @@
     "2026-12-07T15:15Z supervising session: Facebook checks after the morning pass. Pending: Everything Evanston (since 13 Nov) and Evanston/Skokie (2 Dec), both untouched; nothing declined in any group; Edgewater unchanged. The five link posts under 14 days (North Shore 26 Nov and 3 Dec, Evanston/Skokie 25 Nov, Winnetka 1 Dec, Lake Forest 29 Nov) are all still up with 0 reactions and 0 comments; the two question posts are the only ones members answered. Morning pass re-armed for 8 Dec 15:10Z; every other pass has a next run.",
     "2026-12-07T15:35Z supervising session: contact-form pass, first run. All 23 form messages of the pool were opened in his Chrome. 7 submitted once each (a home care agency, a move manager, an estate sale company, a tax practice, two congregations, a historical society); each page showed its thank-you words or cleared the form without an error. 8 organisations publish an email address beside a form that asks for a phone number, is an intake form or carries a bot check: they get the same message by email. 6 have no usable route (chat or booking only, no form, intake only, bot check with no address, or a 180-character box). 2 wait for a corrected first sentence (a cited page is not on the site; a newsletter that ended in 2017). No CAPTCHA was answered, no phone number given, nothing resubmitted.",
     "2026-12-07T16:19Z supervising session: FIRST REPLIES FROM PEOPLE. Two offices answered this morning's verify emails within two hours. The State's Senior HelpLine office: our line is still correct (thanked in two lines at 16:20Z). The regional solid waste agency: our mercury thermometer line is wrong, it does not take mercury items and they go to an Illinois household hazardous waste facility; same-day fix queued for the worker (ACQ-717), the agency gets the corrected page link when it is live. An estate sale company's site sent its automatic thank-you for the form. Replies from a person so far: 2 of 62 emails sent, both to the verify version (2 of 10). The form reminder of 16:15Z was re-armed for 8 Dec; nothing submitted twice.",
-    "2026-12-07T17:36Z supervising session: partner send, round 2. Twenty first contacts from the registry batch went out between 17:23Z and 17:32Z, one at a time from Gmail's own window, each after the guard: ten of version D (no link, 'May I send you the link?') to care managers, an elder law office, a hospice and home health and home care agencies, then three of version B, three of C and four of A with a tagged link (home care, adult day services, a move manager, a township office). Before sending: no earlier email to any of the twenty domains (Gmail Sent and the stored hashes), similarity guard clean over 190 pairs. After: twenty copies in Sent, three read in full (plain links, none in the D copy), no bounce. Partner emails sent in all: 82 (today 39). Replies from a person so far: 2, both to the verify version. Also 17:18Z: review PR #225 (belongings guide, mercury thermometers) merged after the suites and an own read of the four Illinois EPA pages; live 17:30Z."
+    "2026-12-07T17:36Z supervising session: partner send, round 2. Twenty first contacts from the registry batch went out between 17:23Z and 17:32Z, one at a time from Gmail's own window, each after the guard: ten of version D (no link, 'May I send you the link?') to care managers, an elder law office, a hospice and home health and home care agencies, then three of version B, three of C and four of A with a tagged link (home care, adult day services, a move manager, a township office). Before sending: no earlier email to any of the twenty domains (Gmail Sent and the stored hashes), similarity guard clean over 190 pairs. After: twenty copies in Sent, three read in full (plain links, none in the D copy), no bounce. Partner emails sent in all: 82 (today 39). Replies from a person so far: 2, both to the verify version. Also 17:18Z: review PR #225 (belongings guide, mercury thermometers) merged after the suites and an own read of the four Illinois EPA pages; live 17:30Z.",
+    "2026-12-07T17:38Z supervising session: the regional solid waste agency was thanked in its thread at 17:35Z, once the corrected belongings guide was live (17:30Z) and read on the site: the page no longer sends anyone to the agency for a mercury thermometer and gives the Illinois EPA's guidance instead. Both replies from a person are now answered; correction asked 13:45Z, received 15:37Z, live 17:30Z."
   ],
   "next_actions": [
     "Tue 8 Dec 15:21Z or later: question post E2c in the Winnetka group (1316163449754368) with a third question (what do you wish someone had told you before the move); read its rules and his lists there first. Text in the supervising session's notes. Then the North Shore group from Wed 10 Dec 15:20Z.",
@@ -2552,6 +2552,16 @@
       "msg_sha256": "b7610f6e1390f202",
       "kind": "first contact, registry batch (round 2 of Mon 7 Dec), version A (link + \"would it be useful to the people you see?\")",
       "by": "supervising session, Gmail's own window, guard passed, sent copy in Sent"
+    },
+    {
+      "id": "A-em-1207vl",
+      "type": "email_reply",
+      "status": "completed",
+      "utc": "2026-12-07T17:35Z",
+      "tag": "em-1207vl",
+      "domain_sha256": "5833316eb8e3a5d3",
+      "kind": "thank-you in the thread after the fix went live (PR #225, live 17:30Z): what the page says now, the page link, the disclosure line; nothing asked",
+      "by": "supervising session"
     }
   ],
   "measurement_notes": [
