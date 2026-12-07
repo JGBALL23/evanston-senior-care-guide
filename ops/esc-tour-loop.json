@@ -696,24 +696,6 @@
    "status": "waiting_on_data",
    "not_before_utc": "2027-01-02T15:00Z",
    "found_utc": "2026-12-05T05:13Z"
-  },
-  {
-   "id": "ACQ-720",
-   "task": "Verify the corrections to parent-belongings-moving-assisted-living-evanston (PR #225, commit 26d790c)",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:parent-belongings-moving-assisted-living-evanston:26d790c",
-   "priority": 1,
-   "evidence": "commit 26d790c (all sentences changed since main) on claude/fix-mercury-thermometer-20261207 (PR #225)",
-   "expected_tour_acquisition_value": "quality gate before the correction reaches families",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "impact": 3,
-   "confidence": 5,
-   "effort": 1,
-   "status": "ready",
-   "found_utc": "2026-12-07T16:41Z"
   }
  ],
  "completed": [
@@ -19242,6 +19224,34 @@
    },
    "done_utc": "2026-12-07T16:41Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-720",
+   "task": "Verify the corrections to parent-belongings-moving-assisted-living-evanston (PR #225, commit 26d790c)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:parent-belongings-moving-assisted-living-evanston:26d790c",
+   "priority": 1,
+   "evidence": "commit 26d790c (all sentences changed since main) on claude/fix-mercury-thermometer-20261207 (PR #225)",
+   "expected_tour_acquisition_value": "quality gate before the correction reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-07T16:41Z",
+   "result": "Second fresh-context reader checked commit 26d790c on PR #225: quotecheck 10/10 FOUND, 7 pages readable; C1, C2, A1-A3 each match source and scope; no links added. Quotations checked 10, claims scope-checked 7, scope defects 0, corrections required 0. Corrections verified. PR #225 head 26d790c is ready for the supervising session's merge.",
+   "verdicts": [
+    "Corrections verified"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/parent-belongings-moving-assisted-living-evanston.md"
+   },
+   "done_utc": "2026-12-07T16:43Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -19252,7 +19262,7 @@
   "picked": "none",
   "why": "Worked: Gmail tour check clean (0); nothing due since the 16:08Z session; stopped: no-worthwhile-work; resume: sweeps 17:44Z"
  },
- "last_verified_action": "ACQ-719 done 2026-12-07T16:41Z: Commit 26d790c on claude/fix-mercury-thermometer-20261207 (PR #225) applies C1 (comma outside quote), C2 ('ongoing locations', Goose Island hours from the IEPA…",
+ "last_verified_action": "ACQ-720 done 2026-12-07T16:43Z: Second fresh-context reader checked commit 26d790c on PR #225: quotecheck 10/10 FOUND, 7 pages readable; C1, C2, A1-A3 each match source and scope; no links ad…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -20229,13 +20239,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdhjNvbTcSR5NrEezN",
-   "utc": "2026-12-07T16:41Z",
+   "utc": "2026-12-07T16:43Z",
    "since_utc": "2026-12-07T16:27Z",
-   "productive_min": 16,
+   "productive_min": 18,
    "deliverables": [
     "correction:PR #225",
     "verification:ops/reviews/live/parent-belongings-moving-assisted-living-evanston.md",
-    "correction:26d790c"
+    "correction:26d790c",
+    "verification:ops/reviews/live/parent-belongings-moving-assisted-living-evanston.md"
    ]
   },
   "monitor": {
