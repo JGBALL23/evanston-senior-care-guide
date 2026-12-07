@@ -39,3 +39,5 @@ If it fits your list, you're welcome to include it. Nothing is asked in return.
 Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
 
 Joseph Gonzales
+
+Text chosen for sending, 7 Dec 2026 (supervising session): the alternative body above (the sight guide answered 200 and matches what the email says it covers), with the closing sentence replaced by the F682 close: "A one-word yes or no is plenty: will you add it as one line in your Resources for Seniors section?"

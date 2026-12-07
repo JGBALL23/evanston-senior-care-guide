@@ -19,10 +19,12 @@ Your home page says Cummings Daily Finance focuses on older adults, people with 
 
 https://evanstonseniorcareguide.com/downloads/senior-living-planner.pdf?ref=em-1207f
 
-Could it go in your welcome packet for new clients? Nothing is asked in return.
+Would it be useful to give to new clients? Nothing is asked in return.
 
 Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
 
 Joseph Gonzales
 
 P.S. If you would rather I not write again, reply no.
+
+Checked and corrected by the supervising session, 7 Dec 2026, before sending: the home page was read in the owner's Chrome (it answers 403 to a plain fetch) and says the practice focuses on older adults, people with disabilities and busy professionals; it mentions no welcome packet, so the closing question no longer assumes one.

@@ -15,7 +15,7 @@ Subject: For the Community section
 
 Hello Superstar News team,
 
-Last December's Superstar News ran a Community section with outside items such as ESCCA's free clothing and the City's winter sports leagues. If a January issue has room, here is one for Lincolnwood parents who came home from a holiday visit worried about their own mother or father: what to write down, and which Illinois office to ring:
+Last December's Superstar News had a Community section and ran outside items such as ESCCA's free clothing and the City's winter sports leagues. If a January issue has room, here is one for Lincolnwood parents who came home from a holiday visit worried about their own mother or father: what to write down, and which Illinois office to call:
 
 https://evanstonseniorcareguide.com/guides/noticed-changes-in-parent-holiday-visit/?ref=em-1207z
 
@@ -26,3 +26,5 @@ Disclosure: I work at Westminster Place in Evanston. The guide is my own indepen
 Joseph Gonzales
 
 P.S. If you would rather I not write again, reply no.
+
+Corrected by the supervising session, 7 Dec 2026, before sending: in that issue the winter sports item stands under Announcements and the clothing item under Community, so the sentence no longer places both in the Community section; "ring" became "call". It goes to the newsletter's own e-blast address named in its submissions line, not to the personal address beside it.
