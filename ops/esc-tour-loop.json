@@ -18309,10 +18309,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-07T00:12Z",
+  "utc": "2026-12-07T02:18Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: idle start, nothing due; Gmail 0 tour requests in 3 days, 0 inbox replies in 1 day; stopped: no-worthwhile-work; resume: 7 Dec 01:24Z project discovery"
+  "picked": "ACQ-685 done (PR #213), ACQ-686 done (reader verified)",
+  "why": "Worked: PR #213 adds five family-suggested tour questions (reader-verified); channels lens no project; monitor clean, 0 tour requests. stopped: no-worthwhile-work; resume: 05:00Z package cut"
  },
  "last_verified_action": "ACQ-685 done 2026-12-07T02:15Z: PR #213 (claude/tour-questions-families-20261207, head 66be440) adds the five questions families suggested to the homepage #tour section as a collapsed row 'Fi…",
  "last_stop": {
@@ -19290,20 +19290,72 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeaCEQ2BiB9b2sM4vi",
-   "utc": "2026-12-07T02:17Z",
-   "since_utc": "2026-12-07T01:57Z",
-   "productive_min": 5,
-   "deliverables": [
-    "verification:66be440",
-    "pr:#213",
-    "discovery:channels no project"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-07T02:17Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeaCEQ2BiB9b2sM4vi",
+    "start_utc": "2026-12-07T01:57Z",
+    "end_utc": "2026-12-07T02:18Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: PR #213 adds five family-suggested tour questions (reader-verified); channels lens no project; monitor clean, 0 tour requests. stopped: no-worthwhile-work; resume: 05:00Z package cut",
+    "done": 2,
+    "changed": 6,
+    "tasks": "ACQ-685 done (PR #213), ACQ-686 done (reader verified)",
+    "next": "no",
+    "wake_minutes": 162,
+    "next_due_utc": "2026-12-07T05:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.4,
+    "budget_used_hours_7d": 9.3,
+    "productive_min": 5,
+    "deliverables": [
+     "verification:66be440",
+     "pr:#213",
+     "discovery:channels no project"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready: ACQ-685 done, ACQ-686 done; project discovery channels: no project (GBP DROP by Google policy, library boards DROP by EPL policy, event calendars WATCH); projects PJ01-PJ11 none due (measurement waits ~9 Dec GSC read, 7-12 Dec tags); frontier none open (987 explored); sweeps none due; plan not due (no plannable lane); fallback resting until 8 Dec 01:52Z; monitor done (GSC read of 2 Dec already recorded); ACQ-622 still waits on a public contact address (none on main); live-page tasks ACQ-438/464/465/517/520 wait for 06:00Z (next Chicago day's live-page limits); step 8: no reply to help, every near post slot already has text; daily floor: (1) ready done, (2) partner pool 152 ready (>=1…",
+    "resume_when": "2026-12-07T05:00Z daily package cut (PR #213 and #210-#212 go in), then 06:00Z live-page tasks",
+    "sweep_due_left": [],
+    "sessions_24h": 28,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [
+      {
+       "lens": "channels",
+       "project": null
+      }
+     ],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSc993osSRDGRmiPyeN",
     "start_utc": "2026-12-07T00:12Z",
@@ -23606,81 +23658,12 @@
      "learn: open questions until 6 are open (0 now), then study and apply"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScyHFHVd5CZ77YZgaU",
-    "start_utc": "2026-12-04T11:49Z",
-    "end_utc": "2026-12-04T11:57Z",
-    "launch": "completion of cse_014eaiScoimJbJCcLene6TNS",
-    "outcome": "Worked: six study blocks F836-F841 (2 act: P-WARM-PRO relational note and a RoundTable letter for Joseph; 4 watch); stopped: no-worthwhile-work; resume: #168 deploy (F548), 15:00Z",
-    "done": 0,
-    "changed": 4,
-    "tasks": "none (frontier F836 act, F837 watch, F838 watch, F839 act, F840 watch, F841 watch)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-04T15:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 14.9,
-    "budget_used_hours_7d": 22.8,
-    "productive_min": 7,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Ready queue empty; plan and sweeps not due (next 18:02Z); package cut done 07:58Z, merged 09:47Z, #168 not live at 11:57Z (selling-parents-house 404), so F548 waits; monitor not due (15:41Z); backlog discovery resting to 23:31Z; projects all waiting (PJ06/PJ08 15:00Z, PJ05/PJ09 5 Dec); drafts closed to pushes 10:45-13:15Z, DEMAND Open topics belong to the 6 AM routine; inspect rota rows all within interval; frontier: six new questions from untouched fields answered (relational organizing act, realtor farming watch, Moore beachhead watch unreadable, RoundTable letter act, Falk facilitators watch under the 30-visitor rule, Godin remarkable watch).",
-    "resume_when": "#168 deployed (F548 inspection); 14:52Z low-vision DEMAND topic buildable if the 6 AM routine leaves it; 15:00Z ACQ-076, ACQ-514, PJ06 step; 15:30Z F334",
-    "sweep_due_left": [],
-    "sessions_24h": 62,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 6,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f841",
-      "frontier-f840",
-      "frontier-f839",
-      "frontier-f838",
-      "frontier-f837",
-      "frontier-f836"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "learn: open questions until 6 are open (0 now), then study and apply"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-07T00:12Z",
+   "written_utc": "2026-12-07T02:18Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-07T01:24Z",
-     "what": "project discovery: lens channels"
-    },
-    {
-     "utc": "2026-12-07T02:43Z",
-     "what": "monitor"
-    },
     {
      "utc": "2026-12-07T05:00Z",
      "what": "daily package cut"
@@ -23696,6 +23679,14 @@
     {
      "utc": "2026-12-07T06:00Z",
      "what": "ACQ-465"
+    },
+    {
+     "utc": "2026-12-07T06:00Z",
+     "what": "ACQ-517"
+    },
+    {
+     "utc": "2026-12-07T06:00Z",
+     "what": "ACQ-520"
     }
    ]
   },
@@ -44571,5 +44562,5 @@
    ]
   }
  },
- "next_discovery": "Next: sweep angles draft-review, publish-ready and asset-gaps and the planner cooldown end at 18:43Z; SC2 21:30Z, SC4 21:48Z; package cut 7 Dec 05:00Z (#210-#212); Make Search Console read about 9 Dec. Waiting on Joseph: phone-number decision A; Evanston Now essay (ONLY YOU)."
+ "next_discovery": "Next: 05:00Z daily package cut (PR #213 tour questions, #210-#212 search changes), then 06:00Z live-page tasks ACQ-438/464/465/517/520. ACQ-622 listings wait on a public contact address; measurements wait on the ~9 Dec Search Console read."
 }
