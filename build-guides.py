@@ -429,6 +429,11 @@ SRC = {
                             'https://dph.illinois.gov/topics-services/health-care-regulation/nursing-homes/advance-directives.html'),
     "ilaging_adv_directives": ('Illinois Department on Aging — Advance Directives',
                                'https://ilaging.illinois.gov/aboutus/legal-adv-directives.html'),
+    # Legal Aid Chicago, its own service pages (ACQ-520, gate: OWN_SERVICE_SOURCES, #203), read 2026-12-07.
+    "lac_how_we_help": ('Legal Aid Chicago — How We Help?',
+                        'https://legalaidchicago.org/get-help/how-can-we-help/'),
+    "lac_eligible": ('Legal Aid Chicago — Am I Eligible For Legal Aid?',
+                     'https://legalaidchicago.org/get-help/am-i-eligible-for-legal-aid/'),
     "ilaging_legal_assistance": ('Illinois Department on Aging — Legal Assistance',
                                  'https://ilaging.illinois.gov/programs/legalassistance.html'),
     "idph_poa_form": ('Illinois Department of Public Health — Illinois Statutory Short Form Power of Attorney for Health Care (PDF)',
@@ -797,6 +802,13 @@ SRC = {
                              'https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/original-medicare/appeal-part-a-hospital-status-change'),
     "mappeal_status_past": ('Medicare.gov — Appeal a denial of Part A coverage after a past hospital status change',
                            'https://www.medicare.gov/providers-services/claims-appeals-complaints/appeals/original-medicare/denial-part-a-hospital-status'),
+    # Falls guide, local and state additions (ESCG worker ACQ-464), read 2026-12-07.
+    "evanston_file_of_life": ('City of Evanston — File of L.I.F.E',
+                              'https://cityofevanston.org/departments/fire/community_programs_and_opportunities/file_of_l_i_f_e.php'),
+    "evanston_levy_fitness": ('City of Evanston — Levy Senior Center Fitness & Wellness',
+                              'https://cityofevanston.org/departments/prcs/facilities/levy_senior_center/fitness_wellness.php'),
+    "idoa_icc_program": ('Illinois Department on Aging — Illinois Care Connections (ICC)',
+                         'https://ilaging.illinois.gov/programs/illinois-care-connections.html'),
     "idoa_falls_2022": ('Illinois Department on Aging — press release, 19 September 2022: Illinois Department on Aging Marks Falls Prevention Awareness Week',
                         'https://ilaging.illinois.gov/press-release.25442.html'),
     "idoa_ehrs_2023": ('Illinois Department on Aging — press release, 18 September 2023: Department on Aging Announces Enhancements to Emergency Home Response Service',
@@ -1047,6 +1059,14 @@ SRC = {
     "va_form_10_0103": ('VA — About VA Form 10-0103 (Application for Assistance in '
                         'Acquiring Home Improvements and Structural Alterations)',
                         'https://www.va.gov/find-forms/about-form-10-0103/'),
+    "idoa_fraud_scams": ('Illinois Department on Aging — Reporting Fraud & Scams',
+                         'https://ilaging.illinois.gov/protectionadvocacy/fraud.html'),
+    "idoa_aps_reporting": ('Illinois Department on Aging — Reporting Abuse (Adult Protective Services)',
+                           'https://ilaging.illinois.gov/protectionadvocacy/abuse-reporting.html'),
+    "idoa_aps_what_is": ('Illinois Department on Aging — What is Abuse, Neglect or Financial Exploitation',
+                         'https://ilaging.illinois.gov/protectionadvocacy/what-is-abuse-neglect-or-financial-exploitation.html'),
+    "medicare_report_fraud": ('Medicare.gov — Reporting Medicare fraud & abuse',
+                              'https://www.medicare.gov/basics/reporting-medicare-fraud-and-abuse'),
 }
 
 
@@ -3321,6 +3341,15 @@ GUIDES = [
                 "stairs, the winter. If the honest answer to &ldquo;why now&rdquo; "
                 "is the house rather than the health, this is the category that "
                 "answers it.</p>",
+                # 2026-12-06, ESCG worker ACQ-595: when the reason is loneliness
+                # rather than the house, point to the live lonely-parent guide
+                # (help that comes to a parent at home). Link only; no new claim.
+                "<p>If the honest answer is loneliness rather than the house, a "
+                "move is one answer but not the only one: "
+                '<a href="/guides/parent-living-alone-lonely-illinois/">My parent '
+                "lives alone and is lonely</a> lists the Illinois help that can "
+                "reach a parent at home first, from who to call to meals in "
+                "company.</p>",
                 "<p>It also suits planning ahead. Many Evanston and North Shore "
                 "campuses have assisted living and skilled nursing on the same site, "
                 "which makes one question matter more than any amenity: "
@@ -4824,7 +4853,8 @@ GUIDES = [
         "bridge": ("Naming who decides your parent&rsquo;s medical care is a "
                "different question from knowing what kind of care they "
                "actually need right now."),
-        "reviewed": "2026-11-17",
+        "reviewed": "2026-12-07",
+        "listed": "2026-11-17",
         "title": "Illinois Advance Directive Forms and Health Care Power of Attorney",
         "h1": "Does my parent need a power of attorney for health care in Illinois?",
         "desc": ("Illinois&rsquo;s four advance directives, where to get the free "
@@ -4840,7 +4870,8 @@ GUIDES = [
                    "close friend. A Power of Attorney for Health Care lets your "
                    "parent name that person themselves, while they still can."),
         "sources": srcs("idph_adv_directives", "ilaging_adv_directives",
-                        "ilaging_legal_assistance", "idph_poa_form"),
+                        "ilaging_legal_assistance", "idph_poa_form",
+                        "lac_how_we_help", "lac_eligible"),
         "body": [
             ("The four advance directives Illinois recognises", [
                 "<p>The Illinois Department of Public Health describes four "
@@ -4997,6 +5028,28 @@ GUIDES = [
                 "provider Service Locator, or call the Senior HelpLine on "
                 "<strong>" + F["ccp_line"] + "</strong> (711 TRS) to ask where to "
                 "start.</p>",
+                "<p>For a parent who lives in Evanston, in suburban Cook County, "
+                "one free legal aid provider is Legal Aid Chicago, which serves "
+                "Chicago and suburban Cook County. It says it provides &ldquo;free civil legal representation to "
+                "residents of Chicago and Suburban Cook County&rdquo; who have "
+                "limited income or special legal needs, and the matters it lists "
+                "include &ldquo;Healthcare Power of Attorney and Living "
+                "Wills&rdquo;, &ldquo;Power of attorney for "
+                "financial/property&rdquo; and &ldquo;Financial exploitation of "
+                "older adults&rdquo;. Its eligibility page (read 7 December 2026) "
+                "says people with limited assets and income at or below 150 "
+                "percent of the federal poverty level are financially eligible, "
+                "with higher income limits for seniors, among others; whether "
+                "your parent qualifies is for Legal Aid Chicago to decide. The "
+                "same page says that because it is funded by the Legal Services "
+                "Corporation, its clients must also fit one of the categories it "
+                "lists, such as a U.S. citizen or a Lawful Permanent Resident. It "
+                "does not handle probate (wills and estates). To ask for help, "
+                "apply online through the link on its "
+                '<a href="https://legalaidchicago.org/get-help/how-can-we-help/">How '
+                "We Help page</a>, which goes to Illinois Legal Aid Online, or "
+                "call <strong>312-341-1070</strong>; it says &ldquo;we do not "
+                "accept requests for assistance by email&rdquo;.</p>",
             ]),
             ("Where this fits with the rest of this site", [
                 "<p>None of this decides what kind of care is right for your "
@@ -8472,7 +8525,7 @@ GUIDES = [
         "slug": "illinois-memory-care-assisted-living",
         "bridge": ("Knowing what Illinois requires of a memory care setting is a "
                    "different question from knowing whether your parent needs one yet."),
-        "reviewed": "2026-12-06",
+        "reviewed": "2026-12-07",
         "listed": "2026-11-26",
         "title": "Memory Care in Illinois Assisted Living: What the State Requires",
         "h1": "What does Illinois require of memory care in an assisted living community?",
@@ -8493,7 +8546,7 @@ GUIDES = [
                    "about their program to the agency that licenses them. Those are "
                    "the facts you can check before a tour."),
         "sources": srcs("idph_alz_plan", "idph_al_div", "evanston_dementia",
-                        "alz_helpline"),
+                        "alz_helpline", "idph_ltc_report_2025"),
         "body": [
             ("Who licenses memory care in Illinois assisted living", [
                 "<p>IDPH&rsquo;s Division of Assisted Living is "
@@ -8543,7 +8596,23 @@ GUIDES = [
                 "<p>IDPH&rsquo;s Assisted Living page links to its list of licensed "
                 "Assisted Living and Shared Housing establishments "
                 "(<a href=\"https://llcs.dph.illinois.gov/s/?language=en_US\">IDPH "
-                "licensing search</a>). For how to read what the state has found at a "
+                "licensing search</a>). Complaints are not rare. IDPH&rsquo;s "
+                "Long-term Care Annual Report 2025 says its assisted living division "
+                "&ldquo;has regulatory authority for 516 licensed establishments under "
+                "the Assisted Living and Shared Housing Act&rdquo;, and that &ldquo;In "
+                "2024, 670 complaints containing a total of 1,650 allegations claiming "
+                "failure to comply with regulatory requirements were received and "
+                "investigated.&rdquo; Of those allegations, 464 were substantiated, "
+                "1,114 unsubstantiated and 72 were pending investigation. The same "
+                "page counts complaints that came from incidents the establishments "
+                "reported themselves separately: &ldquo;There were 21,418 Assisted "
+                "Living Facility Reported Incidents submitted and reviewed by "
+                "IDPH. 1,063 qualified as complaints with a total of 1,069 "
+                "allegations.&rdquo; Of those allegations, 585 were substantiated, "
+                "417 unsubstantiated and 67 were pending investigation. Those are "
+                "statewide figures for all assisted living and shared housing "
+                "establishments in calendar 2024, not figures for memory care alone "
+                "or for Evanston. For how to read what the state has found at a "
                 "community, see "
                 '<a href="/guides/check-illinois-inspection-records/">How to check an '
                 "Illinois care community&rsquo;s inspection record</a>, and if "
@@ -10406,7 +10475,8 @@ GUIDES = [
         "bridge": ("Knowing what Medicare pays for after a fall is a different "
                    "question from knowing whether your parent can still live "
                    "safely with the help they have now."),
-        "reviewed": "2026-11-29",
+        "reviewed": "2026-12-07",
+        "listed": "2026-11-29",
         "title": "My Parent Keeps Falling at Home: Next Steps in Illinois",
         "h1": "My parent keeps falling at home. What does Medicare pay for after a fall, and where do we get help in Illinois?",
         "desc": ("After a parent&rsquo;s fall: what Medicare covers (ambulance, rehab, "
@@ -10435,7 +10505,8 @@ GUIDES = [
                         "mappeal_status_past", "mirf", "mpt", "mhha",
                         "mdme_walkers", "mdme_canes", "medicare_awv",
                         "cms_awv_hcp", "idoa_falls_2022", "idoa_ccp",
-                        "idoa_ehrs_2023"),
+                        "idoa_ehrs_2023", "idoa_icc_program", "evanston_file_of_life",
+                        "evanston_levy_fitness"),
         "body": [
             ("Right after a fall: the ambulance and the hospital", [
                 "<p>Medicare.gov says &ldquo;Part B covers ground ambulance "
@@ -10627,6 +10698,59 @@ GUIDES = [
                 "See our "
                 '<a href="/guides/illinois-community-care-program/">guide to the '
                 "Illinois Community Care Program</a> for how to apply.</p>",
+                "<p><strong>A cane, walker or shower chair through Illinois Care "
+                "Connections.</strong> IDoA says its Illinois Care Connections "
+                "(ICC) program &ldquo;provides technology and assistive devices to "
+                "older adults living in the community.&rdquo; Older adults age 60 "
+                "and over are eligible if they have &ldquo;a physical, functional, "
+                "cognitive, or psychological need that prevents them from "
+                "completing a task in their home or community or causes them to "
+                "be socially isolated,&rdquo; and &ldquo;ICC does not have income "
+                "or asset requirements&rdquo;, though the need must fit ICC&rsquo;s definition. The examples IDoA lists include a "
+                "cane, a walker, a wheelchair and a shower chair, and it says "
+                "&ldquo;Devices and usage instructions are provided at no cost to "
+                "older adult recipients&rdquo;, on long-term loan. Your parent cannot apply alone: "
+                "&ldquo;Older adults may not submit an ICC referral "
+                "directly.&rdquo; The referral comes from an Area Agency on Aging, "
+                "a provider it funds, an Adult Day Service, Adult Protective "
+                "Services, a Care Coordination Unit or the Home Care Ombudsman, so "
+                "ask the Area Agency on Aging or the Senior HelpLine above. IDoA "
+                "also says ICC does not provide &ldquo;installed grab bars or "
+                "shower benches/seats, or electric scooters/wheelchairs.&rdquo; "
+                "To find a provider that can refer your parent, use the "
+                "Department&rsquo;s service locator; for the status of a referral "
+                "already sent, IDoA lists the Illinois Assistive Technology "
+                "Program (IATP) at 217-522-7985.</p>",
+                "<p><strong>In Evanston: the File of L.I.F.E.</strong> If your "
+                "parent lives in Evanston, the City&rsquo;s File of L.I.F.E. "
+                "(Lifesaving Information for Emergencies) is a plastic pouch with "
+                "an information sheet for &ldquo;medical history, prescriptions, "
+                "allergies, and emergency contacts.&rdquo; The City says it "
+                "&ldquo;is placed inside the individual&rsquo;s freezer, where "
+                "emergency response personnel have been trained to look when "
+                "responding to medical emergencies.&rdquo; The City adds that a "
+                "power of attorney, a living will or Do Not Resuscitate (DNR) "
+                "papers may also go in the pouch. Free pouches can be "
+                "picked up at the Levy Senior Center, 300 Dodge Ave., or at any "
+                "of Evanston&rsquo;s five fire stations, or you can print the "
+                "form from the City&rsquo;s "
+                '<a href="https://cityofevanston.org/departments/fire/community_programs_and_opportunities/file_of_l_i_f_e.php">File '
+                "of L.I.F.E. page</a> and keep it in a sealable plastic bag in "
+                "the freezer. For more information the City lists 847-448-4311 "
+                "(call or text).</p>",
+                "<p><strong>In Evanston: balance classes at the Levy "
+                "Center.</strong> The Levy Senior Center&rsquo;s fitness classes "
+                "include &ldquo;Stability &amp; Balance&rdquo; and &ldquo;Tai "
+                "Chi, Qi Gong&rdquo;; the City points to its Parks and "
+                "Recreation Guide for the current programs. The fitness room is "
+                "free for Levy members; for non-members the City lists $26 a "
+                "month for residents and $32 a month for non-residents. The City also says that if your parent "
+                "has a Medicare Advantage or Medigap plan, &ldquo;your health "
+                "insurance may include a benefit that will pay for certain "
+                "fitness classes for adults 65+,&rdquo; and that the Levy Center "
+                "offers classes that qualify for the SilverSneakers, Renew "
+                "Active or Silver Fit programs; check with the plan first. "
+                "Original Medicare on its own is not named there.</p>",
             ]),
             ("When the falls mean it is time to compare more support", [
                 "<p>The gap families meet after the second or third fall is "
@@ -14105,6 +14229,14 @@ GUIDES = [
                 "care?</a> for that separate question &mdash; and it does not "
                 "cover whether your parent needs assisted living, memory care or "
                 "skilled nursing in the first place.</p>",
+                # 2026-12-06, ESCG worker ACQ-602 (F780): a parent who needs no
+                # care yet and only wants less house had no next step here.
+                # Describes only what the independent-living guide carries.
+                "<p>If your parent needs no care yet and the question is simply "
+                'less house, <a href="/guides/independent-living-evanston/">Independent '
+                "living in Evanston and the North Shore</a> sets out what to write "
+                "down before comparing a monthly fee with staying put: a year of "
+                "the house&rsquo;s own bills and the property-tax lines to check.</p>",
                 "<p>If you are not yet sure which level of care applies, the "
                 '<a href="/">free six-question assessment</a> on this site walks '
                 "through that question and shows its reasoning. It asks for no "
@@ -15593,7 +15725,12 @@ GUIDES = [
                 "list for those older loans is different: the spouse must also give "
                 "a Social Security or Tax Identification Number and agree to receive "
                 "no more payments from the loan, and being named in the loan "
-                "documents is not on that list. For those older loans, a spouse who "
+                "documents is not on that list. Under both lists, the CFPB adds a "
+                "condition to the marriage requirement: &ldquo;If you and your spouse "
+                "were a same-sex couple and were unable to be legally married at the "
+                "time the reverse mortgage loan was made, your spouse must show that "
+                "you were legally married to each other at the time of your "
+                "death.&rdquo; For those older loans, a spouse who "
                 "is &ldquo;actively trying to sell the property or satisfy the debt "
                 "in some other way&rdquo; may ask for a delay of the foreclosure of up "
                 "to 180 days. "
@@ -15657,6 +15794,172 @@ GUIDES = [
                 'needs, the free <a href="/">six-question assessment</a> on this site '
                 "asks for no name, no email and no phone number, and your answers "
                 "never leave your device.</p>",
+            ]),
+        ],
+    },
+    {
+        "slug": "elderly-parent-scammed-illinois",
+        "bridge": ("Reporting a scam is a different question from knowing whether your "
+                   "parent can still manage money and daily life safely on their own."),
+        "reviewed": "2026-12-07",
+        "title": "Elderly Parent Keeps Getting Scammed? What to Do in Illinois",
+        "h1": "Our elderly parent keeps getting scammed: what do we do in Illinois?",
+        "desc": ("Where to report a scam against a parent in Illinois: police, "
+                 "Attorney General, FTC, Medicare. When Adult Protective Services "
+                 "can step in, and when it cannot."),
+        "intent": "elderly parent keeps getting scammed what to do Illinois report scam",
+        "answer": ("<strong>Who you report to depends on who took the money.</strong> "
+                   "The Illinois Department on Aging says its Adult Protective "
+                   "Services (APS) programme investigates financial exploitation by "
+                   "someone the older person knows, but &ldquo;does not have the "
+                   "authority to investigate fraud or scams (perpetrated by a "
+                   "stranger).&rdquo; For a scam by a stranger, the Department says to "
+                   "report it to your local police, file a consumer complaint with the "
+                   "Illinois Attorney General (or call its Consumer Fraud Hotline, "
+                   "1-800-386-5438 in Chicago), and report it to the Federal Trade "
+                   "Commission and the FBI&rsquo;s Internet Crime Complaint Center. "
+                   "Medicare fraud goes to 1-800-MEDICARE (1-800-633-4227). For money "
+                   "taken by a relative, a caregiver or someone else your parent knows, "
+                   "which APS can investigate in certain situations, call the APS "
+                   "hotline, 1-866-800-1409, 24 hours a day, if your parent lives in the "
+                   "community; for a parent in a nursing home the Department gives the "
+                   "Illinois Department of Public Health&rsquo;s Nursing Home Complaint "
+                   "Hotline, 1-800-252-4343, and for a Supportive Living Program setting "
+                   "the SLP Complaint Hotline, 1-844-528-8444."),
+        "sources": srcs("idoa_fraud_scams", "idoa_aps_program", "idoa_aps_reporting",
+                        "idoa_aps_what_is", "medicare_report_fraud"),
+        "body": [
+            ("First: a stranger, or someone your parent knows?", [
+                "<p>The Department on Aging separates two cases. Its "
+                "Adult Protective Services programme has authority to investigate "
+                "financial exploitation perpetrated by someone known to the victim, "
+                "in certain situations, but it &ldquo;does not have the authority to "
+                "investigate fraud or scams (perpetrated by a stranger).&rdquo; So "
+                "the first question for a family is who is behind it: a caller, a "
+                "website or an online contact your parent has never met, or a "
+                "relative, a friend, a paid helper or anyone else your parent "
+                "knows.</p>",
+                "<p>The Department defines financial exploitation as &ldquo;the "
+                "misuse or withholding of a person&rsquo;s resources to the "
+                "disadvantage of the person and/or the profit or advantage of "
+                "another person.&rdquo; It also says that during Fiscal Year 2024, "
+                "&ldquo;financial exploitation was reported more frequently than any "
+                "other type of maltreatment&rdquo;.</p>",
+            ]),
+            ("A scam by a stranger: where to report it", [
+                "<p>For a financial scam by a stranger, the Department&rsquo;s "
+                "<em>Reporting Fraud &amp; Scams</em> page lists these places to "
+                "report it:</p>"
+                "<ul><li>your <strong>local law enforcement agency</strong> (the "
+                "police where your parent lives);</li>"
+                "<li>the <strong>Illinois Attorney General</strong>: an online "
+                "consumer complaint, or one of its Consumer Fraud Hotlines: "
+                "1-800-386-5438 (Chicago), 1-800-243-0618 (Springfield), "
+                "1-800-243-0607 (Carbondale) or 1-866-310-8398 (Spanish-language "
+                "hotline);</li>"
+                "<li>the <strong>Federal Trade Commission</strong>, with a "
+                "report;</li>"
+                "<li>the <strong>FBI&rsquo;s Internet Crime Complaint "
+                "Center</strong>, with an online complaint.</li></ul>",
+                "<p>The same page gives examples of financial scams: romance scams, "
+                "grandparent or family scams, calls that pretend to come from Social "
+                "Security, the IRS or another government agency, utility scams, tech "
+                "support and &ldquo;phantom hacker&rdquo; scams, and fake customer "
+                "service. A few of its warnings are worth reading to a parent word "
+                "for word:</p>"
+                "<ul><li>&ldquo;An online love interest who asks for money, including "
+                "gift cards or cryptocurrency, is almost certainly a scam "
+                "artist.&rdquo;</li>"
+                "<li>Scammers can use artificial intelligence to copy a family "
+                "member&rsquo;s voice and ask for bail money or hospital bills; the "
+                "Department says not to send anything before talking to a trusted "
+                "family member or friend, and to &ldquo;consider having a family "
+                "codeword to use for real emergencies.&rdquo;</li>"
+                "<li>For a call that seems to come from a government agency: "
+                "&ldquo;Confirm you are talking to a real government agency by "
+                "calling the phone number listed on the agency&rsquo;s official "
+                "website or in the phone book.&rdquo;</li>"
+                "<li>&ldquo;Honest tech companies will not contact you unsolicited, "
+                "by phone, email or text message, to notify you of a "
+                "problem.&rdquo;</li></ul>",
+            ]),
+            ("Medicare and Medicaid fraud", [
+                "<p>If someone has used your parent&rsquo;s Medicare number, or "
+                "Medicare statements show care your parent never had, Medicare.gov "
+                "says: &ldquo;If you suspect fraud call 1-800-MEDICARE "
+                "(1-800-633-4227) or Report Medicare Fraud online.&rdquo; A parent "
+                "in a Medicare Advantage Plan or a Medicare drug plan can also call "
+                "the Investigations Medicare Drug Integrity Contractor (I-MEDIC) at "
+                "1-877-7SAFERX (1-877-772-3379).</p>",
+                "<p>Medicare.gov adds that &ldquo;Medicare will never call you to "
+                "sell you anything or visit you at your home.&rdquo; The Department "
+                "on Aging warns: &ldquo;Never give your Medicare number to someone "
+                "who contacts you out of the blue.&rdquo; It suggests checking "
+                "Medicare Summary Notices and Explanations of Benefits every month "
+                "for anything your parent did not request or receive, and it names "
+                "AgeOptions as the administrator of the statewide Senior Medicare "
+                "Patrol (SMP) programme. For calling Medicare on your parent&rsquo;s "
+                "behalf, see <a href=\"/guides/call-medicare-for-parent-"
+                "authorization/\">our guide on calling Medicare for a "
+                "parent</a>.</p>",
+                "<p>If you suspect a Medicaid provider (the Department&rsquo;s "
+                "examples include a Community Care Program provider, a home care "
+                "aide or a nursing home) of fraud, the Department says to "
+                "report it to the Illinois Department of Healthcare and Family "
+                "Services Office of the Inspector General or to the Attorney "
+                "General&rsquo;s Medicaid Fraud Control Unit. Its examples of "
+                "provider fraud include billing for services not provided and "
+                "&ldquo;clocking in but not working the shift/assigned "
+                "hours&rdquo;.</p>",
+            ]),
+            ("Money taken by someone your parent knows: Adult Protective Services", [
+                "<p>When the person taking money is a relative, a caregiver or "
+                "someone else your parent knows and your parent lives in the "
+                "community, call the statewide 24-hour Adult "
+                "Protective Services hotline, <strong>1-866-800-1409</strong> (711 "
+                "for Illinois Relay). APS investigates reports about adults aged 60 "
+                "or older, and adults aged 18 to 59 with disabilities, who live in "
+                "the community. For a parent who lives in a nursing home, the "
+                "Department gives a different number: the Illinois Department of "
+                "Public Health&rsquo;s Nursing Home Complaint Hotline, "
+                "1-800-252-4343. For a Supportive Living Program setting it is the "
+                "SLP Complaint Hotline, 1-844-528-8444.</p>",
+                "<p>&ldquo;Anyone can report a case of abuse.&rdquo; The Department "
+                "says people who report in good faith are immune from criminal or "
+                "civil liability, that the reporter&rsquo;s identity is not "
+                "disclosed without their written permission or a court order, and "
+                "that &ldquo;Anonymous reports are accepted.&rdquo; Before you call, "
+                "it asks you to be ready with your parent&rsquo;s name, address, "
+                "telephone number and general condition; who you believe is taking "
+                "the money and their relationship to your parent; what makes you "
+                "believe it is happening; and whether your parent is in immediate "
+                "danger.</p>",
+                "<p>Our guide to <a href=\"/guides/illinois-elder-abuse-reporting/\">"
+                "suspected elder abuse or neglect at home in Illinois</a> explains "
+                "what happens after an APS report. For a parent who lives in an "
+                "assisted living or another care facility, see "
+                "<a href=\"/guides/illinois-care-facility-complaint/\">how to report "
+                "a problem at an Illinois care facility</a>.</p>",
+            ]),
+            ("When it keeps happening", [
+                "<p>The Department notes that a person being exploited may be "
+                "&ldquo;fearful of reporting abuse, neglect, or financial "
+                "exploitation, thinking it could lead to further harm, long-term "
+                "care facility placement, or total abandonment&rdquo;, and that "
+                "victims &ldquo;may suffer from some form of dementia or physical "
+                "impairment&rdquo;.</p>",
+                "<p>If repeated scams are part of a wider change in how your parent "
+                "is managing, three of our guides cover the next steps: "
+                "<a href=\"/guides/dementia-evaluation-parent-illinois/\">how to get "
+                "a parent evaluated for memory problems</a>, "
+                "<a href=\"/guides/illinois-power-of-attorney-for-property/\">the "
+                "Illinois Power of Attorney for Property</a>, which lets your parent "
+                "name someone to handle money matters, and "
+                "<a href=\"/guides/illinois-money-management-program/\">the Illinois "
+                "programme that helps older people pay their bills</a>. Whether a "
+                "parent needs more help at home or a different place to live is a "
+                "separate question; the <a href=\"/\">six-question assessment</a> is "
+                "a place to start.</p>",
             ]),
         ],
     },
@@ -16074,7 +16377,7 @@ RELATED = {
     "illinois-elder-abuse-reporting": [
         "illinois-parent-refuses-to-move-guardianship",
         "illinois-home-care-ombudsman-program",
-        "evanston-who-to-call"],
+        "elderly-parent-scammed-illinois"],
     "illinois-benefit-access-program": [
         "illinois-medicare-savings-program",
         "medicare-extra-help-prescription-drug-costs",
@@ -16113,8 +16416,12 @@ RELATED = {
         "illinois-nursing-home-preadmission-screening"],
     "illinois-money-management-program": [
         "illinois-advance-directive-power-of-attorney",
-        "illinois-community-care-program",
+        "elderly-parent-scammed-illinois",
         "illinois-elder-abuse-reporting"],
+    "elderly-parent-scammed-illinois": [
+        "illinois-elder-abuse-reporting",
+        "illinois-money-management-program",
+        "illinois-power-of-attorney-for-property"],
     "illinois-parent-refuses-to-move-guardianship": [
         "illinois-parent-unsafe-driving-family-report",
         "noticed-changes-in-parent-holiday-visit",
@@ -17058,6 +17365,11 @@ CARDS = {
         "Our parent has a reverse mortgage and needs care: when is it due?",
         "The federal 12-month rule for a HECM, what a spouse at home can do, "
         "what heirs face, and where to find HUD-approved counselling."),
+    "elderly-parent-scammed-illinois": (
+        "Staying at home",
+        "Our parent keeps getting scammed: what do we do?",
+        "Where Illinois says to report a scam by a stranger, Medicare fraud and "
+        "money taken by someone your parent knows."),
 }
 
 
