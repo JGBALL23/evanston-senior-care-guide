@@ -738,19 +738,19 @@
    "not_before": "PR #227 merged and live"
   },
   {
-   "id": "ACQ-738",
+   "id": "ACQ-740",
    "task": "Verify the corrections to illinois-who-to-call",
    "workstream": "build",
    "lane": "build",
    "source": "followup",
-   "key": "verify:illinois-who-to-call:6d68915",
+   "key": "verify:illinois-who-to-call:2a91cf3",
    "priority": 1,
-   "evidence": "drafts 6d68915 (ACQ-737)",
+   "evidence": "drafts 2a91cf3 (ACQ-739)",
    "expected_tour_acquisition_value": "quality gate before publication",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-07T21:41Z"
+   "found_utc": "2026-12-07T21:45Z"
   }
  ],
  "completed": [
@@ -19729,6 +19729,53 @@
    },
    "done_utc": "2026-12-07T21:41Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-738",
+   "task": "Verify the corrections to illinois-who-to-call",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:illinois-who-to-call:6d68915",
+   "priority": 1,
+   "evidence": "drafts 6d68915 (ACQ-737)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-07T21:41Z",
+   "result": "Reader agent checked the 14 sentences drafts 6d68915 changed in illinois-who-to-call: quotecheck 7/7, 13 claims same scope, 1 SCOPE DEFECT (R6b: the Home Care Ombudsman was offered for any parent's home care; its page limits it to people in a D-SNP receiving MCO services or in an HCBS waiver program). Reopened; the fix and one more check follow in this session.",
+   "verdicts": {
+    "illinois-who-to-call": "reopened: R6b"
+   },
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/illinois-who-to-call.md"
+   },
+   "done_utc": "2026-12-07T21:43Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-739",
+   "task": "Fix the reopened R6b in illinois-who-to-call (Home Care Ombudsman scope: D-SNP with MCO services or an HCBS waiver program; its own contact) and the order of the Long-Term Care Ombudsman contact sentence (R6c), per the Reader check of 7 Dec 2026",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "improve:illinois-who-to-call-r6b",
+   "priority": 1,
+   "evidence": "ops/reviews/illinois-who-to-call.md, Reader check 2026-12-07 (Reopened: R6b)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one drafts commit fixing R6b/R6c, checks passing; verify task added and worked by a reader",
+   "status": "done",
+   "found_utc": "2026-12-07T21:43Z",
+   "result": "Fixed the reopened R6b in illinois-who-to-call on drafts 2a91cf3: the Home Care Ombudsman now named only for people in a Dual Eligible Special Needs Plan receiving MCO services or in an HCBS waiver program, with its own contact (HelpLine press 4, Aging.HCOProgram@illinois.gov), citing idoa_hco; the Long-Term Care Ombudsman contact sentence moved before it (R6c). The unsourced CCP-waiver parenthetical was left out. Checks: test.js 669/669, check-guides 4368/0, citations 214, mobile-nav skipped; quotecheck 7/7.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "drafts 2a91cf3"
+   },
+   "done_utc": "2026-12-07T21:45Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -19739,7 +19786,7 @@
   "picked": "none",
   "why": "Worked: inspected the 59 partner emails sent 7 Dec (0 redirect links, sender right), tour requests 0; MOW NEI re-route hit the same departed-staff mailbox; stopped: no-worthwhile-work; resume: SC6 21:40Z"
  },
- "last_verified_action": "ACQ-737 done 2026-12-07T21:41Z: Applied the reader's recommended additions R1-R9 and R11 to illinois-who-to-call in one drafts commit 6d68915, each from the source sentence the packet names (…",
+ "last_verified_action": "ACQ-739 done 2026-12-07T21:45Z: Fixed the reopened R6b in illinois-who-to-call on drafts 2a91cf3: the Home Care Ombudsman now named only for people in a Dual Eligible Special Needs Plan recei…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -20725,15 +20772,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeTe6QMY5Ng3HsNVEf",
-   "utc": "2026-12-07T21:41Z",
+   "utc": "2026-12-07T21:45Z",
    "since_utc": "2026-12-07T21:12Z",
-   "productive_min": 27,
+   "productive_min": 31,
    "deliverables": [
     "email_draft:ops/proposals/resource-page-offices-2026-12.md",
     "guide:drafts ec4283d",
     "map_item:R14",
     "review_packet:ops/reviews/illinois-who-to-call.md",
-    "correction:drafts 6d68915"
+    "correction:drafts 6d68915",
+    "verification:ops/reviews/illinois-who-to-call.md",
+    "correction:drafts 2a91cf3"
    ]
   },
   "monitor": {
