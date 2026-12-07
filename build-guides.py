@@ -775,6 +775,11 @@ SRC = {
                              'https://progresscil.org/services-and-advocacy/'),
     "progresscil_faq": ('Progress Center for Independent Living — FAQ',
                         'https://progresscil.org/faq/'),
+    # Memory-evaluation guide, family support groups (ESCG worker ACQ-438), read 2026-12-07.
+    "mesulam_care": ('Northwestern Mesulam Institute for Cognitive Neurology and Alzheimer’s Disease — Get Care & Support',
+                     'https://www.brain.northwestern.edu/care-and-support/index.html'),
+    "mesulam_groups": ('Northwestern Mesulam Institute for Cognitive Neurology and Alzheimer’s Disease — Support Groups',
+                       'https://www.brain.northwestern.edu/care-and-support/support-groups.html'),
     "evanston_dementia": ('City of Evanston — Dementia Friendly Evanston Resources',
                           'https://cityofevanston.org/departments/prcs/facilities/levy_senior_center/senior_services/dementia_friendly_evanston_resources.php'),
     # Respite care in Evanston, 2026-11-29.
@@ -11031,7 +11036,7 @@ GUIDES = [
         "bridge": ("Finding out what is behind the changes in your parent is a "
                    "different question from knowing what kind of help or setting "
                    "they need now."),
-        "reviewed": "2026-12-01",
+        "reviewed": "2026-12-07",
         "listed": "2026-11-29",
         "title": "Getting a Parent Evaluated for Dementia in Illinois",
         "h1": "How do we get our parent evaluated for dementia near Evanston?",
@@ -11054,7 +11059,8 @@ GUIDES = [
                    "Northwestern and Rush centres, both in Chicago, serve the Chicago "
                    "metropolitan area, which includes Cook County."),
         "sources": srcs("medicare_cog", "medicare_awv", "idoa_alz_dementia",
-                        "idph_alz_programs", "idph_alz_plan", "evanston_dementia"),
+                        "idph_alz_programs", "idph_alz_plan", "evanston_dementia",
+                        "mesulam_care", "mesulam_groups"),
         "body": [
             ("Why a provider should look first, even if you feel sure", [
                 "<p>The Illinois Department on Aging says: &ldquo;If you suspect a "
@@ -11192,6 +11198,22 @@ GUIDES = [
                 '<a href="/guides/medicare-guide-model-dementia-care/">The guide to '
                 "Medicare&rsquo;s GUIDE dementia programme</a> explains who "
                 "qualifies.</p>",
+                "<p><strong>Free groups for families facing a rarer "
+                "dementia.</strong> Northwestern&rsquo;s Mesulam Institute for "
+                "Cognitive Neurology and Alzheimer&rsquo;s Disease, at the Feinberg "
+                "School of Medicine in Chicago, says it offers &ldquo;monthly virtual "
+                "support groups for family members and care partners of people "
+                "living with dementia.&rdquo; Its support groups page lists three, "
+                "one for each of primary progressive aphasia (PPA), frontotemporal "
+                "dementia (FTD) and younger-onset dementia, which it describes as "
+                "dementia starting under age 65. The page says the groups are "
+                "facilitated by the institute&rsquo;s social work staff and that "
+                "&ldquo;There is no fee to participate.&rdquo; A family member who "
+                "has not been before contacts the staff member the page lists for "
+                "that group &ldquo;for a brief telephone screening.&rdquo; The page "
+                "gives each group&rsquo;s monthly day and time. It does not say "
+                "whether your parent has to be a patient there. Both pages are "
+                "listed in the sources below.</p>",
                 "<p><strong>Where your parent lives.</strong> A diagnosis does not "
                 "by itself mean a move. If daily life at home is getting harder, "
                 '<a href="/guides/levels-of-senior-care-explained/">the levels of '
