@@ -18646,10 +18646,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-07T07:27Z",
+  "utc": "2026-12-07T08:48Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: idle start 31 min after the last idle close, nothing due; inspection rota current (tour requests and replies checked 06:12Z), Make GSC read of 2 Dec already recorded; stopped: no-worthwhile-work; resume: 08:29Z demand-questions sweep"
+  "picked": "ACQ-696 done, ACQ-695 done, ACQ-697 done, ACQ-698 done, ACQ-699 done; plan demand +2 then +0, search +0; sweep demand-questions +0",
+  "why": "Worked: built and published-to-package the scam-reporting guide (#218 in #214, third cut), palliative care topic queued for the drafts routine; stopped: no-worthwhile-work; resume: 14:17Z monitor"
  },
  "last_verified_action": "ACQ-699 done 2026-12-07T08:47Z: Publish batch #218 (claude/publish-batch-20261207-1, d41f237 from main 593fb3c): ported elderly-parent-scammed-illinois (GUIDES dict, CARDS, 4 SRC entries; REL…",
  "last_stop": {
@@ -19627,26 +19627,69 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdr7um6kVjPKiAtE3A",
-   "utc": "2026-12-07T08:48Z",
-   "since_utc": "2026-12-07T08:27Z",
-   "productive_min": 13,
-   "deliverables": [
-    "demand_topic:drafts 0b8671b",
-    "guide:drafts b265e9c",
-    "review_packet:ops/reviews/elderly-parent-scammed-illinois.md",
-    "verification:ops/reviews/elderly-parent-scammed-illinois.md",
-    "publish_pr:#218 in package #214"
-   ],
-   "current": {
-    "what": "plan:demand",
-    "since_utc": "2026-12-07T08:48Z"
-   }
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-07T02:17Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdr7um6kVjPKiAtE3A",
+    "start_utc": "2026-12-07T08:27Z",
+    "end_utc": "2026-12-07T08:48Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: built and published-to-package the scam-reporting guide (#218 in #214, third cut), palliative care topic queued for the drafts routine; stopped: no-worthwhile-work; resume: 14:17Z monitor",
+    "done": 6,
+    "changed": 9,
+    "tasks": "ACQ-696 done, ACQ-695 done, ACQ-697 done, ACQ-698 done, ACQ-699 done; plan demand +2 then +0, search +0; sweep demand-questions +0",
+    "next": "no",
+    "wake_minutes": 299,
+    "next_due_utc": "2026-12-07T14:17Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.6,
+    "budget_used_hours_7d": 8.1,
+    "productive_min": 13,
+    "deliverables": [
+     "demand_topic:drafts 0b8671b",
+     "guide:drafts b265e9c",
+     "review_packet:ops/reviews/elderly-parent-scammed-illinois.md",
+     "verification:ops/reviews/elderly-parent-scammed-illinois.md",
+     "publish_pr:#218 in package #214"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "demand: planned twice (+2: scams guide built, palliative care topic in DEMAND Open; second pass +0), cooling until 8 Dec 08:48Z; search: live sitemap crawl clean, no new Search Console read since 2 Dec, +0, cooling until 9 Dec 08:36Z; build/publish: cooling until 17:55Z, scams guide reviewed, corrected, verified and ported to #218 inside package #214; sweep angles: none due (competitor-gaps, freshness, asset-gaps from 17:44Z); frontier: not due (36/day answered); fallback: resting until 8 Dec 01:52Z after three empty avenues on 6 Dec; projects: none due (next step 15:00Z with ACQ-603); daily floor: partner drafts 152 ready (>=150), local-search improvements shipped today (ACQ-464/465/520), …",
+    "resume_when": "14:17Z monitor; 15:00Z ACQ-603 and project step; 17:44Z sweep angles; the merge of package #214; a new Search Console read from Make",
+    "sweep_due_left": [],
+    "sessions_24h": 29,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSapy8atcURcYVaHHW2",
     "start_utc": "2026-12-07T07:27Z",
@@ -23878,81 +23921,12 @@
      "learn: open questions until 6 are open (0 now), then study and apply"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSegAf9EyefZ9M7HRWh",
-    "start_utc": "2026-12-04T18:26Z",
-    "end_utc": "2026-12-04T18:33Z",
-    "launch": "completion of cse_014eaiSeVafkbjtx1qi9Vfx3",
-    "outcome": "Worked: falls guide feet/footwear gap found (F880) and queued as ACQ-615 with IDPH + Medicare foot-care sources; 6 questions answered. stopped: no-worthwhile-work; resume: draft-review 19:50Z, planner 20:00Z",
-    "done": 0,
-    "changed": 6,
-    "tasks": "ACQ-615 waiting_on_data (from 5 Dec 06:00Z)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-04T19:50Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 15.7,
-    "budget_used_hours_7d": 20.6,
-    "productive_min": 5,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready 0; package cut done today (next 5 Dec 05:00Z); monitor not due (last 15:00Z); no sweep due (draft-review 19:50Z); planner cooling to 20:00Z; fallback resting to 23:31Z; projects none due; INSPECT rota all within interval (I07/I01/I04/I08/I09 done 4 Dec, tour path and Google rows 3 Dec, calendar 1 Dec); frontier: F880 podiatry referrer class drop, falls-guide feet line act via ACQ-615; F881 Kenilworth churches/village still unreadable, watch; F882 PCUSA care toolkit, nothing to apply (bulletin item exists, class waits for reply); F883 Medicare foot-care scope added to ACQ-615; F884 falls-guide inbound links meet rule, drop; F885 cdc.gov host decision not recurring, drop. Live-page limi…",
-    "resume_when": "draft-review angle 19:50Z, planner cooldown end 20:00Z, a merge of #183/#187, ACQ-615 from 5 Dec 06:00Z, package cut 5 Dec 05:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 66,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 6,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f885",
-      "frontier-f884",
-      "frontier-f883",
-      "frontier-f882",
-      "frontier-f881",
-      "frontier-f880"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "learn: open questions until 6 are open (0 now), then study and apply"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-07T07:27Z",
+   "written_utc": "2026-12-07T08:48Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-07T08:29Z",
-     "what": "planner cooldown ends"
-    },
-    {
-     "utc": "2026-12-07T08:29Z",
-     "what": "sweep angle demand-questions"
-    },
     {
      "utc": "2026-12-07T14:17Z",
      "what": "monitor"
@@ -23968,6 +23942,14 @@
     {
      "utc": "2026-12-07T17:44Z",
      "what": "sweep angle competitor-gaps"
+    },
+    {
+     "utc": "2026-12-07T17:45Z",
+     "what": "sweep angle freshness"
+    },
+    {
+     "utc": "2026-12-07T17:55Z",
+     "what": "planner cooldown ends"
     }
    ]
   },
@@ -24002,7 +23984,7 @@
     "merge_sha": "593fb3c9908eeb0106954c7bfd0fade0d5aa1df7"
    }
   },
-  "next_discovery": "Next: demand-questions sweep and planner cooldown end 08:29Z, monitor 14:17Z, ACQ-603 and a project step 15:00Z, package cut 8 Dec 05:00Z; ACQ-517 (ILHousingSearch line) takes an 8 Dec live-page slot. Waiting on the supervising session: a host decision for ACQ-438 (brain.northwestern.edu on dementia-evaluation-parent-illinois). Package #214 waits for its merge.",
+  "next_discovery": "Next: monitor 14:17Z, ACQ-603 and a project step 15:00Z, sweep angles from 17:44Z, demand plan 8 Dec 08:48Z, package cut 8 Dec 05:00Z (elderly-parent-scammed-illinois is in #214 via #218). Palliative care topic waits for the 6 AM drafts routine today. Waiting on the supervising session: a host decision for ACQ-438. Package #214 waits for its merge.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
