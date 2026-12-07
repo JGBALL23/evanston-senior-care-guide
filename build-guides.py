@@ -16197,24 +16197,48 @@ FOOT = """  </div>
 
 
 # Owner's disclosure rule of 7 Dec 2026 (ops/operator/disclosure-policy.md on
-# the loop branch). The footer is the same on every page: the guide's own
-# default line, then the sentence that this is not a Westminster Place
-# website (it also gives "them" in the consent sentence its meaning). The
-# footer does not state the author's employment: a page that offers or
-# describes Westminster Place says it there (the tour ask "where I work",
-# the note on the licensed-list page, the passages in the guides that name
-# it), and check-guides.js holds every such page to that. "Who made this
-# guide" in the footer leads to the section of the home page that says who
-# is behind the guide.
+# the loop branch), as he adjusted it the same day. Two footers:
+#
+# - A page that names Westminster Place anywhere outside the footer, or links
+#   the tour request, keeps the full footer: the guide's own default line, the
+#   sentence that this is not a Westminster Place website and does not speak
+#   for it, and the opt-in line ("Nothing is passed to them unless you tick
+#   the permission box on the tour form."). Such a page also states the
+#   author's employment where it names Westminster Place (the tour ask
+#   "where I work", the note on the licensed-list page, the passages in the
+#   guides); check-guides.js holds every such page to that.
+# - Every other page is a general page: it does not mention Westminster
+#   Place, so its footer is the default line alone. The opt-in line goes with
+#   the sentence it refers to ("them" is Westminster Place); the tour form
+#   and its own consent sentence live on the home page and are unchanged.
+#
+# "Who made this guide" in every guide footer leads to the section of the
+# home page that says who is behind the guide.
+FOOT_FULL = ("    <p>Evanston Senior Care Guide is an independent educational resource\n"
+             "      and currently receives no referral fees or commissions. It is not a\n"
+             "      Westminster Place website and does not speak for Westminster Place.\n"
+             "      Nothing is passed to them unless you tick the\n"
+             "      permission box on the tour form.</p>\n")
+FOOT_GENERAL = ("    <p>Evanston Senior Care Guide is an independent educational resource\n"
+                "      and currently receives no referral fees or commissions.</p>\n")
+FOOTER_RE = re.compile(r'<footer class="foot">[\s\S]*?</footer>')
+TOUR_LINK_RE = re.compile(r'href="[^"]*(?:tour=form|#plan-visit)')
+
+
+def names_westminster_place(html):
+    """True when the page names Westminster Place outside its footer or links
+    the tour request: the pages that keep the full footer."""
+    outside = FOOTER_RE.sub("", html)
+    return bool(re.search(r"westminster", outside, re.I) or TOUR_LINK_RE.search(outside))
+
+
 def foot_disclosure(html):
-    """The footer disclosure stands once on every built page, unchanged."""
-    assert html.count(FOOT_DISCLOSURE) == 1, "footer disclosure not found"
-    return html
-
-
-FOOT_DISCLOSURE = ("Evanston Senior Care Guide is an independent educational resource\n"
-                   "      and currently receives no referral fees or commissions. It is not a\n"
-                   "      Westminster Place website and does not speak for Westminster Place.\n")
+    """Give a general page (one that does not mention Westminster Place) the
+    footer with the default line alone; leave every other page's footer whole."""
+    assert html.count(FOOT_FULL) == 1, "footer disclosure not found"
+    if names_westminster_place(html):
+        return html
+    return html.replace(FOOT_FULL, FOOT_GENERAL)
 
 
 def article_jsonld(g, canon):
