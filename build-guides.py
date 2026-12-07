@@ -605,6 +605,8 @@ SRC = {
     # Who to call in Illinois, 2026-12-07 (ESCG worker ACQ-734). Read 7 December 2026.
     "idoa_crc2": ('Illinois Department on Aging — Family and Caregiver Resource Centers (Regions 7 to 13, including suburban Cook)',
                   'https://ilaging.illinois.gov/programs/caregiver/crc2.html'),
+    "idph_nursing_homes": ('Illinois Department of Public Health — Nursing Homes',
+                           'https://dph.illinois.gov/topics-services/health-care-regulation/nursing-homes.html'),
 }
 
 
@@ -11652,7 +11654,8 @@ GUIDES = [
         "sources": srcs("idoa_helpline", "idoa_ship", "idoa_aps_program",
                         "idoa_aps_reporting", "idph_ccr", "hfs_slp_complaint",
                         "idoa_ombudsman", "idoa_ccp", "idoa_benefit_access",
-                        "idoa_crc", "idoa_crc2"),
+                        "idoa_crc", "idoa_crc2", "idph_al_div",
+                        "idph_nursing_homes"),
         "body": [
             ("Not sure where to start", [
                 "<p><strong>Illinois Senior HelpLine</strong>, "
@@ -11666,8 +11669,9 @@ GUIDES = [
                 "caregivers, whose staff write referrals for care coordination, "
                 "the Long-Term Care Ombudsman program, legal services, "
                 "transportation, employment and nutrition services, and also take "
-                "abuse reports and questions from people enrolled in the Community "
-                "Care Program.</p>",
+                "abuse reports, and appeals and service questions from people "
+                "enrolled in the Community Care Program. For a parent who lives in "
+                "another state, the Department points to the Eldercare Locator.</p>",
                 "<p>Before you call, the Department suggests having your "
                 "parent&rsquo;s name, age and address, the services they receive "
                 "now, and daytime telephone numbers to hand.</p>",
@@ -11688,7 +11692,10 @@ GUIDES = [
                 "Aging says &ldquo;Anyone can report a case of abuse.&rdquo; and "
                 "&ldquo;Anonymous reports are accepted.&rdquo; It also says the "
                 "reporter&rsquo;s identity is not disclosed except with the "
-                "reporter&rsquo;s written permission or by order of a court.</p>",
+                "reporter&rsquo;s written permission or by order of a court. For "
+                "more information you can also call the local Adult Protective "
+                "Services provider agency for your parent&rsquo;s area, which the "
+                "Department&rsquo;s map tool finds.</p>",
                 "<p>For someone living in a nursing facility, the same page points "
                 "to the Illinois Department of Public Health&rsquo;s Nursing Home "
                 'Complaint Hotline, <a href="tel:+18002524343">1-800-252-4343</a>, '
@@ -11703,11 +11710,20 @@ GUIDES = [
                 "<p><strong>Illinois Department of Public Health.</strong> Its "
                 "complaints page gives the Central Complaint Registry Hotline, "
                 "800-252-4343, the same number the Department on Aging lists as the "
-                "Nursing Home Complaint Hotline, and says complaints can be filed "
-                "by phone, mail, e-mail or fax. Family members may file, and "
+                "Nursing Home Complaint Hotline, with the hours Monday to Friday, "
+                "8:30 a.m. to 4:30 p.m.; IDPH&rsquo;s Nursing Homes page describes "
+                "the same number as a 24-hour hotline. Complaints can also be filed "
+                "by mail, e-mail, fax or online through IDPH&rsquo;s portal, and "
+                "the same office takes complaints about hospitals, home health "
+                "agencies and hospices. IDPH also licenses assisted living and "
+                "shared housing establishments, and its Assisted Living page links "
+                "to a complaint form. Family members may file, and "
                 "&ldquo;Complaints may be filed anonymously.&rdquo; The page says "
                 "the Department does not disclose the complainant&rsquo;s identity "
-                "to the facility, and that complaints are investigated on a "
+                "to the facility, but that you must give your name, address and "
+                "phone number if you want written notice that the complaint was "
+                "received and of the outcome of the investigation. Complaints are "
+                "investigated on a "
                 "priority basis, which may take from a few days or weeks to several "
                 "months. To check on a long-term care complaint, it gives the "
                 "Bureau of Long-Term Care at the same number.</p>",
@@ -11716,14 +11732,20 @@ GUIDES = [
                 "Living Program provider, its staff, a lack of service or the "
                 "quality of care at 1-844-528-8444 or HFS.SLF@illinois.gov. It "
                 "says a denied, reduced or terminated service is not a complaint "
-                "but goes through its appeal process.</p>",
+                "but goes through its appeal process, and that residents may have "
+                "someone represent them or act on their behalf at any time during "
+                "the complaint process.</p>",
                 "<p><strong>Long-Term Care Ombudsman.</strong> The Department on "
                 "Aging describes its Long-Term Care Ombudsman Program as a "
                 "resident-directed advocacy program for people in long-term care "
                 "settings, free of charge, for current, prospective and former "
                 "residents and their friends and relatives. "
                 "&ldquo;Ombudsman work is directed by the resident.&rdquo; The "
-                "Senior HelpLine can refer you to it. "
+                "Department lists involuntary transfers or discharges among the "
+                "reasons to contact an ombudsman, and also home care services in "
+                "the community, through its Home Care Ombudsman. To reach one, "
+                "call the Senior HelpLine, e-mail Aging.SLTCOProgram@illinois.gov, "
+                "or find the regional program for your area. "
                 '<a href="/guides/illinois-care-facility-complaint/">How to file '
                 "a complaint about an Illinois care facility</a> covers the routes "
                 "in more detail.</p>"
@@ -11752,8 +11774,13 @@ GUIDES = [
                 "current year, someone turning 65 this year, or someone 16 or older "
                 "before 1 January who qualifies as disabled; all must live in Illinois. Total gross income "
                 "for the last closed tax year must be less than $33,562 for one "
-                "person, $44,533 for two and $55,500 for three. Applications are "
-                "made online: &ldquo;Paper applications are not available.&rdquo; "
+                "person, $44,533 for two and $55,500 for three; a married parent "
+                "living with a spouse on 31 December of last year includes the "
+                "spouse&rsquo;s income. Applications are made online: &ldquo;Paper "
+                "applications are not available.&rdquo; For help applying, the "
+                "Department names a local Senior Health Assistance Program site or "
+                "Area Agency on Aging, or 1-800-252-8966 (have the Social Security "
+                "number ready). "
                 '<a href="/guides/illinois-benefit-access-program/">The Benefit '
                 "Access guide</a> explains how the household is counted.</p>"
             ]),
