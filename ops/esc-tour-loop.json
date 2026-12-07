@@ -636,9 +636,9 @@
    "score": 6.0,
    "status": "waiting_on_data",
    "found_utc": "2026-12-04T10:12Z",
-   "not_before_utc": "2026-12-07T15:00Z",
+   "not_before_utc": "2026-12-08T15:00Z",
    "not_before": "package #168 must be merged and live on main first",
-   "recheck_note": "6 Dec 2026 (cse_014eaiSf6abX4gLVhiGjwCBg): NaCCRA post of 12 May 2025 now reads in raw HTML (curl 200): both sentences FOUND word for word ('What is the lifetime value of the contract?'; 'It’s not enough to have healthy-looking bank accounts.'), scope = a consulting actuary's advice to residents and those considering a life plan community, summarized by the residents' association. Stopped by the gate: naccra.com is in neither PRIMARY_HOSTS nor OWN_SERVICE_SOURCES of check-guides.js, and a worker may not widen that list; a residents' association summary is also not a primary source for a rule. Next try: an official Illinois basis for asking about actuarial soundness (210 ILCS 40/5 disclosure contents, or IDPH Life Care Program rules, 77 Ill. Adm. Code 395 or 396); ilga.gov answered 503 and ftp.ilga.gov did not connect on 6 Dec. If neither says anything on it, drop the change (done_when allows)."
+   "recheck_note": "7 Dec 2026 (cse_014eaiSd6XoPtRVbEkeucEna): package #168 (with #180) merged 4 Dec, so the page condition holds. The remaining blocker is the official Illinois basis: ilga.gov 210 ILCS 40 answered 503 to WebFetch and failed TLS via curl on 7 Dec, as on 6 Dec. naccra.com is still outside the citation gate. Next try 8 Dec; if ilga.gov still cannot be read or says nothing on actuarial soundness, drop the change (done_when allows)."
   },
   {
    "id": "ACQ-609",
@@ -19942,7 +19942,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd6XoPtRVbEkeucEna",
-   "utc": "2026-12-07T14:12Z",
+   "utc": "2026-12-07T14:13Z",
    "since_utc": "2026-12-07T14:12Z",
    "productive_min": 1,
    "deliverables": [
