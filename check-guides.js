@@ -837,8 +837,26 @@ SLUGS.forEach((s) => {
     check("no employment sentence on a page that does not name Westminster Place: " + s,
       !employmentWords.test(flat(page[s])));
   }
-  check("not-official disclosure: " + s,
-    flat(lc(page[s])).indexOf("it is not a westminster place website and does not speak for westminster place") !== -1);
+  /* 7 Dec 2026, the owner's adjustment of the same day: the sentence that the
+     guide is not a Westminster Place website stands only on a page that
+     names Westminster Place outside the footer or links the tour request,
+     together with the opt-in line that refers to it. A general page does not
+     mention Westminster Place anywhere: its footer is the default line
+     alone. */
+  const footer = flat((page[s].match(/<footer class="foot">[\s\S]*?<\/footer>/) || [""])[0]);
+  const DEFAULT_LINE = "Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.";
+  const NOT_WP_LINE = "It is not a Westminster Place website and does not speak for Westminster Place.";
+  const OPT_IN_LINE = "Nothing is passed to them unless you tick the permission box on the tour form.";
+  const related = /westminster/i.test(outsideFooter) || /href="[^"]*(?:tour=form|#plan-visit)/.test(outsideFooter);
+  check("default disclosure line in the footer: " + s, footer.indexOf(DEFAULT_LINE) !== -1);
+  if (related) {
+    check("not-official and opt-in lines on a page that names Westminster Place: " + s,
+      footer.indexOf("<p>" + DEFAULT_LINE + " " + NOT_WP_LINE + " " + OPT_IN_LINE + "</p>") !== -1);
+  } else {
+    check("general page: footer is the default line alone, Westminster Place not mentioned: " + s,
+      footer.indexOf("<p>" + DEFAULT_LINE + "</p>") !== -1 &&
+      !/westminster/i.test(page[s]) && footer.indexOf("Nothing is passed") === -1);
+  }
   check("no-referral-fees disclosure: " + s,
     lc(page[s]).indexOf("no referral fees") !== -1);
   check("advice disclaimer: " + s,
@@ -864,6 +882,13 @@ SLUGS.forEach((s) => {
     String(SLUGS.length - named.length));
   check("the footer links to who made the guide, on every guide",
     SLUGS.every((s) => page[s].indexOf('href="/#about">Who made this guide</a>') !== -1));
+  /* The guide index and the sourcing page are general pages too. */
+  ["guides/index.html", "sourcing/index.html"].forEach((f) => {
+    const h = read(path.join(DIST, f));
+    check("general page: footer is the default line alone, Westminster Place not mentioned: " + f,
+      !/westminster/i.test(h) && flat(h).indexOf("<p>Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.</p>") !== -1 &&
+      h.indexOf("Nothing is passed") === -1);
+  });
 })();
 (function tourPagesCarryEmployment() {
   const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) =>

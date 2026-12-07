@@ -2393,13 +2393,40 @@ check("the two notification tails are mutually exclusive",
     guideSrc.indexOf("are passed to westminster place because") === -1);
   check("inquiry copy: all built guide pages found", guidePages.length >= 16,
     String(guidePages.length));
-  const badGuides = guidePages.filter((f) => {
-    const page = flatLc(fsD.readFileSync(f, "utf8"));
-    const foot = (page.match(/<footer class="foot">[\s\S]*?<\/footer>/) || [""])[0];
-    return foot.indexOf(OPT_IN) === -1 || page.indexOf("your details are passed") !== -1;
-  });
-  check("inquiry copy: every built guide page carries the homepage's opt-in line",
+  /* 7 Dec 2026 (owner's disclosure rule, adjusted the same day): the opt-in
+     line speaks of "them", Westminster Place, so it stands in the footer of
+     every guide page that names Westminster Place outside the footer or
+     links the tour request, next to the sentence that the guide is not a
+     Westminster Place website. A guide page that does neither is a general
+     page: it does not mention Westminster Place, and its footer carries
+     neither line. No page of either kind says details "are passed". The
+     form's own consent sentence (7 below) is untouched. */
+  const footOf = (page) => (page.match(/<footer class="foot">[\s\S]*?<\/footer>/) || [""])[0];
+  const namesWp = (page) => {
+    const outside = page.replace(/<footer class="foot">[\s\S]*?<\/footer>/, "");
+    return outside.indexOf("westminster") !== -1 || /href="[^"]*(?:tour=form|#plan-visit)/.test(outside);
+  };
+  const guideTexts = guidePages.map((f) => [f, flatLc(fsD.readFileSync(f, "utf8"))]);
+  const relatedGuides = guideTexts.filter(([, page]) => namesWp(page));
+  const generalGuides = guideTexts.filter(([, page]) => !namesWp(page));
+  check("inquiry copy: guide pages that name Westminster Place were found", relatedGuides.length >= 8,
+    String(relatedGuides.length));
+  check("inquiry copy: general guide pages were found", generalGuides.length >= 40,
+    String(generalGuides.length));
+  const badGuides = relatedGuides.filter(([, page]) =>
+    footOf(page).indexOf(OPT_IN) === -1 ||
+    footOf(page).indexOf("it is not a westminster place website and does not speak for westminster place") === -1)
+    .map(([f]) => f);
+  check("inquiry copy: every guide page that names Westminster Place carries the homepage's opt-in line",
     badGuides.length === 0, badGuides.join(" "));
+  const badGeneral = generalGuides.filter(([, page]) =>
+    page.indexOf("westminster") !== -1 || footOf(page).indexOf("nothing is passed") !== -1 ||
+    footOf(page).indexOf("independent educational resource and currently receives no referral fees or commissions.</p>") === -1)
+    .map(([f]) => f);
+  check("inquiry copy: a general guide page carries the default line alone and does not mention Westminster Place",
+    badGeneral.length === 0, badGeneral.join(" "));
+  const passedCopy = guideTexts.filter(([, page]) => page.indexOf("your details are passed") !== -1).map(([f]) => f);
+  check("inquiry copy: no guide page says details are passed", passedCopy.length === 0, passedCopy.join(" "));
 
   /* 7. Frozen. Changing either needs its own review. */
   const CONSENT_FROZEN =
