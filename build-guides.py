@@ -16175,12 +16175,14 @@ FOOT = """  </div>
 <footer class="foot">
   <div class="wrap">
     <p class="foot__name">Evanston Senior Care Guide</p>
-    <p>Independently developed by an employee of Westminster Place. This is not
-      an official Westminster Place website. I receive no referral fees from
-      Westminster Place. Nothing is passed to them unless you tick the
+    <p>Evanston Senior Care Guide is an independent educational resource
+      and currently receives no referral fees or commissions. It is not a
+      Westminster Place website and does not speak for Westminster Place.
+      Nothing is passed to them unless you tick the
       permission box on the tour form.</p>
     <p class="foot__fine">Questions or a correction? Write to
-      <a class="foot__link" href="mailto:evanstonseniorcareguide@gmail.com">evanstonseniorcareguide@gmail.com</a></p>
+      <a class="foot__link" href="mailto:evanstonseniorcareguide@gmail.com">evanstonseniorcareguide@gmail.com</a>
+      &middot; <a class="foot__link" href="/#about">Who made this guide</a></p>
     <p class="foot__fine">These guides are educational and are not medical,
       legal or financial advice. Confirm anything that matters with the agency,
       plan or provider directly. <a class="foot__link" href="/privacy.html">Privacy
@@ -16192,6 +16194,27 @@ FOOT = """  </div>
 </body>
 </html>
 """
+
+
+# Owner's disclosure rule of 7 Dec 2026 (ops/operator/disclosure-policy.md on
+# the loop branch). The footer is the same on every page: the guide's own
+# default line, then the sentence that this is not a Westminster Place
+# website (it also gives "them" in the consent sentence its meaning). The
+# footer does not state the author's employment: a page that offers or
+# describes Westminster Place says it there (the tour ask "where I work",
+# the note on the licensed-list page, the passages in the guides that name
+# it), and check-guides.js holds every such page to that. "Who made this
+# guide" in the footer leads to the section of the home page that says who
+# is behind the guide.
+def foot_disclosure(html):
+    """The footer disclosure stands once on every built page, unchanged."""
+    assert html.count(FOOT_DISCLOSURE) == 1, "footer disclosure not found"
+    return html
+
+
+FOOT_DISCLOSURE = ("Evanston Senior Care Guide is an independent educational resource\n"
+                   "      and currently receives no referral fees or commissions. It is not a\n"
+                   "      Westminster Place website and does not speak for Westminster Place.\n")
 
 
 def article_jsonld(g, canon):
@@ -16209,9 +16232,9 @@ def article_jsonld(g, canon):
             '    "@type": "Person",\n'
             '    "name": "Joseph Gonzales",\n'
             '    "url": %s,\n'
-            '    "description": "Independent developer of the Evanston Senior Care '
-            'Guide. Employed at Westminster Place; the guide is not an official '
-            'Westminster Place website and receives no referral fees."\n'
+            '    "description": "Creator of Evanston Senior Care Guide, an '
+            'independent educational resource for families near Evanston, '
+            'Illinois."\n'
             '  },\n'
             '  "publisher": { "@type": "Person", "name": "Joseph Gonzales" },\n'
             '  "about": { "@type": "Thing", "name": "Senior care in Evanston, Illinois" },\n'
@@ -17881,16 +17904,16 @@ def main():
         d = os.path.join(OUT, g["slug"])
         os.makedirs(d, exist_ok=True)
         p = os.path.join(d, "index.html")
-        io.open(p, "w", encoding="utf-8", newline="").write(build_guide(g))
+        io.open(p, "w", encoding="utf-8", newline="").write(foot_disclosure(build_guide(g)))
         print("  %-42s %6d bytes" % ("/guides/%s/" % g["slug"],
                                      os.path.getsize(p)))
     d = os.path.join("_dist", "sourcing")
     os.makedirs(d, exist_ok=True)
     p = os.path.join(d, "index.html")
-    io.open(p, "w", encoding="utf-8", newline="").write(build_sourcing())
+    io.open(p, "w", encoding="utf-8", newline="").write(foot_disclosure(build_sourcing()))
     print("  %-42s %6d bytes" % ("/sourcing/", os.path.getsize(p)))
     p = os.path.join(OUT, "index.html")
-    io.open(p, "w", encoding="utf-8", newline="").write(build_index())
+    io.open(p, "w", encoding="utf-8", newline="").write(foot_disclosure(build_index()))
     print("  %-42s %6d bytes" % ("/guides/", os.path.getsize(p)))
     io.open("_dist/sitemap.xml", "w", encoding="utf-8", newline="").write(build_sitemap())
     io.open("sitemap.xml", "w", encoding="utf-8", newline="").write(build_sitemap())

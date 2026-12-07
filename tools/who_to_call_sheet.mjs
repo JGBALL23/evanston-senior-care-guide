@@ -139,7 +139,7 @@ ${sections}
   <div class="l"><div>Sources (checked ${CHECKED}):</div><ol>${sources}</ol></div>
   <div class="r"><a class="site" href="${GUIDE_URL}">evanstonseniorcareguide.com</a><br>
   Free, sourced guides on senior care. The full version of this sheet, &ldquo;Who to call in Evanston,&rdquo; says what each office does, eligibility and the next step.<br><br>
-  Independently developed by an employee of Westminster Place in Evanston; not a Westminster Place publication; no referral fees. It ranks no community. Educational only, not legal or medical advice.<br>
+  Evanston Senior Care Guide is an independent educational resource; it currently receives no referral fees or commissions. Not a Westminster Place publication. It ranks no community. Educational only, not legal or medical advice.<br>
   <a class="tour" href="${TOUR_URI}">${esc(TOUR_LINE)}</a></div>
 </div>
 </body></html>`;

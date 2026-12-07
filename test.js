@@ -1687,8 +1687,15 @@ check("the one live consent is required on the server",
     /* Accuracy, not decoration: the structured data must carry the same
        employment disclosure the page does, and must not imply this is
        an official Westminster site or a medical provider. */
-    check("JSON-LD repeats the employment disclosure",
-      flat.indexOf("not an official Westminster Place website") !== -1);
+    /* 7 Dec 2026 (owner's disclosure rule): the author description in the
+       page data is the guide's own line, "Creator of Evanston Senior Care
+       Guide, an independent educational resource for families near
+       Evanston, Illinois."; the employment sentence stays in the page text
+       where Westminster Place is named. Pinned word for word. */
+    check("JSON-LD carries the guide's own author description",
+      flat.indexOf("Creator of Evanston Senior Care Guide, an independent educational resource for families near Evanston, Illinois.") !== -1);
+    check("JSON-LD does not present the guide as Westminster Place's",
+      flat.indexOf("official Westminster") === -1 && flat.indexOf("Employed at Westminster") === -1);
     check("JSON-LD claims no medical or provider type",
       flat.indexOf("MedicalBusiness") === -1 &&
       flat.indexOf("LocalBusiness") === -1 &&
