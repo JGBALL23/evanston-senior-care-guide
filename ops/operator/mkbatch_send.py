@@ -1,7 +1,6 @@
-# Builds one browser_batch (JSON) that sends the named emails from Gmail's own window with a throwing guard.
-# Use: python3 mkbatch_send.py <tabId> <tag,tag,...> [opened]   (items are read from /tmp/r1/round1.json)
 import json,sys
-items={it['tag']:it for it in json.load(open('/tmp/r1/round1.json'))}
+import os
+items={it['tag']:it for it in json.load(open(os.environ.get('ITEMS','/tmp/r1/round1.json')))}
 TAB=int(sys.argv[1]); tags=sys.argv[2].split(','); skip_nav_first = len(sys.argv)>3 and sys.argv[3]=='opened'
 def guard(it, nolink=False):
     exp={'to':it['to'].lower(),'subj':it['subject'],'len':len(it['body']),'tag':it['tag']}
@@ -29,5 +28,6 @@ for i,tag in enumerate(tags):
     acts.append({"name":"computer","input":{"action":"left_click","coordinate":[560,374],"tabId":TAB,"action_summary":"Sends the email "+tag+" to "+it['to']}})
     acts.append({"name":"computer","input":{"action":"wait","duration":7,"tabId":TAB}})
     acts.append({"name":"javascript_tool","input":{"action":"javascript_exec","tabId":TAB,"text":SENT}})
-json.dump(acts,open('/tmp/r1/batches/'+'_'.join(tags)+'.json','w'),ensure_ascii=False)
+bd=os.path.join(os.path.dirname(os.environ.get('ITEMS','/tmp/r1/round1.json')),'batches'); os.makedirs(bd,exist_ok=True)
+json.dump(acts,open(os.path.join(bd,'_'.join(tags)+'.json'),'w'),ensure_ascii=False)
 print(json.dumps(acts,ensure_ascii=False))
