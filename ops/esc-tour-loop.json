@@ -759,25 +759,6 @@
    "score": 3.0,
    "status": "ready",
    "found_utc": "2026-12-07T08:28Z"
-  },
-  {
-   "id": "ACQ-696",
-   "task": "Add one evidence-backed topic to DEMAND.md ## Open on drafts for the 6 AM drafts routine: does Medicare pay for palliative care for our parent (what Part A and Part B cover, how it differs from hospice, what a Medicare Advantage plan may add), and how a family near Evanston asks for it",
-   "workstream": "demand",
-   "lane": "demand",
-   "source": "plan",
-   "key": "demand:palliative-care-medicare-parent",
-   "evidence": "Google suggestions read 7 Dec 2026 for 'palliative care medicare': 'palliative care medicare coverage', 'palliative care medicare advantage', 'palliative care medicare guidelines', 'palliative care medicare benefits', 'palliative care medicare part b', 'palliative care medicare part a', 'palliative care criteria medicare' (10 suggestions). Search Console (Make read of 2 Dec 2026): Medicare coverage queries bring most of the site's impressions (does-medicare-pay-for-senior-care 1,239). No guide on main or drafts is about palliative care: main build-guides.py mentions 'palliative' once, inside medicare-hospice-benefit-explained; DEMAND.md Open and Done do not list it.",
-   "expected_tour_acquisition_value": "Search impressions and clicks from families of a seriously ill parent, the stage when a care setting is being decided; the drafts routine writes it at no build cost to this session.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 1,
-   "priority": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "topic line committed under DEMAND.md ## Open on drafts before 10:45 UTC, with evidence type, venue kind and date and the closest existing guide",
-   "score": 9.0,
-   "status": "ready",
-   "found_utc": "2026-12-07T08:28Z"
   }
  ],
  "completed": [
@@ -18541,6 +18522,35 @@
    },
    "lesson": "Only 1 of the free listing routes checked accepted an outside resource; listing forms are a thin channel here, so measure ls-1205a before collecting more.",
    "done_utc": "2026-12-07T06:42Z"
+  },
+  {
+   "id": "ACQ-696",
+   "task": "Add one evidence-backed topic to DEMAND.md ## Open on drafts for the 6 AM drafts routine: does Medicare pay for palliative care for our parent (what Part A and Part B cover, how it differs from hospice, what a Medicare Advantage plan may add), and how a family near Evanston asks for it",
+   "workstream": "demand",
+   "lane": "demand",
+   "source": "plan",
+   "key": "demand:palliative-care-medicare-parent",
+   "evidence": "Google suggestions read 7 Dec 2026 for 'palliative care medicare': 'palliative care medicare coverage', 'palliative care medicare advantage', 'palliative care medicare guidelines', 'palliative care medicare benefits', 'palliative care medicare part b', 'palliative care medicare part a', 'palliative care criteria medicare' (10 suggestions). Search Console (Make read of 2 Dec 2026): Medicare coverage queries bring most of the site's impressions (does-medicare-pay-for-senior-care 1,239). No guide on main or drafts is about palliative care: main build-guides.py mentions 'palliative' once, inside medicare-hospice-benefit-explained; DEMAND.md Open and Done do not list it.",
+   "expected_tour_acquisition_value": "Search impressions and clicks from families of a seriously ill parent, the stage when a care setting is being decided; the drafts routine writes it at no build cost to this session.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "topic line committed under DEMAND.md ## Open on drafts before 10:45 UTC, with evidence type, venue kind and date and the closest existing guide",
+   "score": 9.0,
+   "status": "done",
+   "found_utc": "2026-12-07T08:28Z",
+   "result": "Added one topic under DEMAND.md ## Open on drafts (0b8671b, pushed 7 Dec 2026 08:28 UTC, before the 10:45 UTC routine window): does Medicare pay for palliative care for a seriously ill parent, how it differs from hospice, what Medicare Advantage may add, and how a family near Evanston asks for it. Evidence: search autocomplete 7 Dec 2026 (10 suggestions for 'palliative care medicare'). Closest guide: medicare-hospice-benefit-explained. Open list now holds 1 topic; the 6 AM Chicago drafts routine writes it today.",
+   "deliverable": {
+    "type": "demand_topic",
+    "ref": "drafts 0b8671b"
+   },
+   "sources": [
+    "https://suggestqueries.google.com (palliative care medicare, 7 Dec 2026)"
+   ],
+   "done_utc": "2026-12-07T08:28Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -18551,7 +18561,7 @@
   "picked": "none",
   "why": "Worked: idle start 31 min after the last idle close, nothing due; inspection rota current (tour requests and replies checked 06:12Z), Make GSC read of 2 Dec already recorded; stopped: no-worthwhile-work; resume: 08:29Z demand-questions sweep"
  },
- "last_verified_action": "ACQ-622 done 2026-12-07T06:42Z: Event met: the one listing form left after the 5 Dec route check (2-1-1 Metro Chicago Resource Listing Application, proposal ops/proposals/listing-211-metro-ch…",
+ "last_verified_action": "ACQ-696 done 2026-12-07T08:28Z: Added one topic under DEMAND.md ## Open on drafts (0b8671b, pushed 7 Dec 2026 08:28 UTC, before the 10:45 UTC routine window): does Medicare pay for palliative…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -19529,7 +19539,11 @@
   "lock": {
    "holder": "cse_014eaiSdr7um6kVjPKiAtE3A",
    "utc": "2026-12-07T08:28Z",
-   "since_utc": "2026-12-07T08:27Z"
+   "since_utc": "2026-12-07T08:27Z",
+   "productive_min": 1,
+   "deliverables": [
+    "demand_topic:drafts 0b8671b"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-07T02:17Z"
