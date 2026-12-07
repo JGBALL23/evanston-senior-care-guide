@@ -18733,10 +18733,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-07T10:43Z",
+  "utc": "2026-12-07T11:12Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
   "picked": "none",
-  "why": "Worked: I01 inspection of the 37 outside links #214 and #219 added (35 real links clean, 2 font hints); stopped: no-worthwhile-work; resume: monitor 14:17Z"
+  "why": "Worked: idle start 30 min after the last session, nothing due, no new evidence; stopped: no-worthwhile-work; resume: monitor 14:17Z"
  },
  "last_verified_action": "ACQ-700 done 2026-12-07T10:32Z: Fourth pool pass, 7 Dec 2026, four research agents. 109 new rows in ops/research/pool-2026-12.csv (324 in all), each with registry, route and a fact read today…",
  "last_stop": {
@@ -19714,14 +19714,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdEZzjknLhESiTyhyL",
-   "utc": "2026-12-07T11:12Z",
-   "since_utc": "2026-12-07T11:12Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-07T02:17Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdEZzjknLhESiTyhyL",
+    "start_utc": "2026-12-07T11:12Z",
+    "end_utc": "2026-12-07T11:12Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: idle start 30 min after the last session, nothing due, no new evidence; stopped: no-worthwhile-work; resume: monitor 14:17Z",
+    "done": 0,
+    "changed": 0,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 155,
+    "next_due_utc": "2026-12-07T14:17Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.3,
+    "budget_used_hours_7d": 8.1,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready: none; plan not due (cooldown ends 17:55Z); sweeps none due (competitor-gaps, freshness 17:44Z); backlog discovery resting until 8 Dec 01:52Z; frontier 0 open; projects none due (next 15:00Z); project discovery not due; package 20261207 cut and #214 merged 09:49Z, publish run 12:27Z; monitor not due (next 14:17Z); payload GSC read 2026-12-02T20:11Z already recorded; open PRs unchanged since last session (#220 for the 8 Dec package); daily floor met per sessions of 10:12Z and 10:42Z; drafts push window closed 10:45-13:15Z; repeating inspections now would be blind polling",
+    "resume_when": "monitor 14:17Z; ACQ-603 and project step 15:00Z; sweeps 17:44Z; planner 17:55Z; a new Search Console read or a reply/tour request",
+    "sweep_due_left": [],
+    "sessions_24h": 32,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSc2kKUboq1W7AoWrs7",
     "start_utc": "2026-12-07T10:42Z",
@@ -23921,71 +23970,10 @@
      "learn: open questions until 6 are open (0 now), then study and apply"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSd1TDdDTmoGaxNTKFB",
-    "start_utc": "2026-12-04T19:34Z",
-    "end_utc": "2026-12-04T19:42Z",
-    "launch": "completion of cse_014eaiScTLRi5nHMUKXiURaY",
-    "outcome": "Worked: publish lane planned +0; 6 study questions F900-F905 (2 watch, 1 watch with new referrer class D-stephen-ministry, 3 drop, +0 tasks); stopped: no-worthwhile-work; resume: backlog discovery 23:31Z, package cut 05:00Z",
-    "done": 0,
-    "changed": 3,
-    "tasks": "none",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-04T23:31Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 15.0,
-    "budget_used_hours_7d": 19.3,
-    "productive_min": 9,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "plan: publish +0 (43 publish-ready packets: 41 on main, low-vision guide in batch #187 open and clean, planner PDF live via #174); other lanes cooling (build 5 Dec 06:17Z, demand 08:26Z with 3 topics open, search 09:18Z, technical 17:38Z, conversion 6 Dec, distribution 06:44Z, partnerships 05:44Z); sweep none due; fallback resting to 23:31Z; projects and project discovery none due; inspection rota all inside interval (newest 4 Dec); monitor next 03:00Z; package cut done today. Studies: F900 HLAA North Shore drop (hearing-only lists, host NSSC on roster); F901 MS Society watch (script-rendered pages unreadable); F902 Stephen Ministry watch (training covers long-term care and community resour…",
-    "resume_when": "backlog discovery 2026-12-04T23:31Z; monitor 2026-12-05T03:00Z; package cut 2026-12-05T05:00Z; ready_stock_hold lift (below 15 ready or 11 Dec) reopens D-stephen-ministry; a reply, tour request, merge of #187 or new Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 71,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 6,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f905",
-      "frontier-f904",
-      "frontier-f903",
-      "frontier-f902",
-      "frontier-f901",
-      "frontier-f900"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "learn: open questions until 6 are open (0 now), then study and apply"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-07T10:43Z",
+   "written_utc": "2026-12-07T11:12Z",
    "eligible_now": 0,
    "next_due": [
     {
