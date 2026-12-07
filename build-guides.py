@@ -11277,8 +11277,8 @@ GUIDES = [
         "reviewed": "2026-12-07",
         "title": "Elderly Parent Keeps Getting Scammed? What to Do in Illinois",
         "h1": "Our elderly parent keeps getting scammed: what do we do in Illinois?",
-        "desc": ("Where to report a scam against a parent in Illinois: police, the "
-                 "Attorney General, the FTC, Medicare. When Adult Protective Services "
+        "desc": ("Where to report a scam against a parent in Illinois: police, "
+                 "Attorney General, FTC, Medicare. When Adult Protective Services "
                  "can step in, and when it cannot."),
         "intent": "elderly parent keeps getting scammed what to do Illinois report scam",
         "answer": ("<strong>Who you report to depends on who took the money.</strong> "
