@@ -123,3 +123,17 @@ Reopened: the Home Care Ombudsman sentence says "a Home and Community Based Serv
 Reader: agent in cse_014eaiSeTe6QMY5Ng3HsNVEf
 
 Corrections applied: drafts 3173bcd, 2026-12-07, cse_014eaiSeTe6QMY5Ng3HsNVEf (four HCBS waivers named)
+
+## Reader check 2026-12-07
+
+Commit 3173bcd, branch drafts, read in /tmp/reader-illinois-who-to-call (nothing changed, committed or pushed). Only one sentence changed (diff 2a91cf3..3173bcd: the Home Care Ombudsman sentence in build-guides.py and its _dist page). quotecheck: 7 quotations, 7 FOUND, 0 NEAR MATCH, 0 NOT FOUND; 1 short term found; 14 cited pages, 0 unreadable. I fetched the cited Home Care Ombudsman page myself on 7 Dec 2026 (https://ilaging.illinois.gov/programs/ltcombudsman/the-home-care-ombudsman-program.html, 200). Internal link /guides/illinois-care-facility-complaint/ resolves on origin/main (_dist).
+
+- "For a parent living at home, the Department's Home Care Ombudsman Program serves older people and adults with disabilities who are enrolled in a Dual Eligible Special Needs Plan and receive services from a managed care organization, or who receive services from one of the four Home and Community Based Services waiver programs its page names (for Persons who are Elderly, Persons with Disabilities, Persons with Brain Injury, and Persons with HIV or AIDS); its page does not offer it for home care paid privately." / IDoA Home Care Ombudsman Program, "How the Home Care Ombudsman Program Works": "Home Care Ombudsmen are located throughout the state of Illinois and work to protect the rights of older persons and adults with disabilities living in the community who: Are enrolled in the Dual Eligible Special Needs Plans (D-SNPs) and receive services from a managed care organization (MCO) Receive services from one of the following Home and Community Based Services (HCBS) Waiver Programs: Persons who are Elderly Persons with Disabilities Persons with Brain Injury Person with HIV or AIDS" / same scope (payer: D-SNP with MCO services, or one of the four named HCBS waivers; place: Illinois, living in the community; private pay excluded as the page offers nothing for it). The four waivers are named unquoted; "Persons with HIV or AIDS" paraphrases the page's "Person with HIV or AIDS" outside quotation marks, which is acceptable. The earlier reopen point is resolved.
+
+Quotations checked: 0 (in the changed sentence). Claims scope-checked: 1. Scope defects: 0. Corrections required: 0.
+
+Reader: agent in cse_014eaiSeTe6QMY5Ng3HsNVEf
+
+Corrections verified
+Reader: agent in cse_014eaiSeTe6QMY5Ng3HsNVEf
+Corrections verified: 2026-12-07, agent in cse_014eaiSeTe6QMY5Ng3HsNVEf (drafts 3173bcd)

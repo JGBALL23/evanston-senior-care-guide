@@ -736,21 +736,6 @@
    "found_utc": "2026-12-07T17:58Z",
    "not_before_utc": "2026-12-08T15:00Z",
    "not_before": "PR #227 merged and live"
-  },
-  {
-   "id": "ACQ-742",
-   "task": "Verify the corrections to illinois-who-to-call",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:illinois-who-to-call:3173bcd",
-   "priority": 1,
-   "evidence": "drafts 3173bcd (ACQ-741)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-07T21:48Z"
   }
  ],
  "completed": [
@@ -19823,6 +19808,31 @@
    },
    "done_utc": "2026-12-07T21:48Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-742",
+   "task": "Verify the corrections to illinois-who-to-call",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:illinois-who-to-call:3173bcd",
+   "priority": 1,
+   "evidence": "drafts 3173bcd (ACQ-741)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-07T21:48Z",
+   "result": "Reader agent checked drafts 3173bcd: the Home Care Ombudsman sentence now names the four HCBS waivers its page lists; same scope; quotecheck 7/7, 14 pages readable. Corrections verified. illinois-who-to-call (packet verdict publish-ready, additions and fixes verified) is ready for the next publish batch; the port should add the link to /guides/evanston-who-to-call/ (R10).",
+   "verdicts": {
+    "illinois-who-to-call": "corrections verified"
+   },
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/illinois-who-to-call.md"
+   },
+   "done_utc": "2026-12-07T21:49Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -19833,7 +19843,7 @@
   "picked": "none",
   "why": "Worked: inspected the 59 partner emails sent 7 Dec (0 redirect links, sender right), tour requests 0; MOW NEI re-route hit the same departed-staff mailbox; stopped: no-worthwhile-work; resume: SC6 21:40Z"
  },
- "last_verified_action": "ACQ-741 done 2026-12-07T21:48Z: Named the four HCBS waiver programs the Home Care Ombudsman page lists, in the reader's corrected wording, on drafts 3173bcd. Checks: test.js 669/669, check-gu…",
+ "last_verified_action": "ACQ-742 done 2026-12-07T21:49Z: Reader agent checked drafts 3173bcd: the Home Care Ombudsman sentence now names the four HCBS waivers its page lists; same scope; quotecheck 7/7, 14 pages read…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -20819,9 +20829,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeTe6QMY5Ng3HsNVEf",
-   "utc": "2026-12-07T21:48Z",
+   "utc": "2026-12-07T21:49Z",
    "since_utc": "2026-12-07T21:12Z",
-   "productive_min": 35,
+   "productive_min": 37,
    "deliverables": [
     "email_draft:ops/proposals/resource-page-offices-2026-12.md",
     "guide:drafts ec4283d",
@@ -20831,7 +20841,8 @@
     "verification:ops/reviews/illinois-who-to-call.md",
     "correction:drafts 2a91cf3",
     "verification:ops/reviews/illinois-who-to-call.md",
-    "correction:drafts 3173bcd"
+    "correction:drafts 3173bcd",
+    "verification:ops/reviews/illinois-who-to-call.md"
    ]
   },
   "monitor": {
