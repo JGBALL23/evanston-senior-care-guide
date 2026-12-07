@@ -129,6 +129,13 @@ const OWN_SERVICE_SOURCES = {
   // Legal Aid Chicago: whom it serves and what it handles, never a statement
   // of law.
   "illinois-advance-directive-power-of-attorney": ["legalaidchicago.org/"],
+  // Northwestern's Mesulam Institute (Feinberg School of Medicine): its own
+  // support groups for family members and care partners (what they are, what
+  // they cost, how to join), never a medical or research statement. Opened
+  // 2026-12-07 by the supervising session under the owner's standing yes of
+  // 2 Dec 2026 to no-cost work for the business, answering the worker's host
+  // question on ACQ-438; the pages were fetched and read first.
+  "dementia-evaluation-parent-illinois": ["brain.northwestern.edu/care-and-support/"],
 };
 function isOwnServiceSource(slug, href) {
   const m = /^https?:\/\/([^/"?#]+)(\/[^"?#]*)?/.exec(String(href).replace(/^href="/, ""));
@@ -779,6 +786,11 @@ check("gate: an own-service page passes on its own guide and path only",
   !isOwnServiceSource("pay-for-memory-care-illinois", "https://example.com/help-support/alz.org/") &&
   !isOwnServiceSource("evanston-who-to-call", "https://www.ageoptions.org/") &&
   !isOwnServiceSource("constructor", "https://www.alz.org/help-support/x") &&
+  isOwnServiceSource("dementia-evaluation-parent-illinois", "https://www.brain.northwestern.edu/care-and-support/support-groups.html") &&
+  !isOwnServiceSource("dementia-evaluation-parent-illinois", "https://www.brain.northwestern.edu/research/") &&
+  !isOwnServiceSource("dementia-evaluation-parent-illinois", "https://www.northwestern.edu/care-and-support/") &&
+  !isOwnServiceSource("pay-for-memory-care-illinois", "https://www.brain.northwestern.edu/care-and-support/support-groups.html") &&
+  !isPrimarySource("https://www.brain.northwestern.edu/care-and-support/support-groups.html") &&
   !isPrimarySource("https://www.alz.org/help-support/resources/helpline") &&
   !isPrimarySource("https://www.ageoptions.org/") && !isPrimarySource("https://legalaidchicago.org/"));
 check("gate: every own-service entry names a guide that exists",
