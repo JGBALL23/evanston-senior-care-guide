@@ -740,24 +740,6 @@
    "found_utc": "2026-12-07T13:45Z",
    "note": "7 Dec 2026 (cse_014eaiSf3TZi5X7iD5bX4LuT): blocked by owner decision D-009 (6 Nov: title and H1 of independent-living-evanston unchanged), pinned by check-guides.js 'IL guide: title unchanged (D-009)'. Re-pinning a test is allowed only for a sourced correction or figure refresh, so the title change needs a yes. Decision for the next package: 'Retitle the independent living guide to Independent Living in Evanston, IL (it already sits at position 5.0 for that search)? A yes lifts D-009 and re-pins that one test.' A description-only change would not raise impressions, so nothing was built. Tried: git log and check-guides.js on main 7 Dec; stopped by: D-009 pin.",
    "waiting_for": "a yes or no on lifting D-009 for the independent living guide title (supervising session answers per OWNER'S WORD addendum)"
-  },
-  {
-   "id": "ACQ-714",
-   "task": "TOUR CHECKLIST: ONE MORE QUESTION A FAMILY SUGGESTED. Under the owner's question post in a North Shore town group (test E2), a third member answered on 7 Dec: two places they dealt with announced a January price increase just before Thanksgiving, which left no time to look elsewhere; their advice is to ask about price increases. The public reply under the post says this is being added. Add ONE question, in our own words, to the collapsed row of questions families suggested in the homepage #tour section (the row PR #213 made; it then holds six, so its label changes from five), as a review pull request against main under the live-page limits: 'When are price increases announced, and when do they take effect? Ask how many days of written notice the contract promises.' If the Illinois Assisted Living and Shared Housing Act or its rules set a notice period for fee changes, cite the section from ilga.gov and say the number; if you cannot find one in the statute or the rule this session, write the question without a number and do not state one. No name, no town, no quotation of the comment, nothing about any community. Change nothing else on the page; keep the tour form, its consent and privacy text untouched.",
-   "workstream": "conversion",
-   "lane": "conversion",
-   "source": "supervisor",
-   "key": "tour-checklist-sixth-family-question-2026-12-07",
-   "priority": 2,
-   "evidence": "7 Dec 2026 15:00Z, read by the supervising session on the post itself: 3 likes and 3 answers from members at +23.5 h (every link post before the test had 0 and 0); the third answer came about 41 minutes before the reading. The first five questions went live at 12:30Z on 7 Dec (#214).",
-   "expected_tour_acquisition_value": "The checklist is the page the tour button sits on. A promise made in public to members who answered is kept within a day, which is what made them answer; the thread is the only Facebook post of 19 that drew replies, and its readers are families who have just been through a move.",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (review PR); the supervising session merges with the next package",
-   "done_when": "A review PR against main adds the one question to the families' row of the #tour section, suites pass, and the PR number is in the result.",
-   "status": "ready",
-   "found_utc": "2026-12-07T14:59Z"
   }
  ],
  "completed": [
@@ -19049,6 +19031,32 @@
    },
    "done_utc": "2026-12-07T14:45Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-714",
+   "task": "TOUR CHECKLIST: ONE MORE QUESTION A FAMILY SUGGESTED. Under the owner's question post in a North Shore town group (test E2), a third member answered on 7 Dec: two places they dealt with announced a January price increase just before Thanksgiving, which left no time to look elsewhere; their advice is to ask about price increases. The public reply under the post says this is being added. Add ONE question, in our own words, to the collapsed row of questions families suggested in the homepage #tour section (the row PR #213 made; it then holds six, so its label changes from five), as a review pull request against main under the live-page limits: 'When are price increases announced, and when do they take effect? Ask how many days of written notice the contract promises.' If the Illinois Assisted Living and Shared Housing Act or its rules set a notice period for fee changes, cite the section from ilga.gov and say the number; if you cannot find one in the statute or the rule this session, write the question without a number and do not state one. No name, no town, no quotation of the comment, nothing about any community. Change nothing else on the page; keep the tour form, its consent and privacy text untouched.",
+   "workstream": "conversion",
+   "lane": "conversion",
+   "source": "supervisor",
+   "key": "tour-checklist-sixth-family-question-2026-12-07",
+   "priority": 2,
+   "evidence": "7 Dec 2026 15:00Z, read by the supervising session on the post itself: 3 likes and 3 answers from members at +23.5 h (every link post before the test had 0 and 0); the third answer came about 41 minutes before the reading. The first five questions went live at 12:30Z on 7 Dec (#214).",
+   "expected_tour_acquisition_value": "The checklist is the page the tour button sits on. A promise made in public to members who answered is kept within a day, which is what made them answer; the thread is the only Facebook post of 19 that drew replies, and its readers are families who have just been through a move.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (review PR); the supervising session merges with the next package",
+   "done_when": "A review PR against main adds the one question to the families' row of the #tour section, suites pass, and the PR number is in the result.",
+   "status": "done",
+   "found_utc": "2026-12-07T14:59Z",
+   "result": "Review PR #223 (branch claude/tour-checklist-price-increase, commit on main f5ab9a3) adds one question to the homepage #tour families' row: 'When are price increases announced, and when do they take effect? Ask how many days of written notice the contract promises.' Label now 'Six more that families suggested'. No notice period stated: ilga.gov unreadable this session (WebFetch 503 on 210 ILCS 9/90, curl TLS failure). Only index.html and _dist/index.html change; tour form, consent, privacy and tracking untouched. All suites pass (test.js 768/768, check-guides 6155, paying_nav 379/379, direct_inquiry 29/29, every tools/test_*). Note in the PR: the main list already asks about rate-increase notice; the new line adds timing and the contract's written promise. Number it should move: tour-form views from #tour readers; value today: keeps a public promise made to the only Facebook thread with replies.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#223"
+   },
+   "lesson": "ilga.gov remains unreadable from the cloud (503/TLS); fee-notice rules for assisted living need another official source (IDPH rule text) if a number is ever wanted.",
+   "done_utc": "2026-12-07T15:02Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -19059,7 +19067,7 @@
   "picked": "ACQ-713 done",
   "why": "Worked: ACQ-713 done, seven held round-3 emails rewritten (Cummings fact flagged for a page check, 403 here); guard passes all 14; stopped: no-worthwhile-work; resume: project steps 15:00Z"
  },
- "last_verified_action": "ACQ-713 done 2026-12-07T14:45Z: Rewrote all seven held first contacts of round 3. Six from the organisation's own page read this session: em-1207b Cove (home page, Who We Work With: retirees …",
+ "last_verified_action": "ACQ-714 done 2026-12-07T15:02Z: Review PR #223 (branch claude/tour-checklist-price-increase, commit on main f5ab9a3) adds one question to the homepage #tour families' row: 'When are price inc…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -20036,13 +20044,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc8yNmDx5KxPsXAag8",
-   "utc": "2026-12-07T15:00Z",
+   "utc": "2026-12-07T15:02Z",
    "since_utc": "2026-12-07T14:57Z",
-   "productive_min": 0,
+   "productive_min": 3,
    "deliverables": [
     "project:PJ08 build",
     "project:PJ07 measure",
-    "project:PJ09 build"
+    "project:PJ09 build",
+    "pr:#223"
    ]
   },
   "monitor": {
@@ -24499,8 +24508,10 @@
     "outcome": "tour-form views and tour requests",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [],
-    "owner_open": 0,
+    "open_prs": [
+     223
+    ],
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-09T06:44Z",
     "last_planned_utc": "2026-12-06T06:44Z",
     "last_plan_result": "6 Dec 2026: cloud.json scoreboard 28 Nov-5 Dec: 17 genuine visitors in 8 days (Facebook 12, other 4, search 1); tour-path steps: 1 checklist open, 1 assessment start, 1 tour-form view, 0 tour requests. No step is near the 30-visitor threshold for a conversion change; no tracking defect found in the…"
