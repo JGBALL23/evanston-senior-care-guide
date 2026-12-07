@@ -11210,10 +11210,16 @@ GUIDES = [
                 "facilitated by the institute&rsquo;s social work staff and that "
                 "&ldquo;There is no fee to participate.&rdquo; A family member who "
                 "has not been before contacts the staff member the page lists for "
-                "that group &ldquo;for a brief telephone screening.&rdquo; The page "
-                "gives each group&rsquo;s monthly day and time. It does not say "
-                "whether your parent has to be a patient there. Both pages are "
-                "listed in the sources below.</p>",
+                "that group &ldquo;for a brief telephone screening.&rdquo; It says "
+                "&ldquo;New care partners are always welcome to join the "
+                "group.&rdquo; Each group meets on one Monday a month, from 4:30 to "
+                "6 p.m. Central time; the page gives which Monday for each. It does "
+                "not say whether your parent has to be a patient there. If your "
+                "parent&rsquo;s dementia began at 65 or later and is not PPA or FTD, "
+                "none of the three groups is meant for your family; the provider "
+                "visit described above and the Area Agency on Aging below can "
+                "point you to other support groups. Both pages are listed in the sources "
+                "below.</p>",
                 "<p><strong>Where your parent lives.</strong> A diagnosis does not "
                 "by itself mean a move. If daily life at home is getting harder, "
                 '<a href="/guides/levels-of-senior-care-explained/">the levels of '
