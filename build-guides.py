@@ -1234,11 +1234,16 @@ GUIDES = [
                "you are pricing. The same parent can be quoted wildly different "
                "monthly figures depending on the level of care a community "
                "assesses them into."),
-        "title": "What Assisted Living Actually Costs in Evanston and Illinois",
+        # 2026-12-07 (ESCG worker ACQ-706, from ACQ-703): title and description
+        # in the words of the one local query with impressions, "assisted living
+        # cost evanston il" (Make's Search Console read of 2 Dec: 14 impressions,
+        # position 74.2; this page 3 impressions, position 54.0). H1 and body
+        # unchanged; the description restates the page's own answer.
+        "title": "Assisted Living Cost in Evanston, IL and Across Illinois",
         "h1": "What assisted living actually costs in Evanston and Illinois",
-        "desc": ("Illinois assisted living runs a median of " + F["al_median"] +
-                 " a month. Here is what that figure includes, what it leaves out, "
-                 "and the costs that appear after you move in."),
+        "desc": ("Assisted living cost in Evanston, IL: the Illinois median is " +
+                 F["al_median"] + " a month, why CareScout publishes no Evanston "
+                 "median, and the costs that come after move-in."),
         "intent": "cost research",
         "answer": ("The median cost of assisted living in Illinois is <strong>" +
                    F["al_median"] + " a month</strong>, according to the CareScout 2025 "
