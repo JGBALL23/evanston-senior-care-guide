@@ -67,8 +67,12 @@ check("every figure, day count and date is on a linked guide page",
 check("the survey is named", "CareScout 2025 Cost of Care Survey" in flat and "CareScout 2025 Cost of Care Survey" in pages)
 
 check("the tour line is the checklist's own sentence", LINE in flat)
-check("the disclosure names the employment and no referral fees",
-      "Independently developed by an employee of Westminster Place in Evanston" in flat and "no referral fees" in flat)
+# 7 Dec 2026 (owner's disclosure rule, ops/operator/disclosure-policy.md on the
+# loop branch): the footer opens with the guide's own default line; the
+# employment sentence stays at the tour line ("where the author works").
+check("the disclosure is the guide's own line, and the tour line names the employment",
+      "Evanston Senior Care Guide is an independent educational resource; it currently receives no referral fees or commissions. Not a Westminster Place publication." in flat
+      and "where the author works" in LINE and "no referral fees" in flat)
 check("the tour line comes after the disclosure", flat.find(LINE) > flat.find("no referral fees") > 0)
 check("it ranks no community", "ranks no community" in flat)
 check("it says when it was checked", re.search(r"checked against the guides on \d{1,2} \w+ 20\d\d", flat) is not None)

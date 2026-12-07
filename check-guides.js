@@ -817,15 +817,39 @@ check("the live CareScout host is cited",
   check("banned claim absent: " + b, lc(all + indexPage).indexOf(b) === -1);
 });
 SLUGS.forEach((s) => {
+  /* 7 Dec 2026 (owner's disclosure rule, ops/operator/disclosure-policy.md on
+     the loop branch): the footer's first sentences became the guide's own
+     default line plus "It is not a Westminster Place website and does not
+     speak for Westminster Place."; the employment sentence now stands in the
+     tour ask ("where I work"), in the licensed-list note, or in the footer
+     itself on a page that has neither. Both checks pin the new words. */
   check("employment disclosure: " + s,
-    /(by an employee of|works? at) westminster place/i.test(flat(page[s])));
+    /(i work at westminster place|westminster place in evanston, where i work|author of this guide works at westminster place)/i.test(flat(page[s])));
   check("not-official disclosure: " + s,
-    lc(page[s]).indexOf("not an official westminster place website") !== -1);
+    flat(lc(page[s])).indexOf("it is not a westminster place website and does not speak for westminster place") !== -1);
   check("no-referral-fees disclosure: " + s,
     lc(page[s]).indexOf("no referral fees") !== -1);
   check("advice disclaimer: " + s,
     lc(page[s]).indexOf("not medical, legal or financial advice") !== -1);
 });
+/* 7 Dec 2026 (owner's disclosure rule, added with the footer change): the
+   employment sentence stays wherever a Westminster Place tour is offered.
+   Every built page with a link to the tour request (the homepage form,
+   ?tour=form or #plan-visit) must say "where I work" or "I work at
+   Westminster Place" on the same page; the licensed-list page may say it in
+   its note ("the author of this guide works at Westminster Place"). */
+(function tourPagesCarryEmployment() {
+  const walk = (d) => fs.readdirSync(d, { withFileTypes: true }).flatMap((e) =>
+    e.isDirectory() ? walk(path.join(d, e.name)) : (e.name.endsWith(".html") ? [path.join(d, e.name)] : []));
+  const tourLink = /href="[^"]*(tour=form|#plan-visit)/;
+  const said = /where I work|I work at Westminster Place|author of this guide works at Westminster Place/;
+  const pages = walk(DIST).filter((f) => tourLink.test(read(f)));
+  check("tour-link pages found to check", pages.length >= 3, String(pages.length));
+  pages.forEach((f) => {
+    check("tour link with the employment sentence: " + path.relative(DIST, f),
+      said.test(flat(read(f))));
+  });
+})();
 check("the inspection guide tells families to check Westminster too",
   lc(page["check-illinois-inspection-records"]).indexOf("westminster place up too") !== -1);
 

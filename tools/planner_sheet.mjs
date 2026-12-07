@@ -108,7 +108,7 @@ b { font-weight: 600; color: #12324a; }
 <div class="foot">
   <div class="l"><a class="site" href="${guide("assisted-living-cost-illinois")}">evanstonseniorcareguide.com</a><br>
   Free, sourced guides on senior care for families in Evanston and Illinois. Each guide names its sources and the date they were checked.</div>
-  <div class="r">Independently developed by an employee of Westminster Place in Evanston; not a Westminster Place publication; no referral fees. It ranks no community. Educational only, not legal, financial or medical advice.<br>
+  <div class="r">Evanston Senior Care Guide is an independent educational resource; it currently receives no referral fees or commissions. Not a Westminster Place publication. It ranks no community. Educational only, not legal, financial or medical advice.<br>
   <a class="tour" href="${TOUR_URI}">${esc(TOUR_LINE)}</a></div>
 </div>
 </body></html>`;

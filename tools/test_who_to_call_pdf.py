@@ -70,8 +70,12 @@ check("site links are only the tagged guide and the tour request", own == {GUIDE
 check("the tour request carries no tag", "ref=" not in TOUR_URI and "utm_" not in TOUR_URI)
 
 check("the tour line is the checklist's own sentence", LINE in flat)
-check("the disclosure names the employment and no referral fees",
-      "Independently developed by an employee of Westminster Place in Evanston" in flat and "no referral fees" in flat)
+# 7 Dec 2026 (owner's disclosure rule, ops/operator/disclosure-policy.md on the
+# loop branch): the footer opens with the guide's own default line; the
+# employment sentence stays at the tour line ("where the author works").
+check("the disclosure is the guide's own line, and the tour line names the employment",
+      "Evanston Senior Care Guide is an independent educational resource; it currently receives no referral fees or commissions. Not a Westminster Place publication." in flat
+      and "where the author works" in LINE and "no referral fees" in flat)
 check("the tour line comes after the disclosure", flat.find(LINE) > flat.find("no referral fees") > 0)
 check("it says when the numbers were checked", re.search(r"checked \d{1,2} \w+ 20\d\d", flat) is not None)
 check("the guide page offers the PDF", 'href="/downloads/evanston-who-to-call.pdf"' in guide)
