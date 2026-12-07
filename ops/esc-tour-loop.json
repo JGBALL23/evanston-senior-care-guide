@@ -19983,10 +19983,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-07T22:43Z",
+  "utc": "2026-12-07T23:14Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
   "picked": "none",
-  "why": "Worked: inspected #228/#229 before going live (0 new outside links, consent text unchanged), 0 tour requests, no new replies; stopped: no-worthwhile-work; resume: channel-yield sweep 23:57Z"
+  "why": "Worked: new reply from a person (4th Ward office, em-1207u, 23:11Z) recorded and a reply draft prepared for the operator; 0 tour requests; stopped: no-worthwhile-work; resume: channel-yield sweep 23:27Z"
  },
  "last_verified_action": "ACQ-746 done 2026-12-07T22:28Z: Done 7 Dec 2026. (1) Opt-out line 'P.S. If you would rather I not write again, reply no.' added last, after the two-line signature, in all 19 named texts (em-1…",
  "last_stop": {
@@ -20973,14 +20973,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSaT5k8ovfPSpigtBZ7",
-   "utc": "2026-12-07T23:13Z",
-   "since_utc": "2026-12-07T23:12Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-07T13:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSaT5k8ovfPSpigtBZ7",
+    "start_utc": "2026-12-07T23:12Z",
+    "end_utc": "2026-12-07T23:14Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: new reply from a person (4th Ward office, em-1207u, 23:11Z) recorded and a reply draft prepared for the operator; 0 tour requests; stopped: no-worthwhile-work; resume: channel-yield sweep 23:27Z",
+    "done": 0,
+    "changed": 2,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-07T23:57Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.8,
+    "budget_used_hours_7d": 8.4,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready 0; payload GSC read 2026-12-02T20:11Z already recorded; monitor not due (13:58Z, next 01:58Z); plan not due (cooldown to 05:27Z); sweeps none due (channel-yield 23:57Z, grace from 23:27Z); backlog fallback resting to 8 Dec 01:52Z; frontier 0 open, not due; projects and project discovery not due; package cut done today (next 05:00Z); INSPECT I07: 0 tour requests, one new reply from a person (4th Ward office) recorded by hash, org_replies total reconciled to 4, reply draft em-1208r in the thread (step 8a, not sent); #228 live check waits for the 23:27Z publish run",
+    "resume_when": "channel-yield sweep 2026-12-07T23:27Z (due 23:57Z); #228 live check after the 23:27Z publish run; backlog discovery 01:52Z; monitor 01:58Z; package cut 05:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 37,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbbcj25X3UA2SWVL3w",
     "start_utc": "2026-12-07T22:42Z",
@@ -25136,60 +25185,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbAnjU8FAgwi9hYDeL",
-    "start_utc": "2026-12-05T11:42Z",
-    "end_utc": "2026-12-05T11:42Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: rechecked spare-hours routes 25 min after the last session, none had work; stopped: no-worthwhile-work; resume: monitor 14:43Z, rechecks 15:00Z",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 151,
-    "next_due_utc": "2026-12-05T14:43Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 5.5,
-    "budget_used_hours_7d": 14.7,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "No ready task, project step, plan, sweep, frontier question, project-discovery lens, monitor (14:43Z) or package cut (5 Dec cut done) due. GSC read of 2 Dec 20:11Z in the payload already recorded (no commit). Backlog discovery resting until 6 Dec 00:35Z. SPARE HOURS: partners 30 unsent ready emails (target met); listings ACQ-622 waiting, unchanged; local pages: drafts pushes blocked 10:45-13:15Z by the drafts routine, live-page items not before 15:00Z; PRs #192/#193/#194 still open for the 6 Dec package; inspect rota checked by sessions at 10:34Z and 11:12Z, nothing changed since.",
-    "resume_when": "monitor 14:43Z; ACQ-007/076/510/511/526 recheck 15:00Z; fallback rest ends 6 Dec 00:35Z; package cut 6 Dec 05:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 37,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-07T22:43Z",
+   "written_utc": "2026-12-07T23:14Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -25251,7 +25250,7 @@
    "merged_utc": "2026-12-07T09:49Z",
    "merge_sha": "fb3fd3be0678dcfe2927fcfe07b9a963cd4b7dce"
   },
-  "next_discovery": "Channel-yield sweep due 7 Dec 23:57Z; backlog discovery and monitor from 8 Dec 01:52Z; package cut 05:00Z. Nothing waits on Joseph beyond the 7 Dec package lines; the State Representative office said it will update its seniors page (check from 10 Dec).",
+  "next_discovery": "Channel-yield sweep due 7 Dec 23:57Z (the 4th Ward office reply of 23:11Z is new evidence for it); #228 live check after the 23:27Z publish run; backlog discovery and monitor from 8 Dec 01:52Z; package cut 05:00Z. Reply draft em-1208r waits for the operator. Nothing waits on Joseph beyond the 7 Dec package lines.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
