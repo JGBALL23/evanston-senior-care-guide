@@ -719,6 +719,24 @@
    "status": "waiting_on_data",
    "not_before_utc": "2027-01-02T15:00Z",
    "found_utc": "2026-12-05T05:13Z"
+  },
+  {
+   "id": "ACQ-703",
+   "task": "SEARCH: USE THE WEEK-OVER-WEEK READ in ops/research/gsc-2026-12-07-week-compare.md (the supervising session read Search Console's screen on 7 Dec: 28 Nov to 4 Dec against 21 to 27 Nov, per page; the Make payload has 28-day totals only). (1) BASELINE: the Medicare guide fell from 754 impressions at position 28.8 to 310 at position 42.4 the week BEFORE its title changed (PR #198, live 6 Dec). Write that next to the before-numbers for the 16 Dec read, so the title change is neither blamed nor credited for it. (2) WHERE NEW GUIDE SLOTS GO: the guides named for Illinois rose 36% and the VA guides 63% as families while the national Medicare questions fell 62%. Until the 9 Dec and 16 Dec reads say otherwise, take new topics where the answer is Illinois's, the VA's or Evanston's to give (a State program, form, right, deadline or office), and leave national Medicare-only questions waiting. Say in the demand sweep's record that this rule is in force and what would end it. (3) LOCAL: the pages a family near Evanston would search for are barely shown (assisted-living-evanston 1 impression in the week, the home page 7). Re-check against today's results the searches named in local-intent-search-2026-12-03.md and page-one-local-searches-2026-12-03.md, name the three where a page of ours could reach the first page within weeks, and put one live-page change behind each (the daily floor's local-search improvement for three days). No new page names a community; the IDPH list page stays the only one.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "supervisor",
+   "key": "gsc-week-compare-2026-12-07",
+   "priority": 2,
+   "evidence": "ops/research/gsc-2026-12-07-week-compare.md, read 7 Dec 2026 13:10-13:40 UTC: site 3 clicks and 1.26K impressions against 5 and 1.46K; every page except the Medicare guide 950 impressions against 724; Illinois-named guides 633 against 466; VA guides 270 against 166; Medicare-topic guides 319 against 845; home and Evanston pages 10 against 23. Page indexing: 70 indexed; requested pages were indexed within a day.",
+   "expected_tour_acquisition_value": "A tour request can only come from a family near Evanston. The read shows the site growing statewide and not shown locally, so the next guide slots and three days of local-search work go where they can be found by the families who can tour.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker",
+   "done_when": "The baseline sentence stands beside PR #198's before-numbers; the demand sweep's record states the topic rule and its end condition; three local searches are named with today's first-page results and one live-page task is queued behind each.",
+   "status": "ready",
+   "found_utc": "2026-12-07T13:29Z"
   }
  ],
  "completed": [
