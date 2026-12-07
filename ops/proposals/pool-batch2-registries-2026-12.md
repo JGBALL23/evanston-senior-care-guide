@@ -105,14 +105,15 @@ P.S. If you would rather I not write again, reply no.
 ## 6. Ehsas Home Health (Jardin Home Health) (home health, variant C)
 
 - Send to: info@ehsashomehealth.com (general address on https://ehsashomehealth.com/, read 6 Dec 2026)
+- REWRITTEN 7 Dec 2026 (ESCG worker ACQ-711): the similarity guard held the first text (0.74 like em-1210r05); new opening from the home page read 7 Dec 2026 (wound care certified nurses; medical social workers who coordinate benefits). Moves to the no-link cell of Tue 8 Dec 14:30 UTC.
 - Tag: em-1210r06; not before 2026-12-10T14:00Z
 - VARIANT D, NO LINK (6 Dec 2026, ESCG worker, study note ops/strategy/F990-bohns-ask-by-email.md): this first email carries no link; its question replaces the earlier variant question ("If it helps, you are welcome to share it; nothing is asked in return."). On a yes, reply with the link https://evanstonseniorcareguide.com/guides/medicare-home-health-care/?ref=em-1210r06 and nothing else asked. Measure: replies from a person in this cell of ten against the linked cells.
 
-Subject: A free page you are welcome to share
+Subject: For your medical social workers
 
 Hello,
 
-Your Lincolnwood agency offers multilingual staff, nurses on call around the clock and a free first assessment. Our page on what Medicare covers for home health care, and who qualifies, is for the families who ask you that first.
+Your site says your nurses are wound care certified, surgical sites and pressure ulcers included, and that your medical social workers help families coordinate benefits. When a family asks them whether Medicare keeps paying for visits at home, we keep a plain page on the home health benefit and the homebound rule that could answer it before the call.
 
 May I send you the link? A one-word yes is enough.
 
