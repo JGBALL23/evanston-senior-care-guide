@@ -740,24 +740,6 @@
    "status": "waiting_on_data",
    "not_before_utc": "2027-01-02T15:00Z",
    "found_utc": "2026-12-05T05:13Z"
-  },
-  {
-   "id": "ACQ-698",
-   "task": "Verify the corrections to elderly-parent-scammed-illinois",
-   "workstream": "build",
-   "lane": "build",
-   "source": "followup",
-   "key": "verify:elderly-parent-scammed-illinois:436f72b",
-   "priority": 1,
-   "evidence": "correction commit drafts 436f72b per ops/reviews/elderly-parent-scammed-illinois.md",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-07T08:38Z"
   }
  ],
  "completed": [
@@ -18609,6 +18591,31 @@
    },
    "done_utc": "2026-12-07T08:38Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-698",
+   "task": "Verify the corrections to elderly-parent-scammed-illinois",
+   "workstream": "build",
+   "lane": "build",
+   "source": "followup",
+   "key": "verify:elderly-parent-scammed-illinois:436f72b",
+   "priority": 1,
+   "evidence": "correction commit drafts 436f72b per ops/reviews/elderly-parent-scammed-illinois.md",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-07T08:38Z",
+   "result": "Independent reader (fresh agent in cse_014eaiSdr7um6kVjPKiAtE3A) checked every sentence changed by drafts 436f72b in elderly-parent-scammed-illinois against the IDoA APS, Report Abuse and Fraud pages read 7 Dec 2026: APS limited to parents living in the community with the IDPH and SLP lines for other settings, Medicaid provider fraud wording and the quoted example, and the link to the live care-facility complaint guide all hold; quotation checker 15/15 FOUND. Packet carries 'Corrections verified'. The page now qualifies for the next publish batch.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/elderly-parent-scammed-illinois.md"
+   },
+   "done_utc": "2026-12-07T08:39Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -18619,7 +18626,7 @@
   "picked": "none",
   "why": "Worked: idle start 31 min after the last idle close, nothing due; inspection rota current (tour requests and replies checked 06:12Z), Make GSC read of 2 Dec already recorded; stopped: no-worthwhile-work; resume: 08:29Z demand-questions sweep"
  },
- "last_verified_action": "ACQ-697 done 2026-12-07T08:38Z: Independent reader (agent in cse_014eaiSdr7um6kVjPKiAtE3A) reviewed elderly-parent-scammed-illinois at drafts b265e9c: 14 quotations FOUND, 30 claims scope-che…",
+ "last_verified_action": "ACQ-698 done 2026-12-07T08:39Z: Independent reader (fresh agent in cse_014eaiSdr7um6kVjPKiAtE3A) checked every sentence changed by drafts 436f72b in elderly-parent-scammed-illinois against th…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -19596,13 +19603,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdr7um6kVjPKiAtE3A",
-   "utc": "2026-12-07T08:38Z",
+   "utc": "2026-12-07T08:39Z",
    "since_utc": "2026-12-07T08:27Z",
-   "productive_min": 11,
+   "productive_min": 12,
    "deliverables": [
     "demand_topic:drafts 0b8671b",
     "guide:drafts b265e9c",
-    "review_packet:ops/reviews/elderly-parent-scammed-illinois.md"
+    "review_packet:ops/reviews/elderly-parent-scammed-illinois.md",
+    "verification:ops/reviews/elderly-parent-scammed-illinois.md"
    ]
   },
   "monitor": {
