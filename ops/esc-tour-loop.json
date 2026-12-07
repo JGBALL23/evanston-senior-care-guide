@@ -19572,10 +19572,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-07T18:32Z",
+  "utc": "2026-12-07T19:13Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
   "picked": "none",
-  "why": "Worked: live-accuracy sweep +0, all 1,231 live quotations FOUND on main 3f9b145; stopped: no-worthwhile-work; resume: SC6 21:40Z"
+  "why": "Worked: I01 link inspection after deploys 43bb9c5 and 3f9b145 clean (26/26), tour requests 0; stopped: no-worthwhile-work; resume: SC6 21:40Z"
  },
  "last_verified_action": "ACQ-732 done 2026-12-07T18:13Z: Verdict: holds. The guide's sentence matches its cited source, HFS FAQ 'How will federal changes impact Medicaid' (hfs.illinois.gov/info/fedresctr/faqshowwillf…",
  "last_stop": {
@@ -20553,14 +20553,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSf8WBAvYocTuKxnJPo",
-   "utc": "2026-12-07T19:13Z",
-   "since_utc": "2026-12-07T19:12Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-07T13:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSf8WBAvYocTuKxnJPo",
+    "start_utc": "2026-12-07T19:12Z",
+    "end_utc": "2026-12-07T19:13Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: I01 link inspection after deploys 43bb9c5 and 3f9b145 clean (26/26), tour requests 0; stopped: no-worthwhile-work; resume: SC6 21:40Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-07T21:40Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.8,
+    "budget_used_hours_7d": 8.2,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready 0; monitor not due (last 13:58Z); payload Search Console read 2026-12-02T20:11Z already recorded; plan not due; sweeps none due (channel-yield 23:57Z, search-presence 8 Dec 05:00Z); backlog fallback resting to 8 Dec 01:52Z; frontier 0 open, not due; projects 11 active, none due; project discovery not due; package cut done today (next 8 Dec 05:00Z); INSPECT rota: I01 due after #224-#226 deploys, done clean; I07 tour requests 0; I05/I06 wait for a new Search Console read; tour path, printables, numbers, share cards within interval",
+    "resume_when": "SC6 due 2026-12-07T21:40Z; channel-yield sweep 23:57Z; backlog discovery 8 Dec 01:52Z; 8 Dec package cut 05:00Z; or a reply to a verify email",
+    "sweep_due_left": [],
+    "sessions_24h": 35,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdSY6BXfNGjchN9qbU",
     "start_utc": "2026-12-07T18:27Z",
@@ -24705,72 +24754,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbxiynXPEXXNuFJKd7",
-    "start_utc": "2026-12-05T08:12Z",
-    "end_utc": "2026-12-05T08:41Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: built, reviewed, corrected and verified 2 Illinois guides (hearing aids; dental and dentures), ported to batch #187 and recut package #188; stopped: no-worthwhile-work; resume: search lane 09:18Z",
-    "done": 11,
-    "changed": 16,
-    "tasks": "ACQ-626 done, ACQ-627 done, ACQ-628 done, ACQ-629 done, ACQ-630 done, ACQ-631 done (reopened), ACQ-632 done, ACQ-633 done, ACQ-634 done, ACQ-635 done, ACQ-636 done",
-    "next": "no",
-    "wake_minutes": 30,
-    "next_due_utc": "2026-12-05T09:18Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 7.8,
-    "budget_used_hours_7d": 16.1,
-    "productive_min": 15,
-    "deliverables": [
-     "guide:drafts 737b198",
-     "review_packet:ops/reviews/parent-hearing-loss-hearing-aids-illinois.md",
-     "guide:drafts fc7a3b7",
-     "correction:drafts 3620ceb",
-     "review_packet:ops/reviews/parent-dental-dentures-medicare-medicaid-illinois.md",
-     "correction:drafts 5d6634f",
-     "verification:ops/reviews/parent-hearing-loss-hearing-aids-illinois.md",
-     "verification:ops/reviews/parent-dental-dentures-medicare-medicaid-illinois.md",
-     "correction:drafts 28f5bd0",
-     "verification:ops/reviews/parent-hearing-loss-hearing-aids-illinois.md",
-     "publish_pr:#187 via #188"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "demand: planned 3 times (+1 hearing, +1 dental, +0 local housing: needs thehacc.org/ilhousingsearch.org hosts drafts lacks); sweep demand-questions done within the plan pass; build cooling until 18:06Z; publish cooling until 19:27Z (batch updated anyway under the second-cut rule); search cooling until 09:18Z; technical until 17:38Z; conversion until 6 Dec 06:59Z; distribution until 7 Dec 06:42Z; partnerships until 8 Dec 06:09Z (ready email stock at 30); fallback resting until 6 Dec 00:35Z; frontier not due; no project steps or project discovery due; monitor not due (last 02:43Z); Search Console read of 2 Dec already recorded",
-    "resume_when": "2026-12-05T09:18Z search lane planning (Improve candidates from the 2 Dec Search Console read), or ACQ-600 at 11:00Z, or a merge of package #188",
-    "sweep_due_left": [],
-    "sessions_24h": 49,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-07T18:32Z",
+   "written_utc": "2026-12-07T19:13Z",
    "eligible_now": 0,
    "next_due": [
     {
