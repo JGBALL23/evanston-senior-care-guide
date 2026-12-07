@@ -18309,10 +18309,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-07T02:18Z",
+  "utc": "2026-12-07T02:27Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-685 done (PR #213), ACQ-686 done (reader verified)",
-  "why": "Worked: PR #213 adds five family-suggested tour questions (reader-verified); channels lens no project; monitor clean, 0 tour requests. stopped: no-worthwhile-work; resume: 05:00Z package cut"
+  "picked": "none",
+  "why": "Worked: idle start, nothing due; Gmail 0 tour requests in 3 days; stopped: no-worthwhile-work; resume: 05:00Z package cut"
  },
  "last_verified_action": "ACQ-685 done 2026-12-07T02:15Z: PR #213 (claude/tour-questions-families-20261207, head 66be440) adds the five questions families suggested to the homepage #tour section as a collapsed row 'Fi…",
  "last_stop": {
@@ -19290,14 +19290,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSedEoDp1SyHRBfZvgi",
-   "utc": "2026-12-07T02:27Z",
-   "since_utc": "2026-12-07T02:27Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-07T02:17Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSedEoDp1SyHRBfZvgi",
+    "start_utc": "2026-12-07T02:27Z",
+    "end_utc": "2026-12-07T02:27Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: idle start, nothing due; Gmail 0 tour requests in 3 days; stopped: no-worthwhile-work; resume: 05:00Z package cut",
+    "done": 0,
+    "changed": 0,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 153,
+    "next_due_utc": "2026-12-07T05:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.4,
+    "budget_used_hours_7d": 9.2,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Started 8 min after cse_014eaiSeaCEQ2BiB9b2sM4vi closed no-worthwhile-work; nothing changed since. Ready 0; recheck_due 0; event wait ACQ-622 unchanged. Monitor not due (done 02:17Z). Search Console read of 2 Dec in the payload already recorded, skipped. Plan, sweeps, projects, project discovery, frontier (0 open) not due. Backlog fallback resting to 8 Dec 01:52Z. Package window opens 05:00Z; live-page tasks ACQ-438/464/465/517/520 wait for 06:00Z. Repeating the previous session's checks would be padding.",
+    "resume_when": "2026-12-07T05:00Z package cut; 06:00Z live-page tasks; or a tour request, partner reply, merge or new Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 29,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeaCEQ2BiB9b2sM4vi",
     "start_utc": "2026-12-07T01:57Z",
@@ -23602,67 +23651,10 @@
      "learn: open questions until 6 are open (0 now), then study and apply"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdPeSr7H47vbH1ftJW",
-    "start_utc": "2026-12-04T11:59Z",
-    "end_utc": "2026-12-04T12:32Z",
-    "launch": "completion of cse_014eaiScyHFHVd5CZ77YZgaU",
-    "outcome": "Worked: verified #168 live (32 files byte-checked) and 3 new guides on a phone, all clean; stopped: context-full; resume: 15:00Z ACQ-076/ACQ-514/PJ08 step",
-    "done": 0,
-    "changed": 2,
-    "tasks": "F842 clean (drop, no task), F548 clean (drop, no task); no ready tasks at start",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-04T15:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 15.4,
-    "budget_used_hours_7d": 23.4,
-    "productive_min": 1,
-    "deliverables": [],
-    "stop_reason": "context-full",
-    "considered": "Ready/plan/sweep/projects/package/fallback: none due (fallback resting to 23:31Z; package done 4 Dec; projects next due 15:00Z). INSPECT rota: no row past its interval. Answered F842 (#168 deploy) and F548 (new guides on a phone). Study candidates checked and not opened as questions: Bob Burg (burg.com blog is short generic posts, no Endless Referrals text; too thin for a block), sender authentication (domain has no MX/DMARC; already settled by F127), cold email/follow-up (F647, F677), search UX and AI answer engines (F42, F156, F248, F323), referrer classes pharmacy/funeral/bar association (F38, F300 and others): rewordings or thin. New email drafts and roster proposals held by growth.json…",
-    "resume_when": "2026-12-04T15:00Z: ACQ-076, ACQ-514 and the PJ08 project step fall due",
-    "sweep_due_left": [],
-    "sessions_24h": 63,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 2,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f548",
-      "frontier-f842"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "learn: open questions until 6 are open (0 now), then study and apply"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-07T02:18Z",
+   "written_utc": "2026-12-07T02:27Z",
    "eligible_now": 0,
    "next_due": [
     {
