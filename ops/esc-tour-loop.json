@@ -18733,10 +18733,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-07T11:12Z",
+  "utc": "2026-12-07T12:12Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
   "picked": "none",
-  "why": "Worked: idle start 30 min after the last session, nothing due, no new evidence; stopped: no-worthwhile-work; resume: monitor 14:17Z"
+  "why": "Worked: idle start, nothing due; tour-request check clean (0 in 3 days); stopped: no-worthwhile-work; resume: monitor 14:17Z"
  },
  "last_verified_action": "ACQ-700 done 2026-12-07T10:32Z: Fourth pool pass, 7 Dec 2026, four research agents. 109 new rows in ops/research/pool-2026-12.csv (324 in all), each with registry, route and a fact read today…",
  "last_stop": {
@@ -19714,14 +19714,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSc9ab1NMeboZWWSFfB",
-   "utc": "2026-12-07T12:12Z",
-   "since_utc": "2026-12-07T12:12Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-07T02:17Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSc9ab1NMeboZWWSFfB",
+    "start_utc": "2026-12-07T12:12Z",
+    "end_utc": "2026-12-07T12:12Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: idle start, nothing due; tour-request check clean (0 in 3 days); stopped: no-worthwhile-work; resume: monitor 14:17Z",
+    "done": 0,
+    "changed": 0,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 95,
+    "next_due_utc": "2026-12-07T14:17Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.3,
+    "budget_used_hours_7d": 8.0,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready: none; plan not due (cooldown ends 17:55Z); sweeps none due (competitor-gaps, freshness 17:44Z); backlog discovery resting until 8 Dec 01:52Z; frontier 0 open; projects none due (next 15:00Z); project discovery not due; package 20261207 cut and merged, publish run 12:27Z not yet; monitor not due (next 14:17Z); payload GSC read 2026-12-02T20:11Z already recorded; Gmail Tour Inquiry newer_than:3d: 0; drafts push window closed 10:45-13:15Z; nothing changed since the 11:12Z session, so repeating inspections would be blind polling",
+    "resume_when": "monitor 14:17Z; ACQ-603 and project step 15:00Z; sweeps 17:44Z; planner 17:55Z; a new Search Console read, reply or tour request",
+    "sweep_due_left": [],
+    "sessions_24h": 33,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdEZzjknLhESiTyhyL",
     "start_utc": "2026-12-07T11:12Z",
@@ -23919,62 +23968,10 @@
      "frontier questions: 6"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbPGKjgiVReYq2Vryy",
-    "start_utc": "2026-12-04T19:43Z",
-    "end_utc": "2026-12-04T19:45Z",
-    "launch": "completion of cse_014eaiSd1TDdDTmoGaxNTKFB",
-    "outcome": "Worked: tour-request and inbox check clean (0 tour requests, 0 org replies); no study opened (957 answered, 148 in 24h with 0 tasks); stopped: study-saturated; resume: backlog discovery 23:31Z, package cut 05:00Z",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-04T23:31Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 15.0,
-    "budget_used_hours_7d": 19.1,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "study-saturated",
-    "considered": "ready: none; monitor not due (03:00Z 5 Dec); package cut done today (next 05:00Z); plan not due; sweep.due empty; fallback resting to 23:31Z; projects and project discovery none due; frontier open 0. Inspection rota: no row past its interval (all checked 1-4 Dec). Partners: growth.json orgs 76 with 98 ready items waiting on the operator; elder law, move managers, home care, hospice, discharge, care managers, clergy and municipal routes already answered (F566-F844, pj08 research of 2-4 Dec). Did not open new study questions: 148 answers in 24h added 0 tasks; more would be padding, which the owner forbids. Note for supervisor: frontier refill keeps eligible=1, so sessions chain every few minu…",
-    "resume_when": "backlog discovery 23:31Z; monitor 03:00Z 5 Dec; package cut 05:00Z 5 Dec; ACQ-615 06:00Z; operator ships waiting emails/posts; a merge of PR #183",
-    "sweep_due_left": [],
-    "sessions_24h": 72,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "learn: open questions until 6 are open (0 now), then study and apply"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-07T11:12Z",
+   "written_utc": "2026-12-07T12:12Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -24036,7 +24033,7 @@
    "merged_utc": "2026-12-07T09:49Z",
    "merge_sha": "fb3fd3be0678dcfe2927fcfe07b9a963cd4b7dce"
   },
-  "next_discovery": "Next: monitor 14:17Z, ACQ-603 and a project step 15:00Z, sweep angles from 17:44Z, demand plan 8 Dec 08:48Z, package cut 8 Dec 05:00Z (elderly-parent-scammed-illinois is in #214 via #218). Palliative care topic waits for the 6 AM drafts routine today. Waiting on the supervising session: a host decision for ACQ-438. Package #214 waits for its merge.",
+  "next_discovery": "Monitor due 14:17Z; ACQ-603 and a project step 15:00Z; sweeps competitor-gaps and freshness 17:44Z; planner 17:55Z. PR #220 waits for the 8 Dec package.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
