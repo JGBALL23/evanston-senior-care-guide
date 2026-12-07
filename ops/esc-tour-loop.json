@@ -696,6 +696,24 @@
    "status": "waiting_on_data",
    "not_before_utc": "2027-01-02T15:00Z",
    "found_utc": "2026-12-05T05:13Z"
+  },
+  {
+   "id": "ACQ-717",
+   "task": "SAME-DAY CORRECTION PROMISED TO AN AGENCY: the mercury thermometer line in the live guide parent-belongings-moving-assisted-living-evanston is wrong. It says: 'Mercury thermometers do not go in the pill collection unit: the page says they can only be disposed of by contacting the Solid Waste Agency of Northern Cook County (SWANCC) directly, at (847) 724-9205.' On 7 Dec the agency answered our verify email (em-1207vl): it does not take mercury items; residential mercury items must go to an Illinois household hazardous waste facility; it pointed to its page https://www.swancc.org/what_goes_where/other_materials/chemicals_hhw.php (read by the supervising session today: it says household hazardous waste collections are run by the Illinois EPA, free for all Illinois residents, and lists drop-off sites, the nearest long-term one being Chicago's Household Chemicals & Computer Recycling Facility; the word mercury is not on that page). BUILD NOW, as a review pull request against main, ahead of everything else: replace that one paragraph. Keep the first clause (mercury thermometers do not go in the pill collection unit). Drop the instruction to contact the agency and its phone number. Say instead, from the Illinois EPA's own household hazardous waste pages read this session (epa.illinois.gov: what the collections accept, that they are free for Illinois residents, the long-term collection sites), that a mercury thermometer is household hazardous waste and where an Evanston family can take one; quote the State's own words for 'mercury' if its list names it, and tell the reader to call the site first. Do NOT cite the email and do NOT name the person who answered; if you want to cite the agency's drop-off page as well, say so in the PR body and the supervising session will open the source check for it (it is not a primary source today). If the City's page still sends residents to the agency for thermometers, do not repeat that; our page simply stops saying it. Check every other guide and printable for the word mercury (the supervising session found only this one place in build-guides.py on main). Usual checks, independent reader on the changed paragraph, review date of the guide moved to today. The supervising session reviews and merges it today and then thanks the agency with the page link.",
+   "workstream": "content",
+   "lane": "content",
+   "source": "supervisor",
+   "key": "fix-mercury-thermometer-line-2026-12-07",
+   "priority": 1,
+   "evidence": "7 Dec 2026 15:37Z: reply from the agency to em-1207vl ('No. We do not take mercury items. Residential mercury items must go to an Illinois Household Hazardous Waste Facility.'), read by the supervising session in the guide's mailbox at 16:17Z. Our email promised: 'If anything has changed, reply with the fix and I will change it the same day.' This is the first correction the verify emails have produced, and one of the first two replies from a person to any email we sent (62 before today's later rounds).",
+   "expected_tour_acquisition_value": "A family following our page today would phone an agency that does not take the item. Fixing it the same day, and telling the agency, is the whole promise of the verify emails: it is what makes an office answer the next one and what makes the page safe to hand out.",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (review PR); the supervising session merges and replies to the agency",
+   "done_when": "A review PR against main replaces the paragraph with a sourced one, suites pass, and the PR number is in the result.",
+   "status": "ready",
+   "found_utc": "2026-12-07T16:18Z"
   }
  ],
  "completed": [
