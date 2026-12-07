@@ -19838,10 +19838,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-07T20:13Z",
+  "utc": "2026-12-07T21:49Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: inspected the 59 partner emails sent 7 Dec (0 redirect links, sender right), tour requests 0; MOW NEI re-route hit the same departed-staff mailbox; stopped: no-worthwhile-work; resume: SC6 21:40Z"
+  "picked": "ACQ-733 done, ACQ-734 done, ACQ-735 done, ACQ-736 done, ACQ-737 done, ACQ-738 done (reopened), ACQ-739 done, ACQ-740 done (reopened), ACQ-741 done, ACQ-742 done",
+  "why": "Worked: 54 public offices checked, 10 senior resource pages, 8 emails prepared; statewide who-to-call page built, reviewed and verified on drafts; stopped: no-worthwhile-work; resume: channel-yield sweep 23:57Z"
  },
  "last_verified_action": "ACQ-742 done 2026-12-07T21:49Z: Reader agent checked drafts 3173bcd: the Home Care Ombudsman sentence now names the four HCBS waivers its page lists; same scope; quotecheck 7/7, 14 pages read…",
  "last_stop": {
@@ -20828,27 +20828,74 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeTe6QMY5Ng3HsNVEf",
-   "utc": "2026-12-07T21:49Z",
-   "since_utc": "2026-12-07T21:12Z",
-   "productive_min": 37,
-   "deliverables": [
-    "email_draft:ops/proposals/resource-page-offices-2026-12.md",
-    "guide:drafts ec4283d",
-    "map_item:R14",
-    "review_packet:ops/reviews/illinois-who-to-call.md",
-    "correction:drafts 6d68915",
-    "verification:ops/reviews/illinois-who-to-call.md",
-    "correction:drafts 2a91cf3",
-    "verification:ops/reviews/illinois-who-to-call.md",
-    "correction:drafts 3173bcd",
-    "verification:ops/reviews/illinois-who-to-call.md"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-07T13:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeTe6QMY5Ng3HsNVEf",
+    "start_utc": "2026-12-07T21:12Z",
+    "end_utc": "2026-12-07T21:49Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: 54 public offices checked, 10 senior resource pages, 8 emails prepared; statewide who-to-call page built, reviewed and verified on drafts; stopped: no-worthwhile-work; resume: channel-yield sweep 23:57Z",
+    "done": 9,
+    "changed": 12,
+    "tasks": "ACQ-733 done, ACQ-734 done, ACQ-735 done, ACQ-736 done, ACQ-737 done, ACQ-738 done (reopened), ACQ-739 done, ACQ-740 done (reopened), ACQ-741 done, ACQ-742 done",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-07T23:57Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.5,
+    "budget_used_hours_7d": 8.3,
+    "productive_min": 37,
+    "deliverables": [
+     "email_draft:ops/proposals/resource-page-offices-2026-12.md",
+     "guide:drafts ec4283d",
+     "map_item:R14",
+     "review_packet:ops/reviews/illinois-who-to-call.md",
+     "correction:drafts 6d68915",
+     "verification:ops/reviews/illinois-who-to-call.md",
+     "correction:drafts 2a91cf3",
+     "verification:ops/reviews/illinois-who-to-call.md",
+     "correction:drafts 3173bcd",
+     "verification:ops/reviews/illinois-who-to-call.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Ready: ACQ-733 worked. Build: statewide page ACQ-734 built, reader review, additions, two reopened scope fixes, verified. Scout SC6 run (R14 act). Planning: not due (cooldown to 05:27Z). Sweeps: none due (channel-yield 23:57Z, search-presence 05:00Z). Frontier: none due. Projects: none due. Backlog discovery: resting until 01:52Z. Package: cut today, next window 05:00Z. Partner floor: 154 first contacts ready (above 150). Monitor: not due until 01:58Z. GSC read 2026-12-02 already recorded.",
+    "resume_when": "2026-12-07T23:57Z sweep angle channel-yield; then backlog discovery 01:52Z and monitor 01:58Z",
+    "sweep_due_left": [],
+    "sessions_24h": 36,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdmpCQeeA9Hfzp3kTU",
     "start_utc": "2026-12-07T20:12Z",
@@ -24993,66 +25040,12 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbu5CcAxcMkFLA6AmA",
-    "start_utc": "2026-12-05T09:27Z",
-    "end_utc": "2026-12-05T09:27Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: checked every spare-hours route, none had work; stopped: no-worthwhile-work; resume: ACQ-600 11:00Z, monitor 14:43Z",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 63,
-    "next_due_utc": "2026-12-05T11:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 7.2,
-    "budget_used_hours_7d": 15.7,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "No ready task, project step, plan, sweep, frontier question, project-discovery lens, monitor (next 14:43Z) or package cut (5 Dec package #188 already cut) due. Make Search Console read of 2 Dec 20:11Z already recorded in cloud.json (no commit). Backlog discovery resting until 6 Dec 00:35Z. SPARE HOURS order: (1) ready tasks/projects none; (2) PARTNERS 30 unsent ready emails in growth.json, target met; (3) LISTINGS ACQ-622 blocked (needs public contact address; New Trier 403); (4) LOCAL pages/fixes: next live-page fix ACQ-600 not before 11:00Z, search lane holds 6 open PRs in package #188, build lane 3 pages waiting; (5) INSPECT rota: every row within its interval (I01/I03/I04/I07/I08/I09 4-…",
-    "resume_when": "ACQ-600 due 11:00Z; fb-nsh-1203 post-visibility check 15:13Z; monitor 14:43Z; ACQ-007/076/510/511 15:00Z; merge of package #188; next Make Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 45,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-07T20:13Z",
+   "written_utc": "2026-12-07T21:49Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-07T21:40Z",
-     "what": "SC6"
-    },
     {
      "utc": "2026-12-07T23:57Z",
      "what": "sweep angle channel-yield"
@@ -25072,6 +25065,10 @@
     {
      "utc": "2026-12-08T05:00Z",
      "what": "daily package cut"
+    },
+    {
+     "utc": "2026-12-08T05:27Z",
+     "what": "planner cooldown ends"
     }
    ]
   },
@@ -45991,5 +45988,5 @@
    ]
   }
  },
- "next_discovery": "SC6 comes due 21:40Z and the channel-yield sweep 23:57Z; backlog discovery rests until 8 Dec 01:52Z; the 8 Dec package cut (05:00Z) takes #227 (palliative care publish batch). Email-copy changes wait for the per-version reply read of Wed 9 Dec (ACQ-728)."
+ "next_discovery": "Next: sweep angle channel-yield 23:57Z, backlog discovery 01:52Z, monitor 01:58Z, package cut 05:00Z 8 Dec. illinois-who-to-call (drafts 3173bcd) is publish-ready with corrections verified and enters the next publish batch (add the link to /guides/evanston-who-to-call/ when porting). Eight resource-page emails em-1210p01-08 wait for the supervising session from 8 Dec 14:30Z; three of them replace unsent queued items (em-1208p30, em-1208p32/em-1209w04, em-1209m)."
 }
