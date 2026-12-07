@@ -721,22 +721,61 @@
    "found_utc": "2026-12-05T05:13Z"
   },
   {
-   "id": "ACQ-703",
-   "task": "SEARCH: USE THE WEEK-OVER-WEEK READ in ops/research/gsc-2026-12-07-week-compare.md (the supervising session read Search Console's screen on 7 Dec: 28 Nov to 4 Dec against 21 to 27 Nov, per page; the Make payload has 28-day totals only). (1) BASELINE: the Medicare guide fell from 754 impressions at position 28.8 to 310 at position 42.4 the week BEFORE its title changed (PR #198, live 6 Dec). Write that next to the before-numbers for the 16 Dec read, so the title change is neither blamed nor credited for it. (2) WHERE NEW GUIDE SLOTS GO: the guides named for Illinois rose 36% and the VA guides 63% as families while the national Medicare questions fell 62%. Until the 9 Dec and 16 Dec reads say otherwise, take new topics where the answer is Illinois's, the VA's or Evanston's to give (a State program, form, right, deadline or office), and leave national Medicare-only questions waiting. Say in the demand sweep's record that this rule is in force and what would end it. (3) LOCAL: the pages a family near Evanston would search for are barely shown (assisted-living-evanston 1 impression in the week, the home page 7). Re-check against today's results the searches named in local-intent-search-2026-12-03.md and page-one-local-searches-2026-12-03.md, name the three where a page of ours could reach the first page within weeks, and put one live-page change behind each (the daily floor's local-search improvement for three days). No new page names a community; the IDPH list page stays the only one.",
+   "id": "ACQ-705",
+   "task": "LOCAL SEARCH 1 of 3 (ACQ-703): 'independent living evanston il'. Live guide independent-living-evanston (title unchanged since 6 Nov; Search Console 2 Dec read: 1 impression at position 5.0, the only local page already near the top). Review PR against main from current main: title and meta description in the searched wording (Evanston, IL), first screen answering what independent living in Evanston is and how it differs from assisted living, using only the guide's own sourced facts; carry ACQ-517's sourced line in the same PR. Before-numbers in the PR body; independent reader on every changed sentence.",
    "workstream": "search",
    "lane": "search",
-   "source": "supervisor",
-   "key": "gsc-week-compare-2026-12-07",
-   "priority": 2,
-   "evidence": "ops/research/gsc-2026-12-07-week-compare.md, read 7 Dec 2026 13:10-13:40 UTC: site 3 clicks and 1.26K impressions against 5 and 1.46K; every page except the Medicare guide 950 impressions against 724; Illinois-named guides 633 against 466; VA guides 270 against 166; Medicare-topic guides 319 against 845; home and Evanston pages 10 against 23. Page indexing: 70 indexed; requested pages were indexed within a day.",
-   "expected_tour_acquisition_value": "A tour request can only come from a family near Evanston. The read shows the site growing statewide and not shown locally, so the next guide slots and three days of local-search work go where they can be found by the families who can tour.",
+   "source": "plan",
+   "key": "local:independent-living-evanston-title",
+   "priority": 1,
+   "evidence": "Web search 7 Dec 2026 'independent living Evanston IL': page one = care.com, aplaceformom, caring.com (2), seniorliving.org, epl.org housing directory, seniorly, seniorhousingnet, assistedlivingmagazine, seniors.fyi; one non-directory slot (Evanston Public Library). Make GSC read 2 Dec: independent-living-evanston 1 impression, position 5.0. ops/research/page-one-local-searches-2026-12-03.md.",
+   "expected_tour_acquisition_value": "Number: search impressions and clicks for Evanston independent-living queries (today 1 impression, 0 clicks a month). A family searching independent living in Evanston is at the move decision and near enough to tour.",
    "impact": 3,
-   "confidence": 3,
+   "confidence": 2,
    "effort": 2,
-   "executor": "worker",
-   "done_when": "The baseline sentence stands beside PR #198's before-numbers; the demand sweep's record states the topic rule and its end condition; three local searches are named with today's first-page results and one live-page task is queued behind each.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "Review PR against main open with before-numbers, checks passing and every changed sentence verified by an independent reader; PR number in planner/lanes[id=search]/open_prs.",
+   "score": 3.0,
    "status": "ready",
-   "found_utc": "2026-12-07T13:29Z"
+   "found_utc": "2026-12-07T13:45Z"
+  },
+  {
+   "id": "ACQ-706",
+   "task": "LOCAL SEARCH 2 of 3 (ACQ-703): 'assisted living cost evanston il' (the only local query with impressions: 14 at position 74.2 in Make's 2 Dec read). Live guide assisted-living-cost-illinois (title 'What Assisted Living Actually Costs in Evanston and Illinois', last title change before 7 Nov; the 27 Nov commit changed a footnote only: confirm the 28-day rule for title and description in git log first). Review PR against main from current main: title and description in the searched wording (assisted living cost, Evanston IL), first screen stating what the guide can and cannot say about an Evanston price from its own sourced figures; no community prices beyond what the page already sources. Before-numbers in the PR body; independent reader.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "local:assisted-living-cost-evanston-title",
+   "priority": 1,
+   "evidence": "Web search 7 Dec 2026 'assisted living Evanston IL': page one all directories (seniorliving.org x5, caring.com, aplaceformom, seniorly, care.com) quoting Evanston averages from $3,930 to $5,917. Make GSC read 2 Dec: query 'assisted living cost evanston il' 14 impressions, 0 clicks, position 74.2; assisted-living-cost-illinois 3 impressions, position 54.0.",
+   "expected_tour_acquisition_value": "Number: impressions and position for 'assisted living cost evanston il' (today 14 a month at 74.2). Cost is the decision-stage question an Evanston family asks just before touring.",
+   "impact": 3,
+   "confidence": 2,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "Review PR against main open with before-numbers, checks passing and every changed sentence verified by an independent reader, or a recorded verdict that the 28-day rule blocks it with the date it opens.",
+   "score": 3.0,
+   "status": "ready",
+   "found_utc": "2026-12-07T13:45Z"
+  },
+  {
+   "id": "ACQ-707",
+   "task": "LOCAL SEARCH 3 of 3 (ACQ-703): 'nursing home Evanston IL' / 'nursing home evanston il inspection'. Page one is ProPublica, readyrule, elderguide, nursinghomedata and directories; our live nursing-homes-evanston (added 29 Nov) has no Search Console row yet and its own title is inside its 28-day window. The live-page change: one contextual link to /guides/nursing-homes-evanston/ inside the body of check-illinois-inspection-records (4 impressions in the week to 4 Dec, the inspection guide families reach) where it explains Care Compare inspection reports, as a review PR against main from current main; confirm in git log that the sentence or section touched has not changed in 28 days. Independent reader on the changed sentence.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "local:nursing-homes-evanston-inbound-link",
+   "priority": 1,
+   "evidence": "Web search 7 Dec 2026 'nursing home Evanston IL inspection': page one = projects.propublica.org (7 Evanston homes), readyrule.com, elderguide.com, nursinghomedata.org: inspection-record pages, the kind of answer nursing-homes-evanston gives from Care Compare. GSC week 28 Nov-4 Dec: check-illinois-inspection-records 4 impressions; nursing-homes-evanston none.",
+   "expected_tour_acquisition_value": "Number: impressions for nursing-homes-evanston (today 0). The Evanston nursing-home page is the local answer to an inspection search; a link from the inspection guide gives Google a path to it.",
+   "impact": 2,
+   "confidence": 2,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "Review PR against main open with the link, checks passing and the changed sentence verified by an independent reader; PR number in planner/lanes[id=search]/open_prs.",
+   "score": 4.0,
+   "status": "ready",
+   "found_utc": "2026-12-07T13:45Z"
   }
  ],
  "completed": [
@@ -18775,6 +18814,36 @@
    },
    "done_utc": "2026-12-07T13:43Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-703",
+   "task": "SEARCH: USE THE WEEK-OVER-WEEK READ in ops/research/gsc-2026-12-07-week-compare.md (the supervising session read Search Console's screen on 7 Dec: 28 Nov to 4 Dec against 21 to 27 Nov, per page; the Make payload has 28-day totals only). (1) BASELINE: the Medicare guide fell from 754 impressions at position 28.8 to 310 at position 42.4 the week BEFORE its title changed (PR #198, live 6 Dec). Write that next to the before-numbers for the 16 Dec read, so the title change is neither blamed nor credited for it. (2) WHERE NEW GUIDE SLOTS GO: the guides named for Illinois rose 36% and the VA guides 63% as families while the national Medicare questions fell 62%. Until the 9 Dec and 16 Dec reads say otherwise, take new topics where the answer is Illinois's, the VA's or Evanston's to give (a State program, form, right, deadline or office), and leave national Medicare-only questions waiting. Say in the demand sweep's record that this rule is in force and what would end it. (3) LOCAL: the pages a family near Evanston would search for are barely shown (assisted-living-evanston 1 impression in the week, the home page 7). Re-check against today's results the searches named in local-intent-search-2026-12-03.md and page-one-local-searches-2026-12-03.md, name the three where a page of ours could reach the first page within weeks, and put one live-page change behind each (the daily floor's local-search improvement for three days). No new page names a community; the IDPH list page stays the only one.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "supervisor",
+   "key": "gsc-week-compare-2026-12-07",
+   "priority": 2,
+   "evidence": "ops/research/gsc-2026-12-07-week-compare.md, read 7 Dec 2026 13:10-13:40 UTC: site 3 clicks and 1.26K impressions against 5 and 1.46K; every page except the Medicare guide 950 impressions against 724; Illinois-named guides 633 against 466; VA guides 270 against 166; Medicare-topic guides 319 against 845; home and Evanston pages 10 against 23. Page indexing: 70 indexed; requested pages were indexed within a day.",
+   "expected_tour_acquisition_value": "A tour request can only come from a family near Evanston. The read shows the site growing statewide and not shown locally, so the next guide slots and three days of local-search work go where they can be found by the families who can tour.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 2,
+   "executor": "worker",
+   "done_when": "The baseline sentence stands beside PR #198's before-numbers; the demand sweep's record states the topic rule and its end condition; three local searches are named with today's first-page results and one live-page task is queued behind each.",
+   "status": "done",
+   "found_utc": "2026-12-07T13:29Z",
+   "result": "(1) Baseline written beside PR #198's before-numbers in ops/research/pr198-before-numbers.md (PR merged 6 Dec 09:47Z, so its body is copied there rather than edited): the 16 Dec read compares the Medicare guide with 310 impressions at position 42.4 a week (the week before the title change), not the 28-day figure; the six Illinois titles must beat their family's own +36% trend. (2) Topic rule recorded at planner/angles[id=demand-questions]/topic_rule: new topics where the answer is Illinois's, the VA's or Evanston's; national Medicare-only questions wait; ends when the 9 or 16 Dec Make read shows the Medicare family recovering or the Illinois and VA families no longer rising. (3) Web search 7 Dec for the 2-3 Dec local searches: directories hold page one for assisted living, memory care and senior living Evanston; non-directory slots exist for independent living (EPL), memory care (City page, already linked from /assisted-living-evanston/) and nursing home inspection (ProPublica). Named three and queued one live-page task each: ACQ-705 independent living evanston il (our page at position 5.0), ACQ-706 assisted living cost evanston il (14 impressions at 74.2), ACQ-707 nursing home evanston inspection (inbound link). Memory care and senior-living changes on /assisted-living-evanston/ stay behind the 28-day rule (29 Dec). Number to move: local-intent impressions (home and Evanston pages 10 a week).",
+   "sources": [
+    "ops/research/gsc-2026-12-07-week-compare.md",
+    "PR #198 body (gh api, 7 Dec)",
+    "web search 7 Dec 2026: independent living Evanston IL; memory care Evanston IL; assisted living Evanston IL; senior living Evanston; nursing home Evanston IL inspection"
+   ],
+   "deliverable": {
+    "type": "data",
+    "ref": "ops/research/pr198-before-numbers.md; ACQ-705, ACQ-706, ACQ-707"
+   },
+   "done_utc": "2026-12-07T13:45Z",
+   "minutes": 3
   }
  ],
  "blocked": [],
@@ -18785,7 +18854,7 @@
   "picked": "none",
   "why": "Worked: idle start, nothing due; tour-request check clean (0 in 3 days); stopped: no-worthwhile-work; resume: monitor 14:17Z"
  },
- "last_verified_action": "ACQ-704 done 2026-12-07T13:43Z: Both held follow-ups rewritten. em-1207e (ElderSmart, question arm kept) now opens with two sentences from eldersmart.net/medicaid-planning-attorney-illinois r…",
+ "last_verified_action": "ACQ-703 done 2026-12-07T13:45Z: (1) Baseline written beside PR #198's before-numbers in ops/research/pr198-before-numbers.md (PR merged 6 Dec 09:47Z, so its body is copied there rather than e…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -19762,11 +19831,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSf3TZi5X7iD5bX4LuT",
-   "utc": "2026-12-07T13:43Z",
+   "utc": "2026-12-07T13:45Z",
    "since_utc": "2026-12-07T13:42Z",
-   "productive_min": 1,
+   "productive_min": 4,
    "deliverables": [
-    "email_draft:ops/proposals/followup-eldersmart-planner.md, ops/proposals/followup-residential-home-health-planner.md"
+    "email_draft:ops/proposals/followup-eldersmart-planner.md, ops/proposals/followup-residential-home-health-planner.md",
+    "data:ops/research/pr198-before-numbers.md; ACQ-705, ACQ-706, ACQ-707"
    ]
   },
   "monitor": {
@@ -24615,7 +24685,8 @@
     "last_checked_utc": "2026-12-07T08:28Z",
     "next_check_utc": "2026-12-08T08:28Z",
     "last_result": "7 Dec 2026: answered inside the demand plan pass of this session (same evidence); its two survivors are counted there (ACQ-695, ACQ-696).",
-    "last_added": 0
+    "last_added": 0,
+    "topic_rule": "In force from 7 Dec 2026 (ACQ-703, Search Console week 28 Nov-4 Dec against 21-27 Nov: Illinois-named guides +36%, VA guides +63%, national Medicare-topic guides -62%): take new guide topics where the answer is Illinois's, the VA's or Evanston's to give (a State program, form, right, deadline or office); national Medicare-only questions wait. Ends when the 9 Dec or 16 Dec Make read shows the Medicare-topic family recovering (impressions a week back above the Illinois-named family's) or the Illinois and VA families no longer rising; the next search-console sweep records which."
    },
    {
     "id": "channel-yield",
