@@ -11655,7 +11655,7 @@ GUIDES = [
                         "idoa_aps_reporting", "idph_ccr", "hfs_slp_complaint",
                         "idoa_ombudsman", "idoa_ccp", "idoa_benefit_access",
                         "idoa_crc", "idoa_crc2", "idph_al_div",
-                        "idph_nursing_homes"),
+                        "idph_nursing_homes", "idoa_hco"),
         "body": [
             ("Not sure where to start", [
                 "<p><strong>Illinois Senior HelpLine</strong>, "
@@ -11742,10 +11742,17 @@ GUIDES = [
                 "residents and their friends and relatives. "
                 "&ldquo;Ombudsman work is directed by the resident.&rdquo; The "
                 "Department lists involuntary transfers or discharges among the "
-                "reasons to contact an ombudsman, and also home care services in "
-                "the community, through its Home Care Ombudsman. To reach one, "
-                "call the Senior HelpLine, e-mail Aging.SLTCOProgram@illinois.gov, "
-                "or find the regional program for your area. "
+                "reasons to contact an ombudsman. To reach one, call the Senior "
+                "HelpLine, e-mail Aging.SLTCOProgram@illinois.gov, or find the "
+                "regional program for your area. For a parent living at home, the "
+                "Department&rsquo;s Home Care Ombudsman Program serves older people "
+                "and adults with disabilities who are enrolled in a Dual Eligible "
+                "Special Needs Plan and receive services from a managed care "
+                "organization, or who receive services from a Home and Community "
+                "Based Services waiver program; its page does not offer it for "
+                "home care paid privately. Reach it through the Senior HelpLine "
+                "(press 4, &ldquo;other services&rdquo;) or "
+                "Aging.HCOProgram@illinois.gov. "
                 '<a href="/guides/illinois-care-facility-complaint/">How to file '
                 "a complaint about an Illinois care facility</a> covers the routes "
                 "in more detail.</p>"
