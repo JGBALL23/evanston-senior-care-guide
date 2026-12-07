@@ -740,22 +740,6 @@
    "status": "waiting_on_data",
    "not_before_utc": "2027-01-02T15:00Z",
    "found_utc": "2026-12-05T05:13Z"
-  },
-  {
-   "id": "ACQ-622",
-   "task": "LISTINGS: free places where a local site lists outside resources through a form or a 'suggest a resource' route (library resource pages, township and village senior pages, 211 and findhelp program listings, senior-center and hospital community resource lists, caregiver-support directories), Evanston and the North Shore first. For each: read the page's own rules, check ops/state.json and Gmail Sent for earlier contact with that organisation, and write the exact text for every field of the form (organisation: Evanston Senior Care Guide; contact: the guide's own address; the disclosure sentence; one link with ?ref=ls-<MMDD><letter>) to ops/proposals/listing-<slug>.md, with the form's address and the minutes it takes. Target: ten ready listings. The supervising session submits them from a browser. Never a form that asks for payment, a new account, or a commitment by Joseph in person (a talk, a call, a visit): those stay in owner_review_needed.",
-   "workstream": "distribution",
-   "lane": "distribution",
-   "source": "supervisor",
-   "key": "listings-forms-2026-12",
-   "priority": 2,
-   "evidence": "5 Dec 2026: 38 partner emails sent and no human reply yet; 21 post texts wait on a five-a-week posting pace; 0 tour requests. A listing form needs no reply and no posting slot, and the supervising session can submit forms while the worker cannot. owner_review_needed already holds two forms that need Joseph in person; the ones that need nobody in person have never been collected.",
-   "expected_tour_acquisition_value": "Each listing is a standing local link on a page that families and the professionals who refer them already use, and it supports the local searches of ACQ-444.",
-   "executor": "worker (research and preparation only); the supervising session submits",
-   "done_when": "Ten listing proposals are in ops/proposals (form address, field-by-field text, duplicate check, minutes) and ops/growth.json carries one item per listing (type form_listing, status ready, for the supervising session).",
-   "status": "waiting_on_data",
-   "found_utc": "2026-12-05T05:13Z",
-   "note": " | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG): 0 of 10 ready; routes checked today in ops/research/listings-2026-12-05.md. 211 Metro Chicago's free Resource Listing Application is the strongest form but its inclusion policy needs a public contact email on the site (none on main today); New Trier Township's Agency Resource Directory is 403 here (rules unreadable); EPL directory and the City's community-resources page are 404; Alzheimer's/AARP finder and BBB list providers or businesses only. Unblocks with a public contact address on the site (supervising session or Joseph) and the supervising session's browser for New Trier Township. | 5 Dec (supervising session, 10:05Z): New Trier Township's Agency Resource Directory read in a browser: 35 listings, all agencies (non-profits, schools, counselling and senior-service providers) chosen by the township, with no add-a-listing route on the page. Verdict: drop as a listing; its Senior Services category is a referrer list, not a form. 2-1-1 Metro Chicago is the one form left: the site gets its public contact line through the new site-fix task, and the application text is prepared there. This task is done when that application is submitted."
   }
  ],
  "completed": [
@@ -18496,6 +18480,29 @@
    },
    "done_utc": "2026-12-07T05:55Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-622",
+   "task": "LISTINGS: free places where a local site lists outside resources through a form or a 'suggest a resource' route (library resource pages, township and village senior pages, 211 and findhelp program listings, senior-center and hospital community resource lists, caregiver-support directories), Evanston and the North Shore first. For each: read the page's own rules, check ops/state.json and Gmail Sent for earlier contact with that organisation, and write the exact text for every field of the form (organisation: Evanston Senior Care Guide; contact: the guide's own address; the disclosure sentence; one link with ?ref=ls-<MMDD><letter>) to ops/proposals/listing-<slug>.md, with the form's address and the minutes it takes. Target: ten ready listings. The supervising session submits them from a browser. Never a form that asks for payment, a new account, or a commitment by Joseph in person (a talk, a call, a visit): those stay in owner_review_needed.",
+   "workstream": "distribution",
+   "lane": "distribution",
+   "source": "supervisor",
+   "key": "listings-forms-2026-12",
+   "priority": 2,
+   "evidence": "5 Dec 2026: 38 partner emails sent and no human reply yet; 21 post texts wait on a five-a-week posting pace; 0 tour requests. A listing form needs no reply and no posting slot, and the supervising session can submit forms while the worker cannot. owner_review_needed already holds two forms that need Joseph in person; the ones that need nobody in person have never been collected.",
+   "expected_tour_acquisition_value": "Each listing is a standing local link on a page that families and the professionals who refer them already use, and it supports the local searches of ACQ-444.",
+   "executor": "worker (research and preparation only); the supervising session submits",
+   "done_when": "Ten listing proposals are in ops/proposals (form address, field-by-field text, duplicate check, minutes) and ops/growth.json carries one item per listing (type form_listing, status ready, for the supervising session).",
+   "status": "done",
+   "found_utc": "2026-12-05T05:13Z",
+   "note": " | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG): 0 of 10 ready; routes checked today in ops/research/listings-2026-12-05.md. 211 Metro Chicago's free Resource Listing Application is the strongest form but its inclusion policy needs a public contact email on the site (none on main today); New Trier Township's Agency Resource Directory is 403 here (rules unreadable); EPL directory and the City's community-resources page are 404; Alzheimer's/AARP finder and BBB list providers or businesses only. Unblocks with a public contact address on the site (supervising session or Joseph) and the supervising session's browser for New Trier Township. | 5 Dec (supervising session, 10:05Z): New Trier Township's Agency Resource Directory read in a browser: 35 listings, all agencies (non-profits, schools, counselling and senior-service providers) chosen by the township, with no add-a-listing route on the page. Verdict: drop as a listing; its Senior Services category is a referrer list, not a form. 2-1-1 Metro Chicago is the one form left: the site gets its public contact line through the new site-fix task, and the application text is prepared there. This task is done when that application is submitted.",
+   "result": "Event met: the one listing form left after the 5 Dec route check (2-1-1 Metro Chicago Resource Listing Application, proposal ops/proposals/listing-211-metro-chicago.md, tag ls-1205a) was submitted by the supervising session on 6 Dec 2026 at 13:12Z after the public contact line went live; growth.json shows it shipped with a confirmation on the page. The supervising session's 5 Dec note set this as the task's completion (all other routes dropped: New Trier Township directory has no add route, EPL and City pages 404, Alzheimer's/AARP/BBB list providers only). Number to watch: an outside page listing the guide (2-1-1 database entry) and visits tagged ls-1205a; a 2-1-1 reply counts as an organisation reply.",
+   "deliverable": {
+    "type": "verdict",
+    "ref": "ops/growth.json form_listing ls-1205a"
+   },
+   "lesson": "Only 1 of the free listing routes checked accepted an outside resource; listing forms are a thin channel here, so measure ls-1205a before collecting more.",
+   "done_utc": "2026-12-07T06:42Z"
   }
  ],
  "blocked": [],
@@ -18506,7 +18513,7 @@
   "picked": "none",
   "why": "Worked: idle start, nothing due; Gmail 0 tour requests in 3 days, 0 organization replies in 1 day; stopped: no-worthwhile-work; resume: 06:42Z distribution planning"
  },
- "last_verified_action": "ACQ-694 done 2026-12-07T05:55Z: Independent reader agent: the sentences commit 57434bc added to illinois-memory-care-assisted-living hold (21,418 facility-reported incidents, 1,063 qualified …",
+ "last_verified_action": "ACQ-622 done 2026-12-07T06:42Z: Event met: the one listing form left after the 5 Dec route check (2-1-1 Metro Chicago Resource Listing Application, proposal ops/proposals/listing-211-metro-ch…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -19484,7 +19491,10 @@
   "lock": {
    "holder": "cse_014eaiSacv61K8HyxKdmLpRK",
    "utc": "2026-12-07T06:42Z",
-   "since_utc": "2026-12-07T06:42Z"
+   "since_utc": "2026-12-07T06:42Z",
+   "deliverables": [
+    "verdict:ops/growth.json form_listing ls-1205a"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-07T02:17Z"
