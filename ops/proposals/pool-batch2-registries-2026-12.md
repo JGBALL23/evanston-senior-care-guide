@@ -595,6 +595,7 @@ P.S. If you would rather I not write again, reply no.
 
 ### fm-1210-01. Creative Care Management, LLC (care manager, Evanston)
 
+- Route checked 7 Dec 2026 (ESCG worker, ACQ-715, contact page fetched and rendered in a browser): NO ROUTE. (a) no email address on the contact page; (b) the page loads Google reCAPTCHA Enterprise (Squarespace form with captchaEnabled true; seen loading in a rendered read): form not used; (c) no length limit; (d) a contact form that also asks which services you want, not intake.
 - Form: https://www.creativecaremanagement.com/contact
 - Fields: Name, Email, Message (required); 'How did you hear about us?' (required: pick Online Search); leave the sign-up boxes unticked. No CAPTCHA shown.
 - Characters: 647
@@ -615,6 +616,7 @@ P.S. If you would rather I not write again, reply no.
 
 ### fm-1210-02. Zivkovich Law Offices LLC (elder law and estate planning, Niles)
 
+- Route checked 7 Dec 2026 (ESCG worker, ACQ-715, contact page fetched and rendered in a browser): NO ROUTE. (a) no email address on the contact page; (b) the page loads Google reCAPTCHA (api.js with a site key on the 'Email the Receptionist' form): form not used; (c) no length limit; (d) a plain contact form.
 - Form: https://www.serblaw.com/contact.html
 - Fields: First, Last, Email, Comment (all required). No CAPTCHA shown.
 - Characters: 626
@@ -635,6 +637,7 @@ P.S. If you would rather I not write again, reply no.
 
 ### fm-1210-03. Access Life Care (home health, Northbrook)
 
+- Route checked 7 Dec 2026 (ESCG worker, ACQ-715, contact page fetched and rendered in a browser): FORM. (a) no email address on the page; (b) no reCAPTCHA, hCaptcha or Turnstile loaded in a rendered read (Squarespace form with captchaEnabled false); (c) no length limit; (d) a general contact form with Subject and Message (the optional 'Patient's Name' stays blank), not an intake flow. Fields today: Patient's Name (optional), First and Last Name (required), Phone (optional: leave empty), Email, Subject, Message (required).
 - Form: https://www.accesslifecare.com/#contactusintro
 - Fields: First and Last Name, Email, Subject, Message (required); 'Patient's Name' is optional: leave it blank. No CAPTCHA shown. Subject: A free page for families.
 - Characters: 611
@@ -655,6 +658,7 @@ P.S. If you would rather I not write again, reply no.
 
 ### fm-1210-04. @Home Healthcare (At HomeHealth, Inc.) (home health, Chicago (60659))
 
+- Route checked 7 Dec 2026 (ESCG worker, ACQ-715, contact page fetched and rendered in a browser): EMAIL. (a) the contact page publishes one address, a free-mail mailbox, not on the agency's own domain: send to the address on its contact page. Subject: For families weighing care. (b) no CAPTCHA script loaded; (c) no length limit; (d) a plain contact form (fallback if the email bounces).
 - Form: https://www.athomehealthchicago.com/contact
 - Fields: Name, Email, Phone, Message (none required; leave Phone blank). No CAPTCHA shown.
 - Characters: 612
@@ -675,6 +679,7 @@ P.S. If you would rather I not write again, reply no.
 
 ### fm-1210-05. Better Choice Home Health (home health, Lincolnwood)
 
+- Route checked 7 Dec 2026 (ESCG worker, ACQ-715, contact page fetched and rendered in a browser): NO ROUTE. (a) no email address on the contact page (only a theme placeholder); (b) the page loads Google reCAPTCHA (api.js, MetForm widget): form not used; (c) no length limit; (d) a contact form.
 - Form: https://betterchoicehomehealthinc.com/contact-us/
 - Fields: Name fields, Email, Message (labels did not render for an automated read; check at submit, skip if a phone number is required). No CAPTCHA shown.
 - Characters: 569
@@ -695,6 +700,7 @@ P.S. If you would rather I not write again, reply no.
 
 ### fm-1210-06. Lunar Home Care (home care, Skokie)
 
+- Route checked 7 Dec 2026 (ESCG worker, ACQ-715, contact page fetched and rendered in a browser): NO ROUTE. (a) no email address on the contact page; (b) the Shopify storefront loads its hCaptcha protection for contact forms (storefront-forms-hcaptcha script in the page): form not used; (c) no length limit; (d) a plain contact form.
 - Form: https://lunarhomecare.com/pages/contact
 - Fields: Name, Email (required), Phone optional, Comment. No CAPTCHA shown.
 - Characters: 580
@@ -712,6 +718,8 @@ Joseph Gonzales
 
 P.S. If you would rather I not write again, reply no.
 ```
+
+Route summary, 7 Dec 2026 (ACQ-715): fm-1210-03 form; fm-1210-04 email; fm-1210-01, -02, -05, -06 no route (a bot check on the form and no published address).
 
 ## Not written, with the reason
 

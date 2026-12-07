@@ -740,24 +740,6 @@
    "found_utc": "2026-12-07T13:45Z",
    "note": "7 Dec 2026 (cse_014eaiSf3TZi5X7iD5bX4LuT): blocked by owner decision D-009 (6 Nov: title and H1 of independent-living-evanston unchanged), pinned by check-guides.js 'IL guide: title unchanged (D-009)'. Re-pinning a test is allowed only for a sourced correction or figure refresh, so the title change needs a yes. Decision for the next package: 'Retitle the independent living guide to Independent Living in Evanston, IL (it already sits at position 5.0 for that search)? A yes lifts D-009 and re-pins that one test.' A description-only change would not raise impressions, so nothing was built. Tried: git log and check-guides.js on main 7 Dec; stopped by: D-009 pin.",
    "waiting_for": "a yes or no on lifting D-009 for the independent living guide title (supervising session answers per OWNER'S WORD addendum)"
-  },
-  {
-   "id": "ACQ-715",
-   "task": "FORM ROUTES, AFTER THE FIRST REAL PASS (7 Dec): fix two texts and re-sort the form lists. The supervising session opened all 23 form messages of ops/proposals/pool-forms-2026-12.md in a real browser (results at the end of that file): 7 submitted, 8 organisations publish an email address beside the form (those now go by email), 6 have no usable route, 2 wait for you. (1) REWRITE fm-1208-17 (Mitzvah Memorial Funerals): its first sentence cites a 'Grief and Healing' page that is not in the site's navigation today; write the first two sentences from a page that exists (the site lists pre-need planning, packages, its history and what families say) and keep the rest; say in the file which page you read. (2) REWRITE fm-1208-23 (Rogers Park/West Ridge Historical Society) as an EMAIL to the general address its contact page publishes: the text says the newsletter 'has run since 1986', but the site's archive page says The Historian ran from 1986 to 2017; build the two sentences on what the site offers now (News and Updates, Upcoming Programs, the newsletter archive) and give it a subject of at most five words. (3) RE-SORT fm-1210-01..06 (pool-batch2) and fm-1210-s01..s06 (pool-batch3) BEFORE they are due: for each, fetch the contact page and record (a) any email address published on it (a general or role address goes into the file; where the only address is a named person's, write 'the address on its contact page' and nothing more), (b) whether the page loads a reCAPTCHA, hCaptcha or Turnstile script (then the form is not used), (c) whether the message box has a length limit, (d) whether the form is an intake, referral, booking or research form (then it is not used). An organisation with a published address becomes an email item with a subject; one with neither a usable form nor an address is marked no route. (4) Add one line to the pool method note so the next registry pass records the published email first and calls an organisation form-only only when its contact page shows no address. Never state as the owner's own experience something he did not do (fm-1208-22 said 'I saw your talk'; it was changed to what the site lists).",
-   "workstream": "partnerships",
-   "lane": "partnerships",
-   "source": "supervisor",
-   "key": "form-routes-after-first-pass-2026-12-07",
-   "priority": 2,
-   "evidence": "7 Dec 2026 15:20-15:34Z, his Chrome: of 23 'form-only' organisations, 8 publish an email address on the contact page; 4 forms carry a reCAPTCHA that the automated read of 6 Dec did not see; 1 message box takes 180 characters; 3 pages are intake, referral or booking flows; 1 form now requires a phone number; 2 messages state a fact the site does not support today.",
-   "expected_tour_acquisition_value": "Each first contact can be made once. A message that cites a page that does not exist, or goes into an intake form, spends that one contact for nothing; an email to a published address leaves a sent copy, a reply path and a bounce signal. Twelve more form items are due this week and should not repeat the first pass's eight misroutes.",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (texts and routes); the supervising session sends and submits",
-   "done_when": "fm-1208-17 and fm-1208-23 are rewritten with the page read named; the twelve fm-1210 items each carry a route (email with subject, form, or no route) and the checks (a) to (d); the pool method note has the new line.",
-   "status": "ready",
-   "found_utc": "2026-12-07T15:36Z"
   }
  ],
  "completed": [
@@ -19075,6 +19057,57 @@
    "lesson": "ilga.gov remains unreadable from the cloud (503/TLS); fee-notice rules for assisted living need another official source (IDPH rule text) if a number is ever wanted.",
    "done_utc": "2026-12-07T15:02Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-715",
+   "task": "FORM ROUTES, AFTER THE FIRST REAL PASS (7 Dec): fix two texts and re-sort the form lists. The supervising session opened all 23 form messages of ops/proposals/pool-forms-2026-12.md in a real browser (results at the end of that file): 7 submitted, 8 organisations publish an email address beside the form (those now go by email), 6 have no usable route, 2 wait for you. (1) REWRITE fm-1208-17 (Mitzvah Memorial Funerals): its first sentence cites a 'Grief and Healing' page that is not in the site's navigation today; write the first two sentences from a page that exists (the site lists pre-need planning, packages, its history and what families say) and keep the rest; say in the file which page you read. (2) REWRITE fm-1208-23 (Rogers Park/West Ridge Historical Society) as an EMAIL to the general address its contact page publishes: the text says the newsletter 'has run since 1986', but the site's archive page says The Historian ran from 1986 to 2017; build the two sentences on what the site offers now (News and Updates, Upcoming Programs, the newsletter archive) and give it a subject of at most five words. (3) RE-SORT fm-1210-01..06 (pool-batch2) and fm-1210-s01..s06 (pool-batch3) BEFORE they are due: for each, fetch the contact page and record (a) any email address published on it (a general or role address goes into the file; where the only address is a named person's, write 'the address on its contact page' and nothing more), (b) whether the page loads a reCAPTCHA, hCaptcha or Turnstile script (then the form is not used), (c) whether the message box has a length limit, (d) whether the form is an intake, referral, booking or research form (then it is not used). An organisation with a published address becomes an email item with a subject; one with neither a usable form nor an address is marked no route. (4) Add one line to the pool method note so the next registry pass records the published email first and calls an organisation form-only only when its contact page shows no address. Never state as the owner's own experience something he did not do (fm-1208-22 said 'I saw your talk'; it was changed to what the site lists).",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "supervisor",
+   "key": "form-routes-after-first-pass-2026-12-07",
+   "priority": 2,
+   "evidence": "7 Dec 2026 15:20-15:34Z, his Chrome: of 23 'form-only' organisations, 8 publish an email address on the contact page; 4 forms carry a reCAPTCHA that the automated read of 6 Dec did not see; 1 message box takes 180 characters; 3 pages are intake, referral or booking flows; 1 form now requires a phone number; 2 messages state a fact the site does not support today.",
+   "expected_tour_acquisition_value": "Each first contact can be made once. A message that cites a page that does not exist, or goes into an intake form, spends that one contact for nothing; an email to a published address leaves a sent copy, a reply path and a bounce signal. Twelve more form items are due this week and should not repeat the first pass's eight misroutes.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (texts and routes); the supervising session sends and submits",
+   "done_when": "fm-1208-17 and fm-1208-23 are rewritten with the page read named; the twelve fm-1210 items each carry a route (email with subject, form, or no route) and the checks (a) to (d); the pool method note has the new line.",
+   "status": "done",
+   "found_utc": "2026-12-07T15:36Z",
+   "result": "Done 7 Dec 2026. (1) fm-1208-17 rewritten from the Pre-Need page (https://www.mitzvahfunerals.com/pre-need, read 7 Dec); route email to the address on its contact page (named persons only), form as fallback (no CAPTCHA loaded, no length limit). (2) fm-1208-23 rewritten as an email to info@rpwrhs.org, subject 'A note for your members': cites the republished Historian archive 1986-2017 and the twelve Noted and Notorious stories; no program cited (Upcoming Programs shows none). (3) All 12 fm-1210 items fetched and rendered in Chromium 7 Dec: 4 email (fm-1210-04, -s02, -s03, -s04), 3 form (fm-1210-03, -s01, -s06), 5 no route (fm-1210-01, -02, -05, -06, -s05: a reCAPTCHA or hCaptcha on the form and no published address). Each carries checks (a)-(d). (4) Method line added to ops/research/pool-2026-12.md.",
+   "verdicts": {
+    "fm-1208-17": "email (named address) + form fallback",
+    "fm-1208-23": "email info@ role",
+    "fm-1210-01": "no route",
+    "fm-1210-02": "no route",
+    "fm-1210-03": "form",
+    "fm-1210-04": "email (free-mail address on contact page)",
+    "fm-1210-05": "no route",
+    "fm-1210-06": "no route",
+    "fm-1210-s01": "form",
+    "fm-1210-s02": "email (named)",
+    "fm-1210-s03": "email (named)",
+    "fm-1210-s04": "email admin@ role",
+    "fm-1210-s05": "no route",
+    "fm-1210-s06": "form"
+   },
+   "sources": [
+    "https://www.mitzvahfunerals.com/pre-need",
+    "https://www.mitzvahfunerals.com/contact-us",
+    "https://rpwrhs.org/thehistorian/",
+    "https://rpwrhs.org/contact-us/",
+    "https://rpwrhs.org/programs/",
+    "https://rpwrhs.org/category/news-updates/",
+    "12 contact pages listed in the fm-1210 items"
+   ],
+   "lesson": "A static fetch misses CAPTCHAs on Squarespace, Wix and Shopify forms; render the page and watch for recaptcha/hcaptcha requests, and read Squarespace's captchaEnabled flag. Of 12 'form-only' items, 4 published an address and 5 had a bot check: only 3 are usable forms.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/pool-forms-2026-12.md, pool-batch2-registries-2026-12.md, pool-batch3-fourth-pass-2026-12.md"
+   },
+   "done_utc": "2026-12-07T15:47Z",
+   "minutes": 6
   }
  ],
  "blocked": [],
@@ -19085,7 +19118,7 @@
   "picked": "none",
   "why": "Worked: Gmail tour check clean (0); nothing changed since the 15:03Z session; stopped: no-worthwhile-work; resume: sweeps 17:44Z"
  },
- "last_verified_action": "ACQ-714 done 2026-12-07T15:02Z: Review PR #223 (branch claude/tour-checklist-price-increase, commit on main f5ab9a3) adds one question to the homepage #tour families' row: 'When are price inc…",
+ "last_verified_action": "ACQ-715 done 2026-12-07T15:47Z: Done 7 Dec 2026. (1) fm-1208-17 rewritten from the Pre-Need page (https://www.mitzvahfunerals.com/pre-need, read 7 Dec); route email to the address on its cont…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -20062,8 +20095,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSb871Fj2rGAW4RbdYq",
-   "utc": "2026-12-07T15:42Z",
-   "since_utc": "2026-12-07T15:42Z"
+   "utc": "2026-12-07T15:47Z",
+   "since_utc": "2026-12-07T15:42Z",
+   "productive_min": 6,
+   "deliverables": [
+    "email_draft:ops/proposals/pool-forms-2026-12.md, pool-batch2-registries-2026-12.md, pool-batch3-fourth-pass-2026-12.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-07T13:58Z"

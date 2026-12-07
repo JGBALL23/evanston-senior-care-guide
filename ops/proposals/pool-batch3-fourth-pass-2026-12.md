@@ -676,6 +676,7 @@ Every form page was opened by a headless browser on 7 Dec 2026 to read its field
 
 ## fm-1210-s01. Miranda Home Health Care, Inc. (home health, Park Ridge)
 
+- Route checked 7 Dec 2026 (ESCG worker, ACQ-715, contact page fetched and rendered in a browser): FORM. (a) the page shows info@miranda.com beside template placeholder text ('Tokyo Branch Office Lorem ipsum'); miranda.com is not the agency's domain (mirandahomehealthcare.com), so it is not used; (b) no CAPTCHA script loaded in a rendered read; (c) the message box takes 2,000 characters (the text has 640); (d) a plain contact form.
 - Status: ready
 - Form: https://mirandahomehealthcare.com/contact-us/
 - Fields: First name, Last name, Email, Phone (not marked required: leave empty), Message.
@@ -698,6 +699,7 @@ P.S. If you would rather I not write again, reply no.
 
 ## fm-1210-s02. PJS Care Services, LLC (home nursing, Northfield)
 
+- Route checked 7 Dec 2026 (ESCG worker, ACQ-715, contact page fetched and rendered in a browser): EMAIL. (a) the contact page publishes only a named person's address: send to the address on its contact page. Subject: Free page on unsafe discharges. (b) the page loads Google reCAPTCHA Enterprise (seen loading in a rendered read): form not used; (c) no length limit seen; (d) the first form is contact, the second a job application.
 - Status: ready
 - Form: https://www.pjscareservices.com/contact-us
 - Fields: First name and Last name (required), Email (required), Phone (optional: leave empty), Write a message. The second form on the page is a job application: do not use it. The page loads a CAPTCHA script: check at submit.
@@ -720,6 +722,7 @@ P.S. If you would rather I not write again, reply no.
 
 ## fm-1210-s03. The Northshore Nurse, LLC (home nursing, Highland Park)
 
+- Route checked 7 Dec 2026 (ESCG worker, ACQ-715, contact page fetched and rendered in a browser): EMAIL. (a) the contact page publishes only a named person's address: send to the address on its contact page. Subject: For families weighing care. (b) the page loads Google reCAPTCHA Enterprise (Squarespace form with captchaEnabled true): form not used; (c) no length limit; (d) a plain contact form.
 - Status: ready
 - Form: https://www.thenorthshorenurse.com/contact
 - Fields: First Name, Last Name, Email, Message (all required). No phone field. The page loads a CAPTCHA script: check at submit.
@@ -742,6 +745,7 @@ P.S. If you would rather I not write again, reply no.
 
 ## fm-1210-s04. V Care Hospice Services of Illinois, Inc. (hospice, Northbrook)
 
+- Route checked 7 Dec 2026 (ESCG worker, ACQ-715, contact page fetched and rendered in a browser): EMAIL. (a) the contact page publishes a role address: admin@vcarehospice.net. Subject: Free hospice benefit page. (b) no CAPTCHA script loaded in a rendered read (WPForms); (c) no length limit; (d) a plain contact form (fallback if the email bounces).
 - Status: ready
 - Form: https://vcarehospice.com/contacts
 - Fields: First and Last (required), Email (required), Comment or Message. No phone field. The page loads a CAPTCHA script: check at submit.
@@ -764,6 +768,7 @@ P.S. If you would rather I not write again, reply no.
 
 ## fm-1210-s05. Liberty at Home Care (home care, Deerfield)
 
+- Route checked 7 Dec 2026 (ESCG worker, ACQ-715, contact page fetched and rendered in a browser): NO ROUTE. (a) no email address on the contact page; (b) both forms load a Google reCAPTCHA v2 check box (seen in a rendered read): forms not used; (c) no length limit; (d) the second form is a care request.
 - Status: ready
 - Form: https://libertyathomecare.com/contact/
 - Fields: Use the first form: Your Name, Your Email, Your Message (all required). The second form (care request) requires a phone: do not use it. The page loads a CAPTCHA script: check at submit.
@@ -786,6 +791,7 @@ P.S. If you would rather I not write again, reply no.
 
 ## fm-1210-s06. Waypoint Estate & Business Planning (elder law and estate planning, Lake Forest)
 
+- Route checked 7 Dec 2026 (ESCG worker, ACQ-715, contact page fetched and rendered in a browser): FORM. (a) no email address on the contact page; (b) no CAPTCHA script loaded in a rendered read; (c) no length limit on the message box; (d) the page's own contact form (consultation requests are a separate page); leave Phone and the address fields empty.
 - Status: ready
 - Form: https://www.waypointplanning.com/index.aspx?TypeContent=CONTACTUS
 - Fields: Use the page form (not the popup): Name, Phone (not marked required: leave empty), Address and City fields (leave empty), Email, message. No CAPTCHA shown.
@@ -805,6 +811,8 @@ Joseph Gonzales
 
 P.S. If you would rather I not write again, reply no.
 ```
+
+Route summary, 7 Dec 2026 (ACQ-715): fm-1210-s01 and -s06 form; fm-1210-s02, -s03, -s04 email; fm-1210-s05 no route (a bot check on both forms and no published address).
 
 # Skipped and held
 

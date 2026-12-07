@@ -465,16 +465,15 @@ P.S. If you would rather I not write again, reply no.
 
 ## fm-1208-17. Mitzvah Memorial Funerals (funeral home, Northbrook)
 
-- Status: ready
-- Form: https://www.mitzvahfunerals.com/contact-us
-- Fields: Name, Email, Phone, Message (none marked required; leave Phone blank). No CAPTCHA shown.
-- Fact read 6 Dec 2026 on https://www.mitzvahfunerals.com/Grief-and-Healing.html
-- Characters: 624
+- Status: ready, REWRITTEN 7 Dec 2026 (ACQ-715) after the first form pass; not before the supervising session's next send window.
+- Route: EMAIL to the address on its contact page (the contact page and the Pre-Need page publish only named persons' addresses). Subject: A free page for families. Fallback: the form at https://www.mitzvahfunerals.com/contact-us (Name, Email, Phone, Message; leave Phone blank; a rendered read on 7 Dec 2026 loaded no reCAPTCHA, hCaptcha or Turnstile script and the message box has no length limit; a plain contact form, not intake or booking).
+- Page read for the first sentence, 7 Dec 2026: https://www.mitzvahfunerals.com/pre-need (in the site's navigation as "Pre-Need"). It says pre-planning and pre-paying take the burden from the family, and that pre-paying "enables a person in a nursing facility to shelter funds before they are depleted". The old "Grief and Healing" page is not in the navigation read on 7 Dec 2026 and is no longer cited.
+- Characters: 643
 
 ```
 Hello,
 
-Your Grief and Healing page shows you stay with Northbrook and Skokie families after a loss, often when a surviving parent now lives alone. Our free page explaining the levels of senior care, from help at home to nursing care, may help those families with what comes next.
+Your Pre-Need page explains how families pre-arrange and pre-pay a funeral, including for a parent who already lives in a nursing facility. Our free page explaining the levels of senior care, from help at home to nursing care, may help those families with the care decisions that come first.
 
 https://evanstonseniorcareguide.com/guides/levels-of-senior-care-explained/?ref=fm-1208-17
 
@@ -622,16 +621,16 @@ P.S. If you would rather I not write again, reply no.
 
 ## fm-1208-23. Rogers Park/West Ridge Historical Society (neighbourhood / newsletter, Chicago (Rogers Park and West Ridge))
 
-- Status: ready
-- Form: https://rpwrhs.org/contact-us/
-- Fields: Form titled 'Your Research Inquiry': Email (required), First and Last Name, Phone optional. Start the message 'Not a research inquiry:'. No CAPTCHA shown.
-- Fact read 6 Dec 2026 on https://rpwrhs.org/thehistorian/
-- Characters: 597
+- Status: ready, REWRITTEN 7 Dec 2026 (ACQ-715) as an EMAIL; not before the supervising session's next send window.
+- Route: EMAIL to info@rpwrhs.org (general address published on https://rpwrhs.org/contact-us/, read 7 Dec 2026). The form there is titled "Your Research Inquiry" and is not used.
+- Subject: A note for your members
+- Pages read 7 Dec 2026: https://rpwrhs.org/thehistorian/ ("Between 1986 and 2017, each issue preserved the history of our neighborhood"; the issues are republished there as an exhibition); https://rpwrhs.org/ (lists "twelve stories of people from the past" under Noted and Notorious); https://rpwrhs.org/category/news-updates/ (News and Updates, newest post October 2024); https://rpwrhs.org/programs/ (Upcoming Programs shows "There are no upcoming events", so no program is cited).
+- Characters: 725
 
 ```
 Hello,
 
-Your newsletter The Historian has run since 1986, and you post recorded talks and upcoming programs. Our free page explaining the levels of senior care, from help at home to nursing care, may suit a members' note for those planning for a parent.
+Your site now republishes every issue of The Historian, 1986 to 2017, as an online archive, alongside twelve Noted and Notorious stories of people from the neighbourhood. Some of your members may be planning care for a parent or for themselves; our free page explaining the levels of senior care, from help at home to nursing care, may suit a note in your News and Updates.
 
 https://evanstonseniorcareguide.com/guides/levels-of-senior-care-explained/?ref=fm-1208-23
 
@@ -681,3 +680,5 @@ Every form was opened in a real browser; several differ from the automated read 
 - fm-1208-23 (Rogers Park/West Ridge Historical Society): WAITS FOR A REWRITE. Not submitted: the form is for research inquiries, and the message says the newsletter has run since 1986 while the site says it ran from 1986 to 2017; waits for a rewrite, then goes by email to the general address the page publishes.
 
 Corrected before submitting: fm-1208-22 began "I saw your talk", which reads as if the owner had attended; it now says what the society's own site lists (the 1 Dec talk at the Edgewater Branch Library and the newsletter archive back to 1988). The form's last question is "Please contact me as soon as possible", answered No; type of feedback: Suggestion.
+
+Rewrites, 7 Dec 2026 (ESCG worker, ACQ-715): fm-1208-17 now opens from the Pre-Need page and goes by email to the address on its contact page (form as fallback); fm-1208-23 now states what the society's site offers today and goes by email to info@rpwrhs.org with a five-word subject.
