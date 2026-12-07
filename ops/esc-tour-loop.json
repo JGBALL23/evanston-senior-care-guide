@@ -220,27 +220,6 @@
    "found_utc": "2026-12-02T05:35Z"
   },
   {
-   "id": "ACQ-438",
-   "task": "Add one sourced passage to the live guide dementia-evaluation-parent-illinois (after the diagnosis section that already names the Northwestern Mesulam Center): the Mesulam Institute's free monthly virtual support groups for family members and care partners of people with primary progressive aphasia, frontotemporal dementia and younger-onset dementia, quoting 'There is no fee to participate' and saying each is joined after a brief telephone screening with its social work staff (link brain.northwestern.edu/care-and-support/support-groups.html; no staff names on our page). Review PR against main in a live-page slot, quotation checker FOUND, reader-checked.",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "frontier-f118-mesulam-support-groups",
-   "priority": 3,
-   "evidence": "F118, 3 Dec 2026: brain.northwestern.edu care-and-support and support-groups pages read (three monthly virtual groups, social-work facilitated, no fee, telephone screening); the live guide names the centre only for diagnosis (main 2b35400). ops/strategy/F118-mesulam-family-pages.md",
-   "expected_tour_acquisition_value": "the family that just got a dementia diagnosis, the step before a memory-care decision, gets a free local next step from the page, which keeps the guide in use until the move",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with the passage, build and every suite pass, quotation FOUND, reader check verified, number in the lane's open_prs",
-   "status": "ready",
-   "not_before_utc": "2026-12-07T06:00Z",
-   "note": "Held to a 5 Dec live-page slot (3 and 4 Dec slots already held by ACQ-417 to ACQ-424). | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG): the 5 Dec Chicago day's three live-page slots went to ACQ-423, 440, 455 (#189-#191) and 6 Dec already holds ACQ-424, 494, 498; moved to the next free slot. | 7 Dec (cse_014eaiScytTJqHdjp1BBxvFg): blocked by the source gate on main 593fb3c: check-guides.js \"every citation is a primary source\" admits brain.northwestern.edu neither in PRIMARY_HOSTS nor in OWN_SERVICE_SOURCES for dementia-evaluation-parent-illinois, so the passage cannot cite its only source. Host question for the supervising session (as #203 answered ACQ-517/520): open brain.northwestern.edu/care-and-support/ for that guide only, for what the Mesulam groups are, cost and how to join. Reopens when that gate entry is on main. | YES, 7 Dec 2026, decided by the supervising session (not a question for the owner: it costs nothing; addendum 5). Gate changed by pull request #219, main f5ab9a3: on dementia-evaluation-parent-illinois only, a Sources block may cite pages under brain.northwestern.edu/care-and-support/ (OWN_SERVICE_SOURCES), for what the Mesulam Institute's family support groups are, what they cost and how to join. Never a medical or research statement, no staff names, and the guide keeps its two primary sources (the checker enforces it). I read both pages on 7 Dec: three monthly groups by diagnosis or age of onset, facilitated by its social work staff, \"There is no fee to participate\", joined after a brief telephone screening; the word virtual is on the care-and-support index page, not on the support-groups page, so cite the page that says it. Build the review PR against main (not drafts) in the next free live-page slot.",
-   "score": 4.0,
-   "found_utc": "2026-12-03T00:40Z"
-  },
-  {
    "id": "ACQ-451",
    "task": "Live-page addition (from F184): in long-term-care-insurance-assisted-living-illinois, section 'If the claim stalls or is refused', add one sourced sentence: when a claim is denied and the insured asks in writing, the insurer must answer within 60 days with the reasons and make related information available. Verify the wording against 215 ILCS 5/351A-9.3 on ilga.gov first; small review PR against main from claude/<name>, reader-verified. ALSO IN THE SAME COMMIT (from F303, 3 Dec 2026): one sourced passage on Illinois Partnership policies for a family whose parent may later need Medicaid. HFS's rule 89 Ill. Adm. Code 120.382(a)(2) (read 3 Dec 2026 on ftp.ilga.gov; Source: amended at 47 Ill. Reg. 14104, effective 21 Sep 2023): resources are disregarded 'equal in amount to the benefits paid on behalf of a person under a qualified long term care insurance policy'; 'Policies written in Illinois are approved by the Director of the Illinois Department of Insurance under the Qualified Long Term Care Insurance Partnership (QLTCIP) program (50 Ill. Adm. Code 2012)'; 'the extent to which the disregard is applied to a resource will depend and may vary with the underlying equity value'. Statute: 215 ILCS 132/10 and 132/15 (the $1-for-$1 asset rule). Scope: Medicaid (AABD) eligibility in Illinois, only for a qualified Partnership policy; tell the family to ask the insurer whether the policy is a Partnership policy (check the 50 Ill. Adm. Code 2012 disclosure wording on ftp.ilga.gov before quoting it). Cite ilga.gov only (allowed host). One task, one commit, one reader check for both additions (ONE CHECK rule).",
    "workstream": "search",
@@ -758,21 +737,6 @@
    "status": "ready",
    "found_utc": "2026-12-07T09:59Z",
    "source": "supervisor"
-  },
-  {
-   "id": "ACQ-702",
-   "task": "Verify the recommended additions to dementia-evaluation-parent-illinois (PR #220, commit 5a7ee23)",
-   "workstream": "search",
-   "lane": "search",
-   "source": "followup",
-   "key": "verify-live:dementia-evaluation-parent-illinois:5a7ee23",
-   "priority": 1,
-   "evidence": "PR #220, branch claude/mesulam-family-groups, commit 5a7ee23 (ACQ-438)",
-   "expected_tour_acquisition_value": "quality gate before publication",
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source by an independent reader; packet line added in ops/reviews/live/dementia-evaluation-parent-illinois.md",
-   "status": "ready",
-   "found_utc": "2026-12-07T10:25Z"
   }
  ],
  "completed": [
@@ -18697,6 +18661,60 @@
    },
    "done_utc": "2026-12-07T10:25Z",
    "minutes": 6
+  },
+  {
+   "id": "ACQ-702",
+   "task": "Verify the recommended additions to dementia-evaluation-parent-illinois (PR #220, commit 5a7ee23)",
+   "workstream": "search",
+   "lane": "search",
+   "source": "followup",
+   "key": "verify-live:dementia-evaluation-parent-illinois:5a7ee23",
+   "priority": 1,
+   "evidence": "PR #220, branch claude/mesulam-family-groups, commit 5a7ee23 (ACQ-438)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source by an independent reader; packet line added in ops/reviews/live/dementia-evaluation-parent-illinois.md",
+   "status": "done",
+   "found_utc": "2026-12-07T10:25Z",
+   "result": "Second independent reader (agent in this session) checked commit 5a7ee23 (the recommended additions) on PR #220: quotecheck 38/38 FOUND; the three changed sentences have the same scope as the Mesulam Support Groups page, Medicare.gov and IDoA caregiver page. Corrections verified.",
+   "verdicts": "Corrections verified",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/dementia-evaluation-parent-illinois.md"
+   },
+   "done_utc": "2026-12-07T10:27Z",
+   "minutes": 2
+  },
+  {
+   "id": "ACQ-438",
+   "task": "Add one sourced passage to the live guide dementia-evaluation-parent-illinois (after the diagnosis section that already names the Northwestern Mesulam Center): the Mesulam Institute's free monthly virtual support groups for family members and care partners of people with primary progressive aphasia, frontotemporal dementia and younger-onset dementia, quoting 'There is no fee to participate' and saying each is joined after a brief telephone screening with its social work staff (link brain.northwestern.edu/care-and-support/support-groups.html; no staff names on our page). Review PR against main in a live-page slot, quotation checker FOUND, reader-checked.",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-f118-mesulam-support-groups",
+   "priority": 3,
+   "evidence": "F118, 3 Dec 2026: brain.northwestern.edu care-and-support and support-groups pages read (three monthly virtual groups, social-work facilitated, no fee, telephone screening); the live guide names the centre only for diagnosis (main 2b35400). ops/strategy/F118-mesulam-family-pages.md",
+   "expected_tour_acquisition_value": "the family that just got a dementia diagnosis, the step before a memory-care decision, gets a free local next step from the page, which keeps the guide in use until the move",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the passage, build and every suite pass, quotation FOUND, reader check verified, number in the lane's open_prs",
+   "status": "done",
+   "not_before_utc": "2026-12-07T06:00Z",
+   "note": "Held to a 5 Dec live-page slot (3 and 4 Dec slots already held by ACQ-417 to ACQ-424). | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG): the 5 Dec Chicago day's three live-page slots went to ACQ-423, 440, 455 (#189-#191) and 6 Dec already holds ACQ-424, 494, 498; moved to the next free slot. | 7 Dec (cse_014eaiScytTJqHdjp1BBxvFg): blocked by the source gate on main 593fb3c: check-guides.js \"every citation is a primary source\" admits brain.northwestern.edu neither in PRIMARY_HOSTS nor in OWN_SERVICE_SOURCES for dementia-evaluation-parent-illinois, so the passage cannot cite its only source. Host question for the supervising session (as #203 answered ACQ-517/520): open brain.northwestern.edu/care-and-support/ for that guide only, for what the Mesulam groups are, cost and how to join. Reopens when that gate entry is on main. | YES, 7 Dec 2026, decided by the supervising session (not a question for the owner: it costs nothing; addendum 5). Gate changed by pull request #219, main f5ab9a3: on dementia-evaluation-parent-illinois only, a Sources block may cite pages under brain.northwestern.edu/care-and-support/ (OWN_SERVICE_SOURCES), for what the Mesulam Institute's family support groups are, what they cost and how to join. Never a medical or research statement, no staff names, and the guide keeps its two primary sources (the checker enforces it). I read both pages on 7 Dec: three monthly groups by diagnosis or age of onset, facilitated by its social work staff, \"There is no fee to participate\", joined after a brief telephone screening; the word virtual is on the care-and-support index page, not on the support-groups page, so cite the page that says it. Build the review PR against main (not drafts) in the next free live-page slot.",
+   "score": 4.0,
+   "found_utc": "2026-12-03T00:40Z",
+   "result": "Review PR #220 against main (branch claude/mesulam-family-groups, b4b8896 + 5a7ee23): one sourced paragraph in dementia-evaluation-parent-illinois on the Mesulam Institute's free monthly virtual family support groups (PPA, FTD, younger-onset), no fee, brief telephone screening, Mondays 4:30-6 p.m. CT, and who they do not fit. Sources read 7 Dec: brain.northwestern.edu care-and-support index and support-groups pages (allowed by #219). quotecheck 38/38 FOUND; test.js 768/768; check-guides 6156/0; paying_nav 379/379; all tools tests; citations 2 dead pre-existing truleeevanston 403. Reader verdict publish-ready (ACQ-701), additions verified (ACQ-702). PR in search lane open_prs. Number to move: arrivals on this guide and onward clicks to the tour section, 28 days after vs before.",
+   "sources": [
+    "https://www.brain.northwestern.edu/care-and-support/index.html",
+    "https://www.brain.northwestern.edu/care-and-support/support-groups.html"
+   ],
+   "deliverable": {
+    "type": "pr",
+    "ref": "220"
+   },
+   "done_utc": "2026-12-07T10:27Z"
   }
  ],
  "blocked": [],
@@ -18707,7 +18725,7 @@
   "picked": "none",
   "why": "Worked: idle start 30 min after the last session, nothing due; Make GSC read of 2 Dec already recorded; stopped: no-worthwhile-work; resume: monitor 14:17Z, ACQ-603 and project step 15:00Z"
  },
- "last_verified_action": "ACQ-701 done 2026-12-07T10:25Z: Independent reader (agent in this session) checked commit b4b8896 of PR #220: 3 new quotations FOUND, 12 claims scope-checked, 0 scope defects, 0 corrections; …",
+ "last_verified_action": "ACQ-438 done 2026-12-07T10:27Z: Review PR #220 against main (branch claude/mesulam-family-groups, b4b8896 + 5a7ee23): one sourced paragraph in dementia-evaluation-parent-illinois on the Mesul…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -19684,16 +19702,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeCT2QUPEHEaMVttga",
-   "utc": "2026-12-07T10:25Z",
+   "utc": "2026-12-07T10:27Z",
    "since_utc": "2026-12-07T10:12Z",
-   "productive_min": 6,
+   "productive_min": 8,
    "deliverables": [
-    "verification:ops/reviews/live/dementia-evaluation-parent-illinois.md"
-   ],
-   "current": {
-    "what": "ACQ-702",
-    "since_utc": "2026-12-07T10:25Z"
-   }
+    "verification:ops/reviews/live/dementia-evaluation-parent-illinois.md",
+    "verification:ops/reviews/live/dementia-evaluation-parent-illinois.md",
+    "pr:220"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-07T02:17Z"
