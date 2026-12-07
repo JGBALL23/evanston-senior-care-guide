@@ -19571,13 +19571,17 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdr7um6kVjPKiAtE3A",
-   "utc": "2026-12-07T08:33Z",
+   "utc": "2026-12-07T08:36Z",
    "since_utc": "2026-12-07T08:27Z",
    "productive_min": 6,
    "deliverables": [
     "demand_topic:drafts 0b8671b",
     "guide:drafts b265e9c"
-   ]
+   ],
+   "current": {
+    "what": "ACQ-697",
+    "since_utc": "2026-12-07T08:33Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-07T02:17Z"
@@ -24066,9 +24070,9 @@
      212
     ],
     "owner_open": 3,
-    "cooldown_until_utc": "2026-12-07T08:58Z",
-    "last_planned_utc": "2026-12-05T08:58Z",
-    "last_plan_result": "5 Dec: no new Search Console read since 2 Dec (Make payload repeats read 2026-12-02T20:11Z, already recorded and planned 3 Dec). Rechecked candidates on main 209f38e: Medicare guide (1239 impr, 0 clicks) changed in 28 days and pending in package #188 (#189), element rule blocks; VA caregiver title …"
+    "cooldown_until_utc": "2026-12-09T08:36Z",
+    "last_planned_utc": "2026-12-07T08:36Z",
+    "last_plan_result": "7 Dec 2026: crawl of the live sitemap (83 URLs): every page 200, canonical self, one h1, description and structured data present, none noindex; all 79 main guides in the sitemap; only /privacy.html lacks a description and JSON-LD (no search demand, not a gap worth a PR). No new Search Console read …"
    },
    {
     "id": "technical",
@@ -24352,6 +24356,7 @@
    }
   ],
   "log": [
+   "2026-12-07T08:36Z search +0: 7 Dec 2026: crawl of the live sitemap (83 URLs): every page 200, canonical self, one h1, description and structured data present, none noindex; all 79 main gui…",
    "2026-12-07T08:28Z demand +2: Demand plan pass 7 Dec 2026. Read Google suggestions 7 Dec for elderly parent scammed (9), Illinois Medicaid asset limit (10), palliative care Medicare (10), p…",
    "2026-12-07T06:43Z distribution +0: 7 Dec 2026: read growth.json ready (19 post_text ready with slots 2-16 Dec, 4 of them past their slot and unposted: P-EV-WTC, P-HP-1204, P-EDG-1205-B, P-WNK-12…",
    "2026-12-07T05:55Z build +0: 7 Dec 2026: evidence read: Make Search Console read of 2 Dec (period 2-29 Nov, 136 queries with 3+ impressions, 31 pages), slugs on main (79) and drafts, DEMAN…",
@@ -24390,8 +24395,7 @@
    "2026-12-03T06:59Z conversion +0: Read 3 Dec 2026: outcomes --days 28 (44 genuine visitors: 29 Facebook, 3 search, 12 other; 2 checklist opens, 1 assessment start, 1 tour-form view, 0 inquiries…",
    "2026-12-03T06:44Z build +0: 3 Dec 2026: Search Console read of 2 Dec (period 2-29 Nov, 40 queries) against 65 slugs on main and 75 on drafts and DEMAND.md: every query with impressions ma…",
    "2026-12-03T06:44Z distribution +0: 3 Dec 2026: growth.json holds 19 post texts ready and 6 banked for the operator (posts are capped by group rules; operator last ran 03:50Z); channel_yield: D1 …",
-   "2026-12-02T19:57Z publish +0: Read 2 Dec 2026: package #143 and batch #148 merged 09:49Z and live 12:31Z (ops/live.json); no drafts page off main, so no page qualifies for a batch; #151 wai…",
-   "2026-12-02T18:32Z build +0: 2 Dec 18:3xZ: no new evidence since the 06:42Z pass: Search Console read still 25 Nov (top queries all Medicare/assisted-living, answered by live does-medicare…"
+   "2026-12-02T19:57Z publish +0: Read 2 Dec 2026: package #143 and batch #148 merged 09:49Z and live 12:31Z (ops/live.json); no drafts page off main, so no page qualifies for a batch; #151 wai…"
   ],
   "budget_hours_per_day": 18,
   "budget_hours_per_week": 0,
