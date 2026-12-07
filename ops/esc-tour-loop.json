@@ -18501,10 +18501,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-07T05:57Z",
+  "utc": "2026-12-07T06:12Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-464 done, ACQ-520 done, ACQ-465 done, ACQ-688 done, ACQ-689 done, ACQ-690 done, ACQ-691 done, ACQ-692 done, ACQ-693 done, ACQ-694 done, ACQ-517 waiting (8 Dec slot), ACQ-438 blocked (source gate)",
-  "why": "Worked: 3 live-page PRs (#215 falls, #216 legal aid, #217 memory care), all reader-verified and recut into package #214; stopped: no-worthwhile-work; resume: 06:42Z distribution planning"
+  "picked": "none",
+  "why": "Worked: idle start, nothing due; Gmail 0 tour requests in 3 days, 0 organization replies in 1 day; stopped: no-worthwhile-work; resume: 06:42Z distribution planning"
  },
  "last_verified_action": "ACQ-694 done 2026-12-07T05:55Z: Independent reader agent: the sentences commit 57434bc added to illinois-memory-care-assisted-living hold (21,418 facility-reported incidents, 1,063 qualified …",
  "last_stop": {
@@ -19482,14 +19482,65 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSazTspQmQjTSEBNvVV",
-   "utc": "2026-12-07T06:12Z",
-   "since_utc": "2026-12-07T06:12Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-07T02:17Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSazTspQmQjTSEBNvVV",
+    "start_utc": "2026-12-07T06:12Z",
+    "end_utc": "2026-12-07T06:12Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: idle start, nothing due; Gmail 0 tour requests in 3 days, 0 organization replies in 1 day; stopped: no-worthwhile-work; resume: 06:42Z distribution planning",
+    "done": 0,
+    "changed": 0,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-07T07:00Z",
+    "plan_due": true,
+    "saturated": [],
+    "budget_used_hours_24h": 2.2,
+    "budget_used_hours_7d": 8.4,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready: none; plan cooling until 06:42Z; sweeps live-accuracy 07:00Z, demand-questions 08:29Z; monitor done 02:17Z (Make GSC read of 2 Dec already recorded, next 14:17Z); backlog discovery resting until 8 Dec 01:52Z; frontier none open; projects 11 active, none due (next 15:00Z); project discovery not due; package #214 cut and recut today, next 8 Dec 05:00Z; event wait ACQ-622 unchanged; INSPECT I07 tour requests and replies clean",
+    "resume_when": "2026-12-07T06:42Z planner cooldown ends; live-accuracy sweep 07:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 30,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [
+     "planning: distribution"
+    ],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScytTJqHdjp1BBxvFg",
     "start_utc": "2026-12-07T05:27Z",
@@ -23761,77 +23812,12 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": false
-   },
-   {
-    "run": "cse_014eaiSeNTo7mbYE4rABvdnf",
-    "start_utc": "2026-12-04T16:57Z",
-    "end_utc": "2026-12-04T17:03Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: refilled six frontier questions and answered all six (F864 watch: title change held for PJ01's ~9 Dec read; F860, F862, F865 drop; F861, F863 watch, sources unreadable); stopped: no-worthwhile-work; resume: sweeps 18:02Z",
-    "done": 0,
-    "changed": 7,
-    "tasks": "none (frontier F860-F865)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-04T18:02Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 15.8,
-    "budget_used_hours_7d": 23.1,
-    "productive_min": 4,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Ready tasks: none. Monitor not due (15:00Z); Make Search Console read of 2 Dec already recorded. Plan not due (cooldown to 18:04Z); no sweep angle due (publish-ready 18:02Z, asset-gaps 18:03Z, draft-review 19:50Z). Backlog fallback resting until 23:31Z. Projects: none due (PJ01 waits for ~9 Dec read). Package: cut done today, next 5 Dec 05:00Z. Inspection rota current (inspect-log 4 Dec). Frontier: refilled F860-F865 and answered all six; The Knot browser fetch refused by a permission check (not retried). Event waits ACQ-396/484/513/516/517/520/598 unchanged, no new owner_decisions.",
-    "resume_when": "sweep angles publish-ready 18:02Z and asset-gaps 18:03Z; planner cooldown ends 18:04Z",
-    "sweep_due_left": [],
-    "sessions_24h": 63,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 6,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f861",
-      "frontier-f863",
-      "frontier-f865",
-      "frontier-f862",
-      "frontier-f860",
-      "frontier-f864"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "learn: open questions until 6 are open (0 now), then study and apply"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-07T05:57Z",
-   "eligible_now": 0,
+   "written_utc": "2026-12-07T06:12Z",
+   "eligible_now": 1,
    "next_due": [
-    {
-     "utc": "2026-12-07T06:42Z",
-     "what": "planner cooldown ends"
-    },
     {
      "utc": "2026-12-07T07:00Z",
      "what": "sweep angle live-accuracy"
@@ -23851,6 +23837,10 @@
     {
      "utc": "2026-12-07T15:00Z",
      "what": "project step"
+    },
+    {
+     "utc": "2026-12-07T17:44Z",
+     "what": "sweep angle competitor-gaps"
     }
    ]
   },
