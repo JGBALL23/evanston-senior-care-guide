@@ -740,25 +740,6 @@
    "found_utc": "2026-12-07T13:45Z",
    "note": "7 Dec 2026 (cse_014eaiSf3TZi5X7iD5bX4LuT): blocked by owner decision D-009 (6 Nov: title and H1 of independent-living-evanston unchanged), pinned by check-guides.js 'IL guide: title unchanged (D-009)'. Re-pinning a test is allowed only for a sourced correction or figure refresh, so the title change needs a yes. Decision for the next package: 'Retitle the independent living guide to Independent Living in Evanston, IL (it already sits at position 5.0 for that search)? A yes lifts D-009 and re-pins that one test.' A description-only change would not raise impressions, so nothing was built. Tried: git log and check-guides.js on main 7 Dec; stopped by: D-009 pin.",
    "waiting_for": "a yes or no on lifting D-009 for the independent living guide title (supervising session answers per OWNER'S WORD addendum)"
-  },
-  {
-   "id": "ACQ-712",
-   "task": "DAILY FLOOR, PARTNERS: grow the first-contact pool from a public registry (CMS Care Compare provider data: Medicare-certified hospices and home health agencies in Evanston and North Shore ZIP codes) and write up to 14 new first contacts, bringing growth.json ready emails from 136 to 150. Each: role address on the organisation's own site read today, duplicate check (Gmail in:sent to the domain, state.json domain hashes, growth.json, every proposal file), two sentences only that organisation could receive, variant D (no link), the disclosure, the name and the opt-out P.S.; similarity guard over the new batch together with r01 to r28.",
-   "workstream": "partnerships",
-   "lane": "partnerships",
-   "source": "plan",
-   "key": "partners:pool-registry-cms-2026-12-07",
-   "evidence": "7 Dec 2026: growth.json holds 136 ready email drafts (32 written today); ops/research/pool-2026-12.csv has 1 unwritten role address left (out of area). Addendum CUSTOMERS FIRST: write up to 50 a day until 150 are ready; grow the pool from registries.",
-   "expected_tour_acquisition_value": "Moves replies from a person: 14 more decision-closest agencies (hospice, home health) can receive the guide, which links families toward tour-path pages.",
-   "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "priority": 2,
-   "executor": "worker (research and preparation only)",
-   "done_when": "new proposal file with up to 14 emails and a not-written list with reasons; pool CSV rows appended; growth.json ready items added with not_before after the existing queue; guard passes; nothing sent",
-   "score": 3.0,
-   "status": "ready",
-   "found_utc": "2026-12-07T14:14Z"
   }
  ],
  "completed": [
@@ -18974,6 +18955,37 @@
    "lesson": "Two agencies in the same town with similar home-page claims need openings from different service lines (here: wound care and social work instead of staffing claims) to clear the guard.",
    "done_utc": "2026-12-07T14:12Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-712",
+   "task": "DAILY FLOOR, PARTNERS: grow the first-contact pool from a public registry (CMS Care Compare provider data: Medicare-certified hospices and home health agencies in Evanston and North Shore ZIP codes) and write up to 14 new first contacts, bringing growth.json ready emails from 136 to 150. Each: role address on the organisation's own site read today, duplicate check (Gmail in:sent to the domain, state.json domain hashes, growth.json, every proposal file), two sentences only that organisation could receive, variant D (no link), the disclosure, the name and the opt-out P.S.; similarity guard over the new batch together with r01 to r28.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "plan",
+   "key": "partners:pool-registry-cms-2026-12-07",
+   "evidence": "7 Dec 2026: growth.json holds 136 ready email drafts (32 written today); ops/research/pool-2026-12.csv has 1 unwritten role address left (out of area). Addendum CUSTOMERS FIRST: write up to 50 a day until 150 are ready; grow the pool from registries.",
+   "expected_tour_acquisition_value": "Moves replies from a person: 14 more decision-closest agencies (hospice, home health) can receive the guide, which links families toward tour-path pages.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "new proposal file with up to 14 emails and a not-written list with reasons; pool CSV rows appended; growth.json ready items added with not_before after the existing queue; guard passes; nothing sent",
+   "score": 3.0,
+   "status": "done",
+   "found_utc": "2026-12-07T14:14Z",
+   "result": "CMS Care Compare home health registry (data.cms.gov 6jpm-sxkc, read 7 Dec 2026): 110 Medicare home health agencies in Evanston and nearby towns; 77 not yet in the pool; 46 outside Des Plaines and Park Ridge checked for an official site and a role address on it. 5 usable (Covenant, Evanston; LKB, Lincolnwood; Aspire, Morton Grove; Aspira, Deerfield; Guardian, Northfield); every address and fact re-read by the worker on the agency's own page. 5 emails written (em-1211h01..h05, variants D, A, B, C, D, not before 11 Dec 14:00 UTC) in ops/proposals/pool-batch4-cms-home-health-2026-12.md; growth.json ready 136 -> 141. Gmail in:sent for the 5 domains: no hit; hashes clean. Similarity guard over the 5 new with r01-r28 and s01-s32: new 5 ok. Found across the two earlier batches: em-1210s19 reads 0.75 like em-1210r17 (both not before 10 Dec): for the supervising session to keep them on different days or rewrite. Not written: 3 free-mail, 1 named-person address, 2 form only, 2 sites down, 33 no own site. Floor (150 ready) not reached: the home health class near Evanston is exhausted for role addresses; Des Plaines and Park Ridge (31 unchecked) are farther from Evanston.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/pool-batch4-cms-home-health-2026-12.md"
+   },
+   "sources": [
+    "https://data.cms.gov/provider-data/dataset/6jpm-sxkc",
+    "the five agency pages named in the proposal file, read 7 Dec 2026"
+   ],
+   "lesson": "Most small Medicare home health agencies near Evanston have no site of their own or only free-mail; the CMS list adds few role addresses beyond IDPH. The next pool growth should come from a different class, not a further home health registry.",
+   "done_utc": "2026-12-07T14:25Z",
+   "minutes": 12
   }
  ],
  "blocked": [],
@@ -18984,7 +18996,7 @@
   "picked": "ACQ-704 done, ACQ-703 done, ACQ-705 waiting_on_owner (D-009 title pin), ACQ-706 done (PR #221), ACQ-707 done (PR #222), ACQ-708 done, ACQ-709 done, ACQ-710 done",
   "why": "Worked: follow-ups em-1207e/r rewritten (guard passes); PR #198 baseline and topic rule; PRs #221 and #222 for local search, reader-verified; monitor; stopped: no-worthwhile-work; resume: ACQ-603 and project step 15:00Z"
  },
- "last_verified_action": "ACQ-711 done 2026-12-07T14:12Z: Rewrote em-1210r06 (Ehsas Home Health, Lincolnwood) in ops/proposals/pool-batch2-registries-2026-12.md. New subject and body from the organisation's own home p…",
+ "last_verified_action": "ACQ-712 done 2026-12-07T14:25Z: CMS Care Compare home health registry (data.cms.gov 6jpm-sxkc, read 7 Dec 2026): 110 Medicare home health agencies in Evanston and nearby towns; 77 not yet in …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -19961,16 +19973,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSd6XoPtRVbEkeucEna",
-   "utc": "2026-12-07T14:17Z",
+   "utc": "2026-12-07T14:25Z",
    "since_utc": "2026-12-07T14:12Z",
-   "productive_min": 1,
+   "productive_min": 13,
    "deliverables": [
-    "email_draft:ops/proposals/pool-batch2-registries-2026-12.md#6"
-   ],
-   "current": {
-    "what": "ACQ-712",
-    "since_utc": "2026-12-07T14:14Z"
-   }
+    "email_draft:ops/proposals/pool-batch2-registries-2026-12.md#6",
+    "email_draft:ops/proposals/pool-batch4-cms-home-health-2026-12.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-07T13:58Z"

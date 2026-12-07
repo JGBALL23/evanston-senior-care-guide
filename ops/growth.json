@@ -1009,7 +1009,6 @@
   ]
  },
  "log": [
-  "2026-12-07T13:59Z ESCG worker cse_014eaiSf3TZi5X7iD5bX4LuT: ACQ-704 rewrote em-1207e and em-1207r from each organisation's own page; guard passes over em-1207p/c/e/r; brief set",
   "2026-12-06T15:10Z worker study F990 (Bohns): em-1210r01-r10 turned into variant D, a no-link first email asking 'May I send you the link?'; measure replies against the linked cells",
   "2026-12-06T15:20Z worker ACQ-679: 15 held emails rewritten (em-1210r09 r11 r13 r14 r16 r19 r22 r24; em-1208p17 p20 p29 p35 p36 p39 p42); 4 doubles marked 'duplicate, not sent' (ACE em-1129c, Options for Aging untagged 29 Nov item, Dwelling em-1204d, Northfield Township em-1207w)",
   "2026-12-03T05:48Z worker F224: email text ready for Evanston Latinos' community resources list (em-1203l)",
@@ -1048,7 +1047,8 @@
   "2026-12-04T11:55Z worker (F830): FOR THE OPERATOR: fb-rp-1130, fb-evsk-1202 and fb-nsh-1203 have no visible-outcome record after 24-96 h and 0 genuine visitors; check each group and record published/pending/declined in state.json (a pending post is not shipped)",
   "2026-12-04T12:05Z worker (F831): new class, Lewy body care partner group (Advocate Memory Center, Northbrook) proposal em-1214a ready for the operator, ops/proposals/advocate-memory-center-lbd-group.md",
   "2026-12-04T12:15Z worker (F832): APDA Illinois Chapter proposal em-1214b ready for the operator (care partner groups in Glenview, Northbrook, Northfield), ops/proposals/apda-illinois-chapter-care-partners.md",
-  "2026-12-05T06:07Z ESCG worker ACQ-623/624: 2 referrer emails prepared for ACT targets (em-1215a library social services, em-1215b congregation care team); ready_stock_hold superseded by the supervisor addendum of 5 Dec (keep 30 unsent ready)."
+  "2026-12-05T06:07Z ESCG worker ACQ-623/624: 2 referrer emails prepared for ACT targets (em-1215a library social services, em-1215b congregation care team); ready_stock_hold superseded by the supervisor addendum of 5 Dec (keep 30 unsent ready).",
+  "2026-12-07 worker ACQ-712: 5 home health first contacts ready (em-1211h01..h05, not before 11 Dec 14:00 UTC) from a CMS Care Compare pass; 41 agencies checked had no usable role address."
  ],
  "ready": [
   {
@@ -5797,6 +5797,91 @@
    "file": "ops/proposals/pool-batch3-fourth-pass-2026-12.md",
    "fields_checked": true,
    "created_utc": "2026-12-07T10:31Z"
+  },
+  {
+   "type": "email_draft",
+   "for": "supervising session",
+   "source": "ACQ-712",
+   "class": "home health",
+   "variant": "D",
+   "org": "Covenant Home Health Care, Evanston",
+   "status": "ready",
+   "tag": "em-1211h01",
+   "not_before_utc": "2026-12-11T14:00Z",
+   "weekend_ok": false,
+   "domain_sha256": "b86b5aed8e30b72d",
+   "page": "/guides/hospital-discharge-not-safe-to-go-home/",
+   "file": "ops/proposals/pool-batch4-cms-home-health-2026-12.md",
+   "note": "CMS Care Compare pass 7 Dec 2026; address and fact re-read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
+   "created_utc": "2026-12-07T14:40Z"
+  },
+  {
+   "type": "email_draft",
+   "for": "supervising session",
+   "source": "ACQ-712",
+   "class": "home health",
+   "variant": "A",
+   "org": "LKB Health Care, Lincolnwood",
+   "status": "ready",
+   "tag": "em-1211h02",
+   "not_before_utc": "2026-12-11T14:00Z",
+   "weekend_ok": false,
+   "domain_sha256": "e0062b21dd7eb2ba",
+   "page": "/guides/medicare-home-health-care/",
+   "file": "ops/proposals/pool-batch4-cms-home-health-2026-12.md",
+   "note": "CMS Care Compare pass 7 Dec 2026; address and fact re-read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
+   "created_utc": "2026-12-07T14:40Z"
+  },
+  {
+   "type": "email_draft",
+   "for": "supervising session",
+   "source": "ACQ-712",
+   "class": "home health",
+   "variant": "B",
+   "org": "Aspire Home Healthcare, Morton Grove",
+   "status": "ready",
+   "tag": "em-1211h03",
+   "not_before_utc": "2026-12-11T14:00Z",
+   "weekend_ok": false,
+   "domain_sha256": "b4f63dcfdb132190",
+   "page": "/guides/medicare-durable-medical-equipment-coverage/",
+   "file": "ops/proposals/pool-batch4-cms-home-health-2026-12.md",
+   "note": "CMS Care Compare pass 7 Dec 2026; address and fact re-read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
+   "created_utc": "2026-12-07T14:40Z"
+  },
+  {
+   "type": "email_draft",
+   "for": "supervising session",
+   "source": "ACQ-712",
+   "class": "home health",
+   "variant": "C",
+   "org": "Aspira Home Health, Deerfield",
+   "status": "ready",
+   "tag": "em-1211h04",
+   "not_before_utc": "2026-12-11T14:00Z",
+   "weekend_ok": false,
+   "domain_sha256": "b84a51e3d9d5dc4a",
+   "page": "/guides/home-care-or-assisted-living-illinois/",
+   "file": "ops/proposals/pool-batch4-cms-home-health-2026-12.md",
+   "note": "CMS Care Compare pass 7 Dec 2026; address and fact re-read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
+   "created_utc": "2026-12-07T14:40Z"
+  },
+  {
+   "type": "email_draft",
+   "for": "supervising session",
+   "source": "ACQ-712",
+   "class": "home health",
+   "variant": "D",
+   "org": "Guardian Home Health Care, Northfield",
+   "status": "ready",
+   "tag": "em-1211h05",
+   "not_before_utc": "2026-12-11T14:00Z",
+   "weekend_ok": false,
+   "domain_sha256": "bc77f0cdd0bc0754",
+   "page": "/guides/parent-keeps-falling-at-home-illinois/",
+   "file": "ops/proposals/pool-batch4-cms-home-health-2026-12.md",
+   "note": "CMS Care Compare pass 7 Dec 2026; address and fact re-read on the organisation's own site today; duplicate check clean (Gmail in:sent by domain, state.json and growth.json hashes). Ends with the opt-out P.S.",
+   "created_utc": "2026-12-07T14:40Z"
   }
  ]
 }
