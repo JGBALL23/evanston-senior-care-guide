@@ -18309,7 +18309,7 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-07T02:27Z",
+  "utc": "2026-12-07T02:57Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
   "picked": "none",
   "why": "Worked: idle start, nothing due; Gmail 0 tour requests in 3 days; stopped: no-worthwhile-work; resume: 05:00Z package cut"
@@ -19290,14 +19290,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScp85fMgpGD8qX7SJa",
-   "utc": "2026-12-07T02:57Z",
-   "since_utc": "2026-12-07T02:57Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-07T02:17Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScp85fMgpGD8qX7SJa",
+    "start_utc": "2026-12-07T02:57Z",
+    "end_utc": "2026-12-07T02:57Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: idle start, nothing due; Gmail 0 tour requests in 3 days; stopped: no-worthwhile-work; resume: 05:00Z package cut",
+    "done": 0,
+    "changed": 0,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 123,
+    "next_due_utc": "2026-12-07T05:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.3,
+    "budget_used_hours_7d": 8.6,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Started 29 min after cse_014eaiSedEoDp1SyHRBfZvgi closed no-worthwhile-work; nothing changed since. Ready 0; recheck_due 0; event wait ACQ-622 unchanged. Monitor not due (done 02:17Z). Search Console read of 2 Dec in the payload already recorded, skipped. Plan, sweeps, projects, project discovery, frontier (0 open) not due. Backlog fallback resting to 8 Dec 01:52Z. Package window opens 05:00Z; live-page tasks ACQ-438/464/465/517/520 wait for 06:00Z. Repeating the previous checks would be padding.",
+    "resume_when": "2026-12-07T05:00Z package cut; 06:00Z live-page tasks; or a tour request, partner reply, merge or new Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 29,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSedEoDp1SyHRBfZvgi",
     "start_utc": "2026-12-07T02:27Z",
@@ -23591,71 +23640,10 @@
      "learn: open questions until 6 are open (0 now), then study and apply"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSck3knFqV4gyiDQbFt",
-    "start_utc": "2026-12-04T12:33Z",
-    "end_utc": "2026-12-04T12:42Z",
-    "launch": "completion of cse_014eaiSdPeSr7H47vbH1ftJW",
-    "outcome": "Worked: 6 study blocks F843-F848 (roster +5 records, 10 planner-gated proposals unblocked, Northbrook call dropped from Joseph's list); stopped: no-worthwhile-work; resume: 15:00Z",
-    "done": 0,
-    "changed": 7,
-    "tasks": "none (frontier F843 act, F844 drop, F845 act, F846 watch, F847 act, F848 act)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-04T15:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 15.6,
-    "budget_used_hours_7d": 23.3,
-    "productive_min": 7,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "No ready task, plan, sweep, package or monitor due; projects none due until 15:00Z; backlog fallback resting until 23:31Z. Frontier refill: answered six (libraries, elder law, two congregation sets, proposal links after #168, Northbrook directory). Ready-stock hold (34 email drafts) blocks new drafts; Deerfield, Park Ridge, Kenilworth, Winnetka Congregational and Wilmette church sites unreadable here (watch).",
-    "resume_when": "2026-12-04T15:00Z: ACQ-076, ACQ-514 and the PJ08 step; 15:41Z monitor; a merge, a reply or a new Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 64,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 6,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f848",
-      "frontier-f847",
-      "frontier-f846",
-      "frontier-f845",
-      "frontier-f844",
-      "frontier-f843"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "learn: open questions until 6 are open (0 now), then study and apply"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-07T02:27Z",
+   "written_utc": "2026-12-07T02:57Z",
    "eligible_now": 0,
    "next_due": [
     {
