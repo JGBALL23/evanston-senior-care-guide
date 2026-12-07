@@ -18309,10 +18309,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-07T02:57Z",
+  "utc": "2026-12-07T03:57Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
   "picked": "none",
-  "why": "Worked: idle start, nothing due; Gmail 0 tour requests in 3 days; stopped: no-worthwhile-work; resume: 05:00Z package cut"
+  "why": "Worked: idle start, nothing due; Gmail 0 tour requests in 3 days, 0 organization replies in 1 day; stopped: no-worthwhile-work; resume: 05:00Z package cut"
  },
  "last_verified_action": "ACQ-685 done 2026-12-07T02:15Z: PR #213 (claude/tour-questions-families-20261207, head 66be440) adds the five questions families suggested to the homepage #tour section as a collapsed row 'Fi…",
  "last_stop": {
@@ -19290,14 +19290,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdowT7cxXATM1jjznR",
-   "utc": "2026-12-07T03:57Z",
-   "since_utc": "2026-12-07T03:57Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-07T02:17Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdowT7cxXATM1jjznR",
+    "start_utc": "2026-12-07T03:57Z",
+    "end_utc": "2026-12-07T03:57Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: idle start, nothing due; Gmail 0 tour requests in 3 days, 0 organization replies in 1 day; stopped: no-worthwhile-work; resume: 05:00Z package cut",
+    "done": 0,
+    "changed": 0,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 63,
+    "next_due_utc": "2026-12-07T05:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.3,
+    "budget_used_hours_7d": 8.5,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Started 59 min after cse_014eaiScp85fMgpGD8qX7SJa closed no-worthwhile-work; nothing changed since. Ready 0; recheck_due 0; event wait ACQ-622 unchanged. Monitor not due (done 02:17Z). Search Console read of 2 Dec in the payload already recorded, skipped. Plan, sweeps, projects, project discovery, frontier (0 open) not due. Backlog fallback resting to 8 Dec 01:52Z. Package window opens 05:00Z; live-page tasks ACQ-438/464/465/517/520 wait for 06:00Z. Repeating the previous checks would be padding.",
+    "resume_when": "daily package cut 7 Dec 05:00Z; live-page tasks 06:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 29,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScp85fMgpGD8qX7SJa",
     "start_utc": "2026-12-07T02:57Z",
@@ -23589,62 +23638,10 @@
      "learn: open questions until 6 are open (0 now), then study and apply"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSaiB6XGjaeJ5R16net",
-    "start_utc": "2026-12-04T12:43Z",
-    "end_utc": "2026-12-04T12:45Z",
-    "launch": "completion of cse_014eaiSck3knFqV4gyiDQbFt",
-    "outcome": "Worked: checked queue, rota, frontier and roster; nothing new and due; stopped: usage-reserve (discovery share 933 of 960 min in 24h); resume: 15:00Z ACQ-076/ACQ-514 and project step, 15:13Z post visibility, 15:30Z F334",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-04T15:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 15.6,
-    "budget_used_hours_7d": 23.0,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "usage-reserve",
-    "considered": "ready: none. package: cut today. monitor: not due until 15:41Z. sweep/plan: none due. projects: none due. project discovery: no lens due. fallback: resting until 23:31Z. frontier: 0 open due (F334 not before 15:30Z); 148 answered in the last 24 h. INSPECT rota: every row inside its interval (post visibility for fb-nsh-1203 is due 15:13Z; last-tour-notification test line already set for 5 Dec). Refill candidates checked against the 900 existing questions and found already covered: referral practice/CMSA (F725, F782), Cialdini, life plan and downsizing (38 independent-living, 31 downsizing questions), townships (New Trier, Niles, Northfield, Moraine), wedding venues, campus visits, funeral ho…",
-    "resume_when": "2026-12-04T15:00Z: ACQ-076, ACQ-514 and a project step fall due; 15:13Z post-visibility check for fb-nsh-1203; 15:30Z F334; 15:41Z monitor",
-    "sweep_due_left": [],
-    "sessions_24h": 65,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "learn: open questions until 6 are open (0 now), then study and apply"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-07T02:57Z",
+   "written_utc": "2026-12-07T03:57Z",
    "eligible_now": 0,
    "next_due": [
     {
