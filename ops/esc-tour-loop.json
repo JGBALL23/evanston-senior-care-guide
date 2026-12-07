@@ -20036,8 +20036,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSc8yNmDx5KxPsXAag8",
-   "utc": "2026-12-07T14:57Z",
-   "since_utc": "2026-12-07T14:57Z"
+   "utc": "2026-12-07T15:00Z",
+   "since_utc": "2026-12-07T14:57Z",
+   "productive_min": 0,
+   "deliverables": [
+    "project:PJ08 build",
+    "project:PJ07 measure",
+    "project:PJ09 build"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-07T13:58Z"
@@ -43923,7 +43929,7 @@
     "metric": "Listing live on evchicago.org (curl of /housing or /social-services-support shows an evanstonseniorcareguide.com link: scoreboard placements_live); genuine visitors with the em- tag of the draft and referrers from evchicago.org (Netlify monitor); a reply recorded by hash in outreach_watch.",
     "why": "Read 28 Nov 2026: (1) evchicago.org/resources, /housing and /social-services-support (Edgewater Village Chicago, a volunteer-led 501(c)(3) aging-in-place village, free, open to any Chicago resident, office at the Edgewater senior satellite center): the Housing page lists CHA senior housing, the Jane Addams Senior Caucus and Google-doc lists of senior and affordable buildings in Edgewater, Rogers Park and Uptown, and nothing on assisted living, supportive living or paying for care; the Social Services page and the Health page link outside informational sites (Solo-Agers guides from soa.org, AgeRight.org, BenefitsCheckUp, WebMD 'Medicare parts explained', AARP), so a free informational guide fits its listing practice; published general address info@evchicago.org ('Website questions'). (2) Gmail in:sent evchicago.org: none; sha256 domain 4411ded0c91f1cf3 not in state.json or growth.json; no map item names it. (3) R8 (aging-in-place villages and housing counselors) has two shipped proposals (North Shore Village Network 18 Nov, Open Communities 25 Nov) and no reply: under the three-before-a-response rule one more is allowed; it is not a closed class. (4) cloud.json/state.json: Rogers Park News (49.5K) post fb-rp-1122 brought the best measured yield (7 genuine visitors); Edgewater and Rogers Park border Evanston and its communities. (5) Live on main and checked 28 Nov (HTTP 200): /guides/illinois-supportive-living-program/ (reviewed 18 Oct 2026) and /guides/levels-of-senior-care-explained/ (reviewed 18 Oct 2026), so nothing waits for Joseph's merge.",
     "plan": "1 Prepare (28 Nov, done in discovery): verdict ACT for evchicago.org Housing page, proposal text below. 2 Execute: at the first session on 29 Nov Chicago (after 06:00Z; 28 Nov already holds two drafts, the daily cap), step 8c: re-run the Gmail in:sent duplicate check, create one Gmail draft to the published address with the text below and tag em-<MMDD><letter>, add the growth.json ready item (type email_draft, for operator, status ready, ref the tag, domain_sha256 4411ded0c91f1cf3). 3 Measure: monitor per_tag for the tag and evchicago.org referrers for 21 days after the operator ships; curl evchicago.org/housing weekly for a link. 4 Extend: only on a reply or a listing, look for the next village with a public resource list (The Village Chicago has no resources page today: /resources/ 404 on 28 Nov). Proposal text (operator replaces <TAG>):\nHello Edgewater Village Chicago team,\n\nYour Resources page on Housing lists CHA senior housing, the Jane Addams Senior Caucus and senior buildings in Edgewater, Rogers Park and Uptown. When a member needs more help than an apartment gives, families ask what assisted living costs and whether Illinois Medicaid can pay. Two free pages may help there:\n\nIllinois Supportive Living Program explained (Medicaid-funded assisted living and what a resident still pays): https://evanstonseniorcareguide.com/guides/illinois-supportive-living-program/?ref=<TAG>\nAssisted living, memory care, skilled nursing and rehab, side by side: https://evanstonseniorcareguide.com/guides/levels-of-senior-care-explained/?ref=<TAG>\n\nEach figure links to its Illinois or federal source; no sign-up and no ads. Home page: https://evanstonseniorcareguide.com/?ref=<TAG>\n\nDisclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.\nJoseph Gonzales\n",
-    "next_step": "Measure em-1129a visitors and evchicago.org referrers after the operator ships (not before 30 Nov 15:00Z); weekly curl of evchicago.org/housing for a link",
+    "next_step": "Read ?ref=em-1129a and evchicago.org referrers in Netlify at +24h and +72h of the 7 Dec 13:39Z send, Gmail for a reply; curl evchicago.org/housing for a link on 14 Dec; kill clock to 28 Dec.",
     "kill_when": "No reply, no listing and no tagged visitor 21 days after the operator ships the proposal: record it, count R8 at three proposals without response, and send nothing more of this kind.",
     "stage": "measure",
     "id": "PJ07",
@@ -43942,11 +43948,17 @@
       "run": "cse_014eaiScmMPc2UEoDUfoat8T",
       "result": "Execute step done 29 Nov 2026: duplicate check re-run today (Gmail in:sent evchicago.org: none; domain hash 4411ded0c91f1cf3 not in state.json or growth.json); evchicago.org/housing fetched today: CHA, Jane Addams Senior Caucus and three Google-doc building lists, no link to the site; both target guides (illinois-supportive-living-program, levels-of-senior-care-explained) HTTP 200 today. One Gmail draft created to the site's published general address with the stored PJ07 text and tag em-1129a; growth.json ready item added (email_draft, for operator, not_before 30 Nov 15:00Z). Artifact: Gmail draft + growth.json ready em-1129a. Next: measure per_tag em-1129a and evchicago.org referrers for 21 days after the operator ships; curl evchicago.org/housing weekly.",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-07T15:00Z",
+      "run": "cse_014eaiSc8yNmDx5KxPsXAag8",
+      "result": "7 Dec 2026 (cse_014eaiSc8yNmDx5KxPsXAag8). em-1129a (Edgewater Village Chicago, aging-in-place village) was shipped by the operator today at 13:39Z (ops/growth.json). Netlify request logs for the 24 hours to 14:57Z, all URLs with a query string (pages 1-2 of urls_with_query, read this session): no request carrying ?ref=em-1129a yet, and no evchicago.org referrer. Gmail in:inbox newer_than:3d: no organization reply (only automated notices from Google, Make, Airtable, Nextdoor, ManyChat). 80 minutes after the send this is not a result; the 21-day kill clock now runs from 7 Dec 13:39Z (to 28 Dec). Next: read ?ref=em-1129a and evchicago.org referrers at +24h and +72h, and curl evchicago.org/housing weekly for a link.",
+      "stage": "measure"
      }
     ],
     "lens": "intermediaries",
-    "not_before_utc": "2026-12-07T15:00Z",
-    "updated_utc": "2026-11-29T06:12Z",
+    "not_before_utc": "2026-12-08T15:00Z",
+    "updated_utc": "2026-12-07T15:00Z",
     "email_results_note": "Not a measurement of the channel (ESCG worker ACQ-379, 1 Dec 2026, ops/research/outreach-email-audit-2026-12-01.md): all 13 outreach emails sent 18-25 Nov showed a google.com/url redirect address as their visible link text, 9 of them came from a second Gmail identity with an unrelated display name, and the essay had an empty phone line. 0 replies and 0 visitors from emails that looked like spam say nothing about whether this channel works. For PJ07: the Edgewater Village draft (em-1129a, unsent) has three broken links; send only a version composed in Gmail's own window."
    },
    {
@@ -43955,7 +43967,7 @@
     "metric": "Replies and placements after an offer of the sheet; downloads of the sheet; genuine visitors and tour-form views with a referrer tag.",
     "why": "30 Nov 2026 (corrected 00:24Z; each item re-read in the records). By the scoreboard 11 referral emails sent since 18 Nov (the operator's action log holds 13 completed email actions, one of them to a local publication), 0 replies from an organization, 0 placements (ops/cloud.json scoreboard.totals and outside_links). By the records the emails asked organizations to list the guide and linked its home page (ops/state.json outreach.tags; ops/cloud.json outside_links.method); nothing in the records shows an offer of something an office can hand to a family. On 25 Nov the operator held the one allowed follow-up: \"no new content since 18 Nov that would add something useful (a bare reminder would be spam); revisit when a new verified resource ships\" (ops/state.json, P-OUT-FOLLOWUP). The who-to-call page (pull request #106, not yet live when this was written) is the content for such a sheet. The owner on 29 Nov: \"how about other stuff that focuses on getting us tours\". Supervisor's judgment, NOT evidence: an office passes on a printed sheet of local numbers more readily than it adds a link. The kill rule tests it.",
     "plan": "1. A one-page printable of the who-to-call page: the same numbers, each with its source and the date checked, and the standard disclosure line; offered the way the tour checklist is offered. 2. A short page for professionals: what the guide is, the two printables, the disclosure. 3. Follow-up drafts that offer the sheet, through the operator and within his limits. 4. Measure replies, downloads and tagged visitors.",
-    "next_step": "After 7 Dec 15:00Z: read Netlify ?ref=em- requests (PDFs included, user agents checked) for the planner offers shipped 4 Dec, and Gmail for replies; a reply or a second tagged open from the same class decides the next offers to that class (senior move managers first).",
+    "next_step": "After 8 Dec 15:00Z: read Netlify ?ref=em-1207g/h/i (move-manager planner offers, +72h) and em-1210i, em-1205h, and Gmail for replies; a reply or a tagged open from a second move manager widens that class; none by 10 Dec keeps the class at four offers.",
     "kill_when": "By 31 Dec 2026: 20 offers of the sheet made and no reply, no placement and no tagged visitor.",
     "id": "PJ08",
     "status": "waiting",
@@ -44039,10 +44051,16 @@
       "run": "cse_014eaiSepAd2utNdhF7wqbY3",
       "result": "5 Dec 2026 (cse_014eaiSepAd2utNdhF7wqbY3). Read Netlify request logs 4 Dec 15:00Z-5 Dec 15:00Z for every ?ref=em- address. One probable genuine referrer-tagged open: /downloads/senior-living-planner.pdf?ref=em-1210i (the planner offer to a senior move manager, shipped 4 Dec 14:38Z), 5 Dec 01:01Z (4 Dec 19:01 Chicago), iPhone Safari on a US mobile network located in Chicago, no referrer (an email app): the first referrer-tagged PDF open from any offer. Not proof of a family or a placement (it could be the recipient previewing, or the sender checking the link), and no landing beacon fires on a PDF, so the monitor's per_tag counts missed it. em-1215a/b/c hits at 06:06-06:08Z were curl (our own link checks), not visitors. em-1205h (home care offer, shipped 4 Dec 14:36Z): no tagged request yet. Gmail in:inbox newer_than:2d: no organization reply (only automated notices). Kill count: offers shipped and read, 0 replies, 0 placements, 1 probable tagged open.",
       "stage": "build"
+     },
+     {
+      "utc": "2026-12-07T15:00Z",
+      "run": "cse_014eaiSc8yNmDx5KxPsXAag8",
+      "result": "7 Dec 2026 (cse_014eaiSc8yNmDx5KxPsXAag8). Netlify request logs for the 24 hours to 14:57Z (urls_with_query pages 1-2; request detail read this session). em-1210i (planner PDF offer to a senior move manager, shipped 4 Dec 14:38Z): two more requests of /downloads/senior-living-planner.pdf?ref=em-1210i on 7 Dec 01:17Z (19:17 Chicago, 6 Dec), iPhone Safari (iOS 18), no referrer, located Skokie; the first and the second were a few seconds apart (a reopen). This is the second tagged open from the same offer (the first was 5 Dec 01:01Z, iPhone Safari, Chicago). Likely the same recipient re-opening the planner two days later, which shows the sheet was kept rather than ignored; still no reply, no placement and no landing on a page, so not a family visit. em-1205h (home care offer): no tagged request. em-1207vb (Caregiver Resource Center, shipped 13:41Z today): one request at 13:41:50Z, one minute after the send, the sender's own link check, not a visitor. Gmail in:inbox newer_than:3d: no organization reply. Three more planner offers to move managers (em-1207g, em-1207h, em-1207i, shipped Sat 5 Dec 22:10Z): no tagged request in the 24 hours Netlify keeps (6 Dec 15:00Z-7 Dec 14:57Z; the first day after the send is past the window). Reading for the next-step rule: the move-manager class now has a repeat open of the planner offer and no other class has any; under the project's rule this points the next offers to senior move managers first (planner offer, same form); four move-manager offers are now out, so the next read at +72h of the 5 Dec sends decides whether to widen that class before writing more. Kill count stays below the 20-offer mark for a decision by 31 Dec.",
+      "stage": "build"
      }
     ],
-    "updated_utc": "2026-12-05T15:11Z",
-    "not_before_utc": "2026-12-07T15:00Z",
+    "updated_utc": "2026-12-07T15:00Z",
+    "not_before_utc": "2026-12-08T15:00Z",
     "priority": 1
    },
    {
@@ -44051,7 +44069,7 @@
     "metric": "Genuine visitors, checklist opens and tour-form views from posts that use the calculator as their hook; outside pages that link to it.",
     "why": "30 Nov 2026 (corrected 00:24Z; each item re-read in the records). Facebook groups are the only channel with visitors: 21 of 33 genuine visitors in the 7 Chicago days 23-29 Nov (ops/cloud.json scoreboard.daily). The operator may not post the same text twice within 7 days, so every week needs a new hook. Whether a cost hook pulls is NOT known: experiment E1 (cost-guide hook, Wilmette, 18 Nov) has no recorded result; its link tag was malformed on 7 of 9 landings (ops/cloud.json opportunities, OP1-wil-link-tag) and the operator was stopped from 19 Nov 16:22Z to 21 Nov 02:25Z, across both measuring times. The only query in the 25 Nov Search Console read that names a town is 'assisted living cost evanston il' (5 impressions, position 78). The owner on 29 Nov: \"how about other stuff that focuses on getting us tours\". Supervisor's judgment, NOT evidence: a tool that gives a family its own number is a stronger offer in a post than an article. The kill rule tests it; the first post with it must carry a clean tag so that it can be measured.",
     "plan": "1. One page with a calculator: kind of care, number of years, yearly increase; the result from the survey medians for the Chicago area that the cost guide already cites, with source and date. It says plainly that it is an estimate and shows no community's own prices. Nothing the visitor enters is stored or sent. 2. One Facebook post text that uses it as the hook, for the operator. 3. Measure by tag.",
-    "next_step": "fb-hp-1204 posted (growth.json status shipped with a time) or 11 Dec 15:08Z for fb-nsh-1210; then measure each tag at +24h and +48h from its post time.",
+    "next_step": "fb-hp-1204 or fb-hp-1211 posted (growth.json shipped with a time), or 11 Dec 15:08Z for fb-nsh-1210; then measure each tag at +24h and +48h from its post time.",
     "kill_when": "By 15 Jan 2027: three posts with the calculator as hook and fewer than 10 genuine visitors from them in total.",
     "id": "PJ09",
     "status": "waiting",
@@ -44082,10 +44100,16 @@
       "run": "cse_014eaiSepAd2utNdhF7wqbY3",
       "result": "5 Dec 2026 (cse_014eaiSepAd2utNdhF7wqbY3). Nothing to measure: fb-hp-1204 (P-HP-1204, calculator hook, Highland Park group) is still status ready in ops/growth.json, never posted; the outreach operator's last run is 4 Dec 15:17Z (ops/state.json). Netlify 4 Dec 15:00Z-5 Dec 15:00Z shows no ?ref=fb-hp-1204 request; the calculator page had 4 requests, none tagged. The +24h/+48h measurement starts from the post time once the operator posts it; fb-nsh-1210 is due 11 Dec.",
       "stage": "build"
+     },
+     {
+      "utc": "2026-12-07T15:00Z",
+      "run": "cse_014eaiSc8yNmDx5KxPsXAag8",
+      "result": "7 Dec 2026 (cse_014eaiSc8yNmDx5KxPsXAag8). Nothing to measure: fb-hp-1204 (P-HP-1204, the calculator-hook post for the Highland Park group) is still status ready in ops/growth.json, never posted; the operator's last run is 7 Dec 14:01Z (ops/state.json) and it shipped emails today but no post. Netlify 24 hours to 14:57Z: /guides/senior-care-cost-calculator/ had 3 requests, none tagged; no ?ref=fb-hp-1204. Other Facebook tags still bring landings on the cost guide (fb-nsh-1203: 7 requests including fbclid, fb-evsk-1202: 1), so cost hooks do pull clicks in North Shore groups; the calculator itself has not yet been tested as a hook. Next: fb-nsh-1210 on 10-11 Dec or fb-hp-1204/1211 when posted; measure each at +24h and +48h from post time.",
+      "stage": "build"
      }
     ],
-    "updated_utc": "2026-12-05T15:11Z",
-    "not_before_utc": "2026-12-07T15:00Z",
+    "updated_utc": "2026-12-07T15:00Z",
+    "not_before_utc": "2026-12-11T15:08Z",
     "priority": 3
    },
    {
