@@ -19838,10 +19838,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-07T21:49Z",
+  "utc": "2026-12-07T21:58Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-733 done, ACQ-734 done, ACQ-735 done, ACQ-736 done, ACQ-737 done, ACQ-738 done (reopened), ACQ-739 done, ACQ-740 done (reopened), ACQ-741 done, ACQ-742 done",
-  "why": "Worked: 54 public offices checked, 10 senior resource pages, 8 emails prepared; statewide who-to-call page built, reviewed and verified on drafts; stopped: no-worthwhile-work; resume: channel-yield sweep 23:57Z"
+  "picked": "none",
+  "why": "Worked: inspected the operator's 21:03Z reply (em-1207q) clean and the office's 21:12Z thank-you (not a new reply); tour requests 0; stopped: no-worthwhile-work; resume: channel-yield sweep 23:57Z"
  },
  "last_verified_action": "ACQ-742 done 2026-12-07T21:49Z: Reader agent checked drafts 3173bcd: the Home Care Ombudsman sentence now names the four HCBS waivers its page lists; same scope; quotecheck 7/7, 14 pages read…",
  "last_stop": {
@@ -20828,14 +20828,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSc955K2XBrNKbFSowE",
-   "utc": "2026-12-07T21:58Z",
-   "since_utc": "2026-12-07T21:57Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-07T13:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSc955K2XBrNKbFSowE",
+    "start_utc": "2026-12-07T21:57Z",
+    "end_utc": "2026-12-07T21:58Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: inspected the operator's 21:03Z reply (em-1207q) clean and the office's 21:12Z thank-you (not a new reply); tour requests 0; stopped: no-worthwhile-work; resume: channel-yield sweep 23:57Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-07T23:57Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.5,
+    "budget_used_hours_7d": 8.3,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready 0; monitor not due (13:58Z); payload GSC read 2026-12-02T20:11Z already recorded; plan not due (cooldown to 05:27Z); sweeps none due (channel-yield 23:57Z, search-presence 8 Dec 05:00Z); backlog fallback resting to 8 Dec 01:52Z; frontier 0 open, not due; projects none due; project discovery not due; package cut today (next 8 Dec 05:00Z); INSPECT rota: same-day send inspection of the 21:03Z operator reply clean, I07 inbox and tour requests 0 new, other rows within interval; partner floor 154 ready (previous session)",
+    "resume_when": "channel-yield sweep 2026-12-07T23:57Z; backlog discovery 8 Dec 01:52Z; monitor 01:58Z; package cut 05:00Z; or a reply from a person",
+    "sweep_due_left": [],
+    "sessions_24h": 37,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeTe6QMY5Ng3HsNVEf",
     "start_utc": "2026-12-07T21:12Z",
@@ -24987,64 +25036,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScfXtqwcpwF49Fazrt",
-    "start_utc": "2026-12-05T10:27Z",
-    "end_utc": "2026-12-05T10:34Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: PR #192 contact line in guide footers + 2-1-1 listing text ready; PR #193 calculator link verified by reader; stopped: no-worthwhile-work; resume: monitor 14:43Z or package cut 6 Dec 05:00Z",
-    "done": 3,
-    "changed": 3,
-    "tasks": "ACQ-637 done, ACQ-600 done, ACQ-638 done",
-    "next": "no",
-    "wake_minutes": 219,
-    "next_due_utc": "2026-12-05T14:43Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 6.3,
-    "budget_used_hours_7d": 15.0,
-    "productive_min": 6,
-    "deliverables": [
-     "pr:#192",
-     "verification:ops/reviews/live/home-care-or-assisted-living-illinois.md",
-     "pr:#193"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready: ACQ-637 and ACQ-600 worked; recheck ACQ-600 made ready; plan not due (no plannable lane); sweep none due; frontier not due (147 answered in 24h); project steps and project discovery not due; backlog discovery resting until 2026-12-06T00:35Z; partners stock 30 ready emails (target met; ready_stock_hold); listings: 2-1-1 prepared, others settled in ops/research/listings-2026-12-05.md; top-impression page does-medicare-pay-for-senior-care changed on main 5 Dec (measure first); drafts builds blocked 10:45-13:15Z by the drafts routine window; GSC read of 2 Dec already recorded",
-    "resume_when": "monitor due 2026-12-05T14:43Z; ACQ-007/076/510/511 rechecks 15:00Z; package cut 2026-12-06T05:00Z (PR #192, #193 go in)",
-    "sweep_due_left": [],
-    "sessions_24h": 41,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-07T21:49Z",
+   "written_utc": "2026-12-07T21:58Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -25106,7 +25101,7 @@
    "merged_utc": "2026-12-07T09:49Z",
    "merge_sha": "fb3fd3be0678dcfe2927fcfe07b9a963cd4b7dce"
   },
-  "next_discovery": "SC6 comes due 21:40Z and the channel-yield sweep 23:57Z; backlog discovery rests until 8 Dec 01:52Z; the 8 Dec package cut (05:00Z) takes #227 (palliative care publish batch) and the FOR THE OPERATOR note on the MOW NEI mailbox. Email-copy changes wait for the per-version reply read of Wed 9 Dec (ACQ-728).",
+  "next_discovery": "Channel-yield sweep due 7 Dec 23:57Z; backlog discovery and monitor from 8 Dec 01:52Z; package cut 05:00Z. Nothing waits on Joseph beyond the 7 Dec package lines; the State Representative office said it will update its seniors page (check from 10 Dec).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
