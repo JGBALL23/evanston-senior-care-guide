@@ -740,6 +740,44 @@
    "status": "waiting_on_data",
    "not_before_utc": "2027-01-02T15:00Z",
    "found_utc": "2026-12-05T05:13Z"
+  },
+  {
+   "id": "ACQ-695",
+   "task": "Build a guide on drafts: our elderly parent keeps getting scammed: what to do first in Illinois (stop the money, report it: Illinois Attorney General senior fraud line, FTC, Adult Protective Services for financial exploitation, Senior Medicare Patrol for Medicare fraud), how to protect the parent's money going forward (Power of Attorney for Property, money management program), and when repeated scams are a sign a parent needs more help or a supervised setting",
+   "workstream": "build",
+   "lane": "demand",
+   "source": "plan",
+   "key": "demand:elderly-parent-keeps-getting-scammed-illinois",
+   "evidence": "Google suggestions read 7 Dec 2026: 'elderly parent keeps getting scammed', 'elderly parent got scammed', 'what do i do if my elderly parent is being scammed', 'what to do if your elderly parent is being scammed', 'how to protect elderly parents from scams', 'what to do if your parents get scammed' (9 suggestions for 'elderly parent scammed'). No guide on main or drafts covers it: grep of main build-guides.py 7 Dec 2026 finds 'scam' once (a life-insurance aside); illinois-elder-abuse-reporting covers APS reports in general, not stranger scams or protecting a parent's accounts; DEMAND.md Open and Done do not list it.",
+   "expected_tour_acquisition_value": "Moves search impressions and clicks from adult children at an early decision point (repeated scams are a common sign a parent can no longer manage alone); the guide links to the money-management, Power of Attorney for Property and living-alone guides and the assessment, which lead those near a care decision toward the tour request.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "guide committed on drafts with ROUTINE.md's five checks passing, quotation checker all FOUND, DEMAND.md Done line added, independent review task queued",
+   "score": 3.0,
+   "status": "ready",
+   "found_utc": "2026-12-07T08:28Z"
+  },
+  {
+   "id": "ACQ-696",
+   "task": "Add one evidence-backed topic to DEMAND.md ## Open on drafts for the 6 AM drafts routine: does Medicare pay for palliative care for our parent (what Part A and Part B cover, how it differs from hospice, what a Medicare Advantage plan may add), and how a family near Evanston asks for it",
+   "workstream": "demand",
+   "lane": "demand",
+   "source": "plan",
+   "key": "demand:palliative-care-medicare-parent",
+   "evidence": "Google suggestions read 7 Dec 2026 for 'palliative care medicare': 'palliative care medicare coverage', 'palliative care medicare advantage', 'palliative care medicare guidelines', 'palliative care medicare benefits', 'palliative care medicare part b', 'palliative care medicare part a', 'palliative care criteria medicare' (10 suggestions). Search Console (Make read of 2 Dec 2026): Medicare coverage queries bring most of the site's impressions (does-medicare-pay-for-senior-care 1,239). No guide on main or drafts is about palliative care: main build-guides.py mentions 'palliative' once, inside medicare-hospice-benefit-explained; DEMAND.md Open and Done do not list it.",
+   "expected_tour_acquisition_value": "Search impressions and clicks from families of a seriously ill parent, the stage when a care setting is being decided; the drafts routine writes it at no build cost to this session.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 1,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "topic line committed under DEMAND.md ## Open on drafts before 10:45 UTC, with evidence type, venue kind and date and the closest existing guide",
+   "score": 9.0,
+   "status": "ready",
+   "found_utc": "2026-12-07T08:28Z"
   }
  ],
  "completed": [
@@ -19490,7 +19528,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdr7um6kVjPKiAtE3A",
-   "utc": "2026-12-07T08:27Z",
+   "utc": "2026-12-07T08:28Z",
    "since_utc": "2026-12-07T08:27Z"
   },
   "monitor": {
@@ -23961,9 +23999,9 @@
     "plan_cooldown_hours": 24,
     "open_prs": [],
     "owner_open": 0,
-    "cooldown_until_utc": "2026-12-07T08:29Z",
-    "last_planned_utc": "2026-12-06T08:29Z",
-    "last_plan_result": "Demand plan pass 6 Dec 2026. Read: Google suggestions 6 Dec for reverse mortgage + assisted living (4 phrasings), Medicare observation status (3), hospice in assisted living (7), nursing home and Social Security (10), Medicare Advantage in nursing homes, Medicaid assisted living Illinois, memory ca…"
+    "cooldown_until_utc": "",
+    "last_planned_utc": "2026-12-07T08:28Z",
+    "last_plan_result": "Demand plan pass 7 Dec 2026. Read Google suggestions 7 Dec for elderly parent scammed (9), Illinois Medicaid asset limit (10), palliative care Medicare (10), parent with dementia refuses (10), sundowning, elderly parent hoarding (5), assisted living and Social Security check (6), can assisted livin…"
    },
    {
     "id": "search",
@@ -24266,6 +24304,7 @@
    }
   ],
   "log": [
+   "2026-12-07T08:28Z demand +2: Demand plan pass 7 Dec 2026. Read Google suggestions 7 Dec for elderly parent scammed (9), Illinois Medicaid asset limit (10), palliative care Medicare (10), p…",
    "2026-12-07T06:43Z distribution +0: 7 Dec 2026: read growth.json ready (19 post_text ready with slots 2-16 Dec, 4 of them past their slot and unposted: P-EV-WTC, P-HP-1204, P-EDG-1205-B, P-WNK-12…",
    "2026-12-07T05:55Z build +0: 7 Dec 2026: evidence read: Make Search Console read of 2 Dec (period 2-29 Nov, 136 queries with 3+ impressions, 31 pages), slugs on main (79) and drafts, DEMAN…",
    "2026-12-07T05:55Z publish +0: 7 Dec 2026 06:0xZ: drafts (1d2b4c9) has no page that is not on main (79 slugs on main, 67 on drafts, none missing from main); DEMAND.md Open is empty; package …",
@@ -24304,8 +24343,7 @@
    "2026-12-03T06:44Z build +0: 3 Dec 2026: Search Console read of 2 Dec (period 2-29 Nov, 40 queries) against 65 slugs on main and 75 on drafts and DEMAND.md: every query with impressions ma…",
    "2026-12-03T06:44Z distribution +0: 3 Dec 2026: growth.json holds 19 post texts ready and 6 banked for the operator (posts are capped by group rules; operator last ran 03:50Z); channel_yield: D1 …",
    "2026-12-02T19:57Z publish +0: Read 2 Dec 2026: package #143 and batch #148 merged 09:49Z and live 12:31Z (ops/live.json); no drafts page off main, so no page qualifies for a batch; #151 wai…",
-   "2026-12-02T18:32Z build +0: 2 Dec 18:3xZ: no new evidence since the 06:42Z pass: Search Console read still 25 Nov (top queries all Medicare/assisted-living, answered by live does-medicare…",
-   "2026-12-02T17:38Z technical +0: Crawled the live site 2 Dec: sitemap 200 with 68 URLs, every page 200, every internal link (15 outside the sitemap) 200; Netlify 404s in the window were scanne…"
+   "2026-12-02T18:32Z build +0: 2 Dec 18:3xZ: no new evidence since the 06:42Z pass: Search Console read still 25 Nov (top queries all Medicare/assisted-living, answered by live does-medicare…"
   ],
   "budget_hours_per_day": 18,
   "budget_hours_per_week": 0,
@@ -24380,9 +24418,9 @@
     "evidence": "The demand lane's evidence: public Q&A sites, forums, community boards and news comment sections (type, venue kind and date only); Search Console queries when available.",
     "output": "Topics committed to DEMAND.md's Open list on drafts, at most three open at once (step 7). Deliverable type demand_topic.",
     "why": "Each topic becomes a guide draft at 6 AM the next morning.",
-    "last_checked_utc": "2026-12-06T08:29Z",
-    "next_check_utc": "2026-12-07T08:29Z",
-    "last_result": "6 Dec 2026: answered inside the demand plan pass of this session (same evidence); 0 passed the gate. Tour-checklist candidate waits for a GSC query or a dated family question.",
+    "last_checked_utc": "2026-12-07T08:28Z",
+    "next_check_utc": "2026-12-08T08:28Z",
+    "last_result": "7 Dec 2026: answered inside the demand plan pass of this session (same evidence); its two survivors are counted there (ACQ-695, ACQ-696).",
     "last_added": 0
    },
    {
@@ -24507,6 +24545,7 @@
    }
   ],
   "sweep_log": [
+   "2026-12-07T08:28Z demand-questions +0: 7 Dec 2026: answered inside the demand plan pass of this session (same evidence); its two survivors are counted there (ACQ-695, ACQ-696).",
    "2026-12-07T06:47Z live-accuracy +0: 7 Dec 2026: quotecheck --all on main 593fb3c: 79 live guides, 1,183 quotations. First pass 1,114 FOUND; every miss sat on ilga.gov pages, unreadable here (TLS:…",
    "2026-12-07T05:56Z asset-gaps +0: 7 Dec 2026: read the 2 Dec Make Search Console read (2-29 Nov), main and drafts slugs, DEMAND.md. Every query with impressions maps to a live guide; local quer…",
    "2026-12-07T05:56Z publish-ready +0: 7 Dec 2026: no page on drafts that is not on main; nothing qualifies for packaging. Package #214 (second cut 05:55Z) already carries every verified review PR.",
@@ -24565,8 +24604,7 @@
    "2026-12-01T17:03Z publish-ready +0: Checked 1 Dec 2026: slugs in build-guides.py on drafts (0b45fec, 57) against main (a376f81, 60), ops/reviews/ packets, and the 17 open pull requests. One draft…",
    "2026-12-01T17:03Z asset-gaps +0: Checked 1 Dec 2026: the Search Console read of 25 Nov (every query with 3+ impressions already has a live guide, as the last sweep found; no newer read), slugs…",
    "2026-12-01T08:59Z demand-questions +0: Read 1 Dec 2026: drafts build-guides.py (56 slugs) and DEMAND.md (2 Open: rate increase after reassessment; paid family caregiver via CCP; 22 Done); the Make S…",
-   "2026-12-01T08:57Z draft-review +0: Read 1 Dec 2026: drafts build-guides.py (56 slugs) vs main (54) and batch #120 (58): no drafts page is outside main or the batch, and every one of the 4 batch …",
-   "2026-12-01T06:02Z search-console +0: Checked 1 Dec 2026: this start's Make Search Console payload carries read=2026-11-25T20:35Z, the same read already in cloud.json scoreboard.search_console and …"
+   "2026-12-01T08:57Z draft-review +0: Read 1 Dec 2026: drafts build-guides.py (56 slugs) vs main (54) and batch #120 (58): no drafts page is outside main or the batch, and every one of the 4 batch …"
   ],
   "continue_by_default": "Joseph, 23 Nov 2026 10:36 Chicago: change from STOP-BY-DEFAULT to CONTINUE-BY-DEFAULT. After the ready tasks, a session plans and sweeps these angles before it may stop; it stops only for time, no-worthwhile-work, approval-pending, usage-reserve, usage-limit, permission or store-error, recording the alternatives considered and the condition to resume.",
   "due_grace_minutes": 30,
