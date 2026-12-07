@@ -734,6 +734,24 @@
    "not_before_utc": "2026-12-09T11:00Z",
    "note": "needs at least a day and a half after the 7 Dec sends",
    "found_utc": "2026-12-07T17:49Z"
+  },
+  {
+   "id": "ACQ-729",
+   "task": "VERIFY BATCH 2: every organisation the live site names that has not been asked yet. The verify emails ('One page says this about your <service>: \"<our sentence>\". Is that still correct? If anything has changed, reply with the fix and I will change it the same day.') are the only partner email that has drawn answers: 2 of 10 within two hours on 7 Dec, one of them a correction that was live the same afternoon. ops/proposals/verify-named-orgs-2026-12.md covered thirteen organisations. Go through main's build-guides.py and the printables and list EVERY other organisation whose own service, program, office, phone line or group a live page describes in a sentence a family would act on (for example: the memory and aging center whose family support groups were added on 7 Dec, the county housing authority's senior building, the transit authority's reduced fare and Ride Free programs, the City's Access Evanston program if its office has not been written to, the VA low-vision center, hospital and nonprofit programs, state and county offices not yet covered, legal aid, the housing locator). For each: the page and the exact sentence as it stands on the live site today, the organisation's general or program address read on its own page this session (role or general addresses only; where the only published route is a form, say so and it goes to the form pass), whether ops/state.json already holds a send to that domain or office (then it is not written again, except a different office at a large domain: at most 3 a day to one large domain such as illinois.gov or cityofevanston.org), and the email in the verify frame with its own subject of five words or fewer, the tagged page link (?ref=em-1209v<two letters>), the standing disclosure, his name and the P.S. opt-out line. One sentence per email, the one most likely to go stale or to be wrong. Never a senior living community, nursing home or supportive living facility. Add the texts to a new file ops/proposals/verify-named-orgs-batch2-2026-12.md and growth.json ready items (class verify-our-line, not_before_utc 2026-12-08T14:30Z, spread so the large-domain limit holds). Check that every quoted sentence is different and still on the live page (verify emails share a frame by design, so that check replaces the similarity check for them). Report the count and which pages had no organisation left to ask.",
+   "workstream": "outreach",
+   "lane": "outreach",
+   "source": "supervisor",
+   "key": "verify-batch-2-all-named-organisations-2026-12-07",
+   "priority": 2,
+   "evidence": "ops/state.json actions of 7 Dec 2026: verify version 10 sent, 2 replies from a person within two hours (a confirmation and a correction: PR #225, live 17:30Z, agency thanked 17:35Z); 72 other partner emails, 0 replies so far. The frame works on any organisation the site already describes, and the site describes more than thirteen.",
+   "expected_tour_acquisition_value": "Each answer is a local office that has now read one of our pages closely and knows we correct errors the same day: the offices families are sent to first. It also catches wrong lines before a family acts on them, as the mercury line showed.",
+   "impact": 4,
+   "confidence": 4,
+   "effort": 2,
+   "executor": "worker (list and texts); the supervising session checks addresses and sends from Tue 8 Dec",
+   "done_when": "The file lists every remaining named organisation with its sentence, address or form route and email text, growth.json holds the ready items, and the result gives the count.",
+   "status": "ready",
+   "found_utc": "2026-12-07T17:50Z"
   }
  ],
  "completed": [
