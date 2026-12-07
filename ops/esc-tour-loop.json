@@ -742,23 +742,22 @@
    "found_utc": "2026-12-05T05:13Z"
   },
   {
-   "id": "ACQ-695",
-   "task": "Build a guide on drafts: our elderly parent keeps getting scammed: what to do first in Illinois (stop the money, report it: Illinois Attorney General senior fraud line, FTC, Adult Protective Services for financial exploitation, Senior Medicare Patrol for Medicare fraud), how to protect the parent's money going forward (Power of Attorney for Property, money management program), and when repeated scams are a sign a parent needs more help or a supervised setting",
+   "id": "ACQ-697",
+   "task": "Review elderly-parent-scammed-illinois under the review rules",
    "workstream": "build",
-   "lane": "demand",
-   "source": "plan",
-   "key": "demand:elderly-parent-keeps-getting-scammed-illinois",
-   "evidence": "Google suggestions read 7 Dec 2026: 'elderly parent keeps getting scammed', 'elderly parent got scammed', 'what do i do if my elderly parent is being scammed', 'what to do if your elderly parent is being scammed', 'how to protect elderly parents from scams', 'what to do if your parents get scammed' (9 suggestions for 'elderly parent scammed'). No guide on main or drafts covers it: grep of main build-guides.py 7 Dec 2026 finds 'scam' once (a life-insurance aside); illinois-elder-abuse-reporting covers APS reports in general, not stranger scams or protecting a parent's accounts; DEMAND.md Open and Done do not list it.",
-   "expected_tour_acquisition_value": "Moves search impressions and clicks from adult children at an early decision point (repeated scams are a common sign a parent can no longer manage alone); the guide links to the money-management, Power of Attorney for Property and living-alone guides and the assessment, which lead those near a care decision toward the tour request.",
+   "lane": "build",
+   "source": "followup",
+   "key": "review:elderly-parent-scammed-illinois",
+   "priority": 1,
+   "evidence": "build commit drafts b265e9c (ACQ-695, cse_014eaiSdr7um6kVjPKiAtE3A)",
+   "expected_tour_acquisition_value": "quality gate before publication",
    "impact": 3,
-   "confidence": 3,
-   "effort": 3,
-   "priority": 2,
+   "confidence": 4,
+   "effort": 1,
    "executor": "worker (research and preparation only)",
-   "done_when": "guide committed on drafts with ROUTINE.md's five checks passing, quotation checker all FOUND, DEMAND.md Done line added, independent review task queued",
-   "score": 3.0,
+   "done_when": "packet at ops/reviews/elderly-parent-scammed-illinois.md with its counts and verdict",
    "status": "ready",
-   "found_utc": "2026-12-07T08:28Z"
+   "found_utc": "2026-12-07T08:33Z"
   }
  ],
  "completed": [
@@ -18551,6 +18550,40 @@
    ],
    "done_utc": "2026-12-07T08:28Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-695",
+   "task": "Build a guide on drafts: our elderly parent keeps getting scammed: what to do first in Illinois (stop the money, report it: Illinois Attorney General senior fraud line, FTC, Adult Protective Services for financial exploitation, Senior Medicare Patrol for Medicare fraud), how to protect the parent's money going forward (Power of Attorney for Property, money management program), and when repeated scams are a sign a parent needs more help or a supervised setting",
+   "workstream": "build",
+   "lane": "demand",
+   "source": "plan",
+   "key": "demand:elderly-parent-keeps-getting-scammed-illinois",
+   "evidence": "Google suggestions read 7 Dec 2026: 'elderly parent keeps getting scammed', 'elderly parent got scammed', 'what do i do if my elderly parent is being scammed', 'what to do if your elderly parent is being scammed', 'how to protect elderly parents from scams', 'what to do if your parents get scammed' (9 suggestions for 'elderly parent scammed'). No guide on main or drafts covers it: grep of main build-guides.py 7 Dec 2026 finds 'scam' once (a life-insurance aside); illinois-elder-abuse-reporting covers APS reports in general, not stranger scams or protecting a parent's accounts; DEMAND.md Open and Done do not list it.",
+   "expected_tour_acquisition_value": "Moves search impressions and clicks from adult children at an early decision point (repeated scams are a common sign a parent can no longer manage alone); the guide links to the money-management, Power of Attorney for Property and living-alone guides and the assessment, which lead those near a care decision toward the tour request.",
+   "impact": 3,
+   "confidence": 3,
+   "effort": 3,
+   "priority": 2,
+   "executor": "worker (research and preparation only)",
+   "done_when": "guide committed on drafts with ROUTINE.md's five checks passing, quotation checker all FOUND, DEMAND.md Done line added, independent review task queued",
+   "score": 3.0,
+   "status": "done",
+   "found_utc": "2026-12-07T08:28Z",
+   "result": "Built elderly-parent-scammed-illinois on drafts (b265e9c, pushed 7 Dec 2026 08:32 UTC, before the routine window): who to report to depends on who took the money. IDoA's Reporting Fraud & Scams page: APS investigates exploitation by someone known, not scams by strangers; stranger scams go to local police, the Attorney General (four Consumer Fraud Hotlines), FTC and IC3; Medicare fraud to 1-800-MEDICARE or I-MEDIC; Medicaid provider fraud to HFS OIG or the AG's MFCU; APS hotline 1-866-800-1409 with reporting rules, nursing home and SLP hotlines; links to live guides (elder abuse, call Medicare, dementia evaluation, POA for property, money management). Checks: build ok (71 URLs), test.js 669/669, check-guides 4252/0, citations 208 resolve, mobile-nav skipped (websockets). Quotation checker 14/14 FOUND. Refused: bank-recovery steps and any 'usually' claim (no allowed-host source). DEMAND.md Done line added. Review task queued for an independent reader.",
+   "deliverable": {
+    "type": "guide",
+    "ref": "drafts b265e9c"
+   },
+   "sources": [
+    "https://ilaging.illinois.gov/protectionadvocacy/fraud.html",
+    "https://ilaging.illinois.gov/protectionadvocacy/abuse-reporting.html",
+    "https://ilaging.illinois.gov/protectionadvocacy/what-is-abuse-neglect-or-financial-exploitation.html",
+    "https://ilaging.illinois.gov/programs/adult-protective-services-aps-.html",
+    "https://www.medicare.gov/basics/reporting-medicare-fraud-and-abuse"
+   ],
+   "lesson": "The IDoA fraud page names non-allowed-host destinations (AG, FTC, IC3) itself, so a guide can tell families where to report without citing those hosts.",
+   "done_utc": "2026-12-07T08:33Z",
+   "minutes": 5
   }
  ],
  "blocked": [],
@@ -18561,7 +18594,7 @@
   "picked": "none",
   "why": "Worked: idle start 31 min after the last idle close, nothing due; inspection rota current (tour requests and replies checked 06:12Z), Make GSC read of 2 Dec already recorded; stopped: no-worthwhile-work; resume: 08:29Z demand-questions sweep"
  },
- "last_verified_action": "ACQ-696 done 2026-12-07T08:28Z: Added one topic under DEMAND.md ## Open on drafts (0b8671b, pushed 7 Dec 2026 08:28 UTC, before the 10:45 UTC routine window): does Medicare pay for palliative…",
+ "last_verified_action": "ACQ-695 done 2026-12-07T08:33Z: Built elderly-parent-scammed-illinois on drafts (b265e9c, pushed 7 Dec 2026 08:32 UTC, before the routine window): who to report to depends on who took the mon…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -19538,11 +19571,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdr7um6kVjPKiAtE3A",
-   "utc": "2026-12-07T08:28Z",
+   "utc": "2026-12-07T08:33Z",
    "since_utc": "2026-12-07T08:27Z",
-   "productive_min": 1,
+   "productive_min": 6,
    "deliverables": [
-    "demand_topic:drafts 0b8671b"
+    "demand_topic:drafts 0b8671b",
+    "guide:drafts b265e9c"
    ]
   },
   "monitor": {
@@ -23975,7 +24009,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [],
-    "owner_open": 3,
+    "owner_open": 1,
     "cooldown_until_utc": "2026-12-07T17:55Z",
     "last_planned_utc": "2026-12-07T05:55Z",
     "last_plan_result": "7 Dec 2026: evidence read: Make Search Console read of 2 Dec (period 2-29 Nov, 136 queries with 3+ impressions, 31 pages), slugs on main (79) and drafts, DEMAND.md (Open empty). Every query with impressions maps to a live guide (Medicare/assisted living -> does-medicare-pay-for-senior-care; VA care…",
