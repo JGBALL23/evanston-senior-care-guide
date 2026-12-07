@@ -19257,10 +19257,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-07T16:43Z",
+  "utc": "2026-12-07T16:58Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-717 done, ACQ-718 done (reopened), ACQ-719 done, ACQ-720 done (verified)",
-  "why": "Worked: same-day mercury correction PR #225 built and verified by two readers; stopped: no-worthwhile-work; resume: sweeps due 17:44Z"
+  "picked": "none",
+  "why": "Worked: I01 link inspection after deploy 3870a9f clean (8/8), tour check 0; stopped: no-worthwhile-work; resume: sweeps due 17:44Z"
  },
  "last_verified_action": "ACQ-720 done 2026-12-07T16:43Z: Second fresh-context reader checked commit 26d790c on PR #225: quotecheck 10/10 FOUND, 7 pages readable; C1, C2, A1-A3 each match source and scope; no links ad…",
  "last_stop": {
@@ -20238,14 +20238,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSb9ijp3FrZpnSbiv2z",
-   "utc": "2026-12-07T16:58Z",
-   "since_utc": "2026-12-07T16:57Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-07T13:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSb9ijp3FrZpnSbiv2z",
+    "start_utc": "2026-12-07T16:57Z",
+    "end_utc": "2026-12-07T16:58Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: I01 link inspection after deploy 3870a9f clean (8/8), tour check 0; stopped: no-worthwhile-work; resume: sweeps due 17:44Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-07T17:44Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.0,
+    "budget_used_hours_7d": 7.3,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready 0; monitor not due (last 13:58Z); payload Search Console read 2026-12-02T20:11Z already recorded; plan cooling to 17:55Z; sweeps competitor-gaps/freshness/asset-gaps/draft-review/publish-ready due 17:44-17:56Z; backlog fallback resting to 8 Dec 01:52Z; frontier 0 open, not due; projects none due; package done today (next 8 Dec 05:00Z); INSPECT I01 after the 16:30Z deploy done (clean), I07 Gmail clean (two office replies and one auto-reply already recorded by the supervising session)",
+    "resume_when": "sweep angles competitor-gaps and freshness due 17:44Z, planner cooldown ends 17:55Z",
+    "sweep_due_left": [],
+    "sessions_24h": 34,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdhjNvbTcSR5NrEezN",
     "start_utc": "2026-12-07T16:27Z",
@@ -24391,60 +24440,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdKxCbnr2kdEoE2e5m",
-    "start_utc": "2026-12-05T06:12Z",
-    "end_utc": "2026-12-05T06:12Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Nothing new since the 06:09Z close: Gmail tour check 0; stopped: no-worthwhile-work; resume: planner 06:44Z, draft-review sweep 07:27Z",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none (no ready tasks)",
-    "next": "no",
-    "wake_minutes": 30,
-    "next_due_utc": "2026-12-05T06:44Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 9.7,
-    "budget_used_hours_7d": 16.3,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Started 2 min after cse_014eaiSbqSvMA4o1XzET1Mby closed no-worthwhile-work with every lane checked; nothing changed since. Search Console read 2 Dec 20:11Z already recorded (no new read). Gmail Tour Inquiry 3d: 0. NEVER IDLE/SPARE HOURS: ready 0, projects none due, partner email stock already 30 ready, listings ACQ-622 handed to supervisor, live-page slots for 5 Dec used, new pages: build lane evidence unchanged (cooling to 18:06Z). Plan cooling to 06:44Z; sweep draft-review 07:27Z, demand-questions 08:10Z; fallback resting to 6 Dec 00:35Z; frontier not due; package cut done today (#188); monitor next 14:43Z.",
-    "resume_when": "planner cooldown 06:44Z; sweep draft-review 07:27Z; demand-questions 08:10Z; a merge of #188 or #183; a reply to an organization email; a new Search Console read",
-    "sweep_due_left": [],
-    "sessions_24h": 57,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-07T16:43Z",
+   "written_utc": "2026-12-07T16:58Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -24506,7 +24505,7 @@
    "merged_utc": "2026-12-07T09:49Z",
    "merge_sha": "fb3fd3be0678dcfe2927fcfe07b9a963cd4b7dce"
   },
-  "next_discovery": "Sweep angles competitor-gaps, freshness, asset-gaps, draft-review and publish-ready fall due from 17:44Z on 7 Dec; planner cooldown ends 17:55Z. PR #224 (independent-living local title) waits for the 8 Dec package; ACQ-703's local searches 2 and 3 follow on their days.",
+  "next_discovery": "Sweep angles competitor-gaps and freshness come due 17:44Z, the planner cooldown ends 17:55Z, and asset-gaps, draft-review and publish-ready follow at 17:56Z; backlog fallback rests until 8 Dec 01:52Z; next daily package cut 8 Dec 05:00Z. Nothing waits on Joseph from this session.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
