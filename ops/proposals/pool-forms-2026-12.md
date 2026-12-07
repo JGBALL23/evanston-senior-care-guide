@@ -609,7 +609,7 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-I saw your talk on the history of Chicago's lakefront on 1 Dec at the Edgewater Branch Library, and your newsletter archive back to 1988. Many of your members are planning care for a parent or themselves; our free page explaining the levels of senior care may suit a newsletter note.
+Your site lists your 1 Dec talk on what happened to the lakefront at the Edgewater Branch Library, and a newsletter archive going back to 1988. Many of your members are planning care for a parent or themselves; our free page explaining the levels of senior care may suit a newsletter note.
 
 https://evanstonseniorcareguide.com/guides/levels-of-senior-care-explained/?ref=fm-1208-22
 
@@ -651,3 +651,33 @@ P.S. If you would rather I not write again, reply no.
 
 - skip: no message form (newsletter sign-up, email and ZIP only)
 - Form page: https://afscme31.org/contact-us
+
+## Results of the first form pass, 7 Dec 2026 (supervising session, from the owner's Chrome)
+
+Every form was opened in a real browser; several differ from the automated read of 6 Dec (a phone field now required, an intake flow, a bot check that only loads in a browser). Rules kept: no CAPTCHA or bot check answered, no phone number, each form submitted once, nothing resubmitted.
+
+- fm-1208-01 (Levun, Goodman & Cohen, LLP): BY EMAIL INSTEAD. Form skipped: the Phone field is required today; the contact page publishes a general email address, so the same message goes by email.
+- fm-1208-02 (Robert J. Kolasa, Ltd.): BY EMAIL INSTEAD. Form skipped: the contact page is a consultation intake page and its form sits in a third-party frame that did not render; the firm publishes its contact email there, so the same message goes by email.
+- fm-1208-03 (Assisting Hands Home Care, Deerfield office): NO ROUTE. No usable form: the contact page offers a chat window, a consultation booking and a phone number; no email is published.
+- fm-1208-04 (Compassion Home Care): NO ROUTE. No form on the contact page today (address and phone only); no email is published.
+- fm-1208-05 (Homewatch CareGivers of Northshore): NO ROUTE. Client intake only: the contact page offers a home-care inquiry flow and a patient referral form; no email is published.
+- fm-1208-06 (Whoo's Caring): SUBMITTED. Thank you!.
+- fm-1208-07 (Smhart Solutions): SUBMITTED. Your responses were successfully submitted. Thank you!.
+- fm-1208-08 (Sophia's Estate Sales and Appraisals): SUBMITTED. The form cleared after Submit with no error shown; the page printed no confirmation words.
+- fm-1208-09 (CenterCoast Private Wealth Management): NO ROUTE. A reCAPTCHA bot check is on the form (not seen by the earlier automated read); no email is published.
+- fm-1208-10 (Mary A. Lynch & Associates, Inc.): BY EMAIL INSTEAD. Form skipped: the message form requires a phone number and the other form schedules a consultation; the firm publishes its contact email on the page, so the same message goes by email.
+- fm-1208-11 (North Shore Investment Consulting, LLC): BY EMAIL INSTEAD. Form not used: the page publishes the practice's contact email beside the form, and email leaves a sent copy and a reply path; the same message goes by email.
+- fm-1208-12 (Precision Tax Accountants): SUBMITTED. Thanks! We've received your message and will be in touch soon to schedule an appointment..
+- fm-1208-13 (Simply Retired): BY EMAIL INSTEAD. Form not used: it is a prospect inquiry form (age, timeline, question); the firm publishes its contact email on the page, so the same message goes by email.
+- fm-1208-14 (The Dolins Group, Ltd.): NO ROUTE. The message box takes 180 characters and the text has 584; no email is published on the contact page.
+- fm-1208-15 (Edgewater Presbyterian Church): SUBMITTED. Thank you!.
+- fm-1208-16 (Lake Street Church, Stephen Ministry): SUBMITTED. Thanks for submitting!.
+- fm-1208-17 (Mitzvah Memorial Funerals): WAITS FOR A REWRITE. Not submitted: the message cites a Grief and Healing page that is not on the site today (navigation read 7 Dec); waits for a first sentence from a page that exists.
+- fm-1208-18 (Illinois Federation of Teachers, Retiree program): BY EMAIL INSTEAD. Form not used: the contact page publishes a general email address, so the same message goes by email.
+- fm-1208-19 (Winnetka Presbyterian Church, Stephen Ministry): BY EMAIL INSTEAD. Form skipped: a reCAPTCHA bot check is on the form; the page publishes the church office address, so the same message goes by email.
+- fm-1208-20 (Niles-Maine District Library, Outreach Department): BY EMAIL INSTEAD. Form skipped: a reCAPTCHA bot check is on the form; the contact page publishes the general questions address, so the same message goes by email.
+- fm-1208-21 (Village of Northbrook): NO ROUTE. A reCAPTCHA bot check is on the Village's form; no email address is published on the form or directory pages.
+- fm-1208-22 (Edgewater Historical Society): SUBMITTED. Thank You for the Feedback: your comments have been forwarded to our response center.
+- fm-1208-23 (Rogers Park/West Ridge Historical Society): WAITS FOR A REWRITE. Not submitted: the form is for research inquiries, and the message says the newsletter has run since 1986 while the site says it ran from 1986 to 2017; waits for a rewrite, then goes by email to the general address the page publishes.
+
+Corrected before submitting: fm-1208-22 began "I saw your talk", which reads as if the owner had attended; it now says what the society's own site lists (the 1 Dec talk at the Edgewater Branch Library and the newsletter archive back to 1988). The form's last question is "Please contact me as soon as possible", answered No; type of feedback: Suggestion.

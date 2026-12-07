@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "about": "State for the Evanston Senior Care Guide operator (since 5 Dec 2026: the supervising Claude session). Public: statuses, venue IDs, tags, times and counts only.",
-  "updated_utc": "2026-12-07T15:15Z",
-  "last_run_utc": "2026-12-07T15:15Z",
+  "updated_utc": "2026-12-07T15:35Z",
+  "last_run_utc": "2026-12-07T15:35Z",
   "facebook": {
     "access": {
       "value": "yes",
@@ -589,7 +589,6 @@
     ]
   },
   "log": [
-    "2026-11-30T17:22Z fb-rp-1130 removed by Rogers Park admins (not pending/published/declined; in removed list). Not resubmitted. Signal: topic posts without the checklist hook may read as ads there.",
     "2026-11-30T19:30Z Mon afternoon lead scan 11 groups 225 posts 0 leads",
     "2026-11-30T23:31Z Mon evening: lkf/nsh/evsk 0 reactions 0 comments; lead scan 11 groups 234 posts 0 leads; inbox no org replies",
     "2026-12-01T03:34Z Mon late lead scan 11 groups 140 posts 0 leads (Glenview-Northbrook feed did not load)",
@@ -628,7 +627,8 @@
     "2026-12-07T13:55Z supervising session: partner send, round 1. 17 sent 13:39-13:57Z from Gmail's own window, each guarded and found in Sent: 10 verify emails (is our line about you right?), Edgewater Village, Cornerstone Caregiving, RoundTable tip B, and 4 follow-ups in their threads (Morton Grove, Niles Township, Pestinger Law, Center for Disability & Elder Law). Held by the similarity guard: em-1207e, em-1207r and em-1210r06 (rewrite task ACQ-704). No bounce so far. Sent in all: 60.",
     "2026-12-07T14:01Z supervising session: the two follow-ups the worker rewrote at 13:43Z (ElderSmart, Residential Home Health) passed the guard and went out in their threads at 14:00 and 14:01Z. Round 1 total 19; sent in all 62. em-1210r06 still waits for a rewrite.",
     "2026-12-07T15:03Z supervising session: Facebook morning pass. Identity ok. Lake Forest question post (test E2) at +23.5 h: 3 likes and 3 answers from members; the third answer (ask about price increases, two places announced a January increase just before Thanksgiving) got one public reply at 15:00Z with the checklist link, the disclosure and #employed, and went to the worker as a checklist task. Test E2b posted 15:02Z in the Wilmette group (3.8K members): a different question, no link, live at once; its ten rules read again first, nothing of his pending or declined there. Lead scan: 11 groups, 447 posts, 8 with a care word (3 his own), 0 requests for help. Search Console: the falls guide's re-indexing was accepted, the memory care guide hit the daily quota (11 requests a day). Rounds 2 and 3 of the partner emails are prepared (20 and 14).",
-    "2026-12-07T15:15Z supervising session: Facebook checks after the morning pass. Pending: Everything Evanston (since 13 Nov) and Evanston/Skokie (2 Dec), both untouched; nothing declined in any group; Edgewater unchanged. The five link posts under 14 days (North Shore 26 Nov and 3 Dec, Evanston/Skokie 25 Nov, Winnetka 1 Dec, Lake Forest 29 Nov) are all still up with 0 reactions and 0 comments; the two question posts are the only ones members answered. Morning pass re-armed for 8 Dec 15:10Z; every other pass has a next run."
+    "2026-12-07T15:15Z supervising session: Facebook checks after the morning pass. Pending: Everything Evanston (since 13 Nov) and Evanston/Skokie (2 Dec), both untouched; nothing declined in any group; Edgewater unchanged. The five link posts under 14 days (North Shore 26 Nov and 3 Dec, Evanston/Skokie 25 Nov, Winnetka 1 Dec, Lake Forest 29 Nov) are all still up with 0 reactions and 0 comments; the two question posts are the only ones members answered. Morning pass re-armed for 8 Dec 15:10Z; every other pass has a next run.",
+    "2026-12-07T15:35Z supervising session: contact-form pass, first run. All 23 form messages of the pool were opened in his Chrome. 7 submitted once each (a home care agency, a move manager, an estate sale company, a tax practice, two congregations, a historical society); each page showed its thank-you words or cleared the form without an error. 8 organisations publish an email address beside a form that asks for a phone number, is an intake form or carries a bot check: they get the same message by email. 6 have no usable route (chat or booking only, no form, intake only, bot check with no address, or a 180-character box). 2 wait for a corrected first sentence (a cited page is not on the site; a newsletter that ended in 2017). No CAPTCHA was answered, no phone number given, nothing resubmitted."
   ],
   "next_actions": [
     "Tue 8 Dec 15:21Z or later: question post E2c in the Winnetka group (1316163449754368) with a third question (what do you wish someone had told you before the move); read its rules and his lists there first. Text in the supervising session's notes. Then the North Shore group from Wed 10 Dec 15:20Z.",
@@ -2046,6 +2046,258 @@
       "tag": "fb-wil-1207",
       "kind": "group post, test E2b: a question members can answer (what surprised you in the first month after the move), no link (live at once)",
       "by": "supervising session"
+    },
+    {
+      "id": "F-fm-1208-01",
+      "type": "form",
+      "status": "skipped",
+      "utc": "2026-12-07T15:22Z",
+      "tag": "fm-1208-01",
+      "domain_sha256": "633f36192bbfac15",
+      "msg_sha256": "2e89854ed383e454",
+      "kind": "first_contact",
+      "by": "supervising session, from his Chrome, his name and the guide's address only, no phone",
+      "shown": "form skipped: the Phone field is required today; the contact page publishes a general email address, so the same message goes by email"
+    },
+    {
+      "id": "F-fm-1208-02",
+      "type": "form",
+      "status": "skipped",
+      "utc": "2026-12-07T15:22Z",
+      "tag": "fm-1208-02",
+      "domain_sha256": "8b5f59595d9716bf",
+      "msg_sha256": "b251bf2c8ee184f1",
+      "kind": "first_contact",
+      "by": "supervising session, from his Chrome, his name and the guide's address only, no phone",
+      "shown": "form skipped: the contact page is a consultation intake page and its form sits in a third-party frame that did not render; the firm publishes its contact email there, so the same message goes by email"
+    },
+    {
+      "id": "F-fm-1208-03",
+      "type": "form",
+      "status": "skipped",
+      "utc": "2026-12-07T15:22Z",
+      "tag": "fm-1208-03",
+      "domain_sha256": "6947ad1ef1b6ef11",
+      "msg_sha256": "f09ab3649e5281a0",
+      "kind": "first_contact",
+      "by": "supervising session, from his Chrome, his name and the guide's address only, no phone",
+      "shown": "no usable form: the contact page offers a chat window, a consultation booking and a phone number; no email is published"
+    },
+    {
+      "id": "F-fm-1208-04",
+      "type": "form",
+      "status": "skipped",
+      "utc": "2026-12-07T15:22Z",
+      "tag": "fm-1208-04",
+      "domain_sha256": "8ec2a45c2df66444",
+      "msg_sha256": "a84e074961032f3a",
+      "kind": "first_contact",
+      "by": "supervising session, from his Chrome, his name and the guide's address only, no phone",
+      "shown": "no form on the contact page today (address and phone only); no email is published"
+    },
+    {
+      "id": "F-fm-1208-05",
+      "type": "form",
+      "status": "skipped",
+      "utc": "2026-12-07T15:22Z",
+      "tag": "fm-1208-05",
+      "domain_sha256": "6fc449dfa69aace2",
+      "msg_sha256": "eb64f25d32500f82",
+      "kind": "first_contact",
+      "by": "supervising session, from his Chrome, his name and the guide's address only, no phone",
+      "shown": "client intake only: the contact page offers a home-care inquiry flow and a patient referral form; no email is published"
+    },
+    {
+      "id": "F-fm-1208-06",
+      "type": "form",
+      "status": "completed",
+      "utc": "2026-12-07T15:22Z",
+      "tag": "fm-1208-06",
+      "domain_sha256": "0b83395cb864e518",
+      "msg_sha256": "ea83c28e6b449310",
+      "kind": "first_contact",
+      "by": "supervising session, from his Chrome, his name and the guide's address only, no phone",
+      "shown": "Thank you!"
+    },
+    {
+      "id": "F-fm-1208-07",
+      "type": "form",
+      "status": "completed",
+      "utc": "2026-12-07T15:23Z",
+      "tag": "fm-1208-07",
+      "domain_sha256": "10729f02ccfa60bb",
+      "msg_sha256": "71044986fbcd83b3",
+      "kind": "first_contact",
+      "by": "supervising session, from his Chrome, his name and the guide's address only, no phone",
+      "shown": "Your responses were successfully submitted. Thank you!"
+    },
+    {
+      "id": "F-fm-1208-08",
+      "type": "form",
+      "status": "completed",
+      "utc": "2026-12-07T15:25Z",
+      "tag": "fm-1208-08",
+      "domain_sha256": "fae4f6e80ab5eab2",
+      "msg_sha256": "72dfd8b725368a90",
+      "kind": "first_contact",
+      "by": "supervising session, from his Chrome, his name and the guide's address only, no phone",
+      "shown": "the form cleared after Submit with no error shown; the page printed no confirmation words"
+    },
+    {
+      "id": "F-fm-1208-09",
+      "type": "form",
+      "status": "skipped",
+      "utc": "2026-12-07T15:25Z",
+      "tag": "fm-1208-09",
+      "domain_sha256": "7cb08bf812f0314d",
+      "msg_sha256": "f4f82db07e4d1d4b",
+      "kind": "first_contact",
+      "by": "supervising session, from his Chrome, his name and the guide's address only, no phone",
+      "shown": "a reCAPTCHA bot check is on the form (not seen by the earlier automated read); no email is published"
+    },
+    {
+      "id": "F-fm-1208-10",
+      "type": "form",
+      "status": "skipped",
+      "utc": "2026-12-07T15:27Z",
+      "tag": "fm-1208-10",
+      "domain_sha256": "ebdb97f277ec7b9e",
+      "msg_sha256": "55a10e94de2c4077",
+      "kind": "first_contact",
+      "by": "supervising session, from his Chrome, his name and the guide's address only, no phone",
+      "shown": "form skipped: the message form requires a phone number and the other form schedules a consultation; the firm publishes its contact email on the page, so the same message goes by email"
+    },
+    {
+      "id": "F-fm-1208-11",
+      "type": "form",
+      "status": "skipped",
+      "utc": "2026-12-07T15:27Z",
+      "tag": "fm-1208-11",
+      "domain_sha256": "2080f135c5572687",
+      "msg_sha256": "141a0a6217ed6cb3",
+      "kind": "first_contact",
+      "by": "supervising session, from his Chrome, his name and the guide's address only, no phone",
+      "shown": "form not used: the page publishes the practice's contact email beside the form, and email leaves a sent copy and a reply path; the same message goes by email"
+    },
+    {
+      "id": "F-fm-1208-12",
+      "type": "form",
+      "status": "completed",
+      "utc": "2026-12-07T15:27Z",
+      "tag": "fm-1208-12",
+      "domain_sha256": "1020ae6002200ca7",
+      "msg_sha256": "fb0f7b85883c58c3",
+      "kind": "first_contact",
+      "by": "supervising session, from his Chrome, his name and the guide's address only, no phone",
+      "shown": "Thanks! We've received your message and will be in touch soon to schedule an appointment."
+    },
+    {
+      "id": "F-fm-1208-13",
+      "type": "form",
+      "status": "skipped",
+      "utc": "2026-12-07T15:30Z",
+      "tag": "fm-1208-13",
+      "domain_sha256": "42ca155d825c54e7",
+      "msg_sha256": "57ec4fd6ea0fdda2",
+      "kind": "first_contact",
+      "by": "supervising session, from his Chrome, his name and the guide's address only, no phone",
+      "shown": "form not used: it is a prospect inquiry form (age, timeline, question); the firm publishes its contact email on the page, so the same message goes by email"
+    },
+    {
+      "id": "F-fm-1208-14",
+      "type": "form",
+      "status": "skipped",
+      "utc": "2026-12-07T15:30Z",
+      "tag": "fm-1208-14",
+      "domain_sha256": "eb7769f744a0e9d3",
+      "msg_sha256": "bde13bbb67223384",
+      "kind": "first_contact",
+      "by": "supervising session, from his Chrome, his name and the guide's address only, no phone",
+      "shown": "the message box takes 180 characters and the text has 584; no email is published on the contact page"
+    },
+    {
+      "id": "F-fm-1208-15",
+      "type": "form",
+      "status": "completed",
+      "utc": "2026-12-07T15:30Z",
+      "tag": "fm-1208-15",
+      "domain_sha256": "3b8c831e322c9baa",
+      "msg_sha256": "b738f37073aebdfb",
+      "kind": "first_contact",
+      "by": "supervising session, from his Chrome, his name and the guide's address only, no phone",
+      "shown": "Thank you!"
+    },
+    {
+      "id": "F-fm-1208-16",
+      "type": "form",
+      "status": "completed",
+      "utc": "2026-12-07T15:30Z",
+      "tag": "fm-1208-16",
+      "domain_sha256": "2b14cc522507e21d",
+      "msg_sha256": "d9db6fae9a8172c6",
+      "kind": "first_contact",
+      "by": "supervising session, from his Chrome, his name and the guide's address only, no phone",
+      "shown": "Thanks for submitting!"
+    },
+    {
+      "id": "F-fm-1208-18",
+      "type": "form",
+      "status": "skipped",
+      "utc": "2026-12-07T15:34Z",
+      "tag": "fm-1208-18",
+      "domain_sha256": "8f7382aeb467277a",
+      "msg_sha256": "2ad3a1239b17a0b7",
+      "kind": "first_contact",
+      "by": "supervising session, from his Chrome, his name and the guide's address only, no phone",
+      "shown": "form not used: the contact page publishes a general email address, so the same message goes by email"
+    },
+    {
+      "id": "F-fm-1208-19",
+      "type": "form",
+      "status": "skipped",
+      "utc": "2026-12-07T15:34Z",
+      "tag": "fm-1208-19",
+      "domain_sha256": "dab83a9e9fe551f9",
+      "msg_sha256": "5499870fb9dbbe16",
+      "kind": "first_contact",
+      "by": "supervising session, from his Chrome, his name and the guide's address only, no phone",
+      "shown": "form skipped: a reCAPTCHA bot check is on the form; the page publishes the church office address, so the same message goes by email"
+    },
+    {
+      "id": "F-fm-1208-20",
+      "type": "form",
+      "status": "skipped",
+      "utc": "2026-12-07T15:34Z",
+      "tag": "fm-1208-20",
+      "domain_sha256": "6f0682bbceb4ce3f",
+      "msg_sha256": "e882f335e2e802e9",
+      "kind": "first_contact",
+      "by": "supervising session, from his Chrome, his name and the guide's address only, no phone",
+      "shown": "form skipped: a reCAPTCHA bot check is on the form; the contact page publishes the general questions address, so the same message goes by email"
+    },
+    {
+      "id": "F-fm-1208-21",
+      "type": "form",
+      "status": "skipped",
+      "utc": "2026-12-07T15:34Z",
+      "tag": "fm-1208-21",
+      "domain_sha256": "8200474a0538bc3e",
+      "msg_sha256": "6b27c539dbf752bb",
+      "kind": "first_contact",
+      "by": "supervising session, from his Chrome, his name and the guide's address only, no phone",
+      "shown": "a reCAPTCHA bot check is on the Village's form; no email address is published on the form or directory pages"
+    },
+    {
+      "id": "F-fm-1208-22",
+      "type": "form",
+      "status": "completed",
+      "utc": "2026-12-07T15:34Z",
+      "tag": "fm-1208-22",
+      "domain_sha256": "6cdef0a393777334",
+      "msg_sha256": "9d76a8930d59e040",
+      "kind": "first_contact",
+      "by": "supervising session, from his Chrome, his name and the guide's address only, no phone",
+      "shown": "Thank You for the Feedback: your comments have been forwarded to our response center"
     }
   ],
   "measurement_notes": [
