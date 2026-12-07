@@ -261,7 +261,6 @@
  },
  "demand_candidates": [],
  "log": [
-  "2026-12-07T13:56Z worker monitor: site 4/4 200; 0 genuine visitors 02:17Z-13:56Z (bots, own check, mail scanners; 1 probable FB in-app landing on the cost guide, no beacon); 0 tour requests; 0 new org replies (inbox 1d: automated notices only); package #214 merged 09:49Z and live (f5ab9a3); #220-#222 open and clean; Search Console read of 2 Dec already recorded",
   "2026-12-07T02:17Z worker monitor: site 4/4 200; genuine visitors 0 (3 bot beacons), 1 probable referrer PDF open em-1210i (Skokie iPhone); tour requests 0; org replies 0; merges none new (#199-#209 already recorded, #210-#213 open, clean)",
   "2026-12-06T14:43Z worker monitor: site 4/4 200; 0 genuine visitors 02:30Z-14:43Z (1 beacon, Sao Paulo cloud bot); 1 probable genuine em-1207i planner PDF open (iPhone, northwest suburbs, 03:12Z); 0 tour requests; 0 new org replies (inbox 2d: automated notices only); #206-#209 merged (package 6 Dec live), #210 open and clean; Search Console read of 2 Dec already recorded; outreach operator last run 6 Dec 01:41Z",
   "2026-12-06T12:55Z worker inspect: I01 links after #199/#203/#205 clean (78/80, 2 preconnect hosts); I07 Gmail clean: 0 tour requests, 0 replies, 0 bounces; Airtable workspace notice: switched to Free plan (for the supervising session)",
@@ -320,7 +319,8 @@
   "2026-11-22T04:24Z run: site OK; 0 genuine, 0 tour requests; no org replies; no PR merges or deploys; bot/preview traffic only; no new evidence -> no loop task",
   "2026-11-22T05:24Z run: site OK; 0 genuine, 0 tour requests; no org replies; no PR merges or deploys; bot/preview traffic only; no new evidence -> no loop task",
   "2026-11-22T06:24Z run: 0 tour requests; site OK (deploy 6b0238b3); metrics 05:24Z-06:24Z 0 genuine; no org replies; no PR merges; no new loop task",
-  "2026-11-22T08:24Z run: 0 tour requests; site OK (deploy 6b0238b3); metrics 06:24Z-08:24Z 0 genuine (07:24Z run absent, window covers it); no org replies; no PR merges; no new loop task"
+  "2026-11-22T08:24Z run: 0 tour requests; site OK (deploy 6b0238b3); metrics 06:24Z-08:24Z 0 genuine (07:24Z run absent, window covers it); no org replies; no PR merges; no new loop task",
+  "2026-12-07T23:13Z worker inspect: new reply from a person, 4th Ward office (em-1207u, 23:11Z): thanks, sheet 'very helpful' for office hours; reply draft prepared for the operator; tour requests 0"
  ],
  "facebook_interruptions_past": [
   {
@@ -346,8 +346,16 @@
  ],
  "outreach_watch": {
   "alerted": [],
-  "replies_alerted": [],
-  "last_utc": "2026-12-01T15:45Z",
+  "replies_alerted": [
+   {
+    "sha256": "4790cdad5753b0e65538b0553765c248748d7b7a4d3c02f960b32fcc2732a38e",
+    "utc": "2026-12-07T23:11Z",
+    "class": "ward office",
+    "tag": "em-1207u",
+    "kind": "reply from a person (thanks; will use the sheet at office hours)"
+   }
+  ],
+  "last_utc": "2026-12-07T23:13Z",
   "note": "no org replies (in:sent evanstonseniorcareguide: 13 threads, each 1 message, no reply)",
   "inbox_check_utc": "2026-12-06T14:43Z",
   "inbox_check": "I01-I07 inspection 2026-12-01T16:45Z: all 13 outreach threads sent since 17 Nov read across every tab, spam and trash. Replies 0; bounces 0; spam empty; automatic replies 1 (Northwestern HR Benefits Well-being, 18 Nov, Personal tab, separate thread: answers within 2-3 business days and routes general wellbeing and caregiving questions to its AskHR desk). | 2026-12-03T16:43Z: in:inbox newer_than:3d: 0 tour inquiries; 2 automatic replies, separate threads, not counted as replies: HR Benefits Well-being auto-reply again (3 Dec), and Meals on Wheels Northeastern Illinois out-of-office saying the addressed staff member is no longer with the organization (3 Dec) = that outreach did not reach a reader; a different published address is needed before any follow-up. Hashes in auto_replies. | 2026-12-03T16:56Z F350: 23 sent threads since 17 Nov read by recipient kind: 19 general or role addresses, 3 named-staff addresses (all sent 18-25 Nov from the second identity, already in the ACQ-379 corrected-first-email set, no bounce or auto-reply from them), 1 role address that forwards to a departed staff member (MOW NEI, re-route em-1207m prepared). 2 self-tests to the guide's own address.",
@@ -618,12 +626,13 @@
   ],
   "totals": {
    "referral_emails_sent": 37,
-   "org_replies": 0,
+   "org_replies": 4,
    "placements_live": 0,
    "tours_confirmed": "unverified",
    "note_email_results": "Not a measurement of the channel (ESCG worker ACQ-379, 1 Dec 2026, ops/research/outreach-email-audit-2026-12-01.md): all 13 outreach emails sent 18-25 Nov showed a google.com/url redirect address as their visible link text, 9 of them came from a second Gmail identity with an unrelated display name, and the essay had an empty phone line. 0 replies and 0 visitors from emails that looked like spam say nothing about whether this channel works.",
    "org_auto_replies": 1,
-   "bounces": 0
+   "bounces": 0,
+   "org_replies_note": "7 Dec 2026: 3 replies from a person recorded by the supervising session in state.json (replies_by_version: verify 2 of 10, own text 1 of 72) plus the 4th Ward office's 23:11Z reply recorded here; automatic replies not counted"
   },
   "search_console": [
    {
