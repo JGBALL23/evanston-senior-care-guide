@@ -698,24 +698,6 @@
    "found_utc": "2026-12-05T05:13Z"
   },
   {
-   "id": "ACQ-727",
-   "task": "PREPARE WEDNESDAY'S BATCH IN THE ONE VERSION THAT HAS DRAWN REPLIES. Evidence of Mon 7 Dec: the ten 'is our line about you right?' emails drew 2 replies from a person within two hours (one confirmation, one correction that was fixed and live the same day); the other 72 partner emails sent so far, which offer a page or a printable, have drawn 0 (the 20 of versions D, A, B, C went out 17:23-17:32Z today and are not read yet). The Wednesday rule sends batch 1 (ops/proposals/pool-batch1-2026-12.md, 42 organisations: congregations, funeral homes, newsletters, civic groups) 'with the version that got replies'. That version asks an organisation to check one sentence about its own service, and batch 1's organisations are not on the site, so the frame cannot be used for them as it stands. BUILD THE ALTERNATE: for each batch 1 organisation, read its own site this session and decide whether it offers something a family caring for an older parent near Evanston can actually use (a caregiver or grief support group, friendly visitors, a medical equipment loan closet, a senior lunch, rides, a memory cafe, a seminar series: a real service with a way to reach it, not a general welcome). WHERE IT DOES: (1) draft the ONE sentence we would add about that service to a named live guide where it fits the reader (say which guide and under which heading), in the site's own style: what it is, who it is for, how to reach the office, every fact from the organisation's own page read today, no adjective, no ranking, no person's name, no personal phone or mailbox; (2) write the email, 90 words or fewer before the disclosure: say plainly that we would like to add this sentence to that page, quote the sentence, ask 'Is it right, and may we list it? Reply with a fix, or no and we leave you out.', the page link with ?ref=<tag>, the standing disclosure, his name, the P.S. opt-out line; US spelling throughout. The sentence is added ONLY after the organisation answers yes or sends a fix (then a same-day review PR through the OWN_SERVICE_SOURCES gate, and the supervising session thanks them with the page link). WHERE IT DOES NOT: say so in one line and leave the organisation with its existing batch 1 text. NEVER a senior living community, nursing home or supportive living facility (the named-list rule is unchanged), never a business whose service is paid care or sales. Write the result as ops/proposals/pool-batch1-verify-frame-2026-12.md (per organisation: eligible or not and why, the service as read with the date, target guide and heading, the sentence, the email text with its character count) and add growth.json ready items as alternates (tag em-1209wNN, 'alt_of' = the batch 1 tag, route email, not_before_utc 2026-12-09T14:30Z, status ready) so that exactly one text per organisation can be sent. Run the similarity check the supervising session uses (no two bodies above 0.72) and rewrite any pair that fails. SECOND, in the same task: a spelling and claims pass over EVERY unsent email text in ops/proposals (batch 1, the remaining registry texts em-1210r17 onward, the Tuesday and Wednesday items): US spelling (aging, neighborhood, license, organization, program, center) because the sender writes from Chicago to Illinois offices, and no sentence that claims what the guide 'hears' or 'sees' from families (it has no such record); today the supervising session corrected four round 3 texts by hand for exactly these two reasons. Recompute character counts where a text changes.",
-   "workstream": "outreach",
-   "lane": "outreach",
-   "source": "supervisor",
-   "key": "batch1-verify-frame-and-us-spelling-2026-12-07",
-   "priority": 2,
-   "evidence": "ops/state.json actions of 7 Dec 2026: verify version 10 sent 13:41-13:47Z, replies from a person 2 (15:08Z and 15:37Z); every other version 0 of 72 as of 17:45Z. The correction reply became PR #225, live 17:30Z, and the agency was thanked at 17:35Z. Send-pass rule for Wed 9 Dec: read replies per version first, then batch 1 with the version that got replies.",
-   "expected_tour_acquisition_value": "An office that has checked and approved its own line on a page has a reason to hand that page to the families it sees, which is the only partner route that has produced any answer at all. If Wednesday's 42 go out as one more 'here is a page' offer, the day's evidence says to expect silence; in this frame the same 42 are asked something they can answer in one word.",
-   "impact": 4,
-   "confidence": 3,
-   "effort": 3,
-   "executor": "worker (texts and alternates); the supervising session decides on Wed 9 Dec which text each organisation gets, and sends",
-   "done_when": "The file exists with a decision for all 42 organisations, alternates are in growth.json for the eligible ones, the similarity check passes, and the spelling and claims pass has been run over every unsent text with the changed tags listed.",
-   "status": "ready",
-   "found_utc": "2026-12-07T17:48Z"
-  },
-  {
    "id": "ACQ-728",
    "task": "READ CLICKS PER EMAIL VERSION BEFORE WEDNESDAY'S SEND. The supervising session reads replies per version on Wed 9 Dec before it sends batch 1; replies are few, so it also needs landings. From the site's own visit records, for every partner email sent on Mon 7 Dec and Tue 8 Dec (send times and tags are the actions with type email in ops/state.json: the verify version em-1207v.., the older drafts and follow-ups, versions A, B and C of the registry batch em-1210r.., the round 3 items em-1207a.. and fm-1208-.., and whatever Tuesday adds), count genuine landings carrying each ref tag. Version D carries no link, so it has no landings by design: report it as replies only. A landing within 15 minutes of that email's send time is a mail-security link scanner and is not counted (ops/state.json measurement_notes); crawlers, link previews and harness tests are excluded as usual. For each genuine landing say what the visitor did next (pages, printable or checklist opened, assessment start, tour-form view, tour request). Write ops/strategy/F-email-landings-2026-12-09.md with one table (version, sent, genuine landings, organisations that landed as a count not a name, next actions) and two plain sentences on what the numbers do and do not show at this size. No names of people, no addresses.",
    "workstream": "outreach",
@@ -19499,6 +19481,32 @@
    },
    "done_utc": "2026-12-07T17:48Z",
    "minutes": 5
+  },
+  {
+   "id": "ACQ-727",
+   "task": "PREPARE WEDNESDAY'S BATCH IN THE ONE VERSION THAT HAS DRAWN REPLIES. Evidence of Mon 7 Dec: the ten 'is our line about you right?' emails drew 2 replies from a person within two hours (one confirmation, one correction that was fixed and live the same day); the other 72 partner emails sent so far, which offer a page or a printable, have drawn 0 (the 20 of versions D, A, B, C went out 17:23-17:32Z today and are not read yet). The Wednesday rule sends batch 1 (ops/proposals/pool-batch1-2026-12.md, 42 organisations: congregations, funeral homes, newsletters, civic groups) 'with the version that got replies'. That version asks an organisation to check one sentence about its own service, and batch 1's organisations are not on the site, so the frame cannot be used for them as it stands. BUILD THE ALTERNATE: for each batch 1 organisation, read its own site this session and decide whether it offers something a family caring for an older parent near Evanston can actually use (a caregiver or grief support group, friendly visitors, a medical equipment loan closet, a senior lunch, rides, a memory cafe, a seminar series: a real service with a way to reach it, not a general welcome). WHERE IT DOES: (1) draft the ONE sentence we would add about that service to a named live guide where it fits the reader (say which guide and under which heading), in the site's own style: what it is, who it is for, how to reach the office, every fact from the organisation's own page read today, no adjective, no ranking, no person's name, no personal phone or mailbox; (2) write the email, 90 words or fewer before the disclosure: say plainly that we would like to add this sentence to that page, quote the sentence, ask 'Is it right, and may we list it? Reply with a fix, or no and we leave you out.', the page link with ?ref=<tag>, the standing disclosure, his name, the P.S. opt-out line; US spelling throughout. The sentence is added ONLY after the organisation answers yes or sends a fix (then a same-day review PR through the OWN_SERVICE_SOURCES gate, and the supervising session thanks them with the page link). WHERE IT DOES NOT: say so in one line and leave the organisation with its existing batch 1 text. NEVER a senior living community, nursing home or supportive living facility (the named-list rule is unchanged), never a business whose service is paid care or sales. Write the result as ops/proposals/pool-batch1-verify-frame-2026-12.md (per organisation: eligible or not and why, the service as read with the date, target guide and heading, the sentence, the email text with its character count) and add growth.json ready items as alternates (tag em-1209wNN, 'alt_of' = the batch 1 tag, route email, not_before_utc 2026-12-09T14:30Z, status ready) so that exactly one text per organisation can be sent. Run the similarity check the supervising session uses (no two bodies above 0.72) and rewrite any pair that fails. SECOND, in the same task: a spelling and claims pass over EVERY unsent email text in ops/proposals (batch 1, the remaining registry texts em-1210r17 onward, the Tuesday and Wednesday items): US spelling (aging, neighborhood, license, organization, program, center) because the sender writes from Chicago to Illinois offices, and no sentence that claims what the guide 'hears' or 'sees' from families (it has no such record); today the supervising session corrected four round 3 texts by hand for exactly these two reasons. Recompute character counts where a text changes.",
+   "workstream": "outreach",
+   "lane": "outreach",
+   "source": "supervisor",
+   "key": "batch1-verify-frame-and-us-spelling-2026-12-07",
+   "priority": 2,
+   "evidence": "ops/state.json actions of 7 Dec 2026: verify version 10 sent 13:41-13:47Z, replies from a person 2 (15:08Z and 15:37Z); every other version 0 of 72 as of 17:45Z. The correction reply became PR #225, live 17:30Z, and the agency was thanked at 17:35Z. Send-pass rule for Wed 9 Dec: read replies per version first, then batch 1 with the version that got replies.",
+   "expected_tour_acquisition_value": "An office that has checked and approved its own line on a page has a reason to hand that page to the families it sees, which is the only partner route that has produced any answer at all. If Wednesday's 42 go out as one more 'here is a page' offer, the day's evidence says to expect silence; in this frame the same 42 are asked something they can answer in one word.",
+   "impact": 4,
+   "confidence": 3,
+   "effort": 3,
+   "executor": "worker (texts and alternates); the supervising session decides on Wed 9 Dec which text each organisation gets, and sends",
+   "done_when": "The file exists with a decision for all 42 organisations, alternates are in growth.json for the eligible ones, the similarity check passes, and the spelling and claims pass has been run over every unsent text with the changed tags listed.",
+   "status": "done",
+   "found_utc": "2026-12-07T17:48Z",
+   "result": "Batch 1 verify-frame alternates: ops/proposals/pool-batch1-verify-frame-2026-12.md. 44 organizations: 7 eligible (Morton Grove library homebound delivery, Moraine Township van, Northbrook UMC caregivers group, 40th Ward Call Crew/Shovel Squad, First Presbyterian Evanston Stephen Ministry, Winnetka Fire Dept medication and sharps drop-off, Mallinckrodt Center 50+ drop-in groups), each with sentence, target guide and heading, email of 83-89 words before the disclosure, growth.json alternates em-1209w01-w07 (alt_of, route email, not before 9 Dec 14:30Z). Similarity guard 7 ok, 0 held. 37 not eligible (17 by rule: paid care, sales, funeral homes; 3 news outlets; 17 read with no qualifying service). Found: em-1208p18 is Highland Park Presbyterian in Dallas TX (verified 7 Dec) -> hold; Beth Emet address mismatch noted. Part 2: US spelling fixed in 6 unsent texts; no 'we hear/see' claims remain.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals/pool-batch1-verify-frame-2026-12.md"
+   },
+   "lesson": "Batch 1's research missed one out-of-state namesake; check city on each org page before queueing.",
+   "note": "ID collision: the supervisor's ACQ-727 was added while this session's own ACQ-727 (publish batch #227) was being finished; both records exist.",
+   "done_utc": "2026-12-07T17:55Z"
   }
  ],
  "blocked": [],
@@ -19509,7 +19517,7 @@
   "picked": "none",
   "why": "Worked: I01 link inspection after deploy 3870a9f clean (8/8), tour check 0; stopped: no-worthwhile-work; resume: sweeps due 17:44Z"
  },
- "last_verified_action": "ACQ-727 done 2026-12-07T17:48Z: Publish batch PR #227 (claude/publish-batch-20261207-2 from main, 122b929): ported does-medicare-pay-for-palliative-care (drafts 783b83b) with GUIDES dict, CAR…",
+ "last_verified_action": "ACQ-727 done 2026-12-07T17:55Z: Batch 1 verify-frame alternates: ops/proposals/pool-batch1-verify-frame-2026-12.md. 44 organizations: 7 eligible (Morton Grove library homebound delivery, Mora…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -20486,7 +20494,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeArnAeCVEWeXJdTm8",
-   "utc": "2026-12-07T17:48Z",
+   "utc": "2026-12-07T17:55Z",
    "since_utc": "2026-12-07T17:27Z",
    "productive_min": 19,
    "deliverables": [
@@ -20496,7 +20504,8 @@
     "correction:drafts 783b83b",
     "verification:ops/reviews/live/selling-parents-house-illinois-medicaid.md",
     "verification:ops/reviews/does-medicare-pay-for-palliative-care.md",
-    "publish_pr:#227"
+    "publish_pr:#227",
+    "email_draft:ops/proposals/pool-batch1-verify-frame-2026-12.md"
    ]
   },
   "monitor": {

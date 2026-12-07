@@ -263,7 +263,7 @@ Subject: A free page for the families you see
 
 Hello,
 
-St. Mark's and St. Matthew's have shared the Wednesday Lunch since 2015, so you know which Evanston neighbours are managing alone. Our page on what help there is in Illinois for a parent who lives alone and is lonely is written for their families:
+St. Mark's and St. Matthew's have shared the Wednesday Lunch since 2015, so you know which Evanston neighbors are managing alone. Our page on what help there is in Illinois for a parent who lives alone and is lonely is written for their families:
 
 https://evanstonseniorcareguide.com/guides/parent-living-alone-lonely-illinois/?ref=em-1208p13
 
@@ -817,7 +817,7 @@ Subject: A free page you are welcome to share
 
 Hello,
 
-BHBE's clergy practise bikur cholim, visiting members hospitalized or recovering across the metropolitan area, and ask families to call the office because hospitals cannot notify the synagogue. Recovery is often when a family first hears the words skilled nursing, rehab or memory care. Our page sets out how assisted living and those three differ, and how to tell which applies:
+BHBE's clergy practice bikur cholim, visiting members hospitalized or recovering across the metropolitan area, and ask families to call the office because hospitals cannot notify the synagogue. Recovery is often when a family first hears the words skilled nursing, rehab or memory care. Our page sets out how assisted living and those three differ, and how to tell which applies:
 
 https://evanstonseniorcareguide.com/guides/levels-of-senior-care-explained/?ref=em-1208p39
 

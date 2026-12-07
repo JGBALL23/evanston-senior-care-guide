@@ -637,7 +637,7 @@ Subject: One question about a page for families
 
 Hello,
 
-GENCenter on Northwest Highway offers SHIP counseling and Meals on Wheels alongside more than 65 programs. Our page on the Illinois Senior Health Insurance Program, and what a family can ask a counsellor, is for the members who come to you with Medicare questions:
+GENCenter on Northwest Highway offers SHIP counseling and Meals on Wheels alongside more than 65 programs. Our page on the Illinois Senior Health Insurance Program, and what a family can ask a counselor, is for the members who come to you with Medicare questions:
 
 https://evanstonseniorcareguide.com/guides/illinois-senior-health-insurance-program/?ref=em-1210s31
 
@@ -658,7 +658,7 @@ Subject: A free page you are welcome to share
 
 Hello,
 
-The Indo-American Center's seniors program in West Ridge serves a free vegetarian lunch after its weekly gatherings. Our page on Illinois' Benefit Access Program, which gives eligible older adults free transit rides and a licence-plate discount, may help the seniors who come to lunch:
+The Indo-American Center's seniors program in West Ridge serves a free vegetarian lunch after its weekly gatherings. Our page on Illinois' Benefit Access Program, which gives eligible older adults free transit rides and a license-plate discount, may help the seniors who come to lunch:
 
 https://evanstonseniorcareguide.com/guides/illinois-benefit-access-program/?ref=em-1210s32
 

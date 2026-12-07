@@ -579,7 +579,7 @@ Subject: A free page for the families you see
 
 Hello,
 
-Your Dial-A-Ride program gives income-eligible residents 65 and older taxi coupons for getting around. Our page on Illinois' Benefit Access Program, which can cut transit and licence-plate costs for the same residents, may be useful at your front desk:
+Your Dial-A-Ride program gives income-eligible residents 65 and older taxi coupons for getting around. Our page on Illinois' Benefit Access Program, which can cut transit and license-plate costs for the same residents, may be useful at your front desk:
 
 https://evanstonseniorcareguide.com/guides/illinois-benefit-access-program/?ref=em-1210r28
 
