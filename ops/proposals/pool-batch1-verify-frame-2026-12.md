@@ -57,9 +57,10 @@ Is it right, and may we list it? Reply with a fix, or no and we leave you out.
 
 https://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=em-1209w01
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -84,9 +85,10 @@ Is it right, and may we list it? Reply with a fix, or no and we leave you out.
 
 https://evanstonseniorcareguide.com/guides/illinois-parent-unsafe-driving-family-report/?ref=em-1209w02
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -120,9 +122,10 @@ Is it right, and may we list it? Reply with a fix, or no and we leave you out.
 
 https://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=em-1209w03
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -192,9 +195,10 @@ Is it right, and may we list it? Reply with a fix, or no and we leave you out.
 
 https://evanstonseniorcareguide.com/guides/parent-living-alone-lonely-illinois/?ref=em-1209w04
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -225,9 +229,10 @@ Is it right, and may we list it? Reply with a fix, or no and we leave you out.
 
 https://evanstonseniorcareguide.com/guides/parent-living-alone-lonely-illinois/?ref=em-1209w05
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -264,9 +269,10 @@ Is it right, and may we list it? Reply with a fix, or no and we leave you out.
 
 https://evanstonseniorcareguide.com/guides/parent-belongings-moving-assisted-living-evanston/?ref=em-1209w06
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -297,12 +303,14 @@ Is it right, and may we list it? Reply with a fix, or no and we leave you out.
 
 https://evanstonseniorcareguide.com/guides/parent-living-alone-lonely-illinois/?ref=em-1209w07
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
 ## 44. Episcopal Church of the Atonement
 - Eligible: no. Pages loaded (about-us, outreach, care-for-friends, care-for-real, 12-step). About page is a general welcome with a pastoral emergency line; it hosts Care for Friends' meal for homeless guests and AA/NA meetings, and supports Care for Real (separate agency). Nothing for a family caring for an older parent; the church is in Chicago's Edgewater. (read 7 Dec 2026: https://www.atonementchicago.org/about-us (also /outreach, /care-for-friends, /care-for-real, /12-step))
 
+_ESCG worker, 7 Dec 2026 (ACQ-743): the closing disclosure line of every unsent text in this file was changed under the owner's disclosure rule of 7 Dec 2026 (ops/operator/disclosure-policy.md): the default line, plus the employment sentence only where the text names Westminster Place or tours or links a tour page. Character counts recomputed._

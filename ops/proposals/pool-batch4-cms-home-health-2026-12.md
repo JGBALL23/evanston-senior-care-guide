@@ -21,9 +21,10 @@ Your Crawford Avenue office is one of the few Medicare home health agencies in E
 
 May I send you the link? A one-word yes is enough.
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -43,9 +44,10 @@ https://evanstonseniorcareguide.com/guides/medicare-home-health-care/?ref=em-121
 
 Would it be useful to the people you see?
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -65,9 +67,10 @@ https://evanstonseniorcareguide.com/guides/medicare-durable-medical-equipment-co
 
 Is there a question families bring you that it does not answer yet?
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -87,9 +90,10 @@ https://evanstonseniorcareguide.com/guides/home-care-or-assisted-living-illinois
 
 If it helps, you are welcome to share it; nothing is asked in return.
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -108,9 +112,10 @@ Since 2003 your Northfield agency has run a program for patients home after join
 
 May I send you the link? A one-word yes is enough.
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -157,3 +162,5 @@ P.S. If you would rather I not write again, reply no.
 - Get Well Home Health Care (home health, Niles): No official website found via web search or domain checks; only directory/aggregator listings. (getwellhh.com belongs to an unrelated Valencia, CA agency.)
 - Meritcare Home Health Inc (home health, Niles): No official website found via web search or domain checks; only directory/aggregator listings.
 - Atnt Home Health Care, Inc (home health, Deerfield): No official website found via web search or domain checks; only directory/aggregator listings.
+
+_ESCG worker, 7 Dec 2026 (ACQ-743): the closing disclosure line of every unsent text in this file was changed under the owner's disclosure rule of 7 Dec 2026 (ops/operator/disclosure-policy.md): the default line, plus the employment sentence only where the text names Westminster Place or tours or links a tour page. Character counts recomputed._

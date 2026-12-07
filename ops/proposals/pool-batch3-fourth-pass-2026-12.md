@@ -20,9 +20,10 @@ Your Park Ridge firm on Northwest Highway focuses on estate planning and elder l
 
 May I send you the link? A one-word yes is enough.
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -41,9 +42,10 @@ https://evanstonseniorcareguide.com/guides/illinois-parent-refuses-to-move-guard
 
 Would it be useful to the people you see?
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -62,9 +64,10 @@ https://evanstonseniorcareguide.com/guides/medicare-hospice-benefit-explained/?r
 
 Is there a question families bring you that it does not answer yet?
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -83,9 +86,10 @@ https://evanstonseniorcareguide.com/guides/medicare-hospice-benefit-explained/?r
 
 If it helps, you are welcome to share it; nothing is asked in return.
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -103,9 +107,10 @@ Your Chicago North office on River Road in Des Plaines keeps a phone line open a
 
 May I send you the link? A one-word yes is enough.
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -124,9 +129,10 @@ https://evanstonseniorcareguide.com/guides/medicare-home-health-care/?ref=em-121
 
 Would it be useful to the people you see?
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -145,9 +151,10 @@ https://evanstonseniorcareguide.com/guides/medicare-home-health-care/?ref=em-121
 
 Is there a question families bring you that it does not answer yet?
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -166,9 +173,10 @@ https://evanstonseniorcareguide.com/guides/hospital-discharge-not-safe-to-go-hom
 
 If it helps, you are welcome to share it; nothing is asked in return.
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -186,9 +194,10 @@ Ultra Care is a Medicare-certified home health agency in Des Plaines accredited 
 
 May I send you the link? A one-word yes is enough.
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -207,9 +216,10 @@ https://evanstonseniorcareguide.com/guides/illinois-hire-family-member-caregiver
 
 Would it be useful to the people you see?
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -228,9 +238,10 @@ https://evanstonseniorcareguide.com/guides/illinois-community-care-program/?ref=
 
 Is there a question families bring you that it does not answer yet?
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -249,9 +260,10 @@ https://evanstonseniorcareguide.com/guides/illinois-community-care-program/?ref=
 
 If it helps, you are welcome to share it; nothing is asked in return.
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -269,9 +281,10 @@ Alpha Solutions works from Lincoln Avenue in West Ridge and serves clients acros
 
 May I send you the link? A one-word yes is enough.
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -290,9 +303,10 @@ https://evanstonseniorcareguide.com/guides/va-caregiver-support-program/?ref=em-
 
 Would it be useful to the people you see?
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -311,9 +325,10 @@ https://evanstonseniorcareguide.com/guides/hospital-discharge-not-safe-to-go-hom
 
 Is there a question families bring you that it does not answer yet?
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -332,9 +347,10 @@ https://evanstonseniorcareguide.com/guides/pay-for-memory-care-illinois/?ref=em-
 
 If it helps, you are welcome to share it; nothing is asked in return.
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -352,9 +368,10 @@ Ziing Elderly Care has served families from Ferris Avenue in Morton Grove since 
 
 May I send you the link? A one-word yes is enough.
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -373,9 +390,10 @@ https://evanstonseniorcareguide.com/guides/home-care-or-assisted-living-illinois
 
 Would it be useful to the people you see?
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -392,11 +410,12 @@ Angel Caregivers in Park Ridge lists fall prevention among its home care service
 
 https://evanstonseniorcareguide.com/guides/parent-keeps-falling-at-home-illinois/?ref=em-1210s19
 
-Is there a question families bring you that it does not answer yet?
+Which question do Park Ridge families ask your caregivers that it leaves out?
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -415,9 +434,10 @@ https://evanstonseniorcareguide.com/guides/hospital-discharge-not-safe-to-go-hom
 
 If it helps, you are welcome to share it; nothing is asked in return.
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -435,9 +455,10 @@ Full Bloom provides in-home memory care on the North Shore. Our page on what Ill
 
 May I send you the link? A one-word yes is enough.
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -456,9 +477,10 @@ https://evanstonseniorcareguide.com/guides/home-care-or-assisted-living-illinois
 
 Would it be useful to the people you see?
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -477,9 +499,10 @@ https://evanstonseniorcareguide.com/guides/home-care-or-assisted-living-illinois
 
 Is there a question families bring you that it does not answer yet?
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -498,9 +521,10 @@ https://evanstonseniorcareguide.com/guides/illinois-community-care-program/?ref=
 
 If it helps, you are welcome to share it; nothing is asked in return.
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -518,9 +542,10 @@ The Blessed Home Care in Skokie states that it is licensed by the Illinois Depar
 
 May I send you the link? A one-word yes is enough.
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -539,9 +564,10 @@ https://evanstonseniorcareguide.com/guides/home-care-or-assisted-living-illinois
 
 Would it be useful to the people you see?
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -560,9 +586,10 @@ https://evanstonseniorcareguide.com/guides/illinois-home-caregiver-background-ch
 
 Is there a question families bring you that it does not answer yet?
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -581,9 +608,10 @@ https://evanstonseniorcareguide.com/guides/parent-living-alone-lonely-illinois/?
 
 If it helps, you are welcome to share it; nothing is asked in return.
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -601,9 +629,10 @@ JASC on Lincoln Avenue offers adult day services alongside home support. Our pag
 
 May I send you the link? A one-word yes is enough.
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -622,9 +651,10 @@ https://evanstonseniorcareguide.com/guides/illinois-community-care-program/?ref=
 
 Would it be useful to the people you see?
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -643,9 +673,10 @@ https://evanstonseniorcareguide.com/guides/illinois-senior-health-insurance-prog
 
 Is there a question families bring you that it does not answer yet?
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -664,9 +695,10 @@ https://evanstonseniorcareguide.com/guides/illinois-benefit-access-program/?ref=
 
 If it helps, you are welcome to share it; nothing is asked in return.
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -681,7 +713,7 @@ Every form page was opened by a headless browser on 7 Dec 2026 to read its field
 - Form: https://mirandahomehealthcare.com/contact-us/
 - Fields: First name, Last name, Email, Phone (not marked required: leave empty), Message.
 - Fact read 7 Dec 2026 on https://mirandahomehealthcare.com/
-- Characters: 640
+- Characters: 610
 
 ```
 Hello,
@@ -690,9 +722,10 @@ Your Park Ridge office on Dempster Street and your second office in Flossmoor br
 
 https://evanstonseniorcareguide.com/guides/medicare-home-health-care/?ref=fm-1210-s01
 
-Disclosure: I work at Westminster Place in Evanston; the guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 ```
@@ -704,7 +737,7 @@ P.S. If you would rather I not write again, reply no.
 - Form: https://www.pjscareservices.com/contact-us
 - Fields: First name and Last name (required), Email (required), Phone (optional: leave empty), Write a message. The second form on the page is a job application: do not use it. The page loads a CAPTCHA script: check at submit.
 - Fact read 7 Dec 2026 on https://www.pjscareservices.com/
-- Characters: 636
+- Characters: 606
 
 ```
 Hello,
@@ -713,9 +746,10 @@ PJS offers families a free home visit and evaluation before skilled nursing begi
 
 https://evanstonseniorcareguide.com/guides/hospital-discharge-not-safe-to-go-home/?ref=fm-1210-s02
 
-Disclosure: I work at Westminster Place in Evanston; the guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 ```
@@ -727,7 +761,7 @@ P.S. If you would rather I not write again, reply no.
 - Form: https://www.thenorthshorenurse.com/contact
 - Fields: First Name, Last Name, Email, Message (all required). No phone field. The page loads a CAPTCHA script: check at submit.
 - Fact read 7 Dec 2026 on https://www.thenorthshorenurse.com/
-- Characters: 648
+- Characters: 618
 
 ```
 Hello,
@@ -736,9 +770,10 @@ The Northshore Nurse promises families in Highland Park and nearby the same fami
 
 https://evanstonseniorcareguide.com/guides/home-care-or-assisted-living-illinois/?ref=fm-1210-s03
 
-Disclosure: I work at Westminster Place in Evanston; the guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 ```
@@ -750,7 +785,7 @@ P.S. If you would rather I not write again, reply no.
 - Form: https://vcarehospice.com/contacts
 - Fields: First and Last (required), Email (required), Comment or Message. No phone field. The page loads a CAPTCHA script: check at submit.
 - Fact read 7 Dec 2026 on https://vcarehospice.com/contacts
-- Characters: 635
+- Characters: 605
 
 ```
 Hello,
@@ -759,9 +794,10 @@ Your Northbrook office on Dundee Road sends social workers and chaplains as well
 
 https://evanstonseniorcareguide.com/guides/medicare-hospice-benefit-explained/?ref=fm-1210-s04
 
-Disclosure: I work at Westminster Place in Evanston; the guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 ```
@@ -773,7 +809,7 @@ P.S. If you would rather I not write again, reply no.
 - Form: https://libertyathomecare.com/contact/
 - Fields: Use the first form: Your Name, Your Email, Your Message (all required). The second form (care request) requires a phone: do not use it. The page loads a CAPTCHA script: check at submit.
 - Fact read 7 Dec 2026 on https://libertyathomecare.com/
-- Characters: 660
+- Characters: 630
 
 ```
 Hello,
@@ -782,9 +818,10 @@ Liberty at Home Care in Deerfield offers everything from brief respite and daily
 
 https://evanstonseniorcareguide.com/guides/home-care-or-assisted-living-illinois/?ref=fm-1210-s05
 
-Disclosure: I work at Westminster Place in Evanston; the guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 ```
@@ -796,7 +833,7 @@ P.S. If you would rather I not write again, reply no.
 - Form: https://www.waypointplanning.com/index.aspx?TypeContent=CONTACTUS
 - Fields: Use the page form (not the popup): Name, Phone (not marked required: leave empty), Address and City fields (leave empty), Email, message. No CAPTCHA shown.
 - Fact read 7 Dec 2026 on https://www.waypointplanning.com/index.aspx?TypeContent=CONTACTUS
-- Characters: 678
+- Characters: 648
 
 ```
 Hello,
@@ -805,9 +842,10 @@ Your Lake Forest office on Saunders Road lists elder law and Medicaid planning, 
 
 https://evanstonseniorcareguide.com/guides/illinois-medicaid-look-back-period/?ref=fm-1210-s06
 
-Disclosure: I work at Westminster Place in Evanston; the guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 ```
@@ -832,3 +870,5 @@ Route summary, 7 Dec 2026 (ACQ-715): fm-1210-s01 and -s06 form; fm-1210-s02, -s0
 - Des Plaines Public Library, Outreach Delivery (library older-adult services, Des Plaines): skip: the form is a patron application for homebound delivery, not a contact route. form: https://www.dppl.org/patron-services/homebound-delivery1
 - Semmelman Law (elder law and estate planning, Lake Bluff): skip: no form on the site (named-person mailboxes only). form: https://semmelmanlaw.com/
 - Senior Helpers Des Plaines (Handle With Care In-Home Care) (home care, Des Plaines): skip: phone required. form: https://www.seniorhelpers.com/il/des-plaines/contact/
+
+_ESCG worker, 7 Dec 2026 (ACQ-743): the closing disclosure line of every unsent text in this file was changed under the owner's disclosure rule of 7 Dec 2026 (ops/operator/disclosure-policy.md): the default line, plus the employment sentence only where the text names Westminster Place or tours or links a tour page. Character counts recomputed._

@@ -21,6 +21,9 @@ https://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=em-1208c
 
 The printable is linked on that page and shows the date its numbers were last checked. If it is useful to members who manage buildings on the North Shore, you're welcome to share it; nothing is asked in return. Would a short note in your member newsletter be the right place for it, or is there a better way to reach managers?
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
+
+_ESCG worker, 7 Dec 2026 (ACQ-743): the closing disclosure line of every unsent text in this file was changed under the owner's disclosure rule of 7 Dec 2026 (ops/operator/disclosure-policy.md): the default line, plus the employment sentence only where the text names Westminster Place or tours or links a tour page. Character counts recomputed._

@@ -10,4 +10,6 @@ Unsure whom to call when an older parent or relative needs more help? Evanston S
 
 https://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=nl-host
 
-Disclosure: the guide's author works at Westminster Place in Evanston; the guide is independent and free.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+_ESCG worker, 7 Dec 2026 (ACQ-743): the closing disclosure line of every unsent text in this file was changed under the owner's disclosure rule of 7 Dec 2026 (ops/operator/disclosure-policy.md): the default line, plus the employment sentence only where the text names Westminster Place or tours or links a tour page. Character counts recomputed._

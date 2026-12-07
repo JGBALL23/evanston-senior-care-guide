@@ -81,7 +81,7 @@ P.S. If you would rather I not write again, reply no.
 - Form: https://assistinghands.com/54/illinois/deerfield/contact-us/
 - Fields: Form did not render for an automated read on 6 Dec 2026 (the contact page loads it by script). Check at submit: skip if a phone number is required or a CAPTCHA shows.
 - Fact read 6 Dec 2026 on https://assistinghands.com/54/
-- Characters: 661
+- Characters: 631
 
 ```
 Hello,
@@ -90,9 +90,10 @@ Your Deerfield office serves Highland Park, Fort Sheridan, Highwood and Lake For
 
 https://evanstonseniorcareguide.com/guides/home-care-or-assisted-living-illinois/?ref=fm-1208-03
 
-Disclosure: I work at Westminster Place in Evanston; the guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 ```
@@ -108,7 +109,7 @@ P.S. If you would rather I not write again, reply no.
 - Form: https://compassionhc.com/contact-us/
 - Fields: Form did not render for an automated read on 6 Dec 2026. Check at submit: skip if a phone number is required or a CAPTCHA shows.
 - Fact read 6 Dec 2026 on https://compassionhc.com/
-- Characters: 657
+- Characters: 627
 
 ```
 Hello,
@@ -117,9 +118,10 @@ Your site lists Wilmette, Kenilworth, Highland Park and Lake Forest among the ar
 
 https://evanstonseniorcareguide.com/guides/home-care-or-assisted-living-illinois/?ref=fm-1208-04
 
-Disclosure: I work at Westminster Place in Evanston; the guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 ```
@@ -140,7 +142,7 @@ P.S. If you would rather I not write again, reply no.
 - Form: https://www.homewatchcaregivers.com/highland-park/contact-us/refer-a-patient/
 - Fields: The page's 'Refer a Patient or Resident' form (the general contact form did not render): Full Name, Organization, Email, Phone (optional), 'Who should we contact?' drop-down (pick the office or general choice). No CAPTCHA shown. Write 'Not a patient referral' in the first line if a message box appears.
 - Fact read 6 Dec 2026 on https://www.homewatchcaregivers.com/northshore/
-- Characters: 641
+- Characters: 611
 
 ```
 Hello,
@@ -149,9 +151,10 @@ Your Highland Park office serves Evanston, Glencoe, Kenilworth, Lake Forest, Wil
 
 https://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=fm-1208-05
 
-Disclosure: I work at Westminster Place in Evanston; the guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 ```
@@ -253,7 +256,7 @@ P.S. If you would rather I not write again, reply no.
 - Form: https://www.centercoastpwm.com/contact-us/
 - Fields: First and Last name, Email, Comments (required); Phone optional. No CAPTCHA shown.
 - Fact read 6 Dec 2026 on https://www.centercoastpwm.com/
-- Characters: 615
+- Characters: 585
 
 ```
 Hello,
@@ -262,9 +265,10 @@ Your Lake Forest team at One Conway Park helps families with retirement and esta
 
 https://evanstonseniorcareguide.com/guides/assisted-living-money-runs-out-illinois/?ref=fm-1208-09
 
-Disclosure: I work at Westminster Place in Evanston; the guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 ```
@@ -368,7 +372,7 @@ P.S. If you would rather I not write again, reply no.
 - Form: https://thedolinsgroup.com/contact-us/
 - Fields: First Name, Email (required); Phone and Message optional. No CAPTCHA shown.
 - Fact read 6 Dec 2026 on https://thedolinsgroup.com/
-- Characters: 584
+- Characters: 554
 
 ```
 Hello,
@@ -377,9 +381,10 @@ Your Northbrook firm prepares returns and resolves tax problems for individuals 
 
 https://evanstonseniorcareguide.com/guides/assisted-living-tax-deduction-parent/?ref=fm-1208-14
 
-Disclosure: I work at Westminster Place in Evanston; the guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 ```
@@ -468,7 +473,7 @@ P.S. If you would rather I not write again, reply no.
 - Status: ready, REWRITTEN 7 Dec 2026 (ACQ-715) after the first form pass; not before the supervising session's next send window.
 - Route: EMAIL to the address on its contact page (the contact page and the Pre-Need page publish only named persons' addresses). Subject: A free page for families. Fallback: the form at https://www.mitzvahfunerals.com/contact-us (Name, Email, Phone, Message; leave Phone blank; a rendered read on 7 Dec 2026 loaded no reCAPTCHA, hCaptcha or Turnstile script and the message box has no length limit; a plain contact form, not intake or booking).
 - Page read for the first sentence, 7 Dec 2026: https://www.mitzvahfunerals.com/pre-need (in the site's navigation as "Pre-Need"). It says pre-planning and pre-paying take the burden from the family, and that pre-paying "enables a person in a nursing facility to shelter funds before they are depleted". The old "Grief and Healing" page is not in the navigation read on 7 Dec 2026 and is no longer cited.
-- Characters: 643
+- Characters: 613
 
 ```
 Hello,
@@ -477,9 +482,10 @@ Your Pre-Need page explains how families pre-arrange and pre-pay a funeral, incl
 
 https://evanstonseniorcareguide.com/guides/levels-of-senior-care-explained/?ref=fm-1208-17
 
-Disclosure: I work at Westminster Place in Evanston; the guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 ```
@@ -576,7 +582,7 @@ P.S. If you would rather I not write again, reply no.
 - Form: https://www.northbrook.il.us/FormCenter/Managers-Office-11/Contact-Us-94
 - Fields: Village FormCenter form: First and Last Name, Email, Message (required); tick the Communications Director recipient box only (the checkboxes are recipients). Invisible reCAPTCHA only.
 - Fact read 6 Dec 2026 on https://www.northbrook.il.us/1212/Northbrook-News
-- Characters: 577
+- Characters: 547
 
 ```
 Hello,
@@ -585,9 +591,10 @@ The Village publishes Northbrook News with an e-news sign-up for residents. Our 
 
 https://evanstonseniorcareguide.com/guides/levels-of-senior-care-explained/?ref=fm-1208-21
 
-Disclosure: I work at Westminster Place in Evanston; the guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 ```
@@ -684,3 +691,5 @@ Corrected before submitting: fm-1208-22 began "I saw your talk", which reads as 
 Rewrites, 7 Dec 2026 (ESCG worker, ACQ-715): fm-1208-17 now opens from the Pre-Need page and goes by email to the address on its contact page (form as fallback); fm-1208-23 now states what the society's site offers today and goes by email to info@rpwrhs.org with a five-word subject.
 
 _Supervising session, 7 Dec 2026, before sending fm-1208-18 by email: the sentence said the page "is the question we hear most". A page is not a question, and the guide has no record of what it hears most. It now says what the page does: "answers, with sources, whether Medicare pays for assisted living or home care"._
+
+_ESCG worker, 7 Dec 2026 (ACQ-743): the closing disclosure line of every unsent text in this file was changed under the owner's disclosure rule of 7 Dec 2026 (ops/operator/disclosure-policy.md): the default line, plus the employment sentence only where the text names Westminster Place or tours or links a tour page. Character counts recomputed._

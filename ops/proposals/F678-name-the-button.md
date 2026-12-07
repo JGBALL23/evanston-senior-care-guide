@@ -26,6 +26,8 @@ Lake Forest families: home care, assisted living or memory care? If you are tryi
 3. See what that care costs and how people pay for it.
 It returns a level of care, never a particular community. Your answers stay in your browser and are not sent anywhere: no name, no email, no phone number.
 
-#employed Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+#employed I run Evanston Senior Care Guide, an independent educational resource; it currently receives no referral fees or commissions. I work at Westminster Place in Evanston. The guide is my own independent project; it is not a Westminster Place website and does not speak for Westminster Place, and it includes an optional way to request a tour there.
 
 https://evanstonseniorcareguide.com/?ref=fb-lf-1215#assessment
+
+_ESCG worker, 7 Dec 2026 (ACQ-743): the closing disclosure line of the unsent text(s) in this file was changed under the owner's disclosure rule of 7 Dec 2026 (ops/operator/disclosure-policy.md)._

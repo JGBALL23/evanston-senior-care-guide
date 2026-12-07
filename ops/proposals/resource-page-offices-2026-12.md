@@ -39,9 +39,10 @@ The printable sheet they come from:
 
 https://evanstonseniorcareguide.com/downloads/evanston-who-to-call.pdf?ref=em-1210p01
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 ```
@@ -65,9 +66,10 @@ Our one-page sheet of these offices:
 
 https://evanstonseniorcareguide.com/downloads/evanston-who-to-call.pdf?ref=em-1210p02
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 ```
@@ -91,9 +93,10 @@ A printable one-page version:
 
 https://evanstonseniorcareguide.com/downloads/evanston-who-to-call.pdf?ref=em-1210p03
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 ```
@@ -117,9 +120,10 @@ All of them on one printable page:
 
 https://evanstonseniorcareguide.com/downloads/evanston-who-to-call.pdf?ref=em-1210p04
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 ```
@@ -143,9 +147,10 @@ Our one-page sheet:
 
 https://evanstonseniorcareguide.com/downloads/evanston-who-to-call.pdf?ref=em-1210p05
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 ```
@@ -170,9 +175,10 @@ Printable on one page:
 
 https://evanstonseniorcareguide.com/downloads/evanston-who-to-call.pdf?ref=em-1210p06
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 ```
@@ -197,9 +203,10 @@ The sheet with sources:
 
 https://evanstonseniorcareguide.com/downloads/evanston-who-to-call.pdf?ref=em-1210p07
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 ```
@@ -224,9 +231,10 @@ One printable page:
 
 https://evanstonseniorcareguide.com/downloads/evanston-who-to-call.pdf?ref=em-1210p08
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 ```
@@ -297,3 +305,5 @@ Similarity check (similarity_guard.py, 0.72) over the eight texts, 7 Dec 2026: 2
 Unreachable on 7 Dec 2026 (connection reset, 503 or 403 on every try): senatorfine.com (Senate 9), senatorram.com (Senate 8), Senate 28's site, New Trier Township (403, bot protection), Northbrook Park District, Winnetka Community House. Recheck these in a later round.
 
 Found but not an email: the Evanston Levy Senior Center resources page shows the RTA Ride Free number as "(847) 448-2919160" (extra digits). If em-1207vo is released, the supervising session may mention it.
+
+_ESCG worker, 7 Dec 2026 (ACQ-743): the closing disclosure line of every unsent text in this file was changed under the owner's disclosure rule of 7 Dec 2026 (ops/operator/disclosure-policy.md): the default line, plus the employment sentence only where the text names Westminster Place or tours or links a tour page. Character counts recomputed._

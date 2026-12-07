@@ -230,9 +230,10 @@ https://evanstonseniorcareguide.com/guides/illinois-home-care-ombudsman-program/
 
 If anything has changed, reply with the fix and I will change it the same day.
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -256,9 +257,10 @@ https://evanstonseniorcareguide.com/guides/illinois-supportive-living-program/?r
 
 If anything has changed, reply with the fix and I will change it the same day.
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -276,15 +278,16 @@ I keep a free guide for Evanston families caring for an older parent. One page s
 
 "For a parent living in a nursing facility, the Illinois Department of Public Health’s Nursing Home Complaint Hotline is 1-800-252-4343."
 
-Is that still correct?
+Is that still the number a family should call about a nursing home today?
 
 https://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=em-1207vk
 
 If anything has changed, reply with the fix and I will change it the same day.
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -334,9 +337,10 @@ https://evanstonseniorcareguide.com/guides/illinois-life-plan-contracts/?ref=em-
 
 If anything has changed, reply with the fix and I will change it the same day.
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -365,3 +369,5 @@ Disclosure: I work at Westminster Place in Evanston. The guide is my own indepen
 Joseph Gonzales
 
 P.S. If you would rather I not write again, reply no.
+
+_ESCG worker, 7 Dec 2026 (ACQ-743): the closing disclosure line of every unsent text in this file was changed under the owner's disclosure rule of 7 Dec 2026 (ops/operator/disclosure-policy.md): the default line, plus the employment sentence only where the text names Westminster Place or tours or links a tour page. Character counts recomputed._

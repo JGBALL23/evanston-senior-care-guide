@@ -33,10 +33,13 @@ https://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=[tag]
 
 If your answer is missing from it, I will check that office's page and add it. A one-line reply is plenty.
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 ## Rules kept
 
 The request is real (the sheet will change on a good answer) and small; there is no deadline, no guilt, no flattery beyond asking their view. No promise for Westminster Place or Joseph. The disclosure is unchanged. Published general or role addresses only, and at most one follow-up under state.json outreach.rule.
+
+_ESCG worker, 7 Dec 2026 (ACQ-743): the closing disclosure line of every unsent text in this file was changed under the owner's disclosure rule of 7 Dec 2026 (ops/operator/disclosure-policy.md): the default line, plus the employment sentence only where the text names Westminster Place or tours or links a tour page. Character counts recomputed._

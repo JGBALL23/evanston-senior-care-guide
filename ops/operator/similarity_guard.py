@@ -26,9 +26,15 @@ def core(body: str) -> str:
         low = p.lower()
         if low.startswith("disclosure:"):
             continue
+        # 7 Dec 2026 (owner's disclosure rule, ops/operator/disclosure-policy.md): the shared closing line has no
+        # "Disclosure:" label any more, and the signature has a second line; both are shared parts, taken out like the old ones.
+        if low.startswith("evanston senior care guide is an independent educational resource") or low.startswith("i run evanston senior care guide, an independent educational resource"):
+            continue
+        if low.startswith("i work at westminster place in evanston. the guide is my own independent project; it is not a westminster place website"):
+            continue
         if low.startswith("p.s."):
             continue
-        if low in ("joseph gonzales",):
+        if low in ("joseph gonzales", "joseph gonzales\nevanston senior care guide"):
             continue
         if re.match(r"^(hello|hi|dear|good (morning|afternoon))\b[^\n]{0,80}[,:]?$", p, re.I) and len(p) < 90:
             continue

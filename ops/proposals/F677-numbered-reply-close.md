@@ -68,9 +68,10 @@ This is my only follow-up. One digit is plenty:
 2. Not a fit for us.
 3. Another team here handles this (which?).
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 (About 100 words with a 20-word new-thing sentence; counted 4 Dec 2026. Glencoe with its new close: 142 words; North Shore Village: 148.)
 
@@ -84,3 +85,5 @@ Joseph Gonzales
 ## Measure
 
 Arm "F677 numbered close", its own tags. Metric: human replies of any kind (a digit counts) within 14 days of each send, against the F592 arms (question vs "No reply needed"). Kill date 31 Dec 2026: if none of the numbered-close follow-ups sent by then has a human reply while the other arms also have none, the close is not the bottleneck and the template returns to its old closing; if it draws replies where the others do not, it becomes the default close of the one follow-up.
+
+_ESCG worker, 7 Dec 2026 (ACQ-743): the closing disclosure line of the unsent text(s) in this file was changed under the owner's disclosure rule of 7 Dec 2026 (ops/operator/disclosure-policy.md)._

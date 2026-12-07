@@ -738,24 +738,6 @@
    "not_before": "PR #227 merged and live"
   },
   {
-   "id": "ACQ-743",
-   "task": "NEW DISCLOSURE LINE IN EVERY UNSENT TEXT, BEFORE TUESDAY'S SEND (owner's rule of 7 Dec 2026; read ops/operator/disclosure-policy.md first and follow it to the letter). Every email, form message and post text that has not been sent or posted (growth.json items with status ready, hold or draft and the proposal files they point to: batch 1 and its seven verify-frame alternates, the registry texts em-1210r17 onward, the Tuesday and Wednesday singles, verify batch 2 em-1209vaa onward, the form messages still on the form route, the resource-page emails of ACQ-733 as you write them, the Facebook texts in ops/operator/facebook-operator.md) still ends with the old line ('Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.' or its short form). REPLACE it in each with the default line, exactly: 'Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.' (no 'Disclosure:' label), sign emails 'Joseph Gonzales' with 'Evanston Senior Care Guide' on the next line, and keep the P.S. opt-out line last. KEEP the employment sentence of the policy (section 2: 'I work at Westminster Place in Evanston. The guide is my own independent project; it is not a Westminster Place website and does not speak for Westminster Place.', with the tour clause where a tour link is given) next to the default line ONLY in a text that names Westminster Place or tours, or whose link goes to the home page tour form, /assisted-living-evanston/, the tour-day checklist or its printable, or the licensed-list page: list those tags with the reason. Nothing else in a text changes. Recompute character counts; texts already shipped are not touched; proposal files keep one dated note at the foot saying the line was changed under the 7 Dec rule. Run the similarity check again over each day's set, because the shared closing line is now shorter (rewrite any pair above 0.72). Result: how many texts changed, which keep the employment sentence and why, and any text where you were unsure (say what the doubt was).",
-   "workstream": "outreach",
-   "lane": "outreach",
-   "source": "supervisor",
-   "key": "disclosure-policy-unsent-texts-2026-12-07",
-   "priority": 1,
-   "evidence": "Owner's instruction in the supervising chat, 7 Dec 2026 22:00 UTC, written out in ops/operator/disclosure-policy.md and in controller/addenda (DISCLOSURE AND BRAND). 102 partner emails and the Facebook posts up to that hour carried the old line and stay as sent.",
-   "expected_tour_acquisition_value": "The guide is to stand as its own brand: a partner who lists it should be listing Evanston Senior Care Guide, as the first office to credit it did ('an independently developed resource'). The employment sentence stays exactly where a reader is being pointed toward Westminster Place, so the brand grows without anyone being misled.",
-   "impact": 4,
-   "confidence": 5,
-   "effort": 2,
-   "executor": "worker; the supervising session checks each text again at send time and changes the line itself in any text this task has not reached",
-   "done_when": "No unsent text carries the old line, the tags that keep the employment sentence are listed with reasons, counts are recomputed, the similarity check passes, and this is done before 2026-12-08T13:30Z.",
-   "status": "ready",
-   "found_utc": "2026-12-07T22:07Z"
-  },
-  {
    "id": "ACQ-744",
    "task": "SITE AND PRINTABLES: THE DEFAULT DISCLOSURE IN THE SHARED PARTS, THE EMPLOYMENT SENTENCE AT EVERY POINT WHERE WESTMINSTER PLACE IS PROMOTED (owner's rule of 7 Dec 2026; read ops/operator/disclosure-policy.md, section 5 is the before-and-after table). ONE review pull request against main, from current main, never merged by you. CHANGE: (1) the footer on every page (build-guides.py template, index.html, assisted-living-evanston/index.html and any other page with that footer): the first three sentences ('Independently developed by an employee of Westminster Place. This is not an official Westminster Place website. I receive no referral fees from Westminster Place.') become 'Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions. It is not a Westminster Place website and does not speak for Westminster Place.'; THE NEXT SENTENCE, 'Nothing is passed to them unless you tick the ...', STAYS WORD FOR WORD (it is consent wording); (2) the author description in the page data (JSON-LD) on every page: 'Creator of Evanston Senior Care Guide, an independent educational resource for families near Evanston, Illinois.'; (3) the footer of the printables (who-to-call sheet, planner, tour checklist): 'Evanston Senior Care Guide is an independent educational resource; it currently receives no referral fees or commissions. Not a Westminster Place publication.' followed by what already stands after it ('It ranks no community. Educational only ...'); regenerate the PDFs. DO NOT CHANGE, and prove it in the PR body with a list of every remaining sentence that names Westminster Place and where it stands: the tour ask on every guide ('... Westminster Place in Evanston, where I work? ...'), the home page tour section and form, every tour button and note, the tour lines on the printables ('... where the author works ...'), the disclosure and the section on /assisted-living-evanston/, the note on Westminster Place on the licensed-list page, the inspection-records passage that tells readers to look Westminster Place up too, the privacy notice, the consent wording, the tour form's fields, everything under staged/. If a page would be left naming or linking Westminster Place WITHOUT an employment sentence on that same page, stop and say which page: that is a defect to fix in this PR by keeping the sentence there, not by removing the mention. Update the checks that pin the old sentences (test.js, check-guides.js, browser-test.mjs, the tools tests, direct_inquiry_consistency) to pin the new ones and ADD one check: every built page that contains a Westminster Place tour link also contains 'where I work' or 'I work at Westminster Place' (the list page: its note). Name every changed and added check in the PR body, with the before-and-after table. Independent reader over every changed sentence. If ROUTINE.md or the drafts gate requires the old footer sentence in new guides, do not edit them: say so in the result so the supervising session can put it to the owner.",
    "workstream": "site",
@@ -19869,6 +19851,43 @@
    },
    "done_utc": "2026-12-07T21:49Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-743",
+   "task": "NEW DISCLOSURE LINE IN EVERY UNSENT TEXT, BEFORE TUESDAY'S SEND (owner's rule of 7 Dec 2026; read ops/operator/disclosure-policy.md first and follow it to the letter). Every email, form message and post text that has not been sent or posted (growth.json items with status ready, hold or draft and the proposal files they point to: batch 1 and its seven verify-frame alternates, the registry texts em-1210r17 onward, the Tuesday and Wednesday singles, verify batch 2 em-1209vaa onward, the form messages still on the form route, the resource-page emails of ACQ-733 as you write them, the Facebook texts in ops/operator/facebook-operator.md) still ends with the old line ('Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.' or its short form). REPLACE it in each with the default line, exactly: 'Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.' (no 'Disclosure:' label), sign emails 'Joseph Gonzales' with 'Evanston Senior Care Guide' on the next line, and keep the P.S. opt-out line last. KEEP the employment sentence of the policy (section 2: 'I work at Westminster Place in Evanston. The guide is my own independent project; it is not a Westminster Place website and does not speak for Westminster Place.', with the tour clause where a tour link is given) next to the default line ONLY in a text that names Westminster Place or tours, or whose link goes to the home page tour form, /assisted-living-evanston/, the tour-day checklist or its printable, or the licensed-list page: list those tags with the reason. Nothing else in a text changes. Recompute character counts; texts already shipped are not touched; proposal files keep one dated note at the foot saying the line was changed under the 7 Dec rule. Run the similarity check again over each day's set, because the shared closing line is now shorter (rewrite any pair above 0.72). Result: how many texts changed, which keep the employment sentence and why, and any text where you were unsure (say what the doubt was).",
+   "workstream": "outreach",
+   "lane": "outreach",
+   "source": "supervisor",
+   "key": "disclosure-policy-unsent-texts-2026-12-07",
+   "priority": 1,
+   "evidence": "Owner's instruction in the supervising chat, 7 Dec 2026 22:00 UTC, written out in ops/operator/disclosure-policy.md and in controller/addenda (DISCLOSURE AND BRAND). 102 partner emails and the Facebook posts up to that hour carried the old line and stay as sent.",
+   "expected_tour_acquisition_value": "The guide is to stand as its own brand: a partner who lists it should be listing Evanston Senior Care Guide, as the first office to credit it did ('an independently developed resource'). The employment sentence stays exactly where a reader is being pointed toward Westminster Place, so the brand grows without anyone being misled.",
+   "impact": 4,
+   "confidence": 5,
+   "effort": 2,
+   "executor": "worker; the supervising session checks each text again at send time and changes the line itself in any text this task has not reached",
+   "done_when": "No unsent text carries the old line, the tags that keep the employment sentence are listed with reasons, counts are recomputed, the similarity check passes, and this is done before 2026-12-08T13:30Z.",
+   "status": "done",
+   "found_utc": "2026-12-07T22:07Z",
+   "result": "Done 7 Dec 2026. Old disclosure line replaced in 211 unsent texts: 171 email and form-message sections in 31 proposal files (batch 1 and 7 verify-frame alternates, registries r17 on, Tue/Wed singles, verify batch 2, the fm route texts, resource-page emails p01-p08, holds), 34 posts/items in growth.json (38 text fields), F677/F678/PJ08-spin templates and 3 Facebook-operator texts. Default line exactly as the policy says (Facebook: the 'I run ...' form); emails signed Joseph Gonzales + Evanston Senior Care Guide; P.S. last. 21 keep the employment sentence (list in sources). 91 shipped sections and all history fields untouched. 113 email/form bodies: chars recomputed in growth.json, 19 'Characters:' lines updated. Similarity guard per send day: 113 of 113 ok after (1) the guard was taught the new shared line and 2-line signature (it stripped only 'Disclosure:' paragraphs) and (2) 3 pairs already above 0.72 before this change were rewritten in their question sentence (em-1207vk, em-1208p34, em-1210s19). Doubt: posts that only mention touring in general (P-LIFEPLAN-PAPERS, F680) keep the sentence, read as 'names tours'.",
+   "verdicts": {
+    "keep_employment": "F680 text (mentions tours); fb-lf-1207b and its no-comment text, fb-wnk-1206, fb-wil-1208, fb-wnk-1213 (#employed group rule); fb-lf-1215 and F678 new text (#employed + home tour form link); fb-<group>-<MMDD>-as, warm-1202d, fb-evsk-1209a, P-SIBLINGS-SEPARATE, N-48W-1 text_b (home page tour form link); warm-1201, N-48W-1, P-TALK-F747, P-GAIN-F909 (tours + home tour form link); P-CHECKLIST-RESIDENTS (tour checklist); P-LIFEPLAN-PAPERS (mentions touring); Facebook E2b, E2c (#employed); comment-reply template: sentence added only when WP named, tour link given or group rule asks",
+    "default_only": "all 171 email/form sections and the remaining posts: none names Westminster Place, offers a tour or links the home page, /assisted-living-evanston/, the tour checklist or the licensed list"
+   },
+   "sources": [
+    "ops/operator/disclosure-policy.md",
+    "ops/growth.json",
+    "ops/proposals/*",
+    "ops/operator/facebook-operator.md",
+    "ops/operator/similarity_guard.py"
+   ],
+   "lesson": "A shared line without its old label is no longer recognised by the similarity guard; a wording rule change must update the guard's list of shared parts in the same commit.",
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals (39 files), ops/growth.json, ops/operator/facebook-operator.md"
+   },
+   "done_utc": "2026-12-07T22:17Z",
+   "minutes": 6
   }
  ],
  "blocked": [],
@@ -19879,7 +19898,7 @@
   "picked": "none",
   "why": "Worked: inspected the operator's 21:03Z reply (em-1207q) clean and the office's 21:12Z thank-you (not a new reply); tour requests 0; stopped: no-worthwhile-work; resume: channel-yield sweep 23:57Z"
  },
- "last_verified_action": "ACQ-742 done 2026-12-07T21:49Z: Reader agent checked drafts 3173bcd: the Home Care Ombudsman sentence now names the four HCBS waivers its page lists; same scope; quotecheck 7/7, 14 pages read…",
+ "last_verified_action": "ACQ-743 done 2026-12-07T22:17Z: Done 7 Dec 2026. Old disclosure line replaced in 211 unsent texts: 171 email and form-message sections in 31 proposal files (batch 1 and 7 verify-frame alterna…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -20865,8 +20884,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbQbSd5WiF9yfb5rs2",
-   "utc": "2026-12-07T22:12Z",
-   "since_utc": "2026-12-07T22:12Z"
+   "utc": "2026-12-07T22:17Z",
+   "since_utc": "2026-12-07T22:12Z",
+   "productive_min": 6,
+   "deliverables": [
+    "email_draft:ops/proposals (39 files), ops/growth.json, ops/operator/facebook-operator.md"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-07T13:58Z"

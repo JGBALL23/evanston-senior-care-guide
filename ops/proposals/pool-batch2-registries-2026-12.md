@@ -351,9 +351,10 @@ https://evanstonseniorcareguide.com/guides/parent-keeps-falling-at-home-illinois
 
 Is there a question families bring you that it does not answer yet?
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -372,9 +373,10 @@ https://evanstonseniorcareguide.com/guides/senior-care-cost-calculator/?ref=em-1
 
 If it helps, you are welcome to share it; nothing is asked in return.
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -394,9 +396,10 @@ https://evanstonseniorcareguide.com/guides/home-care-or-assisted-living-illinois
 
 Would it be useful to the people you see?
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -415,9 +418,10 @@ https://evanstonseniorcareguide.com/guides/assisted-living-money-runs-out-illino
 
 Is there a question families bring you that it does not answer yet?
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -436,9 +440,10 @@ https://evanstonseniorcareguide.com/guides/illinois-home-caregiver-background-ch
 
 If it helps, you are welcome to share it; nothing is asked in return.
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -458,9 +463,10 @@ https://evanstonseniorcareguide.com/guides/home-care-or-assisted-living-illinois
 
 Would it be useful to the people you see?
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -479,9 +485,10 @@ https://evanstonseniorcareguide.com/guides/parent-living-alone-lonely-illinois/?
 
 Is there a question families bring you that it does not answer yet?
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -501,9 +508,10 @@ https://evanstonseniorcareguide.com/guides/home-care-or-assisted-living-illinois
 
 If it helps, you are welcome to share it; nothing is asked in return.
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 
@@ -598,7 +606,7 @@ P.S. If you would rather I not write again, reply no.
 - Route checked 7 Dec 2026 (ESCG worker, ACQ-715, contact page fetched and rendered in a browser): NO ROUTE. (a) no email address on the contact page; (b) the page loads Google reCAPTCHA Enterprise (Squarespace form with captchaEnabled true; seen loading in a rendered read): form not used; (c) no length limit; (d) a contact form that also asks which services you want, not intake.
 - Form: https://www.creativecaremanagement.com/contact
 - Fields: Name, Email, Message (required); 'How did you hear about us?' (required: pick Online Search); leave the sign-up boxes unticked. No CAPTCHA shown.
-- Characters: 647
+- Characters: 617
 
 ```
 Hello,
@@ -607,9 +615,10 @@ Your Evanston practice on Ridge Avenue pairs care management with its Live Well 
 
 https://evanstonseniorcareguide.com/guides/home-care-or-assisted-living-illinois/?ref=fm-1210-01
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 ```
@@ -619,7 +628,7 @@ P.S. If you would rather I not write again, reply no.
 - Route checked 7 Dec 2026 (ESCG worker, ACQ-715, contact page fetched and rendered in a browser): NO ROUTE. (a) no email address on the contact page; (b) the page loads Google reCAPTCHA (api.js with a site key on the 'Email the Receptionist' form): form not used; (c) no length limit; (d) a plain contact form.
 - Form: https://www.serblaw.com/contact.html
 - Fields: First, Last, Email, Comment (all required). No CAPTCHA shown.
-- Characters: 626
+- Characters: 596
 
 ```
 Hello,
@@ -628,9 +637,10 @@ Your elder law page covers Medicare, Medicaid, advance directives and long-term 
 
 https://evanstonseniorcareguide.com/guides/illinois-medicaid-look-back-period/?ref=fm-1210-02
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 ```
@@ -640,7 +650,7 @@ P.S. If you would rather I not write again, reply no.
 - Route checked 7 Dec 2026 (ESCG worker, ACQ-715, contact page fetched and rendered in a browser): FORM. (a) no email address on the page; (b) no reCAPTCHA, hCaptcha or Turnstile loaded in a rendered read (Squarespace form with captchaEnabled false); (c) no length limit; (d) a general contact form with Subject and Message (the optional 'Patient's Name' stays blank), not an intake flow. Fields today: Patient's Name (optional), First and Last Name (required), Phone (optional: leave empty), Email, Subject, Message (required).
 - Form: https://www.accesslifecare.com/#contactusintro
 - Fields: First and Last Name, Email, Subject, Message (required); 'Patient's Name' is optional: leave it blank. No CAPTCHA shown. Subject: A free page for families.
-- Characters: 611
+- Characters: 581
 
 ```
 Hello,
@@ -649,9 +659,10 @@ Your Northbrook agency provides skilled nursing, aide and therapy visits at home
 
 https://evanstonseniorcareguide.com/guides/medicare-home-health-care/?ref=fm-1210-03
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 ```
@@ -661,7 +672,7 @@ P.S. If you would rather I not write again, reply no.
 - Route checked 7 Dec 2026 (ESCG worker, ACQ-715, contact page fetched and rendered in a browser): EMAIL. (a) the contact page publishes one address, a free-mail mailbox, not on the agency's own domain: send to the address on its contact page. Subject: For families weighing care. (b) no CAPTCHA script loaded; (c) no length limit; (d) a plain contact form (fallback if the email bounces).
 - Form: https://www.athomehealthchicago.com/contact
 - Fields: Name, Email, Phone, Message (none required; leave Phone blank). No CAPTCHA shown.
-- Characters: 612
+- Characters: 582
 
 ```
 Hello,
@@ -670,9 +681,10 @@ Your agency has provided non-medical home care, daily tasks and companionship si
 
 https://evanstonseniorcareguide.com/guides/home-care-or-assisted-living-illinois/?ref=fm-1210-04
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 ```
@@ -682,7 +694,7 @@ P.S. If you would rather I not write again, reply no.
 - Route checked 7 Dec 2026 (ESCG worker, ACQ-715, contact page fetched and rendered in a browser): NO ROUTE. (a) no email address on the contact page (only a theme placeholder); (b) the page loads Google reCAPTCHA (api.js, MetForm widget): form not used; (c) no length limit; (d) a contact form.
 - Form: https://betterchoicehomehealthinc.com/contact-us/
 - Fields: Name fields, Email, Message (labels did not render for an automated read; check at submit, skip if a phone number is required). No CAPTCHA shown.
-- Characters: 569
+- Characters: 539
 
 ```
 Hello,
@@ -691,9 +703,10 @@ Your Lincolnwood office on West Devon Avenue is open weekdays from 9 to 5. Our f
 
 https://evanstonseniorcareguide.com/guides/medicare-home-health-care/?ref=fm-1210-05
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 ```
@@ -703,7 +716,7 @@ P.S. If you would rather I not write again, reply no.
 - Route checked 7 Dec 2026 (ESCG worker, ACQ-715, contact page fetched and rendered in a browser): NO ROUTE. (a) no email address on the contact page; (b) the Shopify storefront loads its hCaptcha protection for contact forms (storefront-forms-hcaptcha script in the page): form not used; (c) no length limit; (d) a plain contact form.
 - Form: https://lunarhomecare.com/pages/contact
 - Fields: Name, Email (required), Phone optional, Comment. No CAPTCHA shown.
-- Characters: 580
+- Characters: 550
 
 ```
 Hello,
@@ -712,9 +725,10 @@ Your Skokie agency provides home care to families nearby. Our free page comparin
 
 https://evanstonseniorcareguide.com/guides/home-care-or-assisted-living-illinois/?ref=fm-1210-06
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 P.S. If you would rather I not write again, reply no.
 ```
@@ -754,3 +768,5 @@ Route summary, 7 Dec 2026 (ACQ-715): fm-1210-03 form; fm-1210-04 email; fm-1210-
 - Maine Township, Senior and Disabled Services (township senior services): already in growth.json or a batch
 - Village of Skokie Health and Human Services, Senior and Disability Services (township senior services): already in growth.json or a batch
 - Edgewater Village Chicago (aging-in-place village): already in growth.json or a batch
+
+_ESCG worker, 7 Dec 2026 (ACQ-743): the closing disclosure line of every unsent text in this file was changed under the owner's disclosure rule of 7 Dec 2026 (ops/operator/disclosure-policy.md): the default line, plus the employment sentence only where the text names Westminster Place or tours or links a tour page. Character counts recomputed._

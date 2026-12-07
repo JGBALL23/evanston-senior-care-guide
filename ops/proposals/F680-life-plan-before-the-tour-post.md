@@ -15,7 +15,7 @@ The walk in F680 found that a life plan community's own site offers the tour as 
 
 Looking at life plan communities (often called CCRCs) with a parent on the North Shore? It can help to ask for a few papers before the first tour, because they shape what you ask once you are there. In Illinois, a contract that pairs an entrance fee with care for life, or for more than a year, is a life care contract. The community needs a permit from the Illinois Department of Public Health. It has to give you a statement of its finances before you pay anything, and it has to let you cancel within 14 days for a full refund. If any of the entrance fee is refundable, since January 2025 it also has to give you a signed paper notice showing how long its refunds have actually taken. I wrote a plain-language guide to the Illinois law. It lists ten questions: five things to ask a community to send before a visit, four to ask on the visit and one step before signing. It names no community.
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+I run Evanston Senior Care Guide, an independent educational resource; it currently receives no referral fees or commissions. I work at Westminster Place in Evanston. The guide is my own independent project; it is not a Westminster Place website and does not speak for Westminster Place, and it includes an optional way to request a tour there.
 
 https://evanstonseniorcareguide.com/guides/illinois-life-plan-contracts/?ref=<tag>
 
@@ -32,3 +32,5 @@ Genuine visitors with the tag on the guide, and onward clicks to /guides/indepen
 
 ## If accepted
 Copy the Text into ops/growth.json "ready" as a post_text item (lane distribution) with these fields; this worker did not edit growth.json.
+
+_ESCG worker, 7 Dec 2026 (ACQ-743): the closing disclosure line of every unsent text in this file was changed under the owner's disclosure rule of 7 Dec 2026 (ops/operator/disclosure-policy.md): the default line, plus the employment sentence only where the text names Westminster Place or tours or links a tour page. Character counts recomputed._

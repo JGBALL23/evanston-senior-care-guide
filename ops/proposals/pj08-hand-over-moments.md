@@ -33,9 +33,10 @@ https://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=[tag]
 
 Useful at your desk, or is something missing? One line helps me keep it right.
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
 
 ## How to use it
 
@@ -52,3 +53,5 @@ For the supervising session, if it agrees, to add above the first section of the
 > **Is this sheet for you?** It is for the moment when you do not know who to call; when a hospital or rehab has set a discharge date; when you worry a parent is unsafe or being taken advantage of; when you, the caregiver, need help; when a bill cannot be paid; or when a care facility is not treating your parent right.
 
 Rules kept: no community named, no promise for Westminster Place or Joseph, no new data collected, the tour form untouched, no claim about any office beyond what the sheet already says.
+
+_ESCG worker, 7 Dec 2026 (ACQ-743): the closing disclosure line of every unsent text in this file was changed under the owner's disclosure rule of 7 Dec 2026 (ops/operator/disclosure-policy.md): the default line, plus the employment sentence only where the text names Westminster Place or tours or links a tour page. Character counts recomputed._

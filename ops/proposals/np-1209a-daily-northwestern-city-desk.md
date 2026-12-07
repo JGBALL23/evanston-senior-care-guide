@@ -23,6 +23,9 @@ https://evanstonseniorcareguide.com/downloads/evanston-who-to-call.pdf?ref=np-12
 
 One limit: the Senior HelpLine answers Monday through Friday, 8:30 a.m. to 5 p.m., so a family that notices something over a holiday weekend calls on the next weekday (or 911 or the APS hotline if someone is in danger). It may be useful for a resource note or a story on where Evanston families get free help; nothing is asked in return.
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
+
+_ESCG worker, 7 Dec 2026 (ACQ-743): the closing disclosure line of every unsent text in this file was changed under the owner's disclosure rule of 7 Dec 2026 (ops/operator/disclosure-policy.md): the default line, plus the employment sentence only where the text names Westminster Place or tours or links a tour page. Character counts recomputed._
