@@ -855,7 +855,8 @@ SLUGS.forEach((s) => {
    longer carries the sentence. */
 (function namedPagesCounted() {
   /* Guard for the two checks above: both kinds of page exist. On 7 Dec 2026
-     11 guides named Westminster Place outside the footer and 71 did not. */
+     11 of the 80 guides named Westminster Place outside the footer and 69
+     did not. */
   const named = SLUGS.filter((s) =>
     /westminster/i.test(page[s].replace(/<footer class="foot">[\s\S]*?<\/footer>/, "")));
   check("guides that name Westminster Place outside the footer were found", named.length >= 8, String(named.length));
