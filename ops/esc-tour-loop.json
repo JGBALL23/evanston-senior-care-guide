@@ -752,8 +752,9 @@
    "expected_tour_acquisition_value": "The checklist is the printable partners are offered and families carry on tours; it should carry the guide's own brand line like the other two printables, with the employment sentence kept at its tour line.",
    "executor": "worker (research and preparation only)",
    "done_when": "A review PR whose checklist PDF prints the new default line, every other line and link unchanged (pdftotext diff shows only the footer sentence), all suites passing, reader verdict recorded.",
-   "status": "ready",
-   "found_utc": "2026-12-07T22:27Z"
+   "status": "blocked",
+   "found_utc": "2026-12-07T22:27Z",
+   "blocked_reason": "7 Dec 2026, cse_014eaiSbQbSd5WiF9yfb5rs2: the footer sentence cannot be re-set inside the tour checklist's own checks. Tried: (1) in-place glyph edit: the embedded Inter-Regular subset (F6) has no capital G, so 'Guide' cannot be drawn with the file's glyphs; (2) a tool that removed the 4 footer lines and laid a Chromium-set paragraph (Inter 11px/17px, same colour, left edge and last baseline; fits in 4 lines above the unchanged tour line; pdftotext diff showed only the paragraph) over the page, written by pypdf as a full rewrite: broke the raw link-annotation checks; as an incremental update: tools/test_checklist_pdf.py fails 'one /Type /Page object (not an incremental update)', 'no font was added' (8 fonts, 4 FontFile2) and 'scripts' output from e90ef77/6970ce9/fd99d55 equals the committed file'. Those are deliberate guards of the printable; loosening them is not the worker's call. Reverted; nothing committed. Options for the supervising session: (a) allow one embedded font subset and an incremental update for this PDF (re-pin those three checks with a dated comment); the tool is about 120 lines and ready to redo; or (b) rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs (new generator and new tests); or (c) leave this printable's footer as it is: it keeps the employment sentence beside its tour line, which policy section 2 requires for it, and lacks only the default line."
   }
  ],
  "completed": [
@@ -20973,7 +20974,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbQbSd5WiF9yfb5rs2",
-   "utc": "2026-12-07T22:28Z",
+   "utc": "2026-12-07T22:31Z",
    "since_utc": "2026-12-07T22:12Z",
    "productive_min": 13,
    "deliverables": [
@@ -20981,7 +20982,11 @@
     "verification:ops/reviews/disclosure-brand-20261207.md",
     "pr:228",
     "email_draft:ops/proposals (20 files), ops/growth.json"
-   ]
+   ],
+   "current": {
+    "what": "ACQ-747",
+    "since_utc": "2026-12-07T22:30Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-07T13:58Z"
