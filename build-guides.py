@@ -8472,7 +8472,7 @@ GUIDES = [
         "slug": "illinois-memory-care-assisted-living",
         "bridge": ("Knowing what Illinois requires of a memory care setting is a "
                    "different question from knowing whether your parent needs one yet."),
-        "reviewed": "2026-12-06",
+        "reviewed": "2026-12-07",
         "listed": "2026-11-26",
         "title": "Memory Care in Illinois Assisted Living: What the State Requires",
         "h1": "What does Illinois require of memory care in an assisted living community?",
@@ -8493,7 +8493,7 @@ GUIDES = [
                    "about their program to the agency that licenses them. Those are "
                    "the facts you can check before a tour."),
         "sources": srcs("idph_alz_plan", "idph_al_div", "evanston_dementia",
-                        "alz_helpline"),
+                        "alz_helpline", "idph_ltc_report_2025"),
         "body": [
             ("Who licenses memory care in Illinois assisted living", [
                 "<p>IDPH&rsquo;s Division of Assisted Living is "
@@ -8543,7 +8543,17 @@ GUIDES = [
                 "<p>IDPH&rsquo;s Assisted Living page links to its list of licensed "
                 "Assisted Living and Shared Housing establishments "
                 "(<a href=\"https://llcs.dph.illinois.gov/s/?language=en_US\">IDPH "
-                "licensing search</a>). For how to read what the state has found at a "
+                "licensing search</a>). Complaints are not rare. IDPH&rsquo;s "
+                "Long-term Care Annual Report 2025 says its assisted living division "
+                "&ldquo;has regulatory authority for 516 licensed establishments under "
+                "the Assisted Living and Shared Housing Act&rdquo;, and that &ldquo;In "
+                "2024, 670 complaints containing a total of 1,650 allegations claiming "
+                "failure to comply with regulatory requirements were received and "
+                "investigated.&rdquo; Of those allegations, 464 were substantiated, "
+                "1,114 unsubstantiated and 72 were pending investigation. Those are "
+                "statewide figures for all assisted living and shared housing "
+                "establishments in calendar 2024, not figures for memory care alone "
+                "or for Evanston. For how to read what the state has found at a "
                 "community, see "
                 '<a href="/guides/check-illinois-inspection-records/">How to check an '
                 "Illinois care community&rsquo;s inspection record</a>, and if "
