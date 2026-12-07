@@ -15,7 +15,7 @@ Subject: A handout for Saturday office hours
 
 Hello 4th Ward office,
 
-Your ward page lists drop-in office hours on the second Saturday of each month, the next on 12 December at Berry Pike. When a resident stops by worried about an ageing parent, this free sheet could go home with them: it lists the Evanston and Illinois offices to call for help at home, caregiver support, a care facility problem or someone unsafe:
+Your ward page lists drop-in office hours on the second Saturday of each month, the next on 12 December at Berry Pike. When a resident stops by worried about an aging parent, this free sheet could go home with them: it lists the Evanston and Illinois offices to call for help at home, caregiver support, a care facility problem or someone unsafe:
 
 https://evanstonseniorcareguide.com/downloads/evanston-who-to-call.pdf?ref=em-1207u
 
@@ -26,3 +26,5 @@ Disclosure: I work at Westminster Place in Evanston. The guide is my own indepen
 Joseph Gonzales
 
 P.S. If you would rather I not write again, reply no.
+
+_Supervising session, 7 Dec 2026, before sending: US spelling in the email text ("aging"); the sender writes from Chicago to an Illinois office._

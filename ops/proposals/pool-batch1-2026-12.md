@@ -158,7 +158,7 @@ Subject: One question about a page for families
 
 Hello,
 
-You offer senior move management and give talks for families with an ageing parent. Our page on what to do in Evanston with the belongings that will not fit after a move could be a handout at those talks:
+You offer senior move management and give talks for families with an aging parent. Our page on what to do in Evanston with the belongings that will not fit after a move could be a handout at those talks:
 
 https://evanstonseniorcareguide.com/guides/parent-belongings-moving-assisted-living-evanston/?ref=em-1208p08
 
@@ -326,7 +326,7 @@ Subject: A free page for the families you see
 
 Hello,
 
-Your Caregivers Support Group meets monthly to exchange resources for people caring for ageing parents. Our page on whom to call in Evanston when an older parent needs help is one resource the group could pass around:
+Your Caregivers Support Group meets monthly to exchange resources for people caring for aging parents. Our page on whom to call in Evanston when an older parent needs help is one resource the group could pass around:
 
 https://evanstonseniorcareguide.com/guides/evanston-who-to-call/?ref=em-1208p16
 
@@ -935,3 +935,5 @@ Disclosure: I work at Westminster Place in Evanston. The guide is my own indepen
 Joseph Gonzales
 
 P.S. If you would rather I not write again, reply no.
+
+_Supervising session, 7 Dec 2026: US spelling in two email texts ("aging"). Character counts and hashes of those two change by one; recompute before sending._

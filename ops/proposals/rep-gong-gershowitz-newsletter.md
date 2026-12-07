@@ -12,7 +12,7 @@ Subject: For your District 17 newsletter
 
 Hello Representative Gong-Gershowitz's office,
 
-Your District 17 newsletter reaches households across the district, many of them caring for an ageing parent. This free one-page sheet lists the public office to call: where to start, help to stay at home, help for the caregiver, a care facility problem, or someone unsafe. Most numbers are Evanston offices; the Senior HelpLine and Adult Protective Services line serve the whole state:
+Your District 17 newsletter reaches households across the district, many of them caring for an aging parent. This free one-page sheet lists the public office to call: where to start, help to stay at home, help for the caregiver, a care facility problem, or someone unsafe. Most numbers are Evanston offices; the Senior HelpLine and Adult Protective Services line serve the whole state:
 
 https://evanstonseniorcareguide.com/downloads/evanston-who-to-call.pdf?ref=em-1207s
 
@@ -23,3 +23,5 @@ Disclosure: I work at Westminster Place in Evanston. The guide is my own indepen
 Joseph Gonzales
 
 Corrected by the supervising session, 7 Dec 2026, before sending: the office's own site calls it the District 17 Newsletter and names no towns on the pages read today (home, About, newsletter archive), so "North Shore households" became "households across the district"; the subject no longer repeats the one used for the other representative's office. Nothing else changed.
+
+_Supervising session, 7 Dec 2026, before sending: US spelling in the email text ("aging"); the sender writes from Chicago to an Illinois office._

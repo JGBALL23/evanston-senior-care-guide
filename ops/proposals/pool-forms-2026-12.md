@@ -495,12 +495,12 @@ P.S. If you would rather I not write again, reply no.
 - Form: https://www.ift-aft.org/contact
 - Fields: Name, Email (required); Subject and Phone optional; Message. No CAPTCHA shown. Subject: For the retiree program.
 - Fact read 6 Dec 2026 on https://www.ift-aft.org/retiree
-- Characters: 616
+- Characters: 600
 
 ```
 Hello,
 
-Your retiree page says every IFT retiree is automatically a member of the Alliance for Retired Americans, with no dues. Our free page answering whether Medicare pays for assisted living or home care is the question we hear most; it may suit a retiree newsletter.
+Your retiree page says every IFT retiree is automatically a member of the Alliance for Retired Americans, with no dues. Our free page answers, with sources, whether Medicare pays for assisted living or home care; it may suit a retiree newsletter.
 
 https://evanstonseniorcareguide.com/guides/does-medicare-pay-for-senior-care/?ref=fm-1208-18
 
@@ -682,3 +682,5 @@ Every form was opened in a real browser; several differ from the automated read 
 Corrected before submitting: fm-1208-22 began "I saw your talk", which reads as if the owner had attended; it now says what the society's own site lists (the 1 Dec talk at the Edgewater Branch Library and the newsletter archive back to 1988). The form's last question is "Please contact me as soon as possible", answered No; type of feedback: Suggestion.
 
 Rewrites, 7 Dec 2026 (ESCG worker, ACQ-715): fm-1208-17 now opens from the Pre-Need page and goes by email to the address on its contact page (form as fallback); fm-1208-23 now states what the society's site offers today and goes by email to info@rpwrhs.org with a five-word subject.
+
+_Supervising session, 7 Dec 2026, before sending fm-1208-18 by email: the sentence said the page "is the question we hear most". A page is not a question, and the guide has no record of what it hears most. It now says what the page does: "answers, with sources, whether Medicare pays for assisted living or home care"._

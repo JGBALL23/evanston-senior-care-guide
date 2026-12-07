@@ -12,7 +12,7 @@ Subject: For parents after the holidays
 
 Hello Village-Wide PTO,
 
-Many D39 parents are also the adult children of ageing parents, and holiday visits are when they notice changes. This free guide says what to look for and whom to call in Illinois:
+Many D39 parents are also the adult children of aging parents, and holiday visits are when they notice changes. This free guide says what to look for and whom to call in Illinois:
 
 https://evanstonseniorcareguide.com/guides/noticed-changes-in-parent-holiday-visit/?ref=em-1207x
 
@@ -21,3 +21,5 @@ If it fits, you're welcome to pass it to the school PTOs for a January newslette
 Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
 
 Joseph Gonzales
+
+_Supervising session, 7 Dec 2026, before sending: US spelling in the email text ("aging"); the sender writes from Chicago to an Illinois office._
