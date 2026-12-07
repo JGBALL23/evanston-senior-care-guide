@@ -469,9 +469,12 @@ check("IL guide: a shared phone number is flagged as not the community's, on one
 /* Re-pinned 2026-12-05 (ESCG worker ACQ-598): the section "If the house will
    pay for the move" quotes IRS Publication 523 (2025) figures read on
    5 December 2026, after the 6 November review date, so the footnote names
-   that exception too. The listing-website exception is unchanged. */
+   that exception too. The listing-website exception is unchanged.
+   Re-pinned 2026-12-07 (ESCG worker ACQ-517): the ILHousingSearch.org
+   call-center number and hours were read on 7 December 2026, so the footnote
+   names that exception as well. */
 check("IL guide: the sources footnote says the listing-website figures did not come from the listed sources",
-  /Every figure on this page was read from the source listed above on 6 November 2026, except the listing-website figures under &ldquo;Looking in Evanston&rdquo;, which were read from those websites the same day, and the IRS figures under &ldquo;If the house will pay for the move&rdquo;, read from IRS Publication 523 on 5 December 2026\./.test(ilFlat));
+  /Every figure on this page was read from the source listed above on 6 November 2026, except the listing-website figures under &ldquo;Looking in Evanston&rdquo;, which were read from those websites the same day, the IRS figures under &ldquo;If the house will pay for the move&rdquo;, read from IRS Publication 523 on 5 December 2026, and the ILHousingSearch.org call-center number and hours, read from that site on 7 December 2026\./.test(ilFlat));
 /* Re-pinned 2026-11-27 (accuracy audit ops/reviews/live/assisted-living-cost-illinois.md C1):
    the cost guide's Trulee Evanston prices were read on 12 Nov 2026, not on its
    4 Nov review date, so its footnote now names that exception too. Still exact:
@@ -561,8 +564,14 @@ check("IL guide: the #two-ways anchor is the fork's own section, which keeps bot
   (ilArt.match(/id="two-ways"/g) || []).length === 1);
 check("IL guide: the visiting tour line carries the disclosure",
   /If one of those visits is to Westminster Place, where the person who runs this guide works/.test(ilFlat));
-check("IL guide: title unchanged (D-009)",
-  /<title>Independent Living in Evanston and the North Shore, Explained/.test(ilPage));
+/* Re-pinned 2026-12-07 (ESCG worker ACQ-705): D-009 kept Evanston in the
+   title until queries were examined. The 2 Dec Search Console read showed the
+   page once, at position 5.0, and no local query with 3 or more impressions,
+   so the new title is a 28-day test in the searched wording; it still names
+   Evanston. If impressions for the local query do not rise, the old title
+   and this pin come back. */
+check("IL guide: title names Evanston, IL in the searched wording (D-009, revisited 7 Dec 2026)",
+  /<title>Independent Living in Evanston, IL: What It Is and What to Ask/.test(ilPage));
 ["nita.illinois.gov/riders/free-and-reduced-fare-programs",
  "cityofevanston.org/accessevanston",
  "thehacc.org/property/ann-rainey-apartments/",

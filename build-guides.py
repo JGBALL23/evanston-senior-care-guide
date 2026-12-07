@@ -215,6 +215,12 @@ SRC = {
                            'Wait-List-Opening-Ann-Rainey-Apartments.pdf.pdf'),
     "hacc_home": ('Housing Authority of Cook County \u2014 affordable housing waitlists',
                   'https://thehacc.org/'),
+    # ILHousingSearch.org, its own pages (ACQ-517, gate: OWN_SERVICE_SOURCES,
+    # #203), read 2026-12-07.
+    "ilhs_home": ('ILHousingSearch.org \u2014 Illinois housing locator, home page',
+                  'https://www.ilhousingsearch.org/'),
+    "ilhs_about": ('ILHousingSearch.org \u2014 About',
+                   'https://www.ilhousingsearch.org/About.html'),
     "medicare_ltc": ('Medicare.gov \u2014 Long-term care coverage',
                      'https://www.medicare.gov/coverage/long-term-care'),
     # CareScout's own methodology for the 2025 survey (document 131168,
@@ -3179,13 +3185,22 @@ GUIDES = [
         # two plain tour links, one under the short answer and one after the
         # visiting advice; the fork keeps the full explanation. No community
         # is named or ranked. Title and H1 unchanged (D-009).
+        # 2026-12-07 (ESCG worker ACQ-705, D-009 revisited). The 2 Dec Search
+        # Console read (2 to 29 Nov) showed this page once, at position 5.0,
+        # and no local query with 3 or more impressions: thin evidence, so
+        # the change is a 28-day test (the old title returns if impressions
+        # for the local query do not rise). Title, H1 and description in the
+        # searched wording (Evanston, IL); the short answer says how it
+        # differs from assisted living and that the guide lists no
+        # communities (D-011), using only facts the page already sources.
+        # Tour links unchanged.
         "reviewed": "2026-11-06",
         "listed": "2026-10-26",
-        "title": "Independent Living in Evanston and the North Shore, Explained",
-        "h1": "Independent living in Evanston and the North Shore, explained",
-        "desc": ("Independent living is housing with services, not care. What the "
-                 "monthly fee covers, what Evanston listing sites leave out, and "
-                 "local transport and housing help."),
+        "title": "Independent Living in Evanston, IL: What It Is and What to Ask",
+        "h1": "Independent living in Evanston, IL: what it is and what to ask",
+        "desc": ("Independent living in Evanston, IL is housing with services, not "
+                 "care: how it differs from licensed assisted living, what the "
+                 "fee covers, and what to ask."),
         # Owner, 2026-11-06 (D-024): a clear button under the short answer,
         # with a concise employment disclosure. It uses the existing dark
         # button; the gold "one action colour" stays with the assessment, and
@@ -3208,9 +3223,11 @@ GUIDES = [
         # for the move" were read on 5 December 2026, after the review date.
         "figures_except": ("the listing-website figures under &ldquo;Looking in "
                            "Evanston&rdquo;, which were read from those websites "
-                           "the same day, and the IRS figures under &ldquo;If the "
+                           "the same day, the IRS figures under &ldquo;If the "
                            "house will pay for the move&rdquo;, read from IRS "
-                           "Publication 523 on 5 December 2026"),
+                           "Publication 523 on 5 December 2026, and the "
+                           "ILHousingSearch.org call-center number and hours, "
+                           "read from that site on 7 December 2026"),
         # The tour line's "how a request is handled" link lands here.
         "section_ids": {"Two ways to go from here": "two-ways"},
         "after_section": {"Visiting, and what a brochure cannot tell you": TOUR_CHECKLIST},
@@ -3222,12 +3239,18 @@ GUIDES = [
                    "with bathing or dressing, and generally no nursing staff on the "
                    "floor</strong>. Nobody has to need anything to move in, which is "
                    "the point: most people who do it are well, and they do it while "
-                   "they still get to choose."),
+                   "they still get to choose. Unlike assisted living, which Illinois "
+                   "licenses, it has no state care licence that this guide could find. "
+                   "This guide does not list or rank communities: it sets out what to ask "
+                   "and the local help worth knowing, and the state&rsquo;s list of "
+                   "licensed assisted living in Evanston has "
+                   '<a href="/guides/licensed-assisted-living-evanston-idph-list/">its '
+                   "own page</a>."),
         # 2026-11-06: "mcosts" replaced by Medicare's long-term care page,
         # which is the one that says Medicare does not pay for it.
         "sources": srcs("idph_al_div", "medicare_ltc", "carescout", "nita_fares",
                         "evanston_access", "hacc_evanston", "hacc_waitlist_2021", "hacc_home",
-                        "idor_tax_relief", "irs_p523"),
+                        "idor_tax_relief", "irs_p523", "ilhs_home", "ilhs_about"),
         "body": [
             ("What you are actually buying", [
                 "<p>Three things, and it helps to price them separately.</p>"
@@ -3519,7 +3542,7 @@ GUIDES = [
                 "<li><strong>No list can be complete.</strong> This guide found no "
                 "state licence for independent living as such, so no state register "
                 "lists every community.</li></ul>",
-                "<p>Two kinds of local help are worth knowing about before a "
+                "<p>Three kinds of help are worth knowing about before a "
                 "move.</p>"
                 '<ul class="res__list">'
                 "<li><strong>Getting around without the car.</strong> Riders 65 or "
@@ -3547,7 +3570,22 @@ GUIDES = [
                 "to the afternoon of 15 October. On 29 November 2026 the "
                 "building&rsquo;s page showed no available units. The Housing "
                 "Authority says its properties&rsquo; waitlists open periodically, "
-                "and its website lets you sign up for waitlist alerts.</li></ul>",
+                "and its website lets you sign up for waitlist alerts.</li>"
+                # 2026-12-07 (ESCG worker ACQ-517, gate OWN_SERVICE_SOURCES,
+                # #203): the housing locator's own home and About pages, read
+                # 7 Dec 2026. What it is, who sponsors it, how to reach it; no
+                # listing, rent or vacancy.
+                "<li><strong>Searching beyond one building&rsquo;s waitlist."
+                "</strong> ILHousingSearch.org describes itself as &ldquo;a free, "
+                "online resource for renters and property providers in "
+                "Illinois&rdquo;, for &ldquo;affordable, accessible, and "
+                "market-rate housing&rdquo;. Its About page says it is sponsored "
+                "by the Illinois Housing Development Authority, the Illinois "
+                "Department of Healthcare and Family Services, the Illinois "
+                "Department of Human Services and the Illinois Department on "
+                "Aging. Its toll-free call center, which the About page describes "
+                "as bilingual, is 1-877-428-8844, Monday to Friday, 8 a.m. to "
+                "7 p.m. Central; dial 7-1-1 for TTY.</li></ul>",
             ]),
             ("Visiting, and what a brochure cannot tell you", [
                 "<p>Go at a mealtime rather than a scheduled tour slot. The dining "
