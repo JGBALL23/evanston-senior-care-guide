@@ -14054,7 +14054,8 @@ GUIDES = [
                    "below."),
         "sources": srcs("hfs_exempt_resources_rule", "hfs_resources_rule",
                         "hfs_ltc_factors_rule", "idoa_medicaid_limits_2026",
-                        "hfs_ltc_brochure", "hfs_estate_liens"),
+                        "hfs_ltc_brochure", "hfs_estate_liens",
+                        "hfs_spousal2026"),
         "body": [
             ("While your parent lives there, the home is exempt", [
                 "<p>Illinois HFS's administrative rule on exempt resources (89 Ill. "
@@ -14186,10 +14187,16 @@ GUIDES = [
                 "spouse, or both shall be considered available to the "
                 "institutionalized spouse&rdquo;, and &ldquo;From the total "
                 "amount of such resources may be deducted a Community Spouse "
-                "Resource Allowance&rdquo;. The Department on Aging's 2026 "
-                "standards sheet lists the Spousal Impoverishment Resource "
-                "Allowance for 2026 as <strong>$162,660</strong>. That is a "
-                "published figure, not the amount a particular spouse keeps: "
+                "Resource Allowance&rdquo;. For 2026, HFS's provider notice of "
+                "22 January 2026 sets that standard at <strong>" + F["csra_2026"] + "</strong>: "
+                "&ldquo;The CSRA standard will change from $135,648.00 to "
+                "$143,172.00.&rdquo; HFS calls it &ldquo;the maximum amount of "
+                "resources a resident may transfer to a community spouse&rdquo;. "
+                "The Department on Aging's 2026 standards sheet prints a higher "
+                "figure, $162,660, as the Spousal Impoverishment Resource "
+                "Allowance; this guide uses the figure in HFS's own notice, as "
+                "the site's Illinois Medicaid long-term care guide does. Either way it is a "
+                "published ceiling, not the amount a particular spouse keeps: "
                 "HFS's long-term care brochure says the FCRC caseworker "
                 "&ldquo;will tell you the actual amount you may give to your "
                 "spouse.&rdquo;</p>",
