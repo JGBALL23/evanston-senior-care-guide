@@ -18646,10 +18646,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-07T08:57Z",
+  "utc": "2026-12-07T09:27Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
   "picked": "none",
-  "why": "Worked: nothing due; I07 inspection clean (0 tour requests, 0 human replies); stopped: no-worthwhile-work; resume: monitor 14:17Z, ACQ-603 and project step 15:00Z"
+  "why": "Worked: idle start 30 min after the last session, nothing due; Make GSC read of 2 Dec already recorded; stopped: no-worthwhile-work; resume: monitor 14:17Z, ACQ-603 and project step 15:00Z"
  },
  "last_verified_action": "ACQ-699 done 2026-12-07T08:47Z: Publish batch #218 (claude/publish-batch-20261207-1, d41f237 from main 593fb3c): ported elderly-parent-scammed-illinois (GUIDES dict, CARDS, 4 SRC entries; REL…",
  "last_stop": {
@@ -19627,14 +19627,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScXXSsXy1QfRR2ry3h",
-   "utc": "2026-12-07T09:27Z",
-   "since_utc": "2026-12-07T09:27Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-07T02:17Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScXXSsXy1QfRR2ry3h",
+    "start_utc": "2026-12-07T09:27Z",
+    "end_utc": "2026-12-07T09:27Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: idle start 30 min after the last session, nothing due; Make GSC read of 2 Dec already recorded; stopped: no-worthwhile-work; resume: monitor 14:17Z, ACQ-603 and project step 15:00Z",
+    "done": 0,
+    "changed": 0,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 260,
+    "next_due_utc": "2026-12-07T14:17Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.6,
+    "budget_used_hours_7d": 7.9,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready: none; plan not due (cooldown ends 17:55Z); sweep none due (competitor-gaps, freshness 17:44Z); fallback resting until 8 Dec 01:52Z; frontier not due (0 open); projects none due (next 15:00Z); project discovery not due; package 20261207 cut, next 8 Dec 05:00Z; monitor not due (02:17Z, next 14:17Z); payload GSC read 2026-12-02T20:11Z already in scoreboard; daily floor met (123 email drafts + 29 form messages ready, local-search improvements shipped today); I07 inspection done 08:57Z, repeating now would be blind polling",
+    "resume_when": "monitor 14:17Z; ACQ-603 and project step 15:00Z; sweep angles from 17:44Z; a new Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 31,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeyE5734Aivvwrdpb8",
     "start_utc": "2026-12-07T08:57Z",
@@ -23854,66 +23903,10 @@
      "learn: open questions until 6 are open (0 now), then study and apply"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeC3Dm5p4QiSd6bnsY",
-    "start_utc": "2026-12-04T18:42Z",
-    "end_utc": "2026-12-04T18:45Z",
-    "launch": "completion of cse_014eaiSdJDmK2cHoiGqiaSvx",
-    "outcome": "Worked: 1 study (F893 Vaynerchuk jab/hook: all 21 ready post texts already value-first; bottleneck is shipping, 3 of 37 sent); stopped: study-saturated; resume: draft-review 19:50Z",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-04T19:50Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 15.7,
-    "budget_used_hours_7d": 19.8,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "study-saturated",
-    "considered": "ready: none; monitor not due (next 03:00Z); package cut done today (next 05:00Z); plan cooling to 20:00Z; sweep draft-review 19:50Z; fallback resting to 23:31Z; projects/project discovery none due; inspection rota all inside interval (last replies/sends check F886 18:34Z). Studied F893 in depth (watch). Did not open five more: 945 questions answered, 148 in the last 24h with 0 tasks added; candidate teachers checked for duplicates (Cialdini, Kahneman, Godin, Ogilvy, Voss, Sutherland, Fishkin, Abraham, Girard, Burg, Sethi, Jantsch, Sharp, Binet, Christensen, Krug and more) were already read; 21 email drafts and 21 post texts already wait on the operator, so more preparation does not move rea…",
-    "resume_when": "sweep angle draft-review 19:50Z; planner cooldown end 20:00Z; ACQ-615 06:00Z 5 Dec; package cut 05:00Z; operator ships waiting posts/emails",
-    "sweep_due_left": [],
-    "sessions_24h": 68,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 1,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f893"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "learn: open questions until 6 are open (0 now), then study and apply"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-07T08:57Z",
+   "written_utc": "2026-12-07T09:27Z",
    "eligible_now": 0,
    "next_due": [
     {
