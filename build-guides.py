@@ -602,6 +602,9 @@ SRC = {
                                  'https://www.cms.gov/priorities/innovation/data-and-reports/2022/palliative-care-synthesis-2012-2021'),
     "va_palliative": ('VA.gov — Palliative Care',
                       'https://www.va.gov/geriatrics/pages/Palliative_Care.asp'),
+    # Who to call in Illinois, 2026-12-07 (ESCG worker ACQ-734). Read 7 December 2026.
+    "idoa_crc2": ('Illinois Department on Aging — Family and Caregiver Resource Centers (Regions 7 to 13, including suburban Cook)',
+                  'https://ilaging.illinois.gov/programs/caregiver/crc2.html'),
 }
 
 
@@ -11614,6 +11617,169 @@ GUIDES = [
             ]),
         ],
     },
+    # ----------------------------------------------------------------------
+    # Who to call in Illinois, 2026-12-07 (ESCG worker, task ACQ-734). The
+    # statewide public offices a family anywhere in Illinois can call, each
+    # number and hour as printed on the agency's own page on 7 Dec 2026.
+    # Evidence: public-office senior resource pages near Evanston lacked
+    # these lines (ops/proposals/resource-page-offices-2026-12.md). No
+    # private agency, facility or community named.
+    # ----------------------------------------------------------------------
+    {
+        "slug": "illinois-who-to-call",
+        "bridge": ("A phone number tells you who can help; it does not tell you "
+                   "how much help your parent now needs."),
+        "reviewed": "2026-12-07",
+        "title": "Who to Call in Illinois When an Older Parent Needs Help",
+        "h1": "Who to call in Illinois when an older parent needs help",
+        "desc": ("The statewide public lines for an older parent in Illinois: the "
+                 "Senior HelpLine, abuse reporting, care facility complaints, "
+                 "help at home and caregiver centres."),
+        "intent": "statewide / first call",
+        "answer": ("<strong>For most first questions, anywhere in Illinois, call "
+                   "the Senior HelpLine.</strong> The Illinois Department on "
+                   "Aging&rsquo;s Senior HelpLine is 1-800-252-8966, Monday to "
+                   "Friday, 8:30 a.m. to 5:00 p.m.; dial 711 for Illinois Relay. "
+                   "To report suspected abuse, neglect or exploitation of a parent "
+                   "60 or older living in the community, the statewide, 24-hour "
+                   "Adult Protective Services Hotline is 1-866-800-1409. For a "
+                   "parent living in a nursing facility, the Department points to "
+                   "the Illinois Department of Public Health&rsquo;s Nursing Home "
+                   "Complaint Hotline, 1-800-252-4343, and for a parent in a "
+                   "Supportive Living Program setting to the Department of "
+                   "Healthcare and Family Services&rsquo; SLP Complaint Hotline, "
+                   "1-844-528-8444."),
+        "sources": srcs("idoa_helpline", "idoa_ship", "idoa_aps_program",
+                        "idoa_aps_reporting", "idph_ccr", "hfs_slp_complaint",
+                        "idoa_ombudsman", "idoa_ccp", "idoa_benefit_access",
+                        "idoa_crc", "idoa_crc2"),
+        "body": [
+            ("Not sure where to start", [
+                "<p><strong>Illinois Senior HelpLine</strong>, "
+                '<a href="tel:+18002528966">1-800-252-8966</a> (711 for Illinois '
+                "Relay), Monday to Friday, 8:30 a.m. to 5:00 p.m. The Department "
+                "on Aging says: &ldquo;We can help you locate services in your "
+                "community, evaluate your needs and answer your questions, connect "
+                "you with local care coordination services, and provide helpful "
+                "information, assistance, and literature.&rdquo; It describes the "
+                "HelpLine as a connection point for people 60 and older and their "
+                "caregivers, whose staff write referrals for care coordination, "
+                "the Long-Term Care Ombudsman program, legal services, "
+                "transportation, employment and nutrition services, and also take "
+                "abuse reports and questions from people enrolled in the Community "
+                "Care Program.</p>",
+                "<p>Before you call, the Department suggests having your "
+                "parent&rsquo;s name, age and address, the services they receive "
+                "now, and daytime telephone numbers to hand.</p>",
+                "<p><strong>Medicare questions.</strong> The Senior Health "
+                "Insurance Program (SHIP) is, in the Department&rsquo;s words, "
+                "&ldquo;a free statewide health insurance counseling service for "
+                "Medicare beneficiaries and their caregivers&rdquo;. Its page gives "
+                "the same number, 1-800-252-8966. "
+                '<a href="/guides/illinois-senior-health-insurance-program/">The '
+                "SHIP guide</a> explains what a counsellor can help with.</p>"
+            ]),
+            ("Your parent may be unsafe, abused, neglected or exploited", [
+                "<p>To report suspected abuse, neglect, financial exploitation or "
+                "self-neglect of someone 60 or older, or of an adult aged 18 to 59 "
+                "with a disability, living in the community, call the statewide, "
+                "24-hour Adult Protective Services Hotline, "
+                '<a href="tel:+18668001409">1-866-800-1409</a>. The Department on '
+                "Aging says &ldquo;Anyone can report a case of abuse.&rdquo; and "
+                "&ldquo;Anonymous reports are accepted.&rdquo; It also says the "
+                "reporter&rsquo;s identity is not disclosed except with the "
+                "reporter&rsquo;s written permission or by order of a court.</p>",
+                "<p>For someone living in a nursing facility, the same page points "
+                "to the Illinois Department of Public Health&rsquo;s Nursing Home "
+                'Complaint Hotline, <a href="tel:+18002524343">1-800-252-4343</a>, '
+                "and for someone in a Supportive Living Program setting to the "
+                "Department of Healthcare and Family Services&rsquo; SLP Complaint "
+                'Hotline, <a href="tel:+18445288444">1-844-528-8444</a>. '
+                '<a href="/guides/illinois-elder-abuse-reporting/">Reporting '
+                "elder abuse in Illinois</a> explains what happens after a "
+                "report.</p>"
+            ]),
+            ("A care facility is not treating your parent right", [
+                "<p><strong>Illinois Department of Public Health.</strong> Its "
+                "complaints page gives the Central Complaint Registry Hotline, "
+                "800-252-4343, the same number the Department on Aging lists as the "
+                "Nursing Home Complaint Hotline, and says complaints can be filed "
+                "by phone, mail, e-mail or fax. Family members may file, and "
+                "&ldquo;Complaints may be filed anonymously.&rdquo; The page says "
+                "the Department does not disclose the complainant&rsquo;s identity "
+                "to the facility, and that complaints are investigated on a "
+                "priority basis, which may take from a few days or weeks to several "
+                "months. To check on a long-term care complaint, it gives the "
+                "Bureau of Long-Term Care at the same number.</p>",
+                "<p><strong>Supportive Living Program.</strong> The Department of "
+                "Healthcare and Family Services takes complaints about a Supportive "
+                "Living Program provider, its staff, a lack of service or the "
+                "quality of care at 1-844-528-8444 or HFS.SLF@illinois.gov. It "
+                "says a denied, reduced or terminated service is not a complaint "
+                "but goes through its appeal process.</p>",
+                "<p><strong>Long-Term Care Ombudsman.</strong> The Department on "
+                "Aging describes its Long-Term Care Ombudsman Program as a "
+                "resident-directed advocacy program for people in long-term care "
+                "settings, free of charge, for current, prospective and former "
+                "residents and their friends and relatives. "
+                "&ldquo;Ombudsman work is directed by the resident.&rdquo; The "
+                "Senior HelpLine can refer you to it. "
+                '<a href="/guides/illinois-care-facility-complaint/">How to file '
+                "a complaint about an Illinois care facility</a> covers the routes "
+                "in more detail.</p>"
+            ]),
+            ("Your parent needs help to keep living at home", [
+                "<p>The Department on Aging&rsquo;s Community Care Program helps "
+                "older adults who might otherwise need nursing home care to stay "
+                "at home, with care coordination, adult day services, in-home "
+                "services, emergency home response and an automated medication "
+                "dispenser service. The Department lists these eligibility rules: "
+                "60 or older; living in Illinois; a U.S. citizen or an eligible "
+                "non-citizen; non-exempt assets of $17,500 or less (the home, car "
+                "and personal furnishings are exempt); an assessed need for "
+                "long-term care, measured by the Determination of Need assessment; "
+                "and applying for Medicaid and enrolling if eligible.</p>",
+                "<p>The program is coordinated locally by Care Coordination Units; "
+                "the Department&rsquo;s map tool finds yours, and the Senior "
+                "HelpLine can connect you. "
+                '<a href="/guides/illinois-community-care-program/">The Community '
+                "Care Program guide</a> covers the rest.</p>"
+            ]),
+            ("Lower costs: Benefit Access", [
+                "<p>The Benefit Access Program gives two benefits: a licence plate "
+                "discount and free rides on public transit. The Department on Aging "
+                "lists who can apply: someone 65 or older before 1 January of the "
+                "current year, someone turning 65 this year, or someone 16 or older "
+                "before 1 January who qualifies as disabled; all must live in Illinois. Total gross income "
+                "for the last closed tax year must be less than $33,562 for one "
+                "person, $44,533 for two and $55,500 for three. Applications are "
+                "made online: &ldquo;Paper applications are not available.&rdquo; "
+                '<a href="/guides/illinois-benefit-access-program/">The Benefit '
+                "Access guide</a> explains how the household is counted.</p>"
+            ]),
+            ("Help for you, the caregiver", [
+                "<p>The Department on Aging lists a Family and Caregiver Resource "
+                "Center for each area. For all of suburban Cook County it gives "
+                'AgeOptions, Oak Park, <a href="tel:+17083830258">708-383-0258</a>; '
+                "for Evanston and Niles Townships, North Shore Senior Center "
+                '&ndash; Niles, <a href="tel:+18478643721">847-864-3721</a>; and '
+                "for the City of Chicago, the Chicago Department of Family and "
+                'Support Services, <a href="tel:+13127444016">312-744-4016</a>. '
+                "Its pages list the centres for the rest of the state. "
+                '<a href="/guides/illinois-family-caregiver-support-program/">The '
+                "Illinois family caregiver support guide</a> explains the "
+                "programme.</p>"
+            ]),
+            ("If your parent lives in Evanston", [
+                "<p>Evanston has its own senior services division and its own "
+                "long-term care ombudsman; this site&rsquo;s guide library has a "
+                "separate page for the City&rsquo;s offices, alongside these "
+                "statewide lines. Which kind of care your "
+                "parent needs is a separate question; the "
+                '<a href="/">six-question assessment</a> is a place to start.</p>'
+            ]),
+        ],
+    },
 ]
 
 
@@ -12331,6 +12497,11 @@ CARDS = {
         "Does Medicare pay for palliative care?",
         "Palliative care is paid through ordinary Part A and B billing, not a "
         "separate benefit. How it differs from hospice, and what the VA offers."),
+    "illinois-who-to-call": (
+        "Getting oriented",
+        "Who to call in Illinois when an older parent needs help",
+        "The statewide lines: the Senior HelpLine, abuse reporting, care "
+        "facility complaints, help at home and caregiver centres."),
 }
 
 
