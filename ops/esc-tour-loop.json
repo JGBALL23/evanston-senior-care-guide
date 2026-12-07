@@ -769,6 +769,24 @@
    "done_when": "each changed sentence re-read against the policy and the page; packet line added",
    "status": "ready",
    "found_utc": "2026-12-07T22:23Z"
+  },
+  {
+   "id": "ACQ-746",
+   "task": "OPT-OUT LINE AND ONE MISSED CLOSING IN THE UNSENT TEXTS (follow-up to ACQ-743; the check is ops/operator/disclosure_check.py, read its header). (1) These unsent emails carry the new default line but have no opt-out line, so the check fails them on 'opt-out line is not last' and the operator's compose guard would refuse them: em-1208c, em-1208y, em-1209m, em-1209a, em-1209n, em-1210t, em-1210p, em-1211d, em-1211g, em-1214a, em-1214b, em-1215a, em-1215b, em-1215c, and the held em-1205b, em-1129d, em-1203p, em-1130u, em-1130v. Add as the LAST line of each message, after the signature block ('Joseph Gonzales' / 'Evanston Senior Care Guide'), exactly: 'P.S. If you would rather I not write again, reply no.' Nothing else in a text changes; recompute the character and word counts. (2) em-1130x (hold; ops/proposals/followup-north-shore-senior-center.md, two blocks) still ends with the old line: apply the rule of ops/operator/disclosure-policy.md there too (its link is the home page, so by section 2 the employment sentence with the tour clause stays under the default line). (3) Then run the check over EVERY unsent email and form message ('python3 ops/operator/disclosure_check.py check --kind email FILE' per message, or build a list and use 'items'); report the count that passes and each one that does not, with the reason. Single-proposal files write their tag as 'tag em-...' inside the 'Tag and timing' line: keep that, but make sure each such file has exactly one 'Subject:' line and one message, so a reader can lift it out mechanically. (4) Run ops/operator/test_disclosure_check.py and say whether it passes; if the check itself is wrong about a text, do not bend the text: say which text and why, for the supervising session.",
+   "workstream": "outreach",
+   "lane": "outreach",
+   "source": "supervisor",
+   "key": "optout-line-and-missed-closing-2026-12-07",
+   "priority": 2,
+   "evidence": "Supervising session's run of the check at 942036d (7 Dec 2026, 22:30 UTC): of 162 unsent email and form items, 141 pass in full; 19 fail only on the missing opt-out line (the texts written before 5 Dec); em-1130x still carries the old closing line; em-1207vo has no message in its file (hold).",
+   "expected_tour_acquisition_value": "Fourteen of these are due between 8 and 16 Dec. A text the compose guard refuses is a first contact that does not go out that day; one mechanical pass now keeps the daily rounds full.",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker; the supervising session runs the same check again before each round",
+   "done_when": "Every unsent email and form message passes ops/operator/disclosure_check.py, the result lists the counts, and this is done before 2026-12-08T13:30Z.",
+   "status": "ready",
+   "found_utc": "2026-12-07T22:26Z"
   }
  ],
  "completed": [
