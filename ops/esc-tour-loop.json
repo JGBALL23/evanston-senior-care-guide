@@ -738,24 +738,6 @@
    "not_before": "PR #227 merged and live"
   },
   {
-   "id": "ACQ-746",
-   "task": "OPT-OUT LINE AND ONE MISSED CLOSING IN THE UNSENT TEXTS (follow-up to ACQ-743; the check is ops/operator/disclosure_check.py, read its header). (1) These unsent emails carry the new default line but have no opt-out line, so the check fails them on 'opt-out line is not last' and the operator's compose guard would refuse them: em-1208c, em-1208y, em-1209m, em-1209a, em-1209n, em-1210t, em-1210p, em-1211d, em-1211g, em-1214a, em-1214b, em-1215a, em-1215b, em-1215c, and the held em-1205b, em-1129d, em-1203p, em-1130u, em-1130v. Add as the LAST line of each message, after the signature block ('Joseph Gonzales' / 'Evanston Senior Care Guide'), exactly: 'P.S. If you would rather I not write again, reply no.' Nothing else in a text changes; recompute the character and word counts. (2) em-1130x (hold; ops/proposals/followup-north-shore-senior-center.md, two blocks) still ends with the old line: apply the rule of ops/operator/disclosure-policy.md there too (its link is the home page, so by section 2 the employment sentence with the tour clause stays under the default line). (3) Then run the check over EVERY unsent email and form message ('python3 ops/operator/disclosure_check.py check --kind email FILE' per message, or build a list and use 'items'); report the count that passes and each one that does not, with the reason. Single-proposal files write their tag as 'tag em-...' inside the 'Tag and timing' line: keep that, but make sure each such file has exactly one 'Subject:' line and one message, so a reader can lift it out mechanically. (4) Run ops/operator/test_disclosure_check.py and say whether it passes; if the check itself is wrong about a text, do not bend the text: say which text and why, for the supervising session.",
-   "workstream": "outreach",
-   "lane": "outreach",
-   "source": "supervisor",
-   "key": "optout-line-and-missed-closing-2026-12-07",
-   "priority": 2,
-   "evidence": "Supervising session's run of the check at 942036d (7 Dec 2026, 22:30 UTC): of 162 unsent email and form items, 141 pass in full; 19 fail only on the missing opt-out line (the texts written before 5 Dec); em-1130x still carries the old closing line; em-1207vo has no message in its file (hold).",
-   "expected_tour_acquisition_value": "Fourteen of these are due between 8 and 16 Dec. A text the compose guard refuses is a first contact that does not go out that day; one mechanical pass now keeps the daily rounds full.",
-   "impact": 3,
-   "confidence": 5,
-   "effort": 1,
-   "executor": "worker; the supervising session runs the same check again before each round",
-   "done_when": "Every unsent email and form message passes ops/operator/disclosure_check.py, the result lists the counts, and this is done before 2026-12-08T13:30Z.",
-   "status": "ready",
-   "found_utc": "2026-12-07T22:26Z"
-  },
-  {
    "id": "ACQ-747",
    "task": "Tour checklist printable (senior-living-tour-checklist.pdf): set its footer to the 7 Dec 2026 default line ('Evanston Senior Care Guide is an independent educational resource; it currently receives no referral fees or commissions. Not a Westminster Place publication.') while keeping 'It ranks no community ...', the educational line and the tour line 'where the author works' word for word. The PDF has no generator in the repository: rebuild it from an HTML source (as tools/who_to_call_sheet.mjs does for the who-to-call sheet) that reproduces every other line, item and link of the current file exactly, re-run tools/link_checklist_pdf.py and tools/tour_line_checklist_pdf.py (or their equivalent in the new generator), re-pin tools/test_checklist_pdf.py (line 92) with a dated comment, and offer it as a small review PR against main (or on top of #228 while it is open). Independent reader over every changed line.",
    "workstream": "site",
@@ -19964,6 +19946,37 @@
     "ref": "228"
    },
    "done_utc": "2026-12-07T22:27Z"
+  },
+  {
+   "id": "ACQ-746",
+   "task": "OPT-OUT LINE AND ONE MISSED CLOSING IN THE UNSENT TEXTS (follow-up to ACQ-743; the check is ops/operator/disclosure_check.py, read its header). (1) These unsent emails carry the new default line but have no opt-out line, so the check fails them on 'opt-out line is not last' and the operator's compose guard would refuse them: em-1208c, em-1208y, em-1209m, em-1209a, em-1209n, em-1210t, em-1210p, em-1211d, em-1211g, em-1214a, em-1214b, em-1215a, em-1215b, em-1215c, and the held em-1205b, em-1129d, em-1203p, em-1130u, em-1130v. Add as the LAST line of each message, after the signature block ('Joseph Gonzales' / 'Evanston Senior Care Guide'), exactly: 'P.S. If you would rather I not write again, reply no.' Nothing else in a text changes; recompute the character and word counts. (2) em-1130x (hold; ops/proposals/followup-north-shore-senior-center.md, two blocks) still ends with the old line: apply the rule of ops/operator/disclosure-policy.md there too (its link is the home page, so by section 2 the employment sentence with the tour clause stays under the default line). (3) Then run the check over EVERY unsent email and form message ('python3 ops/operator/disclosure_check.py check --kind email FILE' per message, or build a list and use 'items'); report the count that passes and each one that does not, with the reason. Single-proposal files write their tag as 'tag em-...' inside the 'Tag and timing' line: keep that, but make sure each such file has exactly one 'Subject:' line and one message, so a reader can lift it out mechanically. (4) Run ops/operator/test_disclosure_check.py and say whether it passes; if the check itself is wrong about a text, do not bend the text: say which text and why, for the supervising session.",
+   "workstream": "outreach",
+   "lane": "outreach",
+   "source": "supervisor",
+   "key": "optout-line-and-missed-closing-2026-12-07",
+   "priority": 2,
+   "evidence": "Supervising session's run of the check at 942036d (7 Dec 2026, 22:30 UTC): of 162 unsent email and form items, 141 pass in full; 19 fail only on the missing opt-out line (the texts written before 5 Dec); em-1130x still carries the old closing line; em-1207vo has no message in its file (hold).",
+   "expected_tour_acquisition_value": "Fourteen of these are due between 8 and 16 Dec. A text the compose guard refuses is a first contact that does not go out that day; one mechanical pass now keeps the daily rounds full.",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker; the supervising session runs the same check again before each round",
+   "done_when": "Every unsent email and form message passes ops/operator/disclosure_check.py, the result lists the counts, and this is done before 2026-12-08T13:30Z.",
+   "status": "done",
+   "found_utc": "2026-12-07T22:26Z",
+   "result": "Done 7 Dec 2026. (1) Opt-out line 'P.S. If you would rather I not write again, reply no.' added last, after the two-line signature, in all 19 named texts (em-1208c, 1208y, 1209m, 1209a, 1209n, 1210t, 1210p, 1211d, 1211g, 1214a, 1214b, 1215a, 1215b, 1215c; held 1205b, 1129d, 1203p, 1130u, 1130v); nothing else changed; chars and words recomputed in growth.json. (2) em-1130x: both blocks of followup-north-shore-senior-center.md closed with disclosure_check.py fix plus the opt-out line; the first links the home page, so the employment sentence with the tour clause stays; the file keeps its two messages (the 1 Dec text and the 4 Dec revision it says to send instead). (3) Check over every unsent email and form message with a text in the repo: 160 of 160 pass. Not checked: em-1207vo (hold; its file has no message, as the supervisor found) and 9 holds whose text lives only in the pool CSV row notes (no message). Each of the 19 single-proposal files has exactly one Subject: line. (4) test_disclosure_check.py passes (FAILS: []). Not bent for the check: 5 #employed Facebook posts keep the employment sentence by policy section 2 point 5 (group rule); the check calls them general communication because it cannot read a group's rules.",
+   "sources": [
+    "ops/operator/disclosure_check.py",
+    "ops/operator/disclosure-policy.md",
+    "ops/growth.json",
+    "ops/proposals/followup-north-shore-senior-center.md"
+   ],
+   "deliverable": {
+    "type": "email_draft",
+    "ref": "ops/proposals (20 files), ops/growth.json"
+   },
+   "done_utc": "2026-12-07T22:28Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -19974,7 +19987,7 @@
   "picked": "none",
   "why": "Worked: inspected the operator's 21:03Z reply (em-1207q) clean and the office's 21:12Z thank-you (not a new reply); tour requests 0; stopped: no-worthwhile-work; resume: channel-yield sweep 23:57Z"
  },
- "last_verified_action": "ACQ-744 done 2026-12-07T22:27Z: PR #228 open from main 3f9b145 (head 0511b75a): footer of every page = the policy's default line + 'It is not a Westminster Place website and does not speak fo…",
+ "last_verified_action": "ACQ-746 done 2026-12-07T22:28Z: Done 7 Dec 2026. (1) Opt-out line 'P.S. If you would rather I not write again, reply no.' added last, after the two-line signature, in all 19 named texts (em-1…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -20960,13 +20973,14 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbQbSd5WiF9yfb5rs2",
-   "utc": "2026-12-07T22:27Z",
+   "utc": "2026-12-07T22:28Z",
    "since_utc": "2026-12-07T22:12Z",
-   "productive_min": 11,
+   "productive_min": 13,
    "deliverables": [
     "email_draft:ops/proposals (39 files), ops/growth.json, ops/operator/facebook-operator.md",
     "verification:ops/reviews/disclosure-brand-20261207.md",
-    "pr:228"
+    "pr:228",
+    "email_draft:ops/proposals (20 files), ops/growth.json"
    ]
   },
   "monitor": {

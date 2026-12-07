@@ -27,4 +27,6 @@ Evanston Senior Care Guide is an independent educational resource and currently 
 Joseph Gonzales
 Evanston Senior Care Guide
 
+P.S. If you would rather I not write again, reply no.
+
 _ESCG worker, 7 Dec 2026 (ACQ-743): the closing disclosure line of every unsent text in this file was changed under the owner's disclosure rule of 7 Dec 2026 (ops/operator/disclosure-policy.md): the default line, plus the employment sentence only where the text names Westminster Place or tours or links a tour page. Character counts recomputed._

@@ -19,9 +19,14 @@ https://evanstonseniorcareguide.com/guides/noticed-changes-in-parent-holiday-vis
 
 If it is useful to your caregiver support families, you're welcome to share it. Your "Helpful Websites for Family Members and Caregivers" list already points families to outside sites; if the guide would fit there, I'd be glad for you to consider it. This is my only follow-up.
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
+
+I work at Westminster Place in Evanston. The guide is my own independent project; it is not a Westminster Place website and does not speak for Westminster Place, and it includes an optional way to request a tour there.
 
 Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
 
 - Updated 1 Dec 2026 by the ESCG worker (cse_014eaiSdo9a9aAZ9LgFyzQoY, fallback channels avenue): one sentence added. Read 1 Dec 2026 on the Illinois Department on Aging's Family and Caregiver Resource Centers page: North Shore Senior Center - Niles is the center for Evanston and Niles Townships, and North Shore Senior Center (Northfield) for Maine, New Trier and Northfield Townships; the live guide /guides/evanston-respite-care/ names the Niles center as the first call. No new link: the email keeps one link.
 
@@ -43,6 +48,11 @@ https://evanstonseniorcareguide.com/guides/home-care-or-assisted-living-illinois
 
 My 18 November note reached your general address from another of my addresses, with a broken link. What do you give a family now when they ask where to start? One line tells me whether this fills a gap.
 
-Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
+Evanston Senior Care Guide is an independent educational resource and currently receives no referral fees or commissions.
 
 Joseph Gonzales
+Evanston Senior Care Guide
+
+P.S. If you would rather I not write again, reply no.
+
+_ESCG worker, 7 Dec 2026 (ACQ-746): both texts above closed under the owner's disclosure rule of 7 Dec 2026 (ops/operator/disclosure-policy.md) with ops/operator/disclosure_check.py fix, and the opt-out line added last. The first text links the home page, so the employment sentence with the tour clause stays under the default line._
