@@ -18934,10 +18934,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-07T12:12Z",
+  "utc": "2026-12-07T13:58Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: idle start, nothing due; tour-request check clean (0 in 3 days); stopped: no-worthwhile-work; resume: monitor 14:17Z"
+  "picked": "ACQ-704 done, ACQ-703 done, ACQ-705 waiting_on_owner (D-009 title pin), ACQ-706 done (PR #221), ACQ-707 done (PR #222), ACQ-708 done, ACQ-709 done, ACQ-710 done",
+  "why": "Worked: follow-ups em-1207e/r rewritten (guard passes); PR #198 baseline and topic rule; PRs #221 and #222 for local search, reader-verified; monitor; stopped: no-worthwhile-work; resume: ACQ-603 and project step 15:00Z"
  },
  "last_verified_action": "ACQ-710 done 2026-12-07T13:57Z: gh api 7 Dec 2026 ~14:00Z: every PR in controller/package/contains (#218, #210-#213, #215-#217) shows merged; none open, so nothing to merge forward and none s…",
  "last_stop": {
@@ -19915,24 +19915,71 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSf3TZi5X7iD5bX4LuT",
-   "utc": "2026-12-07T13:58Z",
-   "since_utc": "2026-12-07T13:42Z",
-   "productive_min": 10,
-   "deliverables": [
-    "email_draft:ops/proposals/followup-eldersmart-planner.md, ops/proposals/followup-residential-home-health-planner.md",
-    "data:ops/research/pr198-before-numbers.md; ACQ-705, ACQ-706, ACQ-707",
-    "verification:ops/reviews/live/assisted-living-cost-illinois.md",
-    "pr:221",
-    "verification:ops/reviews/live/check-illinois-inspection-records.md",
-    "pr:222",
-    "verification:214"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-07T13:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSf3TZi5X7iD5bX4LuT",
+    "start_utc": "2026-12-07T13:42Z",
+    "end_utc": "2026-12-07T13:58Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: follow-ups em-1207e/r rewritten (guard passes); PR #198 baseline and topic rule; PRs #221 and #222 for local search, reader-verified; monitor; stopped: no-worthwhile-work; resume: ACQ-603 and project step 15:00Z",
+    "done": 7,
+    "changed": 9,
+    "tasks": "ACQ-704 done, ACQ-703 done, ACQ-705 waiting_on_owner (D-009 title pin), ACQ-706 done (PR #221), ACQ-707 done (PR #222), ACQ-708 done, ACQ-709 done, ACQ-710 done",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-07T15:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.4,
+    "budget_used_hours_7d": 8.2,
+    "productive_min": 10,
+    "deliverables": [
+     "email_draft:ops/proposals/followup-eldersmart-planner.md, ops/proposals/followup-residential-home-health-planner.md",
+     "data:ops/research/pr198-before-numbers.md; ACQ-705, ACQ-706, ACQ-707",
+     "verification:ops/reviews/live/assisted-living-cost-illinois.md",
+     "pr:221",
+     "verification:ops/reviews/live/check-illinois-inspection-records.md",
+     "pr:222",
+     "verification:214"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Ready tasks: ACQ-704, ACQ-703 worked; ACQ-705/706/707 added and worked (705 blocked by D-009, check-guides.js pin; 706/707 PRs open). Monitor due: done (site 4/4 200; 0 genuine visitors 02:17Z-13:56Z; 0 tour requests; inbox automated only; #214 merged and live; #220-#222 clean). GSC payload read 2 Dec already recorded. Plan not due, no lane plannable; sweeps none due (competitor-gaps 17:44Z, freshness 17:45Z, asset-gaps 17:56Z); frontier 0 open, not due; projects none due until 15:00Z; project discovery not due; fallback resting to 8 Dec 01:52Z; package cut done today, next 8 Dec 05:00Z. Floor: (1) ready tasks done; (2) 138 email drafts + 35 form messages ready (>=150); (3) local-search imp…",
+    "resume_when": "ACQ-603 and the PJ project step at 15:00Z; sweeps from 17:44Z; a merge of #220-#222, a reply from a person, a tour request or the next Make Search Console read (about 9 Dec)",
+    "sweep_due_left": [],
+    "sessions_24h": 29,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSc9ab1NMeboZWWSFfB",
     "start_utc": "2026-12-07T12:12Z",
@@ -24113,83 +24160,12 @@
      "learn: open questions until 6 are open (0 now), then study and apply"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSaeseoqYSfpwh4tS3G",
-    "start_utc": "2026-12-04T21:57Z",
-    "end_utc": "2026-12-04T22:08Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: 12 study questions answered (F906-F917: 2 act, 7 watch, 3 drop), banked post P-GAIN-F909, em-1214b sourcing line; stopped: context-full; resume: next session takes F918-F923",
-    "done": 0,
-    "changed": 16,
-    "tasks": "none (frontier F906-F917 explored)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-04T23:31Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 13.9,
-    "budget_used_hours_7d": 18.7,
-    "productive_min": 13,
-    "deliverables": [],
-    "stop_reason": "context-full",
-    "considered": "Queue: no ready tasks; plan, sweeps, package (done today), monitor (next 03:00Z), projects and project discovery not due; fallback resting until 23:31Z. Search Console read of 2 Dec already recorded. Inspection rota current (last checks 3-4 Dec). Frontier list was empty: opened F906-F911 and F912-F917, answered all twelve (F909 act: banked post; F913 act: em-1214b; F906/F907/F911/F912/F914/F916/F917 watch: Reddit, Quora, plan sites, Tronto text unreadable or 28-day rule; F908/F910/F915 drop). Opened F918-F923 for the next session. Waiting on Joseph: ACQ-513/516/517/520 citation hosts, ACQ-598 on PR #183.",
-    "resume_when": "Now: six frontier questions F918-F923 are open; backlog discovery due 2026-12-04T23:31Z",
-    "sweep_due_left": [],
-    "sessions_24h": 68,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 12,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f917",
-      "frontier-f916",
-      "frontier-f915",
-      "frontier-f914",
-      "frontier-f913",
-      "frontier-f912",
-      "frontier-f911",
-      "frontier-f910",
-      "frontier-f908",
-      "frontier-f909",
-      "frontier-f907",
-      "frontier-f906"
-     ],
-     "open_left": 6
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "frontier questions: 6"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-07T12:12Z",
+   "written_utc": "2026-12-07T13:58Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-07T14:17Z",
-     "what": "monitor"
-    },
     {
      "utc": "2026-12-07T15:00Z",
      "what": "ACQ-603"
@@ -24209,6 +24185,10 @@
     {
      "utc": "2026-12-07T17:55Z",
      "what": "planner cooldown ends"
+    },
+    {
+     "utc": "2026-12-07T17:56Z",
+     "what": "sweep angle asset-gaps"
     }
    ]
   },
@@ -24245,7 +24225,7 @@
    "merged_utc": "2026-12-07T09:49Z",
    "merge_sha": "fb3fd3be0678dcfe2927fcfe07b9a963cd4b7dce"
   },
-  "next_discovery": "Monitor due 14:17Z; ACQ-603 and a project step 15:00Z; sweeps competitor-gaps and freshness 17:44Z; planner 17:55Z. PR #220 waits for the 8 Dec package.",
+  "next_discovery": "Next due: ACQ-603 and a project step at 15:00Z, sweep angles from 17:44Z, backlog discovery after 8 Dec 01:52Z, package cut 8 Dec 05:00Z. Waiting on Joseph/supervisor: ACQ-705 (lift D-009 to retitle the independent living guide) and the merge of #220-#222.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
