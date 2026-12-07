@@ -304,27 +304,6 @@
    "note": "3 Dec 2026: the BAP guide changed 3 Dec (package #154, online-application link) and is reviewed 25 Nov: held by the 28-day rule."
   },
   {
-   "id": "ACQ-464",
-   "task": "Add one sourced local line on the City of Evanston's File of L.I.F.E. to the live guide parent-keeps-falling-at-home-illinois: free pouches (medical history, prescriptions, allergies, emergency contacts; kept in the freezer where responders are trained to look) at the Levy Senior Center, 300 Dodge Ave., or any of Evanston's five fire stations, or a printable online form; call/text 847-448-4311; scoped to Evanston residents as the page says. Review PR against main in a live-page slot, reader-checked; one round per page. ALSO in the same commit (F240, 3 Dec 2026; one round per page): one line from the City's Levy Center 'Fitness & Wellness' page (cityofevanston.org/departments/prcs/facilities/levy_senior_center/fitness_wellness.php, read 3 Dec 2026): its classes include 'Stability & Balance' and 'Tai Chi, Qi Gong' (current programmes in the City's Parks and Recreation Guide); and, scoped as the page scopes it, if a parent has a Medicare Advantage or Medigap plan the insurance may include a benefit that pays for certain fitness classes for adults 65+, and the Levy Center offers several classes that qualify (SilverSneakers, Renew Active or Silver Fit). Fitness room free for Levy members; never name a price for classes the page does not give. ALSO IN THE SAME COMMIT (from F297, 3 Dec 2026): one sourced passage on Illinois Care Connections from the Department on Aging's page (ilaging.illinois.gov/programs/illinois-care-connections.html, read 3 Dec 2026, allowed host): 'provides technology and assistive devices to older adults living in the community'; eligibility 60+ with 'a physical, functional, cognitive, or psychological need that prevents them from completing a task in their home or community or causes them to be socially isolated'; 'ICC does not have income or asset requirements'; examples include a cane, walker, wheelchair and shower chair; 'Older adults may not submit an ICC referral directly': a referral comes from an Area Agency on Aging, AAA-funded provider, Adult Day Service, Adult Protective Services, Care Coordination Unit or Home Care Ombudsman; it does not provide 'installed grab bars or shower benches/seats'. Scope: Illinois, 60+, living in the community; quote the cost sentence only as the page words it. One task, one commit, one reader check for both additions (ONE CHECK rule).",
-   "workstream": "search",
-   "lane": "search",
-   "source": "plan",
-   "key": "frontier-F236-file-of-life-falls",
-   "priority": 2,
-   "evidence": "F236, 3 Dec 2026: cityofevanston.org Fire 'Community Programs and Opportunities' and 'File of L.I.F.E' pages read 3 Dec 2026; the falls guide cites Medicare and state sources and names no local step; grep of main finds no 'File of L.I.F.E.' anywhere on the site. No fall-specific home-safety visit is offered (Home Safety Tips and Smoke Alarms pages read: tips only). F240, 3 Dec 2026: Levy Center Fitness & Wellness page read; CDC STEADI brochure (2023, not citable: host rule) names balance exercise and local senior-centre programmes as a first step; the falls guide has no exercise or local programme (grep of main). | F297 3 Dec 2026: IDoA Illinois Care Connections page.",
-   "expected_tour_acquisition_value": "gives families of an Evanston parent who keeps falling a free, same-week local step from the guide they found, keeping the site the useful local resource they return to before a move",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with the line, build and every suite pass, quotation checker FOUND, reader check verified, number in the lane's open_prs",
-   "not_before_utc": "2026-12-07T06:00Z",
-   "score": 8.0,
-   "status": "ready",
-   "found_utc": "2026-12-03T06:34Z",
-   "note": "4 Dec 2026 (cse_014eaiSeWDNF54YnvzpCaLdm): the Chicago day 4 Dec live-page slots are used (ACQ-420 #177, ACQ-421 #178, ACQ-422 #179); this takes a 5 Dec slot. | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG): the 5 Dec Chicago day's three live-page slots went to ACQ-423, 440, 455 (#189-#191) and 6 Dec already holds ACQ-424, 494, 498; moved to the next free slot."
-  },
-  {
    "id": "ACQ-465",
    "task": "Add one context sentence to the live guide illinois-memory-care-assisted-living, section 'Check the licence and the record before you visit', from IDPH's Long-term Care Annual Report 2025 (dph.illinois.gov .../nursing-homes/ltc-report-2025.pdf, p. 30, read 3 Dec 2026), scoped exactly as the report scopes it: the Division of Assisted Living had regulatory authority for 516 licensed establishments under the Assisted Living and Shared Housing Act; in 2024 it received and investigated 670 complaints containing 1,650 allegations (substantiated 464, unsubstantiated 1,114, pending 72). Statewide, all assisted living and shared housing, calendar 2024; never present it as memory-care-only or as Evanston figures. Review PR against main in a live-page slot, reader-checked; one round per page.",
    "workstream": "search",
@@ -821,6 +800,21 @@
    "status": "waiting_on_data",
    "found_utc": "2026-12-05T05:13Z",
    "note": " | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG): 0 of 10 ready; routes checked today in ops/research/listings-2026-12-05.md. 211 Metro Chicago's free Resource Listing Application is the strongest form but its inclusion policy needs a public contact email on the site (none on main today); New Trier Township's Agency Resource Directory is 403 here (rules unreadable); EPL directory and the City's community-resources page are 404; Alzheimer's/AARP finder and BBB list providers or businesses only. Unblocks with a public contact address on the site (supervising session or Joseph) and the supervising session's browser for New Trier Township. | 5 Dec (supervising session, 10:05Z): New Trier Township's Agency Resource Directory read in a browser: 35 listings, all agencies (non-profits, schools, counselling and senior-service providers) chosen by the township, with no add-a-listing route on the page. Verdict: drop as a listing; its Senior Services category is a referrer list, not a form. 2-1-1 Metro Chicago is the one form left: the site gets its public contact line through the new site-fix task, and the application text is prepared there. This task is done when that application is submitted."
+  },
+  {
+   "id": "ACQ-688",
+   "task": "Verify the corrections to parent-keeps-falling-at-home-illinois (PR #215, commit 0520b21)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:parent-keeps-falling-at-home-illinois:0520b21",
+   "priority": 1,
+   "evidence": "claude/falls-local-help-20261207 commit 0520b21 (ACQ-464)",
+   "expected_tour_acquisition_value": "quality gate before publication",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "ready",
+   "found_utc": "2026-12-07T05:40Z"
   }
  ],
  "completed": [
@@ -18326,6 +18320,35 @@
    },
    "done_utc": "2026-12-07T05:14Z",
    "minutes": 3
+  },
+  {
+   "id": "ACQ-464",
+   "task": "Add one sourced local line on the City of Evanston's File of L.I.F.E. to the live guide parent-keeps-falling-at-home-illinois: free pouches (medical history, prescriptions, allergies, emergency contacts; kept in the freezer where responders are trained to look) at the Levy Senior Center, 300 Dodge Ave., or any of Evanston's five fire stations, or a printable online form; call/text 847-448-4311; scoped to Evanston residents as the page says. Review PR against main in a live-page slot, reader-checked; one round per page. ALSO in the same commit (F240, 3 Dec 2026; one round per page): one line from the City's Levy Center 'Fitness & Wellness' page (cityofevanston.org/departments/prcs/facilities/levy_senior_center/fitness_wellness.php, read 3 Dec 2026): its classes include 'Stability & Balance' and 'Tai Chi, Qi Gong' (current programmes in the City's Parks and Recreation Guide); and, scoped as the page scopes it, if a parent has a Medicare Advantage or Medigap plan the insurance may include a benefit that pays for certain fitness classes for adults 65+, and the Levy Center offers several classes that qualify (SilverSneakers, Renew Active or Silver Fit). Fitness room free for Levy members; never name a price for classes the page does not give. ALSO IN THE SAME COMMIT (from F297, 3 Dec 2026): one sourced passage on Illinois Care Connections from the Department on Aging's page (ilaging.illinois.gov/programs/illinois-care-connections.html, read 3 Dec 2026, allowed host): 'provides technology and assistive devices to older adults living in the community'; eligibility 60+ with 'a physical, functional, cognitive, or psychological need that prevents them from completing a task in their home or community or causes them to be socially isolated'; 'ICC does not have income or asset requirements'; examples include a cane, walker, wheelchair and shower chair; 'Older adults may not submit an ICC referral directly': a referral comes from an Area Agency on Aging, AAA-funded provider, Adult Day Service, Adult Protective Services, Care Coordination Unit or Home Care Ombudsman; it does not provide 'installed grab bars or shower benches/seats'. Scope: Illinois, 60+, living in the community; quote the cost sentence only as the page words it. One task, one commit, one reader check for both additions (ONE CHECK rule).",
+   "workstream": "search",
+   "lane": "search",
+   "source": "plan",
+   "key": "frontier-F236-file-of-life-falls",
+   "priority": 2,
+   "evidence": "F236, 3 Dec 2026: cityofevanston.org Fire 'Community Programs and Opportunities' and 'File of L.I.F.E' pages read 3 Dec 2026; the falls guide cites Medicare and state sources and names no local step; grep of main finds no 'File of L.I.F.E.' anywhere on the site. No fall-specific home-safety visit is offered (Home Safety Tips and Smoke Alarms pages read: tips only). F240, 3 Dec 2026: Levy Center Fitness & Wellness page read; CDC STEADI brochure (2023, not citable: host rule) names balance exercise and local senior-centre programmes as a first step; the falls guide has no exercise or local programme (grep of main). | F297 3 Dec 2026: IDoA Illinois Care Connections page.",
+   "expected_tour_acquisition_value": "gives families of an Evanston parent who keeps falling a free, same-week local step from the guide they found, keeping the site the useful local resource they return to before a move",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with the line, build and every suite pass, quotation checker FOUND, reader check verified, number in the lane's open_prs",
+   "not_before_utc": "2026-12-07T06:00Z",
+   "score": 8.0,
+   "status": "done",
+   "found_utc": "2026-12-03T06:34Z",
+   "note": "4 Dec 2026 (cse_014eaiSeWDNF54YnvzpCaLdm): the Chicago day 4 Dec live-page slots are used (ACQ-420 #177, ACQ-421 #178, ACQ-422 #179); this takes a 5 Dec slot. | 5 Dec (cse_014eaiSanxa89bTCZgzyYeRG): the 5 Dec Chicago day's three live-page slots went to ACQ-423, 440, 455 (#189-#191) and 6 Dec already holds ACQ-424, 494, 498; moved to the next free slot.",
+   "result": "PR #215 (claude/falls-local-help-20261207, commit 0520b21) adds three sourced passages to parent-keeps-falling-at-home-illinois, section 'Help in Illinois when falls keep happening': Illinois Care Connections (IDoA program page read 7 Dec: 60+, need-based, no income or asset requirements, referral only through AAA/AAA-funded provider/ADS/APS/CCU/HCO, devices at no cost on long-term loan, no installed grab bars), Evanston's File of L.I.F.E. (City fire page read 7 Dec; pouch in freezer, Levy Center or five fire stations, 847-448-4311) and Levy Center 'Stability & Balance' and 'Tai Chi, Qi Gong' classes with the City's Medicare Advantage/Medigap fitness-benefit sentence (no prices). quotecheck 33/33 FOUND; test.js 768/768; check-guides 6083/0; every suite passes; check-citations 2 dead (truleeevanston.com 403, pre-existing); mobile-nav skipped (websockets). Found and avoided a duplicate SRC key (idoa_icc already names the referrals page; new key idoa_icc_program). Reader check: ACQ-688. Number to move: falls-guide search clicks, 28 days after merge.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#215"
+   },
+   "lesson": "Before adding an SRC key, grep for it: a second dict key silently overrides the first and the quotation checker then reads the wrong page.",
+   "done_utc": "2026-12-07T05:40Z",
+   "minutes": 10
   }
  ],
  "blocked": [],
@@ -18336,7 +18359,7 @@
   "picked": "ACQ-687 done",
   "why": "Worked: cut the 7 Dec package #214 (#210-#213, all reader-verified, all suites pass); stopped: no-worthwhile-work; resume: 05:30Z when ACQ-438/464/465/517/520 and the search-console sweep fall due"
  },
- "last_verified_action": "ACQ-687 done 2026-12-07T05:14Z: Cut the 7 Dec package as PR #214 (claude/package-20261207 from main 593fb3c, head dca4fbce): merged #210, #211, #212, #213 (all mergeable clean, all reader-ver…",
+ "last_verified_action": "ACQ-464 done 2026-12-07T05:40Z: PR #215 (claude/falls-local-help-20261207, commit 0520b21) adds three sourced passages to parent-keeps-falling-at-home-illinois, section 'Help in Illinois when…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -19313,8 +19336,16 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScytTJqHdjp1BBxvFg",
-   "utc": "2026-12-07T05:31Z",
-   "since_utc": "2026-12-07T05:27Z"
+   "utc": "2026-12-07T05:41Z",
+   "since_utc": "2026-12-07T05:27Z",
+   "productive_min": 10,
+   "deliverables": [
+    "pr:#215"
+   ],
+   "current": {
+    "what": "ACQ-688",
+    "since_utc": "2026-12-07T05:40Z"
+   }
   },
   "monitor": {
    "last_utc": "2026-12-07T02:17Z"
@@ -23834,9 +23865,10 @@
     "open_prs": [
      210,
      211,
-     212
+     212,
+     215
     ],
-    "owner_open": 3,
+    "owner_open": 4,
     "cooldown_until_utc": "2026-12-07T08:58Z",
     "last_planned_utc": "2026-12-05T08:58Z",
     "last_plan_result": "5 Dec: no new Search Console read since 2 Dec (Make payload repeats read 2026-12-02T20:11Z, already recorded and planned 3 Dec). Rechecked candidates on main 209f38e: Medicare guide (1239 impr, 0 clicks) changed in 28 days and pending in package #188 (#189), element rule blocks; VA caregiver title …"
