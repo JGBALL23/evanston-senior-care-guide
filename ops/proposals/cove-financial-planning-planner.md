@@ -6,18 +6,23 @@ Prepared by the ESCG worker on 5 Dec 2026 for ACQ-649 (class 1). For the supervi
 - **Send to:** the address on its contact page (a mailto link).
 - **Duplicate check, 5 Dec 2026:** domain absent from growth.json, state.json (domain hash) and ops/proposals; Gmail in:sent to the address: none.
 - **Tag and timing:** em-1207b, not before 7 Dec 2026 14:00 UTC. Fit to send at a weekend.
-- Body words before the link and disclosure: 68.
 
-Subject: A planner for retiree clients
+- **Page read for the rewrite:** https://www.coveplanning.com/ and https://www.coveplanning.com/about, read 7 Dec 2026. The home page, under Who We Work With, describes pre-retirees and retirees whose kids are grown and who want to maintain their lifestyle and not risk outliving their money; the About page lists offices in Milwaukee, Wayzata and Evanston.
+- **Similarity guard, 7 Dec 2026 (ACQ-713, cse_014eaiSbmFfeNH889n2EGXgB):** rewritten after the guard held the earlier text; the guard (threshold 0.72) then passed all fourteen of round 3 together (em-1207a, b, d, f, q, s, t, u, v, x, y, z, m, l with its alternative body and the F682 close): 14 ok, 0 held, 91 pairs checked.
+- Earlier subject "A planner for retiree clients"; earlier body held at em-1207a 0.75 and replaced (in git history). Body words before the link: 81. Ends with the opt-out P.S.
+
+Subject: When a client's parent needs care
 
 Hello Cove Financial Planning,
 
-Retirees you plan with are often also deciding where a parent, or they themselves, will live next: which kind of place, what it costs, and what to get in writing. Here is a free one-page planner, each line linked to a sourced Illinois guide:
+Your home page describes the retirees you work with as people whose kids are grown and who want to keep their lifestyle without outliving their money. For many of them the next large cost is a parent's care or their own move, and it comes with three questions: which kind of place, what it costs, and what to get in writing. This free one-page planner takes those in order, each line linked to a sourced Illinois guide:
 
 https://evanstonseniorcareguide.com/downloads/senior-living-planner.pdf?ref=em-1207b
 
-You're welcome to share it with clients; nothing is asked in return. Would it be useful at your Evanston office?
+Would it be useful for clients of your Evanston office? Nothing is asked in return.
 
 Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
 
 Joseph Gonzales
+
+P.S. If you would rather I not write again, reply no.

@@ -6,18 +6,23 @@ Prepared by the ESCG worker on 5 Dec 2026 for ACQ-649 (class 2). For the supervi
 - **Send to:** the official address on the 7th Ward page.
 - **Duplicate check, 5 Dec 2026:** domain absent from growth.json, state.json (domain hash) and ops/proposals; Gmail in:sent to the address: none.
 - **Tag and timing:** em-1207v, not before 7 Dec 2026 14:00 UTC.
-- Body words before the link and disclosure: 63.
 
-Subject: Who-to-call sheet for the ward newsletter
+- **Page read for the rewrite:** https://www.cityofevanston.org/government/city_council/7th_ward.php, read 7 Dec 2026. The page invites residents to subscribe to the 7th Ward Newsletter and, under Have A Question?, says that for most questions or service requests 311 is the fastest way to connect with the right City staff.
+- **Similarity guard, 7 Dec 2026 (ACQ-713, cse_014eaiSbmFfeNH889n2EGXgB):** rewritten after the guard held the earlier text; the guard (threshold 0.72) then passed all fourteen of round 3 together (em-1207a, b, d, f, q, s, t, u, v, x, y, z, m, l with its alternative body and the F682 close): 14 ok, 0 held, 91 pairs checked.
+- Earlier subject "Who-to-call sheet for the ward newsletter"; earlier body held at em-1207q 0.77 and replaced (in git history). Body words before the link: 64. Ends with the opt-out P.S.
+
+Subject: Beside 311, for older residents
 
 Hello 7th Ward office,
 
-Many 7th Ward households are caring for an older parent or neighbor. This free one-page sheet lists the Evanston office to call: where to start, help to stay at home, help for the caregiver, a care facility problem, or someone unsafe:
+Your ward page tells residents that 311 is the fastest way to reach the right City staff for most questions. For 7th Ward families with an older parent, this one-page sheet sits beside that answer: it names the office for each situation, the City's own and the state's, from staying at home to a care facility problem or someone unsafe:
 
 https://evanstonseniorcareguide.com/downloads/evanston-who-to-call.pdf?ref=em-1207v
 
-You're welcome to link it in the ward newsletter; nothing is asked in return. Would that be useful?
+If it suits the 7th Ward Newsletter, you're welcome to link it. Nothing is asked in return.
 
 Disclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.
 
 Joseph Gonzales
+
+P.S. If you would rather I not write again, reply no.
