@@ -630,7 +630,7 @@ P.S. If you would rather I not write again, reply no.
 ```
 Hello,
 
-Your site now republishes every issue of The Historian, 1986 to 2017, as an online archive, alongside twelve Noted and Notorious stories of people from the neighbourhood. Some of your members may be planning care for a parent or for themselves; our free page explaining the levels of senior care, from help at home to nursing care, may suit a note in your News and Updates.
+Your site now republishes every issue of The Historian, 1986 to 2017, as an online archive, alongside twelve Noted and Notorious stories of people from the neighborhood. Some of your members may be planning care for a parent or for themselves; our free page explaining the levels of senior care, from help at home to nursing care, may suit a note in your News and Updates.
 
 https://evanstonseniorcareguide.com/guides/levels-of-senior-care-explained/?ref=fm-1208-23
 

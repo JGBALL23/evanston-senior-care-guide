@@ -4531,7 +4531,7 @@
    "source": "ACQ-669",
    "class": "funeral home",
    "org": "Mitzvah Memorial Funerals",
-   "status": "hold",
+   "status": "ready",
    "route": "form",
    "form_url": "https://www.mitzvahfunerals.com/contact-us",
    "tag": "fm-1208-17",
@@ -4539,7 +4539,8 @@
    "file": "ops/proposals/pool-forms-2026-12.md",
    "fields_checked": true,
    "created_utc": "2026-12-06T10:17Z",
-   "hold_reason": "7 Dec 2026, supervising session: not submitted: the message cites a Grief and Healing page that is not on the site today (navigation read 7 Dec); waits for a first sentence from a page that exists"
+   "not_before_utc": "2026-12-08T16:15Z",
+   "note": "7 Dec 2026: rewritten by the worker (ACQ-715) from the Pre-Need page. Route decided by the supervising session: the contact form (plain form, no bot check, no length limit), because the page publishes only named persons' addresses; it goes with the form pass of Tue 8 Dec."
   },
   {
    "type": "email_draft",
@@ -4637,12 +4638,12 @@
    "shipped_note": "form submitted once; the page showed: Thank You for the Feedback: your comments have been forwarded to our response center"
   },
   {
-   "type": "form_message",
+   "type": "email_draft",
    "for": "supervising session",
    "source": "ACQ-669",
    "class": "neighbourhood / newsletter",
    "org": "Rogers Park/West Ridge Historical Society",
-   "status": "hold",
+   "status": "ready",
    "route": "email",
    "form_url": "https://rpwrhs.org/contact-us/",
    "tag": "fm-1208-23",
@@ -4650,8 +4651,11 @@
    "file": "ops/proposals/pool-forms-2026-12.md",
    "fields_checked": true,
    "created_utc": "2026-12-06T10:17Z",
-   "hold_reason": "7 Dec 2026, supervising session: not submitted: the form is for research inquiries, and the message says the newsletter has run since 1986 while the site says it ran from 1986 to 2017; waits for a rewrite, then goes by email to the general address the page publishes",
-   "send_to": "info@rpwrhs.org"
+   "send_to": "info@rpwrhs.org",
+   "converted_from": "form_message",
+   "subject": "A note for your members",
+   "not_before_utc": "2026-12-07T18:30Z",
+   "note": "7 Dec 2026: rewritten by the worker (ACQ-715) from the society's own pages; the research-inquiry form is not used; goes by email to the general address its contact page publishes. One spelling changed by the supervising session (neighborhood)."
   },
   {
    "type": "email_draft",
