@@ -3101,7 +3101,14 @@
    "note": "Duplicate check 5 Dec 2026: absent from growth.json, state.json and Gmail Sent. Compose in Gmail's own window, never a connector draft. | 7 Dec 2026 ACQ-713 (worker cse_014eaiSbmFfeNH889n2EGXgB): rewritten from the organisation's own page read today; similarity guard passes the fourteen of round 3 together; new subject \"A handout for Saturday office hours\".",
    "created_utc": "2026-12-05T21:44Z",
    "shipped_utc": "2026-12-07T18:44Z",
-   "shipped_by": "supervising session (Gmail's own window)"
+   "shipped_by": "supervising session (Gmail's own window)",
+   "reply": {
+    "received_utc": "2026-12-07T23:11Z",
+    "from": "the official address written to",
+    "said": "thanks; a very helpful resource for the office hours",
+    "answered_utc": "2026-12-07T23:41Z",
+    "answer": "the page behind the sheet, welcome to link it in the ward newsletter, same-day fixes offered; nothing asked"
+   }
   },
   {
    "type": "email_draft",
@@ -6879,14 +6886,18 @@
   {
    "type": "reply_draft",
    "for": "operator",
-   "status": "ready",
+   "status": "shipped",
    "org": "Evanston 4th Ward office",
    "tag": "em-1208r",
    "in_reply_to_tag": "em-1207u",
    "gmail_draft": "r-329900983675573588",
    "page": "/guides/evanston-who-to-call/",
    "note": "Their 23:11Z reply to the 18:44Z handout email: thanks, 'very helpful resource for our office hours'. Draft thanks them, gives the live who-to-call page (200, tag kept) and invites a ward-newsletter link; default disclosure line (general text, no Westminster Place); disclosure_check PASS. Optional to send: their message needs no answer; the newsletter link is the only ask.",
-   "created_utc": "2026-12-07T23:13Z"
+   "created_utc": "2026-12-07T23:13Z",
+   "shipped_utc": "2026-12-07T23:41Z",
+   "shipped_by": "supervising session (Gmail's own window, in the thread)",
+   "msg_sha256": "9d8e8c39b5e95939",
+   "shipped_note": "The mailbox draft was not sent as it stood: its link had been rewritten to a google.com/url address. Its text was replaced in the open reply box with the operator's own text (one sentence corrected to what the live page says: it gives the date the numbers were checked, not a date per number; no opt-out line in a reply), the box and the quoted part were checked for google.com/url, and the sent copy was read back: plain link, tag kept."
   }
  ]
 }
