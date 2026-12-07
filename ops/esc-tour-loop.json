@@ -18501,10 +18501,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-07T05:14Z",
+  "utc": "2026-12-07T05:57Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-687 done",
-  "why": "Worked: cut the 7 Dec package #214 (#210-#213, all reader-verified, all suites pass); stopped: no-worthwhile-work; resume: 05:30Z when ACQ-438/464/465/517/520 and the search-console sweep fall due"
+  "picked": "ACQ-464 done, ACQ-520 done, ACQ-465 done, ACQ-688 done, ACQ-689 done, ACQ-690 done, ACQ-691 done, ACQ-692 done, ACQ-693 done, ACQ-694 done, ACQ-517 waiting (8 Dec slot), ACQ-438 blocked (source gate)",
+  "why": "Worked: 3 live-page PRs (#215 falls, #216 legal aid, #217 memory care), all reader-verified and recut into package #214; stopped: no-worthwhile-work; resume: 06:42Z distribution planning"
  },
  "last_verified_action": "ACQ-694 done 2026-12-07T05:55Z: Independent reader agent: the sentences commit 57434bc added to illinois-memory-care-assisted-living hold (21,418 facility-reported incidents, 1,063 qualified …",
  "last_stop": {
@@ -19482,28 +19482,75 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiScytTJqHdjp1BBxvFg",
-   "utc": "2026-12-07T05:57Z",
-   "since_utc": "2026-12-07T05:27Z",
-   "productive_min": 16,
-   "deliverables": [
-    "pr:#215",
-    "verification:ops/reviews/live/parent-keeps-falling-at-home-illinois.md",
-    "verification:ops/reviews/live/illinois-advance-directive-power-of-attorney.md",
-    "verification:ops/reviews/live/illinois-advance-directive-power-of-attorney.md",
-    "verification:ops/reviews/live/parent-keeps-falling-at-home-illinois.md",
-    "correction:3faff7a",
-    "pr:#216",
-    "verification:ops/reviews/live/illinois-memory-care-assisted-living.md",
-    "pr:#217",
-    "verification:ops/reviews/live/illinois-memory-care-assisted-living.md",
-    "project:PJ10 investigate"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-07T02:17Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiScytTJqHdjp1BBxvFg",
+    "start_utc": "2026-12-07T05:27Z",
+    "end_utc": "2026-12-07T05:57Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: 3 live-page PRs (#215 falls, #216 legal aid, #217 memory care), all reader-verified and recut into package #214; stopped: no-worthwhile-work; resume: 06:42Z distribution planning",
+    "done": 10,
+    "changed": 16,
+    "tasks": "ACQ-464 done, ACQ-520 done, ACQ-465 done, ACQ-688 done, ACQ-689 done, ACQ-690 done, ACQ-691 done, ACQ-692 done, ACQ-693 done, ACQ-694 done, ACQ-517 waiting (8 Dec slot), ACQ-438 blocked (source gate)",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-07T06:42Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.3,
+    "budget_used_hours_7d": 8.8,
+    "productive_min": 16,
+    "deliverables": [
+     "pr:#215",
+     "verification:ops/reviews/live/parent-keeps-falling-at-home-illinois.md",
+     "verification:ops/reviews/live/illinois-advance-directive-power-of-attorney.md",
+     "verification:ops/reviews/live/illinois-advance-directive-power-of-attorney.md",
+     "verification:ops/reviews/live/parent-keeps-falling-at-home-illinois.md",
+     "correction:3faff7a",
+     "pr:#216",
+     "verification:ops/reviews/live/illinois-memory-care-assisted-living.md",
+     "pr:#217",
+     "verification:ops/reviews/live/illinois-memory-care-assisted-living.md",
+     "project:PJ10 investigate"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Ready: ACQ-464/465/520 done as 7 Dec's three live-page slots; ACQ-517 moved to 8 Dec (slot limit); ACQ-438 blocked: brain.northwestern.edu not an allowed host for dementia-evaluation-parent-illinois (supervisor host question). Package: second cut done 05:55Z (#214 = #210-213, #215-217; clean). Plan: build +0, publish +0 (drafts has no page off main; 2 Dec GSC read fully covered). Sweeps: search-console, draft-review, publish-ready, asset-gaps +0. Projects: PJ10 measured. Other lanes cooling (demand to 08:29Z, search 08:58Z, distribution 06:42Z, technical 8 Dec, conversion 9 Dec, partnerships 8 Dec). Fallback resting until 8 Dec 01:52Z; frontier not due. Daily floor: (1) ready tasks done; (3…",
+    "resume_when": "2026-12-07T06:42Z distribution planner cooldown ends; 07:00Z live-accuracy sweep",
+    "sweep_due_left": [],
+    "sessions_24h": 30,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 1,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSegqb6TWGuUgAhkZhA",
     "start_utc": "2026-12-07T05:12Z",
@@ -23774,94 +23821,35 @@
      "learn: open questions until 6 are open (0 now), then study and apply"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSf9FpfkjLajgk2jQZM",
-    "start_utc": "2026-12-04T15:09Z",
-    "end_utc": "2026-12-04T15:31Z",
-    "launch": "completion of cse_014eaiSbXrm7R7kpp6GWz39p",
-    "outcome": "Worked: 13 partner sends of 4 Dec inspected as sent, no bounce or reply (F855, F859); 3 studies applied or parked to keep close tests readable (F856-F858); F334 clean; stopped: no-worthwhile-work; resume: sweeps 18:02Z",
-    "done": 0,
-    "changed": 6,
-    "tasks": "none; frontier F855 drop, F856 watch, F857 watch, F858 watch, F859 drop, F334 drop",
-    "next": "no",
-    "wake_minutes": 75,
-    "next_due_utc": "2026-12-04T16:46Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 16.1,
-    "budget_used_hours_7d": 23.0,
-    "productive_min": 3,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready: none; event_waits ACQ-396/484/513/516/517/520/598 unchanged (no new owner_decisions); monitor done 15:00Z; plan cooling to 18:04Z; sweeps publish-ready/asset-gaps 18:02Z, draft-review 19:50Z; backlog discovery resting to 23:31Z; package cut done today, next 5 Dec 05:00Z; projects none due; inspect rota: today's 13 sends (F855 clean) and their bounces (F859 clean), F334 post link clean; studies: Voss no-oriented close (F856, watch: guilt framing barred, close lever already under 3 tests), Godin smallest viable audience (F857, watch: >99% of impressions non-local, PJ06 already acts), Clear fewer steps (F858, watch: 2 F574 drafts keep a two-step path, left to keep the test readable); Ho…",
-    "resume_when": "sweep angles publish-ready and asset-gaps at 18:02Z; planner 18:04Z; post visibility of fb-nsh-1203 at 5 Dec 15:13Z; replies to the 4 Dec sends from 8 Dec",
-    "sweep_due_left": [],
-    "sessions_24h": 65,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 6,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f334",
-      "frontier-f859",
-      "frontier-f858",
-      "frontier-f857",
-      "frontier-f856",
-      "frontier-f855"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": false
    }
   ],
   "next": {
-   "written_utc": "2026-12-07T05:14Z",
+   "written_utc": "2026-12-07T05:57Z",
    "eligible_now": 0,
    "next_due": [
     {
-     "utc": "2026-12-07T06:00Z",
-     "what": "ACQ-438"
+     "utc": "2026-12-07T06:42Z",
+     "what": "planner cooldown ends"
     },
     {
-     "utc": "2026-12-07T06:00Z",
-     "what": "ACQ-464"
+     "utc": "2026-12-07T07:00Z",
+     "what": "sweep angle live-accuracy"
     },
     {
-     "utc": "2026-12-07T06:00Z",
-     "what": "ACQ-465"
+     "utc": "2026-12-07T08:29Z",
+     "what": "sweep angle demand-questions"
     },
     {
-     "utc": "2026-12-07T06:00Z",
-     "what": "ACQ-517"
+     "utc": "2026-12-07T14:17Z",
+     "what": "monitor"
     },
     {
-     "utc": "2026-12-07T06:00Z",
-     "what": "ACQ-520"
+     "utc": "2026-12-07T15:00Z",
+     "what": "ACQ-603"
     },
     {
-     "utc": "2026-12-07T06:00Z",
-     "what": "sweep angle search-console"
+     "utc": "2026-12-07T15:00Z",
+     "what": "project step"
     }
    ]
   },
