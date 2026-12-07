@@ -3321,6 +3321,15 @@ GUIDES = [
                 "stairs, the winter. If the honest answer to &ldquo;why now&rdquo; "
                 "is the house rather than the health, this is the category that "
                 "answers it.</p>",
+                # 2026-12-06, ESCG worker ACQ-595: when the reason is loneliness
+                # rather than the house, point to the live lonely-parent guide
+                # (help that comes to a parent at home). Link only; no new claim.
+                "<p>If the honest answer is loneliness rather than the house, a "
+                "move is one answer but not the only one: "
+                '<a href="/guides/parent-living-alone-lonely-illinois/">My parent '
+                "lives alone and is lonely</a> lists the Illinois help that can "
+                "reach a parent at home first, from who to call to meals in "
+                "company.</p>",
                 "<p>It also suits planning ahead. Many Evanston and North Shore "
                 "campuses have assisted living and skilled nursing on the same site, "
                 "which makes one question matter more than any amenity: "
