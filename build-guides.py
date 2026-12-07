@@ -14114,6 +14114,14 @@ GUIDES = [
                 "care?</a> for that separate question &mdash; and it does not "
                 "cover whether your parent needs assisted living, memory care or "
                 "skilled nursing in the first place.</p>",
+                # 2026-12-06, ESCG worker ACQ-602 (F780): a parent who needs no
+                # care yet and only wants less house had no next step here.
+                # Describes only what the independent-living guide carries.
+                "<p>If your parent needs no care yet and the question is simply "
+                'less house, <a href="/guides/independent-living-evanston/">Independent '
+                "living in Evanston and the North Shore</a> sets out what to write "
+                "down before comparing a monthly fee with staying put: a year of "
+                "the house&rsquo;s own bills and the property-tax lines to check.</p>",
                 "<p>If you are not yet sure which level of care applies, the "
                 '<a href="/">free six-question assessment</a> on this site walks '
                 "through that question and shows its reasoning. It asks for no "
