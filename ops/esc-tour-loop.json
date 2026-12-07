@@ -19257,10 +19257,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-07T16:12Z",
+  "utc": "2026-12-07T16:43Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "none",
-  "why": "Worked: Gmail tour check clean (0); nothing due since the 16:08Z session; stopped: no-worthwhile-work; resume: sweeps 17:44Z"
+  "picked": "ACQ-717 done, ACQ-718 done (reopened), ACQ-719 done, ACQ-720 done (verified)",
+  "why": "Worked: same-day mercury correction PR #225 built and verified by two readers; stopped: no-worthwhile-work; resume: sweeps due 17:44Z"
  },
  "last_verified_action": "ACQ-720 done 2026-12-07T16:43Z: Second fresh-context reader checked commit 26d790c on PR #225: quotecheck 10/10 FOUND, 7 pages readable; C1, C2, A1-A3 each match source and scope; no links ad…",
  "last_stop": {
@@ -20238,21 +20238,68 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdhjNvbTcSR5NrEezN",
-   "utc": "2026-12-07T16:43Z",
-   "since_utc": "2026-12-07T16:27Z",
-   "productive_min": 18,
-   "deliverables": [
-    "correction:PR #225",
-    "verification:ops/reviews/live/parent-belongings-moving-assisted-living-evanston.md",
-    "correction:26d790c",
-    "verification:ops/reviews/live/parent-belongings-moving-assisted-living-evanston.md"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-07T13:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdhjNvbTcSR5NrEezN",
+    "start_utc": "2026-12-07T16:27Z",
+    "end_utc": "2026-12-07T16:43Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: same-day mercury correction PR #225 built and verified by two readers; stopped: no-worthwhile-work; resume: sweeps due 17:44Z",
+    "done": 4,
+    "changed": 6,
+    "tasks": "ACQ-717 done, ACQ-718 done (reopened), ACQ-719 done, ACQ-720 done (verified)",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-07T17:44Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.0,
+    "budget_used_hours_7d": 7.4,
+    "productive_min": 18,
+    "deliverables": [
+     "correction:PR #225",
+     "verification:ops/reviews/live/parent-belongings-moving-assisted-living-evanston.md",
+     "correction:26d790c",
+     "verification:ops/reviews/live/parent-belongings-moving-assisted-living-evanston.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ACQ-717 supervisor correction done (PR #225); independent reader agents twice (reopened then verified); GSC read 2026-12-02T20:11Z already recorded; monitor not due (last 13:58Z); plan not due, cooldown to 17:55Z; sweep angles competitor-gaps, freshness, asset-gaps, draft-review, publish-ready due from 17:44Z; backlog discovery resting until 2026-12-08T01:52Z; frontier not due (0 open); no project steps or discovery lenses due; package cut done today, window closed so no recut",
+    "resume_when": "2026-12-07T17:44Z sweep angle competitor-gaps; or the merge of PR #225",
+    "sweep_due_left": [],
+    "sessions_24h": 33,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdLSDeSV6DVhMu6rQ3",
     "start_utc": "2026-12-07T16:12Z",
@@ -24393,64 +24440,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbqSvMA4o1XzET1Mby",
-    "start_utc": "2026-12-05T06:05Z",
-    "end_utc": "2026-12-05T06:09Z",
-    "launch": "completion of cse_014eaiSanxa89bTCZgzyYeRG",
-    "outcome": "Worked: 3 referrer emails prepared for ACT/North Shore care teams and a library desk (stock 30); stopped: no-worthwhile-work; resume: sweep draft-review 07:27Z",
-    "done": 3,
-    "changed": 6,
-    "tasks": "ACQ-623 done, ACQ-624 done, ACQ-625 done",
-    "next": "no",
-    "wake_minutes": 30,
-    "next_due_utc": "2026-12-05T06:44Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 9.7,
-    "budget_used_hours_7d": 18.4,
-    "productive_min": 4,
-    "deliverables": [
-     "email_draft:ops/proposals/hppl-social-services.md",
-     "email_draft:ops/proposals/christ-church-winnetka-care.md",
-     "email_draft:ops/proposals/kenilworth-union-care.md"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "build: planned, +0 (evidence unchanged since 4 Dec 18:17Z; DEMAND Open topics belong to the 6 AM routine or lack an allowed host), cooling to 18:06Z; partnerships: planned three times, +3 (two held ACT targets, Kenilworth Union reachable again), then +0 at the 30-ready stock; publish cooling to 07:34Z; demand to 08:26Z; search to 09:18Z; technical to 17:38Z; conversion to 6 Dec 06:59Z; distribution to 06:44Z (ACQ-622 listings blocked on a public contact address); sweep: none due (draft-review 07:27Z, demand-questions 08:10Z); backlog fallback resting to 6 Dec 00:35Z; frontier not due; projects none due; package cut done today; monitor next 14:43Z",
-    "resume_when": "sweep angle draft-review at 07:27Z, then demand-questions 08:10Z and ACQ-600 at 11:00Z; or a reply to an organization email",
-    "sweep_due_left": [],
-    "sessions_24h": 56,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-07T16:12Z",
+   "written_utc": "2026-12-07T16:43Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -45401,5 +45394,6 @@
     }
    ]
   }
- }
+ },
+ "next_discovery": "Sweep angles (competitor-gaps, freshness, asset-gaps, draft-review, publish-ready) due from 17:44Z; planner cooldown ends 17:55Z. PR #225 (mercury correction, verified) waits for the supervising session merge and its reply to the agency."
 }
