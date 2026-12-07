@@ -19062,10 +19062,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-07T14:45Z",
+  "utc": "2026-12-07T15:03Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-713 done",
-  "why": "Worked: ACQ-713 done, seven held round-3 emails rewritten (Cummings fact flagged for a page check, 403 here); guard passes all 14; stopped: no-worthwhile-work; resume: project steps 15:00Z"
+  "picked": "ACQ-714 done; PJ07, PJ08, PJ09 stepped (waiting)",
+  "why": "Worked: PJ07-PJ09 measured (second em-1210i planner open, no replies) and ACQ-714 done as review PR #223; stopped: no-worthwhile-work; resume: sweeps 17:44Z"
  },
  "last_verified_action": "ACQ-714 done 2026-12-07T15:02Z: Review PR #223 (branch claude/tour-checklist-price-increase, commit on main f5ab9a3) adds one question to the homepage #tour families' row: 'When are price inc…",
  "last_stop": {
@@ -20043,21 +20043,68 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSc8yNmDx5KxPsXAag8",
-   "utc": "2026-12-07T15:02Z",
-   "since_utc": "2026-12-07T14:57Z",
-   "productive_min": 3,
-   "deliverables": [
-    "project:PJ08 build",
-    "project:PJ07 measure",
-    "project:PJ09 build",
-    "pr:#223"
-   ]
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-07T13:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSc8yNmDx5KxPsXAag8",
+    "start_utc": "2026-12-07T14:57Z",
+    "end_utc": "2026-12-07T15:03Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: PJ07-PJ09 measured (second em-1210i planner open, no replies) and ACQ-714 done as review PR #223; stopped: no-worthwhile-work; resume: sweeps 17:44Z",
+    "done": 1,
+    "changed": 3,
+    "tasks": "ACQ-714 done; PJ07, PJ08, PJ09 stepped (waiting)",
+    "next": "no",
+    "wake_minutes": 131,
+    "next_due_utc": "2026-12-07T17:44Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.5,
+    "budget_used_hours_7d": 8.3,
+    "productive_min": 3,
+    "deliverables": [
+     "project:PJ08 build",
+     "project:PJ07 measure",
+     "project:PJ09 build",
+     "pr:#223"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "projects PJ07-PJ09 stepped at 15:00Z (Netlify 24h tags read, Gmail in:inbox 3d: no organization reply); ACQ-714 (supervisor, tour checklist question) done as PR #223, ilga.gov unreadable (503/TLS) so no notice number; monitor not due (last 13:58Z); payload Search Console read 2026-12-02T20:11Z already recorded; plan not due (cooldown to 17:55Z); sweeps competitor-gaps/freshness/asset-gaps/draft-review/publish-ready due 17:44-17:56Z; backlog fallback resting until 8 Dec 01:52Z; frontier 0 open, not due; project discovery not due; package 20261207 cut, next 8 Dec 05:00Z, no recut due (PR #223 waits for the 8 Dec cut); floor: (1) ready done, (2) 141 of 150 first contacts ready, near-Evanston p…",
+    "resume_when": "17:44Z sweeps; 17:55Z planner; 8 Dec 05:00Z package cut; 8 Dec 15:00Z PJ07/PJ08 reads; a reply, tour request or new Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 31,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 3,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbmFfeNH889n2EGXgB",
     "start_utc": "2026-12-07T14:42Z",
@@ -24217,87 +24264,12 @@
      "learn: open questions until 6 are open (0 now), then study and apply"
     ],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSbEXiH89oYhHDTjUPj",
-    "start_utc": "2026-12-05T00:26Z",
-    "end_utc": "2026-12-05T00:35Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: Gmail check clean; 6 study questions on paid channels (F924-F929), all watch; capped Google search test designed for later; stopped: no-worthwhile-work; resume: 03:00Z monitor, 05:00Z package",
-    "done": 0,
-    "changed": 3,
-    "tasks": "none (frontier F924-F929 explored, watch)",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-05T03:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 13.6,
-    "budget_used_hours_7d": 17.9,
-    "productive_min": 1,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready 0; plan cooling to 05:44Z; sweep search-presence due 05:09Z; projects none due; project discovery not due; package window opens 05:00Z; monitor due 03:00Z; the GSC payload is the 2 Dec read already recorded; I07 Gmail: 0 tour requests, 0 replies; frontier: 6 new paid-channel questions answered with reader agents (Google Ads, Meta Housing, EDDM, local news, Nextdoor, economics), all watch because ~21 free emails are unsent and there are 0 tour requests; channels/search/needs/quality: each mined in the last 24h with no new evidence",
-    "resume_when": "03:00Z monitor and ACQ-444; 05:00Z daily package cut; a new Search Console read; the operator sending the ready emails (reopens F924/F929 for a costed yes/no)",
-    "sweep_due_left": [],
-    "sessions_24h": 70,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": false
-    },
-    "backlog_discovery": {
-     "explorations": 6,
-     "avenue_classes": [
-      "frontier"
-     ],
-     "tasks_added": 0,
-     "concluded": {
-      "utc": "2026-12-05T00:35Z",
-      "run": "cse_014eaiSbEXiH89oYhHDTjUPj",
-      "explorations": 6,
-      "avenue_classes": [
-       "frontier"
-      ],
-      "tasks_added": 0,
-      "skipped": "documented lack of applicable avenues: channels (PJ08 76 orgs, research of 3-4 Dec covers every referrer class), search (no read newer than 2 Dec, mined 2 and 4 Dec), needs and quality explored 4 Dec…",
-      "rest_hours": 24
-     }
-    },
-    "frontier": {
-     "explored": [
-      "frontier-f929",
-      "frontier-f927",
-      "frontier-f925",
-      "frontier-f928",
-      "frontier-f924",
-      "frontier-f926"
-     ],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [
-     "learn: open questions until 6 are open (0 now), then study and apply"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-07T14:45Z",
+   "written_utc": "2026-12-07T15:03Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-07T15:00Z",
-     "what": "project step"
-    },
     {
      "utc": "2026-12-07T17:44Z",
      "what": "sweep angle competitor-gaps"
@@ -24317,6 +24289,10 @@
     {
      "utc": "2026-12-07T17:56Z",
      "what": "sweep angle draft-review"
+    },
+    {
+     "utc": "2026-12-07T17:56Z",
+     "what": "sweep angle publish-ready"
     }
    ]
   },
@@ -24353,7 +24329,7 @@
    "merged_utc": "2026-12-07T09:49Z",
    "merge_sha": "fb3fd3be0678dcfe2927fcfe07b9a963cd4b7dce"
   },
-  "next_discovery": "Project steps PJ07-PJ09 (reads of the 7 Dec sends) at 15:00Z, sweeps from 17:44Z, planner 17:55Z, package cut 8 Dec 05:00Z. Waiting on Joseph/supervisor: D-009 answer for ACQ-705; em-1207f fact check on the Cummings page before sending.",
+  "next_discovery": "Sweeps from 17:44Z and planner at 17:55Z; package cut 8 Dec 05:00Z (adds review PR #223, tour checklist price-increase question); PJ07/PJ08 tag reads 8 Dec 15:00Z, PJ09 when a calculator post ships or 11 Dec. Waiting on Joseph/supervisor: D-009 answer for ACQ-705; em-1207f fact check on the Cummings page before sending.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
