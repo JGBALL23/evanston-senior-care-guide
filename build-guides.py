@@ -1241,9 +1241,9 @@ GUIDES = [
         # unchanged; the description restates the page's own answer.
         "title": "Assisted Living Cost in Evanston, IL and Across Illinois",
         "h1": "What assisted living actually costs in Evanston and Illinois",
-        "desc": ("Assisted living cost in Evanston, IL: the Illinois median is " +
-                 F["al_median"] + " a month, why CareScout publishes no Evanston "
-                 "median, and the costs that come after move-in."),
+        "desc": ("Assisted living cost in Evanston, IL: Illinois median " +
+                 F["al_median"] + " a month, no separate Evanston median from "
+                 "CareScout, and the costs that come after move-in."),
         "intent": "cost research",
         "answer": ("The median cost of assisted living in Illinois is <strong>" +
                    F["al_median"] + " a month</strong>, according to the CareScout 2025 "
