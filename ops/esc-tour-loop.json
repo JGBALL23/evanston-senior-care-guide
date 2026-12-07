@@ -698,14 +698,14 @@
    "found_utc": "2026-12-05T05:13Z"
   },
   {
-   "id": "ACQ-718",
-   "task": "Verify the corrections to parent-belongings-moving-assisted-living-evanston (PR #225, commit 830eba3)",
+   "id": "ACQ-720",
+   "task": "Verify the corrections to parent-belongings-moving-assisted-living-evanston (PR #225, commit 26d790c)",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:parent-belongings-moving-assisted-living-evanston:830eba3",
+   "key": "verify-live:parent-belongings-moving-assisted-living-evanston:26d790c",
    "priority": 1,
-   "evidence": "commit 830eba3 on claude/fix-mercury-thermometer-20261207 (PR #225)",
+   "evidence": "commit 26d790c (all sentences changed since main) on claude/fix-mercury-thermometer-20261207 (PR #225)",
    "expected_tour_acquisition_value": "quality gate before the correction reaches families",
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
@@ -713,7 +713,7 @@
    "confidence": 5,
    "effort": 1,
    "status": "ready",
-   "found_utc": "2026-12-07T16:36Z"
+   "found_utc": "2026-12-07T16:41Z"
   }
  ],
  "completed": [
@@ -19189,6 +19189,59 @@
    "lesson": "A verify email produced a real correction; the agency's own reply named the right route, but the cited source must be the State's page.",
    "done_utc": "2026-12-07T16:36Z",
    "minutes": 10
+  },
+  {
+   "id": "ACQ-718",
+   "task": "Verify the corrections to parent-belongings-moving-assisted-living-evanston (PR #225, commit 830eba3)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:parent-belongings-moving-assisted-living-evanston:830eba3",
+   "priority": 1,
+   "evidence": "commit 830eba3 on claude/fix-mercury-thermometer-20261207 (PR #225)",
+   "expected_tour_acquisition_value": "quality gate before the correction reaches families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-07T16:36Z",
+   "result": "Independent reader (fresh-context agent) checked commit 830eba3 of PR #225: 8/8 quotations found; scope 0 defects; 2 corrections required: C1 comma inside a closing quotation mark where the source has a period; C2 'open all year' not in the IEPA source and wrong for SWALCO Gurnee. Recommended additions A1 broken-thermometer IDPH line, A2 fall 2026 one-day events open to all Illinois residents with pre-registration, A3 packing. Reopened; fixed together in ACQ-719.",
+   "verdicts": [
+    "Reopened"
+   ],
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/parent-belongings-moving-assisted-living-evanston.md"
+   },
+   "done_utc": "2026-12-07T16:41Z",
+   "minutes": 5
+  },
+  {
+   "id": "ACQ-719",
+   "task": "Apply reader corrections C1, C2 and additions A1-A3 to parent-belongings-moving-assisted-living-evanston on PR #225",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "fix-round:parent-belongings-moving-assisted-living-evanston:830eba3",
+   "priority": 1,
+   "evidence": "ops/reviews/live/parent-belongings-moving-assisted-living-evanston.md Reader check 2026-12-07",
+   "expected_tour_acquisition_value": "the corrected line reaches families accurate",
+   "executor": "worker (research and preparation only)",
+   "done_when": "one commit on PR #225 applies every finding; suites and quotecheck pass",
+   "impact": 3,
+   "confidence": 5,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-07T16:41Z",
+   "result": "Commit 26d790c on claude/fix-mercury-thermometer-20261207 (PR #225) applies C1 (comma outside quote), C2 ('ongoing locations', Goose Island hours from the IEPA collections page, Gurnee keeps its own schedule; 'open all year' removed), A1 (IDPH 217-782-5830 for a broken thermometer, no vacuum), A2 (fall 2026 one-day events open to all Illinois residents, pre-registration; check spring 2027), A3 (larger container with a tight fitting lid). All suites pass; quotecheck 10/10 FOUND.",
+   "deliverable": {
+    "type": "correction",
+    "ref": "26d790c"
+   },
+   "done_utc": "2026-12-07T16:41Z",
+   "minutes": 1
   }
  ],
  "blocked": [],
@@ -19199,7 +19252,7 @@
   "picked": "none",
   "why": "Worked: Gmail tour check clean (0); nothing due since the 16:08Z session; stopped: no-worthwhile-work; resume: sweeps 17:44Z"
  },
- "last_verified_action": "ACQ-717 done 2026-12-07T16:36Z: Review PR #225 against main (branch claude/fix-mercury-thermometer-20261207, commit 830eba3) replaces the SWANCC mercury-thermometer paragraph in parent-belong…",
+ "last_verified_action": "ACQ-719 done 2026-12-07T16:41Z: Commit 26d790c on claude/fix-mercury-thermometer-20261207 (PR #225) applies C1 (comma outside quote), C2 ('ongoing locations', Goose Island hours from the IEPA…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -20176,11 +20229,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSdhjNvbTcSR5NrEezN",
-   "utc": "2026-12-07T16:36Z",
+   "utc": "2026-12-07T16:41Z",
    "since_utc": "2026-12-07T16:27Z",
-   "productive_min": 10,
+   "productive_min": 16,
    "deliverables": [
-    "correction:PR #225"
+    "correction:PR #225",
+    "verification:ops/reviews/live/parent-belongings-moving-assisted-living-evanston.md",
+    "correction:26d790c"
    ]
   },
   "monitor": {
