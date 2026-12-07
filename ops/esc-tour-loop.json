@@ -19150,10 +19150,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-07T16:08Z",
+  "utc": "2026-12-07T16:12Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-705 done, ACQ-517 done, ACQ-716 done",
-  "why": "Worked: PR #224 independent-living guide in the local search's wording plus ILHousingSearch line, reader-verified; stopped: no-worthwhile-work; resume: sweep angles from 17:44Z"
+  "picked": "none",
+  "why": "Worked: Gmail tour check clean (0); nothing due since the 16:08Z session; stopped: no-worthwhile-work; resume: sweeps 17:44Z"
  },
  "last_verified_action": "ACQ-517 done 2026-12-07T16:08Z: Carried in PR #224 at ACQ-705's instruction. The line under the HACC waitlist bullet describes ILHousingSearch.org, quoting its home page and About page (both …",
  "last_stop": {
@@ -20131,14 +20131,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSdLSDeSV6DVhMu6rQ3",
-   "utc": "2026-12-07T16:12Z",
-   "since_utc": "2026-12-07T16:12Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-07T13:58Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSdLSDeSV6DVhMu6rQ3",
+    "start_utc": "2026-12-07T16:12Z",
+    "end_utc": "2026-12-07T16:12Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: Gmail tour check clean (0); nothing due since the 16:08Z session; stopped: no-worthwhile-work; resume: sweeps 17:44Z",
+    "done": 0,
+    "changed": 0,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-07T17:44Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 2.7,
+    "budget_used_hours_7d": 8.2,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready 0; monitor not due (last 13:58Z); payload Search Console read 2026-12-02T20:11Z already recorded; plan cooling to 17:55Z; sweeps competitor-gaps/freshness/asset-gaps/draft-review/publish-ready due 17:44-17:56Z; backlog fallback resting to 8 Dec 01:52Z; frontier 0 open, not due; projects and project discovery not due; package 20261207 cut, next 8 Dec 05:00Z, no recut due; Gmail tour requests 3d: 0",
+    "resume_when": "2026-12-07T17:44Z sweeps; 17:55Z planner; 8 Dec 05:00Z package cut; a tour request, reply or merge",
+    "sweep_due_left": [],
+    "sessions_24h": 34,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScnrveu55obGiT1uaw",
     "start_utc": "2026-12-07T15:57Z",
@@ -24283,71 +24332,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSanxa89bTCZgzyYeRG",
-    "start_utc": "2026-12-05T04:57Z",
-    "end_utc": "2026-12-05T06:04Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: package 5 Dec #188 cut and re-cut (10 PRs); 3 reader-verified live-guide PRs #189-191; ACQ-444 and listings blocked for supervisor. stopped: no-worthwhile-work; resume: 06:57Z draft-review sweep",
-    "done": 8,
-    "changed": 14,
-    "tasks": "ACQ-616 done, ACQ-423 done (#189), ACQ-440 done (#190), ACQ-455 done (#191), ACQ-617 done, ACQ-618 done, ACQ-619 done, ACQ-444 blocked, ACQ-622 blocked, ACQ-620 queued, ACQ-621 queued",
-    "next": "yes",
-    "wake_minutes": null,
-    "next_due_utc": "2026-12-05T07:27Z",
-    "plan_due": true,
-    "saturated": [],
-    "budget_used_hours_24h": 9.7,
-    "budget_used_hours_7d": 18.8,
-    "productive_min": 1,
-    "deliverables": [
-     "publish_pr:188",
-     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
-     "verification:ops/reviews/live/illinois-benefit-access-program.md",
-     "verification:ops/reviews/live/illinois-senior-health-insurance-program.md",
-     "pr:189",
-     "pr:190",
-     "pr:191",
-     "project:PJ05 measure"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "package cut 05:00Z (#188) and second cut 06:0xZ adding #189-#191; ready tasks ACQ-423/440/455 built, reader-checked (one reopen fixed) and opened; ACQ-444 not built: ROUTINE.md forbids naming communities and the worker may not change how Westminster Place appears (handed to supervising session); ACQ-622 listings: 0 of 10 ready, 211 needs a public contact email, New Trier Township unreadable (handed over); sweeps search-presence, search-console, publish-ready, site-health, asset-gaps all +0 with reasons; PJ05 measured (no step at 30 visitors), next 12 Dec; seven further live-page tasks moved to 7-9 Dec slots because 5 Dec's three are used and 6 Dec holds three; plan not due; fallback resting…",
-    "resume_when": "2026-12-05T06:57Z draft-review sweep (due 07:27Z less grace); 08:10Z demand-questions sweep; Joseph's merge of #188; supervising session's answer on ACQ-444 and ACQ-622",
-    "sweep_due_left": [],
-    "sessions_24h": 56,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 1,
-    "next_work": [
-     "planning: build, partnerships"
-    ],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-07T16:08Z",
+   "written_utc": "2026-12-07T16:12Z",
    "eligible_now": 0,
    "next_due": [
     {
