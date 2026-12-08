@@ -691,21 +691,6 @@
    "status": "blocked",
    "found_utc": "2026-12-07T22:27Z",
    "blocked_reason": "7 Dec 2026, cse_014eaiSbQbSd5WiF9yfb5rs2: the footer sentence cannot be re-set inside the tour checklist's own checks. Tried: (1) in-place glyph edit: the embedded Inter-Regular subset (F6) has no capital G, so 'Guide' cannot be drawn with the file's glyphs; (2) a tool that removed the 4 footer lines and laid a Chromium-set paragraph (Inter 11px/17px, same colour, left edge and last baseline; fits in 4 lines above the unchanged tour line; pdftotext diff showed only the paragraph) over the page, written by pypdf as a full rewrite: broke the raw link-annotation checks; as an incremental update: tools/test_checklist_pdf.py fails 'one /Type /Page object (not an incremental update)', 'no font was added' (8 fonts, 4 FontFile2) and 'scripts' output from e90ef77/6970ce9/fd99d55 equals the committed file'. Those are deliberate guards of the printable; loosening them is not the worker's call. Reverted; nothing committed. Options for the supervising session: (a) allow one embedded font subset and an incremental update for this PDF (re-pin those three checks with a dated comment); the tool is about 120 lines and ready to redo; or (b) rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs (new generator and new tests); or (c) leave this printable's footer as it is: it keeps the employment sentence beside its tour line, which policy section 2 requires for it, and lacks only the default line."
-  },
-  {
-   "id": "ACQ-759",
-   "task": "After the 8 Dec package merge (#231): sort out what it contained",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "after-merge:231",
-   "priority": 1,
-   "evidence": "gh api 8 Dec 2026: #231 merged 12:30:08Z; #227, #232, #233, #234 merged 12:30:10Z",
-   "expected_tour_acquisition_value": "nothing left open or stale after the merge; the two new guides reach searchers",
-   "executor": "worker (research and preparation only)",
-   "done_when": "every PR in controller/package/contains checked; open ones merged forward or listed; live state checked",
-   "status": "ready",
-   "found_utc": "2026-12-08T13:28Z"
   }
  ],
  "completed": [
@@ -20309,6 +20294,28 @@
    "lesson": "Illinois-answered administrative questions (renewals, forms, phone numbers) still have open autocomplete demand after the big topics are built.",
    "done_utc": "2026-12-08T09:43Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-759",
+   "task": "After the 8 Dec package merge (#231): sort out what it contained",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "after-merge:231",
+   "priority": 1,
+   "evidence": "gh api 8 Dec 2026: #231 merged 12:30:08Z; #227, #232, #233, #234 merged 12:30:10Z",
+   "expected_tour_acquisition_value": "nothing left open or stale after the merge; the two new guides reach searchers",
+   "executor": "worker (research and preparation only)",
+   "done_when": "every PR in controller/package/contains checked; open ones merged forward or listed; live state checked",
+   "status": "done",
+   "found_utc": "2026-12-08T13:28Z",
+   "result": "gh api 8 Dec 2026 ~13:29Z: package #231 and every PR it contained (#227, #232, #233, #234) show merged (12:30Z); none open, so nothing to merge forward and none superseded; origin/main = e81f020. Live check 13:29Z: /guides/does-medicare-pay-for-palliative-care/ and /guides/illinois-who-to-call/ answer 404; ops/live.json main still 8980e62 (7 Dec 23:30Z), no held entry. Merge is under 1 hour old and the hourly 'ESCG publish after merge' task runs at :27, so not yet a package line; the next monitor rechecks (line 1 of the next package only if still not live 2 hours into the window). Publish lane open_prs cleared; package line removed from owner_review_needed. ACQ-730 stays waiting until #227 is live.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "231"
+   },
+   "done_utc": "2026-12-08T13:29Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -20319,7 +20326,7 @@
   "picked": "none",
   "why": "Worked: rechecked due work and the inbox (0 tour requests, no new replies); stopped: no-worthwhile-work; resume: monitor 13:44Z"
  },
- "last_verified_action": "ACQ-758 done 2026-12-08T09:43Z: Added one topic under DEMAND.md ## Open on drafts (e921e63, pushed 8 Dec 2026 09:43 UTC, before the 10:45 UTC routine window): renewing a parent's Illinois Med…",
+ "last_verified_action": "ACQ-759 done 2026-12-08T13:29Z: gh api 8 Dec 2026 ~13:29Z: package #231 and every PR it contained (#227, #232, #233, #234) show merged (12:30Z); none open, so nothing to merge forward and non…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -21319,8 +21326,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbdgzRirKRWkVzgBfA",
-   "utc": "2026-12-08T13:28Z",
-   "since_utc": "2026-12-08T13:27Z"
+   "utc": "2026-12-08T13:29Z",
+   "since_utc": "2026-12-08T13:27Z",
+   "productive_min": 0,
+   "deliverables": [
+    "verification:231"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-08T13:28Z"
