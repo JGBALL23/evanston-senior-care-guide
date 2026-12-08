@@ -20040,6 +20040,28 @@
    "lesson": "A rule that lives in Airtable (procedure step 8) can only be changed by the supervising session; the worker records the change everywhere else and names the Airtable line.",
    "done_utc": "2026-12-08T00:12Z",
    "minutes": 1
+  },
+  {
+   "id": "ACQ-750",
+   "task": "Cut the daily package",
+   "workstream": "publish",
+   "lane": "publish",
+   "source": "followup",
+   "key": "package:20261208",
+   "priority": 1,
+   "evidence": "daily package rule",
+   "expected_tour_acquisition_value": "one approval a day puts finished work in front of families",
+   "executor": "worker (research and preparation only)",
+   "done_when": "controller/package and owner_review_needed rewritten; the pull request opened, updated or not needed",
+   "status": "done",
+   "found_utc": "2026-12-08T05:14Z",
+   "result": "Cut the 8 Dec package as PR #231 (claude/package-20261208 from main 8980e62, head 28b720ef): merged #227 (publish batch, palliative care guide; mergeable clean; corrections reader-verified 7 Dec) without conflicts, plus one rebuild commit (built files only: the new page takes main's #230 footer). Build clean (85 URLs, git status empty); test.js 773/773, check-guides.js 6327/0, test_paying_nav 380/380, all 6 tools/test_*.mjs and 5 *.py pass, direct_inquiry_consistency 29/29; check-mobile-nav.py not run here (websockets missing); quotecheck 18/21 found, 3 in collapsed Medicare.gov sections found by the reader. #214 (7 Dec package) was merged 7 Dec 09:49Z. controller/package and owner_review_needed line 1 rewritten; lines A, ONLY YOU and FOR THE OPERATOR kept; publish open_prs = [231].",
+   "deliverable": {
+    "type": "publish_pr",
+    "ref": "#231"
+   },
+   "done_utc": "2026-12-08T05:14Z",
+   "minutes": 0
   }
  ],
  "blocked": [],
@@ -20050,7 +20072,7 @@
   "picked": "none",
   "why": "Worked: inspected Gmail (0 tour requests in 3 days); stopped: no-worthwhile-work; resume: 05:00Z package cut and search-presence sweep"
  },
- "last_verified_action": "ACQ-749 done 2026-12-08T00:12Z: Rule written down where reply handling lives: ops/operator/send-pass.txt (new paragraph 'REPLY TEXTS ARE FILES, NEVER GMAIL DRAFTS' after OLD CONNECTOR DRAFTS)…",
+ "last_verified_action": "ACQ-750 done 2026-12-08T05:14Z: Cut the 8 Dec package as PR #231 (claude/package-20261208 from main 8980e62, head 28b720ef): merged #227 (publish batch, palliative care guide; mergeable clean…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -20085,7 +20107,7 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 7 Dec: nothing for you to do. The supervising session reviewed #214 (all 16 suites on the exact tree; every new quotation and paraphrased figure read on its source page; tour form, consent and privacy text untouched) and merged it at 09:49 UTC (main fb3fd3be). The hourly publish task takes it from here and tells you once: live, or not live and why. It holds #218 (new guide: an elderly parent who keeps getting scammed, where to report in Illinois), #210, #211, #212, #213 (five tour questions families suggested, on the home page), #215, #216 and #217.",
+  "PACKAGE 8 Dec (one merge, 2 minutes): merge #231. It holds #227, one new guide: Does Medicare Pay for Palliative Care? (Google suggests 10 palliative-care Medicare searches; packet verified by an independent reader on 7 Dec), plus a related-guide link from the hospice and home health guides. Every suite passes on the exact tree; tour form, consent and privacy text untouched. After the merge nothing else is needed: the hourly publish task takes it live and tells you once.",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec).",
   "FOR THE OPERATOR (nothing for you to do). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (ACQ-379): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link, then open the sent copy and confirm no google.com/url. FACEBOOK: for each group post, note the member count the group shows on its About tab that day (a number only) next to the post's tag (ACQ-518). DONE 6 Dec by the supervising session: Search Console indexing requested for the Evanston list page, the stair-lift guide and /assisted-living-evanston/ (the day's quota then ran out; the reverse mortgage guide and the retitled guides follow from 7 Dec); sitemap resubmitted (83 pages read); 2-1-1 Metro Chicago listing application submitted (ls-1205a; they review it); ACQ-444 built and live (#199). LISTINGS: New Trier Township's Resource Directory read in a browser on 6 Dec: it lists the Township's funded nonprofit agency partners and has no add-a-listing form: not applicable. DRAFTS GATE (ACQ-525): not synced, decided 6 Dec: the daily drafts routine stays as the owner left it; guides that cite statutes, City pages or an organisation's own page are built as review pull requests against main, where the gate has those hosts. TOUR PATH: the marked end-to-end test announced for 6 Dec 21:10Z was NOT run. The test plan (INQUIRY-E2E-TEST-PLAN.md) and the inspection rota both say each test needs the owner's own yes; he was asked once in the supervising chat on 6 Dec and is not asked again. Until he says yes, the weekly inspection keeps checking everything short of a submission. If a test is run later, its notification (name TEST DO-NOT-CONTACT) is a test, NOT a tour request: do not count it in I07, the monitor or the proof numbers."
@@ -21036,8 +21058,12 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSeV1grdaCxS7XYTG3q",
-   "utc": "2026-12-08T05:11Z",
-   "since_utc": "2026-12-08T05:11Z"
+   "utc": "2026-12-08T05:14Z",
+   "since_utc": "2026-12-08T05:11Z",
+   "productive_min": 0,
+   "deliverables": [
+    "publish_pr:#231"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-08T01:44Z"
@@ -25288,19 +25314,12 @@
   },
   "procedure": "v4.3.3 with the daily package and the independent reader (25 Nov 2026 15:29Z: a reviewer agent inside the session checks what the session wrote, so a check no longer waits for another session; work that still needs another session is started by Make at once, except before the day's package cut and when the day's Make operations are used; Search Console data arrives from Make in the start message once Joseph has signed in)",
   "package": {
-   "pr": 214,
-   "branch": "claude/package-20261207",
-   "head": "8cbf03b8",
-   "cut_utc": "2026-12-07T08:47Z",
+   "pr": 231,
+   "branch": "claude/package-20261208",
+   "head": "28b720ef",
+   "cut_utc": "2026-12-08T05:14Z",
    "contains": [
-    218,
-    210,
-    211,
-    212,
-    213,
-    215,
-    216,
-    217
+    227
    ],
    "batch": 227,
    "accuracy": null,
@@ -25312,12 +25331,10 @@
    "owner_actions": [],
    "after_merge": "After the merge nothing else is needed. The merged commit is published automatically by the Claude task \"ESCG publish after merge\" (it looks every hour from 06:27 to 23:27 Chicago time): it checks that the commit is your merge, rebuilds the site, runs every test suite, publishes through Netlify as before, compares every changed page with what you merged, and sends you one notification: live, or not live and why.",
    "previous": {
-    "pr": 209,
-    "merged_utc": "2026-12-06T13:09Z",
-    "merge_sha": "593fb3c9908eeb0106954c7bfd0fade0d5aa1df7"
-   },
-   "merged_utc": "2026-12-07T09:49Z",
-   "merge_sha": "fb3fd3be0678dcfe2927fcfe07b9a963cd4b7dce"
+    "pr": 214,
+    "merged_utc": "2026-12-07T09:49Z",
+    "merge_sha": "fb3fd3be0678dcfe2927fcfe07b9a963cd4b7dce"
+   }
   },
   "next_discovery": "Next: 05:00Z daily package cut (PR #227 publish batch, clean) with the search-presence sweep, then planner cooldown end 05:27Z and the draft-review, asset-gaps and publish-ready sweeps. Backlog discovery rests 96 hours after three empty avenues on 8 Dec. Waiting on Joseph: decision A (fallback phone number).",
   "addenda": [
@@ -25424,7 +25441,7 @@
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
     "open_prs": [
-     227
+     231
     ],
     "owner_open": 1,
     "cooldown_until_utc": "2026-12-08T05:27Z",
