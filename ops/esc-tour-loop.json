@@ -691,6 +691,21 @@
    "status": "blocked",
    "found_utc": "2026-12-07T22:27Z",
    "blocked_reason": "7 Dec 2026, cse_014eaiSbQbSd5WiF9yfb5rs2: the footer sentence cannot be re-set inside the tour checklist's own checks. Tried: (1) in-place glyph edit: the embedded Inter-Regular subset (F6) has no capital G, so 'Guide' cannot be drawn with the file's glyphs; (2) a tool that removed the 4 footer lines and laid a Chromium-set paragraph (Inter 11px/17px, same colour, left edge and last baseline; fits in 4 lines above the unchanged tour line; pdftotext diff showed only the paragraph) over the page, written by pypdf as a full rewrite: broke the raw link-annotation checks; as an incremental update: tools/test_checklist_pdf.py fails 'one /Type /Page object (not an incremental update)', 'no font was added' (8 fonts, 4 FontFile2) and 'scripts' output from e90ef77/6970ce9/fd99d55 equals the committed file'. Those are deliberate guards of the printable; loosening them is not the worker's call. Reverted; nothing committed. Options for the supervising session: (a) allow one embedded font subset and an incremental update for this PDF (re-pin those three checks with a dated comment); the tool is about 120 lines and ready to redo; or (b) rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs (new generator and new tests); or (c) leave this printable's footer as it is: it keeps the employment sentence beside its tour line, which policy section 2 requires for it, and lacks only the default line."
+  },
+  {
+   "id": "ACQ-759",
+   "task": "After the 8 Dec package merge (#231): sort out what it contained",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "after-merge:231",
+   "priority": 1,
+   "evidence": "gh api 8 Dec 2026: #231 merged 12:30:08Z; #227, #232, #233, #234 merged 12:30:10Z",
+   "expected_tour_acquisition_value": "nothing left open or stale after the merge; the two new guides reach searchers",
+   "executor": "worker (research and preparation only)",
+   "done_when": "every PR in controller/package/contains checked; open ones merged forward or listed; live state checked",
+   "status": "ready",
+   "found_utc": "2026-12-08T13:28Z"
   }
  ],
  "completed": [
@@ -20339,7 +20354,6 @@
   "confirmation": "Claude Scheduled Tasks screenshot: ESCG Tour Acquisition Loop active, Pull request: Commits pushed on matching repository. Previous setup screenshot: head branch automation/esc-tour-loop."
  },
  "owner_review_needed": [
-  "PACKAGE 8 Dec (one merge, 3 minutes): merge #231. It holds #227, two new guides: Does Medicare Pay for Palliative Care? (Google suggests 10 palliative-care Medicare searches) and Who to Call in Illinois When an Older Parent Needs Help (the statewide helpline, abuse, complaint and home care lines that 54 public offices near Evanston do not list together); and three small live-page fixes added at 06:02Z: the tour checklist and Evanston who-to-call link on the hospital discharge guide (#232), the read date of the $6,219 cost figure on /assisted-living-evanston/ (#233), and home-repair help and HelpLine language assistance on the Evanston who-to-call guide (#234). Each was checked by an independent reader. One test list was extended in #232. Every suite passes on the exact tree. Tour form, consent and privacy text are untouched, and no new text names Westminster Place. After the merge nothing else is needed: the hourly publish task takes it live and tells you once.",
   "A. (847) 570-3422 is printed as Westminster Place's general line in the privacy notice and as the home page's fallback number, but on 4 Dec Presbyterian Living's own Ten Twenty Grove page prints it as that community's number, and Westminster Place's contact page lists only 847-492-2800 (Concierge) and the three sales lines (ops/research/phone-numbers-2026-12-01.md, addendum 4 Dec). Yes, use 847-492-2800 = a review PR changes app.js's fallback, the privacy line and their tests; another number = say which. 1 minute. Tried: every Westminster Place and Ten Twenty Grove page; stopped by: how Westminster Place is presented is yours.",
   "ONLY YOU: When you have time: the Evanston Now essay (the draft is in your Claude chat; submit through their contact form by about 10 Dec).",
   "FOR THE OPERATOR (nothing for you to do). EMAIL: every Gmail draft made by a Claude session stores its links as google.com/url redirects (ACQ-379): send none of the saved drafts; compose each in Gmail's own window from the guide's own address with the plain link, then open the sent copy and confirm no google.com/url. FACEBOOK: for each group post, note the member count the group shows on its About tab that day (a number only) next to the post's tag (ACQ-518). DONE 6 Dec by the supervising session: Search Console indexing requested for the Evanston list page, the stair-lift guide and /assisted-living-evanston/ (the day's quota then ran out; the reverse mortgage guide and the retitled guides follow from 7 Dec); sitemap resubmitted (83 pages read); 2-1-1 Metro Chicago listing application submitted (ls-1205a; they review it); ACQ-444 built and live (#199). LISTINGS: New Trier Township's Resource Directory read in a browser on 6 Dec: it lists the Township's funded nonprofit agency partners and has no add-a-listing form: not applicable. DRAFTS GATE (ACQ-525): not synced, decided 6 Dec: the daily drafts routine stays as the owner left it; guides that cite statutes, City pages or an organisation's own page are built as review pull requests against main, where the gate has those hosts. TOUR PATH: the marked end-to-end test announced for 6 Dec 21:10Z was NOT run. The test plan (INQUIRY-E2E-TEST-PLAN.md) and the inspection rota both say each test needs the owner's own yes; he was asked once in the supervising chat on 6 Dec and is not asked again. Until he says yes, the weekly inspection keeps checking everything short of a submission. If a test is run later, its notification (name TEST DO-NOT-CONTACT) is a test, NOT a tour request: do not count it in I07, the monitor or the proof numbers."
@@ -21305,11 +21319,11 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSbdgzRirKRWkVzgBfA",
-   "utc": "2026-12-08T13:27Z",
+   "utc": "2026-12-08T13:28Z",
    "since_utc": "2026-12-08T13:27Z"
   },
   "monitor": {
-   "last_utc": "2026-12-08T01:44Z"
+   "last_utc": "2026-12-08T13:28Z"
   },
   "sessions": [
    {
@@ -25567,7 +25581,8 @@
     "pr": 214,
     "merged_utc": "2026-12-07T09:49Z",
     "merge_sha": "fb3fd3be0678dcfe2927fcfe07b9a963cd4b7dce"
-   }
+   },
+   "merged_utc": "2026-12-08T12:30Z"
   },
   "next_discovery": "Monitor 13:44Z; ACQ-043/213/603/730 and a project step at 15:00Z; build and publish lanes plannable 17:19Z; 9 Dec 05:00Z package cut. Waiting on Joseph only for package #231 and decision A.",
   "addenda": [
@@ -25673,10 +25688,8 @@
     "outcome": "guides live on the site sooner",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 12,
-    "open_prs": [
-     231
-    ],
-    "owner_open": 1,
+    "open_prs": [],
+    "owner_open": 0,
     "cooldown_until_utc": "2026-12-08T17:19Z",
     "last_planned_utc": "2026-12-08T05:19Z",
     "last_plan_result": "8 Dec 2026: the one qualifying page (illinois-who-to-call) is taken by ACQ-751 from the publish-ready sweep; palliative already in #227; nothing else qualifies.",
@@ -25776,6 +25789,24 @@
    }
   ],
   "outcomes": [
+   {
+    "to": "2026-12-08",
+    "days": 7,
+    "days_with_rows": 7,
+    "qualified_visitors": 4,
+    "by_source": {
+     "facebook": 0,
+     "referral": 1,
+     "search": 2,
+     "other": 1
+    },
+    "inquiries": 0,
+    "tour_form_views": 0,
+    "org_replies_total": 4,
+    "placements_live_total": 0,
+    "tours_confirmed": "unverified",
+    "recorded_utc": "2026-12-08T13:28Z"
+   },
    {
     "to": "2026-12-07",
     "days": 7,
