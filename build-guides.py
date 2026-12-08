@@ -8761,6 +8761,7 @@ GUIDES = [
     },
     {
         "slug": "hospital-discharge-not-safe-to-go-home",
+        "after_section": {"Where this fits with the rest of this site": TOUR_CHECKLIST},
         "bridge": ("Getting through the discharge itself is a different question "
                    "from knowing which level of care your parent needs once "
                    "they leave the hospital."),
@@ -8996,6 +8997,10 @@ GUIDES = [
                 "assessment</a> on this site walks through that question. It asks "
                 "for no name, no email and no phone number, and your answers never "
                 "leave your device.</p>",
+                "<p>For the public offices in Evanston a family can call during "
+                "discharge week, see "
+                '<a href="/guides/evanston-who-to-call/">who to call in Evanston '
+                "when an older parent needs help</a>.</p>",
             ]),
         ],
     },
