@@ -652,24 +652,6 @@
    "status": "blocked",
    "found_utc": "2026-12-07T22:27Z",
    "blocked_reason": "7 Dec 2026, cse_014eaiSbQbSd5WiF9yfb5rs2: the footer sentence cannot be re-set inside the tour checklist's own checks. Tried: (1) in-place glyph edit: the embedded Inter-Regular subset (F6) has no capital G, so 'Guide' cannot be drawn with the file's glyphs; (2) a tool that removed the 4 footer lines and laid a Chromium-set paragraph (Inter 11px/17px, same colour, left edge and last baseline; fits in 4 lines above the unchanged tour line; pdftotext diff showed only the paragraph) over the page, written by pypdf as a full rewrite: broke the raw link-annotation checks; as an incremental update: tools/test_checklist_pdf.py fails 'one /Type /Page object (not an incremental update)', 'no font was added' (8 fonts, 4 FontFile2) and 'scripts' output from e90ef77/6970ce9/fd99d55 equals the committed file'. Those are deliberate guards of the printable; loosening them is not the worker's call. Reverted; nothing committed. Options for the supervising session: (a) allow one embedded font subset and an incremental update for this PDF (re-pin those three checks with a dated comment); the tool is about 120 lines and ready to redo; or (b) rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs (new generator and new tests); or (c) leave this printable's footer as it is: it keeps the employment sentence beside its tour line, which policy section 2 requires for it, and lacks only the default line."
-  },
-  {
-   "id": "ACQ-771",
-   "task": "Verify every sentence commits 60d8860 and 0387b91 (PR #238, claude/accuracy-20261208) changed in illinois-nursing-home-responsible-party against its sources, by an independent reader.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:illinois-nursing-home-responsible-party:0387b91",
-   "priority": 1,
-   "evidence": "PR #238 commits 60d8860, 0387b91, 8 Dec 2026",
-   "expected_tour_acquisition_value": "quality gate before the corrections reach families",
-   "impact": 3,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read against its source; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-08T17:55Z"
   }
  ],
  "completed": [
@@ -20627,6 +20609,31 @@
    },
    "done_utc": "2026-12-08T17:55Z",
    "minutes": 2
+  },
+  {
+   "id": "ACQ-771",
+   "task": "Verify every sentence commits 60d8860 and 0387b91 (PR #238, claude/accuracy-20261208) changed in illinois-nursing-home-responsible-party against its sources, by an independent reader.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:illinois-nursing-home-responsible-party:0387b91",
+   "priority": 1,
+   "evidence": "PR #238 commits 60d8860, 0387b91, 8 Dec 2026",
+   "expected_tour_acquisition_value": "quality gate before the corrections reach families",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-08T17:55Z",
+   "result": "Second fresh reader checked every sentence 60d8860 and 0387b91 changed (git diff 9b57c3e..0387b91) against QSO-25-14-NH, IDoA brochure IL-402-1444 (9/25) and Medicare 12217, read 8 Dec 2026: quotecheck 19/19 FOUND, 0 scope defects, nothing reopened. Corrections verified; PR #238 head 0387b91 is fully verified for the 9 Dec package.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/illinois-nursing-home-responsible-party.md"
+   },
+   "done_utc": "2026-12-08T17:56Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -20637,7 +20644,7 @@
   "picked": "ACQ-730 done, ACQ-760 done",
   "why": "Worked: palliative guide additions (ACQ-730) in review PR #235, verified by a reader agent; stopped: no-worthwhile-work; resume: 15:00Z due rechecks and project step"
  },
- "last_verified_action": "ACQ-770 done 2026-12-08T17:55Z: Fresh reader verified C2, R1, R2 of 60d8860 and reopened C1: its second half said no source covers non-certified homes, but the IDoA brochure states its guaran…",
+ "last_verified_action": "ACQ-771 done 2026-12-08T17:56Z: Second fresh reader checked every sentence 60d8860 and 0387b91 changed (git diff 9b57c3e..0387b91) against QSO-25-14-NH, IDoA brochure IL-402-1444 (9/25) and M…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -21637,9 +21644,9 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSei4FvHkWderEiyNbG",
-   "utc": "2026-12-08T17:55Z",
+   "utc": "2026-12-08T17:56Z",
    "since_utc": "2026-12-08T17:27Z",
-   "productive_min": 15,
+   "productive_min": 17,
    "deliverables": [
     "email_draft:ops/proposals/verify-named-orgs-batch2-2026-12.md, verify-named-orgs-2026-12.md, resource-page-offices-2026…",
     "pr:#236",
@@ -21655,6 +21662,7 @@
     "correction:#238 9b57c3e",
     "correction:#238 60d8860",
     "verification:ops/reviews/live/illinois-assisted-living-rate-increase.md",
+    "verification:ops/reviews/live/illinois-nursing-home-responsible-party.md",
     "verification:ops/reviews/live/illinois-nursing-home-responsible-party.md"
    ]
   },
