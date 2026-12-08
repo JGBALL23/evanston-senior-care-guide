@@ -652,6 +652,42 @@
    "status": "blocked",
    "found_utc": "2026-12-07T22:27Z",
    "blocked_reason": "7 Dec 2026, cse_014eaiSbQbSd5WiF9yfb5rs2: the footer sentence cannot be re-set inside the tour checklist's own checks. Tried: (1) in-place glyph edit: the embedded Inter-Regular subset (F6) has no capital G, so 'Guide' cannot be drawn with the file's glyphs; (2) a tool that removed the 4 footer lines and laid a Chromium-set paragraph (Inter 11px/17px, same colour, left edge and last baseline; fits in 4 lines above the unchanged tour line; pdftotext diff showed only the paragraph) over the page, written by pypdf as a full rewrite: broke the raw link-annotation checks; as an incremental update: tools/test_checklist_pdf.py fails 'one /Type /Page object (not an incremental update)', 'no font was added' (8 fonts, 4 FontFile2) and 'scripts' output from e90ef77/6970ce9/fd99d55 equals the committed file'. Those are deliberate guards of the printable; loosening them is not the worker's call. Reverted; nothing committed. Options for the supervising session: (a) allow one embedded font subset and an incremental update for this PDF (re-pin those three checks with a dated comment); the tool is about 120 lines and ready to redo; or (b) rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs (new generator and new tests); or (c) leave this printable's footer as it is: it keeps the employment sentence beside its tour line, which policy section 2 requires for it, and lacks only the default line."
+  },
+  {
+   "id": "ACQ-776",
+   "task": "PROGRESS CENTER ASKED FOR ITS NUMBER ON THE PAGE. Its reply of 8 Dec to the verify email em-1209vaf says its information is correct and that its phone number, 708-209-1500, can be added. The number is on its own home page (read 8 Dec 21:05Z: main office, Forest Park). tools/test_who_to_call_pdf.py requires every number on the guide page to be on the printable sheet, so do both together: add the number to the Progress Center paragraph of /guides/evanston-who-to-call/ (an own-service sentence: its own number only), and add Progress Center with that number to the sheet (tools/who_to_call_sheet.mjs) if the sheet still fits on one page. If it does not fit, say so in the result and propose what gives way, without removing a line on your own. Rebuild the PDF and run the suites. The supervising session told the office on 8 Dec that the page and the sheet will show the number within the week, so this goes in the next package.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "supervisor",
+   "key": "progress-center-number-2026-12-08",
+   "priority": 1,
+   "evidence": "8 Dec 2026 18:39Z: reply from the organisation's general address to em-1209vaf. 8 Dec 21:08Z: adding the number to the page alone fails 'every number on the guide page is on the sheet' (pull request 240, first commit).",
+   "expected_tour_acquisition_value": "An office that answered within four hours and thanked us for including it gets what it offered; a partner whose own number is on the page and the sheet has a reason to hand the sheet to the families it serves in suburban Cook County.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker",
+   "done_when": "The live who-to-call page and the printable sheet both show 708-209-1500 for Progress Center, the who-to-call PDF test passes, and the change is in a package.",
+   "status": "ready",
+   "found_utc": "2026-12-08T21:11Z"
+  },
+  {
+   "id": "ACQ-777",
+   "task": "US SPELLING ON EVERY LIVE PAGE. The guides are written for Illinois families, but several pages use British spellings outside quotations (seen 8 Dec: 'centre' and 'centres' in the memory evaluation guide, 'counselling' in the who-to-call guide, 'organisations' in the PACE guide, 'counsellor' in the reverse mortgage guide). Change them to US spelling in body text, titles, descriptions, cards and printables on every page. Leave quotations and proper names exactly as the source prints them. Run the quotation checker and the suites. Then add one check to check-guides.js that fails on the commonest British forms outside quotations (centre, organis-, counsell-, ageing, programme, colour, favour, neighbour) so they do not return, and say in the pull request that a check was added. Emails and posts still to be sent get the same pass (the nine rewrites of key rewrite-held-2026-12-08 included). One pull request for the site.",
+   "workstream": "partnerships",
+   "lane": "partnerships",
+   "source": "supervisor",
+   "key": "us-spelling-2026-12-08",
+   "priority": 2,
+   "evidence": "8 Dec 2026: built pages of main e81f020 read during the same-day corrections (pull request 240).",
+   "expected_tour_acquisition_value": "A page that reads as written somewhere else costs trust with the families and the Illinois offices we ask to share it; five offices read our lines closely this week and answered, and one asked for a wording change the same day.",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker",
+   "done_when": "No British spelling outside quotations on any live page or printable, the new check is in check-guides.js and passes, and the change is in a package.",
+   "status": "ready",
+   "found_utc": "2026-12-08T21:11Z"
   }
  ],
  "completed": [
