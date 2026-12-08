@@ -20354,10 +20354,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-08T13:29Z",
+  "utc": "2026-12-08T13:51Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-759 done",
-  "why": "Worked: monitor (site ok, 0 genuine visitors, 0 tour requests, no new replies) and after-merge check of package #231 (merged 12:30Z, not live yet at 13:29Z); stopped: no-worthwhile-work; resume: 15:00Z due tasks"
+  "picked": "ACQ-730 done, ACQ-760 done",
+  "why": "Worked: palliative guide additions (ACQ-730) in review PR #235, verified by a reader agent; stopped: no-worthwhile-work; resume: 15:00Z due rechecks and project step"
  },
  "last_verified_action": "ACQ-760 done 2026-12-08T13:51Z: Reader agent in this session checked the 3 changed sentences of commit 3db1ecb (PR #235) against medicare.gov home-health-services (Costs) and chronic-care-man…",
  "last_stop": {
@@ -21358,19 +21358,66 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSaicNzPunQm39vawm9",
-   "utc": "2026-12-08T13:51Z",
-   "since_utc": "2026-12-08T13:42Z",
-   "deliverables": [
-    "pr:#235",
-    "verification:ops/reviews/does-medicare-pay-for-palliative-care.md"
-   ],
-   "productive_min": 2
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-08T13:28Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSaicNzPunQm39vawm9",
+    "start_utc": "2026-12-08T13:42Z",
+    "end_utc": "2026-12-08T13:51Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: palliative guide additions (ACQ-730) in review PR #235, verified by a reader agent; stopped: no-worthwhile-work; resume: 15:00Z due rechecks and project step",
+    "done": 2,
+    "changed": 4,
+    "tasks": "ACQ-730 done, ACQ-760 done",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-08T15:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.4,
+    "budget_used_hours_7d": 8.8,
+    "productive_min": 2,
+    "deliverables": [
+     "pr:#235",
+     "verification:ops/reviews/does-medicare-pay-for-palliative-care.md"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "work_now false at start; live.json showed package #231 (with #227) live 13:30Z, so ACQ-730 was unblocked and done as PR #235 with reader verify ACQ-760; monitor not due (13:28Z); Make GSC read of 2 Dec 20:11Z already recorded; plan and sweeps not due; frontier 0 open, not due; projects and project discovery none due (next 15:00Z); fallback resting until 12 Dec 01:46Z; package cut done today, window closed, #235 goes into 9 Dec cut; inspect rota and partner pool covered by the 10:27Z and 13:27Z sessions",
+    "resume_when": "15:00Z: ACQ-043, ACQ-213, ACQ-603 rechecks and a project step fall due",
+    "sweep_due_left": [],
+    "sessions_24h": 34,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSbdgzRirKRWkVzgBfA",
     "start_utc": "2026-12-08T13:27Z",
@@ -25521,60 +25568,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSfD61StVmuzvgmEiS3",
-    "start_utc": "2026-12-05T23:57Z",
-    "end_utc": "2026-12-05T23:58Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: sweep channel-yield +0 (Facebook stocked through 16 Dec; 2 shipped post texts corrected); stopped: no-worthwhile-work; resume: backlog discovery 00:35Z",
-    "done": 0,
-    "changed": 1,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-06T00:35Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.5,
-    "budget_used_hours_7d": 11.6,
-    "productive_min": 1,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "sweep channel-yield done (+0, verdict: channel stocked, operator posting stalled 4-5 Dec, already flagged F830); no ready tasks; no project steps due; frontier next empty (987 explored, 12 in 24h); project discovery not due (3 lenses 5 Dec); backlog discovery resting until 00:35Z; GSC read 2 Dec already recorded; monitor next 02:58Z; package cut done today, next 05:00Z; partner stock 43 ready emails (target 30); listings ACQ-622 waiting on data; 40+ queued tasks waiting on dates from 6 Dec 06:00Z",
-    "resume_when": "backlog discovery due 2026-12-06T00:35Z; monitor 02:58Z; package cut 05:00Z; ACQ-424/494/498 at 06:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 31,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-08T13:29Z",
+   "written_utc": "2026-12-08T13:51Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -25591,15 +25588,15 @@
     },
     {
      "utc": "2026-12-08T15:00Z",
-     "what": "ACQ-730"
-    },
-    {
-     "utc": "2026-12-08T15:00Z",
      "what": "project step"
     },
     {
      "utc": "2026-12-08T17:14Z",
      "what": "sweep angle publish-ready"
+    },
+    {
+     "utc": "2026-12-08T17:19Z",
+     "what": "planner cooldown ends"
     }
    ]
   },
@@ -25631,7 +25628,7 @@
    },
    "merged_utc": "2026-12-08T12:30Z"
   },
-  "next_discovery": "Next due 15:00Z: ACQ-043, ACQ-213, ACQ-603 rechecks, a project step; ACQ-730 (palliative guide additions) once #231/#227 is live. Nothing waits on Joseph beyond decision A, the Evanston Now essay and the operator line.",
+  "next_discovery": "Next due 15:00Z: ACQ-043, ACQ-213, ACQ-603 rechecks and a project step; package cut 9 Dec 05:00Z takes PR #235 (palliative guide additions, reader-verified). Nothing waits on Joseph beyond decision A, the Evanston Now essay and the operator line.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
