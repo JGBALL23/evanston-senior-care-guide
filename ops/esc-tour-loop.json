@@ -20838,10 +20838,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-08T21:10Z",
+  "utc": "2026-12-08T21:31Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-774 done, ACQ-775 done",
-  "why": "Worked: Mesulam Institute reply (verify em-1209vag) turned into PR #241 (current name beside the state's listing), reader-verified; 0 tour requests; stopped: no-worthwhile-work; resume: monitor 9 Dec 01:28Z"
+  "picked": "ACQ-776 done, ACQ-778 done, ACQ-777 done, ACQ-779 done",
+  "why": "Worked: Progress Center number on who-to-call page and sheet (PR 242) and US spelling on every live page with a guard check (PR 243), both reader-verified; stopped: no-worthwhile-work; resume: monitor 9 Dec 01:28Z, package cut 05:00Z"
  },
  "last_verified_action": "ACQ-779 done 2026-12-08T21:31Z: PR 243 verified by two independent reader agents. 84f54ae: 267 changed blocks are spelling only; 1,002 quotations identical; no link changed; quotecheck on 59 …",
  "last_stop": {
@@ -21842,21 +21842,68 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSezp5Z5paq5QsJBRPq",
-   "utc": "2026-12-08T21:31Z",
-   "since_utc": "2026-12-08T21:12Z",
-   "deliverables": [
-    "verification:PR 242 dbc8cfe",
-    "pr:PR 242",
-    "pr:PR 243",
-    "verification:PR 243 18f3ef0"
-   ],
-   "productive_min": 8
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-08T13:28Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSezp5Z5paq5QsJBRPq",
+    "start_utc": "2026-12-08T21:12Z",
+    "end_utc": "2026-12-08T21:31Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: Progress Center number on who-to-call page and sheet (PR 242) and US spelling on every live page with a guard check (PR 243), both reader-verified; stopped: no-worthwhile-work; resume: monitor 9 Dec 01:28Z, package cut 05:00Z",
+    "done": 4,
+    "changed": 7,
+    "tasks": "ACQ-776 done, ACQ-778 done, ACQ-777 done, ACQ-779 done",
+    "next": "no",
+    "wake_minutes": 207,
+    "next_due_utc": "2026-12-09T01:28Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.6,
+    "budget_used_hours_7d": 9.0,
+    "productive_min": 8,
+    "deliverables": [
+     "verification:PR 242 dbc8cfe",
+     "pr:PR 242",
+     "pr:PR 243",
+     "verification:PR 243 18f3ef0"
+    ],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "Ready: ACQ-776, ACQ-777 worked; readers ACQ-778, ACQ-779 done in-session. Monitor not due (next 01:28Z); Search Console read of 2 Dec already recorded. Plan cooling until 9 Dec 05:43Z; sweep none due (search-console 05:22Z, asset-gaps and draft-review 05:43Z). Backlog fallback resting until 12 Dec 01:46Z after the 8 Dec empty conclusion. Frontier not due (0 open). Projects none due; project discovery not due. Package cut done for 8 Dec; next window 9 Dec 05:00Z. Daily floor: partner texts ready 169 (>=150); local improvement PR 242; study block not run by this session (none due in status).",
+    "resume_when": "monitor due 2026-12-09T01:28Z; daily package cut 2026-12-09T05:00Z (PRs 242 and 243 go in; built-file conflict between them resolves by rebuild)",
+    "sweep_due_left": [],
+    "sessions_24h": 27,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiScTGDVNpFrnw1gfrSu",
     "start_utc": "2026-12-08T20:57Z",
@@ -26000,60 +26047,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiScrQzLFw1Qc5zxag9L",
-    "start_utc": "2026-12-06T06:12Z",
-    "end_utc": "2026-12-06T06:13Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: pre-checked drafts c9c03e4 vs main 396d0e0 (2 draft pages, both in batch #195 inside package #199, packets verified), no new GSC read; stopped: no-worthwhile-work; resume: sweeps 06:57Z",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none (0 ready)",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-06T06:57Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.1,
-    "budget_used_hours_7d": 11.0,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Started 9 min after cse_014eaiSd29tRrEZAdBSZuA2E closed. work_now false. Make GSC read 2 Dec 20:11Z already recorded (skipped). Monitor not due (02:30Z; next 14:30Z). INSPECT rota current (6 Dec sends and I07 inspected by earlier session; I01/I04/I05/I06/I08/I09 within interval). Pre-check for sweeps draft-review/publish-ready/asset-gaps (due 06:57Z, not run inside their window): drafts head c9c03e4 unchanged since 5 Dec 21:47Z; drafts-only slugs home-modifications-stair-lift-ramp-illinois and licensed-assisted-living-evanston-idph-list both have verified packets and are in publish batch #195 (head f0ffbd7, contains c9c03e4 wording, mergeable clean) inside package #199; DEMAND Open 1 topic …",
-    "resume_when": "2026-12-06T06:57Z sweeps draft-review, publish-ready, asset-gaps; 06:59Z planner cooldown ends; or Joseph's merge of #199",
-    "sweep_due_left": [],
-    "sessions_24h": 31,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-08T21:10Z",
+   "written_utc": "2026-12-08T21:31Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -26110,7 +26107,7 @@
    },
    "merged_utc": "2026-12-08T12:30Z"
   },
-  "next_discovery": "Monitor due 9 Dec 01:28Z, package cut 05:00Z (include PR #239 and PR #241, both reader-verified: Progress CIL phone; Mesulam Institute name on the dementia-evaluation guide), sweeps from 05:22Z. Operator: reply texts for Progress CIL and the Mesulam Institute in ops/proposals (send the after-live versions once #239 and #241 are live). Waiting on Joseph: decision A (fallback phone number) and the Evanston Now essay.",
+  "next_discovery": "Monitor due 9 Dec 01:28Z, package cut 05:00Z. DUPLICATE: #239 and #242 make the same Progress Center change (page sentence and sheet row for 708-209-1500); the package takes ONE: #242 (cut from main 3b5f473 after #240, its sheet row cites the FAQ for 'free' and 'any age', reader-verified twice), and #239 stays out as duplicated by #242 (never merge both: they conflict in the sheet and the guide). Also include #241 (Mesulam name) and #243 (US spelling on every live page plus a check-guides.js guard; tests changed: one re-pin, one new check). #242 with #243 conflicts only in built files: rebuild. Operator: reply texts for Progress CIL and the Mesulam Institute in ops/proposals (send the after-live versions once the chosen PR and #241 are live). Waiting on Joseph: decision A (fallback phone number) and the Evanston Now essay.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
