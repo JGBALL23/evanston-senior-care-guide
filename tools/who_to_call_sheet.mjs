@@ -59,6 +59,8 @@ const SRC = {
          "https://ilaging.illinois.gov/programs/caregiver/crc2.html"],
   pc: ["Progress Center for Independent Living, home page",
        "https://progresscil.org/"],
+  pcfaq: ["Progress Center for Independent Living, FAQ",
+          "https://progresscil.org/faq/"],
   ea: ["City of Evanston, Emergency Assistance",
        "https://www.cityofevanston.org/departments/health_human_services/human_services/emergency_assistance.php"],
 };
@@ -92,7 +94,7 @@ export const ROWS = [
     ["City of Evanston Emergency Assistance", "847-448-8112", "+18474488112",
      "If a bill cannot be paid in an emergency: short-term help for eligible residents facing eviction, a utility shutoff or lack of food; once in 12 months.", "ea"],
     ["Progress Center for Independent Living", "708-209-1500", "+17082091500",
-     "A parent with a disability, any age: free services from suburban Cook County’s Center for Independent Living.", "pc"],
+     "A parent with a disability, any age: free services from suburban Cook County’s Center for Independent Living.", ["pc", "pcfaq"]],
   ]],
   ["Help for you, the caregiver", [
     ["North Shore Senior Center – Niles", "847-864-3721", "+18478643721",
