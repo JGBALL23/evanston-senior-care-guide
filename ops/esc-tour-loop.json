@@ -20299,10 +20299,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-08T09:44Z",
+  "utc": "2026-12-08T10:28Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-758 done",
-  "why": "Worked: Illinois Medicaid renewal topic added to DEMAND.md Open before today's drafts routine; stopped: no-worthwhile-work; resume: monitor 13:44Z"
+  "picked": "none",
+  "why": "Worked: inspected the em-1208r reply and the inbox, all clean (0 tour requests); stopped: no-worthwhile-work; resume: monitor 13:44Z"
  },
  "last_verified_action": "ACQ-758 done 2026-12-08T09:43Z: Added one topic under DEMAND.md ## Open on drafts (e921e63, pushed 8 Dec 2026 09:43 UTC, before the 10:45 UTC routine window): renewing a parent's Illinois Med…",
  "last_stop": {
@@ -21304,14 +21304,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSeY2GNG1dxvTP2JFbE",
-   "utc": "2026-12-08T10:28Z",
-   "since_utc": "2026-12-08T10:27Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-08T01:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSeY2GNG1dxvTP2JFbE",
+    "start_utc": "2026-12-08T10:27Z",
+    "end_utc": "2026-12-08T10:28Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: inspected the em-1208r reply and the inbox, all clean (0 tour requests); stopped: no-worthwhile-work; resume: monitor 13:44Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 166,
+    "next_due_utc": "2026-12-08T13:44Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 4.5,
+    "budget_used_hours_7d": 8.7,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready 0; monitor not due (last 01:44Z, next 13:44Z); Make GSC read of 2 Dec 20:11Z in the launch already recorded; plan and sweeps not due (build/publish 17:19Z); fallback resting until 12 Dec 01:46Z; frontier 0 open, not due; projects and project discovery none due (next 15:00Z); package 8 Dec cut done, #231 open and clean; NEVER IDLE inspect rota: em-1208r sent copy inspected (clean), I07 inbox and tour requests clean, weekly rows I05/I06/tour path next due 10 Dec, monthly rows not due; partners pool above the 150 floor",
+    "resume_when": "monitor 13:44Z; ACQ-043/213/603/730 and a project step 15:00Z; build/publish lanes 17:19Z; merge of package #231; package cut 9 Dec 05:00Z",
+    "sweep_due_left": [],
+    "sessions_24h": 35,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdsBQLxvSJmDRa8o2a",
     "start_utc": "2026-12-08T09:42Z",
@@ -25460,63 +25509,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSfG4MUfbqz4PKGgjWa",
-    "start_utc": "2026-12-05T22:12Z",
-    "end_utc": "2026-12-05T22:22Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: Evanston licensed-AL list + first-screen link added to publish batch #195, reader-verified; stopped: no-worthwhile-work; resume: sweep channel-yield 23:57Z",
-    "done": 2,
-    "changed": 3,
-    "tasks": "ACQ-444 done, ACQ-656 done",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-05T23:57Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.5,
-    "budget_used_hours_7d": 12.5,
-    "productive_min": 2,
-    "deliverables": [
-     "verification:ops/reviews/licensed-assisted-living-evanston-idph-list.md",
-     "publish_pr:PR #195 (b7d4b19, f0ffbd7)"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ACQ-444 worked (ported to #195, link on /assisted-living-evanston/; title held: set 21 Nov, 28-day window). Partners: 43 ready email drafts >= 30 target. Listings ACQ-622 waiting_on_data. Sweeps: none due (channel-yield 23:57Z). Backlog discovery resting until 00:35Z. Frontier not due (0 open). Project discovery and project steps not due. Package cut done today; window closed (next 05:00Z). Monitor due 02:58Z; GSC read 2 Dec already recorded.",
-    "resume_when": "sweep angle channel-yield at 2026-12-05T23:57Z; backlog discovery 00:35Z; package cut 05:00Z with #195 inside",
-    "sweep_due_left": [],
-    "sessions_24h": 28,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-08T09:44Z",
+   "written_utc": "2026-12-08T10:28Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -25572,7 +25568,7 @@
     "merge_sha": "fb3fd3be0678dcfe2927fcfe07b9a963cd4b7dce"
    }
   },
-  "next_discovery": "Monitor 13:44Z; ACQ-043/213/603/730 and a project step at 15:00Z; build and publish lanes plannable 17:19Z; 9 Dec 05:00Z package cut; the drafts routine should write the Illinois Medicaid renewal topic today. Waiting on Joseph only for package #231 and decision A.",
+  "next_discovery": "Monitor 13:44Z; ACQ-043/213/603/730 and a project step at 15:00Z; build and publish lanes plannable 17:19Z; 9 Dec 05:00Z package cut. Waiting on Joseph only for package #231 and decision A.",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
