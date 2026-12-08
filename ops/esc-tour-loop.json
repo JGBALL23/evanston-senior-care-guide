@@ -20689,10 +20689,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-08T20:11Z",
+  "utc": "2026-12-08T20:27Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-772 done, ACQ-773 done",
-  "why": "Worked: Progress CIL reply turned into PR #239 (phone on who-to-call guide and sheet), reader-verified; 0 tour requests; stopped: no-worthwhile-work; resume: monitor 9 Dec 01:28Z"
+  "picked": "none",
+  "why": "Worked: I07 inspection (0 tour requests, 0 new replies, no new sends); stopped: no-worthwhile-work; resume: monitor 9 Dec 01:28Z"
  },
  "last_verified_action": "ACQ-772 done 2026-12-08T20:11Z: Progress CIL replied 18:39Z to verify email em-1209vaf (line correct, phone may be added). Phone 708-209-1500 read on progresscil.org home page (Main Office, F…",
  "last_stop": {
@@ -21693,14 +21693,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSc59C79pmYoKWRvsfz",
-   "utc": "2026-12-08T20:27Z",
-   "since_utc": "2026-12-08T20:27Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-08T13:28Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSc59C79pmYoKWRvsfz",
+    "start_utc": "2026-12-08T20:27Z",
+    "end_utc": "2026-12-08T20:27Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: I07 inspection (0 tour requests, 0 new replies, no new sends); stopped: no-worthwhile-work; resume: monitor 9 Dec 01:28Z",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 271,
+    "next_due_utc": "2026-12-09T01:28Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 3.4,
+    "budget_used_hours_7d": 9.1,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready 0; monitor not due (last 13:28Z, next 01:28Z); Make GSC read of 2 Dec 20:11Z in the launch already recorded (no commit); plan and sweeps not due (cooldown to 9 Dec 05:43Z, search-console 05:22Z); fallback resting until 12 Dec 01:46Z; frontier 0 open, not due; projects and project discovery none due; package 8 Dec cut done, next 9 Dec 05:00Z (PR #239 goes in); NEVER IDLE inspect rota: I07 inbox, tour requests and sent folder clean, other rows inspected earlier today or due 10 Dec",
+    "resume_when": "monitor 9 Dec 01:28Z; package cut 9 Dec 05:00Z; a new reply, tour request or Search Console read",
+    "sweep_due_left": [],
+    "sessions_24h": 25,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSdnPvduuzuHBGacZwP",
     "start_utc": "2026-12-08T19:57Z",
@@ -25852,62 +25901,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSdC8QtfBjaVbZuMRZJ",
-    "start_utc": "2026-12-06T05:12Z",
-    "end_utc": "2026-12-06T05:15Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: cut the 6 Dec package #199 (6 PRs, every suite passes); stopped: no-worthwhile-work; resume: ACQ-424/494/498 due 06:00Z",
-    "done": 1,
-    "changed": 2,
-    "tasks": "ACQ-660 done",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-06T06:00Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.4,
-    "budget_used_hours_7d": 10.9,
-    "productive_min": 1,
-    "deliverables": [
-     "publish_pr:PR #199"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "Package cut done (#199). No ready tasks; plan not due, no sweep angle due (search-console 06:03Z, draft-review/publish-ready 06:57Z); frontier not due (0 open questions); backlog discovery resting until 2026-12-08T01:52Z after three avenues at 01:52Z found nothing; projects none due; project discovery not due; monitor done 02:30Z (next 14:30Z); GSC read of 2 Dec already recorded (monitor not due). Daily floor: (1) ready tasks: none until 06:00Z; (2) partner emails and (4) study block left to the sessions from 06:00Z which hold due tasks; (3) local-search improvement is in #199 (Evanston list linked from /assisted-living-evanston/).",
-    "resume_when": "2026-12-06T06:00Z: ACQ-424, ACQ-494, ACQ-498 become ready; or Joseph merges #199",
-    "sweep_due_left": [],
-    "sessions_24h": 32,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-08T20:11Z",
+   "written_utc": "2026-12-08T20:27Z",
    "eligible_now": 0,
    "next_due": [
     {
@@ -46929,5 +46926,5 @@
    ]
   }
  },
- "next_discovery": "Backlog discovery due 8 Dec 01:52Z and monitor 01:58Z; daily package cut 05:00Z. The elected-office class goes first in the operator send from 8 Dec 14:30Z (5 that day, 9 on 9 Dec, 10 on 10 Dec, 1 on 11 Dec); form-only offices (SD8, SD29, HD57, Glencoe) wait for the form pass. The Airtable procedure steps 8a/8c still say create a Gmail draft: the supervising session should change them (ACQ-749)."
+ "next_discovery": "Next: monitor 9 Dec 01:28Z, then the 9 Dec package cut from 05:00Z (PR #239 joins it), sweeps and planner from 05:22Z. Waiting on Joseph: decision A (fallback phone number) and the Evanston Now essay."
 }
