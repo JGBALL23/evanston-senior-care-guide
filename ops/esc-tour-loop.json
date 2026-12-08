@@ -21438,18 +21438,18 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSei4FvHkWderEiyNbG",
-   "utc": "2026-12-08T17:39Z",
+   "utc": "2026-12-08T17:40Z",
    "since_utc": "2026-12-08T17:27Z",
    "productive_min": 8,
    "deliverables": [
     "email_draft:ops/proposals/verify-named-orgs-batch2-2026-12.md, verify-named-orgs-2026-12.md, resource-page-offices-2026…",
     "pr:#236",
-    "verification:ops/reviews/live/medicare-2027-figures.md"
-   ],
-   "current": {
-    "what": "ACQ-763",
-    "since_utc": "2026-12-08T17:39Z"
-   }
+    "verification:ops/reviews/live/medicare-2027-figures.md",
+    "project:PJ07 measure",
+    "project:PJ08 build",
+    "project:PJ02 execute",
+    "project:PJ11 investigate"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-08T13:28Z"
@@ -45056,7 +45056,7 @@
     "metric": "Mentions or links in local outlets (search and referral visitors with those referrers); replies to pitches.",
     "why": "Frontier F12 (27 Nov 2026): about 190 items in the last 12 months on senior-care terms in the two outlets' archives; recurring story types include state enforcement at a local long-term-care facility (7 stories Jan-Nov 2026) and benefit changes. The 2027 change to retroactive Medicaid found the same day is a fresh, checkable story.",
     "plan": "1 Investigate: which reporters cover these beats, how each outlet takes tips and community contributions (published routes only), what explainer readers lacked in the last stories. 2 Strategy: two or three story angles with the guide's sourced page behind each. 3 Build: the explainer pages (drafts, reader-reviewed) and short pitch drafts for the outreach operator to the outlets' published tip or newsroom addresses, with the standard disclosure. 4 Execute through the operator; follow up once; measure.",
-    "next_step": "After em-1128b ships (weekday from 7 Dec): per_tag em-1128a/em-1128b and RoundTable referrers at monitors; reply check in Gmail.",
+    "next_step": "At +72h (10 Dec 13:40Z): Netlify per_tag em-1128a/em-1128b and local-paper referrers, Gmail reply check; no mention or reply by 14 Dec closes the tip route for 2026 (both tips used).",
     "kill_when": "Three well-founded pitches with no reply or use within 6 weeks.",
     "stage": "execute",
     "status": "waiting",
@@ -45116,10 +45116,16 @@
       "run": "cse_014eaiSf6abX4gLVhiGjwCBg",
       "result": "6 Dec 2026 (Sunday): em-1128b is ready since 6 Dec 15:00Z and not yet sent (growth.json, no shipped time; the operator sends on weekdays). Gmail inbox 2 days: no reply from the RoundTable to em-1128a (only automated notices). Netlify 6 Dec 02:30Z-14:45Z: no em-1128a or em-1128b requests.",
       "stage": "execute"
+     },
+     {
+      "utc": "2026-12-08T17:40Z",
+      "run": "cse_014eaiSei4FvHkWderEiyNbG",
+      "result": "Measure step 8 Dec 2026 17:45Z: em-1128b shipped 7 Dec 13:40Z (state.json E-em-1128b). Netlify top-40 referrers for the last 24h: no local-paper referrer and no ?ref=em-1128a or em-1128b; Gmail in:inbox newer_than:2d: no reply from the paper. Nothing moved at +28h. Artifact: this reading.",
+      "stage": "execute"
      }
     ],
-    "not_before_utc": "2026-12-08T15:00Z",
-    "updated_utc": "2026-12-06T14:57Z",
+    "not_before_utc": "2026-12-10T14:00Z",
+    "updated_utc": "2026-12-08T17:40Z",
     "email_results_note": "Not a measurement of the channel (ESCG worker ACQ-379, 1 Dec 2026, ops/research/outreach-email-audit-2026-12-01.md): all 13 outreach emails sent 18-25 Nov showed a google.com/url redirect address as their visible link text, 9 of them came from a second Gmail identity with an unrelated display name, and the essay had an empty phone line. 0 replies and 0 visitors from emails that looked like spam say nothing about whether this channel works. For PJ02: the 18 Nov guest essay to the RoundTable letters desk had the defect and an empty phone line."
    },
    {
@@ -45351,7 +45357,7 @@
     "metric": "Listing live on evchicago.org (curl of /housing or /social-services-support shows an evanstonseniorcareguide.com link: scoreboard placements_live); genuine visitors with the em- tag of the draft and referrers from evchicago.org (Netlify monitor); a reply recorded by hash in outreach_watch.",
     "why": "Read 28 Nov 2026: (1) evchicago.org/resources, /housing and /social-services-support (Edgewater Village Chicago, a volunteer-led 501(c)(3) aging-in-place village, free, open to any Chicago resident, office at the Edgewater senior satellite center): the Housing page lists CHA senior housing, the Jane Addams Senior Caucus and Google-doc lists of senior and affordable buildings in Edgewater, Rogers Park and Uptown, and nothing on assisted living, supportive living or paying for care; the Social Services page and the Health page link outside informational sites (Solo-Agers guides from soa.org, AgeRight.org, BenefitsCheckUp, WebMD 'Medicare parts explained', AARP), so a free informational guide fits its listing practice; published general address info@evchicago.org ('Website questions'). (2) Gmail in:sent evchicago.org: none; sha256 domain 4411ded0c91f1cf3 not in state.json or growth.json; no map item names it. (3) R8 (aging-in-place villages and housing counselors) has two shipped proposals (North Shore Village Network 18 Nov, Open Communities 25 Nov) and no reply: under the three-before-a-response rule one more is allowed; it is not a closed class. (4) cloud.json/state.json: Rogers Park News (49.5K) post fb-rp-1122 brought the best measured yield (7 genuine visitors); Edgewater and Rogers Park border Evanston and its communities. (5) Live on main and checked 28 Nov (HTTP 200): /guides/illinois-supportive-living-program/ (reviewed 18 Oct 2026) and /guides/levels-of-senior-care-explained/ (reviewed 18 Oct 2026), so nothing waits for Joseph's merge.",
     "plan": "1 Prepare (28 Nov, done in discovery): verdict ACT for evchicago.org Housing page, proposal text below. 2 Execute: at the first session on 29 Nov Chicago (after 06:00Z; 28 Nov already holds two drafts, the daily cap), step 8c: re-run the Gmail in:sent duplicate check, create one Gmail draft to the published address with the text below and tag em-<MMDD><letter>, add the growth.json ready item (type email_draft, for operator, status ready, ref the tag, domain_sha256 4411ded0c91f1cf3). 3 Measure: monitor per_tag for the tag and evchicago.org referrers for 21 days after the operator ships; curl evchicago.org/housing weekly for a link. 4 Extend: only on a reply or a listing, look for the next village with a public resource list (The Village Chicago has no resources page today: /resources/ 404 on 28 Nov). Proposal text (operator replaces <TAG>):\nHello Edgewater Village Chicago team,\n\nYour Resources page on Housing lists CHA senior housing, the Jane Addams Senior Caucus and senior buildings in Edgewater, Rogers Park and Uptown. When a member needs more help than an apartment gives, families ask what assisted living costs and whether Illinois Medicaid can pay. Two free pages may help there:\n\nIllinois Supportive Living Program explained (Medicaid-funded assisted living and what a resident still pays): https://evanstonseniorcareguide.com/guides/illinois-supportive-living-program/?ref=<TAG>\nAssisted living, memory care, skilled nursing and rehab, side by side: https://evanstonseniorcareguide.com/guides/levels-of-senior-care-explained/?ref=<TAG>\n\nEach figure links to its Illinois or federal source; no sign-up and no ads. Home page: https://evanstonseniorcareguide.com/?ref=<TAG>\n\nDisclosure: I work at Westminster Place in Evanston. The guide is my own independent project, it includes an optional way to request a tour there, and I receive no referral fees.\nJoseph Gonzales\n",
-    "next_step": "Read ?ref=em-1129a and evchicago.org referrers in Netlify at +24h and +72h of the 7 Dec 13:39Z send, Gmail for a reply; curl evchicago.org/housing for a link on 14 Dec; kill clock to 28 Dec.",
+    "next_step": "Read ?ref=em-1129a and evchicago.org referrers at +72h (10 Dec 13:39Z) in Netlify, Gmail for a reply; curl evchicago.org/housing for a link on 14 Dec; kill clock to 28 Dec.",
     "kill_when": "No reply, no listing and no tagged visitor 21 days after the operator ships the proposal: record it, count R8 at three proposals without response, and send nothing more of this kind.",
     "stage": "measure",
     "id": "PJ07",
@@ -45376,11 +45382,17 @@
       "run": "cse_014eaiSc8yNmDx5KxPsXAag8",
       "result": "7 Dec 2026 (cse_014eaiSc8yNmDx5KxPsXAag8). em-1129a (Edgewater Village Chicago, aging-in-place village) was shipped by the operator today at 13:39Z (ops/growth.json). Netlify request logs for the 24 hours to 14:57Z, all URLs with a query string (pages 1-2 of urls_with_query, read this session): no request carrying ?ref=em-1129a yet, and no evchicago.org referrer. Gmail in:inbox newer_than:3d: no organization reply (only automated notices from Google, Make, Airtable, Nextdoor, ManyChat). 80 minutes after the send this is not a result; the 21-day kill clock now runs from 7 Dec 13:39Z (to 28 Dec). Next: read ?ref=em-1129a and evchicago.org referrers at +24h and +72h, and curl evchicago.org/housing weekly for a link.",
       "stage": "measure"
+     },
+     {
+      "utc": "2026-12-08T17:40Z",
+      "run": "cse_014eaiSei4FvHkWderEiyNbG",
+      "result": "Measure step 8 Dec 2026 17:45Z (+28h of the 7 Dec 13:39Z send): Netlify top-40 referrers for the last 24h (7 Dec 17:40Z to 8 Dec 17:45Z) show no evchicago.org referrer and no ?ref=em-1129a; Gmail in:inbox newer_than:2d has no message from that organisation. Nothing moved yet. Artifact: this reading.",
+      "stage": "measure"
      }
     ],
     "lens": "intermediaries",
-    "not_before_utc": "2026-12-08T15:00Z",
-    "updated_utc": "2026-12-07T15:00Z",
+    "not_before_utc": "2026-12-10T14:00Z",
+    "updated_utc": "2026-12-08T17:40Z",
     "email_results_note": "Not a measurement of the channel (ESCG worker ACQ-379, 1 Dec 2026, ops/research/outreach-email-audit-2026-12-01.md): all 13 outreach emails sent 18-25 Nov showed a google.com/url redirect address as their visible link text, 9 of them came from a second Gmail identity with an unrelated display name, and the essay had an empty phone line. 0 replies and 0 visitors from emails that looked like spam say nothing about whether this channel works. For PJ07: the Edgewater Village draft (em-1129a, unsent) has three broken links; send only a version composed in Gmail's own window."
    },
    {
@@ -45389,7 +45401,7 @@
     "metric": "Replies and placements after an offer of the sheet; downloads of the sheet; genuine visitors and tour-form views with a referrer tag.",
     "why": "30 Nov 2026 (corrected 00:24Z; each item re-read in the records). By the scoreboard 11 referral emails sent since 18 Nov (the operator's action log holds 13 completed email actions, one of them to a local publication), 0 replies from an organization, 0 placements (ops/cloud.json scoreboard.totals and outside_links). By the records the emails asked organizations to list the guide and linked its home page (ops/state.json outreach.tags; ops/cloud.json outside_links.method); nothing in the records shows an offer of something an office can hand to a family. On 25 Nov the operator held the one allowed follow-up: \"no new content since 18 Nov that would add something useful (a bare reminder would be spam); revisit when a new verified resource ships\" (ops/state.json, P-OUT-FOLLOWUP). The who-to-call page (pull request #106, not yet live when this was written) is the content for such a sheet. The owner on 29 Nov: \"how about other stuff that focuses on getting us tours\". Supervisor's judgment, NOT evidence: an office passes on a printed sheet of local numbers more readily than it adds a link. The kill rule tests it.",
     "plan": "1. A one-page printable of the who-to-call page: the same numbers, each with its source and the date checked, and the standard disclosure line; offered the way the tour checklist is offered. 2. A short page for professionals: what the guide is, the two printables, the disclosure. 3. Follow-up drafts that offer the sheet, through the operator and within his limits. 4. Measure replies, downloads and tagged visitors.",
-    "next_step": "After 8 Dec 15:00Z: read Netlify ?ref=em-1207g/h/i (move-manager planner offers, +72h) and em-1210i, em-1205h, and Gmail for replies; a reply or a tagged open from a second move manager widens that class; none by 10 Dec keeps the class at four offers.",
+    "next_step": "On 10 Dec after 15:00Z: if still no reply or tagged open from a second move manager, keep the class at four offers and move the step to the next referrer class in the plan.",
     "kill_when": "By 31 Dec 2026: 20 offers of the sheet made and no reply, no placement and no tagged visitor.",
     "id": "PJ08",
     "status": "waiting",
@@ -45479,10 +45491,16 @@
       "run": "cse_014eaiSc8yNmDx5KxPsXAag8",
       "result": "7 Dec 2026 (cse_014eaiSc8yNmDx5KxPsXAag8). Netlify request logs for the 24 hours to 14:57Z (urls_with_query pages 1-2; request detail read this session). em-1210i (planner PDF offer to a senior move manager, shipped 4 Dec 14:38Z): two more requests of /downloads/senior-living-planner.pdf?ref=em-1210i on 7 Dec 01:17Z (19:17 Chicago, 6 Dec), iPhone Safari (iOS 18), no referrer, located Skokie; the first and the second were a few seconds apart (a reopen). This is the second tagged open from the same offer (the first was 5 Dec 01:01Z, iPhone Safari, Chicago). Likely the same recipient re-opening the planner two days later, which shows the sheet was kept rather than ignored; still no reply, no placement and no landing on a page, so not a family visit. em-1205h (home care offer): no tagged request. em-1207vb (Caregiver Resource Center, shipped 13:41Z today): one request at 13:41:50Z, one minute after the send, the sender's own link check, not a visitor. Gmail in:inbox newer_than:3d: no organization reply. Three more planner offers to move managers (em-1207g, em-1207h, em-1207i, shipped Sat 5 Dec 22:10Z): no tagged request in the 24 hours Netlify keeps (6 Dec 15:00Z-7 Dec 14:57Z; the first day after the send is past the window). Reading for the next-step rule: the move-manager class now has a repeat open of the planner offer and no other class has any; under the project's rule this points the next offers to senior move managers first (planner offer, same form); four move-manager offers are now out, so the next read at +72h of the 5 Dec sends decides whether to widen that class before writing more. Kill count stays below the 20-offer mark for a decision by 31 Dec.",
       "stage": "build"
+     },
+     {
+      "utc": "2026-12-08T17:40Z",
+      "run": "cse_014eaiSei4FvHkWderEiyNbG",
+      "result": "Measure step 8 Dec 2026 17:45Z (after 15:00Z): Netlify top-40 referrers for the last 24h show no ?ref=em-1207g, em-1207h, em-1207i, em-1210i or em-1205h; Gmail in:inbox newer_than:2d has no reply from a move manager (2 replies from a person today were a state agency and a ward office, other classes). Nothing moved. Artifact: this reading.",
+      "stage": "build"
      }
     ],
-    "updated_utc": "2026-12-07T15:00Z",
-    "not_before_utc": "2026-12-08T15:00Z",
+    "updated_utc": "2026-12-08T17:40Z",
+    "not_before_utc": "2026-12-10T15:00Z",
     "priority": 1
    },
    {
@@ -45584,7 +45602,7 @@
     "metric": "Genuine visitors per post by ref tag; reactions and comments at the operator's checks; posts removed or declined.",
     "why": "30 Nov 2026, each item read in the records or at its source that day. Facebook group posts are the only channel with visitors: 21 of 33 genuine visitors, 23-29 Nov (ops/cloud.json scoreboard.daily). A post brings 3 to 7 (fb-rp-1122: 7, fb-nsh-1126: 5, fb-lkf-1129: 4, fb-evsk-1125: 3; scoreboard notes). The operator's log of 29 Nov: fb-lkf-1129 '0 reactions, no comments' two hours after posting; fb-lkf-1129, fb-nsh-1126 and fb-evsk-1125 'no reactions/comments' at 23:36Z. Every post text so far ends with its link in the post body: 6 of 6 in ops/growth.json ready; the operator's rule OP1 puts the link last. Outside evidence: Meta's own report says the most common thing people see in Feed is posts without links (https://transparency.meta.com/reports/widely-viewed-content-report/); a 2026 trade report says Meta is testing a limit of two link posts a month in the post body for professional-mode profiles and Pages and that links in comments are not limited; it does not say whether group posts from a personal profile are affected (https://www.socialmediaexaminer.com/what-facebooks-new-link-rules-mean-for-your-2026-strategy/). NOT known: whether Joseph's profile is in professional mode, and whether the composer shows a notice about links. Joseph, 29 Nov 18:29 Chicago: \"you can do whatever it takes to get more eyes\". Supervisor's judgment, NOT evidence: the form of the post, not the number of posts, is what limits reach in these groups. The kill rule tests it.",
     "plan": "1. In the note of the next post text handed to the operator, ask it to record two facts: is the profile in professional mode; does the composer show a notice that a post may reach more people without a link. 2. Write new posts in two forms for comparable groups and slots. Form A is today's: a short text and the link last in the body. Form B carries the useful content itself (for example the five questions to ask on a tour), the disclosure, and one real question to the group; its link goes in the first comment, posted by the operator, where the group's rules allow links in comments; where they do not, or the operator does not post first comments, form B keeps the link last in the body and only the content differs. The disclosure stays in the post body in both forms. 3. Each form has its own clean ref tag. Compare visitors per post and reactions over at least 4 posts of each form. 4. Keep the better form as the standard and write the result into PJ03. The operator's limits (one post a Chicago day, 5 in 7 days, 7 days per group, no text twice in 7 days) and each group's rules are unchanged.",
-    "next_step": "Measure after the first form-B post ships: fb-lf-1207b (slot 7 Dec 15:20Z) or fb-edg-1205b, +24h and +48h from its shipped time; prepare the third form-B text only after one has been measured.",
+    "next_step": "When state.json or growth.json shows fb-lf-1207b or fb-edg-1205b shipped: read its tag at +24h and +48h from the shipped time. Until then the step waits on the operator (FOR THE OPERATOR line).",
     "kill_when": "After 4 posts of each form: form B brings fewer than 1.5 times the genuine visitors per post of form A. Then drop form B and close.",
     "id": "PJ11",
     "status": "waiting",
@@ -45609,10 +45627,16 @@
       "run": "cse_014eaiSf6abX4gLVhiGjwCBg",
       "result": "6 Dec 2026: nothing to measure yet. growth.json shows fb-edg-1205b (Edgewater, slot Sat 5 Dec) and fb-lf-1207b (Lake Forest, slot Mon 7 Dec) both still status ready with no shipped time, so form B has 0 posts; the Netlify log 6 Dec 02:30Z-14:45Z has no fb-edg-1205b request. A third form-B text before either of the first two is posted would only add to the operator's queue, so none was prepared.",
       "stage": "investigate"
+     },
+     {
+      "utc": "2026-12-08T17:40Z",
+      "run": "cse_014eaiSei4FvHkWderEiyNbG",
+      "result": "Step 8 Dec 2026 17:45Z: nothing to measure. growth.json shows both form-B posts (fb-edg-1205b, slot 5 Dec; fb-lf-1207b, slot 7 Dec 15:20Z) still status ready, not shipped; state.json has no action for either. The measurement clock starts only at the operator's ship time. Artifact: this check.",
+      "stage": "investigate"
      }
     ],
-    "not_before_utc": "2026-12-08T15:30Z",
-    "updated_utc": "2026-12-06T14:57Z"
+    "not_before_utc": "2026-12-09T18:00Z",
+    "updated_utc": "2026-12-08T17:40Z"
    }
   ],
   "projects_about": "Since 2026-11-28T00:07Z, on Joseph's words of 27 Nov 2026 18:05 Chicago: \"Treat growth opportunities as projects worth developing, not checkboxes to complete.\" \"Stop optimizing for finishing the queue and start optimizing for growing the business.\" Projects are the main work; frontier questions feed new projects.",
