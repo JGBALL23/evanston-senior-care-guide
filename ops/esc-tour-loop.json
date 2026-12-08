@@ -20272,10 +20272,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-08T06:09Z",
+  "utc": "2026-12-08T06:12Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
-  "picked": "ACQ-501 done, ACQ-609 done, ACQ-478 done, ACQ-753 done, ACQ-754 done, ACQ-755 done (reopened, corrected), ACQ-756 done, ACQ-757 done (watch)",
-  "why": "Worked: 3 live-page review PRs (#232 discharge guide checklist and who-to-call link, #233 AL Evanston cost read date, #234 who-to-call home repair and language help), each reader-verified, recut into package #231; stopped: no-worthwhile-work; resume: demand-questions sweep 08:28Z"
+  "picked": "none",
+  "why": "Worked: rechecked all due work 2 min after the previous close, nothing changed; stopped: no-worthwhile-work; resume: demand-questions sweep 08:28Z"
  },
  "last_verified_action": "ACQ-757 done 2026-12-08T06:09Z: Six R14 sites re-tried 8 Dec 2026 with a browser user agent and the CA bundle: five reset the connection (curl) and three of them returned HTTP 503 to WebFetch…",
  "last_stop": {
@@ -21277,14 +21277,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSbBX9Aha6z51tn7oFG",
-   "utc": "2026-12-08T06:12Z",
-   "since_utc": "2026-12-08T06:12Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-08T01:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSbBX9Aha6z51tn7oFG",
+    "start_utc": "2026-12-08T06:12Z",
+    "end_utc": "2026-12-08T06:12Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: rechecked all due work 2 min after the previous close, nothing changed; stopped: no-worthwhile-work; resume: demand-questions sweep 08:28Z",
+    "done": 0,
+    "changed": 0,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-08T08:28Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.2,
+    "budget_used_hours_7d": 9.1,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready 0; monitor not due (last 01:44Z, next 13:44Z); Search Console read 2 Dec 20:11Z in payload already recorded; plan not due (demand cooldown 08:48Z); sweep.due empty (demand-questions 08:28Z); fallback resting until 12 Dec 01:46Z; frontier 0 open, not due; projects and project discovery none due; package 8 Dec cut and recut done (#231), next 9 Dec 05:00Z; previous session cse_014eaiSeFd2pehBaaTAD6Rzw closed 06:09Z after the 8 Dec Chicago live-page slots (#232-#234) and partners at 156 ready emails (above 150 floor)",
+    "resume_when": "sweep demand-questions 2026-12-08T08:28Z; demand lane cooldown ends 08:48Z; merge of package #231; monitor 13:44Z",
+    "sweep_due_left": [],
+    "sessions_24h": 37,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSeFd2pehBaaTAD6Rzw",
     "start_utc": "2026-12-08T05:27Z",
@@ -25460,60 +25509,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSeKqnT8of5oZLUSN5j",
-    "start_utc": "2026-12-05T16:57Z",
-    "end_utc": "2026-12-05T16:57Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: rechecked spare-hours routes 1 h after the last session, none had work; stopped: no-worthwhile-work; resume: planner 17:38Z",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-05T17:38Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.5,
-    "budget_used_hours_7d": 13.8,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "No ready task, project step, plan (cooldown to 17:38Z), sweep (asset-gaps, publish-ready 18:03Z), frontier question, project-discovery lens (from 17:45Z), monitor (done 14:58Z) or package cut (5 Dec done; next 6 Dec 05:00Z) due. GSC read of 2 Dec 20:11Z in the payload already recorded (no commit). Partners: 30 unsent ready emails (target met). Listings: ACQ-622 waiting_on_data. Local pages: drafts head 1cccaae unchanged. PRs #192-#196 open and clean. Backlog discovery resting until 6 Dec 00:35Z. Event waits ACQ-396/484/513/516/517/520/622 unchanged.",
-    "resume_when": "planner cooldown ends 17:38Z; project discovery lenses from 17:45Z; sweeps asset-gaps and publish-ready 18:03Z",
-    "sweep_due_left": [],
-    "sessions_24h": 38,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-08T06:09Z",
+   "written_utc": "2026-12-08T06:12Z",
    "eligible_now": 0,
    "next_due": [
     {
