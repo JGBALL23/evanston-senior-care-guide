@@ -20684,6 +20684,57 @@
    },
    "lesson": "A verify-email reply that offers a fact becomes a same-day sourced change; the who-to-call sheet must move with the guide (test_who_to_call_pdf).",
    "done_utc": "2026-12-08T20:11Z"
+  },
+  {
+   "id": "ACQ-775",
+   "task": "Verify every sentence commit 3e47abd (claude/mesulam-name-1208) changed in dementia-evaluation-parent-illinois against its sources, by an independent reader.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:dementia-evaluation-parent-illinois:3e47abd",
+   "priority": 1,
+   "evidence": "branch claude/mesulam-name-1208 commit 3e47abd, 8 Dec 2026",
+   "expected_tour_acquisition_value": "quality gate before the change reaches families",
+   "impact": 3,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-08T21:05Z",
+   "result": "Reader agent (fresh context) checked the one sentence 3e47abd changed in dementia-evaluation-parent-illinois against ilaging.illinois.gov alzheimersanddementia (still 'Northwestern Mesulam Center ...') and brain.northwestern.edu care-and-support ('Mesulam Institute for Cognitive Neurology & Alzheimer's Disease'), both read 8 Dec 2026: quotecheck 38/38 FOUND, 0 scope defects, 0 corrections. Corrections verified. It also flagged a stray public CA bundle (.ilga-bundle.pem, left by check-citations.sh) in the commit; removed in b0f29a9. PR #241 ready for the 9 Dec package.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/dementia-evaluation-parent-illinois.md"
+   },
+   "lesson": "Run check-citations.sh only after the commit, or check git status: it writes .ilga-bundle.pem at the repo root while it runs, and git add -A picks it up.",
+   "done_utc": "2026-12-08T21:09Z",
+   "minutes": 5
+  },
+  {
+   "id": "ACQ-774",
+   "task": "Show the Mesulam Institute's current name in the dementia-evaluation-parent-illinois guide, as the institute's reply to verify email em-1209vag asked, in a small tested review PR against main.",
+   "workstream": "search",
+   "lane": "technical",
+   "source": "followup",
+   "key": "reply-fix:mesulam-name",
+   "priority": 1,
+   "evidence": "Reply from a person at the Mesulam Institute to em-1209vag, 8 Dec 2026 20:54Z (hash in outreach_watch.replies_alerted): support-group line confirmed correct; asks that 'Mesulam Center' become 'Mesulam Institute' in the Step Two sentence. ilaging.illinois.gov alzheimersanddementia page read 8 Dec 2026 still lists 'Northwestern Mesulam Center for Cognitive Neurology and Alzheimer's Disease'; brain.northwestern.edu care-and-support page read 8 Dec 2026 uses 'Mesulam Institute'.",
+   "expected_tour_acquisition_value": "moves a reply from a person into the visible change the partner asked for (partner trust; a dementia-care referrer that may link the guide)",
+   "impact": 2,
+   "confidence": 5,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR open with the sourced name, all suites run, reply text in ops/proposals, independent reader check done",
+   "status": "done",
+   "found_utc": "2026-12-08T21:05Z",
+   "result": "Mesulam Institute replied 20:54Z to verify email em-1209vag: support-group line correct; asked 'Mesulam Center' -> 'Mesulam Institute' in the Step two sentence. IDoA's page (read 8 Dec 2026) still lists 'Mesulam Center', so the sentence keeps the state's name and adds the institute's own name from brain.northwestern.edu (already cited as mesulam_care). PR #241 (claude/mesulam-name-1208, 3e47abd + b0f29a9): one sentence, no reviewed/listed date change, no sitemap move. All suites pass, quotecheck 38/38. A matching mention in parent-with-dementia-wandering-missing-illinois was left as is: adding the institute's site there fails that guide's primary-source check, and the reply did not ask for it. Reader agent verified (ACQ-775). Reply text: ops/proposals/reply-mesulam-name-2026-12-08.md (disclosure_check pass, both versions).",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#241"
+   },
+   "lesson": "A naming request against a sentence that reports a third party's wording keeps the third party's name and adds the current one beside it; replacing it would misquote the state.",
+   "done_utc": "2026-12-08T21:09Z"
   }
  ],
  "blocked": [],
@@ -20694,7 +20745,7 @@
   "picked": "none",
   "why": "Worked: I07 inspection (0 tour requests, 0 new replies, no new sends); stopped: no-worthwhile-work; resume: monitor 9 Dec 01:28Z"
  },
- "last_verified_action": "ACQ-772 done 2026-12-08T20:11Z: Progress CIL replied 18:39Z to verify email em-1209vaf (line correct, phone may be added). Phone 708-209-1500 read on progresscil.org home page (Main Office, F…",
+ "last_verified_action": "ACQ-774 done 2026-12-08T21:09Z: Mesulam Institute replied 20:54Z to verify email em-1209vag: support-group line correct; asked 'Mesulam Center' -> 'Mesulam Institute' in the Step two sentence…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -21694,8 +21745,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiScTGDVNpFrnw1gfrSu",
-   "utc": "2026-12-08T20:57Z",
-   "since_utc": "2026-12-08T20:57Z"
+   "utc": "2026-12-08T21:05Z",
+   "since_utc": "2026-12-08T20:57Z",
+   "productive_min": 5,
+   "deliverables": [
+    "verification:ops/reviews/live/dementia-evaluation-parent-illinois.md",
+    "pr:#241"
+   ]
   },
   "monitor": {
    "last_utc": "2026-12-08T13:28Z"
@@ -26119,7 +26175,8 @@
      236,
      237,
      238,
-     239
+     239,
+     241
     ],
     "owner_open": 7,
     "cooldown_until_utc": "2026-12-11T18:49Z",

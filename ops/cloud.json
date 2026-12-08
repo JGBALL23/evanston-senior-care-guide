@@ -270,6 +270,7 @@
  },
  "demand_candidates": [],
  "log": [
+  "2026-12-08T21:30Z worker cse_014eaiScTGDVNpFrnw1gfrSu: inbox check: 0 tour requests; 1 new reply from a person (verify em-1209vag, Mesulam Institute) -> PR #241, reader-verified; org_replies 8",
   "2026-11-20T13:25Z run: 0 tour requests; site OK; 0 genuine visitors 12:24Z-13:25Z; no org replies; no new loop task (reactivation conditions unmet)",
   "2026-11-20T14:24Z run: site OK; 0 genuine, 0 tour requests (no POSTs); no org replies; PR #78 open, loop head 29ae465 unchanged; no reactivation trigger fired (next: E1 +48h 17:44Z); no new loop task",
   "2026-11-20T15:24Z run: site OK; 0 genuine, 0 tour requests (no POSTs); no org replies; PR #78 open, loop head 29ae465 unchanged; no reactivation trigger fired (next: E1 +48h 17:44Z); no new loop task",
@@ -328,8 +329,7 @@
   "2026-12-07T23:13Z worker inspect: new reply from a person, 4th Ward office (em-1207u, 23:11Z): thanks, sheet 'very helpful' for office hours; reply draft prepared for the operator; tour requests 0",
   "2026-12-08T01:44Z worker monitor: site 4/4 200; genuine visitors 3 on 7 Dec (em-1207vb Glenview, Google Skokie, direct Skokie; 7 bot beacons); tour requests 0; org replies: 4 person replies 7 Dec hashed (already counted by supervisor), 3 auto-replies; #228 merged 22:34Z and live (live.json 8980e62); #227 open and clean",
   "2026-12-08T13:29Z worker monitor: site 4/4 200; genuine visitors 0 (2 bot beacons); tour requests 0; org replies none new (7 inbox org messages all already hashed); #231 package merged 12:30Z with #227 #232-#234 (not live yet at 13:35Z, publish task hourly); #199 merged earlier",
-  "2026-12-08T17:45Z worker (not a monitor): Gmail inbox read for project steps: 2 new replies from a person (state agency verify em-1209vac, ward office em-1208e), 6 automatic replies or bounces; recorded by hash.",
-  "2026-12-08T20:30Z worker inspect (I07): 0 tour requests; 1 new reply from a person (Progress CIL, em-1209vaf: line confirmed, phone may be added -> PR #239, reader-verified); 1 delivery-delay notice; no sends since 14:46Z"
+  "2026-12-08T17:45Z worker (not a monitor): Gmail inbox read for project steps: 2 new replies from a person (state agency verify em-1209vac, ward office em-1208e), 6 automatic replies or bounces; recorded by hash."
  ],
  "facebook_interruptions_past": [
   {
@@ -407,6 +407,13 @@
     "class": "center for independent living",
     "tag": "em-1209vaf",
     "kind": "reply from a person (verify: line confirmed; phone may be added; PR #239 prepared, reply text in ops/proposals)"
+   },
+   {
+    "sha256": "0537f01667caa0966031865014a546b8c72c64c4ac2b1b65bb15c236898890a3",
+    "utc": "2026-12-08T20:54Z",
+    "class": "academic dementia centre",
+    "tag": "em-1209vag",
+    "kind": "reply from a person (verify: support-group line confirmed; asked for the institute's current name; PR #241 prepared, reply text in ops/proposals)"
    }
   ],
   "last_utc": "2026-12-08T20:30Z",
@@ -745,7 +752,7 @@
   ],
   "totals": {
    "referral_emails_sent": 37,
-   "org_replies": 7,
+   "org_replies": 8,
    "placements_live": 0,
    "tours_confirmed": "unverified",
    "note_email_results": "Not a measurement of the channel (ESCG worker ACQ-379, 1 Dec 2026, ops/research/outreach-email-audit-2026-12-01.md): all 13 outreach emails sent 18-25 Nov showed a google.com/url redirect address as their visible link text, 9 of them came from a second Gmail identity with an unrelated display name, and the essay had an empty phone line. 0 replies and 0 visitors from emails that looked like spam say nothing about whether this channel works.",
