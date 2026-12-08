@@ -20045,10 +20045,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-08T00:57Z",
+  "utc": "2026-12-08T01:46Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
   "picked": "none",
-  "why": "Worked: inspected Gmail and confirmed #228-#230 live (0 tour requests, no new replies); stopped: no-worthwhile-work; resume: backlog discovery 01:52Z, monitor 01:58Z"
+  "why": "Worked: monitor recorded (3 genuine visitors 7 Dec, 0 tour requests, 4 person replies hashed, #228 live); backlog discovery 3 avenues added 0; stopped: no-worthwhile-work; resume: 05:00Z package cut and sweeps"
  },
  "last_verified_action": "ACQ-749 done 2026-12-08T00:12Z: Rule written down where reply handling lives: ops/operator/send-pass.txt (new paragraph 'REPLY TEXTS ARE FILES, NEVER GMAIL DRAFTS' after OLD CONNECTOR DRAFTS)…",
  "last_stop": {
@@ -21035,14 +21035,79 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSf1ev9KsHpLrLVFoFZ",
-   "utc": "2026-12-08T01:44Z",
-   "since_utc": "2026-12-08T01:42Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-08T01:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSf1ev9KsHpLrLVFoFZ",
+    "start_utc": "2026-12-08T01:42Z",
+    "end_utc": "2026-12-08T01:46Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: monitor recorded (3 genuine visitors 7 Dec, 0 tour requests, 4 person replies hashed, #228 live); backlog discovery 3 avenues added 0; stopped: no-worthwhile-work; resume: 05:00Z package cut and sweeps",
+    "done": 0,
+    "changed": 1,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 164,
+    "next_due_utc": "2026-12-08T05:00Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.2,
+    "budget_used_hours_7d": 8.5,
+    "productive_min": 2,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "monitor: done (site 4/4 200; Netlify 13:56Z-01:46Z 3 genuine, 7 bots; Gmail 0 tour requests, 4 person replies already counted, 3 auto-replies; #228 merged and live, #227 open and clean; Search Console read of 2 Dec already recorded). Ready tasks: none. Plan: not due (cooldown to 05:27Z). Sweeps: none due (search-presence 05:00Z, draft-review 05:28Z, asset-gaps 05:41Z, publish-ready 05:43Z). Frontier: not due (36 per day answered; none open). Projects: none due; project discovery not due. Package: next cut 05:00Z. Fallback: needs (MA open enrollment Jan-Mar: already on SHIP guide, ACQ-455), search (live sitemap 84/84 200, 81 guides all in sitemap, no orphan guides), quality (SWANCC reply: me…",
+    "resume_when": "2026-12-08T05:00Z daily package cut, search-presence sweep and planner cooldown end (05:27Z); or a tour request, reply or merge",
+    "sweep_due_left": [],
+    "sessions_24h": 40,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": false
+    },
+    "backlog_discovery": {
+     "explorations": 3,
+     "avenue_classes": [
+      "needs",
+      "quality",
+      "search"
+     ],
+     "tasks_added": 0,
+     "concluded": {
+      "utc": "2026-12-08T01:46Z",
+      "run": "cse_014eaiSf1ev9KsHpLrLVFoFZ",
+      "explorations": 3,
+      "avenue_classes": [
+       "needs",
+       "quality",
+       "search"
+      ],
+      "tasks_added": 0,
+      "skipped": null,
+      "rest_hours": 96
+     }
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSf1xGvX8K3TrNyGmD6",
     "start_utc": "2026-12-08T00:57Z",
@@ -25195,70 +25260,12 @@
     "projects_stepped": 2,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSedebAsAfkbPjvZCPW",
-    "start_utc": "2026-12-05T14:12Z",
-    "end_utc": "2026-12-05T14:12Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: rechecked spare-hours routes 30 min after the last session, none had work; stopped: no-worthwhile-work; resume: monitor 14:43Z, rechecks 15:00Z",
-    "done": 0,
-    "changed": 0,
-    "tasks": "none",
-    "next": "no",
-    "wake_minutes": 30,
-    "next_due_utc": "2026-12-05T14:43Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 4.8,
-    "budget_used_hours_7d": 14.1,
-    "productive_min": 0,
-    "deliverables": [],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "No ready task, project step, plan, sweep, frontier question, project-discovery lens, monitor (due 14:43Z) or package cut (5 Dec cut done) due. GSC read of 2 Dec 20:11Z in the payload already recorded (no commit). Partners: 30 unsent ready emails in growth.json (target met). Listings: 2-1-1 form waits on PR #192 being live. Local pages: drafts head 1cccaae unchanged since the previous session verified it. Backlog discovery resting until 6 Dec 00:35Z. Event waits ACQ-396/484/513/516/517/520/622 unchanged.",
-    "resume_when": "monitor at 14:43Z; rechecks ACQ-007/076/510/511/526 at 15:00Z; package cut 6 Dec 05:00Z",
-    "sweep_due_left": [],
-    "sessions_24h": 36,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-08T00:57Z",
+   "written_utc": "2026-12-08T01:46Z",
    "eligible_now": 0,
    "next_due": [
-    {
-     "utc": "2026-12-08T01:52Z",
-     "what": "backlog discovery"
-    },
-    {
-     "utc": "2026-12-08T01:58Z",
-     "what": "monitor"
-    },
     {
      "utc": "2026-12-08T05:00Z",
      "what": "sweep angle search-presence"
@@ -25274,6 +25281,14 @@
     {
      "utc": "2026-12-08T05:28Z",
      "what": "sweep angle draft-review"
+    },
+    {
+     "utc": "2026-12-08T05:41Z",
+     "what": "sweep angle asset-gaps"
+    },
+    {
+     "utc": "2026-12-08T05:43Z",
+     "what": "sweep angle publish-ready"
     }
    ]
   },
@@ -25310,7 +25325,7 @@
    "merged_utc": "2026-12-07T09:49Z",
    "merge_sha": "fb3fd3be0678dcfe2927fcfe07b9a963cd4b7dce"
   },
-  "next_discovery": "Channel-yield sweep due 7 Dec 23:57Z (the 4th Ward office reply of 23:11Z is new evidence for it); #228 live check after the 23:27Z publish run; backlog discovery and monitor from 8 Dec 01:52Z; package cut 05:00Z. Reply draft em-1208r waits for the operator. Nothing waits on Joseph beyond the 7 Dec package lines.",
+  "next_discovery": "Next: 05:00Z daily package cut (PR #227 publish batch, clean) with the search-presence sweep, then planner cooldown end 05:27Z and the draft-review, asset-gaps and publish-ready sweeps. Backlog discovery rests 96 hours after three empty avenues on 8 Dec. Waiting on Joseph: decision A (fallback phone number).",
   "addenda": [
    {
     "utc": "2026-11-27T18:55Z",
@@ -26065,9 +26080,39 @@
    "explore_recheck_days": 14,
    "exhausted_base_hours": 12,
    "exhausted_max_hours": 96,
-   "exhausted_until_utc": "2026-12-08T01:52Z",
-   "empty_streak": 3,
+   "exhausted_until_utc": "2026-12-12T01:46Z",
+   "empty_streak": 4,
    "log": [
+    {
+     "utc": "2026-12-08T01:46Z",
+     "run": "cse_014eaiSf1ev9KsHpLrLVFoFZ",
+     "key": "quality-swancc-reply-mercury-correction-live",
+     "avenue": "quality",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "New evidence 7 Dec 2026: the waste agency answered the guide's verify email (mercury items are not taken; residential mercury goes to an Illinois household hazardous waste facility) and the operator replied that the page was fixed. Checked 8 Dec 2026: main's build-guides.py and the live page /guides/parent-belongings-…"
+    },
+    {
+     "utc": "2026-12-08T01:46Z",
+     "run": "cse_014eaiSf1ev9KsHpLrLVFoFZ",
+     "key": "search-live-sitemap-orphans-1208",
+     "avenue": "search",
+     "lane": null,
+     "candidates": 0,
+     "added": 0,
+     "result": "Question: after the 7 Dec package and #228-#230 went live, does any live page fail, drop out of the sitemap or lose its internal links (missed links that keep Google from finding a guide)? Read 8 Dec 2026: the live sitemap.xml (84 URLs, every one fetched: all 200), main's _dist/guides (81 guide folders, every one in t…"
+    },
+    {
+     "utc": "2026-12-08T01:45Z",
+     "run": "cse_014eaiSf1ev9KsHpLrLVFoFZ",
+     "key": "needs-medicare-advantage-open-enrollment-jan-mar",
+     "avenue": "needs",
+     "lane": null,
+     "candidates": 1,
+     "added": 0,
+     "result": "Question: after the 7 Dec close of Medicare's fall open enrollment, do families with a parent in a Medicare Advantage plan near Evanston have an uncovered need for the 1 Jan-31 Mar Medicare Advantage Open Enrollment Period? Read 8 Dec 2026: main's build-guides.py (illinois-senior-health-insurance-program carries the M…"
+    },
     {
      "utc": "2026-12-07T22:33Z",
      "run": "cse_014eaiSbQbSd5WiF9yfb5rs2",
@@ -27680,55 +27725,22 @@
      "added": 0,
      "result": "Read 4 Dec 2026: web search (no Evanston BNI chapter named); bnichicago.com and bni-northernillinois.com chapter lists with curl and Playwright: both showed the site's own search error, 0 entries; BNI Global blog teasers. Route is paid membership with weekly in-person meetings (money and Joseph's presence). Watch: reo…",
      "verdict": "watch"
-    },
-    {
-     "utc": "2026-12-04T10:39Z",
-     "run": "cse_014eaiSdeccYrbwzQERki5ME",
-     "key": "frontier-f795",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: baymard.com 'Don't Require Seemingly Unnecessary Information' (2012) and 'Always Explain Why the Phone Field Is Required' (2025 stats). Checked main 209f38e app.js tour form and home page: phone optional with stated reason, earlier steps ask nothing and say so. Already applied; form is not ours to cha…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T10:38Z",
-     "run": "cse_014eaiSdeccYrbwzQERki5ME",
-     "key": "frontier-f794",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 2,
-     "added": 0,
-     "result": "Read 4 Dec 2026: web search for Evanston CPAs/tax preparers serving older clients (directory and chain pages only) and Northwestern Financial Wellness taxes page (curl; government/nonprofit links for students). No local practice publishes a resources page or newsletter for older clients' families; Northwestern already…",
-     "verdict": "drop"
-    },
-    {
-     "utc": "2026-12-04T10:38Z",
-     "run": "cse_014eaiSdeccYrbwzQERki5ME",
-     "key": "frontier-f793",
-     "avenue": "frontier",
-     "lane": null,
-     "candidates": 1,
-     "added": 0,
-     "result": "Read 4 Dec 2026: AARP Research 2024 Home and Community Preferences summary page and AARP press release of 10 Dec 2024. 75 percent of 50+ want to stay home, 44 percent expect to move, money the big driver. independent-living-evanston already has the year-of-house-bills step (PR #183 pending there, so no page change). A…",
-     "verdict": "act"
     }
    ],
    "why": "Joseph, 24 Nov 2026: \"Maintain a replenishing backlog instead of relying exclusively on scheduled discovery windows.\" \"Do not manufacture meaningless work to consume usage.\"",
    "how": "Procedure step 7, INDEPENDENT BACKLOG FALLBACK and RECORDING IT. One explore record per avenue; a key is not explored twice in 14 days without new evidence; close refuses no-worthwhile-work until three avenue classes are recorded or --fallback-skipped says why; after an empty conclusion discovery rests 12 hours, doubling to 96.",
    "last_conclusion": {
-    "utc": "2026-12-06T01:52Z",
-    "run": "cse_014eaiSasnXyPbDVvesHxTFK",
+    "utc": "2026-12-08T01:46Z",
+    "run": "cse_014eaiSf1ev9KsHpLrLVFoFZ",
     "explorations": 3,
     "avenue_classes": [
-     "channels",
      "needs",
+     "quality",
      "search"
     ],
     "tasks_added": 0,
     "skipped": null,
-    "rest_hours": 48
+    "rest_hours": 96
    }
   },
   "package": {
