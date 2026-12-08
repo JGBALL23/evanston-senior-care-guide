@@ -654,26 +654,6 @@
    "found_utc": "2026-12-07T17:49Z"
   },
   {
-   "id": "ACQ-730",
-   "task": "Live-page improvement after PR #227 merges (review PR against main, one round, reader-verified): in does-medicare-pay-for-palliative-care add the reader's two open recommended additions from ops/reviews/does-medicare-pay-for-palliative-care.md (Reader check 2026-12-07): R1's second sentence (Original Medicare home health: 'After you meet the Part B deductible, you pay 20% of the Medicare-approved amount for Medicare-covered medical equipment.') and chronic care management eligibility (2 or more serious chronic conditions expected to last at least a year, medicare.gov/coverage/chronic-care-management-services), each with its source sentence read that day.",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "improve:palliative-open-additions",
-   "priority": 2,
-   "evidence": "Reader check 2026-12-07 of drafts 783b83b (agent in cse_014eaiSeArnAeCVEWeXJdTm8): two recommended additions open, non-blocking.",
-   "expected_tour_acquisition_value": "Completes the cost and eligibility answer a family acts on; number it should move: clicks to the assessment from the guide once live.",
-   "executor": "worker (research and preparation only)",
-   "done_when": "review PR against main with both additions and their source sentences, and a verify-live task",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "status": "waiting_on_data",
-   "found_utc": "2026-12-07T17:58Z",
-   "not_before_utc": "2026-12-08T15:00Z",
-   "not_before": "PR #227 merged and live"
-  },
-  {
    "id": "ACQ-747",
    "task": "Tour checklist printable (senior-living-tour-checklist.pdf): set its footer to the 7 Dec 2026 default line ('Evanston Senior Care Guide is an independent educational resource; it currently receives no referral fees or commissions. Not a Westminster Place publication.') while keeping 'It ranks no community ...', the educational line and the tour line 'where the author works' word for word. The PDF has no generator in the repository: rebuild it from an HTML source (as tools/who_to_call_sheet.mjs does for the who-to-call sheet) that reproduces every other line, item and link of the current file exactly, re-run tools/link_checklist_pdf.py and tools/tour_line_checklist_pdf.py (or their equivalent in the new generator), re-pin tools/test_checklist_pdf.py (line 92) with a dated comment, and offer it as a small review PR against main (or on top of #228 while it is open). Independent reader over every changed line.",
    "workstream": "site",
@@ -20316,6 +20296,59 @@
    },
    "done_utc": "2026-12-08T13:29Z",
    "minutes": 0
+  },
+  {
+   "id": "ACQ-730",
+   "task": "Live-page improvement after PR #227 merges (review PR against main, one round, reader-verified): in does-medicare-pay-for-palliative-care add the reader's two open recommended additions from ops/reviews/does-medicare-pay-for-palliative-care.md (Reader check 2026-12-07): R1's second sentence (Original Medicare home health: 'After you meet the Part B deductible, you pay 20% of the Medicare-approved amount for Medicare-covered medical equipment.') and chronic care management eligibility (2 or more serious chronic conditions expected to last at least a year, medicare.gov/coverage/chronic-care-management-services), each with its source sentence read that day.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "improve:palliative-open-additions",
+   "priority": 2,
+   "evidence": "Reader check 2026-12-07 of drafts 783b83b (agent in cse_014eaiSeArnAeCVEWeXJdTm8): two recommended additions open, non-blocking.",
+   "expected_tour_acquisition_value": "Completes the cost and eligibility answer a family acts on; number it should move: clicks to the assessment from the guide once live.",
+   "executor": "worker (research and preparation only)",
+   "done_when": "review PR against main with both additions and their source sentences, and a verify-live task",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-07T17:58Z",
+   "not_before_utc": "2026-12-08T15:00Z",
+   "not_before": "PR #227 merged and live",
+   "note": "8 Dec 13:4xZ: PR #227 merged in package #231 (12:30Z) and live per ops/live.json (main e81f020, published 13:30Z); /guides/does-medicare-pay-for-palliative-care/ returns 200.",
+   "result": "Both open recommended additions of the 7 Dec reader check added to the live palliative care guide in review PR #235 (commit 3db1ecb, branch claude/palliative-additions): Original Medicare home health equipment 20% coinsurance after the Part B deductible (medicare.gov home-health-services, Costs) and chronic care management eligibility, 2 or more serious chronic conditions expected to last at least a year (medicare.gov chronic-care-management-services, Who's eligible); both re-read 8 Dec. reviewed 2026-12-08 with listed 2026-12-07; diff vs main only build-guides.py, the page and one sitemap lastmod. test.js 773/773, check-guides 6401/0, paying_nav 381/381, all tools suites pass, direct_inquiry 29/29, quotecheck 23/23 FOUND; citations: 3 dead on other guides (pre-existing); mobile-nav not run here (needs browser). Verified by reader agent (ACQ-760). Number it should move: assessment clicks from this guide once live.",
+   "deliverable": {
+    "type": "pr",
+    "ref": "#235"
+   },
+   "lesson": "An after-merge event (live.json) can unblock a waiting task before its recheck time; check live.json on every start.",
+   "done_utc": "2026-12-08T13:51Z"
+  },
+  {
+   "id": "ACQ-760",
+   "task": "Verify the corrections to does-medicare-pay-for-palliative-care (PR #235, commit 3db1ecb on claude/palliative-additions)",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:does-medicare-pay-for-palliative-care:3db1ecb",
+   "priority": 1,
+   "evidence": "PR #235 commit 3db1ecb (ACQ-730) adds two sentences from Medicare.gov",
+   "expected_tour_acquisition_value": "quality gate before the change enters the daily package",
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "status": "done",
+   "found_utc": "2026-12-08T13:50Z",
+   "result": "Reader agent in this session checked the 3 changed sentences of commit 3db1ecb (PR #235) against medicare.gov home-health-services (Costs) and chronic-care-management-services (Who's eligible, Costs): words exact, same scope (Original Medicare / Part B, the parent), 20% current today; quotecheck 23/23 FOUND. Packet line 'Reader check 2026-12-08' ends 'Corrections verified'. PR #235 is ready for the next daily package.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/does-medicare-pay-for-palliative-care.md"
+   },
+   "done_utc": "2026-12-08T13:51Z",
+   "minutes": 2
   }
  ],
  "blocked": [],
@@ -20326,7 +20359,7 @@
   "picked": "ACQ-759 done",
   "why": "Worked: monitor (site ok, 0 genuine visitors, 0 tour requests, no new replies) and after-merge check of package #231 (merged 12:30Z, not live yet at 13:29Z); stopped: no-worthwhile-work; resume: 15:00Z due tasks"
  },
- "last_verified_action": "ACQ-759 done 2026-12-08T13:29Z: gh api 8 Dec 2026 ~13:29Z: package #231 and every PR it contained (#227, #232, #233, #234) show merged (12:30Z); none open, so nothing to merge forward and non…",
+ "last_verified_action": "ACQ-760 done 2026-12-08T13:51Z: Reader agent in this session checked the 3 changed sentences of commit 3db1ecb (PR #235) against medicare.gov home-health-services (Costs) and chronic-care-man…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -21326,8 +21359,13 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSaicNzPunQm39vawm9",
-   "utc": "2026-12-08T13:42Z",
-   "since_utc": "2026-12-08T13:42Z"
+   "utc": "2026-12-08T13:51Z",
+   "since_utc": "2026-12-08T13:42Z",
+   "deliverables": [
+    "pr:#235",
+    "verification:ops/reviews/does-medicare-pay-for-palliative-care.md"
+   ],
+   "productive_min": 2
   },
   "monitor": {
    "last_utc": "2026-12-08T13:28Z"
@@ -25745,8 +25783,10 @@
     "outcome": "pages that load, get crawled and keep visitors",
     "owner_wip_limit": 30,
     "plan_cooldown_hours": 72,
-    "open_prs": [],
-    "owner_open": 2,
+    "open_prs": [
+     235
+    ],
+    "owner_open": 3,
     "cooldown_until_utc": "2026-12-08T19:00Z",
     "last_planned_utc": "2026-12-05T19:00Z",
     "last_plan_result": "5 Dec 2026, clone of main@396d0e0: build leaves git clean (80 URLs); node test.js 768/768; check-guides.js 5863 passed 0 failed; check-citations.sh 316 citations, 2 FAIL 403 (truleeevanston.com /floor-plans/ and /your-choice/: bot-refusal already named in #195, not a defect visitors see); internal …"

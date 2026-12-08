@@ -144,3 +144,16 @@ Corrections verified
 
 Reader: agent in cse_014eaiSeArnAeCVEWeXJdTm8
 Corrections verified: 2026-12-07, agent in cse_014eaiSeArnAeCVEWeXJdTm8
+
+## Reader check 2026-12-08
+
+Checked commit 3db1ecb (branch claude/palliative-additions), cloned to /tmp/reader-does-medicare-pay-for-palliative-care; no repository file changed. quotecheck: 23 quotations, 23 FOUND, 0 NEAR MATCH, 0 NOT FOUND, 6 cited pages, 0 unreadable (the one short-term miss, "no longer improving", is a related-guide blurb, not changed by this commit). The commit adds no links; both cited Medicare.gov pages return HTTP 200. Other changes are dates only (reviewed 2026-12-08, sources-read line 8 December 2026, sitemap lastmod, new "listed": "2026-12-07").
+
+- "It adds: "After you meet the Part B deductible, you pay 20% of the Medicare-approved amount for Medicare-covered medical equipment."" (paragraph opens "On Original Medicare") -- home-health-services, "Costs": "After you meet the Part B deductible , you pay 20% of the Medicare-approved amount for Medicare-covered medical equipment." (checker difference is page spacing before the comma only). Same scope: Original Medicare home health, the parent; Medicare Advantage readers are already sent to their plan in the paragraph before. 20% matches the page today. Closes the R1 recommended addition.
+- "Chronic care management has its own condition: Medicare.gov says "You must have 2 or more serious chronic conditions (like arthritis and diabetes) that you expect to last at least a year"." -- chronic-care-management-services, "Who's eligible": "You must have 2 or more serious chronic conditions (like arthritis and diabetes) that you expect to last at least a year," (the whole eligibility text on the page today). Same scope: Part B chronic care management, the parent, within the Original Medicare paragraph. Closes the 2026-12-07 recommended addition.
+- "After your parent meets the Part B deductible, Medicare.gov says, they pay coinsurance for it." -- chronic-care-management-services, "Costs": "After you meet the Part B deductible , you pay coinsurance for these services." Same scope (reworded from the earlier verified sentence; meaning unchanged).
+
+Corrections verified
+
+Reader: agent in cse_014eaiSaicNzPunQm39vawm9
+Corrections verified: 2026-12-08, agent in cse_014eaiSaicNzPunQm39vawm9
