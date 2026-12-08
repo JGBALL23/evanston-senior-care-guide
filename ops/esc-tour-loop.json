@@ -20272,10 +20272,10 @@
  "blocked": [],
  "next_work_source": "Use discovery-first hourly compounding backlog: existing ESCG cloud operator reviews about 10 candidate actions each hour, adds up to 10 genuinely new ready/waiting/delegated tasks with evidence, carries forward unfinished tasks and commits only meaningful changes to automation/esc-tour-loop. Event-driven loop executes highest-value ready items. Prior idle gate is historical and does not ban genuine new, verified opportunity research.",
  "last_run": {
-  "utc": "2026-12-08T06:42Z",
+  "utc": "2026-12-08T07:42Z",
   "event": "Make controller: timer start: recovery, waiting work, wake time or pickup",
   "picked": "none",
-  "why": "Worked: rechecked all due work 30 min after the previous close, nothing changed; stopped: no-worthwhile-work; resume: demand-questions sweep 08:28Z"
+  "why": "Worked: rechecked all due work and Gmail (0 tour requests in 3 days); stopped: no-worthwhile-work; resume: demand-questions sweep 08:28Z"
  },
  "last_verified_action": "ACQ-757 done 2026-12-08T06:09Z: Six R14 sites re-tried 8 Dec 2026 with a browser user agent and the CA bundle: five reset the connection (curl) and three of them returned HTTP 503 to WebFetch…",
  "last_stop": {
@@ -21277,14 +21277,63 @@
   "system": "Make.com: ESCG Loop Controller v3 (scenario 7147057) and ESCG Loop Timer v3 (scenario 7147062)",
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
-   "holder": "cse_014eaiSf5kyXaiWy29gCsfaD",
-   "utc": "2026-12-08T07:42Z",
-   "since_utc": "2026-12-08T07:42Z"
+   "holder": "",
+   "utc": ""
   },
   "monitor": {
    "last_utc": "2026-12-08T01:44Z"
   },
   "sessions": [
+   {
+    "run": "cse_014eaiSf5kyXaiWy29gCsfaD",
+    "start_utc": "2026-12-08T07:42Z",
+    "end_utc": "2026-12-08T07:42Z",
+    "launch": "timer start: recovery, waiting work, wake time or pickup",
+    "outcome": "Worked: rechecked all due work and Gmail (0 tour requests in 3 days); stopped: no-worthwhile-work; resume: demand-questions sweep 08:28Z",
+    "done": 0,
+    "changed": 0,
+    "tasks": "none",
+    "next": "no",
+    "wake_minutes": 120,
+    "next_due_utc": "2026-12-08T08:28Z",
+    "plan_due": false,
+    "saturated": [],
+    "budget_used_hours_24h": 5.1,
+    "budget_used_hours_7d": 9.0,
+    "productive_min": 0,
+    "deliverables": [],
+    "stop_reason": "no-worthwhile-work",
+    "considered": "ready 0; monitor not due (last 01:44Z, next 13:44Z); Gmail Tour Inquiry 3d: 0; Search Console read 2 Dec 20:11Z in payload already recorded (no commit); plan not due (demand 08:48Z); sweep.due empty (demand-questions 08:28Z); fallback resting until 12 Dec 01:46Z; frontier 0 open, not due; projects and project discovery none due; package 8 Dec cut and recut done (#231), next 9 Dec 05:00Z",
+    "resume_when": "sweep demand-questions 2026-12-08T08:28Z; demand plan 08:48Z; monitor 13:44Z; merge of package #231",
+    "sweep_due_left": [],
+    "sessions_24h": 36,
+    "handoff": null,
+    "make_ops": null,
+    "package": {
+     "due_at_close": false,
+     "recut_due_at_close": false,
+     "skipped": null,
+     "done_today": true
+    },
+    "backlog_discovery": {
+     "explorations": 0,
+     "avenue_classes": [],
+     "tasks_added": 0,
+     "concluded": null
+    },
+    "frontier": {
+     "explored": [],
+     "open_left": 0
+    },
+    "project_discovery": {
+     "recorded": [],
+     "lenses_due_left": [],
+     "waiting_for": null
+    },
+    "projects_stepped": 0,
+    "next_work": [],
+    "discovery_room": true
+   },
    {
     "run": "cse_014eaiSayaZ1kU4fz68BTBVP",
     "start_utc": "2026-12-08T06:42Z",
@@ -25434,69 +25483,10 @@
     "projects_stepped": 0,
     "next_work": [],
     "discovery_room": true
-   },
-   {
-    "run": "cse_014eaiSfFZqEGBSkmHRVzCYN",
-    "start_utc": "2026-12-05T21:27Z",
-    "end_utc": "2026-12-05T21:48Z",
-    "launch": "timer start: recovery, waiting work, wake time or pickup",
-    "outcome": "Worked: PR #198 (search titles, Illinois Medicare answer, breadcrumbs; all sentences reader-verified), Evanston licensed AL list built on drafts, 19 partner emails ready; stopped: no-worthwhile-work; resume: sweep 23:57Z",
-    "done": 8,
-    "changed": 10,
-    "tasks": "ACQ-648 done, ACQ-649 done, ACQ-650 done, ACQ-651 done, ACQ-652 done, ACQ-653 done, ACQ-654 done, ACQ-655 done, ACQ-444 waiting_on_data",
-    "next": "no",
-    "wake_minutes": 120,
-    "next_due_utc": "2026-12-05T23:57Z",
-    "plan_due": false,
-    "saturated": [],
-    "budget_used_hours_24h": 3.6,
-    "budget_used_hours_7d": 14.0,
-    "productive_min": 6,
-    "deliverables": [
-     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
-     "verification:ops/reviews/live/ (six packets)",
-     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
-     "verification:ops/reviews/live/does-medicare-pay-for-senior-care.md",
-     "review_packet:ops/reviews/licensed-assisted-living-evanston-idph-list.md",
-     "pr:198",
-     "email_draft:ops/growth.json em-1207a..em-1207z",
-     "verification:ops/reviews/licensed-assisted-living-evanston-idph-list.md"
-    ],
-    "stop_reason": "no-worthwhile-work",
-    "considered": "ready tasks: all worked; plan not due; sweep.due empty (channel-yield due 23:57Z); fallback resting until 00:35Z; frontier not due; projects and project discovery not due; package cut done today, next 05:00Z; partners: 49 unsent ready emails (floor 30); listings ACQ-622 waiting on data; local pages: Evanston list waits on a browser re-read; pre-admission and estate recovery titles left (changed within 28 days)",
-    "resume_when": "sweep channel-yield at 23:57Z, backlog discovery at 00:35Z, or the supervising session's IDPH re-read for ACQ-444",
-    "sweep_due_left": [],
-    "sessions_24h": 29,
-    "handoff": null,
-    "make_ops": null,
-    "package": {
-     "due_at_close": false,
-     "recut_due_at_close": false,
-     "skipped": null,
-     "done_today": true
-    },
-    "backlog_discovery": {
-     "explorations": 0,
-     "avenue_classes": [],
-     "tasks_added": 0,
-     "concluded": null
-    },
-    "frontier": {
-     "explored": [],
-     "open_left": 0
-    },
-    "project_discovery": {
-     "recorded": [],
-     "lenses_due_left": [],
-     "waiting_for": null
-    },
-    "projects_stepped": 0,
-    "next_work": [],
-    "discovery_room": true
    }
   ],
   "next": {
-   "written_utc": "2026-12-08T06:42Z",
+   "written_utc": "2026-12-08T07:42Z",
    "eligible_now": 0,
    "next_due": [
     {
