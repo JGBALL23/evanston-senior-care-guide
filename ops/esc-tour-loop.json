@@ -652,24 +652,6 @@
    "status": "blocked",
    "found_utc": "2026-12-07T22:27Z",
    "blocked_reason": "7 Dec 2026, cse_014eaiSbQbSd5WiF9yfb5rs2: the footer sentence cannot be re-set inside the tour checklist's own checks. Tried: (1) in-place glyph edit: the embedded Inter-Regular subset (F6) has no capital G, so 'Guide' cannot be drawn with the file's glyphs; (2) a tool that removed the 4 footer lines and laid a Chromium-set paragraph (Inter 11px/17px, same colour, left edge and last baseline; fits in 4 lines above the unchanged tour line; pdftotext diff showed only the paragraph) over the page, written by pypdf as a full rewrite: broke the raw link-annotation checks; as an incremental update: tools/test_checklist_pdf.py fails 'one /Type /Page object (not an incremental update)', 'no font was added' (8 fonts, 4 FontFile2) and 'scripts' output from e90ef77/6970ce9/fd99d55 equals the committed file'. Those are deliberate guards of the printable; loosening them is not the worker's call. Reverted; nothing committed. Options for the supervising session: (a) allow one embedded font subset and an incremental update for this PDF (re-pin those three checks with a dated comment); the tool is about 120 lines and ready to redo; or (b) rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs (new generator and new tests); or (c) leave this printable's footer as it is: it keeps the employment sentence beside its tour line, which policy section 2 requires for it, and lacks only the default line."
-  },
-  {
-   "id": "ACQ-779",
-   "task": "Verify the US spelling changes of PR 243 (commit 84f54ae) on every page they touch",
-   "workstream": "technical",
-   "lane": "technical",
-   "source": "followup",
-   "key": "verify-live:us-spelling:84f54ae",
-   "priority": 1,
-   "evidence": "PR 243 commit 84f54ae on claude/us-spelling-20261208",
-   "expected_tour_acquisition_value": "quality gate before the package: no sentence ships before a second reader verified it",
-   "impact": 2,
-   "confidence": 4,
-   "effort": 1,
-   "executor": "worker (research and preparation only)",
-   "done_when": "each changed sentence re-read: only spelling changed, no quotation, name, figure or link changed; packet line added",
-   "status": "ready",
-   "found_utc": "2026-12-08T21:23Z"
   }
  ],
  "completed": [
@@ -20826,6 +20808,31 @@
    },
    "lesson": "British forms entered via guide text written by sessions; the new check-guides.js check now blocks them at build time.",
    "done_utc": "2026-12-08T21:23Z"
+  },
+  {
+   "id": "ACQ-779",
+   "task": "Verify the US spelling changes of PR 243 (commit 84f54ae) on every page they touch",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:us-spelling:84f54ae",
+   "priority": 1,
+   "evidence": "PR 243 commit 84f54ae on claude/us-spelling-20261208",
+   "expected_tour_acquisition_value": "quality gate before the package: no sentence ships before a second reader verified it",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read: only spelling changed, no quotation, name, figure or link changed; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-08T21:23Z",
+   "result": "PR 243 verified by two independent reader agents. 84f54ae: 267 changed blocks are spelling only; 1,002 quotations identical; no link changed; quotecheck on 59 slugs (ilga.gov rerun with the Sectigo intermediate); Corrections verified, with a note that itemise/penalised/specialised/socialising remained. 18f3ef0 fixed those 13 sentences and extended the check; second reader: 107 quotations identical, scope same, Corrections verified. Packet ops/reviews/live/us-spelling-20261208.md.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "PR 243 18f3ef0"
+   },
+   "done_utc": "2026-12-08T21:31Z",
+   "minutes": 8
   }
  ],
  "blocked": [],
@@ -20836,7 +20843,7 @@
   "picked": "ACQ-774 done, ACQ-775 done",
   "why": "Worked: Mesulam Institute reply (verify em-1209vag) turned into PR #241 (current name beside the state's listing), reader-verified; 0 tour requests; stopped: no-worthwhile-work; resume: monitor 9 Dec 01:28Z"
  },
- "last_verified_action": "ACQ-777 done 2026-12-08T21:23Z: PR 243 (claude/us-spelling-20261208, 84f54ae): US spelling in 339 source lines of build-guides.py plus index.html, /assisted-living-evanston/ and the planner p…",
+ "last_verified_action": "ACQ-779 done 2026-12-08T21:31Z: PR 243 verified by two independent reader agents. 84f54ae: 267 changed blocks are spelling only; 1,002 quotations identical; no link changed; quotecheck on 59 …",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -21836,17 +21843,15 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSezp5Z5paq5QsJBRPq",
-   "utc": "2026-12-08T21:23Z",
+   "utc": "2026-12-08T21:31Z",
    "since_utc": "2026-12-08T21:12Z",
-   "current": {
-    "what": "ACQ-779",
-    "since_utc": "2026-12-08T21:23Z"
-   },
    "deliverables": [
     "verification:PR 242 dbc8cfe",
     "pr:PR 242",
-    "pr:PR 243"
-   ]
+    "pr:PR 243",
+    "verification:PR 243 18f3ef0"
+   ],
+   "productive_min": 8
   },
   "monitor": {
    "last_utc": "2026-12-08T13:28Z"
