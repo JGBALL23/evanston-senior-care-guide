@@ -747,6 +747,12 @@ SRC = {
     "idoa_ombudsman_regions": ('Illinois Department on Aging — Regional Long-Term Care Ombudsman Program contact list',
                                'https://ilaging.illinois.gov/programs/ltcombudsman/ltcop-regional-ombudsman-public-contact-list.html'),
     # Who to call in Evanston, 2026-11-29.
+    # City of Evanston Housing Rehab Loans page and the Illinois Department on
+    # Aging Language Accessibility page, both read 2026-12-08 (ESCG worker ACQ-478).
+    "evanston_housing_rehab": ('City of Evanston — Housing Rehab Loans',
+                               'https://www.cityofevanston.org/departments/community_development/housing_grants/homeowner_resources/housing_rehab_loans.php'),
+    "idoa_language": ('Illinois Department on Aging — Language Accessibility',
+                      'https://ilaging.illinois.gov/language-accessibility.html'),
     "evanston_senior_services": ('City of Evanston — Senior Services',
                                  'https://www.cityofevanston.org/departments/prcs/facilities/levy_senior_center/senior_services/index.php'),
     "evanston_senior_resources": ('City of Evanston — Levy Senior Center, Senior Resources',
@@ -10167,7 +10173,7 @@ GUIDES = [
         "slug": "evanston-who-to-call",
         "bridge": ("Knowing whom to call is not the same as knowing what kind "
                    "of help your parent needs."),
-        "reviewed": "2026-12-06",
+        "reviewed": "2026-12-08",
         "listed": "2026-11-29",
         "title": "Who to Call in Evanston When a Parent Needs Help",
         "h1": "Who to call in Evanston when an older parent needs help",
@@ -10201,7 +10207,8 @@ GUIDES = [
                         "evanston_emergency_assistance",
                         "evanston_premise_alert",
                         "evanston_senior_social_services",
-                        "evanston_snow_shoveling"),
+                        "evanston_snow_shoveling",
+                        "evanston_housing_rehab", "idoa_language"),
         "body": [
             ("Not sure where to start", [
                 "<p><strong>City of Evanston Senior Services.</strong> The "
@@ -10224,7 +10231,11 @@ GUIDES = [
                 "on Aging says its staff can help you locate services, evaluate "
                 "needs, answer questions and connect you with local care "
                 "coordination services, for people 60 and older and their "
-                "caregivers.</p>"
+                "caregivers.</p>",
+                "<p>For a parent more at home in another language, the "
+                "Department&rsquo;s Language Accessibility page says: &ldquo;Language "
+                "assistance services may be accessed through the Senior HelpLine at "
+                "1-800-252-8966, Monday through Friday from 8:30 to 5:00 pm.&rdquo;</p>"
             ]),
             ("Your parent may be unsafe, abused, neglected or exploited", [
                 "<p>If someone is in danger right now, call 911 first.</p>",
@@ -10284,6 +10295,25 @@ GUIDES = [
                 '<a href="https://progresscil.org/faq/">FAQ</a> lists how to '
                 "reach it, and its home page says &ldquo;Progress Center recommends "
                 "you call or email ahead of time to set up an appointment.&rdquo;</p>",
+                "<p>If the home itself needs repairs to stay safe, the City of "
+                "Evanston&rsquo;s Housing Rehabilitation Program helps improve "
+                "homes in Evanston lived in by low- and moderate-income households "
+                "(below 80% of Area Median Income; the City&rsquo;s page lists the "
+                "limits by household size). The City says &ldquo;Eligible homeowners "
+                "may receive financial help to make eligible improvements to address "
+                "health, safety, and accessibility challenges&rdquo; and that "
+                "&ldquo;In most cases, this help comes as 0% interest loans that are "
+                "deferred&rdquo;. Households must meet several criteria, including "
+                "income and a property value cap. The City&rsquo;s "
+                '<a href="https://www.cityofevanston.org/departments/community_development/housing_grants/homeowner_resources/housing_rehab_loans.php">'
+                "Housing Rehab Loans page</a> has the pre-application, or call 311 "
+                "and ask for the Housing Loan Specialist.</p>",
+                "<p>For smaller jobs, the City&rsquo;s Senior Services page says "
+                "that &ldquo;With just one in-person application, eligible seniors "
+                "can explore a variety of programs and benefits&rdquo;, including "
+                "&ldquo;assistance through the Handyman program&rdquo;. Many of "
+                "those programs have age and income requirements, typically 65 or "
+                "older, as described at the top of this page.</p>",
             ]),
             ("Meals, and snow on the sidewalk", [
                 "<p>The City&rsquo;s Senior Social Services page says: "
@@ -10396,7 +10426,7 @@ GUIDES = [
                 "through. It asks for no name, no email and no phone number, and "
                 "your answers never leave your device.</p>",
                 "<p>Numbers and hours are as printed on each office&rsquo;s own "
-                "page on 3 or 5 December 2026; offices can change them, so the "
+                "page on 3, 5 or 8 December 2026; offices can change them, so the "
                 "sources below link to each page.</p>"
             ]),
         ],
