@@ -15473,10 +15473,16 @@ GUIDES = [
                 "or 800-547-0466 (TTY). IDPH&rsquo;s own program page says the Act "
                 "makes the Department responsible for &ldquo;the licensing of "
                 "dispensers, responding to consumer complaints/inquiries&rdquo;, and "
-                "gives DPH.Visionandhearing@illinois.gov as its email address. That "
-                "is the office for a problem with a hearing aid your parent bought or "
-                "with the seller; the page does not describe free hearing aids or "
-                "help paying for them, so for those see the sections above.</p>",
+                "links a written "
+                '<a href="https://dph.illinois.gov/content/dam/soi/en/web/idph/files/forms/complaint-form-050216.pdf">'
+                "Hearing Instrument Complaint Form</a>. That is the route for a "
+                "problem with a hearing aid bought from a licensed hearing instrument "
+                "dispenser; the same page says audiologists are licensed by the "
+                "Illinois Department of Financial and Professional Regulation, and it "
+                "does not say where a complaint about an audiologist goes. The page "
+                "does not describe free hearing aids or help paying for them; for "
+                "those, see the rest of this guide, including the donated hearing aids "
+                "below.</p>",
                 "<p>The same table says that since January 1, 2025 Illinois law "
                 "requires coverage of medically necessary hearing instruments and "
                 "related services for all individuals, regardless of age, but the "
