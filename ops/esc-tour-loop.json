@@ -654,14 +654,14 @@
    "blocked_reason": "7 Dec 2026, cse_014eaiSbQbSd5WiF9yfb5rs2: the footer sentence cannot be re-set inside the tour checklist's own checks. Tried: (1) in-place glyph edit: the embedded Inter-Regular subset (F6) has no capital G, so 'Guide' cannot be drawn with the file's glyphs; (2) a tool that removed the 4 footer lines and laid a Chromium-set paragraph (Inter 11px/17px, same colour, left edge and last baseline; fits in 4 lines above the unchanged tour line; pdftotext diff showed only the paragraph) over the page, written by pypdf as a full rewrite: broke the raw link-annotation checks; as an incremental update: tools/test_checklist_pdf.py fails 'one /Type /Page object (not an incremental update)', 'no font was added' (8 fonts, 4 FontFile2) and 'scripts' output from e90ef77/6970ce9/fd99d55 equals the committed file'. Those are deliberate guards of the printable; loosening them is not the worker's call. Reverted; nothing committed. Options for the supervising session: (a) allow one embedded font subset and an incremental update for this PDF (re-pin those three checks with a dated comment); the tool is about 120 lines and ready to redo; or (b) rebuild the checklist from an HTML source like tools/who_to_call_sheet.mjs (new generator and new tests); or (c) leave this printable's footer as it is: it keeps the employment sentence beside its tour line, which policy section 2 requires for it, and lacks only the default line."
   },
   {
-   "id": "ACQ-763",
-   "task": "Verify the sentences commit cff571a (PR #237, claude/hearing-idph-complaint-role) added to parent-hearing-loss-hearing-aids-illinois, against IDPH's Hearing Instrument Consumer Protection Program page, by an independent reader.",
+   "id": "ACQ-764",
+   "task": "Verify every sentence commits cff571a and c4bf422 (PR #237, claude/hearing-idph-complaint-role) added to parent-hearing-loss-hearing-aids-illinois, against IDPH's Hearing Instrument Consumer Protection Program page, by an independent reader.",
    "workstream": "technical",
    "lane": "technical",
    "source": "followup",
-   "key": "verify-live:parent-hearing-loss-hearing-aids-illinois:cff571a",
+   "key": "verify-live:parent-hearing-loss-hearing-aids-illinois:c4bf422",
    "priority": 1,
-   "evidence": "PR #237, commit cff571a, 8 Dec 2026; IDPH reply to em-1209vac",
+   "evidence": "PR #237, commit c4bf422, 8 Dec 2026; IDPH reply to em-1209vac",
    "expected_tour_acquisition_value": "quality gate before the change reaches families",
    "impact": 2,
    "confidence": 4,
@@ -669,7 +669,7 @@
    "executor": "worker (research and preparation only)",
    "done_when": "each changed sentence re-read against its source; packet line added",
    "status": "ready",
-   "found_utc": "2026-12-08T17:39Z"
+   "found_utc": "2026-12-08T17:42Z"
   }
  ],
  "completed": [
@@ -20428,6 +20428,30 @@
    },
    "done_utc": "2026-12-08T17:39Z",
    "minutes": 4
+  },
+  {
+   "id": "ACQ-763",
+   "task": "Verify the sentences commit cff571a (PR #237, claude/hearing-idph-complaint-role) added to parent-hearing-loss-hearing-aids-illinois, against IDPH's Hearing Instrument Consumer Protection Program page, by an independent reader.",
+   "workstream": "technical",
+   "lane": "technical",
+   "source": "followup",
+   "key": "verify-live:parent-hearing-loss-hearing-aids-illinois:cff571a",
+   "priority": 1,
+   "evidence": "PR #237, commit cff571a, 8 Dec 2026; IDPH reply to em-1209vac",
+   "expected_tour_acquisition_value": "quality gate before the change reaches families",
+   "impact": 2,
+   "confidence": 4,
+   "effort": 1,
+   "executor": "worker (research and preparation only)",
+   "done_when": "each changed sentence re-read against its source; packet line added",
+   "status": "done",
+   "found_utc": "2026-12-08T17:39Z",
+   "result": "Reader agent reopened cff571a: program email given outside its scope (the page offers it for dispenser licensing questions), \"the seller\" too broad (audiologists are licensed by IDFPR), cross-reference pointed above instead of to the donated hearing aids paragraph below. All three fixed together in c4bf422 with the IDPH Hearing Instrument Complaint Form linked (recommended addition); suites pass, quotecheck 17/17. Re-verification queued as one task.",
+   "deliverable": {
+    "type": "verification",
+    "ref": "ops/reviews/live/parent-hearing-loss-hearing-aids-illinois.md"
+   },
+   "done_utc": "2026-12-08T17:42Z"
   }
  ],
  "blocked": [],
@@ -20438,7 +20462,7 @@
   "picked": "ACQ-730 done, ACQ-760 done",
   "why": "Worked: palliative guide additions (ACQ-730) in review PR #235, verified by a reader agent; stopped: no-worthwhile-work; resume: 15:00Z due rechecks and project step"
  },
- "last_verified_action": "ACQ-762 done 2026-12-08T17:39Z: Independent reader agent checked every sentence 6c52ecd changed (7 guides, index.html, assessment.js) against Medicare.gov costs, SNF, IRF and hospice pages re…",
+ "last_verified_action": "ACQ-763 done 2026-12-08T17:42Z: Reader agent reopened cff571a: program email given outside its scope (the page offers it for dispenser licensing questions), \"the seller\" too broad (audiologis…",
  "last_stop": {
   "utc": "2026-11-20T02:45Z",
   "reason": "idle gate: no authorized action is worth doing until new evidence arrives. The next run should stop WITHOUT a commit unless one of these has happened.",
@@ -21438,7 +21462,7 @@
   "since_utc": "2026-11-23T00:24Z",
   "lock": {
    "holder": "cse_014eaiSei4FvHkWderEiyNbG",
-   "utc": "2026-12-08T17:40Z",
+   "utc": "2026-12-08T17:42Z",
    "since_utc": "2026-12-08T17:27Z",
    "productive_min": 8,
    "deliverables": [
@@ -21448,7 +21472,8 @@
     "project:PJ07 measure",
     "project:PJ08 build",
     "project:PJ02 execute",
-    "project:PJ11 investigate"
+    "project:PJ11 investigate",
+    "verification:ops/reviews/live/parent-hearing-loss-hearing-aids-illinois.md"
    ]
   },
   "monitor": {
